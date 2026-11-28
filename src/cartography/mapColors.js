@@ -43,7 +43,7 @@ const TRIBUTARY_TINTS = Object.freeze({
   'courland-lithuania': '#7F6CB5', 'courland-commonwealth': '#DE9DAC',
   'prussia-order-poland': '#E9A3E0', 'perm-moscow': '#93A97F', 'novgorod-moscow': '#8FA67C',
   'granada-castile-jaen': '#F4EC94', 'murcia-castile-alcaraz': '#C9BE3E', 'menorca-mallorca-capdepera': '#C77A73',
-  'brittany-angevin': ENGLISH_CROWN_COLOR, 'ferrara-papacy':'#B49757', 'urbino-papacy':'#C6A66C', 'tunis-hafsid-spain':'#DED174',
+  'brittany-angevin': ENGLISH_CROWN_COLOR, 'brittany-mauclerc': ENGLISH_CROWN_COLOR, 'brittany-montfort': ENGLISH_CROWN_COLOR, 'ferrara-papacy':'#B49757', 'urbino-papacy':'#C6A66C', 'tunis-hafsid-spain':'#DED174',
   'hejaz-mamluk': '#D6B47E', 'hejaz-ottoman': '#7FB8A8',
 });
 export const HORDE_TRIBUTARY_COLORS = new Set(['kyiv-horde','galicia-volhynia-horde','vladimir-horde','moscow-horde','novgorod-horde'].map(id => TRIBUTARY_TINTS[id]));

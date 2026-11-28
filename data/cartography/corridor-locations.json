@@ -215503,7 +215503,6 @@
           "from": 1200,
           "ids": [
             "Blain",
-            "Brest",
             "Carhaix",
             "Chateaubriant",
             "Chateaulin",
@@ -215556,6 +215555,119 @@
       "precision": "regional_approximation",
       "limitedCore": false,
       "scopeLabel": "Bretaña · 1200–1531"
+    },
+    {
+      "name": "Brest · 1200–1341 · revisión Francia 1100",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1200,
+        "through": 1341
+      },
+      "versions": [
+        {
+          "from": 1200,
+          "ids": [
+            "Brest"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Brest dentro del ducado de Bretaña antes de la guarnición inglesa de 1342."
+        }
+      ],
+      "note": "Brest dentro del ducado de Bretaña antes de la guarnición inglesa de 1342.",
+      "sources": [
+        {
+          "title": "Larousse · Domaine royal",
+          "url": "https://www.larousse.fr/encyclopedie/divers/domaine_royal/44341",
+          "locator": "Anexiones de Borgoña (1477), Provenza (1481/1486), Bretaña (1532); distinción entre dominio regio, ducados y sucesivos apanages."
+        },
+        {
+          "title": "William R. Shepherd · France in 1328",
+          "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1328.jpg",
+          "locator": "Historical Atlas (1923), p. 76: dominio regio, apanages y otros feudos; comparación visual de sus contornos con las celdas SVG completas."
+        },
+        {
+          "title": "William R. Shepherd · France in 1453",
+          "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1453_shepherd.jpg",
+          "locator": "Historical Atlas (1923), p. 81: dominio regio, apanages, feudos y Calais; ruta de 1415 y extensión de las posesiones inglesas en 1428."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Brest · 1200–1341"
+    },
+    {
+      "name": "Brest · 1342–1397 · revisión Francia 1101",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1342,
+        "through": 1397
+      },
+      "versions": [
+        {
+          "from": 1342,
+          "ids": [
+            "Brest"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Castillo y plaza de Brest en poder inglés de 1342 a 1397: primero como guarnición de Eduardo III en apoyo del partido de Montfort, arrendada formalmente a Ricardo II en 1378 y devuelta a Juan IV en 1397. No toda la Bretaña occidental."
+        }
+      ],
+      "note": "Castillo y plaza de Brest en poder inglés de 1342 a 1397: primero como guarnición de Eduardo III en apoyo del partido de Montfort, arrendada formalmente a Ricardo II en 1378 y devuelta a Juan IV en 1397. No toda la Bretaña occidental.",
+      "sources": [
+        {
+          "title": "Michael Jones · L’administration de la garnison anglo-bretonne de Brest, 1375–1377 (Revue du Nord 446, 2023, pp. 249–261)",
+          "url": "https://shs.cairn.info/revue-du-nord-2023-2-page-249?lang=fr",
+          "locator": "Resumen: los ingleses ocupan el castillo de Brest casi sin interrupción de 1342 a 1397, por su posición estratégica en el extremo occidental del ducado."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Brest · 1342–1397"
+    },
+    {
+      "name": "Brest · 1398–1531 · revisión Francia 1102",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1398,
+        "through": 1531
+      },
+      "versions": [
+        {
+          "from": 1398,
+          "ids": [
+            "Brest"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Brest devuelta al duque Juan IV en 1397; vuelve al ducado hasta la unión de 1532."
+        }
+      ],
+      "note": "Brest devuelta al duque Juan IV en 1397; vuelve al ducado hasta la unión de 1532.",
+      "sources": [
+        {
+          "title": "Larousse · Domaine royal",
+          "url": "https://www.larousse.fr/encyclopedie/divers/domaine_royal/44341",
+          "locator": "Anexiones de Borgoña (1477), Provenza (1481/1486), Bretaña (1532); distinción entre dominio regio, ducados y sucesivos apanages."
+        },
+        {
+          "title": "William R. Shepherd · France in 1328",
+          "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1328.jpg",
+          "locator": "Historical Atlas (1923), p. 76: dominio regio, apanages y otros feudos; comparación visual de sus contornos con las celdas SVG completas."
+        },
+        {
+          "title": "William R. Shepherd · France in 1453",
+          "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1453_shepherd.jpg",
+          "locator": "Historical Atlas (1923), p. 81: dominio regio, apanages, feudos y Calais; ruta de 1415 y extensión de las posesiones inglesas en 1428."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Brest · 1398–1531"
     },
     {
       "name": "Bretaña · 1532–1789 · revisión Francia 48",
@@ -374289,6 +374401,9 @@
       "Longueville · 1200–1789 · revisión Francia 45",
       "Francia · 1790–1800 · revisión Francia 46",
       "Bretaña · 1200–1531 · revisión Francia 47",
+      "Brest · 1200–1341 · revisión Francia 1100",
+      "Brest · 1342–1397 · revisión Francia 1101",
+      "Brest · 1398–1531 · revisión Francia 1102",
       "Bretaña · 1532–1789 · revisión Francia 48",
       "Francia · 1790–1800 · revisión Francia 49",
       "Anjou · 1200–1204 · revisión Francia 50",

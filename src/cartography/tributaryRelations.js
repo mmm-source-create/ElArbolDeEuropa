@@ -34,6 +34,10 @@ const sources = {
   teutonicRefusal: source('Kurt Forstreuter · Neue Deutsche Biographie 5 (1961), p. 526 · Friedrich, Herzog von Sachsen', 'https://www.deutsche-biographie.de/sfz27778.html', 'Elegido gran maestre el 29 de septiembre de 1498, rehúsa reconocer la paz de Toruń de 1466.'),
   brittany: source('Larousse · Bretagne', 'https://www.larousse.fr/encyclopedie/autre-region/Bretagne/110138', 'Enrique II se convierte en guardián de Bretaña y casa a su hijo Godofredo con Constanza; afirma su autoridad tras la muerte de Godofredo (1186); Felipe Augusto libra a Bretaña de la tutela inglesa.'),
   mecca: source('Nebi Bozkurt y Mustafa Sabri Küçükaşcı · TDV · Mekke', 'https://islamansiklopedisi.org.tr/mekke', 'Tras la restauración del califato abasí en Egipto por Baybars, el emirato de La Meca queda ligado a los mamelucos. En 1517 el jerife Barakat viste el caftán enviado por Selim I y hace leer la jutba en su nombre: «Mekke’de Osmanlı hâkimiyeti fiilen başlamış oldu». La surre y otras asignaciones se envían a La Meca.'),
+  mauclerc: source('Encyclopaedia Britannica · Peter I, duke of Brittany', 'https://www.britannica.com/EBchecked/topic/453628/Peter-I', 'Pedro Mauclerc pasa su fidelidad del rey de Francia al de Inglaterra de 1229 a 1234.'),
+  mauclercSubmission: source('Presses universitaires de Rennes · Une charte inédite d’Henri III roi d’Angleterre (1216–1272)', 'https://books.openedition.org/pur/5317', 'Homenaje de Pedro de Dreux a Enrique III en 1229 y sumisión a Luis IX el 4 de noviembre de 1234.'),
+  bretonSuccession: source('Encyclopaedia Britannica · War of the Breton Succession', 'https://www.britannica.com/event/War-of-the-Breton-Succession', 'Guerra de 1341–1364 entre Juan de Montfort, apoyado por Eduardo III, y Carlos de Blois, apoyado por Felipe VI; termina con la victoria de Montfort y sus aliados ingleses en 1364.'),
+  bretonHomage1341: source('Camden Fourth Series · Some documents relating to the disputed succession to the duchy of Brittany, 1341', 'https://www.cambridge.org/core/journals/camden-fourth-series/article/i-some-documents-relating-to-the-disputed-succession-to-the-duchy-of-brittany-1341/6433ECAD827403B851586B90F576A15C', 'Documentos del pleito sucesorio de 1341 y de la alianza de Juan de Montfort con Eduardo III, a quien reconoce como rey de Francia.'),
   brittanyAngevin: source('J. A. Everard · Brittany and the Angevins: Province and Empire 1158–1203 (Cambridge University Press, 2000)', 'https://www.cambridge.org/core/books/brittany-and-the-angevins/introduction/A954BB7431A06D787E909EBE351F0037', 'Enrique II incorpora el ducado al «imperio angevino» y lo concede a su hijo Godofredo; capítulos sobre el gobierno de Enrique II, el duque Godofredo (1166–1186) y el final de la Bretaña angevina (1186–1203).'),
 };
 
@@ -118,6 +122,19 @@ export const TRIBUTARY_RELATIONS = Object.freeze([
   {id: 'brittany-angevin', subject: 'Bretaña', overlord: 'Normandía', overlordLabel: 'los reyes angevinos de Inglaterra', type: 'feudo',
     periods: [[1166, 1195], [1200, 1201]], sources: [sources.brittany, sources.brittanyAngevin],
     note: 'El ducado entra en el «imperio angevino»: Enrique II lo gobierna como guardián de la duquesa Constanza desde 1166 y lo concede a su hijo Godofredo. Sigue dentro del reino de Francia. Se excluyen 1196–1199, cuando Constanza y Arturo se apoyan en Felipe II frente a Ricardo, y desde 1202, cuando Arturo rinde homenaje directamente al rey de Francia.'},
+  // 6.3.10: Pedro Mauclerc, baile del ducado por su hijo, rinde homenaje a Enrique III.
+  {id: 'brittany-mauclerc', subject: 'Bretaña', overlord: 'Inglaterra', overlordLabel: 'Enrique III de Inglaterra', type: 'feudo',
+    periods: [[1229, 1234]], sources: [sources.mauclerc, sources.mauclercSubmission],
+    note: 'Pedro Mauclerc, que gobierna Bretaña por su hijo Juan, rinde homenaje a Enrique III de Inglaterra en 1229 y recupera el condado de Richmond. Sigue dentro del reino de Francia; la relación termina con su sumisión a Luis IX en noviembre de 1234.'},
+  // 6.3.10: in the Breton succession war the Montfort party holds the duchy as
+  // a fief of Edward III, whom it recognises as king of France; the Blois party
+  // stays the French king's vassal, so the two sides can be told apart. Only the
+  // western places held by the Montfortists; Brest is an English garrison.
+  {id: 'brittany-montfort', subject: 'Bretaña', subjectLabel: 'Bretaña · partido de Montfort', subjectTerritory: 'Bretaña', subjectPeople: ['JOHNMONTPRET', 'JOHN4BRET'],
+    overlord: 'Inglaterra', overlordLabel: 'Eduardo III, como pretendiente a la corona de Francia', type: 'feudo',
+    ids: ['St_Pol_de_Leon', 'Le_Faou', 'Chateaulin', 'Carhaix', 'Quimperle', 'Hennebont', 'Vannes', 'Ploermel'],
+    periods: [[1342, 1364]], sources: [sources.bretonSuccession, sources.bretonHomage1341],
+    note: 'Guerra de sucesión de Bretaña. Juan de Montfort reconoce a Eduardo III como rey de Francia y le rinde homenaje por el ducado (1345); la intervención inglesa empieza en 1342 y su hijo Juan IV crece bajo protección inglesa. Se marcan las plazas occidentales del partido de Montfort (Léon, el Vannetais, Hennebont, Quimperlé, Ploërmel); Carlos de Blois conserva el este, Penthièvre y Quimper como vasallo de Felipe VI. Contorno aproximado de un frente cambiante; termina con la victoria de Auray (1364).'},
   {id: 'menorca-mallorca-capdepera', subject: 'Emirato de Menorca', overlord: 'Mallorca',
     periods: [[1231, 1286]], sources: [sources.menorca],
     note: 'Vínculo tributario establecido por Jaime I en Capdepera, dentro de la monarquía mallorquina y sus sucesores efectivos. Menorca conserva gobierno musulmán; la conquista de 1287 pone fin a esta relación. El tributo no acredita una administración cristiana directa.'},
@@ -145,8 +162,9 @@ export function tributaryLayerRelation(name,year,relations=TRIBUTARY_RELATIONS,l
 export function subjectRulers(relation, year, people) {
   if (!relation || !Number.isInteger(year) || !people) return [];
   const subject = territorialIdentity(relation.subject);
-  return people.filter(person => (!relation.subjectPeople||relation.subjectPeople.includes(person.id)) && gobiernosDe(person).some(g => (relation.subjectPeople?g.territorio==='Países Bajos':territorialIdentity(g.territorio) === subject) && g.desde <= year && year <= g.hasta
-    && gobiernoEfectivo(g,year) && !['regencia', 'gobierno delegado', 'titular', 'pretensión'].includes(g.condicion) && !g.ambito));
+  return people.filter(person => (!relation.subjectPeople||relation.subjectPeople.includes(person.id)) && gobiernosDe(person).some(g => (relation.subjectPeople?g.territorio===(relation.subjectTerritory||'Países Bajos'):territorialIdentity(g.territorio) === subject) && g.desde <= year && year <= g.hasta
+    // A relation that names its subjects (the Montfort party) admits their rival title.
+    && (gobiernoEfectivo(g,year) || relation.subjectPeople && g.condicion === 'rival') && !['regencia', 'gobierno delegado', 'titular', 'pretensión'].includes(g.condicion) && !g.ambito));
 }
 
 export function tributaryEntriesFor(person, year, data, ownEntries = [], relations = TRIBUTARY_RELATIONS) {

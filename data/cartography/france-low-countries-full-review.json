@@ -2069,6 +2069,11 @@
       "url": "https://dutchrevolt.library.universiteitleiden.nl/nederlands/bronnen/dutch_bronnen_1598-05-06-a-fra/",
       "locator": "Título, preámbulo y artículos 1–4: cesión de los Países Bajos y del condado de Borgoña a Isabel y Alberto, con sucesión conjunta y reversión si no hay descendencia.",
       "locatorEn": "Title, preamble and articles 1–4: cession of the Netherlands and County of Burgundy to Isabella and Albert, with joint succession and reversion in the absence of descendants."
+    },
+    "brest-english": {
+      "title": "Michael Jones · L’administration de la garnison anglo-bretonne de Brest, 1375–1377 (Revue du Nord 446, 2023, pp. 249–261)",
+      "url": "https://shs.cairn.info/revue-du-nord-2023-2-page-249?lang=fr",
+      "locator": "Resumen: los ingleses ocupan el castillo de Brest casi sin interrupción de 1342 a 1397, por su posición estratégica en el extremo occidental del ducado."
     }
   },
   "assignments": [
@@ -3220,7 +3225,6 @@
       ],
       "ids": [
         "Blain",
-        "Brest",
         "Carhaix",
         "Chateaubriant",
         "Chateaulin",
@@ -3257,6 +3261,67 @@
       "limitedCore": false,
       "name": "Bretaña · 1200–1531 · revisión Francia 47",
       "scopeLabel": "Bretaña · 1200–1531"
+    },
+    {
+      "from": 1200,
+      "through": 1341,
+      "identity": "Bretaña",
+      "governmentTerritories": [
+        "Bretaña"
+      ],
+      "ids": [
+        "Brest"
+      ],
+      "sourceKeys": [
+        "crown",
+        "fr1328",
+        "fr1453"
+      ],
+      "note": "Brest dentro del ducado de Bretaña antes de la guarnición inglesa de 1342.",
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "name": "Brest · 1200–1341 · revisión Francia 1100",
+      "scopeLabel": "Brest · 1200–1341"
+    },
+    {
+      "from": 1342,
+      "through": 1397,
+      "identity": "Bretaña",
+      "governmentTerritories": [
+        "Inglaterra"
+      ],
+      "ids": [
+        "Brest"
+      ],
+      "sourceKeys": [
+        "brest-english"
+      ],
+      "note": "Castillo y plaza de Brest en poder inglés de 1342 a 1397: primero como guarnición de Eduardo III en apoyo del partido de Montfort, arrendada formalmente a Ricardo II en 1378 y devuelta a Juan IV en 1397. No toda la Bretaña occidental.",
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "name": "Brest · 1342–1397 · revisión Francia 1101",
+      "scopeLabel": "Brest · 1342–1397"
+    },
+    {
+      "from": 1398,
+      "through": 1531,
+      "identity": "Bretaña",
+      "governmentTerritories": [
+        "Bretaña"
+      ],
+      "ids": [
+        "Brest"
+      ],
+      "sourceKeys": [
+        "crown",
+        "fr1328",
+        "fr1453"
+      ],
+      "note": "Brest devuelta al duque Juan IV en 1397; vuelve al ducado hasta la unión de 1532.",
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "name": "Brest · 1398–1531 · revisión Francia 1102",
+      "scopeLabel": "Brest · 1398–1531"
     },
     {
       "from": 1532,

@@ -34,6 +34,7 @@ compilar, empieza por el [README del proyecto](../README.md).
 
 ## Resultados de revisión
 
+- [6.3.10: Bretaña y la corona inglesa](releases/6.3.10.md).
 - [6.3.9: colores de los territorios con dueño en el nombre](releases/6.3.9.md).
 - [6.3.8: columna papal, dependencias y nombres territoriales](reviews/6.3.8-review.md).
 - [6.3.7: revisión del mapa caso por caso, español e inglés](reviews/6.3.7-map-review.md).
