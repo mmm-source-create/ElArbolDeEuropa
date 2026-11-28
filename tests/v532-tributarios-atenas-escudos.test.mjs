@@ -54,7 +54,8 @@ test('la Bretaña angevina es un feudo de los reyes de Inglaterra entre 1166 y 1
   assert.equal(relationAt(1198, 'Rennes'), null);
   assert.equal(relationAt(1201, 'Rennes'), 'brittany-angevin');
   assert.equal(relationAt(1210, 'Rennes'), null);
-  assert.equal(tributaryLayerRelation('Bretaña · 1200–1531 · revisión Francia 47', 1350), null);
+  // 6.3.10: en 1350 solo las plazas del partido de Montfort son feudo de Eduardo III.
+  assert.equal(tributaryLayerRelation('Bretaña · 1200–1531 · revisión Francia 47', 1350, undefined, 'Rennes'), null);
   const henry = mapAuthoritiesForPerson(person('HENRY2ING'), 1170, data, {includeDependencies: true});
   const brittany = henry.find(e => e.territory === 'Bretaña');
   assert.equal(brittany?.kind, 'fief');
