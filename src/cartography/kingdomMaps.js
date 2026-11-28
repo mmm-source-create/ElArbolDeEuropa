@@ -315,6 +315,8 @@ export const REINO_COLOR = {
   Mallorca: '#a34b43',
   Portugal: '#298e47',
   Francia: '#295D8E',
+  // 6.3.9: the Republic is France under another government, not a new state.
+  'República francesa': '#295D8E',
   Inglaterra: '#7A4F3B',
   // A related but distinct swatch marks the kingdom created in 1707.
   'Gran Bretaña': GREAT_BRITAIN_COLOR,

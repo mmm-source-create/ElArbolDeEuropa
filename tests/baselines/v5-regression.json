@@ -8716,7 +8716,7 @@
         "locations": 7647,
         "mosaic": "547396785edc140eac7def025ab9b9aae5b1808de29cfc10500e2c8bba72a688",
         "overlaps": 42,
-        "personal": "77064c6d6d86e22ab0bb246bd6d7ec83d11e7e34c0a20d3f5eee022ab44f6eaf"
+        "personal": "65ace421b045eba41757ea2c8775b1e2f958cd58a0b88b2060c8107855a9e983"
       },
       "1794": {
         "authorities": 70,
@@ -8724,7 +8724,7 @@
         "locations": 7647,
         "mosaic": "ac7cfa0fc0b3932b4f48102598d14828e9e9734f6ede9042747cde27a08d814a",
         "overlaps": 19,
-        "personal": "c7cb81b6be338c1d4721d440cf2bb866d7a7d059edb4d4609c5492bd69082eba"
+        "personal": "853eec72fac5fd817afb2fdd520750a01486b5f31625dd3c02db49b9eb570145"
       },
       "1795": {
         "authorities": 66,
@@ -8732,7 +8732,7 @@
         "locations": 7647,
         "mosaic": "f0f55efaef48c8b7daf28edf2c909341835259b53d3675e2538ac0eb1899a8c0",
         "overlaps": 21,
-        "personal": "d99a53322edd813ca49afeab86bf05a7c880f43512b95a26b83ca691dd536777"
+        "personal": "f9c766119d10b366fca85dcae28e078921a1b100c5ddd1fa0b4d21c83d3d5c8f"
       },
       "1796": {
         "authorities": 70,
@@ -8740,7 +8740,7 @@
         "locations": 7647,
         "mosaic": "bb5002747e6e0aa08a1a8230f334fc096372b614fc76a981c91198db3c0fce45",
         "overlaps": 30,
-        "personal": "9c02c7ea9950ffa9bd58e68e377161f4a0c47ea7083aa1489c745b9b97250cdc"
+        "personal": "a8e29a1152bf435422f1020c4f684f7b5a54766e72c2ef3fbf490e6ac743c783"
       },
       "1797": {
         "authorities": 70,
@@ -8748,7 +8748,7 @@
         "locations": 7647,
         "mosaic": "c0cf3a2e1cca322d2044755df4543430a6ba5a1041003e2acff28ab9c2eab5d8",
         "overlaps": 21,
-        "personal": "3cdafdc5e3ac8c7ed0aaaae96a08c759a8de18f8fd0bddf2897fb446dd3bd20f"
+        "personal": "17d2e56debfe5eb9a22e800ad9c76f00dd63eb32b5959a3286c0d3a929b816a0"
       },
       "1798": {
         "authorities": 66,
@@ -8756,7 +8756,7 @@
         "locations": 7647,
         "mosaic": "5d5de9b0eaa2e89ac3f6fb3f865d31991270f0c88addf892c03bd15fae0c9f54",
         "overlaps": 21,
-        "personal": "c07ac2b12581aa5af015e080ff891e5bef64ea33760db7923a4bfd81f9ba3063"
+        "personal": "bd4eb395170ae049675dc8e52407c2c842c5a081353b38af196536d61147a31a"
       },
       "1799": {
         "authorities": 71,
@@ -8764,7 +8764,7 @@
         "locations": 7647,
         "mosaic": "e4b38f7a71af44e208746e8ac62bd9fa66cfd623d3572269e1df5e67d8dcb38b",
         "overlaps": 90,
-        "personal": "1ab1c458d2470b03d2aebfbae5ba414b3e9aa36e2cb0b26c61b119cf94cd8741"
+        "personal": "4054a80459ad0c964eca53093c4aa2aec3a7eb6aaacee4c07da2306ad0d684e1"
       },
       "1800": {
         "authorities": 63,
@@ -8772,7 +8772,7 @@
         "locations": 7647,
         "mosaic": "d3ff2e13deeb08bfe5f4682ea12fd3298736210ff6254880253889508cb95fc2",
         "overlaps": 19,
-        "personal": "2b99836e4c588ca03bc1a88d6594d630eaee1b999891068371e214eeea83bb6b"
+        "personal": "29b1c6dbc0b53da97584dd4b93ad1ec053a8b3bdc526da65d89902e1c60d5ed6"
       }
     }
   },
@@ -28957,6 +28957,6 @@
     ],
     "tree": "4905d66ecf1c527ad9d98e6e2b48a4208edd61a92b8394330e0f7f561a0b0cfd"
   },
-  "reason": "6.3.8: papal institutional column with preserved genealogy; thirteen sourced offices and one accession; dated Spanish archducal dependency and Lingen coverage; documented map colours and fiefs. Preserve all published paths and SVG geometry.",
+  "reason": "6.3.9: colores de territorios con dueño en el nombre",
   "schema": 1
 }

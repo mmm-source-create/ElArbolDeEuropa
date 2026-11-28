@@ -65,6 +65,15 @@ export function protagonistsAt(people,year,stories=[],events=[]) {
   .map(e=>({...e,reasons:[...e.reasons],stories:[...e.stories.values()]}));
 }
 
+// Phases whose name states the state that held them.
+export const OWNED_TERRITORIES=Object.freeze({
+ 'Alta Lusacia bajo Brandeburgo':'Brandeburgo','Baja Lusacia bajo Brandeburgo':'Brandeburgo',
+ 'Dalmacia veneciana':'Venecia','Morea veneciana · núcleos':'Venecia','Dalmacia austríaca':'Austria',
+ 'Señorío de Jever bajo Rusia':'Rusia','Ocupación francesa de Egipto':'Francia','Estonia danesa':'Dinamarca',
+ // Transylvania is a Habsburg province from Karlowitz (1699): its frontier cells too.
+ Transilvania:{owner:'Austria',from:1699},
+});
+
 const POLITY_GROUPS=new Set(['herencia-borgonona','paises-bajos','monarquia-hispanica-exterior','monarquia-austriaca-exterior','dinamarca-noruega-exterior','austria-interior-exterior']);
 
 // Keep the laboratory's researched geometry and precedence exactly intact.
@@ -92,6 +101,21 @@ export function europeMosaicAt(data,year,people) {
  const netherlandsGroups=[...new Map([...routes.values()].flat().filter(g=>g.kind==='sovereign'&&netherlandsAnchors.has(g.territory))
   .map(g=>[`${g.id}|${g.color}`,g])).values()];
  const netherlandsPolity=netherlandsGroups.length===1?netherlandsGroups[0]:null;
+ // 6.3.9: a phase named after its owner (Dalmacia veneciana, Lusacia bajo
+ // Brandeburgo) belongs to that state even in years when the base records no
+ // holder of the phase itself: it takes the owner's colour, never a palette tint.
+ const ownerColors=new Map();
+ for(const group of [...routes.values()].flat())if(group.kind==='sovereign'){
+  if(!ownerColors.has(group.territory))ownerColors.set(group.territory,new Set());
+  ownerColors.get(group.territory).add(group.color);
+ }
+ const ownerColor=identity=>{
+  const entry=OWNED_TERRITORIES[identity];
+  const owner=typeof entry==='string'?entry:entry&&year>=entry.from?entry.owner:null;
+  if(!owner)return null;
+  const colors=ownerColors.get(owner);
+  return colors?.size===1?[...colors][0]:REINO_COLOR[owner]||null;
+ };
  const layers=mosaic.layers.map(layer=>{
   const candidates=(layer.memberNames||[layer.name]).flatMap(n=>routes.get(n)||[]);
   const unique=[...new Map(candidates.map(g=>[`${g.id}|${g.personId}|${g.kind}`,g])).values()];
@@ -114,9 +138,10 @@ export function europeMosaicAt(data,year,people) {
   }
   const identity=territorialIdentity(layer.name);
   const republic=names.some(n=>franceLowCountriesPoliticalKeys(n,year).includes('Provincias Unidas'));
-  const baseColor=layer.politicalColorGroup ? layer.mosaicColor : datedTerritoryColor(identity,year) || layer.mosaicColor;
-  return {...layer,mosaicColor:shared?.color || REINO_COLOR[identity] || layer.mosaicColor,
-   crownRelation:aragon.values().next().value||crown.values().next().value||null,english,crown,aragon,tributary,tributaryCandidates,phasesById,republic,politicalLabel:shared?.label || layer.displayName || layer.name,candidates,baseColor};
+  const owned=ownerColor(identity);
+  const baseColor=owned || (layer.politicalColorGroup ? layer.mosaicColor : datedTerritoryColor(identity,year) || layer.mosaicColor);
+  return {...layer,mosaicColor:shared?.color || owned || REINO_COLOR[identity] || layer.mosaicColor,
+   crownRelation:aragon.values().next().value||crown.values().next().value||null,english,crown,aragon,tributary,tributaryCandidates,phasesById,republic,politicalLabel:shared?.label || layer.displayName || layer.name,candidates,baseColor,ownerColor:owned};
  });
  const byLocation=new Map();
  for(const layer of layers)for(const id of layer.ids){
@@ -158,7 +183,7 @@ export function europeMosaicAt(data,year,people) {
   // relation tints keep their own families.
   // Curated colours (kingdom table, map constants, political groups) are kept;
   // only colours from the regional tables and the automatic series are muted.
-  const curated=CURATED_COLORS.has(String(color).toLowerCase())||Boolean(institution)||Boolean(confederation)||Boolean(polity)||(unanimous&&color===applicable[0].color);
+  const curated=CURATED_COLORS.has(String(color).toLowerCase())||Boolean(institution)||Boolean(confederation)||Boolean(polity)||(unanimous&&color===applicable[0].color)||color===layer.ownerColor;
   const harmonized=curated?color:harmonizeMapColor(color);
   const reviewed=tributaryRelation||crownRelation||englishCrown||layer.republic||confederation||institution?color:COLOR_612[String(harmonized).toLowerCase()]||harmonized;
   byLocation.get(id).push({...layer,displayName:institution?.label||layer.displayName,institution,confederation,crownRelation,tributaryRelation,englishCrown,mosaicColor:reviewed,politicalLabel,politicalGroup});
