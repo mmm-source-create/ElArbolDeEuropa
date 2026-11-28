@@ -31,6 +31,7 @@ const HOLDER_TERRITORIES = Object.freeze({
   'Administración danesa de Bremen-Verden':[{territory:'Dinamarca'}],
   'Señorío de Rostock bajo Dinamarca':[{territory:'Dinamarca'}],
   'Prusia Real':[{territory:'Polonia'}],
+  'Señorío de Jever bajo Rusia':[{territory:'Rusia'}],
   // The genealogical base records the dukes of Schwerin under «Mecklemburgo».
   'Mecklemburgo-Schwerin':[{territory:'Mecklemburgo'}],
 });
