@@ -34,7 +34,7 @@ const substitute = (destination, params) => destination.replace(/:([A-Za-z]\w*)\
 export function resolveHostingRoute(url) {
   for (const rule of redirects) {
     const params = match(rule, url);
-    if (params) return {redirect: substitute(rule.destination, params), status: rule.permanent ? 308 : 307};
+    if (params) return {redirect: substitute(rule.destination, params), status: rule.statusCode || (rule.permanent ? 308 : 307)};
   }
   for (const rule of rewrites) {
     const params = match(rule, url);

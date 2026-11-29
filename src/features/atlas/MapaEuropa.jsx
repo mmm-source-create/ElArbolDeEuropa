@@ -1,4 +1,4 @@
-import {mosaicAuthorityKind} from '../../cartography/mosaicAuthorityKind.js';
+import {mosaicCellAuthorityKind,mosaicCellColors} from '../../cartography/mosaicAuthorityKind.js';
 import {renderImperialOverlay} from '../../cartography/imperialOverlay.js';
 import {IMPERIAL_FRAME_RANGE} from '../../cartography/imperialFrame.js';
 import {MAP_READING_GUIDE} from '../../content/mapReadingGuide.js';
@@ -280,10 +280,10 @@ export function MapaEuropa({ seleccion, anioGlobal = null, onSelectTerritorio, o
       if (panorama && mosaic) {
         for(const [id,layers] of mosaic.byLocation) {
           const target=buscarElemento(id);if(!target)continue;
-          const colors=[...new Set(layers.map(layer=>layer.mosaicColor))];
+          const colors=mosaicCellColors(id,layers);
           const scopes=layers.flatMap(layer=>(layer.scopes||[]).filter(scope=>scope.ids.includes(id)));
           const disputed=scopes.some(s=>/disput|ocupaci/i.test(s.condition||''));
-          const fill=authorityFill(svg,colors,mosaicAuthorityKind(layers,disputed));
+          const fill=authorityFill(svg,colors,mosaicCellAuthorityKind(id,layers,disputed));
           target.style.setProperty('fill',fill,'important');target.style.setProperty('stroke',colors[0],'important');
           pintadosRef.current.add(id);
         }

@@ -144,7 +144,7 @@ export const TRIBUTARY_RELATIONS = Object.freeze([
 // territorial identity. The panorama paints the subject in a tint of its
 // overlord with the dependency pattern.
 // A relation may name the subject's other regional identities as aliases.
-const coversSubject = (relation, identity) => relation.subject === identity || Boolean(relation.aliases?.includes(identity));
+const coversSubject = (relation, identity) => territorialIdentity(relation.subject) === identity || Boolean(relation.aliases?.some(alias=>territorialIdentity(alias)===identity));
 const coversLayer=(r,name,year=null)=>r.scope==='archducal-1598'?archducalPhaseMatches(name,year):coversSubject(r,territorialIdentity(name));
 export const dependencyKind=r=>r.type==='dependencia'?'dependency':r.type==='feudo'?'fief':'tributary';
 export const relationCoversLocation=(relation,id)=>!relation.ids||relation.ids.includes(id);

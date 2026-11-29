@@ -1,0 +1,2105 @@
+{
+  "SIMON2LORENA": {
+    "id": "SIMON2LORENA",
+    "nombre": "Simón II de Lorena",
+    "dinastia": "Lorena",
+    "reinos": [
+      "Lorena"
+    ],
+    "titulo": "Duque",
+    "nac": 1140,
+    "muer": 1206,
+    "aliases": [
+      "Simon II of Lorraine"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Lorena",
+        "desde": 1176,
+        "hasta": 1205,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      }
+    ],
+    "nacAprox": true
+  },
+  "FERRY1LORENA": {
+    "id": "FERRY1LORENA",
+    "nombre": "Federico I de Lorena",
+    "dinastia": "Lorena",
+    "reinos": [
+      "Lorena"
+    ],
+    "titulo": "Duque",
+    "muer": 1206,
+    "aliases": [
+      "Frederick I of Lorraine"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Lorena",
+        "desde": 1205,
+        "hasta": 1206,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "rival",
+        "nota": "La atribución de la dignidad ducal a Federico I en 1205–1206 varía entre genealogías; el gobierno de Federico II suele comenzar en 1205."
+      }
+    ],
+    "muerAprox": true,
+    "documentacion": {
+      "notas": [
+        {
+          "campo": "Fechas",
+          "texto": "La atribución de la dignidad ducal a Federico I en 1205–1206 varía entre genealogías; el gobierno de Federico II suele comenzar en 1205.",
+          "estado": "aclaracion"
+        }
+      ]
+    }
+  },
+  "FERRY2LORENA": {
+    "id": "FERRY2LORENA",
+    "nombre": "Federico II de Lorena",
+    "dinastia": "Lorena",
+    "reinos": [
+      "Lorena"
+    ],
+    "titulo": "Duque",
+    "muer": 1213,
+    "aliases": [
+      "Frederick II of Lorraine"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Lorena",
+        "desde": 1205,
+        "hasta": 1213,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      }
+    ],
+    "padre": "FERRY1LORENA"
+  },
+  "TEOBALDO1LORENA": {
+    "id": "TEOBALDO1LORENA",
+    "nombre": "Teobaldo I de Lorena",
+    "dinastia": "Lorena",
+    "reinos": [
+      "Lorena"
+    ],
+    "titulo": "Duque",
+    "muer": 1220,
+    "aliases": [
+      "Theobald I of Lorraine"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Lorena",
+        "desde": 1213,
+        "hasta": 1220,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      }
+    ],
+    "padre": "FERRY2LORENA"
+  },
+  "MATEO2LORENA": {
+    "id": "MATEO2LORENA",
+    "nombre": "Mateo II de Lorena",
+    "dinastia": "Lorena",
+    "reinos": [
+      "Lorena"
+    ],
+    "titulo": "Duque",
+    "nac": 1193,
+    "muer": 1251,
+    "aliases": [
+      "Matthias II of Lorraine"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Lorena",
+        "desde": 1220,
+        "hasta": 1251,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      }
+    ],
+    "padre": "FERRY2LORENA",
+    "nacAprox": true
+  },
+  "FERRY3LORENA": {
+    "id": "FERRY3LORENA",
+    "nombre": "Federico III de Lorena",
+    "dinastia": "Lorena",
+    "reinos": [
+      "Lorena"
+    ],
+    "titulo": "Duque",
+    "nac": 1240,
+    "muer": 1303,
+    "aliases": [
+      "Frederick III of Lorraine"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Lorena",
+        "desde": 1251,
+        "hasta": 1303,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      }
+    ],
+    "padre": "MATEO2LORENA"
+  },
+  "TEOBALDO2LORENA": {
+    "id": "TEOBALDO2LORENA",
+    "nombre": "Teobaldo II de Lorena",
+    "dinastia": "Lorena",
+    "reinos": [
+      "Lorena"
+    ],
+    "titulo": "Duque",
+    "nac": 1263,
+    "muer": 1312,
+    "aliases": [
+      "Theobald II of Lorraine"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Lorena",
+        "desde": 1303,
+        "hasta": 1312,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      }
+    ],
+    "padre": "FERRY3LORENA"
+  },
+  "FERRY4LORENA": {
+    "id": "FERRY4LORENA",
+    "nombre": "Federico IV de Lorena",
+    "dinastia": "Lorena",
+    "reinos": [
+      "Lorena"
+    ],
+    "titulo": "Duque",
+    "nac": 1282,
+    "muer": 1329,
+    "aliases": [
+      "Frederick IV of Lorraine"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Lorena",
+        "desde": 1312,
+        "hasta": 1329,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      }
+    ],
+    "padre": "TEOBALDO2LORENA"
+  },
+  "RODOLFOLORENA": {
+    "id": "RODOLFOLORENA",
+    "nombre": "Rodolfo de Lorena",
+    "dinastia": "Lorena",
+    "reinos": [
+      "Lorena"
+    ],
+    "titulo": "Duque",
+    "nac": 1320,
+    "muer": 1346,
+    "aliases": [
+      "Rudolph of Lorraine"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Lorena",
+        "desde": 1329,
+        "hasta": 1346,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      }
+    ],
+    "padre": "FERRY4LORENA",
+    "nacAprox": true
+  },
+  "JUAN1LORENA": {
+    "id": "JUAN1LORENA",
+    "nombre": "Juan I de Lorena",
+    "dinastia": "Lorena",
+    "reinos": [
+      "Lorena"
+    ],
+    "titulo": "Duque",
+    "nac": 1346,
+    "muer": 1390,
+    "aliases": [
+      "John I of Lorraine"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Lorena",
+        "desde": 1346,
+        "hasta": 1390,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      }
+    ],
+    "padre": "RODOLFOLORENA"
+  },
+  "CARLOS2LORENA": {
+    "id": "CARLOS2LORENA",
+    "nombre": "Carlos II de Lorena",
+    "dinastia": "Lorena",
+    "reinos": [
+      "Lorena"
+    ],
+    "titulo": "Duque",
+    "nac": 1364,
+    "muer": 1431,
+    "aliases": [
+      "Charles II of Lorraine"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Lorena",
+        "desde": 1390,
+        "hasta": 1431,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      }
+    ],
+    "padre": "JUAN1LORENA",
+    "nacAprox": true
+  },
+  "JUAN2LORENA": {
+    "id": "JUAN2LORENA",
+    "nombre": "Juan II de Lorena",
+    "dinastia": "Valois-Anjou",
+    "reinos": [
+      "Lorena"
+    ],
+    "titulo": "Duque",
+    "nac": 1424,
+    "muer": 1470,
+    "aliases": [
+      "John II of Lorraine"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Lorena",
+        "desde": 1453,
+        "hasta": 1470,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      }
+    ],
+    "padre": "RENATOANJOU",
+    "madre": "ISABLORENA",
+    "nacAprox": true,
+    "documentacion": {
+      "notas": [
+        {
+          "campo": "Fechas",
+          "texto": "Deutsche Biographie fecha su nacimiento en 1424; algunos catálogos de medallas utilizan 1426. Se conserva 1424 como aproximación.",
+          "estado": "aclaracion"
+        }
+      ]
+    }
+  },
+  "NICOLASLORENA": {
+    "id": "NICOLASLORENA",
+    "nombre": "Nicolás de Lorena",
+    "dinastia": "Valois-Anjou",
+    "reinos": [
+      "Lorena"
+    ],
+    "titulo": "Duque",
+    "nac": 1448,
+    "muer": 1473,
+    "aliases": [
+      "Nicholas of Lorraine"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Lorena",
+        "desde": 1470,
+        "hasta": 1473,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      }
+    ],
+    "padre": "JUAN2LORENA"
+  },
+  "YOLANDAANJOUBAR": {
+    "id": "YOLANDAANJOUBAR",
+    "nombre": "Yolanda de Anjou",
+    "dinastia": "Valois-Anjou",
+    "reinos": [
+      "Lorena",
+      "Bar"
+    ],
+    "titulo": "Heredera de Lorena y Bar",
+    "nac": 1428,
+    "muer": 1483,
+    "aliases": [
+      "Yolande of Anjou"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Lorena",
+        "desde": 1473,
+        "hasta": 1473,
+        "titulo": "Duquesa",
+        "clase": "ducado",
+        "condicion": "titular",
+        "nota": "Transmitió los derechos de sucesión a su hijo Renato II en 1473."
+      },
+      {
+        "territorio": "Bar",
+        "desde": 1480,
+        "hasta": 1480,
+        "titulo": "Duquesa",
+        "clase": "ducado",
+        "condicion": "titular",
+        "nota": "Transmisión de la herencia de Renato de Anjou a la línea de su hijo Renato II."
+      }
+    ],
+    "padre": "RENATOANJOU",
+    "madre": "ISABLORENA",
+    "muerAprox": true,
+    "documentacion": {
+      "notas": [
+        {
+          "campo": "Fechas",
+          "texto": "Las cronologías publicadas sitúan su muerte en 1483 o 1484; Medieval Lands utiliza el 23 de febrero de 1484.",
+          "estado": "aclaracion"
+        }
+      ]
+    }
+  },
+  "RENATO2LORENA": {
+    "id": "RENATO2LORENA",
+    "nombre": "Renato II de Lorena",
+    "dinastia": "Lorena",
+    "reinos": [
+      "Lorena"
+    ],
+    "titulo": "Duque",
+    "nac": 1451,
+    "muer": 1508,
+    "aliases": [
+      "René II of Lorraine"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Lorena",
+        "desde": 1473,
+        "hasta": 1508,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      }
+    ],
+    "madre": "YOLANDAANJOUBAR"
+  },
+  "ANTONIOLORENA": {
+    "id": "ANTONIOLORENA",
+    "nombre": "Antonio de Lorena",
+    "dinastia": "Lorena",
+    "reinos": [
+      "Lorena"
+    ],
+    "titulo": "Duque",
+    "nac": 1489,
+    "muer": 1544,
+    "aliases": [
+      "Antoine of Lorraine"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Lorena",
+        "desde": 1508,
+        "hasta": 1544,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      }
+    ],
+    "padre": "RENATO2LORENA"
+  },
+  "ENRIQUE2LORENA": {
+    "id": "ENRIQUE2LORENA",
+    "nombre": "Enrique II de Lorena",
+    "dinastia": "Lorena",
+    "reinos": [
+      "Lorena"
+    ],
+    "titulo": "Duque",
+    "nac": 1563,
+    "muer": 1624,
+    "aliases": [
+      "Henry II of Lorraine"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Lorena",
+        "desde": 1608,
+        "hasta": 1624,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      }
+    ],
+    "padre": "CARLOS3LOR",
+    "madre": "CLAUDEFRALOR"
+  },
+  "FRANCISCO2LORENA": {
+    "id": "FRANCISCO2LORENA",
+    "nombre": "Francisco II de Lorena",
+    "dinastia": "Lorena",
+    "reinos": [
+      "Lorena"
+    ],
+    "titulo": "Duque",
+    "nac": 1572,
+    "muer": 1632,
+    "aliases": [
+      "Francis II of Lorraine"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Lorena",
+        "desde": 1625,
+        "hasta": 1625,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      }
+    ],
+    "padre": "CARLOS3LOR",
+    "madre": "CLAUDEFRALOR"
+  },
+  "NICOLALORENA": {
+    "id": "NICOLALORENA",
+    "nombre": "Nicolasa de Lorena",
+    "dinastia": "Lorena",
+    "reinos": [
+      "Lorena"
+    ],
+    "titulo": "Duquesa",
+    "nac": 1608,
+    "muer": 1657,
+    "aliases": [
+      "Nicole of Lorraine"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Lorena",
+        "desde": 1624,
+        "hasta": 1625,
+        "titulo": "Duquesa",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      }
+    ],
+    "padre": "ENRIQUE2LORENA",
+    "conyuges": [
+      "CARLOS4LORENA"
+    ]
+  },
+  "CARLOS4LORENA": {
+    "id": "CARLOS4LORENA",
+    "nombre": "Carlos IV de Lorena",
+    "dinastia": "Lorena",
+    "reinos": [
+      "Lorena"
+    ],
+    "titulo": "Duque",
+    "nac": 1604,
+    "muer": 1675,
+    "aliases": [
+      "Charles IV of Lorraine"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Lorena",
+        "desde": 1624,
+        "hasta": 1633,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo",
+        "nota": "Gobierno por matrimonio desde 1624 y por derecho propio desde 1625; ocupación francesa desde 1633."
+      },
+      {
+        "territorio": "Lorena",
+        "desde": 1634,
+        "hasta": 1640,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "titular",
+        "nota": "Título conservado durante la ocupación francesa."
+      },
+      {
+        "territorio": "Lorena",
+        "desde": 1641,
+        "hasta": 1641,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Lorena",
+        "desde": 1642,
+        "hasta": 1660,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "titular",
+        "nota": "Título conservado durante la ocupación francesa."
+      },
+      {
+        "territorio": "Lorena",
+        "desde": 1661,
+        "hasta": 1670,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Lorena",
+        "desde": 1671,
+        "hasta": 1675,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "titular",
+        "nota": "Título conservado durante la ocupación francesa."
+      }
+    ],
+    "padre": "FRANCISCO2LORENA",
+    "conyuges": [
+      "NICOLALORENA"
+    ]
+  },
+  "NICOLASFRANLORENA": {
+    "id": "NICOLASFRANLORENA",
+    "nombre": "Nicolás Francisco de Lorena",
+    "dinastia": "Lorena",
+    "reinos": [
+      "Lorena"
+    ],
+    "titulo": "Duque",
+    "nac": 1609,
+    "muer": 1670,
+    "aliases": [
+      "Nicholas Francis of Lorraine"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Lorena",
+        "desde": 1634,
+        "hasta": 1634,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "titular",
+        "nota": "Dignidad ducal asumida en 1634 durante la ocupación francesa; sin control efectivo del territorio."
+      }
+    ],
+    "padre": "FRANCISCO2LORENA"
+  },
+  "NICCOLO3ESTE": {
+    "id": "NICCOLO3ESTE",
+    "nombre": "Nicolás III de Este",
+    "reinos": [
+      "Ferrara",
+      "Módena"
+    ],
+    "titulo": "Señor de Ferrara y Módena",
+    "nac": 1383,
+    "muer": 1441,
+    "aliases": [
+      "Niccolò III d’Este"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Ferrara",
+        "desde": 1393,
+        "hasta": 1441,
+        "titulo": "Señor",
+        "clase": "señorío",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Módena",
+        "desde": 1393,
+        "hasta": 1441,
+        "titulo": "Señor",
+        "clase": "señorío",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Este"
+  },
+  "LEONELLOESTE": {
+    "id": "LEONELLOESTE",
+    "nombre": "Leonello de Este",
+    "reinos": [
+      "Ferrara",
+      "Módena"
+    ],
+    "titulo": "Señor de Ferrara y Módena",
+    "nac": 1407,
+    "muer": 1450,
+    "aliases": [
+      "Leonello d’Este"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Ferrara",
+        "desde": 1441,
+        "hasta": 1450,
+        "titulo": "Señor",
+        "clase": "señorío",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Módena",
+        "desde": 1441,
+        "hasta": 1450,
+        "titulo": "Señor",
+        "clase": "señorío",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Este",
+    "padre": "NICCOLO3ESTE"
+  },
+  "BORSOESTE": {
+    "id": "BORSOESTE",
+    "nombre": "Borso de Este",
+    "reinos": [
+      "Módena",
+      "Ferrara"
+    ],
+    "titulo": "Duque de Módena y Ferrara",
+    "nac": 1413,
+    "muer": 1471,
+    "aliases": [
+      "Borso d’Este"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Módena",
+        "desde": 1450,
+        "hasta": 1451,
+        "titulo": "Señor",
+        "clase": "señorío",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Módena",
+        "desde": 1452,
+        "hasta": 1471,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Ferrara",
+        "desde": 1450,
+        "hasta": 1470,
+        "titulo": "Señor",
+        "clase": "señorío",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Ferrara",
+        "desde": 1471,
+        "hasta": 1471,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Este",
+    "padre": "NICCOLO3ESTE"
+  },
+  "RINALDO1ESTE": {
+    "id": "RINALDO1ESTE",
+    "nombre": "Reinaldo de Este",
+    "reinos": [
+      "Módena"
+    ],
+    "titulo": "Duque de Módena",
+    "nac": 1655,
+    "muer": 1737,
+    "aliases": [
+      "Rinaldo d’Este"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Módena",
+        "desde": 1694,
+        "hasta": 1737,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Este",
+    "padre": "FRANCESCO1ESTE"
+  },
+  "FRANCESCO3ESTE": {
+    "id": "FRANCESCO3ESTE",
+    "nombre": "Francisco III de Este",
+    "reinos": [
+      "Módena"
+    ],
+    "titulo": "Duque de Módena",
+    "nac": 1698,
+    "muer": 1780,
+    "aliases": [
+      "Francesco III d’Este"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Módena",
+        "desde": 1737,
+        "hasta": 1780,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Este",
+    "padre": "RINALDO1ESTE"
+  },
+  "HERCULES3ESTE": {
+    "id": "HERCULES3ESTE",
+    "nombre": "Hércules III de Este",
+    "reinos": [
+      "Módena"
+    ],
+    "titulo": "Duque de Módena",
+    "nac": 1727,
+    "muer": 1803,
+    "aliases": [
+      "Ercole III d’Este"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Módena",
+        "desde": 1780,
+        "hasta": 1796,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Módena",
+        "desde": 1797,
+        "hasta": 1803,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "titular",
+        "nota": "Título conservado tras la pérdida del gobierno ante el avance francés en 1796."
+      }
+    ],
+    "dinastia": "Este",
+    "padre": "FRANCESCO3ESTE"
+  },
+  "CARLOS1GONZAGANEVERS": {
+    "id": "CARLOS1GONZAGANEVERS",
+    "nombre": "Carlos I Gonzaga",
+    "reinos": [
+      "Mantua",
+      "Monferrato"
+    ],
+    "titulo": "Duque de Mantua y Monferrato",
+    "nac": 1580,
+    "muer": 1637,
+    "aliases": [
+      "Charles I Gonzaga"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Mantua",
+        "desde": 1627,
+        "hasta": 1637,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Monferrato",
+        "desde": 1627,
+        "hasta": 1637,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Gonzaga",
+    "padre": "LUDOVICOGONZAGANEVERS"
+  },
+  "LUDOVICOGONZAGANEVERS": {
+    "id": "LUDOVICOGONZAGANEVERS",
+    "nombre": "Luis Gonzaga de Nevers",
+    "reinos": [
+      "Nevers",
+      "Rethel",
+      "Mantua"
+    ],
+    "titulo": "Duque de Nevers",
+    "nac": 1539,
+    "muer": 1595,
+    "aliases": [
+      "Louis Gonzaga of Nevers"
+    ],
+    "gobiernos": [],
+    "dinastia": "Gonzaga",
+    "padre": "FED2GONZAGA",
+    "madre": "MARGPALEO"
+  },
+  "CARLORETHEL": {
+    "id": "CARLORETHEL",
+    "nombre": "Carlos Gonzaga de Rethel",
+    "reinos": [
+      "Rethel",
+      "Mantua"
+    ],
+    "titulo": "Duque de Rethel",
+    "nac": 1609,
+    "muer": 1631,
+    "aliases": [
+      "Charles Gonzaga of Rethel"
+    ],
+    "gobiernos": [],
+    "dinastia": "Gonzaga",
+    "padre": "CARLOS1GONZAGANEVERS",
+    "conyuges": [
+      "MARIAREGMANTUA"
+    ]
+  },
+  "MARIAREGMANTUA": {
+    "id": "MARIAREGMANTUA",
+    "nombre": "María Gonzaga",
+    "reinos": [
+      "Mantua",
+      "Monferrato"
+    ],
+    "titulo": "Regente de Mantua y Monferrato",
+    "nac": 1609,
+    "muer": 1660,
+    "aliases": [
+      "Maria Gonzaga"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Mantua",
+        "desde": 1637,
+        "hasta": 1647,
+        "titulo": "Regente",
+        "clase": "regencia",
+        "condicion": "regencia"
+      },
+      {
+        "territorio": "Monferrato",
+        "desde": 1637,
+        "hasta": 1647,
+        "titulo": "Regente",
+        "clase": "regencia",
+        "condicion": "regencia"
+      }
+    ],
+    "dinastia": "Gonzaga",
+    "padre": "FRANCESCO4GONZAGA",
+    "conyuges": [
+      "CARLORETHEL"
+    ]
+  },
+  "CARLOS2GONZAGANEVERS": {
+    "id": "CARLOS2GONZAGANEVERS",
+    "nombre": "Carlos II Gonzaga",
+    "reinos": [
+      "Mantua",
+      "Monferrato"
+    ],
+    "titulo": "Duque de Mantua y Monferrato",
+    "nac": 1629,
+    "muer": 1665,
+    "aliases": [
+      "Charles II Gonzaga"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Mantua",
+        "desde": 1637,
+        "hasta": 1665,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Monferrato",
+        "desde": 1637,
+        "hasta": 1665,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Gonzaga",
+    "padre": "CARLORETHEL",
+    "madre": "MARIAREGMANTUA"
+  },
+  "FERDINANDOCARLOGONZAGA": {
+    "id": "FERDINANDOCARLOGONZAGA",
+    "nombre": "Fernando Carlos Gonzaga",
+    "reinos": [
+      "Mantua",
+      "Monferrato"
+    ],
+    "titulo": "Duque de Mantua y Monferrato",
+    "nac": 1652,
+    "muer": 1708,
+    "aliases": [
+      "Ferdinando Carlo Gonzaga"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Mantua",
+        "desde": 1665,
+        "hasta": 1707,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Monferrato",
+        "desde": 1665,
+        "hasta": 1707,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Mantua",
+        "desde": 1708,
+        "hasta": 1708,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "titular",
+        "nota": "Pérdida del gobierno tras la ocupación imperial; desposesión de los feudos en 1708."
+      },
+      {
+        "territorio": "Monferrato",
+        "desde": 1708,
+        "hasta": 1708,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "titular",
+        "nota": "Pérdida del gobierno tras la ocupación imperial; desposesión de los feudos en 1708."
+      }
+    ],
+    "dinastia": "Gonzaga",
+    "padre": "CARLOS2GONZAGANEVERS"
+  },
+  "FERRANTEGONZAGA": {
+    "id": "FERRANTEGONZAGA",
+    "nombre": "Ferrante Gonzaga",
+    "reinos": [
+      "Guastalla",
+      "Milán",
+      "Trinacria"
+    ],
+    "titulo": "Conde de Guastalla / Gobernador de Milán",
+    "nac": 1507,
+    "muer": 1557,
+    "aliases": [
+      "Ferrante Gonzaga"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Guastalla",
+        "desde": 1539,
+        "hasta": 1557,
+        "titulo": "Conde",
+        "clase": "condado",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Milán",
+        "desde": 1546,
+        "hasta": 1554,
+        "titulo": "Gobernador",
+        "clase": "gobierno",
+        "condicion": "gobierno delegado",
+        "soberano": "CARLOS5"
+      },
+      {
+        "territorio": "Trinacria",
+        "desde": 1535,
+        "hasta": 1546,
+        "titulo": "Virrey",
+        "clase": "gobierno",
+        "condicion": "gobierno delegado",
+        "soberano": "CARLOS5"
+      }
+    ],
+    "dinastia": "Gonzaga",
+    "padre": "FRAN2GONZAGA",
+    "madre": "ISABELLAESTE"
+  },
+  "PANDOLFOPETRUCCI": {
+    "id": "PANDOLFOPETRUCCI",
+    "nombre": "Pandolfo Petrucci",
+    "reinos": [
+      "Siena"
+    ],
+    "titulo": "Gobernante de Siena",
+    "nac": 1452,
+    "muer": 1512,
+    "aliases": [
+      "Pandolfo Petrucci"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Siena",
+        "desde": 1497,
+        "hasta": 1512,
+        "titulo": "Gobernante",
+        "clase": "gobierno",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Petrucci",
+    "nacAprox": true,
+    "conyuges": [
+      "AURELIABORGHESI"
+    ]
+  },
+  "AURELIABORGHESI": {
+    "id": "AURELIABORGHESI",
+    "nombre": "Aurelia Borghesi",
+    "reinos": [
+      "Siena"
+    ],
+    "titulo": "Esposa de Pandolfo Petrucci",
+    "muer": 1512,
+    "aliases": [
+      "Aurelia Borghesi"
+    ],
+    "gobiernos": [],
+    "dinastia": "Borghesi",
+    "conyuges": [
+      "PANDOLFOPETRUCCI"
+    ]
+  },
+  "BORGHESEPETRUCCI": {
+    "id": "BORGHESEPETRUCCI",
+    "nombre": "Borghese Petrucci",
+    "reinos": [
+      "Siena"
+    ],
+    "titulo": "Gobernante de Siena",
+    "nac": 1490,
+    "muer": 1526,
+    "aliases": [
+      "Borghese Petrucci"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Siena",
+        "desde": 1512,
+        "hasta": 1516,
+        "titulo": "Gobernante",
+        "clase": "gobierno",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Petrucci",
+    "padre": "PANDOLFOPETRUCCI",
+    "madre": "AURELIABORGHESI",
+    "muerAprox": true
+  },
+  "RAFFAELLOPETRUCCI": {
+    "id": "RAFFAELLOPETRUCCI",
+    "nombre": "Raffaele Petrucci",
+    "reinos": [
+      "Siena"
+    ],
+    "titulo": "Cardenal / Gobernante de Siena",
+    "nac": 1472,
+    "muer": 1522,
+    "aliases": [
+      "Raffaele Petrucci"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Siena",
+        "desde": 1516,
+        "hasta": 1522,
+        "titulo": "Gobernante",
+        "clase": "gobierno",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Petrucci",
+    "nacAprox": true
+  },
+  "FRANCESCOPETRUCCI": {
+    "id": "FRANCESCOPETRUCCI",
+    "nombre": "Francesco Petrucci",
+    "reinos": [
+      "Siena"
+    ],
+    "titulo": "Gobernante de Siena",
+    "aliases": [
+      "Francesco Petrucci"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Siena",
+        "desde": 1522,
+        "hasta": 1523,
+        "titulo": "Gobernante",
+        "clase": "gobierno",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Petrucci"
+  },
+  "FABIOPETRUCCI": {
+    "id": "FABIOPETRUCCI",
+    "nombre": "Fabio Petrucci",
+    "reinos": [
+      "Siena"
+    ],
+    "titulo": "Gobernante de Siena",
+    "nac": 1505,
+    "muer": 1529,
+    "aliases": [
+      "Fabio Petrucci"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Siena",
+        "desde": 1523,
+        "hasta": 1524,
+        "titulo": "Gobernante",
+        "clase": "gobierno",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Petrucci",
+    "padre": "PANDOLFOPETRUCCI",
+    "madre": "AURELIABORGHESI"
+  },
+  "SANTEBENTIV": {
+    "id": "SANTEBENTIV",
+    "nombre": "Sante Bentivoglio",
+    "reinos": [
+      "Bolonia"
+    ],
+    "titulo": "Gobernante de Bolonia",
+    "nac": 1424,
+    "muer": 1463,
+    "aliases": [
+      "Sante Bentivoglio"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Bolonia",
+        "desde": 1446,
+        "hasta": 1463,
+        "titulo": "Gobernante",
+        "clase": "gobierno",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Bentivoglio",
+    "conyuges": [
+      "GINEVRASFORZA"
+    ]
+  },
+  "GIOVANNI2BENTIV": {
+    "id": "GIOVANNI2BENTIV",
+    "nombre": "Giovanni II Bentivoglio",
+    "reinos": [
+      "Bolonia"
+    ],
+    "titulo": "Gobernante de Bolonia",
+    "nac": 1443,
+    "muer": 1508,
+    "aliases": [
+      "Giovanni II Bentivoglio"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Bolonia",
+        "desde": 1463,
+        "hasta": 1506,
+        "titulo": "Gobernante",
+        "clase": "gobierno",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Bentivoglio",
+    "conyuges": [
+      "GINEVRASFORZA"
+    ]
+  },
+  "GINEVRASFORZA": {
+    "id": "GINEVRASFORZA",
+    "nombre": "Ginevra Sforza",
+    "reinos": [
+      "Bolonia",
+      "Pesaro"
+    ],
+    "titulo": "Señora de la corte de Bolonia",
+    "nac": 1440,
+    "muer": 1507,
+    "aliases": [
+      "Ginevra Sforza"
+    ],
+    "gobiernos": [],
+    "dinastia": "Sforza",
+    "padre": "ALESSFOR",
+    "nacAprox": true,
+    "conyuges": [
+      "SANTEBENTIV",
+      "GIOVANNI2BENTIV"
+    ]
+  },
+  "ANNIBALE2BENTIV": {
+    "id": "ANNIBALE2BENTIV",
+    "nombre": "Annibale II Bentivoglio",
+    "reinos": [
+      "Bolonia"
+    ],
+    "titulo": "Gobernante de Bolonia",
+    "nac": 1469,
+    "muer": 1540,
+    "aliases": [
+      "Annibale II Bentivoglio"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Bolonia",
+        "desde": 1511,
+        "hasta": 1512,
+        "titulo": "Gobernante",
+        "clase": "gobierno",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Bentivoglio",
+    "padre": "GIOVANNI2BENTIV",
+    "madre": "GINEVRASFORZA"
+  },
+  "CASTRUCCIOCASTRACANI": {
+    "id": "CASTRUCCIOCASTRACANI",
+    "nombre": "Castruccio Castracani",
+    "reinos": [
+      "Lucca",
+      "República de Pisa"
+    ],
+    "titulo": "Señor y duque de Lucca",
+    "nac": 1281,
+    "muer": 1328,
+    "aliases": [
+      "Castruccio Castracani"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Lucca",
+        "desde": 1316,
+        "hasta": 1326,
+        "titulo": "Gobernante",
+        "clase": "gobierno",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Lucca",
+        "desde": 1327,
+        "hasta": 1328,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "República de Pisa",
+        "desde": 1327,
+        "hasta": 1328,
+        "titulo": "Gobernante",
+        "clase": "gobierno",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Antelminelli",
+    "nacAprox": true
+  },
+  "UGUCCIONEFAGGIOLA": {
+    "id": "UGUCCIONEFAGGIOLA",
+    "nombre": "Uguccione della Faggiola",
+    "reinos": [
+      "República de Pisa",
+      "Lucca"
+    ],
+    "titulo": "Capitán de Pisa y señor de Lucca",
+    "nac": 1250,
+    "muer": 1319,
+    "aliases": [
+      "Uguccione della Faggiola"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "República de Pisa",
+        "desde": 1313,
+        "hasta": 1316,
+        "titulo": "Capitán del pueblo",
+        "clase": "gobierno",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Lucca",
+        "desde": 1314,
+        "hasta": 1316,
+        "titulo": "Gobernante",
+        "clase": "gobierno",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Della Faggiola",
+    "nacAprox": true
+  },
+  "GUALTIERIBRIENNE": {
+    "id": "GUALTIERIBRIENNE",
+    "nombre": "Gualterio VI de Brienne",
+    "reinos": [
+      "Florencia",
+      "Atenas"
+    ],
+    "titulo": "Señor de Florencia / Duque titular de Atenas",
+    "nac": 1305,
+    "muer": 1356,
+    "aliases": [
+      "Walter VI of Brienne"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Florencia",
+        "desde": 1342,
+        "hasta": 1343,
+        "titulo": "Gobernante",
+        "clase": "gobierno",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Atenas",
+        "desde": 1311,
+        "hasta": 1356,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "titular",
+        "nota": "Título hereditario de Atenas sin gobierno efectivo, tras la conquista catalana de 1311."
+      }
+    ],
+    "dinastia": "Brienne",
+    "nacAprox": true
+  },
+  "ALBERICO1CYBO": {
+    "id": "ALBERICO1CYBO",
+    "nombre": "Alberico I Cybo-Malaspina",
+    "reinos": [
+      "Marquesado de Massa",
+      "Massa y Carrara"
+    ],
+    "titulo": "Marqués y príncipe de Massa",
+    "nac": 1534,
+    "muer": 1623,
+    "aliases": [
+      "Alberico I Cybo-Malaspina"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Marquesado de Massa",
+        "desde": 1553,
+        "hasta": 1567,
+        "titulo": "Marqués",
+        "clase": "marquesado",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Massa y Carrara",
+        "desde": 1568,
+        "hasta": 1623,
+        "titulo": "Príncipe",
+        "clase": "principado",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Cybo-Malaspina",
+    "nacAprox": true,
+    "documentacion": {
+      "notas": [
+        {
+          "campo": "Fechas y filiación",
+          "texto": "Treccani considera probable 1534 para su nacimiento frente al 1532 reclamado por Alberico. Lorenzo Cybo fue su padre legal; la atribución biológica al cardenal Innocenzo Cybo es discutida.",
+          "estado": "aclaracion"
+        }
+      ]
+    }
+  },
+  "JACOPO4APPIANI": {
+    "id": "JACOPO4APPIANI",
+    "nombre": "Jacopo IV Appiani",
+    "reinos": [
+      "Piombino"
+    ],
+    "titulo": "Señor de Piombino / Príncipe imperial",
+    "nac": 1460,
+    "muer": 1510,
+    "aliases": [
+      "Jacopo IV Appiani"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Piombino",
+        "desde": 1474,
+        "hasta": 1500,
+        "titulo": "Señor",
+        "clase": "señorío",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Piombino",
+        "desde": 1503,
+        "hasta": 1510,
+        "titulo": "Señor",
+        "clase": "señorío",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Appiani",
+    "nacAprox": true
+  },
+  "GIANFRANCESCO2PICO": {
+    "id": "GIANFRANCESCO2PICO",
+    "nombre": "Gianfrancesco II Pico",
+    "reinos": [
+      "Mirandola"
+    ],
+    "titulo": "Señor de Mirandola / Filósofo",
+    "nac": 1469,
+    "muer": 1533,
+    "aliases": [
+      "Gianfrancesco II Pico"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Mirandola",
+        "desde": 1499,
+        "hasta": 1502,
+        "titulo": "Señor",
+        "clase": "señorío",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Mirandola",
+        "desde": 1511,
+        "hasta": 1511,
+        "titulo": "Señor",
+        "clase": "señorío",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Mirandola",
+        "desde": 1514,
+        "hasta": 1533,
+        "titulo": "Señor",
+        "clase": "señorío",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Pico"
+  },
+  "GIULIOCESAREVARANO": {
+    "id": "GIULIOCESAREVARANO",
+    "nombre": "Giulio Cesare Varano",
+    "reinos": [
+      "Camerino"
+    ],
+    "titulo": "Señor de Camerino / Condotiero",
+    "nac": 1433,
+    "muer": 1502,
+    "aliases": [
+      "Giulio Cesare Varano"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Camerino",
+        "desde": 1443,
+        "hasta": 1502,
+        "titulo": "Señor",
+        "clase": "señorío",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Varano",
+    "nacAprox": true
+  },
+  "ASTORRE3MANFREDI": {
+    "id": "ASTORRE3MANFREDI",
+    "nombre": "Astorre III Manfredi",
+    "reinos": [
+      "Faenza"
+    ],
+    "titulo": "Señor de Faenza",
+    "nac": 1485,
+    "muer": 1502,
+    "aliases": [
+      "Astorre III Manfredi"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Faenza",
+        "desde": 1488,
+        "hasta": 1501,
+        "titulo": "Señor",
+        "clase": "señorío",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Manfredi"
+  },
+  "OSTASIO3POLENTA": {
+    "id": "OSTASIO3POLENTA",
+    "nombre": "Ostasio III da Polenta",
+    "reinos": [
+      "Rávena"
+    ],
+    "titulo": "Señor de Rávena",
+    "nac": 1408,
+    "muer": 1444,
+    "aliases": [
+      "Ostasio III da Polenta"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Rávena",
+        "desde": 1431,
+        "hasta": 1441,
+        "titulo": "Señor",
+        "clase": "señorío",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Da Polenta",
+    "nacAprox": true,
+    "muerAprox": true,
+    "documentacion": {
+      "notas": [
+        {
+          "campo": "Fechas",
+          "texto": "El Dizionario Biografico sitúa el nacimiento entre 1407 y comienzos de 1410 y considera probable la muerte en 1444.",
+          "estado": "aclaracion"
+        }
+      ]
+    }
+  },
+  "FRANCESCO2CARRARA": {
+    "id": "FRANCESCO2CARRARA",
+    "nombre": "Francisco II da Carrara",
+    "reinos": [
+      "Padua"
+    ],
+    "titulo": "Señor de Padua",
+    "nac": 1359,
+    "muer": 1406,
+    "aliases": [
+      "Francesco II da Carrara"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Padua",
+        "desde": 1388,
+        "hasta": 1388,
+        "titulo": "Señor",
+        "clase": "señorío",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Padua",
+        "desde": 1390,
+        "hasta": 1405,
+        "titulo": "Señor",
+        "clase": "señorío",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Da Carrara",
+    "sobrenombre": "Novello"
+  },
+  "EZZELINO3ROMANO": {
+    "id": "EZZELINO3ROMANO",
+    "nombre": "Ezzelino III da Romano",
+    "reinos": [
+      "Verona",
+      "Padua",
+      "Vicenza"
+    ],
+    "titulo": "Señor de Verona, Vicenza y Padua",
+    "nac": 1194,
+    "muer": 1259,
+    "aliases": [
+      "Ezzelino III da Romano"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Verona",
+        "desde": 1236,
+        "hasta": 1259,
+        "titulo": "Señor",
+        "clase": "señorío",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Padua",
+        "desde": 1237,
+        "hasta": 1256,
+        "titulo": "Señor",
+        "clase": "señorío",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Vicenza",
+        "desde": 1236,
+        "hasta": 1259,
+        "titulo": "Gobernante",
+        "clase": "gobierno",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Da Romano"
+  },
+  "ANTONIOTTO1ADORNO": {
+    "id": "ANTONIOTTO1ADORNO",
+    "nombre": "Antoniotto Adorno",
+    "reinos": [
+      "Génova"
+    ],
+    "titulo": "Dogo de Génova",
+    "nac": 1340,
+    "muer": 1398,
+    "aliases": [
+      "Antoniotto Adorno"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Génova",
+        "desde": 1378,
+        "hasta": 1378,
+        "titulo": "Dogo",
+        "clase": "gobierno",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Génova",
+        "desde": 1384,
+        "hasta": 1390,
+        "titulo": "Dogo",
+        "clase": "gobierno",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Génova",
+        "desde": 1391,
+        "hasta": 1392,
+        "titulo": "Dogo",
+        "clase": "gobierno",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Génova",
+        "desde": 1394,
+        "hasta": 1396,
+        "titulo": "Dogo",
+        "clase": "gobierno",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Adorno",
+    "nacAprox": true
+  },
+  "PASQUALEPAOLI": {
+    "id": "PASQUALEPAOLI",
+    "nombre": "Pasquale Paoli",
+    "reinos": [
+      "República Corsa"
+    ],
+    "titulo": "General de la República Corsa",
+    "nac": 1725,
+    "muer": 1807,
+    "aliases": [
+      "Pasquale Paoli"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "República Corsa",
+        "desde": 1755,
+        "hasta": 1769,
+        "titulo": "Gobernante",
+        "clase": "gobierno",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Paoli"
+  },
+  "LEONHARDGORIZIA": {
+    "id": "LEONHARDGORIZIA",
+    "nombre": "Leonardo de Gorizia",
+    "reinos": [
+      "Gorizia"
+    ],
+    "titulo": "Conde de Gorizia",
+    "nac": 1443,
+    "muer": 1500,
+    "aliases": [
+      "Leonhard of Gorizia"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Gorizia",
+        "desde": 1454,
+        "hasta": 1500,
+        "titulo": "Conde",
+        "clase": "condado",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Gorizia"
+  },
+  "BERTRANDAQUILEIA": {
+    "id": "BERTRANDAQUILEIA",
+    "nombre": "Bertrando de Saint-Geniès",
+    "reinos": [
+      "Patriarcado de Aquileia"
+    ],
+    "titulo": "Patriarca de Aquileia",
+    "nac": 1282,
+    "muer": 1350,
+    "aliases": [
+      "Bertrand of Saint-Geniès"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Patriarcado de Aquileia",
+        "desde": 1334,
+        "hasta": 1350,
+        "titulo": "Patriarca",
+        "clase": "gobierno",
+        "condicion": "efectivo"
+      }
+    ],
+    "nacAprox": true,
+    "documentacion": {
+      "notas": [
+        {
+          "campo": "Fechas",
+          "texto": "El Dizionario Biografico estima el nacimiento hacia 1280–1285 a partir de su carrera académica; la tradición de 1260 no se conserva como fecha segura.",
+          "estado": "aclaracion"
+        }
+      ]
+    }
+  },
+  "VILLIERSISLEADAM": {
+    "id": "VILLIERSISLEADAM",
+    "nombre": "Philippe Villiers de L’Isle-Adam",
+    "reinos": [
+      "Malta"
+    ],
+    "titulo": "Gran maestre de la Orden de San Juan",
+    "nac": 1464,
+    "muer": 1534,
+    "aliases": [
+      "Philippe Villiers de L’Isle-Adam"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Malta",
+        "desde": 1530,
+        "hasta": 1534,
+        "titulo": "Gran maestre",
+        "clase": "gobierno",
+        "condicion": "efectivo"
+      }
+    ],
+    "nacAprox": true
+  },
+  "JEANDELAVALETTE": {
+    "id": "JEANDELAVALETTE",
+    "nombre": "Jean de Valette",
+    "reinos": [
+      "Malta"
+    ],
+    "titulo": "Gran maestre de la Orden de San Juan",
+    "nac": 1495,
+    "muer": 1568,
+    "aliases": [
+      "Jean de Valette"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Malta",
+        "desde": 1557,
+        "hasta": 1568,
+        "titulo": "Gran maestre",
+        "clase": "gobierno",
+        "condicion": "efectivo"
+      }
+    ],
+    "nacAprox": true
+  },
+  "NINOVISCONTI": {
+    "id": "NINOVISCONTI",
+    "nombre": "Ugolino Visconti",
+    "reinos": [
+      "Judicado de Gallura",
+      "República de Pisa"
+    ],
+    "titulo": "Juez de Gallura / Capitán de Pisa",
+    "nac": 1265,
+    "muer": 1296,
+    "aliases": [
+      "Nino Visconti",
+      "Ugolino Visconti",
+      "Giudice Nin"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Judicado de Gallura",
+        "desde": 1275,
+        "hasta": 1296,
+        "titulo": "Juez",
+        "clase": "judicado",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "República de Pisa",
+        "desde": 1287,
+        "hasta": 1288,
+        "titulo": "Capitán del pueblo",
+        "clase": "gobierno",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Visconti de Pisa",
+    "nacAprox": true,
+    "sobrenombre": "Nino"
+  },
+  "ALFONSO2CARRETTO": {
+    "id": "ALFONSO2CARRETTO",
+    "nombre": "Alfonso II del Carretto",
+    "reinos": [
+      "Marquesado de Finale"
+    ],
+    "titulo": "Marqués de Finale",
+    "nac": 1525,
+    "muer": 1583,
+    "aliases": [
+      "Alfonso II del Carretto"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Marquesado de Finale",
+        "desde": 1535,
+        "hasta": 1558,
+        "titulo": "Marqués",
+        "clase": "marquesado",
+        "condicion": "efectivo"
+      },
+      {
+        "territorio": "Marquesado de Finale",
+        "desde": 1559,
+        "hasta": 1583,
+        "titulo": "Marqués",
+        "clase": "marquesado",
+        "condicion": "titular",
+        "nota": "Desposeído del control territorial desde 1558; mantuvo la reclamación hasta su muerte."
+      }
+    ],
+    "dinastia": "Del Carretto",
+    "nacAprox": true
+  },
+  "CLAUDIOLANDI": {
+    "id": "CLAUDIOLANDI",
+    "nombre": "Claudio Landi",
+    "reinos": [
+      "Bardi y Compiano"
+    ],
+    "titulo": "Príncipe de Bardi y Compiano",
+    "nac": 1543,
+    "muer": 1589,
+    "aliases": [
+      "Claudio Landi"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Bardi y Compiano",
+        "desde": 1563,
+        "hasta": 1589,
+        "titulo": "Príncipe",
+        "clase": "principado",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Landi"
+  },
+  "SPINETTAMALASPINA": {
+    "id": "SPINETTAMALASPINA",
+    "nombre": "Spinetta Malaspina",
+    "reinos": [
+      "Marquesado de Fosdinovo"
+    ],
+    "titulo": "Marqués de Fosdinovo",
+    "nac": 1282,
+    "muer": 1352,
+    "aliases": [
+      "Spinetta Malaspina"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Marquesado de Fosdinovo",
+        "desde": 1340,
+        "hasta": 1352,
+        "titulo": "Marqués",
+        "clase": "marquesado",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Malaspina",
+    "nacAprox": true
+  },
+  "MATEO1LORENA": {
+    "id": "MATEO1LORENA",
+    "nombre": "Mateo I de Lorena",
+    "reinos": [
+      "Lorena"
+    ],
+    "titulo": "Duque de Lorena",
+    "nac": 1100,
+    "muer": 1176,
+    "aliases": [
+      "Matthias I of Lorraine"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Lorena",
+        "desde": 1139,
+        "hasta": 1176,
+        "titulo": "Duque",
+        "clase": "ducado",
+        "condicion": "efectivo",
+        "nota": "La cronología del acceso se sitúa entre 1138 y 1139 según el cómputo de las fuentes."
+      }
+    ],
+    "dinastia": "Lorena",
+    "nacAprox": true,
+    "conyuges": [
+      "BERTASUABIALOR"
+    ]
+  },
+  "BERTASUABIALOR": {
+    "id": "BERTASUABIALOR",
+    "nombre": "Berta de Suabia",
+    "reinos": [
+      "Lorena"
+    ],
+    "titulo": "Duquesa consorte de Lorena",
+    "muer": 1195,
+    "aliases": [
+      "Judith de Suabia",
+      "Bertha von Schwaben"
+    ],
+    "gobiernos": [],
+    "dinastia": "Hohenstaufen",
+    "muerAprox": true,
+    "conyuges": [
+      "MATEO1LORENA"
+    ]
+  },
+  "LUDOVICO3GONZAGA": {
+    "id": "LUDOVICO3GONZAGA",
+    "nombre": "Ludovico III Gonzaga",
+    "reinos": [
+      "Mantua"
+    ],
+    "titulo": "Marqués de Mantua",
+    "nac": 1412,
+    "muer": 1478,
+    "aliases": [
+      "Ludovico III Gonzaga"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Mantua",
+        "desde": 1444,
+        "hasta": 1478,
+        "titulo": "Marqués",
+        "clase": "marquesado",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Gonzaga",
+    "nacAprox": true,
+    "documentacion": {
+      "notas": [
+        {
+          "campo": "Fechas",
+          "texto": "El catálogo de medallas de Palazzo Ducale utiliza 1412–1478. La entrada antigua de Treccani da 1414 como año de nacimiento.",
+          "estado": "aclaracion"
+        }
+      ]
+    }
+  },
+  "FEDERICO1GONZAGA": {
+    "id": "FEDERICO1GONZAGA",
+    "nombre": "Federico I Gonzaga",
+    "reinos": [
+      "Mantua"
+    ],
+    "titulo": "Marqués de Mantua",
+    "nac": 1441,
+    "muer": 1484,
+    "aliases": [
+      "Federico I Gonzaga"
+    ],
+    "gobiernos": [
+      {
+        "territorio": "Mantua",
+        "desde": 1478,
+        "hasta": 1484,
+        "titulo": "Marqués",
+        "clase": "marquesado",
+        "condicion": "efectivo"
+      }
+    ],
+    "dinastia": "Gonzaga",
+    "padre": "LUDOVICO3GONZAGA"
+  }
+}

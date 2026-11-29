@@ -12,7 +12,9 @@ const data=JSON.parse(fs.readFileSync(mapDataFile('corridor-locations.json')));
 // Royal coverage review: Sverre's title starts in 1177, but Norway's
 // researched regional geometry starts in 1200. Keep all 23 earlier years
 // explicitly uncharted rather than moving his accession to fit the map.
-const WITHOUT_EARLY_CARTOGRAPHY=new Set(['SVERRERENOR|Noruega','TEOB3CHAMP|Champaña','ENRIQLEON|Sajonia','ENRIQLEON|Baviera','HENRYSCOT|Northumbria','DAVIDHUNTINGDON|Huntingdon',
+// 6.3.11: the ducal chronology predates Lorraine’s regional geometry (1200).
+// Keep these 62 years visible as uncharted; do not project 1200 borders backwards.
+const WITHOUT_EARLY_CARTOGRAPHY=new Set(['MATEO1LORENA|Lorena','SIMON2LORENA|Lorena','SVERRERENOR|Noruega','TEOB3CHAMP|Champaña','ENRIQLEON|Sajonia','ENRIQLEON|Baviera','HENRYSCOT|Northumbria','DAVIDHUNTINGDON|Huntingdon',
  // Barbarossa's royal and imperial titles are documented; neither amounts to
  // ownership of every imperial cell. His domains before 1190 are not reviewed.
  'FED1BARBARROJA|Alemania','FED1BARBARROJA|Sacro Imperio',

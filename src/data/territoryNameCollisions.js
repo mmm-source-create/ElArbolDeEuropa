@@ -10,6 +10,7 @@ export const territoryNameKey = name => name.normalize('NFD').replace(/[̀-ͯ]/g
   .replace(/[^a-z0-9]+/g, ' ').trim();
 
 export const DISTINCT_TERRITORY_NAMES = Object.freeze([
+  {names:['Galicia-Volinia','Principado de Galicia-Volinia'],reason:'Misma entidad fundada en 1199; unificadas en 6.3.11. El reino habsbúrgico de Galicia y Lodomeria es distinto.',merged:true},
   {names:['Arzobispado de Bremen','Ciudad de Bremen','Ducado de Bremen'], reason:'Principado eclesiástico, ciudad imperial libre y ducado secularizado (1648) bajo Suecia: tres jurisdicciones coetáneas o sucesivas distintas.'},
   {names:['Brunswick','Ciudad de Brunswick','Principado de Brunswick'], reason:'El ducado güelfo, la ciudad hanseática con autonomía frente al duque y la porción de Brunswick-Wolfenbüttel de las particiones.'},
   {names:['Arzobispado de Riga','Obispado de Riga'], reason:'Ninguna: fusionadas en 6.3.5 (el obispado es la etapa 1201–1254 del arzobispado).', merged:true},

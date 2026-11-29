@@ -9,6 +9,12 @@
 
 Further research: missing medieval Forelands rulers and the 1623–1629 partition; earlier papal-fief phases and Ferrara’s 1510–1530 investiture conflicts; Urbino’s 1624–1631 administration before legal reversion; local Sicilian control in 1718–1720. Review the [197 territory-name candidates](reviews/6.3.8-territory-names-en.md) by dated phase, without treating every match as an error.
 
+## Revisión de familias tras 6.3.11 / Family review after 6.3.11
+
+El [inventario actualizado](audits/6.3.11-family-gaps.json), reproducible con `node scripts/audits/audit-family-gaps.mjs`, registra 334 progenitores con descendencia y sin cónyuge, 466 personas con un único progenitor y 348 cabezas sin padres y con alguna fecha vital ausente. Son candidatos solapados, no errores confirmados. Las nuevas líneas italianas y lorenesas amplían el inventario; se conservan las instantáneas históricas de 6.3.6.
+
+The updated inventory contains 334 parents with children and no recorded spouse, 466 people with only one recorded parent and 348 roots with a missing vital date. These overlapping research candidates are not confirmed errors. The new Italian and Lorraine lines enlarge the inventory; the historical 6.3.6 snapshots remain unchanged.
+
 ## Familias y fechas · continuación de 6.3.6 / Family and date research
 
 El [inventario completo](audits/6.3.6-family-gaps.es.md) ([English](audits/6.3.6-family-gaps.en.md)) enumera todos los candidatos originales, con instantáneas JSON anterior y posterior. La 6.3.6 revisa ocho unidades familiares y completa el segundo progenitor de nueve personas existentes. Quedan 309 progenitores sin cónyuge registrado, 431 personas con un solo progenitor y 345 personas sin padres registrados a las que falta alguna fecha vital. Las listas se solapan; no son 1.085 familias distintas. El último grupo crece al incorporar personas cuya cronología sigue sin conocerse.

@@ -1,4 +1,4 @@
-import {papalSuccessionPaths, PAPAL_RANK} from '../../domain/genealogy/papalSuccession.js';
+import {papalSuccessionPaths} from '../../domain/genealogy/papalSuccession.js';
 import {useEuropeYearUrl} from './useEuropeYearUrl.js';
 import {atlasFilterOptions,personMatchesTerritory} from '../../domain/filters/atlasFilters.js';
 import {buildTimelineRows} from './timelineLayout.js';
@@ -763,7 +763,6 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
       stroke={focus ? "#7A2E2E" : "#B9AF98"} strokeWidth={focus ? 2.05 : 1.25}/>;
   });
 
-  const papalCount = Object.keys(positions).filter(id => PAPAL_RANK.has(id)).length;
   const papalLines = connectionSet ? [] : papalSuccessionPaths(positions).map(({from, to, d}) =>
     <path key={`papal-${from}-${to}`} className="papal-succession-connector" d={d}
       fill="none" stroke="#9B8246" strokeWidth={2} strokeDasharray="7 5">
@@ -1500,7 +1499,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     alternarPanelAuxiliar, personasVivasEnAnio, gobernantesActivosEnAnio, visiblePeople,
     renderedTreeUnits, positions, canvasSize, queryTrim, searchMatchIds,
     irACoincidencia, limpiarSoloFiltros, comparePaths, comparePath,
-    papalCount, connectorLayerKey, connectors: [...papalLines, ...crossPartnerLines, ...connectors], scrollBy, onPointerDown,
+    connectorLayerKey, connectors: [...papalLines, ...crossPartnerLines, ...connectors], scrollBy, onPointerDown,
     onPointerMove, endDrag, cambiarZoomArbol, seleccionarPersonaPorId, navegarHistorialPersona, centrarSeleccion, cerrarSeleccion,
     centerTimelineOnYear, alternarFavorito, seleccionarEvento, aplicarPasoHistoria, iniciarHistoria, cambiarPasoHistoria, salirHistoria,
     compartirPersona, renderPersonBox, miniScaleX, miniScaleY,

@@ -1,0 +1,342 @@
+{
+  "SIMON2LORENA": {
+    "birth": "NDB, encabezamiento y genealogía: nacimiento en 1140.",
+    "death": "NDB, encabezamiento: fallecimiento el 1 de abril de 1206.",
+    "government": "NDB, biografía: sucesión de Mateo en 1176 y retirada al monasterio en 1205."
+  },
+  "FERRY1LORENA": {
+    "birth": null,
+    "death": "Medieval Lands, capítulo 1.A, Ferry de Bitche: fallecimiento el 7 de abril de 1206.",
+    "government": "Medieval Lands, capítulo 1.A, Ferry I y Ferry II: transmisión discutida de 1205–1206, con Federico II sucedido al tío en 1205."
+  },
+  "FERRY2LORENA": {
+    "birth": null,
+    "death": "Deutsche Biographie, Lebensdaten: fallecido en 1213.",
+    "government": "Medieval Lands, capítulo 1.A, Ferry II: sucesión de Simón en 1205 y muerte en 1213."
+  },
+  "TEOBALDO1LORENA": {
+    "birth": null,
+    "death": "Deutsche Biographie, Lebensdaten: fallecido en 1220.",
+    "government": "Medieval Lands, capítulo 1.A, Thibaut I: sucesión de Federico II en 1213 y muerte en 1220."
+  },
+  "MATEO2LORENA": {
+    "birth": "NDB, encabezamiento: nacimiento entre 1190 y 1195; se conserva un año aproximado.",
+    "death": "NDB, encabezamiento: muerte el 9 de febrero de 1251.",
+    "government": "NDB, biografía: sucesión del hermano Teobaldo en 1220 y gobierno hasta 1251."
+  },
+  "FERRY3LORENA": {
+    "birth": "Deutsche Biographie, Lebensdaten: 1240.",
+    "death": "Deutsche Biographie, Lebensdaten: 1303.",
+    "government": "Medieval Lands, capítulo 1.A, Ferry III: sucesión de Mateo II en 1251. El final sigue el año 1303 de Deutsche Biographie."
+  },
+  "TEOBALDO2LORENA": {
+    "birth": "Medieval Lands, capítulo 1.A, Thibaut II: nacido en 1263.",
+    "death": "Medieval Lands, capítulo 1.A, Thibaut II: fallecido el 13 de mayo de 1312.",
+    "government": "Medieval Lands, entrada ducal Thibaut II: sucesión en 1303 y muerte en 1312; otra mención del mismo repertorio utiliza 1302."
+  },
+  "FERRY4LORENA": {
+    "birth": "Medieval Lands, capítulo 1.A, Ferry IV: nacimiento en Gondreville el 15 de abril de 1282.",
+    "death": "Medieval Lands, capítulo 1.A, Ferry IV: muerte en París el 21 de abril de 1329.",
+    "government": "Medieval Lands, Ferry IV: sucesión de su padre en 1312 y muerte en 1329."
+  },
+  "RODOLFOLORENA": {
+    "birth": "NDB, encabezamiento: nacimiento hacia 1320.",
+    "death": "NDB, encabezamiento y biografía: muerte en Crécy en 1346.",
+    "government": "NDB, biografía: heredó en 1329 y murió en Crécy en 1346."
+  },
+  "JUAN1LORENA": {
+    "birth": "NDB, encabezamiento: nacimiento en 1346.",
+    "death": "NDB, encabezamiento: fallecimiento en 1390.",
+    "government": "NDB, biografía: sucesión de Rodolfo en 1346 y muerte en 1390."
+  },
+  "CARLOS2LORENA": {
+    "birth": "NDB, encabezamiento: nacimiento probablemente en 1364.",
+    "death": "NDB, encabezamiento: muerte el 25 de enero de 1431.",
+    "government": "NDB, biografía: gobierno desde la muerte de Juan I en 1390 hasta 1431."
+  },
+  "JUAN2LORENA": {
+    "birth": "Deutsche Biographie, Lebensdaten: 1424; otras cronologías artísticas utilizan 1426.",
+    "death": "Deutsche Biographie, Lebensdaten: 1470.",
+    "government": "Medieval Lands, capítulo 2, Jean de Calabre: sucesión de Isabel en 1453 y fallecimiento en Barcelona en 1470."
+  },
+  "NICOLASLORENA": {
+    "birth": "Deutsche Biographie, Lebensdaten: 1448.",
+    "death": "Deutsche Biographie, Lebensdaten: 1473.",
+    "government": "Medieval Lands, capítulo 2, Nicolas de Calabre: sucesión de Juan en 1470 y muerte en 1473."
+  },
+  "YOLANDAANJOUBAR": {
+    "birth": "Medieval Lands, capítulo 3.A, esposa de Ferry de Vaudémont: 2 de noviembre de 1428.",
+    "death": "Medieval Lands, esposa de Ferry de Vaudémont: 23 de febrero de 1484; se mantiene la discrepancia con las cronologías que usan 1483.",
+    "government": "Medieval Lands, capítulos 2 y 3.A: derechos de la heredera de Anjou y sucesión de Renato II en 1473; la herencia de Bar se abre en 1480."
+  },
+  "RENATO2LORENA": {
+    "birth": "NDB, encabezamiento: 2 de mayo de 1451.",
+    "death": "NDB, encabezamiento: 10 de diciembre de 1508.",
+    "government": "NDB, biografía: sucesión lorenesa de 1473, conflicto borgoñón y gobierno hasta 1508; BnF fecha el ducado de Bar en 1480–1508."
+  },
+  "ANTONIOLORENA": {
+    "birth": "NDB, encabezamiento: 4 de junio de 1489.",
+    "death": "NDB, encabezamiento: 14 de junio de 1544.",
+    "government": "NDB, biografía: sucesión a Renato II y entrada solemne en 1509. El acceso se computa desde la muerte de Renato en diciembre de 1508."
+  },
+  "ENRIQUE2LORENA": {
+    "birth": "Deutsche Biographie, Lebensdaten: 1563.",
+    "death": "Deutsche Biographie, Lebensdaten: 1624.",
+    "government": "Medieval Lands, capítulo 3.A, Henri II: gobierno desde la muerte de Carlos III en 1608 hasta 1624."
+  },
+  "FRANCISCO2LORENA": {
+    "birth": "Deutsche Biographie, Lebensdaten: 1572.",
+    "death": "Deutsche Biographie, Lebensdaten: 1632.",
+    "government": "Medieval Lands, capítulo 3.A, François de Vaudémont: asunción y cesión del ducado en noviembre de 1625."
+  },
+  "NICOLALORENA": {
+    "birth": "Medieval Lands, capítulo 3.A, Nicole: nacimiento el 3 de octubre de 1608.",
+    "death": "Medieval Lands, Nicole: fallecimiento en París el 2 de febrero de 1657.",
+    "government": "Medieval Lands, Nicole y Charles IV: sucesión de Enrique en 1624 y cambio de titularidad en 1625."
+  },
+  "CARLOS4LORENA": {
+    "birth": "NDB, encabezamiento: 5 de abril de 1604.",
+    "death": "NDB, encabezamiento: 18 de septiembre de 1675.",
+    "government": "NDB, biografía: matrimonio de 1621, gobierno desde 1624, desposesión francesa de 1633, restituciones de 1641 y 1661 y nueva ocupación de 1670. Las ventanas anuales distinguen control efectivo y conservación del título."
+  },
+  "NICOLASFRANLORENA": {
+    "birth": "Deutsche Biographie, Lebensdaten: 1609.",
+    "death": "Deutsche Biographie, Lebensdaten: 1670.",
+    "government": "Medieval Lands, capítulo 3.A, Nicolas François: dignidad ducal de 1634 durante la ocupación francesa."
+  },
+  "NICCOLO3ESTE": {
+    "birth": "DBI, primer párrafo: Ferrara, 9 de noviembre de 1383.",
+    "death": "DBI, tramo final: fallecimiento en Milán en diciembre de 1441.",
+    "government": "DBI, párrafos iniciales: herencia de Ferrara y Módena y presentación al pueblo el 1 de agosto de 1393; muerte en 1441."
+  },
+  "LEONELLOESTE": {
+    "birth": "DBI, primer párrafo: Ferrara, 21 de septiembre de 1407.",
+    "death": "DBI, párrafo final biográfico: Belriguardo, 10 de octubre de 1450.",
+    "government": "DBI, sucesión de Nicolás III en 1441 y muerte de Leonello en 1450."
+  },
+  "BORSOESTE": {
+    "birth": "DBI, primer párrafo: Ferrara, 24 de agosto de 1413.",
+    "death": "DBI, párrafo final biográfico: Ferrara, 19 de agosto de 1471.",
+    "government": "DBI, sucesión de Leonello en 1450; investidura imperial de Módena y Reggio en 1452; investidura pontificia de Ferrara en 1471."
+  },
+  "RINALDO1ESTE": {
+    "birth": "DBI, primer párrafo: Módena, 25 de abril de 1655.",
+    "death": "DBI, final de la biografía: fallecimiento el 26 de octubre de 1737.",
+    "government": "DBI, muerte de Francisco II en 1694 y acceso de Reinaldo; muerte en 1737. El mandato general incluye las ocupaciones militares descritas en la biografía."
+  },
+  "FRANCESCO3ESTE": {
+    "birth": "DBI, primer párrafo: Módena, 2 de julio de 1698.",
+    "death": "DBI, último párrafo biográfico: Varese, 22 de febrero de 1780.",
+    "government": "DBI, acceso tras la muerte de Reinaldo en 1737 y fallecimiento en 1780; las ocupaciones del ducado se explican en el texto."
+  },
+  "HERCULES3ESTE": {
+    "birth": "DBI, primer párrafo: Módena, 22 de noviembre de 1727.",
+    "death": "DBI, último párrafo biográfico: Treviso, 14 de octubre de 1803.",
+    "government": "DBI, sucesión de 1780, marcha ante el ejército francés en 1796 y vida posterior hasta 1803. El gobierno efectivo termina en 1796."
+  },
+  "CARLOS1GONZAGANEVERS": {
+    "birth": "DBI, primer párrafo: París, 6 de mayo de 1580.",
+    "death": "DBI, final de la biografía: muerte en septiembre de 1637.",
+    "government": "DBI, sucesión tras la muerte de Vicente II en diciembre de 1627, guerra y reconocimiento de la nueva línea; muerte en 1637."
+  },
+  "LUDOVICOGONZAGANEVERS": {
+    "birth": "Treccani, encabezamiento biográfico: nacido en 1539.",
+    "death": "Treccani, encabezamiento biográfico: fallecido en Nesle en 1595."
+  },
+  "CARLORETHEL": {
+    "birth": "DBI de Carlos II, primer párrafo: su padre Carlos de Rethel vivió entre 1609 y 1631.",
+    "death": "DBI de Carlos II, primer párrafo: su padre Carlos de Rethel vivió entre 1609 y 1631."
+  },
+  "MARIAREGMANTUA": {
+    "birth": "Treccani, primera frase: Mantua, 1609.",
+    "death": "Treccani, primera frase: Mantua, 1660.",
+    "government": "Treccani, párrafo sobre la muerte de Carlos I y la regencia de María en 1637–1647."
+  },
+  "CARLOS2GONZAGANEVERS": {
+    "birth": "DBI, primer párrafo: Mantua, 31 de octubre de 1629.",
+    "death": "DBI, tramo final: fallecimiento el 14 de agosto de 1665.",
+    "government": "DBI, testamento de Carlos I de 1637, tutela de la madre y mayoría de edad de Carlos II en 1647; muerte en 1665."
+  },
+  "FERDINANDOCARLOGONZAGA": {
+    "birth": "DBI, primer párrafo: Revere, 31 de agosto de 1652.",
+    "death": "DBI, final de la biografía: muerte en Padua el 5 de julio de 1708.",
+    "government": "DBI, sucesión de 1665, pérdida del dominio en 1707 y sentencia de desposesión imperial de 1708."
+  },
+  "FERRANTEGONZAGA": {
+    "birth": "DBI, primer párrafo: Mantua, 28 de enero de 1507.",
+    "death": "DBI, párrafo final biográfico: Bruselas, 16 de noviembre de 1557.",
+    "government": "DBI, nombramiento como virrey de Sicilia en 1535, compra de Guastalla en 1539, gobierno de Milán en 1546 y cese en 1554."
+  },
+  "PANDOLFOPETRUCCI": {
+    "birth": "DBI, primer párrafo: Siena, 14 de febrero de 1452; otras síntesis utilizan hacia 1450.",
+    "death": "DBI, último párrafo biográfico: San Quirico d’Orcia, 21 de mayo de 1512.",
+    "government": "DBI, muerte de Giacoppo en 1497 y concentración del poder de Pandolfo; retirada y muerte en 1512."
+  },
+  "AURELIABORGHESI": {
+    "birth": null,
+    "death": "DBI de Pandolfo, último párrafo biográfico: Aurelia murió menos de dos meses después de su marido, fallecido el 21 de mayo de 1512."
+  },
+  "BORGHESEPETRUCCI": {
+    "birth": "DBI, primer párrafo: Siena, 1490.",
+    "death": "DBI, último párrafo biográfico: probablemente murió en Nápoles en 1526.",
+    "government": "DBI, sucesión de Pandolfo en mayo de 1512; salida de Siena el 9 de marzo de 1516."
+  },
+  "RAFFAELLOPETRUCCI": {
+    "birth": "DBI, párrafos iniciales: nacimiento hacia 1472.",
+    "death": "DBI, párrafo final: muerte en Roma el 17 de diciembre de 1522.",
+    "government": "DBI, entrada en Siena en marzo de 1516, predominio político y muerte de 1522."
+  },
+  "FRANCESCOPETRUCCI": {
+    "birth": null,
+    "death": null,
+    "government": "DBI de Pietro Borghese, tramo relativo a 1522–1523: Francesco, hijo de Camillo, sustituye al cardenal Raffaele y es llamado a Roma antes del regreso de Fabio."
+  },
+  "FABIOPETRUCCI": {
+    "birth": "DBI de Pandolfo, párrafo del matrimonio con Aurelia: Fabio nació en 1505.",
+    "death": "Christian Weber, Genealogien zur Papstgeschichte, Tafel 39, Petrucci/Chigi/Marsili: Fabio, gobernador de Spoleto, muerto en 1529.",
+    "government": "Pessina, introducción y capítulo sobre la crisis de 1523–1524: acceso de Fabio en diciembre de 1523 y expulsión en septiembre de 1524."
+  },
+  "SANTEBENTIV": {
+    "birth": "DBI, primer párrafo: nacimiento en 1424.",
+    "death": "DBI, tramo final: muerte el 1 de octubre de 1463.",
+    "government": "DBI, elección de 1446 para presidir la nueva balía y muerte en 1463."
+  },
+  "GIOVANNI2BENTIV": {
+    "birth": "DBI, primer párrafo: Bolonia, 15 de febrero de 1443.",
+    "death": "DBI, párrafo final: Milán, 15 de febrero de 1508.",
+    "government": "DBI, relevo de Sante en 1463, confirmación senatorial de 1466 y huida de Bolonia en noviembre de 1506."
+  },
+  "GINEVRASFORZA": {
+    "birth": "Rodríguez-Mesa, Estudios Románicos 31 (2022), p. 20, nota 3: Ancona, 1440; se conserva el año aproximado ante otras dataciones.",
+    "death": "Rodríguez-Mesa, Estudios Románicos 31 (2022), p. 20, nota 3: Busseto, 1507."
+  },
+  "ANNIBALE2BENTIV": {
+    "birth": "DBI, primer párrafo: nacimiento en Bolonia en 1469.",
+    "death": "DBI, final de la biografía: fallecimiento en Ferrara en 1540.",
+    "government": "DBI, regreso de los Bentivoglio en mayo de 1511 y salida definitiva de Bolonia en junio de 1512."
+  },
+  "CASTRUCCIOCASTRACANI": {
+    "birth": "DBI, apartado de los primeros años: fecha tradicional de 1281, con reservas sobre la cronología.",
+    "death": "DBI, final de la biografía: muerte en septiembre de 1328.",
+    "government": "DBI, poder personal en Lucca desde 1316, dignidad ducal de 1327 y señorío de Pisa en 1327–1328."
+  },
+  "UGUCCIONEFAGGIOLA": {
+    "birth": "DBI, párrafo inicial: fecha tradicional de nacimiento de 1250, sin testimonios anteriores a 1292.",
+    "death": "DBI, final biográfico: Vicenza, 1 de noviembre de 1319.",
+    "government": "DBI, llamamiento por Pisa tras la muerte de Enrique VII en 1313, ocupación de Lucca en 1314 y pérdida de ambas ciudades en 1316."
+  },
+  "GUALTIERIBRIENNE": {
+    "birth": "DBI, primer párrafo: nacimiento verosímil en 1304 o 1305.",
+    "death": "DBI, párrafo sobre la batalla de Poitiers de 1356: muerte del condestable.",
+    "government": "DBI, señoría florentina de septiembre de 1342 a julio de 1343; herencia ateniense tras la muerte del padre en 1311, sin posesión del ducado."
+  },
+  "ALBERICO1CYBO": {
+    "birth": "DBI, primer párrafo: nacimiento probable el 28 de febrero de 1534; el propio Alberico pretendió fecharlo en 1532.",
+    "death": "DBI, final de la biografía: Massa, 18 de enero de 1623.",
+    "government": "DBI, herencia de Ricciarda en 1553 e investidura imperial como príncipe de Massa en 1568; muerte en 1623."
+  },
+  "JACOPO4APPIANI": {
+    "birth": "Enciclopedia machiavelliana, primer párrafo: 1459 o 1460.",
+    "death": "Enciclopedia machiavelliana, primer párrafo: fallecido en 1510.",
+    "government": "Enciclopedia machiavelliana, sucesión el 17 de marzo de 1474; ocupación de César Borgia en 1501 y recuperación en 1503; rango imperial concedido en 1509."
+  },
+  "GIANFRANCESCO2PICO": {
+    "birth": "DBI, primer párrafo: nacimiento en 1469.",
+    "death": "DBI, final de la biografía: asesinato en octubre de 1533.",
+    "government": "Stanford Encyclopedia, sección Life and works: dominio en Mirandola, expulsiones de 1502 y 1511 y retorno de 1514; muerte en 1533."
+  },
+  "GIULIOCESAREVARANO": {
+    "birth": "DBI, primer párrafo: nacimiento hacia 1433.",
+    "death": "DBI, último párrafo biográfico: estrangulado el 9 de octubre de 1502.",
+    "government": "DBI, recuperación familiar del poder en 1443 y confirmación de los vicariatos por Nicolás V en 1449; desposesión de 1502."
+  },
+  "ASTORRE3MANFREDI": {
+    "birth": "DBI, primer párrafo: Faenza, 20 de junio de 1485.",
+    "death": "DBI, final de la biografía: cuerpo hallado en el Tíber en junio de 1502.",
+    "government": "DBI, muerte de Galeotto en 1488, gobierno tutelado de Astorre y capitulación ante César Borgia en abril de 1501."
+  },
+  "OSTASIO3POLENTA": {
+    "birth": "DBI, primer párrafo: no antes de 1407 ni después de los primeros meses de 1410.",
+    "death": "DBI, final de la biografía: fallecimiento presumiblemente en 1444.",
+    "government": "DBI, sucesión de Obizzo a finales de 1431 y fin de la señoría con la intervención veneciana en 1441."
+  },
+  "FRANCESCO2CARRARA": {
+    "birth": "DBI, primer párrafo: Padua, 29 de mayo de 1359.",
+    "death": "DBI, final biográfico: ejecución en Venecia en enero de 1406.",
+    "government": "DBI, cesión paterna de junio de 1388 y conquista viscontea de noviembre; recuperación en junio de 1390 y capitulación de noviembre de 1405."
+  },
+  "EZZELINO3ROMANO": {
+    "birth": "DBI, primer párrafo: Rolandino fecha su nacimiento el 25 de abril de 1194.",
+    "death": "DBI, final biográfico: cautiverio y muerte tras Cassano, quizá el 1 de octubre de 1259.",
+    "government": "DBI, acontecimientos de 1236–1237: consolidación en Verona y Vicenza y entrada en Padua; pérdida de Padua en 1256 y derrota de 1259."
+  },
+  "ANTONIOTTO1ADORNO": {
+    "birth": "DBI, primer párrafo: nacimiento hacia 1340.",
+    "death": "DBI, final biográfico: Finale, 5 de junio de 1398.",
+    "government": "DBI, cuatro accesos al dogado en 1378, 1384, 1391 y 1394, con interrupciones en 1378, 1390, 1392 y cesión a Francia en 1396."
+  },
+  "PASQUALEPAOLI": {
+    "birth": "Treccani, encabezamiento: Morosaglia, 1725.",
+    "death": "Treccani, encabezamiento: Londres, 1807.",
+    "government": "Treccani, párrafo inicial: dirección de la independencia desde 1755 y exilio tras la intervención francesa de 1769."
+  },
+  "LEONHARDGORIZIA": {
+    "birth": "NDB, encabezamiento: Lienz, 1443.",
+    "death": "NDB, encabezamiento: Lienz, 12 de abril de 1500.",
+    "government": "NDB, biografía: herencia de Enrique IV en 1454, inicialmente con sus hermanos, y sucesión habsbúrgica de 1500."
+  },
+  "BERTRANDAQUILEIA": {
+    "birth": "DBI, primer párrafo: nacimiento probablemente entre 1280 y 1285, deducido de su carrera académica.",
+    "death": "DBI, tramo final: asesinato en junio de 1350.",
+    "government": "DBI, nombramiento patriarcal de 1334 y asesinato de 1350."
+  },
+  "VILLIERSISLEADAM": {
+    "birth": "Order of Malta Western Association, primer párrafo: nacido en Beauvais en 1464.",
+    "death": "Lista oficial de grandes maestres, Villiers de L’Isle-Adam: final en 1534; Western Association, párrafo final: muerte en 1534.",
+    "government": "Lista oficial de grandes maestres: 1521–1534; historia de la Orden, llegada a Malta y concesión territorial en 1530."
+  },
+  "JEANDELAVALETTE": {
+    "birth": "Order of Malta Western Association, primer párrafo: nacido hacia 1495.",
+    "death": "Lista oficial de grandes maestres, Jean de La Vallette-Parisot: mandato terminado en 1568; Western Association, párrafo final sobre su fallecimiento.",
+    "government": "Lista oficial de grandes maestres, Jean de La Vallette-Parisot: 1557–1568."
+  },
+  "NINOVISCONTI": {
+    "birth": "Enciclopedia Dantesca, segundo párrafo: nacido hacia 1265.",
+    "death": "Enciclopedia Dantesca, párrafo del regreso a Gallura: muerte en 1296.",
+    "government": "Enciclopedia Dantesca, muerte del padre en 1275 y herencia de Gallura; BiblioToscana fecha la capitanía pisana en 1287–1288."
+  },
+  "ALFONSO2CARRETTO": {
+    "birth": "Estudio de la Società Ligure di Storia Patria sobre Alfonso II: nacimiento hacia 1525.",
+    "death": "Treccani, Del Carretto, tramo de Alfonso II: muerte en 1583 antes de recuperar el dominio.",
+    "government": "Treccani, Del Carretto: sucesión de Giovanni II en 1535; rebelión y expulsión de 1558; conservación de derechos hasta 1583."
+  },
+  "CLAUDIOLANDI": {
+    "birth": "DBI, primer párrafo: Piacenza, 13 de agosto de 1543.",
+    "death": "DBI, último párrafo biográfico: Bardi, agosto de 1589.",
+    "government": "DBI, párrafo inicial: muerte del hermano Manfredo en 1563; posterior gobierno de Claudio y sucesión de Federico tras la muerte de 1589."
+  },
+  "SPINETTAMALASPINA": {
+    "birth": "DBI, primer párrafo: nació casi con seguridad en 1282.",
+    "death": "DBI, tramo final: muerte en marzo de 1352.",
+    "government": "DBI, adquisición de Fosdinovo el 8 de octubre de 1340 y final de su vida en 1352."
+  },
+  "MATEO1LORENA": {
+    "birth": "NDB, encabezamiento: nacido hacia 1100.",
+    "death": "NDB, encabezamiento: fallecimiento el 13 de mayo de 1176.",
+    "government": "NDB, biografía: sucesión de Simón I en 1139 y gobierno hasta 1176; otras cronologías sitúan el cambio en 1138."
+  },
+  "BERTASUABIALOR": {
+    "birth": null,
+    "death": "Medieval Lands, capítulo 1.A, esposa de Mathieu I: muerte entre el 18 de octubre de 1194 y el 25 de marzo de 1195."
+  },
+  "LUDOVICO3GONZAGA": {
+    "birth": "Palazzo Ducale, Il Medagliere, ficha 3: Ludovico II Gonzaga, 1412–1478; corresponde al tercer Ludovico de la familia.",
+    "death": "Treccani, último párrafo biográfico: 11 de junio de 1478.",
+    "government": "Palazzo Ducale, Il Medagliere, ficha 3: segundo marqués de Mantua, 1444–1478."
+  },
+  "FEDERICO1GONZAGA": {
+    "birth": "DBI, primer párrafo: 2 de julio, más probablemente que 25 de junio, de 1441.",
+    "death": "DBI, último párrafo biográfico: Mantua, 14 de julio de 1484.",
+    "government": "DBI, reconocimiento como marqués el 14 de junio de 1478 y muerte en 1484."
+  }
+}

@@ -72,6 +72,11 @@ export function continuityJurisdictions(names, territory, year, personId) {
 
 // Color integration follows dated political attribution, never proximity or a dynasty name.
 export function politicalColorGroup(name, year) {
+  // René I held both in 1431–1453; the separate successions reunited in 1480.
+  // French occupations retain their own dated identity in the reviewed phases.
+  if (['Bar','Lorena'].includes(territorialIdentity(name)) &&
+    (year>=1431&&year<=1453 || year>=1480&&year<=1632 || year>=1661&&year<=1669 || year>=1697&&year<=1765))
+    return {id:'lorraine-bar',color:'#A06D8A'};
   if(year>=1460&&year<=1656&&['Schleswig','Holstein'].includes(territorialIdentity(name)))return {id:'schleswig-holstein',color:SCHLESWIG_HOLSTEIN_COLOR};
   if (year >= 1569 && year <= 1794 && ['Polonia', 'Lituania', 'Prusia Real', 'Livonia del Commonwealth', 'Livonia polaca', 'Principado episcopal de Warmia'].includes(territorialIdentity(name)))
     return {id:'polonia-lituania', color:POLAND_LITHUANIA_COLOR};
