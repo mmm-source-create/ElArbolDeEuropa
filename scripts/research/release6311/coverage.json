@@ -1,0 +1,362 @@
+[
+  {
+    "territory": "Lorena",
+    "total": 31,
+    "expanded": [
+      "SIMON2LORENA",
+      "FERRY1LORENA",
+      "FERRY2LORENA",
+      "TEOBALDO1LORENA",
+      "MATEO2LORENA",
+      "FERRY3LORENA",
+      "TEOBALDO2LORENA",
+      "FERRY4LORENA",
+      "RODOLFOLORENA",
+      "JUAN1LORENA",
+      "CARLOS2LORENA",
+      "JUAN2LORENA",
+      "NICOLASLORENA",
+      "YOLANDAANJOUBAR",
+      "RENATO2LORENA",
+      "ANTONIOLORENA",
+      "ENRIQUE2LORENA",
+      "FRANCISCO2LORENA",
+      "NICOLALORENA",
+      "CARLOS4LORENA",
+      "NICOLASFRANLORENA",
+      "MATEO1LORENA"
+    ]
+  },
+  {
+    "territory": "Bar",
+    "total": 15,
+    "expanded": [
+      "YOLANDAANJOUBAR",
+      "RENATO2LORENA",
+      "ANTONIOLORENA",
+      "ENRIQUE2LORENA",
+      "FRANCISCO2LORENA",
+      "NICOLALORENA",
+      "CARLOS4LORENA",
+      "NICOLASFRANLORENA"
+    ]
+  },
+  {
+    "territory": "Siena",
+    "total": 5,
+    "expanded": [
+      "PANDOLFOPETRUCCI",
+      "BORGHESEPETRUCCI",
+      "RAFFAELLOPETRUCCI",
+      "FRANCESCOPETRUCCI",
+      "FABIOPETRUCCI"
+    ]
+  },
+  {
+    "territory": "Florencia",
+    "total": 10,
+    "expanded": [
+      "GUALTIERIBRIENNE"
+    ]
+  },
+  {
+    "territory": "Bolonia",
+    "total": 3,
+    "expanded": [
+      "SANTEBENTIV",
+      "GIOVANNI2BENTIV",
+      "ANNIBALE2BENTIV"
+    ]
+  },
+  {
+    "territory": "Módena",
+    "total": 16,
+    "expanded": [
+      "NICCOLO3ESTE",
+      "LEONELLOESTE",
+      "BORSOESTE",
+      "RINALDO1ESTE",
+      "FRANCESCO3ESTE",
+      "HERCULES3ESTE"
+    ]
+  },
+  {
+    "territory": "Ferrara",
+    "total": 7,
+    "expanded": [
+      "NICCOLO3ESTE",
+      "LEONELLOESTE",
+      "BORSOESTE"
+    ]
+  },
+  {
+    "territory": "Mantua",
+    "total": 13,
+    "expanded": [
+      "CARLOS1GONZAGANEVERS",
+      "MARIAREGMANTUA",
+      "CARLOS2GONZAGANEVERS",
+      "FERDINANDOCARLOGONZAGA",
+      "LUDOVICO3GONZAGA",
+      "FEDERICO1GONZAGA"
+    ]
+  },
+  {
+    "territory": "Monferrato",
+    "total": 21,
+    "expanded": [
+      "CARLOS1GONZAGANEVERS",
+      "MARIAREGMANTUA",
+      "CARLOS2GONZAGANEVERS",
+      "FERDINANDOCARLOGONZAGA"
+    ]
+  },
+  {
+    "territory": "Milán",
+    "total": 27,
+    "expanded": [
+      "FERRANTEGONZAGA"
+    ]
+  },
+  {
+    "territory": "Saboya",
+    "total": 33,
+    "expanded": []
+  },
+  {
+    "territory": "Piamonte",
+    "total": 17,
+    "expanded": []
+  },
+  {
+    "territory": "Nápoles",
+    "total": 30,
+    "expanded": []
+  },
+  {
+    "territory": "Trinacria",
+    "total": 25,
+    "expanded": [
+      "FERRANTEGONZAGA"
+    ]
+  },
+  {
+    "territory": "Cerdeña",
+    "total": 24,
+    "expanded": []
+  },
+  {
+    "territory": "Venecia",
+    "total": 30,
+    "expanded": []
+  },
+  {
+    "territory": "Estados Pontificios",
+    "total": 76,
+    "expanded": []
+  },
+  {
+    "territory": "Génova",
+    "total": 2,
+    "expanded": [
+      "ANTONIOTTO1ADORNO"
+    ]
+  },
+  {
+    "territory": "Lucca",
+    "total": 2,
+    "expanded": [
+      "CASTRUCCIOCASTRACANI",
+      "UGUCCIONEFAGGIOLA"
+    ]
+  },
+  {
+    "territory": "República de Pisa",
+    "total": 3,
+    "expanded": [
+      "CASTRUCCIOCASTRACANI",
+      "UGUCCIONEFAGGIOLA",
+      "NINOVISCONTI"
+    ]
+  },
+  {
+    "territory": "República Corsa",
+    "total": 1,
+    "expanded": [
+      "PASQUALEPAOLI"
+    ]
+  },
+  {
+    "territory": "Parma",
+    "total": 8,
+    "expanded": []
+  },
+  {
+    "territory": "Guastalla",
+    "total": 1,
+    "expanded": [
+      "FERRANTEGONZAGA"
+    ]
+  },
+  {
+    "territory": "Saluzzo",
+    "total": 9,
+    "expanded": []
+  },
+  {
+    "territory": "Marquesado de Massa",
+    "total": 1,
+    "expanded": [
+      "ALBERICO1CYBO"
+    ]
+  },
+  {
+    "territory": "Massa y Carrara",
+    "total": 1,
+    "expanded": [
+      "ALBERICO1CYBO"
+    ]
+  },
+  {
+    "territory": "Piombino",
+    "total": 1,
+    "expanded": [
+      "JACOPO4APPIANI"
+    ]
+  },
+  {
+    "territory": "Mirandola",
+    "total": 1,
+    "expanded": [
+      "GIANFRANCESCO2PICO"
+    ]
+  },
+  {
+    "territory": "Camerino",
+    "total": 1,
+    "expanded": [
+      "GIULIOCESAREVARANO"
+    ]
+  },
+  {
+    "territory": "Faenza",
+    "total": 1,
+    "expanded": [
+      "ASTORRE3MANFREDI"
+    ]
+  },
+  {
+    "territory": "Rávena",
+    "total": 1,
+    "expanded": [
+      "OSTASIO3POLENTA"
+    ]
+  },
+  {
+    "territory": "Padua",
+    "total": 2,
+    "expanded": [
+      "FRANCESCO2CARRARA",
+      "EZZELINO3ROMANO"
+    ]
+  },
+  {
+    "territory": "Verona",
+    "total": 3,
+    "expanded": [
+      "EZZELINO3ROMANO"
+    ]
+  },
+  {
+    "territory": "Vicenza",
+    "total": 1,
+    "expanded": [
+      "EZZELINO3ROMANO"
+    ]
+  },
+  {
+    "territory": "Patriarcado de Aquileia",
+    "total": 1,
+    "expanded": [
+      "BERTRANDAQUILEIA"
+    ]
+  },
+  {
+    "territory": "Gorizia",
+    "total": 1,
+    "expanded": [
+      "LEONHARDGORIZIA"
+    ]
+  },
+  {
+    "territory": "Judicado de Gallura",
+    "total": 1,
+    "expanded": [
+      "NINOVISCONTI"
+    ]
+  },
+  {
+    "territory": "Judicado de Arborea",
+    "total": 7,
+    "expanded": []
+  },
+  {
+    "territory": "Malta",
+    "total": 2,
+    "expanded": [
+      "VILLIERSISLEADAM",
+      "JEANDELAVALETTE"
+    ]
+  },
+  {
+    "territory": "Marquesado de Finale",
+    "total": 1,
+    "expanded": [
+      "ALFONSO2CARRETTO"
+    ]
+  },
+  {
+    "territory": "Marquesado de Fosdinovo",
+    "total": 1,
+    "expanded": [
+      "SPINETTAMALASPINA"
+    ]
+  },
+  {
+    "territory": "Bardi y Compiano",
+    "total": 1,
+    "expanded": [
+      "CLAUDIOLANDI"
+    ]
+  },
+  {
+    "territory": "Urbino",
+    "total": 7,
+    "expanded": []
+  },
+  {
+    "territory": "San Marino",
+    "total": 0,
+    "expanded": []
+  },
+  {
+    "territory": "San Severino",
+    "total": 0,
+    "expanded": []
+  },
+  {
+    "territory": "Senigallia",
+    "total": 0,
+    "expanded": []
+  },
+  {
+    "territory": "Carpi",
+    "total": 0,
+    "expanded": []
+  },
+  {
+    "territory": "Novellara",
+    "total": 0,
+    "expanded": []
+  }
+]

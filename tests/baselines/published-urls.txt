@@ -1,4 +1,5 @@
 /en/dynasty/acciaiuoli
+/en/dynasty/adorno
 /en/dynasty/alagon
 /en/dynasty/alania
 /en/dynasty/albani
@@ -19,7 +20,9 @@
 /en/dynasty/anjou-gatinais
 /en/dynasty/anjou-hungary
 /en/dynasty/anjou-taranto
+/en/dynasty/antelminelli
 /en/dynasty/apafi
+/en/dynasty/appiani
 /en/dynasty/aquinas
 /en/dynasty/aquino
 /en/dynasty/arianiti
@@ -70,6 +73,7 @@
 /en/dynasty/beaumont
 /en/dynasty/beauvau
 /en/dynasty/beer
+/en/dynasty/bentivoglio
 /en/dynasty/berlichingen
 /en/dynasty/bernadotte
 /en/dynasty/bethlen
@@ -86,6 +90,7 @@
 /en/dynasty/bonde
 /en/dynasty/borbon-orleans
 /en/dynasty/borghese
+/en/dynasty/borghesi
 /en/dynasty/borgia
 /en/dynasty/borja
 /en/dynasty/borjigin
@@ -166,8 +171,12 @@
 /en/dynasty/courtenay-edessa
 /en/dynasty/cumans
 /en/dynasty/cusani
+/en/dynasty/cybo-malaspina
 /en/dynasty/czartoryski
+/en/dynasty/da-carrara
+/en/dynasty/da-polenta
 /en/dynasty/da-ponte
+/en/dynasty/da-romano
 /en/dynasty/da-vinci
 /en/dynasty/dammartin
 /en/dynasty/dampierre
@@ -177,10 +186,12 @@
 /en/dynasty/de-brie
 /en/dynasty/de-got
 /en/dynasty/dejanovic
+/en/dynasty/del-carretto
 /en/dynasty/del-giocondo
 /en/dynasty/del-maino
 /en/dynasty/del-monte
 /en/dynasty/della-ciaia
+/en/dynasty/della-faggiola
 /en/dynasty/della-rovere
 /en/dynasty/della-scala
 /en/dynasty/deti
@@ -312,6 +323,7 @@
 /en/dynasty/lambertini
 /en/dynasty/lancaster
 /en/dynasty/lancia
+/en/dynasty/landi
 /en/dynasty/lando
 /en/dynasty/lara
 /en/dynasty/lascaris
@@ -349,10 +361,12 @@
 /en/dynasty/magalotti
 /en/dynasty/maidalchini
 /en/dynasty/maidelchini
+/en/dynasty/malaspina
 /en/dynasty/malatesta
 /en/dynasty/malipiero
 /en/dynasty/mancini
 /en/dynasty/manerola
+/en/dynasty/manfredi
 /en/dynasty/manica-de-lara
 /en/dynasty/manrique-de-lara
 /en/dynasty/manuel
@@ -423,16 +437,19 @@
 /en/dynasty/pallars
 /en/dynasty/pamphilj
 /en/dynasty/pantaleon
+/en/dynasty/paoli
 /en/dynasty/parentucelli
 /en/dynasty/patrasso
 /en/dynasty/patrazo
 /en/dynasty/penthievre
 /en/dynasty/pereira
 /en/dynasty/peretti
+/en/dynasty/petrucci
 /en/dynasty/pfirt
 /en/dynasty/piast
 /en/dynasty/piccinino
 /en/dynasty/piccolomini
+/en/dynasty/pico
 /en/dynasty/pignatelli
 /en/dynasty/pimentel
 /en/dynasty/pirovano
@@ -561,6 +578,7 @@
 /en/dynasty/vianden
 /en/dynasty/vignolles
 /en/dynasty/visconti
+/en/dynasty/visconti-of-pisa
 /en/dynasty/vitelli
 /en/dynasty/wallace
 /en/dynasty/warenne
@@ -641,6 +659,7 @@
 /en/person/alain-i-of-albret
 /en/person/alan-of-galloway
 /en/person/alberico-da-barbiano
+/en/person/alberico-i-cybo-malaspina
 /en/person/albert-casimir-duke-of-teschen
 /en/person/albert-frederick-of-prussia
 /en/person/albert-i-of-bavaria-straubing
@@ -724,6 +743,7 @@
 /en/person/alfonso-i-d-este
 /en/person/alfonso-i-de-braganza
 /en/person/alfonso-ii-d-este
+/en/person/alfonso-ii-del-carretto
 /en/person/alfonso-ii-of-aragon
 /en/person/alfonso-ii-of-naples
 /en/person/alfonso-ii-of-provence
@@ -852,9 +872,11 @@
 /en/person/anne-of-saxony
 /en/person/anne-of-swidnica
 /en/person/anne-of-zahringen
+/en/person/annibale-ii-bentivoglio
 /en/person/anthony-of-burgundy
 /en/person/anthony-ulrich-of-brunswick-wolfenbuttel
 /en/person/antoine-of-bourbon
+/en/person/antoine-of-lorraine
 /en/person/antoinette-of-bourbon
 /en/person/antonia-da-barignano
 /en/person/antonia-of-baux
@@ -864,6 +886,7 @@
 /en/person/antonio-farnese
 /en/person/antonio-grimani
 /en/person/antonio-vivaldi
+/en/person/antoniotto-adorno
 /en/person/aoife-of-leinster
 /en/person/archambaud-of-grailly
 /en/person/archduchess-helena-of-austria
@@ -894,12 +917,14 @@
 /en/person/arthur-iii-of-brittany
 /en/person/arthur-prince-of-wales
 /en/person/ascanio-colonna
+/en/person/astorre-iii-manfredi
 /en/person/august-aleksander-czartoryski
 /en/person/augusta-of-denmark
 /en/person/augusta-of-saxe-gotha
 /en/person/augustus-ii-of-poland
 /en/person/augustus-iii-of-poland
 /en/person/augustus-of-saxony
+/en/person/aurelia-borghesi
 /en/person/aymon-of-savoy
 /en/person/babenberg-s-leopold-vi
 /en/person/bagrat-i-of-mukhrani
@@ -1002,7 +1027,9 @@
 /en/person/bernardino-medici
 /en/person/bernardo-iii-de-baden-baden
 /en/person/bernardo-o-higgins
+/en/person/bertha-of-swabia
 /en/person/bertrand-du-guesclin
+/en/person/bertrand-of-saint-genies
 /en/person/bianca-della-rovere
 /en/person/bianca-giovanna-sforza
 /en/person/bianca-lancia-d-agliano
@@ -1061,9 +1088,11 @@
 /en/person/bonifacio-of-savoy
 /en/person/bonne-of-armagnac
 /en/person/borbon-s-bona
+/en/person/borghese-petrucci
 /en/person/boril-from-bulgaria
 /en/person/boril-of-bulgaria
 /en/person/boris-godunov
+/en/person/borso-d-este
 /en/person/bosio-i-sforza
 /en/person/bouchard-of-avesnes
 /en/person/braccio-da-montone
@@ -1096,6 +1125,7 @@
 /en/person/casimir-iii-of-poland
 /en/person/casimir-iv-of-poland
 /en/person/casimiro-iii-of-poland
+/en/person/castruccio-castracani
 /en/person/catalina-micaela-of-spain
 /en/person/caterina-colonna
 /en/person/caterina-conti
@@ -1164,7 +1194,9 @@
 /en/person/charles-felix-of-savoy
 /en/person/charles-frederick-duke-of-holstein-gottorp
 /en/person/charles-frederick-of-baden
+/en/person/charles-gonzaga-of-rethel
 /en/person/charles-i-de-armagnac
+/en/person/charles-i-gonzaga
 /en/person/charles-i-of-albret
 /en/person/charles-i-of-anjou
 /en/person/charles-i-of-armagnac
@@ -1179,9 +1211,11 @@
 /en/person/charles-ii-d-amboise
 /en/person/charles-ii-de-baden-durlach
 /en/person/charles-ii-del-palatinado
+/en/person/charles-ii-gonzaga
 /en/person/charles-ii-of-albret
 /en/person/charles-ii-of-baden-durlach
 /en/person/charles-ii-of-england
+/en/person/charles-ii-of-lorraine
 /en/person/charles-ii-of-naples
 /en/person/charles-ii-of-navarre
 /en/person/charles-ii-of-spain
@@ -1194,6 +1228,7 @@
 /en/person/charles-iii-william-of-baden-durlach
 /en/person/charles-iv-of-alencon
 /en/person/charles-iv-of-france
+/en/person/charles-iv-of-lorraine
 /en/person/charles-iv-of-luxembourg
 /en/person/charles-iv-of-spain
 /en/person/charles-ix-of-france
@@ -1280,6 +1315,7 @@
 /en/person/claudia-de-medici
 /en/person/claudia-felicitas-of-austria
 /en/person/claudine-of-brosse
+/en/person/claudio-landi
 /en/person/clement-iv
 /en/person/clement-ix
 /en/person/clement-v
@@ -1549,6 +1585,7 @@
 /en/person/erasmo-da-narni
 /en/person/ercole-i-d-este
 /en/person/ercole-ii-d-este
+/en/person/ercole-iii-d-este
 /en/person/eric-ii-of-pomerania
 /en/person/eric-of-pomerania
 /en/person/eric-xi-of-sweden
@@ -1595,6 +1632,8 @@
 /en/person/eugenio-iv
 /en/person/euphemia-of-rugen
 /en/person/evdokia-gorbataya-shuiskaya
+/en/person/ezzelino-iii-da-romano
+/en/person/fabio-petrucci
 /en/person/fabrizio-carafa
 /en/person/fabrizio-colonna
 /en/person/fadrique-alfonso-of-castile
@@ -1604,6 +1643,7 @@
 /en/person/fatima-bint-al-ahmar
 /en/person/federico-da-montefeltro
 /en/person/federico-de-arborea
+/en/person/federico-i-gonzaga
 /en/person/federico-ii-gonzaga
 /en/person/fedlimid-ua-conchobair
 /en/person/felipa-de-luxembourg
@@ -1635,6 +1675,7 @@
 /en/person/ferdinand-of-majorca
 /en/person/ferdinand-of-portugal
 /en/person/ferdinand-vi-of-spain
+/en/person/ferdinando-carlo-gonzaga
 /en/person/ferdinando-gonzaga
 /en/person/ferdinando-i-de-medici
 /en/person/ferdinando-ii-of-tuscany
@@ -1667,12 +1708,15 @@
 /en/person/francesco-i-d-este
 /en/person/francesco-i-sforza
 /en/person/francesco-ii-d-este
+/en/person/francesco-ii-da-carrara
 /en/person/francesco-ii-gonzaga
 /en/person/francesco-ii-sforza
+/en/person/francesco-iii-d-este
 /en/person/francesco-iv-gonzaga
 /en/person/francesco-maria-i-della-rovere
 /en/person/francesco-maria-ii-della-rovere
 /en/person/francesco-melzi
+/en/person/francesco-petrucci
 /en/person/francesco-piccinino
 /en/person/francesco-pignatelli
 /en/person/francesco-pignatelli-of-spinazzola
@@ -1691,6 +1735,7 @@
 /en/person/francis-i-rakoczi
 /en/person/francis-ii-duke-of-brittany
 /en/person/francis-ii-of-france
+/en/person/francis-ii-of-lorraine
 /en/person/francis-ii-of-the-holy-roman-empire
 /en/person/francis-ii-rakoczi
 /en/person/francis-of-anjou
@@ -1731,6 +1776,7 @@
 /en/person/frederick-i-of-brandenburg
 /en/person/frederick-i-of-brandenburg-ansbach
 /en/person/frederick-i-of-denmark
+/en/person/frederick-i-of-lorraine
 /en/person/frederick-i-of-meissen
 /en/person/frederick-i-of-naples
 /en/person/frederick-i-of-prussia
@@ -1743,6 +1789,7 @@
 /en/person/frederick-ii-of-brandenburg
 /en/person/frederick-ii-of-denmark
 /en/person/frederick-ii-of-hesse-kassel
+/en/person/frederick-ii-of-lorraine
 /en/person/frederick-ii-of-meissen
 /en/person/frederick-ii-of-saxony
 /en/person/frederick-ii-of-sicily
@@ -1753,6 +1800,7 @@
 /en/person/frederick-iii-de-meissen
 /en/person/frederick-iii-of-denmark
 /en/person/frederick-iii-of-holstein-gottorp
+/en/person/frederick-iii-of-lorraine
 /en/person/frederick-iii-of-meissen
 /en/person/frederick-iii-of-saxony
 /en/person/frederick-iii-of-sicily
@@ -1761,6 +1809,7 @@
 /en/person/frederick-iv-de-holstein-gottorp
 /en/person/frederick-iv-of-denmark
 /en/person/frederick-iv-of-holstein-gottorp
+/en/person/frederick-iv-of-lorraine
 /en/person/frederick-iv-of-the-palatinate
 /en/person/frederick-iv-of-thuringia
 /en/person/frederick-of-arborea
@@ -1885,9 +1934,11 @@
 /en/person/gian-giacomo-trivulzio
 /en/person/gian-giorgio-of-montferrat
 /en/person/gianandrea-doria
+/en/person/gianfrancesco-ii-pico
 /en/person/gilbert-de-clare
 /en/person/gilbert-de-clare-earl-of-gloucester
 /en/person/ginevra-cavalcanti
+/en/person/ginevra-sforza
 /en/person/giorgio-basta
 /en/person/giovanna-d-aragona
 /en/person/giovanna-da-montefeltro
@@ -1899,6 +1950,7 @@
 /en/person/giovanni-de-medici-il-popolano
 /en/person/giovanni-della-rovere
 /en/person/giovanni-di-bicci-de-medici
+/en/person/giovanni-ii-bentivoglio
 /en/person/giovanni-mocenigo
 /en/person/giovanni-morone
 /en/person/giovanni-sforza
@@ -1910,6 +1962,7 @@
 /en/person/giulia-farnese
 /en/person/giuliano-de-medici
 /en/person/giuliano-de-medici-giulianomedici1453
+/en/person/giulio-cesare-varano
 /en/person/giulio-pignatelli-de-cerchiara
 /en/person/gjergj-kastrioti-skanderbeg
 /en/person/gloget-ines
@@ -1994,6 +2047,7 @@
 /en/person/henry-ii-of-cyprus
 /en/person/henry-ii-of-england
 /en/person/henry-ii-of-france
+/en/person/henry-ii-of-lorraine
 /en/person/henry-ii-of-nassau
 /en/person/henry-ii-of-navarre
 /en/person/henry-ii-of-swidnica
@@ -2223,6 +2277,7 @@
 /en/person/ivanko-of-dobruja
 /en/person/ivaylo-of-bulgaria
 /en/person/jacobea-de-baden
+/en/person/jacopo-iv-appiani
 /en/person/jacopo-piccinino
 /en/person/jacopo-salviati
 /en/person/jacqueline-of-bavaria
@@ -2269,6 +2324,7 @@
 /en/person/jaunutis
 /en/person/jean-bureau
 /en/person/jean-de-dunois
+/en/person/jean-de-valette
 /en/person/jean-ii-le-maingre
 /en/person/jean-jacques-rousseau
 /en/person/jean-paul-marat
@@ -2401,6 +2457,7 @@
 /en/person/john-i-of-foix
 /en/person/john-i-of-france
 /en/person/john-i-of-holland
+/en/person/john-i-of-lorraine
 /en/person/john-i-of-nassau-dillenburg
 /en/person/john-i-of-nassau-siegen
 /en/person/john-i-of-portugal
@@ -2416,6 +2473,7 @@
 /en/person/john-ii-of-cleves
 /en/person/john-ii-of-cyprus
 /en/person/john-ii-of-france
+/en/person/john-ii-of-lorraine
 /en/person/john-ii-of-montferrat
 /en/person/john-ii-of-nevers
 /en/person/john-ii-of-portugal
@@ -2596,7 +2654,9 @@
 /en/person/leonardo-iii-tocco
 /en/person/leonardo-loredan
 /en/person/leonardo-of-pisa
+/en/person/leonello-d-este
 /en/person/leonhard-euler
+/en/person/leonhard-of-gorizia
 /en/person/leonor-de-albuquerque
 /en/person/leonor-de-castro
 /en/person/leonor-de-guzman
@@ -2638,6 +2698,7 @@
 /en/person/louis-eugene-of-wurttemberg
 /en/person/louis-eugenio-de-wurttemberg
 /en/person/louis-fadrique
+/en/person/louis-gonzaga-of-nevers
 /en/person/louis-grand-dauphin-of-france
 /en/person/louis-i-of-anjou
 /en/person/louis-i-of-bavaria
@@ -2721,6 +2782,7 @@
 /en/person/ludmila-of-bohemia
 /en/person/ludovico-i-of-saluzzo
 /en/person/ludovico-ii-of-saluzzo
+/en/person/ludovico-iii-gonzaga
 /en/person/ludovico-sforza
 /en/person/ludwig-van-beethoven
 /en/person/luigia-gonzaga
@@ -2903,6 +2965,7 @@
 /en/person/maria-fadrique
 /en/person/maria-farnese
 /en/person/maria-glebovna-of-beloozero
+/en/person/maria-gonzaga
 /en/person/maria-i-of-portugal
 /en/person/maria-josepha-of-austria
 /en/person/maria-josepha-of-saxony
@@ -3058,6 +3121,8 @@
 /en/person/matthew-stuart
 /en/person/matthew-stuart-earl-of-lennox
 /en/person/matthias-corvinus
+/en/person/matthias-i-of-lorraine
+/en/person/matthias-ii-of-lorraine
 /en/person/matthias-of-habsburg
 /en/person/maurice-of-hesse-kassel
 /en/person/maurice-of-orange
@@ -3153,22 +3218,27 @@
 /en/person/neagoe-basarab
 /en/person/nestan-darejan-of-kakheti
 /en/person/niccolo-da-tolentino
+/en/person/niccolo-iii-d-este
 /en/person/niccolo-machiavelli
 /en/person/niccolo-piccinino
 /en/person/nicholas-alexander-de-valac
 /en/person/nicholas-alexander-of-wallachia
+/en/person/nicholas-francis-of-lorraine
 /en/person/nicholas-i-of-russia
 /en/person/nicholas-iii
 /en/person/nicholas-iv
+/en/person/nicholas-of-lorraine
 /en/person/nicholas-v
 /en/person/nicola-pignatelli
 /en/person/nicolaus-copernicus
+/en/person/nicole-of-lorraine
 /en/person/nicolo-da-ponte
 /en/person/nicolo-marcello
 /en/person/nicolo-tron
 /en/person/nikita-romanovich-zakharyin-yuriev
 /en/person/nikola-iv-zrinski
 /en/person/nikola-vii-zrinski
+/en/person/nino-visconti
 /en/person/nizhni-novgorod-eudoxia
 /en/person/norway-s-haakon-iii
 /en/person/norway-s-haakon-v
@@ -3189,6 +3259,7 @@
 /en/person/osman-i
 /en/person/osman-ii
 /en/person/osman-iii
+/en/person/ostasio-iii-da-polenta
 /en/person/otakar-i-of-bohemia
 /en/person/ottaviano-de-medici
 /en/person/ottavio-farnese
@@ -3212,9 +3283,11 @@
 /en/person/pacifica-brandano
 /en/person/pamfilio-pamphilj
 /en/person/pandolfo-iii-malatesta
+/en/person/pandolfo-petrucci
 /en/person/paolo-riario
 /en/person/pasquale-cicogna
 /en/person/pasquale-malipiero
+/en/person/pasquale-paoli
 /en/person/patrascu-the-good
 /en/person/patrick-sarsfield
 /en/person/paul-i-of-russia
@@ -3317,6 +3390,7 @@
 /en/person/philippa-of-luxembourg
 /en/person/philippe-i-duke-of-orleans
 /en/person/philippe-ii-of-orleans
+/en/person/philippe-villiers-de-l-isle-adam
 /en/person/piccarda-bueri
 /en/person/pier-luigi-de-borgia
 /en/person/pier-luigi-farnese
@@ -3363,6 +3437,7 @@
 /en/person/radu-paisie
 /en/person/radu-serban
 /en/person/rafal-leszczynski
+/en/person/raffaele-petrucci
 /en/person/raffaello-della-rovere
 /en/person/raimundo-iii-of-tripoli
 /en/person/ralph-neville
@@ -3388,6 +3463,7 @@
 /en/person/renata-of-lorraine
 /en/person/rene-descartes
 /en/person/rene-i-of-anjou
+/en/person/rene-ii-of-lorraine
 /en/person/rene-of-alencon
 /en/person/renee-of-france
 /en/person/richard-bourke
@@ -3409,6 +3485,7 @@
 /en/person/richard-wall
 /en/person/richeza-of-denmark
 /en/person/richeza-of-sweden
+/en/person/rinaldo-d-este
 /en/person/rita-of-armenia
 /en/person/robert-count-of-clermont
 /en/person/robert-de-brus
@@ -3465,6 +3542,7 @@
 /en/person/rudolf-ii-of-the-holy-roman-empire
 /en/person/rudolf-iii-of-habsburg
 /en/person/rudolf-iv-of-austria
+/en/person/rudolph-of-lorraine
 /en/person/rupert-ii-of-the-palatinate
 /en/person/rupert-of-germany
 /en/person/rusudan-of-circassia
@@ -3488,6 +3566,7 @@
 /en/person/sancho-vii-of-navarre
 /en/person/sancia-of-aragon
 /en/person/sandalj-hranic-kosaca
+/en/person/sante-bentivoglio
 /en/person/sara-theodora-of-bulgaria
 /en/person/sciarra-colonna
 /en/person/scipione-borghese
@@ -3528,6 +3607,7 @@
 /en/person/simion-movila
 /en/person/simon-i-of-kartli
 /en/person/simon-ii-of-kartli
+/en/person/simon-ii-of-lorraine
 /en/person/simon-of-imereti
 /en/person/simone-boccanegra
 /en/person/simun-bakac-erdody
@@ -3567,6 +3647,7 @@
 /en/person/sophie-magdalene-of-brandenburg-kulmbach
 /en/person/sophie-of-brandenburg
 /en/person/sophie-of-mecklenburg
+/en/person/spinetta-malaspina
 /en/person/sratsimir-de-kran
 /en/person/sratsimir-of-kran
 /en/person/stanis-aw-ii-august-poniatowski
@@ -3649,7 +3730,9 @@
 /en/person/teresa-gille-lourenco
 /en/person/teresa-kunigunde-sobieska
 /en/person/teresa-of-entenza
+/en/person/theobald-i-of-lorraine
 /en/person/theobald-i-of-navarre
+/en/person/theobald-ii-of-lorraine
 /en/person/theobald-ii-of-navarre
 /en/person/theobald-iii-of-champagne
 /en/person/theodora-kantakouzene
@@ -3696,6 +3779,7 @@
 /en/person/tvrtko-ii-of-bosnia
 /en/person/ugone-ii-of-arborea
 /en/person/ugone-iii-de-arborea
+/en/person/uguccione-della-faggiola
 /en/person/uliana-fiodorovna
 /en/person/ulrich-of-wurttemberg
 /en/person/ulrich-v-of-wurttemberg
@@ -3787,6 +3871,7 @@
 /en/person/walter-de-burgh
 /en/person/walter-de-burgh-earl-of-ulster
 /en/person/walter-stewart
+/en/person/walter-vi-of-brienne
 /en/person/walther-von-cronberg
 /en/person/wartislaw-vii-of-pomerania
 /en/person/wat-tyler
@@ -3866,6 +3951,7 @@
 /en/person/yolanda-de-dreux
 /en/person/yolanda-of-courtenay
 /en/person/yolanda-of-poland
+/en/person/yolande-of-anjou
 /en/person/yolande-of-aragon
 /en/person/yolande-of-bar
 /en/person/yolande-of-dreux
@@ -4872,6 +4958,7 @@
 /en/territory/frisian-freedom
 /en/territory/furstenberg
 /en/territory/further-austria
+/en/territory/galicia-volhynia
 /en/territory/galicia-volinia
 /en/territory/galindian
 /en/territory/galindians-and-sudovians
@@ -5723,6 +5810,7 @@
 /en/territory/zurich-under-the-zahringer
 /en/territory/zurich-under-the-zahringers
 /es/dinastia/acciaiuoli
+/es/dinastia/adorno
 /es/dinastia/alagon
 /es/dinastia/alania
 /es/dinastia/albani
@@ -5742,7 +5830,9 @@
 /es/dinastia/anjou-gatinais
 /es/dinastia/anjou-hungria
 /es/dinastia/anjou-tarento
+/es/dinastia/antelminelli
 /es/dinastia/apafi
+/es/dinastia/appiani
 /es/dinastia/aquino
 /es/dinastia/aragon-urgel
 /es/dinastia/arianiti
@@ -5789,6 +5879,7 @@
 /es/dinastia/beaujeu
 /es/dinastia/beaumont
 /es/dinastia/beauvau
+/es/dinastia/bentivoglio
 /es/dinastia/berlichingen
 /es/dinastia/bernadotte
 /es/dinastia/bethlen
@@ -5808,6 +5899,7 @@
 /es/dinastia/borbon-orleans-gaston
 /es/dinastia/borbon-parma
 /es/dinastia/borghese
+/es/dinastia/borghesi
 /es/dinastia/borgona
 /es/dinastia/borgona-portugal
 /es/dinastia/borja
@@ -5881,9 +5973,13 @@
 /es/dinastia/courtenay-edesa
 /es/dinastia/cumanos
 /es/dinastia/cusani
+/es/dinastia/cybo-malaspina
 /es/dinastia/czartoryski
 /es/dinastia/d-avalos
+/es/dinastia/da-carrara
+/es/dinastia/da-polenta
 /es/dinastia/da-ponte
+/es/dinastia/da-romano
 /es/dinastia/da-vinci
 /es/dinastia/dammartin
 /es/dinastia/dampierre
@@ -5892,10 +5988,12 @@
 /es/dinastia/de-brie
 /es/dinastia/de-got
 /es/dinastia/dejanovic
+/es/dinastia/del-carretto
 /es/dinastia/del-giocondo
 /es/dinastia/del-maino
 /es/dinastia/del-monte
 /es/dinastia/della-ciaia
+/es/dinastia/della-faggiola
 /es/dinastia/della-rovere
 /es/dinastia/della-scala
 /es/dinastia/desconocida
@@ -6017,6 +6115,7 @@
 /es/dinastia/lambertini
 /es/dinastia/lancaster
 /es/dinastia/lancia
+/es/dinastia/landi
 /es/dinastia/lando
 /es/dinastia/lara
 /es/dinastia/lascaris
@@ -6048,10 +6147,12 @@
 /es/dinastia/machiavelli
 /es/dinastia/magalotti
 /es/dinastia/maidalchini
+/es/dinastia/malaspina
 /es/dinastia/malatesta
 /es/dinastia/malipiero
 /es/dinastia/mancini
 /es/dinastia/manerola
+/es/dinastia/manfredi
 /es/dinastia/manrique-de-lara
 /es/dinastia/manuel
 /es/dinastia/mar
@@ -6115,16 +6216,19 @@
 /es/dinastia/pallars
 /es/dinastia/pamphilj
 /es/dinastia/pantaleon
+/es/dinastia/paoli
 /es/dinastia/parentucelli
 /es/dinastia/patrasso
 /es/dinastia/penthievre
 /es/dinastia/pereira
 /es/dinastia/peretti
+/es/dinastia/petrucci
 /es/dinastia/pfirt
 /es/dinastia/piast
 /es/dinastia/piasta
 /es/dinastia/piccinino
 /es/dinastia/piccolomini
+/es/dinastia/pico
 /es/dinastia/pignatelli
 /es/dinastia/pimentel
 /es/dinastia/pirovano
@@ -6246,6 +6350,7 @@
 /es/dinastia/vianden
 /es/dinastia/vignolles
 /es/dinastia/visconti
+/es/dinastia/visconti-de-pisa
 /es/dinastia/vitelli
 /es/dinastia/wallace
 /es/dinastia/warenne
@@ -6955,6 +7060,7 @@
 /es/persona/alain-i-de-albret
 /es/persona/alan-de-galloway
 /es/persona/alberico-da-barbiano
+/es/persona/alberico-i-cybo-malaspina
 /es/persona/albertina-federica-de-baden-durlach
 /es/persona/albertina-ines-de-orange-nassau
 /es/persona/alberto-de-prusia
@@ -7041,6 +7147,7 @@
 /es/persona/alfonso-ii-de-napoles
 /es/persona/alfonso-ii-de-portugal
 /es/persona/alfonso-ii-de-provenza
+/es/persona/alfonso-ii-del-carretto
 /es/persona/alfonso-iii-de-aragon
 /es/persona/alfonso-iii-de-este
 /es/persona/alfonso-iii-de-portugal
@@ -7159,6 +7266,7 @@
 /es/persona/anna-colonna
 /es/persona/anna-jablonowska
 /es/persona/annabella-drummond
+/es/persona/annibale-ii-bentivoglio
 /es/persona/antonia-da-barignano
 /es/persona/antonia-de-baux
 /es/persona/antonia-salimbeni
@@ -7167,10 +7275,12 @@
 /es/persona/antonio-barberini-antoniobarberini-sr
 /es/persona/antonio-de-borbon
 /es/persona/antonio-de-borgona
+/es/persona/antonio-de-lorena
 /es/persona/antonio-farnesio
 /es/persona/antonio-grimani
 /es/persona/antonio-ulrico-de-brunswick-wolfenbuttel
 /es/persona/antonio-vivaldi
+/es/persona/antoniotto-adorno
 /es/persona/aoife-de-leinster
 /es/persona/archambaud-de-grailly
 /es/persona/archibald-douglas
@@ -7192,6 +7302,7 @@
 /es/persona/arturo-ii-de-bretana
 /es/persona/arturo-iii-de-bretana
 /es/persona/ascanio-colonna
+/es/persona/astorre-iii-manfredi
 /es/persona/augusta-de-dinamarca
 /es/persona/augusta-de-sajonia-gotha
 /es/persona/augusto-alejandro-czartoryski
@@ -7199,6 +7310,7 @@
 /es/persona/augusto-guillermo-de-prusia
 /es/persona/augusto-ii-de-polonia
 /es/persona/augusto-iii-de-polonia
+/es/persona/aurelia-borghesi
 /es/persona/bagrat-i-de-mukhrani
 /es/persona/bagrat-iii-de-imericia
 /es/persona/bagrat-v-de-georgia
@@ -7288,7 +7400,9 @@
 /es/persona/bernardo-iii-de-baden-baden
 /es/persona/bernardo-o-higgins
 /es/persona/bernardo-vii-de-armagnac
+/es/persona/berta-de-suabia
 /es/persona/bertrand-du-guesclin
+/es/persona/bertrando-de-saint-genies
 /es/persona/bianca-della-rovere
 /es/persona/bianca-giovanna-sforza
 /es/persona/bianca-lancia-d-agliano
@@ -7340,8 +7454,10 @@
 /es/persona/bonifacio-iv-de-monferrato
 /es/persona/bonifacio-ix
 /es/persona/bonifacio-viii
+/es/persona/borghese-petrucci
 /es/persona/boril-de-bulgaria
 /es/persona/boris-godunov
+/es/persona/borso-de-este
 /es/persona/bosio-i-sforza
 /es/persona/bouchard-de-avesnes
 /es/persona/braccio-da-montone
@@ -7382,6 +7498,7 @@
 /es/persona/carlos-federico-de-baden
 /es/persona/carlos-federico-de-holstein-gottorp
 /es/persona/carlos-felix-de-saboya
+/es/persona/carlos-gonzaga-de-rethel
 /es/persona/carlos-i
 /es/persona/carlos-i-de-albret
 /es/persona/carlos-i-de-armagnac
@@ -7391,15 +7508,18 @@
 /es/persona/carlos-i-de-nevers
 /es/persona/carlos-i-de-orleans
 /es/persona/carlos-i-de-saboya
+/es/persona/carlos-i-gonzaga
 /es/persona/carlos-i-napoles
 /es/persona/carlos-ii-de-albret
 /es/persona/carlos-ii-de-baden-durlach
 /es/persona/carlos-ii-de-espana
 /es/persona/carlos-ii-de-estiria
 /es/persona/carlos-ii-de-inglaterra
+/es/persona/carlos-ii-de-lorena
 /es/persona/carlos-ii-de-napoles
 /es/persona/carlos-ii-de-navarra
 /es/persona/carlos-ii-del-palatinado
+/es/persona/carlos-ii-gonzaga
 /es/persona/carlos-iii-de-espana
 /es/persona/carlos-iii-de-lorena
 /es/persona/carlos-iii-de-napoles-y-ii-de-hungria
@@ -7410,6 +7530,7 @@
 /es/persona/carlos-iv-de-alencon
 /es/persona/carlos-iv-de-espana
 /es/persona/carlos-iv-de-francia
+/es/persona/carlos-iv-de-lorena
 /es/persona/carlos-iv-de-luxemburgo
 /es/persona/carlos-ix-de-francia
 /es/persona/carlos-ix-de-suecia
@@ -7454,6 +7575,7 @@
 /es/persona/casimiro-czartoryski
 /es/persona/casimiro-iii
 /es/persona/casimiro-iv
+/es/persona/castruccio-castracani
 /es/persona/catalina-cornaro
 /es/persona/catalina-de-anjou
 /es/persona/catalina-de-aragon
@@ -7520,6 +7642,7 @@
 /es/persona/claudina-de-brosse
 /es/persona/claudio-de-lorena
 /es/persona/claudio-de-lorena-duque-de-guisa
+/es/persona/claudio-landi
 /es/persona/clemencia-de-habsburgo
 /es/persona/clemencia-de-hungria
 /es/persona/clemente-iv
@@ -7755,6 +7878,7 @@
 /es/persona/enrique-ii-de-chipre-y-jerusalen
 /es/persona/enrique-ii-de-francia
 /es/persona/enrique-ii-de-inglaterra
+/es/persona/enrique-ii-de-lorena
 /es/persona/enrique-ii-de-nassau
 /es/persona/enrique-ii-de-navarra
 /es/persona/enrique-ii-de-swidnica
@@ -7860,6 +7984,8 @@
 /es/persona/eugenio-iv
 /es/persona/eugenio-mauricio-de-saboya-carignano
 /es/persona/evdokia-gorbataya-shuiskaya
+/es/persona/ezzelino-iii-da-romano
+/es/persona/fabio-petrucci
 /es/persona/fabrizio-carafa
 /es/persona/fabrizio-colonna
 /es/persona/fadique-de-castilla
@@ -7895,6 +8021,7 @@
 /es/persona/federico-i-de-brandeburgo
 /es/persona/federico-i-de-brandeburgo-ansbach
 /es/persona/federico-i-de-dinamarca
+/es/persona/federico-i-de-lorena
 /es/persona/federico-i-de-meissen
 /es/persona/federico-i-de-napoles
 /es/persona/federico-i-de-prusia
@@ -7903,10 +8030,12 @@
 /es/persona/federico-i-de-wurtemberg
 /es/persona/federico-i-de-wurttemberg
 /es/persona/federico-i-del-palatinado
+/es/persona/federico-i-gonzaga
 /es/persona/federico-ii-de-babenberg
 /es/persona/federico-ii-de-brandeburgo
 /es/persona/federico-ii-de-dinamarca
 /es/persona/federico-ii-de-hesse-kassel
+/es/persona/federico-ii-de-lorena
 /es/persona/federico-ii-de-meissen
 /es/persona/federico-ii-de-prusia
 /es/persona/federico-ii-de-sajonia
@@ -7918,12 +8047,14 @@
 /es/persona/federico-iii
 /es/persona/federico-iii-de-dinamarca
 /es/persona/federico-iii-de-holstein-gottorp
+/es/persona/federico-iii-de-lorena
 /es/persona/federico-iii-de-meissen
 /es/persona/federico-iii-de-sajonia
 /es/persona/federico-iii-de-sicilia
 /es/persona/federico-iii-del-palatinado
 /es/persona/federico-iv-de-dinamarca
 /es/persona/federico-iv-de-holstein-gottorp
+/es/persona/federico-iv-de-lorena
 /es/persona/federico-iv-de-turingia
 /es/persona/federico-iv-del-palatinado
 /es/persona/federico-principe-de-gales
@@ -7983,6 +8114,7 @@
 /es/persona/feodosia-mstislavna
 /es/persona/fernando-alvarez-de-toledo-y-pimentel
 /es/persona/fernando-carlos-de-austria-tirol
+/es/persona/fernando-carlos-gonzaga
 /es/persona/fernando-de-austria
 /es/persona/fernando-de-austria-cardenal-infante
 /es/persona/fernando-de-avalos
@@ -8038,6 +8170,7 @@
 /es/persona/francesco-maria-i-della-rovere
 /es/persona/francesco-maria-ii-della-rovere
 /es/persona/francesco-melzi
+/es/persona/francesco-petrucci
 /es/persona/francesco-piccinino
 /es/persona/francesco-pignatelli
 /es/persona/francesco-pignatelli-de-spinazzola
@@ -8073,13 +8206,16 @@
 /es/persona/francisco-i-esteban-del-sacro-imperio
 /es/persona/francisco-i-rakoczi
 /es/persona/francisco-i-sforza
+/es/persona/francisco-ii-da-carrara
 /es/persona/francisco-ii-de-bretana
 /es/persona/francisco-ii-de-este
 /es/persona/francisco-ii-de-francia
+/es/persona/francisco-ii-de-lorena
 /es/persona/francisco-ii-del-sacro-imperio
 /es/persona/francisco-ii-gonzaga
 /es/persona/francisco-ii-rakoczi
 /es/persona/francisco-ii-sforza
+/es/persona/francisco-iii-de-este
 /es/persona/francisco-iv-gonzaga
 /es/persona/francisco-javier-de-sajonia
 /es/persona/francisco-pizarro
@@ -8135,9 +8271,11 @@
 /es/persona/gian-gastone-de-toscana
 /es/persona/gian-giacomo-trivulzio
 /es/persona/gianandrea-doria
+/es/persona/gianfrancesco-ii-pico
 /es/persona/gilbert-de-clare
 /es/persona/gilbert-de-clare-conde-de-gloucester
 /es/persona/ginevra-cavalcanti
+/es/persona/ginevra-sforza
 /es/persona/giorgio-basta
 /es/persona/giovanna-d-aragona
 /es/persona/giovanna-da-montefeltro
@@ -8148,6 +8286,7 @@
 /es/persona/giovanni-de-medici-il-popolano
 /es/persona/giovanni-della-rovere
 /es/persona/giovanni-di-bicci-de-medici
+/es/persona/giovanni-ii-bentivoglio
 /es/persona/giovanni-mocenigo
 /es/persona/giovanni-morone
 /es/persona/giovanni-sforza
@@ -8159,6 +8298,7 @@
 /es/persona/giulia-farnese
 /es/persona/giuliano-de-medici-giulianomedici
 /es/persona/giuliano-de-medici-giulianomedici1453
+/es/persona/giulio-cesare-varano
 /es/persona/giulio-pignatelli-de-cerchiara
 /es/persona/gjergj-kastrioti-skanderbeg
 /es/persona/godofredo-ii-de-bretana
@@ -8176,6 +8316,7 @@
 /es/persona/gregorio-xiv
 /es/persona/gregorio-xv
 /es/persona/gryzelda-zamoyska
+/es/persona/gualterio-vi-de-brienne
 /es/persona/guidantonio-da-montefeltro
 /es/persona/guido-condestable-de-chipre
 /es/persona/guido-de-dampierre
@@ -8262,6 +8403,7 @@
 /es/persona/heraclio-ii-de-georgia
 /es/persona/hercules-i-de-este
 /es/persona/hercules-ii-de-este
+/es/persona/hercules-iii-de-este
 /es/persona/hermann-i-de-turingia
 /es/persona/hermann-ii-de-turingia
 /es/persona/hernan-cortes
@@ -8488,6 +8630,7 @@
 /es/persona/jacobo-iv-de-escocia
 /es/persona/jacobo-v-de-escocia
 /es/persona/jacobo-vi-de-escocia-y-i-de-inglaterra
+/es/persona/jacopo-iv-appiani
 /es/persona/jacopo-piccinino
 /es/persona/jacopo-salviati
 /es/persona/jaime-de-baux
@@ -8516,6 +8659,7 @@
 /es/persona/jaunutis
 /es/persona/jean-bureau
 /es/persona/jean-de-dunois
+/es/persona/jean-de-valette
 /es/persona/jean-ii-le-maingre
 /es/persona/jean-jacques-rousseau
 /es/persona/jean-paul-marat
@@ -8669,6 +8813,7 @@
 /es/persona/juan-i-de-francia
 /es/persona/juan-i-de-holanda
 /es/persona/juan-i-de-inglaterra
+/es/persona/juan-i-de-lorena
 /es/persona/juan-i-de-nassau-dillenburg
 /es/persona/juan-i-de-nassau-siegen
 /es/persona/juan-i-de-portugal
@@ -8686,6 +8831,7 @@
 /es/persona/juan-ii-de-cleveris
 /es/persona/juan-ii-de-dinamarca
 /es/persona/juan-ii-de-francia
+/es/persona/juan-ii-de-lorena
 /es/persona/juan-ii-de-monferrato
 /es/persona/juan-ii-de-nevers
 /es/persona/juan-ii-de-portugal
@@ -8851,10 +8997,12 @@
 /es/persona/leon-xi
 /es/persona/leonardo-da-vinci
 /es/persona/leonardo-de-alagon
+/es/persona/leonardo-de-gorizia
 /es/persona/leonardo-de-pisa
 /es/persona/leonardo-della-rovere
 /es/persona/leonardo-iii-tocco
 /es/persona/leonardo-loredan
+/es/persona/leonello-de-este
 /es/persona/leonhard-euler
 /es/persona/leonor-d-olbreuse
 /es/persona/leonor-de-alburquerque
@@ -8929,6 +9077,7 @@
 /es/persona/ludmila-de-bohemia
 /es/persona/ludovico-i-de-saluzzo
 /es/persona/ludovico-ii-de-saluzzo
+/es/persona/ludovico-iii-gonzaga
 /es/persona/ludovico-sforza
 /es/persona/ludwig-van-beethoven
 /es/persona/luigia-gonzaga
@@ -8950,6 +9099,7 @@
 /es/persona/luis-de-tarento
 /es/persona/luis-eugenio-de-wurttemberg
 /es/persona/luis-fadrique
+/es/persona/luis-gonzaga-de-nevers
 /es/persona/luis-i
 /es/persona/luis-i-de-anjou
 /es/persona/luis-i-de-baviera
@@ -9215,6 +9365,7 @@
 /es/persona/maria-fadrique
 /es/persona/maria-farnesio
 /es/persona/maria-glebovna-de-beloozero
+/es/persona/maria-gonzaga
 /es/persona/maria-i-de-escocia
 /es/persona/maria-i-de-hungria
 /es/persona/maria-i-de-inglaterra
@@ -9279,7 +9430,9 @@
 /es/persona/mateo-de-foix
 /es/persona/mateo-estuardo
 /es/persona/mateo-estuardo-conde-de-lennox
+/es/persona/mateo-i-de-lorena
 /es/persona/mateo-i-visconti
+/es/persona/mateo-ii-de-lorena
 /es/persona/matias-corvino
 /es/persona/matias-de-habsburgo
 /es/persona/matilde-de-artois
@@ -9393,11 +9546,15 @@
 /es/persona/nicola-pignatelli
 /es/persona/nicolas-alejandro-de-valaquia
 /es/persona/nicolas-copernico
+/es/persona/nicolas-de-lorena
+/es/persona/nicolas-francisco-de-lorena
 /es/persona/nicolas-i-de-rusia
 /es/persona/nicolas-iii
+/es/persona/nicolas-iii-de-este
 /es/persona/nicolas-iv
 /es/persona/nicolas-maquiavelo
 /es/persona/nicolas-v
+/es/persona/nicolasa-de-lorena
 /es/persona/nicolo-da-ponte
 /es/persona/nicolo-marcello
 /es/persona/nicolo-tron
@@ -9421,6 +9578,7 @@
 /es/persona/osman-i
 /es/persona/osman-ii
 /es/persona/osman-iii
+/es/persona/ostasio-iii-da-polenta
 /es/persona/otakar-i-de-bohemia
 /es/persona/otakar-ii
 /es/persona/oton-de-austria
@@ -9443,9 +9601,11 @@
 /es/persona/pacifica-brandano
 /es/persona/pamfilio-pamphilj
 /es/persona/pandolfo-iii-malatesta
+/es/persona/pandolfo-petrucci
 /es/persona/paolo-riario
 /es/persona/pasquale-cicogna
 /es/persona/pasquale-malipiero
+/es/persona/pasquale-paoli
 /es/persona/patrascu-el-bueno
 /es/persona/patrick-sarsfield
 /es/persona/paulina-bonaparte
@@ -9496,6 +9656,7 @@
 /es/persona/petru-ii-de-moldavia
 /es/persona/petru-rares
 /es/persona/phelim-o-neill
+/es/persona/philippe-villiers-de-l-isle-adam
 /es/persona/piccarda-bueri
 /es/persona/pier-luigi-farnese
 /es/persona/pier-luigi-farnesio
@@ -9536,6 +9697,7 @@
 /es/persona/radu-paisie
 /es/persona/radu-serban
 /es/persona/rafal-leszczynski
+/es/persona/raffaele-petrucci
 /es/persona/raffaello-della-rovere
 /es/persona/raimundo-de-poitiers
 /es/persona/raimundo-ii-trencavel
@@ -9553,6 +9715,7 @@
 /es/persona/ranuccio-ii-farnesio
 /es/persona/red-hugh-o-donnell
 /es/persona/reinaldo-de-chatillon
+/es/persona/reinaldo-de-este
 /es/persona/reinaldo-ii-de-gueldres
 /es/persona/reinaldo-iii-de-gueldres
 /es/persona/reinaldo-iv-de-gueldres
@@ -9560,6 +9723,7 @@
 /es/persona/renata-de-lorena
 /es/persona/renato-de-alencon
 /es/persona/renato-i-de-anjou
+/es/persona/renato-ii-de-lorena
 /es/persona/rene-descartes
 /es/persona/ricardo-de-bretana
 /es/persona/ricardo-de-conisburgh
@@ -9599,6 +9763,7 @@
 /es/persona/roberto-iii-de-artois
 /es/persona/roberto-iii-de-escocia
 /es/persona/roberto-iii-de-flandes
+/es/persona/rodolfo-de-lorena
 /es/persona/rodolfo-i-de-habsburgo
 /es/persona/rodolfo-i-del-palatinado
 /es/persona/rodolfo-ii-de-habsburgo
@@ -9656,6 +9821,7 @@
 /es/persona/sandalj-hranic-kosaca
 /es/persona/santa-eduviges-i
 /es/persona/santa-isabel-de-aragon
+/es/persona/sante-bentivoglio
 /es/persona/santo-tomas-de-aquino
 /es/persona/sara-teodora-de-bulgaria
 /es/persona/sciarra-colonna
@@ -9694,6 +9860,7 @@
 /es/persona/simon-de-imericia
 /es/persona/simon-i-de-kartli
 /es/persona/simon-ii-de-kartli
+/es/persona/simon-ii-de-lorena
 /es/persona/simone-boccanegra
 /es/persona/simun-bakac-erdody
 /es/persona/sixto-iv
@@ -9727,6 +9894,7 @@
 /es/persona/sofia-tarnowska
 /es/persona/soliman-i
 /es/persona/sor-juana-ines-de-la-cruz
+/es/persona/spinetta-malaspina
 /es/persona/sratsimir-de-kran
 /es/persona/stanislaw-poniatowski
 /es/persona/stefan-brankovic
@@ -9766,8 +9934,10 @@
 /es/persona/teimuraz-i-de-kajetia
 /es/persona/teimuraz-i-de-mukhrani
 /es/persona/teimuraz-ii-de-georgia
+/es/persona/teobaldo-i-de-lorena
 /es/persona/teobaldo-i-de-navarra
 /es/persona/teobaldo-ii
+/es/persona/teobaldo-ii-de-lorena
 /es/persona/teobaldo-iii-de-champana
 /es/persona/teobaldo-visconti
 /es/persona/teodora-cantacuzena
@@ -9816,8 +9986,10 @@
 /es/persona/tuta-gurieli
 /es/persona/tvrtko-i-de-bosnia
 /es/persona/tvrtko-ii-de-bosnia
+/es/persona/ugolino-visconti
 /es/persona/ugone-ii-de-arborea
 /es/persona/ugone-iii-de-arborea
+/es/persona/uguccione-della-faggiola
 /es/persona/uliana-fiodorovna
 /es/persona/ulrica-leonor-de-dinamarca
 /es/persona/ulrica-leonor-de-suecia
@@ -9918,6 +10090,7 @@
 /es/persona/wolfgang-del-palatinado-zweibrucken
 /es/persona/wolfgang-guillermo-del-palatinado-neuburg
 /es/persona/yaroslav-ii-de-vladimir
+/es/persona/yolanda-de-anjou
 /es/persona/yolanda-de-aragon
 /es/persona/yolanda-de-courtenay
 /es/persona/yolanda-de-dreux

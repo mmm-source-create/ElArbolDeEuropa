@@ -11,6 +11,10 @@ export const TERRITORIOS = Object.freeze({
   ...BALKANS_FULL_TERRITORIES,
   ...IBERIA_ITALY_TERRITORIES,
   ...FRANCE_LOW_COUNTRIES_TERRITORIES,
+  'Bar': {...FRANCE_LOW_COUNTRIES_TERRITORIES.Bar,clase:'ducado',etapas:[{desde:1200,hasta:1353,clase:'condado'},{desde:1354,clase:'ducado'}]},
+  'Piombino': {...IBERIA_ITALY_TERRITORIES.Piombino,etapas:[{desde:1200,hasta:1593,clase:'señorío'},{desde:1594,clase:'principado'}]},
+  'Guastalla': {...IBERIA_ITALY_TERRITORIES.Guastalla,etapas:[{desde:1200,hasta:1427,clase:'señorío'},{desde:1428,hasta:1620,clase:'condado'},{desde:1621,clase:'ducado'}]},
+  'Lucca': {...IBERIA_ITALY_TERRITORIES.Lucca,etapas:[{desde:1327,hasta:1328,clase:'ducado'}]},
   'Anhalt-Dessau': {clase:'principado',naturaleza:'entidad',componentes:[],nota:'Principado de la rama ascania de Dessau. No equivale a todos los principados de Anhalt; su superficie personal sigue pendiente de delimitación en las celdas del Atlas.'},
   'Anhalt-Zerbst': {clase:'principado',naturaleza:'entidad',componentes:[],nota:'Principado de la rama ascania de Zerbst, con la herencia separada de Jever. El mapa limita el gobierno personal a los núcleos documentados; no incluye Dessau o Bernburg.'},
   "Comuna de Mljet": {"clase":"gobierno","naturaleza":"entidad","componentes":[],"desde":1345,"hasta":1409,"nota":"Comuna autónoma bajo señorío benedictino; estatuto de 1345 e incorporación definitiva a Ragusa en 1410. Gobierno colectivo, sin inventar una sucesión de abades o rectores."},
@@ -410,7 +414,8 @@ export const TERRITORIOS = Object.freeze({
   "Módena": {
     "clase": "ducado",
     "naturaleza": "entidad",
-    "componentes": []
+    "componentes": [],
+    "etapas":[{"desde":1200,"hasta":1451,"clase":"señorío"},{"desde":1452,"clase":"ducado"}]
   },
   "Orleans": {
     "clase": "ducado",
@@ -910,7 +915,8 @@ export const TERRITORIOS = Object.freeze({
   "Camerino": {
     "clase": "ciudad",
     "naturaleza": "entidad",
-    "componentes": []
+    "componentes": [],
+    "etapas":[{"desde":1200,"hasta":1514,"clase":"señorío"},{"desde":1515,"clase":"ducado"}]
   },
   "Cervia": {
     "clase": "ciudad",

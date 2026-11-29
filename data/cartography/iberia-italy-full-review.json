@@ -22896,9 +22896,10 @@
       "sourceKeys": [
         "urgell",
         "pallars",
-        "ign-iberia"
+        "ign-iberia",
+        "seu6311"
       ],
-      "note": "Celda regional del Urgellet: jurisdicción temporal episcopal en la sede y comunidades y valles del Principado. El dominio de la sede no extiende al obispo toda la celda ni al rey el coprincipado andorrano.",
+      "note": "La Seu y el Urgellet, en Cataluña, dentro de la Corona de Aragón y posteriormente de la Monarquía Hispánica. El obispo conserva su señorío temporal en la ciudad. El coprincipado de Andorra tiene una jurisdicción distinta.",
       "authorityCondition": "composición geográfica",
       "ids": [
         "Seu_Durgell"
@@ -22917,9 +22918,10 @@
       "sourceKeys": [
         "urgell",
         "pallars",
-        "ign-iberia"
+        "ign-iberia",
+        "seu6311"
       ],
-      "note": "Celda regional del Urgellet: jurisdicción temporal episcopal en la sede y comunidades y valles del Principado. El dominio de la sede no extiende al obispo toda la celda ni al rey el coprincipado andorrano.",
+      "note": "La Seu y el Urgellet, en Cataluña, dentro de la Corona de Aragón y posteriormente de la Monarquía Hispánica. El obispo conserva su señorío temporal en la ciudad. El coprincipado de Andorra tiene una jurisdicción distinta.",
       "authorityCondition": "composición geográfica",
       "ids": [
         "Seu_Durgell"
@@ -25051,6 +25053,11 @@
       "title": "Archivio di Stato di Piacenza · Miscellanea Ottolenghi",
       "url": "https://archiviodistatopiacenza.cultura.gov.it/wp-content/uploads/2025/02/MISCELLANEA-OTTOLENGHI.pdf",
       "locator": "Fascículos de correspondencia de la comunidad de Piacenza y sobre la separación de Fiorenzuola; jurisdicciones y derechos propios, no parte indiferenciada del contado parmesano."
+    },
+    "seu6311": {
+      "title": "Gran Enciclopèdia Catalana · La Seu d’Urgell",
+      "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/la-seu-durgell",
+      "locator": "Història: señorío temporal episcopal y privilegio de Pedro el Católico de 1210; ciudad del Principado de Cataluña."
     }
   },
   "authorityScopes": [

@@ -47,7 +47,11 @@ test('the bounded first batch connects nine existing children to their missing p
 
 test('the full inventory remains reproducible and separates candidates from established marriages',()=>{
  const before=read('docs/audits/6.3.6-family-gaps-before.json'),after=read('docs/audits/6.3.6-family-gaps-after.json');
- assert.deepEqual(familyGaps(PERSONAS),after);
+ // The 6.3.6 snapshot is historical; later releases add people and complete families.
+ const current=familyGaps(PERSONAS);
+ assert(current.parentsWithoutSpouse.some(p=>p.id==='LAURADIANTI'));
+ assert(!current.rootsMissingDates.some(p=>p.id==='HELENADRAGAS'||p.id==='BAYEZID1OSM'));
+ assert.deepEqual(familyGaps(structuredClone(PERSONAS)),current);
  assert.equal(before.counts.singleParentChildren,439);assert.equal(after.counts.singleParentChildren,431);
  assert.equal(before.singleParentChildren.filter(p=>!after.singleParentChildren.some(q=>q.id===p.id)).length,9);
  assert(after.parentsWithoutSpouse.some(p=>p.id==='LAURADIANTI'));
