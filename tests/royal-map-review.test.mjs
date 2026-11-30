@@ -31,8 +31,9 @@ test('dated medieval unions join in the common map; transient personal unions ke
  // The Bourbon crowns, ruled together from Naples, share their personal colour too.
  assert.equal(colorTerritorioEnMapa(by.get('CARLOS3ESP'),'Nápoles',1750),colorTerritorioEnMapa(by.get('CARLOS3ESP'),'Trinacria',1750));
 });
-test('Prussian blue never transfers Royal Prussia or Warmia to the Great Elector',()=>{
- assert.deepEqual(colors(1660,'Berlin'),[REINO_COLOR.Prusia]);
+test('The Prussian colour never transfers Royal Prussia or Warmia to the Great Elector',()=>{
+ // 6.4.0: the Hohenzollern state keeps Brandenburg's colour.
+ assert.deepEqual(colors(1660,'Berlin'),[REINO_COLOR.Brandeburgo]);
  assert.deepEqual(colors(1660,'Konigsberg'),colors(1660,'Berlin'));
  assert.notDeepEqual(colors(1660,'Gdansk'),colors(1660,'Berlin'));
  assert.notDeepEqual(colors(1660,'Olsztyn'),colors(1660,'Berlin'));

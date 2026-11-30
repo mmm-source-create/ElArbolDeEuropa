@@ -2,15 +2,16 @@
 
 Atlas histórico y genealógico para explorar personas, dinastías, territorios y sus conexiones familiares.
 
-- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.3.11**
-- [Notas de 6.3.11](docs/releases/6.3.11.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
+- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.4.0**
+- [Notas de 6.4.0](docs/releases/6.4.0.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
 
-La versión 6.3.11 incorpora 68 personas y amplía la ficha de Ferrante Gonzaga,
-con resumen y biografía completa en español e inglés. Desarrolla 19 historias
-de casas —18 nuevas en el catálogo— y añade 55 retratos o efigies identificadas.
-Revisa Bar y Lorena, La Seu d’Urgell, los Cárpatos meridionales y la identidad
-de Galicia-Volinia. El [inventario de gobernantes y fuentes](docs/reviews/6.3.11-rulers.md)
-recoge la cobertura y las fichas que todavía carecen de retrato fiable.
+La versión 6.4.0 reúne en una sola tabla las relaciones fechadas entre
+entidades políticas (dependencias, feudos y apanages, vasallos de la Corona de
+Aragón y fases nombradas por su dueño), con una auditoría común. El mapa común
+se precalcula en la compilación: el Atlas pinta cada año sin recalcularlo, y la
+regresión compara lo que muestra cada celda y describe cada cambio en una línea.
+Brandeburgo conserva su color de 1200 a 1800, también como Brandeburgo-Prusia y
+monarquía prusiana.
 La web se publica en Cloudflare (Workers con Static Assets, plan gratuito).
 
 El mapa utiliza EU V Locations con superficies fechadas y fuentes consultables
