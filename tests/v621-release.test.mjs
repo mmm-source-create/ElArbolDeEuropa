@@ -24,7 +24,7 @@ test('the third Medieval Lands pass and the DBI articles document more than 900 
   }
   const {totals} = coverageReport(PERSONAS);
   const all = Object.values(totals).reduce((a, b) => a + b, 0);
-  assert.equal(all, 13907); // 6.3.11: the ruler expansion adds 323 individual facts to the previous 13,584.
+  assert.equal(all, 14121); // 6.4.1: 214 reviewed facts accompany the doges and margraves.
   // 6.0.20 left 6 994 documented claims (53.3 %); this release must add at least six points.
   assert.ok(totals.documented / all >= 0.593, `${totals.documented} / ${all}`);
 });

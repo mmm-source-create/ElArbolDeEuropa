@@ -61,7 +61,7 @@ test('una sola tabla de relaciones: misma forma, una sola fuente y sin problemas
     assert.doesNotMatch(fs.readFileSync(`src/cartography/${file}.js`, 'utf8'), /https:\/\//, file);
 });
 
-test('Brandeburgo conserva su color de 1200 a 1800, también como Prusia', () => {
+test('Brandeburgo-Prusia conserva el color del núcleo brandeburgués desde 1618', () => {
   const color = year => paintAt(timeline, year).get('Berlin').colors[0];
   for (const year of [1250, 1415, 1617, 1618, 1700, 1701, 1760, 1800]) assert.equal(color(year), REINO_COLOR.Brandeburgo, `${year}`);
   assert.equal(paintAt(timeline, 1760).get('Konigsberg').colors[0], REINO_COLOR.Brandeburgo);

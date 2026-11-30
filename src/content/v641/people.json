@@ -794,8 +794,8 @@
   "name": "Nicolò Donà",
   "role": "Doge of Venice",
   "aliases": [],
-  "resumen": "Elegido dogo el 5 de abril de 1618 en el trigésimo quinto escrutinio de un cónclave largo y disputado, murió treinta y cuatro días después. Las crónicas se fijaron en su avaricia y en su aspecto. Dejó sus bienes a los hijos de su hermano.",
-  "summary": "Elected doge on 5 April 1618 at the thirty-fifth ballot of a long and contested conclave, he died thirty-four days later. Chroniclers dwelt on his avarice and appearance. He left his property to his brother’s children.",
+  "resumen": "Elegido dogo el 5 de abril de 1618 en el trigésimo quinto escrutinio de una elección larga y disputada, murió treinta y cuatro días después. Su breve gobierno siguió a la guerra de los uscoques. Dejó sus bienes a los hijos de su hermano.",
+  "summary": "Elected doge on 5 April 1618 in the thirty-fifth ballot of a long and disputed election, he died thirty-four days later. His brief government followed the Uskok War. He left his property to his brother’s children.",
   "parts": [
    [
     "Familia",
@@ -2150,14 +2150,14 @@
    [
     "El Pequeño",
     "The Short",
-    "Nació en noviembre de 1264 y era el menor de los hijos de Otón III y Beatriz de Bohemia. Medieval Lands lo identifica como Otón VI «el Pequeño»; la NDB lo cita como «Otto der Kleine».",
-    "He was born in November 1264, the youngest son of Otto III and Beatrix of Bohemia. Medieval Lands identifies him as Otto VI ‘the Short’; the NDB lists him as ‘Otto der Kleine’."
+    "Era el menor de los hijos de Otón III y Beatriz de Bohemia. La cronología de su nacimiento es discutida: se han propuesto hacia 1255 y noviembre de 1264. Medieval Lands lo identifica como Otón VI «el Pequeño»; la NDB lo cita como «Otto der Kleine».",
+    "He was the youngest son of Otto III and Beatrix of Bohemia. His birth chronology is disputed: about 1255 and November 1264 have both been proposed. Medieval Lands identifies him as Otto VI “the Short”; the NDB calls him “Otto der Kleine”."
    ],
    [
     "Habsburgo",
     "Habsburg",
-    "En febrero de 1270 se casó en Viena con Eduviges, hija de Rodolfo de Habsburgo, futuro rey de romanos; la unión se confirmó en 1279. Eduviges murió entre enero de 1285 y octubre de 1286.",
-    "In February 1270 he married Hedwig, daughter of Rudolf of Habsburg, the future king of the Romans, in Vienna; the union was confirmed in 1279. Hedwig died between January 1285 and October 1286."
+    "Su matrimonio con Eduviges, hija de Rodolfo de Habsburgo, futuro rey de romanos, se concertó en Viena. Medieval Lands da febrero de 1270 y una confirmación en 1279. Eduviges murió entre enero de 1285 y octubre de 1286.",
+    "His marriage to Hedwig, daughter of Rudolf of Habsburg, the future king of the Romans, was arranged in Vienna. Medieval Lands gives February 1270 and a confirmation in 1279. Hedwig died between January 1285 and October 1286."
    ],
    [
     "Vida religiosa",
@@ -2174,6 +2174,10 @@
    {
     "titulo": "Deutsche Biographie · Otto III., Markgraf von Brandenburg (NDB/ADB)",
     "url": "https://www.deutsche-biographie.de/gnd138457794.html"
+   },
+   {
+    "titulo": "Detlev Schwennicke · Europäische Stammtafeln I.1, p. 580, transcripción en Genealogie Mittelalter",
+    "url": "https://www.manfred-hiebl.de/genealogie-mittelalter/askanier_2/otto_6_markgraf_von_brandenburg_1303_askanier/otto_6_der_kleine_markgraf_von_brandenburg_%2B_1303.html"
    }
   ]
  },
@@ -2230,8 +2234,8 @@
    [
     "Hijo de Conrado",
     "Son of Conrad",
-    "Nació en 1261. En una carta de 1286 sus tíos Otón y Conrado hicieron una donación al monasterio de Kolbatz con el consentimiento del margrave Juan, hijo de Conrado, en memoria de su madre Constanza.",
-    "He was born in 1261. In a charter of 1286 his uncles Otto and Conrad made a donation to the monastery of Kolbatz with the consent of Margrave John, son of Conrad, in memory of his mother Constance."
+    "Nació en 1261. En una carta de 1286 su tío Otón y su padre Conrado hicieron una donación al monasterio de Kolbatz con el consentimiento del margrave Juan, hijo de Conrado, en memoria de su madre Constanza.",
+    "He was born in 1261. In a charter of 1286 his uncle Otto and his father Conrad made a donation to the monastery of Kolbatz with the consent of Margrave John, son of Conrad, in memory of his mother Constance."
    ],
    [
     "Corregente",
@@ -2321,8 +2325,8 @@
    [
     "Muerte",
     "Death",
-    "Se casó con Catalina, hija de Enrique I de Głogów. Murió en Spandau el 24 de marzo de 1317, a los catorce años, y fue enterrado en Lehnin. Con él terminó la línea otoniana.",
-    "He married Catherine, daughter of Henry I of Głogów. He died at Spandau on 24 March 1317, aged fourteen, and was buried at Lehnin. The Ottonian line ended with him."
+    "Se casó con Catalina, hija del duque Enrique de Głogów. Murió en Spandau el 24 de marzo de 1317, a los catorce años, y fue enterrado en Lehnin. Con él terminó la línea otoniana.",
+    "He married Catherine, daughter of Duke Henry of Głogów. He died at Spandau on 24 March 1317, aged fourteen, and was buried at Lehnin. The Ottonian line ended with him."
    ]
   ],
   "refs": [

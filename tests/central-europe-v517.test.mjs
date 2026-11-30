@@ -54,10 +54,10 @@ test('every partition cell remains attributed in every year through 1800, with m
  }
 });
 test('the medieval inventory distinguishes birth, effective government, later titles and family associations',()=>{
- const inv=earlyPeopleInventory(PERSONAS);assert.equal(inv.length,191);assert.equal(new Set(inv.map(p=>p.id)).size,191); // 6.3.11: eight additional early people, chiefly the Lorraine succession.
+ const inv=earlyPeopleInventory(PERSONAS);assert.equal(inv.length,194);assert.equal(new Set(inv.map(p=>p.id)).size,194); // 6.4.1: three additional profiles before 1200 and the Brandenburg mandate.
  assert.equal(inv[0].birth,1081);const louis=inv.find(p=>p.id==='LUIS6FRA');assert(louis.governments.some(g=>g.territory==='Francia'&&g.from===1108));
  const family=inv.find(p=>p.id==='EDUVKYB');assert.equal(family.governments.length,0);assert(family.familyAssociations.includes('Habsburgo'));
- assert.equal(new Set(inv.flatMap(p=>p.governments.map(g=>g.territory))).size,70);
+ assert.equal(new Set(inv.flatMap(p=>p.governments.map(g=>g.territory))).size,71);
  const barbarossa=inv.find(p=>p.id==='FED1BARBARROJA');assert.equal(barbarossa.birth,1122);assert(barbarossa.governments.some(g=>g.territory==='Sacro Imperio'&&g.from===1155&&g.through===1190));
  assert.equal(data.from,1106);assert.equal(data.through,1800);
 });

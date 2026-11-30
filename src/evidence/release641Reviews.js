@@ -2019,7 +2019,7 @@ export const RELEASE_641_REVIEWS={
  "person:JUAN1BRAND:government:Brandeburgo:1220:1266:Margrave": {
   "reviewedAt": "2026-11-30",
   "editor": "El Árbol de Europa",
-  "certainty": "documented",
+  "certainty": "inferred",
   "sources": [
    {
     "title": "Deutsche Biographie · Johann I., Markgraf von Brandenburg (NDB/ADB)",
@@ -2110,7 +2110,7 @@ export const RELEASE_641_REVIEWS={
  "person:JUAN2BRAND:government:Brandeburgo:1266:1281:Margrave": {
   "reviewedAt": "2026-11-30",
   "editor": "El Árbol de Europa",
-  "certainty": "documented",
+  "certainty": "inferred",
   "sources": [
    {
     "title": "Foundation for Medieval Genealogy · Medieval Lands · Brandenburg",
@@ -2201,7 +2201,7 @@ export const RELEASE_641_REVIEWS={
  "person:CONRADO1BRAND:government:Brandeburgo:1266:1304:Margrave": {
   "reviewedAt": "2026-11-30",
   "editor": "El Árbol de Europa",
-  "certainty": "documented",
+  "certainty": "inferred",
   "sources": [
    {
     "title": "Foundation for Medieval Genealogy · Medieval Lands · Brandenburg",
@@ -2292,13 +2292,19 @@ export const RELEASE_641_REVIEWS={
  "person:OTTO6BRAND:birth": {
   "reviewedAt": "2026-11-30",
   "editor": "El Árbol de Europa",
-  "certainty": "documented",
+  "certainty": "approximate",
   "sources": [
    {
     "title": "Foundation for Medieval Genealogy · Medieval Lands · Brandenburg",
     "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
     "locator": "Medieval Lands, capítulo 3: «[3/17] Nov 1264».",
     "locatorEn": "Medieval Lands, chapter 3: ‘[3/17] Nov 1264’."
+   },
+   {
+    "url": "https://www.manfred-hiebl.de/genealogie-mittelalter/askanier_2/otto_6_markgraf_von_brandenburg_1303_askanier/otto_6_der_kleine_markgraf_von_brandenburg_%2B_1303.html",
+    "title": "Detlev Schwennicke · Europäische Stammtafeln I.1, p. 580, transcripción en Genealogie Mittelalter",
+    "locator": "Schwennicke, Europäische Stammtafeln I.1, p. 580, transcripción: «um 1255–6.7.1303».",
+    "locatorEn": "Schwennicke, Europäische Stammtafeln I.1, p. 580, transcription: “about 1255–6 July 1303”."
    }
   ]
  },
@@ -2487,7 +2493,7 @@ export const RELEASE_641_REVIEWS={
  "person:WALDEMARBRAND:government:Brandeburgo:1303:1308:Margrave": {
   "reviewedAt": "2026-11-30",
   "editor": "El Árbol de Europa",
-  "certainty": "documented",
+  "certainty": "inferred",
   "sources": [
    {
     "title": "Deutsche Biographie · Waldemar, Markgraf von Brandenburg (NDB/ADB)",
@@ -2500,7 +2506,7 @@ export const RELEASE_641_REVIEWS={
  "person:WALDEMARBRAND:government:Brandeburgo:1308:1319:Margrave": {
   "reviewedAt": "2026-11-30",
   "editor": "El Árbol de Europa",
-  "certainty": "documented",
+  "certainty": "inferred",
   "sources": [
    {
     "title": "Deutsche Biographie · Waldemar, Markgraf von Brandenburg (NDB/ADB)",

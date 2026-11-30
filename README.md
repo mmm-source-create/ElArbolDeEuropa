@@ -2,16 +2,14 @@
 
 Atlas histórico y genealógico para explorar personas, dinastías, territorios y sus conexiones familiares.
 
-- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.4.0**
-- [Notas de 6.4.0](docs/releases/6.4.0.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
+- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.4.1**
+- [Notas de 6.4.1](docs/releases/6.4.1.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
 
-La versión 6.4.0 reúne en una sola tabla las relaciones fechadas entre
-entidades políticas (dependencias, feudos y apanages, vasallos de la Corona de
-Aragón y fases nombradas por su dueño), con una auditoría común. El mapa común
-se precalcula en la compilación: el Atlas pinta cada año sin recalcularlo, y la
-regresión compara lo que muestra cada celda y describe cada cambio en una línea.
-Brandeburgo conserva su color de 1200 a 1800, también como Brandeburgo-Prusia y
-monarquía prusiana.
+La versión 6.4.1 incorpora 51 dogos de Venecia y 16 margraves de Brandeburgo,
+con resumen, biografía por capítulos, fuentes y fichas completas en español e inglés.
+Completa las historias de 23 familias venecianas y los mandatos de Brandeburgo
+de siete gobernantes existentes. Las fechas aproximadas, las regencias y las
+pretensiones conservan su condición documental.
 La web se publica en Cloudflare (Workers con Static Assets, plan gratuito).
 
 El mapa utiliza EU V Locations con superficies fechadas y fuentes consultables

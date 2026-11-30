@@ -34,6 +34,7 @@ compilar, empieza por el [README del proyecto](../README.md).
 
 ## Resultados de revisión
 
+- [6.4.1: dogos de Venecia y margraves de Brandeburgo](releases/6.4.1.md).
 - [6.4.0: tabla única de relaciones, mapa común precalculado y regresión legible](releases/6.4.0.md).
 - [6.3.11: Lorena, estados italianos y mapa común](releases/6.3.11.md).
 - [6.3.10: Bretaña y la corona inglesa](releases/6.3.10.md).
