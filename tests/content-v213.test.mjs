@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {PERSONAS} from '../src/data/personas.js';
 import {ALPES_V213} from '../src/content/personas/alpes-v213.js';
+import {V642_RECORDS} from '../src/content/v642/people.js';
 import {SOURCES,SOURCE_PUBLICATIONS,sourcesForPerson} from '../src/content/sources.js';
 import {TERRITORIOS} from '../src/data/territorios.js';
 import {auditarTerritorios} from '../scripts/audits/lib/auditTerritorios.js';
@@ -10,7 +11,10 @@ import {sucesionDe} from '../src/domain/government/sucesion.js';
 import {RELEVOS_ALPES} from '../src/content/sucesiones/alpes-v213.js';
 const by=Object.fromEntries(PERSONAS.map(p=>[p.id,p]));
 test('las cincuenta biografías alpinas tienen contenido y referencias individuales únicas',()=>{
- assert.equal(Object.keys(ALPES_V213).length,50);
+ // Amadeus VIII now has one expanded definition in the papal release.
+ assert.equal(Object.keys(ALPES_V213).length,49);
+ assert(V642_RECORDS.AMEDEO8SAB.parts.length===3&&V642_RECORDS.AMEDEO8SAB.resumen.length>150);
+ assert(sourcesForPerson('AMEDEO8SAB').length);
  for(const [id,c]of Object.entries(ALPES_V213)){assert.ok(by[id]);assert.ok(c.biografia.length>150,id);assert.ok(sourcesForPerson(id).length,id);}
  assert.equal(new Set(SOURCES.map(s=>s.url)).size,SOURCES.length);assert.equal(SOURCE_PUBLICATIONS.filter(s=>s.titulo==='Treccani').length,1);
 });

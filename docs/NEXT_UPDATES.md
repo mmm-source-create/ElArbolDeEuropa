@@ -1,5 +1,15 @@
 # Próximas actualizaciones / Upcoming updates
 
+## Completado en 6.4.2 / Completed in 6.4.2
+
+[6.4.2](releases/6.4.2.md) incorpora las obediencias rivales, sedes vacantes y vista compacta del papado, la revisión de Aviñón, fases de cuatro feudos pontificios y los colores prusianos. La nueva [política de fechas](historical-dates.md) y 114 registros bilingües preparan la futura sección de efemérides. Siguen pendientes su diseño en portada y la política de aniversarios entre calendarios.
+
+Release 6.4.2 adds rival obediences, vacancy markers and a compact papal view, reviews Avignon and four papal fiefs, and restores Prussian colours. The date policy and 114 bilingual records prepare a future anniversary section. Its homepage design and cross-calendar anniversary policy remain planned.
+
+Investigación posterior: otras fases feudales anteriores, vicariatos menores italianos y los conflictos de investidura de Ferrara en 1510–1530. La representación anual de Urbino conserva la diferencia entre administración pontificia desde 1624 y devolución jurídica en 1631.
+
+Further research: earlier feudal phases, smaller Italian vicariates and Ferrara’s 1510–1530 investiture conflicts. Urbino’s annual map distinguishes papal administration from 1624 and legal reversion in 1631.
+
 ## Completado en 6.4.1 / Completed in 6.4.1
 
 [6.4.1](releases/6.4.1.md) incorpora 51 dogos y 16 margraves con fichas bilingües completas, 23 historias familiares, 60 imágenes y 214 revisiones concretas. Siete gobernantes existentes reciben sus mandatos de Brandeburgo. El cálculo inicial de unos 66 dogos incluía fichas que ya existían: se añaden 51 personas sin duplicarlas.

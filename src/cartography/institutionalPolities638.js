@@ -1,6 +1,7 @@
 // Common direction is dated separately from titles and family membership.
 export const ORDER_MALTA_COLOR = '#9B3A3A';
-export const TEUTONIC_ORDER_COLOR = '#7070C2';
+export const TEUTONIC_ORDER_COLOR = '#25334B';
+export const LIVONIAN_ORDER_COLOR = '#4B607B';
 export const FORELANDS_TYROL_COLOR = '#A85662';
 export const INSTITUTIONAL_POLITY_SOURCES = Object.freeze({
   hospitallers: {title:'University of Malta · A Maltese rural village in the first years of the Order’s rule',url:'https://www.um.edu.mt/library/oar/handle/123456789/89457',locator:'Resumen: cesión del archipiélago maltés y de Trípoli a la Orden en marzo de 1530.',locatorEn:'Abstract: grant of the Maltese archipelago and Tripoli to the Order in March 1530.'},
@@ -20,6 +21,8 @@ export function institutionalPolityAt(identity, year, locationId = null) {
   // The Livonian branch increasingly pursued its own diplomacy; Prussia's
   // secularisation in 1525 did not turn Livonia into the duke's dependency.
   if (year >= 1237 && year <= 1409 && ['Orden de Livonia','Prusia de la Orden'].includes(identity))
-    return {id:'orden-teutonica-livonia',label:'Orden Teutónica y rama de Livonia',color:TEUTONIC_ORDER_COLOR,source:INSTITUTIONAL_POLITY_SOURCES.livonia};
+    return identity==='Orden de Livonia'
+      ? {id:'orden-de-livonia',label:'Orden de Livonia · rama autónoma de la Orden Teutónica',color:LIVONIAN_ORDER_COLOR,source:INSTITUTIONAL_POLITY_SOURCES.livonia}
+      : {id:'orden-teutonica',label:'Orden Teutónica',color:TEUTONIC_ORDER_COLOR,source:INSTITUTIONAL_POLITY_SOURCES.livonia};
   return null;
 }

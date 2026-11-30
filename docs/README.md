@@ -10,6 +10,7 @@ compilar, empieza por el [README del proyecto](../README.md).
 
 - [Uso del Atlas, historias y desafíos](ATLAS.md).
 - [Contrato de personas, mandatos y cartografía](data-model.md).
+- [Fechas precisas, calendarios y acontecimientos / Historical dates](historical-dates.md).
 - [Añadir o corregir una persona](contributing-people.md).
 - [Nombres, títulos y sobrenombres en ambos idiomas](person-names.md).
 - [V5.36: formato compartido y veinte fichas inglesas](versiones/V5.36.md).
@@ -33,6 +34,8 @@ compilar, empieza por el [README del proyecto](../README.md).
   y [Sacro Imperio y tierras austríacas](CARTOGRAFIA_SACRO_IMPERIO.md).
 
 ## Resultados de revisión
+
+- [6.4.2: pontificados, fechas precisas y mapa común](releases/6.4.2.md).
 
 - [6.4.1: dogos de Venecia y margraves de Brandeburgo](releases/6.4.1.md).
 - [6.4.0: tabla única de relaciones, mapa común precalculado y regresión legible](releases/6.4.0.md).

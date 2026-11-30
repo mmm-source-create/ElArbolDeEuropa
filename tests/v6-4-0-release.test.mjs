@@ -61,11 +61,11 @@ test('una sola tabla de relaciones: misma forma, una sola fuente y sin problemas
     assert.doesNotMatch(fs.readFileSync(`src/cartography/${file}.js`, 'utf8'), /https:\/\//, file);
 });
 
-test('Brandeburgo-Prusia conserva el color del núcleo brandeburgués desde 1618', () => {
+test('Brandeburgo-Prusia toma el azul prusiano desde 1618', () => {
   const color = year => paintAt(timeline, year).get('Berlin').colors[0];
-  for (const year of [1250, 1415, 1617, 1618, 1700, 1701, 1760, 1800]) assert.equal(color(year), REINO_COLOR.Brandeburgo, `${year}`);
-  assert.equal(paintAt(timeline, 1760).get('Konigsberg').colors[0], REINO_COLOR.Brandeburgo);
-  assert.equal(paintAt(timeline, 1760).get('Wroclaw').colors[0], REINO_COLOR.Brandeburgo);
+  for (const year of [1250, 1415, 1617, 1618, 1700, 1701, 1760, 1800]) assert.equal(color(year), year<1618?REINO_COLOR.Brandeburgo:REINO_COLOR.Prusia, `${year}`);
+  assert.equal(paintAt(timeline, 1760).get('Konigsberg').colors[0], REINO_COLOR.Prusia);
+  assert.equal(paintAt(timeline, 1760).get('Wroclaw').colors[0], REINO_COLOR.Prusia);
   // Essen no longer shares the Prussian colour next to Mark.
-  assert.notEqual(paintAt(timeline, 1760).get('Essen')?.colors[0], REINO_COLOR.Brandeburgo);
+  assert.notEqual(paintAt(timeline, 1760).get('Essen')?.colors[0], REINO_COLOR.Prusia);
 });

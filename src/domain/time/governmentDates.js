@@ -1,3 +1,4 @@
+import {calendarLabel} from './historicalDates.js';
 // ISO-shaped historical dates, in the stated calendar; never converted by Date.
 export function validGovernmentDate(value, calendar) {
   if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
@@ -17,13 +18,13 @@ export function formatGovernmentDate(value, locale = 'es') {
 
 export function governmentDateRange(government, locale = 'es') {
   if (!government.desdeFecha && !government.hastaFecha) return `${government.desde ?? '?'}–${government.hasta ?? '?'}`;
-  const bound = (field, year) => validGovernmentDate(government[field], government.calendarioFechas)
+  const bound = (field, year) => validGovernmentDate(government[field], government[field==='desdeFecha'?'calendarioDesde':'calendarioHasta']||government.calendarioFechas)
     ? formatGovernmentDate(government[field], locale) : government[year] ?? '?';
   return `${bound('desdeFecha', 'desde')} – ${bound('hastaFecha', 'hasta')}`;
 }
 
 export function governmentCalendarLabel(government, locale = 'es') {
   if (!government.desdeFecha && !government.hastaFecha) return '';
-  return locale === 'en' ? (government.calendarioFechas === 'juliano' ? 'Julian calendar' : 'Gregorian calendar')
-    : (government.calendarioFechas === 'juliano' ? 'Calendario juliano' : 'Calendario gregoriano');
+  const a=government.calendarioDesde||government.calendarioFechas,b=government.calendarioHasta||government.calendarioFechas;
+  return a===b?calendarLabel(a,locale):`${calendarLabel(a,locale)} → ${calendarLabel(b,locale)}`;
 }

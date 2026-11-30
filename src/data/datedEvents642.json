@@ -1,0 +1,4184 @@
+[
+  {
+    "id": "pontificate-PAPA_INOCENCIO3",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Inocencio III",
+      "en": "Pontificate of Innocent III"
+    },
+    "personas": [
+      "PAPA_INOCENCIO3"
+    ],
+    "inicio": {
+      "valor": "1198-01-08",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1216-07-16",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 176, Innocent III: comienzo 8.I,22.II.1198; fin 16.VII.1216. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 176, Innocent III: beginning 8.I,22.II.1198; end 16.VII.1216. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_INOCENCIO3"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_HONORIO3",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Honorio III",
+      "en": "Pontificate of Honorius III"
+    },
+    "personas": [
+      "PAPA_HONORIO3"
+    ],
+    "inicio": {
+      "valor": "1216-07-18",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1227-03-18",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 177, Honorius III: comienzo 18,24.VII.1216; fin 18.III.1227. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 177, Honorius III: beginning 18,24.VII.1216; end 18.III.1227. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_HONORIO3"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_GREGORIO9",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Gregorio IX",
+      "en": "Pontificate of Gregory IX"
+    },
+    "personas": [
+      "PAPA_GREGORIO9"
+    ],
+    "inicio": {
+      "valor": "1227-03-19",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1241-08-22",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 178, Gregory IX: comienzo 19,21.III.1227; fin 22.VIII.1241. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 178, Gregory IX: beginning 19,21.III.1227; end 22.VIII.1241. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_GREGORIO9"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_CELESTINO4",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Celestino IV",
+      "en": "Pontificate of Celestine IV"
+    },
+    "personas": [
+      "PAPA_CELESTINO4"
+    ],
+    "inicio": {
+      "valor": "1241-10-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1241-11-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 179, Celestine IV: comienzo 25,28.X.1241; fin 10.XI.1241. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 179, Celestine IV: beginning 25,28.X.1241; end 10.XI.1241. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_CELESTINO4"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_INOCENCIO4",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Inocencio IV",
+      "en": "Pontificate of Innocent IV"
+    },
+    "personas": [
+      "PAPA_INOCENCIO4"
+    ],
+    "inicio": {
+      "valor": "1243-06-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1254-12-07",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 180, Innocent IV: comienzo 25,28.VI.1243; fin 7.XII.1254. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 180, Innocent IV: beginning 25,28.VI.1243; end 7.XII.1254. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_INOCENCIO4"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_ALEJANDRO4",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Alejandro IV",
+      "en": "Pontificate of Alexander IV"
+    },
+    "personas": [
+      "PAPA_ALEJANDRO4"
+    ],
+    "inicio": {
+      "valor": "1254-12-12",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1261-05-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 181, Alexander IV: comienzo 12,20.XII.1254; fin 25.V.1261. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 181, Alexander IV: beginning 12,20.XII.1254; end 25.V.1261. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_ALEJANDRO4"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_URBANO4",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Urbano IV",
+      "en": "Pontificate of Urban IV"
+    },
+    "personas": [
+      "PAPA_URBANO4"
+    ],
+    "inicio": {
+      "valor": "1261-08-29",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1264-10-02",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 182, Urban IV: comienzo 29.VIII,4.IX.1261; fin 2.X.1264. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 182, Urban IV: beginning 29.VIII,4.IX.1261; end 2.X.1264. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_URBANO4"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_CLEMENTE4",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Clemente IV",
+      "en": "Pontificate of Clement IV"
+    },
+    "personas": [
+      "PAPA_CLEMENTE4"
+    ],
+    "inicio": {
+      "valor": "1265-02-05",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1268-11-29",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 183, Clement IV: comienzo 5,22.II.1265; fin 29.XI.1268. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 183, Clement IV: beginning 5,22.II.1265; end 29.XI.1268. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_CLEMENTE4"
+    }
+  },
+  {
+    "id": "pontificate-GREG10",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Gregorio X",
+      "en": "Pontificate of Gregory X"
+    },
+    "personas": [
+      "GREG10"
+    ],
+    "inicio": {
+      "valor": "1271-09-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1276-01-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 184, Gregory X: comienzo 1.IX.1271,27.III.1272; fin 10.I.1276. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 184, Gregory X: beginning 1.IX.1271,27.III.1272; end 10.I.1276. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GREG10"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_INOCENCIO5",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Inocencio V",
+      "en": "Pontificate of Innocent V"
+    },
+    "personas": [
+      "PAPA_INOCENCIO5"
+    ],
+    "inicio": {
+      "valor": "1276-01-21",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1276-06-22",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 185, Innocent V: comienzo 21.I,22.II.1276; fin 22.VI.1276. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 185, Innocent V: beginning 21.I,22.II.1276; end 22.VI.1276. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_INOCENCIO5"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_ADRIANO5",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Adriano V",
+      "en": "Pontificate of Adrian V"
+    },
+    "personas": [
+      "PAPA_ADRIANO5"
+    ],
+    "inicio": {
+      "valor": "1276-07-11",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1276-08-18",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 186, Adrian V: comienzo 11.VII.1276; fin 18.VIII.1276. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 186, Adrian V: beginning 11.VII.1276; end 18.VIII.1276. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_ADRIANO5"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_JUAN21",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Juan XXI",
+      "en": "Pontificate of John XXI"
+    },
+    "personas": [
+      "PAPA_JUAN21"
+    ],
+    "inicio": {
+      "valor": "1276-09-16",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "discutida"
+    },
+    "fin": {
+      "valor": "1277-05-20",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 187, John XXI: comienzo 16,20.IX.1276; fin 20.V.1277. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 187, John XXI: beginning 16,20.IX.1276; end 20.V.1277. Election is distinguished from coronation and ordination."
+      },
+      {
+        "title": "Treccani · Giovanni XXI",
+        "url": "https://www.treccani.it/enciclopedia/giovanni-xxi_(Enciclopedia-dei-Papi)/",
+        "locator": "La elección se fecha «probabilmente il 16 settembre 1276»; coronación el 20.",
+        "locatorEn": "The election is dated probably 16 September 1276; coronation on 20 September."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_JUAN21"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_NICOLAS3",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Nicolás III",
+      "en": "Pontificate of Nicholas III"
+    },
+    "personas": [
+      "PAPA_NICOLAS3"
+    ],
+    "inicio": {
+      "valor": "1277-11-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1280-08-22",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 188, Nicholas III: comienzo 25.XI, 26.XII.1277; fin 22.VIII.1280. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 188, Nicholas III: beginning 25.XI, 26.XII.1277; end 22.VIII.1280. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_NICOLAS3"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_MARTIN4",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Martín IV",
+      "en": "Pontificate of Martin IV"
+    },
+    "personas": [
+      "PAPA_MARTIN4"
+    ],
+    "inicio": {
+      "valor": "1281-02-22",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1285-03-29",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 189, Martin IV: comienzo 22.II,23.III.1281; fin 29.III.1285. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 189, Martin IV: beginning 22.II,23.III.1281; end 29.III.1285. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_MARTIN4"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_HONORIO4",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Honorio IV",
+      "en": "Pontificate of Honorius IV"
+    },
+    "personas": [
+      "PAPA_HONORIO4"
+    ],
+    "inicio": {
+      "valor": "1285-04-02",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1287-04-03",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 190, Honorius IV: comienzo 2.IV, 20.V.1285; fin 3.IV.1287. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 190, Honorius IV: beginning 2.IV, 20.V.1285; end 3.IV.1287. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_HONORIO4"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_NICOLAS4",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Nicolás IV",
+      "en": "Pontificate of Nicholas IV"
+    },
+    "personas": [
+      "PAPA_NICOLAS4"
+    ],
+    "inicio": {
+      "valor": "1288-02-22",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1292-04-04",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 191, Nicholas IV: comienzo 22.II.1288; fin 4.IV.1292. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 191, Nicholas IV: beginning 22.II.1288; end 4.IV.1292. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_NICOLAS4"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_CELESTINO5",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Celestino V",
+      "en": "Pontificate of Celestine V"
+    },
+    "personas": [
+      "PAPA_CELESTINO5"
+    ],
+    "inicio": {
+      "valor": "1294-07-05",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1294-12-13",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 192, Celestine V: comienzo 5.VII, 29.VIII.1294; fin 13.XII.1294. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 192, Celestine V: beginning 5.VII, 29.VIII.1294; end 13.XII.1294. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_CELESTINO5"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_BONIFACIO8",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Bonifacio VIII",
+      "en": "Pontificate of Boniface VIII"
+    },
+    "personas": [
+      "PAPA_BONIFACIO8"
+    ],
+    "inicio": {
+      "valor": "1294-12-24",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1303-10-11",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 193, Boniface VIII: comienzo 24.XII.1294, 23.I.1295; fin 11.X.1303. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 193, Boniface VIII: beginning 24.XII.1294, 23.I.1295; end 11.X.1303. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_BONIFACIO8"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_BENEDICTO11",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Benedicto XI",
+      "en": "Pontificate of Benedict XI"
+    },
+    "personas": [
+      "PAPA_BENEDICTO11"
+    ],
+    "inicio": {
+      "valor": "1303-10-22",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1304-07-07",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 194, Benedict XI: comienzo 22,27.X.1303; fin 7.VII.1304. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 194, Benedict XI: beginning 22,27.X.1303; end 7.VII.1304. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_BENEDICTO11"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_CLEMENTE5",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Clemente V",
+      "en": "Pontificate of Clement V"
+    },
+    "personas": [
+      "PAPA_CLEMENTE5"
+    ],
+    "inicio": {
+      "valor": "1305-06-05",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1314-04-20",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 195, Clement V: comienzo 5.VI, 14.XI.1305; fin 20.IV.1314. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 195, Clement V: beginning 5.VI, 14.XI.1305; end 20.IV.1314. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_CLEMENTE5"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_JUAN22",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Juan XXII",
+      "en": "Pontificate of John XXII"
+    },
+    "personas": [
+      "PAPA_JUAN22"
+    ],
+    "inicio": {
+      "valor": "1316-08-07",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1334-12-04",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 196, John XXII: comienzo 7.VIII,5.IX.1316; fin 4.XII.1334. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 196, John XXII: beginning 7.VIII,5.IX.1316; end 4.XII.1334. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_JUAN22"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_BENEDICTO12",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Benedicto XII",
+      "en": "Pontificate of Benedict XII"
+    },
+    "personas": [
+      "PAPA_BENEDICTO12"
+    ],
+    "inicio": {
+      "valor": "1334-12-20",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1342-04-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 197, Benedict XII: comienzo 20.XII.1334, 8.I.1335; fin 25.IV.1342. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 197, Benedict XII: beginning 20.XII.1334, 8.I.1335; end 25.IV.1342. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_BENEDICTO12"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_CLEMENTE6",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Clemente VI",
+      "en": "Pontificate of Clement VI"
+    },
+    "personas": [
+      "PAPA_CLEMENTE6"
+    ],
+    "inicio": {
+      "valor": "1342-05-07",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1352-12-06",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 198, Clement VI: comienzo 7,19.V.1342; fin 6.XII.1352. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 198, Clement VI: beginning 7,19.V.1342; end 6.XII.1352. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_CLEMENTE6"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_INOCENCIO6",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Inocencio VI",
+      "en": "Pontificate of Innocent VI"
+    },
+    "personas": [
+      "PAPA_INOCENCIO6"
+    ],
+    "inicio": {
+      "valor": "1352-12-18",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1362-09-12",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 199, Innocent VI: comienzo 18,30.XII.1352; fin 12.IX.1362. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 199, Innocent VI: beginning 18,30.XII.1352; end 12.IX.1362. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_INOCENCIO6"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_URBANO5",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Urbano V",
+      "en": "Pontificate of Urban V"
+    },
+    "personas": [
+      "PAPA_URBANO5"
+    ],
+    "inicio": {
+      "valor": "1362-09-28",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1370-12-19",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 200, Urban V: comienzo 28.IX,6.XI.1362; fin 19.XII.1370. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 200, Urban V: beginning 28.IX,6.XI.1362; end 19.XII.1370. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_URBANO5"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_GREGORIO11",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Gregorio XI",
+      "en": "Pontificate of Gregory XI"
+    },
+    "personas": [
+      "PAPA_GREGORIO11"
+    ],
+    "inicio": {
+      "valor": "1370-12-30",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1378-03-27",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "discutida",
+      "alternativas": [
+        {
+          "valor": "1378-03-26",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "documentada"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 201, Gregory XI: comienzo 30.XII.1370, 3.I.1371; fin 26.III.1378. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 201, Gregory XI: beginning 30.XII.1370, 3.I.1371; end 26.III.1378. Election is distinguished from coronation and ordination."
+      },
+      {
+        "title": "Treccani · Gregorio XI",
+        "url": "https://www.treccani.it/enciclopedia/gregorio-xi_(Enciclopedia-dei-Papi)/",
+        "locator": "Último periodo de la biografía: fallecimiento en la noche del 26 al 27 de marzo de 1378.",
+        "locatorEn": "Final period of the biography: death during the night of 26–27 March 1378."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_GREGORIO11"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_URBANO6",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Urbano VI",
+      "en": "Pontificate of Urban VI"
+    },
+    "personas": [
+      "PAPA_URBANO6"
+    ],
+    "inicio": {
+      "valor": "1378-04-08",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1389-10-15",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 202, Urban VI: comienzo 8,18.IV.1378; fin 15.X.1389. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 202, Urban VI: beginning 8,18.IV.1378; end 15.X.1389. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_URBANO6"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_BONIFACIO9",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Bonifacio IX",
+      "en": "Pontificate of Boniface IX"
+    },
+    "personas": [
+      "PAPA_BONIFACIO9"
+    ],
+    "inicio": {
+      "valor": "1389-11-02",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1404-10-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 203, Boniface IX: comienzo 2,9.XI.1389; fin 1.X.1404. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 203, Boniface IX: beginning 2,9.XI.1389; end 1.X.1404. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_BONIFACIO9"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_INOCENCIO7",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Inocencio VII",
+      "en": "Pontificate of Innocent VII"
+    },
+    "personas": [
+      "PAPA_INOCENCIO7"
+    ],
+    "inicio": {
+      "valor": "1404-10-17",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1406-11-06",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 204, Innocent VII: comienzo 17.X,11.XI.1404; fin 6.XI.1406. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 204, Innocent VII: beginning 17.X,11.XI.1404; end 6.XI.1406. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_INOCENCIO7"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_GREGORIO12",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Gregorio XII",
+      "en": "Pontificate of Gregory XII"
+    },
+    "personas": [
+      "PAPA_GREGORIO12"
+    ],
+    "inicio": {
+      "valor": "1406-11-30",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1415-07-04",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 205, Gregory XII: comienzo 30.XI,19.XII.1406; fin 4.VII.1415. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 205, Gregory XII: beginning 30.XI,19.XII.1406; end 4.VII.1415. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_GREGORIO12"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_MARTIN5",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Martín V",
+      "en": "Pontificate of Martin V"
+    },
+    "personas": [
+      "PAPA_MARTIN5"
+    ],
+    "inicio": {
+      "valor": "1417-11-11",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1431-02-20",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 206, Martin V: comienzo 11,21.XI.1417; fin 20.II.1431. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 206, Martin V: beginning 11,21.XI.1417; end 20.II.1431. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_MARTIN5"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_EUGENIO4",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Eugenio IV",
+      "en": "Pontificate of Eugene IV"
+    },
+    "personas": [
+      "PAPA_EUGENIO4"
+    ],
+    "inicio": {
+      "valor": "1431-03-03",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1447-02-23",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 207, Eugene IV: comienzo 3,11.III.1431; fin 23.II.1447. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 207, Eugene IV: beginning 3,11.III.1431; end 23.II.1447. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_EUGENIO4"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_NICOLAS5",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Nicolás V",
+      "en": "Pontificate of Nicholas V"
+    },
+    "personas": [
+      "PAPA_NICOLAS5"
+    ],
+    "inicio": {
+      "valor": "1447-03-06",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1455-03-24",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 208, Nicholas V: comienzo 6,19.III.1447; fin 24.III.1455. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 208, Nicholas V: beginning 6,19.III.1447; end 24.III.1455. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_NICOLAS5"
+    }
+  },
+  {
+    "id": "pontificate-ALFONSOBORJA",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Calixto III",
+      "en": "Pontificate of Callixtus III"
+    },
+    "personas": [
+      "ALFONSOBORJA"
+    ],
+    "inicio": {
+      "valor": "1455-04-08",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1458-08-06",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 209, Callixtus III: comienzo 8,20.IV.1455; fin 6.VIII.1458. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 209, Callixtus III: beginning 8,20.IV.1455; end 6.VIII.1458. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ALFONSOBORJA"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_PIO2",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Pío II",
+      "en": "Pontificate of Pius II"
+    },
+    "personas": [
+      "PAPA_PIO2"
+    ],
+    "inicio": {
+      "valor": "1458-08-19",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1464-08-14",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 210, Pius II: comienzo 19.VIII, 3.IX.1458; fin 14.VIII.1464. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 210, Pius II: beginning 19.VIII, 3.IX.1458; end 14.VIII.1464. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_PIO2"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_PAULO2",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Paulo II",
+      "en": "Pontificate of Paul II"
+    },
+    "personas": [
+      "PAPA_PAULO2"
+    ],
+    "inicio": {
+      "valor": "1464-08-30",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1471-07-26",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 211, Paul II: comienzo 30.VIII, 16.IX.1464; fin 26.VII.1471. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 211, Paul II: beginning 30.VIII, 16.IX.1464; end 26.VII.1471. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_PAULO2"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_SIXTO4",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Sixto IV",
+      "en": "Pontificate of Sixtus IV"
+    },
+    "personas": [
+      "PAPA_SIXTO4"
+    ],
+    "inicio": {
+      "valor": "1471-08-09",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1484-08-12",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 212, Sixtus IV: comienzo 1,9,25.VIII.1471; fin 12.VIII.1484. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 212, Sixtus IV: beginning 1,9,25.VIII.1471; end 12.VIII.1484. Election is distinguished from coronation and ordination."
+      },
+      {
+        "title": "Treccani · Sisto IV",
+        "url": "https://www.treccani.it/enciclopedia/sisto-iv_(Enciclopedia-dei-Papi)/",
+        "locator": "Elección de Francesco della Rovere el 9 de agosto de 1471.",
+        "locatorEn": "Election of Francesco della Rovere on 9 August 1471."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_SIXTO4"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_INOCENCIO8",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Inocencio VIII",
+      "en": "Pontificate of Innocent VIII"
+    },
+    "personas": [
+      "PAPA_INOCENCIO8"
+    ],
+    "inicio": {
+      "valor": "1484-08-29",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1492-07-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 213, Innocent VIII: comienzo 29.VIII, 12.IX.1484; fin 25.VII.1492. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 213, Innocent VIII: beginning 29.VIII, 12.IX.1484; end 25.VII.1492. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_INOCENCIO8"
+    }
+  },
+  {
+    "id": "pontificate-RODRIGOBORJA",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Alejandro VI",
+      "en": "Pontificate of Alexander VI"
+    },
+    "personas": [
+      "RODRIGOBORJA"
+    ],
+    "inicio": {
+      "valor": "1492-08-11",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1503-08-18",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 214, Alexander VI: comienzo 11,26.VIII.1492; fin 18.VIII.1503. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 214, Alexander VI: beginning 11,26.VIII.1492; end 18.VIII.1503. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "RODRIGOBORJA"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_PIO3",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Pío III",
+      "en": "Pontificate of Pius III"
+    },
+    "personas": [
+      "PAPA_PIO3"
+    ],
+    "inicio": {
+      "valor": "1503-09-22",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1503-10-18",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 215, Pius III: comienzo 22.IX, 1,8.X.1503; fin 18.X.1503. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 215, Pius III: beginning 22.IX, 1,8.X.1503; end 18.X.1503. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_PIO3"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_JULIO2",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Julio II",
+      "en": "Pontificate of Julius II"
+    },
+    "personas": [
+      "PAPA_JULIO2"
+    ],
+    "inicio": {
+      "valor": "1503-11-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1513-02-21",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 216, Julius II: comienzo 1,26.XI.1503; fin 21.II.1513. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 216, Julius II: beginning 1,26.XI.1503; end 21.II.1513. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_JULIO2"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_LEON10",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de León X",
+      "en": "Pontificate of Leo X"
+    },
+    "personas": [
+      "PAPA_LEON10"
+    ],
+    "inicio": {
+      "valor": "1513-03-11",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1521-12-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 217, Leo X: comienzo 11,19.III.1513; fin 1.XII.1521. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 217, Leo X: beginning 11,19.III.1513; end 1.XII.1521. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_LEON10"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_ADRIANO6",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Adriano VI",
+      "en": "Pontificate of Adrian VI"
+    },
+    "personas": [
+      "PAPA_ADRIANO6"
+    ],
+    "inicio": {
+      "valor": "1522-01-09",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1523-09-14",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 218, Adrian VI: comienzo 9.I,31.VIII.1522; fin 14.IX.1523. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 218, Adrian VI: beginning 9.I,31.VIII.1522; end 14.IX.1523. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_ADRIANO6"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_CLEMENTE7",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Clemente VII",
+      "en": "Pontificate of Clement VII"
+    },
+    "personas": [
+      "PAPA_CLEMENTE7"
+    ],
+    "inicio": {
+      "valor": "1523-11-19",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1534-09-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 219, Clement VII: comienzo 19,26.XI.1523; fin 25.IX.1534. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 219, Clement VII: beginning 19,26.XI.1523; end 25.IX.1534. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_CLEMENTE7"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_PAULO3",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Paulo III",
+      "en": "Pontificate of Paul III"
+    },
+    "personas": [
+      "PAPA_PAULO3"
+    ],
+    "inicio": {
+      "valor": "1534-10-13",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1549-11-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 220, Paul III: comienzo 13.X, 3.XI.1534; fin 10.XI.1549. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 220, Paul III: beginning 13.X, 3.XI.1534; end 10.XI.1549. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_PAULO3"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_JULIO3",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Julio III",
+      "en": "Pontificate of Julius III"
+    },
+    "personas": [
+      "PAPA_JULIO3"
+    ],
+    "inicio": {
+      "valor": "1550-02-07",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1555-03-23",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 221, Julius III: comienzo 7,22.II.1550; fin 23.III.1555. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 221, Julius III: beginning 7,22.II.1550; end 23.III.1555. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_JULIO3"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_MARCELO2",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Marcelo II",
+      "en": "Pontificate of Marcellus II"
+    },
+    "personas": [
+      "PAPA_MARCELO2"
+    ],
+    "inicio": {
+      "valor": "1555-04-09",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1555-05-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 222, Marcellus II: comienzo 9,10.IV.1555; fin 1.V.1555. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 222, Marcellus II: beginning 9,10.IV.1555; end 1.V.1555. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_MARCELO2"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_PAULO4",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Paulo IV",
+      "en": "Pontificate of Paul IV"
+    },
+    "personas": [
+      "PAPA_PAULO4"
+    ],
+    "inicio": {
+      "valor": "1555-05-23",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1559-08-18",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 223, Paul IV: comienzo 23,26.V.1555; fin 18.VIII.1559. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 223, Paul IV: beginning 23,26.V.1555; end 18.VIII.1559. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_PAULO4"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_PIO4",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Pío IV",
+      "en": "Pontificate of Pius IV"
+    },
+    "personas": [
+      "PAPA_PIO4"
+    ],
+    "inicio": {
+      "valor": "1559-12-26",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1565-12-09",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 224, Pius IV: comienzo 26.XII.1559, 6.I.1560; fin 9.XII.1565. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 224, Pius IV: beginning 26.XII.1559, 6.I.1560; end 9.XII.1565. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_PIO4"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_PIO5",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Pío V",
+      "en": "Pontificate of Pius V"
+    },
+    "personas": [
+      "PAPA_PIO5"
+    ],
+    "inicio": {
+      "valor": "1566-01-07",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1572-05-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 225, Pius V: comienzo 7,17.I.1566; fin 1.V.1572. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 225, Pius V: beginning 7,17.I.1566; end 1.V.1572. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_PIO5"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_GREGORIO13",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Gregorio XIII",
+      "en": "Pontificate of Gregory XIII"
+    },
+    "personas": [
+      "PAPA_GREGORIO13"
+    ],
+    "inicio": {
+      "valor": "1572-05-13",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1585-04-10",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 226, Gregory XIII: comienzo 13,25.V.1572; fin 10.IV.1585. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 226, Gregory XIII: beginning 13,25.V.1572; end 10.IV.1585. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_GREGORIO13"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_SIXTO5",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Sixto V",
+      "en": "Pontificate of Sixtus V"
+    },
+    "personas": [
+      "PAPA_SIXTO5"
+    ],
+    "inicio": {
+      "valor": "1585-04-24",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1590-08-27",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 227, Sixtus V: comienzo 24.IV, 1.V.1585; fin 27.VIII.1590. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 227, Sixtus V: beginning 24.IV, 1.V.1585; end 27.VIII.1590. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_SIXTO5"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_URBANO7",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Urbano VII",
+      "en": "Pontificate of Urban VII"
+    },
+    "personas": [
+      "PAPA_URBANO7"
+    ],
+    "inicio": {
+      "valor": "1590-09-15",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1590-09-27",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 228, Urban VII: comienzo 15.IX.1590; fin 27.IX.1590. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 228, Urban VII: beginning 15.IX.1590; end 27.IX.1590. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_URBANO7"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_GREGORIO14",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Gregorio XIV",
+      "en": "Pontificate of Gregory XIV"
+    },
+    "personas": [
+      "PAPA_GREGORIO14"
+    ],
+    "inicio": {
+      "valor": "1590-12-05",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1591-10-16",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 229, Gregory XIV: comienzo 5,8.XII.1590; fin 16.X.1591. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 229, Gregory XIV: beginning 5,8.XII.1590; end 16.X.1591. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_GREGORIO14"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_INOCENCIO9",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Inocencio IX",
+      "en": "Pontificate of Innocent IX"
+    },
+    "personas": [
+      "PAPA_INOCENCIO9"
+    ],
+    "inicio": {
+      "valor": "1591-10-29",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1591-12-30",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 230, Innocent IX: comienzo 29.X,3.XI.1591; fin 30.XII.1591. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 230, Innocent IX: beginning 29.X,3.XI.1591; end 30.XII.1591. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_INOCENCIO9"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_CLEMENTE8",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Clemente VIII",
+      "en": "Pontificate of Clement VIII"
+    },
+    "personas": [
+      "PAPA_CLEMENTE8"
+    ],
+    "inicio": {
+      "valor": "1592-01-30",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1605-03-03",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 231, Clement VIII: comienzo 30.I,9.II.1592; fin 3.III.1605. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 231, Clement VIII: beginning 30.I,9.II.1592; end 3.III.1605. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_CLEMENTE8"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_LEON11",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de León XI",
+      "en": "Pontificate of Leo XI"
+    },
+    "personas": [
+      "PAPA_LEON11"
+    ],
+    "inicio": {
+      "valor": "1605-04-01",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1605-04-27",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 232, Leo XI: comienzo 1,10.IV.1605; fin 27.IV.1605. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 232, Leo XI: beginning 1,10.IV.1605; end 27.IV.1605. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_LEON11"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_PAULO5",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Paulo V",
+      "en": "Pontificate of Paul V"
+    },
+    "personas": [
+      "PAPA_PAULO5"
+    ],
+    "inicio": {
+      "valor": "1605-05-16",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1621-01-28",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 233, Paul V: comienzo 16,29.V.1605; fin 28.I.1621. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 233, Paul V: beginning 16,29.V.1605; end 28.I.1621. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_PAULO5"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_GREGORIO15",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Gregorio XV",
+      "en": "Pontificate of Gregory XV"
+    },
+    "personas": [
+      "PAPA_GREGORIO15"
+    ],
+    "inicio": {
+      "valor": "1621-02-09",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1623-07-08",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 234, Gregory XV: comienzo 9,14.II.1621; fin 8.VII.1623. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 234, Gregory XV: beginning 9,14.II.1621; end 8.VII.1623. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_GREGORIO15"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_URBANO8",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Urbano VIII",
+      "en": "Pontificate of Urban VIII"
+    },
+    "personas": [
+      "PAPA_URBANO8"
+    ],
+    "inicio": {
+      "valor": "1623-08-06",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1644-07-29",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 235, Urban VIII: comienzo 6.VIII, 29.IX.1623; fin 29.VII.1644. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 235, Urban VIII: beginning 6.VIII, 29.IX.1623; end 29.VII.1644. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_URBANO8"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_INOCENCIO10",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Inocencio X",
+      "en": "Pontificate of Innocent X"
+    },
+    "personas": [
+      "PAPA_INOCENCIO10"
+    ],
+    "inicio": {
+      "valor": "1644-09-15",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1655-01-07",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 236, Innocent X: comienzo 15.IX,4.X.1644; fin 7.I.1655. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 236, Innocent X: beginning 15.IX,4.X.1644; end 7.I.1655. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_INOCENCIO10"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_ALEJANDRO7",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Alejandro VII",
+      "en": "Pontificate of Alexander VII"
+    },
+    "personas": [
+      "PAPA_ALEJANDRO7"
+    ],
+    "inicio": {
+      "valor": "1655-04-07",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1667-05-22",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 237, Alexander VII: comienzo 7,18.IV.1655; fin 22.V.1667. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 237, Alexander VII: beginning 7,18.IV.1655; end 22.V.1667. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_ALEJANDRO7"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_CLEMENTE9",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Clemente IX",
+      "en": "Pontificate of Clement IX"
+    },
+    "personas": [
+      "PAPA_CLEMENTE9"
+    ],
+    "inicio": {
+      "valor": "1667-06-20",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1669-12-09",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 238, Clement IX: comienzo 20,26.VI.1667; fin 9.XII.1669. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 238, Clement IX: beginning 20,26.VI.1667; end 9.XII.1669. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_CLEMENTE9"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_CLEMENTE10",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Clemente X",
+      "en": "Pontificate of Clement X"
+    },
+    "personas": [
+      "PAPA_CLEMENTE10"
+    ],
+    "inicio": {
+      "valor": "1670-04-29",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1676-07-22",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 239, Clement X: comienzo 29.IV,11.V.1670; fin 22.VII.1676. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 239, Clement X: beginning 29.IV,11.V.1670; end 22.VII.1676. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_CLEMENTE10"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_INOCENCIO11",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Inocencio XI",
+      "en": "Pontificate of Innocent XI"
+    },
+    "personas": [
+      "PAPA_INOCENCIO11"
+    ],
+    "inicio": {
+      "valor": "1676-09-21",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1689-08-12",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 240, Innocent XI: comienzo 21.IX, 4.X.1676; fin 12.VIII.1689. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 240, Innocent XI: beginning 21.IX, 4.X.1676; end 12.VIII.1689. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_INOCENCIO11"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_ALEJANDRO8",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Alejandro VIII",
+      "en": "Pontificate of Alexander VIII"
+    },
+    "personas": [
+      "PAPA_ALEJANDRO8"
+    ],
+    "inicio": {
+      "valor": "1689-10-06",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1691-02-01",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 241, Alexander VIII: comienzo 6,16.X.1689; fin 1.II.1691. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 241, Alexander VIII: beginning 6,16.X.1689; end 1.II.1691. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_ALEJANDRO8"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_INOCENCIO12",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Inocencio XII",
+      "en": "Pontificate of Innocent XII"
+    },
+    "personas": [
+      "PAPA_INOCENCIO12"
+    ],
+    "inicio": {
+      "valor": "1691-07-12",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1700-09-27",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 242, Innocent XII: comienzo 12,15.VII.1691; fin 27.IX.1700. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 242, Innocent XII: beginning 12,15.VII.1691; end 27.IX.1700. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_INOCENCIO12"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_CLEMENTE11",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Clemente XI",
+      "en": "Pontificate of Clement XI"
+    },
+    "personas": [
+      "PAPA_CLEMENTE11"
+    ],
+    "inicio": {
+      "valor": "1700-11-23",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1721-03-19",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 243, Clement XI: comienzo 23,30.XI, 8.XII.1700; fin 19.III.1721. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 243, Clement XI: beginning 23,30.XI, 8.XII.1700; end 19.III.1721. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_CLEMENTE11"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_INOCENCIO13",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Inocencio XIII",
+      "en": "Pontificate of Innocent XIII"
+    },
+    "personas": [
+      "PAPA_INOCENCIO13"
+    ],
+    "inicio": {
+      "valor": "1721-05-08",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1724-03-07",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 244, Innocent XIII: comienzo 8,18.V.1721; fin 7.III.1724. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 244, Innocent XIII: beginning 8,18.V.1721; end 7.III.1724. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_INOCENCIO13"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_BENEDICTO13",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Benedicto XIII",
+      "en": "Pontificate of Benedict XIII"
+    },
+    "personas": [
+      "PAPA_BENEDICTO13"
+    ],
+    "inicio": {
+      "valor": "1724-05-29",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1730-02-21",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 245, Benedict XIII: comienzo 29.V, 4.VI.1724; fin 21.II.1730. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 245, Benedict XIII: beginning 29.V, 4.VI.1724; end 21.II.1730. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_BENEDICTO13"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_CLEMENTE12",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Clemente XII",
+      "en": "Pontificate of Clement XII"
+    },
+    "personas": [
+      "PAPA_CLEMENTE12"
+    ],
+    "inicio": {
+      "valor": "1730-07-12",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1740-02-06",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 246, Clement XII: comienzo 12,16.VII.1730; fin 6.II.1740. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 246, Clement XII: beginning 12,16.VII.1730; end 6.II.1740. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_CLEMENTE12"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_BENEDICTO14",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Benedicto XIV",
+      "en": "Pontificate of Benedict XIV"
+    },
+    "personas": [
+      "PAPA_BENEDICTO14"
+    ],
+    "inicio": {
+      "valor": "1740-08-17",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1758-05-03",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 247, Benedict XIV: comienzo 17,22.VIII.1740; fin 3.V.1758. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 247, Benedict XIV: beginning 17,22.VIII.1740; end 3.V.1758. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_BENEDICTO14"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_CLEMENTE13",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Clemente XIII",
+      "en": "Pontificate of Clement XIII"
+    },
+    "personas": [
+      "PAPA_CLEMENTE13"
+    ],
+    "inicio": {
+      "valor": "1758-07-06",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1769-02-02",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 248, Clement XIII: comienzo 6,16.VII.1758; fin 2.II.1769. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 248, Clement XIII: beginning 6,16.VII.1758; end 2.II.1769. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_CLEMENTE13"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_CLEMENTE14",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Clemente XIV",
+      "en": "Pontificate of Clement XIV"
+    },
+    "personas": [
+      "PAPA_CLEMENTE14"
+    ],
+    "inicio": {
+      "valor": "1769-05-19",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1774-09-22",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 249, Clement XIV: comienzo 19,28.V, 4.VI.1769; fin 22.IX.1774. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 249, Clement XIV: beginning 19,28.V, 4.VI.1769; end 22.IX.1774. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_CLEMENTE14"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_PIO6",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Pío VI",
+      "en": "Pontificate of Pius VI"
+    },
+    "personas": [
+      "PAPA_PIO6"
+    ],
+    "inicio": {
+      "valor": "1775-02-15",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1799-08-29",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 250, Pius VI: comienzo 15,22.II.1775; fin 29.VIII.1799. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 250, Pius VI: beginning 15,22.II.1775; end 29.VIII.1799. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_PIO6"
+    }
+  },
+  {
+    "id": "pontificate-PAPA_PIO7",
+    "tipo": "pontificado",
+    "titulo": {
+      "es": "Pontificado de Pío VII",
+      "en": "Pontificate of Pius VII"
+    },
+    "personas": [
+      "PAPA_PIO7"
+    ],
+    "inicio": {
+      "valor": "1800-03-14",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1823-08-20",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 251, Pius VII: comienzo 14,21.III.1800; fin 20.VIII.1823. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 251, Pius VII: beginning 14,21.III.1800; end 20.VIII.1823. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_PIO7"
+    }
+  },
+  {
+    "id": "obedience-ANTIPAPA_CLEMENTE7",
+    "tipo": "pontificado_disputado",
+    "titulo": {
+      "es": "Clemente VII de Aviñón · obediencia pontificia",
+      "en": "Clement VII of Avignon · papal obedience"
+    },
+    "personas": [
+      "ANTIPAPA_CLEMENTE7"
+    ],
+    "inicio": {
+      "valor": "1378-09-20",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1394-09-16",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Enciclopedia dei Papi · Clemente VII",
+        "url": "https://www.treccani.it/enciclopedia/antipapa-clemente-vii_(Enciclopedia-dei-Papi)/",
+        "locator": "Elección: 1378-09-20; fin de la pretensión: 1394-09-16.",
+        "locatorEn": "Election: 1378-09-20; end of claim: 1394-09-16."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANTIPAPA_CLEMENTE7"
+    }
+  },
+  {
+    "id": "birth-ANTIPAPA_CLEMENTE7",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Clemente VII de Aviñón",
+      "en": "Birth of Clement VII of Avignon"
+    },
+    "personas": [
+      "ANTIPAPA_CLEMENTE7"
+    ],
+    "inicio": {
+      "valor": "1342",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "documentada"
+    },
+    "notas": {
+      "es": "Nacimiento documentado en 1342; no se conoce mes ni día.",
+      "en": "Birth is documented in 1342; month and day are unknown."
+    },
+    "fuentes": [
+      {
+        "title": "Dictionnaire historique de la Suisse · Clément VII",
+        "url": "https://hls-dhs-dss.ch/it/articles/012559/2005-07-15/",
+        "locator": "Datos biográficos y elección: nacimiento en Annecy en 1342; elección el 20 de septiembre de 1378; muerte el 16 de septiembre de 1394.",
+        "locatorEn": "Biographical data and election: born at Annecy in 1342; elected 20 September 1378; died 16 September 1394."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANTIPAPA_CLEMENTE7"
+    }
+  },
+  {
+    "id": "death-ANTIPAPA_CLEMENTE7",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Clemente VII de Aviñón",
+      "en": "Death of Clement VII of Avignon"
+    },
+    "personas": [
+      "ANTIPAPA_CLEMENTE7"
+    ],
+    "inicio": {
+      "valor": "1394-09-16",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "notas": {
+      "es": "Fecha documentada en el calendario juliano.",
+      "en": "A documented date in the Julian calendar."
+    },
+    "fuentes": [
+      {
+        "title": "Dictionnaire historique de la Suisse · Clément VII",
+        "url": "https://hls-dhs-dss.ch/it/articles/012559/2005-07-15/",
+        "locator": "Datos biográficos y elección: nacimiento en Annecy en 1342; elección el 20 de septiembre de 1378; muerte el 16 de septiembre de 1394.",
+        "locatorEn": "Biographical data and election: born at Annecy in 1342; elected 20 September 1378; died 16 September 1394."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANTIPAPA_CLEMENTE7"
+    }
+  },
+  {
+    "id": "obedience-ANTIPAPA_BENEDICTO13",
+    "tipo": "pontificado_disputado",
+    "titulo": {
+      "es": "Benedicto XIII de Aviñón · obediencia pontificia",
+      "en": "Benedict XIII of Avignon · papal obedience"
+    },
+    "personas": [
+      "ANTIPAPA_BENEDICTO13"
+    ],
+    "inicio": {
+      "valor": "1394-09-28",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1423-05-23",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "discutida",
+      "alternativas": [
+        {
+          "valor": "1422-11-29",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "documentada"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Enciclopedia dei Papi · Benedetto XIII",
+        "url": "https://www.treccani.it/enciclopedia/antipapa-benedetto-xiii_(Enciclopedia-dei-Papi)/",
+        "locator": "Elección: 1394-09-28; fin de la pretensión: 1423-05-23.",
+        "locatorEn": "Election: 1394-09-28; end of claim: 1423-05-23."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANTIPAPA_BENEDICTO13"
+    }
+  },
+  {
+    "id": "birth-ANTIPAPA_BENEDICTO13",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Benedicto XIII de Aviñón",
+      "en": "Birth of Benedict XIII of Avignon"
+    },
+    "personas": [
+      "ANTIPAPA_BENEDICTO13"
+    ],
+    "inicio": {
+      "valor": "1328",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "discutida",
+      "alternativas": [
+        {
+          "valor": "1329",
+          "calendario": "juliano",
+          "precision": "ano",
+          "certeza": "documentada"
+        },
+        {
+          "valor": "1342",
+          "calendario": "juliano",
+          "precision": "ano",
+          "certeza": "documentada"
+        },
+        {
+          "valor": "1343",
+          "calendario": "juliano",
+          "precision": "ano",
+          "certeza": "documentada"
+        }
+      ]
+    },
+    "notas": {
+      "es": "El nacimiento de Pedro de Luna se sitúa tradicionalmente en 1328–1329; otros estudios proponen 1342–1343.",
+      "en": "Pedro de Luna’s birth is traditionally placed in 1328–1329; other studies propose 1342–1343."
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Enciclopedia dei Papi · Benedetto XIII",
+        "url": "https://www.treccani.it/enciclopedia/antipapa-benedetto-xiii_(Enciclopedia-dei-Papi)/",
+        "locator": "Párrafos iniciales: nacimiento discutido entre 1328–1329 y 1342–1343; elección el 28 de septiembre de 1394. Última etapa: deposición el 26 de julio de 1417; muerte fechada el 23 de mayo de 1423 o el 29 de noviembre de 1422.",
+        "locatorEn": "Opening paragraphs: disputed birth in 1328–1329 or 1342–1343; election on 28 September 1394. Final period: deposition on 26 July 1417; death dated 23 May 1423 or 29 November 1422."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANTIPAPA_BENEDICTO13"
+    }
+  },
+  {
+    "id": "death-ANTIPAPA_BENEDICTO13",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Benedicto XIII de Aviñón",
+      "en": "Death of Benedict XIII of Avignon"
+    },
+    "personas": [
+      "ANTIPAPA_BENEDICTO13"
+    ],
+    "inicio": {
+      "valor": "1423-05-23",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "discutida",
+      "alternativas": [
+        {
+          "valor": "1422-11-29",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "documentada"
+        }
+      ]
+    },
+    "notas": {
+      "es": "La crónica de Martín de Alpartil fecha la muerte el 23 de mayo de 1423; algunos biógrafos proponen el 29 de noviembre de 1422. Ambas fechas corresponden al calendario juliano.",
+      "en": "Martín de Alpartil’s chronicle dates the death to 23 May 1423; some biographers propose 29 November 1422. Both dates are in the Julian calendar."
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Enciclopedia dei Papi · Benedetto XIII",
+        "url": "https://www.treccani.it/enciclopedia/antipapa-benedetto-xiii_(Enciclopedia-dei-Papi)/",
+        "locator": "Párrafos iniciales: nacimiento discutido entre 1328–1329 y 1342–1343; elección el 28 de septiembre de 1394. Última etapa: deposición el 26 de julio de 1417; muerte fechada el 23 de mayo de 1423 o el 29 de noviembre de 1422.",
+        "locatorEn": "Opening paragraphs: disputed birth in 1328–1329 or 1342–1343; election on 28 September 1394. Final period: deposition on 26 July 1417; death dated 23 May 1423 or 29 November 1422."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANTIPAPA_BENEDICTO13"
+    }
+  },
+  {
+    "id": "obedience-ANTIPAPA_ALEJANDRO5",
+    "tipo": "pontificado_disputado",
+    "titulo": {
+      "es": "Alejandro V de Pisa · obediencia pontificia",
+      "en": "Alexander V of Pisa · papal obedience"
+    },
+    "personas": [
+      "ANTIPAPA_ALEJANDRO5"
+    ],
+    "inicio": {
+      "valor": "1409-06-26",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1410-05-03",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Enciclopedia dei Papi · Alessandro V",
+        "url": "https://www.treccani.it/enciclopedia/antipapa-alessandro-v_(Enciclopedia-dei-Papi)/",
+        "locator": "Elección: 1409-06-26; fin de la pretensión: 1410-05-03.",
+        "locatorEn": "Election: 1409-06-26; end of claim: 1410-05-03."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANTIPAPA_ALEJANDRO5"
+    }
+  },
+  {
+    "id": "birth-ANTIPAPA_ALEJANDRO5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Alejandro V de Pisa",
+      "en": "Birth of Alexander V of Pisa"
+    },
+    "personas": [
+      "ANTIPAPA_ALEJANDRO5"
+    ],
+    "inicio": {
+      "valor": "1340",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "aproximada"
+    },
+    "notas": {
+      "es": "Nacimiento aproximado hacia 1340; no se conoce mes ni día.",
+      "en": "Approximate birth around 1340; month and day are unknown."
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Enciclopedia dei Papi · Alessandro V",
+        "url": "https://www.treccani.it/enciclopedia/antipapa-alessandro-v_(Enciclopedia-dei-Papi)/",
+        "locator": "Comienzo: nacimiento hacia 1340. Elección el 26 de junio de 1409; último periodo: fallecimiento en Bolonia el 3 de mayo de 1410.",
+        "locatorEn": "Opening: birth around 1340. Election on 26 June 1409; final period: death at Bologna on 3 May 1410."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANTIPAPA_ALEJANDRO5"
+    }
+  },
+  {
+    "id": "death-ANTIPAPA_ALEJANDRO5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Alejandro V de Pisa",
+      "en": "Death of Alexander V of Pisa"
+    },
+    "personas": [
+      "ANTIPAPA_ALEJANDRO5"
+    ],
+    "inicio": {
+      "valor": "1410-05-03",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "notas": {
+      "es": "Fecha documentada en el calendario juliano.",
+      "en": "A documented date in the Julian calendar."
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Enciclopedia dei Papi · Alessandro V",
+        "url": "https://www.treccani.it/enciclopedia/antipapa-alessandro-v_(Enciclopedia-dei-Papi)/",
+        "locator": "Comienzo: nacimiento hacia 1340. Elección el 26 de junio de 1409; último periodo: fallecimiento en Bolonia el 3 de mayo de 1410.",
+        "locatorEn": "Opening: birth around 1340. Election on 26 June 1409; final period: death at Bologna on 3 May 1410."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANTIPAPA_ALEJANDRO5"
+    }
+  },
+  {
+    "id": "obedience-ANTIPAPA_JUAN23",
+    "tipo": "pontificado_disputado",
+    "titulo": {
+      "es": "Juan XXIII de Pisa · obediencia pontificia",
+      "en": "John XXIII of Pisa · papal obedience"
+    },
+    "personas": [
+      "ANTIPAPA_JUAN23"
+    ],
+    "inicio": {
+      "valor": "1410-05-17",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1415-05-29",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Enciclopedia dei Papi · Giovanni XXIII",
+        "url": "https://www.treccani.it/enciclopedia/antipapa-giovanni-xxiii_(Enciclopedia-dei-Papi)/",
+        "locator": "Elección: 1410-05-17; deposición: 1415-05-29.",
+        "locatorEn": "Election: 1410-05-17; deposition: 1415-05-29."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANTIPAPA_JUAN23"
+    }
+  },
+  {
+    "id": "birth-ANTIPAPA_JUAN23",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Juan XXIII de Pisa",
+      "en": "Birth of John XXIII of Pisa"
+    },
+    "personas": [
+      "ANTIPAPA_JUAN23"
+    ],
+    "inicio": {
+      "valor": "1360",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "discutida",
+      "intervaloIncertidumbre": {
+        "desde": {
+          "valor": "1360",
+          "calendario": "juliano",
+          "precision": "ano",
+          "certeza": "documentada"
+        },
+        "hasta": {
+          "valor": "1370",
+          "calendario": "juliano",
+          "precision": "ano",
+          "certeza": "documentada"
+        }
+      }
+    },
+    "notas": {
+      "es": "Treccani sitúa el nacimiento hacia 1360–1365; la Opera di Santa Maria del Fiore propone hacia 1370. No se conoce mes ni día.",
+      "en": "Treccani places the birth around 1360–1365; the Opera di Santa Maria del Fiore proposes around 1370. Month and day are unknown."
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Enciclopedia dei Papi · Giovanni XXIII",
+        "url": "https://www.treccani.it/enciclopedia/antipapa-giovanni-xxiii_(Enciclopedia-dei-Papi)/",
+        "locator": "Comienzo: nacimiento hacia 1360–1365. Elección el 17 de mayo de 1410; suspensión el 24 y deposición el 29 de mayo de 1415. Último párrafo: muerte en Florencia el 27 de diciembre de 1419.",
+        "locatorEn": "Opening: birth around 1360–1365. Election on 17 May 1410; suspension on 24 and deposition on 29 May 1415. Final paragraph: death at Florence on 27 December 1419."
+      },
+      {
+        "title": "Opera di Santa Maria del Fiore · Monumento funebre di Giovanni XXIII",
+        "url": "https://duomo.firenze.it/en/discover/baptistry/9144/",
+        "locator": "La ficha de la obra fecha el nacimiento hacia 1370.",
+        "locatorEn": "The artwork entry dates the birth to about 1370."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANTIPAPA_JUAN23"
+    }
+  },
+  {
+    "id": "death-ANTIPAPA_JUAN23",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Juan XXIII de Pisa",
+      "en": "Death of John XXIII of Pisa"
+    },
+    "personas": [
+      "ANTIPAPA_JUAN23"
+    ],
+    "inicio": {
+      "valor": "1419-12-27",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "notas": {
+      "es": "Fecha documentada en el calendario juliano.",
+      "en": "A documented date in the Julian calendar."
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Enciclopedia dei Papi · Giovanni XXIII",
+        "url": "https://www.treccani.it/enciclopedia/antipapa-giovanni-xxiii_(Enciclopedia-dei-Papi)/",
+        "locator": "Comienzo: nacimiento hacia 1360–1365. Elección el 17 de mayo de 1410; suspensión el 24 y deposición el 29 de mayo de 1415. Último párrafo: muerte en Florencia el 27 de diciembre de 1419.",
+        "locatorEn": "Opening: birth around 1360–1365. Election on 17 May 1410; suspension on 24 and deposition on 29 May 1415. Final paragraph: death at Florence on 27 December 1419."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANTIPAPA_JUAN23"
+    }
+  },
+  {
+    "id": "obedience-AMEDEO8SAB",
+    "tipo": "pontificado_disputado",
+    "titulo": {
+      "es": "Félix V · obediencia pontificia",
+      "en": "Felix V · papal obedience"
+    },
+    "personas": [
+      "AMEDEO8SAB"
+    ],
+    "inicio": {
+      "valor": "1439-11-05",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1449-04-07",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Enciclopedia dei Papi · Felice V",
+        "url": "https://www.treccani.it/enciclopedia/antipapa-felice-v_(Enciclopedia-dei-Papi)/",
+        "locator": "Elección: 1439-11-05; fin de la pretensión: 1449-04-07.",
+        "locatorEn": "Election: 1439-11-05; end of claim: 1449-04-07."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "AMEDEO8SAB"
+    }
+  },
+  {
+    "id": "birth-AMEDEO8SAB",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Amadeo VIII de Saboya",
+      "en": "Birth of Amadeus VIII of Savoy"
+    },
+    "personas": [
+      "AMEDEO8SAB"
+    ],
+    "inicio": {
+      "valor": "1383-09-04",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "notas": {
+      "es": "Nacimiento y fallecimiento documentados en el calendario juliano.",
+      "en": "Birth and death are documented in the Julian calendar."
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Enciclopedia dei Papi · Felice V",
+        "url": "https://www.treccani.it/enciclopedia/antipapa-felice-v_(Enciclopedia-dei-Papi)/",
+        "locator": "Nacimiento el 4 de septiembre de 1383; elección el 5 de noviembre de 1439; renuncia el 7 de abril de 1449; fallecimiento en Ginebra el 7 de enero de 1451.",
+        "locatorEn": "Born 4 September 1383; elected 5 November 1439; resigned 7 April 1449; died at Geneva on 7 January 1451."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "AMEDEO8SAB"
+    }
+  },
+  {
+    "id": "death-AMEDEO8SAB",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Amadeo VIII de Saboya",
+      "en": "Death of Amadeus VIII of Savoy"
+    },
+    "personas": [
+      "AMEDEO8SAB"
+    ],
+    "inicio": {
+      "valor": "1451-01-07",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "notas": {
+      "es": "Nacimiento y fallecimiento documentados en el calendario juliano.",
+      "en": "Birth and death are documented in the Julian calendar."
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Enciclopedia dei Papi · Felice V",
+        "url": "https://www.treccani.it/enciclopedia/antipapa-felice-v_(Enciclopedia-dei-Papi)/",
+        "locator": "Nacimiento el 4 de septiembre de 1383; elección el 5 de noviembre de 1439; renuncia el 7 de abril de 1449; fallecimiento en Ginebra el 7 de enero de 1451.",
+        "locatorEn": "Born 4 September 1383; elected 5 November 1439; resigned 7 April 1449; died at Geneva on 7 January 1451."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "AMEDEO8SAB"
+    }
+  },
+  {
+    "id": "vacancy-PAPA_CELESTINO4-PAPA_INOCENCIO4",
+    "tipo": "sede_vacante",
+    "titulo": {
+      "es": "Sede vacante",
+      "en": "Sede vacante"
+    },
+    "personas": [
+      "PAPA_CELESTINO4",
+      "PAPA_INOCENCIO4"
+    ],
+    "inicio": {
+      "valor": "1241-11-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1243-06-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 179, Celestine IV: comienzo 25,28.X.1241; fin 10.XI.1241. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 179, Celestine IV: beginning 25,28.X.1241; end 10.XI.1241. Election is distinguished from coronation and ordination."
+      },
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 180, Innocent IV: comienzo 25,28.VI.1243; fin 7.XII.1254. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 180, Innocent IV: beginning 25,28.VI.1243; end 7.XII.1254. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_INOCENCIO4"
+    }
+  },
+  {
+    "id": "vacancy-PAPA_CLEMENTE4-GREG10",
+    "tipo": "sede_vacante",
+    "titulo": {
+      "es": "Sede vacante",
+      "en": "Sede vacante"
+    },
+    "personas": [
+      "PAPA_CLEMENTE4",
+      "GREG10"
+    ],
+    "inicio": {
+      "valor": "1268-11-29",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1271-09-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 183, Clement IV: comienzo 5,22.II.1265; fin 29.XI.1268. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 183, Clement IV: beginning 5,22.II.1265; end 29.XI.1268. Election is distinguished from coronation and ordination."
+      },
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 184, Gregory X: comienzo 1.IX.1271,27.III.1272; fin 10.I.1276. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 184, Gregory X: beginning 1.IX.1271,27.III.1272; end 10.I.1276. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GREG10"
+    }
+  },
+  {
+    "id": "vacancy-PAPA_JUAN21-PAPA_NICOLAS3",
+    "tipo": "sede_vacante",
+    "titulo": {
+      "es": "Sede vacante",
+      "en": "Sede vacante"
+    },
+    "personas": [
+      "PAPA_JUAN21",
+      "PAPA_NICOLAS3"
+    ],
+    "inicio": {
+      "valor": "1277-05-20",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1277-11-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 187, John XXI: comienzo 16,20.IX.1276; fin 20.V.1277. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 187, John XXI: beginning 16,20.IX.1276; end 20.V.1277. Election is distinguished from coronation and ordination."
+      },
+      {
+        "title": "Treccani · Giovanni XXI",
+        "url": "https://www.treccani.it/enciclopedia/giovanni-xxi_(Enciclopedia-dei-Papi)/",
+        "locator": "La elección se fecha «probabilmente il 16 settembre 1276»; coronación el 20.",
+        "locatorEn": "The election is dated probably 16 September 1276; coronation on 20 September."
+      },
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 188, Nicholas III: comienzo 25.XI, 26.XII.1277; fin 22.VIII.1280. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 188, Nicholas III: beginning 25.XI, 26.XII.1277; end 22.VIII.1280. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_NICOLAS3"
+    }
+  },
+  {
+    "id": "vacancy-PAPA_NICOLAS3-PAPA_MARTIN4",
+    "tipo": "sede_vacante",
+    "titulo": {
+      "es": "Sede vacante",
+      "en": "Sede vacante"
+    },
+    "personas": [
+      "PAPA_NICOLAS3",
+      "PAPA_MARTIN4"
+    ],
+    "inicio": {
+      "valor": "1280-08-22",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1281-02-22",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 188, Nicholas III: comienzo 25.XI, 26.XII.1277; fin 22.VIII.1280. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 188, Nicholas III: beginning 25.XI, 26.XII.1277; end 22.VIII.1280. Election is distinguished from coronation and ordination."
+      },
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 189, Martin IV: comienzo 22.II,23.III.1281; fin 29.III.1285. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 189, Martin IV: beginning 22.II,23.III.1281; end 29.III.1285. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_MARTIN4"
+    }
+  },
+  {
+    "id": "vacancy-PAPA_HONORIO4-PAPA_NICOLAS4",
+    "tipo": "sede_vacante",
+    "titulo": {
+      "es": "Sede vacante",
+      "en": "Sede vacante"
+    },
+    "personas": [
+      "PAPA_HONORIO4",
+      "PAPA_NICOLAS4"
+    ],
+    "inicio": {
+      "valor": "1287-04-03",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1288-02-22",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 190, Honorius IV: comienzo 2.IV, 20.V.1285; fin 3.IV.1287. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 190, Honorius IV: beginning 2.IV, 20.V.1285; end 3.IV.1287. Election is distinguished from coronation and ordination."
+      },
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 191, Nicholas IV: comienzo 22.II.1288; fin 4.IV.1292. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 191, Nicholas IV: beginning 22.II.1288; end 4.IV.1292. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_NICOLAS4"
+    }
+  },
+  {
+    "id": "vacancy-PAPA_NICOLAS4-PAPA_CELESTINO5",
+    "tipo": "sede_vacante",
+    "titulo": {
+      "es": "Sede vacante",
+      "en": "Sede vacante"
+    },
+    "personas": [
+      "PAPA_NICOLAS4",
+      "PAPA_CELESTINO5"
+    ],
+    "inicio": {
+      "valor": "1292-04-04",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1294-07-05",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 191, Nicholas IV: comienzo 22.II.1288; fin 4.IV.1292. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 191, Nicholas IV: beginning 22.II.1288; end 4.IV.1292. Election is distinguished from coronation and ordination."
+      },
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 192, Celestine V: comienzo 5.VII, 29.VIII.1294; fin 13.XII.1294. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 192, Celestine V: beginning 5.VII, 29.VIII.1294; end 13.XII.1294. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_CELESTINO5"
+    }
+  },
+  {
+    "id": "vacancy-PAPA_BENEDICTO11-PAPA_CLEMENTE5",
+    "tipo": "sede_vacante",
+    "titulo": {
+      "es": "Sede vacante",
+      "en": "Sede vacante"
+    },
+    "personas": [
+      "PAPA_BENEDICTO11",
+      "PAPA_CLEMENTE5"
+    ],
+    "inicio": {
+      "valor": "1304-07-07",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1305-06-05",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 194, Benedict XI: comienzo 22,27.X.1303; fin 7.VII.1304. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 194, Benedict XI: beginning 22,27.X.1303; end 7.VII.1304. Election is distinguished from coronation and ordination."
+      },
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 195, Clement V: comienzo 5.VI, 14.XI.1305; fin 20.IV.1314. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 195, Clement V: beginning 5.VI, 14.XI.1305; end 20.IV.1314. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_CLEMENTE5"
+    }
+  },
+  {
+    "id": "vacancy-PAPA_CLEMENTE5-PAPA_JUAN22",
+    "tipo": "sede_vacante",
+    "titulo": {
+      "es": "Sede vacante",
+      "en": "Sede vacante"
+    },
+    "personas": [
+      "PAPA_CLEMENTE5",
+      "PAPA_JUAN22"
+    ],
+    "inicio": {
+      "valor": "1314-04-20",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1316-08-07",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 195, Clement V: comienzo 5.VI, 14.XI.1305; fin 20.IV.1314. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 195, Clement V: beginning 5.VI, 14.XI.1305; end 20.IV.1314. Election is distinguished from coronation and ordination."
+      },
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 196, John XXII: comienzo 7.VIII,5.IX.1316; fin 4.XII.1334. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 196, John XXII: beginning 7.VIII,5.IX.1316; end 4.XII.1334. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_JUAN22"
+    }
+  },
+  {
+    "id": "vacancy-PAPA_GREGORIO12-PAPA_MARTIN5",
+    "tipo": "sede_vacante",
+    "titulo": {
+      "es": "Sede romana vacante",
+      "en": "Roman see vacant"
+    },
+    "personas": [
+      "PAPA_GREGORIO12",
+      "PAPA_MARTIN5"
+    ],
+    "inicio": {
+      "valor": "1415-07-04",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1417-11-11",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 205, Gregory XII: comienzo 30.XI,19.XII.1406; fin 4.VII.1415. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 205, Gregory XII: beginning 30.XI,19.XII.1406; end 4.VII.1415. Election is distinguished from coronation and ordination."
+      },
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 206, Martin V: comienzo 11,21.XI.1417; fin 20.II.1431. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 206, Martin V: beginning 11,21.XI.1417; end 20.II.1431. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_MARTIN5"
+    }
+  },
+  {
+    "id": "vacancy-PAPA_CLEMENTE12-PAPA_BENEDICTO14",
+    "tipo": "sede_vacante",
+    "titulo": {
+      "es": "Sede vacante",
+      "en": "Sede vacante"
+    },
+    "personas": [
+      "PAPA_CLEMENTE12",
+      "PAPA_BENEDICTO14"
+    ],
+    "inicio": {
+      "valor": "1740-02-06",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1740-08-17",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 246, Clement XII: comienzo 12,16.VII.1730; fin 6.II.1740. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 246, Clement XII: beginning 12,16.VII.1730; end 6.II.1740. Election is distinguished from coronation and ordination."
+      },
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 247, Benedict XIV: comienzo 17,22.VIII.1740; fin 3.V.1758. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 247, Benedict XIV: beginning 17,22.VIII.1740; end 3.V.1758. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_BENEDICTO14"
+    }
+  },
+  {
+    "id": "vacancy-PAPA_PIO6-PAPA_PIO7",
+    "tipo": "sede_vacante",
+    "titulo": {
+      "es": "Sede vacante",
+      "en": "Sede vacante"
+    },
+    "personas": [
+      "PAPA_PIO6",
+      "PAPA_PIO7"
+    ],
+    "inicio": {
+      "valor": "1799-08-29",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1800-03-14",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 250, Pius VI: comienzo 15,22.II.1775; fin 29.VIII.1799. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 250, Pius VI: beginning 15,22.II.1775; end 29.VIII.1799. Election is distinguished from coronation and ordination."
+      },
+      {
+        "title": "Santa Sede · Pontiffs",
+        "url": "https://www.vatican.va/content/vatican/en/holy-father.html",
+        "locator": "Fila 251, Pius VII: comienzo 14,21.III.1800; fin 20.VIII.1823. Se distingue elección de coronación y ordenación.",
+        "locatorEn": "Row 251, Pius VII: beginning 14,21.III.1800; end 20.VIII.1823. Election is distinguished from coronation and ordination."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_PIO7"
+    }
+  },
+  {
+    "id": "clement-vii-coronation",
+    "tipo": "acontecimiento",
+    "titulo": {
+      "es": "Coronación de Clemente VII en Fondi",
+      "en": "Coronation of Clement VII at Fondi"
+    },
+    "personas": [
+      "ANTIPAPA_CLEMENTE7"
+    ],
+    "inicio": {
+      "valor": "1378-10-31",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Dictionnaire historique de la Suisse · Clément VII",
+        "url": "https://hls-dhs-dss.ch/it/articles/012559/2005-07-15/",
+        "locator": "Coronado en Fondi el 31 de octubre de 1378.",
+        "locatorEn": "Crowned at Fondi on 31 October 1378."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANTIPAPA_CLEMENTE7"
+    }
+  },
+  {
+    "id": "clement-vii-avignon",
+    "tipo": "acontecimiento",
+    "titulo": {
+      "es": "Entrada de Clemente VII en Aviñón",
+      "en": "Clement VII enters Avignon"
+    },
+    "personas": [
+      "ANTIPAPA_CLEMENTE7"
+    ],
+    "inicio": {
+      "valor": "1379-06-20",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Dictionnaire historique de la Suisse · Clément VII",
+        "url": "https://hls-dhs-dss.ch/it/articles/012559/2005-07-15/",
+        "locator": "Entrada solemne en Aviñón el 20 de junio de 1379.",
+        "locatorEn": "Solemn entry into Avignon on 20 June 1379."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANTIPAPA_CLEMENTE7"
+    }
+  },
+  {
+    "id": "benedict-xiii-deposition",
+    "tipo": "acontecimiento",
+    "titulo": {
+      "es": "Deposición de Benedicto XIII en Constanza",
+      "en": "Deposition of Benedict XIII at Constance"
+    },
+    "personas": [
+      "ANTIPAPA_BENEDICTO13"
+    ],
+    "inicio": {
+      "valor": "1417-07-26",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Enciclopedia dei Papi · Benedetto XIII",
+        "url": "https://www.treccani.it/enciclopedia/antipapa-benedetto-xiii_(Enciclopedia-dei-Papi)/",
+        "locator": "Deposición por el concilio el 26 de julio de 1417.",
+        "locatorEn": "Deposition by the council on 26 July 1417."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANTIPAPA_BENEDICTO13"
+    }
+  },
+  {
+    "id": "cossa-recognises-martin",
+    "tipo": "acontecimiento",
+    "titulo": {
+      "es": "Baldassare Cossa reconoce a Martín V",
+      "en": "Baldassare Cossa recognises Martin V"
+    },
+    "personas": [
+      "ANTIPAPA_JUAN23",
+      "PAPA_MARTIN5"
+    ],
+    "inicio": {
+      "valor": "1419-06-23",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Enciclopedia dei Papi · Giovanni XXIII",
+        "url": "https://www.treccani.it/enciclopedia/antipapa-giovanni-xxiii_(Enciclopedia-dei-Papi)/",
+        "locator": "Cossa comparece ante Martín V en Florencia el 23 de junio de 1419 y lo reconoce.",
+        "locatorEn": "Cossa appeared before Martin V at Florence on 23 June 1419 and recognised him."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANTIPAPA_JUAN23"
+    }
+  },
+  {
+    "id": "felix-ducal-abdication",
+    "tipo": "acontecimiento",
+    "titulo": {
+      "es": "Renuncia ducal de Amadeo VIII",
+      "en": "Amadeus VIII relinquishes the duchy"
+    },
+    "personas": [
+      "AMEDEO8SAB"
+    ],
+    "inicio": {
+      "valor": "1440-01-06",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Enciclopedia dei Papi · Felice V",
+        "url": "https://www.treccani.it/enciclopedia/antipapa-felice-v_(Enciclopedia-dei-Papi)/",
+        "locator": "Renuncia definitiva a la dignidad ducal el 6 de enero de 1440.",
+        "locatorEn": "Definitive renunciation of ducal rank on 6 January 1440."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "AMEDEO8SAB"
+    }
+  },
+  {
+    "id": "avignon-royal-cession",
+    "tipo": "acontecimiento",
+    "titulo": {
+      "es": "Cesión de los derechos reales sobre Aviñón",
+      "en": "Cession of royal rights over Avignon"
+    },
+    "personas": [
+      "FEL4FRA",
+      "CARLOS2NAP"
+    ],
+    "inicio": {
+      "valor": "1290-09-15",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "BnF · CCFr · Cession des droits sur Avignon",
+        "url": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004D36G13264",
+        "locator": "Folio 213: París, octava de la Natividad de la Virgen de 1290; normalización litúrgica al 15 de septiembre (juliano).",
+        "locatorEn": "Folio 213: Paris, octave of the Nativity of the Virgin in 1290; liturgical normalisation to 15 September (Julian)."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL4FRA"
+    }
+  },
+  {
+    "id": "avignon-purchase",
+    "tipo": "acontecimiento",
+    "titulo": {
+      "es": "Venta de Aviñón a Clemente VI",
+      "en": "Sale of Avignon to Clement VI"
+    },
+    "personas": [
+      "JUANA1NAP",
+      "PAPA_CLEMENTE6"
+    ],
+    "inicio": {
+      "valor": "1348-06-09",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "BnF · CCFr · Acte de vente de la ville d’Avignon",
+        "url": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004D36G10832",
+        "locator": "Folio 80, acto de venta fechado el 9 de junio de 1348; copia de 1356 de un vidimus.",
+        "locatorEn": "Folio 80, deed of sale dated 9 June 1348; a 1356 copy of a vidimus."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JUANA1NAP"
+    }
+  },
+  {
+    "id": "naples-papacy-investiture",
+    "tipo": "investidura",
+    "titulo": {
+      "es": "Investidura de Carlos de Anjou",
+      "en": "Investiture of Charles of Anjou"
+    },
+    "personas": [
+      "CARLOS1ANJ"
+    ],
+    "inicio": {
+      "valor": "1265-06-28",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Accademia Pontaniana · Cancelleria angioina",
+        "url": "https://www.accademiapontaniana.it/wp-content/uploads/2017/06/27-appendice-Cancelleria-Angioina.pdf",
+        "locator": "Registro del primer año: bula de investidura del 28 de junio de 1265.",
+        "locatorEn": "First regnal-year register: bull of investiture dated 28 June 1265."
+      },
+      {
+        "title": "Treccani · Chinea",
+        "url": "https://www.treccani.it/enciclopedia/chinea_(Enciclopedia-Italiana)/",
+        "locator": "Vasallaje y censo; Clemente XI rechaza las investiduras de ambos pretendientes tras 1700 y reclama la devolución del feudo; reconocimiento posterior de Carlos de Austria y del Borbón.",
+        "locatorEn": "Vassalage and annual payment; Clement XI refused both claimants’ investitures after 1700 and claimed reversion of the fief; subsequent recognition of Charles of Austria and the Bourbon."
+      },
+      {
+        "title": "Treccani · Innocenzo XIII",
+        "url": "https://www.treccani.it/enciclopedia/innocenzo-xiii-papa_(Enciclopedia-Italiana)/",
+        "locator": "Investidura de Carlos VI de Nápoles y Sicilia el 9 de junio de 1722.",
+        "locatorEn": "Investiture of Charles VI with Naples and Sicily on 9 June 1722."
+      },
+      {
+        "title": "Archivio di Stato di Torino · Investitura del 9 giugno 1722",
+        "url": "https://archiviodistatotorino.beniculturali.it/SalaStudio/inventari.php?id=461305",
+        "locator": "Fascículo 2: investidura pontificia de los reinos de Nápoles y Sicilia, 9 de junio de 1722.",
+        "locatorEn": "File 2: papal investiture of the kingdoms of Naples and Sicily, 9 June 1722."
+      },
+      {
+        "title": "Pietro Colletta · Storia del reame di Napoli, libro I",
+        "url": "https://it.wikisource.org/wiki/Storia_del_reame_di_Napoli_dal_1734_sino_al_1825/Libro_I",
+        "locator": "Investidura de Carlos de Borbón el 12 de mayo de 1738.",
+        "locatorEn": "Investiture of Charles of Bourbon on 12 May 1738."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS1ANJ"
+    }
+  },
+  {
+    "id": "naples-papacy-habsburgInvestiture",
+    "tipo": "investidura",
+    "titulo": {
+      "es": "Investidura napolitana de Carlos VI",
+      "en": "Neapolitan investiture of Charles VI"
+    },
+    "personas": [
+      "CARLOS6HRE"
+    ],
+    "inicio": {
+      "valor": "1722-06-09",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Accademia Pontaniana · Cancelleria angioina",
+        "url": "https://www.accademiapontaniana.it/wp-content/uploads/2017/06/27-appendice-Cancelleria-Angioina.pdf",
+        "locator": "Registro del primer año: bula de investidura del 28 de junio de 1265.",
+        "locatorEn": "First regnal-year register: bull of investiture dated 28 June 1265."
+      },
+      {
+        "title": "Treccani · Chinea",
+        "url": "https://www.treccani.it/enciclopedia/chinea_(Enciclopedia-Italiana)/",
+        "locator": "Vasallaje y censo; Clemente XI rechaza las investiduras de ambos pretendientes tras 1700 y reclama la devolución del feudo; reconocimiento posterior de Carlos de Austria y del Borbón.",
+        "locatorEn": "Vassalage and annual payment; Clement XI refused both claimants’ investitures after 1700 and claimed reversion of the fief; subsequent recognition of Charles of Austria and the Bourbon."
+      },
+      {
+        "title": "Treccani · Innocenzo XIII",
+        "url": "https://www.treccani.it/enciclopedia/innocenzo-xiii-papa_(Enciclopedia-Italiana)/",
+        "locator": "Investidura de Carlos VI de Nápoles y Sicilia el 9 de junio de 1722.",
+        "locatorEn": "Investiture of Charles VI with Naples and Sicily on 9 June 1722."
+      },
+      {
+        "title": "Archivio di Stato di Torino · Investitura del 9 giugno 1722",
+        "url": "https://archiviodistatotorino.beniculturali.it/SalaStudio/inventari.php?id=461305",
+        "locator": "Fascículo 2: investidura pontificia de los reinos de Nápoles y Sicilia, 9 de junio de 1722.",
+        "locatorEn": "File 2: papal investiture of the kingdoms of Naples and Sicily, 9 June 1722."
+      },
+      {
+        "title": "Pietro Colletta · Storia del reame di Napoli, libro I",
+        "url": "https://it.wikisource.org/wiki/Storia_del_reame_di_Napoli_dal_1734_sino_al_1825/Libro_I",
+        "locator": "Investidura de Carlos de Borbón el 12 de mayo de 1738.",
+        "locatorEn": "Investiture of Charles of Bourbon on 12 May 1738."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS6HRE"
+    }
+  },
+  {
+    "id": "naples-papacy-bourbonInvestiture",
+    "tipo": "investidura",
+    "titulo": {
+      "es": "Investidura napolitana de Carlos de Borbón",
+      "en": "Neapolitan investiture of Charles of Bourbon"
+    },
+    "personas": [
+      "CARLOS3ESP"
+    ],
+    "inicio": {
+      "valor": "1738-05-12",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Accademia Pontaniana · Cancelleria angioina",
+        "url": "https://www.accademiapontaniana.it/wp-content/uploads/2017/06/27-appendice-Cancelleria-Angioina.pdf",
+        "locator": "Registro del primer año: bula de investidura del 28 de junio de 1265.",
+        "locatorEn": "First regnal-year register: bull of investiture dated 28 June 1265."
+      },
+      {
+        "title": "Treccani · Chinea",
+        "url": "https://www.treccani.it/enciclopedia/chinea_(Enciclopedia-Italiana)/",
+        "locator": "Vasallaje y censo; Clemente XI rechaza las investiduras de ambos pretendientes tras 1700 y reclama la devolución del feudo; reconocimiento posterior de Carlos de Austria y del Borbón.",
+        "locatorEn": "Vassalage and annual payment; Clement XI refused both claimants’ investitures after 1700 and claimed reversion of the fief; subsequent recognition of Charles of Austria and the Bourbon."
+      },
+      {
+        "title": "Treccani · Innocenzo XIII",
+        "url": "https://www.treccani.it/enciclopedia/innocenzo-xiii-papa_(Enciclopedia-Italiana)/",
+        "locator": "Investidura de Carlos VI de Nápoles y Sicilia el 9 de junio de 1722.",
+        "locatorEn": "Investiture of Charles VI with Naples and Sicily on 9 June 1722."
+      },
+      {
+        "title": "Archivio di Stato di Torino · Investitura del 9 giugno 1722",
+        "url": "https://archiviodistatotorino.beniculturali.it/SalaStudio/inventari.php?id=461305",
+        "locator": "Fascículo 2: investidura pontificia de los reinos de Nápoles y Sicilia, 9 de junio de 1722.",
+        "locatorEn": "File 2: papal investiture of the kingdoms of Naples and Sicily, 9 June 1722."
+      },
+      {
+        "title": "Pietro Colletta · Storia del reame di Napoli, libro I",
+        "url": "https://it.wikisource.org/wiki/Storia_del_reame_di_Napoli_dal_1734_sino_al_1825/Libro_I",
+        "locator": "Investidura de Carlos de Borbón el 12 de mayo de 1738.",
+        "locatorEn": "Investiture of Charles of Bourbon on 12 May 1738."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS3ESP"
+    }
+  },
+  {
+    "id": "ferrara-papacy-investiture",
+    "tipo": "investidura",
+    "titulo": {
+      "es": "Investidura ducal de Borso de Este",
+      "en": "Ducal investiture of Borso d’Este"
+    },
+    "personas": [
+      "BORSOESTE"
+    ],
+    "inicio": {
+      "valor": "1471-04-14",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Alfonso I d’Este",
+        "url": "https://www.treccani.it/enciclopedia/alfonso-i-d-este-terzo-duca-di-ferrara-modena-e-reggio_(Enciclopedia-Italiana)/",
+        "locator": "Acuerdo de Colonia del 21 de diciembre de 1530: censo anual de 7.000 ducados por Ferrara.",
+        "locatorEn": "Cologne settlement, 21 December 1530: an annual payment of 7,000 ducats for Ferrara."
+      },
+      {
+        "title": "Treccani · Borso d’Este",
+        "url": "https://www.treccani.it/enciclopedia/borso-d-este-duca-di-modena-reggio-e-ferrara_(Dizionario-Biografico)/",
+        "locator": "Investidura pontificia de Ferrara en abril de 1471.",
+        "locatorEn": "Papal investiture of Ferrara in April 1471."
+      },
+      {
+        "title": "Treccani · Ferrara",
+        "url": "https://www.treccani.it/enciclopedia/ferrara_(Enciclopedia-Italiana)/",
+        "locator": "Convención de Faenza del 13 de enero de 1598 y devolución a la Santa Sede.",
+        "locatorEn": "Convention of Faenza, 13 January 1598, and reversion to the Holy See."
+      },
+      {
+        "title": "Treccani · Ferrara",
+        "url": "https://www.treccani.it/enciclopedia/ferrara_(Enciclopedia-Italiana)/",
+        "locator": "Borso obtiene la dignidad ducal de Paolo II el 14 de abril de 1471.",
+        "locatorEn": "Borso received ducal rank from Paul II on 14 April 1471."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "BORSOESTE"
+    }
+  },
+  {
+    "id": "parma-papacy-investiture",
+    "tipo": "investidura",
+    "titulo": {
+      "es": "Investidura de Pier Luigi Farnesio",
+      "en": "Investiture of Pier Luigi Farnese"
+    },
+    "personas": [
+      "PIERLUIGIFARNESE_DUCA"
+    ],
+    "inicio": {
+      "valor": "1545-08-26",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "discutida",
+      "alternativas": [
+        {
+          "valor": "1545-08-24",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "documentada"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "Università di Macerata · I Farnese a Roma",
+        "url": "https://u-pad.unimc.it/retrieve/31a89b52-4f5c-4a74-8c5c-36fa10c286f5/Full%20text_I%20Farnese%20a%20Roma_Damiani_Feliciati.pdf",
+        "locator": "Parma y Piacenza entregadas en feudo a Pier Luigi Farnese el 26 de agosto de 1545.",
+        "locatorEn": "Parma and Piacenza granted as a fief to Pier Luigi Farnese on 26 August 1545."
+      },
+      {
+        "title": "Giurisdizioni feudali e organizzazione territoriale nel Ducato di Parma (1545–1587)",
+        "url": "https://www.valcenostoria.it/wp-content/uploads/2022/01/Giurisdizioni_feudali_e_organizzazione_t.pdf",
+        "locator": "Nota 41: instrumento de investidura en ASPr, Feudi e comunità, b. 258, fechado el 24 de agosto de 1545.",
+        "locatorEn": "Note 41: instrument of investiture in ASPr, Feudi e comunità, b. 258, dated 24 August 1545."
+      },
+      {
+        "title": "Treccani · Alessandro Farnese",
+        "url": "https://www.treccani.it/enciclopedia/alessandro-farnese_(Dizionario-Biografico)/",
+        "locator": "Ruptura con Julio III y protección francesa de 1551; negociación de la conservación del ducado.",
+        "locatorEn": "Break with Julius III and French protection in 1551; negotiations to retain the duchy."
+      },
+      {
+        "title": "Consiglio politico presentato al governo veneto (1736), parte prima",
+        "url": "https://it.wikisource.org/wiki/Consiglio_politico_finora_inedito_presentato_al_governo_veneto_nell%27anno_1736/Parte_prima",
+        "locator": "Descripción del acuerdo de Londres de 1718 que califica Parma y Toscana como feudos imperiales para su futura sucesión.",
+        "locatorEn": "Description of the 1718 London settlement treating Parma and Tuscany as imperial fiefs for their future succession."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PIERLUIGIFARNESE_DUCA"
+    }
+  }
+]

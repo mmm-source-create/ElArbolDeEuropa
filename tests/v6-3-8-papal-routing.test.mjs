@@ -45,7 +45,7 @@ function assertClearPapalFamily(routing,positions,popeId){
 }
 test('638: family connectors reach Clement VII, Alexander VI and Paul III without crossing earlier pontiffs',()=>{
  const tree=JSON.parse(fs.readFileSync(new URL('../src/generated/treeBase.json',import.meta.url))),routing=route(PERSONAS,tree);
- for(const id of ['PAPA_CLEMENTE7','RODRIGOBORJA','PAPA_PAULO3'])assertClearPapalFamily(routing,tree.layout.positions,id);
+ for(const id of ['PAPA_CLEMENTE7','RODRIGOBORJA','PAPA_PAULO3','AMEDEO8SAB'])assertClearPapalFamily(routing,tree.layout.positions,id);
 });
 test('638: a pope shown without his partner exits the column before descending to his children',()=>{
  const people=[...PAPAL_SUCCESSION.map(id=>byId[id]),byId.LUCRECIABORJA];

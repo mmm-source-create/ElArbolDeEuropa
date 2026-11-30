@@ -2125,5 +2125,36 @@
     "reviewedAt": "2026-11-29",
     "reason": "Las dos denominaciones medievales remiten al mismo estado de Galicia-Volinia; se conserva la atribución y el intervalo de la referencia independiente con una sola identidad canónica. El reino habsbúrgico de Galicia y Lodomeria sigue separado.",
     "source": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pagesGAGalicia6VolhyniaPrincipalityof.htm"
+  },
+  {
+    "id": "avignon-642-1251",
+    "locationId": "Avignon",
+    "from": 1251,
+    "through": 1273,
+    "previous": [
+      "Consulado de Aviñón"
+    ],
+    "expected": [
+      "Provenza"
+    ],
+    "reviewedAt": "2026-11-30",
+    "reason": "Abolición del consulado en 1251; señorío provenzal sobre la ciudad y Comtat pontificio desde 1274, representados en su celda regional compartida.",
+    "source": "https://www.avignon.fr/fileadmin/actualites/Documents/2024/07_Juillet/PSMV/PSMV_Numerise/1_Rapport_de_Presentation_12-juin-2007.pdf"
+  },
+  {
+    "id": "avignon-642-1274",
+    "locationId": "Avignon",
+    "from": 1274,
+    "through": 1347,
+    "previous": [
+      "Consulado de Aviñón"
+    ],
+    "expected": [
+      "Estados Pontificios",
+      "Provenza"
+    ],
+    "reviewedAt": "2026-11-30",
+    "reason": "Abolición del consulado en 1251; señorío provenzal sobre la ciudad y Comtat pontificio desde 1274, representados en su celda regional compartida.",
+    "source": "https://www.avignon.fr/fileadmin/actualites/Documents/2024/07_Juillet/PSMV/PSMV_Numerise/1_Rapport_de_Presentation_12-juin-2007.pdf"
   }
 ]

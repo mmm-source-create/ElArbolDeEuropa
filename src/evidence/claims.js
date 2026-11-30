@@ -40,6 +40,8 @@ export function personClaims(person, reviews = CLAIM_REVIEWS) {
       : 'pending';
     claims.push({id, subject:{kind:'person', id:person.id}, field, value,
       interval:{...time,precision:review.precision || 'year'}, certainty, sources:review.sources || [],
+      ...(['Nacimiento','Fallecimiento'].includes(field)&&person.documentacion?.fechas?.[field==='Nacimiento'?'nac':'muer']?.tipo==='precisa'?{historicalDate:person.documentacion.fechas[field==='Nacimiento'?'nac':'muer']}:{}),
+      ...(['Nacimiento','Fallecimiento'].includes(field)&&person.documentacion?.fechas?.[field==='Nacimiento'?'nac':'muer']?.tipo==='intervalo'&&person.documentacion.fechas[field==='Nacimiento'?'nac':'muer'].calendario?{documentaryInterval:person.documentacion.fechas[field==='Nacimiento'?'nac':'muer']}:{}),
       exactDate:review.exactDate || null,timeLabel:review.timeLabel || null,
       alternatives:review.alternatives || [],
       note:review.note || fallbackNote || documentaryNote?.texto || '',
@@ -58,6 +60,7 @@ export function personClaims(person, reviews = CLAIM_REVIEWS) {
       ...(government.desdeFecha ? {fromDate:government.desdeFecha} : {}),
       ...(government.hastaFecha ? {toDate:government.hastaFecha} : {}),
       ...(government.calendarioFechas ? {calendar:government.calendarioFechas} : {}),
+      ...(government.calendarioDesde ? {fromCalendar:government.calendarioDesde,toCalendar:government.calendarioHasta} : {}),
     });
   }
   for (const succession of RELEVOS.filter(item => item.sucesor?.persona === person.id)) {

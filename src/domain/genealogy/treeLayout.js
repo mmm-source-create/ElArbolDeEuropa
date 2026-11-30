@@ -843,7 +843,7 @@ export function computeTreeLayout(rows, byId, childrenById, options = {}) {
   };
   const rowUnits = rows.map((row, rowIndex) => {
     const blueprints = stackPapalBlueprints(groupFans(row, byId, childrenById, visible)
-      .map(({ids, fan}) => fan ? createFanBlueprint(ids) : createPartnerUnitBlueprint(ids, byId)), TREE_ROW_GAP / 2);
+      .map(({ids, fan}) => fan ? createFanBlueprint(ids) : createPartnerUnitBlueprint(ids, byId)), TREE_ROW_GAP / 2, {compact: options.papalCompact !== false});
     const gaps = blueprints.map((unit, index) => !index ? 0
       : columnOf && columnOfUnit(blueprints[index - 1]) !== columnOfUnit(unit) ? TREE_COLUMN_GAP
       : unitGap(blueprints[index - 1], unit, byId));
@@ -976,6 +976,7 @@ export function computeTreeLayout(rows, byId, childrenById, options = {}) {
         row: unit.row,
         unitKey: unit.key,
         mini: box.mini,
+        papalCompact: box.papalCompact,
         side: box.side,
         hubId: box.hubId,
       };
@@ -1163,7 +1164,7 @@ export function routeFamilyConnectors({ groupsByRow, positions, pairContacts, ge
       // Leave the complete partner component before travelling vertically.
       const nearbyBottoms = papalSurface.map(([, pos]) => pos).filter(pos => pos.x < x && pos.x + pos.w > laneX
         && pos.y < pope.y + pope.h && pos.y + pos.h > pope.y).map(pos => pos.y + pos.h);
-      const exitY = Math.max(pope.y + pope.h, ...nearbyBottoms) + 18;
+      const exitY = Math.max(pope.y + pope.h, ...nearbyBottoms) + (pope.papalCompact ? 6 : 18);
       anchorPoints = [[x, pope.y + pope.h], [x, exitY], [laneX, exitY]];
     }
     const [anchorX, anchorY] = anchorPoints[anchorPoints.length - 1];
@@ -1330,7 +1331,7 @@ export function routeFamilyConnectors({ groupsByRow, positions, pairContacts, ge
       busDs,
       branches: branchSpecs.map(({ childId, childPos, childX, startX, papalEntryX }) => {
         const points = Number.isFinite(papalEntryX)
-          ? [[papalEntryX, busY], [papalEntryX, childPos.y - 18], [childX, childPos.y - 18], [childX, childPos.y]]
+          ? [[papalEntryX, busY], [papalEntryX, childPos.y - (childPos.papalCompact ? 6 : 18)], [childX, childPos.y - (childPos.papalCompact ? 6 : 18)], [childX, childPos.y]]
           : Math.abs(startX - childX) > 0.5
           ? [[startX, busY], [childX, busY], [childX, childPos.y]]
           : [[childX, busY], [childX, childPos.y]];

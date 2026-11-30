@@ -64,7 +64,9 @@ test('Conectar: las parejas quedan juntas en su fila', () => {
 test('Exportar: el SVG reproduce las filas y columnas de la pantalla y nada sale del lienzo', () => {
   for (const {result} of CASES) {
     const people = result.ids.map(id => BY[id]);
-    const scene = treeSvg({people, edges: result.edges, gen: {}, terminals: result.terminals, margin: 12});
+    // Connection mode preserves its relational layout even when a participant
+    // also held a pontificate (Amadeus VIII / Felix V).
+    const scene = treeSvg({people, edges: result.edges, gen: {}, terminals: result.terminals, margin: 12, papalColumn: false});
     const doc = new JSDOM(scene.svg, {contentType: 'image/svg+xml'}).window.document;
     assert.equal(doc.querySelector('parsererror'), null);
     const [, , width, height] = doc.documentElement.getAttribute('viewBox').split(' ').map(Number);

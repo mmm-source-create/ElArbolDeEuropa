@@ -213,10 +213,8 @@ export const FRANCE_LOW_COUNTRIES_TERRITORIES = Object.freeze({
     "nota": "Jurisdicción territorial de identidad estable; la sucesión de titulares, una ocupación o la integración dinástica no crea otra entidad. Las superficies completas y sus fechas se documentan en la revisión de Francia y Países Bajos."
   },
   "Consulado de Aviñón": {
-    "clase": "gobierno",
-    "naturaleza": "entidad",
-    "componentes": [],
-    "nota": "Jurisdicción territorial de identidad estable; la sucesión de titulares, una ocupación o la integración dinástica no crea otra entidad. Las superficies completas y sus fechas se documentan en la revisión de Francia y Países Bajos."
+    "clase": "gobierno", "naturaleza": "entidad", "componentes": [],
+    "nota": "Comuna de Aviñón hasta la abolición del consulado en 1251. La ciudad queda bajo coseñoría provenzal y tolosana, después francesa; desde 1290 pertenece al conde de Provenza y desde 1348 al papado."
   },
   "Coucy": {
     "clase": "señorío",

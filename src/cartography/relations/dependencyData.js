@@ -2,7 +2,7 @@
 // Dependencies are relationships between existing polities, never fabricated
 // government records of the overlord. Regional geometry keeps its own identity.
 import {ARCHDUCAL_DEPENDENCY_638} from '../archducalDependency638.js';
-import {ITALIAN_DEPENDENCIES_638} from '../italianDependencies638.js';
+import {PAPAL_DEPENDENCIES_642} from '../papalDependencies642.js';
 import {DANISH_DEPENDENCIES_637} from '../danishDependencies637.js';
 import {MONGOL_DEPENDENCIES_637} from '../mongolDependencies637.js';
 import {LOUIS_HUNGARY_DEPENDENCIES} from '../louisHungaryDependencies.js';
@@ -56,7 +56,7 @@ export const DEPENDENCY_RELATIONS = Object.freeze([
   ...EASTERN_EUROPE_DEPENDENCIES,
   ...MONGOL_DEPENDENCIES_637,
   ARCHDUCAL_DEPENDENCY_638,
-  ...ITALIAN_DEPENDENCIES_638,
+  ...PAPAL_DEPENDENCIES_642,
   ...DANISH_DEPENDENCIES_637,
   ...ANGEVIN_DEPENDENCIES,
   {id: 'ragusa-ottoman', subject: 'República de Ragusa', overlord: 'Imperio otomano',

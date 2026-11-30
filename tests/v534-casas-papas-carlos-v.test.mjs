@@ -91,12 +91,12 @@ test('Navarra recupera Foix, Bigorra, Albret y el Bearne de sus reyes', () => {
 test('Brandeburgo-Prusia se pinta completa y Silesia se integra en 1742', () => {
   for (const id of ['Berlin', 'Magdeburg', 'Halberstadt', 'Minden', 'Hamm', 'Bielefeld', 'Slupsk'])
     assert.ok(layer(1760, id), id);
-  // 6.4.0: the Hohenzollern state keeps Brandenburg's colour.
- assert.equal(layer(1700, 'Berlin').mosaicColor, REINO_COLOR.Brandeburgo);
+  // 6.4.2: the composite monarchy uses Prussian blue.
+ assert.equal(layer(1700, 'Berlin').mosaicColor, REINO_COLOR.Prusia);
   assert.equal(layer(1700, 'Konigsberg').politicalLabel, 'Brandeburgo-Prusia');
   for (const id of ['Berlin', 'Konigsberg', 'Wroclaw', 'Stettin', 'Kleve'])
-    // 6.4.0: the Hohenzollern state keeps Brandenburg's colour.
- assert.equal(layer(1760, id).mosaicColor, REINO_COLOR.Brandeburgo, id);
+    // 6.4.2: the composite monarchy uses Prussian blue.
+ assert.equal(layer(1760, id).mosaicColor, REINO_COLOR.Prusia, id);
   assert.equal(layer(1700, 'Stettin').entityId, 'Pomerania sueca');
   assert.equal(layer(1700, 'Stuttgart').entityId, 'Núcleo de Württemberg');
   assert.equal(gov('FRED1PRUSSIA', 'Prusia', 1688).titulo, 'Duque');

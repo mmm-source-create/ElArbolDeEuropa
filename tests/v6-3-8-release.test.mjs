@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import {PERSONAS} from '../src/data/personas.js';
 import {europeMosaicAt} from '../src/cartography/europePanorama.js';
 import {REINO_COLOR} from '../src/cartography/kingdomMaps.js';
-import {institutionalPolityAt,ORDER_MALTA_COLOR,FORELANDS_TYROL_COLOR,TEUTONIC_ORDER_COLOR} from '../src/cartography/institutionalPolities638.js';
+import {institutionalPolityAt,ORDER_MALTA_COLOR,FORELANDS_TYROL_COLOR,TEUTONIC_ORDER_COLOR,LIVONIAN_ORDER_COLOR} from '../src/cartography/institutionalPolities638.js';
 import {TRIBUTARY_RELATIONS} from '../src/cartography/tributaryRelations.js';
 import {tributaryColor,ENGLISH_CROWN_COLOR} from '../src/cartography/mapColors.js';
 import {authorityPatternSpec} from '../src/features/atlas/authorityPatterns.js';
@@ -36,8 +36,8 @@ test('638: Hospitaller Malta and Tripoli are one dated polity, with no annexatio
  for(const year of [1551,1600])assert.notDeepEqual(colors(year,'Tripoli'),[ORDER_MALTA_COLOR]);
  assert.notDeepEqual(colors(1798,'Malta'),[ORDER_MALTA_COLOR]);
 });
-test('638: Teutonic Prussia and the Livonian branch share early order colour, excluding episcopal states and later secular Prussia',()=>{
- assert.deepEqual(colors(1393,'Aizkraukle'),[TEUTONIC_ORDER_COLOR]);assert.deepEqual(colors(1393,'Memel'),[TEUTONIC_ORDER_COLOR]);
+test('638: Teutonic Prussia and its autonomous Livonian branch use distinct related colours, excluding episcopal states and later secular Prussia',()=>{
+ assert.deepEqual(colors(1393,'Aizkraukle'),[LIVONIAN_ORDER_COLOR]);assert.deepEqual(colors(1393,'Memel'),[TEUTONIC_ORDER_COLOR]);
  assert.notDeepEqual(colors(1393,'Riga'),[TEUTONIC_ORDER_COLOR]);
  assert.equal(institutionalPolityAt('Orden de Livonia',1410),null);
  assert.equal(institutionalPolityAt('Orden de Livonia',1525),null);

@@ -170,7 +170,9 @@ export function europeMosaicAt(data,year,people) {
    :!applicable.length&&layer.politicalColorGroup==='paises-bajos-habsburgicos'?netherlandsPolity:null;
   const institution=institutionalPolityAt(layer.entityId,year,id);
   const confederation=swissConfederationAt(layer.entityId,year);
-  const color=institution?institution.color:confederation?confederation.color:layer.republic?ORANGE_NASSAU:englishCrown?ENGLISH_CROWN_COLOR:aragonRelation?aragonVassalColor(aragonRelation):tributaryRelation?tributaryColor(tributaryRelation,year)
+  // Naples retains the foreign-policy colour of its governing monarchy;
+  // the papal-feudal relation remains visible through the independent pattern.
+  const color=institution?institution.color:confederation?confederation.color:layer.republic?ORANGE_NASSAU:englishCrown?ENGLISH_CROWN_COLOR:aragonRelation?aragonVassalColor(aragonRelation):tributaryRelation?.preservePolityColor&&unanimous?applicable[0].color:tributaryRelation?tributaryColor(tributaryRelation,year)
    :['charolais-archducal','schleswig-holstein','lorraine-bar'].includes(layer.politicalColorGroup)?layer.baseColor:polity&&['herencia-borgonona','paises-bajos','monarquia-hispanica-exterior'].includes(polity.id)?polity.color:frenchRelation?frenchFiefColor(layer.entityId||layer.name):polity?polity.color:unanimous?applicable[0].color:layer.baseColor;
   const politicalGroup=institution?institution.id:confederation?confederation.id:layer.republic?'republica-neerlandesa':layer.politicalColorGroup==='charolais-archducal'?'charolais-archducal':polity?.id || (unanimous?applicable[0].id:layer.politicalColorGroup || null);
   const politicalLabel=institution?institution.label:confederation?confederation.label:tributaryRelation?.subjectLabel|| (englishCrown&&!applicable.length?'Inglaterra':applicable.length===1?applicable[0].label:polity?.label||layer.displayName||layer.name);

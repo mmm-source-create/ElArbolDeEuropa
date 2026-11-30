@@ -2,6 +2,8 @@
 
 ## Serie 6
 
+- [6.4.2: pontificados, fechas precisas y mapa común](releases/6.4.2.md).
+
 - [6.4.1: dogos de Venecia y margraves de Brandeburgo](releases/6.4.1.md).
 
 - [6.3.8: sucesión papal y vínculos del atlas](releases/6.3.8.md).

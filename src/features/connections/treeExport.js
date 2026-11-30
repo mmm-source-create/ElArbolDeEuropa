@@ -1,4 +1,4 @@
-import {PAPAL_SUCCESSION,papalSuccessionPaths} from '../../domain/genealogy/papalSuccession.js';
+import {PAPAL_SUCCESSION,PAPAL_RANK,papalSuccessionPaths} from '../../domain/genealogy/papalSuccession.js';
 import {layoutSelection} from '../../domain/genealogy/selectionTree.js';
 import {TREE_BOX_H,TREE_BOX_W} from '../../domain/genealogy/treeMetrics.js';
 import {ACCENTS} from '../../domain/genealogy/dynastyColors.js';
@@ -32,7 +32,7 @@ function expandedCardAxis(positions, axis, size, required, offset) {
 function papalExportLayout(people,byId,height) {
  const children={};
  for(const p of people)for(const id of [p.padre,p.madre])if(byId[id])(children[id]??=[]).push(p.id);
- const original=layoutSelection(people,byId,children,{swapLimit:0}).layout;
+ const original=layoutSelection(people,byId,children,{swapLimit:0,papalCompact:false}).layout;
  const x=expandedCardAxis(original.positions,'x','w',TREE_BOX_W,60);
  const y=expandedCardAxis(original.positions,'y','h',height,100);
  const positions=Object.fromEntries(Object.entries(original.positions).map(([id,p])=>[id,{...p,x:x.get(p.x),y:y.get(p.y),w:TREE_BOX_W,h:height}]));
@@ -51,9 +51,9 @@ export function treeSvg({people,edges,gen={},terminals=[],title='Selección del 
  url ||= `${DEFAULT_SITE_URL}/${en?'en':'es'}/`;
  if(!people.length)throw new Error(tr('Selecciona una persona, una comparación o una rama antes de exportar.','Select a person, comparison or branch before exporting.'));
  const byId=Object.fromEntries(people.map(p=>[p.id,p])),ids=people.map(p=>p.id);
- const popes=papalColumn?PAPAL_SUCCESSION.filter(id=>byId[id]):[];
+ const popes=papalColumn?[...PAPAL_RANK.keys()].filter(id=>byId[id]):[];
  // Todas las filas reservan el alto del nombre más largo, también con fechas documentales.
- const text=Object.fromEntries(people.map(p=>[p.id,{name:wrapName(p.nombre,27),role:wrapName([p.titulo,...(governmentSummary(p).length?governmentSummary(p):territoriosDe(p))].filter(Boolean).map(term).join(' · '),30),dates:wrapName(documentaryLife(p),30)}]));
+ const text=Object.fromEntries(people.map(p=>[p.id,{name:wrapName(p.nombre,27),role:wrapName([p.titulo,...(governmentSummary(p).length?governmentSummary(p):territoriosDe(p))].filter(Boolean).map(term).join(' · '),30),dates:wrapName(documentaryLife(p,locale),30)}]));
  const height=Math.max(TREE_BOX_H,...people.map(p=>20+text[p.id].name.length*14+text[p.id].role.length*13+text[p.id].dates.length*13));
  const layout=popes.length?papalExportLayout(people,byId,height):selectionLayout(ids,gen,byId,edges);
  if(!popes.length){
@@ -67,7 +67,7 @@ export function treeSvg({people,edges,gen={},terminals=[],title='Selección del 
  const edgeMarkup=edges.map((edge,i)=>`<path d="${popes.length?exportEdgePath(edge,layout.positions,i):edgePath(edge,layout.positions,i)}" fill="none" stroke="${edge.type==='sangre'?'#7a2e2e':'#a77b43'}" stroke-width="2"${edge.type==='sangre'?'':edge.type==='amante'?' stroke-dasharray="2 5"':' stroke-dasharray="7 5"'}/>`).join('');
  const cards=people.map(p=>{
   const pos=layout.positions[p.id],t=text[p.id],accent=ACCENTS[p.dinastia]||ACCENTS[getCategoriaDinastía(p.dinastia)]||'#71717A';
-  return `<g font-family="-apple-system, Segoe UI, sans-serif"><title>${escape(p.nombre)} · ${escape(documentaryLife(p))}</title><rect x="${pos.x}" y="${pos.y}" width="${pos.w}" height="${height}" rx="6" fill="${selected.has(p.id)?'#fff9f2':'#ffffff'}" stroke="${selected.has(p.id)?'#7a2e2e':'#b9af98'}" stroke-width="${selected.has(p.id)?3:1}"/><path d="M ${pos.x+3} ${pos.y+3} V ${pos.y+height-3}" stroke="${escape(accent)}" stroke-width="6"/>${t.name.map((line,i)=>`<text x="${pos.x+16}" y="${pos.y+18+i*14}" font-size="11" font-weight="600">${escape(line)}</text>`).join('')}${t.role.map((line,i)=>`<text x="${pos.x+16}" y="${pos.y+20+t.name.length*14+i*13}" fill="#706653" font-size="10">${escape(line)}</text>`).join('')}${t.dates.map((line,i)=>`<text x="${pos.x+16}" y="${pos.y+20+t.name.length*14+t.role.length*13+i*13}" fill="#706653" font-size="10">${escape(line)}</text>`).join('')}</g>`;
+  return `<g font-family="-apple-system, Segoe UI, sans-serif"><title>${escape(p.nombre)} · ${escape(documentaryLife(p,locale))}</title><rect x="${pos.x}" y="${pos.y}" width="${pos.w}" height="${height}" rx="6" fill="${selected.has(p.id)?'#fff9f2':'#ffffff'}" stroke="${selected.has(p.id)?'#7a2e2e':'#b9af98'}" stroke-width="${selected.has(p.id)?3:1}"/><path d="M ${pos.x+3} ${pos.y+3} V ${pos.y+height-3}" stroke="${escape(accent)}" stroke-width="6"/>${t.name.map((line,i)=>`<text x="${pos.x+16}" y="${pos.y+18+i*14}" font-size="11" font-weight="600">${escape(line)}</text>`).join('')}${t.role.map((line,i)=>`<text x="${pos.x+16}" y="${pos.y+20+t.name.length*14+i*13}" fill="#706653" font-size="10">${escape(line)}</text>`).join('')}${t.dates.map((line,i)=>`<text x="${pos.x+16}" y="${pos.y+20+t.name.length*14+t.role.length*13+i*13}" fill="#706653" font-size="10">${escape(line)}</text>`).join('')}</g>`;
  }).join('');
  const padding=[8,12,20].includes(Number(margin))?Number(margin):12;
  const successionLegend=popes.length?tr(' · Sucesión pontificia: discontinua dorada',' · Papal succession: gold dashes'):'';

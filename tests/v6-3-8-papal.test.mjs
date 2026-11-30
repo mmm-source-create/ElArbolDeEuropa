@@ -14,7 +14,7 @@ test('638: all 76 canonical pontiffs form one ordered column, including short po
  assert.equal(new Set(PAPAL_SUCCESSION.map(id=>layout.positions[id].x+layout.positions[id].w/2)).size,1);
  let bottom=-Infinity;
  for(const id of PAPAL_SUCCESSION){const p=layout.positions[id];assert(p.y>bottom,id);bottom=p.y+p.h;assert(p.y+p.h<=layout.height);}
- assert.equal(papalSuccessionPaths(layout.positions).length,75);
+ assert.equal(papalSuccessionPaths(layout.positions).filter(e=>e.kind==='roman').length,75);
  for(const [a,b] of [['PAPA_INOCENCIO5','PAPA_ADRIANO5'],['PAPA_MARCELO2','PAPA_PAULO4'],['PAPA_URBANO7','PAPA_GREGORIO14']])assert(PAPAL_RANK.get(a)<PAPAL_RANK.get(b));
 });
 test('638: papal layout keeps real dynasties, partners, children and genealogical constraints',()=>{
@@ -39,11 +39,11 @@ test('638: filtered papal selections do not invent succession across missing pon
 test('638: Explorer uses the generated papal column without the obsolete six-column regrouping',()=>{
  const explorer=fs.readFileSync(new URL('../src/features/atlas/Explorer.jsx',import.meta.url),'utf8');
  assert.doesNotMatch(explorer,/\bgroupIsolatedPopes\b|\bisolatedPopeIds\b/);
- assert.match(explorer,/visiblePeople\.length === PERSONAS\.length \? TREE_BASE\.layout/);
+ assert.match(explorer,/visiblePeople\.length === PERSONAS\.length && papalCompact \? TREE_BASE\.layout/);
  const generated=JSON.parse(fs.readFileSync(new URL('../src/generated/treeBase.json',import.meta.url),'utf8'));
  const centers=PAPAL_SUCCESSION.map(id=>{const p=generated.layout.positions[id];return p.x+p.w/2;});
  assert.equal(new Set(centers).size,1,'full-tree artifact must contain the same column that Explorer renders');
- const paths=papalSuccessionPaths(generated.layout.positions);
+ const paths=papalSuccessionPaths(generated.layout.positions).filter(e=>e.kind==='roman');
  assert.equal(paths.length,75);
  for(const {from,to} of paths){const a=generated.layout.positions[from],b=generated.layout.positions[to];assert(b.y>=a.y+a.h,`${from} to ${to}`);}
 });

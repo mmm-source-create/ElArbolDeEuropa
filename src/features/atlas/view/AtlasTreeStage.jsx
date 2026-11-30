@@ -1,3 +1,4 @@
+import {PAPAL_RANK} from '../../../domain/genealogy/papalSuccession.js';
 import AtlasGrowth from '../AtlasGrowth.jsx';
 import TreeExport from '../../connections/TreeExport.jsx';
 import {List, ZoomOut, RotateCcw, ZoomIn} from 'lucide-react';
@@ -8,12 +9,13 @@ import TreeAccessibleList from '../TreeAccessibleList.jsx';
 
 // Lienzo del árbol con minimapa, zoom y lista accesible.
 export default function AtlasTreeStage({vm, setGuideOpen, setTreeListOpen, treeListOpen}) {
-  const { anioGlobal, cambiarZoomArbol, canvasSize, collapsedIds, connectorLayerKey, connectors, endDrag, getExportSelection, hiddenByCollapse, historiaActiva, locale, miniScaleX, miniScaleY, mode, modoTrabajo, mostrarMapa, onMinimapClick, onPointerDown, onPointerMove, positions, renderPersonBox, renderedTreeUnits, scrollBy, scrollRef, seleccion, seleccionarPersonaPorId, setCollapsedIds, visiblePeople, zoom} = vm;
+  const { papalCompact, setPapalCompact, vacancyLabels, anioGlobal, cambiarZoomArbol, canvasSize, collapsedIds, connectorLayerKey, connectors, endDrag, getExportSelection, hiddenByCollapse, historiaActiva, locale, miniScaleX, miniScaleY, mode, modoTrabajo, mostrarMapa, onMinimapClick, onPointerDown, onPointerMove, positions, renderPersonBox, renderedTreeUnits, scrollBy, scrollRef, seleccion, seleccionarPersonaPorId, setCollapsedIds, visiblePeople, zoom} = vm;
   const en=locale==='en',tr=(es,english)=>en?english:es;
   return (
     <section className={`workspace-stage sk dim workspace-tree-stage${mostrarMapa ? " tree-with-map" : ""}${historiaActiva ? " story-tree-stage" : ""}${treeListOpen ? " showing-list" : ""}`} aria-label={tr('Árbol genealógico','Family tree')}>
               <div className="tree-toolbar" aria-label={tr('Controles del árbol','Tree controls')}>
                 <span className="tree-scope-label sk" style={{"--sk-index":2}}>{visiblePeople.length} {tr('personas','people')}</span>
+                {visiblePeople.some(p=>PAPAL_RANK.has(p.id)) && <button type="button" className="nav-btn papal-view-toggle" aria-pressed={papalCompact} onClick={() => setPapalCompact(v=>!v)}>{tr('Pontificados','Pontificates')}: {papalCompact?tr('compactos','compact'):tr('fichas','cards')}</button>}
                 {modoTrabajo && <TreeExport getSelection={getExportSelection} label={tr('Exportar árbol','Export tree')} locale={locale} />}
                 <button type="button" className="nav-btn tree-list-toggle" aria-label={treeListOpen ? tr('Mostrar árbol gráfico','Show graphic tree') : tr('Mostrar personas como lista accesible','Show people as an accessible list')} title={treeListOpen ? tr('Árbol gráfico','Graphic tree') : tr('Lista accesible','Accessible list')} aria-pressed={treeListOpen} onClick={() => setTreeListOpen(open => !open)}><List size={14} aria-hidden="true" /></button>
                 <button type="button" className="nav-btn" onClick={() => cambiarZoomArbol(zoom - 0.1)} title={tr('Alejar árbol','Zoom tree out')} aria-label={tr('Alejar árbol','Zoom tree out')}><ZoomOut size={13} /></button>
@@ -77,6 +79,7 @@ export default function AtlasTreeStage({vm, setGuideOpen, setTreeListOpen, treeL
                         transformOrigin: "0 0",
                       }}
                     >
+                      {vacancyLabels}
                       <svg
                         key={connectorLayerKey}
                         className="svg-overlay"
