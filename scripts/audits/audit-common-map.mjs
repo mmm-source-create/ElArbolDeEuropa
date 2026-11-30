@@ -38,13 +38,18 @@ function report(changes, title) {
   return file;
 }
 
+let previousText = null;
 if (since) {
-  const before = readBaseline(execFileSync('git', ['show', `${since}:tests/baselines/common-map.json`], {cwd: projectRoot, maxBuffer: 1 << 28}).toString());
+  try { previousText = execFileSync('git', ['show', `${since}:tests/baselines/common-map.json`], {cwd: projectRoot, maxBuffer: 1 << 28, stdio: ['ignore', 'pipe', 'ignore']}).toString(); }
+  catch { console.log(`La base del mapa común no existe en ${since}: no hay cambios que resumir.`); }
+}
+if (since && previousText) {
+  const before = readBaseline(previousText);
   const after = readBaseline(fs.readFileSync(BASELINE, 'utf8'));
   const changes = describeTimelineChanges(before, after);
   const file = report(changes, `Cambios del mapa común desde ${since}`);
   console.log(`Mapa común: ${changes.length} cambios agrupados desde ${since} (${path.relative(projectRoot, file)}).`);
-} else {
+} else if (!since) {
   const {timeline, reused} = await currentCommonMapTimeline({onYear: year => { if (year % 100 === 0) console.log(`Mapa común: ${year}`); }});
   if (write) {
     if (!reason?.trim() || reason.startsWith('--')) throw new Error('Actualizar la base del mapa común exige --reason');
