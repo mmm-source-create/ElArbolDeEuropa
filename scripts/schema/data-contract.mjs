@@ -1,3 +1,4 @@
+import {validHistoricalDate, historicalDay} from '../../src/domain/time/historicalDates.js';
 // V5 source contract. This validates data; it never repairs or normalizes it.
 import {canonicalJson, digest} from './canonical.mjs';
 import {validGovernmentDate} from '../../src/domain/time/governmentDates.js';
@@ -20,8 +21,11 @@ const mapPeriod = object({from: year, through: year});
 const source = object({title: optional(text), label: optional(text), url: text, locator: text, locatorEn: optional(text), key: optional(text)});
 const version = object({from: year, ids: array(text), oldIds: optional(array(text)), borderline: optional(array(text)), event: optional(text), sourceKeys: optional(array(text))});
 const documentedDate = object({
-  tipo: enumeration(['aproximada', 'intervalo', 'antes', 'despues']), nota: text,
-  ...fields(['valor', 'desde', 'hasta'], year),
+  tipo: enumeration(['aproximada', 'intervalo', 'antes', 'despues', 'precisa']), nota: text,
+  valor: optional({anyOf:[year,text]}), ...fields(['desde', 'hasta'], year),
+  calendario: optional(enumeration(['juliano','gregoriano','no_determinado'])),
+  precision: optional(enumeration(['dia','mes','ano'])), certeza: optional(enumeration(['documentada','aproximada','discutida'])),
+  fuentes: optional(array(source)), alternativas: optional(array(object({valor:text,calendario:enumeration(['juliano','gregoriano','no_determinado']),precision:enumeration(['dia','mes','ano']),certeza:enumeration(['documentada','aproximada','discutida'])}))),
 });
 
 const GOVERNMENT_SCHEMA = object({
@@ -31,6 +35,7 @@ const GOVERNMENT_SCHEMA = object({
   controlDisputado: optional(array(years)),
   desdeFecha: optional(text), hastaFecha: optional(text), ejercicioHasta: optional(year),
   calendarioFechas: optional(enumeration(['juliano', 'gregoriano'])),
+  calendarioDesde: optional(enumeration(['juliano', 'gregoriano'])), calendarioHasta: optional(enumeration(['juliano', 'gregoriano'])),
 });
 const PERSON_SCHEMA = object({
   id: text, nombre: text, titulo: text, reinos: array(text),
@@ -176,7 +181,7 @@ export function validateContracts({people, territories, mapData, locationIds, le
       if (government.ejercicioHasta != null && (government.ejercicioHasta < government.desde || government.ejercicioHasta > government.hasta)) add('GOVERNMENT_EXERCISE', key, 'El ejercicio efectivo debe terminar dentro del reinado formal');
       for (const [field, annual] of [['desdeFecha', 'desde'], ['hastaFecha', 'hasta']]) {
         if (!own(government, field)) continue;
-        if (!validGovernmentDate(government[field], government.calendarioFechas)) {
+        if (!validGovernmentDate(government[field], government[field==='desdeFecha'?'calendarioDesde':'calendarioHasta']||government.calendarioFechas)) {
           add('GOVERNMENT_DATE', `${key}.${field}`, 'Fecha histórica inválida o calendario ausente');
         } else if (Number(government[field].slice(0, 4)) !== government[annual]) {
           add('GOVERNMENT_DATE_YEAR', `${key}.${field}`, 'La fecha precisa contradice el límite anual');
@@ -187,8 +192,8 @@ export function validateContracts({people, territories, mapData, locationIds, le
           catch { return false; }
         })) add('GOVERNMENT_DATE_EVIDENCE', `${key}.${field}`, 'Cada límite preciso necesita fuente y localizador bilingüe propios');
       }
-      if (government.desdeFecha && government.hastaFecha && government.desdeFecha > government.hastaFecha)
-        add('GOVERNMENT_DATE_ORDER', key, 'Fechas precisas invertidas');
+      const dayNumber=field=>historicalDay({valor:government[field],calendario:government[field==='desdeFecha'?'calendarioDesde':'calendarioHasta']||government.calendarioFechas,precision:'dia',certeza:'documentada'});
+      if(dayNumber('desdeFecha')!==null&&dayNumber('hastaFecha')!==null&&dayNumber('desdeFecha')>dayNumber('hastaFecha'))add('GOVERNMENT_DATE_ORDER',key,'Fechas precisas invertidas');
       if (!own(territories, government.territorio)) add('MISSING_TERRITORY', key, `Entidad inexistente: ${government.territorio}`);
       if (!person.reinos?.includes(government.territorio)) add('GOVERNMENT_ASSOCIATION', key, 'El gobierno no figura entre los territorios asociados');
       if (government.soberano && !ids.has(government.soberano)) add('MISSING_PERSON', `${key}.soberano`, 'Soberano inexistente');
@@ -199,6 +204,10 @@ export function validateContracts({people, territories, mapData, locationIds, le
       }
     }
     for (const [field, date] of Object.entries(person.documentacion?.fechas || {})) {
+      if(date.tipo==='precisa') {
+        if(!validHistoricalDate(date))add('PRECISE_DATE',`${path}.documentacion.fechas.${field}`,'Fecha histórica inválida');
+        if(!date.fuentes?.length||!date.fuentes.every(s=>s.title&&s.url&&s.locator&&s.locatorEn))add('DATE_SOURCE',`${path}.documentacion.fechas.${field}`,'Falta evidencia bilingüe específica');
+      }
       interval(date, 'desde', 'hasta', `${path}.documentacion.fechas.${field}`);
       const required = {aproximada: ['valor'], intervalo: ['desde', 'hasta'], antes: ['hasta'], despues: ['desde']}[date.tipo] || [];
       for (const key of required) if (!Number.isSafeInteger(date[key])) add('DATE_BOUND', `${path}.documentacion.fechas.${field}.${key}`, 'Falta el límite documental');

@@ -1,6 +1,8 @@
+import {MAP_NOTES_642} from './mapVocabulary642.js';
 // 6.0.16 · English versions of the territory notes shared by many records (reviewed translations).
 // Notes not listed here are not shown in English until they are translated by hand.
 export const ENGLISH_TERRITORY_NOTES = {
+  ...MAP_NOTES_642,
   'Jurisdicción con fases fechadas y fuentes localizadas en la revisión de Iberia e Italia. Un cambio de gobernante, dependencia u ocupación no cambia por sí solo su identidad.':
     'A jurisdiction with dated phases and located sources in the Iberia and Italy review. A change of ruler, dependency or occupation does not by itself change its identity.',
   'Jurisdicción territorial de identidad estable; la sucesión de titulares, una ocupación o la integración dinástica no crea otra entidad. Las superficies completas y sus fechas se documentan en la revisión de Francia y Países Bajos.':

@@ -1,3 +1,5 @@
+import {PAPAL_TERMS, PAPAL_BRANCHES, papalBranch, pontificateYears} from '../../domain/genealogy/papalTerms642.js';
+import {formatHistoricalDate, calendarLabel, historicalDay} from '../../domain/time/historicalDates.js';
 import StoryCollectionTags from '../stories/StoryCollectionTags.jsx';
 import {governmentSummary} from '../../domain/government/governmentPresentation.js';
 import {territoriosDe} from '../../domain/genealogy/personAccessors.js';
@@ -31,10 +33,12 @@ export function Chip({ label, active, onClick, color, small = false }) {
 
 export const PersonBox = React.memo(function PersonBox({
   p, cls, accent, style, setRef, onEnter, onLeave, onClick,
-  hasDescendants = false, descendantsCollapsed = false, onToggleDescendants, showDates = false, year = null, locale = 'es',
+  hasDescendants = false, descendantsCollapsed = false, onToggleDescendants, showDates = false, year = null, locale = 'es', papalCompact = false,
 }) {
   const en = locale === 'en';
   const term = value => en ? englishLabel(value) : value;
+  const pontificate=PAPAL_TERMS[p.id],branch=papalBranch(p.id);
+  const pontificateTitle=pontificate?`${formatHistoricalDate(pontificate.inicio,locale)} – ${formatHistoricalDate(pontificate.fin,locale)} · ${calendarLabel(pontificate.inicio.calendario,locale)}${pontificate.inicio.calendario!==pontificate.fin.calendario?` → ${calendarLabel(pontificate.fin.calendario,locale)}`:''}${branch!=='rome'?` · ${PAPAL_BRANCHES[branch][en?'en':'es']}`:''}`:'';
   const groups=governmentSummary(p,year);
   const roleText = `${term(p.titulo)} · ${(groups.length ? groups : territoriosDe(p)).map(term).join(" · ")}`;
   const navigateCard = (event) => {
@@ -64,9 +68,9 @@ export const PersonBox = React.memo(function PersonBox({
     <div ref={setRef} className={`${cls}${hasDescendants ? " has-descendants" : ""}`} style={{ borderLeft: `6px solid ${accent}`, ...style }}
       onMouseEnter={onEnter} onMouseLeave={onLeave}>
       <button type="button" className="box-main" data-person-id={p.id} onClick={onClick} onKeyDown={navigateCard} aria-label={`${p.nombre} · ${roleText}`} aria-pressed={cls.includes('selected')}>
-        <span className="name" title={p.nombre}>{p.nombre}</span>
-        <span className="role" title={roleText}>{roleText}</span>
-        {showDates && <span className="box-dates">{Number.isFinite(p.nac) ? p.nac : '?'}–{Number.isFinite(p.muer) ? p.muer : '?'}</span>}
+        <span className="name" title={p.nombre}><span className={papalCompact?'papal-name':undefined}>{p.id==='AMEDEO8SAB'?(papalCompact?(en?'Felix V':'Félix V'):(en?'Felix V · Amadeus VIII':'Félix V · Amadeo VIII')):p.nombre}</span>{papalCompact && <small className="papal-years">{pontificateYears(p.id)}</small>}</span>
+        {papalCompact ? <span className="papal-year-bar" title={pontificateTitle} aria-label={pontificateTitle}><span style={{width:`${Math.max(3,Math.min(100,(historicalDay(pontificate.fin)-historicalDay(pontificate.inicio))/365.25/35*100))}%`}}/></span> : <span className="role" title={roleText}>{roleText}</span>}
+        {showDates && !papalCompact && <span className="box-dates">{Number.isFinite(p.nac) ? p.nac : '?'}–{Number.isFinite(p.muer) ? p.muer : '?'}</span>}
       </button>
       {hasDescendants && (
         <button

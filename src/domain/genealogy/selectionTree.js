@@ -294,11 +294,11 @@ export function crossRowPartners(people, gen) {
 export const SELECTION_TREE_LIMIT = 1500;
 const SELECTION_SWAP_LIMIT = 250;
 
-export function layoutSelection(people, byId, childrenById, {swapLimit = SELECTION_SWAP_LIMIT} = {}) {
+export function layoutSelection(people, byId, childrenById, {swapLimit = SELECTION_SWAP_LIMIT, papalCompact = true} = {}) {
   const gen = selectionGenerations(people, byId);
   alignPapalGenerations(people, gen, listaParejas);
   const columnOf = dynastyColumns(people, gen);
   const rows = buildRows(people, gen, {crossPartners: true, isolatedLast: true, swapLimit, columnOf});
-  const layout = computeTreeLayout(rows, byId, childrenById, {columnOf});
+  const layout = computeTreeLayout(rows, byId, childrenById, {columnOf, papalCompact});
   return {gen, rows, columns: Object.fromEntries(columnOf), layout: {...layout, crossPartners: crossRowPartners(people, gen)}};
 }

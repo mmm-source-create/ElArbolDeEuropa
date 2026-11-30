@@ -167,6 +167,7 @@
 /en/dynasty/cornaro
 /en/dynasty/correr
 /en/dynasty/corsini
+/en/dynasty/cossa
 /en/dynasty/couchy
 /en/dynasty/coucy
 /en/dynasty/courtenay
@@ -745,6 +746,7 @@
 /en/person/alexander-nevsky
 /en/person/alexander-the-evil
 /en/person/alexander-v-of-imereti
+/en/person/alexander-v-of-pisa
 /en/person/alexander-vi
 /en/person/alexander-vii
 /en/person/alexander-viii
@@ -1047,6 +1049,7 @@
 /en/person/benedict-xi
 /en/person/benedict-xii
 /en/person/benedict-xiii
+/en/person/benedict-xiii-of-avignon
 /en/person/benedicto-xiv
 /en/person/berengaria-of-castile
 /en/person/berengaria-of-leon
@@ -1358,6 +1361,7 @@
 /en/person/clement-v
 /en/person/clement-vi
 /en/person/clement-vii
+/en/person/clement-vii-of-avignon
 /en/person/clement-viii
 /en/person/clement-x
 /en/person/clement-xi
@@ -2616,6 +2620,7 @@
 /en/person/john-william-of-the-palatinate
 /en/person/john-xxi
 /en/person/john-xxii
+/en/person/john-xxiii-of-pisa
 /en/person/john-zapolya
 /en/person/jons-bengtsson-oxenstierna
 /en/person/jorge-iii-de-imereti
@@ -6060,6 +6065,7 @@
 /es/dinastia/cornaro
 /es/dinastia/correr
 /es/dinastia/corsini
+/es/dinastia/cossa
 /es/dinastia/coucy
 /es/dinastia/courtenay
 /es/dinastia/courtenay-edesa
@@ -7230,6 +7236,7 @@
 /es/persona/alejandro-nevski
 /es/persona/alejandro-o-reilly
 /es/persona/alejandro-v-de-imericia
+/es/persona/alejandro-v-de-pisa
 /es/persona/alejandro-vi
 /es/persona/alejandro-vii
 /es/persona/alejandro-viii
@@ -7511,6 +7518,7 @@
 /es/persona/benedicto-xi
 /es/persona/benedicto-xii
 /es/persona/benedicto-xiii
+/es/persona/benedicto-xiii-de-avinon
 /es/persona/benedicto-xiv
 /es/persona/berenguela-de-castilla
 /es/persona/berenguela-de-leon
@@ -7776,6 +7784,7 @@
 /es/persona/clemente-v
 /es/persona/clemente-vi
 /es/persona/clemente-vii
+/es/persona/clemente-vii-de-avinon
 /es/persona/clemente-viii
 /es/persona/clemente-x
 /es/persona/clemente-xi
@@ -9038,6 +9047,7 @@
 /es/persona/juan-viii-paleologo
 /es/persona/juan-xxi
 /es/persona/juan-xxii
+/es/persona/juan-xxiii-de-pisa
 /es/persona/juana-beaufort
 /es/persona/juana-beaufort-condesa-de-westmorland
 /es/persona/juana-de-albret

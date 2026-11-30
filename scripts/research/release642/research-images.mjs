@@ -1,0 +1,8 @@
+import fs from 'node:fs';
+const titles={AMEDEO8SAB:'Amadeus VIII of Savoy',ANTIPAPA_CLEMENTE7:'Antipope Clement VII',ANTIPAPA_BENEDICTO13:'Antipope Benedict XIII',ANTIPAPA_ALEJANDRO5:'Antipope Alexander V',ANTIPAPA_JUAN23:'Antipope John XXIII'};
+const headers={'User-Agent':'TreeOfEurope/6.4.2 (https://www.treeofeurope.eu; portrait research)'};
+const r=await fetch('https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=pageimages&piprop=name&titles='+encodeURIComponent(Object.values(titles).join('|')),{headers});const j=await r.json();
+const out={};for(const [id,title] of Object.entries(titles)){let canonical=j.query.normalized?.find(p=>p.from===title)?.to||title;canonical=j.query.redirects?.find(p=>p.from===canonical)?.to||canonical;const page=Object.values(j.query.pages).find(p=>p.title===canonical);if(!page?.pageimage)throw Error('Missing image: '+id);out[id]={title:canonical,image:page.pageimage};}
+const r2=await fetch('https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|extmetadata|size&iiurlwidth=330&titles='+encodeURIComponent(Object.values(out).map(r=>'File:'+r.image).join('|')),{headers});const j2=await r2.json();
+for(const r of Object.values(out)){const p=Object.values(j2.query.pages).find(p=>p.title.replaceAll('_',' ')==='File:'+r.image.replaceAll('_',' '));r.imageInfo=p?.imageinfo?.[0];}
+fs.writeFileSync('scripts/research/release642/image-research.json',JSON.stringify(out,null,2)+'\n');for(const [id,r]of Object.entries(out)){const m=r.imageInfo?.extmetadata||{};console.log(id,r.image,m.Artist?.value,m.DateTimeOriginal?.value,m.ImageDescription?.value?.slice(0,600));}

@@ -34,9 +34,9 @@ test('the added Brandenburg mandates follow the existing common foreign-policy r
   const primary=groups.find(g=>g.mandates.some(m=>m.territorio===senior));
   assert(brand&&primary,id);assert.equal(brand.color,primary.color,id);
  }
- // The later Brandenburg-Prussian colour rule of 6.4.0 stays intact.
+ // 6.4.2 restores Prussian blue for the composite monarchy from 1618.
  for(const year of [1617,1618,1701,1760,1800]){
   const m=europeMosaicAt(data,year,PERSONAS);
-  assert(m.byLocation.get('Berlin').every(l=>l.mosaicColor===REINO_COLOR.Brandeburgo),String(year));
+  assert(m.byLocation.get('Berlin').every(l=>l.mosaicColor===(year<1618?REINO_COLOR.Brandeburgo:REINO_COLOR.Prusia)),String(year));
  }
 });

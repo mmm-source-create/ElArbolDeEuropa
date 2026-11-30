@@ -224811,78 +224811,6 @@
       "scopeLabel": "Francia · 1790–1800"
     },
     {
-      "name": "Consulado de Aviñón · 1200–1270 · revisión Francia 269",
-      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
-      "color": "#86715d",
-      "coverage": {
-        "from": 1200,
-        "through": 1270
-      },
-      "versions": [
-        {
-          "from": 1200,
-          "ids": [
-            "Avignon"
-          ],
-          "oldIds": [],
-          "borderline": [],
-          "event": "Consulado con soberanía compartida provenzal, tolosana y pontificia; adquisición pontificia de Avignon en 1348. La celda también contiene Comtat, pontificio desde 1274. Reunión francesa de 1791, no 1793."
-        }
-      ],
-      "note": "Consulado con soberanía compartida provenzal, tolosana y pontificia; adquisición pontificia de Avignon en 1348. La celda también contiene Comtat, pontificio desde 1274. Reunión francesa de 1791, no 1793.",
-      "sources": [
-        {
-          "title": "Université de Perpignan · Loi de réunion d’Avignon",
-          "url": "https://mjp.univ-perp.fr/france/d1791avignon.htm",
-          "locator": "Texte de la loi de 14 septembre 1791: Avignon et Comtat Venaissin réunis à la France; création du département en 1793 distincte de l’annexion."
-        },
-        {
-          "title": "William R. Shepherd · France in 1328",
-          "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1328.jpg",
-          "locator": "Historical Atlas (1923), p. 76: dominio regio, apanages y otros feudos; comparación visual de sus contornos con las celdas SVG completas."
-        }
-      ],
-      "precision": "regional_approximation",
-      "limitedCore": false,
-      "scopeLabel": "Consulado de Aviñón · 1200–1270"
-    },
-    {
-      "name": "Consulado de Aviñón · 1271–1347 · revisión Francia 270",
-      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
-      "color": "#86715d",
-      "coverage": {
-        "from": 1271,
-        "through": 1347
-      },
-      "versions": [
-        {
-          "from": 1271,
-          "ids": [
-            "Avignon"
-          ],
-          "oldIds": [],
-          "borderline": [],
-          "event": "Consulado con soberanía compartida provenzal, tolosana y pontificia; adquisición pontificia de Avignon en 1348. La celda también contiene Comtat, pontificio desde 1274. Reunión francesa de 1791, no 1793."
-        }
-      ],
-      "note": "Consulado con soberanía compartida provenzal, tolosana y pontificia; adquisición pontificia de Avignon en 1348. La celda también contiene Comtat, pontificio desde 1274. Reunión francesa de 1791, no 1793.",
-      "sources": [
-        {
-          "title": "Université de Perpignan · Loi de réunion d’Avignon",
-          "url": "https://mjp.univ-perp.fr/france/d1791avignon.htm",
-          "locator": "Texte de la loi de 14 septembre 1791: Avignon et Comtat Venaissin réunis à la France; création du département en 1793 distincte de l’annexion."
-        },
-        {
-          "title": "William R. Shepherd · France in 1328",
-          "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1328.jpg",
-          "locator": "Historical Atlas (1923), p. 76: dominio regio, apanages y otros feudos; comparación visual de sus contornos con las celdas SVG completas."
-        }
-      ],
-      "precision": "regional_approximation",
-      "limitedCore": false,
-      "scopeLabel": "Consulado de Aviñón · 1271–1347"
-    },
-    {
       "name": "Estados Pontificios · 1348–1790 · revisión Francia 271",
       "corridor": "Francia y Países Bajos · continuidad geográfica completa",
       "color": "#86715d",
@@ -224898,10 +224826,10 @@
           ],
           "oldIds": [],
           "borderline": [],
-          "event": "Consulado con soberanía compartida provenzal, tolosana y pontificia; adquisición pontificia de Avignon en 1348. La celda también contiene Comtat, pontificio desde 1274. Reunión francesa de 1791, no 1793."
+          "event": "Compra de Aviñón el 9 de junio de 1348 (calendario juliano). La ciudad y el Comtat Venaissin permanecen bajo soberanía pontificia hasta su reunión con Francia en 1791."
         }
       ],
-      "note": "Consulado con soberanía compartida provenzal, tolosana y pontificia; adquisición pontificia de Avignon en 1348. La celda también contiene Comtat, pontificio desde 1274. Reunión francesa de 1791, no 1793.",
+      "note": "Compra de Aviñón el 9 de junio de 1348 (calendario juliano). La ciudad y el Comtat Venaissin permanecen bajo soberanía pontificia hasta su reunión con Francia en 1791.",
       "sources": [
         {
           "title": "Université de Perpignan · Loi de réunion d’Avignon",
@@ -224912,6 +224840,12 @@
           "title": "William R. Shepherd · France in 1328",
           "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1328.jpg",
           "locator": "Historical Atlas (1923), p. 76: dominio regio, apanages y otros feudos; comparación visual de sus contornos con las celdas SVG completas."
+        },
+        {
+          "title": "BnF · CCFr · Acte de vente de la ville d’Avignon",
+          "url": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004D36G10832",
+          "locator": "Folio 80: venta de Aviñón por Juana y Luis de Tarento a Clemente VI, el 9 de junio de 1348; copia de 1356 de un vidimus.",
+          "locatorEn": "Folio 80: sale of Avignon by Joanna and Louis of Taranto to Clement VI on 9 June 1348; a 1356 copy of a vidimus."
         }
       ],
       "precision": "regional_approximation",
@@ -258521,6 +258455,214 @@
       "precision": "regional_approximation",
       "limitedCore": false,
       "scopeLabel": "Charolais · 1761–1789"
+    },
+    {
+      "name": "Consulado de Aviñón · 1200–1250",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1200,
+        "through": 1250
+      },
+      "versions": [
+        {
+          "from": 1200,
+          "ids": [
+            "Avignon"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "La comuna de Aviñón conserva su consulado hasta su abolición en 1251."
+        }
+      ],
+      "note": "La comuna de Aviñón conserva su consulado hasta su abolición en 1251.",
+      "sources": [
+        {
+          "title": "Ville d’Avignon · Plan de sauvegarde, rapport de présentation (2007)",
+          "url": "https://www.avignon.fr/fileadmin/actualites/Documents/2024/07_Juillet/PSMV/PSMV_Numerise/1_Rapport_de_Presentation_12-juin-2007.pdf",
+          "locator": "Historia: abolición de la comuna en 1251 por Carlos de Anjou y Alfonso de Poitiers; soberanía compartida con el rey de Francia tras 1271; conde de Provenza como único señor desde 1290. El Comtat pasa al papado en 1274.",
+          "locatorEn": "History: abolition of the commune in 1251 by Charles of Anjou and Alphonse of Poitiers; shared suzerainty with the King of France after 1271; the Count of Provence as sole lord from 1290. The Comtat passed to the papacy in 1274."
+        },
+        {
+          "title": "BnF · CCFr · Acte de vente de la ville d’Avignon",
+          "url": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004D36G10832",
+          "locator": "Folio 80: venta de Aviñón por Juana y Luis de Tarento a Clemente VI, el 9 de junio de 1348; copia de 1356 de un vidimus.",
+          "locatorEn": "Folio 80: sale of Avignon by Joanna and Louis of Taranto to Clement VI on 9 June 1348; a 1356 copy of a vidimus."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Consulado de Aviñón · 1200–1250"
+    },
+    {
+      "name": "Aviñón · coseñoría provenzal y tolosana · 1251–1270",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1251,
+        "through": 1270
+      },
+      "versions": [
+        {
+          "from": 1251,
+          "ids": [
+            "Avignon"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Aviñón queda bajo la coseñoría de los condes de Provenza y Toulouse tras la abolición de la comuna en 1251."
+        }
+      ],
+      "note": "Aviñón queda bajo la coseñoría de los condes de Provenza y Toulouse tras la abolición de la comuna en 1251.",
+      "sources": [
+        {
+          "title": "Ville d’Avignon · Plan de sauvegarde, rapport de présentation (2007)",
+          "url": "https://www.avignon.fr/fileadmin/actualites/Documents/2024/07_Juillet/PSMV/PSMV_Numerise/1_Rapport_de_Presentation_12-juin-2007.pdf",
+          "locator": "Historia: abolición de la comuna en 1251 por Carlos de Anjou y Alfonso de Poitiers; soberanía compartida con el rey de Francia tras 1271; conde de Provenza como único señor desde 1290. El Comtat pasa al papado en 1274.",
+          "locatorEn": "History: abolition of the commune in 1251 by Charles of Anjou and Alphonse of Poitiers; shared suzerainty with the King of France after 1271; the Count of Provence as sole lord from 1290. The Comtat passed to the papacy in 1274."
+        },
+        {
+          "title": "BnF · CCFr · Acte de vente de la ville d’Avignon",
+          "url": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004D36G10832",
+          "locator": "Folio 80: venta de Aviñón por Juana y Luis de Tarento a Clemente VI, el 9 de junio de 1348; copia de 1356 de un vidimus.",
+          "locatorEn": "Folio 80: sale of Avignon by Joanna and Louis of Taranto to Clement VI on 9 June 1348; a 1356 copy of a vidimus."
+        },
+        {
+          "title": "BnF · CCFr · Cession des droits sur Avignon",
+          "url": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004D36G13264",
+          "locator": "Folio 213: cesión de Felipe IV a Carlos II. París, octava de la Natividad de la Virgen de 1290, normalizada como 15 de septiembre en el calendario juliano.",
+          "locatorEn": "Folio 213: cession by Philip IV to Charles II. Paris, octave of the Nativity of the Virgin in 1290, normalised as 15 September in the Julian calendar."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Aviñón · coseñoría provenzal y tolosana · 1251–1270"
+    },
+    {
+      "name": "Aviñón · coseñoría provenzal y francesa · 1271–1289",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1271,
+        "through": 1289
+      },
+      "versions": [
+        {
+          "from": 1271,
+          "ids": [
+            "Avignon"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Aviñón comparte señorío provenzal y real francés; el conde de Provenza reúne toda la señoría en 1290."
+        }
+      ],
+      "note": "Aviñón comparte señorío provenzal y real francés; el conde de Provenza reúne toda la señoría en 1290.",
+      "sources": [
+        {
+          "title": "Ville d’Avignon · Plan de sauvegarde, rapport de présentation (2007)",
+          "url": "https://www.avignon.fr/fileadmin/actualites/Documents/2024/07_Juillet/PSMV/PSMV_Numerise/1_Rapport_de_Presentation_12-juin-2007.pdf",
+          "locator": "Historia: abolición de la comuna en 1251 por Carlos de Anjou y Alfonso de Poitiers; soberanía compartida con el rey de Francia tras 1271; conde de Provenza como único señor desde 1290. El Comtat pasa al papado en 1274.",
+          "locatorEn": "History: abolition of the commune in 1251 by Charles of Anjou and Alphonse of Poitiers; shared suzerainty with the King of France after 1271; the Count of Provence as sole lord from 1290. The Comtat passed to the papacy in 1274."
+        },
+        {
+          "title": "BnF · CCFr · Acte de vente de la ville d’Avignon",
+          "url": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004D36G10832",
+          "locator": "Folio 80: venta de Aviñón por Juana y Luis de Tarento a Clemente VI, el 9 de junio de 1348; copia de 1356 de un vidimus.",
+          "locatorEn": "Folio 80: sale of Avignon by Joanna and Louis of Taranto to Clement VI on 9 June 1348; a 1356 copy of a vidimus."
+        },
+        {
+          "title": "BnF · CCFr · Cession des droits sur Avignon",
+          "url": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004D36G13264",
+          "locator": "Folio 213: cesión de Felipe IV a Carlos II. París, octava de la Natividad de la Virgen de 1290, normalizada como 15 de septiembre en el calendario juliano.",
+          "locatorEn": "Folio 213: cession by Philip IV to Charles II. Paris, octave of the Nativity of the Virgin in 1290, normalised as 15 September in the Julian calendar."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Aviñón · coseñoría provenzal y francesa · 1271–1289"
+    },
+    {
+      "name": "Aviñón bajo Provenza · 1290–1347",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1290,
+        "through": 1347
+      },
+      "versions": [
+        {
+          "from": 1290,
+          "ids": [
+            "Avignon"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Aviñón pertenece al conde de Provenza desde 1290. Juana I vende la ciudad a Clemente VI el 9 de junio de 1348, según el calendario juliano."
+        }
+      ],
+      "note": "Aviñón pertenece al conde de Provenza desde 1290. Juana I vende la ciudad a Clemente VI el 9 de junio de 1348, según el calendario juliano.",
+      "sources": [
+        {
+          "title": "Ville d’Avignon · Plan de sauvegarde, rapport de présentation (2007)",
+          "url": "https://www.avignon.fr/fileadmin/actualites/Documents/2024/07_Juillet/PSMV/PSMV_Numerise/1_Rapport_de_Presentation_12-juin-2007.pdf",
+          "locator": "Historia: abolición de la comuna en 1251 por Carlos de Anjou y Alfonso de Poitiers; soberanía compartida con el rey de Francia tras 1271; conde de Provenza como único señor desde 1290. El Comtat pasa al papado en 1274.",
+          "locatorEn": "History: abolition of the commune in 1251 by Charles of Anjou and Alphonse of Poitiers; shared suzerainty with the King of France after 1271; the Count of Provence as sole lord from 1290. The Comtat passed to the papacy in 1274."
+        },
+        {
+          "title": "BnF · CCFr · Acte de vente de la ville d’Avignon",
+          "url": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004D36G10832",
+          "locator": "Folio 80: venta de Aviñón por Juana y Luis de Tarento a Clemente VI, el 9 de junio de 1348; copia de 1356 de un vidimus.",
+          "locatorEn": "Folio 80: sale of Avignon by Joanna and Louis of Taranto to Clement VI on 9 June 1348; a 1356 copy of a vidimus."
+        },
+        {
+          "title": "BnF · CCFr · Cession des droits sur Avignon",
+          "url": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004D36G13264",
+          "locator": "Folio 213: cesión de Felipe IV a Carlos II. París, octava de la Natividad de la Virgen de 1290, normalizada como 15 de septiembre en el calendario juliano.",
+          "locatorEn": "Folio 213: cession by Philip IV to Charles II. Paris, octave of the Nativity of the Virgin in 1290, normalised as 15 September in the Julian calendar."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Aviñón bajo Provenza · 1290–1347"
+    },
+    {
+      "name": "Comtat Venaissin · 1274–1347",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1274,
+        "through": 1347
+      },
+      "versions": [
+        {
+          "from": 1274,
+          "ids": [
+            "Avignon"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "El Comtat Venaissin pasa al papado en 1274. La celda incluye tanto el Comtat como Aviñón, que permanece bajo señorío provenzal hasta 1348; los dos dominios se representan conjuntamente a esta escala."
+        }
+      ],
+      "note": "El Comtat Venaissin pasa al papado en 1274. La celda incluye tanto el Comtat como Aviñón, que permanece bajo señorío provenzal hasta 1348; los dos dominios se representan conjuntamente a esta escala.",
+      "sources": [
+        {
+          "title": "Ville d’Avignon · Plan de sauvegarde, rapport de présentation (2007)",
+          "url": "https://www.avignon.fr/fileadmin/actualites/Documents/2024/07_Juillet/PSMV/PSMV_Numerise/1_Rapport_de_Presentation_12-juin-2007.pdf",
+          "locator": "Historia: abolición de la comuna en 1251 por Carlos de Anjou y Alfonso de Poitiers; soberanía compartida con el rey de Francia tras 1271; conde de Provenza como único señor desde 1290. El Comtat pasa al papado en 1274.",
+          "locatorEn": "History: abolition of the commune in 1251 by Charles of Anjou and Alphonse of Poitiers; shared suzerainty with the King of France after 1271; the Count of Provence as sole lord from 1290. The Comtat passed to the papacy in 1274."
+        },
+        {
+          "title": "BnF · CCFr · Acte de vente de la ville d’Avignon",
+          "url": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004D36G10832",
+          "locator": "Folio 80: venta de Aviñón por Juana y Luis de Tarento a Clemente VI, el 9 de junio de 1348; copia de 1356 de un vidimus.",
+          "locatorEn": "Folio 80: sale of Avignon by Joanna and Louis of Taranto to Clement VI on 9 June 1348; a 1356 copy of a vidimus."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Comtat Venaissin · 1274–1347"
     },
     {
       "name": "Sicilia · 1198–1199 · atlas medieval 1",
@@ -373073,7 +373215,7 @@
     ]
   },
   "franceLowCountriesReview": {
-    "reviewedAt": "2026-10-13",
+    "reviewedAt": "2026-11-30",
     "scope": {
       "name": "Francia, Borgoña, Alsacia, Lorena y Países Bajos",
       "from": 1200,
@@ -374638,8 +374780,6 @@
       "Provenza · 1200–1480 · revisión Francia 266",
       "Provenza · 1481–1789 · revisión Francia 267",
       "Francia · 1790–1800 · revisión Francia 268",
-      "Consulado de Aviñón · 1200–1270 · revisión Francia 269",
-      "Consulado de Aviñón · 1271–1347 · revisión Francia 270",
       "Estados Pontificios · 1348–1790 · revisión Francia 271",
       "Francia · 1791–1800 · revisión Francia 272",
       "Orange · 1200–1712 · revisión Francia 273",
@@ -375479,7 +375619,12 @@
       "Charolais · 1674–1678 · revisión637",
       "Charolais · 1679–1683 · revisión637",
       "Charolais · 1684–1760 · revisión637",
-      "Charolais · 1761–1789 · revisión637"
+      "Charolais · 1761–1789 · revisión637",
+      "Consulado de Aviñón · 1200–1250",
+      "Aviñón · coseñoría provenzal y tolosana · 1251–1270",
+      "Aviñón · coseñoría provenzal y francesa · 1271–1289",
+      "Aviñón bajo Provenza · 1290–1347",
+      "Comtat Venaissin · 1274–1347"
     ],
     "limitations": [
       "Las superficies proceden de celdas SVG completas, contrastadas con mapas históricos. Sus bordes no reproducen todos los enclaves, derechos señoriales ni fronteras de cada año; la precisión es regional, no catastral.",

@@ -1,4 +1,5 @@
-import {papalSuccessionPaths} from '../../domain/genealogy/papalSuccession.js';
+import {formatHistoricalDate, calendarLabel} from '../../domain/time/historicalDates.js';
+import {papalSuccessionPaths, papalVacancyMarkers} from '../../domain/genealogy/papalSuccession.js';
 import {useEuropeYearUrl} from './useEuropeYearUrl.js';
 import {atlasFilterOptions,personMatchesTerritory} from '../../domain/filters/atlasFilters.js';
 import {buildTimelineRows} from './timelineLayout.js';
@@ -71,6 +72,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     applyEnglishPersonPresentation(PERSONAS);
     for (const person of PERSONAS) SEARCH_TEXT_BY_ID[person.id]=normalizaTexto([textoBusquedaPersona(person),nombrePrincipal(person)].join(' '));
   }
+  const [papalCompact, setPapalCompact] = useState(true);
   const [query, setQuery] = useState(savedSession?.query ?? "");
   const [territorialFilterMode,setTerritorialFilterMode]=useState(savedSession?.territorialFilterMode||'associated');
   const [territorios, setTerritorios] = useState(savedSession?.territorios ?? []);
@@ -532,9 +534,9 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
   // hijos una fila por debajo); el árbol completo usa la base precalculada.
   const selectionTree = useMemo(() => {
     if (visiblePeople.length === PERSONAS.length || visiblePeople.length > SELECTION_TREE_LIMIT) return null;
-    return layoutSelection(visiblePeople, BY_ID, HIJOS_POR_ID);
+    return layoutSelection(visiblePeople, BY_ID, HIJOS_POR_ID, {papalCompact});
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [visibleSignature]);
+  }, [visibleSignature, papalCompact]);
   // 6.3.3: columnas por dinastía del árbol completo, para una selección muy grande.
   const baseColumns = useMemo(() => new Map(Object.entries(TREE_BASE.columns || {})), [TREE_BASE.columns]);
   const treeGen = useMemo(() => selectionTree ? {...gen, ...selectionTree.gen} : gen, [selectionTree, gen]);
@@ -555,9 +557,9 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
   const treeLayout = useMemo(() => {
     if (connectionSet) return selectionLayout(connectionResult.ids, gen, BY_ID, connectionResult.edges);
     const layout = selectionTree ? selectionTree.layout
-      : visiblePeople.length === PERSONAS.length ? TREE_BASE.layout : computeTreeLayout(visibleRows, BY_ID, HIJOS_POR_ID, {columnOf: baseColumns});
+      : visiblePeople.length === PERSONAS.length && papalCompact ? TREE_BASE.layout : computeTreeLayout(visibleRows, BY_ID, HIJOS_POR_ID, {columnOf: baseColumns, papalCompact});
     return layout;
-  }, [visibleRows, selectionTree, visiblePeople.length, connectionSet, connectionResult, gen, TREE_BASE.layout, baseColumns]);
+  }, [visibleRows, selectionTree, visiblePeople.length, connectionSet, connectionResult, gen, TREE_BASE.layout, baseColumns, papalCompact]);
   const positions = treeLayout.positions;
   const treeViewport = useTreeViewport(scrollRef, zoom, mostrarArbol);
   const renderedTreeUnits = useMemo(() => treeLayout.units.filter(unit => intersectsViewport(unit, treeViewport)), [treeLayout.units, treeViewport]);
@@ -595,6 +597,13 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     timelinePxPerYear, timelineListRef.current?.offsetTop,
     ...[scrollRef, tlScrollRef].flatMap(ref => [ref.current?.clientWidth, ref.current?.clientHeight, ref.current?.scrollHeight]),
   ]), [scrollRef, tlScrollRef]);
+
+  const previousPapalCompact = useRef(papalCompact);
+  useEffect(() => {
+    if (previousPapalCompact.current === papalCompact) return;
+    previousPapalCompact.current = papalCompact;
+    if (seleccion?.id && positions[seleccion.id]) queueViewport({treeId: seleccion.id, treeCenter: null});
+  }, [papalCompact, seleccion?.id, positions, queueViewport]);
 
   useAtlasSession({
     ...savedSession, ready, atlasIds, query, territorios, territorialFilterMode, dinastias, titulos, siglos, relaciones, collapsedIds,
@@ -763,11 +772,15 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
       stroke={focus ? "#7A2E2E" : "#B9AF98"} strokeWidth={focus ? 2.05 : 1.25}/>;
   });
 
-  const papalLines = connectionSet ? [] : papalSuccessionPaths(positions).map(({from, to, d}) =>
+  const papalLines = connectionSet ? [] : papalSuccessionPaths(positions).map(({from, to, kind, d}) =>
     <path key={`papal-${from}-${to}`} className="papal-succession-connector" d={d}
       fill="none" stroke="#9B8246" strokeWidth={2} strokeDasharray="7 5">
-      <title>{locale === 'en' ? 'Papal succession' : 'Sucesión pontificia'}</title>
+      <title>{({roman:locale==='en'?'Papal succession':'Sucesión pontificia',succession:locale==='en'?'Succession within an obedience':'Sucesión dentro de una obediencia',split:locale==='en'?'Rival obedience':'Obediencia rival',council:locale==='en'?'Conciliar settlement':'Resolución conciliar',deposition:locale==='en'?'Deposition at Constance; Benedict XIII continued his claim':'Deposición en Constanza; Benedicto XIII mantuvo su pretensión',reconciliation:locale==='en'?'Felix V’s resignation and recognition of Nicholas V, 1449':'Renuncia de Félix V y reconocimiento de Nicolás V, 1449'})[kind]}</title>
     </path>);
+
+  const vacancyLabels = connectionSet ? [] : papalVacancyMarkers(positions).map(v => <div key={`vacancy-${v.from}`} className="papal-vacancy" role="note" aria-label={`${v.romanOnly?(locale==='en'?'Roman see vacant':'Sede romana vacante'):'Sede vacante'} · ${formatHistoricalDate(v.inicio,locale)} – ${formatHistoricalDate(v.fin,locale)} · ${calendarLabel(v.inicio.calendario,locale)}`} style={{left:v.x,top:v.y,width:v.w,height:v.h}} title={`${formatHistoricalDate(v.inicio,locale)} – ${formatHistoricalDate(v.fin,locale)} · ${calendarLabel(v.inicio.calendario,locale)}`}>
+    <span>{v.romanOnly ? (locale==='en'?'Roman line vacant':'Sede romana vacante') : (locale==='en'?'Sede vacante':'Sede vacante')}</span><small>{v.inicio.valor.slice(0,4)}–{v.fin.valor.slice(0,4)}</small>
+  </div>);
 
   const scrollBy = (dx, dy) => scrollRef.current?.scrollBy({ left: dx, top: dy, behavior: "smooth" });
   const { onPointerDown, onPointerMove, endDrag } = useDragScroll(scrollRef);
@@ -1326,6 +1339,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     const p = BY_ID[id];
     let cls = "box";
     if (boxLayout?.mini) cls += " box-mini";
+    if (boxLayout?.papalCompact) cls += " box-papal-compact";
     if (seleccion?.id === id) cls += " selected";
     if (hovered === id) cls += " hovered";
     else if (lineage.has(id)) cls += " lineage";
@@ -1343,6 +1357,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
       <PersonBox
         key={id}
         p={p}
+        papalCompact={boxLayout?.papalCompact}
         locale={locale}
         year={anioGlobal}
         cls={cls}
@@ -1497,7 +1512,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     hiddenByCollapse, actualizarAnioDesdeRango, confirmarAnioEscrito, restablecerAnio, moverAnioHistoria, alternarReproduccionHistoria,
     mostrarArbol, mostrarMapa, mostrarFiltros, mostrarBiografia, mostrarCronologia, vistaPrincipal, layoutLaterales,
     alternarPanelAuxiliar, personasVivasEnAnio, gobernantesActivosEnAnio, visiblePeople,
-    renderedTreeUnits, positions, canvasSize, queryTrim, searchMatchIds,
+    renderedTreeUnits, positions, canvasSize, queryTrim, searchMatchIds, papalCompact, setPapalCompact, vacancyLabels,
     irACoincidencia, limpiarSoloFiltros, comparePaths, comparePath,
     connectorLayerKey, connectors: [...papalLines, ...crossPartnerLines, ...connectors], scrollBy, onPointerDown,
     onPointerMove, endDrag, cambiarZoomArbol, seleccionarPersonaPorId, navegarHistorialPersona, centrarSeleccion, cerrarSeleccion,

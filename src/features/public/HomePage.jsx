@@ -74,7 +74,7 @@ function DailyPerson({locale}) {
   if (error) return null;
   if (!person) return <section className="home-daily home-daily-loading public-section" aria-busy="true" aria-label={copy.dailyEyebrow}><span className="home-daily-art"/><div className="home-daily-copy"><span className="home-eyebrow">{copy.dailyEyebrow}</span></div></section>;
   const text = en ? person.en : person.es;
-  const dates = documentaryLife(person).replace(/^\?\s*–\s*\?$/, '');
+  const dates = documentaryLife(person,locale).replace(/^\?\s*–\s*\?$/, '');
   return <section className="home-daily public-section" aria-label={copy.dailyEyebrow}>
     <a className="home-daily-art" href={text.path} tabIndex={-1} aria-hidden="true"><Portrait id={person.id} sizes="(max-width: 760px) 100vw, 360px"/></a>
     <div className="home-daily-copy">
@@ -114,7 +114,7 @@ export function HomeContent({ data = HOME_DATA, locale = "es", title, onEnterAtl
 
   const personCard = (person, index) => <a className="home-feature-card home-feature-person" href={person.path || `/es/persona/${encodeURIComponent(person.slug)}`}>
     <div className="home-feature-art"><Portrait id={person.id}/><span className="home-feature-index">{String(index + 1).padStart(2, '0')}</span><span className="home-feature-arrow"><ArrowRight size={19}/></span></div>
-    <div className="home-feature-copy"><span>{en ? person.role || 'Historical profile' : (person.dinastia && person.dinastia !== 'Sin casa identificada' ? person.dinastia : person.titulo)}</span><h3>{person.nombre}</h3><p>{documentaryLife(person)}</p></div>
+    <div className="home-feature-copy"><span>{en ? person.role || 'Historical profile' : (person.dinastia && person.dinastia !== 'Sin casa identificada' ? person.dinastia : person.titulo)}</span><h3>{person.nombre}</h3><p>{documentaryLife(person,locale)}</p></div>
   </a>;
   const dynastyCard = dynasty => <a className="home-feature-card home-feature-dynasty" href={dynasty.path || `/es/dinastia/${encodeURIComponent(dynasty.slug)}`}>
     <div className="home-feature-art home-dynasty-art"><DynastyArms dinastia={dynasty.key || dynasty.nombre} size={132} locale={locale}/><span className="home-feature-arrow"><ArrowRight size={19}/></span></div>

@@ -3,6 +3,7 @@ import {PERSONAS} from '../src/data/personas.js';
 import {personClaims,coverageReport,CLAIM_REVIEWS} from '../src/evidence/claims.js';
 import {authorityParentReview} from '../src/evidence/authorityReviews.js';
 import {REVIEWS_620,SOURCES_620} from '../src/evidence/reviews620.js';
+import {RELEASE_642_REVIEWS} from '../src/evidence/release642Reviews.js';
 import values from '../src/evidence/reviewValues620.json' with {type:'json'};
 import {applyEnglishPersonPresentation} from '../src/features/english/v6/atlasPresentation.js';
 const people=new Map(PERSONAS.map(p=>[p.id,p]));
@@ -15,7 +16,11 @@ test('147 previously pending claims are individually sourced, tied to their valu
   const before=personClaims(p,previous).find(c=>c.id===id),after=personClaims(p).find(c=>c.id===id);
   assert.equal(before?.certainty,'pending',id);
   if(['father','mother'].includes(suffix))assert.notEqual(authorityParentReview(p,suffix)?.certainty,'documented',id);
-  assert.equal(after?.certainty,'documented',id);assert.deepEqual(after.value,values[id],id);
+  assert.equal(after?.certainty,RELEASE_642_REVIEWS[id]?.certainty||'documented',id);
+  // Later precision reviews retain these annual values and add civil dates.
+  const annual=RELEASE_642_REVIEWS[id]&&suffix==='government'?Object.fromEntries(Object.keys(values[id]).map(k=>[k,after.value[k]])):after.value;
+  assert.deepEqual(annual,values[id],id);
+  if(RELEASE_642_REVIEWS[id]&&suffix==='government')assert(CLAIM_REVIEWS[id].dateSources&&after.value.desdeFecha&&after.value.hastaFecha,id);
   assert.equal(review.reviewedAt,'2026-11-22');assert(review.note&&review.noteEn,id);
   assert(review.sources.every(s=>s.locator&&s.locatorEn&&s.url.startsWith('https://')),id);
   seen.add(p.id);
@@ -23,7 +28,8 @@ test('147 previously pending claims are individually sourced, tied to their valu
  assert.equal(seen.size,97);assert.equal(SOURCES_620.length,31);
  // 6.3.11 retains approximate life dates and explicitly inferred yearly government windows.
  const totals=coverageReport(PERSONAS).totals;assert(totals.documented>=6994,String(totals.documented));// 6.1.3: the new people add approximate and disputed dates; 6.2.2 adds three approximate and two disputed claims.
- assert.deepEqual([totals.approximate,totals.inferred],[525,319]);assert(totals.disputed<=71);
+ // 6.4.2 adds approximate births and explicitly disputed papal chronologies.
+ assert.deepEqual([totals.approximate,totals.inferred],[526,319]);assert.equal(totals.disputed,78);
 });
 
 test('documentation remains confined to the named crowns and leaves unresolved dates pending',()=>{
@@ -36,6 +42,6 @@ test('English evidence uses the reviewed English note and locator, including mar
  for(const id of ['OTON3','JUDITASWIBAV','ALEXANDER3SCOT','PAPA_GREGORIO12']){
   const [translated]=applyEnglishPersonPresentation([{...people.get(id)}]);
   const claims=translated.localizeClaims().filter(c=>Object.hasOwn(REVIEWS_620,c.id));assert(claims.length,id);
-  for(const claim of claims){const r=REVIEWS_620[claim.id];assert.equal(claim.note,r.noteEn);assert.equal(claim.sources[0].locator,r.sources[0].locatorEn);}
+  for(const claim of claims){const r=RELEASE_642_REVIEWS[claim.id]||REVIEWS_620[claim.id];assert.equal(claim.note,r.noteEn||'');assert.equal(claim.sources[0].locator,r.sources[0].locatorEn);}
  }
 });

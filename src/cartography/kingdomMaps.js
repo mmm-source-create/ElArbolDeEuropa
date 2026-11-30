@@ -479,11 +479,10 @@ const AGRUPACIONES_POLITICAS = [
   },
   {
     // V5.34: the Hohenzollern lands under one elector, and from 1701 one king.
-    // 6.4.0: the union keeps Brandenburg's colour, as Austria keeps its red when
-    // it gains Bohemia and Hungary: the electorate is the core of the state.
+    // 6.4.2: the composite monarchy takes Prussia’s established dark blue.
     id: 'brandeburgo-prusia', nombre: 'Brandeburgo-Prusia',
     territorios: new Set(['Brandeburgo', 'Prusia', 'Cléveris', 'Mark', 'Ravensberg']),
-    color: REINO_COLOR.Brandeburgo, desde: 1618, hasta: 1700,
+    color: REINO_COLOR.Prusia, desde: 1618, hasta: 1700,
     aplica: activos => activos.has('Brandeburgo') && activos.has('Prusia'),
     nota: 'Desde 1618 los electores de Brandeburgo son también duques de Prusia, y desde 1614 tienen Cléveris, Mark y Ravensberg. Cada territorio conserva su título; la Prusia ducal fue feudo polaco hasta 1657.',
     fuente: 'https://www.treccani.it/enciclopedia/brandeburgo_(Dizionario-di-Storia)/',
@@ -491,7 +490,7 @@ const AGRUPACIONES_POLITICAS = [
   {
     id: 'reino-de-prusia', nombre: 'Monarquía prusiana',
     territorios: new Set(['Brandeburgo', 'Prusia', 'Cléveris', 'Mark', 'Ravensberg', 'Silesia']),
-    color: REINO_COLOR.Brandeburgo, desde: 1701, hasta: 1800,
+    color: REINO_COLOR.Prusia, desde: 1701, hasta: 1800,
     aplica: activos => activos.has('Prusia') && activos.has('Brandeburgo'),
     nota: 'Desde 1701 los electores de Brandeburgo son reyes en Prusia; sus tierras comparten soberano y administración, también la Silesia conquistada en 1742. Cada territorio conserva su título.',
     fuente: 'https://www.enciclopedia.cat/gran-enciclopedia-catalana/prussia',

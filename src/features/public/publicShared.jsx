@@ -27,8 +27,8 @@ export function rutaEntidad(tipo, slug, { atlas = false } = {}) {
   return `/es/${segmento}/${encodeURIComponent(slug)}${atlas ? "?atlas=1" : ""}`;
 }
 
-function textoFechas(persona) { return persona ? documentaryLife(persona) : "Fechas no documentadas"; }
-export function personaDates(persona, locale) { return locale === 'en' ? textoFechas(persona).replaceAll('antes de ', 'before ').replaceAll('después de ', 'after ').replace('Fechas no documentadas', 'Dates not recorded') : textoFechas(persona); }
+function textoFechas(persona, locale='es') { return persona ? documentaryLife(persona,locale) : "Fechas no documentadas"; }
+export function personaDates(persona, locale) { return locale === 'en' ? textoFechas(persona, locale).replaceAll('antes de ', 'before ').replaceAll('después de ', 'after ').replace('Fechas no documentadas', 'Dates not recorded') : textoFechas(persona); }
 
 
 export function usePublicMeta({ title, description, path, image, imageAlt }) {

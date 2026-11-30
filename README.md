@@ -2,14 +2,16 @@
 
 Atlas histórico y genealógico para explorar personas, dinastías, territorios y sus conexiones familiares.
 
-- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.4.1**
-- [Notas de 6.4.1](docs/releases/6.4.1.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
+- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.4.2**
+- [Notas de 6.4.2](docs/releases/6.4.2.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
 
-La versión 6.4.1 incorpora 51 dogos de Venecia y 16 margraves de Brandeburgo,
-con resumen, biografía por capítulos, fuentes y fichas completas en español e inglés.
-Completa las historias de 23 familias venecianas y los mandatos de Brandeburgo
-de siete gobernantes existentes. Las fechas aproximadas, las regencias y las
-pretensiones conservan su condición documental.
+La versión 6.4.2 incorpora las obediencias de Aviñón y Pisa y el pontificado de
+Félix V, con fichas completas en español e inglés. La columna papal ofrece una
+vista compacta, ramas paralelas y marcadores de sedes vacantes. La
+[política de fechas](docs/historical-dates.md) exige la máxima precisión
+sustentada, calendario y fuentes concretas: 114 acontecimientos preparan la
+futura base de efemérides. El mapa revisa Aviñón, los feudos pontificios y los
+colores de Prusia y las órdenes Teutónica y de Livonia.
 La web se publica en Cloudflare (Workers con Static Assets, plan gratuito).
 
 El mapa utiliza EU V Locations con superficies fechadas y fuentes consultables
