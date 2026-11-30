@@ -1,0 +1,582 @@
+{
+ "Bembo": {
+  "name": "Bembo",
+  "es": [
+   "Familia del patriciado de Venecia a la que pertenecieron Giovanni Bembo.",
+   "Giovanni Bembo entró en el servicio naval a los doce años y combatió en Lepanto. Su carrera en la armada precedió a su elección como dogo en 1615.",
+   "Su dogado coincidió con la guerra de los uscoques y terminó con su muerte en marzo de 1618.",
+   "El dogado era un cargo electivo vitalicio, sujeto a los consejos y a la promesa ducal. Los miembros de una misma familia accedían a él mediante elecciones distintas."
+  ],
+  "en": [
+   "A family of the Venetian patriciate whose members included Giovanni Bembo.",
+   "Giovanni Bembo entered naval service at twelve and fought at Lepanto. His career in the fleet preceded his election as doge in 1615.",
+   "His dogeship coincided with the Uskok War and ended with his death in March 1618.",
+   "The dogeship was an elected office held for life, subject to the councils and the ducal oath. Members of the same family reached it through separate elections."
+  ],
+  "territories": [
+   "Venecia"
+  ],
+  "people": [
+   "GIOVANNI_BEMBO_DOGE"
+  ],
+  "refs": [
+   "https://www.treccani.it/enciclopedia/giovanni-bembo_(Dizionario-Biografico)/"
+  ]
+ },
+ "Celsi": {
+  "name": "Celsi",
+  "es": [
+   "Familia del patriciado de Venecia a la que pertenecieron Lorenzo Celsi.",
+   "Lorenzo Celsi alcanzó el mando de la flota como capitán del Golfo antes de ser elegido dogo en 1361.",
+   "El Consejo de los Diez investigó su conducta al final del dogado. Su muerte, en julio de 1365, precedió a la elección de Marco Corner.",
+   "El dogado era un cargo electivo vitalicio, sujeto a los consejos y a la promesa ducal. Los miembros de una misma familia accedían a él mediante elecciones distintas."
+  ],
+  "en": [
+   "A family of the Venetian patriciate whose members included Lorenzo Celsi.",
+   "Lorenzo Celsi rose to command the fleet as captain of the Gulf before his election as doge in 1361.",
+   "The Council of Ten investigated his conduct towards the end of his dogeship. His death in July 1365 preceded Marco Corner’s election.",
+   "The dogeship was an elected office held for life, subject to the councils and the ducal oath. Members of the same family reached it through separate elections."
+  ],
+  "territories": [
+   "Venecia"
+  ],
+  "people": [
+   "LORENZO_CELSI_DOGE"
+  ],
+  "refs": [
+   "https://www.treccani.it/enciclopedia/lorenzo-celsi_(Dizionario-Biografico)/"
+  ]
+ },
+ "Contarini": {
+  "name": "Contarini",
+  "es": [
+   "Familia del patriciado de Venecia a la que pertenecieron Jacopo Contarini, Andrea Contarini, Francesco Contarini, Nicolò Contarini, Carlo Contarini, Domenico II Contarini, Alvise Contarini.",
+   "Los Contarini aportaron magistrados, diplomáticos y varios dogos a la república. Jacopo, elegido en 1275, tuvo que aceptar nuevas limitaciones de la promesa ducal; Andrea gobernó durante la guerra de Chioggia.",
+   "En el siglo XVII, Francesco ejerció la diplomacia, Nicolò escribió historia y gobernó durante la peste de 1630, y Carlo, Domenico II y Alvise presidieron distintas etapas de las guerras de Candia y Morea.",
+   "El dogado era un cargo electivo vitalicio, sujeto a los consejos y a la promesa ducal. Los miembros de una misma familia accedían a él mediante elecciones distintas."
+  ],
+  "en": [
+   "A family of the Venetian patriciate whose members included Jacopo Contarini, Andrea Contarini, Francesco Contarini, Nicolò Contarini, Carlo Contarini, Domenico II Contarini, Alvise Contarini.",
+   "The Contarini supplied the republic with magistrates, diplomats and several doges. Jacopo, elected in 1275, had to accept new restrictions in the ducal oath; Andrea governed during the War of Chioggia.",
+   "In the seventeenth century Francesco served as a diplomat, Nicolò wrote history and governed during the plague of 1630, and Carlo, Domenico II and Alvise presided over different stages of the wars of Crete and the Morea.",
+   "The dogeship was an elected office held for life, subject to the councils and the ducal oath. Members of the same family reached it through separate elections."
+  ],
+  "territories": [
+   "Venecia"
+  ],
+  "people": [
+   "JACOPO_CONTARINI_DOGE",
+   "ANDREA_CONTARINI_DOGE",
+   "FRANCESCO_CONTARINI_DOGE",
+   "NICOLO_CONTARINI_DOGE",
+   "CARLO_CONTARINI_DOGE",
+   "DOMENICO_CONTARINI_DOGE",
+   "ALVISE_CONTARINI_DOGE"
+  ],
+  "refs": [
+   "https://www.treccani.it/enciclopedia/iacopo-contarini_(Dizionario-Biografico)/",
+   "https://www.treccani.it/enciclopedia/andrea-contarini_(Dizionario-Biografico)/",
+   "https://www.treccani.it/enciclopedia/francesco-contarini_(Dizionario-Biografico)/",
+   "https://www.treccani.it/enciclopedia/nicolo-contarini_(Dizionario-Biografico)/",
+   "https://www.treccani.it/enciclopedia/carlo-contarini_(Dizionario-Biografico)/",
+   "https://www.treccani.it/enciclopedia/domenico-contarini_(Dizionario-Biografico)/",
+   "https://www.treccani.it/enciclopedia/alvise-contarini/",
+   "https://www.treccani.it/enciclopedia/marcantonio-giustinian_(Dizionario-Biografico)/"
+  ]
+ },
+ "Dolfin": {
+  "name": "Dolfin",
+  "es": [
+   "Familia del patriciado de Venecia a la que pertenecieron Giovanni Dolfin.",
+   "Giovanni Dolfin desarrolló una carrera militar y diplomática. Recibió la noticia de su elección en 1356 mientras estaba sitiado en Treviso.",
+   "La paz de 1358 con Luis I de Hungría obligó a Venecia a ceder la costa dálmata. Dolfin murió en 1361.",
+   "El dogado era un cargo electivo vitalicio, sujeto a los consejos y a la promesa ducal. Los miembros de una misma familia accedían a él mediante elecciones distintas."
+  ],
+  "en": [
+   "A family of the Venetian patriciate whose members included Giovanni Dolfin.",
+   "Giovanni Dolfin pursued a military and diplomatic career. He learned of his election in 1356 while under siege at Treviso.",
+   "The peace of 1358 with Louis I of Hungary forced Venice to surrender the Dalmatian coast. Dolfin died in 1361.",
+   "The dogeship was an elected office held for life, subject to the councils and the ducal oath. Members of the same family reached it through separate elections."
+  ],
+  "territories": [
+   "Venecia"
+  ],
+  "people": [
+   "GIOVANNI_DOLFIN_DOGE"
+  ],
+  "refs": [
+   "https://www.treccani.it/enciclopedia/dolfin-giovanni-doge-di-venezia/",
+   "https://www.treccani.it/enciclopedia/andrea-contarini_(Dizionario-Biografico)/"
+  ]
+ },
+ "Erizzo": {
+  "name": "Erizzo",
+  "es": [
+   "Familia del patriciado de Venecia a la que pertenecieron Francesco Erizzo.",
+   "Francesco Erizzo fue proveedor durante la guerra de Mantua. Su elección de 1631 lo encontró supervisando las fortificaciones de Vicenza.",
+   "La guerra de Candia comenzó al final de su dogado. Aceptó el mando supremo de las operaciones, pero murió en enero de 1646.",
+   "El dogado era un cargo electivo vitalicio, sujeto a los consejos y a la promesa ducal. Los miembros de una misma familia accedían a él mediante elecciones distintas."
+  ],
+  "en": [
+   "A family of the Venetian patriciate whose members included Francesco Erizzo.",
+   "Francesco Erizzo served as provveditore during the War of the Mantuan Succession. His election in 1631 found him supervising the fortifications of Vicenza.",
+   "The Cretan War began near the end of his dogeship. He accepted supreme command of operations but died in January 1646.",
+   "The dogeship was an elected office held for life, subject to the councils and the ducal oath. Members of the same family reached it through separate elections."
+  ],
+  "territories": [
+   "Venecia"
+  ],
+  "people": [
+   "FRANCESCO_ERIZZO_DOGE"
+  ],
+  "refs": [
+   "https://www.treccani.it/enciclopedia/francesco-erizzo_(Dizionario-Biografico)/"
+  ]
+ },
+ "Falier": {
+  "name": "Falier",
+  "es": [
+   "Familia del patriciado de Venecia a la que pertenecieron Marino Falier.",
+   "Marino Falier perteneció al Consejo de los Diez y desempeñó misiones diplomáticas. Fue elegido dogo en septiembre de 1354 mientras se encontraba en Aviñón.",
+   "En abril de 1355 se descubrió su conjura contra el gobierno. Fue condenado y ejecutado; su retrato de la sala del Gran Consejo fue sustituido por un velo negro.",
+   "El dogado era un cargo electivo vitalicio, sujeto a los consejos y a la promesa ducal. Los miembros de una misma familia accedían a él mediante elecciones distintas."
+  ],
+  "en": [
+   "A family of the Venetian patriciate whose members included Marino Falier.",
+   "Marino Falier belonged to the Council of Ten and undertook diplomatic missions. He was elected doge in September 1354 while in Avignon.",
+   "His conspiracy against the government was uncovered in April 1355. He was condemned and executed; a black veil replaced his portrait in the Great Council hall.",
+   "The dogeship was an elected office held for life, subject to the councils and the ducal oath. Members of the same family reached it through separate elections."
+  ],
+  "territories": [
+   "Venecia"
+  ],
+  "people": [
+   "MARINO_FALIER_DOGE"
+  ],
+  "refs": [
+   "https://www.treccani.it/enciclopedia/marino-falier_(Dizionario-Biografico)/"
+  ]
+ },
+ "Foscarini": {
+  "name": "Foscarini",
+  "es": [
+   "Familia del patriciado de Venecia a la que pertenecieron Marco Foscarini.",
+   "Marco Foscarini combinó la diplomacia con la historia y la literatura. Fue historiador oficial de la república y autor de Della letteratura veneziana.",
+   "Encabezó durante décadas un grupo conservador del patriciado. Elegido dogo en mayo de 1762, murió en marzo de 1763.",
+   "El dogado era un cargo electivo vitalicio, sujeto a los consejos y a la promesa ducal. Los miembros de una misma familia accedían a él mediante elecciones distintas."
+  ],
+  "en": [
+   "A family of the Venetian patriciate whose members included Marco Foscarini.",
+   "Marco Foscarini combined diplomacy with history and literature. He was the republic’s official historian and the author of Della letteratura veneziana.",
+   "For decades he led a conservative group within the patriciate. Elected doge in May 1762, he died in March 1763.",
+   "The dogeship was an elected office held for life, subject to the councils and the ducal oath. Members of the same family reached it through separate elections."
+  ],
+  "territories": [
+   "Venecia"
+  ],
+  "people": [
+   "MARCO_FOSCARINI_DOGE"
+  ],
+  "refs": [
+   "https://www.treccani.it/enciclopedia/marco-foscarini_(Dizionario-Biografico)/"
+  ]
+ },
+ "Giustinian": {
+  "name": "Giustinian",
+  "es": [
+   "Familia del patriciado de Venecia a la que pertenecieron Marcantonio Giustinian.",
+   "Marcantonio Giustinian recibió una formación erudita y destacó por su religiosidad. Su elección como dogo en enero de 1684 se resolvió en el primer escrutinio.",
+   "Su dogado coincidió con el comienzo de la guerra de Morea y las campañas de Francesco Morosini. Murió en marzo de 1688.",
+   "El dogado era un cargo electivo vitalicio, sujeto a los consejos y a la promesa ducal. Los miembros de una misma familia accedían a él mediante elecciones distintas."
+  ],
+  "en": [
+   "A family of the Venetian patriciate whose members included Marcantonio Giustinian.",
+   "Marcantonio Giustinian received a scholarly education and was noted for his piety. His election as doge in January 1684 was settled in the first ballot.",
+   "His dogeship coincided with the opening of the Morean War and Francesco Morosini’s campaigns. He died in March 1688.",
+   "The dogeship was an elected office held for life, subject to the councils and the ducal oath. Members of the same family reached it through separate elections."
+  ],
+  "territories": [
+   "Venecia"
+  ],
+  "people": [
+   "MARCANTONIO_GIUSTINIAN_DOGE"
+  ],
+  "refs": [
+   "https://www.treccani.it/enciclopedia/marcantonio-giustinian_(Dizionario-Biografico)/"
+  ]
+ },
+ "Manin": {
+  "name": "Manin",
+  "es": [
+   "Familia del patriciado de Venecia a la que pertenecieron Lodovico Manin.",
+   "Lodovico Manin fue elegido dogo en 1789, al final de la república aristocrática. La riqueza familiar acompañó su ascenso en las magistraturas venecianas.",
+   "El Gran Consejo abdicó el 12 de mayo de 1797 ante el avance de Bonaparte. Manin rechazó participar en los gobiernos posteriores y murió en 1802.",
+   "El dogado era un cargo electivo vitalicio, sujeto a los consejos y a la promesa ducal. Los miembros de una misma familia accedían a él mediante elecciones distintas."
+  ],
+  "en": [
+   "A family of the Venetian patriciate whose members included Lodovico Manin.",
+   "Lodovico Manin was elected doge in 1789, near the end of the aristocratic republic. Family wealth accompanied his rise through Venetian magistracies.",
+   "The Great Council abdicated on 12 May 1797 as Bonaparte advanced. Manin refused to participate in the subsequent governments and died in 1802.",
+   "The dogeship was an elected office held for life, subject to the councils and the ducal oath. Members of the same family reached it through separate elections."
+  ],
+  "territories": [
+   "Venecia"
+  ],
+  "people": [
+   "LODOVICO_MANIN_DOGE"
+  ],
+  "refs": [
+   "https://www.treccani.it/enciclopedia/lodovico-giovanni-manin_(Dizionario-Biografico)/"
+  ]
+ },
+ "Memmo": {
+  "name": "Memmo",
+  "es": [
+   "Familia del patriciado de Venecia a la que pertenecieron Marcantonio Memmo.",
+   "Marcantonio Memmo desarrolló una carrera como capitán y diplomático antes de ser elegido dogo en julio de 1612.",
+   "Su gobierno moderó la confrontación con Roma que había caracterizado el entredicho. Murió en 1615 y fue sucedido por Giovanni Bembo.",
+   "El dogado era un cargo electivo vitalicio, sujeto a los consejos y a la promesa ducal. Los miembros de una misma familia accedían a él mediante elecciones distintas."
+  ],
+  "en": [
+   "A family of the Venetian patriciate whose members included Marcantonio Memmo.",
+   "Marcantonio Memmo pursued a career as a captain and diplomat before his election as doge in July 1612.",
+   "His government moderated the confrontation with Rome that had marked the interdict. He died in 1615 and was succeeded by Giovanni Bembo.",
+   "The dogeship was an elected office held for life, subject to the councils and the ducal oath. Members of the same family reached it through separate elections."
+  ],
+  "territories": [
+   "Venecia"
+  ],
+  "people": [
+   "MARCANTONIO_MEMMO_DOGE"
+  ],
+  "refs": [
+   "https://www.treccani.it/enciclopedia/marc-antonio-memmo/",
+   "https://www.treccani.it/enciclopedia/giovanni-bembo_(Dizionario-Biografico)/"
+  ]
+ },
+ "Molin": {
+  "name": "Molin",
+  "es": [
+   "Familia del patriciado de Venecia a la que pertenecieron Francesco Molin.",
+   "Francesco Molin sirvió en la marina y fue proveedor general en Candia. Llegó al dogado en enero de 1646.",
+   "Gobernó durante los nueve primeros años de la guerra de Candia. Murió soltero en febrero de 1655.",
+   "El dogado era un cargo electivo vitalicio, sujeto a los consejos y a la promesa ducal. Los miembros de una misma familia accedían a él mediante elecciones distintas."
+  ],
+  "en": [
+   "A family of the Venetian patriciate whose members included Francesco Molin.",
+   "Francesco Molin served in the navy and as provveditore-general in Crete. He became doge in January 1646.",
+   "He governed during the first nine years of the Cretan War. He died unmarried in February 1655.",
+   "The dogeship was an elected office held for life, subject to the councils and the ducal oath. Members of the same family reached it through separate elections."
+  ],
+  "territories": [
+   "Venecia"
+  ],
+  "people": [
+   "FRANCESCO_MOLIN_DOGE"
+  ],
+  "refs": [
+   "https://www.treccani.it/enciclopedia/francesco-molin_(Dizionario-Biografico)/"
+  ]
+ },
+ "Pesaro": {
+  "name": "Pesaro",
+  "es": [
+   "Familia del patriciado de Venecia a la que pertenecieron Giovanni Pesaro.",
+   "Giovanni Pesaro fue comandante durante la guerra de Castro y embajador ante Alejandro VII. Defendió la continuación de la guerra de Candia en los debates del patriciado.",
+   "Elegido dogo en abril de 1658, murió en septiembre de 1659. Su monumento funerario se encuentra en la basílica de los Frari.",
+   "El dogado era un cargo electivo vitalicio, sujeto a los consejos y a la promesa ducal. Los miembros de una misma familia accedían a él mediante elecciones distintas."
+  ],
+  "en": [
+   "A family of the Venetian patriciate whose members included Giovanni Pesaro.",
+   "Giovanni Pesaro was a commander during the War of Castro and ambassador to Alexander VII. In the patriciate’s debates he supported continuing the Cretan War.",
+   "Elected doge in April 1658, he died in September 1659. His funerary monument stands in the Frari basilica.",
+   "The dogeship was an elected office held for life, subject to the councils and the ducal oath. Members of the same family reached it through separate elections."
+  ],
+  "territories": [
+   "Venecia"
+  ],
+  "people": [
+   "GIOVANNI_PESARO_DOGE"
+  ],
+  "refs": [
+   "https://www.treccani.it/enciclopedia/giovanni-pesaro_(Dizionario-Biografico)/"
+  ]
+ },
+ "Pisani": {
+  "name": "Pisani",
+  "es": [
+   "Familia del patriciado de Venecia a la que pertenecieron Alvise Pisani.",
+   "Alvise Pisani pertenecía a una familia de gran riqueza y fue embajador en Francia antes de ser elegido dogo en enero de 1735.",
+   "Su elección se resolvió en el primer escrutinio. Presidió la república hasta su muerte por apoplejía en junio de 1741.",
+   "El dogado era un cargo electivo vitalicio, sujeto a los consejos y a la promesa ducal. Los miembros de una misma familia accedían a él mediante elecciones distintas."
+  ],
+  "en": [
+   "A family of the Venetian patriciate whose members included Alvise Pisani.",
+   "Alvise Pisani belonged to a very wealthy family and served as ambassador to France before his election as doge in January 1735.",
+   "His election was settled in the first ballot. He presided over the republic until his death from a stroke in June 1741.",
+   "The dogeship was an elected office held for life, subject to the councils and the ducal oath. Members of the same family reached it through separate elections."
+  ],
+  "territories": [
+   "Venecia"
+  ],
+  "people": [
+   "ALVISE_PISANI_DOGE"
+  ],
+  "refs": [
+   "https://www.treccani.it/enciclopedia/alvise-pisani_(Dizionario-Biografico)/"
+  ]
+ },
+ "Renier": {
+  "name": "Renier",
+  "es": [
+   "Familia del patriciado de Venecia a la que pertenecieron Paolo Renier.",
+   "Paolo Renier fue embajador en Viena y bailo en Constantinopla. Esa experiencia diplomática precedió a su elección como dogo en enero de 1779.",
+   "Fue el penúltimo dogo de la república. Murió en febrero de 1789 y la elección siguiente llevó a Lodovico Manin al cargo.",
+   "El dogado era un cargo electivo vitalicio, sujeto a los consejos y a la promesa ducal. Los miembros de una misma familia accedían a él mediante elecciones distintas."
+  ],
+  "en": [
+   "A family of the Venetian patriciate whose members included Paolo Renier.",
+   "Paolo Renier was ambassador in Vienna and bailo in Constantinople. This diplomatic experience preceded his election as doge in January 1779.",
+   "He was the republic’s penultimate doge. He died in February 1789, and the following election brought Lodovico Manin to office.",
+   "The dogeship was an elected office held for life, subject to the councils and the ducal oath. Members of the same family reached it through separate elections."
+  ],
+  "territories": [
+   "Venecia"
+  ],
+  "people": [
+   "PAOLO_RENIER_DOGE"
+  ],
+  "refs": [
+   "https://www.treccani.it/enciclopedia/paolo-renier_(Dizionario-Biografico)/"
+  ]
+ },
+ "Ruzzini": {
+  "name": "Ruzzini",
+  "es": [
+   "Familia del patriciado de Venecia a la que pertenecieron Carlo Ruzzini.",
+   "Carlo Ruzzini fue diplomático de carrera y representó a Venecia en el congreso de Karlowitz. También ejerció durante muchos años como sabio del Consejo.",
+   "Elegido dogo en junio de 1732, gobernó hasta enero de 1735. Su trayectoria conecta los acuerdos que cerraron la guerra de Morea con la diplomacia veneciana del siglo XVIII.",
+   "El dogado era un cargo electivo vitalicio, sujeto a los consejos y a la promesa ducal. Los miembros de una misma familia accedían a él mediante elecciones distintas."
+  ],
+  "en": [
+   "A family of the Venetian patriciate whose members included Carlo Ruzzini.",
+   "Carlo Ruzzini was a career diplomat and represented Venice at the Congress of Karlowitz. He also served for many years as a savio of the Council.",
+   "Elected doge in June 1732, he governed until January 1735. His career connects the agreements that ended the Morean War with eighteenth-century Venetian diplomacy.",
+   "The dogeship was an elected office held for life, subject to the councils and the ducal oath. Members of the same family reached it through separate elections."
+  ],
+  "territories": [
+   "Venecia"
+  ],
+  "people": [
+   "CARLO_RUZZINI_DOGE"
+  ],
+  "refs": [
+   "https://www.treccani.it/enciclopedia/carlo-ruzzini_(Dizionario-Biografico)/"
+  ]
+ },
+ "Sagredo": {
+  "name": "Sagredo",
+  "es": [
+   "Familia del patriciado de Venecia a la que pertenecieron Nicolò Sagredo.",
+   "Nicolò Sagredo desempeñó embajadas ordinarias y extraordinarias ante las principales cortes europeas. Llegó al dogado en febrero de 1675.",
+   "Su dogado fue breve y transcurrió tras la pérdida de Candia. Murió en agosto de 1676, cerca de los setenta años.",
+   "El dogado era un cargo electivo vitalicio, sujeto a los consejos y a la promesa ducal. Los miembros de una misma familia accedían a él mediante elecciones distintas."
+  ],
+  "en": [
+   "A family of the Venetian patriciate whose members included Nicolò Sagredo.",
+   "Nicolò Sagredo served as ordinary and extraordinary ambassador at leading European courts. He became doge in February 1675.",
+   "His dogeship was brief and followed the loss of Crete. He died in August 1676, aged about seventy.",
+   "The dogeship was an elected office held for life, subject to the councils and the ducal oath. Members of the same family reached it through separate elections."
+  ],
+  "territories": [
+   "Venecia"
+  ],
+  "people": [
+   "NICOLO_SAGREDO_DOGE"
+  ],
+  "refs": [
+   "https://www.treccani.it/enciclopedia/nicolo-sagredo_(Dizionario-Biografico)/"
+  ]
+ },
+ "Soranzo": {
+  "name": "Soranzo",
+  "es": [
+   "Familia del patriciado de Venecia a la que pertenecieron Giovanni Soranzo.",
+   "Giovanni Soranzo combinó el mando naval con las magistraturas de la república. Fue elegido dogo en 1312.",
+   "Gobernó dieciséis años. Su hija Soranza estaba casada con un Querini y sufrió las consecuencias de la conjura de 1310; Giovanni murió el último día de 1328.",
+   "El dogado era un cargo electivo vitalicio, sujeto a los consejos y a la promesa ducal. Los miembros de una misma familia accedían a él mediante elecciones distintas."
+  ],
+  "en": [
+   "A family of the Venetian patriciate whose members included Giovanni Soranzo.",
+   "Giovanni Soranzo combined naval command with the republic’s magistracies. He was elected doge in 1312.",
+   "He governed for sixteen years. His daughter Soranza was married to a Querini and suffered the consequences of the conspiracy of 1310; Giovanni died on the last day of 1328.",
+   "The dogeship was an elected office held for life, subject to the councils and the ducal oath. Members of the same family reached it through separate elections."
+  ],
+  "territories": [
+   "Venecia"
+  ],
+  "people": [
+   "GIOVANNI_SORANZO_DOGE"
+  ],
+  "refs": [
+   "https://www.treccani.it/enciclopedia/giovanni-soranzo_res-f10af8a2-2b8a-11e9-93e1-00271042e8d9_(Dizionario-Biografico)/"
+  ]
+ },
+ "Tiepolo": {
+  "name": "Tiepolo",
+  "es": [
+   "Familia del patriciado de Venecia a la que pertenecieron Jacopo Tiepolo, Lorenzo Tiepolo.",
+   "Jacopo Tiepolo fue mercader, duque de Creta y podestà de los venecianos de Constantinopla. Elegido dogo en 1229, impulsó la reforma de los estatutos.",
+   "Su hijo Lorenzo llegó al dogado en 1268, después de una carrera como conde de Veglia y consejero ducal. El padre había abdicado en 1249; Lorenzo gobernó hasta 1275.",
+   "El dogado era un cargo electivo vitalicio, sujeto a los consejos y a la promesa ducal. Los miembros de una misma familia accedían a él mediante elecciones distintas."
+  ],
+  "en": [
+   "A family of the Venetian patriciate whose members included Jacopo Tiepolo, Lorenzo Tiepolo.",
+   "Jacopo Tiepolo was a merchant, duke of Crete and podestà of the Venetians in Constantinople. Elected doge in 1229, he promoted the reform of the statutes.",
+   "His son Lorenzo became doge in 1268 after serving as count of Veglia and ducal councillor. His father had abdicated in 1249; Lorenzo governed until 1275.",
+   "The dogeship was an elected office held for life, subject to the councils and the ducal oath. Members of the same family reached it through separate elections."
+  ],
+  "territories": [
+   "Venecia"
+  ],
+  "people": [
+   "JACOPO_TIEPOLO_DOGE",
+   "LORENZO_TIEPOLO_DOGE"
+  ],
+  "refs": [
+   "https://www.treccani.it/enciclopedia/giacomo-tiepolo_(Dizionario-Biografico)/",
+   "https://www.treccani.it/enciclopedia/lorenzo-tiepolo_(Dizionario-Biografico)/"
+  ]
+ },
+ "Valier": {
+  "name": "Valier",
+  "es": [
+   "Familia del patriciado de Venecia a la que pertenecieron Bertuccio Valier, Silvestro Valier.",
+   "Bertuccio Valier fue elegido dogo en junio de 1656, durante la guerra de Candia. Su hijo Silvestro alcanzó el mismo cargo en 1694.",
+   "El dogado de Bertuccio estuvo marcado por el debate entre continuar la guerra o negociar con los otomanos. El de Silvestro abarcó la fase final de la guerra de Morea.",
+   "El dogado era un cargo electivo vitalicio, sujeto a los consejos y a la promesa ducal. Los miembros de una misma familia accedían a él mediante elecciones distintas."
+  ],
+  "en": [
+   "A family of the Venetian patriciate whose members included Bertuccio Valier, Silvestro Valier.",
+   "Bertuccio Valier was elected doge in June 1656 during the Cretan War. His son Silvestro reached the same office in 1694.",
+   "Bertuccio’s dogeship was marked by the debate between continuing the war and negotiating with the Ottomans. Silvestro’s covered the closing phase of the Morean War.",
+   "The dogeship was an elected office held for life, subject to the councils and the ducal oath. Members of the same family reached it through separate elections."
+  ],
+  "territories": [
+   "Venecia"
+  ],
+  "people": [
+   "BERTUCCIO_VALIER_DOGE",
+   "SILVESTRO_VALIER_DOGE"
+  ],
+  "refs": [
+   "https://www.treccani.it/enciclopedia/bertuccio-valier_(Dizionario-Biografico)/",
+   "https://www.treccani.it/enciclopedia/giovanni-pesaro_(Dizionario-Biografico)/",
+   "https://www.treccani.it/enciclopedia/silvestro-valier_(Dizionario-Biografico)/",
+   "https://www.treccani.it/enciclopedia/alvise-mocenigo_res-f8598053-d924-11e0-8aa7-d5ce3506d72e_(Dizionario-Biografico)/"
+  ]
+ },
+ "Zeno": {
+  "name": "Zeno",
+  "es": [
+   "Familia del patriciado de Venecia a la que pertenecieron Ranieri Zeno.",
+   "Ranieri Zeno fue podestà en ciudades de Istria y de Italia central antes de ser elegido dogo en enero de 1253.",
+   "Su gobierno atravesó la guerra con Génova y la caída del Imperio latino de Constantinopla. Murió en julio de 1268.",
+   "El dogado era un cargo electivo vitalicio, sujeto a los consejos y a la promesa ducal. Los miembros de una misma familia accedían a él mediante elecciones distintas."
+  ],
+  "en": [
+   "A family of the Venetian patriciate whose members included Ranieri Zeno.",
+   "Ranieri Zeno served as podestà in towns of Istria and central Italy before his election as doge in January 1253.",
+   "His government spanned the war with Genoa and the fall of the Latin Empire of Constantinople. He died in July 1268.",
+   "The dogeship was an elected office held for life, subject to the councils and the ducal oath. Members of the same family reached it through separate elections."
+  ],
+  "territories": [
+   "Venecia"
+  ],
+  "people": [
+   "RANIERI_ZENO_DOGE"
+  ],
+  "refs": [
+   "https://www.treccani.it/enciclopedia/ranieri-zeno_(Dizionario-Biografico)/",
+   "https://www.treccani.it/enciclopedia/lorenzo-tiepolo_(Dizionario-Biografico)/"
+  ]
+ },
+ "Ziani": {
+  "name": "Ziani",
+  "es": [
+   "Familia del patriciado de Venecia a la que pertenecieron Pietro Ziani.",
+   "Pietro Ziani era hijo de Sebastiano, dogo entre 1172 y 1178, y de Froyza. Los hermanos Pietro y Giacomo participaron en los negocios familiares.",
+   "Elegido dogo en 1205, Pietro organizó los dominios adquiridos tras la cuarta cruzada. Su segundo matrimonio lo unió a Costanza, hija de Tancredo de Sicilia; abdicó en febrero de 1229.",
+   "El dogado era un cargo electivo vitalicio, sujeto a los consejos y a la promesa ducal. Los miembros de una misma familia accedían a él mediante elecciones distintas."
+  ],
+  "en": [
+   "A family of the Venetian patriciate whose members included Pietro Ziani.",
+   "Pietro Ziani was the son of Sebastiano, doge from 1172 to 1178, and Froyza. The brothers Pietro and Giacomo took part in the family business.",
+   "Elected doge in 1205, Pietro organised the possessions acquired after the Fourth Crusade. His second marriage joined him to Costanza, daughter of Tancred of Sicily; he abdicated in February 1229.",
+   "The dogeship was an elected office held for life, subject to the councils and the ducal oath. Members of the same family reached it through separate elections."
+  ],
+  "territories": [
+   "Venecia"
+  ],
+  "people": [
+   "PIETRO_ZIANI_DOGE"
+  ],
+  "refs": [
+   "https://www.treccani.it/enciclopedia/pietro-ziani_(Dizionario-Biografico)/"
+  ]
+ },
+ "Zorzi": {
+  "name": "Zorzi",
+  "es": [
+   "Familia del patriciado de Venecia a la que pertenecieron Marino Zorzi.",
+   "Marino Zorzi llegó al dogado en 1311, con setenta y dos años, después del gobierno de Pietro Gradenigo.",
+   "La elección tuvo lugar tras la conjura de Querini y Tiepolo y la guerra por Ferrara. Su breve dogado terminó con su muerte en julio de 1312.",
+   "El dogado era un cargo electivo vitalicio, sujeto a los consejos y a la promesa ducal. Los miembros de una misma familia accedían a él mediante elecciones distintas."
+  ],
+  "en": [
+   "A family of the Venetian patriciate whose members included Marino Zorzi.",
+   "Marino Zorzi became doge in 1311 at seventy-two, following Pietro Gradenigo’s government.",
+   "The election followed the Querini and Tiepolo conspiracy and the war over Ferrara. His brief dogeship ended with his death in July 1312.",
+   "The dogeship was an elected office held for life, subject to the councils and the ducal oath. Members of the same family reached it through separate elections."
+  ],
+  "territories": [
+   "Venecia"
+  ],
+  "people": [
+   "MARINO_ZORZI_DOGE"
+  ],
+  "refs": [
+   "https://www.treccani.it/enciclopedia/marino-zorzi_res-5386bf31-54b7-11eb-aba9-00271042e8d9_(Dizionario-Biografico)/"
+  ]
+ },
+ "Cornaro": {
+  "name": "Cornaro",
+  "es": [
+   "Familia del patriciado de Venecia a la que pertenecieron Marco Corner, Giovanni I Corner, Francesco Corner, Giovanni II Corner.",
+   "La familia Cornaro, también llamada Corner en Venecia, incluyó a Catalina, reina de Chipre, y a los dogos Marco, Giovanni I, Francesco y Giovanni II. Francesco fue hijo de Giovanni I.",
+   "Los dogados de Giovanni I y Francesco transcurrieron en el siglo XVII. Giovanni II, nieto de Francesco, gobernó entre 1709 y 1722, durante la pérdida de la Morea y la paz de Passarowitz.",
+   "El dogado era un cargo electivo vitalicio, sujeto a los consejos y a la promesa ducal. Los miembros de una misma familia accedían a él mediante elecciones distintas."
+  ],
+  "en": [
+   "A family of the Venetian patriciate whose members included Marco Corner, Giovanni I Corner, Francesco Corner, Giovanni II Corner.",
+   "The Cornaro family, also called Corner in Venice, included Catherine, Queen of Cyprus, and the doges Marco, Giovanni I, Francesco and Giovanni II. Francesco was Giovanni I’s son.",
+   "Giovanni I and Francesco held the dogeship in the seventeenth century. Giovanni II, Francesco’s grandson, governed from 1709 to 1722, during the loss of the Morea and the Peace of Passarowitz.",
+   "The dogeship was an elected office held for life, subject to the councils and the ducal oath. Members of the same family reached it through separate elections."
+  ],
+  "territories": [
+   "Venecia"
+  ],
+  "people": [
+   "MARCO_CORNER_DOGE",
+   "GIOVANNI_CORNER_I_DOGE",
+   "FRANCESCO_CORNER_DOGE",
+   "GIOVANNI_CORNER_II_DOGE"
+  ],
+  "refs": [
+   "https://www.treccani.it/enciclopedia/marco-corner_(Dizionario-Biografico)/",
+   "https://www.treccani.it/enciclopedia/giovanni-corner_(Dizionario-Biografico)/",
+   "https://www.treccani.it/enciclopedia/francesco-corner_(Dizionario-Biografico)/",
+   "https://www.treccani.it/enciclopedia/giovanni-corner_res-473daa0a-87eb-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/"
+  ]
+ }
+}

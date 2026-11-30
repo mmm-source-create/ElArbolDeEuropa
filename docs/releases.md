@@ -2,6 +2,8 @@
 
 ## Serie 6
 
+- [6.4.1: dogos de Venecia y margraves de Brandeburgo](releases/6.4.1.md).
+
 - [6.3.8: sucesión papal y vínculos del atlas](releases/6.3.8.md).
 - [6.3.7: autoridades y colores del atlas](releases/6.3.7.md).
 

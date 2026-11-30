@@ -1,0 +1,1519 @@
+{
+ "LEONARDO_DONA_DOGE": {
+  "nombre": "Leonardo Donà",
+  "fam": "Donà",
+  "nac": 1536,
+  "muer": 1612,
+  "desde": 1606,
+  "hasta": 1612,
+  "resumen": "Patricio de familia mercantil, fue elegido dogo el 10 de enero de 1606, en plena tensión con Paulo V. Su dogado coincidió con el entredicho lanzado contra Venecia, en el que la república contó con el consejo de Paolo Sarpi. Murió soltero en 1612.",
+  "summary": "A patrician from a merchant family, he was elected doge on 10 January 1606, amid tension with Paul V. His dogeship coincided with the interdict laid on Venice, during which the republic relied on Paolo Sarpi’s advice. He died unmarried in 1612.",
+  "parts": [
+   [
+    "Familia",
+    "Family",
+    "Hijo de Giambattista y de Paola Corner, nació en Venecia el 12 de febrero de 1536. Los Donà combinaban el comercio con las magistraturas; su padre había llegado a lugarteniente del reino de Chipre. En 1595 se prefirió para el dogado a Marino Grimani, más grato a Roma.",
+    "The son of Giambattista and Paola Corner, he was born in Venice on 12 February 1536. The Donà combined trade with magistracies; his father had risen to lieutenant of the kingdom of Cyprus. In 1595 Marino Grimani, more acceptable to Rome, was preferred for the dogeship."
+   ],
+   [
+    "El entredicho",
+    "The interdict",
+    "El 10 de diciembre de 1605 Paulo V amenazó con el entredicho si Venecia no revocaba sus leyes sobre iglesias y bienes eclesiásticos. La elección de Donà, el 10 de enero de 1606, mostró que la república no cedería. El gobierno nombró consultor teólogo-canonista a fray Paolo Sarpi.",
+    "On 10 December 1605 Paul V threatened an interdict unless Venice repealed its laws on churches and Church property. Donà’s election on 10 January 1606 showed that the republic would not yield. The government appointed Fra Paolo Sarpi as its theological and canon-law consultant."
+   ],
+   [
+    "Muerte",
+    "Death",
+    "No se casó y apoyó a su hermano Nicolò y a sus sobrinos como continuadores de la familia. Murió en Venecia de un ataque de apoplejía el 16 de julio de 1612.",
+    "He never married and supported his brother Nicolò and his nephews as the family’s heirs. He died in Venice of a stroke on 16 July 1612."
+   ]
+  ],
+  "refs": [
+   "leonardo-dona_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 40: nacimiento el 12 de febrero de 1536.",
+    "DBI, vol. 40: born on 12 February 1536."
+   ],
+   "death": [
+    "DBI, vol. 40: muerte en Venecia el 16 de julio de 1612.",
+    "DBI, vol. 40: death in Venice on 16 July 1612."
+   ],
+   "government": [
+    "DBI, vol. 40: elección el 10 de enero de 1606; muerte el 16 de julio de 1612.",
+    "DBI, vol. 40: election on 10 January 1606; death on 16 July 1612."
+   ]
+  }
+ },
+ "MARCANTONIO_MEMMO_DOGE": {
+  "nombre": "Marcantonio Memmo",
+  "fam": "Memmo",
+  "nac": 1536,
+  "muer": 1615,
+  "desde": 1612,
+  "hasta": 1615,
+  "resumen": "Capitán y diplomático, fue elegido dogo el 24 de julio de 1612. Con su llegada al dogado se moderó la intransigencia veneciana hacia Roma tras el entredicho. Murió en 1615.",
+  "summary": "A commander and diplomat, he was elected doge on 24 July 1612. His accession eased Venice’s intransigence towards Rome after the interdict. He died in 1615.",
+  "parts": [
+   [
+    "Carrera",
+    "Career",
+    "Nació en Venecia en 1536. La Treccani lo describe como capitán y diplomático al servicio de la república.",
+    "He was born in Venice in 1536. Treccani describes him as a commander and diplomat in the republic’s service."
+   ],
+   [
+    "Elección",
+    "Election",
+    "Fue elegido dogo el 24 de julio de 1612, tras la muerte de Leonardo Donà. Con su dogado disminuyó la intransigencia veneciana frente a Roma que había marcado la lucha del entredicho.",
+    "He was elected doge on 24 July 1612 after Leonardo Donà’s death. Under his rule the Venetian intransigence towards Rome that had marked the interdict dispute diminished."
+   ],
+   [
+    "Muerte",
+    "Death",
+    "Murió en Venecia en 1615; Giovanni Bembo fue elegido su sucesor en diciembre de ese año. El Dizionario Biografico no publica una voz suya; la fuente principal es la enciclopedia general de la Treccani.",
+    "He died in Venice in 1615; Giovanni Bembo was elected to succeed him in December that year. The Dizionario Biografico has no entry on him; the main source is Treccani’s general encyclopaedia."
+   ]
+  ],
+  "refs": [
+   "marc-antonio-memmo",
+   "giovanni-bembo_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "Treccani, Enciclopedia on line: «Venezia 1536 - ivi 1615».",
+    "Treccani, Enciclopedia on line: ‘Venice 1536 – Venice 1615’."
+   ],
+   "death": [
+    "DBI, vol. 8 (Giovanni Bembo): Memmo murió el 31 de octubre de 1615.",
+    "DBI, vol. 8 (Giovanni Bembo): Memmo died on 31 October 1615."
+   ],
+   "deathSource": 1,
+   "government": [
+    "Treccani, Enciclopedia on line: elección el 24 de julio de 1612; muerte en 1615.",
+    "Treccani, Enciclopedia on line: election on 24 July 1612; death in 1615."
+   ]
+  }
+ },
+ "GIOVANNI_BEMBO_DOGE": {
+  "nombre": "Giovanni Bembo",
+  "fam": "Bembo",
+  "nac": 1543,
+  "muer": 1618,
+  "desde": 1615,
+  "hasta": 1618,
+  "resumen": "Marino desde los doce años, combatió en Lepanto y fue proveedor de la armada. Elegido dogo el 2 de diciembre de 1615, gobernó durante la guerra contra los uscoques y el archiduque. Murió en marzo de 1618.",
+  "summary": "At sea from the age of twelve, he fought at Lepanto and served as provveditore of the fleet. Elected doge on 2 December 1615, he ruled during the war against the Uskoks and the archduke. He died in March 1618.",
+  "parts": [
+   [
+    "Hombre de mar",
+    "A man of the sea",
+    "Hijo de Agostino y de Chiara Del Basso, nació en Venecia el 21 de agosto de 1543. En Lepanto, pese a sus heridas, capturó tres galeras enemigas. Entre 1577 y 1579 fue capitán de la guardia de Candia.",
+    "The son of Agostino and Chiara Del Basso, he was born in Venice on 21 August 1543. At Lepanto, despite his wounds, he captured three enemy galleys. From 1577 to 1579 he was captain of the guard at Candia."
+   ],
+   [
+    "Contra los uscoques",
+    "Against the Uskoks",
+    "Como mando naval reprimió con dureza a los uscoques, lo que llevó al emperador Rodolfo a pedir una tregua. Ante sus nuevos ataques recuperó libertad de acción, con represalias y el bloqueo del comercio archiducal.",
+    "As a naval commander he harshly repressed the Uskoks, which led Emperor Rudolf to ask for a truce. Faced with new attacks he regained freedom of action, with reprisals and a blockade of the archduke’s trade."
+   ],
+   [
+    "Dogo",
+    "Doge",
+    "Tras la muerte de Marcantonio Memmo, el 31 de octubre de 1615, los electores se pusieron de acuerdo en su nombre el 2 de diciembre. Murió el 16 de marzo de 1618.",
+    "After Marcantonio Memmo’s death on 31 October 1615 the electors agreed on him on 2 December. He died on 16 March 1618."
+   ]
+  ],
+  "refs": [
+   "giovanni-bembo_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 8: nacimiento el 21 de agosto de 1543.",
+    "DBI, vol. 8: born on 21 August 1543."
+   ],
+   "death": [
+    "DBI, vol. 8: muerte el 16 de marzo de 1618.",
+    "DBI, vol. 8: death on 16 March 1618."
+   ],
+   "government": [
+    "DBI, vol. 8: elección el 2 de diciembre de 1615; muerte el 16 de marzo de 1618.",
+    "DBI, vol. 8: election on 2 December 1615; death on 16 March 1618."
+   ]
+  }
+ },
+ "NICOLO_DONA_DOGE": {
+  "nombre": "Nicolò Donà",
+  "fam": "Donà",
+  "nac": 1539,
+  "muer": 1618,
+  "desde": 1618,
+  "hasta": 1618,
+  "resumen": "Elegido dogo el 5 de abril de 1618 en el trigésimo quinto escrutinio de una elección larga y disputada, murió treinta y cuatro días después. Su breve gobierno siguió a la guerra de los uscoques. Dejó sus bienes a los hijos de su hermano.",
+  "summary": "Elected doge on 5 April 1618 in the thirty-fifth ballot of a long and disputed election, he died thirty-four days later. His brief government followed the Uskok War. He left his property to his brother’s children.",
+  "parts": [
+   [
+    "Familia",
+    "Family",
+    "Hijo de Giovanni y de Elisabetta Morosini, nació en Venecia el 28 de enero de 1539 según el estilo veneciano, es decir, en 1540 según el cómputo común. Pertenecía al ramo de la familia llamado «dalle tresse d’oro».",
+    "The son of Giovanni and Elisabetta Morosini, he was born in Venice on 28 January 1539 in the Venetian style, that is, 1540 by the common reckoning. He belonged to the branch of the family known as ‘dalle tresse d’oro’."
+   ],
+   [
+    "Un cónclave difícil",
+    "A difficult conclave",
+    "Ya había aspirado al dogado a la muerte de Memmo. En 1618 su nombre se impuso en el trigésimo quinto escrutinio, el 5 de abril, con 39 votos. Las crónicas comentaron su avaricia y su aspecto físico.",
+    "He had already sought the dogeship on Memmo’s death. In 1618 his name prevailed at the thirty-fifth ballot, on 5 April, with 39 votes. Chroniclers commented on his avarice and his appearance."
+   ],
+   [
+    "Treinta y cuatro días",
+    "Thirty-four days",
+    "Murió en Venecia el 9 de mayo de 1618, de apoplejía, treinta y cuatro días después de su elección. Dejó sus bienes a sus sobrinos, hijos de su hermano.",
+    "He died in Venice of apoplexy on 9 May 1618, thirty-four days after his election. He left his property to his nephews, his brother’s sons."
+   ]
+  ],
+  "refs": [
+   "nicolo-dona_res-8834691a-87ec-11dc-8e9d-0016357eee51_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 40: nacimiento el 28 de enero de 1539 more veneto, 1540 more communi.",
+    "DBI, vol. 40: born on 28 January 1539 more veneto, 1540 more communi."
+   ],
+   "death": [
+    "DBI, vol. 40: muerte el 9 de mayo de 1618, treinta y cuatro días después de su elección.",
+    "DBI, vol. 40: death on 9 May 1618, thirty-four days after his election."
+   ],
+   "government": [
+    "DBI, vol. 40: elección el 5 de abril de 1618; muerte el 9 de mayo de 1618.",
+    "DBI, vol. 40: election on 5 April 1618; death on 9 May 1618."
+   ]
+  }
+ },
+ "ANTONIO_PRIULI_DOGE": {
+  "nombre": "Antonio Priuli",
+  "fam": "Priuli",
+  "nac": 1548,
+  "muer": 1623,
+  "desde": 1618,
+  "hasta": 1623,
+  "resumen": "Combatiente de Lepanto y proveedor general en la guerra de Gradisca, fue elegido dogo en 1618. Su gobierno coincidió con la conjura de Bedmar y la condena de Antonio Foscarini. Murió en agosto de 1623.",
+  "summary": "A veteran of Lepanto and provveditore general in the War of Gradisca, he was elected doge in 1618. His rule coincided with the Bedmar conspiracy and the condemnation of Antonio Foscarini. He died in August 1623.",
+  "parts": [
+   [
+    "Familia",
+    "Family",
+    "Nació en Venecia el 10 de mayo de 1548, segundo hijo de Girolamo Priuli y de Elisabetta Cappello. En 1580 se casó con Elena, hija del almirante Agostino Barbarigo, muerto en Lepanto. Tuvo varios hijos, entre ellos el cardenal Matteo Priuli.",
+    "He was born in Venice on 10 May 1548, the second son of Girolamo Priuli and Elisabetta Cappello. In 1580 he married Elena, daughter of Admiral Agostino Barbarigo, who died at Lepanto. He had several children, among them Cardinal Matteo Priuli."
+   ],
+   [
+    "La guerra de Gradisca",
+    "The War of Gradisca",
+    "Al estallar la guerra con el archiduque Fernando, llamada de Gradisca o de los uscoques, fue elegido proveedor general de las armas en Tierra Firme e Istria. Ya había aspirado al dogado en 1612.",
+    "When war broke out with Archduke Ferdinand, the War of Gradisca or of the Uskoks, he was elected provveditore general of arms in the Terraferma and Istria. He had already sought the dogeship in 1612."
+   ],
+   [
+    "Dogo",
+    "Doge",
+    "Elegido en 1618, gobernó durante los años de sospechas abiertos por la conjura de Bedmar; en 1622 el Consejo de los Diez condenó a muerte a Antonio Foscarini. Murió el 12 de agosto de 1623, al volver de una excursión por el Brenta.",
+    "Elected in 1618, he ruled during the years of suspicion opened by the Bedmar conspiracy; in 1622 the Council of Ten sentenced Antonio Foscarini to death. He died on 12 August 1623, on returning from an outing on the Brenta."
+   ]
+  ],
+  "refs": [
+   "antonio-priuli_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 85: nacimiento el 10 de mayo de 1548.",
+    "DBI, vol. 85: born on 10 May 1548."
+   ],
+   "death": [
+    "DBI, vol. 85: muerte el 12 de agosto de 1623.",
+    "DBI, vol. 85: death on 12 August 1623."
+   ],
+   "government": [
+    "DBI, vol. 85: elección ducal de 1618; muerte el 12 de agosto de 1623.",
+    "DBI, vol. 85: ducal election of 1618; death on 12 August 1623."
+   ]
+  }
+ },
+ "FRANCESCO_CONTARINI_DOGE": {
+  "nombre": "Francesco Contarini",
+  "fam": "Contarini",
+  "nac": 1554,
+  "muer": 1624,
+  "desde": 1623,
+  "hasta": 1624,
+  "resumen": "Embajador y senador de gran autoridad, fue elegido dogo el 8 de septiembre de 1623 tras haber recibido votos en 1615 y 1618. Su salud empeoró desde junio de 1624. Murió en Venecia el 6 de diciembre de ese año.",
+  "summary": "An ambassador and highly respected senator, he was elected doge on 8 September 1623 after receiving votes in 1615 and 1618. His health declined from June 1624. He died in Venice on 6 December that year.",
+  "parts": [
+   [
+    "Familia",
+    "Family",
+    "Primogénito de Bertucci y de Lucia Dolfin, nació en Venecia el 7 de octubre de 1554, en el ramo «dalla porta di ferro». Su hermano Nicolò sería padre del dogo Alvise Contarini.",
+    "The eldest son of Bertucci and Lucia Dolfin, he was born in Venice on 7 October 1554, in the ‘dalla porta di ferro’ branch. His brother Nicolò would be father of Doge Alvise Contarini."
+   ],
+   [
+    "Diplomacia",
+    "Diplomacy",
+    "El 4 de abril de 1589 fue nombrado embajador extraordinario en Florencia para felicitar al gran duque Fernando por su boda con Cristina de Lorena. Recibió votos en las elecciones ducales de 1615 y 1618.",
+    "On 4 April 1589 he was appointed ambassador extraordinary to Florence to congratulate Grand Duke Ferdinando on his marriage to Christina of Lorraine. He received votes in the ducal elections of 1615 and 1618."
+   ],
+   [
+    "Dogo",
+    "Doge",
+    "Fue elegido el 8 de septiembre de 1623. Desde finales de junio de 1624 su salud empeoró y murió en Venecia el 6 de diciembre de 1624. Fue enterrado en la capilla familiar de San Francesco della Vigna.",
+    "He was elected on 8 September 1623. From late June 1624 his health worsened, and he died in Venice on 6 December 1624. He was buried in the family chapel at San Francesco della Vigna."
+   ]
+  ],
+  "refs": [
+   "francesco-contarini_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 28: nacimiento el 7 de octubre de 1554.",
+    "DBI, vol. 28: born on 7 October 1554."
+   ],
+   "death": [
+    "DBI, vol. 28: muerte en Venecia el 6 de diciembre de 1624.",
+    "DBI, vol. 28: death in Venice on 6 December 1624."
+   ],
+   "government": [
+    "DBI, vol. 28: elección el 8 de septiembre de 1623; muerte el 6 de diciembre de 1624.",
+    "DBI, vol. 28: election on 8 September 1623; death on 6 December 1624."
+   ]
+  }
+ },
+ "GIOVANNI_CORNER_I_DOGE": {
+  "nombre": "Giovanni I Corner",
+  "fam": "Cornaro",
+  "nac": 1551,
+  "muer": 1629,
+  "desde": 1625,
+  "hasta": 1629,
+  "aliases": [
+   "Giovanni Corner"
+  ],
+  "resumen": "Elegido dogo el 4 de enero de 1625 como candidato de compromiso, su dogado quedó marcado por los cargos dados a sus hijos. Contra ellos se levantó Ranieri Zeno, jefe del Consejo de los Diez. Murió en diciembre de 1629.",
+  "summary": "Elected doge on 4 January 1625 as a compromise candidate, his dogeship was marked by the offices given to his sons. Ranieri Zeno, a head of the Council of Ten, rose against them. He died in December 1629.",
+  "parts": [
+   [
+    "Familia",
+    "Family",
+    "Hijo de Marcantonio y de Cecilia Contarini, nació en Venecia el 11 de noviembre de 1551. En 1578 se casó con Chiara Dolfin, con quien tuvo, entre otros, a Federico, Francesco y Giorgio.",
+    "The son of Marcantonio and Cecilia Contarini, he was born in Venice on 11 November 1551. In 1578 he married Chiara Dolfin, with whom he had, among others, Federico, Francesco and Giorgio."
+   ],
+   [
+    "Elección",
+    "Election",
+    "Tras un largo enfrentamiento entre Agostino Nani y Erizzo, los cuarenta y un electores, entre ellos su hijo Francesco, le dieron sus votos y fue elegido el 4 de enero de 1625.",
+    "After a long deadlock between Agostino Nani and Erizzo, the forty-one electors, among them his son Francesco, gave him their votes, and he was elected on 4 January 1625."
+   ],
+   [
+    "La querella de Zeno",
+    "Zeno’s challenge",
+    "Los hijos del dogo entraron en el Senado con derecho a voto, contra las normas. Ranieri Zeno, convertido en jefe del Consejo de los Diez, denunció esa situación. Corner murió en Venecia el 22 de diciembre de 1629 y fue enterrado en los Tolentini.",
+    "The doge’s sons sat in the Senate with voting rights, contrary to the rules. Ranieri Zeno, by then a head of the Council of Ten, denounced the situation. Corner died in Venice on 22 December 1629 and was buried at the Tolentini."
+   ]
+  ],
+  "refs": [
+   "giovanni-corner_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 29: nacimiento el 11 de noviembre de 1551.",
+    "DBI, vol. 29: born on 11 November 1551."
+   ],
+   "death": [
+    "DBI, vol. 29: muerte en Venecia el 22 de diciembre de 1629.",
+    "DBI, vol. 29: death in Venice on 22 December 1629."
+   ],
+   "government": [
+    "DBI, vol. 29: elección el 4 de enero de 1625; muerte el 22 de diciembre de 1629.",
+    "DBI, vol. 29: election on 4 January 1625; death on 22 December 1629."
+   ]
+  }
+ },
+ "NICOLO_CONTARINI_DOGE": {
+  "nombre": "Nicolò Contarini",
+  "fam": "Contarini",
+  "nac": 1553,
+  "muer": 1631,
+  "desde": 1630,
+  "hasta": 1631,
+  "resumen": "Historiador de la república y experto en aguas, fue elegido dogo el 2 de enero de 1630. Gobernó durante una de las peores epidemias de peste que sufrió Venecia. Murió el 1 de abril de 1631, días después de iniciarse la construcción de la Salute.",
+  "summary": "A historian of the republic and an expert on waterways, he was elected doge on 2 January 1630. He ruled during one of the worst plague epidemics Venice ever suffered. He died on 1 April 1631, days after work began on the Salute.",
+  "parts": [
+   [
+    "Origen",
+    "Origins",
+    "Nació en Venecia el 26 de septiembre de 1553, del ramo de Santa Maria Nova. Su familia tenía recursos limitados y su padre, Zan Gabriel, murió joven en 1572.",
+    "He was born in Venice on 26 September 1553, of the Santa Maria Nova branch. His family had limited means, and his father, Zan Gabriel, died young in 1572."
+   ],
+   [
+    "Las Historie",
+    "The Historie",
+    "Las aguas fueron su especialidad y les dedicó amplio espacio en sus Historie. Entre 1608 y 1612 formó parte del Consejo de los Diez. Fue elegido dogo el 2 de enero de 1630.",
+    "Waterways were his speciality, and he gave them ample space in his Historie. From 1608 to 1612 he sat on the Council of Ten. He was elected doge on 2 January 1630."
+   ],
+   [
+    "La peste",
+    "The plague",
+    "Su dogado transcurrió bajo una de las pestes más graves que golpearon Venecia y su Estado. Murió el 1 de abril de 1631, cuando la epidemia aún no había terminado. La iglesia de la Salute, iniciada el 25 de marzo de 1631, quedó como recuerdo de su gobierno.",
+    "His dogeship passed under one of the worst plagues ever to strike Venice and its state. He died on 1 April 1631, before the epidemic had ended. The church of the Salute, begun on 25 March 1631, remained as a memorial of his rule."
+   ]
+  ],
+  "refs": [
+   "nicolo-contarini_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 28: nacimiento el 26 de septiembre de 1553.",
+    "DBI, vol. 28: born on 26 September 1553."
+   ],
+   "death": [
+    "DBI, vol. 28: muerte en Venecia el 1 de abril de 1631.",
+    "DBI, vol. 28: death in Venice on 1 April 1631."
+   ],
+   "government": [
+    "DBI, vol. 28: elección el 2 de enero de 1630; muerte el 1 de abril de 1631.",
+    "DBI, vol. 28: election on 2 January 1630; death on 1 April 1631."
+   ]
+  }
+ },
+ "FRANCESCO_ERIZZO_DOGE": {
+  "nombre": "Francesco Erizzo",
+  "fam": "Erizzo",
+  "nac": 1566,
+  "muer": 1646,
+  "desde": 1631,
+  "hasta": 1646,
+  "resumen": "Proveedor en la guerra de Mantua, fue elegido dogo el 10 de abril de 1631, mientras supervisaba fortificaciones en Vicenza. Gobernó quince años. Al estallar la guerra de Candia aceptó el mando supremo de las operaciones, pero murió el 3 de enero de 1646.",
+  "summary": "A provveditore in the War of Mantua, he was elected doge on 10 April 1631 while overseeing fortifications at Vicenza. He ruled for fifteen years. When the War of Candia broke out he accepted supreme command of operations but died on 3 January 1646.",
+  "parts": [
+   [
+    "Familia",
+    "Family",
+    "Nació en Venecia el 28 de febrero de 1566, segundo de los cuatro hijos de Benedetto Erizzo y Marina Contarini. Nunca se casó; la continuidad del linaje quedó en manos de su hermano Nicolò.",
+    "He was born in Venice on 28 February 1566, the second of the four sons of Benedetto Erizzo and Marina Contarini. He never married; the continuity of the line fell to his brother Nicolò."
+   ],
+   [
+    "Guerra y peste",
+    "War and plague",
+    "Tras la muerte de Vincenzo Gonzaga, Venecia defendió Mantua frente a España, y Erizzo reforzó entre 1625 y 1627 el dispositivo militar más allá del Mincio. Como proveedor tuvo que afrontar a las tropas alemanas y los efectos de la peste.",
+    "After Vincenzo Gonzaga’s death Venice defended Mantua against Spain, and from 1625 to 1627 Erizzo strengthened the military position beyond the Mincio. As provveditore he had to face German troops and the effects of plague."
+   ],
+   [
+    "Un largo dogado",
+    "A long dogeship",
+    "Fue elegido el 10 de abril de 1631 por una votación plebiscitaria. Al comenzar la guerra de Candia aceptó el mando supremo de las operaciones que le ofreció el Senado, pero los preparativos aceleraron su muerte, ocurrida en Venecia el 3 de enero de 1646.",
+    "He was elected on 10 April 1631 by an overwhelming vote. At the start of the War of Candia he accepted the supreme command of operations offered by the Senate, but the preparations hastened his death in Venice on 3 January 1646."
+   ]
+  ],
+  "refs": [
+   "francesco-erizzo_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 43: nacimiento el 28 de febrero de 1566.",
+    "DBI, vol. 43: born on 28 February 1566."
+   ],
+   "death": [
+    "DBI, vol. 43: muerte en Venecia el 3 de enero de 1646.",
+    "DBI, vol. 43: death in Venice on 3 January 1646."
+   ],
+   "government": [
+    "DBI, vol. 43: elección el 10 de abril de 1631; muerte el 3 de enero de 1646.",
+    "DBI, vol. 43: election on 10 April 1631; death on 3 January 1646."
+   ]
+  }
+ },
+ "FRANCESCO_MOLIN_DOGE": {
+  "nombre": "Francesco Molin",
+  "fam": "Molin",
+  "nac": 1575,
+  "muer": 1655,
+  "desde": 1646,
+  "hasta": 1655,
+  "resumen": "Marino y proveedor general en Candia, fue elegido dogo en enero de 1646, al comienzo de la guerra de Candia. Gobernó durante los primeros nueve años de ese largo conflicto con los otomanos. Murió soltero en febrero de 1655.",
+  "summary": "A seaman and provveditore general in Candia, he was elected doge in January 1646, at the start of the War of Candia. He ruled through the first nine years of that long conflict with the Ottomans. He died unmarried in February 1655.",
+  "parts": [
+   [
+    "Familia",
+    "Family",
+    "Nació en Venecia el 21 de abril de 1575, hijo de Marino Molin, del ramo «del Molin rosso», y de Paola Barbarigo. Él y su hermano Domenico optaron por el celibato.",
+    "He was born in Venice on 21 April 1575, the son of Marino Molin, of the ‘Molin rosso’ branch, and Paola Barbarigo. He and his brother Domenico chose to remain unmarried."
+   ],
+   [
+    "En el mar",
+    "At sea",
+    "Hizo carrera en la flota y en el Levante. En 1627 partió hacia Candia como proveedor general e inquisidor en ese reino.",
+    "He built his career in the fleet and the Levant. In 1627 he left for Candia as provveditore general and inquisitor in that kingdom."
+   ],
+   [
+    "Dogo",
+    "Doge",
+    "Tras la muerte de Francesco Erizzo, el 3 de enero de 1646, fue elegido el día 20 después de veintitrés escrutinios. Murió en Venecia el 28 de febrero de 1655 y fue enterrado junto a su hermano.",
+    "After Francesco Erizzo’s death on 3 January 1646 he was elected on the 20th after twenty-three ballots. He died in Venice on 28 February 1655 and was buried beside his brother."
+   ]
+  ],
+  "refs": [
+   "francesco-molin_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 75: nacimiento el 21 de abril de 1575.",
+    "DBI, vol. 75: born on 21 April 1575."
+   ],
+   "death": [
+    "DBI, vol. 75: muerte en Venecia el 28 de febrero de 1655.",
+    "DBI, vol. 75: death in Venice on 28 February 1655."
+   ],
+   "government": [
+    "DBI, vol. 75: elección el 20 de enero de 1646; muerte el 28 de febrero de 1655.",
+    "DBI, vol. 75: election on 20 January 1646; death on 28 February 1655."
+   ]
+  }
+ },
+ "CARLO_CONTARINI_DOGE": {
+  "nombre": "Carlo Contarini",
+  "fam": "Contarini",
+  "nac": 1580,
+  "muer": 1656,
+  "desde": 1655,
+  "hasta": 1656,
+  "resumen": "Patricio rico del palacio de San Felice, fue elegido dogo en 1655 tras varias votaciones fallidas. Su breve dogado transcurrió durante la guerra de Candia. Murió el 1 de mayo de 1656.",
+  "summary": "A wealthy patrician from the palace at San Felice, he was elected doge in 1655 after several failed ballots. His brief dogeship fell during the War of Candia. He died on 1 May 1656.",
+  "parts": [
+   [
+    "Familia",
+    "Family",
+    "Único hijo varón de Andrea, que murió diez días después de su nacimiento, y de Elisabetta Morosini, nació en Venecia en julio de 1580. Su rama vivía en el palacio de San Felice, en el Gran Canal.",
+    "The only son of Andrea, who died ten days after his birth, and Elisabetta Morosini, he was born in Venice in July 1580. His branch lived in the palace at San Felice on the Grand Canal."
+   ],
+   [
+    "Matrimonio",
+    "Marriage",
+    "El 20 de febrero de 1601 se casó con Paolina Loredan, que aportó una dote de 26.000 ducados. Tuvieron cuatro hijos y cuatro hijas; solo Elisabetta sobrevivió a su padre.",
+    "On 20 February 1601 he married Paolina Loredan, who brought a dowry of 26,000 ducats. They had four sons and four daughters; only Elisabetta outlived her father."
+   ],
+   [
+    "Dogo",
+    "Doge",
+    "Tras la muerte de Francesco Molin, el 27 de febrero de 1655, los electores necesitaron dos amonestaciones para decidirse y lo eligieron. Afectado por una enfermedad de tipo apoplético, murió el 1 de mayo de 1656.",
+    "After Francesco Molin’s death on 27 February 1655 the electors needed two admonitions before they chose him. Struck by an apoplectic illness, he died on 1 May 1656."
+   ]
+  ],
+  "refs": [
+   "carlo-contarini_(Dizionario-Biografico)"
+  ],
+  "notaDoc": [
+   "El DBI de Carlo Contarini fecha la muerte de Molin el 27 de febrero de 1655; el de Francesco Molin, el 28.",
+   "The DBI entry on Carlo Contarini dates Molin’s death to 27 February 1655; the entry on Francesco Molin gives the 28th."
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 28: nacimiento en julio de 1580.",
+    "DBI, vol. 28: born in July 1580."
+   ],
+   "death": [
+    "DBI, vol. 28: muerte el 1 de mayo de 1656.",
+    "DBI, vol. 28: death on 1 May 1656."
+   ],
+   "government": [
+    "DBI, vol. 28: elección tras la muerte de Molin (27 de febrero de 1655); muerte el 1 de mayo de 1656.",
+    "DBI, vol. 28: election after Molin’s death (27 February 1655); death on 1 May 1656."
+   ]
+  }
+ },
+ "FRANCESCO_CORNER_DOGE": {
+  "nombre": "Francesco Corner",
+  "fam": "Cornaro",
+  "nac": 1585,
+  "muer": 1656,
+  "desde": 1656,
+  "hasta": 1656,
+  "padre": "GIOVANNI_CORNER_I_DOGE",
+  "resumen": "Hijo del dogo Giovanni I Corner, fue capitán de Brescia y elector en varios cónclaves ducales. Elegido dogo el 17 de mayo de 1656, murió el 5 de junio, a los pocos días.",
+  "summary": "The son of Doge Giovanni I Corner, he was captain of Brescia and an elector in several ducal conclaves. Elected doge on 17 May 1656, he died a few days later, on 5 June.",
+  "parts": [
+   [
+    "Familia",
+    "Family",
+    "Nació en Venecia el 6 de marzo de 1585, octavo de los trece hijos de Giovanni Corner y Chiara Dolfin. En 1609 se casó con Andriana Priuli, hija del futuro dogo Antonio Priuli, y tuvo nueve hijos.",
+    "He was born in Venice on 6 March 1585, the eighth of the thirteen children of Giovanni Corner and Chiara Dolfin. In 1609 he married Andriana Priuli, daughter of the future doge Antonio Priuli, and had nine children."
+   ],
+   [
+    "Elector y magistrado",
+    "Elector and magistrate",
+    "En 1618 acompañó a su suegro en su entrada como dogo y en 1624 fue uno de los cuarenta y un electores que eligieron a su padre. En 1634 fue elegido capitán de Brescia, cargo que ejerció hasta 1636.",
+    "In 1618 he accompanied his father-in-law at his entry as doge, and in 1624 he was one of the forty-one electors who chose his father. In 1634 he was elected captain of Brescia, holding the post until 1636."
+   ],
+   [
+    "Unos días de dogado",
+    "A few days as doge",
+    "Fue elegido dogo en el vigésimo sexto escrutinio, el 17 de mayo de 1656. Una fiebre continua lo mató el 5 de junio de 1656 y fue enterrado en la tumba familiar de los Tolentini.",
+    "He was elected doge at the twenty-sixth ballot, on 17 May 1656. A continuous fever killed him on 5 June 1656, and he was buried in the family tomb at the Tolentini."
+   ]
+  ],
+  "refs": [
+   "francesco-corner_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 29: nacimiento el 6 de marzo de 1585.",
+    "DBI, vol. 29: born on 6 March 1585."
+   ],
+   "death": [
+    "DBI, vol. 29: muerte el 5 de junio de 1656.",
+    "DBI, vol. 29: death on 5 June 1656."
+   ],
+   "father": [
+    "DBI, vol. 29: «ottavo dei tredici figli di Giovanni di Marcantonio».",
+    "DBI, vol. 29: ‘eighth of the thirteen children of Giovanni di Marcantonio’."
+   ],
+   "government": [
+    "DBI, vol. 29: elección el 17 de mayo de 1656; muerte el 5 de junio de 1656.",
+    "DBI, vol. 29: election on 17 May 1656; death on 5 June 1656."
+   ]
+  }
+ },
+ "BERTUCCIO_VALIER_DOGE": {
+  "nombre": "Bertuccio Valier",
+  "fam": "Valier",
+  "nac": 1596,
+  "muer": 1658,
+  "desde": 1656,
+  "hasta": 1658,
+  "aliases": [
+   "Bertucci Valier"
+  ],
+  "resumen": "Elegido dogo el 15 de junio de 1656 en un solo escrutinio, gobernó mientras el Senado debatía si mantener la guerra por Candia o pactar con los turcos. Murió en la primavera de 1658. Su hijo Silvestro fue también dogo.",
+  "summary": "Elected doge on 15 June 1656 at a single ballot, he ruled while the Senate debated whether to fight on for Candia or make peace with the Turks. He died in spring 1658. His son Silvestro also became doge.",
+  "parts": [
+   [
+    "Heredero",
+    "Heir",
+    "Nació el 1 de julio de 1596, hijo único de Silvestro Valier y Bianca Priuli. Muy joven se convirtió en cabeza de familia, con un patrimonio considerable, el palacio de San Giobbe y una villa en el Brenta.",
+    "He was born on 1 July 1596, the only son of Silvestro Valier and Bianca Priuli. Very young he became head of the family, with a considerable fortune, the palace at San Giobbe and a villa on the Brenta."
+   ],
+   [
+    "Candia",
+    "Candia",
+    "Formó parte de una embajada a Roma que pidió ayuda para la guerra contra los turcos. El 15 de junio de 1656 fue elevado al dogado con cuarenta y un votos en un solo escrutinio.",
+    "He was part of an embassy to Rome seeking help for the war against the Turks. On 15 June 1656 he was raised to the dogeship with forty-one votes at a single ballot."
+   ],
+   [
+    "Muerte",
+    "Death",
+    "Su breve dogado estuvo marcado por el debate entre los partidarios de la guerra a ultranza por Candia y los de la paz. Enfermó el 21 de marzo de 1658 y murió el 30 de ese mes. Le sucedió Giovanni Pesaro.",
+    "His brief dogeship was marked by debate between those who wanted to fight on for Candia and those who wanted peace. He fell ill on 21 March 1658 and died on the 30th of that month. Giovanni Pesaro succeeded him."
+   ]
+  ],
+  "refs": [
+   "bertuccio-valier_(Dizionario-Biografico)",
+   "giovanni-pesaro_(Dizionario-Biografico)"
+  ],
+  "notaDoc": [
+   "El DBI de Bertuccio Valier fecha su muerte el 30 de marzo de 1658; el de Giovanni Pesaro, el 2 de abril.",
+   "The DBI entry on Bertuccio Valier dates his death to 30 March 1658; the entry on Giovanni Pesaro gives 2 April."
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 98: nacimiento el 1 de julio de 1596.",
+    "DBI, vol. 98: born on 1 July 1596."
+   ],
+   "death": [
+    "DBI, vol. 98: muerte el 30 de marzo de 1658; el DBI de Pesaro da el 2 de abril.",
+    "DBI, vol. 98: death on 30 March 1658; the DBI entry on Pesaro gives 2 April."
+   ],
+   "government": [
+    "DBI, vol. 98: elección el 15 de junio de 1656; muerte en 1658.",
+    "DBI, vol. 98: election on 15 June 1656; death in 1658."
+   ]
+  }
+ },
+ "GIOVANNI_PESARO_DOGE": {
+  "nombre": "Giovanni Pesaro",
+  "fam": "Pesaro",
+  "nac": 1589,
+  "muer": 1659,
+  "desde": 1658,
+  "hasta": 1659,
+  "resumen": "Comandante en la guerra de Castro y embajador ante Alejandro VII, fue una figura central del debate sobre la guerra de Candia. Elegido dogo en abril de 1658, murió en septiembre de 1659.",
+  "summary": "A commander in the War of Castro and ambassador to Alexander VII, he was a central figure in the debate over the War of Candia. Elected doge in April 1658, he died in September 1659.",
+  "parts": [
+   [
+    "Familia",
+    "Family",
+    "Nació el 1 de septiembre de 1589, hijo de Vettore Pesaro, del ramo de Rio Marin, y de Elena Soranzo. Se casó con Lucia Barbarigo; la pareja no tuvo hijos.",
+    "He was born on 1 September 1589, the son of Vettore Pesaro, of the Rio Marin branch, and Elena Soranzo. He married Lucia Barbarigo; the couple had no children."
+   ],
+   [
+    "Guerra y diplomacia",
+    "War and diplomacy",
+    "En 1643 mandó el ejército veneciano contra el pontificio en la guerra de Castro y fue acusado por la pérdida de Pontelagoscuro. En 1655 fue embajador en Roma para felicitar a Alejandro VII y participó en el regreso de los jesuitas a Venecia.",
+    "In 1643 he commanded the Venetian army against the papal forces in the War of Castro and was blamed for the loss of Pontelagoscuro. In 1655 he went to Rome as ambassador to congratulate Alexander VII and helped bring the Jesuits back to Venice."
+   ],
+   [
+    "Dogo",
+    "Doge",
+    "Gran parte de su actividad política giró en torno a la guerra de Candia. Fue elegido dogo el 9 de abril de 1658 y murió en Venecia el 30 de septiembre de 1659.",
+    "Much of his political activity revolved around the War of Candia. He was elected doge on 9 April 1658 and died in Venice on 30 September 1659."
+   ]
+  ],
+  "refs": [
+   "giovanni-pesaro_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 82: nacimiento el 1 de septiembre de 1589.",
+    "DBI, vol. 82: born on 1 September 1589."
+   ],
+   "death": [
+    "DBI, vol. 82: muerte en Venecia el 30 de septiembre de 1659.",
+    "DBI, vol. 82: death in Venice on 30 September 1659."
+   ],
+   "government": [
+    "DBI, vol. 82: elección el 9 de abril de 1658; muerte el 30 de septiembre de 1659.",
+    "DBI, vol. 82: election on 9 April 1658; death on 30 September 1659."
+   ]
+  }
+ },
+ "DOMENICO_CONTARINI_DOGE": {
+  "nombre": "Domenico II Contarini",
+  "fam": "Contarini",
+  "nac": 1585,
+  "muer": 1675,
+  "desde": 1659,
+  "hasta": 1675,
+  "aliases": [
+   "Domenico Contarini"
+  ],
+  "resumen": "Hermano menor del embajador Angelo Contarini, llevó una vida pública discreta hasta su elección como dogo, el 16 de octubre de 1659. Gobernó durante el final de la guerra de Candia. Murió el 26 de enero de 1675.",
+  "summary": "The younger brother of the ambassador Angelo Contarini, he led a discreet public life until his election as doge on 16 October 1659. He ruled during the final years of the War of Candia. He died on 26 January 1675.",
+  "parts": [
+   [
+    "Familia",
+    "Family",
+    "Segundo hijo de Giulio Contarini, del ramo de los Ronzinetti, y de Lucrezia Corner, nació en Venecia el 28 de enero de 1585. A diferencia de su hermano Angelo, se mantuvo en segundo plano.",
+    "The second son of Giulio Contarini, of the Ronzinetti branch, and Lucrezia Corner, he was born in Venice on 28 January 1585. Unlike his brother Angelo, he stayed in the background."
+   ],
+   [
+    "Matrimonio",
+    "Marriage",
+    "El 28 de noviembre de 1607 se casó con Paolina Tron. Tuvieron un hijo, Giulio, procurador de San Marco desde 1651, y cinco hijas.",
+    "On 28 November 1607 he married Paolina Tron. They had a son, Giulio, procurator of San Marco from 1651, and five daughters."
+   ],
+   [
+    "Dogo",
+    "Doge",
+    "Estaba en Val Nogaredo cuando le llegó la noticia de su elección como dogo, el 16 de octubre de 1659. Tras un último año casi inmóvil, murió el 26 de enero de 1675 y fue enterrado en San Benedetto.",
+    "He was at Val Nogaredo when news of his election as doge, on 16 October 1659, reached him. After a final year of near immobility, he died on 26 January 1675 and was buried at San Benedetto."
+   ]
+  ],
+  "refs": [
+   "domenico-contarini_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 28: nacimiento el 28 de enero de 1585.",
+    "DBI, vol. 28: born on 28 January 1585."
+   ],
+   "death": [
+    "DBI, vol. 28: muerte el 26 de enero de 1675.",
+    "DBI, vol. 28: death on 26 January 1675."
+   ],
+   "government": [
+    "DBI, vol. 28: elección el 16 de octubre de 1659; muerte el 26 de enero de 1675.",
+    "DBI, vol. 28: election on 16 October 1659; death on 26 January 1675."
+   ]
+  }
+ },
+ "NICOLO_SAGREDO_DOGE": {
+  "nombre": "Nicolò Sagredo",
+  "fam": "Sagredo",
+  "nac": 1606,
+  "muer": 1676,
+  "desde": 1675,
+  "hasta": 1676,
+  "resumen": "Embajador ordinario y extraordinario en las principales cortes europeas, fue elegido dogo el 6 de febrero de 1675, cerca de los setenta años. Su breve gobierno fue tranquilo. Murió el 15 de agosto de 1676.",
+  "summary": "An ordinary and extraordinary ambassador at the main European courts, he was elected doge on 6 February 1675, at nearly seventy. His brief rule was peaceful. He died on 15 August 1676.",
+  "parts": [
+   [
+    "Familia",
+    "Family",
+    "Nació el 18 de diciembre de 1606, hijo de Zaccaria Sagredo y de Paola Foscari. Giovan Francesco Sagredo, interlocutor del Diálogo de Galileo, era su tío.",
+    "He was born on 18 December 1606, the son of Zaccaria Sagredo and Paola Foscari. Giovan Francesco Sagredo, a speaker in Galileo’s Dialogue, was his uncle."
+   ],
+   [
+    "Diplomático",
+    "Diplomat",
+    "Su padre había quedado deshonrado por su huida en la batalla de Valeggio de 1630. Nicolò hizo carrera en la diplomacia y fue embajador ordinario y extraordinario en las principales cortes de Europa.",
+    "His father had been disgraced by fleeing at the battle of Valeggio in 1630. Nicolò made his career in diplomacy and served as ordinary and extraordinary ambassador at the main European courts."
+   ],
+   [
+    "Dogo",
+    "Doge",
+    "Elegido con amplia mayoría, accedió al dogado el 6 de febrero de 1675 como sucesor de Domenico Contarini. Su gobierno fue breve y tranquilo, pese a los recortes de gasto. Murió el 15 de agosto de 1676.",
+    "Elected by a large majority, he became doge on 6 February 1675, succeeding Domenico Contarini. His rule was brief and calm despite spending cuts. He died on 15 August 1676."
+   ]
+  ],
+  "refs": [
+   "nicolo-sagredo_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 89: nacimiento el 18 de diciembre de 1606.",
+    "DBI, vol. 89: born on 18 December 1606."
+   ],
+   "death": [
+    "DBI, vol. 89: muerte el 15 de agosto de 1676.",
+    "DBI, vol. 89: death on 15 August 1676."
+   ],
+   "government": [
+    "DBI, vol. 89: acceso al dogado el 6 de febrero de 1675; muerte el 15 de agosto de 1676.",
+    "DBI, vol. 89: accession on 6 February 1675; death on 15 August 1676."
+   ]
+  }
+ },
+ "ALVISE_CONTARINI_DOGE": {
+  "nombre": "Alvise Contarini",
+  "fam": "Contarini",
+  "nac": 1601,
+  "muer": 1684,
+  "desde": 1676,
+  "hasta": 1684,
+  "resumen": "Elegido dogo el 26 de agosto de 1676, tuvo que restaurar las finanzas agotadas por la guerra de Candia. Mantuvo a Venecia fuera del conflicto entre los turcos y el Imperio. Poco antes de morir, en 1684, aceptó unirse a la liga antiturca.",
+  "summary": "Elected doge on 26 August 1676, he had to restore finances exhausted by the War of Candia. He kept Venice out of the conflict between the Turks and the Empire. Shortly before his death in 1684 he agreed to join the anti-Turkish league.",
+  "parts": [
+   [
+    "Origen",
+    "Origins",
+    "Nació en Venecia en 1601. Era hijo de Nicolò Contarini, hermano del dogo Francesco Contarini, según la voz de este último en el Dizionario Biografico.",
+    "He was born in Venice in 1601. He was the son of Nicolò Contarini, brother of Doge Francesco Contarini, according to the latter’s entry in the Dizionario Biografico."
+   ],
+   [
+    "Después de Candia",
+    "After Candia",
+    "Fue elegido el 26 de agosto de 1676, con la tarea de cerrar las heridas de la guerra de Candia (1645–1669), que había agotado el tesoro. Mantuvo a la república al margen de la guerra entre los turcos y el Imperio.",
+    "He was elected on 26 August 1676, charged with healing the wounds of the War of Candia (1645–1669), which had drained the treasury. He kept the republic out of the war between the Turks and the Empire."
+   ],
+   [
+    "La Liga Santa",
+    "The Holy League",
+    "Pocos días antes de morir decidió adherirse a la liga antiturca formada por el papa, el emperador y el rey de Polonia. Murió en Venecia en 1684. El Dizionario Biografico solo recoge homónimos; la fuente es la enciclopedia general de la Treccani.",
+    "A few days before his death he decided to join the anti-Turkish league formed by the pope, the emperor and the king of Poland. He died in Venice in 1684. The Dizionario Biografico covers only namesakes; the source is Treccani’s general encyclopaedia."
+   ]
+  ],
+  "refs": [
+   "alvise-contarini",
+   "francesco-contarini_(Dizionario-Biografico)",
+   "marcantonio-giustinian_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "Treccani, Enciclopedia on line: «Venezia 1601 - ivi 1684».",
+    "Treccani, Enciclopedia on line: ‘Venice 1601 – Venice 1684’."
+   ],
+   "death": [
+    "Treccani, Enciclopedia on line: muerte en Venecia en 1684.",
+    "Treccani, Enciclopedia on line: death in Venice in 1684."
+   ],
+   "government": [
+    "Treccani, Enciclopedia on line: elección el 26 de agosto de 1676; DBI, vol. 57: Giustinian fue elegido el 26 de enero de 1684.",
+    "Treccani, Enciclopedia on line: election on 26 August 1676; DBI, vol. 57: Giustinian was elected on 26 January 1684."
+   ]
+  }
+ },
+ "MARCANTONIO_GIUSTINIAN_DOGE": {
+  "nombre": "Marcantonio Giustinian",
+  "fam": "Giustinian",
+  "nac": 1619,
+  "muer": 1688,
+  "desde": 1684,
+  "hasta": 1688,
+  "resumen": "Patricio erudito y muy religioso, fue elegido dogo por sorpresa en el primer escrutinio, el 26 de enero de 1684. Su gobierno coincidió con el comienzo de la guerra de Morea. Murió el 23 de marzo de 1688.",
+  "summary": "A learned and devout patrician, he was unexpectedly elected doge at the first ballot on 26 January 1684. His rule coincided with the start of the Morean War. He died on 23 March 1688.",
+  "parts": [
+   [
+    "Familia y estudios",
+    "Family and studies",
+    "Nació en Venecia el 2 de marzo de 1619, cuarto hijo de Pietro Giustinian y Marina Giustinian. Estudió derecho civil y canónico en Padua y cultivó la historia romana y las Escrituras.",
+    "He was born in Venice on 2 March 1619, the fourth son of Pietro Giustinian and Marina Giustinian. He studied civil and canon law at Padua and cultivated Roman history and Scripture."
+   ],
+   [
+    "Carrera",
+    "Career",
+    "El 17 de abril de 1647 fue elegido gobernador de galera durante la movilización por la guerra de Candia. Entre 1660 y 1661 fue proveedor de los víveres, encargado del abastecimiento de la flota.",
+    "On 17 April 1647 he was elected galley governor during the mobilisation for the War of Candia. In 1660–1661 he was provveditore of supplies, in charge of victualling the fleet."
+   ],
+   [
+    "Dogo",
+    "Doge",
+    "Fue elegido inesperadamente en el primer escrutinio el 26 de enero de 1684; su primera reacción fue querer hacerse fraile. Murió el 23 de marzo de 1688, tras una breve enfermedad.",
+    "He was unexpectedly elected at the first ballot on 26 January 1684; his first reaction was to want to become a friar. He died on 23 March 1688 after a short illness."
+   ]
+  ],
+  "refs": [
+   "marcantonio-giustinian_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 57: nacimiento el 2 de marzo de 1619.",
+    "DBI, vol. 57: born on 2 March 1619."
+   ],
+   "death": [
+    "DBI, vol. 57: muerte el 23 de marzo de 1688.",
+    "DBI, vol. 57: death on 23 March 1688."
+   ],
+   "government": [
+    "DBI, vol. 57: elección el 26 de enero de 1684; muerte el 23 de marzo de 1688.",
+    "DBI, vol. 57: election on 26 January 1684; death on 23 March 1688."
+   ]
+  }
+ },
+ "FRANCESCO_MOROSINI_DOGE": {
+  "nombre": "Francesco Morosini",
+  "fam": "Morosini",
+  "nac": 1619,
+  "muer": 1694,
+  "desde": 1688,
+  "hasta": 1694,
+  "aliases": [
+   "Francesco Morosini el Peloponesíaco"
+  ],
+  "resumen": "Defensor de Candia, cuya rendición pactó en 1669, y conquistador del Peloponeso, fue elegido dogo por unanimidad el 3 de abril de 1688. Siguió mandando la flota. Murió en Nauplia el 6 de enero de 1694.",
+  "summary": "Defender of Candia, whose surrender he negotiated in 1669, and conqueror of the Peloponnese, he was unanimously elected doge on 3 April 1688. He continued to command the fleet. He died at Nauplia on 6 January 1694.",
+  "parts": [
+   [
+    "Familia",
+    "Family",
+    "Nació en Venecia el 26 de febrero de 1619, tercer hijo de Pietro Morosini y de Maria Morosini. Su madre murió ahogada en el Brenta cuando él tenía un año.",
+    "He was born in Venice on 26 February 1619, the third son of Pietro Morosini and Maria Morosini. His mother drowned in the Brenta when he was one year old."
+   ],
+   [
+    "Candia",
+    "Candia",
+    "Mandó la defensa de Candia durante la última fase del asedio otomano y, sin autorización del Senado, pactó la rendición el 6 de septiembre de 1669. Así terminó una guerra de casi veinticinco años.",
+    "He commanded the defence of Candia in the last phase of the Ottoman siege and, without the Senate’s authorisation, agreed its surrender on 6 September 1669. This ended a war of nearly twenty-five years."
+   ],
+   [
+    "El Peloponesíaco",
+    "The Peloponnesian",
+    "En la nueva guerra tomó Santa Maura y Prevesa en 1684 y Corone en 1685. En la campaña contra Atenas un cañonazo voló el Partenone, usado como polvorín. Fue elegido dogo el 3 de abril de 1688 y murió en Nauplia el 6 de enero de 1694.",
+    "In the new war he took Santa Maura and Preveza in 1684 and Coron in 1685. During the campaign against Athens a cannon shot blew up the Parthenon, used as a powder magazine. He was elected doge on 3 April 1688 and died at Nauplia on 6 January 1694."
+   ]
+  ],
+  "refs": [
+   "francesco-morosini_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 77: nacimiento el 26 de febrero de 1619.",
+    "DBI, vol. 77: born on 26 February 1619."
+   ],
+   "death": [
+    "DBI, vol. 77: muerte en Nauplia el 6 de enero de 1694.",
+    "DBI, vol. 77: death at Nauplia on 6 January 1694."
+   ],
+   "government": [
+    "DBI, vol. 77: elección el 3 de abril de 1688; muerte el 6 de enero de 1694.",
+    "DBI, vol. 77: election on 3 April 1688; death on 6 January 1694."
+   ]
+  }
+ },
+ "SILVESTRO_VALIER_DOGE": {
+  "nombre": "Silvestro Valier",
+  "fam": "Valier",
+  "nac": 1630,
+  "muer": 1700,
+  "desde": 1694,
+  "hasta": 1700,
+  "padre": "BERTUCCIO_VALIER_DOGE",
+  "resumen": "Hijo del dogo Bertuccio Valier, fue elegido dogo el 25 de febrero de 1694. Popular por su caridad, gobernó durante el final de la guerra de Morea. Murió en Venecia el 5 de julio de 1700.",
+  "summary": "The son of Doge Bertuccio Valier, he was elected doge on 25 February 1694. Popular for his charity, he ruled through the end of the Morean War. He died in Venice on 5 July 1700.",
+  "parts": [
+   [
+    "Familia",
+    "Family",
+    "Hijo del dogo Bertuccio Valier y de Benedetta Pisani, nació el 28 de marzo de 1630. El 8 de julio de 1648 se casó con Elisabetta Querini Stampalia, de una rica familia de Santa Maria Formosa.",
+    "The son of Doge Bertuccio Valier and Benedetta Pisani, he was born on 28 March 1630. On 8 July 1648 he married Elisabetta Querini Stampalia, from a wealthy family of Santa Maria Formosa."
+   ],
+   [
+    "Representación",
+    "Ceremony",
+    "Por su presencia y dignidad, en 1666 fue elegido para recibir a la infanta Margarita, hija de Felipe IV, en su paso por el Estado veneciano camino de su boda con Leopoldo I.",
+    "Because of his presence and dignity, in 1666 he was chosen to receive the Infanta Margarita, daughter of Philip IV, as she crossed Venetian territory on her way to marry Leopold I."
+   ],
+   [
+    "Dogo",
+    "Doge",
+    "Su caridad, su fortuna y sus parentescos facilitaron su elección, el 25 de febrero de 1694. Murió en Venecia el 5 de julio de 1700. El DBI de su sucesor sitúa la muerte el 7 de julio.",
+    "His charity, wealth and family connections helped his election on 25 February 1694. He died in Venice on 5 July 1700. The DBI entry on his successor places the death on 7 July."
+   ]
+  ],
+  "refs": [
+   "silvestro-valier_(Dizionario-Biografico)",
+   "alvise-mocenigo_res-f8598053-d924-11e0-8aa7-d5ce3506d72e_(Dizionario-Biografico)"
+  ],
+  "notaDoc": [
+   "El DBI de Silvestro Valier fecha su muerte el 5 de julio de 1700; el de Alvise II Mocenigo, el 7 de julio.",
+   "The DBI entry on Silvestro Valier dates his death to 5 July 1700; the entry on Alvise II Mocenigo gives 7 July."
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 98: nacimiento el 28 de marzo de 1630.",
+    "DBI, vol. 98: born on 28 March 1630."
+   ],
+   "death": [
+    "DBI, vol. 98: muerte en Venecia el 5 de julio de 1700.",
+    "DBI, vol. 98: death in Venice on 5 July 1700."
+   ],
+   "father": [
+    "DBI, vol. 98: «Figlio del doge Bertuccio».",
+    "DBI, vol. 98: ‘son of Doge Bertuccio’."
+   ],
+   "government": [
+    "DBI, vol. 98: elección el 25 de febrero de 1694; muerte el 5 de julio de 1700.",
+    "DBI, vol. 98: election on 25 February 1694; death on 5 July 1700."
+   ]
+  }
+ },
+ "ALVISE_MOCENIGO_II_DOGE": {
+  "nombre": "Alvise II Mocenigo",
+  "fam": "Mocenigo",
+  "nac": 1628,
+  "muer": 1709,
+  "desde": 1700,
+  "hasta": 1709,
+  "resumen": "Elegido dogo el 16 de julio de 1700 con 40 votos de 41, gobernó durante la guerra de sucesión española, en la que Venecia mantuvo una neutralidad poco respetada. Murió en Venecia el 6 de mayo de 1709.",
+  "summary": "Elected doge on 16 July 1700 with 40 votes out of 41, he ruled during the War of the Spanish Succession, in which Venice kept a neutrality little respected by the belligerents. He died in Venice on 6 May 1709.",
+  "parts": [
+   [
+    "Familia",
+    "Family",
+    "Nació en Venecia el 3 de enero de 1628, último hijo de Alvise Mocenigo y Adriana Grimani, en el palacio familiar de San Stae. Como todos los varones de su rama llevaba el nombre de Alvise y se distinguía por un número.",
+    "He was born in Venice on 3 January 1628, the youngest child of Alvise Mocenigo and Adriana Grimani, in the family palace at San Stae. Like all the men of his branch he bore the name Alvise and was distinguished by a number."
+   ],
+   [
+    "Elección",
+    "Election",
+    "Tras la muerte de Silvestro Valier, y aunque no era procurador de San Marco, fue elegido el 16 de julio de 1700 en el primer escrutinio, con 40 votos de 41.",
+    "After Silvestro Valier’s death, and although he was not a procurator of San Marco, he was elected on 16 July 1700 at the first ballot, with 40 votes out of 41."
+   ],
+   [
+    "Neutralidad",
+    "Neutrality",
+    "Durante su dogado Venecia proclamó su neutralidad en la guerra de sucesión española, pero los contendientes cruzaron sin trabas su mar y sus territorios. Murió en Venecia el 6 de mayo de 1709.",
+    "During his dogeship Venice proclaimed its neutrality in the War of the Spanish Succession, but the belligerents crossed its sea and territories unhindered. He died in Venice on 6 May 1709."
+   ]
+  ],
+  "refs": [
+   "alvise-mocenigo_res-f8598053-d924-11e0-8aa7-d5ce3506d72e_(Dizionario-Biografico)",
+   "alvise-ii-mocenigo"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 75: nacimiento el 3 de enero de 1628.",
+    "DBI, vol. 75: born on 3 January 1628."
+   ],
+   "death": [
+    "DBI, vol. 75: muerte en Venecia el 6 de mayo de 1709.",
+    "DBI, vol. 75: death in Venice on 6 May 1709."
+   ],
+   "government": [
+    "DBI, vol. 75: elección el 16 de julio de 1700; muerte el 6 de mayo de 1709.",
+    "DBI, vol. 75: election on 16 July 1700; death on 6 May 1709."
+   ]
+  }
+ },
+ "GIOVANNI_CORNER_II_DOGE": {
+  "nombre": "Giovanni II Corner",
+  "fam": "Cornaro",
+  "nac": 1647,
+  "muer": 1722,
+  "desde": 1709,
+  "hasta": 1722,
+  "resumen": "Nieto del dogo Francesco Corner, fue elegido el 22 de mayo de 1709 con 40 votos de 41 como candidato de compromiso. Su dogado de trece años incluyó la pérdida de la Morea y la paz de Passarowitz. Murió el 12 de agosto de 1722.",
+  "summary": "A grandson of Doge Francesco Corner, he was elected on 22 May 1709 with 40 votes out of 41 as a compromise candidate. His thirteen-year dogeship included the loss of the Morea and the Peace of Passarowitz. He died on 12 August 1722.",
+  "parts": [
+   [
+    "Familia",
+    "Family",
+    "Primogénito de Federico Corner, hijo del dogo Francesco, y de Cornelia Contarini, nació en Venecia el 4 de agosto de 1647. En 1667 se casó con Laura Corner, del ramo de San Maurizio.",
+    "The eldest son of Federico Corner, son of Doge Francesco, and Cornelia Contarini, he was born in Venice on 4 August 1647. In 1667 he married Laura Corner, of the San Maurizio branch."
+   ],
+   [
+    "Elección",
+    "Election",
+    "En 1709, a la muerte de Alvise II Mocenigo, fue corrector de la promesa ducal y uno de los cuarenta y un electores. El 22 de mayo fue elegido él mismo, con 40 votos, ante el bloqueo entre los partidos Diedo y Pisani.",
+    "In 1709, on Alvise II Mocenigo’s death, he was a corrector of the ducal oath and one of the forty-one electors. On 22 May he was himself elected, with 40 votes, amid deadlock between the Diedo and Pisani factions."
+   ],
+   [
+    "Dogado",
+    "Dogeship",
+    "Los trece años de su gobierno estuvieron marcados por la pérdida de la Morea y por la paz de Passarowitz. Promovió la restauración de la iglesia de los Tolentini. Murió en Venecia el 12 de agosto de 1722.",
+    "His thirteen years of rule were marked by the loss of the Morea and the Peace of Passarowitz. He promoted the restoration of the church of the Tolentini. He died in Venice on 12 August 1722."
+   ]
+  ],
+  "refs": [
+   "giovanni-corner_res-473daa0a-87eb-11dc-8e9d-0016357eee51_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 29: nacimiento el 4 de agosto de 1647.",
+    "DBI, vol. 29: born on 4 August 1647."
+   ],
+   "death": [
+    "DBI, vol. 29: muerte en Venecia el 12 de agosto de 1722.",
+    "DBI, vol. 29: death in Venice on 12 August 1722."
+   ],
+   "government": [
+    "DBI, vol. 29: elección el 22 de mayo de 1709; muerte el 12 de agosto de 1722.",
+    "DBI, vol. 29: election on 22 May 1709; death on 12 August 1722."
+   ]
+  }
+ },
+ "ALVISE_MOCENIGO_III_DOGE": {
+  "nombre": "Alvise III Mocenigo",
+  "fam": "Mocenigo",
+  "nac": 1662,
+  "muer": 1732,
+  "desde": 1722,
+  "hasta": 1732,
+  "aliases": [
+   "Alvise Sebastiano Mocenigo"
+  ],
+  "resumen": "Proveedor general en Dalmacia y Albania, dirigió la ofensiva contra los turcos en 1717. Fue elegido dogo en 1722, tras la muerte de Giovanni II Corner. Murió en Venecia el 21 de mayo de 1732.",
+  "summary": "Provveditore general in Dalmatia and Albania, he led the offensive against the Turks in 1717. He was elected doge in 1722 after Giovanni II Corner’s death. He died in Venice on 21 May 1732.",
+  "parts": [
+   [
+    "Familia",
+    "Family",
+    "Nació en Venecia el 29 de agosto de 1662, hijo de Alvise Mocenigo, de San Samuele, y de Cecilia Michiel. Era el tercero de ese nombre en su familia y se le distinguía con el añadido de Sebastiano.",
+    "He was born in Venice on 29 August 1662, the son of Alvise Mocenigo, of San Samuele, and Cecilia Michiel. He was the third of that name in his family and was distinguished by the addition Sebastiano."
+   ],
+   [
+    "Dalmacia",
+    "Dalmatia",
+    "Fue proveedor general en Dalmacia y Albania entre 1696 y 1702, vigilando la piratería y los movimientos turcos. Nombrado de nuevo en 1716, en abril de 1717 inició una ofensiva contra los turcos.",
+    "He was provveditore general in Dalmatia and Albania from 1696 to 1702, watching over piracy and Turkish movements. Appointed again in 1716, in April 1717 he launched an offensive against the Turks."
+   ],
+   [
+    "Dogo",
+    "Doge",
+    "Tras la muerte de Giovanni II Corner se impuso a Carlo Ruzzini y Alvise Pisani en la sucesión. Durante su dogado comenzaron el alumbrado público y la pavimentación de la plaza de San Marco. Murió en Venecia el 21 de mayo de 1732.",
+    "After Giovanni II Corner’s death he prevailed over Carlo Ruzzini and Alvise Pisani in the succession. His dogeship saw the start of public street lighting and the paving of Piazza San Marco. He died in Venice on 21 May 1732."
+   ]
+  ],
+  "refs": [
+   "alvise-mocenigo_(Dizionario-Biografico)",
+   "giovanni-corner_res-473daa0a-87eb-11dc-8e9d-0016357eee51_(Dizionario-Biografico)"
+  ],
+  "notaDoc": [
+   "El DBI de Alvise III Mocenigo sitúa la muerte de su predecesor el 12 de agosto de 1720; la voz de Giovanni II Corner da 1722, año que se sigue aquí.",
+   "The DBI entry on Alvise III Mocenigo places his predecessor’s death on 12 August 1720; the entry on Giovanni II Corner gives 1722, the year followed here."
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 75: nacimiento el 29 de agosto de 1662.",
+    "DBI, vol. 75: born on 29 August 1662."
+   ],
+   "death": [
+    "DBI, vol. 75: muerte en Venecia el 21 de mayo de 1732.",
+    "DBI, vol. 75: death in Venice on 21 May 1732."
+   ],
+   "government": [
+    "DBI, vol. 29 (Giovanni II Corner): muerte del predecesor en 1722; DBI, vol. 75: muerte de Mocenigo el 21 de mayo de 1732.",
+    "DBI, vol. 29 (Giovanni II Corner): predecessor’s death in 1722; DBI, vol. 75: Mocenigo’s death on 21 May 1732."
+   ],
+   "governmentSource": 1
+  }
+ },
+ "CARLO_RUZZINI_DOGE": {
+  "nombre": "Carlo Ruzzini",
+  "fam": "Ruzzini",
+  "nac": 1653,
+  "muer": 1735,
+  "desde": 1732,
+  "hasta": 1735,
+  "resumen": "Diplomático de carrera, fue plenipotenciario en el congreso de Karlowitz y sabio del Consejo durante muchos años. Fue elegido dogo el 2 de junio de 1732. Murió el 5 de enero de 1735.",
+  "summary": "A career diplomat, he was a plenipotentiary at the Congress of Karlowitz and a savio del Consiglio for many years. He was elected doge on 2 June 1732. He died on 5 January 1735.",
+  "parts": [
+   [
+    "Familia",
+    "Family",
+    "Nació en Venecia, en la parroquia de San Giobbe, el 11 de noviembre de 1653, hijo de Marco Ruzzini y Caterina Zen. El matrimonio de su hermano Giovanni Antonio le permitió dedicarse por entero a la política.",
+    "He was born in Venice, in the parish of San Giobbe, on 11 November 1653, the son of Marco Ruzzini and Caterina Zen. His brother Giovanni Antonio’s marriage allowed him to devote himself entirely to politics."
+   ],
+   [
+    "Diplomacia",
+    "Diplomacy",
+    "Acompañó a los embajadores venecianos en Francia en 1681 y en Alemania en 1684. Desde diciembre de 1693 fue embajador ante el emperador y, durante esa legación, plenipotenciario en el congreso de Karlowitz.",
+    "He accompanied the Venetian ambassadors in France in 1681 and in Germany in 1684. From December 1693 he was ambassador to the emperor and, during that mission, plenipotentiary at the Congress of Karlowitz."
+   ],
+   [
+    "Dogo",
+    "Doge",
+    "Entre 1723 y 1732 fue sabio del Consejo cada año, hasta que el 2 de junio de 1732 fue elegido dogo. Murió el 5 de enero de 1735.",
+    "Between 1723 and 1732 he served every year as savio del Consiglio, until he was elected doge on 2 June 1732. He died on 5 January 1735."
+   ]
+  ],
+  "refs": [
+   "carlo-ruzzini_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 89: nacimiento el 11 de noviembre de 1653.",
+    "DBI, vol. 89: born on 11 November 1653."
+   ],
+   "death": [
+    "DBI, vol. 89: muerte el 5 de enero de 1735.",
+    "DBI, vol. 89: death on 5 January 1735."
+   ],
+   "government": [
+    "DBI, vol. 89: elección el 2 de junio de 1732; muerte el 5 de enero de 1735.",
+    "DBI, vol. 89: election on 2 June 1732; death on 5 January 1735."
+   ]
+  }
+ },
+ "ALVISE_PISANI_DOGE": {
+  "nombre": "Alvise Pisani",
+  "fam": "Pisani",
+  "nac": 1664,
+  "muer": 1741,
+  "desde": 1735,
+  "hasta": 1741,
+  "resumen": "Miembro de una de las familias más ricas de Venecia y embajador en Francia, fue elegido dogo el 17 de enero de 1735 en el primer escrutinio. Murió de apoplejía el 17 de junio de 1741.",
+  "summary": "From one of the wealthiest families in Venice and an ambassador to France, he was elected doge on 17 January 1735 at the first ballot. He died of a stroke on 17 June 1741.",
+  "parts": [
+   [
+    "Familia",
+    "Family",
+    "Nació en Venecia el 1 de enero de 1664, tercero de seis hermanos, hijo de Giovanni Francesco Pisani y Paolina Contarini, nieta del dogo Carlo Contarini. Su familia construyó la villa de Stra y el palacio de Campo Santo Stefano.",
+    "He was born in Venice on 1 January 1664, the third of six brothers, the son of Giovanni Francesco Pisani and Paolina Contarini, granddaughter of Doge Carlo Contarini. His family built the villa at Stra and the palace on Campo Santo Stefano."
+   ],
+   [
+    "Embajador",
+    "Ambassador",
+    "En 1683 se casó con Elena Badoer, con quien tuvo cuatro hijos. El 28 de mayo de 1698 fue elegido embajador en Francia, la corte más prestigiosa y costosa de Europa.",
+    "In 1683 he married Elena Badoer, with whom he had four sons. On 28 May 1698 he was elected ambassador to France, the most prestigious and costly court in Europe."
+   ],
+   [
+    "Dogo",
+    "Doge",
+    "Fue candidato en 1732, cuando fue elegido Carlo Ruzzini. Su turno llegó el 17 de enero de 1735, sin rivales, en el primer escrutinio. Murió de apoplejía el 17 de junio de 1741, cuando se disponía a ir a Stra.",
+    "He was a candidate in 1732, when Carlo Ruzzini was chosen. His turn came on 17 January 1735, unopposed, at the first ballot. He died of a stroke on 17 June 1741, as he was preparing to go to Stra."
+   ]
+  ],
+  "refs": [
+   "alvise-pisani_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 84: nacimiento el 1 de enero de 1664.",
+    "DBI, vol. 84: born on 1 January 1664."
+   ],
+   "death": [
+    "DBI, vol. 84: muerte el 17 de junio de 1741.",
+    "DBI, vol. 84: death on 17 June 1741."
+   ],
+   "government": [
+    "DBI, vol. 84: elección el 17 de enero de 1735; muerte el 17 de junio de 1741.",
+    "DBI, vol. 84: election on 17 January 1735; death on 17 June 1741."
+   ]
+  }
+ },
+ "PIETRO_GRIMANI_DOGE": {
+  "nombre": "Pietro Grimani",
+  "fam": "Grimani",
+  "nac": 1677,
+  "muer": 1752,
+  "desde": 1741,
+  "hasta": 1752,
+  "resumen": "Embajador en Inglaterra y sabio del Consejo durante muchos años, fue elegido dogo el 30 de junio de 1741 en el primer escrutinio. Mantuvo a Venecia neutral en la guerra de sucesión austríaca. Murió el 7 de marzo de 1752.",
+  "summary": "Ambassador to England and a long-serving savio del Consiglio, he was elected doge on 30 June 1741 at the first ballot. He kept Venice neutral in the War of the Austrian Succession. He died on 7 March 1752.",
+  "parts": [
+   [
+    "Familia",
+    "Family",
+    "Nació en Venecia el 5 de octubre de 1677, en el palacio de San Polo, segundo hijo de Pietro Grimani y Caterina Morosini. Su familia, apodada «dall’albero d’oro», era rica y destinó al primogénito al matrimonio.",
+    "He was born in Venice on 5 October 1677, in the palace at San Polo, the second son of Pietro Grimani and Caterina Morosini. His family, nicknamed ‘dall’albero d’oro’, was rich and reserved marriage for the eldest son."
+   ],
+   [
+    "Inglaterra",
+    "England",
+    "El 23 de enero de 1710 fue elegido embajador en la corte de Inglaterra, en los años de neutralidad veneciana en la guerra de sucesión española. Después fue sabio del Consejo cada año hasta su elección.",
+    "On 23 January 1710 he was elected ambassador to the court of England, during the years of Venetian neutrality in the War of the Spanish Succession. He then served every year as savio del Consiglio until his election."
+   ],
+   [
+    "Dogo",
+    "Doge",
+    "Fue elegido el 30 de junio de 1741 en el primer escrutinio. Durante su dogado la república se mantuvo neutral en la guerra de sucesión austríaca, pero no pudo impedir la supresión del patriarcado de Aquilea. Murió el 7 de marzo de 1752.",
+    "He was elected on 30 June 1741 at the first ballot. During his dogeship the republic remained neutral in the War of the Austrian Succession, but could not prevent the suppression of the patriarchate of Aquileia. He died on 7 March 1752."
+   ]
+  ],
+  "refs": [
+   "pietro-grimani_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 59: nacimiento el 5 de octubre de 1677.",
+    "DBI, vol. 59: born on 5 October 1677."
+   ],
+   "death": [
+    "DBI, vol. 59: muerte en Venecia el 7 de marzo de 1752.",
+    "DBI, vol. 59: death in Venice on 7 March 1752."
+   ],
+   "government": [
+    "DBI, vol. 59: elección el 30 de junio de 1741; muerte el 7 de marzo de 1752.",
+    "DBI, vol. 59: election on 30 June 1741; death on 7 March 1752."
+   ]
+  }
+ },
+ "FRANCESCO_LOREDAN_DOGE": {
+  "nombre": "Francesco Loredan",
+  "fam": "Loredan",
+  "nac": 1687,
+  "muer": 1762,
+  "desde": 1752,
+  "hasta": 1762,
+  "resumen": "Apoyado por el grupo conservador de Marco Foscarini y por la riqueza familiar, fue elegido dogo el 18 de marzo de 1752 frente a Giovanni Emo. Su mala salud limitó su papel político. Murió en 1762.",
+  "summary": "Backed by Marco Foscarini’s conservative faction and his family’s wealth, he was elected doge on 18 March 1752, defeating Giovanni Emo. Poor health limited his political role. He died in 1762.",
+  "parts": [
+   [
+    "Familia",
+    "Family",
+    "Nació en Venecia el 9 de febrero de 1687, hijo de Andrea Loredan, del ramo de San Vidal, y de Caterina Grimani. Nunca se casó. Su familia ya había dado dos dogos a Venecia.",
+    "He was born in Venice on 9 February 1687, the son of Andrea Loredan, of the San Vidal branch, and Caterina Grimani. He never married. His family had already given Venice two doges."
+   ],
+   [
+    "Elección",
+    "Election",
+    "El grupo conservador y prorromano dirigido por Marco Foscarini, junto con la riqueza de la familia, lo llevó al dogado frente al jefe del partido contrario, Giovanni Emo. Fue elegido el 18 de marzo de 1752 y coronado el 6 de abril.",
+    "The conservative, pro-Roman group led by Marco Foscarini, together with his family’s wealth, carried him to the dogeship against the head of the opposing party, Giovanni Emo. He was elected on 18 March 1752 and crowned on 6 April."
+   ],
+   [
+    "Un dogo enfermo",
+    "An ailing doge",
+    "Gastó grandes sumas en el dogado y dejó deudas. Su salud fue precaria al menos desde 1755, y no pudo intervenir en la crisis de 1761–1762 abierta por Angelo Querini contra el Consejo de los Diez. Murió en 1762.",
+    "He spent large sums on the dogeship and left debts. His health was precarious from at least 1755, and he could not play a part in the 1761–1762 crisis opened by Angelo Querini against the Council of Ten. He died in 1762."
+   ]
+  ],
+  "refs": [
+   "francesco-loredan_(Dizionario-Biografico)",
+   "marco-foscarini_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 65: nacimiento el 9 de febrero de 1687.",
+    "DBI, vol. 65: born on 9 February 1687."
+   ],
+   "death": [
+    "DBI, vol. 49 (Marco Foscarini): elegido sucesor el 31 de mayo de 1762.",
+    "DBI, vol. 49 (Marco Foscarini): his successor elected on 31 May 1762."
+   ],
+   "deathSource": 1,
+   "government": [
+    "DBI, vol. 65: elección el 18 de marzo de 1752; muerte en 1762.",
+    "DBI, vol. 65: election on 18 March 1752; death in 1762."
+   ]
+  }
+ },
+ "MARCO_FOSCARINI_DOGE": {
+  "nombre": "Marco Foscarini",
+  "fam": "Foscarini",
+  "nac": 1696,
+  "muer": 1763,
+  "desde": 1762,
+  "hasta": 1763,
+  "resumen": "Historiador oficial de la república y autor de Della letteratura veneziana, dirigió durante décadas el grupo conservador del patriciado. Fue elegido dogo el 31 de mayo de 1762 y murió el 31 de marzo de 1763.",
+  "summary": "Official historian of the republic and author of Della letteratura veneziana, he led the conservative faction of the patriciate for decades. He was elected doge on 31 May 1762 and died on 31 March 1763.",
+  "parts": [
+   [
+    "Origen",
+    "Origins",
+    "Nació en Venecia el 4 de febrero de 1696, hijo de Nicolò Foscarini, del ramo de San Stae, y de Eleonora Loredan. El DBI corrige el año 1695 que dan algunos biógrafos, por la diferencia del calendario veneciano.",
+    "He was born in Venice on 4 February 1696, the son of Nicolò Foscarini, of the San Stae branch, and Eleonora Loredan. The DBI corrects the year 1695 given by some biographers, which arises from the Venetian calendar."
+   ],
+   [
+    "Historiador",
+    "Historian",
+    "En 1735 el Consejo de los Diez le confió el cargo de historiador público. Reunió libros y códices para su obra sobre la literatura veneciana, publicada después como Della letteratura veneziana.",
+    "In 1735 the Council of Ten appointed him public historian. He collected books and manuscripts for his work on Venetian literature, later published as Della letteratura veneziana."
+   ],
+   [
+    "Dogo",
+    "Doge",
+    "Dirigió la política veneciana desde comienzos de la década de 1740, salvo en 1750–1751. Fue elegido dogo el 31 de mayo de 1762 con una votación casi plebiscitaria. Enfermo desde el verano, murió en Venecia el 31 de marzo de 1763.",
+    "He led Venetian politics from the early 1740s, except in 1750–1751. He was elected doge on 31 May 1762 by an almost unanimous vote. Ill from the summer, he died in Venice on 31 March 1763."
+   ]
+  ],
+  "refs": [
+   "marco-foscarini_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 49: nacimiento el 4 de febrero de 1696, y no en 1695.",
+    "DBI, vol. 49: born on 4 February 1696, not 1695."
+   ],
+   "death": [
+    "DBI, vol. 49: muerte en Venecia el 31 de marzo de 1763.",
+    "DBI, vol. 49: death in Venice on 31 March 1763."
+   ],
+   "government": [
+    "DBI, vol. 49: elección el 31 de mayo de 1762; muerte el 31 de marzo de 1763.",
+    "DBI, vol. 49: election on 31 May 1762; death on 31 March 1763."
+   ]
+  }
+ },
+ "ALVISE_MOCENIGO_IV_DOGE": {
+  "nombre": "Alvise IV Mocenigo",
+  "fam": "Mocenigo",
+  "nac": 1701,
+  "muer": 1778,
+  "desde": 1763,
+  "hasta": 1778,
+  "aliases": [
+   "Alvise Giovanni Mocenigo"
+  ],
+  "resumen": "Embajador en Roma y Nápoles, fue elegido dogo el 19 de abril de 1763, el séptimo y último de su familia. Su gobierno se enfrentó a Clemente XIII por los bienes eclesiásticos y firmó tratados comerciales con el norte de África. Murió el 31 de diciembre de 1778.",
+  "summary": "An ambassador to Rome and Naples, he was elected doge on 19 April 1763, the seventh and last of his family. His government clashed with Clement XIII over Church property and signed trade treaties with North Africa. He died on 31 December 1778.",
+  "parts": [
+   [
+    "Familia",
+    "Family",
+    "Nació en Venecia el 19 de mayo de 1701, último hijo de Alvise Mocenigo, del ramo de San Stae, y de Paolina Badoer. En familia se le llamaba Giovanni para distinguirlo de sus hermanos. Se casó con Pisana Corner.",
+    "He was born in Venice on 19 May 1701, the youngest son of Alvise Mocenigo, of the San Stae branch, and Paolina Badoer. At home he was called Giovanni to distinguish him from his brothers. He married Pisana Corner."
+   ],
+   [
+    "Embajador",
+    "Ambassador",
+    "Fue embajador ante Clemente XII en Roma hasta 1737 y, en 1736, procurador de San Marco. En 1759 fue elegido embajador extraordinario en Nápoles con ocasión de la subida al trono de Fernando de Borbón.",
+    "He was ambassador to Clement XII in Rome until 1737 and, in 1736, became procurator of San Marco. In 1759 he was elected ambassador extraordinary to Naples on the accession of Ferdinand of Bourbon."
+   ],
+   [
+    "Dogo",
+    "Doge",
+    "Fue elegido el 19 de abril de 1763. La Treccani destaca el choque con Clemente XIII por los bienes eclesiásticos y los tratados con Trípoli, Túnez, Marruecos y Argel. Murió en Venecia el 31 de diciembre de 1778.",
+    "He was elected on 19 April 1763. Treccani highlights the clash with Clement XIII over Church property and the treaties with Tripoli, Tunis, Morocco and Algiers. He died in Venice on 31 December 1778."
+   ]
+  ],
+  "refs": [
+   "alvise-mocenigo_res-f8891be5-d924-11e0-8aa7-d5ce3506d72e_(Dizionario-Biografico)",
+   "alvise-iv-mocenigo"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 75: nacimiento el 19 de mayo de 1701.",
+    "DBI, vol. 75: born on 19 May 1701."
+   ],
+   "death": [
+    "DBI, vol. 75: muerte en Venecia el 31 de diciembre de 1778.",
+    "DBI, vol. 75: death in Venice on 31 December 1778."
+   ],
+   "government": [
+    "DBI, vol. 75: elección el 19 de abril de 1763; muerte el 31 de diciembre de 1778.",
+    "DBI, vol. 75: election on 19 April 1763; death on 31 December 1778."
+   ]
+  }
+ },
+ "PAOLO_RENIER_DOGE": {
+  "nombre": "Paolo Renier",
+  "fam": "Renier",
+  "nac": 1710,
+  "muer": 1789,
+  "desde": 1779,
+  "hasta": 1789,
+  "resumen": "Embajador en Viena y bailo en Constantinopla, fue elegido dogo el 14 de enero de 1779. Fue el penúltimo dogo de Venecia. Murió el 14 de febrero de 1789.",
+  "summary": "Ambassador in Vienna and bailo in Constantinople, he was elected doge on 14 January 1779. He was the penultimate doge of Venice. He died on 14 February 1789.",
+  "parts": [
+   [
+    "Familia",
+    "Family",
+    "Nació en Venecia el 21 de noviembre de 1710, en el palacio familiar de San Stae, hijo de Andrea Renier y de Elisabetta Morosini. En 1733 se casó con Giustina Donà, madre de sus dos hijos, Andrea y Leonardo.",
+    "He was born in Venice on 21 November 1710, in the family palace at San Stae, the son of Andrea Renier and Elisabetta Morosini. In 1733 he married Giustina Donà, mother of his two sons, Andrea and Leonardo."
+   ],
+   [
+    "Viena y Constantinopla",
+    "Vienna and Constantinople",
+    "Llegó a Viena como embajador en septiembre de 1765, cuando murió el emperador Francisco I. En 1769 fue designado bailo en Constantinopla y llegó a Pera en julio de 1771.",
+    "He reached Vienna as ambassador in September 1765, as Emperor Francis I died. In 1769 he was appointed bailo in Constantinople and arrived at Pera in July 1771."
+   ],
+   [
+    "Dogo",
+    "Doge",
+    "En 1776 se casó en secreto con Giovanna Margherita Dalmet. Fue elegido dogo el 14 de enero de 1779. Murió el 14 de febrero de 1789 de una fiebre reumática, tras treinta y siete días de enfermedad.",
+    "In 1776 he secretly married Giovanna Margherita Dalmet. He was elected doge on 14 January 1779. He died on 14 February 1789 of rheumatic fever, after thirty-seven days of illness."
+   ]
+  ],
+  "refs": [
+   "paolo-renier_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 86: nacimiento el 21 de noviembre de 1710.",
+    "DBI, vol. 86: born on 21 November 1710."
+   ],
+   "death": [
+    "DBI, vol. 86: muerte el 14 de febrero de 1789.",
+    "DBI, vol. 86: death on 14 February 1789."
+   ],
+   "government": [
+    "DBI, vol. 86: elección el 14 de enero de 1779; muerte el 14 de febrero de 1789.",
+    "DBI, vol. 86: election on 14 January 1779; death on 14 February 1789."
+   ]
+  }
+ },
+ "LODOVICO_MANIN_DOGE": {
+  "nombre": "Lodovico Manin",
+  "fam": "Manin",
+  "nac": 1726,
+  "muer": 1802,
+  "desde": 1789,
+  "hasta": 1797,
+  "aliases": [
+   "Ludovico Manin",
+   "Lodovico Giovanni Manin"
+  ],
+  "resumen": "Último dogo de Venecia, fue elegido en 1789. Ante el avance de Bonaparte, el Gran Consejo abdicó el 12 de mayo de 1797 y el poder pasó a una Municipalidad provisional. Manin se negó a participar en los nuevos gobiernos y murió en 1802.",
+  "summary": "The last doge of Venice, he was elected in 1789. Facing Bonaparte’s advance, the Great Council abdicated on 12 May 1797 and power passed to a provisional Municipality. Manin refused to take part in any new government and died in 1802.",
+  "parts": [
+   [
+    "Una familia nueva",
+    "A new family",
+    "Primogénito de Lodovico Alvise Manin y de Maria Basadonna, nació en Venecia el 23 de junio de 1726. Los Manin habían entrado en el patriciado veneciano en 1651 pagando 100.000 ducados. En 1748 se casó con Elisabetta Grimani.",
+    "The eldest son of Lodovico Alvise Manin and Maria Basadonna, he was born in Venice on 23 June 1726. The Manin had entered the Venetian patriciate in 1651 by paying 100,000 ducats. In 1748 he married Elisabetta Grimani."
+   ],
+   [
+    "Dogo",
+    "Doge",
+    "Su fortuna y prudencia lo convirtieron en candidato ideal. Fue elegido en 1789, en el primer escrutinio, con 28 votos. Intentó afrontar la crisis económica y las carestías de 1793–1794, desanimado por la muerte de su esposa en 1792.",
+    "His wealth and prudence made him an ideal candidate. He was elected in 1789 at the first ballot with 28 votes. He tried to deal with the economic crisis and the shortages of 1793–1794, disheartened by his wife’s death in 1792."
+   ],
+   [
+    "El fin de la república",
+    "The end of the republic",
+    "Tras la abdicación del Gran Consejo, el 12 de mayo de 1797, permaneció en el palacio ducal hasta el día 15 para asegurar la transición a la Municipalidad provisional. Rechazó cualquier cargo posterior, escribió sus memorias y murió en Venecia el 24 de octubre de 1802.",
+    "After the Great Council’s abdication on 12 May 1797 he stayed in the ducal palace until the 15th to ensure the transition to the provisional Municipality. He refused any later office, wrote his memoirs and died in Venice on 24 October 1802."
+   ]
+  ],
+  "refs": [
+   "lodovico-giovanni-manin_(Dizionario-Biografico)"
+  ],
+  "loc": {
+   "birth": [
+    "DBI, vol. 69: nacimiento el 23 de junio de 1726.",
+    "DBI, vol. 69: born on 23 June 1726."
+   ],
+   "death": [
+    "DBI, vol. 69: muerte en Venecia el 24 de octubre de 1802.",
+    "DBI, vol. 69: death in Venice on 24 October 1802."
+   ],
+   "government": [
+    "DBI, vol. 69: elección en 1789 en el primer escrutinio; abdicación del Gran Consejo el 12 de mayo de 1797.",
+    "DBI, vol. 69: election in 1789 at the first ballot; abdication of the Great Council on 12 May 1797."
+   ]
+  }
+ }
+}

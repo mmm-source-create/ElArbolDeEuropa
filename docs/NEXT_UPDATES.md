@@ -1,12 +1,14 @@
 # Próximas actualizaciones / Upcoming updates
 
-## 6.4.1 · Gobernantes que faltan / Missing rulers
+## Completado en 6.4.1 / Completed in 6.4.1
 
-- Venecia: unos 66 dogos sin ficha (1205–1288, 1311–1399 y 1605–1797), con ficha bilingüe completa y fuentes comprobadas.
-- Brandeburgo antes de 1415: margraves ascanios (hasta 1320), Wittelsbach (1323–1373) y Luxemburgo (1373–1415).
-- Con esos mandatos, la regla de color por dueño de 6.3.9 queda solo como red de seguridad.
+[6.4.1](releases/6.4.1.md) incorpora 51 dogos y 16 margraves con fichas bilingües completas, 23 historias familiares, 60 imágenes y 214 revisiones concretas. Siete gobernantes existentes reciben sus mandatos de Brandeburgo. El cálculo inicial de unos 66 dogos incluía fichas que ya existían: se añaden 51 personas sin duplicarlas.
 
-6.4.1 will add about 66 Venetian doges and the Brandenburg margraves before 1415 with full bilingual records and checked sources; the 6.3.9 owner-colour rule then remains only as a safety net.
+Release 6.4.1 adds 51 doges and 16 margraves with complete bilingual profiles, 23 family histories, 60 images and 214 individual claim reviews. Seven existing rulers gain their Brandenburg mandates. The original estimate of about 66 doges included existing profiles; 51 are added without duplication.
+
+Pendiente de investigación específica: el ejercicio del gobierno de Juan III y Otón VII ascanios, los ámbitos personales de las Lusacias durante los repartos y las siete efigies no localizadas que enumera la revisión de la entrega.
+
+Further research: the exercise of government by the Ascanian John III and Otto VII, individual Lusatian scopes during the partitions, and the seven unidentified likenesses listed in the release review.
 
 ## Investigación tras 6.3.8 / Research after 6.3.8
 

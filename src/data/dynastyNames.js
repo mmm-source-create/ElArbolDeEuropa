@@ -1,6 +1,7 @@
 // Historical names and existing Atlas links keep resolving after a more
 // precise house name is adopted. This module has no display dependencies.
 export const DINASTIA_ALIASES = Object.freeze({
+  'Corner':'Cornaro',
   'Capeto-Évreux':'Évreux',
   'Montfort':'Montfort-Bretaña',
   'Monfort':'Montfort-Bretaña',

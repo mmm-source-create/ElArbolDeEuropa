@@ -1,0 +1,1299 @@
+{
+ "sources": {
+  "FMG": {
+   "titulo": "Foundation for Medieval Genealogy · Medieval Lands · Brandenburg",
+   "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm"
+  },
+  "OTTO2": {
+   "titulo": "Deutsche Biographie · Otto II., Markgraf von Brandenburg (ficha)",
+   "url": "https://www.deutsche-biographie.de/gnd138457735.html"
+  },
+  "ALB2": {
+   "titulo": "Deutsche Biographie · Albrecht II., Markgraf von Brandenburg (NDB/ADB)",
+   "url": "https://www.deutsche-biographie.de/gnd138733422.html"
+  },
+  "JOH1": {
+   "titulo": "Deutsche Biographie · Johann I., Markgraf von Brandenburg (NDB/ADB)",
+   "url": "https://www.deutsche-biographie.de/gnd102574472.html"
+  },
+  "OTTO3": {
+   "titulo": "Deutsche Biographie · Otto III., Markgraf von Brandenburg (NDB/ADB)",
+   "url": "https://www.deutsche-biographie.de/gnd138457794.html"
+  },
+  "JOH2": {
+   "titulo": "Deutsche Biographie · Johann II., Markgraf von Brandenburg (ficha)",
+   "url": "https://www.deutsche-biographie.de/gnd138772444.html"
+  },
+  "OTTO4": {
+   "titulo": "Deutsche Biographie · Otto IV. mit dem Pfeil, Markgraf von Brandenburg (NDB/ADB)",
+   "url": "https://www.deutsche-biographie.de/gnd101237189.html"
+  },
+  "KONR": {
+   "titulo": "Deutsche Biographie · Konrad I., Markgraf von Brandenburg (ficha)",
+   "url": "https://www.deutsche-biographie.de/gnd138775249.html"
+  },
+  "OTTO5": {
+   "titulo": "Deutsche Biographie · Otto V., Markgraf von Brandenburg (ADB)",
+   "url": "https://www.deutsche-biographie.de/gnd142734349.html"
+  },
+  "ALB3": {
+   "titulo": "Deutsche Biographie · Albrecht III., Markgraf von Brandenburg (ficha)",
+   "url": "https://www.deutsche-biographie.de/gnd13873349X.html"
+  },
+  "HERM": {
+   "titulo": "Deutsche Biographie · Hermann, Markgraf von Brandenburg (NDB/ADB)",
+   "url": "https://www.deutsche-biographie.de/gnd138771421.html"
+  },
+  "WALD": {
+   "titulo": "Deutsche Biographie · Waldemar, Markgraf von Brandenburg (NDB/ADB)",
+   "url": "https://www.deutsche-biographie.de/gnd118907425.html"
+  },
+  "JOH5": {
+   "titulo": "Deutsche Biographie · Johann V., Markgraf von Brandenburg (ficha)",
+   "url": "https://www.deutsche-biographie.de/gnd13629300X.html"
+  },
+  "HEIN1": {
+   "titulo": "Deutsche Biographie · Heinrich I. ohne Land, Markgraf von Brandenburg (NDB/ADB)",
+   "url": "https://www.deutsche-biographie.de/gnd138743673.html"
+  },
+  "HEIN2": {
+   "titulo": "Deutsche Biographie · Heinrich II. das Kind, Markgraf von Brandenburg (NDB)",
+   "url": "https://www.deutsche-biographie.de/gnd137318529.html"
+  },
+  "LUD1": {
+   "titulo": "Deutsche Biographie · Ludwig der Brandenburger (NDB/ADB)",
+   "url": "https://www.deutsche-biographie.de/gnd118574876.html"
+  },
+  "LUD2": {
+   "titulo": "Deutsche Biographie · Ludwig der Römer (NDB/ADB)",
+   "url": "https://www.deutsche-biographie.de/gnd102507597.html"
+  },
+  "OTTOW": {
+   "titulo": "Deutsche Biographie · Otto V. der Faule (NDB/ADB)",
+   "url": "https://www.deutsche-biographie.de/gnd124868878.html"
+  },
+  "WENZ": {
+   "titulo": "Deutsche Biographie · Wenzel (NDB/ADB)",
+   "url": "https://www.deutsche-biographie.de/gnd118631349.html"
+  },
+  "SIGM": {
+   "titulo": "Deutsche Biographie · Sigismund (NDB/ADB)",
+   "url": "https://www.deutsche-biographie.de/gnd118614185.html"
+  },
+  "JOBST": {
+   "titulo": "Deutsche Biographie · Jost von Mähren (NDB/ADB)",
+   "url": "https://www.deutsche-biographie.de/gnd12930963X.html"
+  },
+  "KARL": {
+   "titulo": "Deutsche Biographie · Karl IV. (NDB/ADB)",
+   "url": "https://www.deutsche-biographie.de/gnd118560085.html"
+  },
+  "OTTO6DATES": {
+   "titulo": "Detlev Schwennicke · Europäische Stammtafeln I.1, p. 580, transcripción en Genealogie Mittelalter",
+   "url": "https://www.manfred-hiebl.de/genealogie-mittelalter/askanier_2/otto_6_markgraf_von_brandenburg_1303_askanier/otto_6_der_kleine_markgraf_von_brandenburg_%2B_1303.html"
+  }
+ },
+ "notes": {
+  "SHARED": [
+   "Gobierno compartido con otros margraves de la Casa de Ascania.",
+   "Rule shared with other margraves of the House of Ascania."
+  ],
+  "OTTO6": [
+   "Gobierno compartido con sus hermanos; tras enviudar, hacia 1286, ingresó en el Temple y después en el monasterio de Lehnin.",
+   "Rule shared with his brothers; after his wife’s death, around 1286, he joined the Templars and later the monastery of Lehnin."
+  ],
+  "JOH5": [
+   "Menor de edad, bajo la tutela de su primo Valdemar, que gobernaba la marca.",
+   "A minor under the guardianship of his cousin Waldemar, who governed the march."
+  ],
+  "HEIN1": [
+   "Mencionado como corregente de la marca desde 1294; su dominio propio fue la marca de Landsberg.",
+   "Named as co-ruler of the march from 1294; his own domain was the march of Landsberg."
+  ],
+  "HEIN2": [
+   "Designado sucesor por Valdemar, no obtuvo reconocimiento general ni la investidura de la marca.",
+   "Designated heir by Waldemar, he gained neither general recognition nor investiture with the march."
+  ],
+  "OTTOW": [
+   "Menor de edad hasta 1360; la marca la gobernó en nombre de ambos su hermano Luis el Romano.",
+   "A minor until 1360; the march was governed on behalf of both by his brother Louis the Roman."
+  ],
+  "KARL": [
+   "Regencia de la marca, adquirida en Fürstenwalde en 1373, en nombre de su hijo Wenceslao.",
+   "Regency of the march, acquired at Fürstenwalde in 1373, on behalf of his son Wenceslaus."
+  ],
+  "JOBST": [
+   "Recibió la marca en prenda de Segismundo en 1388; investidura definitiva en 1397.",
+   "He received the march in pledge from Sigismund in 1388; definitive investiture in 1397."
+  ],
+  "SIGM2": [
+   "Recuperada a la muerte de Jobst; desde 1411 la administró Federico de Hohenzollern.",
+   "Recovered on Jobst’s death; from 1411 it was administered by Frederick of Hohenzollern."
+  ]
+ },
+ "people": {
+  "OTTO2BRAND": {
+   "nombre": "Otón II de Brandeburgo",
+   "name": "Otto II of Brandenburg",
+   "muer": 1205,
+   "gob": [
+    [
+     1184,
+     1205,
+     "efectivo",
+     null
+    ]
+   ],
+   "resumen": "Hijo mayor del margrave Otón I, gobernó Brandeburgo desde 1184. Se enfrentó a su medio hermano Alberto, al que llegó a encarcelar. Murió sin hijos en 1205 y Alberto le sucedió.",
+   "summary": "The eldest son of Margrave Otto I, he ruled Brandenburg from 1184. He clashed with his half-brother Albert, whom he imprisoned. He died childless in 1205 and Albert succeeded him.",
+   "parts": [
+    [
+     "Hijo de Otón I",
+     "Son of Otto I",
+     "La Cronica Principum Saxonie nombra a Otón, Enrique y Alberto como hijos de Otón I, hijo de Alberto el Oso. Una carta de 1170 menciona a Otón y a su hermano Enrique junto a su madre, Judit.",
+     "The Cronica Principum Saxonie names Otto, Henry and Albert as the sons of Otto I, son of Albert the Bear. A charter of 1170 mentions Otto and his brother Henry with their mother, Judith."
+    ],
+    [
+     "Margrave",
+     "Margrave",
+     "Sucedió a su padre en 1184. En 1187, con su hermano Enrique de Gardelegen, hizo una donación a la iglesia de Brandeburgo, y en 1197 otra al cabildo catedralicio.",
+     "He succeeded his father in 1184. In 1187, with his brother Henry of Gardelegen, he made a donation to the church of Brandenburg, and in 1197 another to the cathedral chapter."
+    ],
+    [
+     "Conflicto y sucesión",
+     "Conflict and succession",
+     "Según la NDB, su medio hermano menor Alberto solo logró imponer sus derechos de heredero tras graves enfrentamientos que incluyeron su captura y encarcelamiento. Otón murió sin hijos el 4 de julio de 1205 y fue enterrado en Lehnin; Alberto le sucedió.",
+     "According to the NDB, his younger half-brother Albert only secured his rights as heir after serious conflicts that included his capture and imprisonment. Otto died childless on 4 July 1205 and was buried at Lehnin; Albert succeeded him."
+    ]
+   ],
+   "refs": [
+    "FMG",
+    "OTTO2",
+    "ALB2"
+   ],
+   "loc": {
+    "death": [
+     0,
+     "Medieval Lands, capítulo 3: «-4 Jul 1205, bur Kloster Lehnin».",
+     "Medieval Lands, chapter 3: ‘d. 4 July 1205, buried at Lehnin’."
+    ],
+    "government": [
+     0,
+     "Medieval Lands, capítulo 3: sucesión del padre en 1184 como Otón II; NDB (Alberto II): sucesión de Alberto en 1205.",
+     "Medieval Lands, chapter 3: succeeded his father in 1184 as Otto II; NDB (Albert II): Albert’s succession in 1205."
+    ]
+   }
+  },
+  "ALB2BRAND": {
+   "nombre": "Alberto II de Brandeburgo",
+   "name": "Albert II of Brandenburg",
+   "nac": 1174,
+   "nacAprox": true,
+   "muer": 1220,
+   "gob": [
+    [
+     1205,
+     1220,
+     "efectivo",
+     null
+    ]
+   ],
+   "resumen": "Hijo de Otón I y de su segunda esposa, Adelaida, sucedió a su medio hermano Otón II en 1205. En la guerra civil del Imperio apoyó a Felipe de Suabia y luego a Otón IV. Murió en 1220, dejando dos hijos menores.",
+   "summary": "The son of Otto I and his second wife, Adelaide, he succeeded his half-brother Otto II in 1205. In the Empire’s civil war he backed Philip of Swabia and then Otto IV. He died in 1220, leaving two young sons.",
+   "parts": [
+    [
+     "Heredero disputado",
+     "A disputed heir",
+     "La NDB sitúa su nacimiento entre 1171 y 1177. Menor de edad a la muerte de su padre, solo impuso sus derechos tras enfrentarse a Otón II, que lo hizo encarcelar. Sucedió a su medio hermano en 1205 y en agosto de ese año se casó con Matilde, hija del margrave Conrado de Lusacia.",
+     "The NDB places his birth between 1171 and 1177. A minor when his father died, he only secured his rights after a conflict with Otto II, who had him imprisoned. He succeeded his half-brother in 1205 and in August that year married Matilda, daughter of Margrave Conrad of Lusatia."
+    ],
+    [
+     "Staufer y güelfos",
+     "Staufer and Welfs",
+     "En la disputa por el trono apoyó al rey Felipe hasta su muerte en 1208 y después se pasó a Otón IV, a quien fue fiel hasta 1217. La enemistad con Dinamarca lo unía a Otón y su política se dirigió sobre todo a Pomerania.",
+     "In the struggle for the throne he supported King Philip until his death in 1208 and then went over to Otto IV, to whom he stayed loyal until 1217. Hostility to Denmark bound him to Otto, and his policy was aimed mainly at Pomerania."
+    ],
+    [
+     "Legado",
+     "Legacy",
+     "Sus empresas exteriores acabaron sin éxito, pero la NDB considera que aseguró el dominio de su casa en Brandeburgo. Murió el 25 de febrero de 1220 y fue enterrado en Lehnin. Le sucedieron sus hijos Juan I y Otón III.",
+     "His foreign ventures ended without success, but the NDB considers that he secured his house’s rule in Brandenburg. He died on 25 February 1220 and was buried at Lehnin. His sons John I and Otto III succeeded him."
+    ]
+   ],
+   "refs": [
+    "ALB2",
+    "FMG"
+   ],
+   "loc": {
+    "birth": [
+     0,
+     "NDB 1 (1953): nacimiento «zwischen 1171 und 1177»; se registra un año aproximado.",
+     "NDB 1 (1953): born ‘between 1171 and 1177’; an approximate year is recorded."
+    ],
+    "death": [
+     0,
+     "NDB 1: «† 25.2.1220, begraben in Lehnin».",
+     "NDB 1: ‘d. 25 Feb 1220, buried at Lehnin’."
+    ],
+    "government": [
+     0,
+     "NDB 1: sucesión de Otón II en 1205; muerte en 1220.",
+     "NDB 1: succession to Otto II in 1205; death in 1220."
+    ]
+   },
+   "notaDoc": [
+    "Nació entre 1171 y 1177; 1174 es una referencia aproximada dentro de ese intervalo.",
+    "He was born between 1171 and 1177; 1174 is an approximate reference within that range."
+   ]
+  },
+  "JUAN1BRAND": {
+   "nombre": "Juan I de Brandeburgo",
+   "name": "John I of Brandenburg",
+   "nac": 1213,
+   "nacAprox": true,
+   "muer": 1266,
+   "padre": "ALB2BRAND",
+   "gob": [
+    [
+     1220,
+     1266,
+     "corregente",
+     "SHARED"
+    ]
+   ],
+   "resumen": "Hijo de Alberto II, gobernó Brandeburgo durante unos cuarenta años junto con su hermano Otón III. Los dos ampliaron la marca hacia el Oder y fundaron o dotaron numerosas ciudades, entre ellas Berlín y Fráncfort del Oder. Murió en 1266.",
+   "summary": "The son of Albert II, he ruled Brandenburg for some forty years together with his brother Otto III. The two extended the march towards the Oder and founded or endowed many towns, among them Berlin and Frankfurt an der Oder. He died in 1266.",
+   "parts": [
+    [
+     "Regencia",
+     "Regency",
+     "Al morir su padre en 1220 era menor de edad. Su madre, Matilde, compró la tutela al arzobispo de Magdeburgo y gobernó con Enrique I de Anhalt. Según la NDB, Juan gobernó desde su mayoría de edad, hacia 1225, junto con su hermano Otón.",
+     "He was a minor when his father died in 1220. His mother, Matilda, bought the guardianship from the archbishop of Magdeburg and governed with Henry I of Anhalt. According to the NDB, John ruled from his coming of age, around 1225, together with his brother Otto."
+    ],
+    [
+     "Expansión",
+     "Expansion",
+     "En 1231 los hermanos recibieron en Rávena la investidura imperial y el reconocimiento de su soberanía feudal sobre Pomerania. Adquirieron Stargard, la Uckermark, el este del Teltow y la mitad de Lebus. Casi todas las ciudades de la zona, incluida Berlín, les deben su fundación o sus privilegios.",
+     "In 1231 the brothers received imperial investiture at Ravenna and recognition of their feudal overlordship of Pomerania. They acquired Stargard, the Uckermark, the eastern Teltow and half of Lebus. Almost all the towns of the region, Berlin included, owe them their foundation or privileges."
+    ],
+    [
+     "La línea johannina",
+     "The Johannine line",
+     "Se casó con Sofía, hija de Valdemar II de Dinamarca, y después con Juta de Sajonia. En 1258 la marca se repartió entre los hermanos y Juan fundó la línea johannina. Murió en 1266 y fue enterrado en Chorin; le sucedieron sus hijos Juan II, Otón IV y Conrado.",
+     "He married Sophia, daughter of Valdemar II of Denmark, and then Jutta of Saxony. In 1258 the march was divided between the brothers, and John founded the Johannine line. He died in 1266 and was buried at Chorin; his sons John II, Otto IV and Conrad succeeded him."
+    ]
+   ],
+   "refs": [
+    "JOH1",
+    "FMG"
+   ],
+   "loc": {
+    "birth": [
+     0,
+     "NDB 10 (1974): «* 1213 (?)»; se registra un año aproximado.",
+     "NDB 10 (1974): ‘b. 1213 (?)’; an approximate year is recorded."
+    ],
+    "death": [
+     0,
+     "NDB 10: «† 1266, ⚰ Kloster Mariensee (Chorin)».",
+     "NDB 10: ‘d. 1266, buried at Mariensee (Chorin)’."
+    ],
+    "father": [
+     0,
+     "NDB 10, genealogía: «V Mgf. Albrecht II. v. B.».",
+     "NDB 10, genealogy: ‘father Margrave Albert II of Brandenburg’."
+    ],
+    "government": [
+     0,
+     "NDB 10: gobierno común con Otón desde la mayoría de edad (hacia 1225); ADB: gobierno conjunto desde 1226; muerte en 1266.",
+     "NDB 10: joint rule with Otto from his majority (around 1225); ADB: joint government from 1226; death in 1266."
+    ]
+   }
+  },
+  "OTTO3BRAND": {
+   "nombre": "Otón III de Brandeburgo",
+   "name": "Otto III of Brandenburg",
+   "nac": 1215,
+   "nacAprox": true,
+   "muer": 1267,
+   "padre": "ALB2BRAND",
+   "gob": [
+    [
+     1220,
+     1267,
+     "corregente",
+     "SHARED"
+    ]
+   ],
+   "resumen": "Hijo de Alberto II, gobernó Brandeburgo con su hermano Juan I hasta el reparto de 1258. Su matrimonio con Beatriz de Bohemia se vincula a la adquisición de Bautzen y Görlitz, en la Alta Lusacia. Murió en 1267.",
+   "summary": "The son of Albert II, he ruled Brandenburg with his brother John I until the partition of 1258. His marriage to Beatrix of Bohemia is linked to the acquisition of Bautzen and Görlitz in Upper Lusatia. He died in 1267.",
+   "parts": [
+    [
+     "Con su hermano",
+     "With his brother",
+     "Nació en 1214 o 1215. Tras la muerte de su padre en 1220, su madre asumió la regencia. El gobierno común de los hermanos comenzó hacia 1225 y duró hasta el reparto de 1258; la NDB subraya su larga concordia.",
+     "He was born in 1214 or 1215. After his father’s death in 1220 his mother took on the regency. The brothers’ joint rule began around 1225 and lasted until the partition of 1258; the NDB stresses their long harmony."
+    ],
+    [
+     "Bohemia y la Lusacia",
+     "Bohemia and Lusatia",
+     "Se casó con Beatriz, hija del rey Wenceslao I de Bohemia. La NDB relaciona con ese matrimonio la adquisición de Bautzen y Görlitz, en la Alta Lusacia. Combatió junto a Otakar II contra los húngaros en la victoria bohemia del March de 1260.",
+     "He married Beatrix, daughter of King Wenceslaus I of Bohemia. The NDB links that marriage to the acquisition of Bautzen and Görlitz in Upper Lusatia. He fought alongside Ottokar II against the Hungarians in the Bohemian victory on the March in 1260."
+    ],
+    [
+     "La línea otoniana",
+     "The Ottonian line",
+     "Protegió a las órdenes mendicantes, sobre todo a los dominicos, y a la Orden Teutónica, con la que hizo campaña en Prusia en 1265–1266. Murió en Brandeburgo del Havel el 9 de octubre de 1267 y fue enterrado en Strausberg. Le sucedieron sus hijos Otón V, Alberto III y Otón VI.",
+     "He supported the mendicant orders, especially the Dominicans, and the Teutonic Order, with which he campaigned in Prussia in 1265–1266. He died at Brandenburg an der Havel on 9 October 1267 and was buried at Strausberg. His sons Otto V, Albert III and Otto VI succeeded him."
+    ]
+   ],
+   "refs": [
+    "OTTO3",
+    "FMG"
+   ],
+   "loc": {
+    "birth": [
+     0,
+     "NDB 19 (1999): «* 1214 oder 1215».",
+     "NDB 19 (1999): ‘b. 1214 or 1215’."
+    ],
+    "death": [
+     0,
+     "NDB 19: «† 9.10.1267 Brandenburg/Havel».",
+     "NDB 19: ‘d. 9 Oct 1267 at Brandenburg/Havel’."
+    ],
+    "father": [
+     0,
+     "NDB 19, genealogía: «V Albrecht II., Mgf. v. B.».",
+     "NDB 19, genealogy: ‘father Albert II, Margrave of Brandenburg’."
+    ],
+    "government": [
+     0,
+     "NDB 19: margrave «seit 1220»; gobierno común desde hacia 1225 hasta el reparto de 1258; muerte en 1267.",
+     "NDB 19: margrave ‘since 1220’; joint rule from around 1225 to the partition of 1258; death in 1267."
+    ]
+   },
+   "notaDoc": [
+    "Nació en 1214 o 1215; se usa 1215 como referencia aproximada.",
+    "He was born in 1214 or 1215; 1215 is used as an approximate reference."
+   ]
+  },
+  "JUAN2BRAND": {
+   "nombre": "Juan II de Brandeburgo",
+   "name": "John II of Brandenburg",
+   "muer": 1281,
+   "padre": "JUAN1BRAND",
+   "gob": [
+    [
+     1266,
+     1281,
+     "corregente",
+     "SHARED"
+    ]
+   ],
+   "resumen": "Hijo mayor de Juan I, compartió desde 1266 el gobierno de la línea johannina con sus hermanos Otón IV y Conrado. Estuvo prometido a una hija de Alfonso X de Castilla y se casó con Eduviges de Werle. Murió en 1281.",
+   "summary": "The eldest son of John I, from 1266 he shared rule of the Johannine line with his brothers Otto IV and Conrad. He was betrothed to a daughter of Alfonso X of Castile and married Hedwig of Werle. He died in 1281.",
+   "parts": [
+    [
+     "Un compromiso castellano",
+     "A Castilian betrothal",
+     "Hijo de Juan I y de Sofía de Dinamarca, en 1256 fue prometido a una hija de Alfonso X de Castilla, que buscaba el apoyo de Brandeburgo para su candidatura al trono alemán. Medieval Lands identifica a la infanta con Beatriz.",
+     "The son of John I and Sophia of Denmark, in 1256 he was betrothed to a daughter of Alfonso X of Castile, who sought Brandenburg’s support for his candidacy for the German throne. Medieval Lands identifies the infanta as Beatrice."
+    ],
+    [
+     "Gobierno con sus hermanos",
+     "Rule with his brothers",
+     "Sucedió a su padre en 1266–1267 junto con Otón IV y Conrado. Los tres hermanos confirmaron juntos privilegios para Stendal en 1272 y para Pyritz en 1277. La NDB considera que Otón IV dominaba ya esa rama en vida de Juan.",
+     "He succeeded his father in 1266–1267 together with Otto IV and Conrad. The three brothers jointly confirmed privileges for Stendal in 1272 and for Pyritz in 1277. The NDB considers that Otto IV already dominated the branch in John’s lifetime."
+    ],
+    [
+     "Muerte",
+     "Death",
+     "Se casó con Eduviges, hija de Nicolás I de Werle. Murió en Tangermünde el 10 de septiembre de 1281 y fue enterrado en Chorin.",
+     "He married Hedwig, daughter of Nicholas I of Werle. He died at Tangermünde on 10 September 1281 and was buried at Chorin."
+    ]
+   ],
+   "refs": [
+    "FMG",
+    "JOH2",
+    "OTTO4"
+   ],
+   "loc": {
+    "death": [
+     0,
+     "Medieval Lands, capítulo 3: «Tangermünde 10 Sep 1281, bur Kloster Chorin».",
+     "Medieval Lands, chapter 3: ‘Tangermünde 10 Sep 1281, buried at Chorin’."
+    ],
+    "father": [
+     0,
+     "Medieval Lands, capítulo 3: la Cronica Principum Saxonie nombra a Juan, Otón, Conrado y Erico como hijos de Juan I.",
+     "Medieval Lands, chapter 3: the Cronica Principum Saxonie names John, Otto, Conrad and Eric as sons of John I."
+    ],
+    "government": [
+     0,
+     "Medieval Lands, capítulo 3: sucesión en 1266/1267 como Juan II; cartas conjuntas de 1272 y 1277; muerte en 1281.",
+     "Medieval Lands, chapter 3: succeeded in 1266/1267 as John II; joint charters of 1272 and 1277; death in 1281."
+    ]
+   }
+  },
+  "OTTO4BRAND": {
+   "nombre": "Otón IV de Brandeburgo",
+   "name": "Otto IV of Brandenburg",
+   "nac": 1238,
+   "nacAprox": true,
+   "muer": 1308,
+   "padre": "JUAN1BRAND",
+   "aliases": [
+    "Otón IV el de la Flecha",
+    "Otto IV with the Arrow"
+   ],
+   "gob": [
+    [
+     1266,
+     1308,
+     "corregente",
+     "SHARED"
+    ]
+   ],
+   "resumen": "Hijo de Juan I, gobernó desde 1266 junto con sus hermanos y fue la figura dominante de la línea johannina. Una flecha que recibió en el asedio de Staßfurt le dio su sobrenombre. Poeta de amor cortés, murió sin hijos a finales de 1308.",
+   "summary": "The son of John I, he ruled from 1266 with his brothers and was the dominant figure of the Johannine line. An arrow wound received at the siege of Staßfurt gave him his nickname. A courtly love poet, he died childless at the end of 1308.",
+   "parts": [
+    [
+     "Magdeburgo",
+     "Magdeburg",
+     "Quiso imponer a su hermano Erico como arzobispo de Magdeburgo contra el cabildo. En 1278 fue capturado en Frose y, tras su liberación, una flecha le hirió en la cabeza ante Staßfurt; de ahí el sobrenombre «mit dem Pfeil». Erico fue consagrado arzobispo en 1283.",
+     "He tried to force his brother Eric on the chapter as archbishop of Magdeburg. In 1278 he was captured at Frose and, after his release, was wounded in the head by an arrow before Staßfurt, hence the nickname ‘mit dem Pfeil’. Eric was consecrated archbishop in 1283."
+    ],
+    [
+     "Pomerania y el Báltico",
+     "Pomerania and the Baltic",
+     "En 1283 una coalición de ciudades marítimas encabezada por Lübeck y de príncipes vecinos se alió contra él. En el tratado de Vierraden de 1284 tuvo que devolver sus conquistas en Pomerania. Sus intentos de obtener Pomerelia lo enfrentaron a Przemysł II.",
+     "In 1283 a coalition of maritime towns led by Lübeck and neighbouring princes allied against him. In the Treaty of Vierraden of 1284 he had to give back his conquests in Pomerania. His attempts to gain Pomerelia set him against Przemysł II."
+    ],
+    [
+     "Poeta y príncipe",
+     "Poet and prince",
+     "La ADB lo presenta como un príncipe caballeresco y poeta de Minnesang. Con su pariente Hermann compró la Baja Lusacia hacia 1303. Se casó con Eduviges de Holstein y después con Juta de Henneberg; murió sin hijos a finales de 1308 y fue enterrado en Chorin.",
+     "The ADB presents him as a chivalrous prince and Minnesang poet. With his relative Hermann he bought Lower Lusatia around 1303. He married Heilwig of Holstein and then Jutta of Henneberg; he died childless at the end of 1308 and was buried at Chorin."
+    ]
+   ],
+   "refs": [
+    "OTTO4",
+    "FMG",
+    "HERM"
+   ],
+   "loc": {
+    "birth": [
+     0,
+     "NDB 19: «* um 1238 (?)».",
+     "NDB 19: ‘b. around 1238 (?)’."
+    ],
+    "death": [
+     0,
+     "NDB 19: «† Ende 1308, ⚰ Kloster Chorin».",
+     "NDB 19: ‘d. end of 1308, buried at Chorin’."
+    ],
+    "father": [
+     0,
+     "NDB 19, genealogía: «V Mgf. Johann I. v. B.».",
+     "NDB 19, genealogy: ‘father Margrave John I of Brandenburg’."
+    ],
+    "government": [
+     0,
+     "NDB 19: margrave «seit 1266», sucesión común con sus hermanos; muerte a finales de 1308.",
+     "NDB 19: margrave ‘since 1266’, joint succession with his brothers; death at the end of 1308."
+    ]
+   }
+  },
+  "CONRADO1BRAND": {
+   "nombre": "Conrado I de Brandeburgo",
+   "name": "Conrad I of Brandenburg",
+   "muer": 1304,
+   "padre": "JUAN1BRAND",
+   "gob": [
+    [
+     1266,
+     1304,
+     "corregente",
+     "SHARED"
+    ]
+   ],
+   "resumen": "Hijo de Juan I, compartió desde 1266 el gobierno de la línea johannina con sus hermanos Juan II y Otón IV. Su matrimonio con Constanza de Polonia le dio tierras junto al Warta. Fue padre del margrave Valdemar. Murió en 1304.",
+   "summary": "The son of John I, from 1266 he shared rule of the Johannine line with his brothers John II and Otto IV. His marriage to Constance of Poland brought him lands by the Warta. He was the father of Margrave Waldemar. He died in 1304.",
+   "parts": [
+    [
+     "Gobierno común",
+     "Joint rule",
+     "Sucedió a su padre en 1266–1267 junto con sus hermanos. Juan, Otón y Conrado confirmaron juntos privilegios para Stendal en 1272 y para Pyritz en 1277; en 1292 Otón y Conrado se titulaban margraves de Brandeburgo y de Landsberg.",
+     "He succeeded his father in 1266–1267 with his brothers. John, Otto and Conrad jointly confirmed privileges for Stendal in 1272 and for Pyritz in 1277; in 1292 Otto and Conrad styled themselves margraves of Brandenburg and Landsberg."
+    ],
+    [
+     "Matrimonio polaco",
+     "A Polish marriage",
+     "Con dispensa papal de 1255 se casó en 1260 con Constanza, hija de Przemysł I de Gran Polonia. Según la Cronica Principum Saxonie, la dote incluía gran parte de la tierra junto al Warta.",
+     "With a papal dispensation of 1255 he married in 1260 Constance, daughter of Przemysł I of Greater Poland. According to the Cronica Principum Saxonie, the dowry included much of the land by the Warta."
+    ],
+    [
+     "Muerte",
+     "Death",
+     "La ADB lo describe como más sencillo que su hermano Otón, inclinado a la calma y a la caza. Murió en Schwedt en 1304 y fue enterrado en Chorin. Sus hijos Juan IV y Valdemar continuaron la línea.",
+     "The ADB describes him as simpler than his brother Otto, inclined to quiet and hunting. He died at Schwedt in 1304 and was buried at Chorin. His sons John IV and Waldemar continued the line."
+    ]
+   ],
+   "refs": [
+    "FMG",
+    "KONR",
+    "WALD"
+   ],
+   "loc": {
+    "death": [
+     0,
+     "Medieval Lands, capítulo 3: «Schwedt [15 Mar/21 May] 1304, bur Kloster Chorin».",
+     "Medieval Lands, chapter 3: ‘Schwedt [15 Mar/21 May] 1304, buried at Chorin’."
+    ],
+    "father": [
+     0,
+     "Medieval Lands, capítulo 3: la Cronica Principum Saxonie nombra a Conrado entre los hijos de Juan I.",
+     "Medieval Lands, chapter 3: the Cronica Principum Saxonie names Conrad among the sons of John I."
+    ],
+    "government": [
+     0,
+     "Medieval Lands, capítulo 3: sucesión en 1266/1267 como margrave conjunto; muerte en 1304.",
+     "Medieval Lands, chapter 3: succeeded in 1266/1267 as joint margrave; death in 1304."
+    ]
+   }
+  },
+  "OTTO5BRAND": {
+   "nombre": "Otón V de Brandeburgo",
+   "name": "Otto V of Brandenburg",
+   "muer": 1298,
+   "padre": "OTTO3BRAND",
+   "aliases": [
+    "Otón el Largo",
+    "Otto the Tall"
+   ],
+   "gob": [
+    [
+     1267,
+     1298,
+     "corregente",
+     "SHARED"
+    ]
+   ],
+   "resumen": "Hijo de Otón III, llamado el Largo, gobernó desde 1267 con sus hermanos. Sobrino de Otakar II, combatió en el Marchfeld y fue tutor del joven Wenceslao II y regente de Bohemia hasta 1283. Murió en 1298.",
+   "summary": "The son of Otto III, known as the Tall, he ruled from 1267 with his brothers. A nephew of Ottokar II, he fought on the Marchfeld and was guardian of the young Wenceslaus II and regent of Bohemia until 1283. He died in 1298.",
+   "parts": [
+    [
+     "El Largo",
+     "The Tall",
+     "Segundo hijo de Otón III y de Beatriz de Bohemia, gobernó la herencia paterna con sus hermanos Alberto y Otón VI tras la temprana muerte del primogénito, Juan. La ADB atribuye su sobrenombre a su estatura. En 1272 repartió las tierras con sus hermanos menores.",
+     "The second son of Otto III and Beatrix of Bohemia, he ruled his father’s inheritance with his brothers Albert and Otto VI after the early death of the eldest son, John. The ADB attributes his nickname to his stature. In 1272 he divided the lands with his younger brothers."
+    ],
+    [
+     "Bohemia",
+     "Bohemia",
+     "Apoyó a su tío Otakar II contra Hungría y contra Rodolfo de Habsburgo, y participó en la batalla del Marchfeld. Después asumió la tutela del joven Wenceslao II y el gobierno de Bohemia, que terminó con la mayoría de edad del rey en 1283. Los cronistas bohemios lo juzgaron con dureza.",
+     "He supported his uncle Ottokar II against Hungary and against Rudolf of Habsburg, and took part in the battle on the Marchfeld. He then assumed guardianship of the young Wenceslaus II and the government of Bohemia, which ended when the king came of age in 1283. Bohemian chroniclers judged him harshly."
+    ],
+    [
+     "Familia",
+     "Family",
+     "En 1268 se casó con Juta de Henneberg, heredera de Coburgo y Schmalkalden. Murió de lepra en agosto de 1298 y fue enterrado en Lehnin. Su hijo Hermann le sucedió.",
+     "In 1268 he married Jutta of Henneberg, heiress of Coburg and Schmalkalden. He died of leprosy in August 1298 and was buried at Lehnin. His son Hermann succeeded him."
+    ]
+   ],
+   "refs": [
+    "OTTO5",
+    "FMG"
+   ],
+   "loc": {
+    "death": [
+     1,
+     "Medieval Lands, capítulo 3: «[23/24] Aug 1298, bur Kloster Lehnin»; murió de lepra.",
+     "Medieval Lands, chapter 3: ‘[23/24] Aug 1298, buried at Lehnin’; he died of leprosy."
+    ],
+    "father": [
+     0,
+     "ADB: «zweiter Sohn Otto’s III.».",
+     "ADB: ‘second son of Otto III’."
+    ],
+    "government": [
+     0,
+     "ADB: gobierno común con sus hermanos tras la muerte del primogénito en 1267; reparto de 1272; Medieval Lands: muerte en 1298.",
+     "ADB: joint rule with his brothers after the eldest son’s death in 1267; partition of 1272; Medieval Lands: death in 1298."
+    ]
+   }
+  },
+  "ALB3BRAND": {
+   "nombre": "Alberto III de Brandeburgo",
+   "name": "Albert III of Brandenburg",
+   "muer": 1300,
+   "padre": "OTTO3BRAND",
+   "gob": [
+    [
+     1267,
+     1300,
+     "corregente",
+     "SHARED"
+    ]
+   ],
+   "resumen": "Hijo de Otón III, gobernó desde 1267 con sus hermanos de la línea otoniana. Se casó con Matilde, hija de Cristóbal I de Dinamarca. Sus dos hijos murieron antes que él y su parte pasó en 1300 a su sobrino Hermann.",
+   "summary": "The son of Otto III, he ruled from 1267 with his brothers of the Ottonian line. He married Matilda, daughter of Christopher I of Denmark. His two sons died before him, and in 1300 his share passed to his nephew Hermann.",
+   "parts": [
+    [
+     "Hijo de Otón III",
+     "Son of Otto III",
+     "La Cronica Principum Saxonie lo nombra entre los hijos de Otón III y Beatriz: Juan, Otón el Grande, Alberto y Otón. Gobernó la herencia paterna junto con sus hermanos.",
+     "The Cronica Principum Saxonie names him among the children of Otto III and Beatrix: John, Otto the Great, Albert and Otto. He ruled his father’s inheritance together with his brothers."
+    ],
+    [
+     "Matrimonio danés",
+     "A Danish marriage",
+     "En 1269 o 1271 se casó con Matilde, hija del rey Cristóbal I de Dinamarca. Sus hijos Otón y Juan murieron en vida del padre, según la crónica bohemia de Pulkava.",
+     "In 1269 or 1271 he married Matilda, daughter of King Christopher I of Denmark. His sons Otto and John died in their father’s lifetime, according to Pulkava’s Bohemian chronicle."
+    ],
+    [
+     "Muerte",
+     "Death",
+     "Murió el 4 de diciembre de 1300 y fue enterrado en Lehnin; después fue trasladado a Himmelpfort. Según la NDB, su sobrino Hermann reunió entonces toda la parte de la marca que había correspondido a la línea otoniana.",
+     "He died on 4 December 1300 and was buried at Lehnin; he was later moved to Himmelpfort. According to the NDB, his nephew Hermann then united the whole share of the march that had fallen to the Ottonian line."
+    ]
+   ],
+   "refs": [
+    "FMG",
+    "ALB3",
+    "HERM"
+   ],
+   "loc": {
+    "death": [
+     0,
+     "Medieval Lands, capítulo 3: «4 Dec 1300, bur Kloster Lehnin, transferred to Kloster Himmelpfort».",
+     "Medieval Lands, chapter 3: ‘4 Dec 1300, buried at Lehnin, moved to Himmelpfort’."
+    ],
+    "father": [
+     0,
+     "Medieval Lands, capítulo 3: la Cronica Principum Saxonie lo nombra entre los hijos de Otón III.",
+     "Medieval Lands, chapter 3: the Cronica Principum Saxonie names him among the children of Otto III."
+    ],
+    "government": [
+     2,
+     "NDB 8 (Hermann): a la muerte de Alberto III (1300) su parte pasó a Hermann; el gobierno común con los hermanos desde 1267 consta en la ADB de Otón V.",
+     "NDB 8 (Hermann): on Albert III’s death (1300) his share passed to Hermann; joint rule with his brothers from 1267 appears in the ADB entry on Otto V."
+    ]
+   }
+  },
+  "OTTO6BRAND": {
+   "nombre": "Otón VI de Brandeburgo",
+   "name": "Otto VI of Brandenburg",
+   "nac": 1264,
+   "muer": 1303,
+   "padre": "OTTO3BRAND",
+   "aliases": [
+    "Otón el Pequeño",
+    "Otto the Short"
+   ],
+   "gob": [
+    [
+     1267,
+     1286,
+     "corregente",
+     "OTTO6"
+    ]
+   ],
+   "resumen": "Hijo menor de Otón III, compartió con sus hermanos la herencia de la línea otoniana. Se casó con Eduviges, hija de Rodolfo de Habsburgo. Al enviudar ingresó en el Temple y después en el monasterio de Lehnin, donde murió en 1303.",
+   "summary": "The youngest son of Otto III, he shared the inheritance of the Ottonian line with his brothers. He married Hedwig, daughter of Rudolf of Habsburg. When widowed he joined the Templars and later the monastery of Lehnin, where he died in 1303.",
+   "parts": [
+    [
+     "El Pequeño",
+     "The Short",
+     "Era el menor de los hijos de Otón III y Beatriz de Bohemia. La cronología de su nacimiento es discutida: se han propuesto hacia 1255 y noviembre de 1264. Medieval Lands lo identifica como Otón VI «el Pequeño»; la NDB lo cita como «Otto der Kleine».",
+     "He was the youngest son of Otto III and Beatrix of Bohemia. His birth chronology is disputed: about 1255 and November 1264 have both been proposed. Medieval Lands identifies him as Otto VI “the Short”; the NDB calls him “Otto der Kleine”."
+    ],
+    [
+     "Habsburgo",
+     "Habsburg",
+     "Su matrimonio con Eduviges, hija de Rodolfo de Habsburgo, futuro rey de romanos, se concertó en Viena. Medieval Lands da febrero de 1270 y una confirmación en 1279. Eduviges murió entre enero de 1285 y octubre de 1286.",
+     "His marriage to Hedwig, daughter of Rudolf of Habsburg, the future king of the Romans, was arranged in Vienna. Medieval Lands gives February 1270 and a confirmation in 1279. Hedwig died between January 1285 and October 1286."
+    ],
+    [
+     "Vida religiosa",
+     "Religious life",
+     "Tras la muerte de su esposa ingresó en la orden del Temple y poco después se hizo monje cisterciense en Lehnin. Murió allí el 6 de julio de 1303. El final de su gobierno se fecha aproximadamente por ese retiro.",
+     "After his wife’s death he joined the Order of the Temple and shortly afterwards became a Cistercian monk at Lehnin. He died there on 6 July 1303. The end of his rule is dated approximately by that retirement."
+    ]
+   ],
+   "refs": [
+    "FMG",
+    "OTTO3",
+    "OTTO6DATES"
+   ],
+   "loc": {
+    "birth": [
+     0,
+     "Medieval Lands, capítulo 3: «[3/17] Nov 1264».",
+     "Medieval Lands, chapter 3: ‘[3/17] Nov 1264’."
+    ],
+    "death": [
+     0,
+     "Medieval Lands, capítulo 3: «Lehnin 6 Jul 1303, bur Kloster Lehnin».",
+     "Medieval Lands, chapter 3: ‘Lehnin 6 Jul 1303, buried at Lehnin’."
+    ],
+    "father": [
+     1,
+     "NDB 19 (Otón III), genealogía: hijos Juan III, Otón V el Largo, Alberto III y «Otto IV. d. Kleine († 1303)».",
+     "NDB 19 (Otto III), genealogy: sons John III, Otto V the Tall, Albert III and ‘Otto IV the Short (d. 1303)’."
+    ],
+    "government": [
+     0,
+     "Medieval Lands, capítulo 3: ingreso en el Temple tras la muerte de su esposa (enero de 1285–octubre de 1286); fecha final aproximada.",
+     "Medieval Lands, chapter 3: joined the Templars after his wife’s death (January 1285–October 1286); approximate end date."
+    ]
+   },
+   "nacAprox": true,
+   "notaDoc": [
+    "La cronología del nacimiento no es unánime: Medieval Lands propone noviembre de 1264, mientras la tabla de Schwennicke transcrita por Genealogie Mittelalter indica hacia 1255. La fecha de referencia se mantiene como aproximada.",
+    "The birth chronology is not unanimous: Medieval Lands proposes November 1264, while Schwennicke’s table transcribed by Genealogie Mittelalter gives about 1255. The reference date remains approximate."
+   ]
+  },
+  "HERMANNBRAND": {
+   "nombre": "Hermann de Brandeburgo",
+   "name": "Hermann of Brandenburg",
+   "nac": 1275,
+   "nacAprox": true,
+   "muer": 1308,
+   "padre": "OTTO5BRAND",
+   "aliases": [
+    "Hermann el Largo",
+    "Hermann the Tall"
+   ],
+   "gob": [
+    [
+     1298,
+     1308,
+     "corregente",
+     "SHARED"
+    ]
+   ],
+   "resumen": "Hijo de Otón V, reunió en 1300 toda la parte otoniana de la marca y heredó por su madre el señorío de Henneberg-Coburgo. Con Otón IV compró la Baja Lusacia. Casado con Ana, hija de Alberto I de Habsburgo, murió en 1308.",
+   "summary": "The son of Otto V, in 1300 he united the whole Ottonian share of the march and inherited the lordship of Henneberg-Coburg through his mother. With Otto IV he bought Lower Lusatia. Married to Anna, daughter of Albert I of Habsburg, he died in 1308.",
+   "parts": [
+    [
+     "Heredero de dos herencias",
+     "Heir to two inheritances",
+     "Nació hacia 1275. Tras la muerte de sus hermanos mayores en 1295 fue el único heredero de la parte paterna de la marca y del señorío de Henneberg-Coburgo, recibido por su madre. A la muerte de su tío Alberto III, en 1300, reunió toda la parte de la línea otoniana.",
+     "He was born around 1275. After his elder brothers died in 1295 he was sole heir to his father’s share of the march and to the lordship of Henneberg-Coburg, which had come to his mother. On the death of his uncle Albert III in 1300 he united the whole share of the Ottonian line."
+    ],
+    [
+     "La Lusacia",
+     "Lusatia",
+     "Con su pariente Otón IV compró al margrave Diezmann de Meissen la Baja Lusacia en 1303–1304. En 1295 se casó con Ana, hija de Alberto I de Habsburgo, cuya elección como rey apoyó en 1298.",
+     "With his relative Otto IV he bought Lower Lusatia from Margrave Diezmann of Meissen in 1303–1304. In 1295 he married Anna, daughter of Albert I of Habsburg, whose election as king he supported in 1298."
+    ],
+    [
+     "Pomerelia y muerte",
+     "Pomerelia and death",
+     "Wenceslao III de Bohemia le concedió en feudo, con Valdemar, la Pomerelia. Murió en Lübz el 1 de febrero de 1308 y fue enterrado en Lehnin; Medieval Lands da el 1 de enero. Dejó un hijo menor, Juan V.",
+     "Wenceslaus III of Bohemia granted Pomerelia to him and Waldemar as a fief. He died at Lübz on 1 February 1308 and was buried at Lehnin; Medieval Lands gives 1 January. He left a young son, John V."
+    ]
+   ],
+   "refs": [
+    "HERM",
+    "FMG"
+   ],
+   "notaDoc": [
+    "La NDB fecha la muerte el 1 de febrero de 1308; Medieval Lands, el 1 de enero.",
+    "The NDB dates his death to 1 February 1308; Medieval Lands gives 1 January."
+   ],
+   "loc": {
+    "birth": [
+     0,
+     "NDB 8 (1969): «* um 1275».",
+     "NDB 8 (1969): ‘b. around 1275’."
+    ],
+    "death": [
+     0,
+     "NDB 8: «† 1.2.1308 Lübz/Elde, ⚰ Lehnin»; Medieval Lands da el 1 de enero.",
+     "NDB 8: ‘d. 1 Feb 1308 at Lübz/Elde, buried at Lehnin’; Medieval Lands gives 1 January."
+    ],
+    "father": [
+     0,
+     "NDB 8, genealogía: «V Mgf. Otto V. v. B. († 1298)».",
+     "NDB 8, genealogy: ‘father Margrave Otto V of Brandenburg (d. 1298)’."
+    ],
+    "government": [
+     0,
+     "NDB 8 y ADB: sucesión del padre en 1298, reunión de la parte otoniana en 1300; muerte en 1308.",
+     "NDB 8 and ADB: succeeded his father in 1298, united the Ottonian share in 1300; death in 1308."
+    ]
+   }
+  },
+  "JUAN4BRAND": {
+   "nombre": "Juan IV de Brandeburgo",
+   "name": "John IV of Brandenburg",
+   "nac": 1261,
+   "muer": 1305,
+   "padre": "CONRADO1BRAND",
+   "gob": [
+    [
+     1304,
+     1305,
+     "corregente",
+     "SHARED"
+    ]
+   ],
+   "resumen": "Hijo mayor del margrave Conrado I y de Constanza de Polonia, ya se titulaba margrave en 1286. Tras la muerte de su padre en 1304 compartió el gobierno de la línea johannina con su tío Otón IV y su hermano Valdemar. Murió en 1305.",
+   "summary": "The eldest son of Margrave Conrad I and Constance of Poland, he was already styled margrave in 1286. After his father’s death in 1304 he shared rule of the Johannine line with his uncle Otto IV and his brother Waldemar. He died in 1305.",
+   "parts": [
+    [
+     "Hijo de Conrado",
+     "Son of Conrad",
+     "Nació en 1261. En una carta de 1286 su tío Otón y su padre Conrado hicieron una donación al monasterio de Kolbatz con el consentimiento del margrave Juan, hijo de Conrado, en memoria de su madre Constanza.",
+     "He was born in 1261. In a charter of 1286 his uncle Otto and his father Conrad made a donation to the monastery of Kolbatz with the consent of Margrave John, son of Conrad, in memory of his mother Constance."
+    ],
+    [
+     "Corregente",
+     "Co-ruler",
+     "La ADB de Valdemar indica que desde 1303 Valdemar emitía cartas con su tío, su padre y su hermano mayor. En enero de 1305 Otón IV aún actuaba con el consentimiento de sus sobrinos Juan y Valdemar.",
+     "The ADB entry on Waldemar states that from 1303 Waldemar issued charters with his uncle, his father and his eldest brother. In January 1305 Otto IV was still acting with the consent of his nephews John and Waldemar."
+    ],
+    [
+     "Muerte",
+     "Death",
+     "Murió en 1305, después del 10 de enero, un año después que su padre. La línea johannina quedó en manos de Otón IV y de Valdemar.",
+     "He died in 1305, after 10 January, a year after his father. The Johannine line was left in the hands of Otto IV and Waldemar."
+    ]
+   ],
+   "refs": [
+    "FMG",
+    "WALD"
+   ],
+   "loc": {
+    "birth": [
+     0,
+     "Medieval Lands, capítulo 3: «JOHANN von Brandenburg (1261-1305 after 10 Jan)».",
+     "Medieval Lands, chapter 3: ‘JOHANN von Brandenburg (1261–1305 after 10 Jan)’."
+    ],
+    "death": [
+     0,
+     "Medieval Lands, capítulo 3: muerte en 1305, después del 10 de enero.",
+     "Medieval Lands, chapter 3: death in 1305, after 10 January."
+    ],
+    "father": [
+     0,
+     "Medieval Lands, capítulo 3: carta de 1286 que lo nombra «Johanne Marchione filio Conradi Marchionis».",
+     "Medieval Lands, chapter 3: charter of 1286 naming him ‘Johanne Marchione filio Conradi Marchionis’."
+    ],
+    "government": [
+     1,
+     "ADB (Valdemar): muerte del padre en 1304 y del hermano mayor en 1305; gobierno común de la línea johannina desde 1303.",
+     "ADB (Waldemar): death of the father in 1304 and of the eldest brother in 1305; joint rule of the Johannine line from 1303."
+    ]
+   }
+  },
+  "WALDEMARBRAND": {
+   "nombre": "Valdemar de Brandeburgo",
+   "name": "Waldemar of Brandenburg",
+   "nac": 1280,
+   "nacAprox": true,
+   "muer": 1319,
+   "padre": "CONRADO1BRAND",
+   "aliases": [
+    "Woldemar de Brandeburgo"
+   ],
+   "gob": [
+    [
+     1303,
+     1308,
+     "corregente",
+     "SHARED"
+    ],
+    [
+     1308,
+     1319,
+     "efectivo",
+     null
+    ]
+   ],
+   "resumen": "Hijo de Conrado I, participó desde hacia 1302 en el gobierno de la línea johannina y desde 1308 dominó toda la marca. En 1309 renunció a Danzig ante la Orden Teutónica. Murió en 1319 sin hijos y la línea brandeburguesa de los Ascanios se extinguió poco después.",
+   "summary": "The son of Conrad I, from around 1302 he took part in ruling the Johannine line, and from 1308 he controlled the whole march. In 1309 he gave up Danzig to the Teutonic Order. He died childless in 1319, and the Brandenburg line of the Ascanians died out soon afterwards.",
+   "parts": [
+    [
+     "Origen",
+     "Origins",
+     "Hijo de Conrado I y de Constanza de Gran Polonia, la NDB sitúa su nacimiento hacia 1280; la ADB lo fechaba a comienzos de 1291. Su tío Otón IV influyó en su formación, y la NDB lo describe como un príncipe caballeresco, amante del prestigio y del gasto.",
+     "The son of Conrad I and Constance of Greater Poland, he was born around 1280 according to the NDB; the ADB dated his birth to early 1291. His uncle Otto IV shaped his upbringing, and the NDB describes him as a chivalrous prince who loved prestige and spending."
+    ],
+    [
+     "Toda la marca",
+     "The whole march",
+     "Desde hacia 1302 participó en el gobierno de su tío. En 1308 murió Hermann, jefe de la línea otoniana, y Valdemar se casó con su hija Agnes y tomó bajo su tutela al joven Juan V. Al morir Otón IV en noviembre de ese año, gobernó toda la marca.",
+     "From around 1302 he took part in his uncle’s government. In 1308 Hermann, head of the Ottonian line, died; Waldemar married his daughter Agnes and took the young John V into his care. When Otto IV died in November that year, he governed the whole march."
+    ],
+    [
+     "Guerras y fin",
+     "Wars and the end",
+     "En el tratado de Soldin, del 13 de septiembre de 1309, aceptó las conquistas de la Orden Teutónica en Pomerelia y renunció a Danzig por 10.000 marcos de plata. En 1312 capturó al margrave Federico de Meissen. Murió el 14 de agosto de 1319 sin descendencia.",
+     "In the Treaty of Soldin of 13 September 1309 he accepted the Teutonic Order’s conquests in Pomerelia and gave up Danzig for 10,000 marks of silver. In 1312 he captured Margrave Frederick of Meissen. He died on 14 August 1319 without issue."
+    ]
+   ],
+   "refs": [
+    "WALD",
+    "FMG"
+   ],
+   "notaDoc": [
+    "La NDB sitúa el nacimiento hacia 1280; la ADB lo fechaba a comienzos de 1291.",
+    "The NDB places his birth around 1280; the ADB dated it to early 1291."
+   ],
+   "loc": {
+    "birth": [
+     0,
+     "NDB 27 (2020): «* um 1280»; la ADB proponía comienzos de 1291.",
+     "NDB 27 (2020): ‘b. around 1280’; the ADB proposed early 1291."
+    ],
+    "death": [
+     0,
+     "NDB 27: «† 14.8.1319».",
+     "NDB 27: ‘d. 14 Aug 1319’."
+    ],
+    "father": [
+     0,
+     "NDB 27, genealogía: «V Konrad I., Mgf. v. Brandenburg († 1304)».",
+     "NDB 27, genealogy: ‘father Conrad I, Margrave of Brandenburg (d. 1304)’."
+    ],
+    "government": [
+     0,
+     "NDB 27: participación en el gobierno desde hacia 1302; desde la muerte de Otón IV (noviembre de 1308), toda la marca; muerte en 1319.",
+     "NDB 27: shared government from around 1302; from Otto IV’s death (November 1308), the whole march; death in 1319."
+    ]
+   }
+  },
+  "JUAN5BRAND": {
+   "nombre": "Juan V de Brandeburgo",
+   "name": "John V of Brandenburg",
+   "nac": 1302,
+   "muer": 1317,
+   "padre": "HERMANNBRAND",
+   "gob": [
+    [
+     1308,
+     1317,
+     "corregente",
+     "JOH5"
+    ]
+   ],
+   "resumen": "Único hijo varón de Hermann, heredó en 1308 la parte otoniana de la marca siendo un niño. Quedó bajo la tutela de su primo Valdemar, que gobernaba la marca. Murió en Spandau en 1317, a los catorce años.",
+   "summary": "Hermann’s only son, he inherited the Ottonian share of the march as a child in 1308. He was placed under the guardianship of his cousin Waldemar, who governed the march. He died at Spandau in 1317, aged fourteen.",
+   "parts": [
+    [
+     "Heredero niño",
+     "A child heir",
+     "Nació en 1302, hijo de Hermann y de Ana de Austria. A la muerte de su padre, en 1308, era el único varón que quedaba de la línea otoniana.",
+     "He was born in 1302, the son of Hermann and Anna of Austria. On his father’s death in 1308 he was the only male left in the Ottonian line."
+    ],
+    [
+     "Tutela",
+     "Guardianship",
+     "Según la NDB, Valdemar lo tomó a su cargo contra lo dispuesto en el testamento de Hermann. La crónica de Pulkava cuenta que su madre lo retuvo en el castillo de Spandau. En 1313 aparece en una carta como margrave de Brandeburgo, Meissen y Lusacia.",
+     "According to the NDB, Waldemar took him into his care against the terms of Hermann’s will. Pulkava’s chronicle relates that his mother kept him in Spandau castle. In 1313 he appears in a charter as margrave of Brandenburg, Meissen and Lusatia."
+    ],
+    [
+     "Muerte",
+     "Death",
+     "Se casó con Catalina, hija del duque Enrique de Głogów. Murió en Spandau el 24 de marzo de 1317, a los catorce años, y fue enterrado en Lehnin. Con él terminó la línea otoniana.",
+     "He married Catherine, daughter of Duke Henry of Głogów. He died at Spandau on 24 March 1317, aged fourteen, and was buried at Lehnin. The Ottonian line ended with him."
+    ]
+   ],
+   "refs": [
+    "FMG",
+    "WALD",
+    "JOH5"
+   ],
+   "loc": {
+    "birth": [
+     0,
+     "Medieval Lands, capítulo 3: «[15 Apr/16 Aug] 1302».",
+     "Medieval Lands, chapter 3: ‘[15 Apr/16 Aug] 1302’."
+    ],
+    "death": [
+     0,
+     "Medieval Lands, capítulo 3: «Spandau 24 Mar 1317, bur Kloster Lehnin».",
+     "Medieval Lands, chapter 3: ‘Spandau 24 Mar 1317, buried at Lehnin’."
+    ],
+    "father": [
+     0,
+     "Medieval Lands, capítulo 3: la crónica de Pulkava lo nombra hijo de Hermann.",
+     "Medieval Lands, chapter 3: Pulkava’s chronicle names him as Hermann’s son."
+    ],
+    "government": [
+     1,
+     "NDB 27 (Valdemar): tutela de Juan V desde la muerte de Hermann en 1308; Medieval Lands: muerte en 1317.",
+     "NDB 27 (Waldemar): guardianship of John V from Hermann’s death in 1308; Medieval Lands: death in 1317."
+    ]
+   }
+  },
+  "ENRIQUE1BRAND": {
+   "nombre": "Enrique I de Brandeburgo",
+   "name": "Henry I of Brandenburg",
+   "nac": 1263,
+   "nacAprox": true,
+   "muer": 1318,
+   "padre": "JUAN1BRAND",
+   "aliases": [
+    "Enrique sin Tierra",
+    "Henry the Landless"
+   ],
+   "gob": [
+    [
+     1294,
+     1318,
+     "corregente",
+     "HEIN1"
+    ]
+   ],
+   "resumen": "Hijo menor de Juan I y de Juta de Sajonia, sus medio hermanos lo excluyeron del gobierno, de ahí su sobrenombre «sin Tierra». Desde 1291 recibió la marca de Landsberg y desde 1294 aparece como corregente de Brandeburgo. Murió en 1318.",
+   "summary": "The youngest son of John I and Jutta of Saxony, he was excluded from government by his half-brothers, hence his nickname ‘the Landless’. From 1291 he held the march of Landsberg, and from 1294 he appears as co-ruler of Brandenburg. He died in 1318.",
+   "parts": [
+    [
+     "Sin tierra",
+     "Landless",
+     "Nació entre 1260 y 1266, hijo del segundo matrimonio de Juan I. Sus medio hermanos no lo asociaron al gobierno de la parte johannina de la marca, y por eso recibió el sobrenombre «ohne Land».",
+     "He was born between 1260 and 1266, the son of John I’s second marriage. His half-brothers did not include him in ruling the Johannine share of the march, which earned him the nickname ‘ohne Land’."
+    ],
+    [
+     "Landsberg",
+     "Landsberg",
+     "Tras la compra de la pequeña marca de Landsberg, cerca de Delitzsch, en 1291, sus hermanos se la cedieron, y desde entonces se tituló margrave de Brandeburgo y de Landsberg. En 1293 cayó prisionero en las luchas con los Wettin. La NDB lo cita como corregente de Brandeburgo desde 1294.",
+     "After the purchase of the small march of Landsberg near Delitzsch in 1291, his brothers ceded it to him, and he thereafter styled himself margrave of Brandenburg and Landsberg. In 1293 he was taken prisoner in fighting with the Wettins. The NDB names him as co-ruler of Brandenburg from 1294."
+    ],
+    [
+     "El elector frustrado",
+     "The frustrated elector",
+     "En la elección real de 1314 reclamó el voto electoral como decano de la casa, pero su sobrino Valdemar, regente de la marca, se le impuso. Se casó con Inés, hija de Luis II de Baviera. Murió en 1318 y Landsberg pasó a su viuda y a su hijo Enrique II.",
+     "In the royal election of 1314 he claimed the electoral vote as senior of the house, but his nephew Waldemar, regent of the march, prevailed. He married Agnes, daughter of Louis II of Bavaria. He died in 1318, and Landsberg passed to his widow and his son Henry II."
+    ]
+   ],
+   "refs": [
+    "HEIN1",
+    "FMG"
+   ],
+   "loc": {
+    "birth": [
+     0,
+     "NDB 8: «* zwischen 1260 und 66»; se registra un año aproximado.",
+     "NDB 8: ‘b. between 1260 and 1266’; an approximate year is recorded."
+    ],
+    "death": [
+     0,
+     "NDB 8: «† (14.2.) 1318».",
+     "NDB 8: ‘d. (14 Feb) 1318’."
+    ],
+    "father": [
+     0,
+     "NDB 8, genealogía: «V Mgf. Johann I. v. B.».",
+     "NDB 8, genealogy: ‘father Margrave John I of Brandenburg’."
+    ],
+    "government": [
+     0,
+     "NDB 8: «Seit 1294 auch als Mitregent in der Mark Brandenburg genannt»; muerte en 1318.",
+     "NDB 8: ‘named from 1294 also as co-ruler in the March of Brandenburg’; death in 1318."
+    ]
+   },
+   "notaDoc": [
+    "Nació entre 1260 y 1266; 1263 es una referencia aproximada dentro de ese intervalo.",
+    "He was born between 1260 and 1266; 1263 is an approximate reference within that range."
+   ]
+  },
+  "ENRIQUE2BRAND": {
+   "nombre": "Enrique II de Brandeburgo",
+   "name": "Henry II of Brandenburg",
+   "nac": 1306,
+   "nacAprox": true,
+   "muer": 1320,
+   "padre": "ENRIQUE1BRAND",
+   "aliases": [
+    "Enrique el Niño",
+    "Henry the Child"
+   ],
+   "gob": [
+    [
+     1319,
+     1320,
+     "pretensión",
+     "HEIN2"
+    ]
+   ],
+   "resumen": "Hijo de Enrique I, fue elegido por Valdemar como su sucesor, pero tras la muerte de este en 1319 no logró un reconocimiento general. El rey Luis lo declaró mayor de edad sin investirlo de la marca. Su muerte en 1320 extinguió la línea masculina de los margraves ascanios.",
+   "summary": "The son of Henry I, he was chosen by Waldemar as his successor, but after Waldemar’s death in 1319 he failed to win general recognition. King Louis declared him of age without investing him with the march. His death in 1320 extinguished the male line of the Ascanian margraves.",
+   "parts": [
+    [
+     "Heredero de Valdemar",
+     "Waldemar’s heir",
+     "Hijo de Enrique I y de Inés de Baviera, nació entre 1302 y 1310. Según la NDB, el último margrave Valdemar lo había elegido como sucesor.",
+     "The son of Henry I and Agnes of Bavaria, he was born between 1302 and 1310. According to the NDB, the last margrave, Waldemar, had chosen him as his successor."
+    ],
+    [
+     "Tutores interesados",
+     "Self-interested guardians",
+     "Tras la muerte de Valdemar, el 14 de agosto de 1319, el duque Vartislao IV de Pomerania actuó en la marca como su tutor sin título suficiente, y después el duque Rodolfo de Sajonia intentó servirse de él como pupilo.",
+     "After Waldemar’s death on 14 August 1319, Duke Wartislaw IV of Pomerania acted in the march as his guardian without adequate title, and later Duke Rudolf of Saxony tried to use him as his ward."
+    ],
+    [
+     "Fin de la casa",
+     "End of the house",
+     "El rey Luis lo declaró mayor de edad sin concederle la investidura de Brandeburgo. Murió en julio de 1320, soltero, y con él se extinguió la línea masculina de los margraves ascanios. En 1323 Luis entregó la marca a su hijo.",
+     "King Louis declared him of age without granting him investiture with Brandenburg. He died unmarried in July 1320, and with him the male line of the Ascanian margraves died out. In 1323 Louis gave the march to his own son."
+    ]
+   ],
+   "refs": [
+    "HEIN2",
+    "FMG",
+    "LUD1"
+   ],
+   "loc": {
+    "birth": [
+     1,
+     "Medieval Lands, capítulo 3: «[1302/10]»; se registra un año aproximado.",
+     "Medieval Lands, chapter 3: ‘[1302/10]’; an approximate year is recorded."
+    ],
+    "death": [
+     0,
+     "NDB 8: «† Juli 1320».",
+     "NDB 8: ‘d. July 1320’."
+    ],
+    "father": [
+     0,
+     "NDB 8, genealogía: «V Mgf. Heinrich I. v. B. u. L.».",
+     "NDB 8, genealogy: ‘father Margrave Henry I of Brandenburg and Landsberg’."
+    ],
+    "government": [
+     0,
+     "NDB 8: designado por Valdemar, sin reconocimiento general ni investidura tras su muerte (14 de agosto de 1319); muerte en julio de 1320.",
+     "NDB 8: designated by Waldemar, without general recognition or investiture after his death (14 August 1319); death in July 1320."
+    ]
+   },
+   "notaDoc": [
+    "Nació entre 1302 y 1310; 1306 es una referencia aproximada dentro de ese intervalo.",
+    "He was born between 1302 and 1310; 1306 is an approximate reference within that range."
+   ]
+  }
+ },
+ "existing": {
+  "LUIS5BAV": [
+   {
+    "desde": 1323,
+    "hasta": 1351,
+    "titulo": "Margrave",
+    "condicion": "efectivo",
+    "src": "LUD1",
+    "loc": [
+     "NDB 15 (1987): «Kurfürst von Brandenburg (seit 1323)»; ADB: «Markgraf und Kurfürst von Brandenburg 1323—51».",
+     "NDB 15 (1987): ‘Elector of Brandenburg (from 1323)’; ADB: ‘Margrave and Elector of Brandenburg 1323–51’."
+    ]
+   }
+  ],
+  "LUIS6BAV": [
+   {
+    "desde": 1351,
+    "hasta": 1365,
+    "titulo": "Margrave",
+    "condicion": "efectivo",
+    "src": "LUD2",
+    "loc": [
+     "ADB: «Markgraf von Brandenburg 1351—65»; Medieval Lands: sucesión por la abdicación de Luis V en 1351. La NDB fecha el título desde 1349.",
+     "ADB: ‘Margrave of Brandenburg 1351–65’; Medieval Lands: succession on Louis V’s abdication in 1351. The NDB dates the title from 1349."
+    ]
+   }
+  ],
+  "OTTO7BAV": [
+   {
+    "desde": 1351,
+    "hasta": 1365,
+    "titulo": "Margrave",
+    "condicion": "corregente",
+    "nota": "OTTOW",
+    "src": "OTTOW",
+    "loc": [
+     "ADB: tutela de Luis el Romano tras el reparto de Luckau (Navidad de 1351); mayoría de edad en 1360.",
+     "ADB: guardianship of Louis the Roman after the Luckau partition (Christmas 1351); majority in 1360."
+    ]
+   },
+   {
+    "desde": 1365,
+    "hasta": 1373,
+    "titulo": "Margrave",
+    "condicion": "efectivo",
+    "src": "FMG",
+    "loc": [
+     "Medieval Lands, capítulo 4: gobierno en solitario desde 1365; cesión a Carlos IV en Fürstenwalde el 18 de agosto de 1373.",
+     "Medieval Lands, chapter 4: sole rule from 1365; cession to Charles IV at Fürstenwalde on 18 August 1373."
+    ]
+   }
+  ],
+  "CARLOS4": [
+   {
+    "desde": 1373,
+    "hasta": 1375,
+    "titulo": "Regente",
+    "condicion": "regencia",
+    "nota": "KARL",
+    "src": "FMG",
+    "loc": [
+     "Medieval Lands, capítulo 5: «He was regent of Brandenburg 1373-1375»; NDB 11: adquisición de la Kurmark en 1373.",
+     "Medieval Lands, chapter 5: ‘He was regent of Brandenburg 1373–1375’; NDB 11: acquisition of the Electoral March in 1373."
+    ]
+   }
+  ],
+  "WEN4LUX": [
+   {
+    "desde": 1373,
+    "hasta": 1378,
+    "titulo": "Margrave",
+    "condicion": "efectivo",
+    "src": "FMG",
+    "loc": [
+     "Medieval Lands, capítulo 5: «He succeeded in 1373 as WENZEL II Markgraf of Brandenburg, until 1378».",
+     "Medieval Lands, chapter 5: ‘He succeeded in 1373 as WENZEL II Markgraf of Brandenburg, until 1378’."
+    ]
+   }
+  ],
+  "SEGIS1": [
+   {
+    "desde": 1378,
+    "hasta": 1388,
+    "titulo": "Margrave",
+    "condicion": "efectivo",
+    "src": "SIGM",
+    "loc": [
+     "NDB 24 (2010): margrave de Brandeburgo desde 1378; en 1388 empeñó la marca a Jobst y Procopio de Moravia. Medieval Lands da 1395 como fin de este primer período.",
+     "NDB 24 (2010): margrave of Brandenburg from 1378; in 1388 he pledged the march to Jobst and Prokop of Moravia. Medieval Lands gives 1395 as the end of this first period."
+    ]
+   },
+   {
+    "desde": 1411,
+    "hasta": 1415,
+    "titulo": "Margrave",
+    "condicion": "efectivo",
+    "nota": "SIGM2",
+    "src": "FMG",
+    "loc": [
+     "Medieval Lands, capítulos 5 y 6: de nuevo margrave tras la muerte de Jobst en 1411 hasta 1415; Federico VI de Núremberg, administrador desde el 8 de julio de 1411.",
+     "Medieval Lands, chapters 5 and 6: margrave again after Jobst’s death in 1411 until 1415; Frederick VI of Nuremberg administrator from 8 July 1411."
+    ]
+   }
+  ],
+  "JOBSTMOR": [
+   {
+    "desde": 1388,
+    "hasta": 1411,
+    "titulo": "Margrave",
+    "condicion": "efectivo",
+    "nota": "JOBST",
+    "src": "JOBST",
+    "loc": [
+     "NDB 10 (1974): la marca le fue empeñada y en 1397 recibió la investidura definitiva; muerte el 18 de enero de 1411. NDB 24 (Segismundo): prenda de 1388.",
+     "NDB 10 (1974): the march was pledged to him and in 1397 he received definitive investiture; death on 18 January 1411. NDB 24 (Sigismund): pledge of 1388."
+    ]
+   }
+  ]
+ }
+}

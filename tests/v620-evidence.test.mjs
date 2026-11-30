@@ -23,7 +23,7 @@ test('147 previously pending claims are individually sourced, tied to their valu
  assert.equal(seen.size,97);assert.equal(SOURCES_620.length,31);
  // 6.3.11 retains approximate life dates and explicitly inferred yearly government windows.
  const totals=coverageReport(PERSONAS).totals;assert(totals.documented>=6994,String(totals.documented));// 6.1.3: the new people add approximate and disputed dates; 6.2.2 adds three approximate and two disputed claims.
- assert.deepEqual([totals.approximate,totals.inferred],[507,306]);assert(totals.disputed<=71);
+ assert.deepEqual([totals.approximate,totals.inferred],[525,319]);assert(totals.disputed<=71);
 });
 
 test('documentation remains confined to the named crowns and leaves unresolved dates pending',()=>{

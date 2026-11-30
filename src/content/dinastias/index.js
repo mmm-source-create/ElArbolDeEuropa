@@ -1,3 +1,4 @@
+import {HOUSES_641} from './houses641.js';
 import {HOUSES_6311} from './houses6311.js';
 import {BONAPARTE_HISTORY} from './bonaparte622.js';
 import {POLISH_HOUSES_HISTORY} from './polonia-tanda3.js';
@@ -22,6 +23,7 @@ const BRITANNICA='https://www.britannica.com/';
 
 // A house history is editorial context. Branches and matrimonial transfers are distinct relations.
 export const HISTORIA_DINASTIAS = {
+ ...HOUSES_641,
  ...HOUSES_6311,
  Bonaparte:BONAPARTE_HISTORY,
  Calderón:{resumen:'Familia vinculada a Rodrigo Calderón, conde de la Oliva y marqués de Siete Iglesias, en la corte de Felipe III.',origen:'Rodrigo Calderón nació en Amberes en 1576, en una familia relacionada con el servicio militar de la monarquía hispánica.',trayectoria:'El servicio al duque de Lerma le proporcionó cargos, títulos y una posición central en su red cortesana. La caída de su protector dio paso a su detención en 1619.',legado:'Su ejecución en 1621 se incorporó a la literatura sobre el favor regio y la caída de los poderosos. La ficha reúne la rama documentada por Rodrigo; otros linajes homónimos necesitan vínculos propios.',territorios:['España'],protagonistas:['RODRIGOCALDERON'],fuentes:['https://brasilhis.usal.es/es/node/8485','https://www.ucm.es/data/cont/docs/446-2013-11-29-j-2013_maq_lopez%20gomez.pdf']},

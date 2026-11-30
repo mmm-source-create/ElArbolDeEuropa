@@ -1,4 +1,5 @@
 import {LABELS_6311,NOTES_6311} from './vocabulary6311.js';
+import {LABELS_641,NOTES_641} from './vocabulary641.js';
 import {NOTES_ARCHDUCAL_638} from './vocabularyArchducal638.js';
 import {LABELS_638,NOTES_638} from './vocabulary638.js';
 import {NOTES_637} from './notes637.js';
@@ -30,6 +31,7 @@ import {CLAIM_TEXTS_621} from './claimTexts621.js';
 // Display translations only: canonical dynasty and territory keys stay intact.
 export const PROFILE_LABELS = {
  ...LABELS_6311,
+ ...LABELS_641,
  'Tirol y Austria Anterior':'Tyrol and the Austrian Forelands',
  'Horda de Oro':'Golden Horde','Condado de Charolais':'County of Charolais',
  ...LABELS_622,
@@ -101,6 +103,7 @@ export const ENGLISH_NAMES = {
 
 export const PROFILE_NOTES = {
  ...NOTES_6311,
+ ...NOTES_641,
  ...NOTES_622,
  ...NOTES_636,
  ...NOTES_637,...NOTES_638,...NOTES_ARCHDUCAL_638,
