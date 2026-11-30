@@ -22,7 +22,8 @@ test('Prussian completion cells of 1789 name the king instead of a pending juris
   assert.deepEqual(sovereigns(id,1789),['FREDWIL2PRU'],id);
   assert(!inspect(id,1789).entries.some(e=>e.kind==='regional'),id);
  }
- assert.deepEqual(colors(1789,'Gardelegen'),[REINO_COLOR.Prusia],'the Altmark joins the Prussian monarchy colour');
+ // 6.4.0: the Hohenzollern state keeps Brandenburg's colour.
+ assert.deepEqual(colors(1789,'Gardelegen'),[REINO_COLOR.Brandeburgo],'the Altmark joins the Prussian monarchy colour');
  assert.deepEqual(sovereigns('Stralsund',1789),['GUSTAV3SUE']);
  assert.deepEqual(sovereigns('Ribe',1789),['CHRISTIAN7DEN']);
 });

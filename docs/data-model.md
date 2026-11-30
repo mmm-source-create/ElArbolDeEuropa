@@ -144,6 +144,14 @@ Las capas originales sin fuentes propias se conservan mediante una huella exacta
 
 La secuencia heredada de Croacia contiene cinco versiones de 1689. V5.0 registra exactamente esa deuda para proteger el resultado mientras se revisa su ensamblado; no permite introducir repeticiones nuevas.
 
+## Relaciones entre entidades (6.4.0)
+
+Las relaciones fechadas entre entidades existentes —tributos, feudos, protectorados, apanages, vasallos de la Corona de Aragón y fases nombradas por su dueño— se leen solo a través de `src/cartography/relations/registry.js`. Cada familia conserva su archivo de datos en `src/cartography/relations/`, y `RELATION_TABLE` da a cada fila la misma forma: sujeto, celdas (o todas), señor, tipo, periodos y fuentes. `npm run audit:relations` exige identificador único, periodos válidos, sujeto y señor conocidos y fuentes con dirección https y localizador. Una relación nunca crea un mandato: el sujeto conserva sus gobernantes.
+
+## Mapa común precalculado y regresión legible (6.4.0)
+
+`scripts/generate/generate-common-map.mjs` reduce el mapa común de 1200–1800 a tramos de años por celda (colores, trama y etiqueta) en `src/generated/commonMapTimeline.json`, y solo lo recalcula si cambian sus fuentes. El Atlas pinta cada año desde ese archivo y calcula el panorama solo si falta. `npm run audit:common-map` lo compara con `tests/baselines/common-map.json` y agrupa las diferencias en líneas como «1342–1397 · Brest: «Bretaña» #5598B5 feudo o apanage → «Inglaterra» #7A4F3B soberano». `--since origin/main` resume los cambios de una rama para la PR.
+
 ## Compatibilidad y validación
 
 `tests/baselines/v5-legacy-formats.json` conserva grupos históricos y motivos concretos. Las excepciones personales ya están retiradas: disputas desde V5.2, cónyuges desde V5.3, filiación e identidad desde V5.4 y autoridad desde V5.5. Quedan las versiones cartográficas repetidas y las capas originales sin fuente propia. No es una lista de errores históricos aceptados. No hay un comando que añada automáticamente nuevas excepciones. Al migrar un caso, se retira su entrada; las entradas ya retiradas del dato no bloquean la validación. La compatibilidad de lectura no amplía los formatos admitidos por el contrato de fuente.

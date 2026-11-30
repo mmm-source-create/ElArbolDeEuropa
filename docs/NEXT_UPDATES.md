@@ -1,5 +1,13 @@
 # Próximas actualizaciones / Upcoming updates
 
+## 6.4.1 · Gobernantes que faltan / Missing rulers
+
+- Venecia: unos 66 dogos sin ficha (1205–1288, 1311–1399 y 1605–1797), con ficha bilingüe completa y fuentes comprobadas.
+- Brandeburgo antes de 1415: margraves ascanios (hasta 1320), Wittelsbach (1323–1373) y Luxemburgo (1373–1415).
+- Con esos mandatos, la regla de color por dueño de 6.3.9 queda solo como red de seguridad.
+
+6.4.1 will add about 66 Venetian doges and the Brandenburg margraves before 1415 with full bilingual records and checked sources; the 6.3.9 owner-colour rule then remains only as a safety net.
+
 ## Investigación tras 6.3.8 / Research after 6.3.8
 
 - Austria Anterior: gobernantes medievales que aún carecen de ficha y reparto territorial de 1623–1629. Los intervalos añadidos por vinculación con Tirol están señalados como inferidos.

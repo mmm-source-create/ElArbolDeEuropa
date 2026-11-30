@@ -1,4 +1,3 @@
-import {mosaicCellAuthorityKind,mosaicCellColors} from '../../cartography/mosaicAuthorityKind.js';
 import {renderImperialOverlay} from '../../cartography/imperialOverlay.js';
 import {IMPERIAL_FRAME_RANGE} from '../../cartography/imperialFrame.js';
 import {MAP_READING_GUIDE} from '../../content/mapReadingGuide.js';
@@ -20,6 +19,8 @@ import {
 import locationsSvgUrl from "../../../data/cartography/euv-locations-crop.svg?url";
 import locationsDataUrl from "../../../data/cartography/corridor-locations.json?url";
 import burgundianDataUrl from "../../../data/cartography/burgundian-locations.json?url";
+// 6.4.0: what the common map paints in every cell, precomputed at build time.
+import commonMapUrl from "../../generated/commonMapTimeline.json?url";
 import { loadTextAsset, loadJsonAsset, forgetTextAsset } from "../../utils/loadAsset.js";
 import { clampMapViewBox, clipMapToBounds, fittedMapViewBox, mapControlLimits, resizeMapViewBox, zoomMapViewBox } from "./mapViewport.js";
 import { pilotImperialFrameFor, pilotLocationContext, mapSourceReference } from "../../cartography/locationMapPilot.js";
@@ -28,6 +29,7 @@ import { AUTHORITY_LABELS, mapAuthoritiesForPerson, mapAuthoritiesAcrossLife } f
 import { PERSONAS } from "../../data/personas.js";
 import { subjectRulers } from "../../cartography/tributaryRelations.js";
 import {europeMosaicAt} from '../../cartography/europePanorama.js';
+import {cellPaint, paintAt} from '../../cartography/commonMapTimeline.js';
 import {
   agrupacionesPoliticasEnMapa,
   colorTerritorioEnMapa,
@@ -103,8 +105,24 @@ export function MapaEuropa({ seleccion, anioGlobal = null, onSelectTerritorio, o
   const [mapAttempt, setMapAttempt] = useState(0);
   const [selectedRegionId, setSelectedRegionId] = useState(null);
   const [pilotData, setPilotData] = useState(null);
-  const mosaic = useMemo(()=>panorama && pilotData && Number.isInteger(anioGlobal)
-    ? europeMosaicAt(pilotData,anioGlobal,PERSONAS) : null,[panorama,pilotData,anioGlobal]);
+  // The precomputed timeline paints the year at once; the panorama is only
+  // computed here if it failed to load or does not cover the year.
+  const [commonMap, setCommonMap] = useState({status: 'idle', timeline: null});
+  useEffect(() => {
+    if (!panorama || commonMap.status !== 'idle') return;
+    setCommonMap({status: 'loading', timeline: null});
+    loadJsonAsset(commonMapUrl)
+      .then(timeline => setCommonMap(timeline?.schema === 1 ? {status: 'ready', timeline} : {status: 'failed', timeline: null}))
+      .catch(() => setCommonMap({status: 'failed', timeline: null}));
+  }, [panorama, commonMap.status]);
+  const timelineYear = commonMap.status === 'ready' && Number.isInteger(anioGlobal)
+    && anioGlobal >= commonMap.timeline.from && anioGlobal <= commonMap.timeline.through;
+  const commonPaint = useMemo(() => panorama && timelineYear ? paintAt(commonMap.timeline, anioGlobal) : null,
+    [panorama, timelineYear, commonMap.timeline, anioGlobal]);
+  const mosaic = useMemo(()=>panorama && pilotData && Number.isInteger(anioGlobal) && !timelineYear && commonMap.status !== 'loading'
+    ? europeMosaicAt(pilotData,anioGlobal,PERSONAS) : null,[panorama,pilotData,anioGlobal,timelineYear,commonMap.status]);
+  const mosaicCounts = commonPaint ? commonMap.timeline.counts[anioGlobal] || [0, 0]
+    : [mosaic?.reviewedLayerCount || 0, mosaic?.approximateLayerCount || 0];
   const controlLimits = mapControlLimits(viewBox, originalMapFrame, viewportRef.current, MAP_MIN_ZOOM);
   const mapAssetUrl = locationsSvgUrl;
   const politicalIndex = useMemo(() => selectedRegionId && Number.isInteger(anioGlobal)
@@ -277,13 +295,11 @@ export function MapaEuropa({ seleccion, anioGlobal = null, onSelectTerritorio, o
         });
       }
 
-      if (panorama && mosaic) {
-        for(const [id,layers] of mosaic.byLocation) {
+      if (panorama && (commonPaint || mosaic)) {
+        const cells = commonPaint || new Map([...mosaic.byLocation].filter(([,layers])=>layers.length).map(([id,layers])=>[id,cellPaint(id,layers)]));
+        for(const [id,{colors,kind}] of cells) {
           const target=buscarElemento(id);if(!target)continue;
-          const colors=mosaicCellColors(id,layers);
-          const scopes=layers.flatMap(layer=>(layer.scopes||[]).filter(scope=>scope.ids.includes(id)));
-          const disputed=scopes.some(s=>/disput|ocupaci/i.test(s.condition||''));
-          const fill=authorityFill(svg,colors,mosaicCellAuthorityKind(id,layers,disputed));
+          const fill=authorityFill(svg,colors,kind);
           target.style.setProperty('fill',fill,'important');target.style.setProperty('stroke',colors[0],'important');
           pintadosRef.current.add(id);
         }
@@ -327,13 +343,13 @@ export function MapaEuropa({ seleccion, anioGlobal = null, onSelectTerritorio, o
       console.error("[MapaEuropa] Error al renderizar:", error);
     }
     return () => { cancelled = true; controller.abort(); };
-  }, [seleccion, anioGlobal, mapReady, imperialReferenceActive, pilotData, showDependencies,panorama,mosaic]);
+  }, [seleccion, anioGlobal, mapReady, imperialReferenceActive, pilotData, showDependencies,panorama,mosaic,commonPaint]);
 
   useEffect(()=>{
     const svg=containerRef.current?.querySelector('svg');if(!svg)return;
     renderImperialOverlay(svg,panorama&&showEmpire?imperialOverlayIds:[],buscarElementoRef.current||indexMapElements(svg));
     return ()=>svg.querySelector('[data-imperial-overlay]')?.remove();
-  },[mapReady,panorama,showEmpire,imperialOverlayIds,mosaic]);
+  },[mapReady,panorama,showEmpire,imperialOverlayIds,mosaic,commonPaint]);
 
   const updateViewBox = useCallback((producer) => {
     setViewBox((current) => {
@@ -495,7 +511,7 @@ export function MapaEuropa({ seleccion, anioGlobal = null, onSelectTerritorio, o
         </div>
         <p>{tr('El rayado cruzado oscuro indica disputa u ocupación. Las bandas de varios colores señalan atribuciones diferentes en una misma celda; si una de ellas es una disputa o una dependencia, su signo se conserva encima. Pulsa una región para consultar autoridades y fuentes.','Dark cross-hatching indicates dispute or occupation. Bands of several colours show different attributions within one cell; when one of them is a dispute or a dependency, its sign stays on top. Select a region to inspect authorities and sources.')}</p>
         <p>{tr('Las líneas verticales indican feudos, apanages y dependencias con gobierno propio. El fondo sigue el color del conjunto político; la información de cada región identifica su autoridad superior. Schleswig indica su dependencia danesa; la pertenencia de Holstein al Imperio se consulta en la capa del Sacro Imperio. Los puntos indican Estados tributarios con gobierno propio, como Valaquia bajo el Imperio otomano o Kyiv bajo la Horda. Los vínculos cambian según el año.','Vertical lines indicate fiefs, appanages and dependencies with their own government. The background follows the political grouping’s colour; each region’s information identifies its overlord. Schleswig shows its Danish dependency; Holstein’s imperial membership is shown in the Holy Roman Empire layer. Dots indicate tributary states with their own government, such as Wallachia under the Ottoman Empire or Kyiv under the Horde. Relationships change with the year.')}</p>
-        <p>{mosaic?.reviewedLayerCount||0} {tr('jurisdicciones revisadas','reviewed jurisdictions')} · {mosaic?.approximateLayerCount||0} {tr('equivalencias aproximadas. El gris indica que falta una atribución para este año.','approximate matches. Grey indicates that no attribution is available for this year.')}</p>
+        <p>{mosaicCounts[0]} {tr('jurisdicciones revisadas','reviewed jurisdictions')} · {mosaicCounts[1]} {tr('equivalencias aproximadas. El gris indica que falta una atribución para este año.','approximate matches. Grey indicates that no attribution is available for this year.')}</p>
       </details>}
       {!panorama && seleccion && <details className="mapa-color-legend" inert={!mapReady || paintingLife}>
         <summary>{tr('Cómo leer el mapa personal','How to read the personal map')}</summary>

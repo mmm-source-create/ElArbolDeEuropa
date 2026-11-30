@@ -1,3 +1,4 @@
+import {relationsOf} from './relations/registry.js';
 import {institutionalPolityAt} from './institutionalPolities638.js';
 import {swissConfederationAt,SWISS_COLLECTIVE,SWISS_CONFEDERATION_COLOR} from './swissConfederation622.js';
 import {COLOR_612} from './paletteReview612.js';
@@ -65,15 +66,8 @@ export function protagonistsAt(people,year,stories=[],events=[]) {
   .map(e=>({...e,reasons:[...e.reasons],stories:[...e.stories.values()]}));
 }
 
-// Phases whose name states the state that held them.
-export const OWNED_TERRITORIES=Object.freeze({
- 'Obispado de Urgell':{owner:'Condado de Barcelona',from:1200},
- 'Alta Lusacia bajo Brandeburgo':'Brandeburgo','Baja Lusacia bajo Brandeburgo':'Brandeburgo',
- 'Dalmacia veneciana':'Venecia','Morea veneciana · núcleos':'Venecia','Dalmacia austríaca':'Austria',
- 'Señorío de Jever bajo Rusia':'Rusia','Ocupación francesa de Egipto':'Francia','Estonia danesa':'Dinamarca',
- // Transylvania is a Habsburg province from Karlowitz (1699): its frontier cells too.
- Transilvania:{owner:'Austria',from:1699},
-});
+// 6.4.0: phases named after their owner are rows of the relations registry.
+export const OWNED_TERRITORIES=Object.freeze(Object.fromEntries(relationsOf('owner').map(r=>[r.subject,r.from>1106?{owner:r.overlord,from:r.from}:r.overlord])));
 
 const POLITY_GROUPS=new Set(['herencia-borgonona','paises-bajos','monarquia-hispanica-exterior','monarquia-austriaca-exterior','dinamarca-noruega-exterior','austria-interior-exterior']);
 

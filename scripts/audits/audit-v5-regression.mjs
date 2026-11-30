@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import {execFileSync} from 'node:child_process';
 import {PERSONAS} from '../../src/data/personas.js';
 import {TERRITORIOS} from '../../src/data/territorios.js';
 import {projectRoot, readJson} from '../schema/read-contract-data.mjs';
@@ -28,6 +29,8 @@ if (write) {
   await fs.writeFile(file, JSON.stringify(canonical({schema: 1,
     origin: 'ef6b5cf47ed6d9bd4fa7c3653fac0be7dc0ad3c6', reason: reason.trim(), ...actual}), null, 2) + '\n');
   console.log('Base actualizada. Revisar su diff y justificar los cambios históricos o funcionales en la PR.');
+  // 6.4.0: the readable common-map baseline is updated with the same reason.
+  execFileSync(process.execPath, ['--import', './tests/jsx-loader.mjs', 'scripts/audits/audit-common-map.mjs', '--write', '--reason', reason.trim()], {cwd: projectRoot, stdio: 'inherit'});
 } else {
   const baseline = JSON.parse(await fs.readFile(file, 'utf8'));
   if (baseline.schema !== 1) throw new Error('Versión de base de regresión no admitida');
