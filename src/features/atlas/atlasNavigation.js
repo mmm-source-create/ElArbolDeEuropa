@@ -1,10 +1,13 @@
 import {sanitizeSession, readAtlasSession, shouldResumeAtlas} from './atlasSession.js';
 import {writeAtlasIds} from './progressiveAtlas.js';
 import {translatedEquivalent} from '../english/routes.js';
+import {rutaPublicaDesdePath} from './atlasRoutes.js';
 
 const HANDOFF_KEY = 'eade.atlasLanguageNavigation.v1';
 const locationKey = url => url.pathname + url.search + url.hash;
 const localizedReturn = (path, locale) => path ? translatedEquivalent(path, locale) || path : path;
+
+export const canonicalAtlasEntity = path => rutaPublicaDesdePath(translatedEquivalent(path, 'es') || path);
 
 // The URL carries shareable state; the one-use handoff also retains the local
 // viewport and open panels across the reload needed to change language.

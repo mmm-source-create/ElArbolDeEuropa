@@ -37,7 +37,7 @@ import { useVirtualRows } from "./useVirtualRows.js";
 import { useViewportTask } from "./useViewportTask.js";
 import { centeredScroll } from "./virtualRows.js";
 import {sanitizeSession} from './atlasSession.js';
-import {atlasEntrySession, atlasLanguageUrl, storeLanguageHandoff, consumeLanguageHandoff} from './atlasNavigation.js';
+import {atlasEntrySession, atlasLanguageUrl, storeLanguageHandoff, consumeLanguageHandoff, canonicalAtlasEntity} from './atlasNavigation.js';
 import { useAtlasSession } from "./useAtlasSession.js";
 import { useAtlasLayout } from "./useAtlasLayout.js";
 import { useFavorites } from "./useFavorites.js";
@@ -959,7 +959,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
         setConnectionIds(incomingConnection.ids);setConnectionCriterion(incomingConnection.criterion);setMode('conexion');
         centerOn(incomingConnection.ids[0]);historyPopRef.current = false;return;
       }
-      const ruta = rutaPublicaDesdePath(window.location.pathname);
+      const ruta = canonicalAtlasEntity(window.location.pathname);
       const personaId = personaIdDesdeRuta(window.location.pathname) || BY_ID[sceneParams.get("persona")]?.id;
 
       // Al volver atrás desde una Historia, recupera también el estado del Atlas
@@ -1248,7 +1248,6 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
       }
       return;
     }
-    const rutaInicial = rutaPublicaDesdePath(window.location.pathname);
 
     const todosTerritorios = new Set([
       ...opciones.territorios,
@@ -1273,7 +1272,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     setRelaciones(params.getAll("relacion").filter((valor) => relacionesValidas.has(valor)));
     setSoloDocumentados(params.get("evidencia") === "1");
 
-    const rutaPublica = rutaPublicaDesdePath(window.location.pathname);
+    const rutaPublica = canonicalAtlasEntity(window.location.pathname);
     if (rutaPublica?.tipo === "territorio") {
       const valor = valorPorSlug(rutaPublica.slug, [...todosTerritorios]);
       if (valor) setTerritorios([valor]);

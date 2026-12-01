@@ -7,7 +7,7 @@ import {JSDOM} from 'jsdom';
 import GovernmentsTable from '../src/features/atlas/EuropeGovernments.jsx';
 import {PERSONAS} from '../src/data/personas.js';
 import {applyEnglishPersonPresentation} from '../src/features/english/v6/atlasPresentation.js';
-import {atlasLanguageUrl, atlasEntrySession, rememberAtlasEntry, storeLanguageHandoff, consumeLanguageHandoff} from '../src/features/atlas/atlasNavigation.js';
+import {atlasLanguageUrl, atlasEntrySession, rememberAtlasEntry, storeLanguageHandoff, consumeLanguageHandoff, canonicalAtlasEntity} from '../src/features/atlas/atlasNavigation.js';
 import {sanitizeSession, shouldResumeAtlas} from '../src/features/atlas/atlasSession.js';
 import {resolverRuta} from '../src/app/routing.js';
 import {COLLECTIVE_AUTHORITIES} from '../src/cartography/politicalMapIndex.js';
@@ -76,6 +76,8 @@ test('644: explicit links override saved sessions and English entity Atlas links
     assert.equal(resolverRuta(path,'?atlas=1&anio=1530').view,'explorer',path);
     assert.equal(resolverRuta(path,'').view,'english',path);
   }
+  assert.equal(canonicalAtlasEntity('/en/territory/france').slug,'francia');
+  assert.equal(canonicalAtlasEntity('/en/dynasty/habsburg').slug,'habsburgo');
 });
 test('644: every institutional authority has English names, offices and notes',()=>{
   for(const c of COLLECTIVE_AUTHORITIES) for(const [text,translate] of [[c.nombre,englishLabel],[c.cargo,englishLabel],[c.nota,englishNote]]) assert.notEqual(translate(text),text,c.nombre);
