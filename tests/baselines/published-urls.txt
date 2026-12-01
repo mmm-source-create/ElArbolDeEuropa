@@ -304,6 +304,7 @@
 /en/dynasty/ivorra
 /en/dynasty/ivrea-borgona
 /en/dynasty/ivrea-burgundy
+/en/dynasty/ivrea-chalon
 /en/dynasty/jablonowski
 /en/dynasty/jabonowski
 /en/dynasty/jagellon
@@ -402,6 +403,7 @@
 /en/dynasty/mindaugas
 /en/dynasty/mocenigo
 /en/dynasty/molin
+/en/dynasty/molina
 /en/dynasty/moncada
 /en/dynasty/monleone
 /en/dynasty/montagu
@@ -822,6 +824,7 @@
 /en/person/amalric-of-lusignan-lord-of-tyre
 /en/person/ambrosio-o-higgins
 /en/person/amicia-de-courtenay
+/en/person/ana-cholokashvili
 /en/person/ana-de-gurrea-y-gurrea
 /en/person/ana-de-velasco-y-giron
 /en/person/ana-maria-de-orleans
@@ -3601,6 +3604,7 @@
 /en/person/roberto-i
 /en/person/roberto-i-de-artois
 /en/person/roberto-ii-of-burgundy
+/en/person/rodam-qaplanishvili
 /en/person/rodolfo-i-of-the-palatinate
 /en/person/rodolfo-iii-of-habsburg
 /en/person/rodrigo-calderon
@@ -3860,6 +3864,7 @@
 /en/person/thomas-preston
 /en/person/thoros-iii-of-cilician-armenia
 /en/person/tibbot-na-long-bourke
+/en/person/tinatin-avalishvili
 /en/person/tomas-i-de-savoy
 /en/person/tomasina-morosini
 /en/person/tommaso-mocenigo
@@ -6196,6 +6201,7 @@
 /es/dinastia/ivorra
 /es/dinastia/ivrea
 /es/dinastia/ivrea-borgona
+/es/dinastia/ivrea-chalon
 /es/dinastia/jablonowski
 /es/dinastia/jagellon
 /es/dinastia/jakeli
@@ -6278,6 +6284,7 @@
 /es/dinastia/mindaugas
 /es/dinastia/mocenigo
 /es/dinastia/molin
+/es/dinastia/molina
 /es/dinastia/moncada
 /es/dinastia/monleone
 /es/dinastia/montagu
@@ -7318,6 +7325,7 @@
 /es/persona/ana-bolena
 /es/persona/ana-catalina-de-brandeburgo
 /es/persona/ana-catalina-gonzaga
+/es/persona/ana-cholokashvili
 /es/persona/ana-dandolo
 /es/persona/ana-de-alencon
 /es/persona/ana-de-alta-baviera
@@ -9949,6 +9957,7 @@
 /es/persona/roberto-iii-de-artois
 /es/persona/roberto-iii-de-escocia
 /es/persona/roberto-iii-de-flandes
+/es/persona/rodam-qaplanishvili
 /es/persona/rodolfo-de-lorena
 /es/persona/rodolfo-i-de-habsburgo
 /es/persona/rodolfo-i-del-palatinado
@@ -10159,6 +10168,7 @@
 /es/persona/thomas-preljubovic
 /es/persona/thomas-preston
 /es/persona/tibbot-na-long-bourke
+/es/persona/tinatin-avalishvili
 /es/persona/tomas-francisco-de-saboya-carignano
 /es/persona/tomas-i-de-saboya
 /es/persona/tomas-i-de-saluzzo

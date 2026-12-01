@@ -2,13 +2,13 @@
 
 Atlas histórico y genealógico para explorar personas, dinastías, territorios y sus conexiones familiares.
 
-- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.4.4**
-- [Notas de 6.4.4](docs/releases/6.4.4.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
+- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.4.5**
+- [Notas de 6.4.5](docs/releases/6.4.5.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
 
-La versión 6.4.4 conserva la vista, el año, las selecciones y los filtros al
-cambiar de idioma y al regresar con el historial. Reorganiza «Europa en este año»
-en pantallas estrechas y completa sus rótulos, instituciones y enlaces a historias
-en inglés. Mantiene los acontecimientos, mapas de portada y escudos de la 6.4.3.
+La versión 6.4.5 completa tres unidades familiares del Cáucaso, añade los
+escudos de siete casas (Pignatelli, Fieschi, Dandolo, Cornaro, La Cerda, Molina
+e Ivrea-Chalon) y 79 fechas precisas de nacimientos, muertes, matrimonios, coronaciones,
+batallas y paces. Mantiene la navegación bilingüe de la 6.4.4.
 La web se publica en Cloudflare (Workers con Static Assets, plan gratuito).
 
 El mapa utiliza EU V Locations con superficies fechadas y fuentes consultables

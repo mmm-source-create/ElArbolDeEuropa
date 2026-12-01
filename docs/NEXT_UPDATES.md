@@ -1,5 +1,9 @@
 # Próximas actualizaciones / Upcoming updates
 
+[6.4.5](releases/6.4.5.md) revisa tres unidades familiares del Cáucaso (Vajtang V, Levan de Kartli y Heraclio I), añade siete escudos y las casas de Ivrea-Chalon y Molina, y 79 fechas precisas. Siguientes lotes del Cáucaso: Imericia (Alejandro IV y V, Jorge VII), Kajetia (Alejandro II, Levan) y Armenia cilicia (Constantino de Baberon y Hetum I). Las fechas vitales de Inglaterra, Escandinavia y Rusia esperan una política de calendario por territorio.
+
+Release 6.4.5 reviews three Caucasian family units, adds seven coats of arms with the houses of Ivrea-Chalon and Molina, and 79 precise dates. Next Caucasian batches: Imereti, Kakheti and Cilician Armenia. Vital dates for England, Scandinavia and Russia await a per-territory calendar policy.
+
 [6.4.4](releases/6.4.4.md) conserva el contexto de navegación y reorganiza Europa en móvil y tableta; completa los rótulos e instituciones ingleses y reutiliza los títulos de las sesenta historias traducidas. La integración visible de fechas precisas y las efemérides permanecen pendientes.
 
 Release 6.4.4 preserves navigation context, improves Europe on phones and tablets, completes English interface and institutional labels, and reuses the sixty published story translations. Visible precise dates and the anniversary feature remain planned.

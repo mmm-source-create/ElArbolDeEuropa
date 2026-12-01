@@ -1,0 +1,298 @@
+{
+ "FEL2FRA": {
+  "gnd": "118593943",
+  "name": "Philipp II., Frankreich, König",
+  "birth": "1165-08-21",
+  "death": "1223-07-14",
+  "birthPlace": "Gonesse",
+  "deathPlace": "Mantes-la-Jolie"
+ },
+ "JAIME1AR": {
+  "gnd": "118711512",
+  "name": "Jakob I., Aragonien, König",
+  "birth": "1208-02-22",
+  "death": "1276-07-27",
+  "birthPlace": "Montpellier",
+  "deathPlace": "Valencia"
+ },
+ "ALF10": {
+  "gnd": "11864811X",
+  "name": "Alfons X., Kastilien-Léon, König",
+  "birth": "1221-11-26",
+  "death": "1284-04-04",
+  "birthPlace": "Toledo",
+  "deathPlace": "Sevilla"
+ },
+ "FEL3FRA": {
+  "gnd": "118791850",
+  "name": "Philipp III., Frankreich, König",
+  "birth": "1245-04-03",
+  "death": "1285-10-05",
+  "birthPlace": null,
+  "deathPlace": "Perpignan"
+ },
+ "CASI3": {
+  "gnd": "118560425",
+  "name": "Kasimir III., Polen, König",
+  "birth": "1310-04-30",
+  "death": "1370-11-05",
+  "birthPlace": "Kowal",
+  "deathPlace": "Krakau"
+ },
+ "EDUARDO3ING": {
+  "gnd": "118687883",
+  "name": "Eduard III., England, König",
+  "birth": "1312-11-13",
+  "death": "1377-06-21",
+  "birthPlace": "Windsor Castle (Windsor)",
+  "deathPlace": "Richmond Castle (Richmond, North Yorkshire)"
+ },
+ "CARLOS4": {
+  "gnd": "118560085",
+  "name": "Karl IV., Heiliges Römisches Reich, Kaiser",
+  "birth": "1316-05-14",
+  "death": "1378-11-29",
+  "birthPlace": "Prag",
+  "deathPlace": "Prag"
+ },
+ "CARLOS5FRA": {
+  "gnd": "118776754",
+  "name": "Karl V., Frankreich, König",
+  "birth": "1338-01-21",
+  "death": "1380-09-16",
+  "birthPlace": "Vincennes",
+  "deathPlace": null
+ },
+ "SEGIS1": {
+  "gnd": "118614185",
+  "name": "Sigismund, Heiliges Römisches Reich, Kaiser",
+  "birth": "1368-02-15",
+  "death": "1437-12-09",
+  "birthPlace": "Nürnberg",
+  "deathPlace": "Znojmo"
+ },
+ "FED3HAB": {
+  "gnd": "118535773",
+  "name": "Friedrich III., Heiliges Römisches Reich, Kaiser",
+  "birth": "1415-09-21",
+  "death": "1493-08-19",
+  "birthPlace": "Innsbruck",
+  "deathPlace": "Linz"
+ },
+ "MATIAS1HUN": {
+  "gnd": "118579029",
+  "name": "Matthias I., Ungarn, König",
+  "birth": "1443-02-23",
+  "death": "1490-04-06",
+  "birthPlace": "Klausenburg",
+  "deathPlace": "Wien"
+ },
+ "MAXIM1": {
+  "gnd": "118579371",
+  "name": "Maximilian I., Heiliges Römisches Reich, Kaiser",
+  "birth": "1459-03-22",
+  "death": "1519-01-12",
+  "birthPlace": "Wiener Neustadt",
+  "deathPlace": "Wels"
+ },
+ "LUIS12FRA": {
+  "gnd": "118780735",
+  "name": "Ludwig XII., Frankreich, König",
+  "birth": "1462-06-27",
+  "death": "1515-01-01",
+  "birthPlace": "Blois",
+  "deathPlace": "Paris"
+ },
+ "FRAN1FRA": {
+  "gnd": "118534947",
+  "name": "Franz I., Frankreich, König",
+  "birth": "1494-09-12",
+  "death": "1547-03-31",
+  "birthPlace": "Cognac",
+  "deathPlace": "Rambouillet"
+ },
+ "FERN1EMP": {
+  "gnd": "118532502",
+  "name": "Ferdinand I., Heiliges Römisches Reich, Kaiser",
+  "birth": "1503-03-10",
+  "death": "1564-07-25",
+  "birthPlace": "Alcalá de Henares",
+  "deathPlace": "Wien"
+ },
+ "SEGIS2JAG": {
+  "gnd": "118614193",
+  "name": "Zygmunt August II., Polen, König",
+  "birth": "1520-08-01",
+  "death": "1572-06-07",
+  "birthPlace": "Krakau",
+  "deathPlace": "Knyszyn"
+ },
+ "FEL2ESP": {
+  "gnd": "118593862",
+  "name": "Philipp II., Spanien, König",
+  "birth": "1527-05-21",
+  "death": "1598-09-13",
+  "birthPlace": "Valladolid",
+  "deathPlace": "Madrid"
+ },
+ "ISABEL1ING": {
+  "gnd": "118529870",
+  "name": "Elisabeth I., England, Königin",
+  "birth": "1533-09-07",
+  "death": "1603-03-24",
+  "birthPlace": "Greenwich",
+  "deathPlace": "Richmond (Surrey)"
+ },
+ "RODOLFO2HRE": {
+  "gnd": "118603701",
+  "name": "Rudolf II., Heiliges Römisches Reich, Kaiser",
+  "birth": "1552-07-18",
+  "death": "1612-01-20",
+  "birthPlace": "Wien",
+  "deathPlace": "Prag"
+ },
+ "ENRIQ4FRA": {
+  "gnd": "118548174",
+  "name": "Heinrich IV., Frankreich, König",
+  "birth": "1553-12-13",
+  "death": "1610-05-14",
+  "birthPlace": "Pau",
+  "deathPlace": "Paris"
+ },
+ "LUIS13FRA": {
+  "gnd": "11872942X",
+  "name": "Ludwig XIII., Frankreich, König",
+  "birth": "1601-09-27",
+  "death": "1643-05-14",
+  "birthPlace": "Fontainebleau",
+  "deathPlace": "Saint-Germain-en-Laye"
+ },
+ "FEL4ESP": {
+  "gnd": "118593870",
+  "name": "Philipp IV., Spanien, König",
+  "birth": "1605-04-08",
+  "death": "1665-09-17",
+  "birthPlace": "Valladolid",
+  "deathPlace": "Madrid"
+ },
+ "JUAN3SOBIESKI": {
+  "gnd": "118557769",
+  "name": "Jan III., Polen, König",
+  "birth": "1629-08-17",
+  "death": "1696-06-17",
+  "birthPlace": "Olesʹko",
+  "deathPlace": "Warschau-Wilanów"
+ },
+ "LUIS14FRA": {
+  "gnd": "118816829",
+  "name": "Ludwig XIV., Frankreich, König",
+  "birth": "1638-09-05",
+  "death": "1715-09-01",
+  "birthPlace": "Saint-Germain-en-Laye",
+  "deathPlace": "Versailles"
+ },
+ "CARLOS2ESP": {
+  "gnd": "118776797",
+  "name": "Karl II., Spanien, König",
+  "birth": "1661-11-06",
+  "death": "1700-11-01",
+  "birthPlace": "Madrid",
+  "deathPlace": "Madrid"
+ },
+ "FEL5ESP": {
+  "gnd": "119186640",
+  "name": "Philipp V., Spanien, König",
+  "birth": "1683-12-19",
+  "death": "1746-07-09",
+  "birthPlace": "Versailles",
+  "deathPlace": "Madrid"
+ },
+ "CARLOS6HRE": {
+  "gnd": "118560107",
+  "name": "Karl VI., Heiliges Römisches Reich, Kaiser",
+  "birth": "1685-10-01",
+  "death": "1740-10-20",
+  "birthPlace": "Wien",
+  "deathPlace": "Wien"
+ },
+ "LUIS15FRA": {
+  "gnd": "118729438",
+  "name": "Ludwig XV., Frankreich, König",
+  "birth": "1710-02-15",
+  "death": "1774-05-10",
+  "birthPlace": "Versailles",
+  "deathPlace": "Versailles"
+ },
+ "FRED2PRUSSIA": {
+  "gnd": "118535749",
+  "name": "Friedrich II., Preußen, König",
+  "birth": "1712-01-24",
+  "death": "1786-08-17",
+  "birthPlace": "Berlin",
+  "deathPlace": "Potsdam"
+ },
+ "CARLOS3ESP": {
+  "gnd": "118925059",
+  "name": "Karl III., Spanien, König",
+  "birth": "1716-01-20",
+  "death": "1788-12-14",
+  "birthPlace": "Madrid",
+  "deathPlace": "Madrid"
+ },
+ "JOSE2HRE": {
+  "gnd": "118558404",
+  "name": "Joseph II., Heiliges Römisches Reich, Kaiser",
+  "birth": "1741-03-13",
+  "death": "1790-02-20",
+  "birthPlace": "Wien",
+  "deathPlace": "Wien"
+ },
+ "LUIS16FRA": {
+  "gnd": "118574949",
+  "name": "Ludwig XVI., Frankreich, König",
+  "birth": "1754-08-23",
+  "death": "1793-01-21",
+  "birthPlace": null,
+  "deathPlace": null
+ },
+ "FERN3": {
+  "gnd": "119146193",
+  "name": "Ferdinand III., Kastilien-León, König",
+  "birth": "1199-07-30",
+  "death": "1252-05-30",
+  "birthPlace": "Zamora",
+  "deathPlace": "Sevilla"
+ },
+ "FEL4FRA": {
+  "gnd": "118742175",
+  "name": "Philipp IV., Frankreich, König",
+  "birth": "1268",
+  "death": "1314-11-29",
+  "birthPlace": "Fontainebleau",
+  "deathPlace": "Fontainebleau"
+ },
+ "PEDRO1CAST": {
+  "gnd": "118790528",
+  "name": "Peter I., Kastilien-León, König",
+  "birth": "1334-08-30",
+  "death": "1369-03-22",
+  "birthPlace": "Burgos",
+  "deathPlace": null
+ },
+ "ENRIQ2FRA": {
+  "gnd": "118548166",
+  "name": "Heinrich II., Frankreich, König",
+  "birth": "1519-03-31",
+  "death": "1559-07-10",
+  "birthPlace": null,
+  "deathPlace": null
+ },
+ "FEL3ESP": {
+  "gnd": "118593846",
+  "name": "Philipp III., Spanien, König",
+  "birth": "1578-04-14",
+  "death": "1621-03-31",
+  "birthPlace": "Madrid",
+  "deathPlace": "Madrid"
+ }
+}
