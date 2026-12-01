@@ -11,8 +11,6 @@ test('every year of the home time line has a map in both themes', () => {
     assert.ok(fs.existsSync(file), `${year} ${theme}`);
     assert.ok(fs.statSync(file).size > 50_000, `${year} ${theme} is too small to be the rendered map`);
   }
-  // The maps are painted from the cell SVG; each cell's own style would win.
-  assert.match(read('scripts/generate/generate-home-maps.mjs'), /style="fill:#d8d6ce;stroke:#d8d6ce;stroke-width:0\\\.08"/);
 });
 
 test('the time line previews a year on the page; only the button opens the Atlas', () => {

@@ -8,7 +8,7 @@ export function createEuropeYearUrlSync(browser, {delayMs=350}={}) {
     cancel();
     if(!valid())return false;
     const url=new URL(browser.location.href);
-    url.searchParams.delete('escena');
+    url.searchParams.set('escena','europa');
     if(url.searchParams.get('panel')==='europa')url.searchParams.delete('panel');
     url.searchParams.set('anio',String(current.year));
     const target=url.pathname+url.search+url.hash;

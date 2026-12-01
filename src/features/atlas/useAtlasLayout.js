@@ -50,8 +50,8 @@ export function useAtlasLayout(savedSession, atlasIds) {
     let storage;
     try { storage = window.localStorage; } catch { /* Private browsing. */ }
     return {
-      desktop: readPanelLayout(storage, PANELES_STORAGE_KEY, base),
-      mobile: readPanelLayout(storage, MOBILE_PANELS_KEY, {filtros: false, biografia: true, cronologia: false}),
+      desktop: savedSession?.panelesVisibles ?? readPanelLayout(storage, PANELES_STORAGE_KEY, base),
+      mobile: savedSession?.panelesVisibles ?? readPanelLayout(storage, MOBILE_PANELS_KEY, {filtros: false, biografia: true, cronologia: false}),
     };
   });
   const panelesVisibles = panelLayouts[mobile ? 'mobile' : 'desktop'];
@@ -94,5 +94,6 @@ export function useAtlasLayout(savedSession, atlasIds) {
     setBioSectionsOpen((actuales) => ({ ...actuales, [seccion]: !actuales[seccion] }));
   }, []);
 
-  return { panelesVisibles, filterSectionsOpen, bioSectionsOpen, alternarPanelAuxiliar, alternarSeccionFiltro, alternarSeccionBio };
+  const restoreAtlasLayout = useCallback(panels => setPanelLayouts(layouts => ({...layouts, [isMobile() ? 'mobile' : 'desktop']: panels})), []);
+  return { panelesVisibles, filterSectionsOpen, bioSectionsOpen, alternarPanelAuxiliar, alternarSeccionFiltro, alternarSeccionBio, restoreAtlasLayout };
 }

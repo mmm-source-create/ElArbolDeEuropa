@@ -45,7 +45,7 @@ test('year sync preserves selection, filters, anchors and unrelated panels',()=>
   const result=new URL(fake.browser.location.href);
   assert.equal(result.pathname,'/en/person/charles-v');assert.equal(result.hash,'#details');
   assert.equal(result.searchParams.get('persona'),'CARLOS5');assert.equal(result.searchParams.get('territorio'),'Francia');
-  assert.equal(result.searchParams.get('panel'),'biografia');assert.equal(result.searchParams.has('escena'),false);
+  assert.equal(result.searchParams.get('panel'),'biografia');assert.equal(result.searchParams.get('escena'),'europa');
 });
 
 test('inactive scenes, incomplete years and disposed controllers cannot rewrite navigation',()=>{

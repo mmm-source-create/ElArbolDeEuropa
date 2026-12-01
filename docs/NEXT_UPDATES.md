@@ -1,5 +1,9 @@
 # Próximas actualizaciones / Upcoming updates
 
+[6.4.4](releases/6.4.4.md) conserva el contexto de navegación y reorganiza Europa en móvil y tableta; completa los rótulos e instituciones ingleses y reutiliza los títulos de las sesenta historias traducidas. La integración visible de fechas precisas y las efemérides permanecen pendientes.
+
+Release 6.4.4 preserves navigation context, improves Europe on phones and tablets, completes English interface and institutional labels, and reuses the sixty published story translations. Visible precise dates and the anniversary feature remain planned.
+
 [6.4.3](releases/6.4.3.md) añade una selección de cien acontecimientos con fuentes y fechas detalladas: el registro alcanza 214 entradas. La sección de efemérides continúa pendiente.
 
 Release 6.4.3 adds a sourced selection of one hundred dated events, bringing the registry to 214 entries. The anniversary section remains planned.

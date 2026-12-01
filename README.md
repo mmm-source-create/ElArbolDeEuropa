@@ -2,14 +2,13 @@
 
 Atlas histórico y genealógico para explorar personas, dinastías, territorios y sus conexiones familiares.
 
-- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.4.3**
-- [Notas de 6.4.3](docs/releases/6.4.3.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
+- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.4.4**
+- [Notas de 6.4.4](docs/releases/6.4.4.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
 
-La versión 6.4.3 documenta [cien acontecimientos del árbol](docs/reviews/6.4.3-events.md)
-([English](docs/reviews/6.4.3-events-en.md)), con fechas, calendarios y fuentes concretas.
-Las imágenes de portada siguen automáticamente los colores y tramas del mapa común.
-El control del Sacro Imperio adopta una píldora y se incorporan los escudos de
-Bentivoglio y de los Petrucci de Siena en ambas ediciones.
+La versión 6.4.4 conserva la vista, el año, las selecciones y los filtros al
+cambiar de idioma y al regresar con el historial. Reorganiza «Europa en este año»
+en pantallas estrechas y completa sus rótulos, instituciones y enlaces a historias
+en inglés. Mantiene los acontecimientos, mapas de portada y escudos de la 6.4.3.
 La web se publica en Cloudflare (Workers con Static Assets, plan gratuito).
 
 El mapa utiliza EU V Locations con superficies fechadas y fuentes consultables

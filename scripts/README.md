@@ -194,3 +194,9 @@ territorial colours and authority marks. The committed manifest verifies inputs
 and file contents; unchanged images are reused. The homepage and its image
 preloads share content-versioned URLs. The 1655 social card retains its separate
 composition script.
+
+### Europa bilingüe / Bilingual Europe
+
+`generate/generate-europe-vocabulary.mjs` se ejecuta después de generar la edición inglesa. Reutiliza sus títulos y capítulos para las tarjetas de protagonistas; comprueba que las sesenta historias conservan la misma estructura en ambas ediciones. No genera traducciones nuevas.
+
+The generator reuses published English story and chapter titles for the year view, checking chapter parity across both editions.

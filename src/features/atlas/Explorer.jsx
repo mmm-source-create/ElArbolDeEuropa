@@ -36,7 +36,8 @@ import { intersectsViewport } from "./treeViewport.js";
 import { useVirtualRows } from "./useVirtualRows.js";
 import { useViewportTask } from "./useViewportTask.js";
 import { centeredScroll } from "./virtualRows.js";
-import { readAtlasSession, shouldResumeAtlas } from "./atlasSession.js";
+import {sanitizeSession} from './atlasSession.js';
+import {atlasEntrySession, atlasLanguageUrl, storeLanguageHandoff, consumeLanguageHandoff} from './atlasNavigation.js';
 import { useAtlasSession } from "./useAtlasSession.js";
 import { useAtlasLayout } from "./useAtlasLayout.js";
 import { useFavorites } from "./useFavorites.js";
@@ -50,10 +51,12 @@ const SEARCH_TEXT_BY_ID = Object.fromEntries(PERSONAS.map(persona => [persona.id
 export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loading = false, loadError = false, onRetry, ready = true }) {
   const familyData = useMemo(() => familyIndex(PERSONAS), []);
   const [savedSession] = useState(() => {
-    try { return shouldResumeAtlas(window.location.href) ? readAtlasSession(window.sessionStorage) : null; }
-    catch { return null; }
+    let storage;
+    try { storage = window.sessionStorage; } catch { /* History remains available. */ }
+    return atlasEntrySession(window, storage);
   });
   const [atlasIds, setAtlasIds] = useState(() => savedSession ? (savedSession.atlasIds ?? null) : atlasIdsFromLocation(window.location.pathname, window.location.search, familyData));
+  useEffect(() => { try { consumeLanguageHandoff(window.sessionStorage); } catch { /* Optional storage. */ } }, []);
   const atlasSet = useMemo(() => atlasIds === null ? null : new Set(atlasIds), [atlasIds]);
   const [atlasUndo, setAtlasUndo] = useState([]);
   const [storyReturn, setStoryReturn] = useState(() => savedSession?.storyReturn || safeStoryReturn(window.location.search));
@@ -72,7 +75,9 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     applyEnglishPersonPresentation(PERSONAS);
     for (const person of PERSONAS) SEARCH_TEXT_BY_ID[person.id]=normalizaTexto([textoBusquedaPersona(person),nombrePrincipal(person)].join(' '));
   }
-  const [papalCompact, setPapalCompact] = useState(true);
+  const [papalCompact, setPapalCompact] = useState(savedSession?.papalCompact !== false);
+  const [europeView, setEuropeView] = useState(savedSession?.europeView || {eventCategory:'all',governmentQuery:'',governmentRegion:'all',peopleLimit:8});
+  const updateEuropeView = patch => setEuropeView(value => ({...value,...patch}));
   const [query, setQuery] = useState(savedSession?.query ?? "");
   const [territorialFilterMode,setTerritorialFilterMode]=useState(savedSession?.territorialFilterMode||'associated');
   const [territorios, setTerritorios] = useState(savedSession?.territorios ?? []);
@@ -113,7 +118,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     arbol: true,
     mapa: typeof window !== 'undefined' && !window.matchMedia('(max-width: 700px)').matches,
   });
-  const { panelesVisibles, filterSectionsOpen, bioSectionsOpen, alternarPanelAuxiliar, alternarSeccionFiltro, alternarSeccionBio } = useAtlasLayout(savedSession, atlasIds);
+  const { panelesVisibles, filterSectionsOpen, bioSectionsOpen, alternarPanelAuxiliar, alternarSeccionFiltro, alternarSeccionBio, restoreAtlasLayout } = useAtlasLayout(savedSession, atlasIds);
   const [atlasExpansionFeedback, setAtlasExpansionFeedback] = useState(null);
   const [personHistory, setPersonHistory] = useState(savedSession?.personHistory ?? { ids: [], index: -1 });
   const [modoTrabajo, setModoTrabajo] = useState(false);
@@ -605,11 +610,11 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     if (seleccion?.id && positions[seleccion.id]) queueViewport({treeId: seleccion.id, treeCenter: null});
   }, [papalCompact, seleccion?.id, positions, queueViewport]);
 
-  useAtlasSession({
+  const saveAtlasSession = useAtlasSession({
     ...savedSession, ready, atlasIds, query, territorios, territorialFilterMode, dinastias, titulos, siglos, relaciones, collapsedIds,
     dinastiasExpandidas, territoriosExpandidos, selectedId: seleccion?.id || null,
     currentSearchIndex, zoom, mode, connectionIds, connectionCriterion, origen, destino, modoComparacion, focoId, focoAlcance,
-    anioGlobal, atlasScene, vistasActivas, panelesVisibles, personHistory, timelineScaleIndex, timelineMode,
+    anioGlobal, atlasScene, vistasActivas, panelesVisibles, personHistory, timelineScaleIndex, timelineMode, europeView, papalCompact,
     eventoSeleccionadoId, soloFavoritos, soloDocumentados, historiaActivaId, historiaPasoIndex, storyReturn, historiaSnapshot: historiaSnapshotRef.current,
   }, scrollRef, tlScrollRef, () => {
     const top = tlScrollRef.current && timelineListRef.current ? tlScrollRef.current.scrollTop - timelineListRef.current.offsetTop : null;
@@ -899,9 +904,34 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
 
   useEffect(() => {
     if (typeof window === "undefined") return undefined;
-    const onPopState = () => {
+    const onPopState = event => {
       historyPopRef.current = true;
       setReproduciendoHistoria(false);
+      const restored = sanitizeSession(event.state?.atlasSession);
+      if (restored) {
+        setAtlasIds(restored.atlasIds); setAtlasUndo([]);
+        setQuery(restored.query); setTerritorios(restored.territorios); setDinastias(restored.dinastias);
+        setTitulos(restored.titulos); setSiglos(restored.siglos); setRelaciones(restored.relaciones);
+        setTerritorialFilterMode(restored.territorialFilterMode);
+        setSoloFavoritos(restored.soloFavoritos); setSoloDocumentados(restored.soloDocumentados);
+        setSeleccion(BY_ID[restored.selectedId] || null); setHovered(null);
+        setPersonHistory(restored.personHistory || {ids: [], index: -1});
+        setCurrentSearchIndex(restored.currentSearchIndex); setZoom(restored.zoom);
+        setMode(restored.mode); setConnectionIds(restored.connectionIds); setConnectionCriterion(restored.connectionCriterion);
+        setOrigen(restored.origen); setDestino(restored.destino); setFocoId(restored.focoId); setFocoAlcance(restored.focoAlcance);
+        setCollapsedIds(restored.collapsedIds); setDinastiasExpandidas(restored.dinastiasExpandidas); setTerritoriosExpandidos(restored.territoriosExpandidos);
+        setAtlasScene(restored.atlasScene); setAnioGlobal(restored.anioGlobal); setAnioInput(restored.anioGlobal == null ? '' : String(restored.anioGlobal));
+        setEuropeView(restored.europeView); setPapalCompact(restored.papalCompact);
+        setVistasActivas(restored.vistasActivas);
+        restoreAtlasLayout(restored.panelesVisibles);
+        setTimelineScaleIndex(restored.timelineScaleIndex); setTimelineMode(restored.timelineMode); setEventoSeleccionadoId(restored.eventoSeleccionadoId);
+        setHistoriaActivaId(restored.historiaActivaId); setHistoriaPasoIndex(restored.historiaPasoIndex); setStoryReturn(restored.storyReturn);
+        historiaSnapshotRef.current = restored.historiaSnapshot || null;
+        mapViewportRef.current = restored.mapViewport || null;
+        queueViewport({treeCenter: restored.treeCenter, timelineScroll: restored.timelineScroll, timelineAnchor: restored.timelineAnchor});
+        window.setTimeout(() => { historyPopRef.current = false; }, 0);
+        return;
+      }
       const incomingStory = resolveStoryNavigation(window.location.pathname, window.location.search, HISTORIAS);
       if (incomingStory) {
         setAtlasScene("atlas");
@@ -913,7 +943,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
       }
       const sceneParams=new URLSearchParams(window.location.search);
       setTerritorialFilterMode(sceneParams.get('criterio')==='gobierno'?'government':'associated');
-      // Only legacy links carry the scene; without it, history keeps the current scene.
+      // Old links without a scene retain their existing interpretation.
       const explicitScene=sceneParams.has('escena')||sceneParams.get('panel')==='europa';
       const incomingScene=sceneParams.get('escena')==='europa'||sceneParams.get('panel')==='europa'?'europa':'atlas';
       if(explicitScene)setAtlasScene(incomingScene);
@@ -1219,7 +1249,6 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
       return;
     }
     const rutaInicial = rutaPublicaDesdePath(window.location.pathname);
-    if (rutaInicial?.locale === "en") return;
 
     const todosTerritorios = new Set([
       ...opciones.territorios,
@@ -1398,11 +1427,9 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     if(scene==='europa'&&!Number.isInteger(anioGlobal)){setAnioGlobal(1500);setAnioInput('1500');}
     const url=new URL(window.location.href);
     if(url.searchParams.get('panel')==='europa')url.searchParams.delete('panel');
-    // V5.20 · Atlas y Europa comparten URL: la escena vive en la sesión, no en la
-    // dirección. Los enlaces antiguos con ?escena=europa se siguen leyendo.
-    url.searchParams.delete('escena');
+    url.searchParams.set('escena',scene);
     if(Number.isInteger(anioGlobal))url.searchParams.set('anio',String(anioGlobal));else if(scene==='europa')url.searchParams.set('anio','1500');
-    window.history.replaceState(window.history.state,'',url.pathname+url.search+url.hash);
+    window.history.pushState({eade:'atlas'},'',url.pathname+url.search+url.hash);
   },[anioGlobal]);
   useEuropeYearUrl({ready,scene:atlasScene,year:anioGlobal,playing:reproduciendoHistoria});
 
@@ -1427,13 +1454,12 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
 
   const cambiarIdioma = useCallback((siguiente) => {
     if (typeof window === "undefined" || !["es", "en"].includes(siguiente) || siguiente === locale) return;
-    const current = new URL(window.location.href);
-    const atlas = current.searchParams.get('atlas') === '1';
-    const path = atlas
-      ? (siguiente === 'en' ? '/en/' : '/es/')
-      : translatedEquivalent(current.pathname, siguiente) || (siguiente === "en" ? "/en/" : "/es/");
-    window.location.assign(`${path}${atlas ? current.search : ''}${current.hash}`);
-  }, [locale]);
+    const snapshot = saveAtlasSession();
+    if (!snapshot) return;
+    const url = atlasLanguageUrl(window.location.href, siguiente, snapshot);
+    try { storeLanguageHandoff(window.sessionStorage, url, snapshot); } catch { /* The URL retains the selection. */ }
+    window.location.assign(url.pathname + url.search + url.hash);
+  }, [locale, saveAtlasSession]);
 
   const getExportSelection = (scope) => {
     let ids, edges, title;
@@ -1512,7 +1538,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     hiddenByCollapse, actualizarAnioDesdeRango, confirmarAnioEscrito, restablecerAnio, moverAnioHistoria, alternarReproduccionHistoria,
     mostrarArbol, mostrarMapa, mostrarFiltros, mostrarBiografia, mostrarCronologia, vistaPrincipal, layoutLaterales,
     alternarPanelAuxiliar, personasVivasEnAnio, gobernantesActivosEnAnio, visiblePeople,
-    renderedTreeUnits, positions, canvasSize, queryTrim, searchMatchIds, papalCompact, setPapalCompact, vacancyLabels,
+    renderedTreeUnits, positions, canvasSize, queryTrim, searchMatchIds, papalCompact, setPapalCompact, europeView, updateEuropeView, vacancyLabels,
     irACoincidencia, limpiarSoloFiltros, comparePaths, comparePath,
     connectorLayerKey, connectors: [...papalLines, ...crossPartnerLines, ...connectors], scrollBy, onPointerDown,
     onPointerMove, endDrag, cambiarZoomArbol, seleccionarPersonaPorId, navegarHistorialPersona, centrarSeleccion, cerrarSeleccion,
