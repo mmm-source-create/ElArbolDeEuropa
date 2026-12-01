@@ -1,0 +1,57 @@
+{
+ "Ivrea-Chalon": {
+  "name": "Ivrea-Chalon",
+  "es": [
+   "Rama condal de la casa de Ivrea, de origen anscárida,, llamada de Ivrea por la marca del norte de Italia que gobernó en el siglo X. Su rama principal rigió el condado palatino de Borgoña, el futuro Franco Condado, y otra rama reinó en Castilla y León.",
+   "Otón Guillermo, hijo de Adalberto de Ivrea, fue el primer conde de Borgoña a finales del siglo X. Raimundo, hijo del conde Guillermo I, pasó a Castilla y fundó allí la rama que se trata como casa de Ivrea-Borgoña.",
+   "Hugo de Chalon, de una rama colateral, gobernó el condado por su matrimonio con la condesa Adelaida desde 1236. Su hijo Otón IV le sucedió y en 1285 se casó con Mahaut de Artois, un enlace que acercó el condado a la monarquía francesa.",
+   "Juana II, hija de Otón IV y Mahaut, llevó el condado a su marido Felipe V de Francia; su hermana Blanca se casó con Carlos IV. La línea de Chalon-Arlay prolongó el apellido como príncipes de Orange hasta 1530."
+  ],
+  "en": [
+   "The comital branch of the house of Ivrea, of Anscarid origin,, named after the march of Ivrea in northern Italy that it ruled in the tenth century. Its main branch governed the palatine County of Burgundy, later Franche-Comté, and another branch reigned in Castile and León.",
+   "Otto William, son of Adalbert of Ivrea, became the first count of Burgundy in the late tenth century. Raymond, son of Count William I, went to Castile and founded the branch treated here as the house of Ivrea-Burgundy.",
+   "Hugh of Chalon, of a collateral branch, governed the county through his marriage to Countess Adelaide from 1236. Their son Otto IV succeeded and in 1285 married Mahaut of Artois, a match that drew the county towards the French monarchy.",
+   "Joan II, daughter of Otto IV and Mahaut, brought the county to her husband Philip V of France; her sister Blanche married Charles IV. The Chalon-Arlay line carried the name on as princes of Orange until 1530."
+  ],
+  "territories": [
+   "Condado de Borgoña"
+  ],
+  "people": [
+   "OTON4BORG",
+   "JUANA2BORG",
+   "BLANCABORG1296"
+  ],
+  "refs": [
+   "https://hls-dhs-dss.ch/fr/articles/019511/2005-02-09/",
+   "https://hls-dhs-dss.ch/fr/articles/047795/2020-05-28/",
+   "https://halshs.archives-ouvertes.fr/hal-03250433v1/file/2-Delobette-Brocard.pdf"
+  ]
+ },
+ "Molina": {
+  "name": "Molina",
+  "es": [
+   "Línea del infante Alfonso, hijo de Alfonso IX de León y de Berenguela de Castilla, que obtuvo el señorío de Molina y Mesa. Su hija María de Molina fue reina de Castilla y regente durante dos minorías.",
+   "Alfonso se casó en 1240 con Mafalda González de Lara, heredera de Molina. A la muerte del padre de ella, en 1243, gobernó el señorío por su mujer y, después, solo, como fijaban las capitulaciones matrimoniales.",
+   "De su matrimonio con Mayor Alfonso de Meneses nació María, que se casó con Sancho IV en 1282. Como reina y como regente de Fernando IV y de Alfonso XI defendió la sucesión frente a los infantes de la Cerda y a la nobleza.",
+   "Alfonso murió en Salamanca el 6 de enero de 1272. El señorío pasó a su hija Blanca y, tras ella, a María, que lo incorporó a la Corona. Sus armas unen el león de León con una bordura de Castilla."
+  ],
+  "en": [
+   "The line of the infante Alfonso, son of Alfonso IX of León and Berengaria of Castile, who acquired the lordship of Molina and Mesa. His daughter María de Molina became Queen of Castile and regent during two minorities.",
+   "Alfonso married Mafalda González de Lara, heiress of Molina, in 1240. When her father died in 1243 he governed the lordship through his wife and later alone, as the marriage settlement provided.",
+   "His marriage to Mayor Alfonso de Meneses produced María, who married Sancho IV in 1282. As queen and as regent for Ferdinand IV and Alfonso XI she defended the succession against the La Cerda infantes and the nobility.",
+   "Alfonso died at Salamanca on 6 January 1272. The lordship passed to his daughter Blanca and then to María, who joined it to the Crown. His arms combine the lion of León with a bordure of Castile."
+  ],
+  "territories": [
+   "Castilla",
+   "León"
+  ],
+  "people": [
+   "ALFMOL",
+   "MARIAMOL"
+  ],
+  "refs": [
+   "https://www.enciclopedia.cat/gran-enciclopedia-catalana/maria-de-molina",
+   "https://www.enciclopedia.cat/gran-enciclopedia-catalana/berenguera-i-de-castella"
+  ]
+ }
+}

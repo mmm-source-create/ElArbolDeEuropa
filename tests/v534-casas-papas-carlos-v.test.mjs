@@ -37,7 +37,8 @@ test('Gorizia y los Ludovingios tienen escudo, y las casas duplicadas se fusiona
     assert.ok(!houses.has(old), old);
   for (const id of ['ODONBORG', 'ADELBORG', 'MARGBORG', 'ISABBORG']) assert.equal(person(id).dinastia, 'Borgoña', id);
   for (const id of ['PED1PORT', 'FERN1PORT', 'JUANPORT', 'BEATPORT']) assert.equal(person(id).dinastia, 'Borgoña-Portugal', id);
-  assert.equal(person('OTON4BORG').dinastia, 'Ivrea-Borgoña');
+  // 6.4.5: the comital line becomes Ivrea-Chalon; the merged “Ivrea” keeps its redirect.
+  assert.equal(person('OTON4BORG').dinastia, 'Ivrea-Chalon');
   assert.equal(person('KNUT2SUE').dinastia, 'Erik');
   const vercel = JSON.parse(read('routes.json'));
   for (const slug of ['ivrea', 'lancaster', 'armanac', 'folkunga'])

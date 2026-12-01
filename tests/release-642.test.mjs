@@ -31,7 +31,7 @@ test('642: calendar arithmetic preserves Julian leap days and the 1582 transitio
 });
 
 test('642: every dated event has bilingual evidence and a live person destination',()=>{
- assert.deepEqual(auditHistoricalDates(),[]);assert.equal(HISTORICAL_EVENTS.filter(e=>e.seleccion!=='6.4.3').length,114);
+ assert.deepEqual(auditHistoricalDates(),[]);assert.equal(HISTORICAL_EVENTS.filter(e=>!['6.4.3','6.4.5'].includes(e.seleccion)).length,114);
  for(const e of HISTORICAL_EVENTS){assert(!e.titulo.es.includes('PAPA_'));assert(people.has(e.destino.id));if(['nacimiento','fallecimiento'].includes(e.tipo))assert(!e.fin,'uncertainty is not an event duration');}
  const disputed=HISTORICAL_EVENTS.find(e=>e.id==='death-ANTIPAPA_BENEDICTO13');
  assert.equal(disputed.inicio.valor,'1423-05-23');assert.equal(disputed.inicio.certeza,'discutida');assert.equal(disputed.inicio.alternativas[0].valor,'1422-11-29');

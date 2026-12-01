@@ -64,9 +64,9 @@ export const CASAS_V534 = {
     resumen: 'La rama de la casa condal de Borgoña, de origen anscárida (casa de Ivrea), que reinó en Castilla y León desde Alfonso VII (1126) hasta Pedro I (1369). Otra rama de la misma casa gobernó el condado de Borgoña.',
     origen: 'Raimundo de Borgoña, hijo del conde Guillermo I de Borgoña, se casó en 1090 con Urraca, hija de Alfonso VI. Su hijo Alfonso VII sucedió a su madre en 1126 y dio comienzo a la llamada dinastía borgoñona de Castilla.',
     trayectoria: 'Alfonso VII volvió a repartir Castilla y León entre sus hijos. Alfonso VIII venció en las Navas de Tolosa (1212). Fernando III, hijo de Berenguela y de Alfonso IX, reunió definitivamente las dos coronas en 1230 y conquistó Córdoba y Sevilla. Le sucedieron Alfonso X el Sabio, Sancho IV, Fernando IV y Alfonso XI.',
-    legado: 'Pedro I murió en Montiel en 1369 a manos de su hermanastro Enrique, hijo de Alfonso XI y fundador de la casa de Trastámara. En el condado de Borgoña, Otón IV y sus hijas Juana II y Blanca, de la rama de los condes de Chalon, llevaron la herencia condal a los reyes de Francia. La historiografía denomina a la rama castellana casa de Borgoña o de Ivrea.',
+    legado: 'Pedro I murió en Montiel en 1369 a manos de su hermanastro Enrique, hijo de Alfonso XI y fundador de la casa de Trastámara. La rama condal de Borgoña tiene su propia historia como casa de Ivrea-Chalon, y la línea de Alfonso de Molina, como casa de Molina. La historiografía denomina a la rama castellana casa de Borgoña o de Ivrea.',
     territorios: ['Castilla', 'León', 'Condado de Borgoña'],
-    protagonistas: ['ALF8CAST', 'BERENGCAST', 'ALF9LEON', 'FERN3', 'ALF10', 'SANCHO4', 'FERN4', 'ALF11', 'PEDRO1CAST', 'OTON4BORG', 'JUANA2BORG'],
+    protagonistas: ['ALF8CAST', 'BERENGCAST', 'ALF9LEON', 'FERN3', 'ALF10', 'SANCHO4', 'FERN4', 'ALF11', 'PEDRO1CAST'],
     fuentes: [GEC('ramon-de-borgonya'), GEC('regne-de-castella'), MEDLANDS],
   },
 };

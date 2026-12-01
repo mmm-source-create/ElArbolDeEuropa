@@ -1,0 +1,2452 @@
+[
+  {
+    "id": "key645-birth-fel2fra",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Felipe II de Francia",
+      "en": "Birth of Philip II of France"
+    },
+    "personas": [
+      "FEL2FRA"
+    ],
+    "inicio": {
+      "valor": "1165-08-21",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Philipp II., Frankreich, König",
+        "url": "https://d-nb.info/gnd/118593943",
+        "locator": "Datos de vida de la ficha: nacimiento el 21.08.1165 en Gonesse.",
+        "locatorEn": "Life data in the record: born 21.08.1165 at Gonesse."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL2FRA"
+    }
+  },
+  {
+    "id": "key645-birth-jaime1ar",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Jaime I de Aragón",
+      "en": "Birth of James I of Aragon"
+    },
+    "personas": [
+      "JAIME1AR"
+    ],
+    "inicio": {
+      "valor": "1208-02-22",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Jakob I., Aragonien, König",
+        "url": "https://d-nb.info/gnd/118711512",
+        "locator": "Datos de vida de la ficha: nacimiento el 22.02.1208 en Montpellier.",
+        "locatorEn": "Life data in the record: born 22.02.1208 at Montpellier."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JAIME1AR"
+    }
+  },
+  {
+    "id": "key645-muret-1213",
+    "seleccion": "6.4.5",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Muret",
+      "en": "Battle of Muret"
+    },
+    "personas": [
+      "PEDRO2AR"
+    ],
+    "inicio": {
+      "valor": "1213-09-13",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "discutida",
+      "alternativas": [
+        {
+          "valor": "1213-09-12",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "discutida"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "Gran Enciclopèdia Catalana · Batalla de Muret",
+        "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/batalla-de-muret",
+        "locator": "Primera frase: batalla librada el 13 de septiembre de 1213 (el 12, según otras versiones) entre Pedro el Católico y los cruzados de Simón de Montfort.",
+        "locatorEn": "Opening sentence: battle fought on 13 September 1213 (the 12th according to other accounts) between Peter the Catholic and Simon de Montfort’s crusaders."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PEDRO2AR"
+    },
+    "notas": {
+      "es": "La enciclopedia da el 13 de septiembre y recoge el 12 que proponen otras versiones; se conservan ambas fechas.",
+      "en": "The encyclopedia gives 13 September and records the 12th proposed by other accounts; both dates are kept."
+    }
+  },
+  {
+    "id": "key645-birth-alf10",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Alfonso X de Castilla",
+      "en": "Birth of Alfonso X of Castile"
+    },
+    "personas": [
+      "ALF10"
+    ],
+    "inicio": {
+      "valor": "1221-11-26",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Alfons X., Kastilien-Léon, König",
+        "url": "https://d-nb.info/gnd/11864811X",
+        "locator": "Datos de vida de la ficha: nacimiento el 26.11.1221 en Toledo.",
+        "locatorEn": "Life data in the record: born 26.11.1221 at Toledo."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ALF10"
+    }
+  },
+  {
+    "id": "key645-death-fel2fra",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Felipe II de Francia",
+      "en": "Death of Philip II of France"
+    },
+    "personas": [
+      "FEL2FRA"
+    ],
+    "inicio": {
+      "valor": "1223-07-14",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Philipp II., Frankreich, König",
+        "url": "https://d-nb.info/gnd/118593943",
+        "locator": "Datos de vida de la ficha: muerte el 14.07.1223 en Mantes-la-Jolie.",
+        "locatorEn": "Life data in the record: died 14.07.1223 at Mantes-la-Jolie."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL2FRA"
+    }
+  },
+  {
+    "id": "key645-birth-fel3fra",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Felipe III de Francia",
+      "en": "Birth of Philip III of France"
+    },
+    "personas": [
+      "FEL3FRA"
+    ],
+    "inicio": {
+      "valor": "1245-04-03",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Philipp III., Frankreich, König",
+        "url": "https://d-nb.info/gnd/118791850",
+        "locator": "Datos de vida de la ficha: nacimiento el 03.04.1245.",
+        "locatorEn": "Life data in the record: born 03.04.1245."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL3FRA"
+    }
+  },
+  {
+    "id": "key645-death-fern3",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Fernando III de Castilla",
+      "en": "Death of Ferdinand III of Castile"
+    },
+    "personas": [
+      "FERN3"
+    ],
+    "inicio": {
+      "valor": "1252-05-30",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Ferdinand III., Kastilien-León, König",
+        "url": "https://d-nb.info/gnd/119146193",
+        "locator": "Datos de vida de la ficha: muerte el 30.05.1252 en Sevilla.",
+        "locatorEn": "Life data in the record: died 30.05.1252 at Sevilla."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FERN3"
+    }
+  },
+  {
+    "id": "key645-corbeil-1258",
+    "seleccion": "6.4.5",
+    "tipo": "tratado",
+    "titulo": {
+      "es": "Tratado de Corbeil",
+      "en": "Treaty of Corbeil"
+    },
+    "personas": [
+      "JAIME1AR",
+      "LUIS9"
+    ],
+    "inicio": {
+      "valor": "1258-05-11",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Gran Enciclopèdia Catalana · Tractat de Corbeil",
+        "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/tractat-de-corbeil",
+        "locator": "Párrafo de la negociación: los representantes de Jaime I y de Luis IX firmaron en Corbeil, el 11 de mayo de 1258, dos pactos.",
+        "locatorEn": "Negotiation paragraph: the representatives of James I and Louis IX signed two agreements at Corbeil on 11 May 1258."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JAIME1AR"
+    }
+  },
+  {
+    "id": "key645-death-jaime1ar",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Jaime I de Aragón",
+      "en": "Death of James I of Aragon"
+    },
+    "personas": [
+      "JAIME1AR"
+    ],
+    "inicio": {
+      "valor": "1276-07-27",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Jakob I., Aragonien, König",
+        "url": "https://d-nb.info/gnd/118711512",
+        "locator": "Datos de vida de la ficha: muerte el 27.07.1276 en Valencia.",
+        "locatorEn": "Life data in the record: died 27.07.1276 at Valencia."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JAIME1AR"
+    }
+  },
+  {
+    "id": "key645-death-alf10",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Alfonso X de Castilla",
+      "en": "Death of Alfonso X of Castile"
+    },
+    "personas": [
+      "ALF10"
+    ],
+    "inicio": {
+      "valor": "1284-04-04",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Alfons X., Kastilien-Léon, König",
+        "url": "https://d-nb.info/gnd/11864811X",
+        "locator": "Datos de vida de la ficha: muerte el 04.04.1284 en Sevilla.",
+        "locatorEn": "Life data in the record: died 04.04.1284 at Sevilla."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ALF10"
+    }
+  },
+  {
+    "id": "key645-birth-casi3",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Casimiro III de Polonia",
+      "en": "Birth of Casimir III of Poland"
+    },
+    "personas": [
+      "CASI3"
+    ],
+    "inicio": {
+      "valor": "1310-04-30",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Kasimir III., Polen, König",
+        "url": "https://d-nb.info/gnd/118560425",
+        "locator": "Datos de vida de la ficha: nacimiento el 30.04.1310 en Kowal.",
+        "locatorEn": "Life data in the record: born 30.04.1310 at Kowal."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CASI3"
+    }
+  },
+  {
+    "id": "key645-birth-eduardo3ing",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Eduardo III de Inglaterra",
+      "en": "Birth of Edward III of England"
+    },
+    "personas": [
+      "EDUARDO3ING"
+    ],
+    "inicio": {
+      "valor": "1312-11-13",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Eduard III., England, König",
+        "url": "https://d-nb.info/gnd/118687883",
+        "locator": "Datos de vida de la ficha: nacimiento el 13.11.1312 en Windsor Castle (Windsor).",
+        "locatorEn": "Life data in the record: born 13.11.1312 at Windsor Castle (Windsor)."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "EDUARDO3ING"
+    }
+  },
+  {
+    "id": "key645-death-fel4fra",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Felipe IV de Francia",
+      "en": "Death of Philip IV of France"
+    },
+    "personas": [
+      "FEL4FRA"
+    ],
+    "inicio": {
+      "valor": "1314-11-29",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Philipp IV., Frankreich, König",
+        "url": "https://d-nb.info/gnd/118742175",
+        "locator": "Datos de vida de la ficha: muerte el 29.11.1314 en Fontainebleau.",
+        "locatorEn": "Life data in the record: died 29.11.1314 at Fontainebleau."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL4FRA"
+    }
+  },
+  {
+    "id": "key645-birth-carlos4",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Carlos IV de Luxemburgo",
+      "en": "Birth of Charles IV of Luxembourg"
+    },
+    "personas": [
+      "CARLOS4"
+    ],
+    "inicio": {
+      "valor": "1316-05-14",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Karl IV., Heiliges Römisches Reich, Kaiser",
+        "url": "https://d-nb.info/gnd/118560085",
+        "locator": "Datos de vida de la ficha: nacimiento el 14.05.1316 en Prag.",
+        "locatorEn": "Life data in the record: born 14.05.1316 at Prag."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS4"
+    }
+  },
+  {
+    "id": "key645-birth-carlos5fra",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Carlos V de Francia",
+      "en": "Birth of Charles V of France"
+    },
+    "personas": [
+      "CARLOS5FRA"
+    ],
+    "inicio": {
+      "valor": "1338-01-21",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Karl V., Frankreich, König",
+        "url": "https://d-nb.info/gnd/118776754",
+        "locator": "Datos de vida de la ficha: nacimiento el 21.01.1338 en Vincennes.",
+        "locatorEn": "Life data in the record: born 21.01.1338 at Vincennes."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS5FRA"
+    }
+  },
+  {
+    "id": "key645-salado-1340",
+    "seleccion": "6.4.5",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla del Salado",
+      "en": "Battle of the Río Salado"
+    },
+    "personas": [
+      "ALF11"
+    ],
+    "inicio": {
+      "valor": "1340-10-30",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Gran Enciclopèdia Catalana · Batalla del Salado",
+        "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/batalla-del-salado",
+        "locator": "Primera frase: combate a orillas del río Salado, cerca de Cádiz, el 30 de octubre de 1340, entre Alfonso XI y el sultán benimerín Abu-l-Hasan.",
+        "locatorEn": "Opening sentence: fought on the banks of the Salado near Cádiz on 30 October 1340 between Alfonso XI and the Marinid sultan Abu al-Hasan."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ALF11"
+    }
+  },
+  {
+    "id": "key645-birth-segis1",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Segismundo de Luxemburgo",
+      "en": "Birth of Sigismund of Luxembourg"
+    },
+    "personas": [
+      "SEGIS1"
+    ],
+    "inicio": {
+      "valor": "1368-02-15",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Sigismund, Heiliges Römisches Reich, Kaiser",
+        "url": "https://d-nb.info/gnd/118614185",
+        "locator": "Datos de vida de la ficha: nacimiento el 15.02.1368 en Nürnberg.",
+        "locatorEn": "Life data in the record: born 15.02.1368 at Nürnberg."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "SEGIS1"
+    }
+  },
+  {
+    "id": "key645-death-pedro1cast",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Pedro I de Castilla",
+      "en": "Death of Peter I of Castile"
+    },
+    "personas": [
+      "PEDRO1CAST"
+    ],
+    "inicio": {
+      "valor": "1369-03-22",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Peter I., Kastilien-León, König",
+        "url": "https://d-nb.info/gnd/118790528",
+        "locator": "Datos de vida de la ficha: muerte el 22.03.1369.",
+        "locatorEn": "Life data in the record: died 22.03.1369."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PEDRO1CAST"
+    }
+  },
+  {
+    "id": "key645-death-casi3",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Casimiro III de Polonia",
+      "en": "Death of Casimir III of Poland"
+    },
+    "personas": [
+      "CASI3"
+    ],
+    "inicio": {
+      "valor": "1370-11-05",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Kasimir III., Polen, König",
+        "url": "https://d-nb.info/gnd/118560425",
+        "locator": "Datos de vida de la ficha: muerte el 05.11.1370 en Krakau.",
+        "locatorEn": "Life data in the record: died 05.11.1370 at Krakau."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CASI3"
+    }
+  },
+  {
+    "id": "key645-death-eduardo3ing",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Eduardo III de Inglaterra",
+      "en": "Death of Edward III of England"
+    },
+    "personas": [
+      "EDUARDO3ING"
+    ],
+    "inicio": {
+      "valor": "1377-06-21",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Eduard III., England, König",
+        "url": "https://d-nb.info/gnd/118687883",
+        "locator": "Datos de vida de la ficha: muerte el 21.06.1377 en Richmond Castle (Richmond, North Yorkshire).",
+        "locatorEn": "Life data in the record: died 21.06.1377 at Richmond Castle (Richmond, North Yorkshire)."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "EDUARDO3ING"
+    }
+  },
+  {
+    "id": "key645-death-carlos4",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Carlos IV de Luxemburgo",
+      "en": "Death of Charles IV of Luxembourg"
+    },
+    "personas": [
+      "CARLOS4"
+    ],
+    "inicio": {
+      "valor": "1378-11-29",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Karl IV., Heiliges Römisches Reich, Kaiser",
+        "url": "https://d-nb.info/gnd/118560085",
+        "locator": "Datos de vida de la ficha: muerte el 29.11.1378 en Prag.",
+        "locatorEn": "Life data in the record: died 29.11.1378 at Prag."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS4"
+    }
+  },
+  {
+    "id": "key645-grunwald-1410",
+    "seleccion": "6.4.5",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Grunwald",
+      "en": "Battle of Grunwald"
+    },
+    "personas": [
+      "LADI2"
+    ],
+    "inicio": {
+      "valor": "1410-07-15",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Zintegrowana Platforma Edukacyjna · Bitwa grunwaldzka",
+        "url": "https://zpe.gov.pl/a/jakie-znaczenie-miala-bitwa-grunwaldzka/Du6Jq8PmW",
+        "locator": "Cronología de la lección: 15 de julio de 1410, batalla de Grunwald.",
+        "locatorEn": "Lesson timeline: 15 July 1410, Battle of Grunwald."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LADI2"
+    }
+  },
+  {
+    "id": "key645-birth-fed3hab",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Federico III del Sacro Imperio",
+      "en": "Birth of Frederick III of the Holy Roman Empire"
+    },
+    "personas": [
+      "FED3HAB"
+    ],
+    "inicio": {
+      "valor": "1415-09-21",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Friedrich III., Heiliges Römisches Reich, Kaiser",
+        "url": "https://d-nb.info/gnd/118535773",
+        "locator": "Datos de vida de la ficha: nacimiento el 21.09.1415 en Innsbruck.",
+        "locatorEn": "Life data in the record: born 21.09.1415 at Innsbruck."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FED3HAB"
+    }
+  },
+  {
+    "id": "key645-death-segis1",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Segismundo de Luxemburgo",
+      "en": "Death of Sigismund of Luxembourg"
+    },
+    "personas": [
+      "SEGIS1"
+    ],
+    "inicio": {
+      "valor": "1437-12-09",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Sigismund, Heiliges Römisches Reich, Kaiser",
+        "url": "https://d-nb.info/gnd/118614185",
+        "locator": "Datos de vida de la ficha: muerte el 09.12.1437 en Znojmo.",
+        "locatorEn": "Life data in the record: died 09.12.1437 at Znojmo."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "SEGIS1"
+    }
+  },
+  {
+    "id": "key645-birth-matias1hun",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Matías Corvino",
+      "en": "Birth of Matthias Corvinus"
+    },
+    "personas": [
+      "MATIAS1HUN"
+    ],
+    "inicio": {
+      "valor": "1443-02-23",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Matthias I., Ungarn, König",
+        "url": "https://d-nb.info/gnd/118579029",
+        "locator": "Datos de vida de la ficha: nacimiento el 23.02.1443 en Klausenburg.",
+        "locatorEn": "Life data in the record: born 23.02.1443 at Klausenburg."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MATIAS1HUN"
+    }
+  },
+  {
+    "id": "key645-birth-maxim1",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Maximiliano I",
+      "en": "Birth of Maximilian I"
+    },
+    "personas": [
+      "MAXIM1"
+    ],
+    "inicio": {
+      "valor": "1459-03-22",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Maximilian I., Heiliges Römisches Reich, Kaiser",
+        "url": "https://d-nb.info/gnd/118579371",
+        "locator": "Datos de vida de la ficha: nacimiento el 22.03.1459 en Wiener Neustadt.",
+        "locatorEn": "Life data in the record: born 22.03.1459 at Wiener Neustadt."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MAXIM1"
+    }
+  },
+  {
+    "id": "key645-birth-luis12fra",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Luis XII de Francia",
+      "en": "Birth of Louis XII of France"
+    },
+    "personas": [
+      "LUIS12FRA"
+    ],
+    "inicio": {
+      "valor": "1462-06-27",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Ludwig XII., Frankreich, König",
+        "url": "https://d-nb.info/gnd/118780735",
+        "locator": "Datos de vida de la ficha: nacimiento el 27.06.1462 en Blois.",
+        "locatorEn": "Life data in the record: born 27.06.1462 at Blois."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS12FRA"
+    }
+  },
+  {
+    "id": "key645-death-matias1hun",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Matías Corvino",
+      "en": "Death of Matthias Corvinus"
+    },
+    "personas": [
+      "MATIAS1HUN"
+    ],
+    "inicio": {
+      "valor": "1490-04-06",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Matthias I., Ungarn, König",
+        "url": "https://d-nb.info/gnd/118579029",
+        "locator": "Datos de vida de la ficha: muerte el 06.04.1490 en Wien.",
+        "locatorEn": "Life data in the record: died 06.04.1490 at Wien."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MATIAS1HUN"
+    }
+  },
+  {
+    "id": "key645-death-fed3hab",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Federico III del Sacro Imperio",
+      "en": "Death of Frederick III of the Holy Roman Empire"
+    },
+    "personas": [
+      "FED3HAB"
+    ],
+    "inicio": {
+      "valor": "1493-08-19",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Friedrich III., Heiliges Römisches Reich, Kaiser",
+        "url": "https://d-nb.info/gnd/118535773",
+        "locator": "Datos de vida de la ficha: muerte el 19.08.1493 en Linz.",
+        "locatorEn": "Life data in the record: died 19.08.1493 at Linz."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FED3HAB"
+    }
+  },
+  {
+    "id": "key645-tordesillas-1494",
+    "seleccion": "6.4.5",
+    "tipo": "tratado",
+    "titulo": {
+      "es": "Tratado de Tordesillas",
+      "en": "Treaty of Tordesillas"
+    },
+    "personas": [
+      "ISAB1CAST",
+      "FERN2ARAG",
+      "JUAN2PORT"
+    ],
+    "inicio": {
+      "valor": "1494-06-07",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "La Moncloa · The Treaty of Tordesillas on show",
+        "url": "https://www.lamoncloa.gob.es/lang/en/gobierno/news/Paginas/2019/20190606tordesillas.aspx",
+        "locator": "Primer párrafo: el tratado entre los Reyes Católicos y Juan II de Portugal se firmó el 7 de junio de 1494; se conserva en el Archivo General de Indias.",
+        "locatorEn": "Opening paragraph: the treaty between the Catholic Monarchs and John II of Portugal was signed on 7 June 1494; it is kept at the General Archive of the Indies."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ISAB1CAST"
+    },
+    "notas": {
+      "es": "Fecha de la firma en Tordesillas. Las ratificaciones de ambas coronas siguieron en julio y septiembre.",
+      "en": "Date of signature at Tordesillas. Both crowns ratified it in July and September."
+    }
+  },
+  {
+    "id": "key645-birth-fran1fra",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Francisco I de Francia",
+      "en": "Birth of Francis I of France"
+    },
+    "personas": [
+      "FRAN1FRA"
+    ],
+    "inicio": {
+      "valor": "1494-09-12",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Franz I., Frankreich, König",
+        "url": "https://d-nb.info/gnd/118534947",
+        "locator": "Datos de vida de la ficha: nacimiento el 12.09.1494 en Cognac.",
+        "locatorEn": "Life data in the record: born 12.09.1494 at Cognac."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRAN1FRA"
+    }
+  },
+  {
+    "id": "key645-birth-fern1emp",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Fernando I de Habsburgo",
+      "en": "Birth of Ferdinand I of the Holy Roman Empire"
+    },
+    "personas": [
+      "FERN1EMP"
+    ],
+    "inicio": {
+      "valor": "1503-03-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Ferdinand I., Heiliges Römisches Reich, Kaiser",
+        "url": "https://d-nb.info/gnd/118532502",
+        "locator": "Datos de vida de la ficha: nacimiento el 10.03.1503 en Alcalá de Henares.",
+        "locatorEn": "Life data in the record: born 10.03.1503 at Alcalá de Henares."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FERN1EMP"
+    }
+  },
+  {
+    "id": "key645-death-luis12fra",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Luis XII de Francia",
+      "en": "Death of Louis XII of France"
+    },
+    "personas": [
+      "LUIS12FRA"
+    ],
+    "inicio": {
+      "valor": "1515-01-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Ludwig XII., Frankreich, König",
+        "url": "https://d-nb.info/gnd/118780735",
+        "locator": "Datos de vida de la ficha: muerte el 01.01.1515 en Paris.",
+        "locatorEn": "Life data in the record: died 01.01.1515 at Paris."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS12FRA"
+    }
+  },
+  {
+    "id": "key645-death-maxim1",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Maximiliano I",
+      "en": "Death of Maximilian I"
+    },
+    "personas": [
+      "MAXIM1"
+    ],
+    "inicio": {
+      "valor": "1519-01-12",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Maximilian I., Heiliges Römisches Reich, Kaiser",
+        "url": "https://d-nb.info/gnd/118579371",
+        "locator": "Datos de vida de la ficha: muerte el 12.01.1519 en Wels.",
+        "locatorEn": "Life data in the record: died 12.01.1519 at Wels."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MAXIM1"
+    }
+  },
+  {
+    "id": "key645-birth-segis2jag",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Segismundo II Augusto",
+      "en": "Birth of Sigismund II Augustus"
+    },
+    "personas": [
+      "SEGIS2JAG"
+    ],
+    "inicio": {
+      "valor": "1520-08-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Zygmunt August II., Polen, König",
+        "url": "https://d-nb.info/gnd/118614193",
+        "locator": "Datos de vida de la ficha: nacimiento el 01.08.1520 en Krakau.",
+        "locatorEn": "Life data in the record: born 01.08.1520 at Krakau."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "SEGIS2JAG"
+    }
+  },
+  {
+    "id": "key645-birth-fel2esp",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Felipe II de España",
+      "en": "Birth of Philip II of Spain"
+    },
+    "personas": [
+      "FEL2ESP"
+    ],
+    "inicio": {
+      "valor": "1527-05-21",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Philipp II., Spanien, König",
+        "url": "https://d-nb.info/gnd/118593862",
+        "locator": "Datos de vida de la ficha: nacimiento el 21.05.1527 en Valladolid.",
+        "locatorEn": "Life data in the record: born 21.05.1527 at Valladolid."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL2ESP"
+    }
+  },
+  {
+    "id": "key645-bolonia-1530",
+    "seleccion": "6.4.5",
+    "tipo": "coronacion",
+    "titulo": {
+      "es": "Coronación imperial de Carlos V en Bolonia",
+      "en": "Imperial coronation of Charles V at Bologna"
+    },
+    "personas": [
+      "CARLOS5"
+    ],
+    "inicio": {
+      "valor": "1530-02-24",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Enciclopedia dei Papi · Clemente VII",
+        "url": "https://www.treccani.it/enciclopedia/clemente-vii_(Enciclopedia-dei-Papi)/",
+        "locator": "Párrafo de Bolonia: el 22 de febrero de 1530, coronación con la corona de hierro en la capilla del Palacio Público; el 24, en San Petronio, la imperial.",
+        "locatorEn": "Bologna paragraph: on 22 February 1530 the iron-crown coronation in the chapel of the Palazzo Pubblico; on the 24th, in San Petronio, the imperial one."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS5"
+    },
+    "notas": {
+      "es": "Dos días antes, el 22 de febrero, Carlos recibió en la capilla del Palacio Público la corona de hierro de rey de Italia.",
+      "en": "Two days earlier, on 22 February, Charles received the iron crown of the King of Italy in the chapel of the Palazzo Pubblico."
+    },
+    "hitos": [
+      {
+        "titulo": {
+          "es": "Coronación con la corona de hierro",
+          "en": "Coronation with the iron crown"
+        },
+        "fecha": {
+          "valor": "1530-02-22",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "documentada"
+        },
+        "fuentes": [
+          {
+            "title": "Treccani · Enciclopedia dei Papi · Clemente VII",
+            "url": "https://www.treccani.it/enciclopedia/clemente-vii_(Enciclopedia-dei-Papi)/",
+            "locator": "Párrafo de Bolonia: el 22 de febrero de 1530, coronación con la corona de hierro en la capilla del Palacio Público; el 24, en San Petronio, la imperial.",
+            "locatorEn": "Bologna paragraph: on 22 February 1530 the iron-crown coronation in the chapel of the Palazzo Pubblico; on the 24th, in San Petronio, the imperial one."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "key645-birth-isabel1ing",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Isabel I de Inglaterra",
+      "en": "Birth of Elizabeth I of England"
+    },
+    "personas": [
+      "ISABEL1ING"
+    ],
+    "inicio": {
+      "valor": "1533-09-07",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Elisabeth I., England, Königin",
+        "url": "https://d-nb.info/gnd/118529870",
+        "locator": "Datos de vida de la ficha: nacimiento el 07.09.1533 en Greenwich.",
+        "locatorEn": "Life data in the record: born 07.09.1533 at Greenwich."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ISABEL1ING"
+    }
+  },
+  {
+    "id": "key645-death-fran1fra",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Francisco I de Francia",
+      "en": "Death of Francis I of France"
+    },
+    "personas": [
+      "FRAN1FRA"
+    ],
+    "inicio": {
+      "valor": "1547-03-31",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Franz I., Frankreich, König",
+        "url": "https://d-nb.info/gnd/118534947",
+        "locator": "Datos de vida de la ficha: muerte el 31.03.1547 en Rambouillet.",
+        "locatorEn": "Life data in the record: died 31.03.1547 at Rambouillet."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRAN1FRA"
+    }
+  },
+  {
+    "id": "key645-birth-rodolfo2hre",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Rodolfo II del Sacro Imperio",
+      "en": "Birth of Rudolf II of the Holy Roman Empire"
+    },
+    "personas": [
+      "RODOLFO2HRE"
+    ],
+    "inicio": {
+      "valor": "1552-07-18",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Rudolf II., Heiliges Römisches Reich, Kaiser",
+        "url": "https://d-nb.info/gnd/118603701",
+        "locator": "Datos de vida de la ficha: nacimiento el 18.07.1552 en Wien.",
+        "locatorEn": "Life data in the record: born 18.07.1552 at Wien."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "RODOLFO2HRE"
+    }
+  },
+  {
+    "id": "key645-birth-enriq4fra",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Enrique IV de Francia",
+      "en": "Birth of Henry IV of France"
+    },
+    "personas": [
+      "ENRIQ4FRA"
+    ],
+    "inicio": {
+      "valor": "1553-12-13",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Heinrich IV., Frankreich, König",
+        "url": "https://d-nb.info/gnd/118548174",
+        "locator": "Datos de vida de la ficha: nacimiento el 13.12.1553 en Pau.",
+        "locatorEn": "Life data in the record: born 13.12.1553 at Pau."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ4FRA"
+    }
+  },
+  {
+    "id": "key645-winchester-1554",
+    "seleccion": "6.4.5",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Felipe de España y María I de Inglaterra",
+      "en": "Marriage of Philip of Spain and Mary I of England"
+    },
+    "personas": [
+      "FEL2ESP",
+      "MARIA1ING"
+    ],
+    "inicio": {
+      "valor": "1554-07-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Winchester Cathedral · Queen Mary Chair",
+        "url": "https://www.winchester-cathedral.org.uk/queen-mary-chair/",
+        "locator": "Introducción: el 25 de julio de 1554 la reina María I se casó con Felipe de España en la catedral de Winchester.",
+        "locatorEn": "Introduction: on 25 July 1554 Queen Mary I married Philip of Spain at Winchester Cathedral."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL2ESP"
+    }
+  },
+  {
+    "id": "key645-san-quintin-1557",
+    "seleccion": "6.4.5",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de San Quintín",
+      "en": "Battle of Saint-Quentin"
+    },
+    "personas": [
+      "FEL2ESP"
+    ],
+    "inicio": {
+      "valor": "1557-08-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "José Antonio Rebullida Porto · San Quintín y el éxito de Felipe II (CSIC, 2016)",
+        "url": "https://digital.csic.es/bitstream/10261/133977/1/III%20Encuentro%20J.Investigadores_Valladolid_2015_pp.831-841_Rebullida_Porto.pdf",
+        "locator": "Resumen, p. 831: la batalla se libró en el norte de Francia el 10 de agosto de 1557, festividad de San Lorenzo.",
+        "locatorEn": "Abstract, p. 831: the battle was fought in northern France on 10 August 1557, the feast of St Lawrence."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL2ESP"
+    }
+  },
+  {
+    "id": "key645-death-enriq2fra",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Enrique II de Francia",
+      "en": "Death of Henry II of France"
+    },
+    "personas": [
+      "ENRIQ2FRA"
+    ],
+    "inicio": {
+      "valor": "1559-07-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Heinrich II., Frankreich, König",
+        "url": "https://d-nb.info/gnd/118548166",
+        "locator": "Datos de vida de la ficha: muerte el 10.07.1559.",
+        "locatorEn": "Life data in the record: died 10.07.1559."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ2FRA"
+    }
+  },
+  {
+    "id": "key645-death-fern1emp",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Fernando I de Habsburgo",
+      "en": "Death of Ferdinand I of the Holy Roman Empire"
+    },
+    "personas": [
+      "FERN1EMP"
+    ],
+    "inicio": {
+      "valor": "1564-07-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Ferdinand I., Heiliges Römisches Reich, Kaiser",
+        "url": "https://d-nb.info/gnd/118532502",
+        "locator": "Datos de vida de la ficha: muerte el 25.07.1564 en Wien.",
+        "locatorEn": "Life data in the record: died 25.07.1564 at Wien."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FERN1EMP"
+    }
+  },
+  {
+    "id": "key645-death-segis2jag",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Segismundo II Augusto",
+      "en": "Death of Sigismund II Augustus"
+    },
+    "personas": [
+      "SEGIS2JAG"
+    ],
+    "inicio": {
+      "valor": "1572-06-07",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Zygmunt August II., Polen, König",
+        "url": "https://d-nb.info/gnd/118614193",
+        "locator": "Datos de vida de la ficha: muerte el 07.06.1572 en Knyszyn.",
+        "locatorEn": "Life data in the record: died 07.06.1572 at Knyszyn."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "SEGIS2JAG"
+    }
+  },
+  {
+    "id": "key645-vervins-1598",
+    "seleccion": "6.4.5",
+    "tipo": "tratado",
+    "titulo": {
+      "es": "Paz de Vervins",
+      "en": "Peace of Vervins"
+    },
+    "personas": [
+      "ENRIQ4FRA",
+      "FEL2ESP"
+    ],
+    "inicio": {
+      "valor": "1598-05-02",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Gran Enciclopèdia Catalana · Pau de Vervins",
+        "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/pau-de-vervins",
+        "locator": "Primera frase: tratado firmado en Vervins, el 2 de mayo de 1598, entre Enrique IV de Francia y Felipe II.",
+        "locatorEn": "Opening sentence: treaty signed at Vervins on 2 May 1598 between Henry IV of France and Philip II."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ4FRA"
+    }
+  },
+  {
+    "id": "key645-death-fel2esp",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Felipe II de España",
+      "en": "Death of Philip II of Spain"
+    },
+    "personas": [
+      "FEL2ESP"
+    ],
+    "inicio": {
+      "valor": "1598-09-13",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Philipp II., Spanien, König",
+        "url": "https://d-nb.info/gnd/118593862",
+        "locator": "Datos de vida de la ficha: muerte el 13.09.1598 en Madrid.",
+        "locatorEn": "Life data in the record: died 13.09.1598 at Madrid."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL2ESP"
+    }
+  },
+  {
+    "id": "key645-birth-luis13fra",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Luis XIII de Francia",
+      "en": "Birth of Louis XIII of France"
+    },
+    "personas": [
+      "LUIS13FRA"
+    ],
+    "inicio": {
+      "valor": "1601-09-27",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Ludwig XIII., Frankreich, König",
+        "url": "https://d-nb.info/gnd/11872942X",
+        "locator": "Datos de vida de la ficha: nacimiento el 27.09.1601 en Fontainebleau.",
+        "locatorEn": "Life data in the record: born 27.09.1601 at Fontainebleau."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS13FRA"
+    }
+  },
+  {
+    "id": "key645-birth-fel4esp",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Felipe IV de España",
+      "en": "Birth of Philip IV of Spain"
+    },
+    "personas": [
+      "FEL4ESP"
+    ],
+    "inicio": {
+      "valor": "1605-04-08",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Philipp IV., Spanien, König",
+        "url": "https://d-nb.info/gnd/118593870",
+        "locator": "Datos de vida de la ficha: nacimiento el 08.04.1605 en Valladolid.",
+        "locatorEn": "Life data in the record: born 08.04.1605 at Valladolid."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL4ESP"
+    }
+  },
+  {
+    "id": "key645-death-fel3esp",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Felipe III de España",
+      "en": "Death of Philip III of Spain"
+    },
+    "personas": [
+      "FEL3ESP"
+    ],
+    "inicio": {
+      "valor": "1621-03-31",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Philipp III., Spanien, König",
+        "url": "https://d-nb.info/gnd/118593846",
+        "locator": "Datos de vida de la ficha: muerte el 31.03.1621 en Madrid.",
+        "locatorEn": "Life data in the record: died 31.03.1621 at Madrid."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL3ESP"
+    }
+  },
+  {
+    "id": "key645-birth-juan3sobieski",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Juan III Sobieski",
+      "en": "Birth of John III Sobieski"
+    },
+    "personas": [
+      "JUAN3SOBIESKI"
+    ],
+    "inicio": {
+      "valor": "1629-08-17",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Jan III., Polen, König",
+        "url": "https://d-nb.info/gnd/118557769",
+        "locator": "Datos de vida de la ficha: nacimiento el 17.08.1629 en Olesʹko.",
+        "locatorEn": "Life data in the record: born 17.08.1629 at Olesʹko."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JUAN3SOBIESKI"
+    }
+  },
+  {
+    "id": "key645-birth-luis14fra",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Luis XIV de Francia",
+      "en": "Birth of Louis XIV of France"
+    },
+    "personas": [
+      "LUIS14FRA"
+    ],
+    "inicio": {
+      "valor": "1638-09-05",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Ludwig XIV., Frankreich, König",
+        "url": "https://d-nb.info/gnd/118816829",
+        "locator": "Datos de vida de la ficha: nacimiento el 05.09.1638 en Saint-Germain-en-Laye.",
+        "locatorEn": "Life data in the record: born 05.09.1638 at Saint-Germain-en-Laye."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS14FRA"
+    }
+  },
+  {
+    "id": "key645-death-luis13fra",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Luis XIII de Francia",
+      "en": "Death of Louis XIII of France"
+    },
+    "personas": [
+      "LUIS13FRA"
+    ],
+    "inicio": {
+      "valor": "1643-05-14",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Ludwig XIII., Frankreich, König",
+        "url": "https://d-nb.info/gnd/11872942X",
+        "locator": "Datos de vida de la ficha: muerte el 14.05.1643 en Saint-Germain-en-Laye.",
+        "locatorEn": "Life data in the record: died 14.05.1643 at Saint-Germain-en-Laye."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS13FRA"
+    }
+  },
+  {
+    "id": "key645-pirineos-1659",
+    "seleccion": "6.4.5",
+    "tipo": "tratado",
+    "titulo": {
+      "es": "Tratado de los Pirineos",
+      "en": "Treaty of the Pyrenees"
+    },
+    "personas": [
+      "FEL4ESP",
+      "LUIS14FRA"
+    ],
+    "inicio": {
+      "valor": "1659-11-07",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Gran Enciclopèdia Catalana · Tractat dels Pirineus",
+        "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/tractat-dels-pirineus",
+        "locator": "Primera frase: paz firmada en la isla de los Faisanes, en el Bidasoa, el 7 de noviembre de 1659, entre los representantes de Felipe IV y de Luis XIV.",
+        "locatorEn": "Opening sentence: peace signed on Pheasant Island in the Bidasoa on 7 November 1659 between the representatives of Philip IV and Louis XIV."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL4ESP"
+    }
+  },
+  {
+    "id": "key645-san-juan-luz-1660",
+    "seleccion": "6.4.5",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Luis XIV y María Teresa de Austria",
+      "en": "Marriage of Louis XIV and Maria Theresa of Spain"
+    },
+    "personas": [
+      "LUIS14FRA",
+      "MARIATERESAESP"
+    ],
+    "inicio": {
+      "valor": "1660-06-09",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Ministère de la Culture · POP · Église Saint-Jean-Baptiste de Saint-Jean-de-Luz",
+        "url": "https://pop.culture.gouv.fr/notice/merimee/PA00084494",
+        "locator": "Descripción histórica, ficha Mérimée PA00084494: el 9 de junio de 1660 se celebró en la iglesia el matrimonio de Luis XIV con la infanta María Teresa.",
+        "locatorEn": "Historical description, Mérimée record PA00084494: on 9 June 1660 the church hosted the marriage of Louis XIV and the Infanta Maria Theresa."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS14FRA"
+    }
+  },
+  {
+    "id": "key645-birth-carlos2esp",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Carlos II de España",
+      "en": "Birth of Charles II of Spain"
+    },
+    "personas": [
+      "CARLOS2ESP"
+    ],
+    "inicio": {
+      "valor": "1661-11-06",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Karl II., Spanien, König",
+        "url": "https://d-nb.info/gnd/118776797",
+        "locator": "Datos de vida de la ficha: nacimiento el 06.11.1661 en Madrid.",
+        "locatorEn": "Life data in the record: born 06.11.1661 at Madrid."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS2ESP"
+    }
+  },
+  {
+    "id": "key645-death-fel4esp",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Felipe IV de España",
+      "en": "Death of Philip IV of Spain"
+    },
+    "personas": [
+      "FEL4ESP"
+    ],
+    "inicio": {
+      "valor": "1665-09-17",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Philipp IV., Spanien, König",
+        "url": "https://d-nb.info/gnd/118593870",
+        "locator": "Datos de vida de la ficha: muerte el 17.09.1665 en Madrid.",
+        "locatorEn": "Life data in the record: died 17.09.1665 at Madrid."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL4ESP"
+    }
+  },
+  {
+    "id": "key645-birth-fel5esp",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Felipe V de España",
+      "en": "Birth of Philip V of Spain"
+    },
+    "personas": [
+      "FEL5ESP"
+    ],
+    "inicio": {
+      "valor": "1683-12-19",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Philipp V., Spanien, König",
+        "url": "https://d-nb.info/gnd/119186640",
+        "locator": "Datos de vida de la ficha: nacimiento el 19.12.1683 en Versailles.",
+        "locatorEn": "Life data in the record: born 19.12.1683 at Versailles."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL5ESP"
+    }
+  },
+  {
+    "id": "key645-birth-carlos6hre",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Carlos VI del Sacro Imperio",
+      "en": "Birth of Charles VI of the Holy Roman Empire"
+    },
+    "personas": [
+      "CARLOS6HRE"
+    ],
+    "inicio": {
+      "valor": "1685-10-01",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Karl VI., Heiliges Römisches Reich, Kaiser",
+        "url": "https://d-nb.info/gnd/118560107",
+        "locator": "Datos de vida de la ficha: nacimiento el 01.10.1685 en Wien.",
+        "locatorEn": "Life data in the record: born 01.10.1685 at Wien."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS6HRE"
+    }
+  },
+  {
+    "id": "key645-death-juan3sobieski",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Juan III Sobieski",
+      "en": "Death of John III Sobieski"
+    },
+    "personas": [
+      "JUAN3SOBIESKI"
+    ],
+    "inicio": {
+      "valor": "1696-06-17",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Jan III., Polen, König",
+        "url": "https://d-nb.info/gnd/118557769",
+        "locator": "Datos de vida de la ficha: muerte el 17.06.1696 en Warschau-Wilanów.",
+        "locatorEn": "Life data in the record: died 17.06.1696 at Warschau-Wilanów."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JUAN3SOBIESKI"
+    }
+  },
+  {
+    "id": "key645-death-carlos2esp",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Carlos II de España",
+      "en": "Death of Charles II of Spain"
+    },
+    "personas": [
+      "CARLOS2ESP"
+    ],
+    "inicio": {
+      "valor": "1700-11-01",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Karl II., Spanien, König",
+        "url": "https://d-nb.info/gnd/118776797",
+        "locator": "Datos de vida de la ficha: muerte el 01.11.1700 en Madrid.",
+        "locatorEn": "Life data in the record: died 01.11.1700 at Madrid."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS2ESP"
+    }
+  },
+  {
+    "id": "key645-almansa-1707",
+    "seleccion": "6.4.5",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Almansa",
+      "en": "Battle of Almansa"
+    },
+    "personas": [
+      "FEL5ESP"
+    ],
+    "inicio": {
+      "valor": "1707-04-25",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Gran Enciclopèdia Catalana · Batalla d’Almansa",
+        "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/batalla-dalmansa",
+        "locator": "Párrafo de la batalla: el ejército borbónico fue atacado a primera hora de la tarde del 25 de abril de 1707 por el ejército aliado.",
+        "locatorEn": "Battle paragraph: the Bourbon army was attacked by the allied army in the early afternoon of 25 April 1707."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL5ESP"
+    }
+  },
+  {
+    "id": "key645-nueva-planta-1707",
+    "seleccion": "6.4.5",
+    "tipo": "acto",
+    "titulo": {
+      "es": "Decreto de abolición de los fueros de Aragón y Valencia",
+      "en": "Decree abolishing the fueros of Aragon and Valencia"
+    },
+    "personas": [
+      "FEL5ESP"
+    ],
+    "inicio": {
+      "valor": "1707-06-29",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Gran Enciclopèdia Catalana · Batalla d’Almansa",
+        "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/batalla-dalmansa",
+        "locator": "Párrafo de las consecuencias: el régimen foral del País Valenciano y de Aragón fue abolido por la pragmática del 29 de junio de 1707.",
+        "locatorEn": "Consequences paragraph: the charters of Valencia and Aragon were abolished by the royal decree of 29 June 1707."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL5ESP"
+    },
+    "notas": {
+      "es": "Es el primero de los decretos de Nueva Planta, dos meses después de Almansa. Cataluña y Mallorca recibieron los suyos en 1715 y 1716.",
+      "en": "It is the first of the Nueva Planta decrees, two months after Almansa. Catalonia and Majorca received theirs in 1715 and 1716."
+    }
+  },
+  {
+    "id": "key645-birth-luis15fra",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Luis XV de Francia",
+      "en": "Birth of Louis XV of France"
+    },
+    "personas": [
+      "LUIS15FRA"
+    ],
+    "inicio": {
+      "valor": "1710-02-15",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Ludwig XV., Frankreich, König",
+        "url": "https://d-nb.info/gnd/118729438",
+        "locator": "Datos de vida de la ficha: nacimiento el 15.02.1710 en Versailles.",
+        "locatorEn": "Life data in the record: born 15.02.1710 at Versailles."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS15FRA"
+    }
+  },
+  {
+    "id": "key645-birth-fred2prussia",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Federico II de Prusia",
+      "en": "Birth of Frederick II of Prussia"
+    },
+    "personas": [
+      "FRED2PRUSSIA"
+    ],
+    "inicio": {
+      "valor": "1712-01-24",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Friedrich II., Preußen, König",
+        "url": "https://d-nb.info/gnd/118535749",
+        "locator": "Datos de vida de la ficha: nacimiento el 24.01.1712 en Berlin.",
+        "locatorEn": "Life data in the record: born 24.01.1712 at Berlin."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRED2PRUSSIA"
+    }
+  },
+  {
+    "id": "key645-death-luis14fra",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Luis XIV de Francia",
+      "en": "Death of Louis XIV of France"
+    },
+    "personas": [
+      "LUIS14FRA"
+    ],
+    "inicio": {
+      "valor": "1715-09-01",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Ludwig XIV., Frankreich, König",
+        "url": "https://d-nb.info/gnd/118816829",
+        "locator": "Datos de vida de la ficha: muerte el 01.09.1715 en Versailles.",
+        "locatorEn": "Life data in the record: died 01.09.1715 at Versailles."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS14FRA"
+    }
+  },
+  {
+    "id": "key645-birth-carlos3esp",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Carlos III de España",
+      "en": "Birth of Charles III of Spain"
+    },
+    "personas": [
+      "CARLOS3ESP"
+    ],
+    "inicio": {
+      "valor": "1716-01-20",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Karl III., Spanien, König",
+        "url": "https://d-nb.info/gnd/118925059",
+        "locator": "Datos de vida de la ficha: nacimiento el 20.01.1716 en Madrid.",
+        "locatorEn": "Life data in the record: born 20.01.1716 at Madrid."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS3ESP"
+    }
+  },
+  {
+    "id": "key645-death-carlos6hre",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Carlos VI del Sacro Imperio",
+      "en": "Death of Charles VI of the Holy Roman Empire"
+    },
+    "personas": [
+      "CARLOS6HRE"
+    ],
+    "inicio": {
+      "valor": "1740-10-20",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Karl VI., Heiliges Römisches Reich, Kaiser",
+        "url": "https://d-nb.info/gnd/118560107",
+        "locator": "Datos de vida de la ficha: muerte el 20.10.1740 en Wien.",
+        "locatorEn": "Life data in the record: died 20.10.1740 at Wien."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS6HRE"
+    }
+  },
+  {
+    "id": "key645-birth-jose2hre",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de José II del Sacro Imperio",
+      "en": "Birth of Joseph II of the Holy Roman Empire"
+    },
+    "personas": [
+      "JOSE2HRE"
+    ],
+    "inicio": {
+      "valor": "1741-03-13",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Joseph II., Heiliges Römisches Reich, Kaiser",
+        "url": "https://d-nb.info/gnd/118558404",
+        "locator": "Datos de vida de la ficha: nacimiento el 13.03.1741 en Wien.",
+        "locatorEn": "Life data in the record: born 13.03.1741 at Wien."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOSE2HRE"
+    }
+  },
+  {
+    "id": "key645-presburgo-1741",
+    "seleccion": "6.4.5",
+    "tipo": "coronacion",
+    "titulo": {
+      "es": "Coronación de María Teresa como reina de Hungría",
+      "en": "Coronation of Maria Theresa as Queen of Hungary"
+    },
+    "personas": [
+      "MARIATERESAHAB"
+    ],
+    "inicio": {
+      "valor": "1741-06-25",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Národná banka Slovenska · 275.º aniversario de la coronación de María Teresa",
+        "url": "https://www.nbs.sk/_img/Documents/_BankovkyMince/Zberatelske/MariaTerezia275korunovacie/Korun-MT-a.pdf",
+        "locator": "Texto de la emisión conmemorativa: la ceremonia de coronación se celebró el 25 de junio de 1741 en Bratislava, entonces Presburgo.",
+        "locatorEn": "Commemorative issue text: the coronation ceremony took place on 25 June 1741 in Bratislava, then Pressburg."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MARIATERESAHAB"
+    }
+  },
+  {
+    "id": "key645-death-fel5esp",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Felipe V de España",
+      "en": "Death of Philip V of Spain"
+    },
+    "personas": [
+      "FEL5ESP"
+    ],
+    "inicio": {
+      "valor": "1746-07-09",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Philipp V., Spanien, König",
+        "url": "https://d-nb.info/gnd/119186640",
+        "locator": "Datos de vida de la ficha: muerte el 09.07.1746 en Madrid.",
+        "locatorEn": "Life data in the record: died 09.07.1746 at Madrid."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL5ESP"
+    }
+  },
+  {
+    "id": "key645-birth-luis16fra",
+    "seleccion": "6.4.5",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Luis XVI de Francia",
+      "en": "Birth of Louis XVI of France"
+    },
+    "personas": [
+      "LUIS16FRA"
+    ],
+    "inicio": {
+      "valor": "1754-08-23",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Ludwig XVI., Frankreich, König",
+        "url": "https://d-nb.info/gnd/118574949",
+        "locator": "Datos de vida de la ficha: nacimiento el 23.08.1754.",
+        "locatorEn": "Life data in the record: born 23.08.1754."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS16FRA"
+    }
+  },
+  {
+    "id": "key645-versalles-1770",
+    "seleccion": "6.4.5",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio del delfín Luis y María Antonieta",
+      "en": "Marriage of the Dauphin Louis and Marie Antoinette"
+    },
+    "personas": [
+      "LUIS16FRA",
+      "MARIAANTONIETA"
+    ],
+    "inicio": {
+      "valor": "1770-05-16",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Château de Versailles · Marriage of the Dauphin Louis and Marie-Antoinette",
+        "url": "https://en.chateauversailles.fr/discover/history/key-dates/marriage-dauphin-louis-and-marie-antoinette",
+        "locator": "Fechas clave: boda por poderes en Viena el 19 de abril; el 16 de mayo de 1770, boda oficial en la capilla real de Versalles, seguida de las fiestas del 16 y 17.",
+        "locatorEn": "Key dates: proxy wedding in Vienna on 19 April; on 16 May 1770, the official wedding in the Royal Chapel at Versailles, followed by celebrations on the 16th and 17th."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS16FRA"
+    },
+    "notas": {
+      "es": "La boda por poderes se había celebrado en Viena el 19 de abril. El 16 de mayo tuvo lugar la ceremonia en la capilla real de Versalles.",
+      "en": "The proxy wedding had been celebrated in Vienna on 19 April. The ceremony in the Royal Chapel at Versailles took place on 16 May."
+    },
+    "hitos": [
+      {
+        "titulo": {
+          "es": "Boda por poderes en Viena",
+          "en": "Proxy wedding in Vienna"
+        },
+        "fecha": {
+          "valor": "1770-04-19",
+          "calendario": "gregoriano",
+          "precision": "dia",
+          "certeza": "documentada"
+        },
+        "fuentes": [
+          {
+            "title": "Château de Versailles · Marriage of the Dauphin Louis and Marie-Antoinette",
+            "url": "https://en.chateauversailles.fr/discover/history/key-dates/marriage-dauphin-louis-and-marie-antoinette",
+            "locator": "Fechas clave: boda por poderes en Viena el 19 de abril; el 16 de mayo de 1770, boda oficial en la capilla real de Versalles, seguida de las fiestas del 16 y 17.",
+            "locatorEn": "Key dates: proxy wedding in Vienna on 19 April; on 16 May 1770, the official wedding in the Royal Chapel at Versailles, followed by celebrations on the 16th and 17th."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "key645-death-luis15fra",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Luis XV de Francia",
+      "en": "Death of Louis XV of France"
+    },
+    "personas": [
+      "LUIS15FRA"
+    ],
+    "inicio": {
+      "valor": "1774-05-10",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Ludwig XV., Frankreich, König",
+        "url": "https://d-nb.info/gnd/118729438",
+        "locator": "Datos de vida de la ficha: muerte el 10.05.1774 en Versailles.",
+        "locatorEn": "Life data in the record: died 10.05.1774 at Versailles."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS15FRA"
+    }
+  },
+  {
+    "id": "key645-death-fred2prussia",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Federico II de Prusia",
+      "en": "Death of Frederick II of Prussia"
+    },
+    "personas": [
+      "FRED2PRUSSIA"
+    ],
+    "inicio": {
+      "valor": "1786-08-17",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Friedrich II., Preußen, König",
+        "url": "https://d-nb.info/gnd/118535749",
+        "locator": "Datos de vida de la ficha: muerte el 17.08.1786 en Potsdam.",
+        "locatorEn": "Life data in the record: died 17.08.1786 at Potsdam."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRED2PRUSSIA"
+    }
+  },
+  {
+    "id": "key645-death-carlos3esp",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Carlos III de España",
+      "en": "Death of Charles III of Spain"
+    },
+    "personas": [
+      "CARLOS3ESP"
+    ],
+    "inicio": {
+      "valor": "1788-12-14",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Karl III., Spanien, König",
+        "url": "https://d-nb.info/gnd/118925059",
+        "locator": "Datos de vida de la ficha: muerte el 14.12.1788 en Madrid.",
+        "locatorEn": "Life data in the record: died 14.12.1788 at Madrid."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS3ESP"
+    }
+  },
+  {
+    "id": "key645-death-jose2hre",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de José II del Sacro Imperio",
+      "en": "Death of Joseph II of the Holy Roman Empire"
+    },
+    "personas": [
+      "JOSE2HRE"
+    ],
+    "inicio": {
+      "valor": "1790-02-20",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Joseph II., Heiliges Römisches Reich, Kaiser",
+        "url": "https://d-nb.info/gnd/118558404",
+        "locator": "Datos de vida de la ficha: muerte el 20.02.1790 en Wien.",
+        "locatorEn": "Life data in the record: died 20.02.1790 at Wien."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOSE2HRE"
+    }
+  },
+  {
+    "id": "key645-death-luis16fra",
+    "seleccion": "6.4.5",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Luis XVI de Francia",
+      "en": "Death of Louis XVI of France"
+    },
+    "personas": [
+      "LUIS16FRA"
+    ],
+    "inicio": {
+      "valor": "1793-01-21",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Ludwig XVI., Frankreich, König",
+        "url": "https://d-nb.info/gnd/118574949",
+        "locator": "Datos de vida de la ficha: muerte el 21.01.1793.",
+        "locatorEn": "Life data in the record: died 21.01.1793."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS16FRA"
+    }
+  }
+]

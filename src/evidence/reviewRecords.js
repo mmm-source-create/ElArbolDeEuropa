@@ -1,3 +1,4 @@
+import {RELEASE_645_REVIEWS} from './release645Reviews.js';
 import {RELEASE_642_REVIEWS} from './release642Reviews.js';
 import {RELEASE_641_REVIEWS} from './release641Reviews.js';
 import {RELEASE_6311_REVIEWS} from './release6311Reviews.js';
@@ -459,5 +460,6 @@ export const CLAIM_REVIEWS = Object.freeze(currentPersonReviews636(withSuccessio
   // 6.4.1: doges and margraves of Brandenburg, one review per date, parent and mandate.
   ...RELEASE_641_REVIEWS,
   ...RELEASE_642_REVIEWS,
+  ...RELEASE_645_REVIEWS,
 })));
 

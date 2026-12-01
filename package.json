@@ -1,7 +1,7 @@
 {
   "name": "el-arbol-de-europa",
   "private": true,
-  "version": "6.4.4",
+  "version": "6.4.5",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -75,5 +75,8 @@
     "jsdom": "30.0.1",
     "sharp": "0.35.5",
     "wrangler": "4.163.0"
+  },
+  "overrides": {
+    "ws": "8.23.1"
   }
 }
