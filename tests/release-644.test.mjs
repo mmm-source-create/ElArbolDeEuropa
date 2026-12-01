@@ -40,6 +40,19 @@ test('644: a language handoff is one-use, short-lived and scoped to the destinat
   storeLanguageHandoff(memory,url,state,1000); assert.equal(atlasEntrySession(target,memory,121000),null);
   storeLanguageHandoff(memory,url,state,1000); assert.equal(atlasEntrySession(browser('https://www.treeofeurope.eu/en/?atlas=1&anio=1500'),memory,1100),null);
 });
+test('644: production canonical redirects preserve the language handoff in both editions',()=>{
+  const session={...state,europeView:{eventCategory:'guerras',governmentQuery:'Ragusa',governmentRegion:'Balcanes y Bizancio',peopleLimit:16}};
+  for(const locale of ['es','en']) {
+    const url=atlasLanguageUrl('https://www.treeofeurope.eu/es/?atlas=1',locale,session);
+    const redirected=new URL(url); redirected.pathname=redirected.pathname.replace(/\/$/,'');
+    const memory=storage(); storeLanguageHandoff(memory,url,session,1000);
+    const restored=atlasEntryContext(browser(redirected.href),memory,1100);
+    assert.deepEqual(restored.session,session,locale);
+    assert.equal(restored.restorePanels,true);
+    redirected.searchParams.set('anio','1500');
+    assert.equal(atlasEntrySession(browser(redirected.href),memory,1100),null,'different destinations remain isolated');
+  }
+});
 test('644: Europe local filters and return links to story chapters survive a language change',()=>{
   const session={...state,europeView:{eventCategory:'guerras',governmentQuery:'Francia',governmentRegion:'Francia y Países Bajos',peopleLimit:16},storyReturn:'/es/historia/una-corona-demasiado-grande/capitulo/2'};
   const url=atlasLanguageUrl('https://www.treeofeurope.eu/es/?atlas=1','en',session),memory=storage();
