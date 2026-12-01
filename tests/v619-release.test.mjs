@@ -103,6 +103,34 @@ test('mobile panel choices survive resizing and remounting without overwriting d
   } finally {if(root)await act(()=>root.unmount());dom.window.close();Object.assign(global,previous);}
 });
 
+test('a language or history panel snapshot applies only to the active viewport', async () => {
+  const dom=new JSDOM('<div id="root"></div>',{url:'https://example.test'});
+  const previous={window:global.window,document:global.document,IS_REACT_ACT_ENVIRONMENT:global.IS_REACT_ACT_ENVIRONMENT};
+  global.window=dom.window;global.document=dom.window.document;global.IS_REACT_ACT_ENVIRONMENT=true;
+  const snapshot={filtros:true,biografia:false,cronologia:true};
+  const desktop={filtros:false,biografia:true,cronologia:false};
+  const mobile={filtros:false,biografia:true,cronologia:false};
+  let root;
+  function Harness(){
+    const layout=useAtlasLayout({panelesVisibles:snapshot},null,true);
+    return React.createElement('span',null,JSON.stringify(layout.panelesVisibles));
+  }
+  try {
+    for (const isMobile of [true,false]) {
+      window.matchMedia=()=>({matches:isMobile,addEventListener(){},removeEventListener(){}});
+      window.localStorage.setItem(PANELES_STORAGE_KEY,JSON.stringify(desktop));
+      window.localStorage.setItem(PANELES_STORAGE_KEY+'.mobile',JSON.stringify(mobile));
+      root=createRoot(document.getElementById('root'));
+      await act(()=>root.render(React.createElement(Harness)));
+      assert.deepEqual(JSON.parse(document.querySelector('span').textContent),snapshot);
+      assert.deepEqual(JSON.parse(window.localStorage.getItem(PANELES_STORAGE_KEY)),isMobile?desktop:snapshot);
+      assert.deepEqual(JSON.parse(window.localStorage.getItem(PANELES_STORAGE_KEY+'.mobile')),isMobile?snapshot:mobile);
+      await act(()=>root.unmount());
+      root=null;
+    }
+  } finally {if(root)await act(()=>root.unmount());dom.window.close();Object.assign(global,previous);}
+});
+
 test('reading pages do not show a larger-screen warning; Atlas advice is collapsed',()=>{
   for(const locale of ['es','en']) {
     const publicHtml=renderToStaticMarkup(React.createElement(SiteHeader,{variant:'public',locale,prerendered:true}));

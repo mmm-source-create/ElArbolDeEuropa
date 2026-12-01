@@ -7,8 +7,8 @@ import {JSDOM} from 'jsdom';
 import GovernmentsTable from '../src/features/atlas/EuropeGovernments.jsx';
 import {PERSONAS} from '../src/data/personas.js';
 import {applyEnglishPersonPresentation} from '../src/features/english/v6/atlasPresentation.js';
-import {atlasLanguageUrl, atlasEntrySession, rememberAtlasEntry, storeLanguageHandoff, consumeLanguageHandoff, canonicalAtlasEntity} from '../src/features/atlas/atlasNavigation.js';
-import {sanitizeSession, shouldResumeAtlas} from '../src/features/atlas/atlasSession.js';
+import {atlasLanguageUrl, atlasEntryContext, atlasEntrySession, rememberAtlasEntry, storeLanguageHandoff, consumeLanguageHandoff, canonicalAtlasEntity} from '../src/features/atlas/atlasNavigation.js';
+import {sanitizeSession, shouldResumeAtlas, writeAtlasSession} from '../src/features/atlas/atlasSession.js';
 import {resolverRuta} from '../src/app/routing.js';
 import {COLLECTIVE_AUTHORITIES} from '../src/cartography/politicalMapIndex.js';
 import {englishLabel, englishNote} from '../src/features/english/v6/atlasPresentation.js';
@@ -59,6 +59,18 @@ test('644: history entries restore their own context and retain unrelated browse
   assert.equal(atlasEntrySession(first,storage()).query,'Carlos');
   assert.equal(atlasEntrySession(second,storage()).selectedId,'CARLOS5');
   assert.deepEqual(atlasEntrySession(first,storage()).treeCenter,{x:800,y:400});
+});
+test('644: only handoff and history entries restore a panel snapshot',()=>{
+  const memory=storage();
+  const url=atlasLanguageUrl('https://www.treeofeurope.eu/es/?atlas=1','en',state);
+  storeLanguageHandoff(memory,url,state,1000);
+  assert.deepEqual(atlasEntryContext(browser(url.href),memory,1100),{session:state,restorePanels:true});
+  consumeLanguageHandoff(memory);
+  const resumed=browser('https://www.treeofeurope.eu/en/?atlas=1&continuar=1');
+  writeAtlasSession(memory,state);
+  assert.deepEqual(atlasEntryContext(resumed,memory),{session:state,restorePanels:false});
+  rememberAtlasEntry(resumed,state);
+  assert.deepEqual(atlasEntryContext(resumed,memory),{session:state,restorePanels:true});
 });
 test('644: optional storage and history cannot block language navigation',()=>{
   const blocked={getItem(){throw Error('blocked');},setItem(){throw Error('blocked');},removeItem(){throw Error('blocked');}};

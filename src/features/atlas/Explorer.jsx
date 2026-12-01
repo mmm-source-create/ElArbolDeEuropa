@@ -37,7 +37,7 @@ import { useVirtualRows } from "./useVirtualRows.js";
 import { useViewportTask } from "./useViewportTask.js";
 import { centeredScroll } from "./virtualRows.js";
 import {sanitizeSession} from './atlasSession.js';
-import {atlasEntrySession, atlasLanguageUrl, storeLanguageHandoff, consumeLanguageHandoff, canonicalAtlasEntity} from './atlasNavigation.js';
+import {atlasEntryContext, atlasLanguageUrl, storeLanguageHandoff, consumeLanguageHandoff, canonicalAtlasEntity} from './atlasNavigation.js';
 import { useAtlasSession } from "./useAtlasSession.js";
 import { useAtlasLayout } from "./useAtlasLayout.js";
 import { useFavorites } from "./useFavorites.js";
@@ -50,10 +50,10 @@ const SEARCH_TEXT_BY_ID = Object.fromEntries(PERSONAS.map(persona => [persona.id
 
 export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loading = false, loadError = false, onRetry, ready = true }) {
   const familyData = useMemo(() => familyIndex(PERSONAS), []);
-  const [savedSession] = useState(() => {
+  const [{session: savedSession, restorePanels}] = useState(() => {
     let storage;
     try { storage = window.sessionStorage; } catch { /* History remains available. */ }
-    return atlasEntrySession(window, storage);
+    return atlasEntryContext(window, storage);
   });
   const [atlasIds, setAtlasIds] = useState(() => savedSession ? (savedSession.atlasIds ?? null) : atlasIdsFromLocation(window.location.pathname, window.location.search, familyData));
   useEffect(() => { try { consumeLanguageHandoff(window.sessionStorage); } catch { /* Optional storage. */ } }, []);
@@ -118,7 +118,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     arbol: true,
     mapa: typeof window !== 'undefined' && !window.matchMedia('(max-width: 700px)').matches,
   });
-  const { panelesVisibles, filterSectionsOpen, bioSectionsOpen, alternarPanelAuxiliar, alternarSeccionFiltro, alternarSeccionBio, restoreAtlasLayout } = useAtlasLayout(savedSession, atlasIds);
+  const { panelesVisibles, filterSectionsOpen, bioSectionsOpen, alternarPanelAuxiliar, alternarSeccionFiltro, alternarSeccionBio, restoreAtlasLayout } = useAtlasLayout(savedSession, atlasIds, restorePanels);
   const [atlasExpansionFeedback, setAtlasExpansionFeedback] = useState(null);
   const [personHistory, setPersonHistory] = useState(savedSession?.personHistory ?? { ids: [], index: -1 });
   const [modoTrabajo, setModoTrabajo] = useState(false);

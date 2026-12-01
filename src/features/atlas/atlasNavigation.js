@@ -36,17 +36,23 @@ export function storeLanguageHandoff(storage, url, session, now = Date.now()) {
   catch { /* The explicit URL still preserves the shareable selection. */ }
 }
 
-export function atlasEntrySession(browser, storage, now = Date.now()) {
+export function atlasEntryContext(browser, storage, now = Date.now()) {
   try {
     const handoff = JSON.parse(storage.getItem(HANDOFF_KEY));
     if (handoff && handoff.target === locationKey(new URL(browser.location.href)) && now >= handoff.at && now - handoff.at < 120_000) {
       const session = sanitizeSession(handoff.session);
-      if (session) return session;
+      if (session) return {session, restorePanels: true};
     }
   } catch { /* Invalid or blocked storage cannot prevent navigation. */ }
   const entry = sanitizeSession(browser.history.state?.atlasSession);
-  if (entry) return entry;
-  return shouldResumeAtlas(browser.location.href) ? readAtlasSession(storage) : null;
+  if (entry) return {session: entry, restorePanels: true};
+  // A normal resume restores Atlas content, not a stale per-device panel layout.
+  const session = shouldResumeAtlas(browser.location.href) ? readAtlasSession(storage) : null;
+  return {session, restorePanels: false};
+}
+
+export function atlasEntrySession(browser, storage, now = Date.now()) {
+  return atlasEntryContext(browser, storage, now).session;
 }
 
 // Clear after React commits the entry, so repeated initialisation in StrictMode
