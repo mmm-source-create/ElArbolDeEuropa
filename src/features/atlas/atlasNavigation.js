@@ -4,7 +4,9 @@ import {translatedEquivalent} from '../english/routes.js';
 import {rutaPublicaDesdePath} from './atlasRoutes.js';
 
 const HANDOFF_KEY = 'eade.atlasLanguageNavigation.v1';
-const locationKey = url => url.pathname + url.search + url.hash;
+// Cloudflare redirects locale home paths to /es and /en. Both spellings refer
+// to the same entry; the query and anchor must still match exactly.
+const locationKey = url => url.pathname.replace(/^\/(es|en)\/$/, '/$1') + url.search + url.hash;
 const localizedReturn = (path, locale) => path ? translatedEquivalent(path, locale) || path : path;
 
 export const canonicalAtlasEntity = path => rutaPublicaDesdePath(translatedEquivalent(path, 'es') || path);
