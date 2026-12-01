@@ -35,6 +35,8 @@ compilar, empieza por el [README del proyecto](../README.md).
 
 ## Resultados de revisión
 
+- [6.4.4: navegación, Europa en móvil y continuidad bilingüe](releases/6.4.4.md).
+
 - [6.4.3: cien acontecimientos, mapas de portada y escudos](releases/6.4.3.md).
 - [6.4.2: pontificados, fechas precisas y mapa común](releases/6.4.2.md).
 

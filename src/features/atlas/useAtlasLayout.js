@@ -43,16 +43,20 @@ const seccionesGuardadas = (guardado = {}, defectos) => Object.fromEntries(Objec
 ]));
 
 // Paneles visibles y secciones abiertas del Atlas, recordados entre visitas.
-export function useAtlasLayout(savedSession, atlasIds) {
+export function useAtlasLayout(savedSession, atlasIds, restorePanels = false) {
   const mobile = useAtlasMobile();
   const [panelLayouts, setPanelLayouts] = useState(() => {
     const base = savedSession?.panelesVisibles ?? { filtros: atlasIds === null, biografia: true, cronologia: true };
     let storage;
     try { storage = window.localStorage; } catch { /* Private browsing. */ }
-    return {
+    const layouts = {
       desktop: readPanelLayout(storage, PANELES_STORAGE_KEY, base),
       mobile: readPanelLayout(storage, MOBILE_PANELS_KEY, {filtros: false, biografia: true, cronologia: false}),
     };
+    if (restorePanels && savedSession?.panelesVisibles) {
+      layouts[isMobile() ? 'mobile' : 'desktop'] = savedSession.panelesVisibles;
+    }
+    return layouts;
   });
   const panelesVisibles = panelLayouts[mobile ? 'mobile' : 'desktop'];
   const [filterSectionsOpen, setFilterSectionsOpen] = useState(() => seccionesGuardadas(leerLayoutAtlas()?.filterSectionsOpen, DEFAULT_FILTER_SECTIONS));
@@ -94,5 +98,6 @@ export function useAtlasLayout(savedSession, atlasIds) {
     setBioSectionsOpen((actuales) => ({ ...actuales, [seccion]: !actuales[seccion] }));
   }, []);
 
-  return { panelesVisibles, filterSectionsOpen, bioSectionsOpen, alternarPanelAuxiliar, alternarSeccionFiltro, alternarSeccionBio };
+  const restoreAtlasLayout = useCallback(panels => setPanelLayouts(layouts => ({...layouts, [isMobile() ? 'mobile' : 'desktop']: panels})), []);
+  return { panelesVisibles, filterSectionsOpen, bioSectionsOpen, alternarPanelAuxiliar, alternarSeccionFiltro, alternarSeccionBio, restoreAtlasLayout };
 }

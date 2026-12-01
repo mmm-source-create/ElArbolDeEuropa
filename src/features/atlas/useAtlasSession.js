@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect, useRef } from 'react';
-import { writeAtlasSession } from './atlasSession.js';
+import { writeAtlasSession, sanitizeSession } from './atlasSession.js';
+import {rememberAtlasEntry} from './atlasNavigation.js';
 
 export function useAtlasSession(state, scrollRef, timelineRef, captureExtra) {
   const latest = useRef({ state, captureExtra });
@@ -7,7 +8,7 @@ export function useAtlasSession(state, scrollRef, timelineRef, captureExtra) {
   useLayoutEffect(() => { latest.current = { state, captureExtra }; });
   const save = () => {
     const { state: current, captureExtra: extra } = latest.current;
-    if (current.ready === false) return;
+    if (current.ready === false) return sanitizeSession({...current, version:1});
     const tree = scrollRef.current, timeline = timelineRef.current;
     try {
       lastPositions.current = {
@@ -16,7 +17,9 @@ export function useAtlasSession(state, scrollRef, timelineRef, captureExtra) {
         ...(timeline ? { timelineScroll: { left: timeline.scrollLeft, top: timeline.scrollTop } } : {}),
         ...extra(),
       };
-      writeAtlasSession(window.sessionStorage, { ...current, ...lastPositions.current });
+      const snapshot = rememberAtlasEntry(window, { ...current, ...lastPositions.current });
+      try { writeAtlasSession(window.sessionStorage, snapshot); } catch { /* Storage is optional. */ }
+      return snapshot;
     } catch { /* sessionStorage may be unavailable. */ }
   };
   useEffect(() => {
@@ -38,4 +41,5 @@ export function useAtlasSession(state, scrollRef, timelineRef, captureExtra) {
       document.removeEventListener('click', save, true);
     };
   }, [state.vistasActivas.arbol, state.panelesVisibles.cronologia]);
+  return save;
 }

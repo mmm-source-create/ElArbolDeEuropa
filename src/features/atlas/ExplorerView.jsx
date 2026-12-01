@@ -351,7 +351,7 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
       {mostrarCronologia && atlasScene === 'atlas' && <AtlasTimeline vm={vm}/>}
       </div>
       <div className="atlas-europe-pane" hidden={atlasScene !== 'europa' && !sceneSliding}>
-      {(atlasScene === 'europa' || sceneSliding) && <React.Suspense fallback={<p role="status">{en ? 'Preparing Europe in this year…' : 'Preparando Europa en este año…'}</p>}><EuropeYearView year={anioGlobal ?? 1500} onYearChange={actualizarAnioDesdeRango} onSelect={id=>seleccionarPersonaPorId(id,{abrirAtlas:true})} onEvent={seleccionarEvento} timeline={mostrarCronologia && atlasScene === 'europa' ? <AtlasTimeline vm={vm}/> : null} locale={locale}/></React.Suspense>}
+      {(atlasScene === 'europa' || sceneSliding) && <React.Suspense fallback={<p role="status">{en ? 'Preparing Europe in this year…' : 'Preparando Europa en este año…'}</p>}><EuropeYearView viewState={vm.europeView} onViewStateChange={vm.updateEuropeView} year={anioGlobal ?? 1500} onYearChange={actualizarAnioDesdeRango} onSelect={id=>seleccionarPersonaPorId(id,{abrirAtlas:true})} onEvent={seleccionarEvento} timeline={mostrarCronologia && atlasScene === 'europa' ? <AtlasTimeline vm={vm}/> : null} locale={locale}/></React.Suspense>}
       </div>
       </div>
       </div>

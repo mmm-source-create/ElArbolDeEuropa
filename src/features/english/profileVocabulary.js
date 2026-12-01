@@ -1,3 +1,4 @@
+import {LABELS_644,NOTES_644} from './vocabulary644.js';
 import {MAP_LABELS_642,MAP_NOTES_642} from './mapVocabulary642.js';
 import {LABELS_642,NOTES_642} from './vocabulary642.js';
 import {LABELS_6311,NOTES_6311} from './vocabulary6311.js';
@@ -74,6 +75,7 @@ export const PROFILE_LABELS = {
   ...REVIEWED_ENTITY_LABELS,
   ...ENTITY_LABELS_607,
   ...LABELS_610,
+  ...LABELS_644,
 };
 
 // 6.0.10: short terms (names, nicknames, titles) translated differently in the
@@ -153,6 +155,7 @@ export const PROFILE_NOTES = {
   ...REVIEWED_ENTITY_LABELS,
   ...ENTITY_LABELS_607,
   ...LABELS_610,
+  ...NOTES_644,
 };
 
 // These are labels attached to a precise authority record, rather than new

@@ -80,13 +80,14 @@ function EntityRow({row,locale='es'}){
  </li>;
 }
 
-export default function GovernmentsTable({people,year,onSelect=()=>{},locale='es'}) {
+export default function GovernmentsTable({people,year,onSelect=()=>{},locale='es',filters,onFilterChange}) {
  const en=locale==='en',tr=(es,english)=>en?english:es;
- const [query,setQuery]=useState('');
- const [region,setRegion]=useState('all');
+ const [localFilters,setLocalFilters]=useState({governmentQuery:'',governmentRegion:'all'});
+ const {governmentQuery:query,governmentRegion:region}=filters || localFilters;
+ const update=patch=>onFilterChange ? onFilterChange(patch) : setLocalFilters(value=>({...value,...patch}));
  const rows=useMemo(()=>governmentTableAt(people,year,COLLECTIVE_AUTHORITIES).map(row=>({...row,tier:governmentTier(row),region:governmentRegion(row)})),[people,year]);
  const term=normalizarBusquedaPublica(query);
- const matching=rows.filter(row=>normalizarBusquedaPublica([row.label,...(row.collectives||[]).map(c=>c.nombre),...row.governments.flatMap(g=>[g.person.nombre,...g.mandates.map(m=>m.territorio)])].join(' ')).includes(term));
+ const matching=rows.filter(row=>normalizarBusquedaPublica([row.label,rowLabel(row,en),...(row.collectives||[]).flatMap(c=>[c.nombre,en?englishLabel(c.nombre):c.nombre]),...row.governments.flatMap(g=>[g.person.nombre,...g.mandates.flatMap(m=>[m.territorio,en?englishLabel(m.territorio):m.territorio])])].join(' ')).includes(term));
  const regions=FILTER_REGIONS.map(name=>({name,count:matching.filter(r=>r.region===name).length})).filter(r=>r.count);
  const currentRegion=regions.some(r=>r.name===region)?region:'all';
  const shown=regions.filter(r=>currentRegion==='all'||r.name===currentRegion);
@@ -94,11 +95,11 @@ export default function GovernmentsTable({people,year,onSelect=()=>{},locale='es
  // One click handler for every ruler button keeps the cards free of callbacks.
  const pick=event=>{const id=event.target.closest('button[data-person]')?.dataset.person;if(id)onSelect(id);};
  return <section className="europe-governments" aria-labelledby="europe-governments-title">
-  <div className="europe-section-heading"><div><span>{tr('El poder, por regiones','Power by region')}</span><h2 id="europe-governments-title">{tr('Quién gobierna en','Who rules in')} {year}</h2></div><label>{tr('Buscar entidad o gobernante','Search entity or ruler')}<input type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder={tr('España, Carlos, Bohemia…','Spain, Charles, Bohemia…')}/></label></div>
+  <div className="europe-section-heading"><div><span>{tr('El poder, por regiones','Power by region')}</span><h2 id="europe-governments-title">{tr('Quién gobierna en','Who rules in')} {year}</h2></div><label>{tr('Buscar entidad o gobernante','Search entity or ruler')}<input type="search" value={query} onChange={e=>update({governmentQuery:e.target.value})} placeholder={tr('España, Carlos, Bohemia…','Spain, Charles, Bohemia…')}/></label></div>
   <p className="europe-note">{en?`${rows.length} political groupings, ${majors} of them kingdoms or empires. Crowns lead each region; duchies, lordships and republics follow. Regencies, delegated governments and sovereignties retain their recorded status.`:`${rows.length} conjuntos políticos, ${majors} de ellos reinos o imperios. Las coronas encabezan cada región; ducados, señoríos y repúblicas siguen en lista. Regencias, gobiernos delegados y soberanías conservan su condición.`}</p>
   {regions.length>1&&<div className="europe-filter-pills" role="group" aria-label={tr('Región','Region')}>
-   <button type="button" aria-pressed={currentRegion==='all'} onClick={()=>setRegion('all')}>{tr('Todas','All')} <b>{matching.length}</b></button>
-   {regions.map(r=><button key={r.name} type="button" aria-pressed={currentRegion===r.name} onClick={()=>setRegion(r.name)}>{en?englishLabel(r.name):r.name} <b>{r.count}</b></button>)}
+   <button type="button" aria-pressed={currentRegion==='all'} onClick={()=>update({governmentRegion:'all'})}>{tr('Todas','All')} <b>{matching.length}</b></button>
+   {regions.map(r=><button key={r.name} type="button" aria-pressed={currentRegion===r.name} onClick={()=>update({governmentRegion:r.name})}>{en?englishLabel(r.name):r.name} <b>{r.count}</b></button>)}
   </div>}
   <div onClick={pick}>{shown.map(({name})=>{
    const inRegion=matching.filter(r=>r.region===name),major=inRegion.filter(r=>r.tier===0),minor=inRegion.filter(r=>r.tier===1);

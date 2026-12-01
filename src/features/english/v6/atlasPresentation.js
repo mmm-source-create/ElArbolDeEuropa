@@ -13,6 +13,7 @@ function localizeClaims() {
 const SPANISH_DISPLAY=Symbol.for('eade.spanish-display');
 
 export function englishLabel(value) {
+  if (typeof value === "string" && value.startsWith("Gobierno registrado: ")) return "Recorded government: " + value.slice(21).split(" · ").map(englishLabel).join(" · ");
   return value == null ? value : PROFILE_LABELS[value] || value;
 }
 

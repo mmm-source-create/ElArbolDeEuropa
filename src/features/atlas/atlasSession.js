@@ -10,7 +10,9 @@ export function sanitizeSession(value, nested = false) {
   if (!value || value.version !== 1 || typeof value !== 'object') return null;
   const out = { version: 1 };
   out.atlasIds = Array.isArray(value.atlasIds) ? strings(value.atlasIds) : null;
-  for (const field of arrayFields) out[field] = strings(value[field]);
+  for (const field of arrayFields) out[field] = field === 'siglos'
+    ? [...new Set((Array.isArray(value[field]) ? value[field] : []).filter(v => Number.isInteger(v) && v >= 0 && v <= 30 || typeof v === 'string' && v.length < 500))].slice(0,100)
+    : strings(value[field]);
   for (const field of stringFields) out[field] = typeof value[field] === 'string' ? value[field].slice(0, 500) : null;
   out.storyReturn = typeof value.storyReturn === 'string' && /^\/(?:es\/historia|en\/story)\/[a-z0-9-]+\/(?:capitulo|chapter)\/[1-9][0-9]*$/.test(value.storyReturn) ? value.storyReturn : null;
   out.connectionIds = strings(value.connectionIds).slice(0,5);
@@ -29,6 +31,13 @@ export function sanitizeSession(value, nested = false) {
   ]) out[key] = options.includes(value[key]) ? value[key] : fallback;
   out.soloFavoritos = value.soloFavoritos === true;
   out.soloDocumentados = value.soloDocumentados === true;
+  out.papalCompact = value.papalCompact !== false;
+  out.europeView = {
+    eventCategory: typeof value.europeView?.eventCategory === 'string' ? value.europeView.eventCategory.slice(0,100) : 'all',
+    governmentQuery: typeof value.europeView?.governmentQuery === 'string' ? value.europeView.governmentQuery.slice(0,500) : '',
+    governmentRegion: typeof value.europeView?.governmentRegion === 'string' ? value.europeView.governmentRegion.slice(0,100) : 'all',
+    peopleLimit: Math.floor(finite(value.europeView?.peopleLimit,8,8,3000)),
+  };
   out.vistasActivas = { arbol: value.vistasActivas?.arbol !== false, mapa: value.vistasActivas?.mapa !== false };
   if (!out.vistasActivas.arbol && !out.vistasActivas.mapa) out.vistasActivas.arbol = true;
   out.panelesVisibles = Object.fromEntries(['filtros','biografia','cronologia'].map(k => [k, value.panelesVisibles?.[k] !== false]));
@@ -55,8 +64,8 @@ export function sanitizeSession(value, nested = false) {
 
 export function shouldResumeAtlas(href) {
   const url = new URL(href, DEFAULT_SITE_URL);
-  return /^\/es\/?$/.test(url.pathname) && url.searchParams.get('continuar') === '1'
-    && !['seleccion','familia','arbol','conectar','vinculos','persona','territorio','territorios','dinastia','dinastias','titulo','titulos','siglo','siglos','relaciones','vista','escena','q','anio','historia','evidencia','criterio'].some(k => url.searchParams.has(k));
+  return /^\/(?:es|en)\/?$/.test(url.pathname) && url.searchParams.get('continuar') === '1'
+    && !['seleccion','familia','arbol','conectar','vinculos','persona','territorio','territorios','dinastia','dinastias','titulo','titulos','siglo','siglos','relaciones','vista','escena','panel','q','anio','historia','evidencia','criterio'].some(k => url.searchParams.has(k));
 }
 
 export function readAtlasSession(storage) {
