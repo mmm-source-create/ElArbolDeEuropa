@@ -78,7 +78,7 @@ test('the root, trailing slashes and /index.html redirect permanently; the home 
   const routes = json('routes.json');
   assert.deepEqual(routes.redirects[0], {source: '/', destination: '/es', permanent: true});
   const prerender = read('scripts/generate/prerender-ssg.mjs');
-  assert.match(prerender, /rel="preload" as="image" href="\/home\/mapa-1500-\$\{name\}\$\{size\}\.webp"/);
+  assert.match(prerender, /homeMapImage\(1500,dark,small\)/);
   assert.match(read('scripts/lib/ssg-utils.mjs'), /media="not all"/);
   // Phones do not show the home map, so it is neither preloaded nor downloaded there.
   assert.match(read('src/features/public/home-atlas.css'), /@media \(max-width:650px\)\{\.home-atlas-map\{display:none\}\}/);
