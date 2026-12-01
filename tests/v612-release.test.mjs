@@ -1,3 +1,4 @@
+import {ESCUDOS} from '../src/content/dinastias/escudos.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -67,7 +68,7 @@ test('English dynasty and territory pages match the Spanish hero: arms, counts, 
     const d = json(`public/english-meta/${file}`);
     if (d.arms) { arms++; assert.ok(d.arms.blazon, file); }
   }
-  assert.equal(arms, 169);
+  assert.equal(arms, Object.keys(ESCUDOS).length);
   assert.equal(json('public/english-meta/dynasty-montfort-of-brittany.json').arms.blazon, ARMS_EN_612['Montfort-Bretaña'][0]);
   assert.equal(json('public/english-meta/territory-dreux.json').clase, 'condado');
   assert.match(read('src/features/english/EnglishEntity.jsx'), /condado:'County'/);

@@ -63,6 +63,12 @@ html[data-eade-theme] .wrap.wrap :is(.tree-toolbar,.mapa-toolbar) :is(button,.na
 html[data-eade-theme] .wrap.wrap :is(.tree-toolbar,.mapa-toolbar) :is(button,.nav-btn):is(:hover,:focus-visible){background:var(--eade-paper-soft)}
 html[data-eade-theme] .wrap.wrap :is(.tree-toolbar,.mapa-toolbar) :is(button,.nav-btn)[aria-pressed="true"]{color:var(--eade-wine)}
 html[data-eade-theme] .wrap.wrap :is(.tree-toolbar-separator,.mapa-toolbar-separator){background:var(--eade-border)}
+html[data-eade-theme] .wrap.wrap .mapa-toolbar .mapa-imperial-control{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:36px;max-width:100%;margin:0 6px 0 0;padding:7px 12px;border:1px solid var(--eade-border);border-radius:999px;background:var(--eade-paper-bright);color:var(--eade-ink);font:inherit;font-size:var(--fs-xs,11px);line-height:1.35;white-space:normal;cursor:pointer}
+html[data-eade-theme] .wrap.wrap .mapa-toolbar .mapa-imperial-control[aria-pressed="true"]{background:var(--eade-paper-soft);border-color:var(--eade-wine);color:var(--eade-wine)}
+.mapa-imperial-indicator{flex:0 0 10px;width:10px;height:10px;border:1px solid currentColor;border-radius:50%}
+[aria-pressed="true"]>.mapa-imperial-indicator{background:currentColor;box-shadow:inset 0 0 0 2px var(--eade-paper-bright)}
+.mapa-imperial-control:focus-visible{outline:2px solid var(--eade-wine);outline-offset:3px}
+.mapa-imperial-control:disabled{opacity:.5;cursor:default}
 html[data-eade-theme] .wrap.wrap .tree-scope-label{color:var(--eade-muted);font-size:var(--fs-2xs)}
 html[data-eade-theme] .wrap.wrap .minimap{border-color:var(--eade-border);background:color-mix(in srgb,var(--eade-paper-soft) 80%,transparent);box-shadow:none;transition:opacity .25s}
 @media (hover:hover) and (pointer:fine){

@@ -38,3 +38,17 @@ Vital dates use the existing documentary system with detailed dates or uncertain
 La 6.4.2 aporta 114 registros: 76 pontificados de la sucesión romana, cinco pontificados rivales, diez fechas vitales, once sedes vacantes y doce acontecimientos e investiduras. La portada de efemérides sigue pendiente. Su diseño deberá decidir cómo presentar aniversarios julianos, fechas conmemorativas, conversiones y alternativas discutidas, y excluir de la coincidencia diaria los registros sin día y mes conocidos.
 
 Release 6.4.2 supplies 114 records. The homepage anniversary feature remains planned. It will need an explicit policy for Julian anniversaries, commemorative dates, conversions and disputed alternatives; records without a known day and month cannot match a daily anniversary automatically.
+
+## Selección 6.4.3 / Selection 6.4.3
+
+[Los cien acontecimientos](reviews/6.4.3-events.md) ([English](reviews/6.4.3-events-en.md)) se conservan en `src/data/datedEvents643.json`. `KEY_EVENTS_643` identifica esta selección editorial; `HISTORICAL_EVENTS` reúne los 214 registros de ambas entregas. `eventoBaseId` enlaza un acto concreto con el acontecimiento amplio de la cronología, sin sustituir sus fechas anuales. La tabla de transcripción y su ensamblador están en `scripts/research/release643/`.
+
+The hundred-event selection is stored separately and exported as `KEY_EVENTS_643`. The complete registry contains 214 records. A concrete act can reference a broader timeline event through `eventoBaseId`, without replacing its annual scope. Source transcription and the reproducible builder live in `scripts/research/release643/`.
+
+`equivalencias` contiene fechas civiles que representan el mismo día en calendarios diferentes. Se comprueba su igualdad mediante el número de día; **no son fechas discutidas**. `alternativas` conserva las propuestas históricas discrepantes, como los días atribuidos al Edicto de Nantes. `hitos` permite registrar actos separados de un proceso, cada uno con fecha, título bilingüe y fuentes: los capítulos de Metz de la Bula de Oro se promulgaron en diciembre, tras los de Núremberg de enero. El intervalo completo de Trento contiene sus etapas y suspensiones.
+
+`equivalencias` holds civil dates denoting the same day in different calendars, verified through their day numbers. `alternativas` preserves conflicting proposed dates. `hitos` records separate dated acts within a process, with bilingual titles and evidence. These distinctions keep calendar conversion, historical uncertainty and event duration separate. The full Trent interval contains its phases and suspensions.
+
+La futura selección diaria deberá revisar cada acto y evitar contar dos veces registros que se solapen, como un pontificado y la elección con la que comienza. Las fechas sin día conocido y las propuestas discutidas necesitan una presentación propia.
+
+Future daily selection must review each act and avoid counting overlapping records twice, such as a pontificate and its opening election. Month-only dates and disputed proposals require their own presentation.

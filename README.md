@@ -2,16 +2,14 @@
 
 Atlas histórico y genealógico para explorar personas, dinastías, territorios y sus conexiones familiares.
 
-- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.4.2**
-- [Notas de 6.4.2](docs/releases/6.4.2.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
+- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.4.3**
+- [Notas de 6.4.3](docs/releases/6.4.3.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
 
-La versión 6.4.2 incorpora las obediencias de Aviñón y Pisa y el pontificado de
-Félix V, con fichas completas en español e inglés. La columna papal ofrece una
-vista compacta, ramas paralelas y marcadores de sedes vacantes. La
-[política de fechas](docs/historical-dates.md) exige la máxima precisión
-sustentada, calendario y fuentes concretas: 114 acontecimientos preparan la
-futura base de efemérides. El mapa revisa Aviñón, los feudos pontificios y los
-colores de Prusia y las órdenes Teutónica y de Livonia.
+La versión 6.4.3 documenta [cien acontecimientos del árbol](docs/reviews/6.4.3-events.md)
+([English](docs/reviews/6.4.3-events-en.md)), con fechas, calendarios y fuentes concretas.
+Las imágenes de portada siguen automáticamente los colores y tramas del mapa común.
+El control del Sacro Imperio adopta una píldora y se incorporan los escudos de
+Bentivoglio y de los Petrucci de Siena en ambas ediciones.
 La web se publica en Cloudflare (Workers con Static Assets, plan gratuito).
 
 El mapa utiliza EU V Locations con superficies fechadas y fuentes consultables

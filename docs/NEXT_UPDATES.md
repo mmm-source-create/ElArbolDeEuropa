@@ -1,5 +1,9 @@
 # Próximas actualizaciones / Upcoming updates
 
+[6.4.3](releases/6.4.3.md) añade una selección de cien acontecimientos con fuentes y fechas detalladas: el registro alcanza 214 entradas. La sección de efemérides continúa pendiente.
+
+Release 6.4.3 adds a sourced selection of one hundred dated events, bringing the registry to 214 entries. The anniversary section remains planned.
+
 ## Completado en 6.4.2 / Completed in 6.4.2
 
 [6.4.2](releases/6.4.2.md) incorpora las obediencias rivales, sedes vacantes y vista compacta del papado, la revisión de Aviñón, fases de cuatro feudos pontificios y los colores prusianos. La nueva [política de fechas](historical-dates.md) y 114 registros bilingües preparan la futura sección de efemérides. Siguen pendientes su diseño en portada y la política de aniversarios entre calendarios.

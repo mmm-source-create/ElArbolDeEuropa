@@ -7,6 +7,7 @@ import {resolveSiteUrl} from '../../src/app/siteConfig.js';
 import {canonicalDynastySlug} from '../../src/data/dynastyAliases.js';
 import {routesFromSitemap,assetsForStaticPage,makeStaticDocument,withCssBundle} from '../lib/ssg-utils.mjs';
 import {staticPageData} from '../../src/features/public/catalogPreview.js';
+import {homeMapImage} from '../../src/features/public/homeMapAssets.js';
 
 const root=process.cwd(),dist=path.resolve(root,'dist');
 const siteUrl=resolveSiteUrl(loadEnv('production',root,'VITE_').VITE_SITE_URL);
@@ -35,7 +36,7 @@ try {
   const assets=await withCssBundle(dist,assetsForStaticPage(manifest,route.kind,route.path),{write:true,shell});
   // 6.1.0: the home map is the largest element of the first view and was found
   // only after the stylesheets. The theme follows the system unless chosen; the small copy on tablets. Phones do not show the map.
-  if(['/es','/es/','/en','/en/'].includes(route.path))assets.preload=[['min-width: 651px) and (max-width: 980px','-800'],['min-width: 981px','']].flatMap(([width,size])=>[['light','claro'],['dark','oscuro']].map(([scheme,name])=>`<link rel="preload" as="image" href="/home/mapa-1500-${name}${size}.webp" media="(${width}) and (prefers-color-scheme: ${scheme})" fetchpriority="high">`));
+  if(['/es','/es/','/en','/en/'].includes(route.path))assets.preload=[['min-width: 651px) and (max-width: 980px',true],['min-width: 981px',false]].flatMap(([width,small])=>[['light',false],['dark',true]].map(([scheme,dark])=>`<link rel="preload" as="image" href="${homeMapImage(1500,dark,small)}" media="(${width}) and (prefers-color-scheme: ${scheme})" fetchpriority="high">`));
   for(const file of [...assets.css,...assets.js])await fs.access(path.join(dist,file));
   stats.assets[route.kind] ||= assets;
   let data=JSON.parse(await fs.readFile(path.join(dist,STATIC_FOLDERS[route.kind],`${route.slug}${route.chapter?`/capitulo/${route.chapter}`:""}.json`),'utf8'));

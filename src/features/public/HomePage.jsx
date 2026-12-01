@@ -29,7 +29,8 @@ export {HOME_YEARS} from './homeYears.js';
 import {HOME_YEARS} from './homeYears.js';
 const HOME_YEAR = 1500;
 // 6.1.0: an 800 px copy (≈40 KB instead of ≈180 KB) for the narrow layout, where the map is 240 px high.
-export const mapImage = (year, dark, small = false) => `/home/mapa-${year}-${dark ? 'oscuro' : 'claro'}${small ? '-800' : ''}.webp`;
+export {homeMapImage as mapImage} from './homeMapAssets.js';
+import {homeMapImage as mapImage} from './homeMapAssets.js';
 export const HOME_TITLES = {es: 'Seis siglos de Europa, familia a familia', en: 'Six centuries of Europe, family by family'};
 
 const HOME_COPY = {

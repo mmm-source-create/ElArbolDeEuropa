@@ -1,0 +1,3362 @@
+[
+  {
+    "id": "key643-constantinopla-1204",
+    "seleccion": "6.4.3",
+    "tipo": "conquista",
+    "titulo": {
+      "es": "Entrada de los cruzados en Constantinopla",
+      "en": "Crusader entry into Constantinople"
+    },
+    "personas": [
+      "PAPA_INOCENCIO3"
+    ],
+    "inicio": {
+      "valor": "1204-04-12",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Louvre · Entry of the Crusaders",
+        "url": "https://musee.louvre.fr/en/explore/life-at-the-museum/delacroix-s-entry-of-the-crusaders-into-constantinople-restored-to-its-original-glory",
+        "locator": "Título y primer párrafo: la entrada representada está fechada el 12 de abril de 1204.",
+        "locatorEn": "Title and opening paragraph date the represented entry to 12 April 1204."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_INOCENCIO3"
+    }
+  },
+  {
+    "id": "key643-las-navas-1212",
+    "seleccion": "6.4.3",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de las Navas de Tolosa",
+      "en": "Battle of Las Navas de Tolosa"
+    },
+    "personas": [
+      "ALF8CAST"
+    ],
+    "inicio": {
+      "valor": "1212-07-16",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Museo del Ejército · Las Navas de Tolosa",
+        "url": "https://ejercito.defensa.gob.es/museo/en/HECHOS_HISTORICOS/HECHOS_HISTORICOS/07.16_julio._LA_BATALLA_DE_LAS_NAVAS_DE_TOLOSA.html",
+        "locator": "Encabezamiento de la efeméride: 16 de julio de 1212.",
+        "locatorEn": "Historical anniversary heading: 16 July 1212."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ALF8CAST"
+    }
+  },
+  {
+    "id": "key643-bouvines-1214",
+    "seleccion": "6.4.3",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Bouvines",
+      "en": "Battle of Bouvines"
+    },
+    "personas": [
+      "FEL2FRA"
+    ],
+    "inicio": {
+      "valor": "1214-07-27",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Ministère de la Culture · Bouvines",
+        "url": "https://pop.culture.gouv.fr/notice/joconde/000PE005882",
+        "locator": "Título del cuadro, ficha Joconde 000PE005882: batalla del 27 de julio de 1214.",
+        "locatorEn": "Painting title, Joconde record 000PE005882: battle on 27 July 1214."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL2FRA"
+    }
+  },
+  {
+    "id": "key643-magna-carta",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "MAGNA_CARTA",
+    "tipo": "acto",
+    "titulo": {
+      "es": "Carta Magna de Juan de Inglaterra",
+      "en": "King John's Magna Carta"
+    },
+    "personas": [
+      "JUANSINTIERRA"
+    ],
+    "inicio": {
+      "valor": "1215-06-15",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "The National Archives · Magna Carta",
+        "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/magna-carta/",
+        "locator": "Relato de Runnymede: fecha de la carta, 15 de junio de 1215; publicación posterior de sus términos.",
+        "locatorEn": "Runnymede account: the charter is dated 15 June 1215; its terms were circulated afterwards."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JUANSINTIERRA"
+    },
+    "notas": {
+      "es": "15 de junio es la fecha de la carta de 1215. Su preparación, expedición y difusión formaron un proceso de varios días.",
+      "en": "15 June is the date borne by the 1215 charter. Preparation, issue and circulation took place over several days."
+    }
+  },
+  {
+    "id": "key643-sexta-cruzada-1229",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "SEXTA_CRUZADA_1229",
+    "tipo": "tratado",
+    "titulo": {
+      "es": "Acuerdo de Jaffa entre Federico II y al-Kamil",
+      "en": "Treaty of Jaffa between Frederick II and al-Kamil"
+    },
+    "personas": [
+      "FED2HOH"
+    ],
+    "inicio": {
+      "valor": "1229-02-18",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Keith Giles · The Treaty of Jaffa: a reassessment",
+        "url": "https://www.academia.edu/111381206/The_Treaty_of_Jaffa_18_February_1229_a_reassessment",
+        "locator": "Título y nota 186: el acuerdo se fecha generalmente el 18 de febrero; la entrada en Jerusalén fue en marzo.",
+        "locatorEn": "Title and note 186: the agreement is conventionally dated 18 February; entry into Jerusalem followed in March."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FED2HOH"
+    }
+  },
+  {
+    "id": "key643-klokotnitsa-1230",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "KLOKOTNITSA_1230",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Klokotnitsa",
+      "en": "Battle of Klokotnitsa"
+    },
+    "personas": [
+      "IVANASEN2BUL"
+    ],
+    "inicio": {
+      "valor": "1230-03-09",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Museo Nacional de Historia Militar de Bulgaria · Klokotnitsa",
+        "url": "https://militarymuseum.bg/-cms/wp-content/uploads/2020/11/izd-tom-xvii.pdf#page=87",
+        "locator": "Resumen del estudio sobre las tradiciones ortodoxas: batalla del 9 de marzo de 1230.",
+        "locatorEn": "Abstract of the study on Orthodox traditions: battle on 9 March 1230."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "IVANASEN2BUL"
+    }
+  },
+  {
+    "id": "key643-muerte-fed2-sicilia-1250",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "MUERTE_FED2_SICILIA_1250",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Federico II Hohenstaufen",
+      "en": "Death of Frederick II Hohenstaufen"
+    },
+    "personas": [
+      "FED2HOH"
+    ],
+    "inicio": {
+      "valor": "1250-12-13",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Federico II, Federiciana",
+        "url": "https://www.treccani.it/enciclopedia/federico-ii-di-svevia-imperatore-re-di-sicilia-e-di-gerusalemme-re-dei-romani_(Federiciana)/",
+        "locator": "Párrafo final de su vida: testamento el 7 de diciembre y muerte el 13 de diciembre de 1250.",
+        "locatorEn": "Final biographical passage: testament on 7 December and death on 13 December 1250."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FED2HOH"
+    }
+  },
+  {
+    "id": "key643-constantinopla-1261",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "CONSTANTINOPLA_1261",
+    "tipo": "conquista",
+    "titulo": {
+      "es": "Recuperación bizantina de Constantinopla",
+      "en": "Byzantine recovery of Constantinople"
+    },
+    "personas": [
+      "MICHAEL8PALA"
+    ],
+    "inicio": {
+      "valor": "1261-07-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "BnF · Empire byzantin, dynastie des Paléologue",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb11945363m",
+        "locator": "Nota histórica: recuperación de Constantinopla el 25 de julio de 1261.",
+        "locatorEn": "Historical note: recovery of Constantinople on 25 July 1261."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MICHAEL8PALA"
+    }
+  },
+  {
+    "id": "key643-benevento-1266",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "BENEVENTO_1266",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Benevento",
+      "en": "Battle of Benevento"
+    },
+    "personas": [
+      "MANFSIC",
+      "CARLOS1ANJ"
+    ],
+    "inicio": {
+      "valor": "1266-02-26",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Cambridge University Press · Roger of Lauria, capítulo 1",
+        "url": "https://www.cambridge.org/core/books/abs/roger-of-lauria-c12501305/battle-of-benevento-26-february-1266/87DED78AD45FA2EE569E7C96C39AAE24",
+        "locator": "Título del capítulo: batalla del 26 de febrero de 1266.",
+        "locatorEn": "Chapter title dates the battle to 26 February 1266."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MANFSIC"
+    }
+  },
+  {
+    "id": "key643-tagliacozzo-1268",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "TAGLIACOZZO_1268",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Tagliacozzo",
+      "en": "Battle of Tagliacozzo"
+    },
+    "personas": [
+      "CONRADINOHOH",
+      "CARLOS1ANJ"
+    ],
+    "inicio": {
+      "valor": "1268-08-23",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Cambridge University Press · Roger of Lauria, capítulo 3",
+        "url": "https://www.cambridge.org/core/books/abs/roger-of-lauria-c12501305/battle-of-tagliacozzo-23-august-1268/ECBA8169E2F1C06E9CA4139B5F199A6B",
+        "locator": "Título del capítulo: batalla del 23 de agosto de 1268.",
+        "locatorEn": "Chapter title dates the battle to 23 August 1268."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CONRADINOHOH"
+    }
+  },
+  {
+    "id": "key643-rodolfo-1273",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "RODOLFO_1273",
+    "tipo": "eleccion",
+    "titulo": {
+      "es": "Elección de Rodolfo de Habsburgo como rey de romanos",
+      "en": "Election of Rudolf of Habsburg as king of the Romans"
+    },
+    "personas": [
+      "ROD1HAB"
+    ],
+    "inicio": {
+      "valor": "1273-10-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Catholic Encyclopedia · Rudolf of Habsburg",
+        "url": "https://www.newadvent.org/cathen/13218b.htm",
+        "locator": "Párrafo sobre la elección: 1 de octubre de 1273. La dignidad elegida fue rey de romanos.",
+        "locatorEn": "Election paragraph: 1 October 1273. The elected office was king of the Romans."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ROD1HAB"
+    }
+  },
+  {
+    "id": "key643-marchfeld-1278",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "MARCHFELD_1278",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Marchfeld",
+      "en": "Battle on the Marchfeld"
+    },
+    "personas": [
+      "ROD1HAB",
+      "OTAK2"
+    ],
+    "inicio": {
+      "valor": "1278-08-26",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Die Welt der Habsburger · Rudolf I",
+        "url": "https://www.habsburger.net/en/chapter/rudolf-i-decisive-battle",
+        "locator": "Párrafo de la confrontación entre Dürnkrut y Jedenspeigen: 26 de agosto de 1278.",
+        "locatorEn": "Passage on the confrontation between Dürnkrut and Jedenspeigen: 26 August 1278."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ROD1HAB"
+    }
+  },
+  {
+    "id": "key643-visperas-sicilianas",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "VISPERAS_SICILIANAS",
+    "tipo": "revuelta",
+    "titulo": {
+      "es": "Comienzo de las Vísperas Sicilianas en Palermo",
+      "en": "Outbreak of the Sicilian Vespers in Palermo"
+    },
+    "personas": [
+      "CARLOS1ANJ",
+      "PEDRO3AR"
+    ],
+    "inicio": {
+      "valor": "1282-03-30",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Vespri siciliani",
+        "url": "https://www.treccani.it/enciclopedia/vespri-siciliani_(Enciclopedia-Dantesca)/",
+        "locator": "Párrafo del levantamiento de Palermo: 30 de marzo de 1282.",
+        "locatorEn": "Paragraph on the Palermo rising dates its outbreak to 30 March 1282."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS1ANJ"
+    }
+  },
+  {
+    "id": "key643-acre-1291",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "ACRE_1291",
+    "tipo": "conquista",
+    "titulo": {
+      "es": "Caída de Acre ante los mamelucos",
+      "en": "Fall of Acre to the Mamluks"
+    },
+    "personas": [
+      "HENRY2CYPRUS"
+    ],
+    "inicio": {
+      "valor": "1291-05-18",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Jonathan Rubin · Learning in a Crusader City",
+        "url": "https://assets.cambridge.org/97811071/87184/excerpt/9781107187184_excerpt.pdf#page=1",
+        "locator": "Primera frase de la introducción: toma de Acre el 18 de mayo de 1291.",
+        "locatorEn": "Opening sentence of the introduction: Acre was captured on 18 May 1291."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "HENRY2CYPRUS"
+    }
+  },
+  {
+    "id": "key643-stirling-bridge-1297",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "STIRLING_BRIDGE_1297",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla del puente de Stirling",
+      "en": "Battle of Stirling Bridge"
+    },
+    "personas": [
+      "WILLIAMWALLACE",
+      "ANDREWMORAY"
+    ],
+    "inicio": {
+      "valor": "1297-09-11",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Historic Environment Scotland · BTL28",
+        "url": "https://portal.historicenvironment.scot/apex/f?p=1505:300:::::VIEWTYPE,VIEWREF:designation,BTL28",
+        "locator": "Ficha de inventario, campo Date of Battle: 11 de septiembre de 1297.",
+        "locatorEn": "Inventory record, Date of Battle field: 11 September 1297."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "WILLIAMWALLACE"
+    }
+  },
+  {
+    "id": "key643-caltabellotta-1302",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "CALTABELLOTTA_1302",
+    "tipo": "tratado",
+    "titulo": {
+      "es": "Paz de Caltabellotta",
+      "en": "Peace of Caltabellotta"
+    },
+    "personas": [
+      "FEDERICO2SIC",
+      "CARLOS2NAP"
+    ],
+    "inicio": {
+      "valor": "1302-08-31",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Caltabellotta",
+        "url": "https://www.treccani.it/enciclopedia/caltabellotta_(Enciclopedia-Italiana)/",
+        "locator": "Sección La pace di Caltabellotta: fecha convencional del tratado, 31 de agosto de 1302.",
+        "locatorEn": "La pace di Caltabellotta section: conventional treaty date, 31 August 1302."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEDERICO2SIC"
+    }
+  },
+  {
+    "id": "key643-bannockburn-1314",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "BANNOCKBURN_1314",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Bannockburn",
+      "en": "Battle of Bannockburn"
+    },
+    "personas": [
+      "ROBERT1BRUCE",
+      "EDUARDO2ING"
+    ],
+    "inicio": {
+      "valor": "1314-06-23",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1314-06-24",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Historic Environment Scotland · Bannockburn",
+        "url": "https://portal.historicenvironment.scot/document/600000695",
+        "locator": "Encabezamiento del inventario y resumen: la batalla ocupó el 23 y el 24 de junio de 1314.",
+        "locatorEn": "Inventory heading and overview identify both battle days, 23 and 24 June 1314."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ROBERT1BRUCE"
+    }
+  },
+  {
+    "id": "key643-crisis-capeta-1328",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "CRISIS_CAPETA_1328",
+    "tipo": "coronacion",
+    "titulo": {
+      "es": "Coronación de Felipe VI de Francia",
+      "en": "Coronation of Philip VI of France"
+    },
+    "personas": [
+      "FEL6FRA"
+    ],
+    "inicio": {
+      "valor": "1328-05-29",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "CNRS · Sigilla, sello de Felipe VI",
+        "url": "https://sigilla.irht.cnrs.fr/A.php/6930",
+        "locator": "Comentario del gran sello: utilizado hasta el comienzo del reinado y el sacre del 29 de mayo de 1328.",
+        "locatorEn": "Great-seal commentary: use continued into the reign until the coronation on 29 May 1328."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL6FRA"
+    },
+    "notas": {
+      "es": "La ceremonia de coronación de Felipe VI se celebró en Reims; su acceso al trono había ocurrido antes.",
+      "en": "Philip VI’s coronation ceremony took place at Reims; his accession preceded it."
+    }
+  },
+  {
+    "id": "key643-crecy-1346",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "CRECY_1346",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Crécy",
+      "en": "Battle of Crécy"
+    },
+    "personas": [
+      "EDUARDO3ING",
+      "FEL6FRA"
+    ],
+    "inicio": {
+      "valor": "1346-08-26",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Centre historique Crécy la bataille",
+        "url": "https://www.crecylabataille.com/un-peu-d-histoire/cr%C3%A9cy-1346/",
+        "locator": "Primer párrafo histórico: los ejércitos se enfrentaron el 26 de agosto de 1346.",
+        "locatorEn": "Opening historical paragraph dates the armies' confrontation to 26 August 1346."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "EDUARDO3ING"
+    }
+  },
+  {
+    "id": "key643-bula-oro",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "BULA_ORO",
+    "tipo": "acto",
+    "titulo": {
+      "es": "Promulgación de la Bula de Oro",
+      "en": "Promulgation of the Golden Bull"
+    },
+    "personas": [
+      "CARLOS4"
+    ],
+    "inicio": {
+      "valor": "1356-01-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Institut für Stadtgeschichte Frankfurt · Goldene Bulle",
+        "url": "https://www.stadtgeschichte-ffm.de/de/stadtgeschichte/digitales/die-goldene-bulle",
+        "locator": "Párrafo de los dos Hoftage: capítulos I–XXIII, Núremberg, 10 de enero; XXIV–XXXI, Metz, 25 de diciembre de 1356.",
+        "locatorEn": "Paragraph on the two court assemblies: chapters I–XXIII at Nuremberg, 10 January; XXIV–XXXI at Metz, 25 December 1356."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS4"
+    },
+    "notas": {
+      "es": "Los capítulos I–XXIII se promulgaron en Núremberg el 10 de enero; los XXIV–XXXI se añadieron en Metz el 25 de diciembre de 1356.",
+      "en": "Chapters I–XXIII were promulgated at Nuremberg on 10 January; chapters XXIV–XXXI followed at Metz on 25 December 1356."
+    },
+    "hitos": [
+      {
+        "titulo": {
+          "es": "Promulgación de los capítulos de Metz",
+          "en": "Promulgation of the Metz chapters"
+        },
+        "fecha": {
+          "valor": "1356-12-25",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "documentada"
+        },
+        "fuentes": [
+          {
+            "title": "Institut für Stadtgeschichte Frankfurt · Goldene Bulle",
+            "url": "https://www.stadtgeschichte-ffm.de/de/stadtgeschichte/digitales/die-goldene-bulle",
+            "locator": "Párrafo de los dos Hoftage: capítulos I–XXIII, Núremberg, 10 de enero; XXIV–XXXI, Metz, 25 de diciembre de 1356.",
+            "locatorEn": "Paragraph on the two court assemblies: chapters I–XXIII at Nuremberg, 10 January; XXIV–XXXI at Metz, 25 December 1356."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "key643-poitiers-1356",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "POITIERS_1356",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Poitiers",
+      "en": "Battle of Poitiers"
+    },
+    "personas": [
+      "EDUNEGRO",
+      "JUAN2FRA"
+    ],
+    "inicio": {
+      "valor": "1356-09-19",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Archives départementales de l'Indre · Guerre de Cent Ans",
+        "url": "https://www.indre.fr/sites/default/files/media/downloads/-2016_catalogue_guerre_cent_ans.pdf#page=7",
+        "locator": "Cronología de la campaña del Príncipe Negro: derrota y captura de Juan II el 19 de septiembre de 1356.",
+        "locatorEn": "Black Prince campaign chronology dates John II's defeat and capture to 19 September 1356."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "EDUNEGRO"
+    }
+  },
+  {
+    "id": "key643-bretigny-1360",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "BRETIGNY_1360",
+    "tipo": "tratado",
+    "titulo": {
+      "es": "Acuerdo de Brétigny",
+      "en": "Agreement of Brétigny"
+    },
+    "personas": [
+      "EDUARDO3ING",
+      "JUAN2FRA"
+    ],
+    "inicio": {
+      "valor": "1360-05-08",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "BnF · Traité de Brétigny",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb14639590q",
+        "locator": "Nota de obra: firma el 8 de mayo de 1360; ratificación posterior en Calais.",
+        "locatorEn": "Work note distinguishes signature on 8 May 1360 from later ratification at Calais."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "EDUARDO3ING"
+    }
+  },
+  {
+    "id": "key643-borgo-1369",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "BORGO_1369",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Felipe el Atrevido y Margarita de Flandes",
+      "en": "Marriage of Philip the Bold and Margaret of Flanders"
+    },
+    "personas": [
+      "FEL2BORG",
+      "MARGFLAN"
+    ],
+    "inicio": {
+      "valor": "1369-06-19",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Académie de Dijon · Mariage de Philippe le Hardi",
+        "url": "https://www.academie-sabl-dijon.org/celebration/mariage-de-philippe-le-hardi-et-de-marguerite-de-flandre/",
+        "locator": "Primer párrafo: boda en San Bavón de Gante el 19 de junio de 1369.",
+        "locatorEn": "Opening paragraph: wedding at Saint Bavo in Ghent on 19 June 1369."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL2BORG"
+    }
+  },
+  {
+    "id": "key643-cisma-occidente",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "CISMA_OCCIDENTE",
+    "tipo": "eleccion",
+    "titulo": {
+      "es": "Elección de Clemente VII en Fondi",
+      "en": "Election of Clement VII at Fondi"
+    },
+    "personas": [
+      "ANTIPAPA_CLEMENTE7",
+      "PAPA_URBANO6"
+    ],
+    "inicio": {
+      "valor": "1378-09-20",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Clemente VII, antipapa",
+        "url": "https://www.treccani.it/enciclopedia/antipapa-clemente-vii_(Enciclopedia-dei-Papi)/",
+        "locator": "Párrafo de la elección en Fondi: 20 de septiembre de 1378, inicio de la obediencia rival.",
+        "locatorEn": "Passage on the election at Fondi: 20 September 1378, beginning of the rival obedience."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANTIPAPA_CLEMENTE7"
+    },
+    "notas": {
+      "es": "La elección de Roberto de Ginebra como Clemente VII abrió la obediencia rival de la de Urbano VI.",
+      "en": "The election of Robert of Geneva as Clement VII established the obedience rival to Urban VI’s."
+    }
+  },
+  {
+    "id": "key643-aljubarrota",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "ALJUBARROTA",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Aljubarrota",
+      "en": "Battle of Aljubarrota"
+    },
+    "personas": [
+      "JUAN1PORT"
+    ],
+    "inicio": {
+      "valor": "1385-08-14",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Cultura Portugal · Mosteiro da Batalha",
+        "url": "https://www.culturaportugal.gov.pt/pt/conhecer/local/mmp-locais/mosteiro-da-batalha/",
+        "locator": "Descripción fundacional: victoria de Juan I el 14 de agosto de 1385.",
+        "locatorEn": "Foundation account dates John I's victory to 14 August 1385."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JUAN1PORT"
+    }
+  },
+  {
+    "id": "key643-kosovo-1389",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "KOSOVO_1389",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Kosovo",
+      "en": "Battle of Kosovo"
+    },
+    "personas": [
+      "LAZARHREB",
+      "MILICASER"
+    ],
+    "inicio": {
+      "valor": "1389-06-15",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Srpske studije 13 · Battle of Kosovo",
+        "url": "https://doi.fil.bg.ac.rs/pdf/journals/srpske_studije/2022/srpske_studije-2022-13-1.pdf#page=2",
+        "locator": "Introducción del estudio: encuentro militar entre Murad I y Lázaro el 15 de junio de 1389.",
+        "locatorEn": "Study introduction dates the military encounter between Murad I and Lazar to 15 June 1389."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LAZARHREB"
+    },
+    "notas": {
+      "es": "15 de junio corresponde al calendario juliano de 1389. La conmemoración actual de Vidovdan se celebra el 28 de junio del calendario gregoriano.",
+      "en": "15 June belongs to the Julian calendar in 1389. The present-day Vidovdan commemoration falls on 28 June in the Gregorian calendar."
+    }
+  },
+  {
+    "id": "key643-nicopolis",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "NICOPOLIS",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Nicópolis",
+      "en": "Battle of Nicopolis"
+    },
+    "personas": [
+      "SEGIS1"
+    ],
+    "inicio": {
+      "valor": "1396-09-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Cambridge History of the Crusades · Crusading in the fifteenth and sixteenth centuries",
+        "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-the-crusades/crusading-in-the-fifteenth-and-sixteenth-centuries/C13A3A571D3EECAB554604DBAC182099",
+        "locator": "Resumen del capítulo: derrota del ejército borgoñón-húngaro el 25 de septiembre de 1396.",
+        "locatorEn": "Chapter summary dates the Burgundian–Hungarian army's defeat to 25 September 1396."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "SEGIS1"
+    }
+  },
+  {
+    "id": "key643-kalmar-1397",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "KALMAR_1397",
+    "tipo": "coronacion",
+    "titulo": {
+      "es": "Coronación de Erico de Pomerania en Kalmar",
+      "en": "Coronation of Eric of Pomerania at Kalmar"
+    },
+    "personas": [
+      "ERICOPOMERANIA",
+      "MARGARITA1NORD"
+    ],
+    "inicio": {
+      "valor": "1397-06-17",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Danmarkshistorien · Erik af Pommerns kroningsdokument",
+        "url": "https://danmarkshistorien.lex.dk/Erik_af_Pommerns_kroningsdokument,_13._juli_1397",
+        "locator": "Introducción al documento: coronación el 17 de junio; confirmación documental expedida el 13 de julio de 1397.",
+        "locatorEn": "Document introduction distinguishes coronation on 17 June from its written confirmation on 13 July 1397."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ERICOPOMERANIA"
+    },
+    "notas": {
+      "es": "Se fecha la coronación de Erico como monarca de los tres reinos. El documento de confirmación se expidió el 13 de julio.",
+      "en": "This dates Eric’s coronation as monarch of the three kingdoms. The confirmation document was issued on 13 July."
+    }
+  },
+  {
+    "id": "key643-agincourt",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "AGINCOURT",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Azincourt",
+      "en": "Battle of Agincourt"
+    },
+    "personas": [
+      "ENRIQ5ING"
+    ],
+    "inicio": {
+      "valor": "1415-10-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "College of Arms · Battle of Agincourt",
+        "url": "https://www.college-of-arms.gov.uk/news-grants/news/item/119-the-battle-of-agincourt",
+        "locator": "Primera frase: batalla del 25 de octubre de 1415.",
+        "locatorEn": "Opening sentence dates the battle to 25 October 1415."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ5ING"
+    }
+  },
+  {
+    "id": "key643-troyes",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "TROYES",
+    "tipo": "tratado",
+    "titulo": {
+      "es": "Tratado de Troyes",
+      "en": "Treaty of Troyes"
+    },
+    "personas": [
+      "ENRIQ5ING",
+      "CARLOS6FRA"
+    ],
+    "inicio": {
+      "valor": "1420-05-21",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "BnF · Traité de Troyes",
+        "url": "https://data.bnf.fr/fr/ark:/12148/cb12438217z",
+        "locator": "Campo Date: 21-05-1420.",
+        "locatorEn": "Date field: 21-05-1420."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ5ING"
+    }
+  },
+  {
+    "id": "key643-orleans",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "ORLEANS",
+    "tipo": "liberacion",
+    "titulo": {
+      "es": "Levantamiento del sitio de Orleans",
+      "en": "Lifting of the siege of Orléans"
+    },
+    "personas": [
+      "JUANAARCO",
+      "CARLOS7FRA"
+    ],
+    "inicio": {
+      "valor": "1429-05-08",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Ville d'Orléans · Fêtes de Jeanne d'Arc",
+        "url": "https://www.orleans.fr/fileadmin/fete-jeanne-arc/MEDIA/document/fetes_jeanne_arc/2024/ProgrammeFJA__2024_web.pdf#page=2",
+        "locator": "Friso histórico: levantamiento del sitio el 8 de mayo de 1429.",
+        "locatorEn": "Historical timeline dates the lifting of the siege to 8 May 1429."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JUANAARCO"
+    }
+  },
+  {
+    "id": "key643-arras-1435",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "ARRAS_1435",
+    "tipo": "tratado",
+    "titulo": {
+      "es": "Tratado de Arrás entre Carlos VII y Felipe el Bueno",
+      "en": "Treaty of Arras between Charles VII and Philip the Good"
+    },
+    "personas": [
+      "FEL3BORG",
+      "CARLOS7FRA"
+    ],
+    "inicio": {
+      "valor": "1435-09-21",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Arlima · BnF Français 5036",
+        "url": "https://arlima.net/mss/france/paris/bibliotheque_nationale_de_france/francais/5036.html",
+        "locator": "Descripción de ff. 2–6: tratado concluido el 21 de septiembre de 1435.",
+        "locatorEn": "Description of folios 2–6 dates the treaty to 21 September 1435."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL3BORG"
+    }
+  },
+  {
+    "id": "key643-alfonso-napoles-1442",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "ALFONSO_NAPOLES_1442",
+    "tipo": "conquista",
+    "titulo": {
+      "es": "Entrada de Alfonso V en Nápoles",
+      "en": "Alfonso V enters Naples"
+    },
+    "personas": [
+      "ALF5ARAG",
+      "RENATOANJOU"
+    ],
+    "inicio": {
+      "valor": "1442-06-02",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Pubblicazioni degli Archivi di Stato · Nápoles",
+        "url": "https://dgagaeta.cultura.gov.it/public/uploads/documents/Strumenti/562f5b4ec7eb8.pdf#page=154",
+        "locator": "Pasaje sobre Alfonso de Aragón: entrada en Nápoles el 2 de junio de 1442; investidura al año siguiente.",
+        "locatorEn": "Passage on Alfonso of Aragon dates entry into Naples to 2 June 1442, before the following year's investiture."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ALF5ARAG"
+    }
+  },
+  {
+    "id": "key643-varna",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "VARNA",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Varna",
+      "en": "Battle of Varna"
+    },
+    "personas": [
+      "MURAD2OSM"
+    ],
+    "inicio": {
+      "valor": "1444-11-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Muzeum Wojska Polskiego · Bitwa pod Warną",
+        "url": "https://muzeumwp.pl/timeline/bitwa-pod-warna/",
+        "locator": "Relato de la decisión de librar batalla el 10 de noviembre de 1444.",
+        "locatorEn": "Battle account dates the decision to fight to 10 November 1444."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MURAD2OSM"
+    }
+  },
+  {
+    "id": "key643-formigny-1450",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "FORMIGNY_1450",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Formigny",
+      "en": "Battle of Formigny"
+    },
+    "personas": [
+      "ARTURO3BRET",
+      "CARLOS7FRA"
+    ],
+    "inicio": {
+      "valor": "1450-04-15",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Musée d'Orsay · Monument de Formigny",
+        "url": "https://anosgrandshommes.musee-orsay.fr/index.php/Detail/objects/1370",
+        "locator": "Título del monumento: batalla del 15 de abril de 1450.",
+        "locatorEn": "Monument title dates the battle to 15 April 1450."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ARTURO3BRET"
+    }
+  },
+  {
+    "id": "key643-habsburgo-1452",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "HABSBURGO_1452",
+    "tipo": "coronacion",
+    "titulo": {
+      "es": "Coronación imperial de Federico III",
+      "en": "Imperial coronation of Frederick III"
+    },
+    "personas": [
+      "FED3HAB"
+    ],
+    "inicio": {
+      "valor": "1452-03-19",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Die Welt der Habsburger · Frederick III",
+        "url": "https://www.habsburger.net/en/chapter/weak-yet-tenacious-emperor-frederick-iii",
+        "locator": "Pasaje de la visita a Roma: ceremonia y misa de coronación el 19 de marzo de 1452.",
+        "locatorEn": "Rome-visit passage dates the coronation ceremony and mass to 19 March 1452."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FED3HAB"
+    }
+  },
+  {
+    "id": "key643-constantinopla-1453",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "CONSTANTINOPLA_1453",
+    "tipo": "conquista",
+    "titulo": {
+      "es": "Conquista otomana de Constantinopla",
+      "en": "Ottoman conquest of Constantinople"
+    },
+    "personas": [
+      "MEHMED2OSM",
+      "CONSTANTINE11PALA"
+    ],
+    "inicio": {
+      "valor": "1453-05-29",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "BnF · Empire byzantin, dynastie des Paléologue",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb11945363m",
+        "locator": "Nota histórica: caída de Constantinopla y muerte de Constantino XI el 29 de mayo de 1453.",
+        "locatorEn": "Historical note dates Constantinople's fall and Constantine XI's death to 29 May 1453."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MEHMED2OSM"
+    }
+  },
+  {
+    "id": "key643-castillon-1453",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "CASTILLON_1453",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Castillon",
+      "en": "Battle of Castillon"
+    },
+    "personas": [
+      "JUANTALBOT",
+      "JEANBUREAU",
+      "CARLOS7FRA"
+    ],
+    "inicio": {
+      "valor": "1453-07-17",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "BnF · Bataille de Castillon",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb11943274h",
+        "locator": "Nota de autoridad: victoria francesa el 17 de julio de 1453.",
+        "locatorEn": "Authority note dates the French victory to 17 July 1453."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JUANTALBOT"
+    }
+  },
+  {
+    "id": "key643-lodi-1454",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "LODI_1454",
+    "tipo": "tratado",
+    "titulo": {
+      "es": "Paz de Lodi",
+      "en": "Peace of Lodi"
+    },
+    "personas": [
+      "FRAN1SFOR"
+    ],
+    "inicio": {
+      "valor": "1454-04-09",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Lodi",
+        "url": "https://www.treccani.it/enciclopedia/lodi/",
+        "locator": "Sección histórica de la paz: concluida el 9 de abril de 1454.",
+        "locatorEn": "Historical peace section dates its conclusion to 9 April 1454."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRAN1SFOR"
+    }
+  },
+  {
+    "id": "key643-reyes-catolicos",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "REYES_CATOLICOS",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Isabel de Castilla y Fernando de Aragón",
+      "en": "Marriage of Isabella of Castile and Ferdinand of Aragon"
+    },
+    "personas": [
+      "ISAB1CAST",
+      "FERN2ARAG"
+    ],
+    "inicio": {
+      "valor": "1469-10-19",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Universidad de Zaragoza · COMEDIC 167",
+        "url": "https://comedic.unizar.es/index/read/id/167",
+        "locator": "Comentario de datación del Jardín: las nupcias de Isabel y Fernando se celebraron el 19 de octubre de 1469.",
+        "locatorEn": "Dating commentary for Jardín identifies Isabella and Ferdinand's wedding as 19 October 1469."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ISAB1CAST"
+    }
+  },
+  {
+    "id": "key643-brunkeberg-1471",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "BRUNKEBERG_1471",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Brunkeberg",
+      "en": "Battle of Brunkeberg"
+    },
+    "personas": [
+      "ESTENSTUREVIEJO",
+      "CRISTIAN1NORD"
+    ],
+    "inicio": {
+      "valor": "1471-10-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Stockholmskällan · Slaget på Brunkeberg",
+        "url": "https://stockholmskallan.stockholm.se/post/28392",
+        "locator": "Introducción de la ficha histórica: batalla del 10 de octubre de 1471.",
+        "locatorEn": "Historical record introduction dates the battle to 10 October 1471."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ESTENSTUREVIEJO"
+    }
+  },
+  {
+    "id": "key643-nancy-1477",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "NANCY_1477",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Nancy y muerte de Carlos el Temerario",
+      "en": "Battle of Nancy and death of Charles the Bold"
+    },
+    "personas": [
+      "CAR1BORG",
+      "MARIABORG"
+    ],
+    "inicio": {
+      "valor": "1477-01-05",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "CTHS · La défense des villes des Pays-Bas",
+        "url": "https://www.persee.fr/doc/acths_1141-7048_1996_act_119_1_3937",
+        "locator": "Primer párrafo: muerte de Carlos ante Nancy el 5 de enero de 1477.",
+        "locatorEn": "Opening paragraph dates Charles's death outside Nancy to 5 January 1477."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CAR1BORG"
+    }
+  },
+  {
+    "id": "key643-boda-maria-max",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "BODA_MARIA_MAX",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de María de Borgoña y Maximiliano",
+      "en": "Marriage of Mary of Burgundy and Maximilian"
+    },
+    "personas": [
+      "MARIABORG",
+      "MAXIM1"
+    ],
+    "inicio": {
+      "valor": "1477-08-19",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Archives départementales du Nord · Série B, índice",
+        "url": "https://archivesdepartementales.lenord.fr/media/de815360-4f6c-4305-9809-e4f3085ac551.pdf#page=50",
+        "locator": "Entrada de María de Borgoña, matrimonio con Maximiliano: 19 de agosto de 1477.",
+        "locatorEn": "Mary of Burgundy index entry, marriage to Maximilian: 19 August 1477."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MARIABORG"
+    }
+  },
+  {
+    "id": "key643-bosworth",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "BOSWORTH",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Bosworth",
+      "en": "Battle of Bosworth"
+    },
+    "personas": [
+      "ENRIQ7ING"
+    ],
+    "inicio": {
+      "valor": "1485-08-22",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Historic England · Bosworth battlefield",
+        "url": "https://historicengland.org.uk/content/docs/listing/battlefields/bosworth/",
+        "locator": "Encabezamiento del informe: Bosworth, 22 de agosto de 1485.",
+        "locatorEn": "Report heading dates Bosworth to 22 August 1485."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ7ING"
+    }
+  },
+  {
+    "id": "key643-granada-1492",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "GRANADA_1492",
+    "tipo": "conquista",
+    "titulo": {
+      "es": "Entrega de la Alhambra a los Reyes Católicos",
+      "en": "Surrender of the Alhambra to the Catholic Monarchs"
+    },
+    "personas": [
+      "ISAB1CAST",
+      "FERN2ARAG",
+      "MUHAMMAD12BOABDIL"
+    ],
+    "inicio": {
+      "valor": "1492-01-02",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "PARES · Guerra de Granada",
+        "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/101403",
+        "locator": "Historia de la autoridad: entrega y rendición de la Alhambra el 2 de enero de 1492.",
+        "locatorEn": "Authority history dates the Alhambra's surrender to 2 January 1492."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ISAB1CAST"
+    }
+  },
+  {
+    "id": "key643-senlis-1493",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "SENLIS_1493",
+    "tipo": "tratado",
+    "titulo": {
+      "es": "Tratado de Senlis",
+      "en": "Treaty of Senlis"
+    },
+    "personas": [
+      "MAXIM1",
+      "FEL1CAST"
+    ],
+    "inicio": {
+      "valor": "1493-05-23",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "BnF · Traité de Senlis, fol. 89",
+        "url": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004a80142926",
+        "locator": "Título del documento: tratado del 23 de mayo de 1493.",
+        "locatorEn": "Document title dates the treaty to 23 May 1493."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MAXIM1"
+    }
+  },
+  {
+    "id": "key643-reforma-imperial-1495",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "REFORMA_IMPERIAL_1495",
+    "tipo": "acto",
+    "titulo": {
+      "es": "Paz Pública Perpetua del Imperio",
+      "en": "Perpetual Public Peace of the Empire"
+    },
+    "personas": [
+      "MAXIM1"
+    ],
+    "inicio": {
+      "valor": "1495-08-07",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Dietrich Busse · Deutsche Nation, HHU Düsseldorf",
+        "url": "https://www.germanistik.hhu.de/fileadmin/redaktion/Fakultaeten/Philosophische_Fakultaet/Germanistik/Germanistische_Sprachwissenschaft/Dateien/Busse/Text/Busse-1995-01.pdf#page=5",
+        "locator": "Nota 18: Paz Pública Perpetua del 7 de agosto de 1495, con referencia a la edición documental de Karl Zeumer.",
+        "locatorEn": "Footnote 18 dates the Perpetual Public Peace to 7 August 1495 and cites Karl Zeumer’s documentary edition."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MAXIM1"
+    }
+  },
+  {
+    "id": "key643-cerignola-1503",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "CERIGNOLA_1503",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Ceriñola",
+      "en": "Battle of Cerignola"
+    },
+    "personas": [
+      "GRANCAPITAN",
+      "FERN2ARAG"
+    ],
+    "inicio": {
+      "valor": "1503-04-28",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Cerignola",
+        "url": "https://www.treccani.it/enciclopedia/cerignola_(Enciclopedia-Italiana)/",
+        "locator": "Historia de la guerra franco-española: batalla del 28 de abril de 1503.",
+        "locatorEn": "Franco-Spanish war passage dates the battle to 28 April 1503."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GRANCAPITAN"
+    }
+  },
+  {
+    "id": "key643-garigliano-1503",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "GARIGLIANO_1503",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla del Garellano",
+      "en": "Battle of the Garigliano"
+    },
+    "personas": [
+      "GRANCAPITAN",
+      "FERN2ARAG"
+    ],
+    "inicio": {
+      "valor": "1503-12-28",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Piero de' Medici",
+        "url": "https://www.treccani.it/enciclopedia/piero-de-medici_(Enciclopedia-machiavelliana)/",
+        "locator": "Párrafo final: Piero se ahogó durante la batalla el 28 de diciembre de 1503.",
+        "locatorEn": "Final passage dates Piero's drowning during the battle to 28 December 1503."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GRANCAPITAN"
+    }
+  },
+  {
+    "id": "key643-agnadello-1509",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "AGNADELLO_1509",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Agnadello",
+      "en": "Battle of Agnadello"
+    },
+    "personas": [
+      "BARTALVIANO",
+      "TRIVULZIO"
+    ],
+    "inicio": {
+      "valor": "1509-05-14",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Comune di Agnadello · Storia del Comune",
+        "url": "https://comune.agnadello.cr.it/luoghi/2856515/storia-comune",
+        "locator": "Historia del municipio: batalla del 14 de mayo de 1509, con avance francés por la tarde.",
+        "locatorEn": "Municipal history dates the battle and afternoon French advance to 14 May 1509."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "BARTALVIANO"
+    }
+  },
+  {
+    "id": "key643-lutero-1517",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "LUTERO_1517",
+    "tipo": "acto",
+    "titulo": {
+      "es": "Carta de Lutero a Alberto de Maguncia sobre las indulgencias",
+      "en": "Luther's letter to Albert of Mainz on indulgences"
+    },
+    "personas": [
+      "LUTERO"
+    ],
+    "inicio": {
+      "valor": "1517-10-31",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Martin Luther · Carta a Alberto de Maguncia",
+        "url": "https://luther.wursten.be/heeft-luther-echt-de-95-stellingen-vastgenageld/de-brief-aan-albert-von-mainz-31-oktober-1517/",
+        "locator": "Encabezamiento y datación de la carta: 31 de octubre de 1517.",
+        "locatorEn": "Letter heading and dateline identify 31 October 1517."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUTERO"
+    },
+    "notas": {
+      "es": "La carta a Alberto de Maguncia está fechada en la víspera de Todos los Santos de 1517 y acompaña la intervención de Lutero sobre las indulgencias.",
+      "en": "The letter to Albert of Mainz is dated on the eve of All Saints in 1517 and accompanies Luther’s intervention on indulgences."
+    }
+  },
+  {
+    "id": "key643-leonardo-muerte-1519",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "LEONARDO_MUERTE_1519",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Leonardo da Vinci",
+      "en": "Death of Leonardo da Vinci"
+    },
+    "personas": [
+      "LEONARDODAVINCI"
+    ],
+    "inicio": {
+      "valor": "1519-05-02",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "BnF · La mort de Léonard",
+        "url": "https://www.bnf.fr/fr/agenda/1519-la-mort-de-leonard-naissance-dun-mythe",
+        "locator": "Presentación de la exposición: muerte en Amboise el 2 de mayo de 1519.",
+        "locatorEn": "Exhibition introduction dates Leonardo's death at Amboise to 2 May 1519."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LEONARDODAVINCI"
+    }
+  },
+  {
+    "id": "key643-eleccion-carlos5-1519",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "ELECCION_CARLOS5_1519",
+    "tipo": "eleccion",
+    "titulo": {
+      "es": "Elección imperial de Carlos de Habsburgo",
+      "en": "Imperial election of Charles of Habsburg"
+    },
+    "personas": [
+      "CARLOS5"
+    ],
+    "inicio": {
+      "valor": "1519-06-28",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Biblioteca Virtual Miguel de Cervantes · Cronología de Carlos V",
+        "url": "https://www.cervantesvirtual.com/portales/carlos_v/cronologia/",
+        "locator": "Entrada del 28 de junio de 1519: elección en Fráncfort como rey de romanos y emperador electo.",
+        "locatorEn": "Entry for 28 June 1519: election at Frankfurt as king of the Romans and emperor-elect."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS5"
+    }
+  },
+  {
+    "id": "key643-estocolmo-1520",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "ESTOCOLMO_1520",
+    "tipo": "ejecucion",
+    "titulo": {
+      "es": "Ejecuciones del Baño de Sangre de Estocolmo",
+      "en": "Executions in the Stockholm Bloodbath"
+    },
+    "personas": [
+      "CRISTIAN2DIN",
+      "ERIKJOHVASA"
+    ],
+    "inicio": {
+      "valor": "1520-11-08",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1520-11-09",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Stockholmskällan · Stockholms blodbad 1520",
+        "url": "https://stockholmskallan.stockholm.se/teman/stockholmshandelser/stockholms-blodbad-1520/",
+        "locator": "Introducción: ejecuciones del 8–9 de noviembre de 1520. El arresto y proceso comenzaron antes.",
+        "locatorEn": "Introduction dates the executions to 8–9 November 1520. Arrests and proceedings began earlier."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CRISTIAN2DIN"
+    },
+    "notas": {
+      "es": "El intervalo corresponde a las ejecuciones en Stortorget. Las detenciones y el proceso habían comenzado el día 7.",
+      "en": "The interval covers the executions in Stortorget. Arrests and proceedings had begun on 7 November."
+    }
+  },
+  {
+    "id": "key643-worms-1521",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "WORMS_1521",
+    "tipo": "comparecencia",
+    "titulo": {
+      "es": "Comparecencias de Lutero ante la Dieta de Worms",
+      "en": "Luther's hearings at the Diet of Worms"
+    },
+    "personas": [
+      "LUTERO",
+      "CARLOS5"
+    ],
+    "inicio": {
+      "valor": "1521-04-17",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1521-04-18",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Stadt Worms · The 1521 Diet of Worms",
+        "url": "https://www.worms.de/en/web/luther/Worms_1521/Reichstag/",
+        "locator": "Párrafo del palacio episcopal: audiencias del 17 y 18 de abril de 1521.",
+        "locatorEn": "Bishop's palace paragraph dates the hearings to 17 and 18 April 1521."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUTERO"
+    }
+  },
+  {
+    "id": "key643-elcano-regreso-1522",
+    "seleccion": "6.4.3",
+    "tipo": "exploracion",
+    "titulo": {
+      "es": "Regreso de la Victoria a Sanlúcar",
+      "en": "The Victoria returns to Sanlúcar"
+    },
+    "personas": [
+      "ELCANO",
+      "CARLOS5"
+    ],
+    "inicio": {
+      "valor": "1522-09-06",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Archivo General de Indias · Carta de Elcano",
+        "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7343174",
+        "locator": "Datación del documento y lugar de emisión: nao Victoria, Sanlúcar, 6 de septiembre de 1522.",
+        "locatorEn": "Document dateline and place of issue: Victoria, Sanlúcar, 6 September 1522."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ELCANO"
+    }
+  },
+  {
+    "id": "key643-vasa-eleccion-1523",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "VASA_ELECCION_1523",
+    "tipo": "eleccion",
+    "titulo": {
+      "es": "Elección de Gustavo Vasa como rey de Suecia",
+      "en": "Election of Gustav Vasa as king of Sweden"
+    },
+    "personas": [
+      "GUSTAV1VASA"
+    ],
+    "inicio": {
+      "valor": "1523-06-06",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Kungliga slotten · Gustav Vasa",
+        "url": "https://www.kungligaslotten.se/regentlangd/gustav-vasa.html",
+        "locator": "Párrafo de acceso al poder: elegido rey el 6 de junio de 1523.",
+        "locatorEn": "Accession paragraph dates the royal election to 6 June 1523."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GUSTAV1VASA"
+    }
+  },
+  {
+    "id": "key643-pavia-1525",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "PAVIA_1525",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Pavía",
+      "en": "Battle of Pavia"
+    },
+    "personas": [
+      "CARLOS5",
+      "FRAN1FRA"
+    ],
+    "inicio": {
+      "valor": "1525-02-24",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Ministero della Cultura · Francesco I imprigionato a Pavia",
+        "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0100200857",
+        "locator": "Notizie storico-critiche: ataque imperial del 24 de febrero de 1525 tras el asedio francés.",
+        "locatorEn": "Historical-critical notes date the imperial attack after the French siege to 24 February 1525."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS5"
+    }
+  },
+  {
+    "id": "key643-mohacs-1526",
+    "seleccion": "6.4.3",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Mohács y muerte de Luis II",
+      "en": "Battle of Mohács and death of Louis II"
+    },
+    "personas": [
+      "LUIS2HUN",
+      "SULEIMAN1OSM"
+    ],
+    "inicio": {
+      "valor": "1526-08-29",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Magyar Nemzeti Múzeum · II. Lajos",
+        "url": "https://mnm.hu/esemenyek/kiallitas/tragediak-es-legendak-ii-lajos-halalahoz-kapcsolodoan",
+        "locator": "Introducción de la exposición: muerte del rey y derrota de Mohács el 29 de agosto de 1526.",
+        "locatorEn": "Exhibition introduction dates the king's death and the Mohács defeat to 29 August 1526."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS2HUN"
+    }
+  },
+  {
+    "id": "key643-saco-roma-1527",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "SACO_ROMA_1527",
+    "tipo": "conquista",
+    "titulo": {
+      "es": "Asalto inicial del Saco de Roma",
+      "en": "Initial assault in the Sack of Rome"
+    },
+    "personas": [
+      "PAPA_CLEMENTE7",
+      "CARLOS5"
+    ],
+    "inicio": {
+      "valor": "1527-05-06",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Santa Sede · Guardia Svizzera, Documenti",
+        "url": "https://www.vatican.va/content/romancuria/it/altre-commissioni-e-comitati/corpo-della-guardia-svizzera-pontificia/documenti.html",
+        "locator": "Pasaje sobre la defensa de Clemente VII: asalto del 6 de mayo de 1527.",
+        "locatorEn": "Passage on the defence of Clement VII dates the assault to 6 May 1527."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_CLEMENTE7"
+    },
+    "notas": {
+      "es": "El asalto comenzó el 6 de mayo. El saqueo y la ocupación continuaron después.",
+      "en": "The assault began on 6 May. Pillaging and occupation continued afterwards."
+    }
+  },
+  {
+    "id": "key643-confesion-augsburgo-1530",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "CONFESION_AUGSBURGO_1530",
+    "tipo": "acto",
+    "titulo": {
+      "es": "Presentación de la Confesión de Augsburgo",
+      "en": "Presentation of the Augsburg Confession"
+    },
+    "personas": [
+      "MELANCHTHON",
+      "CARLOS5"
+    ],
+    "inicio": {
+      "valor": "1530-06-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "EKD · Jahrestag der Confessio Augustana",
+        "url": "https://www.ekd.de/Jahrestag-Confessio-Augustana-Reformation-Augsburg-24321.htm",
+        "locator": "Conmemoración de la lectura de la confesión ante la Dieta, el 25 de junio de 1530.",
+        "locatorEn": "Anniversary account dates the confession's reading before the Diet to 25 June 1530."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MELANCHTHON"
+    }
+  },
+  {
+    "id": "key643-supremacia-1534",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "SUPREMACIA_1534",
+    "tipo": "acto",
+    "titulo": {
+      "es": "Acta de Supremacía de Enrique VIII",
+      "en": "Henry VIII's Act of Supremacy"
+    },
+    "personas": [
+      "ENRIQ8ING"
+    ],
+    "inicio": {
+      "valor": "1534-11",
+      "calendario": "juliano",
+      "precision": "mes",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "The National Archives · Chronicles of the Dissolution",
+        "url": "https://cdn.nationalarchives.gov.uk/documents/education/chronicles-of-dissolution-transcript.pdf#page=30",
+        "locator": "Cronología de la transcripción: Act of Supremacy, noviembre de 1534; sin día individual.",
+        "locatorEn": "Transcript chronology lists the Act of Supremacy in November 1534, without an individual day."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ8ING"
+    },
+    "notas": {
+      "es": "La cronología de The National Archives fecha la ley en noviembre de 1534. La asignación de un día concreto queda pendiente de una fuente que lo establezca.",
+      "en": "The National Archives chronology dates the act to November 1534. Assigning an individual day awaits a source that establishes it."
+    }
+  },
+  {
+    "id": "key643-jesuitas-1540",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "JESUITAS_1540",
+    "tipo": "fundacion",
+    "titulo": {
+      "es": "Aprobación pontificia de la Compañía de Jesús",
+      "en": "Papal approval of the Society of Jesus"
+    },
+    "personas": [
+      "IGNACIOLOYOLA",
+      "PAPA_PAULO3"
+    ],
+    "inicio": {
+      "valor": "1540-09-27",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Society of Jesus · Papal approval",
+        "url": "https://www.jesuits.global/2021/09/26/on-27-september-1540-the-society-of-jesus-received-papal-approval/",
+        "locator": "Título y antecedentes históricos: aprobación por Paulo III el 27 de septiembre de 1540.",
+        "locatorEn": "Title and historical background date Paul III's approval to 27 September 1540."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "IGNACIOLOYOLA"
+    }
+  },
+  {
+    "id": "key643-trento-1545",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "TRENTO_1545",
+    "tipo": "concilio",
+    "titulo": {
+      "es": "Concilio de Trento",
+      "en": "Council of Trent"
+    },
+    "personas": [
+      "PAPA_PAULO3",
+      "PAPA_PIO4"
+    ],
+    "inicio": {
+      "valor": "1545-12-13",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1563-12-04",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Hanover Historical Texts · Council of Trent, ed. Waterworth",
+        "url": "https://history.hanover.edu/texts/trent/trentall.html",
+        "locator": "Sesión I: 13 de diciembre de 1545. Sesión XXV, continuación y clausura: 4 de diciembre de 1563.",
+        "locatorEn": "Session I: 13 December 1545. Session XXV, continuation and closure: 4 December 1563."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_PAULO3"
+    },
+    "notas": {
+      "es": "El concilio se reunió en varias etapas, con suspensiones y traslados entre su apertura y clausura.",
+      "en": "The council met in several phases, with suspensions and transfers between its opening and closure."
+    }
+  },
+  {
+    "id": "key643-muhlberg-1547",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "MUHLBERG_1547",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Mühlberg",
+      "en": "Battle of Mühlberg"
+    },
+    "personas": [
+      "CARLOS5",
+      "JUANFED1SAX"
+    ],
+    "inicio": {
+      "valor": "1547-04-24",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Museo Nacional del Prado · Cartelas, pintura italiana",
+        "url": "https://cultura.castillalamancha.es/sites/default/files/2020-10/Cartelas%20y%20Paneles_tome.pdf#page=36",
+        "locator": "Cartela de Carlos V en Mühlberg: derrota de la Liga de Esmalcalda el 24 de abril de 1547.",
+        "locatorEn": "Charles V at Mühlberg label dates the Schmalkaldic League's defeat to 24 April 1547."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS5"
+    }
+  },
+  {
+    "id": "key643-augsburgo-1555",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "AUGSBURGO_1555",
+    "tipo": "tratado",
+    "titulo": {
+      "es": "Paz de Augsburgo",
+      "en": "Peace of Augsburg"
+    },
+    "personas": [
+      "FERN1EMP",
+      "CARLOS5"
+    ],
+    "inicio": {
+      "valor": "1555-09-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Stadt Augsburg · Tagung zum Religionsfrieden",
+        "url": "https://www.augsburg.de/fileadmin/news_import/14_09_03_Augsburger_Religionsfrieden_Tagungsflyer_2014_Screen.pdf#page=3",
+        "locator": "Presentación del congreso: paz religiosa del 25 de septiembre de 1555.",
+        "locatorEn": "Conference introduction dates the religious peace to 25 September 1555."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FERN1EMP"
+    }
+  },
+  {
+    "id": "key643-abdicacion-carlos",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "ABDICACION_CARLOS",
+    "tipo": "abdicacion",
+    "titulo": {
+      "es": "Abdicación de Carlos V ante los Estados de los Países Bajos",
+      "en": "Charles V's abdication before the Netherlands' Estates"
+    },
+    "personas": [
+      "CARLOS5",
+      "FEL2ESP"
+    ],
+    "inicio": {
+      "valor": "1555-10-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Biblioteca Virtual Miguel de Cervantes · Cronología de Carlos V",
+        "url": "https://www.cervantesvirtual.com/portales/carlos_v/cronologia/",
+        "locator": "Entrada del 25 de octubre de 1555: abdicación en Bruselas ante los Estados Generales de los Países Bajos.",
+        "locatorEn": "Entry for 25 October 1555: abdication at Brussels before the Netherlands' States General."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS5"
+    },
+    "notas": {
+      "es": "La ceremonia de Bruselas transfirió a Felipe los Países Bajos. Las renuncias de Carlos a los reinos hispánicos y al Imperio siguieron en 1556.",
+      "en": "The Brussels ceremony transferred the Netherlands to Philip. Charles’s renunciations of the Spanish kingdoms and the Empire followed in 1556."
+    }
+  },
+  {
+    "id": "key643-cateau-cambresis-1559",
+    "seleccion": "6.4.3",
+    "tipo": "tratado",
+    "titulo": {
+      "es": "Tratados de Cateau-Cambrésis",
+      "en": "Treaties of Cateau-Cambrésis"
+    },
+    "personas": [
+      "ENRIQ2FRA",
+      "FEL2ESP",
+      "ISABEL1ING"
+    ],
+    "inicio": {
+      "valor": "1559-04-02",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1559-04-03",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "BnF · Traités du Cateau-Cambrésis",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb119704054",
+        "locator": "Nota y campos de fechas: Francia–Inglaterra el 2 de abril; Francia–España el 3 de abril de 1559.",
+        "locatorEn": "Note and date fields: France–England on 2 April; France–Spain on 3 April 1559."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ2FRA"
+    }
+  },
+  {
+    "id": "key643-elizabeth-settlement-1559",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "ELIZABETH_SETTLEMENT_1559",
+    "tipo": "acto",
+    "titulo": {
+      "es": "Sanción de las actas de Supremacía y Uniformidad de Isabel I",
+      "en": "Royal assent to Elizabeth I's Supremacy and Uniformity Acts"
+    },
+    "personas": [
+      "ISABEL1ING"
+    ],
+    "inicio": {
+      "valor": "1559-05-08",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of Parliament · England's Return to Protestantism",
+        "url": "https://historyofparliament.com/2021/06/24/englands-return-to-protestantism-1559/",
+        "locator": "Primer párrafo: ambas leyes recibieron la sanción real el 8 de mayo de 1559, último día del Parlamento.",
+        "locatorEn": "Opening paragraph dates royal assent to both acts to 8 May 1559, Parliament's final day."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ISABEL1ING"
+    }
+  },
+  {
+    "id": "key643-wassy-1562",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "WASSY_1562",
+    "tipo": "matanza",
+    "titulo": {
+      "es": "Matanza de Wassy",
+      "en": "Massacre of Wassy"
+    },
+    "personas": [
+      "FRAN1GUISA",
+      "CATAMEDICI"
+    ],
+    "inicio": {
+      "valor": "1562-03-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Musée protestant · Grange de Wassy",
+        "url": "https://museeprotestant.org/notice/musee-protestant-de-la-grange-de-wassy/",
+        "locator": "Primer párrafo: ataque del domingo 1 de marzo de 1562.",
+        "locatorEn": "Opening paragraph dates the attack to Sunday 1 March 1562."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRAN1GUISA"
+    }
+  },
+  {
+    "id": "key643-lublin-1569",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "LUBLIN_1569",
+    "tipo": "union",
+    "titulo": {
+      "es": "Acta de la Unión de Lublin",
+      "en": "Act of the Union of Lublin"
+    },
+    "personas": [
+      "SEGIS2JAG",
+      "ANAJAG"
+    ],
+    "inicio": {
+      "valor": "1569-07-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "AGAD / Lublin · The Union of Lublin",
+        "url": "https://lublin.eu/gfx/lublin/userfiles/_public/lublin/przestrzen_miejska/zabytki/znak_dziedzictwa_europejskiego/broszura_agad/union_en_a5.pdf#page=20",
+        "locator": "Sección The document (1569): acta fechada en Lublin el 1 de julio de 1569.",
+        "locatorEn": "The document (1569) section dates the act at Lublin to 1 July 1569."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "SEGIS2JAG"
+    }
+  },
+  {
+    "id": "key643-lepanto",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "LEPANTO",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Lepanto",
+      "en": "Battle of Lepanto"
+    },
+    "personas": [
+      "DONJUANAUST",
+      "SELIM2OSM"
+    ],
+    "inicio": {
+      "valor": "1571-10-07",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "PARES · Batalla de Lepanto",
+        "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/101379",
+        "locator": "Historia de la autoridad: batalla cerca de Náfpaktos el 7 de octubre de 1571.",
+        "locatorEn": "Authority history dates the battle near Nafpaktos to 7 October 1571."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "DONJUANAUST"
+    }
+  },
+  {
+    "id": "key643-san-bartolome-1572",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "SAN_BARTOLOME_1572",
+    "tipo": "matanza",
+    "titulo": {
+      "es": "Comienzo de la matanza de San Bartolomé en París",
+      "en": "Beginning of the St Bartholomew's Day massacre in Paris"
+    },
+    "personas": [
+      "CARLOS9FRA",
+      "CATAMEDICI",
+      "GASPARD2COLIGNY"
+    ],
+    "inicio": {
+      "valor": "1572-08-24",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Arlette Jouanna · La Saint-Barthélemy, catálogo BnF",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb411337618",
+        "locator": "Título de la monografía: 24 de agosto de 1572; fecha del comienzo parisino.",
+        "locatorEn": "Monograph title dates the beginning in Paris to 24 August 1572."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS9FRA"
+    },
+    "notas": {
+      "es": "La fecha corresponde al comienzo de la matanza parisina. La violencia continuó en París y se extendió a otras ciudades.",
+      "en": "The date marks the beginning of the Paris massacre. Violence continued in Paris and spread to other cities."
+    }
+  },
+  {
+    "id": "key643-eleccion-1573",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "ELECCION_1573",
+    "tipo": "eleccion",
+    "titulo": {
+      "es": "Elección de Enrique de Valois en Polonia-Lituania",
+      "en": "Election of Henry of Valois in Poland-Lithuania"
+    },
+    "personas": [
+      "ENRIQ3FRA",
+      "ANAJAG"
+    ],
+    "inicio": {
+      "valor": "1573-05-11",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "BnF · Henri de Valois",
+        "url": "https://heritage.bnf.fr/france-pologne/henri-valois-1551-1589",
+        "locator": "Sección de la candidatura francesa: elección el 11 de mayo de 1573.",
+        "locatorEn": "French candidature section dates the election to 11 May 1573."
+      },
+      {
+        "title": "The Historical Journal · Henry Valois’s court and elective kingship",
+        "url": "https://www.cambridge.org/core/journals/historical-journal/article/henry-valoiss-court-and-elective-kingship-in-the-polishlithuanian-commonwealth-15731574/71BBEAD54E2633B860CBD8810366B7EE",
+        "locator": "Párrafo sobre el parlamento electoral: proclamación por el primado el 11 de mayo; aceptación por Jan Firlej y sus partidarios el 16.",
+        "locatorEn": "Election-parliament paragraph: proclamation by the primate on 11 May; acceptance by Jan Firlej and his supporters on 16 May."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ3FRA"
+    },
+    "notas": {
+      "es": "El primado proclamó la elección el 11 de mayo. El sector de Jan Firlej aceptó la nominación el 16; la coronación tuvo lugar en 1574.",
+      "en": "The primate proclaimed the election on 11 May. Jan Firlej’s supporters accepted the nomination on 16 May; coronation took place in 1574."
+    }
+  },
+  {
+    "id": "key643-barricadas-1588",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "BARRICADAS_1588",
+    "tipo": "revuelta",
+    "titulo": {
+      "es": "Jornada de las Barricadas en París",
+      "en": "Day of the Barricades in Paris"
+    },
+    "personas": [
+      "ENRIQ3FRA",
+      "HENRI1GUISE"
+    ],
+    "inicio": {
+      "valor": "1588-05-12",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "BnF · Procès-verbal de Nicolas Poulain, fol. 185",
+        "url": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004SEN011013",
+        "locator": "Título del manuscrito: jornada de las barricadas del 12 de mayo de 1588.",
+        "locatorEn": "Manuscript title dates the Day of the Barricades to 12 May 1588."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ3FRA"
+    }
+  },
+  {
+    "id": "key643-armada-1588",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "ARMADA_1588",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Gravelinas",
+      "en": "Battle of Gravelines"
+    },
+    "personas": [
+      "FEL2ESP",
+      "ISABEL1ING"
+    ],
+    "inicio": {
+      "valor": "1588-08-08",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada",
+      "equivalencias": [
+        {
+          "valor": "1588-07-29",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "documentada"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "Royal Museums Greenwich · Armada charts",
+        "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-542822",
+        "locator": "Listado de láminas, PBD8529(12): batalla frente a Gravelinas el 8 de agosto de 1588, estilo nuevo.",
+        "locatorEn": "Print list, PBD8529(12): battle off Gravelines on 8 August 1588, New Style."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL2ESP"
+    },
+    "notas": {
+      "es": "La fuente emplea el 8 de agosto, estilo nuevo; corresponde al 29 de julio juliano. Se fecha la batalla de Gravelinas dentro de la campaña de la Armada.",
+      "en": "The source uses 8 August, New Style, equivalent to 29 July Julian. This dates the battle of Gravelines within the Armada campaign."
+    }
+  },
+  {
+    "id": "key643-asesinato-enrique3-1589",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "ASESINATO_ENRIQUE3_1589",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Enrique III de Francia",
+      "en": "Death of Henry III of France"
+    },
+    "personas": [
+      "ENRIQ3FRA",
+      "ENRIQ4FRA"
+    ],
+    "inicio": {
+      "valor": "1589-08-02",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "BnF · Reliure aux armes de Henri IV, RES-V-438",
+        "url": "https://reliures.bnf.fr/ark:/12148/cdt9xc13/",
+        "locator": "Comentario del ejemplar de Ramelli: el proyecto de dedicatoria fue interrumpido por la muerte del rey el 2 de agosto de 1589.",
+        "locatorEn": "Ramelli-copy commentary dates the king's death, which prevented the dedication, to 2 August 1589."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ3FRA"
+    }
+  },
+  {
+    "id": "key643-conversion-enrique4-1593",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "CONVERSION_ENRIQUE4_1593",
+    "tipo": "conversion",
+    "titulo": {
+      "es": "Abjuración de Enrique IV en Saint-Denis",
+      "en": "Henry IV's abjuration at Saint-Denis"
+    },
+    "personas": [
+      "ENRIQ4FRA"
+    ],
+    "inicio": {
+      "valor": "1593-07-25",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "BnF · Lettres clozes du Roy sur sa conversion",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb33813898v",
+        "locator": "Acte royal y nota: carta expedida en Saint-Denis el 25 de julio de 1593 sobre la conversión.",
+        "locatorEn": "Acte royal field and note date the conversion letter at Saint-Denis to 25 July 1593."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ4FRA"
+    }
+  },
+  {
+    "id": "key643-edicto-nantes-1598",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "EDICTO_NANTES_1598",
+    "tipo": "acto",
+    "titulo": {
+      "es": "Edicto de Nantes",
+      "en": "Edict of Nantes"
+    },
+    "personas": [
+      "ENRIQ4FRA"
+    ],
+    "inicio": {
+      "valor": "1598-04",
+      "calendario": "gregoriano",
+      "precision": "mes",
+      "certeza": "documentada",
+      "alternativas": [
+        {
+          "valor": "1598-04-13",
+          "calendario": "gregoriano",
+          "precision": "dia",
+          "certeza": "discutida"
+        },
+        {
+          "valor": "1598-04-30",
+          "calendario": "gregoriano",
+          "precision": "dia",
+          "certeza": "discutida"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "Revue d'histoire moderne et contemporaine · Coexister dans l'intolérance",
+        "url": "https://www.persee.fr/doc/rhmc_0048-8003_2000_num_47_4_2051_t1_0838_0000_2",
+        "locator": "Reseña de Grandjean y Roussel: examen del 30 de abril y de la fecha tradicional del 13 de abril de 1598.",
+        "locatorEn": "Review of Grandjean and Roussel discusses 30 April and the traditional date of 13 April 1598."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ4FRA"
+    },
+    "notas": {
+      "es": "El edicto lleva datación de abril de 1598. La bibliografía examina el 30 de abril y la fecha tradicional del 13; se conserva precisión mensual y ambas propuestas.",
+      "en": "The edict bears an April 1598 dateline. Scholarship discusses 30 April and the traditional 13 April; month precision and both proposed days are retained."
+    }
+  },
+  {
+    "id": "key643-romanov-eleccion-1613",
+    "seleccion": "6.4.3",
+    "tipo": "eleccion",
+    "titulo": {
+      "es": "Elección de Miguel Románov como zar",
+      "en": "Election of Michael Romanov as tsar"
+    },
+    "personas": [
+      "MIKHAIL1RUS"
+    ],
+    "inicio": {
+      "valor": "1613-02-21",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada",
+      "equivalencias": [
+        {
+          "valor": "1613-03-03",
+          "calendario": "gregoriano",
+          "precision": "dia",
+          "certeza": "documentada"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "University of Lethbridge · Romanov chart, Mikhail",
+        "url": "https://www.ulethbridge.ca/lib/digitized_collections/ourheritage/Great_Adventures/Waterways_of_Russia/Romanov_Dynasty/1613_Mikhail.html",
+        "locator": "Párrafo biográfico: elección por el Zemski Sobor el 21 de febrero de 1613; coronación en julio.",
+        "locatorEn": "Biographical paragraph distinguishes election by the Zemsky Sobor on 21 February 1613 from coronation in July."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MIKHAIL1RUS"
+    }
+  },
+  {
+    "id": "key643-treinta-anos",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "TREINTA_ANOS",
+    "tipo": "revuelta",
+    "titulo": {
+      "es": "Defenestración de Praga de 1618",
+      "en": "Defenestration of Prague in 1618"
+    },
+    "personas": [
+      "FERN2EMP"
+    ],
+    "inicio": {
+      "valor": "1618-05-23",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Radio Prague International · Blood in Bohemia",
+        "url": "https://english.radio.cz/blood-bohemia-second-defenestration-prague-and-window-changed-europe-8889193",
+        "locator": "Relato de la entrada de los nobles en el castillo: mañana del 23 de mayo de 1618.",
+        "locatorEn": "Account of the nobles' entry into the castle dates it to the morning of 23 May 1618."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FERN2EMP"
+    }
+  },
+  {
+    "id": "key643-montana-blanca-1620",
+    "seleccion": "6.4.3",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de la Montaña Blanca",
+      "en": "Battle of the White Mountain"
+    },
+    "personas": [
+      "FERN2EMP",
+      "FED5PALBOH"
+    ],
+    "inicio": {
+      "valor": "1620-11-08",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Volkmar Happes · Crónica de la guerra, Die Welt der Habsburger",
+        "url": "https://www.habsburger.net/en/happes-0",
+        "locator": "Fragmento de la crónica: 8 de noviembre de 1620 según el nuevo cómputo.",
+        "locatorEn": "Chronicle excerpt explicitly dates the battle to 8 November 1620 according to the new reckoning."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FERN2EMP"
+    }
+  },
+  {
+    "id": "key643-galileo-sentencia-1633",
+    "seleccion": "6.4.3",
+    "tipo": "juicio",
+    "titulo": {
+      "es": "Sentencia y abjuración de Galileo",
+      "en": "Galileo's sentence and abjuration"
+    },
+    "personas": [
+      "GALILEO"
+    ],
+    "inicio": {
+      "valor": "1633-06-22",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Museo Galileo · Galileo's trial",
+        "url": "https://brunelleschi.imss.fi.it/itineraries/multimedia/GalileosTrial.html",
+        "locator": "Párrafo final del proceso: terminación del juicio el 22 de junio de 1633.",
+        "locatorEn": "Final trial paragraph dates the proceedings' conclusion to 22 June 1633."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GALILEO"
+    }
+  },
+  {
+    "id": "key643-westfalia",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "WESTFALIA",
+    "tipo": "tratado",
+    "titulo": {
+      "es": "Firma de las paces de Münster y Osnabrück",
+      "en": "Signing of the treaties of Münster and Osnabrück"
+    },
+    "personas": [
+      "FERN3HRE"
+    ],
+    "inicio": {
+      "valor": "1648-10-24",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada",
+      "equivalencias": [
+        {
+          "valor": "1648-10-14",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "documentada"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "Leibniz-Institut für Europäische Geschichte · Beiheft online 4",
+        "url": "https://www.ieg-mainz.de/beiheft/beiheft-online-4/",
+        "locator": "Sección sobre congresos de paz: tratados de Osnabrück y Münster del 24 de octubre de 1648.",
+        "locatorEn": "Peace-congress section dates the Osnabrück and Münster treaties to 24 October 1648."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FERN3HRE"
+    }
+  },
+  {
+    "id": "key643-carlos1-ejecucion-1649",
+    "seleccion": "6.4.3",
+    "tipo": "ejecucion",
+    "titulo": {
+      "es": "Ejecución de Carlos I de Inglaterra",
+      "en": "Execution of Charles I of England"
+    },
+    "personas": [
+      "CARLOS1ING"
+    ],
+    "inicio": {
+      "valor": "1649-01-30",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "UK Parliament · Death warrant of King Charles I",
+        "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/collections/deathwarrant/",
+        "locator": "Descripción del documento: ejecución ante Banqueting House el 30 de enero de 1649.",
+        "locatorEn": "Document description dates the execution outside Banqueting House to 30 January 1649."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS1ING"
+    },
+    "notas": {
+      "es": "El año se expresa con comienzo en enero. En la datación legal inglesa que comenzaba el 25 de marzo, el día pertenecía a 1648.",
+      "en": "The year is expressed with a January beginning. In English legal dating beginning on 25 March, the day belonged to 1648."
+    }
+  },
+  {
+    "id": "key643-viena-1683",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "VIENA_1683",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de socorro de Viena",
+      "en": "Relief battle of Vienna"
+    },
+    "personas": [
+      "JUAN3SOBIESKI",
+      "LEOP1HRE"
+    ],
+    "inicio": {
+      "valor": "1683-09-12",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Wien Museum · Entsatzschlacht, inventario 169751",
+        "url": "https://sammlung.wienmuseum.at/en/object/343177-grundrichtiger-entwurffdes-stands-und-verlauffsbey-entsetzung-der-kayserlichen-residenzstadt-wien/",
+        "locator": "Título del grabado conservado en la colección: batalla de socorro del 12 de septiembre de 1683.",
+        "locatorEn": "Collection print title dates the relief battle to 12 September 1683."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JUAN3SOBIESKI"
+    }
+  },
+  {
+    "id": "key643-buda-1686",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "BUDA_1686",
+    "tipo": "conquista",
+    "titulo": {
+      "es": "Asalto final y toma de Buda",
+      "en": "Final assault and capture of Buda"
+    },
+    "personas": [
+      "CHARLES5LOR",
+      "LEOP1HRE"
+    ],
+    "inicio": {
+      "valor": "1686-09-02",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Magyar Nemzeti Múzeum · Folia historica 4",
+        "url": "https://mnm.hu/sites/default/files/publications/foliahistorica_04.pdf#page=53",
+        "locator": "Catálogo de estampas del asedio: inscripción de la toma de Buda el 2 de septiembre de 1686.",
+        "locatorEn": "Siege-print catalogue transcribes the inscription dating Buda's capture to 2 September 1686."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CHARLES5LOR"
+    }
+  },
+  {
+    "id": "key643-bill-rights-1689",
+    "seleccion": "6.4.3",
+    "tipo": "acto",
+    "titulo": {
+      "es": "Sanción del Bill of Rights inglés",
+      "en": "Royal assent to the English Bill of Rights"
+    },
+    "personas": [
+      "WILLIAM3ORANGE",
+      "MARY2ING"
+    ],
+    "inicio": {
+      "valor": "1689-12-16",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Legislation.gov.uk · Bill of Rights",
+        "url": "https://www.legislation.gov.uk/aep/WillandMarSess2/1/2/introduction/enacted",
+        "locator": "Nota C1: sanción real el 16 de diciembre de 1689; el título legal conserva 1688.",
+        "locatorEn": "Note C1 dates royal assent to 16 December 1689; the statutory short title retains 1688."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "WILLIAM3ORANGE"
+    },
+    "notas": {
+      "es": "El 16 de diciembre de 1689 es la sanción real. La legislación conserva Bill of Rights 1688 como título abreviado.",
+      "en": "16 December 1689 is the royal-assent date. The legislation retains Bill of Rights 1688 as its short title."
+    }
+  },
+  {
+    "id": "key643-karlowitz-1699",
+    "seleccion": "6.4.3",
+    "tipo": "tratado",
+    "titulo": {
+      "es": "Paces de Karlowitz",
+      "en": "Treaties of Karlowitz"
+    },
+    "personas": [
+      "LEOP1HRE"
+    ],
+    "inicio": {
+      "valor": "1699-01-26",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Századok 158/2 · Acuerdos de Karlowitz",
+        "url": "https://epa.oszk.hu/03300/03328/00061/pdf/EPA03328_szazadok_2024_02.pdf#page=55",
+        "locator": "Resumen del estudio: acuerdos bilaterales firmados en Karlowitz el 26 de enero de 1699.",
+        "locatorEn": "Study abstract dates the bilateral agreements signed at Karlowitz to 26 January 1699."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LEOP1HRE"
+    }
+  },
+  {
+    "id": "key643-prusia-corona-1701",
+    "seleccion": "6.4.3",
+    "tipo": "coronacion",
+    "titulo": {
+      "es": "Coronación de Federico I en Prusia",
+      "en": "Coronation of Frederick I in Prussia"
+    },
+    "personas": [
+      "FRED1PRUSSIA"
+    ],
+    "inicio": {
+      "valor": "1701-01-18",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "SPSG · Ein Kurfürst wird König",
+        "url": "https://www.spsg.de/aktuelles/veranstaltung/ein-kurfuerst-wird-koenig",
+        "locator": "Título y presentación: autocoronación en Königsberg el 18 de enero de 1701.",
+        "locatorEn": "Title and introduction date the self-coronation at Königsberg to 18 January 1701."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRED1PRUSSIA"
+    }
+  },
+  {
+    "id": "key643-gran-bretana-1707",
+    "seleccion": "6.4.3",
+    "tipo": "union",
+    "titulo": {
+      "es": "Entrada en vigor de la unión de Inglaterra y Escocia",
+      "en": "Union of England and Scotland takes effect"
+    },
+    "personas": [
+      "ANNEQUEEN"
+    ],
+    "inicio": {
+      "valor": "1707-05-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "UK Parliament · The Articles, constitution and trade",
+        "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/act-of-union-1707/overview/the-articles-constitution-and-trade/",
+        "locator": "Artículo I: unión bajo el nombre de Gran Bretaña desde el 1 de mayo de 1707.",
+        "locatorEn": "Article I sets the union under the name Great Britain from 1 May 1707."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANNEQUEEN"
+    }
+  },
+  {
+    "id": "key643-poltava-1709",
+    "seleccion": "6.4.3",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Poltava",
+      "en": "Battle of Poltava"
+    },
+    "personas": [
+      "PETER1RUS",
+      "CARLOS12SUE"
+    ],
+    "inicio": {
+      "valor": "1709-06-27",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada",
+      "equivalencias": [
+        {
+          "valor": "1709-07-08",
+          "calendario": "gregoriano",
+          "precision": "dia",
+          "certeza": "documentada"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "S. A. Semeka · Servicio médico ruso en Poltava, 1959",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14444814/",
+        "locator": "Título del estudio con doble fecha: 27 de junio (8 de julio) de 1709.",
+        "locatorEn": "Study title gives the dual date: 27 June (8 July) 1709."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PETER1RUS"
+    },
+    "notas": {
+      "es": "27 de junio juliano equivale a 8 de julio gregoriano. El calendario sueco intermedio empleado entonces fechaba el combate el 28 de junio.",
+      "en": "27 June Julian equals 8 July Gregorian. The intermediate Swedish calendar then in use dated the battle to 28 June."
+    }
+  },
+  {
+    "id": "key643-utrecht-1713",
+    "seleccion": "6.4.3",
+    "tipo": "tratado",
+    "titulo": {
+      "es": "Tratado de Utrecht entre Francia y las Provincias Unidas",
+      "en": "Treaty of Utrecht between France and the Dutch Republic"
+    },
+    "personas": [
+      "LUIS14FRA"
+    ],
+    "inicio": {
+      "valor": "1713-04-11",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Nationaal Archief · Surendonck, inventario 213",
+        "url": "https://www.nationaalarchief.nl/onderzoeken/archief/3.20.57/download/pdf#page=48",
+        "locator": "Entrada 213: texto impreso de la paz de Utrecht, 11 de abril de 1713.",
+        "locatorEn": "Inventory entry 213 dates the printed Utrecht peace text to 11 April 1713."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS14FRA"
+    },
+    "notas": {
+      "es": "Se fecha el instrumento franco-neerlandés del 11 de abril. El conjunto de acuerdos que resolvió la guerra se firmó en varios lugares y años.",
+      "en": "This dates the Franco-Dutch instrument of 11 April. The wider settlement of the war comprised agreements signed in several places and years."
+    }
+  },
+  {
+    "id": "key643-pragmatica-1713",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "PRAGMATICA_1713",
+    "tipo": "acto",
+    "titulo": {
+      "es": "Pragmática Sanción de Carlos VI",
+      "en": "Charles VI's Pragmatic Sanction"
+    },
+    "personas": [
+      "CARLOS6HRE",
+      "MARIATERESAHAB"
+    ],
+    "inicio": {
+      "valor": "1713-04-19",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Die Welt der Habsburger · Pragmatic Sanction",
+        "url": "https://www.habsburger.net/en/events/pragmatic-sanction-1713",
+        "locator": "Ficha del acontecimiento: 19 de abril de 1713.",
+        "locatorEn": "Event record dates the sanction to 19 April 1713."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS6HRE"
+    }
+  },
+  {
+    "id": "key643-nystad-1721",
+    "seleccion": "6.4.3",
+    "tipo": "tratado",
+    "titulo": {
+      "es": "Paz de Nystad entre Suecia y Rusia",
+      "en": "Peace of Nystad between Sweden and Russia"
+    },
+    "personas": [
+      "PETER1RUS"
+    ],
+    "inicio": {
+      "valor": "1721-08-30",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada",
+      "equivalencias": [
+        {
+          "valor": "1721-09-10",
+          "calendario": "gregoriano",
+          "precision": "dia",
+          "certeza": "documentada"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "Rijksmuseum · Fuegos artificiales por la paz de Nystad",
+        "url": "https://www.rijksmuseum.nl/nl/collectie/object/Vuurwerk-ter-viering-van-de-Vrede-van-Nystad-op-de-Binnen-Amstel-te-Amsterdam--6b2889f1143bd5c428ab3ded161f4ef3",
+        "locator": "Descripción e inscripción: paz del 10 de septiembre de 1721, equivalente al 30 de agosto, estilo viejo.",
+        "locatorEn": "Description and inscription date the peace to 10 September 1721, equivalent to 30 August Old Style."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PETER1RUS"
+    }
+  },
+  {
+    "id": "key643-hubertusburg-1763",
+    "seleccion": "6.4.3",
+    "tipo": "tratado",
+    "titulo": {
+      "es": "Paz de Hubertusburgo",
+      "en": "Peace of Hubertusburg"
+    },
+    "personas": [
+      "FRED2PRUSSIA",
+      "MARIATERESAHAB"
+    ],
+    "inicio": {
+      "valor": "1763-02-15",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Lex · Syvårskrigen",
+        "url": "https://lex.dk/Syv%C3%A5rskrigen",
+        "locator": "Sección Krigens forløb i Europa: paz de Hubertusburgo del 15 de febrero de 1763.",
+        "locatorEn": "Krigens forløb i Europa section dates the Hubertusburg peace to 15 February 1763."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRED2PRUSSIA"
+    }
+  },
+  {
+    "id": "key643-revolucion-francesa-1789",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "REVOLUCION_FRANCESA_1789",
+    "tipo": "revuelta",
+    "titulo": {
+      "es": "Toma de la Bastilla",
+      "en": "Storming of the Bastille"
+    },
+    "personas": [
+      "LUIS16FRA",
+      "MARIAANTONIETA"
+    ],
+    "inicio": {
+      "valor": "1789-07-14",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Archives nationales · La police des Lumières",
+        "url": "https://www.archives-nationales.culture.gouv.fr/catalogue-de-lexposition-la-police-des-lumieres-ordre-et-desordre-dans-les-villes-au-xviiie-siecle",
+        "locator": "Presentación del catálogo: caída de la Bastilla el 14 de julio de 1789.",
+        "locatorEn": "Catalogue introduction dates the fall of the Bastille to 14 July 1789."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS16FRA"
+    }
+  },
+  {
+    "id": "key643-constitucion-1791",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "CONSTITUCION_1791",
+    "tipo": "acto",
+    "titulo": {
+      "es": "Constitución polaco-lituana del 3 de mayo",
+      "en": "Polish-Lithuanian Constitution of 3 May"
+    },
+    "personas": [
+      "STAN2PONIAT"
+    ],
+    "inicio": {
+      "valor": "1791-05-03",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "AGAD · The Constitution Act",
+        "url": "https://agad.gov.pl/230K3M/index_gb.html",
+        "locator": "Introducción y descripción del original: ley aprobada el 3 de mayo de 1791, Metrica lituana VII, 4, ff. 75–82.",
+        "locatorEn": "Introduction and original description date passage to 3 May 1791, Lithuanian Metrica VII, 4, folios 75–82."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "STAN2PONIAT"
+    }
+  },
+  {
+    "id": "key643-fin-polonia-1795",
+    "seleccion": "6.4.3",
+    "eventoBaseId": "FIN_POLONIA_1795",
+    "tipo": "tratado",
+    "titulo": {
+      "es": "Acuerdo del tercer reparto de Polonia-Lituania",
+      "en": "Agreement on the third partition of Poland-Lithuania"
+    },
+    "personas": [
+      "STAN2PONIAT",
+      "CATHERINE2RUS",
+      "FREDWIL2PRU"
+    ],
+    "inicio": {
+      "valor": "1795-10-24",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada",
+      "equivalencias": [
+        {
+          "valor": "1795-10-13",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "documentada"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "Zintegrowana Platforma Edukacyjna · III rozbiór Polski",
+        "url": "https://zpe.gov.pl/a/rzeczypospolitej-obojga-narodow-przestaje-istniec-iii-rozbior-polski/D12njALt9",
+        "locator": "Cronología: firma del tratado de reparto el 24 de octubre de 1795; convención posterior en 1797.",
+        "locatorEn": "Chronology dates the partition treaty's signature to 24 October 1795, before the later 1797 convention."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "STAN2PONIAT"
+    },
+    "notas": {
+      "es": "El acuerdo de octubre cerró el reparto territorial entre las potencias; la convención definitiva siguió en enero de 1797.",
+      "en": "The October agreement completed the territorial division between the powers; the final convention followed in January 1797."
+    }
+  },
+  {
+    "id": "key643-brumario-1799",
+    "seleccion": "6.4.3",
+    "tipo": "golpe",
+    "titulo": {
+      "es": "Golpe del 18 y 19 de brumario",
+      "en": "Coup of 18–19 Brumaire"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1799-11-09",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1799-11-10",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Fondation Napoléon · 18 et 19 brumaire",
+        "url": "https://www.napoleon.org/histoire-des-2-empires/dossiers-thematiques/le-coup-detat-des-18-et-19-brumaire-de-lan-viii-9-et-10-novembre-1799",
+        "locator": "Título y primer párrafo dan la equivalencia: 18–19 de brumario del año VIII = 9–10 de noviembre de 1799.",
+        "locatorEn": "Title and opening paragraph provide the equivalence: 18–19 Brumaire Year VIII = 9–10 November 1799."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    },
+    "notas": {
+      "es": "La fuente proporciona la equivalencia gregoriana de los días 18 y 19 de brumario del año VIII del calendario republicano francés.",
+      "en": "The source supplies the Gregorian equivalence of 18 and 19 Brumaire Year VIII in the French Republican calendar."
+    }
+  }
+]
