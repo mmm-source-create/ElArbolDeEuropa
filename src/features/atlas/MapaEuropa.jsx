@@ -483,8 +483,8 @@ export function MapaEuropa({ seleccion, anioGlobal = null, onSelectTerritorio, o
         {mapError ? <>{tr('No se ha podido cargar el mapa.','The map could not be loaded.')} <button className="nav-btn" onClick={() => setMapAttempt(n => n + 1)}>{tr('Reintentar','Try again')}</button></> : paintingLife ? tr('Reuniendo los territorios de esta vida…','Gathering territories across this lifetime…') : tr('Cargando mapa…','Loading map…')}
       </div>}
       <div className="mapa-toolbar" inert={!mapReady || paintingLife} aria-label={tr('Controles del mapa','Map controls')}>
-        {panorama && imperialOverlayIds.length>0 && <label className="mapa-dependency-toggle mapa-imperial-control"><input type="checkbox" checked={showEmpire}
-          disabled={!mapReady} onChange={event=>setShowEmpire(event.target.checked)}/> {tr('Mostrar Sacro Imperio','Show Holy Roman Empire')}</label>}
+        {panorama && imperialOverlayIds.length>0 && <button type="button" className="mapa-imperial-control" aria-pressed={showEmpire}
+          disabled={!mapReady} onClick={()=>setShowEmpire(value=>!value)}><span className="mapa-imperial-indicator" aria-hidden="true"/>{tr('Mostrar Sacro Imperio','Show Holy Roman Empire')}</button>}
         <button type="button" className="nav-btn" disabled={!controlLimits.zoomOut} onClick={() => zoomBy(1 / MAP_ZOOM_FACTOR)} title={controlLimits.zoomOut ? tr('Alejar mapa','Zoom out') : tr('Límite del mapa de Europa','Europe map limit')} aria-label={tr('Alejar mapa','Zoom out')}><ZoomOut size={13} /></button>
         <button type="button" className="nav-btn" onClick={resetView} title={tr('Volver a Europa','Return to Europe')} aria-label={tr('Volver a Europa','Return to Europe')}><RotateCcw size={12} /></button>
         <button type="button" className="nav-btn" disabled={!controlLimits.zoomIn} onClick={() => zoomBy(MAP_ZOOM_FACTOR)} title={tr('Acercar mapa','Zoom in')} aria-label={tr('Acercar mapa','Zoom in')}><ZoomIn size={13} /></button>

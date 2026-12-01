@@ -175,3 +175,22 @@ persona y por casa (V5.30–V6.1) se retiraron en la 6.2.0.
 ### Alemania · cobertura de huecos 1200–1800
 
 `npm run audit:germany-completion` comprueba las 1.002 celdas de la ventana independiente Ragnit–Cochem y St Johann–Ribe en cada uno de los 601 años. Valida la igualdad entre las fases nuevas y los huecos del mapa base, la evidencia local y la conservación de las identidades mediante huellas de todo el mapa anterior. La selección aceptada `germany-completion-review.json` se incorpora con `merge-map-expansions.mjs`; véase `docs/cartography/germany-completion.md`. El inventario espacial se reproduce con `build-geographic-inventory.py`, sin consultar los colores.
+
+## Mapas de portada / Homepage maps
+
+`generate-home-maps.mjs`, incluido en `generate` y `pretest`, consulta el mosaico
+vigente para los ocho años de portada y 1655. `cellPaint` y `authorityPatternSpec`
+comparten los colores y las tramas con el atlas. Cada SVG pintado, tamaño y
+versión del renderizador produce una huella de entrada; una huella del archivo
+verifica también que la copia existente esté íntegra. Solo se regeneran las
+imágenes que cambian o faltan. `src/features/public/homeMapManifest.json` conserva las huellas
+aceptadas; la portada y sus precargas usan el mismo `homeMapImage` para versionar
+las URL por contenido. Las imágenes y el manifiesto se incluyen en el commit.
+La tarjeta social de 1655 mantiene su composición propia en `assets/og-card.mjs`.
+
+The normal generation and test preparation check all homepage map previews,
+including both themes and responsive sizes. Shared cell painting preserves
+territorial colours and authority marks. The committed manifest verifies inputs
+and file contents; unchanged images are reused. The homepage and its image
+preloads share content-versioned URLs. The 1655 social card retains its separate
+composition script.

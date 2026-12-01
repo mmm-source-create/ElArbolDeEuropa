@@ -19,6 +19,8 @@ const CASTILLA_LEON = {blason: 'Cuartelado de Castilla y León: 1.º y 4.º, de 
   capas: [['cuartelado', [CASTILLA, LEON, LEON, CASTILLA]]]};
 
 export const ESCUDOS = Object.freeze({
+ Bentivoglio:{blason:'Tronchado dentellado de oro y gules.',capas:[['campo','oro']],nota:'Armas de los Bentivoglio de Bolonia. Las composiciones posteriores incorporaron otras concesiones y cuarteles.',en:{blazon:'Per bend indented or and gules.',note:'Arms of the Bentivoglio of Bologna. Later compositions incorporated further grants and quarters.'}},
+ Petrucci:{blason:'Tronchado dentellado de oro y azur, con un jefe de oro cargado de un águila de sable.',capas:[['campo','azur']],nota:'Armas de los Petrucci de Siena, descritas en el fondo Ceramelli Papiani, fascículo 6255, del Archivo de Estado de Florencia.',en:{blazon:'Per bend indented or and azure, on a chief or an eagle sable.',note:'Arms of the Petrucci of Siena, described in the Ceramelli Papiani collection, file 6255, at the State Archives of Florence.'}},
  Bonaparte:{blason:'De azur, un águila de oro con un haz de rayos entre las garras.',capas:[['campo','azur']],nota:'Armas del Imperio francés desde 1804, con manto y ornamentos imperiales. Las ramas y los reinos de la familia emplearon composiciones propias.',en:{blazon:'Azure, an eagle or holding a thunderbolt in its talons.',note:'Arms of the French Empire from 1804, with the imperial mantle and ornaments. Branches and family kingdoms used their own compositions.'}},
 
   "Tarnowski": {

@@ -8,6 +8,10 @@ export function validHistoricalDate(date) {
   if (date.precision !== (day !== undefined ? 'dia' : month !== undefined ? 'mes' : 'ano')) return false;
   if(date.intervaloIncertidumbre){const {desde,hasta}=date.intervaloIncertidumbre;if(!validHistoricalDate(desde)||!validHistoricalDate(hasta)||desde.valor>hasta.valor)return false;}
   if (date.alternativas && (!Array.isArray(date.alternativas)||!date.alternativas.every(validHistoricalDate))) return false;
+  if(date.equivalencias&&(!Array.isArray(date.equivalencias)||date.equivalencias.some(d=>
+    !validHistoricalDate(d)||d.equivalencias||d.precision!=='dia'||date.precision!=='dia'||
+    d.calendario==='no_determinado'||date.calendario==='no_determinado'||
+    historicalDay({...date,equivalencias:undefined})!==historicalDay(d))))return false;
   if (day === undefined) return true;
   if (date.calendario === 'no_determinado') return day >= 1 && day <= [31,29,31,30,31,30,31,31,30,31,30,31][month-1];
   const leap = year % 4 === 0 && (date.calendario === 'juliano' || year % 100 !== 0 || year % 400 === 0);
@@ -39,6 +43,7 @@ export function historicalDay(date) {
   return date.calendario==='juliano'?base-32083:base-Math.floor(y/100)+Math.floor(y/400)-32045;
 }
 export function validHistoricalEvent(event) {
+  if(event?.hitos&&(!Array.isArray(event.hitos)||!event.hitos.every(h=>validHistoricalDate(h.fecha)&&h.titulo?.es&&h.titulo?.en&&Array.isArray(h.fuentes)&&h.fuentes.length&&h.fuentes.every(s=>s.url&&s.title&&s.locator&&s.locatorEn))))return false;
   if (['nacimiento','fallecimiento'].includes(event?.tipo)&&event.fin) return false;
   if(event?.notas&&(!event.notas.es||!event.notas.en))return false;
   if (!event?.id || !event.tipo || !event.titulo?.es || !event.titulo?.en || !validHistoricalDate(event.inicio)) return false;
