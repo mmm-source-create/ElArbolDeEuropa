@@ -62,8 +62,13 @@ export function personDescription(p, locale = 'es') {
   return clip(text);
 }
 
+// 6.4.7: house titles follow how people search for them ("barberini family",
+// "casa de Saboya"): the family name, its history and the family tree.
+// Houses that held a crown are searched as dynasties ("maccarthy dynasty"),
+// other lineages as families ("barberini family").
+export const isReigningHouse = d => (d.gobiernos || []).some(g => g.clase === 'reinado' || /^(Rey|Reina|Emperador|Emperatriz|Zar|Zarina)\b/.test(g.titulo || ''));
 export function dynastyTitle(d, locale = 'es') {
-  return locale === 'en' ? `${d.nombre}: members, branches and territories | The Tree of Europe` : `Casa de ${d.nombre}: miembros, ramas y territorios | El Árbol de Europa`;
+  return locale === 'en' ? `${d.nombre} ${isReigningHouse(d) ? 'dynasty' : 'family'}: history and family tree | The Tree of Europe` : `Casa de ${d.nombre}: historia y árbol genealógico | El Árbol de Europa`;
 }
 
 export function territoryTitle(t, locale = 'es') {
@@ -71,15 +76,48 @@ export function territoryTitle(t, locale = 'es') {
 }
 
 export function entityDescription(e, kind, locale = 'es') {
+  if (kind === 'dinastia') return dynastyDescription(e, locale);
   const en = locale === 'en';
   const summary = e.resumen || e.description || e.summary;
-  const members = (e.miembros || []).length, rulers = unique((e.gobiernos || []).map(g => g.persona?.nombre)).length;
+  const rulers = unique((e.gobiernos || []).map(g => g.persona?.nombre)).length;
   const years = (e.gobiernos || []).flatMap(g => [g.desde, g.hasta]).filter(Number.isFinite);
   const span = years.length ? ` (${Math.min(...years)}–${Math.max(...years)})` : '';
-  const counts = kind === 'dinastia'
-    ? (members ? (en ? `${members} recorded members${span}.` : `${members} miembros registrados${span}.`) : '')
-    : (rulers ? (en ? `${rulers} recorded rulers${span}.` : `${rulers} gobernantes registrados${span}.`) : '');
-  return clip([summary, counts].filter(Boolean).join(' ')) || (kind === 'dinastia'
-    ? (en ? 'Members, branches and territories of a house in the Atlas.' : 'Personas, ramas y territorios de una casa en el Atlas.')
-    : (en ? 'Recorded governments, dynasties and historical connections.' : 'Gobiernos, dinastías y conexiones históricas registradas.'));
+  const counts = rulers ? (en ? `${rulers} recorded ${rulers === 1 ? 'ruler' : 'rulers'}${span}.` : `${rulers} ${rulers === 1 ? 'gobernante registrado' : 'gobernantes registrados'}${span}.`) : '';
+  return clip([summary, counts].filter(Boolean).join(' ')) || (en ? 'Recorded governments, dynasties and historical connections.' : 'Gobiernos, dinastías y conexiones históricas registradas.');
+}
+
+// 6.4.7: a house snippet names what a searcher recognises: its best-known
+// members, the lands it ruled and the period, before the general summary.
+export function dynastyDescription(d, locale = 'es') {
+  const en = locale === 'en';
+  const summary = firstSentence(d.resumen || d.description || d.summary);
+  const governments = d.gobiernos || [];
+  const ruled = unique(governments.map(g => g.persona?.nombre));
+  const people = unique([...(d.protagonistas || []).map(p => p?.nombre), ...ruled, ...(d.miembros || []).map(p => p?.nombre)]).slice(0, 3);
+  // The lands held longest, not the first in the list.
+  const held = new Map();
+  for (const g of governments) {
+    const name = (en ? g.englishTerritory : null) || g.territorio;
+    if (name) held.set(name, (held.get(name) || 0) + Math.max(1, (g.hasta ?? g.desde) - g.desde + 1));
+  }
+  const territories = [...held].sort((x, y) => y[1] - x[1]).map(([name]) => name).slice(0, 2);
+  const lived = (d.miembros || []).flatMap(p => [p.nac, p.muer]).filter(Number.isFinite);
+  const years = [...governments.flatMap(g => [g.desde, g.hasta]), ...lived].filter(Number.isFinite);
+  const span = years.length ? (Math.min(...years) === Math.max(...years) ? `${years[0]}` : `${Math.min(...years)}–${Math.max(...years)}`) : '';
+  const total = d.total || (d.miembros || []).length;
+  const head = summary || (en ? `The ${d.nombre} ${isReigningHouse(d) ? 'dynasty' : 'family'}${span ? ` (${span})` : ''}.` : `La casa ${d.nombre}${span ? ` (${span})` : ''}.`);
+  const family = list => {
+    const more = total - list.length;
+    const named = more > 0 ? `${list.join(', ')} ${en ? 'and' : 'y'} ${more} ${en ? (more === 1 ? 'more member' : 'more members') : (more === 1 ? 'miembro más' : 'miembros más')}` : listJoin(list, locale);
+    return `${en ? 'Family tree of' : 'Árbol genealógico de'} ${named}.`;
+  };
+  const ruledText = territories.length ? (en ? `Rulers of ${listJoin(territories, locale)}.` : `Gobernó ${listJoin(territories, locale)}.`) : '';
+  // People first, as many as fit; then the lands.
+  let text = head;
+  for (let n = people.length; n > 0; n--) {
+    const part = family(people.slice(0, n));
+    if (`${text} ${part}`.length <= DESCRIPTION_LIMIT) { text = `${text} ${part}`; break; }
+  }
+  if (ruledText && `${text} ${ruledText}`.length <= DESCRIPTION_LIMIT) text = `${text} ${ruledText}`;
+  return clip(text) || (en ? 'Members, branches and territories of a house in the Atlas.' : 'Personas, ramas y territorios de una casa en el Atlas.');
 }
