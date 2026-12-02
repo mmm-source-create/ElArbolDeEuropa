@@ -64,8 +64,11 @@ export function personDescription(p, locale = 'es') {
 
 // 6.4.7: house titles follow how people search for them ("barberini family",
 // "casa de Saboya"): the family name, its history and the family tree.
+// Houses that held a crown are searched as dynasties ("maccarthy dynasty"),
+// other lineages as families ("barberini family").
+export const isReigningHouse = d => (d.gobiernos || []).some(g => g.clase === 'reinado' || /^(Rey|Reina|Emperador|Emperatriz|Zar|Zarina)\b/.test(g.titulo || ''));
 export function dynastyTitle(d, locale = 'es') {
-  return locale === 'en' ? `${d.nombre} family: history and family tree | The Tree of Europe` : `Casa de ${d.nombre}: historia y árbol genealógico | El Árbol de Europa`;
+  return locale === 'en' ? `${d.nombre} ${isReigningHouse(d) ? 'dynasty' : 'family'}: history and family tree | The Tree of Europe` : `Casa de ${d.nombre}: historia y árbol genealógico | El Árbol de Europa`;
 }
 
 export function territoryTitle(t, locale = 'es') {
@@ -102,7 +105,7 @@ export function dynastyDescription(d, locale = 'es') {
   const years = [...governments.flatMap(g => [g.desde, g.hasta]), ...lived].filter(Number.isFinite);
   const span = years.length ? (Math.min(...years) === Math.max(...years) ? `${years[0]}` : `${Math.min(...years)}–${Math.max(...years)}`) : '';
   const total = d.total || (d.miembros || []).length;
-  const head = summary || (en ? `The ${d.nombre} family${span ? ` (${span})` : ''}.` : `La casa ${d.nombre}${span ? ` (${span})` : ''}.`);
+  const head = summary || (en ? `The ${d.nombre} ${isReigningHouse(d) ? 'dynasty' : 'family'}${span ? ` (${span})` : ''}.` : `La casa ${d.nombre}${span ? ` (${span})` : ''}.`);
   const family = list => {
     const more = total - list.length;
     const named = more > 0 ? `${list.join(', ')} ${en ? 'and' : 'y'} ${more} ${en ? (more === 1 ? 'more member' : 'more members') : (more === 1 ? 'miembro más' : 'miembros más')}` : listJoin(list, locale);

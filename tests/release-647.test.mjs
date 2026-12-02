@@ -5,13 +5,14 @@ import {dynastyTitle,entityDescription,DESCRIPTION_LIMIT} from '../src/features/
 const es=slug=>JSON.parse(fs.readFileSync(`public/dinastias-meta/${slug}.json`,'utf8'));
 const en=slug=>JSON.parse(fs.readFileSync(`public/english-meta/dynasty-${slug}.json`,'utf8'));
 
-test('647: house titles follow how people search for families',()=>{
+test('647: house titles follow how people search for families and dynasties',()=>{
+ assert.equal(dynastyTitle(en('maccarthy'),'en'),'MacCarthy dynasty: history and family tree | The Tree of Europe');
  assert.equal(dynastyTitle(en('barberini'),'en'),'Barberini family: history and family tree | The Tree of Europe');
  assert.equal(dynastyTitle(es('castiglione')),'Casa de Castiglione: historia y árbol genealógico | El Árbol de Europa');
 });
 test('647: a house without a summary names its members instead of a bare count',()=>{
  const text=entityDescription(en('maccarthy'),'dinastia','en');
- assert.match(text,/Family tree of Florence MacCarthy, Domnall Mór MacCarthy/);assert(!/recorded members/.test(text));
+ assert.match(text,/^The MacCarthy dynasty/);assert.match(text,/Family tree of Florence MacCarthy, Domnall Mór MacCarthy/);assert(!/recorded members/.test(text));
  const castiglione=entityDescription(es('castiglione'),'dinastia','es');assert.match(castiglione,/Celestino IV/);assert(!/1 miembros/.test(castiglione));
 });
 test('647: every house description fits the snippet and is distinct',()=>{
