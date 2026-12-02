@@ -47,3 +47,8 @@ test('650: the Atlas toolbar offers saved views and the year bar stays under the
  for(const name of ['--atlas-toolbar-height','--atlas-topbar-tuck'])assert(view.includes(`'${name}'`),name);
  assert(fs.existsSync('docs/reviews/6.5.0-atlas-discoverability.md'));
 });
+test('650: saved views never read window.localStorage outside a guard',()=>{
+ const hook=fs.readFileSync('src/features/atlas/useSavedViews.js','utf8');
+ assert.equal((hook.match(/window\.localStorage/g)||[]).length,1);
+ assert.match(hook,/try \{ return typeof window === 'undefined' \? null : window\.localStorage; \}\s*catch \{ return null; \}/);
+});
