@@ -67,7 +67,8 @@ if(V6_TERRITORIES.length!==1032)errors.push(`pending territories total: ${V6_TER
 if(Object.keys(V6_STORIES).length!==56)errors.push(`pending story entries total: ${Object.keys(V6_STORIES).length}/56`);
 if(Object.keys(COMPLETE_ENGLISH_PROFILES).length!==PERSONAS.length)errors.push(`complete people total: ${Object.keys(COMPLETE_ENGLISH_PROFILES).length}/${PERSONAS.length}`);
 // 6.4.5: the houses of Ivrea-Chalon and Molina.
-if(ENGLISH_DYNASTIES.length!==565)errors.push(`complete dynasties total: ${ENGLISH_DYNASTIES.length}/565`);
+// 6.4.6: the Ivrea trunk.
+if(ENGLISH_DYNASTIES.length!==566)errors.push(`complete dynasties total: ${ENGLISH_DYNASTIES.length}/566`);
 if(ENGLISH_TERRITORIES.length!==1033)errors.push(`complete territories total: ${ENGLISH_TERRITORIES.length}/1033`);
 if(TRANSLATED_STORIES.filter(story=>story.chapters>0).length!==60)errors.push(`complete stories total: ${TRANSLATED_STORIES.filter(story=>story.chapters>0).length}/60`);
 if(TRANSLATED_STORIES.filter(story=>story.chapters===0).length!==0)errors.push(`planned story cards total: ${TRANSLATED_STORIES.filter(story=>story.chapters===0).length}/0`);

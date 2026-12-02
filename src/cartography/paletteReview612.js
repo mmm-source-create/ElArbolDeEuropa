@@ -336,7 +336,7 @@ export const PALETTE_612 = Object.freeze({
   },
   "Prusia de la Orden": {
     "from": "#433894",
-    "to": "#25334B"
+    "to": "#5B5549"
   },
   "Qara Qoyunlu": {
     "from": "hsl(133.9 48.0% 45.0%)",

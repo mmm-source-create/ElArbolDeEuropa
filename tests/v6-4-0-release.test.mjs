@@ -23,7 +23,9 @@ test('el mapa precalculado pinta exactamente lo mismo que el cálculo del panora
     let cells = 0;
     for (const [id, layers] of computed.byLocation) {
       if (!layers.length) continue;
-      assert.deepEqual(precomputed.get(id) && {colors: precomputed.get(id).colors, kind: precomputed.get(id).kind}, cellPaint(id, layers), `${id} ${year}`);
+      const paint = precomputed.get(id);
+      // 6.4.6: the overlord's line colour travels with the paint.
+      assert.deepEqual(paint && {colors: paint.colors, kind: paint.kind, ...(paint.mark ? {mark: paint.mark} : {})}, cellPaint(id, layers), `${id} ${year}`);
       cells++;
     }
     assert.equal(precomputed.size, cells, `${year}: mismas celdas`);

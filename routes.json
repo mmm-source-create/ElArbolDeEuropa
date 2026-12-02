@@ -985,7 +985,6 @@
     {"source":"/es/dinastia/egmont","destination":"/es/dinastia/egmond","permanent":true},
     {"source":"/es/dinastia/folkung","destination":"/es/dinastia/bjalbo","permanent":true},
     {"source":"/es/dinastia/folkunga","destination":"/es/dinastia/erik","permanent":true},
-    {"source":"/es/dinastia/ivrea","destination":"/es/dinastia/ivrea-borgona","permanent":true},
     {"source":"/es/dinastia/kantakouzenos","destination":"/es/dinastia/cantacuceno","permanent":true},
     {"source":"/es/dinastia/lancaster","destination":"/es/dinastia/plantagenet-lancaster","permanent":true},
     {"source":"/es/dinastia/piasta","destination":"/es/dinastia/piast","permanent":true},

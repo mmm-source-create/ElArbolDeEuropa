@@ -1,5 +1,9 @@
 # Próximas actualizaciones / Upcoming updates
 
+[6.4.6](releases/6.4.6.md) añade el tronco de Ivrea, las tramas de vasallaje con el color del señor y 169 fechas exactas de las fuentes de cada ficha. Pendiente: fusionar las dos fichas de Federico I de Wurtemberg; revisar el calendario de los territorios alemanes protestantes antes de 1700, Suecia y Rusia; añadir a Enrique VI, hijo de Beatriz I y Barbarroja.
+
+Release 6.4.6 adds the Ivrea trunk, vassal patterns in the overlord’s colour and 169 exact dates from each profile’s sources. Pending: merge the two Frederick I of Württemberg profiles; review calendars for Protestant German lands before 1700, Sweden and Russia; add Henry VI, son of Beatrice I and Barbarossa.
+
 [6.4.5](releases/6.4.5.md) revisa tres unidades familiares del Cáucaso (Vajtang V, Levan de Kartli y Heraclio I), añade siete escudos y las casas de Ivrea-Chalon y Molina, y 79 fechas precisas. Siguientes lotes del Cáucaso: Imericia (Alejandro IV y V, Jorge VII), Kajetia (Alejandro II, Levan) y Armenia cilicia (Constantino de Baberon y Hetum I). Las fechas vitales de Inglaterra, Escandinavia y Rusia esperan una política de calendario por territorio.
 
 Release 6.4.5 reviews three Caucasian family units, adds seven coats of arms with the houses of Ivrea-Chalon and Molina, and 79 precise dates. Next Caucasian batches: Imereti, Kakheti and Cilician Armenia. Vital dates for England, Scandinavia and Russia await a per-territory calendar policy.

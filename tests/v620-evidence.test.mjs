@@ -29,7 +29,8 @@ test('147 previously pending claims are individually sourced, tied to their valu
  // 6.3.11 retains approximate life dates and explicitly inferred yearly government windows.
  const totals=coverageReport(PERSONAS).totals;assert(totals.documented>=6994,String(totals.documented));// 6.1.3: the new people add approximate and disputed dates; 6.2.2 adds three approximate and two disputed claims.
  // 6.4.2 adds approximate births and explicitly disputed papal chronologies.
- assert.deepEqual([totals.approximate,totals.inferred],[526,325]); // 6.4.5: six family links inferred from marriage dates
+ assert.deepEqual([totals.approximate,totals.inferred],[527,325]); // 6.4.6: Beatrice I’s birth around 1140–1144
+  // 6.4.5: six family links inferred from marriage dates
  assert.equal(totals.disputed,78);
 });
 

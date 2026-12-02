@@ -1,7 +1,10 @@
 // Common direction is dated separately from titles and family membership.
 export const ORDER_MALTA_COLOR = '#9B3A3A';
-export const TEUTONIC_ORDER_COLOR = '#25334B';
-export const LIVONIAN_ORDER_COLOR = '#4B607B';
+// 6.4.6: the Order's black and white, distinct from Prussian blue; Livonia
+// shares it and the autonomy pattern marks the branch.
+export const TEUTONIC_ORDER_COLOR = '#5B5549';
+export const LIVONIAN_ORDER_COLOR = TEUTONIC_ORDER_COLOR;
+const ORDER_OUTSIDE_PRUSSIA = new Set(['Hoborg','Slite','Visby','Mazeikiai','Medininkai','Palanga','Papile','Raseiniai','Skuodas','Taurage']);
 export const FORELANDS_TYROL_COLOR = '#A85662';
 export const INSTITUTIONAL_POLITY_SOURCES = Object.freeze({
   hospitallers: {title:'University of Malta · A Maltese rural village in the first years of the Order’s rule',url:'https://www.um.edu.mt/library/oar/handle/123456789/89457',locator:'Resumen: cesión del archipiélago maltés y de Trípoli a la Orden en marzo de 1530.',locatorEn:'Abstract: grant of the Maltese archipelago and Tripoli to the Order in March 1530.'},
@@ -20,9 +23,13 @@ export function institutionalPolityAt(identity, year, locationId = null) {
     return {id:'orden-de-san-juan',label:'Orden de San Juan',color:ORDER_MALTA_COLOR,source:INSTITUTIONAL_POLITY_SOURCES.hospitallers};
   // The Livonian branch increasingly pursued its own diplomacy; Prussia's
   // secularisation in 1525 did not turn Livonia into the duke's dependency.
-  if (year >= 1237 && year <= 1409 && ['Orden de Livonia','Prusia de la Orden'].includes(identity))
-    return identity==='Orden de Livonia'
-      ? {id:'orden-de-livonia',label:'Orden de Livonia · rama autónoma de la Orden Teutónica',color:LIVONIAN_ORDER_COLOR,source:INSTITUTIONAL_POLITY_SOURCES.livonia}
-      : {id:'orden-teutonica',label:'Orden Teutónica',color:TEUTONIC_ORDER_COLOR,source:INSTITUTIONAL_POLITY_SOURCES.livonia};
+  if (year >= 1237 && year <= 1561 && identity === 'Orden de Livonia')
+    return {id:'orden-de-livonia',label:'Orden de Livonia · rama autónoma de la Orden Teutónica',color:LIVONIAN_ORDER_COLOR,autonomous:true,source:INSTITUTIONAL_POLITY_SOURCES.livonia};
+  // One name for the Order's Prussian state in every period (6.4.6); Gotland
+  // (1398–1407) and Samogitia (1400–1408) lay outside Prussia and keep the Order's name.
+  if (year >= 1230 && year <= 1524 && identity === 'Prusia de la Orden')
+    return {id:'orden-teutonica',label:ORDER_OUTSIDE_PRUSSIA.has(locationId)?'Orden Teutónica':'Prusia de la Orden',color:TEUTONIC_ORDER_COLOR,source:INSTITUTIONAL_POLITY_SOURCES.livonia};
+  if (identity === 'Orden Teutónica en Mergentheim')
+    return {id:'orden-teutonica-mergentheim',label:'Orden Teutónica en Mergentheim',color:TEUTONIC_ORDER_COLOR,source:INSTITUTIONAL_POLITY_SOURCES.livonia};
   return null;
 }

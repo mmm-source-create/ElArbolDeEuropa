@@ -1,0 +1,104 @@
+[
+ {
+  "id": "LUIS2BAV",
+  "field": "nac",
+  "value": "1229-04-13",
+  "why": "ambiguous"
+ },
+ {
+  "id": "JOHANNGEORG2ANHALT",
+  "field": "nac",
+  "value": "1627-11-07",
+  "why": "calendar"
+ },
+ {
+  "id": "JOHANNGEORG2ANHALT",
+  "field": "muer",
+  "value": "1693-08-19",
+  "why": "calendar"
+ },
+ {
+  "id": "LEOPOLD1ANHALT",
+  "field": "nac",
+  "value": "1676-07-03",
+  "why": "calendar"
+ },
+ {
+  "id": "KARLALEXWURTT",
+  "field": "nac",
+  "value": "1684-01-24",
+  "why": "calendar"
+ },
+ {
+  "id": "FEDERICO1SUE",
+  "field": "nac",
+  "value": "1676-04-28",
+  "why": "excluded"
+ },
+ {
+  "id": "FEDERICO1SUE",
+  "field": "muer",
+  "value": "1751-04-05",
+  "why": "excluded"
+ },
+ {
+  "id": "PETER3RUS",
+  "field": "nac",
+  "value": "1728-02-21",
+  "why": "excluded"
+ },
+ {
+  "id": "PETER3RUS",
+  "field": "muer",
+  "value": "1762-07-17",
+  "why": "excluded"
+ },
+ {
+  "id": "CARLOS3ESP",
+  "field": "muer",
+  "value": "1788-12-14",
+  "why": "registered"
+ },
+ {
+  "id": "PEDRO2SAB",
+  "field": "muer",
+  "value": "1268-05-17",
+  "why": "ambiguous"
+ },
+ {
+  "id": "AMEDEO8SAB",
+  "field": "nac",
+  "value": "1383-09-04",
+  "why": "registered"
+ },
+ {
+  "id": "AMEDEO8SAB",
+  "field": "muer",
+  "value": "1451-01-06",
+  "why": "registered"
+ },
+ {
+  "id": "FREDERIC1WURTTKING",
+  "field": "nac",
+  "value": "1754-11-06",
+  "why": "excluded"
+ },
+ {
+  "id": "FREDERIC1WURTTKING",
+  "field": "muer",
+  "value": "1816-10-30",
+  "why": "excluded"
+ },
+ {
+  "id": "ANTIPAPA_BENEDICTO13",
+  "field": "muer",
+  "value": "1423-05-23",
+  "why": "registered"
+ },
+ {
+  "id": "ANTIPAPA_ALEJANDRO5",
+  "field": "muer",
+  "value": "1410-05-03",
+  "why": "registered"
+ }
+]

@@ -43,9 +43,13 @@ const TRIBUTARY_TINTS = Object.freeze({
   'courland-lithuania': '#7F6CB5', 'courland-commonwealth': '#DE9DAC',
   'prussia-order-poland': '#E9A3E0', 'perm-moscow': '#93A97F', 'novgorod-moscow': '#8FA67C',
   'granada-castile-jaen': '#F4EC94', 'murcia-castile-alcaraz': '#C9BE3E', 'menorca-mallorca-capdepera': '#C77A73',
-  'brittany-angevin': ENGLISH_CROWN_COLOR, 'brittany-mauclerc': ENGLISH_CROWN_COLOR, 'brittany-montfort': ENGLISH_CROWN_COLOR, 'ferrara-papacy':'#B49757', 'urbino-papacy':'#C6A66C', 'naples-papacy':'#BAA373', 'parma-papacy':'#A98B58', 'tunis-hafsid-spain':'#DED174',
+  'brittany-angevin': ENGLISH_CROWN_COLOR, 'brittany-mauclerc': ENGLISH_CROWN_COLOR, 'brittany-montfort': ENGLISH_CROWN_COLOR, 'ferrara-papacy':'#B49757', 'urbino-papacy':'#C6A66C', 'naples-papacy':'#BAA373', 'parma-papacy':'#A98B58', 'tunis-hafsid-spain':'#DED174', 'tlemcen-zayyanid-spain':'#D4BE62',
   'hejaz-mamluk': '#D6B47E', 'hejaz-ottoman': '#7FB8A8',
 });
+// 6.4.6: a vassal that keeps its own polity colour (Naples, Prussia) shows its
+// overlord in the colour of the pattern's lines, the overlord's map colour.
+export const overlordMarkColor = (relation, year) => relation.overlord === 'Estados Pontificios' ? '#C9C6AE'
+  : relation.overlord === 'Polonia' ? (year >= 1492 && year <= 1500 ? '#da63cc' : '#C4627A') : null;
 export const HORDE_TRIBUTARY_COLORS = new Set(['kyiv-horde','galicia-volhynia-horde','vladimir-horde','moscow-horde','novgorod-horde'].map(id => TRIBUTARY_TINTS[id]));
 // 6.0.14: Prussia's overlord is Poland in union with Lithuania, so its tint
 // follows the union colour, except in 1492–1500, when the two had different kings.

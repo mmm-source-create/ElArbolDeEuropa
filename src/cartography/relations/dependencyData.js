@@ -100,10 +100,10 @@ export const DEPENDENCY_RELATIONS = Object.freeze([
     note: 'Desde Kosovo (1389) la princesa Milica y su hijo Stefan Lazarević pagan tributo y envían tropas al sultán, como en Nicópolis (1396) y Ankara (1402). Después de Ankara el despotado se apoya en Hungría; las fases posteriores de tributo no se marcan porque falta una cronología anual revisada.'},
   // Fiefs keep their own prince and owe homage; the map marks the dependency
   // only while the overlord's superiority was recognised.
-  {id: 'prussia-order-poland', subject: 'Prusia de la Orden', overlord: 'Polonia', type: 'feudo',
+  {id: 'prussia-order-poland', subject: 'Prusia de la Orden', overlord: 'Polonia', type: 'feudo', preservePolityColor: true,
     periods: [[1467, 1497]], sources: [sources.prussia, sources.teutonicRefusal],
     note: 'La segunda paz de Toruń (octubre de 1466) obliga a la Orden a prestar vasallaje al rey de Polonia por la Prusia oriental; el gran maestre conserva el gobierno. Desde la elección de Federico de Sajonia (1498) los maestres rehúsan reconocer la paz y el mapa deja de marcar la dependencia.'},
-  {id: 'prussia-poland', subject: 'Prusia', overlord: 'Polonia', type: 'feudo',
+  {id: 'prussia-poland', subject: 'Prusia', overlord: 'Polonia', type: 'feudo', preservePolityColor: true,
     periods: [[1525, 1656]], sources: [sources.prussia],
     note: 'Ducado laico y hereditario de los Hohenzollern, feudo de la Corona polaca desde el homenaje de Alberto en Cracovia (1525). Conserva sus instituciones; la unión con Brandeburgo (1618) no cambia el vínculo, que termina con el tratado de Wehlau (septiembre de 1657).'},
   // 6.3.0: the sharifs of Mecca kept their emirate under the sultan's

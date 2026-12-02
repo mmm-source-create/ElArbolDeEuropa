@@ -28,7 +28,7 @@ const TEN = {
 };
 
 test('ten further complete English profiles use English historiographical names and real routes', () => {
-  assert.equal(Object.keys(COMPLETE_ENGLISH_PROFILES).length, 3057); // 6.4.5: three Caucasian spouses
+  assert.equal(Object.keys(COMPLETE_ENGLISH_PROFILES).length, 3058); // 6.4.5: three Caucasian spouses; 6.4.6: Beatrice I of Burgundy
   for (const [id, [name, en, es]] of Object.entries(TEN)) {
     const translated = english(id);
     assert.equal(translated.nombre, name, id);

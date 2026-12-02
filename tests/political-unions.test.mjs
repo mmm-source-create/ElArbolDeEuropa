@@ -1,3 +1,4 @@
+import {cellPaint} from '../src/cartography/commonMapTimeline.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -65,7 +66,11 @@ test('coinciding crowns, delegates and claims cannot fabricate union membership;
  const h={gobiernos:['Gran Bretaña','Hannover','Polonia','Sajonia'].map(territorio=>({territorio,desde:1700,hasta:1800,condicion:'efectivo'}))};
  assert.equal(agrupacionesPoliticasEnMapa(h,1750,{view:'panorama'}).length,0);
  assert(mosaic(1640).byLocation.get('Konigsberg').some(l=>l.tributaryRelation));
- assert.notDeepEqual(colors(1640,'Konigsberg'),colors(1640,'Berlin'));
+ // 6.4.6: Ducal Prussia shares Brandenburg-Prussia's colour; the fief pattern
+ // and its Polish line colour mark the dependency.
+ assert.deepEqual(colors(1640,'Konigsberg'),colors(1640,'Berlin'));
+ assert.equal(cellPaint('Konigsberg',mosaic(1640).byLocation.get('Konigsberg')).kind,'apanage');
+ assert.equal(cellPaint('Konigsberg',mosaic(1640).byLocation.get('Konigsberg')).mark,'#C4627A');
 });
 test('panorama changes no constituent geometry, evidence or overlap order at union and integration transitions',()=>{
  for(const y of [1537,1540,1569,1585,1610,1640,1641,1650,1707,1715,1716,1720,1749,1750]){

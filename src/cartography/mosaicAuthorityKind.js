@@ -3,7 +3,7 @@ export function mosaicAuthorityKind(layers,disputed=false){
  if(disputed||layers.some(l=>l.institution?.id.startsWith('ocupacion-')))return 'disputed';
  if(layers.some(l=>l.tributaryRelation?.type==='dependencia'))return 'dependency';
  if(layers.some(l=>l.tributaryRelation&&l.tributaryRelation.type!=='feudo'))return 'tributary';
- if(layers.some(l=>l.crownRelation||l.tributaryRelation?.type==='feudo'))return 'apanage';
+ if(layers.some(l=>l.crownRelation||l.tributaryRelation?.type==='feudo'||l.institution?.autonomous))return 'apanage';
  return 'sovereign';
 }
 
@@ -17,5 +17,7 @@ function isGeographicRidge(id,layers) {
  return CARPATHIAN_RIDGE_CELLS.has(id)&&scopes.length>1&&scopes.every(s=>s.condition==='composición geográfica');
 }
 
+// 6.4.6: the overlord's colour for the pattern's lines, when the vassal keeps its own.
+export const mosaicCellMarkColor=layers=>[...new Set(layers.map(l=>l.markColor).filter(Boolean))].join(',')||null;
 export const mosaicCellColors=(id,layers)=>isGeographicRidge(id,layers)?['#9B927C']:[...new Set(layers.map(l=>l.mosaicColor))];
 export const mosaicCellAuthorityKind=(id,layers,disputed=false)=>isGeographicRidge(id,layers)?'physical':mosaicAuthorityKind(layers,disputed);
