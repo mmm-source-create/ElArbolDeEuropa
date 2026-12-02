@@ -49,7 +49,7 @@ test('las preferencias iniciales aplican tema y movimiento antes del primer dibu
 test('borrar progreso y favoritos no borra ajustes ni datos ajenos',()=>{
  const storage=memoryStorage();
  for(const key of [PREFERENCES_KEY,FAVORITES_KEY,STORY_PROGRESS_KEY,...CHALLENGE_KEYS,'unrelated'])storage.setItem(key,'1');
- assert.equal(clearLocalData(storage,'favorites'),1);
+ assert.equal(clearLocalData(storage,'favorites'),2); // 6.5.0: favourites and saved views
  assert.equal(storage.getItem(FAVORITES_KEY),null);
  assert.equal(storage.getItem(STORY_PROGRESS_KEY),'1');
  assert.equal(clearLocalData(storage,'progress'),1+CHALLENGE_KEYS.length);

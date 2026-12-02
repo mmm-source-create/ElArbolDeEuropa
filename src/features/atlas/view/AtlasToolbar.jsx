@@ -3,6 +3,7 @@ import {ChevronDown, PanelsTopLeft, GitCompare, Star, CircleHelp, SlidersHorizon
 import HoldButton from '../../../ui/HoldButton.jsx';
 import {BY_ID} from '../../../domain/genealogy/relations.js';
 import SegmentedControl from '../../../ui/SegmentedControl.jsx';
+import SavedViewsMenu from './SavedViewsMenu.jsx';
 
 // Cabecera fija del Atlas: escena, vistas, paneles y herramientas.
 export default function AtlasToolbar({vm, closeOtherToolbarMenus, guideButtonRef, mobileToolsOpen, onToolbarMenuToggle, panelsMenuRef, setGuideOpen, setMobileToolsOpen, toolsMenuRef, vistasAntesDeConectarRef}) {
@@ -75,6 +76,7 @@ export default function AtlasToolbar({vm, closeOtherToolbarMenus, guideButtonRef
                   </div>
                 )}
               </div>
+              <SavedViewsMenu vm={vm} onOpen={() => { closeOtherToolbarMenus(); setCompareMenuOpen(false); setFavoritosOpen(false); }}/>
               <button type="button" className="nav-btn ui-tip" data-tip={en?'Help and guide':'Ayuda y guía'} ref={guideButtonRef} onClick={() => { if (toolsMenuRef.current) toolsMenuRef.current.open = false; setGuideOpen(true); }}><CircleHelp size={14} aria-hidden="true" /><span className="ui-sr-only">{en?'Help':'Ayuda'}</span></button>
               <details ref={toolsMenuRef} className="atlas-toolbar-menu atlas-tools-menu" onToggle={onToolbarMenuToggle}>
                 <summary className="ui-tip" data-tip={en?'Tools':'Herramientas'}><SlidersHorizontal size={14} aria-hidden="true" /><span className="ui-sr-only">{en?'Tools':'Herramientas'}</span></summary>

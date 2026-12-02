@@ -223,3 +223,8 @@ html[data-eade-theme] .wrap.wrap .atlas-filter-region>.atlas-filter-heading smal
 html[data-eade-theme] .wrap.wrap .connection-controls .connection-chip button{color:var(--eade-ink)}
 html[data-eade-theme] .wrap.wrap .connection-controls .connection-chip button[aria-label]{color:var(--eade-muted)}
 html[data-eade-theme] .wrap.wrap .connection-controls .connection-search :is(li button,li){color:var(--eade-ink)}
+
+/* 6.5.0 · La franja de búsqueda y año queda fija bajo la cabecera del Atlas:
+   el mapa y el año global se ven a la vez al desplazarse. */
+html[data-eade-theme] .wrap.wrap .workspace-topbar{position:sticky;top:calc(var(--atlas-header-offset,0px) + var(--atlas-toolbar-height,0px) - var(--atlas-topbar-tuck,0px));z-index:35;background:color-mix(in srgb,var(--eade-paper) 94%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+@media(max-height:560px){html[data-eade-theme] .wrap.wrap .workspace-topbar{position:relative;top:auto}}

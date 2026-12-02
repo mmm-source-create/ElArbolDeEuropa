@@ -29848,6 +29848,6 @@
     ],
     "tree": "b1300a22c55d3ed568f5a0509e32c0c2b6c7efa8e588a0af76940ee58aa6891e"
   },
-  "reason": "6.4.7: títulos y descripciones de las casas para la búsqueda",
+  "reason": "6.5.0: vistas guardadas y año fijo",
   "schema": 1
 }

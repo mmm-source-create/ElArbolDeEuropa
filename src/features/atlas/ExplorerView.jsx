@@ -204,17 +204,26 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
   // The sticky Atlas toolbar sits right under the site header, whatever its height.
   React.useEffect(() => {
     const header = document.querySelector('.site-header');
-    if (!header) return;
     const root = document.documentElement;
+    // 6.5.0: the year bar sticks right under the Atlas toolbar, so the map and the year stay on screen together.
+    const toolbar = document.querySelector('.wrap .atlas-toolbar');
     const update = () => {
-      const position = window.getComputedStyle?.(header).position;
+      const position = header && window.getComputedStyle?.(header).position;
       const sticky = position === 'sticky' || position === 'fixed';
       root.style.setProperty('--atlas-header-offset', sticky ? `${header.getBoundingClientRect().height}px` : '0px');
+      root.style.setProperty('--atlas-toolbar-height', toolbar ? `${toolbar.getBoundingClientRect().height}px` : '0px');
+      // When search sits above the year (narrow screens), it slides under the toolbar and only the year row stays.
+      const topbar = document.querySelector('.wrap .workspace-topbar'), year = topbar?.querySelector('.workspace-toolbar-year');
+      const tuck = topbar && year ? Math.max(0, year.getBoundingClientRect().top - topbar.getBoundingClientRect().top - (parseFloat(window.getComputedStyle(topbar).paddingTop) || 0)) : 0;
+      root.style.setProperty('--atlas-topbar-tuck', `${tuck}px`);
     };
     update();
     const observer = typeof ResizeObserver === 'function' ? new ResizeObserver(update) : null;
-    observer?.observe(header);
-    return () => { observer?.disconnect(); root.style.removeProperty('--atlas-header-offset'); };
+    if (header) observer?.observe(header);
+    if (toolbar) observer?.observe(toolbar);
+    const topbar = document.querySelector('.wrap .workspace-topbar');
+    if (topbar) observer?.observe(topbar);
+    return () => { observer?.disconnect(); for (const name of ['--atlas-header-offset','--atlas-toolbar-height','--atlas-topbar-tuck']) root.style.removeProperty(name); };
   }, [modoTrabajo]);
   const [sceneSliding, setSceneSliding] = React.useState(false);
   const previousSceneRef = React.useRef(atlasScene);

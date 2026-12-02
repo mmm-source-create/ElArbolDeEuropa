@@ -35,6 +35,7 @@ compilar, empieza por el [README del proyecto](../README.md).
 
 ## Resultados de revisión
 
+- [6.5.0: vistas guardadas y año siempre a la vista](releases/6.5.0.md); [revisión de qué se encuentra a la primera en el Atlas](reviews/6.5.0-atlas-discoverability.md).
 - [6.4.7: títulos y descripciones de las casas para la búsqueda](releases/6.4.7.md).
 - [6.4.6: casa de Ivrea, colores de Nápoles, Prusia y Livonia, y fechas de las fuentes](releases/6.4.6.md).
 - [6.4.5: familias del Cáucaso, escudos de siete casas y fechas precisas](releases/6.4.5.md).
