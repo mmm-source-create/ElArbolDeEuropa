@@ -36,11 +36,13 @@ test('638: Hospitaller Malta and Tripoli are one dated polity, with no annexatio
  for(const year of [1551,1600])assert.notDeepEqual(colors(year,'Tripoli'),[ORDER_MALTA_COLOR]);
  assert.notDeepEqual(colors(1798,'Malta'),[ORDER_MALTA_COLOR]);
 });
-test('638: Teutonic Prussia and its autonomous Livonian branch use distinct related colours, excluding episcopal states and later secular Prussia',()=>{
+test('638: Teutonic Prussia and its autonomous Livonian branch share the Order’s colour (6.4.6), excluding episcopal states and later secular Prussia',()=>{
  assert.deepEqual(colors(1393,'Aizkraukle'),[LIVONIAN_ORDER_COLOR]);assert.deepEqual(colors(1393,'Memel'),[TEUTONIC_ORDER_COLOR]);
  assert.notDeepEqual(colors(1393,'Riga'),[TEUTONIC_ORDER_COLOR]);
- assert.equal(institutionalPolityAt('Orden de Livonia',1410),null);
- assert.equal(institutionalPolityAt('Orden de Livonia',1525),null);
+ // 6.4.6: Livonia shares the Order's colour as an autonomous branch until 1561.
+ assert.equal(LIVONIAN_ORDER_COLOR,TEUTONIC_ORDER_COLOR);
+ assert(institutionalPolityAt('Orden de Livonia',1525).autonomous);
+ assert.equal(institutionalPolityAt('Orden de Livonia',1562),null);
  assert(!TRIBUTARY_RELATIONS.some(r=>r.subject==='Orden de Livonia'&&r.overlord==='Prusia'));
 });
 test('638: Forelands rulers reach the Alsatian and German routes, but not lost or occupied cells',()=>{

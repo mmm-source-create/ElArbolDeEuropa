@@ -7,7 +7,7 @@ const {harmonizeMapColor}=MAP_COLORS;
 import {frenchCrownRelation,englishCrownLayer} from './frenchCrownRelations.js';
 import {aragonCrownRelation} from './aragonCrownRelations.js';
 import {tributaryLayerRelation,tributaryLayerRelations,relationCoversLocation} from './tributaryRelations.js';
-import {ORANGE_NASSAU,ENGLISH_CROWN_COLOR,frenchFiefColor,aragonVassalColor,tributaryColor} from './mapColors.js';
+import {ORANGE_NASSAU,ENGLISH_CROWN_COLOR,frenchFiefColor,aragonVassalColor,tributaryColor, overlordMarkColor} from './mapColors.js';
 import {franceLowCountriesPoliticalKeys} from './regions/franceLowCountriesRoutes.js';
 import {governmentGroupsAt} from '../domain/government/governmentPresentation.js';
 import {vidaEnAnio} from '../domain/time/europeYear.js';
@@ -172,7 +172,7 @@ export function europeMosaicAt(data,year,people) {
   const confederation=swissConfederationAt(layer.entityId,year);
   // Naples retains the foreign-policy colour of its governing monarchy;
   // the papal-feudal relation remains visible through the independent pattern.
-  const color=institution?institution.color:confederation?confederation.color:layer.republic?ORANGE_NASSAU:englishCrown?ENGLISH_CROWN_COLOR:aragonRelation?aragonVassalColor(aragonRelation):tributaryRelation?.preservePolityColor&&unanimous?applicable[0].color:tributaryRelation?tributaryColor(tributaryRelation,year)
+  const color=institution?institution.color:confederation?confederation.color:layer.republic?ORANGE_NASSAU:englishCrown?ENGLISH_CROWN_COLOR:aragonRelation?aragonVassalColor(aragonRelation):tributaryRelation?.preservePolityColor?(unanimous?applicable[0].color:layer.baseColor):tributaryRelation?tributaryColor(tributaryRelation,year)
    :['charolais-archducal','schleswig-holstein','lorraine-bar'].includes(layer.politicalColorGroup)?layer.baseColor:polity&&['herencia-borgonona','paises-bajos','monarquia-hispanica-exterior'].includes(polity.id)?polity.color:frenchRelation?frenchFiefColor(layer.entityId||layer.name):polity?polity.color:unanimous?applicable[0].color:layer.baseColor;
   const politicalGroup=institution?institution.id:confederation?confederation.id:layer.republic?'republica-neerlandesa':layer.politicalColorGroup==='charolais-archducal'?'charolais-archducal':polity?.id || (unanimous?applicable[0].id:layer.politicalColorGroup || null);
   const politicalLabel=institution?institution.label:confederation?confederation.label:tributaryRelation?.subjectLabel|| (englishCrown&&!applicable.length?'Inglaterra':applicable.length===1?applicable[0].label:polity?.label||layer.displayName||layer.name);
@@ -183,7 +183,7 @@ export function europeMosaicAt(data,year,people) {
   const curated=CURATED_COLORS.has(String(color).toLowerCase())||Boolean(institution)||Boolean(confederation)||Boolean(polity)||(unanimous&&color===applicable[0].color)||color===layer.ownerColor;
   const harmonized=curated?color:harmonizeMapColor(color);
   const reviewed=tributaryRelation||crownRelation||englishCrown||layer.republic||confederation||institution?color:COLOR_612[String(harmonized).toLowerCase()]||harmonized;
-  byLocation.get(id).push({...layer,displayName:institution?.label||layer.displayName,institution,confederation,crownRelation,tributaryRelation,englishCrown,mosaicColor:reviewed,politicalLabel,politicalGroup});
+  byLocation.get(id).push({...layer,displayName:institution?.label||layer.displayName,institution,confederation,crownRelation,tributaryRelation,englishCrown,mosaicColor:reviewed,markColor:tributaryRelation?.preservePolityColor?overlordMarkColor(tributaryRelation,year):null,politicalLabel,politicalGroup});
  }
  // 6.0.14: Poland and Lithuania share the union colour in a year when either
  // takes it (Jadwiga's and Vytautas's reigns left one side out). Years with

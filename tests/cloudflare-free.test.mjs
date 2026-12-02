@@ -58,7 +58,7 @@ test('fallback routes return real errors and API/POST requests do not become suc
  const api=await worker.fetch(new Request(url('/api/payments')),env);assert.equal(api.status,404);assert.deepEqual(await api.json(),{error:'not_found'});
  const post=await worker.fetch(new Request(url('/es'),{method:'POST'}),env);assert.equal(post.status,405);
  const embed=await worker.fetch(new Request(url('/embed/arbol')),env);assert.equal(embed.status,200);assert.equal(embed.headers.get('X-Frame-Options'),null);
- const redirect=await worker.fetch(new Request(url('/es/dinastia/ivrea?atlas=1')),env);assert.equal(redirect.status,308);assert.equal(redirect.headers.get('Location'),'https://example.test/es/dinastia/ivrea-borgona?atlas=1');
+ const redirect=await worker.fetch(new Request(url('/es/dinastia/lancaster?atlas=1')),env);assert.equal(redirect.status,308);assert.equal(redirect.headers.get('Location'),'https://example.test/es/dinastia/plantagenet-lancaster?atlas=1');
 });
 
 test('production is explicit, limited to the owned domains, and temporary hosts remain noindex',async()=>{

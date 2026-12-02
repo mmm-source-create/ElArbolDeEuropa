@@ -35,6 +35,7 @@ compilar, empieza por el [README del proyecto](../README.md).
 
 ## Resultados de revisión
 
+- [6.4.6: casa de Ivrea, colores de Nápoles, Prusia y Livonia, y fechas de las fuentes](releases/6.4.6.md).
 - [6.4.5: familias del Cáucaso, escudos de siete casas y fechas precisas](releases/6.4.5.md).
 - [6.4.4: navegación, Europa en móvil y continuidad bilingüe](releases/6.4.4.md).
 

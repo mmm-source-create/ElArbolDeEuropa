@@ -3,14 +3,14 @@ import {HORDE_TRIBUTARY_COLORS} from '../../cartography/mapColors.js';
 // several attributions keeps its dispute, fief or tributary sign on top of the
 // colour bands (the bands alone used to replace it), and a tributary keeps its
 // overlord's tint instead of fading to white.
-export function authorityFill(svg, colorOrColors, kind) {
+export function authorityFill(svg, colorOrColors, kind, mark = null) {
   const colors = [...new Set([colorOrColors].flat().filter(Boolean))];
   const marked = AUTHORITY_MARK_KINDS.has(kind);
   if (colors.length < 2 && !marked) return colors[0];
-  const id = `atlas-${marked ? kind : 'mosaic'}-${colors.join('-').replace(/[^a-z0-9-]/gi, '')}`;
+  const id = `atlas-${marked ? kind : 'mosaic'}-${[...colors, ...(marked && mark ? ['m', mark] : [])].join('-').replace(/[^a-z0-9-]/gi, '')}`;
   if (!svg.getElementById(id)) {
     const defs = svg.querySelector('#map defs') || svg.querySelector('defs');
-    defs?.append(authorityPattern(id, colors, marked ? kind : null));
+    defs?.append(authorityPattern(id, colors, marked ? kind : null, mark));
   }
   return `url(#${id})`;
 }
@@ -23,7 +23,7 @@ function svgElement(name, attributes) {
   return element;
 }
 // The geometry is shared with the legend keys and the tests (authorityPatternSpec).
-export function authorityPatternSpec(colors, kind) {
+export function authorityPatternSpec(colors, kind, mark = null) {
   const tile = colors.length > 1 ? CELL * 2 : CELL;
   const shapes = [];
   if (colors.length > 1) {
@@ -42,13 +42,14 @@ export function authorityPatternSpec(colors, kind) {
     : kind === 'delegated' ? 'M0 0 L.9 .9' : kind === 'disputed' ? 'M0 0 L.9 .9 M0 .9 L.9 0' : null;
   // 6.0.14: dark marks read on light and dark themes alike.
   for (let x = 0; x < tile - 1e-9; x += CELL) for (let y = 0; y < tile - 1e-9; y += CELL) {
-    if (line) shapes.push({name: 'path', d: line, transform: `translate(${x} ${y})`, stroke: '#1b1712', 'stroke-opacity': '.34', 'stroke-width': '.16', fill: 'none'});
+    // 6.4.6: lines in the overlord's colour when the vassal keeps its own fill.
+    if (line) shapes.push({name: 'path', d: line, transform: `translate(${x} ${y})`, stroke: mark || '#1b1712', 'stroke-opacity': mark ? '.95' : '.34', 'stroke-width': mark ? '.24' : '.16', fill: 'none'});
     if (kind === 'tributary') shapes.push({name: 'circle', cx: x + .45, cy: y + .45, r: '.15', fill: '#1b1712', 'fill-opacity': '.42'});
   }
   return {tile, shapes};
 }
-function authorityPattern(id, colors, kind) {
-  const {tile, shapes} = authorityPatternSpec(colors, kind);
+function authorityPattern(id, colors, kind, mark = null) {
+  const {tile, shapes} = authorityPatternSpec(colors, kind, mark);
   const pattern = svgElement('pattern', {id, width: tile, height: tile, patternUnits: 'userSpaceOnUse'});
   for (const {name, ...attributes} of shapes) pattern.append(svgElement(name, attributes));
   return pattern;

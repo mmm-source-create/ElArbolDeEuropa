@@ -4,7 +4,9 @@ import {GRUPOS_DINASTICOS_GENEALOGICOS} from '../../domain/genealogy/dynasties.j
 // folders are deliberately excluded. More specific parents override the root.
 const parents={};
 for(const [root,houses] of Object.entries(GRUPOS_DINASTICOS_GENEALOGICOS))
-  for(const house of houses)if(house!==root)parents[house]=[root==='Ivrea'?'Ivrea-Borgoña':root];
+  // 6.4.6: the Anscarid trunk «Ivrea» has two branches, the Castilian kings and the
+  // Chalon counts; Molina, La Cerda and Trastámara descend from the Castilian one.
+  for(const house of houses)if(house!==root)parents[house]=[root==='Ivrea'&&!['Ivrea-Borgoña','Ivrea-Chalon'].includes(house)?'Ivrea-Borgoña':root];
 Object.assign(parents,{
   Zrinski:['Šubić'],
   'Borbón-Orleans-Gastón':['Borbón'],
@@ -18,7 +20,6 @@ Object.assign(parents,{
   // The double name records a marriage and descent from two houses.
   'Habsburgo-Lorena':['Habsburgo','Lorena'],
 });
-delete parents['Ivrea-Borgoña'];
 // The sole Clermont member belongs to Clermont-Lodève, not to the capetian
 // counts of Clermont: a matching territorial name is not a cadet relationship.
 delete parents.Clermont;

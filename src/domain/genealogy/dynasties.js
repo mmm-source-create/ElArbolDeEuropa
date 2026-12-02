@@ -11,7 +11,7 @@ export const GRUPOS_DINASTICOS_GENEALOGICOS = {
     "Valois-Alençon", "Valois-Anjou", "Valois-Angulema", "Valois-Borgoña", "Valois-Orleans",
   ],
   Habsburgo: ["Habsburgo", "Habsburgo-Lorena"],
-  Ivrea: ["Ivrea-Chalon", "Ivrea-Borgoña", "Molina", "La Cerda", "Trastámara"],
+  Ivrea: ["Ivrea", "Ivrea-Chalon", "Ivrea-Borgoña", "Molina", "La Cerda", "Trastámara"],
   Barcelona: ["Barcelona", "Casa de Aragón", "Barcelona-Sicilia", "Barcelona-Urgel", "Fadrique de Aragón"],
   Plantagenet: ["Plantagenet", "Plantagenet-Lancaster", "Plantagenet-York"],
   Tudor: ["Tudor"],

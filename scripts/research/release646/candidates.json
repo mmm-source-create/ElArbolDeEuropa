@@ -1,0 +1,1982 @@
+[
+ {
+  "id": "ENRIQUE13",
+  "field": "nac",
+  "value": "1235-11-19",
+  "source": {
+   "title": "Neue Deutsche Biographie · Heinrich XIII.",
+   "url": "https://www.deutsche-biographie.de/sfz70055.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", * 19.11.1235, † 3.2.1290 Burghausen/Salz"
+ },
+ {
+  "id": "ENRIQUE13",
+  "field": "muer",
+  "value": "1290-02-03",
+  "source": {
+   "title": "Neue Deutsche Biographie · Heinrich XIII.",
+   "url": "https://www.deutsche-biographie.de/sfz70055.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", † 3.2.1290 Burghausen/Salzach, ⚰ Selig"
+ },
+ {
+  "id": "OTON3",
+  "field": "nac",
+  "value": "1261-02-11",
+  "source": {
+   "title": "Neue Deutsche Biographie · Otto III.",
+   "url": "https://www.deutsche-biographie.de/sfz74103.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", * 11.2.1261, † 9.9.1312 Landshut, ⚰ Lan"
+ },
+ {
+  "id": "OTON3",
+  "field": "muer",
+  "value": "1312-09-09",
+  "source": {
+   "title": "Neue Deutsche Biographie · Otto III.",
+   "url": "https://www.deutsche-biographie.de/sfz74103.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", † 9.9.1312 Landshut, ⚰ Landshut, Klost"
+ },
+ {
+  "id": "LUIS2BAV",
+  "field": "nac",
+  "value": "1229-04-13",
+  "source": {
+   "title": "Neue Deutsche Biographie · Ludwig II.",
+   "url": "https://www.deutsche-biographie.de/sfz70569.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", * 13.4.1229 Heidelberg, † 1. oder 2.2.1"
+ },
+ {
+  "id": "OTTO2BAV",
+  "field": "nac",
+  "value": "1206-04-07",
+  "source": {
+   "title": "Neue Deutsche Biographie · Otto II.",
+   "url": "https://www.deutsche-biographie.de/sfz74101.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", * 7.4.1206 Kelheim, † 29.11.1253 Lands"
+ },
+ {
+  "id": "OTTO2BAV",
+  "field": "muer",
+  "value": "1253-11-29",
+  "source": {
+   "title": "Neue Deutsche Biographie · Otto II.",
+   "url": "https://www.deutsche-biographie.de/sfz74101.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", † 29.11.1253 Landshut, ⚰ Kloster Scheyer"
+ },
+ {
+  "id": "ENRIQ15",
+  "field": "muer",
+  "value": "1333-06-18",
+  "source": {
+   "title": "Neue Deutsche Biographie · Heinrich XV.",
+   "url": "https://www.deutsche-biographie.de/sfz70056.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", † 18.6.1333 Natternberg bei Deggendorf,"
+ },
+ {
+  "id": "ALB1BAV",
+  "field": "nac",
+  "value": "1336-07-25",
+  "source": {
+   "title": "Neue Deutsche Biographie · Albrecht I.",
+   "url": "https://www.deutsche-biographie.de/sfz69312.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", * 25.7.1336 München, † 13.12.1404 Den H"
+ },
+ {
+  "id": "ALB1BAV",
+  "field": "muer",
+  "value": "1404-12-13",
+  "source": {
+   "title": "Neue Deutsche Biographie · Albrecht I.",
+   "url": "https://www.deutsche-biographie.de/sfz69312.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", † 13.12.1404 Den Haag."
+ },
+ {
+  "id": "GOTZBERLICHINGEN",
+  "field": "muer",
+  "value": "1562-07-23",
+  "source": {
+   "title": "Deutsche Biographie · Götz von Berlichingen",
+   "url": "https://www.deutsche-biographie.de/sfz3943.html"
+  },
+  "kind": "ndb",
+  "passage": ", † 23.7.1562 Schloß Hornberg. (evangelis"
+ },
+ {
+  "id": "ALEJFARNESIO",
+  "field": "nac",
+  "value": "1545-08-27",
+  "source": {
+   "title": "Treccani · Léon van der Essen · Alessandro Farnese, duca di Parma",
+   "url": "https://www.treccani.it/enciclopedia/alessandro-farnese-duca-di-parma-piacenza-e-castro_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque il 27 agosto 1545"
+ },
+ {
+  "id": "ISABELHUNSANTA",
+  "field": "muer",
+  "value": "1231-11-17",
+  "source": {
+   "title": "Deutsche Biographie · Elizabeth of Hungary",
+   "url": "https://www.deutsche-biographie.de/sfz69729.html"
+  },
+  "kind": "ndb",
+  "passage": ", † 17.11.1231 Marburg/Lahn, ⚰ Elisabethki"
+ },
+ {
+  "id": "LUDWIG4THUR",
+  "field": "nac",
+  "value": "1200-10-28",
+  "source": {
+   "title": "Deutsche Biographie · Louis IV of Thuringia",
+   "url": "https://www.deutsche-biographie.de/gnd118780751.html"
+  },
+  "kind": "ndb",
+  "passage": ", * 28.10.1200, † 11.9.1227 Otranto, ⚰ Klo"
+ },
+ {
+  "id": "LUDWIG4THUR",
+  "field": "muer",
+  "value": "1227-09-11",
+  "source": {
+   "title": "Deutsche Biographie · Louis IV of Thuringia",
+   "url": "https://www.deutsche-biographie.de/gnd118780751.html"
+  },
+  "kind": "ndb",
+  "passage": ", † 11.9.1227 Otranto, ⚰ Kloster Reinhard"
+ },
+ {
+  "id": "GUIDOBALDOMONTE",
+  "field": "nac",
+  "value": "1472-01-24",
+  "source": {
+   "title": "Treccani · Guidobaldo da Montefeltro",
+   "url": "https://www.treccani.it/enciclopedia/guidubaldo-da-montefeltro_(Enciclopedia-machiavelliana)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque il 24 gennaio 1472"
+ },
+ {
+  "id": "GUIDOBALDOMONTE",
+  "field": "muer",
+  "value": "1508-04-11",
+  "source": {
+   "title": "Treccani · Guidobaldo da Montefeltro",
+   "url": "https://www.treccani.it/enciclopedia/guidubaldo-da-montefeltro_(Enciclopedia-machiavelliana)/"
+  },
+  "kind": "treccani",
+  "passage": "morì l’11 aprile 1508"
+ },
+ {
+  "id": "ISABELGONZAGAURBINO",
+  "field": "nac",
+  "value": "1471-02-09",
+  "source": {
+   "title": "Treccani · Elisabetta Gonzaga",
+   "url": "https://www.treccani.it/enciclopedia/elisabetta-gonzaga-duchessa-di-urbino_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Mantova il 9 febbr. 1471"
+ },
+ {
+  "id": "LEONORGONZAGAURBINO",
+  "field": "nac",
+  "value": "1493-12-31",
+  "source": {
+   "title": "Treccani · Eleonora Gonzaga",
+   "url": "https://www.treccani.it/enciclopedia/eleonora-gonzaga-duchessa-di-urbino_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Mantova il 31 dic. 1493"
+ },
+ {
+  "id": "LEONORGONZAGAURBINO",
+  "field": "muer",
+  "value": "1550-02-13",
+  "source": {
+   "title": "Treccani · Eleonora Gonzaga",
+   "url": "https://www.treccani.it/enciclopedia/eleonora-gonzaga-duchessa-di-urbino_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì a Urbino il 13 febbr. 1550"
+ },
+ {
+  "id": "BALDASSARECASTIGLIONE",
+  "field": "nac",
+  "value": "1478-12-06",
+  "source": {
+   "title": "Treccani · Baldassarre Castiglione",
+   "url": "https://www.treccani.it/enciclopedia/baldassarre-castiglione_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque il 6 dic. 1478"
+ },
+ {
+  "id": "LEOP6BAB",
+  "field": "muer",
+  "value": "1230-07-28",
+  "source": {
+   "title": "Neue Deutsche Biographie · Leopoldo VI",
+   "url": "https://www.deutsche-biographie.de/sfz57435.html"
+  },
+  "kind": "ndb",
+  "passage": ", † 28.7.1230 San Germano, ⚰ Kloster Lili"
+ },
+ {
+  "id": "FRED2BAB",
+  "field": "muer",
+  "value": "1246-06-15",
+  "source": {
+   "title": "Neue Deutsche Biographie · Federico II el Batallador",
+   "url": "https://www.deutsche-biographie.de/sfz69833.html"
+  },
+  "kind": "ndb",
+  "passage": ", † 15.6.1246, ⚰ Stift Heiligenkreuz."
+ },
+ {
+  "id": "ANTONIOBARBERINI",
+  "field": "muer",
+  "value": "1671-08-04",
+  "source": {
+   "title": "Dizionario Biografico degli Italiani · Antonio Barberini, el joven",
+   "url": "https://www.treccani.it/enciclopedia/antonio-barberini_(Dizionario-Biografico)"
+  },
+  "kind": "treccani",
+  "passage": "morì il 4 ag. 1671"
+ },
+ {
+  "id": "FREDERICKHENRYORANGE",
+  "field": "nac",
+  "value": "1584-01-29",
+  "source": {
+   "title": "Treccani · Federico Enrico, principe di Orange-Nassau",
+   "url": "https://www.treccani.it/enciclopedia/federico-enrico-principe-di-orange-nassau-terzo-statolder-dei-paesi-bassi-settentrionali_(Enciclopedia-Italiana)"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Delft il 29 gennaio 1584"
+ },
+ {
+  "id": "FREDERICKHENRYORANGE",
+  "field": "muer",
+  "value": "1647-03-14",
+  "source": {
+   "title": "Treccani · Federico Enrico, principe di Orange-Nassau",
+   "url": "https://www.treccani.it/enciclopedia/federico-enrico-principe-di-orange-nassau-terzo-statolder-dei-paesi-bassi-settentrionali_(Enciclopedia-Italiana)"
+  },
+  "kind": "treccani",
+  "passage": "morì il 14 marzo 1647"
+ },
+ {
+  "id": "MAGNUS1SAJLAU",
+  "field": "muer",
+  "value": "1543-09-01",
+  "source": {
+   "title": "Deutsche Biographie · Magnus I., Herzog von Sachsen-Lauenburg",
+   "url": "https://www.deutsche-biographie.de/sfz55639.html"
+  },
+  "kind": "ndb",
+  "passage": ", † 1.9.1543 Ratzeburg."
+ },
+ {
+  "id": "JOHANNGEORG2ANHALT",
+  "field": "nac",
+  "value": "1627-11-07",
+  "source": {
+   "title": "Deutsche Biographie · Johann Georg II. von Anhalt-Dessau",
+   "url": "https://www.deutsche-biographie.de/sfz53314.html"
+  },
+  "kind": "ndb",
+  "passage": ", * 7.11.1627 Dessau, † 19.8.1693 Berlin."
+ },
+ {
+  "id": "JOHANNGEORG2ANHALT",
+  "field": "muer",
+  "value": "1693-08-19",
+  "source": {
+   "title": "Deutsche Biographie · Johann Georg II. von Anhalt-Dessau",
+   "url": "https://www.deutsche-biographie.de/sfz53314.html"
+  },
+  "kind": "ndb",
+  "passage": ", † 19.8.1693 Berlin. (reformiert)"
+ },
+ {
+  "id": "LEOPOLD1ANHALT",
+  "field": "nac",
+  "value": "1676-07-03",
+  "source": {
+   "title": "Deutsche Biographie · Leopold I. von Anhalt-Dessau",
+   "url": "https://www.deutsche-biographie.de/gnd118649361.html"
+  },
+  "kind": "ndb",
+  "passage": ", * 3.7.1676 Dessau, † 9.4.1747 Dessau."
+ },
+ {
+  "id": "LEOPOLD1ANHALT",
+  "field": "muer",
+  "value": "1747-04-09",
+  "source": {
+   "title": "Deutsche Biographie · Leopold I. von Anhalt-Dessau",
+   "url": "https://www.deutsche-biographie.de/gnd118649361.html"
+  },
+  "kind": "ndb",
+  "passage": ", † 9.4.1747 Dessau. (calvinisch)"
+ },
+ {
+  "id": "CONRADINOHOH",
+  "field": "nac",
+  "value": "1252-03-25",
+  "source": {
+   "title": "Treccani · Federiciana · Corradino di Svevia",
+   "url": "https://www.treccani.it/enciclopedia/corradino-di-svevia_%28Federiciana%29/"
+  },
+  "kind": "treccani",
+  "passage": "nacque il 25 marzo 1252"
+ },
+ {
+  "id": "MAX3JOSEBAV",
+  "field": "nac",
+  "value": "1727-03-28",
+  "source": {
+   "title": "Neue Deutsche Biographie · Maximilian III. Joseph",
+   "url": "https://www.deutsche-biographie.de/pnd118579436.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", * 28.3.1727 München, † 30.12.1777 Münch"
+ },
+ {
+  "id": "MAX3JOSEBAV",
+  "field": "muer",
+  "value": "1777-12-30",
+  "source": {
+   "title": "Neue Deutsche Biographie · Maximilian III. Joseph",
+   "url": "https://www.deutsche-biographie.de/pnd118579436.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", † 30.12.1777 München, ⚰ München, Theatin"
+ },
+ {
+  "id": "CARLOS3PHILIPPAL",
+  "field": "nac",
+  "value": "1661-11-04",
+  "source": {
+   "title": "Neue Deutsche Biographie · Karl (III.) Philipp",
+   "url": "https://www.deutsche-biographie.de/pnd118720953.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", * 4.11.1661 Neuburg/Donau, † 31.12.1742"
+ },
+ {
+  "id": "CARLOS3PHILIPPAL",
+  "field": "muer",
+  "value": "1742-12-31",
+  "source": {
+   "title": "Neue Deutsche Biographie · Karl (III.) Philipp",
+   "url": "https://www.deutsche-biographie.de/pnd118720953.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", † 31.12.1742 Mannheim. (katholisch)"
+ },
+ {
+  "id": "CARLOSTEODOROPAL",
+  "field": "nac",
+  "value": "1724-12-11",
+  "source": {
+   "title": "Neue Deutsche Biographie · Karl (IV.) Theodor",
+   "url": "https://www.deutsche-biographie.de/pnd118560190.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", * 11.12.1724 Droogenbosch bei Brüssel, †"
+ },
+ {
+  "id": "CARLOSTEODOROPAL",
+  "field": "muer",
+  "value": "1799-02-16",
+  "source": {
+   "title": "Neue Deutsche Biographie · Karl (IV.) Theodor",
+   "url": "https://www.deutsche-biographie.de/pnd118560190.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", † 16.2.1799 München, ⚰ München, Theatin"
+ },
+ {
+  "id": "MAX4JOSEBAV",
+  "field": "nac",
+  "value": "1756-05-27",
+  "source": {
+   "title": "Neue Deutsche Biographie · Maximilian I., König von Bayern",
+   "url": "https://www.deutsche-biographie.de/pnd118579428.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ") * 27.5.1756 Mannheim, † 12.10.1825 Nymp"
+ },
+ {
+  "id": "MAX4JOSEBAV",
+  "field": "muer",
+  "value": "1825-10-12",
+  "source": {
+   "title": "Neue Deutsche Biographie · Maximilian I., König von Bayern",
+   "url": "https://www.deutsche-biographie.de/pnd118579428.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", † 12.10.1825 Nymphenburg bei München. (k"
+ },
+ {
+  "id": "KARLALEXWURTT",
+  "field": "nac",
+  "value": "1684-01-24",
+  "source": {
+   "title": "Neue Deutsche Biographie · Karl Alexander",
+   "url": "https://www.deutsche-biographie.de/pnd100636209.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", * 24.1.1684 Stuttgart, † 12.3.1737 Ludw"
+ },
+ {
+  "id": "KARLALEXWURTT",
+  "field": "muer",
+  "value": "1737-03-12",
+  "source": {
+   "title": "Neue Deutsche Biographie · Karl Alexander",
+   "url": "https://www.deutsche-biographie.de/pnd100636209.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", † 12.3.1737 Ludwigsburg. (lutherisch, s"
+ },
+ {
+  "id": "KARLEUGENWURTT",
+  "field": "nac",
+  "value": "1728-02-11",
+  "source": {
+   "title": "Neue Deutsche Biographie · Karl Eugen",
+   "url": "https://www.deutsche-biographie.de/pnd118560158.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", * 11.2.1728 Brüssel, † 24.10.1793 Hohen"
+ },
+ {
+  "id": "KARLEUGENWURTT",
+  "field": "muer",
+  "value": "1793-10-24",
+  "source": {
+   "title": "Neue Deutsche Biographie · Karl Eugen",
+   "url": "https://www.deutsche-biographie.de/pnd118560158.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", † 24.10.1793 Hohenheim bei Stuttgart, ⚰"
+ },
+ {
+  "id": "FREDEUGENWURTT",
+  "field": "nac",
+  "value": "1732-01-21",
+  "source": {
+   "title": "Neue Deutsche Biographie · Friedrich Eugen",
+   "url": "https://www.deutsche-biographie.de/pnd117753416.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", * 21.1.1732 Stuttgart, † 23.12.1797 Hoh"
+ },
+ {
+  "id": "FREDEUGENWURTT",
+  "field": "muer",
+  "value": "1797-12-23",
+  "source": {
+   "title": "Neue Deutsche Biographie · Friedrich Eugen",
+   "url": "https://www.deutsche-biographie.de/pnd117753416.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", † 23.12.1797 Hohenheim bei Stuttgart. (k"
+ },
+ {
+  "id": "FRED2WURTT",
+  "field": "nac",
+  "value": "1754-11-06",
+  "source": {
+   "title": "Neue Deutsche Biographie · Friedrich I., König von Württemberg",
+   "url": "https://www.deutsche-biographie.de/pnd118703218.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", * 6.11.1754 Treptow/Rega, † 30.10.1816"
+ },
+ {
+  "id": "FRED2WURTT",
+  "field": "muer",
+  "value": "1816-10-30",
+  "source": {
+   "title": "Neue Deutsche Biographie · Friedrich I., König von Württemberg",
+   "url": "https://www.deutsche-biographie.de/pnd118703218.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", † 30.10.1816 Stuttgart. (evangelisch)"
+ },
+ {
+  "id": "FEDERICO1SUE",
+  "field": "nac",
+  "value": "1676-04-28",
+  "source": {
+   "title": "Neue Deutsche Biographie · Friedrich I., Landgraf von Hessen-Kassel, König von Schweden",
+   "url": "https://www.deutsche-biographie.de/pnd118535803.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", * 28.4.1676 Kassel, † 5.4.1751 Stockhol"
+ },
+ {
+  "id": "FEDERICO1SUE",
+  "field": "muer",
+  "value": "1751-04-05",
+  "source": {
+   "title": "Neue Deutsche Biographie · Friedrich I., Landgraf von Hessen-Kassel, König von Schweden",
+   "url": "https://www.deutsche-biographie.de/pnd118535803.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", † 5.4.1751 Stockholm. (evangelisch)"
+ },
+ {
+  "id": "FRED2HESSEKASS",
+  "field": "nac",
+  "value": "1720-08-14",
+  "source": {
+   "title": "Neue Deutsche Biographie · Friedrich II., Landgraf von Hessen-Kassel",
+   "url": "https://www.deutsche-biographie.de/pnd130249424.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", * 14.8.1720 Kassel, † 31.10.1785 Weißen"
+ },
+ {
+  "id": "FRED2HESSEKASS",
+  "field": "muer",
+  "value": "1785-10-31",
+  "source": {
+   "title": "Neue Deutsche Biographie · Friedrich II., Landgraf von Hessen-Kassel",
+   "url": "https://www.deutsche-biographie.de/pnd130249424.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", † 31.10.1785 Weißenstein bei Kassel, ⚰ K"
+ },
+ {
+  "id": "LUDWIG10HESSEDARM",
+  "field": "nac",
+  "value": "1753-06-14",
+  "source": {
+   "title": "Neue Deutsche Biographie · Ludwig I., Großherzog von Hessen und bei Rhein",
+   "url": "https://www.deutsche-biographie.de/pnd118729446.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", * 14.6.1753 Prenzlau (Uckermark), † 6.4"
+ },
+ {
+  "id": "LUDWIG10HESSEDARM",
+  "field": "muer",
+  "value": "1830-04-06",
+  "source": {
+   "title": "Neue Deutsche Biographie · Ludwig I., Großherzog von Hessen und bei Rhein",
+   "url": "https://www.deutsche-biographie.de/pnd118729446.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", † 6.4.1830 Darmstadt. (lutherisch)"
+ },
+ {
+  "id": "KARLFRIEDRICHBADEN",
+  "field": "nac",
+  "value": "1728-11-22",
+  "source": {
+   "title": "Neue Deutsche Biographie · Karl Friedrich, Markgraf von Baden",
+   "url": "https://www.deutsche-biographie.de/pnd118560166.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", * 22.11.1728 Karlsruhe, † 10.6.1811 Karl"
+ },
+ {
+  "id": "KARLFRIEDRICHBADEN",
+  "field": "muer",
+  "value": "1811-06-10",
+  "source": {
+   "title": "Neue Deutsche Biographie · Karl Friedrich, Markgraf von Baden",
+   "url": "https://www.deutsche-biographie.de/pnd118560166.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", † 10.6.1811 Karlsruhe. (lutherisch)"
+ },
+ {
+  "id": "PETER3RUS",
+  "field": "nac",
+  "value": "1728-02-21",
+  "source": {
+   "title": "Neue Deutsche Biographie · Peter III.",
+   "url": "https://www.deutsche-biographie.de/pnd118740180.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", * 21.2.1728 Kiel, † 17.7.1762 Ropša bei"
+ },
+ {
+  "id": "PETER3RUS",
+  "field": "muer",
+  "value": "1762-07-17",
+  "source": {
+   "title": "Neue Deutsche Biographie · Peter III.",
+   "url": "https://www.deutsche-biographie.de/pnd118740180.html#ndbcontent"
+  },
+  "kind": "ndb",
+  "passage": ", † 17.7.1762 Ropša bei Peterhof (Rußland"
+ },
+ {
+  "id": "PAPA_INOCENCIO12",
+  "field": "muer",
+  "value": "1700-09-27",
+  "source": {
+   "title": "Treccani · Inocencio XII y la rama de Cerchiara",
+   "url": "https://www.treccani.it/enciclopedia/innocenzo-xii_%28Enciclopedia-dei-Papi%29/"
+  },
+  "kind": "treccani",
+  "passage": "morì il 27 settembre 1700"
+ },
+ {
+  "id": "CARD_FRANCESCO_PIGN",
+  "field": "nac",
+  "value": "1652-02-06",
+  "source": {
+   "title": "Treccani · Francesco Pignatelli y su familia",
+   "url": "https://www.treccani.it/enciclopedia/francesco-pignatelli_%28Dizionario-Biografico%29/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Napoli il 6 febbraio 1652"
+ },
+ {
+  "id": "CARD_FRANCESCO_PIGN",
+  "field": "muer",
+  "value": "1734-12-05",
+  "source": {
+   "title": "Treccani · Francesco Pignatelli y su familia",
+   "url": "https://www.treccani.it/enciclopedia/francesco-pignatelli_%28Dizionario-Biografico%29/"
+  },
+  "kind": "treccani",
+  "passage": "Morì a Napoli il 5 dicembre 1734"
+ },
+ {
+  "id": "CARLOS3ESP",
+  "field": "muer",
+  "value": "1788-12-14",
+  "source": {
+   "title": "Treccani · Carlos de Borbón, rey de Nápoles y Sicilia",
+   "url": "https://www.treccani.it/enciclopedia/carlo-di-borbone-re-di-napoli-e-di-sicilia_%28Dizionario-Biografico%29/"
+  },
+  "kind": "treccani",
+  "passage": "morì nel monastero dell'Escorial il 14 dic. 1788"
+ },
+ {
+  "id": "TOMAS1SAB",
+  "field": "muer",
+  "value": "1233-03-01",
+  "source": {
+   "title": "Treccani · Tomás I de Saboya",
+   "url": "https://www.treccani.it/enciclopedia/tommaso-i-conte-di-savoia_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì infatti in Piemonte il 1° marzo 1233"
+ },
+ {
+  "id": "PEDRO2SAB",
+  "field": "muer",
+  "value": "1268-05-17",
+  "source": {
+   "title": "Treccani · Pedro II de Saboya",
+   "url": "https://www.treccani.it/enciclopedia/pietro-ii-conte-di-savoia_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Morì il 16 o il 17 maggio 1268"
+ },
+ {
+  "id": "AMEDEO7SAB",
+  "field": "nac",
+  "value": "1360-02-24",
+  "source": {
+   "title": "Treccani · Amadeo VII de Saboya",
+   "url": "https://www.treccani.it/enciclopedia/amedeo-vii-conte-di-savoia_(Enciclopedia-Italiana)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Chambéry, il 24 febbraio 1360"
+ },
+ {
+  "id": "AMEDEO7SAB",
+  "field": "muer",
+  "value": "1391-11-01",
+  "source": {
+   "title": "Treccani · Amadeo VII de Saboya",
+   "url": "https://www.treccani.it/enciclopedia/amedeo-vii-conte-di-savoia_(Enciclopedia-Italiana)/"
+  },
+  "kind": "treccani",
+  "passage": "morì il 1° novembre 1391"
+ },
+ {
+  "id": "AMEDEO8SAB",
+  "field": "nac",
+  "value": "1383-09-04",
+  "source": {
+   "title": "Treccani · Amadeo VIII de Saboya",
+   "url": "https://www.treccani.it/enciclopedia/amedeo-viii-duca-di-savoia_(Enciclopedia-Italiana)/"
+  },
+  "kind": "treccani",
+  "passage": "nacque a Chambéry il 4 settembre 1383"
+ },
+ {
+  "id": "AMEDEO8SAB",
+  "field": "muer",
+  "value": "1451-01-06",
+  "source": {
+   "title": "Treccani · Amadeo VIII de Saboya",
+   "url": "https://www.treccani.it/enciclopedia/amedeo-viii-duca-di-savoia_(Enciclopedia-Italiana)/"
+  },
+  "kind": "treccani",
+  "passage": "morì il 6 gennaio 1451"
+ },
+ {
+  "id": "CARLOS1SAB",
+  "field": "nac",
+  "value": "1468-03-28",
+  "source": {
+   "title": "Treccani · Carlos I de Saboya",
+   "url": "https://www.treccani.it/enciclopedia/carlo-i-duca-di-savoia_(Enciclopedia-Italiana)/"
+  },
+  "kind": "treccani",
+  "passage": "nacque a Carignano il 28 marzo 1468"
+ },
+ {
+  "id": "CARLOS1SAB",
+  "field": "muer",
+  "value": "1490-03-14",
+  "source": {
+   "title": "Treccani · Carlos I de Saboya",
+   "url": "https://www.treccani.it/enciclopedia/carlo-i-duca-di-savoia_(Enciclopedia-Italiana)/"
+  },
+  "kind": "treccani",
+  "passage": "Morì improvvisamente, e si credette di veleno, il 14 marzo 1490"
+ },
+ {
+  "id": "CATALINAMICAELAESP",
+  "field": "nac",
+  "value": "1567-10-10",
+  "source": {
+   "title": "Treccani · Catalina de Habsburgo",
+   "url": "https://www.treccani.it/enciclopedia/caterina-d-asburgo-duchessa-di-savoia_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Madrid il 10 ott. 1567"
+ },
+ {
+  "id": "CATALINAMICAELAESP",
+  "field": "muer",
+  "value": "1597-11-07",
+  "source": {
+   "title": "Treccani · Catalina de Habsburgo",
+   "url": "https://www.treccani.it/enciclopedia/caterina-d-asburgo-duchessa-di-savoia_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Morì il 7 nov. 1597"
+ },
+ {
+  "id": "TOMASFRANCISCOSAB",
+  "field": "nac",
+  "value": "1596-12-21",
+  "source": {
+   "title": "Treccani · Tomás Francisco de Carignano",
+   "url": "https://www.treccani.it/enciclopedia/savoia-carignano-tommaso-francesco_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Torino il 21 dicembre 1596"
+ },
+ {
+  "id": "TOMASFRANCISCOSAB",
+  "field": "muer",
+  "value": "1656-01-22",
+  "source": {
+   "title": "Treccani · Tomás Francisco de Carignano",
+   "url": "https://www.treccani.it/enciclopedia/savoia-carignano-tommaso-francesco_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì il 22 gennaio 1656"
+ },
+ {
+  "id": "CRISTINAFRA",
+  "field": "nac",
+  "value": "1606-02-10",
+  "source": {
+   "title": "Treccani · Cristina de Francia",
+   "url": "https://www.treccani.it/enciclopedia/cristina-di-francia-duchessa-di-savoia_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Parigi il 10 febbr. 1606"
+ },
+ {
+  "id": "CRISTINAFRA",
+  "field": "muer",
+  "value": "1663-12-26",
+  "source": {
+   "title": "Treccani · Cristina de Francia",
+   "url": "https://www.treccani.it/enciclopedia/cristina-di-francia-duchessa-di-savoia_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Morì a Torino il 26 dic. 1663"
+ },
+ {
+  "id": "MARGPALEO",
+  "field": "nac",
+  "value": "1510-08-11",
+  "source": {
+   "title": "Treccani · Margarita Paleólogo",
+   "url": "https://www.treccani.it/enciclopedia/margherita-paleologo-duchessa-di-mantova-e-marchesa-del-monferrato_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque l’11 ag. 1510"
+ },
+ {
+  "id": "MARGPALEO",
+  "field": "muer",
+  "value": "1566-12-28",
+  "source": {
+   "title": "Treccani · Margarita Paleólogo",
+   "url": "https://www.treccani.it/enciclopedia/margherita-paleologo-duchessa-di-mantova-e-marchesa-del-monferrato_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì a Casale il 28 dic. 1566"
+ },
+ {
+  "id": "MARGFOIXSAL",
+  "field": "muer",
+  "value": "1536-12-09",
+  "source": {
+   "title": "Treccani · Margarita de Foix-Candale",
+   "url": "https://www.treccani.it/enciclopedia/foix-de-candale-marguerite-de_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì a Castres il 9 dic. 1536"
+ },
+ {
+  "id": "MICHELEANTONIOSAL",
+  "field": "nac",
+  "value": "1495-03-26",
+  "source": {
+   "title": "Treccani · Miguel Antonio de Saluzzo",
+   "url": "https://www.treccani.it/enciclopedia/michele-antonio-saluzzo_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "nacque a Saluzzo il 26 marzo 1495"
+ },
+ {
+  "id": "GUGL8MON",
+  "field": "nac",
+  "value": "1420-07-19",
+  "source": {
+   "title": "Treccani · Guillermo VIII de Monferrato",
+   "url": "https://www.treccani.it/enciclopedia/guglielmo-viii-marchese-di-monferrato_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "nacque il 19 luglio 1420"
+ },
+ {
+  "id": "FEDERICO2SIC",
+  "field": "muer",
+  "value": "1337-06-25",
+  "source": {
+   "title": "Treccani: Federico de Aragón, rey de Sicilia",
+   "url": "https://www.treccani.it/enciclopedia/federico-iii-d-aragona-re-di-sicilia_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Morì lungo il tragitto, passata Paternò, non lontano da Catania, il 25 giugno 1337"
+ },
+ {
+  "id": "CHARLOTTECYPRUS",
+  "field": "muer",
+  "value": "1487-07-16",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani · Charlotte, Queen of Cyprus",
+   "url": "https://www.treccani.it/enciclopedia/carlotta-di-lusignano-regina-di-cipro_(Dizionario-Biografico)"
+  },
+  "kind": "treccani",
+  "passage": "morì il 16 luglio 1487"
+ },
+ {
+  "id": "FRANCISCOFARNESIO",
+  "field": "nac",
+  "value": "1678-05-19",
+  "source": {
+   "title": "Treccani · Francesco Farnese",
+   "url": "https://www.treccani.it/enciclopedia/francesco-farnese-duca-di-parma-e-piacenza_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Parma il 19 maggio 1678"
+ },
+ {
+  "id": "MARGARITAMEDICIFARN",
+  "field": "nac",
+  "value": "1612-05-31",
+  "source": {
+   "title": "Treccani · Margherita de’ Medici, duquesa de Parma",
+   "url": "https://www.treccani.it/enciclopedia/margherita-de-medici-duchessa-di-parma-e-piacenza_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Firenze il 31 maggio 1612"
+ },
+ {
+  "id": "FRANCESCO2ESTE",
+  "field": "nac",
+  "value": "1660-03-06",
+  "source": {
+   "title": "Treccani · Francisco II de Este",
+   "url": "https://www.treccani.it/enciclopedia/francesco-ii-d-este-duca-di-modena-e-reggio_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque il 6 marzo 1660"
+ },
+ {
+  "id": "ODOARDO2PRINCEFARN",
+  "field": "nac",
+  "value": "1666-08-12",
+  "source": {
+   "title": "Treccani · Odoardo Farnese",
+   "url": "https://www.treccani.it/enciclopedia/odoardo-farnese_res-eaf8d612-87ec-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Colorno (Parma) il 12 ag. 1666"
+ },
+ {
+  "id": "FREDERIC1WURTTKING",
+  "field": "nac",
+  "value": "1754-11-06",
+  "source": {
+   "title": "Deutsche Biographie · Friedrich I, rey de Wurtemberg",
+   "url": "https://www.deutsche-biographie.de/pnd118703218.html"
+  },
+  "kind": "ndb",
+  "passage": ", * 6.11.1754 Treptow/Rega, † 30.10.1816"
+ },
+ {
+  "id": "FREDERIC1WURTTKING",
+  "field": "muer",
+  "value": "1816-10-30",
+  "source": {
+   "title": "Deutsche Biographie · Friedrich I, rey de Wurtemberg",
+   "url": "https://www.deutsche-biographie.de/pnd118703218.html"
+  },
+  "kind": "ndb",
+  "passage": ", † 30.10.1816 Stuttgart. (evangelisch)"
+ },
+ {
+  "id": "BEATRIZ1BORGCONDE",
+  "field": "muer",
+  "value": "1184-11-15",
+  "source": {
+   "title": "Hans Conrad Peyer · Beatrix von Burgund · Neue Deutsche Biographie 1 (1953)",
+   "url": "https://www.deutsche-biographie.de/pnd118654179.html"
+  },
+  "kind": "ndb",
+  "passage": ", † 15.11.1184, begraben im Dom zu Speyer."
+ },
+ {
+  "id": "ANTIPAPA_BENEDICTO13",
+  "field": "muer",
+  "value": "1423-05-23",
+  "source": {
+   "title": "Treccani · Enciclopedia dei Papi · Benedetto XIII",
+   "url": "https://www.treccani.it/enciclopedia/antipapa-benedetto-xiii_(Enciclopedia-dei-Papi)/"
+  },
+  "kind": "treccani",
+  "passage": "morì il 23 maggio 1423"
+ },
+ {
+  "id": "ANTIPAPA_ALEJANDRO5",
+  "field": "muer",
+  "value": "1410-05-03",
+  "source": {
+   "title": "Treccani · Enciclopedia dei Papi · Alessandro V",
+   "url": "https://www.treccani.it/enciclopedia/antipapa-alessandro-v_(Enciclopedia-dei-Papi)/"
+  },
+  "kind": "treccani",
+  "passage": "morì il 3 maggio 1410"
+ },
+ {
+  "id": "PAPA_SIXTO4",
+  "field": "nac",
+  "value": "1414-07-21",
+  "source": {
+   "title": "Treccani · Sisto IV",
+   "url": "https://www.treccani.it/enciclopedia/sisto-iv_(Enciclopedia-dei-Papi)/"
+  },
+  "kind": "treccani",
+  "passage": "nacque a Celle in Liguria, in località Richetti, il 21 luglio 1414"
+ },
+ {
+  "id": "PAPA_SIXTO4",
+  "field": "muer",
+  "value": "1484-08-12",
+  "source": {
+   "title": "Treccani · Sisto IV",
+   "url": "https://www.treccani.it/enciclopedia/sisto-iv_(Enciclopedia-dei-Papi)/"
+  },
+  "kind": "treccani",
+  "passage": "morì il 12 agosto 1484"
+ },
+ {
+  "id": "RANIERI_ZENO_DOGE",
+  "field": "muer",
+  "value": "1268-07-07",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 95 (2019) · Lorenzo Tiepolo",
+   "url": "https://www.treccani.it/enciclopedia/lorenzo-tiepolo_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì il 7 luglio 1268"
+ },
+ {
+  "id": "MARINO_ZORZI_DOGE",
+  "field": "muer",
+  "value": "1312-07-03",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 100 (2020) · Marino Zorzi",
+   "url": "https://www.treccani.it/enciclopedia/marino-zorzi_res-5386bf31-54b7-11eb-aba9-00271042e8d9_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Morì il 3 luglio 1312"
+ },
+ {
+  "id": "GIOVANNI_SORANZO_DOGE",
+  "field": "muer",
+  "value": "1328-12-31",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 93 (2018) · Giovanni Soranzo",
+   "url": "https://www.treccani.it/enciclopedia/giovanni-soranzo_res-f10af8a2-2b8a-11e9-93e1-00271042e8d9_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì il 31 dicembre 1328"
+ },
+ {
+  "id": "FRANCESCO_DANDOLO_DOGE",
+  "field": "muer",
+  "value": "1339-10-31",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 32 (1986) · Francesco Dandolo",
+   "url": "https://www.treccani.it/enciclopedia/francesco-dandolo_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì a Venezia il 31 ott. 1339"
+ },
+ {
+  "id": "LORENZO_CELSI_DOGE",
+  "field": "muer",
+  "value": "1365-07-18",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 23 (1979) · Lorenzo Celsi",
+   "url": "https://www.treccani.it/enciclopedia/lorenzo-celsi_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Morì il 18 luglio 1365"
+ },
+ {
+  "id": "MARCO_CORNER_DOGE",
+  "field": "muer",
+  "value": "1368-01-13",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 29 (1983) · Marco Corner",
+   "url": "https://www.treccani.it/enciclopedia/marco-corner_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì il 13 genn. 1368"
+ },
+ {
+  "id": "LEONARDO_DONA_DOGE",
+  "field": "nac",
+  "value": "1536-02-12",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 40 (1991) · Leonardo Donà",
+   "url": "https://www.treccani.it/enciclopedia/leonardo-dona_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "nacque a Venezia il 12 febbr. 1536"
+ },
+ {
+  "id": "NICOLO_DONA_DOGE",
+  "field": "nac",
+  "value": "1539-01-28",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 40 (1991) · Nicolò Donà",
+   "url": "https://www.treccani.it/enciclopedia/nicolo-dona_res-8834691a-87ec-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "nacque a Venezia il 28 genn. 1539"
+ },
+ {
+  "id": "ANTONIO_PRIULI_DOGE",
+  "field": "nac",
+  "value": "1548-05-10",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 85 (2016) · Antonio Priuli",
+   "url": "https://www.treccani.it/enciclopedia/antonio-priuli_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Venezia il 10 maggio 1548"
+ },
+ {
+  "id": "ANTONIO_PRIULI_DOGE",
+  "field": "muer",
+  "value": "1623-08-12",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 85 (2016) · Antonio Priuli",
+   "url": "https://www.treccani.it/enciclopedia/antonio-priuli_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Morì il 12 agosto 1623"
+ },
+ {
+  "id": "FRANCESCO_CONTARINI_DOGE",
+  "field": "nac",
+  "value": "1554-10-07",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 28 (1983) · Francesco Contarini",
+   "url": "https://www.treccani.it/enciclopedia/francesco-contarini_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Venezia il 7 ott. 1554"
+ },
+ {
+  "id": "GIOVANNI_CORNER_I_DOGE",
+  "field": "nac",
+  "value": "1551-11-11",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 29 (1983) · Giovanni I Corner",
+   "url": "https://www.treccani.it/enciclopedia/giovanni-corner_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "nacque a Venezia l'11 nov. 1551"
+ },
+ {
+  "id": "GIOVANNI_CORNER_I_DOGE",
+  "field": "muer",
+  "value": "1629-12-22",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 29 (1983) · Giovanni I Corner",
+   "url": "https://www.treccani.it/enciclopedia/giovanni-corner_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì a Venezia il 22 dic. 1629"
+ },
+ {
+  "id": "NICOLO_CONTARINI_DOGE",
+  "field": "nac",
+  "value": "1553-09-26",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 28 (1983) · Nicolò Contarini",
+   "url": "https://www.treccani.it/enciclopedia/nicolo-contarini_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Venezia il 26 sett. 1553"
+ },
+ {
+  "id": "FRANCESCO_ERIZZO_DOGE",
+  "field": "nac",
+  "value": "1566-02-28",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 43 (1993) · Francesco Erizzo",
+   "url": "https://www.treccani.it/enciclopedia/francesco-erizzo_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Venezia il 28 febbr. 1566"
+ },
+ {
+  "id": "FRANCESCO_MOLIN_DOGE",
+  "field": "nac",
+  "value": "1575-04-21",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 75 (2011) · Francesco Molin",
+   "url": "https://www.treccani.it/enciclopedia/francesco-molin_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Venezia il 21 apr. 1575"
+ },
+ {
+  "id": "FRANCESCO_MOLIN_DOGE",
+  "field": "muer",
+  "value": "1655-02-28",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 75 (2011) · Francesco Molin",
+   "url": "https://www.treccani.it/enciclopedia/francesco-molin_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì a Venezia il 28 febbr. 1655"
+ },
+ {
+  "id": "BERTUCCIO_VALIER_DOGE",
+  "field": "nac",
+  "value": "1596-07-01",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 98 (2020) · Bertuccio Valier",
+   "url": "https://www.treccani.it/enciclopedia/bertuccio-valier_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque il 1° luglio 1596"
+ },
+ {
+  "id": "BERTUCCIO_VALIER_DOGE",
+  "field": "muer",
+  "value": "1658-04-02",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 82 (2015) · Giovanni Pesaro",
+   "url": "https://www.treccani.it/enciclopedia/giovanni-pesaro_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì il 2 aprile 1658"
+ },
+ {
+  "id": "DOMENICO_CONTARINI_DOGE",
+  "field": "nac",
+  "value": "1585-01-28",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 28 (1983) · Domenico II Contarini",
+   "url": "https://www.treccani.it/enciclopedia/domenico-contarini_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "nacque a Venezia il 28 genn. 1585"
+ },
+ {
+  "id": "NICOLO_SAGREDO_DOGE",
+  "field": "nac",
+  "value": "1606-12-18",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 89 (2017) · Nicolò Sagredo",
+   "url": "https://www.treccani.it/enciclopedia/nicolo-sagredo_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque il 18 dicembre 1606"
+ },
+ {
+  "id": "NICOLO_SAGREDO_DOGE",
+  "field": "muer",
+  "value": "1676-08-15",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 89 (2017) · Nicolò Sagredo",
+   "url": "https://www.treccani.it/enciclopedia/nicolo-sagredo_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Morì il 15 agosto 1676"
+ },
+ {
+  "id": "FRANCESCO_MOROSINI_DOGE",
+  "field": "nac",
+  "value": "1619-02-26",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 77 (2012) · Francesco Morosini",
+   "url": "https://www.treccani.it/enciclopedia/francesco-morosini_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Venezia il 26 febbraio 1619"
+ },
+ {
+  "id": "FRANCESCO_MOROSINI_DOGE",
+  "field": "muer",
+  "value": "1694-01-06",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 77 (2012) · Francesco Morosini",
+   "url": "https://www.treccani.it/enciclopedia/francesco-morosini_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Morì a Nauplia il 6 gennaio 1694"
+ },
+ {
+  "id": "SILVESTRO_VALIER_DOGE",
+  "field": "nac",
+  "value": "1630-03-28",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 98 (2020) · Silvestro Valier",
+   "url": "https://www.treccani.it/enciclopedia/silvestro-valier_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "nacque il 28 marzo 1630"
+ },
+ {
+  "id": "SILVESTRO_VALIER_DOGE",
+  "field": "muer",
+  "value": "1700-07-05",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 98 (2020) · Silvestro Valier",
+   "url": "https://www.treccani.it/enciclopedia/silvestro-valier_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì a Venezia il 5 luglio 1700"
+ },
+ {
+  "id": "GIOVANNI_CORNER_II_DOGE",
+  "field": "nac",
+  "value": "1647-08-04",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 29 (1983) · Giovanni II Corner",
+   "url": "https://www.treccani.it/enciclopedia/giovanni-corner_res-473daa0a-87eb-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "nacque a Venezia il 4 ag. 1647"
+ },
+ {
+  "id": "GIOVANNI_CORNER_II_DOGE",
+  "field": "muer",
+  "value": "1722-08-12",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 29 (1983) · Giovanni II Corner",
+   "url": "https://www.treccani.it/enciclopedia/giovanni-corner_res-473daa0a-87eb-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì a Venezia il 12 ag. 1722"
+ },
+ {
+  "id": "ALVISE_MOCENIGO_III_DOGE",
+  "field": "nac",
+  "value": "1662-08-29",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 75 (2011) · Alvise III Mocenigo",
+   "url": "https://www.treccani.it/enciclopedia/alvise-mocenigo_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Venezia il 29 ag. 1662"
+ },
+ {
+  "id": "ALVISE_MOCENIGO_III_DOGE",
+  "field": "muer",
+  "value": "1732-05-21",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 75 (2011) · Alvise III Mocenigo",
+   "url": "https://www.treccani.it/enciclopedia/alvise-mocenigo_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì a Venezia il 21 maggio 1732"
+ },
+ {
+  "id": "CARLO_RUZZINI_DOGE",
+  "field": "muer",
+  "value": "1735-01-05",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 89 (2017) · Carlo Ruzzini",
+   "url": "https://www.treccani.it/enciclopedia/carlo-ruzzini_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Morì il 5 gennaio 1735"
+ },
+ {
+  "id": "ALVISE_PISANI_DOGE",
+  "field": "nac",
+  "value": "1664-01-01",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 84 (2015) · Alvise Pisani",
+   "url": "https://www.treccani.it/enciclopedia/alvise-pisani_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "nacque a Venezia il 1° gennaio 1664"
+ },
+ {
+  "id": "ALVISE_PISANI_DOGE",
+  "field": "muer",
+  "value": "1741-06-17",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 84 (2015) · Alvise Pisani",
+   "url": "https://www.treccani.it/enciclopedia/alvise-pisani_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Morì per un colpo apoplettico il 17 giugno 1741"
+ },
+ {
+  "id": "PIETRO_GRIMANI_DOGE",
+  "field": "nac",
+  "value": "1677-10-05",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 59 (2002) · Pietro Grimani",
+   "url": "https://www.treccani.it/enciclopedia/pietro-grimani_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Venezia il 5 ott. 1677"
+ },
+ {
+  "id": "PIETRO_GRIMANI_DOGE",
+  "field": "muer",
+  "value": "1752-03-07",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 59 (2002) · Pietro Grimani",
+   "url": "https://www.treccani.it/enciclopedia/pietro-grimani_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì a Venezia il 7 marzo 1752"
+ },
+ {
+  "id": "FRANCESCO_LOREDAN_DOGE",
+  "field": "nac",
+  "value": "1687-02-09",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 65 (2005) · Francesco Loredan",
+   "url": "https://www.treccani.it/enciclopedia/francesco-loredan_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Venezia il 9 febbr. 1687"
+ },
+ {
+  "id": "FRANCESCO_LOREDAN_DOGE",
+  "field": "muer",
+  "value": "1762-05-19",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 65 (2005) · Francesco Loredan",
+   "url": "https://www.treccani.it/enciclopedia/francesco-loredan_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì a Venezia il 19 maggio 1762"
+ },
+ {
+  "id": "ALVISE_MOCENIGO_IV_DOGE",
+  "field": "nac",
+  "value": "1701-05-19",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 75 (2011) · Alvise IV Mocenigo",
+   "url": "https://www.treccani.it/enciclopedia/alvise-mocenigo_res-f8891be5-d924-11e0-8aa7-d5ce3506d72e_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "nacque a Venezia il 19 maggio 1701"
+ },
+ {
+  "id": "ALVISE_MOCENIGO_IV_DOGE",
+  "field": "muer",
+  "value": "1778-12-31",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 75 (2011) · Alvise IV Mocenigo",
+   "url": "https://www.treccani.it/enciclopedia/alvise-mocenigo_res-f8891be5-d924-11e0-8aa7-d5ce3506d72e_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì a Venezia il 31 dic. 1778"
+ },
+ {
+  "id": "PAOLO_RENIER_DOGE",
+  "field": "muer",
+  "value": "1789-02-14",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 86 (2016) · Paolo Renier",
+   "url": "https://www.treccani.it/enciclopedia/paolo-renier_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Morì il 14 febbraio 1789"
+ },
+ {
+  "id": "LODOVICO_MANIN_DOGE",
+  "field": "nac",
+  "value": "1726-06-23",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 69 (2007) · Lodovico Manin",
+   "url": "https://www.treccani.it/enciclopedia/lodovico-giovanni-manin_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "nacque a Venezia il 23 giugno 1726"
+ },
+ {
+  "id": "LODOVICO_MANIN_DOGE",
+  "field": "muer",
+  "value": "1802-10-24",
+  "source": {
+   "title": "Treccani · Dizionario Biografico degli Italiani, vol. 69 (2007) · Lodovico Manin",
+   "url": "https://www.treccani.it/enciclopedia/lodovico-giovanni-manin_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Morì a Venezia il 24 ott. 1802"
+ },
+ {
+  "id": "OTTO3BRAND",
+  "field": "muer",
+  "value": "1267-10-09",
+  "source": {
+   "title": "Deutsche Biographie · Otto III., Markgraf von Brandenburg (NDB/ADB)",
+   "url": "https://www.deutsche-biographie.de/gnd138457794.html"
+  },
+  "kind": "ndb",
+  "passage": ", † 9.10.1267 Brandenburg/Havel, ⚰ Straus"
+ },
+ {
+  "id": "OTTO4BRAND",
+  "field": "muer",
+  "value": "1308-02-01",
+  "source": {
+   "title": "Deutsche Biographie · Hermann, Markgraf von Brandenburg (NDB/ADB)",
+   "url": "https://www.deutsche-biographie.de/gnd138771421.html"
+  },
+  "kind": "ndb",
+  "passage": ", † 1.2.1308 Lübz/Elde (Mecklenburg), ⚰"
+ },
+ {
+  "id": "OTTO7BAV",
+  "field": "muer",
+  "value": "1379-11-15",
+  "source": {
+   "title": "Deutsche Biographie · Otto V. der Faule (NDB/ADB)",
+   "url": "https://www.deutsche-biographie.de/gnd124868878.html"
+  },
+  "kind": "ndb",
+  "passage": ", † 15.11.1379 Schloß Wolfstein/Isar, ⚰ La"
+ },
+ {
+  "id": "JOBSTMOR",
+  "field": "muer",
+  "value": "1411-01-18",
+  "source": {
+   "title": "Deutsche Biographie · Jost von Mähren (NDB/ADB)",
+   "url": "https://www.deutsche-biographie.de/gnd12930963X.html"
+  },
+  "kind": "ndb",
+  "passage": ", † 18.1.1411 Spielberg bei Brünn."
+ },
+ {
+  "id": "CARLOS2LORENA",
+  "field": "muer",
+  "value": "1431-01-25",
+  "source": {
+   "title": "Deutsche Biographie · Charles II of Lorraine",
+   "url": "https://www.deutsche-biographie.de/gnd13779150X.html"
+  },
+  "kind": "ndb",
+  "passage": ", † 25.1.1431."
+ },
+ {
+  "id": "ANTONIOLORENA",
+  "field": "nac",
+  "value": "1489-06-04",
+  "source": {
+   "title": "Deutsche Biographie · Antoine of Lorraine",
+   "url": "https://www.deutsche-biographie.de/gnd101100655.html"
+  },
+  "kind": "ndb",
+  "passage": ", * 4.6.1489 Bar-le-Duc, † 14.6.1544 Bar"
+ },
+ {
+  "id": "ANTONIOLORENA",
+  "field": "muer",
+  "value": "1544-06-14",
+  "source": {
+   "title": "Deutsche Biographie · Antoine of Lorraine",
+   "url": "https://www.deutsche-biographie.de/gnd101100655.html"
+  },
+  "kind": "ndb",
+  "passage": ", † 14.6.1544 Bar-le-Duc."
+ },
+ {
+  "id": "CARLOS4LORENA",
+  "field": "nac",
+  "value": "1604-04-05",
+  "source": {
+   "title": "Deutsche Biographie · Charles IV of Lorraine",
+   "url": "https://www.deutsche-biographie.de/gnd118857673.html"
+  },
+  "kind": "ndb",
+  "passage": ", * 5.4.1604, † 18.9.1675 Allenbach bei"
+ },
+ {
+  "id": "CARLOS4LORENA",
+  "field": "muer",
+  "value": "1675-09-18",
+  "source": {
+   "title": "Deutsche Biographie · Charles IV of Lorraine",
+   "url": "https://www.deutsche-biographie.de/gnd118857673.html"
+  },
+  "kind": "ndb",
+  "passage": ", † 18.9.1675 Allenbach bei Idar. (kathol"
+ },
+ {
+  "id": "NICOLASFRANLORENA",
+  "field": "nac",
+  "value": "1609-12-06",
+  "source": {
+   "title": "Deutsche Biographie · Nicholas Francis of Lorraine",
+   "url": "https://www.deutsche-biographie.de/gnd138244995.html"
+  },
+  "kind": "ndb",
+  "passage": ", * 6.12.1609, † 27.1.1670 Nancy."
+ },
+ {
+  "id": "NICOLASFRANLORENA",
+  "field": "muer",
+  "value": "1670-01-27",
+  "source": {
+   "title": "Deutsche Biographie · Nicholas Francis of Lorraine",
+   "url": "https://www.deutsche-biographie.de/gnd138244995.html"
+  },
+  "kind": "ndb",
+  "passage": ", † 27.1.1670 Nancy."
+ },
+ {
+  "id": "NICCOLO3ESTE",
+  "field": "nac",
+  "value": "1383-11-09",
+  "source": {
+   "title": "Treccani · Niccolò III d’Este",
+   "url": "https://www.treccani.it/enciclopedia/niccolo-d-este_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "nacque in Ferrara il 9 nov. 1383"
+ },
+ {
+  "id": "LEONELLOESTE",
+  "field": "nac",
+  "value": "1407-09-21",
+  "source": {
+   "title": "Treccani · Leonello d’Este",
+   "url": "https://www.treccani.it/enciclopedia/leonello-d-este_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Ferrara il 21 sett. 1407"
+ },
+ {
+  "id": "LEONELLOESTE",
+  "field": "muer",
+  "value": "1450-10-10",
+  "source": {
+   "title": "Treccani · Leonello d’Este",
+   "url": "https://www.treccani.it/enciclopedia/leonello-d-este_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì infatti il 10 ott. 1450"
+ },
+ {
+  "id": "BORSOESTE",
+  "field": "nac",
+  "value": "1413-08-24",
+  "source": {
+   "title": "Treccani · Borso d’Este",
+   "url": "https://www.treccani.it/enciclopedia/borso-d-este-duca-di-modena-reggio-e-ferrara_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Ferrara il 24 ag. 1413"
+ },
+ {
+  "id": "BORSOESTE",
+  "field": "muer",
+  "value": "1471-08-19",
+  "source": {
+   "title": "Treccani · Borso d’Este",
+   "url": "https://www.treccani.it/enciclopedia/borso-d-este-duca-di-modena-reggio-e-ferrara_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì a Ferrara, in Castelvecchio, il 19 ag. 1471"
+ },
+ {
+  "id": "RINALDO1ESTE",
+  "field": "nac",
+  "value": "1655-04-25",
+  "source": {
+   "title": "Treccani · Rinaldo d’Este",
+   "url": "https://www.treccani.it/enciclopedia/rinaldo-i-d-este-duca-di-modena-e-reggio_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Modena il 25 aprile 1655"
+ },
+ {
+  "id": "FRANCESCO3ESTE",
+  "field": "nac",
+  "value": "1698-07-02",
+  "source": {
+   "title": "Treccani · Francesco III d’Este",
+   "url": "https://www.treccani.it/enciclopedia/francesco-iii-d-este-duca-di-modena-e-reggio_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "nacque a Modena il 2 luglio 1698"
+ },
+ {
+  "id": "FRANCESCO3ESTE",
+  "field": "muer",
+  "value": "1780-02-22",
+  "source": {
+   "title": "Treccani · Francesco III d’Este",
+   "url": "https://www.treccani.it/enciclopedia/francesco-iii-d-este-duca-di-modena-e-reggio_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì nella sua villa di Varese il 22 febbraio 1780"
+ },
+ {
+  "id": "HERCULES3ESTE",
+  "field": "nac",
+  "value": "1727-11-22",
+  "source": {
+   "title": "Treccani · Ercole III d’Este",
+   "url": "https://www.treccani.it/enciclopedia/ercole-iii-d-este-duca-di-modena-e-reggio_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "nacque a Modena il 22 nov. 1727"
+ },
+ {
+  "id": "HERCULES3ESTE",
+  "field": "muer",
+  "value": "1803-10-14",
+  "source": {
+   "title": "Treccani · Ercole III d’Este",
+   "url": "https://www.treccani.it/enciclopedia/ercole-iii-d-este-duca-di-modena-e-reggio_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì a Treviso il 14 ott. 1803"
+ },
+ {
+  "id": "CARLOS1GONZAGANEVERS",
+  "field": "nac",
+  "value": "1580-05-06",
+  "source": {
+   "title": "Treccani · Charles I Gonzaga",
+   "url": "https://www.treccani.it/enciclopedia/carlo-i-gonzaga-nevers-duca-di-mantova-e-del-monferrato_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Parigi il 6 maggio 1580"
+ },
+ {
+  "id": "FERDINANDOCARLOGONZAGA",
+  "field": "nac",
+  "value": "1652-08-31",
+  "source": {
+   "title": "Treccani · Ferdinando Carlo Gonzaga",
+   "url": "https://www.treccani.it/enciclopedia/ferdinando-carlo-gonzaga-nevers-duca-di-mantova-e-del-monferrato_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "nacque il 31 ag. 1652"
+ },
+ {
+  "id": "FERRANTEGONZAGA",
+  "field": "nac",
+  "value": "1507-01-28",
+  "source": {
+   "title": "Treccani · Ferrante Gonzaga",
+   "url": "https://www.treccani.it/enciclopedia/ferrante-gonzaga_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Mantova il 28 genn. 1507"
+ },
+ {
+  "id": "FERRANTEGONZAGA",
+  "field": "muer",
+  "value": "1557-11-16",
+  "source": {
+   "title": "Treccani · Ferrante Gonzaga",
+   "url": "https://www.treccani.it/enciclopedia/ferrante-gonzaga_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì il 16 nov. 1557"
+ },
+ {
+  "id": "PANDOLFOPETRUCCI",
+  "field": "nac",
+  "value": "1452-02-14",
+  "source": {
+   "title": "Treccani · Pandolfo Petrucci",
+   "url": "https://www.treccani.it/enciclopedia/pandolfo-petrucci_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Siena il 14 febbraio 1452"
+ },
+ {
+  "id": "PANDOLFOPETRUCCI",
+  "field": "muer",
+  "value": "1512-05-21",
+  "source": {
+   "title": "Treccani · Pandolfo Petrucci",
+   "url": "https://www.treccani.it/enciclopedia/pandolfo-petrucci_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Morì a San Quirico d’Orcia, di ritorno dai Bagni di San Filippo dove si era recato per curare l’asma, il 21 maggio 1512"
+ },
+ {
+  "id": "GIOVANNI2BENTIV",
+  "field": "nac",
+  "value": "1443-02-15",
+  "source": {
+   "title": "Treccani · Giovanni II Bentivoglio",
+   "url": "https://www.treccani.it/enciclopedia/giovanni-bentivoglio_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque in Bologna il 15 febbr. 1443"
+ },
+ {
+  "id": "ANNIBALE2BENTIV",
+  "field": "muer",
+  "value": "1540-06-24",
+  "source": {
+   "title": "Treccani · Annibale II Bentivoglio",
+   "url": "https://www.treccani.it/enciclopedia/annibale-bentivoglio_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì il 24 giugno 1540"
+ },
+ {
+  "id": "CASTRUCCIOCASTRACANI",
+  "field": "nac",
+  "value": "1281-03-29",
+  "source": {
+   "title": "Treccani · Castruccio Castracani",
+   "url": "https://www.treccani.it/enciclopedia/castracani-degli-antelminelli-castruccio_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "nacque a Lucca il 29 marzo 1281"
+ },
+ {
+  "id": "ALBERICO1CYBO",
+  "field": "muer",
+  "value": "1623-01-18",
+  "source": {
+   "title": "Treccani · Alberico I Cybo-Malaspina",
+   "url": "https://www.treccani.it/enciclopedia/alberico-cibo-malaspina_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Morì a Massa il 18 genn. 1623"
+ },
+ {
+  "id": "ASTORRE3MANFREDI",
+  "field": "nac",
+  "value": "1485-06-20",
+  "source": {
+   "title": "Treccani · Astorre III Manfredi",
+   "url": "https://www.treccani.it/enciclopedia/astorgio-manfredi_res-787d2cd3-394c-11dd-904a-0016357eee51_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "nacque a Faenza il 20 giugno 1485"
+ },
+ {
+  "id": "FRANCESCO2CARRARA",
+  "field": "nac",
+  "value": "1359-05-29",
+  "source": {
+   "title": "Treccani · Francesco II da Carrara",
+   "url": "https://www.treccani.it/enciclopedia/carrara-francesco-da-il-novello_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "nacque il 29 maggio 1359"
+ },
+ {
+  "id": "EZZELINO3ROMANO",
+  "field": "nac",
+  "value": "1194-04-25",
+  "source": {
+   "title": "Treccani · Ezzelino III da Romano",
+   "url": "https://www.treccani.it/enciclopedia/ezzelino-iii-da-romano_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "nacque il 25 aprile 1194"
+ },
+ {
+  "id": "EZZELINO3ROMANO",
+  "field": "muer",
+  "value": "1259-10-01",
+  "source": {
+   "title": "Treccani · Ezzelino III da Romano",
+   "url": "https://www.treccani.it/enciclopedia/ezzelino-iii-da-romano_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì, o si lasciò morire, qualche giorno più tardi, forse il 1° ottobre 1259"
+ },
+ {
+  "id": "LEONHARDGORIZIA",
+  "field": "muer",
+  "value": "1500-04-12",
+  "source": {
+   "title": "Deutsche Biographie · Leonhard of Gorizia",
+   "url": "https://www.deutsche-biographie.de/gnd122741722.html"
+  },
+  "kind": "ndb",
+  "passage": ", † 12.4.1500 Lienz."
+ },
+ {
+  "id": "CLAUDIOLANDI",
+  "field": "nac",
+  "value": "1543-08-13",
+  "source": {
+   "title": "Treccani · Claudio Landi",
+   "url": "https://www.treccani.it/enciclopedia/claudio-landi_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "Nacque a Piacenza il 13 ag. 1543"
+ },
+ {
+  "id": "MATEO1LORENA",
+  "field": "muer",
+  "value": "1176-05-13",
+  "source": {
+   "title": "Deutsche Biographie · Matthias I of Lorraine",
+   "url": "https://www.deutsche-biographie.de/sfz59059.html"
+  },
+  "kind": "ndb",
+  "passage": ", † 13.5.1176, ⚰ Clairlieu."
+ },
+ {
+  "id": "LUDOVICO3GONZAGA",
+  "field": "muer",
+  "value": "1478-06-11",
+  "source": {
+   "title": "Treccani · Ludovico III Gonzaga",
+   "url": "https://www.treccani.it/enciclopedia/ludovico-iii-gonzaga-marchese-di-mantova_(Enciclopedia-Italiana)/"
+  },
+  "kind": "treccani",
+  "passage": "morì l'11 giugno 1478"
+ },
+ {
+  "id": "FEDERICO1GONZAGA",
+  "field": "muer",
+  "value": "1484-07-14",
+  "source": {
+   "title": "Treccani · Federico I Gonzaga",
+   "url": "https://www.treccani.it/enciclopedia/federico-i-gonzaga-marchese-di-mantova_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì a Mantova il 14 luglio 1484"
+ },
+ {
+  "id": "AGNESMAIN",
+  "field": "muer",
+  "value": "1465-12-13",
+  "source": {
+   "title": "Treccani · Agnese del Maino",
+   "url": "https://www.treccani.it/enciclopedia/agnese-del-maino_(Dizionario-Biografico)/"
+  },
+  "kind": "treccani",
+  "passage": "morì il 13 dic. 1465"
+ },
+ {
+  "id": "BLANCASFO",
+  "field": "nac",
+  "value": "1472-04-05",
+  "source": {
+   "title": "Treccani · Blanca María Sforza, emperatriz",
+   "url": "https://www.treccani.it/enciclopedia/bianca-maria-sforza-imperatrice_(Enciclopedia-Italiana)/"
+  },
+  "kind": "treccani",
+  "passage": "nacque il 5 aprile 1472"
+ },
+ {
+  "id": "BLANCASFO",
+  "field": "muer",
+  "value": "1510-12-31",
+  "source": {
+   "title": "Treccani · Blanca María Sforza, emperatriz",
+   "url": "https://www.treccani.it/enciclopedia/bianca-maria-sforza-imperatrice_(Enciclopedia-Italiana)/"
+  },
+  "kind": "treccani",
+  "passage": "Morì a Innsbruck il 31 dicembre 1510"
+ },
+ {
+  "id": "ISABTIR",
+  "field": "muer",
+  "value": "1313-10-28",
+  "source": {
+   "title": "Neue Deutsche Biographie · Isabel de Tirol",
+   "url": "https://www.deutsche-biographie.de/pnd119324660.html"
+  },
+  "kind": "ndb",
+  "passage": ", † 28.10.1313, ⚰ Kloster Königsfelden bei"
+ }
+]

@@ -33,7 +33,8 @@ test('Gorizia y los Ludovingios tienen escudo, y las casas duplicadas se fusiona
   assert.equal(escudoDe('Ludovingios').imagen.archivo, escudoDe('Hesse').imagen.archivo);
   assert.ok(Object.keys(ESCUDOS).length >= 169);
   const houses = new Set(PERSONAS.map(p => p.dinastia));
-  for (const old of ['Ivrea', 'Lancaster', 'York', 'Armañac', 'Egmont', 'Folkung', 'Folkunga', 'Piasta', 'Wurtemberg', 'D’Avalos', 'Kantakouzenos', 'Roger', 'Douglas-Tudor', 'Tudor-Brandon', 'Salviati-Médici', 'Aragón-Urgel'])
+  // 6.4.6: «Ivrea» returns as the Anscarid trunk of Ivrea-Borgoña and Ivrea-Chalon.
+  for (const old of ['Lancaster', 'York', 'Armañac', 'Egmont', 'Folkung', 'Folkunga', 'Piasta', 'Wurtemberg', 'D’Avalos', 'Kantakouzenos', 'Roger', 'Douglas-Tudor', 'Tudor-Brandon', 'Salviati-Médici', 'Aragón-Urgel'])
     assert.ok(!houses.has(old), old);
   for (const id of ['ODONBORG', 'ADELBORG', 'MARGBORG', 'ISABBORG']) assert.equal(person(id).dinastia, 'Borgoña', id);
   for (const id of ['PED1PORT', 'FERN1PORT', 'JUANPORT', 'BEATPORT']) assert.equal(person(id).dinastia, 'Borgoña-Portugal', id);
@@ -41,7 +42,7 @@ test('Gorizia y los Ludovingios tienen escudo, y las casas duplicadas se fusiona
   assert.equal(person('OTON4BORG').dinastia, 'Ivrea-Chalon');
   assert.equal(person('KNUT2SUE').dinastia, 'Erik');
   const vercel = JSON.parse(read('routes.json'));
-  for (const slug of ['ivrea', 'lancaster', 'armanac', 'folkunga'])
+  for (const slug of ['lancaster', 'armanac', 'folkunga'])
     assert.ok(vercel.redirects.some(r => r.source === `/es/dinastia/${slug}`), slug);
 });
 

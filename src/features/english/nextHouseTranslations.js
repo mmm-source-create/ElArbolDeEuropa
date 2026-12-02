@@ -47,6 +47,7 @@ const houses={
 'Avís':'The dynasty born of the crisis of 1383–1385 governed Portugal during its Atlantic expansion and ended with Sebastian’s death at Alcácer Quibir and that of his uncle Henry.',
 'Borgoña':'The first Capetian House of Burgundy governed the duchy from the eleventh century until 1361 and produced extensive European descendants.',
 'Ivrea-Borgoña':'The branch of the comital House of Burgundy, of Anscarid origin (the House of Ivrea), that reigned in Castile and León from Alfonso VII in 1126 to Peter I in 1369. Another branch ruled the County of Burgundy.',
+'Ivrea':'The Anscarid trunk of the house of Ivrea: counts of Burgundy, ancestors of the Castilian kings and of the Chalon.',
 'Ivrea-Chalon':'The Anscarid house of Ivrea governed the palatine County of Burgundy through its Chalon branch until Otto IV’s daughters brought it to the French crown.',
 'Molina':'The line of the infante Alfonso of Molina, son of Alfonso IX of León; his daughter María de Molina was Queen of Castile and twice regent.',
 'Barcelona-Sicilia':'The Sicilian branch of the House of Barcelona maintained the island’s political separation from the Angevins of Naples.',

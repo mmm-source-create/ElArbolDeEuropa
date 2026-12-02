@@ -297,9 +297,9 @@ export function MapaEuropa({ seleccion, anioGlobal = null, onSelectTerritorio, o
 
       if (panorama && (commonPaint || mosaic)) {
         const cells = commonPaint || new Map([...mosaic.byLocation].filter(([,layers])=>layers.length).map(([id,layers])=>[id,cellPaint(id,layers)]));
-        for(const [id,{colors,kind}] of cells) {
+        for(const [id,{colors,kind,mark}] of cells) {
           const target=buscarElemento(id);if(!target)continue;
-          const fill=authorityFill(svg,colors,kind);
+          const fill=authorityFill(svg,colors,kind,mark);
           target.style.setProperty('fill',fill,'important');target.style.setProperty('stroke',colors[0],'important');
           pintadosRef.current.add(id);
         }

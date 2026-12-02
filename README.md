@@ -2,13 +2,13 @@
 
 Atlas histórico y genealógico para explorar personas, dinastías, territorios y sus conexiones familiares.
 
-- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.4.5**
-- [Notas de 6.4.5](docs/releases/6.4.5.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
+- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.4.6**
+- [Notas de 6.4.6](docs/releases/6.4.6.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
 
-La versión 6.4.5 completa tres unidades familiares del Cáucaso, añade los
-escudos de siete casas (Pignatelli, Fieschi, Dandolo, Cornaro, La Cerda, Molina
-e Ivrea-Chalon) y 79 fechas precisas de nacimientos, muertes, matrimonios, coronaciones,
-batallas y paces. Mantiene la navegación bilingüe de la 6.4.4.
+La versión 6.4.6 convierte a Ivrea en el tronco de Ivrea-Borgoña e Ivrea-Chalon,
+muestra al señor en las tramas de vasallaje (Nápoles, Prusia), da a la Orden
+Teutónica y a Livonia un color propio y añade 169 fechas exactas tomadas de las
+fuentes que cada ficha ya citaba. Mantiene los contenidos de la 6.4.5.
 La web se publica en Cloudflare (Workers con Static Assets, plan gratuito).
 
 El mapa utiliza EU V Locations con superficies fechadas y fuentes consultables

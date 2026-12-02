@@ -18,9 +18,10 @@ export function paintHomeMap(svg,cells,theme){
    const kind=MARKS.has(cell?.kind)?cell.kind:null;
    let fill=colors[0]||palette.land;
    if(colors.length>1||kind){
-    const key=`home-${kind||'mosaic'}-${colors.join('-').replace(/[^a-z0-9-]/gi,'')}`;
+    const mark=kind&&cell.mark||null;
+    const key=`home-${kind||'mosaic'}-${[...colors,...(mark?['m',mark]:[])].join('-').replace(/[^a-z0-9-]/gi,'')}`;
     if(!patterns.has(key)){
-     const {tile,shapes}=authorityPatternSpec(colors,kind);
+     const {tile,shapes}=authorityPatternSpec(colors,kind,mark);
      patterns.set(key,`<pattern id="${key}" width="${tile}" height="${tile}" patternUnits="userSpaceOnUse">${shapes.map(({name,...attributes})=>`<${name} ${attrs(attributes)}/>`).join('')}</pattern>`);
     }
     fill=`url(#${key})`;

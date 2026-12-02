@@ -30,7 +30,7 @@ test('645: the three new women have bilingual records with reference works',()=>
  }
 });
 test('645: seven houses resolve the chosen arms with bilingual blazons and credits',()=>{
- const files={Pignatelli:'pignatelli',Fieschi:'fieschi',Dandolo:'dandolo',Cornaro:'cornaro','La Cerda':'la-cerda-antes-1376',Molina:'molina','Ivrea-Chalon':'condado-borgona-ivrea'};
+ const files={Pignatelli:'pignatelli',Fieschi:'fieschi',Dandolo:'dandolo',Cornaro:'cornaro','La Cerda':'la-cerda-antes-1376',Molina:'molina','Ivrea-Chalon':'chalon'};
  for(const [house,file]of Object.entries(files)){
   const arms=escudoDe(house);assert.equal(arms.imagen.archivo,`/escudos/${file}.svg`);assert(arms.en.blazon&&arms.en.note&&arms.imagen.en.modifications);
   const svg=fs.readFileSync(`public/escudos/${file}.svg`,'utf8');assert.match(svg,/viewBox=/);assert(!/<metadata|sodipodi:namedview|inkscape:perspective/.test(svg));
@@ -45,10 +45,10 @@ test('645: Ivrea-Chalon and Molina are houses of their own inside the Ivrea grou
  assert(GRUPOS_DINASTICOS_GENEALOGICOS.Ivrea.includes('Ivrea-Chalon')&&GRUPOS_DINASTICOS_GENEALOGICOS.Ivrea.includes('Molina'));
  for(const house of ['Ivrea-Chalon','Molina'])assert(HISTORIA_DINASTIAS[house].resumen&&HISTORIA_DINASTIAS[house].fuentes.every(url=>!/wikipedia/.test(url)));
  assert(!HISTORIA_DINASTIAS['Ivrea-Borgoña'].protagonistas.includes('OTON4BORG'));
- assert(!HISTORIA_DINASTIAS.Ivrea,'the merged 5.34 house keeps its redirect to Ivrea-Borgoña');
+ // 6.4.6: «Ivrea» returns as the trunk house; its page replaces the 5.34 redirect.
 });
 test('645: 79 day-precision records with explicit calendars extend the registry',()=>{
- assert.equal(KEY_EVENTS_645.length,79);assert.equal(HISTORICAL_EVENTS.length,293);assert.deepEqual(auditHistoricalDates(),[]);
+ assert.equal(KEY_EVENTS_645.length,79);assert.equal(HISTORICAL_EVENTS.filter(e=>e.seleccion!=='6.4.6').length,293);assert.deepEqual(auditHistoricalDates(),[]);
  assert(KEY_EVENTS_645.every(e=>e.inicio.precision==='dia'&&e.fuentes.every(s=>s.locator&&s.locatorEn)));
  const count=t=>KEY_EVENTS_645.filter(e=>e.tipo===t).length;
  assert.equal(count('nacimiento'),32);assert.equal(count('fallecimiento'),32);assert(count('matrimonio')>=3&&count('coronacion')>=2&&count('batalla')>=5&&count('tratado')>=4);

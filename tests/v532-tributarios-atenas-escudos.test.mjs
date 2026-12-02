@@ -46,7 +46,10 @@ test('la Prusia de la Orden, la Prusia ducal y Curlandia dependen de Polonia', (
   const king = mapAuthoritiesForPerson(person('SEGIS1JAG'), 1530, data, {includeDependencies: true});
   const prussia = king.find(e => e.territory === 'Prusia');
   assert.equal(prussia?.kind, 'fief');
-  assert.equal(prussia.color, colorAt(1530, 'Konigsberg'));
+  // 6.4.6: the king's personal map keeps the Polish fief tint; the common map
+  // shows Prussia's own colour with Polish pattern lines.
+  assert.equal(prussia.color, '#E3A6B5');
+  assert.equal(colorAt(1530, 'Konigsberg'), '#303C59');
 });
 
 test('la Bretaña angevina es un feudo de los reyes de Inglaterra entre 1166 y 1201', () => {

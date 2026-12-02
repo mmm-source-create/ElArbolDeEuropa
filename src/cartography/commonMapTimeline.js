@@ -3,7 +3,7 @@
 // and authority pattern) and its political label stay the same. The build
 // precomputes it once, so the atlas paints a year without recomputing the
 // mosaic, and the regression compares it cell by cell in readable terms.
-import {mosaicCellAuthorityKind, mosaicCellColors} from './mosaicAuthorityKind.js';
+import {mosaicCellAuthorityKind, mosaicCellColors, mosaicCellMarkColor} from './mosaicAuthorityKind.js';
 
 export const COMMON_MAP_SCHEMA = 1;
 
@@ -11,18 +11,19 @@ export const COMMON_MAP_SCHEMA = 1;
 export function cellPaint(id, layers) {
   const scopes = layers.flatMap(layer => (layer.scopes || []).filter(scope => scope.ids.includes(id)));
   const disputed = scopes.some(scope => /disput|ocupaci/i.test(scope.condition || ''));
-  return {colors: mosaicCellColors(id, layers), kind: mosaicCellAuthorityKind(id, layers, disputed)};
+  const mark = mosaicCellMarkColor(layers);
+  return {colors: mosaicCellColors(id, layers), kind: mosaicCellAuthorityKind(id, layers, disputed), ...(mark ? {mark} : {})};
 }
 
 const SEP = '\t';
 export function cellSignature(id, layers) {
-  const {colors, kind} = cellPaint(id, layers);
+  const {colors, kind, mark} = cellPaint(id, layers);
   const labels = [...new Set(layers.map(layer => layer.politicalLabel || layer.displayName || layer.name))];
-  return [kind, colors.join(','), labels.join(' / ')].join(SEP);
+  return [kind, colors.join(','), labels.join(' / '), ...(mark ? [mark] : [])].join(SEP);
 }
 export const readSignature = signature => {
-  const [kind, colors, label] = signature.split(SEP);
-  return {kind, colors: colors ? colors.split(',') : [], label};
+  const [kind, colors, label, mark] = signature.split(SEP);
+  return {kind, colors: colors ? colors.split(',') : [], label, ...(mark ? {mark} : {})};
 };
 
 // mosaicAt(year) must return the panorama mosaic of that year (europeMosaicAt).
@@ -87,8 +88,8 @@ const KIND = {sovereign: 'soberano', apanage: 'feudo o apanage', tributary: 'tri
   disputed: 'disputado u ocupado', physical: 'relieve', none: 'sin atribución'};
 export function describeSignature(signature) {
   if (!signature) return 'sin atribución';
-  const {kind, colors, label} = readSignature(signature);
-  return `«${label}» ${colors.join('+')} ${KIND[kind] || kind}`;
+  const {kind, colors, label, mark} = readSignature(signature);
+  return `«${label}» ${colors.join('+')} ${KIND[kind] || kind}${mark ? ` (trama ${mark})` : ''}`;
 }
 
 // Differences grouped so that one historical change reads as one line:

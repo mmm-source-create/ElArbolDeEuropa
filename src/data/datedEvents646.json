@@ -1,0 +1,5078 @@
+[
+  {
+    "id": "key646-death-mateo1lorena",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Mateo I de Lorena",
+      "en": "Death of Matthias I of Lorraine"
+    },
+    "personas": [
+      "MATEO1LORENA"
+    ],
+    "inicio": {
+      "valor": "1176-05-13",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Matthias I of Lorraine",
+        "url": "https://www.deutsche-biographie.de/sfz59059.html",
+        "locator": "Encabezamiento del artículo: «, † 13.5.1176, ⚰ Clairlieu.».",
+        "locatorEn": "Article heading: “, † 13.5.1176, ⚰ Clairlieu.”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MATEO1LORENA"
+    }
+  },
+  {
+    "id": "key646-death-beatriz1borgconde",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Beatriz I de Borgoña",
+      "en": "Death of Beatrice I of Burgundy"
+    },
+    "personas": [
+      "BEATRIZ1BORGCONDE"
+    ],
+    "inicio": {
+      "valor": "1184-11-15",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Hans Conrad Peyer · Beatrix von Burgund · Neue Deutsche Biographie 1 (1953)",
+        "url": "https://www.deutsche-biographie.de/pnd118654179.html",
+        "locator": "Encabezamiento del artículo: «, † 15.11.1184, begraben im Dom zu Speyer.».",
+        "locatorEn": "Article heading: “, † 15.11.1184, begraben im Dom zu Speyer.”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "BEATRIZ1BORGCONDE"
+    }
+  },
+  {
+    "id": "key646-birth-ezzelino3romano",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Ezzelino III da Romano",
+      "en": "Birth of Ezzelino III da Romano"
+    },
+    "personas": [
+      "EZZELINO3ROMANO"
+    ],
+    "inicio": {
+      "valor": "1194-04-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Ezzelino III da Romano",
+        "url": "https://www.treccani.it/enciclopedia/ezzelino-iii-da-romano_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «nacque il 25 aprile 1194».",
+        "locatorEn": "Article passage: “nacque il 25 aprile 1194”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "EZZELINO3ROMANO"
+    }
+  },
+  {
+    "id": "key646-birth-ludwig4thur",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Luis IV de Turingia",
+      "en": "Birth of Louis IV of Thuringia"
+    },
+    "personas": [
+      "LUDWIG4THUR"
+    ],
+    "inicio": {
+      "valor": "1200-10-28",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Louis IV of Thuringia",
+        "url": "https://www.deutsche-biographie.de/gnd118780751.html",
+        "locator": "Encabezamiento del artículo: «, * 28.10.1200, † 11.9.1227 Otranto, ⚰ Klo».",
+        "locatorEn": "Article heading: “, * 28.10.1200, † 11.9.1227 Otranto, ⚰ Klo”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUDWIG4THUR"
+    }
+  },
+  {
+    "id": "key646-birth-otto2bav",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Otón II de Baviera",
+      "en": "Birth of Otto II of Bavaria"
+    },
+    "personas": [
+      "OTTO2BAV"
+    ],
+    "inicio": {
+      "valor": "1206-04-07",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Otto II.",
+        "url": "https://www.deutsche-biographie.de/sfz74101.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, * 7.4.1206 Kelheim, † 29.11.1253 Lands».",
+        "locatorEn": "Article heading: “, * 7.4.1206 Kelheim, † 29.11.1253 Lands”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "OTTO2BAV"
+    }
+  },
+  {
+    "id": "key646-death-ludwig4thur",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Luis IV de Turingia",
+      "en": "Death of Louis IV of Thuringia"
+    },
+    "personas": [
+      "LUDWIG4THUR"
+    ],
+    "inicio": {
+      "valor": "1227-09-11",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Louis IV of Thuringia",
+        "url": "https://www.deutsche-biographie.de/gnd118780751.html",
+        "locator": "Encabezamiento del artículo: «, † 11.9.1227 Otranto, ⚰ Kloster Reinhard».",
+        "locatorEn": "Article heading: “, † 11.9.1227 Otranto, ⚰ Kloster Reinhard”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUDWIG4THUR"
+    }
+  },
+  {
+    "id": "key646-death-leop6bab",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Leopoldo VI de Babenberg",
+      "en": "Death of Leopold VI of Babenberg"
+    },
+    "personas": [
+      "LEOP6BAB"
+    ],
+    "inicio": {
+      "valor": "1230-07-28",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Leopoldo VI",
+        "url": "https://www.deutsche-biographie.de/sfz57435.html",
+        "locator": "Encabezamiento del artículo: «, † 28.7.1230 San Germano, ⚰ Kloster Lili».",
+        "locatorEn": "Article heading: “, † 28.7.1230 San Germano, ⚰ Kloster Lili”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LEOP6BAB"
+    }
+  },
+  {
+    "id": "key646-death-isabelhunsanta",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Isabel de Hungría",
+      "en": "Death of Elizabeth of Hungary"
+    },
+    "personas": [
+      "ISABELHUNSANTA"
+    ],
+    "inicio": {
+      "valor": "1231-11-17",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Elizabeth of Hungary",
+        "url": "https://www.deutsche-biographie.de/sfz69729.html",
+        "locator": "Encabezamiento del artículo: «, † 17.11.1231 Marburg/Lahn, ⚰ Elisabethki».",
+        "locatorEn": "Article heading: “, † 17.11.1231 Marburg/Lahn, ⚰ Elisabethki”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ISABELHUNSANTA"
+    }
+  },
+  {
+    "id": "key646-death-tomas1sab",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Tomás I de Saboya",
+      "en": "Death of Thomas I of Savoy"
+    },
+    "personas": [
+      "TOMAS1SAB"
+    ],
+    "inicio": {
+      "valor": "1233-03-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Tomás I de Saboya",
+        "url": "https://www.treccani.it/enciclopedia/tommaso-i-conte-di-savoia_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì infatti in Piemonte il 1° marzo 1233».",
+        "locatorEn": "Article passage: “morì infatti in Piemonte il 1° marzo 1233”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "TOMAS1SAB"
+    }
+  },
+  {
+    "id": "key646-birth-enrique13",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Enrique XIII de Baviera",
+      "en": "Birth of Henry XIII of Bavaria"
+    },
+    "personas": [
+      "ENRIQUE13"
+    ],
+    "inicio": {
+      "valor": "1235-11-19",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Heinrich XIII.",
+        "url": "https://www.deutsche-biographie.de/sfz70055.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, * 19.11.1235, † 3.2.1290 Burghausen/Salz».",
+        "locatorEn": "Article heading: “, * 19.11.1235, † 3.2.1290 Burghausen/Salz”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQUE13"
+    }
+  },
+  {
+    "id": "key646-death-fred2bab",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Federico II de Babenberg",
+      "en": "Death of Frederick II of Babenberg"
+    },
+    "personas": [
+      "FRED2BAB"
+    ],
+    "inicio": {
+      "valor": "1246-06-15",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Federico II el Batallador",
+        "url": "https://www.deutsche-biographie.de/sfz69833.html",
+        "locator": "Encabezamiento del artículo: «, † 15.6.1246, ⚰ Stift Heiligenkreuz.».",
+        "locatorEn": "Article heading: “, † 15.6.1246, ⚰ Stift Heiligenkreuz.”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRED2BAB"
+    }
+  },
+  {
+    "id": "key646-birth-conradinohoh",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Conradino de Hohenstaufen",
+      "en": "Birth of Conradin of Hohenstaufen"
+    },
+    "personas": [
+      "CONRADINOHOH"
+    ],
+    "inicio": {
+      "valor": "1252-03-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Federiciana · Corradino di Svevia",
+        "url": "https://www.treccani.it/enciclopedia/corradino-di-svevia_%28Federiciana%29/",
+        "locator": "Pasaje del artículo: «nacque il 25 marzo 1252».",
+        "locatorEn": "Article passage: “nacque il 25 marzo 1252”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CONRADINOHOH"
+    }
+  },
+  {
+    "id": "key646-death-otto2bav",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Otón II de Baviera",
+      "en": "Death of Otto II of Bavaria"
+    },
+    "personas": [
+      "OTTO2BAV"
+    ],
+    "inicio": {
+      "valor": "1253-11-29",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Otto II.",
+        "url": "https://www.deutsche-biographie.de/sfz74101.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, † 29.11.1253 Landshut, ⚰ Kloster Scheyer».",
+        "locatorEn": "Article heading: “, † 29.11.1253 Landshut, ⚰ Kloster Scheyer”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "OTTO2BAV"
+    }
+  },
+  {
+    "id": "key646-death-ezzelino3romano",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Ezzelino III da Romano",
+      "en": "Death of Ezzelino III da Romano"
+    },
+    "personas": [
+      "EZZELINO3ROMANO"
+    ],
+    "inicio": {
+      "valor": "1259-10-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Ezzelino III da Romano",
+        "url": "https://www.treccani.it/enciclopedia/ezzelino-iii-da-romano_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì, o si lasciò morire, qualche giorno più tardi, forse il 1° ottobre 1259».",
+        "locatorEn": "Article passage: “morì, o si lasciò morire, qualche giorno più tardi, forse il 1° ottobre 1259”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "EZZELINO3ROMANO"
+    }
+  },
+  {
+    "id": "key646-birth-oton3",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Otón III de Baviera",
+      "en": "Birth of Otto III of Bavaria"
+    },
+    "personas": [
+      "OTON3"
+    ],
+    "inicio": {
+      "valor": "1261-02-11",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Otto III.",
+        "url": "https://www.deutsche-biographie.de/sfz74103.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, * 11.2.1261, † 9.9.1312 Landshut, ⚰ Lan».",
+        "locatorEn": "Article heading: “, * 11.2.1261, † 9.9.1312 Landshut, ⚰ Lan”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "OTON3"
+    }
+  },
+  {
+    "id": "key646-death-otto3brand",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Otón III de Brandeburgo",
+      "en": "Death of Otto III of Brandenburg"
+    },
+    "personas": [
+      "OTTO3BRAND"
+    ],
+    "inicio": {
+      "valor": "1267-10-09",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Otto III., Markgraf von Brandenburg (NDB/ADB)",
+        "url": "https://www.deutsche-biographie.de/gnd138457794.html",
+        "locator": "Encabezamiento del artículo: «, † 9.10.1267 Brandenburg/Havel, ⚰ Straus».",
+        "locatorEn": "Article heading: “, † 9.10.1267 Brandenburg/Havel, ⚰ Straus”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "OTTO3BRAND"
+    }
+  },
+  {
+    "id": "key646-death-ranieri_zeno_doge",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Ranieri Zeno",
+      "en": "Death of Ranieri Zeno"
+    },
+    "personas": [
+      "RANIERI_ZENO_DOGE"
+    ],
+    "inicio": {
+      "valor": "1268-07-07",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 95 (2019) · Lorenzo Tiepolo",
+        "url": "https://www.treccani.it/enciclopedia/lorenzo-tiepolo_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì il 7 luglio 1268».",
+        "locatorEn": "Article passage: “morì il 7 luglio 1268”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "RANIERI_ZENO_DOGE"
+    }
+  },
+  {
+    "id": "key646-marriage-isabtir",
+    "seleccion": "6.4.6",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Isabel de Tirol y Alberto I de Habsburgo",
+      "en": "Marriage of Isabella of Tyrol and Albert I of Habsburg"
+    },
+    "personas": [
+      "ISABTIR",
+      "ALB1HAB"
+    ],
+    "inicio": {
+      "valor": "1274-11-20",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Isabel de Tirol",
+        "url": "https://www.deutsche-biographie.de/pnd119324660.html",
+        "locator": "Encabezamiento del artículo: «⚭ 20.11.1274 Albrecht ( † 1308) , dt. König».",
+        "locatorEn": "Article heading: “⚭ 20.11.1274 Albrecht ( † 1308) , dt. König”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ISABTIR"
+    }
+  },
+  {
+    "id": "key646-birth-castrucciocastracani",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Castruccio Castracani",
+      "en": "Birth of Castruccio Castracani"
+    },
+    "personas": [
+      "CASTRUCCIOCASTRACANI"
+    ],
+    "inicio": {
+      "valor": "1281-03-29",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Castruccio Castracani",
+        "url": "https://www.treccani.it/enciclopedia/castracani-degli-antelminelli-castruccio_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «nacque a Lucca il 29 marzo 1281».",
+        "locatorEn": "Article passage: “nacque a Lucca il 29 marzo 1281”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CASTRUCCIOCASTRACANI"
+    }
+  },
+  {
+    "id": "key646-death-enrique13",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Enrique XIII de Baviera",
+      "en": "Death of Henry XIII of Bavaria"
+    },
+    "personas": [
+      "ENRIQUE13"
+    ],
+    "inicio": {
+      "valor": "1290-02-03",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Heinrich XIII.",
+        "url": "https://www.deutsche-biographie.de/sfz70055.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, † 3.2.1290 Burghausen/Salzach, ⚰ Selig».",
+        "locatorEn": "Article heading: “, † 3.2.1290 Burghausen/Salzach, ⚰ Selig”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQUE13"
+    }
+  },
+  {
+    "id": "key646-death-otto4brand",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Otón IV de Brandeburgo",
+      "en": "Death of Otto IV of Brandenburg"
+    },
+    "personas": [
+      "OTTO4BRAND"
+    ],
+    "inicio": {
+      "valor": "1308-02-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Hermann, Markgraf von Brandenburg (NDB/ADB)",
+        "url": "https://www.deutsche-biographie.de/gnd138771421.html",
+        "locator": "Encabezamiento del artículo: «, † 1.2.1308 Lübz/Elde (Mecklenburg), ⚰».",
+        "locatorEn": "Article heading: “, † 1.2.1308 Lübz/Elde (Mecklenburg), ⚰”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "OTTO4BRAND"
+    }
+  },
+  {
+    "id": "key646-death-marino_zorzi_doge",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Marino Zorzi",
+      "en": "Death of Marino Zorzi"
+    },
+    "personas": [
+      "MARINO_ZORZI_DOGE"
+    ],
+    "inicio": {
+      "valor": "1312-07-03",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 100 (2020) · Marino Zorzi",
+        "url": "https://www.treccani.it/enciclopedia/marino-zorzi_res-5386bf31-54b7-11eb-aba9-00271042e8d9_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Morì il 3 luglio 1312».",
+        "locatorEn": "Article passage: “Morì il 3 luglio 1312”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MARINO_ZORZI_DOGE"
+    }
+  },
+  {
+    "id": "key646-death-oton3",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Otón III de Baviera",
+      "en": "Death of Otto III of Bavaria"
+    },
+    "personas": [
+      "OTON3"
+    ],
+    "inicio": {
+      "valor": "1312-09-09",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Otto III.",
+        "url": "https://www.deutsche-biographie.de/sfz74103.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, † 9.9.1312 Landshut, ⚰ Landshut, Klost».",
+        "locatorEn": "Article heading: “, † 9.9.1312 Landshut, ⚰ Landshut, Klost”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "OTON3"
+    }
+  },
+  {
+    "id": "key646-death-isabtir",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Isabel de Tirol",
+      "en": "Death of Isabella of Tyrol"
+    },
+    "personas": [
+      "ISABTIR"
+    ],
+    "inicio": {
+      "valor": "1313-10-28",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Isabel de Tirol",
+        "url": "https://www.deutsche-biographie.de/pnd119324660.html",
+        "locator": "Encabezamiento del artículo: «, † 28.10.1313, ⚰ Kloster Königsfelden bei».",
+        "locatorEn": "Article heading: “, † 28.10.1313, ⚰ Kloster Königsfelden bei”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ISABTIR"
+    }
+  },
+  {
+    "id": "key646-death-giovanni_soranzo_doge",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Giovanni Soranzo",
+      "en": "Death of Giovanni Soranzo"
+    },
+    "personas": [
+      "GIOVANNI_SORANZO_DOGE"
+    ],
+    "inicio": {
+      "valor": "1328-12-31",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 93 (2018) · Giovanni Soranzo",
+        "url": "https://www.treccani.it/enciclopedia/giovanni-soranzo_res-f10af8a2-2b8a-11e9-93e1-00271042e8d9_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì il 31 dicembre 1328».",
+        "locatorEn": "Article passage: “morì il 31 dicembre 1328”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GIOVANNI_SORANZO_DOGE"
+    }
+  },
+  {
+    "id": "key646-death-enriq15",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Enrique XV de Baviera",
+      "en": "Death of Henry XV of Bavaria"
+    },
+    "personas": [
+      "ENRIQ15"
+    ],
+    "inicio": {
+      "valor": "1333-06-18",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Heinrich XV.",
+        "url": "https://www.deutsche-biographie.de/sfz70056.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, † 18.6.1333 Natternberg bei Deggendorf,».",
+        "locatorEn": "Article heading: “, † 18.6.1333 Natternberg bei Deggendorf,”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ15"
+    }
+  },
+  {
+    "id": "key646-birth-alb1bav",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Alberto I de Baviera-Straubing",
+      "en": "Birth of Albert I of Bavaria-Straubing"
+    },
+    "personas": [
+      "ALB1BAV"
+    ],
+    "inicio": {
+      "valor": "1336-07-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Albrecht I.",
+        "url": "https://www.deutsche-biographie.de/sfz69312.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, * 25.7.1336 München, † 13.12.1404 Den H».",
+        "locatorEn": "Article heading: “, * 25.7.1336 München, † 13.12.1404 Den H”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ALB1BAV"
+    }
+  },
+  {
+    "id": "key646-death-federico2sic",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Federico II de Sicilia",
+      "en": "Death of Frederick III of Sicily"
+    },
+    "personas": [
+      "FEDERICO2SIC"
+    ],
+    "inicio": {
+      "valor": "1337-06-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani: Federico de Aragón, rey de Sicilia",
+        "url": "https://www.treccani.it/enciclopedia/federico-iii-d-aragona-re-di-sicilia_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Morì lungo il tragitto, passata Paternò, non lontano da Catania, il 25 giugno 1337».",
+        "locatorEn": "Article passage: “Morì lungo il tragitto, passata Paternò, non lontano da Catania, il 25 giugno 1337”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEDERICO2SIC"
+    }
+  },
+  {
+    "id": "key646-death-francesco_dandolo_doge",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Francesco Dandolo",
+      "en": "Death of Francesco Dandolo"
+    },
+    "personas": [
+      "FRANCESCO_DANDOLO_DOGE"
+    ],
+    "inicio": {
+      "valor": "1339-10-31",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 32 (1986) · Francesco Dandolo",
+        "url": "https://www.treccani.it/enciclopedia/francesco-dandolo_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì a Venezia il 31 ott. 1339».",
+        "locatorEn": "Article passage: “morì a Venezia il 31 ott. 1339”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRANCESCO_DANDOLO_DOGE"
+    }
+  },
+  {
+    "id": "key646-marriage-alb1bav",
+    "seleccion": "6.4.6",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Alberto I de Baviera-Straubing y Margarita de Brieg",
+      "en": "Marriage of Albert I of Bavaria-Straubing and Margaret of Brieg"
+    },
+    "personas": [
+      "ALB1BAV",
+      "MARGBRIEGBAV"
+    ],
+    "inicio": {
+      "valor": "1353-07-11",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Albrecht I.",
+        "url": "https://www.deutsche-biographie.de/sfz69312.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «⚭ 1) Passau 11.7.1353 Margarethe, T Herzog Ludwigs I. v. Brieg».",
+        "locatorEn": "Article heading: “⚭ 1) Passau 11.7.1353 Margarethe, T Herzog Ludwigs I. v. Brieg”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ALB1BAV"
+    }
+  },
+  {
+    "id": "key646-birth-francesco2carrara",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Francisco II da Carrara",
+      "en": "Birth of Francesco II da Carrara"
+    },
+    "personas": [
+      "FRANCESCO2CARRARA"
+    ],
+    "inicio": {
+      "valor": "1359-05-29",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Francesco II da Carrara",
+        "url": "https://www.treccani.it/enciclopedia/carrara-francesco-da-il-novello_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «nacque il 29 maggio 1359».",
+        "locatorEn": "Article passage: “nacque il 29 maggio 1359”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRANCESCO2CARRARA"
+    }
+  },
+  {
+    "id": "key646-birth-amedeo7sab",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Amadeo VII de Saboya",
+      "en": "Birth of Amadeus VII of Savoy"
+    },
+    "personas": [
+      "AMEDEO7SAB"
+    ],
+    "inicio": {
+      "valor": "1360-02-24",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Amadeo VII de Saboya",
+        "url": "https://www.treccani.it/enciclopedia/amedeo-vii-conte-di-savoia_(Enciclopedia-Italiana)/",
+        "locator": "Pasaje del artículo: «Nacque a Chambéry, il 24 febbraio 1360».",
+        "locatorEn": "Article passage: “Nacque a Chambéry, il 24 febbraio 1360”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "AMEDEO7SAB"
+    }
+  },
+  {
+    "id": "key646-death-lorenzo_celsi_doge",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Lorenzo Celsi",
+      "en": "Death of Lorenzo Celsi"
+    },
+    "personas": [
+      "LORENZO_CELSI_DOGE"
+    ],
+    "inicio": {
+      "valor": "1365-07-18",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 23 (1979) · Lorenzo Celsi",
+        "url": "https://www.treccani.it/enciclopedia/lorenzo-celsi_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Morì il 18 luglio 1365».",
+        "locatorEn": "Article passage: “Morì il 18 luglio 1365”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LORENZO_CELSI_DOGE"
+    }
+  },
+  {
+    "id": "key646-marriage-otto7bav",
+    "seleccion": "6.4.6",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Otón VII de Baviera y Catalina de Bohemia",
+      "en": "Marriage of Otto VII of Bavaria and Catherine of Bohemia"
+    },
+    "personas": [
+      "OTTO7BAV",
+      "CATBOHOTTO"
+    ],
+    "inicio": {
+      "valor": "1366-03-19",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Otto V. der Faule (NDB/ADB)",
+        "url": "https://www.deutsche-biographie.de/gnd124868878.html",
+        "locator": "Encabezamiento del artículo: «⚭ 19.3.1366 Katharina v. Luxemburg ( † 1395)».",
+        "locatorEn": "Article heading: “⚭ 19.3.1366 Katharina v. Luxemburg ( † 1395)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "OTTO7BAV"
+    }
+  },
+  {
+    "id": "key646-death-marco_corner_doge",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Marco Corner",
+      "en": "Death of Marco Corner"
+    },
+    "personas": [
+      "MARCO_CORNER_DOGE"
+    ],
+    "inicio": {
+      "valor": "1368-01-13",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 29 (1983) · Marco Corner",
+        "url": "https://www.treccani.it/enciclopedia/marco-corner_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì il 13 genn. 1368».",
+        "locatorEn": "Article passage: “morì il 13 genn. 1368”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MARCO_CORNER_DOGE"
+    }
+  },
+  {
+    "id": "key646-death-otto7bav",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Otón VII de Baviera",
+      "en": "Death of Otto VII of Bavaria"
+    },
+    "personas": [
+      "OTTO7BAV"
+    ],
+    "inicio": {
+      "valor": "1379-11-15",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Otto V. der Faule (NDB/ADB)",
+        "url": "https://www.deutsche-biographie.de/gnd124868878.html",
+        "locator": "Encabezamiento del artículo: «, † 15.11.1379 Schloß Wolfstein/Isar, ⚰ La».",
+        "locatorEn": "Article heading: “, † 15.11.1379 Schloß Wolfstein/Isar, ⚰ La”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "OTTO7BAV"
+    }
+  },
+  {
+    "id": "key646-birth-niccolo3este",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Nicolás III de Este",
+      "en": "Birth of Niccolò III d’Este"
+    },
+    "personas": [
+      "NICCOLO3ESTE"
+    ],
+    "inicio": {
+      "valor": "1383-11-09",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Niccolò III d’Este",
+        "url": "https://www.treccani.it/enciclopedia/niccolo-d-este_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «nacque in Ferrara il 9 nov. 1383».",
+        "locatorEn": "Article passage: “nacque in Ferrara il 9 nov. 1383”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NICCOLO3ESTE"
+    }
+  },
+  {
+    "id": "key646-death-amedeo7sab",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Amadeo VII de Saboya",
+      "en": "Death of Amadeus VII of Savoy"
+    },
+    "personas": [
+      "AMEDEO7SAB"
+    ],
+    "inicio": {
+      "valor": "1391-11-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Amadeo VII de Saboya",
+        "url": "https://www.treccani.it/enciclopedia/amedeo-vii-conte-di-savoia_(Enciclopedia-Italiana)/",
+        "locator": "Pasaje del artículo: «morì il 1° novembre 1391».",
+        "locatorEn": "Article passage: “morì il 1° novembre 1391”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "AMEDEO7SAB"
+    }
+  },
+  {
+    "id": "key646-death-alb1bav",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Alberto I de Baviera-Straubing",
+      "en": "Death of Albert I of Bavaria-Straubing"
+    },
+    "personas": [
+      "ALB1BAV"
+    ],
+    "inicio": {
+      "valor": "1404-12-13",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Albrecht I.",
+        "url": "https://www.deutsche-biographie.de/sfz69312.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, † 13.12.1404 Den Haag.».",
+        "locatorEn": "Article heading: “, † 13.12.1404 Den Haag.”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ALB1BAV"
+    }
+  },
+  {
+    "id": "key646-birth-leonelloeste",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Leonello de Este",
+      "en": "Birth of Leonello d’Este"
+    },
+    "personas": [
+      "LEONELLOESTE"
+    ],
+    "inicio": {
+      "valor": "1407-09-21",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Leonello d’Este",
+        "url": "https://www.treccani.it/enciclopedia/leonello-d-este_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Ferrara il 21 sett. 1407».",
+        "locatorEn": "Article passage: “Nacque a Ferrara il 21 sett. 1407”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LEONELLOESTE"
+    }
+  },
+  {
+    "id": "key646-death-jobstmor",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Jobst de Moravia",
+      "en": "Death of Jobst of Moravia"
+    },
+    "personas": [
+      "JOBSTMOR"
+    ],
+    "inicio": {
+      "valor": "1411-01-18",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Jost von Mähren (NDB/ADB)",
+        "url": "https://www.deutsche-biographie.de/gnd12930963X.html",
+        "locator": "Encabezamiento del artículo: «, † 18.1.1411 Spielberg bei Brünn.».",
+        "locatorEn": "Article heading: “, † 18.1.1411 Spielberg bei Brünn.”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOBSTMOR"
+    }
+  },
+  {
+    "id": "key646-birth-borsoeste",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Borso de Este",
+      "en": "Birth of Borso d’Este"
+    },
+    "personas": [
+      "BORSOESTE"
+    ],
+    "inicio": {
+      "valor": "1413-08-24",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Borso d’Este",
+        "url": "https://www.treccani.it/enciclopedia/borso-d-este-duca-di-modena-reggio-e-ferrara_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Ferrara il 24 ag. 1413».",
+        "locatorEn": "Article passage: “Nacque a Ferrara il 24 ag. 1413”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "BORSOESTE"
+    }
+  },
+  {
+    "id": "key646-birth-papa_sixto4",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Sixto IV",
+      "en": "Birth of Sixtus IV"
+    },
+    "personas": [
+      "PAPA_SIXTO4"
+    ],
+    "inicio": {
+      "valor": "1414-07-21",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Sisto IV",
+        "url": "https://www.treccani.it/enciclopedia/sisto-iv_(Enciclopedia-dei-Papi)/",
+        "locator": "Pasaje del artículo: «nacque a Celle in Liguria, in località Richetti, il 21 luglio 1414».",
+        "locatorEn": "Article passage: “nacque a Celle in Liguria, in località Richetti, il 21 luglio 1414”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_SIXTO4"
+    }
+  },
+  {
+    "id": "key646-birth-gugl8mon",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Guillermo VIII de Monferrato",
+      "en": "Birth of William VIII of Montferrat"
+    },
+    "personas": [
+      "GUGL8MON"
+    ],
+    "inicio": {
+      "valor": "1420-07-19",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Guillermo VIII de Monferrato",
+        "url": "https://www.treccani.it/enciclopedia/guglielmo-viii-marchese-di-monferrato_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «nacque il 19 luglio 1420».",
+        "locatorEn": "Article passage: “nacque il 19 luglio 1420”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GUGL8MON"
+    }
+  },
+  {
+    "id": "key646-death-carlos2lorena",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Carlos II de Lorena",
+      "en": "Death of Charles II of Lorraine"
+    },
+    "personas": [
+      "CARLOS2LORENA"
+    ],
+    "inicio": {
+      "valor": "1431-01-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Charles II of Lorraine",
+        "url": "https://www.deutsche-biographie.de/gnd13779150X.html",
+        "locator": "Encabezamiento del artículo: «, † 25.1.1431.».",
+        "locatorEn": "Article heading: “, † 25.1.1431.”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS2LORENA"
+    }
+  },
+  {
+    "id": "key646-birth-giovanni2bentiv",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Giovanni II Bentivoglio",
+      "en": "Birth of Giovanni II Bentivoglio"
+    },
+    "personas": [
+      "GIOVANNI2BENTIV"
+    ],
+    "inicio": {
+      "valor": "1443-02-15",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Giovanni II Bentivoglio",
+        "url": "https://www.treccani.it/enciclopedia/giovanni-bentivoglio_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque in Bologna il 15 febbr. 1443».",
+        "locatorEn": "Article passage: “Nacque in Bologna il 15 febbr. 1443”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GIOVANNI2BENTIV"
+    }
+  },
+  {
+    "id": "key646-death-leonelloeste",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Leonello de Este",
+      "en": "Death of Leonello d’Este"
+    },
+    "personas": [
+      "LEONELLOESTE"
+    ],
+    "inicio": {
+      "valor": "1450-10-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Leonello d’Este",
+        "url": "https://www.treccani.it/enciclopedia/leonello-d-este_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì infatti il 10 ott. 1450».",
+        "locatorEn": "Article passage: “morì infatti il 10 ott. 1450”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LEONELLOESTE"
+    }
+  },
+  {
+    "id": "key646-birth-pandolfopetrucci",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Pandolfo Petrucci",
+      "en": "Birth of Pandolfo Petrucci"
+    },
+    "personas": [
+      "PANDOLFOPETRUCCI"
+    ],
+    "inicio": {
+      "valor": "1452-02-14",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Pandolfo Petrucci",
+        "url": "https://www.treccani.it/enciclopedia/pandolfo-petrucci_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Siena il 14 febbraio 1452».",
+        "locatorEn": "Article passage: “Nacque a Siena il 14 febbraio 1452”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PANDOLFOPETRUCCI"
+    }
+  },
+  {
+    "id": "key646-death-agnesmain",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Agnese del Maino",
+      "en": "Death of Agnese del Maino"
+    },
+    "personas": [
+      "AGNESMAIN"
+    ],
+    "inicio": {
+      "valor": "1465-12-13",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Agnese del Maino",
+        "url": "https://www.treccani.it/enciclopedia/agnese-del-maino_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì il 13 dic. 1465».",
+        "locatorEn": "Article passage: “morì il 13 dic. 1465”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "AGNESMAIN"
+    }
+  },
+  {
+    "id": "key646-birth-carlos1sab",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Carlos I de Saboya",
+      "en": "Birth of Charles I of Savoy"
+    },
+    "personas": [
+      "CARLOS1SAB"
+    ],
+    "inicio": {
+      "valor": "1468-03-28",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Carlos I de Saboya",
+        "url": "https://www.treccani.it/enciclopedia/carlo-i-duca-di-savoia_(Enciclopedia-Italiana)/",
+        "locator": "Pasaje del artículo: «nacque a Carignano il 28 marzo 1468».",
+        "locatorEn": "Article passage: “nacque a Carignano il 28 marzo 1468”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS1SAB"
+    }
+  },
+  {
+    "id": "key646-birth-isabelgonzagaurbino",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Isabel Gonzaga",
+      "en": "Birth of Elisabetta Gonzaga"
+    },
+    "personas": [
+      "ISABELGONZAGAURBINO"
+    ],
+    "inicio": {
+      "valor": "1471-02-09",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Elisabetta Gonzaga",
+        "url": "https://www.treccani.it/enciclopedia/elisabetta-gonzaga-duchessa-di-urbino_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Mantova il 9 febbr. 1471».",
+        "locatorEn": "Article passage: “Nacque a Mantova il 9 febbr. 1471”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ISABELGONZAGAURBINO"
+    }
+  },
+  {
+    "id": "key646-death-borsoeste",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Borso de Este",
+      "en": "Death of Borso d’Este"
+    },
+    "personas": [
+      "BORSOESTE"
+    ],
+    "inicio": {
+      "valor": "1471-08-19",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Borso d’Este",
+        "url": "https://www.treccani.it/enciclopedia/borso-d-este-duca-di-modena-reggio-e-ferrara_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì a Ferrara, in Castelvecchio, il 19 ag. 1471».",
+        "locatorEn": "Article passage: “morì a Ferrara, in Castelvecchio, il 19 ag. 1471”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "BORSOESTE"
+    }
+  },
+  {
+    "id": "key646-birth-guidobaldomonte",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Guidobaldo da Montefeltro",
+      "en": "Birth of Guidobaldo da Montefeltro"
+    },
+    "personas": [
+      "GUIDOBALDOMONTE"
+    ],
+    "inicio": {
+      "valor": "1472-01-24",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Guidobaldo da Montefeltro",
+        "url": "https://www.treccani.it/enciclopedia/guidubaldo-da-montefeltro_(Enciclopedia-machiavelliana)/",
+        "locator": "Pasaje del artículo: «Nacque il 24 gennaio 1472».",
+        "locatorEn": "Article passage: “Nacque il 24 gennaio 1472”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GUIDOBALDOMONTE"
+    }
+  },
+  {
+    "id": "key646-birth-blancasfo",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Blanca María Sforza",
+      "en": "Birth of Bianca Maria Sforza"
+    },
+    "personas": [
+      "BLANCASFO"
+    ],
+    "inicio": {
+      "valor": "1472-04-05",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Blanca María Sforza, emperatriz",
+        "url": "https://www.treccani.it/enciclopedia/bianca-maria-sforza-imperatrice_(Enciclopedia-Italiana)/",
+        "locator": "Pasaje del artículo: «nacque il 5 aprile 1472».",
+        "locatorEn": "Article passage: “nacque il 5 aprile 1472”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "BLANCASFO"
+    }
+  },
+  {
+    "id": "key646-death-ludovico3gonzaga",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Ludovico III Gonzaga",
+      "en": "Death of Ludovico III Gonzaga"
+    },
+    "personas": [
+      "LUDOVICO3GONZAGA"
+    ],
+    "inicio": {
+      "valor": "1478-06-11",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Ludovico III Gonzaga",
+        "url": "https://www.treccani.it/enciclopedia/ludovico-iii-gonzaga-marchese-di-mantova_(Enciclopedia-Italiana)/",
+        "locator": "Pasaje del artículo: «morì l'11 giugno 1478».",
+        "locatorEn": "Article passage: “morì l'11 giugno 1478”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUDOVICO3GONZAGA"
+    }
+  },
+  {
+    "id": "key646-birth-baldassarecastiglione",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Baldassare Castiglione",
+      "en": "Birth of Baldassare Castiglione"
+    },
+    "personas": [
+      "BALDASSARECASTIGLIONE"
+    ],
+    "inicio": {
+      "valor": "1478-12-06",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Baldassarre Castiglione",
+        "url": "https://www.treccani.it/enciclopedia/baldassarre-castiglione_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque il 6 dic. 1478».",
+        "locatorEn": "Article passage: “Nacque il 6 dic. 1478”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "BALDASSARECASTIGLIONE"
+    }
+  },
+  {
+    "id": "key646-death-federico1gonzaga",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Federico I Gonzaga",
+      "en": "Death of Federico I Gonzaga"
+    },
+    "personas": [
+      "FEDERICO1GONZAGA"
+    ],
+    "inicio": {
+      "valor": "1484-07-14",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Federico I Gonzaga",
+        "url": "https://www.treccani.it/enciclopedia/federico-i-gonzaga-marchese-di-mantova_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì a Mantova il 14 luglio 1484».",
+        "locatorEn": "Article passage: “morì a Mantova il 14 luglio 1484”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEDERICO1GONZAGA"
+    }
+  },
+  {
+    "id": "key646-death-papa_sixto4",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Sixto IV",
+      "en": "Death of Sixtus IV"
+    },
+    "personas": [
+      "PAPA_SIXTO4"
+    ],
+    "inicio": {
+      "valor": "1484-08-12",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Sisto IV",
+        "url": "https://www.treccani.it/enciclopedia/sisto-iv_(Enciclopedia-dei-Papi)/",
+        "locator": "Pasaje del artículo: «morì il 12 agosto 1484».",
+        "locatorEn": "Article passage: “morì il 12 agosto 1484”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_SIXTO4"
+    }
+  },
+  {
+    "id": "key646-birth-astorre3manfredi",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Astorre III Manfredi",
+      "en": "Birth of Astorre III Manfredi"
+    },
+    "personas": [
+      "ASTORRE3MANFREDI"
+    ],
+    "inicio": {
+      "valor": "1485-06-20",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Astorre III Manfredi",
+        "url": "https://www.treccani.it/enciclopedia/astorgio-manfredi_res-787d2cd3-394c-11dd-904a-0016357eee51_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «nacque a Faenza il 20 giugno 1485».",
+        "locatorEn": "Article passage: “nacque a Faenza il 20 giugno 1485”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ASTORRE3MANFREDI"
+    }
+  },
+  {
+    "id": "key646-death-charlottecyprus",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Carlota de Chipre",
+      "en": "Death of Charlotte of Cyprus"
+    },
+    "personas": [
+      "CHARLOTTECYPRUS"
+    ],
+    "inicio": {
+      "valor": "1487-07-16",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani · Charlotte, Queen of Cyprus",
+        "url": "https://www.treccani.it/enciclopedia/carlotta-di-lusignano-regina-di-cipro_(Dizionario-Biografico)",
+        "locator": "Pasaje del artículo: «morì il 16 luglio 1487».",
+        "locatorEn": "Article passage: “morì il 16 luglio 1487”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CHARLOTTECYPRUS"
+    }
+  },
+  {
+    "id": "key646-birth-antoniolorena",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Antonio de Lorena",
+      "en": "Birth of Antoine of Lorraine"
+    },
+    "personas": [
+      "ANTONIOLORENA"
+    ],
+    "inicio": {
+      "valor": "1489-06-04",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Antoine of Lorraine",
+        "url": "https://www.deutsche-biographie.de/gnd101100655.html",
+        "locator": "Encabezamiento del artículo: «, * 4.6.1489 Bar-le-Duc, † 14.6.1544 Bar».",
+        "locatorEn": "Article heading: “, * 4.6.1489 Bar-le-Duc, † 14.6.1544 Bar”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANTONIOLORENA"
+    }
+  },
+  {
+    "id": "key646-death-carlos1sab",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Carlos I de Saboya",
+      "en": "Death of Charles I of Savoy"
+    },
+    "personas": [
+      "CARLOS1SAB"
+    ],
+    "inicio": {
+      "valor": "1490-03-14",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Carlos I de Saboya",
+        "url": "https://www.treccani.it/enciclopedia/carlo-i-duca-di-savoia_(Enciclopedia-Italiana)/",
+        "locator": "Pasaje del artículo: «Morì improvvisamente, e si credette di veleno, il 14 marzo 1490».",
+        "locatorEn": "Article passage: “Morì improvvisamente, e si credette di veleno, il 14 marzo 1490”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS1SAB"
+    }
+  },
+  {
+    "id": "key646-birth-leonorgonzagaurbino",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Leonor Gonzaga",
+      "en": "Birth of Eleonora Gonzaga"
+    },
+    "personas": [
+      "LEONORGONZAGAURBINO"
+    ],
+    "inicio": {
+      "valor": "1493-12-31",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Eleonora Gonzaga",
+        "url": "https://www.treccani.it/enciclopedia/eleonora-gonzaga-duchessa-di-urbino_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Mantova il 31 dic. 1493».",
+        "locatorEn": "Article passage: “Nacque a Mantova il 31 dic. 1493”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LEONORGONZAGAURBINO"
+    }
+  },
+  {
+    "id": "key646-birth-micheleantoniosal",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Miguel Antonio de Saluzzo",
+      "en": "Birth of Michele Antonio of Saluzzo"
+    },
+    "personas": [
+      "MICHELEANTONIOSAL"
+    ],
+    "inicio": {
+      "valor": "1495-03-26",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Miguel Antonio de Saluzzo",
+        "url": "https://www.treccani.it/enciclopedia/michele-antonio-saluzzo_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «nacque a Saluzzo il 26 marzo 1495».",
+        "locatorEn": "Article passage: “nacque a Saluzzo il 26 marzo 1495”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MICHELEANTONIOSAL"
+    }
+  },
+  {
+    "id": "key646-death-leonhardgorizia",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Leonardo de Gorizia",
+      "en": "Death of Leonhard of Gorizia"
+    },
+    "personas": [
+      "LEONHARDGORIZIA"
+    ],
+    "inicio": {
+      "valor": "1500-04-12",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Leonhard of Gorizia",
+        "url": "https://www.deutsche-biographie.de/gnd122741722.html",
+        "locator": "Encabezamiento del artículo: «, † 12.4.1500 Lienz.».",
+        "locatorEn": "Article heading: “, † 12.4.1500 Lienz.”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LEONHARDGORIZIA"
+    }
+  },
+  {
+    "id": "key646-birth-ferrantegonzaga",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Ferrante Gonzaga",
+      "en": "Birth of Ferrante Gonzaga"
+    },
+    "personas": [
+      "FERRANTEGONZAGA"
+    ],
+    "inicio": {
+      "valor": "1507-01-28",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Ferrante Gonzaga",
+        "url": "https://www.treccani.it/enciclopedia/ferrante-gonzaga_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Mantova il 28 genn. 1507».",
+        "locatorEn": "Article passage: “Nacque a Mantova il 28 genn. 1507”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FERRANTEGONZAGA"
+    }
+  },
+  {
+    "id": "key646-death-guidobaldomonte",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Guidobaldo da Montefeltro",
+      "en": "Death of Guidobaldo da Montefeltro"
+    },
+    "personas": [
+      "GUIDOBALDOMONTE"
+    ],
+    "inicio": {
+      "valor": "1508-04-11",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Guidobaldo da Montefeltro",
+        "url": "https://www.treccani.it/enciclopedia/guidubaldo-da-montefeltro_(Enciclopedia-machiavelliana)/",
+        "locator": "Pasaje del artículo: «morì l’11 aprile 1508».",
+        "locatorEn": "Article passage: “morì l’11 aprile 1508”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GUIDOBALDOMONTE"
+    }
+  },
+  {
+    "id": "key646-birth-margpaleo",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Margarita Paleólogo",
+      "en": "Birth of Margaret Palaiologina"
+    },
+    "personas": [
+      "MARGPALEO"
+    ],
+    "inicio": {
+      "valor": "1510-08-11",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Margarita Paleólogo",
+        "url": "https://www.treccani.it/enciclopedia/margherita-paleologo-duchessa-di-mantova-e-marchesa-del-monferrato_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque l’11 ag. 1510».",
+        "locatorEn": "Article passage: “Nacque l’11 ag. 1510”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MARGPALEO"
+    }
+  },
+  {
+    "id": "key646-death-blancasfo",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Blanca María Sforza",
+      "en": "Death of Bianca Maria Sforza"
+    },
+    "personas": [
+      "BLANCASFO"
+    ],
+    "inicio": {
+      "valor": "1510-12-31",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Blanca María Sforza, emperatriz",
+        "url": "https://www.treccani.it/enciclopedia/bianca-maria-sforza-imperatrice_(Enciclopedia-Italiana)/",
+        "locator": "Pasaje del artículo: «Morì a Innsbruck il 31 dicembre 1510».",
+        "locatorEn": "Article passage: “Morì a Innsbruck il 31 dicembre 1510”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "BLANCASFO"
+    }
+  },
+  {
+    "id": "key646-death-pandolfopetrucci",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Pandolfo Petrucci",
+      "en": "Death of Pandolfo Petrucci"
+    },
+    "personas": [
+      "PANDOLFOPETRUCCI"
+    ],
+    "inicio": {
+      "valor": "1512-05-21",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Pandolfo Petrucci",
+        "url": "https://www.treccani.it/enciclopedia/pandolfo-petrucci_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Morì a San Quirico d’Orcia, di ritorno dai Bagni di San Filippo dove si era recato per curare l’asma, il 21 maggio 1512».",
+        "locatorEn": "Article passage: “Morì a San Quirico d’Orcia, di ritorno dai Bagni di San Filippo dove si era recato per curare l’asma, il 21 maggio 1512”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PANDOLFOPETRUCCI"
+    }
+  },
+  {
+    "id": "key646-birth-leonardo_dona_doge",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Leonardo Donà",
+      "en": "Birth of Leonardo Donà"
+    },
+    "personas": [
+      "LEONARDO_DONA_DOGE"
+    ],
+    "inicio": {
+      "valor": "1536-02-12",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 40 (1991) · Leonardo Donà",
+        "url": "https://www.treccani.it/enciclopedia/leonardo-dona_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «nacque a Venezia il 12 febbr. 1536».",
+        "locatorEn": "Article passage: “nacque a Venezia il 12 febbr. 1536”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LEONARDO_DONA_DOGE"
+    }
+  },
+  {
+    "id": "key646-death-margfoixsal",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Margarita de Foix-Candale",
+      "en": "Death of Margaret of Foix-Candale"
+    },
+    "personas": [
+      "MARGFOIXSAL"
+    ],
+    "inicio": {
+      "valor": "1536-12-09",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Margarita de Foix-Candale",
+        "url": "https://www.treccani.it/enciclopedia/foix-de-candale-marguerite-de_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì a Castres il 9 dic. 1536».",
+        "locatorEn": "Article passage: “morì a Castres il 9 dic. 1536”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MARGFOIXSAL"
+    }
+  },
+  {
+    "id": "key646-birth-nicolo_dona_doge",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Nicolò Donà",
+      "en": "Birth of Nicolò Donà"
+    },
+    "personas": [
+      "NICOLO_DONA_DOGE"
+    ],
+    "inicio": {
+      "valor": "1539-01-28",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 40 (1991) · Nicolò Donà",
+        "url": "https://www.treccani.it/enciclopedia/nicolo-dona_res-8834691a-87ec-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «nacque a Venezia il 28 genn. 1539».",
+        "locatorEn": "Article passage: “nacque a Venezia il 28 genn. 1539”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NICOLO_DONA_DOGE"
+    }
+  },
+  {
+    "id": "key646-death-annibale2bentiv",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Annibale II Bentivoglio",
+      "en": "Death of Annibale II Bentivoglio"
+    },
+    "personas": [
+      "ANNIBALE2BENTIV"
+    ],
+    "inicio": {
+      "valor": "1540-06-24",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Annibale II Bentivoglio",
+        "url": "https://www.treccani.it/enciclopedia/annibale-bentivoglio_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì il 24 giugno 1540».",
+        "locatorEn": "Article passage: “morì il 24 giugno 1540”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANNIBALE2BENTIV"
+    }
+  },
+  {
+    "id": "key646-birth-claudiolandi",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Claudio Landi",
+      "en": "Birth of Claudio Landi"
+    },
+    "personas": [
+      "CLAUDIOLANDI"
+    ],
+    "inicio": {
+      "valor": "1543-08-13",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Claudio Landi",
+        "url": "https://www.treccani.it/enciclopedia/claudio-landi_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Piacenza il 13 ag. 1543».",
+        "locatorEn": "Article passage: “Nacque a Piacenza il 13 ag. 1543”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CLAUDIOLANDI"
+    }
+  },
+  {
+    "id": "key646-death-magnus1sajlau",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Magnus I de Sajonia-Lauenburgo",
+      "en": "Death of Magnus I of Saxe-Lauenburg"
+    },
+    "personas": [
+      "MAGNUS1SAJLAU"
+    ],
+    "inicio": {
+      "valor": "1543-09-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Magnus I., Herzog von Sachsen-Lauenburg",
+        "url": "https://www.deutsche-biographie.de/sfz55639.html",
+        "locator": "Encabezamiento del artículo: «, † 1.9.1543 Ratzeburg.».",
+        "locatorEn": "Article heading: “, † 1.9.1543 Ratzeburg.”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MAGNUS1SAJLAU"
+    }
+  },
+  {
+    "id": "key646-death-antoniolorena",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Antonio de Lorena",
+      "en": "Death of Antoine of Lorraine"
+    },
+    "personas": [
+      "ANTONIOLORENA"
+    ],
+    "inicio": {
+      "valor": "1544-06-14",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Antoine of Lorraine",
+        "url": "https://www.deutsche-biographie.de/gnd101100655.html",
+        "locator": "Encabezamiento del artículo: «, † 14.6.1544 Bar-le-Duc.».",
+        "locatorEn": "Article heading: “, † 14.6.1544 Bar-le-Duc.”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANTONIOLORENA"
+    }
+  },
+  {
+    "id": "key646-birth-alejfarnesio",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Alejandro Farnesio",
+      "en": "Birth of Alexander Farnese"
+    },
+    "personas": [
+      "ALEJFARNESIO"
+    ],
+    "inicio": {
+      "valor": "1545-08-27",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Léon van der Essen · Alessandro Farnese, duca di Parma",
+        "url": "https://www.treccani.it/enciclopedia/alessandro-farnese-duca-di-parma-piacenza-e-castro_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque il 27 agosto 1545».",
+        "locatorEn": "Article passage: “Nacque il 27 agosto 1545”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ALEJFARNESIO"
+    }
+  },
+  {
+    "id": "key646-birth-antonio_priuli_doge",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Antonio Priuli",
+      "en": "Birth of Antonio Priuli"
+    },
+    "personas": [
+      "ANTONIO_PRIULI_DOGE"
+    ],
+    "inicio": {
+      "valor": "1548-05-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 85 (2016) · Antonio Priuli",
+        "url": "https://www.treccani.it/enciclopedia/antonio-priuli_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Venezia il 10 maggio 1548».",
+        "locatorEn": "Article passage: “Nacque a Venezia il 10 maggio 1548”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANTONIO_PRIULI_DOGE"
+    }
+  },
+  {
+    "id": "key646-death-leonorgonzagaurbino",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Leonor Gonzaga",
+      "en": "Death of Eleonora Gonzaga"
+    },
+    "personas": [
+      "LEONORGONZAGAURBINO"
+    ],
+    "inicio": {
+      "valor": "1550-02-13",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Eleonora Gonzaga",
+        "url": "https://www.treccani.it/enciclopedia/eleonora-gonzaga-duchessa-di-urbino_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì a Urbino il 13 febbr. 1550».",
+        "locatorEn": "Article passage: “morì a Urbino il 13 febbr. 1550”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LEONORGONZAGAURBINO"
+    }
+  },
+  {
+    "id": "key646-birth-giovanni_corner_i_doge",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Giovanni I Corner",
+      "en": "Birth of Giovanni I Corner"
+    },
+    "personas": [
+      "GIOVANNI_CORNER_I_DOGE"
+    ],
+    "inicio": {
+      "valor": "1551-11-11",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 29 (1983) · Giovanni I Corner",
+        "url": "https://www.treccani.it/enciclopedia/giovanni-corner_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «nacque a Venezia l'11 nov. 1551».",
+        "locatorEn": "Article passage: “nacque a Venezia l'11 nov. 1551”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GIOVANNI_CORNER_I_DOGE"
+    }
+  },
+  {
+    "id": "key646-birth-nicolo_contarini_doge",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Nicolò Contarini",
+      "en": "Birth of Nicolò Contarini"
+    },
+    "personas": [
+      "NICOLO_CONTARINI_DOGE"
+    ],
+    "inicio": {
+      "valor": "1553-09-26",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 28 (1983) · Nicolò Contarini",
+        "url": "https://www.treccani.it/enciclopedia/nicolo-contarini_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Venezia il 26 sett. 1553».",
+        "locatorEn": "Article passage: “Nacque a Venezia il 26 sett. 1553”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NICOLO_CONTARINI_DOGE"
+    }
+  },
+  {
+    "id": "key646-birth-francesco_contarini_doge",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Francesco Contarini",
+      "en": "Birth of Francesco Contarini"
+    },
+    "personas": [
+      "FRANCESCO_CONTARINI_DOGE"
+    ],
+    "inicio": {
+      "valor": "1554-10-07",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 28 (1983) · Francesco Contarini",
+        "url": "https://www.treccani.it/enciclopedia/francesco-contarini_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Venezia il 7 ott. 1554».",
+        "locatorEn": "Article passage: “Nacque a Venezia il 7 ott. 1554”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRANCESCO_CONTARINI_DOGE"
+    }
+  },
+  {
+    "id": "key646-death-ferrantegonzaga",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Ferrante Gonzaga",
+      "en": "Death of Ferrante Gonzaga"
+    },
+    "personas": [
+      "FERRANTEGONZAGA"
+    ],
+    "inicio": {
+      "valor": "1557-11-16",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Ferrante Gonzaga",
+        "url": "https://www.treccani.it/enciclopedia/ferrante-gonzaga_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì il 16 nov. 1557».",
+        "locatorEn": "Article passage: “morì il 16 nov. 1557”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FERRANTEGONZAGA"
+    }
+  },
+  {
+    "id": "key646-death-gotzberlichingen",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Götz von Berlichingen",
+      "en": "Death of Götz von Berlichingen"
+    },
+    "personas": [
+      "GOTZBERLICHINGEN"
+    ],
+    "inicio": {
+      "valor": "1562-07-23",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Götz von Berlichingen",
+        "url": "https://www.deutsche-biographie.de/sfz3943.html",
+        "locator": "Encabezamiento del artículo: «, † 23.7.1562 Schloß Hornberg. (evangelis».",
+        "locatorEn": "Article heading: “, † 23.7.1562 Schloß Hornberg. (evangelis”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GOTZBERLICHINGEN"
+    }
+  },
+  {
+    "id": "key646-birth-francesco_erizzo_doge",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Francesco Erizzo",
+      "en": "Birth of Francesco Erizzo"
+    },
+    "personas": [
+      "FRANCESCO_ERIZZO_DOGE"
+    ],
+    "inicio": {
+      "valor": "1566-02-28",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 43 (1993) · Francesco Erizzo",
+        "url": "https://www.treccani.it/enciclopedia/francesco-erizzo_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Venezia il 28 febbr. 1566».",
+        "locatorEn": "Article passage: “Nacque a Venezia il 28 febbr. 1566”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRANCESCO_ERIZZO_DOGE"
+    }
+  },
+  {
+    "id": "key646-death-margpaleo",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Margarita Paleólogo",
+      "en": "Death of Margaret Palaiologina"
+    },
+    "personas": [
+      "MARGPALEO"
+    ],
+    "inicio": {
+      "valor": "1566-12-28",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Margarita Paleólogo",
+        "url": "https://www.treccani.it/enciclopedia/margherita-paleologo-duchessa-di-mantova-e-marchesa-del-monferrato_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì a Casale il 28 dic. 1566».",
+        "locatorEn": "Article passage: “morì a Casale il 28 dic. 1566”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MARGPALEO"
+    }
+  },
+  {
+    "id": "key646-birth-catalinamicaelaesp",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Catalina Micaela de España",
+      "en": "Birth of Catalina Micaela of Spain"
+    },
+    "personas": [
+      "CATALINAMICAELAESP"
+    ],
+    "inicio": {
+      "valor": "1567-10-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Catalina de Habsburgo",
+        "url": "https://www.treccani.it/enciclopedia/caterina-d-asburgo-duchessa-di-savoia_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Madrid il 10 ott. 1567».",
+        "locatorEn": "Article passage: “Nacque a Madrid il 10 ott. 1567”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CATALINAMICAELAESP"
+    }
+  },
+  {
+    "id": "key646-birth-francesco_molin_doge",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Francesco Molin",
+      "en": "Birth of Francesco Molin"
+    },
+    "personas": [
+      "FRANCESCO_MOLIN_DOGE"
+    ],
+    "inicio": {
+      "valor": "1575-04-21",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 75 (2011) · Francesco Molin",
+        "url": "https://www.treccani.it/enciclopedia/francesco-molin_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Venezia il 21 apr. 1575».",
+        "locatorEn": "Article passage: “Nacque a Venezia il 21 apr. 1575”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRANCESCO_MOLIN_DOGE"
+    }
+  },
+  {
+    "id": "key646-birth-carlos1gonzaganevers",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Carlos I Gonzaga",
+      "en": "Birth of Charles I Gonzaga"
+    },
+    "personas": [
+      "CARLOS1GONZAGANEVERS"
+    ],
+    "inicio": {
+      "valor": "1580-05-06",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Charles I Gonzaga",
+        "url": "https://www.treccani.it/enciclopedia/carlo-i-gonzaga-nevers-duca-di-mantova-e-del-monferrato_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Parigi il 6 maggio 1580».",
+        "locatorEn": "Article passage: “Nacque a Parigi il 6 maggio 1580”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS1GONZAGANEVERS"
+    }
+  },
+  {
+    "id": "key646-birth-frederickhenryorange",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Federico Enrique de Orange",
+      "en": "Birth of Frederick Henry, Prince of Orange"
+    },
+    "personas": [
+      "FREDERICKHENRYORANGE"
+    ],
+    "inicio": {
+      "valor": "1584-01-29",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Federico Enrico, principe di Orange-Nassau",
+        "url": "https://www.treccani.it/enciclopedia/federico-enrico-principe-di-orange-nassau-terzo-statolder-dei-paesi-bassi-settentrionali_(Enciclopedia-Italiana)",
+        "locator": "Pasaje del artículo: «Nacque a Delft il 29 gennaio 1584».",
+        "locatorEn": "Article passage: “Nacque a Delft il 29 gennaio 1584”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FREDERICKHENRYORANGE"
+    }
+  },
+  {
+    "id": "key646-birth-domenico_contarini_doge",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Domenico II Contarini",
+      "en": "Birth of Domenico II Contarini"
+    },
+    "personas": [
+      "DOMENICO_CONTARINI_DOGE"
+    ],
+    "inicio": {
+      "valor": "1585-01-28",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 28 (1983) · Domenico II Contarini",
+        "url": "https://www.treccani.it/enciclopedia/domenico-contarini_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «nacque a Venezia il 28 genn. 1585».",
+        "locatorEn": "Article passage: “nacque a Venezia il 28 genn. 1585”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "DOMENICO_CONTARINI_DOGE"
+    }
+  },
+  {
+    "id": "key646-birth-bertuccio_valier_doge",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Bertuccio Valier",
+      "en": "Birth of Bertuccio Valier"
+    },
+    "personas": [
+      "BERTUCCIO_VALIER_DOGE"
+    ],
+    "inicio": {
+      "valor": "1596-07-01",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 98 (2020) · Bertuccio Valier",
+        "url": "https://www.treccani.it/enciclopedia/bertuccio-valier_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque il 1° luglio 1596».",
+        "locatorEn": "Article passage: “Nacque il 1° luglio 1596”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "BERTUCCIO_VALIER_DOGE"
+    }
+  },
+  {
+    "id": "key646-birth-tomasfranciscosab",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Tomás Francisco de Saboya-Carignano",
+      "en": "Birth of Thomas Francis of Savoy-Carignano"
+    },
+    "personas": [
+      "TOMASFRANCISCOSAB"
+    ],
+    "inicio": {
+      "valor": "1596-12-21",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Tomás Francisco de Carignano",
+        "url": "https://www.treccani.it/enciclopedia/savoia-carignano-tommaso-francesco_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Torino il 21 dicembre 1596».",
+        "locatorEn": "Article passage: “Nacque a Torino il 21 dicembre 1596”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "TOMASFRANCISCOSAB"
+    }
+  },
+  {
+    "id": "key646-death-catalinamicaelaesp",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Catalina Micaela de España",
+      "en": "Death of Catalina Micaela of Spain"
+    },
+    "personas": [
+      "CATALINAMICAELAESP"
+    ],
+    "inicio": {
+      "valor": "1597-11-07",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Catalina de Habsburgo",
+        "url": "https://www.treccani.it/enciclopedia/caterina-d-asburgo-duchessa-di-savoia_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Morì il 7 nov. 1597».",
+        "locatorEn": "Article passage: “Morì il 7 nov. 1597”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CATALINAMICAELAESP"
+    }
+  },
+  {
+    "id": "key646-birth-carlos4lorena",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Carlos IV de Lorena",
+      "en": "Birth of Charles IV of Lorraine"
+    },
+    "personas": [
+      "CARLOS4LORENA"
+    ],
+    "inicio": {
+      "valor": "1604-04-05",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Charles IV of Lorraine",
+        "url": "https://www.deutsche-biographie.de/gnd118857673.html",
+        "locator": "Encabezamiento del artículo: «, * 5.4.1604, † 18.9.1675 Allenbach bei».",
+        "locatorEn": "Article heading: “, * 5.4.1604, † 18.9.1675 Allenbach bei”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS4LORENA"
+    }
+  },
+  {
+    "id": "key646-birth-cristinafra",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Cristina de Francia",
+      "en": "Birth of Christine of France"
+    },
+    "personas": [
+      "CRISTINAFRA"
+    ],
+    "inicio": {
+      "valor": "1606-02-10",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Cristina de Francia",
+        "url": "https://www.treccani.it/enciclopedia/cristina-di-francia-duchessa-di-savoia_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Parigi il 10 febbr. 1606».",
+        "locatorEn": "Article passage: “Nacque a Parigi il 10 febbr. 1606”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CRISTINAFRA"
+    }
+  },
+  {
+    "id": "key646-birth-nicolo_sagredo_doge",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Nicolò Sagredo",
+      "en": "Birth of Nicolò Sagredo"
+    },
+    "personas": [
+      "NICOLO_SAGREDO_DOGE"
+    ],
+    "inicio": {
+      "valor": "1606-12-18",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 89 (2017) · Nicolò Sagredo",
+        "url": "https://www.treccani.it/enciclopedia/nicolo-sagredo_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque il 18 dicembre 1606».",
+        "locatorEn": "Article passage: “Nacque il 18 dicembre 1606”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NICOLO_SAGREDO_DOGE"
+    }
+  },
+  {
+    "id": "key646-birth-nicolasfranlorena",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Nicolás Francisco de Lorena",
+      "en": "Birth of Nicholas Francis of Lorraine"
+    },
+    "personas": [
+      "NICOLASFRANLORENA"
+    ],
+    "inicio": {
+      "valor": "1609-12-06",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Nicholas Francis of Lorraine",
+        "url": "https://www.deutsche-biographie.de/gnd138244995.html",
+        "locator": "Encabezamiento del artículo: «, * 6.12.1609, † 27.1.1670 Nancy.».",
+        "locatorEn": "Article heading: “, * 6.12.1609, † 27.1.1670 Nancy.”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NICOLASFRANLORENA"
+    }
+  },
+  {
+    "id": "key646-birth-margaritamedicifarn",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Margarita de Médici",
+      "en": "Birth of Margherita de’ Medici"
+    },
+    "personas": [
+      "MARGARITAMEDICIFARN"
+    ],
+    "inicio": {
+      "valor": "1612-05-31",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Margherita de’ Medici, duquesa de Parma",
+        "url": "https://www.treccani.it/enciclopedia/margherita-de-medici-duchessa-di-parma-e-piacenza_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Firenze il 31 maggio 1612».",
+        "locatorEn": "Article passage: “Nacque a Firenze il 31 maggio 1612”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MARGARITAMEDICIFARN"
+    }
+  },
+  {
+    "id": "key646-marriage-cristinafra",
+    "seleccion": "6.4.6",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Cristina de Francia y Víctor Amadeo I de Saboya",
+      "en": "Marriage of Christine of France and Victor Amadeus I of Savoy"
+    },
+    "personas": [
+      "CRISTINAFRA",
+      "VICTORAMADEO1SAB"
+    ],
+    "inicio": {
+      "valor": "1619-02-10",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Cristina de Francia",
+        "url": "https://www.treccani.it/enciclopedia/cristina-di-francia-duchessa-di-savoia_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Il matrimonio fu celebrato poi privatamente il 10 febbr. 1619, al Louvre».",
+        "locatorEn": "Article passage: “Il matrimonio fu celebrato poi privatamente il 10 febbr. 1619, al Louvre”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CRISTINAFRA"
+    }
+  },
+  {
+    "id": "key646-birth-francesco_morosini_doge",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Francesco Morosini",
+      "en": "Birth of Francesco Morosini"
+    },
+    "personas": [
+      "FRANCESCO_MOROSINI_DOGE"
+    ],
+    "inicio": {
+      "valor": "1619-02-26",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 77 (2012) · Francesco Morosini",
+        "url": "https://www.treccani.it/enciclopedia/francesco-morosini_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Venezia il 26 febbraio 1619».",
+        "locatorEn": "Article passage: “Nacque a Venezia il 26 febbraio 1619”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRANCESCO_MOROSINI_DOGE"
+    }
+  },
+  {
+    "id": "key646-death-alberico1cybo",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Alberico I Cybo-Malaspina",
+      "en": "Death of Alberico I Cybo-Malaspina"
+    },
+    "personas": [
+      "ALBERICO1CYBO"
+    ],
+    "inicio": {
+      "valor": "1623-01-18",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Alberico I Cybo-Malaspina",
+        "url": "https://www.treccani.it/enciclopedia/alberico-cibo-malaspina_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Morì a Massa il 18 genn. 1623».",
+        "locatorEn": "Article passage: “Morì a Massa il 18 genn. 1623”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ALBERICO1CYBO"
+    }
+  },
+  {
+    "id": "key646-death-antonio_priuli_doge",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Antonio Priuli",
+      "en": "Death of Antonio Priuli"
+    },
+    "personas": [
+      "ANTONIO_PRIULI_DOGE"
+    ],
+    "inicio": {
+      "valor": "1623-08-12",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 85 (2016) · Antonio Priuli",
+        "url": "https://www.treccani.it/enciclopedia/antonio-priuli_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Morì il 12 agosto 1623».",
+        "locatorEn": "Article passage: “Morì il 12 agosto 1623”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANTONIO_PRIULI_DOGE"
+    }
+  },
+  {
+    "id": "key646-death-giovanni_corner_i_doge",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Giovanni I Corner",
+      "en": "Death of Giovanni I Corner"
+    },
+    "personas": [
+      "GIOVANNI_CORNER_I_DOGE"
+    ],
+    "inicio": {
+      "valor": "1629-12-22",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 29 (1983) · Giovanni I Corner",
+        "url": "https://www.treccani.it/enciclopedia/giovanni-corner_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì a Venezia il 22 dic. 1629».",
+        "locatorEn": "Article passage: “morì a Venezia il 22 dic. 1629”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GIOVANNI_CORNER_I_DOGE"
+    }
+  },
+  {
+    "id": "key646-birth-silvestro_valier_doge",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Silvestro Valier",
+      "en": "Birth of Silvestro Valier"
+    },
+    "personas": [
+      "SILVESTRO_VALIER_DOGE"
+    ],
+    "inicio": {
+      "valor": "1630-03-28",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 98 (2020) · Silvestro Valier",
+        "url": "https://www.treccani.it/enciclopedia/silvestro-valier_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «nacque il 28 marzo 1630».",
+        "locatorEn": "Article passage: “nacque il 28 marzo 1630”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "SILVESTRO_VALIER_DOGE"
+    }
+  },
+  {
+    "id": "key646-death-frederickhenryorange",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Federico Enrique de Orange",
+      "en": "Death of Frederick Henry, Prince of Orange"
+    },
+    "personas": [
+      "FREDERICKHENRYORANGE"
+    ],
+    "inicio": {
+      "valor": "1647-03-14",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Federico Enrico, principe di Orange-Nassau",
+        "url": "https://www.treccani.it/enciclopedia/federico-enrico-principe-di-orange-nassau-terzo-statolder-dei-paesi-bassi-settentrionali_(Enciclopedia-Italiana)",
+        "locator": "Pasaje del artículo: «morì il 14 marzo 1647».",
+        "locatorEn": "Article passage: “morì il 14 marzo 1647”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FREDERICKHENRYORANGE"
+    }
+  },
+  {
+    "id": "key646-birth-giovanni_corner_ii_doge",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Giovanni II Corner",
+      "en": "Birth of Giovanni II Corner"
+    },
+    "personas": [
+      "GIOVANNI_CORNER_II_DOGE"
+    ],
+    "inicio": {
+      "valor": "1647-08-04",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 29 (1983) · Giovanni II Corner",
+        "url": "https://www.treccani.it/enciclopedia/giovanni-corner_res-473daa0a-87eb-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «nacque a Venezia il 4 ag. 1647».",
+        "locatorEn": "Article passage: “nacque a Venezia il 4 ag. 1647”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GIOVANNI_CORNER_II_DOGE"
+    }
+  },
+  {
+    "id": "key646-birth-card_francesco_pign",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Francesco Pignatelli",
+      "en": "Birth of Francesco Pignatelli"
+    },
+    "personas": [
+      "CARD_FRANCESCO_PIGN"
+    ],
+    "inicio": {
+      "valor": "1652-02-06",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Francesco Pignatelli y su familia",
+        "url": "https://www.treccani.it/enciclopedia/francesco-pignatelli_%28Dizionario-Biografico%29/",
+        "locator": "Pasaje del artículo: «Nacque a Napoli il 6 febbraio 1652».",
+        "locatorEn": "Article passage: “Nacque a Napoli il 6 febbraio 1652”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARD_FRANCESCO_PIGN"
+    }
+  },
+  {
+    "id": "key646-birth-ferdinandocarlogonzaga",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Fernando Carlos Gonzaga",
+      "en": "Birth of Ferdinando Carlo Gonzaga"
+    },
+    "personas": [
+      "FERDINANDOCARLOGONZAGA"
+    ],
+    "inicio": {
+      "valor": "1652-08-31",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Ferdinando Carlo Gonzaga",
+        "url": "https://www.treccani.it/enciclopedia/ferdinando-carlo-gonzaga-nevers-duca-di-mantova-e-del-monferrato_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «nacque il 31 ag. 1652».",
+        "locatorEn": "Article passage: “nacque il 31 ag. 1652”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FERDINANDOCARLOGONZAGA"
+    }
+  },
+  {
+    "id": "key646-death-francesco_molin_doge",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Francesco Molin",
+      "en": "Death of Francesco Molin"
+    },
+    "personas": [
+      "FRANCESCO_MOLIN_DOGE"
+    ],
+    "inicio": {
+      "valor": "1655-02-28",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 75 (2011) · Francesco Molin",
+        "url": "https://www.treccani.it/enciclopedia/francesco-molin_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì a Venezia il 28 febbr. 1655».",
+        "locatorEn": "Article passage: “morì a Venezia il 28 febbr. 1655”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRANCESCO_MOLIN_DOGE"
+    }
+  },
+  {
+    "id": "key646-birth-rinaldo1este",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Reinaldo de Este",
+      "en": "Birth of Rinaldo d’Este"
+    },
+    "personas": [
+      "RINALDO1ESTE"
+    ],
+    "inicio": {
+      "valor": "1655-04-25",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Rinaldo d’Este",
+        "url": "https://www.treccani.it/enciclopedia/rinaldo-i-d-este-duca-di-modena-e-reggio_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Modena il 25 aprile 1655».",
+        "locatorEn": "Article passage: “Nacque a Modena il 25 aprile 1655”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "RINALDO1ESTE"
+    }
+  },
+  {
+    "id": "key646-death-tomasfranciscosab",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Tomás Francisco de Saboya-Carignano",
+      "en": "Death of Thomas Francis of Savoy-Carignano"
+    },
+    "personas": [
+      "TOMASFRANCISCOSAB"
+    ],
+    "inicio": {
+      "valor": "1656-01-22",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Tomás Francisco de Carignano",
+        "url": "https://www.treccani.it/enciclopedia/savoia-carignano-tommaso-francesco_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì il 22 gennaio 1656».",
+        "locatorEn": "Article passage: “morì il 22 gennaio 1656”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "TOMASFRANCISCOSAB"
+    }
+  },
+  {
+    "id": "key646-death-bertuccio_valier_doge",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Bertuccio Valier",
+      "en": "Death of Bertuccio Valier"
+    },
+    "personas": [
+      "BERTUCCIO_VALIER_DOGE"
+    ],
+    "inicio": {
+      "valor": "1658-04-02",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 82 (2015) · Giovanni Pesaro",
+        "url": "https://www.treccani.it/enciclopedia/giovanni-pesaro_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì il 2 aprile 1658».",
+        "locatorEn": "Article passage: “morì il 2 aprile 1658”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "BERTUCCIO_VALIER_DOGE"
+    }
+  },
+  {
+    "id": "key646-birth-francesco2este",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Francisco II de Este",
+      "en": "Birth of Francesco II d’Este"
+    },
+    "personas": [
+      "FRANCESCO2ESTE"
+    ],
+    "inicio": {
+      "valor": "1660-03-06",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Francisco II de Este",
+        "url": "https://www.treccani.it/enciclopedia/francesco-ii-d-este-duca-di-modena-e-reggio_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque il 6 marzo 1660».",
+        "locatorEn": "Article passage: “Nacque il 6 marzo 1660”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRANCESCO2ESTE"
+    }
+  },
+  {
+    "id": "key646-birth-carlos3philippal",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Carlos III Felipe del Palatinado-Neoburgo",
+      "en": "Birth of Charles III Philip of the Palatinate-Neuburg"
+    },
+    "personas": [
+      "CARLOS3PHILIPPAL"
+    ],
+    "inicio": {
+      "valor": "1661-11-04",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Karl (III.) Philipp",
+        "url": "https://www.deutsche-biographie.de/pnd118720953.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, * 4.11.1661 Neuburg/Donau, † 31.12.1742».",
+        "locatorEn": "Article heading: “, * 4.11.1661 Neuburg/Donau, † 31.12.1742”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS3PHILIPPAL"
+    }
+  },
+  {
+    "id": "key646-birth-alvise_mocenigo_iii_doge",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Alvise III Mocenigo",
+      "en": "Birth of Alvise III Mocenigo"
+    },
+    "personas": [
+      "ALVISE_MOCENIGO_III_DOGE"
+    ],
+    "inicio": {
+      "valor": "1662-08-29",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 75 (2011) · Alvise III Mocenigo",
+        "url": "https://www.treccani.it/enciclopedia/alvise-mocenigo_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Venezia il 29 ag. 1662».",
+        "locatorEn": "Article passage: “Nacque a Venezia il 29 ag. 1662”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ALVISE_MOCENIGO_III_DOGE"
+    }
+  },
+  {
+    "id": "key646-death-cristinafra",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Cristina de Francia",
+      "en": "Death of Christine of France"
+    },
+    "personas": [
+      "CRISTINAFRA"
+    ],
+    "inicio": {
+      "valor": "1663-12-26",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Cristina de Francia",
+        "url": "https://www.treccani.it/enciclopedia/cristina-di-francia-duchessa-di-savoia_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Morì a Torino il 26 dic. 1663».",
+        "locatorEn": "Article passage: “Morì a Torino il 26 dic. 1663”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CRISTINAFRA"
+    }
+  },
+  {
+    "id": "key646-birth-alvise_pisani_doge",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Alvise Pisani",
+      "en": "Birth of Alvise Pisani"
+    },
+    "personas": [
+      "ALVISE_PISANI_DOGE"
+    ],
+    "inicio": {
+      "valor": "1664-01-01",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 84 (2015) · Alvise Pisani",
+        "url": "https://www.treccani.it/enciclopedia/alvise-pisani_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «nacque a Venezia il 1° gennaio 1664».",
+        "locatorEn": "Article passage: “nacque a Venezia il 1° gennaio 1664”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ALVISE_PISANI_DOGE"
+    }
+  },
+  {
+    "id": "key646-birth-odoardo2princefarn",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Odoardo Farnesio",
+      "en": "Birth of Odoardo Farnesio"
+    },
+    "personas": [
+      "ODOARDO2PRINCEFARN"
+    ],
+    "inicio": {
+      "valor": "1666-08-12",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Odoardo Farnese",
+        "url": "https://www.treccani.it/enciclopedia/odoardo-farnese_res-eaf8d612-87ec-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Colorno (Parma) il 12 ag. 1666».",
+        "locatorEn": "Article passage: “Nacque a Colorno (Parma) il 12 ag. 1666”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ODOARDO2PRINCEFARN"
+    }
+  },
+  {
+    "id": "key646-death-nicolasfranlorena",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Nicolás Francisco de Lorena",
+      "en": "Death of Nicholas Francis of Lorraine"
+    },
+    "personas": [
+      "NICOLASFRANLORENA"
+    ],
+    "inicio": {
+      "valor": "1670-01-27",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Nicholas Francis of Lorraine",
+        "url": "https://www.deutsche-biographie.de/gnd138244995.html",
+        "locator": "Encabezamiento del artículo: «, † 27.1.1670 Nancy.».",
+        "locatorEn": "Article heading: “, † 27.1.1670 Nancy.”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NICOLASFRANLORENA"
+    }
+  },
+  {
+    "id": "key646-death-antoniobarberini",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Antonio Barberini",
+      "en": "Death of Antonio Barberini"
+    },
+    "personas": [
+      "ANTONIOBARBERINI"
+    ],
+    "inicio": {
+      "valor": "1671-08-04",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Dizionario Biografico degli Italiani · Antonio Barberini, el joven",
+        "url": "https://www.treccani.it/enciclopedia/antonio-barberini_(Dizionario-Biografico)",
+        "locator": "Pasaje del artículo: «morì il 4 ag. 1671».",
+        "locatorEn": "Article passage: “morì il 4 ag. 1671”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANTONIOBARBERINI"
+    }
+  },
+  {
+    "id": "key646-death-carlos4lorena",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Carlos IV de Lorena",
+      "en": "Death of Charles IV of Lorraine"
+    },
+    "personas": [
+      "CARLOS4LORENA"
+    ],
+    "inicio": {
+      "valor": "1675-09-18",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Charles IV of Lorraine",
+        "url": "https://www.deutsche-biographie.de/gnd118857673.html",
+        "locator": "Encabezamiento del artículo: «, † 18.9.1675 Allenbach bei Idar. (kathol».",
+        "locatorEn": "Article heading: “, † 18.9.1675 Allenbach bei Idar. (kathol”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS4LORENA"
+    }
+  },
+  {
+    "id": "key646-death-nicolo_sagredo_doge",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Nicolò Sagredo",
+      "en": "Death of Nicolò Sagredo"
+    },
+    "personas": [
+      "NICOLO_SAGREDO_DOGE"
+    ],
+    "inicio": {
+      "valor": "1676-08-15",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 89 (2017) · Nicolò Sagredo",
+        "url": "https://www.treccani.it/enciclopedia/nicolo-sagredo_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Morì il 15 agosto 1676».",
+        "locatorEn": "Article passage: “Morì il 15 agosto 1676”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NICOLO_SAGREDO_DOGE"
+    }
+  },
+  {
+    "id": "key646-birth-pietro_grimani_doge",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Pietro Grimani",
+      "en": "Birth of Pietro Grimani"
+    },
+    "personas": [
+      "PIETRO_GRIMANI_DOGE"
+    ],
+    "inicio": {
+      "valor": "1677-10-05",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 59 (2002) · Pietro Grimani",
+        "url": "https://www.treccani.it/enciclopedia/pietro-grimani_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Venezia il 5 ott. 1677».",
+        "locatorEn": "Article passage: “Nacque a Venezia il 5 ott. 1677”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PIETRO_GRIMANI_DOGE"
+    }
+  },
+  {
+    "id": "key646-birth-franciscofarnesio",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Francisco Farnesio",
+      "en": "Birth of Francesco Farnese"
+    },
+    "personas": [
+      "FRANCISCOFARNESIO"
+    ],
+    "inicio": {
+      "valor": "1678-05-19",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Francesco Farnese",
+        "url": "https://www.treccani.it/enciclopedia/francesco-farnese-duca-di-parma-e-piacenza_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Parma il 19 maggio 1678».",
+        "locatorEn": "Article passage: “Nacque a Parma il 19 maggio 1678”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRANCISCOFARNESIO"
+    }
+  },
+  {
+    "id": "key646-birth-francesco_loredan_doge",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Francesco Loredan",
+      "en": "Birth of Francesco Loredan"
+    },
+    "personas": [
+      "FRANCESCO_LOREDAN_DOGE"
+    ],
+    "inicio": {
+      "valor": "1687-02-09",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 65 (2005) · Francesco Loredan",
+        "url": "https://www.treccani.it/enciclopedia/francesco-loredan_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Nacque a Venezia il 9 febbr. 1687».",
+        "locatorEn": "Article passage: “Nacque a Venezia il 9 febbr. 1687”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRANCESCO_LOREDAN_DOGE"
+    }
+  },
+  {
+    "id": "key646-marriage-francesco2este",
+    "seleccion": "6.4.6",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Francisco II de Este y Margarita María Farnesio",
+      "en": "Marriage of Francesco II d’Este and Margherita Maria Farnese"
+    },
+    "personas": [
+      "FRANCESCO2ESTE",
+      "MARGMARIAFARNESIO"
+    ],
+    "inicio": {
+      "valor": "1692-07-14",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Francisco II de Este",
+        "url": "https://www.treccani.it/enciclopedia/francesco-ii-d-este-duca-di-modena-e-reggio_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «il matrimonio fu celebrato il 14 luglio 1692».",
+        "locatorEn": "Article passage: “il matrimonio fu celebrato il 14 luglio 1692”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRANCESCO2ESTE"
+    }
+  },
+  {
+    "id": "key646-death-francesco_morosini_doge",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Francesco Morosini",
+      "en": "Death of Francesco Morosini"
+    },
+    "personas": [
+      "FRANCESCO_MOROSINI_DOGE"
+    ],
+    "inicio": {
+      "valor": "1694-01-06",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 77 (2012) · Francesco Morosini",
+        "url": "https://www.treccani.it/enciclopedia/francesco-morosini_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Morì a Nauplia il 6 gennaio 1694».",
+        "locatorEn": "Article passage: “Morì a Nauplia il 6 gennaio 1694”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRANCESCO_MOROSINI_DOGE"
+    }
+  },
+  {
+    "id": "key646-marriage-franciscofarnesio",
+    "seleccion": "6.4.6",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Francisco Farnesio y Dorotea Sofía de Neoburgo",
+      "en": "Marriage of Francesco Farnese and Dorothea Sophie of Neuburg"
+    },
+    "personas": [
+      "FRANCISCOFARNESIO",
+      "DOROTHEASOPHIEFARN"
+    ],
+    "inicio": {
+      "valor": "1696-09-07",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Francesco Farnese",
+        "url": "https://www.treccani.it/enciclopedia/francesco-farnese-duca-di-parma-e-piacenza_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «il matrimonio seguito di lì a poco - il 7 sett. 1696 - con la vedova del fratello».",
+        "locatorEn": "Article passage: “il matrimonio seguito di lì a poco - il 7 sett. 1696 - con la vedova del fratello”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRANCISCOFARNESIO"
+    }
+  },
+  {
+    "id": "key646-birth-francesco3este",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Francisco III de Este",
+      "en": "Birth of Francesco III d’Este"
+    },
+    "personas": [
+      "FRANCESCO3ESTE"
+    ],
+    "inicio": {
+      "valor": "1698-07-02",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Francesco III d’Este",
+        "url": "https://www.treccani.it/enciclopedia/francesco-iii-d-este-duca-di-modena-e-reggio_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «nacque a Modena il 2 luglio 1698».",
+        "locatorEn": "Article passage: “nacque a Modena il 2 luglio 1698”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRANCESCO3ESTE"
+    }
+  },
+  {
+    "id": "key646-death-silvestro_valier_doge",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Silvestro Valier",
+      "en": "Death of Silvestro Valier"
+    },
+    "personas": [
+      "SILVESTRO_VALIER_DOGE"
+    ],
+    "inicio": {
+      "valor": "1700-07-05",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 98 (2020) · Silvestro Valier",
+        "url": "https://www.treccani.it/enciclopedia/silvestro-valier_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì a Venezia il 5 luglio 1700».",
+        "locatorEn": "Article passage: “morì a Venezia il 5 luglio 1700”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "SILVESTRO_VALIER_DOGE"
+    }
+  },
+  {
+    "id": "key646-death-papa_inocencio12",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Inocencio XII",
+      "en": "Death of Innocent XII"
+    },
+    "personas": [
+      "PAPA_INOCENCIO12"
+    ],
+    "inicio": {
+      "valor": "1700-09-27",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Inocencio XII y la rama de Cerchiara",
+        "url": "https://www.treccani.it/enciclopedia/innocenzo-xii_%28Enciclopedia-dei-Papi%29/",
+        "locator": "Pasaje del artículo: «morì il 27 settembre 1700».",
+        "locatorEn": "Article passage: “morì il 27 settembre 1700”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_INOCENCIO12"
+    }
+  },
+  {
+    "id": "key646-birth-alvise_mocenigo_iv_doge",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Alvise IV Mocenigo",
+      "en": "Birth of Alvise IV Mocenigo"
+    },
+    "personas": [
+      "ALVISE_MOCENIGO_IV_DOGE"
+    ],
+    "inicio": {
+      "valor": "1701-05-19",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 75 (2011) · Alvise IV Mocenigo",
+        "url": "https://www.treccani.it/enciclopedia/alvise-mocenigo_res-f8891be5-d924-11e0-8aa7-d5ce3506d72e_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «nacque a Venezia il 19 maggio 1701».",
+        "locatorEn": "Article passage: “nacque a Venezia il 19 maggio 1701”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ALVISE_MOCENIGO_IV_DOGE"
+    }
+  },
+  {
+    "id": "key646-birth-fred2hessekass",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Federico II de Hesse-Kassel",
+      "en": "Birth of Frederick II of Hesse-Kassel"
+    },
+    "personas": [
+      "FRED2HESSEKASS"
+    ],
+    "inicio": {
+      "valor": "1720-08-14",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Friedrich II., Landgraf von Hessen-Kassel",
+        "url": "https://www.deutsche-biographie.de/pnd130249424.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, * 14.8.1720 Kassel, † 31.10.1785 Weißen».",
+        "locatorEn": "Article heading: “, * 14.8.1720 Kassel, † 31.10.1785 Weißen”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRED2HESSEKASS"
+    }
+  },
+  {
+    "id": "key646-death-giovanni_corner_ii_doge",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Giovanni II Corner",
+      "en": "Death of Giovanni II Corner"
+    },
+    "personas": [
+      "GIOVANNI_CORNER_II_DOGE"
+    ],
+    "inicio": {
+      "valor": "1722-08-12",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 29 (1983) · Giovanni II Corner",
+        "url": "https://www.treccani.it/enciclopedia/giovanni-corner_res-473daa0a-87eb-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì a Venezia il 12 ag. 1722».",
+        "locatorEn": "Article passage: “morì a Venezia il 12 ag. 1722”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GIOVANNI_CORNER_II_DOGE"
+    }
+  },
+  {
+    "id": "key646-birth-carlosteodoropal",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Carlos Teodoro del Palatinado-Neoburgo",
+      "en": "Birth of Charles Theodore of the Palatinate-Neuburg"
+    },
+    "personas": [
+      "CARLOSTEODOROPAL"
+    ],
+    "inicio": {
+      "valor": "1724-12-11",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Karl (IV.) Theodor",
+        "url": "https://www.deutsche-biographie.de/pnd118560190.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, * 11.12.1724 Droogenbosch bei Brüssel, †».",
+        "locatorEn": "Article heading: “, * 11.12.1724 Droogenbosch bei Brüssel, †”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOSTEODOROPAL"
+    }
+  },
+  {
+    "id": "key646-birth-lodovico_manin_doge",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Lodovico Manin",
+      "en": "Birth of Lodovico Manin"
+    },
+    "personas": [
+      "LODOVICO_MANIN_DOGE"
+    ],
+    "inicio": {
+      "valor": "1726-06-23",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 69 (2007) · Lodovico Manin",
+        "url": "https://www.treccani.it/enciclopedia/lodovico-giovanni-manin_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «nacque a Venezia il 23 giugno 1726».",
+        "locatorEn": "Article passage: “nacque a Venezia il 23 giugno 1726”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LODOVICO_MANIN_DOGE"
+    }
+  },
+  {
+    "id": "key646-birth-max3josebav",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Maximiliano III José de Baviera",
+      "en": "Birth of Maximilian III Joseph of Bavaria"
+    },
+    "personas": [
+      "MAX3JOSEBAV"
+    ],
+    "inicio": {
+      "valor": "1727-03-28",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Maximilian III. Joseph",
+        "url": "https://www.deutsche-biographie.de/pnd118579436.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, * 28.3.1727 München, † 30.12.1777 Münch».",
+        "locatorEn": "Article heading: “, * 28.3.1727 München, † 30.12.1777 Münch”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MAX3JOSEBAV"
+    }
+  },
+  {
+    "id": "key646-birth-hercules3este",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Hércules III de Este",
+      "en": "Birth of Ercole III d’Este"
+    },
+    "personas": [
+      "HERCULES3ESTE"
+    ],
+    "inicio": {
+      "valor": "1727-11-22",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Ercole III d’Este",
+        "url": "https://www.treccani.it/enciclopedia/ercole-iii-d-este-duca-di-modena-e-reggio_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «nacque a Modena il 22 nov. 1727».",
+        "locatorEn": "Article passage: “nacque a Modena il 22 nov. 1727”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "HERCULES3ESTE"
+    }
+  },
+  {
+    "id": "key646-birth-karleugenwurtt",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Carlos Eugenio de Württemberg",
+      "en": "Birth of Charles Eugenio of Württemberg"
+    },
+    "personas": [
+      "KARLEUGENWURTT"
+    ],
+    "inicio": {
+      "valor": "1728-02-11",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Karl Eugen",
+        "url": "https://www.deutsche-biographie.de/pnd118560158.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, * 11.2.1728 Brüssel, † 24.10.1793 Hohen».",
+        "locatorEn": "Article heading: “, * 11.2.1728 Brüssel, † 24.10.1793 Hohen”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "KARLEUGENWURTT"
+    }
+  },
+  {
+    "id": "key646-birth-karlfriedrichbaden",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Carlos Federico de Baden",
+      "en": "Birth of Charles Frederick of Baden"
+    },
+    "personas": [
+      "KARLFRIEDRICHBADEN"
+    ],
+    "inicio": {
+      "valor": "1728-11-22",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Karl Friedrich, Markgraf von Baden",
+        "url": "https://www.deutsche-biographie.de/pnd118560166.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, * 22.11.1728 Karlsruhe, † 10.6.1811 Karl».",
+        "locatorEn": "Article heading: “, * 22.11.1728 Karlsruhe, † 10.6.1811 Karl”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "KARLFRIEDRICHBADEN"
+    }
+  },
+  {
+    "id": "key646-birth-fredeugenwurtt",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Federico Eugenio de Württemberg",
+      "en": "Birth of Frederick Eugene of Württemberg"
+    },
+    "personas": [
+      "FREDEUGENWURTT"
+    ],
+    "inicio": {
+      "valor": "1732-01-21",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Friedrich Eugen",
+        "url": "https://www.deutsche-biographie.de/pnd117753416.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, * 21.1.1732 Stuttgart, † 23.12.1797 Hoh».",
+        "locatorEn": "Article heading: “, * 21.1.1732 Stuttgart, † 23.12.1797 Hoh”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FREDEUGENWURTT"
+    }
+  },
+  {
+    "id": "key646-death-alvise_mocenigo_iii_doge",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Alvise III Mocenigo",
+      "en": "Death of Alvise III Mocenigo"
+    },
+    "personas": [
+      "ALVISE_MOCENIGO_III_DOGE"
+    ],
+    "inicio": {
+      "valor": "1732-05-21",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 75 (2011) · Alvise III Mocenigo",
+        "url": "https://www.treccani.it/enciclopedia/alvise-mocenigo_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì a Venezia il 21 maggio 1732».",
+        "locatorEn": "Article passage: “morì a Venezia il 21 maggio 1732”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ALVISE_MOCENIGO_III_DOGE"
+    }
+  },
+  {
+    "id": "key646-death-card_francesco_pign",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Francesco Pignatelli",
+      "en": "Death of Francesco Pignatelli"
+    },
+    "personas": [
+      "CARD_FRANCESCO_PIGN"
+    ],
+    "inicio": {
+      "valor": "1734-12-05",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Francesco Pignatelli y su familia",
+        "url": "https://www.treccani.it/enciclopedia/francesco-pignatelli_%28Dizionario-Biografico%29/",
+        "locator": "Pasaje del artículo: «Morì a Napoli il 5 dicembre 1734».",
+        "locatorEn": "Article passage: “Morì a Napoli il 5 dicembre 1734”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARD_FRANCESCO_PIGN"
+    }
+  },
+  {
+    "id": "key646-death-carlo_ruzzini_doge",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Carlo Ruzzini",
+      "en": "Death of Carlo Ruzzini"
+    },
+    "personas": [
+      "CARLO_RUZZINI_DOGE"
+    ],
+    "inicio": {
+      "valor": "1735-01-05",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 89 (2017) · Carlo Ruzzini",
+        "url": "https://www.treccani.it/enciclopedia/carlo-ruzzini_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Morì il 5 gennaio 1735».",
+        "locatorEn": "Article passage: “Morì il 5 gennaio 1735”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLO_RUZZINI_DOGE"
+    }
+  },
+  {
+    "id": "key646-death-karlalexwurtt",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Carlos Alejandro de Württemberg",
+      "en": "Death of Charles Alexander of Württemberg"
+    },
+    "personas": [
+      "KARLALEXWURTT"
+    ],
+    "inicio": {
+      "valor": "1737-03-12",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Karl Alexander",
+        "url": "https://www.deutsche-biographie.de/pnd100636209.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, † 12.3.1737 Ludwigsburg. (lutherisch, s».",
+        "locatorEn": "Article heading: “, † 12.3.1737 Ludwigsburg. (lutherisch, s”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "KARLALEXWURTT"
+    }
+  },
+  {
+    "id": "key646-death-alvise_pisani_doge",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Alvise Pisani",
+      "en": "Death of Alvise Pisani"
+    },
+    "personas": [
+      "ALVISE_PISANI_DOGE"
+    ],
+    "inicio": {
+      "valor": "1741-06-17",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 84 (2015) · Alvise Pisani",
+        "url": "https://www.treccani.it/enciclopedia/alvise-pisani_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Morì per un colpo apoplettico il 17 giugno 1741».",
+        "locatorEn": "Article passage: “Morì per un colpo apoplettico il 17 giugno 1741”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ALVISE_PISANI_DOGE"
+    }
+  },
+  {
+    "id": "key646-death-carlos3philippal",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Carlos III Felipe del Palatinado-Neoburgo",
+      "en": "Death of Charles III Philip of the Palatinate-Neuburg"
+    },
+    "personas": [
+      "CARLOS3PHILIPPAL"
+    ],
+    "inicio": {
+      "valor": "1742-12-31",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Karl (III.) Philipp",
+        "url": "https://www.deutsche-biographie.de/pnd118720953.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, † 31.12.1742 Mannheim. (katholisch)».",
+        "locatorEn": "Article heading: “, † 31.12.1742 Mannheim. (katholisch)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS3PHILIPPAL"
+    }
+  },
+  {
+    "id": "key646-death-leopold1anhalt",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Leopoldo I de Anhalt-Dessau",
+      "en": "Death of Leopold I, Prince of Anhalt-Dessau"
+    },
+    "personas": [
+      "LEOPOLD1ANHALT"
+    ],
+    "inicio": {
+      "valor": "1747-04-09",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Leopold I. von Anhalt-Dessau",
+        "url": "https://www.deutsche-biographie.de/gnd118649361.html",
+        "locator": "Encabezamiento del artículo: «, † 9.4.1747 Dessau. (calvinisch)».",
+        "locatorEn": "Article heading: “, † 9.4.1747 Dessau. (calvinisch)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LEOPOLD1ANHALT"
+    }
+  },
+  {
+    "id": "key646-death-pietro_grimani_doge",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Pietro Grimani",
+      "en": "Death of Pietro Grimani"
+    },
+    "personas": [
+      "PIETRO_GRIMANI_DOGE"
+    ],
+    "inicio": {
+      "valor": "1752-03-07",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 59 (2002) · Pietro Grimani",
+        "url": "https://www.treccani.it/enciclopedia/pietro-grimani_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì a Venezia il 7 marzo 1752».",
+        "locatorEn": "Article passage: “morì a Venezia il 7 marzo 1752”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PIETRO_GRIMANI_DOGE"
+    }
+  },
+  {
+    "id": "key646-birth-ludwig10hessedarm",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Luis X de Hesse-Darmstadt",
+      "en": "Birth of Louis X of Hesse-Darmstadt"
+    },
+    "personas": [
+      "LUDWIG10HESSEDARM"
+    ],
+    "inicio": {
+      "valor": "1753-06-14",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Ludwig I., Großherzog von Hessen und bei Rhein",
+        "url": "https://www.deutsche-biographie.de/pnd118729446.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, * 14.6.1753 Prenzlau (Uckermark), † 6.4».",
+        "locatorEn": "Article heading: “, * 14.6.1753 Prenzlau (Uckermark), † 6.4”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUDWIG10HESSEDARM"
+    }
+  },
+  {
+    "id": "key646-birth-fred2wurtt",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Federico II de Württemberg",
+      "en": "Birth of Frederick II of Württemberg"
+    },
+    "personas": [
+      "FRED2WURTT"
+    ],
+    "inicio": {
+      "valor": "1754-11-06",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Friedrich I., König von Württemberg",
+        "url": "https://www.deutsche-biographie.de/pnd118703218.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, * 6.11.1754 Treptow/Rega, † 30.10.1816».",
+        "locatorEn": "Article heading: “, * 6.11.1754 Treptow/Rega, † 30.10.1816”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRED2WURTT"
+    }
+  },
+  {
+    "id": "key646-birth-max4josebav",
+    "seleccion": "6.4.6",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Maximiliano IV José de Baviera",
+      "en": "Birth of Maximilian IV Joseph of Bavaria"
+    },
+    "personas": [
+      "MAX4JOSEBAV"
+    ],
+    "inicio": {
+      "valor": "1756-05-27",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Maximilian I., König von Bayern",
+        "url": "https://www.deutsche-biographie.de/pnd118579428.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «) * 27.5.1756 Mannheim, † 12.10.1825 Nymp».",
+        "locatorEn": "Article heading: “) * 27.5.1756 Mannheim, † 12.10.1825 Nymp”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MAX4JOSEBAV"
+    }
+  },
+  {
+    "id": "key646-death-francesco_loredan_doge",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Francesco Loredan",
+      "en": "Death of Francesco Loredan"
+    },
+    "personas": [
+      "FRANCESCO_LOREDAN_DOGE"
+    ],
+    "inicio": {
+      "valor": "1762-05-19",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 65 (2005) · Francesco Loredan",
+        "url": "https://www.treccani.it/enciclopedia/francesco-loredan_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì a Venezia il 19 maggio 1762».",
+        "locatorEn": "Article passage: “morì a Venezia il 19 maggio 1762”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRANCESCO_LOREDAN_DOGE"
+    }
+  },
+  {
+    "id": "key646-death-max3josebav",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Maximiliano III José de Baviera",
+      "en": "Death of Maximilian III Joseph of Bavaria"
+    },
+    "personas": [
+      "MAX3JOSEBAV"
+    ],
+    "inicio": {
+      "valor": "1777-12-30",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Maximilian III. Joseph",
+        "url": "https://www.deutsche-biographie.de/pnd118579436.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, † 30.12.1777 München, ⚰ München, Theatin».",
+        "locatorEn": "Article heading: “, † 30.12.1777 München, ⚰ München, Theatin”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MAX3JOSEBAV"
+    }
+  },
+  {
+    "id": "key646-death-alvise_mocenigo_iv_doge",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Alvise IV Mocenigo",
+      "en": "Death of Alvise IV Mocenigo"
+    },
+    "personas": [
+      "ALVISE_MOCENIGO_IV_DOGE"
+    ],
+    "inicio": {
+      "valor": "1778-12-31",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 75 (2011) · Alvise IV Mocenigo",
+        "url": "https://www.treccani.it/enciclopedia/alvise-mocenigo_res-f8891be5-d924-11e0-8aa7-d5ce3506d72e_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì a Venezia il 31 dic. 1778».",
+        "locatorEn": "Article passage: “morì a Venezia il 31 dic. 1778”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ALVISE_MOCENIGO_IV_DOGE"
+    }
+  },
+  {
+    "id": "key646-death-francesco3este",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Francisco III de Este",
+      "en": "Death of Francesco III d’Este"
+    },
+    "personas": [
+      "FRANCESCO3ESTE"
+    ],
+    "inicio": {
+      "valor": "1780-02-22",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Francesco III d’Este",
+        "url": "https://www.treccani.it/enciclopedia/francesco-iii-d-este-duca-di-modena-e-reggio_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì nella sua villa di Varese il 22 febbraio 1780».",
+        "locatorEn": "Article passage: “morì nella sua villa di Varese il 22 febbraio 1780”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRANCESCO3ESTE"
+    }
+  },
+  {
+    "id": "key646-death-fred2hessekass",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Federico II de Hesse-Kassel",
+      "en": "Death of Frederick II of Hesse-Kassel"
+    },
+    "personas": [
+      "FRED2HESSEKASS"
+    ],
+    "inicio": {
+      "valor": "1785-10-31",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Friedrich II., Landgraf von Hessen-Kassel",
+        "url": "https://www.deutsche-biographie.de/pnd130249424.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, † 31.10.1785 Weißenstein bei Kassel, ⚰ K».",
+        "locatorEn": "Article heading: “, † 31.10.1785 Weißenstein bei Kassel, ⚰ K”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRED2HESSEKASS"
+    }
+  },
+  {
+    "id": "key646-death-paolo_renier_doge",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Paolo Renier",
+      "en": "Death of Paolo Renier"
+    },
+    "personas": [
+      "PAOLO_RENIER_DOGE"
+    ],
+    "inicio": {
+      "valor": "1789-02-14",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 86 (2016) · Paolo Renier",
+        "url": "https://www.treccani.it/enciclopedia/paolo-renier_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Morì il 14 febbraio 1789».",
+        "locatorEn": "Article passage: “Morì il 14 febbraio 1789”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAOLO_RENIER_DOGE"
+    }
+  },
+  {
+    "id": "key646-death-karleugenwurtt",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Carlos Eugenio de Württemberg",
+      "en": "Death of Charles Eugenio of Württemberg"
+    },
+    "personas": [
+      "KARLEUGENWURTT"
+    ],
+    "inicio": {
+      "valor": "1793-10-24",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Karl Eugen",
+        "url": "https://www.deutsche-biographie.de/pnd118560158.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, † 24.10.1793 Hohenheim bei Stuttgart, ⚰».",
+        "locatorEn": "Article heading: “, † 24.10.1793 Hohenheim bei Stuttgart, ⚰”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "KARLEUGENWURTT"
+    }
+  },
+  {
+    "id": "key646-death-fredeugenwurtt",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Federico Eugenio de Württemberg",
+      "en": "Death of Frederick Eugene of Württemberg"
+    },
+    "personas": [
+      "FREDEUGENWURTT"
+    ],
+    "inicio": {
+      "valor": "1797-12-23",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Friedrich Eugen",
+        "url": "https://www.deutsche-biographie.de/pnd117753416.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, † 23.12.1797 Hohenheim bei Stuttgart. (k».",
+        "locatorEn": "Article heading: “, † 23.12.1797 Hohenheim bei Stuttgart. (k”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FREDEUGENWURTT"
+    }
+  },
+  {
+    "id": "key646-death-carlosteodoropal",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Carlos Teodoro del Palatinado-Neoburgo",
+      "en": "Death of Charles Theodore of the Palatinate-Neuburg"
+    },
+    "personas": [
+      "CARLOSTEODOROPAL"
+    ],
+    "inicio": {
+      "valor": "1799-02-16",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Karl (IV.) Theodor",
+        "url": "https://www.deutsche-biographie.de/pnd118560190.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, † 16.2.1799 München, ⚰ München, Theatin».",
+        "locatorEn": "Article heading: “, † 16.2.1799 München, ⚰ München, Theatin”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOSTEODOROPAL"
+    }
+  },
+  {
+    "id": "key646-death-lodovico_manin_doge",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Lodovico Manin",
+      "en": "Death of Lodovico Manin"
+    },
+    "personas": [
+      "LODOVICO_MANIN_DOGE"
+    ],
+    "inicio": {
+      "valor": "1802-10-24",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Dizionario Biografico degli Italiani, vol. 69 (2007) · Lodovico Manin",
+        "url": "https://www.treccani.it/enciclopedia/lodovico-giovanni-manin_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «Morì a Venezia il 24 ott. 1802».",
+        "locatorEn": "Article passage: “Morì a Venezia il 24 ott. 1802”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LODOVICO_MANIN_DOGE"
+    }
+  },
+  {
+    "id": "key646-death-hercules3este",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Hércules III de Este",
+      "en": "Death of Ercole III d’Este"
+    },
+    "personas": [
+      "HERCULES3ESTE"
+    ],
+    "inicio": {
+      "valor": "1803-10-14",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Ercole III d’Este",
+        "url": "https://www.treccani.it/enciclopedia/ercole-iii-d-este-duca-di-modena-e-reggio_(Dizionario-Biografico)/",
+        "locator": "Pasaje del artículo: «morì a Treviso il 14 ott. 1803».",
+        "locatorEn": "Article passage: “morì a Treviso il 14 ott. 1803”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "HERCULES3ESTE"
+    }
+  },
+  {
+    "id": "key646-death-karlfriedrichbaden",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Carlos Federico de Baden",
+      "en": "Death of Charles Frederick of Baden"
+    },
+    "personas": [
+      "KARLFRIEDRICHBADEN"
+    ],
+    "inicio": {
+      "valor": "1811-06-10",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Karl Friedrich, Markgraf von Baden",
+        "url": "https://www.deutsche-biographie.de/pnd118560166.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, † 10.6.1811 Karlsruhe. (lutherisch)».",
+        "locatorEn": "Article heading: “, † 10.6.1811 Karlsruhe. (lutherisch)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "KARLFRIEDRICHBADEN"
+    }
+  },
+  {
+    "id": "key646-death-fred2wurtt",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Federico II de Württemberg",
+      "en": "Death of Frederick II of Württemberg"
+    },
+    "personas": [
+      "FRED2WURTT"
+    ],
+    "inicio": {
+      "valor": "1816-10-30",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Friedrich I., König von Württemberg",
+        "url": "https://www.deutsche-biographie.de/pnd118703218.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, † 30.10.1816 Stuttgart. (evangelisch)».",
+        "locatorEn": "Article heading: “, † 30.10.1816 Stuttgart. (evangelisch)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRED2WURTT"
+    }
+  },
+  {
+    "id": "key646-death-max4josebav",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Maximiliano IV José de Baviera",
+      "en": "Death of Maximilian IV Joseph of Bavaria"
+    },
+    "personas": [
+      "MAX4JOSEBAV"
+    ],
+    "inicio": {
+      "valor": "1825-10-12",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Maximilian I., König von Bayern",
+        "url": "https://www.deutsche-biographie.de/pnd118579428.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, † 12.10.1825 Nymphenburg bei München. (k».",
+        "locatorEn": "Article heading: “, † 12.10.1825 Nymphenburg bei München. (k”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MAX4JOSEBAV"
+    }
+  },
+  {
+    "id": "key646-death-ludwig10hessedarm",
+    "seleccion": "6.4.6",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Luis X de Hesse-Darmstadt",
+      "en": "Death of Louis X of Hesse-Darmstadt"
+    },
+    "personas": [
+      "LUDWIG10HESSEDARM"
+    ],
+    "inicio": {
+      "valor": "1830-04-06",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Neue Deutsche Biographie · Ludwig I., Großherzog von Hessen und bei Rhein",
+        "url": "https://www.deutsche-biographie.de/pnd118729446.html#ndbcontent",
+        "locator": "Encabezamiento del artículo: «, † 6.4.1830 Darmstadt. (lutherisch)».",
+        "locatorEn": "Article heading: “, † 6.4.1830 Darmstadt. (lutherisch)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUDWIG10HESSEDARM"
+    }
+  }
+]

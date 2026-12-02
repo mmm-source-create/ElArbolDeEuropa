@@ -1,3 +1,4 @@
+import {RELEASE_646_REVIEWS} from './release646Reviews.js';
 import {RELEASE_645_REVIEWS} from './release645Reviews.js';
 import {RELEASE_642_REVIEWS} from './release642Reviews.js';
 import {RELEASE_641_REVIEWS} from './release641Reviews.js';
@@ -461,5 +462,6 @@ export const CLAIM_REVIEWS = Object.freeze(currentPersonReviews636(withSuccessio
   ...RELEASE_641_REVIEWS,
   ...RELEASE_642_REVIEWS,
   ...RELEASE_645_REVIEWS,
+  ...RELEASE_646_REVIEWS,
 })));
 

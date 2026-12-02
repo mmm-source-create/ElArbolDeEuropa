@@ -302,6 +302,7 @@
 /en/dynasty/ibelin
 /en/dynasty/isenburg
 /en/dynasty/ivorra
+/en/dynasty/ivrea
 /en/dynasty/ivrea-borgona
 /en/dynasty/ivrea-burgundy
 /en/dynasty/ivrea-chalon
@@ -1012,6 +1013,7 @@
 /en/person/beatrice-cusani
 /en/person/beatrice-d-este
 /en/person/beatrice-de-flanders
+/en/person/beatrice-i-of-burgundy
 /en/person/beatrice-of-avesnes
 /en/person/beatrice-of-bourbon
 /en/person/beatrice-of-brabant
@@ -7515,6 +7517,7 @@
 /es/persona/beatriz-de-silesia
 /es/persona/beatriz-de-suabia
 /es/persona/beatriz-fieschi
+/es/persona/beatriz-i-de-borgona
 /es/persona/beatriz-pereira-de-alvim
 /es/persona/beatriz-pimentel-y-pacheco
 /es/persona/beatriz-ponce-de-leon

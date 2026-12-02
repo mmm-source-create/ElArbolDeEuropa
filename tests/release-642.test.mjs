@@ -31,7 +31,7 @@ test('642: calendar arithmetic preserves Julian leap days and the 1582 transitio
 });
 
 test('642: every dated event has bilingual evidence and a live person destination',()=>{
- assert.deepEqual(auditHistoricalDates(),[]);assert.equal(HISTORICAL_EVENTS.filter(e=>!['6.4.3','6.4.5'].includes(e.seleccion)).length,114);
+ assert.deepEqual(auditHistoricalDates(),[]);assert.equal(HISTORICAL_EVENTS.filter(e=>!['6.4.3','6.4.5','6.4.6'].includes(e.seleccion)).length,114);
  for(const e of HISTORICAL_EVENTS){assert(!e.titulo.es.includes('PAPA_'));assert(people.has(e.destino.id));if(['nacimiento','fallecimiento'].includes(e.tipo))assert(!e.fin,'uncertainty is not an event duration');}
  const disputed=HISTORICAL_EVENTS.find(e=>e.id==='death-ANTIPAPA_BENEDICTO13');
  assert.equal(disputed.inicio.valor,'1423-05-23');assert.equal(disputed.inicio.certeza,'discutida');assert.equal(disputed.inicio.alternativas[0].valor,'1422-11-29');
@@ -119,6 +119,7 @@ test('642: rendered fief patterns and Prussian/order colours match their dated i
  const bourbon=map(1750);assert.equal(bourbon.byLocation.get('Naples')[0].mosaicColor,bourbon.byLocation.get('Palermo')[0].mosaicColor,'papal feudal homage does not split a common foreign-policy colour');
  const angevin=map(1290);for(const id of ['Butrint','Corfu','Nafpaktos','Vonitsa'])assert(!angevin.byLocation.get(id)?.some(l=>l.tributaryRelation?.id==='naples-papacy'),`${id}: overseas lordship needs its own evidence`);
  const late=map(1760);for(const id of ['Berlin','Konigsberg'])assert(late.byLocation.get(id).every(l=>l.mosaicColor===REINO_COLOR.Prusia));
- const early=map(1393);assert.equal(early.byLocation.get('Konigsberg')[0].mosaicColor,'#25334B');
- assert.equal(early.byLocation.get('Aizkraukle')[0].mosaicColor,'#4B607B');
+ // 6.4.6: the Order's colour changes; Livonia shares it and is marked as an autonomous branch.
+ const early=map(1393);assert.equal(early.byLocation.get('Konigsberg')[0].mosaicColor,'#5B5549');
+ assert.equal(early.byLocation.get('Aizkraukle')[0].mosaicColor,'#5B5549');
 });
