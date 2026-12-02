@@ -2,12 +2,12 @@
 
 Atlas histórico y genealógico para explorar personas, dinastías, territorios y sus conexiones familiares.
 
-- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.4.7**
-- [Notas de 6.4.7](docs/releases/6.4.7.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
+- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.5.0**
+- [Notas de 6.5.0](docs/releases/6.5.0.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
 
-La versión 6.4.7 adapta los títulos y descripciones de las casas a cómo se
-buscan («Barberini family: history and family tree») y nombra a sus miembros más
-conocidos. Mantiene el tronco de Ivrea, las tramas de vasallaje y las fechas de la 6.4.6.
+La versión 6.5.0 permite guardar con nombre vistas del Atlas (personas, filtros
+y año) y mantiene el año global a la vista mientras se recorre el mapa o la
+cronología. Incluye una revisión de qué funciones del Atlas se encuentran a la primera.
 La web se publica en Cloudflare (Workers con Static Assets, plan gratuito).
 
 El mapa utiliza EU V Locations con superficies fechadas y fuentes consultables

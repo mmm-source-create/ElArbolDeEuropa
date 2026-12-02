@@ -1,5 +1,6 @@
 export const PREFERENCES_KEY = 'eade.preferences.v1';
 export const FAVORITES_KEY = 'arbol-europa-favoritos-v1';
+export const SAVED_VIEWS_KEY = 'eade.savedViews.v1';
 export const STORY_PROGRESS_KEY = 'eade.storyProgress.v1';
 export const CHALLENGE_KEYS = ['arbol-europa-desafio-v2', 'arbol-europa-desafio-v1','eade.dinastle.v1','eade:portraits:en:v1'];
 
@@ -33,7 +34,7 @@ export function savePreferences(storage, preferences) {
 }
 
 export function clearLocalData(storage, kind) {
-  const keys=kind==='favorites'?[FAVORITES_KEY]:kind==='progress'?[STORY_PROGRESS_KEY,...CHALLENGE_KEYS]:[];
+  const keys=kind==='favorites'?[FAVORITES_KEY,SAVED_VIEWS_KEY]:kind==='progress'?[STORY_PROGRESS_KEY,...CHALLENGE_KEYS]:[];
   for(const key of keys)storage.removeItem(key);
   return keys.length;
 }

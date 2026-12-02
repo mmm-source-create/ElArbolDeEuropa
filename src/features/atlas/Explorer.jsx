@@ -41,6 +41,8 @@ import {atlasEntryContext, atlasLanguageUrl, storeLanguageHandoff, consumeLangua
 import { useAtlasSession } from "./useAtlasSession.js";
 import { useAtlasLayout } from "./useAtlasLayout.js";
 import { useFavorites } from "./useFavorites.js";
+import { useSavedViews } from "./useSavedViews.js";
+import { describeView } from "./savedViews.js";
 import { useShareStatus } from "./useShareStatus.js";
 import { useDragScroll } from "./useDragScroll.js";
 import { hasDocumentedClaim } from "../../evidence/claims.js";
@@ -1161,16 +1163,17 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
 
   storyActionsRef.current = {start:iniciarHistoria};
 
-  const construirEnlaceCompartido = useCallback(() => {
-    if (!seleccion || typeof window === "undefined") return "";
-    if (mode === "conexion") return new URL(connectionUrl(connectionIds, connectionCriterion), window.location.origin).href;
+  // 6.5.0: the same link serves «Compartir persona» and «Guardar vista»; a saved view needs no selected person.
+  const construirEnlaceVista = useCallback(({requirePerson = true} = {}) => {
+    if ((requirePerson && !seleccion) || typeof window === "undefined") return "";
+    if (mode === "conexion" && connectionIds.length) return new URL(connectionUrl(connectionIds, connectionCriterion, locale), window.location.origin).href;
     const url = new URL(window.location.href);
     if (historiaActiva) {
-      url.searchParams.set('persona',seleccion.id);
+      if (seleccion) url.searchParams.set('persona',seleccion.id);
       url.searchParams.set('vista',vistaPrincipal);
       return writeStoryNavigation(url,historiaActiva,historiaPasoIndex,storyReturn,storyPeopleIds(historiaActiva).filter(id=>BY_ID[id])).href;
     }
-    url.pathname = rutaEntidadLocalizada(locale, "persona", slugPersonaPorLocale(seleccion, locale));
+    url.pathname = seleccion ? rutaEntidadLocalizada(locale, "persona", slugPersonaPorLocale(seleccion, locale)) : (locale === 'en' ? '/en/' : '/es/');
     url.search = "";
     writeAtlasIds(url, focoSet ? visibleIds : atlasIds);
     url.hash = "";
@@ -1186,6 +1189,21 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     if (soloDocumentados) url.searchParams.set("evidencia", "1");
     return url.toString();
   }, [historiaActiva, historiaPasoIndex, storyReturn, focoSet, visibleIds, atlasIds, seleccion, mode, connectionIds, connectionCriterion, anioGlobal, vistaPrincipal, query, territorios, dinastias, titulos, siglos, relaciones, soloDocumentados,territorialFilterMode,locale]);
+  const construirEnlaceCompartido = useCallback(() => construirEnlaceVista(), [construirEnlaceVista]);
+  const savedViews = useSavedViews();
+  const guardarVistaActual = useCallback((name) => {
+    const href = construirEnlaceVista({requirePerson: false});
+    if (!href) return false;
+    const people = mode === 'conexion' && connectionIds.length ? connectionIds.length : visibleIds.length;
+    const filters = territorios.length + dinastias.length + titulos.length + siglos.length + relaciones.length + Number(soloDocumentados) + Number(Boolean(query.trim()));
+    savedViews.save({name, href, summary: describeView({locale, year: anioGlobal, people, filters, person: seleccion?.nombre})});
+    return true;
+  }, [construirEnlaceVista, mode, connectionIds, visibleIds, territorios, dinastias, titulos, siglos, relaciones, soloDocumentados, query, savedViews, locale, anioGlobal, seleccion]);
+  const nombreSugeridoVista = useCallback(() => {
+    const en = locale === 'en';
+    const base = seleccion?.nombre || (dinastias[0] ? (en ? `House of ${dinastias[0]}` : `Casa ${dinastias[0]}`) : territorios[0] || (en ? 'Atlas view' : 'Vista del Atlas'));
+    return Number.isFinite(anioGlobal) ? `${base} · ${anioGlobal}` : base;
+  }, [locale, seleccion, dinastias, territorios, anioGlobal]);
 
   const compartirPersona = useCallback(async () => {
     const enlace = construirEnlaceCompartido();
@@ -1542,7 +1560,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     connectorLayerKey, connectors: [...papalLines, ...crossPartnerLines, ...connectors], scrollBy, onPointerDown,
     onPointerMove, endDrag, cambiarZoomArbol, seleccionarPersonaPorId, navegarHistorialPersona, centrarSeleccion, cerrarSeleccion,
     centerTimelineOnYear, alternarFavorito, seleccionarEvento, aplicarPasoHistoria, iniciarHistoria, cambiarPasoHistoria, salirHistoria,
-    compartirPersona, renderPersonBox, miniScaleX, miniScaleY,
+    compartirPersona, savedViews, guardarVistaActual, nombreSugeridoVista, renderPersonBox, miniScaleX, miniScaleY,
     onMinimapClick, filtrosActivosCompactos, cambiarIdioma,
   };
   return <ExplorerView vm={viewModel} loading={loading} loadError={loadError} onRetry={onRetry} ready={ready} />;

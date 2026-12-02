@@ -1,5 +1,9 @@
 # Próximas actualizaciones / Upcoming updates
 
+[6.5.0](releases/6.5.0.md) añade las vistas guardadas y fija el año global bajo la barra del Atlas. Siguiente paso: aplicar la [revisión de accesibilidad de funciones](reviews/6.5.0-atlas-discoverability.md), que propone hacer visibles Conectar personas, Ampliar familia, Compartir y la Cronología.
+
+Release 6.5.0 adds saved views and pins the global year under the Atlas toolbar. Next: apply the [feature discoverability review](reviews/6.5.0-atlas-discoverability.md), which proposes surfacing Connect people, Expand family, Share and the Timeline.
+
 [6.4.6](releases/6.4.6.md) añade el tronco de Ivrea, las tramas de vasallaje con el color del señor y 169 fechas exactas de las fuentes de cada ficha. Pendiente: fusionar las dos fichas de Federico I de Wurtemberg; revisar el calendario de los territorios alemanes protestantes antes de 1700, Suecia y Rusia; añadir a Enrique VI, hijo de Beatriz I y Barbarroja.
 
 Release 6.4.6 adds the Ivrea trunk, vassal patterns in the overlord’s colour and 169 exact dates from each profile’s sources. Pending: merge the two Frederick I of Württemberg profiles; review calendars for Protestant German lands before 1700, Sweden and Russia; add Henry VI, son of Beatrice I and Barbarossa.
