@@ -13543,7 +13543,7 @@
       "/en/territory/hohenzollern-sigmaringen": "9ef4fd670eb6b799a928fe11bc4cf93682105d9d39ccbcfb8e0b369e97a272bb",
       "/en/territory/holland": "b489df7e00df86f9e709dd7337f08fd502c5b5eb31788f2eb569e8cd59919b7a",
       "/en/territory/holstein": "e2b42c46dc051453b361ae4b34e00e0dabe04291bbb154e927e85fbebf466898",
-      "/en/territory/holy-empire": "2a1e4d815ab5551a2519887b8a1b938828845418a96b1d99dc410960dfa5a2fe",
+      "/en/territory/holy-empire": "6659334d1db8663498c7184d74447d479c6abaf9ccfeb4cabef7ea538a134cb5",
       "/en/territory/horde-of-nogai": "d7d5e946d31b3aac9b2dd444745c9c86196ee5c61bde467b363cffec5d69e5bb",
       "/en/territory/house-of-god-league": "66671b152815a940b3f00c0c736453131d2a04d5e4c905ca5fda83bccc41e99a",
       "/en/territory/hoya-county": "7d2f382fc63e187518f12aa0eefe9b3f4e575bc15159d55f2a0d6ea7c2658d8a",
@@ -14035,7 +14035,7 @@
       "/en/territory/sedan-and-bouillon": "55bc75eddee03095f9a2a7c1c6e562916f2afcbbcf5988864fba895fa7dbbba6",
       "/en/territory/septinsular-republic": "255b06ed28dac82f887fb9178486ce8a926a890aea09fe6de7f9d0d34ff31f58",
       "/en/territory/serbia": "f78db3a1f1b3789b73cb2d3b5ac18b9c2cd7a1e84028e5aa1cff7a347b7d50a3",
-      "/en/territory/sicily": "ae8a19e8ceee6b32efaa3414373eca46fa0cfde6cb56b3435400175f7cf3b1af",
+      "/en/territory/sicily": "573bd59921a6c212ff35e3b40738afb7e64d6ae1fc311b1ebb691a34b34e1ff3",
       "/en/territory/siena": "6f649db76fbdcec50bfb578f66ecffbeb30dd9b967ed5560ff66be06e52bf760",
       "/en/territory/silesia": "e42e689b6dc2925df9c1e81688ae9dfab48a1c3c51f1a10fc59379ba958d422c",
       "/en/territory/silesia-austro-prussian-war": "63a208f8d2593e46270fc5bdb37f21db5b1acc8f7a90f7e3fecc536b283922c2",
@@ -19157,7 +19157,7 @@
       "/es/territorio/rusia": "d921fdc4c36eda60736420d65c467b15dfa2b5504f479404c14c3586cbc40f4e",
       "/es/territorio/saalfeld-dominio-imperial-y-senorial": "2acca072a29385425acdc9b1ffb1f73425303c6f42ac41672fc347dace8ea200",
       "/es/territorio/saboya": "5fbc1aeead0a2bd0175faf19685c89cd55cc45514ced3fb5a92f98703c77f6cb",
-      "/es/territorio/sacro-imperio": "ded0b8d8527495437c6a21353960b64a5df08333380599c1ce853d8c21172572",
+      "/es/territorio/sacro-imperio": "d51abe8c009380e2a216dd797a64535d544155b971e324af76b681b4818c04f1",
       "/es/territorio/saint-pol": "4a9de1ba537035743b6c8966c1494b4477642c824ebdb671beb75b7282f99f85",
       "/es/territorio/sajonia": "358cc280690cb194a05adfa7d9db3458198e43ae04e156a09582d0cbd22c0d69",
       "/es/territorio/sajonia-altenburgo": "88699785e6d696f426c35f597baf6c7f3a3b66e6d176035d294bd0fb7e6f0eb8",
@@ -19279,7 +19279,7 @@
       "/es/territorio/senorios-y-temporal-eclesiastico-del-limousin": "fb12915897724e49a4d002beae3a5abd95933660401f0291661a287de5c57678",
       "/es/territorio/senorios-y-temporales-de-la-selva-negra": "d3f737dbe46df302e35b5adce67fb2b909f41dd71a4f85bbceff09bb7d839fde",
       "/es/territorio/serbia": "b8c49a7279d82859df1fe99bf8869341b59acba489fd78f22c78694392ed6d39",
-      "/es/territorio/sicilia": "daaec5cb196c2306f002da5525283d5277141c1f92c621ffb247a3c0c88ad5a7",
+      "/es/territorio/sicilia": "0f97496785c8ddf1dc8170f6b435c78096e571eea50b9cc782f7cbfc4f585d8a",
       "/es/territorio/siena": "12c3867123c079d232034c3817f883791b9ffdd83a4a56b04a759cc726c3ab49",
       "/es/territorio/silesia": "aa9f15c0f32aeb8ef3c08d189e08c16f1900b478dd79f5d625760b100f75076f",
       "/es/territorio/silesia-guerra-austro-prusiana": "3186e38195eea8870f7075eb23f21d66604ebcc767609b5280acafa0cb69f316",
@@ -29848,6 +29848,6 @@
     ],
     "tree": "400b5b8807c40481ce0bc6d1edb48c3ab040d4a706e86b35047e5da85c1e6eae"
   },
-  "reason": "6.5.1: Atlas sin funciones repetidas, Enrique VI, fusión de Federico I de Wurtemberg y escudos de Nassau e Ivrea-Chalon",
+  "reason": "6.5.1: las fuentes personales de Enrique VI ya no aparecen en las fichas de Sacro Imperio y Sicilia",
   "schema": 1
 }
