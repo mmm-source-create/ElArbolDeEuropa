@@ -1202,8 +1202,13 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
   }, [construirEnlaceVista, compartirEnlace, seleccion, mode, locale]);
   const copiarEnlaceVista = useCallback((href) => {
     if (typeof window === 'undefined' || !href) return;
-    return compartirEnlace(new URL(href, window.location.origin).href);
-  }, [compartirEnlace]);
+    const enlace = new URL(href, window.location.origin).href;
+    // «Copiar enlace» copia siempre; el panel del sistema queda para «Compartir».
+    if (!navigator.clipboard?.writeText) { window.prompt(locale==='en'?"Copy this link:":"Copia este enlace:", enlace); return; }
+    return navigator.clipboard.writeText(enlace)
+      .then(() => mostrarEstadoCompartir(locale==='en'?"Link copied":"Enlace copiado"))
+      .catch(() => mostrarEstadoCompartir(locale==='en'?"The link could not be copied":"No se pudo copiar el enlace"));
+  }, [locale, mostrarEstadoCompartir]);
 
   useEffect(() => {
     if (!ready || urlStateLoadedRef.current || typeof window === "undefined") return;
