@@ -11,8 +11,10 @@ test('647: house titles follow how people search for families and dynasties',()=
  assert.equal(dynastyTitle(es('castiglione')),'Casa de Castiglione: historia y árbol genealógico | El Árbol de Europa');
 });
 test('647: a house without a summary names its members instead of a bare count',()=>{
- const text=entityDescription(en('maccarthy'),'dinastia','en');
- assert.match(text,/^The MacCarthy dynasty/);assert.match(text,/Family tree of Florence MacCarthy, Domnall Mór MacCarthy/);assert(!/recorded members/.test(text));
+ // 6.5.3: MacCarthy now has a written history; Bruce still has no summary.
+ const text=entityDescription(en('bruce'),'dinastia','en');
+ assert.match(text,/^The Bruce dynasty/);assert.match(text,/Family tree of Robert de Brus, 4th Lord of Annandale/);assert(!/recorded members/.test(text));
+ assert.match(entityDescription(en('maccarthy'),'dinastia','en'),/^A Gaelic house of Munster/);
  const castiglione=entityDescription(es('castiglione'),'dinastia','es');assert.match(castiglione,/Celestino IV/);assert(!/1 miembros/.test(castiglione));
 });
 test('647: every house description fits the snippet and is distinct',()=>{

@@ -132,7 +132,6 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
   const [historiaActivaId, setHistoriaActivaId] = useState(savedSession?.historiaActivaId ?? null);
   const [historiaPasoIndex, setHistoriaPasoIndex] = useState(savedSession?.historiaPasoIndex ?? 0);
   const focoMenuRef = useRef(null);
-  const favoritosMenuRef = useRef(null);
   const historiaSnapshotRef = useRef(savedSession?.historiaSnapshot || null);
   const urlStateLoadedRef = useRef(Boolean(savedSession && !savedSession.historiaActivaId));
   const historyPopRef = useRef(false);
@@ -289,15 +288,6 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     document.addEventListener("pointerdown", cerrarFuera);
     return () => document.removeEventListener("pointerdown", cerrarFuera);
   }, [focoMenuOpen]);
-
-  useEffect(() => {
-    if (!favoritosOpen) return undefined;
-    const cerrarFuera = (event) => {
-      if (!favoritosMenuRef.current?.contains(event.target)) setFavoritosOpen(false);
-    };
-    document.addEventListener("pointerdown", cerrarFuera);
-    return () => document.removeEventListener("pointerdown", cerrarFuera);
-  }, [favoritosOpen]);
 
   useEffect(() => {
     if (!favoritos.length && soloFavoritos) setSoloFavoritos(false);
@@ -1510,7 +1500,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     shareStatus, collapsedIds, setCollapsedIds, setVistasActivas,
     atlasScene, changeAtlasScene, infoProyecto, setInfoProyecto, timelineScaleIndex, setTimelineScaleIndex, timelineMode, setTimelineMode, setEventoSeleccionadoId,
     favoritos, setFavoritos, favoritosOpen, setFavoritosOpen, soloFavoritos, setSoloFavoritos, soloDocumentados, setSoloDocumentados,
-    historiaPasoIndex, favoritosMenuRef,
+    historiaPasoIndex,
     territorialFilterMode, setTerritorialFilterMode, filterSectionsOpen,
     bioSectionsOpen, personHistory, modoTrabajo, setModoTrabajo,
     alternarSeccionFiltro, alternarSeccionBio,

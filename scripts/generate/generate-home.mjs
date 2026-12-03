@@ -57,7 +57,7 @@ englishHome.rulersByYear = Object.fromEntries(HOME_YEARS.map(year => [year, byYe
 const rulers = byYear[HOME_YEAR].es.personas;
 
 // Dynasty carousel: houses with arms and a written history, largest first.
-const dynasties = esDynasties.filter(d => escudoDe(d.nombre) && d.editorial).slice(0, 12);
+const dynasties = esDynasties.filter(d => escudoDe(d.nombre) && d.editorial).slice(0, 15);
 home.dinastiasCarrusel = dynasties.map(d => ({nombre: d.nombre, slug: d.slug, total: d.total, resumen: d.resumen || ''}));
 englishHome.dynasties = dynasties.map(d => enDynastyBySlug.get(d.slug)).filter(Boolean).map(d => ({key: d.key, nombre: d.nombre, path: d.path, total: d.total, description: d.description || ''}));
 // 6.0.11: each story shows the person who appears in most of its chapters

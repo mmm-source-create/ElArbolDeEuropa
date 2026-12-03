@@ -2,12 +2,11 @@
 
 Atlas histórico y genealógico para explorar personas, dinastías, territorios y sus conexiones familiares.
 
-- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.5.2**
-- [Notas de 6.5.2](docs/releases/6.5.2.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
+- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.5.3**
+- [Notas de 6.5.3](docs/releases/6.5.3.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
 
-La versión 6.5.2 hace coherentes los calendarios: las fechas julianas posteriores a 1582 muestran su día
-gregoriano y las francesas de 1792–1805 su día republicano, ambos calculados. Añade 100 fechas exactas de
-gobierno del periodo napoleónico y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la V7.
+La versión 6.5.3 arregla los botones del menú «Guardados» del Atlas, muestra quince casas en la portada,
+añade 22 retratos y desarrolla la casa MacCarthy con su historia, su escudo y cuatro miembros nuevos.
 La web se publica en Cloudflare (Workers con Static Assets, plan gratuito).
 
 El mapa utiliza EU V Locations con superficies fechadas y fuentes consultables

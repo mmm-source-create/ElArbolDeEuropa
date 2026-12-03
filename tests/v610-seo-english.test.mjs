@@ -133,6 +133,6 @@ test('the person of the day is the same for a given date and comes from a painte
   }
   const home = JSON.parse(fs.readFileSync(new URL('../src/generated/home.json', import.meta.url)));
   assert.equal(home.gobernantesAnio.anio, 1500);
-  assert.equal(home.dinastiasCarrusel.length, 12);
+  assert.equal(home.dinastiasCarrusel.length, 15);
   assert.ok(home.historiasCarrusel.length >= 6);
 });
