@@ -9,6 +9,7 @@ import {HISTORIA_DINASTIAS} from '../src/content/dinastias/index.js';
 import {escudoDe} from '../src/content/dinastias/escudos.js';
 import {CLAIM_REVIEWS} from '../src/evidence/reviewRecords.js';
 import {SOURCES} from '../src/content/sources.js';
+import {ESCUDOS} from '../src/content/dinastias/escudos.js';
 
 const byId = id => PERSONAS.find(p => p.id === id);
 
@@ -63,4 +64,10 @@ test('6.5.3: Domnall Mór cites the annal of his death, not the entry of a later
   const sources = SOURCES.filter(s => s.personas?.includes('DOMNALLMORMAC')).map(s => s.url);
   assert(sources.some(url => url.includes('celt.ucc.ie')));
   assert(!sources.some(url => url.includes('a5007')));
+});
+
+test('6.5.3: the drawn MacCarthy shield carries the stag of its blazon', () => {
+  assert.deepEqual(ESCUDOS.MacCarthy.capas, [['campo', 'plata'], ['figura', 'ciervo', 'gules']]);
+  const arms = fs.readFileSync('src/components/DynastyArms.jsx', 'utf8');
+  assert.match(arms, /\n  ciervo: \{box: \[100, 100\], d: 'M/);
 });
