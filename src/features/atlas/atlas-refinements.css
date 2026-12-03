@@ -39,11 +39,9 @@ html[data-eade-theme] .wrap.wrap .bio-head-actions{gap:2px}
    barra de iconos. `.wrap.wrap` iguala la especificidad del tema oscuro. */
 
 /* Barra: iconos con etiqueta flotante; solo búsqueda y año ocupan espacio. */
-html[data-eade-theme] .wrap.wrap :is(.compare-main-btn,.favorites-trigger,.atlas-tools-menu>summary,.atlas-panels-menu>summary,.workspace-toolbar-actions .nav-btn.ui-tip){width:34px;min-width:34px;height:34px;padding:0;display:inline-grid;place-items:center;justify-content:center;gap:0}
+html[data-eade-theme] .wrap.wrap :is(.favorites-trigger,.atlas-tools-menu>summary,.workspace-toolbar-actions .nav-btn.ui-tip){width:34px;min-width:34px;height:34px;padding:0;display:inline-grid;place-items:center;justify-content:center;gap:0}
 html[data-eade-theme] .wrap.wrap .compare-split-control{display:inline-flex;align-items:center}
-html[data-eade-theme] .wrap.wrap .compare-menu-btn{width:20px;min-width:20px;height:34px;padding:0;border-radius:999px}
 html[data-eade-theme] .wrap.wrap .favorites-trigger{position:relative}
-html[data-eade-theme] .wrap.wrap .favorites-trigger .favorite-star-symbol{color:var(--eade-gold);fill:color-mix(in srgb,var(--eade-gold) 22%,transparent)}
 html[data-eade-theme] .wrap.wrap .favorites-count{position:absolute;top:2px;right:0;min-width:15px;height:15px;padding:0 4px;border-radius:999px;background:var(--eade-wine-fill);color:#fff8ef;font:700 var(--fs-2xs, 10px)/15px var(--eade-sans);text-align:center}
 html[data-eade-theme] .wrap.wrap .workspace-toolbar-actions .nav-controls{gap:2px}
 html[data-eade-theme] .wrap.wrap .favorites-clear{display:flex;justify-content:flex-end;padding:8px 4px 2px}
@@ -228,3 +226,46 @@ html[data-eade-theme] .wrap.wrap .connection-controls .connection-search :is(li 
    el mapa y el año global se ven a la vez al desplazarse. */
 html[data-eade-theme] .wrap.wrap .workspace-topbar{position:sticky;top:calc(var(--atlas-header-offset,0px) + var(--atlas-toolbar-height,0px) - var(--atlas-topbar-tuck,0px));z-index:35;background:color-mix(in srgb,var(--eade-paper) 94%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 @media(max-height:560px){html[data-eade-theme] .wrap.wrap .workspace-topbar{position:relative;top:auto}}
+
+/* 6.5.1 · Lo importante, a la vista y con nombre: paneles, Conectar y Compartir llevan texto;
+   Guardados, Ayuda y Herramientas siguen como iconos. */
+html[data-eade-theme] .wrap.wrap .workspace-toolbar-view{display:flex;align-items:center;gap:10px;flex-wrap:nowrap}
+html[data-eade-theme] .wrap.wrap .atlas-panel-toggles{display:inline-flex;gap:4px}
+html[data-eade-theme] .wrap.wrap :is(.atlas-panel-toggle,.atlas-text-action){display:inline-flex;align-items:center;gap:6px;width:auto;min-width:0;height:34px;padding:0 11px;border:1px solid var(--eade-border);border-radius:var(--r-pill);background:transparent;color:var(--eade-ink);font:600 var(--fs-xs,11px)/1 var(--eade-sans);white-space:nowrap;cursor:pointer}
+html[data-eade-theme] .wrap.wrap :is(.atlas-panel-toggle,.atlas-text-action)>svg{flex:none;color:var(--eade-wine)}
+html[data-eade-theme] .wrap.wrap :is(.atlas-panel-toggle,.atlas-text-action):hover:not(:disabled){border-color:var(--eade-wine);color:var(--eade-wine)}
+html[data-eade-theme] .wrap.wrap :is(.atlas-panel-toggle[aria-pressed=true],.atlas-text-action.active){background:var(--eade-paper-bright);border-color:var(--eade-wine);color:var(--eade-wine);box-shadow:inset 0 0 0 1px var(--eade-wine)}
+html[data-eade-theme] .wrap.wrap .atlas-panel-toggle:disabled{opacity:.45;cursor:default}
+html[data-eade-theme] .wrap.wrap .atlas-panel-count{display:inline-block;min-width:16px;margin-left:5px;padding:0 4px;border-radius:999px;background:var(--eade-wine-fill);color:#fff8ef;font:700 var(--fs-2xs,10px)/16px var(--eade-sans);text-align:center}
+html[data-eade-theme] .wrap.wrap .workspace-toolbar-actions .nav-controls{gap:4px;align-items:center}
+html[data-eade-theme] .wrap.wrap .tree-center-btn:disabled{opacity:.4;cursor:default}
+/* Hasta 1260 px la escena ocupa su propia fila y las dos mitades se reparten la segunda. */
+@media(min-width:701px) and (max-width:1260px){
+  html[data-eade-theme] .wrap.wrap .atlas-toolbar{grid-template-columns:minmax(0,1fr) auto;row-gap:8px}
+  html[data-eade-theme] .wrap.wrap .atlas-toolbar .atlas-scene-switch{grid-column:1/-1;grid-row:1;justify-self:center}
+  html[data-eade-theme] .wrap.wrap .atlas-toolbar .workspace-toolbar-view{grid-column:1;grid-row:2}
+  html[data-eade-theme] .wrap.wrap .atlas-toolbar .workspace-toolbar-actions{grid-column:2;grid-row:2}
+}
+@media(min-width:701px) and (max-width:920px){
+  html[data-eade-theme] .wrap.wrap :is(.atlas-panel-toggle,.atlas-text-action)>svg{display:none}
+  html[data-eade-theme] .wrap.wrap :is(.atlas-panel-toggle,.atlas-text-action){padding:0 9px}
+}
+/* Móvil: la escena y «Herramientas» comparten fila; al desplegarlo aparecen vistas, paneles y acciones. */
+@media(max-width:700px){
+  html[data-eade-theme] .wrap.wrap .atlas-toolbar{grid-template-columns:minmax(0,1fr) auto}
+  html[data-eade-theme] .wrap.wrap .atlas-toolbar .atlas-scene-switch{grid-column:1;justify-content:flex-start;min-width:0}
+  html[data-eade-theme] .wrap.wrap .atlas-toolbar .atlas-tools-toggle{display:inline-flex;grid-column:2;grid-row:1;width:auto;min-height:44px;gap:6px;color:var(--eade-wine);font-weight:600}
+  html[data-eade-theme] .wrap.wrap .atlas-toolbar .workspace-topbar-secondary.is-expanded{grid-column:1/-1;display:grid!important;gap:10px}
+  html[data-eade-theme] .wrap.wrap .workspace-toolbar-view{flex-wrap:wrap}
+  html[data-eade-theme] .wrap.wrap :is(.atlas-panel-toggle,.atlas-text-action){height:44px}
+  html[data-eade-theme] .wrap.wrap .workspace-toolbar-actions{justify-content:flex-start}
+  html[data-eade-theme] .wrap.wrap .workspace-toolbar-actions .nav-controls{flex-wrap:wrap;justify-content:flex-start}
+  html[data-eade-theme] .wrap.wrap .history-playback-controls{display:flex;grid-column:3;grid-row:1}
+  html[data-eade-theme] .wrap.wrap .workspace-toolbar-year .history-playback-btn{min-width:44px;height:44px}
+}
+
+/* 6.5.1 · La cobertura documental, dentro de Estadísticas. */
+.stats-coverage-link{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:18px;padding:14px 16px;border:1px solid var(--eade-border,#D9CFB6);border-radius:var(--r-md,10px)}
+.stats-coverage-link h3{margin:0 0 4px}
+.stats-coverage-link p{margin:0;color:var(--eade-muted,#7d7362)}
+@media(max-width:700px){.stats-coverage-link{flex-direction:column;align-items:flex-start}}

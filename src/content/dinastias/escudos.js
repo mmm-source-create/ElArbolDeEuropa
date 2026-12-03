@@ -293,7 +293,7 @@ export const ESCUDOS = Object.freeze({
   'Brabante': {blason: 'De sable, un león rampante de oro.', capas: [['campo', 'sable'], ['figura', 'leon', 'oro']]},
   'Dampierre': {blason: 'De oro, un león rampante de sable.', capas: [['campo', 'oro'], ['figura', 'leon', 'sable']],
     nota: 'Las armas de Flandes.'},
-  'Nassau': {blason: 'De azur, sembrado de billetes de oro, un león rampante de oro coronado del mismo, armado y linguado de gules.', capas: [['campo', 'azur'], ['sembrado', 'billete', 'oro', .1, 14], ['figura', 'leon', 'oro']],nota:'Al león del modelo Wapen Nassauw se añade la corona del modelo de Nassau-Saarbrücken.'},
+  'Nassau': {blason: 'De azur, sembrado de billetes de oro, un león rampante de oro coronado del mismo, armado y linguado de gules.', capas: [['campo', 'azur'], ['sembrado', 'billete', 'oro', .1, 14], ['figura', 'leon', 'oro']],nota:'Es el mismo blasón que el del condado de Borgoña; se muestra con el dibujo de Ivrea.'},
   'La Marck': {blason: 'De oro, una faja jaquelada de plata y gules.', capas: [['campo', 'oro'], ['faja-jaquelada', 'plata', 'gules']]},
   'Saboya': {blason: 'De gules, una cruz de plata.', capas: [['campo', 'gules'], ['cruz', 'plata']]},
   'Médici': {blason: 'De oro, cinco roeles de gules y, en jefe, uno mayor de azur cargado de tres flores de lis de oro.', capas: [['campo', 'oro'], ['medici']],

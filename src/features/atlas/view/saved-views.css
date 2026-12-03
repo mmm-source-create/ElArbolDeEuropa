@@ -1,4 +1,4 @@
-/* 6.5.0 · Vistas guardadas: mismo menú que los favoritos, con formulario de nombre. */
+/* 6.5.0 · Vistas guardadas. 6.5.1 · «Guardados»: personas favoritas y vistas en un solo menú, con dos pestañas. */
 .wrap .saved-views-menu{width:min(340px,calc(100vw - 34px));display:grid;gap:8px;background:var(--eade-paper-bright,#FFFDF7);border-color:var(--eade-border,#D9CFB6);color:var(--eade-ink,#2c2620)}
 .wrap .saved-views-form{display:grid;gap:4px;padding:2px 4px 4px}
 .wrap .saved-views-form label{font:600 var(--fs-xs,11px) var(--eade-sans);color:var(--eade-ink,#2c2620)}
@@ -9,15 +9,21 @@
 .wrap .saved-views-form button[type=submit]:disabled{opacity:.45;cursor:default}
 .wrap .saved-views-status{min-height:1em;color:var(--eade-muted,#7d7362);font:var(--fs-2xs,10px) var(--eade-sans)}
 .wrap .saved-views-list{margin:0;padding:0;list-style:none;max-height:min(300px,45dvh)}
-.wrap .saved-view-row{grid-template-columns:minmax(0,1fr) 26px 25px}
+.wrap .saved-view-row{grid-template-columns:minmax(0,1fr) 26px 26px 25px}
 .wrap .saved-view-row>.saved-view-open{display:grid;gap:2px;white-space:normal}
 .wrap .saved-view-open>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--eade-ink,#2c2620)}
 .wrap .saved-view-open:hover>span{color:var(--eade-wine,#7A2E2E)}
 .wrap .saved-view-open>small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--eade-muted,#7d7362);font-size:var(--fs-2xs,10px)}
 .wrap .saved-view-edit{display:grid;place-items:center;width:26px;height:26px;padding:0;border:0;background:none;color:var(--eade-muted,#A08F76);cursor:pointer}
 .wrap .saved-view-edit:hover,.wrap .saved-view-row .favorite-remove:hover{color:var(--eade-wine,#7A2E2E)}
-.wrap .saved-view-rename{grid-column:1/3;display:grid;grid-template-columns:minmax(0,1fr) 26px;gap:4px;align-items:center;padding:4px 0}
+.wrap .saved-view-rename{grid-column:1/4;display:grid;grid-template-columns:minmax(0,1fr) 26px;gap:4px;align-items:center;padding:4px 0}
 .wrap .saved-view-rename button{display:grid;place-items:center;height:26px;border:0;background:none;color:var(--eade-wine,#7A2E2E);cursor:pointer}
 .wrap .saved-views-note{color:var(--eade-muted,#7d7362);font:var(--fs-2xs,10px) var(--eade-sans);padding:0 4px}
 .wrap .saved-views-menu .favorites-menu-head{padding-bottom:0}
-@media(max-width:700px){.wrap .saved-views-control{position:static}.wrap .saved-views-menu{left:0;right:0;width:auto;max-width:none}.wrap .saved-views-form input,.wrap .saved-views-form button[type=submit]{height:44px}.wrap .saved-view-edit,.wrap .saved-view-row .favorite-remove{min-height:44px}.wrap .saved-view-row{grid-template-columns:minmax(0,1fr) 44px 44px}}
+
+.wrap .saved-tabs{display:grid;grid-template-columns:1fr 1fr;gap:2px;padding:3px;border-radius:var(--r-pill,999px);background:var(--eade-paper-soft,#f3ecdc)}
+.wrap .saved-tabs button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:30px;border:0;border-radius:var(--r-pill,999px);background:none;color:var(--eade-muted,#7d7362);font:600 var(--fs-xs,11px) var(--eade-sans);cursor:pointer}
+.wrap .saved-tabs button>span{min-width:16px;padding:0 5px;border-radius:999px;background:color-mix(in srgb,var(--eade-ink,#2c2620) 8%,transparent);font-size:var(--fs-2xs,10px);line-height:16px}
+.wrap .saved-tabs button[aria-selected=true]{background:var(--eade-paper-bright,#FFFDF7);color:var(--eade-wine,#7A2E2E);box-shadow:0 1px 3px #0000001a}
+.wrap .saved-tab-panel{display:grid;gap:8px}
+@media(max-width:700px){.wrap .saved-views-control{position:static}.wrap .saved-views-menu{left:0;right:0;width:auto;max-width:none}.wrap .saved-views-form input,.wrap .saved-views-form button[type=submit]{height:44px}.wrap .saved-view-edit,.wrap .saved-view-row .favorite-remove{min-height:44px}.wrap .saved-view-row{grid-template-columns:minmax(0,1fr) 44px 44px 44px}.wrap .saved-tabs button{min-height:44px}}

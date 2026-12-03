@@ -30,7 +30,7 @@ test('645: the three new women have bilingual records with reference works',()=>
  }
 });
 test('645: seven houses resolve the chosen arms with bilingual blazons and credits',()=>{
- const files={Pignatelli:'pignatelli',Fieschi:'fieschi',Dandolo:'dandolo',Cornaro:'cornaro','La Cerda':'la-cerda-antes-1376',Molina:'molina','Ivrea-Chalon':'chalon'};
+ const files={Pignatelli:'pignatelli',Fieschi:'fieschi',Dandolo:'dandolo',Cornaro:'cornaro','La Cerda':'la-cerda-antes-1376',Molina:'molina','Ivrea-Chalon':'ivrea-chalon'};
  for(const [house,file]of Object.entries(files)){
   const arms=escudoDe(house);assert.equal(arms.imagen.archivo,`/escudos/${file}.svg`);assert(arms.en.blazon&&arms.en.note&&arms.imagen.en.modifications);
   const svg=fs.readFileSync(`public/escudos/${file}.svg`,'utf8');assert.match(svg,/viewBox=/);assert(!/<metadata|sodipodi:namedview|inkscape:perspective/.test(svg));

@@ -2,7 +2,7 @@ import {safeStoryReturn} from '../stories/storyModel.js';
 import {DEFAULT_SITE_URL} from '../../app/siteConfig.js';
 export const ATLAS_SESSION_KEY = 'eade.atlasSession.v29';
 const arrayFields = ['territorios', 'dinastias', 'titulos', 'siglos', 'relaciones', 'collapsedIds', 'dinastiasExpandidas', 'territoriosExpandidos'];
-const stringFields = ['query', 'selectedId', 'origen', 'destino', 'focoId', 'eventoSeleccionadoId', 'historiaActivaId'];
+const stringFields = ['query', 'selectedId', 'focoId', 'eventoSeleccionadoId', 'historiaActivaId'];
 const strings = values => Array.isArray(values) ? [...new Set(values.filter(v => typeof v === 'string' && v.length < 500))].slice(0, 3000) : [];
 const finite = (v, fallback, min, max) => typeof v === 'number' && Number.isFinite(v) ? Math.max(min, Math.min(max, v)) : fallback;
 
@@ -26,8 +26,8 @@ export function sanitizeSession(value, nested = false) {
   for (const [key, options, fallback] of [
     ['atlasScene', ['atlas','europa'], 'atlas'],
     ['territorialFilterMode',['associated','government'],'associated'],
-    ['mode', ['view','compare','foco','conexion'], 'view'], ['timelineMode', ['personas','eventos','ambos'], 'personas'],
-    ['modoComparacion', ['corto','sangre','matrimonio','rutas'], 'corto'], ['focoAlcance', ['cercana','ascendencia','descendencia'], 'cercana'],
+    ['mode', ['view','foco','conexion'], 'view'], ['timelineMode', ['personas','eventos','ambos'], 'personas'],
+    ['focoAlcance', ['cercana','ascendencia','descendencia'], 'cercana'],
   ]) out[key] = options.includes(value[key]) ? value[key] : fallback;
   out.soloFavoritos = value.soloFavoritos === true;
   out.soloDocumentados = value.soloDocumentados === true;
@@ -54,7 +54,6 @@ export function sanitizeSession(value, nested = false) {
     const snapshot = value.historiaSnapshot;
     const clean = sanitizeSession({ ...snapshot, selectedId: snapshot.seleccionId, version: 1 }, true);
     out.historiaSnapshot = { ...clean, seleccionId: clean.selectedId,
-      compareRouteIndex: Math.floor(finite(snapshot.compareRouteIndex, 0, 0, 100)),
       rutaAnterior: typeof snapshot.rutaAnterior === 'string' && (/^\/es(?:\/|\?|$)/.test(snapshot.rutaAnterior) || safeStoryReturn('?'+new URLSearchParams({regreso:snapshot.rutaAnterior}))) ? snapshot.rutaAnterior : '/es/?atlas=1',
       historiaAbiertaDesdeEnlace: snapshot.historiaAbiertaDesdeEnlace === true,
     };

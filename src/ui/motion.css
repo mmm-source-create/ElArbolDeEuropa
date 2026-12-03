@@ -14,27 +14,18 @@
 .ui-segments>button:focus-visible{outline:2px solid var(--eade-wine);outline-offset:2px}
 .ui-progress{height:5px;border-radius:999px;background:var(--eade-border);overflow:hidden;width:100%}
 .ui-progress-fill{display:block;height:100%;width:100%;border-radius:inherit;background:var(--eade-wine);transform-origin:left center;transition:transform .65s cubic-bezier(.22,1,.36,1)}
-.ui-action-dial{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(22px,env(safe-area-inset-bottom));z-index:45;font:600 var(--fs-sm, 12px)/1.2 var(--eade-sans)}
-.ui-action-dial-trigger{width:49px;height:49px;display:grid;place-items:center;margin-left:auto;border:1px solid var(--eade-border-strong);border-radius:50%;background:var(--eade-paper-bright);color:var(--eade-wine);box-shadow:0 5px 20px #2c262026;cursor:pointer;transition:transform .25s,background .25s}
-.ui-action-dial.is-open .ui-action-dial-trigger svg{transform:rotate(45deg)}
-.ui-action-dial-trigger svg{transition:transform .3s cubic-bezier(.22,1,.36,1)}
-.ui-action-dial-list{display:grid;gap:9px;margin-bottom:12px;justify-items:end}
-.ui-action-dial-list[hidden]{display:none}
-.ui-action-dial-list>button{display:flex;align-items:center;gap:13px;border:1px solid var(--eade-border);border-radius:999px;background:var(--eade-paper-bright);color:var(--eade-ink);padding:11px 14px;box-shadow:0 4px 14px #2c262015;cursor:pointer;animation:ui-action-enter .28s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(var(--order) * 30ms)}
-.ui-action-dial-list>button:disabled{opacity:.5;cursor:default}
-.ui-action-dial :focus-visible{outline:2px solid var(--eade-wine);outline-offset:3px}
 @keyframes ui-action-enter{from{opacity:0;transform:translateY(10px) scale(.94)}to{opacity:1;transform:none}}
 :is(.public-primary,.public-secondary,.desafio-primary,.desafio-secondary,.desafio-mode-card,.desafio-option,.atlas-tools-toggle,.atlas-toolbar-menu>summary,.tree-nav-btn,.bio-tabs button){transition:background .2s,border-color .2s,color .2s,box-shadow .2s,transform .22s cubic-bezier(.22,1,.36,1)}
 :is(.public-primary,.desafio-primary){position:relative;overflow:hidden;isolation:isolate}
 :is(.public-primary,.desafio-primary)::after{content:"";position:absolute;inset:-70% -50%;background:linear-gradient(105deg,transparent 40%,#ffffff22 50%,transparent 60%);transform:translateX(-75%);pointer-events:none;z-index:-1;transition:transform .7s cubic-bezier(.16,1,.3,1)}
 :is(.public-primary,.desafio-primary):is(:hover,:focus-visible)::after{transform:translateX(75%)}
-:is(.public-primary,.public-secondary,.desafio-primary,.desafio-secondary,.desafio-mode-card,.desafio-option,.ui-action-dial-trigger):active:not(:disabled){transform:translateY(1px) scale(.985)}
+:is(.public-primary,.public-secondary,.desafio-primary,.desafio-secondary,.desafio-mode-card,.desafio-option):active:not(:disabled){transform:translateY(1px) scale(.985)}
 :is(.public-section-heading>a,.public-about-actions>a,.site-nav>a,.story-pagination>a,.public-home-year,.home-text-link){text-decoration:none;background-image:linear-gradient(currentColor,currentColor);background-position:0 calc(100% - 2px);background-repeat:no-repeat;background-size:0 1px;transition:background-size .3s cubic-bezier(.22,1,.36,1),color .2s}
 :is(.public-section-heading>a,.public-about-actions>a,.site-nav>a,.story-pagination>a,.public-home-year,.home-text-link):is(:hover,:focus-visible){background-size:100% 1px}
 :is(.desafio-feedback,.desafio-fast-feedback,.desafio-record,.desafio-learning-end){animation:ui-confirm-settle .4s cubic-bezier(.22,1,.36,1) both}
 @keyframes ui-confirm-settle{from{opacity:0;transform:translateY(6px) scale(.99)}to{opacity:1;transform:none}}
 html[data-eade-motion="reduce"] .ui-odometer-reel{animation:none!important}
-@media(prefers-reduced-motion:reduce){.ui-odometer-reel,.ui-action-dial-list>button,:is(.desafio-feedback,.desafio-fast-feedback,.desafio-record,.desafio-learning-end){animation:none!important}.ui-segments-indicator,.ui-progress-fill,:is(.public-primary,.desafio-primary)::after,.ui-action-dial-trigger svg{transition:none}.ui-action-dial-list>button{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.ui-odometer-reel,:is(.desafio-feedback,.desafio-fast-feedback,.desafio-record,.desafio-learning-end){animation:none!important}.ui-segments-indicator,.ui-progress-fill,:is(.public-primary,.desafio-primary)::after{transition:none}}
 
 .ui-favorite-star{--star:var(--eade-gold);position:relative;width:32px;height:32px;display:grid;place-items:center;padding:0;border:0;border-radius:999px;background:transparent;color:var(--eade-muted-soft);cursor:pointer;transition:background .2s,color .2s}
 .ui-favorite-star:hover{background:var(--eade-paper-soft);color:var(--star)}

@@ -241,6 +241,8 @@
   ],
   "redirects": [
     {"source":"/","destination":"/es","permanent":true},
+    {"source":"/es/persona/federico-ii-de-wurttemberg","destination":"/es/persona/federico-i-de-wurtemberg","permanent":true,"workerFirst":false},
+    {"source":"/en/person/frederick-ii-of-wurttemberg","destination":"/en/person/frederick-i-king-of-wurttemberg","permanent":true,"workerFirst":false},
     {"source":"/en/territory/galicia-volinia","destination":"/en/territory/galicia-volhynia","statusCode":301,"workerFirst":false},
     {"source":"/es/persona/sancha-de-aragon","destination":"/es/persona/sancia-de-aragon","permanent":true,"workerFirst":false},
     {"source":"/es/persona/sancha-de-aragon/","destination":"/es/persona/sancia-de-aragon","permanent":true,"workerFirst":false},

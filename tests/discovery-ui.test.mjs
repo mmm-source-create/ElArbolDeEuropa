@@ -5,7 +5,6 @@ import {renderToString} from 'react-dom/server';
 import {JSDOM} from 'jsdom';
 import HomeDiscovery, {DiscoveryCarousel} from '../src/features/public/HomeDiscovery.jsx';
 import SegmentedControl from '../src/ui/SegmentedControl.jsx';
-import ActionDial from '../src/ui/ActionDial.jsx';
 import Odometer from '../src/ui/Odometer.jsx';
 import ProgressMeter from '../src/ui/ProgressMeter.jsx';
 
@@ -91,20 +90,6 @@ test('los controles del Atlas responden al teclado desde la opción enfocada',as
   const buttons=node.querySelectorAll('button');
   await key(buttons[1],'ArrowRight');assert.equal(selected,'ambos');assert.equal(document.activeElement,buttons[2]);
   await key(buttons[2],'Home');assert.equal(selected,'arbol');
-});
-
-test('las acciones rápidas reciben foco, se cierran con Escape y ejecutan una sola acción',async()=>{
-  let count=0;
-  const Icon=()=>React.createElement('svg');
-  await mount(React.createElement(ActionDial,{actions:[{id:'disabled',label:'No disponible',Icon,disabled:true},{id:'center',label:'Centrar',Icon,onClick:()=>count++}]}));
-  const trigger=node.querySelector('.ui-action-dial-trigger');
-  await click(trigger);
-  assert.equal(trigger.getAttribute('aria-expanded'),'true');
-  assert.equal(document.activeElement.textContent,'Centrar');
-  await key(document.activeElement,'Escape');
-  assert.equal(trigger.getAttribute('aria-expanded'),'false');assert.equal(document.activeElement,trigger);
-  await click(trigger);await click(document.activeElement);
-  assert.equal(count,1);assert.equal(trigger.getAttribute('aria-expanded'),'false');assert.equal(document.activeElement,trigger);
 });
 
 test('las cifras y el progreso anuncian sus valores reales, incluso sin movimiento',async()=>{

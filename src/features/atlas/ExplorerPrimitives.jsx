@@ -133,7 +133,7 @@ function calcularEstadisticas(personas) {
   };
 }
 
-export function ModalProyecto({ seccion, onClose, persona, personasVista = PERSONAS, onStartHistoria, locale='es' }) {
+export function ModalProyecto({ seccion, onClose, persona, personasVista = PERSONAS, onStartHistoria, onOpenCoverage, locale='es' }) {
   const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value;
   const storyCopy=story=>en?(englishStoriesRuntime.stories[story.id]?.content||ENGLISH_STORIES[story.id]||{}):{};
   const [alcanceEstadisticas, setAlcanceEstadisticas] = useState("base");
@@ -277,6 +277,8 @@ export function ModalProyecto({ seccion, onClose, persona, personasVista = PERSO
                   <div><span>{tr('Más hijos registrados en este conjunto','Most recorded children in this set')}</span><strong>{estadisticas.descendencia.persona.nombre}</strong><small>{estadisticas.descendencia.total} {tr('hijos/as presentes en el ámbito seleccionado','children present in the selected scope')}</small></div>
                 )}
               </div>
+              {/* 6.5.1 · La cobertura documental vive con las estadísticas, fuera de la barra del Atlas. */}
+              {onOpenCoverage && <div className="stats-coverage-link"><div><h3>{tr('Cobertura documental','Documentary coverage')}</h3><p>{tr('Qué datos de la base tienen ya una fuente precisa y cuáles quedan por revisar.','Which facts in the database already have a precise source and which remain to be reviewed.')}</p></div><button type="button" className="story-start-btn" onClick={onOpenCoverage}>{tr('Ver la cobertura','View coverage')}</button></div>}
             </>
           )}
 

@@ -1,3 +1,4 @@
+import {LABELS_651,NOTES_651} from './vocabulary651.js';
 import {LABELS_644,NOTES_644} from './vocabulary644.js';
 import {MAP_LABELS_642,MAP_NOTES_642} from './mapVocabulary642.js';
 import {LABELS_642,NOTES_642} from './vocabulary642.js';
@@ -37,7 +38,7 @@ import {CLAIM_TEXTS_621} from './claimTexts621.js';
 export const PROFILE_LABELS = {
  ...LABELS_6311,
  ...LABELS_641,
- ...LABELS_642, ...MAP_LABELS_642, ...LABELS_645, ...LABELS_646,
+ ...LABELS_642, ...MAP_LABELS_642, ...LABELS_645, ...LABELS_646, ...LABELS_651,
  'Tirol y Austria Anterior':'Tyrol and the Austrian Forelands',
  'Horda de Oro':'Golden Horde','Condado de Charolais':'County of Charolais',
  ...LABELS_622,
@@ -110,7 +111,7 @@ export const ENGLISH_NAMES = {
 
 export const PROFILE_NOTES = {
  ...NOTES_6311,
- ...NOTES_641, ...NOTES_642, ...MAP_NOTES_642, ...NOTES_645, ...NOTES_646,
+ ...NOTES_641, ...NOTES_642, ...MAP_NOTES_642, ...NOTES_645, ...NOTES_646, ...NOTES_651,
  ...NOTES_622,
  ...NOTES_636,
  ...NOTES_637,...NOTES_638,...NOTES_ARCHDUCAL_638,

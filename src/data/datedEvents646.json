@@ -4570,11 +4570,11 @@
     "seleccion": "6.4.6",
     "tipo": "nacimiento",
     "titulo": {
-      "es": "Nacimiento de Federico II de Württemberg",
-      "en": "Birth of Frederick II of Württemberg"
+      "es": "Nacimiento de Federico I de Wurtemberg",
+      "en": "Birth of Frederick I of Württemberg"
     },
     "personas": [
-      "FRED2WURTT"
+      "FREDERIC1WURTTKING"
     ],
     "inicio": {
       "valor": "1754-11-06",
@@ -4592,7 +4592,7 @@
     ],
     "destino": {
       "tipo": "persona",
-      "id": "FRED2WURTT"
+      "id": "FREDERIC1WURTTKING"
     }
   },
   {
@@ -4990,11 +4990,11 @@
     "seleccion": "6.4.6",
     "tipo": "fallecimiento",
     "titulo": {
-      "es": "Fallecimiento de Federico II de Württemberg",
-      "en": "Death of Frederick II of Württemberg"
+      "es": "Fallecimiento de Federico I de Wurtemberg",
+      "en": "Death of Frederick I of Württemberg"
     },
     "personas": [
-      "FRED2WURTT"
+      "FREDERIC1WURTTKING"
     ],
     "inicio": {
       "valor": "1816-10-30",
@@ -5012,7 +5012,7 @@
     ],
     "destino": {
       "tipo": "persona",
-      "id": "FRED2WURTT"
+      "id": "FREDERIC1WURTTKING"
     }
   },
   {
