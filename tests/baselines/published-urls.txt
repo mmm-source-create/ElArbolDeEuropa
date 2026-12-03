@@ -1418,6 +1418,7 @@
 /en/person/constanza-de-antioquia
 /en/person/constanza-manuel-of-villena
 /en/person/contessina-de-bardi
+/en/person/cormac-laidir-og-maccarthy
 /en/person/cosimo-de-medici
 /en/person/cosimo-i-de-medici
 /en/person/cosimo-ii-of-tuscany
@@ -1484,6 +1485,8 @@
 /en/person/donal-maccarthy-mor
 /en/person/donogh-o-brien
 /en/person/donogh-o-brien-count-of-thomond
+/en/person/donough-maccarthy-1st-earl-of-clancarty
+/en/person/donough-maccarthy-4th-earl-of-clancarty
 /en/person/dorde-brankovic-maksim
 /en/person/dorothea-of-brandenburg
 /en/person/dorothea-of-bulgaria
@@ -2677,6 +2680,7 @@
 /en/person/july-iii
 /en/person/juraj-iv-zrinski
 /en/person/juraj-v-zrinski
+/en/person/justin-maccarthy-viscount-mountcashel
 /en/person/jutta-of-thuringia
 /en/person/kaikhosro-of-kartli
 /en/person/kaliman-i-asen
@@ -7842,6 +7846,7 @@
 /es/persona/constanza-manuel-de-villena
 /es/persona/constanza-maria-de-padilla
 /es/persona/contessina-de-bardi
+/es/persona/cormac-laidir-og-maccarthy
 /es/persona/cosme-de-medici
 /es/persona/cosme-i-de-toscana
 /es/persona/cosme-ii-de-toscana
@@ -7937,6 +7942,8 @@
 /es/persona/donal-maccarthy-mor
 /es/persona/donogh-o-brien
 /es/persona/donogh-o-brien-conde-de-thomond
+/es/persona/donough-maccarthy-i-conde-de-clancarty
+/es/persona/donough-maccarthy-iv-conde-de-clancarty
 /es/persona/dorde-brankovic-maximo
 /es/persona/dorotea-de-brandeburgo
 /es/persona/dorotea-de-bulgaria
@@ -9132,6 +9139,7 @@
 /es/persona/julio-mazarino
 /es/persona/juraj-iv-zrinski
 /es/persona/juraj-v-zrinski
+/es/persona/justin-maccarthy-vizconde-de-mountcashel
 /es/persona/jutta-de-turingia
 /es/persona/kaijosro-de-kartli
 /es/persona/kaliman-i-asen

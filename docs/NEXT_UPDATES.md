@@ -1,6 +1,10 @@
 # Próximas actualizaciones / Upcoming updates
 
+[6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy. Pendiente: Fínghin MacCarthy y Callann (1261), sin fuente accesible.
+
 [6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
+
+Release 6.5.3 fixes the Saved menu, shows fifteen houses on the home page, adds 22 portraits and the MacCarthy history and arms.
 
 Release 6.5.2 makes calendars coherent (calculated equivalents, calendar in force per territory), adds 100 exact government bounds for 1786–1808 and Constance of Sicily, and proposes the monthly date model for [V7](v7/fechas-mensuales-y-mapas.md). Pending for V7: 130 bounds of 1789–1815 without a month, extending the Atlas to 31 December 1815, dating map changes and adapting the date bar.
 

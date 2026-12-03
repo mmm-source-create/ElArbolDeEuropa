@@ -41,7 +41,7 @@ test('50 previous pending claims have individual citations, separate from new re
  for(const row of ledger){assert.equal(row.before,'pending');const p=PERSONAS.find(p=>p.id===row.id.split(':')[1]),old=personClaims(p,previous).find(c=>c.id===row.id),claim=personClaims(p).find(c=>c.id===row.id);assert.equal(old.certainty,'pending',row.id);assert.equal(claim.certainty,'documented');assert.equal(claim.value,row.value);assert(claim.sources.every(s=>s.url.startsWith('https:')&&s.locator));assert(!Object.hasOwn(POLISH_PROFILES,p.id));}
  // 6.1.2: four Moravian governments of Bohemian kings, still pending review.
  // 6.1.3: the 51 new people’s governments and unmatched dates remain pending.
- assert.equal(coverageReport(PERSONAS).totals.pending,4290); // 6.5.2: twenty pending reigns of 1786–1808 now have sourced bounds. 6.4.5: Tinatin Avalishvili’s death year awaits its own source.
+ assert.equal(coverageReport(PERSONAS).totals.pending,4289); // 6.5.3: the death of Domnall Mór MacCarthy is documented by the Annals of Inisfallen. // 6.5.2: twenty pending reigns of 1786–1808 now have sourced bounds. 6.4.5: Tinatin Avalishvili’s death year awaits its own source.
   // 6.3.7: two previously pending Polish-Lithuanian mandates of Henry III are documented. // 6.3.4: 81 pending crown titles (Lusatias, Slavonia, Provence, Cromwell, Fernando IV, Savoy)
 });
 test('Visconti and Sforza portraits retain identity, artwork dates and bilingual rights; later user selections retain explicit attribution',()=>{

@@ -1,5 +1,6 @@
 import {SOURCES_651} from './sources651.js';
 import {SOURCES_652} from './sources652.js';
+import {SOURCES_653} from './sources653.js';
 import {SOURCES_646} from './sources646.js';
 import {SOURCES_645} from './sources645.js';
 import {SOURCES_642} from './sources642.js';
@@ -1477,8 +1478,8 @@ export const SOURCES = [
     ]
   },
   {
-    "titulo": "Domnall Mór MacCarthy",
-    "url": "https://www.dib.ie/biography/maccarthy-mor-mac-carthaigh-domhnall-donal-a5007",
+    "titulo": "Annals of Inisfallen, AI1206.7 · CELT, University College Cork",
+    "url": "https://celt.ucc.ie/published/T100004/index.html",
     "grupo": "Irlanda",
     "territorios": [
       "Desmond",
@@ -1541,7 +1542,7 @@ for (const source of [...GERMAN_SWISS_SOURCES,...GERMANY_COMPLETION_SOURCES]) {
 }
 
 // A publication or article has one entry even when several editorial updates use it.
-for (const source of [...SOURCES_652,...SOURCES_651,...SOURCES_646,...SOURCES_645,...SOURCES_642,...SOURCES_641,...SOURCES_6311,...HOUSE_CLEANUP_SOURCES,...TREINTA_CASAS_SOURCES,...HERITAGE_EDITORIAL_SOURCES,...ROSES_DYNASTY_SOURCES,...Object.entries(POLISH_REFERENCES).flatMap(([id,refs])=>refs.map(f=>({...f,grupo:'Historia cultural y política',territorios:[],personas:[id]}))),...Object.entries(ROSES_PEOPLE_REFERENCES).flatMap(([id,refs])=>refs.map(f=>({...f,grupo:'Historia cultural y política',territorios:[],personas:[id]})))]) {
+for (const source of [...SOURCES_653,...SOURCES_652,...SOURCES_651,...SOURCES_646,...SOURCES_645,...SOURCES_642,...SOURCES_641,...SOURCES_6311,...HOUSE_CLEANUP_SOURCES,...TREINTA_CASAS_SOURCES,...HERITAGE_EDITORIAL_SOURCES,...ROSES_DYNASTY_SOURCES,...Object.entries(POLISH_REFERENCES).flatMap(([id,refs])=>refs.map(f=>({...f,grupo:'Historia cultural y política',territorios:[],personas:[id]}))),...Object.entries(ROSES_PEOPLE_REFERENCES).flatMap(([id,refs])=>refs.map(f=>({...f,grupo:'Historia cultural y política',territorios:[],personas:[id]})))]) {
   const previous=SOURCES.find(entry=>entry.url===source.url);
   if (!previous) { SOURCES.push(source); continue; }
   previous.personas=[...new Set([...previous.personas,...source.personas])];
