@@ -1,4 +1,5 @@
 import {SOURCES_651} from './sources651.js';
+import {SOURCES_652} from './sources652.js';
 import {SOURCES_646} from './sources646.js';
 import {SOURCES_645} from './sources645.js';
 import {SOURCES_642} from './sources642.js';
@@ -7,6 +8,7 @@ import {SOURCES_6311} from './sources6311.js';
 import {V622_RECORDS} from './v622/index.js';
 import {V603_REFERENCES} from './v603People.js';
 import {SUCCESSION_SOURCES_619} from '../evidence/successionDates619.js';
+import {NAPOLEONIC_SOURCES_652} from '../evidence/napoleonicDates652.js';
 import {SOURCES_620} from '../evidence/reviews620.js';
 import {V602_REFERENCES} from './v602References.js';
 import {POLISH_REFERENCES} from './polishReferences.js';
@@ -46,6 +48,7 @@ const DOGES_1400_1605 = [
 // A territorial reference supplies context; only explicit person IDs assign a biography.
 export const SOURCES = [
  ...SUCCESSION_SOURCES_619,
+ ...NAPOLEONIC_SOURCES_652,
  ...SOURCES_620,
  {titulo:'Deutsche Biographie · Götz von Berlichingen',url:'https://www.deutsche-biographie.de/sfz3943.html',grupo:'Historia cultural y política',territorios:['Sacro Imperio'],personas:['GOTZBERLICHINGEN']},
  ...Object.entries(V603_REFERENCES).flatMap(([id,refs])=>refs.map(f=>({...f,grupo:'Historia cultural y política',territorios:[],personas:[id]}))),
@@ -1538,7 +1541,7 @@ for (const source of [...GERMAN_SWISS_SOURCES,...GERMANY_COMPLETION_SOURCES]) {
 }
 
 // A publication or article has one entry even when several editorial updates use it.
-for (const source of [...SOURCES_651,...SOURCES_646,...SOURCES_645,...SOURCES_642,...SOURCES_641,...SOURCES_6311,...HOUSE_CLEANUP_SOURCES,...TREINTA_CASAS_SOURCES,...HERITAGE_EDITORIAL_SOURCES,...ROSES_DYNASTY_SOURCES,...Object.entries(POLISH_REFERENCES).flatMap(([id,refs])=>refs.map(f=>({...f,grupo:'Historia cultural y política',territorios:[],personas:[id]}))),...Object.entries(ROSES_PEOPLE_REFERENCES).flatMap(([id,refs])=>refs.map(f=>({...f,grupo:'Historia cultural y política',territorios:[],personas:[id]})))]) {
+for (const source of [...SOURCES_652,...SOURCES_651,...SOURCES_646,...SOURCES_645,...SOURCES_642,...SOURCES_641,...SOURCES_6311,...HOUSE_CLEANUP_SOURCES,...TREINTA_CASAS_SOURCES,...HERITAGE_EDITORIAL_SOURCES,...ROSES_DYNASTY_SOURCES,...Object.entries(POLISH_REFERENCES).flatMap(([id,refs])=>refs.map(f=>({...f,grupo:'Historia cultural y política',territorios:[],personas:[id]}))),...Object.entries(ROSES_PEOPLE_REFERENCES).flatMap(([id,refs])=>refs.map(f=>({...f,grupo:'Historia cultural y política',territorios:[],personas:[id]})))]) {
   const previous=SOURCES.find(entry=>entry.url===source.url);
   if (!previous) { SOURCES.push(source); continue; }
   previous.personas=[...new Set([...previous.personas,...source.personas])];

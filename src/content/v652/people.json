@@ -1,0 +1,43 @@
+{
+ "CONSTANZA1SIC": {
+  "name": "Constance I of Sicily",
+  "role": "Queen of Sicily and Holy Roman Empress consort",
+  "aliases": [
+   "Constance of Hauteville",
+   "Costanza d'Altavilla",
+   "Konstanze von Sizilien"
+  ],
+  "resumen": "Hija póstuma de Roger II, primer rey de Sicilia, y heredera del reino normando. Casada en 1186 con Enrique VI, fue reina de romanos y, desde 1191, emperatriz. Madre de Federico II, gobernó Sicilia con él tras la muerte de su marido y hasta su propia muerte en 1198.",
+  "summary": "The posthumous daughter of Roger II, the first king of Sicily, and heiress of the Norman kingdom. Married in 1186 to Henry VI, she became queen of the Romans and, from 1191, empress. The mother of Frederick II, she ruled Sicily with him after her husband's death and until her own death in 1198.",
+  "refs": [
+   {
+    "titulo": "Gerhard Baaken · Konstanze · Neue Deutsche Biographie 12 (1980)",
+    "url": "https://www.deutsche-biographie.de/pnd118565222.html"
+   },
+   {
+    "titulo": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Konstanze, Heiliges Römisches Reich, Kaiserin",
+    "url": "https://d-nb.info/gnd/118565222"
+   }
+  ],
+  "parts": [
+   [
+    "La heredera normanda",
+    "The Norman heiress",
+    "Nació en 1154, después de la muerte de su padre, Roger II de Sicilia, el 26 de febrero de ese año. Su madre fue Beatriz, hija del conde Gunter de Rethel. Su sobrino Guillermo II no tuvo hijos, y Constanza quedó como heredera del reino normando de Sicilia.",
+    "She was born in 1154, after the death of her father, Roger II of Sicily, on 26 February that year. Her mother was Beatrice, daughter of Count Günther of Rethel. Her nephew William II had no children, and Constance was left as heiress of the Norman kingdom of Sicily."
+   ],
+   [
+    "Reina y emperatriz",
+    "Queen and empress",
+    "Su compromiso con Enrique, hijo de Federico Barbarroja, se juró en Augsburgo el 29 de octubre de 1184. La boda se celebró en Milán el 27 de enero de 1186 y Constanza pasó a ser reina de romanos. Fue coronada emperatriz con su marido en 1191.",
+    "Her betrothal to Henry, son of Frederick Barbarossa, was sworn at Augsburg on 29 October 1184. The wedding took place at Milan on 27 January 1186, and Constance became queen of the Romans. She was crowned empress with her husband in 1191."
+   ],
+   [
+    "Madre de Federico II",
+    "Mother of Frederick II",
+    "El 26 de diciembre de 1194, al día siguiente de la coronación de Enrique en Palermo, dio a luz en Jesi a Federico. En sus documentos usó el título de reina de Sicilia, aunque no consta su coronación. Viuda en 1197, hizo de su hijo su corregente con el título real normando y en su testamento confió su tutela al papa Inocencio III. Murió en Palermo el 27 de noviembre de 1198.",
+    "On 26 December 1194, the day after Henry's coronation at Palermo, she gave birth to Frederick at Jesi. In her charters she used the title of queen of Sicily, although no coronation is recorded. Widowed in 1197, she made her son her co-ruler with the Norman royal title, and in her will entrusted his guardianship to Pope Innocent III. She died at Palermo on 27 November 1198."
+   ]
+  ]
+ }
+}

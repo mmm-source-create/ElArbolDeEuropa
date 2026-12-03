@@ -1386,6 +1386,7 @@
 /en/person/conradin-of-hohenstaufen
 /en/person/conrado-de-montferrato
 /en/person/constance-enriquez-of-castile
+/en/person/constance-i-of-sicily
 /en/person/constance-of-antioch
 /en/person/constance-of-aragon
 /en/person/constance-of-aragon-and-anjou
@@ -7837,6 +7838,7 @@
 /es/persona/constanza-de-norona
 /es/persona/constanza-de-portugal
 /es/persona/constanza-enriquez-de-castilla
+/es/persona/constanza-i-de-sicilia
 /es/persona/constanza-manuel-de-villena
 /es/persona/constanza-maria-de-padilla
 /es/persona/contessina-de-bardi

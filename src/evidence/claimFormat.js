@@ -1,4 +1,6 @@
 import {formatHistoricalDate,calendarLabel} from '../domain/time/historicalDates.js';
+import {gregorianEquivalent} from '../domain/time/calendars.js';
+import {formatGovernmentDate} from '../domain/time/governmentDates.js';
 // 6.3.2: presentación de las afirmaciones sin el sistema de evidencias.
 // Una ficha pública ya trae sus afirmaciones en sus propios datos.
 import {governmentDateRange, governmentCalendarLabel} from '../domain/time/governmentDates.js';
@@ -23,7 +25,12 @@ export function citationText(claim, personName, locale = 'es', personNameById = 
 
 export function formatClaimDate(claim,locale='es') {
   if (claim?.documentaryInterval) return `${claim.documentaryInterval.desde}–${claim.documentaryInterval.hasta} (${calendarLabel(claim.documentaryInterval.calendario,locale)})`;
-  if (claim?.historicalDate) return `${formatHistoricalDate(claim.historicalDate,locale)} (${calendarLabel(claim.historicalDate.calendario,locale)})`;
+  if (claim?.historicalDate) {
+    // 6.5.2: a Julian date after 1582 also shows its calculated Gregorian day.
+    const gregorian=gregorianEquivalent(claim.historicalDate.valor,claim.historicalDate.calendario);
+    const equivalent=gregorian?(locale==='en'?`; ${formatGovernmentDate(gregorian,locale)} Gregorian`:`; ${formatGovernmentDate(gregorian,locale)} gregoriano`):'';
+    return `${formatHistoricalDate(claim.historicalDate,locale)} (${calendarLabel(claim.historicalDate.calendario,locale)}${equivalent})`;
+  }
   if (claim?.timeLabel) return claim.timeLabel;
   if (claim?.exactDate) return new Intl.DateTimeFormat(locale==='en'?'en-GB':'es-ES',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(`${claim.exactDate}T00:00:00Z`));
   return claim?.value ?? '';
