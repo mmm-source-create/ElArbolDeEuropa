@@ -1,0 +1,134 @@
+# V7 · Fechas no anuales, calendarios y mapas mensuales
+
+Propuesta de la 6.5.2 para preparar la V7. La V7 debe mostrar datos no anuales: mandatos y mapas al menos
+mensuales desde 1789. El Atlas terminará el **31 de diciembre de 1815**.
+
+## 1. Situación en la 6.5.2
+
+- **Dos niveles de fecha.** Cada gobierno tiene un año de inicio y otro de fin (`desde`, `hasta`), que son los
+  que usan hoy el mapa, los filtros y la línea temporal. Puede añadir límites exactos (`desdeFecha`,
+  `hastaFecha`) con su calendario y su fuente. Desde la 6.5.2 un límite exacto puede tener solo mes
+  (`AAAA-MM`) cuando la fuente no da el día.
+- **El mapa es anual.** `commonMapTimeline.json` guarda 601 años (1200–1800) y el Atlas se mueve de año
+  en año. Las fechas exactas se ven en las fichas y en la evidencia, pero todavía no cambian el mapa.
+- **El periodo napoleónico está incompleto.** El Atlas acaba en 1800. Faltan, entre otros, el Imperio
+  francés y los reinos creados por Napoleón (Holanda, Westfalia, Italia, Nápoles de José y de Murat, la
+  España de José I) y el ducado de Varsovia.
+- **Precisión entre 1789 y 1815** (`npm run audit:napoleonic-dates`): de 231 límites de gobierno, 99 tienen
+  día, 2 tienen mes y 130 solo año, repartidos entre 44 personas. Antes de la 6.5.2 ninguno tenía fecha exacta.
+
+## 2. Calendarios: reglas en vigor desde la 6.5.2
+
+1. **Cada fecha conserva el calendario de su fuente.** No se convierte en silencio.
+2. **Eje común: el número de día absoluto** (día juliano), calculado sin `Date` de JavaScript
+   (`src/domain/time/calendars.js`). Así se pueden ordenar y comparar una fecha rusa y una francesa.
+3. **Las equivalencias se calculan, no se escriben.**
+   - Una fecha juliana posterior al 15 de octubre de 1582 se muestra con su día gregoriano, por ejemplo
+     «6 de noviembre de 1796 (17 de noviembre de 1796 gregoriano)».
+   - Una fecha francesa entre el 22 de septiembre de 1792 y el 31 de diciembre de 1805 se muestra con su día
+     del calendario republicano, por ejemplo «25 de diciembre de 1799 (4 de nivoso del año VIII)».
+   - Las equivalencias escritas a mano en los acontecimientos deben coincidir con el cálculo; la auditoría lo
+     comprueba.
+4. **Calendario en vigor por territorio.** El contrato de datos rechaza un límite exacto cuyo calendario no
+   estuviera vigente en ese territorio ese día. Fechas de entrada en vigor del gregoriano:
+   - **15 de octubre de 1582:** Estados Pontificios, reinos hispánicos, Portugal, Polonia-Lituania y
+     Estados italianos.
+   - **20 de diciembre de 1582:** Francia.
+   - **1 de marzo de 1700:** Dinamarca-Noruega y los Estados protestantes del Imperio.
+   - **14 de septiembre de 1752:** Gran Bretaña e Irlanda.
+   - **1 de marzo de 1753:** Suecia. Su calendario propio de 1700–1712 no se juzga.
+   - **Rusia** sigue en juliano hasta 1918.
+
+   Los territorios sin una fecha de adopción establecida no se juzgan.
+5. **No hay fechas gregorianas anteriores a la reforma.** Una fecha gregoriana anterior al 15 de octubre de
+   1582 sería una conversión proléptica y la auditoría la rechaza.
+6. **El año empieza el 1 de enero.** Las fuentes inglesas anteriores a 1752 (año que empezaba el 25 de
+   marzo), venecianas (*more veneto*, 1 de marzo) y florentinas (25 de marzo) se registran con el año
+   moderno. Los casos de enero a marzo ya registrados (Isabel I, Jacobo I, Carlos I y los dogos) proceden de
+   fuentes que usan el año moderno.
+
+Revisión de la 6.5.2:
+- Las 920 fechas exactas existentes cumplen estas reglas: ninguna gregoriana anterior a 1582, todas las
+  equivalencias coinciden y ningún límite contradice el calendario de su territorio.
+- Se añaden 100 límites exactos de gobierno a 18 personas.
+- Las fechas rusas (Catalina II, Pablo I, Alejandro I) quedan en juliano, con su día gregoriano calculado.
+
+## 3. ¿Cambiar el sistema solo en el periodo napoleónico o en todo el Atlas?
+
+**Recomendación: un solo modelo temporal para todo el Atlas y una granularidad de interfaz que se adapta al
+periodo.**
+
+- **Modelo único.** Todos los límites se guardan como intervalos de días con su precisión (día, mes o año) y
+  su calendario. No conviene tener dos sistemas, uno anual hasta 1788 y otro mensual después: la lógica de
+  mandatos, filtros, sucesiones y mapa tendría que duplicarse, y cada mandato que cruza 1789 (Jorge III,
+  Francisco II, Pío VI) quedaría partido entre ambos.
+- **Interfaz adaptativa.** Hasta 1788 la línea temporal avanza por años, como ahora. Casi todos los datos
+  medievales y modernos tienen precisión anual: un paso mensual mostraría doce mapas idénticos y daría una
+  falsa sensación de exactitud. **Desde enero de 1789 hasta diciembre de 1815** la línea avanza por meses: 324
+  pasos.
+- **Saltar al siguiente cambio.** En cualquier periodo, un botón lleva al siguiente día con un cambio
+  registrado, por ejemplo «19 de marzo de 1808 · abdicación de Carlos IV». Así se aprovechan las fechas
+  exactas anteriores a 1789 sin cambiar la escala.
+
+## 4. Selección de fecha
+
+- **La barra de año pasa a ser una barra de fecha.**
+  - En el tramo mensual muestra «marzo de 1808».
+  - Las flechas avanzan un mes y Mayús + flecha avanza un año.
+  - Inicio y Fin van a 1200 y a diciembre de 1815.
+- **Enlaces.** La URL conserva `anio` y añade `fecha=1808-03`. Los enlaces y las vistas guardadas anteriores
+  siguen abriendo el mismo año.
+- **Qué muestra un mes.** El mapa y la lista de gobiernos muestran la situación **al final del mes**
+  seleccionado. Debajo, «Cambios en este mes» lista los relevos fechados dentro del mes, con día y
+  calendario. Es una regla explícita y fácil de explicar: no promedia ni elige un día intermedio.
+- **Límites solo anuales dentro del tramo mensual.** Por ejemplo, un relevo «1806» sin mes. No se inventa el
+  1 de enero ni el 31 de diciembre: durante los doce meses de ese año el mandato aparece como «fecha no
+  precisa» (trama rayada en el mapa y aviso en la ficha). La auditoría de la V7 exigirá que estos casos
+  desaparezcan.
+- **Calendario de la interfaz.** El selector usa el calendario civil de Europa occidental: juliano hasta el 4
+  de octubre de 1582 y gregoriano después. Las fichas muestran siempre la fecha de la fuente y, cuando
+  procede, su equivalencia calculada.
+
+## 5. Mapas
+
+- **Puntos de cambio en lugar de fotos mensuales.** El generador no debe calcular 324 mapas, sino el mapa
+  en cada día de cambio entre 1789 y 1815: el conjunto de límites exactos de gobierno y de cambios
+  cartográficos fechados. El mes muestra el último punto de cambio anterior o igual a su último día. El
+  formato por tramos de `commonMapTimeline.json` sirve si sus índices pasan de años a números de día.
+- **Cambios territoriales con fecha propia.** La cartografía EU V asigna territorios por año. Para la V7 hay
+  que fechar los cambios del periodo distinguiendo firma, ratificación, ocupación y entrega efectiva:
+  - Campo Formio, 17 de octubre de 1797;
+  - Lunéville, 9 de febrero de 1801;
+  - Presburgo, 26 de diciembre de 1805;
+  - Tilsit, 7 y 9 de julio de 1807;
+  - Schönbrunn, 14 de octubre de 1809;
+  - las anexiones francesas de 1810;
+  - París, 30 de mayo de 1814;
+  - el Acta final de Viena, 9 de junio de 1815;
+  - París, 20 de noviembre de 1815.
+
+  El mapa debe seguir distinguiendo control efectivo y título, como ya hace con `condicion`.
+- **Rendimiento.** Unos 150–250 puntos de cambio sobre las 7.647 celdas actuales son del mismo orden que los
+  601 años de hoy.
+
+## 6. Trabajo pendiente para la V7
+
+1. **Completar la precisión de 1789–1815.** Quedan 130 límites solo anuales, de 44 personas.
+   `npm run audit:napoleonic-dates -- --pending` los lista. Los que siguen sin fuente concreta comprobada:
+   - Luis XVI: suspensión el 10 de agosto o abolición de la monarquía el 21 de septiembre de 1792.
+   - Gustavo IV Adolfo, Carlos XIII, Estanislao Augusto y Selim III.
+   - La elección imperial de Francisco II.
+   - Federico Guillermo III: la fecha de acceso solo consta en un resumen, no en el pasaje leído.
+   - Lodovico Manin: el *Dizionario Biografico* da «9 maggio 1789» como fecha de elección. Contradice la
+     cronología habitual (9 de marzo) y debe resolverse antes de publicarla.
+2. **Ampliar el Atlas hasta el 31 de diciembre de 1815.** Hay que ampliar `COMMON_MAP_RANGE` y los límites de
+   la línea temporal y añadir los gobiernos napoleónicos que faltan, completos en español e inglés.
+3. **Fechar los cambios cartográficos** del apartado 5.
+4. **Cambiar el modelo y la interfaz:**
+   - `mandatoEn` y `europaEnAnio` deben aceptar un número de día además de un año;
+   - la barra de fecha con paso adaptativo;
+   - «Cambios en este mes»;
+   - URL con `fecha`;
+   - pruebas de equivalencia entre el modo anual y el mensual.
+5. **Endurecer la auditoría.** `audit:napoleonic-dates` pasa a fallar si queda algún límite solo anual entre
+   1789 y 1815.

@@ -2,6 +2,7 @@ import {validHistoricalDate, historicalDay} from '../../src/domain/time/historic
 // V5 source contract. This validates data; it never repairs or normalizes it.
 import {canonicalJson, digest} from './canonical.mjs';
 import {validGovernmentDate} from '../../src/domain/time/governmentDates.js';
+import {civilCalendarOn} from '../../src/domain/time/calendars.js';
 const GOVERNMENT_CONDITIONS = ['efectivo', 'rama', 'corregente', 'rival', 'jure uxoris', 'titular', 'disputado', 'pretensión', 'regencia', 'ocupación', 'gobierno delegado'];
 const GOVERNMENT_CLASSES = ['ducado', 'señorío', 'condado', 'reinado', 'margraviato', 'imperio', 'gran_ducado', 'gobierno', 'pontificado', 'archiducado', 'regencia', 'principado', 'vizcondado', 'marquesado', 'landgraviato', 'electorado', 'voivodato', 'estatuderato', 'despotado', 'gran_principado', 'zarato', 'sultanato', 'banato', 'emirato', 'califato', 'judicado'];
 const TERRITORY_CLASSES = [...GOVERNMENT_CLASSES, 'reino', 'grupo_historico', 'territorio_compuesto', 'republica', 'ciudad', 'grupo_geografico', 'burgraviato', 'estado_pontificio', 'corona_compuesta', 'union_compuesta'];
@@ -186,6 +187,10 @@ export function validateContracts({people, territories, mapData, locationIds, le
         } else if (Number(government[field].slice(0, 4)) !== government[annual]) {
           add('GOVERNMENT_DATE_YEAR', `${key}.${field}`, 'La fecha precisa contradice el límite anual');
         }
+        // 6.5.2: the bound must use the civil calendar in force in that territory on that day.
+        const calendar = government[field==='desdeFecha'?'calendarioDesde':'calendarioHasta']||government.calendarioFechas;
+        const inForce = civilCalendarOn(government.territorio, government[field]);
+        if (inForce && inForce !== calendar) add('GOVERNMENT_CALENDAR', `${key}.${field}`, `El calendario ${calendar} no estaba en vigor en ${government.territorio} en esa fecha (${inForce})`);
         const sources = claimReviews[key]?.dateSources?.[field];
         if (!Array.isArray(sources) || !sources.some(s => {
           try { return s.title?.trim() && s.locator?.trim() && s.locatorEn?.trim() && ['https:', 'http:'].includes(new URL(s.url).protocol); }

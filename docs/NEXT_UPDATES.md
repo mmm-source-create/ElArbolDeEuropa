@@ -1,8 +1,8 @@
 # Próximas actualizaciones / Upcoming updates
 
-[6.5.1](releases/6.5.1.md) aplica la revisión de funciones del Atlas (quita y fusiona lo repetido, y da texto a Filtros, Cronología, Conectar y Compartir), añade a Enrique VI y fusiona las fichas de Federico I de Wurtemberg. Pendiente: revisar el calendario de los territorios alemanes protestantes antes de 1700, Suecia y Rusia; añadir a Constanza de Sicilia, esposa de Enrique VI.
+[6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
 
-Release 6.5.1 applies the Atlas feature review (removes and merges duplicates; labels Filters, Timeline, Connect and Share), adds Henry VI and merges the Frederick I of Württemberg records. Pending: calendars for Protestant German lands before 1700, Sweden and Russia; add Constance of Sicily, Henry VI’s wife.
+Release 6.5.2 makes calendars coherent (calculated equivalents, calendar in force per territory), adds 100 exact government bounds for 1786–1808 and Constance of Sicily, and proposes the monthly date model for [V7](v7/fechas-mensuales-y-mapas.md). Pending for V7: 130 bounds of 1789–1815 without a month, extending the Atlas to 31 December 1815, dating map changes and adapting the date bar.
 
 [6.4.6](releases/6.4.6.md) añade el tronco de Ivrea, las tramas de vasallaje con el color del señor y 169 fechas exactas de las fuentes de cada ficha. Pendiente: fusionar las dos fichas de Federico I de Wurtemberg; revisar el calendario de los territorios alemanes protestantes antes de 1700, Suecia y Rusia; añadir a Enrique VI, hijo de Beatriz I y Barbarroja.
 

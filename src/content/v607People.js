@@ -1,4 +1,5 @@
 import {V651_RECORDS} from './v651/index.js';
+import {V652_RECORDS} from './v652/index.js';
 import {V646_RECORDS} from './v646/index.js';
 import {V645_RECORDS} from './v645/index.js';
 import {V642_RECORDS} from './v642/people.js';
@@ -65,9 +66,9 @@ const ownRecords = {
   },
 };
 
-const records={...ownRecords,...GOVERNOR_RECORDS,...V608_RECORDS,...V615_RECORDS,...V612_RECORDS,...V613_RECORDS,...V622_RECORDS,...V636_RECORDS,...V637_RECORDS,...V6311_RECORDS,...V641_RECORDS,...V642_RECORDS,...V645_RECORDS,...V646_RECORDS,...V651_RECORDS};
+const records={...ownRecords,...GOVERNOR_RECORDS,...V608_RECORDS,...V615_RECORDS,...V612_RECORDS,...V613_RECORDS,...V622_RECORDS,...V636_RECORDS,...V637_RECORDS,...V6311_RECORDS,...V641_RECORDS,...V642_RECORDS,...V645_RECORDS,...V646_RECORDS,...V651_RECORDS,...V652_RECORDS};
 // People whose full biography arrives after their English page: they keep its name.
-export const V612_IDS=[...new Set([...Object.keys(V612_RECORDS),...Object.keys(V613_RECORDS),...Object.keys(V622_RECORDS),...Object.keys(V636_RECORDS),...Object.keys(V637_RECORDS),...Object.keys(V6311_RECORDS),...Object.keys(V641_RECORDS),...Object.keys(V642_RECORDS),...Object.keys(V645_RECORDS),...Object.keys(V646_RECORDS),...Object.keys(V651_RECORDS)])];
+export const V612_IDS=[...new Set([...Object.keys(V612_RECORDS),...Object.keys(V613_RECORDS),...Object.keys(V622_RECORDS),...Object.keys(V636_RECORDS),...Object.keys(V637_RECORDS),...Object.keys(V6311_RECORDS),...Object.keys(V641_RECORDS),...Object.keys(V642_RECORDS),...Object.keys(V645_RECORDS),...Object.keys(V646_RECORDS),...Object.keys(V651_RECORDS),...Object.keys(V652_RECORDS)])];
 export const V613_IDS=Object.keys(V613_RECORDS);
 
 export const V607_BIOGRAPHIES=Object.fromEntries(Object.entries(records).map(([id,r])=>[id,r.parts.map(([titulo,,texto])=>({titulo,texto}))]));

@@ -2,13 +2,12 @@
 
 Atlas histórico y genealógico para explorar personas, dinastías, territorios y sus conexiones familiares.
 
-- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.5.1**
-- [Notas de 6.5.1](docs/releases/6.5.1.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
+- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.5.2**
+- [Notas de 6.5.2](docs/releases/6.5.2.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
 
-La versión 6.5.1 deja un solo sitio para cada función del Atlas: Filtros,
-Cronología, Conectar y Compartir llevan texto, y favoritos y vistas guardadas
-comparten el menú «Guardados». Añade a Enrique VI y fusiona las dos fichas de
-Federico I de Wurtemberg.
+La versión 6.5.2 hace coherentes los calendarios: las fechas julianas posteriores a 1582 muestran su día
+gregoriano y las francesas de 1792–1805 su día republicano, ambos calculados. Añade 100 fechas exactas de
+gobierno del periodo napoleónico y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la V7.
 La web se publica en Cloudflare (Workers con Static Assets, plan gratuito).
 
 El mapa utiliza EU V Locations con superficies fechadas y fuentes consultables
