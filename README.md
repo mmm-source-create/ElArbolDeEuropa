@@ -2,11 +2,12 @@
 
 Atlas histórico y genealógico para explorar personas, dinastías, territorios y sus conexiones familiares.
 
-- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.5.3**
-- [Notas de 6.5.3](docs/releases/6.5.3.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
+- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.5.4**
+- [Notas de 6.5.4](docs/releases/6.5.4.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
 
-La versión 6.5.3 arregla los botones del menú «Guardados» del Atlas, muestra quince casas en la portada,
-añade 22 retratos y desarrolla la casa MacCarthy con su historia, su escudo y cuatro miembros nuevos.
+La versión 6.5.4 amplía la casa MacCarthy con el *Dictionary of Irish Biography* (Domnall Got, Fíngen y la
+batalla de Callann, y Callaghan, el eslabón que faltaba entre los condes de Clancarty) y documenta los fundadores
+de los Castiglione de Mantua.
 La web se publica en Cloudflare (Workers con Static Assets, plan gratuito).
 
 El mapa utiliza EU V Locations con superficies fechadas y fuentes consultables

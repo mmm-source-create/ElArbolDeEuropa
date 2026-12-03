@@ -1,8 +1,12 @@
 # Próximas actualizaciones / Upcoming updates
 
-[6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy. Pendiente: Fínghin MacCarthy y Callann (1261), sin fuente accesible.
+[6.5.4](releases/6.5.4.md) añade a Domnall Got, Fíngen (Callann, 1261) y Callaghan MacCarthy con fuentes del DIB, y a los fundadores de los Castiglione de Mantua. Pendiente: el enlace entre el papa Celestino IV y los Castiglione de Mantua, que ninguna fuente documenta generación a generación.
+
+[6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy.
 
 [6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
+
+Release 6.5.4 adds Domnall Got, Fíngen (Callan, 1261) and Callaghan MacCarthy from the DIB, and the founders of the Castiglione of Mantua. Pending: the link between Pope Celestine IV and the Castiglione of Mantua, which no source documents generation by generation.
 
 Release 6.5.3 fixes the Saved menu, shows fifteen houses on the home page, adds 22 portraits and the MacCarthy history and arms.
 

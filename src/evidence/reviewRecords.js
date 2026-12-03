@@ -1,6 +1,7 @@
 import {RELEASE_651_REVIEWS} from './release651Reviews.js';
 import {RELEASE_652_REVIEWS} from './release652Reviews.js';
 import {RELEASE_653_REVIEWS} from './release653Reviews.js';
+import {RELEASE_654_REVIEWS} from './release654Reviews.js';
 import {RELEASE_646_REVIEWS} from './release646Reviews.js';
 import {RELEASE_645_REVIEWS} from './release645Reviews.js';
 import {RELEASE_642_REVIEWS} from './release642Reviews.js';
@@ -470,5 +471,6 @@ export const CLAIM_REVIEWS = Object.freeze(currentPersonReviews636(withNapoleoni
   ...RELEASE_646_REVIEWS,
   ...RELEASE_652_REVIEWS,
   ...RELEASE_653_REVIEWS,
+  ...RELEASE_654_REVIEWS,
 }))));
 
