@@ -107,5 +107,5 @@ test('the requested drawings keep their authors, modifications and distinct lice
   assert.equal(zrinski.procedencia,'WappenWiki');
   assert.equal(zrinski.licencia,'CC BY-NC-SA 3.0');
   const credit=renderToStaticMarkup(React.createElement(ArmsCredit,{dinastia:'Nassau'}));
-  assert.match(credit,/Wapen_Nassauw/);assert.match(credit,/Nassau-Saarbr/);assert.match(credit,/MostEpic/);
+  assert.match(credit,/Arms_of_County_of_Burgundy/);assert.match(credit,/Parair/);assert.equal(escudoDe('Nassau').imagen.archivo,escudoDe('Ivrea').imagen.archivo);
 });

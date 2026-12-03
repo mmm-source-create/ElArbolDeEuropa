@@ -93,7 +93,6 @@ html[data-eade-theme="dark"] .wrap .desc-toggle { background: var(--eade-paper-b
 .workspace-tree-stage.showing-list .tree-list-content { display: flex; flex-direction: column; min-height: 0; flex: 1 1 auto; }
 .workspace-tree-stage.showing-list .tree-list-content ul { flex: 1 1 auto; min-height: 0; max-height: none; align-content: start; }
 .tree-list-alternative h2 { padding-right: 225px; }
-.tree-list-toggle[aria-pressed="true"] { border-color: var(--eade-wine); color: var(--eade-wine); }
 
 .bio-family-actions { gap: 9px; margin: 11px 0 14px; padding: 12px; border-radius: var(--r-sm, 6px); }
 .bio-family-actions > span { font: 700 var(--fs-2xs, 10px)/1.4 var(--eade-sans); letter-spacing: .045em; }

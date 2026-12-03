@@ -1,14 +1,12 @@
-import {Search, ChevronRight, X, RotateCcw, SkipBack, Pause, Play, SkipForward} from 'lucide-react';
+import {Search, ChevronRight, X, RotateCcw, Pause, Play} from 'lucide-react';
 import {slugPublico} from '../../../domain/people/personLabels.js';
 import {TL_MIN, TL_MAX} from '../timelineUtils.js';
 import {translatedEquivalent} from '../../english/routes.js';
 import {englishLabel} from '../../english/v6/atlasPresentation.js';
-import {useState} from 'react';
 
 // Barra de trabajo: búsqueda, año, filtros activos y modos.
 export default function AtlasTopbar({vm, searchOpen, searchResults, setSearchOpen}) {
-  const [playbackOpen, setPlaybackOpen] = useState(false);
-  const {actualizarAnioDesdeRango, alternarReproduccionHistoria, anioGlobal, anioInput, atlasScene, confirmarAnioEscrito, currentSearchIndex, gobernantesActivosEnAnio, irACoincidencia, locale, modoTrabajo, moverAnioHistoria, personasVivasEnAnio, positions, query, queryTrim, reproduciendoHistoria, restablecerAnio, searchMatchIds, seleccionarEvento, seleccionarPersonaPorId, setAnioInput, setQuery, setReproduciendoHistoria} = vm;
+  const {actualizarAnioDesdeRango, alternarReproduccionHistoria, anioGlobal, anioInput, atlasScene, confirmarAnioEscrito, currentSearchIndex, gobernantesActivosEnAnio, irACoincidencia, locale, modoTrabajo, personasVivasEnAnio, positions, query, queryTrim, reproduciendoHistoria, restablecerAnio, searchMatchIds, seleccionarEvento, seleccionarPersonaPorId, setAnioInput, setQuery, setReproduciendoHistoria} = vm;
   const en=locale==='en';
   const label=value=>en?englishLabel(value):value;
   const entityHref=(kind,name)=>{const esKind={dinastia:'dinastia',territorio:'territorio',historia:'historia'}[kind],path=`/es/${esKind}/${slugPublico(name)}`;return en?(translatedEquivalent(path,'en')||path):path;};
@@ -126,17 +124,7 @@ export default function AtlasTopbar({vm, searchOpen, searchResults, setSearchOpe
                 <RotateCcw size={12} />
               </button>
             </div>
-            <button type="button" className="mobile-year-playback-toggle" aria-expanded={playbackOpen} aria-controls="atlas-year-playback" onClick={() => setPlaybackOpen(open => !open)} aria-label={en ? 'Playback controls' : 'Controles de reproducción'}><Play size={14} aria-hidden="true"/></button>
-            <div id="atlas-year-playback" className={`history-playback-controls${playbackOpen ? ' is-expanded' : ''}`} aria-label={en?'Automatic story playback':'Reproducción automática de la historia'}>
-              <button
-                type="button"
-                className="history-playback-btn"
-                onClick={() => moverAnioHistoria(-1)}
-                title={en?'Go back one year':'Retroceder un año'}
-                aria-label={en?'Go back one year':'Retroceder un año'}
-              >
-                <SkipBack size={12} />
-              </button>
+            <div id="atlas-year-playback" className="history-playback-controls" aria-label={en?'Play the years':'Reproducir los años'}>
               <button
                 type="button"
                 className={`history-playback-btn history-playback-main${reproduciendoHistoria ? " active" : ""}`}
@@ -145,15 +133,6 @@ export default function AtlasTopbar({vm, searchOpen, searchResults, setSearchOpe
                 aria-label={reproduciendoHistoria ? (en?'Pause playback':"Pausar reproducción") : (en?'Play story':"Reproducir historia")}
               >
                 {reproduciendoHistoria ? <Pause size={12} /> : <Play size={12} />}
-              </button>
-              <button
-                type="button"
-                className="history-playback-btn"
-                onClick={() => moverAnioHistoria(1)}
-                title={en?'Go forward one year':'Avanzar un año'}
-                aria-label={en?'Go forward one year':'Avanzar un año'}
-              >
-                <SkipForward size={12} />
               </button>
             </div>
           </div>

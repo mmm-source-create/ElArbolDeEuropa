@@ -13,7 +13,7 @@ import "../connections/TreeExport.jsx";
 import React from "react";
 import {createPortal} from 'react-dom';
 import {useAtlasMobile} from './useAtlasLayout.js';
-import { X, Crosshair, SlidersHorizontal, List } from "lucide-react";
+import { X } from "lucide-react";
 import "./MapaEuropa.jsx";
 import { TERRITORIOS } from "../../data/territorios.js";
 import { PERSONAS } from "../../data/personas.js";
@@ -32,13 +32,11 @@ import CoverageDialog from '../../components/CoverageDialog.jsx';
 import {readPreferences} from '../settings/preferences.js';
 import "./atlas-controls.css";
 import "../../ui/SegmentedControl.jsx";
-import ActionDial from "../../ui/ActionDial.jsx";
 import "./atlas-interactions.css";
 import "./atlas-refinements.css";
 import "./atlas-mobile.css";
 import AtlasToolbar from './view/AtlasToolbar.jsx';
 import AtlasTopbar from './view/AtlasTopbar.jsx';
-import CompareBar from './view/CompareBar.jsx';
 import FocusBar from './view/FocusBar.jsx';
 import AtlasFiltersPanel from './view/AtlasFiltersPanel.jsx';
 import AtlasTreeStage from './view/AtlasTreeStage.jsx';
@@ -71,9 +69,8 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
   const guideButtonRef = React.useRef(null);
   const guideOpenerRef = React.useRef(null);
   const viewMenuRef = React.useRef(null);
-  const panelsMenuRef = React.useRef(null);
   const toolsMenuRef = React.useRef(null);
-  const toolbarMenus = [viewMenuRef, panelsMenuRef, toolsMenuRef];
+  const toolbarMenus = [viewMenuRef, toolsMenuRef];
   const closeOtherToolbarMenus = (current) => {
     toolbarMenus.forEach((ref) => { if (ref.current && ref.current !== current) ref.current.open = false; });
   };
@@ -97,9 +94,9 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
   const closeGuide = () => { setGuideOpen(false); requestAnimationFrame(() => (guideOpenerRef.current?.isConnected ? guideOpenerRef.current : guideButtonRef.current)?.focus()); };
   const {
     connectionIds, setConnectionIds, connectionCriterion, setConnectionCriterion, connectionResult, locale, territorios,
-    dinastias, titulos, siglos, relaciones, seleccion, mode, compareMenuOpen, setCompareMenuOpen, anioGlobal, atlasScene,
+    dinastias, titulos, siglos, relaciones, seleccion, mode, anioGlobal, atlasScene,
     infoProyecto, setInfoProyecto, favoritosOpen, setFavoritosOpen, soloFavoritos, soloDocumentados, historiaPasoIndex,
-    compareMenuRef, favoritosMenuRef, personHistory, modoTrabajo, setModoTrabajo, graph, historiaActiva, opciones,
+    personHistory, modoTrabajo, setModoTrabajo, graph, historiaActiva, opciones,
     actualizarAnioDesdeRango, mostrarArbol, mostrarMapa, mostrarFiltros, mostrarBiografia, mostrarCronologia, vistaPrincipal,
     layoutLaterales, alternarPanelAuxiliar, visiblePeople, queryTrim, seleccionarPersonaPorId, centrarSeleccion,
     seleccionarEvento, aplicarPasoHistoria, iniciarHistoria, cambiarPasoHistoria, salirHistoria, filtrosActivosCompactos,
@@ -265,19 +262,9 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
   const onToolbarMenuToggle = (event) => {
     if (!event.currentTarget.open) return;
     closeOtherToolbarMenus(event.currentTarget);
-    setCompareMenuOpen(false);
     setFavoritosOpen(false);
   };
   const biography = mostrarBiografia && <AtlasBiographyPanel vm={vm} bioMobileOpen={bioMobileOpen} bioScrollRef={bioScrollRef} bioSection={bioSection} personaAnteriorId={personaAnteriorId} personaSiguienteId={personaSiguienteId} scrollToBioSection={scrollToBioSection} setBioMobileOpen={setBioMobileOpen} updateBioSectionOnScroll={updateBioSectionOnScroll} />;
-  React.useEffect(() => {
-    const onEscape = (event) => {
-      if (event.key !== 'Escape') return;
-      if (compareMenuOpen) { setCompareMenuOpen(false); compareMenuRef.current?.querySelector('.compare-menu-btn')?.focus(); }
-      if (favoritosOpen) { setFavoritosOpen(false); favoritosMenuRef.current?.querySelector('button')?.focus(); }
-    };
-    document.addEventListener('keydown', onEscape);
-    return () => document.removeEventListener('keydown', onEscape);
-  }, [compareMenuOpen, favoritosOpen, compareMenuRef, favoritosMenuRef, setCompareMenuOpen, setFavoritosOpen]);
   return (
     <div className={`atlas-loading ${loading ? "loading" : ready ? "loaded" : ""}`} aria-busy={loading}>
       {loading && <span className="atlas-loading-status" role="status">{en ? 'Loading the Atlas…' : 'Cargando el atlas…'}</span>}
@@ -285,14 +272,8 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
       {!modoTrabajo && <SiteHeader variant="atlas" locale={locale} onLanguageChange={cambiarIdioma} />}
     <div className={`wrap atlas-scene-${atlasScene}${historiaActiva ? " story-reading-active" : ""}${modoTrabajo ? " atlas-work-mode" : ""}`} inert={!ready}>
       {/* V5.20 · Cabecera fija: vistas y paneles, escena en el centro y acciones. */}
-      <AtlasToolbar vm={vm} closeOtherToolbarMenus={closeOtherToolbarMenus} guideButtonRef={guideButtonRef} mobileToolsOpen={mobileToolsOpen} onToolbarMenuToggle={onToolbarMenuToggle} panelsMenuRef={panelsMenuRef} setGuideOpen={openGuide} setMobileToolsOpen={setMobileToolsOpen} toolsMenuRef={toolsMenuRef} vistasAntesDeConectarRef={vistasAntesDeConectarRef} />
+      <AtlasToolbar vm={vm} closeOtherToolbarMenus={closeOtherToolbarMenus} guideButtonRef={guideButtonRef} mobileToolsOpen={mobileToolsOpen} onToolbarMenuToggle={onToolbarMenuToggle} setGuideOpen={openGuide} setMobileToolsOpen={setMobileToolsOpen} toolsMenuRef={toolsMenuRef} vistasAntesDeConectarRef={vistasAntesDeConectarRef} filterCount={filterCount} />
       <AtlasTopbar vm={vm} searchOpen={searchOpen} searchResults={searchResults} setSearchOpen={setSearchOpen} />
-      {atlasScene === 'atlas' && <div className="atlas-mobile-shortcuts" aria-label={en ? 'Atlas shortcuts' : 'Accesos del Atlas'}>
-        <button type="button" aria-pressed={mostrarArbol && !mostrarMapa} onClick={() => vm.setVistasActivas({arbol:true,mapa:false})}>{en ? 'Tree' : 'Árbol'}</button>
-        <button type="button" aria-pressed={mostrarMapa && !mostrarArbol} onClick={() => vm.setVistasActivas({arbol:false,mapa:true})}>{en ? 'Map' : 'Mapa'}</button>
-        {!historiaActiva && <button type="button" aria-expanded={mostrarFiltros} aria-controls="atlas-filters-panel" onClick={() => alternarPanelAuxiliar('filtros')}><SlidersHorizontal size={14} aria-hidden="true"/>{en ? 'Filters' : 'Filtros'}{filterCount > 0 && ` (${filterCount})`}</button>}
-        {!modoTrabajo && <button type="button" aria-expanded={mobileToolsOpen} aria-controls="atlas-secondary-tools" onClick={() => setMobileToolsOpen(open => !open)}>{en ? 'More' : 'Más'}</button>}
-      </div>}
 
       <p className="atlas-visually-hidden" role="status" aria-live="polite">
         {seleccion ? `${en ? 'Selected person' : 'Persona seleccionada'}: ${seleccion.nombre}.` : en ? 'No person selected.' : 'No hay persona seleccionada.'}
@@ -319,8 +300,6 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
       )}
 
       {mode === "conexion" && <ConnectionControls people={PERSONAS} graph={graph} ids={connectionIds} onChange={setConnectionIds} criterion={connectionCriterion} onCriterion={setConnectionCriterion} result={connectionResult} onSelect={seleccionarPersonaPorId} locale={locale}/>}
-
-      {mode === "compare" && <CompareBar vm={vm} />}
 
       {mode === "foco" && <FocusBar vm={vm} />}
 
@@ -349,7 +328,7 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
             "--map-pane-fr": "1fr",
           } : undefined}
         >
-          {mostrarArbol && <AtlasTreeStage vm={vm} setGuideOpen={openGuide} setTreeListOpen={setTreeListOpen} treeListOpen={treeListOpen} />}
+          {mostrarArbol && <AtlasTreeStage vm={vm} setGuideOpen={openGuide} treeListOpen={treeListOpen} />}
 
           {mostrarMapa && atlasScene === 'atlas' && <AtlasMapStage vm={vm} />}
         </main>
@@ -377,14 +356,9 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
         />
       )}
 
-      {!modoTrabajo && !guideOpen && !infoProyecto && <ActionDial className="atlas-quick-actions" label={en ? 'Atlas actions' : 'Acciones del Atlas'} actions={[
-        {id:'center',label:en?'Centre person':'Centrar persona',Icon:Crosshair,disabled:!seleccion,onClick:centrarSeleccion},
-        {id:'filters',disabled:Boolean(historiaActiva),label:en?(mostrarFiltros?'Hide filters':'Show filters'):(mostrarFiltros?'Ocultar filtros':'Mostrar filtros'),Icon:SlidersHorizontal,onClick:()=>alternarPanelAuxiliar('filtros')},
-        {id:'timeline',label:en?(mostrarCronologia?'Hide timeline':'Show timeline'):(mostrarCronologia?'Ocultar cronología':'Mostrar cronología'),Icon:List,onClick:()=>alternarPanelAuxiliar('cronologia')},
-      ]}/>}
       {guideOpen && <AtlasGuide locale={locale} onClose={closeGuide} onAction={tutorialAction} selectedId={seleccion?.id} selectedInTree={Boolean(vm.positions[seleccion?.id])} canExpand={canAddFamily} exampleReady={!historiaActiva && mode === 'view' && atlasScene === 'atlas'} hasFilters={filterCount > 0} onClearFilters={vm.limpiarSoloFiltros} getExportSelection={vm.getExportSelection} favoriteSaved={vm.favoritos.includes('CARLOS5')} shareStatus={vm.shareStatus} ready={ready} />}
       {infoProyecto === 'cobertura' && <CoverageDialog onClose={() => setInfoProyecto(null)} locale={locale} />}
-      {infoProyecto !== 'cobertura' && <ModalProyecto seccion={infoProyecto} onClose={() => setInfoProyecto(null)} persona={seleccion} personasVista={visiblePeople} onStartHistoria={iniciarHistoria} locale={locale} />}
+      {infoProyecto !== 'cobertura' && <ModalProyecto seccion={infoProyecto} onClose={() => setInfoProyecto(null)} onOpenCoverage={() => setInfoProyecto('cobertura')} persona={seleccion} personasVista={visiblePeople} onStartHistoria={iniciarHistoria} locale={locale} />}
 
     </div>
     </div>

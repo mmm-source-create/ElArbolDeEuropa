@@ -83,10 +83,6 @@ export const GERMAN_PRINCES_REVIEWS = Object.freeze({
   'person:FREDEUGENWURTT:death': born(['friedrichEugen'], '1797-12-23', 'Muere en Hohenheim el 23 de diciembre de 1797.'),
   'person:FREDEUGENWURTT:father': review(['friedrichEugen'], 'Hijo del duque Carlos Alejandro.'),
   'person:FREDEUGENWURTT:government:Württemberg:1795:1797:Duque': review(['friedrichEugen', 'friedrichEugenAdb'], 'Duque desde mayo de 1795 hasta su muerte en diciembre de 1797.'),
-  'person:FRED2WURTT:birth': born(['friedrichWurtt'], '1754-11-06', 'Nace en Treptow el 6 de noviembre de 1754.'),
-  'person:FRED2WURTT:death': born(['friedrichWurtt'], '1816-10-30', 'Muere en Stuttgart el 30 de octubre de 1816.'),
-  'person:FRED2WURTT:father': review(['friedrichWurtt'], 'Hijo del duque Federico Eugenio.'),
-  'person:FRED2WURTT:government:Württemberg:1797:1803:Duque': review(['friedrichWurtt'], 'Duque desde el 23 de diciembre de 1797; elector desde 1803.'),
   'person:SOPHIADOROTHEAWURTT:father': review(['friedrichEugen'], 'Sofía, después zarina María Fiódorovna, figura entre los hijos de Federico Eugenio, casada en 1776 con Pablo I.'),
 
   // Hesse-Kassel

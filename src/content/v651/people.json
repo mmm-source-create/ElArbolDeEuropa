@@ -1,0 +1,47 @@
+{
+ "ENRIQUE6HOH": {
+  "name": "Henry VI, Holy Roman Emperor",
+  "role": "Holy Roman Emperor and King of Sicily",
+  "aliases": [
+   "Heinrich VI.",
+   "Henry VI Hohenstaufen",
+   "Enrique VI Hohenstaufen"
+  ],
+  "resumen": "Hijo mayor superviviente de Federico Barbarroja y de Beatriz I de Borgoña. Rey de romanos desde 1169, emperador desde 1191 y rey de Sicilia desde 1194 por los derechos de su esposa Constanza. Fue padre de Federico II.",
+  "summary": "The eldest surviving son of Frederick Barbarossa and Beatrice I of Burgundy. King of the Romans from 1169, emperor from 1191 and king of Sicily from 1194 through the rights of his wife Constance. He was the father of Frederick II.",
+  "refs": [
+   {
+    "titulo": "Hans Martin Schaller · Heinrich VI. · Neue Deutsche Biographie 8 (1969)",
+    "url": "https://www.deutsche-biographie.de/pnd118548298.html"
+   },
+   {
+    "titulo": "Eduard Winkelmann · Heinrich VI. · Allgemeine Deutsche Biographie 11 (1880)",
+    "url": "https://www.deutsche-biographie.de/pnd118548298.html#adbcontent"
+   },
+   {
+    "titulo": "Deutsche Nationalbibliothek · Ficha de autoridad GND · Heinrich VI., Heiliges Römisches Reich, Kaiser",
+    "url": "https://d-nb.info/gnd/118548298"
+   }
+  ],
+  "parts": [
+   [
+    "Heredero de Barbarroja",
+    "Barbarossa’s heir",
+    "Nació en Nimega en otoño de 1165, hijo del emperador Federico I y de Beatriz, heredera del condado de Borgoña. Con tres años, en junio de 1169, los príncipes lo eligieron rey en Bamberg y fue coronado en Aquisgrán el 15 de agosto.",
+    "He was born at Nijmegen in the autumn of 1165, the son of Emperor Frederick I and of Beatrice, heiress of the County of Burgundy. At the age of three, in June 1169, the princes elected him king at Bamberg, and he was crowned at Aachen on 15 August."
+   ],
+   [
+    "La herencia normanda",
+    "The Norman inheritance",
+    "El 27 de enero de 1186 se casó en Milán con Constanza, hija de Roger II de Sicilia. Tras la muerte de su padre en la cruzada en 1190 gobernó solo, y Celestino III lo coronó emperador el 15 de abril de 1191. Su primera campaña contra Tancredo de Lecce fracasó ante Nápoles.",
+    "On 27 January 1186 he married Constance, daughter of Roger II of Sicily, at Milan. After his father died on crusade in 1190 he ruled alone, and Celestine III crowned him emperor on 15 April 1191. His first campaign against Tancred of Lecce failed before Naples."
+   ],
+   [
+    "Rey de Sicilia",
+    "King of Sicily",
+    "El rescate de Ricardo Corazón de León, preso en Alemania hasta febrero de 1194, financió una nueva campaña. Conquistó el reino normando y fue coronado en Palermo el 25 de diciembre de 1194; al día siguiente nació su hijo Federico. Murió en Messina el 28 de septiembre de 1197 y fue enterrado en la catedral de Palermo.",
+    "The ransom of Richard the Lionheart, held in Germany until February 1194, paid for a new campaign. He conquered the Norman kingdom and was crowned at Palermo on 25 December 1194; his son Frederick was born the next day. He died at Messina on 28 September 1197 and was buried in Palermo Cathedral."
+   ]
+  ]
+ }
+}

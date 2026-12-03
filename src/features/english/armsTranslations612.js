@@ -85,7 +85,7 @@ export const ARMS_EN_612 = {
   'Moncada': ['Gules, eight bezants in two pales.', 'Plain arms of the house of Moncada (Montcada). Its branches also used quartered compositions.'],
   'Movilă': ['Gules, two sabres argent hilted or in saltire, points downward.', 'Old arms of the Movilă (Mohyła) from the WappenWiki drawing. The later branches used other compositions.'],
   'Nazarí': ['Gules, a bend argent charged with the Arabic motto “There is no victor but God” in sable.', 'Arms attributed to the Nasrid dynasty of Granada (1232–1492). The model shows a silver bend; other depictions give it in gold.'],
-  'Nassau': ['Azure, billetty or, a lion rampant or crowned or, armed and langued gules.', 'The crown of the Nassau-Saarbrücken model is added to the lion of the Wapen Nassauw model.'],
+  'Nassau': ['Azure, billetty or, a lion rampant or crowned or, armed and langued gules.', 'The same blazon as the County of Burgundy; it is shown with the Ivrea drawing.'],
   'Nemanjić': ['Gules, a double-headed eagle argent.', 'Heraldic depiction of the double-headed eagle associated with the Nemanjić, from the WappenWiki drawing.'],
   'Oldemburgo': ['Or, two bars gules.', 'Arms of the county of Oldenburg. The kings of Denmark bore the arms of the kingdom.'],
   'Orsini': ['Bendy argent and gules; a chief argent charged with a rose gules, supported by a fillet or.', 'The form of the Orsini of Pitigliano. Other branches charged the golden fillet with an eel.'],

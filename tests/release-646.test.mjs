@@ -24,7 +24,7 @@ test('646: the Ivrea trunk has two branches and Beatrice I joins Barbarossa',()=
 });
 test('646: arms for the trunk, Chalon and Contarini',()=>{
  assert.equal(escudoDe('Ivrea').imagen.archivo,'/escudos/condado-borgona-ivrea.svg');
- assert.equal(escudoDe('Ivrea-Chalon').imagen.archivo,'/escudos/chalon.svg');assert.equal(escudoDe('Ivrea-Chalon').en.blazon,'Gules, a bend or.');
+ assert.equal(escudoDe('Ivrea-Chalon').imagen.archivo,'/escudos/ivrea-chalon.svg');assert.equal(escudoDe('Ivrea-Chalon').en.blazon,'Gules, a bend or.');
  assert.equal(escudoDe('Contarini').imagen.archivo,'/escudos/contarini.svg');assert(fs.statSync('public/escudos/contarini.svg').size<100_000);
 });
 test('646: a vassal that keeps its colour shows its overlord in the pattern lines',()=>{
@@ -52,5 +52,5 @@ test('646: exact days from the sources each profile already cites',()=>{
   if(e.inicio.valor<'1582-10-15')assert.equal(e.inicio.calendario,'juliano',e.id);
   for(const id of e.personas)if(e.tipo!=='matrimonio'){const p=person.get(id),f=e.tipo==='nacimiento'?'nac':'muer';assert.equal(+e.inicio.valor.slice(0,4),p[f],e.id);assert.equal(p.documentacion.fechas[f].valor,e.inicio.valor,e.id);}
  }
- for(const id of ['PETER3RUS','FEDERICO1SUE','FREDERIC1WURTTKING'])assert(!KEY_EVENTS_646.some(e=>e.personas.includes(id)),id);
+ for(const id of ['PETER3RUS','FEDERICO1SUE'])assert(!KEY_EVENTS_646.some(e=>e.personas.includes(id)),id);
 });

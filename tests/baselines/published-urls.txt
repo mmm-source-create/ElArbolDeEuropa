@@ -2143,6 +2143,7 @@
 /en/person/henry-v-of-england
 /en/person/henry-v-of-mecklenburg
 /en/person/henry-v-of-the-palatinate
+/en/person/henry-vi-holy-roman-emperor
 /en/person/henry-vi-of-england
 /en/person/henry-vi-of-luxembourg
 /en/person/henry-vii-of-england
@@ -8049,6 +8050,7 @@
 /es/persona/enrique-v-del-palatinado
 /es/persona/enrique-vi-de-inglaterra
 /es/persona/enrique-vi-de-luxemburgo
+/es/persona/enrique-vi-del-sacro-imperio
 /es/persona/enrique-vii
 /es/persona/enrique-vii-de-hohenstaufen
 /es/persona/enrique-vii-de-inglaterra

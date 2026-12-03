@@ -35,6 +35,7 @@ compilar, empieza por el [README del proyecto](../README.md).
 
 ## Resultados de revisión
 
+- [6.5.1: un sitio para cada cosa en el Atlas, Enrique VI y escudos de Nassau e Ivrea-Chalon](releases/6.5.1.md).
 - [6.5.0: vistas guardadas y año siempre a la vista](releases/6.5.0.md); [revisión de qué se encuentra a la primera en el Atlas](reviews/6.5.0-atlas-discoverability.md).
 - [6.4.7: títulos y descripciones de las casas para la búsqueda](releases/6.4.7.md).
 - [6.4.6: casa de Ivrea, colores de Nápoles, Prusia y Livonia, y fechas de las fuentes](releases/6.4.6.md).

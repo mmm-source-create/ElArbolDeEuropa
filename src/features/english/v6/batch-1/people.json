@@ -1527,19 +1527,6 @@
     "summary": "A consort of House Bourbon whose life was connected with Bohemia.",
     "sections": []
   },
-  "FRED2WURTT": {
-    "name": "Frederick II of Württemberg",
-    "role": "Duke",
-    "nickname": "",
-    "aliases": [
-      "Federico I, rey de Württemberg"
-    ],
-    "summary": "Duke of Württemberg, 1797–1803. Duke of the Württemberg dynasty.",
-    "sections": [],
-    "governmentNotes": {
-      "Sucede a su padre el 23 de diciembre de 1797. Elector desde 1803 y rey de Württemberg, como Federico I, desde el 1 de enero de 1806.": "He succeeded his father on December 23, 1797. Elector since 1803 and king of Württemberg, as Frederick I, since January 1, 1806."
-    }
-  },
   "ALB2MEISSEN": {
     "name": "Albert II of Meissen",
     "role": "Landgrave",

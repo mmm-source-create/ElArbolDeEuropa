@@ -15,7 +15,7 @@ import { EVENTOS_HISTORICOS, HISTORIAS } from "../../data/historias.js";
 import { DEFAULT_LOCALE, SITE, localeDesdePath, t } from "../../app/i18n.js";
 import { textoBusquedaPersona } from "../../domain/people/personPresentation.js";
 import { OTRAS_DINASTIAS, GRUPOS_DINASTICOS, getCategoriaDinastía } from "../../domain/genealogy/dynasties.js";
-import { SIN_FECHA, normalizaTexto, CATEGORIAS_TITULO, FILTROS_RELACION, ACCENTS, PATH_COLOR, TIMELINE_SCALES, TIMELINE_FIXED_COLUMN, categoriasDeTitulo, cumpleFiltroRelacion } from "./atlasModel.js";
+import { SIN_FECHA, normalizaTexto, CATEGORIAS_TITULO, FILTROS_RELACION, ACCENTS, TIMELINE_SCALES, TIMELINE_FIXED_COLUMN, categoriasDeTitulo, cumpleFiltroRelacion } from "./atlasModel.js";
 import { slugPublico } from "../../domain/people/personLabels.js";
 import { rutaEntidadLocalizada, slugPersonaPorLocale, rutaPublicaDesdePath, personaIdDesdeRuta, valorPorSlug } from "./atlasRoutes.js";
 import { setMetaContent, ensureCanonical, setHreflangAlternates } from "../public/headMetadata.js";
@@ -24,7 +24,7 @@ import { splitPartnerComponents, computeTreeLayout, routeFamilyConnectors } from
 import { layoutSelection, SELECTION_TREE_LIMIT } from "../../domain/genealogy/selectionTree.js";
 import {
   ancestorsOf, descendantsOf, conjuntoFoco, buildGraph,
-  rutasDeComparacion, computeParentGroups,
+  computeParentGroups,
 } from "../../domain/genealogy/relationshipGraph.js";
 import {nRomano, nombrePrincipal, TL_MIN, TL_MAX, inicioEvento, nivelTimelineEvento, anioInicioPersona, anioFinPersona} from "./timelineUtils.js";
 import { PersonBox } from "./ExplorerPrimitives.jsx";
@@ -97,11 +97,6 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
   const [mode, setMode] = useState(savedSession?.mode ?? "view");
   const [connectionIds, setConnectionIds] = useState(() => (savedSession?.connectionIds || []).filter(id => BY_ID[id]));
   const [connectionCriterion, setConnectionCriterion] = useState(savedSession?.connectionCriterion || "matrimonio");
-  const [origen, setOrigen] = useState(savedSession?.origen ?? null);
-  const [destino, setDestino] = useState(savedSession?.destino ?? null);
-  const [modoComparacion] = useState(savedSession?.modoComparacion ?? "corto");
-  const [compareMenuOpen, setCompareMenuOpen] = useState(false);
-  const [compareRouteIndex, setCompareRouteIndex] = useState(0);
   const [focoMenuOpen, setFocoMenuOpen] = useState(false);
   const [focoId, setFocoId] = useState(savedSession?.focoId ?? null);
   const [focoAlcance, setFocoAlcance] = useState(savedSession?.focoAlcance ?? "cercana");
@@ -136,7 +131,6 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
   const storyActionsRef = useRef(null);
   const [historiaActivaId, setHistoriaActivaId] = useState(savedSession?.historiaActivaId ?? null);
   const [historiaPasoIndex, setHistoriaPasoIndex] = useState(savedSession?.historiaPasoIndex ?? 0);
-  const compareMenuRef = useRef(null);
   const focoMenuRef = useRef(null);
   const favoritosMenuRef = useRef(null);
   const historiaSnapshotRef = useRef(savedSession?.historiaSnapshot || null);
@@ -286,15 +280,6 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     window.addEventListener("popstate", normalizarRuta);
     return () => window.removeEventListener("popstate", normalizarRuta);
   }, []);
-
-  useEffect(() => {
-    if (!compareMenuOpen) return undefined;
-    const cerrarFuera = (event) => {
-      if (!compareMenuRef.current?.contains(event.target)) setCompareMenuOpen(false);
-    };
-    document.addEventListener("pointerdown", cerrarFuera);
-    return () => document.removeEventListener("pointerdown", cerrarFuera);
-  }, [compareMenuOpen]);
 
   useEffect(() => {
     if (!focoMenuOpen) return undefined;
@@ -615,7 +600,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
   const saveAtlasSession = useAtlasSession({
     ...savedSession, ready, atlasIds, query, territorios, territorialFilterMode, dinastias, titulos, siglos, relaciones, collapsedIds,
     dinastiasExpandidas, territoriosExpandidos, selectedId: seleccion?.id || null,
-    currentSearchIndex, zoom, mode, connectionIds, connectionCriterion, origen, destino, modoComparacion, focoId, focoAlcance,
+    currentSearchIndex, zoom, mode, connectionIds, connectionCriterion, focoId, focoAlcance,
     anioGlobal, atlasScene, vistasActivas, panelesVisibles, personHistory, timelineScaleIndex, timelineMode, europeView, papalCompact,
     eventoSeleccionadoId, soloFavoritos, soloDocumentados, historiaActivaId, historiaPasoIndex, storyReturn, historiaSnapshot: historiaSnapshotRef.current,
   }, scrollRef, tlScrollRef, () => {
@@ -670,26 +655,6 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     ? ancestorsOf(hovered)
     : (seleccion?.id ? ancestorsOf(seleccion.id) : new Set());
 
-  const comparePaths = useMemo(
-    () => (origen && destino ? rutasDeComparacion(graph, origen, destino, modoComparacion) : []),
-    [graph, origen, destino, modoComparacion]
-  );
-  useEffect(() => {
-    setCompareRouteIndex(0);
-  }, [origen, destino, modoComparacion]);
-  const comparePath = comparePaths.length
-    ? comparePaths[Math.min(compareRouteIndex, comparePaths.length - 1)]
-    : null;
-  const pathEdges = useMemo(() => {
-    const s = new Set();
-    if (!comparePath) return s;
-    for (let i = 0; i < comparePath.length - 1; i++) {
-      s.add(comparePath[i] + "|" + comparePath[i + 1]);
-      s.add(comparePath[i + 1] + "|" + comparePath[i]);
-    }
-    return s;
-  }, [comparePath]);
-
   const groupsByRow = useMemo(() => computeParentGroups(PERSONAS, treeGen), [treeGen]);
 
   const routing = useMemo(() => connectionSet ? {families:[]} : routeFamilyConnectors({
@@ -707,7 +672,6 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
 
   const styleForFamilyLine = ({ parentIds, childIds, allChildIds = childIds, childId = null }) => {
     const relevantChildren = childId ? [childId] : childIds;
-    const isPath = relevantChildren.some((cid) => parentIds.some((pid) => pathEdges.has(`${pid}|${cid}`)));
     const isImmediate = Boolean(
       relacionFocoId
       && (parentIds.includes(relacionFocoId) || allChildIds.includes(relacionFocoId) || relevantChildren.includes(relacionFocoId))
@@ -716,7 +680,6 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
       lineage.has(cid) && parentIds.some((pid) => lineage.has(pid))
     );
 
-    if (isPath) return { stroke: PATH_COLOR, strokeWidth: 2.6 };
     if (isImmediate) return { stroke: "#7A2E2E", strokeWidth: 2.05 };
     if (isLineage) return { stroke: "#A9724F", strokeWidth: 1.65 };
     return { stroke: "#B9AF98", strokeWidth: 1.05 };
@@ -920,7 +883,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
         setPersonHistory(restored.personHistory || {ids: [], index: -1});
         setCurrentSearchIndex(restored.currentSearchIndex); setZoom(restored.zoom);
         setMode(restored.mode); setConnectionIds(restored.connectionIds); setConnectionCriterion(restored.connectionCriterion);
-        setOrigen(restored.origen); setDestino(restored.destino); setFocoId(restored.focoId); setFocoAlcance(restored.focoAlcance);
+        setFocoId(restored.focoId); setFocoAlcance(restored.focoAlcance);
         setCollapsedIds(restored.collapsedIds); setDinastiasExpandidas(restored.dinastiasExpandidas); setTerritoriosExpandidos(restored.territoriosExpandidos);
         setAtlasScene(restored.atlasScene); setAnioGlobal(restored.anioGlobal); setAnioInput(restored.anioGlobal == null ? '' : String(restored.anioGlobal));
         setEuropeView(restored.europeView); setPapalCompact(restored.papalCompact);
@@ -987,12 +950,9 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
         setMode(anteriorHistoria.mode || "view");
     setConnectionIds(anteriorHistoria.connectionIds || []);
     setConnectionCriterion(anteriorHistoria.connectionCriterion || "matrimonio");
-        setOrigen(anteriorHistoria.origen || null);
-        setDestino(anteriorHistoria.destino || null);
         setFocoId(anteriorHistoria.focoId || null);
         setFocoAlcance(anteriorHistoria.focoAlcance || "cercana");
         setCollapsedIds(anteriorHistoria.collapsedIds || []);
-        setCompareRouteIndex(anteriorHistoria.compareRouteIndex || 0);
         setHistoriaActivaId(null);
         setHistoriaPasoIndex(0);
         historiaSnapshotRef.current = null;
@@ -1114,7 +1074,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
       historiaSnapshotRef.current = {
         atlasIds, query, territorios, territorialFilterMode, dinastias, titulos, siglos, relaciones, soloFavoritos, soloDocumentados, anioGlobal, atlasScene,
         vistasActivas, seleccionId: seleccion?.id || null, timelineMode, eventoSeleccionadoId,
-        mode, connectionIds, connectionCriterion, origen, destino, focoId, focoAlcance, collapsedIds, compareRouteIndex,
+        mode, connectionIds, connectionCriterion, focoId, focoAlcance, collapsedIds,
         rutaAnterior: typeof window !== "undefined"
           ? (historiaAbiertaDesdeEnlace ? (returnPath || (locale==='en'?'/en/stories':'/es/historias')) : `${window.location.pathname}${window.location.search}${window.location.hash}`)
           : (locale==='en'?'/en/':"/es/"),
@@ -1205,18 +1165,12 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     return Number.isFinite(anioGlobal) ? `${base} · ${anioGlobal}` : base;
   }, [locale, seleccion, dinastias, territorios, anioGlobal]);
 
-  const compartirPersona = useCallback(async () => {
-    const enlace = construirEnlaceCompartido();
-    if (!enlace || !seleccion) return;
-    const payload = {
-      title: t("share.personTitle", { name: nombrePrincipal(seleccion) || seleccion.nombre }),
-      text: t("share.personText", { name: nombrePrincipal(seleccion) || seleccion.nombre }),
-      url: enlace,
-    };
+  // 6.5.1 · One «Compartir» for the whole view: with a person it names them, without one it shares the Atlas as it is.
+  const compartirEnlace = useCallback(async (enlace, {title, text} = {}) => {
+    if (!enlace) return;
     try {
-      if (mode !== 'foco') window.history.replaceState({}, "", enlace);
       if (navigator.share) {
-        await navigator.share(payload);
+        await navigator.share({title, text, url: enlace});
         mostrarEstadoCompartir(locale==='en'?"Link shared":"Enlace compartido");
         return;
       }
@@ -1236,7 +1190,20 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
         window.prompt(locale==='en'?"Copy this link:":"Copia este enlace:", enlace);
       }
     }
-  }, [construirEnlaceCompartido, seleccion, mostrarEstadoCompartir, mode,locale]);
+  }, [mostrarEstadoCompartir, locale]);
+  const compartirPersona = useCallback(async () => {
+    const enlace = construirEnlaceVista({requirePerson: false});
+    if (!enlace) return;
+    if (mode !== 'foco') window.history.replaceState({}, "", enlace);
+    const name = seleccion ? (nombrePrincipal(seleccion) || seleccion.nombre) : null;
+    await compartirEnlace(enlace, name
+      ? {title: t("share.personTitle", {name}), text: t("share.personText", {name})}
+      : {title: locale==='en'?'The Tree of Europe · Atlas':'El Árbol de Europa · Atlas'});
+  }, [construirEnlaceVista, compartirEnlace, seleccion, mode, locale]);
+  const copiarEnlaceVista = useCallback((href) => {
+    if (typeof window === 'undefined' || !href) return;
+    return compartirEnlace(new URL(href, window.location.origin).href);
+  }, [compartirEnlace]);
 
   useEffect(() => {
     if (!ready || urlStateLoadedRef.current || typeof window === "undefined") return;
@@ -1349,10 +1316,6 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     if (mode === "conexion") {
       setConnectionIds(ids => ids.includes(p.id) || ids.length >= 5 ? ids : [...ids, p.id]);
       seleccionarPersonaPorId(p.id);
-    } else if (mode === "compare") {
-      if (!origen) { setOrigen(p.id); setDestino(null); }
-      else if (!destino && p.id !== origen) { setDestino(p.id); }
-      else { setOrigen(p.id); setDestino(null); }
     } else if (mode === "foco") {
       setFocoId(p.id);
       seleccionarPersonaPorId(p.id);
@@ -1389,8 +1352,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     if (seleccion?.id === id) cls += " selected";
     if (hovered === id) cls += " hovered";
     else if (lineage.has(id)) cls += " lineage";
-    if (comparePath && comparePath.includes(id)) cls += " path-hl";
-    if ((mode === "compare" && (id === origen || id === destino)) || (mode === "conexion" && connectionIds.includes(id))) cls += " pick";
+    if (mode === "conexion" && connectionIds.includes(id)) cls += " pick";
     if (searchMatchSet.has(id)) cls += id === searchCurrentId ? " search-current" : " search-match";
     if (amantesFoco.has(id)) cls += " lover-related";
     if (historiaPersonasSet.has(id)) cls += " story-related";
@@ -1487,10 +1449,9 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
       title=locale==='en'?'Visible Atlas frame':'Encuadre visible del Atlas';
     }
     else if (mode === 'conexion' && connectionSet) { ids = connectionResult.ids; edges = connectionResult.edges; title = locale==='en'?'Connection between people':'Conexión entre personas'; }
-    else if (mode === 'compare') { ids = comparePath || []; title = locale==='en'?'Kinship comparison':'Comparación de parentesco'; }
     else { ids = atlasIds ?? visibleIds; title = seleccion ? `${locale==='en'?'Selection for':'Selección de'} ${seleccion.nombre}` : (locale==='en'?'Atlas selection':'Selección del Atlas'); }
 
-    return {papalColumn:mode!=='conexion'&&mode!=='compare',people:ids.map(id=>BY_ID[id] ? {...BY_ID[id],slug:slugPersonaPorLocale(BY_ID[id], locale)} : null).filter(Boolean),edges:edges || selectionEdges(graph,ids),gen,terminals:mode==='conexion'?connectionIds:[seleccion?.id].filter(Boolean),title,url:mode==='conexion'?new URL(connectionUrl(connectionIds,connectionCriterion,locale), window.location.origin).href:(construirEnlaceCompartido() || window.location.href)};
+    return {papalColumn:mode!=='conexion',people:ids.map(id=>BY_ID[id] ? {...BY_ID[id],slug:slugPersonaPorLocale(BY_ID[id], locale)} : null).filter(Boolean),edges:edges || selectionEdges(graph,ids),gen,terminals:mode==='conexion'?connectionIds:[seleccion?.id].filter(Boolean),title,url:mode==='conexion'?new URL(connectionUrl(connectionIds,connectionCriterion,locale), window.location.origin).href:(construirEnlaceCompartido() || window.location.href)};
   };
 
   const changeAtlasScope = (next, { remember = true, center = null } = {}) => {
@@ -1539,13 +1500,12 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     territorios, setTerritorios, dinastias, setDinastias, dinastiasExpandidas, setDinastiasExpandidas, territoriosExpandidos, setTerritoriosExpandidos,
     titulos, setTitulos, siglos, setSiglos, relaciones, setRelaciones, hovered,
     seleccion, currentSearchIndex, zoom, mode, setMode,
-    origen, setOrigen, destino, setDestino, modoComparacion, compareMenuOpen, setCompareMenuOpen,
-    compareRouteIndex, setCompareRouteIndex, setFocoMenuOpen, focoId, setFocoId, focoAlcance, setFocoAlcance,
+    setFocoMenuOpen, focoId, setFocoId, focoAlcance, setFocoAlcance,
     anioGlobal, anioInput, setAnioInput, reproduciendoHistoria, setReproduciendoHistoria,
     shareStatus, collapsedIds, setCollapsedIds, setVistasActivas,
     atlasScene, changeAtlasScene, infoProyecto, setInfoProyecto, timelineScaleIndex, setTimelineScaleIndex, timelineMode, setTimelineMode, setEventoSeleccionadoId,
     favoritos, setFavoritos, favoritosOpen, setFavoritosOpen, soloFavoritos, setSoloFavoritos, soloDocumentados, setSoloDocumentados,
-    historiaPasoIndex, compareMenuRef, favoritosMenuRef,
+    historiaPasoIndex, favoritosMenuRef,
     territorialFilterMode, setTerritorialFilterMode, filterSectionsOpen,
     bioSectionsOpen, personHistory, modoTrabajo, setModoTrabajo,
     alternarSeccionFiltro, alternarSeccionBio,
@@ -1556,11 +1516,11 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     mostrarArbol, mostrarMapa, mostrarFiltros, mostrarBiografia, mostrarCronologia, vistaPrincipal, layoutLaterales,
     alternarPanelAuxiliar, personasVivasEnAnio, gobernantesActivosEnAnio, visiblePeople,
     renderedTreeUnits, positions, canvasSize, queryTrim, searchMatchIds, papalCompact, setPapalCompact, europeView, updateEuropeView, vacancyLabels,
-    irACoincidencia, limpiarSoloFiltros, comparePaths, comparePath,
+    irACoincidencia, limpiarSoloFiltros,
     connectorLayerKey, connectors: [...papalLines, ...crossPartnerLines, ...connectors], scrollBy, onPointerDown,
     onPointerMove, endDrag, cambiarZoomArbol, seleccionarPersonaPorId, navegarHistorialPersona, centrarSeleccion, cerrarSeleccion,
     centerTimelineOnYear, alternarFavorito, seleccionarEvento, aplicarPasoHistoria, iniciarHistoria, cambiarPasoHistoria, salirHistoria,
-    compartirPersona, savedViews, guardarVistaActual, nombreSugeridoVista, renderPersonBox, miniScaleX, miniScaleY,
+    compartirPersona, copiarEnlaceVista, savedViews, guardarVistaActual, nombreSugeridoVista, renderPersonBox, miniScaleX, miniScaleY,
     onMinimapClick, filtrosActivosCompactos, cambiarIdioma,
   };
   return <ExplorerView vm={viewModel} loading={loading} loadError={loadError} onRetry={onRetry} ready={ready} />;

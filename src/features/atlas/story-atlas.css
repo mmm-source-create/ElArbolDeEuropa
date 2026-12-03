@@ -32,7 +32,6 @@
  .story-atlas-selection{display:none}
  .story-atlas-guide .story-person-action{display:inline-flex}
  html[data-eade-theme] .wrap.wrap .story-workspace .workspace-inspector.mobile-collapsed{display:none!important}
- html[data-eade-theme] .wrap.wrap.story-reading-active .atlas-quick-actions{display:none}
 }
 
 /* The reader occupies the filters' side of both Atlas scenes. */
