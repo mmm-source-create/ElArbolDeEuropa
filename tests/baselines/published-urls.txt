@@ -973,6 +973,7 @@
 /en/person/bagrat-vi-of-georgia
 /en/person/bagrat-vii-of-kartli
 /en/person/baldassare-castiglione
+/en/person/baldassarre-castiglione-condottiere
 /en/person/baldwin-ii
 /en/person/baldwin-iii-of-jerusalem
 /en/person/baldwin-iv-of-jerusalem
@@ -1142,6 +1143,7 @@
 /en/person/burcardo-v-de-hohenberg
 /en/person/burchard-v-of-hohenberg
 /en/person/burdukhan-of-alania
+/en/person/callaghan-maccarthy-3rd-earl-of-clancarty
 /en/person/callixtus-iii
 /en/person/camilla-barbadori
 /en/person/camillo-pamphilj
@@ -1430,6 +1432,7 @@
 /en/person/cristina-de-lorena
 /en/person/cristobal-gomez-de-sandoval
 /en/person/cristoforo-castiglione
+/en/person/cristoforo-castiglioni
 /en/person/cristoforo-moro
 /en/person/cymburgis-of-masovia
 /en/person/dan-i-of-valac
@@ -1480,6 +1483,7 @@
 /en/person/domenico-malatesta
 /en/person/domingo-de-borja
 /en/person/domingo-de-soto
+/en/person/domnall-got-cairprech-maccarthy
 /en/person/domnall-mor-maccarthy
 /en/person/don-juan-manuel
 /en/person/donal-maccarthy-mor
@@ -1736,6 +1740,7 @@
 /en/person/fernando-rodriguez-de-castro
 /en/person/ferrante-gonzaga
 /en/person/filippo-maria-visconti
+/en/person/fingen-maccarthy
 /en/person/fiodor-sanguszko
 /en/person/fioretta-gorini
 /en/person/flaminia-astalli
@@ -7463,6 +7468,7 @@
 /es/persona/bagrat-vi-de-georgia
 /es/persona/bagrat-vii-de-kartli
 /es/persona/baldassare-castiglione
+/es/persona/baldassarre-castiglione-condotiero
 /es/persona/balduino-ii
 /es/persona/balduino-iii-de-jerusalen
 /es/persona/balduino-iv-de-jerusalen
@@ -7614,6 +7620,7 @@
 /es/persona/burdukhan-de-alania
 /es/persona/calinichia-de-valaquia
 /es/persona/calixto-iii
+/es/persona/callaghan-maccarthy-iii-conde-de-clancarty
 /es/persona/camilla-barbadori
 /es/persona/camillo-pamphilj-camillopamphilj
 /es/persona/camillo-pamphilj-camillopamphilj-sr
@@ -7889,6 +7896,7 @@
 /es/persona/cristobal-i-de-dinamarca
 /es/persona/cristobal-ii-de-dinamarca
 /es/persona/cristoforo-castiglione
+/es/persona/cristoforo-castiglioni
 /es/persona/cristoforo-moro
 /es/persona/cunegunda-de-austria
 /es/persona/cunegunda-de-halych
@@ -7936,6 +7944,7 @@
 /es/persona/domenico-malatesta
 /es/persona/domingo-de-borja
 /es/persona/domingo-de-soto
+/es/persona/domnall-got-cairprech-maccarthy
 /es/persona/domnall-mor-maccarthy
 /es/persona/don-juan-de-austria
 /es/persona/don-juan-manuel
@@ -8307,6 +8316,7 @@
 /es/persona/ferrante-gonzaga
 /es/persona/filiberto-i-de-saboya
 /es/persona/filiberto-ii-de-saboya
+/es/persona/fingen-maccarthy
 /es/persona/fiodor-i-de-rusia
 /es/persona/fiodor-ii-de-rusia
 /es/persona/fiodor-iii-de-rusia

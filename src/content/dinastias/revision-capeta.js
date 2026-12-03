@@ -57,7 +57,7 @@ export const CASAS_REVISION_CAPETA={
   origen:'Cristoforo Castiglione y Luigia, o Aloisa, Gonzaga fueron los padres de Baldassare. La familia tenía su patrimonio en el ámbito de Mantua y mantenía vínculos con la casa gobernante de la ciudad.',
   trayectoria:'Baldassare nació en Casatico en 1478, sirvió en Mantua y Urbino y se casó con Ippolita Torelli en 1516. Su actividad diplomática lo llevó a Roma y España, donde fue nuncio de Clemente VII ante Carlos V.',
   legado:'El cortesano, publicado en 1528, convirtió la conversación de la corte de Urbino en un modelo de educación y conducta. La obra y la carrera diplomática de Baldassare dieron a la familia una proyección que alcanzó Roma y la corte de Carlos V.',
-  territorios:['Mantua','Urbino'],protagonistas:['BALDASSARECASTIGLIONE','CRISTOFOROCASTIGLIONE','LUIGIAGONZAGACASTIGLIONE','IPPOLITATORELLI'],fuentes:[CASTIGLIONE],
+  territorios:['Mantua','Urbino'],protagonistas:['BALDASSARECASTIGLIONE','CRISTOFOROCASTIGLIONE','LUIGIAGONZAGACASTIGLIONE','IPPOLITATORELLI','BALDASSARRECASTIGLIONECONDOT','CRISTOFOROCASTIGLIONI'],fuentes:[CASTIGLIONE,'https://www.treccani.it/enciclopedia/cristoforo-castiglioni_(Dizionario-Biografico)/'],
  },
  'Torelli':{
   resumen:'Una familia nobiliaria italiana enlazada con los Castiglione de Mantua por el matrimonio de Ippolita y Baldassare.',
