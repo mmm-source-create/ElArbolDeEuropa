@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[6.7.0](releases/6.7.0.md) es la segunda entrega de la V7: 39 límites más con día o mes en 1789–1815, ocho años corregidos y `audit:napoleonic-dates` estricta, con motivo para cada uno de los 61 límites que siguen siendo anuales. Siguiente: 6.8.0, Atlas hasta el 31 de diciembre de 1815.
+
 [6.6.0](releases/6.6.0.md) es la primera entrega de la V7 (modelo por días, efemérides, 30 límites de gobierno y 23 nacimientos o muertes al día). Siguiente: 6.7.0, completar las fechas de 1789–1815; el plan completo está en [la propuesta V7](v7/fechas-mensuales-y-mapas.md#7-entregas-hasta-la-v7).
 
 [6.5.5](releases/6.5.5.md) añade dieciséis gobernantes de Desmond, Hesse, Curlandia, Toulouse y Egipto con biografía, fuentes y siete retratos. Pendiente: seguir completando territorios con pocos gobernantes (Normandía, Champaña).
@@ -9,6 +11,8 @@
 [6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy.
 
 [6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
+
+Release 6.7.0 is the second V7 delivery: 39 more bounds with a day or month in 1789–1815, eight years corrected and a strict `audit:napoleonic-dates`, with a reason for each of the 61 bounds still known only to the year. Next: 6.8.0, the Atlas to 31 December 1815.
 
 Release 6.6.0 is the first V7 delivery (day-based model, anniversary index, 30 government bounds and 23 birth or death days). Next: 6.7.0, completing the 1789–1815 dates.
 

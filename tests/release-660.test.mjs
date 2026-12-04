@@ -82,8 +82,9 @@ test('6.6.0: thirty new exact bounds, each cited, Gregorian and coherent with th
   // Lodovico Manin's election date is disputed and stays without a day.
   assert.equal(gov('LODOVICO_MANIN_DOGE', 'Venecia').desdeFecha, undefined);
   const report = napoleonicPrecision();
-  assert.equal(report.ano, 100);
-  assert.equal(report.dia, 130);
+  // 6.6.0 left 100 year-only bounds and 130 exact days; later releases only add precision.
+  assert(report.ano <= 100);
+  assert(report.dia >= 130);
 });
 
 test('6.6.0: the anniversary index keeps each date in its own calendar', () => {

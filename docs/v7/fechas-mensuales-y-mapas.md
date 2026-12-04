@@ -113,15 +113,21 @@ periodo.**
 
 ## 6. Trabajo pendiente para la V7
 
-1. **Completar la precisión de 1789–1815.** Tras la 6.6.0 quedan 100 límites solo anuales.
-   `npm run audit:napoleonic-dates -- --pending` los lista. Los que siguen sin fuente concreta comprobada:
-   - Estanislao Augusto y Selim III.
-   - Las elecciones imperiales de Leopoldo II y Francisco II.
-   - Los Países Bajos austriacos en 1790, sublevados contra Leopoldo II.
-   - Lodovico Manin: el *Dizionario Biografico* da «9 maggio 1789» como fecha de elección y Archontology, el 9
-     de marzo. Hay que resolver la discrepancia antes de publicar el día.
-   - Ya resueltos en la 6.6.0: Luis XVI (abolición el 21 de septiembre de 1792, suspendido desde el 10 de
-     agosto), Gustavo IV Adolfo, Carlos XIII y Federico Guillermo III.
+1. **Completar la precisión de 1789–1815.** Tras la 6.7.0 quedan 61 límites solo anuales, de 232. Cada uno
+   figura en `NAPOLEONIC_PENDING` con el motivo por el que aún no tiene día, y
+   `npm run audit:napoleonic-dates -- --pending` los lista con su motivo:
+   - Elecciones imperiales de Leopoldo II y Francisco II: para Francisco II la ADB da el 7 de julio de 1792 y
+     falta una segunda fuente.
+   - Países Bajos austriacos (revuelta de 1789–1790 y conquista de 1794) y sus gobernadores.
+   - Lodovico Manin: el *Dizionario Biografico* da «9 maggio 1789» y Archontology, el 9 de marzo.
+   - Estanislao Augusto, Pedro Biron (calendario de la abdicación), Federico Augusto de Anhalt-Zerbst y Carlos
+     Federico de Baden: falta una fuente con el día.
+   - Reyes de Kartli-Kajetia e Imericia: falta el día con su calendario juliano.
+   - Tramos que hay que revisar antes de fecharlos: Saboya tras la anexión francesa de 1792, Hannover después
+     de 1806, Venecia austriaca, Cléveris, el Palatinado y Berg, Transilvania y Galitzia en 1800.
+   - Resueltos en la 6.7.0: Selim III, Abdülhamid I, Saboya-Cerdeña, Toscana, Nápoles, Pío VI y Pío VII,
+     Hércules III de Módena, Noruega, Guillermo V y Guillermo I de Orange, Jorge III, Sajonia, Hesse-Kassel,
+     Mecklemburgo y Württemberg.
 2. **Ampliar el Atlas hasta el 31 de diciembre de 1815.** Hay que ampliar `COMMON_MAP_RANGE` y los límites de
    la línea temporal y añadir los gobiernos napoleónicos que faltan, completos en español e inglés.
 3. **Fechar los cambios cartográficos** del apartado 5.
@@ -131,8 +137,9 @@ periodo.**
    - «Cambios en este mes»;
    - URL con `fecha`;
    - pruebas de equivalencia entre el modo anual y el mensual.
-5. **Endurecer la auditoría.** `audit:napoleonic-dates` pasa a fallar si queda algún límite solo anual entre
-   1789 y 1815.
+5. **Endurecer la auditoría.** Hecho en la 6.7.0: `audit:napoleonic-dates` forma parte de `audit:build` y falla
+   si un límite solo anual de 1789–1815 no tiene motivo documentado, o si un motivo ya no corresponde a ningún
+   límite pendiente.
 
 ## 7. Entregas hasta la V7
 
@@ -142,8 +149,8 @@ La V7 se publica por partes. Cada entrega deja la web estable y, además, sigue 
 | Entrega | Contenido |
 |---|---|
 | **6.6.0** (hecha) | Modelo temporal por días. Índice de efemérides. Auditoría de precisión. 30 límites exactos de gobierno y 23 nacimientos o muertes al día. |
-| 6.7.0 | Completar los límites solo anuales de 1789–1815, resolver los casos pendientes del apartado 6 y endurecer `audit:napoleonic-dates`. |
-| 6.8.0 | Ampliar el Atlas al 31 de diciembre de 1815 con los gobiernos napoleónicos que faltan, completos en español e inglés. |
+| **6.7.0** (hecha) | 39 límites más con día o mes en 1789–1815, ocho años corregidos según la fuente y `audit:napoleonic-dates` estricta: los 61 límites solo anuales que quedan tienen motivo documentado. |
+| 6.8.0 | Ampliar el Atlas al 31 de diciembre de 1815 con los gobiernos napoleónicos que faltan, completos en español e inglés. Revisar los tramos señalados en el apartado 6 y añadir los títulos que el árbol aún no recoge (por ejemplo, el reino de Sajonia, el de Württemberg y el Piamonte de Víctor Manuel I tras 1814). |
 | 6.9.0 | Fechar los cambios cartográficos del apartado 5 y calcular el mapa común por puntos de cambio. |
 | **7.0.0** | Barra de fecha con paso mensual desde 1789, «Cambios en este mes», URL con `fecha` y botón «siguiente cambio». |
 

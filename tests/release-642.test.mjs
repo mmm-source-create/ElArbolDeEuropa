@@ -41,7 +41,7 @@ test('642: every dated event has bilingual evidence and a live person destinatio
 test('642: Gregory XIII spans two calendars; institutional dates retain the territorial breaks of Pius VI and VII',()=>{
  const g=people.get('PAPA_GREGORIO13').gobiernos[0];
  assert.match(governmentCalendarLabel(g,'en'),/Julian.*Gregorian/);assert.match(governmentDateRange(g,'en'),/13 May 1572.*10 April 1585/);
- assert.equal(people.get('PAPA_PIO6').gobiernos.find(g=>g.condicion==='efectivo').hasta,1797);
+ assert.equal(people.get('PAPA_PIO6').gobiernos.find(g=>g.condicion==='efectivo').hasta,1798); // 6.7.0: Rome until the Republic of 15 February 1798
  assert.equal(PAPAL_TERMS.PAPA_PIO6.fin.valor,'1799-08-29');
  assert.equal(people.get('PAPA_PIO7').gobiernos[0].hasta,1808);assert.equal(PAPAL_TERMS.PAPA_PIO7.fin.valor,'1823-08-20');
  for(const r of Object.values(RELEASE_642_REVIEWS).filter(r=>r.dateSources))for(const field of ['desdeFecha','hastaFecha'])assert(r.dateSources[field].some(s=>s.locator&&s.locatorEn));

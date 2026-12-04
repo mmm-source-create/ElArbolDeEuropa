@@ -35,6 +35,7 @@ compilar, empieza por el [README del proyecto](../README.md).
 
 ## Resultados de revisión
 
+- [6.7.0: segunda entrega de la V7, fechas de 1789–1815 y auditoría estricta](releases/6.7.0.md).
 - [6.6.0: primera entrega de la V7, fechas por días, efemérides y más precisión](releases/6.6.0.md).
 - [6.5.5: dieciséis gobernantes de Desmond, Hesse, Curlandia, Toulouse y Egipto](releases/6.5.5.md).
 - [6.5.4: MacCarthy desde el *Dictionary of Irish Biography* y los fundadores de los Castiglione de Mantua](releases/6.5.4.md).
