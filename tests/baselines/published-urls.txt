@@ -49,6 +49,7 @@
 /en/dynasty/baden
 /en/dynasty/bage
 /en/dynasty/bagrationi
+/en/dynasty/bahri-mamluks
 /en/dynasty/balliol
 /en/dynasty/balsic
 /en/dynasty/bar
@@ -79,6 +80,7 @@
 /en/dynasty/bernadotte
 /en/dynasty/bethlen
 /en/dynasty/bethune
+/en/dynasty/biron
 /en/dynasty/bjalbo
 /en/dynasty/boccasini
 /en/dynasty/bocskai
@@ -318,6 +320,7 @@
 /en/dynasty/kantakouzenos
 /en/dynasty/kastrioti
 /en/dynasty/katzenelnbogen
+/en/dynasty/kettler
 /en/dynasty/khovrin
 /en/dynasty/kneels
 /en/dynasty/komnenos
@@ -682,6 +685,7 @@
 /en/person/ahmed-i
 /en/person/ahmed-ii
 /en/person/ahmed-iii
+/en/person/al-kamil
 /en/person/alain-i-of-albret
 /en/person/alan-of-galloway
 /en/person/alberico-da-barbiano
@@ -781,6 +785,7 @@
 /en/person/alfonso-iv-d-este
 /en/person/alfonso-iv-of-aragon
 /en/person/alfonso-ix-of-leon
+/en/person/alfonso-jordan
 /en/person/alfonso-of-aragon
 /en/person/alfonso-of-aragon-duke-of-bisceglie
 /en/person/alfonso-of-molina
@@ -1007,6 +1012,7 @@
 /en/person/basil-of-trebisonda
 /en/person/basil-of-trebizond
 /en/person/battista-sforza
+/en/person/baybars
 /en/person/bayezid-i
 /en/person/bayezid-ii
 /en/person/bearne-gaston-vi
@@ -1421,6 +1427,7 @@
 /en/person/constanza-manuel-of-villena
 /en/person/contessina-de-bardi
 /en/person/cormac-laidir-og-maccarthy
+/en/person/cormac-mac-carthaig
 /en/person/cosimo-de-medici
 /en/person/cosimo-i-de-medici
 /en/person/cosimo-ii-of-tuscany
@@ -1468,6 +1475,8 @@
 /en/person/desiderius-erasmus
 /en/person/desiree-clary
 /en/person/diana-de-falangola
+/en/person/diarmait-duna-droignein-mac-carthaig
+/en/person/diarmait-mac-carthaig
 /en/person/diarmait-mac-murchada
 /en/person/diego-de-almagro
 /en/person/diego-de-covarrubias
@@ -1485,6 +1494,7 @@
 /en/person/domingo-de-soto
 /en/person/domnall-got-cairprech-maccarthy
 /en/person/domnall-mor-maccarthy
+/en/person/domnall-ruad-maccarthy
 /en/person/don-juan-manuel
 /en/person/donal-maccarthy-mor
 /en/person/donogh-o-brien
@@ -1669,6 +1679,7 @@
 /en/person/ernest-of-bavaria-munich
 /en/person/ernest-of-saxony
 /en/person/ernesto-casimiro-de-nassau-dietz
+/en/person/ernst-johann-von-biron
 /en/person/ernst-rudiger-von-starhemberg
 /en/person/esau-buondelmonti
 /en/person/eschiva-de-ibelin-madame-of-beirut
@@ -2042,6 +2053,7 @@
 /en/person/gonzalo-fernandez-de-cordoba
 /en/person/gonzalo-jimenez-de-quesada
 /en/person/gottfried-wilhelm-leibniz
+/en/person/gotthard-kettler
 /en/person/gotz-von-berlichingen
 /en/person/grace-o-malley
 /en/person/gregorio-ix
@@ -2106,6 +2118,7 @@
 /en/person/henry-casimir-ii-of-nassau-dietz
 /en/person/henry-enriquez-de-quinones
 /en/person/henry-grey
+/en/person/henry-i-landgrave-of-hesse
 /en/person/henry-i-of-brabant
 /en/person/henry-i-of-brandenburg
 /en/person/henry-i-of-castile
@@ -2352,6 +2365,7 @@
 /en/person/ivan-vi-of-russia
 /en/person/ivanko-of-dobruja
 /en/person/ivaylo-of-bulgaria
+/en/person/jacob-kettler
 /en/person/jacobea-de-baden
 /en/person/jacopo-contarini
 /en/person/jacopo-iv-appiani
@@ -2788,6 +2802,7 @@
 /en/person/louis-fadrique
 /en/person/louis-gonzaga-of-nevers
 /en/person/louis-grand-dauphin-of-france
+/en/person/louis-i-landgrave-of-hesse
 /en/person/louis-i-of-anjou
 /en/person/louis-i-of-bavaria
 /en/person/louis-i-of-bourbon
@@ -3438,6 +3453,7 @@
 /en/person/peter-of-portugal
 /en/person/peter-petrovics
 /en/person/peter-the-great
+/en/person/peter-von-biron
 /en/person/petronil-of-bigorra
 /en/person/petronilla-of-bigorre
 /en/person/petru-aron
@@ -3533,6 +3549,7 @@
 /en/person/prince-charles-alexander-of-lorraine
 /en/person/prospero-colonna
 /en/person/przemysl-ii-of-poland
+/en/person/qalawun
 /en/person/radu-de-afumati
 /en/person/radu-i-de-wallachia
 /en/person/radu-i-of-wallachia
@@ -3561,6 +3578,7 @@
 /en/person/raymond-roger-of-foix
 /en/person/raymond-roger-trencavel
 /en/person/raymond-trencavel-i
+/en/person/raymond-v-count-of-toulouse
 /en/person/raymond-vi-of-toulouse
 /en/person/raymond-vii-of-toulouse
 /en/person/raynald-of-chatillon
@@ -4008,6 +4026,7 @@
 /en/person/william-i-of-prussia
 /en/person/william-i-of-scotland
 /en/person/william-i-of-the-netherlands
+/en/person/william-ii-landgrave-of-hesse
 /en/person/william-ii-of-athens
 /en/person/william-ii-of-bavaria-straubing
 /en/person/william-ii-of-bearn
@@ -5997,6 +6016,7 @@
 /es/dinastia/bernadotte
 /es/dinastia/bethlen
 /es/dinastia/bethune
+/es/dinastia/biron
 /es/dinastia/bjalbo
 /es/dinastia/boccasini
 /es/dinastia/bocskai
@@ -6224,6 +6244,7 @@
 /es/dinastia/kantakouzenos
 /es/dinastia/kastrioti
 /es/dinastia/katzenelnbogen
+/es/dinastia/kettler
 /es/dinastia/khovrin
 /es/dinastia/koprulu
 /es/dinastia/kosaca
@@ -6272,6 +6293,7 @@
 /es/dinastia/malaspina
 /es/dinastia/malatesta
 /es/dinastia/malipiero
+/es/dinastia/mamelucos-bahries
 /es/dinastia/mancini
 /es/dinastia/manerola
 /es/dinastia/manfredi
@@ -7194,6 +7216,7 @@
 /es/persona/ahmed-ii
 /es/persona/ahmed-iii
 /es/persona/aimon-de-saboya
+/es/persona/al-kamil
 /es/persona/alain-i-de-albret
 /es/persona/alan-de-galloway
 /es/persona/alberico-da-barbiano
@@ -7295,6 +7318,7 @@
 /es/persona/alfonso-iv-de-este
 /es/persona/alfonso-iv-de-portugal
 /es/persona/alfonso-ix-de-leon
+/es/persona/alfonso-jordan
 /es/persona/alfonso-salmeron
 /es/persona/alfonso-tellez-de-meneses
 /es/persona/alfonso-v-de-aragon
@@ -7467,6 +7491,7 @@
 /es/persona/bagrat-v-de-imericia
 /es/persona/bagrat-vi-de-georgia
 /es/persona/bagrat-vii-de-kartli
+/es/persona/baibars
 /es/persona/baldassare-castiglione
 /es/persona/baldassarre-castiglione-condotiero
 /es/persona/balduino-ii
@@ -7854,6 +7879,7 @@
 /es/persona/constanza-maria-de-padilla
 /es/persona/contessina-de-bardi
 /es/persona/cormac-laidir-og-maccarthy
+/es/persona/cormac-mac-carthaig
 /es/persona/cosme-de-medici
 /es/persona/cosme-i-de-toscana
 /es/persona/cosme-ii-de-toscana
@@ -7928,6 +7954,8 @@
 /es/persona/dervorguilla-de-galloway
 /es/persona/desiree-clary
 /es/persona/diana-de-falangola
+/es/persona/diarmait-duna-droignein-mac-carthaig
+/es/persona/diarmait-mac-carthaig
 /es/persona/diarmait-mac-murchada
 /es/persona/diego-de-almagro
 /es/persona/diego-de-covarrubias
@@ -7946,6 +7974,7 @@
 /es/persona/domingo-de-soto
 /es/persona/domnall-got-cairprech-maccarthy
 /es/persona/domnall-mor-maccarthy
+/es/persona/domnall-ruad-maccarthy
 /es/persona/don-juan-de-austria
 /es/persona/don-juan-manuel
 /es/persona/donal-maccarthy-mor
@@ -8038,6 +8067,7 @@
 /es/persona/enrique-i-de-castilla
 /es/persona/enrique-i-de-chipre
 /es/persona/enrique-i-de-guisa
+/es/persona/enrique-i-de-hesse
 /es/persona/enrique-i-de-nassau-siegen
 /es/persona/enrique-i-de-portugal
 /es/persona/enrique-ii-de-brabante
@@ -8109,6 +8139,7 @@
 /es/persona/ernesto-de-sajonia
 /es/persona/ernesto-i-de-austria
 /es/persona/ernesto-i-de-sajonia-gotha
+/es/persona/ernesto-juan-de-biron
 /es/persona/ernesto-luis-de-hesse-darmstadt
 /es/persona/ernst-rudiger-von-starhemberg
 /es/persona/esau-buondelmonti
@@ -8492,6 +8523,7 @@
 /es/persona/gonzalo-fernandez-de-cordoba
 /es/persona/gonzalo-jimenez-de-quesada
 /es/persona/gottfried-wilhelm-leibniz
+/es/persona/gotthard-kettler
 /es/persona/gotz-von-berlichingen
 /es/persona/grace-o-malley
 /es/persona/gregorio-ix
@@ -8533,6 +8565,7 @@
 /es/persona/guillermo-ii-de-bearne
 /es/persona/guillermo-ii-de-dampierre
 /es/persona/guillermo-ii-de-henao
+/es/persona/guillermo-ii-de-hesse
 /es/persona/guillermo-ii-de-julich
 /es/persona/guillermo-ii-de-meissen
 /es/persona/guillermo-ii-de-orange
@@ -8815,6 +8848,7 @@
 /es/persona/jacobo-iii-de-chipre
 /es/persona/jacobo-iii-de-escocia
 /es/persona/jacobo-iv-de-escocia
+/es/persona/jacobo-kettler
 /es/persona/jacobo-v-de-escocia
 /es/persona/jacobo-vi-de-escocia-y-i-de-inglaterra
 /es/persona/jacopo-contarini
@@ -9306,6 +9340,7 @@
 /es/persona/luis-i-de-borbon-conde
 /es/persona/luis-i-de-espana
 /es/persona/luis-i-de-flandes
+/es/persona/luis-i-de-hesse
 /es/persona/luis-i-de-orleans
 /es/persona/luis-i-de-sicilia
 /es/persona/luis-i-de-vendome
@@ -9830,6 +9865,7 @@
 /es/persona/paulo-iv
 /es/persona/paulo-v
 /es/persona/pavao-i-subic-bribirski
+/es/persona/pedro-de-biron
 /es/persona/pedro-de-dreux
 /es/persona/pedro-de-portugal
 /es/persona/pedro-de-valdivia
@@ -9906,6 +9942,7 @@
 /es/persona/prijezda-i-de-bosnia
 /es/persona/prijezda-ii-de-bosnia
 /es/persona/prospero-colonna
+/es/persona/qalawun
 /es/persona/radu-de-afumati
 /es/persona/radu-i-de-valaquia
 /es/persona/radu-ii-prasnaglava
@@ -9923,6 +9960,7 @@
 /es/persona/raimundo-roger-de-foix
 /es/persona/raimundo-roger-trencavel
 /es/persona/raimundo-trencavel-i
+/es/persona/raimundo-v-de-tolosa
 /es/persona/raimundo-vi-de-tolosa
 /es/persona/raimundo-vii-de-tolosa
 /es/persona/ralph-neville

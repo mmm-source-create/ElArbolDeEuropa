@@ -1,0 +1,107 @@
+{
+ "cormac": {
+  "titulo": "Dictionary of Irish Biography · «Mac Carthaig, Cormac»",
+  "url": "https://www.dib.ie/biography/mac-carthaig-cormac-a5005",
+  "territorios": [
+   "Irlanda",
+   "Desmond"
+  ]
+ },
+ "diarmait": {
+  "titulo": "Dictionary of Irish Biography · «Mac Carthaig, Diarmait Mór»",
+  "url": "https://www.dib.ie/biography/mac-carthaig-diarmait-mor-a5004",
+  "territorios": [
+   "Irlanda",
+   "Desmond"
+  ]
+ },
+ "domnall": {
+  "titulo": "Dictionary of Irish Biography · «Mac Carthaig (MacCarthy), Domnall Mór»",
+  "url": "https://www.dib.ie/biography/mac-carthaig-maccarthy-domnall-mor-a5000",
+  "territorios": [
+   "Irlanda",
+   "Desmond"
+  ]
+ },
+ "ruad": {
+  "titulo": "Dictionary of Irish Biography · «MacCarthy (Mac Carthaig), Domnall Ruad»",
+  "url": "https://www.dib.ie/biography/maccarthy-mac-carthaig-domnall-ruad-a5001",
+  "territorios": [
+   "Irlanda",
+   "Desmond"
+  ]
+ },
+ "heinrich": {
+  "titulo": "Neue Deutsche Biographie · «Heinrich I., Landgraf von Hessen»",
+  "url": "https://www.deutsche-biographie.de/sfz70067.html",
+  "territorios": [
+   "Hesse"
+  ]
+ },
+ "ludwig": {
+  "titulo": "Neue Deutsche Biographie · «Ludwig I. der Friedsame, Landgraf von Hessen»",
+  "url": "https://www.deutsche-biographie.de/sfz54744.html",
+  "territorios": [
+   "Hesse"
+  ]
+ },
+ "wilhelm": {
+  "titulo": "Allgemeine Deutsche Biographie · «Wilhelm II., Landgraf von Hessen»",
+  "url": "https://www.deutsche-biographie.de/sfz56458.html",
+  "territorios": [
+   "Hesse"
+  ]
+ },
+ "gotthard": {
+  "titulo": "Neue Deutsche Biographie · «Gotthard Kettler»",
+  "url": "https://www.deutsche-biographie.de/sfz57062.html",
+  "territorios": [
+   "Curlandia"
+  ]
+ },
+ "jakob": {
+  "titulo": "Neue Deutsche Biographie · «Jakob Kettler, Herzog von Kurland»",
+  "url": "https://www.deutsche-biographie.de/sfz40741.html",
+  "territorios": [
+   "Curlandia"
+  ]
+ },
+ "biron": {
+  "titulo": "Neue Deutsche Biographie · «Biron, Ernst Johann Reichsgraf von»",
+  "url": "https://www.deutsche-biographie.de/sfz11371.html",
+  "territorios": [
+   "Curlandia",
+   "Rusia"
+  ]
+ },
+ "toulouse": {
+  "titulo": "Foundation for Medieval Genealogy · Medieval Lands · Toulouse",
+  "url": "https://fmg.ac/Projects/MedLands/TOULOUSE.htm",
+  "territorios": [
+   "Toulouse"
+  ]
+ },
+ "kamil": {
+  "titulo": "Encyclopaedia Britannica · «Al-Malik al-Kāmil»",
+  "url": "https://www.britannica.com/biography/al-Malik-al-Kamil",
+  "territorios": [
+   "Egipto",
+   "Siria"
+  ]
+ },
+ "baybars": {
+  "titulo": "Encyclopaedia Britannica · «Baybars I»",
+  "url": "https://www.britannica.com/biography/Baybars-I",
+  "territorios": [
+   "Egipto",
+   "Siria"
+  ]
+ },
+ "qalawun": {
+  "titulo": "Encyclopaedia Britannica · «Qalāʾūn»",
+  "url": "https://www.britannica.com/biography/Qalaun",
+  "territorios": [
+   "Egipto"
+  ]
+ }
+}
