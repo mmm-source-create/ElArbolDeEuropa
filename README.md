@@ -2,12 +2,11 @@
 
 Atlas histórico y genealógico para explorar personas, dinastías, territorios y sus conexiones familiares.
 
-- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.5.5**
-- [Notas de 6.5.5](docs/releases/6.5.5.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
+- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.6.0**
+- [Notas de 6.6.0](docs/releases/6.6.0.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
 
-La versión 6.5.5 añade dieciséis gobernantes de territorios que apenas tenían: cuatro reyes de Desmond (DIB),
-tres landgraves de Hesse, cuatro duques de Curlandia, dos condes de Toulouse y tres sultanes de Egipto, con
-biografía, fuentes y siete retratos.
+La versión 6.6.0 es la primera entrega de la V7: un modelo temporal por días, un índice de efemérides y
+más fechas exactas (30 límites de gobierno y 23 nacimientos o muertes al día).
 La web se publica en Cloudflare (Workers con Static Assets, plan gratuito).
 
 El mapa utiliza EU V Locations con superficies fechadas y fuentes consultables

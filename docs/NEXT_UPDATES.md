@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[6.6.0](releases/6.6.0.md) es la primera entrega de la V7 (modelo por días, efemérides, 30 límites de gobierno y 23 nacimientos o muertes al día). Siguiente: 6.7.0, completar las fechas de 1789–1815; el plan completo está en [la propuesta V7](v7/fechas-mensuales-y-mapas.md#7-entregas-hasta-la-v7).
+
 [6.5.5](releases/6.5.5.md) añade dieciséis gobernantes de Desmond, Hesse, Curlandia, Toulouse y Egipto con biografía, fuentes y siete retratos. Pendiente: seguir completando territorios con pocos gobernantes (Normandía, Champaña).
 
 [6.5.4](releases/6.5.4.md) añade a Domnall Got, Fíngen (Callann, 1261) y Callaghan MacCarthy con fuentes del DIB, y a los fundadores de los Castiglione de Mantua. Pendiente: el enlace entre el papa Celestino IV y los Castiglione de Mantua, que ninguna fuente documenta generación a generación.
@@ -7,6 +9,8 @@
 [6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy.
 
 [6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
+
+Release 6.6.0 is the first V7 delivery (day-based model, anniversary index, 30 government bounds and 23 birth or death days). Next: 6.7.0, completing the 1789–1815 dates.
 
 Release 6.5.5 adds sixteen rulers of Desmond, Hesse, Courland, Toulouse and Egypt with biographies, sources and seven portraits. Pending: more rulers for thinly covered territories (Normandy, Champagne).
 

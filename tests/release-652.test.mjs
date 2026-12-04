@@ -60,7 +60,7 @@ test('6.5.2: Napoleonic-era bounds carry their sources and show computed equival
   assert.equal(governmentDateRange(consul, 'en'), '25 December 1799 (4 Nivôse Year VIII) – 18 May 1804 (28 Floréal Year XII)');
   const max = byId('MAX4JOSEBAV').gobiernos.find(g => g.territorio === 'Baviera' && g.desde === 1799);
   assert.equal(max.desdeFecha, '1799-02');
-  assert.equal(governmentDateRange(max), 'febrero de 1799 – 1806');
+  assert.equal(governmentDateRange(max), 'febrero de 1799 – 1 de enero de 1806'); // 6.6.0: end of the electorate from the NDB
   assert(validGovernmentDate('1799-02', 'gregoriano'));
   assert(!validGovernmentDate('1799-13', 'gregoriano'));
   const joseph = byId('JOSE2HRE').gobiernos.filter(g => g.hasta === 1790);

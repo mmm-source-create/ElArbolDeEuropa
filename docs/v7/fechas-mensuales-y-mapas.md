@@ -113,14 +113,15 @@ periodo.**
 
 ## 6. Trabajo pendiente para la V7
 
-1. **Completar la precisión de 1789–1815.** Quedan 130 límites solo anuales, de 44 personas.
+1. **Completar la precisión de 1789–1815.** Tras la 6.6.0 quedan 100 límites solo anuales.
    `npm run audit:napoleonic-dates -- --pending` los lista. Los que siguen sin fuente concreta comprobada:
-   - Luis XVI: suspensión el 10 de agosto o abolición de la monarquía el 21 de septiembre de 1792.
-   - Gustavo IV Adolfo, Carlos XIII, Estanislao Augusto y Selim III.
-   - La elección imperial de Francisco II.
-   - Federico Guillermo III: la fecha de acceso solo consta en un resumen, no en el pasaje leído.
-   - Lodovico Manin: el *Dizionario Biografico* da «9 maggio 1789» como fecha de elección. Contradice la
-     cronología habitual (9 de marzo) y debe resolverse antes de publicarla.
+   - Estanislao Augusto y Selim III.
+   - Las elecciones imperiales de Leopoldo II y Francisco II.
+   - Los Países Bajos austriacos en 1790, sublevados contra Leopoldo II.
+   - Lodovico Manin: el *Dizionario Biografico* da «9 maggio 1789» como fecha de elección y Archontology, el 9
+     de marzo. Hay que resolver la discrepancia antes de publicar el día.
+   - Ya resueltos en la 6.6.0: Luis XVI (abolición el 21 de septiembre de 1792, suspendido desde el 10 de
+     agosto), Gustavo IV Adolfo, Carlos XIII y Federico Guillermo III.
 2. **Ampliar el Atlas hasta el 31 de diciembre de 1815.** Hay que ampliar `COMMON_MAP_RANGE` y los límites de
    la línea temporal y añadir los gobiernos napoleónicos que faltan, completos en español e inglés.
 3. **Fechar los cambios cartográficos** del apartado 5.
@@ -132,3 +133,39 @@ periodo.**
    - pruebas de equivalencia entre el modo anual y el mensual.
 5. **Endurecer la auditoría.** `audit:napoleonic-dates` pasa a fallar si queda algún límite solo anual entre
    1789 y 1815.
+
+## 7. Entregas hasta la V7
+
+La V7 se publica por partes. Cada entrega deja la web estable y, además, sigue precisando fechas en todo el
+árbol, no solo entre 1789 y 1815: más días exactos sirven a los mapas mensuales y a las futuras efemérides.
+
+| Entrega | Contenido |
+|---|---|
+| **6.6.0** (hecha) | Modelo temporal por días. Índice de efemérides. Auditoría de precisión. 30 límites exactos de gobierno y 23 nacimientos o muertes al día. |
+| 6.7.0 | Completar los límites solo anuales de 1789–1815, resolver los casos pendientes del apartado 6 y endurecer `audit:napoleonic-dates`. |
+| 6.8.0 | Ampliar el Atlas al 31 de diciembre de 1815 con los gobiernos napoleónicos que faltan, completos en español e inglés. |
+| 6.9.0 | Fechar los cambios cartográficos del apartado 5 y calcular el mapa común por puntos de cambio. |
+| **7.0.0** | Barra de fecha con paso mensual desde 1789, «Cambios en este mes», URL con `fecha` y botón «siguiente cambio». |
+
+### Lo que añade la 6.6.0
+
+- **Modelo por días** (`src/domain/time/dayModel.js`):
+  - Cada límite se convierte en el intervalo de días en que puede caer, en su propio calendario: un día, un mes
+    o un año civil. No se inventa ningún día ni mes.
+  - `mandatoEnDia` responde «sí», «no» o «impreciso». Un día que cae dentro de un límite sin resolver es
+    «impreciso»; es la base de la trama rayada prevista en el apartado 4.
+  - Ambos extremos son inclusivos, como en el modelo anual: el día de una sucesión figuran el rey saliente y el
+    entrante.
+  - `mandatosAlFinalDelMes` y `cambiosEnMes` aplican la regla del final de mes y preparan «Cambios en este mes».
+  - Una prueba comprueba que, para cada gobierno del árbol, el modelo diario coincide con el anual año a año.
+- **Calendario del selector:** juliano hasta el 4 de octubre de 1582 y gregoriano desde el 15
+  (`civilDay`, `civilRange`). Las fechas de las fuentes conservan su calendario.
+- **Efemérides** (`src/domain/time/ephemerides.js`):
+  - El índice reúne los nacimientos y muertes documentados al día, los límites exactos de gobierno y los
+    acontecimientos fechados.
+  - Una fecha aproximada o discutida no entra.
+  - Cada aniversario se cuenta en el calendario de su fuente. Una fecha juliana posterior a 1582 lleva además
+    su día gregoriano.
+  - Sin interfaz todavía.
+- **`npm run audit:date-precision`:** informe de la precisión de todas las fechas del árbol y de los días del
+  año que ya tienen efemérides.
