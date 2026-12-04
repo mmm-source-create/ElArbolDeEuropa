@@ -84,8 +84,8 @@ test('both editions retain the same identities, filters and native HTML director
     const preview=catalogPreview(data,{tipo:'territorios',locale,full:'/unused.json'});
     const doc=new JSDOM(renderToStaticMarkup(React.createElement(TerritoryCatalog,{locale,initialData:preview,embedded:true}))).window.document;
     assert.equal(doc.querySelectorAll('h1').length,1);
-    assert.equal(doc.querySelectorAll('#territory-directory li a').length,1033); // 6.3.4–6.3.5: eight duplicates merged
-    assert.equal(new Set([...doc.querySelectorAll('#territory-directory li a')].map(a=>a.getAttribute('href'))).size,1033);
+    assert.equal(doc.querySelectorAll('#territory-directory li a').length,1038); // 6.8.0: five kingdoms of 1801–1815; 6.3.4–6.3.5: eight duplicates merged
+    assert.equal(new Set([...doc.querySelectorAll('#territory-directory li a')].map(a=>a.getAttribute('href'))).size,1038);
     // 6.3.5: region and entity kind are chips; only the type stays a select, inside «More filters».
     assert.equal(doc.querySelectorAll('select').length,1);
     assert.ok(doc.querySelector('.territory-catalog-more select'));

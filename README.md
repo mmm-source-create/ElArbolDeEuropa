@@ -2,11 +2,12 @@
 
 Atlas histórico y genealógico para explorar personas, dinastías, territorios y sus conexiones familiares.
 
-- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.7.0**
-- [Notas de 6.7.0](docs/releases/6.7.0.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
+- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.8.0**
+- [Notas de 6.8.0](docs/releases/6.8.0.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
 
-La versión 6.7.0 es la segunda entrega de la V7: 39 límites de gobierno más con día o mes entre 1789 y 1815,
-ocho años corregidos según la fuente y una auditoría que exige motivo para cada límite que siga siendo anual.
+La versión 6.8.0 es la tercera entrega de la V7: 34 gobiernos de 1801–1815 que faltaban (el Reino Unido, el Imperio
+napoleónico, los Bonaparte en Nápoles, España, Holanda y Westfalia, los nuevos reinos y grandes ducados alemanes y las
+restauraciones de 1814), con fuente y fecha, y cinco territorios nuevos en español e inglés.
 La web se publica en Cloudflare (Workers con Static Assets, plan gratuito).
 
 El mapa utiliza EU V Locations con superficies fechadas y fuentes consultables
