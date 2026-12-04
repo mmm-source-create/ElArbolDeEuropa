@@ -2,12 +2,12 @@
 
 Atlas histórico y genealógico para explorar personas, dinastías, territorios y sus conexiones familiares.
 
-- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.5.4**
-- [Notas de 6.5.4](docs/releases/6.5.4.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
+- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.5.5**
+- [Notas de 6.5.5](docs/releases/6.5.5.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
 
-La versión 6.5.4 amplía la casa MacCarthy con el *Dictionary of Irish Biography* (Domnall Got, Fíngen y la
-batalla de Callann, y Callaghan, el eslabón que faltaba entre los condes de Clancarty) y documenta los fundadores
-de los Castiglione de Mantua.
+La versión 6.5.5 añade dieciséis gobernantes de territorios que apenas tenían: cuatro reyes de Desmond (DIB),
+tres landgraves de Hesse, cuatro duques de Curlandia, dos condes de Toulouse y tres sultanes de Egipto, con
+biografía, fuentes y siete retratos.
 La web se publica en Cloudflare (Workers con Static Assets, plan gratuito).
 
 El mapa utiliza EU V Locations con superficies fechadas y fuentes consultables

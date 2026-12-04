@@ -16,8 +16,8 @@ import DynastyCard from '../src/features/public/DynastyCard.jsx';
 
 test('the twenty additional editions preserve every canonical government and biography section',()=>{
  assert.equal(Object.keys(V536_ENGLISH_PROFILES).length,20);
- assert.equal(Object.keys(COMPLETE_ENGLISH_PROFILES).length,3068); // 6.5.4: three MacCarthys and two Castiglione; 6.5.3: four MacCarthys; 6.5.2: Constance I of Sicily; 6.4.5: three Caucasian spouses; 6.4.6: Beatrice I of Burgundy
- assert.equal(TRANSLATED_PEOPLE.length,3068); // 6.5.4: three MacCarthys and two Castiglione; 6.5.3: four MacCarthys; 6.5.2: Constance I of Sicily; 6.4.5: three Caucasian spouses; 6.4.6: Beatrice I of Burgundy
+ assert.equal(Object.keys(COMPLETE_ENGLISH_PROFILES).length,3084); // 6.5.5: sixteen rulers; 6.5.4: three MacCarthys and two Castiglione; 6.5.3: four MacCarthys; 6.5.2: Constance I of Sicily; 6.4.5: three Caucasian spouses; 6.4.6: Beatrice I of Burgundy
+ assert.equal(TRANSLATED_PEOPLE.length,3084); // 6.5.5: sixteen rulers; 6.5.4: three MacCarthys and two Castiglione; 6.5.3: four MacCarthys; 6.5.2: Constance I of Sicily; 6.4.5: three Caucasian spouses; 6.4.6: Beatrice I of Burgundy
  for(const id of Object.keys(V536_ENGLISH_PROFILES)){
   const p=PERSONAS.find(p=>p.id===id),bio=biografiaExtensaPersona(p)||[];
   const source={...p,biografiaExtensa:bio,padres:[],conyuges:[],hijos:[],relacionadosDinastia:[],contemporaneos:[],historias:[]};
