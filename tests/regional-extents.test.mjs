@@ -91,7 +91,9 @@ test('Austrian provinces require their own mandates and retain treaty changes', 
   assert(!personal('CARLOS6HRE', 1740).has('Belgrad'));
   assert(personal('CARLOS6HRE', 1720).has('Craiova'));
   assert(!personal('CARLOS6HRE', 1740).has('Craiova'));
-  for (const key of Object.keys(REGIONAL_EXTENT_REVIEWS)) {
+  for (const reviewed of Object.keys(REGIONAL_EXTENT_REVIEWS)) {
+    // 6.8.0: Francis’s Transylvania no longer ends at the 1800 cut of the territorial model.
+    const key = reviewed.replace('Transilvania habsbúrgica:1792:1800:', 'Transilvania habsbúrgica:1792:1835:');
     const claim = personClaims(people.get(key.split(':')[1])).find(claim => claim.id === key);
     assert(claim?.sources?.length, key);
   }

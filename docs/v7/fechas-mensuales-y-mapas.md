@@ -113,7 +113,7 @@ periodo.**
 
 ## 6. Trabajo pendiente para la V7
 
-1. **Completar la precisión de 1789–1815.** Tras la 6.7.0 quedan 61 límites solo anuales, de 232. Cada uno
+1. **Completar la precisión de 1789–1815.** Tras la 6.8.0 quedan 65 límites solo anuales, de 286: los gobiernos de 1801–1815 añadieron 54 límites, casi todos con día. Cada uno
    figura en `NAPOLEONIC_PENDING` con el motivo por el que aún no tiene día, y
    `npm run audit:napoleonic-dates -- --pending` los lista con su motivo:
    - Elecciones imperiales de Leopoldo II y Francisco II: para Francisco II la ADB da el 7 de julio de 1792 y
@@ -121,15 +121,20 @@ periodo.**
    - Países Bajos austriacos (revuelta de 1789–1790 y conquista de 1794) y sus gobernadores.
    - Lodovico Manin: el *Dizionario Biografico* da «9 maggio 1789» y Archontology, el 9 de marzo.
    - Estanislao Augusto, Pedro Biron (calendario de la abdicación), Federico Augusto de Anhalt-Zerbst y Carlos
-     Federico de Baden: falta una fuente con el día.
+     Federico de Baden (electorado de 1803 y gran ducado de 1806): falta una fuente con el día.
+   - Jerónimo Bonaparte en Westfalia (1807–1813), la salida de Murat de Berg (1808) y la de Elisa de Lucca
+     (1814): las fuentes leídas solo dan el año.
    - Reyes de Kartli-Kajetia e Imericia: falta el día con su calendario juliano.
    - Tramos que hay que revisar antes de fecharlos: Saboya tras la anexión francesa de 1792, Hannover después
-     de 1806, Venecia austriaca, Cléveris, el Palatinado y Berg, Transilvania y Galitzia en 1800.
+     de 1806, Venecia austriaca, Cléveris y el Palatinado.
    - Resueltos en la 6.7.0: Selim III, Abdülhamid I, Saboya-Cerdeña, Toscana, Nápoles, Pío VI y Pío VII,
      Hércules III de Módena, Noruega, Guillermo V y Guillermo I de Orange, Jorge III, Sajonia, Hesse-Kassel,
-     Mecklemburgo y Württemberg.
-2. **Ampliar el Atlas hasta el 31 de diciembre de 1815.** Hay que ampliar `COMMON_MAP_RANGE` y los límites de
-   la línea temporal y añadir los gobiernos napoleónicos que faltan, completos en español e inglés.
+     Mecklemburgo y Württemberg. En la 6.8.0: Transilvania y Galitzia (el corte de 1800 desaparece) y la
+     cesión de Berg a Murat, el 15 de marzo de 1806.
+2. **Ampliar el Atlas hasta el 31 de diciembre de 1815.** La 6.8.0 añadió los gobiernos de 1801–1815 de las
+   personas que ya estaban en el árbol; faltan los gobernantes que aún no lo están (6.9.0). La cartografía
+   asigna cada celda por años solo hasta 1800: las 7.647 celdas necesitan sus versiones de 1801–1815 antes de
+   ampliar `COMMON_MAP_RANGE` (6.10.0).
 3. **Fechar los cambios cartográficos** del apartado 5.
 4. **Cambiar el modelo y la interfaz:**
    - `mandatoEn` y `europaEnAnio` deben aceptar un número de día además de un año;
@@ -150,8 +155,10 @@ La V7 se publica por partes. Cada entrega deja la web estable y, además, sigue 
 |---|---|
 | **6.6.0** (hecha) | Modelo temporal por días. Índice de efemérides. Auditoría de precisión. 30 límites exactos de gobierno y 23 nacimientos o muertes al día. |
 | **6.7.0** (hecha) | 39 límites más con día o mes en 1789–1815, ocho años corregidos según la fuente y `audit:napoleonic-dates` estricta: los 61 límites solo anuales que quedan tienen motivo documentado. |
-| 6.8.0 | Ampliar el Atlas al 31 de diciembre de 1815 con los gobiernos napoleónicos que faltan, completos en español e inglés. Revisar los tramos señalados en el apartado 6 y añadir los títulos que el árbol aún no recoge (por ejemplo, el reino de Sajonia, el de Württemberg y el Piamonte de Víctor Manuel I tras 1814). |
-| 6.9.0 | Fechar los cambios cartográficos del apartado 5 y calcular el mapa común por puntos de cambio. |
+| **6.8.0** (hecha) | 34 gobiernos de 1801–1815 de personas que ya estaban en el árbol, con fuente y fecha: Reino Unido, Napoleón emperador y rey de Italia, los Bonaparte y Murat, los nuevos reinos y grandes ducados alemanes y las restauraciones de 1814. Cinco territorios nuevos y los cambios de rango de 1803–1815. Transilvania y Galitzia ya no se cortan en 1800. |
+| 6.9.0 | Gobernantes de 1801–1815 que aún no están en el árbol, completos (biografía, retrato, fuentes): Luis XVIII, Fernando VII, Mustafá IV, Mahmud II, Luis y Carlos Luis de Etruria, Cristián Federico de Noruega. Ducado de Varsovia, Elba, Salzburgo y Wurzburgo. |
+| 6.10.0 | Ampliar el Atlas al 31 de diciembre de 1815: asignar las celdas de 1801–1815 región por región, revisar los tramos señalados en el apartado 6 y ampliar `COMMON_MAP_RANGE`. El mapa de 1801–1815 no se publica hasta que esté completo. |
+| 6.11.0 | Fechar los cambios cartográficos del apartado 5 y calcular el mapa común por puntos de cambio. |
 | **7.0.0** | Barra de fecha con paso mensual desde 1789, «Cambios en este mes», URL con `fecha` y botón «siguiente cambio». |
 
 ### Lo que añade la 6.6.0

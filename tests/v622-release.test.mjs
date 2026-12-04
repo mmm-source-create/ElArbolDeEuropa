@@ -1,4 +1,5 @@
 import test from 'node:test';
+import {ENGLISH_TERRITORY_NOTES_680} from '../src/evidence/governments680.js';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {PERSONAS} from '../src/data/personas.js';
@@ -57,7 +58,7 @@ test('a biography whose dates belong to someone else is not used', () => {
 test('English territory pages show every territory note and the rank of the territory', () => {
   for (const file of fs.readdirSync(new URL('../public/territorios-meta/', import.meta.url))) {
     const t = JSON.parse(fs.readFileSync(new URL(`../public/territorios-meta/${file}`, import.meta.url)));
-    if (t.nota) assert.ok(ENGLISH_TERRITORY_NOTES[t.nota] || ENGLISH_TERRITORY_NOTES_622[t.nota], t.nota);
+    if (t.nota) assert.ok(ENGLISH_TERRITORY_NOTES[t.nota] || ENGLISH_TERRITORY_NOTES_622[t.nota] || ENGLISH_TERRITORY_NOTES_680[t.nota], t.nota);
   }
   assert.match(read('src/features/english/EnglishEntity.jsx'), /Rank of the territory/);
   assert.match(read('scripts/generate/generate-english.mjs'), /fuentes:source\.fuentes/);

@@ -4705,6 +4705,7 @@
 /en/territory/austria-interior
 /en/territory/austria-prev
 /en/territory/austrian-dalmatia
+/en/territory/austrian-empire
 /en/territory/austro-russian-occupation-administration-of-lombardy
 /en/territory/auvergne
 /en/territory/auvergne-dolphin
@@ -5251,8 +5252,11 @@
 /en/territory/kildare
 /en/territory/kingdom-of-corsica
 /en/territory/kingdom-of-galicia-and-lodomeria
+/en/territory/kingdom-of-holland
+/en/territory/kingdom-of-italy
 /en/territory/kingdom-of-livonia
 /en/territory/kingdom-of-thessalonica
+/en/territory/kingdom-of-westphalia
 /en/territory/komi-and-pechora-lands
 /en/territory/konigsegg-rothenfels-county
 /en/territory/korasmium-empire
@@ -5866,6 +5870,7 @@
 /en/territory/tuscany
 /en/territory/tyrol
 /en/territory/united-belgian-states
+/en/territory/united-kingdom
 /en/territory/united-provinces
 /en/territory/united-states-of-america
 /en/territory/upper-lusatia
@@ -10849,6 +10854,7 @@
 /es/territorio/ilkanato
 /es/territorio/imericia
 /es/territorio/imola
+/es/territorio/imperio-austriaco
 /es/territorio/imperio-bizantino
 /es/territorio/imperio-corasmio
 /es/territorio/imperio-latino
@@ -11141,8 +11147,12 @@
 /es/territorio/regimientos-de-ucrania-slobidska
 /es/territorio/reino-de-corcega
 /es/territorio/reino-de-galicia-y-lodomeria
+/es/territorio/reino-de-holanda
+/es/territorio/reino-de-italia
 /es/territorio/reino-de-livonia
 /es/territorio/reino-de-tesalonica
+/es/territorio/reino-de-westfalia
+/es/territorio/reino-unido
 /es/territorio/reinos-mahos-de-fuerteventura
 /es/territorio/republica-batava
 /es/territorio/republica-calvinista-de-gante

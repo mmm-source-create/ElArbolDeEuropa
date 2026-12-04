@@ -10,6 +10,7 @@ export const territoryNameKey = name => name.normalize('NFD').replace(/[̀-ͯ]/g
   .replace(/[^a-z0-9]+/g, ' ').trim();
 
 export const DISTINCT_TERRITORY_NAMES = Object.freeze([
+  {names:['Holanda','Reino de Holanda'],reason:'El condado de Holanda es una de las provincias neerlandesas; el reino de Holanda (1806–1810) sucedió a la República Bátava y abarcó todas ellas.'},
   {names:['Galicia-Volinia','Principado de Galicia-Volinia'],reason:'Misma entidad fundada en 1199; unificadas en 6.3.11. El reino habsbúrgico de Galicia y Lodomeria es distinto.',merged:true},
   {names:['Arzobispado de Bremen','Ciudad de Bremen','Ducado de Bremen'], reason:'Principado eclesiástico, ciudad imperial libre y ducado secularizado (1648) bajo Suecia: tres jurisdicciones coetáneas o sucesivas distintas.'},
   {names:['Brunswick','Ciudad de Brunswick','Principado de Brunswick'], reason:'El ducado güelfo, la ciudad hanseática con autonomía frente al duque y la porción de Brunswick-Wolfenbüttel de las particiones.'},

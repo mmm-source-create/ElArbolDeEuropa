@@ -7,6 +7,8 @@ export const TERRITORY_REGION={
  'Charolais':1,'Principado episcopal de Cambrai':1,'Austria Anterior':3,'Tirol y Austria Anterior':3,
  'Lucca':4,'Confederación Suiza':3,
  'República francesa':1, // 6.1.3: Napoleon’s consulate
+ // 6.8.0: the kingdoms of 1801–1815.
+ 'Reino Unido':2,'Imperio austríaco':3,'Reino de Westfalia':3,'Reino de Italia':4,'República Cisalpina':4,'Reino de Holanda':1,
  ...Object.fromEntries(Object.keys(review.entities).map(name => [name,3])),
  ...Object.fromEntries(Object.entries(completion.entities).map(([name,entity]) => [name,entity.sourceKeys.includes('eastPrussia')?5:3])),
  "Arzobispado de Riga":5,
