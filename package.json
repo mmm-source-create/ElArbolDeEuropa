@@ -1,7 +1,7 @@
 {
   "name": "el-arbol-de-europa",
   "private": true,
-  "version": "6.5.5",
+  "version": "6.6.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -60,7 +60,8 @@
     "deploy:cloudflare:preview": "wrangler deploy --config wrangler.jsonc --env preview",
     "deploy:cloudflare:production": "wrangler deploy --config wrangler.jsonc",
     "audit:historical-dates": "node scripts/audits/audit-historical-dates.mjs",
-    "audit:napoleonic-dates": "node scripts/audits/audit-napoleonic-precision.mjs"
+    "audit:napoleonic-dates": "node scripts/audits/audit-napoleonic-precision.mjs",
+    "audit:date-precision": "node scripts/audits/audit-date-precision.mjs"
   },
   "dependencies": {
     "lucide-react": "1.30.0",

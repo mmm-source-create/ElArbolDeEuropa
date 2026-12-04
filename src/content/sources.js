@@ -12,6 +12,7 @@ import {V622_RECORDS} from './v622/index.js';
 import {V603_REFERENCES} from './v603People.js';
 import {SUCCESSION_SOURCES_619} from '../evidence/successionDates619.js';
 import {NAPOLEONIC_SOURCES_652} from '../evidence/napoleonicDates652.js';
+import {GOVERNMENT_SOURCES_660} from '../evidence/governmentDates660.js';
 import {SOURCES_620} from '../evidence/reviews620.js';
 import {V602_REFERENCES} from './v602References.js';
 import {POLISH_REFERENCES} from './polishReferences.js';
@@ -1544,7 +1545,7 @@ for (const source of [...GERMAN_SWISS_SOURCES,...GERMANY_COMPLETION_SOURCES]) {
 }
 
 // A publication or article has one entry even when several editorial updates use it.
-for (const source of [...SOURCES_655,...SOURCES_654,...SOURCES_653,...SOURCES_652,...SOURCES_651,...SOURCES_646,...SOURCES_645,...SOURCES_642,...SOURCES_641,...SOURCES_6311,...HOUSE_CLEANUP_SOURCES,...TREINTA_CASAS_SOURCES,...HERITAGE_EDITORIAL_SOURCES,...ROSES_DYNASTY_SOURCES,...Object.entries(POLISH_REFERENCES).flatMap(([id,refs])=>refs.map(f=>({...f,grupo:'Historia cultural y política',territorios:[],personas:[id]}))),...Object.entries(ROSES_PEOPLE_REFERENCES).flatMap(([id,refs])=>refs.map(f=>({...f,grupo:'Historia cultural y política',territorios:[],personas:[id]})))]) {
+for (const source of [...GOVERNMENT_SOURCES_660,...SOURCES_655,...SOURCES_654,...SOURCES_653,...SOURCES_652,...SOURCES_651,...SOURCES_646,...SOURCES_645,...SOURCES_642,...SOURCES_641,...SOURCES_6311,...HOUSE_CLEANUP_SOURCES,...TREINTA_CASAS_SOURCES,...HERITAGE_EDITORIAL_SOURCES,...ROSES_DYNASTY_SOURCES,...Object.entries(POLISH_REFERENCES).flatMap(([id,refs])=>refs.map(f=>({...f,grupo:'Historia cultural y política',territorios:[],personas:[id]}))),...Object.entries(ROSES_PEOPLE_REFERENCES).flatMap(([id,refs])=>refs.map(f=>({...f,grupo:'Historia cultural y política',territorios:[],personas:[id]})))]) {
   const previous=SOURCES.find(entry=>entry.url===source.url);
   if (!previous) { SOURCES.push(source); continue; }
   previous.personas=[...new Set([...previous.personas,...source.personas])];

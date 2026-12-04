@@ -17,8 +17,8 @@ test('147 previously pending claims are individually sourced, tied to their valu
   assert.equal(before?.certainty,'pending',id);
   if(['father','mother'].includes(suffix))assert.notEqual(authorityParentReview(p,suffix)?.certainty,'documented',id);
   assert.equal(after?.certainty,RELEASE_642_REVIEWS[id]?.certainty||'documented',id);
-  // Later precision reviews retain these annual values and add civil dates.
-  const annual=RELEASE_642_REVIEWS[id]&&suffix==='government'?Object.fromEntries(Object.keys(values[id]).map(k=>[k,after.value[k]])):after.value;
+  // Later precision reviews (6.4.2, 6.6.0) retain these annual values and add civil dates.
+  const annual=suffix==='government'?Object.fromEntries(Object.keys(values[id]).map(k=>[k,after.value[k]])):after.value;
   assert.deepEqual(annual,values[id],id);
   if(RELEASE_642_REVIEWS[id]&&suffix==='government')assert(CLAIM_REVIEWS[id].dateSources&&after.value.desdeFecha&&after.value.hastaFecha,id);
   assert.equal(review.reviewedAt,'2026-11-22');assert(review.note&&review.noteEn,id);

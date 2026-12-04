@@ -3,6 +3,7 @@ import {LABELS_652,NOTES_652} from './vocabulary652.js';
 import {LABELS_653,NOTES_653} from './vocabulary653.js';
 import {LABELS_654,NOTES_654} from './vocabulary654.js';
 import {LABELS_655,NOTES_655} from './vocabulary655.js';
+import {NOTES_660} from './vocabulary660.js';
 import {LABELS_644,NOTES_644} from './vocabulary644.js';
 import {MAP_LABELS_642,MAP_NOTES_642} from './mapVocabulary642.js';
 import {LABELS_642,NOTES_642} from './vocabulary642.js';
@@ -115,7 +116,7 @@ export const ENGLISH_NAMES = {
 
 export const PROFILE_NOTES = {
  ...NOTES_6311,
- ...NOTES_641, ...NOTES_642, ...MAP_NOTES_642, ...NOTES_645, ...NOTES_646, ...NOTES_651, ...NOTES_652, ...NOTES_653, ...NOTES_654, ...NOTES_655,
+ ...NOTES_641, ...NOTES_642, ...MAP_NOTES_642, ...NOTES_645, ...NOTES_646, ...NOTES_651, ...NOTES_652, ...NOTES_653, ...NOTES_654, ...NOTES_655, ...NOTES_660,
  ...NOTES_622,
  ...NOTES_636,
  ...NOTES_637,...NOTES_638,...NOTES_ARCHDUCAL_638,
