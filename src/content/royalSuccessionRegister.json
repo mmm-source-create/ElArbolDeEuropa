@@ -142,7 +142,7 @@
         {"personId":"PAPA_BENEDICTO14","territory":"Estados Pontificios","from":1740,"through":1758,"title":"Papa"},
         {"personId":"PAPA_CLEMENTE13","territory":"Estados Pontificios","from":1758,"through":1769,"title":"Papa"},
         {"personId":"PAPA_CLEMENTE14","territory":"Estados Pontificios","from":1769,"through":1774,"title":"Papa"},
-        {"personId":"PAPA_PIO6","territory":"Estados Pontificios","from":1775,"through":1797,"title":"Papa"},
+        {"personId":"PAPA_PIO6","territory":"Estados Pontificios","from":1775,"through":1798,"title":"Papa"},
         {"personId":"PAPA_PIO6","territory":"Estados Pontificios","from":1798,"through":1799,"title":"Papa"},
         {"personId":"PAPA_PIO7","territory":"Estados Pontificios","from":1800,"through":1808,"title":"Papa"}
       ],
@@ -278,7 +278,7 @@
         {"personId":"ANNEQUEEN","territory":"Gran Bretaña","from":1707,"through":1714,"title":"Reina"},
         {"personId":"GEORGE1GB","territory":"Gran Bretaña","from":1714,"through":1727,"title":"Rey"},
         {"personId":"GEORGE2GB","territory":"Gran Bretaña","from":1727,"through":1760,"title":"Rey"},
-        {"personId":"GEORGE3GB","territory":"Gran Bretaña","from":1760,"through":1800,"title":"Rey"}
+        {"personId":"GEORGE3GB","territory":"Gran Bretaña","from":1760,"through":1801,"title":"Rey"}
       ],
       "exceptions": [
       ]
@@ -484,7 +484,7 @@
         {"personId":"LUIS1ESP","territory":"Navarra","from":1724,"through":1724,"title":"Rey"},
         {"personId":"FERN6ESP","territory":"Navarra","from":1746,"through":1759,"title":"Rey"},
         {"personId":"CARLOS3ESP","territory":"Navarra","from":1759,"through":1788,"title":"Rey"},
-        {"personId":"LUIS16FRA","territory":"Navarra","from":1774,"through":1791,"title":"Rey"},
+        {"personId":"LUIS16FRA","territory":"Navarra","from":1774,"through":1789,"title":"Rey"},
         {"personId":"CARLOS4ESP","territory":"Navarra","from":1788,"through":1808,"title":"Rey"}
       ],
       "exceptions": [
@@ -807,7 +807,7 @@
         {"personId":"FEL5ESP","territory":"Nápoles","from":1700,"through":1707,"title":"Rey"},
         {"personId":"CARLOS6HRE","territory":"Nápoles","from":1707,"through":1734,"title":"Rey"},
         {"personId":"CARLOS3ESP","territory":"Nápoles","from":1734,"through":1759,"title":"Rey"},
-        {"personId":"FERN4NAP","territory":"Nápoles","from":1759,"through":1805,"title":"Rey"}
+        {"personId":"FERN4NAP","territory":"Nápoles","from":1759,"through":1806,"title":"Rey"}
       ],
       "exceptions": [
       ]
