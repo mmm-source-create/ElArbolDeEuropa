@@ -10,6 +10,8 @@ import {PERSONAS} from '../../data/personas.js';
 import {reviewedEuropeMosaicAt} from '../europePanorama.js';
 import {NAPOLEONIC_POLITIES} from './polities1815.js';
 import {NAPOLEONIC_TRANSFERS} from './transfers1815.js';
+import {TRANSFER_DATES, undatedReason} from './dates1815.js';
+import {civilDay, civilDate, civilRange} from '../../domain/time/dayModel.js';
 
 export const NAPOLEONIC_BASE_YEAR = 1800;
 export const NAPOLEONIC_RANGE = Object.freeze({from: 1801, through: 1815});
@@ -46,37 +48,58 @@ function selects(selector, id, cell) {
   return false;
 }
 
-// Transfers apply in date order; a later transfer replaces an earlier one.
-// A transfer may select the cells another polity holds the year before.
+// 6.11.0: each transfer starts on a day. A dated transfer starts on its day;
+// one known to the month, on the last day of that month; one known only to its
+// year, on 31 December, the day the annual map shows. Before that last day the
+// cell is imprecise (`window`). A temporary transfer ends on 31 December of
+// `through`.
+const yearEnd = year => civilRange(String(year)).last;
+const civilYear = day => Number(civilDate(day).slice(0, 4));
+export function transferWindow(transfer) {
+  const date = TRANSFER_DATES[transfer.id];
+  const range = date ? civilRange(date.on.length === 10 ? null : date.on) : civilRange(String(transfer.from));
+  const day = date?.on.length === 10 ? civilDay(date.on) : null;
+  const first = day ?? range.first, start = day ?? range.last;
+  return {first, start, end: transfer.through ? yearEnd(transfer.through) : yearEnd(NAPOLEONIC_RANGE.through),
+    date: date || null, reason: date ? null : undatedReason(transfer.id)};
+}
+
+// Transfers apply in the order of their start day; a later transfer replaces an
+// earlier one. A transfer may select the cells another polity holds that day.
 function buildOwnership(cells) {
   const history = new Map();
-  const ownerAt = (id, year) => {
+  const ownerOnDay = (id, day) => {
     const entries = history.get(id) || [];
     for (let i = entries.length - 1; i >= 0; i--) {
       const entry = entries[i];
-      if (entry.from <= year && year <= (entry.through ?? NAPOLEONIC_RANGE.through)) return entry;
+      if (entry.start <= day && day <= entry.end) return entry;
     }
     return null;
   };
-  const ordered = NAPOLEONIC_TRANSFERS.map((transfer, index) => ({...transfer, index}))
-    .sort((a, b) => a.from - b.from || a.index - b.index);
-  for (const transfer of ordered) {
+  const ordered = NAPOLEONIC_TRANSFERS.map((transfer, index) => ({transfer, index, ...transferWindow(transfer)}))
+    .sort((a, b) => a.start - b.start || a.index - b.index);
+  for (const {transfer, first, start, end} of ordered) {
     polity(transfer.polity);
     const selector = transfer.select;
     for (const [id, cell] of cells) {
       if (transfer.except?.includes(id)) continue;
       // Explicit cells always move. Otherwise a cell still in its 1800 state
       // is chosen by its 1800 description, and a transferred cell by its polity.
-      const previous = ownerAt(id, transfer.from);
+      const previous = ownerOnDay(id, start);
       const matches = Boolean(selector.ids?.includes(id))
         || (previous ? Boolean(selector.polities?.includes(previous.polity)) : selects(selector, id, cell));
       if (!matches) continue;
       if (!history.has(id)) history.set(id, []);
-      history.get(id).push({from: transfer.from, through: transfer.through ?? null,
+      history.get(id).push({first, start, end, from: transfer.from, through: transfer.through ?? null,
         polity: transfer.polity, transfer});
     }
   }
-  return {history, ownerAt};
+  // The annual map: the situation on 31 December.
+  const ownerAt = (id, year) => ownerOnDay(id, yearEnd(year));
+  // A day is imprecise for a cell when a transfer of that cell may already have
+  // happened but is drawn only from a later day.
+  const impreciseOnDay = (id, day) => (history.get(id) || []).some(entry => entry.first <= day && day < entry.start);
+  return {history, ownerAt, ownerOnDay, impreciseOnDay};
 }
 
 const baseCache = new WeakMap();
@@ -119,8 +142,10 @@ export function napoleonicCellAt(data, id, year) {
 const labelOf = (base, id) => polity(id).label || base.states.get(id)?.label || id;
 const territoriesOf = (base, id) => base.states.get(id)?.territories || polity(id).territories || [];
 
+// The transfer's sources and, first, the source of its date.
 function sourcesOf(transfer) {
-  return [...new Map((transfer?.sources || []).map(source => [source.url, source])).values()];
+  const date = transfer ? TRANSFER_DATES[transfer.id] : null;
+  return [...new Map([...(date ? [date.source] : []), ...(transfer?.sources || [])].map(source => [source.url, source])).values()];
 }
 
 function polityLayer(base, id, year) {
@@ -141,14 +166,23 @@ function polityLayer(base, id, year) {
   };
 }
 
-// The panorama of a year of 1801–1815, cell by cell.
+// The panorama of a year of 1801–1815, cell by cell: its 31 December.
 export function napoleonicMosaicAt(data, year) {
+  if (!isNapoleonicYear(year)) return null;
+  return napoleonicMosaicOnDay(data, yearEnd(year));
+}
+
+// 6.11.0: the panorama of any day of 1801–1815 (a civil day number).
+export function napoleonicMosaicOnDay(data, day) {
   const base = napoleonicBase(data);
-  if (!base || !isNapoleonicYear(year)) return null;
-  if (base.years.has(year)) return base.years.get(year);
+  if (!base || !Number.isInteger(day)) return null;
+  const year = civilYear(day);
+  if (!isNapoleonicYear(year)) return null;
+  const key = `day:${day}`;
+  if (base.years.has(key)) return base.years.get(key);
   const byLocation = new Map(), layers = new Map();
   for (const [id, cell] of base.cells) {
-    const owner = base.ownerAt(id, year);
+    const owner = base.ownerOnDay(id, day);
     if (!owner) {
       byLocation.set(id, cell.layers);
       for (const layer of cell.layers) layers.set(layer.key || layer.name, layer);
@@ -167,10 +201,11 @@ export function napoleonicMosaicAt(data, year) {
     byLocation.set(id, [layer]);
   }
   const list = [...layers.values()];
-  const mosaic = {year, layers: list, byLocation,
+  const mosaic = {year, day, layers: list, byLocation,
     overlapCount: [...byLocation.values()].filter(matches => matches.length > 1).length,
-    reviewedLayerCount: list.length, approximateLayerCount: 0, approximateLocationCount: 0};
-  base.years.set(year, mosaic);
+    reviewedLayerCount: list.length, approximateLayerCount: 0, approximateLocationCount: 0,
+    impreciseIds: [...base.cells.keys()].filter(id => base.impreciseOnDay(id, day))};
+  base.years.set(key, mosaic);
   return mosaic;
 }
 
@@ -234,4 +269,31 @@ export function napoleonicImperialFrame(data, frame1800, year) {
     const owner = base.ownerAt(id, year);
     return !owner || !polity(owner.polity).outsideEmpire;
   });
+}
+
+// 6.11.0 · The days of 1801–1815 on which the map can change: the start of every
+// transfer and the day after a temporary one ends.
+export function napoleonicChangeDays() {
+  const last = yearEnd(NAPOLEONIC_RANGE.through), days = new Set();
+  for (const transfer of NAPOLEONIC_TRANSFERS) {
+    const {start, end} = transferWindow(transfer);
+    days.add(start);
+    if (end < last) days.add(end + 1);
+  }
+  return [...days].sort((a, b) => a - b);
+}
+
+// Cells drawn from a later day than the one on which their transfer may have
+// happened: [first possible day, day drawn, transfer id, cell ids].
+export function napoleonicImpreciseWindows(data) {
+  const base = napoleonicBase(data);
+  if (!base) return [];
+  const windows = new Map();
+  for (const [id, entries] of base.history) for (const entry of entries) {
+    if (entry.first >= entry.start) continue;
+    const key = entry.transfer.id;
+    if (!windows.has(key)) windows.set(key, [entry.first, entry.start, key, []]);
+    windows.get(key)[3].push(id);
+  }
+  return [...windows.values()].sort((a, b) => a[0] - b[0] || a[2].localeCompare(b[2]));
 }

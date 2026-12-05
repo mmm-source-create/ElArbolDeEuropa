@@ -149,7 +149,20 @@ periodo.**
      - Olivenza, sin celda propia;
      - lo que entró en vigor en 1816: el Palatinado y la Hesse renana siguen bajo administración conjunta,
        Salzburgo sigue en Baviera y el ducado de Westfalia, en Hesse-Darmstadt.
-3. **Fechar los cambios cartográficos** del apartado 5.
+3. **Fechar los cambios cartográficos** del apartado 5. Hecho en la 6.11.0 (`src/cartography/napoleonic/dates1815.js`):
+   - De los 155 traspasos, 71 tienen día y 4 mes, cada uno con su suceso (firma, decreto de anexión,
+     capitulación, levantamiento…) y el pasaje de su fuente. Todas las fechas son gregorianas, como las dan las
+     fuentes.
+   - Los tratados se fechan el día de la firma: los textos leídos no dan el de la ratificación ni el de la
+     entrega. Si la entrega fue al año siguiente (Presburgo en 1806, la cesión de Salzburgo a Baviera en 1810),
+     el traspaso queda con solo el año.
+   - Los 80 traspasos con solo el año se dibujan el 31 de diciembre, como en el mapa anual, y los meses
+     anteriores de ese año quedan marcados como imprecisos en esas celdas. Cada uno tiene su motivo (`UNDATED_REASONS`).
+   - Un traspaso conocido por el mes se dibuja desde el último día del mes.
+   - `src/generated/commonMapDays.json` calcula el mapa en cada punto de cambio de 1789–1815: el 31 de diciembre
+     de cada año hasta 1800 y, desde 1801, el día de cada traspaso (58 puntos). Un mes muestra el último punto
+     anterior o igual a su último día (`monthOnMap`).
+   - El 31 de diciembre de cada año, el mapa por puntos de cambio coincide celda a celda con el anual.
 4. **Cambiar el modelo y la interfaz:**
    - `mandatoEn` y `europaEnAnio` deben aceptar un número de día además de un año;
    - la barra de fecha con paso adaptativo;
@@ -172,7 +185,7 @@ La V7 se publica por partes. Cada entrega deja la web estable y, además, sigue 
 | **6.8.0** (hecha) | 34 gobiernos de 1801–1815 de personas que ya estaban en el árbol, con fuente y fecha: Reino Unido, Napoleón emperador y rey de Italia, los Bonaparte y Murat, los nuevos reinos y grandes ducados alemanes y las restauraciones de 1814. Cinco territorios nuevos y los cambios de rango de 1803–1815. Transilvania y Galitzia ya no se cortan en 1800. |
 | **6.9.0** (hecha) | Ocho gobernantes de 1801–1815 que faltaban, completos (biografía, retrato, fuentes): Luis XVIII, Fernando VII, Mustafá IV, Mahmud II, Luis I y Carlos Luis de Etruria, María Luisa de Borbón y Cristián VIII. Varsovia, Elba, Salzburgo y Würzburgo como territorios nuevos, con el reino de Etruria. |
 | **6.10.0** (hecha) | El Atlas llega al 31 de diciembre de 1815: 154 traspasos fechados con su fuente, de Lunéville al Acta final de Viena, sobre las 7.647 celdas del mapa de 1800. `COMMON_MAP_RANGE` y el mapa llegan a 1815. |
-| 6.11.0 | Fechar los cambios cartográficos del apartado 5 y calcular el mapa común por puntos de cambio. |
+| **6.11.0** (hecha) | 71 traspasos de 1801–1815 fechados al día y 4 al mes, con su fuente; los demás, con su motivo. El mapa común de 1789–1815 por puntos de cambio (58), idéntico al anual cada 31 de diciembre. |
 | **7.0.0** | Barra de fecha con paso mensual desde 1789, «Cambios en este mes», URL con `fecha` y botón «siguiente cambio». |
 
 ### Lo que añade la 6.6.0
