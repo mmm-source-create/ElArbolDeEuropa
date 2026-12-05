@@ -21,6 +21,10 @@ import locationsDataUrl from "../../../data/cartography/corridor-locations.json?
 import burgundianDataUrl from "../../../data/cartography/burgundian-locations.json?url";
 // 6.4.0: what the common map paints in every cell, precomputed at build time.
 import commonMapUrl from "../../generated/commonMapTimeline.json?url";
+import commonMapDaysUrl from "../../generated/commonMapDays.json?url";
+import {monthOnMap} from '../../cartography/commonMapDays.js';
+import {effectiveMonth, formatMonth} from '../../domain/time/atlasDate.js';
+import {civilRange} from '../../domain/time/dayModel.js';
 import { loadTextAsset, loadJsonAsset, forgetTextAsset } from "../../utils/loadAsset.js";
 import { clampMapViewBox, clipMapToBounds, fittedMapViewBox, mapControlLimits, resizeMapViewBox, zoomMapViewBox } from "./mapViewport.js";
 import { pilotImperialFrameFor, pilotLocationContext, mapSourceReference } from "../../cartography/locationMapPilot.js";
@@ -28,7 +32,7 @@ import { buildPoliticalMapIndex, inspectMapRegion, mapAuthoritySources } from ".
 import { AUTHORITY_LABELS, mapAuthoritiesForPerson, mapAuthoritiesAcrossLife } from "../../cartography/mapAuthorities.js";
 import { PERSONAS } from "../../data/personas.js";
 import { subjectRulers } from "../../cartography/tributaryRelations.js";
-import {europeMosaicAt} from '../../cartography/europePanorama.js';
+import {europeMosaicAt, europeMosaicOnDay} from '../../cartography/europePanorama.js';
 import {cellPaint, paintAt} from '../../cartography/commonMapTimeline.js';
 import {
   agrupacionesPoliticasEnMapa,
@@ -80,7 +84,7 @@ function viewBoxString(box) {
 // El mapa solo reacciona al CLIC (a `seleccion`), no al hover. El movimiento
 // y el zoom alteran únicamente el viewBox del SVG: no interfieren con el
 // coloreado imperativo de los territorios.
-export function MapaEuropa({ seleccion, anioGlobal = null, onSelectTerritorio, onSelectPersona, initialViewport = null, onViewportChange, panorama = false, locale = 'es' }) {
+export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSelectTerritorio, onSelectPersona, initialViewport = null, onViewportChange, panorama = false, locale = 'es' }) {
   const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value,note=value=>en?englishNote(value):value;
   // 6.3.5: a layer note keeps only what concerns the chosen year; an untranslated one is not shown in English.
   const mapNote=value=>{if(!value)return null;const text=en?englishNote(value):value;if(en&&text===value)return null;return conciseMapNote(text,anioGlobal,locale);};
@@ -115,25 +119,45 @@ export function MapaEuropa({ seleccion, anioGlobal = null, onSelectTerritorio, o
       .then(timeline => setCommonMap(timeline?.schema === 1 ? {status: 'ready', timeline} : {status: 'failed', timeline: null}))
       .catch(() => setCommonMap({status: 'failed', timeline: null}));
   }, [panorama, commonMap.status]);
+  // 7.0.0: in 1789–1815 the panorama shows a month, painted from the map of
+  // change points (its last day). Without a chosen month it shows December,
+  // which is the annual map.
+  const month = panorama && fechaMes ? effectiveMonth(anioGlobal, fechaMes) : null;
+  const monthDay = month ? civilRange(month).last : null;
+  const [monthMap, setMonthMap] = useState({status: 'idle', days: null});
+  useEffect(() => {
+    if (!month || monthMap.status !== 'idle') return;
+    setMonthMap({status: 'loading', days: null});
+    loadJsonAsset(commonMapDaysUrl)
+      .then(days => setMonthMap(days?.schema === 1 && days.unit === 'point' ? {status: 'ready', days} : {status: 'failed', days: null}))
+      .catch(() => setMonthMap({status: 'failed', days: null}));
+  }, [month, monthMap.status]);
+  const monthState = useMemo(() => month && monthMap.status === 'ready' ? monthOnMap(monthMap.days, month) : null, [month, monthMap]);
   const timelineYear = commonMap.status === 'ready' && Number.isInteger(anioGlobal)
     && anioGlobal >= commonMap.timeline.from && anioGlobal <= commonMap.timeline.through;
-  const commonPaint = useMemo(() => panorama && timelineYear ? paintAt(commonMap.timeline, anioGlobal) : null,
-    [panorama, timelineYear, commonMap.timeline, anioGlobal]);
-  const mosaic = useMemo(()=>panorama && pilotData && Number.isInteger(anioGlobal) && !timelineYear && commonMap.status !== 'loading'
-    ? europeMosaicAt(pilotData,anioGlobal,PERSONAS) : null,[panorama,pilotData,anioGlobal,timelineYear,commonMap.status]);
-  const mosaicCounts = commonPaint ? commonMap.timeline.counts[anioGlobal] || [0, 0]
+  const commonPaint = useMemo(() => monthState ? monthState.paint : panorama && timelineYear && !month ? paintAt(commonMap.timeline, anioGlobal) : null,
+    [monthState, month, panorama, timelineYear, commonMap.timeline, anioGlobal]);
+  const monthLoading = Boolean(month) && ['idle', 'loading'].includes(monthMap.status);
+  const mosaic = useMemo(()=>{
+    if (!panorama || !pilotData || !Number.isInteger(anioGlobal) || commonPaint || monthLoading || commonMap.status === 'loading') return null;
+    return month ? europeMosaicOnDay(pilotData, monthDay, PERSONAS) : europeMosaicAt(pilotData,anioGlobal,PERSONAS);
+  },[panorama,pilotData,anioGlobal,commonPaint,monthLoading,commonMap.status,month,monthDay]);
+  const impreciseIds = useMemo(() => monthState ? monthState.imprecise : new Set(mosaic?.impreciseIds || []), [monthState, mosaic]);
+  const mosaicCounts = monthState ? monthMap.days.counts[monthMap.days.points.indexOf(monthState.point)] || [0, 0]
+    : commonPaint ? commonMap.timeline.counts[anioGlobal] || [0, 0]
     : [mosaic?.reviewedLayerCount || 0, mosaic?.approximateLayerCount || 0];
+  const dateLabel = month ? formatMonth(month, locale) : anioGlobal;
   const controlLimits = mapControlLimits(viewBox, originalMapFrame, viewportRef.current, MAP_MIN_ZOOM);
   const mapAssetUrl = locationsSvgUrl;
   const politicalIndex = useMemo(() => selectedRegionId && Number.isInteger(anioGlobal)
-    ? buildPoliticalMapIndex(PERSONAS, anioGlobal, pilotData, {includeClaims: true, includeDependencies: true}) : new Map(), [selectedRegionId, anioGlobal, pilotData]);
+    ? buildPoliticalMapIndex(PERSONAS, anioGlobal, pilotData, {includeClaims: true, includeDependencies: true, day: monthDay}) : new Map(), [selectedRegionId, anioGlobal, pilotData, monthDay]);
   const inspectedRegion = useMemo(() => selectedRegionId && Number.isInteger(anioGlobal)
     ? inspectMapRegion(selectedRegionId, anioGlobal, politicalIndex, pilotData) : null,
   [selectedRegionId, anioGlobal, politicalIndex, pilotData]);
   // Dragging re-renders on every pointer move; keep the region context stable.
   const pilotContext = useMemo(() => selectedRegionId && Number.isInteger(anioGlobal)
-    ? pilotLocationContext(pilotData, selectedRegionId, anioGlobal, seleccion?.id) : [],
-  [selectedRegionId, anioGlobal, pilotData, seleccion?.id]);
+    ? pilotLocationContext(pilotData, selectedRegionId, anioGlobal, seleccion?.id, monthDay) : [],
+  [selectedRegionId, anioGlobal, pilotData, seleccion?.id, monthDay]);
   const activeGroups = seleccion && Number.isFinite(anioGlobal)
     ? agrupacionesPoliticasEnMapa(seleccion, anioGlobal) : [];
   const hasImperialOffice = Boolean(seleccion && Number.isFinite(anioGlobal)
@@ -299,7 +323,7 @@ export function MapaEuropa({ seleccion, anioGlobal = null, onSelectTerritorio, o
         const cells = commonPaint || new Map([...mosaic.byLocation].filter(([,layers])=>layers.length).map(([id,layers])=>[id,cellPaint(id,layers)]));
         for(const [id,{colors,kind,mark}] of cells) {
           const target=buscarElemento(id);if(!target)continue;
-          const fill=authorityFill(svg,colors,kind,mark);
+          const fill=authorityFill(svg,colors,kind,mark,{imprecise:impreciseIds.has(id)});
           target.style.setProperty('fill',fill,'important');target.style.setProperty('stroke',colors[0],'important');
           pintadosRef.current.add(id);
         }
@@ -343,7 +367,7 @@ export function MapaEuropa({ seleccion, anioGlobal = null, onSelectTerritorio, o
       console.error("[MapaEuropa] Error al renderizar:", error);
     }
     return () => { cancelled = true; controller.abort(); };
-  }, [seleccion, anioGlobal, mapReady, imperialReferenceActive, pilotData, showDependencies,panorama,mosaic,commonPaint]);
+  }, [seleccion, anioGlobal, mapReady, imperialReferenceActive, pilotData, showDependencies,panorama,mosaic,commonPaint,impreciseIds]);
 
   useEffect(()=>{
     const svg=containerRef.current?.querySelector('svg');if(!svg)return;
@@ -508,7 +532,9 @@ export function MapaEuropa({ seleccion, anioGlobal = null, onSelectTerritorio, o
           <span><i className="mapa-key-apanage" aria-hidden="true"/>{tr('Feudo, apanage o vasallo · gobierno propio','Fief, appanage or vassal · own government')}</span>
           <span><i className="mapa-key-tributary" aria-hidden="true"/>{tr('Estado tributario · gobierno propio','Tributary state · own government')}</span>
           <span><i className="mapa-key-several" aria-hidden="true"/>{tr('Varias atribuciones en una celda','Several attributions in one cell')}</span>
+          {month && <span><i className="mapa-key-imprecise" aria-hidden="true"/>{tr('Fecha no precisa: el cambio de este año no tiene mes conocido','Date not precise: this year’s change has no known month')}</span>}
         </div>
+        {month && <p>{tr(`El mapa muestra la situación al final de ${formatMonth(month,'es')}. Un cambio conocido solo por su año se dibuja el 31 de diciembre; durante los meses anteriores de ese año su celda lleva un rayado claro.`,`The map shows the situation at the end of ${formatMonth(month,'en')}. A change known only by its year is drawn on 31 December; in the earlier months of that year its cell carries light hatching.`)}</p>}
         <p>{tr('El rayado cruzado oscuro indica disputa u ocupación. Las bandas de varios colores señalan atribuciones diferentes en una misma celda; si una de ellas es una disputa o una dependencia, su signo se conserva encima. Pulsa una región para consultar autoridades y fuentes.','Dark cross-hatching indicates dispute or occupation. Bands of several colours show different attributions within one cell; when one of them is a dispute or a dependency, its sign stays on top. Select a region to inspect authorities and sources.')}</p>
         <p>{tr('Las líneas verticales indican feudos, apanages y dependencias con gobierno propio. El fondo sigue el color del conjunto político; la información de cada región identifica su autoridad superior. Schleswig indica su dependencia danesa; la pertenencia de Holstein al Imperio se consulta en la capa del Sacro Imperio. Los puntos indican Estados tributarios con gobierno propio, como Valaquia bajo el Imperio otomano o Kyiv bajo la Horda. Los vínculos cambian según el año.','Vertical lines indicate fiefs, appanages and dependencies with their own government. The background follows the political grouping’s colour; each region’s information identifies its overlord. Schleswig shows its Danish dependency; Holstein’s imperial membership is shown in the Holy Roman Empire layer. Dots indicate tributary states with their own government, such as Wallachia under the Ottoman Empire or Kyiv under the Horde. Relationships change with the year.')}</p>
         <p>{mosaicCounts[0]} {tr('jurisdicciones revisadas','reviewed jurisdictions')} · {mosaicCounts[1]} {tr('equivalencias aproximadas. El gris indica que falta una atribución para este año.','approximate matches. Grey indicates that no attribution is available for this year.')}</p>
@@ -551,7 +577,8 @@ export function MapaEuropa({ seleccion, anioGlobal = null, onSelectTerritorio, o
         aria-label={tr('Mapa histórico de Europa. Flechas para mover, más y menos para zoom, Inicio para volver a Europa','Historical map of Europe. Arrow keys pan, plus and minus zoom, Home returns to Europe')}
       />
       {selectedRegionId && <aside className="mapa-region-inspector" aria-label={`${tr('Información histórica de','Historical information for')} ${term(locationLabel(selectedRegionId))}`}>
-        <div className="mapa-region-inspector-head"><div><small>{tr('Región del mapa','Map region')} · {Number.isInteger(anioGlobal) ? anioGlobal : tr('sin año','no year selected')}</small><h3>{term(locationLabel(selectedRegionId))}</h3></div><button type="button" onClick={() => setSelectedRegionId(null)} aria-label={tr('Cerrar información de la región','Close region information')}><X size={16}/></button></div>
+        <div className="mapa-region-inspector-head"><div><small>{tr('Región del mapa','Map region')} · {Number.isInteger(anioGlobal) ? dateLabel : tr('sin año','no year selected')}</small><h3>{term(locationLabel(selectedRegionId))}</h3></div><button type="button" onClick={() => setSelectedRegionId(null)} aria-label={tr('Cerrar información de la región','Close region information')}><X size={16}/></button></div>
+        {month && impreciseIds.has(selectedRegionId) && <p className="mapa-region-imprecise" role="note">{tr('Fecha no precisa: esta región cambió durante este año, pero las fuentes no dan el mes. El mapa la dibuja como estaba hasta el 31 de diciembre.','Date not precise: this region changed during this year, but the sources do not give the month. The map draws it as it was until 31 December.')}</p>}
         <p className="mapa-region-precision">{inspectedRegion?.precision ? note(inspectedRegion.precision) : tr('Las regiones de esta cartografía aproximan jurisdicciones históricas; no prueban por sí solas una frontera.','The regions in this map approximate historical jurisdictions; they do not by themselves prove a border.')}</p>
         {!Number.isInteger(anioGlobal) ? <p>{tr('Elige un año para consultar quién gobernaba esta región y revisar las fuentes.','Choose a year to see who governed this region and review the sources.')}</p> : <>
           {inspectedRegion?.entries.length > 0 && <ul>{inspectedRegion.entries.map((entry, index) => <li key={`${entry.territory}-${entry.person?.id || 'collective'}-${index}`}>

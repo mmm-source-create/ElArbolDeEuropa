@@ -1,7 +1,7 @@
 import {useEffect,useRef} from 'react';
 import {createEuropeYearUrlSync} from './europeYearUrl.js';
 
-export function useEuropeYearUrl({ready,scene,year,playing}) {
+export function useEuropeYearUrl({ready,scene,year,month=null,playing}) {
   const controller=useRef(null);
   useEffect(()=>{
     const sync=createEuropeYearUrlSync(window);
@@ -14,5 +14,5 @@ export function useEuropeYearUrl({ready,scene,year,playing}) {
     document.addEventListener('visibilitychange',hidden);
     return ()=>{window.removeEventListener('pagehide',finish);document.removeEventListener('visibilitychange',hidden);sync.dispose();controller.current=null;};
   },[]);
-  useEffect(()=>{controller.current?.update({ready,scene,year,playing});},[ready,scene,year,playing]);
+  useEffect(()=>{controller.current?.update({ready,scene,year,month,playing});},[ready,scene,year,month,playing]);
 }

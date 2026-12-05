@@ -7,6 +7,8 @@ import {componentesDe} from '../../data/territorios.js';
 import {FILTER_REGIONS,regionResolver} from '../../domain/filters/filterRegions.js';
 import {englishLabel,englishNote} from '../english/v6/atlasPresentation.js';
 import {translatedEquivalent} from '../english/routes.js';
+import {civilRange, mandatoEnDia} from '../../domain/time/dayModel.js';
+import {formatMonth} from '../../domain/time/atlasDate.js';
 
 const {personRegion}=regionResolver(componentesDe);
 // Entities of the government table that are not components of a mapped root.
@@ -39,6 +41,7 @@ function Ruler({group,locale='es'}){
  const en=locale==='en',term=value=>en?englishLabel(value):value,note=value=>en?englishNote(value):value;
  return <div className="europe-ruler">
   <button type="button" data-person={group.person.id}>{group.person.nombre} <span aria-hidden="true">↗</span></button>
+  {group.imprecise&&<small className="europe-imprecise">{en?'Date not precise: the sources give only the year of a bound in this month':'Fecha no precisa: las fuentes solo dan el año de un límite en este mes'}</small>}
   {/* Plain sovereign rule is the norm; only the exceptions get a label. */}
   {(group.id==='sacro-imperio'||group.kinds.some(kind=>kind!=='sovereign'))&&<small>{group.id==='sacro-imperio'?(en?'Imperial dignity and kingship of the Romans':'Dignidad imperial y realeza de Romanos'):group.kinds.filter(kind=>kind!=='sovereign').map(kind=>term(AUTHORITY_LABELS[kind])).join(' · ')}</small>}
   <details><summary>{group.mandates.length===1?term(group.mandates[0].titulo):`${group.mandates.length} ${en?'titles and offices':'títulos y mandatos'}`}</summary>
@@ -73,19 +76,29 @@ function EntityCard({row,locale='es'}){
 
 function EntityRow({row,locale='es'}){
  const en=locale==='en',term=value=>en?englishLabel(value):value;
- const rulers=[...row.governments.map(g=>({key:g.person.id+g.key,id:g.person.id,name:g.person.nombre,title:[g.mandates[0]?.titulo,...g.kinds.filter(kind=>kind!=='sovereign').map(kind=>AUTHORITY_LABELS[kind])].filter(Boolean).join(' · ')})),...(row.collectives||[]).map((c,i)=>({key:c.nombre+i,name:c.nombre,title:c.cargo}))];
+ const rulers=[...row.governments.map(g=>({key:g.person.id+g.key,id:g.person.id,name:g.person.nombre,title:[g.mandates[0]?.titulo,...g.kinds.filter(kind=>kind!=='sovereign').map(kind=>AUTHORITY_LABELS[kind]),...(g.imprecise?[en?'date not precise':'fecha no precisa']:[])].filter(Boolean).join(' · ')})),...(row.collectives||[]).map((c,i)=>({key:c.nombre+i,name:c.nombre,title:c.cargo}))];
  return <li className="europe-entity-row" style={{'--entity-color':row.color}}>
   <i aria-hidden="true"/><h4>{rowLabel(row,en)}</h4>
   <span>{rulers.map((r,i)=><React.Fragment key={r.key}>{i>0&&', '}{r.id?<button type="button" data-person={r.id}>{r.name}</button>:<b>{term(r.name)}</b>}{r.title&&<small> · {r.title.split(' · ').map(term).join(' · ')}</small>}</React.Fragment>)}</span>
  </li>;
 }
 
-export default function GovernmentsTable({people,year,onSelect=()=>{},locale='es',filters,onFilterChange}) {
+export default function GovernmentsTable({people,year,month=null,onSelect=()=>{},locale='es',filters,onFilterChange}) {
  const en=locale==='en',tr=(es,english)=>en?english:es;
  const [localFilters,setLocalFilters]=useState({governmentQuery:'',governmentRegion:'all'});
  const {governmentQuery:query,governmentRegion:region}=filters || localFilters;
  const update=patch=>onFilterChange ? onFilterChange(patch) : setLocalFilters(value=>({...value,...patch}));
- const rows=useMemo(()=>governmentTableAt(people,year,COLLECTIVE_AUTHORITIES).map(row=>({...row,tier:governmentTier(row),region:governmentRegion(row)})),[people,year]);
+ // 7.0.0: with a month, the governments in force on its last day; a mandate whose
+ // bound in that month is known only by its year stays, marked as not precise.
+ const rows=useMemo(()=>{
+  const day=month?civilRange(month).last:null;
+  const table=governmentTableAt(people,year,COLLECTIVE_AUTHORITIES);
+  const atDay=day===null?table:table.map(row=>({...row,governments:row.governments.map(group=>{
+   const states=group.mandates.map(m=>mandatoEnDia(m,day));
+   return {...group,mandates:group.mandates.filter((m,i)=>states[i]!=='no'),imprecise:states.includes('impreciso')};
+  }).filter(group=>group.mandates.length)})).filter(row=>row.governments.length||row.collectives?.length);
+  return atDay.map(row=>({...row,tier:governmentTier(row),region:governmentRegion(row)}));
+ },[people,year,month]);
  const term=normalizarBusquedaPublica(query);
  const matching=rows.filter(row=>normalizarBusquedaPublica([row.label,rowLabel(row,en),...(row.collectives||[]).flatMap(c=>[c.nombre,en?englishLabel(c.nombre):c.nombre]),...row.governments.flatMap(g=>[g.person.nombre,...g.mandates.flatMap(m=>[m.territorio,en?englishLabel(m.territorio):m.territorio])])].join(' ')).includes(term));
  const regions=FILTER_REGIONS.map(name=>({name,count:matching.filter(r=>r.region===name).length})).filter(r=>r.count);
@@ -95,7 +108,7 @@ export default function GovernmentsTable({people,year,onSelect=()=>{},locale='es
  // One click handler for every ruler button keeps the cards free of callbacks.
  const pick=event=>{const id=event.target.closest('button[data-person]')?.dataset.person;if(id)onSelect(id);};
  return <section className="europe-governments" aria-labelledby="europe-governments-title">
-  <div className="europe-section-heading"><div><span>{tr('El poder, por regiones','Power by region')}</span><h2 id="europe-governments-title">{tr('Quién gobierna en','Who rules in')} {year}</h2></div><label>{tr('Buscar entidad o gobernante','Search entity or ruler')}<input type="search" value={query} onChange={e=>update({governmentQuery:e.target.value})} placeholder={tr('España, Carlos, Bohemia…','Spain, Charles, Bohemia…')}/></label></div>
+  <div className="europe-section-heading"><div><span>{tr('El poder, por regiones','Power by region')}</span><h2 id="europe-governments-title">{month?tr(`Quién gobierna al final de ${formatMonth(month,'es')}`,`Who rules at the end of ${formatMonth(month,'en')}`):<>{tr('Quién gobierna en','Who rules in')} {year}</>}</h2></div><label>{tr('Buscar entidad o gobernante','Search entity or ruler')}<input type="search" value={query} onChange={e=>update({governmentQuery:e.target.value})} placeholder={tr('España, Carlos, Bohemia…','Spain, Charles, Bohemia…')}/></label></div>
   <p className="europe-note">{en?`${rows.length} political groupings, ${majors} of them kingdoms or empires. Crowns lead each region; duchies, lordships and republics follow. Regencies, delegated governments and sovereignties retain their recorded status.`:`${rows.length} conjuntos políticos, ${majors} de ellos reinos o imperios. Las coronas encabezan cada región; ducados, señoríos y repúblicas siguen en lista. Regencias, gobiernos delegados y soberanías conservan su condición.`}</p>
   {regions.length>1&&<div className="europe-filter-pills" role="group" aria-label={tr('Región','Region')}>
    <button type="button" aria-pressed={currentRegion==='all'} onClick={()=>update({governmentRegion:'all'})}>{tr('Todas','All')} <b>{matching.length}</b></button>

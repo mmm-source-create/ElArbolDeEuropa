@@ -1347,6 +1347,7 @@ html, body {
 /* 6.2.4: the keys copy the map patterns: the authority colour with dark marks. */
 .mapa-authority-key .mapa-key-delegated { background: repeating-linear-gradient(45deg, rgba(27,23,18,.4) 0 1px, transparent 1px 5px), #907085; }
 .mapa-authority-key .mapa-key-disputed { background: repeating-linear-gradient(45deg, rgba(27,23,18,.4) 0 1px, transparent 1px 5px), repeating-linear-gradient(-45deg, rgba(27,23,18,.4) 0 1px, transparent 1px 5px), #756598; }
+.mapa-authority-key .mapa-key-imprecise { background: repeating-linear-gradient(-45deg, rgba(255,255,255,.85) 0 1.5px, transparent 1.5px 5px), #8d7f68; }
 .mapa-authority-key .mapa-key-mixed { background: repeating-linear-gradient(0deg, rgba(27,23,18,.4) 0 1px, transparent 1px 5px), #86715d; }
 .mapa-authority-key .mapa-key-several { background: repeating-linear-gradient(45deg, #295D8E 0 4px, #BA3737 4px 8px); }
 .mapa-region-inspector .mapa-authority-badge { display: inline-block; margin: 0 0 5px; padding: 2px 6px; border: 1px solid var(--eade-border); border-radius: var(--r-sm, 6px); font-size: var(--fs-2xs, 10px); font-weight: 700; }
@@ -1422,6 +1423,7 @@ html, body {
 .mapa-region-inspector-head button { flex: 0 0 auto; display: grid; place-items: center; width: 28px; height: 28px; border: 1px solid var(--eade-border); border-radius: var(--r-sm, 6px); background: transparent; color: inherit; cursor: pointer; }
 .mapa-region-inspector p { margin: 7px 0; }
 .mapa-region-inspector .mapa-region-precision { color: var(--eade-muted, #817861); }
+.mapa-region-inspector .mapa-region-imprecise { margin: 0 0 8px; padding: 8px 10px; border-left: 3px solid #8d7f68; background: color-mix(in srgb, #8d7f68 12%, transparent); font-size: var(--fs-xs, 11px); }
 .mapa-region-inspector ul { list-style: none; margin: 10px 0 0; padding: 0; }
 .mapa-region-inspector li { padding: 9px 0; border-top: 1px solid var(--eade-border, #c9bfa8); }
 .mapa-region-inspector li > * { display: block; }

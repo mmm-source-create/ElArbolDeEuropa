@@ -141,7 +141,7 @@ export function buildPoliticalMapIndex(personas, year, mapData = null, options =
     if (authority.periods && !authority.periods.some(period=>period.desde<=year&&year<=period.hasta)) continue;
     const legacyIds = idsDeReinoEnAño(authority.territorio, year);
     const ids = mapData
-      ? mapLocationsForGovernment(mapData, authority, year, null, legacyIds)
+      ? mapLocationsForGovernment(mapData, authority, year, null, legacyIds, options.day)
       : legacyIds;
     for (const id of ids) {
       push(id, {person:null,government:null,claim:null,territory:authority.territorio,
@@ -151,7 +151,7 @@ export function buildPoliticalMapIndex(personas, year, mapData = null, options =
   // 6.10.0: in 1801–1815 every cell without a recorded ruler shows its dated
   // transfer or the continuity of 1800.
   if (mapData && isNapoleonicYear(year)) {
-    for (const entry of napoleonicRegionalEntries(mapData, year)) {
+    for (const entry of napoleonicRegionalEntries(mapData, year, options.day)) {
       if ((regions.get(entry.id) || []).some(other => other.paint)) continue;
       push(entry.id, {person:null,government:null,claim:null,territory:entry.territory,kind:entry.kind,
         paint:true,ids:[entry.id],mapNote:entry.mapNote,mapSources:entry.mapSources,regionalEvidence:true});

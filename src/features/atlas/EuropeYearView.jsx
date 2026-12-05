@@ -4,6 +4,8 @@ import {EVENT_CATEGORIES} from './timelineLayout.js';
 import {useMemo,useState} from 'react';
 import {CalendarDays, Crown, Share2, Users} from 'lucide-react';
 import {MapaEuropa} from './MapaEuropa.jsx';
+import {EuropeDateBar, EuropeMonthChanges} from './EuropeDateBar.jsx';
+import {effectiveMonth, formatMonth} from '../../domain/time/atlasDate.js';
 import {PERSONAS} from '../../data/personas.js';
 import {EVENTOS_HISTORICOS,HISTORIAS} from '../../data/historias.js';
 import {CRISIS} from '../../content/sucesiones/index.js';
@@ -21,14 +23,14 @@ import './europe-panorama.css';
 
 
 // Atlas and Europa share one address; a shared link names the scene and year explicitly.
-function ShareView({year,locale='es'}) {
+function ShareView({year,month=null,locale='es'}) {
   const en=locale==='en';
   const [status, setStatus] = useState('');
   const share = async () => {
     const url = new URL(en?'/en/':'/es/', window.location.origin);
-    url.searchParams.set('atlas', '1'); url.searchParams.set('escena', 'europa'); url.searchParams.set('anio', String(year));
+    url.searchParams.set('atlas', '1'); url.searchParams.set('escena', 'europa'); url.searchParams.set('anio', String(year)); if (month) url.searchParams.set('fecha', month);
     try {
-      if (navigator.share && window.matchMedia?.('(pointer: coarse)').matches) await navigator.share({title: en?`Europe in ${year} — The Tree of Europe`:`Europa en ${year} — El Árbol de Europa`, url: url.href});
+      if (navigator.share && window.matchMedia?.('(pointer: coarse)').matches) await navigator.share({title: en?`Europe in ${month?formatMonth(month,'en'):year} — The Tree of Europe`:`Europa en ${month?formatMonth(month,'es'):year} — El Árbol de Europa`, url: url.href});
       else { await navigator.clipboard.writeText(url.href); setStatus(en?'Link copied':'Enlace copiado'); }
     } catch { setStatus(url.href); }
     setTimeout(() => setStatus(''), 4000);
@@ -39,7 +41,7 @@ function ShareView({year,locale='es'}) {
 const JUMPS=[['europe-events-title','Cronología',CalendarDays],['europe-protagonists-title','Protagonistas',Users],['europe-governments-title','Gobernantes',Crown]];
 const jumpTo=id=>document.getElementById(id)?.closest('section')?.scrollIntoView({behavior:window.matchMedia?.('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
 
-export default function EuropeYearView({year,onSelect,onEvent,onYearChange,timeline,locale='es',viewState,onViewStateChange}) {
+export default function EuropeYearView({year,month=null,onSelect,onEvent,onYearChange,onDateChange,timeline,locale='es',viewState,onViewStateChange}) {
  const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value,note=value=>en?englishNote(value):value;
  const [localView,setLocalView]=useState({peopleLimit:8,eventCategory:'all',governmentQuery:'',governmentRegion:'all'});
  const view=viewState || localView;
@@ -51,11 +53,15 @@ export default function EuropeYearView({year,onSelect,onEvent,onYearChange,timel
  const currentCategory=categories.includes(eventCategory)?eventCategory:'all';
  const events=result.eventos.filter(e=>currentCategory==='all'||e.categoria===currentCategory).toSorted((a,b)=>(a.desde??a.anio)-(b.desde??b.anio)||a.titulo.localeCompare(b.titulo,locale));
  const validMap=year>=MAP_FROM&&year<=MAP_THROUGH;
+ // 7.0.0: a month of 1789–1815 is shown only once chosen; the URL keeps `anio`.
+ const shownMonth=month?effectiveMonth(year,month):null;
+ const changeDate=onDateChange||(({year:next})=>onYearChange(next));
  return <main className="europe-panorama" aria-labelledby="europe-panorama-title">
-  <header className="europe-heading"><div><span>{tr('Una mirada al continente','A view of the continent')}</span><h1 id="europe-panorama-title">{tr('Europa en','Europe in')} <em>{year}</em></h1><p>{tr('Territorios, acontecimientos y personas en un mismo momento.','Territories, events and people at the same moment.')}</p></div><div className="europe-heading-actions"><nav className="europe-jump" aria-label={tr('Secciones de esta vista','Sections in this view')}>{JUMPS.map(([target,label,Icon])=><button key={target} type="button" onClick={()=>jumpTo(target)}><Icon size={13} aria-hidden="true"/>{term(label)}</button>)}</nav><ShareView year={year} locale={locale}/></div></header>
+  <header className="europe-heading"><div><span>{tr('Una mirada al continente','A view of the continent')}</span><h1 id="europe-panorama-title">{tr('Europa en','Europe in')} <em>{shownMonth?formatMonth(shownMonth,locale):year}</em></h1><p>{tr('Territorios, acontecimientos y personas en un mismo momento.','Territories, events and people at the same moment.')}</p></div><div className="europe-heading-actions"><nav className="europe-jump" aria-label={tr('Secciones de esta vista','Sections in this view')}>{JUMPS.map(([target,label,Icon])=><button key={target} type="button" onClick={()=>jumpTo(target)}><Icon size={13} aria-hidden="true"/>{term(label)}</button>)}</nav><ShareView year={year} month={shownMonth} locale={locale}/></div></header>
+  <EuropeDateBar year={year} month={shownMonth} onDateChange={changeDate} locale={locale}/>
   <div className="europe-overview">
    <section className="europe-map" aria-label={`${tr('Mapa político de Europa en','Political map of Europe in')} ${year}`}>
-    {validMap?<MapaEuropa panorama locale={locale} anioGlobal={year} onSelectPersona={onSelect}/>:<div className="europe-map-unavailable"><h2>{tr('Mapa disponible de','Map available from')} {MAP_FROM} {tr('a','to')} {MAP_THROUGH}</h2><p>{tr('La cronología y las fichas siguen disponibles para','The chronology and profiles remain available for')} {year}.</p><button type="button" onClick={()=>onYearChange(1500)}>{tr('Ver Europa en 1500','View Europe in 1500')}</button></div>}
+    {validMap?<MapaEuropa panorama locale={locale} anioGlobal={year} fechaMes={shownMonth} onSelectPersona={onSelect}/>:<div className="europe-map-unavailable"><h2>{tr('Mapa disponible de','Map available from')} {MAP_FROM} {tr('a','to')} {MAP_THROUGH}</h2><p>{tr('La cronología y las fichas siguen disponibles para','The chronology and profiles remain available for')} {year}.</p><button type="button" onClick={()=>onYearChange(1500)}>{tr('Ver Europa en 1500','View Europe in 1500')}</button></div>}
    </section>
    <section className="europe-events" aria-labelledby="europe-events-title"><div className="europe-section-heading"><div><span>{tr('La cronología del año','The year’s chronology')}</span><h2 id="europe-events-title">{tr('Qué ocurre en','What happens in')} {year}</h2></div><b>{result.eventos.length}</b></div>
     {categories.length>1&&<div className="europe-filter-pills" role="group" aria-label={tr('Tipo de acontecimiento','Event type')}><button type="button" aria-pressed={currentCategory==='all'} onClick={()=>updateView({eventCategory:'all'})}>{tr('Todos','All')} <b>{result.eventos.length}</b></button>{categories.map(c=><button key={c} type="button" style={{'--event-color':EVENT_CATEGORIES[c]?.[1]||'var(--eade-muted)'}} aria-pressed={currentCategory===c} onClick={()=>updateView({eventCategory:c})}><i aria-hidden="true"/>{term(EVENT_CATEGORIES[c]?.[0]||c)} <b>{result.eventos.filter(e=>(e.categoria||'otros')===c).length}</b></button>)}</div>}
@@ -63,6 +69,7 @@ export default function EuropeYearView({year,onSelect,onEvent,onYearChange,timel
     <ol>{events.map(event=><li key={event.id}><small>{event.desde??event.anio}{event.hasta&&event.hasta!==(event.desde??event.anio)?`–${event.hasta} · ${tr('En curso','Ongoing')}`:''} · {term(EVENT_CATEGORIES[event.categoria]?.[0]||event.categoria)}</small><button type="button" onClick={()=>onEvent(event)}>{term(event.titulo)}</button><p>{note(event.descripcion)}</p>{event.personas?.length>0&&<div className="europe-event-people">{event.personas.map(id=>{const p=PERSONAS.find(p=>p.id===id);return p?<button key={id} onClick={()=>onSelect(id)}>{p.nombre}</button>:null;})}</div>}</li>)}</ol>
    </section>
   </div>
+  <EuropeMonthChanges year={year} month={effectiveMonth(year,shownMonth)} locale={locale} onSelect={onSelect}/>
   {timeline}
   <section className="europe-protagonists" aria-labelledby="europe-protagonists-title"><div className="europe-section-heading"><div><span>{tr('Desde las historias del Atlas','From the Atlas stories')}</span><h2 id="europe-protagonists-title">{tr('Protagonistas de este momento','People at this moment')}</h2></div><span>{protagonists.length} {tr('personas vinculadas','linked people')}</span></div>
    <p className="europe-note">{tr('Selección de las historias y acontecimientos de este momento, completada con soberanos registrados. Cada tarjeta indica su vínculo y permite abrir la ficha.','A selection from stories and events at this moment, completed with recorded rulers. Each card identifies the connection and opens the profile.')}</p>
@@ -76,7 +83,7 @@ export default function EuropeYearView({year,onSelect,onEvent,onYearChange,timel
    </article>;})}</div>
    {protagonists.length>peopleLimit&&<button className="europe-more" onClick={()=>updateView({peopleLimit:peopleLimit+8})}>{tr('Ver más protagonistas','Show more people')} ({protagonists.length-peopleLimit})</button>}
   </section>
-  <GovernmentsTable filters={view} onFilterChange={updateView} people={PERSONAS} year={year} onSelect={onSelect} locale={locale}/>
+  <GovernmentsTable filters={view} onFilterChange={updateView} people={PERSONAS} year={year} month={shownMonth} onSelect={onSelect} locale={locale}/>
   {(result.crisis.length>0||result.uniones.length>0)&&<details className="europe-context-details"><summary>{tr('Sucesiones disputadas y uniones en contexto','Disputed successions and unions in context')}</summary>{[...result.crisis,...result.uniones].map(item=><article key={item.id}><h3>{term(item.titulo)}</h3><p>{note(item.resumen)}</p><a href={translatedEquivalent(`/es/territorio/${slugPublico(item.territorios[0])}`,locale)}>{tr('Contexto, títulos y fuentes','Context, titles and sources')} →</a></article>)}</details>}
  </main>;
 }

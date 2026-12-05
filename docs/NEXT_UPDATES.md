@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[7.0.0](releases/7.0.0.md) completa la V7: barra de fecha con paso mensual de 1789 a 1815, mapa y gobiernos al final de cada mes, «Cambios en este mes», «Siguiente cambio» y `fecha` en la URL. Siguiente: fechar al mes los 66 límites de gobierno y los 80 traspasos que solo tienen año, y llevar el mes a la cronología, los protagonistas y la ficha.
+
 [6.11.0](releases/6.11.0.md) es la sexta entrega de la V7: 71 traspasos fechados al día y 4 al mes, y el mapa común de 1789–1815 por puntos de cambio. Siguiente: 7.0.0, la barra de fecha con paso mensual.
 
 [6.10.0](releases/6.10.0.md) es la quinta entrega de la V7: el Atlas llega al 31 de diciembre de 1815 con 154 traspasos fechados y con fuente sobre el mapa de 1800. Siguiente: 6.11.0, fechar los cambios cartográficos al día y calcular el mapa común por puntos de cambio.
@@ -19,6 +21,8 @@
 [6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy.
 
 [6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
+
+Release 7.0.0 completes V7: a date bar with monthly steps from 1789 to 1815, the map and governments at the end of each month, “Changes this month”, “Next change” and `fecha` in the URL. Next: date to the month the 66 government bounds and 80 transfers known only by their year, and bring the month to the chronology, the people and the profile.
 
 Release 6.11.0 is the sixth V7 delivery: 71 transfers dated to the day and 4 to the month, and the common map of 1789–1815 by change points. Next: 7.0.0, the monthly date bar.
 

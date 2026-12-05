@@ -2,11 +2,12 @@
 
 Atlas histórico y genealógico para explorar personas, dinastías, territorios y sus conexiones familiares.
 
-- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.11.0**
-- [Notas de 6.11.0](docs/releases/6.11.0.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
+- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **7.0.0**
+- [Notas de 7.0.0](docs/releases/7.0.0.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
 
-La versión 6.11.0 es la sexta entrega de la V7: 71 traspasos de 1801–1815 fechados al día y 4 al mes, con su
-fuente, y el mapa común de 1789–1815 calculado en cada día en que puede cambiar, base de la barra mensual de la 7.0.0.
+La versión 7.0.0 completa la V7: en «Europa en este año» la barra de fecha avanza por meses de 1789 a 1815, con
+el mapa y los gobiernos al final de cada mes, «Cambios en este mes», el botón «Siguiente cambio» y `fecha` en la URL.
+Lo que solo se conoce por su año aparece como «fecha no precisa», sin días inventados.
 La web se publica en Cloudflare (Workers con Static Assets, plan gratuito).
 
 El mapa utiliza EU V Locations con superficies fechadas y fuentes consultables

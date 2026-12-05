@@ -11,6 +11,10 @@ export function createEuropeYearUrlSync(browser, {delayMs=350}={}) {
     url.searchParams.set('escena','europa');
     if(url.searchParams.get('panel')==='europa')url.searchParams.delete('panel');
     url.searchParams.set('anio',String(current.year));
+    // 7.0.0: `fecha` (YYYY-MM) names the month of 1789–1815; `anio` stays, so
+    // older readers of the link still open the same year.
+    const month=typeof current.month==='string'&&Number(current.month.slice(0,4))===current.year?current.month:null;
+    if(month)url.searchParams.set('fecha',month);else url.searchParams.delete('fecha');
     const target=url.pathname+url.search+url.hash;
     if(target===browser.location.pathname+browser.location.search+browser.location.hash)return false;
     browser.history.replaceState({...browser.history.state,eade:'atlas'},'',target);

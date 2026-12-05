@@ -163,12 +163,15 @@ periodo.**
      de cada año hasta 1800 y, desde 1801, el día de cada traspaso (58 puntos). Un mes muestra el último punto
      anterior o igual a su último día (`monthOnMap`).
    - El 31 de diciembre de cada año, el mapa por puntos de cambio coincide celda a celda con el anual.
-4. **Cambiar el modelo y la interfaz:**
-   - `mandatoEn` y `europaEnAnio` deben aceptar un número de día además de un año;
-   - la barra de fecha con paso adaptativo;
-   - «Cambios en este mes»;
-   - URL con `fecha`;
-   - pruebas de equivalencia entre el modo anual y el mensual.
+4. **Cambiar el modelo y la interfaz.** Hecho en la 7.0.0 (`src/features/atlas/EuropeDateBar.jsx`,
+   `src/domain/time/atlasDate.js`, `src/cartography/atlasChanges.js`):
+   - la barra de fecha con paso adaptativo, «Cambios en este mes», «Siguiente cambio» y la URL con `fecha`;
+   - el mapa, el inspector y «Quién gobierna» responden por el último día del mes; lo que solo se conoce por su
+     año lleva el aviso «fecha no precisa» (rayado claro en el mapa);
+   - la equivalencia entre el modo anual y el mensual se comprueba cada 31 de diciembre (6.11.0).
+   - Pendiente después de la V7: la cronología, los protagonistas y la ficha biográfica siguen siendo anuales
+     (`europaEnAnio` y `mandatoEn` no reciben todavía un día), y la auditoría que exija que desaparezcan los
+     límites y traspasos solo anuales de 1789–1815.
 5. **Endurecer la auditoría.** Hecho en la 6.7.0: `audit:napoleonic-dates` forma parte de `audit:build` y falla
    si un límite solo anual de 1789–1815 no tiene motivo documentado, o si un motivo ya no corresponde a ningún
    límite pendiente.
@@ -186,7 +189,7 @@ La V7 se publica por partes. Cada entrega deja la web estable y, además, sigue 
 | **6.9.0** (hecha) | Ocho gobernantes de 1801–1815 que faltaban, completos (biografía, retrato, fuentes): Luis XVIII, Fernando VII, Mustafá IV, Mahmud II, Luis I y Carlos Luis de Etruria, María Luisa de Borbón y Cristián VIII. Varsovia, Elba, Salzburgo y Würzburgo como territorios nuevos, con el reino de Etruria. |
 | **6.10.0** (hecha) | El Atlas llega al 31 de diciembre de 1815: 154 traspasos fechados con su fuente, de Lunéville al Acta final de Viena, sobre las 7.647 celdas del mapa de 1800. `COMMON_MAP_RANGE` y el mapa llegan a 1815. |
 | **6.11.0** (hecha) | 71 traspasos de 1801–1815 fechados al día y 4 al mes, con su fuente; los demás, con su motivo. El mapa común de 1789–1815 por puntos de cambio (58), idéntico al anual cada 31 de diciembre. |
-| **7.0.0** | Barra de fecha con paso mensual desde 1789, «Cambios en este mes», URL con `fecha` y botón «siguiente cambio». |
+| **7.0.0** (hecha) | Barra de fecha con paso mensual desde 1789, «Cambios en este mes», URL con `fecha` y botón «siguiente cambio». El mapa, el inspector y «Quién gobierna» muestran el final del mes; lo solo anual, como «fecha no precisa». |
 
 ### Lo que añade la 6.6.0
 
