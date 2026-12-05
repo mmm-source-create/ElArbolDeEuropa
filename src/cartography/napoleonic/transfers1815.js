@@ -31,6 +31,8 @@ const D = {
   golestan: doc('Elton L. Daniel · Encyclopaedia Iranica, Golestān Treaty', 'https://www.iranicaonline.org/articles/golestan-treaty/'),
   finland: doc('Store norske leksikon · Finlands historie', 'https://snl.no/Finlands_historie'),
   kiel: doc('Store norske leksikon · Kielfreden', 'https://snl.no/Kielfreden'),
+  george3: doc('Archontology · George III', 'https://archontology.org/nations/uk/king_grbritain/george3.php'),
+  norwaySweden: doc('Archontology · Norway: Heads of State 1814–1905', 'https://archontology.org/nations/norway/00_1814_1905_s.php'),
   bogdan: doc('TDV İslâm Ansiklopedisi · Boğdan', 'https://islamansiklopedisi.org.tr/bogdan'),
   dubrovnik: doc('Hrvatska enciklopedija · Dubrovačka Republika', 'https://enciklopedija.hr/clanak/dubrovacka-republika'),
 };
@@ -169,6 +171,12 @@ const t = (id, from, polity, select, note, noteEn, sources, extra = {}) =>
 
 export const NAPOLEONIC_TRANSFERS = Object.freeze([
   // 1801
+  t('reino-unido-1801', 1801, 'reino-unido', {members: ['Reino de Gran Bretaña', 'Irlanda', 'Núcleo inglés en Irlanda',
+    'Bailías de Jersey y Guernsey', 'Gibraltar']},
+    'El 1 de enero de 1801 entró en vigor la unión de Gran Bretaña e Irlanda en el Reino Unido; Hannover siguió siendo un Estado aparte del mismo rey.',
+    'On 1 January 1801 the union of Great Britain and Ireland into the United Kingdom came into force; Hanover remained a separate state of the same king.',
+    // Malta keeps its 1800 state (a British occupation); Minorca returns to Spain at Amiens (menorca-1802).
+    [at(D.george3, 'rey del Reino Unido de Gran Bretaña e Irlanda desde el 1 ene. 1801', 'King of the United Kingdom of Great Britain and Ireland from 1 Jan 1801')]),
   t('egipto-1801', 1801, 'otomano', {members: ['Egipto y Sinaí'], labels: ['Ocupación francesa de Egipto']},
     'El 31 de agosto de 1801 Menou y sus tropas capitularon en Alejandría; Egipto volvió a la soberanía otomana.',
     'On 31 August 1801 Menou and his troops surrendered at Alexandria; Egypt returned to Ottoman sovereignty.',
@@ -764,6 +772,19 @@ export const NAPOLEONIC_TRANSFERS = Object.freeze([
     'Por el tratado de Kiel (14 de enero de 1814) Federico VI renunció a Noruega en favor del rey de Suecia.',
     'By the Treaty of Kiel (14 January 1814) Frederick VI renounced Norway in favour of the King of Sweden.',
     [at(D.kiel, '14. januar 1814'), map(M.ne1815)]),
+  t('islandia-1814', 1814, 'corona-danesa', {members: ['Islandia bajo la Corona noruega', 'Islas Feroe bajo la Corona noruega']},
+    'Islandia y las Feroe, antiguas tierras de la Corona noruega, quedaron con Dinamarca tras el tratado de Kiel.',
+    'Iceland and the Faroes, old lands of the Norwegian crown, stayed with Denmark after the Treaty of Kiel.',
+    [at(D.kiel, 'Danmark heldt på dei gamle norske skattlanda Island, Færøyane og Grønland'), map(M.ne1815)]),
+  t('union-noruega-1814', 1814, 'union-noruega', {polities: ['reino-noruega']},
+    'El 4 de noviembre de 1814 el Storting eligió rey de Noruega a Carlos XIII de Suecia: los dos reinos quedaron unidos bajo un mismo rey.',
+    'On 4 November 1814 the Storting elected Charles XIII of Sweden King of Norway: the two kingdoms were united under one king.',
+    [at(D.norwaySweden, 'Carlos XIII, rey de Noruega desde el 4 nov. 1814', 'Charles XIII, King of Norway from 4 Nov 1814'), map(M.ne1815)]),
+  t('union-suecia-1814', 1814, 'union-suecia', {members: ['Reino de Suecia', 'Suecia']},
+    'Desde el 4 de noviembre de 1814 Suecia comparte rey con Noruega; Suecia conserva su territorio.',
+    'From 4 November 1814 Sweden shares its king with Norway; Sweden keeps its territory.',
+    [at(D.norwaySweden, 'Carlos XIII, rey de Noruega desde el 4 nov. 1814', 'Charles XIII, King of Norway from 4 Nov 1814'), map(M.ne1815)],
+    {except: ['Kattegatt']}),
   t('jonicas-1814', 1814, 'ocupacion-britanica-jonicas', {ids: ['Corfu']},
     'Corfú, la última isla jónica en manos francesas, pasó a los británicos al terminar la guerra.',
     'Corfu, the last Ionian island in French hands, passed to the British at the end of the war.',

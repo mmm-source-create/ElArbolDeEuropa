@@ -36,6 +36,7 @@ compilar, empieza por el [README del proyecto](../README.md).
 ## Resultados de revisión
 
 - [6.8.0: tercera entrega de la V7, gobiernos de 1801–1815](releases/6.8.0.md).
+- [7.0.1: mapas de 1801–1815 revisados y reproductor de meses](releases/7.0.1.md).
 - [7.0.0: la V7, Europa mes a mes de 1789 a 1815](releases/7.0.0.md).
 - [6.11.0: sexta entrega de la V7, los cambios del mapa al día](releases/6.11.0.md).
 - [6.10.0: quinta entrega de la V7, el Atlas llega a 1815](releases/6.10.0.md).

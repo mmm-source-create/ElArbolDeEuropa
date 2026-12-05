@@ -7,6 +7,7 @@ import {NOTES_660} from './vocabulary660.js';
 import {NOTES_680} from '../../evidence/governments680.js';
 import {LABELS_680} from './vocabulary680.js';
 import {NOTES_690} from '../../evidence/governments690.js';
+import {NOTES_701} from '../../evidence/governments701.js';
 import {LABELS_690,DATE_NOTES_690} from './vocabulary690.js';
 import {LABELS_644,NOTES_644} from './vocabulary644.js';
 import {MAP_LABELS_642,MAP_NOTES_642} from './mapVocabulary642.js';
@@ -122,7 +123,7 @@ export const ENGLISH_NAMES = {
 
 export const PROFILE_NOTES = {
  ...NOTES_6311,
- ...NOTES_641, ...NOTES_642, ...MAP_NOTES_642, ...NOTES_645, ...NOTES_646, ...NOTES_651, ...NOTES_652, ...NOTES_653, ...NOTES_654, ...NOTES_655, ...NOTES_660, ...NOTES_680, ...NOTES_690, ...DATE_NOTES_690, ...NOTES_6100,
+ ...NOTES_641, ...NOTES_642, ...MAP_NOTES_642, ...NOTES_645, ...NOTES_646, ...NOTES_651, ...NOTES_652, ...NOTES_653, ...NOTES_654, ...NOTES_655, ...NOTES_660, ...NOTES_680, ...NOTES_690, ...DATE_NOTES_690, ...NOTES_701, ...NOTES_6100,
  ...NOTES_622,
  ...NOTES_636,
  ...NOTES_637,...NOTES_638,...NOTES_ARCHDUCAL_638,

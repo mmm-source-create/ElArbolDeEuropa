@@ -6,6 +6,7 @@ import {HOUSES_653_EN} from '../../content/dinastias/houses653.js';
 import {HOUSES_655_EN} from './vocabulary655.js';
 import {TERRITORIES_680} from '../../evidence/governments680.js';
 import {TERRITORIES_690} from '../../evidence/governments690.js';
+import {TERRITORIES_701} from '../../evidence/governments701.js';
 import {VENETIAN_FAMILIES_641} from './venetianFamilies641.js';
 import {ENGLISH_SLUGS_6311} from '../../data/englishSlugs6311.js';
 import {TITLE_NAME_SLUGS_609} from '../../data/titleNameSlugs609.js';
@@ -23,7 +24,7 @@ const entitySlug=(kind,route)=>ENGLISH_SLUGS_618[kind][route.es]?{...route,en:EN
 export const TRANSLATED_TERRITORIES=[{es:'normandia',en:'normandy'},...runtime.territories.map(({es,en})=>({es,en})),
  // 6.8.0: the kingdoms of 1801–1815.
  ...Object.entries(TERRITORIES_680).map(([key,t])=>({es:slugPublico(key),en:t.slug})),
- ...Object.entries(TERRITORIES_690).map(([key,t])=>({es:slugPublico(key),en:t.slug}))].map(route=>entitySlug('territories',route)).map(route=>ENGLISH_SLUGS_6311.territories[route.es]?{...route,en:ENGLISH_SLUGS_6311.territories[route.es].en}:route);
+ ...Object.entries(TERRITORIES_690).map(([key,t])=>({es:slugPublico(key),en:t.slug})),...Object.entries(TERRITORIES_701).map(([key,t])=>({es:slugPublico(key),en:t.slug}))].map(route=>entitySlug('territories',route)).map(route=>ENGLISH_SLUGS_6311.territories[route.es]?{...route,en:ENGLISH_SLUGS_6311.territories[route.es].en}:route);
 const LEGACY_TRANSLATED_STORIES = [
  {id:'borgona',es:'borgona-el-reino-que-no-fue',en:'burgundy-the-kingdom-that-never-was',chapters:17},
  {id:'gioconda',es:'en-busca-de-la-gioconda',en:'in-search-of-the-mona-lisa',chapters:11},

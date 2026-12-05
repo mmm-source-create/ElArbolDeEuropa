@@ -21,7 +21,8 @@ export const NAPOLEONIC_POLITIES = Object.freeze({
   parma: {base: 'Parma', labelEn: 'Parma', color: '#4db359'},
   lucca: {base: 'Lucca', labelEn: 'Lucca', color: '#4db34d'},
   'republica-cisalpina': {base: 'Milano', labelEn: 'Cisalpine Republic', color: 'hsl(171.7 48.0% 44.0%)'},
-  'republica-francesa': {base: 'Mainz', labelEn: 'French Republic', color: FR},
+  // 7.0.1: most cells of the Republic carry no territory in 1800; they are governed as the Republic.
+  'republica-francesa': {base: 'Mainz', labelEn: 'French Republic', color: FR, territories: ['República francesa']},
   'hesse-kassel': {base: 'Kassel', labelEn: 'Hesse-Kassel', color: '#6C7854'},
   brunswick: {base: 'Brunswick', labelEn: 'Brunswick-Wolfenbüttel', color: 'hsl(147.3 48.0% 52.0%)'},
   oldenburg: {base: 'Oldenburg', labelEn: 'Oldenburg', color: 'hsl(279.39 48% 50%)'},
@@ -36,6 +37,10 @@ export const NAPOLEONIC_POLITIES = Object.freeze({
   'hesse-darmstadt': {base: 'Darmstadt', labelEn: 'Hesse-Darmstadt', color: '#80634D'},
   sajonia: {base: 'Dresden', labelEn: 'Saxony', color: '#6B7A47'},
   nassau: {base: 'Wiesbaden', labelEn: 'Nassau-Idstein and Nassau-Usingen', color: '#b26b25'},
+
+  // 7.0.1: the union of Great Britain and Ireland in force on 1 January 1801; Hanover stays apart.
+  'reino-unido': {label: 'Reino Unido de Gran Bretaña e Irlanda', labelEn: 'United Kingdom of Great Britain and Ireland',
+    color: '#745B3D', kind: 'sovereign', territories: ['Reino Unido']},
 
   // France and the states under its protection.
   'imperio-frances': {label: 'Imperio francés', labelEn: 'French Empire', color: FR, kind: 'sovereign',
@@ -131,11 +136,21 @@ export const NAPOLEONIC_POLITIES = Object.freeze({
 
   // The north and the east.
   'gran-ducado-finlandia': {label: 'Gran Ducado de Finlandia', labelEn: 'Grand Duchy of Finland', color: '#7f9a63',
-    kind: 'dependency', overlord: 'rusia'},
+    kind: 'dependency', overlord: 'rusia',
+    territories: ['Gran Ducado de Finlandia']},
   'ocupacion-rusa-finlandia': {label: 'Finlandia bajo ocupación rusa', labelEn: 'Finland under Russian occupation',
     color: '#7f9a63', kind: 'disputed'},
   'reino-noruega': {label: 'Reino de Noruega', labelEn: 'Kingdom of Norway', color: '#a35d58', kind: 'sovereign',
     territories: ['Noruega']},
+  // 7.0.1: after Kiel, Iceland and the Faroes stay with the Danish crown: drawn as the Danish
+  // monarchy of 1800 but governed as Denmark, no longer as Norway.
+  'corona-danesa': {base: 'Aarhus', labelEn: 'Danish monarchy', color: '#9B514C', territories: ['Dinamarca']},
+  // 7.0.1: from 4 November 1814 Sweden and Norway share a king. Like the Danish monarchy
+  // before 1814, both kingdoms take one colour and one name; each keeps its own territory.
+  'union-suecia': {label: 'Reinos unidos de Suecia y Noruega', labelEn: 'United Kingdoms of Sweden and Norway',
+    color: '#4D7192', kind: 'sovereign', territories: ['Suecia']},
+  'union-noruega': {label: 'Reinos unidos de Suecia y Noruega', labelEn: 'United Kingdoms of Sweden and Norway',
+    color: '#4D7192', kind: 'sovereign', territories: ['Noruega']},
   'ocupacion-rusa-principados': {label: 'Moldavia y Valaquia bajo ocupación rusa',
     labelEn: 'Moldavia and Wallachia under Russian occupation', color: '#8dbfa9', kind: 'disputed'},
   'ocupacion-rusa-varsovia': {label: 'Ducado de Varsovia bajo ocupación rusa', labelEn: 'Duchy of Warsaw under Russian occupation',

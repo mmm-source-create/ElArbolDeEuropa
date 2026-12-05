@@ -23,8 +23,10 @@ import burgundianDataUrl from "../../../data/cartography/burgundian-locations.js
 import commonMapUrl from "../../generated/commonMapTimeline.json?url";
 import commonMapDaysUrl from "../../generated/commonMapDays.json?url";
 import {monthOnMap} from '../../cartography/commonMapDays.js';
-import {effectiveMonth, formatMonth} from '../../domain/time/atlasDate.js';
-import {civilRange} from '../../domain/time/dayModel.js';
+import {effectiveMonth, formatMonth, formatAtlasDate} from '../../domain/time/atlasDate.js';
+import {napoleonicCellHistory} from '../../cartography/napoleonic/napoleonicMap.js';
+import {DATE_EVENTS, UNDATED_REASONS} from '../../cartography/napoleonic/dates1815.js';
+import {civilRange, civilDay} from '../../domain/time/dayModel.js';
 import { loadTextAsset, loadJsonAsset, forgetTextAsset } from "../../utils/loadAsset.js";
 import { clampMapViewBox, clipMapToBounds, fittedMapViewBox, mapControlLimits, resizeMapViewBox, zoomMapViewBox } from "./mapViewport.js";
 import { pilotImperialFrameFor, pilotLocationContext, mapSourceReference } from "../../cartography/locationMapPilot.js";
@@ -158,6 +160,10 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
   const pilotContext = useMemo(() => selectedRegionId && Number.isInteger(anioGlobal)
     ? pilotLocationContext(pilotData, selectedRegionId, anioGlobal, seleccion?.id, monthDay) : [],
   [selectedRegionId, anioGlobal, pilotData, seleccion?.id, monthDay]);
+  // 7.0.1: every dated change of the selected cell in 1801–1815.
+  const cellHistory = useMemo(() => selectedRegionId && pilotData && anioGlobal >= 1789 && anioGlobal <= 1815
+    ? napoleonicCellHistory(pilotData, selectedRegionId) : [], [selectedRegionId, pilotData, anioGlobal]);
+  const shownDay = month ? civilRange(month).last : Number.isInteger(anioGlobal) ? civilRange(String(anioGlobal)).last : null;
   const activeGroups = seleccion && Number.isFinite(anioGlobal)
     ? agrupacionesPoliticasEnMapa(seleccion, anioGlobal) : [];
   const hasImperialOffice = Boolean(seleccion && Number.isFinite(anioGlobal)
@@ -610,6 +616,22 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
           {entry.source && <a href={entry.source} target="_blank" rel="noreferrer">{tr('Fuente histórica de la capa','Historical layer source')}</a>}
           {entry.correction && <><p>{note(entry.correction.reason)}</p><a href={entry.correction.source} target="_blank" rel="noreferrer">{tr('Fuente de la corrección','Correction source')}</a>{entry.correction.supportingSources?.map(mapSourceReference).map(source => <a key={source.url} href={source.url} target="_blank" rel="noreferrer">{term(source.title || source.label || tr('Fuente complementaria','Supporting source'))}</a>)}</>}
         </li>)}</ul> : inspectedRegion?.entries.length ? null : <p>{tr('Esta región no está atribuida a una jurisdicción revisada para este año. No se infiere por ello quién la gobernaba.','This region has no reviewed jurisdictional attribution for this year. No inference is made about who governed it.')}</p>}
+          {cellHistory.length > 0 && <details className="mapa-cell-history" open={cellHistory.length <= 3}>
+            <summary>{tr(`Cambios de esta región, 1801–1815 (${cellHistory.length})`,`Changes of this region, 1801–1815 (${cellHistory.length})`)}</summary>
+            <p>{tr('Cada cambio con el día desde el que se dibuja, el suceso que lo fecha y su fuente. Sin traspaso, la región conserva su situación de 1800.','Each change with the day from which it is drawn, the event that dates it and its source. Without a transfer, the region keeps its situation of 1800.')}</p>
+            <ol>{cellHistory.map((item, i) => {
+              // In force: the last change drawn on or before the date shown, unless it has ended.
+              const later = cellHistory.slice(i + 1).some(other => shownDay !== null && civilDay(other.start) <= shownDay);
+              const active = shownDay !== null && !later && civilDay(item.start) <= shownDay && (!item.until || shownDay <= civilDay(item.until));
+              return <li key={item.transferId} aria-current={active ? 'true' : undefined}>
+                <small>{item.precision === 'ano' ? `${item.on} · ${tr('fecha no precisa','date not precise')}` : formatAtlasDate(item.on, locale)}{item.event ? ` · ${DATE_EVENTS[item.event][en ? 1 : 0]}` : ''}{item.until ? ` · ${tr('hasta','until')} ${formatAtlasDate(item.until, locale)}` : ''}</small>
+                <strong>{en ? (item.labelEn || term(item.label)) : item.label}</strong>
+                <p>{en ? item.noteEn : item.note}</p>
+                {item.reason && <p className="mapa-cell-history-reason">{UNDATED_REASONS[item.reason][en ? 1 : 0]}</p>}
+                {item.sources.map(source => <a key={source.url + '|' + (source.locator || '')} href={source.url} target="_blank" rel="noreferrer">{term(source.title)}{source.locator ? ` · ${en ? (source.locatorEn || source.locator) : source.locator}` : ''}</a>)}
+              </li>;
+            })}</ol>
+          </details>}
         </>}
       </aside>}
     </div>

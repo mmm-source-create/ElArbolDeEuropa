@@ -1,11 +1,11 @@
 // 7.0.0 · The date bar of Europa and the «Cambios en este mes» list.
 // Up to 1788 the bar moves by years; from January 1789 to December 1815 by
 // months (V7 proposal, §3–4). A month shows the situation on its last day.
-import {useMemo} from 'react';
-import {ChevronLeft, ChevronRight, SkipForward} from 'lucide-react';
+import {useEffect, useMemo, useRef, useState} from 'react';
+import {ChevronLeft, ChevronRight, Pause, Play, SkipForward} from 'lucide-react';
 import {MONTHLY_FROM, MONTHLY_THROUGH, isMonthlyYear, effectiveMonth, stepAtlasDate, formatMonth, formatAtlasDate} from '../../domain/time/atlasDate.js';
 import {civilDate, civilRange, mandatosAlFinalDelMes} from '../../domain/time/dayModel.js';
-import {atlasChangeIndex, nextAtlasChange, changesInMonth} from '../../cartography/atlasChanges.js';
+import {atlasChangeIndex, nextAtlasChange, changesInMonth, monthsWithChanges, playerStep} from '../../cartography/atlasChanges.js';
 import {NAPOLEONIC_TRANSFERS} from '../../cartography/napoleonic/transfers1815.js';
 import {TRANSFER_DATES, UNDATED_REASONS, undatedReason} from '../../cartography/napoleonic/dates1815.js';
 import {PERSONAS} from '../../data/personas.js';
@@ -24,12 +24,40 @@ function describeChange(change, locale) {
     : `${en ? 'Ends' : 'Termina'}: ${change.persona.nombre} · ${place}`;
 }
 
+// 7.0.1 · The player: one step every `ms` milliseconds.
+const SPEEDS = [{id: 'lenta', ms: 2200, es: 'Lenta', en: 'Slow'}, {id: 'normal', ms: 1200, es: 'Normal', en: 'Normal'},
+  {id: 'rapida', ms: 500, es: 'Rápida', en: 'Fast'}];
+
 export function EuropeDateBar({year, month, onDateChange, locale = 'es'}) {
   const en = locale === 'en', tr = (es, english) => en ? english : es;
   const current = effectiveMonth(year, month);
-  const go = next => onDateChange(next);
+  const [playing, setPlaying] = useState(false);
+  const [speed, setSpeed] = useState('normal');
+  const [mode, setMode] = useState('meses');
+  const latest = useRef({year, month: current});
+  latest.current = {year, month: current};
+  // Any manual move stops the player.
+  const go = next => { setPlaying(false); onDateChange(next); };
   const step = (delta, unit = 'month') => go(stepAtlasDate({year, month: current}, delta, {unit, min: TL_MIN, max: TL_MAX}));
   const index = useMemo(() => atlasChangeIndex(PERSONAS), []);
+  const changed = monthsWithChanges(index);
+  const ms = SPEEDS.find(option => option.id === speed).ms;
+  useEffect(() => {
+    if (!playing) return undefined;
+    const timer = setTimeout(() => {
+      const next = playerStep(latest.current, mode, index, {min: TL_MIN});
+      if (!next) { setPlaying(false); return; }
+      onDateChange(next);
+    }, ms);
+    return () => clearTimeout(timer);
+  }, [playing, year, month, mode, ms, index, onDateChange]);
+  const atEnd = !playerStep({year, month: current}, mode, index, {min: TL_MIN});
+  const togglePlay = () => {
+    if (playing) { setPlaying(false); return; }
+    // From the last date, the player starts again in January 1789.
+    if (atEnd) onDateChange({year: MONTHLY_FROM, month: `${MONTHLY_FROM}-01`});
+    setPlaying(true);
+  };
   const next = nextAtlasChange(index, current ? civilRange(current).last : civilRange(String(year)).last);
   const goNext = () => go({year: next.year, month: isMonthlyYear(next.year) ? next.date.slice(0, 7) : null});
   const onKeyDown = event => {
@@ -51,14 +79,30 @@ export function EuropeDateBar({year, month, onDateChange, locale = 'es'}) {
         <small>{current ? tr('Situación al final del mes','Situation at the end of the month') : year < MONTHLY_FROM ? tr('Por años hasta 1788 · por meses de 1789 a 1815','By year until 1788 · by month from 1789 to 1815') : tr('Por años','By year')}</small>
       </div>
       <button type="button" onClick={() => step(1)} aria-label={current ? tr('Mes siguiente','Next month') : tr('Año siguiente','Next year')}><ChevronRight size={16} aria-hidden="true"/></button>
+      <div className="europe-datebar-player" role="group" aria-label={tr('Reproductor','Player')}>
+        <button type="button" onClick={togglePlay} aria-pressed={playing}
+          aria-label={playing ? tr('Pausar','Pause') : atEnd ? tr('Reproducir desde enero de 1789','Play from January 1789') : tr('Reproducir','Play')}>
+          {playing ? <Pause size={15} aria-hidden="true"/> : <Play size={15} aria-hidden="true"/>}
+          <span>{playing ? tr('Pausa','Pause') : tr('Reproducir','Play')}</span>
+        </button>
+        <select value={mode} onChange={event => setMode(event.target.value)} aria-label={tr('Avance del reproductor','Player step')}>
+            <option value="meses">{tr('Mes a mes','Month by month')}</option>
+            <option value="cambios">{tr('Solo meses con cambios','Only months with changes')}</option>
+        </select>
+        <select value={speed} onChange={event => setSpeed(event.target.value)} aria-label={tr('Velocidad del reproductor','Player speed')}>
+            {SPEEDS.map(option => <option key={option.id} value={option.id}>{en ? option.en : option.es}</option>)}
+        </select>
+      </div>
       {next && <button type="button" className="europe-datebar-next" onClick={goNext} title={nextText}>
         <SkipForward size={14} aria-hidden="true"/><span>{tr('Siguiente cambio','Next change')}</span><small>{nextText}</small>
       </button>}
     </div>
-    {current && <div className="europe-datebar-months" role="group" aria-label={tr(`Meses de ${year}`,`Months of ${year}`)}>
+    {current && <div className="europe-datebar-months" role="group" aria-label={tr(`Meses de ${year}. El punto marca los meses con cambios fechados.`,`Months of ${year}. The dot marks months with dated changes.`)}>
       {SHORT[en ? 'en' : 'es'].map((name, i) => {
         const value = `${year}-${String(i + 1).padStart(2, '0')}`;
-        return <button key={value} type="button" aria-pressed={value === current} aria-label={formatMonth(value, locale)} onClick={() => go({year, month: value})}>{name}</button>;
+        const has = changed.has(value);
+        return <button key={value} type="button" aria-pressed={value === current} data-changes={has || undefined}
+          aria-label={`${formatMonth(value, locale)}${has ? tr(' · con cambios',' · with changes') : ''}`} onClick={() => go({year, month: value})}>{name}</button>;
       })}
     </div>}
   </section>;

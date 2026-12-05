@@ -26,6 +26,8 @@ const S = {
   golestan: {title: 'Elton L. Daniel · Encyclopaedia Iranica, Golestān Treaty', url: 'https://www.iranicaonline.org/articles/golestan-treaty/'},
   finland: {title: 'Store norske leksikon · Finlands historie', url: 'https://snl.no/Finlands_historie'},
   kiel: {title: 'Store norske leksikon · Kielfreden', url: 'https://snl.no/Kielfreden'},
+  george3: {title: 'Archontology · George III', url: 'https://archontology.org/nations/uk/king_grbritain/george3.php'},
+  norwaySweden: {title: 'Archontology · Norway: Heads of State 1814–1905', url: 'https://archontology.org/nations/norway/00_1814_1905_s.php'},
   dubrovnik: {title: 'Hrvatska enciklopedija · Dubrovačka Republika', url: 'https://enciklopedija.hr/clanak/dubrovacka-republika'},
   sued1808: {title: 'IEG-Maps · Karte 410, «Südeuropa 1808»', url: 'https://www.ieg-maps.uni-mainz.de/mapsp/mappEu808_Sued.htm'},
 };
@@ -42,6 +44,8 @@ export const DATE_EVENTS = Object.freeze({
   conquista: ['comienzo de la conquista', 'start of the conquest'],
   proclamacion: ['proclamación', 'proclamation'],
   dieta: ['dieta que reconoce al nuevo soberano', 'diet acknowledging the new sovereign'],
+  union: ['entrada en vigor de la unión', 'entry into force of the union'],
+  eleccion: ['elección del rey por la asamblea del reino', 'election of the king by the assembly of the kingdom'],
 });
 
 const d = (on, event, source, locator, locatorEn = locator) => ({on, event, source: {...source, locator, locatorEn}});
@@ -55,6 +59,7 @@ const VIENNA = d('1815-06-09', 'firma', S.wien1815, 'fecha del Acta final, 9 de 
 const GOLESTAN = d('1813-10-24', 'firma', S.golestan, '29 Šawwāl 1228/24 de octubre de 1813', '29 Šawwāl 1228/24 October 1813');
 
 export const TRANSFER_DATES = Object.freeze({
+  'reino-unido-1801': d('1801-01-01', 'union', S.george3, 'rey del Reino Unido de Gran Bretaña e Irlanda desde el 1 ene. 1801', 'King of the United Kingdom of Great Britain and Ireland from 1 Jan 1801'),
   'egipto-1801': d('1801-08-31', 'capitulacion', S.amiens, '31 de agosto de 1801: Menou se rinde en Alejandría', '31 August 1801: Menou surrenders at Alexandria'),
   'kartli-kajetia-1801': d('1801-01', 'proclamacion', S.georgia, 'incorporación proclamada en enero de 1801', 'incorporation proclaimed in January 1801'),
   'mantua-1801': LUNEVILLE,
@@ -83,6 +88,9 @@ export const TRANSFER_DATES = Object.freeze({
   'cataluna-1812': d('1812-01-26', 'anexion', S.departements, 'décret du 26 janvier 1812'),
   ...Object.fromEntries(['golestan', 'golestan-abjasia', 'golestan-daguestan'].map(name => [`${name}-1813`, GOLESTAN])),
   'noruega-1814': d('1814-01-14', 'firma', S.kiel, 'paz de Kiel, 14 de enero de 1814', 'Peace of Kiel, 14 January 1814'),
+  'islandia-1814': d('1814-01-14', 'firma', S.kiel, 'paz de Kiel, 14 de enero de 1814', 'Peace of Kiel, 14 January 1814'),
+  ...Object.fromEntries(['union-noruega', 'union-suecia'].map(name => [`${name}-1814`, d('1814-11-04', 'eleccion', S.norwaySweden,
+    'Carlos XIII, elegido rey de Noruega por el Storting el 4 de noviembre de 1814', 'Charles XIII, elected King of Norway by the Storting on 4 November 1814')])),
   ...Object.fromEntries(['francia', 'belgica', 'rin', 'rin-sur', 'cerdena'].map(name => [`${name}-1814`, PARIS])),
   ...Object.fromEntries(['polonia', 'posen', 'cracovia', 'tarnopol', 'sajonia', 'sajonia-prusia', 'rin-prusia', 'hannover', 'nassau',
     'fulda', 'paises-bajos', 'st-vith', 'suiza', 'valtellina', 'genova', 'napoles', 'benevento', 'elba'].map(name => [`${name}-1815`, VIENNA])),
