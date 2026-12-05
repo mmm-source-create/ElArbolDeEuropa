@@ -103,8 +103,8 @@ test('6.9.0: seven new portraits with artwork credits in both languages', () => 
 
 test('6.9.0: the 1789–1815 audit stays strict with the new rulers', () => {
   const report = napoleonicPrecision();
-  assert.equal(report.total, 349);
-  assert.equal(report.dia, 278);
+  assert.equal(report.total, 352); // 7.0.1: Schleswig, Holstein and Finland.
+  assert.equal(report.dia, 281);
   assert.equal(report.mes, 5);
   assert.equal(report.ano, 66);
   assert.deepEqual(report.unexplained, []);

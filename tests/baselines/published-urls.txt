@@ -5128,6 +5128,7 @@
 /en/territory/goppingen-imperial-estate
 /en/territory/gorizia
 /en/territory/granada
+/en/territory/grand-duchy-of-finland
 /en/territory/grand-duchy-of-wurzburg
 /en/territory/gravina
 /en/territory/great-britain
@@ -10835,6 +10836,7 @@
 /es/territorio/goppingen-patrimonio-imperial
 /es/territorio/gorizia
 /es/territorio/gran-bretana
+/es/territorio/gran-ducado-de-finlandia
 /es/territorio/gran-ducado-de-wurzburg
 /es/territorio/gran-horda
 /es/territorio/granada

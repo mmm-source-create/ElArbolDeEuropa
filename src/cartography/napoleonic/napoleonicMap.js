@@ -119,7 +119,8 @@ export function napoleonicBase(data) {
       if (!cell) throw new Error(`1801–1815 polity ${id}: base cell ${entry.base} is not on the 1800 map`);
       const territories = new Set();
       for (const other of cells.values()) if (other.label === cell.label) other.territories.forEach(name => territories.add(name));
-      states.set(id, {label: cell.label, layers: cell.layers, territories: [...territories]});
+      // 7.0.1: a polity may keep the drawing of its base cell but govern fewer territories.
+      states.set(id, {label: cell.label, layers: cell.layers, territories: entry.territories || [...territories]});
     }
     for (const transfer of NAPOLEONIC_TRANSFERS) for (const id of [...(transfer.select.ids || []), ...(transfer.except || [])])
       if (!cells.has(id)) throw new Error(`1801–1815 transfer ${transfer.id}: cell ${id} is not on the 1800 map`);
@@ -221,12 +222,19 @@ export function napoleonicCellsForTerritory(data, territory, year, day = null) {
     const add = (name, id) => { if (!index.has(name)) index.set(name, []); index.get(name).push(id); };
     for (const [id, cell] of base.cells) {
       const owner = base.ownerOnDay(id, on);
-      const names = owner ? territoriesOf(base, owner.polity) : [...cell.territories];
+      // 7.0.1: a 1800 cell without territories is governed as the state of its label.
+      const names = owner ? territoriesOf(base, owner.polity)
+        : cell.territories.size ? [...cell.territories] : labelTerritories(base, cell.label);
       for (const name of new Set(names)) add(name, id);
     }
     base.years.set(key, index);
   }
   return [...(base.years.get(key).get(territory) || [])];
+}
+
+function labelTerritories(base, label) {
+  for (const [id, state] of base.states) if (state.label === label && polity(id).territories) return state.territories;
+  return [];
 }
 
 // Evidence of each cell for the inspector: the transfer that placed it, or
@@ -301,4 +309,24 @@ export function napoleonicImpreciseWindows(data) {
     windows.get(key)[3].push(id);
   }
   return [...windows.values()].sort((a, b) => a[0] - b[0] || a[2].localeCompare(b[2]));
+}
+
+// 7.0.1 · Every change of one cell in 1801–1815, in order: the day it is drawn
+// from, how precisely that day is known, the event, the new polity and the
+// transfer's note and sources. Used by the inspector's «Historia de esta región».
+export function napoleonicCellHistory(data, id) {
+  const base = napoleonicBase(data);
+  if (!base?.cells.has(id)) return [];
+  return (base.history.get(id) || []).map(entry => {
+    const date = TRANSFER_DATES[entry.transfer.id] || null;
+    const entity = polity(entry.polity);
+    return {
+      transferId: entry.transfer.id, polityId: entry.polity, start: civilDate(entry.start),
+      until: entry.through ? civilDate(entry.end) : null,
+      on: date ? date.on : String(entry.from), precision: date ? (date.on.length === 10 ? 'dia' : 'mes') : 'ano',
+      event: date?.event || null, reason: date ? null : undatedReason(entry.transfer.id),
+      label: labelOf(base, entry.polity), labelEn: entity.labelEn || null,
+      note: entry.transfer.note, noteEn: entry.transfer.noteEn, sources: sourcesOf(entry.transfer),
+    };
+  });
 }

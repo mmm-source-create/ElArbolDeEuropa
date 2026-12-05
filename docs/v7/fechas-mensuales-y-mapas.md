@@ -172,7 +172,16 @@ periodo.**
    - Pendiente después de la V7: la cronología, los protagonistas y la ficha biográfica siguen siendo anuales
      (`europaEnAnio` y `mandatoEn` no reciben todavía un día), y la auditoría que exija que desaparezcan los
      límites y traspasos solo anuales de 1789–1815.
-5. **Endurecer la auditoría.** Hecho en la 6.7.0: `audit:napoleonic-dates` forma parte de `audit:build` y falla
+5. **Después de la 7.0.1: tres recomendaciones.**
+   - Añadir los gobernantes que aún faltan en el mapa (Carlos de Baden desde 1811, Federico Guillermo de
+     Brunswick desde 1813, Napoleón Luis en Berg) y una auditoría que falle si una celda con autoridad en
+     1789–1815 no tiene gobernante ni motivo.
+   - Fechar los 80 traspasos y 66 límites solo anuales, empezando por los que rayan áreas grandes (Venecia y
+     Presburgo en 1806, Berg, Westfalia), y completar la Pomerania sueca entre Kiel y Viena, Portugal en
+     1807–1808 y Serbia.
+   - Llevar el mes a la cronología, los protagonistas y la ficha (`europaEnAnio` y `mandatoEn` por día), para
+     que el reproductor muestre también los sucesos de cada mes.
+6. **Endurecer la auditoría.** Hecho en la 6.7.0: `audit:napoleonic-dates` forma parte de `audit:build` y falla
    si un límite solo anual de 1789–1815 no tiene motivo documentado, o si un motivo ya no corresponde a ningún
    límite pendiente.
 
@@ -190,6 +199,7 @@ La V7 se publica por partes. Cada entrega deja la web estable y, además, sigue 
 | **6.10.0** (hecha) | El Atlas llega al 31 de diciembre de 1815: 154 traspasos fechados con su fuente, de Lunéville al Acta final de Viena, sobre las 7.647 celdas del mapa de 1800. `COMMON_MAP_RANGE` y el mapa llegan a 1815. |
 | **6.11.0** (hecha) | 71 traspasos de 1801–1815 fechados al día y 4 al mes, con su fuente; los demás, con su motivo. El mapa común de 1789–1815 por puntos de cambio (58), idéntico al anual cada 31 de diciembre. |
 | **7.0.0** (hecha) | Barra de fecha con paso mensual desde 1789, «Cambios en este mes», URL con `fecha` y botón «siguiente cambio». El mapa, el inspector y «Quién gobierna» muestran el final del mes; lo solo anual, como «fecha no precisa». |
+| **7.0.1** (hecha) | Gobernantes que faltaban en el mapa (Federico VI en Schleswig y Holstein, Islandia y Feroe tras Kiel, Reino Unido desde 1801, Napoleón primer cónsul, Alejandro I en Finlandia); Suecia y Noruega con un solo color desde el 4 de noviembre de 1814; reproductor de meses; historial de cada región en el inspector; [documento generado de autoridades y traspasos](mapas-1801-1815.md). |
 
 ### Lo que añade la 6.6.0
 

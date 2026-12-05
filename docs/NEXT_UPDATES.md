@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[7.0.1](releases/7.0.1.md) revisa los mapas de 1801–1815: gobernantes que faltaban (Dinamarca, Islandia, Reino Unido, Finlandia), Suecia y Noruega con un solo color desde 1814, reproductor de meses e historial de cada región en el inspector. Siguiente: los gobernantes que aún faltan (Baden, Brunswick, Berg) con una auditoría de huecos, fechar lo solo anual y llevar el mes a la cronología.
+
 [7.0.0](releases/7.0.0.md) completa la V7: barra de fecha con paso mensual de 1789 a 1815, mapa y gobiernos al final de cada mes, «Cambios en este mes», «Siguiente cambio» y `fecha` en la URL. Siguiente: fechar al mes los 66 límites de gobierno y los 80 traspasos que solo tienen año, y llevar el mes a la cronología, los protagonistas y la ficha.
 
 [6.11.0](releases/6.11.0.md) es la sexta entrega de la V7: 71 traspasos fechados al día y 4 al mes, y el mapa común de 1789–1815 por puntos de cambio. Siguiente: 7.0.0, la barra de fecha con paso mensual.
@@ -21,6 +23,8 @@
 [6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy.
 
 [6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
+
+Release 7.0.1 reviews the maps of 1801–1815: missing rulers (Denmark, Iceland, United Kingdom, Finland), Sweden and Norway in one colour from 1814, a month player and each region’s history in the inspector. Next: the rulers still missing (Baden, Brunswick, Berg) with a gap audit, dating what has only a year, and bringing the month to the chronology.
 
 Release 7.0.0 completes V7: a date bar with monthly steps from 1789 to 1815, the map and governments at the end of each month, “Changes this month”, “Next change” and `fecha` in the URL. Next: date to the month the 66 government bounds and 80 transfers known only by their year, and bring the month to the chronology, the people and the profile.
 

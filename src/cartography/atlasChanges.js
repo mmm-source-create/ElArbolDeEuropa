@@ -7,6 +7,7 @@ import {boundDays, cambiosEnMes, civilDate, civilDay, civilRange} from '../domai
 import {gobiernosDe} from '../domain/genealogy/personAccessors.js';
 import {NAPOLEONIC_TRANSFERS} from './napoleonic/transfers1815.js';
 import {TRANSFER_DATES, DATE_EVENTS} from './napoleonic/dates1815.js';
+import {MONTHLY_THROUGH, isMonthlyYear, parseMonth, effectiveMonth, stepAtlasDate} from '../domain/time/atlasDate.js';
 
 const transferDay = on => on.length === 10 ? civilDay(on) : civilRange(on).last;
 
@@ -63,4 +64,34 @@ export function nextAtlasChange(index, afterDay) {
   // A change known to the month is named by its month, not by an invented day.
   const date = first.precision === 'mes' ? civilDate(day).slice(0, 7) : civilDate(day);
   return {day, date, year: Number(date.slice(0, 4)), changes: same};
+}
+
+// 7.0.1 · The months of 1789–1815 with at least one recorded change (YYYY-MM).
+const monthsCache = new WeakMap();
+export function monthsWithChanges(index) {
+  if (!monthsCache.has(index)) {
+    const months = new Set();
+    for (const entry of index) {
+      const month = civilDate(entry.day).slice(0, 7);
+      if (parseMonth(month)) months.add(month);
+    }
+    monthsCache.set(index, months);
+  }
+  return monthsCache.get(index);
+}
+
+// 7.0.1 · One step of the date player. `mode` 'meses' moves one month (one year
+// before 1789); 'cambios' jumps to the month of the next recorded change. Returns
+// null when there is nothing further to show: after December 1815.
+export function playerStep({year, month}, mode, index, {min, max} = {}) {
+  const current = effectiveMonth(year, month);
+  if (mode === 'cambios') {
+    const after = current ? civilRange(current).last : civilRange(String(year)).last;
+    const next = nextAtlasChange(index, after);
+    if (!next || next.year > MONTHLY_THROUGH) return null;
+    return {year: next.year, month: isMonthlyYear(next.year) ? next.date.slice(0, 7) : null};
+  }
+  if (current === `${MONTHLY_THROUGH}-12`) return null;
+  const next = stepAtlasDate({year, month: current}, 1, {min, max: MONTHLY_THROUGH});
+  return next.year === year && next.month === current ? null : next;
 }

@@ -6,6 +6,7 @@ import {BALKANS_FULL_TERRITORIES} from '../cartography/regions/balkansFullTerrit
 import {IBERIA_ITALY_TERRITORIES} from '../cartography/regions/iberiaItalyTerritories.js';
 import {TERRITORIES_680,RANKS_680} from '../evidence/governments680.js';
 import {TERRITORIES_690,RANKS_690} from '../evidence/governments690.js';
+import {TERRITORIES_701} from '../evidence/governments701.js';
 const TERRITORIOS_BASE = Object.freeze({
   ...GERMAN_SWISS_TERRITORIES,
   ...GERMANY_COMPLETION_TERRITORIES,
@@ -1693,6 +1694,7 @@ const TERRITORIOS_BASE = Object.freeze({
   ...Object.fromEntries(Object.entries(TERRITORIES_680).map(([name,{en,slug,notaEn,...t}])=>[name,t])),
   // 6.9.0: Etruria, Warsaw, Elba, Salzburg and Würzburg.
   ...Object.fromEntries(Object.entries(TERRITORIES_690).map(([name,{en,slug,notaEn,...t}])=>[name,t])),
+  ...Object.fromEntries(Object.entries(TERRITORIES_701).map(([name,{en,slug,notaEn,...t}])=>[name,t])),
 });
 // 6.8.0: each territory keeps its own record; only the stages change.
 const RANKED_680=Object.fromEntries(Object.entries(RANKS_680).map(([name,etapas])=>[name,Object.freeze({...TERRITORIOS_BASE[name],etapas})]));

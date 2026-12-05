@@ -3449,3 +3449,13 @@ body.atlas-work-mode-active {
 .atlas-filter-explanation{font-size:var(--fs-xs, 11px);line-height:1.6;color:var(--muted,#a9a195)}.atlas-filter-heading{font-size:var(--fs-2xs, 10px);text-transform:uppercase;letter-spacing:.08em;margin:18px 0 9px}.atlas-filter-mode{display:grid;gap:6px;font-size:var(--fs-xs, 11px)}.atlas-filter-mode select{max-width:100%;background:var(--eade-paper-soft);color:inherit;border:1px solid var(--eade-border);padding:8px;border-radius:var(--r-sm, 6px)}
 .mapa-authority-apanage,.mapa-authority-vassal,.mapa-authority-fief{border:1px dashed var(--eade-border);}
 .mapa-key-apanage{background:repeating-linear-gradient(90deg,rgba(27,23,18,.4) 0 1px,transparent 1px 5px),#5B84B1;}
+/* 7.0.1 · Changes of the selected region in 1801–1815. */
+.mapa-cell-history{margin-top:10px;padding-top:8px;border-top:1px solid var(--eade-border)}
+.mapa-cell-history summary{cursor:pointer;font-weight:600}
+.mapa-cell-history>p{margin:6px 0;font-size:var(--fs-xs, 11px);color:var(--eade-muted)}
+.mapa-cell-history ol{margin:0;padding-left:18px}
+.mapa-cell-history li{margin:6px 0}
+.mapa-cell-history li[aria-current="true"]{list-style-type:disc;color:var(--eade-ink)}
+.mapa-cell-history li[aria-current="true"] strong::after{content:" ●";color:var(--eade-wine)}
+.mapa-cell-history li small,.mapa-cell-history-reason{display:block;color:var(--eade-muted)}
+.mapa-cell-history li a{display:block;font-size:var(--fs-xs, 11px)}
