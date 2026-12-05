@@ -20,6 +20,8 @@ export function sanitizeSession(value, nested = false) {
   out.query ||= '';
   out.zoom = finite(value.zoom, 0.8, 0.4, 1.4);
   out.anioGlobal = finite(value.anioGlobal, null, 0, 3000);
+  // 7.0.0: the month shown by Europa in 1789–1815, only with its own year.
+  out.fechaMes = typeof value.fechaMes === 'string' && /^\d{4}-(0[1-9]|1[0-2])$/.test(value.fechaMes) && Number(value.fechaMes.slice(0, 4)) === out.anioGlobal ? value.fechaMes : null;
   out.timelineScaleIndex = Math.floor(finite(value.timelineScaleIndex, 1, 0, 10));
   out.historiaPasoIndex = Math.floor(finite(value.historiaPasoIndex, 0, 0, 1000));
   out.currentSearchIndex = Math.floor(finite(value.currentSearchIndex, 0, -1, 3000));

@@ -318,9 +318,10 @@ export function reviewedAuthorityConditions(data, territory, year, personId = nu
 // Prefer a dated, named jurisdiction when the research layer has one. For
 // territories not yet migrated, transform their legacy region IDs through
 // the audited geometry crosswalk; unmappable/ambiguous regions stay unpainted.
-export function mapLocationsForGovernment(data, government, year, personId = null, legacyIds = []) {
+// 7.0.0: `day` (a civil day of the year) gives the cells of 1801–1815 on that day.
+export function mapLocationsForGovernment(data, government, year, personId = null, legacyIds = [], day = null) {
   if (!data || !government?.territorio || !Number.isInteger(year)) return [];
-  if (isNapoleonicYear(year)) return napoleonicCellsForTerritory(data, government.territorio, year);
+  if (isNapoleonicYear(year)) return napoleonicCellsForTerritory(data, government.territorio, year, day);
   if(government.territorio==='Austria'&&government.ambito?.includes('Austria Interior'))
     return [...new Set([...pilotLocationsFor(data,'Austria Interior',year,personId),
       ...(year>=1619?pilotLocationsFor(data,'Austria',year,personId):[])])];
@@ -372,8 +373,8 @@ export function pilotBurgundianGovernmentsFor(data, personId, year) {
   });
 }
 
-export function pilotLocationContext(data, id, year, personId = null) {
-  if (data && id && isNapoleonicYear(year)) return napoleonicScopesFor(data, [id], year).map(scope => ({
+export function pilotLocationContext(data, id, year, personId = null, day = null) {
+  if (data && id && isNapoleonicYear(year)) return napoleonicScopesFor(data, [id], year, day).map(scope => ({
     name: 'Atlas 1801–1815', layerName: 'Atlas 1801–1815', corridor: 'Atlas 1801–1815', note: scope.note,
     source: scope.sources[0]?.url || null, sources: scope.sources, activeReason: scope.sources[0]?.locator || null, correction: null}));
   if (!data || !id || !Number.isInteger(year) || year < data.from || year > data.through) return [];

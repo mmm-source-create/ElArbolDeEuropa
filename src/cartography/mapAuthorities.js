@@ -33,7 +33,7 @@ function claimsFor(person) {
 
 // Painting, inspection and continuity audits consume these same dated entries.
 // A title can be inspected without acquiring a territorial fill.
-export function mapAuthoritiesForPerson(person, year, mapData = null, {includeClaims = false, includeDependencies = false} = {}) {
+export function mapAuthoritiesForPerson(person, year, mapData = null, {includeClaims = false, includeDependencies = false, day = null} = {}) {
   if (!person || !Number.isInteger(year)) return [];
   const claims = claimsFor(person);
   const entries = [];
@@ -43,7 +43,7 @@ export function mapAuthoritiesForPerson(person, year, mapData = null, {includeCl
     if (!effective && !includeClaims) continue;
     const legacyIds = idsDeGobiernoEnAño(government, year, person.id);
     let ids = mapData
-      ? mapLocationsForGovernment(mapData, government, year, person.id, legacyIds) : legacyIds;
+      ? mapLocationsForGovernment(mapData, government, year, person.id, legacyIds, day) : legacyIds;
     if (mapData && !effective && !ids.length) {
       // A title's geographic reference is visible only in the claims section.
       const names=chronologyReferenceJurisdictionsFor(government.territorio);

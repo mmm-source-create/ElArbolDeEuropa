@@ -1,6 +1,7 @@
 import {formatHistoricalDate, calendarLabel} from '../../domain/time/historicalDates.js';
 import {papalSuccessionPaths, papalVacancyMarkers} from '../../domain/genealogy/papalSuccession.js';
 import {useEuropeYearUrl} from './useEuropeYearUrl.js';
+import {parseMonth, monthYear} from '../../domain/time/atlasDate.js';
 import {atlasFilterOptions,personMatchesTerritory} from '../../domain/filters/atlasFilters.js';
 import {buildTimelineRows} from './timelineLayout.js';
 import {translatedEquivalent} from '../english/routes.js';
@@ -102,11 +103,26 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
   const [focoAlcance, setFocoAlcance] = useState(savedSession?.focoAlcance ?? "cercana");
   const [anioGlobal, setAnioGlobal] = useState(() => {
     if (savedSession?.anioGlobal != null) return savedSession.anioGlobal;
-    const value = new URLSearchParams(window.location.search).get('anio');
+    const params = new URLSearchParams(window.location.search);
+    // 7.0.0: a link with only `fecha` opens the year of that month.
+    const value = params.get('anio') || parseMonth(params.get('fecha'))?.slice(0, 4);
     const year = value ? Number(value) : null;
     return Number.isInteger(year) && year >= 0 && year <= 3000 ? year : (initialPanel === "europa" || new URLSearchParams(window.location.search).get("escena") === "europa" ? 1500 : null);
   });
   const [anioInput, setAnioInput] = useState(anioGlobal != null ? String(anioGlobal) : "");
+  // 7.0.0: the month of 1789–1815 shown by Europa (YYYY-MM); null shows December.
+  const [fechaMes, setFechaMes] = useState(() => {
+    const month = savedSession?.anioGlobal != null ? parseMonth(savedSession.fechaMes) : parseMonth(new URLSearchParams(window.location.search).get('fecha'));
+    return month && monthYear(month) === anioGlobal ? month : null;
+  });
+  // A month belongs to its year: choosing another year forgets it.
+  useEffect(() => { if (fechaMes && monthYear(fechaMes) !== anioGlobal) setFechaMes(null); }, [anioGlobal, fechaMes]);
+  const cambiarFechaAtlas = useCallback(({year, month}) => {
+    setReproduciendoHistoria(false);
+    setAnioGlobal(year);
+    setAnioInput(String(year));
+    setFechaMes(month && monthYear(month) === year ? month : null);
+  }, []);
   const [reproduciendoHistoria, setReproduciendoHistoria] = useState(false);
 
   const [shareStatus, mostrarEstadoCompartir] = useShareStatus();
@@ -591,7 +607,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     ...savedSession, ready, atlasIds, query, territorios, territorialFilterMode, dinastias, titulos, siglos, relaciones, collapsedIds,
     dinastiasExpandidas, territoriosExpandidos, selectedId: seleccion?.id || null,
     currentSearchIndex, zoom, mode, connectionIds, connectionCriterion, focoId, focoAlcance,
-    anioGlobal, atlasScene, vistasActivas, panelesVisibles, personHistory, timelineScaleIndex, timelineMode, europeView, papalCompact,
+    anioGlobal, fechaMes, atlasScene, vistasActivas, panelesVisibles, personHistory, timelineScaleIndex, timelineMode, europeView, papalCompact,
     eventoSeleccionadoId, soloFavoritos, soloDocumentados, historiaActivaId, historiaPasoIndex, storyReturn, historiaSnapshot: historiaSnapshotRef.current,
   }, scrollRef, tlScrollRef, () => {
     const top = tlScrollRef.current && timelineListRef.current ? tlScrollRef.current.scrollTop - timelineListRef.current.offsetTop : null;
@@ -875,7 +891,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
         setMode(restored.mode); setConnectionIds(restored.connectionIds); setConnectionCriterion(restored.connectionCriterion);
         setFocoId(restored.focoId); setFocoAlcance(restored.focoAlcance);
         setCollapsedIds(restored.collapsedIds); setDinastiasExpandidas(restored.dinastiasExpandidas); setTerritoriosExpandidos(restored.territoriosExpandidos);
-        setAtlasScene(restored.atlasScene); setAnioGlobal(restored.anioGlobal); setAnioInput(restored.anioGlobal == null ? '' : String(restored.anioGlobal));
+        setAtlasScene(restored.atlasScene); setAnioGlobal(restored.anioGlobal); setAnioInput(restored.anioGlobal == null ? '' : String(restored.anioGlobal)); setFechaMes(restored.fechaMes);
         setEuropeView(restored.europeView); setPapalCompact(restored.papalCompact);
         setVistasActivas(restored.vistasActivas);
         restoreAtlasLayout(restored.panelesVisibles);
@@ -902,9 +918,10 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
       const explicitScene=sceneParams.has('escena')||sceneParams.get('panel')==='europa';
       const incomingScene=sceneParams.get('escena')==='europa'||sceneParams.get('panel')==='europa'?'europa':'atlas';
       if(explicitScene)setAtlasScene(incomingScene);
-      const yearValue=sceneParams.get('anio');
+      const incomingMonth=parseMonth(sceneParams.get('fecha'));
+      const yearValue=sceneParams.get('anio')||incomingMonth?.slice(0,4);
       const incomingYear=yearValue?Number(yearValue):incomingScene==='europa'?1500:null;
-      if(incomingYear===null||Number.isInteger(incomingYear)){setAnioGlobal(incomingYear);setAnioInput(incomingYear===null?'':String(incomingYear));}
+      if(incomingYear===null||Number.isInteger(incomingYear)){setAnioGlobal(incomingYear);setAnioInput(incomingYear===null?'':String(incomingYear));setFechaMes(incomingMonth&&monthYear(incomingMonth)===incomingYear?incomingMonth:null);}
       setStoryReturn(null);
       setAtlasIds(atlasIdsFromLocation(window.location.pathname, window.location.search, familyData));
       setAtlasUndo([]);
@@ -1128,6 +1145,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     writeAtlasIds(url, focoSet ? visibleIds : atlasIds);
     url.hash = "";
     if (Number.isFinite(anioGlobal)) url.searchParams.set("anio", String(anioGlobal));
+    if (fechaMes && monthYear(fechaMes) === anioGlobal) url.searchParams.set("fecha", fechaMes);
     url.searchParams.set("vista", vistaPrincipal);
     if (query.trim()) url.searchParams.set("q", query.trim());
     territorios.forEach((valor) => url.searchParams.append("territorio", valor));
@@ -1138,7 +1156,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     relaciones.forEach((valor) => url.searchParams.append("relacion", valor));
     if (soloDocumentados) url.searchParams.set("evidencia", "1");
     return url.toString();
-  }, [historiaActiva, historiaPasoIndex, storyReturn, focoSet, visibleIds, atlasIds, seleccion, mode, connectionIds, connectionCriterion, anioGlobal, vistaPrincipal, query, territorios, dinastias, titulos, siglos, relaciones, soloDocumentados,territorialFilterMode,locale]);
+  }, [historiaActiva, historiaPasoIndex, storyReturn, focoSet, visibleIds, atlasIds, seleccion, mode, connectionIds, connectionCriterion, anioGlobal, fechaMes, vistaPrincipal, query, territorios, dinastias, titulos, siglos, relaciones, soloDocumentados,territorialFilterMode,locale]);
   const construirEnlaceCompartido = useCallback(() => construirEnlaceVista(), [construirEnlaceVista]);
   const savedViews = useSavedViews();
   const guardarVistaActual = useCallback((name) => {
@@ -1405,7 +1423,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     if(Number.isInteger(anioGlobal))url.searchParams.set('anio',String(anioGlobal));else if(scene==='europa')url.searchParams.set('anio','1500');
     window.history.pushState({eade:'atlas'},'',url.pathname+url.search+url.hash);
   },[anioGlobal]);
-  useEuropeYearUrl({ready,scene:atlasScene,year:anioGlobal,playing:reproduciendoHistoria});
+  useEuropeYearUrl({ready,scene:atlasScene,year:anioGlobal,month:fechaMes,playing:reproduciendoHistoria});
 
   const filtrosActivosCompactos = useMemo(() => {
     const lista = [];
@@ -1507,7 +1525,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     graph, favoritosSet, timelinePeople, timelinePxPerYear, timelineTrackWidth,
     eventosOrdenados, eventoSeleccionado,
     historiaActiva, opciones, personaBio, toggle, focoSet,
-    hiddenByCollapse, actualizarAnioDesdeRango, confirmarAnioEscrito, restablecerAnio, moverAnioHistoria, alternarReproduccionHistoria,
+    hiddenByCollapse, fechaMes, cambiarFechaAtlas, actualizarAnioDesdeRango, confirmarAnioEscrito, restablecerAnio, moverAnioHistoria, alternarReproduccionHistoria,
     mostrarArbol, mostrarMapa, mostrarFiltros, mostrarBiografia, mostrarCronologia, vistaPrincipal, layoutLaterales,
     alternarPanelAuxiliar, personasVivasEnAnio, gobernantesActivosEnAnio, visiblePeople,
     renderedTreeUnits, positions, canvasSize, queryTrim, searchMatchIds, papalCompact, setPapalCompact, europeView, updateEuropeView, vacancyLabels,

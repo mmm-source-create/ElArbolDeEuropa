@@ -129,12 +129,12 @@ export function napoleonicBase(data) {
 }
 
 // The authority of one cell in a year: a dated transfer or 1800 continuity.
-export function napoleonicCellAt(data, id, year) {
+export function napoleonicCellAt(data, id, year, day = null) {
   const base = napoleonicBase(data);
   if (!base || !isNapoleonicYear(year)) return null;
   const cell = base.cells.get(id);
   if (!cell) return null;
-  const owner = base.ownerAt(id, year);
+  const owner = Number.isInteger(day) && civilYear(day) === year ? base.ownerOnDay(id, day) : base.ownerAt(id, year);
   return owner ? {kind: 'transfer', polity: polity(owner.polity), polityId: owner.polity, transfer: owner.transfer, cell}
     : {kind: 'continuity', cell};
 }
@@ -211,15 +211,16 @@ export function napoleonicMosaicOnDay(data, day) {
 
 // Cells of a government's territory in a year of 1801–1815: the polities that
 // name the territory and, without a transfer, the 1800 cells of that territory.
-export function napoleonicCellsForTerritory(data, territory, year) {
+export function napoleonicCellsForTerritory(data, territory, year, day = null) {
   const base = napoleonicBase(data);
   if (!base || !isNapoleonicYear(year) || !territory) return [];
-  const key = `territories:${year}`;
+  const on = Number.isInteger(day) && civilYear(day) === year ? day : yearEnd(year);
+  const key = `territories:${on}`;
   if (!base.years.has(key)) {
     const index = new Map();
     const add = (name, id) => { if (!index.has(name)) index.set(name, []); index.get(name).push(id); };
     for (const [id, cell] of base.cells) {
-      const owner = base.ownerAt(id, year);
+      const owner = base.ownerOnDay(id, on);
       const names = owner ? territoriesOf(base, owner.polity) : [...cell.territories];
       for (const name of new Set(names)) add(name, id);
     }
@@ -230,10 +231,10 @@ export function napoleonicCellsForTerritory(data, territory, year) {
 
 // Evidence of each cell for the inspector: the transfer that placed it, or
 // the continuity of 1800.
-export function napoleonicScopesFor(data, ids, year) {
+export function napoleonicScopesFor(data, ids, year, day = null) {
   const groups = new Map();
   for (const id of ids) {
-    const state = napoleonicCellAt(data, id, year);
+    const state = napoleonicCellAt(data, id, year, day);
     if (!state) continue;
     const key = state.kind === 'transfer' ? `t:${state.transfer.id}` : 'continuity';
     if (!groups.has(key)) groups.set(key, state.kind === 'transfer'
@@ -245,17 +246,21 @@ export function napoleonicScopesFor(data, ids, year) {
 }
 
 // Inspector entries for cells whose polity has no recorded ruler in the year.
-export function napoleonicRegionalEntries(data, year) {
+// 7.0.0: with `day` (a civil day of that year) the entries are those of that
+// day, and a cell whose change of the year has no known month says so.
+export function napoleonicRegionalEntries(data, year, day = null) {
   const base = napoleonicBase(data);
   if (!base || !isNapoleonicYear(year)) return [];
+  const on = Number.isInteger(day) && civilYear(day) === year ? day : yearEnd(year);
   const entries = [];
   for (const [id, cell] of base.cells) {
-    const owner = base.ownerAt(id, year);
+    const owner = base.ownerOnDay(id, on);
+    const imprecise = base.impreciseOnDay(id, on);
     if (owner) {
       const entry = polity(owner.polity);
       entries.push({id, territory: labelOf(base, owner.polity), kind: entry.kind === 'disputed' ? 'disputed' : 'regional',
-        mapNote: owner.transfer.note, mapSources: sourcesOf(owner.transfer), polityId: owner.polity});
-    } else entries.push({id, territory: cell.label, kind: 'regional', mapNote: CONTINUITY_NOTE, mapSources: []});
+        mapNote: owner.transfer.note, mapSources: sourcesOf(owner.transfer), polityId: owner.polity, imprecise});
+    } else entries.push({id, territory: cell.label, kind: 'regional', mapNote: CONTINUITY_NOTE, mapSources: [], imprecise});
   }
   return entries;
 }
