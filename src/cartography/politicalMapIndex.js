@@ -3,6 +3,7 @@ import {dependencyLayersAt,relationCoversLocation,dependencyKind} from './tribut
 import {gobiernosDe} from '../domain/genealogy/personAccessors.js';
 import {idsDeReinoEnAño} from './kingdomMaps.js';
 import {imperialFrameIds} from './imperialFrame.js';
+import {isNapoleonicYear,napoleonicRegionalEntries} from './napoleonic/napoleonicMap.js';
 import {mapLocationsForGovernment, pilotImperialFrameFor, reviewedMapLayers, reviewedLayerLocations, reviewedLayerEvidence, reviewedLayerActive} from './locationMapPilot.js';
 import {territorialIdentity} from './territorialIdentity.js';
 import {mapAuthoritiesForPerson} from './mapAuthorities.js';
@@ -146,6 +147,17 @@ export function buildPoliticalMapIndex(personas, year, mapData = null, options =
       push(id, {person:null,government:null,claim:null,territory:authority.territorio,
         collective:authority,kind:authority.kind || 'collective',paint:true});
     }
+  }
+  // 6.10.0: in 1801–1815 every cell without a recorded ruler shows its dated
+  // transfer or the continuity of 1800.
+  if (mapData && isNapoleonicYear(year)) {
+    for (const entry of napoleonicRegionalEntries(mapData, year)) {
+      if ((regions.get(entry.id) || []).some(other => other.paint)) continue;
+      push(entry.id, {person:null,government:null,claim:null,territory:entry.territory,kind:entry.kind,
+        paint:true,ids:[entry.id],mapNote:entry.mapNote,mapSources:entry.mapSources,regionalEvidence:true});
+    }
+    for(const [id,entries] of regions)regions.set(id,mergeMapAuthorityEntries(entries));
+    return regions;
   }
   // Regional evidence can establish a jurisdiction before an individual
   // mandate has been researched. Keep that evidence visible without

@@ -24,9 +24,12 @@ test('el marco cubre todos los años del mapa con regiones y celdas existentes',
   }
   for (const year of [IMPERIAL_FRAME_RANGE.from - 1, IMPERIAL_FRAME_RANGE.through + 1]) {
     assert.deepEqual(imperialFrameIds(year), []);
-    assert.deepEqual(pilotImperialFrameFor(data, year), []);
     assert.equal(imperialFrameReference(year), null);
   }
+  // 6.10.0: 1801–1805 derive from the frame of 1800 (cartography/napoleonic); it ends in 1805.
+  assert.deepEqual(pilotImperialFrameFor(data, IMPERIAL_FRAME_RANGE.from - 1), []);
+  assert(pilotImperialFrameFor(data, 1805).length > 600);
+  assert.deepEqual(pilotImperialFrameFor(data, 1806), []);
 });
 
 test('el siglo XII incorpora las tierras al este del Elba con la investidura de Pomerania', () => {

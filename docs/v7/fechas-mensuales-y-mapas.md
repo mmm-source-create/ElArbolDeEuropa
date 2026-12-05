@@ -131,10 +131,24 @@ periodo.**
      Hércules III de Módena, Noruega, Guillermo V y Guillermo I de Orange, Jorge III, Sajonia, Hesse-Kassel,
      Mecklemburgo y Württemberg. En la 6.8.0: Transilvania y Galitzia (el corte de 1800 desaparece) y la
      cesión de Berg a Murat, el 15 de marzo de 1806.
-2. **Ampliar el Atlas hasta el 31 de diciembre de 1815.** La 6.8.0 añadió los gobiernos de 1801–1815 de las
-   personas que ya estaban en el árbol; faltan los gobernantes que aún no lo están (6.9.0). La cartografía
-   asigna cada celda por años solo hasta 1800: las 7.647 celdas necesitan sus versiones de 1801–1815 antes de
-   ampliar `COMMON_MAP_RANGE` (6.10.0).
+2. **Ampliar el Atlas hasta el 31 de diciembre de 1815.** Hecho en la 6.10.0 (`src/cartography/napoleonic/`):
+   - Reglas:
+     - cada celda parte del mapa revisado de 1800 y solo cambia por un traspaso fechado con su fuente;
+     - una celda sin traspaso conserva la autoridad de 1800, y el inspector lo dice;
+     - el mapa muestra la situación de fin de año;
+     - una ocupación militar sin más no se dibuja; una ocupación o un gobierno provisional que sustituyó a la
+       administración se dibuja como control disputado;
+     - una celda partida por una frontera nueva sigue al lugar que le da nombre (Mühldorf, por ejemplo, sigue a
+       Salzburgo);
+     - el marco del Sacro Imperio termina en 1805.
+   - Fuera, por falta de fuente leída o de celda propia:
+     - la ocupación de Portugal (1807–1808);
+     - Serbia, que los mapas de IEG-Maps no separan del Imperio otomano;
+     - las ocupaciones francesas de la Pomerania sueca y la prenda de Wismar (1803);
+     - el Brisgovia de Módena-Este (1803–1805);
+     - Olivenza, sin celda propia;
+     - lo que entró en vigor en 1816: el Palatinado y la Hesse renana siguen bajo administración conjunta,
+       Salzburgo sigue en Baviera y el ducado de Westfalia, en Hesse-Darmstadt.
 3. **Fechar los cambios cartográficos** del apartado 5.
 4. **Cambiar el modelo y la interfaz:**
    - `mandatoEn` y `europaEnAnio` deben aceptar un número de día además de un año;
@@ -157,7 +171,7 @@ La V7 se publica por partes. Cada entrega deja la web estable y, además, sigue 
 | **6.7.0** (hecha) | 39 límites más con día o mes en 1789–1815, ocho años corregidos según la fuente y `audit:napoleonic-dates` estricta: los 61 límites solo anuales que quedan tienen motivo documentado. |
 | **6.8.0** (hecha) | 34 gobiernos de 1801–1815 de personas que ya estaban en el árbol, con fuente y fecha: Reino Unido, Napoleón emperador y rey de Italia, los Bonaparte y Murat, los nuevos reinos y grandes ducados alemanes y las restauraciones de 1814. Cinco territorios nuevos y los cambios de rango de 1803–1815. Transilvania y Galitzia ya no se cortan en 1800. |
 | **6.9.0** (hecha) | Ocho gobernantes de 1801–1815 que faltaban, completos (biografía, retrato, fuentes): Luis XVIII, Fernando VII, Mustafá IV, Mahmud II, Luis I y Carlos Luis de Etruria, María Luisa de Borbón y Cristián VIII. Varsovia, Elba, Salzburgo y Würzburgo como territorios nuevos, con el reino de Etruria. |
-| 6.10.0 | Ampliar el Atlas al 31 de diciembre de 1815: asignar las celdas de 1801–1815 región por región, revisar los tramos señalados en el apartado 6 y ampliar `COMMON_MAP_RANGE`. El mapa de 1801–1815 no se publica hasta que esté completo. |
+| **6.10.0** (hecha) | El Atlas llega al 31 de diciembre de 1815: 154 traspasos fechados con su fuente, de Lunéville al Acta final de Viena, sobre las 7.647 celdas del mapa de 1800. `COMMON_MAP_RANGE` y el mapa llegan a 1815. |
 | 6.11.0 | Fechar los cambios cartográficos del apartado 5 y calcular el mapa común por puntos de cambio. |
 | **7.0.0** | Barra de fecha con paso mensual desde 1789, «Cambios en este mes», URL con `fecha` y botón «siguiente cambio». |
 

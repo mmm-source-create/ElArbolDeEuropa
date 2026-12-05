@@ -6,7 +6,7 @@ import crypto from 'node:crypto';
 import {projectRoot, mapDataFile} from './project-paths.mjs';
 
 export const COMMON_MAP_FILE = path.join(projectRoot, 'src/generated/commonMapTimeline.json');
-export const COMMON_MAP_RANGE = {from: 1200, through: 1800};
+export const COMMON_MAP_RANGE = {from: 1200, through: 1815};
 // Everything the panorama reads: map data, people, territories and the code.
 const INPUT_DIRECTORIES = ['data/cartography', 'src/cartography', 'src/data', 'src/domain', 'src/evidence'];
 

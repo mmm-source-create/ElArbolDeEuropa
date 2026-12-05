@@ -1,4 +1,5 @@
 import {archducalLingenIncludes} from './archducalLingen638.js';
+import {isNapoleonicYear,napoleonicCellsForTerritory,napoleonicScopesFor,napoleonicImperialFrame} from './napoleonic/napoleonicMap.js';
 import {germanyCompletionJurisdictions, isCompletionSupplement} from './regions/germanyCompletionRoutes.js';
 import {germanSwissJurisdictions} from './regions/germanSwissRoutes.js';
 import {easternEuropeJurisdictions} from './regions/easternEuropeRoutes.js';
@@ -172,6 +173,7 @@ let imperialFrameCache = {data:null, year:null, ids:[]};
 // owner of a cell does not take it out of the Empire's legal scope. The
 // corridor layer of the same name is only the accepted 1512/1648 snapshot.
 export function pilotImperialFrameFor(data, year) {
+  if (data && isNapoleonicYear(year)) return napoleonicImperialFrame(data, pilotImperialFrameFor(data, data.through), year);
   if (!data || !Number.isInteger(year) || year < data.from || year > data.through) return [];
   if (imperialFrameCache.data !== data || imperialFrameCache.year !== year) {
     const crosswalk = data.locationCrosswalk?.newIdsByOldId || {};
@@ -318,6 +320,7 @@ export function reviewedAuthorityConditions(data, territory, year, personId = nu
 // the audited geometry crosswalk; unmappable/ambiguous regions stay unpainted.
 export function mapLocationsForGovernment(data, government, year, personId = null, legacyIds = []) {
   if (!data || !government?.territorio || !Number.isInteger(year)) return [];
+  if (isNapoleonicYear(year)) return napoleonicCellsForTerritory(data, government.territorio, year);
   if(government.territorio==='Austria'&&government.ambito?.includes('Austria Interior'))
     return [...new Set([...pilotLocationsFor(data,'Austria Interior',year,personId),
       ...(year>=1619?pilotLocationsFor(data,'Austria',year,personId):[])])];
@@ -370,6 +373,9 @@ export function pilotBurgundianGovernmentsFor(data, personId, year) {
 }
 
 export function pilotLocationContext(data, id, year, personId = null) {
+  if (data && id && isNapoleonicYear(year)) return napoleonicScopesFor(data, [id], year).map(scope => ({
+    name: 'Atlas 1801–1815', layerName: 'Atlas 1801–1815', corridor: 'Atlas 1801–1815', note: scope.note,
+    source: scope.sources[0]?.url || null, sources: scope.sources, activeReason: scope.sources[0]?.locator || null, correction: null}));
   if (!data || !id || !Number.isInteger(year) || year < data.from || year > data.through) return [];
   const superseded = supersededRegionalLayers(data, year);
   const entries = reviewedMapLayers(data).filter(entry => !superseded.has(entry.name));
