@@ -29,7 +29,7 @@ registerHooks({resolve(specifier,context,nextResolve){
 const {HomeContent}=await import('../src/features/public/HomePage.jsx');
 
 test('every recorded Iberian royal holder has a complete English edition with its own offices and biography',()=>{
- const rulers=iberianRoyalRecords(PERSONAS);assert.equal(rulers.length,118); // 6.8.0: Joseph Bonaparte, disputed king of Spain
+ const rulers=iberianRoyalRecords(PERSONAS);assert.equal(rulers.length,119); // 6.9.0: Ferdinand VII; 6.8.0: Joseph Bonaparte, disputed king of Spain
  assert.equal(Object.keys(IBERIAN_ENGLISH_PROFILES).length,108);
  for(const p of rulers){
   const biography=biografiaExtensaPersona(p)||[];

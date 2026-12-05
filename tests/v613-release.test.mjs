@@ -23,8 +23,8 @@ test('the expansion adds 51 people of culture, science, Salamanca, revolutions a
   assert.equal(NEW.length, 51);
   for (const id of ['COPERNICO', 'GALILEO', 'NEWTON', 'SHAKESPEARE', 'SORJUANA', 'JSBACH', 'MOZART', 'BEETHOVEN', 'FVITORIA', 'FSUAREZ', 'WATTYLER', 'NAPOLEON1', 'MARCOPOLO', 'COLON', 'ELCANO', 'HUMBOLDT']) assert.ok(people.has(id), id);
   assert.deepEqual(people.get('OLIVERCROMWELL').gobiernos.map(g => [g.territorio, g.titulo, g.desde, g.hasta]), [['Inglaterra', 'Lord Protector', 1653, 1658], ['Escocia', 'Lord Protector', 1653, 1658], ['Irlanda', 'Lord Protector', 1653, 1658]]); // 6.3.4: the three kingdoms of the Commonwealth
-  // 6.8.0: the empire, the Italian presidency and kingdom, and the Hundred Days.
-  assert.deepEqual(people.get('NAPOLEON1').gobiernos.map(g => [g.titulo, g.desde]), [['Primer cónsul', 1799], ['Emperador', 1804], ['Emperador', 1815], ['Presidente', 1802], ['Rey', 1805]]);
+  // 6.8.0: the empire, the Italian presidency and kingdom, and the Hundred Days; 6.9.0: Elba.
+  assert.deepEqual(people.get('NAPOLEON1').gobiernos.map(g => [g.titulo, g.desde]), [['Primer cónsul', 1799], ['Emperador', 1804], ['Emperador', 1815], ['Presidente', 1802], ['Rey', 1805], ['Soberano', 1814]]);
   assert.equal(people.get('JANHUS').nac, 1369);
 });
 
