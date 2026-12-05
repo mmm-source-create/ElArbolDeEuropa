@@ -14,6 +14,7 @@ import {LABELS_642,NOTES_642} from './vocabulary642.js';
 import {LABELS_645,NOTES_645} from './vocabulary645.js';
 import {LABELS_646,NOTES_646} from './vocabulary646.js';
 import {LABELS_6311,NOTES_6311} from './vocabulary6311.js';
+import {LABELS_6100,NOTES_6100} from './vocabulary6100.js';
 import {LABELS_641,NOTES_641} from './vocabulary641.js';
 import {NOTES_ARCHDUCAL_638} from './vocabularyArchducal638.js';
 import {LABELS_638,NOTES_638} from './vocabulary638.js';
@@ -46,6 +47,7 @@ import {CLAIM_TEXTS_621} from './claimTexts621.js';
 // Display translations only: canonical dynasty and territory keys stay intact.
 export const PROFILE_LABELS = {
  ...LABELS_6311,
+ ...LABELS_6100,
  ...LABELS_641,
  ...LABELS_642, ...MAP_LABELS_642, ...LABELS_645, ...LABELS_646, ...LABELS_651, ...LABELS_652, ...LABELS_653, ...LABELS_654, ...LABELS_655, ...LABELS_680, ...LABELS_690,
  'Tirol y Austria Anterior':'Tyrol and the Austrian Forelands',
@@ -120,7 +122,7 @@ export const ENGLISH_NAMES = {
 
 export const PROFILE_NOTES = {
  ...NOTES_6311,
- ...NOTES_641, ...NOTES_642, ...MAP_NOTES_642, ...NOTES_645, ...NOTES_646, ...NOTES_651, ...NOTES_652, ...NOTES_653, ...NOTES_654, ...NOTES_655, ...NOTES_660, ...NOTES_680, ...NOTES_690, ...DATE_NOTES_690,
+ ...NOTES_641, ...NOTES_642, ...MAP_NOTES_642, ...NOTES_645, ...NOTES_646, ...NOTES_651, ...NOTES_652, ...NOTES_653, ...NOTES_654, ...NOTES_655, ...NOTES_660, ...NOTES_680, ...NOTES_690, ...DATE_NOTES_690, ...NOTES_6100,
  ...NOTES_622,
  ...NOTES_636,
  ...NOTES_637,...NOTES_638,...NOTES_ARCHDUCAL_638,

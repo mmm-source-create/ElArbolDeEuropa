@@ -1,4 +1,4 @@
-// 6.4.0 · Precomputes what the common map paints in every cell, 1200–1800.
+// 6.4.0 · Precomputes what the common map paints in every cell, 1200–1815.
 // The atlas loads it instead of recomputing the panorama for each year.
 import {currentCommonMapTimeline} from '../lib/common-map.mjs';
 

@@ -2,12 +2,12 @@
 
 Atlas histórico y genealógico para explorar personas, dinastías, territorios y sus conexiones familiares.
 
-- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.9.0**
-- [Notas de 6.9.0](docs/releases/6.9.0.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
+- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **6.10.0**
+- [Notas de 6.10.0](docs/releases/6.10.0.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
 
-La versión 6.9.0 es la cuarta entrega de la V7: ocho gobernantes de 1801–1815 que faltaban (Luis XVIII, Fernando VII,
-Mustafá IV, Mahmud II, los reyes de Etruria, María Luisa de Borbón y Cristián VIII), con biografía, retrato y fuentes,
-y los títulos napoleónicos de Varsovia, Elba, Salzburgo y Würzburgo, con cinco territorios nuevos en español e inglés.
+La versión 6.10.0 es la quinta entrega de la V7: el Atlas llega al 31 de diciembre de 1815. Cada celda parte del
+mapa revisado de 1800 y cambia solo por un traspaso fechado con su fuente (154, de Lunéville al Acta final de Viena),
+con nota y localizador en español e inglés.
 La web se publica en Cloudflare (Workers con Static Assets, plan gratuito).
 
 El mapa utiliza EU V Locations con superficies fechadas y fuentes consultables

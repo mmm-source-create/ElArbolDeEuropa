@@ -1,0 +1,15 @@
+// 6.10.0 · English text of the Atlas of 1801–1815: names of the new polities,
+// notes of the dated transfers and their source locators.
+import {NAPOLEONIC_POLITIES} from '../../cartography/napoleonic/polities1815.js';
+import {NAPOLEONIC_TRANSFERS} from '../../cartography/napoleonic/transfers1815.js';
+import {CONTINUITY_NOTE, CONTINUITY_NOTE_EN} from '../../cartography/napoleonic/notes.js';
+
+export const LABELS_6100 = Object.fromEntries(Object.values(NAPOLEONIC_POLITIES)
+  .filter(entry => entry.label && entry.labelEn).map(entry => [entry.label, entry.labelEn]));
+
+export const NOTES_6100 = Object.fromEntries([
+  [CONTINUITY_NOTE, CONTINUITY_NOTE_EN],
+  ...NAPOLEONIC_TRANSFERS.map(transfer => [transfer.note, transfer.noteEn]),
+  ...NAPOLEONIC_TRANSFERS.flatMap(transfer => transfer.sources
+    .filter(source => source.locator !== source.locatorEn).map(source => [source.locator, source.locatorEn])),
+]);

@@ -1,0 +1,237 @@
+// 6.10.0 · The Atlas of 1801–1815.
+// The reviewed regional layers end in 1800. For 1801–1815 every cell starts
+// from what the map shows in 1800 and changes only through a dated transfer
+// with its source (treaty, annexation decree or reference work). A cell
+// without a transfer keeps its 1800 authority; that continuity is stated in the
+// inspector, never presented as a new finding.
+// The annual map shows the situation at the end of each year: a change that
+// took effect during a year is drawn from that year on.
+import {PERSONAS} from '../../data/personas.js';
+import {reviewedEuropeMosaicAt} from '../europePanorama.js';
+import {NAPOLEONIC_POLITIES} from './polities1815.js';
+import {NAPOLEONIC_TRANSFERS} from './transfers1815.js';
+
+export const NAPOLEONIC_BASE_YEAR = 1800;
+export const NAPOLEONIC_RANGE = Object.freeze({from: 1801, through: 1815});
+export const isNapoleonicYear = year => Number.isInteger(year)
+  && year >= NAPOLEONIC_RANGE.from && year <= NAPOLEONIC_RANGE.through;
+
+import {CONTINUITY_NOTE, CONTINUITY_NOTE_EN} from './notes.js';
+export {CONTINUITY_NOTE, CONTINUITY_NOTE_EN};
+
+const polity = id => {
+  const entry = NAPOLEONIC_POLITIES[id];
+  if (!entry) throw new Error(`Unknown 1801–1815 polity: ${id}`);
+  return entry;
+};
+
+// What the 1800 map says about one cell: its labels, its reviewed layers
+// (named before the first « · ») and the territories of its governments.
+function describeBaseCell(id, layers) {
+  return {
+    layers,
+    label: [...new Set(layers.map(layer => layer.politicalLabel || layer.displayName || layer.name))].join(' / '),
+    members: new Set(layers.flatMap(layer => (layer.scopes || [{name: layer.name, ids: [id]}])
+      .filter(scope => scope.ids.includes(id)).map(scope => scope.name.split(' · ')[0]))),
+    territories: new Set(layers.flatMap(layer => (layer.candidates || [])
+      .filter(candidate => candidate.ids?.has?.(id)).map(candidate => candidate.territory))),
+  };
+}
+
+function selects(selector, id, cell) {
+  if (selector.ids?.includes(id)) return true;
+  if (selector.labels?.includes(cell.label)) return true;
+  if (selector.members?.some(name => cell.members.has(name))) return true;
+  if (selector.territories?.some(name => cell.territories.has(name))) return true;
+  return false;
+}
+
+// Transfers apply in date order; a later transfer replaces an earlier one.
+// A transfer may select the cells another polity holds the year before.
+function buildOwnership(cells) {
+  const history = new Map();
+  const ownerAt = (id, year) => {
+    const entries = history.get(id) || [];
+    for (let i = entries.length - 1; i >= 0; i--) {
+      const entry = entries[i];
+      if (entry.from <= year && year <= (entry.through ?? NAPOLEONIC_RANGE.through)) return entry;
+    }
+    return null;
+  };
+  const ordered = NAPOLEONIC_TRANSFERS.map((transfer, index) => ({...transfer, index}))
+    .sort((a, b) => a.from - b.from || a.index - b.index);
+  for (const transfer of ordered) {
+    polity(transfer.polity);
+    const selector = transfer.select;
+    for (const [id, cell] of cells) {
+      if (transfer.except?.includes(id)) continue;
+      // Explicit cells always move. Otherwise a cell still in its 1800 state
+      // is chosen by its 1800 description, and a transferred cell by its polity.
+      const previous = ownerAt(id, transfer.from);
+      const matches = Boolean(selector.ids?.includes(id))
+        || (previous ? Boolean(selector.polities?.includes(previous.polity)) : selects(selector, id, cell));
+      if (!matches) continue;
+      if (!history.has(id)) history.set(id, []);
+      history.get(id).push({from: transfer.from, through: transfer.through ?? null,
+        polity: transfer.polity, transfer});
+    }
+  }
+  return {history, ownerAt};
+}
+
+const baseCache = new WeakMap();
+// The 1800 mosaic of the given map data with the full list of people.
+export function napoleonicBase(data) {
+  if (!data) return null;
+  if (!baseCache.has(data)) {
+    const mosaic = reviewedEuropeMosaicAt(data, NAPOLEONIC_BASE_YEAR, PERSONAS);
+    const cells = new Map();
+    for (const [id, layers] of mosaic.byLocation) if (layers.length) cells.set(id, describeBaseCell(id, layers));
+    // A polity that existed in 1800 is drawn with the layers of its named cell
+    // and governs the territories of every 1800 cell with the same label.
+    const states = new Map();
+    for (const [id, entry] of Object.entries(NAPOLEONIC_POLITIES)) {
+      if (!entry.base) continue;
+      const cell = cells.get(entry.base);
+      if (!cell) throw new Error(`1801–1815 polity ${id}: base cell ${entry.base} is not on the 1800 map`);
+      const territories = new Set();
+      for (const other of cells.values()) if (other.label === cell.label) other.territories.forEach(name => territories.add(name));
+      states.set(id, {label: cell.label, layers: cell.layers, territories: [...territories]});
+    }
+    for (const transfer of NAPOLEONIC_TRANSFERS) for (const id of [...(transfer.select.ids || []), ...(transfer.except || [])])
+      if (!cells.has(id)) throw new Error(`1801–1815 transfer ${transfer.id}: cell ${id} is not on the 1800 map`);
+    baseCache.set(data, {cells, states, ...buildOwnership(cells), years: new Map()});
+  }
+  return baseCache.get(data);
+}
+
+// The authority of one cell in a year: a dated transfer or 1800 continuity.
+export function napoleonicCellAt(data, id, year) {
+  const base = napoleonicBase(data);
+  if (!base || !isNapoleonicYear(year)) return null;
+  const cell = base.cells.get(id);
+  if (!cell) return null;
+  const owner = base.ownerAt(id, year);
+  return owner ? {kind: 'transfer', polity: polity(owner.polity), polityId: owner.polity, transfer: owner.transfer, cell}
+    : {kind: 'continuity', cell};
+}
+
+const labelOf = (base, id) => polity(id).label || base.states.get(id)?.label || id;
+const territoriesOf = (base, id) => base.states.get(id)?.territories || polity(id).territories || [];
+
+function sourcesOf(transfer) {
+  return [...new Map((transfer?.sources || []).map(source => [source.url, source])).values()];
+}
+
+function polityLayer(base, id, year) {
+  const entry = polity(id);
+  const overlord = entry.overlord ? {...polity(entry.overlord), label: labelOf(base, entry.overlord)} : null;
+  const ids = [];
+  return {
+    key: `napoleonic\u0000${id}`, name: entry.label, entityId: `napoleonic:${id}`, displayName: entry.label,
+    corridor: 'Atlas 1801–1815', politicalLabel: entry.label, politicalGroup: `napoleonic-${id}`,
+    mosaicColor: entry.color, baseColor: entry.color, ownerColor: null,
+    markColor: overlord ? overlord.color : null,
+    tributaryRelation: entry.kind === 'dependency' ? {id: `napoleonic-${id}`, type: 'dependencia',
+      overlord: overlord?.label, subject: entry.label, preservePolityColor: true} : null,
+    crownRelation: null, institution: null, confederation: null, approximate: false,
+    scopes: [{name: entry.label, ids, condition: entry.kind === 'disputed' ? 'control disputado' : null}],
+    candidates: [], ids, year, napoleonic: true, polityId: id,
+    note: entry.note, sources: entry.sources || [], transfersById: new Map(),
+  };
+}
+
+// The panorama of a year of 1801–1815, cell by cell.
+export function napoleonicMosaicAt(data, year) {
+  const base = napoleonicBase(data);
+  if (!base || !isNapoleonicYear(year)) return null;
+  if (base.years.has(year)) return base.years.get(year);
+  const byLocation = new Map(), layers = new Map();
+  for (const [id, cell] of base.cells) {
+    const owner = base.ownerAt(id, year);
+    if (!owner) {
+      byLocation.set(id, cell.layers);
+      for (const layer of cell.layers) layers.set(layer.key || layer.name, layer);
+      continue;
+    }
+    const state = base.states.get(owner.polity);
+    if (state) {
+      byLocation.set(id, state.layers);
+      for (const layer of state.layers) layers.set(layer.key || layer.name, layer);
+      continue;
+    }
+    if (!layers.has(`napoleonic\u0000${owner.polity}`)) layers.set(`napoleonic\u0000${owner.polity}`, polityLayer(base, owner.polity, year));
+    const layer = layers.get(`napoleonic\u0000${owner.polity}`);
+    layer.ids.push(id);
+    layer.transfersById.set(id, owner.transfer);
+    byLocation.set(id, [layer]);
+  }
+  const list = [...layers.values()];
+  const mosaic = {year, layers: list, byLocation,
+    overlapCount: [...byLocation.values()].filter(matches => matches.length > 1).length,
+    reviewedLayerCount: list.length, approximateLayerCount: 0, approximateLocationCount: 0};
+  base.years.set(year, mosaic);
+  return mosaic;
+}
+
+// Cells of a government's territory in a year of 1801–1815: the polities that
+// name the territory and, without a transfer, the 1800 cells of that territory.
+export function napoleonicCellsForTerritory(data, territory, year) {
+  const base = napoleonicBase(data);
+  if (!base || !isNapoleonicYear(year) || !territory) return [];
+  const key = `territories:${year}`;
+  if (!base.years.has(key)) {
+    const index = new Map();
+    const add = (name, id) => { if (!index.has(name)) index.set(name, []); index.get(name).push(id); };
+    for (const [id, cell] of base.cells) {
+      const owner = base.ownerAt(id, year);
+      const names = owner ? territoriesOf(base, owner.polity) : [...cell.territories];
+      for (const name of new Set(names)) add(name, id);
+    }
+    base.years.set(key, index);
+  }
+  return [...(base.years.get(key).get(territory) || [])];
+}
+
+// Evidence of each cell for the inspector: the transfer that placed it, or
+// the continuity of 1800.
+export function napoleonicScopesFor(data, ids, year) {
+  const groups = new Map();
+  for (const id of ids) {
+    const state = napoleonicCellAt(data, id, year);
+    if (!state) continue;
+    const key = state.kind === 'transfer' ? `t:${state.transfer.id}` : 'continuity';
+    if (!groups.has(key)) groups.set(key, state.kind === 'transfer'
+      ? {ids: [], note: state.transfer.note, sources: sourcesOf(state.transfer)}
+      : {ids: [], note: CONTINUITY_NOTE, sources: []});
+    groups.get(key).ids.push(id);
+  }
+  return [...groups.values()];
+}
+
+// Inspector entries for cells whose polity has no recorded ruler in the year.
+export function napoleonicRegionalEntries(data, year) {
+  const base = napoleonicBase(data);
+  if (!base || !isNapoleonicYear(year)) return [];
+  const entries = [];
+  for (const [id, cell] of base.cells) {
+    const owner = base.ownerAt(id, year);
+    if (owner) {
+      const entry = polity(owner.polity);
+      entries.push({id, territory: labelOf(base, owner.polity), kind: entry.kind === 'disputed' ? 'disputed' : 'regional',
+        mapNote: owner.transfer.note, mapSources: sourcesOf(owner.transfer), polityId: owner.polity});
+    } else entries.push({id, territory: cell.label, kind: 'regional', mapNote: CONTINUITY_NOTE, mapSources: []});
+  }
+  return entries;
+}
+
+// The Holy Roman Empire was dissolved on 6 August 1806: its frame ends in
+// 1805, without the cells already transferred to polities outside it.
+export function napoleonicImperialFrame(data, frame1800, year) {
+  const base = napoleonicBase(data);
+  if (!base || !isNapoleonicYear(year) || year > 1805) return [];
+  return frame1800.filter(id => {
+    const owner = base.ownerAt(id, year);
+    return !owner || !polity(owner.polity).outsideEmpire;
+  });
+}

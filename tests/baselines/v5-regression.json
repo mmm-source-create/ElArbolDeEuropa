@@ -8981,7 +8981,7 @@
     },
     "pages": {
       "/en/": "cd45b7d3981d3cf2f116988b8fa8b4a6f5784dc70294e90e563b19a46051d87d",
-      "/en/about": "a687f08942b01d6d15d52a0bd93551766b1a9c60897ebc41411e48499ad02567",
+      "/en/about": "a6feb841322d3f48e6ff95aacfab54250a9c7de8e7acb9e0a48ec19be2c05697",
       "/en/acknowledgements": "6cfbf2b23d3c9a69111afb28a8a946b167458e42169d3643c7507e7600f909fa",
       "/en/challenge": "589f0b57b3102e2bb3ac7ff302d1cd9d40d5dc6e9356e7714c2b19d3c7fd09fc",
       "/en/dynasties": "f7b0ff43896974dddc433fbcfbedb1e15730f40b640abab5f9c51857a2e22e93",
@@ -30080,6 +30080,6 @@
     ],
     "tree": "79eb37007540a7d94fd963eea8773278dd356007c1484e9cc310df4e3f82ec33"
   },
-  "reason": "6.9.0: ocho gobernantes de 1801–1815, 40 gobiernos y cinco territorios nuevos",
+  "reason": "6.10.0: el Atlas llega a 1815 con 154 traspasos fechados",
   "schema": 1
 }

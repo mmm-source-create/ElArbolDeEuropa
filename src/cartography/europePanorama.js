@@ -16,6 +16,7 @@ import {pilotJurisdictionsFor,mapLocationsForGovernment} from './locationMapPilo
 import {REINO_COLOR, datedTerritoryColor, idsDeGobiernoEnAño} from './kingdomMaps.js';
 const CURATED_COLORS=new Set([...Object.values(REINO_COLOR),...Object.values(MAP_COLORS)].filter(c=>typeof c==='string'&&c.startsWith('#')).map(c=>c.toLowerCase()));
 import {territorialIdentity} from './territorialIdentity.js';
+import {isNapoleonicYear,napoleonicMosaicAt} from './napoleonic/napoleonicMap.js';
 
 export function governmentTableAt(people,year,collectives=[]) {
  const rows=new Map();
@@ -73,7 +74,14 @@ const POLITY_GROUPS=new Set(['herencia-borgonona','paises-bajos','monarquia-hisp
 
 // Keep the laboratory's researched geometry and precedence exactly intact.
 // Only a dated, matching mandate can give its political group a shared color.
+// 6.10.0: 1801–1815 starts from the reviewed map of 1800 and changes only by
+// dated transfers (cartography/napoleonic).
 export function europeMosaicAt(data,year,people) {
+ if(isNapoleonicYear(year))return napoleonicMosaicAt(data,year);
+ return reviewedEuropeMosaicAt(data,year,people);
+}
+
+export function reviewedEuropeMosaicAt(data,year,people) {
  const mosaic=atlasPoliticalMosaicAt(data,year,atlasMosaicPalette(data,people),people);
  const routes=new Map();
  for(const person of people) for(const group of governmentGroupsAt(person,year,{view:'panorama'})) {
