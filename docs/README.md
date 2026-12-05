@@ -36,6 +36,7 @@ compilar, empieza por el [README del proyecto](../README.md).
 ## Resultados de revisión
 
 - [6.8.0: tercera entrega de la V7, gobiernos de 1801–1815](releases/6.8.0.md).
+- [6.9.0: cuarta entrega de la V7, gobernantes de 1801–1815 que faltaban](releases/6.9.0.md).
 - [6.7.0: segunda entrega de la V7, fechas de 1789–1815 y auditoría estricta](releases/6.7.0.md).
 - [6.6.0: primera entrega de la V7, fechas por días, efemérides y más precisión](releases/6.6.0.md).
 - [6.5.5: dieciséis gobernantes de Desmond, Hesse, Curlandia, Toulouse y Egipto](releases/6.5.5.md).

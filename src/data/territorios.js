@@ -5,6 +5,7 @@ import {FRANCE_LOW_COUNTRIES_TERRITORIES} from '../cartography/regions/franceLow
 import {BALKANS_FULL_TERRITORIES} from '../cartography/regions/balkansFullTerritories.js';
 import {IBERIA_ITALY_TERRITORIES} from '../cartography/regions/iberiaItalyTerritories.js';
 import {TERRITORIES_680,RANKS_680} from '../evidence/governments680.js';
+import {TERRITORIES_690,RANKS_690} from '../evidence/governments690.js';
 const TERRITORIOS_BASE = Object.freeze({
   ...GERMAN_SWISS_TERRITORIES,
   ...GERMANY_COMPLETION_TERRITORIES,
@@ -1690,12 +1691,15 @@ const TERRITORIOS_BASE = Object.freeze({
   },
   // 6.8.0: the kingdoms of 1801–1815 and the changes of rank of 1803–1815.
   ...Object.fromEntries(Object.entries(TERRITORIES_680).map(([name,{en,slug,notaEn,...t}])=>[name,t])),
+  // 6.9.0: Etruria, Warsaw, Elba, Salzburg and Würzburg.
+  ...Object.fromEntries(Object.entries(TERRITORIES_690).map(([name,{en,slug,notaEn,...t}])=>[name,t])),
 });
 // 6.8.0: each territory keeps its own record; only the stages change.
 const RANKED_680=Object.fromEntries(Object.entries(RANKS_680).map(([name,etapas])=>[name,Object.freeze({...TERRITORIOS_BASE[name],etapas})]));
-export const TERRITORIOS = Object.freeze({...TERRITORIOS_BASE,...RANKED_680});
+const RANKED_690=Object.fromEntries(Object.entries(RANKS_690).map(([name,etapas])=>[name,Object.freeze({...TERRITORIOS_BASE[name],etapas})]));
+export const TERRITORIOS = Object.freeze({...TERRITORIOS_BASE,...RANKED_680,...RANKED_690});
 
-export const TITULOS_POR_CLASE = {"califato": ["Califa"], "judicado": ["Juez", "Jueza"], "reinado": ["Rey", "Rey de Romanos", "Alto rey", "Reina"], "imperio": ["Emperatriz", "Emperador"], "ducado": ["Duquesa", "Duque"], "archiducado": ["Archiduque", "Archiduquesa"], "condado": ["Conde", "Conde palatino", "Condesa"], "electorado": ["Elector"], "principado": ["Princesa", "Gran župan", "Príncipe"], "gran_ducado": ["Gran duque", "Gran duquesa", "Gran duque supremo"], "gran_principado": ["Gran príncipe"], "zarato": ["Zarina", "Zar"], "margraviato": ["Margrave"], "marquesado": ["Marqués"], "landgraviato": ["Landgrave"], "señorío": ["Señor", "Señora"], "regencia": ["Regente"], "estatuderato": ["Estatúder"], "emirato": ["Emir"], "sultanato": ["Sultán"], "despotado": ["Déspota"], "banato": ["Ban"], "voivodato": ["Voivoda"], "pontificado": ["Papa", "Antipapa"], "gobierno": ["Gobernante", "Soberano", "Soberana", "Gobernador", "Gobernadora", "Vicario general", "Procurador", "Virrey", "Dogo", "Capitán del pueblo", "Señor y vicario imperial", "Almojarife", "Gran maestre", "Lord Protector", "Primer cónsul", "Presidente"], "vizcondado": ["Vizconde", "Vizcondesa"]};
+export const TITULOS_POR_CLASE = {"califato": ["Califa"], "judicado": ["Juez", "Jueza"], "reinado": ["Rey", "Rey de Romanos", "Alto rey", "Reina"], "imperio": ["Emperatriz", "Emperador"], "ducado": ["Duquesa", "Duque"], "archiducado": ["Archiduque", "Archiduquesa"], "condado": ["Conde", "Conde palatino", "Condesa"], "electorado": ["Elector"], "principado": ["Princesa", "Gran župan", "Príncipe", "Soberano"], "gran_ducado": ["Gran duque", "Gran duquesa", "Gran duque supremo"], "gran_principado": ["Gran príncipe"], "zarato": ["Zarina", "Zar"], "margraviato": ["Margrave"], "marquesado": ["Marqués"], "landgraviato": ["Landgrave"], "señorío": ["Señor", "Señora"], "regencia": ["Regente"], "estatuderato": ["Estatúder"], "emirato": ["Emir"], "sultanato": ["Sultán"], "despotado": ["Déspota"], "banato": ["Ban"], "voivodato": ["Voivoda"], "pontificado": ["Papa", "Antipapa"], "gobierno": ["Gobernante", "Soberano", "Soberana", "Gobernador", "Gobernadora", "Vicario general", "Procurador", "Virrey", "Dogo", "Capitán del pueblo", "Señor y vicario imperial", "Almojarife", "Gran maestre", "Lord Protector", "Primer cónsul", "Presidente"], "vizcondado": ["Vizconde", "Vizcondesa"]};
 export const CONDICIONES = ["efectivo","jure uxoris","corregente","regencia","gobierno delegado","ocupación","pretensión","titular","rival","disputado","rama"];
 export function componentesDe(nombre, vistos = new Set()) {
  if(vistos.has(nombre)) return []; vistos.add(nombre);

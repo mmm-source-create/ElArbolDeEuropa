@@ -1,0 +1,77 @@
+{
+ "louis18": {
+  "titulo": "Archontology · Louis XVIII",
+  "url": "https://archontology.org/nations/france/france_state1/louis18.php",
+  "territorios": [
+   "Francia"
+  ]
+ },
+ "fern7": {
+  "titulo": "Archontology · Fernando VII",
+  "url": "https://archontology.org/nations/spain/spain_1808_68s/fernando_vii.php",
+  "territorios": [
+   "Castilla",
+   "León",
+   "Aragón",
+   "Navarra",
+   "Condado de Barcelona",
+   "Valencia",
+   "Mallorca"
+  ]
+ },
+ "mustafa4": {
+  "titulo": "Kemal Beydilli · «Mustafa IV» · TDV İslâm Ansiklopedisi",
+  "url": "https://islamansiklopedisi.org.tr/mustafa-iv",
+  "territorios": [
+   "Imperio otomano"
+  ]
+ },
+ "mahmud2": {
+  "titulo": "Kemal Beydilli · «Mahmud II» · TDV İslâm Ansiklopedisi",
+  "url": "https://islamansiklopedisi.org.tr/mahmud-ii--osmanli",
+  "territorios": [
+   "Imperio otomano"
+  ]
+ },
+ "ludovico": {
+  "titulo": "Alba Mora · Dizionario Biografico degli Italiani 66 (2006) · Ludovico I di Borbone, re d’Etruria",
+  "url": "https://www.treccani.it/enciclopedia/ludovico-i-di-borbone-re-d-etruria_(Dizionario-Biografico)/",
+  "territorios": [
+   "Reino de Etruria",
+   "Parma"
+  ]
+ },
+ "carlo2": {
+  "titulo": "Maria Luisa Trebiliani · Dizionario Biografico degli Italiani 20 (1977) · Carlo II di Borbone, duca di Parma",
+  "url": "https://www.treccani.it/enciclopedia/carlo-ii-di-borbone-duca-di-parma_(Dizionario-Biografico)/",
+  "territorios": [
+   "Reino de Etruria",
+   "Lucca",
+   "Parma"
+  ]
+ },
+ "mluisa": {
+  "titulo": "Elvio Ciferri · Dizionario Biografico degli Italiani 70 (2008) · Maria Luisa di Borbone, regina d’Etruria",
+  "url": "https://www.treccani.it/enciclopedia/maria-luisa-di-borbone-regina-d-etruria_(Dizionario-Biografico)/",
+  "territorios": [
+   "Reino de Etruria",
+   "Lucca"
+  ]
+ },
+ "dbl": {
+  "titulo": "Dansk Biografisk Leksikon · Christian 8.",
+  "url": "https://biografiskleksikon.lex.dk/Christian_8.",
+  "territorios": [
+   "Dinamarca",
+   "Noruega"
+  ]
+ },
+ "snl": {
+  "titulo": "Knut Mykland y Knut Dørum · Store norske leksikon · Christian Frederik",
+  "url": "https://snl.no/Christian_Frederik",
+  "territorios": [
+   "Noruega",
+   "Dinamarca"
+  ]
+ }
+}

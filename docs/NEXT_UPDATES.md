@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[6.9.0](releases/6.9.0.md) es la cuarta entrega de la V7: ocho gobernantes de 1801–1815 que el árbol no tenía (Luis XVIII, Fernando VII, Mustafá IV, Mahmud II, Luis I y Carlos Luis de Etruria, María Luisa de Borbón y Cristián VIII), completos en español e inglés, y 40 gobiernos con fecha, entre ellos los de Varsovia, Elba, Salzburgo y Würzburgo. Siguiente: 6.10.0, el Atlas hasta el 31 de diciembre de 1815.
+
 [6.8.0](releases/6.8.0.md) es la tercera entrega de la V7: 34 gobiernos de 1801–1815 que el árbol no recogía, con fuente y fecha, y cinco territorios nuevos (Reino Unido, Imperio austríaco y los reinos de Italia, Holanda y Westfalia). Siguiente: 6.9.0, los gobernantes de 1801–1815 que aún no están en el árbol (Luis XVIII, Fernando VII, Mustafá IV, Mahmud II, los reyes de Etruria); el Atlas hasta 1815 pasa a la 6.10.0.
 
 [6.7.0](releases/6.7.0.md) es la segunda entrega de la V7: 39 límites más con día o mes en 1789–1815, ocho años corregidos y `audit:napoleonic-dates` estricta, con motivo para cada uno de los 61 límites que siguen siendo anuales. Siguiente: 6.8.0, Atlas hasta el 31 de diciembre de 1815.
@@ -13,6 +15,8 @@
 [6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy.
 
 [6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
+
+Release 6.9.0 is the fourth V7 delivery: eight rulers of 1801–1815 the tree lacked (Louis XVIII, Ferdinand VII, Mustafa IV, Mahmud II, Louis I and Charles Louis of Etruria, Maria Luisa of Bourbon and Christian VIII), complete in Spanish and English, and 40 dated governments, including Warsaw, Elba, Salzburg and Würzburg. Next: 6.10.0, the Atlas to 31 December 1815.
 
 Release 6.8.0 is the third V7 delivery: 34 governments of 1801–1815 that the tree lacked, each with its source and date, and five new territories (the United Kingdom, the Austrian Empire and the kingdoms of Italy, Holland and Westphalia). Next: 6.9.0, the rulers of 1801–1815 not yet in the tree (Louis XVIII, Ferdinand VII, Mustafa IV, Mahmud II, the kings of Etruria); the Atlas to 1815 moves to 6.10.0.
 

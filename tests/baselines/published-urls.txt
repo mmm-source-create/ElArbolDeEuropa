@@ -1288,6 +1288,7 @@
 /en/person/charles-ix-of-sweden
 /en/person/charles-john-amadeus-of-savoy
 /en/person/charles-leopold-of-mecklenburg-schwerin
+/en/person/charles-louis-of-bourbon
 /en/person/charles-louis-of-the-palatinate
 /en/person/charles-martel-of-anjou
 /en/person/charles-of-austria-teschen
@@ -1342,6 +1343,7 @@
 /en/person/christian-v-of-denmark
 /en/person/christian-vi-of-denmark
 /en/person/christian-vii-of-denmark
+/en/person/christian-viii-of-denmark
 /en/person/christiane-eberhardine-of-brandenburg-bayreuth
 /en/person/christina-gyllenstierna
 /en/person/christina-of-denmark
@@ -1742,6 +1744,7 @@
 /en/person/ferdinand-of-majorca
 /en/person/ferdinand-of-portugal
 /en/person/ferdinand-vi-of-spain
+/en/person/ferdinand-vii-of-spain
 /en/person/ferdinando-carlo-gonzaga
 /en/person/ferdinando-gonzaga
 /en/person/ferdinando-i-de-medici
@@ -2807,6 +2810,7 @@
 /en/person/louis-i-of-bavaria
 /en/person/louis-i-of-bourbon
 /en/person/louis-i-of-bourbon-conde
+/en/person/louis-i-of-etruria
 /en/person/louis-i-of-flanders
 /en/person/louis-i-of-hungary
 /en/person/louis-i-of-orleans
@@ -2858,6 +2862,7 @@
 /en/person/louis-xiv-of-france
 /en/person/louis-xv-of-france
 /en/person/louis-xvi-of-france
+/en/person/louis-xviii-of-france
 /en/person/louisa-ulrika-of-prussia
 /en/person/louise-amalia-of-brunswick-wolfenbuttel
 /en/person/louise-elisabeth-of-orleans
@@ -2916,6 +2921,7 @@
 /en/person/magnus-vi-of-norway
 /en/person/mahaut-of-artois
 /en/person/mahmud-i
+/en/person/mahmud-ii
 /en/person/major-alfonso-de-meneses
 /en/person/mamuka-of-imereti
 /en/person/manfred-iii-of-saluzzo
@@ -3083,6 +3089,7 @@
 /en/person/maria-luisa-gabriella-of-savoy
 /en/person/maria-luisa-of-parma
 /en/person/maria-luisa-of-spain
+/en/person/maria-luisa-of-spain-queen-of-etruria
 /en/person/maria-magdalena-of-austria
 /en/person/maria-manuela-of-portugal
 /en/person/maria-miloslavskaya
@@ -3321,6 +3328,7 @@
 /en/person/mustafa-i
 /en/person/mustafa-ii
 /en/person/mustafa-iii
+/en/person/mustafa-iv
 /en/person/muzio-attendolo-sforza
 /en/person/nanni-todeschini
 /en/person/napoleon-bonaparte
@@ -4990,6 +4998,7 @@
 /en/territory/duchy-of-styria
 /en/territory/duchy-of-the-archipelago
 /en/territory/duchy-of-verden
+/en/territory/duchy-of-warsaw
 /en/territory/duchy-pounding-of-opole-raciborz
 /en/territory/dulkadr-beylicate
 /en/territory/dunkerque
@@ -5009,6 +5018,7 @@
 /en/territory/eirate-of-sivas
 /en/territory/electorate-of-cologne
 /en/territory/electorate-of-mainz
+/en/territory/electorate-of-salzburg
 /en/territory/electorate-of-treveris
 /en/territory/electorate-of-trier
 /en/territory/emirate-artuquida-de-mardin
@@ -5118,6 +5128,7 @@
 /en/territory/goppingen-imperial-estate
 /en/territory/gorizia
 /en/territory/granada
+/en/territory/grand-duchy-of-wurzburg
 /en/territory/gravina
 /en/territory/great-britain
 /en/territory/great-horde
@@ -5251,6 +5262,7 @@
 /en/territory/kievan-rus
 /en/territory/kildare
 /en/territory/kingdom-of-corsica
+/en/territory/kingdom-of-etruria
 /en/territory/kingdom-of-galicia-and-lodomeria
 /en/territory/kingdom-of-holland
 /en/territory/kingdom-of-italy
@@ -5630,6 +5642,7 @@
 /en/territory/principality-of-calenberg
 /en/territory/principality-of-chernigov
 /en/territory/principality-of-dmitrov
+/en/territory/principality-of-elba
 /en/territory/principality-of-galich-mersky
 /en/territory/principality-of-gottingen
 /en/territory/principality-of-gran-perm
@@ -7724,6 +7737,7 @@
 /es/persona/carlos-ix-de-suecia
 /es/persona/carlos-juan-amadeo-de-saboya
 /es/persona/carlos-leopoldo-de-mecklemburgo-schwerin
+/es/persona/carlos-luis-de-borbon
 /es/persona/carlos-luis-del-palatinado
 /es/persona/carlos-manuel-de-saboya-carignano
 /es/persona/carlos-manuel-i-de-saboya
@@ -7906,6 +7920,7 @@
 /es/persona/cristian-v-de-dinamarca
 /es/persona/cristian-vi-de-dinamarca
 /es/persona/cristian-vii-de-dinamarca
+/es/persona/cristian-viii-de-dinamarca
 /es/persona/cristiana-eberardina-de-brandeburgo-bayreuth
 /es/persona/cristina-de-dinamarca
 /es/persona/cristina-de-francia
@@ -8349,6 +8364,7 @@
 /es/persona/fernando-maria-de-baviera
 /es/persona/fernando-rodriguez-de-castro
 /es/persona/fernando-vi-de-espana
+/es/persona/fernando-vii-de-espana
 /es/persona/ferrante-gonzaga
 /es/persona/filiberto-i-de-saboya
 /es/persona/filiberto-ii-de-saboya
@@ -9344,6 +9360,7 @@
 /es/persona/luis-i-de-borbon
 /es/persona/luis-i-de-borbon-conde
 /es/persona/luis-i-de-espana
+/es/persona/luis-i-de-etruria
 /es/persona/luis-i-de-flandes
 /es/persona/luis-i-de-hesse
 /es/persona/luis-i-de-orleans
@@ -9385,6 +9402,7 @@
 /es/persona/luis-xiv-de-francia
 /es/persona/luis-xv-de-francia
 /es/persona/luis-xvi-de-francia
+/es/persona/luis-xviii-de-francia
 /es/persona/luisa-amalia-de-brunswick-wolfenbuttel
 /es/persona/luisa-borja
 /es/persona/luisa-de-coligny
@@ -9415,6 +9433,7 @@
 /es/persona/magnus-iv-de-suecia
 /es/persona/magnus-vi-de-noruega
 /es/persona/mahmud-i
+/es/persona/mahmud-ii
 /es/persona/mamuka-de-imericia
 /es/persona/manfredo-de-atenas
 /es/persona/manfredo-i-de-sicilia
@@ -9626,6 +9645,7 @@
 /es/persona/maria-leopoldina-de-austria
 /es/persona/maria-leszczynska
 /es/persona/maria-luisa-de-austria-duquesa-de-parma
+/es/persona/maria-luisa-de-borbon-reina-de-etruria
 /es/persona/maria-luisa-de-espana
 /es/persona/maria-luisa-de-hesse-kassel
 /es/persona/maria-luisa-de-parma
@@ -9781,6 +9801,7 @@
 /es/persona/mustafa-i
 /es/persona/mustafa-ii
 /es/persona/mustafa-iii
+/es/persona/mustafa-iv
 /es/persona/muzio-attendolo-sforza
 /es/persona/nanni-todeschini
 /es/persona/napoleon-bonaparte
@@ -10718,6 +10739,7 @@
 /es/territorio/ducado-de-estiria
 /es/territorio/ducado-de-neopatria
 /es/territorio/ducado-de-siewierz
+/es/territorio/ducado-de-varsovia
 /es/territorio/ducado-de-verden
 /es/territorio/ducado-del-archipielago
 /es/territorio/ducados-de-bremen-verden
@@ -10735,6 +10757,7 @@
 /es/territorio/ejercito-zaporogo
 /es/territorio/electorado-de-colonia
 /es/territorio/electorado-de-maguncia
+/es/territorio/electorado-de-salzburgo
 /es/territorio/electorado-de-treveris
 /es/territorio/emirato-artuquida-de-harput
 /es/territorio/emirato-artuquida-de-hasankeyf
@@ -10812,6 +10835,7 @@
 /es/territorio/goppingen-patrimonio-imperial
 /es/territorio/gorizia
 /es/territorio/gran-bretana
+/es/territorio/gran-ducado-de-wurzburg
 /es/territorio/gran-horda
 /es/territorio/granada
 /es/territorio/gravina
@@ -11068,6 +11092,7 @@
 /es/territorio/principado-de-calenberg
 /es/territorio/principado-de-chernigov
 /es/territorio/principado-de-dmitrov
+/es/territorio/principado-de-elba
 /es/territorio/principado-de-galich-merski
 /es/territorio/principado-de-gottingen
 /es/territorio/principado-de-gran-perm
@@ -11146,6 +11171,7 @@
 /es/territorio/ravensberg
 /es/territorio/regimientos-de-ucrania-slobidska
 /es/territorio/reino-de-corcega
+/es/territorio/reino-de-etruria
 /es/territorio/reino-de-galicia-y-lodomeria
 /es/territorio/reino-de-holanda
 /es/territorio/reino-de-italia

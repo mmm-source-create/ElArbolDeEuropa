@@ -9,6 +9,8 @@ export const TERRITORY_REGION={
  'República francesa':1, // 6.1.3: Napoleon’s consulate
  // 6.8.0: the kingdoms of 1801–1815.
  'Reino Unido':2,'Imperio austríaco':3,'Reino de Westfalia':3,'Reino de Italia':4,'República Cisalpina':4,'Reino de Holanda':1,
+ // 6.9.0: Etruria, Warsaw, Elba, Salzburg and Würzburg.
+ 'Reino de Etruria':4,'Principado de Elba':4,'Ducado de Varsovia':6,'Electorado de Salzburgo':3,'Gran Ducado de Würzburg':3,
  ...Object.fromEntries(Object.keys(review.entities).map(name => [name,3])),
  ...Object.fromEntries(Object.entries(completion.entities).map(([name,entity]) => [name,entity.sourceKeys.includes('eastPrussia')?5:3])),
  "Arzobispado de Riga":5,

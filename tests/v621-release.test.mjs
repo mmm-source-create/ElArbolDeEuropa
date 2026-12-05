@@ -24,7 +24,7 @@ test('the third Medieval Lands pass and the DBI articles document more than 900 
   }
   const {totals} = coverageReport(PERSONAS);
   const all = Object.values(totals).reduce((a, b) => a + b, 0);
-  assert.equal(all, 14274); // 6.8.0: 34 governments of 1801–1815. 6.5.5: sixteen rulers and their claims (+53). 6.5.4: three MacCarthys, two Castiglione and their claims (+13). 6.5.3: four MacCarthys and their father, birth and death claims (+7). 6.5.2: Constance I of Sicily (+4), her marriage to Henry VI and her motherhood of Frederick II (+2). 6.4.6: five claims of Beatrice I and Barbarossa. 6.5.1: Henry VI (+8) and the merged Frederick I of Württemberg (−4).
+  assert.equal(all, 14342); // 6.9.0: eight rulers of 1801–1815 and 40 governments. 6.8.0: 34 governments of 1801–1815. 6.5.5: sixteen rulers and their claims (+53). 6.5.4: three MacCarthys, two Castiglione and their claims (+13). 6.5.3: four MacCarthys and their father, birth and death claims (+7). 6.5.2: Constance I of Sicily (+4), her marriage to Henry VI and her motherhood of Frederick II (+2). 6.4.6: five claims of Beatrice I and Barbarossa. 6.5.1: Henry VI (+8) and the merged Frederick I of Württemberg (−4).
   // 6.4.1: 214 reviewed facts accompany the doges and margraves. 6.4.5: 17 family claims.
   // 6.0.20 left 6 994 documented claims (53.3 %); this release must add at least six points.
   assert.ok(totals.documented / all >= 0.593, `${totals.documented} / ${all}`);
