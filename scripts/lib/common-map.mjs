@@ -49,3 +49,26 @@ export async function currentCommonMapTimeline({force = false, onYear} = {}) {
   fs.writeFileSync(COMMON_MAP_FILE, JSON.stringify(timeline) + '\n');
   return {timeline, reused: false};
 }
+
+// 6.11.0 · The common map of 1789–1815 by change points.
+export const COMMON_MAP_DAYS_FILE = path.join(projectRoot, 'src/generated/commonMapDays.json');
+export async function computeCommonMapDays({onPoint} = {}) {
+  const [{PERSONAS}, {europeMosaicOnDay}, {buildCommonMapDays}] = await Promise.all([
+    import('../../src/data/personas.js'), import('../../src/cartography/europePanorama.js'),
+    import('../../src/cartography/commonMapDays.js')]);
+  const read = name => JSON.parse(fs.readFileSync(mapDataFile(name), 'utf8'));
+  const data = read('corridor-locations.json');
+  data.burgundy = read('burgundian-locations.json');
+  return buildCommonMapDays(day => europeMosaicOnDay(data, day, PERSONAS), data, {onPoint});
+}
+export async function currentCommonMapDays({force = false, onPoint} = {}) {
+  const inputHash = commonMapInputHash();
+  if (!force && fs.existsSync(COMMON_MAP_DAYS_FILE)) {
+    const existing = JSON.parse(fs.readFileSync(COMMON_MAP_DAYS_FILE, 'utf8'));
+    if (existing.inputHash === inputHash) return {days: existing, reused: true};
+  }
+  const days = {...await computeCommonMapDays({onPoint}), inputHash};
+  fs.mkdirSync(path.dirname(COMMON_MAP_DAYS_FILE), {recursive: true});
+  fs.writeFileSync(COMMON_MAP_DAYS_FILE, JSON.stringify(days) + '\n');
+  return {days, reused: false};
+}

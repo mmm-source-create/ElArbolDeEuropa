@@ -16,7 +16,8 @@ import {pilotJurisdictionsFor,mapLocationsForGovernment} from './locationMapPilo
 import {REINO_COLOR, datedTerritoryColor, idsDeGobiernoEnAño} from './kingdomMaps.js';
 const CURATED_COLORS=new Set([...Object.values(REINO_COLOR),...Object.values(MAP_COLORS)].filter(c=>typeof c==='string'&&c.startsWith('#')).map(c=>c.toLowerCase()));
 import {territorialIdentity} from './territorialIdentity.js';
-import {isNapoleonicYear,napoleonicMosaicAt} from './napoleonic/napoleonicMap.js';
+import {isNapoleonicYear,napoleonicMosaicAt,napoleonicMosaicOnDay} from './napoleonic/napoleonicMap.js';
+import {civilDate} from '../domain/time/dayModel.js';
 
 export function governmentTableAt(people,year,collectives=[]) {
  const rows=new Map();
@@ -79,6 +80,15 @@ const POLITY_GROUPS=new Set(['herencia-borgonona','paises-bajos','monarquia-hisp
 export function europeMosaicAt(data,year,people) {
  if(isNapoleonicYear(year))return napoleonicMosaicAt(data,year);
  return reviewedEuropeMosaicAt(data,year,people);
+}
+
+// 6.11.0: the panorama of a civil day number. Up to 1800 the map is known by
+// years and shows each year on its 31 December; 1801–1815 change on the day
+// of each dated transfer.
+export function europeMosaicOnDay(data,day,people) {
+ const date=civilDate(day),year=Number(date.slice(0,4));
+ if(isNapoleonicYear(year))return napoleonicMosaicOnDay(data,day);
+ return europeMosaicAt(data,date.endsWith('-12-31')?year:year-1,people);
 }
 
 export function reviewedEuropeMosaicAt(data,year,people) {
