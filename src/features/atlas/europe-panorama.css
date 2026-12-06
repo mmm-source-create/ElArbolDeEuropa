@@ -15,7 +15,7 @@
 .europe-datebar-value:focus-visible{outline:2px solid var(--eade-wine);outline-offset:2px}
 .europe-datebar-value strong{font:500 var(--fs-xl, 18px)/1.2 var(--eade-serif);color:var(--eade-wine)}
 .europe-datebar-value small{font:var(--fs-2xs, 10px) var(--eade-sans);color:var(--eade-muted)}
-.europe-datebar-months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin-top:8px}
+.europe-datebar-months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px}
 .europe-datebar-months button{padding:5px 0;border:1px solid var(--eade-border);border-radius:var(--r-sm, 6px);background:var(--eade-paper);color:var(--eade-muted);font:var(--fs-2xs, 10px) var(--eade-sans);cursor:pointer}
 .europe-datebar-months button[aria-pressed="true"]{background:var(--eade-wine);border-color:var(--eade-wine);color:#fff}
 .europe-datebar-months button{position:relative}

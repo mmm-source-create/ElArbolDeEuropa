@@ -1,7 +1,7 @@
 // 7.0.0 · The date bar of Europa and the «Cambios en este mes» list.
 // Up to 1788 the bar moves by years; from January 1789 to December 1815 by
 // months (V7 proposal, §3–4). A month shows the situation on its last day.
-import {useMemo} from 'react';
+import {useEffect, useMemo, useRef} from 'react';
 import {MONTHLY_FROM, MONTHLY_THROUGH, isMonthlyYear, effectiveMonth, stepAtlasDate, formatMonth, formatAtlasDate} from '../../domain/time/atlasDate.js';
 import {civilDate, civilRange, mandatosAlFinalDelMes} from '../../domain/time/dayModel.js';
 import {atlasChangeIndex, changesInMonth, monthsWithChanges} from '../../cartography/atlasChanges.js';
@@ -23,8 +23,9 @@ export function describeChange(change, locale) {
     : `${en ? 'Ends' : 'Termina'}: ${change.persona.nombre} · ${place}`;
 }
 
-// 7.0.4 · The bar shows the date and the months; its buttons are gone. «Siguiente cambio» and the player
-// live in the global year bar. The date still answers the keyboard.
+// 7.0.4 · «Siguiente cambio» and the player live in the global year bar.
+// 7.0.5 · In a month the grey card holds only the twelve months: the title above already names the month.
+// The months answer the keyboard as the date did. Before 1789 the card states the year and how the bar moves.
 export function EuropeDateBar({year, month, onDateChange, locale = 'es'}) {
   const en = locale === 'en', tr = (es, english) => en ? english : es;
   const current = effectiveMonth(year, month);
@@ -32,6 +33,12 @@ export function EuropeDateBar({year, month, onDateChange, locale = 'es'}) {
   const step = (delta, unit = 'month') => go(stepAtlasDate({year, month: current}, delta, {unit, min: TL_MIN, max: TL_MAX}));
   const index = useMemo(() => atlasChangeIndex(PERSONAS), []);
   const changed = monthsWithChanges(index);
+  // After a keyboard step the focus follows the selected month.
+  const months = useRef(null);
+  useEffect(() => {
+    const group = months.current;
+    if (group?.contains(document.activeElement)) group.querySelector('[aria-pressed="true"]')?.focus();
+  }, [current]);
   const onKeyDown = event => {
     const delta = {ArrowLeft: -1, ArrowDown: -1, ArrowRight: 1, ArrowUp: 1}[event.key];
     if (delta) { event.preventDefault(); step(delta, event.shiftKey ? 'year' : 'month'); return; }
@@ -39,24 +46,28 @@ export function EuropeDateBar({year, month, onDateChange, locale = 'es'}) {
     if (event.key === 'Home') { event.preventDefault(); go({year: DATE_BAR_HOME, month: null}); }
     if (event.key === 'End') { event.preventDefault(); go({year: MONTHLY_THROUGH, month: `${MONTHLY_THROUGH}-12`}); }
   };
-  const label = current ? formatMonth(current, locale) : String(year);
+  const keys = tr('Flechas: un mes; Mayús + flechas: un año; Inicio: 1200; Fin: diciembre de 1815.','Arrows: one month; Shift + arrows: one year; Home: 1200; End: December 1815.');
+  if (current) return <section className="europe-datebar" aria-label={tr('Fecha del panorama','Date of the overview')}>
+    <div className="europe-datebar-months" role="group" ref={months} onKeyDown={onKeyDown}
+      aria-label={tr(`Meses de ${year}. El punto marca los meses con cambios fechados. ${keys}`,`Months of ${year}. The dot marks months with dated changes. ${keys}`)}>
+      {SHORT[en ? 'en' : 'es'].map((name, i) => {
+        const value = `${year}-${String(i + 1).padStart(2, '0')}`;
+        const has = changed.has(value);
+        return <button key={i} type="button" aria-pressed={value === current} data-changes={has || undefined}
+          aria-label={`${formatMonth(value, locale)}${has ? tr(' · con cambios',' · with changes') : ''}`} onClick={() => go({year, month: value})}>{name}</button>;
+      })}
+    </div>
+  </section>;
+  const label = String(year);
   return <section className="europe-datebar" aria-label={tr('Fecha del panorama','Date of the overview')}>
     <div className="europe-datebar-main">
       <div className="europe-datebar-value" role="slider" tabIndex={0} onKeyDown={onKeyDown}
         aria-label={tr('Fecha. Flechas: un mes desde 1789 (un año antes); Mayús + flechas: un año; Inicio: 1200; Fin: diciembre de 1815.','Date. Arrows: one month from 1789 (one year before); Shift + arrows: one year; Home: 1200; End: December 1815.')}
         aria-valuemin={TL_MIN} aria-valuemax={TL_MAX} aria-valuenow={year} aria-valuetext={label}>
         <strong>{label}</strong>
-        <small>{current ? tr('Situación al final del mes','Situation at the end of the month') : year < MONTHLY_FROM ? tr('Por años hasta 1788 · por meses de 1789 a 1815','By year until 1788 · by month from 1789 to 1815') : tr('Por años','By year')}</small>
+        <small>{year < MONTHLY_FROM ? tr('Por años hasta 1788 · por meses de 1789 a 1815','By year until 1788 · by month from 1789 to 1815') : tr('Por años','By year')}</small>
       </div>
     </div>
-    {current && <div className="europe-datebar-months" role="group" aria-label={tr(`Meses de ${year}. El punto marca los meses con cambios fechados.`,`Months of ${year}. The dot marks months with dated changes.`)}>
-      {SHORT[en ? 'en' : 'es'].map((name, i) => {
-        const value = `${year}-${String(i + 1).padStart(2, '0')}`;
-        const has = changed.has(value);
-        return <button key={value} type="button" aria-pressed={value === current} data-changes={has || undefined}
-          aria-label={`${formatMonth(value, locale)}${has ? tr(' · con cambios',' · with changes') : ''}`} onClick={() => go({year, month: value})}>{name}</button>;
-      })}
-    </div>}
   </section>;
 }
 

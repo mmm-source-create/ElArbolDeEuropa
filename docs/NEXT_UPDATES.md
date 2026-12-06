@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[7.0.5](releases/7.0.5.md) deja solo los meses en el cuadro de fecha y separa por territorio los cinco traspasos que reunían días distintos; 176 traspasos, 141 con día, 14 con mes y 21 solo con año, todos con motivo. Siguiente: llevar el mes a la cronología, los protagonistas y la ficha.
+
 [7.0.4](releases/7.0.4.md) limita el año global a 1815, deja un solo botón de «Siguiente cambio» y fecha 55 límites de gobierno y 16 traspasos (quedan 10 límites y 22 traspasos solo con año, todos con motivo). Siguiente: llevar el mes a la cronología, los protagonistas y la ficha.
 
 [7.0.3](releases/7.0.3.md) pinta Hannover con el color británico, quita los selectores del reproductor, añade a Carlos Guillermo Fernando de Brunswick, Karađorđe y Miloš Obrenović y fecha Benevento, Neuchâtel y Módena (quedan 38 traspasos solo con año). Siguiente: los traspasos y límites que siguen solo con año.
@@ -29,6 +31,8 @@
 [6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy.
 
 [6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
+
+Release 7.0.5 leaves only the months in the date card and splits by territory the five transfers that grouped different days; 176 transfers, 141 with a day, 14 with a month and 21 with only a year, each with its reason. Next: bringing the month to the chronology, the protagonists and the profile.
 
 Release 7.0.4 limits the global year to 1815, leaves a single “Next change” button and dates 55 government bounds and 16 transfers (10 bounds and 22 transfers remain year-only, each with its reason). Next: bringing the month to the chronology, the protagonists and the profile.
 

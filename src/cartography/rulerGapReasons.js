@@ -60,7 +60,7 @@ export const RULER_GAP_REASONS = Object.freeze([
   {label:  "Cáucaso norte · poderes locales", from:  1789, through:  1815, kind:  "sin-estado"},
   {label:  "Emirato de los Banu Jálid", from:  1789, through:  1794, kind:  "fuera-del-arbol"},
   {label:  "Turcomanos · tribus", from:  1789, through:  1815, kind:  "sin-estado"},
-  {label:  "Territorios reservados al Emperador", from:  1806, through:  1812, kind:  "ocupacion"},
+  {label:  "Territorios reservados al Emperador", from:  1806, through:  1813, kind:  "ocupacion"},
   {label:  "Daguestán · poderes locales", from:  1789, through:  1812, kind:  "sin-estado"},
   {label:  "Daguestán bajo soberanía rusa", from:  1813, through:  1815, kind:  "ocupacion"},
   {label:  "Toscana", from:  1800, through:  1800, kind:  "ocupacion", note:  "Toscana en 1800, entre la salida de Fernando III (1799) y el reino de Etruria (1801).", noteEn:  "Tuscany in 1800, between the departure of Ferdinand III (1799) and the Kingdom of Etruria (1801)."},

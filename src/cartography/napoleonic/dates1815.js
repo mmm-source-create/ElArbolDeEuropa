@@ -56,6 +56,18 @@ const S = {
   hanover: {title: 'HIS-Data · Kurfürstentum Hannover', url: 'https://www.his-data.de/objekt/9/3/7/hannover,kfst.htm'},
   jourdan: {title: 'Annie Jourdan · Correspondance générale de Napoléon Bonaparte, tome 10, introduction (Fondation Napoléon)',
     url: `${NAPOLEON_ORG}/articles/correspondance-generale-de-napoleon-bonaparte-tome-10-un-grand-empire-mars-1810-mars-1811-introduction-au-volume/`},
+  // 7.0.5 · Sources of the transfers that grouped several days.
+  duesseldorf1806: {title: 'Stadtarchiv Düsseldorf · Zeitleiste 1806', url: 'https://www.duesseldorf.de/stadtarchiv/stadtgeschichte/zeitleiste/zeitleiste-05-1800-bis-1850/1806'},
+  repnin: {title: 'Erhard Hexelschneider · Repnin-Wolkonski, Nikolai Grigorjewitsch · Sächsische Biografie (ISGV)',
+    url: 'https://saebi.isgv.de/files/saebi/pdf/3304_Nikolai_Grigorjewitsch_Repnin-Wolkonski_(1778-1845).pdf'},
+  dalberg: {title: 'Karl Georg Bockenheimer · Dalberg, Karl Theodor Anton Maria von · Allgemeine Deutsche Biographie 4 (1876)',
+    url: 'https://www.deutsche-biographie.de/gnd118720961.html#adbcontent'},
+  eastFrisia: {title: 'Rudolf Nassua · Die Franzosenzeit 1810–1813 in Ostfriesland (Ostfriesische Landschaft, Arbeitsgruppe der Ortschronisten, 2009)',
+    url: 'https://www.ostfriesischelandschaft.de/fileadmin/user_upload/BIBLIOTHEK/Ortschronisten/Die_Franzosenzeit_in_Ostfriesland.pdf'},
+  vincke: {title: 'Alfred Stern · Vincke, Ludwig Freiherr von · Allgemeine Deutsche Biographie 39 (1895)',
+    url: 'https://www.deutsche-biographie.de/sfz83811.html#adbcontent'},
+  pius7Return: {title: 'Jean-Marc Ticchi · «Et il revint chez lui par un autre chemin : le retour de Pie VII de Fontainebleau à Rome (23 janvier - 24 mai 1814)», Benedictina 61 (2014)',
+    url: 'https://latraceclaraz.org/images/Le_retour_de_PieVII_de_Fontainebleau_a_Rome.pdf'},
   kassel: {title: 'Christian Bruno von Kłobuczyński · Die letzten Monate der westphälischen Herrschaft in Kassel (ibf-kassel.de, 2013)',
     url: 'https://www.ibf-kassel.de/pdf/Die%20letzten%20Monate%20der%20westph%C3%A4lischen%20Herrschaft%20in%20Kassel.pdf'},
   berg: {title: 'Christian Hallen y Karl-Heinz Kieckers · Drei Landesherren 1806 bis 1813 (napoleon-online.de)',
@@ -113,6 +125,7 @@ export const DATE_EVENTS = Object.freeze({
   fin: ['fin del dominio anterior', 'end of the previous rule'],
   vigor: ['entrada en vigor', 'entry into force'],
   renuncia: ['abdicación del soberano anterior', 'abdication of the previous sovereign'],
+  decreto: ['decreto de concesión', 'decree of grant'],
 });
 
 const d = (on, event, source, locator, locatorEn = locator) => ({on, event, source: {...source, locator, locatorEn}});
@@ -138,7 +151,7 @@ export const TRANSFER_DATES = Object.freeze({
   'imperio-1804': d('1804-05-18', 'senadoconsulto', S.departements, 'sénatus-consulte du 28 floréal an XII (18 mai 1804)'),
   'liguria-1805': d('1805-06-06', 'anexion', S.departements, 'Le 6 juin 1805, la France annexe la Ligurie'),
   'ragusa-1806': d('1806-05-27', 'entrada', S.dubrovnik, 'entrada francesa, 27. V. 1806', 'French entry, 27. V. 1806'),
-  ...Object.fromEntries(['rheinbund-baviera', 'rheinbund-berg', 'rheinbund-hesse', 'rheinbund-nassau', 'arenberg-dulmen', 'primado']
+  ...Object.fromEntries(['rheinbund-baviera', 'rheinbund-berg', 'berg-rheinbund', 'rheinbund-hesse', 'rheinbund-nassau', 'arenberg-dulmen', 'primado']
     .map(name => [`${name}-1806`, RHEINBUND])),
   ...Object.fromEntries(['westfalia', 'dominios', 'cottbus', 'varsovia', 'bialystok', 'danzig'].map(name => [`${name}-1807`, TILSIT_P])),
   'jonicas-1807': d('1807-07-07', 'firma', S.tilsitR, 'artículo secreto del tratado del 7 de julio de 1807', 'secret article of the treaty of 7 July 1807'),
@@ -177,6 +190,8 @@ export const TRANSFER_DATES = Object.freeze({
     'his representative took office in The Hague on 9 Jun 1806'),
   ...Object.fromEntries(['baden-gd', 'hesse-gd'].map(name => [`${name}-1806`, d('1806-07-12', 'firma', S.rheinbund,
     'fecha del Acta, 12 de julio de 1806; título de gran duque, art. 5', 'date of the Act, 12 July 1806; title of grand duke, art. 5')])),
+  'berg-1806': d('1806-03-15', 'decreto', S.duesseldorf1806, 'Napoleón dio Berg y Cléveris a Murat «mit einem Dekret vom selben Tag», el 15 de marzo de 1806',
+    'Napoleon gave Berg and Cleves to Murat “mit einem Dekret vom selben Tag”, 15 March 1806'),
   'sajonia-reino-1806': d('1806-12-11', 'firma', S.saxony, '«Durch den Frieden zu Posen vom 11. Decbr. 1806 […] nahm den königlichen Titel an»'),
   'varsovia-1813': d('1813-03-31', 'gobierno', S.warsawGovernor, 'el gobernador general ruso tomó posesión en Varsovia el 19/31 mar. 1813 (juliano/gregoriano)',
     'the Russian Governor General took office in Warsaw on 19/31 Mar 1813 (Julian/Gregorian)'),
@@ -206,6 +221,8 @@ export const TRANSFER_DATES = Object.freeze({
     'the Russian army crossed the Dniester on 10 November 1806 (the source does not state the calendar; in either it falls in November)'),
   'marcas-1808': d('1808-04', 'union', S.italyBritannica, '«The Marche became part of the Italian kingdom in April 1808»'),
   'roma-1809': d('1809-05-17', 'anexion', S.jourdan, 'anexión «des États romains (17 mai 1809)»', 'annexation “des États romains (17 mai 1809)”'),
+  'francfort-1810': d('1810-03-01', 'decreto', S.dalberg, 'el Gran Ducado de Fráncfort, con Fulda y Hanau, y la sucesión de Eugenio por orden de Napoleón «(1. März 1810)»',
+    'the Grand Duchy of Frankfurt, with Fulda and Hanau, and Eugène’s succession by Napoleon’s order “(1. März 1810)”'),
   'hannover-westfalia-1810': d('1810-01-14', 'firma', S.hanover, 'acuerdo del 14.01.1810: el electorado, salvo Lauenburgo, pasa a Westfalia',
     'arrangement of 14.01.1810: the electorate, except Lauenburg, passes to Westphalia'),
   'besarabia-1812': d('1812-05-28', 'firma', S.bucharest, 'tratado de Bucarest «semnat la 16 (28) mai 1812», 16 de mayo juliano, 28 gregoriano',
@@ -219,6 +236,15 @@ export const TRANSFER_DATES = Object.freeze({
   'bremen-lubeck-1813': d('1813-11-06', 'fin', S.bremen, '«am 6. November 1813 das Ende der Herrschaft Frankreichs in Bremen»'),
   'oldenburg-1813': d('1813-11-21', 'regreso', S.oldenburg, '«am 21. November 1813 kehrte der vertriebene Peter Friedrich Ludwig nach Oldenburg zurück»'),
   'lubeck-1813': d('1813-12', 'entrada', S.luebeck, '«Die endgültige Befreiung kam Anfang Dezember 1813 mit dem Einzug von Marschall Bernadotte»'),
+  // 7.0.5 · The Allied administration of 1813, territory by territory.
+  'sajonia-1813': d('1813-10-22', 'gobierno', S.repnin, '«Vom 22.10.1813 bis 8.11.1814 übte R. die Funktion des russischen Generalgouverneurs in Sachsen aus»'),
+  'westfalia-resto-1813': d('1813-10-26', 'fin', S.kassel, 'Jerónimo dejó Kassel el 26 de octubre de 1813: «Der König Hieronymus Napoleon reiste am 26. ab»',
+    'Jérôme left Kassel on 26 October 1813: “Der König Hieronymus Napoleon reiste am 26. ab”'),
+  'frisia-oriental-1813': d('1813-11-08', 'fin', S.eastFrisia, '«Die französische Herrschaft endete am 08. November 1813»'),
+  'weser-rin-1813': d('1813-11-21', 'gobierno', S.vincke, '«am 21. November 1813 von Hardenberg zum Civilgouverneur für die Provinzen zwischen Weser und Rhein berufen»'),
+  ...Object.fromEntries(['aliados-1813', 'francfort-1813'].map(id => [id, d('1813-12-14', 'gobierno', S.dalberg,
+    'los aliados, «am 14. December 1813», devolvieron a Fráncfort la inmediatez imperial y pusieron una administración en el resto del Estado primacial',
+    'the Allies, “am 14. December 1813”, gave Frankfurt back its imperial immediacy and set an administration over the rest of the primatial state')])),
   'brunswick-1813': d('1813-12-22', 'regreso', S.brunswick, 'el duque volvió a Brunswick «Am 22. Decbr. 1813»', 'the duke returned to Brunswick “Am 22. Decbr. 1813”'),
   'lombardia-1814': d('1814-04', 'entrada', S.milan, '«an insurrection in Milan on April 20 allowed the Austrians to occupy the entire region»'),
   'hamburgo-1814': d('1814-05-30', 'entrega', S.hamburg, '«Am 30. Mai 1814 wurde […] Hamburg durch die Franzosen wieder übergeben und sie zogen ab»'),
@@ -255,6 +281,8 @@ export const TRANSFER_DATES = Object.freeze({
   'hannover-1807': d('1807-08-18', 'gobierno', S.hanover, '«18.08.1807-1810 […] Rest unter Militärverwaltung von Frankreich»'),
   ...Object.fromEntries(['tirol-sur', 'tirol-este'].map(name => [`${name}-1810`, d('1810-02-28', 'firma', S.tyrol,
     '«In der Folge des Vertrags von Paris vom 28.2.1810 musste Bayern den Süden Tirols […] an das Königreich Italien abtreten, Osttirol und Innichen an die illyrischen Provinzen»')])),
+  'roma-1814': d('1814-05-24', 'regreso', S.pius7Return, 'el regreso de Pío VII «de Fontainebleau à Rome (23 janvier - 24 mai 1814)»',
+    'Pius VII’s return “de Fontainebleau à Rome (23 janvier - 24 mai 1814)”'),
   'lucca-1814': d('1814-03-13', 'fin', S.bonaparte1814, '«Élisa dut quitter Lucques le 13 mars en direction de Gênes»'),
   'parma-1814': d('1814-04-11', 'firma', S.fontainebleau, 'tratado de Fontainebleau del 11 de abril de 1814, art. V: Parma, Plasencia y Guastalla, para María Luisa',
     'Treaty of Fontainebleau of 11 April 1814, art. V: Parma, Piacenza and Guastalla, for Marie-Louise'),
@@ -267,16 +295,13 @@ export const UNDATED_REASONS = Object.freeze({
   'solo-ano': ['Las fuentes leídas solo dan el año.', 'The sources read give only the year.'],
   'entrega': ['Se conoce la firma del año anterior, no el día de la entrega efectiva.',
     'The signature of the previous year is known, not the day of the effective handover.'],
-  'varias-fechas': ['Reúne celdas que cambiaron en días distintos del año.', 'It groups cells that changed on different days of the year.'],
 });
 
 const HANDOVER = ['presburgo-baviera-1806', 'presburgo-salzburgo-1806',
   'presburgo-wurttemberg-1806', 'presburgo-baden-1806', 'baviera-1810'];
-const SEVERAL = ['berg-1806', 'aliados-1813', 'noroeste-1813', 'legaciones-1814', 'frisia-prusia-1814'];
 
 export function undatedReason(transferId) {
   if (TRANSFER_DATES[transferId]) return null;
   if (HANDOVER.includes(transferId)) return 'entrega';
-  if (SEVERAL.includes(transferId)) return 'varias-fechas';
   return 'solo-ano';
 }
