@@ -2243,6 +2243,170 @@ export const EVENTOS_HISTORICOS = [
       "Noruega"
     ]
   },
+  // 7.0.2 · The Coalition Wars (Napoléon & Empire; Larousse gives the alternative dates noted).
+  {
+    "id": "COALICION_1_1792",
+    "timeline": "principal",
+    "desde": 1792,
+    "hasta": 1797,
+    "titulo": "Primera Coalición",
+    "categoria": "guerra",
+    "descripcion": "Las monarquías europeas se coaligan contra la Francia revolucionaria. La paz de Campoformio (18 de octubre de 1797) cierra la guerra con Austria. Larousse la data en 1793–1797.",
+    "personas": [
+      "FRAN2HRE",
+      "FREDWIL2PRU"
+    ],
+    "fuentes": [
+      {
+        "titulo": "Napoléon & Empire · European coalitions from 1792 to 1815",
+        "url": "https://napoleon-empire.org/en/coalitions.php"
+      },
+      {
+        "titulo": "Larousse · Encyclopédie · coalition",
+        "url": "https://www.larousse.fr/encyclopedie/divers/coalition/34726"
+      }
+    ]
+  },
+  {
+    "id": "COALICION_2_1798",
+    "timeline": "principal",
+    "desde": 1798,
+    "hasta": 1802,
+    "titulo": "Segunda Coalición",
+    "categoria": "guerra",
+    "descripcion": "Una nueva coalición combate a Francia mientras Bonaparte está en Egipto. Austria firma la paz de Lunéville (9 de febrero de 1801) y Gran Bretaña la de Amiens (25 de marzo de 1802). Larousse la data en 1799–1802.",
+    "personas": [
+      "FRAN2HRE",
+      "PAUL1RUS",
+      "NAPOLEON1"
+    ],
+    "fuentes": [
+      {
+        "titulo": "Napoléon & Empire · European coalitions from 1792 to 1815",
+        "url": "https://napoleon-empire.org/en/coalitions.php"
+      },
+      {
+        "titulo": "Larousse · Encyclopédie · coalition",
+        "url": "https://www.larousse.fr/encyclopedie/divers/coalition/34726"
+      }
+    ]
+  },
+  {
+    "id": "COALICION_3_1805",
+    "timeline": "principal",
+    "anio": 1805,
+    "titulo": "Tercera Coalición",
+    "categoria": "guerra",
+    "descripcion": "Formada en julio y agosto de 1805 contra el Imperio francés. Tras Austerlitz, la paz de Presburgo (26 de diciembre de 1805) obliga a Austria a ceder Venecia, el Tirol y sus posesiones de Suabia.",
+    "personas": [
+      "NAPOLEON1",
+      "FRAN2HRE",
+      "ALEXANDER1RUS"
+    ],
+    "fuentes": [
+      {
+        "titulo": "Napoléon & Empire · European coalitions from 1792 to 1815",
+        "url": "https://napoleon-empire.org/en/coalitions.php"
+      },
+      {
+        "titulo": "Larousse · Encyclopédie · coalition",
+        "url": "https://www.larousse.fr/encyclopedie/divers/coalition/34726"
+      }
+    ]
+  },
+  {
+    "id": "COALICION_4_1806",
+    "timeline": "principal",
+    "desde": 1806,
+    "hasta": 1807,
+    "titulo": "Cuarta Coalición",
+    "categoria": "guerra",
+    "descripcion": "Prusia y Rusia combaten a Napoleón. Los tratados de Tilsit (7 y 9 de julio de 1807) quitan a Prusia sus tierras al oeste del Elba y la mayor parte de sus provincias polacas, y crean el reino de Westfalia y el Ducado de Varsovia.",
+    "personas": [
+      "NAPOLEON1",
+      "FREDWIL3PRU",
+      "ALEXANDER1RUS"
+    ],
+    "fuentes": [
+      {
+        "titulo": "Napoléon & Empire · European coalitions from 1792 to 1815",
+        "url": "https://napoleon-empire.org/en/coalitions.php"
+      },
+      {
+        "titulo": "Larousse · Encyclopédie · coalition",
+        "url": "https://www.larousse.fr/encyclopedie/divers/coalition/34726"
+      }
+    ]
+  },
+  {
+    "id": "COALICION_5_1809",
+    "timeline": "principal",
+    "anio": 1809,
+    "titulo": "Quinta Coalición",
+    "categoria": "guerra",
+    "descripcion": "Austria reanuda la guerra en abril de 1809. La paz de Viena (14 de octubre de 1809) le quita Salzburgo, Galitzia occidental y las tierras que forman las Provincias Ilirias. Larousse la data en abril–octubre de 1809.",
+    "personas": [
+      "NAPOLEON1",
+      "FRAN2HRE"
+    ],
+    "fuentes": [
+      {
+        "titulo": "Napoléon & Empire · European coalitions from 1792 to 1815",
+        "url": "https://napoleon-empire.org/en/coalitions.php"
+      },
+      {
+        "titulo": "Larousse · Encyclopédie · coalition",
+        "url": "https://www.larousse.fr/encyclopedie/divers/coalition/34726"
+      }
+    ]
+  },
+  {
+    "id": "COALICION_6_1813",
+    "timeline": "principal",
+    "desde": 1813,
+    "hasta": 1814,
+    "titulo": "Sexta Coalición",
+    "categoria": "guerra",
+    "descripcion": "Tras la retirada de Rusia, los aliados derrotan a Napoleón. El tratado de París del 30 de mayo de 1814 devuelve Francia a sus fronteras de 1792. Larousse la da por terminada con la abdicación del 6 de abril de 1814.",
+    "personas": [
+      "NAPOLEON1",
+      "ALEXANDER1RUS",
+      "FREDWIL3PRU",
+      "FRAN2HRE"
+    ],
+    "fuentes": [
+      {
+        "titulo": "Napoléon & Empire · European coalitions from 1792 to 1815",
+        "url": "https://napoleon-empire.org/en/coalitions.php"
+      },
+      {
+        "titulo": "Larousse · Encyclopédie · coalition",
+        "url": "https://www.larousse.fr/encyclopedie/divers/coalition/34726"
+      }
+    ]
+  },
+  {
+    "id": "COALICION_7_1815",
+    "timeline": "principal",
+    "anio": 1815,
+    "titulo": "Séptima Coalición",
+    "categoria": "guerra",
+    "descripcion": "Las potencias se coaligan de nuevo cuando Napoleón regresa de Elba en marzo de 1815. Tras su derrota, el segundo tratado de París (20 de noviembre de 1815) cierra la guerra.",
+    "personas": [
+      "NAPOLEON1",
+      "LUIS18FRA"
+    ],
+    "fuentes": [
+      {
+        "titulo": "Napoléon & Empire · European coalitions from 1792 to 1815",
+        "url": "https://napoleon-empire.org/en/coalitions.php"
+      },
+      {
+        "titulo": "Larousse · Encyclopédie · coalition",
+        "url": "https://www.larousse.fr/encyclopedie/divers/coalition/34726"
+      }
+    ]
+  },
   {
     "id": "NORUEGA_1814",
     "timeline": "principal",

@@ -10,6 +10,7 @@ import {tributaryLayerRelation,tributaryLayerRelations,relationCoversLocation} f
 import {ORANGE_NASSAU,ENGLISH_CROWN_COLOR,frenchFiefColor,aragonVassalColor,tributaryColor, overlordMarkColor} from './mapColors.js';
 import {franceLowCountriesPoliticalKeys} from './regions/franceLowCountriesRoutes.js';
 import {governmentGroupsAt} from '../domain/government/governmentPresentation.js';
+import {personaEnDia} from '../domain/time/dayModel.js';
 import {vidaEnAnio} from '../domain/time/europeYear.js';
 import {atlasPoliticalMosaicAt,atlasMosaicPalette} from './atlasMosaic.js';
 import {pilotJurisdictionsFor,mapLocationsForGovernment} from './locationMapPilot.js';
@@ -40,7 +41,8 @@ export function governmentTableAt(people,year,collectives=[]) {
 
 // A transparent editorial selection: current story steps and recorded events,
 // filtered by documentary life or an effective government in the chosen year.
-export function protagonistsAt(people,year,stories=[],events=[]) {
+// 7.0.2: with a day (monthly view), the governments shown are those in force on that day.
+export function protagonistsAt(people,year,stories=[],events=[],day=null) {
  const byId=new Map(people.map(p=>[p.id,p])), candidates=new Map();
  const add=(id,reason,story=null)=>{
   const person=byId.get(id);if(!person||!vidaEnAnio(person,year))return;
@@ -59,7 +61,7 @@ export function protagonistsAt(people,year,stories=[],events=[]) {
  // Fill a sparse editorial year with named sovereigns already recorded in the
  // Atlas. The card states its government-based reason instead of a story link.
  if(candidates.size<8) {
-  const rulers=people.filter(p=>!candidates.has(p.id)&&vidaEnAnio(p,year)).map(person=>({person,groups:governmentGroupsAt(person,year,{view:'panorama'}).filter(g=>g.kind==='sovereign')}))
+  const rulers=people.filter(p=>!candidates.has(p.id)&&vidaEnAnio(p,year)).map(person=>({person,groups:governmentGroupsAt(personaEnDia(person,day),year,{view:'panorama'}).filter(g=>g.kind==='sovereign')}))
    .filter(e=>e.groups.length&&/\b(rey|reina|emperador|emperatriz|sult[aá]n|zar|papa)\b/i.test(e.person.titulo||''))
    .sort((a,b)=>b.groups.length-a.groups.length||a.person.nombre.localeCompare(b.person.nombre,'es'));
   for(const {person,groups} of rulers.slice(0,8-candidates.size)){add(person.id,`Gobierno registrado: ${groups.map(g=>g.label).join(' · ')}`);candidates.get(person.id).score=0;}

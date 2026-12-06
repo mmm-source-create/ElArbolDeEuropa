@@ -154,8 +154,8 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
   const politicalIndex = useMemo(() => selectedRegionId && Number.isInteger(anioGlobal)
     ? buildPoliticalMapIndex(PERSONAS, anioGlobal, pilotData, {includeClaims: true, includeDependencies: true, day: monthDay}) : new Map(), [selectedRegionId, anioGlobal, pilotData, monthDay]);
   const inspectedRegion = useMemo(() => selectedRegionId && Number.isInteger(anioGlobal)
-    ? inspectMapRegion(selectedRegionId, anioGlobal, politicalIndex, pilotData) : null,
-  [selectedRegionId, anioGlobal, politicalIndex, pilotData]);
+    ? inspectMapRegion(selectedRegionId, anioGlobal, politicalIndex, pilotData, monthDay) : null,
+  [selectedRegionId, anioGlobal, politicalIndex, pilotData, monthDay]);
   // Dragging re-renders on every pointer move; keep the region context stable.
   const pilotContext = useMemo(() => selectedRegionId && Number.isInteger(anioGlobal)
     ? pilotLocationContext(pilotData, selectedRegionId, anioGlobal, seleccion?.id, monthDay) : [],
@@ -170,9 +170,9 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
     && reinadosActivos(seleccion, anioGlobal, { soloEfectivos: true })
       .some((gobierno) => gobierno.territorio === 'Sacro Imperio'));
   const imperialOverlayIds = useMemo(()=>panorama && pilotData && Number.isInteger(anioGlobal)
-    ? pilotImperialFrameFor(pilotData,anioGlobal) : [],[panorama,pilotData,anioGlobal]);
+    ? pilotImperialFrameFor(pilotData,anioGlobal,monthDay) : [],[panorama,pilotData,anioGlobal,monthDay]);
   const imperialReferenceActive = hasImperialOffice && Number.isInteger(anioGlobal)
-    && pilotImperialFrameFor(pilotData, anioGlobal).length > 0;
+    && pilotImperialFrameFor(pilotData, anioGlobal, monthDay).length > 0;
 
   useEffect(() => {
     if (!containerRef.current) return;
@@ -316,7 +316,7 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
       pintadosRef.current = new Set();
 
       if (imperialReferenceActive) {
-        pilotImperialFrameFor(pilotData, anioGlobal).forEach((id) => {
+        pilotImperialFrameFor(pilotData, anioGlobal, monthDay).forEach((id) => {
           const target = buscarElemento(id);
           if (!target) return;
           target.style.setProperty('fill', '#a49b8e', 'important');

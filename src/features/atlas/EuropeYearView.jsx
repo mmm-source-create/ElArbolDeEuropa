@@ -6,6 +6,7 @@ import {CalendarDays, Crown, Share2, Users} from 'lucide-react';
 import {MapaEuropa} from './MapaEuropa.jsx';
 import {EuropeDateBar, EuropeMonthChanges} from './EuropeDateBar.jsx';
 import {effectiveMonth, formatMonth} from '../../domain/time/atlasDate.js';
+import {civilRange, personaEnDia} from '../../domain/time/dayModel.js';
 import {PERSONAS} from '../../data/personas.js';
 import {EVENTOS_HISTORICOS,HISTORIAS} from '../../data/historias.js';
 import {CRISIS} from '../../content/sucesiones/index.js';
@@ -48,7 +49,9 @@ export default function EuropeYearView({year,month=null,onSelect,onEvent,onYearC
  const updateView=patch=>onViewStateChange ? onViewStateChange(patch) : setLocalView(value=>({...value,...patch}));
  const {peopleLimit,eventCategory}=view;
  const result=useMemo(()=>europaEnAnio({personas:PERSONAS,anio:year,eventos:EVENTOS_HISTORICOS,crisis:CRISIS,uniones:UNIONES_CORONAS}),[year]);
- const protagonists=useMemo(()=>protagonistsAt(PERSONAS,year,HISTORIAS,result.eventos),[year,result.eventos]);
+ // 7.0.2: in a month, the protagonists' governments are those in force at its end.
+ const protagonistDay=month?civilRange(effectiveMonth(year,month))?.last??null:null;
+ const protagonists=useMemo(()=>protagonistsAt(PERSONAS,year,HISTORIAS,result.eventos,protagonistDay),[year,result.eventos,protagonistDay]);
  const categories=[...new Set(result.eventos.map(e=>e.categoria||'otros'))];
  const currentCategory=categories.includes(eventCategory)?eventCategory:'all';
  const events=result.eventos.filter(e=>currentCategory==='all'||e.categoria===currentCategory).toSorted((a,b)=>(a.desde??a.anio)-(b.desde??b.anio)||a.titulo.localeCompare(b.titulo,locale));
@@ -77,7 +80,7 @@ export default function EuropeYearView({year,month=null,onSelect,onEvent,onYearC
    <div className="europe-person-grid">{protagonists.slice(0,peopleLimit).map(({person,reasons,stories})=>{const image=IMAGENES_PERSONAS[person.id];return <article key={person.id}>
     <button className="europe-person-card" onClick={()=>onSelect(person.id)}>
      {image?<img {...responsiveImage(image.archivo,'66px')} alt={en?`Portrait of ${person.nombre}`:(image.alt||`Retrato de ${person.nombre}`)} loading="lazy" style={{objectPosition:image.encuadre}}/>:<span className="europe-person-initial" aria-hidden="true">{person.nombre[0]}</span>}
-     <span><strong>{person.nombre}</strong><small>{governmentSummary(person,year).map(term).join(' · ')||term(person.titulo)}</small><span>{en ? englishProtagonistReason(reasons[0], stories) : reasons[0]}</span></span>
+     <span><strong>{person.nombre}</strong><small>{governmentSummary(personaEnDia(person,protagonistDay),year).map(term).join(' · ')||term(person.titulo)}</small><span>{en ? englishProtagonistReason(reasons[0], stories) : reasons[0]}</span></span>
     </button>
     <div className="europe-person-context">{stories.map(story=><a key={story.id} href={translatedEquivalent(`/es/historia/${slugPublico(story.titulo)}`,locale)}>{en ? englishStoryTitle(story) : story.titulo} →</a>)}{image&&<details><summary>{tr('Imagen y derechos','Image and rights')}</summary><p>{term(image.tipo)} · {image.autor} · {image.fecha}</p><a href={image.fuenteUrl}>{tr('Fuente','Source')}</a> · <a href={image.derechosUrl}>{image.derechos}</a></details>}</div>
    </article>;})}</div>

@@ -18613,7 +18613,7 @@
           "nombre": "Elizabeth of Bosnia",
           "slug": "isabel-de-bosnia",
           "dinastia": "Kotromanić",
-          "resumen": "Daughter of Stephen II of Bosnia, married Louis I of Hungary. His daughters Mary and Eduviges extended connections with the Hungarian and Polish crowns. Its Bosnian provenance allows it to follow a different family line from that of its cousin Tvrtko, who remained in the front of Bosnia."
+          "resumen": "Daughter of Stephen II of Bosnia, she married Louis I of Hungary. Her daughters Mary and Jadwiga carried the connection to the Hungarian and Polish crowns. Her Bosnian origin makes it possible to follow a family line different from that of her cousin Tvrtko, who remained at the head of Bosnia."
         },
         {
           "id": "ISABAUSTRIAPOL",
@@ -19282,7 +19282,7 @@
       "LADI3": "He gathered the crowns of Poland and Hungary in full Ottoman expansion. He died in the battle of Varna, whose outcome ended the cross-campaign he was leading.",
       "CASI4": "King of Poland and grand duke of Lithuania whose numerous offspring extended to the Jagellons for several crowns of Central Europe. His victory over the Teutonic Order reinforced Poland's regional weight.",
       "ISABELHAB": "Consort of the House of Habsburg. Associated with Poland.",
-      "ISABBOS": "Daughter of Stephen II of Bosnia, married Louis I of Hungary. His daughters Mary and Eduviges extended connections with the Hungarian and Polish crowns. Its Bosnian provenance allows it to follow a different family line from that of its cousin Tvrtko, who remained in the front of Bosnia.",
+      "ISABBOS": "Daughter of Stephen II of Bosnia, she married Louis I of Hungary. Her daughters Mary and Jadwiga carried the connection to the Hungarian and Polish crowns. Her Bosnian origin makes it possible to follow a family line different from that of her cousin Tvrtko, who remained at the head of Bosnia.",
       "ISABAUSTRIAPOL": "Consort of the House of Habsburg. Associated with Poland, Austria.",
       "CATAUSTRIAPOL": "Consort of the House of Habsburg. Associated with Poland, Austria.",
       "BONASFORZA": "The daughter of Gian Galeazzo Sforza and Isabella of Aragon married Sigismund I of Poland in 1518. She influenced the court in Kraków and returned to her Duchy of Bari in 1556, where she died.",
@@ -21079,7 +21079,7 @@
           "titulo": "Tsar",
           "clase": "Tsardom",
           "condicion": "Effective rule",
-          "nota": "A short reign of less than two months between Boris Godunov and Dmitri I, and we have been to share the year 1605.",
+          "nota": "A short reign of less than two months between Boris Godunov and Dmitri I, both within the year 1605.",
           "persona": {
             "id": "FEODOR2GODUNOV",
             "nombre": "Feodor II of Russia",
@@ -27137,7 +27137,7 @@
             "nombre": "Andronikos II Palaiologos",
             "slug": "andronico-ii-paleologo",
             "dinastia": "Palaiologos",
-            "resumen": "I reduce the military resources of the Byzantine Empire in a context of serious fiscal difficulties. The arrival of the Catalan Company and the war with its grandson Andronikos III made the crisis worse."
+            "resumen": "He reduced the military resources of the Byzantine Empire amid serious fiscal difficulties. The arrival of the Catalan Company and the war with his grandson Andronikos III made the crisis worse."
           }
         },
         {
@@ -27303,7 +27303,7 @@
           "nombre": "Andronikos II Palaiologos",
           "slug": "andronico-ii-paleologo",
           "dinastia": "Palaiologos",
-          "resumen": "I reduce the military resources of the Byzantine Empire in a context of serious fiscal difficulties. The arrival of the Catalan Company and the war with its grandson Andronikos III made the crisis worse."
+          "resumen": "He reduced the military resources of the Byzantine Empire amid serious fiscal difficulties. The arrival of the Catalan Company and the war with his grandson Andronikos III made the crisis worse."
         },
         {
           "id": "IRENEANGELINA",
@@ -27524,7 +27524,7 @@
     },
     "people": {
       "ANAESTV": "Noble of the House of Árpád. Associated with Byzantium.",
-      "ANDRO2": "I reduce the military resources of the Byzantine Empire in a context of serious fiscal difficulties. The arrival of the Catalan Company and the war with its grandson Andronikos III made the crisis worse.",
+      "ANDRO2": "He reduced the military resources of the Byzantine Empire amid serious fiscal difficulties. The arrival of the Catalan Company and the war with his grandson Andronikos III made the crisis worse.",
       "IRENEANGELINA": "Consort of the House of Angelo. Associated with Germany, Byzantium.",
       "MICHAEL9PALA": "Son of Andronikos II, associated with the throne as co-emperor. He led campaigns against the Turks and the Catalan Company without success, and died before his father in 1320.",
       "ANDRO3PALA": "Byzantine Emperor since 1328 after a civil war against his grandfather Andronikos II. He lost almost all of Asia Minor to the Ottomans, but he recovered Tesalia and the Epirus.",

@@ -185,8 +185,22 @@ REBELION_SUECA_1434|Rebellion against Eric of Pomerania
 BRUNKEBERG_1471|Battle of Brunkeberg
 ESTOCOLMO_1520|The conquest and bloodbath of Stockholm
 VASA_ELECCION_1523|Gustav Vasa is elected king
-NORUEGA_1814|Norway changes union`.split('\n').map(line=>line.split('|')));
+NORUEGA_1814|Norway changes union
+COALICION_1_1792|First Coalition
+COALICION_2_1798|Second Coalition
+COALICION_3_1805|Third Coalition
+COALICION_4_1806|Fourth Coalition
+COALICION_5_1809|Fifth Coalition
+COALICION_6_1813|Sixth Coalition
+COALICION_7_1815|Seventh Coalition`.split('\n').map(line=>line.split('|')));
 export const TIMELINE_DESCRIPTIONS={
+ COALICION_1_1792:"The European monarchies form a coalition against revolutionary France. The Peace of Campo Formio (18 October 1797) ends the war with Austria. Larousse dates it to 1793–1797.",
+ COALICION_2_1798:"A new coalition fights France while Bonaparte is in Egypt. Austria signs the Peace of Lunéville (9 February 1801) and Britain the Peace of Amiens (25 March 1802). Larousse dates it to 1799–1802.",
+ COALICION_3_1805:"Formed in July and August 1805 against the French Empire. After Austerlitz, the Peace of Pressburg (26 December 1805) forces Austria to cede Venice, Tyrol and its Swabian possessions.",
+ COALICION_4_1806:"Prussia and Russia fight Napoleon. The Treaties of Tilsit (7 and 9 July 1807) take from Prussia its lands west of the Elbe and most of its Polish provinces, and create the Kingdom of Westphalia and the Duchy of Warsaw.",
+ COALICION_5_1809:"Austria resumes the war in April 1809. The Peace of Vienna (14 October 1809) takes Salzburg, West Galicia and the lands that form the Illyrian Provinces from it. Larousse dates it to April–October 1809.",
+ COALICION_6_1813:"After the retreat from Russia, the Allies defeat Napoleon. The Treaty of Paris of 30 May 1814 returns France to its frontiers of 1792. Larousse ends it with the abdication of 6 April 1814.",
+ COALICION_7_1815:"The powers form a coalition again when Napoleon returns from Elba in March 1815. After his defeat, the second Treaty of Paris (20 November 1815) ends the war.",
  MAGNA_CARTA:'John of England accepts Magna Carta, a landmark in negotiated limits on royal power.',
  CONSTANTINOPLA_1261:'Michael VIII Palaiologos recovers Constantinople and restores the Byzantine Empire under the Palaiologos dynasty.',
  VISPERAS_SICILIANAS:'The Sicilian rebellion breaks Angevin rule on the island and opens a long Mediterranean dispute with the Crown of Aragon.',

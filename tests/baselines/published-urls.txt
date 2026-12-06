@@ -1248,6 +1248,7 @@
 /en/person/charles-frederick-duke-of-holstein-gottorp
 /en/person/charles-frederick-of-baden
 /en/person/charles-gonzaga-of-rethel
+/en/person/charles-grand-duke-of-baden
 /en/person/charles-i-de-armagnac
 /en/person/charles-i-gonzaga
 /en/person/charles-i-of-albret
@@ -1908,6 +1909,7 @@
 /en/person/frederick-vi-of-baden-durlach
 /en/person/frederick-vi-of-denmark
 /en/person/frederick-vii-of-baden-durlach
+/en/person/frederick-william-duke-of-brunswick
 /en/person/frederick-william-i-of-prussia
 /en/person/frederick-william-i-of-saxony-weimar
 /en/person/frederick-william-ii-of-prussia
@@ -3332,6 +3334,7 @@
 /en/person/muzio-attendolo-sforza
 /en/person/nanni-todeschini
 /en/person/napoleon-bonaparte
+/en/person/napoleon-louis-bonaparte
 /en/person/natalya-naryshkina
 /en/person/natela-jakeli
 /en/person/neagoe-basarab
@@ -7685,6 +7688,7 @@
 /es/persona/carlos-de-aragon-de-gurrea
 /es/persona/carlos-de-aragon-de-gurrea-duque-de-villahermosa
 /es/persona/carlos-de-austria-teschen
+/es/persona/carlos-de-baden
 /es/persona/carlos-de-blois
 /es/persona/carlos-de-borbon-vendome
 /es/persona/carlos-de-calabria
@@ -8232,6 +8236,7 @@
 /es/persona/federico-eugenio-de-wurttemberg
 /es/persona/federico-francisco-i-de-mecklemburgo-schwerin
 /es/persona/federico-guillermo-de-brandeburgo
+/es/persona/federico-guillermo-de-brunswick
 /es/persona/federico-guillermo-de-mecklemburgo-schwerin
 /es/persona/federico-guillermo-i-de-prusia
 /es/persona/federico-guillermo-i-de-sajonia-weimar
@@ -9806,6 +9811,7 @@
 /es/persona/muzio-attendolo-sforza
 /es/persona/nanni-todeschini
 /es/persona/napoleon-bonaparte
+/es/persona/napoleon-luis-bonaparte
 /es/persona/natalia-naryshkina
 /es/persona/natela-jakeli
 /es/persona/neagoe-basarab

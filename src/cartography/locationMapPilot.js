@@ -172,8 +172,8 @@ let imperialFrameCache = {data:null, year:null, ids:[]};
 // geometric crosswalk. It ignores regional political precedence: a reviewed
 // owner of a cell does not take it out of the Empire's legal scope. The
 // corridor layer of the same name is only the accepted 1512/1648 snapshot.
-export function pilotImperialFrameFor(data, year) {
-  if (data && isNapoleonicYear(year)) return napoleonicImperialFrame(data, pilotImperialFrameFor(data, data.through), year);
+export function pilotImperialFrameFor(data, year, day = null) {
+  if (data && isNapoleonicYear(year)) return napoleonicImperialFrame(data, pilotImperialFrameFor(data, data.through), year, day);
   if (!data || !Number.isInteger(year) || year < data.from || year > data.through) return [];
   if (imperialFrameCache.data !== data || imperialFrameCache.year !== year) {
     const crosswalk = data.locationCrosswalk?.newIdsByOldId || {};
@@ -186,8 +186,8 @@ export function pilotImperialFrameFor(data, year) {
   return [...imperialFrameCache.ids];
 }
 
-function imperialFrameContext(data, entry, id, year) {
-  if (!pilotImperialFrameFor(data, year).includes(id)) return [];
+function imperialFrameContext(data, entry, id, year, day = null) {
+  if (!pilotImperialFrameFor(data, year, day).includes(id)) return [];
   const reference = imperialFrameReference(year);
   return [{name: territorialLabel(entry.name, year), layerName: entry.name, corridor: entry.corridor,
     note: reference.note, source: reference.url, activeReason: reference.locator, correction: null}];
@@ -381,7 +381,7 @@ export function pilotLocationContext(data, id, year, personId = null, day = null
   const superseded = supersededRegionalLayers(data, year);
   const entries = reviewedMapLayers(data).filter(entry => !superseded.has(entry.name));
   const corridor = entries.flatMap(entry => {
-    if (entry.name === IMPERIAL_FRAME_LAYER) return imperialFrameContext(data, entry, id, year);
+    if (entry.name === IMPERIAL_FRAME_LAYER) return imperialFrameContext(data, entry, id, year, day);
     if (!reviewedLayerLocations(data, entry, year).includes(id)) return [];
     const extension = authorityExtensionFor(entry.name, year);
     const evidence = reviewedLayerEvidence(entry, year);

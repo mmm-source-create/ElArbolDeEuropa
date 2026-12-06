@@ -13,9 +13,16 @@ import {V535_ENGLISH_PROFILES} from './v535Profiles.js';
 import {V536_ENGLISH_PROFILES} from './v536Profiles.js';
 import {V6_PEOPLE} from './v6/index.js';
 import {reviewPersonProfiles} from './personNameReview607.js';
+import {NICKNAMES_702} from '../../evidence/governments702.js';
+
+// 7.0.2: documented nicknames of the Napoleonic era, in their English form.
+const withNicknames702 = profiles => ({...profiles, ...Object.fromEntries(Object.entries(NICKNAMES_702)
+  .filter(([id]) => profiles[id])
+  .map(([id, entry]) => [id, {...profiles[id], nickname: entry.en,
+    aliases: [...new Set([...(profiles[id].aliases || []), ...entry.alias])]}]))});
 // Editorial translations of complete Spanish profiles. Canonical IDs, dates,
 // relationships and territorial keys are supplied by the shared generator.
-export const COMPLETE_ENGLISH_PROFILES = reviewPersonProfiles({
+export const COMPLETE_ENGLISH_PROFILES = reviewPersonProfiles(withNicknames702({
   ...REVIEWED_FOURTH_200_PROFILES,
   GUSTAV2ADOLFO: {
   "name": "Gustav II Adolf of Sweden",
@@ -127,4 +134,4 @@ export const COMPLETE_ENGLISH_PROFILES = reviewPersonProfiles({
   // people already had, so their pages and links do not change.
   ...Object.fromEntries(V612_IDS.filter(id=>!V6_PEOPLE[id]).map(id=>[id,{...V607_PROFILES[id],biography:V607_PROFILES[id].sections.map(section=>section[1]).join('\n\n')}])),
   ...Object.fromEntries(V612_IDS.filter(id=>V6_PEOPLE[id]).map(id=>[id,{...V607_PROFILES[id],biography:V607_PROFILES[id].sections.map(section=>section[1]).join('\n\n'),name:V6_PEOPLE[id].name,role:V6_PEOPLE[id].role||V607_PROFILES[id].role,nickname:V6_PEOPLE[id].nickname||'',aliases:[...new Set([...(V6_PEOPLE[id].aliases||[]),...(V607_PROFILES[id].aliases||[])])],...(V6_PEOPLE[id].slugName?{slugName:V6_PEOPLE[id].slugName}:{})}])),
-});
+}));

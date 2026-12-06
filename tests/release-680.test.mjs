@@ -1,4 +1,5 @@
 import test from 'node:test';
+import {NOTES_702} from '../src/evidence/governments702.js';
 import assert from 'node:assert/strict';
 import {PERSONAS} from '../src/data/personas.js';
 import {TERRITORIOS} from '../src/data/territorios.js';
@@ -25,7 +26,8 @@ test('6.8.0: every new government of 1801–1815 is in the tree, cited and bilin
       assert.equal(Number(value.slice(0, 4)), field === 'desdeFecha' ? g.desde : g.hasta, `${r.person} ${r.territorio}`);
     }
     assert.equal(g.calendarioFechas, 'gregoriano');
-    assert.equal(NOTES_680[g.nota], r.noteEn);
+    // 7.0.2: Murat's Berg note is revised with the day he ceded the grand duchy.
+    assert.equal(NOTES_680[g.nota] ?? NOTES_702[g.nota], r.person === 'JOAQUINMURAT' && r.territorio === 'Berg' ? NOTES_702[g.nota] : r.noteEn);
     const review = CLAIM_REVIEWS[datedGovernmentClaimId(r)];
     assert.equal(review?.certainty, 'documented', `${r.person} ${r.territorio}`);
     assert(r.sources.every(s => s.locator && s.locatorEn && SOURCES.some(entry => entry.url === s.url)), r.person);
