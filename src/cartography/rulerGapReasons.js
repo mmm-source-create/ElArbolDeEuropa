@@ -18,7 +18,6 @@ export const RULER_GAP_KINDS = Object.freeze({
 
 export const RULER_GAP_REASONS = Object.freeze([
   // 7.0.2
-  {label: "Serbia insurgente", from: 1804, through: 1815, kind: "fuera-del-arbol", note: "Karađorđe, jefe del primer levantamiento, y Miloš Obrenović, del segundo, aún no están en el árbol.", noteEn: "Karađorđe, leader of the First Uprising, and Miloš Obrenović, of the Second, are not yet in the tree."},
   {label: "Portugal bajo ocupación francesa", from: 1807, through: 1807, kind: "ocupacion"},
   {label:  "República francesa", from:  1793, through:  1800, kind:  "colectivo"},
   {label:  "Persia", from:  1789, through:  1815, kind:  "fuera-del-arbol"},
@@ -98,7 +97,6 @@ export const RULER_GAP_REASONS = Object.freeze([
   {label:  "República de Ragusa", from:  1789, through:  1805, kind:  "colectivo"},
   {label:  "Bayreuth-Kulmbach", from:  1789, through:  1791, kind:  "fuera-del-arbol"},
   {label:  "Kanato de Ereván", from:  1789, through:  1815, kind:  "fuera-del-arbol"},
-  {label:  "Principado de Brunswick-Wolfenbüttel", from:  1789, through:  1806, kind:  "fuera-del-arbol", note: "Carlos Guillermo Fernando, duque hasta 1806, aún no está en el árbol; desde el 22 de diciembre de 1813 gobierna su hijo Federico Guillermo.", noteEn: "Charles William Ferdinand, duke until 1806, is not yet in the tree; from 22 December 1813 his son Frederick William rules."},
   {label:  "Valais", from:  1789, through:  1797, kind:  "colectivo"},
   {label:  "Dalmacia austríaca", from:  1797, through:  1805, kind:  "celda-sin-mandato", note:  "Dalmacia austríaca de 1797–1805: Francisco II está en el árbol, pero ningún mandato suyo cubre aún estas celdas.", noteEn:  "Austrian Dalmatia of 1797–1805: Francis II is in the tree, but none of his mandates covers these cells yet."},
   {label:  "Ragusa bajo ocupación francesa", from:  1806, through:  1808, kind:  "ocupacion"},

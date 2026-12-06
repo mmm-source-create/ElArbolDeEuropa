@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[7.0.3](releases/7.0.3.md) pinta Hannover con el color británico, quita los selectores del reproductor, añade a Carlos Guillermo Fernando de Brunswick, Karađorđe y Miloš Obrenović y fecha Benevento, Neuchâtel y Módena (quedan 38 traspasos solo con año). Siguiente: los traspasos y límites que siguen solo con año.
+
 [7.0.2](releases/7.0.2.md) añade a Napoleón y Napoleón Luis en Berg, a Carlos de Baden y a Federico Guillermo de Brunswick, una auditoría de huecos de gobernante, 47 traspasos más con día o mes (quedan 41 solo con año), Portugal ocupado, Serbia insurgente, la Pomerania sueca hasta 1815, las siete guerras de coalición y los apodos napoleónicos. Siguiente: los 41 traspasos y 65 límites solo anuales que quedan y llevar el mes a la cronología, los protagonistas y la ficha.
 
 [7.0.1](releases/7.0.1.md) revisa los mapas de 1801–1815: gobernantes que faltaban (Dinamarca, Islandia, Reino Unido, Finlandia), Suecia y Noruega con un solo color desde 1814, reproductor de meses e historial de cada región en el inspector. Siguiente: los gobernantes que aún faltan (Baden, Brunswick, Berg) con una auditoría de huecos, fechar lo solo anual y llevar el mes a la cronología.
@@ -25,6 +27,8 @@
 [6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy.
 
 [6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
+
+Release 7.0.3 paints Hanover in the British colour, removes the player selectors, adds Charles William Ferdinand of Brunswick, Karađorđe and Miloš Obrenović, and dates Benevento, Neuchâtel and Modena (38 transfers remain year-only). Next: the transfers and bounds still year-only.
 
 Release 7.0.2 adds Napoleon and Napoléon Louis in Berg, Charles of Baden and Frederick William of Brunswick, a ruler-gap audit, 47 more transfers with a day or month (41 remain year-only), occupied Portugal, insurgent Serbia, Swedish Pomerania until 1815, the seven Coalition Wars and the Napoleonic nicknames. Next: the 41 transfers and 65 bounds still year-only, and bringing the month to the chronology, the protagonists and the profile.
 

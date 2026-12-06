@@ -818,6 +818,8 @@ const fallbackTerritoryColor = territorio => FALLBACK_TERRITORY_COLORS[fnv1a(ter
 const PERSONAL_TERRITORY_COLORS = Object.freeze({
   León:'#B09B4A','Condado de Barcelona':'#A87539',Valencia:'#A45967',Cerdeña:'#577C62',
   Piamonte:'#758B4E',Ravensberg:'#648593',
+  // 7.0.3: the duchy keeps the green of its map polity when Charles William Ferdinand paints it.
+  'Principado de Brunswick-Wolfenbüttel':'hsl(147.3 48.0% 52.0%)',
 });
 // The Castilian presidios enter the shared Spanish palette in 1516, with the crowns.
 export const datedTerritoryColor=(territory,year)=>territory==='Presidios españoles del Magreb'&&year<1516?REINO_COLOR.Castilla:REINO_COLOR[territory];
