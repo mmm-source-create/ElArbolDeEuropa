@@ -119,6 +119,6 @@ test('6.10.0: the inspector explains every cell with its transfer or the continu
   const [context] = pilotLocationContext(data, 'Magdeburg', 1808);
   assert.match(context.note, /Tilsit/);
   assert(context.sources.some(source => source.url.includes('tilsit')));
-  const [continuity] = pilotLocationContext(data, 'Lisbon', 1808);
+  const [continuity] = pilotLocationContext(data, 'Lisbon', 1806); // 7.0.2: occupied by Junot from November 1807.
   assert.equal(continuity.note, CONTINUITY_NOTE);
 });

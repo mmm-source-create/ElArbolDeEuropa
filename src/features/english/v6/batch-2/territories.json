@@ -1718,7 +1718,7 @@
             "nombre": "William I of Bavaria-Straubing",
             "slug": "guillermo-i-de-baviera-straubing",
             "dinastia": "Wittelsbach",
-            "resumen": "Duke of Bavaria-Straubing and Count of Hainaut, Holland and Zealand by inheritance from their mother. Their mental illness forced their brother Albert to rule as regent since 1358."
+            "resumen": "Duke of Bavaria-Straubing and Count of Hainaut, Holland and Zeeland by inheritance from his mother. His mental illness forced his brother Albert to rule as regent from 1358."
           }
         },
         {
@@ -1874,7 +1874,7 @@
             "nombre": "William I of Bavaria-Straubing",
             "slug": "guillermo-i-de-baviera-straubing",
             "dinastia": "Wittelsbach",
-            "resumen": "Duke of Bavaria-Straubing and Count of Hainaut, Holland and Zealand by inheritance from their mother. Their mental illness forced their brother Albert to rule as regent since 1358."
+            "resumen": "Duke of Bavaria-Straubing and Count of Hainaut, Holland and Zeeland by inheritance from his mother. His mental illness forced his brother Albert to rule as regent from 1358."
           }
         },
         {
@@ -7157,7 +7157,7 @@
           "nombre": "William I of Bavaria-Straubing",
           "slug": "guillermo-i-de-baviera-straubing",
           "dinastia": "Wittelsbach",
-          "resumen": "Duke of Bavaria-Straubing and Count of Hainaut, Holland and Zealand by inheritance from their mother. Their mental illness forced their brother Albert to rule as regent since 1358."
+          "resumen": "Duke of Bavaria-Straubing and Count of Hainaut, Holland and Zeeland by inheritance from his mother. His mental illness forced his brother Albert to rule as regent from 1358."
         },
         {
           "id": "MARGBRIEGBAV",
@@ -30603,7 +30603,7 @@
         "nombre": "Foxes",
         "slug": "esclaramunda-de-foix",
         "dinastia": "Foix",
-        "resumen": "The daughter of Roger IV of Faix, married James II of Mallorca. That link connected the Pyrenaic house with a monarchy with an island and continental heritage. Through its offspring we can follow the Mediterranean projection of Faix's family."
+        "resumen": "Daughter of Roger IV of Foix, she married James II of Mallorca. That marriage linked the Pyrenean house to a monarchy with island and mainland lands. Through her children the Atlas follows the Mediterranean reach of the house of Foix."
       },
       {
         "id": "ISABMAL",
@@ -41462,13 +41462,13 @@
             "id": "IBNHUDMURCIA",
             "nombre": "Muhammad ibn Hud",
             "slug": "muhammad-ibn-hud",
-            "dinastia": "I went away.",
+            "dinastia": "Hudids",
             "resumen": "Emir of Emirate of al-Andalus, 1228–1238. Emir of the Hudí dynasty."
           }
         }
       ],
       "dinastias": [
-        "I went away."
+        "Hudids"
       ],
       "relacionados": [],
       "personas": [
@@ -41476,7 +41476,7 @@
           "id": "IBNHUDMURCIA",
           "nombre": "Muhammad ibn Hud",
           "slug": "muhammad-ibn-hud",
-          "dinastia": "I went away.",
+          "dinastia": "Hudids",
           "resumen": "Emir of Emirate of al-Andalus, 1228–1238. Emir of the Hudí dynasty."
         }
       ],

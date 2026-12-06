@@ -13,7 +13,9 @@ function localizeClaims() {
 const SPANISH_DISPLAY=Symbol.for('eade.spanish-display');
 
 export function englishLabel(value) {
-  if (typeof value === "string" && value.startsWith("Gobierno registrado: ")) return "Recorded government: " + value.slice(21).split(" · ").map(englishLabel).join(" · ");
+  // 7.0.2: a grouped label («Prusia y Brandeburgo») is translated part by part when every part is known.
+  const grouped = part => { const pieces = part.split(" y "); return pieces.length > 1 && pieces.every(piece => PROFILE_LABELS[piece]) ? pieces.map(piece => PROFILE_LABELS[piece]).join(" and ") : englishLabel(part); };
+  if (typeof value === "string" && value.startsWith("Gobierno registrado: ")) return "Recorded government: " + value.slice(21).split(" · ").map(grouped).join(" · ");
   return value == null ? value : PROFILE_LABELS[value] || value;
 }
 

@@ -53,7 +53,7 @@ test('7.0.0: «Cambios en este mes» lists the dated relays and transfers inside
   assert.deepEqual(transferChangesInMonth('1808-02').map(group => [group.on, group.precision]), [['1808-02', 'mes']]);
   // Known only to the year: never a change of a month.
   assert(!Array.from({length: 12}, (_, i) => transferChangesInMonth(`1806-${String(i + 1).padStart(2, '0')}`)).flat()
-    .some(group => group.transfers.some(t => t.id === 'venecia-1806')));
+    .some(group => group.transfers.some(t => t.id === 'benevento-1806'))); // 7.0.2: Venice is dated
   const march = changesInMonth(PERSONAS, '1808-03');
   assert(march.governments.some(c => c.persona.id === 'CARLOS4ESP' && c.tipo === 'fin' && c.valor === '1808-03-19'));
 });
@@ -98,18 +98,20 @@ test('7.0.0: the URL keeps `anio` and adds `fecha`; sessions keep the month only
 
 test('7.0.0: a month paints, inspects and hatches the map as on its last day', () => {
   const june = civilRange('1806-06').last;
-  // Venice: Kingdom of Italy from 1806, a transfer known only to its year.
-  assert.equal(napoleonicCellAt(data, 'Venice', 1806).polityId, 'reino-italia');
-  assert.equal(napoleonicCellAt(data, 'Venice', 1806, june).kind, 'continuity');
-  const entry = napoleonicRegionalEntries(data, 1806, june).find(e => e.id === 'Venice');
+  // Benevento: a principality from 1806, a transfer known only to its year (7.0.2: Venice now has its day).
+  assert.equal(napoleonicCellAt(data, 'Benevento', 1806).polityId, 'benevento');
+  assert.equal(napoleonicCellAt(data, 'Benevento', 1806, june).kind, 'continuity');
+  const entry = napoleonicRegionalEntries(data, 1806, june).find(e => e.id === 'Benevento');
   assert.equal(entry.imprecise, true);
-  assert.equal(napoleonicRegionalEntries(data, 1806).find(e => e.id === 'Venice').imprecise, false);
-  assert(monthOnMap(days, '1806-06').imprecise.has('Venice'));
+  assert.equal(napoleonicRegionalEntries(data, 1806).find(e => e.id === 'Benevento').imprecise, false);
+  assert(monthOnMap(days, '1806-06').imprecise.has('Benevento'));
   // A ruler's cells follow the day: Louis Bonaparte's Holland until 9 July 1810, Venice for Italy only from 31 December 1806.
   const holland = {territorio: 'Reino de Holanda'}, italy = {territorio: 'Reino de Italia'};
   assert(mapLocationsForGovernment(data, holland, 1810, null, [], civilRange('1810-06').last).includes('Amsterdam'));
   assert(!mapLocationsForGovernment(data, holland, 1810, null, [], civilRange('1810-07').last).includes('Amsterdam'));
-  assert(!mapLocationsForGovernment(data, italy, 1806, null, [], june).includes('Venice'));
+  // 7.0.2: Venice joins the Kingdom of Italy on 1 May 1806.
+  assert(!mapLocationsForGovernment(data, italy, 1806, null, [], civilRange('1806-04').last).includes('Venice'));
+  assert(mapLocationsForGovernment(data, italy, 1806, null, [], june).includes('Venice'));
   assert(mapLocationsForGovernment(data, italy, 1806).includes('Venice'));
   // The hatching is light and on the other diagonal, unlike a dispute.
   const hatched = authorityPatternSpec(['#8E293C'], null, null, true).shapes.filter(s => s.name === 'path');

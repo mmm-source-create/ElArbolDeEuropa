@@ -8,6 +8,8 @@ import {NOTES_680} from '../../evidence/governments680.js';
 import {LABELS_680} from './vocabulary680.js';
 import {NOTES_690} from '../../evidence/governments690.js';
 import {NOTES_701} from '../../evidence/governments701.js';
+import {NOTES_702} from '../../evidence/governments702.js';
+import DATE_NOTES_702 from '../../content/v702/dateNotes.json' with {type: 'json'};
 import {LABELS_690,DATE_NOTES_690} from './vocabulary690.js';
 import {LABELS_644,NOTES_644} from './vocabulary644.js';
 import {MAP_LABELS_642,MAP_NOTES_642} from './mapVocabulary642.js';
@@ -52,6 +54,8 @@ export const PROFILE_LABELS = {
  ...LABELS_641,
  ...LABELS_642, ...MAP_LABELS_642, ...LABELS_645, ...LABELS_646, ...LABELS_651, ...LABELS_652, ...LABELS_653, ...LABELS_654, ...LABELS_655, ...LABELS_680, ...LABELS_690,
  'Tirol y Austria Anterior':'Tyrol and the Austrian Forelands',
+ // 7.0.2
+ 'Gran duque de Berg':'Grand Duke of Berg','Gran duque':'Grand Duke',
  'Horda de Oro':'Golden Horde','Condado de Charolais':'County of Charolais',
  ...LABELS_622,
  ...LABELS_636,...LABELS_638,
@@ -123,7 +127,7 @@ export const ENGLISH_NAMES = {
 
 export const PROFILE_NOTES = {
  ...NOTES_6311,
- ...NOTES_641, ...NOTES_642, ...MAP_NOTES_642, ...NOTES_645, ...NOTES_646, ...NOTES_651, ...NOTES_652, ...NOTES_653, ...NOTES_654, ...NOTES_655, ...NOTES_660, ...NOTES_680, ...NOTES_690, ...DATE_NOTES_690, ...NOTES_701, ...NOTES_6100,
+ ...NOTES_641, ...NOTES_642, ...MAP_NOTES_642, ...NOTES_645, ...NOTES_646, ...NOTES_651, ...NOTES_652, ...NOTES_653, ...NOTES_654, ...NOTES_655, ...NOTES_660, ...NOTES_680, ...NOTES_690, ...DATE_NOTES_690, ...NOTES_701, ...NOTES_702, ...DATE_NOTES_702, ...NOTES_6100,
  ...NOTES_622,
  ...NOTES_636,
  ...NOTES_637,...NOTES_638,...NOTES_ARCHDUCAL_638,

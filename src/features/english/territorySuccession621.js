@@ -139,6 +139,10 @@ export const ENGLISH_SUCCESSION_TEXTS = Object.freeze({
   'Conquista y baño de sangre de Estocolmo': 'Conquest of Stockholm and the Stockholm Bloodbath',
   'Gustavo Vasa es elegido rey': 'Gustav Vasa is elected king',
   'Noruega cambia de unión': 'Norway changes union',
+  // 7.0.2 · The Coalition Wars.
+  'Primera Coalición': 'First Coalition', 'Segunda Coalición': 'Second Coalition', 'Tercera Coalición': 'Third Coalition',
+  'Cuarta Coalición': 'Fourth Coalition', 'Quinta Coalición': 'Fifth Coalition', 'Sexta Coalición': 'Sixth Coalition',
+  'Séptima Coalición': 'Seventh Coalition',
   'Un Vasa es elegido rey de Polonia': 'A Vasa is elected King of Poland',
   'Muere Alejandro III de Escocia': 'Alexander III of Scotland dies',
   'Magnus reúne Suecia y Noruega': 'Magnus unites Sweden and Norway',

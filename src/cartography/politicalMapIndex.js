@@ -203,7 +203,7 @@ export function buildPoliticalMapIndex(personas, year, mapData = null, options =
   return regions;
 }
 
-export function inspectMapRegion(regionId, year, index, mapData = null) {
+export function inspectMapRegion(regionId, year, index, mapData = null, day = null) {
   if (!regionId || !Number.isInteger(year)) return null;
   const allEntries = (index.get(regionId) || []).map(entry => {
     const local = entry.mapScopes?.filter(scope => scope.ids.includes(regionId)) || [];
@@ -218,7 +218,7 @@ export function inspectMapRegion(regionId, year, index, mapData = null) {
     regionId, year, entries: allEntries.filter(e => e.paint !== false),
     claims: allEntries.filter(e => e.paint === false),
     imperialLegalFrame: (mapData
-      ? pilotImperialFrameFor(mapData, year).includes(regionId)
+      ? pilotImperialFrameFor(mapData, year, day).includes(regionId)
       : imperialFrameIds(year).includes(regionId)),
     precision: MAP_GEOMETRY_PRECISION,
   };

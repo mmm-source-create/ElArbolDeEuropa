@@ -273,13 +273,18 @@ export function napoleonicRegionalEntries(data, year, day = null) {
   return entries;
 }
 
-// The Holy Roman Empire was dissolved on 6 August 1806: its frame ends in
-// 1805, without the cells already transferred to polities outside it.
-export function napoleonicImperialFrame(data, frame1800, year) {
+// The Holy Roman Empire was dissolved on 6 August 1806: its frame is drawn until
+// 5 August 1806, without the cells already transferred to polities outside it.
+// 7.0.2: with `day` (a civil day of that year) the frame follows the day, so the
+// monthly map keeps it from January to July 1806 and drops it from August.
+export const IMPERIAL_DISSOLUTION = '1806-08-06';
+export function napoleonicImperialFrame(data, frame1800, year, day = null) {
   const base = napoleonicBase(data);
-  if (!base || !isNapoleonicYear(year) || year > 1805) return [];
+  if (!base || !isNapoleonicYear(year)) return [];
+  const on = Number.isInteger(day) && civilYear(day) === year ? day : null;
+  if (on === null ? year > 1805 : on >= civilDay(IMPERIAL_DISSOLUTION)) return [];
   return frame1800.filter(id => {
-    const owner = base.ownerAt(id, year);
+    const owner = on === null ? base.ownerAt(id, year) : base.ownerOnDay(id, on);
     return !owner || !polity(owner.polity).outsideEmpire;
   });
 }

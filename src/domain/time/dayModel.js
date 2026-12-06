@@ -58,6 +58,16 @@ export function mandatoEnDia(government, day) {
   return 'impreciso';
 }
 
+// 7.0.2: the person with only the governments in force on a day (an open-ended government counts from its
+// start). Without a day, the person unchanged: the annual views keep their year.
+export function personaEnDia(persona, day) {
+  if (!Number.isInteger(day) || !persona) return persona;
+  const inForce = government => government.hasta == null
+    ? (boundDays(government, 'desde')?.first ?? Infinity) <= day
+    : mandatoEnDia(government, day) !== 'no';
+  return {...persona, gobiernos: gobiernosDe(persona).filter(inForce)};
+}
+
 export function coronasEnDia(persona, day) {
   const result = {efectivos: [], nominales: [], imprecisos: []};
   for (const government of gobiernosDe(persona)) {
