@@ -27,7 +27,7 @@ import {
   ancestorsOf, descendantsOf, conjuntoFoco, buildGraph,
   computeParentGroups,
 } from "../../domain/genealogy/relationshipGraph.js";
-import {nRomano, nombrePrincipal, TL_MIN, TL_MAX, inicioEvento, nivelTimelineEvento, anioInicioPersona, anioFinPersona} from "./timelineUtils.js";
+import {nRomano, nombrePrincipal, TL_MIN, TL_MAX, ANIO_GLOBAL_MAX, inicioEvento, nivelTimelineEvento, anioInicioPersona, anioFinPersona} from "./timelineUtils.js";
 import { PersonBox } from "./ExplorerPrimitives.jsx";
 import {connectionTree,connectionFromSearch,connectionUrl} from "../connections/connectionTree.js";
 import {selectionLayout,selectionEdges,edgePath} from "../connections/selectionLayout.js";
@@ -380,7 +380,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
   const ajustarAnio = useCallback((valor) => {
     const numero = Number(valor);
     if (!Number.isFinite(numero)) return null;
-    return Math.max(TL_MIN, Math.min(TL_MAX, Math.round(numero)));
+    return Math.max(TL_MIN, Math.min(ANIO_GLOBAL_MAX, Math.round(numero)));
   }, []);
 
   const actualizarAnioDesdeRango = useCallback((valor) => {
@@ -419,8 +419,8 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     setAnioGlobal((actual) => {
       const base = Number.isFinite(actual)
         ? actual
-        : (delta >= 0 ? TL_MIN - delta : TL_MAX - delta);
-      const siguiente = Math.max(TL_MIN, Math.min(TL_MAX, base + delta));
+        : (delta >= 0 ? TL_MIN - delta : ANIO_GLOBAL_MAX - delta);
+      const siguiente = Math.max(TL_MIN, Math.min(ANIO_GLOBAL_MAX, base + delta));
       setAnioInput(String(siguiente));
       return siguiente;
     });
@@ -428,7 +428,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
 
   const alternarReproduccionHistoria = useCallback(() => {
     setReproduciendoHistoria((actual) => {
-      if (!actual && (!Number.isFinite(anioGlobal) || anioGlobal >= TL_MAX)) {
+      if (!actual && (!Number.isFinite(anioGlobal) || anioGlobal >= ANIO_GLOBAL_MAX)) {
         setAnioGlobal(TL_MIN);
         setAnioInput(String(TL_MIN));
       }
@@ -441,9 +441,9 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     const timer = window.setInterval(() => {
       setAnioGlobal((actual) => {
         const base = Number.isFinite(actual) ? actual : TL_MIN;
-        const siguiente = Math.min(TL_MAX, base + 1);
+        const siguiente = Math.min(ANIO_GLOBAL_MAX, base + 1);
         setAnioInput(String(siguiente));
-        if (siguiente >= TL_MAX) {
+        if (siguiente >= ANIO_GLOBAL_MAX) {
           window.setTimeout(() => setReproduciendoHistoria(false), 0);
         }
         return siguiente;

@@ -22,6 +22,7 @@ import {withGovernments690} from './governments690.js';
 import {withGovernments701} from './governments701.js';
 import {withGovernments702} from './governments702.js';
 import {withGovernments703} from './governments703.js';
+import {withGovernmentDates704} from './governmentDates704.js';
 import {RELEASE_690_REVIEWS} from './release690Reviews.js';
 import {REVIEWS_620} from './reviews620.js';
 import {POLISH_NEW_REVIEWS} from './polishNewReviews.js';
@@ -261,7 +262,7 @@ const identityReview = (certainty, source, note, extra = {}) => ({
 
 // 6.3.6: the retired Sancha duplicate is covered by the surviving Sancia claims.
 const currentPersonReviews636 = records => Object.fromEntries(Object.entries(records).filter(([id]) => !id.startsWith('person:SANCHAARAG:')));
-export const CLAIM_REVIEWS = Object.freeze(currentPersonReviews636(withGovernments703(withGovernments702(withGovernments701(withGovernments690(withGovernments680(withGovernmentDates670(withGovernmentDates660(withNapoleonicDates652(withSuccessionDates619({
+export const CLAIM_REVIEWS = Object.freeze(currentPersonReviews636(withGovernmentDates704(withGovernments703(withGovernments702(withGovernments701(withGovernments690(withGovernments680(withGovernmentDates670(withGovernmentDates660(withNapoleonicDates652(withSuccessionDates619({
   ...V605_REVIEWS,
   ...POLISH_NEW_REVIEWS,
   ...OCTOBER_50_REVIEWS,
@@ -483,5 +484,5 @@ export const CLAIM_REVIEWS = Object.freeze(currentPersonReviews636(withGovernmen
   ...RELEASE_654_REVIEWS,
   ...RELEASE_655_REVIEWS,
   ...RELEASE_690_REVIEWS,
-})))))))))));
+}))))))))))));
 

@@ -56,6 +56,8 @@ const ANIOS_DATOS = PERSONAS.flatMap((persona) => [
 ]).filter(Number.isFinite);
 export const TL_MIN = Math.floor((Math.min(...ANIOS_DATOS) - 1) / 25) * 25;
 export const TL_MAX = Math.ceil((Math.max(...ANIOS_DATOS) + 1) / 25) * 25;
+// 7.0.4: the global year selector ends where the Atlas ends, in 1815; the tree's timeline keeps TL_MAX.
+export const ANIO_GLOBAL_MAX = 1815;
 export const inicioEvento = (evento) => Number.isFinite(evento?.desde) ? evento.desde : evento?.anio;
 export const finEvento = (evento) => Number.isFinite(evento?.hasta) ? evento.hasta : inicioEvento(evento);
 export const etiquetaFechaEvento = (evento) => Number.isFinite(evento?.desde) && Number.isFinite(evento?.hasta)
