@@ -2,10 +2,11 @@
 
 Atlas histórico y genealógico para explorar personas, dinastías, territorios y sus conexiones familiares.
 
-- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **7.0.4**
-- [Notas de 7.0.4](docs/releases/7.0.4.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
+- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **7.0.5**
+- [Notas de 7.0.5](docs/releases/7.0.5.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
 
-La versión 7.0.4 limita el año global a 1815, deja un solo botón de «Siguiente cambio» junto al
+La versión 7.0.5 deja solo los meses en el cuadro de fecha y separa por territorio los traspasos que reunían
+días distintos, con la fecha de cada parte; corrige Fráncfort y Erfurt en el mapa de 1813. La 7.0.4 limita el año global a 1815, deja un solo botón de «Siguiente cambio» junto al
 reproductor y fecha 55 límites de gobierno y 16 traspasos que solo tenían año. La 7.0.3 pintó Hannover con el color británico, quita los selectores del reproductor y añade a
 Carlos Guillermo Fernando de Brunswick, Karađorđe y Miloš Obrenović. La 7.0.2 añadió los gobernantes que faltaban en Berg, Baden y Brunswick, con una auditoría que exige
 gobernante o motivo en cada celda de 1789–1815; fecha 47 traspasos más (Venecia, el Tirol, Hannover, Westfalia,
