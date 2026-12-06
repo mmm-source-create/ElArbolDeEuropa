@@ -25,7 +25,7 @@ export const NAPOLEONIC_POLITIES = Object.freeze({
   // 7.0.1: most cells of the Republic carry no territory in 1800; they are governed as the Republic.
   'republica-francesa': {base: 'Mainz', labelEn: 'French Republic', color: FR, territories: ['República francesa']},
   'hesse-kassel': {base: 'Kassel', labelEn: 'Hesse-Kassel', color: '#6C7854'},
-  brunswick: {base: 'Brunswick', labelEn: 'Brunswick-Wolfenbüttel', color: 'hsl(147.3 48.0% 52.0%)', territories: ['Brunswick']},
+  brunswick: {base: 'Brunswick', labelEn: 'Brunswick-Wolfenbüttel', color: 'hsl(147.3 48.0% 52.0%)', territories: ['Brunswick', 'Principado de Brunswick-Wolfenbüttel']},
   oldenburg: {base: 'Oldenburg', labelEn: 'Oldenburg', color: 'hsl(279.39 48% 50%)'},
   bremen: {base: 'Bremen', labelEn: 'City of Bremen', color: '#c0504d'},
   lubeck: {base: 'Lubeck', labelEn: 'Imperial city of Lübeck', color: '#c0504d'},
@@ -116,7 +116,8 @@ export const NAPOLEONIC_POLITIES = Object.freeze({
     color: '#e08a2e', kind: 'sovereign'},
   'ocupacion-hannover': {label: 'Hannover bajo ocupación', labelEn: 'Hanover under occupation', color: '#7A4F3B',
     kind: 'disputed', territories: ['Hannover']},
-  'reino-hannover': {label: 'Reino de Hannover', labelEn: 'Kingdom of Hanover', color: '#7A4F3B', kind: 'sovereign',
+  // 7.0.3: Hanover shares its king with the United Kingdom, as the electorate did: one unit, one colour.
+  'reino-hannover': {label: 'Reino de Hannover', labelEn: 'Kingdom of Hanover', color: '#745B3D', kind: 'sovereign',
     territories: ['Hannover']},
   'administracion-aliada': {label: 'Gobierno general aliado', labelEn: 'Allied general government', color: '#9a9a9a',
     kind: 'disputed'},
@@ -157,7 +158,8 @@ export const NAPOLEONIC_POLITIES = Object.freeze({
   'ocupacion-portugal': {label: 'Portugal bajo ocupación francesa', labelEn: 'Portugal under French occupation',
     color: '#6f9e7c', kind: 'disputed'},
   portugal: {base: 'Lisbon', labelEn: 'Kingdom of Portugal', color: '#298e47', territories: ['Portugal']},
-  'serbia-insurgente': {label: 'Serbia insurgente', labelEn: 'Insurgent Serbia', color: '#a8574f', kind: 'disputed'},
+  'serbia-insurgente': {label: 'Serbia insurgente', labelEn: 'Insurgent Serbia', color: '#a8574f', kind: 'disputed',
+    territories: ['Serbia']},
   'ocupacion-rusa-principados': {label: 'Moldavia y Valaquia bajo ocupación rusa',
     labelEn: 'Moldavia and Wallachia under Russian occupation', color: '#8dbfa9', kind: 'disputed'},
   'ocupacion-rusa-varsovia': {label: 'Ducado de Varsovia bajo ocupación rusa', labelEn: 'Duchy of Warsaw under Russian occupation',

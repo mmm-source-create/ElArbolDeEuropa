@@ -25,15 +25,14 @@ function describeChange(change, locale) {
 }
 
 // 7.0.1 · The player: one step every `ms` milliseconds.
-const SPEEDS = [{id: 'lenta', ms: 2200, es: 'Lenta', en: 'Slow'}, {id: 'normal', ms: 1200, es: 'Normal', en: 'Normal'},
-  {id: 'rapida', ms: 500, es: 'Rápida', en: 'Fast'}];
+// 7.0.3: one mode (month by month) and one speed; the selectors are gone.
+const PLAYER_MS = 1200, PLAYER_MODE = 'meses';
 
 export function EuropeDateBar({year, month, onDateChange, locale = 'es'}) {
   const en = locale === 'en', tr = (es, english) => en ? english : es;
   const current = effectiveMonth(year, month);
   const [playing, setPlaying] = useState(false);
-  const [speed, setSpeed] = useState('normal');
-  const [mode, setMode] = useState('meses');
+  const mode = PLAYER_MODE, ms = PLAYER_MS;
   const latest = useRef({year, month: current});
   latest.current = {year, month: current};
   // Any manual move stops the player.
@@ -41,7 +40,6 @@ export function EuropeDateBar({year, month, onDateChange, locale = 'es'}) {
   const step = (delta, unit = 'month') => go(stepAtlasDate({year, month: current}, delta, {unit, min: TL_MIN, max: TL_MAX}));
   const index = useMemo(() => atlasChangeIndex(PERSONAS), []);
   const changed = monthsWithChanges(index);
-  const ms = SPEEDS.find(option => option.id === speed).ms;
   useEffect(() => {
     if (!playing) return undefined;
     const timer = setTimeout(() => {
@@ -85,13 +83,6 @@ export function EuropeDateBar({year, month, onDateChange, locale = 'es'}) {
           {playing ? <Pause size={15} aria-hidden="true"/> : <Play size={15} aria-hidden="true"/>}
           <span>{playing ? tr('Pausa','Pause') : tr('Reproducir','Play')}</span>
         </button>
-        <select value={mode} onChange={event => setMode(event.target.value)} aria-label={tr('Avance del reproductor','Player step')}>
-            <option value="meses">{tr('Mes a mes','Month by month')}</option>
-            <option value="cambios">{tr('Solo meses con cambios','Only months with changes')}</option>
-        </select>
-        <select value={speed} onChange={event => setSpeed(event.target.value)} aria-label={tr('Velocidad del reproductor','Player speed')}>
-            {SPEEDS.map(option => <option key={option.id} value={option.id}>{en ? option.en : option.es}</option>)}
-        </select>
       </div>
       {next && <button type="button" className="europe-datebar-next" onClick={goNext} title={nextText}>
         <SkipForward size={14} aria-hidden="true"/><span>{tr('Siguiente cambio','Next change')}</span><small>{nextText}</small>

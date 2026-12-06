@@ -1,8 +1,8 @@
 {
   "data": {
     "counts": {
-      "governments": 3457,
-      "people": 3095,
+      "governments": 3461,
+      "people": 3098,
       "territories": 1044
     },
     "geometry": {
@@ -986,7 +986,7 @@
       "FEDERICO3SIC": "2ad6787c370dbf3c82f55750e23ed1a6be043ad65f289874f6458ce037b50eb8",
       "FEDERICOARBOREA": "66a46c2665b9524775526250f4cc2eb0af8e0fd3053b89ecab9a1609b5263109",
       "FEDERICORANDAZZO": "a8f687d0234891a1a610b581ff794f3db596dc2a27088fc29449d5c5c4d6ac80",
-      "FEDGUILLBRUNSWICK": "f3812c43fc445e6c7beb68487d4b3ac50f4866fbbf26f763b64039c22933b948",
+      "FEDGUILLBRUNSWICK": "0e59c153b7fceb986aac0bd266ed30105c911c760044b4e951bf39520c796773",
       "FEDMONTE": "6abd00d532c46db3b58eaaf6af0738c4f62ccab4b3b710b2bed7254c79220809",
       "FEL1CAST": "adeb10a4c9edc822a5b371ff464aac7d9bc010214d72ce1d007a6d614cc254d0",
       "FEL2BORG": "7ab9102009a85b1dc6dffbbbeeb410783fde0c756a1fbcfb221249aeaf012864",
@@ -1850,6 +1850,7 @@
       "KALIMAN1BUL": "86d63f9961766fd09dff0cbfdf172bb40dd6f702b0fc3d5ce82c856379869ffd",
       "KALIMAN2BUL": "6bd8624f881b78628e6545b17cf5c2beff872bc7df00ce4db170855d30f0b8e4",
       "KALOYANBUL": "590b7f9b3c026f7c6e6bf1f88a28f8c82383dba5ed60994104cd46a94cd2e72c",
+      "KARADJORDJE": "c51f628501dd984d186794d431b5ea793e97e0545769c38e2db5f406cef71b49",
       "KARAMUSTAFA": "62c2032d585727c762f460c0d06df7b83865879c5f02de28a269d585c0165397",
       "KARL2BADEN": "f6297faa0abfed0f90b63440dccd9ff4dda4db6fada829787b616a54575bf9c9",
       "KARL2PAL": "e2ffa76860bf2ee03b7a32f58d9797250e69835c60ac6cc64bae7add7dbffc7e",
@@ -1859,6 +1860,7 @@
       "KARLFRIEDRICHBADEN": "ec9fadfdf5de497bb1085013c144b6b8eff8c5fde169a4233deeef0b72298e30",
       "KARLLUDWIGPAL": "04deb06cdb5c381dac3056bae2a005fcf34183df2b7f286bd2b3dd5a8295cc01",
       "KARLWILHELMBADEN": "8b87060fae868bb30ed2a0266afb14517f48eed80989555558e9a3e0ac0793fe",
+      "KARLWILHFERDBRUNSWICK": "fdebfeb0e4931376076acf2064578200cad8df591ecd7ca03ef296cb852c4799",
       "KATARINAFRANKZRIN": "a57cb68338111bf35d0738d9c7723bd7c5ffe137c31ed36fe442956a5c4ae9d4",
       "KATARINAKOSACABOS": "93bacac2aafb64f6b4a888a7a1abd4c5d85a62300cdf4a7c9662d81ea0088cdc",
       "KATARZYNAOPAL": "43fe82492539800f31369a0eebbfd9c0457bb4a6e06f73bfca61c3d4c74b492c",
@@ -2388,6 +2390,7 @@
       "MIHNEATURCITUL": "02b9fe282bc9afdbf67c3ddb32acbf2f1b9984550f9899d0d83e48a0ec499baf",
       "MIKHAIL1RUS": "cd8376eafb43ed16a0fecf289e4295d4cb5e931928459b810ee7b72b8d919a84",
       "MILICASER": "74e0fa776e370eaca150564f9f63cfc2a3932b96dcb4fbacc3698bf01fe133d1",
+      "MILOSOBRENOVIC": "209e8b701cc1cf72d8238bd105c03361c9d8f092fd172fe01a6b7775c3cd11f2",
       "MILUTINSER": "7a926e0a1885dd8f5ffec468a7df9a85ef22e65ff9b5e73769a9832221ae7126",
       "MINDAUGASLIT": "059f23f1605c63ad78bcad9da06c82f436699285a3c20e701aa7a60fc001b2c5",
       "MIRCEA1WAL": "b48bf5b117cfb550e6276a8e2eeb20df6910ef9cd105885bf65dcc2b387a6301",
@@ -8798,172 +8801,172 @@
         "personal": "1d7e05b9ce685e30859d651f92489b263e8acc5358a8c8282912ba5d375c0f76"
       },
       "1780": {
-        "authorities": 144,
+        "authorities": 145,
         "layers": 402,
         "locations": 7647,
         "mosaic": "0def33c8ec4a9af34cda09afe08bb82598b79fbc74c99c299bfc1bf2503fa474",
         "overlaps": 21,
-        "personal": "f34bcc033eb997c593ba6274e6047fd3e286a15381ed6099be92ca984f25238c"
+        "personal": "95ce11840d78de47f95a20958d8dc73a96d7e77e7c53ea8631d9c36085b9c13c"
       },
       "1781": {
-        "authorities": 121,
+        "authorities": 122,
         "layers": 402,
         "locations": 7647,
         "mosaic": "0def33c8ec4a9af34cda09afe08bb82598b79fbc74c99c299bfc1bf2503fa474",
         "overlaps": 21,
-        "personal": "93eb420d598814489e6403cf947ed16b8e1eb40105940b11e735009675ab3ece"
+        "personal": "e34959981d6f185263d0f579a25755bc76396c57ff27da7b435d4a7bc0e68f24"
       },
       "1782": {
-        "authorities": 121,
+        "authorities": 122,
         "layers": 401,
         "locations": 7647,
         "mosaic": "418034dcc137d0409bb23bc193eda2ca3b566eb16569e8b94cbca5249f015744",
         "overlaps": 21,
-        "personal": "c3a03e9438aac3dc07051be2cb165923cb61e7c7c2e65207908566a936a671f4"
+        "personal": "3fced2efff503d15b28bf28fb473e7c0eac013992a707f314857132ba450ff11"
       },
       "1783": {
-        "authorities": 121,
+        "authorities": 122,
         "layers": 400,
         "locations": 7647,
         "mosaic": "d89395a36b7db19582eae8aa8821e964ebd982389b347d2f1fa9db7041354da4",
         "overlaps": 21,
-        "personal": "615532ee6119ff4264756745eace589a5c7418a788abefed5f8cf91cab89b636"
+        "personal": "2ce7aec911001cc04d71843c9de87b347973781070a50ccc2b64e2c030e1be8f"
       },
       "1784": {
-        "authorities": 121,
+        "authorities": 122,
         "layers": 400,
         "locations": 7647,
         "mosaic": "d89395a36b7db19582eae8aa8821e964ebd982389b347d2f1fa9db7041354da4",
         "overlaps": 21,
-        "personal": "615532ee6119ff4264756745eace589a5c7418a788abefed5f8cf91cab89b636"
+        "personal": "2ce7aec911001cc04d71843c9de87b347973781070a50ccc2b64e2c030e1be8f"
       },
       "1785": {
-        "authorities": 123,
+        "authorities": 124,
         "layers": 400,
         "locations": 7647,
         "mosaic": "7f0e54042c57d89ec38edc1eb5d5768c96e1068b8015bf6cce91418be8a31024",
         "overlaps": 21,
-        "personal": "cf6e1cf8ab38d74f1a8d622342e16d301831b17933cd717a182582dbf47226b2"
+        "personal": "1cf37a6fbec67b243bb7bf576d1c30a3ae2736a7f193a83a0d81c836ca6a19d7"
       },
       "1786": {
-        "authorities": 125,
+        "authorities": 126,
         "layers": 400,
         "locations": 7647,
         "mosaic": "7f0e54042c57d89ec38edc1eb5d5768c96e1068b8015bf6cce91418be8a31024",
         "overlaps": 21,
-        "personal": "aca234af2a76e3e1f0956e4e86d95baa1822d43c5e83f5578a32b9241052996c"
+        "personal": "2c515b38e361eb33712f2ed997e7cfe3dca0f421d0655aa3d3597dd7ab748309"
       },
       "1787": {
-        "authorities": 120,
+        "authorities": 121,
         "layers": 400,
         "locations": 7647,
         "mosaic": "7f0e54042c57d89ec38edc1eb5d5768c96e1068b8015bf6cce91418be8a31024",
         "overlaps": 21,
-        "personal": "4dc0b83496bb4e1738e970e8c93edbfbfd3756eaf9f2f7c13d11e899ec302776"
+        "personal": "5df1ce89fc005b18d990ca9ba64ab6d83e6f84430eccdff1f964b9c773cf32ca"
       },
       "1788": {
-        "authorities": 131,
+        "authorities": 132,
         "layers": 400,
         "locations": 7647,
         "mosaic": "b459fc2844faedd6eb579480be66050c98a84c6a58dd1ac76fe6a1ed561ba303",
         "overlaps": 31,
-        "personal": "45a19054d0daf77cfd1d53517522b7bc7b16c5bf4870a08f64c8203a65de08d3"
+        "personal": "84102cc1bd141661312c00d074b65469926e2bc652b3bbbe31a18d477e5bbcfd"
       },
       "1789": {
-        "authorities": 128,
+        "authorities": 129,
         "layers": 400,
         "locations": 7647,
         "mosaic": "e516a44a73774a21e5ad4679fbd8371f3351bbd0bda6b564d91f2639a173096a",
         "overlaps": 31,
-        "personal": "c59242d73a92aee4f839eaee91a5b2f96e7851ec044b4cc4a679d9980a0a14e3"
+        "personal": "d7476a426abb751e097f4fc3ccf6059af8733b5c0f5f6d50d3f98910e266e9a8"
       },
       "1790": {
-        "authorities": 118,
+        "authorities": 119,
         "layers": 312,
         "locations": 7647,
         "mosaic": "6d4a742555db29e29bd53c91ccf634048ad22e4fcf90e7e7f23677c77ae4e8d1",
         "overlaps": 53,
-        "personal": "a8d444daac9b5ef0dd1ab64765e5bae7a6cf03167e46de92170158ed6bc29269"
+        "personal": "07065691e1f0e974be294c86e89ee07dc3d39bc9658931f92bb920779ac6599b"
       },
       "1791": {
-        "authorities": 92,
+        "authorities": 93,
         "layers": 311,
         "locations": 7647,
         "mosaic": "1f1727dcdec37ac696502d28211651c6106e3081af8a3366f4778953af935ced",
         "overlaps": 32,
-        "personal": "3c6869ec6f85649e6806202ab552894c9ebaf99040e87bc5bacdd8576bade94b"
+        "personal": "7d6a3d621d2ad63a50207eeb0aea4b54674a4911efbd31aedcb63158ad54886f"
       },
       "1792": {
-        "authorities": 114,
+        "authorities": 115,
         "layers": 313,
         "locations": 7647,
         "mosaic": "c97a84540aa14661598522260aed32dd208b389d3119c7e1513a6f0bdc81a9b7",
         "overlaps": 43,
-        "personal": "83c90595a2ba74ab9ebb831d2dfa1feda84c0bb66422a720586cb20a83a68120"
+        "personal": "f43d1e3a2b5454dd94156a21e21d942215dd3dac1f260f500c60e6bd962d7e51"
       },
       "1793": {
-        "authorities": 90,
+        "authorities": 91,
         "layers": 306,
         "locations": 7647,
         "mosaic": "a2f04dd319928c5cb962f0174306c0e9dccc57ea3c3eb657cd7a2ca4879117ea",
         "overlaps": 42,
-        "personal": "7a8400dd005f28953d06aa037e25a6ec7b5407293b315f7809300f46603343dd"
+        "personal": "c62d3578e66eb5cc3ddb0cb96782bd3d1c9e049076bc33ef36622519bb9f0d1c"
       },
       "1794": {
-        "authorities": 74,
+        "authorities": 75,
         "layers": 283,
         "locations": 7647,
         "mosaic": "9971290a4da0be4c2cda32713634d69a09e4f823d9545168bcd5047a4cad5914",
         "overlaps": 19,
-        "personal": "83efb065baac16061cd8cfbe77ed0142c13915aa4f544a0d75cf134b1e4e9814"
+        "personal": "6804e1c786ea3c1feeb4b68430e21a28ed511011704f8ae4977a8ebbd0518001"
       },
       "1795": {
-        "authorities": 69,
+        "authorities": 70,
         "layers": 272,
         "locations": 7647,
         "mosaic": "3b52493052f627c5ff3d547a4c468204d521ce00f5aadc580d0e3ea2186e020e",
         "overlaps": 21,
-        "personal": "c273caeffcf10a74bc4ed9f5748c6822431a5dcd46998dd02ed5cf38528d0fd2"
+        "personal": "a18ba256964a3f793f7c7126c56d7825d4944387cce8b5aac08ea9867956a21d"
       },
       "1796": {
-        "authorities": 72,
+        "authorities": 73,
         "layers": 272,
         "locations": 7647,
         "mosaic": "6f41f54f8d0a484750d57ff8f41fcfa87c88cb5d74fbbaa206ccc7b388594c8b",
         "overlaps": 30,
-        "personal": "f4a7024a18c26e183f8c8cd021c8fe889d14418bba1348be052a269efaa563ac"
+        "personal": "b5910d496f1be3d421586a3402a96ce48abf1eac3257f4efc2605251a345170a"
       },
       "1797": {
-        "authorities": 71,
+        "authorities": 72,
         "layers": 264,
         "locations": 7647,
         "mosaic": "f5e917238d420d2a827c8f14cd2fc0e38053582df8cd076d0b5aa2efa8c87875",
         "overlaps": 21,
-        "personal": "d81cd3265adb26277db626ae66437003e56dead33589cadc2923954ea662bb4c"
+        "personal": "7aab502ecb9c9cf1e1bd7b43ad084273c5f1ed2d11a2bcc83b6086a28f754132"
       },
       "1798": {
-        "authorities": 66,
+        "authorities": 67,
         "layers": 240,
         "locations": 7647,
         "mosaic": "8a1d36602a57a81f4d36f918313ae0acabf0e024dae8c7a91f9027ab0f5ec204",
         "overlaps": 21,
-        "personal": "039028c37423aebbcaf727909df3050cd9effb814f0734f1e7f0369ec80772ca"
+        "personal": "966f371c6df347fa791df7e96884d6e447df989b707352885e8407c77523482f"
       },
       "1799": {
-        "authorities": 71,
+        "authorities": 72,
         "layers": 243,
         "locations": 7647,
         "mosaic": "95f946d8b99b24cc93e3e1149b790e4fe52ec9417c4e5bd02a3be156ef2a2242",
         "overlaps": 90,
-        "personal": "bcfc62947e47601e43a4dec757d95a906f44fb018edc1035f235a162a0f56187"
+        "personal": "3823e7b2513f77ce9859d2569323fa4d141119f9f31c95dd8a13ae9288ed614e"
       },
       "1800": {
-        "authorities": 63,
+        "authorities": 64,
         "layers": 239,
         "locations": 7647,
         "mosaic": "8f27eaa24bc5c2074fe539ca75d69a772ad735d75131cb0d9abb3e6d8a070391",
         "overlaps": 19,
-        "personal": "184a82d5c2707ad1f1698af3071d1c169aa69d7880eda23e07f3f4b89fa79045"
+        "personal": "c8116ec97200e4272fa0b002f570bdc6065c7dbac1df4d09d3df9d6f511b840a"
       }
     }
   },
@@ -8972,23 +8975,23 @@
     "counts": {
       "catalogo": 7,
       "dinastia": 569,
-      "english": 5278,
+      "english": 5281,
       "historia": 560,
-      "persona": 3095,
+      "persona": 3098,
       "territorio": 1044
     },
     "meta": {
       "dynastyCount": 569,
-      "personCount": 3095,
+      "personCount": 3098,
       "storyCount": 60,
       "territoryCount": 1044
     },
     "pages": {
-      "/en/": "cd45b7d3981d3cf2f116988b8fa8b4a6f5784dc70294e90e563b19a46051d87d",
+      "/en/": "f8dc4c0c96b0c523dd4922ade754915d184053ae49f83118df953591fda3940c",
       "/en/about": "a6feb841322d3f48e6ff95aacfab54250a9c7de8e7acb9e0a48ec19be2c05697",
       "/en/acknowledgements": "6cfbf2b23d3c9a69111afb28a8a946b167458e42169d3643c7507e7600f909fa",
       "/en/challenge": "b96a73b46b540a77c4ccd01467b4e9a245d4df7c95d792acf216bd66412f22db",
-      "/en/dynasties": "cf2f00d3d25df44a1329f3c49ee25ddc1339bd34f57541688c880477d81717ee",
+      "/en/dynasties": "002557ef34966fee108fa184f582c7e73c6e38eb1f98079beee26c63dda04dad",
       "/en/dynasty/acciaiuoli": "b943cd89f25bb887aafab6e83814b5327ebb3e4c8fbb0d0b9ce09e557b76eea5",
       "/en/dynasty/adorno": "a8dac68b23ce09c2646dadfe87acbbd9bd1d312993aabac71432605d781745fe",
       "/en/dynasty/alagon": "dcf88e3af7d0e60df66e955df4b4f2a9f1e1dccfd7bbc0e17d210e6772979169",
@@ -9541,7 +9544,7 @@
       "/en/dynasty/wallace": "3db239bfe57944209f41b2bb05198dc81280072584d77bdcb53d14faceebd38f",
       "/en/dynasty/warenne": "87e29666dd8e6a025b9fc1f360ce006a61f63d957cfbf745ed13a704ebd6cfc8",
       "/en/dynasty/wassenberg": "fce2a5e945dd2a49c22b281731fd865ff800fb4f3ad8cef9c7e29dea421023dc",
-      "/en/dynasty/welf": "6e6f9a582b76f1d08b630e7840cd3654c00dc6441a6e757ba5c37db0eb483739",
+      "/en/dynasty/welf": "8684d73de6bee89a4d8299c4c287bdf1a6ebb1fa0f261e3b0eb6187cda6e7f45",
       "/en/dynasty/wettin": "28b160e9c6c9eea2ba277f8f00fd679bcf6281e33e24c7a3dc68ceeeed98db06",
       "/en/dynasty/wisniowiecki": "da34ca4c39a1ecffe6178044844218bf3a45819d76bb7c52495be82fd2b54d74",
       "/en/dynasty/wittelsbach": "6ca69d636dd61e7a76a3357f7ba2422f0537cde1dfbac8cc4bc328d2d756c554",
@@ -9560,8 +9563,8 @@
       "/en/dynasty/zuniga": "12f19d85b7fc53dfd3b36f894a40899b414133fe15a6a12a497464a4ef97fe42",
       "/en/licences": "964c578ec0b14fad30248ef264e5a4189bdca0fa7b8aeb0309ac5d79afa85d89",
       "/en/methodology": "f9c22fc2f15839cfa0108dece6982de9db1192a9f7e94605b87311cbcc9ef058",
-      "/en/people": "da72cf3b63e3b55b2082d1995fbef4b3564d88305a067c88e36ce68b259fca11",
-      "/en/people/a-z": "396ab909c2b3f1c2cd6b5c0e4d984622d05928f375a5cf81aad43d7e633f872a",
+      "/en/people": "8c9a89e90f9e435002444a1516d427d632a2a60076754e818ae95d06b8606ab6",
+      "/en/people/a-z": "e5fde57ed2239982a62e0c4a07142335a6407b64f8fa5023404197b2dd3675d1",
       "/en/person/abd-al-wahid-al-rashid": "df32f8399d5dc27fdfc7fd13674a25ed5cbfcd240bdcbd13cf34c070b39c665c",
       "/en/person/abd-allah-al-adil": "64461cc54c15cb38b1b489e9e0ac496aed3e0f097788ce4d4b399794544b302c",
       "/en/person/abdulhamid-i": "0f4c30e9360a8e8f77429c869c992969ea9422fac4ce4f453ab310fedcfd6899",
@@ -9571,7 +9574,7 @@
       "/en/person/abu-umar-ibn-said": "95e16a32dddeb01012e50f1e5dc0775bf5d05772fba76e73f4bf3fb8ce6881ad",
       "/en/person/abu-yahya-muhammad-ibn-ali": "4292ccdfd741857dcb2478f1f0497b7c01fffd2832dbd4987f1f37748fb8a24b",
       "/en/person/ada-de-warenne": "42a656707d02e4c64d1efbc08016ab22a9b429035e116bd3bc2bb71b71726e9f",
-      "/en/person/adelaide-of-brunswick-luneburg": "49f474cd1f11e06294be29649d69591a6aa0cc370b9daab2da4c089c59794559",
+      "/en/person/adelaide-of-brunswick-luneburg": "07d74d7d11551b87f074802f3762062b090485c4764275dc4a2bd6131ba7f145",
       "/en/person/adelaide-of-burgundy": "3555960cf963fdbd49607b27a92497b17cb30b52dd0a67a2f5ebadfffcb75a1f",
       "/en/person/adelaide-of-heinsberg": "01573030f97652f441ac35a66a5d414f6d4d090fe0d55b6a0373a81f8f73d56b",
       "/en/person/adelaide-of-holland": "e631727e75011bced5194d860579d3d2c63438be54fe385b70322cd586cb086e",
@@ -9808,7 +9811,7 @@
       "/en/person/anne-of-bourbon-la-marche": "38f5782f8448341617543fd11e9e266a485d26588567d96e331580ec87ec7ae6",
       "/en/person/anne-of-brandenburg": "c3845744fa756b4e9a3a68b9a50872c403603869efc7e5c6bafd2b69d2a0cf0d",
       "/en/person/anne-of-brittany": "d39e8938f483962f0bcf553efba1304a30ab11434947184af63591abb7ae677d",
-      "/en/person/anne-of-brunswick-grubenhagen": "bfd93962d61126faf1eb1b50b9aef96080a24c6f5d733b5f4dce3064643eb7a8",
+      "/en/person/anne-of-brunswick-grubenhagen": "eb701a634f217e74ae8c2b213d926732ed6d50c98ddb0c59353d5d5230323e62",
       "/en/person/anne-of-burgundy": "25acbdaa66040009acfed389ca6d4c6b67afec6a794400a7d324fd106d03d7fc",
       "/en/person/anne-of-cleves": "b35b6f1b799136888f73b0a18fbb06c253481a7af592d667018e7747af4001c8",
       "/en/person/anne-of-cyprus": "fab6f520e0d4f031a61083d3f71e674cc81fe3d616680a74c07cfd0fc2898e55",
@@ -9830,7 +9833,7 @@
       "/en/person/anne-of-zahringen": "e9a19b7fb17b20d5b4c72be65e7e1a43afbd49b107104cf881771ee2eb0bec87",
       "/en/person/annibale-ii-bentivoglio": "5852a2fd28912633787079c89c57cfb84d172b06179393f4f749375e24657b07",
       "/en/person/anthony-of-burgundy": "857073226f51e35cf6563cefba834a159bfb18ead6dc6d534f71fbe95bcffc7d",
-      "/en/person/anthony-ulrich-of-brunswick-wolfenbuttel": "665ec1e08abe1928e0d03abc99ab7897095fb9f460b3b0520647d5647cd2b97a",
+      "/en/person/anthony-ulrich-of-brunswick-wolfenbuttel": "90daedf27e350686e127cfcd7659c8f6d4bd67cf0b45f0099923d02c4572c291",
       "/en/person/antoine-of-bourbon": "9c8306114d3055109c9da4443227a6b33867f25c43a280daad50d6ff2a8f3544",
       "/en/person/antoine-of-lorraine": "6ffb92bf43ce3629af2f608411a8a6adb3423960a959afe8599e3b09bc6dcfe8",
       "/en/person/antoinette-of-bourbon": "e775ac9e6fc437c915ef425d7440e87eb80a81ae6a1c5b81b0f429749e70ddc4",
@@ -10188,6 +10191,7 @@
       "/en/person/charles-vii-of-the-holy-roman-empire": "5e2be15565c9e432f17152ec03ea26a6edba0228336aa077b507d1da37152a44",
       "/en/person/charles-viii-of-france": "879177e70d5dadbe7c5721420a197f7204b33d4fb867fde4ee156cd5ed61ac8b",
       "/en/person/charles-viii-of-sweden": "47f3c87174ddfa2df3934af0d13b2ffc80bd221f7a697b3416984b03217dc1b6",
+      "/en/person/charles-william-ferdinand-duke-of-brunswick": "0b19407d0fdb3ff88ee82235311e202baeb35a33f7ca24675b2fcea98b33af05",
       "/en/person/charles-x-gustav-of-sweden": "44d535cd2306819349cf17b34d9fa0261267a78c7272a221f14008e426c7cc31",
       "/en/person/charles-xi-of-sweden": "ee7bb38e6e7d9cb98b11f4b4085999a076f792aa646cb93223916efcfe70b928",
       "/en/person/charles-xii-of-sweden": "163f4d5a72bb98cf420b9454c008957076dc48d2e07ea806e399d1c880d96e30",
@@ -10446,7 +10450,7 @@
       "/en/person/elizabeth-charlotte-of-orleans": "f773ff7061a01ac97570facb807bd9018c7f3078222851203830566255dacfbb",
       "/en/person/elizabeth-charlotte-of-the-palatinate": "0b6f2d6b73679bb0572bae37e6ad830accbe864b638b2711261fa4163da3ea52",
       "/en/person/elizabeth-charlotte-of-the-palatinate-isabelcarlotapal": "29d0629983661b708d6898b05c1468df0bb5314f99242313de15af631f7293ee",
-      "/en/person/elizabeth-christina-of-brunswick-wolfenbuttel": "2d15aca41c81263b04d45a99f4ddbf9cacad72dadf97ce0b4c4062dfe74292a8",
+      "/en/person/elizabeth-christina-of-brunswick-wolfenbuttel": "ec0eeea92ef1e92e74f5fff1b2f5b5e8d762d95f0f1999aeaf7de74c1a9b6264",
       "/en/person/elizabeth-de-burgh": "92a14bf6f85a44c9dc2221599a7797a1ca3335184e8c64c1fb5a72e672b149bd",
       "/en/person/elizabeth-i-of-england": "0124976c6e1e3b1a4d69baf0079b8817c1812e70226f22e28ac64b56a09352f0",
       "/en/person/elizabeth-mure": "cb33fb53cb5d88bd5764b894305bc1e5d1c492d29fa24076299f274bf37b3614",
@@ -10722,7 +10726,7 @@
       "/en/person/frederick-vi-of-baden-durlach": "4c3090369a40cfa8cbc463591f028f687bbe3717bc7db952741d75c13003a393",
       "/en/person/frederick-vi-of-denmark": "962c93ab242422b1cd22bf9c94c27ed16119527e32917b1c3fc5b9fbf9ebc555",
       "/en/person/frederick-vii-of-baden-durlach": "67e8467c54f2713df66bbc017f94397443e5520cf15f855be0b680c201b1f87e",
-      "/en/person/frederick-william-duke-of-brunswick": "658a024bd4c5407dc048cd3f4abdc7c4545b1dc89b1a8e811549f2e759d03d3c",
+      "/en/person/frederick-william-duke-of-brunswick": "a6b00d33ef194dd20920c7e5002cef7b283678d512c5fb3856bedf346f5ce89a",
       "/en/person/frederick-william-i-of-prussia": "405b51be6c79e9e6995216320c74250da83f43fb4a46dd1a10a4b60efa144371",
       "/en/person/frederick-william-i-of-saxony-weimar": "dd2aece004b8df682bdfaee35c477c03546d5c284c49967c732ff4d75978e131",
       "/en/person/frederick-william-ii-of-prussia": "50658a784ce4c51d1b8e44a15a012670ae7bafbdce49058c079810e598ec0970",
@@ -11423,6 +11427,7 @@
       "/en/person/kalinikia-of-wallachia": "31cb7d16fbc8c96f3178b469583ccff952b37d425ae22e5b3b8e61821aae75cd",
       "/en/person/kaloyan-of-bulgaria": "e44df4812a82afc5b2ccc8ba093e5d214a04c11c6be26bd2bdd307f92ae56aeb",
       "/en/person/kara-mustafa-pasha": "8ae3a1220bcb6c3857b0896567fcb019a9348a0d1ea20b26a0e565d03e9079a0",
+      "/en/person/karadorde": "bc1496304d256cd6444664cd6feb6db93874a6c617d5e44287c122e85baaaefe",
       "/en/person/katarina-frankopan": "22aefacd239a4d257f3987db83188f9f46145b9b65e6cfd115653e24ef1682db",
       "/en/person/katarzyna-opalinska": "7bc5727367f8f8cfcbb63a57093611e9f7ea1738cb75da033a04bad278467d5e",
       "/en/person/katherine-de-roet": "a498b6e914ae0117e0b04a0ed399356308180dfa73ecb9ae1929c30ab145f71a",
@@ -11567,7 +11572,7 @@
       "/en/person/louis-xvi-of-france": "10f2f762e2e845d938a117a73ba92554c9f705300a40f247b7e482609e0388aa",
       "/en/person/louis-xviii-of-france": "26d19731f05aa19f5d9f0f526c75cf2fd0b019d457b82aee05e0688f765af582",
       "/en/person/louisa-ulrika-of-prussia": "d33057d038be5cd8b806f299776eb92cc166e304a2e2cd4e67465c4006dff769",
-      "/en/person/louise-amalia-of-brunswick-wolfenbuttel": "db4021c6b8e331b53d4a6196ce57051e480e8f5ce3473d084d47fac90fe745f3",
+      "/en/person/louise-amalia-of-brunswick-wolfenbuttel": "a21f493266a08b36015d79fe8da2eec7f879893a84451008d7833f9d11bad9d0",
       "/en/person/louise-elisabeth-of-orleans": "61c6196f5fb8d0c56e042038d557ba15bf0f78c5af419fa8622fbbde754915f2",
       "/en/person/louise-henriette-of-orange-nassau": "e61a5942941bcd67d2f143d68ff1139947863299fe316a2a01ca751808667737",
       "/en/person/louise-juliana-of-orange-nassau": "36d7a3988b6fc2f32bca553a8c9df1ce9a0e5973f9ef47f6065bd5568ede82ed",
@@ -11931,6 +11936,7 @@
       "/en/person/mihnea-the-bad": "471823bfd8a7cfcb68b1a75d6b4d292ca86c278b77c18eeeb67f8e85affbc2c8",
       "/en/person/mihnea-the-turk": "a4c27053963e4aa9882d7fa9269ffbc0b342a89f830486b227c7e58689c99557",
       "/en/person/milica-of-serbia": "75c3aa3ce30ceda689be838cb335e90589506a0a48406def809f413e3f8d5a1f",
+      "/en/person/milos-obrenovic": "1fa6c12b70e5b44214c564ff24c4e22f4e4783ada04217a3212454b76005da51",
       "/en/person/mindaugas": "afc5d25249139837f7ebbc7ac76805b525b968e6c555b785d179000d767676ff",
       "/en/person/mircea-ciobanul": "0ed515576a058c48506eaeb9658ab67dfaf6e991a9963a9024db5b76283675a6",
       "/en/person/mircea-i-of-wallachia": "65e5f9bc422b0a286187eedc3a1e49a82b70f09057de6d1d27b66275360a5585",
@@ -13218,7 +13224,7 @@
       "/en/story/visconti-and-sforza/chapter/7": "8fce87bbc38937660817aa25e31f21df1b142235916726e2cb6f33d98cfbaf02",
       "/en/story/visconti-and-sforza/chapter/8": "2501b58c7a71e7f986d71c8f416798f2ec1f4632c8c048f4df736171486a50a2",
       "/en/story/visconti-and-sforza/chapter/9": "0c7900f86df91759d5a565c319134a9e43259aef7a317c5a8425d43aaff6a3d5",
-      "/en/territories": "a314156305c23ad8b160bb93f6a4901dd618b94e29f3feb72110be63877bccf6",
+      "/en/territories": "62cdcad41cd435d009ffa2272153e15d8851f54e4a3d36ed7e6d95764d50114c",
       "/en/territory/abbey-of-disentis-and-lordships-of-the-upper-rhine": "c0a748426a94c2300d86adbb93bcac4017a787d21f3fd82dbec89b4db14cdcbd",
       "/en/territory/abbey-of-saint-claude": "ce52211fdca56cccc2407d3f962fa77ee727a46b6c762d43608c9d065192b9b5",
       "/en/territory/achaea": "5798c99ec011ee7543c3d85008f92fcef26093fcac9888459f60beb33d90f7c8",
@@ -13270,7 +13276,7 @@
       "/en/territory/baden": "eef95b739d6e1f227734d55bac66504b48cf0224d9d5e3fc3b6be496c08ecea3",
       "/en/territory/baden-imperial-administration": "27322b67cbc0cc3ffb837c1653e8e3e2172cdb9b4e1659abc455b772ab118969",
       "/en/territory/bailiwicks-of-jersey-and-guernsey": "133c28b437d1a1e3ae84f5836ce3f52b486c2cf09466948e3b528ec35c7fdcc9",
-      "/en/territory/balkans": "8e4000a22e738aa89b562905192e5eea7dbc61bba3e7a12400460248405c87d0",
+      "/en/territory/balkans": "da26e5f70a03c24119c17b787158dbe6db07b0056e11dfda4295cff12a97725f",
       "/en/territory/banat-of-temes": "b148821f2f89df6e539807ff0a30fe90bb2321e5a3c3e04407551265ebcf2bb9",
       "/en/territory/banate-of-severin": "42f5055b2646233e1825124201103af8b14a9df7f64d096dfcb5d7416f0786e7",
       "/en/territory/bar": "7fe9f668faf1430957a8735b5a648766ddfabbe525197481d89b775b677b2dfe",
@@ -13342,7 +13348,7 @@
       "/en/territory/brescia": "47df29efb64126d49c56f8c04d53bd0502361ef055e05098f3e461f92f08f250",
       "/en/territory/bresse": "25c7cefb0fe6740e868460c8d53244369573f28521ae14a298f4efb2c3a856a7",
       "/en/territory/brittany": "62a1562287591fb7a6cb8aef925233cd96a5d14e518c554e6280f376bb97b8ec",
-      "/en/territory/brunswick": "9661a035c9578763701022ca816fe84d216fa535331890ae0c8fa04be3ada373",
+      "/en/territory/brunswick": "a9f8badb0695b0567ad96973cde0301fadb17c00593c90eb87e4e6342e53f1c4",
       "/en/territory/brunswick-dannenberg": "fdcf7601316152a02a947ea4d803c1f32869a25f80d720fba4b84c6e74752a38",
       "/en/territory/brunswick-luneburg": "27ca0615626fe438eccb6825d12ffd55160e288af8ec097415fcf5f000cb72f0",
       "/en/territory/brzeg": "945a403705ceafe10cb597a1990d40548a3cbcb693e4b431b7f2e37789cb90bb",
@@ -14023,7 +14029,7 @@
       "/en/territory/principalities-of-the-upper-volga-basin": "cf9a3c7061195c567ecda0cacca1e806ac296f608ec0c96c09fb8ccaed5596b0",
       "/en/territory/principality-of-arbanon": "ead3f601423b809ef72d925027c791594786c9cc07eb764c19f8d59298efbf72",
       "/en/territory/principality-of-brunswick": "37c49b7e348324f0beab641a5b238a7c73ac003297cddc4c7f8c4242cbfe71fc",
-      "/en/territory/principality-of-brunswick-wolfenbuttel": "687bf1bcfa1739596275b2752a44b081bc86fb4bd68067d6586ad6379f6d847e",
+      "/en/territory/principality-of-brunswick-wolfenbuttel": "2297de7578aebb2a2f7a58e6aae733e5c81ac6e35f4e659c2ad8b8bd83480af2",
       "/en/territory/principality-of-calenberg": "6bdf66af57eaa060357034cfd18748c838bb82afe1fff800883c07eba76f8eff",
       "/en/territory/principality-of-chernigov": "7792afbab6d47e1a5fe7b8a026f992422d52852b9972b19c114ed046453c2c1d",
       "/en/territory/principality-of-dmitrov": "85c5f3ef12abb0be3dd95eb04cc4f463ce8ff86fd1dd0504ef54a3423c302227",
@@ -14132,7 +14138,7 @@
       "/en/territory/scotland": "fb27f64f679f87a2877b64b705024343333672d483ee1340b779cbce9496e0e4",
       "/en/territory/sedan-and-bouillon": "55bc75eddee03095f9a2a7c1c6e562916f2afcbbcf5988864fba895fa7dbbba6",
       "/en/territory/septinsular-republic": "255b06ed28dac82f887fb9178486ce8a926a890aea09fe6de7f9d0d34ff31f58",
-      "/en/territory/serbia": "f78db3a1f1b3789b73cb2d3b5ac18b9c2cd7a1e84028e5aa1cff7a347b7d50a3",
+      "/en/territory/serbia": "37150b9373807f70f7ea6161bf32e876f06d0fcf6542b1cab129f6fea4da9f3a",
       "/en/territory/sicily": "49c21c32c9204007c2c29e6a54267a2a158d3ea29636228dce4a4a791580f430",
       "/en/territory/siena": "6f649db76fbdcec50bfb578f66ecffbeb30dd9b967ed5560ff66be06e52bf760",
       "/en/territory/silesia": "ced5f986c892963decaaa27333f031b97a8077608840c248ba7298ddb2c7a0d3",
@@ -14263,7 +14269,7 @@
       "/en/territory/zurich": "47b7f50bc18ec5009e2e97d9acb32f8082f7a9f5ca03cf310dbbd0f1ae00170d",
       "/en/territory/zurich-imperial-city-and-fraumunster": "c6ab7a6d058f3e9da5a2b1fab6e9d841b0bf74d3f44b6db2972945d4a802df97",
       "/en/territory/zurich-under-the-zahringer": "11be0c458e580119efcef132fd4e0601d993cd7ebc68e58292520ea034e86c52",
-      "/es": "6d15eb31243d30a95e341b5e9a03cbebf5f6168d78f7a8be3d5dc033a1b7719d",
+      "/es": "be6b1a4fcf9ba2bc741f0e335a1c470d5c8c5f20aa3bf9b8fe5d0f8ca63a4e06",
       "/es/dinastia/acciaiuoli": "96401fc5ad6ae0fffac6b29babc90b09e9bd598031513947545f93f255502205",
       "/es/dinastia/adorno": "f3f1940aea219cc510731c69b5904a621d77a0d0e94035c3f9a270ef31476612",
       "/es/dinastia/alagon": "87137780e614711d9233c5388eb23f0bea978e351b47b081790d22c03694c22e",
@@ -14525,7 +14531,7 @@
       "/es/dinastia/habsburgo": "70b243c3929a1a6023ddb467c3d6ea2ca69686f16e130d1c46f9683288d341a3",
       "/es/dinastia/habsburgo-lorena": "77ce51621f2205cd2c449c9e047d68a9c22b7dcd377557e87d82b7701a7fd304",
       "/es/dinastia/halshany": "acd16deef0c887b03102e1d7425e3bcf4bf9bf462959a7048e1d537b4734e942",
-      "/es/dinastia/hannover": "4202ddb0233e3228a46637d0f260a0bc70603eae09c9258d75b023b644efd411",
+      "/es/dinastia/hannover": "6d2e3417b2ca7ec22db4ca597ecd98484147824e9274f0bcbd2fb2ea27a189ad",
       "/es/dinastia/hauteville": "621c9c080795ea479d6b2c3ad12296752f1a374ecd67a02e90bd68fcda9cd5d1",
       "/es/dinastia/hawkwood": "896535210c6be6df6292837e5508244d7ea026f6ca0d6164df460cca31e411c3",
       "/es/dinastia/heinsberg": "2082bc196a0cc3f3bee9b49994b303ab195b786111be59018eb01a0939a61eb0",
@@ -14817,7 +14823,7 @@
       "/es/dinastia/wallace": "2b1516e6c8ca7819c4e14a5e477150c2134dbfd0dd750c7c13528e10e92bf636",
       "/es/dinastia/warenne": "9af3965caa9c11df5445cffdd2fae174ae164471aaa48cd962904946f236c4b8",
       "/es/dinastia/wassenberg": "5aa544718c151740d2af875cba6f02f3fff9daae1393ed5bf2299002bfcee08a",
-      "/es/dinastia/welf": "cf1c8ab18db4fee7623c47faee907bb9230a752e1578c71220785804cc03c7fd",
+      "/es/dinastia/welf": "4352e046470ae5a1887be5cda66d036af6f93173c0c537487b06fb67234720ea",
       "/es/dinastia/wettin": "6931dc69a139264f5b64e2d840cbe68add80018a80174206cb35cf26bb300d30",
       "/es/dinastia/wisniowiecki": "6346806f9b65593bb07dee2be674b3ac1eca11630c2b80da7f6d3487111118de",
       "/es/dinastia/wittelsbach": "681075e6b0c23e7c87665e376abb198aec47ce66c090883befffd6444074d9ef",
@@ -14833,7 +14839,7 @@
       "/es/dinastia/zorzi": "5130d1d02b269a6c8d03f538e76782284373a0e89031897391640b1650f9a0f9",
       "/es/dinastia/zrinski": "1beb4fe86084e9ee03ddd839d19b41a43bbf732a42b381ec9a679556743c0a87",
       "/es/dinastia/zuniga": "0ae74c648582611524c67d55979d5529ea328738685ff70a1af08f9ab3e83106",
-      "/es/dinastias": "fad68b61e32fd41804b31376e11dfbc34c127a575e0384a680b9bfef5f30b093",
+      "/es/dinastias": "702c1dacb3e305fd49705766ace1685501871e72bcc249f209424a31f3f3b055",
       "/es/historia/a-las-puertas-de-viena": "1d8e09c4d59dd5504b2d6bd9632a83f361cf1066f8eb2b12e24df075371ba147",
       "/es/historia/a-las-puertas-de-viena/capitulo/1": "af6bb590d345e2339789f7187dcb1a075e767ec40f629723605cb24fbb10a626",
       "/es/historia/a-las-puertas-de-viena/capitulo/2": "d0ed28bb1896b67df34ee577cf8e6ebbf38f16a14583cffbf2f243fa0db5ddf6",
@@ -15405,7 +15411,7 @@
       "/es/persona/abu-yahya-muhammad-ibn-ali": "a6e89c984f84120f4c1ea3446201e9587430a98bec0c90e1a5b1b88e80918fcc",
       "/es/persona/ada-de-warenne": "f368cd43864327fe2ecb98ed8061aaed86fdef1be5de04fe6ca5d3d33d2c6b39",
       "/es/persona/adelaida-de-borgona": "19cf472dc34965f300e5b4712414929ecfc3c250ceeb30a4136989eb4be940b5",
-      "/es/persona/adelaida-de-brunswick-luneburgo": "eb1cbbdf32343f391d640b2482e6074202fbba57a4775253d88f741903eef9f7",
+      "/es/persona/adelaida-de-brunswick-luneburgo": "a31f62c13d1ce63827152e72610a1b01b399d7fa2795d6299713f30254b9f830",
       "/es/persona/adelaida-de-heinsberg": "8357fedcb4a0d1a8019a5c83266af1fa54fad491dc67daf1ee30f54389c8c40b",
       "/es/persona/adelaida-de-holanda": "405e3f04f4edda614026bfc039f74271cca91e98a70628a9704e82af9bc86170",
       "/es/persona/adelaida-de-katzenelnbogen": "20b07ced2f58526dc040a80420da87a11052d51a7fdeb898b7171cd7b9cd2c5d",
@@ -15587,7 +15593,7 @@
       "/es/persona/ana-de-borgona": "9d56e12ebd451b52772100666f0fc6d3d13d516bdde8d0b467cbb3045e7f6db0",
       "/es/persona/ana-de-brandeburgo": "aad7cf75a09809e42d11294a623734501cedfdd11a1914206bb06844dd7e8433",
       "/es/persona/ana-de-bretana": "549e0ba09d0a461b76b8d2f8ed12fa503c6ed42f19390cf6138acda636084731",
-      "/es/persona/ana-de-brunswick-grubenhagen": "0a2cdc89cebf40b8d9ede72d02ca4f3f30cffc03907372cbcf52a3d876cb78de",
+      "/es/persona/ana-de-brunswick-grubenhagen": "beaf0a1d3fa47d8fc9059ed335cdd64863f45a1f7eacda1acdac97e74c40554b",
       "/es/persona/ana-de-chipre": "60c3057b62cf8454bb82b95657aa20aaa44c7be32b4209b0ab95f4595f643061",
       "/es/persona/ana-de-cleveris": "3b204a1daedf399125534a04c1868fc42855c52c8c203dc79169105bff979cea",
       "/es/persona/ana-de-dinamarca-anadinamarca": "542102e4cae874e806a407fb64bb0e804966cf8db7ef587233f47b3d09e44042",
@@ -15660,7 +15666,7 @@
       "/es/persona/antonio-farnesio": "3036ca9c6e56abc2dc55f9ebe835de8314afeacef5bde4dbfe7ddd1579b4e238",
       "/es/persona/antonio-grimani": "e5bedf046a8bacd1ec8ab804331a829111a1417ba413671d9550d1246fcf87b5",
       "/es/persona/antonio-priuli": "45bbd709da7e1ca518bf608f94221cf0f06ead7f99bf77ee836774b1aeda2ea0",
-      "/es/persona/antonio-ulrico-de-brunswick-wolfenbuttel": "3abe952527b14d371c862b2fd535d0532ff34daebf67aac605d784a812b80cb9",
+      "/es/persona/antonio-ulrico-de-brunswick-wolfenbuttel": "184437a3f09f39e930e109447f880d4b3e5278013692d80b3f15d834e716b54a",
       "/es/persona/antonio-venier": "72e1209e0ed3fb51ad5facfaf71b28262157ba37ea86dd9cea0b8b2008de8789",
       "/es/persona/antonio-vivaldi": "f24e596bd4177e12cd68f95e62123de1bbe051e3c92435c35a49a040111ae5b6",
       "/es/persona/antoniotto-adorno": "87d739bd7bfaa582177492eebb4bbbdb969e4d8f68138785c680bc508570c0c1",
@@ -15889,6 +15895,7 @@
       "/es/persona/carlos-federico-de-holstein-gottorp": "d3996cd147345e77b2bff5e773333aae632a05cdca0592663eb2b9e0ea5ea6c1",
       "/es/persona/carlos-felix-de-saboya": "536b4e79a4e0bdbceb239efe5468e002be94e9dabfd645d0e978bd715a2829bf",
       "/es/persona/carlos-gonzaga-de-rethel": "38220de75071daa30eb7ef9fa3de797c19d3be00e6223dcfb5761515b93374a7",
+      "/es/persona/carlos-guillermo-fernando-de-brunswick": "cb3510d9ad96aa6db16f172f163585931af8210ed972e838b1107b39a0357ba4",
       "/es/persona/carlos-i": "762b25252d42936875c4f0f71e4b331d40d569e0283e666040630e745996fe9a",
       "/es/persona/carlos-i-de-albret": "033ec0102df5eafc8e950583e9b05f653cc6c982fc329aad1e12b2913e28d449",
       "/es/persona/carlos-i-de-armagnac": "e05cf8b21d61a427507198da27b99083e434b10ba5912371a98247e2e6706b81",
@@ -16406,7 +16413,7 @@
       "/es/persona/federico-eugenio-de-wurttemberg": "ab0a5fce6728663b3f8126454a0bdee05a7a17e05d01c8b5f476c617f233f911",
       "/es/persona/federico-francisco-i-de-mecklemburgo-schwerin": "d74b699282e37aa01070dabc7b1b0bf7194138a693b874f4c95e2fa939b1d8de",
       "/es/persona/federico-guillermo-de-brandeburgo": "35b7b8a255f0d1565260bee92445965612698abad6037c448d9385ca16bbe3b1",
-      "/es/persona/federico-guillermo-de-brunswick": "fc2b1e51bb1f24b0d626e001e91cd466f5197933bddcb295f8b3da56c0f7c68c",
+      "/es/persona/federico-guillermo-de-brunswick": "9c749cc6380247db493b78a219df9565c58b9f3df7b3a3a91f4744f7d9b13441",
       "/es/persona/federico-guillermo-de-mecklemburgo-schwerin": "92ef768f30ce3ea2009f67ae5b0ca0af50a2e45fd6c1cc518064048c9dde2510",
       "/es/persona/federico-guillermo-i-de-prusia": "397fa7e93ef2bfd6e67361703d74dbee0618e85b3b3170f2f72e6c736885e04f",
       "/es/persona/federico-guillermo-i-de-sajonia-weimar": "0d55c273bde8e477dbbe9958c95b1a7a563d3739416944bd3d804e46e59a649c",
@@ -16894,7 +16901,7 @@
       "/es/persona/isabel-carlota-del-palatinado-elischarlottapal": "82b9dc49b1d5f154b793983bd7792d04b483e17d7dcc5e55232b35a8453b1a9c",
       "/es/persona/isabel-carlota-del-palatinado-isabelcarlotapal": "2be8006b4b9cb449840a6bef70b953f4ca3fe67d1e2749d2a9ceba22e1eaa57b",
       "/es/persona/isabel-clara-eugenia": "d2280dddd0fc61dc9a58a8b97fdecb0f631571fbb2be042fb018f396d94a4fc6",
-      "/es/persona/isabel-cristina-de-brunswick-wolfenbuttel": "fba10a6d8a868d17c4a3bc5bc83656a4a87b78218e14717bacfdedbdb33fc140",
+      "/es/persona/isabel-cristina-de-brunswick-wolfenbuttel": "4020eef4b5e656c62568907058bae7e121eca6ab434fe3531cdaed9234bd8091",
       "/es/persona/isabel-de-angulema": "df5c5e352f3d2695ec8b528c0b9a5534a52263499399b91cb959df60e7684c6e",
       "/es/persona/isabel-de-aragon-isabarag": "757de57891e6d40ad9285c9cf9c742321e2edc3577b1bff1645bb55742927f1b",
       "/es/persona/isabel-de-aragon-isabaraghab": "9cded20cc2afa9bb899f28860e3a7cdac8db382e2a77ead0dffbb71aca6668e6",
@@ -17350,6 +17357,7 @@
       "/es/persona/kaliman-i-asen": "8af76c89a3953bc12dba95a9bfee65728f5e3a640b2c2978466bb03564e089b8",
       "/es/persona/kaliman-ii-asen": "4bae4b792820ec2a8e16536a7af36fa04baddf58066755b6ae1902f6d41b2652",
       "/es/persona/kaloyan-de-bulgaria": "13a5c77d5a274a0c450eacb04c242b90f62d16dc1d2a2705f4c018e629636b40",
+      "/es/persona/karadjordje": "5645406ebefb382b7570dc4d4ff0331c49fd7e67636a24de986a8c4400859c74",
       "/es/persona/katarina-frankopan": "ee3b47367d9a1a6ae6ded4b02759fc9426df3697c8c8873f2bd81f596f1e57ab",
       "/es/persona/katarzyna-opalinska": "db44965cc2af3ae47a6e31399445825a470e6cefc681297d19768601a7d11510",
       "/es/persona/keran-de-lampron": "59b3372a9d4578e024370f0974cda7ca99fe94ab4b0ec2c6368b17f12147d5ef",
@@ -17539,7 +17547,7 @@
       "/es/persona/luis-xv-de-francia": "84c778ef8d18dc06967e4e20dae16360be83dbb2cd3b9e59f89488cfa994e10a",
       "/es/persona/luis-xvi-de-francia": "3a2447137a3e6688b9db4e4a6b10605ff206396dae35317e4adb5ff80c135029",
       "/es/persona/luis-xviii-de-francia": "60bf9562520b80f5607e87791d25dd653f59d9bb1765b10c948f9f275739a6db",
-      "/es/persona/luisa-amalia-de-brunswick-wolfenbuttel": "65de513e7df1425b67999752642c5d0ef0f8902d1fa92025815cc67821448bf9",
+      "/es/persona/luisa-amalia-de-brunswick-wolfenbuttel": "2042ebf6ff6ec94cfd0af056fd7b6c9fb176753536379863fe41ce233264da29",
       "/es/persona/luisa-borja": "3f50d046e446ab2eed011a9bbf2e5ceb0b3cc3eb11432e411fe9cf167b5df582",
       "/es/persona/luisa-de-coligny": "f3add87fbd0caefd45866b1662d76fffdba87b592e98bffa5aa4c900dd1b7722",
       "/es/persona/luisa-de-gran-bretana": "b747e826896e4a090245cecd0ea0b97b65c92980e69b5603047ff9fd092a79cd",
@@ -17888,6 +17896,7 @@
       "/es/persona/mihnea-el-malo": "d78e2da695919f3f031bdc33a85f1994d2d7d762df05e79d6e4f27df436a6f50",
       "/es/persona/mihnea-el-turcizado": "39b3c030f592db33150d33f04328101021cf57bfe706bb4567272b34bb5eaad2",
       "/es/persona/milica-de-serbia": "71a3f03b0445d7ccb43a5aff55860f01a4b40c746d3a016f2807cd8549b5c43b",
+      "/es/persona/milos-obrenovic": "a2d992671d5c397870e4a30488fbcd0cddf9d083d629a7b81c79df859cf3cec8",
       "/es/persona/mindaugas": "67cb4515aad4efd275e6b7f53ad1ef5d4f83b98eb90cf0a01d008f6e02d0f70c",
       "/es/persona/mircea-ciobanul": "790cf9e3cfc5bbd53a659dad5cded38af4aa53b2043694bca59276297cf31ceb",
       "/es/persona/mircea-i-de-valaquia": "4f23159d8144741e7807f353c3db6e7217b44ae45d15292b0af691dd380e5dc8",
@@ -18490,8 +18499,8 @@
       "/es/persona/yusuf-al-mustansir": "36d15bd94cdbc406ff87e14071fd4507ed8e227f1ae7a399ba3e979e3ca1d399",
       "/es/persona/yusuf-i-de-granada": "63c9d8a9c023e70d1006e2d7aa95265944be41d720c9f89ad4bc274bc908d4ae",
       "/es/persona/zofia-teofila-danilowicz": "c89ee33b7aa02e3a195625d9030f99f3f1acfdeecd61730e7fb69170415494d9",
-      "/es/personas": "a4a89e67cc9cbe38495593e276c47dcd4d628918e6c305d0d86b848a3f29a7c6",
-      "/es/personas/indice": "ffaf82a6b32f5e21287035ae99a20465697aaf6935d2c29ad88f9190347c7c39",
+      "/es/personas": "2151e2b042084cb67f8a3e184a3d5941c627647140e44c8eb23a4398603e8863",
+      "/es/personas/indice": "694cb6554a91dae074c18ff407d6c17771153a7cc0d555df5b2ba3e762b0c0ea",
       "/es/territorio/abadia-de-disentis-y-senorios-del-alto-rin": "58541d739657d564228765b7a80242a69a74889597516c081a00abf2f2de14e2",
       "/es/territorio/abadia-de-prum": "4aa48827b36fdba3035168d5c4dffa4815fb9385eed0660fbed17eab83173550",
       "/es/territorio/abadia-de-saint-claude": "d1fdee096467aac22291449d142aa0d0408197224b8e02ce1b2424341a25645b",
@@ -18557,7 +18566,7 @@
       "/es/territorio/baja-lusacia-bajo-brandeburgo": "d4818224265450329ce49b0d75e76fc8e0e42f192226692924507a8d48dbefd6",
       "/es/territorio/baja-lusacia-bajo-sajonia": "76a75421d5aeae61caa70f2d652ea96c6e62a553653bd3ab846689a727df4720",
       "/es/territorio/baja-lusacia-sucesion-disputada": "d38528072d1309751bffa36125e4960a090a1efce10a2f453483f40b54673ab1",
-      "/es/territorio/balcanes": "96ff170810d0dac149da23d99a6490902e3aa729826fbeab227425f6e25ebf0d",
+      "/es/territorio/balcanes": "ac681ef1079a93783ec500c908ae893838d0a4cc82bc3c05f864085c2d081882",
       "/es/territorio/baliatos-comunes-de-los-cantones-suizos": "a571686e9f7243134fe142f9536bae8ec680a23c9093c6dcd11d811fdedee3d8",
       "/es/territorio/banato-de-severin": "d14a42376558e10412e32524b04f32f5cf91fbc7151136c882682c940ed49441",
       "/es/territorio/banato-de-temes": "33e2179ff2658eb9befae40d352641e9df901dfa7e922f3338064af1577b20a7",
@@ -18618,7 +18627,7 @@
       "/es/territorio/brescia": "3f8d768eb75073e23609cdf50868930fa959f8509abc1e361e99c2587fc531d5",
       "/es/territorio/bresse": "9ba13f957f9da5040e32de311d0a5439cbd904b250cb54e7580928dd531e38df",
       "/es/territorio/bretana": "ccc750e561ef6c4bf1dd877c504d2cda005b90922eb70cc3228f026a6f916f68",
-      "/es/territorio/brunswick": "4ade31d6ffb85ce3d1c2300178a5b603a5c5f00c9624bf4d7548712322b9ae0f",
+      "/es/territorio/brunswick": "f710260ac8fedaa740664afebd0183458df786a96a544c528420129c302f5dfd",
       "/es/territorio/brunswick-dannenberg": "1c5245529bc86856f5bd87d2e02c97815ba86bd8213b879aff76446e9cd77740",
       "/es/territorio/brunswick-luneburgo": "f24a52d80eb54b1263208e3a874eadda88a585aee73dc53d6894f7e6c1920180",
       "/es/territorio/brzeg": "a549e026eea7eb05a7c87fe44fa298bc2c7ce68ab1440883567c69fd066c451a",
@@ -19190,7 +19199,7 @@
       "/es/territorio/principado-abacial-de-stavelot-malmedy": "51c4a09be5aeade255a2ab9cf75d2f55e420241c8d951448aa348b871ebcf1cf",
       "/es/territorio/principado-de-arbanon": "e15050077a9bbdad36fb96f3fd9e24ca2ac74b8b352699228b31f7f484ef58b2",
       "/es/territorio/principado-de-brunswick": "6874e7638771808039e0f7087d3ae9ccc1dfa3533e993f0fdd29089306759fef",
-      "/es/territorio/principado-de-brunswick-wolfenbuttel": "38c9883722ad55987bac8effb1e7d07cf3dfab032d0cfc1dca7801e5c96295ba",
+      "/es/territorio/principado-de-brunswick-wolfenbuttel": "a8a89dcc39d01f314e2914732500dfab6c7161cc2a25931e8c86eebed2e82630",
       "/es/territorio/principado-de-calenberg": "b11538d3af944ed21240166ad51bedf7083cbfe2f0c31f9f2397d5eef23def3f",
       "/es/territorio/principado-de-chernigov": "eaa2715939d9f49eefb5412c6ea07f67bd5c03a1251090d0f12b88a405b58cf3",
       "/es/territorio/principado-de-dmitrov": "90bd5dd0a9840d64b40f022e3e24bebf6dff325e2b9784be5e574dd1e191fc82",
@@ -19428,7 +19437,7 @@
       "/es/territorio/senorios-del-valle-de-kander": "4a80daa8d7b278fd08f2d9ef34c707b9d01270539cfcc83d6fa5a6ca7bf0982c",
       "/es/territorio/senorios-y-temporal-eclesiastico-del-limousin": "fb12915897724e49a4d002beae3a5abd95933660401f0291661a287de5c57678",
       "/es/territorio/senorios-y-temporales-de-la-selva-negra": "d3f737dbe46df302e35b5adce67fb2b909f41dd71a4f85bbceff09bb7d839fde",
-      "/es/territorio/serbia": "b8c49a7279d82859df1fe99bf8869341b59acba489fd78f22c78694392ed6d39",
+      "/es/territorio/serbia": "0fc25ad223c5c854cfb438568264ab86bf8f9fdd4a9f76d1154cb7f092d60f86",
       "/es/territorio/sicilia": "54251044252503b0f808675e72c9efc03acf204bc59bc772bd495a06ab477714",
       "/es/territorio/siena": "12c3867123c079d232034c3817f883791b9ffdd83a4a56b04a759cc726c3ab49",
       "/es/territorio/silesia": "5fcc95fd85c7b0f3fb4ca9535d7664ef573292925b13886c6dacde4919dc4820",
@@ -19536,7 +19545,7 @@
       "/es/territorio/zurich": "4f35cb252a4281ce27401f71011b75383b8a9212f213c292ca29a1c371b2e4b9",
       "/es/territorio/zurich-bajo-los-zahringer": "510503e9d88e0bb8e76e988fb43c35e405bd73efd1869a7a9d4352ca34b2bbf4",
       "/es/territorio/zurich-ciudad-imperial-y-fraumunster": "d05dd827a220f89e82473ba8ad9b7d71c86f91630dec7b465a10754ffa8a5ced",
-      "/es/territorios": "28cdca128ed2744a7be7c5785b754fc4019cdb72c708809b3d7c921db9680316"
+      "/es/territorios": "56c1f0b128f61eda6031b2ff0cde4950af1288e9494f4e2b896e2b40d2c890d0"
     },
     "paths": [
       "/en",
@@ -20743,6 +20752,7 @@
       "/en/person/charles-vii-of-the-holy-roman-empire",
       "/en/person/charles-viii-of-france",
       "/en/person/charles-viii-of-sweden",
+      "/en/person/charles-william-ferdinand-duke-of-brunswick",
       "/en/person/charles-x-gustav-of-sweden",
       "/en/person/charles-xi-of-sweden",
       "/en/person/charles-xii-of-sweden",
@@ -21978,6 +21988,7 @@
       "/en/person/kalinikia-of-wallachia",
       "/en/person/kaloyan-of-bulgaria",
       "/en/person/kara-mustafa-pasha",
+      "/en/person/karadorde",
       "/en/person/katarina-frankopan",
       "/en/person/katarzyna-opalinska",
       "/en/person/katherine-de-roet",
@@ -22486,6 +22497,7 @@
       "/en/person/mihnea-the-bad",
       "/en/person/mihnea-the-turk",
       "/en/person/milica-of-serbia",
+      "/en/person/milos-obrenovic",
       "/en/person/mindaugas",
       "/en/person/mircea-ciobanul",
       "/en/person/mircea-i-of-wallachia",
@@ -26448,6 +26460,7 @@
       "/es/persona/carlos-federico-de-holstein-gottorp",
       "/es/persona/carlos-felix-de-saboya",
       "/es/persona/carlos-gonzaga-de-rethel",
+      "/es/persona/carlos-guillermo-fernando-de-brunswick",
       "/es/persona/carlos-i",
       "/es/persona/carlos-i-de-albret",
       "/es/persona/carlos-i-de-armagnac",
@@ -27909,6 +27922,7 @@
       "/es/persona/kaliman-i-asen",
       "/es/persona/kaliman-ii-asen",
       "/es/persona/kaloyan-de-bulgaria",
+      "/es/persona/karadjordje",
       "/es/persona/katarina-frankopan",
       "/es/persona/katarzyna-opalinska",
       "/es/persona/keran-de-lampron",
@@ -28447,6 +28461,7 @@
       "/es/persona/mihnea-el-malo",
       "/es/persona/mihnea-el-turcizado",
       "/es/persona/milica-de-serbia",
+      "/es/persona/milos-obrenovic",
       "/es/persona/mindaugas",
       "/es/persona/mircea-ciobanul",
       "/es/persona/mircea-i-de-valaquia",
@@ -30098,8 +30113,8 @@
       "/es/territorio/zurich-ciudad-imperial-y-fraumunster",
       "/es/territorios"
     ],
-    "tree": "cc4588e6880586646575d1a35cb113f84a742090b44943dd9bb8575a2bfa9aa9"
+    "tree": "7360541832909d91d0745407262b051604477f1051a83883790cc47e1ef7152e"
   },
-  "reason": "7.0.2: Berg, Baden y Brunswick con gobernante; 47 traspasos fechados; Portugal, Serbia y Pomerania; guerras de coalición; apodos",
+  "reason": "7.0.3: páginas de Karađorđe, Miloš Obrenović y Serbia con las notas gregorianas y la fuente de la Casa Real de Serbia",
   "schema": 1
 }

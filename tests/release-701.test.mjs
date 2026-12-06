@@ -81,12 +81,12 @@ test('7.0.1: the inspector lists every change of a region with its day, event an
   assert.equal(annexation.precision, 'dia');
   assert.equal(annexation.event, 'anexion');
   assert(annexation.sources[0].url && annexation.note && annexation.noteEn && annexation.labelEn);
-  // 7.0.2: Venice has its day; Benevento is still known only to its year.
+  // 7.0.2: Venice has its day; 7.0.3: so has Benevento; Piombino is still known only to its year.
   const venice = napoleonicCellHistory(data, 'Venice').find(item => item.transferId === 'venecia-1806');
   assert.equal(venice.precision, 'dia');
-  const benevento = napoleonicCellHistory(data, 'Benevento').find(item => item.transferId === 'benevento-1806');
-  assert.equal(benevento.precision, 'ano');
-  assert(benevento.reason);
+  const piombino = napoleonicCellHistory(data, 'Piombino').find(item => item.transferId === 'piombino-1801');
+  assert.equal(piombino.precision, 'ano');
+  assert(piombino.reason);
   assert(history.every((item, i) => i === 0 || civilDay(item.start) >= civilDay(history[i - 1].start)));
   assert.equal(civilRange('1810-07').first <= civilDay(annexation.start), true);
 });

@@ -2,10 +2,11 @@
 
 Atlas histórico y genealógico para explorar personas, dinastías, territorios y sus conexiones familiares.
 
-- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **7.0.2**
-- [Notas de 7.0.2](docs/releases/7.0.2.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
+- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **7.0.3**
+- [Notas de 7.0.3](docs/releases/7.0.3.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
 
-La versión 7.0.2 añade los gobernantes que faltaban en Berg, Baden y Brunswick, con una auditoría que exige
+La versión 7.0.3 pinta Hannover con el color británico, quita los selectores del reproductor y añade a
+Carlos Guillermo Fernando de Brunswick, Karađorđe y Miloš Obrenović. La 7.0.2 añadió los gobernantes que faltaban en Berg, Baden y Brunswick, con una auditoría que exige
 gobernante o motivo en cada celda de 1789–1815; fecha 47 traspasos más (Venecia, el Tirol, Hannover, Westfalia,
 las restauraciones de 1813–1814), muestra Portugal ocupado, Serbia insurgente y la Pomerania sueca hasta 1815,
 y añade las siete guerras de coalición. La 7.0.1 revisó los mapas de 1801–1815 y añadió un reproductor de meses. La 7.0.0 completó la V7: en «Europa en este año» la barra de fecha avanza por meses de 1789 a 1815, con

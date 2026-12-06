@@ -1315,6 +1315,7 @@
 /en/person/charles-vii-of-the-holy-roman-empire
 /en/person/charles-viii-of-france
 /en/person/charles-viii-of-sweden
+/en/person/charles-william-ferdinand-duke-of-brunswick
 /en/person/charles-x-gustav-of-sweden
 /en/person/charles-xi-of-sweden
 /en/person/charles-xii-of-sweden
@@ -2712,6 +2713,7 @@
 /en/person/kalinikia-of-wallachia
 /en/person/kaloyan-of-bulgaria
 /en/person/kara-mustafa-pasha
+/en/person/karadorde
 /en/person/katarina-frankopan
 /en/person/katarzyna-opalinska
 /en/person/katherine-de-roet
@@ -3297,6 +3299,7 @@
 /en/person/mihnea-the-bad
 /en/person/mihnea-the-turk
 /en/person/milica-of-serbia
+/en/person/milos-obrenovic
 /en/person/mindauga
 /en/person/mindaugas
 /en/person/mircea-ciobanul
@@ -7705,6 +7708,7 @@
 /es/persona/carlos-federico-de-holstein-gottorp
 /es/persona/carlos-felix-de-saboya
 /es/persona/carlos-gonzaga-de-rethel
+/es/persona/carlos-guillermo-fernando-de-brunswick
 /es/persona/carlos-i
 /es/persona/carlos-i-de-albret
 /es/persona/carlos-i-de-armagnac
@@ -9216,6 +9220,7 @@
 /es/persona/kaliman-i-asen
 /es/persona/kaliman-ii-asen
 /es/persona/kaloyan-de-bulgaria
+/es/persona/karadjordje
 /es/persona/katarina-frankopan
 /es/persona/katarzyna-opalinska
 /es/persona/keran-de-lampron
@@ -9778,6 +9783,7 @@
 /es/persona/mihnea-el-malo
 /es/persona/mihnea-el-turcizado
 /es/persona/milica-de-serbia
+/es/persona/milos-obrenovic
 /es/persona/mindaugas
 /es/persona/mircea-ciobanul
 /es/persona/mircea-i-de-valaquia

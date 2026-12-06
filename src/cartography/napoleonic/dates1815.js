@@ -77,6 +77,9 @@ const S = {
     url: `${NAPOLEON_ORG}/chronologies/1807-1808-campagne-du-portugal-en-route-vers-lespagne/`},
   invasion: {title: 'Infopédia · Primeira Invasão Francesa (Porto Editora)', url: 'https://www.infopedia.pt/artigos/$primeira-invasao-francesa'},
   berthier: {title: 'Dominic Pedrazzini · Berthier, Louis-Alexandre · Historisches Lexikon der Schweiz', url: 'https://hls-dhs-dss.ch/de/articles/021253/2004-09-22/'},
+  talleyrand: {title: 'Fondation Napoléon · Talleyrand-Périgord, Charles-Maurice de, prince de Bénévent', url: 'https://www.napoleon.org/histoire-des-2-empires/biographies/talleyrand-perigord-charles-maurice-de-1757-1838-prince-de-benevent-homme-detat/'},
+  berthierNapoleon: {title: 'Fondation Napoléon · Berthier, Louis-Alexandre, prince de Neufchâtel', url: 'https://www.napoleon.org/histoire-des-2-empires/biographies/berthier-louis-alexandre-1753-1815-prince-de-neufchatel-prince-de-wagram-marechal/'},
+  modena: {title: 'Marina Romanello · Francesco IV d’Austria-Este · Dizionario Biografico degli Italiani 49 (1997)', url: 'https://www.treccani.it/enciclopedia/francesco-iv-d-austria-este-duca-di-modena-e-reggio_(Dizionario-Biografico)/'},
 };
 
 // Kinds of event, in both languages.
@@ -223,6 +226,11 @@ export const TRANSFER_DATES = Object.freeze({
   'portugal-1807': d('1807-11-30', 'entrada', S.junot, 'Junot «entre dans Lisbonne avec 25 000 hommes le 30 novembre 1807»',
     'Junot “entre dans Lisbonne avec 25 000 hommes le 30 novembre 1807”'),
   'portugal-1808': d('1808-09', 'fin', S.invasion, '«em setembro os exércitos de Junot partiam para França»'),
+  // 7.0.3
+  'benevento-1806': d('1806-06-05', 'proclamacion', S.talleyrand, '«Titré prince de Bénévent le 5 juin 1806»'),
+  'neuchatel-1806': d('1806-03-30', 'proclamacion', S.berthierNapoleon, '«Prince de Neufchâtel, le 30 mars 1806»'),
+  'modena-1814': d('1814-07-15', 'regreso', S.modena, 'tras la regencia de Nugent desde el 7 de febrero, el duque «entrava finalmente in città il 15 luglio»',
+    'after Nugent’s regency from 7 February, the duke “entrava finalmente in città il 15 luglio”'),
   'saboya-1815': d('1815-11-20', 'firma', S.departements, 'second traité de Paris (20 novembre 1815)', 'second Treaty of Paris (20 November 1815)'),
 });
 
