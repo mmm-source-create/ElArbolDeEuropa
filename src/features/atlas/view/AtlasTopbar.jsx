@@ -1,13 +1,26 @@
-import {Search, ChevronRight, X, RotateCcw, Pause, Play} from 'lucide-react';
+import {useMemo} from 'react';
+import {Search, ChevronRight, X, RotateCcw, Pause, Play, SkipForward} from 'lucide-react';
 import {slugPublico} from '../../../domain/people/personLabels.js';
-import {TL_MIN, TL_MAX} from '../timelineUtils.js';
+import {TL_MIN, ANIO_GLOBAL_MAX as TL_MAX} from '../timelineUtils.js';
+import {PERSONAS} from '../../../data/personas.js';
+import {atlasChangeIndex, nextAtlasChange} from '../../../cartography/atlasChanges.js';
+import {civilRange} from '../../../domain/time/dayModel.js';
+import {isMonthlyYear, formatAtlasDate} from '../../../domain/time/atlasDate.js';
+import {describeChange} from '../EuropeDateBar.jsx';
 import {translatedEquivalent} from '../../english/routes.js';
 import {englishLabel} from '../../english/v6/atlasPresentation.js';
 
 // Barra de trabajo: búsqueda, año, filtros activos y modos.
 export default function AtlasTopbar({vm, searchOpen, searchResults, setSearchOpen}) {
-  const {actualizarAnioDesdeRango, alternarReproduccionHistoria, anioGlobal, anioInput, atlasScene, confirmarAnioEscrito, currentSearchIndex, gobernantesActivosEnAnio, irACoincidencia, locale, modoTrabajo, personasVivasEnAnio, positions, query, queryTrim, reproduciendoHistoria, restablecerAnio, searchMatchIds, seleccionarEvento, seleccionarPersonaPorId, setAnioInput, setQuery, setReproduciendoHistoria} = vm;
+  const {actualizarAnioDesdeRango, alternarReproduccionHistoria, anioGlobal, cambiarFechaAtlas, fechaMes, anioInput, atlasScene, confirmarAnioEscrito, currentSearchIndex, gobernantesActivosEnAnio, irACoincidencia, locale, modoTrabajo, personasVivasEnAnio, positions, query, queryTrim, reproduciendoHistoria, restablecerAnio, searchMatchIds, seleccionarEvento, seleccionarPersonaPorId, setAnioInput, setQuery, setReproduciendoHistoria} = vm;
   const en=locale==='en';
+  // 7.0.4 · «Siguiente cambio» lives next to the player: the next recorded day after the date shown, up to 1815.
+  const changeIndex=useMemo(()=>atlasChangeIndex(PERSONAS),[]);
+  const after=fechaMes?civilRange(fechaMes).last:civilRange(String(Number.isFinite(anioGlobal)?anioGlobal:TL_MIN-1)).last;
+  const nextFound=nextAtlasChange(changeIndex,after);
+  const nextChange=nextFound&&nextFound.year<=TL_MAX?nextFound:null;
+  const nextText=nextChange?`${formatAtlasDate(nextChange.date,locale)} · ${describeChange(nextChange.changes[0],locale)}`:(en?'No later change up to 1815':'No hay más cambios hasta 1815');
+  const goNextChange=()=>nextChange&&cambiarFechaAtlas({year:nextChange.year,month:isMonthlyYear(nextChange.year)?nextChange.date.slice(0,7):null});
   const label=value=>en?englishLabel(value):value;
   const entityHref=(kind,name)=>{const esKind={dinastia:'dinastia',territorio:'territorio',historia:'historia'}[kind],path=`/es/${esKind}/${slugPublico(name)}`;return en?(translatedEquivalent(path,'en')||path):path;};
   return (
@@ -133,6 +146,16 @@ export default function AtlasTopbar({vm, searchOpen, searchResults, setSearchOpe
                 aria-label={reproduciendoHistoria ? (en?'Pause playback':"Pausar reproducción") : (en?'Play story':"Reproducir historia")}
               >
                 {reproduciendoHistoria ? <Pause size={12} /> : <Play size={12} />}
+              </button>
+              <button
+                type="button"
+                className="history-playback-btn history-playback-next"
+                onClick={goNextChange}
+                disabled={!nextChange}
+                title={`${en?'Next change':'Siguiente cambio'}: ${nextText}`}
+                aria-label={`${en?'Next change':'Siguiente cambio'}: ${nextText}`}
+              >
+                <SkipForward size={12} />
               </button>
             </div>
           </div>

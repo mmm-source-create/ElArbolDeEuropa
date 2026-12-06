@@ -103,10 +103,10 @@ test('6.9.0: seven new portraits with artwork credits in both languages', () => 
 
 test('6.9.0: the 1789–1815 audit stays strict with the new rulers', () => {
   const report = napoleonicPrecision();
-  assert.equal(report.total, 363); // 7.0.3: Charles William Ferdinand, Karađorđe and Miloš. 7.0.2: Berg, Baden, Brunswick and Murat's end in Berg.
-  assert.equal(report.dia, 290);
-  assert.equal(report.mes, 8);
-  assert.equal(report.ano, 65);
+  assert.equal(report.total, 365); // 7.0.4: Victor Amadeus III's titular Savoy. 7.0.3: Charles William Ferdinand, Karađorđe and Miloš. 7.0.2: Berg, Baden, Brunswick and Murat's end in Berg.
+  assert.equal(report.dia, 331); // 7.0.4
+  assert.equal(report.mes, 24);
+  assert.equal(report.ano, 10);
   assert.deepEqual(report.unexplained, []);
   assert.deepEqual(report.stale, []);
 });

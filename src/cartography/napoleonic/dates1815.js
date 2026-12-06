@@ -80,6 +80,16 @@ const S = {
   talleyrand: {title: 'Fondation Napoléon · Talleyrand-Périgord, Charles-Maurice de, prince de Bénévent', url: 'https://www.napoleon.org/histoire-des-2-empires/biographies/talleyrand-perigord-charles-maurice-de-1757-1838-prince-de-benevent-homme-detat/'},
   berthierNapoleon: {title: 'Fondation Napoléon · Berthier, Louis-Alexandre, prince de Neufchâtel', url: 'https://www.napoleon.org/histoire-des-2-empires/biographies/berthier-louis-alexandre-1753-1815-prince-de-neufchatel-prince-de-wagram-marechal/'},
   modena: {title: 'Marina Romanello · Francesco IV d’Austria-Este · Dizionario Biografico degli Italiani 49 (1997)', url: 'https://www.treccani.it/enciclopedia/francesco-iv-d-austria-este-duca-di-modena-e-reggio_(Dizionario-Biografico)/'},
+  // 7.0.4
+  kotor: {title: 'Frane Ivković · Ustroj uprave u Boki kotorskoj od francuske uprave 1807. do kraja druge austrijske uprave 1918. godine · Radovi Zavoda za povijesne znanosti HAZU u Zadru 53 (2011)',
+    url: 'https://hrcak.srce.hr/file/111636'},
+  helvetic: {title: 'Andreas Fankhauser · Helvetische Republik · Historisches Lexikon der Schweiz', url: 'https://hls-dhs-dss.ch/de/articles/009797/2011-01-27/'},
+  parmaDuke: {title: 'Store norske leksikon · Ferdinand 1. – hertug av Parma', url: 'https://snl.no/Ferdinand_1._-_hertug_av_Parma'},
+  florence1801: {title: 'Traité de paix entre S.M. le Roi des Deux Siciles et la République française (Napoli, 1801) · Europeana', url: 'https://europeana.eu/en/item/446/SBLE009271'},
+  genoa1814: {title: '«La fine della Repubblica di Genova» · A Compagna, rivista 2015/1', url: 'https://www.acompagna.org/rivista/2015/1/p03.pdf'},
+  bonaparte1814: {title: 'Marie de Bruchard · Que deviennent les membres de la famille Bonaparte après la première abdication de l’Empereur en 1814 ? (Fondation Napoléon)',
+    url: `${NAPOLEON_ORG}/articles/que-deviennent-les-membres-de-la-famille-bonaparte-apres-la-premiere-abdication-de-lempereur-en-1814/`},
+  fontainebleau: {title: 'Treaty of Fontainebleau, April 11, 1814 (Napoléon & Empire)', url: 'https://www.napoleon-empire.com/official-texts/treaty-of-fontainebleau-1814.php'},
 };
 
 // Kinds of event, in both languages.
@@ -232,6 +242,24 @@ export const TRANSFER_DATES = Object.freeze({
   'modena-1814': d('1814-07-15', 'regreso', S.modena, 'tras la regencia de Nugent desde el 7 de febrero, el duque «entrava finalmente in città il 15 luglio»',
     'after Nugent’s regency from 7 February, the duke “entrava finalmente in città il 15 luglio”'),
   'saboya-1815': d('1815-11-20', 'firma', S.departements, 'second traité de Paris (20 novembre 1815)', 'second Treaty of Paris (20 November 1815)'),
+  // 7.0.4
+  ...Object.fromEntries(['arenberg', 'salm', 'croy', 'looz', 'orange'].map(name => [`rdh-${name}-1803`, RDH])),
+  'piombino-1801': d('1801-03-28', 'firma', S.florence1801, 'paz de Florencia: «Fatto, e firmato in Firenze il ventotto marzo 1801»',
+    'Peace of Florence: “Fatto, e firmato in Firenze il ventotto marzo 1801”'),
+  'valais-1802': d('1802-08', 'fin', S.helvetic, '«Das Wallis wurde am 27. August 1802 in die Unabhängigkeit entlassen»; el Historisches Lexikon der Schweiz da en otro artículo el 30 de agosto',
+    '“Das Wallis wurde am 27. August 1802 in die Unabhängigkeit entlassen”; another article of the Historisches Lexikon der Schweiz gives 30 August'),
+  'parma-1802': d('1802-10-09', 'fin', S.parmaDuke, 'muerte del duque Fernando: «Død 9. oktober 1802, Fontevivo»', 'death of Duke Ferdinand: “Død 9. oktober 1802, Fontevivo”'),
+  'kotor-1806': d('1806-03-04', 'entrada', S.kotor, '«4. ožujka 1806. Boku su okupirali Rusi pod admiralom Sinjavinom»',
+    '“4. ožujka 1806. Boku su okupirali Rusi pod admiralom Sinjavinom” (on 4 March 1806 the Russians under Admiral Senyavin occupied the Bay)'),
+  'kotor-1807': d('1807-08-12', 'fin', S.kotor, 'los rusos «zadržali se u njoj do 12. kolovoza 1807»', 'the Russians “zadržali se u njoj do 12. kolovoza 1807” (stayed there until 12 August 1807)'),
+  'hannover-1807': d('1807-08-18', 'gobierno', S.hanover, '«18.08.1807-1810 […] Rest unter Militärverwaltung von Frankreich»'),
+  ...Object.fromEntries(['tirol-sur', 'tirol-este'].map(name => [`${name}-1810`, d('1810-02-28', 'firma', S.tyrol,
+    '«In der Folge des Vertrags von Paris vom 28.2.1810 musste Bayern den Süden Tirols […] an das Königreich Italien abtreten, Osttirol und Innichen an die illyrischen Provinzen»')])),
+  'lucca-1814': d('1814-03-13', 'fin', S.bonaparte1814, '«Élisa dut quitter Lucques le 13 mars en direction de Gênes»'),
+  'parma-1814': d('1814-04-11', 'firma', S.fontainebleau, 'tratado de Fontainebleau del 11 de abril de 1814, art. V: Parma, Plasencia y Guastalla, para María Luisa',
+    'Treaty of Fontainebleau of 11 April 1814, art. V: Parma, Piacenza and Guastalla, for Marie-Louise'),
+  'genova-1814': d('1814-04-26', 'proclamacion', S.genoa1814, 'Bentinck, «con il celebre Proclama del 26 aprile 1814», restableció la república con un gobierno provisional',
+    'Bentinck, “con il celebre Proclama del 26 aprile 1814”, restored the republic with a provisional government'),
 });
 
 // Why a transfer is known only to its year.
@@ -244,7 +272,7 @@ export const UNDATED_REASONS = Object.freeze({
 
 const HANDOVER = ['presburgo-baviera-1806', 'presburgo-salzburgo-1806',
   'presburgo-wurttemberg-1806', 'presburgo-baden-1806', 'baviera-1810'];
-const SEVERAL = ['berg-1806', 'aliados-1813', 'noroeste-1813', 'legaciones-1814', 'frisia-prusia-1814', 'rdh-arenberg-1803'];
+const SEVERAL = ['berg-1806', 'aliados-1813', 'noroeste-1813', 'legaciones-1814', 'frisia-prusia-1814'];
 
 export function undatedReason(transferId) {
   if (TRANSFER_DATES[transferId]) return null;

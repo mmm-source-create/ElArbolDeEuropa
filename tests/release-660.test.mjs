@@ -77,10 +77,9 @@ test('6.6.0: thirty new exact bounds, each cited, Gregorian and coherent with th
   }
   assert.equal(gov('GUSTAV4ADOLF', 'Suecia').hastaFecha, '1809-03-13');
   assert.equal(gov('LUIS16FRA', 'Francia').hastaFecha, '1792-09-21');
-  // The Austrian Netherlands rose against Leopold II in 1790: no day is given there.
-  assert.equal(gov('LEOP2HRE', 'Brabante').desdeFecha, undefined);
-  // Lodovico Manin's election date is disputed and stays without a day.
-  assert.equal(gov('LODOVICO_MANIN_DOGE', 'Venecia').desdeFecha, undefined);
+  // 7.0.4: Leopold II succeeds in the Austrian Netherlands on Joseph II's death; Manin's election keeps its alternative in the note.
+  assert.equal(gov('LEOP2HRE', 'Brabante').desdeFecha, '1790-02-20');
+  assert.equal(gov('LODOVICO_MANIN_DOGE', 'Venecia').desdeFecha, '1789-03-09');
   const report = napoleonicPrecision();
   // 6.6.0 left 100 year-only bounds and 130 exact days; later releases only add precision.
   assert(report.ano <= 100);

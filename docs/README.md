@@ -36,6 +36,7 @@ compilar, empieza por el [README del proyecto](../README.md).
 ## Resultados de revisión
 
 - [6.8.0: tercera entrega de la V7, gobiernos de 1801–1815](releases/6.8.0.md).
+- [7.0.4: el año llega a 1815, un solo botón de «Siguiente cambio» y fechas de lo que solo tenía año](releases/7.0.4.md).
 - [7.0.3: Hannover británico, reproductor sin selectores, Brunswick antes de 1806 y los jefes serbios](releases/7.0.3.md).
 - [7.0.2: gobernantes que faltaban, fechas de 1806–1815, guerras de coalición y apodos](releases/7.0.2.md).
 - [7.0.1: mapas de 1801–1815 revisados y reproductor de meses](releases/7.0.1.md).

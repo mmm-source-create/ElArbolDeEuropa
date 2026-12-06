@@ -16,7 +16,7 @@ test('651: the Atlas keeps one place for each feature',()=>{
  assert(!/tree-list-toggle/.test(read('src/features/atlas/view/AtlasTreeStage.jsx')));
  assert.match(read('src/features/atlas/view/AtlasTreeStage.jsx'),/centrarSeleccion/);
  assert(!/workspace-map-hint/.test(read('src/features/atlas/view/AtlasMapStage.jsx')));
- assert(!/SkipBack|SkipForward/.test(read('src/features/atlas/view/AtlasTopbar.jsx')));
+ assert(!/SkipBack/.test(read('src/features/atlas/view/AtlasTopbar.jsx'))); // 7.0.4: SkipForward is «Siguiente cambio»
  assert(!/vidas compatibles/.test(read('src/features/atlas/AtlasTimeline.jsx')));
  assert.match(read('src/features/atlas/view/SavedViewsMenu.jsx'),/role="tablist"/);
  assert.match(read('src/features/atlas/ExplorerPrimitives.jsx'),/onOpenCoverage/);

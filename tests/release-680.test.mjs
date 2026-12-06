@@ -77,8 +77,8 @@ test('6.8.0: the 1789–1815 audit stays strict with the new governments', () =>
   const report = napoleonicPrecision();
   assert(report.total >= 286);
   assert(report.dia >= 216);
-  assert.equal(report.mes, 8); // 7.0.3: Karađorđe (February 1804, October 1813) and Miloš (April 1815).
-  assert(report.ano >= 65);
+  assert.equal(report.mes, 24); // 7.0.4: sixteen bounds known to the month. 7.0.3: Karađorđe (February 1804, October 1813) and Miloš (April 1815).
+  assert(report.ano >= 10);
   assert.deepEqual(report.unexplained, []);
   assert.deepEqual(report.stale, []);
 });

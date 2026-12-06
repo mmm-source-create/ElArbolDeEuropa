@@ -67,8 +67,8 @@ test('6.7.0: the 1789–1815 audit is strict and every year-only bound has a rea
   assert.deepEqual(report.unexplained, []);
   assert.deepEqual(report.stale, []);
   for (const item of NAPOLEONIC_PENDING) assert(item.motivo && item.reason, item.people.join());
-  // Lodovico Manin's election stays disputed.
-  assert.equal(gov('LODOVICO_MANIN_DOGE', 'Venecia').desdeFecha, undefined);
+  // 7.0.4: Lodovico Manin's election follows Archontology; the Dizionario Biografico's 9 May stays in the note.
+  assert.equal(gov('LODOVICO_MANIN_DOGE', 'Venecia').desdeFecha, '1789-03-09');
   // An unexplained year-only bound is reported.
   const fake = [{id: 'X', gobiernos: [{territorio: 'Y', desde: 1790, hasta: 1800}]}];
   assert.equal(napoleonicPrecision(fake).unexplained.length, 2);
