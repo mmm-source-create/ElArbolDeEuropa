@@ -5,8 +5,11 @@ import EVENTS_645 from './datedEvents645.json' with {type:'json'};
 import EVENTS_646 from './datedEvents646.json' with {type:'json'};
 // 7.0.6: twenty sourced events of 1789–1815 for the month's chronology.
 import EVENTS_706 from './datedEvents706.json' with {type:'json'};
+// 7.0.7: fourteen more battles of 1792–1813.
+import EVENTS_707 from './datedEvents707.json' with {type:'json'};
 export const KEY_EVENTS_643=Object.freeze(EVENTS_643);
 export const KEY_EVENTS_645=Object.freeze(EVENTS_645);
 export const KEY_EVENTS_646=Object.freeze(EVENTS_646);
 export const KEY_EVENTS_706=Object.freeze(EVENTS_706);
-export const HISTORICAL_EVENTS=Object.freeze([...EVENTS_642,...KEY_EVENTS_643,...KEY_EVENTS_645,...KEY_EVENTS_646,...KEY_EVENTS_706]);
+export const KEY_EVENTS_707=Object.freeze(EVENTS_707);
+export const HISTORICAL_EVENTS=Object.freeze([...EVENTS_642,...KEY_EVENTS_643,...KEY_EVENTS_645,...KEY_EVENTS_646,...KEY_EVENTS_706,...KEY_EVENTS_707]);

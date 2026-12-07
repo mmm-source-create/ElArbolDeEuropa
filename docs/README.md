@@ -36,6 +36,7 @@ compilar, empieza por el [README del proyecto](../README.md).
 ## Resultados de revisión
 
 - [6.8.0: tercera entrega de la V7, gobiernos de 1801–1815](releases/6.8.0.md).
+- [7.0.7: cuatro traspasos fechados y catorce batallas más](releases/7.0.7.md).
 - [7.0.6: el mes en la cronología, los protagonistas y la ficha](releases/7.0.6.md).
 - [7.0.5: solo los meses en el cuadro de fecha y los traspasos agrupados, separados y fechados](releases/7.0.5.md).
 - [7.0.4: el año llega a 1815, un solo botón de «Siguiente cambio» y fechas de lo que solo tenía año](releases/7.0.4.md).
