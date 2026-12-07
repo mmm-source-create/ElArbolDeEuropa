@@ -45,7 +45,7 @@ test('646: one name and a new colour for the Order; Livonia shares it as an auto
 });
 test('646: exact days from the sources each profile already cites',()=>{
  assert.equal(KEY_EVENTS_646.length,169);assert.deepEqual(auditHistoricalDates(),[]);
- assert.equal(HISTORICAL_EVENTS.filter(e=>e.seleccion!=='7.0.6').length,462);
+ assert.equal(HISTORICAL_EVENTS.filter(e=>!['7.0.6','7.0.7'].includes(e.seleccion)).length,462);
  assert.equal(KEY_EVENTS_646.filter(e=>e.tipo==='matrimonio').length,6);
  for(const e of KEY_EVENTS_646){
   assert(/deutsche-biographie|treccani/.test(e.fuentes[0].url),e.id);assert(e.fuentes[0].locator&&e.fuentes[0].locatorEn);

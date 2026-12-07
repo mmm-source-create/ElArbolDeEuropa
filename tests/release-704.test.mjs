@@ -53,5 +53,5 @@ test('7.0.4: sixteen more transfers are dated, each by the event its source reco
   assert.equal(TRANSFER_DATES['genova-1814'].on, '1814-04-26');
   for (const name of ['arenberg', 'salm', 'croy', 'looz', 'orange']) assert.equal(TRANSFER_DATES[`rdh-${name}-1803`].on, '1803-02-25');
   assert.equal(undatedReason('rdh-arenberg-1803'), null);
-  assert.equal(undatedReason('ulm-1810'), 'solo-ano');
+  assert.equal(undatedReason('ulm-1810'), null); // 7.0.7
 });

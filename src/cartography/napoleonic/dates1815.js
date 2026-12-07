@@ -102,6 +102,12 @@ const S = {
   bonaparte1814: {title: 'Marie de Bruchard · Que deviennent les membres de la famille Bonaparte après la première abdication de l’Empereur en 1814 ? (Fondation Napoléon)',
     url: `${NAPOLEON_ORG}/articles/que-deviennent-les-membres-de-la-famille-bonaparte-apres-la-premiere-abdication-de-lempereur-en-1814/`},
   fontainebleau: {title: 'Treaty of Fontainebleau, April 11, 1814 (Napoléon & Empire)', url: 'https://www.napoleon-empire.com/official-texts/treaty-of-fontainebleau-1814.php'},
+  // 7.0.7 · Sources for four transfers that had only their year.
+  grenzvertrag1810: {title: 'Grenzvertrag zwischen Bayern und Württemberg, París, 18 de mayo de 1810 (Wikisource)',
+    url: 'https://de.wikisource.org/wiki/Grenzvertrag_zwischen_Bayern_und_W%C3%BCrttemberg_von_1810'},
+  vyborg: {title: 'Bolshaya rossiyskaya entsiklopediya · Vyborgskaya guberniya', url: 'https://bigenc.ru/c/vyborgskaia-guberniia-a9af5c'},
+  danzig: {title: 'Archontology · Danzig: Polity (1807–1814)', url: 'https://archontology.org/nations/poland/danzig/01_polity1.php'},
+  ionian: {title: 'WorldStatesmen.org · Greece: Ionian Islands', url: 'https://worldstatesmen.org/Greece_Ionian.html'},
 };
 
 // Kinds of event, in both languages.
@@ -126,6 +132,8 @@ export const DATE_EVENTS = Object.freeze({
   vigor: ['entrada en vigor', 'entry into force'],
   renuncia: ['abdicación del soberano anterior', 'abdication of the previous sovereign'],
   decreto: ['decreto de concesión', 'decree of grant'],
+  manifiesto: ['manifiesto imperial', 'imperial manifesto'],
+  ocupacion: ['ocupación', 'occupation'],
 });
 
 const d = (on, event, source, locator, locatorEn = locator) => ({on, event, source: {...source, locator, locatorEn}});
@@ -286,6 +294,14 @@ export const TRANSFER_DATES = Object.freeze({
   'lucca-1814': d('1814-03-13', 'fin', S.bonaparte1814, '«Élisa dut quitter Lucques le 13 mars en direction de Gênes»'),
   'parma-1814': d('1814-04-11', 'firma', S.fontainebleau, 'tratado de Fontainebleau del 11 de abril de 1814, art. V: Parma, Plasencia y Guastalla, para María Luisa',
     'Treaty of Fontainebleau of 11 April 1814, art. V: Parma, Piacenza and Guastalla, for Marie-Louise'),
+  // 7.0.7
+  'ulm-1810': d('1810-05-18', 'firma', S.grenzvertrag1810, '«So geschehen Paris, den 18. Mai 1810»; art. 1: «die Stadt Ulm […] an Württemberg fällt»',
+    '“So geschehen Paris, den 18. Mai 1810”; art. 1: “die Stadt Ulm […] an Württemberg fällt”'),
+  'vieja-finlandia-1811': d('1811-12-23', 'manifiesto', S.vyborg, '«Манифестом от 11(23) декабря 1811 г.»: el 11 de diciembre juliano, 23 gregoriano',
+    '“Манифестом от 11(23) декабря 1811 г.”: 11 December Julian, 23 Gregorian'),
+  'danzig-1814': d('1814-02-19', 'posesion', S.danzig, '19 de febrero de 1814: «the possession of Danzig and its surrounding territory is restored to the King of Prussia»',
+    '19 February 1814: “the possession of Danzig and its surrounding territory is restored to the King of Prussia”'),
+  'jonicas-1814': d('1814-06-26', 'ocupacion', S.ionian, 'Corfú: «26 Jun 1814 British occupy Corfu»', 'Corfu: “26 Jun 1814 British occupy Corfu”'),
   'genova-1814': d('1814-04-26', 'proclamacion', S.genoa1814, 'Bentinck, «con il celebre Proclama del 26 aprile 1814», restableció la república con un gobierno provisional',
     'Bentinck, “con il celebre Proclama del 26 aprile 1814”, restored the republic with a provisional government'),
 });

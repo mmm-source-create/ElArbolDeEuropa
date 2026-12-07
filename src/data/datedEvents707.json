@@ -1,0 +1,471 @@
+[
+  {
+    "id": "key707-jemappes-1792",
+    "seleccion": "7.0.7",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Jemappes",
+      "en": "Battle of Jemappes"
+    },
+    "personas": [
+      "FRAN2HRE"
+    ],
+    "inicio": {
+      "valor": "1792-11-06",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Jemappes, 6 November 1792",
+        "url": "https://www.historyofwar.org/articles/battles_jemappes.html",
+        "locator": "Título: «Battle of Jemappes, 6 November 1792».",
+        "locatorEn": "Title: “Battle of Jemappes, 6 November 1792”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRAN2HRE"
+    }
+  },
+  {
+    "id": "key707-fleurus-1794",
+    "seleccion": "7.0.7",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Fleurus",
+      "en": "Battle of Fleurus"
+    },
+    "personas": [
+      "FRAN2HRE"
+    ],
+    "inicio": {
+      "valor": "1794-06-26",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Fleurus, 26 June 1794",
+        "url": "https://www.historyofwar.org/articles/battles_fleurus_1794.html",
+        "locator": "Título: «Battle of Fleurus, 26 June 1794».",
+        "locatorEn": "Title: “Battle of Fleurus, 26 June 1794”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRAN2HRE"
+    }
+  },
+  {
+    "id": "key707-lodi-1796",
+    "seleccion": "7.0.7",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Lodi",
+      "en": "Battle of Lodi"
+    },
+    "personas": [
+      "NAPOLEON1",
+      "FRAN2HRE"
+    ],
+    "inicio": {
+      "valor": "1796-05-10",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Lodi, 10 May 1796",
+        "url": "https://www.historyofwar.org/articles/battles_lodi.html",
+        "locator": "Título: «Battle of Lodi, 10 May 1796».",
+        "locatorEn": "Title: “Battle of Lodi, 10 May 1796”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key707-arcole-1796",
+    "seleccion": "7.0.7",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Arcole",
+      "en": "Battle of Arcole"
+    },
+    "personas": [
+      "NAPOLEON1",
+      "FRAN2HRE"
+    ],
+    "inicio": {
+      "valor": "1796-11-15",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1796-11-17",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Arcola, 15-17 November 1796",
+        "url": "https://www.historyofwar.org/articles/battles_arcola.html",
+        "locator": "Título: «Battle of Arcola, 15-17 November 1796».",
+        "locatorEn": "Title: “Battle of Arcola, 15-17 November 1796”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key707-rivoli-1797",
+    "seleccion": "7.0.7",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Rívoli",
+      "en": "Battle of Rivoli"
+    },
+    "personas": [
+      "NAPOLEON1",
+      "FRAN2HRE"
+    ],
+    "inicio": {
+      "valor": "1797-01-14",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Rivoli, 14 January 1797",
+        "url": "https://www.historyofwar.org/articles/battles_rivoli.html",
+        "locator": "Título: «Battle of Rivoli, 14 January 1797».",
+        "locatorEn": "Title: “Battle of Rivoli, 14 January 1797”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key707-piramides-1798",
+    "seleccion": "7.0.7",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de las Pirámides",
+      "en": "Battle of the Pyramids"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1798-07-21",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of the Pyramids, 21st July 1798",
+        "url": "https://www.historyofwar.org/articles/battles_pyramids.html",
+        "locator": "Título: «Battle of the Pyramids, 21st July 1798».",
+        "locatorEn": "Title: “Battle of the Pyramids, 21st July 1798”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key707-eylau-1807",
+    "seleccion": "7.0.7",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Eylau",
+      "en": "Battle of Eylau"
+    },
+    "personas": [
+      "NAPOLEON1",
+      "ALEXANDER1RUS",
+      "FREDWIL3PRU"
+    ],
+    "inicio": {
+      "valor": "1807-02-07",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1807-02-08",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Battle of Eylau",
+        "url": "https://www.britannica.com/event/Battle-of-Eylau",
+        "locator": "Primera línea: «fought February 7–8, 1807».",
+        "locatorEn": "Opening line: “fought February 7–8, 1807”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key707-aspern-1809",
+    "seleccion": "7.0.7",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Aspern-Essling",
+      "en": "Battle of Aspern-Essling"
+    },
+    "personas": [
+      "NAPOLEON1",
+      "FRAN2HRE"
+    ],
+    "inicio": {
+      "valor": "1809-05-21",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1809-05-22",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Aspern-Essling, 21-22 May 1809",
+        "url": "https://www.historyofwar.org/articles/battles_aspern_essling.html",
+        "locator": "Título: «Battle of Aspern-Essling, 21-22 May 1809».",
+        "locatorEn": "Title: “Battle of Aspern-Essling, 21-22 May 1809”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key707-talavera-1809",
+    "seleccion": "7.0.7",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Talavera",
+      "en": "Battle of Talavera"
+    },
+    "personas": [
+      "JOSEBONAPARTE"
+    ],
+    "inicio": {
+      "valor": "1809-07-27",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1809-07-28",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Talavera, 27-28 July 1809",
+        "url": "https://www.historyofwar.org/articles/battles_talavera.html",
+        "locator": "Título: «Battle of Talavera, 27-28 July 1809».",
+        "locatorEn": "Title: “Battle of Talavera, 27-28 July 1809”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOSEBONAPARTE"
+    }
+  },
+  {
+    "id": "key707-salamanca-1812",
+    "seleccion": "7.0.7",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de los Arapiles (Salamanca)",
+      "en": "Battle of Salamanca"
+    },
+    "personas": [
+      "JOSEBONAPARTE"
+    ],
+    "inicio": {
+      "valor": "1812-07-22",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Salamanca, 22 July 1812",
+        "url": "https://www.historyofwar.org/articles/battles_salamanca.html",
+        "locator": "Título: «Battle of Salamanca, 22 July 1812».",
+        "locatorEn": "Title: “Battle of Salamanca, 22 July 1812”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOSEBONAPARTE"
+    }
+  },
+  {
+    "id": "key707-lutzen-1813",
+    "seleccion": "7.0.7",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Lützen",
+      "en": "Battle of Lützen"
+    },
+    "personas": [
+      "NAPOLEON1",
+      "ALEXANDER1RUS",
+      "FREDWIL3PRU"
+    ],
+    "inicio": {
+      "valor": "1813-05-02",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Lützen, 2 May 1813",
+        "url": "https://www.historyofwar.org/articles/battles_lutzen_1813.html",
+        "locator": "Título: «Battle of Lützen, 2 May 1813».",
+        "locatorEn": "Title: “Battle of Lützen, 2 May 1813”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key707-bautzen-1813",
+    "seleccion": "7.0.7",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Bautzen",
+      "en": "Battle of Bautzen"
+    },
+    "personas": [
+      "NAPOLEON1",
+      "ALEXANDER1RUS",
+      "FREDWIL3PRU"
+    ],
+    "inicio": {
+      "valor": "1813-05-20",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1813-05-21",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Bautzen, 20-21 May 1813",
+        "url": "https://www.historyofwar.org/articles/battles_bautzen.html",
+        "locator": "Título: «Battle of Bautzen, 20-21 May 1813».",
+        "locatorEn": "Title: “Battle of Bautzen, 20-21 May 1813”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key707-vitoria-1813",
+    "seleccion": "7.0.7",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Vitoria",
+      "en": "Battle of Vitoria"
+    },
+    "personas": [
+      "JOSEBONAPARTE"
+    ],
+    "inicio": {
+      "valor": "1813-06-21",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Battle of Vitoria",
+        "url": "https://www.britannica.com/event/Battle-of-Vitoria",
+        "locator": "Primera línea: «Battle of Vitoria, (June 21, 1813)».",
+        "locatorEn": "Opening line: “Battle of Vitoria, (June 21, 1813)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOSEBONAPARTE"
+    }
+  },
+  {
+    "id": "key707-dresde-1813",
+    "seleccion": "7.0.7",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Dresde",
+      "en": "Battle of Dresden"
+    },
+    "personas": [
+      "NAPOLEON1",
+      "FRAN2HRE",
+      "ALEXANDER1RUS",
+      "FREDWIL3PRU"
+    ],
+    "inicio": {
+      "valor": "1813-08-26",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1813-08-27",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Battle of Dresden",
+        "url": "https://www.britannica.com/event/Battle-of-Dresden",
+        "locator": "Primera línea: «Battle of Dresden, (Aug. 26–27, 1813)».",
+        "locatorEn": "Opening line: “Battle of Dresden, (Aug. 26–27, 1813)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  }
+]

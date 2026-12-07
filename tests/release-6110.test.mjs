@@ -58,10 +58,12 @@ test('6.11.0: dated transfers change the map on their day', () => {
   assert.equal(owner('Abo', '1808-02-28'), null);
   assert.equal(owner('Abo', '1808-02-29'), 'ocupacion-rusa-finlandia');
   // Known to the year: drawn on 31 December, imprecise before.
-  // 7.0.5: Frankfurt has its day; Ulm's passage to Württemberg (1810) is known only to its year.
-  assert.notEqual(owner('Ulm', '1810-06-30'), 'reino-wurttemberg');
-  assert.equal(owner('Ulm', '1810-12-31'), 'reino-wurttemberg');
-  assert(base.impreciseOnDay('Ulm', civilDay('1810-06-30')));
+  // 7.0.7: Ulm has its day (18 May 1810); Bavaria's handover of Regensburg (1810) is known only to its year.
+  assert.notEqual(owner('Ulm', '1810-05-17'), 'reino-wurttemberg');
+  assert.equal(owner('Ulm', '1810-05-18'), 'reino-wurttemberg');
+  assert.notEqual(owner('Regensburg', '1810-06-30'), 'reino-baviera');
+  assert.equal(owner('Regensburg', '1810-12-31'), 'reino-baviera');
+  assert(base.impreciseOnDay('Regensburg', civilDay('1810-06-30')));
   // 7.0.2: Venice joins the Kingdom of Italy on 1 May 1806.
   assert.equal(owner('Venice', '1806-04-30'), null);
   assert.equal(owner('Venice', '1806-05-01'), 'reino-italia');
@@ -82,6 +84,6 @@ test('6.11.0: the change-point map covers 1789–1815 and a month shows its last
   assert.equal(july.point, '1810-07-09');
   const june = monthOnMap(days, '1810-06');
   assert.notDeepEqual(june.paint.get('Amsterdam'), july.paint.get('Amsterdam'));
-  assert(monthOnMap(days, '1810-06').imprecise.has('Ulm')); // 7.0.5: Frankfurt has its day
+  assert(monthOnMap(days, '1810-06').imprecise.has('Regensburg')); // 7.0.7: Ulm has its day
   assert.equal(days.imprecise.every(([first, start]) => first < start), true);
 });
