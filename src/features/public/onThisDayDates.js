@@ -18,7 +18,7 @@ export function formatDay({month, day}, locale) {
 }
 
 
-// 7.1.1 · Labels of each kind of entry and the three groups the filters use.
+// 7.2.1 · Labels of each kind of entry and the three groups the filters use.
 export const KIND = {
   acontecimiento: ['Acontecimiento', 'Event'], papado: ['Pontificado', 'Pontificate'],
   nacimiento: ['Nacimiento', 'Birth'], fallecimiento: ['Muerte', 'Death'],

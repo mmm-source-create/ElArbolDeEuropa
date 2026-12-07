@@ -116,7 +116,7 @@ console.log(`Portada: ${HOME_YEARS.length} años con gobernantes (${rulers.lengt
 // browser for the chosen day (public/catalogos/efemerides/MM.json).
 const {HISTORICAL_EVENTS} = await import('../../src/data/historicalEvents.js');
 const {PROFILE_LABELS} = await import('../../src/features/english/profileVocabulary.js');
-// 7.1.1: titles held in territories that have no English profile of their own.
+// 7.2.1: titles held in territories that have no English profile of their own.
 const EXTRA_TERRITORIES = {'Sacro Imperio': 'the Holy Roman Empire', 'Güeldres': 'Guelders', 'Cléveris': 'Cleves'};
 const {onThisDayDays, monthOfDays} = await import('../../src/domain/time/onThisDay.js');
 const days = onThisDayDays({personas: PERSONAS, eventos: HISTORICAL_EVENTS, territory: name => enTerritory[name] || EXTRA_TERRITORIES[name] || name, title: name => PROFILE_LABELS[name] || name,

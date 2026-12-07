@@ -1,7 +1,7 @@
 // 7.1.0 · «Hoy en la Historia» on the home page. The day is chosen in the browser (Madrid time, like the
 // person of the day), so the static page never depends on the day it was built. Each month is one light
 // file (public/catalogos/efemerides/MM.json, from scripts/generate/generate-home.mjs).
-// 7.1.1 · One capsule for the date (arrows, day, month and a return to today), filters by kind and a
+// 7.2.1 · One capsule for the date (arrows, day, month and a return to today), filters by kind and a
 // list in the style of the home panels.
 import {useEffect, useState} from 'react';
 import {ChevronDown, ChevronLeft, ChevronRight, CalendarDays, RotateCcw} from 'lucide-react';

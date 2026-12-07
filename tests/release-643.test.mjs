@@ -13,7 +13,7 @@ import {escudoDe} from '../src/content/dinastias/escudos.js';
 const event=key=>KEY_EVENTS_643.find(e=>e.eventoBaseId===key);
 
 test('643: one hundred distinct bilingual events extend the existing dated registry',()=>{
- assert.equal(KEY_EVENTS_643.length,100);assert.equal(HISTORICAL_EVENTS.filter(e=>!['6.4.5','6.4.6','7.0.6','7.0.7','7.1.1'].includes(e.seleccion)).length,214);
+ assert.equal(KEY_EVENTS_643.length,100);assert.equal(HISTORICAL_EVENTS.filter(e=>!['6.4.5','6.4.6','7.0.6','7.0.7','7.2.1'].includes(e.seleccion)).length,214);
  assert.equal(new Set(KEY_EVENTS_643.map(e=>e.id)).size,100);assert.deepEqual(auditHistoricalDates(),[]);
  assert.equal(KEY_EVENTS_643.filter(e=>e.inicio.precision==='dia').length,98);
  assert.equal(KEY_EVENTS_643.filter(e=>e.fin).length,6);

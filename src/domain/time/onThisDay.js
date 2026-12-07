@@ -3,7 +3,7 @@
 // in the calendar of its source; a Julian date after 1582 also carries its Gregorian day.
 // One happening is listed once: a registry entry for a birth or a death stands for the person's own
 // date, and the end of a government on the day its holder died is the death itself.
-// 7.1.1 · Also one line for: a pontificate and the pope's start in the Papal States; a vacancy of the
+// 7.2.1 · Also one line for: a pontificate and the pope's start in the Papal States; a vacancy of the
 // Holy See and the end of the previous pontificate (or the pope's death); an execution or an abdication
 // and the end of a reign; a coronation, election or investiture and the start of a reign; the same
 // person ending one title and beginning another (or the same title in another condition); and one

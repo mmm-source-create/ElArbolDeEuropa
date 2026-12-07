@@ -1,7 +1,7 @@
 [
   {
-    "id": "key711-lewes-1264",
-    "seleccion": "7.1.1",
+    "id": "key721-lewes-1264",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Lewes",
@@ -31,8 +31,8 @@
     }
   },
   {
-    "id": "key711-evesham-1265",
-    "seleccion": "7.1.1",
+    "id": "key721-evesham-1265",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Evesham",
@@ -62,8 +62,8 @@
     }
   },
   {
-    "id": "key711-lincoln-1217",
-    "seleccion": "7.1.1",
+    "id": "key721-lincoln-1217",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Lincoln",
@@ -92,8 +92,8 @@
     }
   },
   {
-    "id": "key711-mansura-1250",
-    "seleccion": "7.1.1",
+    "id": "key721-mansura-1250",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Mansura",
@@ -123,8 +123,8 @@
     }
   },
   {
-    "id": "key711-courtrai-1302",
-    "seleccion": "7.1.1",
+    "id": "key721-courtrai-1302",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Courtrai (de las Espuelas de Oro)",
@@ -153,8 +153,8 @@
     }
   },
   {
-    "id": "key711-methven-1306",
-    "seleccion": "7.1.1",
+    "id": "key721-methven-1306",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Methven",
@@ -183,8 +183,8 @@
     }
   },
   {
-    "id": "key711-nevilles-cross-1346",
-    "seleccion": "7.1.1",
+    "id": "key721-nevilles-cross-1346",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Neville's Cross",
@@ -213,8 +213,8 @@
     }
   },
   {
-    "id": "key711-la-roche-derrien-1347",
-    "seleccion": "7.1.1",
+    "id": "key721-la-roche-derrien-1347",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de La Roche-Derrien",
@@ -243,8 +243,8 @@
     }
   },
   {
-    "id": "key711-najera-1367",
-    "seleccion": "7.1.1",
+    "id": "key721-najera-1367",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Nájera",
@@ -275,8 +275,8 @@
     }
   },
   {
-    "id": "key711-sempach-1386",
-    "seleccion": "7.1.1",
+    "id": "key721-sempach-1386",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Sempach",
@@ -305,8 +305,8 @@
     }
   },
   {
-    "id": "key711-ankara-1402",
-    "seleccion": "7.1.1",
+    "id": "key721-ankara-1402",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Ankara",
@@ -335,8 +335,8 @@
     }
   },
   {
-    "id": "key711-shrewsbury-1403",
-    "seleccion": "7.1.1",
+    "id": "key721-shrewsbury-1403",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Shrewsbury",
@@ -365,8 +365,8 @@
     }
   },
   {
-    "id": "key711-verneuil-1424",
-    "seleccion": "7.1.1",
+    "id": "key721-verneuil-1424",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Verneuil",
@@ -395,8 +395,8 @@
     }
   },
   {
-    "id": "key711-patay-1429",
-    "seleccion": "7.1.1",
+    "id": "key721-patay-1429",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Patay",
@@ -425,8 +425,8 @@
     }
   },
   {
-    "id": "key711-st-albans-1455",
-    "seleccion": "7.1.1",
+    "id": "key721-st-albans-1455",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de San Albano (primera)",
@@ -456,8 +456,8 @@
     }
   },
   {
-    "id": "key711-blore-heath-1459",
-    "seleccion": "7.1.1",
+    "id": "key721-blore-heath-1459",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Blore Heath",
@@ -487,8 +487,8 @@
     }
   },
   {
-    "id": "key711-northampton-1460",
-    "seleccion": "7.1.1",
+    "id": "key721-northampton-1460",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Northampton",
@@ -518,8 +518,8 @@
     }
   },
   {
-    "id": "key711-wakefield-1460",
-    "seleccion": "7.1.1",
+    "id": "key721-wakefield-1460",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Wakefield",
@@ -548,8 +548,8 @@
     }
   },
   {
-    "id": "key711-mortimers-cross-1461",
-    "seleccion": "7.1.1",
+    "id": "key721-mortimers-cross-1461",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Mortimer's Cross",
@@ -578,8 +578,8 @@
     }
   },
   {
-    "id": "key711-st-albans-1461",
-    "seleccion": "7.1.1",
+    "id": "key721-st-albans-1461",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de San Albano (segunda)",
@@ -609,8 +609,8 @@
     }
   },
   {
-    "id": "key711-towton-1461",
-    "seleccion": "7.1.1",
+    "id": "key721-towton-1461",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Towton",
@@ -640,8 +640,8 @@
     }
   },
   {
-    "id": "key711-edgcote-1469",
-    "seleccion": "7.1.1",
+    "id": "key721-edgcote-1469",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Edgcote",
@@ -671,8 +671,8 @@
     }
   },
   {
-    "id": "key711-barnet-1471",
-    "seleccion": "7.1.1",
+    "id": "key721-barnet-1471",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Barnet",
@@ -702,8 +702,8 @@
     }
   },
   {
-    "id": "key711-tewkesbury-1471",
-    "seleccion": "7.1.1",
+    "id": "key721-tewkesbury-1471",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Tewkesbury",
@@ -734,8 +734,8 @@
     }
   },
   {
-    "id": "key711-granson-1476",
-    "seleccion": "7.1.1",
+    "id": "key721-granson-1476",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Grandson",
@@ -764,8 +764,8 @@
     }
   },
   {
-    "id": "key711-morat-1476",
-    "seleccion": "7.1.1",
+    "id": "key721-morat-1476",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Morat",
@@ -794,8 +794,8 @@
     }
   },
   {
-    "id": "key711-stoke-1487",
-    "seleccion": "7.1.1",
+    "id": "key721-stoke-1487",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Stoke",
@@ -824,8 +824,8 @@
     }
   },
   {
-    "id": "key711-fornovo-1495",
-    "seleccion": "7.1.1",
+    "id": "key721-fornovo-1495",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Fornovo",
@@ -854,8 +854,8 @@
     }
   },
   {
-    "id": "key711-ravenna-1512",
-    "seleccion": "7.1.1",
+    "id": "key721-ravenna-1512",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Rávena",
@@ -884,8 +884,8 @@
     }
   },
   {
-    "id": "key711-novara-1513",
-    "seleccion": "7.1.1",
+    "id": "key721-novara-1513",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Novara",
@@ -914,8 +914,8 @@
     }
   },
   {
-    "id": "key711-flodden-1513",
-    "seleccion": "7.1.1",
+    "id": "key721-flodden-1513",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Flodden",
@@ -944,8 +944,8 @@
     }
   },
   {
-    "id": "key711-marignano-1515",
-    "seleccion": "7.1.1",
+    "id": "key721-marignano-1515",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Marignano",
@@ -980,8 +980,8 @@
     }
   },
   {
-    "id": "key711-marciano-1554",
-    "seleccion": "7.1.1",
+    "id": "key721-marciano-1554",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Marciano (Scannagallo)",
@@ -1010,8 +1010,8 @@
     }
   },
   {
-    "id": "key711-renty-1554",
-    "seleccion": "7.1.1",
+    "id": "key721-renty-1554",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Renty",
@@ -1041,8 +1041,8 @@
     }
   },
   {
-    "id": "key711-gravelinas-1558",
-    "seleccion": "7.1.1",
+    "id": "key721-gravelinas-1558",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Gravelinas (1558)",
@@ -1071,8 +1071,8 @@
     }
   },
   {
-    "id": "key711-dreux-1562",
-    "seleccion": "7.1.1",
+    "id": "key721-dreux-1562",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Dreux",
@@ -1101,8 +1101,8 @@
     }
   },
   {
-    "id": "key711-saint-denis-1567",
-    "seleccion": "7.1.1",
+    "id": "key721-saint-denis-1567",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Saint-Denis",
@@ -1131,8 +1131,8 @@
     }
   },
   {
-    "id": "key711-jarnac-1569",
-    "seleccion": "7.1.1",
+    "id": "key721-jarnac-1569",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Jarnac",
@@ -1162,8 +1162,8 @@
     }
   },
   {
-    "id": "key711-moncontour-1569",
-    "seleccion": "7.1.1",
+    "id": "key721-moncontour-1569",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Moncontour",
@@ -1192,8 +1192,8 @@
     }
   },
   {
-    "id": "key711-coutras-1587",
-    "seleccion": "7.1.1",
+    "id": "key721-coutras-1587",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Coutras",
@@ -1222,8 +1222,8 @@
     }
   },
   {
-    "id": "key711-ivry-1590",
-    "seleccion": "7.1.1",
+    "id": "key721-ivry-1590",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Ivry",
@@ -1252,8 +1252,8 @@
     }
   },
   {
-    "id": "key711-fontaine-francaise-1595",
-    "seleccion": "7.1.1",
+    "id": "key721-fontaine-francaise-1595",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Fontaine-Française",
@@ -1282,8 +1282,8 @@
     }
   },
   {
-    "id": "key711-kircholm-1605",
-    "seleccion": "7.1.1",
+    "id": "key721-kircholm-1605",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Kircholm",
@@ -1312,8 +1312,8 @@
     }
   },
   {
-    "id": "key711-klushino-1610",
-    "seleccion": "7.1.1",
+    "id": "key721-klushino-1610",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Klúshino",
@@ -1342,8 +1342,8 @@
     }
   },
   {
-    "id": "key711-lutter-1626",
-    "seleccion": "7.1.1",
+    "id": "key721-lutter-1626",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Lutter",
@@ -1372,8 +1372,8 @@
     }
   },
   {
-    "id": "key711-breitenfeld-1631",
-    "seleccion": "7.1.1",
+    "id": "key721-breitenfeld-1631",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Breitenfeld",
@@ -1402,8 +1402,8 @@
     }
   },
   {
-    "id": "key711-lech-1632",
-    "seleccion": "7.1.1",
+    "id": "key721-lech-1632",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Rain am Lech",
@@ -1432,8 +1432,8 @@
     }
   },
   {
-    "id": "key711-lutzen-1632",
-    "seleccion": "7.1.1",
+    "id": "key721-lutzen-1632",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Lützen (1632)",
@@ -1462,8 +1462,8 @@
     }
   },
   {
-    "id": "key711-nordlingen-1634",
-    "seleccion": "7.1.1",
+    "id": "key721-nordlingen-1634",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Nördlingen",
@@ -1492,8 +1492,8 @@
     }
   },
   {
-    "id": "key711-newburn-1640",
-    "seleccion": "7.1.1",
+    "id": "key721-newburn-1640",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Newburn",
@@ -1522,8 +1522,8 @@
     }
   },
   {
-    "id": "key711-edgehill-1642",
-    "seleccion": "7.1.1",
+    "id": "key721-edgehill-1642",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Edgehill",
@@ -1552,8 +1552,8 @@
     }
   },
   {
-    "id": "key711-marston-moor-1644",
-    "seleccion": "7.1.1",
+    "id": "key721-marston-moor-1644",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Marston Moor",
@@ -1583,8 +1583,8 @@
     }
   },
   {
-    "id": "key711-naseby-1645",
-    "seleccion": "7.1.1",
+    "id": "key721-naseby-1645",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Naseby",
@@ -1614,8 +1614,8 @@
     }
   },
   {
-    "id": "key711-rowton-heath-1645",
-    "seleccion": "7.1.1",
+    "id": "key721-rowton-heath-1645",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Rowton Heath",
@@ -1644,8 +1644,8 @@
     }
   },
   {
-    "id": "key711-boyne-1690",
-    "seleccion": "7.1.1",
+    "id": "key721-boyne-1690",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de el Boyne",
@@ -1675,8 +1675,8 @@
     }
   },
   {
-    "id": "key711-narva-1700",
-    "seleccion": "7.1.1",
+    "id": "key721-narva-1700",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Narva",
@@ -1706,8 +1706,8 @@
     }
   },
   {
-    "id": "key711-kliszow-1702",
-    "seleccion": "7.1.1",
+    "id": "key721-kliszow-1702",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Kliszów",
@@ -1737,8 +1737,8 @@
     }
   },
   {
-    "id": "key711-fraustadt-1706",
-    "seleccion": "7.1.1",
+    "id": "key721-fraustadt-1706",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Fraustadt",
@@ -1767,8 +1767,8 @@
     }
   },
   {
-    "id": "key711-holowczyn-1708",
-    "seleccion": "7.1.1",
+    "id": "key721-holowczyn-1708",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Holowczyn",
@@ -1797,8 +1797,8 @@
     }
   },
   {
-    "id": "key711-lesnaya-1708",
-    "seleccion": "7.1.1",
+    "id": "key721-lesnaya-1708",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Lesnáya",
@@ -1827,8 +1827,8 @@
     }
   },
   {
-    "id": "key711-mollwitz-1741",
-    "seleccion": "7.1.1",
+    "id": "key721-mollwitz-1741",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Mollwitz",
@@ -1857,8 +1857,8 @@
     }
   },
   {
-    "id": "key711-dettingen-1743",
-    "seleccion": "7.1.1",
+    "id": "key721-dettingen-1743",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Dettingen",
@@ -1887,8 +1887,8 @@
     }
   },
   {
-    "id": "key711-fontenoy-1745",
-    "seleccion": "7.1.1",
+    "id": "key721-fontenoy-1745",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Fontenoy",
@@ -1917,8 +1917,8 @@
     }
   },
   {
-    "id": "key711-hohenfriedberg-1745",
-    "seleccion": "7.1.1",
+    "id": "key721-hohenfriedberg-1745",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Hohenfriedberg",
@@ -1947,8 +1947,8 @@
     }
   },
   {
-    "id": "key711-soor-1745",
-    "seleccion": "7.1.1",
+    "id": "key721-soor-1745",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Soor",
@@ -1977,8 +1977,8 @@
     }
   },
   {
-    "id": "key711-culloden-1746",
-    "seleccion": "7.1.1",
+    "id": "key721-culloden-1746",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Culloden",
@@ -2007,8 +2007,8 @@
     }
   },
   {
-    "id": "key711-praga-1757",
-    "seleccion": "7.1.1",
+    "id": "key721-praga-1757",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Praga",
@@ -2037,8 +2037,8 @@
     }
   },
   {
-    "id": "key711-kolin-1757",
-    "seleccion": "7.1.1",
+    "id": "key721-kolin-1757",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Kolín",
@@ -2068,8 +2068,8 @@
     }
   },
   {
-    "id": "key711-rossbach-1757",
-    "seleccion": "7.1.1",
+    "id": "key721-rossbach-1757",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Rossbach",
@@ -2098,8 +2098,8 @@
     }
   },
   {
-    "id": "key711-leuthen-1757",
-    "seleccion": "7.1.1",
+    "id": "key721-leuthen-1757",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Leuthen",
@@ -2128,8 +2128,8 @@
     }
   },
   {
-    "id": "key711-hochkirch-1758",
-    "seleccion": "7.1.1",
+    "id": "key721-hochkirch-1758",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Hochkirch",
@@ -2158,8 +2158,8 @@
     }
   },
   {
-    "id": "key711-kunersdorf-1759",
-    "seleccion": "7.1.1",
+    "id": "key721-kunersdorf-1759",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Kunersdorf",
@@ -2188,8 +2188,8 @@
     }
   },
   {
-    "id": "key711-maxen-1759",
-    "seleccion": "7.1.1",
+    "id": "key721-maxen-1759",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Maxen",
@@ -2218,8 +2218,8 @@
     }
   },
   {
-    "id": "key711-torgau-1760",
-    "seleccion": "7.1.1",
+    "id": "key721-torgau-1760",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Torgau",
@@ -2248,8 +2248,8 @@
     }
   },
   {
-    "id": "key711-tourcoing-1794",
-    "seleccion": "7.1.1",
+    "id": "key721-tourcoing-1794",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Tourcoing",
@@ -2278,8 +2278,8 @@
     }
   },
   {
-    "id": "key711-montenotte-1796",
-    "seleccion": "7.1.1",
+    "id": "key721-montenotte-1796",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Montenotte",
@@ -2308,8 +2308,8 @@
     }
   },
   {
-    "id": "key711-lonato-1796",
-    "seleccion": "7.1.1",
+    "id": "key721-lonato-1796",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Lonato",
@@ -2338,8 +2338,8 @@
     }
   },
   {
-    "id": "key711-castiglione-1796",
-    "seleccion": "7.1.1",
+    "id": "key721-castiglione-1796",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Castiglione",
@@ -2368,8 +2368,8 @@
     }
   },
   {
-    "id": "key711-wurzburgo-1796",
-    "seleccion": "7.1.1",
+    "id": "key721-wurzburgo-1796",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Wurzburgo",
@@ -2398,8 +2398,8 @@
     }
   },
   {
-    "id": "key711-bassano-1796",
-    "seleccion": "7.1.1",
+    "id": "key721-bassano-1796",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Bassano",
@@ -2428,8 +2428,8 @@
     }
   },
   {
-    "id": "key711-caldiero-1796",
-    "seleccion": "7.1.1",
+    "id": "key721-caldiero-1796",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Caldiero",
@@ -2458,8 +2458,8 @@
     }
   },
   {
-    "id": "key711-copenhague-1801",
-    "seleccion": "7.1.1",
+    "id": "key721-copenhague-1801",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Copenhague",
@@ -2488,8 +2488,8 @@
     }
   },
   {
-    "id": "key711-barcelona-1808",
-    "seleccion": "7.1.1",
+    "id": "key721-barcelona-1808",
+    "seleccion": "7.2.1",
     "tipo": "conquista",
     "titulo": {
       "es": "Las tropas francesas se apoderan de Barcelona",
@@ -2518,8 +2518,8 @@
     }
   },
   {
-    "id": "key711-somosierra-1808",
-    "seleccion": "7.1.1",
+    "id": "key721-somosierra-1808",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Somosierra",
@@ -2548,8 +2548,8 @@
     }
   },
   {
-    "id": "key711-eckmuhl-1809",
-    "seleccion": "7.1.1",
+    "id": "key721-eckmuhl-1809",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Eckmühl",
@@ -2579,8 +2579,8 @@
     }
   },
   {
-    "id": "key711-ratisbona-1809",
-    "seleccion": "7.1.1",
+    "id": "key721-ratisbona-1809",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Ratisbona",
@@ -2609,8 +2609,8 @@
     }
   },
   {
-    "id": "key711-smolensk-1812",
-    "seleccion": "7.1.1",
+    "id": "key721-smolensk-1812",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Smolensk",
@@ -2639,8 +2639,8 @@
     }
   },
   {
-    "id": "key711-maloyaroslavets-1812",
-    "seleccion": "7.1.1",
+    "id": "key721-maloyaroslavets-1812",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Maloyaroslávets",
@@ -2669,8 +2669,8 @@
     }
   },
   {
-    "id": "key711-hanau-1813",
-    "seleccion": "7.1.1",
+    "id": "key721-hanau-1813",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Hanau",
@@ -2705,8 +2705,8 @@
     }
   },
   {
-    "id": "key711-brienne-1814",
-    "seleccion": "7.1.1",
+    "id": "key721-brienne-1814",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Brienne",
@@ -2735,8 +2735,8 @@
     }
   },
   {
-    "id": "key711-la-rothiere-1814",
-    "seleccion": "7.1.1",
+    "id": "key721-la-rothiere-1814",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de La Rothière",
@@ -2765,8 +2765,8 @@
     }
   },
   {
-    "id": "key711-champaubert-1814",
-    "seleccion": "7.1.1",
+    "id": "key721-champaubert-1814",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Champaubert",
@@ -2795,8 +2795,8 @@
     }
   },
   {
-    "id": "key711-montmirail-1814",
-    "seleccion": "7.1.1",
+    "id": "key721-montmirail-1814",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Montmirail",
@@ -2825,8 +2825,8 @@
     }
   },
   {
-    "id": "key711-montereau-1814",
-    "seleccion": "7.1.1",
+    "id": "key721-montereau-1814",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Montereau",
@@ -2855,8 +2855,8 @@
     }
   },
   {
-    "id": "key711-craonne-1814",
-    "seleccion": "7.1.1",
+    "id": "key721-craonne-1814",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Craonne",
@@ -2885,8 +2885,8 @@
     }
   },
   {
-    "id": "key711-paris-1814",
-    "seleccion": "7.1.1",
+    "id": "key721-paris-1814",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de París",
@@ -2916,8 +2916,8 @@
     }
   },
   {
-    "id": "key711-bauge-1421",
-    "seleccion": "7.1.1",
+    "id": "key721-bauge-1421",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Baugé",
@@ -2946,8 +2946,8 @@
     }
   },
   {
-    "id": "key711-braddock-down-1643",
-    "seleccion": "7.1.1",
+    "id": "key721-braddock-down-1643",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Braddock Down",
@@ -2976,8 +2976,8 @@
     }
   },
   {
-    "id": "key711-erastfer-1701",
-    "seleccion": "7.1.1",
+    "id": "key721-erastfer-1701",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Erastfer",
@@ -3007,8 +3007,8 @@
     }
   },
   {
-    "id": "key711-koge-1710",
-    "seleccion": "7.1.1",
+    "id": "key721-koge-1710",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de la bahía de Køge",
@@ -3037,8 +3037,8 @@
     }
   },
   {
-    "id": "key711-wertingen-1805",
-    "seleccion": "7.1.1",
+    "id": "key721-wertingen-1805",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Combate de Wertingen",
@@ -3068,8 +3068,8 @@
     }
   },
   {
-    "id": "key711-pazzi-1478",
-    "seleccion": "7.1.1",
+    "id": "key721-pazzi-1478",
+    "seleccion": "7.2.1",
     "tipo": "atentado",
     "titulo": {
       "es": "Conjura de los Pazzi en la catedral de Florencia",
@@ -3099,8 +3099,8 @@
     }
   },
   {
-    "id": "key711-colon-1492",
-    "seleccion": "7.1.1",
+    "id": "key721-colon-1492",
+    "seleccion": "7.2.1",
     "tipo": "exploracion",
     "titulo": {
       "es": "Colón zarpa de Palos en su primer viaje",
@@ -3129,8 +3129,8 @@
     }
   },
   {
-    "id": "key711-eleccion-fernando2-1619",
-    "seleccion": "7.1.1",
+    "id": "key721-eleccion-fernando2-1619",
+    "seleccion": "7.2.1",
     "tipo": "eleccion",
     "titulo": {
       "es": "Elección imperial de Fernando II",
@@ -3159,8 +3159,8 @@
     }
   },
   {
-    "id": "key711-solway-moss-1542",
-    "seleccion": "7.1.1",
+    "id": "key721-solway-moss-1542",
+    "seleccion": "7.2.1",
     "tipo": "batalla",
     "titulo": {
       "es": "Batalla de Solway Moss",
@@ -3189,8 +3189,8 @@
     }
   },
   {
-    "id": "key711-birth-carlos5",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-carlos5",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Carlos V",
@@ -3219,8 +3219,8 @@
     }
   },
   {
-    "id": "key711-death-carlos5",
-    "seleccion": "7.1.1",
+    "id": "key721-death-carlos5",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Carlos V",
@@ -3249,8 +3249,8 @@
     }
   },
   {
-    "id": "key711-birth-fed2hoh",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-fed2hoh",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Federico II Hohenstaufen",
@@ -3279,8 +3279,8 @@
     }
   },
   {
-    "id": "key711-birth-napoleon1",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-napoleon1",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Napoleón Bonaparte",
@@ -3309,8 +3309,8 @@
     }
   },
   {
-    "id": "key711-death-napoleon1",
-    "seleccion": "7.1.1",
+    "id": "key721-death-napoleon1",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Napoleón Bonaparte",
@@ -3339,8 +3339,8 @@
     }
   },
   {
-    "id": "key711-death-enriq4fra",
-    "seleccion": "7.1.1",
+    "id": "key721-death-enriq4fra",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Enrique IV de Francia",
@@ -3369,8 +3369,8 @@
     }
   },
   {
-    "id": "key711-birth-fern3hre",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-fern3hre",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Fernando III del Sacro Imperio",
@@ -3399,8 +3399,8 @@
     }
   },
   {
-    "id": "key711-death-fern3hre",
-    "seleccion": "7.1.1",
+    "id": "key721-death-fern3hre",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Fernando III del Sacro Imperio",
@@ -3429,8 +3429,8 @@
     }
   },
   {
-    "id": "key711-birth-leop1hre",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-leop1hre",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Leopoldo I del Sacro Imperio",
@@ -3459,8 +3459,8 @@
     }
   },
   {
-    "id": "key711-death-leop1hre",
-    "seleccion": "7.1.1",
+    "id": "key721-death-leop1hre",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Leopoldo I del Sacro Imperio",
@@ -3489,8 +3489,8 @@
     }
   },
   {
-    "id": "key711-birth-fern2emp",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-fern2emp",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Fernando II del Sacro Imperio",
@@ -3519,8 +3519,8 @@
     }
   },
   {
-    "id": "key711-death-fern2emp",
-    "seleccion": "7.1.1",
+    "id": "key721-death-fern2emp",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Fernando II del Sacro Imperio",
@@ -3549,8 +3549,8 @@
     }
   },
   {
-    "id": "key711-birth-mariateresahab",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-mariateresahab",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de María Teresa de Austria",
@@ -3579,8 +3579,8 @@
     }
   },
   {
-    "id": "key711-death-mariateresahab",
-    "seleccion": "7.1.1",
+    "id": "key721-death-mariateresahab",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de María Teresa de Austria",
@@ -3609,8 +3609,8 @@
     }
   },
   {
-    "id": "key711-birth-ricardo1ing",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-ricardo1ing",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Ricardo I de Inglaterra",
@@ -3639,8 +3639,8 @@
     }
   },
   {
-    "id": "key711-death-ricardo1ing",
-    "seleccion": "7.1.1",
+    "id": "key721-death-ricardo1ing",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Ricardo I de Inglaterra",
@@ -3669,8 +3669,8 @@
     }
   },
   {
-    "id": "key711-birth-peter1rus",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-peter1rus",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Pedro I de Rusia",
@@ -3699,8 +3699,8 @@
     }
   },
   {
-    "id": "key711-death-peter1rus",
-    "seleccion": "7.1.1",
+    "id": "key721-death-peter1rus",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Pedro I de Rusia",
@@ -3729,8 +3729,8 @@
     }
   },
   {
-    "id": "key711-birth-isab1cast",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-isab1cast",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Isabel I de Castilla",
@@ -3759,8 +3759,8 @@
     }
   },
   {
-    "id": "key711-death-isab1cast",
-    "seleccion": "7.1.1",
+    "id": "key721-death-isab1cast",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Isabel I de Castilla",
@@ -3789,8 +3789,8 @@
     }
   },
   {
-    "id": "key711-death-henry2ing",
-    "seleccion": "7.1.1",
+    "id": "key721-death-henry2ing",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Enrique II de Inglaterra",
@@ -3819,8 +3819,8 @@
     }
   },
   {
-    "id": "key711-birth-catherine2rus",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-catherine2rus",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Catalina II de Rusia",
@@ -3849,8 +3849,8 @@
     }
   },
   {
-    "id": "key711-death-catherine2rus",
-    "seleccion": "7.1.1",
+    "id": "key721-death-catherine2rus",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Catalina II de Rusia",
@@ -3879,8 +3879,8 @@
     }
   },
   {
-    "id": "key711-birth-enriq8ing",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-enriq8ing",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Enrique VIII de Inglaterra",
@@ -3909,8 +3909,8 @@
     }
   },
   {
-    "id": "key711-death-enriq8ing",
-    "seleccion": "7.1.1",
+    "id": "key721-death-enriq8ing",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Enrique VIII de Inglaterra",
@@ -3939,8 +3939,8 @@
     }
   },
   {
-    "id": "key711-birth-luis11fra",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-luis11fra",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Luis XI de Francia",
@@ -3969,8 +3969,8 @@
     }
   },
   {
-    "id": "key711-death-luis11fra",
-    "seleccion": "7.1.1",
+    "id": "key721-death-luis11fra",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Luis XI de Francia",
@@ -3999,8 +3999,8 @@
     }
   },
   {
-    "id": "key711-birth-catamedici",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-catamedici",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Catalina de Médici",
@@ -4029,8 +4029,8 @@
     }
   },
   {
-    "id": "key711-death-catamedici",
-    "seleccion": "7.1.1",
+    "id": "key721-death-catamedici",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Catalina de Médici",
@@ -4059,8 +4059,8 @@
     }
   },
   {
-    "id": "key711-birth-joaquinmurat",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-joaquinmurat",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Joaquín Murat",
@@ -4089,8 +4089,8 @@
     }
   },
   {
-    "id": "key711-death-joaquinmurat",
-    "seleccion": "7.1.1",
+    "id": "key721-death-joaquinmurat",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Joaquín Murat",
@@ -4119,8 +4119,8 @@
     }
   },
   {
-    "id": "key711-birth-fran1hre",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-fran1hre",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Francisco I Esteban del Sacro Imperio",
@@ -4149,8 +4149,8 @@
     }
   },
   {
-    "id": "key711-death-fran1hre",
-    "seleccion": "7.1.1",
+    "id": "key721-death-fran1hre",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Francisco I Esteban del Sacro Imperio",
@@ -4179,8 +4179,8 @@
     }
   },
   {
-    "id": "key711-birth-carlos7hre",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-carlos7hre",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Carlos VII del Sacro Imperio",
@@ -4209,8 +4209,8 @@
     }
   },
   {
-    "id": "key711-death-carlos7hre",
-    "seleccion": "7.1.1",
+    "id": "key721-death-carlos7hre",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Carlos VII del Sacro Imperio",
@@ -4239,8 +4239,8 @@
     }
   },
   {
-    "id": "key711-death-august2saxpol",
-    "seleccion": "7.1.1",
+    "id": "key721-death-august2saxpol",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Augusto II de Polonia",
@@ -4269,8 +4269,8 @@
     }
   },
   {
-    "id": "key711-death-luis4",
-    "seleccion": "7.1.1",
+    "id": "key721-death-luis4",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Luis IV de Baviera",
@@ -4299,8 +4299,8 @@
     }
   },
   {
-    "id": "key711-birth-fern2arag",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-fern2arag",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Fernando II de Aragón",
@@ -4329,8 +4329,8 @@
     }
   },
   {
-    "id": "key711-death-fern2arag",
-    "seleccion": "7.1.1",
+    "id": "key721-death-fern2arag",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Fernando II de Aragón",
@@ -4359,8 +4359,8 @@
     }
   },
   {
-    "id": "key711-birth-fel3borg",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-fel3borg",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Felipe III de Borgoña",
@@ -4389,8 +4389,8 @@
     }
   },
   {
-    "id": "key711-death-fel3borg",
-    "seleccion": "7.1.1",
+    "id": "key721-death-fel3borg",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Felipe III de Borgoña",
@@ -4419,8 +4419,8 @@
     }
   },
   {
-    "id": "key711-birth-josefinabeauharnais",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-josefinabeauharnais",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Josefina de Beauharnais",
@@ -4449,8 +4449,8 @@
     }
   },
   {
-    "id": "key711-death-josefinabeauharnais",
-    "seleccion": "7.1.1",
+    "id": "key721-death-josefinabeauharnais",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Josefina de Beauharnais",
@@ -4479,8 +4479,8 @@
     }
   },
   {
-    "id": "key711-birth-fel1cast",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-fel1cast",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Felipe I de Castilla",
@@ -4509,8 +4509,8 @@
     }
   },
   {
-    "id": "key711-death-fel1cast",
-    "seleccion": "7.1.1",
+    "id": "key721-death-fel1cast",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Felipe I de Castilla",
@@ -4539,8 +4539,8 @@
     }
   },
   {
-    "id": "key711-birth-hortensebeauharnais",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-hortensebeauharnais",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Hortensia de Beauharnais",
@@ -4569,8 +4569,8 @@
     }
   },
   {
-    "id": "key711-death-hortensebeauharnais",
-    "seleccion": "7.1.1",
+    "id": "key721-death-hortensebeauharnais",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Hortensia de Beauharnais",
@@ -4599,8 +4599,8 @@
     }
   },
   {
-    "id": "key711-birth-juan1borg",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-juan1borg",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Juan I de Borgoña",
@@ -4629,8 +4629,8 @@
     }
   },
   {
-    "id": "key711-death-juan1borg",
-    "seleccion": "7.1.1",
+    "id": "key721-death-juan1borg",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Juan I de Borgoña",
@@ -4659,8 +4659,8 @@
     }
   },
   {
-    "id": "key711-birth-lutero",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-lutero",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Martín Lutero",
@@ -4689,8 +4689,8 @@
     }
   },
   {
-    "id": "key711-death-lutero",
-    "seleccion": "7.1.1",
+    "id": "key721-death-lutero",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Martín Lutero",
@@ -4719,8 +4719,8 @@
     }
   },
   {
-    "id": "key711-death-janhus",
-    "seleccion": "7.1.1",
+    "id": "key721-death-janhus",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Jan Hus",
@@ -4749,8 +4749,8 @@
     }
   },
   {
-    "id": "key711-birth-enriq2fra",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-enriq2fra",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Enrique II de Francia",
@@ -4779,8 +4779,8 @@
     }
   },
   {
-    "id": "key711-birth-jacobo5escocia",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-jacobo5escocia",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de Jacobo V de Escocia",
@@ -4809,8 +4809,8 @@
     }
   },
   {
-    "id": "key711-death-jacobo5escocia",
-    "seleccion": "7.1.1",
+    "id": "key721-death-jacobo5escocia",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de Jacobo V de Escocia",
@@ -4839,8 +4839,8 @@
     }
   },
   {
-    "id": "key711-birth-mariaestuardo",
-    "seleccion": "7.1.1",
+    "id": "key721-birth-mariaestuardo",
+    "seleccion": "7.2.1",
     "tipo": "nacimiento",
     "titulo": {
       "es": "Nacimiento de María I de Escocia",
@@ -4869,8 +4869,8 @@
     }
   },
   {
-    "id": "key711-death-mariaestuardo",
-    "seleccion": "7.1.1",
+    "id": "key721-death-mariaestuardo",
+    "seleccion": "7.2.1",
     "tipo": "fallecimiento",
     "titulo": {
       "es": "Fallecimiento de María I de Escocia",

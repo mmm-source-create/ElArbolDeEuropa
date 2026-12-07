@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {PERSONAS} from '../src/data/personas.js';
-import {HISTORICAL_EVENTS, KEY_EVENTS_711} from '../src/data/historicalEvents.js';
+import {HISTORICAL_EVENTS, KEY_EVENTS_721} from '../src/data/historicalEvents.js';
 import {auditHistoricalDates} from '../scripts/audits/audit-historical-dates.mjs';
 import {onThisDayDays, joinNames} from '../src/domain/time/onThisDay.js';
 import {KIND, GROUPS, groupOf} from '../src/features/public/onThisDayDates.js';
@@ -13,7 +13,7 @@ const days = onThisDayDays({personas: PERSONAS, eventos: HISTORICAL_EVENTS, pers
 const all = Object.values(days).flat();
 const on = (key, year) => days[key].filter(e => e.y === year);
 
-test('7.1.1: a pontificate is one line, and so is the vacancy that follows it', () => {
+test('7.2.1: a pontificate is one line, and so is the vacancy that follows it', () => {
   const pius = on('01-07', 1566);
   assert.deepEqual(pius.map(e => [e.k, e.es.t]), [['papado', 'Comienza el pontificado de Pío V']]);
   assert(!all.some(e => e.k === 'inicio' && /Estados Pontificios/.test(e.es.t) && all.some(o => o.k === 'papado' && o.id === e.id && o.v === e.v)));
@@ -25,7 +25,7 @@ test('7.1.1: a pontificate is one line, and so is the vacancy that follows it', 
   assert(!all.some(e => e.es.t === 'Sede vacante'));
 });
 
-test('7.1.1: successions, changes of title and of condition read as one line', () => {
+test('7.2.1: successions, changes of title and of condition read as one line', () => {
   assert.deepEqual(on('01-16', 1556).map(e => e.es.t), ['Felipe II de España sucede a Carlos V en Castilla y Aragón']);
   assert.deepEqual(on('01-01', 1806).map(e => e.k), ['cambio', 'cambio']);
   assert.match(on('01-01', 1806)[0].es.t, /pasa de duque a rey de Württemberg/);
@@ -40,10 +40,10 @@ test('7.1.1: successions, changes of title and of condition read as one line', (
   assert.equal(joinNames(['Castilla', 'Hierro'], 'es'), 'Castilla y Hierro');
 });
 
-test('7.1.1: 162 new dates with their source, and more days covered', () => {
-  assert.equal(KEY_EVENTS_711.length, 162);
+test('7.2.1: 162 new dates with their source, and more days covered', () => {
+  assert.equal(KEY_EVENTS_721.length, 162);
   assert.deepEqual(auditHistoricalDates(), []);
-  for (const e of KEY_EVENTS_711) {
+  for (const e of KEY_EVENTS_721) {
     assert(/historyofwar\.org|britannica\.com/.test(e.fuentes[0].url), e.id);
     assert(e.fuentes[0].locator && e.fuentes[0].locatorEn && e.titulo.es && e.titulo.en, e.id);
     if (e.inicio.valor < '1582-10-15') assert.equal(e.inicio.calendario, 'juliano', e.id);
@@ -54,7 +54,7 @@ test('7.1.1: 162 new dates with their source, and more days covered', () => {
   assert(on('05-04', 1471).some(e => e.es.t === 'Batalla de Tewkesbury'));
 });
 
-test('7.1.1: filters by kind and a date capsule on the home page', () => {
+test('7.2.1: filters by kind and a date capsule on the home page', () => {
   for (const kind of Object.keys(KIND)) assert(GROUPS.includes(groupOf(kind)), kind);
   assert(all.every(e => KIND[e.k]), 'every entry has a label');
   const page = fs.readFileSync(new URL('../src/features/public/OnThisDay.jsx', import.meta.url), 'utf8');

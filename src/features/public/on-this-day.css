@@ -1,4 +1,4 @@
-/* 7.1.0 · «Hoy en la Historia» on the home page. 7.1.1: one capsule for the date, filters by kind and a
+/* 7.1.0 · «Hoy en la Historia» on the home page. 7.2.1: one capsule for the date, filters by kind and a
    list in the style of the home panels. */
 .home-onthisday{--otd-event:var(--eade-wine);--otd-life:var(--eade-gold);--otd-rule:var(--eade-muted);padding:40px 0 34px!important;border-top:1px solid var(--eade-border)!important}
 .home-onthisday .home-eyebrow{display:inline-flex;align-items:center;gap:6px}
