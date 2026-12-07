@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[7.1.1](releases/7.1.1.md) pule «Hoy en la Historia»: nuevo diseño con el selector de fecha en una cápsula, «Volver a hoy» y filtros por tipo; una sola línea por suceso (pontificados, sedes vacantes, sucesiones y cambios de título ya no se repiten); y 162 fechas nuevas con día y fuente (105 batallas y sucesos y 57 nacimientos y muertes de figuras que solo tenían año). 933 efemérides en 346 días. Siguiente: los 20 días sin ninguna y los traspasos y límites de 1789–1815 que siguen solo con año.
+
 [7.1.0](releases/7.1.0.md) añade «Hoy en la Historia» a la portada, en español y en inglés: 909 efemérides de 320 días del año, con enlace a su ficha, su calendario y su fuente, y un selector de día. Siguiente: más fechas al día (los 46 días sin ninguna) y los traspasos y límites de 1789–1815 que siguen solo con año.
 
 [7.0.7](releases/7.0.7.md) fecha cuatro traspasos que solo tenían año: Ulm pasa a Wurtemberg con el tratado de París del 18 de mayo de 1810, la Vieja Finlandia se une al resto del país por el manifiesto del 23 de diciembre de 1811, Danzig vuelve a Prusia el 19 de febrero de 1814 y los británicos ocupan Corfú el 26 de junio de 1814. Quedan 17 traspasos solo con año, 5 de ellos entregas de Presburgo y del tratado de Viena de 1809 sin día. Añade 14 batallas de 1792–1813 a la cronología mensual: 60 sucesos en 53 meses. Los 10 límites de gobierno solo anuales siguen sin fuente con día y calendario (Imericia, Cléveris, Curlandia, Kartli-Kajetia). Siguiente: los traspasos y límites que quedan, y más sucesos fechados.
@@ -37,6 +39,8 @@
 [6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy.
 
 [6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
+
+Release 7.1.1 polishes “Today in History”: a new design with the date picker in one capsule, “Back to today” and filters by kind; one line per happening (pontificates, vacancies, successions and changes of title no longer repeat); and 162 new dates with day and source (105 battles and events, and 57 births and deaths of people who had only the year). 933 anniversaries on 346 days. Next: the 20 days with none and the 1789–1815 transfers and bounds still year-only.
 
 Release 7.1.0 adds “Today in History” to the home page, in Spanish and English: 909 anniversaries on 320 days of the year, each linking to its profile with its calendar and source, and a day picker. Next: more dates to the day (the 46 days with none) and the 1789–1815 transfers and bounds still year-only.
 

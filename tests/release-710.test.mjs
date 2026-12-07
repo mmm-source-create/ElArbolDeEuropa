@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {PERSONAS} from '../src/data/personas.js';
 import {HISTORICAL_EVENTS} from '../src/data/historicalEvents.js';
-import {onThisDayDays, monthOfDays} from '../src/domain/time/onThisDay.js';
+import {onThisDayDays, monthOfDays, RANK} from '../src/domain/time/onThisDay.js';
 import {stepDay, formatDay} from '../src/features/public/onThisDayDates.js';
 
 const ids = new Set(PERSONAS.map(p => p.id));
@@ -20,8 +20,7 @@ test('7.1.0: «Hoy en la Historia» groups the anniversaries by day, in the cale
   // 14 July: the Bastille, once.
   assert.equal(days['07-14'].filter(e => e.es.t === 'Toma de la Bastilla').length, 1);
   // Events lead the day.
-  const rank = {acontecimiento: 0, nacimiento: 1, fallecimiento: 1, inicio: 2, fin: 3};
-  for (const list of Object.values(days)) assert(list.every((e, i) => i === 0 || rank[e.k] >= rank[list[i - 1].k]));
+  for (const list of Object.values(days)) assert(list.every((e, i) => i === 0 || RANK[e.k] >= RANK[list[i - 1].k]));
 });
 
 test('7.1.0: one happening is one line', () => {

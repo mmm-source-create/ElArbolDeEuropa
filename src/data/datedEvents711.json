@@ -1,0 +1,4901 @@
+[
+  {
+    "id": "key711-lewes-1264",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Lewes",
+      "en": "Battle of Lewes"
+    },
+    "personas": [
+      "ENRIQ3ING",
+      "EDUARDO1ING"
+    ],
+    "inicio": {
+      "valor": "1264-05-14",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Lewes, 14 May 1264",
+        "url": "https://www.historyofwar.org/articles/battles_lewes.html",
+        "locator": "Título: «Battle of Lewes, 14 May 1264».",
+        "locatorEn": "Title: “Battle of Lewes, 14 May 1264”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ3ING"
+    }
+  },
+  {
+    "id": "key711-evesham-1265",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Evesham",
+      "en": "Battle of Evesham"
+    },
+    "personas": [
+      "EDUARDO1ING",
+      "ENRIQ3ING"
+    ],
+    "inicio": {
+      "valor": "1265-08-04",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Evesham, 4 August 1265",
+        "url": "https://www.historyofwar.org/articles/battles_evesham.html",
+        "locator": "Título: «Battle of Evesham, 4 August 1265».",
+        "locatorEn": "Title: “Battle of Evesham, 4 August 1265”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "EDUARDO1ING"
+    }
+  },
+  {
+    "id": "key711-lincoln-1217",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Lincoln",
+      "en": "Battle of Lincoln"
+    },
+    "personas": [
+      "ENRIQ3ING"
+    ],
+    "inicio": {
+      "valor": "1217-05-20",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: L",
+        "url": "https://www.historyofwar.org/battleindex_l.html",
+        "locator": "Entrada del índice: «Lincoln, battle of, 20 May 1217».",
+        "locatorEn": "Index entry: “Lincoln, battle of, 20 May 1217”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ3ING"
+    }
+  },
+  {
+    "id": "key711-mansura-1250",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Mansura",
+      "en": "Battle of Mansurah"
+    },
+    "personas": [
+      "LUIS9",
+      "ROB1ART"
+    ],
+    "inicio": {
+      "valor": "1250-02-08",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: M",
+        "url": "https://www.historyofwar.org/battleindex_m.html",
+        "locator": "Entrada del índice: «Mansura, battle of, 8 February 1250 (Egypt)».",
+        "locatorEn": "Index entry: “Mansura, battle of, 8 February 1250 (Egypt)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS9"
+    }
+  },
+  {
+    "id": "key711-courtrai-1302",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Courtrai (de las Espuelas de Oro)",
+      "en": "Battle of Courtrai (the Golden Spurs)"
+    },
+    "personas": [
+      "FEL4FRA"
+    ],
+    "inicio": {
+      "valor": "1302-07-11",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Courtrai, 11 July 1302",
+        "url": "https://www.historyofwar.org/articles/battles_courtrai.html",
+        "locator": "Título: «Battle of Courtrai, 11 July 1302».",
+        "locatorEn": "Title: “Battle of Courtrai, 11 July 1302”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL4FRA"
+    }
+  },
+  {
+    "id": "key711-methven-1306",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Methven",
+      "en": "Battle of Methven"
+    },
+    "personas": [
+      "ROBERT1BRUCE"
+    ],
+    "inicio": {
+      "valor": "1306-06-20",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: R",
+        "url": "https://www.historyofwar.org/battleindex_r.html",
+        "locator": "Entrada del índice: «Ruthven, battle of, 20 June 1306».",
+        "locatorEn": "Index entry: “Ruthven, battle of, 20 June 1306”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ROBERT1BRUCE"
+    }
+  },
+  {
+    "id": "key711-nevilles-cross-1346",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Neville's Cross",
+      "en": "Battle of Neville's Cross"
+    },
+    "personas": [
+      "DAVID2SCOT"
+    ],
+    "inicio": {
+      "valor": "1346-10-17",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: N",
+        "url": "https://www.historyofwar.org/battleindex_n.html",
+        "locator": "Entrada del índice: «Neville's Cross, battle of, 17 October 1346».",
+        "locatorEn": "Index entry: “Neville's Cross, battle of, 17 October 1346”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "DAVID2SCOT"
+    }
+  },
+  {
+    "id": "key711-la-roche-derrien-1347",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de La Roche-Derrien",
+      "en": "Battle of La Roche-Derrien"
+    },
+    "personas": [
+      "CHARLESBLOIS"
+    ],
+    "inicio": {
+      "valor": "1347-06-27",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: L",
+        "url": "https://www.historyofwar.org/battleindex_l.html",
+        "locator": "Entrada del índice: «La Roche Derien, battle of, 27 June 1347 (Brittany)».",
+        "locatorEn": "Index entry: “La Roche Derien, battle of, 27 June 1347 (Brittany)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CHARLESBLOIS"
+    }
+  },
+  {
+    "id": "key711-najera-1367",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Nájera",
+      "en": "Battle of Nájera"
+    },
+    "personas": [
+      "PEDRO1CAST",
+      "ENRIQ2CAST",
+      "EDUNEGRO"
+    ],
+    "inicio": {
+      "valor": "1367-04-03",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Najera, 3 April 1367",
+        "url": "https://www.historyofwar.org/articles/battles_najera.html",
+        "locator": "Título: «Battle of Najera, 3 April 1367».",
+        "locatorEn": "Title: “Battle of Najera, 3 April 1367”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PEDRO1CAST"
+    }
+  },
+  {
+    "id": "key711-sempach-1386",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Sempach",
+      "en": "Battle of Sempach"
+    },
+    "personas": [
+      "LEOP3AUS"
+    ],
+    "inicio": {
+      "valor": "1386-07-09",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Sempach, 9 July 1386",
+        "url": "https://www.historyofwar.org/articles/battles_sempach.html",
+        "locator": "Título: «Battle of Sempach, 9 July 1386».",
+        "locatorEn": "Title: “Battle of Sempach, 9 July 1386”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LEOP3AUS"
+    }
+  },
+  {
+    "id": "key711-ankara-1402",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Ankara",
+      "en": "Battle of Ankara"
+    },
+    "personas": [
+      "BAYEZID1OSM"
+    ],
+    "inicio": {
+      "valor": "1402-07-28",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Angora or Ankara, 28 July 1402",
+        "url": "https://www.historyofwar.org/articles/battles_ankara.html",
+        "locator": "Título: «Battle of Angora or Ankara, 28 July 1402».",
+        "locatorEn": "Title: “Battle of Angora or Ankara, 28 July 1402”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "BAYEZID1OSM"
+    }
+  },
+  {
+    "id": "key711-shrewsbury-1403",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Shrewsbury",
+      "en": "Battle of Shrewsbury"
+    },
+    "personas": [
+      "ENRIQ4ING"
+    ],
+    "inicio": {
+      "valor": "1403-07-21",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Shrewsbury, 21 July 1403",
+        "url": "https://www.historyofwar.org/articles/battles_shrewsbury.html",
+        "locator": "Título: «Battle of Shrewsbury, 21 July 1403».",
+        "locatorEn": "Title: “Battle of Shrewsbury, 21 July 1403”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ4ING"
+    }
+  },
+  {
+    "id": "key711-verneuil-1424",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Verneuil",
+      "en": "Battle of Verneuil"
+    },
+    "personas": [
+      "JUANBEDFORD"
+    ],
+    "inicio": {
+      "valor": "1424-08-17",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Verneuil, 17 August 1424",
+        "url": "https://www.historyofwar.org/articles/battles_verneuil.html",
+        "locator": "Título: «Battle of Verneuil, 17 August 1424».",
+        "locatorEn": "Title: “Battle of Verneuil, 17 August 1424”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JUANBEDFORD"
+    }
+  },
+  {
+    "id": "key711-patay-1429",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Patay",
+      "en": "Battle of Patay"
+    },
+    "personas": [
+      "JUANAARCO"
+    ],
+    "inicio": {
+      "valor": "1429-06-18",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Patay, 18 June 1429",
+        "url": "https://www.historyofwar.org/articles/battles_patay.html",
+        "locator": "Título: «Battle of Patay, 18 June 1429».",
+        "locatorEn": "Title: “Battle of Patay, 18 June 1429”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JUANAARCO"
+    }
+  },
+  {
+    "id": "key711-st-albans-1455",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de San Albano (primera)",
+      "en": "Battle of St Albans (first)"
+    },
+    "personas": [
+      "RICARDOYORK",
+      "ENRIQ6ING"
+    ],
+    "inicio": {
+      "valor": "1455-05-22",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: S",
+        "url": "https://www.historyofwar.org/battleindex_s.html",
+        "locator": "Entrada del índice: «St. Albans, battle of, 22 May 1455».",
+        "locatorEn": "Index entry: “St. Albans, battle of, 22 May 1455”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "RICARDOYORK"
+    }
+  },
+  {
+    "id": "key711-blore-heath-1459",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Blore Heath",
+      "en": "Battle of Blore Heath"
+    },
+    "personas": [
+      "RICHARDNEVILLESALISBURY",
+      "MARGANJOUING"
+    ],
+    "inicio": {
+      "valor": "1459-09-23",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: B",
+        "url": "https://www.historyofwar.org/battleindex_b.html",
+        "locator": "Entrada del índice: «Blore Heath, battle of, 23 September 1459».",
+        "locatorEn": "Index entry: “Blore Heath, battle of, 23 September 1459”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "RICHARDNEVILLESALISBURY"
+    }
+  },
+  {
+    "id": "key711-northampton-1460",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Northampton",
+      "en": "Battle of Northampton"
+    },
+    "personas": [
+      "ENRIQ6ING",
+      "RICHARDNEVILLEWARWICK"
+    ],
+    "inicio": {
+      "valor": "1460-07-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: N",
+        "url": "https://www.historyofwar.org/battleindex_n.html",
+        "locator": "Entrada del índice: «Northampton, battle of, 10 July 1460».",
+        "locatorEn": "Index entry: “Northampton, battle of, 10 July 1460”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ6ING"
+    }
+  },
+  {
+    "id": "key711-wakefield-1460",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Wakefield",
+      "en": "Battle of Wakefield"
+    },
+    "personas": [
+      "RICARDOYORK"
+    ],
+    "inicio": {
+      "valor": "1460-12-30",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: W",
+        "url": "https://www.historyofwar.org/battleindex_w.html",
+        "locator": "Entrada del índice: «Wakefield, battle of, 30 December 1460».",
+        "locatorEn": "Index entry: “Wakefield, battle of, 30 December 1460”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "RICARDOYORK"
+    }
+  },
+  {
+    "id": "key711-mortimers-cross-1461",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Mortimer's Cross",
+      "en": "Battle of Mortimer's Cross"
+    },
+    "personas": [
+      "EDUARDO4ING"
+    ],
+    "inicio": {
+      "valor": "1461-02-02",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: M",
+        "url": "https://www.historyofwar.org/battleindex_m.html",
+        "locator": "Entrada del índice: «Mortimer's Cross, battle of, 2 February 1461».",
+        "locatorEn": "Index entry: “Mortimer's Cross, battle of, 2 February 1461”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "EDUARDO4ING"
+    }
+  },
+  {
+    "id": "key711-st-albans-1461",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de San Albano (segunda)",
+      "en": "Battle of St Albans (second)"
+    },
+    "personas": [
+      "MARGANJOUING",
+      "ENRIQ6ING"
+    ],
+    "inicio": {
+      "valor": "1461-02-17",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: S",
+        "url": "https://www.historyofwar.org/battleindex_s.html",
+        "locator": "Entrada del índice: «St. Albans, battle of, 17 February 1461».",
+        "locatorEn": "Index entry: “St. Albans, battle of, 17 February 1461”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MARGANJOUING"
+    }
+  },
+  {
+    "id": "key711-towton-1461",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Towton",
+      "en": "Battle of Towton"
+    },
+    "personas": [
+      "EDUARDO4ING",
+      "ENRIQ6ING"
+    ],
+    "inicio": {
+      "valor": "1461-03-29",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Towton, 29 March 1461",
+        "url": "https://www.historyofwar.org/articles/battles_towton.html",
+        "locator": "Título: «Battle of Towton, 29 March 1461».",
+        "locatorEn": "Title: “Battle of Towton, 29 March 1461”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "EDUARDO4ING"
+    }
+  },
+  {
+    "id": "key711-edgcote-1469",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Edgcote",
+      "en": "Battle of Edgcote"
+    },
+    "personas": [
+      "RICHARDNEVILLEWARWICK",
+      "EDUARDO4ING"
+    ],
+    "inicio": {
+      "valor": "1469-07-24",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: E",
+        "url": "https://www.historyofwar.org/battleindex_e.html",
+        "locator": "Entrada del índice: «Edgcote, battle of, 24 July 1469».",
+        "locatorEn": "Index entry: “Edgcote, battle of, 24 July 1469”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "RICHARDNEVILLEWARWICK"
+    }
+  },
+  {
+    "id": "key711-barnet-1471",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Barnet",
+      "en": "Battle of Barnet"
+    },
+    "personas": [
+      "EDUARDO4ING",
+      "RICHARDNEVILLEWARWICK"
+    ],
+    "inicio": {
+      "valor": "1471-04-14",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Barnet, 14 April 1471",
+        "url": "https://www.historyofwar.org/articles/battles_barnet.html",
+        "locator": "Título: «Battle of Barnet, 14 April 1471».",
+        "locatorEn": "Title: “Battle of Barnet, 14 April 1471”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "EDUARDO4ING"
+    }
+  },
+  {
+    "id": "key711-tewkesbury-1471",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Tewkesbury",
+      "en": "Battle of Tewkesbury"
+    },
+    "personas": [
+      "EDUARDO4ING",
+      "EDWARDWESTMINSTER",
+      "MARGANJOUING"
+    ],
+    "inicio": {
+      "valor": "1471-05-04",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Tewkesbury, 4 May 1471",
+        "url": "https://www.historyofwar.org/articles/battles_tewkesbury.html",
+        "locator": "Título: «Battle of Tewkesbury, 4 May 1471».",
+        "locatorEn": "Title: “Battle of Tewkesbury, 4 May 1471”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "EDUARDO4ING"
+    }
+  },
+  {
+    "id": "key711-granson-1476",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Grandson",
+      "en": "Battle of Grandson"
+    },
+    "personas": [
+      "CAR1BORG"
+    ],
+    "inicio": {
+      "valor": "1476-03-02",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: G",
+        "url": "https://www.historyofwar.org/battleindex_g.html",
+        "locator": "Entrada del índice: «Granson, battle of, 2 March 1476 (Switzerland)».",
+        "locatorEn": "Index entry: “Granson, battle of, 2 March 1476 (Switzerland)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CAR1BORG"
+    }
+  },
+  {
+    "id": "key711-morat-1476",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Morat",
+      "en": "Battle of Morat (Murten)"
+    },
+    "personas": [
+      "CAR1BORG"
+    ],
+    "inicio": {
+      "valor": "1476-06-22",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: M",
+        "url": "https://www.historyofwar.org/battleindex_m.html",
+        "locator": "Entrada del índice: «Morat, battle of, 22 June 1476 (Switzerland)».",
+        "locatorEn": "Index entry: “Morat, battle of, 22 June 1476 (Switzerland)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CAR1BORG"
+    }
+  },
+  {
+    "id": "key711-stoke-1487",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Stoke",
+      "en": "Battle of Stoke"
+    },
+    "personas": [
+      "ENRIQ7ING"
+    ],
+    "inicio": {
+      "valor": "1487-06-16",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: S",
+        "url": "https://www.historyofwar.org/battleindex_s.html",
+        "locator": "Entrada del índice: «Stoke, battle of, 16 June 1487».",
+        "locatorEn": "Index entry: “Stoke, battle of, 16 June 1487”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ7ING"
+    }
+  },
+  {
+    "id": "key711-fornovo-1495",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Fornovo",
+      "en": "Battle of Fornovo"
+    },
+    "personas": [
+      "CARLOS8FRA"
+    ],
+    "inicio": {
+      "valor": "1495-07-06",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Fornovo, 6 July 1495",
+        "url": "https://www.historyofwar.org/articles/battles_fornovo.html",
+        "locator": "Título: «Battle of Fornovo, 6 July 1495».",
+        "locatorEn": "Title: “Battle of Fornovo, 6 July 1495”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS8FRA"
+    }
+  },
+  {
+    "id": "key711-ravenna-1512",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Rávena",
+      "en": "Battle of Ravenna"
+    },
+    "personas": [
+      "GASTONNEMOURS"
+    ],
+    "inicio": {
+      "valor": "1512-04-11",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: R",
+        "url": "https://www.historyofwar.org/battleindex_r.html",
+        "locator": "Entrada del índice: «Ravenna, battle, 11 April 1512».",
+        "locatorEn": "Index entry: “Ravenna, battle, 11 April 1512”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GASTONNEMOURS"
+    }
+  },
+  {
+    "id": "key711-novara-1513",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Novara",
+      "en": "Battle of Novara"
+    },
+    "personas": [
+      "LUIS12FRA"
+    ],
+    "inicio": {
+      "valor": "1513-06-06",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: N",
+        "url": "https://www.historyofwar.org/battleindex_n.html",
+        "locator": "Entrada del índice: «Novara, battle of, 6 June 1513».",
+        "locatorEn": "Index entry: “Novara, battle of, 6 June 1513”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS12FRA"
+    }
+  },
+  {
+    "id": "key711-flodden-1513",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Flodden",
+      "en": "Battle of Flodden"
+    },
+    "personas": [
+      "JACOBO4ESCOCIA"
+    ],
+    "inicio": {
+      "valor": "1513-09-09",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Flodden, 9 September 1513",
+        "url": "https://www.historyofwar.org/articles/battles_flodden.html",
+        "locator": "Título: «Battle of Flodden, 9 September 1513».",
+        "locatorEn": "Title: “Battle of Flodden, 9 September 1513”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JACOBO4ESCOCIA"
+    }
+  },
+  {
+    "id": "key711-marignano-1515",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Marignano",
+      "en": "Battle of Marignano"
+    },
+    "personas": [
+      "FRAN1FRA"
+    ],
+    "inicio": {
+      "valor": "1515-09-13",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1515-09-14",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Marignano or Melegnano, 13-14 September 1515",
+        "url": "https://www.historyofwar.org/articles/battles_marignano.html",
+        "locator": "Título: «Battle of Marignano or Melegnano, 13-14 September 1515».",
+        "locatorEn": "Title: “Battle of Marignano or Melegnano, 13-14 September 1515”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRAN1FRA"
+    }
+  },
+  {
+    "id": "key711-marciano-1554",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Marciano (Scannagallo)",
+      "en": "Battle of Marciano (Scannagallo)"
+    },
+    "personas": [
+      "COSIMO1TOSC"
+    ],
+    "inicio": {
+      "valor": "1554-08-02",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: M",
+        "url": "https://www.historyofwar.org/battleindex_m.html",
+        "locator": "Entrada del índice: «Marciano, battle of, 2 August 1554».",
+        "locatorEn": "Index entry: “Marciano, battle of, 2 August 1554”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "COSIMO1TOSC"
+    }
+  },
+  {
+    "id": "key711-renty-1554",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Renty",
+      "en": "Battle of Renty"
+    },
+    "personas": [
+      "ENRIQ2FRA",
+      "CARLOS5"
+    ],
+    "inicio": {
+      "valor": "1554-08-13",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: R",
+        "url": "https://www.historyofwar.org/battleindex_r.html",
+        "locator": "Entrada del índice: «Renty, battle of, 13 August 1554».",
+        "locatorEn": "Index entry: “Renty, battle of, 13 August 1554”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ2FRA"
+    }
+  },
+  {
+    "id": "key711-gravelinas-1558",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Gravelinas (1558)",
+      "en": "Battle of Gravelines (1558)"
+    },
+    "personas": [
+      "FEL2ESP"
+    ],
+    "inicio": {
+      "valor": "1558-07-13",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: G",
+        "url": "https://www.historyofwar.org/battleindex_g.html",
+        "locator": "Entrada del índice: «Gravelines, battle of, 13 July 1558».",
+        "locatorEn": "Index entry: “Gravelines, battle of, 13 July 1558”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL2ESP"
+    }
+  },
+  {
+    "id": "key711-dreux-1562",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Dreux",
+      "en": "Battle of Dreux"
+    },
+    "personas": [
+      "LUIS1CONDE"
+    ],
+    "inicio": {
+      "valor": "1562-12-19",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: D",
+        "url": "https://www.historyofwar.org/battleindex_d.html",
+        "locator": "Entrada del índice: «Dreux, battle of, 19 December 1562».",
+        "locatorEn": "Index entry: “Dreux, battle of, 19 December 1562”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS1CONDE"
+    }
+  },
+  {
+    "id": "key711-saint-denis-1567",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Saint-Denis",
+      "en": "Battle of Saint-Denis"
+    },
+    "personas": [
+      "LUIS1CONDE"
+    ],
+    "inicio": {
+      "valor": "1567-11-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: S",
+        "url": "https://www.historyofwar.org/battleindex_s.html",
+        "locator": "Entrada del índice: «St.-Denis, battle of, 10 November 1567».",
+        "locatorEn": "Index entry: “St.-Denis, battle of, 10 November 1567”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS1CONDE"
+    }
+  },
+  {
+    "id": "key711-jarnac-1569",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Jarnac",
+      "en": "Battle of Jarnac"
+    },
+    "personas": [
+      "ENRIQ3FRA",
+      "LUIS1CONDE"
+    ],
+    "inicio": {
+      "valor": "1569-03-13",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Jarnac, 13 March 1569",
+        "url": "https://www.historyofwar.org/articles/battles_jarnac.html",
+        "locator": "Título: «Battle of Jarnac, 13 March 1569».",
+        "locatorEn": "Title: “Battle of Jarnac, 13 March 1569”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ3FRA"
+    }
+  },
+  {
+    "id": "key711-moncontour-1569",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Moncontour",
+      "en": "Battle of Moncontour"
+    },
+    "personas": [
+      "ENRIQ3FRA"
+    ],
+    "inicio": {
+      "valor": "1569-10-03",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Moncontour, 3 October 1569",
+        "url": "https://www.historyofwar.org/articles/battles_moncontour.html",
+        "locator": "Título: «Battle of Moncontour, 3 October 1569».",
+        "locatorEn": "Title: “Battle of Moncontour, 3 October 1569”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ3FRA"
+    }
+  },
+  {
+    "id": "key711-coutras-1587",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Coutras",
+      "en": "Battle of Coutras"
+    },
+    "personas": [
+      "ENRIQ4FRA"
+    ],
+    "inicio": {
+      "valor": "1587-10-20",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: C",
+        "url": "https://www.historyofwar.org/battleindex_c.html",
+        "locator": "Entrada del índice: «Coutras, battle of, 20 October 1587».",
+        "locatorEn": "Index entry: “Coutras, battle of, 20 October 1587”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ4FRA"
+    }
+  },
+  {
+    "id": "key711-ivry-1590",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Ivry",
+      "en": "Battle of Ivry"
+    },
+    "personas": [
+      "ENRIQ4FRA"
+    ],
+    "inicio": {
+      "valor": "1590-03-14",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Ivry, 14 March 1590",
+        "url": "https://www.historyofwar.org/articles/battles_ivry.html",
+        "locator": "Título: «Battle of Ivry, 14 March 1590».",
+        "locatorEn": "Title: “Battle of Ivry, 14 March 1590”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ4FRA"
+    }
+  },
+  {
+    "id": "key711-fontaine-francaise-1595",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Fontaine-Française",
+      "en": "Battle of Fontaine-Française"
+    },
+    "personas": [
+      "ENRIQ4FRA"
+    ],
+    "inicio": {
+      "valor": "1595-06-06",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: F",
+        "url": "https://www.historyofwar.org/battleindex_f.html",
+        "locator": "Entrada del índice: «Fontaine-Française, battle of, 6 June 1595».",
+        "locatorEn": "Index entry: “Fontaine-Française, battle of, 6 June 1595”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ4FRA"
+    }
+  },
+  {
+    "id": "key711-kircholm-1605",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Kircholm",
+      "en": "Battle of Kircholm"
+    },
+    "personas": [
+      "SEGIS3VASA"
+    ],
+    "inicio": {
+      "valor": "1605-09-27",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: K",
+        "url": "https://www.historyofwar.org/battleindex_k.html",
+        "locator": "Entrada del índice: «Kircholm, battle of, 27 September 1605».",
+        "locatorEn": "Index entry: “Kircholm, battle of, 27 September 1605”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "SEGIS3VASA"
+    }
+  },
+  {
+    "id": "key711-klushino-1610",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Klúshino",
+      "en": "Battle of Klushino"
+    },
+    "personas": [
+      "SEGIS3VASA"
+    ],
+    "inicio": {
+      "valor": "1610-07-04",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: K",
+        "url": "https://www.historyofwar.org/battleindex_k.html",
+        "locator": "Entrada del índice: «Klushino, battle of, 4 July 1610».",
+        "locatorEn": "Index entry: “Klushino, battle of, 4 July 1610”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "SEGIS3VASA"
+    }
+  },
+  {
+    "id": "key711-lutter-1626",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Lutter",
+      "en": "Battle of Lutter"
+    },
+    "personas": [
+      "CHRISTIAN4DEN"
+    ],
+    "inicio": {
+      "valor": "1626-08-27",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: L",
+        "url": "https://www.historyofwar.org/battleindex_l.html",
+        "locator": "Entrada del índice: «Lutter (am Barenberge), battle of, 27 August 1626».",
+        "locatorEn": "Index entry: “Lutter (am Barenberge), battle of, 27 August 1626”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CHRISTIAN4DEN"
+    }
+  },
+  {
+    "id": "key711-breitenfeld-1631",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Breitenfeld",
+      "en": "Battle of Breitenfeld"
+    },
+    "personas": [
+      "GUSTAV2ADOLFO"
+    ],
+    "inicio": {
+      "valor": "1631-09-17",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Breitenfeld, 17 September 1631",
+        "url": "https://www.historyofwar.org/articles/battles_breitenfeld.html",
+        "locator": "Título: «Battle of Breitenfeld, 17 September 1631».",
+        "locatorEn": "Title: “Battle of Breitenfeld, 17 September 1631”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GUSTAV2ADOLFO"
+    }
+  },
+  {
+    "id": "key711-lech-1632",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Rain am Lech",
+      "en": "Battle of Rain (the Lech)"
+    },
+    "personas": [
+      "GUSTAV2ADOLFO"
+    ],
+    "inicio": {
+      "valor": "1632-04-15",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: L",
+        "url": "https://www.historyofwar.org/battleindex_l.html",
+        "locator": "Entrada del índice: «Lech, battle of the, 15 April 1632».",
+        "locatorEn": "Index entry: “Lech, battle of the, 15 April 1632”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GUSTAV2ADOLFO"
+    }
+  },
+  {
+    "id": "key711-lutzen-1632",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Lützen (1632)",
+      "en": "Battle of Lützen (1632)"
+    },
+    "personas": [
+      "GUSTAV2ADOLFO"
+    ],
+    "inicio": {
+      "valor": "1632-11-16",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Lutzen, 16 November 1632",
+        "url": "https://www.historyofwar.org/articles/battles_lutzen.html",
+        "locator": "Título: «Battle of Lutzen, 16 November 1632».",
+        "locatorEn": "Title: “Battle of Lutzen, 16 November 1632”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GUSTAV2ADOLFO"
+    }
+  },
+  {
+    "id": "key711-nordlingen-1634",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Nördlingen",
+      "en": "Battle of Nördlingen"
+    },
+    "personas": [
+      "FERNCARDINFANTE"
+    ],
+    "inicio": {
+      "valor": "1634-09-06",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Nordlingen, 6 September 1634",
+        "url": "https://www.historyofwar.org/articles/battles_nordlingen1634.html",
+        "locator": "Título: «Battle of Nordlingen, 6 September 1634».",
+        "locatorEn": "Title: “Battle of Nordlingen, 6 September 1634”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FERNCARDINFANTE"
+    }
+  },
+  {
+    "id": "key711-newburn-1640",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Newburn",
+      "en": "Battle of Newburn"
+    },
+    "personas": [
+      "CARLOS1ING"
+    ],
+    "inicio": {
+      "valor": "1640-08-28",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: N",
+        "url": "https://www.historyofwar.org/battleindex_n.html",
+        "locator": "Entrada del índice: «Newburn upon Tyne, battle of, 28 August 1640».",
+        "locatorEn": "Index entry: “Newburn upon Tyne, battle of, 28 August 1640”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS1ING"
+    }
+  },
+  {
+    "id": "key711-edgehill-1642",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Edgehill",
+      "en": "Battle of Edgehill"
+    },
+    "personas": [
+      "CARLOS1ING"
+    ],
+    "inicio": {
+      "valor": "1642-10-23",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Edgehill, 23 October 1642",
+        "url": "https://www.historyofwar.org/articles/battles_edgehill.html",
+        "locator": "Título: «Battle of Edgehill, 23 October 1642».",
+        "locatorEn": "Title: “Battle of Edgehill, 23 October 1642”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS1ING"
+    }
+  },
+  {
+    "id": "key711-marston-moor-1644",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Marston Moor",
+      "en": "Battle of Marston Moor"
+    },
+    "personas": [
+      "CARLOS1ING",
+      "OLIVERCROMWELL"
+    ],
+    "inicio": {
+      "valor": "1644-07-02",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: M",
+        "url": "https://www.historyofwar.org/battleindex_m.html",
+        "locator": "Entrada del índice: «Marston Moor, battle of, 2 July 1644».",
+        "locatorEn": "Index entry: “Marston Moor, battle of, 2 July 1644”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS1ING"
+    }
+  },
+  {
+    "id": "key711-naseby-1645",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Naseby",
+      "en": "Battle of Naseby"
+    },
+    "personas": [
+      "CARLOS1ING",
+      "OLIVERCROMWELL"
+    ],
+    "inicio": {
+      "valor": "1645-06-14",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: N",
+        "url": "https://www.historyofwar.org/battleindex_n.html",
+        "locator": "Entrada del índice: «Naseby, battle of (14 June 1645)».",
+        "locatorEn": "Index entry: “Naseby, battle of (14 June 1645)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS1ING"
+    }
+  },
+  {
+    "id": "key711-rowton-heath-1645",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Rowton Heath",
+      "en": "Battle of Rowton Heath"
+    },
+    "personas": [
+      "CARLOS1ING"
+    ],
+    "inicio": {
+      "valor": "1645-09-24",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: R",
+        "url": "https://www.historyofwar.org/battleindex_r.html",
+        "locator": "Entrada del índice: «Rowton Heath, battle of, 24 September 1645».",
+        "locatorEn": "Index entry: “Rowton Heath, battle of, 24 September 1645”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS1ING"
+    }
+  },
+  {
+    "id": "key711-boyne-1690",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de el Boyne",
+      "en": "Battle of the Boyne"
+    },
+    "personas": [
+      "WILLIAM3ORANGE",
+      "JACOBO2ING"
+    ],
+    "inicio": {
+      "valor": "1690-07-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: B",
+        "url": "https://www.historyofwar.org/battleindex_b.html",
+        "locator": "Entrada del índice: «Boyne, battle of the, 1 July 1690».",
+        "locatorEn": "Index entry: “Boyne, battle of the, 1 July 1690”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "WILLIAM3ORANGE"
+    }
+  },
+  {
+    "id": "key711-narva-1700",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Narva",
+      "en": "Battle of Narva"
+    },
+    "personas": [
+      "CARLOS12SUE",
+      "PETER1RUS"
+    ],
+    "inicio": {
+      "valor": "1700-11-30",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: N",
+        "url": "https://www.historyofwar.org/battleindex_n.html",
+        "locator": "Entrada del índice: «Narva, battle of, 30 November 1700».",
+        "locatorEn": "Index entry: “Narva, battle of, 30 November 1700”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS12SUE"
+    }
+  },
+  {
+    "id": "key711-kliszow-1702",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Kliszów",
+      "en": "Battle of Kliszów"
+    },
+    "personas": [
+      "CARLOS12SUE",
+      "AUGUST2SAXPOL"
+    ],
+    "inicio": {
+      "valor": "1702-07-19",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: K",
+        "url": "https://www.historyofwar.org/battleindex_k.html",
+        "locator": "Entrada del índice: «Kliszów, battle of, 8/19 July 1702».",
+        "locatorEn": "Index entry: “Kliszów, battle of, 8/19 July 1702”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS12SUE"
+    }
+  },
+  {
+    "id": "key711-fraustadt-1706",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Fraustadt",
+      "en": "Battle of Fraustadt"
+    },
+    "personas": [
+      "AUGUST2SAXPOL"
+    ],
+    "inicio": {
+      "valor": "1706-02-13",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: F",
+        "url": "https://www.historyofwar.org/battleindex_f.html",
+        "locator": "Entrada del índice: «Fraustadt, battle of, 13 February 1706».",
+        "locatorEn": "Index entry: “Fraustadt, battle of, 13 February 1706”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "AUGUST2SAXPOL"
+    }
+  },
+  {
+    "id": "key711-holowczyn-1708",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Holowczyn",
+      "en": "Battle of Holowczyn"
+    },
+    "personas": [
+      "CARLOS12SUE"
+    ],
+    "inicio": {
+      "valor": "1708-07-04",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: H",
+        "url": "https://www.historyofwar.org/battleindex_h.html",
+        "locator": "Entrada del índice: «Holowczyn, battle of, 4 July 1708 (NS)».",
+        "locatorEn": "Index entry: “Holowczyn, battle of, 4 July 1708 (NS)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS12SUE"
+    }
+  },
+  {
+    "id": "key711-lesnaya-1708",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Lesnáya",
+      "en": "Battle of Lesnaya"
+    },
+    "personas": [
+      "PETER1RUS"
+    ],
+    "inicio": {
+      "valor": "1708-10-09",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: L",
+        "url": "https://www.historyofwar.org/battleindex_l.html",
+        "locator": "Entrada del índice: «Lesnaja, battle of, 9 October 1708 (NS)».",
+        "locatorEn": "Index entry: “Lesnaja, battle of, 9 October 1708 (NS)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PETER1RUS"
+    }
+  },
+  {
+    "id": "key711-mollwitz-1741",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Mollwitz",
+      "en": "Battle of Mollwitz"
+    },
+    "personas": [
+      "FRED2PRUSSIA"
+    ],
+    "inicio": {
+      "valor": "1741-04-10",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: M",
+        "url": "https://www.historyofwar.org/battleindex_m.html",
+        "locator": "Entrada del índice: «Mollwitz, battle of, 10 April 1741».",
+        "locatorEn": "Index entry: “Mollwitz, battle of, 10 April 1741”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRED2PRUSSIA"
+    }
+  },
+  {
+    "id": "key711-dettingen-1743",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Dettingen",
+      "en": "Battle of Dettingen"
+    },
+    "personas": [
+      "GEORGE2GB"
+    ],
+    "inicio": {
+      "valor": "1743-06-27",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: D",
+        "url": "https://www.historyofwar.org/battleindex_d.html",
+        "locator": "Entrada del índice: «Dettingen, battle of, 27 June 1743 (Bavaria)».",
+        "locatorEn": "Index entry: “Dettingen, battle of, 27 June 1743 (Bavaria)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GEORGE2GB"
+    }
+  },
+  {
+    "id": "key711-fontenoy-1745",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Fontenoy",
+      "en": "Battle of Fontenoy"
+    },
+    "personas": [
+      "LUIS15FRA"
+    ],
+    "inicio": {
+      "valor": "1745-05-11",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: F",
+        "url": "https://www.historyofwar.org/battleindex_f.html",
+        "locator": "Entrada del índice: «Fontenoy, 11 May 1745 (Belgium)».",
+        "locatorEn": "Index entry: “Fontenoy, 11 May 1745 (Belgium)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS15FRA"
+    }
+  },
+  {
+    "id": "key711-hohenfriedberg-1745",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Hohenfriedberg",
+      "en": "Battle of Hohenfriedberg"
+    },
+    "personas": [
+      "FRED2PRUSSIA"
+    ],
+    "inicio": {
+      "valor": "1745-06-04",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: H",
+        "url": "https://www.historyofwar.org/battleindex_h.html",
+        "locator": "Entrada del índice: «Hohenfridberg, 4 June 1745».",
+        "locatorEn": "Index entry: “Hohenfridberg, 4 June 1745”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRED2PRUSSIA"
+    }
+  },
+  {
+    "id": "key711-soor-1745",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Soor",
+      "en": "Battle of Soor"
+    },
+    "personas": [
+      "FRED2PRUSSIA"
+    ],
+    "inicio": {
+      "valor": "1745-09-30",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: S",
+        "url": "https://www.historyofwar.org/battleindex_s.html",
+        "locator": "Entrada del índice: «Sohr, battle of, 30 September 1745».",
+        "locatorEn": "Index entry: “Sohr, battle of, 30 September 1745”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRED2PRUSSIA"
+    }
+  },
+  {
+    "id": "key711-culloden-1746",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Culloden",
+      "en": "Battle of Culloden"
+    },
+    "personas": [
+      "GEORGE2GB"
+    ],
+    "inicio": {
+      "valor": "1746-04-16",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: C",
+        "url": "https://www.historyofwar.org/battleindex_c.html",
+        "locator": "Entrada del índice: «Culloden, battle of, 16 April 1746 (Scotland)».",
+        "locatorEn": "Index entry: “Culloden, battle of, 16 April 1746 (Scotland)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GEORGE2GB"
+    }
+  },
+  {
+    "id": "key711-praga-1757",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Praga",
+      "en": "Battle of Prague"
+    },
+    "personas": [
+      "FRED2PRUSSIA"
+    ],
+    "inicio": {
+      "valor": "1757-05-06",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: P",
+        "url": "https://www.historyofwar.org/battleindex_p.html",
+        "locator": "Entrada del índice: «Prague, battle of, 6 May 1757 (Bohemia, now Czech Republic)».",
+        "locatorEn": "Index entry: “Prague, battle of, 6 May 1757 (Bohemia, now Czech Republic)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRED2PRUSSIA"
+    }
+  },
+  {
+    "id": "key711-kolin-1757",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Kolín",
+      "en": "Battle of Kolín"
+    },
+    "personas": [
+      "FRED2PRUSSIA",
+      "MARIATERESAHAB"
+    ],
+    "inicio": {
+      "valor": "1757-06-18",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: K",
+        "url": "https://www.historyofwar.org/battleindex_k.html",
+        "locator": "Entrada del índice: «Kolin, battle of, 18 June 1757 (Now Czech Republic)».",
+        "locatorEn": "Index entry: “Kolin, battle of, 18 June 1757 (Now Czech Republic)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRED2PRUSSIA"
+    }
+  },
+  {
+    "id": "key711-rossbach-1757",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Rossbach",
+      "en": "Battle of Rossbach"
+    },
+    "personas": [
+      "FRED2PRUSSIA"
+    ],
+    "inicio": {
+      "valor": "1757-11-05",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: R",
+        "url": "https://www.historyofwar.org/battleindex_r.html",
+        "locator": "Entrada del índice: «Rossbach, battle of, 5 November 1757 (Germany)».",
+        "locatorEn": "Index entry: “Rossbach, battle of, 5 November 1757 (Germany)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRED2PRUSSIA"
+    }
+  },
+  {
+    "id": "key711-leuthen-1757",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Leuthen",
+      "en": "Battle of Leuthen"
+    },
+    "personas": [
+      "FRED2PRUSSIA"
+    ],
+    "inicio": {
+      "valor": "1757-12-05",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: L",
+        "url": "https://www.historyofwar.org/battleindex_l.html",
+        "locator": "Entrada del índice: «Leuthen, battle of, 5 December 1757 (Prussia, now Poland)».",
+        "locatorEn": "Index entry: “Leuthen, battle of, 5 December 1757 (Prussia, now Poland)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRED2PRUSSIA"
+    }
+  },
+  {
+    "id": "key711-hochkirch-1758",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Hochkirch",
+      "en": "Battle of Hochkirch"
+    },
+    "personas": [
+      "FRED2PRUSSIA"
+    ],
+    "inicio": {
+      "valor": "1758-10-14",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: H",
+        "url": "https://www.historyofwar.org/battleindex_h.html",
+        "locator": "Entrada del índice: «Hochkirch, 14 October 1758».",
+        "locatorEn": "Index entry: “Hochkirch, 14 October 1758”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRED2PRUSSIA"
+    }
+  },
+  {
+    "id": "key711-kunersdorf-1759",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Kunersdorf",
+      "en": "Battle of Kunersdorf"
+    },
+    "personas": [
+      "FRED2PRUSSIA"
+    ],
+    "inicio": {
+      "valor": "1759-08-12",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: K",
+        "url": "https://www.historyofwar.org/battleindex_k.html",
+        "locator": "Entrada del índice: «Kunersdorf, battle of, 12 August 1759 (Poland)».",
+        "locatorEn": "Index entry: “Kunersdorf, battle of, 12 August 1759 (Poland)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRED2PRUSSIA"
+    }
+  },
+  {
+    "id": "key711-maxen-1759",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Maxen",
+      "en": "Battle of Maxen"
+    },
+    "personas": [
+      "FRED2PRUSSIA"
+    ],
+    "inicio": {
+      "valor": "1759-11-20",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: M",
+        "url": "https://www.historyofwar.org/battleindex_m.html",
+        "locator": "Entrada del índice: «Maxen, battle of, 20 November 1759».",
+        "locatorEn": "Index entry: “Maxen, battle of, 20 November 1759”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRED2PRUSSIA"
+    }
+  },
+  {
+    "id": "key711-torgau-1760",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Torgau",
+      "en": "Battle of Torgau"
+    },
+    "personas": [
+      "FRED2PRUSSIA"
+    ],
+    "inicio": {
+      "valor": "1760-11-03",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: T",
+        "url": "https://www.historyofwar.org/battleindex_t.html",
+        "locator": "Entrada del índice: «Torgau, battle of, 3 November 1760 (Germany)».",
+        "locatorEn": "Index entry: “Torgau, battle of, 3 November 1760 (Germany)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRED2PRUSSIA"
+    }
+  },
+  {
+    "id": "key711-tourcoing-1794",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Tourcoing",
+      "en": "Battle of Tourcoing"
+    },
+    "personas": [
+      "FRAN2HRE"
+    ],
+    "inicio": {
+      "valor": "1794-05-18",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: T",
+        "url": "https://www.historyofwar.org/battleindex_t.html",
+        "locator": "Entrada del índice: «Tourcoing, battle of, 18 May 1794».",
+        "locatorEn": "Index entry: “Tourcoing, battle of, 18 May 1794”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRAN2HRE"
+    }
+  },
+  {
+    "id": "key711-montenotte-1796",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Montenotte",
+      "en": "Battle of Montenotte"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1796-04-12",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: M",
+        "url": "https://www.historyofwar.org/battleindex_m.html",
+        "locator": "Entrada del índice: «Montenotte, battle of, 12 April 1796».",
+        "locatorEn": "Index entry: “Montenotte, battle of, 12 April 1796”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key711-lonato-1796",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Lonato",
+      "en": "Battle of Lonato"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1796-08-03",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: L",
+        "url": "https://www.historyofwar.org/battleindex_l.html",
+        "locator": "Entrada del índice: «Lonato, second battle of, 3 August 1796».",
+        "locatorEn": "Index entry: “Lonato, second battle of, 3 August 1796”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key711-castiglione-1796",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Castiglione",
+      "en": "Battle of Castiglione"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1796-08-05",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: C",
+        "url": "https://www.historyofwar.org/battleindex_c.html",
+        "locator": "Entrada del índice: «Castiglione, battle of, 5 August 1796».",
+        "locatorEn": "Index entry: “Castiglione, battle of, 5 August 1796”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key711-wurzburgo-1796",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Wurzburgo",
+      "en": "Battle of Würzburg"
+    },
+    "personas": [
+      "CARLOSTESCHEN"
+    ],
+    "inicio": {
+      "valor": "1796-09-03",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: W",
+        "url": "https://www.historyofwar.org/battleindex_w.html",
+        "locator": "Entrada del índice: «Würzburg, battle of, 3 September 1796».",
+        "locatorEn": "Index entry: “Würzburg, battle of, 3 September 1796”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOSTESCHEN"
+    }
+  },
+  {
+    "id": "key711-bassano-1796",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Bassano",
+      "en": "Battle of Bassano"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1796-09-08",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: B",
+        "url": "https://www.historyofwar.org/battleindex_b.html",
+        "locator": "Entrada del índice: «Bassano, battle of, 8 September 1796».",
+        "locatorEn": "Index entry: “Bassano, battle of, 8 September 1796”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key711-caldiero-1796",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Caldiero",
+      "en": "Battle of Caldiero"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1796-11-12",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: C",
+        "url": "https://www.historyofwar.org/battleindex_c.html",
+        "locator": "Entrada del índice: «Caldiero, battle of, 12 November 1796».",
+        "locatorEn": "Index entry: “Caldiero, battle of, 12 November 1796”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key711-copenhague-1801",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Copenhague",
+      "en": "Battle of Copenhagen"
+    },
+    "personas": [
+      "FRED6DEN"
+    ],
+    "inicio": {
+      "valor": "1801-04-02",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: C",
+        "url": "https://www.historyofwar.org/battleindex_c.html",
+        "locator": "Entrada del índice: «Copenhagen, battle of, 2 April 1801: Main Article».",
+        "locatorEn": "Index entry: “Copenhagen, battle of, 2 April 1801: Main Article”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRED6DEN"
+    }
+  },
+  {
+    "id": "key711-barcelona-1808",
+    "seleccion": "7.1.1",
+    "tipo": "conquista",
+    "titulo": {
+      "es": "Las tropas francesas se apoderan de Barcelona",
+      "en": "French troops seize Barcelona"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1808-02-29",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: B",
+        "url": "https://www.historyofwar.org/battleindex_b.html",
+        "locator": "Entrada del índice: «Barcelona, French capture of, 29 February 1808».",
+        "locatorEn": "Index entry: “Barcelona, French capture of, 29 February 1808”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key711-somosierra-1808",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Somosierra",
+      "en": "Battle of Somosierra"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1808-11-30",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: S",
+        "url": "https://www.historyofwar.org/battleindex_s.html",
+        "locator": "Entrada del índice: «Somosierra Pass, battle of, 30 November 1808».",
+        "locatorEn": "Index entry: “Somosierra Pass, battle of, 30 November 1808”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key711-eckmuhl-1809",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Eckmühl",
+      "en": "Battle of Eckmühl"
+    },
+    "personas": [
+      "NAPOLEON1",
+      "CARLOSTESCHEN"
+    ],
+    "inicio": {
+      "valor": "1809-04-22",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: E",
+        "url": "https://www.historyofwar.org/battleindex_e.html",
+        "locator": "Entrada del índice: «Eggmuhl, battle of , 22 April 1809».",
+        "locatorEn": "Index entry: “Eggmuhl, battle of , 22 April 1809”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key711-ratisbona-1809",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Ratisbona",
+      "en": "Battle of Ratisbon"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1809-04-23",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: R",
+        "url": "https://www.historyofwar.org/battleindex_r.html",
+        "locator": "Entrada del índice: «Regensburg or Ratisbon, battle of, 23 April 1809».",
+        "locatorEn": "Index entry: “Regensburg or Ratisbon, battle of, 23 April 1809”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key711-smolensk-1812",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Smolensk",
+      "en": "Battle of Smolensk"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1812-08-17",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: S",
+        "url": "https://www.historyofwar.org/battleindex_s.html",
+        "locator": "Entrada del índice: «Smolensk, battle of, 17 August 1812».",
+        "locatorEn": "Index entry: “Smolensk, battle of, 17 August 1812”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key711-maloyaroslavets-1812",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Maloyaroslávets",
+      "en": "Battle of Maloyaroslavets"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1812-10-24",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: M",
+        "url": "https://www.historyofwar.org/battleindex_m.html",
+        "locator": "Entrada del índice: «Maloyaroslavets, battle of, 24 October 1812».",
+        "locatorEn": "Index entry: “Maloyaroslavets, battle of, 24 October 1812”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key711-hanau-1813",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Hanau",
+      "en": "Battle of Hanau"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1813-10-30",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1813-10-31",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: H",
+        "url": "https://www.historyofwar.org/battleindex_h.html",
+        "locator": "Entrada del índice: «Hanau, battle of, 30-31 October 1813».",
+        "locatorEn": "Index entry: “Hanau, battle of, 30-31 October 1813”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key711-brienne-1814",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Brienne",
+      "en": "Battle of Brienne"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1814-01-29",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: B",
+        "url": "https://www.historyofwar.org/battleindex_b.html",
+        "locator": "Entrada del índice: «Brienne, battle of, 29 January 1814».",
+        "locatorEn": "Index entry: “Brienne, battle of, 29 January 1814”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key711-la-rothiere-1814",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de La Rothière",
+      "en": "Battle of La Rothière"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1814-02-01",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: L",
+        "url": "https://www.historyofwar.org/battleindex_l.html",
+        "locator": "Entrada del índice: «La Rothiere, battle of, 1 February 1814».",
+        "locatorEn": "Index entry: “La Rothiere, battle of, 1 February 1814”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key711-champaubert-1814",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Champaubert",
+      "en": "Battle of Champaubert"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1814-02-10",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: C",
+        "url": "https://www.historyofwar.org/battleindex_c.html",
+        "locator": "Entrada del índice: «Champaubert, battle of, 10 February 1814».",
+        "locatorEn": "Index entry: “Champaubert, battle of, 10 February 1814”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key711-montmirail-1814",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Montmirail",
+      "en": "Battle of Montmirail"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1814-02-11",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: M",
+        "url": "https://www.historyofwar.org/battleindex_m.html",
+        "locator": "Entrada del índice: «Montmirail, battle of, 11 February 1814».",
+        "locatorEn": "Index entry: “Montmirail, battle of, 11 February 1814”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key711-montereau-1814",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Montereau",
+      "en": "Battle of Montereau"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1814-02-18",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: M",
+        "url": "https://www.historyofwar.org/battleindex_m.html",
+        "locator": "Entrada del índice: «Montereau, battle of, 18 February 1814».",
+        "locatorEn": "Index entry: “Montereau, battle of, 18 February 1814”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key711-craonne-1814",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Craonne",
+      "en": "Battle of Craonne"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1814-03-07",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: C",
+        "url": "https://www.historyofwar.org/battleindex_c.html",
+        "locator": "Entrada del índice: «Craonne, battle of, 7 March 1814».",
+        "locatorEn": "Index entry: “Craonne, battle of, 7 March 1814”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key711-paris-1814",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de París",
+      "en": "Battle of Paris"
+    },
+    "personas": [
+      "ALEXANDER1RUS",
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1814-03-30",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: M",
+        "url": "https://www.historyofwar.org/battleindex_m.html",
+        "locator": "Entrada del índice: «Montmartre or Paris, battle of, 30 March 1814».",
+        "locatorEn": "Index entry: “Montmartre or Paris, battle of, 30 March 1814”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ALEXANDER1RUS"
+    }
+  },
+  {
+    "id": "key711-bauge-1421",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Baugé",
+      "en": "Battle of Baugé"
+    },
+    "personas": [
+      "CARLOS7FRA"
+    ],
+    "inicio": {
+      "valor": "1421-03-21",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: B",
+        "url": "https://www.historyofwar.org/battleindex_b.html",
+        "locator": "Entrada del índice: «Bauge, 21 March 1421 (France)».",
+        "locatorEn": "Index entry: “Bauge, 21 March 1421 (France)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS7FRA"
+    }
+  },
+  {
+    "id": "key711-braddock-down-1643",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Braddock Down",
+      "en": "Battle of Braddock Down"
+    },
+    "personas": [
+      "CARLOS1ING"
+    ],
+    "inicio": {
+      "valor": "1643-01-19",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: B",
+        "url": "https://www.historyofwar.org/battleindex_b.html",
+        "locator": "Entrada del índice: «Braddock Down, battle of, 19 January 1643».",
+        "locatorEn": "Index entry: “Braddock Down, battle of, 19 January 1643”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS1ING"
+    }
+  },
+  {
+    "id": "key711-erastfer-1701",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Erastfer",
+      "en": "Battle of Erastfer"
+    },
+    "personas": [
+      "PETER1RUS",
+      "CARLOS12SUE"
+    ],
+    "inicio": {
+      "valor": "1701-12-29",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: E",
+        "url": "https://www.historyofwar.org/battleindex_e.html",
+        "locator": "Entrada del índice: «Erastfer, battle of, 29 December 1701 OS/ 9 January 1702 NS».",
+        "locatorEn": "Index entry: “Erastfer, battle of, 29 December 1701 OS/ 9 January 1702 NS”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PETER1RUS"
+    }
+  },
+  {
+    "id": "key711-koge-1710",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de la bahía de Køge",
+      "en": "Battle of Køge Bay"
+    },
+    "personas": [
+      "FRED4DEN"
+    ],
+    "inicio": {
+      "valor": "1710-10-04",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: K",
+        "url": "https://www.historyofwar.org/battleindex_k.html",
+        "locator": "Entrada del índice: «Køge Bay, battle of, 4 October 1710».",
+        "locatorEn": "Index entry: “Køge Bay, battle of, 4 October 1710”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRED4DEN"
+    }
+  },
+  {
+    "id": "key711-wertingen-1805",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Combate de Wertingen",
+      "en": "Combat of Wertingen"
+    },
+    "personas": [
+      "JOAQUINMURAT",
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1805-10-08",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle Index: W",
+        "url": "https://www.historyofwar.org/battleindex_w.html",
+        "locator": "Entrada del índice: «Wertingen, combat of, 8 October 1805».",
+        "locatorEn": "Index entry: “Wertingen, combat of, 8 October 1805”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOAQUINMURAT"
+    }
+  },
+  {
+    "id": "key711-pazzi-1478",
+    "seleccion": "7.1.1",
+    "tipo": "atentado",
+    "titulo": {
+      "es": "Conjura de los Pazzi en la catedral de Florencia",
+      "en": "The Pazzi conspiracy in Florence cathedral"
+    },
+    "personas": [
+      "LORENZOMEDICI",
+      "GIULIANOMEDICI1453"
+    ],
+    "inicio": {
+      "valor": "1478-04-26",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · On This Day, April 26",
+        "url": "https://www.britannica.com/on-this-day/April-26",
+        "locator": "Pasaje: «The Pazzi family of Florence led an unsuccessful plot to overthrow the ruling Medici family».",
+        "locatorEn": "Passage: “The Pazzi family of Florence led an unsuccessful plot to overthrow the ruling Medici family”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LORENZOMEDICI"
+    }
+  },
+  {
+    "id": "key711-colon-1492",
+    "seleccion": "7.1.1",
+    "tipo": "exploracion",
+    "titulo": {
+      "es": "Colón zarpa de Palos en su primer viaje",
+      "en": "Columbus sails from Palos on his first voyage"
+    },
+    "personas": [
+      "COLON"
+    ],
+    "inicio": {
+      "valor": "1492-08-03",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · On This Day, August 3",
+        "url": "https://www.britannica.com/on-this-day/August-03",
+        "locator": "Pasaje: «on this day in 1492 set sail on his first transatlantic voyage».",
+        "locatorEn": "Passage: “on this day in 1492 set sail on his first transatlantic voyage”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "COLON"
+    }
+  },
+  {
+    "id": "key711-eleccion-fernando2-1619",
+    "seleccion": "7.1.1",
+    "tipo": "eleccion",
+    "titulo": {
+      "es": "Elección imperial de Fernando II",
+      "en": "Imperial election of Ferdinand II"
+    },
+    "personas": [
+      "FERN2EMP"
+    ],
+    "inicio": {
+      "valor": "1619-08-28",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Ferdinand II",
+        "url": "https://www.britannica.com/biography/Ferdinand-II-Holy-Roman-emperor",
+        "locator": "Pasaje: «elected Holy Roman emperor on Aug. 28, 1619».",
+        "locatorEn": "Passage: “elected Holy Roman emperor on Aug. 28, 1619”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FERN2EMP"
+    }
+  },
+  {
+    "id": "key711-solway-moss-1542",
+    "seleccion": "7.1.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Solway Moss",
+      "en": "Battle of Solway Moss"
+    },
+    "personas": [
+      "JACOBO5ESCOCIA"
+    ],
+    "inicio": {
+      "valor": "1542-11-24",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · James V",
+        "url": "https://www.britannica.com/biography/James-V",
+        "locator": "Pasaje: «routed near the border at Solway Moss on Nov. 24, 1542».",
+        "locatorEn": "Passage: “routed near the border at Solway Moss on Nov. 24, 1542”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JACOBO5ESCOCIA"
+    }
+  },
+  {
+    "id": "key711-birth-carlos5",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Carlos V",
+      "en": "Birth of Charles V"
+    },
+    "personas": [
+      "CARLOS5"
+    ],
+    "inicio": {
+      "valor": "1500-02-24",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Charles V",
+        "url": "https://www.britannica.com/biography/Charles-V-Holy-Roman-emperor",
+        "locator": "Encabezamiento del artículo: «born February 24, 1500, Ghent, Flanders».",
+        "locatorEn": "Article heading: “born February 24, 1500, Ghent, Flanders”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS5"
+    }
+  },
+  {
+    "id": "key711-death-carlos5",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Carlos V",
+      "en": "Death of Charles V"
+    },
+    "personas": [
+      "CARLOS5"
+    ],
+    "inicio": {
+      "valor": "1558-09-21",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Charles V",
+        "url": "https://www.britannica.com/biography/Charles-V-Holy-Roman-emperor",
+        "locator": "Encabezamiento del artículo: «died September 21, 1558, San Jerónimo de Yuste, Spain».",
+        "locatorEn": "Article heading: “died September 21, 1558, San Jerónimo de Yuste, Spain”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS5"
+    }
+  },
+  {
+    "id": "key711-birth-fed2hoh",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Federico II Hohenstaufen",
+      "en": "Birth of Frederick II of the Holy Roman Empire"
+    },
+    "personas": [
+      "FED2HOH"
+    ],
+    "inicio": {
+      "valor": "1194-12-26",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Frederick II",
+        "url": "https://www.britannica.com/biography/Frederick-II-Holy-Roman-emperor",
+        "locator": "Encabezamiento del artículo: «December 26, 1194, Jesi, Ancona, Papal States».",
+        "locatorEn": "Article heading: “December 26, 1194, Jesi, Ancona, Papal States”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FED2HOH"
+    }
+  },
+  {
+    "id": "key711-birth-napoleon1",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Napoleón Bonaparte",
+      "en": "Birth of Napoleon Bonaparte"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1769-08-15",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Napoleon I",
+        "url": "https://www.britannica.com/biography/Napoleon-I",
+        "locator": "Encabezamiento del artículo: «born August 15, 1769, Ajaccio, Corsica».",
+        "locatorEn": "Article heading: “born August 15, 1769, Ajaccio, Corsica”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key711-death-napoleon1",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Napoleón Bonaparte",
+      "en": "Death of Napoleon Bonaparte"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1821-05-05",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Napoleon I",
+        "url": "https://www.britannica.com/biography/Napoleon-I",
+        "locator": "Encabezamiento del artículo: «died May 5, 1821, St. Helena Island».",
+        "locatorEn": "Article heading: “died May 5, 1821, St. Helena Island”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key711-death-enriq4fra",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Enrique IV de Francia",
+      "en": "Death of Henry IV of France"
+    },
+    "personas": [
+      "ENRIQ4FRA"
+    ],
+    "inicio": {
+      "valor": "1610-05-14",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Henry IV",
+        "url": "https://www.britannica.com/biography/Henry-IV-king-of-France",
+        "locator": "Encabezamiento del artículo: «died May 14, 1610, Paris, France».",
+        "locatorEn": "Article heading: “died May 14, 1610, Paris, France”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ4FRA"
+    }
+  },
+  {
+    "id": "key711-birth-fern3hre",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Fernando III del Sacro Imperio",
+      "en": "Birth of Ferdinand III of the Holy Roman Empire"
+    },
+    "personas": [
+      "FERN3HRE"
+    ],
+    "inicio": {
+      "valor": "1608-07-13",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Ferdinand III",
+        "url": "https://www.britannica.com/biography/Ferdinand-III-Holy-Roman-emperor",
+        "locator": "Encabezamiento del artículo: «born July 13, 1608, Graz, Inner Austria».",
+        "locatorEn": "Article heading: “born July 13, 1608, Graz, Inner Austria”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FERN3HRE"
+    }
+  },
+  {
+    "id": "key711-death-fern3hre",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Fernando III del Sacro Imperio",
+      "en": "Death of Ferdinand III of the Holy Roman Empire"
+    },
+    "personas": [
+      "FERN3HRE"
+    ],
+    "inicio": {
+      "valor": "1657-04-02",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Ferdinand III",
+        "url": "https://www.britannica.com/biography/Ferdinand-III-Holy-Roman-emperor",
+        "locator": "Encabezamiento del artículo: «died April 2, 1657, Vienna».",
+        "locatorEn": "Article heading: “died April 2, 1657, Vienna”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FERN3HRE"
+    }
+  },
+  {
+    "id": "key711-birth-leop1hre",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Leopoldo I del Sacro Imperio",
+      "en": "Birth of Leopold I of the Holy Roman Empire"
+    },
+    "personas": [
+      "LEOP1HRE"
+    ],
+    "inicio": {
+      "valor": "1640-06-09",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Leopold I",
+        "url": "https://www.britannica.com/biography/Leopold-I-Holy-Roman-emperor",
+        "locator": "Encabezamiento del artículo: «born June 9, 1640, Vienna».",
+        "locatorEn": "Article heading: “born June 9, 1640, Vienna”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LEOP1HRE"
+    }
+  },
+  {
+    "id": "key711-death-leop1hre",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Leopoldo I del Sacro Imperio",
+      "en": "Death of Leopold I of the Holy Roman Empire"
+    },
+    "personas": [
+      "LEOP1HRE"
+    ],
+    "inicio": {
+      "valor": "1705-05-05",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Leopold I",
+        "url": "https://www.britannica.com/biography/Leopold-I-Holy-Roman-emperor",
+        "locator": "Encabezamiento del artículo: «died May 5, 1705, Vienna».",
+        "locatorEn": "Article heading: “died May 5, 1705, Vienna”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LEOP1HRE"
+    }
+  },
+  {
+    "id": "key711-birth-fern2emp",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Fernando II del Sacro Imperio",
+      "en": "Birth of Ferdinand II of the Holy Roman Empire"
+    },
+    "personas": [
+      "FERN2EMP"
+    ],
+    "inicio": {
+      "valor": "1578-07-09",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Ferdinand II",
+        "url": "https://www.britannica.com/biography/Ferdinand-II-Holy-Roman-emperor",
+        "locator": "Encabezamiento del artículo: «born July 9, 1578, Graz, Styria».",
+        "locatorEn": "Article heading: “born July 9, 1578, Graz, Styria”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FERN2EMP"
+    }
+  },
+  {
+    "id": "key711-death-fern2emp",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Fernando II del Sacro Imperio",
+      "en": "Death of Ferdinand II of the Holy Roman Empire"
+    },
+    "personas": [
+      "FERN2EMP"
+    ],
+    "inicio": {
+      "valor": "1637-02-15",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Ferdinand II",
+        "url": "https://www.britannica.com/biography/Ferdinand-II-Holy-Roman-emperor",
+        "locator": "Encabezamiento del artículo: «died Feb. 15, 1637, Vienna».",
+        "locatorEn": "Article heading: “died Feb. 15, 1637, Vienna”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FERN2EMP"
+    }
+  },
+  {
+    "id": "key711-birth-mariateresahab",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de María Teresa de Austria",
+      "en": "Birth of Maria Theresa of Austria"
+    },
+    "personas": [
+      "MARIATERESAHAB"
+    ],
+    "inicio": {
+      "valor": "1717-05-13",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Maria Theresa",
+        "url": "https://www.britannica.com/biography/Maria-Theresa",
+        "locator": "Encabezamiento del artículo: «Born: May 13, 1717, Vienna».",
+        "locatorEn": "Article heading: “Born: May 13, 1717, Vienna”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MARIATERESAHAB"
+    }
+  },
+  {
+    "id": "key711-death-mariateresahab",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de María Teresa de Austria",
+      "en": "Death of Maria Theresa of Austria"
+    },
+    "personas": [
+      "MARIATERESAHAB"
+    ],
+    "inicio": {
+      "valor": "1780-11-29",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Maria Theresa",
+        "url": "https://www.britannica.com/biography/Maria-Theresa",
+        "locator": "Encabezamiento del artículo: «Died: November 29, 1780, Vienna».",
+        "locatorEn": "Article heading: “Died: November 29, 1780, Vienna”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MARIATERESAHAB"
+    }
+  },
+  {
+    "id": "key711-birth-ricardo1ing",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Ricardo I de Inglaterra",
+      "en": "Birth of Richard I of England"
+    },
+    "personas": [
+      "RICARDO1ING"
+    ],
+    "inicio": {
+      "valor": "1157-09-08",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Richard I",
+        "url": "https://www.britannica.com/biography/Richard-I-king-of-England",
+        "locator": "Encabezamiento del artículo: «born September 8, 1157, Oxford, England».",
+        "locatorEn": "Article heading: “born September 8, 1157, Oxford, England”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "RICARDO1ING"
+    }
+  },
+  {
+    "id": "key711-death-ricardo1ing",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Ricardo I de Inglaterra",
+      "en": "Death of Richard I of England"
+    },
+    "personas": [
+      "RICARDO1ING"
+    ],
+    "inicio": {
+      "valor": "1199-04-06",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Richard I",
+        "url": "https://www.britannica.com/biography/Richard-I-king-of-England",
+        "locator": "Encabezamiento del artículo: «died April 6, 1199, Châlus, duchy of Aquitaine».",
+        "locatorEn": "Article heading: “died April 6, 1199, Châlus, duchy of Aquitaine”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "RICARDO1ING"
+    }
+  },
+  {
+    "id": "key711-birth-peter1rus",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Pedro I de Rusia",
+      "en": "Birth of Peter I of Russia"
+    },
+    "personas": [
+      "PETER1RUS"
+    ],
+    "inicio": {
+      "valor": "1672-05-30",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Peter I",
+        "url": "https://www.britannica.com/biography/Peter-the-Great",
+        "locator": "Encabezamiento del artículo: «Born: June 9 [May 30, Old Style], 1672, Moscow, Russia».",
+        "locatorEn": "Article heading: “Born: June 9 [May 30, Old Style], 1672, Moscow, Russia”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PETER1RUS"
+    }
+  },
+  {
+    "id": "key711-death-peter1rus",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Pedro I de Rusia",
+      "en": "Death of Peter I of Russia"
+    },
+    "personas": [
+      "PETER1RUS"
+    ],
+    "inicio": {
+      "valor": "1725-01-28",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Peter I",
+        "url": "https://www.britannica.com/biography/Peter-the-Great",
+        "locator": "Encabezamiento del artículo: «Died: February 8 [January 28], 1725, St. Petersburg».",
+        "locatorEn": "Article heading: “Died: February 8 [January 28], 1725, St. Petersburg”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PETER1RUS"
+    }
+  },
+  {
+    "id": "key711-birth-isab1cast",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Isabel I de Castilla",
+      "en": "Birth of Isabella I of Castile"
+    },
+    "personas": [
+      "ISAB1CAST"
+    ],
+    "inicio": {
+      "valor": "1451-04-22",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Isabella I",
+        "url": "https://www.britannica.com/biography/Isabella-I-queen-of-Spain",
+        "locator": "Encabezamiento del artículo: «born April 22, 1451, Madrigal de las Altas Torres, Castile».",
+        "locatorEn": "Article heading: “born April 22, 1451, Madrigal de las Altas Torres, Castile”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ISAB1CAST"
+    }
+  },
+  {
+    "id": "key711-death-isab1cast",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Isabel I de Castilla",
+      "en": "Death of Isabella I of Castile"
+    },
+    "personas": [
+      "ISAB1CAST"
+    ],
+    "inicio": {
+      "valor": "1504-11-26",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Isabella I",
+        "url": "https://www.britannica.com/biography/Isabella-I-queen-of-Spain",
+        "locator": "Encabezamiento del artículo: «died November 26, 1504, Medina del Campo, Spain».",
+        "locatorEn": "Article heading: “died November 26, 1504, Medina del Campo, Spain”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ISAB1CAST"
+    }
+  },
+  {
+    "id": "key711-death-henry2ing",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Enrique II de Inglaterra",
+      "en": "Death of Henry II of England"
+    },
+    "personas": [
+      "HENRY2ING"
+    ],
+    "inicio": {
+      "valor": "1189-07-06",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Henry II",
+        "url": "https://www.britannica.com/biography/Henry-II-king-of-England",
+        "locator": "Encabezamiento del artículo: «Died: July 6, 1189, near Tours».",
+        "locatorEn": "Article heading: “Died: July 6, 1189, near Tours”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "HENRY2ING"
+    }
+  },
+  {
+    "id": "key711-birth-catherine2rus",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Catalina II de Rusia",
+      "en": "Birth of Catherine II of Russia"
+    },
+    "personas": [
+      "CATHERINE2RUS"
+    ],
+    "inicio": {
+      "valor": "1729-04-21",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Catherine the Great",
+        "url": "https://www.britannica.com/biography/Catherine-the-Great",
+        "locator": "Encabezamiento del artículo: «born April 21 [May 2, New Style], 1729, Stettin, Prussia».",
+        "locatorEn": "Article heading: “born April 21 [May 2, New Style], 1729, Stettin, Prussia”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CATHERINE2RUS"
+    }
+  },
+  {
+    "id": "key711-death-catherine2rus",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Catalina II de Rusia",
+      "en": "Death of Catherine II of Russia"
+    },
+    "personas": [
+      "CATHERINE2RUS"
+    ],
+    "inicio": {
+      "valor": "1796-11-06",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Catherine the Great",
+        "url": "https://www.britannica.com/biography/Catherine-the-Great",
+        "locator": "Encabezamiento del artículo: «died November 6 [November 17], 1796».",
+        "locatorEn": "Article heading: “died November 6 [November 17], 1796”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CATHERINE2RUS"
+    }
+  },
+  {
+    "id": "key711-birth-enriq8ing",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Enrique VIII de Inglaterra",
+      "en": "Birth of Henry VIII of England"
+    },
+    "personas": [
+      "ENRIQ8ING"
+    ],
+    "inicio": {
+      "valor": "1491-06-28",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Henry VIII",
+        "url": "https://www.britannica.com/biography/Henry-VIII-king-of-England",
+        "locator": "Encabezamiento del artículo: «born June 28, 1491, Greenwich, near London, England».",
+        "locatorEn": "Article heading: “born June 28, 1491, Greenwich, near London, England”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ8ING"
+    }
+  },
+  {
+    "id": "key711-death-enriq8ing",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Enrique VIII de Inglaterra",
+      "en": "Death of Henry VIII of England"
+    },
+    "personas": [
+      "ENRIQ8ING"
+    ],
+    "inicio": {
+      "valor": "1547-01-28",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Henry VIII",
+        "url": "https://www.britannica.com/biography/Henry-VIII-king-of-England",
+        "locator": "Encabezamiento del artículo: «died January 28, 1547, London».",
+        "locatorEn": "Article heading: “died January 28, 1547, London”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ8ING"
+    }
+  },
+  {
+    "id": "key711-birth-luis11fra",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Luis XI de Francia",
+      "en": "Birth of Louis XI of France"
+    },
+    "personas": [
+      "LUIS11FRA"
+    ],
+    "inicio": {
+      "valor": "1423-07-03",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Louis XI",
+        "url": "https://www.britannica.com/biography/Louis-XI",
+        "locator": "Encabezamiento del artículo: «born July 3, 1423, Bourges».",
+        "locatorEn": "Article heading: “born July 3, 1423, Bourges”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS11FRA"
+    }
+  },
+  {
+    "id": "key711-death-luis11fra",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Luis XI de Francia",
+      "en": "Death of Louis XI of France"
+    },
+    "personas": [
+      "LUIS11FRA"
+    ],
+    "inicio": {
+      "valor": "1483-08-30",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Louis XI",
+        "url": "https://www.britannica.com/biography/Louis-XI",
+        "locator": "Encabezamiento del artículo: «died Aug. 30, 1483, Plessis-les-Tours».",
+        "locatorEn": "Article heading: “died Aug. 30, 1483, Plessis-les-Tours”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS11FRA"
+    }
+  },
+  {
+    "id": "key711-birth-catamedici",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Catalina de Médici",
+      "en": "Birth of Catherine de’ Medici"
+    },
+    "personas": [
+      "CATAMEDICI"
+    ],
+    "inicio": {
+      "valor": "1519-04-13",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Catherine de' Medici",
+        "url": "https://www.britannica.com/biography/Catherine-de-Medici",
+        "locator": "Encabezamiento del artículo: «Born: April 13, 1519, Florence».",
+        "locatorEn": "Article heading: “Born: April 13, 1519, Florence”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CATAMEDICI"
+    }
+  },
+  {
+    "id": "key711-death-catamedici",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Catalina de Médici",
+      "en": "Death of Catherine de’ Medici"
+    },
+    "personas": [
+      "CATAMEDICI"
+    ],
+    "inicio": {
+      "valor": "1589-01-05",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Catherine de' Medici",
+        "url": "https://www.britannica.com/biography/Catherine-de-Medici",
+        "locator": "Encabezamiento del artículo: «Died: January 5, 1589, Blois, France».",
+        "locatorEn": "Article heading: “Died: January 5, 1589, Blois, France”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CATAMEDICI"
+    }
+  },
+  {
+    "id": "key711-birth-joaquinmurat",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Joaquín Murat",
+      "en": "Birth of Joachim Murat"
+    },
+    "personas": [
+      "JOAQUINMURAT"
+    ],
+    "inicio": {
+      "valor": "1767-03-25",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Joachim Murat",
+        "url": "https://www.britannica.com/biography/Joachim-Murat",
+        "locator": "Encabezamiento del artículo: «Born: March 25, 1767, La Bastide-Fortunière, France».",
+        "locatorEn": "Article heading: “Born: March 25, 1767, La Bastide-Fortunière, France”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOAQUINMURAT"
+    }
+  },
+  {
+    "id": "key711-death-joaquinmurat",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Joaquín Murat",
+      "en": "Death of Joachim Murat"
+    },
+    "personas": [
+      "JOAQUINMURAT"
+    ],
+    "inicio": {
+      "valor": "1815-10-13",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Joachim Murat",
+        "url": "https://www.britannica.com/biography/Joachim-Murat",
+        "locator": "Encabezamiento del artículo: «Died: October 13, 1815, Pizzo, Calabria».",
+        "locatorEn": "Article heading: “Died: October 13, 1815, Pizzo, Calabria”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOAQUINMURAT"
+    }
+  },
+  {
+    "id": "key711-birth-fran1hre",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Francisco I Esteban del Sacro Imperio",
+      "en": "Birth of Francis I of the Holy Roman Empire"
+    },
+    "personas": [
+      "FRAN1HRE"
+    ],
+    "inicio": {
+      "valor": "1708-12-08",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Francis I",
+        "url": "https://www.britannica.com/biography/Francis-I-Holy-Roman-emperor",
+        "locator": "Encabezamiento del artículo: «Born: Dec. 8, 1708, Nancy, Duchy of Lorraine».",
+        "locatorEn": "Article heading: “Born: Dec. 8, 1708, Nancy, Duchy of Lorraine”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRAN1HRE"
+    }
+  },
+  {
+    "id": "key711-death-fran1hre",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Francisco I Esteban del Sacro Imperio",
+      "en": "Death of Francis I of the Holy Roman Empire"
+    },
+    "personas": [
+      "FRAN1HRE"
+    ],
+    "inicio": {
+      "valor": "1765-08-18",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Francis I",
+        "url": "https://www.britannica.com/biography/Francis-I-Holy-Roman-emperor",
+        "locator": "Encabezamiento del artículo: «Died: Aug. 18, 1765, Innsbruck, Austria».",
+        "locatorEn": "Article heading: “Died: Aug. 18, 1765, Innsbruck, Austria”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRAN1HRE"
+    }
+  },
+  {
+    "id": "key711-birth-carlos7hre",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Carlos VII del Sacro Imperio",
+      "en": "Birth of Charles VII of the Holy Roman Empire"
+    },
+    "personas": [
+      "CARLOS7HRE"
+    ],
+    "inicio": {
+      "valor": "1697-08-06",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Charles VII",
+        "url": "https://www.britannica.com/biography/Charles-VII-Holy-Roman-emperor",
+        "locator": "Encabezamiento del artículo: «born Aug. 6, 1697».",
+        "locatorEn": "Article heading: “born Aug. 6, 1697”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS7HRE"
+    }
+  },
+  {
+    "id": "key711-death-carlos7hre",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Carlos VII del Sacro Imperio",
+      "en": "Death of Charles VII of the Holy Roman Empire"
+    },
+    "personas": [
+      "CARLOS7HRE"
+    ],
+    "inicio": {
+      "valor": "1745-01-20",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Charles VII",
+        "url": "https://www.britannica.com/biography/Charles-VII-Holy-Roman-emperor",
+        "locator": "Encabezamiento del artículo: «died Jan. 20, 1745, Munich».",
+        "locatorEn": "Article heading: “died Jan. 20, 1745, Munich”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS7HRE"
+    }
+  },
+  {
+    "id": "key711-death-august2saxpol",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Augusto II de Polonia",
+      "en": "Death of Augustus II of Poland"
+    },
+    "personas": [
+      "AUGUST2SAXPOL"
+    ],
+    "inicio": {
+      "valor": "1733-02-01",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Augustus II",
+        "url": "https://www.britannica.com/biography/Augustus-II",
+        "locator": "Encabezamiento del artículo: «Died: February 1, 1733, Warsaw, Poland».",
+        "locatorEn": "Article heading: “Died: February 1, 1733, Warsaw, Poland”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "AUGUST2SAXPOL"
+    }
+  },
+  {
+    "id": "key711-death-luis4",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Luis IV de Baviera",
+      "en": "Death of Louis IV of Bavaria"
+    },
+    "personas": [
+      "LUIS4"
+    ],
+    "inicio": {
+      "valor": "1347-10-11",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Louis IV",
+        "url": "https://www.britannica.com/biography/Louis-IV-Holy-Roman-emperor",
+        "locator": "Encabezamiento del artículo: «died October 11, 1347, Munich».",
+        "locatorEn": "Article heading: “died October 11, 1347, Munich”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS4"
+    }
+  },
+  {
+    "id": "key711-birth-fern2arag",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Fernando II de Aragón",
+      "en": "Birth of Ferdinand II of Aragon"
+    },
+    "personas": [
+      "FERN2ARAG"
+    ],
+    "inicio": {
+      "valor": "1452-03-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Ferdinand II",
+        "url": "https://www.britannica.com/biography/Ferdinand-II-king-of-Spain",
+        "locator": "Encabezamiento del artículo: «born March 10, 1452, Sos, Aragon».",
+        "locatorEn": "Article heading: “born March 10, 1452, Sos, Aragon”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FERN2ARAG"
+    }
+  },
+  {
+    "id": "key711-death-fern2arag",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Fernando II de Aragón",
+      "en": "Death of Ferdinand II of Aragon"
+    },
+    "personas": [
+      "FERN2ARAG"
+    ],
+    "inicio": {
+      "valor": "1516-01-23",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Ferdinand II",
+        "url": "https://www.britannica.com/biography/Ferdinand-II-king-of-Spain",
+        "locator": "Encabezamiento del artículo: «died Jan. 23, 1516, Madrigalejo, Spain».",
+        "locatorEn": "Article heading: “died Jan. 23, 1516, Madrigalejo, Spain”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FERN2ARAG"
+    }
+  },
+  {
+    "id": "key711-birth-fel3borg",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Felipe III de Borgoña",
+      "en": "Birth of Philip III of Burgundy"
+    },
+    "personas": [
+      "FEL3BORG"
+    ],
+    "inicio": {
+      "valor": "1396-07-31",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Philip III",
+        "url": "https://www.britannica.com/biography/Philip-III-duke-of-Burgundy",
+        "locator": "Encabezamiento del artículo: «born July 31, 1396, Dijon, Burgundy».",
+        "locatorEn": "Article heading: “born July 31, 1396, Dijon, Burgundy”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL3BORG"
+    }
+  },
+  {
+    "id": "key711-death-fel3borg",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Felipe III de Borgoña",
+      "en": "Death of Philip III of Burgundy"
+    },
+    "personas": [
+      "FEL3BORG"
+    ],
+    "inicio": {
+      "valor": "1467-06-15",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Philip III",
+        "url": "https://www.britannica.com/biography/Philip-III-duke-of-Burgundy",
+        "locator": "Encabezamiento del artículo: «died June 15, 1467, Bruges».",
+        "locatorEn": "Article heading: “died June 15, 1467, Bruges”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL3BORG"
+    }
+  },
+  {
+    "id": "key711-birth-josefinabeauharnais",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Josefina de Beauharnais",
+      "en": "Birth of Joséphine de Beauharnais"
+    },
+    "personas": [
+      "JOSEFINABEAUHARNAIS"
+    ],
+    "inicio": {
+      "valor": "1763-06-23",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Josephine",
+        "url": "https://www.britannica.com/biography/Josephine",
+        "locator": "Encabezamiento del artículo: «Born: June 23, 1763, Trois-Îlets, Martinique».",
+        "locatorEn": "Article heading: “Born: June 23, 1763, Trois-Îlets, Martinique”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOSEFINABEAUHARNAIS"
+    }
+  },
+  {
+    "id": "key711-death-josefinabeauharnais",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Josefina de Beauharnais",
+      "en": "Death of Joséphine de Beauharnais"
+    },
+    "personas": [
+      "JOSEFINABEAUHARNAIS"
+    ],
+    "inicio": {
+      "valor": "1814-05-29",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Josephine",
+        "url": "https://www.britannica.com/biography/Josephine",
+        "locator": "Encabezamiento del artículo: «Died: May 29, 1814, Malmaison, France».",
+        "locatorEn": "Article heading: “Died: May 29, 1814, Malmaison, France”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOSEFINABEAUHARNAIS"
+    }
+  },
+  {
+    "id": "key711-birth-fel1cast",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Felipe I de Castilla",
+      "en": "Birth of Philip I of Castile"
+    },
+    "personas": [
+      "FEL1CAST"
+    ],
+    "inicio": {
+      "valor": "1478-07-22",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Philip I",
+        "url": "https://www.britannica.com/biography/Philip-I-king-of-Castile",
+        "locator": "Encabezamiento del artículo: «born July 22, 1478, Bruges».",
+        "locatorEn": "Article heading: “born July 22, 1478, Bruges”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL1CAST"
+    }
+  },
+  {
+    "id": "key711-death-fel1cast",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Felipe I de Castilla",
+      "en": "Death of Philip I of Castile"
+    },
+    "personas": [
+      "FEL1CAST"
+    ],
+    "inicio": {
+      "valor": "1506-09-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Philip I",
+        "url": "https://www.britannica.com/biography/Philip-I-king-of-Castile",
+        "locator": "Encabezamiento del artículo: «died Sept. 25, 1506, Burgos, Spain».",
+        "locatorEn": "Article heading: “died Sept. 25, 1506, Burgos, Spain”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL1CAST"
+    }
+  },
+  {
+    "id": "key711-birth-hortensebeauharnais",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Hortensia de Beauharnais",
+      "en": "Birth of Hortense de Beauharnais"
+    },
+    "personas": [
+      "HORTENSEBEAUHARNAIS"
+    ],
+    "inicio": {
+      "valor": "1783-04-10",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Hortense",
+        "url": "https://www.britannica.com/biography/Hortense",
+        "locator": "Encabezamiento del artículo: «Born: April 10, 1783, Paris, France».",
+        "locatorEn": "Article heading: “Born: April 10, 1783, Paris, France”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "HORTENSEBEAUHARNAIS"
+    }
+  },
+  {
+    "id": "key711-death-hortensebeauharnais",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Hortensia de Beauharnais",
+      "en": "Death of Hortense de Beauharnais"
+    },
+    "personas": [
+      "HORTENSEBEAUHARNAIS"
+    ],
+    "inicio": {
+      "valor": "1837-10-05",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Hortense",
+        "url": "https://www.britannica.com/biography/Hortense",
+        "locator": "Encabezamiento del artículo: «Died: October 5, 1837, Arenenberg, Switzerland».",
+        "locatorEn": "Article heading: “Died: October 5, 1837, Arenenberg, Switzerland”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "HORTENSEBEAUHARNAIS"
+    }
+  },
+  {
+    "id": "key711-birth-juan1borg",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Juan I de Borgoña",
+      "en": "Birth of John I of Burgundy"
+    },
+    "personas": [
+      "JUAN1BORG"
+    ],
+    "inicio": {
+      "valor": "1371-05-28",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · John",
+        "url": "https://www.britannica.com/biography/John-duke-of-Burgundy",
+        "locator": "Encabezamiento del artículo: «born May 28, 1371, Rouvres, Burgundy».",
+        "locatorEn": "Article heading: “born May 28, 1371, Rouvres, Burgundy”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JUAN1BORG"
+    }
+  },
+  {
+    "id": "key711-death-juan1borg",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Juan I de Borgoña",
+      "en": "Death of John I of Burgundy"
+    },
+    "personas": [
+      "JUAN1BORG"
+    ],
+    "inicio": {
+      "valor": "1419-09-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · John",
+        "url": "https://www.britannica.com/biography/John-duke-of-Burgundy",
+        "locator": "Encabezamiento del artículo: «died Sept. 10, 1419, Montereau».",
+        "locatorEn": "Article heading: “died Sept. 10, 1419, Montereau”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JUAN1BORG"
+    }
+  },
+  {
+    "id": "key711-birth-lutero",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Martín Lutero",
+      "en": "Birth of Martin Luther"
+    },
+    "personas": [
+      "LUTERO"
+    ],
+    "inicio": {
+      "valor": "1483-11-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Martin Luther",
+        "url": "https://www.britannica.com/biography/Martin-Luther",
+        "locator": "Encabezamiento del artículo: «born Nov. 10, 1483, Eisleben, Saxony».",
+        "locatorEn": "Article heading: “born Nov. 10, 1483, Eisleben, Saxony”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUTERO"
+    }
+  },
+  {
+    "id": "key711-death-lutero",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Martín Lutero",
+      "en": "Death of Martin Luther"
+    },
+    "personas": [
+      "LUTERO"
+    ],
+    "inicio": {
+      "valor": "1546-02-18",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Martin Luther",
+        "url": "https://www.britannica.com/biography/Martin-Luther",
+        "locator": "Encabezamiento del artículo: «died Feb. 18, 1546, Eisleben».",
+        "locatorEn": "Article heading: “died Feb. 18, 1546, Eisleben”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUTERO"
+    }
+  },
+  {
+    "id": "key711-death-janhus",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Jan Hus",
+      "en": "Death of Jan Hus"
+    },
+    "personas": [
+      "JANHUS"
+    ],
+    "inicio": {
+      "valor": "1415-07-06",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Jan Hus",
+        "url": "https://www.britannica.com/biography/Jan-Hus",
+        "locator": "Encabezamiento del artículo: «died July 6, 1415, Konstanz».",
+        "locatorEn": "Article heading: “died July 6, 1415, Konstanz”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JANHUS"
+    }
+  },
+  {
+    "id": "key711-birth-enriq2fra",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Enrique II de Francia",
+      "en": "Birth of Henry II of France"
+    },
+    "personas": [
+      "ENRIQ2FRA"
+    ],
+    "inicio": {
+      "valor": "1519-03-31",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Henry II",
+        "url": "https://www.britannica.com/biography/Henry-II-king-of-France",
+        "locator": "Encabezamiento del artículo: «Born: March 31, 1519, Saint-Germain-en-Laye, near Paris, France».",
+        "locatorEn": "Article heading: “Born: March 31, 1519, Saint-Germain-en-Laye, near Paris, France”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ2FRA"
+    }
+  },
+  {
+    "id": "key711-birth-jacobo5escocia",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Jacobo V de Escocia",
+      "en": "Birth of James V of Scotland"
+    },
+    "personas": [
+      "JACOBO5ESCOCIA"
+    ],
+    "inicio": {
+      "valor": "1512-04-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · James V",
+        "url": "https://www.britannica.com/biography/James-V",
+        "locator": "Encabezamiento del artículo: «born April 10, 1512, Linlithgow, West Lothian».",
+        "locatorEn": "Article heading: “born April 10, 1512, Linlithgow, West Lothian”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JACOBO5ESCOCIA"
+    }
+  },
+  {
+    "id": "key711-death-jacobo5escocia",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Jacobo V de Escocia",
+      "en": "Death of James V of Scotland"
+    },
+    "personas": [
+      "JACOBO5ESCOCIA"
+    ],
+    "inicio": {
+      "valor": "1542-12-14",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · James V",
+        "url": "https://www.britannica.com/biography/James-V",
+        "locator": "Encabezamiento del artículo: «died Dec. 14, 1542, Falkland, Fife».",
+        "locatorEn": "Article heading: “died Dec. 14, 1542, Falkland, Fife”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JACOBO5ESCOCIA"
+    }
+  },
+  {
+    "id": "key711-birth-mariaestuardo",
+    "seleccion": "7.1.1",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de María I de Escocia",
+      "en": "Birth of Mary I of Scotland"
+    },
+    "personas": [
+      "MARIAESTUARDO"
+    ],
+    "inicio": {
+      "valor": "1542-12-08",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Mary, Queen of Scots",
+        "url": "https://www.britannica.com/biography/Mary-queen-of-Scotland",
+        "locator": "Encabezamiento del artículo: «born December 8, 1542, Linlithgow Palace, West Lothian, Scotland».",
+        "locatorEn": "Article heading: “born December 8, 1542, Linlithgow Palace, West Lothian, Scotland”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MARIAESTUARDO"
+    }
+  },
+  {
+    "id": "key711-death-mariaestuardo",
+    "seleccion": "7.1.1",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de María I de Escocia",
+      "en": "Death of Mary I of Scotland"
+    },
+    "personas": [
+      "MARIAESTUARDO"
+    ],
+    "inicio": {
+      "valor": "1587-02-08",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Mary, Queen of Scots",
+        "url": "https://www.britannica.com/biography/Mary-queen-of-Scotland",
+        "locator": "Encabezamiento del artículo: «died February 8, 1587, Fotheringhay Castle, Northamptonshire, England».",
+        "locatorEn": "Article heading: “died February 8, 1587, Fotheringhay Castle, Northamptonshire, England”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MARIAESTUARDO"
+    }
+  }
+]

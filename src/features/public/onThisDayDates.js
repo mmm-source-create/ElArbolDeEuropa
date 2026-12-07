@@ -17,3 +17,14 @@ export function formatDay({month, day}, locale) {
   return locale === 'en' ? `${day} ${MONTHS.en[month - 1]}` : `${day} de ${MONTHS.es[month - 1]}`;
 }
 
+
+// 7.1.1 · Labels of each kind of entry and the three groups the filters use.
+export const KIND = {
+  acontecimiento: ['Acontecimiento', 'Event'], papado: ['Pontificado', 'Pontificate'],
+  nacimiento: ['Nacimiento', 'Birth'], fallecimiento: ['Muerte', 'Death'],
+  inicio: ['Comienza un gobierno', 'A reign begins'], fin: ['Termina un gobierno', 'A reign ends'],
+  sucesion: ['Sucesión', 'Succession'], cambio: ['Cambio de gobierno', 'Change of rule'],
+};
+export const GROUPS = ['acontecimientos', 'vidas', 'gobiernos'];
+export const groupOf = kind => kind === 'acontecimiento' || kind === 'papado' ? 'acontecimientos'
+  : kind === 'nacimiento' || kind === 'fallecimiento' ? 'vidas' : 'gobiernos';

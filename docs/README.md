@@ -37,6 +37,7 @@ compilar, empieza por el [README del proyecto](../README.md).
 
 - [6.8.0: tercera entrega de la V7, gobiernos de 1801–1815](releases/6.8.0.md).
 - [7.1.0: «Hoy en la Historia» en la portada](releases/7.1.0.md).
+- [7.1.1: «Hoy en la Historia» depurado, con nuevo diseño y 162 fechas más](releases/7.1.1.md).
 - [7.0.7: cuatro traspasos fechados y catorce batallas más](releases/7.0.7.md).
 - [7.0.6: el mes en la cronología, los protagonistas y la ficha](releases/7.0.6.md).
 - [7.0.5: solo los meses en el cuadro de fecha y los traspasos agrupados, separados y fechados](releases/7.0.5.md).
