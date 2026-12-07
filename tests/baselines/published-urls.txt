@@ -635,6 +635,7 @@
 /en/person/abu-umar-ibn-said
 /en/person/abu-yahya-muhammad-ibn-ali
 /en/person/ada-de-warenne
+/en/person/adam-smith
 /en/person/adelaide-de-vianden
 /en/person/adelaide-of-brunswick-luneburg
 /en/person/adelaide-of-burgundy
@@ -1456,6 +1457,7 @@
 /en/person/darejan-of-kakheti
 /en/person/daumantas-of-pskov
 /en/person/david-datuna-of-kakheti
+/en/person/david-hume
 /en/person/david-i-of-kakheti
 /en/person/david-ii-of-imereti
 /en/person/david-ii-of-kakheti
@@ -1530,6 +1532,7 @@
 /en/person/eberhard-louis-de-wurttemberg
 /en/person/eberhard-louis-of-wurttemberg
 /en/person/edmund-beaufort
+/en/person/edmund-burke
 /en/person/edmund-mortimer
 /en/person/edmund-of-langley
 /en/person/edmund-tudor
@@ -2229,6 +2232,7 @@
 /en/person/ilias-i-of-moldavia
 /en/person/ilias-ii-rares
 /en/person/imagina-of-isenburg-limburg
+/en/person/immanuel-kant
 /en/person/imre-czibak
 /en/person/imre-thokoly
 /en/person/ines-de-borbon-dampierre
@@ -2604,6 +2608,7 @@
 /en/person/john-iv-of-trebizond
 /en/person/john-jacob-of-montferrat
 /en/person/john-joseph-of-austria
+/en/person/john-locke
 /en/person/john-louis-i-of-anhalt-dornburg
 /en/person/john-louis-of-nassau-hadamar
 /en/person/john-ludovico-of-saluzzo
@@ -3899,6 +3904,7 @@
 /en/person/thomas-fitzgerald-count-of-kildare
 /en/person/thomas-fitzgerald-x-count-of-kildare
 /en/person/thomas-francis-of-savoy-carignano
+/en/person/thomas-hobbes
 /en/person/thomas-i-of-saluzzo
 /en/person/thomas-i-of-savoy
 /en/person/thomas-ii-of-savoy
@@ -7216,6 +7222,7 @@
 /es/persona/abu-umar-ibn-said
 /es/persona/abu-yahya-muhammad-ibn-ali
 /es/persona/ada-de-warenne
+/es/persona/adam-smith
 /es/persona/adelaida-de-borgona
 /es/persona/adelaida-de-brunswick-luneburgo
 /es/persona/adelaida-de-heinsberg
@@ -7967,6 +7974,7 @@
 /es/persona/david-de-escocia
 /es/persona/david-de-escocia-conde-de-huntingdon
 /es/persona/david-de-trebisonda
+/es/persona/david-hume
 /es/persona/david-i-de-kajetia
 /es/persona/david-ii-de-escocia
 /es/persona/david-ii-de-imericia
@@ -8028,6 +8036,7 @@
 /es/persona/eberhard-iii-de-wurttemberg-eberhard3wurtt
 /es/persona/eberhard-iv-de-wurttemberg
 /es/persona/eberhard-luis-de-wurttemberg
+/es/persona/edmund-burke
 /es/persona/edmund-tudor
 /es/persona/edmundo-beaufort
 /es/persona/edmundo-de-langley
@@ -8690,6 +8699,7 @@
 /es/persona/ilias-i-de-moldavia
 /es/persona/ilias-ii-rares
 /es/persona/imagina-de-isenburg-limburg
+/es/persona/immanuel-kant
 /es/persona/imre-czibak
 /es/persona/imre-thokoly
 /es/persona/ines-de-antioquia
@@ -8947,6 +8957,7 @@
 /es/persona/john-hawkwood
 /es/persona/john-holland-i-de-exeter
 /es/persona/john-holland-ii-de-exeter
+/es/persona/john-locke
 /es/persona/john-talbot
 /es/persona/jons-bengtsson-oxenstierna
 /es/persona/jorashan-de-kartli
@@ -10266,6 +10277,7 @@
 /es/persona/thomas-fitzgerald
 /es/persona/thomas-fitzgerald-conde-de-kildare
 /es/persona/thomas-fitzgerald-x-conde-de-kildare
+/es/persona/thomas-hobbes
 /es/persona/thomas-muntzer
 /es/persona/thomas-preljubovic
 /es/persona/thomas-preston

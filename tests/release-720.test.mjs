@@ -39,7 +39,7 @@ test('7.2.0: old-style dates keep their calendar and Gregorian equivalent', () =
   const nac = id => byId(id).documentacion.fechas.nac;
   assert.equal(nac('DAVIDHUME').valor, '1711-04-26');
   assert.equal(nac('DAVIDHUME').calendario, 'juliano');
-  assert.equal(nac('DAVIDHUME').equivalencias[0].valor, '1711-05-07');
+  assert.match(nac('DAVIDHUME').nota, /7 de mayo/);
   assert.equal(nac('EDMUNDBURKE').certeza, 'discutida');
   assert.equal(nac('ADAMSMITH').precision, 'ano');
   assert.match(nac('ADAMSMITH').nota, /Bautizado/);

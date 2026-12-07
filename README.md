@@ -2,10 +2,11 @@
 
 Atlas histórico y genealógico para explorar personas, dinastías, territorios y sus conexiones familiares.
 
-- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **7.1.0**
-- [Notas de 7.1.0](docs/releases/7.1.0.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
+- [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **7.2.0**
+- [Notas de 7.2.0](docs/releases/7.2.0.md) · [Documentación e historial](docs/README.md) · [Publicación en Cloudflare](docs/CLOUDFLARE.md) · [Seguridad](SECURITY.md)
 
-La versión 7.1.0 añade «Hoy en la Historia» a la portada: los acontecimientos, nacimientos, muertes y relevos
+La versión 7.2.0 añade las fichas de Hobbes, Locke, Hume, Adam Smith, Burke y Kant, y enlaza las fichas de los
+diez pensadores que están en Gnonai con su perfil de pensamiento. La 7.1.0 añade «Hoy en la Historia» a la portada: los acontecimientos, nacimientos, muertes y relevos
 de gobierno documentados con el día de hoy, con un selector para cualquier otro día. La 7.0.7 fecha cuatro traspasos que solo tenían año (Ulm, la Vieja Finlandia, Danzig y Corfú) y añade
 14 batallas de 1792–1813 a la cronología mensual. La 7.0.6 lleva el mes a la cronología, los protagonistas y la ficha: «En este mes» reúne los
 acontecimientos, nacimientos y muertes fechados del mes, con 20 sucesos nuevos de 1789–1815 (de Valmy a Waterloo). La 7.0.5 deja solo los meses en el cuadro de fecha y separa por territorio los traspasos que reunían

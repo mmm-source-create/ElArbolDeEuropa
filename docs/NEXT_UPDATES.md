@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[7.2.0](releases/7.2.0.md) añade seis pensadores de Gnonai con ficha completa en español e inglés (Hobbes, Locke, Hume, Adam Smith, Burke y Kant), con fechas en su calendario, fuentes y retrato, y enlaza las fichas de los diez pensadores del árbol que están en Gnonai con su perfil de pensamiento. Siguiente: más pensadores en Gnonai que encajen en las fechas del árbol (Erasmo, Spinoza, Leibniz, Voltaire…), con su perfil.
+
 [7.1.0](releases/7.1.0.md) añade «Hoy en la Historia» a la portada, en español y en inglés: 909 efemérides de 320 días del año, con enlace a su ficha, su calendario y su fuente, y un selector de día. Siguiente: más fechas al día (los 46 días sin ninguna) y los traspasos y límites de 1789–1815 que siguen solo con año.
 
 [7.0.7](releases/7.0.7.md) fecha cuatro traspasos que solo tenían año: Ulm pasa a Wurtemberg con el tratado de París del 18 de mayo de 1810, la Vieja Finlandia se une al resto del país por el manifiesto del 23 de diciembre de 1811, Danzig vuelve a Prusia el 19 de febrero de 1814 y los británicos ocupan Corfú el 26 de junio de 1814. Quedan 17 traspasos solo con año, 5 de ellos entregas de Presburgo y del tratado de Viena de 1809 sin día. Añade 14 batallas de 1792–1813 a la cronología mensual: 60 sucesos en 53 meses. Los 10 límites de gobierno solo anuales siguen sin fuente con día y calendario (Imericia, Cléveris, Curlandia, Kartli-Kajetia). Siguiente: los traspasos y límites que quedan, y más sucesos fechados.
@@ -37,6 +39,8 @@
 [6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy.
 
 [6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
+
+Release 7.2.0 adds six Gnonai thinkers with complete Spanish and English profiles (Hobbes, Locke, Hume, Adam Smith, Burke and Kant), with dates in their calendar, sources and portrait, and links the profiles of the ten thinkers of the tree who are in Gnonai to their thought profile. Next: more Gnonai thinkers who fit the tree’s dates (Erasmus, Spinoza, Leibniz, Voltaire…), with their profile.
 
 Release 7.1.0 adds “Today in History” to the home page, in Spanish and English: 909 anniversaries on 320 days of the year, each linking to its profile with its calendar and source, and a day picker. Next: more dates to the day (the 46 days with none) and the 1789–1815 transfers and bounds still year-only.
 
