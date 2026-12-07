@@ -169,8 +169,8 @@ periodo.**
    - el mapa, el inspector y «Quién gobierna» responden por el último día del mes; lo que solo se conoce por su
      año lleva el aviso «fecha no precisa» (rayado claro en el mapa);
    - la equivalencia entre el modo anual y el mensual se comprueba cada 31 de diciembre (6.11.0).
-   - Pendiente después de la V7: la cronología, los protagonistas y la ficha biográfica siguen siendo anuales
-     (`europaEnAnio` y `mandatoEn` no reciben todavía un día), y la auditoría que exija que desaparezcan los
+   - Hecho en la 7.0.6: la cronología, los protagonistas y la ficha responden por el mes (`sucesosEnMes`,
+     `vidaEnDia` y `crownSituationOnDay`, en `src/domain/time/monthChronology.js`). Pendiente: la auditoría que exija que desaparezcan los
      límites y traspasos solo anuales de 1789–1815.
 5. **Después de la 7.0.1: tres recomendaciones.**
    - Añadir los gobernantes que aún faltan en el mapa (Carlos de Baden desde 1811, Federico Guillermo de
@@ -203,6 +203,7 @@ La V7 se publica por partes. Cada entrega deja la web estable y, además, sigue 
 | **7.0.3** (hecha) | Hannover con el color británico (1814–1815); reproductor sin selectores; Carlos Guillermo Fernando de Brunswick (1780–1806), Karađorđe (1804–1813) y Miloš Obrenović (desde 1815); 167 traspasos, 116 con día y 13 con mes. |
 | **7.0.4** (hecha) | Año global hasta 1815 y un solo botón «Siguiente cambio» junto al reproductor; 365 límites de gobierno (331 con día, 24 con mes, 10 solo con año) y 167 traspasos (131 con día, 14 con mes, 22 solo con año), todos los anuales con motivo. |
 | **7.0.5** (hecha) | Cuadro de fecha solo con los meses; ningún traspaso reúne días distintos: 176 traspasos (141 con día, 14 con mes, 21 solo con año); Fráncfort ciudad libre desde el 14 de diciembre de 1813 y Erfurt francés hasta 1814. |
+| **7.0.6** (hecha) | El mes en la cronología, los protagonistas y la ficha: «En este mes» con los acontecimientos, nacimientos y muertes fechados del mes; protagonistas vivos al final del mes; ficha del Atlas con los gobiernos del último día del mes; 20 sucesos de 1789–1815 con día y fuente. |
 | **7.0.1** (hecha) | Gobernantes que faltaban en el mapa (Federico VI en Schleswig y Holstein, Islandia y Feroe tras Kiel, Reino Unido desde 1801, Napoleón primer cónsul, Alejandro I en Finlandia); Suecia y Noruega con un solo color desde el 4 de noviembre de 1814; reproductor de meses; historial de cada región en el inspector; [documento generado de autoridades y traspasos](mapas-1801-1815.md). |
 
 ### Lo que añade la 6.6.0

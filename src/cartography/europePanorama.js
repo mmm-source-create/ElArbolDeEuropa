@@ -12,6 +12,7 @@ import {franceLowCountriesPoliticalKeys} from './regions/franceLowCountriesRoute
 import {governmentGroupsAt} from '../domain/government/governmentPresentation.js';
 import {personaEnDia} from '../domain/time/dayModel.js';
 import {vidaEnAnio} from '../domain/time/europeYear.js';
+import {vidaEnDia} from '../domain/time/monthChronology.js';
 import {atlasPoliticalMosaicAt,atlasMosaicPalette} from './atlasMosaic.js';
 import {pilotJurisdictionsFor,mapLocationsForGovernment} from './locationMapPilot.js';
 import {REINO_COLOR, datedTerritoryColor, idsDeGobiernoEnAño} from './kingdomMaps.js';
@@ -42,14 +43,24 @@ export function governmentTableAt(people,year,collectives=[]) {
 // A transparent editorial selection: current story steps and recorded events,
 // filtered by documentary life or an effective government in the chosen year.
 // 7.0.2: with a day (monthly view), the governments shown are those in force on that day.
-export function protagonistsAt(people,year,stories=[],events=[],day=null) {
+// 7.0.6: in a month, `day` is its last day: a person must be alive then, and the people of the
+// month's dated items (monthItems, from sucesosEnMes) come first, with that item as their reason.
+export function protagonistsAt(people,year,stories=[],events=[],day=null,monthItems=[]) {
  const byId=new Map(people.map(p=>[p.id,p])), candidates=new Map();
+ const alive=person=>Number.isInteger(day)?vidaEnDia(person,day,year):vidaEnAnio(person,year);
  const add=(id,reason,story=null)=>{
-  const person=byId.get(id);if(!person||!vidaEnAnio(person,year))return;
+  const person=byId.get(id);if(!person||!alive(person))return;
   if(!candidates.has(id))candidates.set(id,{person,reasons:new Set(),stories:new Map(),score:0});
   const entry=candidates.get(id);entry.reasons.add(reason);entry.score++;
   if(story)entry.stories.set(story.id,story);
  };
+ for(const item of monthItems) {
+  const ids=item.persona?[item.persona.id]:(item.evento?.personas||[]);
+  // A death in the month: the person was alive when it happened, not at the end of the month.
+  for(const id of ids){const person=byId.get(id);if(!person)continue;
+   if(!candidates.has(id))candidates.set(id,{person,reasons:new Set(),stories:new Map(),score:0});
+   const entry=candidates.get(id);entry.reasons.add(item.reason);entry.score+=3;}
+ }
  for(const story of stories) {
   if(story.disponible===false)continue;
   const steps=(story.pasos||[]).filter(s=>Number.isInteger(s.anio)).toSorted((a,b)=>a.anio-b.anio);
@@ -61,7 +72,7 @@ export function protagonistsAt(people,year,stories=[],events=[],day=null) {
  // Fill a sparse editorial year with named sovereigns already recorded in the
  // Atlas. The card states its government-based reason instead of a story link.
  if(candidates.size<8) {
-  const rulers=people.filter(p=>!candidates.has(p.id)&&vidaEnAnio(p,year)).map(person=>({person,groups:governmentGroupsAt(personaEnDia(person,day),year,{view:'panorama'}).filter(g=>g.kind==='sovereign')}))
+  const rulers=people.filter(p=>!candidates.has(p.id)&&alive(p)).map(person=>({person,groups:governmentGroupsAt(personaEnDia(person,day),year,{view:'panorama'}).filter(g=>g.kind==='sovereign')}))
    .filter(e=>e.groups.length&&/\b(rey|reina|emperador|emperatriz|sult[aá]n|zar|papa)\b/i.test(e.person.titulo||''))
    .sort((a,b)=>b.groups.length-a.groups.length||a.person.nombre.localeCompare(b.person.nombre,'es'));
   for(const {person,groups} of rulers.slice(0,8-candidates.size)){add(person.id,`Gobierno registrado: ${groups.map(g=>g.label).join(' · ')}`);candidates.get(person.id).score=0;}

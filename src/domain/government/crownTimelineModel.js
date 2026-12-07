@@ -2,10 +2,13 @@
 import {etapasCoronas,coronasEn,claveMandato,agruparAccesos} from './crowns.js';
 import {gobiernosDe} from '../genealogy/personAccessors.js';
 import {governmentGroupsAt} from './governmentPresentation.js';
+import {personaEnDia} from '../time/dayModel.js';
 
 const mandate=g=>({key:claveMandato(g),territorio:g.territorio,titulo:g.titulo,condicion:g.condicion,ambito:g.ambito,desde:g.desde,hasta:g.hasta,nota:g.nota});
 const groupsAt=(persona,year)=>governmentGroupsAt(persona,year).map(group=>({key:group.key,label:group.label,note:group.note,source:group.source,mandates:group.mandates.map(mandate)}));
 const situationAt=(persona,year)=>{const {efectivos,nominales}=coronasEn(persona,year);return {effective:efectivos.length,nominales:nominales.map(mandate),grouped:groupsAt(persona,year)};};
+// 7.0.6: in a month of 1789–1815 the Atlas profile shows the governments in force on its last day.
+export const crownSituationOnDay=(persona,year,day)=>situationAt(personaEnDia(persona,day),year);
 
 // 6.3.2: el modelo de la línea de coronas. Sin etapas, o con un solo
 // territorio, no hay línea. `crownTimelineData` es serializable: va en los

@@ -12,6 +12,9 @@ import {EVENTOS_HISTORICOS,HISTORIAS} from '../../data/historias.js';
 import {CRISIS} from '../../content/sucesiones/index.js';
 import {UNIONES_CORONAS} from '../../content/coronas/index.js';
 import {europaEnAnio} from '../../domain/time/europeYear.js';
+import {sucesosEnMes} from '../../domain/time/monthChronology.js';
+import {HISTORICAL_EVENTS} from '../../data/historicalEvents.js';
+import {MonthChronology, monthItemReason} from './EuropeMonthChronology.jsx';
 import {protagonistsAt} from '../../cartography/europePanorama.js';
 import {governmentSummary} from '../../domain/government/governmentPresentation.js';
 import {IMAGENES_PERSONAS} from '../../data/imagenesPersonas.js';
@@ -51,7 +54,10 @@ export default function EuropeYearView({year,month=null,onSelect,onEvent,onYearC
  const result=useMemo(()=>europaEnAnio({personas:PERSONAS,anio:year,eventos:EVENTOS_HISTORICOS,crisis:CRISIS,uniones:UNIONES_CORONAS}),[year]);
  // 7.0.2: in a month, the protagonists' governments are those in force at its end.
  const protagonistDay=month?civilRange(effectiveMonth(year,month))?.last??null:null;
- const protagonists=useMemo(()=>protagonistsAt(PERSONAS,year,HISTORIAS,result.eventos,protagonistDay),[year,result.eventos,protagonistDay]);
+ // 7.0.6: the dated events, births and deaths of the month lead the chronology and the protagonists.
+ const monthKey=month?effectiveMonth(year,month):null;
+ const monthItems=useMemo(()=>monthKey?sucesosEnMes({personas:PERSONAS,eventos:HISTORICAL_EVENTS,month:monthKey}):[],[monthKey]);
+ const protagonists=useMemo(()=>protagonistsAt(PERSONAS,year,HISTORIAS,result.eventos,protagonistDay,monthItems.map(item=>({...item,reason:monthItemReason(item)}))),[year,result.eventos,protagonistDay,monthItems]);
  const categories=[...new Set(result.eventos.map(e=>e.categoria||'otros'))];
  const currentCategory=categories.includes(eventCategory)?eventCategory:'all';
  const events=result.eventos.filter(e=>currentCategory==='all'||e.categoria===currentCategory).toSorted((a,b)=>(a.desde??a.anio)-(b.desde??b.anio)||a.titulo.localeCompare(b.titulo,locale));
@@ -66,7 +72,9 @@ export default function EuropeYearView({year,month=null,onSelect,onEvent,onYearC
    <section className="europe-map" aria-label={`${tr('Mapa político de Europa en','Political map of Europe in')} ${year}`}>
     {validMap?<MapaEuropa panorama locale={locale} anioGlobal={year} fechaMes={shownMonth} onSelectPersona={onSelect}/>:<div className="europe-map-unavailable"><h2>{tr('Mapa disponible de','Map available from')} {MAP_FROM} {tr('a','to')} {MAP_THROUGH}</h2><p>{tr('La cronología y las fichas siguen disponibles para','The chronology and profiles remain available for')} {year}.</p><button type="button" onClick={()=>onYearChange(1500)}>{tr('Ver Europa en 1500','View Europe in 1500')}</button></div>}
    </section>
-   <section className="europe-events" aria-labelledby="europe-events-title"><div className="europe-section-heading"><div><span>{tr('La cronología del año','The year’s chronology')}</span><h2 id="europe-events-title">{tr('Qué ocurre en','What happens in')} {year}</h2></div><b>{result.eventos.length}</b></div>
+   <section className="europe-events" aria-labelledby="europe-events-title"><div className="europe-section-heading"><div><span>{shownMonth?tr('La cronología del mes y del año','The chronology of the month and the year'):tr('La cronología del año','The year’s chronology')}</span><h2 id="europe-events-title">{tr('Qué ocurre en','What happens in')} {shownMonth?formatMonth(shownMonth,locale):year}</h2></div><b>{result.eventos.length+monthItems.length}</b></div>
+    {shownMonth&&<MonthChronology month={shownMonth} items={monthItems} locale={locale} onSelect={onSelect}/>}
+    {shownMonth&&<h3 className="europe-events-year">{tr(`Durante ${year}`,`During ${year}`)}</h3>}
     {categories.length>1&&<div className="europe-filter-pills" role="group" aria-label={tr('Tipo de acontecimiento','Event type')}><button type="button" aria-pressed={currentCategory==='all'} onClick={()=>updateView({eventCategory:'all'})}>{tr('Todos','All')} <b>{result.eventos.length}</b></button>{categories.map(c=><button key={c} type="button" style={{'--event-color':EVENT_CATEGORIES[c]?.[1]||'var(--eade-muted)'}} aria-pressed={currentCategory===c} onClick={()=>updateView({eventCategory:c})}><i aria-hidden="true"/>{term(EVENT_CATEGORIES[c]?.[0]||c)} <b>{result.eventos.filter(e=>(e.categoria||'otros')===c).length}</b></button>)}</div>}
     {!events.length&&<p className="europe-empty">{tr('No hay hitos registrados para este año y categoría. Puedes explorar otro año en la línea temporal.','No milestones are recorded for this year and category. Explore another year on the timeline.')}</p>}
     <ol>{events.map(event=><li key={event.id}><small>{event.desde??event.anio}{event.hasta&&event.hasta!==(event.desde??event.anio)?`–${event.hasta} · ${tr('En curso','Ongoing')}`:''} · {term(EVENT_CATEGORIES[event.categoria]?.[0]||event.categoria)}</small><button type="button" onClick={()=>onEvent(event)}>{term(event.titulo)}</button><p>{note(event.descripcion)}</p>{event.personas?.length>0&&<div className="europe-event-people">{event.personas.map(id=>{const p=PERSONAS.find(p=>p.id===id);return p?<button key={id} onClick={()=>onSelect(id)}>{p.nombre}</button>:null;})}</div>}</li>)}</ol>
@@ -80,7 +88,7 @@ export default function EuropeYearView({year,month=null,onSelect,onEvent,onYearC
    <div className="europe-person-grid">{protagonists.slice(0,peopleLimit).map(({person,reasons,stories})=>{const image=IMAGENES_PERSONAS[person.id];return <article key={person.id}>
     <button className="europe-person-card" onClick={()=>onSelect(person.id)}>
      {image?<img {...responsiveImage(image.archivo,'66px')} alt={en?`Portrait of ${person.nombre}`:(image.alt||`Retrato de ${person.nombre}`)} loading="lazy" style={{objectPosition:image.encuadre}}/>:<span className="europe-person-initial" aria-hidden="true">{person.nombre[0]}</span>}
-     <span><strong>{person.nombre}</strong><small>{governmentSummary(personaEnDia(person,protagonistDay),year).map(term).join(' · ')||term(person.titulo)}</small><span>{en ? englishProtagonistReason(reasons[0], stories) : reasons[0]}</span></span>
+     <span><strong>{person.nombre}</strong><small>{governmentSummary(personaEnDia(person,protagonistDay),year).map(term).join(' · ')||term(person.titulo)}</small><span>{typeof reasons[0]==='object' ? reasons[0][en?'en':'es'] : en ? englishProtagonistReason(reasons[0], stories) : reasons[0]}</span></span>
     </button>
     <div className="europe-person-context">{stories.map(story=><a key={story.id} href={translatedEquivalent(`/es/historia/${slugPublico(story.titulo)}`,locale)}>{en ? englishStoryTitle(story) : story.titulo} →</a>)}{image&&<details><summary>{tr('Imagen y derechos','Image and rights')}</summary><p>{term(image.tipo)} · {image.autor} · {image.fecha}</p><a href={image.fuenteUrl}>{tr('Fuente','Source')}</a> · <a href={image.derechosUrl}>{image.derechos}</a></details>}</div>
    </article>;})}</div>

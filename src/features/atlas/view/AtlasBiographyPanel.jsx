@@ -1,6 +1,8 @@
 import {governmentDateRange, governmentCalendarLabel} from '../../../domain/time/governmentDates.js';
 import {isNamedDynasty} from '../../../data/dynastyNames.js';
 import {governmentSummary} from '../../../domain/government/governmentPresentation.js';
+import {parseMonth} from '../../../domain/time/atlasDate.js';
+import {civilRange, personaEnDia} from '../../../domain/time/dayModel.js';
 import {gobiernosDe, territoriosDe} from '../../../domain/genealogy/personAccessors.js';
 import DocumentationNotes from '../../../components/DocumentationNotes.jsx';
 import {responsiveImage} from '../../../utils/responsiveImage.js';
@@ -70,7 +72,10 @@ function VenetianOfficeSequence({ persona, onSelect, locale='es' }) {
 
 // Inspector biográfico de la persona seleccionada.
 export default function AtlasBiographyPanel({vm, bioMobileOpen, bioScrollRef, bioSection, personaAnteriorId, personaSiguienteId, scrollToBioSection, setBioMobileOpen, updateBioSectionOnScroll}) {
-  const {actualizarAnioDesdeRango, alternarFavorito, alternarSeccionBio, anioGlobal, bioSectionsOpen, cerrarSeleccion, favoritosSet, historiaActiva, hovered, iniciarHistoria, locale, navegarHistorialPersona, personHistory, personaBio, seleccion, seleccionarPersonaPorId, setCompareMenuOpen, setFocoAlcance, setFocoId, setInfoProyecto, setMode} = vm;
+  const {actualizarAnioDesdeRango, alternarFavorito, alternarSeccionBio, anioGlobal, bioSectionsOpen, cerrarSeleccion, fechaMes, favoritosSet, historiaActiva, hovered, iniciarHistoria, locale, navegarHistorialPersona, personHistory, personaBio, seleccion, seleccionarPersonaPorId, setCompareMenuOpen, setFocoAlcance, setFocoId, setInfoProyecto, setMode} = vm;
+  // 7.0.6: with a month of 1789–1815 chosen, the profile answers by its last day.
+  const mesFicha = parseMonth(fechaMes) && Number(fechaMes.slice(0, 4)) === anioGlobal ? fechaMes : null;
+  const diaFicha = mesFicha ? civilRange(mesFicha)?.last ?? null : null;
   const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value;
   const portrait=personaBio ? (en ? localizedPortrait(personaBio.id,IMAGENES_PERSONAS[personaBio.id],ENGLISH_PROFILE_PORTRAITS) : IMAGENES_PERSONAS[personaBio.id]) : null;
   const biographySummary=personaBio ? (en ? englishProfileFor(personaBio.id)?.summary || resumenCortoPersona(personaBio) : resumenCortoPersona(personaBio)) : '';
@@ -231,7 +236,7 @@ export default function AtlasBiographyPanel({vm, bioMobileOpen, bioScrollRef, bi
                   <section id="bio-section-coronas" data-bio-section="coronas" className="bio-scroll-section" aria-labelledby="bio-heading-coronas" tabIndex={-1}>
                     <h4 id="bio-heading-coronas" className="bio-section-heading">{tr('Coronas','Crowns')}</h4>
                   <VenetianOfficeSequence persona={personaBio} onSelect={seleccionarPersonaPorId} locale={locale}/>
-                  <React.Suspense fallback={null}><AtlasCrowns key={personaBio.id} persona={personaBio} anio={anioGlobal} onYearChange={actualizarAnioDesdeRango} locale={locale}/></React.Suspense>
+                  <React.Suspense fallback={null}><AtlasCrowns key={personaBio.id} persona={personaBio} anio={anioGlobal} dia={diaFicha} mes={mesFicha} onYearChange={actualizarAnioDesdeRango} locale={locale}/></React.Suspense>
                   <BioSection
                     title={tr('Datos y reinados','Data and reigns')}
                     open={bioSectionsOpen.datos}
@@ -239,7 +244,7 @@ export default function AtlasBiographyPanel({vm, bioMobileOpen, bioScrollRef, bi
                   >
                     <dl>
                       <dt>ID</dt><dd><code className="bio-id">{personaBio.id}</code></dd>
-                      <dt>{tr('Territorio(s)','Territory or territories')}</dt><dd>{(governmentSummary(personaBio, anioGlobal).length ? governmentSummary(personaBio, anioGlobal) : territoriosDe(personaBio)).map(term).join(", ") || tr('No indicado','Not specified')}</dd>
+                      <dt>{tr('Territorio(s)','Territory or territories')}</dt><dd>{(governmentSummary(personaEnDia(personaBio, diaFicha), anioGlobal).length ? governmentSummary(personaEnDia(personaBio, diaFicha), anioGlobal) : territoriosDe(personaBio)).map(term).join(", ") || tr('No indicado','Not specified')}</dd>
                       {sobrenombreDePersona(personaBio) && <><dt>{tr('Sobrenombre','Nickname')}</dt><dd>{sobrenombreDePersona(personaBio)}</dd></>}
                       {!!personaBio.aliases?.length && <><dt>{tr('Otros nombres','Other names')}</dt><dd>{personaBio.aliases.join(", ")}</dd></>}
                       <dt>{tr('Título','Title')}</dt><dd>{term(personaBio.titulo)}</dd>
