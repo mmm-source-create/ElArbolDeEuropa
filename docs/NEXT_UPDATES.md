@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[7.1.0](releases/7.1.0.md) añade «Hoy en la Historia» a la portada, en español y en inglés: 909 efemérides de 320 días del año, con enlace a su ficha, su calendario y su fuente, y un selector de día. Siguiente: más fechas al día (los 46 días sin ninguna) y los traspasos y límites de 1789–1815 que siguen solo con año.
+
 [7.0.7](releases/7.0.7.md) fecha cuatro traspasos que solo tenían año: Ulm pasa a Wurtemberg con el tratado de París del 18 de mayo de 1810, la Vieja Finlandia se une al resto del país por el manifiesto del 23 de diciembre de 1811, Danzig vuelve a Prusia el 19 de febrero de 1814 y los británicos ocupan Corfú el 26 de junio de 1814. Quedan 17 traspasos solo con año, 5 de ellos entregas de Presburgo y del tratado de Viena de 1809 sin día. Añade 14 batallas de 1792–1813 a la cronología mensual: 60 sucesos en 53 meses. Los 10 límites de gobierno solo anuales siguen sin fuente con día y calendario (Imericia, Cléveris, Curlandia, Kartli-Kajetia). Siguiente: los traspasos y límites que quedan, y más sucesos fechados.
 
 [7.0.6](releases/7.0.6.md) lleva el mes a la cronología, los protagonistas y la ficha del Atlas: «En este mes» reúne los acontecimientos, nacimientos y muertes fechados del mes, los protagonistas son los vivos al final del mes y empiezan por los de esos sucesos, y la ficha muestra los gobiernos del último día del mes. Añade 20 sucesos de 1789–1815 con día y fuente (de Varennes y Valmy a Leipzig y Waterloo). Siguiente: fechar los 21 traspasos y 10 límites que siguen solo con año, y más sucesos fechados de 1789–1815 para los meses que aún no tienen ninguno.
@@ -35,6 +37,8 @@
 [6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy.
 
 [6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
+
+Release 7.1.0 adds “Today in History” to the home page, in Spanish and English: 909 anniversaries on 320 days of the year, each linking to its profile with its calendar and source, and a day picker. Next: more dates to the day (the 46 days with none) and the 1789–1815 transfers and bounds still year-only.
 
 Release 7.0.7 dates four transfers that had only their year: Ulm passes to Württemberg with the Treaty of Paris of 18 May 1810, Old Finland joins the rest of the country by the manifesto of 23 December 1811, Danzig returns to Prussia on 19 February 1814 and the British occupy Corfu on 26 June 1814. 17 transfers remain year-only, 5 of them Pressburg and 1809 Vienna handovers without a day. It adds 14 battles of 1792–1813 to the monthly chronology: 60 events in 53 months. The 10 year-only government bounds still lack a source with day and calendar (Imereti, Cleves, Courland, Kartli-Kakheti). Next: the remaining transfers and bounds, and more dated events.
 
@@ -185,7 +189,7 @@ passage. Translation and documentation of existing records pause meanwhile.
 
 ### Hoy en la Historia / Today in History
 
-**Pendiente de implementación.** Módulo bilingüe en la portada con una selección
+**Publicado en la 7.1.0** (ver `docs/releases/7.1.0.md`). Propuesta original: módulo bilingüe en la portada con una selección
 de acontecimientos, nacimientos y muertes que coincidan con el día y el mes.
 Cada entrada enlazará a su ficha o al capítulo correspondiente, con año y
 referencia documental. Se prevén tres o cuatro entradas y un selector de fecha.
@@ -198,7 +202,7 @@ que una boda aparezca repetida por sus dos cónyuges. La selección se generará
 como datos ligeros; las páginas independientes por día quedan para una fase
 con contenido suficiente.
 
-**Planned, not implemented.** A bilingual home-page feature with three or four
+**Released in 7.1.0.** Original proposal: a bilingual home-page feature with three or four
 anniversaries of events, births and deaths, plus a date selector. Each entry
 will include the year and documentary reference and link to the relevant
 record or story chapter. Exact event dates must be checked before inclusion;

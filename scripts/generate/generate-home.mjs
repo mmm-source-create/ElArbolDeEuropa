@@ -111,3 +111,13 @@ await writeJson('src/generated/home.json', home);
 await writeJson('public/catalogos/home.json', home);
 await writeJson('public/english-meta/home.json', englishHome);
 console.log(`Portada: ${HOME_YEARS.length} años con gobernantes (${rulers.length} en ${HOME_YEAR}), ${dynasties.length} casas, ${home.historiasCarrusel.length} historias y ${pool.length} personas para la recomendación diaria.`);
+
+// 7.1.0 · «Hoy en la Historia»: one light file per month with the anniversaries of each day, read in the
+// browser for the chosen day (public/catalogos/efemerides/MM.json).
+const {HISTORICAL_EVENTS} = await import('../../src/data/historicalEvents.js');
+const {onThisDayDays, monthOfDays} = await import('../../src/domain/time/onThisDay.js');
+const days = onThisDayDays({personas: PERSONAS, eventos: HISTORICAL_EVENTS, territory: name => enTerritory[name] || name,
+  person: id => esById.has(id) && enById.has(id) ? {es: {nombre: esById.get(id).nombre, path: `/es/persona/${esById.get(id).slug}`}, en: {nombre: enById.get(id).nombre, path: enById.get(id).path}} : null});
+await fs.mkdir('public/catalogos/efemerides', {recursive: true});
+for (let month = 1; month <= 12; month++) await writeJson(`public/catalogos/efemerides/${String(month).padStart(2, '0')}.json`, monthOfDays(days, month));
+console.log(`Hoy en la Historia: ${Object.values(days).flat().length} efemérides en ${Object.keys(days).length} días.`);
