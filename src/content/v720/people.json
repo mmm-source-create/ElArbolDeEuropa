@@ -1,0 +1,250 @@
+{
+ "THOMASHOBBES": {
+  "name": "Thomas Hobbes",
+  "role": "Philosopher",
+  "aliases": [
+   "Hobbes"
+  ],
+  "resumen": "Filósofo inglés. En el «Leviatán» (1651) fundó la obediencia política en un pacto: para escapar de una guerra de todos contra todos, los hombres entregan su poder a un soberano absoluto.",
+  "summary": "English philosopher. In Leviathan (1651) he grounded political obedience in a covenant: to escape a war of all against all, people hand their power to an absolute sovereign.",
+  "refs": [
+   {
+    "titulo": "Encyclopaedia Britannica · Thomas Hobbes",
+    "url": "https://www.britannica.com/biography/Thomas-Hobbes"
+   },
+   {
+    "titulo": "MacTutor History of Mathematics · Hobbes, Thomas (Dictionary of National Biography)",
+    "url": "https://mathshistory.st-andrews.ac.uk/DNB/Hobbes.html"
+   },
+   {
+    "titulo": "Stanford Encyclopedia of Philosophy · Hobbes’s Moral and Political Philosophy",
+    "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+   }
+  ],
+  "parts": [
+   [
+    "Malmesbury, Oxford y los Cavendish",
+    "Malmesbury, Oxford and the Cavendishes",
+    "Nació en Westport, junto a Malmesbury (Wiltshire), el 5 de abril de 1588 según el calendario juliano. Su padre era cura de Brokenborough. Estudió en Magdalen Hall, en Oxford, y se graduó en febrero de 1608. Ese mismo año entró al servicio de los Cavendish como preceptor del joven William Cavendish, futuro segundo conde de Devonshire, con quien viajó a Venecia y Roma en 1614–1615.",
+    "He was born at Westport, near Malmesbury (Wiltshire), on 5 April 1588 in the Julian calendar. His father was curate of Brokenborough. He studied at Magdalen Hall, Oxford, and graduated in February 1608. That same year he entered the service of the Cavendish family as tutor to the young William Cavendish, later second Earl of Devonshire, with whom he travelled to Venice and Rome in 1614–1615."
+   ],
+   [
+    "Euclides y el exilio en París",
+    "Euclid and exile in Paris",
+    "En un segundo viaje al continente, en 1629–1630, leyó los «Elementos» de Euclides y le impresionó su método de razonamiento. En un tercero, entre 1634 y 1636, recorrió Francia e Italia. En mayo de 1640 terminó «Los elementos de la ley» y en noviembre, cuando el Parlamento discutía las ideas de quienes defendían el poder del rey, se marchó a París. Allí se imprimió «De cive» en 1642, y en 1646 dio clases de matemáticas al príncipe de Gales, el futuro Carlos II.",
+    "On a second journey to the Continent, in 1629–1630, he read Euclid’s Elements and was struck by its method of reasoning. On a third, between 1634 and 1636, he travelled through France and Italy. In May 1640 he finished The Elements of Law and in November, as Parliament debated the views of those who defended the king’s power, he left for Paris. There De cive was printed in 1642, and in 1646 he taught mathematics to the Prince of Wales, the future Charles II."
+   ],
+   [
+    "El Leviatán",
+    "Leviathan",
+    "El «Leviatán» apareció en Londres en abril de 1651. Sostiene que sin un poder común la vida humana sería una guerra de todos contra todos, y que el miedo a la muerte lleva a los hombres a pactar la entrega de su derecho a un soberano. En diciembre de ese año volvió a Inglaterra. Tras la Restauración, Carlos II le concedió una pensión. En la vejez escribió «Behemoth», una historia de la guerra civil, y tradujo la «Ilíada» y la «Odisea». Murió en Hardwick Hall (Derbyshire) el 4 de diciembre de 1679 y fue enterrado en Ault Hucknall.",
+    "Leviathan appeared in London in April 1651. It argues that without a common power human life would be a war of all against all, and that the fear of death leads people to covenant to hand their right to a sovereign. In December of that year he returned to England. After the Restoration Charles II granted him a pension. In old age he wrote Behemoth, a history of the civil war, and translated the Iliad and the Odyssey. He died at Hardwick Hall (Derbyshire) on 4 December 1679 and was buried at Ault Hucknall."
+   ]
+  ]
+ },
+ "JOHNLOCKE": {
+  "name": "John Locke",
+  "role": "Philosopher and physician",
+  "aliases": [
+   "Locke"
+  ],
+  "resumen": "Filósofo y médico inglés. Su «Ensayo sobre el entendimiento humano» (1690) hizo de la experiencia el origen de las ideas, y sus «Dos tratados sobre el gobierno civil» defendieron un gobierno limitado por el consentimiento de los gobernados.",
+  "summary": "English philosopher and physician. His Essay Concerning Human Understanding (1690) made experience the source of ideas, and his Two Treatises of Government defended a government limited by the consent of the governed.",
+  "refs": [
+   {
+    "titulo": "Encyclopaedia Britannica · John Locke",
+    "url": "https://www.britannica.com/biography/John-Locke"
+   },
+   {
+    "titulo": "Encyclopaedia Britannica · John Locke · Summary",
+    "url": "https://www.britannica.com/summary/John-Locke"
+   },
+   {
+    "titulo": "Stanford Encyclopedia of Philosophy · John Locke",
+    "url": "https://plato.stanford.edu/entries/locke/"
+   }
+  ],
+  "parts": [
+   [
+    "Westminster y Oxford",
+    "Westminster and Oxford",
+    "Nació en Wrington (Somerset) el 29 de agosto de 1632 según el calendario juliano. En 1647 entró en la escuela de Westminster, en Londres, y en otoño de 1652, con veinte años, en Christ Church, el mayor colegio de Oxford. Allí enseñó y estudió medicina, con la idea de ejercer como médico.",
+    "He was born at Wrington (Somerset) on 29 August 1632 in the Julian calendar. In 1647 he entered Westminster School, in London, and in the autumn of 1652, aged twenty, Christ Church, the largest college in Oxford. There he taught and studied medicine, intending to practise as a physician."
+   ],
+   [
+    "Al servicio de Shaftesbury",
+    "In Shaftesbury’s service",
+    "En 1667 se trasladó a Londres como médico, secretario y consejero de lord Ashley, después primer conde de Shaftesbury. Cuando Shaftesbury cayó en desgracia huyó a Holanda, en noviembre de 1682, y murió allí en enero de 1683. Ese mismo año Locke se exilió también en las Provincias Unidas, donde apoyó al futuro Guillermo III.",
+    "In 1667 he moved to London as physician, secretary and adviser to Lord Ashley, later first Earl of Shaftesbury. When Shaftesbury fell from power he fled to Holland, in November 1682, and died there in January 1683. That same year Locke too went into exile in the United Provinces, where he supported the future William III."
+   ],
+   [
+    "Tras la Revolución Gloriosa",
+    "After the Glorious Revolution",
+    "Volvió a Inglaterra en febrero de 1689, tras la caída de Jacobo II. Publicó entonces el «Ensayo sobre el entendimiento humano» y, de forma anónima, los «Dos tratados sobre el gobierno civil» y la «Carta sobre la tolerancia». Desde 1696 hasta 1700 fue el miembro más influyente de la Junta de Comercio. Pasó sus últimos años en Oates (Essex), en casa de sir Francis Masham y de su esposa Damaris Cudworth, donde murió el 28 de octubre de 1704.",
+    "He returned to England in February 1689, after the fall of James II. He then published the Essay Concerning Human Understanding and, anonymously, the Two Treatises of Government and the Letter Concerning Toleration. From 1696 to 1700 he was the most influential member of the Board of Trade. He spent his last years at Oates (Essex), in the house of Sir Francis Masham and his wife Damaris Cudworth, where he died on 28 October 1704."
+   ]
+  ]
+ },
+ "DAVIDHUME": {
+  "name": "David Hume",
+  "role": "Philosopher and historian",
+  "aliases": [
+   "Hume"
+  ],
+  "resumen": "Filósofo, historiador y ensayista escocés. Su «Tratado de la naturaleza humana» y sus «Investigaciones» llevaron el empirismo a un escepticismo sobre la causalidad y la religión; su «Historia de Inglaterra» le dio fama en vida.",
+  "summary": "Scottish philosopher, historian and essayist. His Treatise of Human Nature and his Enquiries carried empiricism to a scepticism about causation and religion; his History of England made him famous in his lifetime.",
+  "refs": [
+   {
+    "titulo": "Encyclopaedia Britannica · David Hume",
+    "url": "https://www.britannica.com/biography/David-Hume"
+   },
+   {
+    "titulo": "Stanford Encyclopedia of Philosophy · David Hume",
+    "url": "https://plato.stanford.edu/entries/hume/"
+   }
+  ],
+  "parts": [
+   [
+    "Edimburgo y La Flèche",
+    "Edinburgh and La Flèche",
+    "Nació en Edimburgo el 26 de abril de 1711 según el calendario juliano, que regía entonces en Escocia (el 7 de mayo del gregoriano), y se crio en Ninewells, la finca familiar junto al río Whitadder. Con menos de doce años siguió a su hermano a la Universidad de Edimburgo. Años después se instaló en La Flèche, en Anjou, donde escribió el «Tratado de la naturaleza humana», publicado en 1739 y 1740.",
+    "He was born in Edinburgh on 26 April 1711 in the Julian calendar, then in use in Scotland (7 May in the Gregorian), and grew up at Ninewells, the family estate on the Whitadder. Not yet twelve, he followed his brother to Edinburgh University. Years later he settled at La Flèche, in Anjou, where he wrote A Treatise of Human Nature, published in 1739 and 1740."
+   ],
+   [
+    "Ensayos e historia",
+    "Essays and history",
+    "El «Tratado» tuvo poco eco: según Hume, «nació muerto de la imprenta». Los «Ensayos morales y políticos» (1741–1742) tuvieron más éxito. Aspiró sin éxito a la cátedra de ética de Edimburgo en 1745 y, seis años después, a la de lógica de Glasgow. En 1751 publicó la «Investigación sobre los principios de la moral». Como bibliotecario de la Facultad de Abogados de Edimburgo escribió la «Historia de Inglaterra», publicada en seis volúmenes entre 1754 y 1762.",
+    "The Treatise drew little notice: in Hume’s words, it “fell dead-born from the press”. The Essays, Moral and Political (1741–1742) were more successful. He sought in vain the chair of ethics at Edinburgh in 1745 and, six years later, the chair of logic at Glasgow. In 1751 he published An Enquiry concerning the Principles of Morals. As librarian of the Edinburgh Faculty of Advocates he wrote The History of England, published in six volumes between 1754 and 1762."
+   ],
+   [
+    "París, Rousseau y los «Diálogos»",
+    "Paris, Rousseau and the Dialogues",
+    "En 1763 se fue a París como secretario de lord Hertford, embajador en Francia. En 1766 volvió a Inglaterra con Jean-Jacques Rousseau, que huía de la persecución en Suiza. Fue subsecretario de Estado en Londres en 1767–1768 y regresó después a Edimburgo, donde murió el 25 de agosto de 1776. Dejó dispuesta la publicación póstuma de su obra más polémica, los «Diálogos sobre la religión natural», que aparecieron en 1779.",
+    "In 1763 he went to Paris as secretary to Lord Hertford, ambassador to France. In 1766 he returned to England with Jean-Jacques Rousseau, who was fleeing persecution in Switzerland. He was an Under-Secretary of State in London in 1767–1768 and then went back to Edinburgh, where he died on 25 August 1776. He arranged the posthumous publication of his most controversial work, the Dialogues concerning Natural Religion, which appeared in 1779."
+   ]
+  ]
+ },
+ "ADAMSMITH": {
+  "name": "Adam Smith",
+  "role": "Moral philosopher and economist",
+  "aliases": [],
+  "resumen": "Filósofo moral y economista escocés. Tras la «Teoría de los sentimientos morales» (1759) publicó en 1776 «La riqueza de las naciones», el primer sistema completo de economía política.",
+  "summary": "Scottish moral philosopher and economist. After The Theory of Moral Sentiments (1759) he published The Wealth of Nations in 1776, the first comprehensive system of political economy.",
+  "refs": [
+   {
+    "titulo": "Encyclopaedia Britannica · Adam Smith",
+    "url": "https://www.britannica.com/biography/Adam-Smith"
+   },
+   {
+    "titulo": "Encyclopaedia Britannica · Adam Smith · Summary",
+    "url": "https://www.britannica.com/summary/Adam-Smith"
+   },
+   {
+    "titulo": "University of Glasgow · Adam Smith 300 · Biography",
+    "url": "https://www.gla.ac.uk/explore/adamsmith300/explorelearn/life/biography/"
+   }
+  ],
+  "parts": [
+   [
+    "Kirkcaldy, Glasgow y Oxford",
+    "Kirkcaldy, Glasgow and Oxford",
+    "Fue bautizado en Kirkcaldy (Fife) el 5 de junio de 1723; su padre, funcionario de aduanas del mismo nombre, había muerto poco antes de su nacimiento. En 1737, con catorce años, entró en la Universidad de Glasgow. Después ganó una beca para el Balliol College de Oxford, donde pasó seis años sin que la enseñanza le impresionara.",
+    "He was baptised at Kirkcaldy (Fife) on 5 June 1723; his father, a customs officer of the same name, had died shortly before his birth. In 1737, aged fourteen, he entered the University of Glasgow. He then won a scholarship to Balliol College, Oxford, where he spent six years without being impressed by the teaching."
+   ],
+   [
+    "Profesor en Glasgow",
+    "Professor at Glasgow",
+    "Animado por lord Kames, dio desde 1748 unas lecciones públicas en Edimburgo que le valieron en 1751 una cátedra en Glasgow. En 1759 publicó la «Teoría de los sentimientos morales». Entre 1763 y 1766 fue preceptor del joven duque de Buccleuch, con quien viajó a Francia y trató en París a los fisiócratas.",
+    "Encouraged by Lord Kames, from 1748 he gave public lectures in Edinburgh that won him a chair at Glasgow in 1751. In 1759 he published The Theory of Moral Sentiments. Between 1763 and 1766 he was tutor to the young Duke of Buccleuch, with whom he travelled to France, meeting the Physiocrats in Paris."
+   ],
+   [
+    "La riqueza de las naciones",
+    "The Wealth of Nations",
+    "En 1776, tras nueve años de trabajo, publicó «Una investigación sobre la naturaleza y causas de la riqueza de las naciones». En 1777 fue nombrado comisario de aduanas de Escocia y se instaló en Edimburgo, en Panmure House. En 1787 fue rector de la Universidad de Glasgow. Murió en Edimburgo el 17 de julio de 1790 y fue enterrado en el cementerio de Canongate.",
+    "In 1776, after nine years of work, he published An Inquiry into the Nature and Causes of the Wealth of Nations. In 1777 he was appointed a commissioner of customs for Scotland and settled in Edinburgh, at Panmure House. In 1787 he was rector of the University of Glasgow. He died in Edinburgh on 17 July 1790 and was buried in the Canongate churchyard."
+   ]
+  ]
+ },
+ "EDMUNDBURKE": {
+  "name": "Edmund Burke",
+  "role": "Statesman and political philosopher",
+  "aliases": [
+   "Burke"
+  ],
+  "resumen": "Político y pensador irlandés, diputado whig en la Cámara de los Comunes. Defendió la conciliación con las colonias americanas, impulsó el proceso contra Warren Hastings y en las «Reflexiones sobre la Revolución en Francia» (1790) defendió el conservadurismo frente al jacobinismo.",
+  "summary": "Irish statesman and thinker, a Whig member of the House of Commons. He argued for conciliation with the American colonies, drove the impeachment of Warren Hastings and, in his Reflections on the Revolution in France (1790), championed conservatism against Jacobinism.",
+  "refs": [
+   {
+    "titulo": "Encyclopaedia Britannica · Edmund Burke",
+    "url": "https://www.britannica.com/biography/Edmund-Burke-British-philosopher-and-statesman"
+   },
+   {
+    "titulo": "Encyclopaedia Britannica · Edmund Burke · Summary",
+    "url": "https://www.britannica.com/summary/Edmund-Burke-British-philosopher-and-statesman"
+   },
+   {
+    "titulo": "Online Library of Liberty · Burke: A Biographical Note",
+    "url": "https://oll.libertyfund.org/pages/burke-a-biographical-note"
+   }
+  ],
+  "parts": [
+   [
+    "Dublín y Londres",
+    "Dublin and London",
+    "Nació en Dublín en enero de 1729, probablemente el día 1 según el calendario juliano (el 12 del gregoriano), hijo de madre católica y de un padre que se había adherido a la Iglesia establecida. En 1744 entró en el Trinity College de Dublín y en 1750 se trasladó a Londres para estudiar derecho en el Middle Temple, que pronto dejó. Publicó «Vindicación de la sociedad natural» (1756) y la «Indagación filosófica sobre el origen de nuestras ideas de lo sublime y de lo bello» (1757), se casó en 1757 con Jane Nugent y dirigió el «Annual Register».",
+    "He was born in Dublin in January 1729, probably on the 1st in the Julian calendar (the 12th in the Gregorian), to a Catholic mother and a father who had conformed to the Established Church. In 1744 he entered Trinity College Dublin and in 1750 moved to London to study law at the Middle Temple, which he soon gave up. He published A Vindication of Natural Society (1756) and A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful (1757), married Jane Nugent in 1757 and edited the Annual Register."
+   ],
+   [
+    "En los Comunes",
+    "In the Commons",
+    "En 1765 fue secretario privado del marqués de Rockingham y entró en la Cámara de los Comunes por Wendover. Escribió el ideario de su partido en «Pensamientos sobre la causa del descontento actual» y pronunció sus grandes discursos sobre los impuestos americanos y la conciliación con las colonias. Fue diputado por Bristol de 1774 a 1780 y pagador general de las fuerzas armadas. Promovió la acusación contra Warren Hastings por su gobierno en la India; el proceso ante los Lores empezó en 1788 y terminó con la absolución en 1795.",
+    "In 1765 he became private secretary to the Marquess of Rockingham and entered the House of Commons for Wendover. He set out his party’s creed in Thoughts on the Cause of the Present Discontents and gave his great speeches on American taxation and conciliation with the colonies. He sat for Bristol from 1774 to 1780 and served as Paymaster of the Forces. He led the impeachment of Warren Hastings for his government of India; the trial before the Lords began in 1788 and ended in acquittal in 1795."
+   ],
+   [
+    "Contra la Revolución francesa",
+    "Against the French Revolution",
+    "En las «Reflexiones sobre la Revolución en Francia» (1790) defendió las instituciones heredadas frente a los principios abstractos de los revolucionarios. La ruptura con Charles James Fox en 1791 lo dejó sin partido. Se retiró del Parlamento en 1794, el año en que murieron su hermano Richard y su hijo, también llamado Richard. Sus últimos escritos, las «Cartas sobre una paz regicida», atacaron la paz con la Francia revolucionaria. Murió en Beaconsfield (Buckinghamshire) el 9 de julio de 1797.",
+    "In his Reflections on the Revolution in France (1790) he defended inherited institutions against the abstract principles of the revolutionaries. His break with Charles James Fox in 1791 left him without a party. He retired from Parliament in 1794, the year in which his brother Richard and his son, also Richard, died. His last writings, the Letters on a Regicide Peace, attacked peace with revolutionary France. He died at Beaconsfield (Buckinghamshire) on 9 July 1797."
+   ]
+  ]
+ },
+ "IMMANUELKANT": {
+  "name": "Immanuel Kant",
+  "role": "Philosopher",
+  "aliases": [
+   "Kant"
+  ],
+  "resumen": "Filósofo prusiano de Königsberg, figura central de la Ilustración. En la «Crítica de la razón pura» (1781) y en las dos críticas siguientes examinó los límites del conocimiento y fundó la moral en la autonomía de la razón.",
+  "summary": "Prussian philosopher of Königsberg and a central figure of the Enlightenment. In the Critique of Pure Reason (1781) and the two critiques that followed he examined the limits of knowledge and grounded morality in the autonomy of reason.",
+  "refs": [
+   {
+    "titulo": "Encyclopaedia Britannica · Immanuel Kant",
+    "url": "https://www.britannica.com/biography/Immanuel-Kant"
+   },
+   {
+    "titulo": "Stanford Encyclopedia of Philosophy · Immanuel Kant",
+    "url": "https://plato.stanford.edu/entries/kant/"
+   }
+  ],
+  "parts": [
+   [
+    "Königsberg",
+    "Königsberg",
+    "Nació en Königsberg, en Prusia, el 22 de abril de 1724, en una familia de artesanos modestos; su padre era maestro guarnicionero. De los ocho a los quince años estudió en el Collegium Fridericianum, una escuela pietista, y después en la universidad de la ciudad, la Albertina. Al terminar pasó seis años como preceptor de niños fuera de Königsberg.",
+    "He was born at Königsberg, in Prussia, on 22 April 1724, into an artisan family of modest means; his father was a master harness maker. From the age of eight to fifteen he attended the Collegium Fridericianum, a Pietist school, and then the city’s university, the Albertina. Afterwards he spent six years as a private tutor to children outside Königsberg."
+   ],
+   [
+    "Profesor en la Albertina",
+    "Professor at the Albertina",
+    "Volvió a Königsberg en 1754 y desde el año siguiente enseñó en la Albertina como profesor sin sueldo. En 1770, a los cuarenta y seis años, obtuvo la cátedra de lógica y metafísica, que inauguró con su disertación sobre la forma y los principios del mundo sensible y del inteligible. Después pasó más de una década sin publicar nada importante.",
+    "He returned to Königsberg in 1754 and from the following year taught at the Albertina as an unsalaried lecturer. In 1770, aged forty-six, he was appointed to the chair of logic and metaphysics, which he inaugurated with his dissertation on the form and principles of the sensible and intelligible world. He then published nothing of significance for more than a decade."
+   ],
+   [
+    "Las tres críticas",
+    "The three Critiques",
+    "La «Crítica de la razón pura» (1781, con una segunda edición en 1787) abrió su filosofía crítica. Le siguieron la «Fundamentación de la metafísica de las costumbres» (1785), la «Crítica de la razón práctica» (1788) y la «Crítica del juicio» (1790). «La religión dentro de los límites de la mera razón» (1793) le valió una censura del rey de Prusia. Murió en Königsberg el 12 de febrero de 1804, poco antes de cumplir ochenta años.",
+    "The Critique of Pure Reason (1781, with a second edition in 1787) opened his critical philosophy. It was followed by the Groundwork of the Metaphysics of Morals (1785), the Critique of Practical Reason (1788) and the Critique of the Power of Judgment (1790). Religion within the Boundaries of Mere Reason (1793) drew a censure from the King of Prussia. He died at Königsberg on 12 February 1804, shortly before his eightieth birthday."
+   ]
+  ]
+ }
+}
