@@ -48,7 +48,7 @@ test('645: Ivrea-Chalon and Molina are houses of their own inside the Ivrea grou
  // 6.4.6: «Ivrea» returns as the trunk house; its page replaces the 5.34 redirect.
 });
 test('645: 79 day-precision records with explicit calendars extend the registry',()=>{
- assert.equal(KEY_EVENTS_645.length,79);assert.equal(HISTORICAL_EVENTS.filter(e=>e.seleccion!=='6.4.6').length,293);assert.deepEqual(auditHistoricalDates(),[]);
+ assert.equal(KEY_EVENTS_645.length,79);assert.equal(HISTORICAL_EVENTS.filter(e=>!['6.4.6','7.0.6'].includes(e.seleccion)).length,293);assert.deepEqual(auditHistoricalDates(),[]);
  assert(KEY_EVENTS_645.every(e=>e.inicio.precision==='dia'&&e.fuentes.every(s=>s.locator&&s.locatorEn)));
  const count=t=>KEY_EVENTS_645.filter(e=>e.tipo===t).length;
  assert.equal(count('nacimiento'),32);assert.equal(count('fallecimiento'),32);assert(count('matrimonio')>=3&&count('coronacion')>=2&&count('batalla')>=5&&count('tratado')>=4);

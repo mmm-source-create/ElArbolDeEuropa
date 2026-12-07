@@ -141,3 +141,12 @@
 
 .europe-person-context details a{color:var(--eade-wine);text-underline-offset:3px;overflow-wrap:anywhere}
 .europe-person-context details a:hover{color:var(--eade-wine-dark)}
+/* 7.0.6 · «En este mes» above the year's chronology. */
+.europe-month-chronology{margin-top:14px;padding:12px 14px;background:var(--eade-paper);border:1px solid var(--eade-border);border-radius:var(--r-sm, 8px)}
+.europe-month-chronology>h3,.europe-events-year{margin:0;font:600 var(--fs-md, 13px)/1.3 var(--eade-serif);color:var(--eade-ink)}
+.europe-month-chronology>h3>small{margin-left:6px;font:var(--fs-2xs, 10px) var(--eade-sans);color:var(--eade-muted)}
+.europe-events .europe-month-chronology ol{margin-top:8px}
+.europe-events .europe-month-chronology li{padding:10px 0}
+.europe-events li>p.europe-month-chronology-title{margin:3px 0;font:600 var(--fs-md, 13px)/1.35 var(--eade-serif);color:var(--eade-ink)}
+.europe-month-chronology li>a{display:block;margin-top:4px;color:var(--eade-wine);font-size:var(--fs-xs, 11px)}
+.europe-events-year{margin-top:18px}

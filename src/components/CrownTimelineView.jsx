@@ -4,6 +4,7 @@
 import {useState} from 'react';
 import './crowns.css';
 import {profileLabel,profileNote,profileEntityPath} from '../features/english/profilePresentation.js';
+import {formatMonth} from '../domain/time/atlasDate.js';
 
 // Datos serializados en la ficha: solo se puede elegir el comienzo de una etapa.
 export function staticCrownModel(data) {
@@ -14,7 +15,7 @@ export function staticCrownModel(data) {
  return {...data,at:year=>{const stage=data.stages.find(item=>item.desde===year);return stage?situation(stage):empty;}};
 }
 
-export default function CrownTimelineView({persona,model,fuentes=[],anio,onYearChange,compact=false,locale='es'}) {
+export default function CrownTimelineView({persona,model,fuentes=[],anio,mes=null,onYearChange,compact=false,locale='es'}) {
  const en=locale==='en',label=(es,english)=>en?english:es;
  const term=text=>profileLabel(persona,text),note=text=>profileNote(persona,text);
  const [elegido,setElegido]=useState(null);
@@ -29,7 +30,7 @@ export default function CrownTimelineView({persona,model,fuentes=[],anio,onYearC
    {!stages.some(e=>e.desde<=year&&year<=e.hasta)&&<option value={-1}>{year} · {label('Sin gobiernos registrados','No recorded governments')}</option>}
    {stages.map((e,i)=><option key={e.desde} value={i}>{e.desde}–{e.hasta} · {e.entities} {label('entidades con gobierno',e.entities===1?'governed entity':'governed entities')}</option>)}
   </select></label>
-  <h3>{label('Gobiernos en','Governments in')} {year}</h3>
+  <h3>{mes&&Number(mes.slice(0,4))===year?label(`Gobiernos al final de ${formatMonth(mes,'es')}`,`Governments at the end of ${formatMonth(mes,'en')}`):`${label('Gobiernos en','Governments in')} ${year}`}</h3>
   {!effective?<p>{label('No hay gobierno efectivo registrado para este año.','No effective government is recorded for this year.')}</p>:<ul className="crown-mandates">{grouped.map(group=><li key={group.key}><strong>{term(group.label)}</strong><span>{group.mandates.length===1?term(group.mandates[0].titulo):label(`${group.mandates.length} títulos y mandatos`,`${group.mandates.length} titles and offices`)}</span><details><summary>{label('Ver títulos y ámbitos','View titles and jurisdictions')}</summary><ul>{group.mandates.map(g=><li key={g.key}><a href={profileEntityPath('territorio',g.territorio,locale)}>{term(g.territorio)}{en&&profileEntityPath('territorio',g.territorio,locale).startsWith('/es/')?' · ES':''}</a><span>{term(g.titulo)} · {term(g.condicion)}{g.ambito&&` · ${term(g.ambito)}`}</span><small>{g.desde}–{g.hasta}{g.nota&&` · ${note(g.nota)}`}</small></li>)}</ul>{group.note&&<p>{note(group.note)} {group.source&&<a href={group.source}>{label('Fuente de la agrupación','Source for this grouping')}</a>}</p>}</details></li>)}</ul>}
   {!!nominales.length&&<details className="crown-details"><summary>{label('Títulos nominales y disputados','Nominal and disputed titles')} ({nominales.length})</summary><ul className="crown-mandates">{nominales.map(g=><li key={g.key}><a href={profileEntityPath('territorio',g.territorio,locale)}>{term(g.territorio)}{en&&profileEntityPath('territorio',g.territorio,locale).startsWith('/es/')?' · ES':''}</a><span>{term(g.titulo)} · {term(g.condicion)}</span><small>{g.desde}–{g.hasta}{g.nota&&` · ${note(g.nota)}`}</small></li>)}</ul></details>}
   <p className="crown-note">{label('Fechas anuales: coincidir en un año no demuestra que dos mandatos se ejercieran el mismo día. Las regencias y corregencias conservan su etiqueta.','Annual dates: overlap within one year does not prove that two offices were held on the same day. Regencies and co-rulerships retain their labels.')}</p>

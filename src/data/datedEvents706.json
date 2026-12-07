@@ -1,0 +1,634 @@
+[
+  {
+    "id": "key706-varennes-1791",
+    "seleccion": "7.0.6",
+    "tipo": "acontecimiento",
+    "titulo": {
+      "es": "Huida de la familia real a Varennes",
+      "en": "Royal family’s flight to Varennes"
+    },
+    "personas": [
+      "LUIS16FRA",
+      "MARIAANTONIETA"
+    ],
+    "inicio": {
+      "valor": "1791-06-20",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1791-06-21",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopædia Universalis · Varennes, fuite à (1791)",
+        "url": "https://www.universalis.fr/encyclopedie/fuite-a-varennes/",
+        "locator": "Primera frase: «Dans la nuit du lundi 20 au mardi 21 juin 1791, Louis XVI parvient à s’enfuir des Tuileries avec sa famille».",
+        "locatorEn": "Opening sentence: “Dans la nuit du lundi 20 au mardi 21 juin 1791, Louis XVI parvient à s’enfuir des Tuileries avec sa famille”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS16FRA"
+    }
+  },
+  {
+    "id": "key706-valmy-1792",
+    "seleccion": "7.0.6",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Valmy",
+      "en": "Battle of Valmy"
+    },
+    "personas": [
+      "FREDWIL2PRU"
+    ],
+    "inicio": {
+      "valor": "1792-09-20",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Battle of Valmy",
+        "url": "https://www.britannica.com/event/Battle-of-Valmy",
+        "locator": "Primera línea del artículo: la batalla se libra el 20 de septiembre de 1792.",
+        "locatorEn": "Opening line of the article: the battle was fought on 20 September 1792."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FREDWIL2PRU"
+    }
+  },
+  {
+    "id": "key706-kosciuszko-1794",
+    "seleccion": "7.0.6",
+    "tipo": "revuelta",
+    "titulo": {
+      "es": "Comienza la insurrección de Kościuszko en Cracovia",
+      "en": "Kościuszko Uprising begins in Kraków"
+    },
+    "personas": [
+      "TADEUSZKOSCIUSZKO"
+    ],
+    "inicio": {
+      "valor": "1794-03-24",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Świat Sybiru · 24.03.1794 Start of the Kościuszko Uprising",
+        "url": "https://swiatsybiru.pl/en/24-03-1794-start-of-the-kosciuszko-uprising/",
+        "locator": "«On the 24th of March 1794, the insurrectionary act was read out on Krakow’s Main Square».",
+        "locatorEn": "“On the 24th of March 1794, the insurrectionary act was read out on Krakow’s Main Square”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "TADEUSZKOSCIUSZKO"
+    }
+  },
+  {
+    "id": "key706-maria-antonieta-1793",
+    "seleccion": "7.0.6",
+    "tipo": "ejecucion",
+    "titulo": {
+      "es": "Ejecución de María Antonieta",
+      "en": "Execution of Marie Antoinette"
+    },
+    "personas": [
+      "MARIAANTONIETA"
+    ],
+    "inicio": {
+      "valor": "1793-10-16",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Marie-Antoinette",
+        "url": "https://www.britannica.com/biography/Marie-Antoinette-queen-of-France",
+        "locator": "Encabezamiento: muerte el 16 de octubre de 1793 en París; «was guillotined two days later», tras el tribunal del 14 de octubre.",
+        "locatorEn": "Heading: died 16 October 1793 in Paris; “was guillotined two days later”, after the tribunal of 14 October."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MARIAANTONIETA"
+    }
+  },
+  {
+    "id": "key706-nilo-1798",
+    "seleccion": "7.0.6",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla del Nilo (Abukir)",
+      "en": "Battle of the Nile (Aboukir Bay)"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1798-08-01",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Battle of the Nile",
+        "url": "https://www.britannica.com/event/Battle-of-the-Nile",
+        "locator": "«It was fought on August 1, 1798, between the British and French fleets in Abū Qīr Bay».",
+        "locatorEn": "“It was fought on August 1, 1798, between the British and French fleets in Abū Qīr Bay”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key706-marengo-1800",
+    "seleccion": "7.0.6",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Marengo",
+      "en": "Battle of Marengo"
+    },
+    "personas": [
+      "NAPOLEON1",
+      "FRAN2HRE"
+    ],
+    "inicio": {
+      "valor": "1800-06-14",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Battle of Marengo",
+        "url": "https://www.britannica.com/event/Battle-of-Marengo",
+        "locator": "Primera línea del artículo: 14 de junio de 1800.",
+        "locatorEn": "Opening line of the article: June 14, 1800."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key706-concordato-1801",
+    "seleccion": "7.0.6",
+    "tipo": "tratado",
+    "titulo": {
+      "es": "Concordato entre Francia y la Santa Sede",
+      "en": "Concordat between France and the Holy See"
+    },
+    "personas": [
+      "PAPA_PIO7",
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1801-07-15",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Concordat of 1801",
+        "url": "https://www.britannica.com/event/Concordat-of-1801",
+        "locator": "Primera frase: «agreement reached on July 15, 1801».",
+        "locatorEn": "Opening sentence: “agreement reached on July 15, 1801”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PAPA_PIO7"
+    }
+  },
+  {
+    "id": "key706-coronacion-1804",
+    "seleccion": "7.0.6",
+    "tipo": "coronacion",
+    "titulo": {
+      "es": "Coronación de Napoleón en Notre-Dame",
+      "en": "Coronation of Napoleon at Notre-Dame"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1804-12-02",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "World History Encyclopedia · Coronation of Napoleon I",
+        "url": "https://www.worldhistory.org/article/2251/coronation-of-napoleon-i/",
+        "locator": "Primera frase: «The Coronation of Napoleon I as Emperor of the French took place on Sunday 2 December 1804».",
+        "locatorEn": "Opening sentence: “The Coronation of Napoleon I as Emperor of the French took place on Sunday 2 December 1804”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key706-trafalgar-1805",
+    "seleccion": "7.0.6",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Trafalgar",
+      "en": "Battle of Trafalgar"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1805-10-21",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Battle of Trafalgar",
+        "url": "https://www.britannica.com/event/Battle-of-Trafalgar-European-history",
+        "locator": "Primera línea del artículo: la batalla se libra el 21 de octubre de 1805.",
+        "locatorEn": "Opening line of the article: the battle was fought on October 21, 1805."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key706-austerlitz-1805",
+    "seleccion": "7.0.6",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Austerlitz",
+      "en": "Battle of Austerlitz"
+    },
+    "personas": [
+      "NAPOLEON1",
+      "FRAN2HRE",
+      "ALEXANDER1RUS"
+    ],
+    "inicio": {
+      "valor": "1805-12-02",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Battle of Austerlitz",
+        "url": "https://www.britannica.com/event/Battle-of-Austerlitz",
+        "locator": "«Battle of Austerlitz, (December 2, 1805), the first engagement of the War of the Third Coalition».",
+        "locatorEn": "“Battle of Austerlitz, (December 2, 1805), the first engagement of the War of the Third Coalition”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key706-jena-1806",
+    "seleccion": "7.0.6",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batallas de Jena y Auerstedt",
+      "en": "Battles of Jena and Auerstedt"
+    },
+    "personas": [
+      "NAPOLEON1",
+      "FREDWIL3PRU"
+    ],
+    "inicio": {
+      "valor": "1806-10-14",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Battle of Jena",
+        "url": "https://www.britannica.com/event/Battle-of-Jena",
+        "locator": "Primera línea del artículo: «Oct. 14, 1806».",
+        "locatorEn": "Opening line of the article: “Oct. 14, 1806”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key706-friedland-1807",
+    "seleccion": "7.0.6",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Friedland",
+      "en": "Battle of Friedland"
+    },
+    "personas": [
+      "NAPOLEON1",
+      "ALEXANDER1RUS"
+    ],
+    "inicio": {
+      "valor": "1807-06-14",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Battle of Friedland",
+        "url": "https://www.britannica.com/event/Battle-of-Friedland",
+        "locator": "«Battle of Friedland, (June 14, 1807)».",
+        "locatorEn": "“Battle of Friedland, (June 14, 1807)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key706-bailen-1808",
+    "seleccion": "7.0.6",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Bailén",
+      "en": "Battle of Bailén"
+    },
+    "personas": [
+      "JOSEBONAPARTE"
+    ],
+    "inicio": {
+      "valor": "1808-07-19",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History of War · Battle of Baylen, 19 July 1808",
+        "url": "https://www.historyofwar.org/articles/battles_baylen.html",
+        "locator": "Título: «Battle of Baylen, 19 July 1808»; la capitulación de Dupont se firma el 23 de julio.",
+        "locatorEn": "Title: “Battle of Baylen, 19 July 1808”; Dupont’s surrender is signed on 23 July."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOSEBONAPARTE"
+    }
+  },
+  {
+    "id": "key706-wagram-1809",
+    "seleccion": "7.0.6",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Wagram",
+      "en": "Battle of Wagram"
+    },
+    "personas": [
+      "NAPOLEON1",
+      "FRAN2HRE"
+    ],
+    "inicio": {
+      "valor": "1809-07-05",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1809-07-06",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopædia Universalis · Wagram, bataille de",
+        "url": "https://www.universalis.fr/encyclopedie/bataille-de-wagram/",
+        "locator": "Título: «Wagram, bataille de (5-6 juill. 1809)».",
+        "locatorEn": "Title: “Wagram, bataille de (5-6 juill. 1809)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key706-niemen-1812",
+    "seleccion": "7.0.6",
+    "tipo": "acontecimiento",
+    "titulo": {
+      "es": "La Grande Armée cruza el Niemen: invasión de Rusia",
+      "en": "The Grande Armée crosses the Niemen: invasion of Russia"
+    },
+    "personas": [
+      "NAPOLEON1",
+      "ALEXANDER1RUS"
+    ],
+    "inicio": {
+      "valor": "1812-06-24",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Fondation Napoléon · Napoleon’s Russian campaign: from the Niemen to Moscow",
+        "url": "https://www.napoleon.org/en/history-of-the-two-empires/timelines/napoleons-russian-campaign/",
+        "locator": "Cronología: la vanguardia de la Grande Armée cruza el Niemen el 24 de junio de 1812.",
+        "locatorEn": "Timeline: the Grande Armée’s advance guard crosses the Niemen on 24 June 1812."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key706-borodino-1812",
+    "seleccion": "7.0.6",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Borodinó",
+      "en": "Battle of Borodino"
+    },
+    "personas": [
+      "NAPOLEON1",
+      "ALEXANDER1RUS"
+    ],
+    "inicio": {
+      "valor": "1812-09-07",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Battle of Borodino",
+        "url": "https://www.britannica.com/event/Battle-of-Borodino",
+        "locator": "Primera línea: «(Sept. 7 [Aug. 26, Old Style], 1812)»; el 26 de agosto es la fecha del calendario juliano ruso.",
+        "locatorEn": "Opening line: “(Sept. 7 [Aug. 26, Old Style], 1812)”; 26 August is the date in the Russian Julian calendar."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key706-leipzig-1813",
+    "seleccion": "7.0.6",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Leipzig (de las Naciones)",
+      "en": "Battle of Leipzig (Battle of the Nations)"
+    },
+    "personas": [
+      "NAPOLEON1",
+      "ALEXANDER1RUS",
+      "FREDWIL3PRU",
+      "FRAN2HRE"
+    ],
+    "inicio": {
+      "valor": "1813-10-16",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fin": {
+      "valor": "1813-10-19",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Battle of Leipzig",
+        "url": "https://www.britannica.com/event/Battle-of-Leipzig",
+        "locator": "Primera línea: «(Oct. 16–19, 1813)».",
+        "locatorEn": "Opening line: “(Oct. 16–19, 1813)”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key706-elba-1815",
+    "seleccion": "7.0.6",
+    "tipo": "acontecimiento",
+    "titulo": {
+      "es": "Napoleón desembarca en Francia desde Elba",
+      "en": "Napoleon lands in France from Elba"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1815-03-01",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Hundred Days",
+        "url": "https://www.britannica.com/event/Hundred-Days-French-history",
+        "locator": "«Napoleon left his island exile in the Tyrrhenian Sea and landed at Cannes on March 1».",
+        "locatorEn": "“Napoleon left his island exile in the Tyrrhenian Sea and landed at Cannes on March 1”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key706-cien-dias-1815",
+    "seleccion": "7.0.6",
+    "tipo": "acontecimiento",
+    "titulo": {
+      "es": "Napoleón llega a París: empiezan los Cien Días",
+      "en": "Napoleon reaches Paris: the Hundred Days begin"
+    },
+    "personas": [
+      "NAPOLEON1",
+      "LUIS18FRA"
+    ],
+    "inicio": {
+      "valor": "1815-03-20",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Hundred Days",
+        "url": "https://www.britannica.com/event/Hundred-Days-French-history",
+        "locator": "Primera frase: periodo que empieza el «March 20, 1815, the date on which Napoleon arrived in Paris after escaping from exile on Elba».",
+        "locatorEn": "Opening sentence: the period beginning “March 20, 1815, the date on which Napoleon arrived in Paris after escaping from exile on Elba”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key706-waterloo-1815",
+    "seleccion": "7.0.6",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Waterloo",
+      "en": "Battle of Waterloo"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1815-06-18",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Battle of Waterloo",
+        "url": "https://www.britannica.com/event/Battle-of-Waterloo",
+        "locator": "Primera línea del artículo: 18 de junio de 1815.",
+        "locatorEn": "Opening line of the article: June 18, 1815."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  }
+]
