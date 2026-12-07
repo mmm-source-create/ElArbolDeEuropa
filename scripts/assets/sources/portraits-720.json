@@ -1,0 +1,74 @@
+{
+  "THOMASHOBBES": {
+    "title": "File:Thomas Hobbes (portrait).jpg",
+    "qid": "Q37621",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Hobbes_(portrait).jpg",
+    "width": 1109,
+    "height": 1169,
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Thomas_Hobbes_%28portrait%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "artist": "John Michael Wright",
+    "date": ""
+  },
+  "JOHNLOCKE": {
+    "title": "File:JohnLocke.png",
+    "qid": "Q9353",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:JohnLocke.png",
+    "width": 984,
+    "height": 1138,
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/JohnLocke.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "artist": "Godfrey Kneller",
+    "date": "1697"
+  },
+  "DAVIDHUME": {
+    "title": "File:David Hume Ramsay.jpg",
+    "qid": "Q37160",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:David_Hume_Ramsay.jpg",
+    "width": 5384,
+    "height": 6518,
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/David_Hume_Ramsay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "artist": "Allan Ramsay",
+    "date": "1766"
+  },
+  "ADAMSMITH": {
+    "title": "File:AdamSmith.jpg",
+    "qid": "Q9381",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:AdamSmith.jpg",
+    "width": 1456,
+    "height": 2173,
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/AdamSmith.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "artist": "Etching created by Cadell and Davies (1811), John Horsburgh (1828) or R.C. Bell (1872).",
+    "date": "Original work in 1787. Etching produced in 1811, 1828 or 1872"
+  },
+  "EDMUNDBURKE": {
+    "title": "File:Sir Joshua Reynolds - Edmund Burke, 1729 - 1797. Statesman, orator and author - PG 2362 - National Galleries of Scotland.jpg",
+    "qid": "Q165792",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Sir_Joshua_Reynolds_-_Edmund_Burke,_1729_-_1797._Statesman,_orator_and_author_-_PG_2362_-_National_Galleries_of_Scotland.jpg",
+    "width": 5083,
+    "height": 6202,
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Sir_Joshua_Reynolds_-_Edmund_Burke%2C_1729_-_1797._Statesman%2C_orator_and_author_-_PG_2362_-_National_Galleries_of_Scotland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "artist": "Joshua Reynolds",
+    "date": "1774"
+  },
+  "IMMANUELKANT": {
+    "title": "File:Immanuel Kant - Gemaelde 2.jpg",
+    "qid": "Q9312",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Immanuel_Kant_-_Gemaelde_2.jpg",
+    "width": 940,
+    "height": 1640,
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Immanuel_Kant_-_Gemaelde_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "artist": "Becker",
+    "date": "1768"
+  }
+}
