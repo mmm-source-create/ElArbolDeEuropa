@@ -1,4 +1,4 @@
-// Source-calendar dates for the future anniversary feature; no homepage feature yet.
+// Source-calendar dates; since 7.1.0 they feed «Hoy en la Historia» on the home page.
 import EVENTS_642 from './datedEvents642.json' with {type:'json'};
 import EVENTS_643 from './datedEvents643.json' with {type:'json'};
 import EVENTS_645 from './datedEvents645.json' with {type:'json'};

@@ -4,6 +4,7 @@ import {HOME_META} from './publicMeta.js';
 import HOME_DATA from '../../generated/home.json';
 import {DiscoveryCarousel, Portrait} from './HomeDiscovery.jsx';
 import HomeSearch from './HomeSearch.jsx';
+import OnThisDay from './OnThisDay.jsx';
 import DynastyArms from '../../components/DynastyArms.jsx';
 import Odometer from '../../ui/Odometer.jsx';
 import {documentaryLife} from '../../domain/time/documentaryDates.js';
@@ -158,6 +159,8 @@ export function HomeContent({ data = HOME_DATA, locale = "es", title, onEnterAtl
         </div>
 
         <DailyPerson locale={locale}/>
+
+        <OnThisDay locale={locale}/>
 
         {!!people.length && <section className="home-discovery public-section">
           <SectionHead eyebrow={copy.peopleEyebrow} title={copy.peopleTitle} href={en ? '/en/people' : '/es/personas'} link={copy.allPeople}/>
