@@ -15,7 +15,7 @@
 .public-hero h1 { margin: 11px auto 15px; max-width: 850px; font: 500 clamp(42px, 7vw, 78px)/.98 "Iowan Old Style", "Palatino Linotype", Georgia, serif; letter-spacing: -.03em; }
 .public-hero > p { max-width: 760px; margin: 0 auto; color: #665d4f; font-size: clamp(15px, 2vw, 18px); line-height: 1.65; }
 .public-hero-actions, .public-person-actions { display: flex; flex-wrap: wrap; gap: 9px; align-items: center; justify-content: center; margin-top: 26px; }
-.public-primary, .public-secondary {
+.public-primary, .public-secondary, .public-gnonai {
   min-height: 39px; padding: 9px 15px; border-radius: var(--r-sm, 6px); display: inline-flex; align-items: center; justify-content: center; gap: 7px;
   text-decoration: none; font: 700 var(--fs-xs, 11px)/1 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; cursor: pointer;
 }
@@ -23,6 +23,11 @@
 .public-primary:hover { background: #632525; }
 .public-secondary { border: 1px solid #c7b99f; background: #fffdf7; color: var(--eade-muted); }
 .public-secondary:hover { border-color: #8f795a; color: var(--eade-wine); }
+/* 7.2.2: Gnonai's accent blue, for the link to a thinker's thought profile. */
+.public-site .public-gnonai { border: 1px solid #2340c8; background: #2340c8; color: #fff; }
+.public-site .public-gnonai:hover { border-color: #1b32a0; background: #1b32a0; color: #fff; }
+.public-site .public-gnonai:focus-visible { outline: 2px solid #9db0ff; outline-offset: 2px; }
+.public-gnonai .public-gnonai-mark { width: 22px; height: 22px; margin: -5px 0 -5px -5px; }
 .public-hero-stats { margin: 34px auto 0; max-width: 780px; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); border-top: 1px solid #d8ceb7; border-bottom: 1px solid #d8ceb7; }
 .public-hero-stats > span { padding: 16px 8px; display: grid; gap: 3px; color: var(--eade-muted-soft); font-size: var(--fs-2xs, 10px); text-transform: uppercase; letter-spacing: .5px; }
 .public-hero-stats strong { color: var(--eade-wine); font: 600 var(--fs-2xl, 22px)/1 "Iowan Old Style", "Palatino Linotype", Georgia, serif; }
@@ -112,26 +117,12 @@ button.public-door-card { width: 100%; font: inherit; }
 .public-content-card h2 { margin: 5px 0 14px; font: 600 var(--fs-2xl, 22px)/1.08 "Iowan Old Style", "Palatino Linotype", Georgia, serif; }
 .public-content-card p { margin: 7px 0; color: #665d4e; font-size: var(--fs-xs, 11px); line-height: 1.5; }
 .public-content-card p a { color: var(--eade-wine); text-decoration: none; }
-.public-gnonai-link { margin-top: 8px; display: inline-flex; align-items: center; gap: 11px; padding: 8px 16px 8px 8px; border: 1px solid #dcdfe9; border-radius: 8px; background: #fff; color: #2340c8; text-decoration: none; transition: background .15s, border-color .15s, color .15s; }
-.public-gnonai-link > span { display: grid; gap: 1px; }
-.public-gnonai-link small { color: #545a66; font: 500 var(--fs-2xs, 10px)/1.2 -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
-.public-gnonai-link strong { color: #1b1f2a; font: 600 21px/1 Charter, "Iowan Old Style", Georgia, serif; letter-spacing: -.03em; }
-.public-gnonai-link strong b { color: #2340c8; }
 .public-gnonai-mark { flex: none; color: #2340c8; }
 .public-gnonai-tile { fill: #fff; stroke: #e3e0d7; stroke-width: 1.5; }
 .public-gnonai-dots { fill: #fff; }
-.public-gnonai-link:hover { background: #2340c8; border-color: #2340c8; color: #fff; }
-.public-gnonai-link:hover :is(small, strong, strong b) { color: #fff; }
-.public-gnonai-link:focus-visible { outline: 2px solid #2340c8; outline-offset: 3px; }
-html[data-eade-theme="dark"] .public-gnonai-link { background: #12151d; border-color: #2c3343; color: #9db0ff; }
-html[data-eade-theme="dark"] .public-gnonai-link small { color: #a9afbd; }
-html[data-eade-theme="dark"] .public-gnonai-link strong { color: #ebe8df; }
-html[data-eade-theme="dark"] .public-gnonai-link strong b { color: #9db0ff; }
 html[data-eade-theme="dark"] .public-gnonai-mark { color: #9db0ff; }
 html[data-eade-theme="dark"] .public-gnonai-tile { fill: #12151d; stroke: #2c3343; }
 html[data-eade-theme="dark"] .public-gnonai-dots { fill: #12151d; }
-html[data-eade-theme="dark"] .public-gnonai-link:hover { background: #9db0ff; border-color: #9db0ff; color: #12151d; }
-html[data-eade-theme="dark"] .public-gnonai-link:hover :is(small, strong, strong b) { color: #12151d; }
 .public-reigns { margin-top: 14px; display: grid; gap: 5px; }
 .public-reigns > strong { margin-bottom: 2px; color: #4d453b; font-size: var(--fs-2xs, 10px); }
 .public-reigns > div { padding: 6px 8px; display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 7px; border-radius: var(--r-sm, 6px); background: #f5eee0; color: #675c4d; font-size: var(--fs-2xs, 10px); }
