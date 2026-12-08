@@ -14,6 +14,8 @@ import {NOTES_703} from '../../evidence/governments703.js';
 import {NOTES_704} from '../../evidence/governmentDates704.js';
 import DATE_NOTES_703 from '../../content/v703/dateNotes.json' with {type: 'json'};
 import DATE_NOTES_720 from '../../content/v720/dateNotes.json' with {type: 'json'};
+import DATE_NOTES_730 from '../../content/v730/dateNotes.json' with {type: 'json'};
+import DATE_NOTES_731 from '../../content/v731/dateNotes.json' with {type: 'json'};
 import {LABELS_690,DATE_NOTES_690} from './vocabulary690.js';
 import {LABELS_644,NOTES_644} from './vocabulary644.js';
 import {MAP_LABELS_642,MAP_NOTES_642} from './mapVocabulary642.js';
@@ -61,7 +63,9 @@ export const PROFILE_LABELS = {
  // 7.0.2
  'Gran duque de Berg':'Grand Duke of Berg',
  // 7.2.0
- 'Filósofo / Médico':'Philosopher / Physician','Filósofo / Historiador':'Philosopher / Historian','Filósofo / Economista':'Philosopher / Economist','Político / Filósofo':'Statesman / Philosopher','Jefe supremo':'Supreme Leader','Gran duque':'Grand Duke',
+ 'Filósofo / Médico':'Philosopher / Physician',
+ // 7.3.1
+ 'Filósofo / Jurista':'Philosopher / Jurist','Humanista / Filósofo':'Humanist / Philosopher','Jurista / Filósofo':'Jurist / Philosopher','Filósofo / Historiador':'Philosopher / Historian','Filósofo / Economista':'Philosopher / Economist','Político / Filósofo':'Statesman / Philosopher','Jefe supremo':'Supreme Leader','Gran duque':'Grand Duke',
  'Horda de Oro':'Golden Horde','Condado de Charolais':'County of Charolais',
  ...LABELS_622,
  ...LABELS_636,...LABELS_638,
@@ -133,7 +137,7 @@ export const ENGLISH_NAMES = {
 
 export const PROFILE_NOTES = {
  ...NOTES_6311,
- ...NOTES_641, ...NOTES_642, ...MAP_NOTES_642, ...NOTES_645, ...NOTES_646, ...NOTES_651, ...NOTES_652, ...NOTES_653, ...NOTES_654, ...NOTES_655, ...NOTES_660, ...NOTES_680, ...NOTES_690, ...DATE_NOTES_690, ...NOTES_701, ...NOTES_702, ...DATE_NOTES_702, ...NOTES_704, ...NOTES_703, ...DATE_NOTES_703, ...DATE_NOTES_720, ...NOTES_6100,
+ ...NOTES_641, ...NOTES_642, ...MAP_NOTES_642, ...NOTES_645, ...NOTES_646, ...NOTES_651, ...NOTES_652, ...NOTES_653, ...NOTES_654, ...NOTES_655, ...NOTES_660, ...NOTES_680, ...NOTES_690, ...DATE_NOTES_690, ...NOTES_701, ...NOTES_702, ...DATE_NOTES_702, ...NOTES_704, ...NOTES_703, ...DATE_NOTES_703, ...DATE_NOTES_720, ...DATE_NOTES_730, ...DATE_NOTES_731, ...NOTES_6100,
  ...NOTES_622,
  ...NOTES_636,
  ...NOTES_637,...NOTES_638,...NOTES_ARCHDUCAL_638,

@@ -38,6 +38,13 @@ compilar, empieza por el [README del proyecto](../README.md).
 - [6.8.0: tercera entrega de la V7, gobiernos de 1801–1815](releases/6.8.0.md).
 - [7.2.0: pensadores de Gnonai en el árbol y enlace a sus perfiles](releases/7.2.0.md).
 - [7.1.0: «Hoy en la Historia» en la portada](releases/7.1.0.md).
+- [7.5.1: «De la Bastilla a Waterloo», historia guiada mes a mes](releases/7.5.1.md).
+- [7.5.0: una página para cada día de «Hoy en la Historia»](releases/7.5.0.md).
+- [7.4.1: retratos de Montesquieu, Vives y Grocio](releases/7.4.1.md).
+- [7.4.0: familias, siete segundos progenitores con fuente](releases/7.4.0.md).
+- [7.3.1: Montesquieu, Vives y Grocio](releases/7.3.1.md).
+- [7.3.0: pensadores y científicos con su día de nacimiento y de muerte](releases/7.3.0.md).
+- [7.2.4: Augsburgo y las islas Jónicas, día a día](releases/7.2.4.md).
 - [7.2.3: «Hoy en la Historia» todos los días del año](releases/7.2.3.md).
 - [7.2.2: botón de Gnonai en la cabecera de la ficha](releases/7.2.2.md).
 - [7.2.1: «Hoy en la Historia» depurado, con nuevo diseño y 162 fechas más](releases/7.2.1.md).

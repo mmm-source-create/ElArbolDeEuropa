@@ -28,3 +28,40 @@ export const KIND = {
 export const GROUPS = ['acontecimientos', 'vidas', 'gobiernos'];
 export const groupOf = kind => kind === 'acontecimiento' || kind === 'papado' ? 'acontecimientos'
   : kind === 'nacimiento' || kind === 'fallecimiento' ? 'vidas' : 'gobiernos';
+
+// 7.5.0 · A page of its own for each day: /es/hoy-en-la-historia/1-de-enero and /en/today-in-history/1-january.
+// The data file of each page is public/catalogos/<slug>.json (dia-01-01, day-01-01), from generate-home.mjs.
+export const DAY_BASE = {es: '/es/hoy-en-la-historia', en: '/en/today-in-history'};
+const two = n => String(n).padStart(2, '0');
+export const dayKey = ({month, day}) => `${two(month)}-${two(day)}`;
+export const daySlug = (date, locale) => `${locale === 'en' ? 'day' : 'dia'}-${dayKey(date)}`;
+export const dayPath = ({month, day}, locale) => locale === 'en'
+  ? `${DAY_BASE.en}/${day}-${MONTHS.en[month - 1].toLowerCase()}` : `${DAY_BASE.es}/${day}-de-${MONTHS.es[month - 1]}`;
+export const dayTitle = (date, locale) => locale === 'en' ? `${formatDay(date, 'en')} in History` : `${formatDay(date, 'es')} en la Historia`;
+export const ALL_DAYS = Object.freeze(LENGTH.flatMap((n, m) => Array.from({length: n}, (_, d) => Object.freeze({month: m + 1, day: d + 1}))));
+
+// The day a path names, with its locale, or null.
+export function dayFromPath(pathname) {
+  const match = String(pathname).replace(/(.)\/$/, '$1').match(/^\/(es\/hoy-en-la-historia\/([1-9][0-9]?)-de-([a-z]+)|en\/today-in-history\/([1-9][0-9]?)-([a-z]+))$/);
+  if (!match) return null;
+  const locale = match[2] ? 'es' : 'en';
+  const month = (locale === 'es' ? MONTHS.es.indexOf(match[3]) : MONTHS.en.findIndex(m => m.toLowerCase() === match[5])) + 1;
+  const day = Number(match[2] || match[4]);
+  if (!month || day > LENGTH[month - 1]) return null;
+  return {month, day, locale};
+}
+
+// The Julian calendar note shown beside an entry.
+export function calendarNote(entry, locale) {
+  if (entry.c !== 'juliano') return '';
+  const en = locale === 'en';
+  if (!entry.g) return en ? 'Julian calendar' : 'calendario juliano';
+  const [y, m, d] = entry.g.split('-').map(Number);
+  return en ? `Julian calendar; ${d} ${MONTHS.en[m - 1]} ${y} in the Gregorian` : `calendario juliano; ${d} de ${MONTHS.es[m - 1]} de ${y} en el gregoriano`;
+}
+
+export function dayDescription(date, count, locale) {
+  return locale === 'en'
+    ? `What happened on ${formatDay(date, 'en')} in medieval and early modern Europe: ${count} ${count === 1 ? 'date' : 'dates'} of events, births, deaths and changes of government, each with its calendar and source.`
+    : `Lo que ocurrió un ${formatDay(date, 'es')} en la Europa medieval y moderna: ${count} ${count === 1 ? 'fecha' : 'fechas'} de acontecimientos, nacimientos, muertes y relevos de gobierno, cada una con su calendario y su fuente.`;
+}

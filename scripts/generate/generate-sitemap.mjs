@@ -62,6 +62,9 @@ const historiaUrls = HISTORIAS
 const englishUrls = englishPaths().map((p) => (p === "/en/" ? "/en" : p));
 
 const catalogoUrls = ["/es/personas", "/es/personas/indice", "/es/dinastias", "/es/territorios", "/es/historias", "/en/people/a-z"];
+// 7.5.0: the page of each day of «Hoy en la Historia», in both languages.
+const { ALL_DAYS, dayPath } = await import("../../src/features/public/onThisDayDates.js");
+const diaUrls = ["es", "en"].flatMap((locale) => ALL_DAYS.map((date) => dayPath(date, locale)));
 const proyectoUrls = ["/es/proyecto", "/es/fuentes", "/es/licencias", "/es/agradecimientos"];
 const experienciaUrls = ["/es/desafio"];
 
@@ -75,6 +78,7 @@ const paths = [
   ...territorioUrls,
   ...historiaUrls,
   ...englishUrls,
+  ...diaUrls,
 ];
 
 const uniquePaths = [...new Set(paths)];
@@ -104,3 +108,4 @@ console.log(`  Dinastías ES: ${dinastiaUrls.length}`);
 console.log(`  Territorios ES: ${territorioUrls.length}`);
 console.log(`  Historias ES: ${historiaUrls.length}`);
 console.log(`  Páginas EN: ${englishUrls.length}`);
+console.log(`  Hoy en la Historia (ES y EN): ${diaUrls.length}`);

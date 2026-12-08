@@ -28,7 +28,7 @@ const TEN = {
 };
 
 test('ten further complete English profiles use English historiographical names and real routes', () => {
-  assert.equal(Object.keys(COMPLETE_ENGLISH_PROFILES).length, 3104); // 7.2.0: six Gnonai thinkers; 7.0.2: Napoléon Louis, Charles of Baden and Frederick William of Brunswick; 6.9.0: eight rulers of 1801–1815; 6.5.5: sixteen rulers; 6.5.4: three MacCarthys and two Castiglione; 6.5.3: four MacCarthys; 6.5.2: Constance I of Sicily; 6.4.5: three Caucasian spouses; 6.4.6: Beatrice I of Burgundy
+  assert.equal(Object.keys(COMPLETE_ENGLISH_PROFILES).length, 3107); // 7.3.1: Montesquieu, Vives and Grotius; 7.2.0: six Gnonai thinkers; 7.0.2: Napoléon Louis, Charles of Baden and Frederick William of Brunswick; 6.9.0: eight rulers of 1801–1815; 6.5.5: sixteen rulers; 6.5.4: three MacCarthys and two Castiglione; 6.5.3: four MacCarthys; 6.5.2: Constance I of Sicily; 6.4.5: three Caucasian spouses; 6.4.6: Beatrice I of Burgundy
   for (const [id, [name, en, es]] of Object.entries(TEN)) {
     const translated = english(id);
     assert.equal(translated.nombre, name, id);

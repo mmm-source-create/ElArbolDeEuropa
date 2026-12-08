@@ -1,0 +1,41 @@
+{
+  "MONTESQUIEU": {
+    "title": "File:Montesquieu 1.png",
+    "qid": "Q15975",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Montesquieu_1.png",
+    "width": 1177,
+    "height": 1447,
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Montesquieu_1.png",
+    "artist": "After Jacques-Antoine Dassier",
+    "date": "circa 1753-1794 (the date of 1728, which appears in his portrait, corresponds to that of his election at the French Academy )",
+    "description": ""
+  },
+  "JUANLUISVIVES": {
+    "title": "File:LuisVives.jpg",
+    "qid": "Q316357",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:LuisVives.jpg",
+    "width": 2362,
+    "height": 2946,
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/LuisVives.jpg",
+    "artist": "Unknown artist Unknown artist",
+    "date": "17 th century date QS:P571,+1650-00-00T00:00:00Z/7",
+    "description": "Retrato del insigne humanista español Juan Luis Vives (1492-1540)."
+  },
+  "HUGOGROCIO": {
+    "title": "File:Portret van Hugo de Groot (1583-1645) Rijksmuseum SK-A-581.jpeg",
+    "qid": "Q154959",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Portret_van_Hugo_de_Groot_(1583-1645)_Rijksmuseum_SK-A-581.jpeg",
+    "width": 4862,
+    "height": 5680,
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Portret_van_Hugo_de_Groot_%281583-1645%29_Rijksmuseum_SK-A-581.jpeg",
+    "artist": "Workshop of Michiel Jansz. van Mierevelt",
+    "date": "1631",
+    "description": ""
+  }
+}

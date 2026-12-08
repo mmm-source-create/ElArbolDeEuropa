@@ -58,3 +58,18 @@
   .home-onthisday-portrait svg{width:20px;height:20px;margin:10px}
   .home-onthisday-title{font-size:16px}
 }
+/* 7.5.0 · Link to the page of the day, and the page itself. */
+.home-onthisday-page{display:inline-flex;align-items:center;height:36px;padding:0 14px;border:1px solid var(--eade-border);border-radius:999px;color:var(--eade-wine);font:600 13px var(--eade-sans);text-decoration:none}
+.home-onthisday-page:hover{border-color:var(--eade-wine)}
+.day-page{--otd-event:var(--eade-wine);--otd-life:var(--eade-gold);--otd-rule:var(--eade-muted)}
+.day-page .home-onthisday-list>li{grid-template-columns:58px minmax(0,1fr)}
+.day-page-steps{display:flex;justify-content:space-between;gap:12px;margin:0 0 28px}
+.day-page-steps a,.day-page-month a{color:var(--eade-wine);font:600 14px var(--eade-sans);text-decoration:none}
+.day-page-steps a:hover,.day-page-month a:hover{text-decoration:underline;text-underline-offset:3px}
+.day-page-group{margin:0 0 36px}
+.day-page-group h2,.day-page-month h2{margin:0 0 8px;font:500 24px/1.3 var(--eade-serif);color:var(--eade-ink)}
+.day-page-month{margin:8px 0 24px;padding-top:24px;border-top:1px solid var(--eade-border)}
+.day-page-month ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.day-page-month li a,.day-page-month li span{display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:36px;border:1px solid var(--eade-border);border-radius:8px}
+.day-page-month li span{background:var(--eade-wine);border-color:var(--eade-wine);color:#fff;font:600 14px var(--eade-sans)}
+@media (max-width:520px){.day-page .home-onthisday-list>li{grid-template-columns:44px minmax(0,1fr)}}

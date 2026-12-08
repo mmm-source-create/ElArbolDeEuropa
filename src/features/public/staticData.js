@@ -1,5 +1,6 @@
 import {englishRoute} from '../english/routes.js';
 import {packPage, parsePage} from './pageTransport.js';
+import {dayFromPath, daySlug, dayPath} from './onThisDayDates.js';
 export {parsePage} from './pageTransport.js';
 // Sin dependencias del DOM: también se utiliza para validar el HTML generado.
 export const STATIC_SCHEMA = 2;
@@ -12,6 +13,8 @@ export const CATALOG_ROUTES = Object.freeze({'/es':'inicio','/es/personas':'pers
 export function staticRoute(pathname) {
  const clean=String(pathname).replace(/(.)\/$/,'$1');
  if(Object.hasOwn(CATALOG_ROUTES,clean))return {kind:'catalogo',slug:CATALOG_ROUTES[clean],chapter:null,path:clean};
+ // 7.5.0: the page of each day of «Hoy en la Historia», in both languages.
+ const day=dayFromPath(pathname);if(day)return {kind:'catalogo',slug:daySlug(day,day.locale),chapter:null,path:dayPath(day,day.locale)};
  const english=englishRoute(pathname);if(english)return english;
  const story=String(pathname).match(/^\/es\/historia\/([a-z0-9]+(?:-[a-z0-9]+)*)(?:\/capitulo\/([1-9][0-9]*))?\/?$/);
  if(story)return {kind:'historia',slug:story[1],chapter:story[2]?Number(story[2]):null,path:`/es/historia/${story[1]}${story[2]?`/capitulo/${story[2]}`:''}`};

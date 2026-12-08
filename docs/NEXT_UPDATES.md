@@ -1,5 +1,19 @@
 # Próximas actualizaciones / Upcoming updates
 
+[7.5.1](releases/7.5.1.md) añade la historia guiada «De la Bastilla a Waterloo», en español e inglés: trece capítulos de julio de 1789 a junio de 1815 (la Bastilla, Valmy, la ejecución de Luis XVI, Campoformio, la coronación, Austerlitz, el fin del Sacro Imperio, Tilsit, Bayona, Borodinó, Leipzig, Fontainebleau y Viena y Waterloo). Los capítulos de las historias pueden llevar ahora su mes: el Atlas abre el mapa mensual de ese mes y la cabecera lo nombra. Siguiente: más capítulos con mes en las historias de 1789–1815 y los traspasos que siguen solo con año.
+
+[7.5.0](releases/7.5.0.md) da a cada día del año una página propia, en español (`/es/hoy-en-la-historia/14-de-julio`) y en inglés (`/en/today-in-history/14-july`): todas las fechas documentadas del día, agrupadas por tipo, con su calendario y su fuente, enlaces al día anterior, al siguiente y a todo el mes, y un enlace «Página del día» desde la portada. 732 páginas estáticas nuevas en el mapa del sitio. Siguiente: historias guiadas de 1789–1815 enlazadas con el mapa mensual.
+
+[7.4.1](releases/7.4.1.md) pone retrato a los tres pensadores añadidos en la 7.3.1: Montesquieu (de perfil, a partir de Jacques-Antoine Dassier), Juan Luis Vives (anónimo del siglo XVII) y Hugo Grocio (taller de Van Mierevelt, 1631), todos de dominio público y con créditos en español e inglés. Siguiente: una página propia para cada día de «Hoy en la Historia».
+
+[7.4.0](releases/7.4.0.md) da el segundo progenitor, con su fuente, a siete personas (Federico III y Matías, emperadores; Ana del Tirol; Isabel de Aragón, duquesa de Milán; Guillermo I y II de Meißen y Baltasar de Turingia). Las ramas Bagrationi e Imericia siguen sin cambios: las fuentes que se pueden consultar no documentan sus madres y matrimonios. Siguiente: la ficha de Onorato Gaetani.
+
+[7.3.1](releases/7.3.1.md) añade a Montesquieu, Juan Luis Vives y Hugo Grocio, con ficha completa en español y en inglés, fechas con su calendario y fuentes. Siguiente: las ramas Bagrationi e Imericia del inventario de familias.
+
+[7.3.0](releases/7.3.0.md) da el día de nacimiento y de muerte, con su calendario y fuente, a 18 pensadores, científicos y escritores que solo tenían año (de Erasmo, Spinoza, Leibniz y Voltaire a Galileo, Newton y Goethe): 31 fechas nuevas y 992 efemérides en «Hoy en la Historia». Siguiente: Montesquieu, Vives y Grocio, que aún no están en el árbol.
+
+[7.2.4](releases/7.2.4.md) fecha Augsburgo (mediatizada el 4 de marzo de 1806) y separa por isla la ocupación británica de las Jónicas: Zante (2 de octubre de 1809), Cefalonia (5 de octubre), Citera (12 de octubre) y Santa Maura (16 de abril de 1810). 180 traspasos: 150 con día, 14 con mes y 16 solo con año. Siguiente: el día y el calendario del nacimiento y la muerte de los pensadores y científicos que solo tenían año.
+
 [7.2.3](releases/7.2.3.md) da al menos una efeméride a cada día del año: 19 fechas nuevas con día, calendario y fuente para los 19 días que seguían vacíos, de la muerte de Felipe V de Francia (3 de enero) a la boda de Arturo de Gales y Catalina de Aragón (14 de noviembre). Siguiente: los traspasos de 1789–1815 que siguen solo con año.
 
 [7.2.2](releases/7.2.2.md) lleva el enlace a Gnonai a un botón azul en la cabecera de la ficha, junto a «Volver a personas», en lugar del bloque al final.
@@ -45,6 +59,20 @@
 [6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy.
 
 [6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
+
+Release 7.5.1 adds the guided story “From the Bastille to Waterloo”, in Spanish and English: thirteen chapters from July 1789 to June 1815 (the Bastille, Valmy, the execution of Louis XVI, Campo Formio, the coronation, Austerlitz, the end of the Holy Roman Empire, Tilsit, Bayonne, Borodino, Leipzig, Fontainebleau, and Vienna and Waterloo). Story chapters can now carry their month: the Atlas opens that month's map and the heading names it. Next: more chapters with a month in the 1789–1815 stories and the transfers still year-only.
+
+Release 7.5.0 gives every day of the year a page of its own, in Spanish (`/es/hoy-en-la-historia/14-de-julio`) and English (`/en/today-in-history/14-july`): every documented date of the day, grouped by kind, with its calendar and source, links to the previous and next day and to the whole month, and a “Page of the day” link from the home page. 732 new static pages in the sitemap. Next: guided stories of 1789–1815 linked to the monthly map.
+
+Release 7.4.1 gives a portrait to the three thinkers added in 7.3.1: Montesquieu (in profile, after Jacques-Antoine Dassier), Juan Luis Vives (anonymous, 17th century) and Hugo Grotius (workshop of Van Mierevelt, 1631), all public domain and with Spanish and English credits. Next: a page of its own for each day of “Today in History”.
+
+Release 7.4.0 gives seven people their second parent, with its source (Emperors Frederick III and Matthias; Anna of Tyrol; Isabella of Aragon, Duchess of Milan; William I and II of Meissen and Balthasar of Thuringia). The Bagrationi and Imereti branches are unchanged: the sources that can be read do not document their mothers and marriages. Next: Onorato Gaetani’s profile.
+
+Release 7.3.1 adds Montesquieu, Juan Luis Vives and Hugo Grotius, with complete Spanish and English profiles, dates in their calendar and sources. Next: the Bagrationi and Imereti branches of the family inventory.
+
+Release 7.3.0 gives the days of birth and death, with calendar and source, to 18 thinkers, scientists and writers who had only their year (from Erasmus, Spinoza, Leibniz and Voltaire to Galileo, Newton and Goethe): 31 new dates and 992 anniversaries in “Today in History”. Next: Montesquieu, Vives and Grotius, who are not yet in the tree.
+
+Release 7.2.4 dates Augsburg (mediatised on 4 March 1806) and splits the British occupation of the Ionian Islands by island: Zante (2 October 1809), Cephalonia (5 October), Kythira (12 October) and Santa Maura (16 April 1810). 180 transfers: 150 with a day, 14 with a month and 16 with only a year. Next: the day and calendar of the birth and death of thinkers and scientists who had only the year.
 
 Release 7.2.3 gives every day of the year at least one anniversary: 19 new dates with day, calendar and source for the 19 days still empty, from the death of Philip V of France (3 January) to the wedding of Arthur and Catherine of Aragon (14 November). Next: the 1789–1815 transfers still year-only.
 

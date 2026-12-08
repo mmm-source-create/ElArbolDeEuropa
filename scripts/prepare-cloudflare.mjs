@@ -44,6 +44,8 @@ export async function prepareCloudflare(source='dist', target='.cloudflare/asset
     for(const entry of await fs.readdir(path.join(source,dir),{withFileTypes:true})){
       const relative=path.join(dir,entry.name);
       if(/ \d+(?:\.|$)/.test(entry.name)||['.vite','english-meta','ssg-report.json','ssg-audit.json','map-audit'].includes(relative)){excluded.push(relative);continue;}
+      // 7.5.0: the data of each day page is already in its HTML.
+      if(/^catalogos\/(dia|day)-\d\d-\d\d\.json$/.test(relative.split(path.sep).join('/')))continue;
       if(fromHtml.has(relative))continue;
       if(entry.isSymbolicLink())throw new Error(`Unexpected symbolic link: ${relative}`);
       if(entry.isDirectory()){await fs.mkdir(path.join(target,relative),{recursive:true});await copy(relative);}

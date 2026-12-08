@@ -108,6 +108,11 @@ const S = {
   vyborg: {title: 'Bolshaya rossiyskaya entsiklopediya · Vyborgskaya guberniya', url: 'https://bigenc.ru/c/vyborgskaia-guberniia-a9af5c'},
   danzig: {title: 'Archontology · Danzig: Polity (1807–1814)', url: 'https://archontology.org/nations/poland/danzig/01_polity1.php'},
   ionian: {title: 'WorldStatesmen.org · Greece: Ionian Islands', url: 'https://worldstatesmen.org/Greece_Ionian.html'},
+  // 7.2.3
+  augsburg: {title: 'Historisches Lexikon Bayerns · Augsburg, Imperial City: Political and Social Development',
+    url: 'https://www.historisches-lexikon-bayerns.de/Lexikon/EN:Augsburg,_Imperial_City:_Political_and_Social_Development'},
+  zante: {title: 'The London Gazette, n.º 16321 (1809), p. 1927: despacho del coronel Spranger desde Zante',
+    url: 'https://thegazette.co.uk/London/issue/16321/page/1927/data.pdf'},
 };
 
 // Kinds of event, in both languages.
@@ -302,6 +307,14 @@ export const TRANSFER_DATES = Object.freeze({
   'danzig-1814': d('1814-02-19', 'posesion', S.danzig, '19 de febrero de 1814: «the possession of Danzig and its surrounding territory is restored to the King of Prussia»',
     '19 February 1814: “the possession of Danzig and its surrounding territory is restored to the King of Prussia”'),
   'jonicas-1814': d('1814-06-26', 'ocupacion', S.ionian, 'Corfú: «26 Jun 1814 British occupy Corfu»', 'Corfu: “26 Jun 1814 British occupy Corfu”'),
+  // 7.2.3
+  'augsburgo-1806': d('1806-03-04', 'posesion', S.augsburg, '«Augsburg became part of Bavaria through mediatisation on 4 March 1806»'),
+  'jonicas-1809': d('1809-10-02', 'capitulacion', S.zante, 'desembarco la noche del 1 de octubre; la guarnición capitula ese día y la proclamación está fechada el «2d October 1809»',
+    'landing on the night of 1 October; the garrison surrenders that day and the proclamation is dated “2d October 1809”'),
+  'cefalonia-1809': d('1809-10-05', 'ocupacion', S.ionian, 'Cefalonia: «5 Oct 1809 British occupy Cephalonia»', 'Cephalonia: “5 Oct 1809 British occupy Cephalonia”'),
+  'citera-1809': d('1809-10-12', 'ocupacion', S.ionian, 'Cerigo: «12 Oct 1809 British occupy Cerigo»', 'Cerigo: “12 Oct 1809 British occupy Cerigo”'),
+  'leucade-1810': d('1810-04-16', 'ocupacion', S.ionian, 'Santa Maura: «22 Mar 1810 British invasion begins»; «16 Apr 1810 British occupy Santa Maura (Leucadia)»',
+    'Santa Maura: “22 Mar 1810 British invasion begins”; “16 Apr 1810 British occupy Santa Maura (Leucadia)”'),
   'genova-1814': d('1814-04-26', 'proclamacion', S.genoa1814, 'Bentinck, «con il celebre Proclama del 26 aprile 1814», restableció la república con un gobierno provisional',
     'Bentinck, “con il celebre Proclama del 26 aprile 1814”, restored the republic with a provisional government'),
 });

@@ -2,6 +2,7 @@
 import {translatedEquivalent} from '../english/routes.js';
 import {SITE_NAME, SITE_NAME_EN, DEFAULT_SITE_URL} from '../../app/siteConfig.js';
 import {OG_DEFAULT_IMAGE, OG_DEFAULT_IMAGE_EN, OG_IMAGE_SIZE} from './ogImages.js';
+import {dayTitle,dayDescription,dayPath} from './onThisDayDates.js';
 import {personTitle,personDescription,dynastyTitle,territoryTitle,entityDescription,clip} from './seoText.js';
 export {DEFAULT_SITE_URL} from '../../app/siteConfig.js';
 // 6.0.10: Cloudflare serves both homes without the trailing slash (/es/ answers
@@ -58,6 +59,8 @@ export const CATALOG_META={
 };
 export function catalogMeta(slug,data) {
  if(slug==='inicio')return HOME_META;
+ // 7.5.0: the page of one day of «Hoy en la Historia».
+ if(/^(dia|day)-\d\d-\d\d$/.test(slug)){const en=slug.startsWith('day-'),date={month:Number(slug.slice(-5,-3)),day:Number(slug.slice(-2))},n=data?.items?.length||0;return {title:`${dayTitle(date,en?'en':'es')} — ${en?SITE_NAME_EN:SITE_NAME}`,description:dayDescription(date,n,en?'en':'es'),path:dayPath(date,en?'en':'es')};}
  if(slug==='indice')return {title:`Índice de personas de la A a la Z — ${SITE_NAME}`,description:`Las ${data.items.length} personas del Atlas por orden alfabético, con sus fechas y su casa.`,path:'/es/personas/indice'};
  if(slug==='index-en')return {title:'People from A to Z — The Tree of Europe',description:`All ${data.items.length} people in the Atlas in alphabetical order, with their dates and house.`,path:'/en/people/a-z'};
  // 6.2.4: the people catalogue describes what it lists, with the current count.
