@@ -1,0 +1,128 @@
+{
+ "MONTESQUIEU": {
+  "name": "Montesquieu",
+  "role": "Philosopher / Jurist",
+  "aliases": [
+   "Charles-Louis de Secondat",
+   "Montesquieu"
+  ],
+  "resumen": "Filósofo político y magistrado francés. En «Del espíritu de las leyes» (1748) relacionó las leyes con el clima, las costumbres y la forma de gobierno, y defendió la separación de los poderes como garantía de la libertad.",
+  "summary": "French political philosopher and magistrate. In The Spirit of the Laws (1748) he related laws to climate, customs and the form of government, and defended the separation of powers as a safeguard of liberty.",
+  "refs": [
+   {
+    "titulo": "Encyclopaedia Britannica · Montesquieu",
+    "url": "https://www.britannica.com/biography/Montesquieu"
+   },
+   {
+    "titulo": "Stanford Encyclopedia of Philosophy · Baron de Montesquieu, Charles-Louis de Secondat",
+    "url": "https://plato.stanford.edu/entries/montesquieu/"
+   }
+  ],
+  "parts": [
+   [
+    "La Brède y el Parlamento de Burdeos",
+    "La Brède and the Parlement of Bordeaux",
+    "Charles-Louis de Secondat nació en el castillo de La Brède, junto a Burdeos, el 18 de enero de 1689. Era hijo de Jacques de Secondat y de Marie-Françoise de Pesnel, que murió en 1696. Estudió en el colegio de Juilly, cerca de París, entre 1700 y 1705, y después Derecho en Burdeos; en 1708 era abogado. En 1715 se casó con Jeanne de Lartigue, protestante y rica, con la que tuvo dos hijas y un hijo. En 1716 heredó de su tío el título de barón de Montesquieu y el cargo de presidente de sala del Parlamento de Burdeos, que vendió en 1726.",
+    "Charles-Louis de Secondat was born at the château of La Brède, near Bordeaux, on 18 January 1689. He was the son of Jacques de Secondat and Marie-Françoise de Pesnel, who died in 1696. He studied at the college of Juilly, near Paris, from 1700 to 1705, and then law at Bordeaux; by 1708 he was an advocate. In 1715 he married Jeanne de Lartigue, a wealthy Protestant, with whom he had two daughters and a son. In 1716 he inherited from his uncle the title of baron de Montesquieu and the office of deputy president in the Parlement of Bordeaux, which he sold in 1726."
+   ],
+   [
+    "Las «Cartas persas» y el viaje por Europa",
+    "The Persian Letters and the journey through Europe",
+    "Las «Cartas persas», publicadas sin su nombre en 1721, satirizaban la sociedad francesa, la corte y la Iglesia a través de las cartas de dos viajeros persas, y le dieron fama inmediata. Entró en la Academia Francesa en enero de 1728. En abril de ese año partió hacia Viena y recorrió Hungría, Italia, Alemania y Holanda; desde finales de 1729 hasta la primavera de 1731 vivió en Inglaterra, cuyo sistema político le impresionó, y fue elegido miembro de la Royal Society. En 1734 publicó, también sin su nombre, las «Consideraciones sobre las causas de la grandeza de los romanos y de su decadencia».",
+    "The Persian Letters, published without his name in 1721, satirised French society, the court and the Church through the letters of two Persian travellers, and made him famous at once. He entered the Académie française in January 1728. In April of that year he left for Vienna and travelled through Hungary, Italy, Germany and Holland; from late 1729 to the spring of 1731 he lived in England, whose political system impressed him, and he was elected a fellow of the Royal Society. In 1734 he published, again without his name, the Considerations on the Causes of the Greatness of the Romans and their Decline."
+   ],
+   [
+    "«Del espíritu de las leyes»",
+    "The Spirit of the Laws",
+    "«Del espíritu de las leyes» apareció en 1748. Distingue república, monarquía y despotismo, cada uno con su principio, y explica las leyes por el clima, el territorio, el comercio y las costumbres de cada pueblo. Tomando como modelo la constitución inglesa, sostiene que la libertad exige que los poderes legislativo, ejecutivo y judicial no estén en las mismas manos. La Iglesia incluyó la obra en el Índice de libros prohibidos en 1751. Con la vista muy debilitada, Montesquieu murió de unas fiebres en París el 10 de febrero de 1755.",
+    "The Spirit of the Laws appeared in 1748. It distinguishes republic, monarchy and despotism, each with its principle, and explains laws by the climate, territory, trade and customs of each people. Taking the English constitution as its model, it holds that liberty requires that the legislative, executive and judicial powers not be in the same hands. The Church placed the work on the Index of Forbidden Books in 1751. His sight much weakened, Montesquieu died of a fever in Paris on 10 February 1755."
+   ]
+  ]
+ },
+ "JUANLUISVIVES": {
+  "name": "Juan Luis Vives",
+  "role": "Humanist / Philosopher",
+  "aliases": [
+   "Joan Lluís Vives",
+   "Joannes Ludovicus Vives",
+   "Vives"
+  ],
+  "resumen": "Humanista valenciano de familia judeoconversa, amigo de Erasmo. Desde Brujas escribió sobre la educación de la mujer, la asistencia a los pobres y la reforma de los saberes, y sirvió a Catalina de Aragón en Inglaterra.",
+  "summary": "Valencian humanist of a converso family and a friend of Erasmus. From Bruges he wrote on the education of women, relief of the poor and the reform of learning, and served Catherine of Aragon in England.",
+  "refs": [
+   {
+    "titulo": "Stanford Encyclopedia of Philosophy · Juan Luis Vives",
+    "url": "https://plato.stanford.edu/entries/vives/"
+   },
+   {
+    "titulo": "Encyclopaedia Britannica · Juan Luis Vives",
+    "url": "https://www.britannica.com/biography/Juan-Luis-Vives"
+   }
+  ],
+  "parts": [
+   [
+    "Valencia y París",
+    "Valencia and Paris",
+    "Nació en Valencia el 6 de marzo de 1493. Sus padres, comerciantes de paños, eran judíos convertidos al catolicismo. En 1509 se marchó a estudiar a París, de donde salió en 1514 sin graduarse. No volvió a España: su padre, Luis Vives Valeriola, procesado por la Inquisición en 1477 y de nuevo en 1522, murió en la hoguera en 1524, y los restos de su madre, Blanquina March, muerta de peste en 1508, fueron exhumados y quemados años después.",
+    "He was born in Valencia on 6 March 1493. His parents, cloth merchants, were Jews who had converted to Catholicism. In 1509 he went to study in Paris, which he left in 1514 without a degree. He never returned to Spain: his father, Luis Vives Valeriola, tried by the Inquisition in 1477 and again in 1522, was burned at the stake in 1524, and the remains of his mother, Blanquina March, who had died of plague in 1508, were exhumed and burned years later."
+   ],
+   [
+    "Brujas, Lovaina e Inglaterra",
+    "Bruges, Louvain and England",
+    "Se estableció en Brujas en 1514 y entre 1517 y 1521 vivió en Lovaina, donde enseñó en el Colegio Trilingüe y trató a Erasmo, que le encargó la edición comentada de «La ciudad de Dios» de san Agustín (1522). Entre 1523 y 1528 viajó seis veces a Inglaterra: frecuentó la corte de Enrique VIII y Catalina de Aragón, enseñó en Oxford y orientó la educación de la princesa María. Al ponerse del lado de la reina en el divorcio, perdió en 1528 el favor del rey y pasó un tiempo bajo arresto. En 1524 se había casado en Brujas con Margarita Valldaura.",
+    "He settled in Bruges in 1514 and from 1517 to 1521 lived in Louvain, where he taught at the Collegium Trilingue and came to know Erasmus, who commissioned from him the annotated edition of Augustine’s City of God (1522). Between 1523 and 1528 he travelled six times to England: he attended the court of Henry VIII and Catherine of Aragon, taught at Oxford and guided the education of Princess Mary. Taking the queen’s side over the divorce, he lost the king’s favour in 1528 and spent a time under arrest. In 1524 he had married Margarita Valldaura in Bruges."
+   ],
+   [
+    "La mujer, los pobres y los saberes",
+    "Women, the poor and learning",
+    "«De la instrucción de la mujer cristiana» (1524) defendió la educación de las mujeres; «Del socorro de los pobres» (1526) propuso a los magistrados de Brujas organizar la asistencia pública y dar trabajo a los pobres; «De las disciplinas» (1531) criticó la enseñanza escolástica y planteó una reforma de todos los saberes; «Del alma y la vida» (1538) estudió las pasiones y la memoria a partir de la observación. Murió en Brujas el 6 de mayo de 1540.",
+    "The Education of a Christian Woman (1524) defended the education of women; On Assistance to the Poor (1526) urged the magistrates of Bruges to organise public relief and give work to the poor; On the Disciplines (1531) criticised scholastic teaching and set out a reform of all learning; On the Soul and Life (1538) studied the passions and memory through observation. He died in Bruges on 6 May 1540."
+   ]
+  ]
+ },
+ "HUGOGROCIO": {
+  "name": "Hugo Grotius",
+  "role": "Jurist / Philosopher",
+  "aliases": [
+   "Hugo Grotius",
+   "Huig de Groot",
+   "Grocio"
+  ],
+  "resumen": "Jurista y humanista holandés, llamado padre del derecho internacional. Defendió la libertad de los mares y, en «Del derecho de la guerra y de la paz» (1625), fundó en el derecho natural las reglas que obligan a los Estados.",
+  "summary": "Dutch jurist and humanist, called the father of international law. He defended the freedom of the seas and, in On the Law of War and Peace (1625), grounded in natural law the rules that bind states.",
+  "refs": [
+   {
+    "titulo": "Encyclopaedia Britannica · Hugo Grotius",
+    "url": "https://www.britannica.com/biography/Hugo-Grotius"
+   },
+   {
+    "titulo": "Encyclopaedia Britannica · Hugo Grotius: Later life",
+    "url": "https://www.britannica.com/biography/Hugo-Grotius/Later-life"
+   },
+   {
+    "titulo": "Stanford Encyclopedia of Philosophy · Hugo Grotius",
+    "url": "https://plato.stanford.edu/entries/grotius/"
+   }
+  ],
+  "parts": [
+   [
+    "El «milagro de Holanda»",
+    "The “miracle of Holland”",
+    "Hugo de Groot nació en Delft el 10 de abril de 1583; su padre era burgomaestre de la ciudad y curador de la Universidad de Leiden. Entró en la facultad de Artes de Leiden con once años y estudió con José Justo Escalígero; Enrique IV de Francia lo llamó «el milagro de Holanda». En 1599 se estableció como abogado en La Haya y en 1607 fue nombrado abogado fiscal de Holanda, Zelanda y Frisia Occidental. En 1609 publicó «Mare liberum», un capítulo de su obra inédita sobre el derecho de presa, en defensa de la libre navegación.",
+    "Hugo de Groot was born at Delft on 10 April 1583; his father was burgomaster of the city and curator of Leiden University. He entered the arts faculty of Leiden at eleven and studied under Joseph Justus Scaliger; Henry IV of France called him “the miracle of Holland”. In 1599 he set up as an advocate at The Hague and in 1607 he was appointed advocate-fiscal of Holland, Zeeland and West Friesland. In 1609 he published Mare liberum, a chapter of his unpublished work on the law of prize, in defence of free navigation."
+   ],
+   [
+    "Loevestein y el exilio",
+    "Loevestein and exile",
+    "Partidario de Oldenbarnevelt en las disputas religiosas y políticas de las Provincias Unidas, fue detenido en 1618 tras el golpe de Mauricio de Nassau y condenado a prisión perpetua en el castillo de Loevestein. En 1621, con ayuda de su esposa, escapó escondido en un baúl de libros, huyó a Amberes y se instaló en París, donde vivió hasta 1631 bajo la protección de Luis XIII. Allí publicó en 1625 «Del derecho de la guerra y de la paz», que funda en el derecho natural las normas que han de respetar los Estados en la guerra y en la paz, y en 1627 «De la verdad de la religión cristiana».",
+    "A supporter of Oldenbarnevelt in the religious and political disputes of the United Provinces, he was arrested in 1618 after Maurice of Nassau’s coup and sentenced to life imprisonment in Loevestein castle. In 1621, with his wife’s help, he escaped hidden in a chest of books, fled to Antwerp and settled in Paris, where he lived until 1631 under the protection of Louis XIII. There he published in 1625 On the Law of War and Peace, which grounds in natural law the rules that states must respect in war and peace, and in 1627 On the Truth of the Christian Religion."
+   ],
+   [
+    "Embajador de Suecia",
+    "Ambassador of Sweden",
+    "Volvió a Holanda en 1631, pero en 1632, amenazado de nuevo con la cárcel, se marchó a Hamburgo. En 1634 aceptó el cargo de embajador de Suecia en Francia, con la ciudadanía sueca, y lo desempeñó hasta 1644. El 12 de agosto de 1645 salió de Estocolmo hacia Lübeck; su barco naufragó en la costa de Pomerania y murió agotado en Rostock el 28 de agosto de 1645.",
+    "He returned to Holland in 1631, but in 1632, threatened again with arrest, he left for Hamburg. In 1634 he accepted the post of Swedish ambassador to France, with Swedish citizenship, and held it until 1644. On 12 August 1645 he left Stockholm for Lübeck; his ship was wrecked on the coast of Pomerania and he died of exhaustion at Rostock on 28 August 1645."
+   ]
+  ]
+ }
+}

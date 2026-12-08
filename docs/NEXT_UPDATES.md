@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[7.3.1](releases/7.3.1.md) añade a Montesquieu, Juan Luis Vives y Hugo Grocio, con ficha completa en español y en inglés, fechas con su calendario y fuentes. Siguiente: las ramas Bagrationi e Imericia del inventario de familias.
+
 [7.3.0](releases/7.3.0.md) da el día de nacimiento y de muerte, con su calendario y fuente, a 18 pensadores, científicos y escritores que solo tenían año (de Erasmo, Spinoza, Leibniz y Voltaire a Galileo, Newton y Goethe): 31 fechas nuevas y 992 efemérides en «Hoy en la Historia». Siguiente: Montesquieu, Vives y Grocio, que aún no están en el árbol.
 
 [7.2.4](releases/7.2.4.md) fecha Augsburgo (mediatizada el 4 de marzo de 1806) y separa por isla la ocupación británica de las Jónicas: Zante (2 de octubre de 1809), Cefalonia (5 de octubre), Citera (12 de octubre) y Santa Maura (16 de abril de 1810). 180 traspasos: 150 con día, 14 con mes y 16 solo con año. Siguiente: el día y el calendario del nacimiento y la muerte de los pensadores y científicos que solo tenían año.
@@ -49,6 +51,8 @@
 [6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy.
 
 [6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
+
+Release 7.3.1 adds Montesquieu, Juan Luis Vives and Hugo Grotius, with complete Spanish and English profiles, dates in their calendar and sources. Next: the Bagrationi and Imereti branches of the family inventory.
 
 Release 7.3.0 gives the days of birth and death, with calendar and source, to 18 thinkers, scientists and writers who had only their year (from Erasmus, Spinoza, Leibniz and Voltaire to Galileo, Newton and Goethe): 31 new dates and 992 anniversaries in “Today in History”. Next: Montesquieu, Vives and Grotius, who are not yet in the tree.
 
