@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[7.2.4](releases/7.2.4.md) fecha Augsburgo (mediatizada el 4 de marzo de 1806) y separa por isla la ocupación británica de las Jónicas: Zante (2 de octubre de 1809), Cefalonia (5 de octubre), Citera (12 de octubre) y Santa Maura (16 de abril de 1810). 180 traspasos: 150 con día, 14 con mes y 16 solo con año. Siguiente: el día y el calendario del nacimiento y la muerte de los pensadores y científicos que solo tenían año.
+
 [7.2.3](releases/7.2.3.md) da al menos una efeméride a cada día del año: 19 fechas nuevas con día, calendario y fuente para los 19 días que seguían vacíos, de la muerte de Felipe V de Francia (3 de enero) a la boda de Arturo de Gales y Catalina de Aragón (14 de noviembre). Siguiente: los traspasos de 1789–1815 que siguen solo con año.
 
 [7.2.2](releases/7.2.2.md) lleva el enlace a Gnonai a un botón azul en la cabecera de la ficha, junto a «Volver a personas», en lugar del bloque al final.
@@ -45,6 +47,8 @@
 [6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy.
 
 [6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
+
+Release 7.2.4 dates Augsburg (mediatised on 4 March 1806) and splits the British occupation of the Ionian Islands by island: Zante (2 October 1809), Cephalonia (5 October), Kythira (12 October) and Santa Maura (16 April 1810). 180 transfers: 150 with a day, 14 with a month and 16 with only a year. Next: the day and calendar of the birth and death of thinkers and scientists who had only the year.
 
 Release 7.2.3 gives every day of the year at least one anniversary: 19 new dates with day, calendar and source for the 19 days still empty, from the death of Philip V of France (3 January) to the wedding of Arthur and Catherine of Aragon (14 November). Next: the 1789–1815 transfers still year-only.
 
