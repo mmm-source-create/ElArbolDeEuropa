@@ -27,6 +27,7 @@
 .public-site .public-gnonai { border: 1px solid #2340c8; background: #2340c8; color: #fff; }
 .public-site .public-gnonai:hover { border-color: #1b32a0; background: #1b32a0; color: #fff; }
 .public-site .public-gnonai:focus-visible { outline: 2px solid #9db0ff; outline-offset: 2px; }
+.public-gnonai .public-gnonai-mark { width: 22px; height: 22px; margin: -5px 0 -5px -5px; }
 .public-hero-stats { margin: 34px auto 0; max-width: 780px; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); border-top: 1px solid #d8ceb7; border-bottom: 1px solid #d8ceb7; }
 .public-hero-stats > span { padding: 16px 8px; display: grid; gap: 3px; color: var(--eade-muted-soft); font-size: var(--fs-2xs, 10px); text-transform: uppercase; letter-spacing: .5px; }
 .public-hero-stats strong { color: var(--eade-wine); font: 600 var(--fs-2xl, 22px)/1 "Iowan Old Style", "Palatino Linotype", Georgia, serif; }
@@ -116,6 +117,12 @@ button.public-door-card { width: 100%; font: inherit; }
 .public-content-card h2 { margin: 5px 0 14px; font: 600 var(--fs-2xl, 22px)/1.08 "Iowan Old Style", "Palatino Linotype", Georgia, serif; }
 .public-content-card p { margin: 7px 0; color: #665d4e; font-size: var(--fs-xs, 11px); line-height: 1.5; }
 .public-content-card p a { color: var(--eade-wine); text-decoration: none; }
+.public-gnonai-mark { flex: none; color: #2340c8; }
+.public-gnonai-tile { fill: #fff; stroke: #e3e0d7; stroke-width: 1.5; }
+.public-gnonai-dots { fill: #fff; }
+html[data-eade-theme="dark"] .public-gnonai-mark { color: #9db0ff; }
+html[data-eade-theme="dark"] .public-gnonai-tile { fill: #12151d; stroke: #2c3343; }
+html[data-eade-theme="dark"] .public-gnonai-dots { fill: #12151d; }
 .public-reigns { margin-top: 14px; display: grid; gap: 5px; }
 .public-reigns > strong { margin-bottom: 2px; color: #4d453b; font-size: var(--fs-2xs, 10px); }
 .public-reigns > div { padding: 6px 8px; display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 7px; border-radius: var(--r-sm, 6px); background: #f5eee0; color: #675c4d; font-size: var(--fs-2xs, 10px); }
