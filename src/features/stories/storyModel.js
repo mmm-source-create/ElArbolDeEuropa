@@ -1,4 +1,14 @@
+import { parseMonth } from '../../domain/time/atlasDate.js';
 export const STORY_PROGRESS_KEY = 'eade.storyProgress.v1';
+// 7.5.1 · A chapter of 1789–1815 may carry its month (fecha, YYYY-MM): the Atlas opens that month's map.
+const STEP_MONTHS = {es: ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'], en: ['January','February','March','April','May','June','July','August','September','October','November','December']};
+export const stepMonth = step => { const month = parseMonth(step?.fecha); return month && Number(month.slice(0, 4)) === step.anio ? month : null; };
+export function stepDateLabel(step, locale = 'es') {
+  const month = stepMonth(step);
+  if (!month) return String(step?.anio ?? '');
+  const name = STEP_MONTHS[locale === 'en' ? 'en' : 'es'][Number(month.slice(5)) - 1];
+  return locale === 'en' ? `${name} ${step.anio}` : `${name} de ${step.anio}`;
+}
 export function storyPath(slug, chapter = null) {
   return `/es/historia/${encodeURIComponent(slug)}${chapter ? `/capitulo/${chapter}` : ''}`;
 }
@@ -63,6 +73,7 @@ export function storyAtlasUrl(story, chapter, locale = story.path?.startsWith('/
   const atlasRoot = locale === 'en' ? '/en/' : '/es/';
   if (!step) return `${atlasRoot}?atlas=1`;
   const params = new URLSearchParams({ atlas: '1', vista: 'ambos', anio: String(step.anio), historia: story.id, paso: String(chapter), regreso: storyChapterPath(story, chapter, locale) });
+  if (stepMonth(step)) params.set('fecha', stepMonth(step));
   storyPeopleIds(story).forEach(id => params.append('seleccion', id));
   storyStepIds(story, chapter).forEach(id => params.append('resaltar', id));
   return `${atlasRoot}?${params}`;

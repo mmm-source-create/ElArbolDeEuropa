@@ -1,6 +1,6 @@
 import { TRANSLATED_STORIES } from '../english/routes.js';
 import { slugPublico } from '../../domain/people/personPresentation.js';
-import { safeStoryReturn, storyPeopleIds, storyStepIds } from '../stories/storyModel.js';
+import { safeStoryReturn, storyPeopleIds, storyStepIds, stepMonth } from '../stories/storyModel.js';
 
 const available = story => story?.disponible !== false && Array.isArray(story?.pasos) && story.pasos.length > 0;
 const spanishSlug = story => TRANSLATED_STORIES.find(item => item.id === story.id)?.es
@@ -87,6 +87,9 @@ export function writeStoryNavigation(url, story, index, returnPath = null, ids =
   stepIds.forEach(id => url.searchParams.append('resaltar', id));
   if (Number.isFinite(story.pasos[chapter - 1].anio)) url.searchParams.set('anio', String(story.pasos[chapter - 1].anio));
   else url.searchParams.delete('anio');
+  // 7.5.1: the month of the chapter, when it has one.
+  if (stepMonth(story.pasos[chapter - 1])) url.searchParams.set('fecha', stepMonth(story.pasos[chapter - 1]));
+  else url.searchParams.delete('fecha');
   if (selectedIds.includes(selectedPerson)) url.searchParams.set('persona', selectedPerson);
   else {
     const primary = stepIds.find(id => selectedIds.includes(id));

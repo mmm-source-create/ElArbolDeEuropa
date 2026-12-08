@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[7.5.1](releases/7.5.1.md) añade la historia guiada «De la Bastilla a Waterloo», en español e inglés: trece capítulos de julio de 1789 a junio de 1815 (la Bastilla, Valmy, la ejecución de Luis XVI, Campoformio, la coronación, Austerlitz, el fin del Sacro Imperio, Tilsit, Bayona, Borodinó, Leipzig, Fontainebleau y Viena y Waterloo). Los capítulos de las historias pueden llevar ahora su mes: el Atlas abre el mapa mensual de ese mes y la cabecera lo nombra. Siguiente: más capítulos con mes en las historias de 1789–1815 y los traspasos que siguen solo con año.
+
 [7.5.0](releases/7.5.0.md) da a cada día del año una página propia, en español (`/es/hoy-en-la-historia/14-de-julio`) y en inglés (`/en/today-in-history/14-july`): todas las fechas documentadas del día, agrupadas por tipo, con su calendario y su fuente, enlaces al día anterior, al siguiente y a todo el mes, y un enlace «Página del día» desde la portada. 732 páginas estáticas nuevas en el mapa del sitio. Siguiente: historias guiadas de 1789–1815 enlazadas con el mapa mensual.
 
 [7.4.1](releases/7.4.1.md) pone retrato a los tres pensadores añadidos en la 7.3.1: Montesquieu (de perfil, a partir de Jacques-Antoine Dassier), Juan Luis Vives (anónimo del siglo XVII) y Hugo Grocio (taller de Van Mierevelt, 1631), todos de dominio público y con créditos en español e inglés. Siguiente: una página propia para cada día de «Hoy en la Historia».
@@ -57,6 +59,8 @@
 [6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy.
 
 [6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
+
+Release 7.5.1 adds the guided story “From the Bastille to Waterloo”, in Spanish and English: thirteen chapters from July 1789 to June 1815 (the Bastille, Valmy, the execution of Louis XVI, Campo Formio, the coronation, Austerlitz, the end of the Holy Roman Empire, Tilsit, Bayonne, Borodino, Leipzig, Fontainebleau, and Vienna and Waterloo). Story chapters can now carry their month: the Atlas opens that month's map and the heading names it. Next: more chapters with a month in the 1789–1815 stories and the transfers still year-only.
 
 Release 7.5.0 gives every day of the year a page of its own, in Spanish (`/es/hoy-en-la-historia/14-de-julio`) and English (`/en/today-in-history/14-july`): every documented date of the day, grouped by kind, with its calendar and source, links to the previous and next day and to the whole month, and a “Page of the day” link from the home page. 732 new static pages in the sitemap. Next: guided stories of 1789–1815 linked to the monthly map.
 

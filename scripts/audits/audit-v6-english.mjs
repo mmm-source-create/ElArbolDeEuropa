@@ -65,14 +65,14 @@ if(V6_DYNASTIES.length!==493)errors.push(`pending dynasties total: ${V6_DYNASTIE
 if(V6_TERRITORIES.length!==1032)errors.push(`pending territories total: ${V6_TERRITORIES.length}/1032`);
 // 6.1.2: ten dynasty stories.
 // 6.1.3: six more stories.
-if(Object.keys(V6_STORIES).length!==56)errors.push(`pending story entries total: ${Object.keys(V6_STORIES).length}/56`);
+if(Object.keys(V6_STORIES).length!==57)errors.push(`pending story entries total: ${Object.keys(V6_STORIES).length}/57`);
 if(Object.keys(COMPLETE_ENGLISH_PROFILES).length!==PERSONAS.length)errors.push(`complete people total: ${Object.keys(COMPLETE_ENGLISH_PROFILES).length}/${PERSONAS.length}`);
 // 6.4.5: the houses of Ivrea-Chalon and Molina.
 // 6.4.6: the Ivrea trunk.
 if(ENGLISH_DYNASTIES.length!==569)errors.push(`complete dynasties total: ${ENGLISH_DYNASTIES.length}/569`);
 // 6.8.0: the United Kingdom, the Austrian Empire and the kingdoms of Italy, Holland and Westphalia.
 if(ENGLISH_TERRITORIES.length!==1044)errors.push(`complete territories total: ${ENGLISH_TERRITORIES.length}/1044`);
-if(TRANSLATED_STORIES.filter(story=>story.chapters>0).length!==60)errors.push(`complete stories total: ${TRANSLATED_STORIES.filter(story=>story.chapters>0).length}/60`);
+if(TRANSLATED_STORIES.filter(story=>story.chapters>0).length!==61)errors.push(`complete stories total: ${TRANSLATED_STORIES.filter(story=>story.chapters>0).length}/61`);
 if(TRANSLATED_STORIES.filter(story=>story.chapters===0).length!==0)errors.push(`planned story cards total: ${TRANSLATED_STORIES.filter(story=>story.chapters===0).length}/0`);
 unique(V6_DYNASTIES.map(item=>item.en),'dynasty slugs');
 unique(V6_TERRITORIES.map(item=>item.en),'territory slugs');

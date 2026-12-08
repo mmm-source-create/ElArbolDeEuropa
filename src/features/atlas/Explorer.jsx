@@ -6,7 +6,7 @@ import {atlasFilterOptions,personMatchesTerritory} from '../../domain/filters/at
 import {buildTimelineRows} from './timelineLayout.js';
 import {translatedEquivalent} from '../english/routes.js';
 import { familyIndex, familyIds, atlasIdsFromLocation, writeAtlasIds } from './progressiveAtlas.js';
-import { safeStoryReturn, storyPeopleIds, saveStoryProgress } from '../stories/storyModel.js';
+import { safeStoryReturn, storyPeopleIds, saveStoryProgress, stepMonth } from '../stories/storyModel.js';
 import {resolveStoryNavigation, writeStoryNavigation} from './storyNavigation.js';
 import "../../styles/app.css";
 import React, { useState, useRef, useEffect, useLayoutEffect, useCallback, useMemo } from "react";
@@ -1062,6 +1062,8 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     setTimelineMode("ambos");
     setAnioGlobal(paso.anio);
     setAnioInput(String(paso.anio));
+    // 7.5.1: a chapter with a month opens that month's map.
+    setFechaMes(stepMonth(paso));
     setEventoSeleccionadoId(paso.eventoId || null);
     const personaId = paso.persona || (paso.personas || []).find((id) => BY_ID[id]);
     if (!personaId && atlasIds?.length) centerOn(atlasIds[0]);
