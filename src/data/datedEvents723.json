@@ -1,0 +1,578 @@
+[
+  {
+    "id": "key723-death-fel5fra",
+    "seleccion": "7.2.3",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Felipe V de Francia",
+      "en": "Death of Philip V of France"
+    },
+    "personas": [
+      "FEL5FRA"
+    ],
+    "inicio": {
+      "valor": "1322-01-03",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Philip V",
+        "url": "https://www.britannica.com/biography/Philip-V-king-of-France",
+        "locator": "Encabezamiento del artículo: «died Jan. 3, 1322».",
+        "locatorEn": "Article heading: “died Jan. 3, 1322”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FEL5FRA"
+    }
+  },
+  {
+    "id": "key723-five-members-1642",
+    "seleccion": "7.2.3",
+    "tipo": "acontecimiento",
+    "titulo": {
+      "es": "Carlos I entra en los Comunes para arrestar a cinco diputados",
+      "en": "Charles I enters the Commons to arrest five members"
+    },
+    "personas": [
+      "CARLOS1ING"
+    ],
+    "inicio": {
+      "valor": "1642-01-04",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History Revealed · 4 January: On this day in history",
+        "url": "https://historyrevealed.com/on-this-day/4-january-on-this-day-in-history",
+        "locator": "Entrada de 1642: Carlos I entra en la Cámara de los Comunes para arrestar a Pym, Hampden, Haselrig, Holles y Strode («I see the birds have flown»).",
+        "locatorEn": "1642 entry: Charles I enters the House of Commons to arrest Pym, Hampden, Haselrig, Holles and Strode (“I see the birds have flown”)."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CARLOS1ING"
+    }
+  },
+  {
+    "id": "key723-murat-austria-1814",
+    "seleccion": "7.2.3",
+    "tipo": "tratado",
+    "titulo": {
+      "es": "Murat firma un tratado con Austria que le garantiza el trono de Nápoles",
+      "en": "Murat signs a treaty by which Austria guarantees him the throne of Naples"
+    },
+    "personas": [
+      "JOAQUINMURAT"
+    ],
+    "inicio": {
+      "valor": "1814-01-11",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica (1911) · Murat, Joachim",
+        "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Murat,_Joachim",
+        "locator": "«the signature, on the 11th of January 1814, of a treaty by which Austria guaranteed to Murat the throne of Naples».",
+        "locatorEn": "“the signature, on the 11th of January 1814, of a treaty by which Austria guaranteed to Murat the throne of Naples”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOAQUINMURAT"
+    }
+  },
+  {
+    "id": "key723-coronation-isabel1ing-1559",
+    "seleccion": "7.2.3",
+    "tipo": "coronacion",
+    "titulo": {
+      "es": "Coronación de Isabel I de Inglaterra en la abadía de Westminster",
+      "en": "Coronation of Elizabeth I of England in Westminster Abbey"
+    },
+    "personas": [
+      "ISABEL1ING"
+    ],
+    "inicio": {
+      "valor": "1559-01-15",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "HISTORY · Elizabeth I crowned Queen of England",
+        "url": "https://www.history.com/this-day-in-history/elizabeth-crowned-queen-of-england",
+        "locator": "Fecha de la entrada: «January 15, 1559».",
+        "locatorEn": "Entry date: “January 15, 1559”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ISABEL1ING"
+    }
+  },
+  {
+    "id": "key723-gembloux-1578",
+    "seleccion": "7.2.3",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Gembloux",
+      "en": "Battle of Gembloux"
+    },
+    "personas": [
+      "DONJUANAUST",
+      "ALEJFARNESIO"
+    ],
+    "inicio": {
+      "valor": "1578-01-31",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "El Debate · El 31 de enero, día de los Tercios",
+        "url": "https://www.eldebate.com/historia/20240131/31-enero-dia-tercios_171111.html",
+        "locator": "«El 31 de enero de 1578 se celebró la batalla de Gembloux»; vencen don Juan de Austria y Alejandro Farnesio.",
+        "locatorEn": "“El 31 de enero de 1578 se celebró la batalla de Gembloux” (the battle of Gembloux was fought on 31 January 1578); John of Austria and Alexander Farnese win."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "DONJUANAUST"
+    }
+  },
+  {
+    "id": "key723-maxim1-emperor-elect-1508",
+    "seleccion": "7.2.3",
+    "tipo": "acto",
+    "titulo": {
+      "es": "Maximiliano I toma el título de emperador electo de los romanos",
+      "en": "Maximilian I takes the title of Roman emperor-elect"
+    },
+    "personas": [
+      "MAXIM1",
+      "PAPA_JULIO2"
+    ],
+    "inicio": {
+      "valor": "1508-02-04",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Maximilian I",
+        "url": "https://www.britannica.com/biography/Maximilian-I-Holy-Roman-emperor",
+        "locator": "«the title of Roman emperor-elect that was bestowed on him with the consent of Pope Julius II on February 4, 1508».",
+        "locatorEn": "“the title of Roman emperor-elect that was bestowed on him with the consent of Pope Julius II on February 4, 1508”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MAXIM1"
+    }
+  },
+  {
+    "id": "key723-death-saladin",
+    "seleccion": "7.2.3",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Saladino",
+      "en": "Death of Saladin"
+    },
+    "personas": [
+      "SALADIN"
+    ],
+    "inicio": {
+      "valor": "1193-03-04",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Saladin (resumen)",
+        "url": "https://www.britannica.com/summary/Saladin",
+        "locator": "Resumen: «died March 4, 1193, Damascus».",
+        "locatorEn": "Summary: “died March 4, 1193, Damascus”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "SALADIN"
+    }
+  },
+  {
+    "id": "key723-birth-david2scot",
+    "seleccion": "7.2.3",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de David II de Escocia",
+      "en": "Birth of David II of Scotland"
+    },
+    "personas": [
+      "DAVID2SCOT"
+    ],
+    "inicio": {
+      "valor": "1324-03-05",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · David II",
+        "url": "https://www.britannica.com/biography/David-II",
+        "locator": "Encabezamiento del artículo: «born March 5, 1324, Dunfermline».",
+        "locatorEn": "Article heading: “born March 5, 1324, Dunfermline”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "DAVID2SCOT"
+    }
+  },
+  {
+    "id": "key723-death-william3orange",
+    "seleccion": "7.2.3",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Guillermo III de Inglaterra",
+      "en": "Death of William III of England"
+    },
+    "personas": [
+      "WILLIAM3ORANGE"
+    ],
+    "inicio": {
+      "valor": "1702-03-08",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · William III",
+        "url": "https://www.britannica.com/biography/William-III-king-of-England-Scotland-and-Ireland",
+        "locator": "Encabezamiento del artículo: «died March 19 [March 8], 1702, London»; la fecha entre corchetes es la de estilo antiguo.",
+        "locatorEn": "Article heading: “died March 19 [March 8], 1702, London”; the bracketed date is Old Style."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "WILLIAM3ORANGE"
+    }
+  },
+  {
+    "id": "key723-worms-1521",
+    "seleccion": "7.2.3",
+    "tipo": "comparecencia",
+    "titulo": {
+      "es": "Lutero se niega a retractarse ante la Dieta de Worms",
+      "en": "Luther refuses to recant before the Diet of Worms"
+    },
+    "personas": [
+      "LUTERO",
+      "CARLOS5"
+    ],
+    "inicio": {
+      "valor": "1521-04-18",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "HISTORY · Martin Luther defiant at Diet of Worms",
+        "url": "https://www.history.com/this-day-in-history/april-18/luther-defiant-at-diet-of-worms",
+        "locator": "Fecha de la entrada: «April 18, 1521».",
+        "locatorEn": "Entry date: “April 18, 1521”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUTERO"
+    }
+  },
+  {
+    "id": "key723-napoleon-italy-1805",
+    "seleccion": "7.2.3",
+    "tipo": "coronacion",
+    "titulo": {
+      "es": "Napoleón se corona rey de Italia en Milán",
+      "en": "Napoleon is crowned King of Italy in Milan"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1805-05-26",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Fondation Napoléon · Napoleon crowned king of Italy, 26 May 1805 in Milan",
+        "url": "https://www.napoleon.org/en/history-of-the-two-empires/close-up/a-close-up-on-napoleon-crowned-king-of-italy-26-may-1805-in-milan",
+        "locator": "«It was in Milan, on 26 May 1805, that Napoleon was crowned King of Italy.»",
+        "locatorEn": "“It was in Milan, on 26 May 1805, that Napoleon was crowned King of Italy.”"
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key723-coronation-anabolena-1533",
+    "seleccion": "7.2.3",
+    "tipo": "coronacion",
+    "titulo": {
+      "es": "Coronación de Ana Bolena en la abadía de Westminster",
+      "en": "Coronation of Anne Boleyn in Westminster Abbey"
+    },
+    "personas": [
+      "ANABOLENA",
+      "ENRIQ8ING"
+    ],
+    "inicio": {
+      "valor": "1533-06-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Westminster Abbey · Anne Boleyn",
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/anne-boleyn-2nd-wife-of-henry-viii",
+        "locator": "Coronada en la abadía por Thomas Cranmer «on Whit Sunday 1st June 1533».",
+        "locatorEn": "Crowned in the Abbey by Thomas Cranmer “on Whit Sunday 1st June 1533”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANABOLENA"
+    }
+  },
+  {
+    "id": "key723-malta-1798",
+    "seleccion": "7.2.3",
+    "tipo": "conquista",
+    "titulo": {
+      "es": "Los caballeros de Malta capitulan ante Bonaparte",
+      "en": "The Knights of Malta surrender to Bonaparte"
+    },
+    "personas": [
+      "NAPOLEON1"
+    ],
+    "inicio": {
+      "valor": "1798-06-12",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Fondation Napoléon · La capitulation de Malte",
+        "url": "https://www.napoleon.org/magazine/revues-de-presse/la-capitulation-de-malte/",
+        "locator": "«Après un siège de 3 jours, du 9 au 11 juin 1798, les Chevaliers de l’Ordre de Malte capitulent le 12.»",
+        "locatorEn": "“Après un siège de 3 jours, du 9 au 11 juin 1798, les Chevaliers de l’Ordre de Malte capitulent le 12” (the Knights capitulate on the 12th)."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key723-luther-marriage-1525",
+    "seleccion": "7.2.3",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Lutero se casa con Catalina de Bora",
+      "en": "Luther marries Katharina von Bora"
+    },
+    "personas": [
+      "LUTERO"
+    ],
+    "inicio": {
+      "valor": "1525-06-13",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Katherina von Bora",
+        "url": "https://www.britannica.com/biography/Katherina-von-Bora",
+        "locator": "«June 13, 1525, Luther married Katherine of Bora, a former nun».",
+        "locatorEn": "“June 13, 1525, Luther married Katherine of Bora, a former nun”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUTERO"
+    }
+  },
+  {
+    "id": "key723-noche-triste-1520",
+    "seleccion": "7.2.3",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "La Noche Triste: los españoles de Cortés huyen de Tenochtitlan",
+      "en": "La Noche Triste: Cortés’s Spaniards flee Tenochtitlan"
+    },
+    "personas": [
+      "HERNANCORTES"
+    ],
+    "inicio": {
+      "valor": "1520-06-30",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "HISTORY · Spanish retreat from Aztec capital",
+        "url": "https://www.history.com/this-day-in-history/june-30/spanish-retreat-from-aztec-capital",
+        "locator": "Fecha de la entrada: «June 30, 1520».",
+        "locatorEn": "Entry date: “June 30, 1520”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "HERNANCORTES"
+    }
+  },
+  {
+    "id": "key723-defenestration-1419",
+    "seleccion": "7.2.3",
+    "tipo": "revuelta",
+    "titulo": {
+      "es": "Primera defenestración de Praga",
+      "en": "First Defenestration of Prague"
+    },
+    "personas": [
+      "WEN4LUX"
+    ],
+    "inicio": {
+      "valor": "1419-07-30",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopedia.com · Prague, Defenestration of",
+        "url": "https://www.encyclopedia.com/history/modern-europe/ancient-history-middle-ages-and-feudalism/defenestration-prague",
+        "locator": "«The first Defenestration of Prague occurred on 30 July 1419, when radical Hussites…».",
+        "locatorEn": "“The first Defenestration of Prague occurred on 30 July 1419, when radical Hussites…”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "WEN4LUX"
+    }
+  },
+  {
+    "id": "key723-death-wen4lux",
+    "seleccion": "7.2.3",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Fallecimiento de Wenceslao IV",
+      "en": "Death of Wenceslas IV"
+    },
+    "personas": [
+      "WEN4LUX"
+    ],
+    "inicio": {
+      "valor": "1419-08-16",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Encyclopaedia Britannica · Wenceslas",
+        "url": "https://www.britannica.com/biography/Wenceslas",
+        "locator": "Encabezamiento del artículo: «born Feb. 26, 1361, Nürnberg—died Aug. 16, 1419, Prague».",
+        "locatorEn": "Article heading: “born Feb. 26, 1361, Nürnberg—died Aug. 16, 1419, Prague”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "WEN4LUX"
+    }
+  },
+  {
+    "id": "key723-berlin-1806",
+    "seleccion": "7.2.3",
+    "tipo": "conquista",
+    "titulo": {
+      "es": "Napoleón entra en Berlín",
+      "en": "Napoleon enters Berlin"
+    },
+    "personas": [
+      "NAPOLEON1",
+      "FREDWIL3PRU"
+    ],
+    "inicio": {
+      "valor": "1806-10-27",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Fondation Napoléon · Napoleon’s entry into Berlin, 27 October 1806",
+        "url": "https://www.napoleon.org/en/history-of-the-two-empires/close-up/a-close-up-on-napoleons-entry-into-berlin-27-october-1806/",
+        "locator": "«On 27 October, 1806, after the victories at Iéna and Auerstädt two weeks earlier…».",
+        "locatorEn": "“On 27 October, 1806, after the victories at Iéna and Auerstädt two weeks earlier…”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "NAPOLEON1"
+    }
+  },
+  {
+    "id": "key723-arthur-catherine-1501",
+    "seleccion": "7.2.3",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Boda de Arturo de Gales y Catalina de Aragón",
+      "en": "Wedding of Arthur, Prince of Wales, and Catherine of Aragon"
+    },
+    "personas": [
+      "ARTUROGALES",
+      "CATARAG"
+    ],
+    "inicio": {
+      "valor": "1501-11-14",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "History Today · Wedding of Prince Arthur and Catherine of Aragon",
+        "url": "https://www.historytoday.com/archive/wedding-prince-arthur-and-catherine-aragon",
+        "locator": "Fecha: «Sunday 14th November 1501».",
+        "locatorEn": "Date: “Sunday 14th November 1501”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ARTUROGALES"
+    }
+  }
+]
