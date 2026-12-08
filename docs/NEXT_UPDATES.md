@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[7.4.1](releases/7.4.1.md) pone retrato a los tres pensadores añadidos en la 7.3.1: Montesquieu (de perfil, a partir de Jacques-Antoine Dassier), Juan Luis Vives (anónimo del siglo XVII) y Hugo Grocio (taller de Van Mierevelt, 1631), todos de dominio público y con créditos en español e inglés. Siguiente: una página propia para cada día de «Hoy en la Historia».
+
 [7.4.0](releases/7.4.0.md) da el segundo progenitor, con su fuente, a siete personas (Federico III y Matías, emperadores; Ana del Tirol; Isabel de Aragón, duquesa de Milán; Guillermo I y II de Meißen y Baltasar de Turingia). Las ramas Bagrationi e Imericia siguen sin cambios: las fuentes que se pueden consultar no documentan sus madres y matrimonios. Siguiente: la ficha de Onorato Gaetani.
 
 [7.3.1](releases/7.3.1.md) añade a Montesquieu, Juan Luis Vives y Hugo Grocio, con ficha completa en español y en inglés, fechas con su calendario y fuentes. Siguiente: las ramas Bagrationi e Imericia del inventario de familias.
@@ -53,6 +55,8 @@
 [6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy.
 
 [6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
+
+Release 7.4.1 gives a portrait to the three thinkers added in 7.3.1: Montesquieu (in profile, after Jacques-Antoine Dassier), Juan Luis Vives (anonymous, 17th century) and Hugo Grotius (workshop of Van Mierevelt, 1631), all public domain and with Spanish and English credits. Next: a page of its own for each day of “Today in History”.
 
 Release 7.4.0 gives seven people their second parent, with its source (Emperors Frederick III and Matthias; Anna of Tyrol; Isabella of Aragon, Duchess of Milan; William I and II of Meissen and Balthasar of Thuringia). The Bagrationi and Imereti branches are unchanged: the sources that can be read do not document their mothers and marriages. Next: Onorato Gaetani’s profile.
 
