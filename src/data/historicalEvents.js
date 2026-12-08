@@ -9,10 +9,13 @@ import EVENTS_706 from './datedEvents706.json' with {type:'json'};
 import EVENTS_707 from './datedEvents707.json' with {type:'json'};
 // 7.2.1: 101 battles, 4 events and 57 births and deaths dated to the day, for «Hoy en la Historia».
 import EVENTS_721 from './datedEvents721.json' with {type:'json'};
+// 7.2.2: nineteen sourced dates for the days of the year that had no anniversary.
+import EVENTS_722 from './datedEvents722.json' with {type:'json'};
 export const KEY_EVENTS_643=Object.freeze(EVENTS_643);
 export const KEY_EVENTS_645=Object.freeze(EVENTS_645);
 export const KEY_EVENTS_646=Object.freeze(EVENTS_646);
 export const KEY_EVENTS_706=Object.freeze(EVENTS_706);
 export const KEY_EVENTS_707=Object.freeze(EVENTS_707);
 export const KEY_EVENTS_721=Object.freeze(EVENTS_721);
-export const HISTORICAL_EVENTS=Object.freeze([...EVENTS_642,...KEY_EVENTS_643,...KEY_EVENTS_645,...KEY_EVENTS_646,...KEY_EVENTS_706,...KEY_EVENTS_707,...KEY_EVENTS_721]);
+export const KEY_EVENTS_722=Object.freeze(EVENTS_722);
+export const HISTORICAL_EVENTS=Object.freeze([...EVENTS_642,...KEY_EVENTS_643,...KEY_EVENTS_645,...KEY_EVENTS_646,...KEY_EVENTS_706,...KEY_EVENTS_707,...KEY_EVENTS_721,...KEY_EVENTS_722]);

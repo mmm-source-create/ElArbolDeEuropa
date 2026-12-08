@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[7.2.2](releases/7.2.2.md) da al menos una efeméride a cada día del año: 19 fechas nuevas con día, calendario y fuente para los 19 días que seguían vacíos, de la muerte de Felipe V de Francia (3 de enero) a la boda de Arturo de Gales y Catalina de Aragón (14 de noviembre). Siguiente: los 17 traspasos y los 10 límites de gobierno de 1789–1815 que siguen solo con año.
+
 [7.2.1](releases/7.2.1.md) pule «Hoy en la Historia»: nuevo diseño con el selector de fecha en una cápsula, «Volver a hoy» y filtros por tipo; una sola línea por suceso (pontificados, sedes vacantes, sucesiones y cambios de título ya no se repiten); y 162 fechas nuevas con día y fuente (105 batallas y sucesos y 57 nacimientos y muertes de figuras que solo tenían año). 933 efemérides en 346 días. Siguiente: los 20 días sin ninguna y los traspasos y límites de 1789–1815 que siguen solo con año.
 
 [7.2.0](releases/7.2.0.md) añade seis pensadores de Gnonai con ficha completa en español e inglés (Hobbes, Locke, Hume, Adam Smith, Burke y Kant), con fechas en su calendario, fuentes y retrato, y enlaza las fichas de los diez pensadores del árbol que están en Gnonai con su perfil de pensamiento. Siguiente: más pensadores en Gnonai que encajen en las fechas del árbol (Erasmo, Spinoza, Leibniz, Voltaire…), con su perfil.
@@ -41,6 +43,8 @@
 [6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy.
 
 [6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
+
+Release 7.2.2 gives every day of the year at least one anniversary: 19 new dates with day, calendar and source for the 19 days still empty, from the death of Philip V of France (3 January) to the wedding of Arthur and Catherine of Aragon (14 November). Next: the 17 transfers and 10 government bounds of 1789–1815 still year-only.
 
 Release 7.2.1 polishes “Today in History”: a new design with the date picker in one capsule, “Back to today” and filters by kind; one line per happening (pontificates, vacancies, successions and changes of title no longer repeat); and 162 new dates with day and source (105 battles and events, and 57 births and deaths of people who had only the year). 933 anniversaries on 346 days. Next: the 20 days with none and the 1789–1815 transfers and bounds still year-only.
 
