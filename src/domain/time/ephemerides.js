@@ -23,7 +23,7 @@ export function ephemeridesIndex(personas = [], eventos = []) {
     for (const gobierno of gobiernosDe(persona)) for (const [field, tipo, side] of [['desdeFecha', 'inicio', 'calendarioDesde'], ['hastaFecha', 'fin', 'calendarioHasta']]) {
       const valor = gobierno[field], calendario = gobierno[side] || gobierno.calendarioFechas;
       if (DAY.test(valor || '') && known(calendario))
-        items.push(entry({tipo, persona: persona.id, territorio: gobierno.territorio, titulo: gobierno.titulo}, valor, calendario));
+        items.push(entry({tipo, persona: persona.id, territorio: gobierno.territorio, titulo: gobierno.titulo, condicion: gobierno.condicion || 'efectivo'}, valor, calendario));
     }
   }
   for (const evento of eventos) {
@@ -33,7 +33,7 @@ export function ephemeridesIndex(personas = [], eventos = []) {
   }
   // A coronation and the death of the predecessor are separate anniversaries; exact duplicates are not.
   const seen = new Set();
-  return items.filter(item => { const key = [item.tipo, item.persona, item.evento, item.territorio, item.valor].join('|'); return !seen.has(key) && seen.add(key); })
+  return items.filter(item => { const key = [item.tipo, item.persona, item.evento, item.territorio, item.condicion, item.valor].join('|'); return !seen.has(key) && seen.add(key); })
     .sort((a, b) => a.mesDia.localeCompare(b.mesDia) || a.anio - b.anio);
 }
 

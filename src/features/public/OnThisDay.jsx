@@ -1,21 +1,18 @@
 // 7.1.0 · «Hoy en la Historia» on the home page. The day is chosen in the browser (Madrid time, like the
 // person of the day), so the static page never depends on the day it was built. Each month is one light
 // file (public/catalogos/efemerides/MM.json, from scripts/generate/generate-home.mjs).
+// 7.2.1 · One capsule for the date (arrows, day, month and a return to today), filters by kind and a
+// list in the style of the home panels.
 import {useEffect, useState} from 'react';
-import {ArrowLeft, ArrowRight, CalendarDays} from 'lucide-react';
+import {ChevronDown, ChevronLeft, ChevronRight, CalendarDays, RotateCcw} from 'lucide-react';
 import {useJson} from './publicShared.jsx';
 import {todayKey} from './dailyPick.js';
 import {Portrait} from './HomeDiscovery.jsx';
-import {LENGTH, MONTHS, stepDay, formatDay} from './onThisDayDates.js';
+import {LENGTH, MONTHS, stepDay, formatDay, KIND, GROUPS, groupOf} from './onThisDayDates.js';
 import './on-this-day.css';
 
-const SHOWN = 4;
-const KIND = {
-  acontecimiento: ['Acontecimiento', 'Event'], nacimiento: ['Nacimiento', 'Birth'], fallecimiento: ['Muerte', 'Death'],
-  inicio: ['Comienza un gobierno', 'A reign begins'], fin: ['Termina un gobierno', 'A reign ends'],
-};
+const SHOWN = 6;
 const pad = n => String(n).padStart(2, '0');
-
 
 function calendarNote(entry, locale) {
   if (entry.c !== 'juliano') return '';
@@ -25,47 +22,72 @@ function calendarNote(entry, locale) {
   return en ? `Julian calendar; ${d} ${MONTHS.en[m - 1]} ${y} in the Gregorian` : `calendario juliano; ${d} de ${MONTHS.es[m - 1]} de ${y} en el gregoriano`;
 }
 
+function Select({label, value, onChange, children}) {
+  return <span className="home-onthisday-select">
+    <select aria-label={label} value={value} onChange={e => onChange(Number(e.target.value))}>{children}</select>
+    <ChevronDown size={14} aria-hidden="true"/>
+  </span>;
+}
+
 export default function OnThisDay({locale = 'es'}) {
   const en = locale === 'en', tr = (es, english) => en ? english : es, lang = en ? 'en' : 'es';
+  const [today, setToday] = useState(null);
   const [date, setDate] = useState(null);
   const [expanded, setExpanded] = useState(false);
-  useEffect(() => { const [, m, d] = todayKey().split('-').map(Number); setDate({month: m, day: d}); }, []);
+  const [filter, setFilter] = useState('all');
+  useEffect(() => { const [, m, d] = todayKey().split('-').map(Number); setToday({month: m, day: d}); setDate({month: m, day: d}); }, []);
   const {data, error} = useJson(`/catalogos/efemerides/${pad(date?.month || 1)}.json`);
   if (error) return null;
   const title = tr('Hoy en la Historia', 'Today in History');
   if (!date) return <section className="home-onthisday public-section" aria-busy="true" aria-label={title}><span className="home-eyebrow">{title}</span></section>;
-  const choose = next => { setDate(next); setExpanded(false); };
+  const choose = next => { setDate(next); setExpanded(false); setFilter('all'); };
+  const isToday = today && date.month === today.month && date.day === today.day;
   const entries = data?.[`${pad(date.month)}-${pad(date.day)}`] || [];
-  const shown = expanded ? entries : entries.slice(0, SHOWN);
+  const counts = Object.fromEntries(GROUPS.map(group => [group, entries.filter(e => groupOf(e.k) === group).length]));
+  const visible = filter === 'all' ? entries : entries.filter(e => groupOf(e.k) === filter);
+  const shown = expanded ? visible : visible.slice(0, SHOWN);
+  const GROUP_LABEL = {acontecimientos: tr('Acontecimientos', 'Events'), vidas: tr('Nacimientos y muertes', 'Births and deaths'), gobiernos: tr('Gobiernos', 'Reigns')};
   return <section className="home-onthisday public-section" aria-labelledby="home-onthisday-title">
     <div className="home-onthisday-head">
-      <div><span className="home-eyebrow"><CalendarDays size={13} aria-hidden="true"/> {title}</span><h2 id="home-onthisday-title">{formatDay(date, locale)}</h2></div>
-      <div className="home-onthisday-picker" role="group" aria-label={tr('Elegir el día', 'Choose the day')}>
-        <button type="button" onClick={() => choose(stepDay(date, -1))} aria-label={tr('Día anterior', 'Previous day')}><ArrowLeft size={15}/></button>
-        <select aria-label={tr('Día', 'Day')} value={date.day} onChange={e => choose({...date, day: Number(e.target.value)})}>
-          {Array.from({length: LENGTH[date.month - 1]}, (_, i) => <option key={i} value={i + 1}>{i + 1}</option>)}
-        </select>
-        <select aria-label={tr('Mes', 'Month')} value={date.month} onChange={e => { const month = Number(e.target.value); choose({month, day: Math.min(date.day, LENGTH[month - 1])}); }}>
-          {MONTHS[lang].map((name, i) => <option key={name} value={i + 1}>{name}</option>)}
-        </select>
-        <button type="button" onClick={() => choose(stepDay(date, 1))} aria-label={tr('Día siguiente', 'Next day')}><ArrowRight size={15}/></button>
+      <div className="home-onthisday-heading">
+        <span className="home-eyebrow"><CalendarDays size={13} aria-hidden="true"/> {isToday ? title : tr('Un día en la Historia', 'A day in History')}</span>
+        <h2 id="home-onthisday-title">{formatDay(date, locale)}</h2>
+      </div>
+      <div className="home-onthisday-controls">
+        <div className="home-onthisday-picker" role="group" aria-label={tr('Elegir el día', 'Choose the day')}>
+          <button type="button" onClick={() => choose(stepDay(date, -1))} aria-label={tr('Día anterior', 'Previous day')}><ChevronLeft size={17}/></button>
+          <Select label={tr('Día', 'Day')} value={date.day} onChange={day => choose({...date, day})}>
+            {Array.from({length: LENGTH[date.month - 1]}, (_, i) => <option key={i} value={i + 1}>{i + 1}</option>)}
+          </Select>
+          <Select label={tr('Mes', 'Month')} value={date.month} onChange={month => choose({month, day: Math.min(date.day, LENGTH[month - 1])})}>
+            {MONTHS[lang].map((name, i) => <option key={name} value={i + 1}>{name}</option>)}
+          </Select>
+          <button type="button" onClick={() => choose(stepDay(date, 1))} aria-label={tr('Día siguiente', 'Next day')}><ChevronRight size={17}/></button>
+        </div>
+        {!isToday && today && <button type="button" className="home-onthisday-today" onClick={() => choose(today)}><RotateCcw size={13} aria-hidden="true"/> {tr('Volver a hoy', 'Back to today')}</button>}
       </div>
     </div>
-    <p className="home-onthisday-note">{tr('Acontecimientos, nacimientos, muertes y relevos de gobierno documentados con este día y mes, cada uno en el calendario de su fuente.', 'Events, births, deaths and changes of government documented on this day and month, each in the calendar of its source.')}</p>
+    <p className="home-onthisday-note">{tr('Lo que ocurrió un día como este: acontecimientos, nacimientos, muertes y relevos de gobierno, cada uno en el calendario de su fuente.', 'What happened on a day like this: events, births, deaths and changes of government, each in the calendar of its source.')}</p>
+    {entries.length > 0 && <div className="home-onthisday-filters" role="group" aria-label={tr('Filtrar por tipo', 'Filter by kind')}>
+      <button type="button" aria-pressed={filter === 'all'} onClick={() => { setFilter('all'); setExpanded(false); }}>{tr('Todo', 'All')} <span>{entries.length}</span></button>
+      {GROUPS.filter(group => counts[group]).map(group => <button type="button" key={group} data-group={group} aria-pressed={filter === group} onClick={() => { setFilter(group); setExpanded(false); }}>
+        {GROUP_LABEL[group]} <span>{counts[group]}</span></button>)}
+    </div>}
     {!data && <p className="home-onthisday-empty" role="status">{tr('Cargando…', 'Loading…')}</p>}
     {data && !entries.length && <p className="home-onthisday-empty">{tr('No hay ninguna fecha documentada para este día. Prueba con otro.', 'No date is documented for this day. Try another.')}</p>}
     {shown.length > 0 && <ol className="home-onthisday-list">{shown.map(entry => {
       const text = entry[lang], note = calendarNote(entry, locale);
-      return <li key={`${entry.k}:${entry.id}:${entry.v}:${entry.es.t}`}>
-        <a className="home-onthisday-art" href={text.p} tabIndex={-1} aria-hidden="true"><Portrait id={entry.id} className="home-onthisday-portrait" sizes="56px"/></a>
-        <div>
-          <span className="home-onthisday-year">{entry.y}</span>
+      return <li key={`${entry.k}:${entry.id}:${entry.v}:${entry.es.t}`} data-group={groupOf(entry.k)}>
+        <span className="home-onthisday-year">{entry.y}</span>
+        <a className="home-onthisday-art" href={text.p} tabIndex={-1} aria-hidden="true"><Portrait id={entry.id} className="home-onthisday-portrait" sizes="48px"/></a>
+        <div className="home-onthisday-copy">
+          <span className="home-onthisday-kind">{KIND[entry.k][en ? 1 : 0]}</span>
           <a className="home-onthisday-title" href={text.p}>{text.t}</a>
-          <small>{KIND[entry.k][en ? 1 : 0]}{note ? ` · ${note}` : ''}{entry.f ? <> · <a href={entry.f.u} target="_blank" rel="noreferrer">{entry.f.t}</a></> : null}</small>
+          {(note || entry.f) && <small>{note}{note && entry.f ? ' · ' : ''}{entry.f ? <a href={entry.f.u} target="_blank" rel="noreferrer">{tr('Fuente', 'Source')}: {entry.f.t}</a> : null}</small>}
         </div>
       </li>;
     })}</ol>}
-    {entries.length > SHOWN && <button type="button" className="home-onthisday-more" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}>
-      {expanded ? tr('Mostrar menos', 'Show fewer') : tr(`Ver las ${entries.length} fechas de este día`, `See all ${entries.length} dates of this day`)}</button>}
+    {visible.length > SHOWN && <button type="button" className="home-onthisday-more" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}>
+      {expanded ? tr('Mostrar menos', 'Show fewer') : tr(`Ver las ${visible.length} fechas`, `See all ${visible.length} dates`)}<ChevronDown size={15} aria-hidden="true"/></button>}
   </section>;
 }
