@@ -3,24 +3,17 @@
 // file (public/catalogos/efemerides/MM.json, from scripts/generate/generate-home.mjs).
 // 7.2.1 · One capsule for the date (arrows, day, month and a return to today), filters by kind and a
 // list in the style of the home panels.
+// 7.5.0 · A link to the page of the chosen day.
 import {useEffect, useState} from 'react';
 import {ChevronDown, ChevronLeft, ChevronRight, CalendarDays, RotateCcw} from 'lucide-react';
 import {useJson} from './publicShared.jsx';
 import {todayKey} from './dailyPick.js';
 import {Portrait} from './HomeDiscovery.jsx';
-import {LENGTH, MONTHS, stepDay, formatDay, KIND, GROUPS, groupOf} from './onThisDayDates.js';
+import {LENGTH, MONTHS, stepDay, formatDay, KIND, GROUPS, groupOf, calendarNote, dayPath} from './onThisDayDates.js';
 import './on-this-day.css';
 
 const SHOWN = 6;
 const pad = n => String(n).padStart(2, '0');
-
-function calendarNote(entry, locale) {
-  if (entry.c !== 'juliano') return '';
-  const en = locale === 'en';
-  if (!entry.g) return en ? 'Julian calendar' : 'calendario juliano';
-  const [y, m, d] = entry.g.split('-').map(Number);
-  return en ? `Julian calendar; ${d} ${MONTHS.en[m - 1]} ${y} in the Gregorian` : `calendario juliano; ${d} de ${MONTHS.es[m - 1]} de ${y} en el gregoriano`;
-}
 
 function Select({label, value, onChange, children}) {
   return <span className="home-onthisday-select">
@@ -64,6 +57,7 @@ export default function OnThisDay({locale = 'es'}) {
           </Select>
           <button type="button" onClick={() => choose(stepDay(date, 1))} aria-label={tr('Día siguiente', 'Next day')}><ChevronRight size={17}/></button>
         </div>
+        <a className="home-onthisday-page" href={dayPath(date, locale)}>{tr('Página del día', 'Page of the day')}</a>
         {!isToday && today && <button type="button" className="home-onthisday-today" onClick={() => choose(today)}><RotateCcw size={13} aria-hidden="true"/> {tr('Volver a hoy', 'Back to today')}</button>}
       </div>
     </div>

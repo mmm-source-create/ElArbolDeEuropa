@@ -123,4 +123,11 @@ const days = onThisDayDays({personas: PERSONAS, eventos: HISTORICAL_EVENTS, terr
   person: id => esById.has(id) && enById.has(id) ? {es: {nombre: esById.get(id).nombre, path: `/es/persona/${esById.get(id).slug}`}, en: {nombre: enById.get(id).nombre, path: enById.get(id).path}} : null});
 await fs.mkdir('public/catalogos/efemerides', {recursive: true});
 for (let month = 1; month <= 12; month++) await writeJson(`public/catalogos/efemerides/${String(month).padStart(2, '0')}.json`, monthOfDays(days, month));
+// 7.5.0: the data of the page of each day, in each language (public/catalogos/dia-MM-DD.json, day-MM-DD.json).
+const {ALL_DAYS, dayKey, daySlug, dayTitle} = await import('../../src/features/public/onThisDayDates.js');
+for (const date of ALL_DAYS) for (const locale of ['es', 'en']) {
+  const items = days[dayKey(date)] || [];
+  if (!items.length) throw new Error(`Hoy en la Historia: el ${dayKey(date)} no tiene ninguna fecha`);
+  await writeJson(`public/catalogos/${daySlug(date, locale)}.json`, {nombre: dayTitle(date, locale), slug: daySlug(date, locale), month: date.month, day: date.day, items});
+}
 console.log(`Hoy en la Historia: ${Object.values(days).flat().length} efemérides en ${Object.keys(days).length} días.`);
