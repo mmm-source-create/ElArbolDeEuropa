@@ -1,0 +1,150 @@
+{
+ "ODONIC": {
+  "name": "Władysław Odonic",
+  "role": "Duke of Greater Poland",
+  "aliases": [
+   "Ladislao Odonic",
+   "Władysław Odonic"
+  ],
+  "resumen": "Duque de Gran Polonia, hijo de Odón de Poznań. Murió el 5 de junio de 1239 y dejó dos hijos, Premislao I y Boleslao el Piadoso, que se repartieron su herencia.",
+  "summary": "Duke of Greater Poland, son of Odon of Poznań. He died on 5 June 1239, leaving two sons, Przemysł I and Bolesław the Pious, who divided his inheritance.",
+  "refs": [
+   {
+    "titulo": "Zintegrowana Platforma Edukacyjna · Piastowie wielkopolscy, mazowieccy i małopolscy",
+    "url": "https://zpe.gov.pl/a/polskie-dynastie-piastowiepiastowie-wielkopolscy-mazowieccy-i-malopolscy/DXTGbsxGi"
+   },
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El tronco de Gran Polonia",
+    "The stem of Greater Poland",
+    "Ladislao, llamado Odonic por ser hijo de Odón de Poznań, nació hacia 1190 y luchó durante años por la herencia de Gran Polonia. Una carta de 1233 nombra a su mujer Eduviges y a sus hijos Premislao y Boleslao. Murió el 5 de junio de 1239; sus dos hijos gobernaron después Poznań y Kalisz, y de ellos descienden Premislao II, rey de Polonia, y Eduviges, la esposa de Ladislao Łokietek.",
+    "Władysław, called Odonic as the son of Odon of Poznań, was born around 1190 and fought for years over the inheritance of Greater Poland. A charter of 1233 names his wife Hedwig and his sons Przemysł and Bolesław. He died on 5 June 1239; his two sons went on to rule Poznań and Kalisz, and from them descend Przemysł II, King of Poland, and Hedwig, the wife of Władysław Łokietek."
+   ]
+  ]
+ },
+ "PREM1": {
+  "name": "Przemysł I of Greater Poland",
+  "role": "Duke of Greater Poland",
+  "aliases": [
+   "Premislao I de Gran Polonia",
+   "Przemysł I"
+  ],
+  "resumen": "Duque de Gran Polonia, hijo mayor de Ladislao Odonic. Se casó en 1244 con Isabel de Silesia y murió el 4 de junio de 1257, meses antes de que naciera su hijo Premislao II.",
+  "summary": "Duke of Greater Poland, elder son of Władysław Odonic. He married Elisabeth of Silesia in 1244 and died on 4 June 1257, months before his son Przemysł II was born.",
+  "refs": [
+   {
+    "titulo": "Zintegrowana Platforma Edukacyjna · Piastowie wielkopolscy, mazowieccy i małopolscy",
+    "url": "https://zpe.gov.pl/a/polskie-dynastie-piastowiepiastowie-wielkopolscy-mazowieccy-i-malopolscy/DXTGbsxGi"
+   },
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm"
+   },
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Duque de Poznań",
+    "Duke of Poznań",
+    "Premislao nació hacia 1221, hijo mayor de Ladislao Odonic. En 1244 se casó con Isabel, hija del duque Enrique II de Silesia, y desde 1247 gobernó Poznań mientras su hermano Boleslao tenía Kalisz. Murió el 4 de junio de 1257. Su único hijo varón, Premislao II, nació póstumo en octubre de ese año y fue criado por su tío Boleslao; llegaría a ser coronado rey de Polonia en 1295.",
+    "Przemysł was born around 1221, the elder son of Władysław Odonic. In 1244 he married Elisabeth, daughter of Duke Henry II of Silesia, and from 1247 he ruled Poznań while his brother Bolesław held Kalisz. He died on 4 June 1257. His only son, Przemysł II, was born posthumously in October of that year and raised by his uncle Bolesław; he would be crowned King of Poland in 1295."
+   ]
+  ]
+ },
+ "ISABSILPREM": {
+  "name": "Elisabeth of Silesia",
+  "role": "Duchess consort of Greater Poland",
+  "aliases": [
+   "Isabel de Silesia",
+   "Elisabeth von Schlesien"
+  ],
+  "resumen": "Hija del duque Enrique II de Silesia, se casó en 1244 con Premislao I de Gran Polonia y fue madre del rey Premislao II. Murió el 16 de enero de 1265.",
+  "summary": "Daughter of Duke Henry II of Silesia, she married Przemysł I of Greater Poland in 1244 and was the mother of King Przemysł II. She died on 16 January 1265.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm"
+   },
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Entre Silesia y Gran Polonia",
+    "Between Silesia and Greater Poland",
+    "Isabel nació entre 1224 y 1232, hija de Enrique II de Silesia y de Ana de Bohemia. En 1244 se casó con Premislao I, duque de Poznań, y enviudó en 1257, poco antes de dar a luz a su hijo Premislao, futuro rey de Polonia. Murió el 16 de enero de 1265.",
+    "Elisabeth was born between 1224 and 1232, daughter of Henry II of Silesia and Anne of Bohemia. In 1244 she married Przemysł I, Duke of Poznań, and was widowed in 1257, shortly before giving birth to her son Przemysł, the future King of Poland. She died on 16 January 1265."
+   ]
+  ]
+ },
+ "KONRAD1MAZ": {
+  "name": "Konrad I of Masovia",
+  "role": "Duke of Masovia",
+  "aliases": [
+   "Conrado I de Mazovia",
+   "Konrad Mazowiecki"
+  ],
+  "resumen": "Duque de Mazovia, hijo de Casimiro II el Justo. Llamó en 1226 a los caballeros teutónicos para combatir a los prusianos y murió en 1247. Es abuelo de Ladislao Łokietek.",
+  "summary": "Duke of Masovia, son of Casimir II the Just. In 1226 he invited the Teutonic Knights to fight the Prussians, and he died in 1247. He was the grandfather of Władysław Łokietek.",
+  "refs": [
+   {
+    "titulo": "Dzieje.pl · Konrad Mazowiecki",
+    "url": "https://dzieje.pl/postacie/konrad-mazowiecki"
+   },
+   {
+    "titulo": "Zintegrowana Platforma Edukacyjna · Piastowie wielkopolscy, mazowieccy i małopolscy",
+    "url": "https://zpe.gov.pl/a/polskie-dynastie-piastowiepiastowie-wielkopolscy-mazowieccy-i-malopolscy/DXTGbsxGi"
+   }
+  ],
+  "parts": [
+   [
+    "Mazovia y los teutónicos",
+    "Masovia and the Teutonic Knights",
+    "Conrado nació en 1187 o 1188, probablemente hijo póstumo de Casimiro II el Justo. Se casó con Agafia, hija del príncipe de Nóvgorod-Síverski, y tuvo más de una decena de hijos. Para defender Mazovia de los prusianos llamó en 1226 a la Orden Teutónica, decisión de larga consecuencia. Murió en 1247; su hijo Boleslao heredó Mazovia y Casimiro la parte de Cuyavia, Łęczyca y Sieradz.",
+    "Konrad was born in 1187 or 1188, probably the posthumous son of Casimir II the Just. He married Agafia, daughter of the prince of Novgorod-Seversky, and had more than ten children. To defend Masovia against the Prussians he brought in the Teutonic Order in 1226, a decision with long consequences. He died in 1247; his son Bolesław inherited Masovia and Casimir the Kuyavian, Łęczyca and Sieradz share."
+   ]
+  ]
+ },
+ "CASIM1KUY": {
+  "name": "Casimir I of Kuyavia",
+  "role": "Duke of Kuyavia",
+  "aliases": [
+   "Casimiro I de Cuyavia",
+   "Kazimierz I kujawski"
+  ],
+  "resumen": "Duque de Cuyavia, hijo menor de Conrado I de Mazovia. Murió el 14 de noviembre de 1267. Fue padre de Ladislao Łokietek, que reunificó el reino de Polonia.",
+  "summary": "Duke of Kuyavia, younger son of Konrad I of Masovia. He died on 14 November 1267. He was the father of Władysław Łokietek, who reunited the Kingdom of Poland.",
+  "refs": [
+   {
+    "titulo": "Zintegrowana Platforma Edukacyjna · Piastowie wielkopolscy, mazowieccy i małopolscy",
+    "url": "https://zpe.gov.pl/a/polskie-dynastie-piastowiepiastowie-wielkopolscy-mazowieccy-i-malopolscy/DXTGbsxGi"
+   },
+   {
+    "titulo": "Dzieje.pl · Władysław Łokietek",
+    "url": "https://dzieje.pl/postacie/wladyslaw-lokietek"
+   },
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El padre de Łokietek",
+    "Łokietek’s father",
+    "Casimiro nació hacia 1211, hijo de Conrado I de Mazovia y de Agafia. Al repartirse en 1247 la herencia paterna recibió Cuyavia, Łęczyca y Sieradz. En 1239 se casó en segundas nupcias con Constanza, hija de Enrique II de Silesia; de su matrimonio con Eufrosina de Opole nació hacia 1260 Ladislao Łokietek, su tercer hijo. Murió el 14 de noviembre de 1267.",
+    "Casimir was born around 1211, son of Konrad I of Masovia and Agafia. When his father’s inheritance was divided in 1247 he received Kuyavia, Łęczyca and Sieradz. In 1239 he married, as his second wife, Constance, daughter of Henry II of Silesia; from his marriage to Euphrosyne of Opole Władysław Łokietek, his third son, was born around 1260. He died on 14 November 1267."
+   ]
+  ]
+ }
+}

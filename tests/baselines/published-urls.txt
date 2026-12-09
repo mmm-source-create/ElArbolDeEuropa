@@ -1180,6 +1180,7 @@
 /en/person/caroline-bonaparte
 /en/person/caroline-matilda-of-great-britain
 /en/person/caroline-of-ansbach
+/en/person/casimir-i-of-kuyavia
 /en/person/casimir-iii-of-poland
 /en/person/casimir-iv-of-poland
 /en/person/casimiro-iii-of-poland
@@ -1609,6 +1610,7 @@
 /en/person/elisabeth-of-habsburg
 /en/person/elisabeth-of-hesse-marburg
 /en/person/elisabeth-of-nuremberg
+/en/person/elisabeth-of-silesia
 /en/person/elisabeth-of-valois
 /en/person/elisabetta-gonzaga
 /en/person/elisabetta-visconti
@@ -2743,6 +2745,7 @@
 /en/person/kestutis
 /en/person/ketevan-of-kakheti
 /en/person/khorashan-of-kartli
+/en/person/konrad-i-of-masovia
 /en/person/konstancja-czartoryska
 /en/person/konstantin-dejanovic
 /en/person/ksenia-shestova
@@ -3586,6 +3589,7 @@
 /en/person/prince-augustus-william-of-prussia
 /en/person/prince-charles-alexander-of-lorraine
 /en/person/prospero-colonna
+/en/person/przemysl-i-of-greater-poland
 /en/person/przemysl-ii-of-poland
 /en/person/qalawun
 /en/person/radu-de-afumati
@@ -4113,6 +4117,7 @@
 /en/person/wladyslaw-ii-jagiello
 /en/person/wladyslaw-iii-of-poland
 /en/person/wladyslaw-iv-vasa
+/en/person/wladyslaw-odonic
 /en/person/wolfgang-amadeus-mozart
 /en/person/wolfgang-del-palatinado-zweibrucken
 /en/person/wolfgang-of-palatinate-zweibrucken
@@ -7847,6 +7852,7 @@
 /es/persona/carolina-de-brandeburgo-ansbach
 /es/persona/carolina-matilde-de-gran-bretana
 /es/persona/casimiro-czartoryski
+/es/persona/casimiro-i-de-cuyavia
 /es/persona/casimiro-iii
 /es/persona/casimiro-iv
 /es/persona/castruccio-castracani
@@ -7939,6 +7945,7 @@
 /es/persona/conradino-de-hohenstaufen
 /es/persona/conrado-de-montferrato
 /es/persona/conrado-i-de-brandeburgo
+/es/persona/conrado-i-de-mazovia
 /es/persona/conrado-iv-de-hohenstaufen
 /es/persona/constantin-movila
 /es/persona/constantino-de-baberon
@@ -8893,6 +8900,7 @@
 /es/persona/isabel-de-portugal-isabportemp
 /es/persona/isabel-de-sabran
 /es/persona/isabel-de-sicilia
+/es/persona/isabel-de-silesia
 /es/persona/isabel-de-tirol
 /es/persona/isabel-de-urgel
 /es/persona/isabel-de-valois-isabelvalois1389
@@ -9318,6 +9326,7 @@
 /es/persona/ladislao-iii-de-hungria
 /es/persona/ladislao-iv
 /es/persona/ladislao-iv-vasa
+/es/persona/ladislao-odonic
 /es/persona/latcu-de-moldavia
 /es/persona/laudomia-acciaiuoli
 /es/persona/laudomia-piccolomini
@@ -10058,6 +10067,7 @@
 /es/persona/polixena-de-hesse-rheinfels-rotenburg
 /es/persona/porzia-carafa
 /es/persona/praskovia-saltykova
+/es/persona/premislao-i-de-gran-polonia
 /es/persona/premislao-ii
 /es/persona/premysl-de-moravia
 /es/persona/prijezda-i-de-bosnia
