@@ -39,7 +39,8 @@ const life = p => ({nac: p.nac ?? null, muer: p.muer ?? null, nacAprox: Boolean(
 // portrait, most relevant first. 6.0.11: one panel per previewed year.
 function rulersOf(year) {
   const holding = PERSONAS
-    .map(p => [p, (p.gobiernos || []).find(g => g.clase === 'reinado' && g.condicion === 'efectivo' && g.desde <= year && g.hasta >= year)])
+    // 7.5.2: among several reigns, the one the person is named after (Fernando II de Aragón → Aragón).
+    .map(p => { const reigns = (p.gobiernos || []).filter(g => g.clase === 'reinado' && g.condicion === 'efectivo' && g.desde <= year && g.hasta >= year); return [p, reigns.find(g => p.nombre.endsWith(` de ${g.territorio}`) || p.nombre.endsWith(` del ${g.territorio}`)) || reigns[0]]; })
     .filter(([p, g]) => g && IMAGENES_PERSONAS[p.id] && esById.has(p.id) && enById.has(p.id))
     .sort(([a], [b]) => (esById.get(b.id).relevancia || 0) - (esById.get(a.id).relevancia || 0))
     .slice(0, 5);

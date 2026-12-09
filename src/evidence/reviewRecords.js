@@ -13,6 +13,7 @@ import {RELEASE_637_REVIEWS} from './release637Reviews.js';
 import {RELEASE_622_REVIEWS} from './release622Reviews.js';
 import {RELEASE_636_REVIEWS} from './release636Reviews.js';
 import {RELEASE_740_REVIEWS} from './release740Reviews.js';
+import {RELEASE_752_REVIEWS} from './release752Reviews.js';
 import {V605_REVIEWS} from './v605Reviews.js';
 import {withSuccessionDates619} from './successionDates619.js';
 import {withNapoleonicDates652} from './napoleonicDates652.js';
@@ -473,6 +474,7 @@ export const CLAIM_REVIEWS = Object.freeze(currentPersonReviews636(withGovernmen
   ...RELEASE_636_REVIEWS,
   // 7.4.0: second parents, each with its source.
   ...RELEASE_740_REVIEWS,
+  ...RELEASE_752_REVIEWS,
   ...RELEASE_637_REVIEWS,
   ...RELEASE_638_REVIEWS,
   ...RELEASE_6311_REVIEWS,

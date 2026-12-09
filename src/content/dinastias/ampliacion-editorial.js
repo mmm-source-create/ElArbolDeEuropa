@@ -50,13 +50,6 @@ export const CASAS_AMPLIACION_EDITORIAL = {
     territorios:['Siena','Roma'],protagonistas:['SILVIOPICCOLOMINI','PAPA_PIO2','LAUDOMIAPICCOLOMINI','PAPA_PIO3'],
     fuentes:[T('piccolomini_(Enciclopedia-Italiana)'),T('antonio-piccolomini_(Dizionario-Biografico)')],
   },
-  Colleoni: {
-    resumen:'Una familia de la pequeña nobleza bergamasca que alcanzó notoriedad por la carrera militar y el patrimonio de Bartolomeo Colleoni.',
-    origen:'La familia está documentada desde comienzos del siglo XII en el ámbito de Bérgamo. Sus posesiones y redes locales proporcionaron a Bartolomeo una base de recursos y reclutamiento.',
-    trayectoria:'La conquista familiar del castillo de Trezzo en 1404 tuvo un éxito pasajero ante la recuperación de los Visconti. Bartolomeo construyó después su fortuna como condotiero, sirviendo a distintos poderes italianos hasta afianzar su posición al servicio de Venecia. En 1454 recibió el mando como capitán general de la república.',
-    legado:'Las fundaciones religiosas y asistenciales y el patronazgo artístico prolongaron su memoria. La capilla Colleoni de Bérgamo y el monumento ecuestre de Venecia testimonian esa proyección. El poder de la casa se apoyó en tierras y servicios militares, dentro del marco de estados más amplios.',
-    territorios:['Comuna de Bergamo','Venecia'],protagonistas:['BARTCOLLEONI'],fuentes:[T('bartolomeo-colleoni_(Dizionario-Biografico)')],
-  },
   Artois: {
     resumen:'Una rama capeta nacida del infantazgo de Roberto I que conectó Navarra, Borgoña y varias líneas nobiliarias francesas.',
     origen:'Luis IX concedió en 1237 el condado de Artois a su hermano Roberto I, hijo de Luis VIII. La casa condal quedó vinculada por esa ascendencia a los Capeto.',

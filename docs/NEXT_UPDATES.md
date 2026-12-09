@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[7.5.2](releases/7.5.2.md) amplía la familia Colleoni: biografía completa de Bartolomeo, su esposa Tisbe Martinengo, sus hijas Isotta, Caterina, Orsina y Medea, sus yernos Martinengo y la casa Martinengo, con cada vínculo citado. Corrige el blasón, fija el selector de «Hoy en la Historia» y pule las páginas de la campaña. Siguiente: jerarquía y orden de los filtros de territorios y ascendencia borgoñona y portuguesa de Carlos V.
+
 [7.5.1](releases/7.5.1.md) añade la historia guiada «De la Bastilla a Waterloo», en español e inglés: trece capítulos de julio de 1789 a junio de 1815 (la Bastilla, Valmy, la ejecución de Luis XVI, Campoformio, la coronación, Austerlitz, el fin del Sacro Imperio, Tilsit, Bayona, Borodinó, Leipzig, Fontainebleau y Viena y Waterloo). Los capítulos de las historias pueden llevar ahora su mes: el Atlas abre el mapa mensual de ese mes y la cabecera lo nombra. Siguiente: más capítulos con mes en las historias de 1789–1815 y los traspasos que siguen solo con año.
 
 [7.5.0](releases/7.5.0.md) da a cada día del año una página propia, en español (`/es/hoy-en-la-historia/14-de-julio`) y en inglés (`/en/today-in-history/14-july`): todas las fechas documentadas del día, agrupadas por tipo, con su calendario y su fuente, enlaces al día anterior, al siguiente y a todo el mes, y un enlace «Página del día» desde la portada. 732 páginas estáticas nuevas en el mapa del sitio. Siguiente: historias guiadas de 1789–1815 enlazadas con el mapa mensual.
@@ -59,6 +61,8 @@
 [6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy.
 
 [6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
+
+Release 7.5.2 expands the Colleoni family: Bartolomeo’s full biography, his wife Tisbe Martinengo, his daughters Isotta, Caterina, Orsina and Medea, his Martinengo sons-in-law and the Martinengo house, each link cited. It corrects the blazon, steadies the Today in History picker and polishes the campaign pages. Next: the hierarchy and order of the territory filters and Charles V’s Burgundian and Portuguese ancestry.
 
 Release 7.5.1 adds the guided story “From the Bastille to Waterloo”, in Spanish and English: thirteen chapters from July 1789 to June 1815 (the Bastille, Valmy, the execution of Louis XVI, Campo Formio, the coronation, Austerlitz, the end of the Holy Roman Empire, Tilsit, Bayonne, Borodino, Leipzig, Fontainebleau, and Vienna and Waterloo). Story chapters can now carry their month: the Atlas opens that month's map and the heading names it. Next: more chapters with a month in the 1789–1815 stories and the transfers still year-only.
 

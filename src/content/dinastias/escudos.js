@@ -234,7 +234,7 @@ export const ESCUDOS = Object.freeze({
   'Châtillon': {blason:'De gules, tres palos de veros y jefe de oro.',capas:[['campo','gules']],nota:'Armas de los Châtillon-sur-Marne; un topónimo compartido no prueba una filiación común.'},
   'Grailly': {blason:'De oro, una cruz de sable cargada de cinco veneras de plata.',capas:[['campo','oro'],['cruz','sable']],nota:'Modelo de las armas de Juan III de Grailly.'},
   'Piccolomini': {blason:'De plata, una cruz de azur cargada de cinco crecientes de oro.',capas:[['campo','plata'],['cruz','azur']]},
-  'Colleoni': {blason:'Cortado de gules y plata, tres testículos puestos dos y uno, del uno en el otro.',capas:[['fajado','gules','plata',2]],nota:'Armas parlantes de los Colleoni.'},
+  'Colleoni': {blason:'Cortado de gules y plata, tres pares de testículos puestos dos y uno, del uno en el otro.',capas:[['fajado','gules','plata',2]],nota:'Armas parlantes de los Colleoni.'},
   'Borgoña-Portugal': {blason:'De plata, cinco escudetes de azur puestos en cruz y cargados de besantes de plata; bordura de gules con castillos de oro.',capas:[['campo','plata'],['escusones-portugal'],['bordura','gules'],['castillos-bordura']],nota:'Variante del siglo XIII, identificada como 1247 en el archivo de origen; las armas de la primera dinastía variaron durante su historia.'},
   'Montfort-Bretaña': {blason:'De armiño.',capas:[['campo','plata']],nota:'Armas ducales de Bretaña utilizadas por la rama de Dreux-Montfort, distintas de las del antiguo linaje de Montfort-l’Amaury.'},
   'Zrinski': {blason:'De gules, dos alas de sable unidas.',capas:[['campo','gules']],nota:'Modelo de la casa de Zrinski de WappenWiki.'},

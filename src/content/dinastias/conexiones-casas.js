@@ -1,4 +1,5 @@
 import {ADRIATICO_REFS as A} from '../sources-adriatico-v214.js';
+import {COLLEONI_ASBG} from './colleoni.js';
 
 const MEDLANDS='https://fmg.ac/Projects/MedLands/index.htm';
 const VISCONTI='https://www.treccani.it/enciclopedia/visconti_(Enciclopedia-Italiana)/';
@@ -35,4 +36,5 @@ export const CONEXIONES_CASAS = [
   {id:'gonzaga-castiglione',origen:'Gonzaga',destino:'Castiglione-Mantua',periodo:'Siglo XV',fundador:'LUIGIAGONZAGACASTIGLIONE',personas:['LUIGIAGONZAGACASTIGLIONE','CRISTOFOROCASTIGLIONE','BALDASSARECASTIGLIONE'],texto:'Luigia Gonzaga y Cristoforo Castiglione fueron los padres de Baldassare. El parentesco materno vinculó al humanista con la red familiar de los Gonzaga de Mantua.',fuentes:[CASTIGLIONE]},
   {id:'torelli-castiglione',origen:'Torelli',destino:'Castiglione-Mantua',periodo:'1516',fundador:'IPPOLITATORELLI',personas:['IPPOLITATORELLI','BALDASSARECASTIGLIONE'],texto:'Ippolita Torelli se casó con Baldassare Castiglione en 1516. La pareja compartió los últimos años italianos del humanista antes de la muerte de Ippolita en 1520.',fuentes:[CASTIGLIONE]},
   {id:'champana-capeto',origen:'Champaña',destino:'Capeto',tipo:'continuidad_patrimonial',periodo:'1284',fundador:'JUANA1NAV',personas:['JUANA1NAV','FEL4FRA','LUIS10FRA','JUANA2NAV'],texto:'Juana I de Navarra y Champaña se casó con Felipe IV de Francia en 1284. Sus hijos heredaron las coronas francesa y navarra; su nieta Juana II abrió después la sucesión navarra de los Évreux.',fuentes:[MEDLANDS]},
+  {id:'colleoni-martinengo',origen:'Colleoni',destino:'Martinengo',periodo:'Siglo XV',fundador:'ORSINACOLLEONI',personas:['BARTCOLLEONI','TISBEMARTINENGO','ISOTTACOLLEONI','CATERINACOLLEONI','ORSINACOLLEONI','GIACOMOMARTINENGO','GASPAREMARTINENGO','GHERARDOMARTINENGO'],texto:'Bartolomeo Colleoni se casó hacia 1439 con Tisbe Martinengo, y sus hijas Isotta, Caterina y Orsina con Giacomo, Gaspare y Gherardo Martinengo. Sin hijos varones, el condotiero impuso a los hijos de Orsina el apellido Colleoni: así nació la rama de los Martinengo Colleoni.',fuentes:[COLLEONI_ASBG]},
 ].map(r=>({tipo:'alianza_matrimonial',...r}));
