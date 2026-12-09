@@ -1,4 +1,4 @@
-import {groupByRegion, territoryRegion} from '../../../domain/filters/atlasFilters.js';
+import {groupByRegion, territoryOrder, territoryRegion} from '../../../domain/filters/atlasFilters.js';
 import {ChevronDown, ChevronRight} from 'lucide-react';
 import {REINO_COLOR, REINO_COLOR_DEFAULT} from '../../../cartography/kingdomMaps.js';
 import {PERSONAS} from '../../../data/personas.js';
@@ -91,7 +91,7 @@ export default function AtlasFiltersPanel({vm, filterCount, filtrosCompactosRest
                 >
                   <SegmentedControl className="atlas-filter-mode" label={tr('Criterio del filtro territorial','Territory filter criterion')} value={territorialFilterMode} onChange={setTerritorialFilterMode} options={territoryModes}/>
                   {territorialFilterMode==='government'&&anioGlobal==null&&<p className="atlas-filter-explanation">{tr('Elige un año para ver solo quién gobernaba entonces.','Choose a year to see only who ruled then.')}</p>}
-                  {groupByRegion(opciones.territorios, territoryRegion).map(({region, items}) => <div key={region} className="atlas-filter-region">
+                  {groupByRegion(opciones.territorios, territoryRegion, territoryOrder).map(({region, items}) => <div key={region} className="atlas-filter-region">
                     <h4 className="atlas-filter-heading">{en?englishLabel(region):region}<small>{items.length}</small></h4>
                     <div className="filter-group filter-group-dinastias">
                       {items.map((territorio) => <TerritoryFilterNode key={territorio}

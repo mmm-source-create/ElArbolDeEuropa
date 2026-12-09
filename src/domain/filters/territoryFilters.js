@@ -27,6 +27,10 @@ export const TERRITORIOS_DESTACADOS = [
   "Bizancio y Oriente latino",
   "Balcanes",
   "Escandinavia",
+  // 7.5.3: the great states of the eighteenth century also lead their region.
+  "Prusia",
+  "Gran Bretaña",
+  "Rusia",
 ];
 
 // Jerarquía semántica usada por los filtros. Los grupos que no son nombres
@@ -34,6 +38,8 @@ export const TERRITORIOS_DESTACADOS = [
 // categorías de exploración; sus chips hijos siguen permitiendo elegir cada
 // territorio concreto. Un territorio puede aparecer en varios grupos cuando
 // su historia política o geográfica lo justifica (Borgoña, Silesia, Saboya…).
+// 7.5.3: territories that had been left at the first level (Italian lordships, the Lusatias, Cambrai,
+// Charolais, Royal Prussia, the Napoleonic states…) hang from the state or group they belonged to.
 export const TERRITORIOS_SUB = {
   'Anhalt':['Anhalt-Dessau','Anhalt-Zerbst'],
   Francia: [
@@ -42,6 +48,8 @@ export const TERRITORIOS_SUB = {
     "Clermont", "Évreux", "Foix", "Armagnac", "Guisa", "La Marche", "Montpellier", "Nevers",
     "Orleans", "Poitou", "Toulouse", "Maine", "Normandía", "Ducado de Auvernia", "Ponthieu", "Provenza", "Rethel", "Saint-Pol", "Soissons", "Valois", "Vendôme", "Bearne",
     "Condado de Bigorra", "Vizcondado de Carcasona",
+    // 7.5.3
+    "República francesa", "Bar",
   ],
 
   Bretaña: ["Penthièvre"],
@@ -57,7 +65,7 @@ export const TERRITORIOS_SUB = {
   "al-Ándalus": ["Califato almohade", "Emirato de al-Ándalus", "Emirato de Menorca", "Granada"],
   "Corona de Castilla": ["Castilla", "León"],
   "Corona de Aragón": ["Aragón", "Condado de Barcelona", "Valencia", "Mallorca", "Cerdeña", "Trinacria", "Nápoles", "Gandía", "Urgel", "Pallars Sobirà"],
-  Cerdeña: ["Judicado de Arborea", "Judicado de Cagliari", "Judicado de Torres", "Marquesado de Oristano"],
+  Cerdeña: ["Judicado de Arborea", "Judicado de Cagliari", "Judicado de Torres", "Marquesado de Oristano", "Judicado de Gallura"],
   Portugal: ["Brasil"],
   Navarra: [],
 
@@ -71,24 +79,30 @@ export const TERRITORIOS_SUB = {
     "Ansbach", "Kulmbach", "Anhalt", "Brandeburgo", "Ginebra",
     "Hannover", "Hesse", "Hohenberg", "Holstein", "Kyburg",
     "Montbéliard", "Núremberg", "Pfirt", "Sajonia-Lauenburgo",
+    // 7.5.3
+    "Bar", "Colonia · ciudad y arzobispo", "Electorado de Salzburgo", "Gorizia",
   ],
   Sajonia: ["Sajonia-Coburgo", "Sajonia-Coburgo-Eisenach", "Sajonia-Eisenach", "Sajonia-Gotha", "Sajonia-Weimar", "Meißen"],
   Silesia: ["Brzeg"],
-  Austria: ["Austria Interior", "Carintia", "Carniola", "Ducado de Estiria", "Austria Anterior", "Habsburgo", "Tirol", "Reino de Galicia y Lodomeria"],
+  Austria: ["Austria Interior", "Carintia", "Carniola", "Ducado de Estiria", "Austria Anterior", "Habsburgo", "Tirol", "Reino de Galicia y Lodomeria", "Imperio austríaco", "Gorizia"],
   "Austria Interior": ["Ducado de Estiria", "Carintia", "Carniola"],
   "Provincias Unidas": ["Estados de Holanda", "Holanda", "Zelanda", "Frisia", "Utrecht", "Overijssel", "Drente", "Groninga", "Güeldres", "Brabante de los Estados", "Flandes de los Estados"],
-  Bohemia: ["Moravia", "Silesia", "Glaž"],
+  Bohemia: ["Moravia", "Silesia", "Glaž", "Alta Lusacia", "Baja Lusacia"],
   Baviera: [],
+  // 7.5.3: the Brunswick principalities.
+  Brunswick: ["Principado de Brunswick-Wolfenbüttel"],
+  // 7.5.3: Corsica and its republic of 1755–1769.
+  Córcega: ["República Corsa"],
 
   // Agrupación de navegación: no afirma que estos feudos formasen un Estado
   // unitario. Las dos Borgoñas y los Países Bajos son sus dos conjuntos
   // geográficos; Nevers y Rethel, feudos franceses de ramas borgoñonas, cuelgan
   // aparte. Ponthieu, inglés antes que borgoñón, queda solo en Francia.
   "Borgoña y Países Bajos": ["Las dos Borgoñas", "Países Bajos", "Nevers", "Rethel"],
-  "Las dos Borgoñas": ["Borgoña", "Condado de Borgoña", "Auxerre", "Condado de Charolais"],
+  "Las dos Borgoñas": ["Borgoña", "Condado de Borgoña", "Auxerre", "Condado de Charolais", "Charolais"],
   // Las diecisiete provincias, incluidas las incorporaciones de Carlos V.
   "Países Bajos": ["Artois", "Flandes", "Brabante", "Limburgo", "Henao", "Holanda", "Zelanda", "Luxemburgo", "Namur", "Señorío de Malinas", "Tournai",
-    "Güeldres", "Frisia", "Utrecht", "Overijssel", "Drente", "Groninga"],
+    "Güeldres", "Frisia", "Utrecht", "Overijssel", "Drente", "Groninga", "Principado episcopal de Cambrai"],
 
   "Estados Italianos": [
     "Comuna de Arezzo", "Estados Pontificios", "Venecia", "Génova", "Ferrara", "Florencia", "Forlì", "Gravina",
@@ -97,10 +111,12 @@ export const TERRITORIOS_SUB = {
     "Trinacria", "Anagni", "Bisceglie", "Brescia", "Camerino", "Cerdeña",
     "Cervia", "Cesena", "Como", "Fano", "Imola", "Ischia", "Lacio",
     "Liguria", "Perugia", "Roma", "Rímini", "Siena", "Squillace", "Córcega", "Verona",
+    // 7.5.3
+    "Bardi y Compiano", "Bolonia", "Faenza", "Guastalla", "Lucca", "Marquesado de Finale", "Marquesado de Fosdinovo", "Marquesado de Massa", "Massa y Carrara", "Mirandola", "Padua", "Patriarcado de Aquileia", "Piombino", "Rávena", "República de Pisa", "Vicenza", "Principado de Elba", "Reino de Etruria", "Reino de Italia", "República Cisalpina",
   ],
 
   Hungría: ["Transilvania", "Transilvania habsbúrgica", "Banato de Temes", "Croacia", "Eslavonia", "Sirmia", "Condado de Temes", "Condado de Bihar"],
-  "Polonia-Lituania": ["Lituania", "Polonia", "Curlandia", "Mazovia"],
+  "Polonia-Lituania": ["Lituania", "Polonia", "Curlandia", "Mazovia", "Prusia Real", "Ducado de Varsovia"],
   Lituania: ["Principado de Trakai", "Podolia"],
   "Bizancio y Oriente latino": [
     "Bizancio", "Durazzo", "Imperio Latino", "Antioquía", "Armenia", "Chipre",
@@ -115,7 +131,7 @@ export const TERRITORIOS_SUB = {
   Epiro: ["Despotado de Ioannina", "Epiro de los Tocco", "Condado palatino de Cefalonia y Zacinto"],
   Valaquia: ["Oltenia habsbúrgica"],
   Escandinavia: ["Dinamarca", "Noruega", "Suecia", "Holstein", "Schleswig"],
-  Rusia: ["Beloózero", "Moscú", "Pólotsk", "Rus de Kiev", "Vladímir", "República de Pskov", "República de Nóvgorod"],
+  Rusia: ["Beloózero", "Moscú", "Pólotsk", "Rus de Kiev", "Vladímir", "República de Pskov", "República de Nóvgorod", "Gran Ducado de Finlandia"],
 };
 
 const SUBTERRITORIOS_CACHE = new Map();

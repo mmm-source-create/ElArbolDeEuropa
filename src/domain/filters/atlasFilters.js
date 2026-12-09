@@ -86,8 +86,10 @@ export function dynastyRegions(people,houses){
  };
  return Object.fromEntries(houses.map(name=>[name,regionOfHouse(name)]));
 }
-export function groupByRegion(names,regionOf){
+// 7.5.3: the territory filters keep the main states first (territoryOrder); other lists stay alphabetical.
+export const territoryOrder=(a,b)=>Number(!TERRITORIOS_DESTACADOS.includes(a))-Number(!TERRITORIOS_DESTACADOS.includes(b))||alphabetical(a,b);
+export function groupByRegion(names,regionOf,order=alphabetical){
  const groups=new Map(FILTER_REGIONS.map(region=>[region,[]]));
  for(const name of names)groups.get(regionOf(name)||'Otros').push(name);
- return [...groups].filter(([,items])=>items.length).map(([region,items])=>({region,items:items.sort(alphabetical)}));
+ return [...groups].filter(([,items])=>items.length).map(([region,items])=>({region,items:items.sort(order)}));
 }
