@@ -11,6 +11,12 @@ const pending = (people, territories, motivo, reason) => ({people, territories, 
 
 // Bounds that stay year-only on purpose: the reason says what is missing.
 export const NAPOLEONIC_PENDING = [
+  pending(['ERNSTFRIEDSCS', 'FRANZSCS'], ['Sajonia-Coburgo'],
+    'Las dos voces de la ADB no concuerdan en la muerte de Ernesto Federico: 26 de agosto o 8 de septiembre de 1800.',
+    'The two ADB entries disagree on the death of Ernest Frederick: 26 August or 8 September 1800.'),
+  pending(['PETERFRLOLD'], ['Oldemburgo'],
+    'La NDB y la ADB solo dan el año de la anexión francesa de Oldemburgo (1811), no el día en que el regente dejó el gobierno.',
+    'The NDB and ADB give only the year of the French annexation of Oldenburg (1811), not the day the regent left office.'),
   pending(['FREDWIL2PRU'], ['Cléveris'],
     'Cléveris se perdió por partes (ocupación de 1794, cesiones de 1795 y 1805); las fuentes que fechan la ocupación no se han podido consultar.',
     'Cleves was lost in stages (occupation in 1794, cessions in 1795 and 1805); the sources that date the occupation could not be consulted.'),

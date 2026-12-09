@@ -771,6 +771,7 @@
 /en/person/alexios-iii-of-trebizond
 /en/person/alexios-iv-of-trebizond
 /en/person/alexis-of-russia
+/en/person/alexius-frederick-christian-of-anhalt-bernburg
 /en/person/alfonsina-orsini
 /en/person/alfonso-d-este
 /en/person/alfonso-de-molina
@@ -971,6 +972,7 @@
 /en/person/augusta-of-saxe-gotha
 /en/person/augustus-ii-of-poland
 /en/person/augustus-iii-of-poland
+/en/person/augustus-of-saxe-gotha-altenburg
 /en/person/augustus-of-saxony
 /en/person/aurelia-borghesi
 /en/person/aymon-of-savoy
@@ -1243,6 +1245,7 @@
 /en/person/chaka
 /en/person/charles-albert-of-savoy
 /en/person/charles-alexander-of-wurttemberg
+/en/person/charles-augustus-of-saxe-weimar-eisenach
 /en/person/charles-brandon
 /en/person/charles-duke-of-calabria
 /en/person/charles-emmanuel-i-of-savoy
@@ -1278,6 +1281,7 @@
 /en/person/charles-ii-of-baden-durlach
 /en/person/charles-ii-of-england
 /en/person/charles-ii-of-lorraine
+/en/person/charles-ii-of-mecklenburg-strelitz
 /en/person/charles-ii-of-naples
 /en/person/charles-ii-of-navarre
 /en/person/charles-ii-of-spain
@@ -1689,8 +1693,11 @@
 /en/person/ermengol-x-of-urgell
 /en/person/ernest-augustus-of-hanover
 /en/person/ernest-casimir-of-nassau-dietz
+/en/person/ernest-frederick-of-saxe-coburg-saalfeld
 /en/person/ernest-i-of-austria
+/en/person/ernest-i-of-saxe-coburg-and-gotha
 /en/person/ernest-i-of-saxe-gotha
+/en/person/ernest-ii-of-saxe-gotha-altenburg
 /en/person/ernest-louis-of-hesse-darmstadt
 /en/person/ernest-of-baden-durlach
 /en/person/ernest-of-bavaria-munich
@@ -1837,6 +1844,7 @@
 /en/person/francis-of-bourbon-vendome
 /en/person/francis-of-guise
 /en/person/francis-of-saluzzo
+/en/person/francis-of-saxe-coburg-saalfeld
 /en/person/francis-phoebus-of-navarre
 /en/person/francis-xavier-of-saxony
 /en/person/francisca-cavanilles
@@ -1858,6 +1866,7 @@
 /en/person/francoise-of-lorraine-mercoeur
 /en/person/frederica-amalie-of-denmark
 /en/person/frederica-louisa-of-hesse-darmstadt
+/en/person/frederick-albert-of-anhalt-bernburg
 /en/person/frederick-augustus-iii-of-saxony
 /en/person/frederick-augustus-prince-of-anhalt-zerbst
 /en/person/frederick-christian-of-saxony
@@ -2798,6 +2807,7 @@
 /en/person/leopold-i-of-the-holy-roman-empire
 /en/person/leopold-i-prince-of-anhalt-dessau
 /en/person/leopold-ii-of-the-holy-roman-empire
+/en/person/leopold-iii-frederick-francis-of-anhalt-dessau
 /en/person/leopold-iii-of-austria
 /en/person/leopold-of-lorraine
 /en/person/leopold-v-of-austria-tyrol
@@ -3469,6 +3479,7 @@
 /en/person/petar-iv-zrinski
 /en/person/peter-ernst-i-von-mansfeld
 /en/person/peter-fadrique
+/en/person/peter-frederick-louis-of-oldenburg
 /en/person/peter-i-of-bourbon
 /en/person/peter-i-of-castile
 /en/person/peter-i-of-cyprus
@@ -7373,6 +7384,7 @@
 /es/persona/alejandro-vi
 /es/persona/alejandro-vii
 /es/persona/alejandro-viii
+/es/persona/alejo-federico-cristian-de-anhalt-bernburg
 /es/persona/alejo-i-de-rusia
 /es/persona/alejo-ii-de-trebisonda
 /es/persona/alejo-iii-angelo
@@ -7571,6 +7583,7 @@
 /es/persona/augusta-de-sajonia-gotha
 /es/persona/augusto-alejandro-czartoryski
 /es/persona/augusto-de-sajonia
+/es/persona/augusto-de-sajonia-gotha-altenburgo
 /es/persona/augusto-guillermo-de-prusia
 /es/persona/augusto-ii-de-polonia
 /es/persona/augusto-iii-de-polonia
@@ -7752,6 +7765,7 @@
 /es/persona/carlos-alberto-de-saboya
 /es/persona/carlos-alejandro-de-lorena
 /es/persona/carlos-alejandro-de-wurttemberg
+/es/persona/carlos-augusto-de-sajonia-weimar-eisenach
 /es/persona/carlos-bonaparte
 /es/persona/carlos-brandon
 /es/persona/carlos-de-aragon-de-gurrea
@@ -7794,6 +7808,7 @@
 /es/persona/carlos-ii-de-estiria
 /es/persona/carlos-ii-de-inglaterra
 /es/persona/carlos-ii-de-lorena
+/es/persona/carlos-ii-de-mecklemburgo-strelitz
 /es/persona/carlos-ii-de-napoles
 /es/persona/carlos-ii-de-navarra
 /es/persona/carlos-ii-del-palatinado
@@ -8240,8 +8255,11 @@
 /es/persona/ernesto-de-baden-durlach
 /es/persona/ernesto-de-baviera-munich
 /es/persona/ernesto-de-sajonia
+/es/persona/ernesto-federico-de-sajonia-coburgo-saalfeld
 /es/persona/ernesto-i-de-austria
+/es/persona/ernesto-i-de-sajonia-coburgo-y-gotha
 /es/persona/ernesto-i-de-sajonia-gotha
+/es/persona/ernesto-ii-de-sajonia-gotha-altenburgo
 /es/persona/ernesto-juan-de-biron
 /es/persona/ernesto-luis-de-hesse-darmstadt
 /es/persona/ernst-rudiger-von-starhemberg
@@ -8300,6 +8318,7 @@
 /es/persona/fatima-bint-al-ahmar
 /es/persona/federica-amalia-de-dinamarca
 /es/persona/federica-luisa-de-hesse-darmstadt
+/es/persona/federico-alberto-de-anhalt-bernburg
 /es/persona/federico-augusto-de-anhalt-zerbst
 /es/persona/federico-augusto-de-harrach-rohrau
 /es/persona/federico-augusto-iii-de-sajonia
@@ -8505,6 +8524,7 @@
 /es/persona/francisco-de-moura-corte-real
 /es/persona/francisco-de-moura-corte-real-marques-de-castel-rodrigo
 /es/persona/francisco-de-orellana
+/es/persona/francisco-de-sajonia-coburgo-saalfeld
 /es/persona/francisco-de-saluzzo
 /es/persona/francisco-de-vitoria
 /es/persona/francisco-farnesio
@@ -9393,6 +9413,7 @@
 /es/persona/leopoldo-i-del-sacro-imperio
 /es/persona/leopoldo-ii-del-sacro-imperio
 /es/persona/leopoldo-iii-de-austria
+/es/persona/leopoldo-iii-federico-francisco-de-anhalt-dessau
 /es/persona/leopoldo-o-donnell
 /es/persona/leopoldo-v-de-austria-tirol
 /es/persona/leopoldo-vi-de-babenberg
@@ -10003,6 +10024,7 @@
 /es/persona/pedro-enriquez-de-acevedo-conde-de-fuentes
 /es/persona/pedro-ernesto-i-de-mansfeld
 /es/persona/pedro-fadrique
+/es/persona/pedro-federico-luis-de-oldemburgo
 /es/persona/pedro-fernandez-de-castro
 /es/persona/pedro-i-de-borbon
 /es/persona/pedro-i-de-brasil-y-iv-de-portugal

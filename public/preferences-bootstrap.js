@@ -14,4 +14,19 @@
   root.dataset.eadeTextSize = ['normal', 'large', 'larger'].includes(preferences.textSize) ? preferences.textSize : 'normal';
   root.dataset.eadeMotion = preferences.motion === 'reduce' || preferences.motion === 'system' && systemReduce ? 'reduce' : 'normal';
   root.dataset.eadeTreeView = preferences.treeView === 'list' ? 'list' : 'visual';
+  // 7.9.0: a link that opens the Atlas (?atlas=1, or a panel of the home page)
+  // is served the static page of its path. Hide that page until the application
+  // replaces it, so the home page or a profile no longer flashes for an instant.
+  try {
+    const params = new URLSearchParams(location.search);
+    const homePanel = /^\/(es|en)?\/?$/.test(location.pathname) && (params.has('panel') || params.has('persona'));
+    if (params.get('atlas') === '1' || homePanel) {
+      root.dataset.eadeBoot = 'atlas';
+      const style = document.createElement('style');
+      style.textContent = 'html[data-eade-boot="atlas"] #root{visibility:hidden}';
+      document.head.appendChild(style);
+      // Never leave the page hidden if the application fails to start.
+      setTimeout(() => { delete root.dataset.eadeBoot; }, 8000);
+    }
+  } catch { /* An unreadable address keeps the page visible. */ }
 })();

@@ -439,6 +439,18 @@ export function authorityMapScope(personId, territory, year) {
     &&year>=1742&&year<=1793)return {ids:['Zerbst','Jever'],
       source:{title:'Förderverein Schloss Zerbst · Geschichte',url:'https://www.schloss-zerbst.de/html/geschichte.htm'},
       note:'Solo los núcleos de Zerbst y la herencia de Jever que tengan capa activa en este año; no todas las particiones de Anhalt. La celda de Zerbst es una aproximación local, no la frontera del principado.'};
+  // 7.9.0: the princes of Anhalt-Bernburg hold the Bernburg and Ballenstedt cells of the joint Anhalt layer;
+  // Leopold III of Anhalt-Dessau receives the Zerbst share in 1797.
+  if(territory==='Anhalt'&&['FRIEDALBANHB','ALEXIUSANHB'].includes(personId))return {ids:['Bernburg','Ballenstedt'],
+    source:{title:'Deutsche Biographie · Friedrich Albrecht Fürst zu Bernburg (ADB 7)',url:'https://www.deutsche-biographie.de/sfz17319.html'},
+    note:'Solo las celdas de Bernburg y de Ballenstedt, residencia de la rama; no todos los principados de Anhalt.'};
+  if(territory==='Anhalt-Dessau'&&personId==='LEOPOLD3ANHD'&&year>=1797)return {jurisdictions:['Anhalt · 1212–1800 · cobertura alemana 100'],ids:['Zerbst'],
+    source:{title:'Deutsche Biographie · Leopold III. Friedrich Franz (NDB 14, ADB 18)',url:'https://www.deutsche-biographie.de/gnd119093502.html'},
+    note:'La parte de Zerbst, extinguida la rama en 1793, pasa a Dessau en 1797. Dessau mismo no tiene celda propia en la capa conjunta de Anhalt.'};
+  // 7.9.0: the dukes of Saxe-Coburg-Saalfeld rule both their cells, Coburg and Saalfeld.
+  if(territory==='Sajonia-Coburgo'&&['ERNSTFRIEDSCS','FRANZSCS','ERNST1SCG'].includes(personId)&&year>=1764)return {jurisdictions:['Ducado de Sajonia-Coburgo','Sajonia-Coburgo · 1680–1800 · cobertura alemana 122','Ducado de Sajonia-Coburgo-Saalfeld'],
+    source:{title:'Deutsche Biographie · Ernst Friedrich, Herzog zu Sachsen-Koburg-Saalfeld (ADB 6)',url:'https://www.deutsche-biographie.de/sfz49141.html'},
+    note:'El ducado de Sajonia-Coburgo-Saalfeld comprende las celdas de Coburgo y de Saalfeld.'};
   if(territory==='Anhalt-Dessau')return {ids:[],source:{title:'Deutsche Biographie · Johann Georg II.',url:'https://www.deutsche-biographie.de/sfz53314.html'},
     note:'El gobierno está documentado, pero la capa conjunta de Anhalt no separa Dessau de Bernburg y Zerbst. No se convierte esa capa conjunta en posesión exclusiva del príncipe de Dessau.'};
   if (germanSwiss) return germanSwiss;

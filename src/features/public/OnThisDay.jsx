@@ -23,6 +23,19 @@ function Select({label, value, onChange, children}) {
   </span>;
 }
 
+// 7.9.0: the filters and the first six rows of the list, as placeholders.
+function ListSkeleton({filters}) {
+  return <div className="home-onthisday-skeleton" aria-hidden="true">
+    {filters && <div className="home-onthisday-filters">{[64, 128, 152, 92].map((width, i) => <i key={i} className="home-sk home-sk-chip" style={{width}}/>)}</div>}
+    <ol className="home-onthisday-list">{Array.from({length: SHOWN}, (_, i) => <li key={i}>
+      <span className="home-onthisday-year"><i className="home-sk home-sk-year"/></span>
+      <span className="home-onthisday-art home-sk"/>
+      <span className="home-onthisday-copy"><i className="home-sk home-sk-kind"/><i className="home-sk home-sk-line"/><i className="home-sk home-sk-line short"/></span>
+    </li>)}</ol>
+    <i className="home-sk home-sk-more"/>
+  </div>;
+}
+
 export default function OnThisDay({locale = 'es'}) {
   const en = locale === 'en', tr = (es, english) => en ? english : es, lang = en ? 'en' : 'es';
   const [today, setToday] = useState(null);
@@ -33,7 +46,16 @@ export default function OnThisDay({locale = 'es'}) {
   const {data, error} = useJson(`/catalogos/efemerides/${pad(date?.month || 1)}.json`);
   if (error) return null;
   const title = tr('Hoy en la Historia', 'Today in History');
-  if (!date) return <section className="home-onthisday public-section" aria-busy="true" aria-label={title}><span className="home-eyebrow">{title}</span></section>;
+  // 7.9.0: until the day is known, a skeleton of the whole section (date, picker,
+  // note, filters and six rows) keeps its final height.
+  if (!date) return <section className="home-onthisday public-section" aria-busy="true" aria-label={title}>
+    <div className="home-onthisday-head" aria-hidden="true">
+      <div className="home-onthisday-heading"><span className="home-eyebrow"><CalendarDays size={13}/> {title}</span><span className="home-sk home-sk-day"/></div>
+      <div className="home-onthisday-controls"><span className="home-sk home-sk-picker"/><span className="home-sk home-sk-link"/></div>
+    </div>
+    <span className="home-sk home-sk-note" aria-hidden="true"/>
+    <ListSkeleton filters/>
+  </section>;
   const choose = next => { setDate(next); setExpanded(false); setFilter('all'); };
   const isToday = today && date.month === today.month && date.day === today.day;
   const entries = data?.[`${pad(date.month)}-${pad(date.day)}`] || [];
@@ -69,7 +91,7 @@ export default function OnThisDay({locale = 'es'}) {
       {GROUPS.filter(group => counts[group]).map(group => <button type="button" key={group} data-group={group} aria-pressed={filter === group} onClick={() => { setFilter(group); setExpanded(false); }}>
         {GROUP_LABEL[group]} <span>{counts[group]}</span></button>)}
     </div>}
-    {!data && <p className="home-onthisday-empty" role="status">{tr('Cargando…', 'Loading…')}</p>}
+    {!data && <><span className="home-onthisday-status" role="status">{tr('Cargando…', 'Loading…')}</span><ListSkeleton filters/></>}
     {data && !entries.length && <p className="home-onthisday-empty">{tr('No hay ninguna fecha documentada para este día. Prueba con otro.', 'No date is documented for this day. Try another.')}</p>}
     {shown.length > 0 && <ol className="home-onthisday-list">{shown.map(entry => {
       const text = entry[lang], note = calendarNote(entry, locale);
