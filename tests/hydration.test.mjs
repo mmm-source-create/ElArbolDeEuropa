@@ -1,4 +1,4 @@
-import {STATIC_SCHEMA,parsePage} from '../src/features/public/staticData.js';
+import {STATIC_SCHEMA,parsePage,staticRoute} from '../src/features/public/staticData.js';
 import test,{before,after} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
@@ -183,4 +183,17 @@ test('la ficha inglesa comparte el retrato, cabecera y relaciones de la español
   const original=node.querySelector('.public-original-content');assert.ok(original);assert.equal(original.open,false);assert.ok(original.querySelector('[lang="es"]'));
   assert.equal(new URL(node.querySelector('.public-person-actions .public-primary').href).searchParams.get('familia'),'ISAB1CAST');
  });
+});
+
+test('una ficha inglesa de territorio o dinastía conserva el HTML e hidrata sus controles',async()=>{
+ for(const [path,control] of [
+  ['/en/territory/bohemia','#succession input[type="checkbox"]'],
+  ['/en/dynasty/aldobrandini','#members input[type="text"], #members input:not([type])'],
+ ]){
+  const route=staticRoute(path);
+  const data=JSON.parse(await fs.readFile(new URL('../public/english-meta/'+route.slug+'.json',import.meta.url),'utf8'));
+  await hydrated({schema:STATIC_SCHEMA,...route,data},node=>{
+   assert.ok(node.querySelector(control),path);
+  });
+ }
 });

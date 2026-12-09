@@ -111,3 +111,14 @@ test('la variante española de Caterina Sforza redirige a la ficha de Catalina',
  const url=new URL('https://www.treeofeurope.eu/es/persona/caterina-sforza');
  assert.deepEqual(resolveHostingRoute(url),{redirect:'/es/persona/catalina-sforza',status:301});
 });
+
+test('la ficha territorial o dinástica inglesa solo toma los recursos de su entrada',()=>{
+ const manifest={
+  'src/features/english/EnglishPage.jsx':{file:'english.js',css:['all.css']},
+  'src/features/english/EnglishEntityPage.jsx':{file:'entity.js',css:['entity.css']},
+ };
+ for(const path of ['/en/territory/bohemia','/en/dynasty/aldobrandini']){
+  assert.deepEqual(assetsForStaticPage(manifest,'english',path),{css:['entity.css'],js:['entity.js']});
+ }
+ assert.deepEqual(assetsForStaticPage(manifest,'english','/en/people'),{css:['all.css'],js:['english.js']});
+});
