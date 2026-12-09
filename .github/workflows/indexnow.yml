@@ -1,0 +1,47 @@
+name: IndexNow
+# Avisa a Bing y otros buscadores de las URL nuevas de cada versión.
+# El despliegue lo hace Cloudflare Workers Builds; este flujo espera a que
+# las URL nuevas estén publicadas. A mano, con «todo», envía el sitemap entero.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      todo:
+        description: Enviar todo el sitemap publicado
+        type: boolean
+        default: true
+permissions:
+  contents: read
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+jobs:
+  avisar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Enviar todo el sitemap
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.todo }}
+        run: node scripts/deploy/indexnow.mjs --all
+      - name: Comparar el sitemap con la versión anterior
+        if: ${{ github.event_name == 'push' }}
+        run: |
+          npm ci --ignore-scripts
+          node scripts/generate/generate-english-v6-runtime.mjs && node scripts/generate/generate-sitemap.mjs
+          cp public/sitemap-full.xml "$RUNNER_TEMP/despues.xml"
+          git checkout HEAD~1 -- src scripts
+          node scripts/generate/generate-english-v6-runtime.mjs && node scripts/generate/generate-sitemap.mjs
+          cp public/sitemap-full.xml "$RUNNER_TEMP/antes.xml"
+          git checkout HEAD -- src scripts
+      - name: Avisar de las URL nuevas
+        if: ${{ github.event_name == 'push' }}
+        continue-on-error: true
+        run: node scripts/deploy/indexnow.mjs --previous "$RUNNER_TEMP/antes.xml" --current "$RUNNER_TEMP/despues.xml" --wait
