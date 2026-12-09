@@ -4,7 +4,9 @@
 .home-onthisday .home-eyebrow{display:inline-flex;align-items:center;gap:6px}
 .home-onthisday-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px 24px}
 .home-onthisday-head h2{margin:8px 0 0;font:500 clamp(32px,3.6vw,46px)/1.02 var(--eade-serif);letter-spacing:-.025em;color:var(--eade-ink)}
-.home-onthisday-controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.home-onthisday-controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:10px}
+/* 7.5.2 · The month keeps one width (the longest name), so the capsule does not change size between months. */
+.home-onthisday-select:last-of-type select{min-width:8.6em}
 .home-onthisday-picker{display:inline-flex;align-items:center;height:44px;padding:3px;border:1px solid var(--eade-border-strong, var(--eade-border));border-radius:999px;background:var(--eade-paper-bright);box-shadow:0 1px 2px #1d1a1208}
 .home-onthisday-picker>button{display:inline-grid;place-items:center;width:36px;height:36px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--eade-ink);cursor:pointer;transition:background .15s,color .15s}
 .home-onthisday-picker>button:hover{background:var(--eade-paper);color:var(--eade-wine)}
@@ -49,6 +51,8 @@
 }
 @media (max-width:520px){
   .home-onthisday-controls,.home-onthisday-picker{width:100%}
+  .home-onthisday-controls{justify-content:flex-start}
+  .home-onthisday-today{order:3}
   .home-onthisday-picker{justify-content:space-between}
   .home-onthisday-select:last-of-type{flex:1}
   .home-onthisday-select:last-of-type select{width:100%}

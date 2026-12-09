@@ -1,3 +1,4 @@
+import {COLLEONI_HISTORY, MARTINENGO_HISTORY} from './colleoni.js';
 import {ALDOBRANDINI_HISTORY} from './aldobrandini.js';
 import {COSSA_642} from './cossa642.js';
 import {HOUSES_641} from './houses641.js';
@@ -53,6 +54,8 @@ export const HISTORIA_DINASTIAS = {
   ...CASAS_V534,
   ...CASAS_V615,
   ...CASAS_REVISION_CAPETA,
+  Colleoni: COLLEONI_HISTORY,
+  Martinengo: MARTINENGO_HISTORY,
   'Capeto': {
     resumen:'De Hugo Capeto a Carlos IV, la línea real directa articuló la monarquía francesa; sus descendientes y ramas continuaron en Dreux, Évreux, Valois y Borbón.',
     origen:'Hugo Capeto fue elegido rey de los francos en 987. La continuidad de padre a hijo se consolidó gradualmente en un reino compuesto por numerosos principados con amplios poderes propios. Luis VI y Luis VII reforzaron la monarquía. Roberto, hijo de Luis VI, abrió la rama de Dreux.',

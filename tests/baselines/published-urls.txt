@@ -389,6 +389,7 @@
 /en/dynasty/marcello
 /en/dynasty/marshal
 /en/dynasty/marsili
+/en/dynasty/martinengo
 /en/dynasty/masci
 /en/dynasty/mataplana
 /en/dynasty/mecklenburg
@@ -1181,6 +1182,7 @@
 /en/person/casimiro-iii-of-poland
 /en/person/castruccio-castracani
 /en/person/catalina-micaela-of-spain
+/en/person/caterina-colleoni
 /en/person/caterina-colonna
 /en/person/caterina-conti
 /en/person/caterina-sforza
@@ -1938,6 +1940,7 @@
 /en/person/garcia-alvarez-de-toledo-y-carrillo-de-toledo
 /en/person/garcia-alvarez-de-toledo-y-zuniga
 /en/person/gaspard-ii-de-coligny
+/en/person/gaspare-martinengo
 /en/person/gaston-i-of-foix
 /en/person/gaston-ii-of-foix
 /en/person/gaston-iii-count-of-foix
@@ -2011,7 +2014,9 @@
 /en/person/germaine-of-foix
 /en/person/gertrude-of-merania
 /en/person/gertrudis-of-hohenberg
+/en/person/gherardo-martinengo
 /en/person/ghias-ad-din
+/en/person/giacomo-martinengo
 /en/person/gian-galeazzo-sforza
 /en/person/gian-galeazzo-visconti
 /en/person/gian-gastone-of-tuscany
@@ -2355,6 +2360,7 @@
 /en/person/isidoro-de-la-cueva-y-benavides
 /en/person/isidoro-de-la-cueva-y-benavides-marquis-of-bedmar
 /en/person/ismail-i-of-granada
+/en/person/isotta-colleoni
 /en/person/isotta-degli-atti
 /en/person/iuga-of-moldavia
 /en/person/ivan-alexander-of-bulgaria
@@ -3272,6 +3278,7 @@
 /en/person/mechthild-de-leuchtenberg
 /en/person/mechthild-of-leuchtenberg
 /en/person/mechthild-of-tubingen
+/en/person/medea-colleoni
 /en/person/mehmed-i
 /en/person/mehmed-ii
 /en/person/mehmed-iii
@@ -3388,6 +3395,7 @@
 /en/person/olimpia-mancini
 /en/person/oliver-cromwell
 /en/person/orhan
+/en/person/orsina-colleoni
 /en/person/orsino-orsini
 /en/person/ortensia-borghese
 /en/person/oscar-i-of-sweden
@@ -3919,6 +3927,7 @@
 /en/person/thoros-iii-of-cilician-armenia
 /en/person/tibbot-na-long-bourke
 /en/person/tinatin-avalishvili
+/en/person/tisbe-martinengo
 /en/person/tomas-i-de-savoy
 /en/person/tomasina-morosini
 /en/person/tommaso-mocenigo
@@ -6352,6 +6361,7 @@
 /es/dinastia/marcello
 /es/dinastia/marshal
 /es/dinastia/marsili
+/es/dinastia/martinengo
 /es/dinastia/masci
 /es/dinastia/mataplana
 /es/dinastia/mecklemburgo
@@ -7865,6 +7875,7 @@
 /es/persona/catalina-sforza
 /es/persona/catalina-visconti
 /es/persona/catalina-zaccaria
+/es/persona/caterina-colleoni
 /es/persona/caterina-colonna
 /es/persona/caterina-conti
 /es/persona/cathal-crobderg-ua-conchobair
@@ -8519,6 +8530,7 @@
 /es/persona/garcia-alvarez-de-toledo-y-carrillo-de-toledo
 /es/persona/garcia-alvarez-de-toledo-y-zuniga
 /es/persona/gaspar-ii-de-coligny
+/es/persona/gaspare-martinengo
 /es/persona/gaston-de-foix-duque-de-nemours
 /es/persona/gaston-de-foix-gastonfoixheir
 /es/persona/gaston-de-foix-gastonnemours
@@ -8545,7 +8557,9 @@
 /es/persona/germana-de-foix
 /es/persona/gertrudis-de-hohenberg
 /es/persona/gertrudis-de-merania
+/es/persona/gherardo-martinengo
 /es/persona/ghias-ad-din
+/es/persona/giacomo-martinengo
 /es/persona/gian-galeazzo-sforza
 /es/persona/gian-galeazzo-visconti
 /es/persona/gian-gastone-de-toscana
@@ -8893,6 +8907,7 @@
 /es/persona/isidoro-de-la-cueva-y-benavides
 /es/persona/isidoro-de-la-cueva-y-benavides-marques-de-bedmar
 /es/persona/ismail-i-de-granada
+/es/persona/isotta-colleoni
 /es/persona/isotta-degli-atti
 /es/persona/iuga-de-moldavia
 /es/persona/ivan-alejandro-de-bulgaria
@@ -9798,6 +9813,7 @@
 /es/persona/mayor-guillen-de-guzman
 /es/persona/mechthild-de-leuchtenberg
 /es/persona/mechthild-de-tubinga
+/es/persona/medea-colleoni
 /es/persona/mehmed-i
 /es/persona/mehmed-ii
 /es/persona/mehmed-iii
@@ -9900,6 +9916,7 @@
 /es/persona/olimpia-mancini
 /es/persona/oliver-cromwell
 /es/persona/orhan
+/es/persona/orsina-colleoni
 /es/persona/orsino-orsini
 /es/persona/ortensia-borghese
 /es/persona/oscar-i-de-suecia
@@ -10317,6 +10334,7 @@
 /es/persona/thomas-preston
 /es/persona/tibbot-na-long-bourke
 /es/persona/tinatin-avalishvili
+/es/persona/tisbe-martinengo
 /es/persona/tomas-francisco-de-saboya-carignano
 /es/persona/tomas-i-de-saboya
 /es/persona/tomas-i-de-saluzzo

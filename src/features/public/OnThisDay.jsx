@@ -4,6 +4,7 @@
 // 7.2.1 · One capsule for the date (arrows, day, month and a return to today), filters by kind and a
 // list in the style of the home panels.
 // 7.5.0 · A link to the page of the chosen day.
+// 7.5.2 · «Back to today» goes left of the picker, so the picker and the page link keep their place.
 import {useEffect, useState} from 'react';
 import {ChevronDown, ChevronLeft, ChevronRight, CalendarDays, RotateCcw} from 'lucide-react';
 import {useJson} from './publicShared.jsx';
@@ -47,6 +48,8 @@ export default function OnThisDay({locale = 'es'}) {
         <h2 id="home-onthisday-title">{formatDay(date, locale)}</h2>
       </div>
       <div className="home-onthisday-controls">
+        {/* 7.5.2 · Before the picker: the controls sit on the right, so the button grows leftwards and nothing else moves. */}
+        {!isToday && today && <button type="button" className="home-onthisday-today" onClick={() => choose(today)}><RotateCcw size={13} aria-hidden="true"/> {tr('Volver a hoy', 'Back to today')}</button>}
         <div className="home-onthisday-picker" role="group" aria-label={tr('Elegir el día', 'Choose the day')}>
           <button type="button" onClick={() => choose(stepDay(date, -1))} aria-label={tr('Día anterior', 'Previous day')}><ChevronLeft size={17}/></button>
           <Select label={tr('Día', 'Day')} value={date.day} onChange={day => choose({...date, day})}>
@@ -58,7 +61,6 @@ export default function OnThisDay({locale = 'es'}) {
           <button type="button" onClick={() => choose(stepDay(date, 1))} aria-label={tr('Día siguiente', 'Next day')}><ChevronRight size={17}/></button>
         </div>
         <a className="home-onthisday-page" href={dayPath(date, locale)}>{tr('Página del día', 'Page of the day')}</a>
-        {!isToday && today && <button type="button" className="home-onthisday-today" onClick={() => choose(today)}><RotateCcw size={13} aria-hidden="true"/> {tr('Volver a hoy', 'Back to today')}</button>}
       </div>
     </div>
     <p className="home-onthisday-note">{tr('Lo que ocurrió un día como este: acontecimientos, nacimientos, muertes y relevos de gobierno, cada uno en el calendario de su fuente.', 'What happened on a day like this: events, births, deaths and changes of government, each in the calendar of its source.')}</p>

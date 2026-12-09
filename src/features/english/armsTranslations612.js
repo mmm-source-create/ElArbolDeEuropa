@@ -41,7 +41,7 @@ export const ARMS_EN_612 = {
   'Carafa': ['Gules, three bars argent.', 'Drawing by Manuel Muriel Cagigal made with Heraldicon and contributed by its author.'],
   'Champaña': ['Azure, a bend argent cotised or.', 'Early form of the arms of the counts of Champagne; the cotises were later drawn potent. The kings of Navarre of this house impaled them with the chains of Navarre.'],
   'Châtillon': ['Gules, three pallets vair and a chief or.', 'Arms of the Châtillon-sur-Marne; a shared place name does not prove a common descent.'],
-  'Colleoni': ['Per fess gules and argent, three testicles, two and one, counterchanged.', 'Canting arms of the Colleoni.'],
+  'Colleoni': ['Per fess gules and argent, three pairs of testicles, two and one, counterchanged.', 'Canting arms of the Colleoni.'],
   'Colonna': ['Gules, a column argent with base and capital or, crowned or.', 'Canting arms of the house.'],
   'Courtenay': ['Or, three torteaux.', 'Plain arms of the house; its branches differenced them with labels and bordures.'],
   'Dampierre': ['Or, a lion rampant sable.', 'The arms of Flanders.'],
