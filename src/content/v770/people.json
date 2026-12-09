@@ -1,0 +1,179 @@
+{
+ "VALDEMAR1DEN": {
+  "name": "Valdemar I of Denmark",
+  "role": "King",
+  "aliases": [
+   "Valdemar I de Dinamarca",
+   "Valdemar el Grande",
+   "Valdemar den Store"
+  ],
+  "resumen": "Rey de Dinamarca de 1157 a 1182, hijo de Knud Lavard. Puso fin a las guerras civiles, se casó con Sofía de Minsk y fue padre de los reyes Canuto VI y Valdemar II.",
+  "summary": "King of Denmark from 1157 to 1182, son of Knud Lavard. He ended the civil wars, married Sophia of Minsk and was the father of Kings Canute VI and Valdemar II.",
+  "refs": [
+   {
+    "titulo": "Encyclopaedia Britannica · Valdemar I",
+    "url": "https://www.britannica.com/biography/Valdemar-I"
+   },
+   {
+    "titulo": "Den Store Danske (lex.dk) · Sophie, dansk dronning",
+    "url": "https://lex.dk/Sophie_-_dansk_dronning"
+   }
+  ],
+  "parts": [
+   [
+    "El fin de las guerras civiles",
+    "The end of the civil wars",
+    "Valdemar nació en 1131, hijo de Knud Lavard, duque de Jutlandia meridional. Tras las guerras civiles quedó como único rey en 1157 y gobernó hasta su muerte en 1182. En 1157 se casó con Sofía de Minsk; de su matrimonio nacieron Canuto VI y Valdemar II, que le sucedieron, e Ingeborg y Richiza, casadas con Felipe II Augusto de Francia y con Erik Knutsson de Suecia. En 1170 hizo coronar como rey asociado a su hijo Canuto.",
+    "Valdemar was born in 1131, son of Knud Lavard, duke of South Jutland. After the civil wars he was left as sole king in 1157 and ruled until his death in 1182. In 1157 he married Sophia of Minsk; their children were Canute VI and Valdemar II, who succeeded him, and Ingeborg and Richiza, married to Philip II Augustus of France and to Erik Knutsson of Sweden. In 1170 he had his son Canute crowned as joint king."
+   ]
+  ]
+ },
+ "SOFIAMINSK": {
+  "name": "Sophia of Minsk",
+  "role": "Queen consort",
+  "aliases": [
+   "Sofía de Minsk",
+   "Sophie"
+  ],
+  "resumen": "Hija del príncipe Volodar Glébovich de Minsk, fue reina de Dinamarca como esposa de Valdemar I de 1157 a 1182 y madre de Canuto VI, Valdemar II, Ingeborg y Richiza.",
+  "summary": "Daughter of Prince Volodar Glebovich of Minsk, she was queen of Denmark as the wife of Valdemar I from 1157 to 1182 and mother of Canute VI, Valdemar II, Ingeborg and Richiza.",
+  "refs": [
+   {
+    "titulo": "Den Store Danske (lex.dk) · Sophie, dansk dronning",
+    "url": "https://lex.dk/Sophie_-_dansk_dronning"
+   }
+  ],
+  "parts": [
+   [
+    "Una princesa rus en Dinamarca",
+    "A Rus princess in Denmark",
+    "Sofía nació hacia 1141, hija del príncipe Volodar Glébovich de Minsk y de Richiza. Se casó con Valdemar I en 1157 y fue reina hasta la muerte de su marido en 1182. Fue madre de dos reyes, Canuto VI y Valdemar II, y de Ingeborg, reina de Francia, y Richiza, reina de Suecia. Murió en 1198.",
+    "Sophia was born around 1141, daughter of Prince Volodar Glebovich of Minsk and Richiza. She married Valdemar I in 1157 and was queen until her husband’s death in 1182. She was the mother of two kings, Canute VI and Valdemar II, and of Ingeborg, queen of France, and Richiza, queen of Sweden. She died in 1198."
+   ]
+  ]
+ },
+ "DAGMARBOH": {
+  "name": "Dagmar of Bohemia",
+  "role": "Queen consort",
+  "aliases": [
+   "Dagmar de Bohemia",
+   "Dronning Dagmar"
+  ],
+  "resumen": "Hija de Otakar I de Bohemia, se casó con Valdemar II de Dinamarca en 1205 y fue madre de Valdemar el Joven. Murió en Ribe en 1212 y la tradición danesa la convirtió en una reina de leyenda.",
+  "summary": "Daughter of Ottokar I of Bohemia, she married Valdemar II of Denmark in 1205 and was the mother of Valdemar the Young. She died at Ribe in 1212, and Danish tradition made her a legendary queen.",
+  "refs": [
+   {
+    "titulo": "Den Store Danske (lex.dk) · Dagmar, dronning",
+    "url": "https://lex.dk/Dagmar_-_dronning"
+   }
+  ],
+  "parts": [
+   [
+    "La reina de las baladas",
+    "The queen of the ballads",
+    "Dagmar nació en Praga, hija del rey Otakar I de Bohemia. Su matrimonio con Valdemar II, en 1205, fue sobre todo una alianza política. En 1209 dio a luz al heredero, Valdemar el Joven. Murió en Ribe el 24 de mayo de 1212, y las baladas danesas la recordaron como una reina ejemplar.",
+    "Dagmar was born in Prague, daughter of King Ottokar I of Bohemia. Her marriage to Valdemar II, in 1205, was above all a political alliance. In 1209 she gave birth to the heir, Valdemar the Young. She died at Ribe on 24 May 1212, and Danish ballads remembered her as an exemplary queen."
+   ]
+  ]
+ },
+ "BERENGPORTDEN": {
+  "name": "Berengaria of Portugal",
+  "role": "Queen consort",
+  "aliases": [
+   "Berenguela de Portugal",
+   "Bengerd"
+  ],
+  "resumen": "Hija de Sancho I de Portugal y de Dulce de Aragón, fue la segunda esposa de Valdemar II de Dinamarca y madre de tres reyes: Erik IV, Abel y Cristóbal I. Murió en 1221.",
+  "summary": "Daughter of Sancho I of Portugal and Douce of Aragon, she was the second wife of Valdemar II of Denmark and mother of three kings: Erik IV, Abel and Christopher I. She died in 1221.",
+  "refs": [
+   {
+    "titulo": "Den Store Danske (lex.dk) · Berengaria",
+    "url": "https://lex.dk/Berengaria"
+   },
+   {
+    "titulo": "Women in World History · Berengaria (1194–1221) · Encyclopedia.com",
+    "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/berengaria-1194-1221"
+   }
+  ],
+  "parts": [
+   [
+    "Madre de tres reyes",
+    "Mother of three kings",
+    "Berenguela nació hacia 1198, hija de Sancho I de Portugal y de Dulce de Aragón. Se casó con Valdemar II en 1213 o 1214, tras la muerte de Dagmar, en un enlace ligado a las alianzas de su hermano Fernando, conde de Flandes. Fue madre de Erik IV Plovpenning, Abel y Cristóbal I, los tres reyes de Dinamarca, y de Sofía, margravina de Brandeburgo. Murió el 27 de marzo de 1221 y fue enterrada en Ringsted.",
+    "Berengaria was born around 1198, daughter of Sancho I of Portugal and Douce of Aragon. She married Valdemar II in 1213 or 1214, after Dagmar’s death, in a match tied to the alliances of her brother Ferrand, count of Flanders. She was the mother of Erik IV Plovpenning, Abel and Christopher I, all three kings of Denmark, and of Sophia, margravine of Brandenburg. She died on 27 March 1221 and was buried at Ringsted."
+   ]
+  ]
+ },
+ "MARGSAMBIRIA": {
+  "name": "Margaret Sambiria",
+  "role": "Queen consort",
+  "aliases": [
+   "Margarita Sambiria",
+   "Margarita de Pomerania"
+  ],
+  "resumen": "Hija del duque Sambor II de Pomerelia, se casó con Cristóbal I de Dinamarca en 1248 y fue madre de Erik V Klipping, en cuya minoría ejerció el gobierno. Murió en Rostock en 1283.",
+  "summary": "Daughter of Duke Sambor II of Pomerelia, she married Christopher I of Denmark in 1248 and was the mother of Erik V Klipping, during whose minority she governed. She died at Rostock in 1283.",
+  "refs": [
+   {
+    "titulo": "Den Store Danske (lex.dk) · Margrete Sambiria",
+    "url": "https://lex.dk/Margrete_Sambiria"
+   }
+  ],
+  "parts": [
+   [
+    "La reina regente",
+    "The regent queen",
+    "Margarita nació hacia 1230, probablemente la hija mayor del duque Sambor II de Pomerelia y de Matilde de Mecklemburgo. Se casó con Cristóbal I en 1248. Al morir su marido en 1259, gobernó en nombre de su hijo Erik, todavía menor. Murió en Rostock en la primavera de 1283.",
+    "Margaret was born around 1230, probably the eldest daughter of Duke Sambor II of Pomerelia and Matilda of Mecklenburg. She married Christopher I in 1248. On her husband’s death in 1259 she governed on behalf of her son Erik, still a minor. She died at Rostock in the spring of 1283."
+   ]
+  ]
+ },
+ "AGNESBRANDDEN": {
+  "name": "Agnes of Brandenburg",
+  "role": "Queen consort",
+  "aliases": [
+   "Inés de Brandeburgo",
+   "Agnes af Brandenburg"
+  ],
+  "resumen": "Princesa de Brandeburgo, se casó con Erik V Klipping en 1273 y fue madre de los reyes Erik VI Menved y Cristóbal II. Murió en 1304.",
+  "summary": "A princess of Brandenburg, she married Erik V Klipping in 1273 and was the mother of Kings Erik VI Menved and Christopher II. She died in 1304.",
+  "refs": [
+   {
+    "titulo": "Den Store Danske (lex.dk) · Agnes af Brandenburg",
+    "url": "https://lex.dk/Agnes_af_Brandenburg"
+   }
+  ],
+  "parts": [
+   [
+    "Entre Dinamarca y Brandeburgo",
+    "Between Denmark and Brandenburg",
+    "Inés nació en 1257 en la casa de los margraves de Brandeburgo. En 1273 se casó con Erik V Klipping, y de ese matrimonio nacieron Erik VI Menved y Cristóbal II, ambos reyes de Dinamarca. Murió el 29 de septiembre de 1304.",
+    "Agnes was born in 1257 into the house of the margraves of Brandenburg. In 1273 she married Erik V Klipping, and from that marriage came Erik VI Menved and Christopher II, both kings of Denmark. She died on 29 September 1304."
+   ]
+  ]
+ },
+ "EUFEMIAPOM": {
+  "name": "Euphemia of Pomerania",
+  "role": "Queen consort",
+  "aliases": [
+   "Eufemia de Pomerania",
+   "Eufemia af Pommern"
+  ],
+  "resumen": "Hija del duque Bogislao IV de Pomerania y de Margarita de Rügen, se casó con Cristóbal II de Dinamarca antes de 1307 y fue madre de Valdemar IV Atterdag. Murió en 1330.",
+  "summary": "Daughter of Duke Bogislaw IV of Pomerania and Margaret of Rügen, she married Christopher II of Denmark before 1307 and was the mother of Valdemar IV Atterdag. She died in 1330.",
+  "refs": [
+   {
+    "titulo": "Den Store Danske (lex.dk) · Eufemia af Pommern",
+    "url": "https://lex.dk/Eufemia_af_Pommern"
+   }
+  ],
+  "parts": [
+   [
+    "Madre de Valdemar Atterdag",
+    "Mother of Valdemar Atterdag",
+    "Eufemia nació hacia 1285, hija del duque Bogislao IV de Pomerania y de Margarita de Rügen. Se casó con Cristóbal II en algún momento antes de 1307. Entre sus hijos estuvieron Erik, Otón, Margarita y Valdemar IV Atterdag, que restauraría el reino danés. Murió en 1330.",
+    "Euphemia was born around 1285, daughter of Duke Bogislaw IV of Pomerania and Margaret of Rügen. She married Christopher II at some point before 1307. Her children included Erik, Otto, Margaret and Valdemar IV Atterdag, who would restore the Danish kingdom. She died in 1330."
+   ]
+  ]
+ }
+}

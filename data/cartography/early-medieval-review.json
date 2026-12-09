@@ -3222,9 +3222,9 @@
       "note": "Ámbito regional de Moravia para los gobiernos anteriores a 1200. Solo Brno y Znojmo: el mandato de Vladislav Enrique no justifica incorporar Olomouc.  Escala comarcal aproximada; se preservan los títulos y las fechas de gobierno de la ficha."
     },
     {
-      "name": "Dinamarca · 1182–1199 · atlas medieval 28",
+      "name": "Dinamarca · 1157–1199 · atlas medieval 28",
       "identity": "Dinamarca",
-      "from": 1182,
+      "from": 1157,
       "through": 1199,
       "ids": [
         "Aalborg",
@@ -3278,7 +3278,7 @@
       ],
       "precision": "documented_regional_approximation",
       "limitedCore": true,
-      "note": "Ámbito regional de Dinamarca para los gobiernos anteriores a 1200.  Escala comarcal aproximada; se preservan los títulos y las fechas de gobierno de la ficha."
+      "note": "Ámbito regional de Dinamarca para los gobiernos anteriores a 1200.  Escala comarcal aproximada; se preservan los títulos y las fechas de gobierno de la ficha. 7.7.0: desde 1157, primer año de Valdemar I como rey único."
     },
     {
       "name": "Bosnia · 1180–1199 · atlas medieval 29",
