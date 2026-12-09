@@ -2,6 +2,7 @@
 // parents, spouses and children; every record carries its breadcrumb trail.
 import {translatedEquivalent} from '../english/routes.js';
 import {canonicalPath} from './publicMeta.js';
+import {dayFromPath, formatDay, GROUPS, groupOf} from './onThisDayDates.js';
 import {SITE_NAME, SITE_NAME_EN, SUPPORT_URL} from '../../app/siteConfig.js';
 
 const absolute = (path, siteUrl) => new URL(canonicalPath(path), siteUrl).href;
@@ -118,6 +119,20 @@ export function storyJsonLd(data, {locale = 'es', path, description, siteUrl}) {
   return {'@context': 'https://schema.org', '@graph': [article, breadcrumbs(trail, siteUrl)]};
 }
 
+function dayJsonLd(data, {path, description, siteUrl}, date) {
+  const {locale} = date;
+  const en = locale === 'en';
+  const url = absolute(path, siteUrl);
+  const items = GROUPS.flatMap(group => data.items.filter(entry => groupOf(entry.k) === group)).map((entry, index) => {
+    const text = entry[locale];
+    return {'@type': 'ListItem', position: index + 1, name: text.t, url: absolute(text.p, siteUrl)};
+  });
+  const list = {'@type': 'ItemList', numberOfItems: items.length, itemListElement: items};
+  const page = webPage('CollectionPage', {url, name: data.nombre, description, locale, siteUrl, extra: {mainEntity: list}});
+  const trail = [[en ? 'Home' : 'Inicio', en ? '/en' : '/es'], [formatDay(date, locale), path]];
+  return {'@context': 'https://schema.org', '@graph': [page, breadcrumbs(trail, siteUrl)]};
+}
+
 // The JSON-LD for a static page, or null when the page type has none.
 export function pageJsonLd(page, meta, site) {
   const {kind, data} = page;
@@ -130,7 +145,11 @@ export function pageJsonLd(page, meta, site) {
   if (kind === 'historia') return storyJsonLd(data, {...options, locale: 'es'});
   if (kind === 'english' && data.type === 'story') return storyJsonLd(data, {...options, locale: 'en'});
   if (kind === 'catalogo' && page.slug === 'inicio') return siteJsonLd({...options, locale: 'es'});
-  if (kind === 'catalogo') return catalogJsonLd(page.slug, data, {...options, name: meta.title});
+  if (kind === 'catalogo') {
+    const date = dayFromPath(meta.path);
+    if (date) return dayJsonLd(data, options, date);
+    return catalogJsonLd(page.slug, data, {...options, name: meta.title});
+  }
   if (kind === 'english' && data.type === 'home') return siteJsonLd({...options, locale: 'en'});
   return null;
 }

@@ -30,17 +30,19 @@ export function assetGraph(manifest,entry) {
 }
 const STATIC_PAGE_ENTRIES=Object.freeze({
  english:'src/features/english/EnglishPage.jsx',
+ englishEntity:'src/features/english/EnglishEntityPage.jsx',
  historia:'src/features/stories/StoryPage.jsx',
  persona:'src/features/public/PublicSite.jsx',
  dinastia:'src/features/public/DynastyPage.jsx',
  territorio:'src/features/public/TerritoryPage.jsx',
  catalogo:'src/features/public/CatalogStaticPage.jsx',
 });
-const STATIC_PAGE_NAMES=Object.freeze({english:'EnglishPage',historia:'StoryPage',persona:'PublicSite',dinastia:'DynastyPage',territorio:'TerritoryPage',catalogo:'CatalogStaticPage'});
+const STATIC_PAGE_NAMES=Object.freeze({english:'EnglishPage',englishEntity:'EnglishEntityPage',historia:'StoryPage',persona:'PublicSite',dinastia:'DynastyPage',territorio:'TerritoryPage',catalogo:'CatalogStaticPage'});
 export function assetsForStaticPage(manifest,kind,pathname='') {
- let entry=STATIC_PAGE_ENTRIES[kind];
+ const entryKind=kind==='english'&&/^\/en\/(?:dynasty|territory)\//.test(pathname)?'englishEntity':kind;
+ let entry=STATIC_PAGE_ENTRIES[entryKind];
  if(!entry)throw new Error(`Tipo de ficha sin punto de entrada: ${kind}`);
- if(!manifest[entry])entry=Object.entries(manifest).find(([,item])=>item.name===STATIC_PAGE_NAMES[kind]&&item.file?.endsWith('.js'))?.[0];
+ if(!manifest[entry])entry=Object.entries(manifest).find(([,item])=>item.name===STATIC_PAGE_NAMES[entryKind]&&item.file?.endsWith('.js'))?.[0];
  if(!entry)throw new Error(`Entrada dinámica ausente del manifest: ${kind}`);
  const assets=assetGraph(manifest,entry);
  // Challenge HTML is rendered on the server while its interaction code stays lazy.

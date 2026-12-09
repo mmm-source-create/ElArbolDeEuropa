@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {staticRoute, validatePage, STATIC_SCHEMA} from '../src/features/public/staticData.js';
 import {translatedEquivalent} from '../src/features/english/routes.js';
+import {pageJsonLd} from '../src/features/public/structuredData.js';
 import {entityMeta, publicMeta} from '../src/features/public/publicMeta.js';
 import {ALL_DAYS, dayPath, dayFromPath, daySlug} from '../src/features/public/onThisDayDates.js';
 
@@ -47,4 +48,28 @@ test('7.5.0: the pages are generated, listed in the sitemap, linked from the hom
   assert.match(read('../src/features/public/OnThisDay.jsx'), /href=\{dayPath\(date, locale\)\}/);
   assert.match(read('../src/features/public/CatalogStaticPage.jsx'), /<DayPage /);
   assert.match(read('../scripts/prepare-cloudflare.mjs'), /\(dia\|day\)-\\d\\d-\\d\\d\\\.json/);
+});
+
+test('day page JSON-LD lists the entries in visible order and uses the selected language', () => {
+  const date = {month: 7, day: 14};
+  const items = [
+    {k: 'nacimiento', es: {t: 'Nacimiento', p: '/es/persona/p'}, en: {t: 'Birth', p: '/en/person/p'}},
+    {k: 'acontecimiento', es: {t: 'Bastilla', p: '/es/historia/bastilla'}, en: {t: 'Bastille', p: '/en/story/bastille'}},
+  ];
+  for (const locale of ['es', 'en']) {
+    const route = staticRoute(dayPath(date, locale));
+    const data = {nombre: locale === 'en' ? '14 July in History' : '14 de julio en la Historia', ...date, items};
+    const page = {...route, data};
+    const meta = publicMeta(entityMeta(page.kind, data, page.slug));
+    const [collection, trail] = pageJsonLd(page, meta)['@graph'];
+    assert.equal(collection['@type'], 'CollectionPage');
+    assert.equal(collection.inLanguage, locale);
+    assert.equal(collection.url, meta.canonical);
+    assert.equal(collection.mainEntity.numberOfItems, 2);
+    assert.deepEqual(collection.mainEntity.itemListElement.map(item => [item.position, item.name, new URL(item.url).pathname]), [
+      [1, items[1][locale].t, items[1][locale].p], [2, items[0][locale].t, items[0][locale].p],
+    ]);
+    assert.equal(trail.itemListElement.at(-1).item, meta.canonical);
+    assert.equal(JSON.stringify(collection).includes('startDate'), false);
+  }
 });

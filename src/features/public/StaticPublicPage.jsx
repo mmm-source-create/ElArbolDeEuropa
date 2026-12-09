@@ -1,4 +1,5 @@
 import EnglishPage from '../english/EnglishPage.jsx';
+import EnglishEntityPage from '../english/EnglishEntityPage.jsx';
 import StoryPage from '../stories/StoryPage.jsx';
 import {PersonPage} from './PublicSite.jsx';
 import DynastyPage from './DynastyPage.jsx';
@@ -9,7 +10,10 @@ import '../../styles/theme.css';
 // Mismo árbol React, mismos datos y mismas condiciones iniciales en Node y cliente.
 // Los componentes se cargan antes de hidratar: ningún Suspense sustituye la ficha.
 export default function StaticPublicPage({page}) {
- if(page.kind==='english')return <EnglishPage page={page}/>;
+ if(page.kind==='english') {
+  if(page.data.type==='dynasty'||page.data.type==='territory')return <EnglishEntityPage page={page}/>;
+  return <EnglishPage page={page}/>;
+ }
  if(page.kind==='catalogo')return <CatalogStaticPage page={page}/>;
  const props={slug:page.slug,initialData:page.data};
  if(page.kind==='historia')return <StoryPage {...props} chapter={page.chapter}/>;
