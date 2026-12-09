@@ -1,0 +1,83 @@
+{
+ "CARLOS1BORBON": {
+  "name": "Charles I of Bourbon",
+  "role": "Duke",
+  "aliases": [
+   "Carlos I de Borbón",
+   "Charles I de Bourbon"
+  ],
+  "resumen": "Duque de Borbón de 1434 a 1456, se casó con Inés de Borgoña, hija de Juan sin Miedo. Su hija Isabel fue la esposa de Carlos el Temerario y la madre de María de Borgoña, abuela de Carlos V.",
+  "summary": "Duke of Bourbon from 1434 to 1456, he married Agnes of Burgundy, daughter of John the Fearless. His daughter Isabella was the wife of Charles the Bold and the mother of Mary of Burgundy, Charles V’s grandmother.",
+  "refs": [
+   {
+    "titulo": "Inge Wiesflecker-Friedhuber · Maria von Burgund · Neue Deutsche Biographie 16 (1990)",
+    "url": "https://www.deutsche-biographie.de/sfz58282.html"
+   },
+   {
+    "titulo": "Women in World History · Agnes of Burgundy (d. 1476) · Encyclopedia.com",
+    "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/agnes-burgundy-d-1476"
+   }
+  ],
+  "parts": [
+   [
+    "Borbón y Borgoña",
+    "Bourbon and Burgundy",
+    "Carlos I fue duque de Borbón entre 1434 y 1456. Su matrimonio con Inés de Borgoña, hija del duque Juan sin Miedo, unió a la casa de Borbón con la de los duques de Borgoña. Su hija Isabel se casó con Carlos el Temerario; la genealogía de la Neue Deutsche Biographie sitúa así a Carlos (1401–1456) y a Inés (1407–1476) como abuelos maternos de María de Borgoña y bisabuelos de Felipe el Hermoso, padre de Carlos V.",
+    "Charles I was Duke of Bourbon between 1434 and 1456. His marriage to Agnes of Burgundy, daughter of Duke John the Fearless, joined the house of Bourbon to that of the dukes of Burgundy. His daughter Isabella married Charles the Bold; the genealogy in the Neue Deutsche Biographie thus places Charles (1401–1456) and Agnes (1407–1476) as the maternal grandparents of Mary of Burgundy and great-grandparents of Philip the Handsome, Charles V’s father."
+   ]
+  ]
+ },
+ "INESBORGBORBON": {
+  "name": "Agnes of Burgundy",
+  "role": "Duchess consort",
+  "aliases": [
+   "Inés de Borgoña",
+   "Agnès de Bourgogne"
+  ],
+  "resumen": "Hija de Juan sin Miedo, duque de Borgoña, y de Margarita de Baviera, se casó con Carlos I de Borbón. Fue madre de Isabel de Borbón y abuela de María de Borgoña. Murió en 1476.",
+  "summary": "Daughter of John the Fearless, Duke of Burgundy, and Margaret of Bavaria, she married Charles I of Bourbon. She was the mother of Isabella of Bourbon and grandmother of Mary of Burgundy. She died in 1476.",
+  "refs": [
+   {
+    "titulo": "Women in World History · Agnes of Burgundy (d. 1476) · Encyclopedia.com",
+    "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/agnes-burgundy-d-1476"
+   },
+   {
+    "titulo": "Inge Wiesflecker-Friedhuber · Maria von Burgund · Neue Deutsche Biographie 16 (1990)",
+    "url": "https://www.deutsche-biographie.de/sfz58282.html"
+   }
+  ],
+  "parts": [
+   [
+    "Una hija de Juan sin Miedo",
+    "A daughter of John the Fearless",
+    "Inés de Borgoña fue hija de Juan sin Miedo, duque de Borgoña, y de Margarita de Baviera. Se casó con Carlos I, duque de Borbón. Su hija Isabel se casó con su primo Carlos el Temerario, de modo que Inés fue a la vez tía abuela y abuela de María de Borgoña. Murió en 1476.",
+    "Agnes of Burgundy was the daughter of John the Fearless, Duke of Burgundy, and Margaret of Bavaria. She married Charles I, Duke of Bourbon. Her daughter Isabella married her cousin Charles the Bold, so that Agnes was both great-aunt and grandmother of Mary of Burgundy. She died in 1476."
+   ]
+  ]
+ },
+ "CARLOSASTURIAS": {
+  "name": "Don Carlos of Austria",
+  "role": "Prince of Asturias",
+  "aliases": [
+   "Carlos de Austria",
+   "Don Carlos",
+   "Carlos, príncipe de Asturias"
+  ],
+  "resumen": "Hijo de Felipe II y de María Manuela de Portugal, nieto de Carlos V y heredero del trono. Nacido en Valladolid en 1545, fue arrestado por orden de su padre en enero de 1568 y murió en prisión pocos meses después.",
+  "summary": "Son of Philip II and Maria Manuela of Portugal, grandson of Charles V and heir to the throne. Born in Valladolid in 1545, he was arrested on his father’s orders in January 1568 and died in prison a few months later.",
+  "refs": [
+   {
+    "titulo": "Encyclopaedia Britannica · Carlos de Austria",
+    "url": "https://www.britannica.com/biography/Carlos-de-Austria"
+   }
+  ],
+  "parts": [
+   [
+    "El heredero de Felipe II",
+    "Philip II’s heir",
+    "Don Carlos nació en Valladolid el 8 de julio de 1545, hijo de Felipe II y de su primera esposa, María Manuela de Portugal, que murió días después del parto. Nieto de Carlos V por su padre y de Juan III de Portugal por su madre, fue jurado heredero de la monarquía. En enero de 1568 Felipe II ordenó su arresto al conocer sus intrigas, y el príncipe murió en prisión pocos meses después. Las obras discrepan sobre el día de su muerte, por lo que el Atlas solo registra el año.",
+    "Don Carlos was born in Valladolid on 8 July 1545, son of Philip II and his first wife, Maria Manuela of Portugal, who died days after the birth. Grandson of Charles V through his father and of John III of Portugal through his mother, he was sworn heir to the monarchy. In January 1568 Philip II ordered his arrest on learning of his intrigues, and the prince died in prison a few months later. Works differ on the day of his death, so the Atlas records only the year."
+   ]
+  ]
+ }
+}

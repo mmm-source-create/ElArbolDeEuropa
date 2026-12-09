@@ -667,6 +667,7 @@
 /en/person/agnes-of-beaujeu
 /en/person/agnes-of-bohemia
 /en/person/agnes-of-bourbon-dampierre
+/en/person/agnes-of-burgundy
 /en/person/agnes-of-courtenay
 /en/person/agnes-of-durazzo
 /en/person/agnes-of-france
@@ -1257,6 +1258,7 @@
 /en/person/charles-i-of-albret
 /en/person/charles-i-of-anjou
 /en/person/charles-i-of-armagnac
+/en/person/charles-i-of-bourbon
 /en/person/charles-i-of-burgundy
 /en/person/charles-i-of-england
 /en/person/charles-i-of-hesse-kassel
@@ -1503,6 +1505,7 @@
 /en/person/domnall-got-cairprech-maccarthy
 /en/person/domnall-mor-maccarthy
 /en/person/domnall-ruad-maccarthy
+/en/person/don-carlos-of-austria
 /en/person/don-juan-manuel
 /en/person/donal-maccarthy-mor
 /en/person/donogh-o-brien
@@ -7738,6 +7741,7 @@
 /es/persona/carlos-brandon
 /es/persona/carlos-de-aragon-de-gurrea
 /es/persona/carlos-de-aragon-de-gurrea-duque-de-villahermosa
+/es/persona/carlos-de-austria
 /es/persona/carlos-de-austria-teschen
 /es/persona/carlos-de-baden
 /es/persona/carlos-de-blois
@@ -7760,6 +7764,7 @@
 /es/persona/carlos-i
 /es/persona/carlos-i-de-albret
 /es/persona/carlos-i-de-armagnac
+/es/persona/carlos-i-de-borbon
 /es/persona/carlos-i-de-borgona
 /es/persona/carlos-i-de-hesse-kassel
 /es/persona/carlos-i-de-inglaterra
@@ -8752,6 +8757,7 @@
 /es/persona/ines-de-beaujeu
 /es/persona/ines-de-bohemia
 /es/persona/ines-de-borbon-dampierre
+/es/persona/ines-de-borgona
 /es/persona/ines-de-castro
 /es/persona/ines-de-courtenay
 /es/persona/ines-de-durazzo

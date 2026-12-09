@@ -38,6 +38,8 @@ compilar, empieza por el [README del proyecto](../README.md).
 - [6.8.0: tercera entrega de la V7, gobiernos de 1801–1815](releases/6.8.0.md).
 - [7.2.0: pensadores de Gnonai en el árbol y enlace a sus perfiles](releases/7.2.0.md).
 - [7.1.0: «Hoy en la Historia» en la portada](releases/7.1.0.md).
+- [7.6.0: ascendencia borgoñona y portuguesa de Carlos V](releases/7.6.0.md).
+- [7.5.3: jerarquía y orden de los filtros de territorios](releases/7.5.3.md).
 - [7.5.2: la familia Colleoni y repaso de las páginas de la campaña](releases/7.5.2.md).
 - [7.5.1: «De la Bastilla a Waterloo», historia guiada mes a mes](releases/7.5.1.md).
 - [7.5.0: una página para cada día de «Hoy en la Historia»](releases/7.5.0.md).
