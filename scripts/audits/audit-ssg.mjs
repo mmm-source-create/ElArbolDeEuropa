@@ -29,6 +29,12 @@ export function auditDocument(html,page,assets,siteUrl=DEFAULT_SITE_URL,shellPre
  const reactEscape=s=>escapeHtml(s).replaceAll('&#39;','&#x27;');
  if(!body.includes(`<h1>${reactEscape(page.data.nombre)}</h1>`))errors.push('El H1 no corresponde a la entidad');
  if(/Cargando ficha|Preparando ficha histórica|Cargando historia…|Ficha no disponible|role="alert"/.test(body))errors.push('Se ha renderizado una carga o un error');
+ if(page.kind==='english'&&page.data.type==='dynasty') {
+  for(const anchor of ['houses','history','members','sources']) {
+   if(body.includes(`href="#${anchor}"`)&&!body.includes(`id="${anchor}"`))errors.push(`Enlace a sección dinástica ausente: #${anchor}`);
+  }
+  if(/<h2>(?:Origin|Development|Legacy)<\/h2><p>\s*<\/p>/.test(body))errors.push('Sección dinástica inglesa sin texto');
+ }
  const scripts=[...body.matchAll(new RegExp(`<script id="${STATIC_DATA_ID}" type="application/json">([\\s\\S]*?)<\\/script>`,'g'))];
  try {
   if(scripts.length!==1)throw new Error();

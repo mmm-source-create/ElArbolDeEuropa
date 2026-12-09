@@ -1,3 +1,4 @@
+import {ALDOBRANDINI_HISTORY} from './aldobrandini.js';
 import {COSSA_642} from './cossa642.js';
 import {HOUSES_641} from './houses641.js';
 import {HOUSES_6311} from './houses6311.js';
@@ -27,6 +28,7 @@ const BRITANNICA='https://www.britannica.com/';
 
 // A house history is editorial context. Branches and matrimonial transfers are distinct relations.
 export const HISTORIA_DINASTIAS = {
+  Aldobrandini: ALDOBRANDINI_HISTORY,
  ...HOUSES_641,
  Cossa:COSSA_642,
  ...HOUSES_6311,
