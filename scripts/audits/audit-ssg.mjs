@@ -48,6 +48,7 @@ export function auditDocument(html,page,assets,siteUrl=DEFAULT_SITE_URL,shellPre
  // 6.3.0: static pages do not preload their own modules; main.jsx loads them after the page.
  for(const tag of links.filter(tag=>tag.includes('rel="modulepreload"'))){const href=tag.match(/href="([^"]+)"/)?.[1];if(!shellPreloads.has(href))errors.push(`Precarga de módulos en una página estática: ${href}`);}
  if(!body.includes('?atlas=1'))errors.push('Falta el acceso al Atlas');
+ if(/href="\/(?:es|en)\/\?atlas=1\b/.test(body))errors.push('Enlace al Atlas con barra antes de los parámetros');
  return errors;
 }
 

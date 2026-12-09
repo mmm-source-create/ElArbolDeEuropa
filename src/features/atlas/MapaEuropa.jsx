@@ -549,7 +549,7 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
         <summary>{tr('Cómo leer el mapa personal','How to read the personal map')}</summary>
         <p>{en?'Colours identify the selected person’s documented governments. These historical regions approximate changing jurisdictions and do not prove exact borders.':MAP_READING_GUIDE.paragraphs[1]}</p>
         <p><a href={en?'/en/methodology':'/es/proyecto#como-leer-el-mapa'}>{tr('Criterios comunes, fronteras y ejemplos históricos','Shared criteria, borders and historical examples')}</a></p>
-        <p><a href={en?'/en/?atlas=1&escena=europa&anio=1500':'/es/mapa-completo'} target="_blank" rel="noopener noreferrer">{tr('Probar el mapa conjunto','Open the complete map')} · 1106–1815</a></p>
+        <p><a href={en?'/en?atlas=1&escena=europa&anio=1500':'/es/mapa-completo'} target="_blank" rel="noopener noreferrer">{tr('Probar el mapa conjunto','Open the complete map')} · 1106–1815</a></p>
         <div className="mapa-authority-key">
           <span><i className="mapa-key-solid" aria-hidden="true"/>{tr('Autoridad territorial','Territorial authority')}</span>
           <span><i className="mapa-key-delegated" aria-hidden="true"/>{tr('Gobierno delegado','Delegated government')}</span>

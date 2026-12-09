@@ -22,7 +22,7 @@ function Crisis({crisis}) {
         <p>{c.fundamento}</p>
         <Lineage personas={c.ascendencia}/>
         <p><strong>Outcome.</strong> {c.resultado}</p>
-        <a className="succession-atlas-link" href={`/en/?atlas=1&persona=${encodeURIComponent(c.persona.id)}`}>View in the Atlas →</a>
+        <a className="succession-atlas-link" href={`/en?atlas=1&persona=${encodeURIComponent(c.persona.id)}`}>View in the Atlas →</a>
       </article>)}</div>
       <p><strong>Resolution.</strong> {crisis.desenlace}</p>
       <References fuentes={crisis.fuentes}/>

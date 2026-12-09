@@ -59,7 +59,7 @@ export default function NotFoundPage({locale = 'es'}) {
         <div className="public-hero-actions">
           <a className="public-primary" href={home}><Home size={15}/>{copy.home}</a>
           <a className="public-secondary" href={stories}><BookOpen size={15}/>{copy.stories}</a>
-          <a className="public-not-found-atlas" href="/es/?atlas=1&continuar=1">{copy.atlas}<ArrowRight size={14}/></a>
+          <a className="public-not-found-atlas" href="/es?atlas=1&continuar=1">{copy.atlas}<ArrowRight size={14}/></a>
         </div>
       </section>
     </main>

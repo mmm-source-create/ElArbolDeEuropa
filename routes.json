@@ -778,6 +778,7 @@
     {"source":"/en/person/isabel-de-valois-isabval","destination":"/en/person/isabella-of-valois-isabval","permanent":true,"workerFirst":false},
     {"source":"/en/person/ivan-asen-ii-from-bulgaria","destination":"/en/person/ivan-asen-ii-of-bulgaria","permanent":true,"workerFirst":false},
     {"source":"/en/person/ivan-stephen-from-bulgaria","destination":"/en/person/ivan-stephen-of-bulgaria","permanent":true,"workerFirst":false},
+    {"source":"/es/persona/caterina-sforza","destination":"/es/persona/catalina-sforza","statusCode":301,"workerFirst":false},
     {"source":"/en/person/section-3","destination":"/en/person/james-iii-of-scotland","permanent":true,"workerFirst":false},
     {"source":"/en/person/jofre-de-borja-and-escriva","destination":"/en/person/jofre-de-borja-y-escriva","permanent":true,"workerFirst":false},
     {"source":"/en/person/juan-luis-i-de-anhalt-dornburg","destination":"/en/person/john-louis-i-of-anhalt-dornburg","permanent":true,"workerFirst":false},
