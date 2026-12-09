@@ -1,0 +1,17 @@
+name: IndexNow (envío completo)
+# Manda todo el sitemap a IndexNow (Bing, Yandex…). Lanzar a mano solo
+# de vez en cuando; cada despliegue ya avisa de las URL nuevas.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  enviar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
+      - run: node scripts/deploy/indexnow.mjs --all
