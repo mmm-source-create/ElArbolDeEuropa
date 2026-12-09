@@ -78,10 +78,25 @@ const TRANS_ELBIAN_LANDS = [
   'Lubeck','Schwerin','Seenplatte','Vorpommern','Stettin','Uckermark',
   'Prignitz','Mittelmark','Flaming',
 ];
+// 7.6.1: Pomerania Ulterior (Hinterpommern), parte del ducado de Pomerania y,
+// como él, feudo imperial desde 1181; el Atlas la dejaba fuera del marco. El
+// país de Kolberg y Köslin (región antigua Koslin) entra con el resto del
+// ducado; el de Schlawe y Stolp, pomerelio hasta entonces, pasa a los Grifos en
+// 1317. Lauenburg y Bütow (Lebork, Bytow) quedan fuera: de la Orden Teutónica,
+// empeñados a los Grifos en 1455 y feudo polaco hereditario desde 1526.
+// Fuente: https://ome-lexikon.uni-oldenburg.de/regionen/pommern
+const FARTHER_POMERANIA = ['Koslin'];
+const SLAWNO_STOLP = ['Stolp'];
+const LAUENBURG_BUTOW = ['Lebork','Bytow'];
+// Celdas EU V del ducado sin región antigua: Pyritz, Greifenhagen y Saatzig.
+const POMERANIAN_CELLS = ['Pyrzyce','Gryfow','Szadzko'];
+// Arnswalde y Dramburg, en la Nueva Marca, siguen a la región Neumark.
+const NEUMARK_CELLS = ['Choszczno','Drawsko'];
+
 // Tierras al norte del Elba y del Elde y Pomerania, cedidas a Valdemar II por
 // la bula de oro de Federico II (diciembre de 1214) y recuperadas tras
 // Bornhöved (1227): https://geschichte-s-h.de/aktuelles/luebeck-feiert-800-jahre-reichsfreiheitsbrief/
-const DANISH_CESSION = ['Holstein','Lubeck','Schwerin','Seenplatte','Vorpommern','Stettin','Uckermark'];
+const DANISH_CESSION = ['Holstein','Lubeck','Schwerin','Seenplatte','Vorpommern','Stettin','Uckermark','Koslin'];
 // Güeldres y la Meierij de Bolduque (Kempenland) forman parte de la República
 // neerlandesa reconocida en Münster y Westfalia (1648).
 const DUTCH_REPUBLIC_SOUTH = ['Gelderland','Kempenland'];
@@ -125,6 +140,8 @@ const REGION_SPANS = [
   span(PARMA_PIACENZA, FIRST, 1511),
   span(['Vicenza'], FIRST, 1403), span(['Verona','Padua'], FIRST, 1404),
   span(FRIULI, FIRST, 1419), span(['Brescia','Bergamo'], FIRST, 1427),
+  // 7.6.1: Pomerania Ulterior (véase FARTHER_POMERANIA).
+  span(FARTHER_POMERANIA, 1181), span(SLAWNO_STOLP, 1317),
 ];
 
 const REGION_WITHDRAWALS = [
@@ -153,6 +170,10 @@ const CELL_ADDITIONS = [
   // Pordenone sigue bajo los duques de Austria cuando el Friuli patriarcal pasa
   // a Venecia: https://www.treccani.it/enciclopedia/venezia-e-l-entroterra_%28Storia-di-Venezia%29/
   span(['Pordenone'], 1420, 1507),
+  // 7.6.1: celdas pomeranas y de la Nueva Marca sin región antigua, con las
+  // mismas fechas que sus vecinas (fuera durante la cesión danesa de 1214–1226).
+  span(POMERANIAN_CELLS, 1181, 1213), span(POMERANIAN_CELLS, 1227),
+  span(NEUMARK_CELLS, 1250),
 ];
 
 const CELL_WITHDRAWALS = [
@@ -190,6 +211,8 @@ const CELL_WITHDRAWALS = [
   span(['Valenciennes','Maubeuge'], 1678), span(['Freiburg'], 1679, 1696),
   span(['Landau_Rhineland'], 1680), span(['Bitche','Sarreguemines'], 1766),
   span(['Saarwerden'], 1793),
+  // 7.6.1: Lauenburg y Bütow, nunca feudo imperial (véase FARTHER_POMERANIA).
+  span(LAUENBURG_BUTOW, FIRST),
 ];
 
 const covers = (entry, year) => entry.from <= year && year <= entry.through;

@@ -86,12 +86,15 @@ test('el reino de Arlés y la Italia imperial medieval salen en sus fechas propi
   has(1512, 'Cremona', 'Milano');
 });
 
-test('1512–1647 reproduce la capa aceptada del corredor salvo el ducado de Siewierz', () => {
+// 7.6.1: Pomerania Ulterior (Kolberg, Köslin, Schlawe, Stolp) and the Pomeranian and Neumark cells
+// without an old region enter the frame; the accepted corridor snapshot had left them out.
+const POMERANIA_761 = ['Bialogard','Bobolice','Choszczno','Drawsko','Gryfia_Gora','Gryfow','Kolobrzeg','Koszalin','Miastko','Nowoszczecin','Pyrzyce','Resko','Slawno','Slupsk','Swidwin','Szadzko'];
+test('1512–1647 reproduce la capa aceptada del corredor salvo el ducado de Siewierz y Pomerania Ulterior', () => {
   const layer = data.territories.find(item => item.name === 'Marco jurídico del Sacro Imperio');
   for (const year of [1512, 1550, 1600, 1647]) {
     const accepted = new Set(reviewedLayerLocations(data, layer, year));
     const current = frame(year);
-    assert.deepEqual([...current].filter(id => !accepted.has(id)), [], `${year}`);
+    assert.deepEqual([...current].filter(id => !accepted.has(id)).sort(), POMERANIA_761, `${year}`);
     assert.deepEqual([...accepted].filter(id => !current.has(id)), ['Siewierz'], `${year}`);
   }
 });

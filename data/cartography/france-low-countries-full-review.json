@@ -2092,6 +2092,26 @@
       "url": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004D36G13264",
       "locator": "Folio 213: cesión de Felipe IV a Carlos II. París, octava de la Natividad de la Virgen de 1290, normalizada como 15 de septiembre en el calendario juliano.",
       "locatorEn": "Folio 213: cession by Philip IV to Charles II. Paris, octave of the Nativity of the Virgin in 1290, normalised as 15 September in the Julian calendar."
+    },
+    "ravensberg1252": {
+      "title": "Wikipedia (de) · Jutta von Ravensberg",
+      "url": "https://de.wikipedia.org/wiki/Jutta_von_Ravensberg",
+      "locator": "1252 vende al obispo Otón II de Münster «die Herrschaftsrechte im Emsland und in Vechta für 40 000 Mark»."
+    },
+    "horstmar1269": {
+      "title": "Wikipedia (de) · Herrschaft Horstmar",
+      "url": "https://de.wikipedia.org/wiki/Herrschaft_Horstmar",
+      "locator": "«Durch Kauf fiel die Herrschaft 1269 direkt an das Hochstift Münster»."
+    },
+    "ahaus1400": {
+      "title": "Wikipedia (de) · Herrschaft Ahaus",
+      "url": "https://de.wikipedia.org/wiki/Herrschaft_Ahaus",
+      "locator": "«Am 13. November 1400 ging die Herrschaft Ahaus durch Verpfändung an das Hochstift Münster»."
+    },
+    "frisianFreedom": {
+      "title": "Wikipedia (de) · Friesische Freiheit",
+      "url": "https://de.wikipedia.org/wiki/Friesische_Freiheit",
+      "locator": "Las tierras frisias libres, «vom Nordwesten der Niederlande über Ostfriesland bis ins Land Wursten», alcanzan su apogeo hacia 1300 y decaen en el siglo XIV con el ascenso de los jefes (Häuptlinge)."
     }
   },
   "assignments": [
@@ -16774,6 +16794,28 @@
     },
     {
       "from": 1200,
+      "through": 1497,
+      "identity": "Libertad frisona",
+      "governmentTerritories": [],
+      "ids": [
+        "Appingedam",
+        "Wedde"
+      ],
+      "sourceKeys": [
+        "gron",
+        "gron1536",
+        "nlmap",
+        "republic",
+        "frisianFreedom"
+      ],
+      "note": "7.6.1: las Ommelanden forman parte de las tierras frisias libres hasta la intervención sajona de 1498; la ciudad de Groninga se mantiene aparte.",
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "name": "Libertad frisona · 1200–1497 · revisión Francia 633a",
+      "scopeLabel": "Libertad frisona · 1200–1497"
+    },
+    {
+      "from": 1498,
       "through": 1535,
       "identity": "Ommelanden",
       "governmentTerritories": [],
@@ -16790,8 +16832,8 @@
       "note": "Jurisdicción de Ommelanden. Se cartografía la superficie regional completa; las tenencias y derechos interiores no se infieren del nombre de la ciudad.",
       "precision": "regional_approximation",
       "limitedCore": false,
-      "name": "Ommelanden · 1200–1535 · revisión Francia 633",
-      "scopeLabel": "Ommelanden · 1200–1535"
+      "name": "Ommelanden · 1498–1535 · revisión Francia 633b",
+      "scopeLabel": "Ommelanden · 1498–1535"
     },
     {
       "from": 1536,
@@ -18694,6 +18736,25 @@
     },
     {
       "from": 1200,
+      "through": 1349,
+      "identity": "Libertad frisona",
+      "governmentTerritories": [],
+      "ids": [
+        "Emden",
+        "Leer"
+      ],
+      "sourceKeys": [
+        "eastfr",
+        "frisianFreedom"
+      ],
+      "note": "7.6.1: Frisia oriental dentro de las tierras frisias libres; el corte de 1350 es una convención para el ascenso de los jefes en el siglo XIV.",
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "name": "Libertad frisona · 1200–1349 · revisión Francia 722a",
+      "scopeLabel": "Libertad frisona · 1200–1349"
+    },
+    {
+      "from": 1350,
       "through": 1463,
       "identity": "Comunidades y jefaturas de Frisia oriental",
       "governmentTerritories": [],
@@ -18707,8 +18768,8 @@
       "note": "Comunidades y jefaturas anteriores al condado imperial de 1464; sucesión prusiana en 1744. La agrupación medieval no afirma un conde hereditario de toda Frisia.",
       "precision": "regional_approximation",
       "limitedCore": false,
-      "name": "Comunidades y jefaturas de Frisia oriental · 1200–1463 · revisión Francia 722",
-      "scopeLabel": "Comunidades y jefaturas de Frisia oriental · 1200–1463"
+      "name": "Comunidades y jefaturas de Frisia oriental · 1350–1463 · revisión Francia 722b",
+      "scopeLabel": "Comunidades y jefaturas de Frisia oriental · 1350–1463"
     },
     {
       "from": 1464,
@@ -18752,26 +18813,117 @@
     },
     {
       "from": 1200,
+      "through": 1251,
+      "identity": "Ravensberg",
+      "governmentTerritories": [],
+      "ids": [
+        "Aschendorf",
+        "Meppen"
+      ],
+      "sourceKeys": [
+        "ravensberg1252"
+      ],
+      "note": "7.6.1: Emsland de los condes de Ravensberg (línea de Vechta), vendido al obispo de Münster en 1252 por Jutta de Ravensberg.",
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "name": "Ravensberg · 1200–1251 · revisión Francia 725a",
+      "scopeLabel": "Ravensberg · 1200–1251"
+    },
+    {
+      "from": 1252,
       "through": 1800,
       "identity": "Principado episcopal de Münster",
       "governmentTerritories": [
         "Principado episcopal de Münster"
       ],
       "ids": [
-        "Ahaus",
         "Aschendorf",
-        "Horstmar",
         "Meppen"
       ],
       "sourceKeys": [
+        "ravensberg1252",
         "central1378",
         "central1477"
       ],
-      "note": "Temporal de Münster y jurisdicciones señoriales del Emsland, con adquisiciones de derechos interiores en los siglos XIII–XIV. Aproximación regional: no todo el bishopric espiritual pertenece al obispo ni se anexa a Groninga.",
+      "note": "7.6.1: Emsland comprado a Jutta de Ravensberg en 1252; antes no se proyecta la frontera tardía del principado.",
       "precision": "regional_approximation",
       "limitedCore": false,
-      "name": "Principado episcopal de Münster · 1200–1800 · revisión Francia 725",
-      "scopeLabel": "Principado episcopal de Münster · 1200–1800"
+      "name": "Principado episcopal de Münster · 1252–1800 · revisión Francia 725b",
+      "scopeLabel": "Principado episcopal de Münster · 1252–1800"
+    },
+    {
+      "from": 1200,
+      "through": 1268,
+      "identity": "Señorío de Horstmar",
+      "governmentTerritories": [],
+      "ids": [
+        "Horstmar"
+      ],
+      "sourceKeys": [
+        "horstmar1269"
+      ],
+      "note": "7.6.1: señorío de los señores de Horstmar y de sus herederos, bajo el feudo del obispo; comprado por Münster en 1269.",
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "name": "Señorío de Horstmar · 1200–1268 · revisión Francia 725c",
+      "scopeLabel": "Señorío de Horstmar · 1200–1268"
+    },
+    {
+      "from": 1269,
+      "through": 1800,
+      "identity": "Principado episcopal de Münster",
+      "governmentTerritories": [
+        "Principado episcopal de Münster"
+      ],
+      "ids": [
+        "Horstmar"
+      ],
+      "sourceKeys": [
+        "horstmar1269",
+        "central1378"
+      ],
+      "note": "7.6.1: compra del señorío de Horstmar en 1269.",
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "name": "Principado episcopal de Münster · 1269–1800 · revisión Francia 725d",
+      "scopeLabel": "Principado episcopal de Münster · 1269–1800"
+    },
+    {
+      "from": 1200,
+      "through": 1399,
+      "identity": "Señorío de Ahaus",
+      "governmentTerritories": [],
+      "ids": [
+        "Ahaus"
+      ],
+      "sourceKeys": [
+        "ahaus1400"
+      ],
+      "note": "7.6.1: señorío de Ahaus, empeñado al obispado de Münster el 13 de noviembre de 1400.",
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "name": "Señorío de Ahaus · 1200–1399 · revisión Francia 725e",
+      "scopeLabel": "Señorío de Ahaus · 1200–1399"
+    },
+    {
+      "from": 1400,
+      "through": 1800,
+      "identity": "Principado episcopal de Münster",
+      "governmentTerritories": [
+        "Principado episcopal de Münster"
+      ],
+      "ids": [
+        "Ahaus"
+      ],
+      "sourceKeys": [
+        "ahaus1400",
+        "central1477"
+      ],
+      "note": "7.6.1: Ahaus, empeñado a Münster en 1400.",
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "name": "Principado episcopal de Münster · 1400–1800 · revisión Francia 725f",
+      "scopeLabel": "Principado episcopal de Münster · 1400–1800"
     },
     {
       "from": 1200,

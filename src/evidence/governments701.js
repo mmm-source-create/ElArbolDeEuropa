@@ -32,6 +32,13 @@ export const TERRITORIES_701 = {
   'Gran Ducado de Finlandia': {clase: 'gran_ducado', naturaleza: 'entidad', desde: 1809, hasta: 1917, componentes: [],
     nota: 'Gran ducado unido al Imperio ruso desde 1809, con el emperador como gran príncipe.',
     en: 'Grand Duchy of Finland', slug: 'grand-duchy-of-finland', notaEn: 'Grand duchy joined to the Russian Empire from 1809, with the emperor as grand prince.'},
+  // 7.6.1: two Westphalian lordships that the map no longer folds into the later bishopric of Münster.
+  'Señorío de Horstmar': {clase: 'señorío', naturaleza: 'entidad', hasta: 1269, componentes: [],
+    nota: 'Señorío westfaliano de los señores de Horstmar y de sus herederos, bajo el feudo del obispo de Münster, que lo compró en 1269.',
+    en: 'Lordship of Horstmar', slug: 'lordship-of-horstmar', notaEn: 'Westphalian lordship of the lords of Horstmar and their heirs, held in fief from the bishop of Münster, who bought it in 1269.'},
+  'Señorío de Ahaus': {clase: 'señorío', naturaleza: 'entidad', hasta: 1400, componentes: [],
+    nota: 'Señorío westfaliano de los señores de Ahaus, empeñado al obispado de Münster el 13 de noviembre de 1400.',
+    en: 'Lordship of Ahaus', slug: 'lordship-of-ahaus', notaEn: 'Westphalian lordship of the lords of Ahaus, pledged to the bishopric of Münster on 13 November 1400.'},
 };
 export const ENGLISH_TERRITORY_NOTES_701 = Object.fromEntries(Object.values(TERRITORIES_701).map(t => [t.nota, t.notaEn]));
 

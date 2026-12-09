@@ -4703,9 +4703,27 @@
       "note": "Núcleo urbano de gobierno imperial propio; disputas con Brunswick sobre derechos mineros y forestales no equivalen a absorción de la ciudad."
     },
     {
-      "name": "Comunidades y jefaturas de Frisia oriental · 1200–1463 · cobertura alemana 77",
-      "identity": "Comunidades y jefaturas de Frisia oriental",
+      "name": "Libertad frisona · 1200–1349 · cobertura alemana 77a",
+      "identity": "Libertad frisona",
       "from": 1200,
+      "through": 1349,
+      "ids": [
+        "Aurich"
+      ],
+      "governmentTerritories": [],
+      "sourceKeys": [
+        "eastFrisia",
+        "frisianFreedom"
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": true,
+      "note": "7.6.1: Frisia oriental dentro de las tierras frisias libres; corte convencional de 1350.",
+      "scopeLabel": "Libertad frisona · 1200–1349"
+    },
+    {
+      "name": "Comunidades y jefaturas de Frisia oriental · 1350–1463 · cobertura alemana 77b",
+      "identity": "Comunidades y jefaturas de Frisia oriental",
+      "from": 1350,
       "through": 1463,
       "ids": [
         "Aurich"
@@ -4717,7 +4735,8 @@
       ],
       "precision": "regional_approximation",
       "limitedCore": true,
-      "note": "Libertad frisona y jefaturas locales antes de la creación del condado de Frisia Oriental en 1464; no se anticipa la potestad condal."
+      "note": "Libertad frisona y jefaturas locales antes de la creación del condado de Frisia Oriental en 1464; no se anticipa la potestad condal.",
+      "scopeLabel": "Comunidades y jefaturas de Frisia oriental · 1350–1463"
     },
     {
       "name": "Oldemburgo · 1200–1277 · cobertura alemana 78",
@@ -20892,6 +20911,26 @@
       "url": "https://www.arcinsys.niedersachsen.de/arcinsys/showFondsDetails?fondsId=3042",
       "locator": "Historia del fondo Rep 130: cambios de ocupación durante la guerra de los Ochenta Años y dominio español de 1605 a 1630.",
       "locatorEn": "History of fonds Rep 130: changes of occupation during the Eighty Years’ War and Spanish possession from 1605 to 1630."
+    },
+    "ravensberg1252": {
+      "title": "Wikipedia (de) · Jutta von Ravensberg",
+      "url": "https://de.wikipedia.org/wiki/Jutta_von_Ravensberg",
+      "locator": "1252 vende al obispo Otón II de Münster «die Herrschaftsrechte im Emsland und in Vechta für 40 000 Mark»."
+    },
+    "horstmar1269": {
+      "title": "Wikipedia (de) · Herrschaft Horstmar",
+      "url": "https://de.wikipedia.org/wiki/Herrschaft_Horstmar",
+      "locator": "«Durch Kauf fiel die Herrschaft 1269 direkt an das Hochstift Münster»."
+    },
+    "ahaus1400": {
+      "title": "Wikipedia (de) · Herrschaft Ahaus",
+      "url": "https://de.wikipedia.org/wiki/Herrschaft_Ahaus",
+      "locator": "«Am 13. November 1400 ging die Herrschaft Ahaus durch Verpfändung an das Hochstift Münster»."
+    },
+    "frisianFreedom": {
+      "title": "Wikipedia (de) · Friesische Freiheit",
+      "url": "https://de.wikipedia.org/wiki/Friesische_Freiheit",
+      "locator": "Las tierras frisias libres, «vom Nordwesten der Niederlande über Ostfriesland bis ins Land Wursten», alcanzan su apogeo hacia 1300 y decaen en el siglo XIV con el ascenso de los jefes (Häuptlinge)."
     }
   },
   "allowedMixedCells": [],

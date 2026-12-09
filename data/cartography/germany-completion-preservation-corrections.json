@@ -2156,5 +2156,133 @@
     "reviewedAt": "2026-11-30",
     "reason": "Abolición del consulado en 1251; señorío provenzal sobre la ciudad y Comtat pontificio desde 1274, representados en su celda regional compartida.",
     "source": "https://www.avignon.fr/fileadmin/actualites/Documents/2024/07_Juillet/PSMV/PSMV_Numerise/1_Rapport_de_Presentation_12-juin-2007.pdf"
+  },
+  {
+    "id": "ahaus-761-1200",
+    "locationId": "Ahaus",
+    "scope": "retained",
+    "from": 1200,
+    "through": 1399,
+    "previous": [
+      "Principado episcopal de Münster"
+    ],
+    "expected": [
+      "Señorío de Ahaus"
+    ],
+    "reviewedAt": "2026-12-09",
+    "reason": "7.6.1: Señorío de Ahaus hasta su empeño al obispado de Münster el 13 de noviembre de 1400 (correo de Lars: no proyectar la frontera tardía de Münster).",
+    "source": "https://de.wikipedia.org/wiki/Herrschaft_Ahaus"
+  },
+  {
+    "id": "horstmar-761-1200",
+    "locationId": "Horstmar",
+    "scope": "retained",
+    "from": 1200,
+    "through": 1268,
+    "previous": [
+      "Principado episcopal de Münster"
+    ],
+    "expected": [
+      "Señorío de Horstmar"
+    ],
+    "reviewedAt": "2026-12-09",
+    "reason": "7.6.1: Señorío de Horstmar hasta su compra por Münster en 1269.",
+    "source": "https://de.wikipedia.org/wiki/Herrschaft_Horstmar"
+  },
+  {
+    "id": "aschendorf-761-1200",
+    "locationId": "Aschendorf",
+    "scope": "retained",
+    "from": 1200,
+    "through": 1251,
+    "previous": [
+      "Principado episcopal de Münster"
+    ],
+    "expected": [
+      "Ravensberg"
+    ],
+    "reviewedAt": "2026-12-09",
+    "reason": "7.6.1: Emsland de Ravensberg vendido por Jutta de Ravensberg al obispo de Münster en 1252.",
+    "source": "https://de.wikipedia.org/wiki/Jutta_von_Ravensberg"
+  },
+  {
+    "id": "meppen-761-1200",
+    "locationId": "Meppen",
+    "scope": "retained",
+    "from": 1200,
+    "through": 1251,
+    "previous": [
+      "Principado episcopal de Münster"
+    ],
+    "expected": [
+      "Ravensberg"
+    ],
+    "reviewedAt": "2026-12-09",
+    "reason": "7.6.1: Emsland de Ravensberg vendido por Jutta de Ravensberg al obispo de Münster en 1252.",
+    "source": "https://de.wikipedia.org/wiki/Jutta_von_Ravensberg"
+  },
+  {
+    "id": "emden-761-1200",
+    "locationId": "Emden",
+    "scope": "retained",
+    "from": 1200,
+    "through": 1349,
+    "previous": [
+      "Comunidades y jefaturas de Frisia oriental"
+    ],
+    "expected": [
+      "Libertad frisona"
+    ],
+    "reviewedAt": "2026-12-09",
+    "reason": "7.6.1: Frisia oriental dentro de la Libertad frisona hasta el ascenso de los jefes en el siglo XIV (corte convencional de 1350).",
+    "source": "https://de.wikipedia.org/wiki/Friesische_Freiheit"
+  },
+  {
+    "id": "leer-761-1200",
+    "locationId": "Leer",
+    "scope": "retained",
+    "from": 1200,
+    "through": 1349,
+    "previous": [
+      "Comunidades y jefaturas de Frisia oriental"
+    ],
+    "expected": [
+      "Libertad frisona"
+    ],
+    "reviewedAt": "2026-12-09",
+    "reason": "7.6.1: Frisia oriental dentro de la Libertad frisona hasta el ascenso de los jefes en el siglo XIV (corte convencional de 1350).",
+    "source": "https://de.wikipedia.org/wiki/Friesische_Freiheit"
+  },
+  {
+    "id": "appingedam-761-1200",
+    "locationId": "Appingedam",
+    "scope": "retained",
+    "from": 1200,
+    "through": 1497,
+    "previous": [
+      "Ommelanden"
+    ],
+    "expected": [
+      "Libertad frisona"
+    ],
+    "reviewedAt": "2026-12-09",
+    "reason": "7.6.1: Las Ommelanden, tierras frisias libres hasta la intervención sajona de 1498.",
+    "source": "https://de.wikipedia.org/wiki/Friesische_Freiheit"
+  },
+  {
+    "id": "wedde-761-1200",
+    "locationId": "Wedde",
+    "scope": "retained",
+    "from": 1200,
+    "through": 1497,
+    "previous": [
+      "Ommelanden"
+    ],
+    "expected": [
+      "Libertad frisona"
+    ],
+    "reviewedAt": "2026-12-09",
+    "reason": "7.6.1: Las Ommelanden, tierras frisias libres hasta la intervención sajona de 1498.",
+    "source": "https://de.wikipedia.org/wiki/Friesische_Freiheit"
   }
 ]

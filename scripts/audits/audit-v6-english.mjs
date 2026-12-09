@@ -71,7 +71,7 @@ if(Object.keys(COMPLETE_ENGLISH_PROFILES).length!==PERSONAS.length)errors.push(`
 // 6.4.6: the Ivrea trunk.
 if(ENGLISH_DYNASTIES.length!==570)errors.push(`complete dynasties total: ${ENGLISH_DYNASTIES.length}/570`);
 // 6.8.0: the United Kingdom, the Austrian Empire and the kingdoms of Italy, Holland and Westphalia.
-if(ENGLISH_TERRITORIES.length!==1044)errors.push(`complete territories total: ${ENGLISH_TERRITORIES.length}/1044`);
+if(ENGLISH_TERRITORIES.length!==1046)errors.push(`complete territories total: ${ENGLISH_TERRITORIES.length}/1046`); // 7.6.1: lordships of Horstmar and Ahaus
 if(TRANSLATED_STORIES.filter(story=>story.chapters>0).length!==61)errors.push(`complete stories total: ${TRANSLATED_STORIES.filter(story=>story.chapters>0).length}/61`);
 if(TRANSLATED_STORIES.filter(story=>story.chapters===0).length!==0)errors.push(`planned story cards total: ${TRANSLATED_STORIES.filter(story=>story.chapters===0).length}/0`);
 unique(V6_DYNASTIES.map(item=>item.en),'dynasty slugs');
