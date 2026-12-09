@@ -1,11 +1,13 @@
 // Avisa a los buscadores que usan IndexNow (Bing, Yandex, Seznam, Naver…)
-// de las URL nuevas tras un despliegue. Bing alimenta también a ChatGPT,
-// Copilot y DuckDuckGo. La clave se publica en /<clave>.txt (public/).
+// de las URL nuevas. Bing alimenta también a ChatGPT, Copilot y DuckDuckGo.
+// La clave se publica en /<clave>.txt (public/).
 //
-//   node scripts/deploy/indexnow.mjs --previous prev-sitemap.xml   # URL nuevas + portadas
-//   node scripts/deploy/indexnow.mjs --all                          # todo el sitemap
+//   node scripts/deploy/indexnow.mjs --previous antes.xml --current despues.xml --wait
+//       URL nuevas entre dos sitemaps + portadas; con --wait espera a que
+//       Cloudflare publique las nuevas antes de avisar (hasta 45 min).
+//   node scripts/deploy/indexnow.mjs --all     todo el sitemap publicado
 //
-// Nunca hace fallar el despliegue: los errores se registran y sale con 0.
+// Nunca falla: los errores se registran y sale con 0.
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -31,21 +33,34 @@ export function urlsToSubmit({current,previous=null,all=false}){
   return [...new Set([...always,...picked])];
 }
 
+const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+const liveSitemap=()=>fetch(`${SITE}/sitemap-full.xml`,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(`sitemap ${r.status}`);return r.text();}).then(locsFromSitemap);
+const arg=(args,name)=>{const i=args.indexOf(name);return i>=0?args[i+1]:null;};
+const readLocs=file=>file&&fs.existsSync(file)?locsFromSitemap(fs.readFileSync(file,'utf8')):null;
+
 async function main(){
   const args=process.argv.slice(2);
   const all=args.includes('--all');
-  const prevIdx=args.indexOf('--previous');
   const key=findKey();
-  const live=await fetch(`${SITE}/sitemap-full.xml`).then(r=>{if(!r.ok)throw new Error(`sitemap ${r.status}`);return r.text();});
-  const current=locsFromSitemap(live);
-  let previous=null;
-  if(!all&&prevIdx>=0){
-    const file=args[prevIdx+1];
-    if(file&&fs.existsSync(file)&&fs.statSync(file).size>0)previous=new Set(locsFromSitemap(fs.readFileSync(file,'utf8')));
+  let urls;
+  if(all){
+    urls=urlsToSubmit({current:await liveSitemap(),all:true});
+  }else{
+    const current=readLocs(arg(args,'--current')),previous=readLocs(arg(args,'--previous'));
+    if(!current||!previous)throw new Error('faltan --previous y --current');
+    const fresh=urlsToSubmit({current,previous:new Set(previous)}).filter(url=>!previous.includes(url));
+    if(!fresh.length){console.log('IndexNow: no hay URL nuevas');return;}
+    if(args.includes('--wait')){
+      for(let tries=0;;tries++){
+        const live=new Set(await liveSitemap().catch(()=>[]));
+        if(fresh.every(url=>live.has(url)))break;
+        if(tries>=45)throw new Error('Cloudflare aún no publica las URL nuevas');
+        await sleep(60000);
+      }
+    }
+    urls=urlsToSubmit({current,previous:new Set(previous)});
   }
-  // Sin sitemap anterior no se manda todo: solo las portadas.
-  const urls=urlsToSubmit({current,previous:previous??(all?null:new Set(current)),all});
-  console.log(`IndexNow: ${urls.length} URL (${all?'todo el sitemap':'nuevas y portadas'}) de ${current.length}`);
+  console.log(`IndexNow: ${urls.length} URL`);
   for(let i=0;i<urls.length;i+=BATCH){
     const res=await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json; charset=utf-8'},
       body:JSON.stringify({host:HOST,key,keyLocation:`${SITE}/${key}.txt`,urlList:urls.slice(i,i+BATCH)})});
