@@ -1,0 +1,266 @@
+{
+ "LEOPOLD3ANHD": {
+  "name": "Leopold III Frederick Francis of Anhalt-Dessau",
+  "role": "Prince and Duke of Anhalt-Dessau",
+  "aliases": [
+   "Leopoldo III de Anhalt-Dessau",
+   "Vater Franz"
+  ],
+  "resumen": "Príncipe y, desde 1807, duque de Anhalt-Dessau (1740–1817), llamado «Padre Francisco». Gobernó desde 1758, recibió en 1797 la parte de Zerbst y creó el reino de los jardines de Dessau-Wörlitz.",
+  "summary": "Prince and, from 1807, Duke of Anhalt-Dessau (1740–1817), known as “Father Franz”. He ruled from 1758, received the Zerbst share in 1797 and created the Dessau-Wörlitz garden realm.",
+  "refs": [
+   {
+    "titulo": "Deutsche Biographie · Leopold III. Friedrich Franz (NDB 14, 1985; ADB 18)",
+    "url": "https://www.deutsche-biographie.de/gnd119093502.html"
+   }
+  ],
+  "parts": [
+   [
+    "El príncipe ilustrado",
+    "The enlightened prince",
+    "Nació en Dessau el 10 de agosto de 1740. Huérfano en 1751, quedó bajo la tutela de su tío Dietrich hasta que el emperador lo declaró mayor de edad en 1758. En 1767 se casó con Luisa de Brandeburgo-Schwedt. Reformó escuelas y agricultura y transformó el paisaje de Dessau-Wörlitz. Extinguida en 1793 la rama de Zerbst, recibió su parte en 1797; en 1807, al entrar Anhalt en la Confederación del Rin, tomó el título de duque. Murió en el Luisium el 9 de agosto de 1817.",
+    "He was born at Dessau on 10 August 1740. Orphaned in 1751, he was under the guardianship of his uncle Dietrich until the emperor declared him of age in 1758. In 1767 he married Louise of Brandenburg-Schwedt. He reformed schools and farming and transformed the landscape of Dessau-Wörlitz. When the Zerbst line died out in 1793 he received its share in 1797; in 1807, as Anhalt joined the Confederation of the Rhine, he took the title of duke. He died at the Luisium on 9 August 1817."
+   ]
+  ]
+ },
+ "FRIEDALBANHB": {
+  "name": "Frederick Albert of Anhalt-Bernburg",
+  "role": "Prince of Anhalt-Bernburg",
+  "aliases": [
+   "Federico Alberto de Anhalt-Bernburg",
+   "Friedrich Albrecht"
+  ],
+  "resumen": "Príncipe de Anhalt-Bernburg de 1765 a 1796. Hijo único de Víctor Federico, hizo de Ballenstedt la residencia de su rama.",
+  "summary": "Prince of Anhalt-Bernburg from 1765 to 1796. The only son of Victor Frederick, he made Ballenstedt the residence of his line.",
+  "refs": [
+   {
+    "titulo": "Deutsche Biographie · Friedrich Albrecht Fürst zu Bernburg (ADB 7, 1878)",
+    "url": "https://www.deutsche-biographie.de/sfz17319.html"
+   }
+  ],
+  "parts": [
+   [
+    "Bernburg y Ballenstedt",
+    "Bernburg and Ballenstedt",
+    "Nació el 15 de agosto de 1735, hijo único del príncipe Víctor Federico y de Sofía Albertina de Brandeburgo-Schwedt. En 1763 se casó con Luisa Albertina de Holstein-Plön, que murió en 1769. Sucedió a su padre en 1765 y estableció su corte en Ballenstedt, que siguió siendo la residencia de la rama de Bernburg. Murió el 9 de abril de 1796.",
+    "He was born on 15 August 1735, the only son of Prince Victor Frederick and Sophie Albertine of Brandenburg-Schwedt. In 1763 he married Louise Albertine of Holstein-Plön, who died in 1769. He succeeded his father in 1765 and set up his court at Ballenstedt, which remained the residence of the Bernburg line. He died on 9 April 1796."
+   ]
+  ]
+ },
+ "ALEXIUSANHB": {
+  "name": "Alexius Frederick Christian of Anhalt-Bernburg",
+  "role": "Prince and Duke of Anhalt-Bernburg",
+  "aliases": [
+   "Alejo Federico Cristián de Anhalt-Bernburg",
+   "Alexius Friedrich Christian"
+  ],
+  "resumen": "Príncipe de Anhalt-Bernburg desde 1796 y duque desde 1806 (1767–1834), hijo de Federico Alberto.",
+  "summary": "Prince of Anhalt-Bernburg from 1796 and Duke from 1806 (1767–1834), son of Frederick Albert.",
+  "refs": [
+   {
+    "titulo": "Deutsche Biographie · Alexius Friedrich Christian (NDB 1, 1953)",
+    "url": "https://www.deutsche-biographie.de/pnd104173130.html"
+   }
+  ],
+  "parts": [
+   [
+    "De príncipe a duque",
+    "From prince to duke",
+    "Nació en Ballenstedt el 12 de junio de 1767, hijo de Federico Alberto y de Luisa Albertina de Holstein-Plön. Sucedió a su padre en 1796 y en 1806 tomó el título de duque. En 1794 se casó con María Federica de Hesse-Kassel, de la que se divorció en 1817. Murió en Ballenstedt el 24 de marzo de 1834; le sucedió su hijo Alejandro Carlos.",
+    "He was born at Ballenstedt on 12 June 1767, son of Frederick Albert and Louise Albertine of Holstein-Plön. He succeeded his father in 1796 and took the title of duke in 1806. In 1794 he married Marie Friederike of Hesse-Kassel, whom he divorced in 1817. He died at Ballenstedt on 24 March 1834 and was succeeded by his son Alexander Charles."
+   ]
+  ]
+ },
+ "KARLAUGUSTSW": {
+  "name": "Charles Augustus of Saxe-Weimar-Eisenach",
+  "role": "Duke and Grand Duke of Saxe-Weimar-Eisenach",
+  "aliases": [
+   "Carlos Augusto de Sajonia-Weimar-Eisenach",
+   "Karl August"
+  ],
+  "resumen": "Duque y, desde 1815, gran duque de Sajonia-Weimar-Eisenach (1757–1828). Gobernó desde 1775 e hizo de Weimar la corte de Goethe, Schiller y Herder.",
+  "summary": "Duke and, from 1815, Grand Duke of Saxe-Weimar-Eisenach (1757–1828). He ruled from 1775 and made Weimar the court of Goethe, Schiller and Herder.",
+  "refs": [
+   {
+    "titulo": "Deutsche Biographie · Karl August (NDB 11, 1977)",
+    "url": "https://www.deutsche-biographie.de/sfz53415.html"
+   }
+  ],
+  "parts": [
+   [
+    "La Weimar de Goethe",
+    "Goethe’s Weimar",
+    "Nació en Weimar el 3 de septiembre de 1757, hijo del duque Ernesto Augusto II y de Ana Amalia de Brunswick. Su madre gobernó como tutora hasta 1775, cuando, al cumplir dieciocho años, él tomó el gobierno; ese año se casó con Luisa de Hesse-Darmstadt y llamó a Goethe a Weimar. En 1815 el congreso de Viena elevó el ducado a gran ducado. Murió el 14 de junio de 1828 en el palacio de Graditz, cerca de Torgau.",
+    "He was born at Weimar on 3 September 1757, son of Duke Ernest Augustus II and Anna Amalia of Brunswick. His mother ruled as his guardian until 1775, when, on his eighteenth birthday, he took over the government; that year he married Louise of Hesse-Darmstadt and brought Goethe to Weimar. In 1815 the Congress of Vienna raised the duchy to a grand duchy. He died on 14 June 1828 at Graditz Palace, near Torgau."
+   ]
+  ]
+ },
+ "ERNST2SGA": {
+  "name": "Ernest II of Saxe-Gotha-Altenburg",
+  "role": "Duke of Saxe-Gotha-Altenburg",
+  "aliases": [
+   "Ernesto II de Sajonia-Gotha-Altenburgo",
+   "Ernst II. Ludwig"
+  ],
+  "resumen": "Duque de Sajonia-Gotha-Altenburgo de 1772 a 1804, mecenas de las ciencias y de la astronomía en Gotha.",
+  "summary": "Duke of Saxe-Gotha-Altenburg from 1772 to 1804, a patron of science and astronomy at Gotha.",
+  "refs": [
+   {
+    "titulo": "Deutsche Biographie · Ernst II. Ludwig (ADB 6, 1877)",
+    "url": "https://www.deutsche-biographie.de/sfz52922.html"
+   }
+  ],
+  "parts": [
+   [
+    "El duque de Gotha",
+    "The duke of Gotha",
+    "Nació en Gotha el 30 de enero de 1745, hijo del duque Federico III y de Luisa Dorotea de Sajonia-Meiningen. En 1769 se casó con Carlota Amalia de Sajonia-Meiningen. Al morir su padre, el 10 de marzo de 1772, asumió el gobierno del ducado. Murió en Gotha el 20 de abril de 1804 y le sucedió su hijo Augusto.",
+    "He was born at Gotha on 30 January 1745, son of Duke Frederick III and Louise Dorothea of Saxe-Meiningen. In 1769 he married Charlotte Amalie of Saxe-Meiningen. On his father’s death, on 10 March 1772, he took over the government of the duchy. He died at Gotha on 20 April 1804 and was succeeded by his son Augustus."
+   ]
+  ]
+ },
+ "AUGUSTSGA": {
+  "name": "Augustus of Saxe-Gotha-Altenburg",
+  "role": "Duke of Saxe-Gotha-Altenburg",
+  "aliases": [
+   "Augusto de Sajonia-Gotha-Altenburgo",
+   "August Emil Leopold"
+  ],
+  "resumen": "Duque de Sajonia-Gotha-Altenburgo de 1804 a 1822, hijo de Ernesto II. Su hija Luisa fue la madre del príncipe Alberto.",
+  "summary": "Duke of Saxe-Gotha-Altenburg from 1804 to 1822, son of Ernest II. His daughter Louise was the mother of Prince Albert.",
+  "refs": [
+   {
+    "titulo": "Deutsche Biographie · August, Emil Leopold (ADB 1, 1875)",
+    "url": "https://www.deutsche-biographie.de/sfz11326.html"
+   }
+  ],
+  "parts": [
+   [
+    "Gotha bajo Napoleón",
+    "Gotha under Napoleon",
+    "Nació el 23 de noviembre de 1772, segundo hijo de Ernesto II y de Carlota Amalia de Sajonia-Meiningen. En 1797 se casó con Luisa Carlota de Mecklemburgo-Schwerin, que murió en 1801 tras dar a luz a Luisa, futura esposa de Ernesto I de Sajonia-Coburgo-Saalfeld; después se casó con Carolina Amalia de Hesse-Kassel. Asumió el gobierno a la muerte de su padre, el 20 de abril de 1804, y murió el 17 de mayo de 1822.",
+    "He was born on 23 November 1772, the second son of Ernest II and Charlotte Amalie of Saxe-Meiningen. In 1797 he married Louise Charlotte of Mecklenburg-Schwerin, who died in 1801 after giving birth to Louise, later the wife of Ernest I of Saxe-Coburg-Saalfeld; he then married Caroline Amalie of Hesse-Kassel. He took over the government on his father’s death, on 20 April 1804, and died on 17 May 1822."
+   ]
+  ]
+ },
+ "ERNSTFRIEDSCS": {
+  "name": "Ernest Frederick of Saxe-Coburg-Saalfeld",
+  "role": "Duke of Saxe-Coburg-Saalfeld",
+  "aliases": [
+   "Ernesto Federico de Sajonia-Coburgo-Saalfeld",
+   "Ernst Friedrich"
+  ],
+  "resumen": "Duque de Sajonia-Coburgo-Saalfeld de 1764 a 1800; trasladó la residencia a Coburgo.",
+  "summary": "Duke of Saxe-Coburg-Saalfeld from 1764 to 1800; he moved the residence to Coburg.",
+  "refs": [
+   {
+    "titulo": "Deutsche Biographie · Ernst Friedrich, Herzog zu Sachsen-Koburg-Saalfeld (ADB 6, 1877)",
+    "url": "https://www.deutsche-biographie.de/sfz49141.html"
+   }
+  ],
+  "parts": [
+   [
+    "Saalfeld y Coburgo",
+    "Saalfeld and Coburg",
+    "Nació en Saalfeld el 8 de marzo de 1724, hijo del duque Francisco Josías y de Ana Sofía de Schwarzburgo-Rudolstadt. Se casó con Sofía Antonia de Brunswick-Wolfenbüttel, con la que celebró sus bodas de oro en 1799. Al morir su padre, el 16 de septiembre de 1764, asumió el gobierno y trasladó la residencia a Coburgo, donde murió el 26 de agosto de 1800.",
+    "He was born at Saalfeld on 8 March 1724, son of Duke Francis Josias and Anna Sophie of Schwarzburg-Rudolstadt. He married Sophie Antoinette of Brunswick-Wolfenbüttel, with whom he celebrated his golden wedding in 1799. On his father’s death, on 16 September 1764, he took over the government and moved the residence to Coburg, where he died on 26 August 1800."
+   ]
+  ]
+ },
+ "FRANZSCS": {
+  "name": "Francis of Saxe-Coburg-Saalfeld",
+  "role": "Duke of Saxe-Coburg-Saalfeld",
+  "aliases": [
+   "Francisco de Sajonia-Coburgo-Saalfeld",
+   "Franz Friedrich Anton"
+  ],
+  "resumen": "Duque de Sajonia-Coburgo-Saalfeld de 1800 a 1806, hijo de Ernesto Federico y padre de Ernesto I.",
+  "summary": "Duke of Saxe-Coburg-Saalfeld from 1800 to 1806, son of Ernest Frederick and father of Ernest I.",
+  "refs": [
+   {
+    "titulo": "Deutsche Biographie · Franz Friedrich Anton (ADB 7, 1878)",
+    "url": "https://www.deutsche-biographie.de/sfz60983.html"
+   }
+  ],
+  "parts": [
+   [
+    "Un reinado breve",
+    "A short reign",
+    "Nació en Coburgo el 15 de julio de 1750, hijo de Ernesto Federico y de Sofía Antonia de Brunswick-Wolfenbüttel. Se casó en 1776 con Ernestina de Sajonia-Hildburghausen, que murió ese mismo año, y después con la condesa Augusta Reuss de Ebersdorf, madre de su sucesor Ernesto. Asumió el gobierno en 1800 y murió en Coburgo el 9 de diciembre de 1806.",
+    "He was born at Coburg on 15 July 1750, son of Ernest Frederick and Sophie Antoinette of Brunswick-Wolfenbüttel. In 1776 he married Ernestine of Saxe-Hildburghausen, who died that same year, and then Countess Augusta Reuss of Ebersdorf, mother of his successor Ernest. He took over the government in 1800 and died at Coburg on 9 December 1806."
+   ]
+  ]
+ },
+ "ERNST1SCG": {
+  "name": "Ernest I of Saxe-Coburg and Gotha",
+  "role": "Duke of Saxe-Coburg-Saalfeld, later of Saxe-Coburg and Gotha",
+  "aliases": [
+   "Ernesto I de Sajonia-Coburgo y Gotha",
+   "Ernst I."
+  ],
+  "resumen": "Duque de Sajonia-Coburgo-Saalfeld desde 1806 y de Sajonia-Coburgo y Gotha desde 1826 (1784–1844), padre del príncipe Alberto.",
+  "summary": "Duke of Saxe-Coburg-Saalfeld from 1806 and of Saxe-Coburg and Gotha from 1826 (1784–1844), father of Prince Albert.",
+  "refs": [
+   {
+    "titulo": "Deutsche Biographie · Ernst I. (NDB 4, 1959; ADB 6)",
+    "url": "https://www.deutsche-biographie.de/sfz60956.html"
+   }
+  ],
+  "parts": [
+   [
+    "Ocupación y restitución",
+    "Occupation and restoration",
+    "Nació en Coburgo el 2 de enero de 1784, hijo del duque Francisco y de Augusta Reuss de Ebersdorf. Sucedió a su padre en diciembre de 1806. Napoleón tomó el ducado como país conquistado el 27 de enero de 1807 y se lo devolvió por la paz de Tilsit, en julio, gracias sobre todo al zar Alejandro. En 1826 cambió Saalfeld por Gotha. Murió en Gotha el 29 de enero de 1844.",
+    "He was born at Coburg on 2 January 1784, son of Duke Francis and Augusta Reuss of Ebersdorf. He succeeded his father in December 1806. Napoleon took the duchy as a conquered land on 27 January 1807 and returned it under the Peace of Tilsit, in July, chiefly through Tsar Alexander. In 1826 he exchanged Saalfeld for Gotha. He died at Gotha on 29 January 1844."
+   ]
+  ]
+ },
+ "KARL2MECKSTR": {
+  "name": "Charles II of Mecklenburg-Strelitz",
+  "role": "Duke and Grand Duke of Mecklenburg-Strelitz",
+  "aliases": [
+   "Carlos II de Mecklemburgo-Strelitz",
+   "Karl II."
+  ],
+  "resumen": "Duque y, desde 1815, gran duque de Mecklemburgo-Strelitz (1741–1816). Padre de la reina Luisa de Prusia.",
+  "summary": "Duke and, from 1815, Grand Duke of Mecklenburg-Strelitz (1741–1816). Father of Queen Louise of Prussia.",
+  "refs": [
+   {
+    "titulo": "Deutsche Biographie · Karl II. Ludwig Friedrich (ADB 15, 1882)",
+    "url": "https://www.deutsche-biographie.de/sfz57312.html"
+   }
+  ],
+  "parts": [
+   [
+    "El padre de la reina Luisa",
+    "Queen Louise’s father",
+    "Nació el 10 de octubre de 1741. En 1768 se casó con Federica Carolina Luisa de Hesse-Darmstadt, que murió en 1782, y en 1784 con su hermana Carlota, que murió en 1785. De su primer matrimonio nacieron un hijo y cuatro hijas; la tercera, Luisa, se casó en 1793 con el futuro rey Federico Guillermo III de Prusia. Sucedió a su hermano Adolfo Federico IV el 2 de junio de 1794; el 17 de junio de 1815 el ducado fue elevado a gran ducado. Murió el 6 de noviembre de 1816.",
+    "He was born on 10 October 1741. In 1768 he married Frederica Caroline Louise of Hesse-Darmstadt, who died in 1782, and in 1784 her sister Charlotte, who died in 1785. His first marriage gave him a son and four daughters; the third, Louise, married the future King Frederick William III of Prussia in 1793. He succeeded his brother Adolphus Frederick IV on 2 June 1794; on 17 June 1815 the duchy was raised to a grand duchy. He died on 6 November 1816."
+   ]
+  ]
+ },
+ "PETERFRLOLD": {
+  "name": "Peter Frederick Louis of Oldenburg",
+  "role": "Administrator and Duke of Oldenburg",
+  "aliases": [
+   "Pedro Federico Luis de Oldemburgo",
+   "Peter Friedrich Ludwig"
+  ],
+  "resumen": "Administrador del ducado de Oldemburgo desde 1785 por su primo enfermo y duque desde 1823 (1755–1829). Se exilió en Rusia durante la anexión francesa de 1811–1813.",
+  "summary": "Administrator of the duchy of Oldenburg from 1785 for his ailing cousin, and duke from 1823 (1755–1829). He went into exile in Russia during the French annexation of 1811–1813.",
+  "refs": [
+   {
+    "titulo": "Deutsche Biographie · Peter Friedrich Ludwig (NDB 20, 2001)",
+    "url": "https://www.deutsche-biographie.de/sfz74491.html"
+   }
+  ],
+  "parts": [
+   [
+    "Administrador de Oldemburgo",
+    "Administrator of Oldenburg",
+    "Nació en Riesenburg, en Prusia Oriental, en 1755, hijo de Jorge Luis de Holstein-Gottorp. Su tío Federico Augusto, príncipe obispo de Lübeck y duque de Oldemburgo, lo nombró administrador por testamento de 1777; tomó el gobierno en 1785, a la muerte del tío, porque su primo Pedro Federico Guillermo estaba enfermo. En 1781 se casó con Federica de Wurtemberg. En 1811 el Imperio francés anexionó el ducado y él se refugió en Rusia; volvió en noviembre de 1813. Desde la muerte de su primo, en 1823, fue duque. Murió en Wiesbaden en 1829.",
+    "He was born at Riesenburg, in East Prussia, in 1755, son of George Louis of Holstein-Gottorp. His uncle Frederick Augustus, prince-bishop of Lübeck and duke of Oldenburg, named him administrator in a will of 1777; he took over the government in 1785, on his uncle’s death, because his cousin Peter Frederick William was ill. In 1781 he married Frederica of Württemberg. In 1811 the French Empire annexed the duchy and he took refuge in Russia; he returned in November 1813. From his cousin’s death in 1823 he was duke. He died at Wiesbaden in 1829."
+   ]
+  ]
+ }
+}

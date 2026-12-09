@@ -74,7 +74,18 @@ function DailyPerson({locale}) {
   const {data, error} = useJson('/catalogos/recomendaciones.json');
   const person = pickOfTheDay(data?.items);
   if (error) return null;
-  if (!person) return <section className="home-daily home-daily-loading public-section" aria-busy="true" aria-label={copy.dailyEyebrow}><span className="home-daily-art"/><div className="home-daily-copy"><span className="home-eyebrow">{copy.dailyEyebrow}</span></div></section>;
+  // 7.9.0: a skeleton with the shape of the finished section (portrait, name,
+  // dates, text and buttons), so nothing grows when the person arrives.
+  if (!person) return <section className="home-daily home-daily-loading public-section" aria-busy="true" aria-label={copy.dailyEyebrow}>
+    <span className="home-daily-art home-sk" aria-hidden="true"/>
+    <div className="home-daily-copy" aria-hidden="true">
+      <span className="home-eyebrow">{copy.dailyEyebrow}</span>
+      <span className="home-sk home-sk-title"/>
+      <span className="home-sk home-sk-meta"/>
+      <span className="home-sk-lines"><i className="home-sk"/><i className="home-sk"/><i className="home-sk"/><i className="home-sk"/></span>
+      <span className="home-daily-actions"><i className="home-sk home-sk-button"/><i className="home-sk home-sk-button"/></span>
+    </div>
+  </section>;
   const text = en ? person.en : person.es;
   const dates = documentaryLife(person,locale).replace(/^\?\s*–\s*\?$/, '');
   return <section className="home-daily public-section" aria-label={copy.dailyEyebrow}>

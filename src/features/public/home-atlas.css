@@ -81,3 +81,52 @@
 
 /* 6.1.2: the year inside the button changes; its width must not. Figures of equal width and a fixed minimum. */
 .home-atlas-open,.home-atlas-years>div button,.home-atlas-rulers h2,.home-atlas-map-year{font-variant-numeric:tabular-nums}
+
+/* 7.9.0: the wide map is its own box, the size of the image, feathered on every
+   edge with a mask. The page no longer shows the image's hard edges (Greenland
+   cut at the top, the left and right borders on wide screens, the bottom line
+   above the figures), and the islands under the title fade out. */
+@media (min-width:981px){
+  .home-atlas-map{background:none}
+  /* The mask already fades the map into the page: no band of paper of another tone. */
+  .home-atlas-map::before{display:none}
+  :root[data-eade-theme="dark"] .home-atlas-map{background-image:none}
+  .home-atlas-map::after{content:"";position:absolute;z-index:-1;top:-36px;bottom:0;left:72vw;aspect-ratio:2000/1524;transform:translateX(-50%);
+    background:var(--home-map-light,url(/home/mapa-1500-claro.webp)) center/100% 100% no-repeat;transition:background-image .35s ease;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.18) 14%,rgba(0,0,0,.7) 30%,#000 42%,#000 90%,transparent 100%),linear-gradient(180deg,#000 0,#000 74%,transparent 98%);
+    -webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.18) 14%,rgba(0,0,0,.7) 30%,#000 42%,#000 90%,transparent 100%),linear-gradient(180deg,#000 0,#000 74%,transparent 98%);
+    mask-composite:intersect}
+  :root[data-eade-theme="dark"] .home-atlas-map::after{background-image:var(--home-map-dark,url(/home/mapa-1500-oscuro.webp))}
+}
+
+/* 7.9.0: skeletons for the person of the day and «Hoy en la Historia». They take
+   the size of the finished blocks, so the page does not grow when data arrive. */
+.public-home{--home-sk-fill:var(--eade-border,#e3d9c4);--home-sk-highlight:var(--eade-paper-bright,#fff9ec)}
+:root[data-eade-theme="dark"] .public-home{--home-sk-fill:#4a4238;--home-sk-highlight:#5d5447}
+.home-sk{display:block;border-radius:6px;background:linear-gradient(105deg,var(--home-sk-fill) 32%,var(--home-sk-highlight) 50%,var(--home-sk-fill) 68%) 0 0/280% 100%;animation:home-sk-shimmer 1.5s linear infinite}
+@keyframes home-sk-shimmer{from{background-position:150% 0}to{background-position:-150% 0}}
+:root[data-eade-motion="reduce"] .home-sk{animation:none}
+@media (prefers-reduced-motion:reduce){.home-sk{animation:none}}
+.home-daily-loading .home-daily-art.home-sk{border-radius:var(--r-md, 10px);background:linear-gradient(105deg,var(--home-sk-fill) 32%,var(--home-sk-highlight) 50%,var(--home-sk-fill) 68%) 0 0/280% 100%}
+.home-sk-title{width:min(420px,80%);height:46px;margin:14px 0 12px}
+.home-sk-meta{width:min(260px,60%);height:18px;margin:0 0 22px}
+.home-sk-lines{display:grid;gap:10px;max-width:640px}
+.home-sk-lines i{height:15px}
+.home-sk-lines i:last-child{width:62%}
+.home-daily-loading .home-daily-actions{display:flex}
+.home-daily-loading .home-daily-art::after{display:none}
+.home-sk-button{width:190px;height:46px;border-radius:999px}
+.home-sk-day{width:min(300px,70vw);height:42px;margin-top:10px}
+.home-sk-picker{width:260px;height:44px;border-radius:999px}
+.home-sk-link{width:120px;height:36px;border-radius:999px}
+.home-sk-note{width:min(640px,100%);height:16px;margin:16px 0 22px}
+.home-sk-chip{height:32px;border-radius:999px}
+.home-sk-year{width:42px;height:20px;margin-left:auto}
+.home-onthisday-skeleton .home-onthisday-art.home-sk{border-radius:50%;box-shadow:none}
+.home-onthisday-skeleton .home-onthisday-copy{display:grid;gap:7px}
+.home-sk-kind{width:90px;height:10px}
+.home-sk-line{height:15px}
+.home-sk-line.short{width:55%}
+.home-onthisday-status{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.home-sk-more{width:170px;height:40px;margin-top:6px;border-radius:999px}

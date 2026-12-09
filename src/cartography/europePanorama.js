@@ -18,6 +18,8 @@ import {pilotJurisdictionsFor,mapLocationsForGovernment} from './locationMapPilo
 import {REINO_COLOR, datedTerritoryColor, idsDeGobiernoEnAño} from './kingdomMaps.js';
 const CURATED_COLORS=new Set([...Object.values(REINO_COLOR),...Object.values(MAP_COLORS)].filter(c=>typeof c==='string'&&c.startsWith('#')).map(c=>c.toLowerCase()));
 import {territorialIdentity} from './territorialIdentity.js';
+import {freeImperialCityColor,awayFromCityPink} from './freeImperialCities.js';
+import {pilotImperialFrameFor} from './locationMapPilot.js';
 import {isNapoleonicYear,napoleonicMosaicAt,napoleonicMosaicOnDay} from './napoleonic/napoleonicMap.js';
 import {civilDate} from '../domain/time/dayModel.js';
 
@@ -106,6 +108,8 @@ export function europeMosaicOnDay(data,day,people) {
 
 export function reviewedEuropeMosaicAt(data,year,people) {
  const mosaic=atlasPoliticalMosaicAt(data,year,atlasMosaicPalette(data,people),people);
+ // 7.9.0: cells of the Empire, where other territories keep out of the free cities' pink.
+ const imperialCells=new Set(pilotImperialFrameFor(data,year));
  const routes=new Map();
  for(const person of people) for(const group of governmentGroupsAt(person,year,{view:'panorama'})) {
   if(group.kind!=='sovereign'&&group.kind!=='disputed')continue;
@@ -214,7 +218,9 @@ export function reviewedEuropeMosaicAt(data,year,people) {
   const curated=CURATED_COLORS.has(String(color).toLowerCase())||Boolean(institution)||Boolean(confederation)||Boolean(polity)||(unanimous&&color===applicable[0].color)||color===layer.ownerColor;
   const harmonized=curated?color:harmonizeMapColor(color);
   const reviewed=tributaryRelation||crownRelation||englishCrown||layer.republic||confederation||institution?color:COLOR_612[String(harmonized).toLowerCase()]||harmonized;
-  byLocation.get(id).push({...layer,displayName:institution?.label||layer.displayName,institution,confederation,crownRelation,tributaryRelation,englishCrown,mosaicColor:reviewed,markColor:tributaryRelation?.preservePolityColor?overlordMarkColor(tributaryRelation,year):null,politicalLabel,politicalGroup});
+  // 7.9.0: a free or imperial city of its own (not under a crown, an overlord or the Swiss Confederation) takes the city pink.
+  const freeCity=!tributaryRelation&&!crownRelation&&!englishCrown&&!institution&&!confederation&&!polity&&!layer.republic?freeImperialCityColor(layer.entityId,year):null;
+  byLocation.get(id).push({...layer,displayName:institution?.label||layer.displayName,institution,confederation,crownRelation,tributaryRelation,englishCrown,mosaicColor:freeCity||(imperialCells.has(id)?awayFromCityPink(reviewed):reviewed),freeImperialCity:Boolean(freeCity),markColor:tributaryRelation?.preservePolityColor?overlordMarkColor(tributaryRelation,year):null,politicalLabel,politicalGroup});
  }
  // 6.0.14: Poland and Lithuania share the union colour in a year when either
  // takes it (Jadwiga's and Vytautas's reigns left one side out). Years with

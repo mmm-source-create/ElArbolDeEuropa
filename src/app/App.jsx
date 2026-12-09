@@ -44,6 +44,9 @@ export default function App() {
   const [explorerRequested, setExplorerRequested] = useState(initial.view === "explorer");
   const [initialPanel, setInitialPanel] = useState(initial.panel || null);
 
+  // 7.9.0: the static page behind an Atlas link stays hidden (preferences-bootstrap.js)
+  // until this first render has replaced it.
+  useEffect(() => { if (typeof document !== "undefined") delete document.documentElement.dataset.eadeBoot; }, []);
   useEffect(() => {
     normalizaRutaLigera();
     if (typeof document !== "undefined" && initial.locale === "es") document.documentElement.lang = "es";
