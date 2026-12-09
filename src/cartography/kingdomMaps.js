@@ -1144,7 +1144,8 @@ Inglaterra: [
     {
       desde: 1386,
       hasta: Infinity, // Ladislao II Jaguellón
-      ids: ["Lublin","Sandomierz","Krakow","Pilzno","Czestochowa","Wielun","Kalisz","Poznan","Gniezno","Pyzdry","Koscian","Naklo","Radom","Checiny","Sieradz","Znin","Konin","Leczyca","Nowy_Sacz","Szczyrzyc","Arnskrone","Kuyavia","Plock","Dobrzyn","Czersk","Warsaw","Lomza","Ciechanow","Rawa","Chelm","Volodymyr","Belz","Lviv","Przemysl","Sanok","Drohobych","Zhydachiv","Pocutia","Halych","Eastern_Podolia","Western_Podolia","Terebovlia","Kremenets","Stolp","Koslin","Basarabia","Barlad","Bacau","Orhei","Iasi","Balti_Moldova","Dorohei","Suceava"],
+      // 7.6.1: sin Stolp ni Koslin, que eran de los duques de Pomerania (feudo imperial), no de la Corona polaca.
+      ids: ["Lublin","Sandomierz","Krakow","Pilzno","Czestochowa","Wielun","Kalisz","Poznan","Gniezno","Pyzdry","Koscian","Naklo","Radom","Checiny","Sieradz","Znin","Konin","Leczyca","Nowy_Sacz","Szczyrzyc","Arnskrone","Kuyavia","Plock","Dobrzyn","Czersk","Warsaw","Lomza","Ciechanow","Rawa","Chelm","Volodymyr","Belz","Lviv","Przemysl","Sanok","Drohobych","Zhydachiv","Pocutia","Halych","Eastern_Podolia","Western_Podolia","Terebovlia","Kremenets","Basarabia","Barlad","Bacau","Orhei","Iasi","Balti_Moldova","Dorohei","Suceava"],
     },
   ],
   Lituania: [

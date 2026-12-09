@@ -239344,16 +239344,68 @@
       "scopeLabel": "República Bátava · 1798–1800"
     },
     {
-      "name": "Ommelanden · 1200–1535 · revisión Francia 633",
+      "name": "Libertad frisona · 1200–1497 · revisión Francia 633a",
       "corridor": "Francia y Países Bajos · continuidad geográfica completa",
       "color": "#86715d",
       "coverage": {
         "from": 1200,
-        "through": 1535
+        "through": 1497
       },
       "versions": [
         {
           "from": 1200,
+          "ids": [
+            "Appingedam",
+            "Wedde"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "7.6.1: las Ommelanden forman parte de las tierras frisias libres hasta la intervención sajona de 1498; la ciudad de Groninga se mantiene aparte."
+        }
+      ],
+      "note": "7.6.1: las Ommelanden forman parte de las tierras frisias libres hasta la intervención sajona de 1498; la ciudad de Groninga se mantiene aparte.",
+      "sources": [
+        {
+          "title": "Canon van Nederland · Reductie",
+          "url": "https://www.canonvannederland.nl/nl/groningen/groningen/reductie",
+          "locator": "Groninga y Ommelanden reunidas en una provincia en 1594; nombramiento de Willem Lodewijk. La ciudad no se incorpora definitivamente con la rebelión de 1568."
+        },
+        {
+          "title": "Canon van Nederland · Groningen",
+          "url": "https://www.canonvannederland.nl/nl/groningen/groningen",
+          "locator": "1251–1500: autonomía de la ciudad y sus alrededores; fin de esa situación con la incorporación habsbúrgica en 1536; Reductie de 1594."
+        },
+        {
+          "title": "William R. Shepherd · The Netherlands, 1559–1609",
+          "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/netherlands_1559-1608.jpg",
+          "locator": "Historical Atlas (1923), p. 117: provincias, ciudades en posesión española y frontera de 1609/1648; comparación visual, no correspondencia del topónimo con una provincia moderna."
+        },
+        {
+          "title": "Nationaal Archief · Resoluties Staten-Generaal",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/zoekhulpen/resoluties-van-de-staten-generaal-1576-1796",
+          "locator": "Gobierno federal de la República en 1588–1795; siete provincias con instituciones propias. Las provincias rebeldes no equivalen a las diecisiete provincias de Carlos V."
+        },
+        {
+          "title": "Wikipedia (de) · Friesische Freiheit",
+          "url": "https://de.wikipedia.org/wiki/Friesische_Freiheit",
+          "locator": "Las tierras frisias libres, «vom Nordwesten der Niederlande über Ostfriesland bis ins Land Wursten», alcanzan su apogeo hacia 1300 y decaen en el siglo XIV con el ascenso de los jefes (Häuptlinge)."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Libertad frisona · 1200–1497"
+    },
+    {
+      "name": "Ommelanden · 1498–1535 · revisión Francia 633b",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1498,
+        "through": 1535
+      },
+      "versions": [
+        {
+          "from": 1498,
           "ids": [
             "Appingedam",
             "Wedde"
@@ -239388,7 +239440,7 @@
       ],
       "precision": "regional_approximation",
       "limitedCore": false,
-      "scopeLabel": "Ommelanden · 1200–1535"
+      "scopeLabel": "Ommelanden · 1498–1535"
     },
     {
       "name": "Groninga · 1536–1578 · revisión Francia 634",
@@ -242786,16 +242838,53 @@
       "scopeLabel": "Francia · 1795–1800"
     },
     {
-      "name": "Comunidades y jefaturas de Frisia oriental · 1200–1463 · revisión Francia 722",
+      "name": "Libertad frisona · 1200–1349 · revisión Francia 722a",
       "corridor": "Francia y Países Bajos · continuidad geográfica completa",
       "color": "#86715d",
       "coverage": {
         "from": 1200,
-        "through": 1463
+        "through": 1349
       },
       "versions": [
         {
           "from": 1200,
+          "ids": [
+            "Emden",
+            "Leer"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "7.6.1: Frisia oriental dentro de las tierras frisias libres; el corte de 1350 es una convención para el ascenso de los jefes en el siglo XIV."
+        }
+      ],
+      "note": "7.6.1: Frisia oriental dentro de las tierras frisias libres; el corte de 1350 es una convención para el ascenso de los jefes en el siglo XIV.",
+      "sources": [
+        {
+          "title": "Niedersächsisches Landesarchiv · Zuständigkeiten",
+          "url": "https://nla.niedersachsen.de/startseite/benutzung/zustandigkeiten/zustandigkeiten-der-abteilungen-des-landesarchivs-197340.html",
+          "locator": "Aurich: condado imperial de Frisia oriental desde 1464; extinción de los Cirksena y sucesión prusiana en 1744, distinta de Frisia y Groninga neerlandesas."
+        },
+        {
+          "title": "Wikipedia (de) · Friesische Freiheit",
+          "url": "https://de.wikipedia.org/wiki/Friesische_Freiheit",
+          "locator": "Las tierras frisias libres, «vom Nordwesten der Niederlande über Ostfriesland bis ins Land Wursten», alcanzan su apogeo hacia 1300 y decaen en el siglo XIV con el ascenso de los jefes (Häuptlinge)."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Libertad frisona · 1200–1349"
+    },
+    {
+      "name": "Comunidades y jefaturas de Frisia oriental · 1350–1463 · revisión Francia 722b",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1350,
+        "through": 1463
+      },
+      "versions": [
+        {
+          "from": 1350,
           "ids": [
             "Emden",
             "Leer"
@@ -242815,7 +242904,7 @@
       ],
       "precision": "regional_approximation",
       "limitedCore": false,
-      "scopeLabel": "Comunidades y jefaturas de Frisia oriental · 1200–1463"
+      "scopeLabel": "Comunidades y jefaturas de Frisia oriental · 1350–1463"
     },
     {
       "name": "Frisia Oriental · 1464–1743 · revisión Francia 723",
@@ -242882,29 +242971,64 @@
       "scopeLabel": "Frisia Oriental · 1744–1800"
     },
     {
-      "name": "Principado episcopal de Münster · 1200–1800 · revisión Francia 725",
+      "name": "Ravensberg · 1200–1251 · revisión Francia 725a",
       "corridor": "Francia y Países Bajos · continuidad geográfica completa",
       "color": "#86715d",
       "coverage": {
         "from": 1200,
-        "through": 1800
+        "through": 1251
       },
       "versions": [
         {
           "from": 1200,
           "ids": [
-            "Ahaus",
             "Aschendorf",
-            "Horstmar",
             "Meppen"
           ],
           "oldIds": [],
           "borderline": [],
-          "event": "Temporal de Münster y jurisdicciones señoriales del Emsland, con adquisiciones de derechos interiores en los siglos XIII–XIV. Aproximación regional: no todo el bishopric espiritual pertenece al obispo ni se anexa a Groninga."
+          "event": "7.6.1: Emsland de los condes de Ravensberg (línea de Vechta), vendido al obispo de Münster en 1252 por Jutta de Ravensberg."
         }
       ],
-      "note": "Temporal de Münster y jurisdicciones señoriales del Emsland, con adquisiciones de derechos interiores en los siglos XIII–XIV. Aproximación regional: no todo el bishopric espiritual pertenece al obispo ni se anexa a Groninga.",
+      "note": "7.6.1: Emsland de los condes de Ravensberg (línea de Vechta), vendido al obispo de Münster en 1252 por Jutta de Ravensberg.",
       "sources": [
+        {
+          "title": "Wikipedia (de) · Jutta von Ravensberg",
+          "url": "https://de.wikipedia.org/wiki/Jutta_von_Ravensberg",
+          "locator": "1252 vende al obispo Otón II de Münster «die Herrschaftsrechte im Emsland und in Vechta für 40 000 Mark»."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Ravensberg · 1200–1251"
+    },
+    {
+      "name": "Principado episcopal de Münster · 1252–1800 · revisión Francia 725b",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1252,
+        "through": 1800
+      },
+      "versions": [
+        {
+          "from": 1252,
+          "ids": [
+            "Aschendorf",
+            "Meppen"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "7.6.1: Emsland comprado a Jutta de Ravensberg en 1252; antes no se proyecta la frontera tardía del principado."
+        }
+      ],
+      "note": "7.6.1: Emsland comprado a Jutta de Ravensberg en 1252; antes no se proyecta la frontera tardía del principado.",
+      "sources": [
+        {
+          "title": "Wikipedia (de) · Jutta von Ravensberg",
+          "url": "https://de.wikipedia.org/wiki/Jutta_von_Ravensberg",
+          "locator": "1252 vende al obispo Otón II de Münster «die Herrschaftsrechte im Emsland und in Vechta für 40 000 Mark»."
+        },
         {
           "title": "William R. Shepherd · Central Europe in 1378",
           "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/central_europe_1378.jpg",
@@ -242918,7 +243042,141 @@
       ],
       "precision": "regional_approximation",
       "limitedCore": false,
-      "scopeLabel": "Principado episcopal de Münster · 1200–1800"
+      "scopeLabel": "Principado episcopal de Münster · 1252–1800"
+    },
+    {
+      "name": "Señorío de Horstmar · 1200–1268 · revisión Francia 725c",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1200,
+        "through": 1268
+      },
+      "versions": [
+        {
+          "from": 1200,
+          "ids": [
+            "Horstmar"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "7.6.1: señorío de los señores de Horstmar y de sus herederos, bajo el feudo del obispo; comprado por Münster en 1269."
+        }
+      ],
+      "note": "7.6.1: señorío de los señores de Horstmar y de sus herederos, bajo el feudo del obispo; comprado por Münster en 1269.",
+      "sources": [
+        {
+          "title": "Wikipedia (de) · Herrschaft Horstmar",
+          "url": "https://de.wikipedia.org/wiki/Herrschaft_Horstmar",
+          "locator": "«Durch Kauf fiel die Herrschaft 1269 direkt an das Hochstift Münster»."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Señorío de Horstmar · 1200–1268"
+    },
+    {
+      "name": "Principado episcopal de Münster · 1269–1800 · revisión Francia 725d",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1269,
+        "through": 1800
+      },
+      "versions": [
+        {
+          "from": 1269,
+          "ids": [
+            "Horstmar"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "7.6.1: compra del señorío de Horstmar en 1269."
+        }
+      ],
+      "note": "7.6.1: compra del señorío de Horstmar en 1269.",
+      "sources": [
+        {
+          "title": "Wikipedia (de) · Herrschaft Horstmar",
+          "url": "https://de.wikipedia.org/wiki/Herrschaft_Horstmar",
+          "locator": "«Durch Kauf fiel die Herrschaft 1269 direkt an das Hochstift Münster»."
+        },
+        {
+          "title": "William R. Shepherd · Central Europe in 1378",
+          "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/central_europe_1378.jpg",
+          "locator": "Historical Atlas, pp. 78–79: principados y feudos de la frontera imperial, incluidos Tréveris, Colonia, Münster y el mosaico señorial del Rin."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Principado episcopal de Münster · 1269–1800"
+    },
+    {
+      "name": "Señorío de Ahaus · 1200–1399 · revisión Francia 725e",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1200,
+        "through": 1399
+      },
+      "versions": [
+        {
+          "from": 1200,
+          "ids": [
+            "Ahaus"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "7.6.1: señorío de Ahaus, empeñado al obispado de Münster el 13 de noviembre de 1400."
+        }
+      ],
+      "note": "7.6.1: señorío de Ahaus, empeñado al obispado de Münster el 13 de noviembre de 1400.",
+      "sources": [
+        {
+          "title": "Wikipedia (de) · Herrschaft Ahaus",
+          "url": "https://de.wikipedia.org/wiki/Herrschaft_Ahaus",
+          "locator": "«Am 13. November 1400 ging die Herrschaft Ahaus durch Verpfändung an das Hochstift Münster»."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Señorío de Ahaus · 1200–1399"
+    },
+    {
+      "name": "Principado episcopal de Münster · 1400–1800 · revisión Francia 725f",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1400,
+        "through": 1800
+      },
+      "versions": [
+        {
+          "from": 1400,
+          "ids": [
+            "Ahaus"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "7.6.1: Ahaus, empeñado a Münster en 1400."
+        }
+      ],
+      "note": "7.6.1: Ahaus, empeñado a Münster en 1400.",
+      "sources": [
+        {
+          "title": "Wikipedia (de) · Herrschaft Ahaus",
+          "url": "https://de.wikipedia.org/wiki/Herrschaft_Ahaus",
+          "locator": "«Am 13. November 1400 ging die Herrschaft Ahaus durch Verpfändung an das Hochstift Münster»."
+        },
+        {
+          "title": "William R. Shepherd · Central Europe about 1477",
+          "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/central_europe_1477.jpg",
+          "locator": "Historical Atlas, pp. 86–87: comparación de principados episcopales, ciudades imperiales y feudos de la frontera del Rin con las superficies enteras del SVG; no asignación por el nombre de la ciudad."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Principado episcopal de Münster · 1400–1800"
     },
     {
       "name": "Bentheim · 1200–1800 · revisión Francia 726",
@@ -333980,16 +334238,52 @@
       "limitedCore": true
     },
     {
-      "name": "Comunidades y jefaturas de Frisia oriental · 1200–1463 · cobertura alemana 77",
+      "name": "Libertad frisona · 1200–1349 · cobertura alemana 77a",
       "corridor": "Alemania · cobertura de intervalos vacíos 1200–1800",
       "color": "#86715d",
       "coverage": {
         "from": 1200,
-        "through": 1463
+        "through": 1349
       },
       "versions": [
         {
           "from": 1200,
+          "ids": [
+            "Aurich"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "7.6.1: Frisia oriental dentro de las tierras frisias libres; corte convencional de 1350."
+        }
+      ],
+      "note": "7.6.1: Frisia oriental dentro de las tierras frisias libres; corte convencional de 1350.",
+      "sources": [
+        {
+          "title": "Ostfriesische Landschaft · Cirksena",
+          "url": "https://bibliothek.ostfriesischelandschaft.de/ausstellungen/cirksena/",
+          "locator": "Elevación de Frisia Oriental a condado en 1464 y gobierno de los Cirksena hasta la extinción de 1744; cronología de sus gobernantes y regencias."
+        },
+        {
+          "title": "Wikipedia (de) · Friesische Freiheit",
+          "url": "https://de.wikipedia.org/wiki/Friesische_Freiheit",
+          "locator": "Las tierras frisias libres, «vom Nordwesten der Niederlande über Ostfriesland bis ins Land Wursten», alcanzan su apogeo hacia 1300 y decaen en el siglo XIV con el ascenso de los jefes (Häuptlinge)."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": true,
+      "scopeLabel": "Libertad frisona · 1200–1349"
+    },
+    {
+      "name": "Comunidades y jefaturas de Frisia oriental · 1350–1463 · cobertura alemana 77b",
+      "corridor": "Alemania · cobertura de intervalos vacíos 1200–1800",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1350,
+        "through": 1463
+      },
+      "versions": [
+        {
+          "from": 1350,
           "ids": [
             "Aurich"
           ],
@@ -334012,7 +334306,8 @@
         }
       ],
       "precision": "regional_approximation",
-      "limitedCore": true
+      "limitedCore": true,
+      "scopeLabel": "Comunidades y jefaturas de Frisia oriental · 1350–1463"
     },
     {
       "name": "Oldemburgo · 1200–1277 · cobertura alemana 78",
@@ -375140,7 +375435,8 @@
       "Groninga · 1594–1794 · revisión Francia 630",
       "Groninga · 1795–1797 · revisión Francia 631",
       "República Bátava · 1798–1800 · revisión Francia 632",
-      "Ommelanden · 1200–1535 · revisión Francia 633",
+      "Libertad frisona · 1200–1497 · revisión Francia 633a",
+      "Ommelanden · 1498–1535 · revisión Francia 633b",
       "Groninga · 1536–1578 · revisión Francia 634",
       "Ommelanden · 1579–1593 · revisión Francia 635",
       "Groninga · 1594–1794 · revisión Francia 636",
@@ -375229,10 +375525,16 @@
       "Bouillon · 1559–1677 · revisión Francia 719",
       "Bouillon · 1678–1794 · revisión Francia 720",
       "Francia · 1795–1800 · revisión Francia 721",
-      "Comunidades y jefaturas de Frisia oriental · 1200–1463 · revisión Francia 722",
+      "Libertad frisona · 1200–1349 · revisión Francia 722a",
+      "Comunidades y jefaturas de Frisia oriental · 1350–1463 · revisión Francia 722b",
       "Frisia Oriental · 1464–1743 · revisión Francia 723",
       "Frisia Oriental · 1744–1800 · revisión Francia 724",
-      "Principado episcopal de Münster · 1200–1800 · revisión Francia 725",
+      "Ravensberg · 1200–1251 · revisión Francia 725a",
+      "Principado episcopal de Münster · 1252–1800 · revisión Francia 725b",
+      "Señorío de Horstmar · 1200–1268 · revisión Francia 725c",
+      "Principado episcopal de Münster · 1269–1800 · revisión Francia 725d",
+      "Señorío de Ahaus · 1200–1399 · revisión Francia 725e",
+      "Principado episcopal de Münster · 1400–1800 · revisión Francia 725f",
       "Bentheim · 1200–1800 · revisión Francia 726",
       "Ciudad libre de Aquisgrán · 1200–1793 · revisión Francia 727",
       "Francia · 1794–1800 · revisión Francia 728",
@@ -387287,6 +387589,13 @@
       },
       {
         "from": 1200,
+        "through": 1349,
+        "ids": [
+          "Aurich"
+        ]
+      },
+      {
+        "from": 1350,
         "through": 1463,
         "ids": [
           "Aurich"
@@ -391832,7 +392141,8 @@
       "Schaumburg-Lippe · 1647–1800 · cobertura alemana 74",
       "Abadía imperial de Gandersheim · 1200–1800 · cobertura alemana 75",
       "Ciudad imperial de Goslar · 1200–1800 · cobertura alemana 76",
-      "Comunidades y jefaturas de Frisia oriental · 1200–1463 · cobertura alemana 77",
+      "Libertad frisona · 1200–1349 · cobertura alemana 77a",
+      "Comunidades y jefaturas de Frisia oriental · 1350–1463 · cobertura alemana 77b",
       "Oldemburgo · 1200–1277 · cobertura alemana 78",
       "Condado de Delmenhorst · 1278–1446 · cobertura alemana 78",
       "Oldemburgo · 1447–1481 · cobertura alemana 78",

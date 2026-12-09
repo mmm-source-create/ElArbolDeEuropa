@@ -5370,6 +5370,7 @@
 /en/territory/lords-of-reu
 /en/territory/lords-of-the-chianti
 /en/territory/lords-of-the-roman
+/en/territory/lordship-of-ahaus
 /en/territory/lordship-of-alanya
 /en/territory/lordship-of-andros
 /en/territory/lordship-of-argos-and-nauplia
@@ -5397,6 +5398,7 @@
 /en/territory/lordship-of-gothia
 /en/territory/lordship-of-hellenstein
 /en/territory/lordship-of-homburg
+/en/territory/lordship-of-horstmar
 /en/territory/lordship-of-iglesias
 /en/territory/lordship-of-illereichen
 /en/territory/lordship-of-ioannina
@@ -11329,6 +11331,7 @@
 /es/territorio/schwarzburg-sondershausen
 /es/territorio/schwarzburg-y-kafernburg
 /es/territorio/sedan-y-bouillon
+/es/territorio/senorio-de-ahaus
 /es/territorio/senorio-de-alanya
 /es/territorio/senorio-de-andros
 /es/territorio/senorio-de-argos-y-nauplia
@@ -11356,6 +11359,7 @@
 /es/territorio/senorio-de-gothia
 /es/territorio/senorio-de-hellenstein
 /es/territorio/senorio-de-homburg
+/es/territorio/senorio-de-horstmar
 /es/territorio/senorio-de-iglesias
 /es/territorio/senorio-de-illereichen
 /es/territorio/senorio-de-ioannina
