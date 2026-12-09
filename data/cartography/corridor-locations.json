@@ -260267,16 +260267,16 @@
       "limitedCore": true
     },
     {
-      "name": "Dinamarca · 1182–1199 · atlas medieval 28",
+      "name": "Dinamarca · 1157–1199 · atlas medieval 28",
       "corridor": "Atlas medieval · gobiernos anteriores a 1200",
       "color": "#86715d",
       "coverage": {
-        "from": 1182,
+        "from": 1157,
         "through": 1199
       },
       "versions": [
         {
-          "from": 1182,
+          "from": 1157,
           "ids": [
             "Aalborg",
             "Aarhus",
@@ -260323,10 +260323,10 @@
           ],
           "oldIds": [],
           "borderline": [],
-          "event": "Ámbito regional de Dinamarca para los gobiernos anteriores a 1200.  Escala comarcal aproximada; se preservan los títulos y las fechas de gobierno de la ficha."
+          "event": "Ámbito regional de Dinamarca para los gobiernos anteriores a 1200.  Escala comarcal aproximada; se preservan los títulos y las fechas de gobierno de la ficha. 7.7.0: desde 1157, primer año de Valdemar I como rey único."
         }
       ],
-      "note": "Ámbito regional de Dinamarca para los gobiernos anteriores a 1200.  Escala comarcal aproximada; se preservan los títulos y las fechas de gobierno de la ficha.",
+      "note": "Ámbito regional de Dinamarca para los gobiernos anteriores a 1200.  Escala comarcal aproximada; se preservan los títulos y las fechas de gobierno de la ficha. 7.7.0: desde 1157, primer año de Valdemar I como rey único.",
       "sources": [
         {
           "title": "UT Austin · Shepherd, Europa y Mediterráneo hacia 1190",
@@ -378634,7 +378634,7 @@
       "Borgoña · 1192–1199 · atlas medieval 25",
       "Venecia · 1192–1199 · atlas medieval 26",
       "Moravia · 1197–1199 · atlas medieval 27",
-      "Dinamarca · 1182–1199 · atlas medieval 28",
+      "Dinamarca · 1157–1199 · atlas medieval 28",
       "Bosnia · 1180–1199 · atlas medieval 29",
       "Califato almohade · 1199–1199 · atlas medieval 30",
       "Francia · 1108–1179 · atlas medieval 31",

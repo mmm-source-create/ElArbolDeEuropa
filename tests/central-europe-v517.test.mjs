@@ -54,7 +54,7 @@ test('every partition cell remains attributed in every year through 1800, with m
  }
 });
 test('the medieval inventory distinguishes birth, effective government, later titles and family associations',()=>{
- const inv=earlyPeopleInventory(PERSONAS);assert.equal(inv.length,202);assert.equal(new Set(inv.map(p=>p.id)).size,202); // 6.5.5: five rulers of Desmond, Toulouse and Egypt. 6.4.1: three additional profiles before 1200 and the Brandenburg mandate. 6.4.6: Beatrice I of Burgundy. 6.5.1: Henry VI. 6.5.2: Constance I of Sicily.
+ const inv=earlyPeopleInventory(PERSONAS);assert.equal(inv.length,205);assert.equal(new Set(inv.map(p=>p.id)).size,205); // 7.7.0: Valdemar I, Sophia of Minsk and Dagmar of Bohemia. 6.5.5: five rulers of Desmond, Toulouse and Egypt. 6.4.1: three additional profiles before 1200 and the Brandenburg mandate. 6.4.6: Beatrice I of Burgundy. 6.5.1: Henry VI. 6.5.2: Constance I of Sicily.
  assert.equal(inv[0].birth,1081);const louis=inv.find(p=>p.id==='LUIS6FRA');assert(louis.governments.some(g=>g.territory==='Francia'&&g.from===1108));
  const family=inv.find(p=>p.id==='EDUVKYB');assert.equal(family.governments.length,0);assert(family.familyAssociations.includes('Habsburgo'));
  assert.equal(new Set(inv.flatMap(p=>p.governments.map(g=>g.territory))).size,71);

@@ -667,6 +667,7 @@
 /en/person/agnes-of-beaujeu
 /en/person/agnes-of-bohemia
 /en/person/agnes-of-bourbon-dampierre
+/en/person/agnes-of-brandenburg
 /en/person/agnes-of-burgundy
 /en/person/agnes-of-courtenay
 /en/person/agnes-of-durazzo
@@ -1069,6 +1070,7 @@
 /en/person/berengaria-of-castile
 /en/person/berengaria-of-leon
 /en/person/berengaria-of-navarre
+/en/person/berengaria-of-portugal
 /en/person/berenguela-de-navarra
 /en/person/berenguela-lourenco-de-valladares
 /en/person/berenice-della-ciaia
@@ -1451,6 +1453,7 @@
 /en/person/cristoforo-castiglioni
 /en/person/cristoforo-moro
 /en/person/cymburgis-of-masovia
+/en/person/dagmar-of-bohemia
 /en/person/dan-i-of-valac
 /en/person/dan-i-of-wallachia
 /en/person/dan-ii-of-wallachia
@@ -1709,6 +1712,7 @@
 /en/person/eugene-maurice-of-savoy-carignano
 /en/person/eugene-of-savoy
 /en/person/eugenio-iv
+/en/person/euphemia-of-pomerania
 /en/person/euphemia-of-rugen
 /en/person/evdokia-gorbataya-shuiskaya
 /en/person/ezzelino-iii-da-romano
@@ -3036,6 +3040,7 @@
 /en/person/margaret-of-valois
 /en/person/margaret-of-york
 /en/person/margaret-palaiologina
+/en/person/margaret-sambiria
 /en/person/margaret-sanseverino
 /en/person/margaret-skulesdatter
 /en/person/margaret-theresa-of-austria
@@ -3798,6 +3803,7 @@
 /en/person/sophia-of-lithuania
 /en/person/sophia-of-mecklenburg
 /en/person/sophia-of-mecklenburg-gustrow
+/en/person/sophia-of-minsk
 /en/person/sophia-of-pomerania
 /en/person/sophia-of-pomerania-stolp
 /en/person/sophia-of-sommerschenburg
@@ -3965,6 +3971,7 @@
 /en/person/vakhtang-iv-of-georgia
 /en/person/vakhtang-v-of-kartli
 /en/person/vakhtang-vi-of-kartli
+/en/person/valdemar-i-of-denmark
 /en/person/valdemar-ii-of-denmark
 /en/person/valdemar-iii-of-denmark
 /en/person/valdemar-iv-of-denmark
@@ -7649,6 +7656,7 @@
 /es/persona/berenguela-de-castilla
 /es/persona/berenguela-de-leon
 /es/persona/berenguela-de-navarra
+/es/persona/berenguela-de-portugal
 /es/persona/berenguela-lourenco-de-valladares
 /es/persona/berenice-della-ciaia
 /es/persona/bernabe-visconti
@@ -8012,6 +8020,7 @@
 /es/persona/cunegunda-de-austria
 /es/persona/cunegunda-de-halych
 /es/persona/cunegunda-de-suabia
+/es/persona/dagmar-de-bohemia
 /es/persona/dan-i-de-valaquia
 /es/persona/dan-ii-de-valaquia
 /es/persona/daniel-de-moscu
@@ -8266,6 +8275,7 @@
 /es/persona/eudoxia-lopujina
 /es/persona/eudoxia-paleologa-de-trebisonda
 /es/persona/eudoxia-streshneva
+/es/persona/eufemia-de-pomerania
 /es/persona/eufemia-de-rugen
 /es/persona/eufemia-de-suecia
 /es/persona/eugenio-de-saboya
@@ -8760,6 +8770,7 @@
 /es/persona/ines-de-bohemia
 /es/persona/ines-de-borbon-dampierre
 /es/persona/ines-de-borgona
+/es/persona/ines-de-brandeburgo
 /es/persona/ines-de-castro
 /es/persona/ines-de-courtenay
 /es/persona/ines-de-durazzo
@@ -9613,6 +9624,7 @@
 /es/persona/margarita-luisa-de-orleans
 /es/persona/margarita-maria-farnesio
 /es/persona/margarita-paleologo
+/es/persona/margarita-sambiria
 /es/persona/margarita-sanseverino
 /es/persona/margarita-skulesdatter
 /es/persona/margarita-teresa-de-austria
@@ -10246,6 +10258,7 @@
 /es/persona/sofia-de-lituania
 /es/persona/sofia-de-mecklemburgo
 /es/persona/sofia-de-mecklemburgo-gustrow
+/es/persona/sofia-de-minsk
 /es/persona/sofia-de-pomerania
 /es/persona/sofia-de-pomerania-stolp
 /es/persona/sofia-de-sommerschenburg
@@ -10380,6 +10393,7 @@
 /es/persona/vajtang-vi-de-kartli
 /es/persona/valdemar-de-brandeburgo
 /es/persona/valdemar-de-suecia
+/es/persona/valdemar-i-de-dinamarca
 /es/persona/valdemar-ii-de-dinamarca
 /es/persona/valdemar-iii-de-dinamarca
 /es/persona/valdemar-iv-de-dinamarca
