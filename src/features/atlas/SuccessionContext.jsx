@@ -21,7 +21,7 @@ export function CrisisSucesoria({crisis}) {
         <p>{c.fundamento}</p>
         <Lineage personas={c.ascendencia}/>
         <p><strong>Resultado.</strong> {c.resultado}</p>
-        <a className="succession-atlas-link" href={`/es/?atlas=1&persona=${encodeURIComponent(c.persona.id)}`}>Ver en el Atlas →</a>
+        <a className="succession-atlas-link" href={`/es?atlas=1&persona=${encodeURIComponent(c.persona.id)}`}>Ver en el Atlas →</a>
       </article>)}</div>
       <p><strong>Desenlace.</strong> {crisis.desenlace}</p>
       <References fuentes={crisis.fuentes}/>

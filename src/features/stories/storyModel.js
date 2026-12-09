@@ -70,7 +70,7 @@ export function storyChapterPath(story, chapter = null, locale = 'es') {
 }
 export function storyAtlasUrl(story, chapter, locale = story.path?.startsWith('/en/') ? 'en' : 'es') {
   const step = story.pasos?.[chapter - 1];
-  const atlasRoot = locale === 'en' ? '/en/' : '/es/';
+  const atlasRoot = locale === 'en' ? '/en' : '/es';
   if (!step) return `${atlasRoot}?atlas=1`;
   const params = new URLSearchParams({ atlas: '1', vista: 'ambos', anio: String(step.anio), historia: story.id, paso: String(chapter), regreso: storyChapterPath(story, chapter, locale) });
   if (stepMonth(step)) params.set('fecha', stepMonth(step));
@@ -88,5 +88,5 @@ export function safeStoryReturn(search) {
 export function catalogStoryAtlasUrl(story,chapter=1,locale='es') {
  const path=story.path || `/es/historia/${story.slug}`;
  const params=new URLSearchParams({atlas:'1',vista:'ambos',historia:story.id,paso:String(chapter),regreso:`${path}/${locale==='en'?'chapter':'capitulo'}/${chapter}`});
- return `/${locale === 'en' ? 'en' : 'es'}/?${params}`;
+ return `/${locale === 'en' ? 'en' : 'es'}?${params}`;
 }

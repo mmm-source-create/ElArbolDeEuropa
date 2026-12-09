@@ -22,7 +22,7 @@ function EnglishDynastyConnection({branch:r,internal=false}) {
   <span className="dynasty-connection-label">{r.etiqueta} · {r.periodo}</span>
   {internal&&<h3>{r.fundador.nombre}</h3>}<p>{r.texto}</p>
   <div className="public-entity-members">{r.personas.map(p=><a key={p.id} href={p.path}>{p.nombre}{p.path.startsWith('/es/')?' · ES':''}</a>)}</div>
-  <a className="public-entity-action" href={r.arbol?.ids?.length>1?connectionUrl(r.arbol.ids,r.arbol.criterion).replace('/es/','/en/'):`/en/?atlas=1&familia=${encodeURIComponent(r.fundador.id)}`}>View the connection in the tree <ArrowRight size={12}/></a>
+  <a className="public-entity-action" href={r.arbol?.ids?.length>1?connectionUrl(r.arbol.ids,r.arbol.criterion,'en'):`/en?atlas=1&familia=${encodeURIComponent(r.fundador.id)}`}>View the connection in the tree <ArrowRight size={12}/></a>
  </section>;
 }
 export default function EnglishEntity({data:d}){
@@ -41,8 +41,8 @@ export default function EnglishEntity({data:d}){
    <span>{dynasty?`Houses and lineages · ${historySections.length?'History of the house':'People in the Atlas'}`:`${rankLabel(d.clase)} · ${d.naturaleza==='agrupacion'?'Exploration grouping':d.naturaleza==='compuesta'?'Composite entity':'Historical entity'}`}</span><h1>{d.nombre}</h1>{d.resumen?.trim()&&<p>{d.resumen}</p>}
    {d.arms?.blazon&&<p className="dynasty-blazon"><b>{nombreEmblema(escudoDe(d.key),'en')}.</b> {d.arms.blazon}{d.arms.note&&<small> {d.arms.note}</small>}</p>}
    {dynasty&&<div className="dynasty-counts"><span><b>{d.total}</b> {d.total===1?'recorded person':'recorded people'}</span><span><b>{relationCount}</b> {relationCount===1?'branch or connection':'branches and connections'}</span></div>}
-   {dynasty?<a className="public-primary" href={`/en/?atlas=1&dinastia=${encodeURIComponent(d.key)}`}>Explore this house in the Atlas <ArrowRight size={15}/></a>
-    :<div className="territory-actions"><a className="public-primary" href={`/en/?atlas=1&territorio=${encodeURIComponent(d.key)}`}>Open in the Atlas <ArrowRight size={15}/></a><a className="public-secondary" href="#succession">Explore succession <ArrowRight size={15}/></a></div>}
+   {dynasty?<a className="public-primary" href={`/en?atlas=1&dinastia=${encodeURIComponent(d.key)}`}>Explore this house in the Atlas <ArrowRight size={15}/></a>
+    :<div className="territory-actions"><a className="public-primary" href={`/en?atlas=1&territorio=${encodeURIComponent(d.key)}`}>Open in the Atlas <ArrowRight size={15}/></a><a className="public-secondary" href="#succession">Explore succession <ArrowRight size={15}/></a></div>}
   </header>
   {!dynasty&&d.nota&&<p>{d.nota}</p>}
   {!dynasty&&!!d.pertenencias?.length&&<p>{d.pertenencias.map((v,i)=><span key={i}>Part of <EntityLink kind="territorio" name={v.key} label={v.name}/> from {v.desde}. </span>)}</p>}

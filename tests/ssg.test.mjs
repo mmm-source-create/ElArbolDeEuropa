@@ -5,6 +5,7 @@ import {JSDOM} from 'jsdom';
 import {STATIC_SCHEMA,staticRoute,validatePage,initialPageForLocation,readInitialPage,serializePage,parsePage} from '../src/features/public/staticData.js';
 import {entityMeta,publicMeta} from '../src/features/public/publicMeta.js';
 import {routesFromSitemap,assetGraph,assetsForStaticPage,makeStaticDocument} from '../scripts/lib/ssg-utils.mjs';
+import {resolveHostingRoute} from '../cloudflare/routing.js';
 import {auditDocument} from '../scripts/audits/audit-ssg.mjs';
 import {person,dynasty,territory} from './fixtures/static-pages.mjs';
 const shell='<!doctype html><html lang="es"><head><title>Portada</title><meta name="description" content="Inicio"><meta property="og:title" content="Portada"><link rel="canonical" href="https://example.org"><link rel="alternate" href="https://example.org"></head><body><div id="root"></div></body></html>';
@@ -104,4 +105,9 @@ test('Challenge server HTML includes lazy challenge styles without eagerly loadi
  };
  assert.deepEqual(assetsForStaticPage(manifest,'english','/en/challenge'),{css:['public.css','challenge.css','app.css'],js:['english.js']});
  assert.deepEqual(assetsForStaticPage(manifest,'english','/en/people'),{css:['public.css'],js:['english.js']});
+});
+
+test('la variante española de Caterina Sforza redirige a la ficha de Catalina',()=>{
+ const url=new URL('https://www.treeofeurope.eu/es/persona/caterina-sforza');
+ assert.deepEqual(resolveHostingRoute(url),{redirect:'/es/persona/catalina-sforza',status:301});
 });

@@ -231,13 +231,13 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
           ? rutaEntidadLocalizada("es", "dinastia", slugPublico(dinastiaUnica))
           : territorioUnico
             ? rutaEntidadLocalizada("es", "territorio", slugPublico(territorioUnico))
-            : "/es/";
-    let canonicalPath = isEnglish
+            : "/es";
+    const entityCanonicalPath = isEnglish
       ? (seleccion
           ? rutaEntidadLocalizada("en", "persona", slugPersonaPorLocale(seleccion, "en"))
-          : translatedEquivalent(spanishEntityPath, "en") || "/en/")
+          : translatedEquivalent(spanishEntityPath, "en") || "/en")
       : spanishEntityPath;
-    if(atlasScene === "europa")canonicalPath=`/${isEnglish?'en':'es'}/?atlas=1&escena=europa&anio=${anioGlobal ?? 1500}`;
+    const canonicalPath = atlasScene === "europa" ? (isEnglish ? "/en" : "/es") : entityCanonicalPath;
     const canonicalUrl = new URL(canonicalPath, canonicalBase).toString();
 
     document.title = pageTitle;
@@ -253,14 +253,14 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     setMetaContent('meta[name="twitter:description"]', { name: "twitter:description" }, description);
     ensureCanonical(canonicalUrl);
 
-    const esPath = atlasScene === "europa" ? `/es/?atlas=1&escena=europa&anio=${anioGlobal ?? 1500}` : spanishEntityPath;
+    const esPath = atlasScene === "europa" ? "/es" : spanishEntityPath;
     const enPersonSlug = atlasScene !== "europa" && seleccion ? slugPersonaPorLocale(seleccion, "en") : null;
     const alternates = [
       { hreflang: "es", href: new URL(esPath, canonicalBase).toString() },
       { hreflang: "x-default", href: new URL(esPath, canonicalBase).toString() },
     ];
-    if (isEnglish || (!seleccion && !historiaActiva && !dinastiaUnica && !territorioUnico)) {
-      alternates.push({ hreflang: "en", href: new URL(isEnglish?canonicalPath:"/en/", canonicalBase).toString() });
+    if (atlasScene === "europa" || isEnglish || (!seleccion && !historiaActiva && !dinastiaUnica && !territorioUnico)) {
+      alternates.push({ hreflang: "en", href: new URL(isEnglish?canonicalPath:"/en", canonicalBase).toString() });
     } else if (enPersonSlug) {
       alternates.push({ hreflang: "en", href: new URL(rutaEntidadLocalizada("en", "persona", enPersonSlug), canonicalBase).toString() });
     }
