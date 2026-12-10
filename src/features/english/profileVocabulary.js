@@ -73,7 +73,7 @@ export const PROFILE_LABELS = {
  // 7.0.2
  'Gran duque de Berg':'Grand Duke of Berg',
  // 7.14.0
- 'Abadesa / Compositora':'Abbess / Composer','Pintora':'Painter',
+ 'Abadesa / Compositora':'Abbess / Composer','Pintora':'Painter','Humanista / Poeta':'Humanist / Poet',
  // 7.2.0
  'Filósofo / Médico':'Philosopher / Physician',
  // 7.9.1

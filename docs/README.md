@@ -40,6 +40,7 @@ compilar, empieza por el [README del proyecto](../README.md).
 - [7.1.0: «Hoy en la Historia» en la portada](releases/7.1.0.md).
 - [7.7.0: la casa real danesa y sus reinas](releases/7.7.0.md).
 - [7.8.0: los Piast de Gran Polonia, Mazovia y Cuyavia](releases/7.8.0.md).
+- [7.14.0: biografías de referencia de Hildegarda, Carlos V, Fernando I, Juan I de Bohemia, Juan Latino, Sofonisba y Cristina](releases/7.14.0.md).
 - [7.13.0: biografías de referencia de los últimos Staufen, Aragón, Polonia, Hungría y Bohemia](releases/7.13.0.md).
 - [7.12.0: biografías de referencia de Staufen, primeros Habsburgo y Borgoña](releases/7.12.0.md).
 - [7.11.1: biografías extensas de diecisiete Habsburgo](releases/7.11.1.md).

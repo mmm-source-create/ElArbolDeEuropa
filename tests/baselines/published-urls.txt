@@ -2251,6 +2251,7 @@
 /en/person/hernan-cortes
 /en/person/hethum-i-of-armenia
 /en/person/hethum-ii-of-cilician-armenia
+/en/person/hildegard-of-bingen
 /en/person/honora-burke
 /en/person/honorius-iii
 /en/person/honorius-iv
@@ -2762,6 +2763,7 @@
 /en/person/juan-fernandez-de-velasco-y-tovar
 /en/person/juan-i-de-alencon
 /en/person/juan-i-de-braganza
+/en/person/juan-latino
 /en/person/juan-luis-i-de-anhalt-dornburg
 /en/person/juan-luis-vives
 /en/person/juan-sebastian-elcano
@@ -3871,6 +3873,7 @@
 /en/person/sofia-de-mecklenburg
 /en/person/sofia-del-palatinate
 /en/person/sofia-dorothea-de-celle
+/en/person/sofonisba-anguissola
 /en/person/solomon-i-of-imereti
 /en/person/solomon-ii-of-imereti
 /en/person/sophia-amalie-of-brunswick-luneburg
@@ -8864,6 +8867,7 @@
 /es/persona/hernan-cortes
 /es/persona/hetum-i-de-armenia
 /es/persona/hetum-ii-de-armenia-cilicia
+/es/persona/hildegarda-de-bingen
 /es/persona/hipolita-maria-sforza
 /es/persona/honora-burke
 /es/persona/honorio-iii
@@ -9345,6 +9349,7 @@
 /es/persona/juan-jorge-iii-de-sajonia
 /es/persona/juan-jorge-iv-de-sajonia
 /es/persona/juan-jose-de-austria
+/es/persona/juan-latino
 /es/persona/juan-ludovico-de-saluzzo
 /es/persona/juan-luis-de-nassau-hadamar
 /es/persona/juan-luis-i-de-anhalt-dornburg
@@ -10452,6 +10457,7 @@
 /es/persona/sofia-magdalena-de-dinamarca
 /es/persona/sofia-paleologa
 /es/persona/sofia-tarnowska
+/es/persona/sofonisba-anguissola
 /es/persona/soliman-i
 /es/persona/sor-juana-ines-de-la-cruz
 /es/persona/spinetta-malaspina

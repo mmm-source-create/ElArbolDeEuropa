@@ -6,8 +6,8 @@ import {biografiaExtensaPersona} from '../src/content/biografias-extensas.js';
 import {REFERENCIAS_BIOGRAFIAS} from '../src/content/referencias-biografias.js';
 import {COMPLETE_ENGLISH_PROFILES} from '../src/features/english/fullProfiles.js';
 
-const IDS = ['HILDEGARDABINGEN', 'JUAN1B', 'CARLOS5', 'FERN1EMP', 'SOFONISBAANGUISSOLA', 'CRISTINASUE'];
-const HOSTS = new Set(['www.deutsche-biographie.de', 'www.britannica.com', 'fmg.ac', 'www.treccani.it', 'sok.riksarkivet.se']);
+const IDS = ['HILDEGARDABINGEN', 'JUAN1B', 'CARLOS5', 'FERN1EMP', 'JUANLATINO', 'SOFONISBAANGUISSOLA', 'CRISTINASUE'];
+const HOSTS = new Set(['www.deutsche-biographie.de', 'www.britannica.com', 'fmg.ac', 'www.treccani.it', 'sok.riksarkivet.se', 'dialnet.unirioja.es', 'historia-hispanica.rah.es']);
 const byId = new Map(PERSONAS.map(p => [p.id, p]));
 
 test('7.14.0: the third batch of reference biographies, bilingual and long', () => {
@@ -41,13 +41,14 @@ test('7.14.0: every reference comes from an allowed scholarly host', () => {
   }
 });
 
-test('7.14.0: Hildegard and Sofonisba enter the tree with sourced dates', () => {
+test('7.14.0: Hildegard, Juan Latino and Sofonisba enter the tree with sourced dates', () => {
   const h = byId.get('HILDEGARDABINGEN'), s = byId.get('SOFONISBAANGUISSOLA');
   assert.equal(h.nac, 1098); assert.equal(h.muer, 1179);
   assert.equal(h.documentacion.fechas.muer.valor, '1179-09-17');
   assert.equal(s.documentacion.fechas.nac.certeza, 'aproximada');
   assert.equal(s.documentacion.fechas.muer.valor, '1625-11');
-  for (const id of ['HILDEGARDABINGEN', 'SOFONISBAANGUISSOLA']) {
+  assert.deepEqual(byId.get('JUANLATINO').documentacion.fechas.muer, {tipo: 'intervalo', desde: 1594, hasta: 1597, nota: byId.get('JUANLATINO').documentacion.fechas.muer.nota});
+  for (const id of ['HILDEGARDABINGEN', 'JUANLATINO', 'SOFONISBAANGUISSOLA']) {
     const en = COMPLETE_ENGLISH_PROFILES[id];
     assert.equal(en.name, V7140_RECORDS[id].name, id);
     assert.equal(en.role, V7140_RECORDS[id].role, id);
