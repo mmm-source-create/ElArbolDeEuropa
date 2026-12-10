@@ -77,6 +77,8 @@ export const PROFILE_LABELS = {
  'Duquesa de Massa':'Duchess of Massa', 'Duquesa consorte / Regente':'Duchess Consort / Regent',
  // 7.9.2
  'Conde / Virrey':'Count / Viceroy',
+ // 7.11.0
+ 'Arzobispo-elector':'Archbishop-Elector',
  // 7.5.2
  'Martinengo':'Martinengo', 'Príncipe de Asturias':'Prince of Asturias', 'Príncipe / Duque':'Prince / Duke', 'Duque / Gran duque':'Duke / Grand Duke', 'Administrador / Duque':'Administrator / Duke', 'Administrador':'Administrator',
  // 7.3.1
