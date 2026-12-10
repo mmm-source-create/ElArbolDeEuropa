@@ -58,3 +58,6 @@ dist 2/
 public/* 2/
 public/sitemaps/
 .ssg-sample-*/
+
+# Exportación de datos para colaboradores (npm run export:data).
+exports/
