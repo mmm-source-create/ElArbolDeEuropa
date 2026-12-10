@@ -1,0 +1,41 @@
+{
+  "HILDEGARDABINGEN": {
+    "title": "File:Hildegard von Bingen.jpg",
+    "qid": "Q70991",
+    "objectName": "Hildegard von Bingen",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg",
+    "width": 1354,
+    "height": 1980,
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Hildegard_von_Bingen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "artist": "Unknown author Unknown author",
+    "date": ""
+  },
+  "CRISTINASUE": {
+    "title": "File:Jacob Ferdinand Voet - Queen Christina of Sweden.jpg",
+    "qid": null,
+    "objectName": "Queen Christina of Sweden",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Jacob_Ferdinand_Voet_-_Queen_Christina_of_Sweden.jpg",
+    "width": 1920,
+    "height": 2399,
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Jacob_Ferdinand_Voet_-_Queen_Christina_of_Sweden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "artist": "Jacob Ferdinand Voet",
+    "date": "between circa 1670 and circa 1675 date QS:P,+1670-00-00T00:00:00Z/8,P1319,+1670-00-00T00:00:00Z/9,P1326,+1675-00-00T00:00:00Z/9,P1480,Q5727902"
+  },
+  "SOFONISBAANGUISSOLA": {
+    "title": "File:Sofonisba Anguissola, Selvportræt ved staffeliet, 1556, Museum Castle in Łańcut.jpg",
+    "qid": null,
+    "objectName": "at the easel.",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Sofonisba_Anguissola,_Selvportr%C3%A6t_ved_staffeliet,_1556,_Museum_Castle_in_%C5%81a%C5%84cut.jpg",
+    "width": 6100,
+    "height": 7087,
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Sofonisba_Anguissola%2C_Selvportr%C3%A6t_ved_staffeliet%2C_1556%2C_Museum_Castle_in_%C5%81a%C5%84cut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "artist": "Sofonisba Anguissola",
+    "date": "1556 date QS:P571,+1556-00-00T00:00:00Z/9"
+  }
+}
