@@ -12,6 +12,7 @@ import {PERSON_NAMING_POLICY} from '../../src/content/personNamingPolicy.js';
 import {TRANSLATED_STORIES,TRANSLATED_PEOPLE,englishRoute,englishPaths,translatedEquivalent} from '../../src/features/english/routes.js';
 import {V6_STORIES} from '../../src/features/english/v6/index.js';
 import {COMPLETE_ENGLISH_PROFILES} from '../../src/features/english/fullProfiles.js';
+import {HISTORIAS} from '../../src/data/historias.js';
 const ALL_ENGLISH_PEOPLE={...ENGLISH_PEOPLE,...COMPLETE_ENGLISH_PROFILES};
 const people=[];
 for(const p of TRANSLATED_PEOPLE){const source=JSON.parse(await fs.readFile(`public/personas-meta/${p.es}.json`,'utf8')),translation=ALL_ENGLISH_PEOPLE[p.id];if(source.id!==p.id)throw Error(`Traducción enlazada a otra persona: ${p.id}`);const {biografiaExtensa,...shortBase}=source;const base=completeEnglishProfile(source,Object.fromEntries(Object.entries(ALL_ENGLISH_PEOPLE).map(([id,p])=>[id,p.name])))||shortBase;people.push({...base,...translation,aliases:base.aliases,nombre:translation.name,path:`/en/person/${p.en}`,esPath:`/es/persona/${p.es}`,summary:translation.summary,translated:true});}
@@ -32,6 +33,9 @@ for(const s of TRANSLATED_STORIES){
 }
 // Story bibliographies: our Spanish descriptions of each source are translated; works keep their own titles.
 const localSources=list=>(list||[]).map(f=>f&&typeof f==='object'?{...f,...(f.titulo?{titulo:englishSourceTitle(f.titulo)}:{}),...(f.label?{label:englishSourceTitle(f.label)}:{})}:f);
+// 7.9.1: the English stories follow the Spanish order, so both home pages and both story catalogues list them alike.
+const spanishOrder=new Map(HISTORIAS.map((h,i)=>[h.id,i]));
+for(const list of [stories,plannedStories])list.sort((a,b)=>(spanishOrder.get(a.id)??1e9)-(spanishOrder.get(b.id)??1e9));
 for(const story of [...stories,...plannedStories]){story.fuentes=localSources(story.fuentes);if(Array.isArray(story.pasos))story.pasos=story.pasos.map(step=>step&&typeof step==='object'&&step.fuentes?{...step,fuentes:localSources(step.fuentes)}:step);}
 for(const person of people)person.historias=(person.historias||[]).map(h=>{const story=stories.find(s=>s.id===h.id);return story?{...h,path:story.path,titulo:story.title||story.nombre,subtitulo:story.subtitle||story.subtitulo}:h;});
 const entities=await englishEntityPages(people);

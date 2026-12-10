@@ -72,10 +72,9 @@ const storyById = new Map(HISTORIAS.map(story => [story.id, story]));
 home.historiasCarrusel = esStories.filter(s => s.disponible).slice(0, 12).map(s => ({...s, retrato: storyPortrait(storyById.get(s.id))}));
 englishHome.stories = (englishHome.stories || []).slice(0, 12).map(s => ({...s, retrato: storyPortrait(storyById.get(s.id))}));
 
-// Most searched (Search Console, November 2026): shortcuts under the search box.
-const SEARCHED_PEOPLE = ['FED2HOH', 'MATILDLANCBAV', 'ISABELNEVILLE', 'ENRIQ4CAST'];
-home.masBuscados = [...SEARCHED_PEOPLE.filter(id => esById.has(id)).map(id => ({nombre: esById.get(id).nombre, path: `/es/persona/${esById.get(id).slug}`})), {nombre: 'Casa MacCarthy', path: '/es/dinastia/maccarthy'}];
-englishHome.mostSearched = [...SEARCHED_PEOPLE.filter(id => enById.has(id)).map(id => ({nombre: enById.get(id).nombre, path: enById.get(id).path})), {nombre: 'MacCarthy dynasty', path: enDynastyBySlug.get('maccarthy')?.path || '/en/dynasties'}];
+// 7.9.1: the «most searched» shortcuts under the search box were removed.
+delete home.masBuscados;
+delete englishHome.mostSearched;
 
 // Person of the day.
 const firstSection = sections => {

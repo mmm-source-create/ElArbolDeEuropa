@@ -15,9 +15,6 @@
 .home-atlas-copy .home-search-field:focus-within{border-color:var(--eade-wine);box-shadow:0 0 0 3px color-mix(in srgb,var(--eade-wine) 22%,transparent),0 10px 30px color-mix(in srgb,var(--eade-ink) 14%,transparent)}
 .home-atlas-copy .home-search-field input{font-size:16px;color:var(--eade-ink)}
 .home-atlas-copy .home-search form>label{margin-bottom:8px}
-.home-atlas-searched{margin:10px 0 0;font-size:var(--fs-sm, 12px);color:var(--eade-muted);line-height:1.9}
-.home-atlas-searched span{margin-right:4px}
-.home-atlas-searched a{margin-right:12px;color:var(--eade-wine);text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px}
 .home-atlas-copy .public-hero-actions{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:12px;margin-top:24px}
 .home-atlas-copy .public-hero-actions :is(.public-primary,.public-secondary){min-height:50px;padding:0 26px;gap:10px;border-radius:999px;font-size:var(--fs-md, 14px);font-weight:650}
 .home-atlas-copy .public-hero-actions .public-secondary{background:var(--eade-paper-bright);border:1px solid var(--eade-border-strong)}

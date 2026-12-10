@@ -38,7 +38,7 @@ const HOME_COPY = {
   es: {
     eyebrow: 'Genealogía · política · territorio · 1200–1800',
     introduction: 'Mira el mapa de cada época, sigue los parentescos entre las casas que gobernaron y lee la vida de quienes las formaron, de 1200 a 1800.',
-    explore: 'Explorar el atlas', tutorial: 'Tutorial', searched: 'Más buscados',
+    explore: 'Explorar el atlas', tutorial: 'Tutorial',
     rulers: (year, total) => [`Gobernaban en ${year}`, `${total} soberanos`], allRulers: year => `Ver Europa en ${year}`,
     travel: 'Viaja en el tiempo', mapOf: year => `Mapa de Europa en ${year}`,
     statsLabel: 'Resumen del proyecto', stats: ['personas', 'dinastías', 'territorios', 'historias guiadas'],
@@ -50,7 +50,7 @@ const HOME_COPY = {
   en: {
     eyebrow: 'Genealogy · politics · territory · 1200–1800',
     introduction: 'See the map of each era, follow the kinship between the ruling houses and read the lives of the people who made them, from 1200 to 1800.',
-    explore: 'Explore the Atlas', tutorial: 'Tutorial', searched: 'Most searched',
+    explore: 'Explore the Atlas', tutorial: 'Tutorial',
     rulers: (year, total) => [`Ruling in ${year}`, `${total} sovereigns`], allRulers: year => `See Europe in ${year}`,
     travel: 'Travel in time', mapOf: year => `Map of Europe in ${year}`,
     statsLabel: 'The complete Atlas', stats: ['people', 'dynasties', 'territories', 'guided stories'],
@@ -113,7 +113,6 @@ export function HomeContent({ data = HOME_DATA, locale = "es", title, onEnterAtl
   const stats = data?.stats || HOME_DATA.stats || {};
   const rulers = (en ? data?.rulersByYear?.[year] : data?.gobernantesPorAnio?.[year]) || (year === HOME_YEAR ? (en ? data?.rulersOfYear : data?.gobernantesAnio) : null);
   const warm = y => { if (typeof Image === 'function') new Image().src = mapImage(y, document.documentElement.dataset.eadeTheme === 'dark', typeof matchMedia === 'function' && matchMedia('(max-width: 980px)').matches); };
-  const searched = (en ? data?.mostSearched : data?.masBuscados) || [];
   const people = (en ? data?.people : data?.personasDestacadas) || [];
   const dynasties = (en ? data?.dynasties : data?.dinastiasCarrusel) || [];
   const stories = (en ? data?.stories : data?.historiasCarrusel || data?.historiasDestacadas) || [];
@@ -147,7 +146,6 @@ export function HomeContent({ data = HOME_DATA, locale = "es", title, onEnterAtl
             <h1>{title || HOME_TITLES[en ? 'en' : 'es']}</h1>
             <p>{copy.introduction}</p>
             <HomeSearch locale={locale}/>
-            {!!searched.length && <p className="home-atlas-searched"><span>{copy.searched}:</span> {searched.map(item => <a key={item.path} href={item.path}>{item.nombre}</a>)}</p>}
             <div className="public-hero-actions">
               <a className="public-primary" href={`${base}?atlas=1`} onClick={enterAtlas}>{copy.explore} <ArrowRight size={16} /></a>
               <a className="public-secondary" href={`${base}?atlas=1&tutorial=1`}><GraduationCap size={16} /> {copy.tutorial}</a>
