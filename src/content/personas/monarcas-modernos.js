@@ -1,8 +1,5 @@
 // Contenido editorial separado de la base genealógica.
 export const MONARCAS_MODERNOS = Object.freeze({
-  "CARLOS5": {
-    "resumen": "Emperador del Sacro Imperio y, como Carlos I, rey de Castilla y de Aragón. Nacido en Gante en 1500, reunió por una cadena de muertes y matrimonios la herencia borgoñona de los Países Bajos (1506), las coronas hispánicas con sus dominios italianos y americanos (1516) y los territorios de los Habsburgo, y en 1519 fue elegido rey de romanos. Gobernó una monarquía compuesta en la que cada territorio conservó sus leyes. Abdicó entre 1555 y 1556 y murió en Yuste en 1558."
-  },
   "FEL2ESP": {
     "resumen": "Rey de la Monarquía Hispánica en el momento de su máxima proyección europea y atlántica. Durante su reinado se produjeron Lepanto, la unión dinástica con Portugal y la gran rebelión de los Países Bajos."
   },
@@ -59,9 +56,6 @@ export const MONARCAS_MODERNOS = Object.freeze({
   },
   "JUAN3SOBIESKI": {
     "resumen": "Rey de Polonia y destacado comandante militar. Su victoria en el socorro de Viena de 1683 se convirtió en uno de los episodios más célebres de su reinado."
-  },
-  "FERN1EMP": {
-    "resumen": "Hermano de Carlos V y fundador de la rama austríaca de los Habsburgo. Reunió Austria, Bohemia y buena parte de Hungría y sucedió finalmente a su hermano en la dignidad imperial."
   },
   "ENRIQ2FRA": {
     "resumen": "Rey de Francia que continuó la rivalidad con los Habsburgo y persiguió la expansión francesa en Italia. Su muerte accidental en un torneo abrió una etapa de inestabilidad dinástica y religiosa."
@@ -146,9 +140,6 @@ export const MONARCAS_MODERNOS = Object.freeze({
   },
   "CARLOS2ING": {
     "resumen": "Rey Estuardo restaurado en 1660 tras la república de Cromwell. Su corte simbolizó la Restauración, mientras su reinado afrontó tensiones religiosas y una nueva definición de las relaciones con el Parlamento."
-  },
-  "CRISTINASUE": {
-    "resumen": "Reina de Suecia, hija de Gustavo II Adolfo, célebre por su interés intelectual y cultural. Abdicó en 1654, se convirtió al catolicismo y pasó gran parte del resto de su vida en Roma."
   },
   "CARLOS10GUSTAVO": {
     "resumen": "Rey de Suecia y comandante de una etapa de máxima expansión militar sueca. Sus campañas en Polonia y Dinamarca reforzaron temporalmente la hegemonía de Suecia en el Báltico."
