@@ -1,0 +1,74 @@
+{
+  "henry": {
+    "titulo": "Deutsche Biographie · Heinrich V. (ADB 11, 1880)",
+    "url": "https://www.deutsche-biographie.de/gnd124958524.html"
+  },
+  "lux": {
+    "titulo": "Foundation for Medieval Genealogy · MedLands: Luxembourg & Salm",
+    "url": "https://fmg.ac/Projects/MedLands/LUXEMBOURG.htm"
+  },
+  "erm": {
+    "titulo": "Deutsche Biographie · Erminsindis (NDB 4, 1959)",
+    "url": "https://www.deutsche-biographie.de/ppn119268299.html"
+  },
+  "limb": {
+    "titulo": "DBNL · Nieuw Nederlandsch biografisch woordenboek: Walram III van Limburg",
+    "url": "https://www.dbnl.org/tekst/molh003nieu08_01/molh003nieu08_01_1821.php"
+  },
+  "chron": {
+    "titulo": "Commission royale d’Histoire · Chronologie des souverains et princes territoriaux des Pays-Bas",
+    "url": "https://commissionroyalehistoire.be/pdf/L5ChronologieMiddeleeuwen_ModernTijdenNederlanden/p201_TabelV_Pausen_p430_Stadhouders.pdf"
+  },
+  "john": {
+    "titulo": "Deutsche Biographie · Johann von Görlitz (NDB 10, 1974)",
+    "url": "https://www.deutsche-biographie.de/gnd137842619.html"
+  },
+  "elis": {
+    "titulo": "Deutsche Biographie · Elisabeth von Görlitz (NDB 4, 1959)",
+    "url": "https://www.deutsche-biographie.de/sfz52878.html"
+  },
+  "meck": {
+    "titulo": "Foundation for Medieval Genealogy · MedLands: Mecklenburg",
+    "url": "https://fmg.ac/Projects/MedLands/MECKLENBURG.htm"
+  },
+  "fred": {
+    "titulo": "Dansk Biografisk Leksikon · Frederik (prins)",
+    "url": "https://biografiskleksikon.lex.dk/Frederik_-_prins"
+  },
+  "frednow": {
+    "titulo": "Lex · Frederik (arveprins)",
+    "url": "https://lex.dk/Frederik_-_arveprins"
+  },
+  "jul": {
+    "titulo": "Dansk Biografisk Leksikon · Juliane Marie",
+    "url": "https://biografiskleksikon.lex.dk/Juliane_Marie"
+  },
+  "sophie": {
+    "titulo": "Dansk Biografisk Leksikon · Sophie Frederikke",
+    "url": "https://biografiskleksikon.lex.dk/Sophie_Frederikke"
+  },
+  "george": {
+    "titulo": "Deutsche Biographie · Georg Ludwig (ADB 8, 1878)",
+    "url": "https://www.deutsche-biographie.de/136697755.html"
+  },
+  "peter": {
+    "titulo": "Deutsche Biographie · Peter Friedrich Ludwig (NDB 20, 2001; ADB 25)",
+    "url": "https://www.deutsche-biographie.de/sfz74491.html"
+  },
+  "old": {
+    "titulo": "Oldenburgische Landschaft · Großherzogtum: Peter Friedrich Ludwig",
+    "url": "https://www.oldenburgische-landschaft.de/medien/digitales-geschichtsbuch/grossherzogtum/"
+  },
+  "geneal": {
+    "titulo": "J. P. F. Køningsfeldt · Genealogisk-historiske Tabeller over de nordiske Rigers Kongeslægter (1856)",
+    "url": "https://slaegtsbibliotek.dk/2024/945012.pdf"
+  },
+  "eugen": {
+    "titulo": "Deutsche Biographie · Friedrich Eugen (NDB 5, 1961)",
+    "url": "https://www.deutsche-biographie.de/pnd117753416.html"
+  },
+  "friederike": {
+    "titulo": "Deutsche Biographie · Friederike von Württemberg-Mömpelgard",
+    "url": "https://www.deutsche-biographie.de/sfz92945.html"
+  }
+}

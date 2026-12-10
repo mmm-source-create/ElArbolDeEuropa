@@ -24,7 +24,7 @@ test('7.0.6: twenty dated events of 1789–1815, each with its day, calendar and
 });
 
 test('7.0.6: a month lists what the sources date inside it, by day', () => {
-  assert.deepEqual(ids(month('1805-12')), ['key706-austerlitz-1805']);
+  assert.deepEqual(ids(month('1805-12')), ['key706-austerlitz-1805', 'key7100-death-fredheredden']);
   assert.deepEqual(ids(month('1789-07')), ['key643-revolucion-francesa-1789']);
   // Leipzig lasts four days and belongs to October 1813 only.
   const october = month('1813-10');
@@ -47,7 +47,7 @@ test('7.0.6: protagonists of a month are alive at its end and led by its dated e
   const karl = byId('KARLFRIEDRICHBADEN');
   assert(vidaEnDia(karl, end('1811-05'), 1811));
   assert.equal(vidaEnDia(karl, end('1811-07'), 1811), null);
-  const items = month('1805-12').map(item => ({...item, reason: {es: 'Austerlitz', en: 'Austerlitz'}}));
+  const items = month('1805-12').filter(item => item.evento?.id === 'key706-austerlitz-1805').map(item => ({...item, reason: {es: 'Austerlitz', en: 'Austerlitz'}}));
   const people = protagonistsAt(PERSONAS, 1805, [], [], end('1805-12'), items);
   assert.deepEqual(people.slice(0, 3).map(e => e.person.id).sort(), ['ALEXANDER1RUS', 'FRAN2HRE', 'NAPOLEON1']);
   assert.deepEqual(people[0].reasons[0], {es: 'Austerlitz', en: 'Austerlitz'});
