@@ -1,0 +1,1067 @@
+[
+  {
+    "id": "key7100-birth-ermesindalux",
+    "seleccion": "7.10.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Ermesinda de Luxemburgo",
+      "en": "Birth of Ermesinde of Luxembourg"
+    },
+    "personas": [
+      "ERMESINDALUX"
+    ],
+    "inicio": {
+      "valor": "1186-07",
+      "calendario": "juliano",
+      "precision": "mes",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Erminsindis (NDB 4, 1959)",
+        "url": "https://www.deutsche-biographie.de/ppn119268299.html",
+        "locator": "NDB, encabezamiento: nacida en julio de 1186.",
+        "locatorEn": "NDB, heading: born in July 1186."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ERMESINDALUX"
+    },
+    "notas": {
+      "es": "Fecha civil conservada según la fuente citada.",
+      "en": "Civil date retained as given in the cited source."
+    }
+  },
+  {
+    "id": "key7100-death-ermesindalux",
+    "seleccion": "7.10.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Ermesinda de Luxemburgo",
+      "en": "Death of Ermesinde of Luxembourg"
+    },
+    "personas": [
+      "ERMESINDALUX"
+    ],
+    "inicio": {
+      "valor": "1247-02-13",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "discutida",
+      "alternativas": [
+        {
+          "valor": "1247-02-12",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "discutida"
+        },
+        {
+          "valor": "1247-02-17",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "discutida"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Erminsindis (NDB 4, 1959)",
+        "url": "https://www.deutsche-biographie.de/ppn119268299.html",
+        "locator": "NDB, encabezamiento: 13 de febrero de 1247; MedLands propone el 12.",
+        "locatorEn": "NDB, heading: 13 February 1247; MedLands gives the 12th."
+      },
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Luxembourg & Salm",
+        "url": "https://fmg.ac/Projects/MedLands/LUXEMBOURG.htm",
+        "locator": "Capítulo 2: Ermensende de Namur, nacida en julio de 1186 y fallecida el 12 de febrero de 1247.",
+        "locatorEn": "Chapter 2: Ermensende de Namur, born July 1186 and died 12 February 1247."
+      },
+      {
+        "title": "Commission royale d’Histoire · Chronologie: Luxembourg, p. 380",
+        "url": "https://commissionroyalehistoire.be/pdf/L5ChronologieMiddeleeuwen_ModernTijdenNederlanden/p201_TabelV_Pausen_p430_Stadhouders.pdf#page=178",
+        "locator": "Tabla de Luxemburgo: matrimonio de Enrique V y Margarita el 4 de junio de 1240; muerte de Margarita el 23 de noviembre de 1275; Ermesinda fallece el 13 (o quizá el 17) de febrero de 1247.",
+        "locatorEn": "Luxembourg table: Henry V and Margaret marry on 4 June 1240; Margaret dies on 23 November 1275; Ermesinde dies on 13 (or possibly 17) February 1247."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ERMESINDALUX"
+    },
+    "notas": {
+      "es": "La NDB da el 13 de febrero de 1247; MedLands, el 12; la cronología de los Países Bajos conserva también el 17 como posibilidad.",
+      "en": "NDB gives 13 February 1247; MedLands, the 12th; the chronology of the Low Countries also retains the 17th as a possibility."
+    }
+  },
+  {
+    "id": "key7100-death-waleran3limb",
+    "seleccion": "7.10.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Waleran III de Limburgo",
+      "en": "Death of Waleran III of Limburg"
+    },
+    "personas": [
+      "WALERAN3LIMB"
+    ],
+    "inicio": {
+      "valor": "1226",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "discutida",
+      "intervaloIncertidumbre": {
+        "desde": {
+          "valor": "1226-06-10",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "discutida"
+        },
+        "hasta": {
+          "valor": "1226-07-02",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "discutida"
+        }
+      }
+    },
+    "fuentes": [
+      {
+        "title": "Commission royale d’Histoire · Chronologie des souverains et princes territoriaux des Pays-Bas",
+        "url": "https://commissionroyalehistoire.be/pdf/L5ChronologieMiddeleeuwen_ModernTijdenNederlanden/p201_TabelV_Pausen_p430_Stadhouders.pdf",
+        "locator": "Tabla de Limburgo, p. 374: muerte entre el 10 de junio y el 2 de julio de 1226.",
+        "locatorEn": "Limburg table, p. 374: death between 10 June and 2 July 1226."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "WALERAN3LIMB"
+    },
+    "notas": {
+      "es": "La cronología conserva como límites el 10 de junio y el 2 de julio de 1226; no se determina un día único.",
+      "en": "The chronology retains 10 June and 2 July 1226 as bounds; no single day is established."
+    }
+  },
+  {
+    "id": "key7100-birth-enriq5lux",
+    "seleccion": "7.10.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Enrique V de Luxemburgo",
+      "en": "Birth of Henry V of Luxembourg"
+    },
+    "personas": [
+      "ENRIQ5LUX"
+    ],
+    "inicio": {
+      "valor": "1217",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "aproximada",
+      "intervaloIncertidumbre": {
+        "desde": {
+          "valor": "1216",
+          "calendario": "juliano",
+          "precision": "ano",
+          "certeza": "aproximada"
+        },
+        "hasta": {
+          "valor": "1217",
+          "calendario": "juliano",
+          "precision": "ano",
+          "certeza": "aproximada"
+        }
+      }
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Heinrich V. (ADB 11, 1880)",
+        "url": "https://www.deutsche-biographie.de/gnd124958524.html",
+        "locator": "ADB, comienzo: nacido hacia 1217; MedLands ofrece 1216/1217.",
+        "locatorEn": "ADB, opening: born around 1217; MedLands gives 1216/1217."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ5LUX"
+    },
+    "notas": {
+      "es": "Nacimiento hacia 1216–1217; no consta día ni mes.",
+      "en": "Born around 1216–1217; no day or month is established."
+    }
+  },
+  {
+    "id": "key7100-death-enriq5lux",
+    "seleccion": "7.10.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Enrique V de Luxemburgo",
+      "en": "Death of Henry V of Luxembourg"
+    },
+    "personas": [
+      "ENRIQ5LUX"
+    ],
+    "inicio": {
+      "valor": "1281-12-24",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "discutida",
+      "alternativas": [
+        {
+          "valor": "1281-12-02",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "discutida"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Luxembourg & Salm",
+        "url": "https://fmg.ac/Projects/MedLands/LUXEMBOURG.htm",
+        "locator": "Capítulo 3, encabezamiento: muerto en Maguncia el 24 de diciembre de 1281; ADB ofrece el 2.",
+        "locatorEn": "Chapter 3, heading: died at Mainz on 24 December 1281; ADB gives the 2nd."
+      },
+      {
+        "title": "Deutsche Biographie · Heinrich V. (ADB 11, 1880)",
+        "url": "https://www.deutsche-biographie.de/gnd124958524.html",
+        "locator": "Final de la biografía: muerte el 2 de diciembre de 1281, alternativa al 24 de diciembre de MedLands.",
+        "locatorEn": "End of biography: death on 2 December 1281, an alternative to MedLands’ 24 December."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ENRIQ5LUX"
+    },
+    "notas": {
+      "es": "MedLands fecha la muerte el 24 de diciembre de 1281; ADB da el 2. Ambas lecturas quedan registradas.",
+      "en": "MedLands dates his death to 24 December 1281; ADB gives the 2nd. Both readings are recorded."
+    }
+  },
+  {
+    "id": "key7100-death-margaritabarlux",
+    "seleccion": "7.10.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Margarita de Bar",
+      "en": "Death of Margaret of Bar"
+    },
+    "personas": [
+      "MARGARITABARLUX"
+    ],
+    "inicio": {
+      "valor": "1273-11-23",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "discutida",
+      "alternativas": [
+        {
+          "valor": "1275-11-23",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "discutida"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Luxembourg & Salm",
+        "url": "https://fmg.ac/Projects/MedLands/LUXEMBOURG.htm",
+        "locator": "Capítulo 3: Margarita de Bar, fallecida el 23 de noviembre de 1273, enterrada en Clairefontaine. La tradición alternativa da 1275.",
+        "locatorEn": "Chapter 3: Margaret of Bar, died 23 November 1273, buried at Clairefontaine. An alternative tradition gives 1275."
+      },
+      {
+        "title": "Commission royale d’Histoire · Chronologie: Luxembourg, p. 380",
+        "url": "https://commissionroyalehistoire.be/pdf/L5ChronologieMiddeleeuwen_ModernTijdenNederlanden/p201_TabelV_Pausen_p430_Stadhouders.pdf#page=178",
+        "locator": "Tabla de Luxemburgo: matrimonio de Enrique V y Margarita el 4 de junio de 1240; muerte de Margarita el 23 de noviembre de 1275; Ermesinda fallece el 13 (o quizá el 17) de febrero de 1247.",
+        "locatorEn": "Luxembourg table: Henry V and Margaret marry on 4 June 1240; Margaret dies on 23 November 1275; Ermesinde dies on 13 (or possibly 17) February 1247."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MARGARITABARLUX"
+    },
+    "notas": {
+      "es": "MedLands da el 23 de noviembre de 1273; la cronología de la Commission royale d’Histoire da el mismo día de 1275.",
+      "en": "MedLands gives 23 November 1273; the Commission royale d’Histoire chronology gives the same day in 1275."
+    }
+  },
+  {
+    "id": "key7100-birth-juangorlitz",
+    "seleccion": "7.10.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Juan de Görlitz",
+      "en": "Birth of John of Görlitz"
+    },
+    "personas": [
+      "JUANGORLITZ"
+    ],
+    "inicio": {
+      "valor": "1370-06-22",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Johann von Görlitz (NDB 10, 1974)",
+        "url": "https://www.deutsche-biographie.de/gnd137842619.html",
+        "locator": "Encabezamiento de la biografía. Nacimiento: 1370-06-22.",
+        "locatorEn": "Biography heading. Birth: 1370-06-22."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JUANGORLITZ"
+    },
+    "notas": {
+      "es": "Fecha civil conservada según la fuente citada.",
+      "en": "Civil date retained as given in the cited source."
+    }
+  },
+  {
+    "id": "key7100-death-juangorlitz",
+    "seleccion": "7.10.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Juan de Görlitz",
+      "en": "Death of John of Görlitz"
+    },
+    "personas": [
+      "JUANGORLITZ"
+    ],
+    "inicio": {
+      "valor": "1396-03-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Johann von Görlitz (NDB 10, 1974)",
+        "url": "https://www.deutsche-biographie.de/gnd137842619.html",
+        "locator": "Encabezamiento de la biografía. Fallecimiento: 1396-03-01.",
+        "locatorEn": "Biography heading. Death: 1396-03-01."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JUANGORLITZ"
+    },
+    "notas": {
+      "es": "Fecha civil conservada según la fuente citada.",
+      "en": "Civil date retained as given in the cited source."
+    }
+  },
+  {
+    "id": "key7100-birth-julianamariabrun",
+    "seleccion": "7.10.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Juliana María de Brunswick-Wolfenbüttel",
+      "en": "Birth of Juliana Maria of Brunswick-Wolfenbüttel"
+    },
+    "personas": [
+      "JULIANAMARIABRUN"
+    ],
+    "inicio": {
+      "valor": "1729-09-04",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Dansk Biografisk Leksikon · Juliane Marie",
+        "url": "https://biografiskleksikon.lex.dk/Juliane_Marie",
+        "locator": "Encabezamiento de la biografía. Nacimiento: 1729-09-04.",
+        "locatorEn": "Biography heading. Birth: 1729-09-04."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JULIANAMARIABRUN"
+    },
+    "notas": {
+      "es": "Fecha civil conservada según la fuente citada.",
+      "en": "Civil date retained as given in the cited source."
+    }
+  },
+  {
+    "id": "key7100-death-julianamariabrun",
+    "seleccion": "7.10.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Juliana María de Brunswick-Wolfenbüttel",
+      "en": "Death of Juliana Maria of Brunswick-Wolfenbüttel"
+    },
+    "personas": [
+      "JULIANAMARIABRUN"
+    ],
+    "inicio": {
+      "valor": "1796-10-10",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Dansk Biografisk Leksikon · Juliane Marie",
+        "url": "https://biografiskleksikon.lex.dk/Juliane_Marie",
+        "locator": "Encabezamiento de la biografía. Fallecimiento: 1796-10-10.",
+        "locatorEn": "Biography heading. Death: 1796-10-10."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JULIANAMARIABRUN"
+    },
+    "notas": {
+      "es": "Fecha civil conservada según la fuente citada.",
+      "en": "Civil date retained as given in the cited source."
+    }
+  },
+  {
+    "id": "key7100-birth-fredheredden",
+    "seleccion": "7.10.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Federico de Dinamarca",
+      "en": "Birth of Frederick of Denmark"
+    },
+    "personas": [
+      "FREDHEREDDEN"
+    ],
+    "inicio": {
+      "valor": "1753-10-11",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Dansk Biografisk Leksikon · Frederik (prins)",
+        "url": "https://biografiskleksikon.lex.dk/Frederik_-_prins",
+        "locator": "Encabezamiento de la biografía. Nacimiento: 1753-10-11.",
+        "locatorEn": "Biography heading. Birth: 1753-10-11."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FREDHEREDDEN"
+    },
+    "notas": {
+      "es": "Fecha civil conservada según la fuente citada.",
+      "en": "Civil date retained as given in the cited source."
+    }
+  },
+  {
+    "id": "key7100-death-fredheredden",
+    "seleccion": "7.10.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Federico de Dinamarca",
+      "en": "Death of Frederick of Denmark"
+    },
+    "personas": [
+      "FREDHEREDDEN"
+    ],
+    "inicio": {
+      "valor": "1805-12-07",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Dansk Biografisk Leksikon · Frederik (prins)",
+        "url": "https://biografiskleksikon.lex.dk/Frederik_-_prins",
+        "locator": "Encabezamiento de la biografía. Fallecimiento: 1805-12-07.",
+        "locatorEn": "Biography heading. Death: 1805-12-07."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FREDHEREDDEN"
+    },
+    "notas": {
+      "es": "Fecha civil conservada según la fuente citada.",
+      "en": "Civil date retained as given in the cited source."
+    }
+  },
+  {
+    "id": "key7100-birth-sofiafredmeck",
+    "seleccion": "7.10.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Sofía Federica de Mecklemburgo-Schwerin",
+      "en": "Birth of Sophia Frederica of Mecklenburg-Schwerin"
+    },
+    "personas": [
+      "SOFIAFREDMECK"
+    ],
+    "inicio": {
+      "valor": "1758-08-24",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Dansk Biografisk Leksikon · Sophie Frederikke",
+        "url": "https://biografiskleksikon.lex.dk/Sophie_Frederikke",
+        "locator": "Encabezamiento de la biografía. Nacimiento: 1758-08-24.",
+        "locatorEn": "Biography heading. Birth: 1758-08-24."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "SOFIAFREDMECK"
+    },
+    "notas": {
+      "es": "Fecha civil conservada según la fuente citada.",
+      "en": "Civil date retained as given in the cited source."
+    }
+  },
+  {
+    "id": "key7100-death-sofiafredmeck",
+    "seleccion": "7.10.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Sofía Federica de Mecklemburgo-Schwerin",
+      "en": "Death of Sophia Frederica of Mecklenburg-Schwerin"
+    },
+    "personas": [
+      "SOFIAFREDMECK"
+    ],
+    "inicio": {
+      "valor": "1794-11-29",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Dansk Biografisk Leksikon · Sophie Frederikke",
+        "url": "https://biografiskleksikon.lex.dk/Sophie_Frederikke",
+        "locator": "Encabezamiento de la biografía. Fallecimiento: 1794-11-29.",
+        "locatorEn": "Biography heading. Death: 1794-11-29."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "SOFIAFREDMECK"
+    },
+    "notas": {
+      "es": "Fecha civil conservada según la fuente citada.",
+      "en": "Civil date retained as given in the cited source."
+    }
+  },
+  {
+    "id": "key7100-birth-georgludwighg",
+    "seleccion": "7.10.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Jorge Luis de Holstein-Gottorp",
+      "en": "Birth of George Louis of Holstein-Gottorp"
+    },
+    "personas": [
+      "GEORGLUDWIGHG"
+    ],
+    "inicio": {
+      "valor": "1719-03-16",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Georg Ludwig (ADB 8, 1878)",
+        "url": "https://www.deutsche-biographie.de/136697755.html",
+        "locator": "Encabezamiento de la biografía. Nacimiento: 1719-03-16.",
+        "locatorEn": "Biography heading. Birth: 1719-03-16."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GEORGLUDWIGHG"
+    },
+    "notas": {
+      "es": "Fecha civil conservada según la fuente citada.",
+      "en": "Civil date retained as given in the cited source."
+    }
+  },
+  {
+    "id": "key7100-death-georgludwighg",
+    "seleccion": "7.10.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Jorge Luis de Holstein-Gottorp",
+      "en": "Death of George Louis of Holstein-Gottorp"
+    },
+    "personas": [
+      "GEORGLUDWIGHG"
+    ],
+    "inicio": {
+      "valor": "1763-09-07",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Georg Ludwig (ADB 8, 1878)",
+        "url": "https://www.deutsche-biographie.de/136697755.html",
+        "locator": "Encabezamiento de la biografía. Fallecimiento: 1763-09-07.",
+        "locatorEn": "Biography heading. Death: 1763-09-07."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GEORGLUDWIGHG"
+    },
+    "notas": {
+      "es": "Fecha civil conservada según la fuente citada.",
+      "en": "Civil date retained as given in the cited source."
+    }
+  },
+  {
+    "id": "key7100-birth-sofiacharbeck",
+    "seleccion": "7.10.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Sofía Carlota de Holstein-Sonderburg-Beck",
+      "en": "Birth of Sophia Charlotte of Holstein-Sonderburg-Beck"
+    },
+    "personas": [
+      "SOFIACHARBECK"
+    ],
+    "inicio": {
+      "valor": "1722-12-31",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "J. P. F. Køningsfeldt · Genealogisk-historiske Tabeller over de nordiske Rigers Kongeslægter (1856)",
+        "url": "https://slaegtsbibliotek.dk/2024/945012.pdf",
+        "locator": "Entrada 51 de la tabla de Holstein-Gottorp. Nacimiento: 1722-12-31.",
+        "locatorEn": "Entry 51 of the Holstein-Gottorp table. Birth: 1722-12-31."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "SOFIACHARBECK"
+    },
+    "notas": {
+      "es": "Fecha civil conservada según la fuente citada.",
+      "en": "Civil date retained as given in the cited source."
+    }
+  },
+  {
+    "id": "key7100-death-sofiacharbeck",
+    "seleccion": "7.10.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Sofía Carlota de Holstein-Sonderburg-Beck",
+      "en": "Death of Sophia Charlotte of Holstein-Sonderburg-Beck"
+    },
+    "personas": [
+      "SOFIACHARBECK"
+    ],
+    "inicio": {
+      "valor": "1763-08-07",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "J. P. F. Køningsfeldt · Genealogisk-historiske Tabeller over de nordiske Rigers Kongeslægter (1856)",
+        "url": "https://slaegtsbibliotek.dk/2024/945012.pdf",
+        "locator": "Entrada 51 de la tabla de Holstein-Gottorp. Fallecimiento: 1763-08-07.",
+        "locatorEn": "Entry 51 of the Holstein-Gottorp table. Death: 1763-08-07."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "SOFIACHARBECK"
+    },
+    "notas": {
+      "es": "Fecha civil conservada según la fuente citada.",
+      "en": "Civil date retained as given in the cited source."
+    }
+  },
+  {
+    "id": "key7100-birth-friederikewurttold",
+    "seleccion": "7.10.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Federica de Württemberg",
+      "en": "Birth of Frederica of Württemberg"
+    },
+    "personas": [
+      "FRIEDERIKEWURTTOLD"
+    ],
+    "inicio": {
+      "valor": "1765-07-27",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "J. P. F. Køningsfeldt · Genealogisk-historiske Tabeller over de nordiske Rigers Kongeslægter (1856)",
+        "url": "https://slaegtsbibliotek.dk/2024/945012.pdf",
+        "locator": "Entrada 52 de la tabla de Holstein-Gottorp. Nacimiento: 1765-07-27.",
+        "locatorEn": "Entry 52 of the Holstein-Gottorp table. Birth: 1765-07-27."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRIEDERIKEWURTTOLD"
+    },
+    "notas": {
+      "es": "Fecha civil conservada según la fuente citada.",
+      "en": "Civil date retained as given in the cited source."
+    }
+  },
+  {
+    "id": "key7100-death-friederikewurttold",
+    "seleccion": "7.10.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Federica de Württemberg",
+      "en": "Death of Frederica of Württemberg"
+    },
+    "personas": [
+      "FRIEDERIKEWURTTOLD"
+    ],
+    "inicio": {
+      "valor": "1785-11-24",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "J. P. F. Køningsfeldt · Genealogisk-historiske Tabeller over de nordiske Rigers Kongeslægter (1856)",
+        "url": "https://slaegtsbibliotek.dk/2024/945012.pdf",
+        "locator": "Entrada 52 de la tabla de Holstein-Gottorp. Fallecimiento: 1785-11-24.",
+        "locatorEn": "Entry 52 of the Holstein-Gottorp table. Death: 1785-11-24."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRIEDERIKEWURTTOLD"
+    },
+    "notas": {
+      "es": "Fecha civil conservada según la fuente citada.",
+      "en": "Civil date retained as given in the cited source."
+    }
+  },
+  {
+    "id": "key7100-marriage-ermesindalux",
+    "seleccion": "7.10.0",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Ermesinda de Luxemburgo y Waleran III de Limburgo",
+      "en": "Marriage of Ermesinde of Luxembourg and Waleran III of Limburg"
+    },
+    "personas": [
+      "ERMESINDALUX",
+      "WALERAN3LIMB"
+    ],
+    "inicio": {
+      "valor": "1214-05-18",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Erminsindis (NDB 4, 1959)",
+        "url": "https://www.deutsche-biographie.de/ppn119268299.html",
+        "locator": "NDB, Genealogie: segundo matrimonio el 18 de mayo de 1214.",
+        "locatorEn": "NDB, Genealogie: second marriage on 18 May 1214."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ERMESINDALUX"
+    }
+  },
+  {
+    "id": "key7100-marriage-juangorlitz",
+    "seleccion": "7.10.0",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Juan de Görlitz y Ricardis de Mecklemburgo",
+      "en": "Marriage of John of Görlitz and Richardis of Mecklenburg"
+    },
+    "personas": [
+      "JUANGORLITZ",
+      "RICARDISMECKGORL"
+    ],
+    "inicio": {
+      "valor": "1388-02-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Johann von Görlitz (NDB 10, 1974)",
+        "url": "https://www.deutsche-biographie.de/gnd137842619.html",
+        "locator": "NDB, Genealogie: matrimonio el 10 de febrero de 1388.",
+        "locatorEn": "NDB, Genealogie: marriage on 10 February 1388."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JUANGORLITZ"
+    }
+  },
+  {
+    "id": "key7100-marriage-julianamariabrun",
+    "seleccion": "7.10.0",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Juliana María de Brunswick-Wolfenbüttel y Federico V de Dinamarca",
+      "en": "Marriage of Juliana Maria of Brunswick-Wolfenbüttel and Frederick V of Denmark"
+    },
+    "personas": [
+      "JULIANAMARIABRUN",
+      "FRED5DEN"
+    ],
+    "inicio": {
+      "valor": "1752-07-08",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Dansk Biografisk Leksikon · Juliane Marie",
+        "url": "https://biografiskleksikon.lex.dk/Juliane_Marie",
+        "locator": "Familie: boda el 8 de julio de 1752.",
+        "locatorEn": "Familie: wedding on 8 July 1752."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JULIANAMARIABRUN"
+    }
+  },
+  {
+    "id": "key7100-marriage-fredheredden",
+    "seleccion": "7.10.0",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Federico de Dinamarca y Sofía Federica de Mecklemburgo-Schwerin",
+      "en": "Marriage of Frederick of Denmark and Sophia Frederica of Mecklenburg-Schwerin"
+    },
+    "personas": [
+      "FREDHEREDDEN",
+      "SOFIAFREDMECK"
+    ],
+    "inicio": {
+      "valor": "1774-10-21",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Dansk Biografisk Leksikon · Frederik (prins)",
+        "url": "https://biografiskleksikon.lex.dk/Frederik_-_prins",
+        "locator": "Familie: boda el 21 de octubre de 1774.",
+        "locatorEn": "Familie: wedding on 21 October 1774."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FREDHEREDDEN"
+    }
+  },
+  {
+    "id": "key7100-marriage-georgludwighg",
+    "seleccion": "7.10.0",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Jorge Luis de Holstein-Gottorp y Sofía Carlota de Holstein-Sonderburg-Beck",
+      "en": "Marriage of George Louis of Holstein-Gottorp and Sophia Charlotte of Holstein-Sonderburg-Beck"
+    },
+    "personas": [
+      "GEORGLUDWIGHG",
+      "SOFIACHARBECK"
+    ],
+    "inicio": {
+      "valor": "1750-01-01",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "J. P. F. Køningsfeldt · Genealogisk-historiske Tabeller over de nordiske Rigers Kongeslægter (1856)",
+        "url": "https://slaegtsbibliotek.dk/2024/945012.pdf",
+        "locator": "Tabla de Holstein-Gottorp, entrada 51: boda el 1 de enero de 1750.",
+        "locatorEn": "Holstein-Gottorp table, entry 51: wedding on 1 January 1750."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GEORGLUDWIGHG"
+    }
+  },
+  {
+    "id": "key7100-marriage-peterfrlold",
+    "seleccion": "7.10.0",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Pedro Federico Luis de Oldemburgo y Federica de Württemberg",
+      "en": "Marriage of Elizabeth of Görlitz and Frederica of Württemberg"
+    },
+    "personas": [
+      "PETERFRLOLD",
+      "FRIEDERIKEWURTTOLD"
+    ],
+    "inicio": {
+      "valor": "1781-07-26",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "discutida",
+      "alternativas": [
+        {
+          "valor": "1781-06-26",
+          "calendario": "gregoriano",
+          "precision": "dia",
+          "certeza": "discutida"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Peter Friedrich Ludwig (NDB 20, 2001; ADB 25)",
+        "url": "https://www.deutsche-biographie.de/sfz74491.html",
+        "locator": "ADB: boda el 26 de julio de 1781; Køningsfeldt, entrada 52, da el 26 de junio.",
+        "locatorEn": "ADB: wedding on 26 July 1781; Køningsfeldt, entry 52, gives 26 June."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PETERFRLOLD"
+    }
+  },
+  {
+    "id": "key7100-marriage-isabelgorlitz",
+    "seleccion": "7.10.0",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Isabel de Görlitz y Antonio de Borgoña",
+      "en": "Marriage of Elizabeth of Görlitz and Anthony of Brabant"
+    },
+    "personas": [
+      "ISABELGORLITZ",
+      "ANTONBRAB"
+    ],
+    "inicio": {
+      "valor": "1409-07-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "discutida",
+      "alternativas": [
+        {
+          "valor": "1409-07-16",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "discutida"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Elisabeth von Görlitz (NDB 4, 1959)",
+        "url": "https://www.deutsche-biographie.de/sfz52878.html",
+        "locator": "NDB, Genealogie: primer matrimonio el 1 de julio de 1409.",
+        "locatorEn": "NDB, Genealogie: first marriage on 1 July 1409."
+      },
+      {
+        "title": "Commission royale d’Histoire · Chronologie: Brabant, p. 359",
+        "url": "https://commissionroyalehistoire.be/pdf/L5ChronologieMiddeleeuwen_ModernTijdenNederlanden/p201_TabelV_Pausen_p430_Stadhouders.pdf#page=157",
+        "locator": "Tabla de Brabante, Antonio de Borgoña: matrimonio con Isabel de Görlitz el 16 de julio de 1409, frente al 1 de julio en la NDB.",
+        "locatorEn": "Brabant table, Anthony of Burgundy: marriage to Elizabeth of Görlitz on 16 July 1409, against 1 July in NDB."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ISABELGORLITZ"
+    },
+    "notas": {
+      "es": "La NDB fecha la boda el 1 de julio de 1409; la cronología de la Commission royale d’Histoire da el 16 de julio. Se conservan ambas fechas en calendario juliano.",
+      "en": "NDB dates the wedding to 1 July 1409; the Commission royale d’Histoire chronology gives 16 July. Both dates are retained in the Julian calendar."
+    }
+  },
+  {
+    "id": "key7100-birth-peterfrlold",
+    "seleccion": "7.10.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Pedro Federico Luis de Oldemburgo",
+      "en": "Birth of Peter Frederick Louis of Oldenburg"
+    },
+    "personas": [
+      "PETERFRLOLD"
+    ],
+    "inicio": {
+      "valor": "1755-01-17",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Peter Friedrich Ludwig (NDB 20, 2001)",
+        "url": "https://www.deutsche-biographie.de/sfz74491.html#ndbcontent",
+        "locator": "Encabezamiento de NDB: nacido el 17 de enero de 1755 en Riesenburg; fallecido el 21 de mayo de 1829 en Wiesbaden.",
+        "locatorEn": "NDB heading: born 17 January 1755 at Riesenburg; died 21 May 1829 at Wiesbaden."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PETERFRLOLD"
+    }
+  },
+  {
+    "id": "key7100-death-peterfrlold",
+    "seleccion": "7.10.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Pedro Federico Luis de Oldemburgo",
+      "en": "Death of Peter Frederick Louis of Oldenburg"
+    },
+    "personas": [
+      "PETERFRLOLD"
+    ],
+    "inicio": {
+      "valor": "1829-05-21",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Deutsche Biographie · Peter Friedrich Ludwig (NDB 20, 2001)",
+        "url": "https://www.deutsche-biographie.de/sfz74491.html#ndbcontent",
+        "locator": "Encabezamiento de NDB: nacido el 17 de enero de 1755 en Riesenburg; fallecido el 21 de mayo de 1829 en Wiesbaden.",
+        "locatorEn": "NDB heading: born 17 January 1755 at Riesenburg; died 21 May 1829 at Wiesbaden."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PETERFRLOLD"
+    }
+  }
+]
