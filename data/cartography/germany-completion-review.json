@@ -17383,7 +17383,7 @@
       "mapThrough": 1671
     },
     "Sajonia-Hildburghausen": {
-      "clase": "gobierno",
+      "clase": "ducado",
       "naturaleza": "entidad",
       "componentes": [],
       "nota": "Porción de Ernesto en la partición de Gotha.",
@@ -17427,7 +17427,7 @@
       "mapThrough": 1659
     },
     "Sajonia-Meiningen": {
-      "clase": "gobierno",
+      "clase": "ducado",
       "naturaleza": "entidad",
       "componentes": [],
       "nota": "Nuevo ducado ernestino.",

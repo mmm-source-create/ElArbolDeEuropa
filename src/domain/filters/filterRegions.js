@@ -100,6 +100,8 @@ export const TERRITORY_REGION={
  'Podolia':6,'Polonia-Lituania':6,'Rusia':6,'Reino de Galicia y Lodomeria':6,
  'Balcanes':7,'Bizancio y Oriente latino':7,'Atenas':7,'Ducado de Neopatria':7,'Condado de Salona':7,'Condado palatino de Cefalonia y Zacinto':7,'Despotado de Ioannina':7,'Despotado de Serres':7,'Donji Kraji':7,'Epiro de los Tocco':7,'Hum':7,'Norte de Serbia habsbúrgico':7,'Oltenia habsbúrgica':7,'Señorío de Dejanović':7,
  'Egipto':8,'Siria':8,'Georgia y Cáucaso':8,
+ // 7.9.1
+ 'Palatinado-Zweibrücken':3,
  // 6.3.11: the newly represented Italian lordships and Lorraine’s duchies.
  'Bar':1,'Lorena':1,
  'República de Pisa':4,'Siena':4,'Florencia':4,'Bolonia':4,'Padua':4,'Vicenza':4,'Patriarcado de Aquileia':4,'Gorizia':4,'Guastalla':4,'Marquesado de Massa':4,'Massa y Carrara':4,'Piombino':4,'Mirandola':4,'Camerino':4,'Faenza':4,'Rávena':4,'República Corsa':4,'Marquesado de Finale':4,'Marquesado de Fosdinovo':4,'Bardi y Compiano':4,'Malta':4,'Judicado de Gallura':4,

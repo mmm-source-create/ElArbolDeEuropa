@@ -13,6 +13,7 @@ import {V760_RECORDS} from './v760/index.js';
 import {V770_RECORDS} from './v770/index.js';
 import {V780_RECORDS} from './v780/index.js';
 import {V790_RECORDS} from './v790/index.js';
+import {V791_RECORDS} from './v791/index.js';
 import {V646_RECORDS} from './v646/index.js';
 import {V645_RECORDS} from './v645/index.js';
 import {V642_RECORDS} from './v642/people.js';
@@ -79,9 +80,9 @@ const ownRecords = {
   },
 };
 
-const records={...ownRecords,...GOVERNOR_RECORDS,...V608_RECORDS,...V615_RECORDS,...V612_RECORDS,...V613_RECORDS,...V622_RECORDS,...V636_RECORDS,...V637_RECORDS,...V6311_RECORDS,...V641_RECORDS,...V642_RECORDS,...V645_RECORDS,...V646_RECORDS,...V651_RECORDS,...V652_RECORDS,...V653_RECORDS,...V654_RECORDS,...V655_RECORDS,...V690_RECORDS,...V702_RECORDS,...V703_RECORDS,...V720_RECORDS,...V731_RECORDS,...V752_RECORDS,...V760_RECORDS,...V770_RECORDS,...V780_RECORDS,...V790_RECORDS};
+const records={...ownRecords,...GOVERNOR_RECORDS,...V608_RECORDS,...V615_RECORDS,...V612_RECORDS,...V613_RECORDS,...V622_RECORDS,...V636_RECORDS,...V637_RECORDS,...V6311_RECORDS,...V641_RECORDS,...V642_RECORDS,...V645_RECORDS,...V646_RECORDS,...V651_RECORDS,...V652_RECORDS,...V653_RECORDS,...V654_RECORDS,...V655_RECORDS,...V690_RECORDS,...V702_RECORDS,...V703_RECORDS,...V720_RECORDS,...V731_RECORDS,...V752_RECORDS,...V760_RECORDS,...V770_RECORDS,...V780_RECORDS,...V790_RECORDS,...V791_RECORDS};
 // People whose full biography arrives after their English page: they keep its name.
-export const V612_IDS=[...new Set([...Object.keys(V612_RECORDS),...Object.keys(V613_RECORDS),...Object.keys(V622_RECORDS),...Object.keys(V636_RECORDS),...Object.keys(V637_RECORDS),...Object.keys(V6311_RECORDS),...Object.keys(V641_RECORDS),...Object.keys(V642_RECORDS),...Object.keys(V645_RECORDS),...Object.keys(V646_RECORDS),...Object.keys(V651_RECORDS),...Object.keys(V652_RECORDS),...Object.keys(V653_RECORDS),...Object.keys(V654_RECORDS),...Object.keys(V655_RECORDS),...Object.keys(V690_RECORDS),...Object.keys(V702_RECORDS),...Object.keys(V703_RECORDS),...Object.keys(V720_RECORDS),...Object.keys(V731_RECORDS),...Object.keys(V752_RECORDS),...Object.keys(V760_RECORDS),...Object.keys(V770_RECORDS),...Object.keys(V780_RECORDS),...Object.keys(V790_RECORDS)])];
+export const V612_IDS=[...new Set([...Object.keys(V612_RECORDS),...Object.keys(V613_RECORDS),...Object.keys(V622_RECORDS),...Object.keys(V636_RECORDS),...Object.keys(V637_RECORDS),...Object.keys(V6311_RECORDS),...Object.keys(V641_RECORDS),...Object.keys(V642_RECORDS),...Object.keys(V645_RECORDS),...Object.keys(V646_RECORDS),...Object.keys(V651_RECORDS),...Object.keys(V652_RECORDS),...Object.keys(V653_RECORDS),...Object.keys(V654_RECORDS),...Object.keys(V655_RECORDS),...Object.keys(V690_RECORDS),...Object.keys(V702_RECORDS),...Object.keys(V703_RECORDS),...Object.keys(V720_RECORDS),...Object.keys(V731_RECORDS),...Object.keys(V752_RECORDS),...Object.keys(V760_RECORDS),...Object.keys(V770_RECORDS),...Object.keys(V780_RECORDS),...Object.keys(V790_RECORDS),...Object.keys(V791_RECORDS)])];
 export const V613_IDS=Object.keys(V613_RECORDS);
 
 export const V607_BIOGRAPHIES=Object.fromEntries(Object.entries(records).map(([id,r])=>[id,r.parts.map(([titulo,,texto])=>({titulo,texto}))]));
