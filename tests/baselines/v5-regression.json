@@ -9112,7 +9112,7 @@
     "pages": {
       "/en/": "beda01a5fea28721f327f504a6c5d91b11a8ef43bdfb46bc8384f41bd9160273",
       "/en/about": "a6feb841322d3f48e6ff95aacfab54250a9c7de8e7acb9e0a48ec19be2c05697",
-      "/en/acknowledgements": "3d4196281ce40c9b334a1b9e9b74f9f975cd378209fa0bcb22e5339f9712458c",
+      "/en/acknowledgements": "c2db3866d7fc8261a9ed064e720aa34b3723eaf3fa883781b1f454187cd02f47",
       "/en/challenge": "4d1c6bfb7f9464c9ed75b7b89709c270cc935e03e138c137ca40e29d966b058a",
       "/en/dynasties": "fe1f45a12fd243967e239879094dda3491c68d217de09fe4eb80a1c850510309",
       "/en/dynasty/acciaiuoli": "b943cd89f25bb887aafab6e83814b5327ebb3e4c8fbb0d0b9ce09e557b76eea5",
@@ -32254,6 +32254,6 @@
     ],
     "tree": "fb6a4d5ad64419fe7a0b114bf88b9e5fe3a8083c391a5899d9ebcfbb38c0fac3"
   },
-  "reason": "7.14.0: siete biografías de referencia, tres fichas nuevas y tres retratos",
+  "reason": "7.14.1: Silesia dividida en los mapas de 1801–1815 y agradecimientos breves",
   "schema": 1
 }

@@ -124,7 +124,12 @@ export function napoleonicBase(data) {
     }
     for (const transfer of NAPOLEONIC_TRANSFERS) for (const id of [...(transfer.select.ids || []), ...(transfer.except || [])])
       if (!cells.has(id)) throw new Error(`1801–1815 transfer ${transfer.id}: cell ${id} is not on the 1800 map`);
-    baseCache.set(data, {cells, states, ...buildOwnership(cells), years: new Map()});
+    // 7.14.0: a territory divided between two 1800 states (Silesia, Prussian and Austrian)
+    // follows a transferred cell only if the cell itself belonged to it in 1800.
+    const holders = new Map();
+    for (const [id, state] of states) for (const name of state.territories) holders.set(name, (holders.get(name) || 0) + 1);
+    const shared = new Set([...holders].filter(([, count]) => count > 1).map(([name]) => name));
+    baseCache.set(data, {cells, states, shared, ...buildOwnership(cells), years: new Map()});
   }
   return baseCache.get(data);
 }
@@ -212,7 +217,7 @@ export function napoleonicMosaicOnDay(data, day) {
 
 // Cells of a government's territory in a year of 1801–1815: the polities that
 // name the territory and, without a transfer, the 1800 cells of that territory.
-export function napoleonicCellsForTerritory(data, territory, year, day = null) {
+export function napoleonicCellsForTerritory(data, territory, year, day = null, personId = null) {
   const base = napoleonicBase(data);
   if (!base || !isNapoleonicYear(year) || !territory) return [];
   const on = Number.isInteger(day) && civilYear(day) === year ? day : yearEnd(year);
@@ -223,13 +228,35 @@ export function napoleonicCellsForTerritory(data, territory, year, day = null) {
     for (const [id, cell] of base.cells) {
       const owner = base.ownerOnDay(id, on);
       // 7.0.1: a 1800 cell without territories is governed as the state of its label.
-      const names = owner ? territoriesOf(base, owner.polity)
+      const names = owner ? territoriesOf(base, owner.polity).filter(name => !base.shared.has(name) || cell.territories.has(name))
         : cell.territories.size ? [...cell.territories] : labelTerritories(base, cell.label);
-      for (const name of new Set(names)) add(name, id);
+      const state = owner ? owner.polity : stateWithLabel(base, cell.label);
+      for (const name of new Set(names)) {
+        add(name, id);
+        if (base.shared.has(name) && state) add(`${name}@${state}`, id);
+      }
     }
     base.years.set(key, index);
   }
-  return [...(base.years.get(key).get(territory) || [])];
+  const index = base.years.get(key);
+  // 7.14.0: a ruler of a divided territory (the Habsburg or the Prussian part of Silesia)
+  // governs only the cells of the state he rules through his other titles.
+  if (base.shared.has(territory) && personId) {
+    const others = new Set(gobiernosActivos(personId, year).filter(name => name !== territory));
+    const states = [...base.states].filter(([, state]) => state.territories.some(name => others.has(name))).map(([id]) => id);
+    if (states.length) return [...new Set(states.flatMap(id => index.get(`${territory}@${id}`) || []))];
+  }
+  return [...(index.get(territory) || [])];
+}
+
+function stateWithLabel(base, label) {
+  for (const [id, state] of base.states) if (state.label === label) return id;
+  return null;
+}
+
+function gobiernosActivos(personId, year) {
+  const person = PERSONAS.find(p => p.id === personId);
+  return (person?.gobiernos || []).filter(g => g.desde <= year && year <= g.hasta).map(g => g.territorio);
 }
 
 function labelTerritories(base, label) {

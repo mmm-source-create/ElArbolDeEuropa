@@ -81,10 +81,10 @@ const INFO_PAGES = {
       { title: "Correcciones y aportaciones", paragraphs: [
         "El Árbol de Europa está preparado para acreditar a quienes detecten errores, aporten documentación o ayuden a mejorar la base. Las correcciones documentadas forman parte esencial del crecimiento del proyecto."
       ]},
-      { title: "Lectores que han mejorado el atlas", paragraphs: [
-        "DecoGambit (Reddit) señaló que Pomerania Ulterior, con Kolberg, Köslin y Stolp, quedaba fuera del marco del Sacro Imperio. Corregido en la versión 7.6.1.",
-        "Lars, especialista en la historia de Westfalia en la Plena y Baja Edad Media, envió recomendaciones y fuentes sobre Frisia, Ravensberg, el obispado de Münster y la guerra de Sucesión de Limburgo."
-      ], links: [["DecoGambit en Reddit", "https://www.reddit.com/user/DecoGambit/"]]},
+      { title: "Lectores que han mejorado el atlas", people: [
+        ["DecoGambit", "Pomerania Ulterior, fuera del Sacro Imperio (corregido en la 7.6.1)."],
+        ["Lars", "Fuentes sobre Frisia, Ravensberg, el obispado de Münster y la guerra de Sucesión de Limburgo."]
+      ]},
       { title: "Cartografía", paragraphs: [
         "La representación territorial utiliza como base cartográfica material de MapChart, adaptado para el proyecto bajo sus condiciones de atribución."
       ], links: [["MapChart", "https://www.mapchart.net/"]]},
@@ -114,6 +114,7 @@ export function InfoPage({ tipo }) {
             <section className="public-info-card" key={section.title} id={section.id}>
               <h2>{section.title}</h2>
               {(section.paragraphs || []).map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+              {!!section.people?.length && <div className="public-ack-people">{section.people.map(([name, contribution]) => <details key={name}><summary>{name}</summary><p>{contribution}</p></details>)}</div>}
               {!!section.links?.length && <div className="public-info-links">{section.links.map(([label, href]) => <a key={href} href={href} target="_blank" rel="noreferrer">{label} <ExternalLink size={11} /></a>)}</div>}
             </section>
           ))}

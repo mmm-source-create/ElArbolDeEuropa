@@ -70,7 +70,7 @@ export const ENGLISH_LICENCES = [
 ];
 export const ENGLISH_ACKNOWLEDGEMENTS = [
  ['Corrections and contributions','The Tree of Europe is prepared to credit people who identify errors, provide documentation or help improve the database. Documented corrections are an essential part of the project’s growth.'],
- {title:'Readers who have improved the atlas',paragraphs:['DecoGambit (Reddit) pointed out that Farther Pomerania, with Kolberg, Köslin and Stolp, lay outside the frame of the Holy Roman Empire. Corrected in release 7.6.1.','Lars, a specialist in the history of Westphalia in the High and Late Middle Ages, sent recommendations and sources on Frisia, Ravensberg, the bishopric of Münster and the War of the Limburg Succession.'],links:[['DecoGambit on Reddit','https://www.reddit.com/user/DecoGambit/']]},
+ {title:'Readers who have improved the atlas',people:[['DecoGambit','Farther Pomerania not in the HRE (fixed in 7.6.1).'],['Lars','Sources on Frisia, Ravensberg, the bishopric of Münster and the War of the Limburg Succession.']]},
  {title:'Cartography',paragraphs:['The territorial representation uses MapChart material as its cartographic base, adapted for this project under its attribution terms.'],links:[['MapChart','https://www.mapchart.net/']]},
  {title:'Heraldry',paragraphs:['Thanks to Heraldicon, the tool Manuel Muriel Cagigal has used to create and contribute original coats of arms. The authorship and terms of use of each drawing appear in its credits.'],links:[['Heraldicon','https://heraldicon.org/']]},
 ];

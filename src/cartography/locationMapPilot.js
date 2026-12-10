@@ -321,7 +321,7 @@ export function reviewedAuthorityConditions(data, territory, year, personId = nu
 // 7.0.0: `day` (a civil day of the year) gives the cells of 1801–1815 on that day.
 export function mapLocationsForGovernment(data, government, year, personId = null, legacyIds = [], day = null) {
   if (!data || !government?.territorio || !Number.isInteger(year)) return [];
-  if (isNapoleonicYear(year)) return napoleonicCellsForTerritory(data, government.territorio, year, day);
+  if (isNapoleonicYear(year)) return napoleonicCellsForTerritory(data, government.territorio, year, day, personId);
   if(government.territorio==='Austria'&&government.ambito?.includes('Austria Interior'))
     return [...new Set([...pilotLocationsFor(data,'Austria Interior',year,personId),
       ...(year>=1619?pilotLocationsFor(data,'Austria',year,personId):[])])];
