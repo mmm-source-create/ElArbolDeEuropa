@@ -18,6 +18,7 @@ import {RELEASE_760_REVIEWS} from './release760Reviews.js';
 import {RELEASE_770_REVIEWS} from './release770Reviews.js';
 import {RELEASE_780_REVIEWS} from './release780Reviews.js';
 import {RELEASE_7100_REVIEWS} from './release7100Reviews.js';
+import {RELEASE_7110_REVIEWS} from './release7110Reviews.js';
 import {RELEASE_790_REVIEWS} from './release790Reviews.js';
 import {RELEASE_791_REVIEWS} from './release791Reviews.js';
 import {RELEASE_792_REVIEWS} from './release792Reviews.js';
@@ -503,5 +504,7 @@ export const CLAIM_REVIEWS = Object.freeze(currentPersonReviews636(withGovernmen
   ...RELEASE_654_REVIEWS,
   ...RELEASE_655_REVIEWS,
   ...RELEASE_690_REVIEWS,
+  // 7.11.0: Habsburg marriages and inheritances (Neue Deutsche Biographie). Last, so it settles earlier pending notes.
+  ...RELEASE_7110_REVIEWS,
 }))))))))))));
 
