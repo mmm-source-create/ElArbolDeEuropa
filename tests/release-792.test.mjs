@@ -26,3 +26,21 @@ test('7.9.2: new people have bilingual biographies and every reviewed claim is d
     assert.equal(claim.certainty, 'documented', key);
   }
 });
+
+test('7.9.2: John of Berry and thirteen Bourbons have a public-domain portrait with Spanish and English credits', async () => {
+  const fs = await import('node:fs');
+  const {PORTRAITS_792} = await import('../src/data/imagenesPersonas792.js');
+  const {PORTRAITS_792_EN} = await import('../src/features/english/portraits792.js');
+  const {IMAGENES_PERSONAS} = await import('../src/data/imagenesPersonas.js');
+  const credits = JSON.parse(fs.readFileSync(new URL('../scripts/assets/sources/portraits-792.json', import.meta.url), 'utf8'));
+  assert.equal(Object.keys(PORTRAITS_792).length, 14);
+  assert.ok(PORTRAITS_792.JUAN1BERRY);
+  for (const [id, p] of Object.entries(PORTRAITS_792)) {
+    assert.equal(IMAGENES_PERSONAS[id], p, id);
+    assert(fs.existsSync(new URL(`../public${p.archivo}`, import.meta.url)), id);
+    assert.equal(credits[id].licence, 'Public domain', id);
+    assert.equal(p.fuenteUrl, credits[id].descriptionUrl, id);
+    const en = PORTRAITS_792_EN[id];
+    assert(en.tipo && en.obra && en.autor && en.fecha && en.alt, id);
+  }
+});
