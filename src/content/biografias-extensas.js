@@ -105,21 +105,6 @@ const BIOGRAFIAS_EXTENSAS = Object.freeze({
     {titulo: 'La crisis de 1640', texto: 'La guerra de los Treinta Años y la ruptura con Francia en 1635 agotaron la hacienda. En 1640 se sublevaron Cataluña y Portugal; Portugal recuperó su independencia con la casa de Braganza. Olivares cayó en 1643. Por la paz de Westfalia (1648) reconoció la independencia de las Provincias Unidas, y por la de los Pirineos (1659) cedió el Rosellón a Francia.'},
     {titulo: 'Mecenas', texto: 'Fue un gran coleccionista y protector de Velázquez, pintor de cámara durante casi cuarenta años, y de la comedia de su tiempo. Murió en Madrid en 1665 y le sucedió su hijo Carlos II.'},
   ],
-  FED2HOH: [
-    {titulo: 'Un niño en Sicilia', texto: 'Hijo del emperador Enrique VI y de Constanza de Sicilia, nació en Iesi en 1194. Huérfano muy pronto, creció en Palermo bajo la tutela del papa Inocencio III. En 1212 viajó a Alemania para disputar la corona a Otón IV.'},
-    {titulo: 'Emperador y rey de Jerusalén', texto: 'Coronado emperador en Roma en 1220, gobernó sobre todo desde Sicilia, donde promulgó las Constituciones de Melfi (1231) y fundó la universidad de Nápoles. Excomulgado, dirigió una cruzada que obtuvo Jerusalén por negociación con el sultán al-Kamil en 1229.'},
-    {titulo: 'Conflicto con el papado', texto: 'Su enfrentamiento con los papas y con las ciudades lombardas dominó su reinado. El concilio de Lyon lo depuso en 1245. Murió en Castel Fiorentino en 1250, y la caída de los Hohenstaufen llegó con sus descendientes. Sus contemporáneos lo llamaron stupor mundi.'},
-  ],
-  CAR1BORG: [
-    {titulo: 'El heredero de Felipe el Bueno', texto: 'Hijo de Felipe III de Borgoña e Isabel de Portugal, nació en Dijon en 1433. Conde de Charolais, se enfrentó a Luis XI en la Liga del Bien Público (1465) y sucedió a su padre en 1467.'},
-    {titulo: 'El sueño de una corona', texto: 'Quiso unir sus dominios de Borgoña y los Países Bajos en un reino entre Francia y el Imperio. Negoció con el emperador Federico III en Tréveris (1473) sin obtener la corona. Ocupó Lorena y Güeldres, pero sus campañas contra los suizos terminaron en derrotas en Grandson y Morat (1476).'},
-    {titulo: 'Nancy y la herencia', texto: 'Murió en la batalla de Nancy en enero de 1477. Luis XI ocupó el ducado de Borgoña, mientras su hija María conservó los Países Bajos y se casó con Maximiliano de Habsburgo. Así comenzó la presencia de los Habsburgo en los Países Bajos.'},
-  ],
-  FEL3BORG: [
-    {titulo: 'Venganza y alianza inglesa', texto: 'Hijo de Juan sin Miedo, nació en Dijon en 1396. Tras el asesinato de su padre en Montereau (1419) se alió con Inglaterra en la guerra de los Cien Años y reconoció el tratado de Troyes. En 1435 se reconcilió con Carlos VII de Francia en la paz de Arras.'},
-    {titulo: 'Constructor de un estado', texto: 'Reunió por herencia, compra y conquista Namur, Brabante, Limburgo, Henao, Holanda, Zelanda y Luxemburgo, entre otros. Fundó la orden del Toisón de Oro en 1430 con motivo de su boda con Isabel de Portugal.'},
-    {titulo: 'Esplendor de corte', texto: 'Su corte, entre Bruselas, Brujas, Lille y Dijon, fue un modelo de ceremonial y mecenazgo. Protegió a pintores como Jan van Eyck. Murió en Brujas en 1467.'},
-  ],
   FRAN1FRA: [
     {titulo: 'Marignano', texto: 'Hijo de Carlos de Angulema y de Luisa de Saboya, nació en Cognac en 1494 y sucedió a su primo y suegro Luis XII en 1515. Ese mismo año venció a los suizos en Marignano y conquistó Milán.'},
     {titulo: 'Rival de Carlos V', texto: 'Perdió la elección imperial de 1519 frente a Carlos V, y desde entonces ambos se enfrentaron en Italia. Fue capturado en Pavía (1525) y liberado tras el tratado de Madrid. Buscó la alianza con el sultán Solimán, algo escandaloso para muchos contemporáneos.'},

@@ -167,9 +167,6 @@ export const FRONTERAS_V272 = Object.freeze({
   "MIHAIBRAVE": {
     "biografia": "Se alió con los Habsburgo contra los otomanos y derrotó a Andrés Báthory en 1599. Durante unos meses gobernó Valaquia, Transilvania y Moldavia, con cargos y legitimidades diferentes. La unión personal fue breve y no creó un estado nacional moderno."
   },
-  "CARLOS1ANJ": {
-    "biografia": "La victoria sobre Manfredo le dio el reino de Sicilia, que comprendía la isla y el sur de Italia. Las Vísperas de 1282 rompieron ese dominio: Carlos mantuvo el continente y combatió a la monarquía aragonesa de la isla. Su ambición oriental enlazó la política napolitana con Bizancio y el Imperio latino."
-  },
   "BEATCONST": {
     "biografia": "Hija de Manfredo y esposa de Pedro III, conservó la conexión dinástica entre los Hohenstaufen y la nueva monarquía insular. Las Vísperas hicieron políticamente decisiva esa herencia. Sus hijos Jaime y Federico muestran que Aragón y Sicilia podían compartir familia sin mantener el mismo soberano."
   },

@@ -43,7 +43,6 @@ export const MINIBIOGRAFIAS_V518 = Object.freeze({
   "ENRIQ7HOH": {"resumen": "Hijo de Federico II, elegido rey de romanos en 1220 y gobernante en Alemania en nombre de su padre. Se rebeló contra él en 1234, fue depuesto y murió preso en 1242."},
   "ROD3HAB": {"resumen": "Hijo del rey Alberto I de Habsburgo. En 1306 fue elegido rey de Bohemia tras la extinción de los Premislidas, pero murió en campaña al año siguiente."},
   "GUILLERMO1BAV": {"resumen": "Duque de Baviera-Straubing y conde de Henao, Holanda y Zelanda por herencia de su madre. Su enfermedad mental obligó a que su hermano Alberto gobernara como regente desde 1358."},
-  "CONRADINOHOH": {"resumen": "Último Hohenstaufen, nieto de Federico II. A los dieciséis años intentó recuperar Sicilia frente a Carlos de Anjou; vencido en Tagliacozzo (1268), fue decapitado en Nápoles."},
   "VICTOREMANUEL1SAB": {"resumen": "Rey de Cerdeña desde 1802. Recuperó Piamonte y Saboya en 1814 y obtuvo Génova en el Congreso de Viena; abdicó en 1821 tras la revolución liberal piamontesa."},
   "CARLOSFELIXSAB": {"resumen": "Rey de Cerdeña entre 1821 y 1831, hermano de Víctor Manuel I. Restableció un gobierno absolutista tras la revolución de 1821 y fue el último de la línea principal de los Saboya."},
   "CARLOSALBERTOSAB": {"resumen": "Rey de Cerdeña desde 1831, de la rama Saboya-Carignano. Concedió el Estatuto de 1848 y declaró la guerra a Austria; vencido en Novara (1849), abdicó en Víctor Manuel II."},

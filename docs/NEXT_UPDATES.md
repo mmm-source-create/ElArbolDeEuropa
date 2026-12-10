@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[7.12.0](releases/7.12.0.md) estrena las biografías de referencia: diez vidas largas y con fuente de Staufen, primeros Habsburgo, Anjou y duques de Borgoña. Siguiente: otra tanda de figuras capitales poco cubiertas (Luis I de Hungría, Casimiro III, Pedro III de Aragón, Matías Corvino, Felipe de Suabia, Conrado IV, Manfredo, Jorge de Poděbrady).
+
 [7.11.1](releases/7.11.1.md) da biografía extensa, con la *Neue Deutsche Biographie*, a diecisiete Habsburgo: de Alberto I a Francisco II, con Felipe el Hermoso, Margarita de Austria y María de Hungría. Siguiente: retratos de las fichas nuevas de la 7.11.0.
 
 [7.11.0](releases/7.11.0.md) amplía la casa de Habsburgo: 26 fichas nuevas, 23 corregidas y 218 afirmaciones con pasaje de la *Neue Deutsche Biographie* (matrimonios de la «felix Austria» y las líneas del Tirol y Estiria). Siguiente: biografías extensas de los Habsburgo principales y retratos, camino de la historia «Tu felix Austria».
@@ -69,6 +71,8 @@
 [6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy.
 
 [6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
+
+Release 7.12.0 starts the reference biographies: ten long, sourced lives of the Staufen, the early Habsburgs, Charles of Anjou and the dukes of Burgundy. Next: another batch of major but little-covered figures.
 
 Release 7.11.1 gives seventeen Habsburgs, from Albert I to Francis II, extended biographies based on the *Neue Deutsche Biographie*, including Philip the Handsome, Margaret of Austria and Mary of Hungary. Next: portraits for the new 7.11.0 profiles.
 
