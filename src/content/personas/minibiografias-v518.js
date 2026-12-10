@@ -1,7 +1,6 @@
 // V5.18 · Resúmenes para gobernantes con mandatos registrados que aún no
 // tenían texto editorial. Contenido separado de la base genealógica.
 export const MINIBIOGRAFIAS_V518 = Object.freeze({
-  "FRAN2HRE": {"resumen": "Último emperador del Sacro Imperio y primer emperador de Austria desde 1804. Combatió a la Francia revolucionaria y napoleónica, disolvió el Imperio en 1806 y casó a su hija María Luisa con Napoleón."},
   "LUIS1ESP": {"resumen": "Hijo mayor de Felipe V, reinó apenas unos meses de 1724 tras la abdicación de su padre. Murió de viruela a los diecisiete años y Felipe V volvió al trono."},
   "FERN6ESP": {"resumen": "Rey de España entre 1746 y 1759, hijo de Felipe V y María Luisa de Saboya. Mantuvo una política de neutralidad y reformas con ministros como Ensenada y Carvajal; murió sin descendencia."},
   "CARLOS4ESP": {"resumen": "Rey de España entre 1788 y 1808, hijo de Carlos III. Su gobierno, dominado por Godoy, vivió la guerra con la Francia revolucionaria y Trafalgar; abdicó en Aranjuez en favor de Fernando VII; las posteriores renuncias de Bayona cedieron sus derechos a Napoleón."},

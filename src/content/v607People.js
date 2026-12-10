@@ -14,6 +14,7 @@ import {V770_RECORDS} from './v770/index.js';
 import {V780_RECORDS} from './v780/index.js';
 import {V7100_RECORDS} from './v7100/index.js';
 import {V7110_RECORDS} from './v7110/index.js';
+import {V7111_RECORDS} from './v7111/index.js';
 import {V7120_RECORDS} from './v7120/index.js';
 import {V790_RECORDS} from './v790/index.js';
 import {V791_RECORDS} from './v791/index.js';
@@ -84,9 +85,9 @@ const ownRecords = {
   },
 };
 
-const records={...ownRecords,...GOVERNOR_RECORDS,...V608_RECORDS,...V615_RECORDS,...V612_RECORDS,...V613_RECORDS,...V622_RECORDS,...V636_RECORDS,...V637_RECORDS,...V6311_RECORDS,...V641_RECORDS,...V642_RECORDS,...V645_RECORDS,...V646_RECORDS,...V651_RECORDS,...V652_RECORDS,...V653_RECORDS,...V654_RECORDS,...V655_RECORDS,...V690_RECORDS,...V702_RECORDS,...V703_RECORDS,...V720_RECORDS,...V731_RECORDS,...V752_RECORDS,...V760_RECORDS,...V770_RECORDS,...V780_RECORDS,...V790_RECORDS,...V7100_RECORDS,...V791_RECORDS,...V792_RECORDS,...V7110_RECORDS,...V7120_RECORDS};
+const records={...ownRecords,...GOVERNOR_RECORDS,...V608_RECORDS,...V615_RECORDS,...V612_RECORDS,...V613_RECORDS,...V622_RECORDS,...V636_RECORDS,...V637_RECORDS,...V6311_RECORDS,...V641_RECORDS,...V642_RECORDS,...V645_RECORDS,...V646_RECORDS,...V651_RECORDS,...V652_RECORDS,...V653_RECORDS,...V654_RECORDS,...V655_RECORDS,...V690_RECORDS,...V702_RECORDS,...V703_RECORDS,...V720_RECORDS,...V731_RECORDS,...V752_RECORDS,...V760_RECORDS,...V770_RECORDS,...V780_RECORDS,...V790_RECORDS,...V7100_RECORDS,...V791_RECORDS,...V792_RECORDS,...V7110_RECORDS,...V7111_RECORDS,...V7120_RECORDS};
 // People whose full biography arrives after their English page: they keep its name.
-export const V612_IDS=[...new Set([...Object.keys(V612_RECORDS),...Object.keys(V613_RECORDS),...Object.keys(V622_RECORDS),...Object.keys(V636_RECORDS),...Object.keys(V637_RECORDS),...Object.keys(V6311_RECORDS),...Object.keys(V641_RECORDS),...Object.keys(V642_RECORDS),...Object.keys(V645_RECORDS),...Object.keys(V646_RECORDS),...Object.keys(V651_RECORDS),...Object.keys(V652_RECORDS),...Object.keys(V653_RECORDS),...Object.keys(V654_RECORDS),...Object.keys(V655_RECORDS),...Object.keys(V690_RECORDS),...Object.keys(V702_RECORDS),...Object.keys(V703_RECORDS),...Object.keys(V720_RECORDS),...Object.keys(V731_RECORDS),...Object.keys(V752_RECORDS),...Object.keys(V760_RECORDS),...Object.keys(V770_RECORDS),...Object.keys(V780_RECORDS),...Object.keys(V790_RECORDS),...Object.keys(V7100_RECORDS),...Object.keys(V791_RECORDS),...Object.keys(V792_RECORDS),...Object.keys(V7110_RECORDS),...Object.keys(V7120_RECORDS)])];
+export const V612_IDS=[...new Set([...Object.keys(V612_RECORDS),...Object.keys(V613_RECORDS),...Object.keys(V622_RECORDS),...Object.keys(V636_RECORDS),...Object.keys(V637_RECORDS),...Object.keys(V6311_RECORDS),...Object.keys(V641_RECORDS),...Object.keys(V642_RECORDS),...Object.keys(V645_RECORDS),...Object.keys(V646_RECORDS),...Object.keys(V651_RECORDS),...Object.keys(V652_RECORDS),...Object.keys(V653_RECORDS),...Object.keys(V654_RECORDS),...Object.keys(V655_RECORDS),...Object.keys(V690_RECORDS),...Object.keys(V702_RECORDS),...Object.keys(V703_RECORDS),...Object.keys(V720_RECORDS),...Object.keys(V731_RECORDS),...Object.keys(V752_RECORDS),...Object.keys(V760_RECORDS),...Object.keys(V770_RECORDS),...Object.keys(V780_RECORDS),...Object.keys(V790_RECORDS),...Object.keys(V7100_RECORDS),...Object.keys(V791_RECORDS),...Object.keys(V792_RECORDS),...Object.keys(V7110_RECORDS),...Object.keys(V7111_RECORDS),...Object.keys(V7120_RECORDS)])];
 export const V613_IDS=Object.keys(V613_RECORDS);
 
 export const V607_BIOGRAPHIES=Object.fromEntries(Object.entries(records).map(([id,r])=>[id,r.parts.map(([titulo,,texto])=>({titulo,texto}))]));
@@ -95,7 +96,7 @@ export const V607_PERSON_CONTENT=Object.fromEntries(Object.entries(records).map(
 // a record left without references falls back on the person’s authority record.
 const EXTRA_REFERENCES={HELENAAUST:[{titulo:'Deutsche Nationalbibliothek · Ficha de autoridad GND · Helene, Österreich, Erzherzogin',url:'https://d-nb.info/gnd/129416339'}]};
 export const V607_REFERENCES=Object.fromEntries(Object.entries(records).map(([id,r])=>{const refs=reliableReferences(r.refs,EXTRA_REFERENCES[id]);return [id,refs.length>1?refs:reliableReferences(refs,authorityReferences(id))];}));
-export const V607_PROFILES=Object.fromEntries(Object.entries(records).map(([id,r])=>[id,{name:r.name,role:r.role,summary:r.summary,nickname:'',aliases:r.aliases,sections:r.parts.map(([,title,,text])=>[title,text])}]));
+export const V607_PROFILES=Object.fromEntries(Object.entries(records).map(([id,r])=>[id,{name:r.name,role:r.role,summary:r.summary,nickname:r.nickname||'',aliases:r.aliases,sections:r.parts.map(([,title,,text])=>[title,text])}]));
 V607_PROFILES.EDUVIGESTESCHEN.governmentNotes={
  'Nació entre 1469 y 1472; el año exacto no consta.':'She was born between 1469 and 1472; the exact year is not recorded.',
  'Las fuentes polacas e inglesas fechan la muerte el 16 de abril de 1521; la biografía española indica el 6 de abril.':'Polish and English sources date her death to 16 April 1521; the Spanish biography gives 6 April.',
