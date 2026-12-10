@@ -59,7 +59,6 @@ export const MINIBIOGRAFIAS_V524 = Object.freeze({
   "BONASFORZA": {"resumen": "Hija de Gian Galeazzo Sforza e Isabel de Aragón, se casó en 1518 con Segismundo I de Polonia. Influyó en la corte de Cracovia y en 1556 regresó a su ducado de Bari, donde murió."},
   "LUISAMARIAGONZAGA": {"resumen": "Princesa de la casa de Gonzaga-Nevers, fue reina de Polonia como esposa sucesiva de Ladislao IV y de su hermano Juan II Casimiro, sobre cuya política tuvo gran influencia."},
   "BLANMARVISC": {"resumen": "Única hija de Filippo Maria Visconti, duque de Milán. Su matrimonio con el condotiero Francesco Sforza (1441) le permitió a este hacerse con el ducado en 1450."},
-  "FERN2TIROL": {"resumen": "Archiduque, hijo del emperador Fernando I, gobernador de Bohemia y después señor del Tirol desde 1564. Casado con Philippine Welser, reunió en el castillo de Ambras una de las grandes colecciones del Renacimiento."},
   "ENGELBREKT": {"resumen": "Noble minero que encabezó en 1434 la revuelta sueca contra Erico de Pomerania. Elegido capitán del reino en 1435, fue asesinado en 1436."},
   "EDMUNDLANGLEY": {"resumen": "Hijo de Eduardo III de Inglaterra, recibió en 1385 el título de duque de York y fundó la casa de York, una de las dos ramas enfrentadas en la guerra de las Dos Rosas."},
   "CHRISTIAN1SAX": {"resumen": "Elector de Sajonia entre 1586 y 1591. Con su canciller Nikolaus Krell favoreció un acercamiento al calvinismo que se deshizo tras su muerte."},
