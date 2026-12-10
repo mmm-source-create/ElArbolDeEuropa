@@ -83,12 +83,6 @@ export const SUCESIONES_V27 = {
   "WEN4LUX": {
     "resumen": "Fue rey de Bohemia y rey de Romanos, aunque los electores lo depusieron de este segundo cargo. Las tensiones religiosas y políticas de su época precedieron a las guerras husitas."
   },
-  "ALB1HAB": {
-    "resumen": "Consolidó la posición de los Habsburgo en Austria y obtuvo la realeza romana tras derrotar a Adolfo de Nassau. Fue asesinado por su sobrino Juan."
-  },
-  "ALB2AUS": {
-    "resumen": "Su gobierno contribuyó a afianzar los dominios austríacos de los Habsburgo. La adquisición de Carintia amplió el espacio territorial de la dinastía."
-  },
   "CARLOSVAL": {
     "resumen": "Aunque nunca llegó a reinar, acumuló proyectos dinásticos y una considerable influencia en la corte francesa. Su hijo Felipe VI inauguró la dinastía Valois."
   },
@@ -139,9 +133,6 @@ export const SUCESIONES_V27 = {
   },
   "FEL6FRA": {
     "resumen": "Fue el primer rey de la casa de Valois. La disputa por sus derechos al trono y el conflicto con Eduardo III de Inglaterra marcaron el comienzo de la guerra de los Cien Años."
-  },
-  "FED1HERM": {
-    "resumen": "Su elección rival frente a Luis de Baviera dividió la realeza romana. Tras su derrota y cautiverio en Mühldorf, buscó una fórmula de acuerdo con su adversario."
   },
   "JUAN1CAST": {
     "resumen": "Intentó hacer valer sus derechos a la corona portuguesa mediante su matrimonio con Beatriz. La derrota de Aljubarrota frustró ese proyecto y consolidó a la casa de Avís."
@@ -260,14 +251,8 @@ export const SUCESIONES_V27 = {
   "LUIS10FRA": {
     "resumen": "Su muerte dejó abierta la sucesión francesa mientras se esperaba el nacimiento de un heredero. La breve vida de Juan I y la exclusión de Juana favorecieron el ascenso de Felipe V."
   },
-  "ALB2HABS": {
-    "resumen": "Reunió derechos sobre Austria, Hungría y Bohemia tras la muerte de Segismundo. Fue elegido rey de Romanos, pero murió sin recibir la coronación imperial."
-  },
   "RICARDO2ING": {
     "resumen": "Su enfrentamiento con una parte de la aristocracia desembocó en la usurpación de Enrique de Lancaster. La deposición del rey alteró la sucesión inglesa y alimentó conflictos posteriores."
-  },
-  "LADISLAOPOST": {
-    "resumen": "Nació después de la muerte de su padre, Alberto II, y heredó derechos en varios territorios centroeuropeos. Su minoría convirtió el ejercicio efectivo del poder en objeto de disputa."
   },
   "LUISORLEANS": {
     "resumen": "La enfermedad de Carlos VI lo convirtió en uno de los grandes competidores por el control de la monarquía francesa. Su asesinato por orden de Juan sin Miedo agravó la guerra entre armagnacs y borgoñones."

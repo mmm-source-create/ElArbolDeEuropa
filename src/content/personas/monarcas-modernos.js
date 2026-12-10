@@ -117,15 +117,6 @@ export const MONARCAS_MODERNOS = Object.freeze({
   "JOSE2HRE": {
     "resumen": "Emperador Habsburgo asociado al despotismo ilustrado. Intentó modernizar profundamente la administración, la Iglesia y la sociedad de sus territorios mediante un programa reformista muy ambicioso."
   },
-  "JOSE1HRE": {
-    "resumen": "Emperador Habsburgo durante la Guerra de Sucesión española. Continuó la política de su padre Leopoldo I y apoyó la candidatura de su hermano Carlos al trono español."
-  },
-  "LEOP2HRE": {
-    "resumen": "Emperador Habsburgo de breve reinado, sucedido tras gobernar Toscana. Moderó varias reformas de José II y afrontó la expansión de la Revolución francesa en Europa."
-  },
-  "FRAN1HRE": {
-    "resumen": "Duque de Lorena y después gran duque de Toscana, se convirtió en emperador por su matrimonio con María Teresa. Su unión fundó la casa de Habsburgo-Lorena."
-  },
   "CARLOS7HRE": {
     "resumen": "Elector de Baviera elegido emperador durante la Guerra de Sucesión austríaca. Su elección rompió por unos años la larga continuidad de los Habsburgo en la dignidad imperial."
   },
