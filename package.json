@@ -15,6 +15,7 @@
     "audit:atlas-coverage": "node --import ./tests/jsx-loader.mjs scripts/audits/audit-atlas-coverage.mjs",
     "audit:territorial-continuity": "node --import ./tests/jsx-loader.mjs scripts/audits/audit-territorial-continuity.mjs",
     "audit:continuity": "node --import ./tests/jsx-loader.mjs scripts/audits/audit-map-continuity.mjs",
+    "export:data": "node scripts/generate/export-open-data.mjs",
     "test": "node --import ./tests/jsx-loader.mjs --test tests/*.test.mjs",
     "test:changed": "node scripts/dev/test-changed.mjs",
     "audit:dinastias": "node scripts/audits/audit-dinastias.mjs",
