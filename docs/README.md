@@ -40,9 +40,10 @@ compilar, empieza por el [README del proyecto](../README.md).
 - [7.1.0: «Hoy en la Historia» en la portada](releases/7.1.0.md).
 - [7.7.0: la casa real danesa y sus reinas](releases/7.7.0.md).
 - [7.8.0: los Piast de Gran Polonia, Mazovia y Cuyavia](releases/7.8.0.md).
+- [7.10.2: la casa de Borbón, de Luis II al condestable](releases/7.10.2.md).
+- [7.10.1: portada igual en los dos idiomas y nueve gobernantes de 1789–1815](releases/7.10.1.md).
+- [7.10.0: Oldemburgo y Luxemburgo](releases/7.10.0.md).
 - [7.9.0: ciudades libres en rosa, gobernantes alemanes y portada](releases/7.9.0.md).
-- [7.9.2: la casa de Borbón, de Luis II al condestable](releases/7.9.2.md).
-- [7.9.1: portada igual en los dos idiomas y nueve gobernantes de 1789–1815](releases/7.9.1.md).
 - [7.6.1: Pomerania Ulterior, Westfalia y Frisia medievales y agradecimientos](releases/7.6.1.md).
 - [7.6.0: ascendencia borgoñona y portuguesa de Carlos V](releases/7.6.0.md).
 - [7.5.3: jerarquía y orden de los filtros de territorios](releases/7.5.3.md).
