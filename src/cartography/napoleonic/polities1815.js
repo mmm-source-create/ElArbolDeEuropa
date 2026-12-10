@@ -133,7 +133,7 @@ export const NAPOLEONIC_POLITIES = Object.freeze({
   modena: {label: 'Ducado de Módena', labelEn: 'Duchy of Modena', color: '#7da0c9', kind: 'sovereign',
     territories: ['Módena']},
   massa: {label: 'Ducado de Massa y Carrara', labelEn: 'Duchy of Massa and Carrara', color: '#c9b37d',
-    kind: 'sovereign'},
+    kind: 'sovereign', territories: ['Massa y Carrara']}, // 7.9.1: María Beatriz de Este, restored in 1815
   'principado-elba': {label: 'Principado de Elba', labelEn: 'Principality of Elba', color: '#3f9b4f',
     kind: 'sovereign', territories: ['Principado de Elba']},
 

@@ -103,10 +103,10 @@ test('6.9.0: seven new portraits with artwork credits in both languages', () => 
 
 test('6.9.0: the 1789–1815 audit stays strict with the new rulers', () => {
   const report = napoleonicPrecision();
-  assert.equal(report.total, 376); // 7.9.0: eleven German rulers (Anhalt, Saxe-Weimar, Gotha, Coburg, Strelitz, Oldenburg); 7.0.4: Victor Amadeus III's titular Savoy. 7.0.3: Charles William Ferdinand, Karađorđe and Miloš. 7.0.2: Berg, Baden, Brunswick and Murat's end in Berg.
-  assert.equal(report.dia, 338); // 7.9.0: seven new German bounds by day. 7.0.4
+  assert.equal(report.total, 387); // 7.9.1: nine rulers of 1789–1815 (Strelitz, Hildburghausen, Meiningen, Zweibrücken, Ansbach-Bayreuth, Parma, Modena, Massa); 7.9.0: eleven German rulers (Anhalt, Saxe-Weimar, Gotha, Coburg, Strelitz, Oldenburg); 7.0.4: Victor Amadeus III's titular Savoy. 7.0.3: Charles William Ferdinand, Karađorđe and Miloš. 7.0.2: Berg, Baden, Brunswick and Murat's end in Berg.
+  assert.equal(report.dia, 346); // 7.9.1: eight new bounds by day. 7.9.0: seven new German bounds by day. 7.0.4
   assert.equal(report.mes, 25);
-  assert.equal(report.ano, 13); // 7.9.0: Coburg 1800 (conflicting ADB dates) and Oldenburg 1811.
+  assert.equal(report.ano, 16); // 7.9.1: Massa 1790, 1796 and 1815 (the Enciclopedia Italiana gives only the years). 7.9.0: Coburg 1800 (conflicting ADB dates) and Oldenburg 1811.
   assert.deepEqual(report.unexplained, []);
   assert.deepEqual(report.stale, []);
 });

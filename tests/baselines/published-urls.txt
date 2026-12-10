@@ -652,6 +652,7 @@
 /en/person/adolf-of-holstein-gottorp
 /en/person/adolf-of-nassau
 /en/person/adolfo-federico-of-sweden
+/en/person/adolphus-frederick-iv-of-mecklenburg-strelitz
 /en/person/adrian-v
 /en/person/aed-ua-conchobair
 /en/person/afonso-i-of-braganza
@@ -895,6 +896,7 @@
 /en/person/anne-neville
 /en/person/anne-of-alencon
 /en/person/anne-of-austria
+/en/person/anne-of-auvergne
 /en/person/anne-of-bohemia-and-hungary
 /en/person/anne-of-bourbon-la-marche
 /en/person/anne-of-brandenburg
@@ -1205,9 +1207,11 @@
 /en/person/catherine-kosaca
 /en/person/catherine-of-anjou
 /en/person/catherine-of-aragon
+/en/person/catherine-of-armagnac
 /en/person/catherine-of-austria
 /en/person/catherine-of-austria-cataustriapol
 /en/person/catherine-of-bohemia
+/en/person/catherine-of-bourbon-duchess-of-guelders
 /en/person/catherine-of-brandenburg
 /en/person/catherine-of-brandenburg-kustrin
 /en/person/catherine-of-brandenburg-princess-of-transylvania
@@ -1244,6 +1248,7 @@
 /en/person/cesare-sforza
 /en/person/chaka
 /en/person/charles-albert-of-savoy
+/en/person/charles-alexander-of-brandenburg-ansbach
 /en/person/charles-alexander-of-wurttemberg
 /en/person/charles-augustus-of-saxe-weimar-eisenach
 /en/person/charles-brandon
@@ -1273,6 +1278,7 @@
 /en/person/charles-i-of-orleans
 /en/person/charles-i-of-savoy
 /en/person/charles-ii-archduke-of-inner-austria
+/en/person/charles-ii-august-of-zweibrucken
 /en/person/charles-ii-d-amboise
 /en/person/charles-ii-de-baden-durlach
 /en/person/charles-ii-del-palatinado
@@ -1286,6 +1292,7 @@
 /en/person/charles-ii-of-navarre
 /en/person/charles-ii-of-spain
 /en/person/charles-ii-of-the-palatinate
+/en/person/charles-iii-of-bourbon
 /en/person/charles-iii-of-lorraine
 /en/person/charles-iii-of-navarre
 /en/person/charles-iii-of-savoy
@@ -1306,6 +1313,7 @@
 /en/person/charles-martel-of-anjou
 /en/person/charles-of-austria-teschen
 /en/person/charles-of-blois
+/en/person/charles-of-bourbon-cardinal
 /en/person/charles-of-bourbon-vendome
 /en/person/charles-of-durazzo
 /en/person/charles-of-durazzo-duke
@@ -1338,11 +1346,13 @@
 /en/person/charlotte-de-laval
 /en/person/charlotte-of-albret
 /en/person/charlotte-of-bourbon
+/en/person/charlotte-of-bourbon-lady-of-veere
 /en/person/charlotte-of-bourbon-montpensier
 /en/person/charlotte-of-bourbon-queen-of-cyprus
 /en/person/charlotte-of-cyprus
 /en/person/charlotte-of-savoy
 /en/person/chiajna-rares
+/en/person/chiara-gonzaga
 /en/person/christian-albert-de-holstein-gottorp
 /en/person/christian-albert-of-holstein-gottorp
 /en/person/christian-august-of-anhalt-zerbst
@@ -1691,6 +1701,7 @@
 /en/person/ermengarde-of-beaumont
 /en/person/ermengol-x-de-urgel
 /en/person/ermengol-x-of-urgell
+/en/person/ermesinde-of-luxembourg
 /en/person/ernest-augustus-of-hanover
 /en/person/ernest-casimir-of-nassau-dietz
 /en/person/ernest-frederick-of-saxe-coburg-saalfeld
@@ -1764,6 +1775,7 @@
 /en/person/ferdinand-magellan
 /en/person/ferdinand-maria-of-bavaria
 /en/person/ferdinand-of-austria
+/en/person/ferdinand-of-bourbon-duke-of-parma
 /en/person/ferdinand-of-majorca
 /en/person/ferdinand-of-portugal
 /en/person/ferdinand-vi-of-spain
@@ -1839,6 +1851,7 @@
 /en/person/francis-ii-of-lorraine
 /en/person/francis-ii-of-the-holy-roman-empire
 /en/person/francis-ii-rakoczi
+/en/person/francis-iv-of-modena
 /en/person/francis-of-anjou
 /en/person/francis-of-baux
 /en/person/francis-of-bourbon-vendome
@@ -1866,6 +1879,7 @@
 /en/person/francoise-of-lorraine-mercoeur
 /en/person/frederica-amalie-of-denmark
 /en/person/frederica-louisa-of-hesse-darmstadt
+/en/person/frederica-of-wurttemberg
 /en/person/frederick-albert-of-anhalt-bernburg
 /en/person/frederick-augustus-iii-of-saxony
 /en/person/frederick-augustus-prince-of-anhalt-zerbst
@@ -1917,9 +1931,11 @@
 /en/person/frederick-iv-of-thuringia
 /en/person/frederick-of-arborea
 /en/person/frederick-of-bavaria-landshut
+/en/person/frederick-of-denmark
 /en/person/frederick-of-habsburg
 /en/person/frederick-of-mecklenburg-grabow
 /en/person/frederick-of-mecklenburg-schwerin
+/en/person/frederick-of-saxe-hildburghausen
 /en/person/frederick-of-saxony
 /en/person/frederick-prince-of-wales
 /en/person/frederick-the-great
@@ -1949,7 +1965,9 @@
 /en/person/gabriel-of-saluzzo
 /en/person/gabriela-de-estrees
 /en/person/gabriella-di-bartolomeo-sestio
+/en/person/gabrielle-de-la-tour
 /en/person/gabrielle-destrees
+/en/person/gabrielle-of-bourbon-montpensier
 /en/person/galeazzo-ii-visconti
 /en/person/galeazzo-maria-sforza
 /en/person/galeazzo-sanseverino
@@ -1987,6 +2005,7 @@
 /en/person/george-i-of-great-britain
 /en/person/george-i-of-hesse-darmstadt
 /en/person/george-i-of-pomerania
+/en/person/george-i-of-saxe-meiningen
 /en/person/george-i-of-wurttemberg-montbeliard
 /en/person/george-i-rakoczi
 /en/person/george-i-terter
@@ -2004,6 +2023,7 @@
 /en/person/george-iv-lasha-of-georgia
 /en/person/george-ix-of-imereti
 /en/person/george-ix-of-kartli
+/en/person/george-louis-of-holstein-gottorp
 /en/person/george-manrique
 /en/person/george-of-bavaria-landshut
 /en/person/george-of-brunswick-luneburg
@@ -2044,6 +2064,7 @@
 /en/person/gianfrancesco-ii-pico
 /en/person/gilbert-de-clare
 /en/person/gilbert-de-clare-earl-of-gloucester
+/en/person/gilbert-of-bourbon-montpensier
 /en/person/ginevra-cavalcanti
 /en/person/ginevra-sforza
 /en/person/giorgio-basta
@@ -2195,6 +2216,7 @@
 /en/person/henry-stuart-lord-darnley
 /en/person/henry-the-young-king
 /en/person/henry-v-of-england
+/en/person/henry-v-of-luxembourg
 /en/person/henry-v-of-mecklenburg
 /en/person/henry-v-of-the-palatinate
 /en/person/henry-vi-holy-roman-emperor
@@ -2439,6 +2461,7 @@
 /en/person/james-iv-of-majorca
 /en/person/james-iv-of-scotland
 /en/person/james-of-baux
+/en/person/james-of-bourbon
 /en/person/james-v-of-scotland
 /en/person/jan-amor-tarnowski
 /en/person/jan-hus
@@ -2455,8 +2478,12 @@
 /en/person/jean-ii-le-maingre
 /en/person/jean-jacques-rousseau
 /en/person/jean-paul-marat
+/en/person/jeanne-dauphine-of-auvergne
 /en/person/jeanne-de-laval
 /en/person/jeanne-of-avaugour
+/en/person/jeanne-of-bourbon-princess-of-orange
+/en/person/jeanne-of-bourbon-vendome
+/en/person/jeanne-of-france-duchess-of-bourbon
 /en/person/jelena-brankovic
 /en/person/jelena-gruba
 /en/person/jelena-subic
@@ -2573,6 +2600,7 @@
 /en/person/john-i-of-aragon
 /en/person/john-i-of-avesnes
 /en/person/john-i-of-bavaria
+/en/person/john-i-of-bourbon
 /en/person/john-i-of-bourbon-la-marche
 /en/person/john-i-of-brabant
 /en/person/john-i-of-braganza
@@ -2595,6 +2623,7 @@
 /en/person/john-ii-of-aragon
 /en/person/john-ii-of-avesnes
 /en/person/john-ii-of-bavaria-munich
+/en/person/john-ii-of-bourbon
 /en/person/john-ii-of-brabant
 /en/person/john-ii-of-brandenburg
 /en/person/john-ii-of-brittany
@@ -2628,6 +2657,7 @@
 /en/person/john-iv-of-brabant
 /en/person/john-iv-of-brandenburg
 /en/person/john-iv-of-brittany
+/en/person/john-iv-of-chalon
 /en/person/john-iv-of-nassau-breda
 /en/person/john-iv-of-portugal
 /en/person/john-iv-of-trebizond
@@ -2653,6 +2683,7 @@
 /en/person/john-of-foix
 /en/person/john-of-foix-viscount-of-narbonne
 /en/person/john-of-gaunt
+/en/person/john-of-gorlitz
 /en/person/john-of-lancaster
 /en/person/john-of-lusignan-johnlusarm
 /en/person/john-of-lusignan-johnregentcyp
@@ -2729,6 +2760,7 @@
 /en/person/judith-of-habsburg
 /en/person/judith-of-swidnica-jawor
 /en/person/jules-mazarin
+/en/person/juliana-maria-of-brunswick-wolfenbuttel
 /en/person/juliana-of-stolberg
 /en/person/julie-clary
 /en/person/julius-ii
@@ -2847,6 +2879,7 @@
 /en/person/louis-i-of-bavaria
 /en/person/louis-i-of-bourbon
 /en/person/louis-i-of-bourbon-conde
+/en/person/louis-i-of-bourbon-montpensier
 /en/person/louis-i-of-etruria
 /en/person/louis-i-of-flanders
 /en/person/louis-i-of-hungary
@@ -2855,8 +2888,10 @@
 /en/person/louis-i-of-spain
 /en/person/louis-i-of-vendome
 /en/person/louis-i-of-wurttemberg
+/en/person/louis-ii-de-la-tremoille
 /en/person/louis-ii-of-anjou
 /en/person/louis-ii-of-bavaria
+/en/person/louis-ii-of-bourbon
 /en/person/louis-ii-of-flanders
 /en/person/louis-ii-of-hungary
 /en/person/louis-iii-del-palatinado
@@ -2869,6 +2904,7 @@
 /en/person/louis-ix-of-bavaria-landshut
 /en/person/louis-ix-of-france
 /en/person/louis-ix-of-hesse-darmstadt
+/en/person/louis-of-bourbon-prince-bishop-of-liege
 /en/person/louis-of-durazzo
 /en/person/louis-of-evreux
 /en/person/louis-of-nevers
@@ -2902,6 +2938,7 @@
 /en/person/louis-xviii-of-france
 /en/person/louisa-ulrika-of-prussia
 /en/person/louise-amalia-of-brunswick-wolfenbuttel
+/en/person/louise-eleonore-of-hohenlohe-langenburg
 /en/person/louise-elisabeth-of-orleans
 /en/person/louise-henriette-of-orange-nassau
 /en/person/louise-juliana-of-orange-nassau
@@ -3002,6 +3039,7 @@
 /en/person/margaret-of-austria-queen-of-spain
 /en/person/margaret-of-austria-styria
 /en/person/margaret-of-baden
+/en/person/margaret-of-bar
 /en/person/margaret-of-bavaria-straubing
 /en/person/margaret-of-bearn
 /en/person/margaret-of-bohemia
@@ -3092,6 +3130,7 @@
 /en/person/maria-anna-victoria-of-bavaria
 /en/person/maria-antonia-ferdinanda-of-spain
 /en/person/maria-antonia-walpurgis-of-bavaria
+/en/person/maria-beatrice-d-este
 /en/person/maria-cancellieri-del-bufalo
 /en/person/maria-casimira-de-la-grange-d-arquien
 /en/person/maria-christina-albertina-of-saxony
@@ -3224,8 +3263,10 @@
 /en/person/mary-i-of-scotland
 /en/person/mary-ii-of-england
 /en/person/mary-of-austria
+/en/person/mary-of-berry
 /en/person/mary-of-blois-chatillon
 /en/person/mary-of-bourbon
+/en/person/mary-of-bourbon-duchess-of-calabria
 /en/person/mary-of-brabant
 /en/person/mary-of-burgundy
 /en/person/mary-of-burgundy-duchess-of-cleves
@@ -3543,6 +3584,7 @@
 /en/person/philip-of-antioch
 /en/person/philip-of-antioch-king-of-armenia
 /en/person/philip-of-artois
+/en/person/philip-of-bourbon-lord-of-beaujeu
 /en/person/philip-of-courtenay
 /en/person/philip-of-saint-pol
 /en/person/philip-of-swabia
@@ -3644,6 +3686,7 @@
 /en/person/rene-i-of-anjou
 /en/person/rene-ii-of-lorraine
 /en/person/rene-of-alencon
+/en/person/renee-of-bourbon-montpensier
 /en/person/renee-of-france
 /en/person/richard-bourke
 /en/person/richard-de-burgh
@@ -3662,6 +3705,7 @@
 /en/person/richard-talbot
 /en/person/richard-talbot-conde-de-tyrconnell
 /en/person/richard-wall
+/en/person/richardis-of-mecklenburg
 /en/person/richeza-of-denmark
 /en/person/richeza-of-sweden
 /en/person/rinaldo-d-este
@@ -3806,8 +3850,10 @@
 /en/person/sophia-amalie-of-brunswick-luneburg
 /en/person/sophia-bathory
 /en/person/sophia-charlotte-of-hanover
+/en/person/sophia-charlotte-of-holstein-sonderburg-beck
 /en/person/sophia-dorothea-of-celle
 /en/person/sophia-dorothea-of-hanover
+/en/person/sophia-frederica-of-mecklenburg-schwerin
 /en/person/sophia-hedwig-of-brunswick-luneburg
 /en/person/sophia-jagiellon
 /en/person/sophia-magdalene-of-denmark
@@ -3880,6 +3926,7 @@
 /en/person/suleiman-the-magnificent
 /en/person/suleyman-celebi
 /en/person/suleyman-ii
+/en/person/suzanne-of-bourbon
 /en/person/svante-nilsson
 /en/person/svante-sture
 /en/person/svarnas
@@ -4052,6 +4099,7 @@
 /en/person/w-adys-aw-ii-jagie-o
 /en/person/w-adys-aw-iv-vasa
 /en/person/waldemar-of-brandenburg
+/en/person/waleran-iii-of-limburg
 /en/person/walram-ii-of-nassau
 /en/person/walter-butler-11th-earl-of-ormond
 /en/person/walter-butler-xi-earl-of-ormond
@@ -4129,6 +4177,7 @@
 /en/person/wladyslaw-iii-of-poland
 /en/person/wladyslaw-iv-vasa
 /en/person/wladyslaw-odonic
+/en/person/wolfert-vi-van-borssele
 /en/person/wolfgang-amadeus-mozart
 /en/person/wolfgang-del-palatinado-zweibrucken
 /en/person/wolfgang-of-palatinate-zweibrucken
@@ -7304,6 +7353,7 @@
 /es/persona/adolfo-de-nassau
 /es/persona/adolfo-federico-de-suecia
 /es/persona/adolfo-federico-i-de-mecklemburgo
+/es/persona/adolfo-federico-iv-de-mecklemburgo-strelitz
 /es/persona/adolfo-i-de-cleveris
 /es/persona/adriano-v
 /es/persona/adriano-vi
@@ -7473,6 +7523,7 @@
 /es/persona/ana-de-austria-anaaustriabav
 /es/persona/ana-de-austria-anaaustriafra
 /es/persona/ana-de-austria-anaaustriavasa
+/es/persona/ana-de-auvernia
 /es/persona/ana-de-baviera
 /es/persona/ana-de-bohemia
 /es/persona/ana-de-bohemia-y-hungria
@@ -7763,6 +7814,7 @@
 /es/persona/carlo-odescalchi
 /es/persona/carlo-ruzzini
 /es/persona/carlos-alberto-de-saboya
+/es/persona/carlos-alejandro-de-brandeburgo-ansbach
 /es/persona/carlos-alejandro-de-lorena
 /es/persona/carlos-alejandro-de-wurttemberg
 /es/persona/carlos-augusto-de-sajonia-weimar-eisenach
@@ -7774,6 +7826,7 @@
 /es/persona/carlos-de-austria-teschen
 /es/persona/carlos-de-baden
 /es/persona/carlos-de-blois
+/es/persona/carlos-de-borbon-cardenal
 /es/persona/carlos-de-borbon-vendome
 /es/persona/carlos-de-calabria
 /es/persona/carlos-de-durazzo
@@ -7802,6 +7855,7 @@
 /es/persona/carlos-i-de-saboya
 /es/persona/carlos-i-gonzaga
 /es/persona/carlos-i-napoles
+/es/persona/carlos-ii-augusto-de-zweibrucken
 /es/persona/carlos-ii-de-albret
 /es/persona/carlos-ii-de-baden-durlach
 /es/persona/carlos-ii-de-espana
@@ -7813,6 +7867,7 @@
 /es/persona/carlos-ii-de-navarra
 /es/persona/carlos-ii-del-palatinado
 /es/persona/carlos-ii-gonzaga
+/es/persona/carlos-iii-de-borbon
 /es/persona/carlos-iii-de-espana
 /es/persona/carlos-iii-de-lorena
 /es/persona/carlos-iii-de-napoles-y-ii-de-hungria
@@ -7859,6 +7914,7 @@
 /es/persona/carlota-de-borbon
 /es/persona/carlota-de-borbon-montpensier
 /es/persona/carlota-de-borbon-reina-de-chipre
+/es/persona/carlota-de-borbon-senora-de-veere
 /es/persona/carlota-de-chipre
 /es/persona/carlota-de-laval
 /es/persona/carlota-de-saboya
@@ -7874,9 +7930,11 @@
 /es/persona/catalina-cornaro
 /es/persona/catalina-de-anjou
 /es/persona/catalina-de-aragon
+/es/persona/catalina-de-armagnac
 /es/persona/catalina-de-austria-cataust
 /es/persona/catalina-de-austria-cataustriapol
 /es/persona/catalina-de-bohemia
+/es/persona/catalina-de-borbon-duquesa-de-gueldres
 /es/persona/catalina-de-brandeburgo
 /es/persona/catalina-de-brandeburgo-kustrin
 /es/persona/catalina-de-brandeburgo-princesa-de-transilvania
@@ -7930,6 +7988,7 @@
 /es/persona/charles-ii-d-amboise
 /es/persona/chiajna-rares
 /es/persona/cimburgia-de-mazovia
+/es/persona/clara-gonzaga
 /es/persona/clarice-orsini
 /es/persona/claudia-de-francia
 /es/persona/claudia-de-medici
@@ -8212,6 +8271,7 @@
 /es/persona/enrique-iv-de-mecklemburgo
 /es/persona/enrique-raspe
 /es/persona/enrique-v-de-inglaterra
+/es/persona/enrique-v-de-luxemburgo
 /es/persona/enrique-v-de-mecklemburgo
 /es/persona/enrique-v-del-palatinado
 /es/persona/enrique-vi-de-inglaterra
@@ -8249,6 +8309,7 @@
 /es/persona/erling-steinvegg
 /es/persona/ermengarda-de-beaumont
 /es/persona/ermengol-x-de-urgel
+/es/persona/ermesinda-de-luxemburgo
 /es/persona/ernesto-augusto-de-hannover
 /es/persona/ernesto-casimiro-de-nassau-dietz
 /es/persona/ernesto-de-austria
@@ -8317,6 +8378,7 @@
 /es/persona/fadrique-enriquez
 /es/persona/fatima-bint-al-ahmar
 /es/persona/federica-amalia-de-dinamarca
+/es/persona/federica-de-wurttemberg
 /es/persona/federica-luisa-de-hesse-darmstadt
 /es/persona/federico-alberto-de-anhalt-bernburg
 /es/persona/federico-augusto-de-anhalt-zerbst
@@ -8326,10 +8388,12 @@
 /es/persona/federico-da-montefeltro
 /es/persona/federico-de-arborea
 /es/persona/federico-de-baviera-landshut
+/es/persona/federico-de-dinamarca
 /es/persona/federico-de-habsburgo
 /es/persona/federico-de-mecklemburgo-grabow
 /es/persona/federico-de-mecklemburgo-schwerin
 /es/persona/federico-de-sajonia-gran-maestre
+/es/persona/federico-de-sajonia-hildburghausen
 /es/persona/federico-enrique-de-orange
 /es/persona/federico-eugenio-de-wurttemberg
 /es/persona/federico-francisco-i-de-mecklemburgo-schwerin
@@ -8400,6 +8464,7 @@
 /es/persona/felipe-de-antioquia
 /es/persona/felipe-de-antioquia-rey-de-armenia
 /es/persona/felipe-de-artois
+/es/persona/felipe-de-borbon-senor-de-beaujeu
 /es/persona/felipe-de-courtenay
 /es/persona/felipe-de-evreux
 /es/persona/felipe-de-saint-pol
@@ -8443,6 +8508,7 @@
 /es/persona/fernando-de-austria
 /es/persona/fernando-de-austria-cardenal-infante
 /es/persona/fernando-de-avalos
+/es/persona/fernando-de-borbon-duque-de-parma
 /es/persona/fernando-de-magallanes
 /es/persona/fernando-de-mallorca
 /es/persona/fernando-de-portugal
@@ -8551,6 +8617,7 @@
 /es/persona/francisco-ii-rakoczi
 /es/persona/francisco-ii-sforza
 /es/persona/francisco-iii-de-este
+/es/persona/francisco-iv-de-modena
 /es/persona/francisco-iv-gonzaga
 /es/persona/francisco-javier-de-sajonia
 /es/persona/francisco-pizarro
@@ -8562,7 +8629,9 @@
 /es/persona/gabriel-bathory
 /es/persona/gabriel-bethlen
 /es/persona/gabriel-de-saluzzo
+/es/persona/gabriela-de-borbon-montpensier
 /es/persona/gabriela-de-estrees
+/es/persona/gabriela-de-la-tour
 /es/persona/gabriella-di-bartolomeo-sestio
 /es/persona/galeazzo-ii-visconti
 /es/persona/galeazzo-ii-visconti-gal2visc
@@ -8612,6 +8681,7 @@
 /es/persona/gianfrancesco-ii-pico
 /es/persona/gilbert-de-clare
 /es/persona/gilbert-de-clare-conde-de-gloucester
+/es/persona/gilberto-de-borbon-montpensier
 /es/persona/ginevra-cavalcanti
 /es/persona/ginevra-sforza
 /es/persona/giorgio-basta
@@ -8992,6 +9062,7 @@
 /es/persona/jacopo-salviati
 /es/persona/jacopo-tiepolo
 /es/persona/jaime-de-baux
+/es/persona/jaime-de-borbon-1468
 /es/persona/jaime-fadrique
 /es/persona/jaime-i-de-aragon
 /es/persona/jaime-i-de-borbon-la-marche
@@ -9067,6 +9138,7 @@
 /es/persona/jorge-i-de-gran-bretana
 /es/persona/jorge-i-de-hesse-darmstadt
 /es/persona/jorge-i-de-pomerania
+/es/persona/jorge-i-de-sajonia-meiningen
 /es/persona/jorge-i-de-wurttemberg-montbeliard
 /es/persona/jorge-i-rakoczi
 /es/persona/jorge-i-terter
@@ -9083,6 +9155,7 @@
 /es/persona/jorge-iv-lasha-de-georgia
 /es/persona/jorge-ix-de-imericia
 /es/persona/jorge-ix-de-kartli
+/es/persona/jorge-luis-de-holstein-gottorp
 /es/persona/jorge-manrique
 /es/persona/jorge-principe-de-georgia
 /es/persona/jorge-v-el-brillante-de-georgia
@@ -9126,6 +9199,7 @@
 /es/persona/juan-de-foix
 /es/persona/juan-de-foix-vizconde-de-narbona
 /es/persona/juan-de-gante
+/es/persona/juan-de-gorlitz
 /es/persona/juan-de-lancaster-duque-de-bedford
 /es/persona/juan-de-lusignan-johnlusarm
 /es/persona/juan-de-lusignan-johnregentcyp
@@ -9160,6 +9234,7 @@
 /es/persona/juan-i-de-baviera
 /es/persona/juan-i-de-berry
 /es/persona/juan-i-de-bohemia
+/es/persona/juan-i-de-borbon
 /es/persona/juan-i-de-borbon-la-marche
 /es/persona/juan-i-de-borgona
 /es/persona/juan-i-de-brabante
@@ -9184,6 +9259,7 @@
 /es/persona/juan-ii-de-aragon
 /es/persona/juan-ii-de-avesnes
 /es/persona/juan-ii-de-baviera-munich
+/es/persona/juan-ii-de-borbon
 /es/persona/juan-ii-de-brabante
 /es/persona/juan-ii-de-brandeburgo
 /es/persona/juan-ii-de-bretana
@@ -9215,6 +9291,7 @@
 /es/persona/juan-iv-de-brabante
 /es/persona/juan-iv-de-brandeburgo
 /es/persona/juan-iv-de-bretana
+/es/persona/juan-iv-de-chalon
 /es/persona/juan-iv-de-nassau-breda
 /es/persona/juan-iv-de-portugal
 /es/persona/juan-iv-de-trebisonda
@@ -9261,6 +9338,8 @@
 /es/persona/juana-de-austria
 /es/persona/juana-de-avaugour
 /es/persona/juana-de-borbon
+/es/persona/juana-de-borbon-princesa-de-orange
+/es/persona/juana-de-borbon-vendome
 /es/persona/juana-de-borgona
 /es/persona/juana-de-brabante
 /es/persona/juana-de-chatillon-saint-pol
@@ -9268,6 +9347,7 @@
 /es/persona/juana-de-dammartin
 /es/persona/juana-de-evreux
 /es/persona/juana-de-flandes
+/es/persona/juana-de-francia-duquesa-de-borbon
 /es/persona/juana-de-francia-juanafra1464
 /es/persona/juana-de-francia-juanafrabret
 /es/persona/juana-de-habsburgo
@@ -9293,6 +9373,7 @@
 /es/persona/juana-de-saboya-marquesa-de-monferrato
 /es/persona/juana-de-valois-juanavalnav
 /es/persona/juana-de-valois-juanavalois
+/es/persona/juana-delfina-de-auvernia
 /es/persona/juana-enriquez
 /es/persona/juana-fernandez-de-castro
 /es/persona/juana-grey
@@ -9315,6 +9396,7 @@
 /es/persona/judit-de-swidnica-jawor
 /es/persona/julia-clary
 /es/persona/juliana-de-stolberg
+/es/persona/juliana-maria-de-brunswick-wolfenbuttel
 /es/persona/julio-ii
 /es/persona/julio-iii
 /es/persona/julio-mazarino
@@ -9457,6 +9539,7 @@
 /es/persona/luis-bonaparte
 /es/persona/luis-de-benavides-carrillo
 /es/persona/luis-de-benavides-carrillo-marques-de-caracena
+/es/persona/luis-de-borbon-principe-obispo-de-lieja
 /es/persona/luis-de-durazzo
 /es/persona/luis-de-evreux
 /es/persona/luis-de-francia-duque-de-borgona
@@ -9478,6 +9561,7 @@
 /es/persona/luis-i-de-baviera
 /es/persona/luis-i-de-borbon
 /es/persona/luis-i-de-borbon-conde
+/es/persona/luis-i-de-borbon-montpensier
 /es/persona/luis-i-de-espana
 /es/persona/luis-i-de-etruria
 /es/persona/luis-i-de-flandes
@@ -9488,8 +9572,10 @@
 /es/persona/luis-i-de-wurttemberg
 /es/persona/luis-ii-de-anjou
 /es/persona/luis-ii-de-baviera
+/es/persona/luis-ii-de-borbon
 /es/persona/luis-ii-de-flandes
 /es/persona/luis-ii-de-hungria-y-bohemia
+/es/persona/luis-ii-de-la-tremoille
 /es/persona/luis-iii-de-baviera
 /es/persona/luis-iii-de-wurttemberg
 /es/persona/luis-iii-del-palatinado
@@ -9534,6 +9620,7 @@
 /es/persona/luisa-francisca-de-guzman
 /es/persona/luisa-isabel-de-orleans
 /es/persona/luisa-juliana-de-orange-nassau
+/es/persona/luisa-leonor-de-hohenlohe-langenburg
 /es/persona/luisa-maria-gonzaga
 /es/persona/luisa-ulrica-de-prusia
 /es/persona/maddalena-visconti
@@ -9589,6 +9676,7 @@
 /es/persona/margarita-de-austria-margaustsax
 /es/persona/margarita-de-austria-margautland
 /es/persona/margarita-de-baden
+/es/persona/margarita-de-bar
 /es/persona/margarita-de-baviera-straubing
 /es/persona/margarita-de-bearne
 /es/persona/margarita-de-bohemia
@@ -9675,6 +9763,7 @@
 /es/persona/maria-antonia-fernanda-de-espana
 /es/persona/maria-antonia-walpurgis-de-baviera
 /es/persona/maria-antonieta-de-austria
+/es/persona/maria-beatriz-de-este
 /es/persona/maria-cancellieri-del-bufalo
 /es/persona/maria-casimira-de-la-grange-d-arquien
 /es/persona/maria-comnena
@@ -9689,9 +9778,11 @@
 /es/persona/maria-de-austria-mariaaustesp
 /es/persona/maria-de-austria-mariaaustriacleves
 /es/persona/maria-de-bearne
+/es/persona/maria-de-berry
 /es/persona/maria-de-blois-chatillon
 /es/persona/maria-de-bohun
 /es/persona/maria-de-borbon
+/es/persona/maria-de-borbon-duquesa-de-calabria
 /es/persona/maria-de-borbon-soissons
 /es/persona/maria-de-borgona-duquesa-de-cleveris
 /es/persona/maria-de-borgona-mariaborg
@@ -10129,12 +10220,14 @@
 /es/persona/reinaldo-ii-de-gueldres
 /es/persona/reinaldo-iii-de-gueldres
 /es/persona/reinaldo-iv-de-gueldres
+/es/persona/renata-de-borbon-montpensier
 /es/persona/renata-de-francia
 /es/persona/renata-de-lorena
 /es/persona/renato-de-alencon
 /es/persona/renato-i-de-anjou
 /es/persona/renato-ii-de-lorena
 /es/persona/rene-descartes
+/es/persona/ricardis-de-mecklemburgo
 /es/persona/ricardo-de-bretana
 /es/persona/ricardo-de-conisburgh
 /es/persona/ricardo-de-cornualles
@@ -10283,6 +10376,7 @@
 /es/persona/sofia-amalia-de-brunswick-luneburg
 /es/persona/sofia-bathory
 /es/persona/sofia-carlota-de-hannover
+/es/persona/sofia-carlota-de-holstein-sonderburg-beck
 /es/persona/sofia-de-brandeburgo
 /es/persona/sofia-de-dinamarca
 /es/persona/sofia-de-halshany
@@ -10300,6 +10394,7 @@
 /es/persona/sofia-dorotea-de-hannover
 /es/persona/sofia-dorotea-de-wurtemberg
 /es/persona/sofia-eduviges-de-brunswick-luneburgo
+/es/persona/sofia-federica-de-mecklemburgo-schwerin
 /es/persona/sofia-jagellon-de-polonia
 /es/persona/sofia-magdalena-de-brandeburgo-kulmbach
 /es/persona/sofia-magdalena-de-dinamarca
@@ -10328,6 +10423,7 @@
 /es/persona/sten-sture-el-viejo
 /es/persona/suleyman-celebi
 /es/persona/suleyman-ii
+/es/persona/susana-de-borbon
 /es/persona/svante-nilsson
 /es/persona/svante-sture
 /es/persona/svarnas
@@ -10487,6 +10583,7 @@
 /es/persona/vukan-nemanjic
 /es/persona/vukasin-mrnjavcevic
 /es/persona/vytenis
+/es/persona/waleran-iii-de-limburgo
 /es/persona/walram-ii-de-nassau
 /es/persona/walter-butler-xi-conde-de-ormond
 /es/persona/walter-de-burgh
@@ -10504,6 +10601,7 @@
 /es/persona/william-shakespeare
 /es/persona/william-wallace
 /es/persona/wirich-philipp-von-daun
+/es/persona/wolfert-vi-van-borssele
 /es/persona/wolfgang-amadeus-mozart
 /es/persona/wolfgang-del-palatinado-zweibrucken
 /es/persona/wolfgang-guillermo-del-palatinado-neuburg

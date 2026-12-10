@@ -29,6 +29,8 @@ import {SOURCES_760} from './sources760.js';
 import {SOURCES_770} from './sources770.js';
 import {SOURCES_780} from './sources780.js';
 import {SOURCES_790} from './sources790.js';
+import {SOURCES_791} from './sources791.js';
+import {SOURCES_792} from './sources792.js';
 import {GOVERNMENT_SOURCES_704} from '../evidence/governmentDates704.js';
 import {SOURCES_620} from '../evidence/reviews620.js';
 import {V602_REFERENCES} from './v602References.js';
@@ -1562,7 +1564,7 @@ for (const source of [...GERMAN_SWISS_SOURCES,...GERMANY_COMPLETION_SOURCES]) {
 }
 
 // A publication or article has one entry even when several editorial updates use it.
-for (const source of [...SOURCES_7100,...SOURCES_790,...SOURCES_780,...SOURCES_770,...SOURCES_760,...SOURCES_752,...ALDOBRANDINI_SOURCES,...SOURCES_731,...SOURCES_720,...GOVERNMENT_SOURCES_704,...SOURCES_703,...SOURCES_702,...GOVERNMENT_SOURCES_701,...GOVERNMENT_SOURCES_690,...SOURCES_690,...GOVERNMENT_SOURCES_680,...GOVERNMENT_SOURCES_670,...GOVERNMENT_SOURCES_660,...SOURCES_655,...SOURCES_654,...SOURCES_653,...SOURCES_652,...SOURCES_651,...SOURCES_646,...SOURCES_645,...SOURCES_642,...SOURCES_641,...SOURCES_6311,...HOUSE_CLEANUP_SOURCES,...TREINTA_CASAS_SOURCES,...HERITAGE_EDITORIAL_SOURCES,...ROSES_DYNASTY_SOURCES,...Object.entries(POLISH_REFERENCES).flatMap(([id,refs])=>refs.map(f=>({...f,grupo:'Historia cultural y política',territorios:[],personas:[id]}))),...Object.entries(ROSES_PEOPLE_REFERENCES).flatMap(([id,refs])=>refs.map(f=>({...f,grupo:'Historia cultural y política',territorios:[],personas:[id]})))]) {
+for (const source of [...SOURCES_7100,...SOURCES_792,...SOURCES_791,...SOURCES_790,...SOURCES_780,...SOURCES_770,...SOURCES_760,...SOURCES_752,...ALDOBRANDINI_SOURCES,...SOURCES_731,...SOURCES_720,...GOVERNMENT_SOURCES_704,...SOURCES_703,...SOURCES_702,...GOVERNMENT_SOURCES_701,...GOVERNMENT_SOURCES_690,...SOURCES_690,...GOVERNMENT_SOURCES_680,...GOVERNMENT_SOURCES_670,...GOVERNMENT_SOURCES_660,...SOURCES_655,...SOURCES_654,...SOURCES_653,...SOURCES_652,...SOURCES_651,...SOURCES_646,...SOURCES_645,...SOURCES_642,...SOURCES_641,...SOURCES_6311,...HOUSE_CLEANUP_SOURCES,...TREINTA_CASAS_SOURCES,...HERITAGE_EDITORIAL_SOURCES,...ROSES_DYNASTY_SOURCES,...Object.entries(POLISH_REFERENCES).flatMap(([id,refs])=>refs.map(f=>({...f,grupo:'Historia cultural y política',territorios:[],personas:[id]}))),...Object.entries(ROSES_PEOPLE_REFERENCES).flatMap(([id,refs])=>refs.map(f=>({...f,grupo:'Historia cultural y política',territorios:[],personas:[id]})))]) {
   const previous=SOURCES.find(entry=>entry.url===source.url);
   if (!previous) { SOURCES.push(source); continue; }
   previous.personas=[...new Set([...previous.personas,...source.personas])];

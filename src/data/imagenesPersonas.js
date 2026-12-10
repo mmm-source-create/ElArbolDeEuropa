@@ -4,6 +4,7 @@ import {PORTRAITS_655} from './imagenesPersonas655.js';
 import {PORTRAITS_690} from './imagenesPersonas690.js';
 import {PORTRAITS_720} from './imagenesPersonas720.js';
 import {PORTRAITS_741} from './imagenesPersonas741.js';
+import {PORTRAITS_792} from './imagenesPersonas792.js';
 import {PORTRAITS_642} from './imagenesPersonas642.js';
 import {PORTRAITS_641} from './imagenesPersonas641.js';
 import {PORTRAITS_6311} from './imagenesPersonas6311.js';
@@ -3144,6 +3145,7 @@ export const IMAGENES_PERSONAS = {
  ...PORTRAITS_7100,
  ...PORTRAITS_720,
  ...PORTRAITS_741,
+ ...PORTRAITS_792,
 };
 
 export default IMAGENES_PERSONAS;
