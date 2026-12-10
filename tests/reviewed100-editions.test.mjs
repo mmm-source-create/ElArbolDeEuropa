@@ -34,7 +34,8 @@ test('the reviewed 100 are distinct complete editions with preserved records and
  // 6.3.7: Henry III gains three bilingual chapters.
  // 7.11.1: Albert II (2), Joseph I (3), Francis I (2), Leopold II (3) and Francis II (3) gain sourced chapters.
  // 7.12.0: ten long reference biographies (Staufen, Rudolf I, Burgundy) add sections.
- assert.equal(sections,83);
+ // 7.13.0: the second batch of reference biographies adds sections.
+ assert.equal(sections,93);
 });
 
 test('all seven houses retain their memberships, governments, branches, related houses and sources',async()=>{

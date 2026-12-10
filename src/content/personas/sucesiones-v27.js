@@ -32,12 +32,6 @@ export const SUCESIONES_V27 = {
   "WEN3": {
     "resumen": "La muerte violenta de Wenceslao III extinguió la línea masculina de los Přemysl que gobernaba Bohemia. Sus pretensiones sobre Polonia y Hungría muestran el alcance y la fragilidad de aquella expansión dinástica."
   },
-  "CASI3": {
-    "resumen": "Reforzó la administración y la legislación de Polonia y promovió la fundación de la universidad de Cracovia. Fue el último rey polaco de la línea principal de los Piast."
-  },
-  "LUIS1": {
-    "resumen": "La herencia de la corona polaca añadió una unión personal a su monarquía húngara. La sucesión de sus hijas María y Eduviges separó después las trayectorias de ambos reinos."
-  },
   "LADI3": {
     "resumen": "Reunió las coronas de Polonia y Hungría en plena expansión otomana. Murió en la batalla de Varna, cuyo desenlace puso fin a la campaña cruzada que encabezaba."
   },
@@ -221,9 +215,6 @@ export const SUCESIONES_V27 = {
   "GASTON4FOIX": {
     "resumen": "Su matrimonio con Leonor de Navarra vinculó la casa de Foix a la sucesión navarra. Combinó sus intereses pirenaicos con el servicio a la monarquía francesa."
   },
-  "MATIAS1HUN": {
-    "resumen": "Fortaleció el ejército y la administración húngaros y disputó territorios a los Habsburgo y a los Jagellón. Su biblioteca y su corte hicieron de Buda un centro del humanismo renacentista."
-  },
   "FELIPEVREUX": {
     "resumen": "Fue rey de Navarra por su matrimonio con Juana II. Participó en campañas peninsulares y murió tras la expedición contra Algeciras."
   },
@@ -386,14 +377,8 @@ export const SUCESIONES_V27 = {
   "JACOBO5ESCOCIA": {
     "resumen": "Buscó afirmar su autoridad frente a la nobleza y sostuvo la alianza francesa. Su muerte dejó la corona a María Estuardo cuando tenía apenas unos días de vida."
   },
-  "FELIPESUABIA": {
-    "resumen": "Fue elegido rey de Romanos en competencia con Otón de Brunswick. Su asesinato interrumpió la recuperación de la posición de los Hohenstaufen."
-  },
   "OTTO4HRE": {
     "resumen": "Su elección rival frente a Felipe de Suabia dividió el espacio imperial. La derrota de Bouvines debilitó decisivamente su posición frente a Federico II."
-  },
-  "CONRADO4HOH": {
-    "resumen": "Heredó los derechos de los Hohenstaufen en Alemania y Sicilia en plena lucha con el papado. Su muerte dejó a Conrado, conocido como Conradino, como heredero de una causa amenazada."
   },
   "GUILLERMOHOLANDA": {
     "resumen": "Fue elegido rey de Romanos frente a los Hohenstaufen. Murió durante una campaña contra los frisones antes de consolidar plenamente su autoridad."

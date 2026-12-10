@@ -102,12 +102,6 @@ export const MONARCAS_MEDIEVALES = Object.freeze({
   "LUIS9": {
     "resumen": "Rey de Francia convertido en modelo de monarca cristiano medieval y posteriormente canonizado. Reforzó la justicia real y dirigió dos cruzadas, muriendo durante la expedición de Túnez."
   },
-  "MANFSIC": {
-    "resumen": "Hijo de Federico II y rey de Sicilia, defendió el poder Hohenstaufen en Italia frente al papado. Murió en Benevento luchando contra Carlos de Anjou."
-  },
-  "PEDRO3AR": {
-    "resumen": "Rey de Aragón cuya intervención en Sicilia tras las Vísperas Sicilianas extendió la influencia aragonesa por el Mediterráneo. Su reinado abrió un largo conflicto con los Anjou y el papado."
-  },
   "FEL4FRA": {
     "resumen": "Rey de Francia que reforzó la administración y la autoridad de la Corona. Su conflicto con Bonifacio VIII y la caída de los templarios simbolizan la creciente fuerza de la monarquía francesa."
   },
@@ -203,9 +197,6 @@ export const MONARCAS_MEDIEVALES = Object.freeze({
   },
   "ALF5PORT": {
     "resumen": "Rey de Portugal implicado en campañas norteafricanas y en la disputa por la sucesión castellana. Su matrimonio con Juana la Beltraneja lo llevó a enfrentarse políticamente a Isabel I y Fernando."
-  },
-  "JORGEPODE": {
-    "resumen": "Rey de Bohemia de origen no dinástico y uno de los principales gobernantes husitas. Intentó mantener un difícil equilibrio religioso y diplomático en la Europa central del siglo XV."
   },
   "VYTAUTASLIT": {
     "resumen": "Gran duque de Lituania que llevó el poder lituano a una de sus mayores extensiones. Su cooperación y rivalidad con Ladislao Jagellón definieron la política de la unión polaco-lituana."

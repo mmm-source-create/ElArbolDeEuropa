@@ -617,16 +617,6 @@ export const REFERENCIAS_BIOGRAFIAS = Object.freeze({
    "url": "https://www.britannica.com/biography/Sigismund-Holy-Roman-emperor"
   }
  ],
- "MATIAS1HUN": [
-  {
-   "titulo": "Deutsche Biographie",
-   "url": "https://www.deutsche-biographie.de/118579029.html"
-  },
-  {
-   "titulo": "Encyclopaedia Britannica",
-   "url": "https://www.britannica.com/biography/Matthias-I"
-  }
- ],
  "ALF5ARAG": [
   {
    "titulo": "Real Academia de la Historia · Diccionario Biográfico español",
