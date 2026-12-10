@@ -183,6 +183,10 @@ html[data-eade-theme="dark"] .public-gnonai-dots { fill: #12151d; }
 }
 .public-info-card h2 { margin: 0 0 12px; font: 600 var(--fs-2xl, 22px)/1.08 var(--eade-serif, 'Iowan Old Style', Georgia, serif); color: var(--eade-ink, #2c2620); }
 .public-info-card p { margin: 8px 0; color: var(--eade-muted, #665d4e); font-size: var(--fs-sm, 12px); line-height: 1.65; }
+.public-ack-people { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; }
+.public-ack-people details { border-radius: 12px; background: #f1eadc; padding: 6px 12px; max-width: 100%; }
+.public-ack-people summary { cursor: pointer; font-weight: 700; color: var(--eade-wine, #7a2e2e); }
+.public-ack-people details p { margin: 6px 0 2px; font-size: var(--fs-xs, 12px); }
 .public-info-links { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 7px; }
 .public-info-links a { display: inline-flex; align-items: center; gap: 4px; padding: 6px 8px; border-radius: 999px; background: #f1eadc; color: var(--eade-wine, #7a2e2e); font-size: var(--fs-2xs, 10px); font-weight: 700; text-decoration: none; }
 @media (max-width: 760px) { .public-info-grid { grid-template-columns: 1fr; } }

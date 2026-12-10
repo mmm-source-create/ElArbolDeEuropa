@@ -117,3 +117,5 @@ html[data-eade-theme="dark"] .project-modal :is(.europe-year-action,.europe-pers
 /* Base geography follows the theme while historical authority colours stay stable. */
 html[data-eade-theme="dark"] .mapa-stage{--atlas-sea:#24221f;--atlas-land:#2e2a26;--atlas-credit:#d3c5ae}
 html[data-eade-theme="dark"] .mapa-wrapper [data-atlas-selected]{stroke:var(--eade-gold)!important}
+html[data-eade-theme="dark"] .public-site .public-ack-people details{background:var(--eade-paper-soft);border:1px solid var(--eade-border)}
+html[data-eade-theme="dark"] .public-site .public-ack-people summary{color:var(--eade-wine-dark)}
