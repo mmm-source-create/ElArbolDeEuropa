@@ -31,7 +31,7 @@ test('second 100 editions are disjoint and preserve every record, relation, biog
  for(const key of ['padres','conyuges','hijos','relacionadosDinastia','contemporaneos'])assert.deepEqual(en[key].map(p=>p.id),s[key].map(p=>p.id));
  assert(en.translationComplete&&en.summary&&en.role);assert.equal(en.biografiaExtensa.length,(s.biografiaExtensa||[]).length);sections+=en.biografiaExtensa.length;assert.equal(s.nombre,review.after.nombre);
  assert.equal(translatedEquivalent(`/en/person/${r.en}`,'es'),`/es/persona/${r.es}`);
- }assert.equal(sections,35); // 6.1.3: Hus and Gutenberg have three sections each, not two.
+ }assert.equal(sections,57); // 6.1.3: Hus and Gutenberg have three sections each, not two. 7.12.0: long reference biographies replace short ones.
  // // V6.0.5 adds Maximilian III’s three sourced chapters.
 });
 test('seven further houses retain all memberships, governments, related houses, branches and sources',async()=>{

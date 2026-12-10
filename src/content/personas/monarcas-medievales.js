@@ -1,8 +1,5 @@
 // Contenido editorial separado de la base genealógica.
 export const MONARCAS_MEDIEVALES = Object.freeze({
-  "FED2HOH": {
-    "resumen": "Emperador Hohenstaufen, rey de Sicilia y de Jerusalén, figura excepcional de la política mediterránea del siglo XIII. Su conflicto con el papado y su corte siciliana marcaron toda una época."
-  },
   "ALF10": {
     "resumen": "Rey de Castilla y León, célebre por su programa cultural, jurídico y científico. Su corte impulsó una de las mayores empresas intelectuales de la Europa medieval."
   },
@@ -17,12 +14,6 @@ export const MONARCAS_MEDIEVALES = Object.freeze({
   },
   "ISAB1CAST": {
     "resumen": "Reina de Castilla y una de las figuras centrales de la formación de la Monarquía Hispánica. Gobernó junto a Fernando de Aragón y presidió una etapa decisiva de expansión política y territorial."
-  },
-  "FEL3BORG": {
-    "resumen": "Duque de Borgoña y constructor de un poderoso estado territorial entre Francia y el Imperio. Su corte fue una de las más brillantes de la Europa del siglo XV."
-  },
-  "CAR1BORG": {
-    "resumen": "Último gran duque Valois de Borgoña. Murió ante Nancy en 1477; la Corona francesa incorporó el ducado, mientras su hija María heredó derechos sobre los Países Bajos y el Franco Condado. La herencia se disputó y no permaneció como un Estado unido."
   },
   "MARIABORG": {
     "resumen": "Heredera de Carlos el Temerario desde 1477 y duquesa titular de Borgoña. Su matrimonio con Maximiliano de Habsburgo vinculó a esa casa con los Países Bajos borgoñones. La disputa con Francia por el ducado, el Franco Condado y Artois impide presentar toda la herencia como territorio que gobernó sin interrupciones."
@@ -111,12 +102,6 @@ export const MONARCAS_MEDIEVALES = Object.freeze({
   "LUIS9": {
     "resumen": "Rey de Francia convertido en modelo de monarca cristiano medieval y posteriormente canonizado. Reforzó la justicia real y dirigió dos cruzadas, muriendo durante la expedición de Túnez."
   },
-  "ROD1HAB": {
-    "resumen": "Rey de Romanos que abrió el ascenso político de los Habsburgo. Su victoria sobre Otakar II permitió a su familia establecerse en Austria, base del futuro poder dinástico habsbúrgico."
-  },
-  "OTAK2": {
-    "resumen": "Rey de Bohemia que construyó un poderoso dominio centroeuropeo y llegó a controlar Austria. Su derrota y muerte frente a Rodolfo de Habsburgo en Marchfeld cambió el equilibrio dinástico del Imperio."
-  },
   "MANFSIC": {
     "resumen": "Hijo de Federico II y rey de Sicilia, defendió el poder Hohenstaufen en Italia frente al papado. Murió en Benevento luchando contra Carlos de Anjou."
   },
@@ -131,9 +116,6 @@ export const MONARCAS_MEDIEVALES = Object.freeze({
   },
   "JAIME2AR": {
     "resumen": "Rey de Aragón que consolidó la proyección mediterránea de la Corona tras la crisis siciliana. Su diplomacia y sus alianzas situaron a la casa de Aragón en el centro de la política del Mediterráneo occidental."
-  },
-  "LUIS4": {
-    "resumen": "Emperador de la casa de Wittelsbach cuya lucha por la corona alemana desembocó en un prolongado conflicto con el papado. Su reinado reflejó la fractura política del Sacro Imperio en el siglo XIV."
   },
   "ENRIQ7": {
     "resumen": "Primer emperador de la casa de Luxemburgo. Intentó restaurar la autoridad imperial en Italia, pero su temprana muerte dejó incompleto un proyecto que anticipaba el ascenso de su dinastía."

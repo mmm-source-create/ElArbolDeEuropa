@@ -32,7 +32,8 @@ test('the reviewed 100 are distinct complete editions with preserved records and
  }
  // 6.1.2: Saladin's full biography adds three sections.
  // 6.3.7: Henry III gains three bilingual chapters.
- assert.equal(sections,51);
+ // 7.12.0: ten long reference biographies (Staufen, Rudolf I, Burgundy) add sections.
+ assert.equal(sections,70);
 });
 
 test('all seven houses retain their memberships, governments, branches, related houses and sources',async()=>{

@@ -239,40 +239,6 @@ export const REFERENCIAS_BIOGRAFIAS = Object.freeze({
    "url": "https://www.britannica.com/biography/Philip-IV-king-of-Spain-and-Portugal"
   }
  ],
- "FED2HOH": [
-  {
-   "titulo": "Treccani · Dizionario Biografico degli Italiani",
-   "url": "https://www.treccani.it/enciclopedia/federico-ii-di-svevia-imperatore-re-di-sicilia-e-di-gerusalemme-re-dei-romani_(Dizionario-Biografico)"
-  },
-  {
-   "titulo": "Deutsche Biographie",
-   "url": "https://www.deutsche-biographie.de/118535765.html"
-  },
-  {
-   "titulo": "Encyclopaedia Britannica",
-   "url": "https://www.britannica.com/biography/Frederick-II-Holy-Roman-emperor"
-  }
- ],
- "CAR1BORG": [
-  {
-   "titulo": "Deutsche Biographie",
-   "url": "https://www.deutsche-biographie.de/118560026.html"
-  },
-  {
-   "titulo": "Encyclopaedia Britannica",
-   "url": "https://www.britannica.com/biography/Charles-duke-of-Burgundy"
-  }
- ],
- "FEL3BORG": [
-  {
-   "titulo": "Deutsche Biographie",
-   "url": "https://www.deutsche-biographie.de/118742167.html"
-  },
-  {
-   "titulo": "Encyclopaedia Britannica",
-   "url": "https://www.britannica.com/biography/Philip-III-duke-of-Burgundy"
-  }
- ],
  "FRAN1FRA": [
   {
    "titulo": "Deutsche Biographie",
