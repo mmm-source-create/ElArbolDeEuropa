@@ -718,6 +718,7 @@
 /en/person/albert-of-saxony
 /en/person/albert-of-sweden
 /en/person/albert-v-of-bavaria
+/en/person/albert-vi-of-austria
 /en/person/albert-vi-of-bavaria-leuchtenberg
 /en/person/albert-vii-archduke-of-austria
 /en/person/albert-vii-of-mecklenburg
@@ -860,6 +861,7 @@
 /en/person/anna-colonna
 /en/person/anna-d-este
 /en/person/anna-dandolo
+/en/person/anna-de-medici
 /en/person/anna-jablonowska
 /en/person/anna-jagiellon
 /en/person/anna-jagiellon-annapolpom
@@ -873,6 +875,7 @@
 /en/person/anna-of-austria-queen-of-spain
 /en/person/anna-of-bavaria
 /en/person/anna-of-bohemia
+/en/person/anna-of-brunswick
 /en/person/anna-of-russia
 /en/person/anna-of-saxony
 /en/person/anna-of-tyrol
@@ -896,6 +899,7 @@
 /en/person/anne-neville
 /en/person/anne-of-alencon
 /en/person/anne-of-austria
+/en/person/anne-of-austria-duchess-of-saxony
 /en/person/anne-of-auvergne
 /en/person/anne-of-bohemia-and-hungary
 /en/person/anne-of-bourbon-la-marche
@@ -1181,6 +1185,7 @@
 /en/person/carlota-christina-from-brunswick-wolfenbuttel
 /en/person/carlota-de-laval
 /en/person/carlota-joaquina-of-spain
+/en/person/caroline-augusta-of-bavaria
 /en/person/caroline-bonaparte
 /en/person/caroline-matilda-of-great-britain
 /en/person/caroline-of-ansbach
@@ -1216,6 +1221,7 @@
 /en/person/catherine-of-brandenburg-kustrin
 /en/person/catherine-of-brandenburg-princess-of-transylvania
 /en/person/catherine-of-brunswick-luneburg
+/en/person/catherine-of-burgundy
 /en/person/catherine-of-cleves
 /en/person/catherine-of-courtenay
 /en/person/catherine-of-gorizia
@@ -1228,6 +1234,7 @@
 /en/person/catherine-of-pomerania
 /en/person/catherine-of-portugal
 /en/person/catherine-of-saxe-lauenburg
+/en/person/catherine-of-saxony
 /en/person/catherine-of-sweden
 /en/person/catherine-of-valois
 /en/person/catherine-of-valois-catval
@@ -1601,6 +1608,7 @@
 /en/person/eleanor-of-navarre
 /en/person/eleanor-of-portugal
 /en/person/eleanor-of-provence
+/en/person/eleanor-of-scotland
 /en/person/eleanor-of-sicily
 /en/person/eleanor-of-toledo
 /en/person/eleanor-of-trastamara
@@ -1613,6 +1621,7 @@
 /en/person/eleonora-de-medici
 /en/person/eleonora-fieschi
 /en/person/eleonora-gonzaga
+/en/person/eleonora-gonzaga-nevers
 /en/person/eleonore-maria-josefa-of-austria
 /en/person/elisa-bonaparte
 /en/person/elisabeth-amalie-of-hesse-darmstadt
@@ -1625,7 +1634,9 @@
 /en/person/elisabeth-of-hesse-marburg
 /en/person/elisabeth-of-nuremberg
 /en/person/elisabeth-of-silesia
+/en/person/elisabeth-of-the-palatinate
 /en/person/elisabeth-of-valois
+/en/person/elisabeth-of-wurttemberg
 /en/person/elisabetta-gonzaga
 /en/person/elisabetta-visconti
 /en/person/elizabeth-butler
@@ -1755,6 +1766,7 @@
 /en/person/feodor-iii-of-russia
 /en/person/feodor-nikitich-romanov
 /en/person/feodosia-mstislavna
+/en/person/ferdinand-charles-of-austria-este
 /en/person/ferdinand-charles-of-austria-tyrol
 /en/person/ferdinand-i-of-aragon
 /en/person/ferdinand-i-of-braganza
@@ -1924,6 +1936,7 @@
 /en/person/frederick-iii-of-the-holy-roman-empire
 /en/person/frederick-iii-of-the-palatinate
 /en/person/frederick-iv-de-holstein-gottorp
+/en/person/frederick-iv-of-austria
 /en/person/frederick-iv-of-denmark
 /en/person/frederick-iv-of-holstein-gottorp
 /en/person/frederick-iv-of-lorraine
@@ -2387,6 +2400,7 @@
 /en/person/isabella-of-mar
 /en/person/isabella-of-montferrat
 /en/person/isabella-of-naples
+/en/person/isabella-of-parma
 /en/person/isabella-of-portugal
 /en/person/isabella-of-portugal-isabport2
 /en/person/isabella-of-portugal-isabport3
@@ -2695,6 +2709,7 @@
 /en/person/john-of-randazzo
 /en/person/john-of-saxony
 /en/person/john-of-the-palatinate-neumarkt
+/en/person/john-prince-of-asturias
 /en/person/john-sigismund-of-brandenburg
 /en/person/john-sigismund-zapolya
 /en/person/john-talbot
@@ -2841,6 +2856,7 @@
 /en/person/leopold-ii-of-the-holy-roman-empire
 /en/person/leopold-iii-frederick-francis-of-anhalt-dessau
 /en/person/leopold-iii-of-austria
+/en/person/leopold-iv-of-austria
 /en/person/leopold-of-lorraine
 /en/person/leopold-v-of-austria-tyrol
 /en/person/leopold-vi-of-babenberg
@@ -2981,6 +2997,7 @@
 /en/person/luisa-borja
 /en/person/luisa-de-guzman
 /en/person/luisa-de-savoy
+/en/person/luisa-of-naples-and-sicily
 /en/person/maddalena-visconti
 /en/person/madeleine-de-la-tour-d-auvergne
 /en/person/magdalena-of-saxony
@@ -3116,6 +3133,7 @@
 /en/person/marguerite-louise-of-orleans
 /en/person/marguerite-of-navarre
 /en/person/maria-amalia-of-austria
+/en/person/maria-amalia-of-austria-duchess-of-parma
 /en/person/maria-amalia-of-saxony
 /en/person/maria-ana-of-austria
 /en/person/maria-ana-of-bavaria
@@ -3132,6 +3150,7 @@
 /en/person/maria-antonia-walpurgis-of-bavaria
 /en/person/maria-beatrice-d-este
 /en/person/maria-cancellieri-del-bufalo
+/en/person/maria-carolina-of-austria
 /en/person/maria-casimira-de-la-grange-d-arquien
 /en/person/maria-christina-albertina-of-saxony
 /en/person/maria-christina-duchess-of-teschen
@@ -3158,10 +3177,13 @@
 /en/person/maria-gonzaga
 /en/person/maria-i-of-portugal
 /en/person/maria-josepha-of-austria
+/en/person/maria-josepha-of-bavaria
 /en/person/maria-josepha-of-saxony
 /en/person/maria-lascaris
 /en/person/maria-laskarina
 /en/person/maria-leopoldina-of-austria
+/en/person/maria-leopoldine-of-austria-tyrol
+/en/person/maria-ludovica-of-austria-este
 /en/person/maria-luisa-gabriela-de-savoy
 /en/person/maria-luisa-gabriella-of-savoy
 /en/person/maria-luisa-of-parma
@@ -3205,6 +3227,7 @@
 /en/person/maria-tellez-de-meneses
 /en/person/maria-teresa-rafaela-of-spain
 /en/person/maria-theresa-of-austria
+/en/person/maria-theresa-of-naples-and-sicily
 /en/person/maria-theresa-of-spain
 /en/person/maria-vittoria-francesca-of-savoy
 /en/person/maria-voichita
@@ -3325,6 +3348,7 @@
 /en/person/maurice-of-saxony
 /en/person/maurice-of-saxony-moritzsax
 /en/person/mauritius-of-hesse-kassel
+/en/person/maximilian-francis-of-austria
 /en/person/maximilian-i
 /en/person/maximilian-i-of-bavaria
 /en/person/maximilian-ii
@@ -3606,6 +3630,7 @@
 /en/person/philippe-i-duke-of-orleans
 /en/person/philippe-ii-of-orleans
 /en/person/philippe-villiers-de-l-isle-adam
+/en/person/philippine-welser
 /en/person/piccarda-bueri
 /en/person/pier-luigi-de-borgia
 /en/person/pier-luigi-farnese
@@ -3822,6 +3847,7 @@
 /en/person/sigismund-ii-augustus
 /en/person/sigismund-iii-vasa
 /en/person/sigismund-kestutaitis
+/en/person/sigismund-of-austria-tyrol
 /en/person/sigismund-of-bavaria
 /en/person/sigismund-of-luxembourg
 /en/person/sigismund-rakoczi
@@ -7396,6 +7422,7 @@
 /es/persona/alberto-iv-de-baviera
 /es/persona/alberto-iv-de-habsburgo
 /es/persona/alberto-v-de-baviera
+/es/persona/alberto-vi-de-austria
 /es/persona/alberto-vi-de-baviera-leuchtenberg
 /es/persona/alberto-vii-de-austria
 /es/persona/alberto-vii-de-mecklemburgo
@@ -7523,6 +7550,7 @@
 /es/persona/ana-de-austria-anaaustriabav
 /es/persona/ana-de-austria-anaaustriafra
 /es/persona/ana-de-austria-anaaustriavasa
+/es/persona/ana-de-austria-duquesa-de-sajonia
 /es/persona/ana-de-auvernia
 /es/persona/ana-de-baviera
 /es/persona/ana-de-bohemia
@@ -7531,6 +7559,7 @@
 /es/persona/ana-de-borgona
 /es/persona/ana-de-brandeburgo
 /es/persona/ana-de-bretana
+/es/persona/ana-de-brunswick
 /es/persona/ana-de-brunswick-grubenhagen
 /es/persona/ana-de-chipre
 /es/persona/ana-de-cleveris
@@ -7546,6 +7575,7 @@
 /es/persona/ana-de-hungria-anarost
 /es/persona/ana-de-julich-cleveris-berg
 /es/persona/ana-de-lituania
+/es/persona/ana-de-medici
 /es/persona/ana-de-prusia
 /es/persona/ana-de-rusia
 /es/persona/ana-de-saboya
@@ -7919,6 +7949,7 @@
 /es/persona/carlota-de-laval
 /es/persona/carlota-de-saboya
 /es/persona/carlota-joaquina-de-espana
+/es/persona/carolina-augusta-de-baviera
 /es/persona/carolina-bonaparte
 /es/persona/carolina-de-brandeburgo-ansbach
 /es/persona/carolina-matilde-de-gran-bretana
@@ -7935,6 +7966,7 @@
 /es/persona/catalina-de-austria-cataustriapol
 /es/persona/catalina-de-bohemia
 /es/persona/catalina-de-borbon-duquesa-de-gueldres
+/es/persona/catalina-de-borgona
 /es/persona/catalina-de-brandeburgo
 /es/persona/catalina-de-brandeburgo-kustrin
 /es/persona/catalina-de-brandeburgo-princesa-de-transilvania
@@ -7952,6 +7984,7 @@
 /es/persona/catalina-de-pomerania
 /es/persona/catalina-de-portugal
 /es/persona/catalina-de-roet
+/es/persona/catalina-de-sajonia
 /es/persona/catalina-de-sajonia-lauenburgo
 /es/persona/catalina-de-suecia
 /es/persona/catalina-de-valois-catalinaval
@@ -8441,6 +8474,7 @@
 /es/persona/federico-iii-de-sajonia
 /es/persona/federico-iii-de-sicilia
 /es/persona/federico-iii-del-palatinado
+/es/persona/federico-iv-de-austria
 /es/persona/federico-iv-de-dinamarca
 /es/persona/federico-iv-de-holstein-gottorp
 /es/persona/federico-iv-de-lorena
@@ -8503,6 +8537,7 @@
 /es/persona/felipe-vi-de-francia
 /es/persona/feodosia-mstislavna
 /es/persona/fernando-alvarez-de-toledo-y-pimentel
+/es/persona/fernando-carlos-de-austria-este
 /es/persona/fernando-carlos-de-austria-tirol
 /es/persona/fernando-carlos-gonzaga
 /es/persona/fernando-de-austria
@@ -8538,6 +8573,7 @@
 /es/persona/ferrante-gonzaga
 /es/persona/filiberto-i-de-saboya
 /es/persona/filiberto-ii-de-saboya
+/es/persona/filipina-welser
 /es/persona/fingen-maccarthy
 /es/persona/fiodor-i-de-rusia
 /es/persona/fiodor-ii-de-rusia
@@ -8983,6 +9019,7 @@
 /es/persona/isabel-de-monferrato
 /es/persona/isabel-de-napoles
 /es/persona/isabel-de-nuremberg
+/es/persona/isabel-de-parma
 /es/persona/isabel-de-pomerania
 /es/persona/isabel-de-portugal-isabport2
 /es/persona/isabel-de-portugal-isabport3
@@ -8999,8 +9036,10 @@
 /es/persona/isabel-de-valois-isabval2
 /es/persona/isabel-de-viseo
 /es/persona/isabel-de-warenne
+/es/persona/isabel-de-wurtemberg
 /es/persona/isabel-de-york
 /es/persona/isabel-de-zuniga-y-pimentel
+/es/persona/isabel-del-palatinado
 /es/persona/isabel-estuardo
 /es/persona/isabel-farnesio
 /es/persona/isabel-farnesio-princesa-de-parma
@@ -9188,6 +9227,7 @@
 /es/persona/juan-cristobal-tarnowski
 /es/persona/juan-de-albret
 /es/persona/juan-de-albret-vizconde-de-tartas
+/es/persona/juan-de-aragon-y-castilla
 /es/persona/juan-de-balliol
 /es/persona/juan-de-borgona
 /es/persona/juan-de-borja-y-cattanei
@@ -9469,6 +9509,7 @@
 /es/persona/leonor-de-castilla-leonorcasting
 /es/persona/leonor-de-castro
 /es/persona/leonor-de-comminges
+/es/persona/leonor-de-escocia
 /es/persona/leonor-de-guzman
 /es/persona/leonor-de-habsburgo
 /es/persona/leonor-de-inglaterra
@@ -9483,6 +9524,7 @@
 /es/persona/leonor-de-viseo
 /es/persona/leonor-gonzaga
 /es/persona/leonor-gonzaga-duquesa-de-urbino
+/es/persona/leonor-gonzaga-nevers
 /es/persona/leonor-i-de-navarra
 /es/persona/leonor-magdalena-del-palatinado-neoburgo
 /es/persona/leonor-maria-josefa-de-austria
@@ -9496,6 +9538,7 @@
 /es/persona/leopoldo-ii-del-sacro-imperio
 /es/persona/leopoldo-iii-de-austria
 /es/persona/leopoldo-iii-federico-francisco-de-anhalt-dessau
+/es/persona/leopoldo-iv-de-austria
 /es/persona/leopoldo-o-donnell
 /es/persona/leopoldo-v-de-austria-tirol
 /es/persona/leopoldo-vi-de-babenberg
@@ -9615,6 +9658,7 @@
 /es/persona/luisa-de-lorena-vaudemont
 /es/persona/luisa-de-mecklemburgo-gustrow
 /es/persona/luisa-de-mecklemburgo-strelitz
+/es/persona/luisa-de-napoles
 /es/persona/luisa-de-saboya
 /es/persona/luisa-enriqueta-de-orange-nassau
 /es/persona/luisa-francisca-de-guzman
@@ -9750,6 +9794,7 @@
 /es/persona/margarita-violante-de-saboya
 /es/persona/maria-adelaida-de-saboya
 /es/persona/maria-amalia-de-austria
+/es/persona/maria-amalia-de-austria-duquesa-de-parma
 /es/persona/maria-amalia-de-sajonia
 /es/persona/maria-ana-de-austria-gobernadora-de-los-paises-bajos
 /es/persona/maria-ana-de-austria-mariaanaautmaxbav
@@ -9765,6 +9810,7 @@
 /es/persona/maria-antonieta-de-austria
 /es/persona/maria-beatriz-de-este
 /es/persona/maria-cancellieri-del-bufalo
+/es/persona/maria-carolina-de-austria
 /es/persona/maria-casimira-de-la-grange-d-arquien
 /es/persona/maria-comnena
 /es/persona/maria-cristina-albertina-de-sajonia
@@ -9848,13 +9894,16 @@
 /es/persona/maria-isabel-de-austria-gobernadora-de-los-paises-bajos
 /es/persona/maria-isabel-de-sajonia
 /es/persona/maria-josefa-de-austria
+/es/persona/maria-josefa-de-baviera
 /es/persona/maria-josefa-de-sajonia
 /es/persona/maria-juana-bautista-de-saboya-nemours
 /es/persona/maria-lascaris
 /es/persona/maria-leonor-de-brandeburgo
 /es/persona/maria-leonor-de-cleveris
 /es/persona/maria-leopoldina-de-austria
+/es/persona/maria-leopoldina-de-austria-tirol
 /es/persona/maria-leszczynska
+/es/persona/maria-ludovica-de-austria-este
 /es/persona/maria-luisa-de-austria-duquesa-de-parma
 /es/persona/maria-luisa-de-borbon-reina-de-etruria
 /es/persona/maria-luisa-de-espana
@@ -9871,6 +9920,7 @@
 /es/persona/maria-tellez-de-meneses
 /es/persona/maria-teresa-de-austria-mariateresaesp
 /es/persona/maria-teresa-de-austria-mariateresahab
+/es/persona/maria-teresa-de-napoles
 /es/persona/maria-teresa-rafaela-de-espana
 /es/persona/maria-tudor
 /es/persona/maria-victoria-francisca-de-saboya
@@ -9941,6 +9991,7 @@
 /es/persona/mauricio-de-sajonia-mauricesaxmarshal
 /es/persona/mauricio-de-sajonia-moritzsax
 /es/persona/maximiliano-felipe-jeronimo-de-baviera-leuchtenberg
+/es/persona/maximiliano-francisco-de-austria
 /es/persona/maximiliano-i
 /es/persona/maximiliano-i-de-baviera
 /es/persona/maximiliano-ii
@@ -10333,6 +10384,7 @@
 /es/persona/sebastian-i-de-portugal
 /es/persona/sebastiano-venier
 /es/persona/segismundo-bathory
+/es/persona/segismundo-de-austria-tirol
 /es/persona/segismundo-de-baviera
 /es/persona/segismundo-de-luxemburgo
 /es/persona/segismundo-francisco-de-austria-tirol
