@@ -41,20 +41,6 @@ export const REFERENCIAS_BIOGRAFIAS = Object.freeze({
  "ZYGIMANTASLIT":[{"titulo":"VLE · Segismundo Kęstutaitis","url":"https://www.vle.lt/straipsnis/zygimantas-kestutaitis/"}],
  "DAUMANTASPSKOV":[{"titulo":"VLE · Daumantas de Pskov","url":"https://www.vle.lt/straipsnis/pskovo-istorija/"}],
 
- "CARLOS5": [
-  {
-   "titulo": "Real Academia de la Historia · Diccionario Biográfico español",
-   "url": "https://dbe.rah.es/biografias/10728/carlos-i-de-espana-y-v-de-alemania"
-  },
-  {
-   "titulo": "Deutsche Biographie",
-   "url": "https://www.deutsche-biographie.de/118560093.html"
-  },
-  {
-   "titulo": "Encyclopaedia Britannica",
-   "url": "https://www.britannica.com/biography/Charles-V-Holy-Roman-emperor"
-  }
- ],
  "FEL2ESP": [
   {
    "titulo": "Real Academia de la Historia · Diccionario Biográfico español",
@@ -123,20 +109,6 @@ export const REFERENCIAS_BIOGRAFIAS = Object.freeze({
   {
    "titulo": "Encyclopaedia Britannica",
    "url": "https://www.britannica.com/biography/Maximilian-I-Holy-Roman-emperor"
-  }
- ],
- "FERN1EMP": [
-  {
-   "titulo": "Real Academia de la Historia · Diccionario Biográfico español",
-   "url": "https://dbe.rah.es/biografias/10081/fernando-i-de-austria"
-  },
-  {
-   "titulo": "Deutsche Biographie",
-   "url": "https://www.deutsche-biographie.de/118532502.html"
-  },
-  {
-   "titulo": "Encyclopaedia Britannica",
-   "url": "https://www.britannica.com/biography/Ferdinand-I-Holy-Roman-emperor"
   }
  ],
  "FEL5ESP": [
@@ -417,16 +389,6 @@ export const REFERENCIAS_BIOGRAFIAS = Object.freeze({
   {
    "titulo": "Encyclopaedia Britannica",
    "url": "https://www.britannica.com/biography/Gustav-II-Adolf"
-  }
- ],
- "CRISTINASUE": [
-  {
-   "titulo": "Deutsche Biographie",
-   "url": "https://www.deutsche-biographie.de/118520652.html"
-  },
-  {
-   "titulo": "Encyclopaedia Britannica",
-   "url": "https://www.britannica.com/biography/Christina-queen-of-Sweden"
   }
  ],
  "ENRIQ4FRA": [

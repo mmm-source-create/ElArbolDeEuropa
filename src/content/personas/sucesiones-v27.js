@@ -41,9 +41,6 @@ export const SUCESIONES_V27 = {
   "ADOLFN": {
     "resumen": "Fue elegido rey de Romanos como alternativa a candidatos de casas más poderosas. Los electores acabaron deponiéndolo y murió luchando contra Alberto de Habsburgo."
   },
-  "JUAN1B": {
-    "resumen": "Su matrimonio con Isabel de Bohemia asentó a los Luxemburgo en el trono de Praga. Participó en campañas por toda Europa y murió en Crécy, aun habiendo perdido la vista."
-  },
   "JUAN1BR": {
     "resumen": "La victoria de Worringen afianzó su dominio sobre Limburgo. Su trayectoria ilustra la importancia de las alianzas nobiliarias y urbanas en los principados de los Países Bajos."
   },

@@ -14,6 +14,7 @@ import {NOTES_703} from '../../evidence/governments703.js';
 import {NOTES_704} from '../../evidence/governmentDates704.js';
 import DATE_NOTES_703 from '../../content/v703/dateNotes.json' with {type: 'json'};
 import DATE_NOTES_720 from '../../content/v720/dateNotes.json' with {type: 'json'};
+import DATE_NOTES_7140 from '../../content/v7140/dateNotes.json' with {type: 'json'};
 import DATE_NOTES_730 from '../../content/v730/dateNotes.json' with {type: 'json'};
 import DATE_NOTES_731 from '../../content/v731/dateNotes.json' with {type: 'json'};
 import DATE_NOTES_752 from '../../content/v752/dateNotes.json' with {type: 'json'};
@@ -71,6 +72,8 @@ export const PROFILE_LABELS = {
  'Tirol y Austria Anterior':'Tyrol and the Austrian Forelands',
  // 7.0.2
  'Gran duque de Berg':'Grand Duke of Berg',
+ // 7.14.0
+ 'Abadesa / Compositora':'Abbess / Composer','Pintora':'Painter',
  // 7.2.0
  'Filósofo / Médico':'Philosopher / Physician',
  // 7.9.1
@@ -154,7 +157,7 @@ export const ENGLISH_NAMES = {
 
 export const PROFILE_NOTES = {
  ...NOTES_6311,
- ...NOTES_641, ...NOTES_642, ...MAP_NOTES_642, ...NOTES_645, ...NOTES_646, ...NOTES_651, ...NOTES_652, ...NOTES_653, ...NOTES_654, ...NOTES_655, ...NOTES_660, ...NOTES_680, ...NOTES_690, ...DATE_NOTES_690, ...NOTES_701, ...NOTES_702, ...DATE_NOTES_702, ...NOTES_704, ...NOTES_703, ...DATE_NOTES_703, ...DATE_NOTES_720, ...DATE_NOTES_730, ...DATE_NOTES_731, ...DATE_NOTES_752, ...DATE_NOTES_760, ...DATE_NOTES_770, ...DATE_NOTES_780, ...DATE_NOTES_790, ...DATE_NOTES_7100, ...DATE_NOTES_791, ...NOTES_6100,
+ ...NOTES_641, ...NOTES_642, ...MAP_NOTES_642, ...NOTES_645, ...NOTES_646, ...NOTES_651, ...NOTES_652, ...NOTES_653, ...NOTES_654, ...NOTES_655, ...NOTES_660, ...NOTES_680, ...NOTES_690, ...DATE_NOTES_690, ...NOTES_701, ...NOTES_702, ...DATE_NOTES_702, ...NOTES_704, ...NOTES_703, ...DATE_NOTES_703, ...DATE_NOTES_720, ...DATE_NOTES_730, ...DATE_NOTES_731, ...DATE_NOTES_752, ...DATE_NOTES_760, ...DATE_NOTES_770, ...DATE_NOTES_780, ...DATE_NOTES_790, ...DATE_NOTES_7100, ...DATE_NOTES_791, ...DATE_NOTES_7140, ...NOTES_6100,
  ...NOTES_622,
  ...NOTES_636,
  ...NOTES_637,...NOTES_638,...NOTES_ARCHDUCAL_638,
