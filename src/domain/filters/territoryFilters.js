@@ -81,6 +81,8 @@ export const TERRITORIOS_SUB = {
     "Montbéliard", "Núremberg", "Pfirt", "Sajonia-Lauenburgo",
     // 7.5.3
     "Bar", "Colonia · ciudad y arzobispo", "Electorado de Salzburgo", "Gorizia",
+    // 7.17.0
+    "Neuchâtel",
   ],
   Sajonia: ["Sajonia-Coburgo", "Sajonia-Coburgo-Eisenach", "Sajonia-Eisenach", "Sajonia-Gotha", "Sajonia-Weimar", "Meißen"],
   Silesia: ["Brzeg"],
