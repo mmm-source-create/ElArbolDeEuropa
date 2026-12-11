@@ -18,6 +18,7 @@ import {V7111_RECORDS} from './v7111/index.js';
 import {V7120_RECORDS} from './v7120/index.js';
 import {V7130_RECORDS} from './v7130/index.js';
 import {V7140_RECORDS,V7140_NEW_IDS} from './v7140/index.js';
+import {V7170_RECORDS} from './v7170/index.js';
 import {V790_RECORDS} from './v790/index.js';
 import {V791_RECORDS} from './v791/index.js';
 import {V792_RECORDS} from './v792/index.js';
@@ -87,7 +88,7 @@ const ownRecords = {
   },
 };
 
-const records={...ownRecords,...GOVERNOR_RECORDS,...V608_RECORDS,...V615_RECORDS,...V612_RECORDS,...V613_RECORDS,...V622_RECORDS,...V636_RECORDS,...V637_RECORDS,...V6311_RECORDS,...V641_RECORDS,...V642_RECORDS,...V645_RECORDS,...V646_RECORDS,...V651_RECORDS,...V652_RECORDS,...V653_RECORDS,...V654_RECORDS,...V655_RECORDS,...V690_RECORDS,...V702_RECORDS,...V703_RECORDS,...V720_RECORDS,...V731_RECORDS,...V752_RECORDS,...V760_RECORDS,...V770_RECORDS,...V780_RECORDS,...V790_RECORDS,...V7100_RECORDS,...V791_RECORDS,...V792_RECORDS,...V7110_RECORDS,...V7111_RECORDS,...V7120_RECORDS,...V7130_RECORDS,...V7140_RECORDS};
+const records={...ownRecords,...GOVERNOR_RECORDS,...V608_RECORDS,...V615_RECORDS,...V612_RECORDS,...V613_RECORDS,...V622_RECORDS,...V636_RECORDS,...V637_RECORDS,...V6311_RECORDS,...V641_RECORDS,...V642_RECORDS,...V645_RECORDS,...V646_RECORDS,...V651_RECORDS,...V652_RECORDS,...V653_RECORDS,...V654_RECORDS,...V655_RECORDS,...V690_RECORDS,...V702_RECORDS,...V703_RECORDS,...V720_RECORDS,...V731_RECORDS,...V752_RECORDS,...V760_RECORDS,...V770_RECORDS,...V780_RECORDS,...V790_RECORDS,...V7100_RECORDS,...V791_RECORDS,...V792_RECORDS,...V7110_RECORDS,...V7111_RECORDS,...V7120_RECORDS,...V7130_RECORDS,...V7140_RECORDS,...V7170_RECORDS};
 // People whose full biography arrives after their English page: they keep its name.
 export const V612_IDS=[...new Set([...Object.keys(V612_RECORDS),...Object.keys(V613_RECORDS),...Object.keys(V622_RECORDS),...Object.keys(V636_RECORDS),...Object.keys(V637_RECORDS),...Object.keys(V6311_RECORDS),...Object.keys(V641_RECORDS),...Object.keys(V642_RECORDS),...Object.keys(V645_RECORDS),...Object.keys(V646_RECORDS),...Object.keys(V651_RECORDS),...Object.keys(V652_RECORDS),...Object.keys(V653_RECORDS),...Object.keys(V654_RECORDS),...Object.keys(V655_RECORDS),...Object.keys(V690_RECORDS),...Object.keys(V702_RECORDS),...Object.keys(V703_RECORDS),...Object.keys(V720_RECORDS),...Object.keys(V731_RECORDS),...Object.keys(V752_RECORDS),...Object.keys(V760_RECORDS),...Object.keys(V770_RECORDS),...Object.keys(V780_RECORDS),...Object.keys(V790_RECORDS),...Object.keys(V7100_RECORDS),...Object.keys(V791_RECORDS),...Object.keys(V792_RECORDS),...Object.keys(V7110_RECORDS),...Object.keys(V7111_RECORDS),...Object.keys(V7120_RECORDS),...Object.keys(V7130_RECORDS),...Object.keys(V7140_RECORDS).filter(id=>!V7140_NEW_IDS.includes(id))])];
 export const V613_IDS=Object.keys(V613_RECORDS);

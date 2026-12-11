@@ -82,7 +82,6 @@ export const RULER_GAP_REASONS = Object.freeze([
   {label:  "República francesa / Reino de Córcega", from:  1796, through:  1796, kind:  "colectivo"},
   {label:  "Electorado de Colonia", from:  1789, through:  1802, kind:  "eclesiastico"},
   {label:  "Monarquía Hispánica", from:  1809, through:  1813, kind:  "ocupacion", note:  "Celdas de la Monarquía durante la guerra de 1808–1814: José I y Fernando VII son reyes en disputa y el mapa no atribuye la celda a ninguno.", noteEn:  "Cells of the Monarchy during the war of 1808–1814: Joseph I and Ferdinand VII are disputed kings and the map attributes the cell to neither."},
-  {label:  "Gran Ducado de Fráncfort", from:  1810, through:  1812, kind:  "fuera-del-arbol"},
   {label:  "Brabante de los Estados", from:  1789, through:  1794, kind:  "colectivo"},
   {label:  "Desiertos de Kavir y Lut", from:  1789, through:  1815, kind:  "sin-estado"},
   {label:  "Génova", from:  1789, through:  1796, kind:  "colectivo"},
@@ -108,7 +107,6 @@ export const RULER_GAP_REASONS = Object.freeze([
   {label:  "República Septinsular", from:  1800, through:  1806, kind:  "colectivo"},
   {label:  "República del Valais", from:  1802, through:  1809, kind:  "colectivo"},
   {label:  "Principado de Nassau-Orange-Fulda", from:  1803, through:  1805, kind:  "fuera-del-arbol"},
-  {label:  "Estados del príncipe primado Dalberg", from:  1803, through:  1809, kind:  "fuera-del-arbol"},
   {label:  "Islas Jónicas bajo ocupación británica", from:  1809, through:  1815, kind:  "ocupacion"},
   {label:  "Ciudades imperiales de Franconia", from:  1789, through:  1802, kind:  "colectivo"},
   {label:  "Ciudades imperiales de Suabia", from:  1789, through:  1802, kind:  "colectivo"},
@@ -267,7 +265,5 @@ export const RULER_GAP_REASONS = Object.freeze([
   {label:  "Principado de Rheina-Wolbeck", from:  1803, through:  1805, kind:  "fuera-del-arbol"},
   {label:  "Baviera y Palatinado", from:  1804, through:  1805, kind:  "celda-sin-mandato"},
   {label:  "Bocas de Kotor bajo ocupación rusa", from:  1806, through:  1806, kind:  "ocupacion"},
-  {label:  "Principado de Benevento", from:  1806, through:  1814, kind:  "fuera-del-arbol"},
-  {label:  "Principado de Neuchâtel", from:  1806, through:  1813, kind:  "fuera-del-arbol"},
   {label:  "Ciudad libre de Danzig", from:  1807, through:  1813, kind:  "colectivo"},
 ].map(Object.freeze));
