@@ -58,15 +58,17 @@ const historiaUrls = HISTORIAS
   .filter((historia) => historia?.disponible && historia?.titulo)
   .flatMap((historia) => { const base = `/es/historia/${slugPublico(historia.titulo)}`; return [base, ...(historia.pasos || []).map((_, i) => `${base}/capitulo/${i + 1}`)]; });
 
+// 7.15.2: el Desafío queda fuera del sitemap mientras esté oculto.
+const { CHALLENGE_PUBLIC, isChallengePath } = await import("../../src/features/desafio/visibility.js");
 // 6.0.10: homes without the trailing slash (Cloudflare redirects /en/ to /en).
-const englishUrls = englishPaths().map((p) => (p === "/en/" ? "/en" : p));
+const englishUrls = englishPaths().map((p) => (p === "/en/" ? "/en" : p)).filter((p) => CHALLENGE_PUBLIC || !isChallengePath(p));
 
 const catalogoUrls = ["/es/personas", "/es/personas/indice", "/es/dinastias", "/es/territorios", "/es/historias", "/en/people/a-z"];
 // 7.5.0: the page of each day of «Hoy en la Historia», in both languages.
 const { ALL_DAYS, dayPath } = await import("../../src/features/public/onThisDayDates.js");
 const diaUrls = ["es", "en"].flatMap((locale) => ALL_DAYS.map((date) => dayPath(date, locale)));
 const proyectoUrls = ["/es/proyecto", "/es/fuentes", "/es/licencias", "/es/agradecimientos"];
-const experienciaUrls = ["/es/desafio"];
+const experienciaUrls = CHALLENGE_PUBLIC ? ["/es/desafio"] : [];
 
 const paths = [
   "/es",

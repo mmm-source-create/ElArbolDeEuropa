@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[7.15.2](releases/7.15.2.md) oculta el Desafío del sitio público (cabecera, pie, sitemap y `noindex`) mientras se pule; sus páginas siguen abiertas por URL directa. Pendiente: mejorar el Desafío y volver a publicarlo con `CHALLENGE_PUBLIC = true` (`src/features/desafio/visibility.js`). / The Challenge is hidden while it is polished; pending: improve it and switch `CHALLENGE_PUBLIC` back on.
+
 [7.15.1](releases/7.15.1.md) prepara el control del mapa animado desde el laboratorio (reproducir, pausar, ir a un capítulo) con un protocolo propuesto a Moving Polygons; se activará cuando su embed lo admita.
 
 [7.15.0](releases/7.15.0.md) abre un laboratorio de mapas animados de Moving Polygons (`/es/laboratorio/mapas-animados`): el mapa borgoñón de 1363–1648 se carga al hacer clic, con crédito visible y sus 49 capítulos enlazados a las personas del árbol.

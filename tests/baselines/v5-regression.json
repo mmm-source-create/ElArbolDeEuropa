@@ -9098,7 +9098,7 @@
     "counts": {
       "catalogo": 739,
       "dinastia": 570,
-      "english": 5419,
+      "english": 5418,
       "historia": 574,
       "persona": 3219,
       "territorio": 1046
@@ -9113,7 +9113,6 @@
       "/en/": "beda01a5fea28721f327f504a6c5d91b11a8ef43bdfb46bc8384f41bd9160273",
       "/en/about": "a6feb841322d3f48e6ff95aacfab54250a9c7de8e7acb9e0a48ec19be2c05697",
       "/en/acknowledgements": "c2db3866d7fc8261a9ed064e720aa34b3723eaf3fa883781b1f454187cd02f47",
-      "/en/challenge": "4d1c6bfb7f9464c9ed75b7b89709c270cc935e03e138c137ca40e29d966b058a",
       "/en/dynasties": "fe1f45a12fd243967e239879094dda3491c68d217de09fe4eb80a1c850510309",
       "/en/dynasty/acciaiuoli": "b943cd89f25bb887aafab6e83814b5327ebb3e4c8fbb0d0b9ce09e557b76eea5",
       "/en/dynasty/adorno": "a8dac68b23ce09c2646dadfe87acbbd9bd1d312993aabac71432605d781745fe",
@@ -20682,7 +20681,6 @@
       "/en",
       "/en/about",
       "/en/acknowledgements",
-      "/en/challenge",
       "/en/dynasties",
       "/en/dynasty/acciaiuoli",
       "/en/dynasty/adorno",
@@ -26467,7 +26465,6 @@
       "/en/today-in-history/9-september",
       "/es",
       "/es/agradecimientos",
-      "/es/desafio",
       "/es/dinastia/acciaiuoli",
       "/es/dinastia/adorno",
       "/es/dinastia/alagon",
@@ -32254,6 +32251,6 @@
     ],
     "tree": "fb6a4d5ad64419fe7a0b114bf88b9e5fe3a8083c391a5899d9ebcfbb38c0fac3"
   },
-  "reason": "7.15.0: laboratorio de mapas animados de Moving Polygons",
+  "reason": "7.15.2: Desafío oculto del sitio público",
   "schema": 1
 }
