@@ -3,9 +3,9 @@ import {Search, ChevronRight, X, RotateCcw, Pause, Play, SkipForward} from 'luci
 import {slugPublico} from '../../../domain/people/personLabels.js';
 import {TL_MIN, ANIO_GLOBAL_MAX as TL_MAX} from '../timelineUtils.js';
 import {PERSONAS} from '../../../data/personas.js';
-import {atlasChangeIndex, nextAtlasChange} from '../../../cartography/atlasChanges.js';
+import {atlasChangeIndex, nextAtlasChange, monthsWithChanges} from '../../../cartography/atlasChanges.js';
 import {civilRange} from '../../../domain/time/dayModel.js';
-import {isMonthlyYear, formatAtlasDate} from '../../../domain/time/atlasDate.js';
+import {isMonthlyYear, formatAtlasDate, formatMonth, stepAtlasDate} from '../../../domain/time/atlasDate.js';
 import {describeChange} from '../EuropeDateBar.jsx';
 import {translatedEquivalent} from '../../english/routes.js';
 import {englishLabel} from '../../english/v6/atlasPresentation.js';
@@ -18,6 +18,20 @@ export default function AtlasTopbar({vm, searchOpen, searchResults, setSearchOpe
   const changeIndex=useMemo(()=>atlasChangeIndex(PERSONAS),[]);
   const after=fechaMes?civilRange(fechaMes).last:civilRange(String(Number.isFinite(anioGlobal)?anioGlobal:TL_MIN-1)).last;
   const nextFound=nextAtlasChange(changeIndex,after);
+  // 7.16.0 · From 1789 to 1815 the Atlas also goes month by month: the tree, the counts and the person's
+  // map show the last day of the chosen month. «Año» keeps the annual view.
+  const monthsChanged=useMemo(()=>monthsWithChanges(changeIndex),[changeIndex]);
+  const showMonths=isMonthlyYear(anioGlobal)&&atlasScene!=='europa';
+  const shortMonths=en?['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']:['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+  const onMonthKey=event=>{
+    const delta={ArrowLeft:-1,ArrowDown:-1,ArrowRight:1,ArrowUp:1}[event.key];
+    if(!delta)return;
+    event.preventDefault();
+    const group=event.currentTarget;
+    const next=stepAtlasDate({year:anioGlobal,month:fechaMes||`${anioGlobal}-${delta>0?'01':'12'}`},fechaMes?delta:0,{unit:event.shiftKey?'year':'month',min:TL_MIN,max:TL_MAX});
+    cambiarFechaAtlas(next);
+    window.requestAnimationFrame(()=>group.querySelector('[aria-pressed="true"]')?.focus());
+  };
   const nextChange=nextFound&&nextFound.year<=TL_MAX?nextFound:null;
   const nextText=nextChange?`${formatAtlasDate(nextChange.date,locale)} · ${describeChange(nextChange.changes[0],locale)}`:(en?'No later change up to 1815':'No hay más cambios hasta 1815');
   const goNextChange=()=>nextChange&&cambiarFechaAtlas({year:nextChange.year,month:isMonthlyYear(nextChange.year)?nextChange.date.slice(0,7):null});
@@ -77,7 +91,7 @@ export default function AtlasTopbar({vm, searchOpen, searchResults, setSearchOpe
 
             {Number.isFinite(anioGlobal) && (
               <span className="global-year-header-summary">
-                {personasVivasEnAnio.length} {en?'alive':'vivas'} · {gobernantesActivosEnAnio.length} {en?'ruling':'gobernando'}
+                {personasVivasEnAnio.length} {en?'alive':'vivas'} · {gobernantesActivosEnAnio.length} {en?'ruling':'gobernando'}{showMonths&&fechaMes?<> · <b>{en?'end of':'a final de'} {formatMonth(fechaMes,locale)}</b></>:null}
               </span>
             )}
           </div>
@@ -142,7 +156,7 @@ export default function AtlasTopbar({vm, searchOpen, searchResults, setSearchOpe
                 type="button"
                 className={`history-playback-btn history-playback-main${reproduciendoHistoria ? " active" : ""}`}
                 onClick={alternarReproduccionHistoria}
-                title={reproduciendoHistoria ? (en?'Pause playback':"Pausar reproducción") : (en?'Play: 1 year every 0.5 seconds':"Reproducir: 1 año cada 0,5 segundos")}
+                title={reproduciendoHistoria ? (en?'Pause playback':"Pausar reproducción") : (en?'Play: 1 year every 0.5 seconds, and 1 month from 1789 to 1815':"Reproducir: 1 año cada 0,5 segundos y, de 1789 a 1815, 1 mes")}
                 aria-label={reproduciendoHistoria ? (en?'Pause playback':"Pausar reproducción") : (en?'Play story':"Reproducir historia")}
               >
                 {reproduciendoHistoria ? <Pause size={12} /> : <Play size={12} />}
@@ -159,6 +173,16 @@ export default function AtlasTopbar({vm, searchOpen, searchResults, setSearchOpe
               </button>
             </div>
           </div>
+          {showMonths&&<div className="global-year-months" role="group" onKeyDown={onMonthKey}
+            aria-label={en?`Months of ${anioGlobal}. The dot marks months with dated changes. Arrows: one month; Shift + arrows: one year.`:`Meses de ${anioGlobal}. El punto marca los meses con cambios fechados. Flechas: un mes; Mayús + flechas: un año.`}>
+            <button type="button" className="global-year-months-year" aria-pressed={!fechaMes} onClick={()=>cambiarFechaAtlas({year:anioGlobal,month:null})}
+              title={en?'The whole year':'Todo el año'}>{en?'Year':'Año'}</button>
+            {shortMonths.map((name,i)=>{
+              const value=`${anioGlobal}-${String(i+1).padStart(2,'0')}`,has=monthsChanged.has(value);
+              return <button key={value} type="button" aria-pressed={fechaMes===value} data-changes={has||undefined}
+                aria-label={`${formatMonth(value,locale)}${has?(en?' · with changes':' · con cambios'):''}`} onClick={()=>cambiarFechaAtlas({year:anioGlobal,month:value})}>{name}</button>;
+            })}
+          </div>}
         </section>
 
       </div>

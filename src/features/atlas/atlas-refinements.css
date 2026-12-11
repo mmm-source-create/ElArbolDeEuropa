@@ -269,3 +269,12 @@ html[data-eade-theme] .wrap.wrap .tree-center-btn:disabled{opacity:.4;cursor:def
 .stats-coverage-link h3{margin:0 0 4px}
 .stats-coverage-link p{margin:0;color:var(--eade-muted,#7d7362)}
 @media(max-width:700px){.stats-coverage-link{flex-direction:column;align-items:flex-start}}
+
+/* 7.16.0 · Meses del Atlas (1789–1815): bajo el año global, «Año» y los doce meses. */
+html[data-eade-theme] .wrap.wrap .workspace-toolbar-year .global-year-months{grid-column:2;display:grid;grid-template-columns:auto repeat(12,minmax(0,1fr));gap:3px;margin-top:6px}
+html[data-eade-theme] .wrap.wrap .global-year-months button{position:relative;padding:3px 6px;border:1px solid var(--eade-border);border-radius:var(--r-sm, 6px);background:var(--eade-paper);color:var(--eade-muted);font:var(--fs-2xs, 10px) var(--eade-sans);cursor:pointer}
+html[data-eade-theme] .wrap.wrap .global-year-months button[aria-pressed="true"]{background:var(--eade-wine);border-color:var(--eade-wine);color:#fff}
+html[data-eade-theme] .wrap.wrap .global-year-months button[data-changes]::after{content:"";position:absolute;top:2px;right:3px;width:4px;height:4px;border-radius:50%;background:var(--eade-wine)}
+html[data-eade-theme] .wrap.wrap .global-year-months button[aria-pressed="true"][data-changes]::after{background:#fff}
+html[data-eade-theme] .wrap.wrap .global-year-months button:focus-visible{outline:2px solid var(--eade-gold);outline-offset:1px}
+@media(max-width:700px){html[data-eade-theme] .wrap.wrap .workspace-toolbar-year .global-year-months{grid-column:1;grid-template-columns:repeat(7,minmax(0,1fr))}}

@@ -1,7 +1,9 @@
 import {formatHistoricalDate, calendarLabel} from '../../domain/time/historicalDates.js';
 import {papalSuccessionPaths, papalVacancyMarkers} from '../../domain/genealogy/papalSuccession.js';
 import {useEuropeYearUrl} from './useEuropeYearUrl.js';
-import {parseMonth, monthYear} from '../../domain/time/atlasDate.js';
+import {parseMonth, monthYear, effectiveMonth, isMonthlyYear, stepAtlasDate, MONTHLY_FROM} from '../../domain/time/atlasDate.js';
+import {civilRange, personaEnDia} from '../../domain/time/dayModel.js';
+import {fueraDeVidaEnDia} from '../../domain/time/monthChronology.js';
 import {atlasFilterOptions,personMatchesTerritory} from '../../domain/filters/atlasFilters.js';
 import {buildTimelineRows} from './timelineLayout.js';
 import {translatedEquivalent} from '../english/routes.js';
@@ -428,28 +430,38 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
 
   const alternarReproduccionHistoria = useCallback(() => {
     setReproduciendoHistoria((actual) => {
-      if (!actual && (!Number.isFinite(anioGlobal) || anioGlobal >= ANIO_GLOBAL_MAX)) {
+      if (!actual && (!Number.isFinite(anioGlobal) || anioGlobal >= ANIO_GLOBAL_MAX && (!fechaMes || fechaMes === `${ANIO_GLOBAL_MAX}-12`))) {
         setAnioGlobal(TL_MIN);
         setAnioInput(String(TL_MIN));
+        setFechaMes(null);
       }
       return !actual;
     });
-  }, [anioGlobal]);
+  }, [anioGlobal, fechaMes]);
 
+  // 7.16.0: the player goes by years until 1788 and by months from January 1789 to December 1815,
+  // in the Atlas as in Europa.
+  const fechaAtlasRef = useRef({year: anioGlobal, month: fechaMes});
+  useEffect(() => { fechaAtlasRef.current = {year: anioGlobal, month: fechaMes}; }, [anioGlobal, fechaMes]);
   useEffect(() => {
     if (!reproduciendoHistoria) return undefined;
-    const timer = window.setInterval(() => {
-      setAnioGlobal((actual) => {
-        const base = Number.isFinite(actual) ? actual : TL_MIN;
-        const siguiente = Math.min(ANIO_GLOBAL_MAX, base + 1);
-        setAnioInput(String(siguiente));
-        if (siguiente >= ANIO_GLOBAL_MAX) {
-          window.setTimeout(() => setReproduciendoHistoria(false), 0);
-        }
-        return siguiente;
-      });
-    }, 500);
-    return () => window.clearInterval(timer);
+    let timer = null;
+    const tick = () => {
+      const {year, month} = fechaAtlasRef.current;
+      const base = Number.isFinite(year) ? year : TL_MIN;
+      const next = isMonthlyYear(base) || base + 1 === MONTHLY_FROM
+        ? stepAtlasDate({year: base, month: month || (isMonthlyYear(base) ? `${base}-01` : null)}, 1, {min: TL_MIN, max: ANIO_GLOBAL_MAX})
+        : {year: Math.min(ANIO_GLOBAL_MAX, base + 1), month: null};
+      const done = next.year >= ANIO_GLOBAL_MAX && (!isMonthlyYear(next.year) || next.month === `${ANIO_GLOBAL_MAX}-12`);
+      fechaAtlasRef.current = next;
+      setAnioGlobal(next.year);
+      setAnioInput(String(next.year));
+      setFechaMes(next.month);
+      if (done) { setReproduciendoHistoria(false); return; }
+      timer = window.setTimeout(tick, isMonthlyYear(next.year) ? 300 : 500);
+    };
+    timer = window.setTimeout(tick, 500);
+    return () => window.clearTimeout(timer);
   }, [reproduciendoHistoria]);
 
   const mostrarArbol = vistasActivas.arbol;
@@ -466,14 +478,18 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
         ? "workspace-layout-right"
         : "workspace-layout-center";
 
+  // 7.16.0: inside 1789–1815 a chosen month decides who is alive and who rules (its last day).
+  const diaAtlas = useMemo(() => fechaMes && monthYear(fechaMes) === anioGlobal ? civilRange(fechaMes).last : null, [fechaMes, anioGlobal]);
   const personasVivasEnAnio = useMemo(() =>
-    Number.isFinite(anioGlobal) ? PERSONAS.filter((persona) => estaVivaEn(persona, anioGlobal)) : [],
-  [anioGlobal]);
+    Number.isFinite(anioGlobal) ? PERSONAS.filter((persona) => estaVivaEn(persona, anioGlobal) && !fueraDeVidaEnDia(persona, diaAtlas)) : [],
+  [anioGlobal, diaAtlas]);
   const gobernantesActivosEnAnio = useMemo(() =>
     Number.isFinite(anioGlobal)
-      ? PERSONAS.filter((persona) => reinadosActivos(persona, anioGlobal, { soloEfectivos: true }).length > 0)
+      ? PERSONAS.filter((persona) => reinadosActivos(personaEnDia(persona, diaAtlas), anioGlobal, { soloEfectivos: true }).length > 0)
       : [],
-  [anioGlobal]);
+  [anioGlobal, diaAtlas]);
+  const vivasEnFechaSet = useMemo(() => new Set(personasVivasEnAnio.map(p => p.id)), [personasVivasEnAnio]);
+  const gobernandoEnFechaSet = useMemo(() => new Set(gobernantesActivosEnAnio.map(p => p.id)), [gobernantesActivosEnAnio]);
 
   // Los filtros distintos se combinan con AND. Dentro de un mismo grupo
   // (varios territorios, dinastías, categorías, siglos o relaciones) se usa
@@ -1372,8 +1388,8 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     if (amantesFoco.has(id)) cls += " lover-related";
     if (historiaPersonasSet.has(id)) cls += " story-related";
     if (Number.isFinite(anioGlobal)) {
-      if (!estaVivaEn(p, anioGlobal)) cls += " year-inactive";
-      if (reinadosActivos(p, anioGlobal, { soloEfectivos: true }).length) cls += " year-ruling";
+      if (!vivasEnFechaSet.has(id)) cls += " year-inactive";
+      if (gobernandoEnFechaSet.has(id)) cls += " year-ruling";
     }
     const h = getBoxHandlers(id);
     return (
