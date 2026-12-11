@@ -1318,6 +1318,7 @@
 /en/person/charles-louis-of-bourbon
 /en/person/charles-louis-of-the-palatinate
 /en/person/charles-martel-of-anjou
+/en/person/charles-maurice-de-talleyrand-perigord
 /en/person/charles-of-austria-teschen
 /en/person/charles-of-blois
 /en/person/charles-of-bourbon-cardinal
@@ -2794,6 +2795,7 @@
 /en/person/kaloyan-of-bulgaria
 /en/person/kara-mustafa-pasha
 /en/person/karadorde
+/en/person/karl-theodor-von-dalberg
 /en/person/katarina-frankopan
 /en/person/katarzyna-opalinska
 /en/person/katherine-de-roet
@@ -2884,6 +2886,7 @@
 /en/person/lorenzo-ii-de-medici
 /en/person/lorenzo-priuli
 /en/person/lorenzo-tiepolo
+/en/person/louis-alexandre-berthier
 /en/person/louis-bonaparte
 /en/person/louis-dauphin-of-france
 /en/person/louis-duke-of-burgundy
@@ -5271,6 +5274,7 @@
 /en/territory/gorizia
 /en/territory/granada
 /en/territory/grand-duchy-of-finland
+/en/territory/grand-duchy-of-frankfurt
 /en/territory/grand-duchy-of-wurzburg
 /en/territory/gravina
 /en/territory/great-britain
@@ -5782,6 +5786,7 @@
 /en/territory/principality-of-antioch
 /en/territory/principality-of-arbanon
 /en/territory/principality-of-beloozero
+/en/territory/principality-of-benevento
 /en/territory/principality-of-brunswick
 /en/territory/principality-of-brunswick-wolfenbuttel
 /en/territory/principality-of-calenberg
@@ -5953,6 +5958,7 @@
 /en/territory/states-guelders
 /en/territory/states-held-guelders
 /en/territory/states-of-holland
+/en/territory/states-of-the-prince-primate
 /en/territory/suffolk
 /en/territory/sultanate-hafsi
 /en/territory/sultanate-merini
@@ -7925,6 +7931,8 @@
 /es/persona/carlos-manuel-iii-de-saboya
 /es/persona/carlos-manuel-iv-de-saboya
 /es/persona/carlos-martel-de-anjou-sicilia
+/es/persona/carlos-mauricio-de-talleyrand
+/es/persona/carlos-teodoro-de-dalberg
 /es/persona/carlos-teodoro-del-palatinado-neoburgo
 /es/persona/carlos-v
 /es/persona/carlos-v-de-francia
@@ -9584,6 +9592,7 @@
 /es/persona/ludovico-sforza
 /es/persona/ludwig-van-beethoven
 /es/persona/luigia-gonzaga
+/es/persona/luis-alejandro-berthier
 /es/persona/luis-bonaparte
 /es/persona/luis-de-benavides-carrillo
 /es/persona/luis-de-benavides-carrillo-marques-de-caracena
@@ -11083,6 +11092,7 @@
 /es/territorio/estado-de-los-presidios
 /es/territorio/estados-belgas-unidos
 /es/territorio/estados-de-holanda
+/es/territorio/estados-del-principe-primado
 /es/territorio/estados-italianos
 /es/territorio/estados-pontificios
 /es/territorio/estonia-danesa
@@ -11123,6 +11133,7 @@
 /es/territorio/gorizia
 /es/territorio/gran-bretana
 /es/territorio/gran-ducado-de-finlandia
+/es/territorio/gran-ducado-de-francfort
 /es/territorio/gran-ducado-de-wurzburg
 /es/territorio/gran-horda
 /es/territorio/granada
@@ -11375,6 +11386,7 @@
 /es/territorio/principado-de-antioquia
 /es/territorio/principado-de-arbanon
 /es/territorio/principado-de-beloozero
+/es/territorio/principado-de-benevento
 /es/territorio/principado-de-brunswick
 /es/territorio/principado-de-brunswick-wolfenbuttel
 /es/territorio/principado-de-calenberg
