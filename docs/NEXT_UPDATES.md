@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[7.16.1](releases/7.16.1.md) lleva el mapa por meses a 1789–1800: 115 de los 239 cambios entre mapas anuales (2491 de 3262 celdas) se dibujan desde su día, con su fuente o con el límite de gobierno que los causa; el resto, con su motivo. Siguiente: gobernantes napoleónicos que faltan (Dalberg, Berthier, Talleyrand) y fechas de los límites y traspasos solo anuales.
+
 [7.16.0](releases/7.16.0.md) lleva los meses al Atlas («Árbol y mapa»): de 1789 a 1815, el árbol, los recuentos, el mapa de la persona y el reproductor responden por el último día del mes elegido. Siguiente: mapa por meses también en 1789–1800, gobernantes napoleónicos que faltan (Dalberg, Berthier, Talleyrand) y fechas de los límites y traspasos solo anuales.
 
 [7.15.2](releases/7.15.2.md) oculta el Desafío del sitio público (cabecera, pie, sitemap y `noindex`) mientras se pule; sus páginas siguen abiertas por URL directa. Pendiente: mejorar el Desafío y volver a publicarlo con `CHALLENGE_PUBLIC = true` (`src/features/desafio/visibility.js`). / The Challenge is hidden while it is polished; pending: improve it and switch `CHALLENGE_PUBLIC` back on.
@@ -85,6 +87,8 @@
 [6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy.
 
 [6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
+
+Release 7.16.1 brings the monthly map to 1789–1800: 115 of the 239 changes between annual maps (2491 of 3262 cells) are drawn from their day, with their source or the government bound that causes them; the rest keep their reason. Next: the missing Napoleonic rulers (Dalberg, Berthier, Talleyrand) and dates for the bounds and transfers known only to the year.
 
 Release 7.16.0 brings months to the Atlas (tree and map): from 1789 to 1815 the tree, the counts, the person’s map and the player follow the last day of the chosen month. Next: a monthly map for 1789–1800 too, the missing Napoleonic rulers (Dalberg, Berthier, Talleyrand) and dates for the bounds and transfers known only to the year.
 

@@ -7,6 +7,7 @@ import {napoleonicBase, transferWindow, napoleonicMosaicOnDay} from '../src/cart
 import {civilDay, civilDate, civilRange} from '../src/domain/time/dayModel.js';
 import {commonMapChangeDays, pointIndexOn, paintOnDay, monthOnMap} from '../src/cartography/commonMapDays.js';
 import {paintAt} from '../src/cartography/commonMapTimeline.js';
+import {PERSONAS} from '../src/data/personas.js';
 
 const read = name => JSON.parse(fs.readFileSync(new URL(`../data/cartography/${name}.json`, import.meta.url)));
 const data = read('corridor-locations');
@@ -74,7 +75,7 @@ test('6.11.0: dated transfers change the map on their day', () => {
 });
 
 test('6.11.0: the change-point map covers 1789–1815 and a month shows its last day', () => {
-  assert.deepEqual(days.points, commonMapChangeDays().map(civilDate));
+  assert.deepEqual(days.points, commonMapChangeDays(PERSONAS).map(civilDate));
   assert.equal(days.points[0], '1789-01-01');
   assert(days.points.includes('1810-07-09') && days.points.includes('1815-06-09') && days.points.includes('1815-11-20'));
   assert(days.points.every((point, i) => i === 0 || point > days.points[i - 1]));

@@ -7,14 +7,27 @@ import {boundDays, cambiosEnMes, civilDate, civilDay, civilRange} from '../domai
 import {gobiernosDe} from '../domain/genealogy/personAccessors.js';
 import {NAPOLEONIC_TRANSFERS} from './napoleonic/transfers1815.js';
 import {TRANSFER_DATES, DATE_EVENTS} from './napoleonic/dates1815.js';
+import {revolutionarySourcedChanges} from './revolutionary/revolutionaryMap.js';
 import {MONTHLY_THROUGH, isMonthlyYear, parseMonth, effectiveMonth, stepAtlasDate} from '../domain/time/atlasDate.js';
 
 const transferDay = on => on.length === 10 ? civilDay(on) : civilRange(on).last;
 
 // Transfers dated inside a month (YYYY-MM), grouped by date, event and source:
 // a treaty that moved many cells is one change.
+// 7.16.1 · The dated changes of the annual map of 1789–1800, as transfers: one per year, date and labels.
+const REVOLUTIONARY = revolutionarySourcedChanges().map(change => ({
+  transfer: {id: change.key, from: change.year, note: `${change.to} (antes: ${change.from})`, noteEn: `${change.to} (before: ${change.from})`},
+  date: {on: change.on, event: change.event, source: change.source},
+}));
+
 export function transferChangesInMonth(month) {
   const groups = new Map();
+  for (const {transfer, date} of REVOLUTIONARY) {
+    if (date.on.slice(0, 7) !== month) continue;
+    const key = `${date.on}|${date.event[0]}|${date.source.url}|${date.source.locator}`;
+    if (!groups.has(key)) groups.set(key, {on: date.on, precision: date.on.length === 10 ? 'dia' : 'mes', event: date.event, source: date.source, transfers: []});
+    groups.get(key).transfers.push({id: transfer.id, note: transfer.note, noteEn: transfer.noteEn});
+  }
   for (const transfer of NAPOLEONIC_TRANSFERS) {
     const date = TRANSFER_DATES[transfer.id];
     if (!date || date.on.slice(0, 7) !== month) continue;
@@ -47,6 +60,8 @@ export function atlasChangeIndex(personas) {
     const date = TRANSFER_DATES[transfer.id];
     if (date) entries.push({day: transferDay(date.on), precision: date.on.length === 10 ? 'dia' : 'mes', kind: 'traspaso', transfer, date});
   }
+  for (const entry of REVOLUTIONARY)
+    entries.push({day: transferDay(entry.date.on), precision: entry.date.on.length === 10 ? 'dia' : 'mes', kind: 'traspaso', ...entry});
   // Transfers first on a shared day: they are what changes the map.
   entries.sort((a, b) => a.day - b.day || (a.kind === b.kind ? 0 : a.kind === 'traspaso' ? -1 : 1));
   cache.set(personas, entries);
