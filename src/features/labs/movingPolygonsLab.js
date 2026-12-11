@@ -13,8 +13,13 @@ export const MP_MAP = {
   period: [1363, 1648],
 };
 
-export const embedUrl = (map, {autoplay = true} = {}) =>
-  `${MP_ORIGIN}/embed/${map.author}/${map.slug}${autoplay ? '' : '?autoplay=0'}`;
+export const embedUrl = (map, {autoplay = true, date = null} = {}) => {
+  const params = new URLSearchParams();
+  if (!autoplay) params.set('autoplay', '0');
+  if (date) params.set('date', date);
+  const query = params.toString();
+  return `${MP_ORIGIN}/embed/${map.author}/${map.slug}${query ? `?${query}` : ''}`;
+};
 export const fullMapUrl = map => `${MP_ORIGIN}/map/${map.author}/${map.slug}`;
 
 export const MP_ERAS = [

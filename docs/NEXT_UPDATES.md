@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[7.15.1](releases/7.15.1.md) prepara el control del mapa animado desde el laboratorio (reproducir, pausar, ir a un capítulo) con un protocolo propuesto a Moving Polygons; se activará cuando su embed lo admita.
+
 [7.15.0](releases/7.15.0.md) abre un laboratorio de mapas animados de Moving Polygons (`/es/laboratorio/mapas-animados`): el mapa borgoñón de 1363–1648 se carga al hacer clic, con crédito visible y sus 49 capítulos enlazados a las personas del árbol.
 
 [7.14.1](releases/7.14.1.md) corrige Silesia en los mapas personales de 1801–1815: Francisco II pintaba también la Silesia prusiana y las adquisiciones de Prusia (Münster, Renania, Pomerania sueca), y ahora cada soberano pinta solo su parte. Los agradecimientos muestran solo el nombre y la aportación al hacer clic.
@@ -79,6 +81,8 @@
 [6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy.
 
 [6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
+
+Release 7.15.1 prepares control of the animated map from the lab (play, pause, jump to a chapter) through a protocol proposed to Moving Polygons; it switches on once their embed supports it.
 
 Release 7.15.0 opens a lab page for Moving Polygons’ animated maps (`/en/lab/animated-maps`): the 1363–1648 Burgundian map loads on click, with a visible credit and its 49 chapters linked to people in the tree.
 
