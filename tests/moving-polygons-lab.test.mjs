@@ -56,3 +56,22 @@ test('la página no carga el iframe hasta el clic y muestra el crédito', () => 
   assert.match(html, locale === 'es' ? /href="\/es\/persona\/felipe-ii-de-borgona"/ : /href="\/en\/person\/philip-ii-of-burgundy"/);
  }
 });
+
+test('el puente solo acepta mensajes de Moving Polygons y construye órdenes válidas', async () => {
+ const {parseEmbedMessage, embedCommand, chapterIndexForDate} = await import('../src/features/labs/movingPolygonsBridge.js');
+ const ok = {origin: 'https://www.movingpolygons.com', data: {source: 'moving-polygons', type: 'mp:state', playing: true, date: '1477-02-01'}};
+ assert.deepEqual(parseEmbedMessage(ok), {type: 'state', playing: true, date: '1477-02-01'});
+ assert.equal(parseEmbedMessage({...ok, origin: 'https://evil.example'}), null);
+ assert.equal(parseEmbedMessage({...ok, data: {...ok.data, source: 'otro'}}), null);
+ assert.equal(parseEmbedMessage({...ok, data: {...ok.data, date: '<x>'}}).date, null);
+ assert.deepEqual(parseEmbedMessage({origin: 'https://movingpolygons.com', data: {source: 'moving-polygons', type: 'mp:ready'}}), {type: 'ready'});
+ assert.deepEqual(embedCommand('seek', '1585-08-17'), {source: 'tree-of-europe', type: 'mp:seek', date: '1585-08-17'});
+ assert.deepEqual(embedCommand('pause'), {source: 'tree-of-europe', type: 'mp:pause'});
+ assert.throws(() => embedCommand('seek', 'ayer'));
+ assert.throws(() => embedCommand('stop'));
+ const i1477 = MP_CHAPTERS.findIndex(c => c.date === '1477-01-05');
+ assert.equal(chapterIndexForDate(MP_CHAPTERS, '1477-02-01'), i1477);
+ assert.equal(chapterIndexForDate(MP_CHAPTERS, '1524-06-01'), MP_CHAPTERS.findIndex(c => c.date === '1524'));
+ assert.equal(chapterIndexForDate(MP_CHAPTERS, '1300-01-01'), -1);
+ assert.equal(embedUrl(MP_MAP, {autoplay: false, date: '1585-08-17'}), 'https://www.movingpolygons.com/embed/chrisjager/burgundian-state-revolt-republic?autoplay=0&date=1585-08-17');
+});

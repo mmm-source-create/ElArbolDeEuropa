@@ -28,6 +28,10 @@
 .mp-credit > a { display: inline-flex; align-items: center; gap: 4px; margin-left: auto; }
 .mp-unload { border: 1px solid var(--eade-border-strong); border-radius: var(--r-sm); padding: 4px 10px; background: transparent; color: var(--eade-ink); font: inherit; cursor: pointer; }
 
+.mp-remote { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 12px 2px 0; padding: 10px 12px; border: 1px dashed var(--eade-border-strong); border-radius: var(--r-md); color: var(--eade-muted); font-size: var(--fs-sm); }
+.mp-remote.is-ready { border-style: solid; border-color: var(--eade-wine); color: var(--eade-ink); }
+.mp-remote button { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border: 0; border-radius: 999px; background: var(--eade-wine-fill); color: #fff8ee; font: 600 var(--fs-sm)/1 var(--eade-sans); cursor: pointer; }
+.mp-remote button:disabled { background: var(--eade-border-strong); color: var(--eade-paper-bright); cursor: not-allowed; }
 .mp-timeline h2, .mp-testing h2 { font: 500 var(--fs-3xl)/1.1 var(--eade-serif); margin: 0 0 8px; }
 .mp-hint { margin: 0 0 22px; max-width: 75ch; color: var(--eade-muted); font-size: var(--fs-md); line-height: 1.55; }
 .mp-axis { position: relative; height: 54px; margin: 0 8px 26px; border-bottom: 2px solid var(--eade-border-strong); }
