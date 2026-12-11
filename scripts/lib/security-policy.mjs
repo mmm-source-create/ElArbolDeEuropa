@@ -13,7 +13,8 @@ export const CONTENT_SECURITY_POLICY = [
   "img-src 'self' https: data: blob:",
   "font-src 'self' data:",
   `connect-src 'self' ${ANALYTICS_CONNECT_ORIGIN}`,
-  "frame-src 'none'",
+  // 7.15.0: solo los mapas animados de Moving Polygons, que se cargan al hacer clic.
+  "frame-src https://www.movingpolygons.com",
   "object-src 'none'",
   "base-uri 'self'",
   "form-action 'self'",

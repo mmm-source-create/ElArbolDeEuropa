@@ -55,7 +55,7 @@ export async function prepareCloudflare(source='dist', target='.cloudflare/asset
   await copy();
   // These public sections use the existing client app. Profiles/chapters retain SSG.
   const shell=await fs.readFile(path.join(source,'index.html'),'utf8');
-  const shells=['/es','/es/personas','/es/dinastias','/es/territorios','/es/historias','/es/desafio','/es/proyecto','/es/fuentes','/es/licencias','/es/agradecimientos','/es/privacidad','/en/privacy'];
+  const shells=['/es','/es/personas','/es/dinastias','/es/territorios','/es/historias','/es/desafio','/es/proyecto','/es/fuentes','/es/licencias','/es/agradecimientos','/es/privacidad','/en/privacy','/es/laboratorio/mapas-animados','/en/lab/animated-maps'];
   // 6.0.10: the Spanish home and catalogues are static pages now; never replace a
   // generated page with the shell.
   for(const route of shells){const dir=path.join(target,route),file=path.join(dir,'index.html');if(await fs.access(file).then(()=>true,()=>false))continue;await fs.mkdir(dir,{recursive:true});await fs.writeFile(file,shell);}

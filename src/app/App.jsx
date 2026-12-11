@@ -16,6 +16,7 @@ const StoryPage = lazy(() => import("../features/stories/StoryPage.jsx"));
 const DynastyPage = lazy(() => import("../features/public/DynastyPage.jsx"));
 const TerritoryPage = lazy(() => import("../features/public/TerritoryPage.jsx").then(m => ({ default: m.TerritoryPage })));
 const Explorer = lazy(() => import("../features/atlas/AtlasLoader.jsx"));
+const MovingPolygonsLab = lazy(() => import("../features/labs/MovingPolygonsLab.jsx"));
 const DesafioPage = lazy(() => import("../features/desafio/DesafioPage.jsx"));
 // Fichas, índices y páginas informativas cargan su propio chunk: la portada no los necesita.
 const publicPage = name => lazy(() => import("../features/public/PublicSite.jsx").then(m => ({ default: m[name] })));
@@ -67,6 +68,7 @@ export default function App() {
   if (!explorerRequested && initial.view === "territory") return <Suspense fallback={readingFallback("entity")}><TerritoryPage slug={initial.territorySlug} /></Suspense>;
   if (initial.view === "english") return <Suspense fallback={readingFallback(englishSkeletonKind(englishRoute(window.location.pathname)), "en")}><EnglishPage /></Suspense>;
   if (initial.view === "not-found") return <NotFoundPage locale={initial.locale} />;
+  if (initial.view === 'lab-moving-polygons') return <Suspense fallback={<SiteHeader locale={initial.locale}/>}><MovingPolygonsLab locale={initial.locale}/></Suspense>;
   if (initial.view === 'privacy') return <PrivacyPage locale={initial.locale}/>;
   if (initial.view === "desafio") {
     return (

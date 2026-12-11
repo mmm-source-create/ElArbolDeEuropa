@@ -40,6 +40,7 @@ export function resolverRuta(rawPathname = "/", search = "") {
     if (embedded) return { locale: 'es', view: 'embed', personId: embedded[1] ? decodificarSlug(embedded[1]) : null };
     const params = new URLSearchParams(search);
     const locale = localeDesdePath(pathname);
+    if (/^\/en\/lab\/animated-maps\/?$/.test(pathname) || /^\/es\/laboratorio\/mapas-animados\/?$/.test(pathname)) return {locale,view:'lab-moving-polygons'};
     if (/^\/en\/privacy\/?$/.test(pathname) || /^\/es\/privacidad\/?$/.test(pathname)) return {locale,view:'privacy'};
     if (/^\/en\/?$/.test(pathname) && params.get("atlas") === "1") return {locale,view:"explorer",panel:params.get("panel") || null};
     if (locale === 'en' && params.get('atlas') === '1' && /^\/en\/(?:person|dynasty|territory|story)\//.test(pathname) && englishRoute(pathname)) return {locale,view:'explorer',panel:params.get('panel') || null};
