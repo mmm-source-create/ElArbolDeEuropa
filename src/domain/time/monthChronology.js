@@ -60,6 +60,18 @@ export function sucesosEnMes({personas = [], eventos = [], month}) {
   return items.sort((a, b) => order(a) - order(b) || a.valor.localeCompare(b.valor) || (a.persona?.id || a.evento?.id).localeCompare(b.persona?.id || b.evento?.id));
 }
 
+// 7.16.0 · Whether a day falls before a birth or after a death documented to the day or the month.
+// The Atlas tree and its counts use it inside the monthly range; a year-only date never decides it.
+export function fueraDeVidaEnDia(persona, day) {
+  if (!Number.isInteger(day) || !persona) return false;
+  const bound = field => {
+    const date = documentaryDate(persona, field);
+    return date?.tipo === 'precisa' && ['dia', 'mes'].includes(date.precision) && !(date.alternativas?.length) ? valueDays(date.valor, date.calendario) : null;
+  };
+  const birth = bound('nac'), death = bound('muer');
+  return Boolean(birth && day < birth.first || death && day > death.last);
+}
+
 // Whether a person is alive on a civil day. A birth or a death documented to the day or the month
 // decides it; otherwise the annual rule of the Atlas (vidaEnAnio) answers for the day's year.
 export function vidaEnDia(persona, day, year) {

@@ -26,7 +26,7 @@ import {monthOnMap} from '../../cartography/commonMapDays.js';
 import {effectiveMonth, formatMonth, formatAtlasDate} from '../../domain/time/atlasDate.js';
 import {napoleonicCellHistory} from '../../cartography/napoleonic/napoleonicMap.js';
 import {DATE_EVENTS, UNDATED_REASONS} from '../../cartography/napoleonic/dates1815.js';
-import {civilRange, civilDay} from '../../domain/time/dayModel.js';
+import {civilRange, civilDay, personaEnDia} from '../../domain/time/dayModel.js';
 import { loadTextAsset, loadJsonAsset, forgetTextAsset } from "../../utils/loadAsset.js";
 import { clampMapViewBox, clipMapToBounds, fittedMapViewBox, mapControlLimits, resizeMapViewBox, zoomMapViewBox } from "./mapViewport.js";
 import { pilotImperialFrameFor, pilotLocationContext, mapSourceReference } from "../../cartography/locationMapPilot.js";
@@ -124,8 +124,11 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
   // 7.0.0: in 1789–1815 the panorama shows a month, painted from the map of
   // change points (its last day). Without a chosen month it shows December,
   // which is the annual map.
-  const month = panorama && fechaMes ? effectiveMonth(anioGlobal, fechaMes) : null;
-  const monthDay = month ? civilRange(month).last : null;
+  // 7.16.0: the Atlas map of the selected person also answers for the month: its last day decides which
+  // governments are in force and which cells of 1801–1815 they hold.
+  const chosenMonth = fechaMes ? effectiveMonth(anioGlobal, fechaMes) : null;
+  const month = panorama ? chosenMonth : null;
+  const monthDay = chosenMonth ? civilRange(chosenMonth).last : null;
   const [monthMap, setMonthMap] = useState({status: 'idle', days: null});
   useEffect(() => {
     if (!month || monthMap.status !== 'idle') return;
@@ -148,7 +151,7 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
   const mosaicCounts = monthState ? monthMap.days.counts[monthMap.days.points.indexOf(monthState.point)] || [0, 0]
     : commonPaint ? commonMap.timeline.counts[anioGlobal] || [0, 0]
     : [mosaic?.reviewedLayerCount || 0, mosaic?.approximateLayerCount || 0];
-  const dateLabel = month ? formatMonth(month, locale) : anioGlobal;
+  const dateLabel = chosenMonth ? formatMonth(chosenMonth, locale) : anioGlobal;
   const controlLimits = mapControlLimits(viewBox, originalMapFrame, viewportRef.current, MAP_MIN_ZOOM);
   const mapAssetUrl = locationsSvgUrl;
   const politicalIndex = useMemo(() => selectedRegionId && Number.isInteger(anioGlobal)
@@ -163,11 +166,12 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
   // 7.0.1: every dated change of the selected cell in 1801–1815.
   const cellHistory = useMemo(() => selectedRegionId && pilotData && anioGlobal >= 1789 && anioGlobal <= 1815
     ? napoleonicCellHistory(pilotData, selectedRegionId) : [], [selectedRegionId, pilotData, anioGlobal]);
-  const shownDay = month ? civilRange(month).last : Number.isInteger(anioGlobal) ? civilRange(String(anioGlobal)).last : null;
+  const shownDay = chosenMonth ? civilRange(chosenMonth).last : Number.isInteger(anioGlobal) ? civilRange(String(anioGlobal)).last : null;
+  const seleccionEnDia = useMemo(() => personaEnDia(seleccion, monthDay), [seleccion, monthDay]);
   const activeGroups = seleccion && Number.isFinite(anioGlobal)
-    ? agrupacionesPoliticasEnMapa(seleccion, anioGlobal) : [];
+    ? agrupacionesPoliticasEnMapa(seleccionEnDia, anioGlobal) : [];
   const hasImperialOffice = Boolean(seleccion && Number.isFinite(anioGlobal)
-    && reinadosActivos(seleccion, anioGlobal, { soloEfectivos: true })
+    && reinadosActivos(seleccionEnDia, anioGlobal, { soloEfectivos: true })
       .some((gobierno) => gobierno.territorio === 'Sacro Imperio'));
   const imperialOverlayIds = useMemo(()=>panorama && pilotData && Number.isInteger(anioGlobal)
     ? pilotImperialFrameFor(pilotData,anioGlobal,monthDay) : [],[panorama,pilotData,anioGlobal,monthDay]);
@@ -334,7 +338,7 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
           pintadosRef.current.add(id);
         }
       } else if (seleccion && Number.isInteger(anioGlobal)) {
-        for (const entry of mapAuthoritiesForPerson(seleccion, anioGlobal, pilotData, {includeDependencies: showDependencies})) {
+        for (const entry of mapAuthoritiesForPerson(seleccionEnDia, anioGlobal, pilotData, {includeDependencies: showDependencies, day: monthDay})) {
           if (!entry.paint) continue;
           const color = authorityColor(entry, colorTerritorioEnMapa(seleccion, entry.colorTerritory || entry.territory, anioGlobal));
           const fill = authorityFill(svg, color, entry.dependencyPattern?'dependency':entry.kind);
@@ -373,7 +377,7 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
       console.error("[MapaEuropa] Error al renderizar:", error);
     }
     return () => { cancelled = true; controller.abort(); };
-  }, [seleccion, anioGlobal, mapReady, imperialReferenceActive, pilotData, showDependencies,panorama,mosaic,commonPaint,impreciseIds]);
+  }, [seleccion, seleccionEnDia, anioGlobal, monthDay, mapReady, imperialReferenceActive, pilotData, showDependencies,panorama,mosaic,commonPaint,impreciseIds]);
 
   useEffect(()=>{
     const svg=containerRef.current?.querySelector('svg');if(!svg)return;
