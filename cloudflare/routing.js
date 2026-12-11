@@ -59,8 +59,9 @@ export function securityHeaders(pathname) {
   );
 }
 
+// 7.16.1: the JSON catalogs feed the app; they are not pages for search results.
 export function staticHeadersFile() {
-  return `/*\n${securityHeaders('/').map(([key, value]) => `  ${key}: ${value}`).join('\n')}\n\n/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n\nhttps://:worker.:subdomain.workers.dev/*\n  X-Robots-Tag: noindex, nofollow\n`;
+  return `/*\n${securityHeaders('/').map(([key, value]) => `  ${key}: ${value}`).join('\n')}\n\n/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/catalogos/*\n  X-Robots-Tag: noindex\n\nhttps://:worker.:subdomain.workers.dev/*\n  X-Robots-Tag: noindex, nofollow\n`;
 }
 
 // Asset routing must precede the Worker, except for canonical URL redirects.

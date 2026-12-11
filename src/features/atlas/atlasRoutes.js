@@ -5,6 +5,7 @@ import {slugBasePersona, slugPublico} from '../../domain/people/personPresentati
 import runtime from '../../generated/englishProfilesRuntime.json' with {type:'json'};
 import {ENGLISH_SLUGS_616} from '../../data/englishSlugs616.js';
 import {ENGLISH_SLUGS_618} from '../../data/englishSlugs618.js';
+import {TRANSLATED_PEOPLE} from '../english/routes.js';
 
 export const PERSONA_SLUG_BASE_COUNT = PERSONAS.reduce((acc, persona) => {
   const base = slugBasePersona(persona, "es");
@@ -37,9 +38,19 @@ const PERSONA_SLUG_EN_POR_ID = Object.fromEntries(PERSONA_ENGLISH.map((persona) 
   // 6.0.16: URLs built from machine-translated names use the corrected slug (see englishSlugs616.js).
   return [persona.id, ENGLISH_SLUGS_618.people[persona.id]?.en || ENGLISH_SLUGS_616[persona.id]?.en || slug];
 }));
-const PERSONA_ID_POR_SLUG_EN = Object.fromEntries(
-  Object.entries(PERSONA_SLUG_EN_POR_ID).map(([id, slug]) => [slug, id])
-);
+// 7.16.1: the links of the app use the same English address as the published
+// page (TRANSLATED_PEOPLE, also used by the sitemap and hreflang). The two
+// computations had drifted for 76 people, whose links led to 404 pages that
+// Google reported. The older address still opens the right person.
+const PERSONA_SLUG_EN_PUBLICADO = Object.fromEntries(TRANSLATED_PEOPLE.map((ruta) => [ruta.id, ruta.en]));
+const PERSONA_SLUG_EN_ANTERIOR = {...PERSONA_SLUG_EN_POR_ID};
+Object.assign(PERSONA_SLUG_EN_POR_ID, Object.fromEntries(
+  Object.keys(PERSONA_SLUG_EN_POR_ID).filter((id) => PERSONA_SLUG_EN_PUBLICADO[id]).map((id) => [id, PERSONA_SLUG_EN_PUBLICADO[id]])
+));
+const PERSONA_ID_POR_SLUG_EN = Object.fromEntries([
+  ...Object.entries(PERSONA_SLUG_EN_ANTERIOR).filter(([id, slug]) => slug !== PERSONA_SLUG_EN_POR_ID[id]).map(([id, slug]) => [slug, id]),
+  ...Object.entries(PERSONA_SLUG_EN_POR_ID).map(([id, slug]) => [slug, id]),
+]);
 
 const ROUTE_SEGMENTS = Object.freeze({
   es: Object.freeze({ persona: "persona", dinastia: "dinastia", territorio: "territorio", historia: "historia" }),
