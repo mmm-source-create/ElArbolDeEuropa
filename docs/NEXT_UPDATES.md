@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[7.15.1](releases/7.15.1.md) oculta el Desafío del sitio público (cabecera, pie, sitemap y `noindex`) mientras se pule; sus páginas siguen abiertas por URL directa. Pendiente: mejorar el Desafío y volver a publicarlo con `CHALLENGE_PUBLIC = true` (`src/features/desafio/visibility.js`). / The Challenge is hidden while it is polished; pending: improve it and switch `CHALLENGE_PUBLIC` back on.
+
 [7.15.0](releases/7.15.0.md) abre un laboratorio de mapas animados de Moving Polygons (`/es/laboratorio/mapas-animados`): el mapa borgoñón de 1363–1648 se carga al hacer clic, con crédito visible y sus 49 capítulos enlazados a las personas del árbol.
 
 [7.14.1](releases/7.14.1.md) corrige Silesia en los mapas personales de 1801–1815: Francisco II pintaba también la Silesia prusiana y las adquisiciones de Prusia (Münster, Renania, Pomerania sueca), y ahora cada soberano pinta solo su parte. Los agradecimientos muestran solo el nombre y la aportación al hacer clic.

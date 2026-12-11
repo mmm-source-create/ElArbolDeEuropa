@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 
 import {translatedEquivalent} from '../features/english/routes.js';
+import {CHALLENGE_PUBLIC} from '../features/desafio/visibility.js';
 import {SCREEN_NOTICE_KEY} from "../features/public/screenNotice.js";
 import {SITE_NAME, SITE_NAME_EN} from "../app/siteConfig.js";
 import SettingsPanel from '../features/settings/SettingsPanel.jsx';
@@ -27,7 +28,7 @@ export default function SiteHeader({
   const path = pathname || (typeof window === "undefined" ? "/es/" : window.location.pathname);
   const active = locale === "en" ? (/\/story(?:\/|$)|\/stories/.test(path) ? "historias" : /\/person(?:\/|$)|\/people/.test(path) ? "personas" : /\/dynast(?:y|ies)/.test(path)?"dinastias":/\/territor(?:y|ies)/.test(path)?"territorios":/\/challenge/.test(path)?"desafio":null) : isAtlas ? "atlas" : /\/persona(?:s|\/|$)/.test(path) ? "personas" : /\/dinastia(?:s|\/|$)/.test(path) ? "dinastias" : /\/territorio(?:s|\/|$)/.test(path) ? "territorios" : /\/historia(?:s|\/|$)/.test(path) ? "historias" : /\/desafio/.test(path) ? "desafio" : null;
   const equivalent = translatedEquivalent(path, locale === "en" ? "es" : "en");
-  const links = locale === "en" ? [["atlas", "Atlas", "/en?atlas=1&continuar=1"], ["personas", "People", "/en/people"], ["dinastias", "Dynasties", "/en/dynasties"], ["territorios", "Territories", "/en/territories"], ["historias", "Stories", "/en/stories"], ["desafio", "Challenge", "/en/challenge"]] : [["atlas", "Atlas", "/es?atlas=1&continuar=1"], ["personas", "Personas", "/es/personas"], ["dinastias", "Dinastías", "/es/dinastias"], ["territorios", "Territorios", "/es/territorios"], ["historias", "Historias", "/es/historias"], ["desafio", "Desafío", "/es/desafio"]];
+  const links = (locale === "en" ? [["atlas", "Atlas", "/en?atlas=1&continuar=1"], ["personas", "People", "/en/people"], ["dinastias", "Dynasties", "/en/dynasties"], ["territorios", "Territories", "/en/territories"], ["historias", "Stories", "/en/stories"], ["desafio", "Challenge", "/en/challenge"]] : [["atlas", "Atlas", "/es?atlas=1&continuar=1"], ["personas", "Personas", "/es/personas"], ["dinastias", "Dinastías", "/es/dinastias"], ["territorios", "Territorios", "/es/territorios"], ["historias", "Historias", "/es/historias"], ["desafio", "Desafío", "/es/desafio"]]).filter(([key]) => CHALLENGE_PUBLIC || key !== "desafio");
   // One control on every page: the atlas switches language in place, the public
   // pages link to the equivalent page (or the other edition's home).
   const languageOption = (code) => {

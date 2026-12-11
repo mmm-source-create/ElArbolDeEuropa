@@ -6,6 +6,7 @@ import { PERSONAS } from "../../data/personas.js";
 import SiteHeader from "../../components/SiteHeader.jsx";
 import SiteFooter from "../../components/SiteFooter.jsx";
 import Desafio from "./Desafio.jsx";
+import {applyChallengeRobots} from "./visibility.js";
 
 const SITE_URL = resolveSiteUrl(import.meta.env.VITE_SITE_URL);
 
@@ -23,6 +24,7 @@ export default function DesafioPage() {
     meta.setAttribute("content", "Pon a prueba lo que sabes de las familias, reinados, dinastías y cronología de Europa con Dinastle, El Camino, Racha, Retratos, sucesiones documentadas, repaso de errores y desafíos compartidos.");
     ensureCanonical(`${SITE_URL}/es/desafio`);
   }, []);
+  useEffect(() => applyChallengeRobots(), []);
 
   return (
     <div className="desafio-page">
