@@ -1702,7 +1702,10 @@ const RANKED_690=Object.fromEntries(Object.entries(RANKS_690).map(([name,etapas]
 // 7.9.0: Oldenburg is raised to a duchy in 1774 (Peter Frederick Louis governs it as administrator for his cousin, 1785–1823); Strelitz is a duchy from 1701 and a grand duchy from 1815.
 const RANKS_790={Oldemburgo:[{desde:1774,clase:'ducado'}],'Mecklemburgo-Strelitz':[{desde:1701,hasta:1815,clase:'ducado'},{desde:1815,clase:'gran_ducado'}],
   // 7.17.0: Berthier's sovereign principality of Neuchâtel and Valangin (1806–1814).
-  'Neuchâtel':[{desde:1806,hasta:1814,clase:'principado'}]};
+  'Neuchâtel':[{desde:1806,hasta:1814,clase:'principado'}],
+  // 7.18.0: Lippe was a county raised to a principality in 1789; Schaumburg-Lippe a county until Georg Wilhelm took the princely title in 1807.
+  Lippe:[{desde:1528,hasta:1789,clase:'condado'},{desde:1789,clase:'principado'}],
+  'Schaumburg-Lippe':[{desde:1647,hasta:1807,clase:'condado'},{desde:1807,clase:'principado'}]};
 const RANKED_790=Object.fromEntries(Object.entries(RANKS_790).map(([name,etapas])=>[name,Object.freeze({...TERRITORIOS_BASE[name],etapas,...(name==='Oldemburgo'?{titulosDeGobierno:['Administrador']}:{})})]));
 export const TERRITORIOS = Object.freeze({...TERRITORIOS_BASE,...RANKED_680,...RANKED_690,...RANKED_790});
 

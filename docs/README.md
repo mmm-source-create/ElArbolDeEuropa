@@ -42,6 +42,7 @@ compilar, empieza por el [README del proyecto](../README.md).
 - [7.8.0: los Piast de Gran Polonia, Mazovia y Cuyavia](releases/7.8.0.md).
 - [7.16.1: el mapa por meses también en 1789–1800](releases/7.16.1.md).
 - [7.17.0: Dalberg, Berthier y Talleyrand](releases/7.17.0.md).
+- [7.18.0: Lippe, Schaumburg-Lippe y retratos napoleónicos](releases/7.18.0.md).
 - [7.16.0: el Atlas, mes a mes de 1789 a 1815](releases/7.16.0.md).
 - [7.15.2: el Desafío, oculto mientras se pule](releases/7.15.2.md).
 - [7.15.1: control del mapa animado desde el laboratorio](releases/7.15.1.md).
