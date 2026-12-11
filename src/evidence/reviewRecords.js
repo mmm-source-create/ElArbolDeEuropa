@@ -22,6 +22,7 @@ import {RELEASE_7110_REVIEWS} from './release7110Reviews.js';
 import {RELEASE_790_REVIEWS} from './release790Reviews.js';
 import {RELEASE_791_REVIEWS} from './release791Reviews.js';
 import {RELEASE_7170_REVIEWS} from './release7170Reviews.js';
+import {RELEASE_7180_REVIEWS} from './release7180Reviews.js';
 import {RELEASE_792_REVIEWS} from './release792Reviews.js';
 import {V605_REVIEWS} from './v605Reviews.js';
 import {withSuccessionDates619} from './successionDates619.js';
@@ -491,6 +492,7 @@ export const CLAIM_REVIEWS = Object.freeze(currentPersonReviews636(withGovernmen
   ...RELEASE_7100_REVIEWS,
   ...RELEASE_791_REVIEWS,
   ...RELEASE_7170_REVIEWS,
+  ...RELEASE_7180_REVIEWS,
   ...RELEASE_792_REVIEWS,
   ...RELEASE_637_REVIEWS,
   ...RELEASE_638_REVIEWS,

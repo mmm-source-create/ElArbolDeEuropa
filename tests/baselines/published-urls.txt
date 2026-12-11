@@ -354,6 +354,7 @@
 /en/dynasty/leuchtenberg
 /en/dynasty/limoges
 /en/dynasty/lingerie
+/en/dynasty/lippe
 /en/dynasty/lobdeburg
 /en/dynasty/loon
 /en/dynasty/loon-heinsberg
@@ -2052,6 +2053,7 @@
 /en/person/george-viii-of-georgia
 /en/person/george-william-of-brandenburg
 /en/person/george-william-of-brunswick-luneburg
+/en/person/george-william-prince-of-schaumburg-lippe
 /en/person/george-x-of-kartli
 /en/person/george-xi-of-kartli
 /en/person/george-xii-of-kartli-kakheti
@@ -2780,6 +2782,7 @@
 /en/person/jules-mazarin
 /en/person/juliana-maria-of-brunswick-wolfenbuttel
 /en/person/juliana-of-stolberg
+/en/person/juliane-of-hesse-philippsthal
 /en/person/julie-clary
 /en/person/julius-ii
 /en/person/julius-iii
@@ -2857,6 +2860,7 @@
 /en/person/leopold-i-of-austria
 /en/person/leopold-i-of-the-holy-roman-empire
 /en/person/leopold-i-prince-of-anhalt-dessau
+/en/person/leopold-i-prince-of-lippe
 /en/person/leopold-ii-of-the-holy-roman-empire
 /en/person/leopold-iii-frederick-francis-of-anhalt-dessau
 /en/person/leopold-iii-of-austria
@@ -3538,6 +3542,7 @@
 /en/person/paul-iv
 /en/person/paul-v
 /en/person/pauline-bonaparte
+/en/person/pauline-princess-of-lippe
 /en/person/pedro-de-valdivia
 /en/person/pedro-enriquez-de-acevedo
 /en/person/pedro-enriquez-de-acevedo-count-of-fuentes
@@ -6440,6 +6445,7 @@
 /es/dinastia/leszczynski
 /es/dinastia/leuchtenberg
 /es/dinastia/limoges
+/es/dinastia/lippe
 /es/dinastia/lobdeburg
 /es/dinastia/loon
 /es/dinastia/loon-heinsberg
@@ -9186,6 +9192,7 @@
 /es/persona/jorge-federico-de-baden-durlach
 /es/persona/jorge-guillermo-de-brandeburgo
 /es/persona/jorge-guillermo-de-brunswick-luneburg
+/es/persona/jorge-guillermo-de-schaumburg-lippe
 /es/persona/jorge-i-de-gran-bretana
 /es/persona/jorge-i-de-hesse-darmstadt
 /es/persona/jorge-i-de-pomerania
@@ -9448,6 +9455,7 @@
 /es/persona/judit-de-habsburgo
 /es/persona/judit-de-swidnica-jawor
 /es/persona/julia-clary
+/es/persona/juliana-de-hesse-philippsthal
 /es/persona/juliana-de-stolberg
 /es/persona/juliana-maria-de-brunswick-wolfenbuttel
 /es/persona/julio-ii
@@ -9547,6 +9555,7 @@
 /es/persona/leopoldo-guillermo-de-austria
 /es/persona/leopoldo-i-de-anhalt-dessau
 /es/persona/leopoldo-i-de-austria
+/es/persona/leopoldo-i-de-lippe
 /es/persona/leopoldo-i-del-sacro-imperio
 /es/persona/leopoldo-ii-del-sacro-imperio
 /es/persona/leopoldo-iii-de-austria
@@ -10167,6 +10176,7 @@
 /es/persona/patrascu-el-bueno
 /es/persona/patrick-sarsfield
 /es/persona/paulina-bonaparte
+/es/persona/paulina-de-anhalt-bernburg-princesa-de-lippe
 /es/persona/paulo-ii
 /es/persona/paulo-iii
 /es/persona/paulo-iv

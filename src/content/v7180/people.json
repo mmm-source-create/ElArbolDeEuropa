@@ -1,0 +1,72 @@
+{
+ "LEOP1LIPPE": {
+  "name": "Leopold I, Prince of Lippe",
+  "role": "Count and, from 1789, Prince of Lippe",
+  "aliases": ["Leopold I. zur Lippe", "Friedrich Wilhelm Leopold zur Lippe-Detmold", "Leopoldo I de Lippe"],
+  "resumen": "Conde de Lippe desde la muerte de su padre, Simón Augusto, el 1 de mayo de 1782, primero bajo la regencia de su tío; en 1789 el condado fue elevado a principado. Murió el 4 de febrero de 1802 y su viuda, Paulina de Anhalt-Bernburg, tomó la regencia.",
+  "summary": "Count of Lippe from the death of his father, Simon August, on 1 May 1782, at first under his uncle’s regency; in 1789 the county was raised to a principality. He died on 4 February 1802 and his widow, Pauline of Anhalt-Bernburg, took over the regency.",
+  "refs": [
+   {"titulo": "Deutsche Biographie · Simon August, Graf zur Lippe (NDB 24, 2010)", "url": "https://www.deutsche-biographie.de/sfz51805.html"},
+   {"titulo": "Rudolf Falkmann · Paulina, Fürstin zur Lippe · Allgemeine Deutsche Biographie 25 (1887)", "url": "https://www.deutsche-biographie.de/sfz51804.html"}
+  ],
+  "parts": [
+   ["El primer príncipe de Lippe", "The first Prince of Lippe",
+    "Nació en Detmold en 1767, hijo del conde Simón Augusto, el gobernante reformista que dejó a Lippe medicina pública, cajas de viudas y un seminario de maestros. A la muerte de su padre, el 1 de mayo de 1782, la regencia la ejerció su tío, el conde Luis Enrique Adolfo. La elevación de Lippe a principado del Imperio, que la casa perseguía desde 1720, llegó en 1789. Leopoldo había padecido de joven una enfermedad mental durante varios años. En enero de 1796 se casó con Paulina de Anhalt-Bernburg, con la que tuvo dos hijos, y murió el 4 de febrero de 1802.",
+    "He was born at Detmold in 1767, the son of Count Simon August, the reforming ruler who left Lippe public medicine, widows’ funds and a teachers’ seminary. On his father’s death on 1 May 1782 the regency was exercised by his uncle, Count Louis Henry Adolphus. Lippe’s elevation to a principality of the Empire, which the house had pursued since 1720, came in 1789. Leopold had suffered from mental illness for several years in his youth. In January 1796 he married Pauline of Anhalt-Bernburg, with whom he had two sons, and he died on 4 February 1802."]
+  ]
+ },
+ "PAULINELIPPE": {
+  "name": "Pauline, Princess of Lippe",
+  "role": "Regent of Lippe",
+  "aliases": ["Pauline zur Lippe", "Pauline Christine Wilhelmine von Anhalt-Bernburg", "Paulina de Lippe"],
+  "resumen": "Princesa de Anhalt-Bernburg y esposa de Leopoldo I de Lippe; desde su muerte, el 4 de febrero de 1802, gobernó dieciocho años como tutora y regente de su hijo. Llevó a Lippe a la Confederación del Rin y la salvó de ser absorbida por Westfalia o por Berg.",
+  "summary": "Princess of Anhalt-Bernburg and wife of Leopold I of Lippe; from his death on 4 February 1802 she ruled for eighteen years as guardian and regent for her son. She took Lippe into the Confederation of the Rhine and saved it from absorption by Westphalia or Berg.",
+  "refs": [
+   {"titulo": "Rudolf Falkmann · Paulina, Fürstin zur Lippe · Allgemeine Deutsche Biographie 25 (1887)", "url": "https://www.deutsche-biographie.de/sfz51804.html"},
+   {"titulo": "Deutsche Biographie · Simon August, Graf zur Lippe (NDB 24, 2010)", "url": "https://www.deutsche-biographie.de/sfz51805.html"}
+  ],
+  "parts": [
+   ["La regente de Lippe", "The Regent of Lippe",
+    "Nació el 23 de febrero de 1769, hija del príncipe Federico Alberto de Anhalt-Bernburg, junto al que aprendió los asuntos de gobierno en Ballenstedt; Gleim despertó su gusto por la literatura. En enero de 1796 se casó con Leopoldo I de Lippe. Cuando él murió, el 4 de febrero de 1802, se le confió, contra las leyes de la casa, la tutela de sus dos hijos y la regencia del país, que ejerció durante dieciocho años con un pequeño colegio de consejeros.",
+    "She was born on 23 February 1769, the daughter of Prince Frederick Albert of Anhalt-Bernburg, at whose side she learned the business of government at Ballenstedt; Gleim awakened her taste for literature. In January 1796 she married Leopold I of Lippe. When he died on 4 February 1802 she was entrusted, against the house laws, with the guardianship of her two sons and the regency of the country, which she exercised for eighteen years with a small council."],
+   ["Entre Napoleón y sus vecinos", "Between Napoleon and her neighbours",
+    "En los años del Imperio, su empeño fue proteger el pequeño principado: entró en la Confederación del Rin, escribió a ministros franceses y westfalianos y viajó a Maguncia y a París en 1807 para defender su causa ante Napoleón, la emperatriz y el príncipe primado Dalberg. Lo consiguió: Lippe no fue incorporada ni al reino de Westfalia ni al Gran Ducado de Berg, y sus contemporáneos la vieron como un oasis en medio de la guerra. Sus reformas continuaron las de su suegro Simón Augusto. Dejó el gobierno a su hijo Leopoldo II en 1820 y murió ese mismo año en Detmold.",
+    "In the years of the Empire her aim was to protect the small principality: she joined the Confederation of the Rhine, wrote to French and Westphalian ministers and travelled to Mainz and Paris in 1807 to plead her case before Napoleon, the empress and the Prince-Primate Dalberg. She succeeded: Lippe was incorporated neither into the Kingdom of Westphalia nor into the Grand Duchy of Berg, and her contemporaries saw it as an oasis amid the war. Her reforms continued those of her father-in-law Simon August. She handed the government to her son Leopold II in 1820 and died that same year at Detmold."]
+  ]
+ },
+ "JULIANESL": {
+  "name": "Juliane of Hesse-Philippsthal",
+  "role": "Regent of Schaumburg-Lippe",
+  "aliases": ["Juliane zu Schaumburg-Lippe", "Juliane von Hessen-Philippsthal", "Juliana de Hesse-Philippsthal"],
+  "resumen": "Landgravina de Hesse-Philippsthal y esposa del conde Felipe Ernesto de Schaumburg-Lippe. A la muerte de este, en 1787, tomó la tutela de su hijo Jorge Guillermo, defendió el condado frente a la ocupación de Hesse-Kassel y lo gobernó hasta su muerte, el 9 de noviembre de 1799.",
+  "summary": "Landgravine of Hesse-Philippsthal and wife of Count Philip Ernest of Schaumburg-Lippe. On his death in 1787 she took the guardianship of her son George William, defended the county against the occupation by Hesse-Kassel and governed it until her death on 9 November 1799.",
+  "refs": [
+   {"titulo": "Horst-Rüdiger Jarck · Juliane, Gräfin zu Schaumburg-Lippe · Neue Deutsche Biographie 10 (1974)", "url": "https://www.deutsche-biographie.de/sfz37974.html"},
+   {"titulo": "Deutsche Biographie · Schaumburg-Lippe, Grafen und Fürsten (NDB 22, 2005), artículo de familia", "url": "https://www.deutsche-biographie.de/sfz111133.html"}
+  ],
+  "parts": [
+   ["La regente de Bückeburg", "The Regent of Bückeburg",
+    "Nació en Zutphen el 8 de junio de 1761, hija del landgrave Guillermo de Hesse-Philippsthal, general holandés, y se crió en Bolduque y en Kassel. En 1780 se casó con el conde Felipe Ernesto de Schaumburg-Lippe, que había perdido a todos sus hijos y tenía 57 años; en 1784 nació el heredero, Jorge Guillermo. Al morir Felipe Ernesto en 1787, el landgrave de Hesse-Kassel ocupó el condado como feudo vacante; Juliane huyó a Minden y obtuvo del Consejo Áulico la retirada de las tropas. Gobernó como tutora, junto al mariscal hannoveriano Wallmoden-Gimborn, con un estilo ilustrado pero firme en los derechos del soberano: abrió los baños de Eilsen y en 1788 llamó al médico Faust. Murió en Bückeburg el 9 de noviembre de 1799.",
+    "She was born at Zutphen on 8 June 1761, the daughter of Landgrave William of Hesse-Philippsthal, a Dutch general, and grew up at ’s-Hertogenbosch and Kassel. In 1780 she married Count Philip Ernest of Schaumburg-Lippe, who had lost all his children and was 57; in 1784 the heir, George William, was born. When Philip Ernest died in 1787, the Landgrave of Hesse-Kassel occupied the county as a lapsed fief; Juliane fled to Minden and obtained from the Aulic Council the withdrawal of the troops. She governed as guardian, together with the Hanoverian field marshal Wallmoden-Gimborn, in an enlightened style but firm on the sovereign’s rights: she opened the baths at Eilsen and in 1788 called in the physician Faust. She died at Bückeburg on 9 November 1799."]
+  ]
+ },
+ "GEORGWILSL": {
+  "name": "George William, Prince of Schaumburg-Lippe",
+  "role": "Count and, from 1807, Prince of Schaumburg-Lippe",
+  "aliases": ["Georg Wilhelm zu Schaumburg-Lippe", "Jorge Guillermo de Schaumburg-Lippe"],
+  "resumen": "Conde de Schaumburg-Lippe desde la muerte de su padre en 1787, bajo la tutela de su madre Juliane y de Wallmoden-Gimborn. En 1807 tomó el título de príncipe y entró con Lippe en la Confederación del Rin, lo que salvó al pequeño Estado; reinó hasta 1860.",
+  "summary": "Count of Schaumburg-Lippe from his father’s death in 1787, under the guardianship of his mother Juliane and of Wallmoden-Gimborn. In 1807 he took the title of prince and joined the Confederation of the Rhine together with Lippe, which saved the small state; he reigned until 1860.",
+  "refs": [
+   {"titulo": "Preuß · Georg Wilhelm, Fürst zu Schaumburg-Lippe · Allgemeine Deutsche Biographie 8 (1878)", "url": "https://www.deutsche-biographie.de/sfz35704.html"},
+   {"titulo": "Deutsche Biographie · Schaumburg-Lippe, Grafen und Fürsten (NDB 22, 2005), artículo de familia", "url": "https://www.deutsche-biographie.de/sfz111133.html"}
+  ],
+  "parts": [
+   ["Un conde niño", "A child count",
+    "Nació en Bückeburg el 20 de diciembre de 1784, único hijo varón del conde Felipe Ernesto, y quedó huérfano de padre con menos de tres años. Su madre, Juliane de Hesse-Philippsthal, salvó su herencia frente a Hesse-Kassel y lo educó en Lausana y en el instituto de Salzmann en Schnepfenthal. Muerta ella en 1799, siguió su formación en Hannover bajo su tutor Wallmoden y desde 1802 en la universidad de Leipzig.",
+    "He was born at Bückeburg on 20 December 1784, the only son of Count Philip Ernest, and lost his father before he was three. His mother, Juliane of Hesse-Philippsthal, saved his inheritance from Hesse-Kassel and had him educated at Lausanne and at Salzmann’s institute at Schnepfenthal. After her death in 1799 he continued his education at Hanover under his guardian Wallmoden and from 1802 at the University of Leipzig."],
+   ["Príncipe del Rin y de la Confederación Germánica", "Prince of the Rhine and of the German Confederation",
+    "En 1807 tomó por derecho propio el título de príncipe y entró con Lippe en la Confederación del Rin, lo que aseguró la existencia del principado; en la Confederación Germánica obtuvo la plena soberanía. Dio al país en 1816 una constitución estamental con derechos consultivos y lo gobernó de forma patriarcal. Siguiendo la política de su madre, compró grandes fincas en Bohemia y Hungría, base de la fortuna de la casa. Murió en Bückeburg el 21 de noviembre de 1860.",
+    "In 1807 he took the title of prince in his own right and joined the Confederation of the Rhine together with Lippe, which secured the principality’s existence; in the German Confederation he obtained full sovereignty. In 1816 he gave the country an estates constitution with consultative rights and governed it patriarchally. Following his mother’s policy, he bought large estates in Bohemia and Hungary, the basis of the house’s fortune. He died at Bückeburg on 21 November 1860."]
+  ]
+ }
+}
