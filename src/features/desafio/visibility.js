@@ -1,4 +1,4 @@
-// 7.15.1: el Desafío se oculta del sitio público mientras se pule.
+// 7.15.2: el Desafío se oculta del sitio público mientras se pule.
 // Con CHALLENGE_PUBLIC en false desaparece de la cabecera, el pie y el
 // sitemap, y sus páginas llevan noindex; siguen abiertas por URL directa
 // (/es/desafio, /en/challenge) para poder revisarlas. Para volver a

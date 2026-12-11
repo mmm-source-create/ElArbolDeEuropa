@@ -12,7 +12,7 @@ export function renderPage(page,siteUrl) {
  if(!validatePage(page))throw new Error(`Datos iniciales inválidos: ${page?.path}`);
  const meta=publicMeta(entityMeta(page.kind,page.data,page.slug),siteUrl);
  meta.jsonLd=pageJsonLd(page,meta,siteUrl);
- // 7.15.1: el Desafío oculto no se indexa ni declara canónica ni alternativas.
+ // 7.15.2: el Desafío oculto no se indexa ni declara canónica ni alternativas.
  if(!CHALLENGE_PUBLIC&&page.kind==='english'&&page.data.type==='challenge'){meta.meta.push(['name','robots','noindex,follow']);meta.canonical=null;meta.alternates=[];}
  return {html:renderToString(<React.StrictMode>{page.kind==='english'&&page.data.type==='challenge'?<EnglishPage page={page} challengeContent={<EnglishChallenge/>}/>:<StaticPublicPage page={page}/>}</React.StrictMode>),meta};
 }

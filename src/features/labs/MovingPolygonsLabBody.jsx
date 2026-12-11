@@ -1,5 +1,6 @@
-import {useMemo, useState} from 'react';
-import {FlaskConical, Play, ExternalLink} from 'lucide-react';
+import {useCallback, useEffect, useMemo, useRef, useState} from 'react';
+import {FlaskConical, Play, Pause, ExternalLink} from 'lucide-react';
+import {parseEmbedMessage, embedCommand, chapterIndexForDate} from './movingPolygonsBridge.js';
 import {MP_MAP, MP_ERAS, MP_CHAPTERS, MP_PEOPLE, embedUrl, fullMapUrl} from './movingPolygonsLab.js';
 
 export const LAB_PATHS = {es: '/es/laboratorio/mapas-animados', en: '/en/lab/animated-maps'};
@@ -13,7 +14,10 @@ export const LAB_TEXT = {
   consent: 'Al cargarlo, tu navegador se conecta con movingpolygons.com y Mapbox. Hasta entonces no se envía nada.',
   chapters: n => `${n} capítulos`, mapBy: 'Mapa de', data: 'Datos de personas:', site: 'El Árbol de Europa',
   full: 'Abrir el mapa completo', unload: 'Volver a la vista previa',
-  timeline: 'Capítulos del mapa', timelineHint: 'Elige un capítulo para ver quién aparece en el árbol. Saltar del capítulo al mismo instante del mapa necesitará que el mapa acepte una fecha en la dirección; está pendiente con Moving Polygons.',
+  timeline: 'Capítulos del mapa', timelineHint: 'Elige un capítulo para ver quién aparece en el árbol. Si eliges uno antes de cargar el mapa, se pide que empiece en esa fecha.',
+  play: 'Reproducir', pause: 'Pausa',
+  linkOn: 'Mapa conectado: los capítulos de esta página lo controlan.',
+  linkOff: 'El mapa todavía no admite control desde esta página: los botones se activarán cuando Moving Polygons lo habilite.',
   people: 'En el árbol', noPeople: 'Sin personas enlazadas.', selected: 'Capítulo seleccionado',
   testing: 'Qué se prueba aquí',
   tests: [
@@ -21,6 +25,7 @@ export const LAB_TEXT = {
    'Crédito visible «Mapa de Moving Polygons» y enlace al mapa completo.',
    'Cada capítulo enlaza a las fichas por su ID estable, que no cambia aunque se corrija un nombre.',
    'Mismo contenido en español e inglés.',
+   'Control del mapa desde la página (reproducir, pausar, ir a un capítulo) con el protocolo propuesto a Moving Polygons.',
   ],
   personPath: slug => `/es/persona/${slug}`, home: 'Inicio', breadcrumb: 'Migas de pan',
   description: 'Prueba de integración de los mapas animados de Moving Polygons en El Árbol de Europa.',
@@ -34,7 +39,10 @@ export const LAB_TEXT = {
   consent: 'Loading it connects your browser to movingpolygons.com and Mapbox. Nothing is sent until then.',
   chapters: n => `${n} chapters`, mapBy: 'Map by', data: 'People data:', site: 'The Tree of Europe',
   full: 'Open the full map', unload: 'Back to the preview',
-  timeline: 'Map chapters', timelineHint: 'Pick a chapter to see who appears in the tree. Jumping from a chapter to the same moment on the map will need the map to accept a date in its address; that is pending with Moving Polygons.',
+  timeline: 'Map chapters', timelineHint: 'Pick a chapter to see who appears in the tree. If you pick one before loading the map, the map is asked to start at that date.',
+  play: 'Play', pause: 'Pause',
+  linkOn: 'Map connected: the chapters on this page control it.',
+  linkOff: 'The map does not accept control from this page yet: the buttons will turn on once Moving Polygons enables it.',
   people: 'In the tree', noPeople: 'No linked people.', selected: 'Selected chapter',
   testing: 'What this page tests',
   tests: [
@@ -42,6 +50,7 @@ export const LAB_TEXT = {
    'Visible “Map by Moving Polygons” credit and a link to the full map.',
    'Each chapter links to profiles by their stable ID, which survives a corrected name.',
    'The same content in Spanish and English.',
+   'Controlling the map from the page (play, pause, go to a chapter) through the protocol proposed to Moving Polygons.',
   ],
   personPath: slug => `/en/person/${slug}`, home: 'Home', breadcrumb: 'Breadcrumb',
   description: 'Integration test of Moving Polygons’ animated maps in The Tree of Europe.',
@@ -72,6 +81,33 @@ export default function MovingPolygonsLabBody({locale = 'es'}) {
  const [loaded, setLoaded] = useState(false);
  const [autoplay, setAutoplay] = useState(true);
  const [selected, setSelected] = useState(0);
+ const [startDate, setStartDate] = useState(null);
+ const [link, setLink] = useState({ready: false, playing: false});
+ const frame = useRef(null);
+ const send = useCallback((type, date) => {
+  frame.current?.contentWindow?.postMessage(embedCommand(type, date), '*');
+ }, []);
+ useEffect(() => {
+  if (!loaded) { setLink({ready: false, playing: false}); return undefined; }
+  const onMessage = event => {
+   if (event.source !== frame.current?.contentWindow) return;
+   const message = parseEmbedMessage(event);
+   if (!message) return;
+   if (message.type === 'ready') setLink(l => ({...l, ready: true}));
+   if (message.type === 'state') {
+    setLink({ready: true, playing: message.playing});
+    const index = chapterIndexForDate(MP_CHAPTERS, message.date);
+    if (index >= 0) setSelected(index);
+   }
+  };
+  window.addEventListener('message', onMessage);
+  return () => window.removeEventListener('message', onMessage);
+ }, [loaded]);
+ const choose = i => {
+  setSelected(i);
+  if (loaded && link.ready) send('seek', MP_CHAPTERS[i].date);
+ };
+ const load = () => { setStartDate(selected > 0 ? MP_CHAPTERS[selected].date : null); setLoaded(true); };
  const [from, to] = MP_MAP.period;
  const span = to - from;
  const eras = useMemo(() => MP_ERAS.map(era => ({...era, chapters: MP_CHAPTERS.map((c, i) => ({...c, i})).filter(c => yearOf(c) >= era.from && yearOf(c) <= era.to)})), []);
@@ -86,7 +122,7 @@ export default function MovingPolygonsLabBody({locale = 'es'}) {
   <section className="mp-map-card" aria-label={mapTitle}>
    <div className="mp-frame">
     {loaded
-     ? <iframe src={embedUrl(MP_MAP, {autoplay})} title={`${mapTitle} — Moving Polygons`} loading="lazy" allow="fullscreen" allowFullScreen referrerPolicy="strict-origin-when-cross-origin"/>
+     ? <iframe ref={frame} src={embedUrl(MP_MAP, {autoplay, date: startDate})} title={`${mapTitle} — Moving Polygons`} loading="lazy" allow="fullscreen" referrerPolicy="strict-origin-when-cross-origin"/>
      : <div className="mp-poster">
        <svg className="mp-poster-axis" viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true">
         <line x1="0" y1="20" x2="1000" y2="20"/>
@@ -94,7 +130,7 @@ export default function MovingPolygonsLabBody({locale = 'es'}) {
        </svg>
        <p className="mp-poster-kicker">Moving Polygons · {from}–{to} · {t.chapters(MP_CHAPTERS.length)}</p>
        <h2>{mapTitle}</h2>
-       <button type="button" className="mp-load" onClick={() => setLoaded(true)}><Play size={18} aria-hidden="true"/>{t.load}</button>
+       <button type="button" className="mp-load" onClick={load}><Play size={18} aria-hidden="true"/>{t.load}</button>
        <label className="mp-autoplay"><input type="checkbox" checked={autoplay} onChange={e => setAutoplay(e.target.checked)}/>{t.autoplay}</label>
        <p className="mp-consent">{t.consent}</p>
       </div>}
@@ -105,6 +141,10 @@ export default function MovingPolygonsLabBody({locale = 'es'}) {
     <a href={fullMapUrl(MP_MAP)} target="_blank" rel="noopener">{t.full} <ExternalLink size={13} aria-hidden="true"/></a>
     {loaded ? <button type="button" className="mp-unload" onClick={() => setLoaded(false)}>{t.unload}</button> : null}
    </p>
+   {loaded ? <div className={`mp-remote${link.ready ? ' is-ready' : ''}`}>
+    <button type="button" disabled={!link.ready} onClick={() => send(link.playing ? 'pause' : 'play')}>{link.playing ? <Pause size={15} aria-hidden="true"/> : <Play size={15} aria-hidden="true"/>}{link.playing ? t.pause : t.play}</button>
+    <span role="status">{link.ready ? t.linkOn : t.linkOff}</span>
+   </div> : null}
   </section>
 
   <section className="mp-timeline" aria-labelledby="mp-timeline-title">
@@ -112,13 +152,13 @@ export default function MovingPolygonsLabBody({locale = 'es'}) {
    <p className="mp-hint">{t.timelineHint}</p>
    <div className="mp-axis" role="group" aria-label={t.timeline}>
     {eras.map(era => <span key={era.from} className="mp-axis-era" style={{left: `${((era.from - from) / span) * 100}%`, width: `${((Math.min(era.to, to) - era.from) / span) * 100}%`}}>{era[lang]}</span>)}
-    {MP_CHAPTERS.map((c, i) => <button key={i} type="button" className={`mp-tick${i === selected ? ' is-selected' : ''}`} style={{left: `${((yearOf(c) - from) / span) * 100}%`}} onClick={() => setSelected(i)} aria-label={`${formatChapterDate(c.date, lang)} · ${c[lang]}`} aria-pressed={i === selected}/>)}
+    {MP_CHAPTERS.map((c, i) => <button key={i} type="button" className={`mp-tick${i === selected ? ' is-selected' : ''}`} style={{left: `${((yearOf(c) - from) / span) * 100}%`}} onClick={() => choose(i)} aria-label={`${formatChapterDate(c.date, lang)} · ${c[lang]}`} aria-pressed={i === selected}/>)}
    </div>
    <div className="mp-timeline-body">
     <ol className="mp-eras">
      {eras.map(era => <li key={era.from}><h3>{era[lang]} <small>{era.from}–{Math.min(era.to, to)}</small></h3>
       <ol className="mp-chapters">
-       {era.chapters.map(c => <li key={c.i}><button type="button" className={c.i === selected ? 'is-selected' : ''} aria-pressed={c.i === selected} onClick={() => setSelected(c.i)}>
+       {era.chapters.map(c => <li key={c.i}><button type="button" className={c.i === selected ? 'is-selected' : ''} aria-pressed={c.i === selected} onClick={() => choose(c.i)}>
         <time dateTime={c.date}>{formatChapterDate(c.date, lang)}</time><span>{c[lang]}</span>
        </button></li>)}
       </ol></li>)}

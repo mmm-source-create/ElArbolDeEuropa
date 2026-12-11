@@ -7,7 +7,7 @@ import SiteHeader from '../src/components/SiteHeader.jsx';
 import SiteFooter from '../src/components/SiteFooter.jsx';
 import {CHALLENGE_PUBLIC, isChallengePath} from '../src/features/desafio/visibility.js';
 
-// 7.15.1: el Desafío se oculta del sitio público mientras se pule.
+// 7.15.2: el Desafío se oculta del sitio público mientras se pule.
 test('el Desafío oculto no aparece en la cabecera ni en el pie', {skip: CHALLENGE_PUBLIC}, () => {
  for (const locale of ['es', 'en']) {
   const html = renderToString(React.createElement(React.Fragment, null, React.createElement(SiteHeader, {locale, pathname: `/${locale}/`}), React.createElement(SiteFooter, {locale})));

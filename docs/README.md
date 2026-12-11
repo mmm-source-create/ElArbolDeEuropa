@@ -40,7 +40,8 @@ compilar, empieza por el [README del proyecto](../README.md).
 - [7.1.0: «Hoy en la Historia» en la portada](releases/7.1.0.md).
 - [7.7.0: la casa real danesa y sus reinas](releases/7.7.0.md).
 - [7.8.0: los Piast de Gran Polonia, Mazovia y Cuyavia](releases/7.8.0.md).
-- [7.15.1: el Desafío, oculto mientras se pule](releases/7.15.1.md).
+- [7.15.2: el Desafío, oculto mientras se pule](releases/7.15.2.md).
+- [7.15.1: control del mapa animado desde el laboratorio](releases/7.15.1.md).
 - [7.15.0: laboratorio de mapas animados de Moving Polygons](releases/7.15.0.md).
 - [7.14.1: Silesia en los mapas de 1801–1815 y agradecimientos breves](releases/7.14.1.md).
 - [7.14.0: biografías de referencia de Hildegarda, Carlos V, Fernando I, Juan I de Bohemia, Juan Latino, Sofonisba y Cristina](releases/7.14.0.md).
