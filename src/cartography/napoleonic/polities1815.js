@@ -64,7 +64,7 @@ export const NAPOLEONIC_POLITIES = Object.freeze({
   'napoles-bonaparte': {label: 'Reino de Nápoles', labelEn: 'Kingdom of Naples', color: '#56298E',
     kind: 'dependency', overlord: 'imperio-frances', territories: ['Nápoles'], outsideEmpire: true},
   benevento: {label: 'Principado de Benevento', labelEn: 'Principality of Benevento', color: '#a98cc4',
-    kind: 'dependency', overlord: 'imperio-frances', outsideEmpire: true},
+    kind: 'dependency', overlord: 'imperio-frances', outsideEmpire: true, territories: ['Principado de Benevento']}, // 7.17.0: Talleyrand
   'reino-holanda': {label: 'Reino de Holanda', labelEn: 'Kingdom of Holland', color: '#C08A38',
     kind: 'dependency', overlord: 'imperio-frances', territories: ['Reino de Holanda'], outsideEmpire: true},
   'confederacion-suiza': {label: 'Confederación Suiza', labelEn: 'Swiss Confederation', color: 'hsl(210.6 48.0% 47.0%)',
@@ -72,7 +72,7 @@ export const NAPOLEONIC_POLITIES = Object.freeze({
   'republica-valais': {label: 'República del Valais', labelEn: 'Republic of the Valais', color: '#9c6b4e',
     kind: 'dependency', overlord: 'imperio-frances', outsideEmpire: true},
   'principado-neuchatel': {label: 'Principado de Neuchâtel', labelEn: 'Principality of Neuchâtel', color: '#7a8fb5',
-    kind: 'dependency', overlord: 'imperio-frances', outsideEmpire: true},
+    kind: 'dependency', overlord: 'imperio-frances', outsideEmpire: true, territories: ['Neuchâtel']}, // 7.17.0: Berthier
   'gran-ducado-berg': {label: 'Gran Ducado de Berg', labelEn: 'Grand Duchy of Berg', color: '#c07a3a',
     kind: 'dependency', overlord: 'imperio-frances', territories: ['Berg']},
   'reino-westfalia': {label: 'Reino de Westfalia', labelEn: 'Kingdom of Westphalia', color: '#d9a441',
@@ -102,9 +102,9 @@ export const NAPOLEONIC_POLITIES = Object.freeze({
   'gran-ducado-wurzburg': {label: 'Gran Ducado de Würzburg', labelEn: 'Grand Duchy of Würzburg', color: '#8a5a9a',
     kind: 'sovereign', territories: ['Gran Ducado de Würzburg']},
   dalberg: {label: 'Estados del príncipe primado Dalberg', labelEn: 'States of the Prince-Primate Dalberg',
-    color: '#a0a05a', kind: 'sovereign'},
+    color: '#a0a05a', kind: 'sovereign', territories: ['Estados del príncipe primado']}, // 7.17.0: Dalberg
   'gran-ducado-francfort': {label: 'Gran Ducado de Fráncfort', labelEn: 'Grand Duchy of Frankfurt', color: '#a0a05a',
-    kind: 'dependency', overlord: 'imperio-frances'},
+    kind: 'dependency', overlord: 'imperio-frances', territories: ['Gran Ducado de Fráncfort']},
   arenberg: {label: 'Ducado de Arenberg', labelEn: 'Duchy of Arenberg', color: '#9b7fb0', kind: 'sovereign'},
   salm: {label: 'Principados de Salm', labelEn: 'Principalities of Salm', color: '#b07f9b', kind: 'sovereign'},
   croy: {label: 'Ducado de Croÿ (Dülmen)', labelEn: 'Duchy of Croÿ (Dülmen)', color: '#7fb0a2', kind: 'sovereign'},

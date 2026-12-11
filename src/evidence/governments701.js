@@ -39,6 +39,16 @@ export const TERRITORIES_701 = {
   'Señorío de Ahaus': {clase: 'señorío', naturaleza: 'entidad', hasta: 1400, componentes: [],
     nota: 'Señorío westfaliano de los señores de Ahaus, empeñado al obispado de Münster el 13 de noviembre de 1400.',
     en: 'Lordship of Ahaus', slug: 'lordship-of-ahaus', notaEn: 'Westphalian lordship of the lords of Ahaus, pledged to the bishopric of Münster on 13 November 1400.'},
+  // 7.17.0: the Napoleonic states of Dalberg and Talleyrand.
+  'Estados del príncipe primado': {clase: 'principado', naturaleza: 'entidad', desde: 1803, hasta: 1810, componentes: [],
+    nota: 'Estado secular que el Hauptschluss de 1803 dio al archicanciller Dalberg (Aschaffenburg, Ratisbona y Wetzlar); con Fráncfort desde 1806, cuando Dalberg fue príncipe primado de la Confederación del Rin. En 1810 se convirtió en el Gran Ducado de Fráncfort.',
+    en: 'States of the Prince-Primate', slug: 'states-of-the-prince-primate', notaEn: 'Secular state that the Hauptschluss of 1803 gave to Arch-Chancellor Dalberg (Aschaffenburg, Regensburg and Wetzlar); with Frankfurt from 1806, when Dalberg became Prince-Primate of the Confederation of the Rhine. In 1810 it became the Grand Duchy of Frankfurt.'},
+  'Gran Ducado de Fráncfort': {clase: 'gran_ducado', naturaleza: 'entidad', desde: 1810, hasta: 1813, componentes: [],
+    nota: 'Gran ducado formado en 1810 con los Estados de Dalberg, sin Ratisbona, y con Fulda y Hanau; los aliados lo pusieron bajo su administración en diciembre de 1813.',
+    en: 'Grand Duchy of Frankfurt', slug: 'grand-duchy-of-frankfurt', notaEn: 'Grand duchy formed in 1810 from Dalberg’s states, without Regensburg, and with Fulda and Hanau; the Allies placed it under their administration in December 1813.'},
+  'Principado de Benevento': {clase: 'principado', naturaleza: 'entidad', desde: 1806, hasta: 1815, componentes: [],
+    nota: 'Enclave pontificio en el reino de Nápoles que Napoleón erigió en principado soberano para Talleyrand en 1806; el congreso de Viena lo devolvió a la Santa Sede en 1815.',
+    en: 'Principality of Benevento', slug: 'principality-of-benevento', notaEn: 'Papal enclave in the Kingdom of Naples that Napoleon made a sovereign principality for Talleyrand in 1806; the Congress of Vienna returned it to the Holy See in 1815.'},
 };
 export const ENGLISH_TERRITORY_NOTES_701 = Object.fromEntries(Object.values(TERRITORIES_701).map(t => [t.nota, t.notaEn]));
 
