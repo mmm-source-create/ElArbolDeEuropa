@@ -53,13 +53,14 @@ export async function currentCommonMapTimeline({force = false, onYear} = {}) {
 // 6.11.0 · The common map of 1789–1815 by change points.
 export const COMMON_MAP_DAYS_FILE = path.join(projectRoot, 'src/generated/commonMapDays.json');
 export async function computeCommonMapDays({onPoint} = {}) {
-  const [{PERSONAS}, {europeMosaicOnDay}, {buildCommonMapDays}] = await Promise.all([
+  const [{PERSONAS}, {europeMosaicOnDay, annualMosaics}, {buildCommonMapDays}] = await Promise.all([
     import('../../src/data/personas.js'), import('../../src/cartography/europePanorama.js'),
     import('../../src/cartography/commonMapDays.js')]);
   const read = name => JSON.parse(fs.readFileSync(mapDataFile(name), 'utf8'));
   const data = read('corridor-locations.json');
   data.burgundy = read('burgundian-locations.json');
-  return buildCommonMapDays(day => europeMosaicOnDay(data, day, PERSONAS), data, {onPoint});
+  return buildCommonMapDays(day => europeMosaicOnDay(data, day, PERSONAS), data,
+    {onPoint, people: PERSONAS, annualAt: annualMosaics(data, PERSONAS)});
 }
 export async function currentCommonMapDays({force = false, onPoint} = {}) {
   const inputHash = commonMapInputHash();
