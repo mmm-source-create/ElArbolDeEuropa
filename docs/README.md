@@ -40,7 +40,8 @@ compilar, empieza por el [README del proyecto](../README.md).
 - [7.1.0: «Hoy en la Historia» en la portada](releases/7.1.0.md).
 - [7.7.0: la casa real danesa y sus reinas](releases/7.7.0.md).
 - [7.8.0: los Piast de Gran Polonia, Mazovia y Cuyavia](releases/7.8.0.md).
-- [7.16.1: indexación, sin 404 y enlaces ingleses correctos](releases/7.16.1.md).
+- [7.17.1: indexación, sin 404 y enlaces ingleses correctos](releases/7.17.1.md).
+- [7.16.1: el mapa por meses también en 1789–1800](releases/7.16.1.md).
 - [7.16.0: el Atlas, mes a mes de 1789 a 1815](releases/7.16.0.md).
 - [7.15.2: el Desafío, oculto mientras se pule](releases/7.15.2.md).
 - [7.15.1: control del mapa animado desde el laboratorio](releases/7.15.1.md).

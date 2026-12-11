@@ -11,6 +11,7 @@ import {ORANGE_NASSAU,ENGLISH_CROWN_COLOR,frenchFiefColor,aragonVassalColor,trib
 import {franceLowCountriesPoliticalKeys} from './regions/franceLowCountriesRoutes.js';
 import {governmentGroupsAt} from '../domain/government/governmentPresentation.js';
 import {personaEnDia} from '../domain/time/dayModel.js';
+import {isRevolutionaryYear,revolutionaryMosaicOnDay} from './revolutionary/revolutionaryMap.js';
 import {vidaEnAnio} from '../domain/time/europeYear.js';
 import {vidaEnDia} from '../domain/time/monthChronology.js';
 import {atlasPoliticalMosaicAt,atlasMosaicPalette} from './atlasMosaic.js';
@@ -103,7 +104,20 @@ export function europeMosaicAt(data,year,people) {
 export function europeMosaicOnDay(data,day,people) {
  const date=civilDate(day),year=Number(date.slice(0,4));
  if(isNapoleonicYear(year))return napoleonicMosaicOnDay(data,day);
- return europeMosaicAt(data,date.endsWith('-12-31')?year:year-1,people);
+ if(date.endsWith('-12-31'))return europeMosaicAt(data,year,people);
+ // 7.16.1: in 1789–1800 a day mixes the two annual maps by the dated changes of the year.
+ if(isRevolutionaryYear(year))return revolutionaryMosaicOnDay(annualMosaics(data,people),day,people);
+ return europeMosaicAt(data,year-1,people);
+}
+
+// 7.16.1: the annual panoramas of 1788–1800, computed once per map data and people.
+const annualMemo=new WeakMap();
+export function annualMosaics(data,people) {
+ let byPeople=annualMemo.get(data);
+ if(!byPeople)annualMemo.set(data,byPeople=new WeakMap());
+ let at=byPeople.get(people);
+ if(!at){const cache=new Map();at=year=>{if(!cache.has(year))cache.set(year,europeMosaicAt(data,year,people));return cache.get(year);};byPeople.set(people,at);}
+ return at;
 }
 
 export function reviewedEuropeMosaicAt(data,year,people) {
