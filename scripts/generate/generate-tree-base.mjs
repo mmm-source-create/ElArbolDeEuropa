@@ -24,6 +24,7 @@ import { PERSONAS } from "../../src/data/personas.js";
 import { HISTORIAS } from "../../src/data/historias.js";
 import { BY_ID, CONYUGES_INVERSOS, HIJOS_POR_ID, listaConyuges, listaAmantes, listaParejas, clavePareja, mediana } from "../../src/domain/genealogy/relations.js";
 import { layoutSelection } from "../../src/domain/genealogy/selectionTree.js";
+import { buildBiographyLinkIndex, biographyLinks, biographyRelatives } from "../../src/domain/people/biographyLinks.js";
 
 const ROOT = process.cwd();
 const OUTPUT_DIR = path.join(ROOT, "src", "generated");
@@ -235,6 +236,18 @@ function retratoFicha(id) {
   return image?.archivo ? {...image, responsive: responsiveImage(image.archivo, PORTRAIT_SIZES)} : null;
 }
 
+// 8.0.0: links to other people inside each biography, first mention by name only (src/domain/people/biographyLinks.js).
+const BIO_LINK_INDEX = buildBiographyLinkIndex(PERSONAS.map((p) => ({id: p.id, path: `/es/persona/${PERSONA_SLUG_POR_ID[p.id]}`, names: [p.nombre, ...aliasesDePersona(p)], nac: p.nac, muer: p.muer})));
+const BIO_RELATIVES = {
+  parents: (id) => [BY_ID[id]?.padre, BY_ID[id]?.madre].filter(Boolean),
+  children: (id) => HIJOS_POR_ID[id] || [],
+  partners: (id) => (BY_ID[id] ? conyugesDe(BY_ID[id]) : []),
+};
+function enlacesBiografia(persona, extensa, corta) {
+  const textos = extensa?.length ? extensa.map((parte) => parte.texto) : [corta];
+  return biographyLinks(persona, textos, BIO_LINK_INDEX, biographyRelatives(persona.id, BIO_RELATIVES)).map(({t, p}) => ({t, p}));
+}
+
 async function generarPortadasPersona() {
   const personaDir = path.join(ROOT, "public", "personas-meta");
   await fs.rm(personaDir, { recursive: true, force: true });
@@ -273,6 +286,7 @@ async function generarPortadasPersona() {
       accesosCoronas: accesosDe(persona,ACCESOS_CORONAS,RELEVOS),
       biografia: biografiaPublicaPersona(persona),
       ...(biografiaExtensaPersona(persona) ? {biografiaExtensa: biografiaExtensaPersona(persona)} : {}),
+      enlacesBio: enlacesBiografia(persona, biografiaExtensaPersona(persona), biografiaPublicaPersona(persona) || resumenCortoPersona(persona)),
       fuentes: sourcesForPerson(persona.id),
       padres: padres.map(conMiniatura),
       conyuges: conyuges.map(conMiniatura),

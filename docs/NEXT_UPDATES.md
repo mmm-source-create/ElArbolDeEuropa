@@ -1,5 +1,6 @@
 # Próximas actualizaciones / Upcoming updates
 
+[8.0.0](releases/8.0.0.md) abre la V8: las biografías enlazan la primera mención por nombre de cada persona del Atlas, en español y en inglés, sin enlaces cableados por ficha. Siguiente: páginas públicas de acontecimientos (8.1.0) y sus enlaces desde historias, biografías y líneas temporales (8.2.0); véase el [plan de la V8](v8/plan-v8.md). / Biographies now link the first mention of each person by name, in both languages. Next: public event pages.
 [7.19.0](releases/7.19.0.md) mejora la visibilidad en buscadores y asistentes de IA: páginas informativas en español estáticas, presentación con las frases que se buscan, `Dataset` y `AboutPage` de schema.org y `/llms.txt` generado con las cifras reales.
 
 [7.18.0](releases/7.18.0.md) da gobernante a Lippe y Schaumburg-Lippe en todo 1789–1815 (Leopoldo I, la regente Paulina, la regente Juliana y Jorge Guillermo) y retratos a Dalberg, Berthier, Talleyrand y los cuatro nuevos.
