@@ -4,6 +4,7 @@ import {translatedEquivalent} from '../english/routes.js';
 import {canonicalPath} from './publicMeta.js';
 import {dayFromPath, formatDay, GROUPS, groupOf} from './onThisDayDates.js';
 import {SITE_NAME, SITE_NAME_EN, SUPPORT_URL} from '../../app/siteConfig.js';
+import {INFO_META} from './infoPages.js';
 
 const absolute = (path, siteUrl) => new URL(canonicalPath(path), siteUrl).href;
 const year = (value, approx) => value == null || approx ? undefined : String(value);
@@ -93,11 +94,52 @@ export function entityJsonLd(kind, data, {locale = 'es', path, description, site
 }
 
 // The site and its publisher, on both homes. The same @id lets every page refer to them.
-export function siteJsonLd({locale = 'es', path, description, siteUrl}) {
+export function siteJsonLd({locale = 'es', path, description, siteUrl, stats}) {
   const en = locale === 'en', root = new URL('/', siteUrl).href;
-  const site = {'@type': 'WebSite', '@id': `${root}#website`, url: absolute(en ? '/en' : '/es', siteUrl), name: en ? SITE_NAME_EN : SITE_NAME, alternateName: en ? SITE_NAME : SITE_NAME_EN, inLanguage: ['es', 'en'], description, publisher: publisherRef(siteUrl)};
+  // 7.19.0: the Spanish people catalogue filters by ?q= (the English catalogue has no search by address).
+  const search = {'@type': 'SearchAction', target: {'@type': 'EntryPoint', urlTemplate: `${absolute('/es/personas', siteUrl)}?q={search_term_string}`}, 'query-input': 'required name=search_term_string'};
+  const site = {'@type': 'WebSite', '@id': `${root}#website`, url: absolute(en ? '/en' : '/es', siteUrl), name: en ? SITE_NAME_EN : SITE_NAME, alternateName: en ? SITE_NAME : SITE_NAME_EN, inLanguage: ['es', 'en'], description, publisher: publisherRef(siteUrl), potentialAction: search};
   const organization = {'@type': 'Organization', '@id': `${root}#organization`, name: SITE_NAME, alternateName: SITE_NAME_EN, url: root, logo: {'@type': 'ImageObject', url: new URL('/brand/apple-touch-icon.png', siteUrl).href, width: 180, height: 180}, sameAs: [SUPPORT_URL]};
-  return {'@context': 'https://schema.org', '@graph': [site, organization, webPage('WebPage', {url: absolute(path, siteUrl), name: en ? SITE_NAME_EN : SITE_NAME, description, locale, siteUrl})]};
+  const graph = [site, organization, webPage('WebPage', {url: absolute(path, siteUrl), name: en ? SITE_NAME_EN : SITE_NAME, description, locale, siteUrl, extra: stats ? {mainEntity: {'@id': `${root}#dataset`}} : {}})];
+  if (stats) graph.push(datasetJsonLd({locale, siteUrl, stats}));
+  return {'@context': 'https://schema.org', '@graph': graph};
+}
+
+// 7.19.0: the database behind the Atlas, described as a schema.org Dataset with
+// its current size, so search and answer engines can cite what it covers.
+export function datasetJsonLd({locale = 'es', siteUrl, stats}) {
+  const en = locale === 'en', root = new URL('/', siteUrl).href;
+  const fmt = value => Number(value || 0).toLocaleString(en ? 'en-GB' : 'es-ES');
+  const description = en
+    ? `Historical genealogy of European royalty and nobility, 1200–1800: ${fmt(stats.personas)} people with dates, parents, spouses, children, titles and reigns; ${fmt(stats.dinastias)} royal and noble houses; ${fmt(stats.territorios)} territories with their rulers and successions; and ${fmt(stats.historias)} guided stories, each record linked to its sources.`
+    : `Genealogía histórica de la realeza y la nobleza europeas, 1200–1800: ${fmt(stats.personas)} personas con fechas, padres, cónyuges, hijos, títulos y reinados; ${fmt(stats.dinastias)} casas reales y nobles; ${fmt(stats.territorios)} territorios con sus gobernantes y sucesiones, y ${fmt(stats.historias)} historias guiadas, cada registro con sus fuentes.`;
+  return {
+    '@type': 'Dataset', '@id': `${root}#dataset`,
+    name: en ? 'The Tree of Europe: genealogy of European royalty and nobility' : 'El Árbol de Europa: genealogía de la realeza y la nobleza europeas',
+    alternateName: en ? SITE_NAME_EN : SITE_NAME,
+    description, url: absolute(en ? '/en' : '/es', siteUrl), inLanguage: ['es', 'en'],
+    keywords: en
+      ? ['genealogy', 'European royalty', 'royal family tree', 'dynasties', 'nobility', 'monarchs', 'historical map of Europe', 'Middle Ages', 'early modern Europe']
+      : ['genealogía', 'realeza europea', 'árbol genealógico', 'dinastías', 'nobleza', 'monarcas', 'mapa histórico de Europa', 'Edad Media', 'Edad Moderna'],
+    temporalCoverage: '1200/1800',
+    spatialCoverage: {'@type': 'Place', name: en ? 'Europe' : 'Europa'},
+    variableMeasured: en ? ['birth and death dates', 'kinship', 'marriages', 'titles', 'reigns', 'territorial successions'] : ['fechas de nacimiento y muerte', 'parentescos', 'matrimonios', 'títulos', 'reinados', 'sucesiones territoriales'],
+    isAccessibleForFree: true,
+    license: absolute(en ? '/en/licences' : '/es/licencias', siteUrl),
+    creator: publisherRef(siteUrl), publisher: publisherRef(siteUrl),
+    isBasedOn: absolute(en ? '/en/methodology' : '/es/fuentes', siteUrl),
+  };
+}
+
+// 7.19.0: the Spanish information pages. The About page says what the site is
+// and who keeps it; the others are plain pages of the site.
+const INFO_TRAIL = {proyecto: 'El proyecto', fuentes: 'Fuentes y metodología', licencias: 'Licencias', agradecimientos: 'Agradecimientos'};
+export function infoJsonLd(slug, {locale = 'es', path, name, description, siteUrl}) {
+  const en = locale === 'en', url = absolute(path, siteUrl), root = new URL('/', siteUrl).href;
+  const about = slug === 'proyecto' || slug === 'about';
+  const page = webPage(about ? 'AboutPage' : 'WebPage', {url, name, description, locale, siteUrl, ...(about ? {about: {'@id': `${root}#website`}} : {}), extra: about ? {mainEntity: {'@id': `${root}#organization`}} : {}});
+  const trail = breadcrumbs([[en ? 'Home' : 'Inicio', en ? '/en' : '/es'], [en ? name : INFO_TRAIL[slug] || name, path]], siteUrl);
+  return {'@context': 'https://schema.org', '@graph': [page, trail]};
 }
 
 // A story, or one of its chapters: an Article about its protagonists, with its sources.
@@ -144,13 +186,15 @@ export function pageJsonLd(page, meta, site) {
   if (kind === 'english' && ['dynasty', 'territory'].includes(data.type)) return entityJsonLd(data.type === 'dynasty' ? 'dinastia' : 'territorio', data, {...options, locale: 'en'});
   if (kind === 'historia') return storyJsonLd(data, {...options, locale: 'es'});
   if (kind === 'english' && data.type === 'story') return storyJsonLd(data, {...options, locale: 'en'});
-  if (kind === 'catalogo' && page.slug === 'inicio') return siteJsonLd({...options, locale: 'es'});
+  if (kind === 'catalogo' && page.slug === 'inicio') return siteJsonLd({...options, locale: 'es', stats: data.stats});
+  if (kind === 'catalogo' && INFO_META[page.slug]) return infoJsonLd(page.slug, {...options, name: INFO_META[page.slug].title});
+  if (kind === 'english' && ['about', 'methodology', 'licences', 'acknowledgements'].includes(data.type)) return infoJsonLd(data.type, {...options, locale: 'en', name: data.nombre});
   if (kind === 'catalogo') {
     const date = dayFromPath(meta.path);
     if (date) return dayJsonLd(data, options, date);
     return catalogJsonLd(page.slug, data, {...options, name: meta.title});
   }
-  if (kind === 'english' && data.type === 'home') return siteJsonLd({...options, locale: 'en'});
+  if (kind === 'english' && data.type === 'home') return siteJsonLd({...options, locale: 'en', stats: data.counts && {personas: data.counts.people, dinastias: data.counts.dynasties, territorios: data.counts.territories, historias: data.counts.stories}});
   return null;
 }
 

@@ -1,13 +1,16 @@
 // 6.0.10: static pages for the Spanish home, the Spanish catalogues and the
 // A–Z people index in both languages. Same tree on the server and the client.
 import {HomePage} from './HomePage.jsx';
-import {CatalogPage} from './PublicSite.jsx';
+import {CatalogPage, InfoPage} from './PublicSite.jsx';
+import {INFO_SLUGS} from './infoPages.js';
 import PeopleIndexPage from './PeopleIndexPage.jsx';
 import DayPage from './DayPage.jsx';
 import '../../styles/theme.css';
 
 export default function CatalogStaticPage({page}) {
  if(page.slug==='inicio')return <HomePage prerendered/>;
+ // 7.19.0: the Spanish information pages.
+ if(INFO_SLUGS.includes(page.slug))return <InfoPage tipo={page.slug}/>;
  if(page.slug==='indice')return <PeopleIndexPage data={page.data} locale="es"/>;
  if(page.slug==='index-en')return <PeopleIndexPage data={page.data} locale="en"/>;
  // 7.5.0: the page of each day of «Hoy en la Historia».

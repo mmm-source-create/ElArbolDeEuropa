@@ -1,6 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
 [8.0.0](releases/8.0.0.md) abre la V8: las biografías enlazan la primera mención por nombre de cada persona del Atlas, en español y en inglés, sin enlaces cableados por ficha. Siguiente: páginas públicas de acontecimientos (8.1.0) y sus enlaces desde historias, biografías y líneas temporales (8.2.0); véase el [plan de la V8](v8/plan-v8.md). / Biographies now link the first mention of each person by name, in both languages. Next: public event pages.
+[7.19.0](releases/7.19.0.md) mejora la visibilidad en buscadores y asistentes de IA: páginas informativas en español estáticas, presentación con las frases que se buscan, `Dataset` y `AboutPage` de schema.org y `/llms.txt` generado con las cifras reales.
 
 [7.18.0](releases/7.18.0.md) da gobernante a Lippe y Schaumburg-Lippe en todo 1789–1815 (Leopoldo I, la regente Paulina, la regente Juliana y Jorge Guillermo) y retratos a Dalberg, Berthier, Talleyrand y los cuatro nuevos.
 
@@ -93,6 +94,8 @@
 [6.5.3](releases/6.5.3.md) arregla «Guardados», amplía la portada a quince casas, añade 22 retratos y la historia y el escudo de los MacCarthy.
 
 [6.5.2](releases/6.5.2.md) hace coherentes los calendarios (equivalencias calculadas, calendario en vigor por territorio), añade 100 límites exactos de gobierno de 1786–1808 y a Constanza de Sicilia, y propone el modelo de fechas mensuales de la [V7](v7/fechas-mensuales-y-mapas.md). Pendiente para la V7: 130 límites de 1789–1815 sin mes (`npm run audit:napoleonic-dates -- --pending`), ampliar el Atlas al 31 de diciembre de 1815, fechar los cambios cartográficos y adaptar la barra de fecha.
+
+Release 7.19.0 improves visibility in search and AI answer engines: static Spanish information pages, plain-language summaries, schema.org `Dataset` and `AboutPage`, and a generated `/llms.txt`.
 
 Release 7.18.0 gives Lippe and Schaumburg-Lippe their rulers for the whole of 1789–1815 and adds portraits of Dalberg, Berthier, Talleyrand and the four new people.
 

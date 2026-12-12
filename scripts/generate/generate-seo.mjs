@@ -14,6 +14,7 @@ import {resolveSiteUrl} from '../../src/app/siteConfig.js';
 import {STATIC_FOLDERS, staticRoute} from '../../src/features/public/staticData.js';
 import {lifeDates} from '../../src/features/public/seoText.js';
 import {isNamedDynasty} from '../../src/data/dynastyNames.js';
+import {INFO_META} from '../../src/features/public/infoPages.js';
 
 const ROOT = process.cwd();
 const SITE_URL = resolveSiteUrl(loadEnv('production', ROOT, 'VITE_').VITE_SITE_URL);
@@ -31,6 +32,9 @@ for (const [slug, nombre] of Object.entries(names)) {
   const data = await read(`catalogos/${slug}.json`);
   await write(`catalogos/${slug}.json`, {...data, nombre, slug});
 }
+// 7.19.0: the Spanish information pages; their text lives in PublicSite.jsx.
+// The About page shows the current counts, so they also date its lastmod.
+for (const [slug, {title}] of Object.entries(INFO_META)) await write(`catalogos/${slug}.json`, {nombre: title, slug, ...(slug === 'proyecto' ? {stats: home.stats} : {})});
 const compare = locale => (a, b) => a.n.localeCompare(b.n, locale, {sensitivity: 'base'});
 const esPeople = (await read('catalogos/personas.json')).items;
 await write('catalogos/indice.json', {nombre: 'Índice de personas de la A a la Z', slug: 'indice', items: esPeople.map(p => ({n: p.nombre, p: `/es/persona/${p.slug}`, d: lifeDates(p), c: isNamedDynasty(p.dinastia) ? p.dinastia : ''})).sort(compare('es'))});

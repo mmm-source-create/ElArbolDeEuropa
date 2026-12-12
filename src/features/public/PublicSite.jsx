@@ -19,15 +19,27 @@ import StoryCatalog from '../stories/StoryCatalog.jsx';
 import {STORY_PROGRESS_KEY} from '../stories/storyModel.js';
 import {featuredOrder, personFacets} from './catalogPreview.js';
 import {loadJsonAsset} from '../../utils/loadAsset.js';
+import SITE_META from '../../generated/siteMeta.json';
+import {INFO_META} from './infoPages.js';
 import '../../styles/theme.css';
 
+const n = value => Number(value || 0).toLocaleString('es-ES');
 const INFO_PAGES = {
   proyecto: {
     icon: Info,
-    eyebrow: "El proyecto",
-    title: "Acerca de El Árbol de Europa",
-    description: "Qué intenta hacer el atlas, qué representa y cómo debe leerse una base histórica que sigue creciendo.",
+    ...INFO_META.proyecto,
     sections: [
+      // 7.19.0: a plain summary first, in the words people search with.
+      { title: "En pocas palabras", paragraphs: [
+        `El Árbol de Europa es un árbol genealógico interactivo y gratuito de la realeza y la nobleza europeas, unido a un mapa histórico de Europa. Reúne ${n(SITE_META.personCount)} personas, ${n(SITE_META.dynastyCount)} dinastías y casas nobles, ${n(SITE_META.territoryCount)} territorios y ${n(SITE_META.storyCount)} historias guiadas, sobre todo entre 1200 y 1800.`,
+        "Cada persona tiene su ficha con fechas, padres, cónyuges, hijos, títulos, reinados y las fuentes que los documentan. El atlas está en español y en inglés y no exige registrarse."
+      ]},
+      { title: "Para qué sirve", paragraphs: [
+        "Para ver cómo estaban emparentados dos reyes, reinas, papas o nobles, y por qué caminos llegaba una herencia o una pretensión al trono.",
+        "Para seguir una dinastía, como los Habsburgo, los Borbones, los Trastámara o los Valois, generación a generación, con sus ramas y matrimonios.",
+        "Para saber quién gobernaba cada reino, ducado o ciudad de Europa en un año concreto, en el mapa político de esa fecha.",
+        "Para estudiar o enseñar historia de Europa, preparar una clase o comprobar un dato genealógico con su fuente."
+      ]},
       { title: "Qué intenta hacer", paragraphs: [
         "El Árbol de Europa es un proyecto interactivo de genealogía histórica que busca visualizar parentescos, dinastías, reinados y conexiones políticas de la Europa medieval y moderna en una misma red navegable.",
         "La aplicación combina genealogía, cronología y cartografía para que una misma persona pueda estudiarse dentro de su familia, su época y los territorios con los que estuvo vinculada."
@@ -45,16 +57,12 @@ const INFO_PAGES = {
   },
   fuentes: {
     icon: Landmark,
-    eyebrow: "Fuentes y metodología",
-    title: "Cómo se construye la base",
-    description: "Repertorios genealógicos, biografías académicas, archivos e instituciones utilizados para contrastar la información.",
+    ...INFO_META.fuentes,
     sections: SOURCE_SECTIONS,
   },
   licencias: {
     icon: Scale,
-    eyebrow: "Licencias",
-    title: "Derechos y materiales de terceros",
-    description: "Qué partes del proyecto son originales y qué materiales conservan licencias propias.",
+    ...INFO_META.licencias,
     sections: [
       { title: "Contenido original", paragraphs: [
         "Salvo indicación expresa en sentido contrario, el código, el diseño, los textos, los recorridos históricos y la estructura original de la base de datos de El Árbol de Europa se mantienen con todos los derechos reservados.",
@@ -74,9 +82,7 @@ const INFO_PAGES = {
   },
   agradecimientos: {
     icon: Heart,
-    eyebrow: "Agradecimientos",
-    title: "Personas e instituciones que ayudan a mejorar el proyecto",
-    description: "Reconocimiento a quienes aportan documentación, detectan errores o hacen posible parte de la infraestructura visual del atlas.",
+    ...INFO_META.agradecimientos,
     sections: [
       { title: "Correcciones y aportaciones", paragraphs: [
         "El Árbol de Europa está preparado para acreditar a quienes detecten errores, aporten documentación o ayuden a mejorar la base. Las correcciones documentadas forman parte esencial del crecimiento del proyecto."

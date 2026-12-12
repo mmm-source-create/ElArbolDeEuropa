@@ -61,3 +61,6 @@ public/sitemaps/
 
 # Exportación de datos para colaboradores (npm run export:data).
 exports/
+
+# 7.19.0: generated from the catalogues by scripts/generate/generate-llms.mjs.
+public/llms.txt
