@@ -97,7 +97,7 @@ export default function OnThisDay({locale = 'es'}) {
       const text = entry[lang], note = calendarNote(entry, locale);
       return <li key={`${entry.k}:${entry.id}:${entry.v}:${entry.es.t}`} data-group={groupOf(entry.k)}>
         <span className="home-onthisday-year">{entry.y}</span>
-        <a className="home-onthisday-art" href={text.p} tabIndex={-1} aria-hidden="true"><Portrait id={entry.id} className="home-onthisday-portrait" sizes="48px"/></a>
+        <a className="home-onthisday-art" href={text.p} tabIndex={-1} aria-hidden="true"><Portrait id={entry.id} locale={locale} className="home-onthisday-portrait" sizes="48px"/></a>
         <div className="home-onthisday-copy">
           <span className="home-onthisday-kind">{KIND[entry.k][en ? 1 : 0]}</span>
           <a className="home-onthisday-title" href={text.e || text.p}>{text.t}</a>

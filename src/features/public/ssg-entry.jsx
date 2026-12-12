@@ -4,6 +4,7 @@ import React from 'react';
 import {renderToString} from 'react-dom/server';
 import StaticPublicPage from './StaticPublicPage.jsx';
 import NotFoundPage from './NotFoundPage.jsx';
+import PrivacyPage, {privacyMeta} from './PrivacyPage.jsx';
 import {validatePage} from './staticData.js';
 import {entityMeta,publicMeta} from './publicMeta.js';
 import {pageJsonLd} from './structuredData.js';
@@ -22,4 +23,12 @@ export function renderNotFound(locale='es',siteUrl) {
  // 6.2.4: a noindex page declares no canonical URL or language alternates.
  meta.canonical=null;meta.alternates=[];
  return {html:renderToString(<React.StrictMode><NotFoundPage locale={locale}/></React.StrictMode>),meta};
+}
+
+// 8.3.4: the privacy page was served as the empty application shell, with the
+// generic title and no <h1> (Bing: «H1 tag missing»). It is now static HTML;
+// the application still renders it in the browser, as it does the 404 page.
+export function renderPrivacy(locale='es',siteUrl) {
+ const meta=publicMeta(privacyMeta(locale),siteUrl);
+ return {html:renderToString(<React.StrictMode><PrivacyPage locale={locale}/></React.StrictMode>),meta};
 }

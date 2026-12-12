@@ -12,6 +12,36 @@ export function clip(text, limit = DESCRIPTION_LIMIT) {
   return `${cut.slice(0, Math.max(cut.lastIndexOf(' '), limit * .6)).replace(/[\s,;:.·–-]+$/, '')}…`;
 }
 
+// 8.3.4: Bing reports titles over 70 characters as too long (243 pages in its
+// site scan). A title is built from its parts and drops, in this order, what
+// matters least: the site name, the descriptor and, last, the life dates.
+export const TITLE_LIMIT = 70;
+const BRANDS = ['El Árbol de Europa', 'The Tree of Europe'];
+const brandOf = locale => locale === 'en' ? BRANDS[1] : BRANDS[0];
+const chars = text => [...String(text)].length;
+export function fitTitle({core, short = core, descriptor = '', brand = '', separator = ' | '}, limit = TITLE_LIMIT) {
+  const options = [
+    descriptor && brand && `${core}: ${descriptor}${separator}${brand}`,
+    !descriptor && brand && `${core}${separator}${brand}`,
+    descriptor && `${core}: ${descriptor}`,
+    brand && `${core}${separator}${brand}`,
+    core,
+    descriptor && `${short}: ${descriptor}`,
+    short,
+  ].filter(Boolean);
+  return options.find(option => chars(option) <= limit) || clip(short, limit);
+}
+// Any other title: without the site name if it does not fit, then cut at a word.
+export function limitTitle(title, limit = TITLE_LIMIT) {
+  const text = String(title || '');
+  if (chars(text) <= limit) return text;
+  for (const brand of BRANDS) for (const sep of [' | ', ' — ', ' - ']) {
+    if (text.endsWith(`${sep}${brand}`)) return limitTitle(text.slice(0, -(sep.length + brand.length)), limit);
+    if (text.startsWith(`${brand}${sep}`)) return limitTitle(text.slice(brand.length + sep.length), limit);
+  }
+  return clip(text, limit);
+}
+
 // "1194–1250", "c. 1339–1362", "† 1362", "n. 1339" / "b. 1339".
 export function lifeDates(p, locale = 'es') {
   const year = (value, approx) => value == null ? null : `${approx ? 'c. ' : ''}${value}`;
@@ -32,8 +62,8 @@ const firstSentence = text => String(text || '').replace(/\s+/g, ' ').trim().spl
 
 export function personTitle(p, locale = 'es') {
   const dates = lifeDates(p, locale);
-  const name = `${p.nombre}${dates ? ` (${dates})` : ''}`;
-  return locale === 'en' ? `${name}: family and lineage | The Tree of Europe` : `${name}: familia y linaje | El Árbol de Europa`;
+  const core = `${p.nombre}${dates ? ` (${dates})` : ''}`;
+  return fitTitle({core, short: p.nombre, descriptor: locale === 'en' ? 'family and lineage' : 'familia y linaje', brand: brandOf(locale)});
 }
 
 export function personDescription(p, locale = 'es') {
@@ -68,11 +98,12 @@ export function personDescription(p, locale = 'es') {
 // other lineages as families ("barberini family").
 export const isReigningHouse = d => (d.gobiernos || []).some(g => g.clase === 'reinado' || /^(Rey|Reina|Emperador|Emperatriz|Zar|Zarina)\b/.test(g.titulo || ''));
 export function dynastyTitle(d, locale = 'es') {
-  return locale === 'en' ? `${d.nombre} ${isReigningHouse(d) ? 'dynasty' : 'family'}: history and family tree | The Tree of Europe` : `Casa de ${d.nombre}: historia y árbol genealógico | El Árbol de Europa`;
+  const core = locale === 'en' ? `${d.nombre} ${isReigningHouse(d) ? 'dynasty' : 'family'}` : `Casa de ${d.nombre}`;
+  return fitTitle({core, descriptor: locale === 'en' ? 'history and family tree' : 'historia y árbol genealógico', brand: brandOf(locale)});
 }
 
 export function territoryTitle(t, locale = 'es') {
-  return locale === 'en' ? `${t.nombre}: rulers and succession | The Tree of Europe` : `${t.nombre}: gobernantes y sucesión | El Árbol de Europa`;
+  return fitTitle({core: t.nombre, descriptor: locale === 'en' ? 'rulers and succession' : 'gobernantes y sucesión', brand: brandOf(locale)});
 }
 
 export function entityDescription(e, kind, locale = 'es') {

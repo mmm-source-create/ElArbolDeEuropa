@@ -46,7 +46,8 @@ const federico = {
 };
 
 test('person titles and descriptions carry dates, family and governments', () => {
-  assert.equal(personTitle(federico), 'Federico II Hohenstaufen (1194–1250): familia y linaje | El Árbol de Europa');
+  // 8.3.4: at 75 characters it drops the site name (Bing flags titles over 70).
+  assert.equal(personTitle(federico), 'Federico II Hohenstaufen (1194–1250): familia y linaje');
   assert.equal(personTitle({nombre: 'Matilde de Lancaster'}), 'Matilde de Lancaster: familia y linaje | El Árbol de Europa');
   const description = personDescription(federico);
   assert.ok(description.length <= DESCRIPTION_LIMIT, description);
