@@ -13,8 +13,10 @@ export const MP_MAP = {
   period: [1363, 1648],
 };
 
-export const embedUrl = (map, {autoplay = true, date = null} = {}) => {
+export const embedUrl = (map, {autoplay = true, date = null, autoload = true} = {}) => {
   const params = new URLSearchParams();
+  // El embed carga al hacer clic por defecto; aquí ya lo ha pedido el visitante.
+  if (autoload) params.set('autoload', 'true');
   if (!autoplay) params.set('autoplay', '0');
   if (date) params.set('date', date);
   const query = params.toString();

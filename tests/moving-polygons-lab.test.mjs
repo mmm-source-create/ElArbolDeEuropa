@@ -17,8 +17,8 @@ test('las rutas del laboratorio resuelven en ambos idiomas', () => {
 
 test('la CSP solo admite marcos de Moving Polygons', () => {
  assert.match(CONTENT_SECURITY_POLICY, /frame-src https:\/\/www\.movingpolygons\.com(;|$)/);
- assert.equal(embedUrl(MP_MAP), 'https://www.movingpolygons.com/embed/chrisjager/burgundian-state-revolt-republic');
- assert.match(embedUrl(MP_MAP, {autoplay: false}), /\?autoplay=0$/);
+ assert.equal(embedUrl(MP_MAP), 'https://www.movingpolygons.com/embed/chrisjager/burgundian-state-revolt-republic?autoload=true');
+ assert.match(embedUrl(MP_MAP, {autoplay: false}), /\?autoload=true&autoplay=0$/);
  assert.match(fullMapUrl(MP_MAP), /\/map\/chrisjager\//);
 });
 
@@ -64,7 +64,12 @@ test('el puente solo acepta mensajes de Moving Polygons y construye órdenes vá
  assert.equal(parseEmbedMessage({...ok, origin: 'https://evil.example'}), null);
  assert.equal(parseEmbedMessage({...ok, data: {...ok.data, source: 'otro'}}), null);
  assert.equal(parseEmbedMessage({...ok, data: {...ok.data, date: '<x>'}}).date, null);
- assert.deepEqual(parseEmbedMessage({origin: 'https://movingpolygons.com', data: {source: 'moving-polygons', type: 'mp:ready'}}), {type: 'ready'});
+ assert.deepEqual(parseEmbedMessage({...ok, data: {source: 'moving-polygons', type: 'mp:ready'}}), {type: 'ready'});
+ assert.equal(parseEmbedMessage({origin: 'https://movingpolygons.com', data: {source: 'moving-polygons', type: 'mp:ready'}}), null);
+ assert.equal(parseEmbedMessage({...ok, data: {...ok.data, date: '-0480-09-20'}}).date, '-0480-09-20');
+ assert.equal(chapterIndexForDate(MP_CHAPTERS, '-0480-09-20'), -1);
+ assert.equal(chapterIndexForDate([{date: '-0490-09-12'}, {date: '-0480-09-20'}, {date: '0012'}], '-0480-12-01'), 1);
+ assert.deepEqual(embedCommand('seek', '-0480-09-20'), {source: 'tree-of-europe', type: 'mp:seek', date: '-0480-09-20'});
  assert.deepEqual(embedCommand('seek', '1585-08-17'), {source: 'tree-of-europe', type: 'mp:seek', date: '1585-08-17'});
  assert.deepEqual(embedCommand('pause'), {source: 'tree-of-europe', type: 'mp:pause'});
  assert.throws(() => embedCommand('seek', 'ayer'));
@@ -73,5 +78,5 @@ test('el puente solo acepta mensajes de Moving Polygons y construye órdenes vá
  assert.equal(chapterIndexForDate(MP_CHAPTERS, '1477-02-01'), i1477);
  assert.equal(chapterIndexForDate(MP_CHAPTERS, '1524-06-01'), MP_CHAPTERS.findIndex(c => c.date === '1524'));
  assert.equal(chapterIndexForDate(MP_CHAPTERS, '1300-01-01'), -1);
- assert.equal(embedUrl(MP_MAP, {autoplay: false, date: '1585-08-17'}), 'https://www.movingpolygons.com/embed/chrisjager/burgundian-state-revolt-republic?autoplay=0&date=1585-08-17');
+ assert.equal(embedUrl(MP_MAP, {autoplay: false, date: '1585-08-17'}), 'https://www.movingpolygons.com/embed/chrisjager/burgundian-state-revolt-republic?autoload=true&autoplay=0&date=1585-08-17');
 });
