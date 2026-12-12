@@ -43,6 +43,7 @@
 .atlas-timeline-detail{display:flex;justify-content:space-between;gap:16px;padding:14px 16px;border-bottom:1px solid var(--eade-border);font:var(--fs-sm, 12px)/1.6 var(--eade-sans)}
 .atlas-timeline-detail h3{margin:4px 0;font:600 var(--fs-lg, 15px) var(--eade-serif)}.atlas-timeline-detail small{color:var(--eade-muted)}
 .atlas-timeline-detail button{border:1px solid var(--eade-border);background:var(--eade-paper);color:var(--eade-wine);border-radius:var(--r-sm, 6px);font:var(--fs-xs, 11px) var(--eade-sans);cursor:pointer;margin-right:5px;padding:4px 8px;align-self:flex-start}
+.atlas-timeline-event-page{color:var(--eade-wine);font-weight:600;text-decoration:underline;text-underline-offset:2px}
 .atlas-timeline :is(button,[tabindex]):focus-visible{outline:2px solid var(--eade-wine);outline-offset:2px;z-index:8}
 @media(max-width:600px){.atlas-timeline{margin:16px 12px}.atlas-timeline-heading{gap:10px;padding:12px}.atlas-timeline-heading>div:first-child{flex-wrap:wrap;gap:5px 12px}.atlas-timeline-tools{width:100%;justify-content:space-between}.atlas-timeline-status small{margin-left:0}.atlas-timeline-scroll{height:300px}}
 @media(prefers-reduced-motion:reduce){.atlas-timeline-person,.atlas-timeline-reign{transition:none}.atlas-timeline-person:hover .atlas-timeline-reign{transform:none}}

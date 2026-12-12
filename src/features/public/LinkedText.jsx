@@ -1,6 +1,6 @@
 import {splitLinkedText} from '../../domain/people/biographyLinks.js';
 
-// 8.0.0: the first mention by name of a person links to its
+// 8.0.0: the first mention by name of a person (and since 8.2.0 of an event with its own page) links to its
 // page. The links come computed by the generators. A text made of several sections links each name once in
 // all of them: the parent splits them together with linkedParts and passes each section its `parts`, so the
 // rendering stays pure (a set shared between components would differ when React renders twice).

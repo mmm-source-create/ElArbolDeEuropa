@@ -35,3 +35,4 @@
 .story-collection-tags>span{padding:3px 8px;border:1px solid var(--eade-border);border-radius:var(--r-sm,6px);background:var(--eade-paper-soft);color:var(--eade-muted)}
 
 .story-card-meta{display:flex;flex-direction:column;align-items:flex-start;gap:6px}.story-card-meta>.story-collection-tags{margin:0}.story-card-meta>span{color:var(--eade-gold);font-size:var(--fs-2xs,10px);font-weight:800;letter-spacing:.6px;text-transform:uppercase}
+.story-text .public-bio-link{color:var(--eade-wine);text-decoration:underline;text-decoration-color:rgba(122,46,46,.35);text-underline-offset:3px}

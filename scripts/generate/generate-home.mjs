@@ -119,7 +119,9 @@ const {PROFILE_LABELS} = await import('../../src/features/english/profileVocabul
 // 7.2.1: titles held in territories that have no English profile of their own.
 const EXTRA_TERRITORIES = {'Sacro Imperio': 'the Holy Roman Empire', 'Güeldres': 'Guelders', 'Cléveris': 'Cleves'};
 const {onThisDayDays, monthOfDays} = await import('../../src/domain/time/onThisDay.js');
-const days = onThisDayDays({personas: PERSONAS, eventos: HISTORICAL_EVENTS, territory: name => enTerritory[name] || EXTRA_TERRITORIES[name] || name, title: name => PROFILE_LABELS[name] || name,
+const {eventPagesByDate} = await import('../../src/content/eventos/eventLinks.js');
+const EVENT_PAGES = eventPagesByDate();
+const days = onThisDayDays({eventPage: id => EVENT_PAGES.get(id) || null, personas: PERSONAS, eventos: HISTORICAL_EVENTS, territory: name => enTerritory[name] || EXTRA_TERRITORIES[name] || name, title: name => PROFILE_LABELS[name] || name,
   person: id => esById.has(id) && enById.has(id) ? {es: {nombre: esById.get(id).nombre, path: `/es/persona/${esById.get(id).slug}`}, en: {nombre: enById.get(id).nombre, path: enById.get(id).path}} : null});
 await fs.mkdir('public/catalogos/efemerides', {recursive: true});
 for (let month = 1; month <= 12; month++) await writeJson(`public/catalogos/efemerides/${String(month).padStart(2, '0')}.json`, monthOfDays(days, month));

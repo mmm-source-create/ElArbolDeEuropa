@@ -5,6 +5,8 @@ import {CatalogPage, InfoPage} from './PublicSite.jsx';
 import {INFO_SLUGS} from './infoPages.js';
 import PeopleIndexPage from './PeopleIndexPage.jsx';
 import DayPage from './DayPage.jsx';
+import EventPage, {EventsIndexPage} from './EventPage.jsx';
+import {eventFromCatalogSlug, EVENT_INDEX_SLUG} from '../../content/eventos/rutas.js';
 import '../../styles/theme.css';
 
 export default function CatalogStaticPage({page}) {
@@ -15,5 +17,8 @@ export default function CatalogStaticPage({page}) {
  if(page.slug==='index-en')return <PeopleIndexPage data={page.data} locale="en"/>;
  // 7.5.0: the page of each day of «Hoy en la Historia».
  if(/^(dia|day)-\d\d-\d\d$/.test(page.slug))return <DayPage data={page.data} locale={page.slug.startsWith('day-')?'en':'es'}/>;
+ // 8.1.0: event pages and their indexes.
+ {const event=eventFromCatalogSlug(page.slug);if(event)return <EventPage data={page.data} locale={event.locale}/>;}
+ if(page.slug===EVENT_INDEX_SLUG.es||page.slug===EVENT_INDEX_SLUG.en)return <EventsIndexPage data={page.data} locale={page.slug===EVENT_INDEX_SLUG.en?'en':'es'}/>;
  return <CatalogPage tipo={page.slug} initialData={page.data}/>;
 }

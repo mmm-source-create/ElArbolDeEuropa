@@ -67,6 +67,9 @@ const catalogoUrls = ["/es/personas", "/es/personas/indice", "/es/dinastias", "/
 // 7.5.0: the page of each day of «Hoy en la Historia», in both languages.
 const { ALL_DAYS, dayPath } = await import("../../src/features/public/onThisDayDates.js");
 const diaUrls = ["es", "en"].flatMap((locale) => ALL_DAYS.map((date) => dayPath(date, locale)));
+// 8.1.0: the event pages and their two indexes, in both languages.
+const { EVENT_ROUTES, eventPath, EVENT_INDEX } = await import("../../src/content/eventos/rutas.js");
+const eventoUrls = [EVENT_INDEX.es, EVENT_INDEX.en, ...["es", "en"].flatMap((locale) => EVENT_ROUTES.map((route) => eventPath(route, locale)))];
 const proyectoUrls = ["/es/proyecto", "/es/fuentes", "/es/licencias", "/es/agradecimientos"];
 const experienciaUrls = CHALLENGE_PUBLIC ? ["/es/desafio"] : [];
 
@@ -81,6 +84,7 @@ const paths = [
   ...historiaUrls,
   ...englishUrls,
   ...diaUrls,
+  ...eventoUrls,
 ];
 
 const uniquePaths = [...new Set(paths)];
@@ -111,3 +115,4 @@ console.log(`  Territorios ES: ${territorioUrls.length}`);
 console.log(`  Historias ES: ${historiaUrls.length}`);
 console.log(`  Páginas EN: ${englishUrls.length}`);
 console.log(`  Hoy en la Historia (ES y EN): ${diaUrls.length}`);
+console.log(`  Acontecimientos (ES y EN, con índices): ${eventoUrls.length}`);

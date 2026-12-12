@@ -70,6 +70,7 @@ const GROUPS = [
   ['territorios', p => p.startsWith('/es/territorio/') || p.startsWith('/en/territory/')],
   ['historias', p => p.startsWith('/es/historia/') || p.startsWith('/en/story/')],
   ['efemerides', p => p.startsWith('/es/hoy-en-la-historia/') || p.startsWith('/en/today-in-history/')],
+  ['eventos', p => p.startsWith('/es/evento') || p.startsWith('/en/event')],
   ['paginas', () => true],
 ];
 const entry = url => { const pathname = new URL(url.replace(/&amp;/g, '&')).pathname; return `  <url><loc>${url}</loc><lastmod>${lastmod[pathname][1]}</lastmod></url>`; };
