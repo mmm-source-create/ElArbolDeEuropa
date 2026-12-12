@@ -214039,20 +214039,110 @@
         {
           "from": 1417,
           "ids": [
-            "Arques",
             "Avranches",
             "Bernay",
             "Coutances",
-            "Fecamp",
-            "Gisors",
             "Harcourt",
             "Laigle",
             "Lisieux",
             "Louviers",
             "Mortain",
             "Pont_Audemer",
+            "St_Sauveur"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Ducado y provincia normanda, sin las islas del Canal. Conquista de 1204; ocupación inglesa de 1417 y recuperación local de 1449–1450; breve apanage de 1465, con regreso al gobierno regio en 1466."
+        }
+      ],
+      "note": "Ducado y provincia normanda, sin las islas del Canal. Conquista de 1204; ocupación inglesa de 1417 y recuperación local de 1449–1450; breve apanage de 1465, con regreso al gobierno regio en 1466.",
+      "sources": [
+        {
+          "title": "English Heritage · The Sieges of Dover",
+          "url": "https://www.english-heritage.org.uk/sieges-of-dover",
+          "locator": "Pérdida de Normandía y Anjou por Juan en 1204; separar la identidad de los feudos del reino de Inglaterra."
+        },
+        {
+          "title": "BnF · Longnon: royaume de France, 1429–1430",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b8446192m",
+          "locator": "Comparación visual de las superficies francesas, inglesas y borgoñonas durante la misión de Juana de Arco; no son las fronteras de Francia moderna."
+        },
+        {
+          "title": "William R. Shepherd · France in 1453",
+          "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1453_shepherd.jpg",
+          "locator": "Historical Atlas (1923), p. 81: dominio regio, apanages, feudos y Calais; ruta de 1415 y extensión de las posesiones inglesas en 1428."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Normandía · 1417–1448"
+    },
+    {
+      "name": "Normandía · 1204–1416 · revisión Francia 11 · Alta Normandía 1417–1418",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1417,
+        "through": 1418
+      },
+      "versions": [
+        {
+          "from": 1417,
+          "ids": [
+            "Arques",
+            "Fecamp",
+            "Gisors",
             "Rouen",
-            "St_Sauveur",
+            "Tancarville"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Rouen y el País de Caux resisten hasta el asedio de 1418–1419."
+        }
+      ],
+      "note": "Rouen y el País de Caux resisten hasta el asedio de 1418–1419.",
+      "sources": [
+        {
+          "title": "English Heritage · The Sieges of Dover",
+          "url": "https://www.english-heritage.org.uk/sieges-of-dover",
+          "locator": "Pérdida de Normandía y Anjou por Juan en 1204; separar la identidad de los feudos del reino de Inglaterra."
+        },
+        {
+          "title": "BnF · Longnon: royaume de France, 1429–1430",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b8446192m",
+          "locator": "Comparación visual de las superficies francesas, inglesas y borgoñonas durante la misión de Juana de Arco; no son las fronteras de Francia moderna."
+        },
+        {
+          "title": "William R. Shepherd · France in 1453",
+          "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1453_shepherd.jpg",
+          "locator": "Historical Atlas (1923), p. 81: dominio regio, apanages, feudos y Calais; ruta de 1415 y extensión de las posesiones inglesas en 1428."
+        },
+        {
+          "title": "Wikipedia · Siege of Rouen (1418–1419)",
+          "url": "https://en.wikipedia.org/wiki/Siege_of_Rouen_(1418%E2%80%931419)",
+          "locator": "Asedio del 29 de julio de 1418 al 19 de enero de 1419; tras la rendición de Rouen los ingleses ocupan el resto de la Alta Normandía."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Normandía · 1204–1416"
+    },
+    {
+      "name": "Normandía · 1417–1448 · revisión Francia 12 · Alta Normandía desde 1419",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1419,
+        "through": 1448
+      },
+      "versions": [
+        {
+          "from": 1419,
+          "ids": [
+            "Arques",
+            "Fecamp",
+            "Gisors",
+            "Rouen",
             "Tancarville"
           ],
           "oldIds": [],
@@ -214076,6 +214166,11 @@
           "title": "William R. Shepherd · France in 1453",
           "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1453_shepherd.jpg",
           "locator": "Historical Atlas (1923), p. 81: dominio regio, apanages, feudos y Calais; ruta de 1415 y extensión de las posesiones inglesas en 1428."
+        },
+        {
+          "title": "Wikipedia · Siege of Rouen (1418–1419)",
+          "url": "https://en.wikipedia.org/wiki/Siege_of_Rouen_(1418%E2%80%931419)",
+          "locator": "Asedio del 29 de julio de 1418 al 19 de enero de 1419; tras la rendición de Rouen los ingleses ocupan el resto de la Alta Normandía."
         }
       ],
       "precision": "regional_approximation",
@@ -214355,11 +214450,140 @@
       "color": "#86715d",
       "coverage": {
         "from": 1204,
-        "through": 1416
+        "through": 1377
       },
       "versions": [
         {
           "from": 1204,
+          "ids": [
+            "Bayeux",
+            "Caen",
+            "Cherbourg",
+            "Domfront",
+            "Falaise",
+            "Pont_Douilly",
+            "Vire"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Ducado y provincia normanda, sin las islas del Canal. Conquista de 1204; ocupación inglesa de 1417 y recuperación local de 1449–1450; breve apanage de 1465, con regreso al gobierno regio en 1466."
+        }
+      ],
+      "note": "Ducado y provincia normanda, sin las islas del Canal. Conquista de 1204; ocupación inglesa de 1417 y recuperación local de 1449–1450; breve apanage de 1465, con regreso al gobierno regio en 1466.",
+      "sources": [
+        {
+          "title": "English Heritage · The Sieges of Dover",
+          "url": "https://www.english-heritage.org.uk/sieges-of-dover",
+          "locator": "Pérdida de Normandía y Anjou por Juan en 1204; separar la identidad de los feudos del reino de Inglaterra."
+        },
+        {
+          "title": "BnF · Longnon: royaume de France, 1429–1430",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b8446192m",
+          "locator": "Comparación visual de las superficies francesas, inglesas y borgoñonas durante la misión de Juana de Arco; no son las fronteras de Francia moderna."
+        },
+        {
+          "title": "William R. Shepherd · France in 1453",
+          "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1453_shepherd.jpg",
+          "locator": "Historical Atlas (1923), p. 81: dominio regio, apanages, feudos y Calais; ruta de 1415 y extensión de las posesiones inglesas en 1428."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Normandía · 1204–1416"
+    },
+    {
+      "name": "Normandía · 1204–1416 · revisión Francia 18 · 1378–1393",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1378,
+        "through": 1393
+      },
+      "versions": [
+        {
+          "from": 1378,
+          "ids": [
+            "Bayeux",
+            "Caen",
+            "Domfront",
+            "Falaise",
+            "Pont_Douilly",
+            "Vire"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Ducado y provincia normanda, sin las islas del Canal. Conquista de 1204; ocupación inglesa de 1417 y recuperación local de 1449–1450; breve apanage de 1465, con regreso al gobierno regio en 1466."
+        }
+      ],
+      "note": "Ducado y provincia normanda, sin las islas del Canal. Conquista de 1204; ocupación inglesa de 1417 y recuperación local de 1449–1450; breve apanage de 1465, con regreso al gobierno regio en 1466.",
+      "sources": [
+        {
+          "title": "English Heritage · The Sieges of Dover",
+          "url": "https://www.english-heritage.org.uk/sieges-of-dover",
+          "locator": "Pérdida de Normandía y Anjou por Juan en 1204; separar la identidad de los feudos del reino de Inglaterra."
+        },
+        {
+          "title": "BnF · Longnon: royaume de France, 1429–1430",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b8446192m",
+          "locator": "Comparación visual de las superficies francesas, inglesas y borgoñonas durante la misión de Juana de Arco; no son las fronteras de Francia moderna."
+        },
+        {
+          "title": "William R. Shepherd · France in 1453",
+          "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1453_shepherd.jpg",
+          "locator": "Historical Atlas (1923), p. 81: dominio regio, apanages, feudos y Calais; ruta de 1415 y extensión de las posesiones inglesas en 1428."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Normandía · 1204–1416"
+    },
+    {
+      "name": "Normandía · 1204–1416 · revisión Francia 18 · Cherburgo inglés",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1378,
+        "through": 1393
+      },
+      "versions": [
+        {
+          "from": 1378,
+          "ids": [
+            "Cherbourg"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Carlos II de Navarra cede Cherburgo a los ingleses en 1378; vuelve a Navarra en 1393."
+        }
+      ],
+      "note": "Carlos II de Navarra cede Cherburgo a los ingleses en 1378; vuelve a Navarra en 1393.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica (1911) · Charles III, King of Navarre",
+          "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Charles_III._(King_of_Navarre)",
+          "locator": "Carlos II de Navarra entrega Cherburgo a Ricardo II (1378); su hijo Carlos III lo recupera en 1393."
+        },
+        {
+          "title": "William R. Shepherd · France in 1453",
+          "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1453_shepherd.jpg",
+          "locator": "Historical Atlas (1923), p. 81: dominio regio, apanages, feudos y Calais; ruta de 1415 y extensión de las posesiones inglesas en 1428."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Normandía · 1204–1416"
+    },
+    {
+      "name": "Normandía · 1204–1416 · revisión Francia 18 · 1394–1416",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1394,
+        "through": 1416
+      },
+      "versions": [
+        {
+          "from": 1394,
           "ids": [
             "Bayeux",
             "Caen",
@@ -214710,11 +214934,16 @@
           ],
           "oldIds": [],
           "borderline": [],
-          "event": "Condado apanagista de Évreux, restituido a la Corona en 1404; después la ocupación inglesa no crea una nueva identidad."
+          "event": "Condado de Évreux cedido a Felipe Augusto en la paz de Le Goulet (1200), antes de la conquista del resto de Normandía."
         }
       ],
-      "note": "Condado apanagista de Évreux, restituido a la Corona en 1404; después la ocupación inglesa no crea una nueva identidad.",
+      "note": "Condado de Évreux cedido a Felipe Augusto en la paz de Le Goulet (1200), antes de la conquista del resto de Normandía.",
       "sources": [
+        {
+          "title": "Encyclopedia.com (Oxford Companion to British History) · Le Goulet, peace of",
+          "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/le-goulet-peace",
+          "locator": "Paz de mayo de 1200: Juan cede a Felipe Augusto el condado de Évreux, el Vexin normando y tierras del Berry (Issoudun, Graçay)."
+        },
         {
           "title": "William R. Shepherd · France in 1328",
           "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1328.jpg",
@@ -216663,8 +216892,6 @@
           "ids": [
             "Amboise",
             "Chatillon_Sur_Indre",
-            "Chinon",
-            "Loches",
             "Tours"
           ],
           "oldIds": [],
@@ -216674,6 +216901,48 @@
       ],
       "note": "Turena: conquista capeta y posteriores concesiones apanagistas dentro del reino. Sus superficies dispersas no se equiparan a las de Berry o Anjou.",
       "sources": [
+        {
+          "title": "William R. Shepherd · France in 1328",
+          "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1328.jpg",
+          "locator": "Historical Atlas (1923), p. 76: dominio regio, apanages y otros feudos; comparación visual de sus contornos con las celdas SVG completas."
+        },
+        {
+          "title": "William R. Shepherd · France in 1453",
+          "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1453_shepherd.jpg",
+          "locator": "Historical Atlas (1923), p. 81: dominio regio, apanages, feudos y Calais; ruta de 1415 y extensión de las posesiones inglesas en 1428."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Turena · 1200–1203"
+    },
+    {
+      "name": "Turena · 1200–1203 · revisión Francia 70 · Chinon y Loches",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1200,
+        "through": 1204
+      },
+      "versions": [
+        {
+          "from": 1200,
+          "ids": [
+            "Chinon",
+            "Loches"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Chinon y Loches resisten por Juan hasta 1205, un año después de la caída de Anjou y Normandía."
+        }
+      ],
+      "note": "Chinon y Loches resisten por Juan hasta 1205, un año después de la caída de Anjou y Normandía.",
+      "sources": [
+        {
+          "title": "Encyclopedia.com · Burgh, Hubert de",
+          "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/burgh-hubert-de",
+          "locator": "Hubert de Burgh defiende Chinon para Juan contra Felipe Augusto hasta su caída en 1205 (23 de junio); Loches cae antes, en la primavera de 1205."
+        },
         {
           "title": "William R. Shepherd · France in 1328",
           "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1328.jpg",
@@ -216703,8 +216972,6 @@
           "ids": [
             "Amboise",
             "Chatillon_Sur_Indre",
-            "Chinon",
-            "Loches",
             "Tours"
           ],
           "oldIds": [],
@@ -216714,6 +216981,48 @@
       ],
       "note": "Turena: conquista capeta y posteriores concesiones apanagistas dentro del reino. Sus superficies dispersas no se equiparan a las de Berry o Anjou.",
       "sources": [
+        {
+          "title": "William R. Shepherd · France in 1328",
+          "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1328.jpg",
+          "locator": "Historical Atlas (1923), p. 76: dominio regio, apanages y otros feudos; comparación visual de sus contornos con las celdas SVG completas."
+        },
+        {
+          "title": "William R. Shepherd · France in 1453",
+          "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1453_shepherd.jpg",
+          "locator": "Historical Atlas (1923), p. 81: dominio regio, apanages, feudos y Calais; ruta de 1415 y extensión de las posesiones inglesas en 1428."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Turena · 1204–1359"
+    },
+    {
+      "name": "Turena · 1204–1359 · revisión Francia 71 · Chinon y Loches",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1205,
+        "through": 1359
+      },
+      "versions": [
+        {
+          "from": 1205,
+          "ids": [
+            "Chinon",
+            "Loches"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Turena: conquista capeta y posteriores concesiones apanagistas dentro del reino. Sus superficies dispersas no se equiparan a las de Berry o Anjou."
+        }
+      ],
+      "note": "Turena: conquista capeta y posteriores concesiones apanagistas dentro del reino. Sus superficies dispersas no se equiparan a las de Berry o Anjou.",
+      "sources": [
+        {
+          "title": "Encyclopedia.com · Burgh, Hubert de",
+          "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/burgh-hubert-de",
+          "locator": "Hubert de Burgh defiende Chinon para Juan contra Felipe Augusto hasta su caída en 1205 (23 de junio); Loches cae antes, en la primavera de 1205."
+        },
         {
           "title": "William R. Shepherd · France in 1328",
           "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1328.jpg",
@@ -220178,11 +220487,87 @@
       "color": "#86715d",
       "coverage": {
         "from": 1200,
-        "through": 1359
+        "through": 1201
       },
       "versions": [
         {
           "from": 1200,
+          "ids": [
+            "Angouleme",
+            "Chabanais",
+            "Cognac"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Condado de Angulema, con sucesión de la rama orleanista y regreso regio con Francisco I; los títulos ducal y condal posteriores no crean nuevas superficies."
+        }
+      ],
+      "note": "Condado de Angulema, con sucesión de la rama orleanista y regreso regio con Francisco I; los títulos ducal y condal posteriores no crean nuevas superficies.",
+      "sources": [
+        {
+          "title": "William R. Shepherd · France in 1328",
+          "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1328.jpg",
+          "locator": "Historical Atlas (1923), p. 76: dominio regio, apanages y otros feudos; comparación visual de sus contornos con las celdas SVG completas."
+        },
+        {
+          "title": "William R. Shepherd · France in 1453",
+          "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1453_shepherd.jpg",
+          "locator": "Historical Atlas (1923), p. 81: dominio regio, apanages, feudos y Calais; ruta de 1415 y extensión de las posesiones inglesas en 1428."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Angulema · 1200–1514"
+    },
+    {
+      "name": "Angulema · 1200–1514 · revisión Francia 164 · Juan",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1202,
+        "through": 1216
+      },
+      "versions": [
+        {
+          "from": 1202,
+          "ids": [
+            "Angouleme",
+            "Chabanais",
+            "Cognac"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Condado de Isabel de Angulema administrado por Juan de Inglaterra desde la muerte del conde Aymer (1202) hasta 1216; Isabel lo recupera en 1217."
+        }
+      ],
+      "note": "Condado de Isabel de Angulema administrado por Juan de Inglaterra desde la muerte del conde Aymer (1202) hasta 1216; Isabel lo recupera en 1217.",
+      "sources": [
+        {
+          "title": "Wikipedia · Isabella of Angoulême",
+          "url": "https://en.wikipedia.org/wiki/Isabella_of_Angoul%C3%AAme",
+          "locator": "A la muerte del conde Aymer (16 de junio de 1202) Juan administra Angulema por medio de su gobernador Bartolomé de Le Puy hasta 1216; Isabel recupera el condado en 1217."
+        },
+        {
+          "title": "William R. Shepherd · France in 1328",
+          "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1328.jpg",
+          "locator": "Historical Atlas (1923), p. 76: dominio regio, apanages y otros feudos; comparación visual de sus contornos con las celdas SVG completas."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Angulema · 1200–1514"
+    },
+    {
+      "name": "Angulema · 1200–1514 · revisión Francia 164 · Isabel",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1217,
+        "through": 1359
+      },
+      "versions": [
+        {
+          "from": 1217,
           "ids": [
             "Angouleme",
             "Chabanais",
@@ -221157,7 +221542,7 @@
       "color": "#86715d",
       "coverage": {
         "from": 1200,
-        "through": 1452
+        "through": 1450
       },
       "versions": [
         {
@@ -221191,6 +221576,119 @@
           "title": "William R. Shepherd · France in 1453",
           "url": "https://maps.lib.utexas.edu/maps/historical/shepherd/france_1453_shepherd.jpg",
           "locator": "Historical Atlas (1923), p. 81: dominio regio, apanages, feudos y Calais; ruta de 1415 y extensión de las posesiones inglesas en 1428."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Aquitania · 1200–1452"
+    },
+    {
+      "name": "Aquitania · 1200–1452 · revisión Francia 183 · 1451–1452",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1451,
+        "through": 1452
+      },
+      "versions": [
+        {
+          "from": 1451,
+          "ids": [
+            "Aire",
+            "Bazas",
+            "Dax",
+            "Mimizan"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Conquista francesa de Guyena en 1451; la reconquista de Talbot en 1452 se limita a Burdeos y el Bordelés."
+        }
+      ],
+      "note": "Conquista francesa de Guyena en 1451; la reconquista de Talbot en 1452 se limita a Burdeos y el Bordelés.",
+      "sources": [
+        {
+          "title": "Luminarium Encyclopedia · The loss of Guienne",
+          "url": "https://luminarium.org/encyclopedia/lossofguienne.htm",
+          "locator": "Burdeos se rinde el 30 de junio de 1451 y Bayona, última plaza inglesa, el 20 de agosto; Talbot recupera Burdeos y el Bordelés en octubre de 1452 hasta Castillon (1453)."
+        },
+        {
+          "title": "The Gascon Rolls Project · Historical introduction",
+          "url": "https://www.gasconrolls.org/fr/the-project/historical-introduction/index.html",
+          "locator": "Traités de Paris (1259) et Brétigny (1360), extension puis contraction de l’Aquitaine anglaise; la souveraineté cédée ne garantit pas le maintien de chaque garnison."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Aquitania · 1200–1452"
+    },
+    {
+      "name": "Aquitania · 1200–1452 · revisión Francia 183 · Bordelés 1451",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1451,
+        "through": 1451
+      },
+      "versions": [
+        {
+          "from": 1451,
+          "ids": [
+            "Belin",
+            "Sauveterre_de_Guyenne"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "El Bordelés sigue a Burdeos: rendición de 1451."
+        }
+      ],
+      "note": "El Bordelés sigue a Burdeos: rendición de 1451.",
+      "sources": [
+        {
+          "title": "Luminarium Encyclopedia · The loss of Guienne",
+          "url": "https://luminarium.org/encyclopedia/lossofguienne.htm",
+          "locator": "Burdeos se rinde el 30 de junio de 1451 y Bayona, última plaza inglesa, el 20 de agosto; Talbot recupera Burdeos y el Bordelés en octubre de 1452 hasta Castillon (1453)."
+        },
+        {
+          "title": "The Gascon Rolls Project · Historical introduction",
+          "url": "https://www.gasconrolls.org/fr/the-project/historical-introduction/index.html",
+          "locator": "Traités de Paris (1259) et Brétigny (1360), extension puis contraction de l’Aquitaine anglaise; la souveraineté cédée ne garantit pas le maintien de chaque garnison."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Aquitania · 1200–1452"
+    },
+    {
+      "name": "Aquitania · 1200–1452 · revisión Francia 183 · Bordelés 1452",
+      "corridor": "Francia y Países Bajos · continuidad geográfica completa",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1452,
+        "through": 1452
+      },
+      "versions": [
+        {
+          "from": 1452,
+          "ids": [
+            "Belin",
+            "Sauveterre_de_Guyenne"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Reconquista inglesa del Bordelés con Talbot (octubre de 1452) hasta Castillon (1453)."
+        }
+      ],
+      "note": "Reconquista inglesa del Bordelés con Talbot (octubre de 1452) hasta Castillon (1453).",
+      "sources": [
+        {
+          "title": "Luminarium Encyclopedia · The loss of Guienne",
+          "url": "https://luminarium.org/encyclopedia/lossofguienne.htm",
+          "locator": "Burdeos se rinde el 30 de junio de 1451 y Bayona, última plaza inglesa, el 20 de agosto; Talbot recupera Burdeos y el Bordelés en octubre de 1452 hasta Castillon (1453)."
+        },
+        {
+          "title": "The Gascon Rolls Project · Historical introduction",
+          "url": "https://www.gasconrolls.org/fr/the-project/historical-introduction/index.html",
+          "locator": "Traités de Paris (1259) et Brétigny (1360), extension puis contraction de l’Aquitaine anglaise; la souveraineté cédée ne garantit pas le maintien de chaque garnison."
         }
       ],
       "precision": "regional_approximation",
@@ -250986,15 +251484,20 @@
           ],
           "oldIds": [],
           "borderline": [],
-          "event": "Jurisdicciones peninsulares e insulares contrastadas con las cartas del IGN: la unión personal conserva los títulos; las conquistas y cesiones se fechan por superficie y no por el último contorno conocido."
+          "event": "Jurisdicciones peninsulares e insulares contrastadas con las cartas del IGN: la unión personal conserva los títulos; las conquistas y cesiones se fechan por superficie y no por el último contorno conocido. Labourd, Bayona y Sola forman parte del ducado del rey de Inglaterra hasta 1451."
         }
       ],
-      "note": "Jurisdicciones peninsulares e insulares contrastadas con las cartas del IGN: la unión personal conserva los títulos; las conquistas y cesiones se fechan por superficie y no por el último contorno conocido.",
+      "note": "Jurisdicciones peninsulares e insulares contrastadas con las cartas del IGN: la unión personal conserva los títulos; las conquistas y cesiones se fechan por superficie y no por el último contorno conocido. Labourd, Bayona y Sola forman parte del ducado del rey de Inglaterra hasta 1451.",
       "sources": [
         {
           "title": "Instituto Geográfico Nacional · Atlas Nacional de España, referencias históricas",
           "url": "https://www.ign.es/web/resources/docs/IGNCnig/ANE/Capitulos/06_Referenciashistoricas.pdf",
           "locator": "pp. impresas 160–161 (PDF 18–19): cartas de configuración, consolidación y expansión de los reinos; campañas y tratados. Contraste de superficies completas y cordilleras, no atribución por el nombre de una ciudad."
+        },
+        {
+          "title": "The Gascon Rolls Project · Historical introduction",
+          "url": "https://www.gasconrolls.org/fr/the-project/historical-introduction/index.html",
+          "locator": "Traités de Paris (1259) et Brétigny (1360), extension puis contraction de l’Aquitaine anglaise; la souveraineté cédée ne garantit pas le maintien de chaque garnison."
         }
       ],
       "precision": "regional_approximation",
@@ -256086,6 +256589,11 @@
           "title": "Instituto Geográfico Nacional · Atlas Nacional de España, referencias históricas",
           "url": "https://www.ign.es/web/resources/docs/IGNCnig/ANE/Capitulos/06_Referenciashistoricas.pdf",
           "locator": "pp. impresas 160–161 (PDF 18–19): cartas de configuración, consolidación y expansión de los reinos; campañas y tratados. Contraste de superficies completas y cordilleras, no atribución por el nombre de una ciudad."
+        },
+        {
+          "title": "The Gascon Rolls Project · Historical introduction",
+          "url": "https://www.gasconrolls.org/fr/the-project/historical-introduction/index.html",
+          "locator": "Traités de Paris (1259) et Brétigny (1360), extension puis contraction de l’Aquitaine anglaise; la souveraineté cédée ne garantit pas le maintien de chaque garnison."
         }
       ],
       "precision": "regional_approximation",
@@ -259942,12 +260450,12 @@
       "limitedCore": true
     },
     {
-      "name": "Leinster · 1126–1199 · atlas medieval 20",
+      "name": "Leinster · 1126–1171 · atlas medieval 20",
       "corridor": "Atlas medieval · gobiernos anteriores a 1200",
       "color": "#86715d",
       "coverage": {
         "from": 1126,
-        "through": 1199
+        "through": 1171
       },
       "versions": [
         {
@@ -259972,6 +260480,142 @@
       ],
       "note": "Ámbito regional de Leinster para los gobiernos anteriores a 1200.  Escala comarcal aproximada; se preservan los títulos y las fechas de gobierno de la ficha.",
       "sources": [
+        {
+          "title": "Trinity College Dublin · Ireland in the Middle Ages",
+          "url": "https://www.histories-humanities.tcd.ie/assets/pdf/ssp/History-Tutorials/History%20tutorial%201%20reading%20Ireland%20in%20the%20middle%20ages.pdf",
+          "locator": "Tairdelbach gobierna Connacht desde 1106; pluralidad de reinos y supremacía del alto rey, sin convertir toda Irlanda en dominio directo."
+        }
+      ],
+      "precision": "documented_regional_approximation",
+      "limitedCore": true
+    },
+    {
+      "name": "Leinster · 1172–1176 · atlas medieval 20b",
+      "corridor": "Atlas medieval · gobiernos anteriores a 1200",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1172,
+        "through": 1176
+      },
+      "versions": [
+        {
+          "from": 1172,
+          "ids": [
+            "Athy",
+            "Carlow",
+            "Cullahill",
+            "Daingean",
+            "Dunamase",
+            "Ferns",
+            "Kildare",
+            "Kilkenny",
+            "Naas",
+            "New_Ross"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Leinster de Richard de Clare (Strongbow), heredero de Diarmait desde 1171 y vasallo de Enrique II; Wexford queda en manos del rey. Escala comarcal aproximada; se preservan los títulos y las fechas de gobierno de la ficha."
+        }
+      ],
+      "note": "Leinster de Richard de Clare (Strongbow), heredero de Diarmait desde 1171 y vasallo de Enrique II; Wexford queda en manos del rey. Escala comarcal aproximada; se preservan los títulos y las fechas de gobierno de la ficha.",
+      "sources": [
+        {
+          "title": "Trinity College Dublin · Ireland in the Middle Ages",
+          "url": "https://www.histories-humanities.tcd.ie/assets/pdf/ssp/History-Tutorials/History%20tutorial%201%20reading%20Ireland%20in%20the%20middle%20ages.pdf",
+          "locator": "Tairdelbach gobierna Connacht desde 1106; pluralidad de reinos y supremacía del alto rey, sin convertir toda Irlanda en dominio directo."
+        },
+        {
+          "title": "Encyclopedia.com (Oxford Companion to British History) · Windsor, treaty of",
+          "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/windsor-treaty",
+          "locator": "Tratado de 1175: Ruaidrí Ua Conchobair conserva la alta realeza fuera del Leinster y de las ciudades de Dublín, Waterford y Wexford, que quedan a Enrique II; en 1177 Juan recibe el título de señor de Irlanda."
+        }
+      ],
+      "precision": "documented_regional_approximation",
+      "limitedCore": true
+    },
+    {
+      "name": "Irlanda · 1172–1176 · atlas medieval 20c",
+      "corridor": "Atlas medieval · gobiernos anteriores a 1200",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1172,
+        "through": 1176
+      },
+      "versions": [
+        {
+          "from": 1172,
+          "ids": [
+            "Dublin",
+            "Fingal",
+            "Waterford",
+            "Wexford",
+            "Trim",
+            "Navan",
+            "Drogheda"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Señorío de Irlanda del rey de Inglaterra desde la expedición de Enrique II (1171–1172): Dublín, Waterford y Wexford quedan al rey (tratado de Windsor, 1175) y Meath se concede a Hugo de Lacy en 1172. El resto de la isla conserva sus reyes gaélicos. Escala comarcal aproximada."
+        }
+      ],
+      "note": "Señorío de Irlanda del rey de Inglaterra desde la expedición de Enrique II (1171–1172): Dublín, Waterford y Wexford quedan al rey (tratado de Windsor, 1175) y Meath se concede a Hugo de Lacy en 1172. El resto de la isla conserva sus reyes gaélicos. Escala comarcal aproximada.",
+      "sources": [
+        {
+          "title": "Encyclopedia.com (Oxford Companion to British History) · Windsor, treaty of",
+          "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/windsor-treaty",
+          "locator": "Tratado de 1175: Ruaidrí Ua Conchobair conserva la alta realeza fuera del Leinster y de las ciudades de Dublín, Waterford y Wexford, que quedan a Enrique II; en 1177 Juan recibe el título de señor de Irlanda."
+        },
+        {
+          "title": "Trinity College Dublin · Ireland in the Middle Ages",
+          "url": "https://www.histories-humanities.tcd.ie/assets/pdf/ssp/History-Tutorials/History%20tutorial%201%20reading%20Ireland%20in%20the%20middle%20ages.pdf",
+          "locator": "Tairdelbach gobierna Connacht desde 1106; pluralidad de reinos y supremacía del alto rey, sin convertir toda Irlanda en dominio directo."
+        }
+      ],
+      "precision": "documented_regional_approximation",
+      "limitedCore": true
+    },
+    {
+      "name": "Irlanda · 1177–1199 · atlas medieval 20d",
+      "corridor": "Atlas medieval · gobiernos anteriores a 1200",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1177,
+        "through": 1199
+      },
+      "versions": [
+        {
+          "from": 1177,
+          "ids": [
+            "Dublin",
+            "Fingal",
+            "Waterford",
+            "Wexford",
+            "Trim",
+            "Navan",
+            "Drogheda",
+            "Athy",
+            "Carlow",
+            "Cullahill",
+            "Daingean",
+            "Dunamase",
+            "Ferns",
+            "Kildare",
+            "Kilkenny",
+            "Naas",
+            "New_Ross"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Señorío de Irlanda, concedido a Juan en 1177; incluye el Leinster anglonormando tras la muerte de Strongbow (1176) y Meath. No representa las conquistas parciales de Cork o Limerick ni un dominio de toda la isla. Escala comarcal aproximada."
+        }
+      ],
+      "note": "Señorío de Irlanda, concedido a Juan en 1177; incluye el Leinster anglonormando tras la muerte de Strongbow (1176) y Meath. No representa las conquistas parciales de Cork o Limerick ni un dominio de toda la isla. Escala comarcal aproximada.",
+      "sources": [
+        {
+          "title": "Encyclopedia.com (Oxford Companion to British History) · Windsor, treaty of",
+          "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/windsor-treaty",
+          "locator": "Tratado de 1175: Ruaidrí Ua Conchobair conserva la alta realeza fuera del Leinster y de las ciudades de Dublín, Waterford y Wexford, que quedan a Enrique II; en 1177 Juan recibe el título de señor de Irlanda."
+        },
         {
           "title": "Trinity College Dublin · Ireland in the Middle Ages",
           "url": "https://www.histories-humanities.tcd.ie/assets/pdf/ssp/History-Tutorials/History%20tutorial%201%20reading%20Ireland%20in%20the%20middle%20ages.pdf",
@@ -263729,6 +264373,42 @@
           "title": "University of South Florida · Francia, 1066–1154",
           "url": "https://etc.usf.edu/maps/pages/1000/1078/1078.htm",
           "locator": "Mapa del dominio y grandes feudos franceses; distinguir el dominio capeto, Aquitania y las posesiones angevinas. La selección de las primeras décadas es un núcleo, no la totalidad del reino."
+        },
+        {
+          "title": "William R. Shepherd · France, 1154–1184",
+          "url": "https://sites.pitt.edu/~medart/image/france/france-l-to-z/mapsfrance/sf069fr2.jpg",
+          "locator": "Historical Atlas, p. 69: posesiones continentales de Enrique II frente al dominio real y los demás feudos; comparación regional, no frontera anual."
+        }
+      ],
+      "precision": "documented_regional_approximation",
+      "limitedCore": true
+    },
+    {
+      "name": "Condado de Nantes · 1158–1165 · atlas medieval 77b",
+      "corridor": "Atlas medieval · gobiernos anteriores a 1200",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1158,
+        "through": 1165
+      },
+      "versions": [
+        {
+          "from": 1158,
+          "ids": [
+            "Guerande",
+            "Nantes"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Condado de Nantes, en manos de Enrique II desde 1158 tras la muerte de su hermano Godofredo; precede a la tutela angevina de toda Bretaña desde 1166. Escala comarcal aproximada."
+        }
+      ],
+      "note": "Condado de Nantes, en manos de Enrique II desde 1158 tras la muerte de su hermano Godofredo; precede a la tutela angevina de toda Bretaña desde 1166. Escala comarcal aproximada.",
+      "sources": [
+        {
+          "title": "Wikipedia · Geoffrey, Count of Nantes",
+          "url": "https://en.wikipedia.org/wiki/Geoffrey,_Count_of_Nantes",
+          "locator": "Godofredo, hermano de Enrique II, conde de Nantes desde 1156, muere en julio de 1158; Conan IV ocupa la ciudad y la cede a Enrique II ese mismo año."
         },
         {
           "title": "William R. Shepherd · France, 1154–1184",
@@ -374813,12 +375493,17 @@
       "Normandía · 1200–1203 · revisión Francia 10",
       "Normandía · 1204–1416 · revisión Francia 11",
       "Normandía · 1417–1448 · revisión Francia 12",
+      "Normandía · 1204–1416 · revisión Francia 11 · Alta Normandía 1417–1418",
+      "Normandía · 1417–1448 · revisión Francia 12 · Alta Normandía desde 1419",
       "Normandía · 1449–1464 · revisión Francia 13",
       "Normandía · 1465–1465 · revisión Francia 14",
       "Normandía · 1466–1789 · revisión Francia 15",
       "Francia · 1790–1800 · revisión Francia 16",
       "Normandía · 1200–1203 · revisión Francia 17",
       "Normandía · 1204–1416 · revisión Francia 18",
+      "Normandía · 1204–1416 · revisión Francia 18 · 1378–1393",
+      "Normandía · 1204–1416 · revisión Francia 18 · Cherburgo inglés",
+      "Normandía · 1204–1416 · revisión Francia 18 · 1394–1416",
       "Normandía · 1417–1449 · revisión Francia 19",
       "Normandía · 1450–1464 · revisión Francia 20",
       "Normandía · 1465–1465 · revisión Francia 21",
@@ -374874,7 +375559,9 @@
       "Laval · 1200–1789 · revisión Francia 68",
       "Francia · 1790–1800 · revisión Francia 69",
       "Turena · 1200–1203 · revisión Francia 70",
+      "Turena · 1200–1203 · revisión Francia 70 · Chinon y Loches",
       "Turena · 1204–1359 · revisión Francia 71",
+      "Turena · 1204–1359 · revisión Francia 71 · Chinon y Loches",
       "Turena · 1360–1479 · revisión Francia 72",
       "Turena · 1480–1789 · revisión Francia 73",
       "Francia · 1790–1800 · revisión Francia 74",
@@ -374965,6 +375652,8 @@
       "La Marche · 1531–1789 · revisión Francia 162",
       "Francia · 1790–1800 · revisión Francia 163",
       "Angulema · 1200–1514 · revisión Francia 164",
+      "Angulema · 1200–1514 · revisión Francia 164 · Juan",
+      "Angulema · 1200–1514 · revisión Francia 164 · Isabel",
       "Angulema · 1200–1514 · revisión Francia 164 · Brétigny",
       "Angulema · 1200–1514 · revisión Francia 164 · después de Brétigny",
       "Angulema · 1515–1789 · revisión Francia 165",
@@ -374990,6 +375679,9 @@
       "Señoríos y temporal eclesiástico del Limousin · 1200–1789 · revisión Francia 181",
       "Francia · 1790–1800 · revisión Francia 182",
       "Aquitania · 1200–1452 · revisión Francia 183",
+      "Aquitania · 1200–1452 · revisión Francia 183 · 1451–1452",
+      "Aquitania · 1200–1452 · revisión Francia 183 · Bordelés 1451",
+      "Aquitania · 1200–1452 · revisión Francia 183 · Bordelés 1452",
       "Aquitania · 1453–1789 · revisión Francia 184",
       "Francia · 1790–1800 · revisión Francia 185",
       "Albret · 1200–1606 · revisión Francia 186",
@@ -377059,7 +377751,9 @@
         "Dresden",
         "Dreux",
         "Drijeva",
+        "Drogheda",
         "Dubica",
+        "Dublin",
         "Dubrovnik_Konavle",
         "Dumbarton",
         "Dumfries",
@@ -377174,6 +377868,7 @@
         "Ferrol",
         "Figueira",
         "Filambres_Range",
+        "Fingal",
         "Finike",
         "Finisterre",
         "Flix",
@@ -377798,6 +378493,7 @@
         "Narni",
         "Nas",
         "Navalucillos",
+        "Navan",
         "Navia_de_Suarna",
         "Navskov",
         "Nawa",
@@ -378412,6 +379108,7 @@
         "Trencin",
         "Trgoviste_Ser",
         "Trikala",
+        "Trim",
         "Tripoli_Syria",
         "Tripolitsa",
         "Trivento",
@@ -378551,6 +379248,7 @@
         "Walden",
         "Waldsee",
         "Warrada",
+        "Waterford",
         "Weiz",
         "Wells",
         "Wels",
@@ -378626,7 +379324,10 @@
       "Escocia · 1165–1199 · atlas medieval 17",
       "Chipre · 1192–1199 · atlas medieval 18",
       "Connacht · 1106–1199 · atlas medieval 19",
-      "Leinster · 1126–1199 · atlas medieval 20",
+      "Leinster · 1126–1171 · atlas medieval 20",
+      "Leinster · 1172–1176 · atlas medieval 20b",
+      "Irlanda · 1172–1176 · atlas medieval 20c",
+      "Irlanda · 1177–1199 · atlas medieval 20d",
       "Armenia cilicia · 1187–1199 · atlas medieval 21",
       "Desmond · 1185–1199 · atlas medieval 22",
       "Dreux · 1137–1199 · atlas medieval 23",
@@ -378684,6 +379385,7 @@
       "Anjou · 1154–1199 · atlas medieval 74",
       "Maine · 1110–1153 · atlas medieval 75",
       "Maine · 1154–1199 · atlas medieval 76",
+      "Condado de Nantes · 1158–1165 · atlas medieval 77b",
       "Bretaña · 1166–1199 · atlas medieval 77",
       "Auvernia · 1154–1199 · revisión angevina",
       "La Marche · 1154–1199 · revisión angevina",
@@ -378700,7 +379402,8 @@
       "Las series se anclan en cambios documentados y conservan expresamente su alcance regional o de núcleo. No constituyen una reconstrucción exhaustiva de todos los estados medievales.",
       "Alemania es una dignidad regia e imperial, no un territorio de dominio directo: no se pinta el Imperio entero como patrimonio del titular.",
       "El recorte del mapa no muestra toda Georgia ni los dominios ayubíes fuera de su marco. La alta realeza irlandesa tampoco se convierte en una posesión insular uniforme.",
-      "Revisión angevina: se recuperan las jurisdicciones interiores de Aquitania y Gascuña como ámbitos locales. La superioridad ducal lleva trama feudal y cortes conservadores en 1189/1199/1202/1204; no se colorean todas las pretensiones ni se prolongan automáticamente hasta 1259. Auvernia conserva sus jurisdicciones eclesiásticas y su transferencia jurídica de 1189."
+      "Revisión angevina: se recuperan las jurisdicciones interiores de Aquitania y Gascuña como ámbitos locales. La superioridad ducal lleva trama feudal y cortes conservadores en 1189/1199/1202/1204; no se colorean todas las pretensiones ni se prolongan automáticamente hasta 1259. Auvernia conserva sus jurisdicciones eclesiásticas y su transferencia jurídica de 1189.",
+      "Revisión de 2026-12-12: Señorío de Irlanda desde 1172 (Dublín, Waterford, Wexford, Meath; Leinster desde 1177) y condado de Nantes en manos de Enrique II desde 1158."
     ]
   },
   "polandLithuaniaMedievalReview": {
