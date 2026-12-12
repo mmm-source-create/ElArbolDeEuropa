@@ -1,5 +1,7 @@
 # El Árbol de Europa
 
+**8.3.1 · Acontecimientos ilustrados / Illustrated events.** 34 acontecimientos y 68 páginas completas en español e inglés, con veinte incorporaciones, fuentes por sección e imágenes con autor, fecha, procedencia y licencia. Las fechas conservan sus calendarios, intervalos y discrepancias. Véanse el [informe de la entrega](docs/releases/8.3.1.md) y el [plan V8](docs/v8/plan-v8.md). La preferencia documental para personajes hispanos queda en [AGENTS.md](AGENTS.md). / 34 events, twenty new additions, complete Spanish and English pages, source-linked sections and credited historical illustrations.
+
 Atlas histórico y genealógico para explorar personas, dinastías, territorios y sus conexiones familiares.
 
 - [Web](https://www.treeofeurope.eu/es/) · Versión del repositorio: **8.2.2**

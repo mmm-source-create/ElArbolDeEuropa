@@ -6,28 +6,105 @@ const BRITANNICA = 'Encyclopaedia Britannica';
 
 export const EVENTOS_810 = [
   {
-    id: 'navas-de-tolosa-1212', fecha: 'key643-las-navas-1212', tipo: 'batalla', anioAtlas: 1212,
-    personas: ['ALF8CAST', 'PEDRO2AR', 'SANCHO7NAV', 'ALNASIRALMOH', 'PAPA_INOCENCIO3'],
-    territorios: ['Castilla', 'Aragón', 'Navarra', 'Portugal'],
-    fuentes: [{titulo: `${BRITANNICA} · Battle of Las Navas de Tolosa`, url: 'https://www.britannica.com/event/Battle-of-Las-Navas-de-Tolosa', localizador: 'Artículo completo: cruzada, marcha desde Toledo, paso de la sierra, batalla y consecuencias.', localizadorEn: 'Whole article: crusade, march from Toledo, mountain pass, battle and consequences.'}],
-    es: {
-      slug: 'batalla-de-las-navas-de-tolosa', nombre: 'Batalla de las Navas de Tolosa', lugar: 'Las Navas de Tolosa, unos 64 km al norte de Jaén',
-      resumen: 'Los ejércitos de Castilla, Aragón, Navarra y Portugal derrotaron a los almohades en Sierra Morena, una de las grandes batallas de la conquista cristiana de al-Ándalus.',
-      secciones: [
-        {titulo: 'Una cruzada contra los almohades', texto: 'Tras su derrota en Alarcos (1195), Alfonso VIII de Castilla buscó el apoyo del arzobispo de Toledo, Rodrigo Jiménez de Rada, que predicó contra los almohades y obtuvo del papa Inocencio III la proclamación de una cruzada. En la primavera de 1212 llegaron a Toledo caballeros franceses y templarios. La hueste salió hacia el sur el 21 de junio con los ejércitos de Aragón, Castilla y Portugal; los cruzados de fuera de la península, desanimados por el calor y la escasez, volvieron pronto a casa, y se sumaron entonces los navarros.', fuentes: [0]},
-        {titulo: 'La batalla', texto: 'El califa almohade Muhammad al-Násir esperaba en las sierras de Baeza para cortar el paso a los cristianos en la llanura de las Navas de Tolosa. El paso de La Losa estaba muy guardado, pero un pastor de la zona guio a los cristianos por otro camino hasta el campamento musulmán. Alfonso VIII dirigió el ataque y deshizo al ejército almohade. Al-Násir huyó, y Alfonso tomó enseguida Baeza y Úbeda.', fuentes: [0]},
-        {titulo: 'Consecuencias', texto: 'El alcance de la derrota no se vio del todo hasta después de 1233, cuando el imperio almohade se descompuso en disputas dinásticas y el dominio musulmán en la península retrocedió deprisa ante los reinos cristianos.', fuentes: [0]},
-      ],
+    "id": "navas-de-tolosa-1212",
+    "fecha": "key643-las-navas-1212",
+    "tipo": "batalla",
+    "anioAtlas": 1212,
+    "personas": [
+      "ALF8CAST",
+      "PEDRO2AR",
+      "SANCHO7NAV",
+      "ALNASIRALMOH",
+      "PAPA_INOCENCIO3"
+    ],
+    "territorios": [
+      "Castilla",
+      "Aragón",
+      "Navarra",
+      "Portugal"
+    ],
+    "fuentes": [
+      {
+        "titulo": "Universidad de Navarra · Las Navas: el contexto histórico",
+        "url": "https://www.unav.es/biblioteca/fondoantiguo/hufaexp24/02.html",
+        "localizador": "Apartado «El contexto histórico», párrafos 1–3: tres reyes, apoyo de Inocencio III y huida del califa.",
+        "localizadorEn": "“El contexto histórico”, paragraphs 1–3: the three kings, Innocent III’s support and the caliph’s flight."
+      },
+      {
+        "titulo": "Universidad de Navarra · La organización de los ejércitos",
+        "url": "https://www.unav.es/biblioteca/fondoantiguo/hufaexp24/04a.html",
+        "localizador": "Párrafos 1–3: campamentos, fecha y distribución de los tres cuerpos cristianos.",
+        "localizadorEn": "Paragraphs 1–3: camps, date and deployment of the three Christian divisions."
+      },
+      {
+        "titulo": "Encyclopaedia Britannica · Battle of Las Navas de Tolosa",
+        "url": "https://www.britannica.com/event/Battle-of-Las-Navas-de-Tolosa",
+        "localizador": "Apartado final: descomposición almohade y conquistas posteriores en el siglo XIII.",
+        "localizadorEn": "Final section: Almohad fragmentation and subsequent thirteenth-century conquests."
+      }
+    ],
+    "es": {
+      "slug": "batalla-de-las-navas-de-tolosa",
+      "nombre": "Batalla de las Navas de Tolosa",
+      "lugar": "Santa Elena, al norte de Jaén",
+      "resumen": "Los ejércitos de Alfonso VIII de Castilla, Pedro II de Aragón y Sancho VII de Navarra derrotaron a los almohades en Sierra Morena.",
+      "secciones": [
+        {
+          "titulo": "La coalición contra los almohades",
+          "texto": "Alfonso VIII de Castilla reunió una coalición contra el poder almohade. Inocencio III apoyó la empresa cruzada y trató de apaciguar las disputas entre los reinos cristianos. Pedro II de Aragón y Sancho VII de Navarra participaron al frente de sus huestes.",
+          "fuentes": [
+            0
+          ]
+        },
+        {
+          "titulo": "Los tres cuerpos del ejército",
+          "texto": "Los ejércitos acamparon frente a frente antes del combate. Las fuerzas cristianas se organizaron con Alfonso VIII en el centro, Pedro II a la izquierda y Sancho VII a la derecha. La derrota del ejército almohade y la huida del califa Muhammad al-Násir decidieron la jornada.",
+          "fuentes": [
+            0,
+            1
+          ]
+        },
+        {
+          "titulo": "Consecuencias",
+          "texto": "El alcance de la derrota se manifestó durante las décadas siguientes, cuando el poder almohade se fragmentó y los reinos cristianos ampliaron sus conquistas. La expansión castellana por el valle del Guadalquivir transformó la distribución del poder en la península durante el siglo XIII.",
+          "fuentes": [
+            0,
+            2
+          ]
+        }
+      ]
     },
-    en: {
-      slug: 'battle-of-las-navas-de-tolosa', nombre: 'Battle of Las Navas de Tolosa', lugar: 'Las Navas de Tolosa, some 64 km north of Jaén',
-      resumen: 'The armies of Castile, Aragon, Navarre and Portugal defeated the Almohads in the Sierra Morena, one of the great battles of the Christian conquest of al-Andalus.',
-      secciones: [
-        {titulo: 'A crusade against the Almohads', texto: 'After his defeat at Alarcos (1195), Alfonso VIII of Castile won the support of the archbishop of Toledo, Rodrigo Jiménez de Rada, who preached against the Almohads and obtained from Pope Innocent III the proclamation of a crusade. In the spring of 1212 French knights and Templars gathered in Toledo. The host set out southwards on 21 June with the armies of Aragon, Castile and Portugal; the crusaders from beyond the peninsula, discouraged by heat and hardship, soon went home, and the Navarrese then joined.', fuentes: [0]},
-        {titulo: 'The battle', texto: 'The Almohad caliph Muhammad al-Nasir waited in the mountains around Baeza to cut the Christians off on the plain of Las Navas de Tolosa. The pass of La Losa was heavily guarded, but a local shepherd led the Christians by another way to the Muslim camp. Alfonso VIII led the attack and shattered the Almohad army. Al-Nasir fled, and Alfonso at once took Baeza and Úbeda.', fuentes: [0]},
-        {titulo: 'Consequences', texto: 'The full effect of the defeat became clear only after 1233, when the Almohad empire broke up in dynastic quarrels and Muslim rule in the peninsula gave way quickly before the Christian kingdoms.', fuentes: [0]},
-      ],
-    },
+    "en": {
+      "slug": "battle-of-las-navas-de-tolosa",
+      "nombre": "Battle of Las Navas de Tolosa",
+      "lugar": "Santa Elena, north of Jaén",
+      "resumen": "The armies of Alfonso VIII of Castile, Peter II of Aragon and Sancho VII of Navarre defeated the Almohads in the Sierra Morena.",
+      "secciones": [
+        {
+          "titulo": "The coalition against the Almohads",
+          "texto": "Alfonso VIII of Castile assembled a coalition against Almohad power. Innocent III supported the crusading enterprise and sought to settle disputes between the Christian kingdoms. Peter II of Aragon and Sancho VII of Navarre took part at the head of their forces.",
+          "fuentes": [
+            0
+          ]
+        },
+        {
+          "titulo": "The army’s three divisions",
+          "texto": "The armies camped opposite one another before the fighting. The Christian forces deployed with Alfonso VIII in the centre, Peter II on the left and Sancho VII on the right. The defeat of the Almohad army and Caliph Muhammad al-Nasir’s flight decided the day.",
+          "fuentes": [
+            0,
+            1
+          ]
+        },
+        {
+          "titulo": "Consequences",
+          "texto": "The effects of defeat unfolded over the following decades as Almohad power fragmented and the Christian kingdoms extended their conquests. Castilian expansion into the Guadalquivir valley transformed the distribution of power in the peninsula during the thirteenth century.",
+          "fuentes": [
+            0,
+            2
+          ]
+        }
+      ]
+    }
   },
   {
     id: 'bouvines-1214', fecha: 'key643-bouvines-1214', tipo: 'batalla', anioAtlas: 1214,

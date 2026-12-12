@@ -8,13 +8,13 @@ import SiteHeader from '../../components/SiteHeader.jsx';
 import SiteFooter from '../../components/SiteFooter.jsx';
 import {catalogMeta} from './publicMeta.js';
 import {dayPath} from './onThisDayDates.js';
-import {eventKind, formatEventDate} from './eventDates.js';
+import {eventKind, formatEventDate, eventCalendarLabel, eventDateNotes} from './eventDates.js';
 export {eventKind, formatEventDate} from './eventDates.js';
 import Linked, {linkedParts} from './LinkedText.jsx';
 import {EVENT_INDEX, EVENT_INDEX_SLUG} from '../../content/eventos/rutas.js';
 import './events.css';
 
-const calendarLabel = (fecha, locale) => fecha?.calendario === 'juliano' ? (locale === 'en' ? 'Julian calendar' : 'calendario juliano') : '';
+const calendarLabel = eventCalendarLabel;
 
 
 function Page({locale, path, children}) {
@@ -31,6 +31,7 @@ export default function EventPage({data, locale = 'es'}) {
   const [summaryParts, ...sectionParts] = linkedParts([data.resumen, ...data.secciones.map(part => part.texto)], data.enlaces);
   const [, month, day] = (data.fecha?.valor || '').split('-').map(Number);
   const calendar = calendarLabel(data.fecha, locale);
+  const dateNotes = eventDateNotes(data.fecha, locale);
   const home = en ? '/en' : '/es';
   return <Page locale={locale} path={data.path}>
     <Breadcrumbs locale={locale} items={[{label: tr('Inicio', 'Home'), href: home}, {label: tr('Acontecimientos', 'Events'), href: EVENT_INDEX[locale]}, {label: data.nombre}]}/>
@@ -40,10 +41,17 @@ export default function EventPage({data, locale = 'es'}) {
       <p className="event-page-summary"><Linked parts={summaryParts}/></p>
       <dl className="event-page-facts">
         <div><dt>{tr('Fecha', 'Date')}</dt><dd>{data.fecha.precision === 'dia' && month && day ? <a href={dayPath({month, day}, locale)}>{formatEventDate(data.fecha, locale)}</a> : formatEventDate(data.fecha, locale)}{calendar && <small> · {calendar}</small>}{data.fechaFuente && <small> · <a href={data.fechaFuente.url} target="_blank" rel="noreferrer">{tr('Fuente de la fecha', 'Source for the date')}</a></small>}</dd></div>
+        {!!dateNotes.length && <div className="event-date-note"><dt>{tr('Datación', 'Dating')}</dt><dd>{dateNotes.join(' ')}</dd></div>}
         {data.lugar && <div><dt>{tr('Lugar', 'Place')}</dt><dd>{data.lugar}</dd></div>}
       </dl>
       <p className="event-page-actions"><a className="event-page-map" href={data.mapa}>{tr(`Ver Europa en ${data.anio} en el mapa`, `See Europe in ${data.anio} on the map`)}</a></p>
     </header>
+    {data.imagen && <figure className="event-artwork">
+      <a href={data.imagen.source} target="_blank" rel="noreferrer" aria-label={tr('Consultar la obra y sus créditos', 'View the artwork and its credits')}>
+        <img src={data.imagen.src} srcSet={data.imagen.srcSet} sizes="(max-width: 720px) 92vw, 1100px" width={data.imagen.width} height={data.imagen.height} alt={data.imagen.alt} fetchPriority="high" decoding="async"/>
+      </a>
+      <figcaption><strong>{data.imagen.title}</strong><span>{data.imagen.caption}</span><small>{data.imagen.artist} · {data.imagen.date} · {data.imagen.collection} · <a href={data.imagen.licenseUrl} target="_blank" rel="noreferrer">{data.imagen.license}</a> · <a href={data.imagen.source} target="_blank" rel="noreferrer">{tr('Fuente y créditos', 'Source and credits')}</a></small></figcaption>
+    </figure>}
     <div className="event-page-body">
       <article className="public-long-bio event-page-text" aria-label={tr('Qué ocurrió', 'What happened')}>
         {data.secciones.map((part, index) => <section key={part.titulo}>
@@ -79,7 +87,7 @@ export function EventsIndexPage({data, locale = 'es'}) {
   return <Page locale={locale} path={EVENT_INDEX[locale]}>
     <Breadcrumbs locale={locale} items={[{label: tr('Inicio', 'Home'), href: home}, {label: tr('Acontecimientos', 'Events')}]}/>
     <section className="public-page-title"><span>{tr('Acontecimientos', 'Events')}</span><h1>{data.nombre}</h1>
-      <p>{tr(`${data.items.length} batallas, conquistas y revueltas con página propia: qué ocurrió, quiénes intervinieron y en qué fuentes se apoya cada dato.`, `${data.items.length} battles, conquests and uprisings with a page of their own: what happened, who took part and the sources behind each fact.`)}</p></section>
+      <p>{tr(`${data.items.length} batallas, tratados y otros acontecimientos con página propia: qué ocurrió, quiénes intervinieron y en qué fuentes se apoya cada dato.`, `${data.items.length} battles, treaties and other events with a page of their own: what happened, who took part and the sources behind each fact.`)}</p></section>
     {centuries.map(century => <section key={century} className="event-index-century" aria-labelledby={`siglo-${century}`}>
       <h2 id={`siglo-${century}`}>{en ? `${century}${century % 10 === 1 && century !== 11 ? 'st' : century % 10 === 2 && century !== 12 ? 'nd' : century % 10 === 3 && century !== 13 ? 'rd' : 'th'} century` : `Siglo ${roman(century)}`}</h2>
       <ol className="event-index-list">{data.items.filter(item => Math.floor((item.anio - 1) / 100) + 1 === century).map(item => <li key={item.id}>

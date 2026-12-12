@@ -1,8 +1,10 @@
 # Próximas actualizaciones / Upcoming updates
 
+[8.3.1](releases/8.3.1.md) amplía a **34 acontecimientos**, todos con imágenes acreditadas y páginas completas en español e inglés. Añade veinte, conserva fechas discutidas y calendarios y documenta la prioridad de fuentes españolas para personajes hispanos en `AGENTS.md`. Siguiente V8: enlaces dentro de casas y territorios y tercer lote, hasta unos 50 (8.4.0). / **34 illustrated events, 68 complete ES/EN pages**. Twenty additions, visible dating uncertainties and source calendars, and a shared preference for appropriate Spanish sources for Hispanic figures. Next: links within house and territory texts and a third batch towards 50 events (8.4.0).
+
 [8.2.1](releases/8.2.1.md) conecta el laboratorio con el mapa animado de Moving Polygons: reproducir, pausar y saltar a un capítulo ya funcionan, y el mapa carga con un solo clic. / The lab now drives the Moving Polygons map: play, pause and chapter jumps work, and it loads with one click.
 
-[8.2.0](releases/8.2.0.md) enlaza los acontecimientos desde «Hoy en la Historia», la cronología del Atlas, las fichas de sus protagonistas («Estuvo presente en») y la primera mención de su nombre en biografías, historias y otras páginas de acontecimientos. Siguiente: imágenes y un segundo lote de acontecimientos (8.3.0). / Event pages are now linked from Today in History, the Atlas chronology, the people who took part and the first mention in biographies and stories.
+[8.2.0](releases/8.2.0.md) enlaza los acontecimientos desde «Hoy en la Historia», la cronología del Atlas, las fichas de sus protagonistas («Estuvo presente en») y la primera mención de su nombre en biografías, historias y otras páginas de acontecimientos. Imágenes y segundo lote: véase la 8.3.1. / Event pages are now linked from Today in History, the Atlas chronology, the people who took part and the first mention in biographies and stories.
 
 [8.1.0](releases/8.1.0.md) estrena las páginas de acontecimientos (`/es/eventos`, `/en/events`): catorce, de las Navas de Tolosa a Waterloo, con fecha del modelo, fuentes, protagonistas, casas, territorios e historias. Siguiente: enlazarlas desde biografías, historias, «Hoy en la Historia», la cronología del Atlas y el laboratorio (8.2.0). / Fourteen events now have their own page. Next: link them from across the site.
 

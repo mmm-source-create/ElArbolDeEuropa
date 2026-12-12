@@ -1,0 +1,840 @@
+{
+  "azincourt-1415": {
+    "cache": ".cache/research-831/azincourt-1415.jpg",
+    "commonsTitle": "File:Battle of Agincourt, St. Alban's Chronicle by Thomas Walsingham.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Agincourt,_St._Alban%27s_Chronicle_by_Thomas_Walsingham.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Battle_of_Agincourt%2C_St._Alban%27s_Chronicle_by_Thomas_Walsingham.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Anónimo / Anonymous",
+    "date": "c. 1422",
+    "collection": "Lambeth Palace Library · MS 6",
+    "es": {
+      "title": "Azincourt en la Crónica de St Albans",
+      "alt": "Azincourt en la Crónica de St Albans. Miniatura del siglo XV, realizada pocos años después del combate.",
+      "caption": "Miniatura del siglo XV, realizada pocos años después del combate.",
+      "artist": "Anónimo",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "Agincourt in the St Albans Chronicle",
+      "alt": "Agincourt in the St Albans Chronicle. A fifteenth-century miniature made a few years after the fighting.",
+      "caption": "A fifteenth-century miniature made a few years after the fighting.",
+      "artist": "Anonymous"
+    },
+    "sourceSha256": "df9da2d056e470a01c509e88690d7fb89c606b221314e636a2897cf37c68dd61"
+  },
+  "viena-1683": {
+    "cache": ".cache/research-831/viena-1683.jpg",
+    "commonsTitle": "File:Vienna Battle 1683.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vienna_Battle_1683.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Vienna_Battle_1683.jpg/1920px-Vienna_Battle_1683.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Frans Geffels",
+    "date": "1683–1694",
+    "collection": "Badisches Landesmuseum",
+    "es": {
+      "title": "El socorro de Viena",
+      "alt": "El socorro de Viena. Representación de finales del siglo XVII del ataque al ejército sitiador.",
+      "caption": "Representación de finales del siglo XVII del ataque al ejército sitiador.",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Relief of Vienna",
+      "alt": "The Relief of Vienna. A late-seventeenth-century depiction of the attack on the besieging army.",
+      "caption": "A late-seventeenth-century depiction of the attack on the besieging army."
+    },
+    "sourceSha256": "6fd100b230b4146d96b8816d4c1b1fe8c2d8f3bf358c74079eeb82c0523cb53f"
+  },
+  "muret-1213": {
+    "cache": ".cache/research-831/muret-1213.jpg",
+    "commonsTitle": "File:Battle of Muret.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Muret.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Battle_of_Muret.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Anónimo / Anonymous",
+    "date": "c. 1375–1380",
+    "collection": "Bibliothèque nationale de France",
+    "es": {
+      "title": "La batalla de Muret",
+      "alt": "La batalla de Muret. Miniatura posterior a la batalla, perteneciente a la tradición cronística francesa.",
+      "caption": "Miniatura posterior a la batalla, perteneciente a la tradición cronística francesa.",
+      "artist": "Anónimo",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Battle of Muret",
+      "alt": "The Battle of Muret. A later miniature belonging to the French chronicle tradition.",
+      "caption": "A later miniature belonging to the French chronicle tradition.",
+      "artist": "Anonymous"
+    },
+    "sourceSha256": "0523f0fbda4d27dc0a6b5e3337d7d27fdcd3d4c66429aa43e701fad2d8bcb4ee"
+  },
+  "constantinopla-1453": {
+    "cache": ".cache/research-831/constantinopla-1453.jpg",
+    "commonsTitle": "File:Siege constantinople bnf fr2691.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Siege_constantinople_bnf_fr2691.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Siege_constantinople_bnf_fr2691.jpg/1920px-Siege_constantinople_bnf_fr2691.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Atribuido a / Attributed to Philippe de Mazerolles",
+    "date": "c. 1460",
+    "collection": "Bibliothèque nationale de France · Français 2691",
+    "es": {
+      "title": "El sitio de Constantinopla",
+      "alt": "El sitio de Constantinopla. Miniatura de la crónica de Jean Chartier, atribuida a Philippe de Mazerolles.",
+      "caption": "Miniatura de la crónica de Jean Chartier, atribuida a Philippe de Mazerolles.",
+      "artist": "Atribuido a Philippe de Mazerolles",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Siege of Constantinople",
+      "alt": "The Siege of Constantinople. A miniature in Jean Chartier’s chronicle, attributed to Philippe de Mazerolles.",
+      "caption": "A miniature in Jean Chartier’s chronicle, attributed to Philippe de Mazerolles.",
+      "artist": "Attributed to Philippe de Mazerolles"
+    },
+    "sourceSha256": "d46145010c7d4d3d72674e3dc101b7087da24000afc30b25a30acfebbd22ad7e"
+  },
+  "varna-1444": {
+    "cache": ".cache/research-831/varna-1444.jpg",
+    "commonsTitle": "File:Stanisław von Chlebowski - Death of Władysław Jagiellon near Varna - MNK II-a-280 - National Museum in Kraków.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Stanis%C5%82aw_von_Chlebowski_-_Death_of_W%C5%82adys%C5%82aw_Jagiellon_near_Varna_-_MNK_II-a-280_-_National_Museum_in_Krak%C3%B3w.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Stanis%C5%82aw_von_Chlebowski_-_Death_of_W%C5%82adys%C5%82aw_Jagiellon_near_Varna_-_MNK_II-a-280_-_National_Museum_in_Krak%C3%B3w.jpg/1920px-Stanis%C5%82aw_von_Chlebowski_-_Death_of_W%C5%82adys%C5%82aw_Jagiellon_near_Varna_-_MNK_II-a-280_-_National_Museum_in_Krak%C3%B3w.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Stanisław Chlebowski",
+    "date": "1865–1876",
+    "collection": "Muzeum Narodowe w Krakowie · MNK II-a-280",
+    "es": {
+      "title": "La muerte de Ladislao en Varna",
+      "alt": "La muerte de Ladislao en Varna. Recreación del siglo XIX sobre la muerte del rey, ajena a la época del combate.",
+      "caption": "Recreación del siglo XIX sobre la muerte del rey, ajena a la época del combate.",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Death of Ladislaus at Varna",
+      "alt": "The Death of Ladislaus at Varna. A nineteenth-century reconstruction of the king’s death, made long after the battle.",
+      "caption": "A nineteenth-century reconstruction of the king’s death, made long after the battle."
+    },
+    "sourceSha256": "90d5bc8c49a2f3bf12ae8f1581aa1f4dffe492c559abf9ada11fd8e88267d94e"
+  },
+  "muhlberg-1547": {
+    "cache": ".cache/research-831/muhlberg-1547.jpg",
+    "commonsTitle": "File:Carlos V en Mühlberg, by Titian, from Prado in Google Earth.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Carlos_V_en_M%C3%BChlberg,_by_Titian,_from_Prado_in_Google_Earth.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Carlos_V_en_M%C3%BChlberg%2C_by_Titian%2C_from_Prado_in_Google_Earth.jpg/1920px-Carlos_V_en_M%C3%BChlberg%2C_by_Titian%2C_from_Prado_in_Google_Earth.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Tiziano / Titian",
+    "date": "1548",
+    "collection": "Museo Nacional del Prado",
+    "es": {
+      "title": "Carlos V en Mühlberg",
+      "alt": "Carlos V en Mühlberg. Retrato ecuestre conmemorativo pintado al año siguiente de la victoria.",
+      "caption": "Retrato ecuestre conmemorativo pintado al año siguiente de la victoria.",
+      "artist": "Tiziano",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "Charles V at Mühlberg",
+      "alt": "Charles V at Mühlberg. A commemorative equestrian portrait painted the year after the victory.",
+      "caption": "A commemorative equestrian portrait painted the year after the victory.",
+      "artist": "Titian"
+    },
+    "sourceSha256": "b911b39bb7e864d9d635bab2564c4cb666614281f73fca8b96d7256367abaabe"
+  },
+  "grandson-1476": {
+    "cache": ".cache/research-831/grandson-1476.jpg",
+    "commonsTitle": "File:Luzerner Schilling Battle of Grandson.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Luzerner_Schilling_Battle_of_Grandson.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Luzerner_Schilling_Battle_of_Grandson.jpg/960px-Luzerner_Schilling_Battle_of_Grandson.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Diebold Schilling el Joven / Diebold Schilling the Younger",
+    "date": "Comienzos del siglo XVI / Early 16th century",
+    "collection": "Zentral- und Hochschulbibliothek Luzern",
+    "es": {
+      "title": "La batalla de Grandson",
+      "alt": "La batalla de Grandson. Miniatura de la crónica ilustrada de Lucerna, posterior a las guerras de Borgoña.",
+      "caption": "Miniatura de la crónica ilustrada de Lucerna, posterior a las guerras de Borgoña.",
+      "artist": "Diebold Schilling el Joven",
+      "date": "Comienzos del siglo XVI",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Battle of Grandson",
+      "alt": "The Battle of Grandson. A miniature from the illustrated Lucerne Chronicle, made after the Burgundian Wars.",
+      "caption": "A miniature from the illustrated Lucerne Chronicle, made after the Burgundian Wars.",
+      "artist": "Diebold Schilling the Younger",
+      "date": "Early 16th century"
+    },
+    "sourceSha256": "761da6da9c3f756123021ff1cf0eff39d6dbc4882d4643e23cefb4a744db91a3"
+  },
+  "kosovo-1389": {
+    "cache": ".cache/research-831/kosovo-1389.jpg",
+    "commonsTitle": "File:Battle of Kosovo, Adam Stefanović, 1870.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Kosovo,_Adam_Stefanovi%C4%87,_1870.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Battle_of_Kosovo%2C_Adam_Stefanovi%C4%87%2C_1870.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Adam Stefanović",
+    "date": "1870",
+    "collection": "Reproducción / Reproduction: Wikimedia Commons",
+    "es": {
+      "title": "La batalla de Kosovo",
+      "alt": "La batalla de Kosovo. Recreación del siglo XIX que sitúa a Lazar caído con su caballo en primer término.",
+      "caption": "Recreación del siglo XIX que sitúa a Lazar caído con su caballo en primer término.",
+      "collection": "Reproducción: Wikimedia Commons",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Battle of Kosovo",
+      "alt": "The Battle of Kosovo. A nineteenth-century reconstruction placing Lazar and his fallen horse in the foreground.",
+      "caption": "A nineteenth-century reconstruction placing Lazar and his fallen horse in the foreground.",
+      "collection": "Reproduction: Wikimedia Commons"
+    },
+    "sourceSha256": "3741d401cc1db3ca677ebf5883b547cf7684f643f24cc4f27f448a8ae2aba7de"
+  },
+  "legnano-1176": {
+    "cache": ".cache/research-831/legnano-1176.jpg",
+    "commonsTitle": "File:The battle of Legnano (1870), by Amos Cassioli.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_battle_of_Legnano_(1870),_by_Amos_Cassioli.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/8/85/The_battle_of_Legnano_%281870%29%2C_by_Amos_Cassioli.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Amos Cassioli",
+    "date": "1870",
+    "collection": "Galleria d’Arte Moderna · Palazzo Pitti",
+    "es": {
+      "title": "La batalla de Legnano",
+      "alt": "La batalla de Legnano. Pintura del siglo XIX que recrea la resistencia en torno al carroccio.",
+      "caption": "Pintura del siglo XIX que recrea la resistencia en torno al carroccio.",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Battle of Legnano",
+      "alt": "The Battle of Legnano. A nineteenth-century painting recreating resistance around the carroccio.",
+      "caption": "A nineteenth-century painting recreating resistance around the carroccio."
+    },
+    "sourceSha256": "3019de8d836c2de91d22af4ffac932768cb9584570a306cab60940b312272cf0"
+  },
+  "san-quintin-1557": {
+    "cache": ".cache/research-831/san-quintin-1557.jpg",
+    "commonsTitle": "File:Battle of Saint-Quentin by Palma il Giovane Royal Palace of Turin.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Saint-Quentin_by_Palma_il_Giovane_Royal_Palace_of_Turin.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Battle_of_Saint-Quentin_by_Palma_il_Giovane_Royal_Palace_of_Turin.jpg/1280px-Battle_of_Saint-Quentin_by_Palma_il_Giovane_Royal_Palace_of_Turin.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Palma il Giovane",
+    "date": "1581–1585",
+    "collection": "Palazzo Reale di Torino",
+    "es": {
+      "title": "La batalla de San Quintín",
+      "alt": "La batalla de San Quintín. Pintura posterior a la victoria de Manuel Filiberto; fotografía de Marie-Lan Taÿ Pamart.",
+      "caption": "Pintura posterior a la victoria de Manuel Filiberto; fotografía de Marie-Lan Taÿ Pamart.",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Battle of Saint-Quentin",
+      "alt": "The Battle of Saint-Quentin. A later painting of Emmanuel Philibert’s victory; photograph by Marie-Lan Taÿ Pamart.",
+      "caption": "A later painting of Emmanuel Philibert’s victory; photograph by Marie-Lan Taÿ Pamart."
+    },
+    "sourceSha256": "b2941acb0e165330eede26d7cacad0ad16c6901b3041f053ae2ca39af1628711"
+  },
+  "pavia-1525": {
+    "cache": ".cache/research-831/pavia-1525.jpg",
+    "commonsTitle": "File:Battle of Pavia.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Pavia.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Battle_of_Pavia.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Diseño / Design: Bernard van Orley; taller / workshop: Dermoyen",
+    "date": "1528–1531",
+    "collection": "Museo e Real Bosco di Capodimonte",
+    "es": {
+      "title": "La batalla de Pavía",
+      "alt": "La batalla de Pavía. Tapiz de la serie sobre la victoria imperial, tejido pocos años después del combate.",
+      "caption": "Tapiz de la serie sobre la victoria imperial, tejido pocos años después del combate.",
+      "artist": "Bernard van Orley (diseño); taller de Dermoyen (tejido)",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Battle of Pavia",
+      "alt": "The Battle of Pavia. A tapestry from the series celebrating the imperial victory, woven a few years after the battle.",
+      "caption": "A tapestry from the series celebrating the imperial victory, woven a few years after the battle.",
+      "artist": "Bernard van Orley (design); Dermoyen workshop (weaving)"
+    },
+    "sourceSha256": "6922da366d99671d4b21e00a97e4559bcd1a75f0a561c1fb36674a64fdb00f13"
+  },
+  "bastilla-1789": {
+    "cache": ".cache/research-831/bastilla-1789.jpg",
+    "commonsTitle": "File:Prise de la Bastille clean.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Prise_de_la_Bastille_clean.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Prise_de_la_Bastille_clean.jpg/1920px-Prise_de_la_Bastille_clean.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Jean-Pierre Houël",
+    "date": "1789",
+    "collection": "Bibliothèque nationale de France",
+    "es": {
+      "title": "La toma de la Bastilla",
+      "alt": "La toma de la Bastilla. Acuarela realizada el año de la toma; en el centro aparece el arresto de Launay.",
+      "caption": "Acuarela realizada el año de la toma; en el centro aparece el arresto de Launay.",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Storming of the Bastille",
+      "alt": "The Storming of the Bastille. A watercolour made in the year of the storming; Launay’s arrest appears at the centre.",
+      "caption": "A watercolour made in the year of the storming; Launay’s arrest appears at the centre."
+    },
+    "sourceSha256": "aaf82c8d8b5702ea4283cb276c4405b0392e02be372f8acff15952a6629e931b"
+  },
+  "trafalgar-1805": {
+    "cache": ".cache/research-831/trafalgar-1805.jpg",
+    "commonsTitle": "File:The Battle of Trafalgar by William Clarkson Stanfield.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Battle_of_Trafalgar_by_William_Clarkson_Stanfield.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/The_Battle_of_Trafalgar_by_William_Clarkson_Stanfield.jpg/1920px-The_Battle_of_Trafalgar_by_William_Clarkson_Stanfield.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Clarkson Frederick Stanfield",
+    "date": "1836",
+    "collection": "Reproducción / Reproduction: Wikimedia Commons",
+    "es": {
+      "title": "La batalla de Trafalgar",
+      "alt": "La batalla de Trafalgar. Recreación del siglo XIX de la batalla naval, pintada tres décadas después.",
+      "caption": "Recreación del siglo XIX de la batalla naval, pintada tres décadas después.",
+      "collection": "Reproducción: Wikimedia Commons",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Battle of Trafalgar",
+      "alt": "The Battle of Trafalgar. A nineteenth-century reconstruction of the naval battle, painted three decades later.",
+      "caption": "A nineteenth-century reconstruction of the naval battle, painted three decades later.",
+      "collection": "Reproduction: Wikimedia Commons"
+    },
+    "sourceSha256": "5f772ff1ffe7a3885ecde1b83b9ef619437ede0abeaf14cf77e2800f596b1b91"
+  },
+  "poltava-1709": {
+    "cache": ".cache/research-831/poltava-1709.jpg",
+    "commonsTitle": "File:Marten's Poltava.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Marten%27s_Poltava.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Marten%27s_Poltava.jpg/1920px-Marten%27s_Poltava.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Pierre-Denis Martin",
+    "date": "1726",
+    "collection": "Catherine Palace · Tsarskoye Selo",
+    "es": {
+      "title": "La batalla de Poltava",
+      "alt": "La batalla de Poltava. Pintura conmemorativa realizada diecisiete años después del combate.",
+      "caption": "Pintura conmemorativa realizada diecisiete años después del combate.",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Battle of Poltava",
+      "alt": "The Battle of Poltava. A commemorative painting made seventeen years after the battle.",
+      "caption": "A commemorative painting made seventeen years after the battle."
+    },
+    "sourceSha256": "a15dce48faa779f9c2bb07f5aea69adc59778820f4280fb63829fcdfa6421d77"
+  },
+  "nicopolis-1396": {
+    "cache": ".cache/research-831/nicopolis-1396.jpg",
+    "commonsTitle": "File:Battle of Nicopol aftermath. The massacre of the Christians as revenge for the Rahova massacre.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Nicopol_aftermath._The_massacre_of_the_Christians_as_revenge_for_the_Rahova_massacre.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Battle_of_Nicopol_aftermath._The_massacre_of_the_Christians_as_revenge_for_the_Rahova_massacre.jpg/960px-Battle_of_Nicopol_aftermath._The_massacre_of_the_Christians_as_revenge_for_the_Rahova_massacre.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Maestro del Libro de Horas de Dresde / Master of the Dresden Prayer Book",
+    "date": "c. 1470",
+    "collection": "Chroniques de Froissart",
+    "es": {
+      "title": "Los prisioneros después de Nicópolis",
+      "alt": "Los prisioneros después de Nicópolis. Miniatura del siglo XV que representa la ejecución de cautivos después de la derrota cruzada.",
+      "caption": "Miniatura del siglo XV que representa la ejecución de cautivos después de la derrota cruzada.",
+      "artist": "Maestro del Libro de Horas de Dresde",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Prisoners after Nicopolis",
+      "alt": "The Prisoners after Nicopolis. A fifteenth-century miniature depicting the execution of captives after the crusaders’ defeat.",
+      "caption": "A fifteenth-century miniature depicting the execution of captives after the crusaders’ defeat.",
+      "artist": "Master of the Dresden Prayer Book"
+    },
+    "sourceSha256": "c32c3a2497286bb2836ca1783fcedc07ce961989d3d82687bc8ed4e740ee4538"
+  },
+  "montana-blanca-1620": {
+    "cache": ".cache/research-831/montana-blanca-1620.jpg",
+    "commonsTitle": "File:The Battle of White Mountain (by Peter Snayers).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Battle_of_White_Mountain_(by_Peter_Snayers).jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/The_Battle_of_White_Mountain_%28by_Peter_Snayers%29.jpg/1920px-The_Battle_of_White_Mountain_%28by_Peter_Snayers%29.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Pieter Snayers",
+    "date": "Década de 1630 / 1630s",
+    "collection": "Reproducción / Reproduction: Wikimedia Commons",
+    "es": {
+      "title": "La batalla de la Montaña Blanca",
+      "alt": "La batalla de la Montaña Blanca. Vista panorámica pintada después de la batalla; representa el despliegue de los ejércitos.",
+      "caption": "Vista panorámica pintada después de la batalla; representa el despliegue de los ejércitos.",
+      "date": "Década de 1630",
+      "collection": "Reproducción: Wikimedia Commons",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Battle of White Mountain",
+      "alt": "The Battle of White Mountain. A panoramic view painted after the battle, showing the deployment of the armies.",
+      "caption": "A panoramic view painted after the battle, showing the deployment of the armies.",
+      "date": "1630s",
+      "collection": "Reproduction: Wikimedia Commons"
+    },
+    "sourceSha256": "4d56575e1432ea81ae4d72e97b066f65b76d05282eebc153fdeb2041e73d10f5"
+  },
+  "lepanto-1571": {
+    "cache": ".cache/research-831/lepanto-1571.jpg",
+    "commonsTitle": "File:Battle of Lepanto 1571.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Lepanto_1571.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Battle_of_Lepanto_1571.jpg/1920px-Battle_of_Lepanto_1571.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Pintor no identificado / Unidentified painter",
+    "date": "Finales del siglo XVI / Late 16th century",
+    "collection": "National Maritime Museum · BHC0261",
+    "es": {
+      "title": "La batalla de Lepanto",
+      "alt": "La batalla de Lepanto. Interpretación imaginativa cercana a la época, basada en una estampa de Martin Rota de 1572.",
+      "caption": "Interpretación imaginativa cercana a la época, basada en una estampa de Martin Rota de 1572.",
+      "artist": "Pintor no identificado",
+      "date": "Finales del siglo XVI",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Battle of Lepanto",
+      "alt": "The Battle of Lepanto. A near-contemporary imaginative interpretation based on a 1572 print by Martin Rota.",
+      "caption": "A near-contemporary imaginative interpretation based on a 1572 print by Martin Rota.",
+      "artist": "Unidentified painter",
+      "date": "Late 16th century"
+    },
+    "sourceSha256": "2b5a4d98832904af9b8260e81f4157b0733f02d3ba30f8fe400b7c2d8e359f88"
+  },
+  "navas-de-tolosa-1212": {
+    "cache": ".cache/research-831/navas-de-tolosa-1212.jpg",
+    "commonsTitle": "File:Batalla de las Navas de Tolosa, por Francisco van Halen.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Batalla_de_las_Navas_de_Tolosa,_por_Francisco_van_Halen.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/1/10/Batalla_de_las_Navas_de_Tolosa%2C_por_Francisco_van_Halen.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Francisco de Paula Van Halen",
+    "date": "1864",
+    "collection": "Museo del Prado · Palacio del Senado",
+    "es": {
+      "title": "Las Navas de Tolosa",
+      "alt": "Las Navas de Tolosa. Recreación histórica del siglo XIX, pintada más de seis siglos después de la batalla.",
+      "caption": "Recreación histórica del siglo XIX, pintada más de seis siglos después de la batalla.",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "Las Navas de Tolosa",
+      "alt": "Las Navas de Tolosa. A nineteenth-century historical reconstruction, painted more than six centuries after the battle.",
+      "caption": "A nineteenth-century historical reconstruction, painted more than six centuries after the battle."
+    },
+    "sourceSha256": "81efc4af0dbe3f18e7533af287009a31031b71e7f514b32097baf0fc84748968"
+  },
+  "poitiers-1356": {
+    "cache": ".cache/research-831/poitiers-1356.jpg",
+    "commonsTitle": "File:Battle-poitiers(1356).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Battle-poitiers(1356).jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Battle-poitiers%281356%29.jpg/960px-Battle-poitiers%281356%29.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Loyset Liédet",
+    "date": "c. 1470–1480",
+    "collection": "Chroniques de Froissart · manuscritos de Gruuthuse",
+    "es": {
+      "title": "La batalla de Poitiers",
+      "alt": "La batalla de Poitiers. Miniatura del siglo XV, realizada más de un siglo después de la batalla.",
+      "caption": "Miniatura del siglo XV, realizada más de un siglo después de la batalla.",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Battle of Poitiers",
+      "alt": "The Battle of Poitiers. A fifteenth-century miniature, made more than a century after the battle.",
+      "caption": "A fifteenth-century miniature, made more than a century after the battle.",
+      "collection": "Froissart’s Chronicles · Gruuthuse manuscripts"
+    },
+    "sourceSha256": "506b7a31732a9e203e35a21127c707e1ef3f1c7a93e9174bad661ee392102106"
+  },
+  "morat-1476": {
+    "cache": ".cache/research-831/morat-1476.jpg",
+    "commonsTitle": "File:Schilling murten.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Schilling_murten.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Schilling_murten.jpg/1920px-Schilling_murten.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Diebold Schilling el Viejo / Diebold Schilling the Elder",
+    "date": "1480–1484",
+    "collection": "Zentralbibliothek Zürich · MS A 5, p. 654",
+    "es": {
+      "title": "La batalla de Morat",
+      "alt": "La batalla de Morat. Miniatura de la crónica ilustrada de Schilling, cercana a la época de la batalla.",
+      "caption": "Miniatura de la crónica ilustrada de Schilling, cercana a la época de la batalla.",
+      "artist": "Diebold Schilling el Viejo",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Battle of Murten",
+      "alt": "The Battle of Murten. A miniature from Schilling’s illustrated chronicle, made close to the time of the battle.",
+      "caption": "A miniature from Schilling’s illustrated chronicle, made close to the time of the battle.",
+      "artist": "Diebold Schilling the Elder"
+    },
+    "sourceSha256": "07b921d4e0ef323a2b6797ae528ca8bbfa6a45c11bba77027edff753c19e4b9f"
+  },
+  "courtrai-1302": {
+    "cache": ".cache/research-831/courtrai-1302.jpg",
+    "commonsTitle": "File:Nicaise de Keyser02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nicaise_de_Keyser02.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Nicaise_de_Keyser02.jpg/960px-Nicaise_de_Keyser02.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Nicaise de Keyser",
+    "date": "1836",
+    "collection": "Reproducción / Reproduction: Wikimedia Commons",
+    "es": {
+      "title": "La batalla de las Espuelas de Oro",
+      "alt": "La batalla de las Espuelas de Oro. Recreación romántica del siglo XIX de la victoria flamenca.",
+      "caption": "Recreación romántica del siglo XIX de la victoria flamenca.",
+      "collection": "Reproducción: Wikimedia Commons",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Battle of the Golden Spurs",
+      "alt": "The Battle of the Golden Spurs. A nineteenth-century Romantic reconstruction of the Flemish victory.",
+      "caption": "A nineteenth-century Romantic reconstruction of the Flemish victory.",
+      "collection": "Reproduction: Wikimedia Commons"
+    },
+    "sourceSha256": "0fb2b4878b8217ae834cb4935613547175e29e186f71a3d07e18c7924fd61fbf"
+  },
+  "bouvines-1214": {
+    "cache": ".cache/research-831/bouvines-1214.jpg",
+    "commonsTitle": "File:Bataille de Bouvines gagnee par Philippe Auguste.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bataille_de_Bouvines_gagnee_par_Philippe_Auguste.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Bataille_de_Bouvines_gagnee_par_Philippe_Auguste.jpg/1920px-Bataille_de_Bouvines_gagnee_par_Philippe_Auguste.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Horace Vernet",
+    "date": "1827",
+    "collection": "Château de Versailles",
+    "es": {
+      "title": "La batalla de Bouvines",
+      "alt": "La batalla de Bouvines. Pintura de historia del siglo XIX sobre la victoria de Felipe II.",
+      "caption": "Pintura de historia del siglo XIX sobre la victoria de Felipe II.",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Battle of Bouvines",
+      "alt": "The Battle of Bouvines. A nineteenth-century history painting of Philip II’s victory.",
+      "caption": "A nineteenth-century history painting of Philip II’s victory."
+    },
+    "sourceSha256": "289d007fbf2868a91003f7af6b2008067d6c3598d0e1924d3e3f167b74415612"
+  },
+  "grunwald-1410": {
+    "cache": ".cache/research-831/grunwald-1410.jpg",
+    "commonsTitle": "File:Jan Matejko, Bitwa pod Grunwaldem.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jan_Matejko,_Bitwa_pod_Grunwaldem.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Jan_Matejko%2C_Bitwa_pod_Grunwaldem.jpg/1920px-Jan_Matejko%2C_Bitwa_pod_Grunwaldem.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Jan Matejko",
+    "date": "1878",
+    "collection": "Muzeum Narodowe w Warszawie",
+    "es": {
+      "title": "La batalla de Grunwald",
+      "alt": "La batalla de Grunwald. Recreación monumental del siglo XIX, con personajes reunidos en una composición simbólica.",
+      "caption": "Recreación monumental del siglo XIX, con personajes reunidos en una composición simbólica.",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Battle of Grunwald",
+      "alt": "The Battle of Grunwald. A monumental nineteenth-century reconstruction, bringing figures together in a symbolic composition.",
+      "caption": "A monumental nineteenth-century reconstruction, bringing figures together in a symbolic composition."
+    },
+    "sourceSha256": "cefa6d3ae4630975c64ce32e5a61c11f4911bbb765532f3539175c5d9c8c6543"
+  },
+  "austerlitz-1805": {
+    "cache": ".cache/research-831/austerlitz-1805.jpg",
+    "commonsTitle": "File:Austerlitz-baron-Pascal.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:La_bataille_d%27Austerlitz._2_decembre_1805_(Fran%C3%A7ois_G%C3%A9rard).jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/La_bataille_d%27Austerlitz._2_decembre_1805_%28Fran%C3%A7ois_G%C3%A9rard%29.jpg/1920px-La_bataille_d%27Austerlitz._2_decembre_1805_%28Fran%C3%A7ois_G%C3%A9rard%29.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "François Gérard",
+    "date": "1810",
+    "collection": "Château de Versailles",
+    "es": {
+      "title": "La batalla de Austerlitz",
+      "alt": "La batalla de Austerlitz. Pintura conmemorativa del Imperio napoleónico, realizada cinco años después.",
+      "caption": "Pintura conmemorativa del Imperio napoleónico, realizada cinco años después.",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Battle of Austerlitz",
+      "alt": "The Battle of Austerlitz. A commemorative painting of the Napoleonic Empire, made five years later.",
+      "caption": "A commemorative painting of the Napoleonic Empire, made five years later."
+    },
+    "sourceSha256": "f37bf2208fd34a4d328259cc0d232e3f4de3bbdf34280647dfac1a6644d84d6b"
+  },
+  "waterloo-1815": {
+    "cache": ".cache/research-831/waterloo-1815.jpg",
+    "commonsTitle": "File:Battle of Waterloo 1815.PNG",
+    "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Waterloo_1815.PNG",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Battle_of_Waterloo_1815.PNG/960px-Battle_of_Waterloo_1815.PNG",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "William Sadler",
+    "date": "Siglo XIX / 19th century",
+    "collection": "Reproducción / Reproduction: Wikimedia Commons",
+    "es": {
+      "title": "La batalla de Waterloo",
+      "alt": "La batalla de Waterloo. Panorama pictórico de la batalla, realizado en el siglo XIX.",
+      "caption": "Panorama pictórico de la batalla, realizado en el siglo XIX.",
+      "date": "Siglo XIX",
+      "collection": "Reproducción: Wikimedia Commons",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Battle of Waterloo",
+      "alt": "The Battle of Waterloo. A nineteenth-century painted panorama of the battle.",
+      "caption": "A nineteenth-century painted panorama of the battle.",
+      "date": "19th century",
+      "collection": "Reproduction: Wikimedia Commons"
+    },
+    "sourceSha256": "629ea7cfeb4b25a72ccc13ee927e0a2874554afa04d3a01c628844fe0073edb8"
+  },
+  "worms-1521": {
+    "cache": ".cache/research-831/worms-1521.jpg",
+    "commonsTitle": "File:Luther at the Diet of Worms.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Luther_at_the_Diet_of_Worms.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/4/43/Luther_at_the_Diet_of_Worms.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Anton von Werner",
+    "date": "1877",
+    "collection": "Staatsgalerie Stuttgart",
+    "es": {
+      "title": "Lutero ante la Dieta de Worms",
+      "alt": "Lutero ante la Dieta de Worms. Pintura histórica realizada más de tres siglos después de las audiencias.",
+      "caption": "Pintura histórica realizada más de tres siglos después de las audiencias.",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "Luther at the Diet of Worms",
+      "alt": "Luther at the Diet of Worms. A history painting made more than three centuries after the hearings.",
+      "caption": "A history painting made more than three centuries after the hearings."
+    },
+    "sourceSha256": "481a1305b1d07e14c21b15f2b36cfc6758b0329b3d88eec451f7d712ed04bba2"
+  },
+  "mohacs-1526": {
+    "cache": ".cache/research-831/mohacs-1526.jpg",
+    "commonsTitle": "File:Than Mór Mohácsi csata.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Than_M%C3%B3r_Moh%C3%A1csi_csata.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Than_M%C3%B3r_Moh%C3%A1csi_csata.jpg/1920px-Than_M%C3%B3r_Moh%C3%A1csi_csata.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Mór Than",
+    "date": "1856",
+    "collection": "Reproducción / Reproduction: Wikimedia Commons",
+    "es": {
+      "title": "La batalla de Mohács",
+      "alt": "La batalla de Mohács. Pintura del siglo XIX sobre la derrota húngara de 1526.",
+      "caption": "Pintura del siglo XIX sobre la derrota húngara de 1526.",
+      "collection": "Reproducción: Wikimedia Commons",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Battle of Mohács",
+      "alt": "The Battle of Mohács. A nineteenth-century painting of the Hungarian defeat in 1526.",
+      "caption": "A nineteenth-century painting of the Hungarian defeat in 1526.",
+      "collection": "Reproduction: Wikimedia Commons"
+    },
+    "sourceSha256": "2869ecd049416a4650f56be1acfc4b1ae85762d0b032c67f32a9d8dfa036d9b5"
+  },
+  "crecy-1346": {
+    "cache": "public/obras/crecy.webp",
+    "commonsTitle": "File:The Black Prince at Crécy.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Black_Prince_at_Cr%C3%A9cy.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/The_Black_Prince_at_Cr%C3%A9cy.jpg/1920px-The_Black_Prince_at_Cr%C3%A9cy.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Julian Russell Story",
+    "date": "1888",
+    "collection": "Telfair Museums",
+    "es": {
+      "title": "El Príncipe Negro en Crécy",
+      "alt": "El Príncipe Negro en Crécy. Recreación de 1888: el Príncipe Negro aparece junto al cuerpo de Juan de Bohemia.",
+      "caption": "Recreación de 1888: el Príncipe Negro aparece junto al cuerpo de Juan de Bohemia.",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Black Prince at Crécy",
+      "alt": "The Black Prince at Crécy. An 1888 reconstruction: the Black Prince stands beside the body of John of Bohemia.",
+      "caption": "An 1888 reconstruction: the Black Prince stands beside the body of John of Bohemia."
+    },
+    "sourceSha256": "b49508c79be76c9564bb83d477b8a34a37b3a5a09bed2f9df4dc76121fc45d7d"
+  },
+  "nancy-1477": {
+    "cache": "public/obras/nancy.webp",
+    "commonsTitle": "File:The-Finding-of-the-body-of-Charles-the-Bold-after-the-Battle-of-Nancy-1865-Found-in-the-collection.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The-Finding-of-the-body-of-Charles-the-Bold-after-the-Battle-of-Nancy-1865-Found-in-the-collection.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/7/79/The-Finding-of-the-body-of-Charles-the-Bold-after-the-Battle-of-Nancy-1865-Found-in-the-collection.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Auguste Feyen-Perrin",
+    "date": "1865",
+    "collection": "Musée des Beaux-Arts de Nancy",
+    "es": {
+      "title": "El hallazgo del cuerpo de Carlos el Temerario",
+      "alt": "El hallazgo del cuerpo de Carlos el Temerario. Recreación de 1865 sobre el hallazgo del duque muerto, casi cuatro siglos después.",
+      "caption": "Recreación de 1865 sobre el hallazgo del duque muerto, casi cuatro siglos después.",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Finding of Charles the Bold’s Body",
+      "alt": "The Finding of Charles the Bold’s Body. An 1865 reconstruction of the discovery of the dead duke, almost four centuries later.",
+      "caption": "An 1865 reconstruction of the discovery of the dead duke, almost four centuries later."
+    },
+    "sourceSha256": "0dc29e5102a7ad89b06bdc9f4ee0525be19d1a6d448c4d6c783f3982fbfa7de2"
+  },
+  "benevento-1266": {
+    "cache": ".cache/research-831/benevento-1266.jpg",
+    "commonsTitle": "File:Villani Benevento.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Villani_Benevento.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Villani_Benevento.jpg/500px-Villani_Benevento.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Miniaturista anónimo / Anonymous illuminator",
+    "date": "Siglo XIV / 14th century",
+    "collection": "Crónica de Giovanni Villani · World of Dante",
+    "es": {
+      "title": "La batalla de Benevento",
+      "alt": "La batalla de Benevento. Miniatura de una copia de la crónica de Villani, posterior al combate.",
+      "caption": "Miniatura de una copia de la crónica de Villani, posterior al combate.",
+      "artist": "Miniaturista anónimo",
+      "date": "Siglo XIV",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Battle of Benevento",
+      "alt": "The Battle of Benevento. A miniature from a copy of Villani’s chronicle, made after the battle.",
+      "caption": "A miniature from a copy of Villani’s chronicle, made after the battle.",
+      "artist": "Anonymous illuminator",
+      "date": "14th century",
+      "collection": "Giovanni Villani’s Chronicle · World of Dante"
+    },
+    "sourceSha256": "921c9985b52acdd71ff4e3650631d59f6c8e14f7f8b5b1f1f0811cc81ef267ff"
+  },
+  "tagliacozzo-1268": {
+    "cache": ".cache/research-831/tagliacozzo-1268.jpg",
+    "commonsTitle": "File:Bataille de Tagliacozzo.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bataille_de_Tagliacozzo.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Bataille_de_Tagliacozzo.jpg/960px-Bataille_de_Tagliacozzo.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Anónimo / Anonymous",
+    "date": "Finales del siglo XIV / Late 14th century",
+    "collection": "Bibliothèque municipale de Lyon · MS 0880, f. 318",
+    "es": {
+      "title": "La batalla de Tagliacozzo",
+      "alt": "La batalla de Tagliacozzo. Miniatura de las Grandes crónicas de Francia, realizada más de un siglo después.",
+      "caption": "Miniatura de las Grandes crónicas de Francia, realizada más de un siglo después.",
+      "artist": "Anónimo",
+      "date": "Finales del siglo XIV",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Battle of Tagliacozzo",
+      "alt": "The Battle of Tagliacozzo. A miniature in the Grandes chroniques de France, made more than a century later.",
+      "caption": "A miniature in the Grandes chroniques de France, made more than a century later.",
+      "artist": "Anonymous",
+      "date": "Late 14th century"
+    },
+    "sourceSha256": "5ae4a0a8d7376814b9e04b1cbde049a7dcd83f40554549f6617de7da4b5a5d9a"
+  },
+  "bosworth-1485": {
+    "cache": ".cache/research-831/bosworth-1485.jpg",
+    "commonsTitle": "File:Battle of Bosworth by Philip James de Loutherbourg.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Bosworth_by_Philip_James_de_Loutherbourg.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Battle_of_Bosworth_by_Philip_James_de_Loutherbourg.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Según / After Philip James de Loutherbourg",
+    "date": "Pintura de 1804; grabado c. 1857 / Painting 1804; engraving c. 1857",
+    "collection": "England’s Battles by Sea and Land",
+    "es": {
+      "title": "La batalla de Bosworth",
+      "alt": "La batalla de Bosworth. Grabado del siglo XIX basado en una pintura histórica de Loutherbourg.",
+      "caption": "Grabado del siglo XIX basado en una pintura histórica de Loutherbourg.",
+      "artist": "Según Philip James de Loutherbourg",
+      "date": "Pintura de 1804; grabado c. 1857",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "The Battle of Bosworth",
+      "alt": "The Battle of Bosworth. A nineteenth-century engraving after Loutherbourg’s history painting.",
+      "caption": "A nineteenth-century engraving after Loutherbourg’s history painting.",
+      "artist": "After Philip James de Loutherbourg",
+      "date": "Painting 1804; engraving c. 1857"
+    },
+    "sourceSha256": "c27014f8269593eb959f49b069bd02a110a3369fa40bb758dcbbc475802fc550"
+  },
+  "augsburgo-1555": {
+    "cache": ".cache/research-831/augsburgo-1555.jpg",
+    "commonsTitle": "File:Druck Augsburger Reichsfrieden.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Druck_Augsburger_Reichsfrieden.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Druck_Augsburger_Reichsfrieden.jpg/960px-Druck_Augsburger_Reichsfrieden.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Impresor / Printer: Franz Behem",
+    "date": "1555",
+    "collection": "Edición de Maguncia / Mainz edition",
+    "es": {
+      "title": "Portada de la Paz de Augsburgo",
+      "alt": "Portada de la Paz de Augsburgo. Impreso contemporáneo del acuerdo religioso y del cierre de la Dieta.",
+      "caption": "Impreso contemporáneo del acuerdo religioso y del cierre de la Dieta.",
+      "artist": "Impresor: Franz Behem",
+      "collection": "Edición de Maguncia",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "Title Page of the Peace of Augsburg",
+      "alt": "Title Page of the Peace of Augsburg. A contemporary printed edition of the religious settlement and imperial recess.",
+      "caption": "A contemporary printed edition of the religious settlement and imperial recess.",
+      "artist": "Printer: Franz Behem",
+      "collection": "Mainz edition"
+    },
+    "sourceSha256": "dbb97d5e24c816e9a2dd5e0c57728190919056699fdb281f1c738b52d0a72bca"
+  },
+  "utrecht-1713": {
+    "cache": ".cache/research-831/utrecht-1713.jpg",
+    "commonsTitle": "File:Afkondiging van de Vrede van Utrecht, 1713 Vredehandel tusschen den Koning van Vrankryk, en de Algemeene Staten, op den 11 van Grasmaent 1713 getekent (titel op object), RP-P-OB-83.360.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Afkondiging_van_de_Vrede_van_Utrecht,_1713_Vredehandel_tusschen_den_Koning_van_Vrankryk,_en_de_Algemeene_Staten,_op_den_11_van_Grasmaent_1713_getekent_(titel_op_object),_RP-P-OB-83.360.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Afkondiging_van_de_Vrede_van_Utrecht%2C_1713_Vredehandel_tusschen_den_Koning_van_Vrankryk%2C_en_de_Algemeene_Staten%2C_op_den_11_van_Grasmaent_1713_getekent_%28titel_op_object%29%2C_RP-P-OB-83.360.jpg/1280px-thumbnail.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "artist": "Pieter Schenk I",
+    "date": "1713",
+    "collection": "Rijksmuseum · RP-P-OB-83.360",
+    "es": {
+      "title": "Proclamación de la paz de Utrecht",
+      "alt": "Proclamación de la paz de Utrecht. Estampa de la proclamación en La Haya el 22 de mayo; se refiere al tratado franco-neerlandés de abril.",
+      "caption": "Estampa de la proclamación en La Haya el 22 de mayo; se refiere al tratado franco-neerlandés de abril.",
+      "license": "CC0"
+    },
+    "en": {
+      "title": "Proclamation of the Peace of Utrecht",
+      "alt": "Proclamation of the Peace of Utrecht. A print of the proclamation at The Hague on 22 May, referring to the Franco-Dutch treaty signed in April.",
+      "caption": "A print of the proclamation at The Hague on 22 May, referring to the Franco-Dutch treaty signed in April."
+    },
+    "sourceSha256": "0093947053e69325386dc8fbcd882f706d37a91647448bf577622f08eeea1e98"
+  }
+}
