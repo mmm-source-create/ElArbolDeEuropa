@@ -1,6 +1,7 @@
 import {useCallback, useEffect, useMemo, useRef, useState} from 'react';
-import {FlaskConical, Play, Pause, ExternalLink} from 'lucide-react';
+import {FlaskConical, Play, Pause, ExternalLink, ChevronUp, ChevronDown} from 'lucide-react';
 import {parseEmbedMessage, embedCommand, chapterIndexForDate} from './movingPolygonsBridge.js';
+import {chapterWindow, chapterIndexForKey, chapterEventPage} from './movingPolygonsNavigation.js';
 import {MP_MAP, MP_ERAS, MP_CHAPTERS, MP_PEOPLE, embedUrl, fullMapUrl} from './movingPolygonsLab.js';
 
 export const LAB_PATHS = {es: '/es/laboratorio/mapas-animados', en: '/en/lab/animated-maps'};
@@ -14,7 +15,8 @@ export const LAB_TEXT = {
   chapters: n => `${n} capítulos`, mapBy: 'Mapa de', data: 'Datos de personas:', site: 'El Árbol de Europa',
   full: 'Abrir el mapa completo', unload: 'Volver a la vista previa',
   timeline: 'Capítulos del mapa',
-  play: 'Reproducir', pause: 'Pausa',
+  play: 'Reproducir', pause: 'Pausa', previous: 'Capítulo anterior', next: 'Capítulo siguiente',
+  progress: (n, total) => `Capítulo ${n} de ${total}`,
   linkOff: 'Conectando con el mapa…',
   people: 'En el árbol', noPeople: 'Sin personas enlazadas.', selected: 'Capítulo seleccionado',
   testing: 'Qué se prueba aquí',
@@ -37,7 +39,8 @@ export const LAB_TEXT = {
   chapters: n => `${n} chapters`, mapBy: 'Map by', data: 'People data:', site: 'The Tree of Europe',
   full: 'Open the full map', unload: 'Back to the preview',
   timeline: 'Map chapters',
-  play: 'Play', pause: 'Pause',
+  play: 'Play', pause: 'Pause', previous: 'Previous chapter', next: 'Next chapter',
+  progress: (n, total) => `Chapter ${n} of ${total}`,
   linkOff: 'Connecting to the map…',
   people: 'In the tree', noPeople: 'No linked people.', selected: 'Selected chapter',
   testing: 'What this page tests',
@@ -71,6 +74,49 @@ function PersonChip({id, locale, t}) {
  </a>;
 }
 
+export function ChapterSelector({selected, choose, lang}) {
+ const t = LAB_TEXT[lang];
+ const selector = useRef(null);
+ const visible = useMemo(() => chapterWindow(MP_CHAPTERS, selected), [selected]);
+ const onKeyDown = event => {
+  if (event.altKey || event.ctrlKey || event.metaKey) return;
+  const index = chapterIndexForKey(event.key, selected, MP_CHAPTERS.length);
+  if (index === null) return;
+  event.preventDefault();
+  choose(index);
+ };
+ return <div className="mp-chapter-selector">
+  <div className="mp-selector-controls">
+   <button type="button" disabled={selected === 0} onClick={() => choose(selected - 1)} aria-label={t.previous} title={t.previous}><ChevronUp size={20} aria-hidden="true"/></button>
+   <span aria-label={t.progress(selected + 1, MP_CHAPTERS.length)}>{selected + 1} / {MP_CHAPTERS.length}</span>
+   <button type="button" disabled={selected === MP_CHAPTERS.length - 1} onClick={() => choose(selected + 1)} aria-label={t.next} title={t.next}><ChevronDown size={20} aria-hidden="true"/></button>
+  </div>
+  <div ref={selector} className="mp-chapter-window" role="listbox" tabIndex={0} aria-label={t.timeline} aria-activedescendant={`mp-chapter-${selected}`} onKeyDown={onKeyDown}>
+   {MP_ERAS.map(era => {
+    const chapters = visible.filter(c => yearOf(c) >= era.from && yearOf(c) <= era.to);
+    if (!chapters.length) return null;
+    return <div key={era.from} className="mp-chapter-group" role="group" aria-label={era[lang]}>
+     <h3 aria-hidden="true">{era[lang]} <small>{era.from}–{era.to}</small></h3>
+     {chapters.map(c => <div key={c.i} id={`mp-chapter-${c.i}`} role="option" aria-selected={c.i === selected} aria-posinset={c.i + 1} aria-setsize={MP_CHAPTERS.length} className={`mp-chapter${c.i === selected ? ' is-selected' : ''}`} onClick={() => {choose(c.i); selector.current?.focus({preventScroll: true});}}>
+      <time dateTime={c.date}>{formatChapterDate(c.date, lang)}</time><span>{c[lang]}</span>
+     </div>)}
+    </div>;
+   })}
+  </div>
+ </div>;
+}
+
+export function ChapterDetail({chapter, lang, eventPage = null}) {
+ const t = LAB_TEXT[lang];
+ return <aside className="mp-detail" aria-live="polite">
+  <span>{t.selected}</span>
+  <time dateTime={chapter.date}>{formatChapterDate(chapter.date, lang)}</time>
+  <h3>{eventPage ? <a href={eventPage.path}>{chapter[lang]}</a> : chapter[lang]}</h3>
+  <h4>{t.people}</h4>
+  {chapter.people.length ? <div className="mp-people">{chapter.people.map(id => <PersonChip key={id} id={id} locale={lang} t={t}/>)}</div> : <p>{t.noPeople}</p>}
+ </aside>;
+}
+
 export default function MovingPolygonsLabBody({locale = 'es'}) {
  const t = LAB_TEXT[locale === 'en' ? 'en' : 'es'];
  const lang = locale === 'en' ? 'en' : 'es';
@@ -78,6 +124,16 @@ export default function MovingPolygonsLabBody({locale = 'es'}) {
  const [selected, setSelected] = useState(0);
  const [startDate, setStartDate] = useState(null);
  const [link, setLink] = useState({ready: false, playing: false});
+ const [eventPages, setEventPages] = useState([]);
+ useEffect(() => {
+  const controller = new AbortController();
+  setEventPages([]);
+  fetch(`/catalogos/${lang === 'en' ? 'events-en' : 'eventos'}.json`, {signal: controller.signal})
+   .then(response => response.ok ? response.json() : null)
+   .then(data => {if (!controller.signal.aborted) setEventPages(Array.isArray(data?.items) ? data.items : []);})
+   .catch(() => {});
+  return () => controller.abort();
+ }, [lang]);
  const frame = useRef(null);
  const send = useCallback((type, date) => {
   frame.current?.contentWindow?.postMessage(embedCommand(type, date), '*');
@@ -105,8 +161,9 @@ export default function MovingPolygonsLabBody({locale = 'es'}) {
  const load = () => { setStartDate(selected > 0 ? MP_CHAPTERS[selected].date : null); setLoaded(true); };
  const [from, to] = MP_MAP.period;
  const span = to - from;
- const eras = useMemo(() => MP_ERAS.map(era => ({...era, chapters: MP_CHAPTERS.map((c, i) => ({...c, i})).filter(c => yearOf(c) >= era.from && yearOf(c) <= era.to)})), []);
+ const eras = MP_ERAS;
  const current = MP_CHAPTERS[selected];
+ const currentEvent = useMemo(() => chapterEventPage(current, lang, eventPages), [current, lang, eventPages]);
  const mapTitle = MP_MAP.title[lang];
 
  return <>
@@ -142,21 +199,8 @@ export default function MovingPolygonsLabBody({locale = 'es'}) {
     {MP_CHAPTERS.map((c, i) => <button key={i} type="button" className={`mp-tick${i === selected ? ' is-selected' : ''}`} style={{left: `${((yearOf(c) - from) / span) * 100}%`}} onClick={() => choose(i)} aria-label={`${formatChapterDate(c.date, lang)} · ${c[lang]}`} aria-pressed={i === selected}/>)}
    </div>
    <div className="mp-timeline-body">
-    <ol className="mp-eras">
-     {eras.map(era => <li key={era.from}><h3>{era[lang]} <small>{era.from}–{Math.min(era.to, to)}</small></h3>
-      <ol className="mp-chapters">
-       {era.chapters.map(c => <li key={c.i}><button type="button" className={c.i === selected ? 'is-selected' : ''} aria-pressed={c.i === selected} onClick={() => choose(c.i)}>
-        <time dateTime={c.date}>{formatChapterDate(c.date, lang)}</time><span>{c[lang]}</span>
-       </button></li>)}
-      </ol></li>)}
-    </ol>
-    <aside className="mp-detail" aria-live="polite">
-     <span>{t.selected}</span>
-     <time dateTime={current.date}>{formatChapterDate(current.date, lang)}</time>
-     <h3>{current[lang]}</h3>
-     <h4>{t.people}</h4>
-     {current.people.length ? <div className="mp-people">{current.people.map(id => <PersonChip key={id} id={id} locale={lang} t={t}/>)}</div> : <p>{t.noPeople}</p>}
-    </aside>
+    <ChapterSelector selected={selected} choose={choose} lang={lang}/>
+    <ChapterDetail chapter={current} lang={lang} eventPage={currentEvent}/>
    </div>
   </section>
 

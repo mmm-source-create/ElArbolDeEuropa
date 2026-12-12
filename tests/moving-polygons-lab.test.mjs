@@ -6,7 +6,9 @@ import {createElement} from 'react';
 import {resolverRuta} from '../src/app/routing.js';
 import {CONTENT_SECURITY_POLICY} from '../scripts/lib/security-policy.mjs';
 import {MP_CHAPTERS, MP_PEOPLE, MP_ERAS, MP_MAP, embedUrl, fullMapUrl} from '../src/features/labs/movingPolygonsLab.js';
-import MovingPolygonsLabBody, {formatChapterDate} from '../src/features/labs/MovingPolygonsLabBody.jsx';
+import MovingPolygonsLabBody, {formatChapterDate, ChapterSelector, ChapterDetail} from '../src/features/labs/MovingPolygonsLabBody.jsx';
+
+import {chapterWindow, chapterIndexForKey, chapterEventPage} from '../src/features/labs/movingPolygonsNavigation.js';
 
 const catalogue = name => { const j = JSON.parse(fs.readFileSync(`public/catalogos/${name}.json`, 'utf8')); return j.items || j; };
 
@@ -79,4 +81,56 @@ test('el puente solo acepta mensajes de Moving Polygons y construye órdenes vá
  assert.equal(chapterIndexForDate(MP_CHAPTERS, '1524-06-01'), MP_CHAPTERS.findIndex(c => c.date === '1524'));
  assert.equal(chapterIndexForDate(MP_CHAPTERS, '1300-01-01'), -1);
  assert.equal(embedUrl(MP_MAP, {autoplay: false, date: '1585-08-17'}), 'https://www.movingpolygons.com/embed/chrisjager/burgundian-state-revolt-republic?autoload=true&autoplay=0&date=1585-08-17');
+});
+
+
+test('el selector mantiene cinco vecinos y centra el capítulo salvo en los extremos', () => {
+ for (const selected of [0, 1, 2]) assert.deepEqual(chapterWindow(MP_CHAPTERS, selected).map(c => c.i), [0, 1, 2, 3, 4]);
+ assert.deepEqual(chapterWindow(MP_CHAPTERS, 19).map(c => c.i + 1), [18, 19, 20, 21, 22]);
+ assert.deepEqual(chapterWindow(MP_CHAPTERS, 48).map(c => c.i), [44, 45, 46, 47, 48]);
+ for (let selected = 0; selected < MP_CHAPTERS.length; selected++) {
+  const visible = chapterWindow(MP_CHAPTERS, selected);
+  assert.equal(visible.length, 5);
+  assert(visible.some(c => c.i === selected));
+ }
+ assert.deepEqual(chapterWindow([], 0), []);
+ for (const lang of ['es', 'en']) {
+  const html = renderToStaticMarkup(createElement(ChapterSelector, {selected: 19, choose: () => {}, lang}));
+  assert.equal((html.match(/role="option"/g) || []).length, 5);
+  for (const position of [18, 19, 20, 21, 22]) assert(html.includes(`aria-posinset="${position}"`));
+  assert.match(html, /aria-activedescendant="mp-chapter-19"/);
+  assert.match(html, /id="mp-chapter-19" role="option" aria-selected="true"/);
+ }
+});
+
+test('el selector admite flechas y principio/final sin salir de la cronología', () => {
+ assert.equal(chapterIndexForKey('ArrowUp', 0, 49), 0);
+ assert.equal(chapterIndexForKey('ArrowDown', 48, 49), 48);
+ assert.equal(chapterIndexForKey('ArrowDown', 19, 49), 20);
+ assert.equal(chapterIndexForKey('ArrowUp', 19, 49), 18);
+ assert.equal(chapterIndexForKey('Home', 19, 49), 0);
+ assert.equal(chapterIndexForKey('End', 19, 49), 48);
+ assert.equal(chapterIndexForKey('Tab', 19, 49), null);
+ assert.equal(chapterIndexForKey('ArrowDown', 0, 0), null);
+});
+
+test('el título enlaza solo una ficha publicada del acontecimiento nombrado, en su idioma y año', () => {
+ const chapter = {date: '1525-02-24', es: 'Batalla de Pavía', en: 'Battle of Pavia', people: []};
+ for (const lang of ['es', 'en']) {
+  const events = catalogue(lang === 'en' ? 'events-en' : 'eventos');
+  const event = chapterEventPage(chapter, lang, events);
+  assert.equal(event.id, 'pavia-1525');
+  const html = renderToStaticMarkup(createElement(ChapterDetail, {chapter, lang, eventPage: event}));
+  assert(html.includes(`<h3><a href="${event.path}">${chapter[lang]}</a></h3>`));
+  const plain = renderToStaticMarkup(createElement(ChapterDetail, {chapter, lang}));
+  assert(plain.includes(`<h3>${chapter[lang]}</h3>`));
+  assert.equal(chapterEventPage({...chapter, date: '1524-02-24'}, lang, events), null);
+  assert.equal(chapterEventPage({...chapter, [lang]: 'Pavianova'}, lang, events), null);
+  assert.equal(chapterEventPage(chapter, lang, [{...event, path: '/wrong-page'}]), null);
+  assert.equal(chapterEventPage(chapter, lang, [event, {...event, id: 'ambiguous'}]), null);
+  for (const item of MP_CHAPTERS) {
+   const linked = chapterEventPage(item, lang, events);
+   if (linked) assert(events.some(e => e.id === linked.id && e.path === linked.path));
+  }
+ }
 });
