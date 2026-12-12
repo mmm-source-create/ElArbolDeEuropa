@@ -9,7 +9,7 @@ export const MP_ORIGIN = 'https://www.movingpolygons.com';
 export const MP_MAP = {
   author: 'chrisjager',
   slug: 'burgundian-state-revolt-republic',
-  title: {es: 'Del Estado borgoñón a la República', en: 'Burgundian State → Revolt → Republic'},
+  title: {es: 'Del Estado borgoñón a la República', en: 'From Burgundy to the Dutch Republic'},
   period: [1363, 1648],
 };
 
