@@ -120,6 +120,45 @@ const DAUPHINE = [
 ];
 const SWIDNICA_JAWOR = ['Jawor','Kamienna_Gora','Niemcza','Rychbach','Swidnica'];
 
+
+// 8.3.3: Italia imperial completa. El reino de Italia del Imperio abarcaba el
+// norte y el centro de la península salvo Venecia y el Patrimonio de San Pedro;
+// en la Edad Moderna siguieron siendo feudos imperiales la Toscana medicea,
+// Génova, Lucca, Massa y los Estados saboyanos. Venecia (la ciudad y la laguna)
+// nunca formó parte del reino; su Terraferma sale al ser conquistada.
+// https://en.wikipedia.org/wiki/Kingdom_of_Italy_(Holy_Roman_Empire)
+// Florencia, feudo imperial desde la investidura de Carlos V (1530) y Siena,
+// subfeudo cedido a Cosme I (1557): https://flore.unifi.it/retrieve/e398c37a-4b18-179a-e053-3705fe0a4cff/Guerra%20e%20conquista%20di%20Siena.pdf
+const TUSCANY = ['Florence','Pisa','Siena','Arezzo','Grosseto'];
+const TUSCAN_CELLS = ['Lucca','Pescia'];
+// Massa y Carrara entra en la República Cisalpina en 1797 (fuente de CISALPINE_1797).
+const MASSA_CELLS = ['Massa'];
+// República de Génova y su Riviera, feudos de la Superba con investidura imperial:
+// https://www.ivg.it/?p=117016
+const LIGURIAN_CELLS = ['Genoa','Lavagna','Savona','Albenga','Ventimiglia','Sarzana','Finalborgo'];
+// Romaña y Bolonia, cedidas a la Santa Sede por Rodolfo de Habsburgo en 1278:
+// https://core.ac.uk/download/141652814.pdf
+const ROMAGNA = ['Romagna','Bologna'];
+// Marca Trevisana, entregada a Venecia en 1339 tras la guerra escaligera:
+// https://en.wikipedia.org/wiki/Treviso
+const TREVISO_CELLS = ['Treviso','Castelfranco','Conegliano','Ceneda','Mestre'];
+// Principado episcopal de Trento, feudo imperial hasta 1803. Rovereto (1416) y
+// Riva (1440) son venecianos hasta 1509, cuando pasan al Tirol:
+// https://www.castles.nl/riva2-castle
+// Celdas de la Terraferma, dentro del marco hasta el acto que las da a Venecia
+// aunque el Atlas ya las pinte venecianas (conquista de Brescia en 1426, paz de 1428).
+const VICENZA_CELLS = ['Bassano','Schio','Vicenza'];
+const VERONA_PADUA_CELLS = ['Legnago','Peschiera','Verona','Este','Monselice','Padova'];
+const BELLUNO_CELLS = ['Belluno','Dolomite_Alps2','Dolomite_Alps5','Dolomite_Alps6','Dolomite_Alps7','Feltre','Pieve'];
+const FRIULI_CELLS = ['Cividale','Gemona','Spilimbergo','Tolmezzo','Udine'];
+const BRESCIA_BERGAMO_CELLS = ['Breno','Brescia','Nozza','Palazzolo','Salo_Ita','Bergamo','Clusone','Cortenuova','Rhaetian_Alps6','Zogno'];
+const TRENTINO_CELLS = ['Trento','Cles','Cavalese'];
+// Parma y Piacenza: estado pontificio desde 1512 y ducado farnesiano en 1545;
+// el tratado de Londres (2 de agosto de 1718) los reconoce como feudos del
+// Imperio para la sucesión del infante Carlos. La Santa Sede mantuvo su reclamación.
+// https://en.wikipedia.org/wiki/Treaty_of_London_(1718)
+const PARMA_PIACENZA_1718 = ['Parma','Piacenza'];
+
 const span = (ids, from, through = IMPERIAL_FRAME_RANGE.through) => ({ids, from, through});
 const { from: FIRST } = IMPERIAL_FRAME_RANGE;
 
@@ -142,6 +181,9 @@ const REGION_SPANS = [
   span(FRIULI, FIRST, 1419), span(['Brescia','Bergamo'], FIRST, 1427),
   // 7.6.1: Pomerania Ulterior (véase FARTHER_POMERANIA).
   span(FARTHER_POMERANIA, 1181), span(SLAWNO_STOLP, 1317),
+  // 8.3.3: Italia imperial (véase TUSCANY).
+  span(TUSCANY, FIRST), span(ROMAGNA, FIRST, 1277),
+  span(PARMA_PIACENZA_1718, 1718),
 ];
 
 const REGION_WITHDRAWALS = [
@@ -174,6 +216,16 @@ const CELL_ADDITIONS = [
   // mismas fechas que sus vecinas (fuera durante la cesión danesa de 1214–1226).
   span(POMERANIAN_CELLS, 1181, 1213), span(POMERANIAN_CELLS, 1227),
   span(NEUMARK_CELLS, 1250),
+  // 8.3.3: Toscana, Lucca, Massa, Liguria, Trentino y Marca Trevisana.
+  span(TUSCAN_CELLS, FIRST), span(MASSA_CELLS, FIRST, 1796), span(LIGURIAN_CELLS, FIRST, 1796),
+  span(TREVISO_CELLS, FIRST, 1338), span(TRENTINO_CELLS, FIRST),
+  span(['Rovereto'], FIRST, 1415), span(['Rovereto'], 1509),
+  span(['Riva'], FIRST, 1439), span(['Riva'], 1509),
+  // Aviñón sigue provenzal hasta la venta de 1348, aunque el Condado Venaissin
+  // sea pontificio desde 1274.
+  span(['Avignon'], FIRST, 1347),
+  span(VICENZA_CELLS, FIRST, 1403), span(VERONA_PADUA_CELLS, FIRST, 1404),
+  span([...BELLUNO_CELLS, ...FRIULI_CELLS, 'Aquileia'], FIRST, 1419), span(BRESCIA_BERGAMO_CELLS, FIRST, 1427),
 ];
 
 const CELL_WITHDRAWALS = [
@@ -213,6 +265,64 @@ const CELL_WITHDRAWALS = [
   span(['Saarwerden'], 1793),
   // 7.6.1: Lauenburg y Bütow, nunca feudo imperial (véase FARTHER_POMERANIA).
   span(LAUENBURG_BUTOW, FIRST),
+  // 8.3.3: Schlawe y Stolp, pomerelios bajo Brandeburgo en 1308–1316, entran en 1317.
+  span(['Slawno','Slupsk','Miastko'], FIRST, 1316),
+  // 8.3.3: tierras pontificias que los Visconti o los Bentivoglio dominaron
+  // sin que volvieran al reino de Italia (Bolonia desde 1278, Perugia siempre).
+  span(['Bologna','Medicina','Vergato'], 1278), span(['Perugia','Marsciano','Cittacastello'], FIRST),
+  // La Terraferma veneciana no vuelve al marco por una ocupación pasajera de
+  // Milán o de Austria (1381–1383, guerra de Cambrai 1509–1516): Treviso desde
+  // 1339, Vicenza 1404, Verona y Padua 1405, Belluno, Feltre y el Friuli
+  // patriarcal 1420, Brescia y Bergamo 1428, Asola 1440 y Pordenone 1508.
+  // Aquilea, conquistada por Maximiliano en 1509, queda en el condado de Gorizia.
+  span(TREVISO_CELLS, 1339), span(VICENZA_CELLS, 1404), span(VERONA_PADUA_CELLS, 1405),
+  span(BELLUNO_CELLS, 1420), span(FRIULI_CELLS, 1420), span(['Aquileia'], 1420, 1508),
+  span(BRESCIA_BERGAMO_CELLS, 1428),
+  span(['Asola'], 1440), span(['Pordenone'], 1508),
+  // Ensisheim, sede de la regencia de Alta Alsacia, pasa a Francia en Westfalia.
+  span(['Ensisheim'], 1648),
+  // República Ligur (junio de 1797), con el valle de Rovegno y Massa cisalpina.
+  span([...LIGURIAN_CELLS, 'Rovegno'], 1797), span(MASSA_CELLS, 1797),
+  // Montbéliard, anexionado a Francia en 1793 como Saarwerden.
+  span(['Montbeliard'], 1793),
+];
+
+// 8.3.3: fronteras por entidad política. El cruce geométrico de las regiones
+// antiguas corta a veces un principado por la mitad (Pomerania, Lorena, Saboya,
+// Tirol, Trento…). Mientras uno de estos Estados pertenece al Imperio, el marco
+// toma todas las celdas con que el Atlas lo dibuja ese año. Los nombres son los
+// de las capas revisadas, sin el sufijo « · años · revisión».
+const polity = (names, from = FIRST, through = IMPERIAL_FRAME_RANGE.through) => ({ids: names, from, through});
+const POMERANIA_STATES = ['Pomerania','Ducado de Pomerania','Pomerania-Wolgast','Pomerania-Stettin',
+  'Pomerania bajo ocupación sueca','Pomerania sueca','Pomerania de Brandeburgo'];
+const EASTERN_MARCHES = ['Brandeburgo','Baja Lusacia','Baja Lusacia bajo Brandeburgo','Sajonia'];
+const ALPINE_HABSBURG = ['Tirol','Tirol y Austria Anterior','Austria Anterior','Austria Interior'];
+const GRISONS_AND_SWISS = ['Abadía de Disentis y señoríos del Alto Rin','Señorío de Vaz',
+  'Condado de Toggenburgo','Liga Gris','Liga de las Diez Jurisdicciones','Tres Ligas','Berna','Valais'];
+const POLITY_INCLUSIONS = [
+  polity(POMERANIA_STATES, 1181, 1213), polity(POMERANIA_STATES, 1227),
+  polity(EASTERN_MARCHES, 1181, 1213), polity(EASTERN_MARCHES, 1227),
+  polity(ALPINE_HABSBURG), polity(['Principado episcopal de Trento']),
+  // Austria hasta Campo Formio: después la capa incluye la Venecia austríaca.
+  polity(['Austria'], FIRST, 1796),
+  // Lorena, feudo imperial hasta su reunión a Francia en 1766 (véase Bitche).
+  polity(['Lorena','Núcleo de Lorena','Montbéliard'], FIRST, 1765), polity(['Montbéliard'], 1766),
+  polity(GRISONS_AND_SWISS, FIRST, 1647),
+  polity(['Saboya'], FIRST, 1792), polity(['Piamonte','Comuna de Turín','Monferrato'], FIRST),
+  polity(['Milán','Comuna de Como'], FIRST, 1796), polity(['Módena','Mantua','Mirandola'], FIRST, 1796),
+  polity(['Patriarcado de Aquileia'], FIRST, 1419),
+  polity(['Gorizia','Trieste','Comuna de Trieste','Obispado de Trieste']),
+  polity(['Florencia','Toscana','Siena','Lucca','Marquesado de Massa','Massa y Carrara','Piombino']),
+  polity(['Parma'], 1718),
+  polity(['Provenza'], FIRST, 1480), polity(['Arzobispado de Lyon'], FIRST, 1311),
+];
+// Estados que nunca formaron parte del Imperio, o que salen de él: ninguna
+// celda que el Atlas les atribuya queda en el marco por un cruce impreciso de
+// las regiones antiguas. No anulan las celdas añadidas ni los Estados de arriba.
+const POLITY_WITHDRAWALS = [
+  polity(['Venecia','Istria veneciana','Estados Pontificios','Comtat Venaissin']),
+  polity(['Valais','Tres Ligas'], 1648),
+  polity(['República Ligur','República Cisalpina'], 1797),
 ];
 
 const covers = (entry, year) => entry.from <= year && year <= entry.through;
@@ -234,6 +344,13 @@ export function imperialFrameCellChanges(year) {
   if (!inRange(year)) return {add: [], remove: []};
   return {add: [...new Set(idsIn(CELL_ADDITIONS, year))],
     remove: [...new Set(idsIn(CELL_WITHDRAWALS, year))]};
+}
+
+// Estados cuyas celdas entran o salen enteras del marco en ese año.
+export function imperialFramePolities(year) {
+  if (!inRange(year)) return {include: [], exclude: []};
+  return {include: [...new Set(idsIn(POLITY_INCLUSIONS, year))],
+    exclude: [...new Set(idsIn(POLITY_WITHDRAWALS, year))]};
 }
 
 const FRAME_NOTE = 'Capa de referencia jurídica, no un Estado unificado ni dominio directo del emperador. La frontera sigue siendo una aproximación regional y debe leerse debajo de las jurisdicciones efectivas.';

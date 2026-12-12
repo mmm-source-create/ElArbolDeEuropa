@@ -34,7 +34,8 @@ test('el marco cubre todos los años del mapa con regiones y celdas existentes',
 
 test('el siglo XII incorpora las tierras al este del Elba con la investidura de Pomerania', () => {
   has(1150, 'Prague', 'Vienna', 'Aachen', 'Milano', 'Stendal', 'Kiel', 'Grenoble', 'Aix_En_Provence');
-  lacks(1150, 'Berlin', 'Stettin', 'Lubeck', 'Schwerin', 'Plon', 'Wroclaw', 'Buda', 'Venice', 'Florence');
+  lacks(1150, 'Berlin', 'Stettin', 'Lubeck', 'Schwerin', 'Plon', 'Wroclaw', 'Buda', 'Venice', 'Rome');
+  has(1150, 'Florence', 'Genoa', 'Lucca', 'Trento', 'Treviso', 'Bologna');
   has(1181, 'Berlin', 'Stettin', 'Lubeck', 'Schwerin', 'Plon');
   lacks(1181, 'Rugen', 'Gorzow', 'Lebus');
 });
@@ -89,12 +90,23 @@ test('el reino de Arlés y la Italia imperial medieval salen en sus fechas propi
 // 7.6.1: Pomerania Ulterior (Kolberg, Köslin, Schlawe, Stolp) and the Pomeranian and Neumark cells
 // without an old region enter the frame; the accepted corridor snapshot had left them out.
 const POMERANIA_761 = ['Bialogard','Bobolice','Choszczno','Drawsko','Gryfia_Gora','Gryfow','Kolobrzeg','Koszalin','Miastko','Nowoszczecin','Pyrzyce','Resko','Slawno','Slupsk','Swidwin','Szadzko'];
+// 8.3.3: Italia imperial y Estados completos (Pomerania, Lorena, Saboya, Tirol, Trento…).
+const STATES_840 = new Set(['Albenga','Aquileia','Arezzo','Bage','Barcelonnette','Belley','Bobbio','Bormio',
+  'Bourg_En_Bresse','Carmagnola','Chiavenna','Chieri','Chiusi','Cles','Cortona','Cottian_Alps2','Cottian_Alps3',
+  'Cuneo','Finalborgo','Florence','Genoa','Gex','Grosseto','La_Mothe_En_Bassigny','Lavagna','Livorno','Lucca',
+  'Luneville','Mangona','Maritime_Alps1','Massa','Massamar','Miastko','Modigliana','Montalcino','Nancy','Nice',
+  'North_Apennines','Pescia','Piacenza','Piombino','Pisa','Pistoia','Pitigliano','Poggibonsi','Pontedera','Prato',
+  'Puget_Theniers','Rhaetian_Alps2','Rhaetian_Alps3','Rhaetian_Alps8','Riva','Rovereto','Saluzzo','Sanlorenzo',
+  'Sansepolcro','Sarzana','Savona','Siena','Slawno','Slupsk','Thoire','Trento','Tresivio','Ventimiglia','Volterra']);
+
 test('1512–1647 reproduce la capa aceptada del corredor salvo el ducado de Siewierz y Pomerania Ulterior', () => {
   const layer = data.territories.find(item => item.name === 'Marco jurídico del Sacro Imperio');
   for (const year of [1512, 1550, 1600, 1647]) {
     const accepted = new Set(reviewedLayerLocations(data, layer, year));
     const current = frame(year);
-    assert.deepEqual([...current].filter(id => !accepted.has(id)).sort(), POMERANIA_761, `${year}`);
+    const extra = [...current].filter(id => !accepted.has(id));
+    POMERANIA_761.forEach(id => assert(current.has(id), `${id} · ${year}`));
+    assert.deepEqual(extra.filter(id => !POMERANIA_761.includes(id) && !STATES_840.has(id)), [], `${year}`);
     assert.deepEqual([...accepted].filter(id => !current.has(id)), ['Siewierz'], `${year}`);
   }
 });
@@ -151,4 +163,26 @@ test('los bloques exportados conservan el orden con que se generó la capa del c
   const v1512 = [...b.germanCore, ...b.bohemianCrown, ...b.burgundianCircle, ...b.imperialItaly, ...b.silesia,
     ...b.northernNetherlands, ...b.swissConfederation, ...b.alsaceAndMetz, ...b.countyOfBurgundy];
   assert.deepEqual(layer.versions.find(version => version.from === 1512).oldIds, v1512);
+});
+
+test('8.3.3: la Italia imperial entra completa; Venecia y los Estados Pontificios, nunca', () => {
+  for (const year of [1150, 1450, 1650, 1790]) {
+    has(year, 'Florence', 'Siena', 'Pisa', 'Lucca', 'Trento', 'Cles', 'Milano', 'Modena', 'Mantova');
+    lacks(year, 'Venice', 'Rome', 'Perugia', 'Spoleto');
+  }
+  has(1790, 'Genoa', 'Savona', 'Parma', 'Piacenza', 'Nice', 'Turin');
+  lacks(1650, 'Parma', 'Piacenza');
+  has(1277, 'Bologna', 'Ravenna'); lacks(1278, 'Bologna', 'Ravenna');
+  has(1338, 'Treviso'); lacks(1339, 'Treviso');
+  lacks(1450, 'Rovereto', 'Riva'); has(1509, 'Rovereto', 'Riva');
+  lacks(1512, 'Brescia', 'Verona', 'Udine', 'Belluno', 'Pordenone');
+  lacks(1797, 'Genoa', 'Massa', 'Milano'); has(1797, 'Florence', 'Lucca', 'Parma', 'Turin');
+});
+
+test('8.3.3: los Estados del Imperio entran enteros, salvo enclaves fechados', () => {
+  has(1500, 'Slupsk', 'Slawno', 'Koszalin', 'Stettin'); lacks(1500, 'Lebork', 'Bytow');
+  has(1700, 'Nancy', 'Luneville', 'Epinal'); lacks(1766, 'Nancy', 'Luneville');
+  has(1550, 'Bourg_En_Bresse', 'Gex', 'Nice'); lacks(1793, 'Nice', 'Chambery');
+  has(1600, 'Bormio', 'Chiavenna'); lacks(1648, 'Bormio', 'Chiavenna');
+  lacks(1700, 'Ensisheim'); has(1792, 'Montbeliard'); lacks(1793, 'Montbeliard');
 });

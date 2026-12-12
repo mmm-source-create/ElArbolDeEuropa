@@ -16,7 +16,7 @@ import {posavinaRagusaJurisdictions} from './regions/posavinaRagusaRoutes.js';
 import {balkansFullJurisdictions} from './regions/balkansFullRoutes.js';
 // These aliases connect the Atlas government records to reviewed new-map
 // jurisdictions, without treating every title held by one ruler as one state.
-import {imperialFrameCellChanges, imperialFrameIds, imperialFrameReference} from './imperialFrame.js';
+import {imperialFrameCellChanges, imperialFrameIds, imperialFramePolities, imperialFrameReference} from './imperialFrame.js';
 import {authorityExtensionFor} from './atlasAuthorityExtensions.js';
 import {applyMapBorderCorrections} from './mapBorderCorrections.js';
 import {authorityMapScope} from './authorityMapScopes.js';
@@ -167,6 +167,20 @@ function basePilotJurisdictionsFor(territory, year, personId) {
 }
 
 const IMPERIAL_FRAME_LAYER = 'Marco jurídico del Sacro Imperio';
+// Reviewed layers by state name, without the « · years · review» suffix.
+const layersByState = new WeakMap();
+function polityCells(data, name, year) {
+  if (!layersByState.has(data)) {
+    const index = new Map();
+    for (const entry of reviewedMapLayers(data)) {
+      const state = entry.name.split(' · ')[0];
+      if (!index.has(state)) index.set(state, []);
+      index.get(state).push(entry);
+    }
+    layersByState.set(data, index);
+  }
+  return (layersByState.get(data).get(name) || []).flatMap(entry => reviewedLayerLocations(data, entry, year));
+}
 let imperialFrameCache = {data:null, year:null, ids:[]};
 // The legal frame is computed for every year from imperialFrame.js through the
 // geometric crosswalk. It ignores regional political precedence: a reviewed
@@ -179,8 +193,14 @@ export function pilotImperialFrameFor(data, year, day = null) {
     const crosswalk = data.locationCrosswalk?.newIdsByOldId || {};
     const {add, remove} = imperialFrameCellChanges(year);
     const removed = new Set(remove);
-    const ids = [...new Set([...imperialFrameIds(year).flatMap(id => crosswalk[id]?.ids || []), ...add])]
-      .filter(id => !removed.has(id));
+    const cells = new Set(imperialFrameIds(year).flatMap(id => crosswalk[id]?.ids || []));
+    // 8.3.3: states outside the Empire leave the geometric crosswalk; dated
+    // cells and whole member states come in; enclaves leave last.
+    const {include, exclude} = imperialFramePolities(year);
+    exclude.forEach(name => polityCells(data, name, year).forEach(id => cells.delete(id)));
+    add.forEach(id => cells.add(id));
+    include.forEach(name => polityCells(data, name, year).forEach(id => cells.add(id)));
+    const ids = [...cells].filter(id => !removed.has(id));
     imperialFrameCache = {data, year, ids};
   }
   return [...imperialFrameCache.ids];

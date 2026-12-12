@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[8.3.3](releases/8.3.3.md) revisa el mapa del Sacro Imperio: Italia imperial completa (Toscana, Génova, Lucca, Trento, Marca Trevisana, Romaña hasta 1278, Parma desde 1718), Estados miembros enteros y capa gris sin contorno. / Holy Roman Empire map: complete imperial Italy, whole member states, grey overlay.
+
 [8.3.2](releases/8.3.2.md) revisa las fronteras entre Inglaterra y Francia de 1154 a 1453: vasallos aquitanos, Irlanda desde 1172, Nantes, Évreux, Chinon, Angulema, Bayona y la Sola, Cherburgo, Rouen y Guyena. / England–France borders 1154–1453 checked and corrected.
 
 [8.3.1](releases/8.3.1.md) amplía a **34 acontecimientos**, todos con imágenes acreditadas y páginas completas en español e inglés. Añade veinte, conserva fechas discutidas y calendarios y documenta la prioridad de fuentes españolas para personajes hispanos en `AGENTS.md`. Siguiente V8: enlaces dentro de casas y territorios y tercer lote, hasta unos 50 (8.4.0). / **34 illustrated events, 68 complete ES/EN pages**. Twenty additions, visible dating uncertainties and source calendars, and a shared preference for appropriate Spanish sources for Hispanic figures. Next: links within house and territory texts and a third batch towards 50 events (8.4.0).
