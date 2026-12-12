@@ -1,0 +1,32 @@
+[
+  {
+    "id": "key831-legnano-1176",
+    "seleccion": "8.3.1",
+    "tipo": "batalla",
+    "titulo": {
+      "es": "Batalla de Legnano",
+      "en": "Battle of Legnano"
+    },
+    "personas": [
+      "FED1BARBARROJA"
+    ],
+    "inicio": {
+      "valor": "1176-05-29",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Treccani · Legnano",
+        "url": "https://www.treccani.it/enciclopedia/legnano/",
+        "locator": "Apartado «Battaglia di L.»: 29 maggio 1176.",
+        "locatorEn": "“Battaglia di L.” section: 29 maggio 1176."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FED1BARBARROJA"
+    }
+  }
+]

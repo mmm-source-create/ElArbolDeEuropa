@@ -28,3 +28,13 @@
 .event-index-list small{display:block;color:var(--eade-muted);font:500 13px/1.5 var(--eade-sans)}
 .event-index-list p{margin:4px 0 0;color:var(--eade-muted);font:400 15px/1.6 var(--eade-serif)}
 @media (max-width:860px){.event-page-body{grid-template-columns:1fr}.event-page-side{margin-top:0}}
+
+/* 8.3.1 · Whole artworks, with captions outside the image in both themes. */
+.event-artwork{margin:0 auto 32px;max-width:1100px;min-width:0;border:1px solid var(--eade-border);border-radius:16px;overflow:hidden;background:var(--eade-paper-bright)}
+.event-artwork>a{display:flex;justify-content:center;background:color-mix(in srgb,var(--eade-ink) 5%,var(--eade-paper));padding:12px}
+.event-artwork img{display:block;width:100%;height:auto;max-height:560px;object-fit:contain}
+.event-artwork figcaption{display:grid;gap:6px;padding:16px 20px;color:var(--eade-ink);font:400 15px/1.6 var(--eade-serif)}
+.event-artwork figcaption strong{font-weight:600}.event-artwork small{color:var(--eade-muted);font:400 12px/1.6 var(--eade-sans)}
+.event-artwork a{color:var(--eade-wine)}.event-artwork a:focus-visible{outline:3px solid var(--eade-wine);outline-offset:-3px}
+.event-page-facts .event-date-note dd{color:var(--eade-muted);font-size:13px}
+@media(max-width:600px){.event-artwork{border-radius:10px}.event-artwork>a{padding:6px}.event-artwork figcaption{padding:12px}.event-page-steps{flex-direction:column}.event-page-facts dd{overflow-wrap:anywhere}}

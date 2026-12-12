@@ -1,5 +1,10 @@
 # Versiones y GitHub Releases
 
+## Serie 8
+
+- [8.3.1: 34 acontecimientos ilustrados en español e inglés](releases/8.3.1.md).
+- [Plan V8](v8/plan-v8.md).
+
 ## Serie 6
 
 - [6.4.2: pontificados, fechas precisas y mapa común](releases/6.4.2.md).

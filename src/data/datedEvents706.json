@@ -267,6 +267,12 @@
     },
     "fuentes": [
       {
+        "title": "PARES · Batalla de Trafalgar, 1805",
+        "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/103083",
+        "locator": "Nota histórica, primera frase: batalla del 21 de octubre de 1805, cerca del cabo Trafalgar.",
+        "locatorEn": "Historical note, opening sentence: battle on 21 October 1805 near Cape Trafalgar."
+      },
+      {
         "title": "Encyclopaedia Britannica · Battle of Trafalgar",
         "url": "https://www.britannica.com/event/Battle-of-Trafalgar-European-history",
         "locator": "Primera línea del artículo: la batalla se libra el 21 de octubre de 1805.",

@@ -3,6 +3,7 @@
 // output it reads: names, titles and paths of the people, houses, territories and stories it links to.
 // Dates, calendars and the dating source come from the historical-dates model, never from the event file.
 import fs from 'node:fs/promises';
+import {EVENT_ARTWORKS_831} from '../../src/content/eventos/artworks831.js';
 import {EVENTOS} from '../../src/content/eventos/index.js';
 import {EVENT_ROUTES, EVENT_BASE, eventRouteById, eventPath, eventCatalogSlug, EVENT_INDEX, EVENT_INDEX_SLUG} from '../../src/content/eventos/rutas.js';
 import {HISTORICAL_EVENTS} from '../../src/data/historicalEvents.js';
@@ -108,7 +109,8 @@ for (const [i, {event, record, anio}] of dated.entries()) {
     const data = {
       id: event.id, slug: eventCatalogSlug(route, locale), path: eventPath(route, locale), alterna: eventPath(route, en ? 'es' : 'en'),
       nombre: text.nombre, tipo: event.tipo, anio, lugar: text.lugar, resumen: text.resumen,
-      fecha: {valor: record.inicio.valor, calendario: record.inicio.calendario, precision: record.inicio.precision, ...(record.fin ? {fin: record.fin.valor} : {})},
+      fecha: {...record.inicio, ...(record.fin ? {fin: record.fin.valor} : {})},
+      imagen: EVENT_ARTWORKS_831[event.id] ? {...EVENT_ARTWORKS_831[event.id], ...EVENT_ARTWORKS_831[event.id][locale], es: undefined, en: undefined} : null,
       fechaFuente: source ? {titulo: source.title, url: source.url, localizador: en ? source.locatorEn || source.locator : source.locator} : null,
       secciones: text.secciones.map(part => ({titulo: part.titulo, texto: part.texto, fuentes: part.fuentes || []})),
       fuentes: event.fuentes.map(f => ({titulo: f.titulo, url: f.url, localizador: en ? f.localizadorEn || f.localizador : f.localizador})),
@@ -124,7 +126,7 @@ for (const [i, {event, record, anio}] of dated.entries()) {
       anterior: neighbour(dated[i - 1]), siguiente: neighbour(dated[i + 1]),
     };
     await writeJson(`public/catalogos/${data.slug}.json`, data);
-    index[locale].push({id: event.id, nombre: text.nombre, path: data.path, anio, fecha: data.fecha, tipo: event.tipo, lugar: text.lugar, resumen: text.resumen});
+    index[locale].push({id: event.id, nombre: text.nombre, ...(text.alias ? {alias: text.alias} : {}), path: data.path, anio, fecha: data.fecha, tipo: event.tipo, lugar: text.lugar, resumen: text.resumen});
   }
 }
 await writeJson(`public/catalogos/${EVENT_INDEX_SLUG.es}.json`, {nombre: 'Acontecimientos de la historia de Europa', slug: EVENT_INDEX_SLUG.es, path: EVENT_INDEX.es, items: index.es});
