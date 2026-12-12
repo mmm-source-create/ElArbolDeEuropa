@@ -81,3 +81,6 @@ html[data-eade-theme="dark"] .public-home{--home-art:#3a342a}
 @media(min-width:1100px){.home-carousel-slide{flex-basis:calc((100% - 60px)/4)}}
 
 .home-daily-art{position:relative;isolation:isolate}
+/* 7.19.0: the plain summary at the foot of the home page. */
+.public-home .home-about ul{margin:12px 0 0;padding-left:18px;max-width:70ch;color:var(--eade-muted,#6c6253);font-size:var(--fs-sm, 12px);line-height:1.6}
+.public-home .home-about li+li{margin-top:3px}

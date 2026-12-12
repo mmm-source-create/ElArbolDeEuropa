@@ -22,7 +22,7 @@ test('both homes describe the site and its publisher, and the English home says 
   assert.equal(byType(es.nodes, 'WebSite').name, 'El Árbol de Europa');
   assert.ok(byType(es.nodes, 'Organization').logo.url.endsWith('/brand/apple-touch-icon.png'));
   const home = json('public/english-meta/home.json');
-  assert.match(home.description, /^A free genealogical atlas of medieval and early modern Europe: [\d,]+ people, [\d,]+ royal and noble houses and [\d,]+ territories/);
+  assert.match(home.description, /^A free interactive family tree of European royalty and nobility, 1200–1800: more than [\d,]+ people, [\d,]+ houses and [\d,]+ territories/);
   assert.ok(home.description.length >= 120 && home.description.length <= 170, String(home.description.length));
   const en = graph('english', 'home', home);
   assert.equal(en.meta.title, ENGLISH_HOME_TITLE);
