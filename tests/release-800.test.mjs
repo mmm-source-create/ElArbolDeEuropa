@@ -80,7 +80,7 @@ test('8.0.0: Frederick II links the popes of his life in both languages, as the 
 });
 
 test('8.0.0: the page renders the links and the generators compute them', () => {
-  assert.match(read('../src/features/public/PersonPage.jsx'), /<LinkedText text=\{part\.texto\} links=\{persona\.enlacesBio\}/);
+  assert.match(read('../src/features/public/PersonPage.jsx'), /linkedParts\(biography\.map\(part=>part\.texto\),persona\.enlacesBio\)/);
   assert.match(read('../scripts/generate/generate-tree-base.mjs'), /enlacesBio: enlacesBiografia\(/);
   assert.match(read('../scripts/generate/generate-english.mjs'), /out\.enlacesBio=englishBioLinks\(out\)/);
 });
