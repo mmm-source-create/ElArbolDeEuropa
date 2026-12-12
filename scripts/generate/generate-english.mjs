@@ -1,3 +1,6 @@
+import {buildBiographyLinkIndex,biographyLinks,biographyRelatives} from '../../src/domain/people/biographyLinks.js';
+import {BY_ID,HIJOS_POR_ID} from '../../src/domain/genealogy/relations.js';
+import {conyugesDe} from '../../src/domain/genealogy/personAccessors.js';
 import {repairEnglishPresentation,englishNameText} from '../../src/features/english/nameCorrections.js';
 import {catalogPreview} from '../../src/features/public/catalogPreview.js';
 import {englishSourceTitle} from '../../src/features/english/v535Vocabulary.js';
@@ -18,6 +21,11 @@ const people=[];
 for(const p of TRANSLATED_PEOPLE){const source=JSON.parse(await fs.readFile(`public/personas-meta/${p.es}.json`,'utf8')),translation=ALL_ENGLISH_PEOPLE[p.id];if(source.id!==p.id)throw Error(`Traducción enlazada a otra persona: ${p.id}`);const {biografiaExtensa,...shortBase}=source;const base=completeEnglishProfile(source,Object.fromEntries(Object.entries(ALL_ENGLISH_PEOPLE).map(([id,p])=>[id,p.name])))||shortBase;people.push({...base,...translation,aliases:base.aliases,nombre:translation.name,path:`/en/person/${p.en}`,esPath:`/es/persona/${p.es}`,summary:translation.summary,translated:true});}
 const linkedPerson=p=>{const translated=people.find(x=>x.id===p.id);return translated?{...p,nombre:translated.nombre,sobrenombre:translated.sobrenombre,aliases:translated.aliases,resumen:translated.resumen,role:translated.role,path:translated.path}:{...p};};
 for(const person of people)for(const field of ['padres','conyuges','hijos','relacionadosDinastia','contemporaneos'])person[field]=(person[field]||[]).map(linkedPerson);
+// 8.0.0: links to other people inside each English biography, first mention by name only, to English pages.
+// Computed on the repaired text that is published (repairEnglishPresentation), in the loop that writes the pages.
+const bioLinkIndex=buildBiographyLinkIndex(people.map(p=>({id:p.id,path:p.path,names:[p.nombre,...(p.aliases||[])].map(name=>repairEnglishPresentation(name)),nac:p.nac,muer:p.muer})));
+const bioRelatives={parents:id=>[BY_ID[id]?.padre,BY_ID[id]?.madre].filter(Boolean),children:id=>HIJOS_POR_ID[id]||[],partners:id=>BY_ID[id]?conyugesDe(BY_ID[id]):[]};
+const englishBioLinks=person=>biographyLinks(person,person.biografiaExtensa?.length?person.biografiaExtensa.map(part=>part.texto):[person.biografia||person.summary],bioLinkIndex,biographyRelatives(person.id,bioRelatives)).map(({t,p})=>({t,p}));
 const stories=[],plannedStories=[];
 for(const s of TRANSLATED_STORIES){
  const v6=V6_STORIES[s.id];
@@ -63,6 +71,7 @@ const pages=[...entityCatalogues,...entities,{path:'/en/',nombre:'The history of
 const CATALOG_TYPES={people:'personas',dynasties:'dinastias',territories:'territorios'};
 for(const data of pages){const route=englishRoute(data.path);let out={...data,slug:route.slug,chapter:route.chapter,esPath:translatedEquivalent(data.path,'es'),nombre:data.nombre};
 out=repairEnglishPresentation(out);
+if(data.type==='person')out.enlacesBio=englishBioLinks(out);
 if(CATALOG_TYPES[data.type]&&Array.isArray(out[data.type])){const full=`/catalogos/${data.type}-en.json`;await fs.writeFile(`public${full}`,JSON.stringify({nombre:out.nombre,items:out[data.type]}));out=catalogPreview(out,{tipo:CATALOG_TYPES[data.type],key:data.type,full,locale:'en'});}const file=`public/english-meta/${route.slug}${route.chapter?`/capitulo/${route.chapter}`:''}.json`;await fs.mkdir(file.slice(0,file.lastIndexOf('/')),{recursive:true});await fs.writeFile(file,JSON.stringify(out));}
 if(pages.length!==englishPaths().length)throw Error('Las rutas inglesas no coinciden con la generación');
 console.log(`Edición inglesa: ${pages.length} páginas, ${stories.length} historias completas y ${people.length} fichas (${people.filter(p=>p.translationComplete).length} completas).`);

@@ -40,6 +40,8 @@ compilar, empieza por el [README del proyecto](../README.md).
 - [7.1.0: «Hoy en la Historia» en la portada](releases/7.1.0.md).
 - [7.7.0: la casa real danesa y sus reinas](releases/7.7.0.md).
 - [7.8.0: los Piast de Gran Polonia, Mazovia y Cuyavia](releases/7.8.0.md).
+- [Plan de la V8: enlaces dentro de los textos y páginas de acontecimientos](v8/plan-v8.md).
+- [8.0.0: enlaces dentro de las biografías](releases/8.0.0.md).
 - [7.18.0: Lippe, Schaumburg-Lippe y retratos napoleónicos](releases/7.18.0.md).
 - [7.17.1: indexación, sin 404 y enlaces ingleses correctos](releases/7.17.1.md).
 - [7.17.0: Dalberg, Berthier y Talleyrand](releases/7.17.0.md).
