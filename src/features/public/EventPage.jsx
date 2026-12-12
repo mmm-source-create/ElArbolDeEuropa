@@ -10,16 +10,12 @@ import {catalogMeta} from './publicMeta.js';
 import {dayPath} from './onThisDayDates.js';
 import {eventKind, formatEventDate} from './eventDates.js';
 export {eventKind, formatEventDate} from './eventDates.js';
-import {splitLinkedText} from '../../domain/people/biographyLinks.js';
+import Linked, {linkedParts} from './LinkedText.jsx';
 import {EVENT_INDEX, EVENT_INDEX_SLUG} from '../../content/eventos/rutas.js';
 import './events.css';
 
 const calendarLabel = (fecha, locale) => fecha?.calendario === 'juliano' ? (locale === 'en' ? 'Julian calendar' : 'calendario juliano') : '';
 
-function Linked({text, links, done}) {
-  if (!links?.length) return text;
-  return splitLinkedText(text, links, done).map((part, i) => typeof part === 'string' ? part : <a key={i} className="public-bio-link" href={part.p}>{part.t}</a>);
-}
 
 function Page({locale, path, children}) {
   return <div className="public-site">
@@ -32,7 +28,7 @@ function Page({locale, path, children}) {
 export default function EventPage({data, locale = 'es'}) {
   const en = locale === 'en', tr = (es, english) => en ? english : es;
   usePublicMeta(catalogMeta(data.slug, data));
-  const done = new Set();
+  const [summaryParts, ...sectionParts] = linkedParts([data.resumen, ...data.secciones.map(part => part.texto)], data.enlaces);
   const [, month, day] = (data.fecha?.valor || '').split('-').map(Number);
   const calendar = calendarLabel(data.fecha, locale);
   const home = en ? '/en' : '/es';
@@ -41,7 +37,7 @@ export default function EventPage({data, locale = 'es'}) {
     <header className="public-page-title event-page-head">
       <span>{eventKind(data.tipo, locale)} · {data.anio}</span>
       <h1>{data.nombre}</h1>
-      <p className="event-page-summary"><Linked text={data.resumen} links={data.enlaces} done={done}/></p>
+      <p className="event-page-summary"><Linked parts={summaryParts}/></p>
       <dl className="event-page-facts">
         <div><dt>{tr('Fecha', 'Date')}</dt><dd>{data.fecha.precision === 'dia' && month && day ? <a href={dayPath({month, day}, locale)}>{formatEventDate(data.fecha, locale)}</a> : formatEventDate(data.fecha, locale)}{calendar && <small> · {calendar}</small>}{data.fechaFuente && <small> · <a href={data.fechaFuente.url} target="_blank" rel="noreferrer">{tr('Fuente de la fecha', 'Source for the date')}</a></small>}</dd></div>
         {data.lugar && <div><dt>{tr('Lugar', 'Place')}</dt><dd>{data.lugar}</dd></div>}
@@ -50,9 +46,9 @@ export default function EventPage({data, locale = 'es'}) {
     </header>
     <div className="event-page-body">
       <article className="public-long-bio event-page-text" aria-label={tr('Qué ocurrió', 'What happened')}>
-        {data.secciones.map(part => <section key={part.titulo}>
+        {data.secciones.map((part, index) => <section key={part.titulo}>
           <h2>{part.titulo}</h2>
-          <p><Linked text={part.texto} links={data.enlaces} done={done}/></p>
+          <p><Linked parts={sectionParts[index]}/></p>
           {!!part.fuentes?.length && <p className="public-long-bio-refs">{tr('Fuentes:', 'Sources:')} {part.fuentes.map((n, i) => data.fuentes[n] && <React.Fragment key={n}>{i > 0 && ' · '}<a href={data.fuentes[n].url} target="_blank" rel="noreferrer">{data.fuentes[n].titulo}</a></React.Fragment>)}</p>}
         </section>)}
       </article>

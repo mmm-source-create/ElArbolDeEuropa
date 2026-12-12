@@ -100,7 +100,7 @@ export default function OnThisDay({locale = 'es'}) {
         <a className="home-onthisday-art" href={text.p} tabIndex={-1} aria-hidden="true"><Portrait id={entry.id} className="home-onthisday-portrait" sizes="48px"/></a>
         <div className="home-onthisday-copy">
           <span className="home-onthisday-kind">{KIND[entry.k][en ? 1 : 0]}</span>
-          <a className="home-onthisday-title" href={text.p}>{text.t}</a>
+          <a className="home-onthisday-title" href={text.e || text.p}>{text.t}</a>
           {(note || entry.f) && <small>{note}{note && entry.f ? ' · ' : ''}{entry.f ? <a href={entry.f.u} target="_blank" rel="noreferrer">{tr('Fuente', 'Source')}: {entry.f.t}</a> : null}</small>}
         </div>
       </li>;

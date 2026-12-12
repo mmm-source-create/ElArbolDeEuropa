@@ -37,7 +37,7 @@ export default function DayPage({data, locale = 'es'}) {
               <span className="home-onthisday-year">{entry.y}</span>
               <div className="home-onthisday-copy">
                 <span className="home-onthisday-kind">{KIND[entry.k][en ? 1 : 0]}</span>
-                <a className="home-onthisday-title" href={text.p}>{text.t}</a>
+                <a className="home-onthisday-title" href={text.e || text.p}>{text.t}</a>
                 {(note || entry.f) && <small>{note}{note && entry.f ? ' · ' : ''}{entry.f ? <a href={entry.f.u} target="_blank" rel="noreferrer">{tr('Fuente', 'Source')}: {entry.f.t}</a> : null}</small>}
               </div>
             </li>;

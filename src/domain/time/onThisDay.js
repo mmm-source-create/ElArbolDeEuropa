@@ -52,7 +52,7 @@ const vitalTitle = (title, tipo, locale) => {
 
 
 // person(id) → {es: {nombre, path}, en: {nombre, path}} or null; territory(name) and title(name) → English.
-export function onThisDayDays({personas = [], eventos = [], person, territory = name => name, title = name => name}) {
+export function onThisDayDays({personas = [], eventos = [], person, territory = name => name, title = name => name, eventPage = () => null}) {
   const index = ephemeridesIndex(personas, eventos);
   const events = new Map(eventos.map(e => [e.id, e]));
   const target = event => event?.destino?.id || event?.personas?.[0];
@@ -125,6 +125,9 @@ export function onThisDayDays({personas = [], eventos = [], person, territory = 
         const k = event.tipo === 'nacimiento' || event.tipo === 'fallecimiento' ? event.tipo : 'acontecimiento';
         entry = line(k, id, vitalTitle(event.titulo.es, event.tipo, 'es'), vitalTitle(event.titulo.en, event.tipo, 'en'), who);
       }
+      // 8.2.0: an event with a page of its own opens it from the title (the portrait keeps the person).
+      const page = eventPage(item.evento);
+      if (page) entry = {...entry, es: {...entry.es, e: page.es}, en: {...entry.en, e: page.en}};
       push(item, {...entry, ...source}, item.evento);
     }
   }
