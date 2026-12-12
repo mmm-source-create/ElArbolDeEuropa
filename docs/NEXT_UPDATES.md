@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[8.2.1](releases/8.2.1.md) conecta el laboratorio con el mapa animado de Moving Polygons: reproducir, pausar y saltar a un capítulo ya funcionan, y el mapa carga con un solo clic.
+
 [8.2.0](releases/8.2.0.md) enlaza los acontecimientos desde «Hoy en la Historia», la cronología del Atlas, las fichas de sus protagonistas («Estuvo presente en») y la primera mención de su nombre en biografías, historias y otras páginas de acontecimientos. Siguiente: imágenes y un segundo lote de acontecimientos (8.3.0). / Event pages are now linked from Today in History, the Atlas chronology, the people who took part and the first mention in biographies and stories.
 
 [8.1.0](releases/8.1.0.md) estrena las páginas de acontecimientos (`/es/eventos`, `/en/events`): catorce, de las Navas de Tolosa a Waterloo, con fecha del modelo, fuentes, protagonistas, casas, territorios e historias. Siguiente: enlazarlas desde biografías, historias, «Hoy en la Historia», la cronología del Atlas y el laboratorio (8.2.0). / Fourteen events now have their own page. Next: link them from across the site.
