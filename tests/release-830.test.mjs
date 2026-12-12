@@ -17,6 +17,7 @@ import {HOUSES_830,HOUSES_830_EN,CONNECTIONS_830,CONNECTIONS_830_EN} from '../sr
 import {PORTRAITS_830} from '../src/data/imagenesPersonas830.js';
 import {PORTRAITS_830_EN} from '../src/features/english/portraits830.js';
 import {escudoDe} from '../src/content/dinastias/escudos.js';
+import {homeSearchResults} from '../src/features/public/homeSearch.js';
 const people=new Map(PERSONAS.map(p=>[p.id,p]));
 function ancestors(id){const result=new Set(),queue=[id];while(queue.length){const p=people.get(queue.pop());for(const x of [p?.padre,p?.madre])if(x&&!result.has(x)){result.add(x);queue.push(x);}}return result;}
 test('8.3.0: Wolfgang connects upwards to Rupert and downwards to Philip Louis through both parents',()=>{
@@ -114,4 +115,12 @@ test('8.3.0: generated English search includes all new profiles and the Stewart 
  for(const id of MANIFEST.new){const p=catalogue.find(p=>p.id===id);assert(p&&index.some(x=>x.path===p.path),id);}
  assert(index.find(p=>p.path==='/en/dynasty/stuart').aliases.includes('Stewart'));
  assert(index.find(p=>p.path==='/en/person/charles-i-of-england').aliases.includes('Stewart'));
+ for(const locale of ['es','en']){
+  const items=JSON.parse(readFileSync(`public/catalogos/search-${locale}.json`)).items;
+  const results=homeSearchResults(items,'Stewart');
+  assert.equal(results[0].type,'dynasty',locale);
+  assert.equal(results[0].path,locale==='en'?'/en/dynasty/stuart':'/es/dinastia/estuardo');
+  assert(results.some(p=>p.type==='person'),locale);
+ }
+ assert.equal(homeSearchResults(index,'Charles I of England')[0].path,'/en/person/charles-i-of-england');
 });
