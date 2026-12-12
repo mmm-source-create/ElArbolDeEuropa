@@ -53,7 +53,8 @@ test('el render de la ficha incluye crisis y enlaces utilizables sin cargar el A
  const territorio={nombre,naturaleza:'entidad',gobiernos:PERSONAS.flatMap(p=>(p.gobiernos||[]).filter(g=>g.territorio===nombre).map(g=>({...g,persona:ref(p)}))),sucesiones:{relevos:prepared.relevos.filter(r=>r.territorio===nombre),crisis:prepared.crisis.filter(c=>c.territorios.includes(nombre))}};
  const html=renderToStaticMarkup(React.createElement(Sucesion,{territorio}));
  assert.match(html,/id="crisis-jacoba-1417"/);assert.match(html,/href="\/es\/persona\/jacoba-de-baviera"/);
- assert.match(html,/atlas=1&amp;persona=JACOBA/);assert.match(html,/Por qué cambió el gobierno/);
+  // 8.3.5: the profile address when the slug is known.
+ assert.match(html,/\/es\/persona\/[^"]+\?atlas=1"|atlas=1&amp;persona=JACOBA/);assert.match(html,/Por qué cambió el gobierno/);
  assert.doesNotMatch(html,/undefined|NaN/);
  assert.match(html,/type="checkbox"/);
 });

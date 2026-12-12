@@ -41,6 +41,7 @@ compilar, empieza por el [README del proyecto](../README.md).
 - [7.7.0: la casa real danesa y sus reinas](releases/7.7.0.md).
 - [7.8.0: los Piast de Gran Polonia, Mazovia y Cuyavia](releases/7.8.0.md).
 - [Plan de la V8: enlaces dentro de los textos y páginas de acontecimientos](v8/plan-v8.md).
+- [8.3.5: indexación coherente (fichas territoriales vacías y enlaces al Atlas)](releases/8.3.5.md).
 - [8.3.4: arreglos del Site Scan de Bing y plan SEO/GEO](releases/8.3.4.md).
 - [8.2.2: cover, selector y acontecimientos del laboratorio](releases/8.2.2.md).
 - [8.2.1: el laboratorio controla el mapa animado de Moving Polygons](releases/8.2.1.md).

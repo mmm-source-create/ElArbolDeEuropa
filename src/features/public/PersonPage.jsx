@@ -87,7 +87,9 @@ export function PersonContent({ persona, locale = 'es', path, onExplore }) {
   const en = locale === 'en';
   const label = (es, english) => en ? english : es;
   const profilePath = path || rutaEntidad('persona', persona.slug);
-  const atlasPath = en ? `/en?atlas=1&familia=${encodeURIComponent(persona.id)}` : `${profilePath}?atlas=1`;
+  // 8.3.5: the Atlas opens on the profile's own address, whose HTML already
+  // declares that canonical; /en?atlas=1&… served the home page and its canonical.
+  const atlasPath = en ? `${profilePath}?atlas=1&familia=${encodeURIComponent(persona.id)}` : `${profilePath}?atlas=1`;
   const peoplePath = en ? '/en/people' : '/es/personas';
   const sourcePath = en ? '/en/methodology' : '/es/fuentes';
   const biography=persona.biografiaExtensa?.length?persona.biografiaExtensa:[{titulo:label('Trayectoria','Life and career'),texto:(en?persona.biografia||persona.summary:persona.biografia||persona.resumen)||label('La documentación biográfica disponible es limitada.','The available biographical record is limited.')}];
