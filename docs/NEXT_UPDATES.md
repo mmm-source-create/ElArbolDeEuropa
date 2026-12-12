@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[8.3.4](releases/8.3.4.md) corrige los avisos del Site Scan de Bing (245 páginas con imágenes sin `alt`, 243 títulos de más de 70 caracteres y 6 páginas sin `<h1>`) y añade al [plan de la V8](v8/plan-v8.md) un plan SEO/GEO. Siguiente: 8.3.5, indexación y coherencia (vistas `?atlas=`, fichas vacías como Colonia); después la 8.4.0 de la V8. / Fixes the Bing site scan warnings and adds an SEO/GEO plan to the V8 plan. Next: 8.3.5, indexing consistency; then 8.4.0.
+
 [8.3.3](releases/8.3.3.md) revisa el mapa del Sacro Imperio: Italia imperial completa (Toscana, Génova, Lucca, Trento, Marca Trevisana, Romaña hasta 1278, Parma desde 1718), Estados miembros enteros y capa gris sin contorno. / Holy Roman Empire map: complete imperial Italy, whole member states, grey overlay.
 
 [8.3.2](releases/8.3.2.md) revisa las fronteras entre Inglaterra y Francia de 1154 a 1453: vasallos aquitanos, Irlanda desde 1172, Nantes, Évreux, Chinon, Angulema, Bayona y la Sola, Cherburgo, Rouen y Guyena. / England–France borders 1154–1453 checked and corrected.

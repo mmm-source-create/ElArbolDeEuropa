@@ -1,11 +1,15 @@
 import {resolveHostingRoute, securityHeaders} from './routing.js';
 import {metadataFromHtml, recordFromHtml, spanishRecordRoute} from '../src/utils/staticMetadata.js';
+import {CHALLENGE_PUBLIC, isChallengePath} from '../src/features/desafio/visibility.js';
 
 function secure(response, request, env) {
   const headers = new Headers(response.headers);
   headers.set('X-EADE-Routing', 'compatibility-worker');
   for (const [key, value] of securityHeaders(new URL(request.url).pathname)) headers.set(key, value);
   if (/^\/embed\/(?:persona\/[^/]+\/?|arbol\/?)$/.test(new URL(request.url).pathname)) headers.delete('X-Frame-Options');
+  // 8.3.4: the hidden Challenge is served as the application shell; its noindex
+  // was only added by JavaScript, so Bing listed it as a page without <h1>.
+  if (!CHALLENGE_PUBLIC && isChallengePath(new URL(request.url).pathname)) headers.set('X-Robots-Tag', 'noindex, follow');
   if (env.DEPLOYMENT_ENV !== 'production' || new URL(request.url).hostname.endsWith('.workers.dev')) headers.set('X-Robots-Tag', 'noindex, nofollow');
   return new Response(request.method === 'HEAD' ? null : response.body, {status: response.status, statusText: response.statusText, headers});
 }

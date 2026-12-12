@@ -31,7 +31,7 @@ if(sample)await fs.rm(target,{recursive:true,force:true});
 const stats={version:JSON.parse(await fs.readFile('package.json','utf8')).version,mode:sample?'sample':'full',counts:{persona:0,dinastia:0,territorio:0,historia:0,english:0,catalogo:0},pages:[],assets:{}};
 try {
  await build({configFile:false,root,publicDir:false,logLevel:'error',build:{ssr:'src/features/public/ssg-entry.jsx',outDir:path.join(temp,'renderer'),emptyOutDir:true,minify:false,rolldownOptions:{output:{entryFileNames:'entry.mjs'}}}});
- const {renderPage,renderNotFound}=await import(pathToFileURL(path.join(temp,'renderer/entry.mjs')).href);
+ const {renderPage,renderNotFound,renderPrivacy}=await import(pathToFileURL(path.join(temp,'renderer/entry.mjs')).href);
  for(const route of routes) {
   const assets=await withCssBundle(dist,assetsForStaticPage(manifest,route.kind,route.path),{write:true,shell});
   // 6.1.0: the home map is the largest element of the first view and was found
@@ -64,6 +64,13 @@ try {
   const htmlEn=makeStaticDocument(shell,renderedEn,null,notFoundAssets);
   if(!/This branch does not exist/.test(htmlEn)||!/<html lang="en">/.test(htmlEn)||!/noindex,follow/.test(htmlEn))throw new Error('The English 404 page does not meet its contract');
   await fs.writeFile(path.join(dist,'404-en.html'),htmlEn);
+  // 8.3.4: the privacy page in both languages, as static HTML with its <h1>.
+  for(const locale of ['es','en']) {
+   const html=makeStaticDocument(shell,renderPrivacy(locale,siteUrl),null,notFoundAssets);
+   if(!/<h1\b/.test(html)||!/<link rel="canonical"/.test(html))throw new Error(`La página de privacidad (${locale}) no contiene el contrato esperado`);
+   const out=path.join(dist,locale==='en'?'en/privacy':'es/privacidad','index.html');
+   await fs.mkdir(path.dirname(out),{recursive:true});await fs.writeFile(out,html);
+  }
  }
  if(await fs.readFile(path.join(dist,'index.html'),'utf8')!==shell)throw new Error('Se ha alterado el shell dinámico');
  await fs.writeFile(path.join(sample?target:dist,sample?'report.json':'ssg-report.json'),JSON.stringify(stats,null,2));

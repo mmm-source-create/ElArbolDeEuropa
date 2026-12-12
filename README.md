@@ -1,5 +1,7 @@
 # El Árbol de Europa
 
+**8.3.4 · Arreglos SEO de Bing / Bing SEO fixes.** Títulos de 70 caracteres como máximo, texto alternativo en retratos y logotipo, página de privacidad estática con su título y el Desafío oculto fuera del índice. Incluye el [plan SEO/GEO](docs/v8/plan-v8.md#plan-seogeo-añadido-el-12-de-diciembre-de-2026). Véase el [informe](docs/releases/8.3.4.md). / Titles up to 70 characters, alt text on portraits and logo, static privacy page, hidden Challenge out of the index, and an SEO/GEO plan.
+
 **8.3.3 · Mapa del Sacro Imperio / Holy Roman Empire map.** La capa del Imperio incluye ya toda la Italia imperial (Toscana, Génova, Lucca, Trento…), dibuja enteros los Estados miembros (Pomerania, Lorena, Saboya, Tirol…) y pasa a un gris sin contorno. Véase el [informe](docs/releases/8.3.3.md). / Complete imperial Italy, whole member states and a neutral grey overlay.
 
 **8.3.2 · Inglaterra y Francia en el mapa / England and France on the map.** Revisión de las posesiones inglesas de 1154 a 1453: vasallos aquitanos en tonos ingleses, señorío de Irlanda desde 1172, Bayona y la Sola inglesas hasta 1451, Cherburgo (1378–1393), Rouen (1419) y Guyena (1451–1453). Véase el [informe](docs/releases/8.3.2.md). / English possessions 1154–1453 checked and corrected.

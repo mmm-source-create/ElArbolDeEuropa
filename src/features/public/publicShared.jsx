@@ -86,7 +86,7 @@ export function PersonaMiniCard({ persona, compact = false, locale = 'es' }) {
   return (
     <a className={`public-person-card${compact ? " is-compact" : ""}`} href={persona.path || rutaEntidad("persona", persona.slug)}>
       {image ? (
-        <span className="public-person-thumb"><img src={image.src} srcSet={image.srcSet} sizes={compact ? "44px" : "58px"} width={image.width} height={image.height} alt="" loading="lazy" decoding="async" style={{ objectPosition: image.position }} /></span>
+        <span className="public-person-thumb"><img src={image.src} srcSet={image.srcSet} sizes={compact ? "44px" : "58px"} width={image.width} height={image.height} alt={`${locale === 'en' ? 'Portrait of' : 'Retrato de'} ${persona.nombre}`} aria-hidden="true" loading="lazy" decoding="async" style={{ objectPosition: image.position }} /></span>
       ) : (
         <span className="public-person-thumb is-placeholder"><Crown size={18} /></span>
       )}

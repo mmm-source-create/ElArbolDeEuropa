@@ -97,7 +97,7 @@ function DailyPerson({locale}) {
   const text = en ? person.en : person.es;
   const dates = documentaryLife(person,locale).replace(/^\?\s*–\s*\?$/, '');
   return <section className="home-daily public-section" aria-label={copy.dailyEyebrow}>
-    <a className="home-daily-art" href={text.path} tabIndex={-1} aria-hidden="true"><Portrait id={person.id} sizes="(max-width: 760px) 100vw, 360px"/></a>
+    <a className="home-daily-art" href={text.path} tabIndex={-1} aria-hidden="true"><Portrait id={person.id} name={text?.nombre || person.nombre} locale={locale} sizes="(max-width: 760px) 100vw, 360px"/></a>
     <div className="home-daily-copy">
       <span className="home-eyebrow">{copy.dailyEyebrow}</span>
       <h2><a href={text.path}>{text.nombre}</a></h2>
@@ -133,7 +133,7 @@ export function HomeContent({ data = HOME_DATA, locale = "es", title, onEnterAtl
   const [rulersEyebrow, rulersTitle] = copy.rulers(year, rulers?.total || 0);
 
   const personCard = (person, index) => <a className="home-feature-card home-feature-person" href={person.path || `/es/persona/${encodeURIComponent(person.slug)}`}>
-    <div className="home-feature-art"><Portrait id={person.id}/><span className="home-feature-index">{String(index + 1).padStart(2, '0')}</span><span className="home-feature-arrow"><ArrowRight size={19}/></span></div>
+    <div className="home-feature-art"><Portrait id={person.id} name={person.nombre} locale={locale}/><span className="home-feature-index">{String(index + 1).padStart(2, '0')}</span><span className="home-feature-arrow"><ArrowRight size={19}/></span></div>
     <div className="home-feature-copy"><span>{en ? person.role || 'Historical profile' : (person.dinastia && person.dinastia !== 'Sin casa identificada' ? person.dinastia : person.titulo)}</span><h3>{person.nombre}</h3><p>{documentaryLife(person,locale)}</p></div>
   </a>;
   const dynastyCard = dynasty => <a className="home-feature-card home-feature-dynasty" href={dynasty.path || `/es/dinastia/${encodeURIComponent(dynasty.slug)}`}>
@@ -141,7 +141,7 @@ export function HomeContent({ data = HOME_DATA, locale = "es", title, onEnterAtl
     <div className="home-feature-copy"><span>{dynasty.total} {copy.members}</span><h3>{dynasty.nombre}</h3><p>{en ? dynasty.description : dynasty.resumen}</p></div>
   </a>;
   const storyCard = (story, index) => <a className={`home-feature-card home-feature-story story-tone-${index % 3}`} href={story.path || `/es/historia/${encodeURIComponent(story.slug)}`}>
-    <div className="home-feature-art"><Portrait id={story.retrato || STORY_PORTRAITS[story.id]} className="home-story-portrait"/><span className="home-story-chapters"><BookOpen size={14}/>{story.pasos} {copy.chapters}</span><span className="home-feature-arrow"><ArrowRight size={19}/></span></div>
+    <div className="home-feature-art"><Portrait id={story.retrato || STORY_PORTRAITS[story.id]} locale={locale} className="home-story-portrait"/><span className="home-story-chapters"><BookOpen size={14}/>{story.pasos} {copy.chapters}</span><span className="home-feature-arrow"><ArrowRight size={19}/></span></div>
     <div className="home-feature-copy"><span>{copy.guided}</span><h3>{en ? story.nombre : story.titulo}</h3><p>{en ? story.description : story.subtitulo || story.descripcion}</p></div>
   </a>;
 
@@ -162,7 +162,7 @@ export function HomeContent({ data = HOME_DATA, locale = "es", title, onEnterAtl
           {!!rulers?.people?.length || !!rulers?.personas?.length ? <aside className="home-atlas-rulers" aria-label={rulersEyebrow}>
             <span className="home-eyebrow">{rulersEyebrow}</span>
             <h2>{rulersTitle}</h2>
-            <ul>{(en ? rulers.people : rulers.personas).map(r => <li key={r.id}><a href={r.path || `/es/persona/${r.slug}`}><Portrait id={r.id} className="home-atlas-ruler-portrait" sizes="48px"/><span><strong>{r.nombre}</strong><small>{en ? r.territory : r.territorio} · {en ? r.from : r.desde}–{en ? r.to : r.hasta}</small></span></a></li>)}</ul>
+            <ul>{(en ? rulers.people : rulers.personas).map(r => <li key={r.id}><a href={r.path || `/es/persona/${r.slug}`}><Portrait id={r.id} name={r.nombre} locale={locale} className="home-atlas-ruler-portrait" sizes="48px"/><span><strong>{r.nombre}</strong><small>{en ? r.territory : r.territorio} · {en ? r.from : r.desde}–{en ? r.to : r.hasta}</small></span></a></li>)}</ul>
           </aside> : null}
           <nav className="home-atlas-years" aria-label={copy.travel}>
             <span className="home-eyebrow">{copy.travel}</span>

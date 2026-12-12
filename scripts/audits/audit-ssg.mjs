@@ -75,6 +75,13 @@ async function auditBuild(root=process.cwd()) {
   } catch(error) {errors.push(`${route.path}: ${error.message}`);}
  }
  const expected=new Set(routes.map(r=>r.path));
+ // 8.3.4: the privacy page is static HTML too, outside the sitemap routes.
+ for(const page of ['/es/privacidad','/en/privacy']) {
+  expected.add(page);
+  try { const html=await fs.readFile(path.join(dist,page.slice(1),'index.html'),'utf8');
+   if(!/<h1\b/.test(html)||!/<link rel="canonical"/.test(html))errors.push(`${page}: sin <h1> o sin canónica`);
+  } catch { errors.push(`${page}: falta el HTML estático`); }
+ }
  // Detecta fichas obsoletas y páginas dinámicas generadas accidentalmente.
  async function inspect(dir,prefix='/es') {
   for(const entry of await fs.readdir(dir,{withFileTypes:true})) {

@@ -5,13 +5,15 @@ import {OG_DEFAULT_IMAGE, OG_DEFAULT_IMAGE_EN, OG_IMAGE_SIZE} from './ogImages.j
 import {dayTitle,dayDescription,dayPath} from './onThisDayDates.js';
 import {INFO_META} from './infoPages.js';
 import {eventFromCatalogSlug,eventPath,EVENT_INDEX,EVENT_INDEX_SLUG} from '../../content/eventos/rutas.js';
-import {personTitle,personDescription,dynastyTitle,territoryTitle,entityDescription,clip} from './seoText.js';
+import {personTitle,personDescription,dynastyTitle,territoryTitle,entityDescription,clip,limitTitle} from './seoText.js';
 export {DEFAULT_SITE_URL} from '../../app/siteConfig.js';
 // 6.0.10: Cloudflare serves both homes without the trailing slash (/es/ answers
 // with a redirect), so the canonical URLs and alternates use /es and /en.
 export const canonicalPath=path=>path==='/es/'?'/es':path==='/en/'?'/en':path;
 // 6.2.0: every page shares the site card in its language.
 export function publicMeta({title,description,path='/es/',imageAlt},siteUrl=DEFAULT_SITE_URL) {
+ // 8.3.4: no title over 70 characters (Bing), whatever page builds it.
+ title=limitTitle(title);
  const canonical=new URL(canonicalPath(path),siteUrl).href;
  const lang=path.startsWith('/en/')||path==='/en'?'en':'es';
  const imageUrl=new URL(lang==='en'?OG_DEFAULT_IMAGE_EN:OG_DEFAULT_IMAGE,siteUrl).href;
@@ -50,9 +52,9 @@ export function entityMeta(kind,data,slug) {
 }
 
 // 6.1.0: the English home says what the site is, like the Spanish one.
-export const ENGLISH_HOME_TITLE='The Tree of Europe | Family tree of European royalty and historical atlas';
+export const ENGLISH_HOME_TITLE='The Tree of Europe | European royal family tree and historical atlas';
 // Same strings as the client components (HomePage, CatalogPage, PeopleIndexPage).
-export const HOME_META={title:'El Árbol de Europa | Árbol genealógico de la realeza europea y atlas histórico',description:'Árbol genealógico interactivo de las casas reales y nobles de Europa (1200–1800): parentescos, reinados, mapa histórico año a año, biografías y fuentes.',path:'/es'};
+export const HOME_META={title:'El Árbol de Europa | Árbol genealógico de la realeza y atlas histórico',description:'Árbol genealógico interactivo de las casas reales y nobles de Europa (1200–1800): parentescos, reinados, mapa histórico año a año, biografías y fuentes.',path:'/es'};
 export const CATALOG_META={
  personas:{title:`Personas — ${SITE_NAME}`,description:'Busca por nombre, título, dinastía o territorio.',path:'/es/personas'},
  dinastias:{title:`Dinastías — ${SITE_NAME}`,description:'Explora el origen de las casas, sus ramas, herencias y conexiones con las personas del Atlas.',path:'/es/dinastias'},

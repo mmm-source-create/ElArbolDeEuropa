@@ -11,10 +11,19 @@ const STORY_PORTRAITS = {borgona: 'CAR1BORG', emperadores: 'CARLOS5', 'cien-anos
 const TABS_ES = [{value: 'people', label: 'Personas'}, {value: 'stories', label: 'Historias'}];
 const TABS_EN = [{value: 'people', label: 'People'}, {value: 'stories', label: 'Stories'}];
 
-export function Portrait({id, className = '', sizes = '(max-width: 650px) 76vw, 300px'}) {
+// 8.3.4: every image carries a text alternative (Bing flags an empty alt as
+// missing). The wrapper stays aria-hidden, so screen readers do not repeat the
+// name printed next to the portrait.
+export function portraitAlt(image, name, locale = 'es') {
+  const en = locale === 'en';
+  if (name) return `${en ? 'Portrait of' : 'Retrato de'} ${name}`;
+  return (!en && image?.alt) || (en ? 'Portrait' : 'Retrato');
+}
+
+export function Portrait({id, name, locale = 'es', className = '', sizes = '(max-width: 650px) 76vw, 300px'}) {
   const image = IMAGENES_PERSONAS[id];
   return <span className={`home-portrait ${className}`} aria-hidden="true">{image
-    ? <img {...responsiveImage(image.archivo, sizes)} alt="" loading="lazy" decoding="async" style={{objectPosition: image.encuadre || image.posicion || '50% 20%'}}/>
+    ? <img {...responsiveImage(image.archivo, sizes)} alt={portraitAlt(image, name, locale)} loading="lazy" decoding="async" style={{objectPosition: image.encuadre || image.posicion || '50% 20%'}}/>
     : <Crown size={64} strokeWidth={.65}/>}</span>;
 }
 
@@ -109,11 +118,11 @@ export default function HomeDiscovery({people = [], stories = [], locale = 'es',
   const [active, setActive] = useState(people.length ? 'people' : 'stories');
   const id = useId(), en = locale === 'en';
   const peopleCard = (person, index) => <a className="home-feature-card home-feature-person" href={person.path || `/es/persona/${encodeURIComponent(person.slug)}`}>
-    <div className="home-feature-art"><Portrait id={person.id}/><span className="home-feature-index">{String(index + 1).padStart(2, '0')}</span><span className="home-feature-arrow"><ArrowRight size={19}/></span></div>
+    <div className="home-feature-art"><Portrait id={person.id} name={person.nombre} locale={locale}/><span className="home-feature-index">{String(index + 1).padStart(2, '0')}</span><span className="home-feature-arrow"><ArrowRight size={19}/></span></div>
     <div className="home-feature-copy"><span>{en ? person.role || 'Historical profile' : (person.dinastia && person.dinastia !== 'Sin casa identificada' ? person.dinastia : person.titulo)}</span><h3>{person.nombre}</h3><p>{en ? documentaryLife(person,locale).replace('Fechas no documentadas', 'Dates not recorded').replace('antes de ', 'before ').replace('después de ', 'after ') : documentaryLife(person,locale)}</p></div>
   </a>;
   const storyCard = (story, index) => <a className={`home-feature-card home-feature-story story-tone-${index % 3}`} href={story.path || `/es/historia/${encodeURIComponent(story.slug)}`}>
-    <div className="home-feature-art"><Portrait id={STORY_PORTRAITS[story.id]} className="home-story-portrait"/><span className="home-story-chapters"><BookOpen size={14}/>{story.pasos} {en ? 'chapters' : 'capítulos'}</span><span className="home-feature-arrow"><ArrowRight size={19}/></span></div>
+    <div className="home-feature-art"><Portrait id={STORY_PORTRAITS[story.id]} locale={locale} className="home-story-portrait"/><span className="home-story-chapters"><BookOpen size={14}/>{story.pasos} {en ? 'chapters' : 'capítulos'}</span><span className="home-feature-arrow"><ArrowRight size={19}/></span></div>
     <div className="home-feature-copy"><span>{en ? 'Guided journey' : 'Recorrido guiado'}</span><h3>{en ? story.nombre : story.titulo}</h3><p>{en ? story.description : story.subtitulo || story.descripcion}</p></div>
   </a>;
   if (!people.length && !stories.length) return null;

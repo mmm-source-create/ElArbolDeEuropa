@@ -7,10 +7,16 @@ import {SUPPORT_URL} from '../../app/siteConfig.js';
 import './public.css';
 import '../../styles/theme.css';
 
+// 8.3.4: shared by the page and its static HTML (ssg-entry.jsx).
+export function privacyMeta(locale='es') {
+ const en=locale==='en';
+ return {title:`${en?'Privacy':'Privacidad'} — ${en?'The Tree of Europe':'El Árbol de Europa'}`,description:en?'How this site handles browser data, performance metrics and correction emails.':'Cómo trata este sitio los datos del navegador, las métricas de rendimiento y los correos de corrección.',path:en?'/en/privacy':'/es/privacidad'};
+}
+
 export default function PrivacyPage({locale='es'}) {
  const en=locale==='en',path=en?'/en/privacy':'/es/privacidad';
  const title=en?'Privacy':'Privacidad';
- usePublicMeta({title:`${title} — ${en?'The Tree of Europe':'El Árbol de Europa'}`,description:en?'How this site handles browser data, performance metrics and correction emails.':'Cómo trata este sitio los datos del navegador, las métricas de rendimiento y los correos de corrección.',path});
+ usePublicMeta(privacyMeta(locale));
  const contact=<a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>;
  return <div className="public-site"><SiteHeader locale={locale} pathname={path}/><main className="public-main public-info-page privacy-page">
   <nav className="public-breadcrumbs" aria-label={en?'Breadcrumb':'Migas de pan'}><a href={en?'/en':'/es'}>{en?'Home':'Inicio'}</a><span aria-hidden="true">›</span><span aria-current="page">{title}</span></nav>
