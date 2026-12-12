@@ -2,6 +2,7 @@
 
 ## Serie 8
 
+- [8.3.2: fronteras de Inglaterra y Francia, 1154–1453](releases/8.3.2.md).
 - [8.3.1: 34 acontecimientos ilustrados en español e inglés](releases/8.3.1.md).
 - [Plan V8](v8/plan-v8.md).
 

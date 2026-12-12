@@ -600,7 +600,9 @@
       "Dresden",
       "Dreux",
       "Drijeva",
+      "Drogheda",
       "Dubica",
+      "Dublin",
       "Dubrovnik_Konavle",
       "Dumbarton",
       "Dumfries",
@@ -715,6 +717,7 @@
       "Ferrol",
       "Figueira",
       "Filambres_Range",
+      "Fingal",
       "Finike",
       "Finisterre",
       "Flix",
@@ -1339,6 +1342,7 @@
       "Narni",
       "Nas",
       "Navalucillos",
+      "Navan",
       "Navia_de_Suarna",
       "Navskov",
       "Nawa",
@@ -1953,6 +1957,7 @@
       "Trencin",
       "Trgoviste_Ser",
       "Trikala",
+      "Trim",
       "Tripoli_Syria",
       "Tripolitsa",
       "Trivento",
@@ -2092,6 +2097,7 @@
       "Walden",
       "Waldsee",
       "Warrada",
+      "Waterford",
       "Weiz",
       "Wells",
       "Wels",
@@ -2993,10 +2999,10 @@
       "note": "Ámbito regional de Connacht para los gobiernos anteriores a 1200.  Escala comarcal aproximada; se preservan los títulos y las fechas de gobierno de la ficha."
     },
     {
-      "name": "Leinster · 1126–1199 · atlas medieval 20",
+      "name": "Leinster · 1126–1171 · atlas medieval 20",
       "identity": "Leinster",
       "from": 1126,
-      "through": 1199,
+      "through": 1171,
       "ids": [
         "Athy",
         "Carlow",
@@ -3019,6 +3025,90 @@
       "precision": "documented_regional_approximation",
       "limitedCore": true,
       "note": "Ámbito regional de Leinster para los gobiernos anteriores a 1200.  Escala comarcal aproximada; se preservan los títulos y las fechas de gobierno de la ficha."
+    },
+    {
+      "name": "Leinster · 1172–1176 · atlas medieval 20b",
+      "identity": "Leinster",
+      "from": 1172,
+      "through": 1176,
+      "ids": [
+        "Athy",
+        "Carlow",
+        "Cullahill",
+        "Daingean",
+        "Dunamase",
+        "Ferns",
+        "Kildare",
+        "Kilkenny",
+        "Naas",
+        "New_Ross"
+      ],
+      "governmentTerritories": [
+        "Leinster"
+      ],
+      "sourceKeys": [
+        "ireland",
+        "windsor1175"
+      ],
+      "precision": "documented_regional_approximation",
+      "limitedCore": true,
+      "note": "Leinster de Richard de Clare (Strongbow), heredero de Diarmait desde 1171 y vasallo de Enrique II; Wexford queda en manos del rey. Escala comarcal aproximada; se preservan los títulos y las fechas de gobierno de la ficha."
+    },
+    {
+      "name": "Irlanda · 1172–1176 · atlas medieval 20c",
+      "identity": "Irlanda",
+      "from": 1172,
+      "through": 1176,
+      "ids": [
+        "Dublin",
+        "Fingal",
+        "Waterford",
+        "Wexford",
+        "Trim",
+        "Navan",
+        "Drogheda"
+      ],
+      "governmentTerritories": [],
+      "sourceKeys": [
+        "windsor1175",
+        "ireland"
+      ],
+      "precision": "documented_regional_approximation",
+      "limitedCore": true,
+      "note": "Señorío de Irlanda del rey de Inglaterra desde la expedición de Enrique II (1171–1172): Dublín, Waterford y Wexford quedan al rey (tratado de Windsor, 1175) y Meath se concede a Hugo de Lacy en 1172. El resto de la isla conserva sus reyes gaélicos. Escala comarcal aproximada."
+    },
+    {
+      "name": "Irlanda · 1177–1199 · atlas medieval 20d",
+      "identity": "Irlanda",
+      "from": 1177,
+      "through": 1199,
+      "ids": [
+        "Dublin",
+        "Fingal",
+        "Waterford",
+        "Wexford",
+        "Trim",
+        "Navan",
+        "Drogheda",
+        "Athy",
+        "Carlow",
+        "Cullahill",
+        "Daingean",
+        "Dunamase",
+        "Ferns",
+        "Kildare",
+        "Kilkenny",
+        "Naas",
+        "New_Ross"
+      ],
+      "governmentTerritories": [],
+      "sourceKeys": [
+        "windsor1175",
+        "ireland"
+      ],
+      "precision": "documented_regional_approximation",
+      "limitedCore": true,
+      "note": "Señorío de Irlanda, concedido a Juan en 1177; incluye el Leinster anglonormando tras la muerte de Strongbow (1176) y Meath. No representa las conquistas parciales de Cork o Limerick ni un dominio de toda la isla. Escala comarcal aproximada."
     },
     {
       "name": "Armenia cilicia · 1187–1199 · atlas medieval 21",
@@ -6067,6 +6157,26 @@
       "note": "Condado de Maine. Desde la coronación de Enrique II en 1154 forma parte de los dominios del rey de Inglaterra, que rinde homenaje al rey de Francia por sus tierras continentales. Escala comarcal aproximada; se preservan los títulos y las fechas de gobierno de la ficha."
     },
     {
+      "name": "Condado de Nantes · 1158–1165 · atlas medieval 77b",
+      "identity": "Inglaterra",
+      "from": 1158,
+      "through": 1165,
+      "ids": [
+        "Guerande",
+        "Nantes"
+      ],
+      "governmentTerritories": [
+        "Inglaterra"
+      ],
+      "sourceKeys": [
+        "nantes1158",
+        "angevin"
+      ],
+      "precision": "documented_regional_approximation",
+      "limitedCore": true,
+      "note": "Condado de Nantes, en manos de Enrique II desde 1158 tras la muerte de su hermano Godofredo; precede a la tutela angevina de toda Bretaña desde 1166. Escala comarcal aproximada."
+    },
+    {
       "name": "Bretaña · 1166–1199 · atlas medieval 77",
       "identity": "Bretaña",
       "from": 1166,
@@ -6394,6 +6504,16 @@
       "title": "Ruth Harvey · estudio de la coyuntura aquitana y de las fidelidades angevinas",
       "url": "https://mucchieditore.it/wp-content/uploads/Extra-Riviste/01Harvey.pdf",
       "locator": "p. 20: defección de Guido de Limoges en 1199, ruptura de los Lusignan y cambio de fidelidades de los señores gascones en 1204. No se prolonga una dependencia uniforme después de esas rupturas."
+    },
+    "windsor1175": {
+      "title": "Encyclopedia.com (Oxford Companion to British History) · Windsor, treaty of",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/windsor-treaty",
+      "locator": "Tratado de 1175: Ruaidrí Ua Conchobair conserva la alta realeza fuera del Leinster y de las ciudades de Dublín, Waterford y Wexford, que quedan a Enrique II; en 1177 Juan recibe el título de señor de Irlanda."
+    },
+    "nantes1158": {
+      "title": "Wikipedia · Geoffrey, Count of Nantes",
+      "url": "https://en.wikipedia.org/wiki/Geoffrey,_Count_of_Nantes",
+      "locator": "Godofredo, hermano de Enrique II, conde de Nantes desde 1156, muere en julio de 1158; Conan IV ocupa la ciudad y la cede a Enrique II ese mismo año."
     }
   },
   "limitations": [
@@ -6401,6 +6521,7 @@
     "Las series se anclan en cambios documentados y conservan expresamente su alcance regional o de núcleo. No constituyen una reconstrucción exhaustiva de todos los estados medievales.",
     "Alemania es una dignidad regia e imperial, no un territorio de dominio directo: no se pinta el Imperio entero como patrimonio del titular.",
     "El recorte del mapa no muestra toda Georgia ni los dominios ayubíes fuera de su marco. La alta realeza irlandesa tampoco se convierte en una posesión insular uniforme.",
-    "Revisión angevina: se recuperan las jurisdicciones interiores de Aquitania y Gascuña como ámbitos locales. La superioridad ducal lleva trama feudal y cortes conservadores en 1189/1199/1202/1204; no se colorean todas las pretensiones ni se prolongan automáticamente hasta 1259. Auvernia conserva sus jurisdicciones eclesiásticas y su transferencia jurídica de 1189."
+    "Revisión angevina: se recuperan las jurisdicciones interiores de Aquitania y Gascuña como ámbitos locales. La superioridad ducal lleva trama feudal y cortes conservadores en 1189/1199/1202/1204; no se colorean todas las pretensiones ni se prolongan automáticamente hasta 1259. Auvernia conserva sus jurisdicciones eclesiásticas y su transferencia jurídica de 1189.",
+    "Revisión de 2026-12-12: Señorío de Irlanda desde 1172 (Dublín, Waterford, Wexford, Meath; Leinster desde 1177) y condado de Nantes en manos de Enrique II desde 1158."
   ]
 }

@@ -2112,6 +2112,36 @@
       "title": "Wikipedia (de) · Friesische Freiheit",
       "url": "https://de.wikipedia.org/wiki/Friesische_Freiheit",
       "locator": "Las tierras frisias libres, «vom Nordwesten der Niederlande über Ostfriesland bis ins Land Wursten», alcanzan su apogeo hacia 1300 y decaen en el siglo XIV con el ascenso de los jefes (Häuptlinge)."
+    },
+    "legoulet1200": {
+      "title": "Encyclopedia.com (Oxford Companion to British History) · Le Goulet, peace of",
+      "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/le-goulet-peace",
+      "locator": "Paz de mayo de 1200: Juan cede a Felipe Augusto el condado de Évreux, el Vexin normando y tierras del Berry (Issoudun, Graçay)."
+    },
+    "chinon1205": {
+      "title": "Encyclopedia.com · Burgh, Hubert de",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/burgh-hubert-de",
+      "locator": "Hubert de Burgh defiende Chinon para Juan contra Felipe Augusto hasta su caída en 1205 (23 de junio); Loches cae antes, en la primavera de 1205."
+    },
+    "angouleme1202": {
+      "title": "Wikipedia · Isabella of Angoulême",
+      "url": "https://en.wikipedia.org/wiki/Isabella_of_Angoul%C3%AAme",
+      "locator": "A la muerte del conde Aymer (16 de junio de 1202) Juan administra Angulema por medio de su gobernador Bartolomé de Le Puy hasta 1216; Isabel recupera el condado en 1217."
+    },
+    "rouen1419": {
+      "title": "Wikipedia · Siege of Rouen (1418–1419)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Rouen_(1418%E2%80%931419)",
+      "locator": "Asedio del 29 de julio de 1418 al 19 de enero de 1419; tras la rendición de Rouen los ingleses ocupan el resto de la Alta Normandía."
+    },
+    "cherbourg-navarre": {
+      "title": "Encyclopaedia Britannica (1911) · Charles III, King of Navarre",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Charles_III._(King_of_Navarre)",
+      "locator": "Carlos II de Navarra entrega Cherburgo a Ricardo II (1378); su hijo Carlos III lo recupera en 1393."
+    },
+    "guyenne1451": {
+      "title": "Luminarium Encyclopedia · The loss of Guienne",
+      "url": "https://luminarium.org/encyclopedia/lossofguienne.htm",
+      "locator": "Burdeos se rinde el 30 de junio de 1451 y Bayona, última plaza inglesa, el 20 de agosto; Talbot recupera Burdeos y el Bordelés en octubre de 1452 hasta Castillon (1453)."
     }
   },
   "assignments": [
@@ -2406,21 +2436,16 @@
         "Normandía"
       ],
       "ids": [
-        "Arques",
         "Avranches",
         "Bernay",
         "Coutances",
-        "Fecamp",
-        "Gisors",
         "Harcourt",
         "Laigle",
         "Lisieux",
         "Louviers",
         "Mortain",
         "Pont_Audemer",
-        "Rouen",
-        "St_Sauveur",
-        "Tancarville"
+        "St_Sauveur"
       ],
       "sourceKeys": [
         "previous-7c1c63b03f72bf",
@@ -2431,6 +2456,60 @@
       "precision": "regional_approximation",
       "limitedCore": false,
       "name": "Normandía · 1417–1448 · revisión Francia 12",
+      "scopeLabel": "Normandía · 1417–1448"
+    },
+    {
+      "from": 1417,
+      "through": 1418,
+      "identity": "Normandía",
+      "governmentTerritories": [
+        "Francia",
+        "Normandía"
+      ],
+      "ids": [
+        "Arques",
+        "Fecamp",
+        "Gisors",
+        "Rouen",
+        "Tancarville"
+      ],
+      "sourceKeys": [
+        "previous-7c1c63b03f72bf",
+        "previous-7d163a39997882",
+        "fr1453",
+        "rouen1419"
+      ],
+      "note": "Rouen y el País de Caux resisten hasta el asedio de 1418–1419.",
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "name": "Normandía · 1204–1416 · revisión Francia 11 · Alta Normandía 1417–1418",
+      "scopeLabel": "Normandía · 1204–1416"
+    },
+    {
+      "from": 1419,
+      "through": 1448,
+      "identity": "Normandía",
+      "governmentTerritories": [
+        "Inglaterra",
+        "Normandía"
+      ],
+      "ids": [
+        "Arques",
+        "Fecamp",
+        "Gisors",
+        "Rouen",
+        "Tancarville"
+      ],
+      "sourceKeys": [
+        "previous-7c1c63b03f72bf",
+        "previous-7d163a39997882",
+        "fr1453",
+        "rouen1419"
+      ],
+      "note": "Ducado y provincia normanda, sin las islas del Canal. Conquista de 1204; ocupación inglesa de 1417 y recuperación local de 1449–1450; breve apanage de 1465, con regreso al gobierno regio en 1466.",
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "name": "Normandía · 1417–1448 · revisión Francia 12 · Alta Normandía desde 1419",
       "scopeLabel": "Normandía · 1417–1448"
     },
     {
@@ -2605,7 +2684,7 @@
     },
     {
       "from": 1204,
-      "through": 1416,
+      "through": 1377,
       "identity": "Normandía",
       "governmentTerritories": [
         "Francia",
@@ -2629,6 +2708,81 @@
       "precision": "regional_approximation",
       "limitedCore": false,
       "name": "Normandía · 1204–1416 · revisión Francia 18",
+      "scopeLabel": "Normandía · 1204–1416"
+    },
+    {
+      "from": 1378,
+      "through": 1393,
+      "identity": "Normandía",
+      "governmentTerritories": [
+        "Francia",
+        "Normandía"
+      ],
+      "ids": [
+        "Bayeux",
+        "Caen",
+        "Domfront",
+        "Falaise",
+        "Pont_Douilly",
+        "Vire"
+      ],
+      "sourceKeys": [
+        "previous-7c1c63b03f72bf",
+        "previous-7d163a39997882",
+        "fr1453"
+      ],
+      "note": "Ducado y provincia normanda, sin las islas del Canal. Conquista de 1204; ocupación inglesa de 1417 y recuperación local de 1449–1450; breve apanage de 1465, con regreso al gobierno regio en 1466.",
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "name": "Normandía · 1204–1416 · revisión Francia 18 · 1378–1393",
+      "scopeLabel": "Normandía · 1204–1416"
+    },
+    {
+      "from": 1378,
+      "through": 1393,
+      "identity": "Normandía",
+      "governmentTerritories": [
+        "Inglaterra"
+      ],
+      "ids": [
+        "Cherbourg"
+      ],
+      "sourceKeys": [
+        "cherbourg-navarre",
+        "fr1453"
+      ],
+      "note": "Carlos II de Navarra cede Cherburgo a los ingleses en 1378; vuelve a Navarra en 1393.",
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "name": "Normandía · 1204–1416 · revisión Francia 18 · Cherburgo inglés",
+      "scopeLabel": "Normandía · 1204–1416"
+    },
+    {
+      "from": 1394,
+      "through": 1416,
+      "identity": "Normandía",
+      "governmentTerritories": [
+        "Francia",
+        "Normandía"
+      ],
+      "ids": [
+        "Bayeux",
+        "Caen",
+        "Cherbourg",
+        "Domfront",
+        "Falaise",
+        "Pont_Douilly",
+        "Vire"
+      ],
+      "sourceKeys": [
+        "previous-7c1c63b03f72bf",
+        "previous-7d163a39997882",
+        "fr1453"
+      ],
+      "note": "Ducado y provincia normanda, sin las islas del Canal. Conquista de 1204; ocupación inglesa de 1417 y recuperación local de 1449–1450; breve apanage de 1465, con regreso al gobierno regio en 1466.",
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "name": "Normandía · 1204–1416 · revisión Francia 18 · 1394–1416",
       "scopeLabel": "Normandía · 1204–1416"
     },
     {
@@ -2814,17 +2968,18 @@
       "through": 1203,
       "identity": "Normandía",
       "governmentTerritories": [
-        "Inglaterra",
+        "Francia",
         "Normandía"
       ],
       "ids": [
         "Evreux"
       ],
       "sourceKeys": [
+        "legoulet1200",
         "fr1328",
         "fr1453"
       ],
-      "note": "Condado apanagista de Évreux, restituido a la Corona en 1404; después la ocupación inglesa no crea una nueva identidad.",
+      "note": "Condado de Évreux cedido a Felipe Augusto en la paz de Le Goulet (1200), antes de la conquista del resto de Normandía.",
       "precision": "regional_approximation",
       "limitedCore": false,
       "name": "Normandía · 1200–1203 · revisión Francia 26",
@@ -3999,8 +4154,6 @@
       "ids": [
         "Amboise",
         "Chatillon_Sur_Indre",
-        "Chinon",
-        "Loches",
         "Tours"
       ],
       "sourceKeys": [
@@ -4014,6 +4167,28 @@
       "scopeLabel": "Turena · 1200–1203"
     },
     {
+      "from": 1200,
+      "through": 1204,
+      "identity": "Turena",
+      "governmentTerritories": [
+        "Inglaterra"
+      ],
+      "ids": [
+        "Chinon",
+        "Loches"
+      ],
+      "sourceKeys": [
+        "chinon1205",
+        "fr1328",
+        "fr1453"
+      ],
+      "note": "Chinon y Loches resisten por Juan hasta 1205, un año después de la caída de Anjou y Normandía.",
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "name": "Turena · 1200–1203 · revisión Francia 70 · Chinon y Loches",
+      "scopeLabel": "Turena · 1200–1203"
+    },
+    {
       "from": 1204,
       "through": 1359,
       "identity": "Turena",
@@ -4023,8 +4198,6 @@
       "ids": [
         "Amboise",
         "Chatillon_Sur_Indre",
-        "Chinon",
-        "Loches",
         "Tours"
       ],
       "sourceKeys": [
@@ -4035,6 +4208,28 @@
       "precision": "regional_approximation",
       "limitedCore": false,
       "name": "Turena · 1204–1359 · revisión Francia 71",
+      "scopeLabel": "Turena · 1204–1359"
+    },
+    {
+      "from": 1205,
+      "through": 1359,
+      "identity": "Turena",
+      "governmentTerritories": [
+        "Francia"
+      ],
+      "ids": [
+        "Chinon",
+        "Loches"
+      ],
+      "sourceKeys": [
+        "chinon1205",
+        "fr1328",
+        "fr1453"
+      ],
+      "note": "Turena: conquista capeta y posteriores concesiones apanagistas dentro del reino. Sus superficies dispersas no se equiparan a las de Berry o Anjou.",
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "name": "Turena · 1204–1359 · revisión Francia 71 · Chinon y Loches",
       "scopeLabel": "Turena · 1204–1359"
     },
     {
@@ -6092,7 +6287,7 @@
     },
     {
       "from": 1200,
-      "through": 1359,
+      "through": 1201,
       "identity": "Angulema",
       "governmentTerritories": [
         "Angulema"
@@ -6110,6 +6305,51 @@
       "precision": "regional_approximation",
       "limitedCore": false,
       "name": "Angulema · 1200–1514 · revisión Francia 164",
+      "scopeLabel": "Angulema · 1200–1514"
+    },
+    {
+      "from": 1202,
+      "through": 1216,
+      "identity": "Angulema",
+      "governmentTerritories": [
+        "Angulema",
+        "Inglaterra"
+      ],
+      "ids": [
+        "Angouleme",
+        "Chabanais",
+        "Cognac"
+      ],
+      "sourceKeys": [
+        "angouleme1202",
+        "fr1328"
+      ],
+      "note": "Condado de Isabel de Angulema administrado por Juan de Inglaterra desde la muerte del conde Aymer (1202) hasta 1216; Isabel lo recupera en 1217.",
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "name": "Angulema · 1200–1514 · revisión Francia 164 · Juan",
+      "scopeLabel": "Angulema · 1200–1514"
+    },
+    {
+      "from": 1217,
+      "through": 1359,
+      "identity": "Angulema",
+      "governmentTerritories": [
+        "Angulema"
+      ],
+      "ids": [
+        "Angouleme",
+        "Chabanais",
+        "Cognac"
+      ],
+      "sourceKeys": [
+        "fr1328",
+        "fr1453"
+      ],
+      "note": "Condado de Angulema, con sucesión de la rama orleanista y regreso regio con Francisco I; los títulos ducal y condal posteriores no crean nuevas superficies.",
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "name": "Angulema · 1200–1514 · revisión Francia 164 · Isabel",
       "scopeLabel": "Angulema · 1200–1514"
     },
     {
@@ -6676,7 +6916,7 @@
     },
     {
       "from": 1200,
-      "through": 1452,
+      "through": 1450,
       "identity": "Aquitania",
       "governmentTerritories": [
         "Inglaterra",
@@ -6700,6 +6940,73 @@
       "precision": "regional_approximation",
       "limitedCore": false,
       "name": "Aquitania · 1200–1452 · revisión Francia 183",
+      "scopeLabel": "Aquitania · 1200–1452"
+    },
+    {
+      "from": 1451,
+      "through": 1452,
+      "identity": "Aquitania",
+      "governmentTerritories": [
+        "Francia"
+      ],
+      "ids": [
+        "Aire",
+        "Bazas",
+        "Dax",
+        "Mimizan"
+      ],
+      "sourceKeys": [
+        "guyenne1451",
+        "gascon"
+      ],
+      "note": "Conquista francesa de Guyena en 1451; la reconquista de Talbot en 1452 se limita a Burdeos y el Bordelés.",
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "name": "Aquitania · 1200–1452 · revisión Francia 183 · 1451–1452",
+      "scopeLabel": "Aquitania · 1200–1452"
+    },
+    {
+      "from": 1451,
+      "through": 1451,
+      "identity": "Aquitania",
+      "governmentTerritories": [
+        "Francia"
+      ],
+      "ids": [
+        "Belin",
+        "Sauveterre_de_Guyenne"
+      ],
+      "sourceKeys": [
+        "guyenne1451",
+        "gascon"
+      ],
+      "note": "El Bordelés sigue a Burdeos: rendición de 1451.",
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "name": "Aquitania · 1200–1452 · revisión Francia 183 · Bordelés 1451",
+      "scopeLabel": "Aquitania · 1200–1452"
+    },
+    {
+      "from": 1452,
+      "through": 1452,
+      "identity": "Aquitania",
+      "governmentTerritories": [
+        "Inglaterra",
+        "Aquitania",
+        "Ducado de Aquitania"
+      ],
+      "ids": [
+        "Belin",
+        "Sauveterre_de_Guyenne"
+      ],
+      "sourceKeys": [
+        "guyenne1451",
+        "gascon"
+      ],
+      "note": "Reconquista inglesa del Bordelés con Talbot (octubre de 1452) hasta Castillon (1453).",
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "name": "Aquitania · 1200–1452 · revisión Francia 183 · Bordelés 1452",
       "scopeLabel": "Aquitania · 1200–1452"
     },
     {
@@ -23242,12 +23549,15 @@
       "identity": "Ducado de Aquitania",
       "precision": "regional_approximation",
       "governmentTerritories": [
-        "Aquitania"
+        "Inglaterra",
+        "Aquitania",
+        "Ducado de Aquitania"
       ],
       "sourceKeys": [
-        "ign-iberia"
+        "ign-iberia",
+        "gascon"
       ],
-      "note": "Jurisdicciones peninsulares e insulares contrastadas con las cartas del IGN: la unión personal conserva los títulos; las conquistas y cesiones se fechan por superficie y no por el último contorno conocido.",
+      "note": "Jurisdicciones peninsulares e insulares contrastadas con las cartas del IGN: la unión personal conserva los títulos; las conquistas y cesiones se fechan por superficie y no por el último contorno conocido. Labourd, Bayona y Sola forman parte del ducado del rey de Inglaterra hasta 1451.",
       "ids": [
         "Bayonne",
         "Mauleon",
@@ -25890,10 +26200,13 @@
       "identity": "Ducado de Aquitania",
       "precision": "regional_approximation",
       "governmentTerritories": [
-        "Aquitania"
+        "Inglaterra",
+        "Aquitania",
+        "Ducado de Aquitania"
       ],
       "sourceKeys": [
-        "ign-iberia"
+        "ign-iberia",
+        "gascon"
       ],
       "note": "Jurisdicciones peninsulares e insulares contrastadas con las cartas del IGN: la unión personal conserva los títulos; las conquistas y cesiones se fechan por superficie y no por el último contorno conocido.",
       "ids": [

@@ -45,6 +45,11 @@ const TRIBUTARY_TINTS = Object.freeze({
   'granada-castile-jaen': '#F4EC94', 'murcia-castile-alcaraz': '#C9BE3E', 'menorca-mallorca-capdepera': '#C77A73',
   'brittany-angevin': ENGLISH_CROWN_COLOR, 'brittany-mauclerc': ENGLISH_CROWN_COLOR, 'brittany-montfort': ENGLISH_CROWN_COLOR, 'ferrara-papacy':'#B49757', 'urbino-papacy':'#C6A66C', 'naples-papacy':'#BAA373', 'parma-papacy':'#A98B58', 'tunis-hafsid-spain':'#DED174', 'tlemcen-zayyanid-spain':'#D4BE62',
   'hejaz-mamluk': '#D6B47E', 'hejaz-ottoman': '#7FB8A8',
+  // 8.3.2: the counties and viscounties under the Angevin dukes of Aquitaine read
+  // as part of the English king's lands (tints of the English brown), not as neutral grey.
+  'aquitaine-angevin-angulema': '#B98B72', 'aquitaine-angevin-périgord': '#A0705A', 'aquitaine-angevin-vizcondado-de-limoges': '#8E6450',
+  'aquitaine-angevin-la-marche': '#C9A28A', 'aquitaine-angevin-auvernia': '#B98B72', 'aquitaine-angevin-ventadour': '#A0705A',
+  'aquitaine-angevin-vizcondado-de-turena': '#C9A28A', 'aquitaine-angevin-albret': '#B98B72', 'aquitaine-angevin-armagnac': '#8E6450',
 });
 // 6.4.6: a vassal that keeps its own polity colour (Naples, Prussia) shows its
 // overlord in the colour of the pattern's lines, the overlord's map colour.
