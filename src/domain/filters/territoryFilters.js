@@ -45,7 +45,7 @@ export const TERRITORIOS_SUB = {
   Francia: [
     "Albret", "Dreux", "Alençon", "Angulema", "Anjou", "Aquitania", "Artois", "Auxerre", "Auvernia",
     "Berry", "Borgoña", "Borbón", "Boulogne", "Bretaña", "Champaña",
-    "Clermont", "Évreux", "Foix", "Armagnac", "Guisa", "La Marche", "Montpellier", "Nevers",
+    "Clermont", "Évreux", "Foix", "Armagnac", "Rodez", "Guisa", "La Marche", "Montpellier", "Nevers",
     "Orleans", "Poitou", "Toulouse", "Maine", "Normandía", "Ducado de Auvernia", "Ponthieu", "Provenza", "Rethel", "Saint-Pol", "Soissons", "Valois", "Vendôme", "Bearne",
     "Condado de Bigorra", "Vizcondado de Carcasona",
     // 7.5.3

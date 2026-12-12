@@ -1,3 +1,4 @@
+import {HOUSES_830,CONNECTIONS_830} from './houses830.js';
 import {COLLEONI_HISTORY, MARTINENGO_HISTORY} from './colleoni.js';
 import {ALDOBRANDINI_HISTORY} from './aldobrandini.js';
 import {COSSA_642} from './cossa642.js';
@@ -28,7 +29,7 @@ const RAH='https://historia-hispanica.rah.es/';
 const BRITANNICA='https://www.britannica.com/';
 
 // A house history is editorial context. Branches and matrimonial transfers are distinct relations.
-export const HISTORIA_DINASTIAS = {
+const BASE_HISTORIA_DINASTIAS = {
   Aldobrandini: ALDOBRANDINI_HISTORY,
  ...HOUSES_641,
  Cossa:COSSA_642,
@@ -142,6 +143,8 @@ export const HISTORIA_DINASTIAS = {
   },
 };
 
+export const HISTORIA_DINASTIAS={...BASE_HISTORIA_DINASTIAS,...HOUSES_830};
+
 export {DINASTIA_ALIASES} from '../../data/dynastyAliases.js';
 export const TIPOS_RAMAS = {
   alianza_matrimonial:'Alianza matrimonial',
@@ -152,6 +155,7 @@ export const TIPOS_RAMAS = {
 };
 
 export const RAMAS_DINASTICAS = [
+  ...CONNECTIONS_830,
   ...ROSES_HOUSE_RELATIONS,
   ...CONEXIONES_CASAS,
   ...RAMAS_REVISION_CAPETA,

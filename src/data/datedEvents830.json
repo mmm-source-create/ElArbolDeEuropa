@@ -1,0 +1,3499 @@
+[
+  {
+    "id": "key830-nac-stefanpalzsimm",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Esteban del Palatinado-Simmern-Zweibrücken",
+      "en": "Birth of Stephen of Palatinate-Simmern-Zweibrücken"
+    },
+    "personas": [
+      "STEFANPALZSIMM"
+    ],
+    "inicio": {
+      "valor": "1385",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "discutida",
+      "alternativas": [
+        {
+          "valor": "1385-06-13",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "discutida"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Palatinate",
+        "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+        "locator": "Entrada de Esteban del Palatinado-Simmern-Zweibrücken: nacimiento 1385.",
+        "locatorEn": "Entry for Stephen of Palatinate-Simmern-Zweibrücken: birth 1385."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "STEFANPALZSIMM"
+    },
+    "notas": {
+      "es": "El año está documentado; el 13 de junio aparece entre corchetes en la genealogía.",
+      "en": "The year is documented; 13 June appears in brackets in the genealogy."
+    }
+  },
+  {
+    "id": "key830-muer-stefanpalzsimm",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Esteban del Palatinado-Simmern-Zweibrücken",
+      "en": "Death of Stephen of Palatinate-Simmern-Zweibrücken"
+    },
+    "personas": [
+      "STEFANPALZSIMM"
+    ],
+    "inicio": {
+      "valor": "1459-02-14",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Palatinate",
+        "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+        "locator": "Entrada de Esteban del Palatinado-Simmern-Zweibrücken: muerte 1459-02-14.",
+        "locatorEn": "Entry for Stephen of Palatinate-Simmern-Zweibrücken: death 1459-02-14."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "STEFANPALZSIMM"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-annaveldenz",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Ana de Veldenz",
+      "en": "Death of Anna of Veldenz"
+    },
+    "personas": [
+      "ANNAVELDENZ"
+    ],
+    "inicio": {
+      "valor": "1439-11-18",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Palatinate",
+        "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+        "locator": "Entrada de Ana de Veldenz: muerte 1439-11-18.",
+        "locatorEn": "Entry for Anna of Veldenz: death 1439-11-18."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANNAVELDENZ"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-ludwig1zweib",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Luis I del Palatinado-Zweibrücken",
+      "en": "Birth of Louis I of Palatinate-Zweibrücken"
+    },
+    "personas": [
+      "LUDWIG1ZWEIB"
+    ],
+    "inicio": {
+      "valor": "1424",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "aproximada"
+    },
+    "fuentes": [
+      {
+        "title": "Volker Rödel · Ludwig I. von Pfalz-Zweibrücken · NDB 15 (1987), con ADB",
+        "url": "https://www.deutsche-biographie.de/gnd141057815.html",
+        "locator": "Entrada de Luis I del Palatinado-Zweibrücken: nacimiento 1424.",
+        "locatorEn": "Entry for Louis I of Palatinate-Zweibrücken: birth 1424."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUDWIG1ZWEIB"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-ludwig1zweib",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Luis I del Palatinado-Zweibrücken",
+      "en": "Death of Louis I of Palatinate-Zweibrücken"
+    },
+    "personas": [
+      "LUDWIG1ZWEIB"
+    ],
+    "inicio": {
+      "valor": "1489-07-19",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Volker Rödel · Ludwig I. von Pfalz-Zweibrücken · NDB 15 (1987), con ADB",
+        "url": "https://www.deutsche-biographie.de/gnd141057815.html",
+        "locator": "Entrada de Luis I del Palatinado-Zweibrücken: muerte 1489-07-19.",
+        "locatorEn": "Entry for Louis I of Palatinate-Zweibrücken: death 1489-07-19."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUDWIG1ZWEIB"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-jeannecroyzweib",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Juana de Croÿ",
+      "en": "Birth of Joanna of Croÿ"
+    },
+    "personas": [
+      "JEANNECROYZWEIB"
+    ],
+    "inicio": {
+      "valor": "1435",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "aproximada"
+    },
+    "fuentes": [
+      {
+        "title": "Volker Rödel · Ludwig I. von Pfalz-Zweibrücken · NDB 15 (1987), con ADB",
+        "url": "https://www.deutsche-biographie.de/gnd141057815.html",
+        "locator": "Entrada de Juana de Croÿ: nacimiento 1435.",
+        "locatorEn": "Entry for Joanna of Croÿ: birth 1435."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JEANNECROYZWEIB"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-jeannecroyzweib",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Juana de Croÿ",
+      "en": "Death of Joanna of Croÿ"
+    },
+    "personas": [
+      "JEANNECROYZWEIB"
+    ],
+    "inicio": {
+      "valor": "1504",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Volker Rödel · Ludwig I. von Pfalz-Zweibrücken · NDB 15 (1987), con ADB",
+        "url": "https://www.deutsche-biographie.de/gnd141057815.html",
+        "locator": "Entrada de Juana de Croÿ: muerte 1504.",
+        "locatorEn": "Entry for Joanna of Croÿ: death 1504."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JEANNECROYZWEIB"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-alexanderzweib",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Alejandro del Palatinado-Zweibrücken",
+      "en": "Birth of Alexander of Palatinate-Zweibrücken"
+    },
+    "personas": [
+      "ALEXANDERZWEIB"
+    ],
+    "inicio": {
+      "valor": "1462-11-26",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Palatinate",
+        "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+        "locator": "Entrada de Alejandro del Palatinado-Zweibrücken: nacimiento 1462-11-26.",
+        "locatorEn": "Entry for Alexander of Palatinate-Zweibrücken: birth 1462-11-26."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ALEXANDERZWEIB"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-alexanderzweib",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Alejandro del Palatinado-Zweibrücken",
+      "en": "Death of Alexander of Palatinate-Zweibrücken"
+    },
+    "personas": [
+      "ALEXANDERZWEIB"
+    ],
+    "inicio": {
+      "valor": "1514-10-31",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "discutida",
+      "alternativas": [
+        {
+          "valor": "1514-10-21",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "discutida"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Palatinate",
+        "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+        "locator": "Entrada de Alejandro del Palatinado-Zweibrücken: muerte 1514-10-31.",
+        "locatorEn": "Entry for Alexander of Palatinate-Zweibrücken: death 1514-10-31."
+      },
+      {
+        "title": "Hessische Biografie · Elisabeth, Pfalzgräfin von Simmern",
+        "url": "https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/13607?datensatz-id=13607&kontext=xsearch&zeiger=1",
+        "locator": "Familia, primer esposo Luis II: su padre Alejandro figura fallecido en Zweibrücken el 21 de octubre de 1514.",
+        "locatorEn": "Family, first husband Louis II: his father Alexander is listed as dying at Zweibrücken on 21 October 1514."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ALEXANDERZWEIB"
+    },
+    "notas": {
+      "es": "MedLands fecha la muerte el 31 de octubre; otras genealogías publican el 21 de octubre.",
+      "en": "MedLands dates the death to 31 October; other genealogies give 21 October."
+    }
+  },
+  {
+    "id": "key830-nac-marghohenzweib",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Margarita de Hohenlohe-Neuenstein",
+      "en": "Birth of Margaret of Hohenlohe-Neuenstein"
+    },
+    "personas": [
+      "MARGHOHENZWEIB"
+    ],
+    "inicio": {
+      "valor": "1480-07-30",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Palatinate",
+        "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+        "locator": "Entrada de Margarita de Hohenlohe-Neuenstein: nacimiento 1480-07-30.",
+        "locatorEn": "Entry for Margaret of Hohenlohe-Neuenstein: birth 1480-07-30."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MARGHOHENZWEIB"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-marghohenzweib",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Margarita de Hohenlohe-Neuenstein",
+      "en": "Death of Margaret of Hohenlohe-Neuenstein"
+    },
+    "personas": [
+      "MARGHOHENZWEIB"
+    ],
+    "inicio": {
+      "valor": "1522-09-03",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Palatinate",
+        "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+        "locator": "Entrada de Margarita de Hohenlohe-Neuenstein: muerte 1522-09-03.",
+        "locatorEn": "Entry for Margaret of Hohenlohe-Neuenstein: death 1522-09-03."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MARGHOHENZWEIB"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-ludwig2zweib",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Luis II del Palatinado-Zweibrücken",
+      "en": "Birth of Louis II of Palatinate-Zweibrücken"
+    },
+    "personas": [
+      "LUDWIG2ZWEIB"
+    ],
+    "inicio": {
+      "valor": "1502-09-14",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Palatinate",
+        "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+        "locator": "Entrada de Luis II del Palatinado-Zweibrücken: nacimiento 1502-09-14.",
+        "locatorEn": "Entry for Louis II of Palatinate-Zweibrücken: birth 1502-09-14."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUDWIG2ZWEIB"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-ludwig2zweib",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Luis II del Palatinado-Zweibrücken",
+      "en": "Death of Louis II of Palatinate-Zweibrücken"
+    },
+    "personas": [
+      "LUDWIG2ZWEIB"
+    ],
+    "inicio": {
+      "valor": "1532-12-03",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Palatinate",
+        "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+        "locator": "Entrada de Luis II del Palatinado-Zweibrücken: muerte 1532-12-03.",
+        "locatorEn": "Entry for Louis II of Palatinate-Zweibrücken: death 1532-12-03."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUDWIG2ZWEIB"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-elisabhessezweib",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Isabel de Hesse, condesa palatina",
+      "en": "Birth of Elisabeth of Hesse, Countess Palatine"
+    },
+    "personas": [
+      "ELISABHESSEZWEIB"
+    ],
+    "inicio": {
+      "valor": "1503-09-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Hessische Biografie · Elisabeth, Pfalzgräfin von Simmern",
+        "url": "https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/13607?datensatz-id=13607&kontext=xsearch&zeiger=1",
+        "locator": "Encabezamiento biográfico, nacimiento: «10.9.1503».",
+        "locatorEn": "Biographical heading, birth: “10.9.1503”."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ELISABHESSEZWEIB"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-elisabhessezweib",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Isabel de Hesse, condesa palatina",
+      "en": "Death of Elisabeth of Hesse, Countess Palatine"
+    },
+    "personas": [
+      "ELISABHESSEZWEIB"
+    ],
+    "inicio": {
+      "valor": "1563-01-04",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Palatinate",
+        "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+        "locator": "Entrada de Isabel de Hesse, condesa palatina: muerte 1563-01-04.",
+        "locatorEn": "Entry for Elisabeth of Hesse, Countess Palatine: death 1563-01-04."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ELISABHESSEZWEIB"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-georgpalzsimm",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Jorge del Palatinado-Simmern",
+      "en": "Birth of George of Palatinate-Simmern"
+    },
+    "personas": [
+      "GEORGPALZSIMM"
+    ],
+    "inicio": {
+      "valor": "1518-02-20",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Palatinate",
+        "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+        "locator": "Entrada de Jorge del Palatinado-Simmern: nacimiento 1518-02-20.",
+        "locatorEn": "Entry for George of Palatinate-Simmern: birth 1518-02-20."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GEORGPALZSIMM"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-georgpalzsimm",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Jorge del Palatinado-Simmern",
+      "en": "Death of George of Palatinate-Simmern"
+    },
+    "personas": [
+      "GEORGPALZSIMM"
+    ],
+    "inicio": {
+      "valor": "1569-05-17",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Palatinate",
+        "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+        "locator": "Entrada de Jorge del Palatinado-Simmern: muerte 1569-05-17.",
+        "locatorEn": "Entry for George of Palatinate-Simmern: death 1569-05-17."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GEORGPALZSIMM"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-annahessezweib",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Ana de Hesse, duquesa de Zweibrücken",
+      "en": "Birth of Anna of Hesse, Duchess of Zweibrücken"
+    },
+    "personas": [
+      "ANNAHESSEZWEIB"
+    ],
+    "inicio": {
+      "valor": "1529-10-26",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Hessische Biografie · Anna Herzogin zu Zweibrücken",
+        "url": "https://www.lagis-hessen.de/pnd/132515393",
+        "locator": "Entrada de Ana de Hesse, duquesa de Zweibrücken: nacimiento 1529-10-26.",
+        "locatorEn": "Entry for Anna of Hesse, Duchess of Zweibrücken: birth 1529-10-26."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANNAHESSEZWEIB"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-annahessezweib",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Ana de Hesse, duquesa de Zweibrücken",
+      "en": "Death of Anna of Hesse, Duchess of Zweibrücken"
+    },
+    "personas": [
+      "ANNAHESSEZWEIB"
+    ],
+    "inicio": {
+      "valor": "1591-07-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Hessische Biografie · Anna Herzogin zu Zweibrücken",
+        "url": "https://www.lagis-hessen.de/pnd/132515393",
+        "locator": "Entrada de Ana de Hesse, duquesa de Zweibrücken: muerte 1591-07-10.",
+        "locatorEn": "Entry for Anna of Hesse, Duchess of Zweibrücken: death 1591-07-10."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANNAHESSEZWEIB"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-wolfgangzweibneub",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Wolfgang del Palatinado-Zweibrücken",
+      "en": "Birth of Wolfgang of Palatinate-Zweibrücken"
+    },
+    "personas": [
+      "WOLFGANGZWEIBNEUB"
+    ],
+    "inicio": {
+      "valor": "1526-09-26",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Palatinate",
+        "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+        "locator": "Entrada de Wolfgang del Palatinado-Zweibrücken: nacimiento 1526-09-26.",
+        "locatorEn": "Entry for Wolfgang of Palatinate-Zweibrücken: birth 1526-09-26."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "WOLFGANGZWEIBNEUB"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-wolfgangzweibneub",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Wolfgang del Palatinado-Zweibrücken",
+      "en": "Death of Wolfgang of Palatinate-Zweibrücken"
+    },
+    "personas": [
+      "WOLFGANGZWEIBNEUB"
+    ],
+    "inicio": {
+      "valor": "1569-06-11",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Palatinate",
+        "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+        "locator": "Entrada de Wolfgang del Palatinado-Zweibrücken: muerte 1569-06-11.",
+        "locatorEn": "Entry for Wolfgang of Palatinate-Zweibrücken: death 1569-06-11."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "WOLFGANGZWEIBNEUB"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-marriage-stefanpalzsimm-annaveldenz",
+    "seleccion": "8.3.0",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Esteban del Palatinado-Simmern-Zweibrücken y Ana de Veldenz",
+      "en": "Marriage of Stephen of Palatinate-Simmern-Zweibrücken and Anna of Veldenz"
+    },
+    "personas": [
+      "STEFANPALZSIMM",
+      "ANNAVELDENZ"
+    ],
+    "inicio": {
+      "valor": "1410",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Palatinate",
+        "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+        "locator": "Apartado de matrimonio: 1410.",
+        "locatorEn": "Marriage section: 1410."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "STEFANPALZSIMM"
+    },
+    "notas": {
+      "es": "Fecha de matrimonio; los esponsales y contratos se distinguen en la biografía.",
+      "en": "Marriage date; betrothals and contracts are distinguished in the biography."
+    }
+  },
+  {
+    "id": "key830-marriage-ludwig1zweib-jeannecroyzweib",
+    "seleccion": "8.3.0",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Luis I del Palatinado-Zweibrücken y Juana de Croÿ",
+      "en": "Marriage of Louis I of Palatinate-Zweibrücken and Joanna of Croÿ"
+    },
+    "personas": [
+      "LUDWIG1ZWEIB",
+      "JEANNECROYZWEIB"
+    ],
+    "inicio": {
+      "valor": "1454",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Palatinate",
+        "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+        "locator": "Apartado de matrimonio: 1454.",
+        "locatorEn": "Marriage section: 1454."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUDWIG1ZWEIB"
+    },
+    "notas": {
+      "es": "Fecha de matrimonio; los esponsales y contratos se distinguen en la biografía.",
+      "en": "Marriage date; betrothals and contracts are distinguished in the biography."
+    }
+  },
+  {
+    "id": "key830-marriage-alexanderzweib-marghohenzweib",
+    "seleccion": "8.3.0",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Alejandro del Palatinado-Zweibrücken y Margarita de Hohenlohe-Neuenstein",
+      "en": "Marriage of Alexander of Palatinate-Zweibrücken and Margaret of Hohenlohe-Neuenstein"
+    },
+    "personas": [
+      "ALEXANDERZWEIB",
+      "MARGHOHENZWEIB"
+    ],
+    "inicio": {
+      "valor": "1499-01-21",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Palatinate",
+        "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+        "locator": "Apartado de matrimonio: 1499-01-21.",
+        "locatorEn": "Marriage section: 1499-01-21."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ALEXANDERZWEIB"
+    },
+    "notas": {
+      "es": "Fecha de matrimonio; los esponsales y contratos se distinguen en la biografía.",
+      "en": "Marriage date; betrothals and contracts are distinguished in the biography."
+    }
+  },
+  {
+    "id": "key830-marriage-ludwig2zweib-elisabhessezweib",
+    "seleccion": "8.3.0",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Luis II del Palatinado-Zweibrücken y Isabel de Hesse, condesa palatina",
+      "en": "Marriage of Louis II of Palatinate-Zweibrücken and Elisabeth of Hesse, Countess Palatine"
+    },
+    "personas": [
+      "LUDWIG2ZWEIB",
+      "ELISABHESSEZWEIB"
+    ],
+    "inicio": {
+      "valor": "1525-09-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Palatinate",
+        "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+        "locator": "Apartado de matrimonio: 1525-09-10.",
+        "locatorEn": "Marriage section: 1525-09-10."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUDWIG2ZWEIB"
+    },
+    "notas": {
+      "es": "Fecha de matrimonio; los esponsales y contratos se distinguen en la biografía.",
+      "en": "Marriage date; betrothals and contracts are distinguished in the biography."
+    }
+  },
+  {
+    "id": "key830-marriage-georgpalzsimm-elisabhessezweib",
+    "seleccion": "8.3.0",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Jorge del Palatinado-Simmern y Isabel de Hesse, condesa palatina",
+      "en": "Marriage of George of Palatinate-Simmern and Elisabeth of Hesse, Countess Palatine"
+    },
+    "personas": [
+      "GEORGPALZSIMM",
+      "ELISABHESSEZWEIB"
+    ],
+    "inicio": {
+      "valor": "1541-01-09",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Palatinate",
+        "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+        "locator": "Apartado de matrimonio: 1541-01-09.",
+        "locatorEn": "Marriage section: 1541-01-09."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GEORGPALZSIMM"
+    },
+    "notas": {
+      "es": "Fecha de matrimonio; los esponsales y contratos se distinguen en la biografía.",
+      "en": "Marriage date; betrothals and contracts are distinguished in the biography."
+    }
+  },
+  {
+    "id": "key830-marriage-wolfgangzweibneub-annahessezweib",
+    "seleccion": "8.3.0",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Wolfgang del Palatinado-Zweibrücken y Ana de Hesse, duquesa de Zweibrücken",
+      "en": "Marriage of Wolfgang of Palatinate-Zweibrücken and Anna of Hesse, Duchess of Zweibrücken"
+    },
+    "personas": [
+      "WOLFGANGZWEIBNEUB",
+      "ANNAHESSEZWEIB"
+    ],
+    "inicio": {
+      "valor": "1545-02-24",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Hessische Biografie · Anna Herzogin zu Zweibrücken",
+        "url": "https://www.lagis-hessen.de/pnd/132515393",
+        "locator": "Apartado de matrimonio: 1545-02-24.",
+        "locatorEn": "Marriage section: 1545-02-24."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "WOLFGANGZWEIBNEUB"
+    },
+    "notas": {
+      "es": "Fecha de matrimonio; los esponsales y contratos se distinguen en la biografía.",
+      "en": "Marriage date; betrothals and contracts are distinguished in the biography."
+    }
+  },
+  {
+    "id": "key830-nac-juancharolais",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Juan de Charolais",
+      "en": "Birth of John of Charolais"
+    },
+    "personas": [
+      "JUANCHAROLAIS"
+    ],
+    "inicio": {
+      "valor": "1283",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Clermont-en-Beauvaisis (Capet)",
+        "url": "https://fmg.ac/Projects/MedLands/parclerdam.htm",
+        "locator": "Capítulo 1.D, hijos de Roberto de Francia y Beatriz de Borgoña: Juan, nacido en 1283; esposa Juana de Dargies y sus hijas Beatriz y Juana. La crónica de Guillermo de Nangis confirma la filiación y el matrimonio.",
+        "locatorEn": "Chapter 1.D, children of Robert of France and Beatrice of Burgundy: John, born in 1283; wife Joan of Dargies and their daughters Beatrice and Joan. William of Nangis’s chronicle confirms parentage and marriage."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JUANCHAROLAIS"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-juancharolais",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Juan de Charolais",
+      "en": "Death of John of Charolais"
+    },
+    "personas": [
+      "JUANCHAROLAIS"
+    ],
+    "inicio": {
+      "valor": "1316",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "discutida",
+      "alternativas": [
+        {
+          "valor": "1322",
+          "calendario": "juliano",
+          "precision": "ano",
+          "certeza": "discutida"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "Fédération Française des Associations de Généalogie · Jean de Charolais",
+        "url": "https://ffagh.org/history/personnes/detail.php?position=1540",
+        "locator": "Biografía: nacido en 1283; muerte situada entre el 17 de julio y octubre de 1316.",
+        "locatorEn": "Biography: born in 1283; death placed between 17 July and October 1316."
+      },
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Clermont-en-Beauvaisis (Capet)",
+        "url": "https://fmg.ac/Projects/MedLands/parclerdam.htm",
+        "locator": "Capítulo 1.D, Juan de Clermont: la Continuación de Jean de Saint-Victor sitúa la muerte en 1322, pero el documento de julio de 1319 ya identifica a Juana de Dargies como viuda.",
+        "locatorEn": "Chapter 1.D, John of Clermont: the Continuation of Jean de Saint-Victor dates his death to 1322, but the July 1319 charter already identifies Joan of Dargies as a widow."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JUANCHAROLAIS"
+    },
+    "notas": {
+      "es": "La federación genealógica francesa fecha la muerte entre el 17 de julio y octubre de 1316; MedLands recoge 1322 en una crónica y la condición de viuda de Juana en un documento de julio de 1319.",
+      "en": "The French genealogical federation dates his death between 17 July and October 1316; MedLands records 1322 in a chronicle and Joan’s status as a widow in a July 1319 charter."
+    }
+  },
+  {
+    "id": "key830-muer-beatclermarm",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Beatriz de Clermont, señora de Charolais",
+      "en": "Death of Beatrice of Clermont, Lady of Charolais"
+    },
+    "personas": [
+      "BEATCLERMARM"
+    ],
+    "inicio": {
+      "valor": "1364",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "aproximada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Entrada de Beatriz de Clermont, señora de Charolais: muerte 1364.",
+        "locatorEn": "Entry for Beatrice of Clermont, Lady of Charolais: death 1364."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "BEATCLERMARM"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-john1arm",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Juan I de Armagnac",
+      "en": "Birth of John I of Armagnac"
+    },
+    "personas": [
+      "JOHN1ARM"
+    ],
+    "inicio": {
+      "valor": "1306",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "aproximada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Entrada de Juan I de Armagnac: nacimiento 1306.",
+        "locatorEn": "Entry for John I of Armagnac: birth 1306."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOHN1ARM"
+    },
+    "notas": {
+      "es": "Ya había nacido cuando aparece con su padre el 6 de mayo de 1306.",
+      "en": "He had already been born when recorded with his father on 6 May 1306."
+    }
+  },
+  {
+    "id": "key830-muer-john1arm",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Juan I de Armagnac",
+      "en": "Death of John I of Armagnac"
+    },
+    "personas": [
+      "JOHN1ARM"
+    ],
+    "inicio": {
+      "valor": "1373",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Entrada de Juan I de Armagnac: muerte 1373.",
+        "locatorEn": "Entry for John I of Armagnac: death 1373."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOHN1ARM"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-john2arm",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Juan II de Armagnac",
+      "en": "Birth of John II of Armagnac"
+    },
+    "personas": [
+      "JOHN2ARM"
+    ],
+    "inicio": {
+      "valor": "1333",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "aproximada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Entrada de Juan II de Armagnac: nacimiento 1333.",
+        "locatorEn": "Entry for John II of Armagnac: birth 1333."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOHN2ARM"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-john2arm",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Juan II de Armagnac",
+      "en": "Death of John II of Armagnac"
+    },
+    "personas": [
+      "JOHN2ARM"
+    ],
+    "inicio": {
+      "valor": "1384-05-26",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Entrada de Juan II de Armagnac: muerte 1384-05-26.",
+        "locatorEn": "Entry for John II of Armagnac: death 1384-05-26."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOHN2ARM"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-jeannearmagnacberry",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Juana de Armagnac, duquesa de Berry",
+      "en": "Birth of Joan of Armagnac, Duchess of Berry"
+    },
+    "personas": [
+      "JEANNEARMAGNACBERRY"
+    ],
+    "inicio": {
+      "valor": "1346",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "aproximada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Entrada de Juana de Armagnac, duquesa de Berry: nacimiento 1346.",
+        "locatorEn": "Entry for Joan of Armagnac, Duchess of Berry: birth 1346."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JEANNEARMAGNACBERRY"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-jeannearmagnacberry",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Juana de Armagnac, duquesa de Berry",
+      "en": "Death of Joan of Armagnac, Duchess of Berry"
+    },
+    "personas": [
+      "JEANNEARMAGNACBERRY"
+    ],
+    "inicio": {
+      "valor": "1387-03",
+      "calendario": "juliano",
+      "precision": "mes",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Entrada de Juana de Armagnac, duquesa de Berry: muerte 1387-03.",
+        "locatorEn": "Entry for Joan of Armagnac, Duchess of Berry: death 1387-03."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JEANNEARMAGNACBERRY"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-isabnavarm",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Isabel de Navarra, condesa de Armagnac",
+      "en": "Birth of Isabella of Navarre, Countess of Armagnac"
+    },
+    "personas": [
+      "ISABNAVARM"
+    ],
+    "inicio": {
+      "valor": "1396",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Entrada de Isabel de Navarra, condesa de Armagnac: nacimiento 1396.",
+        "locatorEn": "Entry for Isabella of Navarre, Countess of Armagnac: birth 1396."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ISABNAVARM"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-blanchebretarm",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Blanca de Bretaña, condesa de Armagnac",
+      "en": "Birth of Blanche of Brittany, Countess of Armagnac"
+    },
+    "personas": [
+      "BLANCHEBRETARM"
+    ],
+    "inicio": {
+      "valor": "1397",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Entrada de Blanca de Bretaña, condesa de Armagnac: nacimiento 1397.",
+        "locatorEn": "Entry for Blanche of Brittany, Countess of Armagnac: birth 1397."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "BLANCHEBRETARM"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-bernard7arm",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Bernardo VII de Armagnac",
+      "en": "Birth of Bernard VII of Armagnac"
+    },
+    "personas": [
+      "BERNARD7ARM"
+    ],
+    "inicio": {
+      "valor": "1364",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Entrada de Bernardo VII de Armagnac: nacimiento 1364.",
+        "locatorEn": "Entry for Bernard VII of Armagnac: birth 1364."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "BERNARD7ARM"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-bernard7arm",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Bernardo VII de Armagnac",
+      "en": "Death of Bernard VII of Armagnac"
+    },
+    "personas": [
+      "BERNARD7ARM"
+    ],
+    "inicio": {
+      "valor": "1418-06-12",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Entrada de Bernardo VII de Armagnac: muerte 1418-06-12.",
+        "locatorEn": "Entry for Bernard VII of Armagnac: death 1418-06-12."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "BERNARD7ARM"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-bonaberrysab",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Bona de Berry",
+      "en": "Birth of Bonne of Berry"
+    },
+    "personas": [
+      "BONABERRYSAB"
+    ],
+    "inicio": {
+      "valor": "1362",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Entrada de Bona de Berry: nacimiento 1362.",
+        "locatorEn": "Entry for Bonne of Berry: birth 1362."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "BONABERRYSAB"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-bonaberrysab",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Bona de Berry",
+      "en": "Death of Bonne of Berry"
+    },
+    "personas": [
+      "BONABERRYSAB"
+    ],
+    "inicio": {
+      "valor": "1435-12-30",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Entrada de Bona de Berry: muerte 1435-12-30.",
+        "locatorEn": "Entry for Bonne of Berry: death 1435-12-30."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "BONABERRYSAB"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-mataarmagnac",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Mata de Armañac",
+      "en": "Birth of Martha of Armagnac"
+    },
+    "personas": [
+      "MATAARMAGNAC"
+    ],
+    "inicio": {
+      "valor": "1347",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "aproximada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Entrada de Mata de Armañac: nacimiento 1347.",
+        "locatorEn": "Entry for Martha of Armagnac: birth 1347."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MATAARMAGNAC"
+    },
+    "notas": {
+      "es": "Nació después del testamento paterno del 18 de febrero de 1347, que todavía no la nombra.",
+      "en": "She was born after her father’s will of 18 February 1347, which does not yet name her."
+    }
+  },
+  {
+    "id": "key830-muer-mataarmagnac",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Mata de Armañac",
+      "en": "Death of Martha of Armagnac"
+    },
+    "personas": [
+      "MATAARMAGNAC"
+    ],
+    "inicio": {
+      "valor": "1378-10-23",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Entrada de Mata de Armañac: muerte 1378-10-23.",
+        "locatorEn": "Entry for Martha of Armagnac: death 1378-10-23."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MATAARMAGNAC"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-john4arm",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Juan IV de Armagnac",
+      "en": "Birth of John IV of Armagnac"
+    },
+    "personas": [
+      "JOHN4ARM"
+    ],
+    "inicio": {
+      "valor": "1396-10-15",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Entrada de Juan IV de Armagnac: nacimiento 1396-10-15.",
+        "locatorEn": "Entry for John IV of Armagnac: birth 1396-10-15."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOHN4ARM"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-john4arm",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Juan IV de Armagnac",
+      "en": "Death of John IV of Armagnac"
+    },
+    "personas": [
+      "JOHN4ARM"
+    ],
+    "inicio": {
+      "valor": "1450",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "discutida",
+      "alternativas": [
+        {
+          "valor": "1451",
+          "calendario": "juliano",
+          "precision": "ano",
+          "certeza": "discutida"
+        }
+      ],
+      "intervaloIncertidumbre": {
+        "desde": {
+          "valor": "1450-10-14",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "discutida"
+        },
+        "hasta": {
+          "valor": "1451-05-12",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "discutida"
+        }
+      }
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Entrada de Juan IV de Armagnac: muerte 1450.",
+        "locatorEn": "Entry for John IV of Armagnac: death 1450."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOHN4ARM"
+    },
+    "notas": {
+      "es": "La genealogía sitúa la muerte entre el 14 de octubre de 1450 y el 12 de mayo de 1451.",
+      "en": "The genealogy places the death between 14 October 1450 and 12 May 1451."
+    }
+  },
+  {
+    "id": "key830-nac-bonarmagnac",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Bona de Armagnac",
+      "en": "Birth of Bonne of Armagnac"
+    },
+    "personas": [
+      "BONARMAGNAC"
+    ],
+    "inicio": {
+      "valor": "1395-02-19",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "discutida"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Entrada de Bona de Armagnac: nacimiento 1395-02-19.",
+        "locatorEn": "Entry for Bonne of Armagnac: birth 1395-02-19."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "BONARMAGNAC"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-bonarmagnac",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Bona de Armagnac",
+      "en": "Death of Bonne of Armagnac"
+    },
+    "personas": [
+      "BONARMAGNAC"
+    ],
+    "inicio": {
+      "valor": "1432",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "discutida",
+      "alternativas": [
+        {
+          "valor": "1430",
+          "calendario": "juliano",
+          "precision": "ano",
+          "certeza": "discutida"
+        },
+        {
+          "valor": "1435-11-16",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "discutida"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Entrada de Bona de Armagnac: muerte 1432.",
+        "locatorEn": "Entry for Bonne of Armagnac: death 1432."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "BONARMAGNAC"
+    },
+    "notas": {
+      "es": "El año tradicional de 1432 difiere de las alternativas de 1430 y 16 de noviembre de 1435 recogidas por MedLands.",
+      "en": "The traditional year 1432 differs from the alternatives of 1430 and 16 November 1435 recorded in MedLands."
+    }
+  },
+  {
+    "id": "key830-marriage-juancharolais-jeannedargies",
+    "seleccion": "8.3.0",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Juan de Charolais y Juana de Dargies",
+      "en": "Marriage of John of Charolais and Joan of Dargies"
+    },
+    "personas": [
+      "JUANCHAROLAIS",
+      "JEANNEDARGIES"
+    ],
+    "inicio": {
+      "valor": "1309",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Clermont-en-Beauvaisis (Capet)",
+        "url": "https://fmg.ac/Projects/MedLands/parclerdam.htm",
+        "locator": "Capítulo 1.D, hijos de Roberto de Francia y Beatriz de Borgoña: Juan, nacido en 1283; esposa Juana de Dargies y sus hijas Beatriz y Juana. La crónica de Guillermo de Nangis confirma la filiación y el matrimonio.",
+        "locatorEn": "Chapter 1.D, children of Robert of France and Beatrice of Burgundy: John, born in 1283; wife Joan of Dargies and their daughters Beatrice and Joan. William of Nangis’s chronicle confirms parentage and marriage."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JUANCHAROLAIS"
+    },
+    "notas": {
+      "es": "Fecha de matrimonio; los esponsales y contratos se distinguen en la biografía.",
+      "en": "Marriage date; betrothals and contracts are distinguished in the biography."
+    }
+  },
+  {
+    "id": "key830-marriage-john2arm-jeanneperigordarm",
+    "seleccion": "8.3.0",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Juan II de Armagnac y Juana de Périgord",
+      "en": "Marriage of John II of Armagnac and Joan of Périgord"
+    },
+    "personas": [
+      "JOHN2ARM",
+      "JEANNEPERIGORDARM"
+    ],
+    "inicio": {
+      "valor": "1359",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Apartado de matrimonio: 1359.",
+        "locatorEn": "Marriage section: 1359."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOHN2ARM"
+    },
+    "notas": {
+      "es": "Fecha de matrimonio; los esponsales y contratos se distinguen en la biografía.",
+      "en": "Marriage date; betrothals and contracts are distinguished in the biography."
+    }
+  },
+  {
+    "id": "key830-marriage-jeannearmagnacberry-juan1berry",
+    "seleccion": "8.3.0",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Juana de Armagnac, duquesa de Berry y Juan I de Berry",
+      "en": "Marriage of Joan of Armagnac, Duchess of Berry and Juan I de Berry"
+    },
+    "personas": [
+      "JEANNEARMAGNACBERRY",
+      "JUAN1BERRY"
+    ],
+    "inicio": {
+      "valor": "1360-10-17",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Apartado de matrimonio: 1360-10-17.",
+        "locatorEn": "Marriage section: 1360-10-17."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JEANNEARMAGNACBERRY"
+    },
+    "notas": {
+      "es": "Fecha de matrimonio; los esponsales y contratos se distinguen en la biografía.",
+      "en": "Marriage date; betrothals and contracts are distinguished in the biography."
+    }
+  },
+  {
+    "id": "key830-marriage-bernard7arm-bonaberrysab",
+    "seleccion": "8.3.0",
+    "tipo": "tratado",
+    "titulo": {
+      "es": "Contrato matrimonial de Bernardo VII y Bona de Berry",
+      "en": "Marriage contract of Bernard VII and Bonne of Berry"
+    },
+    "personas": [
+      "BERNARD7ARM",
+      "BONABERRYSAB"
+    ],
+    "inicio": {
+      "valor": "1393-12-02",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Apartado de matrimonio: 1393-12-02; contrato matrimonial.",
+        "locatorEn": "Marriage section: 1393-12-02; marriage contract."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "BERNARD7ARM"
+    },
+    "notas": {
+      "es": "Fecha de matrimonio; los esponsales y contratos se distinguen en la biografía.",
+      "en": "Marriage date; betrothals and contracts are distinguished in the biography."
+    }
+  },
+  {
+    "id": "key830-marriage-john4arm-blanchebretarm",
+    "seleccion": "8.3.0",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Juan IV de Armagnac y Blanca de Bretaña, condesa de Armagnac",
+      "en": "Marriage of John IV of Armagnac and Blanche of Brittany, Countess of Armagnac"
+    },
+    "personas": [
+      "JOHN4ARM",
+      "BLANCHEBRETARM"
+    ],
+    "inicio": {
+      "valor": "1407-06-26",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Apartado de matrimonio: 1407-06-26.",
+        "locatorEn": "Marriage section: 1407-06-26."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOHN4ARM"
+    },
+    "notas": {
+      "es": "Fecha de matrimonio; los esponsales y contratos se distinguen en la biografía.",
+      "en": "Marriage date; betrothals and contracts are distinguished in the biography."
+    }
+  },
+  {
+    "id": "key830-marriage-john4arm-isabnavarm",
+    "seleccion": "8.3.0",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Juan IV de Armagnac y Isabel de Navarra, condesa de Armagnac",
+      "en": "Marriage of John IV of Armagnac and Isabella of Navarre, Countess of Armagnac"
+    },
+    "personas": [
+      "JOHN4ARM",
+      "ISABNAVARM"
+    ],
+    "inicio": {
+      "valor": "1419-05-10",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: Gascony, Armagnac",
+        "url": "https://fmg.ac/Projects/MedLands/gasccent.htm",
+        "locator": "Apartado de matrimonio: 1419-05-10; ceremonia por poderes.",
+        "locatorEn": "Marriage section: 1419-05-10; proxy ceremony."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOHN4ARM"
+    },
+    "notas": {
+      "es": "Fecha de matrimonio; los esponsales y contratos se distinguen en la biografía.",
+      "en": "Marriage date; betrothals and contracts are distinguished in the biography."
+    }
+  },
+  {
+    "id": "key830-nac-humph4bohun",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Humphrey de Bohun, IV conde de Hereford",
+      "en": "Birth of Humphrey de Bohun, 4th Earl of Hereford"
+    },
+    "personas": [
+      "HUMPH4BOHUN"
+    ],
+    "inicio": {
+      "valor": "1276",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "aproximada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: English medieval nobility, Bohun",
+        "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+        "locator": "Entrada de Humphrey de Bohun, IV conde de Hereford: nacimiento 1276.",
+        "locatorEn": "Entry for Humphrey de Bohun, 4th Earl of Hereford: birth 1276."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "HUMPH4BOHUN"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-humph4bohun",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Humphrey de Bohun, IV conde de Hereford",
+      "en": "Death of Humphrey de Bohun, 4th Earl of Hereford"
+    },
+    "personas": [
+      "HUMPH4BOHUN"
+    ],
+    "inicio": {
+      "valor": "1322-03-16",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: English medieval nobility, Bohun",
+        "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+        "locator": "Entrada de Humphrey de Bohun, IV conde de Hereford: muerte 1322-03-16.",
+        "locatorEn": "Entry for Humphrey de Bohun, 4th Earl of Hereford: death 1322-03-16."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "HUMPH4BOHUN"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-elizrhuddlan",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Isabel de Rhuddlan",
+      "en": "Birth of Elizabeth of Rhuddlan"
+    },
+    "personas": [
+      "ELIZRHUDDLAN"
+    ],
+    "inicio": {
+      "valor": "1282-08-07",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Brad Verity · The Children of Elizabeth, Countess of Hereford · Foundations 6 (2014)",
+        "url": "https://shop.fmg.ac/images/foundations/vol6/countess-hereford.pdf",
+        "locator": "Entrada de Isabel de Rhuddlan: nacimiento 1282-08-07.",
+        "locatorEn": "Entry for Elizabeth of Rhuddlan: birth 1282-08-07."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ELIZRHUDDLAN"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-elizrhuddlan",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Isabel de Rhuddlan",
+      "en": "Death of Elizabeth of Rhuddlan"
+    },
+    "personas": [
+      "ELIZRHUDDLAN"
+    ],
+    "inicio": {
+      "valor": "1316-05-05",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Brad Verity · The Children of Elizabeth, Countess of Hereford · Foundations 6 (2014)",
+        "url": "https://shop.fmg.ac/images/foundations/vol6/countess-hereford.pdf",
+        "locator": "Entrada de Isabel de Rhuddlan: muerte 1316-05-05.",
+        "locatorEn": "Entry for Elizabeth of Rhuddlan: death 1316-05-05."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ELIZRHUDDLAN"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-williambohun",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Guillermo de Bohun",
+      "en": "Birth of William de Bohun"
+    },
+    "personas": [
+      "WILLIAMBOHUN"
+    ],
+    "inicio": {
+      "valor": "1312",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "aproximada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: English medieval nobility, Bohun",
+        "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+        "locator": "Entrada de Guillermo de Bohun: nacimiento 1312.",
+        "locatorEn": "Entry for William de Bohun: birth 1312."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "WILLIAMBOHUN"
+    },
+    "notas": {
+      "es": "MedLands estima hacia 1312; el DNB propone hacia 1310.",
+      "en": "MedLands estimates c. 1312; the DNB proposes c. 1310."
+    }
+  },
+  {
+    "id": "key830-muer-williambohun",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Guillermo de Bohun",
+      "en": "Death of William de Bohun"
+    },
+    "personas": [
+      "WILLIAMBOHUN"
+    ],
+    "inicio": {
+      "valor": "1360-09-16",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: English medieval nobility, Bohun",
+        "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+        "locator": "Entrada de Guillermo de Bohun: muerte 1360-09-16.",
+        "locatorEn": "Entry for William de Bohun: death 1360-09-16."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "WILLIAMBOHUN"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-elizbadlesmere",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Isabel de Badlesmere",
+      "en": "Birth of Elizabeth de Badlesmere"
+    },
+    "personas": [
+      "ELIZBADLESMERE"
+    ],
+    "inicio": {
+      "valor": "1313",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "aproximada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: English medieval nobility, Bohun",
+        "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+        "locator": "Entrada de Isabel de Badlesmere: nacimiento 1313.",
+        "locatorEn": "Entry for Elizabeth de Badlesmere: birth 1313."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ELIZBADLESMERE"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-elizbadlesmere",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Isabel de Badlesmere",
+      "en": "Death of Elizabeth de Badlesmere"
+    },
+    "personas": [
+      "ELIZBADLESMERE"
+    ],
+    "inicio": {
+      "valor": "1356",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "aproximada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: English medieval nobility, Bohun",
+        "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+        "locator": "Entrada de Isabel de Badlesmere: muerte 1356.",
+        "locatorEn": "Entry for Elizabeth de Badlesmere: death 1356."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ELIZBADLESMERE"
+    },
+    "notas": {
+      "es": "Testó el 31 de mayo de 1356; la fecha del 8 de junio procede de otras genealogías.",
+      "en": "She made her will on 31 May 1356; 8 June is supplied by other genealogies."
+    }
+  },
+  {
+    "id": "key830-nac-humph7bohun",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Humphrey de Bohun, VII conde de Hereford",
+      "en": "Birth of Humphrey de Bohun, 7th Earl of Hereford"
+    },
+    "personas": [
+      "HUMPH7BOHUN"
+    ],
+    "inicio": {
+      "valor": "1342-03-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: English medieval nobility, Bohun",
+        "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+        "locator": "Entrada de Humphrey de Bohun, VII conde de Hereford: nacimiento 1342-03-25.",
+        "locatorEn": "Entry for Humphrey de Bohun, 7th Earl of Hereford: birth 1342-03-25."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "HUMPH7BOHUN"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-humph7bohun",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Humphrey de Bohun, VII conde de Hereford",
+      "en": "Death of Humphrey de Bohun, 7th Earl of Hereford"
+    },
+    "personas": [
+      "HUMPH7BOHUN"
+    ],
+    "inicio": {
+      "valor": "1373-01-16",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: English medieval nobility, Bohun",
+        "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+        "locator": "Entrada de Humphrey de Bohun, VII conde de Hereford: muerte 1373-01-16.",
+        "locatorEn": "Entry for Humphrey de Bohun, 7th Earl of Hereford: death 1373-01-16."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "HUMPH7BOHUN"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-joanfitzalanbohun",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Juana FitzAlan, condesa de Hereford",
+      "en": "Birth of Joan FitzAlan, Countess of Hereford"
+    },
+    "personas": [
+      "JOANFITZALANBOHUN"
+    ],
+    "inicio": {
+      "valor": "1347",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "aproximada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: English medieval nobility, Bohun",
+        "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+        "locator": "Entrada de Juana FitzAlan, condesa de Hereford: nacimiento 1347.",
+        "locatorEn": "Entry for Joan FitzAlan, Countess of Hereford: birth 1347."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOANFITZALANBOHUN"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-joanfitzalanbohun",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Juana FitzAlan, condesa de Hereford",
+      "en": "Death of Joan FitzAlan, Countess of Hereford"
+    },
+    "personas": [
+      "JOANFITZALANBOHUN"
+    ],
+    "inicio": {
+      "valor": "1419-04-07",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: English medieval nobility, Bohun",
+        "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+        "locator": "Entrada de Juana FitzAlan, condesa de Hereford: muerte 1419-04-07.",
+        "locatorEn": "Entry for Joan FitzAlan, Countess of Hereford: death 1419-04-07."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JOANFITZALANBOHUN"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-eleanorbohun",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Leonor de Bohun",
+      "en": "Birth of Eleanor de Bohun"
+    },
+    "personas": [
+      "ELEANORBOHUN"
+    ],
+    "inicio": {
+      "valor": "1366",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "aproximada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: English medieval nobility, Bohun",
+        "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+        "locator": "Entrada de Leonor de Bohun: nacimiento 1366.",
+        "locatorEn": "Entry for Eleanor de Bohun: birth 1366."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ELEANORBOHUN"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-eleanorbohun",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Leonor de Bohun",
+      "en": "Death of Eleanor de Bohun"
+    },
+    "personas": [
+      "ELEANORBOHUN"
+    ],
+    "inicio": {
+      "valor": "1399-10-03",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: English medieval nobility, Bohun",
+        "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+        "locator": "Entrada de Leonor de Bohun: muerte 1399-10-03.",
+        "locatorEn": "Entry for Eleanor de Bohun: death 1399-10-03."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ELEANORBOHUN"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-thomaswoodstock",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Tomás de Woodstock",
+      "en": "Birth of Thomas of Woodstock"
+    },
+    "personas": [
+      "THOMASWOODSTOCK"
+    ],
+    "inicio": {
+      "valor": "1355-01-07",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "discutida",
+      "alternativas": [
+        {
+          "valor": "1356-01-07",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "discutida"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "Westminster Abbey · Thomas of Woodstock, Duke of Gloucester",
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/thomas-of-woodstock-duke-of-gloucester/",
+        "locator": "Entrada de Tomás de Woodstock: nacimiento 1355-01-07.",
+        "locatorEn": "Entry for Thomas of Woodstock: birth 1355-01-07."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "THOMASWOODSTOCK"
+    },
+    "notas": {
+      "es": "Westminster y el DNB dan 1355; MedLands recoge 1356. Se conservan ambas cronologías.",
+      "en": "Westminster and the DNB give 1355; MedLands records 1356. Both chronologies are retained."
+    }
+  },
+  {
+    "id": "key830-muer-thomaswoodstock",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Tomás de Woodstock",
+      "en": "Death of Thomas of Woodstock"
+    },
+    "personas": [
+      "THOMASWOODSTOCK"
+    ],
+    "inicio": {
+      "valor": "1397-09",
+      "calendario": "juliano",
+      "precision": "mes",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Westminster Abbey · Thomas of Woodstock, Duke of Gloucester",
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/thomas-of-woodstock-duke-of-gloucester/",
+        "locator": "Entrada de Tomás de Woodstock: muerte 1397-09.",
+        "locatorEn": "Entry for Thomas of Woodstock: death 1397-09."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "THOMASWOODSTOCK"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-mariabohun",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de María de Bohun",
+      "en": "Birth of Mary de Bohun"
+    },
+    "personas": [
+      "MARIABOHUN"
+    ],
+    "inicio": {
+      "valor": "1369",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "aproximada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: English medieval nobility, Bohun",
+        "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+        "locator": "Entrada de María de Bohun: nacimiento 1369.",
+        "locatorEn": "Entry for Mary de Bohun: birth 1369."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MARIABOHUN"
+    },
+    "notas": {
+      "es": "La fuente sitúa el nacimiento hacia 1369–1370.",
+      "en": "The source places the birth around 1369–1370."
+    }
+  },
+  {
+    "id": "key830-muer-mariabohun",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de María de Bohun",
+      "en": "Death of Mary de Bohun"
+    },
+    "personas": [
+      "MARIABOHUN"
+    ],
+    "inicio": {
+      "valor": "1394-06-04",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Foundation for Medieval Genealogy · MedLands: English medieval nobility, Bohun",
+        "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+        "locator": "Entrada de María de Bohun: muerte 1394-06-04.",
+        "locatorEn": "Entry for Mary de Bohun: death 1394-06-04."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "MARIABOHUN"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-marriage-elizrhuddlan-john1hol",
+    "seleccion": "8.3.0",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Isabel de Rhuddlan y Juan I de Holanda",
+      "en": "Marriage of Elizabeth of Rhuddlan and Juan I de Holanda"
+    },
+    "personas": [
+      "ELIZRHUDDLAN",
+      "JOHN1HOL"
+    ],
+    "inicio": {
+      "valor": "1297-01-08",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Brad Verity · The Children of Elizabeth, Countess of Hereford · Foundations 6 (2014)",
+        "url": "https://shop.fmg.ac/images/foundations/vol6/countess-hereford.pdf",
+        "locator": "Pág. 1, matrimonio de Isabel y Juan I en Ipswich el 8 de enero de 1297.",
+        "locatorEn": "Page 1, Elizabeth and John I married at Ipswich on 8 January 1297."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ELIZRHUDDLAN"
+    },
+    "notas": {
+      "es": "Fecha de matrimonio; los esponsales y contratos se distinguen en la biografía.",
+      "en": "Marriage date; betrothals and contracts are distinguished in the biography."
+    }
+  },
+  {
+    "id": "key830-marriage-humph4bohun-elizrhuddlan",
+    "seleccion": "8.3.0",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Humphrey de Bohun, IV conde de Hereford y Isabel de Rhuddlan",
+      "en": "Marriage of Humphrey de Bohun, 4th Earl of Hereford and Elizabeth of Rhuddlan"
+    },
+    "personas": [
+      "HUMPH4BOHUN",
+      "ELIZRHUDDLAN"
+    ],
+    "inicio": {
+      "valor": "1302-11-14",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Brad Verity · The Children of Elizabeth, Countess of Hereford · Foundations 6 (2014)",
+        "url": "https://shop.fmg.ac/images/foundations/vol6/countess-hereford.pdf",
+        "locator": "Pág. 1, segundo matrimonio de Isabel, en Westminster el 14 de noviembre de 1302.",
+        "locatorEn": "Page 1, Elizabeth’s second marriage, at Westminster on 14 November 1302."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "HUMPH4BOHUN"
+    },
+    "notas": {
+      "es": "Fecha de matrimonio; los esponsales y contratos se distinguen en la biografía.",
+      "en": "Marriage date; betrothals and contracts are distinguished in the biography."
+    }
+  },
+  {
+    "id": "key830-nac-anaaustriamadrigal",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Ana de Austria y Mendoza",
+      "en": "Birth of Ana of Austria and Mendoza"
+    },
+    "personas": [
+      "ANAAUSTRIAMADRIGAL"
+    ],
+    "inicio": {
+      "valor": "1569",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "discutida",
+      "alternativas": [
+        {
+          "valor": "1568",
+          "calendario": "juliano",
+          "precision": "ano",
+          "certeza": "discutida"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "Damián Yáñez Neira · Ana de Austria y Mendoza · Real Academia de la Historia",
+        "url": "https://dbe.rah.es/biografias/9732/ana-de-austria-y-mendoza",
+        "locator": "Entrada de Ana de Austria y Mendoza: nacimiento 1569.",
+        "locatorEn": "Entry for Ana of Austria and Mendoza: birth 1569."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANAAUSTRIAMADRIGAL"
+    },
+    "notas": {
+      "es": "La RAH propone hacia 1569; Robles do Campo da 1568.",
+      "en": "The RAH proposes c. 1569; Robles do Campo gives 1568."
+    }
+  },
+  {
+    "id": "key830-muer-anaaustriamadrigal",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Ana de Austria y Mendoza",
+      "en": "Death of Ana of Austria and Mendoza"
+    },
+    "personas": [
+      "ANAAUSTRIAMADRIGAL"
+    ],
+    "inicio": {
+      "valor": "1629-09-28",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Damián Yáñez Neira · Ana de Austria y Mendoza · Real Academia de la Historia",
+        "url": "https://dbe.rah.es/biografias/9732/ana-de-austria-y-mendoza",
+        "locator": "Entrada de Ana de Austria y Mendoza: muerte 1629-09-28.",
+        "locatorEn": "Entry for Ana of Austria and Mendoza: death 1629-09-28."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "ANAAUSTRIAMADRIGAL"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-juanaaustrianap",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Juana de Austria, princesa de Pietraperzia",
+      "en": "Birth of Joanna of Austria, Princess of Pietraperzia"
+    },
+    "personas": [
+      "JUANAAUSTRIANAP"
+    ],
+    "inicio": {
+      "valor": "1573-09-11",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Carlos Robles do Campo · Descendencia de Don Juan de Austria · RAMHG (2004)",
+        "url": "https://www.ramhg.es/wp-content/uploads/2024/10/040412_robles_do_campo_descendencia_juan_de_austria.pdf",
+        "locator": "Entrada de Juana de Austria, princesa de Pietraperzia: nacimiento 1573-09-11.",
+        "locatorEn": "Entry for Joanna of Austria, Princess of Pietraperzia: birth 1573-09-11."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JUANAAUSTRIANAP"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-juanaaustrianap",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Juana de Austria, princesa de Pietraperzia",
+      "en": "Death of Joanna of Austria, Princess of Pietraperzia"
+    },
+    "personas": [
+      "JUANAAUSTRIANAP"
+    ],
+    "inicio": {
+      "valor": "1630-02-07",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Carlos Robles do Campo · Descendencia de Don Juan de Austria · RAMHG (2004)",
+        "url": "https://www.ramhg.es/wp-content/uploads/2024/10/040412_robles_do_campo_descendencia_juan_de_austria.pdf",
+        "locator": "Entrada de Juana de Austria, princesa de Pietraperzia: muerte 1630-02-07.",
+        "locatorEn": "Entry for Joanna of Austria, Princess of Pietraperzia: death 1630-02-07."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JUANAAUSTRIANAP"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-francescobranciforte",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Francisco Branciforte",
+      "en": "Death of Francesco Branciforte"
+    },
+    "personas": [
+      "FRANCESCOBRANCIFORTE"
+    ],
+    "inicio": {
+      "valor": "1620",
+      "calendario": "gregoriano",
+      "precision": "ano",
+      "certeza": "discutida",
+      "alternativas": [
+        {
+          "valor": "1622",
+          "calendario": "gregoriano",
+          "precision": "ano",
+          "certeza": "discutida"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "Carlos Robles do Campo · Descendencia de Don Juan de Austria · RAMHG (2004)",
+        "url": "https://www.ramhg.es/wp-content/uploads/2024/10/040412_robles_do_campo_descendencia_juan_de_austria.pdf",
+        "locator": "Entrada de Francisco Branciforte: muerte 1620.",
+        "locatorEn": "Entry for Francesco Branciforte: death 1620."
+      },
+      {
+        "title": "Nobili Napoletani · Famiglia Branciforte",
+        "url": "https://www.nobili-napoletani.it/Branciforte.htm",
+        "locator": "Francesco Branciforte: Militello 1575, Messina 1622; esposo de Giovanna d’Austria.",
+        "locatorEn": "Francesco Branciforte: Militello 1575, Messina 1622; husband of Giovanna d’Austria."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRANCESCOBRANCIFORTE"
+    },
+    "notas": {
+      "es": "Robles do Campo da 1620; la genealogía Branciforte de Nobili Napoletani da 1622.",
+      "en": "Robles do Campo gives 1620; the Branciforte genealogy in Nobili Napoletani gives 1622."
+    }
+  },
+  {
+    "id": "key830-nac-dianafalangola",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Diana de Falangola",
+      "en": "Birth of Diana Falangola"
+    },
+    "personas": [
+      "DIANAFALANGOLA"
+    ],
+    "inicio": {
+      "valor": "1556",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "aproximada"
+    },
+    "fuentes": [
+      {
+        "title": "Carlos Robles do Campo · Descendencia de Don Juan de Austria · RAMHG (2004)",
+        "url": "https://www.ramhg.es/wp-content/uploads/2024/10/040412_robles_do_campo_descendencia_juan_de_austria.pdf",
+        "locator": "Entrada de Diana de Falangola: nacimiento 1556.",
+        "locatorEn": "Entry for Diana Falangola: birth 1556."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "DIANAFALANGOLA"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-ottavianoriario",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Ottaviano Riario",
+      "en": "Birth of Ottaviano Riario"
+    },
+    "personas": [
+      "OTTAVIANORIARIO"
+    ],
+    "inicio": {
+      "valor": "1479-09-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Massimo Giansante · Ottaviano Riario · Dizionario Biografico degli Italiani 87 (2016)",
+        "url": "https://www.treccani.it/enciclopedia/ottaviano-riario_(Dizionario-Biografico)/",
+        "locator": "Entrada de Ottaviano Riario: nacimiento 1479-09-01.",
+        "locatorEn": "Entry for Ottaviano Riario: birth 1479-09-01."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "OTTAVIANORIARIO"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-ottavianoriario",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Ottaviano Riario",
+      "en": "Death of Ottaviano Riario"
+    },
+    "personas": [
+      "OTTAVIANORIARIO"
+    ],
+    "inicio": {
+      "valor": "1523-10-06",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Massimo Giansante · Ottaviano Riario · Dizionario Biografico degli Italiani 87 (2016)",
+        "url": "https://www.treccani.it/enciclopedia/ottaviano-riario_(Dizionario-Biografico)/",
+        "locator": "Entrada de Ottaviano Riario: muerte 1523-10-06.",
+        "locatorEn": "Entry for Ottaviano Riario: death 1523-10-06."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "OTTAVIANORIARIO"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-cesareriario",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de César Riario",
+      "en": "Birth of Cesare Riario"
+    },
+    "personas": [
+      "CESARERIARIO"
+    ],
+    "inicio": {
+      "valor": "1480-08-24",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Catholic-Hierarchy · Cesare Riario, episcopal chronology",
+        "url": "https://catholic-hierarchy.org/bishop/briario.html",
+        "locator": "Entrada de Cesare Riario: nacimiento 1480-08-24.",
+        "locatorEn": "Entry for Cesare Riario: birth 1480-08-24."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CESARERIARIO"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-cesareriario",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de César Riario",
+      "en": "Death of Cesare Riario"
+    },
+    "personas": [
+      "CESARERIARIO"
+    ],
+    "inicio": {
+      "valor": "1540-12-18",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Catholic-Hierarchy · Cesare Riario, episcopal chronology",
+        "url": "https://catholic-hierarchy.org/bishop/briario.html",
+        "locator": "Entrada de Cesare Riario: muerte 1540-12-18.",
+        "locatorEn": "Entry for Cesare Riario: death 1540-12-18."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "CESARERIARIO"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-hermann2cilli",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Hermann II de Cilli",
+      "en": "Birth of Hermann II of Cilli"
+    },
+    "personas": [
+      "HERMANN2CILLI"
+    ],
+    "inicio": {
+      "valor": "1365",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "discutida",
+      "alternativas": [
+        {
+          "valor": "1361",
+          "calendario": "juliano",
+          "precision": "ano",
+          "certeza": "aproximada"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "Leksikografski zavod Miroslav Krleža · Hrvatska enciklopedija: Celjski, Herman II.",
+        "url": "https://www.enciklopedija.hr/clanak/celjski-herman-ii",
+        "locator": "Encabezamiento biográfico: «?, oko 1365»; nacimiento aproximado, no año exacto.",
+        "locatorEn": "Biographical heading: “?, oko 1365”; approximate birth, not an exact year."
+      },
+      {
+        "title": "Miha Kosi · Herman II. Celjski · Slovenska biografija",
+        "url": "https://www.slovenska-biografija.si/oseba/sbi1023720/",
+        "locator": "Encabezamiento y datos biográficos: «okoli 1361»; nacimiento hacia 1361.",
+        "locatorEn": "Heading and biographical data: “okoli 1361”; birth around 1361."
+      },
+      {
+        "title": "Joachim Leuschner · Hermann II. Graf von Cilli · NDB 8 (1969)",
+        "url": "https://www.deutsche-biographie.de/gnd136921647.html",
+        "locator": "Encabezamiento: «* nach 1360»; solo da un límite posterior a 1360.",
+        "locatorEn": "Heading: “* nach 1360”; gives only a lower bound after 1360."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "HERMANN2CILLI"
+    },
+    "notas": {
+      "es": "La enciclopedia croata sitúa el nacimiento hacia 1365; Slovenska biografija propone hacia 1361 y la NDB solo después de 1360.",
+      "en": "The Croatian encyclopedia places his birth around 1365; Slovenska biografija proposes around 1361, while the NDB says only after 1360."
+    }
+  },
+  {
+    "id": "key830-muer-hermann2cilli",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Hermann II de Cilli",
+      "en": "Death of Hermann II of Cilli"
+    },
+    "personas": [
+      "HERMANN2CILLI"
+    ],
+    "inicio": {
+      "valor": "1435-10-13",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Joachim Leuschner · Hermann II. Graf von Cilli · NDB 8 (1969)",
+        "url": "https://www.deutsche-biographie.de/gnd136921647.html",
+        "locator": "Entrada de Hermann II de Cilli: muerte 1435-10-13.",
+        "locatorEn": "Entry for Hermann II of Cilli: death 1435-10-13."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "HERMANN2CILLI"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-luis9",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Luis IX de Francia",
+      "en": "Birth of Louis IX of France"
+    },
+    "personas": [
+      "LUIS9"
+    ],
+    "inicio": {
+      "valor": "1214-04-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Centre des monuments nationaux · Saint Louis",
+        "url": "https://www.sainte-chapelle.fr/decouvrir/saint-louis",
+        "locator": "Entrada de Luis IX de Francia: nacimiento 1214-04-25.",
+        "locatorEn": "Entry for Louis IX of France: birth 1214-04-25."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS9"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-luis9",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Luis IX de Francia",
+      "en": "Death of Louis IX of France"
+    },
+    "personas": [
+      "LUIS9"
+    ],
+    "inicio": {
+      "valor": "1270-08-25",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Centre des monuments nationaux · Saint Louis",
+        "url": "https://www.sainte-chapelle.fr/decouvrir/saint-louis",
+        "locator": "Entrada de Luis IX de Francia: muerte 1270-08-25.",
+        "locatorEn": "Entry for Louis IX of France: death 1270-08-25."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "LUIS9"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-girolamoriario",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Girolamo Riario",
+      "en": "Birth of Girolamo Riario"
+    },
+    "personas": [
+      "GIROLAMORIARIO"
+    ],
+    "inicio": {
+      "valor": "1443-02-27",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Massimo Giansante · Girolamo Riario · Dizionario Biografico degli Italiani 87 (2016)",
+        "url": "https://www.treccani.it/enciclopedia/girolamo-riario_(Dizionario-Biografico)/",
+        "locator": "Entrada de Girolamo Riario: nacimiento 1443-02-27.",
+        "locatorEn": "Entry for Girolamo Riario: birth 1443-02-27."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GIROLAMORIARIO"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-muer-girolamoriario",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Girolamo Riario",
+      "en": "Death of Girolamo Riario"
+    },
+    "personas": [
+      "GIROLAMORIARIO"
+    ],
+    "inicio": {
+      "valor": "1488-04-14",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Massimo Giansante · Girolamo Riario · Dizionario Biografico degli Italiani 87 (2016)",
+        "url": "https://www.treccani.it/enciclopedia/girolamo-riario_(Dizionario-Biografico)/",
+        "locator": "Entrada de Girolamo Riario: muerte 1488-04-14.",
+        "locatorEn": "Entry for Girolamo Riario: death 1488-04-14."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "GIROLAMORIARIO"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-barbcel",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Bárbara de Cilli",
+      "en": "Birth of Barbara of Cilli"
+    },
+    "personas": [
+      "BARBCEL"
+    ],
+    "inicio": {
+      "valor": "1392",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "aproximada"
+    },
+    "fuentes": [
+      {
+        "title": "Heinz Dopsch · Barbara von Cilli · Biographisches Lexikon zur Geschichte Südosteuropas",
+        "url": "https://www.biolex.ios-regensburg.de/BioLexViewview.php?ID=511",
+        "locator": "Entrada de Bárbara de Cilli: nacimiento 1392.",
+        "locatorEn": "Entry for Barbara of Cilli: birth 1392."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "BARBCEL"
+    },
+    "notas": {
+      "es": "El léxico sudesteuropeo da 1392; la NDB sitúa el nacimiento entre 1390 y 1395.",
+      "en": "The south-eastern European lexicon gives 1392; the NDB places the birth between 1390 and 1395."
+    }
+  },
+  {
+    "id": "key830-muer-barbcel",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Bárbara de Cilli",
+      "en": "Death of Barbara of Cilli"
+    },
+    "personas": [
+      "BARBCEL"
+    ],
+    "inicio": {
+      "valor": "1451-07-11",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Heinz Dopsch · Barbara von Cilli · Biographisches Lexikon zur Geschichte Südosteuropas",
+        "url": "https://www.biolex.ios-regensburg.de/BioLexViewview.php?ID=511",
+        "locator": "Entrada de Bárbara de Cilli: muerte 1451-07-11.",
+        "locatorEn": "Entry for Barbara of Cilli: death 1451-07-11."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "BARBCEL"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-nac-donjuanaust",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Juan de Austria",
+      "en": "Birth of John of Austria"
+    },
+    "personas": [
+      "DONJUANAUST"
+    ],
+    "inicio": {
+      "valor": "1547-02-24",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "discutida",
+      "alternativas": [
+        {
+          "valor": "1545-02-24",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "discutida"
+        },
+        {
+          "valor": "1547-02-25",
+          "calendario": "juliano",
+          "precision": "dia",
+          "certeza": "discutida"
+        }
+      ]
+    },
+    "fuentes": [
+      {
+        "title": "Carlos Robles do Campo · Descendencia de Don Juan de Austria · RAMHG (2004)",
+        "url": "https://www.ramhg.es/wp-content/uploads/2024/10/040412_robles_do_campo_descendencia_juan_de_austria.pdf",
+        "locator": "Entrada de Juan de Austria: nacimiento 1547-02-24.",
+        "locatorEn": "Entry for John of Austria: birth 1547-02-24."
+      },
+      {
+        "title": "PARES · Austria, Juan de (ca.1545–1578)",
+        "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/109100",
+        "locator": "Registro de autoridad: nacimiento aproximado hacia 1545.",
+        "locatorEn": "Authority record: approximate birth around 1545."
+      },
+      {
+        "title": "Revista de Filología Española · La figura de don Juan de Austria en Amar después de la muerte (2021)",
+        "url": "https://xn--revistadefilologiaespaola-uoc.revistas.csic.es/index.php/rfe/article/view/1316",
+        "locator": "Primer apartado, nota 2: discusión de la fecha tradicional y testimonio de Porreño, 25 de febrero de 1547.",
+        "locatorEn": "First section, note 2: discussion of the traditional date and Porreño’s testimony, 25 February 1547."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "DONJUANAUST"
+    },
+    "notas": {
+      "es": "La genealogía da el 24 de febrero de 1547; PARES conserva hacia 1545 y la bibliografía también recoge el 25 de febrero de 1547.",
+      "en": "The genealogy gives 24 February 1547; PARES retains c. 1545 and the literature also records 25 February 1547."
+    }
+  },
+  {
+    "id": "key830-muer-donjuanaust",
+    "seleccion": "8.3.0",
+    "tipo": "fallecimiento",
+    "titulo": {
+      "es": "Muerte de Juan de Austria",
+      "en": "Death of John of Austria"
+    },
+    "personas": [
+      "DONJUANAUST"
+    ],
+    "inicio": {
+      "valor": "1578-10-01",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Carlos Robles do Campo · Descendencia de Don Juan de Austria · RAMHG (2004)",
+        "url": "https://www.ramhg.es/wp-content/uploads/2024/10/040412_robles_do_campo_descendencia_juan_de_austria.pdf",
+        "locator": "Entrada de Juan de Austria: muerte 1578-10-01.",
+        "locatorEn": "Entry for John of Austria: death 1578-10-01."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "DONJUANAUST"
+    },
+    "notas": {
+      "es": "Fecha conservada en el calendario de la fuente citada.",
+      "en": "Date retained in the calendar of the cited source."
+    }
+  },
+  {
+    "id": "key830-marriage-juanaaustrianap-francescobranciforte",
+    "seleccion": "8.3.0",
+    "tipo": "matrimonio",
+    "titulo": {
+      "es": "Matrimonio de Juana de Austria, princesa de Pietraperzia y Francisco Branciforte",
+      "en": "Marriage of Joanna of Austria, Princess of Pietraperzia and Francesco Branciforte"
+    },
+    "personas": [
+      "JUANAAUSTRIANAP",
+      "FRANCESCOBRANCIFORTE"
+    ],
+    "inicio": {
+      "valor": "1603-04-20",
+      "calendario": "gregoriano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Carlos Robles do Campo · Descendencia de Don Juan de Austria · RAMHG (2004)",
+        "url": "https://www.ramhg.es/wp-content/uploads/2024/10/040412_robles_do_campo_descendencia_juan_de_austria.pdf",
+        "locator": "Pág. 2: matrimonio en Palermo el 20 de abril de 1603.",
+        "locatorEn": "Page 2: marriage at Palermo on 20 April 1603."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "JUANAAUSTRIANAP"
+    },
+    "notas": {
+      "es": "Fecha de matrimonio; los esponsales y contratos se distinguen en la biografía.",
+      "en": "Marriage date; betrothals and contracts are distinguished in the biography."
+    }
+  },
+  {
+    "id": "key830-nac-francescobranciforte",
+    "seleccion": "8.3.0",
+    "tipo": "nacimiento",
+    "titulo": {
+      "es": "Nacimiento de Francisco Branciforte",
+      "en": "Birth of Francesco Branciforte"
+    },
+    "personas": [
+      "FRANCESCOBRANCIFORTE"
+    ],
+    "inicio": {
+      "valor": "1575",
+      "calendario": "juliano",
+      "precision": "ano",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Nobili Napoletani · Famiglia Branciforte",
+        "url": "https://www.nobili-napoletani.it/Branciforte.htm",
+        "locator": "Francesco Branciforte: nacido en Militello en 1575; hijo de Fabrizio y Caterina Barrese.",
+        "locatorEn": "Francesco Branciforte: born at Militello in 1575; son of Fabrizio and Caterina Barrese."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "FRANCESCOBRANCIFORTE"
+    },
+    "notas": {
+      "es": "La referencia citada proporciona el año, sin mes ni día.",
+      "en": "The cited reference supplies the year, without a month or day."
+    }
+  },
+  {
+    "id": "key830-riario-succession",
+    "seleccion": "8.3.0",
+    "tipo": "sucesion",
+    "titulo": {
+      "es": "Sucesión de Ottaviano Riario en Forlì",
+      "en": "Succession of Ottaviano Riario at Forlì"
+    },
+    "personas": [
+      "OTTAVIANORIARIO",
+      "CATASFOR"
+    ],
+    "inicio": {
+      "valor": "1488-04-30",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Massimo Giansante · Ottaviano Riario · DBI 87 (2016)",
+        "url": "https://www.treccani.it/enciclopedia/ottaviano-riario_(Dizionario-Biografico)/",
+        "locator": "Sucesión: ceremonia solemne en Forlì el 30 de abril de 1488; Inocencio VIII confirmó el vicariato apostólico y la tutela de Caterina el 30 de julio de 1488.",
+        "locatorEn": "Succession: solemn ceremony at Forlì on 30 April 1488; Innocent VIII confirmed the apostolic vicariate and Caterina’s guardianship on 30 July 1488."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "OTTAVIANORIARIO"
+    },
+    "notas": {
+      "es": "Se distinguen la celebración sucesoria y la confirmación pontificia.",
+      "en": "The succession ceremony and papal confirmation are distinguished."
+    }
+  },
+  {
+    "id": "key830-riario-vicariate",
+    "seleccion": "8.3.0",
+    "tipo": "nombramiento",
+    "titulo": {
+      "es": "Confirmación del vicariato de Ottaviano Riario",
+      "en": "Confirmation of Ottaviano Riario’s vicariate"
+    },
+    "personas": [
+      "OTTAVIANORIARIO",
+      "CATASFOR"
+    ],
+    "inicio": {
+      "valor": "1488-07-30",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Massimo Giansante · Ottaviano Riario · DBI 87 (2016)",
+        "url": "https://www.treccani.it/enciclopedia/ottaviano-riario_(Dizionario-Biografico)/",
+        "locator": "Sucesión: ceremonia solemne en Forlì el 30 de abril de 1488; Inocencio VIII confirmó el vicariato apostólico y la tutela de Caterina el 30 de julio de 1488.",
+        "locatorEn": "Succession: solemn ceremony at Forlì on 30 April 1488; Innocent VIII confirmed the apostolic vicariate and Caterina’s guardianship on 30 July 1488."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "OTTAVIANORIARIO"
+    },
+    "notas": {
+      "es": "Se distinguen la celebración sucesoria y la confirmación pontificia.",
+      "en": "The succession ceremony and papal confirmation are distinguished."
+    }
+  }
+]

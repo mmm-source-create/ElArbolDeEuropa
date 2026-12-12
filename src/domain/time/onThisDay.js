@@ -14,7 +14,7 @@ import {ephemeridesIndex} from './ephemerides.js';
 export const RANK = {acontecimiento: 0, papado: 0, nacimiento: 1, fallecimiento: 1, sucesion: 2, inicio: 2, cambio: 2, fin: 3};
 
 const PAPAL = new Set(['pontificado', 'pontificado_disputado']);
-const STARTS = new Set(['pontificado', 'pontificado_disputado', 'coronacion', 'eleccion', 'investidura']);
+const STARTS = new Set(['sucesion', 'pontificado', 'pontificado_disputado', 'coronacion', 'eleccion', 'investidura']);
 const lower = text => String(text || '').toLowerCase();
 
 // «A, B y C»; in Spanish «y» becomes «e» before an /i/ sound (Escocia e Irlanda).

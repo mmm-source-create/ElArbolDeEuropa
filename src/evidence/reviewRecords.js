@@ -1,3 +1,4 @@
+import {RELEASE_830_REVIEWS} from './release830Reviews.js';
 import {RELEASE_651_REVIEWS} from './release651Reviews.js';
 import {RELEASE_652_REVIEWS} from './release652Reviews.js';
 import {RELEASE_653_REVIEWS} from './release653Reviews.js';
@@ -273,8 +274,10 @@ const identityReview = (certainty, source, note, extra = {}) => ({
 });
 
 // 6.3.6: the retired Sancha duplicate is covered by the surviving Sancia claims.
-const currentPersonReviews636 = records => Object.fromEntries(Object.entries(records).filter(([id]) => !id.startsWith('person:SANCHAARAG:')));
-export const CLAIM_REVIEWS = Object.freeze(currentPersonReviews636(withGovernmentDates704(withGovernments703(withGovernments702(withGovernments701(withGovernments690(withGovernments680(withGovernmentDates670(withGovernmentDates660(withNapoleonicDates652(withSuccessionDates619({
+// 8.3.0: Sigismund's Hungarian co-rule ends in 1395; each later phase has its own review.
+const SUPERSEDED_GOVERNMENTS_830 = new Set(['Hungría','Croacia','Eslavonia'].map(territory=>`person:SEGIS1:government:${territory}:1387:1437:Rey`));
+const currentPersonReviews = records => Object.fromEntries(Object.entries(records).filter(([id]) => !id.startsWith('person:SANCHAARAG:') && !SUPERSEDED_GOVERNMENTS_830.has(id)));
+export const CLAIM_REVIEWS = Object.freeze(currentPersonReviews(withGovernmentDates704(withGovernments703(withGovernments702(withGovernments701(withGovernments690(withGovernments680(withGovernmentDates670(withGovernmentDates660(withNapoleonicDates652(withSuccessionDates619({
   ...V605_REVIEWS,
   ...POLISH_NEW_REVIEWS,
   ...OCTOBER_50_REVIEWS,
@@ -510,5 +513,6 @@ export const CLAIM_REVIEWS = Object.freeze(currentPersonReviews636(withGovernmen
   ...RELEASE_690_REVIEWS,
   // 7.11.0: Habsburg marriages and inheritances (Neue Deutsche Biographie). Last, so it settles earlier pending notes.
   ...RELEASE_7110_REVIEWS,
+  ...RELEASE_830_REVIEWS,
 }))))))))))));
 

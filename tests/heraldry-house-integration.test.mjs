@@ -26,9 +26,9 @@ const by=new Map(PERSONAS.map(p=>[p.id,p]));
 const pages=buildDynastyPages(PERSONAS);
 const house=name=>pages.find(p=>p.nombre===name);
 
-test('the nine Montfort records form the Breton Dreux branch; the earlier homonymous family is not invented',()=>{
+test('the ten Montfort records form the Breton Dreux branch; the earlier homonymous family is not invented',()=>{
   const p=house('Montfort-Bretaña');
-  assert.equal(p.total,9);
+  assert.equal(p.total,10); // 8.3.0: Blanche of Brittany connects the branch to Armagnac.
   assert.deepEqual(p.casasOrigen.map(h=>h.nombre),['Dreux']);
   assert(!house('Montfort'));
   assert.equal(by.get('JOHNMONTPRET').padre,'ARTHUR2BRET');

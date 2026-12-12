@@ -1,3 +1,4 @@
+import {textoBusquedaPersona} from '../../domain/people/personLabels.js';
 import {governmentSummary} from '../../domain/government/governmentPresentation.js';
 import React from 'react';
 import { normalizaTexto } from './atlasModel.js';
@@ -11,7 +12,7 @@ export default function TreeAccessibleList({ people, selectedId, onSelect, year 
   const [page, setPage] = React.useState(0);
   const filtered = React.useMemo(() => {
     const queryTerm = normalizaTexto(query);
-    return queryTerm ? people.filter(person => normalizaTexto([person.nombre, person.titulo, term(person.titulo), person.dinastia, term(person.dinastia)].join(' ')).includes(queryTerm)) : people;
+    return queryTerm ? people.filter(person => normalizaTexto([textoBusquedaPersona(person), term(person.titulo), term(person.dinastia)].join(' ')).includes(queryTerm)) : people;
   }, [people, query, en]);
   const pages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const current = Math.min(page, pages - 1);

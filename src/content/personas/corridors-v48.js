@@ -18,6 +18,6 @@ export const CORRIDORS_V48 = Object.freeze({
   MATHILDEHESSECLEVES:{resumen:'Matilde de Hesse se casó con Juan II de Cléveris; su hijo Juan III enlazó Cléveris-Mark con la herencia de Jülich-Berg-Ravensberg.'},
   PHILIPLOUISNEUBURG:{resumen:'Gobernó el ducado de Pfalz-Neuburg desde 1569. No fue elector del Palatinado: su matrimonio con Ana de Jülich-Cléveris-Berg preparó la posterior reclamación renana de su hijo.'},
   PHILIPNEUBURG:{resumen:'Hermano de Otón Enrique, compartió desde 1522 el gobierno de Pfalz-Neuburg. Entre 1535 y 1541 ambos repartieron ámbitos de autoridad dentro del principado.'},
-  WOLFGANGZWEIBNEUB:{resumen:'Recibió Pfalz-Neuburg de Otón Enrique en 1557. A su muerte en 1569 le sucedió su hijo Felipe Luis; esta secuencia pertenece al principado de Neuburg, no al electorado palatino.'},
+
   JOHN3CLEVES:{resumen:'Por el matrimonio con María de Jülich-Berg accedió a Jülich, Berg y Ravensberg en 1511. Desde 1521 gobernó también Cléveris y Mark. Los territorios conservaron instituciones propias.'},
 });

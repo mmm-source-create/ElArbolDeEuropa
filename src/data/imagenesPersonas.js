@@ -1,3 +1,4 @@
+import {PORTRAITS_830} from './imagenesPersonas830.js';
 import {PORTRAITS_7100} from './imagenesPersonas7100.js';
 import {PORTRAITS_653} from './imagenesPersonas653.js';
 import {PORTRAITS_655} from './imagenesPersonas655.js';
@@ -3145,6 +3146,7 @@ export const IMAGENES_PERSONAS = {
  ...PORTRAITS_655,
  ...PORTRAITS_690,
  ...PORTRAITS_7100,
+ ...PORTRAITS_830,
  ...PORTRAITS_720,
  ...PORTRAITS_741,
  ...PORTRAITS_792,
