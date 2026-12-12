@@ -1,6 +1,6 @@
 # El Árbol de Europa
 
-**8.3.2 · Mapa del Sacro Imperio / Holy Roman Empire map.** La capa del Imperio incluye ya toda la Italia imperial (Toscana, Génova, Lucca, Trento…), dibuja enteros los Estados miembros (Pomerania, Lorena, Saboya, Tirol…) y pasa a un gris sin contorno. Véase el [informe](docs/releases/8.3.2.md). / Complete imperial Italy, whole member states and a neutral grey overlay.
+**8.3.3 · Mapa del Sacro Imperio / Holy Roman Empire map.** La capa del Imperio incluye ya toda la Italia imperial (Toscana, Génova, Lucca, Trento…), dibuja enteros los Estados miembros (Pomerania, Lorena, Saboya, Tirol…) y pasa a un gris sin contorno. Véase el [informe](docs/releases/8.3.3.md). / Complete imperial Italy, whole member states and a neutral grey overlay.
 
 **8.3.1 · Acontecimientos ilustrados / Illustrated events.** 34 acontecimientos y 68 páginas completas en español e inglés, con veinte incorporaciones, fuentes por sección e imágenes con autor, fecha, procedencia y licencia. Las fechas conservan sus calendarios, intervalos y discrepancias. Véanse el [informe de la entrega](docs/releases/8.3.1.md) y el [plan V8](docs/v8/plan-v8.md). La preferencia documental para personajes hispanos queda en [AGENTS.md](AGENTS.md). / 34 events, twenty new additions, complete Spanish and English pages, source-linked sections and credited historical illustrations.
 

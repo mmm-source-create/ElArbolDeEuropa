@@ -15,7 +15,7 @@ export function renderImperialOverlay(svg, ids, lookup) {
   const clone=original.cloneNode(true);
   for(const node of [clone,...clone.querySelectorAll('*')]) {
    node.removeAttribute('id');node.removeAttribute('style');node.removeAttribute('class');
-   // 8.4.0: gris neutro sin contorno. El trazo del mismo color solo cierra
+   // 8.3.3: gris neutro sin contorno. El trazo del mismo color solo cierra
    // las juntas entre celdas; la opacidad va en el grupo, así no hay costuras.
    node.setAttribute('fill',IMPERIAL_GREY);node.setAttribute('stroke',IMPERIAL_GREY);
    node.setAttribute('stroke-width','0.12');node.setAttribute('stroke-linejoin','round');

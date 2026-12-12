@@ -90,7 +90,7 @@ test('el reino de Arlés y la Italia imperial medieval salen en sus fechas propi
 // 7.6.1: Pomerania Ulterior (Kolberg, Köslin, Schlawe, Stolp) and the Pomeranian and Neumark cells
 // without an old region enter the frame; the accepted corridor snapshot had left them out.
 const POMERANIA_761 = ['Bialogard','Bobolice','Choszczno','Drawsko','Gryfia_Gora','Gryfow','Kolobrzeg','Koszalin','Miastko','Nowoszczecin','Pyrzyce','Resko','Slawno','Slupsk','Swidwin','Szadzko'];
-// 8.4.0: Italia imperial y Estados completos (Pomerania, Lorena, Saboya, Tirol, Trento…).
+// 8.3.3: Italia imperial y Estados completos (Pomerania, Lorena, Saboya, Tirol, Trento…).
 const STATES_840 = new Set(['Albenga','Aquileia','Arezzo','Bage','Barcelonnette','Belley','Bobbio','Bormio',
   'Bourg_En_Bresse','Carmagnola','Chiavenna','Chieri','Chiusi','Cles','Cortona','Cottian_Alps2','Cottian_Alps3',
   'Cuneo','Finalborgo','Florence','Genoa','Gex','Grosseto','La_Mothe_En_Bassigny','Lavagna','Livorno','Lucca',
@@ -165,7 +165,7 @@ test('los bloques exportados conservan el orden con que se generó la capa del c
   assert.deepEqual(layer.versions.find(version => version.from === 1512).oldIds, v1512);
 });
 
-test('8.4.0: la Italia imperial entra completa; Venecia y los Estados Pontificios, nunca', () => {
+test('8.3.3: la Italia imperial entra completa; Venecia y los Estados Pontificios, nunca', () => {
   for (const year of [1150, 1450, 1650, 1790]) {
     has(year, 'Florence', 'Siena', 'Pisa', 'Lucca', 'Trento', 'Cles', 'Milano', 'Modena', 'Mantova');
     lacks(year, 'Venice', 'Rome', 'Perugia', 'Spoleto');
@@ -179,7 +179,7 @@ test('8.4.0: la Italia imperial entra completa; Venecia y los Estados Pontificio
   lacks(1797, 'Genoa', 'Massa', 'Milano'); has(1797, 'Florence', 'Lucca', 'Parma', 'Turin');
 });
 
-test('8.4.0: los Estados del Imperio entran enteros, salvo enclaves fechados', () => {
+test('8.3.3: los Estados del Imperio entran enteros, salvo enclaves fechados', () => {
   has(1500, 'Slupsk', 'Slawno', 'Koszalin', 'Stettin'); lacks(1500, 'Lebork', 'Bytow');
   has(1700, 'Nancy', 'Luneville', 'Epinal'); lacks(1766, 'Nancy', 'Luneville');
   has(1550, 'Bourg_En_Bresse', 'Gex', 'Nice'); lacks(1793, 'Nice', 'Chambery');

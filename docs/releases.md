@@ -2,7 +2,7 @@
 
 ## Serie 8
 
-- [8.3.2: mapa del Sacro Imperio revisado](releases/8.3.2.md).
+- [8.3.3: mapa del Sacro Imperio revisado](releases/8.3.3.md).
 - [8.3.1: 34 acontecimientos ilustrados en español e inglés](releases/8.3.1.md).
 - [Plan V8](v8/plan-v8.md).
 

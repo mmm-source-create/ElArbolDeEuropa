@@ -72,7 +72,7 @@ La ampliación corrige tres errores demostrables del intervalo anterior:
 
 La capa «Marco jurídico del Sacro Imperio» de `corridor-locations.json` sigue siendo la instantánea aceptada de 1512 y 1648, y `corridor-source.mjs` la reproduce sin cambios; ya no se usa para dibujar ni para el inspector. El inspector del mapa muestra el marco cuando la celda pertenece a él, con la referencia del periodo.
 
-### 8.3.2 · Italia imperial y Estados completos
+### 8.3.3 · Italia imperial y Estados completos
 
 **Italia.** El reino de Italia del Imperio abarcaba el norte y el centro de la península, salvo Venecia (la ciudad y su laguna, que nunca formaron parte de él) y el Patrimonio de San Pedro. El marco incorpora ahora:
 
@@ -94,8 +94,8 @@ Los enclaves fechados siguen saliendo al final: Lauenburg y Bütow (feudo polaco
 
 ### Límites conocidos
 
-- Faltan celdas sin región antigua equivalente: el Barrois, Toul y Verdún. Lorena, Trento, Liguria, Lucca y Montbéliard se añadieron en la 8.3.2.
-- Se omiten por prudencia los polígonos de estatuto mixto o discutido: Flandes y Artois, Cambrai, Ferrara (feudo pontificio), Saluzzo antes de 1601, el Vivarais y el Forez. Toscana, Romaña hasta 1278, Bresse, Bugey, Gex y Niza entran desde la 8.3.2 con Florencia y Saboya.
+- Faltan celdas sin región antigua equivalente: el Barrois, Toul y Verdún. Lorena, Trento, Liguria, Lucca y Montbéliard se añadieron en la 8.3.3.
+- Se omiten por prudencia los polígonos de estatuto mixto o discutido: Flandes y Artois, Cambrai, Ferrara (feudo pontificio), Saluzzo antes de 1601, el Vivarais y el Forez. Toscana, Romaña hasta 1278, Bresse, Bugey, Gex y Niza entran desde la 8.3.3 con Florencia y Saboya.
 - Quedan dentro, como casos mixtos, Rovegno (valle genovés en la región de Alessandria), la vertiente veneciana de los Alpes Julianos, Bouillon después de 1678 y el condominio de Maastricht.
 - Teltow y Barnim entran en 1181 con el resto de la Mittelmark; la frontera exacta de la Ostsiedlung no se reconstruye año a año.
 

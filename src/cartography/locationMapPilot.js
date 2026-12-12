@@ -194,7 +194,7 @@ export function pilotImperialFrameFor(data, year, day = null) {
     const {add, remove} = imperialFrameCellChanges(year);
     const removed = new Set(remove);
     const cells = new Set(imperialFrameIds(year).flatMap(id => crosswalk[id]?.ids || []));
-    // 8.4.0: states outside the Empire leave the geometric crosswalk; dated
+    // 8.3.3: states outside the Empire leave the geometric crosswalk; dated
     // cells and whole member states come in; enclaves leave last.
     const {include, exclude} = imperialFramePolities(year);
     exclude.forEach(name => polityCells(data, name, year).forEach(id => cells.delete(id)));

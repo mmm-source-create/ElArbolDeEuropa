@@ -121,7 +121,7 @@ const DAUPHINE = [
 const SWIDNICA_JAWOR = ['Jawor','Kamienna_Gora','Niemcza','Rychbach','Swidnica'];
 
 
-// 8.4.0: Italia imperial completa. El reino de Italia del Imperio abarcaba el
+// 8.3.3: Italia imperial completa. El reino de Italia del Imperio abarcaba el
 // norte y el centro de la península salvo Venecia y el Patrimonio de San Pedro;
 // en la Edad Moderna siguieron siendo feudos imperiales la Toscana medicea,
 // Génova, Lucca, Massa y los Estados saboyanos. Venecia (la ciudad y la laguna)
@@ -181,7 +181,7 @@ const REGION_SPANS = [
   span(FRIULI, FIRST, 1419), span(['Brescia','Bergamo'], FIRST, 1427),
   // 7.6.1: Pomerania Ulterior (véase FARTHER_POMERANIA).
   span(FARTHER_POMERANIA, 1181), span(SLAWNO_STOLP, 1317),
-  // 8.4.0: Italia imperial (véase TUSCANY).
+  // 8.3.3: Italia imperial (véase TUSCANY).
   span(TUSCANY, FIRST), span(ROMAGNA, FIRST, 1277),
   span(PARMA_PIACENZA_1718, 1718),
 ];
@@ -216,7 +216,7 @@ const CELL_ADDITIONS = [
   // mismas fechas que sus vecinas (fuera durante la cesión danesa de 1214–1226).
   span(POMERANIAN_CELLS, 1181, 1213), span(POMERANIAN_CELLS, 1227),
   span(NEUMARK_CELLS, 1250),
-  // 8.4.0: Toscana, Lucca, Massa, Liguria, Trentino y Marca Trevisana.
+  // 8.3.3: Toscana, Lucca, Massa, Liguria, Trentino y Marca Trevisana.
   span(TUSCAN_CELLS, FIRST), span(MASSA_CELLS, FIRST, 1796), span(LIGURIAN_CELLS, FIRST, 1796),
   span(TREVISO_CELLS, FIRST, 1338), span(TRENTINO_CELLS, FIRST),
   span(['Rovereto'], FIRST, 1415), span(['Rovereto'], 1509),
@@ -265,9 +265,9 @@ const CELL_WITHDRAWALS = [
   span(['Saarwerden'], 1793),
   // 7.6.1: Lauenburg y Bütow, nunca feudo imperial (véase FARTHER_POMERANIA).
   span(LAUENBURG_BUTOW, FIRST),
-  // 8.4.0: Schlawe y Stolp, pomerelios bajo Brandeburgo en 1308–1316, entran en 1317.
+  // 8.3.3: Schlawe y Stolp, pomerelios bajo Brandeburgo en 1308–1316, entran en 1317.
   span(['Slawno','Slupsk','Miastko'], FIRST, 1316),
-  // 8.4.0: tierras pontificias que los Visconti o los Bentivoglio dominaron
+  // 8.3.3: tierras pontificias que los Visconti o los Bentivoglio dominaron
   // sin que volvieran al reino de Italia (Bolonia desde 1278, Perugia siempre).
   span(['Bologna','Medicina','Vergato'], 1278), span(['Perugia','Marsciano','Cittacastello'], FIRST),
   // La Terraferma veneciana no vuelve al marco por una ocupación pasajera de
@@ -287,7 +287,7 @@ const CELL_WITHDRAWALS = [
   span(['Montbeliard'], 1793),
 ];
 
-// 8.4.0: fronteras por entidad política. El cruce geométrico de las regiones
+// 8.3.3: fronteras por entidad política. El cruce geométrico de las regiones
 // antiguas corta a veces un principado por la mitad (Pomerania, Lorena, Saboya,
 // Tirol, Trento…). Mientras uno de estos Estados pertenece al Imperio, el marco
 // toma todas las celdas con que el Atlas lo dibuja ese año. Los nombres son los
