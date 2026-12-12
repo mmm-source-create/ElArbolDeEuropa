@@ -1,6 +1,7 @@
 import {englishRoute} from '../english/routes.js';
 import {packPage, parsePage} from './pageTransport.js';
 import {dayFromPath, daySlug, dayPath} from './onThisDayDates.js';
+import {INFO_SLUGS} from './infoPages.js';
 export {parsePage} from './pageTransport.js';
 // Sin dependencias del DOM: también se utiliza para validar el HTML generado.
 export const STATIC_SCHEMA = 2;
@@ -9,7 +10,9 @@ export const STATIC_FOLDERS = {persona:'personas-meta',dinastia:'dinastias-meta'
 // 6.0.10: the Spanish home, its catalogues and the A–Z people index (both
 // languages) are also served as static HTML, so that every record is reachable
 // through plain links. Slug = data file in /catalogos.
-export const CATALOG_ROUTES = Object.freeze({'/es':'inicio','/es/personas':'personas','/es/dinastias':'dinastias','/es/territorios':'territorios','/es/historias':'historias','/es/personas/indice':'indice','/en/people/a-z':'index-en'});
+export const CATALOG_ROUTES = Object.freeze({'/es':'inicio','/es/personas':'personas','/es/dinastias':'dinastias','/es/territorios':'territorios','/es/historias':'historias','/es/personas/indice':'indice','/en/people/a-z':'index-en',
+ // 7.19.0: the Spanish information pages, so crawlers that run no JavaScript can read them.
+ ...Object.fromEntries(INFO_SLUGS.map(slug=>[`/es/${slug}`,slug]))});
 export function staticRoute(pathname) {
  const clean=String(pathname).replace(/(.)\/$/,'$1');
  if(Object.hasOwn(CATALOG_ROUTES,clean))return {kind:'catalogo',slug:CATALOG_ROUTES[clean],chapter:null,path:clean};
@@ -28,6 +31,7 @@ export function validatePage(page) {
  if(page.kind!=='dinastia'&&page.data.slug!==page.slug)return false;
  if(page.kind==='english')return page.data.path===route.path&&page.chapter===route.chapter&&page.data.chapter===route.chapter&&['home','about','stories','people','methodology','licences','acknowledgements','person','story','dynasty','territory','dynasties','territories','challenge'].includes(page.data.type)&&(page.data.type!=='story'||Array.isArray(page.data.pasos)&&page.data.pasos.length>0&&(!page.chapter||page.chapter<=page.data.pasos.length)&&Array.isArray(page.data.protagonists));
  if(page.kind==='historia')return page.chapter===route.chapter&&page.data.chapter===route.chapter&&Array.isArray(page.data.pasos)&&page.data.pasos.length>0&&(!page.chapter||page.chapter<=page.data.pasos.length)&&['protagonists','fuentes'].every(k=>Array.isArray(page.data[k]));
+ if(page.kind==='catalogo'&&INFO_SLUGS.includes(page.slug))return page.data.slug===page.slug;
  if(page.kind==='catalogo')return page.slug==='inicio'?typeof page.data.stats==='object'&&page.data.stats!==null:Array.isArray(page.data.items)&&page.data.items.length>0;
  if(page.kind==='persona')return typeof page.data.id==='string'&&Array.isArray(page.data.gobiernos)&&Array.isArray(page.data.fuentes)&&!['reinados','reinado','conyuge','conyuge2'].some(field=>Object.hasOwn(page.data,field));
  if(page.kind==='dinastia')return ['miembros','ramas','gobiernos','fuentes','territorios','protagonistas'].every(k=>Array.isArray(page.data[k]));

@@ -3,6 +3,7 @@ import {translatedEquivalent} from '../english/routes.js';
 import {SITE_NAME, SITE_NAME_EN, DEFAULT_SITE_URL} from '../../app/siteConfig.js';
 import {OG_DEFAULT_IMAGE, OG_DEFAULT_IMAGE_EN, OG_IMAGE_SIZE} from './ogImages.js';
 import {dayTitle,dayDescription,dayPath} from './onThisDayDates.js';
+import {INFO_META} from './infoPages.js';
 import {personTitle,personDescription,dynastyTitle,territoryTitle,entityDescription,clip} from './seoText.js';
 export {DEFAULT_SITE_URL} from '../../app/siteConfig.js';
 // 6.0.10: Cloudflare serves both homes without the trailing slash (/es/ answers
@@ -48,9 +49,9 @@ export function entityMeta(kind,data,slug) {
 }
 
 // 6.1.0: the English home says what the site is, like the Spanish one.
-export const ENGLISH_HOME_TITLE='The Tree of Europe | Interactive genealogical and historical atlas';
+export const ENGLISH_HOME_TITLE='The Tree of Europe | Family tree of European royalty and historical atlas';
 // Same strings as the client components (HomePage, CatalogPage, PeopleIndexPage).
-export const HOME_META={title:'El Árbol de Europa | Atlas genealógico e histórico interactivo',description:'Explora personas, dinastías, parentescos, reinados, territorios e historias de la Europa medieval y moderna.',path:'/es'};
+export const HOME_META={title:'El Árbol de Europa | Árbol genealógico de la realeza europea y atlas histórico',description:'Árbol genealógico interactivo de las casas reales y nobles de Europa (1200–1800): parentescos, reinados, mapa histórico año a año, biografías y fuentes.',path:'/es'};
 export const CATALOG_META={
  personas:{title:`Personas — ${SITE_NAME}`,description:'Busca por nombre, título, dinastía o territorio.',path:'/es/personas'},
  dinastias:{title:`Dinastías — ${SITE_NAME}`,description:'Explora el origen de las casas, sus ramas, herencias y conexiones con las personas del Atlas.',path:'/es/dinastias'},
@@ -59,6 +60,7 @@ export const CATALOG_META={
 };
 export function catalogMeta(slug,data) {
  if(slug==='inicio')return HOME_META;
+ if(INFO_META[slug])return {title:`${INFO_META[slug].title} — ${SITE_NAME}`,description:INFO_META[slug].description,path:`/es/${slug}`};
  // 7.5.0: the page of one day of «Hoy en la Historia».
  if(/^(dia|day)-\d\d-\d\d$/.test(slug)){const en=slug.startsWith('day-'),date={month:Number(slug.slice(-5,-3)),day:Number(slug.slice(-2))},n=data?.items?.length||0;return {title:`${dayTitle(date,en?'en':'es')} — ${en?SITE_NAME_EN:SITE_NAME}`,description:dayDescription(date,n,en?'en':'es'),path:dayPath(date,en?'en':'es')};}
  if(slug==='indice')return {title:`Índice de personas de la A a la Z — ${SITE_NAME}`,description:`Las ${data.items.length} personas del Atlas por orden alfabético, con sus fechas y su casa.`,path:'/es/personas/indice'};

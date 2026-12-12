@@ -37,7 +37,7 @@ export const HOME_TITLES = {es: 'Seis siglos de Europa, familia a familia', en: 
 const HOME_COPY = {
   es: {
     eyebrow: 'Genealogía · política · territorio · 1200–1800',
-    introduction: 'Mira el mapa de cada época, sigue los parentescos entre las casas que gobernaron y lee la vida de quienes las formaron, de 1200 a 1800.',
+    introduction: 'Un árbol genealógico interactivo de la realeza y la nobleza europeas: sigue los parentescos entre las casas que gobernaron, mira el mapa político de cada año y lee la vida de quienes las formaron, de 1200 a 1800.',
     explore: 'Explorar el atlas', tutorial: 'Tutorial',
     rulers: (year, total) => [`Gobernaban en ${year}`, `${total} soberanos`], allRulers: year => `Ver Europa en ${year}`,
     travel: 'Viaja en el tiempo', mapOf: year => `Mapa de Europa en ${year}`,
@@ -46,10 +46,14 @@ const HOME_COPY = {
     peopleEyebrow: 'Personas', peopleTitle: 'Figuras de seis siglos', allPeople: 'Todas las personas',
     dynastiesEyebrow: 'Dinastías', dynastiesTitle: 'Las casas que se repartieron Europa', allDynasties: 'Todas las dinastías', members: 'personas',
     storiesEyebrow: 'Historias', storiesTitle: 'Recorridos guiados', allStories: 'Todas las historias', chapters: 'capítulos', guided: 'Recorrido guiado',
+    aboutEyebrow: 'Qué es', aboutTitle: 'Un árbol genealógico de la realeza europea, con mapa y fuentes',
+    about: s => `El Árbol de Europa es un atlas gratuito de genealogía histórica: reúne ${s.personas} personas, ${s.dinastias} dinastías y casas nobles y ${s.territorios} territorios de la Europa medieval y moderna, con sus parentescos, matrimonios, reinados y fuentes. El periodo principal es 1200–1800.`,
+    uses: ['Ver cómo estaban emparentados dos reyes, reinas o papas.', 'Seguir una dinastía, como los Habsburgo, los Borbones o los Trastámara, generación a generación.', 'Saber quién gobernaba cada territorio de Europa en un año concreto.', 'Leer biografías con fechas, matrimonios, hijos y las fuentes que los documentan.'],
+    aboutLink: 'Más sobre el proyecto', aboutHref: '/es/proyecto',
   },
   en: {
     eyebrow: 'Genealogy · politics · territory · 1200–1800',
-    introduction: 'See the map of each era, follow the kinship between the ruling houses and read the lives of the people who made them, from 1200 to 1800.',
+    introduction: 'An interactive family tree of European royalty and nobility: follow the kinship between the ruling houses, see the political map of each year and read the lives of the people behind them, from 1200 to 1800.',
     explore: 'Explore the Atlas', tutorial: 'Tutorial',
     rulers: (year, total) => [`Ruling in ${year}`, `${total} sovereigns`], allRulers: year => `See Europe in ${year}`,
     travel: 'Travel in time', mapOf: year => `Map of Europe in ${year}`,
@@ -58,6 +62,10 @@ const HOME_COPY = {
     peopleEyebrow: 'People', peopleTitle: 'Figures from six centuries', allPeople: 'All people',
     dynastiesEyebrow: 'Dynasties', dynastiesTitle: 'The houses that divided Europe', allDynasties: 'All dynasties', members: 'people',
     storiesEyebrow: 'Stories', storiesTitle: 'Guided journeys', allStories: 'All stories', chapters: 'chapters', guided: 'Guided journey',
+    aboutEyebrow: 'What it is', aboutTitle: 'A family tree of European royalty, with maps and sources',
+    about: s => `The Tree of Europe is a free historical genealogy atlas: ${s.personas} people, ${s.dinastias} royal and noble houses and ${s.territorios} territories of medieval and early modern Europe, with their kinship, marriages, reigns and sources. The main period covered is 1200–1800.`,
+    uses: ['See how two kings, queens or popes were related.', 'Follow a dynasty, such as the Habsburgs, the Bourbons or the Plantagenets, generation by generation.', 'Find out who ruled each European territory in a given year.', 'Read biographies with dates, marriages, children and the sources behind them.'],
+    aboutLink: 'About the project', aboutHref: '/en/about',
   },
 };
 
@@ -183,6 +191,16 @@ export function HomeContent({ data = HOME_DATA, locale = "es", title, onEnterAtl
           <SectionHead eyebrow={copy.storiesEyebrow} title={copy.storiesTitle} href={en ? '/en/stories' : '/es/historias'} link={copy.allStories}/>
           <DiscoveryCarousel items={stories} renderItem={storyCard} label={copy.storiesTitle} locale={locale} hint={en ? 'Find a thread. Follow the story.' : 'Encuentra un hilo. Sigue la historia.'}/>
         </section>}
+        {/* 7.19.0: a plain summary, in the words people search with, for readers and answer engines. */}
+        <section className="public-about-strip public-section home-about">
+          <div>
+            <span className="home-eyebrow">{copy.aboutEyebrow}</span>
+            <h2>{copy.aboutTitle}</h2>
+            <p>{copy.about(Object.fromEntries(['personas', 'dinastias', 'territorios'].map(key => [key, Number(stats[key] || 0).toLocaleString(en ? 'en-GB' : 'es-ES')])))}</p>
+            <ul>{copy.uses.map(use => <li key={use}>{use}</li>)}</ul>
+          </div>
+          <a className="home-text-link" href={copy.aboutHref}>{copy.aboutLink} <ArrowRight size={14}/></a>
+        </section>
       </main>
   );
 }

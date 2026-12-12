@@ -9106,7 +9106,7 @@
   "origin": "ef6b5cf47ed6d9bd4fa7c3653fac0be7dc0ad3c6",
   "public": {
     "counts": {
-      "catalogo": 739,
+      "catalogo": 743,
       "dinastia": 571,
       "english": 5429,
       "historia": 574,
@@ -9120,8 +9120,8 @@
       "territoryCount": 1049
     },
     "pages": {
-      "/en/": "f1844ac44db9be9a55a521adb23140d6552f0010cc684c0cc6f185d5494e1b81",
-      "/en/about": "a6feb841322d3f48e6ff95aacfab54250a9c7de8e7acb9e0a48ec19be2c05697",
+      "/en/": "b1cbc01dd798d9bef7c83e08de5d1b12e81082f647323ed8d3b801196595004f",
+      "/en/about": "4fdb0e80285ec13b2248ac984eb41f7f3a5a78bb1508c6b3043fe404f5ca2620",
       "/en/acknowledgements": "c2db3866d7fc8261a9ed064e720aa34b3723eaf3fa883781b1f454187cd02f47",
       "/en/dynasties": "a47aaf0d7fa4efa3fdba5ab83aaffcfb63ed835d3bdc8bd91064d4331c0cf0f2",
       "/en/dynasty/acciaiuoli": "b943cd89f25bb887aafab6e83814b5327ebb3e4c8fbb0d0b9ce09e557b76eea5",
@@ -14917,6 +14917,7 @@
       "/en/today-in-history/9-october": "efe0b9669dbd3d6f59f312ba2a5c0871ba10a2c2cdcf7affca1b45e9045d682d",
       "/en/today-in-history/9-september": "c6d784d5994d7539a5817ac28f69a3ca611d9154a368ab8692745a5ed7ee1267",
       "/es": "4152440844da73b2a104bbf646cb3b578db1ae60a49b24c9a6ef11991330427a",
+      "/es/agradecimientos": "455cc1ac54cc8b538eef0bfcc90edd96900120dcabbea7b6de3d18dfc0b30417",
       "/es/dinastia/acciaiuoli": "96401fc5ad6ae0fffac6b29babc90b09e9bd598031513947545f93f255502205",
       "/es/dinastia/adorno": "f3f1940aea219cc510731c69b5904a621d77a0d0e94035c3f9a270ef31476612",
       "/es/dinastia/alagon": "87137780e614711d9233c5388eb23f0bea978e351b47b081790d22c03694c22e",
@@ -15489,6 +15490,7 @@
       "/es/dinastia/zrinski": "1beb4fe86084e9ee03ddd839d19b41a43bbf732a42b381ec9a679556743c0a87",
       "/es/dinastia/zuniga": "0ae74c648582611524c67d55979d5529ea328738685ff70a1af08f9ab3e83106",
       "/es/dinastias": "dfb17ffc474479a21df64de8805badea7fba5c9a3c5f735a9f4e0cca54c58947",
+      "/es/fuentes": "24c179a909dada13bd8f5ba4f8d5258855d488d02e781f0c30631be416f6c57d",
       "/es/historia/a-las-puertas-de-viena": "6e587b45dc4439802e955eed6ecbc17f3e58e0f7af05d6045490e13d4d05805c",
       "/es/historia/a-las-puertas-de-viena/capitulo/1": "1397963dd6ce679bd08919c196fe8872122b18044c583f7ec5ef0a751ebb4b24",
       "/es/historia/a-las-puertas-de-viena/capitulo/2": "cd383327ad116a3deda653a11ceeb35ed0ed3b678314664d887fa315cbc2c972",
@@ -16430,6 +16432,7 @@
       "/es/hoy-en-la-historia/9-de-noviembre": "e31251a480e36f2d56cecc4eed6107dbea89311126143519e3ad5943ab5a80c2",
       "/es/hoy-en-la-historia/9-de-octubre": "d112c199358092ed34970ae39337afee4f227992e3fca6ac794fd7803e161095",
       "/es/hoy-en-la-historia/9-de-septiembre": "babcf627e1875a91f467ae9c427aead0a95b47624d712b61e305514ff8d134ef",
+      "/es/licencias": "5f5146a26b2f90468f07277530182d408e46191d7e3b9c0d218584ed9356e8ee",
       "/es/persona/abd-al-wahid-al-rashid": "1a57aa052ca2b280140198255f86fb84bc0faf03dd76cdfaf27087f3315162ff",
       "/es/persona/abd-allah-al-adil": "faed27ee15810ea2d0fe915b99c57af3322f0f63d7d378a41d709c3f34d4aab1",
       "/es/persona/abdulhamid-i": "c4b02abcf23826431f836a27e0486b2a574865a1f0371e94965f3a86fd7ae2c2",
@@ -19658,6 +19661,7 @@
       "/es/persona/zofia-teofila-danilowicz": "c89ee33b7aa02e3a195625d9030f99f3f1acfdeecd61730e7fb69170415494d9",
       "/es/personas": "8d25d99f2f38174aed3b3afb05908ecaca57bdab1cfa667b8dee6f7e34937bb9",
       "/es/personas/indice": "62ed2c2ae8f30f4144450bdf98cd5808373a2bef6e5f9bae05506f34d0edf063",
+      "/es/proyecto": "86ffdd5aad945886b4f9a038e11abaafded010e730b863b4fba8e723b6663bc1",
       "/es/territorio/abadia-de-disentis-y-senorios-del-alto-rin": "58541d739657d564228765b7a80242a69a74889597516c081a00abf2f2de14e2",
       "/es/territorio/abadia-de-prum": "4aa48827b36fdba3035168d5c4dffa4815fb9385eed0660fbed17eab83173550",
       "/es/territorio/abadia-de-saint-claude": "d1fdee096467aac22291449d142aa0d0408197224b8e02ce1b2424341a25645b",
@@ -32305,6 +32309,6 @@
     ],
     "tree": "9ec389df2118aff4212dab9fa4a812e0d68fad7c1ec43d13d33a5306a923f368"
   },
-  "reason": "7.18.0: Lippe, Schaumburg-Lippe y retratos",
+  "reason": "7.19.0: /es/proyecto, /es/fuentes, /es/licencias y /es/agradecimientos pasan a ser páginas estáticas",
   "schema": 1
 }
