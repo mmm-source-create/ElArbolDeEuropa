@@ -1,3 +1,4 @@
+import {V830_RECORDS} from './v830/index.js';
 import {V605_BIOGRAPHIES} from './v605People.js';
 import {V607_BIOGRAPHIES} from './v607People.js';
 import {V603_BIOGRAPHIES} from './v603People.js';
@@ -317,8 +318,8 @@ const BIOGRAFIAS_EXTENSAS = Object.freeze({
 // Cada apartado cita las obras de referencia que documentan esa vida completa.
 export function biografiaExtensaPersona(personaOId) {
   const id = typeof personaOId === 'string' ? personaOId : personaOId?.id;
-  const apartados = (id && BIOGRAFIAS_EXTENSAS[id]) || null;
+  const apartados = (id && (V830_RECORDS[id]?.parts.map(([titulo,,texto])=>({titulo,texto})) || BIOGRAFIAS_EXTENSAS[id])) || null;
   if (!apartados) return null;
-  const fuentes = REFERENCIAS_BIOGRAFIAS[id] || [];
+  const fuentes = V830_RECORDS[id]?.refs || REFERENCIAS_BIOGRAFIAS[id] || [];
   return apartados.map(apartado => ({...apartado, fuentes}));
 }

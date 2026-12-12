@@ -99,9 +99,7 @@ export const MONARCAS_MEDIEVALES = Object.freeze({
   "BLANCACAST": {
     "resumen": "Reina consorte y regente de Francia, hija de Alfonso VIII de Castilla. Gobernó durante la minoría y las ausencias de Luis IX y defendió con firmeza la autoridad de la monarquía capeta."
   },
-  "LUIS9": {
-    "resumen": "Rey de Francia convertido en modelo de monarca cristiano medieval y posteriormente canonizado. Reforzó la justicia real y dirigió dos cruzadas, muriendo durante la expedición de Túnez."
-  },
+
   "FEL4FRA": {
     "resumen": "Rey de Francia que reforzó la administración y la autoridad de la Corona. Su conflicto con Bonifacio VIII y la caída de los templarios simbolizan la creciente fuerza de la monarquía francesa."
   },
@@ -147,9 +145,7 @@ export const MONARCAS_MEDIEVALES = Object.freeze({
   "EDUV1": {
     "resumen": "Reina de Polonia por derecho propio y esposa de Ladislao Jagellón. Su matrimonio vinculó Polonia con Lituania y tuvo consecuencias decisivas para la cristianización y la política de Europa oriental."
   },
-  "SEGIS1": {
-    "resumen": "Rey de Hungría y Bohemia y posteriormente emperador. Participó en la política del Gran Cisma, las guerras husitas y el Concilio de Constanza, convirtiéndose en una figura central de la Europa del siglo XV."
-  },
+
   "ENRIQ5ING": {
     "resumen": "Rey de Inglaterra y gran vencedor de Agincourt en 1415. El Tratado de Troyes lo reconoció como heredero de Francia, aunque su temprana muerte impidió consolidar la unión de ambas coronas."
   },
