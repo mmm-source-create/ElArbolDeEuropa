@@ -1,6 +1,6 @@
 # Próximas actualizaciones / Upcoming updates
 
-[8.2.1](releases/8.2.1.md) conecta el laboratorio con el mapa animado de Moving Polygons: reproducir, pausar y saltar a un capítulo ya funcionan, y el mapa carga con un solo clic.
+[8.2.1](releases/8.2.1.md) conecta el laboratorio con el mapa animado de Moving Polygons: reproducir, pausar y saltar a un capítulo ya funcionan, y el mapa carga con un solo clic. / The lab now drives the Moving Polygons map: play, pause and chapter jumps work, and it loads with one click.
 
 [8.2.0](releases/8.2.0.md) enlaza los acontecimientos desde «Hoy en la Historia», la cronología del Atlas, las fichas de sus protagonistas («Estuvo presente en») y la primera mención de su nombre en biografías, historias y otras páginas de acontecimientos. Siguiente: imágenes y un segundo lote de acontecimientos (8.3.0). / Event pages are now linked from Today in History, the Atlas chronology, the people who took part and the first mention in biographies and stories.
 
