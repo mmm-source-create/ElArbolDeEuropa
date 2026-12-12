@@ -3,6 +3,7 @@ import {connectionUrl} from '../connections/connectionTree.js';
 import {entityMeta} from "./publicMeta.js";
 import {useMemo,useState} from 'react';
 import {ArrowRight,Search,Shield} from 'lucide-react';
+import LinkedText,{linkedParts} from './LinkedText.jsx';
 import SiteHeader from '../../components/SiteHeader.jsx';
 import SiteFooter from '../../components/SiteFooter.jsx';
 import {useJson,usePublicMeta,PersonaMiniCard} from './publicShared.jsx';
@@ -46,6 +47,8 @@ export default function DynastyPage({slug,initialData=null}) {
   const escudo=escudoDe(d?.nombre);
   const branches=d?.ramas||[];
   const internalBranches=branches.filter(r=>r.origen===d.nombre&&r.destino===d.nombre);
+  // 8.4.0: first mentions of people and events in the house's texts link to their pages.
+  const [resumenParts,origenParts,trayectoriaParts,legadoParts]=linkedParts([d?.resumen||'',d?.origen,d?.trayectoria,d?.legado],d?.enlaces);
   const relationCount=(d?.casasOrigen?.length||0)+(d?.casasDerivadas?.length||0)+(d?.casasConectadas?.length||0)+internalBranches.length;
   const hasConnections=relationCount>0||branches.length>0;
   return <div className="public-site"><SiteHeader pathname={`/es/dinastia/${slug}`} prerendered={Boolean(initialData)}/><main className="public-main dynasty-page">
@@ -53,7 +56,7 @@ export default function DynastyPage({slug,initialData=null}) {
     {loading?<ReadingSkeleton kind="entity-body"/>:error||!d?<section className="public-error"><h1>Ficha no disponible</h1><p>No se ha podido cargar esta casa.</p><a href="/es/dinastias">Volver al catálogo de dinastías</a></section>:<>
       <header className="public-page-title dynasty-hero">
         {escudo?<figure className="dynasty-hero-figure"><DynastyArms dinastia={d.nombre} size={76} className="dynasty-hero-arms"/></figure>:<div className="public-page-icon"><Shield size={22}/></div>}<span>Casas y linajes · {d.editorial?'Historia de la dinastía':'Personas del Atlas'}</span>
-        <h1>{d.nombre}</h1><p>{d.resumen||'Explora los miembros de esta casa y los territorios vinculados a sus gobiernos registrados.'}</p>
+        <h1>{d.nombre}</h1><p>{d.resumen?<LinkedText parts={resumenParts}/>:'Explora los miembros de esta casa y los territorios vinculados a sus gobiernos registrados.'}</p>
         {escudo&&<p className="dynasty-blazon"><b>{esEmblemaNoHeraldico(escudo) ? nombreEmblema(escudo)+'.' : 'Armas.'}</b> {escudo.blason}{escudo.nota&&<small> {escudo.nota}</small>}{escudo.fuentes?.map(f => <small key={f.url}> <a href={f.url} target="_blank" rel="noreferrer">{f.titulo}</a></small>)}</p>}
         <div className="dynasty-counts"><span><b>{d.total}</b> {d.total===1?'persona registrada':'personas registradas'}</span><span><b>{relationCount}</b> {relationCount===1?'rama o conexión':'ramas y conexiones'}</span></div>
         <a className="public-primary" href={atlas}>Explorar esta casa en el Atlas <ArrowRight size={15}/></a>
@@ -72,9 +75,9 @@ export default function DynastyPage({slug,initialData=null}) {
         {!!internalBranches.length&&<div className="dynasty-house-group"><h3>Ramas y conexiones internas</h3><div className="dynasty-branches">{internalBranches.map(r=><article key={r.id} className="public-content-card dynasty-branch"><DynastyConnection branch={r} internal/></article>)}</div></div>}
       </section>}
       {d.editorial?<section id="historia" className="dynasty-history">
-        <article className="public-content-card"><span>La formación de una casa</span><h2>Origen</h2><p>{d.origen}</p></article>
-        <article className="public-content-card"><span>Herencias y alianzas</span><h2>Trayectoria</h2><p>{d.trayectoria}</p></article>
-        <article className="public-content-card"><span>Continuidades y cambios</span><h2>Legado</h2><p>{d.legado}</p></article>
+        <article className="public-content-card"><span>La formación de una casa</span><h2>Origen</h2><p><LinkedText parts={origenParts}/></p></article>
+        <article className="public-content-card"><span>Herencias y alianzas</span><h2>Trayectoria</h2><p><LinkedText parts={trayectoriaParts}/></p></article>
+        <article className="public-content-card"><span>Continuidades y cambios</span><h2>Legado</h2><p><LinkedText parts={legadoParts}/></p></article>
       </section>:<p className="public-catalog-note">Esta ficha reúne los datos registrados en el Atlas. La historia editorial de esta casa se incorporará en futuras ampliaciones.</p>}
       {!!d.protagonistas.length&&<section className="public-section"><div className="public-section-heading"><div><span>Personas que conectan la historia</span><h2>Protagonistas y enlaces</h2></div></div><div className="public-person-grid">{d.protagonistas.map(p=><PersonaMiniCard key={p.id} persona={p} compact/>)}</div></section>}
       {!!d.territorios.length&&<section className="public-section"><div className="public-section-heading"><div><span>El contexto territorial</span><h2>Territorios vinculados</h2></div></div><div className="public-entity-members">{d.territorios.map(t=><a key={t} href={`/es/territorio/${slugPublico(t)}`}>{t}</a>)}</div></section>}

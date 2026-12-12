@@ -169,6 +169,34 @@ for (const [locale, list] of [['es', storiesEs], ['en', storiesEn]]) for (const 
   if (JSON.stringify(data) !== before) await writeJson(file, data);
 }
 console.log(`Acontecimientos en historias: ${inStories} menciones enlazadas en capítulos (es + en).`);
+// 8.4.0 · Houses and territories: the first mention by name of a person or an event in their texts links to
+// its page (`enlaces`), as in biographies. The house's members and the territory's rulers settle shared names,
+// and the years they cover stand for the subject's lifetime. Recomputed on every run.
+const entityTexts = (data, kind) => kind === 'dinastia'
+  ? [data.resumen, data.origen, data.trayectoria, data.legado]
+  : [data.resumen, ...(data.evolucion || []).map(item => item.texto)];
+const entityPeople = (data, kind) => kind === 'dinastia' ? (data.miembros || []).map(p => p.id) : (data.gobiernos || []).map(g => g.persona?.id);
+function entitySubject(data, kind, key) {
+  const years = [...(data.gobiernos || []).flatMap(g => [g.desde, g.hasta]), ...(data.miembros || []).flatMap(p => [p.nac, p.muer])].filter(Number.isFinite);
+  return {id: `${kind}:${key}`, nac: years.length ? Math.min(...years) : undefined, muer: years.length ? Math.max(...years) : undefined};
+}
+let entityLinks = 0, entityPages = 0;
+const entityFiles = [
+  ...(await fs.readdir('public/dinastias-meta')).filter(f => f.endsWith('.json') && f !== 'index.json').map(f => ({file: `public/dinastias-meta/${f}`, kind: 'dinastia', locale: 'es'})),
+  ...(await fs.readdir('public/territorios-meta')).filter(f => f.endsWith('.json') && f !== 'index.json').map(f => ({file: `public/territorios-meta/${f}`, kind: 'territorio', locale: 'es'})),
+  ...(await fs.readdir('public/english-meta')).filter(f => /^(dynasty|territory)-.+\.json$/.test(f)).map(f => ({file: `public/english-meta/${f}`, kind: f.startsWith('dynasty-') ? 'dinastia' : 'territorio', locale: 'en'})),
+];
+for (const {file, kind, locale} of entityFiles) {
+  const data = await readJson(file);
+  if (!data?.nombre) continue;
+  const before = JSON.stringify(data), texts = entityTexts(data, kind).filter(text => typeof text === 'string' && text.trim());
+  const people = biographyLinks(entitySubject(data, kind, data.key || data.nombre), texts, linkIndex[locale], entityPeople(data, kind)).map(({t, p}) => ({t, p}));
+  const events = eventMentions(texts, MENTION_TARGETS[locale]).map(({t, p}) => ({t, p}));
+  const found = [...people, ...events.filter(event => !people.some(person => person.t === event.t))];
+  if (found.length) { data.enlaces = found; entityPages++; entityLinks += found.length; } else delete data.enlaces;
+  if (JSON.stringify(data) !== before) await writeJson(file, data);
+}
+console.log(`Casas y territorios: ${entityLinks} enlaces en ${entityPages} fichas (es + en).`);
 console.log(`Acontecimientos en fichas: ${cards} tarjetas y ${inBio} menciones enlazadas en biografías (es + en).`);
 if (EVENT_ROUTES.length !== EVENTOS.length) throw new Error('rutas.js y src/content/eventos no tienen los mismos acontecimientos');
 console.log(`Acontecimientos: ${EVENTOS.length} páginas en cada idioma.`);

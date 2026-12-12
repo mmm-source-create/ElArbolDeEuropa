@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[8.4.0](releases/8.4.0.md) lleva los enlaces de la V8 a las casas y los territorios: 1.854 enlaces en 504 fichas (ES + EN) hacia personas y acontecimientos, por primera mención y con los miembros o gobernantes para resolver homónimos. Las páginas de acontecimientos llevan marcado `Event`. Siguiente: 8.4.1, tercer lote hasta 50 acontecimientos. / House and territory texts now link people and events; Event markup. Next: third batch of events.
+
 [8.3.5](releases/8.3.5.md) unifica las señales de indexación: 414 fichas territoriales sin contenido propio (828 URL ES/EN) quedan en `noindex,follow` y fuera de los sitemaps, y los enlaces al Atlas desde fichas, casas, territorios y sucesiones abren en la dirección de la ficha, cuya canónica coincide antes y después de cargar. Pendiente de datos: los arzobispos-electores de Colonia (Maximiliano Francisco no tiene gobierno registrado) y los demás territorios vacíos más buscados. Siguiente: 8.4.0. / Indexing consistency: empty territory pages noindexed, Atlas links on entity addresses. Next: 8.4.0.
 
 [8.3.4](releases/8.3.4.md) corrige los avisos del Site Scan de Bing (245 páginas con imágenes sin `alt`, 243 títulos de más de 70 caracteres y 6 páginas sin `<h1>`) y añade al [plan de la V8](v8/plan-v8.md) un plan SEO/GEO. Siguiente: 8.3.5, indexación y coherencia (vistas `?atlas=`, fichas vacías como Colonia); después la 8.4.0 de la V8. / Fixes the Bing site scan warnings and adds an SEO/GEO plan to the V8 plan. Next: 8.3.5, indexing consistency; then 8.4.0.

@@ -3,6 +3,7 @@ import {entityMeta} from "./publicMeta.js";
 import HistoricalUnions from "../../components/HistoricalUnions.jsx";
 import React,{useEffect} from 'react';
 import {ArrowRight,Landmark} from 'lucide-react';
+import LinkedText,{linkedParts} from './LinkedText.jsx';
 import Sucesion from '../atlas/Sucesion.jsx';
 import {useJson,usePublicMeta} from './publicShared.jsx';
 import ReadingSkeleton from '../stories/ReadingSkeleton.jsx';
@@ -27,16 +28,18 @@ export function TerritoryPage({slug,initialData=null}) {
   return ()=>window.removeEventListener('hashchange',openAnchor);
  },[t]);
  const atlas=`/es/territorio/${encodeURIComponent(slug)}?atlas=1`;
+ // 8.4.0: first mentions of people and events in the summary and the evolution link to their pages.
+ const [resumenParts,...evolucionParts]=linkedParts([t?.resumen||'',...(t?.evolucion||[]).map(e=>e.texto)],t?.enlaces);
  return <div className="public-site"><SiteHeader locale="es" pathname={`/es/territorio/${slug}`} prerendered={Boolean(initialData)}/><main className="public-main territory-page">
  <nav className="public-breadcrumbs" aria-label="Migas de pan"><a href="/es">Inicio</a><span aria-hidden="true">›</span><a href="/es/territorios">Territorios</a><span aria-hidden="true">›</span><span aria-current="page">{t?.nombre||'Ficha'}</span></nav>
  {loading&&<ReadingSkeleton kind="entity-body"/>}{error&&<p role="alert">No se ha podido cargar esta ficha. <a href="/es/territorios">Consultar el catálogo</a></p>}
  {t&&<><header className="public-page-title territory-hero"><div className="public-page-icon"><Landmark size={22}/></div><span>{claseTexto(t.clase)} · {t.naturaleza==='agrupacion'?'Agrupación de exploración':t.naturaleza==='compuesta'?'Entidad compuesta':'Entidad histórica'}</span><h1>{t.nombre}</h1>
- <p>{t.resumen||`Esta ficha reúne los gobiernos y las conexiones documentadas en la base para ${t.nombre}. La serie puede ser incompleta: la ausencia de registros no implica que el territorio careciera de gobierno.`}</p>
+ <p>{t.resumen?<LinkedText parts={resumenParts}/>:`Esta ficha reúne los gobiernos y las conexiones documentadas en la base para ${t.nombre}. La serie puede ser incompleta: la ausencia de registros no implica que el territorio careciera de gobierno.`}</p>
  <div className="territory-actions"><a className="public-primary" href={atlas}>Abrir en el Atlas <ArrowRight size={15}/></a><a className="public-secondary" href="#sucesion">Explorar sucesión <ArrowRight size={15}/></a></div></header>
  {t.nota&&<p>{t.nota}</p>}
  {!!t.pertenencias?.length&&<p>Vinculado a {t.pertenencias.map((v,i)=><React.Fragment key={i}><a href={`/es/territorio/${slugPublico(v.territorio)}`}>{v.territorio}</a> desde {v.desde}. </React.Fragment>)}</p>}
  {t.naturaleza!=='entidad'&&<section><h2>Territorios del conjunto</h2><p>Cada componente conserva sus títulos y cronología. Esta agrupación no establece una soberanía continua sobre todos ellos.</p><div className="territory-links">{t.componentes.map(n=><a key={n} href={`/es/territorio/${slugPublico(n)}`}>{n}</a>)}</div></section>}
- {!!t.evolucion?.length&&<section><h2>Evolución política</h2><ol className="territory-evolution">{t.evolucion.map((e,i)=><li key={i}><strong>{e.anio}</strong><span>{e.texto}</span></li>)}</ol></section>}
+ {!!t.evolucion?.length&&<section><h2>Evolución política</h2><ol className="territory-evolution">{t.evolucion.map((e,i)=><li key={i}><strong>{e.anio}</strong><span><LinkedText parts={evolucionParts[i]}/></span></li>)}</ol></section>}
  {!!t.etapas?.length&&<section><h2>Rango del territorio</h2><p>El rango cambió con el tiempo; los gobiernos conservan su clase propia.</p>{t.etapas.map((e,i)=><p key={i}>{e.desde===null?'Etapa anterior':`Desde ${e.desde}`} · {claseTexto(e.clase)}</p>)}</section>}
  <HistoricalUnions uniones={t.uniones}/>
  <Sucesion territorio={t} />

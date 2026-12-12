@@ -1,5 +1,7 @@
 # El Árbol de Europa
 
+**8.4.0 · Enlaces en casas y territorios / Links in houses and territories.** Los textos de las casas (resumen, origen, trayectoria, legado) y de los territorios (resumen y evolución política) enlazan la primera mención de cada persona y acontecimiento, en español y en inglés; las páginas de acontecimientos llevan marcado `Event`. Véase el [informe](docs/releases/8.4.0.md). / House and territory texts link their first mentions; event pages carry Event markup.
+
 **8.3.5 · Indexación coherente / Indexing consistency.** 414 fichas territoriales sin contenido propio (como el Electorado de Colonia) pasan a `noindex,follow` y salen de los sitemaps, en español y en inglés; los enlaces «Abrir en el Atlas» usan la dirección de la ficha en lugar de la portada con parámetros. Véase el [informe](docs/releases/8.3.5.md). / Empty territory pages are noindex and out of the sitemaps; Atlas links use the entity address.
 
 **8.3.4 · Arreglos SEO de Bing / Bing SEO fixes.** Títulos de 70 caracteres como máximo, texto alternativo en retratos y logotipo, página de privacidad estática con su título y el Desafío oculto fuera del índice. Incluye el [plan SEO/GEO](docs/v8/plan-v8.md#plan-seogeo-añadido-el-12-de-diciembre-de-2026). Véase el [informe](docs/releases/8.3.4.md). / Titles up to 70 characters, alt text on portraits and logo, static privacy page, hidden Challenge out of the index, and an SEO/GEO plan.
