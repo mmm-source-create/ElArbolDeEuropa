@@ -5,35 +5,35 @@
 .mp-badge { max-width: 760px; margin: -12px auto 26px; padding: 8px 14px; border: 1px dashed var(--eade-border-strong); border-radius: var(--r-md); color: var(--eade-muted); font-size: var(--fs-sm); text-align: center; background: var(--eade-paper-soft); }
 
 .mp-map-card { margin: 0 auto 40px; }
-.mp-frame { position: relative; aspect-ratio: 4 / 3; max-height: 78vh; width: 100%; border: 1px solid var(--eade-border-strong); border-radius: var(--r-md); overflow: hidden; background: #efe6d2; box-shadow: var(--eade-shadow-card); }
+.mp-frame { position: relative; aspect-ratio: 4 / 3; max-height: 78vh; width: 100%; border: 1px solid var(--eade-border-strong); border-radius: var(--r-md); overflow: hidden; background: var(--eade-paper); box-shadow: var(--eade-shadow-card); }
 @media (min-width: 900px) { .mp-frame { aspect-ratio: 16 / 10; } }
 .mp-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
 .mp-poster { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 24px; text-align: center;
   background:
-    repeating-linear-gradient(90deg, transparent 0 119px, rgba(107, 99, 80, .12) 119px 120px),
-    repeating-linear-gradient(0deg, transparent 0 119px, rgba(107, 99, 80, .12) 119px 120px),
-    linear-gradient(160deg, #f4ecd9, #e8dcc2); }
+    repeating-linear-gradient(90deg, transparent 0 119px, color-mix(in srgb, var(--eade-border-strong) 32%, transparent) 119px 120px),
+    repeating-linear-gradient(0deg, transparent 0 119px, color-mix(in srgb, var(--eade-border-strong) 32%, transparent) 119px 120px),
+    linear-gradient(160deg, var(--eade-paper-soft), var(--eade-paper)); }
 .mp-poster h2 { margin: 0; max-width: 18ch; font: 500 clamp(28px, 4.4vw, 46px)/1.05 var(--eade-serif); color: var(--eade-ink); }
+.mp-poster-brand { display: inline-flex; align-items: center; gap: 8px; max-width: 100%; color: var(--eade-wine); font: 700 clamp(16px, 2vw, 21px)/1.3 var(--eade-sans); letter-spacing: .1em; text-transform: uppercase; text-decoration: none; }
+.mp-poster-brand:hover { text-decoration: underline; text-underline-offset: 4px; }
+.mp-poster-brand svg { flex-shrink: 0; }
 .mp-poster-kicker { margin: 0; color: var(--eade-muted); font-size: var(--fs-sm); letter-spacing: .06em; text-transform: uppercase; }
-.mp-poster-axis { position: absolute; left: 4%; right: 4%; bottom: 18px; width: 92%; height: 24px; }
-.mp-poster-axis line { stroke: var(--eade-border-strong); stroke-width: 2; }
-.mp-poster-axis circle { fill: var(--eade-wine); opacity: .55; }
 .mp-load { display: inline-flex; align-items: center; gap: 8px; padding: 12px 22px; border: 0; border-radius: 999px; background: var(--eade-wine-fill); color: #fff8ee; font: 600 var(--fs-lg)/1 var(--eade-sans); cursor: pointer; box-shadow: 0 6px 18px rgba(99, 37, 37, .25); }
 .mp-load:hover, .mp-load:focus-visible { background: var(--eade-wine-fill-hover); }
-.mp-load:focus-visible, .mp-chapters button:focus-visible, .mp-tick:focus-visible { outline: 2px solid var(--eade-gold); outline-offset: 2px; }
-.mp-autoplay { display: inline-flex; align-items: center; gap: 6px; color: var(--eade-muted); font-size: var(--fs-sm); }
-.mp-consent { margin: 0; max-width: 46ch; color: var(--eade-muted); font-size: var(--fs-xs); line-height: 1.5; }
+.mp-load:focus-visible, .mp-poster-brand:focus-visible, .mp-remote button:focus-visible, .mp-chapters button:focus-visible, .mp-tick:focus-visible { outline: 2px solid var(--eade-gold); outline-offset: 2px; }
 .mp-credit { display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; margin: 10px 2px 0; color: var(--eade-muted); font-size: var(--fs-sm); }
+.mp-credit-brand { font-size: var(--fs-md); }
+.mp-credit-brand a { font-weight: 700; text-underline-offset: 3px; }
 .mp-credit a { color: var(--eade-wine); }
 .mp-credit > a { display: inline-flex; align-items: center; gap: 4px; margin-left: auto; }
 .mp-unload { border: 1px solid var(--eade-border-strong); border-radius: var(--r-sm); padding: 4px 10px; background: transparent; color: var(--eade-ink); font: inherit; cursor: pointer; }
 
-.mp-remote { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 12px 2px 0; padding: 10px 12px; border: 1px dashed var(--eade-border-strong); border-radius: var(--r-md); color: var(--eade-muted); font-size: var(--fs-sm); }
-.mp-remote.is-ready { border-style: solid; border-color: var(--eade-wine); color: var(--eade-ink); }
-.mp-remote button { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border: 0; border-radius: 999px; background: var(--eade-wine-fill); color: #fff8ee; font: 600 var(--fs-sm)/1 var(--eade-sans); cursor: pointer; }
-.mp-remote button:disabled { background: var(--eade-border-strong); color: var(--eade-paper-bright); cursor: not-allowed; }
-.mp-timeline h2, .mp-testing h2 { font: 500 var(--fs-3xl)/1.1 var(--eade-serif); margin: 0 0 8px; }
-.mp-hint { margin: 0 0 22px; max-width: 75ch; color: var(--eade-muted); font-size: var(--fs-md); line-height: 1.55; }
+.mp-remote { display: flex; justify-content: center; margin: 24px auto 0; }
+.mp-remote button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-width: 200px; min-height: 56px; max-width: 100%; padding: 14px 28px; border: 0; border-radius: 999px; background: var(--eade-wine-fill); color: #fff8ee; font: 600 var(--fs-xl)/1.25 var(--eade-sans); cursor: pointer; }
+.mp-remote button:not(:disabled):hover { background: var(--eade-wine-fill-hover); }
+.mp-remote button svg { flex-shrink: 0; }
+.mp-remote button:disabled { background: var(--eade-paper-bright); color: var(--eade-muted); cursor: not-allowed; }
+.mp-testing h2 { font: 500 var(--fs-3xl)/1.1 var(--eade-serif); margin: 0 0 8px; }
 .mp-axis { position: relative; height: 54px; margin: 0 8px 26px; border-bottom: 2px solid var(--eade-border-strong); }
 .mp-axis-era { position: absolute; top: 0; padding: 2px 6px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: var(--eade-muted); font-size: var(--fs-xs); border-left: 1px solid var(--eade-border-strong); }
 .mp-tick { position: absolute; bottom: -8px; width: 14px; height: 14px; margin-left: -7px; padding: 0; border: 2px solid var(--eade-paper-bright); border-radius: 50%; background: var(--eade-wine); opacity: .55; cursor: pointer; }
