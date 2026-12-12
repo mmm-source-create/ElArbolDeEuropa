@@ -1,4 +1,5 @@
 import {dayFromPath, dayPath} from '../public/onThisDayDates.js';
+import {eventFromPath, eventPath, EVENT_INDEX} from '../../content/eventos/rutas.js';
 import {COSSA_642_EN} from '../../content/dinastias/cossa642.js';
 import {HOUSES_6311_EN} from '../../content/dinastias/houses6311.js';
 import {HOUSES_645_EN} from '../../content/dinastias/houses645.js';
@@ -741,6 +742,8 @@ export function translatedEquivalent(pathname,locale) {
  for(const [items,esKind,enKind] of [[TRANSLATED_DYNASTIES,'dinastia','dynasty'],[TRANSLATED_TERRITORIES,'territorio','territory']])for(const p of items){if(locale==='en'&&path===`/es/${esKind}/${p.es}`)return `/en/${enKind}/${p.en}`;if(locale==='es'&&path===`/en/${enKind}/${p.en}`)return `/es/${esKind}/${p.es}`;}
  // 7.5.0: the pages of «Hoy en la Historia» / “Today in History”.
  {const day=dayFromPath(path);if(day&&day.locale!==locale&&dayPath(day,day.locale)===path)return dayPath(day,locale);}
+ // 8.1.0: the event pages and their indexes.
+ {const event=eventFromPath(path);if(event&&event.locale!==locale)return eventPath(event.route,locale);if(path===EVENT_INDEX.es&&locale==='en')return EVENT_INDEX.en;if(path===EVENT_INDEX.en&&locale==='es')return EVENT_INDEX.es;}
  for(const p of TRANSLATED_PEOPLE){if(locale==='en'&&path===`/es/persona/${p.es}`)return `/en/person/${p.en}`;if(locale==='es'&&path===`/en/person/${p.en}`)return `/es/persona/${p.es}`;}
  return null;
 }

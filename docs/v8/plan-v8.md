@@ -27,8 +27,8 @@ buscadores e IA. Tampoco se tocan Oldemburgo ni Luxemburgo.
 
 | Versión | Contenido | Estado |
 |---|---|---|
-| 8.0.0 | **Enlaces dentro de las biografías.** Motor de datos (`src/domain/people/biographyLinks.js`) para las fichas en español y en inglés; cada ficha guarda sus enlaces (`enlacesBio`) y la página los pinta en la primera mención. Generaliza el piloto de Federico II. | En curso |
-| 8.1.0 | **Páginas de acontecimientos.** Modelo de datos (`src/content/eventos/`), rutas `/es/evento/<slug>` y `/en/event/<slug>`, índice `/es/eventos` y `/en/events`, mapa del sitio propio y primer lote de acontecimientos clave con fuentes. Cada página: fecha y calendario, lugar, explicación, protagonistas, casas y territorios, historias relacionadas, «ver en el mapa» y fuentes. | Pendiente |
+| 8.0.0 | **Enlaces dentro de las biografías.** Motor de datos (`src/domain/people/biographyLinks.js`) para las fichas en español y en inglés; cada ficha guarda sus enlaces (`enlacesBio`) y la página los pinta en la primera mención. Generaliza el piloto de Federico II. | Hecha (PR #233) |
+| 8.1.0 | **Páginas de acontecimientos.** Modelo de datos (`src/content/eventos/`), rutas `/es/evento/<slug>` y `/en/event/<slug>`, índice `/es/eventos` y `/en/events`, mapa del sitio propio y primer lote de 14 acontecimientos con fuentes. Cada página: fecha y calendario, lugar, explicación, protagonistas, casas y territorios, historias relacionadas, «ver en el mapa» y fuentes. | Hecha |
 | 8.2.0 | **Los acontecimientos, enlazados desde todo el sitio.** Primera mención en biografías e historias; bloque «Acontecimientos» en las fichas de persona, casa y territorio; enlaces desde «Hoy en la Historia», la cronología del Atlas y la línea temporal del laboratorio de mapas animados. | Pendiente |
 | 8.3.0 | **Imágenes y segundo lote.** Cuadros, miniaturas y grabados de dominio público o con licencia libre (Wikimedia Commons) con autor, fecha y licencia; ampliar hasta 30–40 acontecimientos. | Pendiente |
 | 8.4.0 | **Enlaces en los textos de casas y territorios** y tercer lote, hasta unos 50 acontecimientos. | Pendiente |
@@ -36,17 +36,17 @@ buscadores e IA. Tampoco se tocan Oldemburgo ni Luxemburgo.
 Cada versión sigue el flujo habitual (versión en `package.json`, `docs/releases/<versión>.md`, `NEXT_UPDATES`,
 README y base de regresión) y se fusiona en `main` con la confirmación de Manuel.
 
-## Primer lote propuesto (8.1.0)
+## Primer lote (8.1.0)
 
-Acontecimientos que ya tienen fecha con fuente en el modelo y protagonistas en el árbol, de épocas distintas.
-La lista se ajusta a lo que permitan las fuentes:
+Catorce acontecimientos con fecha y fuente en el modelo y protagonistas en el árbol: las Navas de Tolosa (1212),
+Bouvines (1214), Crécy (1346), Grunwald (1410), Azincourt (1415), la caída de Constantinopla (1453), Pavía
+(1525), Mohács (1526), Lepanto (1571), la Montaña Blanca (1620), el socorro de Viena (1683), la toma de la
+Bastilla (1789), Austerlitz (1805) y Waterloo (1815).
 
-- Batalla de Bouvines (1214), Batalla de Las Navas de Tolosa (1212), Batalla de Legnano (1176)
-- Batalla de Crécy (1346), Batalla de Azincourt (1415), Batalla de Grunwald (1410)
-- Caída de Constantinopla (1453), Toma de Granada (1492)
-- Batalla de Pavía (1525), Saco de Roma (1527), Dieta de Worms (1521), Paz de Augsburgo (1555)
-- Batalla de Lepanto (1571), Paz de Westfalia (1648), Sitio de Viena (1683)
-- Toma de la Bastilla (1789), Batalla de Austerlitz (1805), Batalla de Waterloo (1815)
+Candidatos para los lotes siguientes, ya fechados en el modelo: Legnano, Muret, Benevento, Tagliacozzo,
+Courtrai, Poitiers, Kosovo, Nicópolis, Varna, Bosworth, Dieta de Worms, Mühlberg, Paz de Augsburgo, San Quintín,
+Lützen (1632), Poltava, Utrecht, Rossbach, Valmy, Marengo, Trafalgar, Jena, Wagram y Leipzig. La Paz de
+Westfalia y la toma de Granada necesitan antes su fecha con fuente en el modelo.
 
 ## Medida
 
