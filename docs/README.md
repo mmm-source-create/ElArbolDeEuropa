@@ -41,6 +41,7 @@ compilar, empieza por el [README del proyecto](../README.md).
 - [7.7.0: la casa real danesa y sus reinas](releases/7.7.0.md).
 - [7.8.0: los Piast de Gran Polonia, Mazovia y Cuyavia](releases/7.8.0.md).
 - [Plan de la V8: enlaces dentro de los textos y páginas de acontecimientos](v8/plan-v8.md).
+- [8.2.0: los acontecimientos, enlazados desde todo el sitio](releases/8.2.0.md).
 - [8.1.0: páginas de acontecimientos](releases/8.1.0.md).
 - [8.0.0: enlaces dentro de las biografías](releases/8.0.0.md).
 - [7.19.0: visibilidad en buscadores y asistentes de IA](releases/7.19.0.md).
