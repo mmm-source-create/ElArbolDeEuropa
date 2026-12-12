@@ -17,7 +17,7 @@
 
 ## Interruptor del Sacro Imperio
 
-La capa dorada se coloca encima del mapa sin modificar sus colores, tramas, autoridades ni selección. Al apagarla desaparece exclusivamente la superposición. Representa pertenencia jurídica aproximada, no dominio personal del emperador.
+La capa gris (dorada hasta la 8.3) se coloca encima del mapa sin modificar sus colores, tramas, autoridades ni selección. Al apagarla desaparece exclusivamente la superposición. Representa pertenencia jurídica aproximada, no dominio personal del emperador.
 
 El marco cubre **todo el recorrido del mapa, 1106–1800** (`IMPERIAL_FRAME_RANGE` en `src/cartography/imperialFrame.js`); el interruptor solo se muestra en los años en que hay marco que dibujar. No se proyectan los círculos del siglo XVI hacia atrás: cada periodo tiene su referencia cartográfica (`imperialFrameReference`) y sus cortes fechados. Entre ellos están la investidura de Pomerania (1181), la cesión danesa de 1214–1226, Silesia (1335), el Delfinado (1349), Provenza (1481), la Terraferma veneciana y Westfalia (1648). Los cortes revolucionarios siguen anexiones formales: Saboya en 1793, los Países Bajos austríacos y Lieja en 1795 y la Cisalpina en 1797. La margen izquierda del Rin permanece hasta su cesión en Lunéville, en 1801.
 

@@ -9156,7 +9156,7 @@
     },
     "pages": {
       "/en/": "e0ad9d6650126824969c92b3bd023d417a78da616f650ebdc8fbac56fc357541",
-      "/en/about": "e162090cd8f02e966f7e91a40e02ece0eba18ac2194d0e1a193834ed04e57302",
+      "/en/about": "a928f67790ab10325a1af6869f0de61d059ddb7b031e8e2f9bbd57c1584f266f",
       "/en/acknowledgements": "c2db3866d7fc8261a9ed064e720aa34b3723eaf3fa883781b1f454187cd02f47",
       "/en/dynasties": "a4f82ccef17725ff5f1734e7a98ee3462ea85303864484c8d75331586ff3a9d0",
       "/en/dynasty/acciaiuoli": "b943cd89f25bb887aafab6e83814b5327ebb3e4c8fbb0d0b9ce09e557b76eea5",
@@ -32660,6 +32660,6 @@
     ],
     "tree": "cb2086aed8629c40207562692f72ca60753ef67645d01526806470d83cda01e0"
   },
-  "reason": "8.3.1: 34 acontecimientos ilustrados ES/EN, veinte páginas nuevas por idioma, una fecha de Legnano y referencias españolas; enlaces relacionados y datos cartográficos sin cambios.",
+  "reason": "8.3.2: marco del Sacro Imperio con Italia imperial y Estados completos",
   "schema": 1
 }

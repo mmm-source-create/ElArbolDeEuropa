@@ -14,7 +14,8 @@ test('el marco imperial tiene una geometría real y excluye coronas exteriores',
     const ids = imperialFrameIds(year);
     assert.ok(ids.length > 140);
     assert.deepEqual(ids.filter(id => !svgIds.has(id)), []);
-    for (const id of ['Slesvig', 'Zealand', 'Lower_Prussia', 'Buda', 'Venice', 'Florence']) {
+    // 8.4.0: Florencia y la Toscana entran con la Italia imperial.
+    for (const id of ['Slesvig', 'Zealand', 'Lower_Prussia', 'Buda', 'Venice', 'Spoleto']) {
       assert.ok(!ids.includes(id), `${id} no debe pintarse como feudo imperial`);
     }
   }
@@ -22,7 +23,8 @@ test('el marco imperial tiene una geometría real y excluye coronas exteriores',
   assert.deepEqual(imperialFrameIds(IMPERIAL_FRAME_RANGE.through + 1), []);
   for (const year of [1106, 1250, 1450, 1795, 1800]) {
     assert.ok(imperialFrameIds(year).includes('Prague'), `${year}`);
-    assert.ok(!imperialFrameIds(year).includes('Florence'), `${year}`);
+    assert.ok(imperialFrameIds(year).includes('Florence'), `${year}`);
+    assert.ok(!imperialFrameIds(year).includes('Venice'), `${year}`);
   }
 });
 

@@ -1,6 +1,6 @@
 # Sacro Imperio y tierras austríacas · criterio cartográfico
 
-El Sacro Imperio **no era el patrimonio territorial del emperador**. El mapa usa dos lecturas simultáneas cuando se consulta a una persona que ostenta la dignidad imperial y se fija un año: un gris neutro para un **marco jurídico regional aproximado** del Imperio y los colores habituales para sus **gobiernos territoriales efectivos**. El gris no significa administración directa, mismo soberano en cada feudo ni fronteras exactas. No se dibujan contornos internos entre feudos.
+El Sacro Imperio **no era el patrimonio territorial del emperador**. El mapa usa dos lecturas simultáneas cuando se consulta a una persona que ostenta la dignidad imperial y se fija un año: un gris neutro (dorado hasta la 8.3.1) para un **marco jurídico regional aproximado** del Imperio y los colores habituales para sus **gobiernos territoriales efectivos**. El gris no significa administración directa, mismo soberano en cada feudo ni fronteras exactas. No se dibujan contornos internos entre feudos.
 
 ## Marco imperial
 
@@ -72,10 +72,30 @@ La ampliación corrige tres errores demostrables del intervalo anterior:
 
 La capa «Marco jurídico del Sacro Imperio» de `corridor-locations.json` sigue siendo la instantánea aceptada de 1512 y 1648, y `corridor-source.mjs` la reproduce sin cambios; ya no se usa para dibujar ni para el inspector. El inspector del mapa muestra el marco cuando la celda pertenece a él, con la referencia del periodo.
 
+### 8.3.2 · Italia imperial y Estados completos
+
+**Italia.** El reino de Italia del Imperio abarcaba el norte y el centro de la península, salvo Venecia (la ciudad y su laguna, que nunca formaron parte de él) y el Patrimonio de San Pedro. El marco incorpora ahora:
+
+| Territorio | Años | Fuente |
+| --- | --- | --- |
+| Toscana (Florencia, Pisa, Siena, Arezzo, Grosseto), Lucca, Pescia y Piombino | 1106–1800 | [Kingdom of Italy (HRE)](https://en.wikipedia.org/wiki/Kingdom_of_Italy_(Holy_Roman_Empire)); Florencia como feudo imperial desde 1530 y Siena como subfeudo cedido en 1557: [Università di Firenze](https://flore.unifi.it/retrieve/e398c37a-4b18-179a-e053-3705fe0a4cff/Guerra%20e%20conquista%20di%20Siena.pdf) |
+| Massa y Carrara | 1106–1796 | Entra en la República Cisalpina en 1797 |
+| Génova y la Riviera (Savona, Albenga, Ventimiglia, Lavagna, Sarzana, Finale) | 1106–1796 | [Feudi imperiali in Liguria](https://www.ivg.it/?p=117016); sale con la República Ligur (1797). Córcega no entra |
+| Romaña y Bolonia | 1106–1277 | Rodolfo de Habsburgo renuncia a ellas en favor de la Santa Sede en 1278: [core.ac.uk](https://core.ac.uk/download/141652814.pdf) |
+| Marca Trevisana (Treviso, Castelfranco, Conegliano, Ceneda, Mestre) | 1106–1338 | Pasa a Venecia en 1339 |
+| Principado episcopal de Trento; Rovereto y Riva salvo 1416/1440–1508 | 1106–1800 | [Riva, 1440–1509](https://www.castles.nl/riva2-castle) |
+| Parma y Piacenza | 1718–1800 | El tratado de Londres (1718) los trata como feudos del Imperio para la sucesión del infante Carlos; la Santa Sede mantuvo su reclamación, así que es un caso **disputado** |
+
+**Estados completos.** El cruce geométrico de las regiones antiguas partía algunos principados. Mientras pertenecen al Imperio, el marco toma ahora todas las celdas con que el Atlas dibuja cada uno de estos Estados ese año (`POLITY_INCLUSIONS`): Pomerania en todas sus ramas, Brandeburgo, Sajonia y Lusacia, Tirol, Austria (hasta 1796), Austria Interior y Anterior, Gorizia y Trieste, Trento, Lorena y Montbéliard (hasta 1765/1792), Grisones y los demás cantones (hasta 1647), Saboya (hasta 1792), Piamonte y Monferrato, Milán, Módena, Mantua, Mirandola, Toscana, Lucca, Massa, Aquilea (hasta 1419), Provenza (hasta 1480) y Lyon (hasta 1311). A la inversa, ninguna celda que el Atlas atribuya a Venecia, los Estados Pontificios o el Condado Venaissin queda en el marco por el cruce (`POLITY_WITHDRAWALS`).
+
+Los enclaves fechados siguen saliendo al final: Lauenburg y Bütow (feudo polaco, por eso Pomerania tiene ese entrante), Schlawe y Stolp hasta 1317, Ensisheim desde Westfalia, Montbéliard en 1793 y la Terraferma veneciana en sus fechas (una ocupación pasajera de Milán o de Austria, como en 1509–1516, no la devuelve al Imperio). Saluzzo entra con Saboya en 1601; antes era vasallo del Delfinado y se deja fuera por prudencia.
+
+**Estilo.** La capa es gris neutro y sin contorno: el grupo tiene la opacidad y cada celda se pinta opaca con un trazo de su mismo color, de modo que no aparecen costuras ni fronteras internas.
+
 ### Límites conocidos
 
-- Faltan celdas sin región antigua equivalente: el ducado de Lorena y el Barrois, Toul y Verdún, el principado episcopal de Trento, Liguria, Lucca y el enclave de Montbéliard después de 1678.
-- Se omiten por prudencia los polígonos de estatuto mixto o discutido: Flandes y Artois, Cambrai, Toscana, Romaña, Bolonia y Ferrara, Bresse, Bugey y Gex, Niza, el Vivarais y el Forez.
+- Faltan celdas sin región antigua equivalente: el Barrois, Toul y Verdún. Lorena, Trento, Liguria, Lucca y Montbéliard se añadieron en la 8.3.2.
+- Se omiten por prudencia los polígonos de estatuto mixto o discutido: Flandes y Artois, Cambrai, Ferrara (feudo pontificio), Saluzzo antes de 1601, el Vivarais y el Forez. Toscana, Romaña hasta 1278, Bresse, Bugey, Gex y Niza entran desde la 8.3.2 con Florencia y Saboya.
 - Quedan dentro, como casos mixtos, Rovegno (valle genovés en la región de Alessandria), la vertiente veneciana de los Alpes Julianos, Bouillon después de 1678 y el condominio de Maastricht.
 - Teltow y Barnim entran en 1181 con el resto de la Mittelmark; la frontera exacta de la Ostsiedlung no se reconstruye año a año.
 

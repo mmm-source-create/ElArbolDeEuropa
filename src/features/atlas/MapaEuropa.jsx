@@ -530,7 +530,7 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
       </div>
       {panorama && <details className="mapa-color-legend" inert={!mapReady}>
         <summary>{tr('Cómo leer el mapa','How to read the map')}</summary>
-        {showEmpire && <p>{tr('Superposición dorada: ámbito jurídico aproximado, reconstruido para','Gold overlay: approximate legal extent, reconstructed for')} {IMPERIAL_FRAME_RANGE.from}–{IMPERIAL_FRAME_RANGE.through}. {tr('Los gobiernos territoriales siguen debajo y se pueden consultar.','Territorial governments remain underneath and can still be inspected.')} <a href="https://www.ieg-maps.uni-mainz.de/mapsp/mapp792d.htm" target="_blank" rel="noreferrer">{tr('Fuente del Sacro Imperio','Holy Roman Empire source')}</a></p>}
+        {showEmpire && <p>{tr('Superposición gris: ámbito jurídico aproximado, reconstruido para','Grey overlay: approximate legal extent, reconstructed for')} {IMPERIAL_FRAME_RANGE.from}–{IMPERIAL_FRAME_RANGE.through}. {tr('Los gobiernos territoriales siguen debajo y se pueden consultar.','Territorial governments remain underneath and can still be inspected.')} <a href="https://www.ieg-maps.uni-mainz.de/mapsp/mapp792d.htm" target="_blank" rel="noreferrer">{tr('Fuente del Sacro Imperio','Holy Roman Empire source')}</a></p>}
         {en ? <>
           <p>This map is a historical reconstruction. Its regions approximate changing jurisdictions and do not by themselves prove exact borders.</p>
           <p>Colours identify documented authorities for the selected year. They do not imply that every territory formed a single centralised state.</p>
