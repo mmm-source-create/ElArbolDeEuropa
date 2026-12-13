@@ -253,6 +253,7 @@
 /en/dynasty/gallerani
 /en/dynasty/galloway
 /en/dynasty/ganganelli
+/en/dynasty/garai
 /en/dynasty/gazela
 /en/dynasty/gedimide
 /en/dynasty/gediminid
@@ -655,6 +656,7 @@
 /en/person/adelaide-of-katzenelnbogen
 /en/person/adelaide-of-vianden
 /en/person/adelasia-of-torres
+/en/person/adelheid-of-ortenburg
 /en/person/adolf-frederick-i-of-mecklenburg
 /en/person/adolf-frederick-of-sweden
 /en/person/adolf-i-of-cleves
@@ -888,7 +890,10 @@
 /en/person/anna-of-bavaria
 /en/person/anna-of-bohemia
 /en/person/anna-of-brunswick
+/en/person/anna-of-cilli
+/en/person/anna-of-cilli-palatine-of-hungary
 /en/person/anna-of-hesse-duchess-of-zweibrucken
+/en/person/anna-of-poland-countess-of-cilli
 /en/person/anna-of-russia
 /en/person/anna-of-saxony
 /en/person/anna-of-schaunberg
@@ -1075,6 +1080,7 @@
 /en/person/beatrice-pereira-de-alvim
 /en/person/beatrice-ponce-de-leon
 /en/person/beatrice-regina-della-scala
+/en/person/beatrix-of-bavaria
 /en/person/beatriz-fieschi
 /en/person/beatriz-pereira-de-alvim
 /en/person/beatriz-pimentel-y-pacheco
@@ -1219,9 +1225,11 @@
 /en/person/caterina-visconti
 /en/person/cathal-crobderg-ua-conchobair
 /en/person/catharina-of-wurttemberg
+/en/person/catherine-brankovic
 /en/person/catherine-cornaro
 /en/person/catherine-de-la-cerda
 /en/person/catherine-de-medici
+/en/person/catherine-garai
 /en/person/catherine-i-of-russia
 /en/person/catherine-ii-of-valois-courtenay
 /en/person/catherine-ivanovna-of-russia
@@ -1233,6 +1241,7 @@
 /en/person/catherine-of-austria
 /en/person/catherine-of-austria-cataustriapol
 /en/person/catherine-of-bohemia
+/en/person/catherine-of-bosnia
 /en/person/catherine-of-bourbon-duchess-of-guelders
 /en/person/catherine-of-brandenburg
 /en/person/catherine-of-brandenburg-kustrin
@@ -1535,6 +1544,7 @@
 /en/person/diego-de-almagro
 /en/person/diego-de-covarrubias
 /en/person/diego-lainez
+/en/person/diemut-of-walsee
 /en/person/dietrich-of-meissen
 /en/person/dietrich-of-oldenburg
 /en/person/djiadjak-jakeli
@@ -1646,8 +1656,12 @@
 /en/person/elisa-bonaparte
 /en/person/elisabeth-amalie-of-hesse-darmstadt
 /en/person/elisabeth-farnese
+/en/person/elisabeth-frankopan
+/en/person/elisabeth-of-abensberg
 /en/person/elisabeth-of-austria
 /en/person/elisabeth-of-austria-queen-of-france
+/en/person/elisabeth-of-cilli
+/en/person/elisabeth-of-cilli-countess-of-gorizia
 /en/person/elisabeth-of-france
 /en/person/elisabeth-of-france-queen-of-spain
 /en/person/elisabeth-of-habsburg
@@ -1928,6 +1942,7 @@
 /en/person/frederick-i-of-athens
 /en/person/frederick-i-of-brandenburg
 /en/person/frederick-i-of-brandenburg-ansbach
+/en/person/frederick-i-of-cilli
 /en/person/frederick-i-of-denmark
 /en/person/frederick-i-of-lorraine
 /en/person/frederick-i-of-meissen
@@ -1940,6 +1955,7 @@
 /en/person/frederick-i-of-wurttemberg
 /en/person/frederick-ii-of-babenberg
 /en/person/frederick-ii-of-brandenburg
+/en/person/frederick-ii-of-cilli
 /en/person/frederick-ii-of-denmark
 /en/person/frederick-ii-of-hesse-kassel
 /en/person/frederick-ii-of-lorraine
@@ -2240,6 +2256,7 @@
 /en/person/henry-iv-of-castile
 /en/person/henry-iv-of-england
 /en/person/henry-iv-of-france
+/en/person/henry-iv-of-gorizia
 /en/person/henry-iv-of-mecklenburg
 /en/person/henry-of-antioch
 /en/person/henry-of-carinthia
@@ -2271,10 +2288,13 @@
 /en/person/henry-xvi-of-bavaria-landshut
 /en/person/heraclius-i-of-georgia
 /en/person/heraclius-ii-of-georgia
+/en/person/hermann-i-of-cilli
 /en/person/hermann-i-of-thuringia
 /en/person/hermann-ii-of-cilli
 /en/person/hermann-ii-of-thuringia
+/en/person/hermann-iii-of-cilli
 /en/person/hermann-of-brandenburg
+/en/person/hermann-of-cilli-bishop-of-freising
 /en/person/hernan-cortes
 /en/person/hethum-i-of-armenia
 /en/person/hethum-ii-of-cilician-armenia
@@ -2475,6 +2495,7 @@
 /en/person/jacopo-salviati
 /en/person/jacopo-tiepolo
 /en/person/jacqueline-of-bavaria
+/en/person/jadwiga-of-lithuania
 /en/person/jadwiga-of-poland
 /en/person/jaime-i-of-braganza
 /en/person/jakobea-of-baden
@@ -3119,6 +3140,7 @@
 /en/person/margaret-of-burgundy-margaborg1290
 /en/person/margaret-of-burgundy-margborg
 /en/person/margaret-of-burgundy-margborgbav
+/en/person/margaret-of-cilli
 /en/person/margaret-of-cleves
 /en/person/margaret-of-denmark
 /en/person/margaret-of-durazzo
@@ -3500,6 +3522,7 @@
 /en/person/nicholas-alexander-of-wallachia
 /en/person/nicholas-francis-of-lorraine
 /en/person/nicholas-i-of-russia
+/en/person/nicholas-ii-garai
 /en/person/nicholas-iii
 /en/person/nicholas-iv
 /en/person/nicholas-of-lorraine
@@ -4093,6 +4116,8 @@
 /en/person/ugone-iii-de-arborea
 /en/person/uguccione-della-faggiola
 /en/person/uliana-fiodorovna
+/en/person/ulrich-i-of-cilli
+/en/person/ulrich-ii-of-cilli
 /en/person/ulrich-of-wurttemberg
 /en/person/ulrich-v-of-wurttemberg
 /en/person/ulrico-iii-of-kyburg
@@ -4130,6 +4155,7 @@
 /en/person/vasili-ii-of-moscow
 /en/person/vasili-iii-of-moscow
 /en/person/vasili-iv-shuiski
+/en/person/veronika-of-desenice
 /en/person/victor-amadeus-i-of-savoy
 /en/person/victor-amadeus-i-of-savoy-carignano
 /en/person/victor-amadeus-ii-of-savoy
@@ -4236,6 +4262,7 @@
 /en/person/william-louis-of-wurttemberg
 /en/person/william-marshal
 /en/person/william-of-austria
+/en/person/william-of-cilli
 /en/person/william-of-holland
 /en/person/william-of-montferrat
 /en/person/william-of-orange
@@ -6407,6 +6434,7 @@
 /es/dinastia/gallerani
 /es/dinastia/galloway
 /es/dinastia/ganganelli
+/es/dinastia/garai
 /es/dinastia/gazela
 /es/dinastia/gediminida
 /es/dinastia/gerulfinga
@@ -7440,6 +7468,7 @@
 /es/persona/adelaida-de-heinsberg
 /es/persona/adelaida-de-holanda
 /es/persona/adelaida-de-katzenelnbogen
+/es/persona/adelaida-de-ortenburg
 /es/persona/adelaida-de-vianden
 /es/persona/adelasia-de-torres
 /es/persona/adolfo-de-egmond
@@ -7632,6 +7661,8 @@
 /es/persona/ana-de-brunswick
 /es/persona/ana-de-brunswick-grubenhagen
 /es/persona/ana-de-chipre
+/es/persona/ana-de-cilli
+/es/persona/ana-de-cilli-palatina-de-hungria
 /es/persona/ana-de-cleveris
 /es/persona/ana-de-dinamarca-anadinamarca
 /es/persona/ana-de-dinamarca-annadenmarksax
@@ -7647,6 +7678,7 @@
 /es/persona/ana-de-julich-cleveris-berg
 /es/persona/ana-de-lituania
 /es/persona/ana-de-medici
+/es/persona/ana-de-polonia-condesa-de-cilli
 /es/persona/ana-de-prusia
 /es/persona/ana-de-rusia
 /es/persona/ana-de-saboya
@@ -7787,6 +7819,7 @@
 /es/persona/beatrice-cusani
 /es/persona/beatrice-regina-della-scala
 /es/persona/beatriz-de-avesnes
+/es/persona/beatriz-de-baviera
 /es/persona/beatriz-de-borbon
 /es/persona/beatriz-de-borgona
 /es/persona/beatriz-de-brabante
@@ -8035,6 +8068,7 @@
 /es/persona/casimiro-iii
 /es/persona/casimiro-iv
 /es/persona/castruccio-castracani
+/es/persona/catalina-brankovic
 /es/persona/catalina-cornaro
 /es/persona/catalina-de-anjou
 /es/persona/catalina-de-aragon
@@ -8044,6 +8078,7 @@
 /es/persona/catalina-de-bohemia
 /es/persona/catalina-de-borbon-duquesa-de-gueldres
 /es/persona/catalina-de-borgona
+/es/persona/catalina-de-bosnia
 /es/persona/catalina-de-brandeburgo
 /es/persona/catalina-de-brandeburgo-kustrin
 /es/persona/catalina-de-brandeburgo-princesa-de-transilvania
@@ -8068,6 +8103,7 @@
 /es/persona/catalina-de-valois-catval
 /es/persona/catalina-de-vendome
 /es/persona/catalina-de-wurtemberg
+/es/persona/catalina-garai
 /es/persona/catalina-i-de-navarra
 /es/persona/catalina-i-de-rusia
 /es/persona/catalina-ii-de-rusia
@@ -8247,6 +8283,7 @@
 /es/persona/diego-de-almagro
 /es/persona/diego-de-covarrubias
 /es/persona/diego-lainez
+/es/persona/diemut-de-walsee
 /es/persona/dietrich-de-meissen
 /es/persona/dietrich-de-oldemburgo
 /es/persona/dimitri-sanguszko
@@ -8310,6 +8347,7 @@
 /es/persona/eduardo-vi-de-inglaterra
 /es/persona/eduviges-de-kalisz
 /es/persona/eduviges-de-kyburg
+/es/persona/eduviges-de-lituania
 /es/persona/eduviges-de-schleswig
 /es/persona/eduviges-de-teschen
 /es/persona/eduviges-jagellon
@@ -8378,6 +8416,7 @@
 /es/persona/enrique-iv-de-brabante
 /es/persona/enrique-iv-de-castilla
 /es/persona/enrique-iv-de-francia-y-iii-de-navarra
+/es/persona/enrique-iv-de-gorizia
 /es/persona/enrique-iv-de-inglaterra
 /es/persona/enrique-iv-de-mecklemburgo
 /es/persona/enrique-raspe
@@ -8521,6 +8560,7 @@
 /es/persona/federico-i-de-atenas
 /es/persona/federico-i-de-brandeburgo
 /es/persona/federico-i-de-brandeburgo-ansbach
+/es/persona/federico-i-de-cilli
 /es/persona/federico-i-de-dinamarca
 /es/persona/federico-i-de-lorena
 /es/persona/federico-i-de-meissen
@@ -8534,6 +8574,7 @@
 /es/persona/federico-i-gonzaga
 /es/persona/federico-ii-de-babenberg
 /es/persona/federico-ii-de-brandeburgo
+/es/persona/federico-ii-de-cilli
 /es/persona/federico-ii-de-dinamarca
 /es/persona/federico-ii-de-hesse-kassel
 /es/persona/federico-ii-de-lorena
@@ -8861,6 +8902,7 @@
 /es/persona/guillermina-de-prusia
 /es/persona/guillermo-de-austria
 /es/persona/guillermo-de-bohun
+/es/persona/guillermo-de-cilli
 /es/persona/guillermo-de-croy
 /es/persona/guillermo-de-croy-senor-de-chievres
 /es/persona/guillermo-de-holanda
@@ -8940,9 +8982,12 @@
 /es/persona/hercules-ii-de-este
 /es/persona/hercules-iii-de-este
 /es/persona/hermann-de-brandeburgo
+/es/persona/hermann-de-cilli-obispo-de-frisinga
+/es/persona/hermann-i-de-cilli
 /es/persona/hermann-i-de-turingia
 /es/persona/hermann-ii-de-cilli
 /es/persona/hermann-ii-de-turingia
+/es/persona/hermann-iii-de-cilli
 /es/persona/hernan-cortes
 /es/persona/hetum-i-de-armenia
 /es/persona/hetum-ii-de-armenia-cilicia
@@ -9041,6 +9086,7 @@
 /es/persona/isabel-carlota-del-palatinado-isabelcarlotapal
 /es/persona/isabel-clara-eugenia
 /es/persona/isabel-cristina-de-brunswick-wolfenbuttel
+/es/persona/isabel-de-abensberg
 /es/persona/isabel-de-angulema
 /es/persona/isabel-de-aragon-isabarag
 /es/persona/isabel-de-aragon-isabaraghab
@@ -9071,6 +9117,8 @@
 /es/persona/isabel-de-castilla-isabcast
 /es/persona/isabel-de-castilla-isabelcastyork
 /es/persona/isabel-de-chipre
+/es/persona/isabel-de-cilli
+/es/persona/isabel-de-cilli-condesa-de-gorizia
 /es/persona/isabel-de-clare
 /es/persona/isabel-de-clare-condesa-de-pembroke
 /es/persona/isabel-de-clare-isabelclaremar
@@ -9132,6 +9180,7 @@
 /es/persona/isabel-estuardo
 /es/persona/isabel-farnesio
 /es/persona/isabel-farnesio-princesa-de-parma
+/es/persona/isabel-frankopan
 /es/persona/isabel-gonzaga
 /es/persona/isabel-i-de-bohemia
 /es/persona/isabel-i-de-castilla
@@ -9842,6 +9891,7 @@
 /es/persona/margarita-de-brabante-margabr
 /es/persona/margarita-de-brabante-margabrab1323
 /es/persona/margarita-de-brieg
+/es/persona/margarita-de-cilli
 /es/persona/margarita-de-cleves
 /es/persona/margarita-de-dinamarca
 /es/persona/margarita-de-durazzo
@@ -10192,6 +10242,7 @@
 /es/persona/nicolas-de-lorena
 /es/persona/nicolas-francisco-de-lorena
 /es/persona/nicolas-i-de-rusia
+/es/persona/nicolas-ii-garai
 /es/persona/nicolas-iii
 /es/persona/nicolas-iii-de-este
 /es/persona/nicolas-iv
@@ -10672,6 +10723,8 @@
 /es/persona/ulrica-leonor-de-suecia
 /es/persona/ulrich-de-wurttemberg
 /es/persona/ulrich-v-de-wurttemberg
+/es/persona/ulrico-i-de-cilli
+/es/persona/ulrico-ii-de-cilli
 /es/persona/ulrico-iii-de-kyburg
 /es/persona/ulrico-zuinglio
 /es/persona/urbano-iv
@@ -10703,6 +10756,7 @@
 /es/persona/vasili-iii-de-moscu
 /es/persona/vasili-iv-shuiski
 /es/persona/venceslao-i-de-luxemburgo
+/es/persona/veronica-de-desenice
 /es/persona/vicente-i-gonzaga
 /es/persona/vicente-ii-gonzaga
 /es/persona/victor-amadeo-i-de-saboya

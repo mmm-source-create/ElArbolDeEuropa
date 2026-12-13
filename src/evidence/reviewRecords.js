@@ -1,4 +1,5 @@
 import {RELEASE_830_REVIEWS} from './release830Reviews.js';
+import {RELEASE_860_REVIEWS} from './release860Reviews.js';
 import {RELEASE_651_REVIEWS} from './release651Reviews.js';
 import {RELEASE_652_REVIEWS} from './release652Reviews.js';
 import {RELEASE_653_REVIEWS} from './release653Reviews.js';
@@ -514,5 +515,7 @@ export const CLAIM_REVIEWS = Object.freeze(currentPersonReviews(withGovernmentDa
   // 7.11.0: Habsburg marriages and inheritances (Neue Deutsche Biographie). Last, so it settles earlier pending notes.
   ...RELEASE_7110_REVIEWS,
   ...RELEASE_830_REVIEWS,
+  // 8.6.0: the house of Cilli.
+  ...RELEASE_860_REVIEWS,
 }))))))))))));
 

@@ -1,5 +1,6 @@
 import EVENTS_831 from './datedEvents831.json' with {type:'json'};
 import EVENTS_830 from './datedEvents830.json' with {type:'json'};
+import EVENTS_860 from './datedEvents860.json' with {type:'json'};
 import EVENTS_7100 from './datedEvents7100.json' with {type:'json'};
 // Source-calendar dates; since 7.1.0 they feed «Hoy en la Historia» on the home page.
 import EVENTS_642 from './datedEvents642.json' with {type:'json'};
@@ -21,4 +22,4 @@ export const KEY_EVENTS_706=Object.freeze(EVENTS_706);
 export const KEY_EVENTS_707=Object.freeze(EVENTS_707);
 export const KEY_EVENTS_721=Object.freeze(EVENTS_721);
 export const KEY_EVENTS_723=Object.freeze(EVENTS_723);
-export const HISTORICAL_EVENTS=Object.freeze([...EVENTS_642,...KEY_EVENTS_643,...KEY_EVENTS_645,...KEY_EVENTS_646,...KEY_EVENTS_706,...KEY_EVENTS_707,...KEY_EVENTS_721,...KEY_EVENTS_723,...EVENTS_7100,...EVENTS_830,...EVENTS_831]);
+export const HISTORICAL_EVENTS=Object.freeze([...EVENTS_642,...KEY_EVENTS_643,...KEY_EVENTS_645,...KEY_EVENTS_646,...KEY_EVENTS_706,...KEY_EVENTS_707,...KEY_EVENTS_721,...KEY_EVENTS_723,...EVENTS_7100,...EVENTS_830,...EVENTS_831,...EVENTS_860]);

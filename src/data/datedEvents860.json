@@ -1,0 +1,1376 @@
+[
+ {
+  "id": "key860-muer-friedrich1cilli",
+  "seleccion": "8.6.0",
+  "tipo": "fallecimiento",
+  "titulo": {
+   "es": "Muerte de Federico I de Cilli",
+   "en": "Death of Frederick I of Cilli"
+  },
+  "personas": [
+   "FRIEDRICH1CILLI"
+  ],
+  "inicio": {
+   "valor": "1359-08-10",
+   "calendario": "juliano",
+   "precision": "dia",
+   "certeza": "discutida",
+   "alternativas": [
+    {
+     "valor": "1360",
+     "precision": "ano",
+     "certeza": "aproximada",
+     "calendario": "juliano"
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "title": "Franz von Krones · Cilli, Grafen von · ADB 4 (1876)",
+    "url": "https://www.deutsche-biographie.de/gnd119345463.html#adbcontent",
+    "locator": "ADB, Friedrich I.: «Graf Friedrich I. † 1359, 10. Aug.».",
+    "locatorEn": "ADB, Frederick I: “Count Frederick I d. 10 Aug 1359”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands: muerte entre el 9 de agosto de 1359 y el 3 de febrero de 1360.",
+    "locatorEn": "MedLands: death between 9 Aug 1359 and 3 Feb 1360."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "FRIEDRICH1CILLI"
+  },
+  "notas": {
+   "es": "La ADB da el 10 de agosto de 1359; MedLands sitúa la muerte entre el 9 de agosto de 1359 y el 3 de febrero de 1360, y la NDB escribe 1359 o 1360.",
+   "en": "The ADB gives 10 August 1359; MedLands places the death between 9 August 1359 and 3 February 1360, and the NDB writes 1359 or 1360."
+  }
+ },
+ {
+  "id": "key860-muer-diemutwalsee",
+  "seleccion": "8.6.0",
+  "tipo": "fallecimiento",
+  "titulo": {
+   "es": "Muerte de Diemut de Walsee",
+   "en": "Death of Diemut of Walsee"
+  },
+  "personas": [
+   "DIEMUTWALSEE"
+  ],
+  "inicio": {
+   "valor": "1357",
+   "calendario": "juliano",
+   "precision": "ano",
+   "certeza": "aproximada"
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands, Diemut de Walsee: muerte entre el 14 de mayo de 1353 y el 30 de noviembre de 1357.",
+    "locatorEn": "MedLands, Diemut of Walsee: death between 14 May 1353 and 30 Nov 1357."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "DIEMUTWALSEE"
+  },
+  "notas": {
+   "es": "MedLands sitúa la muerte entre el 14 de mayo de 1353 y el 30 de noviembre de 1357; se usa el límite posterior.",
+   "en": "MedLands places the death between 14 May 1353 and 30 November 1357; the later limit is used."
+  }
+ },
+ {
+  "id": "key860-nac-ulrich1cilli",
+  "seleccion": "8.6.0",
+  "tipo": "nacimiento",
+  "titulo": {
+   "es": "Nacimiento de Ulrico I de Cilli",
+   "en": "Birth of Ulrich I of Cilli"
+  },
+  "personas": [
+   "ULRICH1CILLI"
+  ],
+  "inicio": {
+   "valor": "1331",
+   "calendario": "juliano",
+   "precision": "ano",
+   "certeza": "aproximada"
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands, Ulrico I: «([1331]-26 Jul 1368)»; año entre corchetes.",
+    "locatorEn": "MedLands, Ulrich I: “([1331]-26 Jul 1368)”; year in brackets."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "ULRICH1CILLI"
+  },
+  "notas": {
+   "es": "MedLands da el año entre corchetes, como estimación.",
+   "en": "MedLands gives the year in brackets, as an estimate."
+  }
+ },
+ {
+  "id": "key860-muer-ulrich1cilli",
+  "seleccion": "8.6.0",
+  "tipo": "fallecimiento",
+  "titulo": {
+   "es": "Muerte de Ulrico I de Cilli",
+   "en": "Death of Ulrich I of Cilli"
+  },
+  "personas": [
+   "ULRICH1CILLI"
+  ],
+  "inicio": {
+   "valor": "1368-07-26",
+   "calendario": "juliano",
+   "precision": "dia",
+   "certeza": "documentada"
+  },
+  "fuentes": [
+   {
+    "title": "Franz von Krones · Cilli, Grafen von · ADB 4 (1876)",
+    "url": "https://www.deutsche-biographie.de/gnd119345463.html#adbcontent",
+    "locator": "ADB, Ulrich I.: «starb am 26. Juli 1368».",
+    "locatorEn": "ADB, Ulrich I: “died on 26 July 1368”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands, Ulrico I: muerte el 26 de julio de 1368.",
+    "locatorEn": "MedLands, Ulrich I: death on 26 Jul 1368."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "ULRICH1CILLI"
+  },
+  "notas": {
+   "es": "Fecha conservada en el calendario de la fuente citada.",
+   "en": "Date retained in the calendar of the cited source."
+  }
+ },
+ {
+  "id": "key860-muer-adelheidortenburg",
+  "seleccion": "8.6.0",
+  "tipo": "fallecimiento",
+  "titulo": {
+   "es": "Muerte de Adelaida de Ortenburg",
+   "en": "Death of Adelheid of Ortenburg"
+  },
+  "personas": [
+   "ADELHEIDORTENBURG"
+  ],
+  "inicio": {
+   "valor": "1391",
+   "calendario": "juliano",
+   "precision": "ano",
+   "certeza": "aproximada"
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands, Adelaida de Ortenburg: «(-[17 Aug 1391])»; fecha entre corchetes.",
+    "locatorEn": "MedLands, Adelheid of Ortenburg: “(-[17 Aug 1391])”; date in brackets."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "ADELHEIDORTENBURG"
+  },
+  "notas": {
+   "es": "MedLands propone el 17 de agosto de 1391 entre corchetes.",
+   "en": "MedLands proposes 17 August 1391 in brackets."
+  }
+ },
+ {
+  "id": "key860-muer-hermann1cilli",
+  "seleccion": "8.6.0",
+  "tipo": "fallecimiento",
+  "titulo": {
+   "es": "Muerte de Hermann I de Cilli",
+   "en": "Death of Hermann I of Cilli"
+  },
+  "personas": [
+   "HERMANN1CILLI"
+  ],
+  "inicio": {
+   "valor": "1385-03-21",
+   "calendario": "juliano",
+   "precision": "dia",
+   "certeza": "documentada"
+  },
+  "fuentes": [
+   {
+    "title": "Franz von Krones · Cilli, Grafen von · ADB 4 (1876)",
+    "url": "https://www.deutsche-biographie.de/gnd119345463.html#adbcontent",
+    "locator": "ADB, Hermann I.: «† 1385 am 21. März».",
+    "locatorEn": "ADB, Hermann I: “d. 21 March 1385”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands, Hermann I: «(-21 Mar 1385)».",
+    "locatorEn": "MedLands, Hermann I: “(-21 Mar 1385)”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "HERMANN1CILLI"
+  },
+  "notas": {
+   "es": "Fecha conservada en el calendario de la fuente citada.",
+   "en": "Date retained in the calendar of the cited source."
+  }
+ },
+ {
+  "id": "key860-nac-wilhelmcilli",
+  "seleccion": "8.6.0",
+  "tipo": "nacimiento",
+  "titulo": {
+   "es": "Nacimiento de Guillermo de Cilli",
+   "en": "Birth of William of Cilli"
+  },
+  "personas": [
+   "WILHELMCILLI"
+  ],
+  "inicio": {
+   "valor": "1361",
+   "calendario": "juliano",
+   "precision": "ano",
+   "certeza": "aproximada"
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands, Guillermo: «([1361/62]-19 Sep 1392)».",
+    "locatorEn": "MedLands, William: “([1361/62]-19 Sep 1392)”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "WILHELMCILLI"
+  },
+  "notas": {
+   "es": "MedLands estima el nacimiento en 1361 o 1362.",
+   "en": "MedLands estimates the birth at 1361 or 1362."
+  }
+ },
+ {
+  "id": "key860-muer-wilhelmcilli",
+  "seleccion": "8.6.0",
+  "tipo": "fallecimiento",
+  "titulo": {
+   "es": "Muerte de Guillermo de Cilli",
+   "en": "Death of William of Cilli"
+  },
+  "personas": [
+   "WILHELMCILLI"
+  ],
+  "inicio": {
+   "valor": "1392-09-19",
+   "calendario": "juliano",
+   "precision": "dia",
+   "certeza": "documentada"
+  },
+  "fuentes": [
+   {
+    "title": "Franz von Krones · Cilli, Grafen von · ADB 4 (1876)",
+    "url": "https://www.deutsche-biographie.de/gnd119345463.html#adbcontent",
+    "locator": "ADB, Wilhelm: «† 1392, 19. Sept.»; murió en Viena al volver de la campaña contra los turcos.",
+    "locatorEn": "ADB, William: “d. 19 Sept 1392”; died in Vienna returning from the campaign against the Turks."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands, Guillermo: muerte el 19 de septiembre de 1392.",
+    "locatorEn": "MedLands, William: death on 19 Sep 1392."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "WILHELMCILLI"
+  },
+  "notas": {
+   "es": "Fecha conservada en el calendario de la fuente citada.",
+   "en": "Date retained in the calendar of the cited source."
+  }
+ },
+ {
+  "id": "key860-nac-annapolcilli",
+  "seleccion": "8.6.0",
+  "tipo": "nacimiento",
+  "titulo": {
+   "es": "Nacimiento de Ana de Polonia, condesa de Cilli",
+   "en": "Birth of Anna of Poland, Countess of Cilli"
+  },
+  "personas": [
+   "ANNAPOLCILLI"
+  ],
+  "inicio": {
+   "valor": "1366",
+   "calendario": "juliano",
+   "precision": "ano",
+   "certeza": "documentada"
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands, Polonia: «3. ANNA (1366-9 Jun 1422, bur Mindelheim St Stefan)».",
+    "locatorEn": "MedLands, Poland: “3. ANNA (1366-9 Jun 1422, bur Mindelheim St Stefan)”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "ANNAPOLCILLI"
+  },
+  "notas": {
+   "es": "MedLands da el año sin día.",
+   "en": "MedLands gives the year without a day."
+  }
+ },
+ {
+  "id": "key860-muer-annapolcilli",
+  "seleccion": "8.6.0",
+  "tipo": "fallecimiento",
+  "titulo": {
+   "es": "Muerte de Ana de Polonia, condesa de Cilli",
+   "en": "Death of Anna of Poland, Countess of Cilli"
+  },
+  "personas": [
+   "ANNAPOLCILLI"
+  ],
+  "inicio": {
+   "valor": "1422-06-09",
+   "calendario": "juliano",
+   "precision": "dia",
+   "certeza": "documentada"
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands, Polonia: Ana, muerta el 9 de junio de 1422 y enterrada en San Esteban de Mindelheim.",
+    "locatorEn": "MedLands, Poland: Anna, died 9 Jun 1422 and buried at St Stephen’s, Mindelheim."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "ANNAPOLCILLI"
+  },
+  "notas": {
+   "es": "Fecha conservada en el calendario de la fuente citada.",
+   "en": "Date retained in the calendar of the cited source."
+  }
+ },
+ {
+  "id": "key860-nac-annacillireina",
+  "seleccion": "8.6.0",
+  "tipo": "nacimiento",
+  "titulo": {
+   "es": "Nacimiento de Ana de Cilli",
+   "en": "Birth of Anna of Cilli"
+  },
+  "personas": [
+   "ANNACILLIREINA"
+  ],
+  "inicio": {
+   "valor": "1380",
+   "calendario": "juliano",
+   "precision": "ano",
+   "certeza": "aproximada"
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands, Ana: «([1380/81]-20/21 Mar 1416)».",
+    "locatorEn": "MedLands, Anna: “([1380/81]-20/21 Mar 1416)”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "ANNACILLIREINA"
+  },
+  "notas": {
+   "es": "MedLands estima el nacimiento en 1380 o 1381.",
+   "en": "MedLands estimates the birth at 1380 or 1381."
+  }
+ },
+ {
+  "id": "key860-muer-annacillireina",
+  "seleccion": "8.6.0",
+  "tipo": "fallecimiento",
+  "titulo": {
+   "es": "Muerte de Ana de Cilli",
+   "en": "Death of Anna of Cilli"
+  },
+  "personas": [
+   "ANNACILLIREINA"
+  ],
+  "inicio": {
+   "valor": "1416-03-21",
+   "calendario": "juliano",
+   "precision": "dia",
+   "certeza": "documentada"
+  },
+  "fuentes": [
+   {
+    "title": "Franz von Krones · Cilli, Grafen von · ADB 4 (1876)",
+    "url": "https://www.deutsche-biographie.de/gnd119345463.html#adbcontent",
+    "locator": "ADB, Wilhelm: Ana «starb 1416, den 21. März».",
+    "locatorEn": "ADB, William: Anna “died on 21 March 1416”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands, Polonia: Ana de Celje, muerte el 20 o 21 de marzo de 1416.",
+    "locatorEn": "MedLands, Poland: Anna of Celje, death on 20 or 21 Mar 1416."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "ANNACILLIREINA"
+  },
+  "notas": {
+   "es": "La ADB da el 21 de marzo; MedLands, el 20 o el 21.",
+   "en": "The ADB gives 21 March; MedLands, 20 or 21 March."
+  }
+ },
+ {
+  "id": "key860-nac-eduvigeslit",
+  "seleccion": "8.6.0",
+  "tipo": "nacimiento",
+  "titulo": {
+   "es": "Nacimiento de Eduviges de Lituania",
+   "en": "Birth of Jadwiga of Lithuania"
+  },
+  "personas": [
+   "EDUVIGESLIT"
+  ],
+  "inicio": {
+   "valor": "1408-04-08",
+   "calendario": "juliano",
+   "precision": "dia",
+   "certeza": "documentada"
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands, Polonia: «King Władisław & his second wife had one child: 2. JADWIGA (8 Apr 1408-8 Dec 1431)».",
+    "locatorEn": "MedLands, Poland: “King Władisław & his second wife had one child: 2. JADWIGA (8 Apr 1408-8 Dec 1431)”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "EDUVIGESLIT"
+  },
+  "notas": {
+   "es": "Fecha conservada en el calendario de la fuente citada.",
+   "en": "Date retained in the calendar of the cited source."
+  }
+ },
+ {
+  "id": "key860-muer-eduvigeslit",
+  "seleccion": "8.6.0",
+  "tipo": "fallecimiento",
+  "titulo": {
+   "es": "Muerte de Eduviges de Lituania",
+   "en": "Death of Jadwiga of Lithuania"
+  },
+  "personas": [
+   "EDUVIGESLIT"
+  ],
+  "inicio": {
+   "valor": "1431-12-08",
+   "calendario": "juliano",
+   "precision": "dia",
+   "certeza": "documentada"
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands, Polonia: Eduviges, muerta el 8 de diciembre de 1431.",
+    "locatorEn": "MedLands, Poland: Jadwiga, died 8 Dec 1431."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "EDUVIGESLIT"
+  },
+  "notas": {
+   "es": "Fecha conservada en el calendario de la fuente citada.",
+   "en": "Date retained in the calendar of the cited source."
+  }
+ },
+ {
+  "id": "key860-nac-friedrich2cilli",
+  "seleccion": "8.6.0",
+  "tipo": "nacimiento",
+  "titulo": {
+   "es": "Nacimiento de Federico II de Cilli",
+   "en": "Birth of Frederick II of Cilli"
+  },
+  "personas": [
+   "FRIEDRICH2CILLI"
+  ],
+  "inicio": {
+   "valor": "1379",
+   "calendario": "juliano",
+   "precision": "ano",
+   "certeza": "discutida",
+   "alternativas": [
+    {
+     "valor": "1370",
+     "precision": "ano",
+     "certeza": "aproximada",
+     "calendario": "juliano"
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands, Federico II: «([1379]-9 Jun or 13 Jul 1454)».",
+    "locatorEn": "MedLands, Frederick II: “([1379]-9 Jun or 13 Jul 1454)”."
+   },
+   {
+    "title": "Deutsche Biographie · Friedrich II., Graf von Cilli",
+    "url": "https://www.deutsche-biographie.de/gnd13751008X.html",
+    "locator": "Deutsche Biographie, Friedrich II.: «Lebensdaten um 1370 – 1454».",
+    "locatorEn": "Deutsche Biographie, Frederick II: “dates c. 1370 – 1454”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "FRIEDRICH2CILLI"
+  },
+  "notas": {
+   "es": "MedLands estima 1379; la Deutsche Biographie y la ADB dan hacia 1370.",
+   "en": "MedLands estimates 1379; the Deutsche Biographie and the ADB give c. 1370."
+  }
+ },
+ {
+  "id": "key860-muer-friedrich2cilli",
+  "seleccion": "8.6.0",
+  "tipo": "fallecimiento",
+  "titulo": {
+   "es": "Muerte de Federico II de Cilli",
+   "en": "Death of Frederick II of Cilli"
+  },
+  "personas": [
+   "FRIEDRICH2CILLI"
+  ],
+  "inicio": {
+   "valor": "1454-06-09",
+   "calendario": "juliano",
+   "precision": "dia",
+   "certeza": "documentada"
+  },
+  "fuentes": [
+   {
+    "title": "Franz von Krones · Cilli, Grafen von · ADB 4 (1876)",
+    "url": "https://www.deutsche-biographie.de/gnd119345463.html#adbcontent",
+    "locator": "ADB, Friedrich II.: «† 9. Juni 1454».",
+    "locatorEn": "ADB, Frederick II: “d. 9 June 1454”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands, Federico II: muerte el 9 de junio o el 13 de julio de 1454.",
+    "locatorEn": "MedLands, Frederick II: death on 9 Jun or 13 Jul 1454."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "FRIEDRICH2CILLI"
+  },
+  "notas": {
+   "es": "La ADB da el 9 de junio; MedLands recoge también el 13 de julio.",
+   "en": "The ADB gives 9 June; MedLands also records 13 July."
+  }
+ },
+ {
+  "id": "key860-muer-elisabfrankcilli",
+  "seleccion": "8.6.0",
+  "tipo": "fallecimiento",
+  "titulo": {
+   "es": "Muerte de Isabel Frankopan",
+   "en": "Death of Elisabeth Frankopan"
+  },
+  "personas": [
+   "ELISABFRANKCILLI"
+  ],
+  "inicio": {
+   "valor": "1422",
+   "calendario": "juliano",
+   "precision": "ano",
+   "certeza": "documentada"
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands: «ELIZAVETA Frankepan … (-murdered 1422)».",
+    "locatorEn": "MedLands: “ELIZAVETA Frankepan … (-murdered 1422)”."
+   },
+   {
+    "title": "Franz von Krones · Cilli, Grafen von · ADB 4 (1876)",
+    "url": "https://www.deutsche-biographie.de/gnd119345463.html#adbcontent",
+    "locator": "ADB, Friedrich II.: los desacuerdos «endigten … mit dem Gattenmorde um 1422».",
+    "locatorEn": "ADB, Frederick II: the quarrels “ended … with the murder of his wife around 1422”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "ELISABFRANKCILLI"
+  },
+  "notas": {
+   "es": "MedLands y la ADB sitúan el asesinato en 1422 o hacia ese año.",
+   "en": "MedLands and the ADB place the murder in or around 1422."
+  }
+ },
+ {
+  "id": "key860-muer-veronikadesenice",
+  "seleccion": "8.6.0",
+  "tipo": "fallecimiento",
+  "titulo": {
+   "es": "Muerte de Verónica de Desenice",
+   "en": "Death of Veronika of Desenice"
+  },
+  "personas": [
+   "VERONIKADESENICE"
+  ],
+  "inicio": {
+   "valor": "1425-10-17",
+   "calendario": "juliano",
+   "precision": "dia",
+   "certeza": "discutida",
+   "alternativas": [
+    {
+     "valor": "1428",
+     "precision": "ano",
+     "certeza": "aproximada",
+     "calendario": "juliano"
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands: «(-murdered Osterwitz [17 Oct] 1425)»; el necrologio de Seitz anota su muerte un 17 de octubre.",
+    "locatorEn": "MedLands: “(-murdered Osterwitz [17 Oct] 1425)”; the Seitz necrology records her death on 17 October."
+   },
+   {
+    "title": "Franz von Krones · Cilli, Grafen von · ADB 4 (1876)",
+    "url": "https://www.deutsche-biographie.de/gnd119345463.html#adbcontent",
+    "locator": "ADB, Hermann II.: ahogada en el castillo de Osterwitz «(1428?)».",
+    "locatorEn": "ADB, Hermann II: drowned at Osterwitz castle “(1428?)”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "VERONIKADESENICE"
+  },
+  "notas": {
+   "es": "MedLands da 1425 y el día 17 de octubre del necrologio de Seitz; la ADB propone, con interrogación, 1428.",
+   "en": "MedLands gives 1425 and the 17 October of the Seitz necrology; the ADB proposes 1428, with a question mark."
+  }
+ },
+ {
+  "id": "key860-muer-elisabcilligorz",
+  "seleccion": "8.6.0",
+  "tipo": "fallecimiento",
+  "titulo": {
+   "es": "Muerte de Isabel de Cilli, condesa de Gorizia",
+   "en": "Death of Elisabeth of Cilli, Countess of Gorizia"
+  },
+  "personas": [
+   "ELISABCILLIGORZ"
+  ],
+  "inicio": {
+   "valor": "1426",
+   "calendario": "juliano",
+   "precision": "ano",
+   "certeza": "aproximada"
+  },
+  "fuentes": [
+   {
+    "title": "Joachim Leuschner · Hermann II. Graf von Cilli · NDB 8 (1969)",
+    "url": "https://www.deutsche-biographie.de/gnd136921647.html",
+    "locator": "NDB, Genealogie de Hermann II: «Elisabeth († 1426, ⚭ Gf. Heinrich IV. v. Görz)».",
+    "locatorEn": "NDB, genealogy of Hermann II: “Elisabeth (d. 1426, m. Count Henry IV of Görz)”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands: «2. ELISABETH of Celje (-[1424/26])».",
+    "locatorEn": "MedLands: “2. ELISABETH of Celje (-[1424/26])”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "ELISABCILLIGORZ"
+  },
+  "notas": {
+   "es": "La NDB y la ADB dan 1426; MedLands, entre 1424 y 1426.",
+   "en": "The NDB and the ADB give 1426; MedLands, between 1424 and 1426."
+  }
+ },
+ {
+  "id": "key860-nac-enrique4gorizia",
+  "seleccion": "8.6.0",
+  "tipo": "nacimiento",
+  "titulo": {
+   "es": "Nacimiento de Enrique IV de Gorizia",
+   "en": "Birth of Henry IV of Gorizia"
+  },
+  "personas": [
+   "ENRIQUE4GORIZIA"
+  ],
+  "inicio": {
+   "valor": "1376",
+   "calendario": "juliano",
+   "precision": "ano",
+   "certeza": "documentada"
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Carinthia: Grafen von Görz",
+    "url": "https://fmg.ac/Projects/MedLands/CARINTHIA.htm",
+    "locator": "MedLands, Gorizia: «HEINRICH ([8 Apr/22 Jun] 1376-[18 Mar] 1454)».",
+    "locatorEn": "MedLands, Gorizia: “HEINRICH ([8 Apr/22 Jun] 1376-[18 Mar] 1454)”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "ENRIQUE4GORIZIA"
+  },
+  "notas": {
+   "es": "MedLands sitúa el nacimiento entre el 8 de abril y el 22 de junio de 1376.",
+   "en": "MedLands places the birth between 8 April and 22 June 1376."
+  }
+ },
+ {
+  "id": "key860-muer-enrique4gorizia",
+  "seleccion": "8.6.0",
+  "tipo": "fallecimiento",
+  "titulo": {
+   "es": "Muerte de Enrique IV de Gorizia",
+   "en": "Death of Henry IV of Gorizia"
+  },
+  "personas": [
+   "ENRIQUE4GORIZIA"
+  ],
+  "inicio": {
+   "valor": "1454",
+   "calendario": "juliano",
+   "precision": "ano",
+   "certeza": "documentada"
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Carinthia: Grafen von Görz",
+    "url": "https://fmg.ac/Projects/MedLands/CARINTHIA.htm",
+    "locator": "MedLands, Gorizia: muerte «[18 Mar] 1454».",
+    "locatorEn": "MedLands, Gorizia: death “[18 Mar] 1454”."
+   },
+   {
+    "title": "Joachim Leuschner · Hermann II. Graf von Cilli · NDB 8 (1969)",
+    "url": "https://www.deutsche-biographie.de/gnd136921647.html",
+    "locator": "NDB, Genealogie de Hermann II: «Gf. Heinrich IV. v. Görz, † 1454».",
+    "locatorEn": "NDB, genealogy of Hermann II: “Count Henry IV of Görz, d. 1454”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "ENRIQUE4GORIZIA"
+  },
+  "notas": {
+   "es": "El año es seguro; MedLands propone el 18 de marzo entre corchetes.",
+   "en": "The year is certain; MedLands proposes 18 March in brackets."
+  }
+ },
+ {
+  "id": "key860-nac-nicolas2garai",
+  "seleccion": "8.6.0",
+  "tipo": "nacimiento",
+  "titulo": {
+   "es": "Nacimiento de Nicolás II Garai",
+   "en": "Birth of Nicholas II Garai"
+  },
+  "personas": [
+   "NICOLAS2GARAI"
+  ],
+  "inicio": {
+   "valor": "1366",
+   "calendario": "juliano",
+   "precision": "ano",
+   "certeza": "aproximada"
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands · Serbia",
+    "url": "https://fmg.ac/Projects/MedLands/SERBIA.htm",
+    "locator": "MedLands, Serbia: Nicolás Garai «([1366]-before 17 Jan 1434)».",
+    "locatorEn": "MedLands, Serbia: Nicholas Garai “([1366]-before 17 Jan 1434)”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "NICOLAS2GARAI"
+  },
+  "notas": {
+   "es": "MedLands da el año entre corchetes, como estimación.",
+   "en": "MedLands gives the year in brackets, as an estimate."
+  }
+ },
+ {
+  "id": "key860-muer-nicolas2garai",
+  "seleccion": "8.6.0",
+  "tipo": "fallecimiento",
+  "titulo": {
+   "es": "Muerte de Nicolás II Garai",
+   "en": "Death of Nicholas II Garai"
+  },
+  "personas": [
+   "NICOLAS2GARAI"
+  ],
+  "inicio": {
+   "valor": "1433",
+   "calendario": "juliano",
+   "precision": "ano",
+   "certeza": "aproximada"
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands · Serbia",
+    "url": "https://fmg.ac/Projects/MedLands/SERBIA.htm",
+    "locator": "MedLands, Serbia: muerte «before 17 Jan 1434»; palatino de Hungría «1402-1433».",
+    "locatorEn": "MedLands, Serbia: death “before 17 Jan 1434”; Palatine of Hungary “1402-1433”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "NICOLAS2GARAI"
+  },
+  "notas": {
+   "es": "Murió antes del 17 de enero de 1434; su cargo de palatino termina en 1433.",
+   "en": "He died before 17 January 1434; his tenure as palatine ends in 1433."
+  }
+ },
+ {
+  "id": "key860-nac-hermann3cilli",
+  "seleccion": "8.6.0",
+  "tipo": "nacimiento",
+  "titulo": {
+   "es": "Nacimiento de Hermann III de Cilli",
+   "en": "Birth of Hermann III of Cilli"
+  },
+  "personas": [
+   "HERMANN3CILLI"
+  ],
+  "inicio": {
+   "valor": "1380",
+   "calendario": "juliano",
+   "precision": "ano",
+   "certeza": "aproximada"
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands: «4. HERMAN [III] of Celje ([1380]-Stain bei Radmannsdorf 30 Jul 1426)».",
+    "locatorEn": "MedLands: “4. HERMAN [III] of Celje ([1380]-Stain bei Radmannsdorf 30 Jul 1426)”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "HERMANN3CILLI"
+  },
+  "notas": {
+   "es": "MedLands da el año entre corchetes, como estimación.",
+   "en": "MedLands gives the year in brackets, as an estimate."
+  }
+ },
+ {
+  "id": "key860-muer-hermann3cilli",
+  "seleccion": "8.6.0",
+  "tipo": "fallecimiento",
+  "titulo": {
+   "es": "Muerte de Hermann III de Cilli",
+   "en": "Death of Hermann III of Cilli"
+  },
+  "personas": [
+   "HERMANN3CILLI"
+  ],
+  "inicio": {
+   "valor": "1426-07-30",
+   "calendario": "juliano",
+   "precision": "dia",
+   "certeza": "documentada"
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands: muerte en Stein, cerca de Radovljica, el 30 de julio de 1426, tras caer del caballo.",
+    "locatorEn": "MedLands: died at Stein near Radovljica on 30 Jul 1426, after falling from his horse."
+   },
+   {
+    "title": "Franz von Krones · Cilli, Grafen von · ADB 4 (1876)",
+    "url": "https://www.deutsche-biographie.de/gnd119345463.html#adbcontent",
+    "locator": "ADB, Hermann II.: Hermann III murió en 1426 «(30. Juli?)», herido de muerte al caer del caballo.",
+    "locatorEn": "ADB, Hermann II: Hermann III died in 1426 “(30 July?)”, fatally injured in a fall from his horse."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "HERMANN3CILLI"
+  },
+  "notas": {
+   "es": "Fecha conservada en el calendario de la fuente citada.",
+   "en": "Date retained in the calendar of the cited source."
+  }
+ },
+ {
+  "id": "key860-nac-elisababensberg",
+  "seleccion": "8.6.0",
+  "tipo": "nacimiento",
+  "titulo": {
+   "es": "Nacimiento de Isabel de Abensberg",
+   "en": "Birth of Elisabeth of Abensberg"
+  },
+  "personas": [
+   "ELISABABENSBERG"
+  ],
+  "inicio": {
+   "valor": "1377",
+   "calendario": "juliano",
+   "precision": "ano",
+   "certeza": "aproximada"
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands: «ELISABETH von Abensberg … ([1377]-before 1423)».",
+    "locatorEn": "MedLands: “ELISABETH von Abensberg … ([1377]-before 1423)”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "ELISABABENSBERG"
+  },
+  "notas": {
+   "es": "MedLands da el año entre corchetes, como estimación.",
+   "en": "MedLands gives the year in brackets, as an estimate."
+  }
+ },
+ {
+  "id": "key860-muer-elisababensberg",
+  "seleccion": "8.6.0",
+  "tipo": "fallecimiento",
+  "titulo": {
+   "es": "Muerte de Isabel de Abensberg",
+   "en": "Death of Elisabeth of Abensberg"
+  },
+  "personas": [
+   "ELISABABENSBERG"
+  ],
+  "inicio": {
+   "valor": "1423",
+   "calendario": "juliano",
+   "precision": "ano",
+   "certeza": "aproximada"
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands: muerte «before 1423».",
+    "locatorEn": "MedLands: death “before 1423”."
+   },
+   {
+    "title": "Franz von Krones · Cilli, Grafen von · ADB 4 (1876)",
+    "url": "https://www.deutsche-biographie.de/gnd119345463.html#adbcontent",
+    "locator": "ADB, Hermann II.: Isabel de Abensberg «(† um 1424)».",
+    "locatorEn": "ADB, Hermann II: Elisabeth of Abensberg “(d. c. 1424)”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "ELISABABENSBERG"
+  },
+  "notas": {
+   "es": "MedLands da antes de 1423 y la ADB hacia 1424.",
+   "en": "MedLands gives before 1423 and the ADB c. 1424."
+  }
+ },
+ {
+  "id": "key860-nac-beatrizbavcilli",
+  "seleccion": "8.6.0",
+  "tipo": "nacimiento",
+  "titulo": {
+   "es": "Nacimiento de Beatriz de Baviera",
+   "en": "Birth of Beatrix of Bavaria"
+  },
+  "personas": [
+   "BEATRIZBAVCILLI"
+  ],
+  "inicio": {
+   "valor": "1403",
+   "calendario": "juliano",
+   "precision": "ano",
+   "certeza": "documentada"
+  },
+  "fuentes": [
+   {
+    "title": "Deutsche Biographie · Beatrix von Bayern, Gräfin von Cilli",
+    "url": "https://www.deutsche-biographie.de/gnd133737551.html",
+    "locator": "Deutsche Biographie, Beatrix von Bayern: «Lebensdaten 1403 – 1447».",
+    "locatorEn": "Deutsche Biographie, Beatrix of Bavaria: “dates 1403 – 1447”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands: «BEATRIX of Bavaria … ([1403]-Neumarkt 12 Mar 1447, bur Gnadenberg)».",
+    "locatorEn": "MedLands: “BEATRIX of Bavaria … ([1403]-Neumarkt 12 Mar 1447, bur Gnadenberg)”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "BEATRIZBAVCILLI"
+  },
+  "notas": {
+   "es": "La Deutsche Biographie da 1403; MedLands, entre corchetes.",
+   "en": "The Deutsche Biographie gives 1403; MedLands, in brackets."
+  }
+ },
+ {
+  "id": "key860-muer-beatrizbavcilli",
+  "seleccion": "8.6.0",
+  "tipo": "fallecimiento",
+  "titulo": {
+   "es": "Muerte de Beatriz de Baviera",
+   "en": "Death of Beatrix of Bavaria"
+  },
+  "personas": [
+   "BEATRIZBAVCILLI"
+  ],
+  "inicio": {
+   "valor": "1447-03-12",
+   "calendario": "juliano",
+   "precision": "dia",
+   "certeza": "documentada"
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands: muerte en Neumarkt el 12 de marzo de 1447; enterrada en Gnadenberg.",
+    "locatorEn": "MedLands: died at Neumarkt on 12 Mar 1447; buried at Gnadenberg."
+   },
+   {
+    "title": "Deutsche Biographie · Beatrix von Bayern, Gräfin von Cilli",
+    "url": "https://www.deutsche-biographie.de/gnd133737551.html",
+    "locator": "Deutsche Biographie, Beatrix von Bayern: «1403 – 1447»; condesa de Cilli y condesa palatina de Neumarkt.",
+    "locatorEn": "Deutsche Biographie, Beatrix of Bavaria: “1403 – 1447”; Countess of Cilli and Countess Palatine of Neumarkt."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "BEATRIZBAVCILLI"
+  },
+  "notas": {
+   "es": "Fecha conservada en el calendario de la fuente citada.",
+   "en": "Date retained in the calendar of the cited source."
+  }
+ },
+ {
+  "id": "key860-muer-margaretacilli",
+  "seleccion": "8.6.0",
+  "tipo": "fallecimiento",
+  "titulo": {
+   "es": "Muerte de Margarita de Cilli",
+   "en": "Death of Margaret of Cilli"
+  },
+  "personas": [
+   "MARGARETACILLI"
+  ],
+  "inicio": {
+   "valor": "1480-07-22",
+   "calendario": "juliano",
+   "precision": "dia",
+   "certeza": "documentada"
+  },
+  "fuentes": [
+   {
+    "title": "Franz von Krones · Cilli, Grafen von · ADB 4 (1876)",
+    "url": "https://www.deutsche-biographie.de/gnd119345463.html#adbcontent",
+    "locator": "ADB: el linaje femenino se extinguió «mit Margaretha, Herzogin von Teschen (Glogau), 22. Juli 1480».",
+    "locatorEn": "ADB: the female line died out “with Margaret, Duchess of Teschen (Glogau), 22 July 1480”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands: «MARGARETA of Celje (-Glogau 22 Jul 1480)».",
+    "locatorEn": "MedLands: “MARGARETA of Celje (-Glogau 22 Jul 1480)”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "MARGARETACILLI"
+  },
+  "notas": {
+   "es": "Fecha conservada en el calendario de la fuente citada.",
+   "en": "Date retained in the calendar of the cited source."
+  }
+ },
+ {
+  "id": "key860-muer-hermanncillifreising",
+  "seleccion": "8.6.0",
+  "tipo": "fallecimiento",
+  "titulo": {
+   "es": "Muerte de Hermann de Cilli, obispo de Frisinga",
+   "en": "Death of Hermann of Cilli, Bishop of Freising"
+  },
+  "personas": [
+   "HERMANNCILLIFREISING"
+  ],
+  "inicio": {
+   "valor": "1421",
+   "calendario": "juliano",
+   "precision": "ano",
+   "certeza": "documentada"
+  },
+  "fuentes": [
+   {
+    "title": "Deutsche Biographie · Hermann von Cilli, Bischof von Freising",
+    "url": "https://www.deutsche-biographie.de/gnd133599922.html",
+    "locator": "Deutsche Biographie, Hermann von Cilli: «erwähnt 1412, gestorben 1421».",
+    "locatorEn": "Deutsche Biographie, Hermann of Cilli: “mentioned 1412, died 1421”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands: «HERMANN (-Cilli 13 Dec 1421)».",
+    "locatorEn": "MedLands: “HERMANN (-Cilli 13 Dec 1421)”."
+   },
+   {
+    "title": "Franz von Krones · Cilli, Grafen von · ADB 4 (1876)",
+    "url": "https://www.deutsche-biographie.de/gnd119345463.html#adbcontent",
+    "locator": "ADB, Hermann II.: el obispo murió en 1421, «am 13. September».",
+    "locatorEn": "ADB, Hermann II: the bishop died in 1421, “on 13 September”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "HERMANNCILLIFREISING"
+  },
+  "notas": {
+   "es": "El año es seguro; MedLands da el 13 de diciembre y la ADB el 13 de septiembre.",
+   "en": "The year is certain; MedLands gives 13 December and the ADB 13 September."
+  }
+ },
+ {
+  "id": "key860-nac-ulrich2cilli",
+  "seleccion": "8.6.0",
+  "tipo": "nacimiento",
+  "titulo": {
+   "es": "Nacimiento de Ulrico II de Cilli",
+   "en": "Birth of Ulrich II of Cilli"
+  },
+  "personas": [
+   "ULRICH2CILLI"
+  ],
+  "inicio": {
+   "valor": "1406",
+   "calendario": "juliano",
+   "precision": "ano",
+   "certeza": "aproximada"
+  },
+  "fuentes": [
+   {
+    "title": "Franz von Krones · Cilli, Grafen von · ADB 4 (1876)",
+    "url": "https://www.deutsche-biographie.de/gnd119345463.html#adbcontent",
+    "locator": "ADB, Ulrich II.: «um 1406 beiläufig geboren», porque Eneas Silvio lo describe como hombre de cincuenta años en 1456.",
+    "locatorEn": "ADB, Ulrich II: “born roughly around 1406”, because Aeneas Silvius describes him as a man of fifty in 1456."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands: «ULRIC [II] of Celje (1406-murdered Beograd 9 Nov 1456)».",
+    "locatorEn": "MedLands: “ULRIC [II] of Celje (1406-murdered Beograd 9 Nov 1456)”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "ULRICH2CILLI"
+  },
+  "notas": {
+   "es": "La ADB deduce el año del testimonio de Eneas Silvio; MedLands lo da sin día.",
+   "en": "The ADB infers the year from Aeneas Silvius’s testimony; MedLands gives it without a day."
+  }
+ },
+ {
+  "id": "key860-muer-ulrich2cilli",
+  "seleccion": "8.6.0",
+  "tipo": "fallecimiento",
+  "titulo": {
+   "es": "Muerte de Ulrico II de Cilli",
+   "en": "Death of Ulrich II of Cilli"
+  },
+  "personas": [
+   "ULRICH2CILLI"
+  ],
+  "inicio": {
+   "valor": "1456-11-09",
+   "calendario": "juliano",
+   "precision": "dia",
+   "certeza": "documentada"
+  },
+  "fuentes": [
+   {
+    "title": "Franz von Krones · Cilli, Grafen von · ADB 4 (1876)",
+    "url": "https://www.deutsche-biographie.de/gnd119345463.html#adbcontent",
+    "locator": "ADB, Ulrich II.: asesinado en Belgrado la mañana del 9 de noviembre de 1456, «das ist das sichergestellte Datum».",
+    "locatorEn": "ADB, Ulrich II: murdered at Belgrade on the morning of 9 November 1456, “that is the established date”."
+   },
+   {
+    "title": "Hans Wagner · Cilli, Grafen von · NDB 3 (1957)",
+    "url": "https://www.deutsche-biographie.de/gnd119345463.html#ndbcontent",
+    "locator": "NDB, Cilli: «Ermordung Graf Ulrichs II. ( * 1406) in der Burg zu Belgrad am 9.11.1456».",
+    "locatorEn": "NDB, Cilli: “the murder of Count Ulrich II (b. 1406) in the castle of Belgrade on 9 Nov 1456”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "ULRICH2CILLI"
+  },
+  "notas": {
+   "es": "Fecha conservada en el calendario de la fuente citada.",
+   "en": "Date retained in the calendar of the cited source."
+  }
+ },
+ {
+  "id": "key860-muer-katarinabrankcilli",
+  "seleccion": "8.6.0",
+  "tipo": "fallecimiento",
+  "titulo": {
+   "es": "Muerte de Catalina Branković",
+   "en": "Death of Catherine Branković"
+  },
+  "personas": [
+   "KATARINABRANKCILLI"
+  ],
+  "inicio": {
+   "valor": "1491",
+   "calendario": "juliano",
+   "precision": "ano",
+   "certeza": "aproximada"
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands: Catalina «(-Ježevo [1490/92])».",
+    "locatorEn": "MedLands: Catherine “(-Ježevo [1490/92])”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "KATARINABRANKCILLI"
+  },
+  "notas": {
+   "es": "MedLands sitúa la muerte entre 1490 y 1492.",
+   "en": "MedLands places the death between 1490 and 1492."
+  }
+ },
+ {
+  "id": "key860-nac-elisabcillicorvino",
+  "seleccion": "8.6.0",
+  "tipo": "nacimiento",
+  "titulo": {
+   "es": "Nacimiento de Isabel de Cilli",
+   "en": "Birth of Elisabeth of Cilli"
+  },
+  "personas": [
+   "ELISABCILLICORVINO"
+  ],
+  "inicio": {
+   "valor": "1441",
+   "calendario": "juliano",
+   "precision": "ano",
+   "certeza": "documentada"
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands: «ELISABETH [Gelsa] of Celje (1441-[6 Nov] 1455)».",
+    "locatorEn": "MedLands: “ELISABETH [Gelsa] of Celje (1441-[6 Nov] 1455)”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "ELISABCILLICORVINO"
+  },
+  "notas": {
+   "es": "MedLands da el año sin día.",
+   "en": "MedLands gives the year without a day."
+  }
+ },
+ {
+  "id": "key860-muer-elisabcillicorvino",
+  "seleccion": "8.6.0",
+  "tipo": "fallecimiento",
+  "titulo": {
+   "es": "Muerte de Isabel de Cilli",
+   "en": "Death of Elisabeth of Cilli"
+  },
+  "personas": [
+   "ELISABCILLICORVINO"
+  ],
+  "inicio": {
+   "valor": "1455",
+   "calendario": "juliano",
+   "precision": "ano",
+   "certeza": "documentada"
+  },
+  "fuentes": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Croatia: Counts of Cilli",
+    "url": "https://fmg.ac/Projects/MedLands/CROATIA.htm",
+    "locator": "MedLands: muerte «[6 Nov] 1455».",
+    "locatorEn": "MedLands: death “[6 Nov] 1455”."
+   },
+   {
+    "title": "Franz von Krones · Cilli, Grafen von · ADB 4 (1876)",
+    "url": "https://www.deutsche-biographie.de/gnd119345463.html#adbcontent",
+    "locator": "ADB, Ulrich II.: en enero de 1455 se menciona su dote, «doch starb sie bald darauf im zarten Alter».",
+    "locatorEn": "ADB, Ulrich II: her dowry is mentioned in January 1455, “but she died soon afterwards at a tender age”."
+   }
+  ],
+  "destino": {
+   "tipo": "persona",
+   "id": "ELISABCILLICORVINO"
+  },
+  "notas": {
+   "es": "El año es seguro; MedLands propone el 6 de noviembre entre corchetes.",
+   "en": "The year is certain; MedLands proposes 6 November in brackets."
+  }
+ }
+]
