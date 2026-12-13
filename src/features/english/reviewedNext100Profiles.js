@@ -186,7 +186,7 @@ export const REVIEWED_NEXT_100_PROFILES = {
   },
   "CERVANTES": {
     "name": "Miguel de Cervantes Saavedra",
-    "nickname": "",
+    "nickname": "the One-Handed of Lepanto",
     "summary": "A Spanish soldier and writer who fought at the Battle of Lepanto and wrote Don Quixote. His life connects Mediterranean military experience with one of the great achievements of European literature.",
     "role": "Soldier / Writer",
     "aliases": []
