@@ -2,6 +2,10 @@
 
 **8.6.0 · La casa de Cilli / The house of Cilli.** 26 fichas nuevas en español e inglés: cuatro generaciones de condes de Cilli, sus esposas e hijas y sus alianzas con Polonia, Bosnia, Serbia, Gorizia, los Garai y Baviera, con 101 afirmaciones documentadas. Véase el [informe](docs/releases/8.6.0.md). / Four generations of the counts of Cilli and their marriage alliances, fully sourced.
 
+**8.5.2 · Vexin, Berry e islas del Canal / Vexin, Berry and the Channel Islands.** Fuentes y correcciones para lo que la 8.3.2 dejó pendiente: Gisors francés en 1144–1159 y desde 1193, Châteauroux (1177) e Issoudun (1187, 1195) con fechas documentadas, islas del Canal con Normandía antes de 1200. Véase el [informe](docs/releases/8.5.2.md). / Sourced fixes for the open 8.3.2 questions.
+
+**8.5.1 · Datos verificables y citables / Verifiable, citable data.** 1.535 personas enlazan con sus registros de autoridad (Wikidata, GND, VIAF, BnF, DB~e), comprobados con sus fuentes y fechas; nacimiento y muerte muestran su fuente y pasaje, y cada ficha, quién revisó sus datos y cuándo. Véase el [informe](docs/releases/8.5.1.md). / Verified authority records, visible sources for key dates, review date and author.
+
 **8.5.0 · Europa por años / Europe year by year.** Ocho páginas por idioma, de 1250 a 1789, con el mapa político de cada año, quién gobernaba, cifras calculadas para ese año y lo que estaba ocurriendo, con sus fuentes. Véase el [informe](docs/releases/8.5.0.md). / Eight bilingual year pages with map, rulers, figures and sourced context.
 
 **8.4.2 · Portada y resultados de búsqueda / Home page and search results.** Los carruseles de la portada aparecen una sola vez en el HTML, las cifras se leen sin animación y 32 páginas con pocos clics en Google llevan título revisado. Véase el [informe](docs/releases/8.4.2.md). / Carousels listed once in the HTML, readable counters, 32 revised titles.
