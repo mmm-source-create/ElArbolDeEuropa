@@ -7,6 +7,8 @@ import PeopleIndexPage from './PeopleIndexPage.jsx';
 import DayPage from './DayPage.jsx';
 import EventPage, {EventsIndexPage} from './EventPage.jsx';
 import {eventFromCatalogSlug, EVENT_INDEX_SLUG} from '../../content/eventos/rutas.js';
+import YearPage, {YearsIndexPage} from './YearPage.jsx';
+import {yearFromCatalogSlug, YEAR_INDEX_SLUG} from '../../content/anios/rutas.js';
 import '../../styles/theme.css';
 
 export default function CatalogStaticPage({page}) {
@@ -20,5 +22,8 @@ export default function CatalogStaticPage({page}) {
  // 8.1.0: event pages and their indexes.
  {const event=eventFromCatalogSlug(page.slug);if(event)return <EventPage data={page.data} locale={event.locale}/>;}
  if(page.slug===EVENT_INDEX_SLUG.es||page.slug===EVENT_INDEX_SLUG.en)return <EventsIndexPage data={page.data} locale={page.slug===EVENT_INDEX_SLUG.en?'en':'es'}/>;
+ // 8.5.0: «Europa por años».
+ {const year=yearFromCatalogSlug(page.slug);if(year)return <YearPage data={page.data} locale={year.locale}/>;}
+ if(page.slug===YEAR_INDEX_SLUG.es||page.slug===YEAR_INDEX_SLUG.en)return <YearsIndexPage data={page.data} locale={page.slug===YEAR_INDEX_SLUG.en?'en':'es'}/>;
  return <CatalogPage tipo={page.slug} initialData={page.data}/>;
 }

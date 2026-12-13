@@ -35,6 +35,8 @@
 .public-home .home-atlas-stats{max-width:none;margin:8px 0 0;border-top:1px solid var(--eade-border);border-bottom:1px solid var(--eade-border)}
 .home-atlas-open{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:190px;min-height:40px;padding:0 18px;border-radius:999px;background:var(--eade-wine-fill);color:#fff!important;font:650 13px/1 var(--eade-sans);text-decoration:none!important;white-space:nowrap}
 .home-atlas-open:hover{background:var(--eade-wine-fill-hover)}
+.home-atlas-open.home-atlas-year-page{min-width:0;background:transparent;border:1px solid var(--eade-wine);color:var(--eade-wine)!important}
+.home-atlas-open.home-atlas-year-page:hover{background:var(--eade-wine-fill);color:#fff!important}
 /* Person of the day */
 .home-daily{display:grid;grid-template-columns:340px 1fr;gap:40px;align-items:center;padding:48px 0 30px!important;border-top:0!important}
 .home-daily-art{display:block;height:420px;border-radius:var(--r-md, 10px);overflow:hidden;background:var(--home-art)}

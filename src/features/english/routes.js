@@ -1,6 +1,7 @@
 import {HOUSES_830_EN} from '../../content/dinastias/houses830.js';
 import {dayFromPath, dayPath} from '../public/onThisDayDates.js';
 import {eventFromPath, eventPath, EVENT_INDEX} from '../../content/eventos/rutas.js';
+import {yearFromPath, yearPath, yearIndexLocale, YEAR_INDEX} from '../../content/anios/rutas.js';
 import {COSSA_642_EN} from '../../content/dinastias/cossa642.js';
 import {HOUSES_6311_EN} from '../../content/dinastias/houses6311.js';
 import {HOUSES_645_EN} from '../../content/dinastias/houses645.js';
@@ -745,6 +746,8 @@ export function translatedEquivalent(pathname,locale) {
  {const day=dayFromPath(path);if(day&&day.locale!==locale&&dayPath(day,day.locale)===path)return dayPath(day,locale);}
  // 8.1.0: the event pages and their indexes.
  {const event=eventFromPath(path);if(event&&event.locale!==locale)return eventPath(event.route,locale);if(path===EVENT_INDEX.es&&locale==='en')return EVENT_INDEX.en;if(path===EVENT_INDEX.en&&locale==='es')return EVENT_INDEX.es;}
+ // 8.5.0: «Europa por años».
+ {const year=yearFromPath(path);if(year&&year.locale!==locale)return yearPath(year.year,locale);const index=yearIndexLocale(path);if(index&&index!==locale)return YEAR_INDEX[locale];}
  for(const p of TRANSLATED_PEOPLE){if(locale==='en'&&path===`/es/persona/${p.es}`)return `/en/person/${p.en}`;if(locale==='es'&&path===`/en/person/${p.en}`)return `/es/persona/${p.es}`;}
  return null;
 }

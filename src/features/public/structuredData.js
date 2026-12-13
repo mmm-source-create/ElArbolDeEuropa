@@ -5,6 +5,8 @@ import {canonicalPath} from './publicMeta.js';
 import {dayFromPath, formatDay, GROUPS, groupOf} from './onThisDayDates.js';
 import {SITE_NAME, SITE_NAME_EN, SUPPORT_URL} from '../../app/siteConfig.js';
 import {INFO_META} from './infoPages.js';
+import {yearFromCatalogSlug, YEAR_INDEX_SLUG} from '../../content/anios/rutas.js';
+import {homeMapImage} from './homeMapAssets.js';
 
 const absolute = (path, siteUrl) => new URL(canonicalPath(path), siteUrl).href;
 const year = (value, approx) => value == null || approx ? undefined : String(value);
@@ -190,6 +192,8 @@ export function pageJsonLd(page, meta, site) {
   if (kind === 'catalogo' && INFO_META[page.slug]) return infoJsonLd(page.slug, {...options, name: INFO_META[page.slug].title});
   if (kind === 'english' && ['about', 'methodology', 'licences', 'acknowledgements'].includes(data.type)) return infoJsonLd(data.type, {...options, locale: 'en', name: data.nombre});
   if (kind === 'catalogo' && /^(evento|event)-/.test(page.slug) && data?.path) return eventJsonLd(data, options);
+  if (kind === 'catalogo' && yearFromCatalogSlug(page.slug) && data?.path) return yearJsonLd(data, options);
+  if (kind === 'catalogo' && (page.slug === YEAR_INDEX_SLUG.es || page.slug === YEAR_INDEX_SLUG.en)) return yearsIndexJsonLd(data, {...options, name: meta.title});
   if (kind === 'catalogo') {
     const date = dayFromPath(meta.path);
     if (date) return dayJsonLd(data, options, date);
@@ -236,5 +240,27 @@ export function eventJsonLd(data, {path, description, siteUrl}) {
     webPage('WebPage', {url, name: data.nombre, description, locale: en ? 'en' : 'es', about: {'@id': `${url}#event`}, cited: citations(data.fuentes), siteUrl, extra: people.length ? {mentions: people} : {}}),
     event,
     breadcrumbs([[en ? 'Home' : 'Inicio', en ? '/en' : '/es'], [en ? 'Events' : 'Acontecimientos', en ? '/en/events' : '/es/eventos'], [data.nombre, path]], siteUrl),
+  ]};
+}
+
+// 8.5.0: a year page is a web page about Europe in that year: its map, the rulers it names and its sources.
+export function yearJsonLd(data, {path, description, siteUrl}) {
+  const en = path.startsWith('/en/'), url = absolute(path, siteUrl);
+  const people = relatives(data.gobernantes, en ? 'en' : 'es', siteUrl);
+  return {'@context': 'https://schema.org', '@graph': [
+    webPage('WebPage', {url, name: data.nombre, description, locale: en ? 'en' : 'es', about: {'@type': 'Place', name: en ? 'Europe' : 'Europa'}, cited: citations(data.fuentes), siteUrl, extra: {
+      temporalCoverage: String(data.anio),
+      primaryImageOfPage: {'@type': 'ImageObject', url: absolute(homeMapImage(data.anio, false).split('?')[0], siteUrl), caption: data.mapa?.alt},
+      ...(people.length ? {mentions: people} : {}),
+    }}),
+    breadcrumbs([[en ? 'Home' : 'Inicio', en ? '/en' : '/es'], [en ? 'Europe year by year' : 'Europa por años', en ? '/en/europe' : '/es/europa'], [String(data.anio), path]], siteUrl),
+  ]};
+}
+export function yearsIndexJsonLd(data, {path, description, siteUrl, name}) {
+  const en = path.startsWith('/en/'), url = absolute(path, siteUrl), label = String(name || data.nombre).split(' — ')[0];
+  const items = (data.items || []).map((item, index) => ({'@type': 'ListItem', position: index + 1, name: item.nombre, url: absolute(item.path, siteUrl)}));
+  return {'@context': 'https://schema.org', '@graph': [
+    webPage('CollectionPage', {url, name: label, description, locale: en ? 'en' : 'es', siteUrl, extra: {mainEntity: {'@type': 'ItemList', numberOfItems: items.length, itemListElement: items}}}),
+    breadcrumbs([[en ? 'Home' : 'Inicio', en ? '/en' : '/es'], [label, path]], siteUrl),
   ]};
 }

@@ -6,6 +6,7 @@ import {dayTitle,dayDescription,dayPath} from './onThisDayDates.js';
 import {INFO_META} from './infoPages.js';
 import {eventFromCatalogSlug,eventPath,EVENT_INDEX,EVENT_INDEX_SLUG} from '../../content/eventos/rutas.js';
 import {withSeoOverride} from './seoOverrides.js';
+import {yearFromCatalogSlug,yearPath,YEAR_INDEX,YEAR_INDEX_SLUG} from '../../content/anios/rutas.js';
 import {personTitle,personDescription,dynastyTitle,territoryTitle,entityDescription,clip,limitTitle} from './seoText.js';
 export {DEFAULT_SITE_URL} from '../../app/siteConfig.js';
 // 6.0.10: Cloudflare serves both homes without the trailing slash (/es/ answers
@@ -73,6 +74,10 @@ export function catalogMeta(slug,data) {
  {const event=eventFromCatalogSlug(slug);if(event){const en=event.locale==='en';return {title:`${data?.nombre||event.route[event.locale]}${data?.anio?` (${data.anio})`:''} — ${en?SITE_NAME_EN:SITE_NAME}`,description:clip(data?.resumen||'',155),path:eventPath(event.route,event.locale)};}}
  if(slug===EVENT_INDEX_SLUG.es)return {title:`Acontecimientos de la historia de Europa — ${SITE_NAME}`,description:`Batallas, tratados, conquistas y revueltas de la Europa medieval y moderna, cada uno con su fecha, sus protagonistas y sus fuentes.`,path:EVENT_INDEX.es};
  if(slug===EVENT_INDEX_SLUG.en)return {title:`Events in European history — ${SITE_NAME_EN}`,description:'Battles, treaties, conquests and revolts of medieval and early modern Europe, each with its date, its protagonists and its sources.',path:EVENT_INDEX.en};
+ // 8.5.0: «Europa por años».
+ {const year=yearFromCatalogSlug(slug);if(year){const en=year.locale==='en';return {title:en?`Europe in ${year.year}: map, rulers and events — ${SITE_NAME_EN}`:`Europa en ${year.year}: mapa, gobernantes y hechos — ${SITE_NAME}`,description:clip(data?.resumen||'',155),path:yearPath(year.year,year.locale)};}}
+ if(slug===YEAR_INDEX_SLUG.es)return {title:`Europa por años: mapas de 1250 a 1789 — ${SITE_NAME}`,description:'El mapa político de Europa en ocho años clave, de 1250 a 1789, con quién gobernaba, qué estaba ocurriendo y las fuentes de cada dato.',path:YEAR_INDEX.es};
+ if(slug===YEAR_INDEX_SLUG.en)return {title:`Europe year by year: maps from 1250 to 1789 — ${SITE_NAME_EN}`,description:'The political map of Europe in eight key years, from 1250 to 1789, with who ruled, what was happening and the sources for each fact.',path:YEAR_INDEX.en};
  if(slug==='indice')return {title:`Índice de personas de la A a la Z — ${SITE_NAME}`,description:`Las ${data.items.length} personas del Atlas por orden alfabético, con sus fechas y su casa.`,path:'/es/personas/indice'};
  if(slug==='index-en')return {title:'People from A to Z — The Tree of Europe',description:`All ${data.items.length} people in the Atlas in alphabetical order, with their dates and house.`,path:'/en/people/a-z'};
  // 6.2.4: the people catalogue describes what it lists, with the current count.
