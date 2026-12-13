@@ -2142,6 +2142,11 @@
       "title": "Luminarium Encyclopedia · The loss of Guienne",
       "url": "https://luminarium.org/encyclopedia/lossofguienne.htm",
       "locator": "Burdeos se rinde el 30 de junio de 1451 y Bayona, última plaza inglesa, el 20 de agosto; Talbot recupera Burdeos y el Bordelés en octubre de 1452 hasta Castillon (1453)."
+    },
+    "gisors1193": {
+      "title": "Wikipedia · Château de Gisors",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Gisors",
+      "locator": "En 1193, con Ricardo I cautivo en Alemania, Gilbert de Vascœuil entrega el castillo de Gisors a Felipe II."
     }
   },
   "assignments": [
@@ -2369,7 +2374,6 @@
         "Bernay",
         "Coutances",
         "Fecamp",
-        "Gisors",
         "Harcourt",
         "Laigle",
         "Lisieux",
@@ -2390,6 +2394,26 @@
       "limitedCore": false,
       "name": "Normandía · 1200–1203 · revisión Francia 10",
       "scopeLabel": "Normandía · 1200–1203"
+    },
+    {
+      "from": 1200,
+      "through": 1203,
+      "identity": "Normandía",
+      "governmentTerritories": [
+        "Francia",
+        "Normandía"
+      ],
+      "ids": [
+        "Gisors"
+      ],
+      "sourceKeys": [
+        "legoulet1200",
+        "gisors1193"
+      ],
+      "note": "Vexin normando, francés desde 1193 y cedido por Juan en la paz de Le Goulet (mayo de 1200); el resto de Normandía cae en 1204.",
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "name": "Vexin normando · 1200–1203 · 8.5.2"
     },
     {
       "from": 1204,
