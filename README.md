@@ -1,6 +1,6 @@
 # El Árbol de Europa
 
-**8.4.1 · Cincuenta acontecimientos / Fifty events.** Dieciséis páginas nuevas, de Aljubarrota a Leipzig, completan el catálogo de 50 acontecimientos ilustrados y con fuentes por apartado, en español y en inglés. Véase el [informe](docs/releases/8.4.1.md). / Sixteen new pages complete a catalogue of 50 illustrated, sourced events in Spanish and English.
+**8.4.2 · Portada y resultados de búsqueda / Home page and search results.** Los carruseles de la portada aparecen una sola vez en el HTML, las cifras se leen sin animación y 32 páginas con pocos clics en Google llevan título revisado. Véase el [informe](docs/releases/8.4.2.md). / Carousels listed once in the HTML, readable counters, 32 revised titles.
 
 **8.3.5 · Indexación coherente / Indexing consistency.** 414 fichas territoriales sin contenido propio (como el Electorado de Colonia) pasan a `noindex,follow` y salen de los sitemaps, en español y en inglés; los enlaces «Abrir en el Atlas» usan la dirección de la ficha en lugar de la portada con parámetros. Véase el [informe](docs/releases/8.3.5.md). / Empty territory pages are noindex and out of the sitemaps; Atlas links use the entity address.
 

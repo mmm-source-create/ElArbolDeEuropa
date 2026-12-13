@@ -41,6 +41,7 @@ compilar, empieza por el [README del proyecto](../README.md).
 - [7.7.0: la casa real danesa y sus reinas](releases/7.7.0.md).
 - [7.8.0: los Piast de Gran Polonia, Mazovia y Cuyavia](releases/7.8.0.md).
 - [Plan de la V8: enlaces dentro de los textos y páginas de acontecimientos](v8/plan-v8.md).
+- [8.4.2: portada sin copias en el HTML y 32 títulos revisados](releases/8.4.2.md).
 - [8.4.1: tercer lote, 50 acontecimientos](releases/8.4.1.md).
 - [8.4.0: enlaces en casas y territorios y marcado Event](releases/8.4.0.md).
 - [8.3.5: indexación coherente (fichas territoriales vacías y enlaces al Atlas)](releases/8.3.5.md).
