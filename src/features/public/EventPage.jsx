@@ -12,6 +12,7 @@ import {eventKind, formatEventDate, eventCalendarLabel, eventDateNotes} from './
 export {eventKind, formatEventDate} from './eventDates.js';
 import Linked, {linkedParts} from './LinkedText.jsx';
 import {EVENT_INDEX, EVENT_INDEX_SLUG} from '../../content/eventos/rutas.js';
+import {yearPath, yearPageNear} from '../../content/anios/rutas.js';
 import './events.css';
 
 const calendarLabel = eventCalendarLabel;
@@ -33,6 +34,7 @@ export default function EventPage({data, locale = 'es'}) {
   const calendar = calendarLabel(data.fecha, locale);
   const dateNotes = eventDateNotes(data.fecha, locale);
   const home = en ? '/en' : '/es';
+  const nearYear = yearPageNear(data.anio);
   return <Page locale={locale} path={data.path}>
     <Breadcrumbs locale={locale} items={[{label: tr('Inicio', 'Home'), href: home}, {label: tr('Acontecimientos', 'Events'), href: EVENT_INDEX[locale]}, {label: data.nombre}]}/>
     <header className="public-page-title event-page-head">
@@ -44,7 +46,7 @@ export default function EventPage({data, locale = 'es'}) {
         {!!dateNotes.length && <div className="event-date-note"><dt>{tr('Datación', 'Dating')}</dt><dd>{dateNotes.join(' ')}</dd></div>}
         {data.lugar && <div><dt>{tr('Lugar', 'Place')}</dt><dd>{data.lugar}</dd></div>}
       </dl>
-      <p className="event-page-actions"><a className="event-page-map" href={data.mapa}>{tr(`Ver Europa en ${data.anio} en el mapa`, `See Europe in ${data.anio} on the map`)}</a></p>
+      <p className="event-page-actions"><a className="event-page-map" href={data.mapa}>{tr(`Ver Europa en ${data.anio} en el mapa`, `See Europe in ${data.anio} on the map`)}</a>{nearYear && <> <a className="event-page-map" href={yearPath(nearYear, locale)}>{tr(`Europa en ${nearYear}`, `Europe in ${nearYear}`)}</a></>}</p>
     </header>
     {data.imagen && <figure className="event-artwork">
       <a href={data.imagen.source} target="_blank" rel="noreferrer" aria-label={tr('Consultar la obra y sus créditos', 'View the artwork and its credits')}>

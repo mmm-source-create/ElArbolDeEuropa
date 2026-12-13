@@ -28,6 +28,7 @@ export function HomePage({ onEnterAtlas, onOpenPanel, prerendered = false }) {
 // and carousels of people, dynasties and stories.
 export {HOME_YEARS} from './homeYears.js';
 import {HOME_YEARS} from './homeYears.js';
+import {yearPath} from '../../content/anios/rutas.js';
 const HOME_YEAR = 1500;
 // 6.1.0: an 800 px copy (≈40 KB instead of ≈180 KB) for the narrow layout, where the map is 240 px high.
 export {homeMapImage as mapImage} from './homeMapAssets.js';
@@ -168,6 +169,7 @@ export function HomeContent({ data = HOME_DATA, locale = "es", title, onEnterAtl
             <span className="home-eyebrow">{copy.travel}</span>
             <div>{HOME_YEARS.map(y => <button key={y} type="button" aria-pressed={y === year} aria-label={copy.mapOf(y)} onClick={() => setYear(y)} onPointerEnter={() => warm(y)} onFocus={() => warm(y)}>{y}</button>)}</div>
             <a className="home-atlas-open" href={atlasYear(year)}>{copy.allRulers(year)} <ArrowRight size={15}/></a>
+            <a className="home-atlas-open home-atlas-year-page" href={yearPath(year, en ? 'en' : 'es')}>{en ? `Read about Europe in ${year}` : `Lee sobre Europa en ${year}`} <ArrowRight size={15}/></a>
           </nav>
         </section>
 
