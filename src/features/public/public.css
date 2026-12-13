@@ -358,5 +358,11 @@ html .public-not-found>section>span{color:#7c5426}
 /* 6.1.4: one rhythm between the independent sections of a personal record. */
 .public-person-page > article { display:grid; grid-template-columns:minmax(0,1fr); row-gap:clamp(24px,3vw,36px); }
 .public-person-page > article > * { min-width:0; }
-.public-person-page > article > :is(.public-long-bio,.public-person-columns,.public-content-card,.documentary-notes,.public-original-content,.evidence-panel,.public-person-section,.public-translation-note) { margin-block:0; }
+.public-person-page > article > :is(.public-long-bio,.public-person-columns,.public-content-card,.documentary-notes,.public-original-content,.evidence-panel,.public-person-section,.public-translation-note,.public-review-note) { margin-block:0; }
 .public-person-page .public-person-columns { padding-block:0; gap:20px; }
+
+/* 8.5.1 · The source and passage beside a key date, authority records and the review note. */
+.public-fact-source { display:block; margin-top:2px; color:var(--eade-muted); font:400 12px/1.5 var(--eade-sans); overflow-wrap:anywhere; }
+.public-fact-source a, .public-authority-ids a { color:var(--eade-wine); }
+.public-authority-ids { overflow-wrap:anywhere; }
+.public-review-note { color:var(--eade-muted); font:400 13px/1.6 var(--eade-sans); }

@@ -38,8 +38,8 @@ buscadores e IA. Tampoco se tocan Oldemburgo ni Luxemburgo.
 | 8.4.0 | **Enlaces en los textos de casas y territorios** y marcado `Event` en las páginas de acontecimientos. | Hecha (PR #244) |
 | 8.4.1 | **Tercer lote**, hasta 50 acontecimientos (16 nuevos con fecha ya en el modelo). | Hecha (PR #245) |
 | 8.4.2 | **SEO · Portada y resultados de búsqueda.** Seguimiento en [seguimiento-842.md](seguimiento-842.md). | Hecha (PR #246) |
-| 8.5.0 | **Europa por años:** ocho páginas por idioma (`/es/europa/<año>`, `/en/europe/<year>`) y sus índices. | En revisión |
-| 8.5.1 | **GEO · Datos verificables y citables.** | Pendiente |
+| 8.5.0 | **Europa por años:** ocho páginas por idioma (`/es/europa/<año>`, `/en/europe/<year>`) y sus índices. | Hecha (PR #247) |
+| 8.5.1 | **GEO · Datos verificables y citables:** identificadores de autoridad verificados, fuente y pasaje junto a las fechas clave, autoría y revisión. | En revisión |
 
 Cada versión sigue el flujo habitual (versión en `package.json`, `docs/releases/<versión>.md`, `NEXT_UPDATES`,
 README y base de regresión) y se fusiona en `main` con la confirmación de Manuel.

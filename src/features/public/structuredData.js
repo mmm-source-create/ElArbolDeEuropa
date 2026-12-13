@@ -7,6 +7,7 @@ import {SITE_NAME, SITE_NAME_EN, SUPPORT_URL} from '../../app/siteConfig.js';
 import {INFO_META} from './infoPages.js';
 import {yearFromCatalogSlug, YEAR_INDEX_SLUG} from '../../content/anios/rutas.js';
 import {homeMapImage} from './homeMapAssets.js';
+import {authorityLinks} from './authorityLinks.js';
 
 const absolute = (path, siteUrl) => new URL(canonicalPath(path), siteUrl).href;
 const year = (value, approx) => value == null || approx ? undefined : String(value);
@@ -62,6 +63,8 @@ export function personJsonLd(p, {locale = 'es', path, description, siteUrl}) {
     ...(year(p.muer, p.muerAprox) ? {deathDate: year(p.muer, p.muerAprox)} : {}),
     ...((en ? p.role : p.titulo) ? {jobTitle: en ? p.role : p.titulo} : {}),
     ...(p.imagen ? {image: absolute(p.imagen, siteUrl)} : {}),
+    // 8.5.1: the identifiers the page shows, verified against the person's sources and dates.
+    ...(authorityLinks(p.identificadores).length ? {sameAs: authorityLinks(p.identificadores).map(link => link.url)} : {}),
   };
   for (const [field, list] of [['parent', p.padres], ['spouse', p.conyuges], ['children', p.hijos]]) {
     const items = relatives(list, locale, siteUrl);
@@ -70,7 +73,9 @@ export function personJsonLd(p, {locale = 'es', path, description, siteUrl}) {
   const offices = [...new Set((p.gobiernos || []).map(g => `${label(g.titulo)} · ${label(g.territorio)}`))];
   if (offices.length) person.hasOccupation = offices.slice(0, 10).map(name => ({'@type': 'Occupation', name}));
   const trail = en ? [['Home', '/en'], ['People', '/en/people'], [p.nombre, path]] : [['Inicio', '/es'], ['Personas', '/es/personas'], [p.nombre, path]];
-  const page = webPage('WebPage', {url: absolute(path, siteUrl), name: p.nombre, locale, about: {'@id': person['@id']}, cited: citations(p.fuentes), siteUrl});
+  // 8.5.1: the review the page shows (newest review of its claims), by the project.
+  const review = /^\d{4}-\d{2}-\d{2}$/.test(p.revision?.fecha || '') ? {dateModified: p.revision.fecha, author: publisherRef(siteUrl)} : {};
+  const page = webPage('WebPage', {url: absolute(path, siteUrl), name: p.nombre, locale, about: {'@id': person['@id']}, cited: citations(p.fuentes), siteUrl, extra: {...review, publisher: publisher(siteUrl)}});
   return {'@context': 'https://schema.org', '@graph': [person, page, breadcrumbs(trail, siteUrl)]};
 }
 
