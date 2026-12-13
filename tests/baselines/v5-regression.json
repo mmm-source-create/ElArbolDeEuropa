@@ -4332,33 +4332,33 @@
         "authorities": 173,
         "layers": 602,
         "locations": 7646,
-        "mosaic": "ee8d649dcf86df558c03f84f30546974e13a6cc4af4a20798b57d00263806e91",
+        "mosaic": "95d8a3fdbb8c639355f95eda9e8176954eeb8cdf0c39145cfb0fc151625ad624",
         "overlaps": 107,
-        "personal": "c4bdac68019739b91955f22f0db3fc32ce4f064d10630b5517b78dad2ebe0c9a"
+        "personal": "27becf7423755a93b1b5ad8aa52d5c104254d2a5db0078e96e986282f8e4f93f"
       },
       "1201": {
         "authorities": 175,
         "layers": 601,
         "locations": 7646,
-        "mosaic": "2d8886374f791061ba07b9d3303a50afd18b76e3947a46b447edd438b93d91b6",
+        "mosaic": "712f4d504d2da51e5417d974006fed2fa4859ec99fed64a690da782ed0b3ab21",
         "overlaps": 107,
-        "personal": "ad0e59c52b4c47c4d877c049fe6573b76d41e251faca93e086c78eb8a87179a8"
+        "personal": "0aa8338075d7bf9671c0d52687293d38370073a1b01921a1c340e5c6ae052b95"
       },
       "1202": {
         "authorities": 175,
         "layers": 600,
         "locations": 7646,
-        "mosaic": "80d52ba3932f0e4847c2c42cc6560c22efcc13a8425a302cf1e4668bf0f25501",
+        "mosaic": "6108d2c0ea5721739f480c8b95b22cc32d60c0d02b73190ee0cf43586e50e91e",
         "overlaps": 107,
-        "personal": "a0703eb3a0080a922f38ea67774a75e3355a2f8eae6700c9f9a98efd230e5a3b"
+        "personal": "fc1dfd48708f0ddf6dd403576059097d7d2ee6cbc8b869ce69cba795aec27cf9"
       },
       "1203": {
         "authorities": 170,
         "layers": 599,
         "locations": 7646,
-        "mosaic": "8e31d4b82c136c23bdef38890ac145fa0ffbb5633f52ad3c29f0327c71bea928",
+        "mosaic": "911688ae7c0631fd43a3ef07891818f3b3c2cdad1155c360553835539e9824f8",
         "overlaps": 107,
-        "personal": "cfacd3467cb50bb72432634dc063b01baad76a979ddfaa24fc3fdc9b010e17a5"
+        "personal": "a6cdb48efd0ff582d9a191ea58ae66a79f987d3566754d5b45e442e2408dd412"
       },
       "1204": {
         "authorities": 167,
@@ -32760,6 +32760,6 @@
     ],
     "tree": "cb2086aed8629c40207562692f72ca60753ef67645d01526806470d83cda01e0"
   },
-  "reason": "8.5.1: identificadores de autoridad, pasajes y revisión en las fichas",
+  "reason": "8.5.2: Vexin normando, Châteauroux, Issoudun e islas del Canal antes de 1200; Gisors francés en 1200–1203",
   "schema": 1
 }

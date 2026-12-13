@@ -1,5 +1,7 @@
 # El Árbol de Europa
 
+**8.5.2 · Vexin, Berry e islas del Canal / Vexin, Berry and the Channel Islands.** Fuentes y correcciones para lo que la 8.3.2 dejó pendiente: Gisors francés en 1144–1159 y desde 1193, Châteauroux (1177) e Issoudun (1187, 1195) con fechas documentadas, islas del Canal con Normandía antes de 1200. Véase el [informe](docs/releases/8.5.2.md). / Sourced fixes for the open 8.3.2 questions.
+
 **8.5.1 · Datos verificables y citables / Verifiable, citable data.** 1.535 personas enlazan con sus registros de autoridad (Wikidata, GND, VIAF, BnF, DB~e), comprobados con sus fuentes y fechas; nacimiento y muerte muestran su fuente y pasaje, y cada ficha, quién revisó sus datos y cuándo. Véase el [informe](docs/releases/8.5.1.md). / Verified authority records, visible sources for key dates, review date and author.
 
 **8.5.0 · Europa por años / Europe year by year.** Ocho páginas por idioma, de 1250 a 1789, con el mapa político de cada año, quién gobernaba, cifras calculadas para ese año y lo que estaba ocurriendo, con sus fuentes. Véase el [informe](docs/releases/8.5.0.md). / Eight bilingual year pages with map, rulers, figures and sourced context.

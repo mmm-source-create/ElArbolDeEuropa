@@ -2153,7 +2153,10 @@
       "Zuera",
       "Zvolen",
       "Zwettl",
-      "Zwickau"
+      "Zwickau",
+      "Jersey",
+      "Issoudun",
+      "Chateauroux"
     ]
   },
   "precedenceIds": [],
@@ -5972,7 +5975,6 @@
         "Evreux",
         "Falaise",
         "Fecamp",
-        "Gisors",
         "Harcourt",
         "Laigle",
         "Lisieux",
@@ -5983,18 +5985,21 @@
         "Rouen",
         "St_Sauveur",
         "Tancarville",
-        "Vire"
+        "Vire",
+        "Jersey"
       ],
       "governmentTerritories": [
         "Normandía"
       ],
       "sourceKeys": [
         "france",
-        "angevin"
+        "angevin",
+        "channel933",
+        "jersey"
       ],
       "precision": "documented_regional_approximation",
       "limitedCore": true,
-      "note": "Ducado conquistado por Godofredo de Anjou en 1144 y cedido a su hijo Enrique en 1150. Escala comarcal aproximada; se preservan los títulos y las fechas de gobierno de la ficha."
+      "note": "Ducado conquistado por Godofredo de Anjou en 1144 y cedido a su hijo Enrique en 1150. Incluye las islas del Canal, normandas desde 933. El Vexin normando (Gisors) va en capas propias. Escala comarcal aproximada; se preservan los títulos y las fechas de gobierno de la ficha."
     },
     {
       "name": "Normandía · 1154–1199 · atlas medieval 72",
@@ -6015,7 +6020,6 @@
         "Evreux",
         "Falaise",
         "Fecamp",
-        "Gisors",
         "Harcourt",
         "Laigle",
         "Lisieux",
@@ -6026,7 +6030,8 @@
         "Rouen",
         "St_Sauveur",
         "Tancarville",
-        "Vire"
+        "Vire",
+        "Jersey"
       ],
       "governmentTerritories": [
         "Normandía",
@@ -6034,11 +6039,13 @@
       ],
       "sourceKeys": [
         "france",
-        "angevin"
+        "angevin",
+        "channel933",
+        "jersey"
       ],
       "precision": "documented_regional_approximation",
       "limitedCore": true,
-      "note": "Ducado de Enrique II y Ricardo I. Desde la coronación de Enrique II en 1154 forma parte de los dominios del rey de Inglaterra, que rinde homenaje al rey de Francia por sus tierras continentales. Escala comarcal aproximada; se preservan los títulos y las fechas de gobierno de la ficha."
+      "note": "Ducado de Enrique II y Ricardo I. Desde la coronación de Enrique II en 1154 forma parte de los dominios del rey de Inglaterra, que rinde homenaje al rey de Francia por sus tierras continentales. Incluye las islas del Canal, normandas desde 933. El Vexin normando (Gisors) va en capas propias. Escala comarcal aproximada; se preservan los títulos y las fechas de gobierno de la ficha."
     },
     {
       "name": "Anjou · 1109–1153 · atlas medieval 73",
@@ -6215,7 +6222,8 @@
       ],
       "sourceKeys": [
         "france",
-        "angevin"
+        "angevin",
+        "brittany1196"
       ],
       "precision": "documented_regional_approximation",
       "limitedCore": true,
@@ -6427,6 +6435,161 @@
       "precision": "regional_approximation",
       "limitedCore": false,
       "note": "Jurisdicción local del ámbito aquitano angevino, con señor propio. El mapa usa celdas regionales, no límites catastrales. La trama y las fechas de la relación ducal se consultan separadamente; no se identifica el feudo con un dominio directo del rey inglés."
+    },
+    {
+      "name": "Vexin normando · 1144–1159 · 8.5.2",
+      "identity": "Francia",
+      "from": 1144,
+      "through": 1159,
+      "ids": [
+        "Gisors"
+      ],
+      "governmentTerritories": [
+        "Francia"
+      ],
+      "sourceKeys": [
+        "vexin1160",
+        "france"
+      ],
+      "precision": "documented_regional_approximation",
+      "limitedCore": true,
+      "note": "Vexin normando cedido a Luis VII en 1144 por Godofredo de Anjou a cambio de su reconocimiento como duque de Normandía; vuelve a Enrique II en 1160 como dote de Margarita de Francia. Escala comarcal aproximada."
+    },
+    {
+      "name": "Vexin normando · 1160–1192 · 8.5.2",
+      "identity": "Normandía",
+      "from": 1160,
+      "through": 1192,
+      "ids": [
+        "Gisors"
+      ],
+      "governmentTerritories": [
+        "Normandía",
+        "Inglaterra"
+      ],
+      "sourceKeys": [
+        "vexin1160",
+        "angevin"
+      ],
+      "precision": "documented_regional_approximation",
+      "limitedCore": true,
+      "note": "Gisors y el Vexin normando, en manos de Enrique II desde el matrimonio de su hijo con Margarita de Francia (noviembre de 1160). Escala comarcal aproximada."
+    },
+    {
+      "name": "Vexin normando · 1193–1199 · 8.5.2",
+      "identity": "Francia",
+      "from": 1193,
+      "through": 1199,
+      "ids": [
+        "Gisors"
+      ],
+      "governmentTerritories": [
+        "Francia"
+      ],
+      "sourceKeys": [
+        "gisors1193",
+        "gaillon1196"
+      ],
+      "precision": "documented_regional_approximation",
+      "limitedCore": true,
+      "note": "Gisors se rinde a Felipe Augusto en 1193, durante el cautiverio de Ricardo; la paz de Gaillon-Louviers (enero de 1196) le reconoce el Vexin normando. Escala comarcal aproximada."
+    },
+    {
+      "name": "Châteauroux · tutela de Enrique II · 1177–1187 · 8.5.2",
+      "identity": "Inglaterra",
+      "from": 1177,
+      "through": 1187,
+      "ids": [
+        "Chateauroux"
+      ],
+      "governmentTerritories": [
+        "Inglaterra"
+      ],
+      "sourceKeys": [
+        "chateauroux1177",
+        "angevin"
+      ],
+      "precision": "documented_regional_approximation",
+      "limitedCore": true,
+      "note": "Enrique II toma la tutela de Denise, heredera de Déols, y con ella el señorío de Châteauroux. Escala comarcal aproximada."
+    },
+    {
+      "name": "Châteauroux · 1188 · 8.5.2",
+      "identity": "Francia",
+      "from": 1188,
+      "through": 1188,
+      "ids": [
+        "Chateauroux"
+      ],
+      "governmentTerritories": [
+        "Francia"
+      ],
+      "sourceKeys": [
+        "issoudun1187"
+      ],
+      "precision": "documented_regional_approximation",
+      "limitedCore": true,
+      "note": "Felipe Augusto toma Châteauroux en 1188. Escala comarcal aproximada."
+    },
+    {
+      "name": "Bajo Berry aquitano · Châteauroux · 1189–1199 · 8.5.2",
+      "identity": "Aquitania",
+      "from": 1189,
+      "through": 1199,
+      "ids": [
+        "Chateauroux"
+      ],
+      "governmentTerritories": [
+        "Aquitania",
+        "Inglaterra"
+      ],
+      "sourceKeys": [
+        "chauvigny1189",
+        "gaillon1196",
+        "legoulet1200"
+      ],
+      "precision": "documented_regional_approximation",
+      "limitedCore": true,
+      "note": "Ricardo I concede Châteauroux a André de Chauvigny con la mano de Denise de Déols (1189); la baronía sigue en la órbita aquitana hasta la paz de Le Goulet (1200), cuando Juan renuncia a la soberanía sobre el Berry. Escala comarcal aproximada."
+    },
+    {
+      "name": "Issoudun · 1187–1194 · 8.5.2",
+      "identity": "Francia",
+      "from": 1187,
+      "through": 1194,
+      "ids": [
+        "Issoudun"
+      ],
+      "governmentTerritories": [
+        "Francia"
+      ],
+      "sourceKeys": [
+        "issoudun1187"
+      ],
+      "precision": "documented_regional_approximation",
+      "limitedCore": true,
+      "note": "Felipe Augusto toma Issoudun y Graçay en 1187; Enrique II confirma la cesión en Azay-le-Rideau (1189). Escala comarcal aproximada."
+    },
+    {
+      "name": "Bajo Berry aquitano · Issoudun · 1195–1199 · 8.5.2",
+      "identity": "Aquitania",
+      "from": 1195,
+      "through": 1199,
+      "ids": [
+        "Issoudun"
+      ],
+      "governmentTerritories": [
+        "Aquitania",
+        "Inglaterra"
+      ],
+      "sourceKeys": [
+        "issoudun1195",
+        "gaillon1196",
+        "legoulet1200"
+      ],
+      "precision": "documented_regional_approximation",
+      "limitedCore": true,
+      "note": "Issoudun, en manos de los partidarios de Ricardo en 1195; la paz de Gaillon-Louviers (enero de 1196) le devuelve Issoudun y Graçay, que Juan cede a Felipe en Le Goulet (1200). Escala comarcal aproximada."
     }
   ],
   "sources": {
@@ -6514,6 +6677,61 @@
       "title": "Wikipedia · Geoffrey, Count of Nantes",
       "url": "https://en.wikipedia.org/wiki/Geoffrey,_Count_of_Nantes",
       "locator": "Godofredo, hermano de Enrique II, conde de Nantes desde 1156, muere en julio de 1158; Conan IV ocupa la ciudad y la cede a Enrique II ese mismo año."
+    },
+    "vexin1160": {
+      "title": "Wikipedia · Henry II of England",
+      "url": "https://en.wikipedia.org/wiki/Henry_II_of_England",
+      "locator": "Godofredo de Anjou cede el Vexin normando a Luis VII en 1144 por su reconocimiento como duque; dote de Margarita (tratado de 1158) y matrimonio de noviembre de 1160, tras el cual Enrique II se apodera del Vexin."
+    },
+    "gisors1193": {
+      "title": "Wikipedia · Château de Gisors",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Gisors",
+      "locator": "En 1193, con Ricardo I cautivo en Alemania, Gilbert de Vascœuil entrega el castillo de Gisors a Felipe II."
+    },
+    "gaillon1196": {
+      "title": "Archives nationales · AE/III/1, charte du 15 janvier 1196 (paix de Gaillon-Louviers)",
+      "url": "https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_055193",
+      "locator": "Ricardo cede a Felipe Augusto Gisors, Neaufles y el Vexin normando, Vernon, Gaillon y Pacy; Felipe devuelve Issoudun, Graçay y sus feudos, La Châtre, Saint-Chartier y Châtillon-sur-Cher. Confirma lo pactado entre Issoudun y Chârost en diciembre de 1195. Edición crítica: «Le Traité de Gaillon (1196)», Theatrum Belli, 2013."
+    },
+    "issoudun1187": {
+      "title": "Wikipedia · Philip II of France",
+      "url": "https://en.wikipedia.org/wiki/Philip_II_of_France",
+      "locator": "Tregua de junio de 1187 que deja Issoudun en manos de Felipe; toma de Châteauroux en 1188; tratado de Azay-le-Rideau (4 de julio de 1189), que confirma la cesión de Issoudun y Graçay; campaña de Berry de 1195."
+    },
+    "issoudun1195": {
+      "title": "Wikipedia · Issoudun",
+      "url": "https://en.wikipedia.org/wiki/Issoudun",
+      "locator": "En 1195 los partidarios de Ricardo I defienden la ciudad frente a Felipe II; acuerdo de Issoudun entre los dos reyes en diciembre de 1195; desde Le Goulet (1200), los señores de Issoudun vuelven a la soberanía de la Corona francesa."
+    },
+    "chateauroux1177": {
+      "title": "Wikipedia · Déols",
+      "url": "https://en.wikipedia.org/wiki/D%C3%A9ols",
+      "locator": "Muerte de Raúl de Déols (1176/1177), que deja una heredera de tres años, Denise; Enrique II toma su tutela y con ella el señorío de Châteauroux."
+    },
+    "chauvigny1189": {
+      "title": "Wikipedia · André de Chauvigny",
+      "url": "https://en.wikipedia.org/wiki/Andr%C3%A9_de_Chauvigny",
+      "locator": "Tras la muerte de Enrique II (1189), Ricardo I casa a Denise de Déols con su caballero André de Chauvigny, que recibe la baronía de Châteauroux (Châteauroux, Déols, Le Châtelet, La Châtre, Saint-Chartier)."
+    },
+    "channel933": {
+      "title": "Wikipedia · Channel Islands",
+      "url": "https://en.wikipedia.org/wiki/Channel_Islands",
+      "locator": "Las islas se unen al ducado de Normandía en 933, con Guillermo Larga Espada; siguen con la Corona inglesa tras la pérdida del ducado continental en 1204."
+    },
+    "brittany1196": {
+      "title": "Wikipedia · Constance, Duchess of Brittany",
+      "url": "https://en.wikipedia.org/wiki/Constance,_Duchess_of_Brittany",
+      "locator": "1196: Constanza asocia a Arturo al gobierno; Ricardo la hace prender y Bretaña se subleva; Arturo pasa a la corte de Felipe II. Liberación en 1198 y cogobierno con Arturo inclinado a la alianza francesa; en 1199 Arturo se declara vasallo directo de Felipe."
+    },
+    "legoulet1200": {
+      "title": "Encyclopedia.com (Oxford Companion to British History) · Le Goulet, peace of",
+      "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/le-goulet-peace",
+      "locator": "Paz de mayo de 1200: Juan cede a Felipe Augusto el condado de Évreux, el Vexin normando y tierras del Berry (Issoudun, Graçay)."
+    },
+    "jersey": {
+      "title": "Jersey Heritage · Royal Charters",
+      "url": "https://www.jerseyheritage.org/research-and-collections/object-in-focus/royal-charters/",
+      "locator": "Carta de Eduardo IV de 1469, después de la ocupación francesa de Jersey en 1461–1468; otros subpaths de las islas del Canal no se convierten en posesiones francesas."
     }
   },
   "limitations": [
@@ -6522,6 +6740,7 @@
     "Alemania es una dignidad regia e imperial, no un territorio de dominio directo: no se pinta el Imperio entero como patrimonio del titular.",
     "El recorte del mapa no muestra toda Georgia ni los dominios ayubíes fuera de su marco. La alta realeza irlandesa tampoco se convierte en una posesión insular uniforme.",
     "Revisión angevina: se recuperan las jurisdicciones interiores de Aquitania y Gascuña como ámbitos locales. La superioridad ducal lleva trama feudal y cortes conservadores en 1189/1199/1202/1204; no se colorean todas las pretensiones ni se prolongan automáticamente hasta 1259. Auvernia conserva sus jurisdicciones eclesiásticas y su transferencia jurídica de 1189.",
-    "Revisión de 2026-12-12: Señorío de Irlanda desde 1172 (Dublín, Waterford, Wexford, Meath; Leinster desde 1177) y condado de Nantes en manos de Enrique II desde 1158."
+    "Revisión de 2026-12-12: Señorío de Irlanda desde 1172 (Dublín, Waterford, Wexford, Meath; Leinster desde 1177) y condado de Nantes en manos de Enrique II desde 1158.",
+    "Revisión 8.5.2: Vexin normando francés en 1144–1159 y desde 1193; Châteauroux (1177) e Issoudun (1187) con fechas documentadas; islas del Canal con Normandía. Bretaña sigue fuera del vasallaje angevino en 1196–1199: Constanza, presa de Ricardo, y Arturo, en la corte de Felipe II, se apoyan en Francia (fuente: brittany1196). Issoudun antes de 1187 y Châteauroux antes de 1177 quedan sin colorear."
   ]
 }
