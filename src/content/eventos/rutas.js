@@ -4,6 +4,7 @@
 // names its date in the model (src/data/datedEvents*.json) and, when the Atlas chronology has it, the id of
 // that event (src/data/historias.js), as the dated record gives it in eventoBaseId: generate-eventos checks both.
 import {EVENT_ROUTES_831} from './rutas831.js';
+import {EVENT_ROUTES_841} from './rutas841.js';
 export const EVENT_ROUTES = Object.freeze([
   {id: 'navas-de-tolosa-1212', fecha: 'key643-las-navas-1212', es: 'batalla-de-las-navas-de-tolosa', en: 'battle-of-las-navas-de-tolosa'},
   {id: 'bouvines-1214', fecha: 'key643-bouvines-1214', es: 'batalla-de-bouvines', en: 'battle-of-bouvines'},
@@ -20,6 +21,7 @@ export const EVENT_ROUTES = Object.freeze([
   {id: 'austerlitz-1805', fecha: 'key706-austerlitz-1805', es: 'batalla-de-austerlitz', en: 'battle-of-austerlitz'},
   {id: 'waterloo-1815', fecha: 'key706-waterloo-1815', es: 'batalla-de-waterloo', en: 'battle-of-waterloo'},
   ...EVENT_ROUTES_831,
+  ...EVENT_ROUTES_841,
 ]);
 
 export const EVENT_BASE = Object.freeze({es: '/es/evento', en: '/en/event'});

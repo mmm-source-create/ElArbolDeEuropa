@@ -34,9 +34,9 @@ buscadores e IA. Tampoco se tocan Oldemburgo ni Luxemburgo.
 | 8.3.2 | Fronteras de Inglaterra y Francia, 1154–1453 (fuera del plan original). | Hecha (PR #240) |
 | 8.3.3 | Mapa del Sacro Imperio (fuera del plan original). | Hecha (PR #241) |
 | 8.3.4 | **SEO · Arreglos del Site Scan de Bing** (ver «Plan SEO/GEO»). | Hecha (PR #242) |
-| 8.3.5 | **SEO · Indexación y coherencia** (ver «Plan SEO/GEO»). | En revisión |
-| 8.4.0 | **Enlaces en los textos de casas y territorios** y marcado `Event` en las páginas de acontecimientos. | En revisión |
-| 8.4.1 | **Tercer lote**, hasta 50 acontecimientos (16 nuevos con fecha ya en el modelo). | Pendiente |
+| 8.3.5 | **SEO · Indexación y coherencia** (ver «Plan SEO/GEO»). | Hecha (PR #243) |
+| 8.4.0 | **Enlaces en los textos de casas y territorios** y marcado `Event` en las páginas de acontecimientos. | Hecha (PR #244) |
+| 8.4.1 | **Tercer lote**, hasta 50 acontecimientos (16 nuevos con fecha ya en el modelo). | En revisión |
 | 8.4.2 | **SEO · Portada y resultados de búsqueda.** | Pendiente |
 | 8.5.0 | **Europa por años:** ocho páginas por idioma. | Pendiente |
 | 8.5.1 | **GEO · Datos verificables y citables.** | Pendiente |
@@ -114,8 +114,10 @@ de Worms, las dos fechas discutidas de Muret y la equivalencia juliana/gregorian
 los acuerdos de abril de los tratados españoles de julio. Todas las imágenes incluyen autor o atribución,
 fecha de la obra, procedencia, licencia y contexto de la representación.
 
-Para el siguiente lote (8.4.1) quedan Lützen (1632), Rossbach, Valmy, Marengo, Jena, Wagram y Leipzig, entre otros. La Paz de
-Westfalia y la toma de Granada necesitan antes su fecha con fuente en el modelo.
+La 8.4.1 añade dieciséis más (Aljubarrota, Castillon, la toma de Granada, Ceriñola, Marignano, Gravelinas, Breitenfeld,
+Lützen, Narva, Almansa, Rossbach, Valmy, Marengo, Jena y Auerstedt, Wagram y Leipzig) hasta llegar a 50. La toma de Granada
+usa la fecha de PARES ya registrada (entrega de la Alhambra, 2 de enero de 1492). La Paz de Westfalia sigue pendiente de una
+fecha con fuente en el modelo.
 
 ## Medida
 

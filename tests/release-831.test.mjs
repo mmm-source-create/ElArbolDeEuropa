@@ -18,9 +18,11 @@ const page = (id, locale) => json(`../public/catalogos/${eventCatalogSlug(eventR
 
 test('8.3.1: twenty additions make 34 bilingual, illustrated events with sources by section', () => {
   assert.equal(EVENTOS_831.length,20);
-  assert.equal(EVENTOS.length,34);
+  // Since 8.4.1 later batches follow (release-841): this check covers the first 34.
+  const first = EVENTOS.slice(0,34);
+  assert(EVENTOS.length >= 34);
   assert.equal(Object.keys(EVENT_ARTWORKS_831).length,34);
-  for (const event of EVENTOS) for (const locale of ['es','en']) {
+  for (const event of first) for (const locale of ['es','en']) {
     const data = page(event.id,locale);
     assert.equal(data.secciones.length,event[locale].secciones.length);
     assert(data.secciones.every(section => section.texto.length > 80 && section.fuentes.length && section.fuentes.every(n => data.fuentes[n]?.localizador)));

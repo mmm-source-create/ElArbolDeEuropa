@@ -4,6 +4,8 @@
 // Dates, calendars and the dating source come from the historical-dates model, never from the event file.
 import fs from 'node:fs/promises';
 import {EVENT_ARTWORKS_831} from '../../src/content/eventos/artworks831.js';
+import {EVENT_ARTWORKS_841} from '../../src/content/eventos/artworks841.js';
+const EVENT_ARTWORKS = {...EVENT_ARTWORKS_831, ...EVENT_ARTWORKS_841};
 import {EVENTOS} from '../../src/content/eventos/index.js';
 import {EVENT_ROUTES, EVENT_BASE, eventRouteById, eventPath, eventCatalogSlug, EVENT_INDEX, EVENT_INDEX_SLUG} from '../../src/content/eventos/rutas.js';
 import {HISTORICAL_EVENTS} from '../../src/data/historicalEvents.js';
@@ -110,7 +112,7 @@ for (const [i, {event, record, anio}] of dated.entries()) {
       id: event.id, slug: eventCatalogSlug(route, locale), path: eventPath(route, locale), alterna: eventPath(route, en ? 'es' : 'en'),
       nombre: text.nombre, tipo: event.tipo, anio, lugar: text.lugar, resumen: text.resumen,
       fecha: {...record.inicio, ...(record.fin ? {fin: record.fin.valor} : {})},
-      imagen: EVENT_ARTWORKS_831[event.id] ? {...EVENT_ARTWORKS_831[event.id], ...EVENT_ARTWORKS_831[event.id][locale], es: undefined, en: undefined} : null,
+      imagen: EVENT_ARTWORKS[event.id] ? {...EVENT_ARTWORKS[event.id], ...EVENT_ARTWORKS[event.id][locale], es: undefined, en: undefined} : null,
       fechaFuente: source ? {titulo: source.title, url: source.url, localizador: en ? source.locatorEn || source.locator : source.locator} : null,
       secciones: text.secciones.map(part => ({titulo: part.titulo, texto: part.texto, fuentes: part.fuentes || []})),
       fuentes: event.fuentes.map(f => ({titulo: f.titulo, url: f.url, localizador: en ? f.localizadorEn || f.localizador : f.localizador})),

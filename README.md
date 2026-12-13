@@ -1,6 +1,6 @@
 # El Árbol de Europa
 
-**8.4.0 · Enlaces en casas y territorios / Links in houses and territories.** Los textos de las casas (resumen, origen, trayectoria, legado) y de los territorios (resumen y evolución política) enlazan la primera mención de cada persona y acontecimiento, en español y en inglés; las páginas de acontecimientos llevan marcado `Event`. Véase el [informe](docs/releases/8.4.0.md). / House and territory texts link their first mentions; event pages carry Event markup.
+**8.4.1 · Cincuenta acontecimientos / Fifty events.** Dieciséis páginas nuevas, de Aljubarrota a Leipzig, completan el catálogo de 50 acontecimientos ilustrados y con fuentes por apartado, en español y en inglés. Véase el [informe](docs/releases/8.4.1.md). / Sixteen new pages complete a catalogue of 50 illustrated, sourced events in Spanish and English.
 
 **8.3.5 · Indexación coherente / Indexing consistency.** 414 fichas territoriales sin contenido propio (como el Electorado de Colonia) pasan a `noindex,follow` y salen de los sitemaps, en español y en inglés; los enlaces «Abrir en el Atlas» usan la dirección de la ficha en lugar de la portada con parámetros. Véase el [informe](docs/releases/8.3.5.md). / Empty territory pages are noindex and out of the sitemaps; Atlas links use the entity address.
 
