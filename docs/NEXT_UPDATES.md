@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[8.6.0](releases/8.6.0.md): muchos más enlaces en los textos. Un paso nuevo del generador enlaza casas y territorios en biografías, capítulos, acontecimientos, años y fichas de casas y territorios, y personas en los capítulos de historias; cada enlace se coloca en la mención que lo justifica. Siguiente: medir a los 28 y 56 días según el plan. / Houses, territories and people linked inside the texts.
+
 [8.5.2](releases/8.5.2.md) busca fuentes para lo que la 8.3.2 dejó pendiente: Vexin normando (francés en 1144–1159 y desde 1193), Châteauroux e Issoudun (1177–1199), islas del Canal antes de 1200 y la Bretaña de Arturo (sin cambio, ya con fuente). / Sources for the open England–France questions.
 
 [8.5.1](releases/8.5.1.md) cierra el plan SEO/GEO de la V8: 1.535 personas (en las dos ediciones) enlazan con Wikidata, GND y VIAF, y con la BnF y el DB~e cuando existen; cada identificador sale de una ficha de autoridad que ya citaban sus fuentes y se acepta solo si nacimiento y muerte coinciden. Nacimiento y muerte muestran su fuente y pasaje, y la ficha, quién revisó sus datos y cuándo; el marcado (`sameAs`, `dateModified`, `publisher`) repite lo visible. Siguiente: medir a los 28 y 56 días según el plan. / Verified authority identifiers in `sameAs`, visible sources and passages for key dates, review date and author. Next: measurement at 28 and 56 days.

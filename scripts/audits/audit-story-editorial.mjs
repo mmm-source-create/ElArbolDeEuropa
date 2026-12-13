@@ -29,7 +29,8 @@ if(process.argv.includes('--built')){
     try{
      const html=await fs.readFile(path.join('dist',page,'index.html'),'utf8');builtPages++;
      if(!html.includes(renderToStaticMarkup(React.createElement('h1',null,title))))errors.push({id:story.id,locale,chapter,code:'built-title-mismatch'});
-     if(chapter){const text=locale==='es'?story.pasos[chapter-1].texto:translation.chapters[chapter-1][1];if(!html.includes(renderToStaticMarkup(React.createElement('p',{className:'story-text'},text))))errors.push({id:story.id,locale,chapter,code:'built-text-mismatch'});}
+     // 8.6.0: chapters carry in-text links; the text is compared without them.
+     if(chapter){const text=locale==='es'?story.pasos[chapter-1].texto:translation.chapters[chapter-1][1];if(!html.replace(/<a [^>]*class="public-bio-link"[^>]*>|<\/a>/g,'').includes(renderToStaticMarkup(React.createElement('p',{className:'story-text'},text))))errors.push({id:story.id,locale,chapter,code:'built-text-mismatch'});}
     }catch(error){errors.push({id:story.id,locale,chapter,code:'missing-built-page',message:error.message});}
    }
   }
