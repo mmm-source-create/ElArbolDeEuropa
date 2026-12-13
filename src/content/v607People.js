@@ -101,7 +101,7 @@ export const V607_PERSON_CONTENT=Object.fromEntries(Object.entries(records).map(
 // a record left without references falls back on the person’s authority record.
 const EXTRA_REFERENCES={HELENAAUST:[{titulo:'Deutsche Nationalbibliothek · Ficha de autoridad GND · Helene, Österreich, Erzherzogin',url:'https://d-nb.info/gnd/129416339'}]};
 export const V607_REFERENCES=Object.fromEntries(Object.entries(records).map(([id,r])=>{const refs=reliableReferences(r.refs,EXTRA_REFERENCES[id]);return [id,refs.length>1?refs:reliableReferences(refs,authorityReferences(id))];}));
-export const V607_PROFILES=Object.fromEntries(Object.entries(records).map(([id,r])=>[id,{name:r.name,role:r.role,summary:r.summary,nickname:r.nickname||'',aliases:r.aliases,sections:r.parts.map(([,title,,text])=>[title,text])}]));
+export const V607_PROFILES=Object.fromEntries(Object.entries(records).map(([id,r])=>[id,{name:r.name,role:r.role,summary:r.summary,nickname:r.nickname||'',aliases:r.aliases,...(r.slugName?{slugName:r.slugName}:{}),sections:r.parts.map(([,title,,text])=>[title,text])}]));
 V607_PROFILES.EDUVIGESTESCHEN.governmentNotes={
  'Nació entre 1469 y 1472; el año exacto no consta.':'She was born between 1469 and 1472; the exact year is not recorded.',
  'Las fuentes polacas e inglesas fechan la muerte el 16 de abril de 1521; la biografía española indica el 6 de abril.':'Polish and English sources date her death to 16 April 1521; the Spanish biography gives 6 April.',
