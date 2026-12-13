@@ -1,5 +1,7 @@
 # El Árbol de Europa
 
+**8.6.0 · Muchos más enlaces en los textos / Many more in-text links.** Biografías, capítulos de historias, acontecimientos, años, casas y territorios enlazan las casas y los territorios que nombran, y los capítulos, a sus personas: unos 16.900 enlaces nuevos con reglas automáticas que dejan sin enlace lo dudoso. Véase el [informe](docs/releases/8.6.0.md). / Houses, territories and people linked inside the texts.
+
 **8.5.1 · Datos verificables y citables / Verifiable, citable data.** 1.535 personas enlazan con sus registros de autoridad (Wikidata, GND, VIAF, BnF, DB~e), comprobados con sus fuentes y fechas; nacimiento y muerte muestran su fuente y pasaje, y cada ficha, quién revisó sus datos y cuándo. Véase el [informe](docs/releases/8.5.1.md). / Verified authority records, visible sources for key dates, review date and author.
 
 **8.5.0 · Europa por años / Europe year by year.** Ocho páginas por idioma, de 1250 a 1789, con el mapa político de cada año, quién gobernaba, cifras calculadas para ese año y lo que estaba ocurriendo, con sus fuentes. Véase el [informe](docs/releases/8.5.0.md). / Eight bilingual year pages with map, rulers, figures and sourced context.
