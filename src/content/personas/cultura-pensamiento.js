@@ -12,9 +12,6 @@ export const CULTURA_PENSAMIENTO = Object.freeze({
   "TOMASMORO": {
     "resumen": "Humanista, autor de Utopía y canciller de Enrique VIII. Su negativa a aceptar la supremacía religiosa del rey condujo a su ejecución y posterior canonización."
   },
-  "CERVANTES": {
-    "resumen": "Soldado y escritor español, participante en la batalla de Lepanto y autor de Don Quijote de la Mancha. Su vida enlaza la experiencia militar mediterránea con uno de los grandes hitos de la literatura europea."
-  },
   "COSIMOILVECCHIO": {
     "resumen": "Banquero y dirigente político que estableció la supremacía de los Médici en la Florencia del siglo XV. Su patronazgo sentó las bases culturales y financieras del poder familiar."
   }
