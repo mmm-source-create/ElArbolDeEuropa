@@ -73,7 +73,7 @@ test('8.0.0: Frederick II links the popes of his life in both languages, as the 
   assert.equal(linkedEn['Honorius III'], '/en/person/honorius-iii');
   assert.equal(linkedEn['Gregory IX'], '/en/person/gregory-ix');
   assert.equal(linkedEn['Innocent IV'], '/en/person/innocent-iv');
-  for (const link of en.enlacesBio) assert.match(link.p, /^\/en\/person\//);
+  for (const link of en.enlacesBio) assert.match(link.p, /^\/en\/(person|event|territory|dynasty)\//); // 8.6.0: also houses and territories
   // Every linked form occurs in the biography it links from.
   const text = es.biografiaExtensa.map(p => p.texto).join(' ');
   for (const link of es.enlacesBio) assert(text.includes(link.t), link.t);

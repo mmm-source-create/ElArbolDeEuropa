@@ -116,25 +116,54 @@ export function biographyLinks(subject, texts, index, related = []) {
   return links;
 }
 
+// The pattern that finds the texts of a list of links, longest first, so that a longer link («Juan de Austria»)
+// always takes its words before a shorter one inside it («Austria»).
+export function linkTextPattern(links) {
+  const forms = [...new Set((links || []).map(link => link.t))];
+  return forms.length ? new RegExp(`(?<![${LETTER}])(?:${forms.map(form => form.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).sort((a, b) => b.length - a.length).join('|')})(?![${LETTER}])`, 'gu') : null;
+}
+const counters = new WeakMap();
+
 // Splits a paragraph into strings and {t, p} links, linking each form once; `done` carries the forms already
-// linked in earlier paragraphs of the same biography.
+// linked in earlier paragraphs of the same text. A link is placed on the first match of its text in reading
+// order or, since 8.6.0, on match number `n` (counted from 0 across all the paragraphs) when the generator
+// found the first ones unfit («Austria» inside an unlinked «Margarita de Austria»). Every link text stays in
+// the pattern after it is placed, so the matches are counted the same way in every paragraph.
 export function splitLinkedText(text, links, done = new Set()) {
   if (typeof text !== 'string' || !links?.length) return [text];
-  const pending = links.filter(link => !done.has(link.t));
-  if (!pending.length) return [text];
-  const pattern = new RegExp(`(?<![${LETTER}])(?:${pending.map(link => link.t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).sort((a, b) => b.length - a.length).join('|')})(?![${LETTER}])`, 'gu');
+  if (links.every(link => done.has(link.t))) return [text];
+  if (!counters.has(done)) counters.set(done, new Map());
+  const counts = counters.get(done);
   const parts = [];
   let last = 0;
-  for (const match of text.matchAll(pattern)) {
-    if (done.has(match[0])) continue;
-    const link = pending.find(item => item.t === match[0]);
-    done.add(match[0]);
+  for (const match of text.matchAll(linkTextPattern(links))) {
+    const form = match[0], seen = counts.get(form) || 0;
+    counts.set(form, seen + 1);
+    if (done.has(form)) continue;
+    const link = links.find(item => item.t === form);
+    if ((link.n || 0) !== seen) continue;
+    done.add(form);
     if (match.index > last) parts.push(text.slice(last, match.index));
-    parts.push({t: match[0], p: link.p});
-    last = match.index + match[0].length;
+    parts.push({t: form, p: link.p});
+    last = match.index + form.length;
   }
   if (last < text.length) parts.push(text.slice(last));
   return parts;
+}
+
+// Where the links of a text land: for each link text, the places of its matches in reading order
+// ({para, at}), as splitLinkedText counts them. Used by the generators to set `n`.
+export function linkTextMatches(texts, links) {
+  const pattern = linkTextPattern(links), out = new Map();
+  if (!pattern) return out;
+  texts.forEach((text, para) => {
+    if (typeof text !== 'string') return;
+    for (const match of text.matchAll(pattern)) {
+      if (!out.has(match[0])) out.set(match[0], []);
+      out.get(match[0]).push({para, at: match.index});
+    }
+  });
+  return out;
 }
 
 // The relatives that settle a shared name: parents, grandparents, siblings, partners and their parents,

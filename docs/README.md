@@ -41,6 +41,7 @@ compilar, empieza por el [README del proyecto](../README.md).
 - [7.7.0: la casa real danesa y sus reinas](releases/7.7.0.md).
 - [7.8.0: los Piast de Gran Polonia, Mazovia y Cuyavia](releases/7.8.0.md).
 - [Plan de la V8: enlaces dentro de los textos y páginas de acontecimientos](v8/plan-v8.md).
+- [8.6.0: muchos más enlaces en los textos](releases/8.6.0.md).
 - [8.5.1: identificadores de autoridad, pasajes y revisión en las fichas](releases/8.5.1.md).
 - [8.5.0: Europa por años, 1250–1789](releases/8.5.0.md).
 - [8.4.2: portada sin copias en el HTML y 32 títulos revisados](releases/8.4.2.md).
