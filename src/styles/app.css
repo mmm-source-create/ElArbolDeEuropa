@@ -2108,7 +2108,7 @@ html, body {
 
 .project-modal a {
   color: var(--eade-wine);
-  text-decoration-color: rgba(122, 46, 46, 0.35);
+  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
   text-underline-offset: 2px;
 }
 
