@@ -32660,6 +32660,6 @@
     ],
     "tree": "cb2086aed8629c40207562692f72ca60753ef67645d01526806470d83cda01e0"
   },
-  "reason": "8.3.4: títulos de 70 caracteres como máximo, texto alternativo en retratos y logotipo, privacidad estática",
+  "reason": "8.3.5: fichas territoriales vacías con noindex y enlaces al Atlas por la dirección de la ficha",
   "schema": 1
 }

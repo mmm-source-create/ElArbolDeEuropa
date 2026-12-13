@@ -33,8 +33,8 @@ buscadores e IA. Tampoco se tocan Oldemburgo ni Luxemburgo.
 | 8.3.1 | **Imágenes y segundo lote.** Cuadros, miniaturas y grabados de dominio público o con licencia libre (Wikimedia Commons) con autor, fecha y licencia; 34 acontecimientos (20 nuevos y los 14 anteriores ilustrados), 68 páginas ES/EN. | Hecha (PR #239) |
 | 8.3.2 | Fronteras de Inglaterra y Francia, 1154–1453 (fuera del plan original). | Hecha (PR #240) |
 | 8.3.3 | Mapa del Sacro Imperio (fuera del plan original). | Hecha (PR #241) |
-| 8.3.4 | **SEO · Arreglos del Site Scan de Bing** (ver «Plan SEO/GEO»). | En revisión |
-| 8.3.5 | **SEO · Indexación y coherencia** (ver «Plan SEO/GEO»). | Pendiente |
+| 8.3.4 | **SEO · Arreglos del Site Scan de Bing** (ver «Plan SEO/GEO»). | Hecha (PR #242) |
+| 8.3.5 | **SEO · Indexación y coherencia** (ver «Plan SEO/GEO»). | En revisión |
 | 8.4.0 | **Enlaces en los textos de casas y territorios** y tercer lote, hasta unos 50 acontecimientos, con marcado `Event`. | Pendiente |
 | 8.4.1 | **SEO · Portada y resultados de búsqueda.** | Pendiente |
 | 8.5.0 | **Europa por años:** ocho páginas por idioma. | Pendiente |

@@ -15,6 +15,7 @@ import {STATIC_FOLDERS, staticRoute} from '../../src/features/public/staticData.
 import {lifeDates} from '../../src/features/public/seoText.js';
 import {isNamedDynasty} from '../../src/data/dynastyNames.js';
 import {INFO_META} from '../../src/features/public/infoPages.js';
+import {isThinTerritory} from '../../src/features/public/thinPages.js';
 
 const ROOT = process.cwd();
 const SITE_URL = resolveSiteUrl(loadEnv('production', ROOT, 'VITE_').VITE_SITE_URL);
@@ -77,7 +78,17 @@ const entry = url => { const pathname = new URL(url.replace(/&amp;/g, '&')).path
 const urlset = list => ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">', ...list.map(entry), '</urlset>', ''].join('\n');
 await fs.writeFile(path.join(PUBLIC, 'sitemap-full.xml'), urlset(urls));
 await fs.mkdir(path.join(PUBLIC, 'sitemaps'), {recursive: true});
-const remaining = new Set(urls), index = [];
+// 8.3.5: territory pages with no content of their own are noindex (ssg-entry.jsx)
+// and stay out of the sitemaps sent to search engines; sitemap-full.xml keeps
+// them, because the static build reads its pages from it.
+const thin = new Set();
+for (const url of urls) {
+  const pathname = new URL(url.replace(/&amp;/g, '&')).pathname, route = staticRoute(pathname);
+  const territory = route?.kind === 'territorio' || (route?.kind === 'english' && pathname.startsWith('/en/territory/'));
+  if (!territory) continue;
+  try { if (isThinTerritory(JSON.parse(await fs.readFile(path.join(PUBLIC, STATIC_FOLDERS[route.kind], `${route.slug}.json`), 'utf8')))) thin.add(url); } catch { /* without data, it stays */ }
+}
+const remaining = new Set(urls.filter(url => !thin.has(url))), index = [];
 for (const [name, test] of GROUPS) {
   const list = [...remaining].filter(url => test(new URL(url.replace(/&amp;/g, '&')).pathname));
   list.forEach(url => remaining.delete(url));
@@ -87,4 +98,4 @@ for (const [name, test] of GROUPS) {
   index.push(`  <sitemap><loc>${SITE_URL}/sitemaps/${name}.xml</loc><lastmod>${newest}</lastmod></sitemap>`);
 }
 await fs.writeFile(path.join(PUBLIC, 'sitemap.xml'), ['<?xml version="1.0" encoding="UTF-8"?>', '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">', ...index, '</sitemapindex>', ''].join('\n'));
-console.log(`SEO: ${urls.length} URL en ${index.length} sitemaps · ${Object.values(lastmod).filter(([, d]) => d === today).length} con fecha ${today}`);
+console.log(`SEO: ${urls.length - thin.size} URL en ${index.length} sitemaps (${thin.size} territorios sin contenido fuera) · ${Object.values(lastmod).filter(([, d]) => d === today).length} con fecha ${today}`);
