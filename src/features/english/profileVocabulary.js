@@ -82,6 +82,7 @@ export const PROFILE_LABELS = {
  "Abadesa":"Abbess",
  "Princesa consorte":"Princess consort",
  "Príncipe de Pietraperzia":"Prince of Pietraperzia",
+ "Princesa de Pietraperzia":"Princess of Pietraperzia",
  "Señor / Obispo":"Lord / Bishop",
  "Conde / Ban":"Count / Ban",
  'Condesa consorte':'Countess consort',

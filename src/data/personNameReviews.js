@@ -659,6 +659,10 @@ export const PERSON_NAME_REVIEWS = [
     slug:TITLE_NAME_SLUGS_609[id].es,
     reason:'El nombre público no lleva el título; el título queda en los cargos y como variante buscable.'
   })),
+  // 8.5.2: sobrenombre de Cervantes pedido por Manuel; nombres de dos fichas de la 8.3.0 sin título ni aposición.
+  {id:'CERVANTES',before:{nombre:'Miguel de Cervantes Saavedra',sobrenombre:'',aliases:[]},after:{nombre:'Miguel de Cervantes Saavedra',sobrenombre:'el Manco de Lepanto',aliases:['Miguel de Cervantes','Cervantes','el Príncipe de los Ingenios']},slug:'miguel-de-cervantes-saavedra',reason:'Sobrenombre asentado en el campo propio (regla 5); el nombre no cambia.'},
+  {id:'JUANAAUSTRIANAP',before:{nombre:'Juana de Austria, princesa de Pietraperzia',sobrenombre:'',aliases:[]},after:{nombre:'Juana de Austria',sobrenombre:'',aliases:['Juana de Austria, princesa de Pietraperzia']},slug:'juana-de-austria-princesa-de-pietraperzia',reason:'El nombre público no lleva el título (6.0.9); el título va en el cargo. Se conserva la dirección publicada, que la distingue de su tía abuela la infanta Juana.'},
+  {id:'ANAMENDOZAJUAN',before:{nombre:'María de Mendoza, madre de Ana de Austria',sobrenombre:'',aliases:[]},after:{nombre:'María de Mendoza',sobrenombre:'',aliases:['María de Mendoza, madre de Ana de Austria']},slug:'maria-de-mendoza-madre-de-ana-de-austria',reason:'El nombre público no lleva aposiciones; se conserva la dirección publicada.'},
 ];
 // The latest decision for each person is the one in force.
 export const CURRENT_PERSON_NAME_REVIEWS = [...new Map(PERSON_NAME_REVIEWS.map(r=>[r.id,r])).values()];

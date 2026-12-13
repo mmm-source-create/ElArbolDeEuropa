@@ -1329,9 +1329,12 @@
     ]
   },
   "ANAMENDOZAJUAN": {
-    "name": "María de Mendoza, mother of Ana of Austria",
+    "name": "María de Mendoza",
     "role": "Court lady",
-    "aliases": [],
+    "aliases": [
+      "María de Mendoza, mother of Ana of Austria",
+      "Ana de Mendoza"
+    ],
     "resumen": "Dama vinculada al entorno de la infanta Juana y madre de Ana de Austria y Mendoza, hija de Juan de Austria. Las fuentes la nombran María o Ana de Mendoza.",
     "summary": "Lady associated with Infanta Joanna’s household and mother of Ana of Austria and Mendoza, John of Austria’s daughter. Sources name her as María or Ana de Mendoza.",
     "parts": [
@@ -1363,7 +1366,8 @@
         "titulo": "Carlos Robles do Campo · Descendencia de Don Juan de Austria · RAMHG (2004)",
         "url": "https://www.ramhg.es/wp-content/uploads/2024/10/040412_robles_do_campo_descendencia_juan_de_austria.pdf"
       }
-    ]
+    ],
+    "slugName": "María de Mendoza, mother of Ana of Austria"
   },
   "ANAAUSTRIAMADRIGAL": {
     "name": "Ana of Austria and Mendoza",
@@ -1436,9 +1440,13 @@
     ]
   },
   "JUANAAUSTRIANAP": {
-    "name": "Joanna of Austria, Princess of Pietraperzia",
-    "role": "Princess consort",
-    "aliases": [],
+    "name": "Joanna of Austria",
+    "role": "Princess of Pietraperzia",
+    "aliases": [
+      "Joanna of Austria, Princess of Pietraperzia",
+      "Giovanna d’Austria",
+      "Joanna of Austria Branciforte"
+    ],
     "resumen": "Hija de Juan de Austria y Diana de Falangola, esposa de Francisco Branciforte. Su vida y descendencia enlazaron la familia imperial con la aristocracia siciliana.",
     "summary": "Daughter of John of Austria and Diana Falangola and wife of Francesco Branciforte. Her life and descendants linked the imperial family to the Sicilian aristocracy.",
     "parts": [
@@ -1449,10 +1457,10 @@
         "Joanna was born at Naples, the daughter of John of Austria and Diana Falangola. Her father died while she was young. Her upbringing was associated with Margaret of Parma’s Italian circle and the Farnese family."
       ],
       [
-        "El matrimonio siciliano",
-        "The Sicilian marriage",
-        "Se casó en Palermo con Francisco Branciforte, príncipe de Pietraperzia y marqués de Militello. La unión la integró en una de las grandes familias de la nobleza siciliana. Tuvieron tres hijas, de las que Margarita llegó a adulta.",
-        "She married Francesco Branciforte, Prince of Pietraperzia and Marquis of Militello, at Palermo. The union brought her into one of the great Sicilian noble families. They had three daughters, of whom Margherita reached adulthood."
+        "El matrimonio siciliano y el título",
+        "The Sicilian marriage and the title",
+        "En 1603 se casó con Francisco Branciforte, primogénito de Fabrizio Branciforte, príncipe de Pietraperzia. Con motivo de la boda, Fabrizio cedió a su hijo el principado de Pietraperzia y el marquesado de Militello. Por eso Juana es conocida como princesa de Pietraperzia: el título le llegó por su marido, no por su sangre. La unión la integró en una de las grandes familias de la nobleza siciliana. Tuvieron tres hijas, de las que Margarita llegó a adulta.",
+        "In 1603 she married Francesco Branciforte, eldest son of Fabrizio Branciforte, Prince of Pietraperzia. On the occasion of the wedding Fabrizio ceded the principality of Pietraperzia and the marquisate of Militello to his son. That is why Joanna is known as Princess of Pietraperzia: the title came to her through her husband, not by birth. The union brought her into one of the great Sicilian noble families. They had three daughters, of whom Margherita reached adulthood."
       ],
       [
         "La sucesión de Branciforte",
@@ -1466,7 +1474,8 @@
         "titulo": "Carlos Robles do Campo · Descendencia de Don Juan de Austria · RAMHG (2004)",
         "url": "https://www.ramhg.es/wp-content/uploads/2024/10/040412_robles_do_campo_descendencia_juan_de_austria.pdf"
       }
-    ]
+    ],
+    "slugName": "Joanna of Austria, Princess of Pietraperzia"
   },
   "FRANCESCOBRANCIFORTE": {
     "name": "Francesco Branciforte",
