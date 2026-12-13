@@ -3,6 +3,7 @@ import {escudoDe,nombreEmblema} from '../../content/dinastias/escudos.js';
 import DynastyArms from '../../components/DynastyArms.jsx';
 import {useState} from 'react';
 import {ArrowRight,Search,Shield,Landmark} from 'lucide-react';
+import LinkedText,{linkedParts} from '../public/LinkedText.jsx';
 import DynastyCard from '../public/DynastyCard.jsx';
 import {PersonaMiniCard,SectionHeading} from '../public/publicShared.jsx';
 import {normalizarBusquedaPublica,slugPublico} from '../../domain/people/personLabels.js';
@@ -34,11 +35,14 @@ export default function EnglishEntity({data:d}){
  const historySections=dynasty
   ? [['Origin',d.origen],['Development',d.trayectoria],['Legacy',d.legado]].filter(([,text])=>text?.trim())
   : [];
+ // 8.4.0: first mentions of people and events in the texts link to their pages (same order as the generator).
+ const [resumenParts,...restParts]=linkedParts([d.resumen||'',...(dynasty?[d.origen,d.trayectoria,d.legado]:(d.evolucion||[]).map(e=>e.texto))],d.enlaces);
+ const historyParts={Origin:restParts[0],Development:restParts[1],Legacy:restParts[2]};
  return <main className={`public-main ${dynasty?'dynasty-page':'territory-page'}`}>
   <nav className="public-breadcrumbs" aria-label="Breadcrumb"><a href="/en">Home</a><span>›</span><a href={dynasty?'/en/dynasties':'/en/territories'}>{dynasty?'Dynasties':'Territories'}</a><span>›</span><span aria-current="page">{d.nombre}</span></nav>
   <header className={`public-page-title ${dynasty?'dynasty-hero':'territory-hero'}`}>
    {d.arms?<figure className="dynasty-hero-figure"><DynastyArms dinastia={d.key} size={76} locale="en"/></figure>:<div className="public-page-icon"><Icon size={22}/></div>}
-   <span>{dynasty?`Houses and lineages · ${historySections.length?'History of the house':'People in the Atlas'}`:`${rankLabel(d.clase)} · ${d.naturaleza==='agrupacion'?'Exploration grouping':d.naturaleza==='compuesta'?'Composite entity':'Historical entity'}`}</span><h1>{d.nombre}</h1>{d.resumen?.trim()&&<p>{d.resumen}</p>}
+   <span>{dynasty?`Houses and lineages · ${historySections.length?'History of the house':'People in the Atlas'}`:`${rankLabel(d.clase)} · ${d.naturaleza==='agrupacion'?'Exploration grouping':d.naturaleza==='compuesta'?'Composite entity':'Historical entity'}`}</span><h1>{d.nombre}</h1>{d.resumen?.trim()&&<p><LinkedText parts={resumenParts}/></p>}
    {d.arms?.blazon&&<p className="dynasty-blazon"><b>{nombreEmblema(escudoDe(d.key),'en')}.</b> {d.arms.blazon}{d.arms.note&&<small> {d.arms.note}</small>}</p>}
    {dynasty&&<div className="dynasty-counts"><span><b>{d.total}</b> {d.total===1?'recorded person':'recorded people'}</span><span><b>{relationCount}</b> {relationCount===1?'branch or connection':'branches and connections'}</span></div>}
    {dynasty?<a className="public-primary" href={d.path?`${d.path}?atlas=1`:`/en?atlas=1&dinastia=${encodeURIComponent(d.key)}`}>Explore this house in the Atlas <ArrowRight size={15}/></a>
@@ -46,7 +50,7 @@ export default function EnglishEntity({data:d}){
   </header>
   {!dynasty&&d.nota&&<p>{d.nota}</p>}
   {!dynasty&&!!d.pertenencias?.length&&<p>{d.pertenencias.map((v,i)=><span key={i}>Part of <EntityLink kind="territorio" name={v.key} label={v.name}/> from {v.desde}. </span>)}</p>}
-  {!dynasty&&!!d.evolucion?.length&&<section><h2>Political evolution</h2><ol className="territory-evolution">{d.evolucion.map((e,i)=><li key={i}><strong>{e.anio}</strong><span>{e.texto}</span></li>)}</ol></section>}
+  {!dynasty&&!!d.evolucion?.length&&<section><h2>Political evolution</h2><ol className="territory-evolution">{d.evolucion.map((e,i)=><li key={i}><strong>{e.anio}</strong><span><LinkedText parts={restParts[i]}/></span></li>)}</ol></section>}
   {!dynasty&&!!d.uniones?.length&&<section className="historical-unions"><h2>Unions and separations</h2><p>Sharing a sovereign did not mean sharing every institution. These sequences include breaks and changes of government.</p>{d.uniones.map(u=><details key={u.id} id={`union-${u.id}`} className="crown-details"><summary>{u.titulo}</summary><p>{u.resumen}</p><p><strong>Institutions.</strong> {u.instituciones}</p><div className="crown-related">{u.territorios.map(t=><EntityLink key={t.key} kind="territorio" name={t.key} label={t.name}/>)}</div><ol className="crown-accessions">{u.etapas.map((e,i)=><li key={`${e.anio}-${i}`}><strong>{e.anio} · {e.titulo}</strong><p>{e.texto}</p><div className="crown-related">{e.personas.map(p=><a key={p.id} href={p.path}>{p.nombre}{p.path.startsWith('/es/')?' · ES':''}</a>)}</div></li>)}</ol><div className="crown-sources">{u.fuentes.map(f=><a key={f.url} href={f.url} target="_blank" rel="noreferrer">{f.titulo}</a>)}</div></details>)}</section>}
   {!dynasty&&!!d.etapas?.length&&<section><h2>Rank of the territory</h2><p>The rank changed over time; governments keep their own class.</p>{d.etapas.map((e,i)=><p key={i}>{e.desde===null?'Earlier stage':`From ${e.desde}`} · {e.clase}</p>)}</section>}
   {!dynasty&&d.naturaleza&&d.naturaleza!=='entidad'&&!!d.componentes?.length&&<section><h2>Territories in this group</h2><p>Each component keeps its own titles and chronology. This grouping does not establish continuous sovereignty over all of them.</p><div className="territory-links">{d.componentes.map(c=><EntityLink key={c.key} kind="territorio" name={c.key} label={c.name}/>)}</div></section>}
@@ -56,7 +60,7 @@ export default function EnglishEntity({data:d}){
     {[['Parent house',d.casasOrigen],['Branches of this house',d.casasDerivadas],['Alliances and inheritances',d.casasConectadas]].filter(([,houses])=>houses.length).map(([title,houses])=><div key={title} className="dynasty-house-group"><h3>{title}</h3><div className="public-entity-grid">{houses.map(h=><DynastyCard key={h.slug} item={h} headingLevel={3} relationship={title} locale="en" showMembers={!d.ramas.some(r=>h.conexiones?.includes(r.id))}>{d.ramas.filter(r=>h.conexiones?.includes(r.id)).map(r=><EnglishDynastyConnection key={r.id} branch={r}/>)}</DynastyCard>)}</div></div>)}
    {!!internalBranches.length&&<div className="dynasty-house-group"><h3>Branches and connections within the house</h3><div className="dynasty-branches">{internalBranches.map(r=><article key={r.id} className="public-content-card dynasty-branch"><EnglishDynastyConnection branch={r} internal/></article>)}</div></div>}
    </section>}
-   {historySections.length>0&&<section id="history" className="dynasty-history">{historySections.map(([title,text])=><article key={title} className="public-content-card"><h2>{title}</h2><p>{text}</p></article>)}</section>}
+   {historySections.length>0&&<section id="history" className="dynasty-history">{historySections.map(([title,text])=><article key={title} className="public-content-card"><h2>{title}</h2><p><LinkedText parts={historyParts[title]}/></p></article>)}</section>}
    {!!d.protagonistas.length&&<section className="public-section"><SectionHeading eyebrow="People who connect the history">Protagonists and connections</SectionHeading><div className="public-person-grid">{d.protagonistas.map(p=><PersonaMiniCard key={p.id} persona={p} locale="en" compact/>)}</div></section>}
    {!!d.territorios.length&&<section className="public-section"><SectionHeading eyebrow="Territorial context">Linked territories</SectionHeading><div className="public-entity-members">{d.territorios.map(t=><EntityLink key={t.key} kind="territorio" name={t.key} label={t.name}/>)}</div></section>}
   </>}

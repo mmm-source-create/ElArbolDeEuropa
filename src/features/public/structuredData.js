@@ -189,6 +189,7 @@ export function pageJsonLd(page, meta, site) {
   if (kind === 'catalogo' && page.slug === 'inicio') return siteJsonLd({...options, locale: 'es', stats: data.stats});
   if (kind === 'catalogo' && INFO_META[page.slug]) return infoJsonLd(page.slug, {...options, name: INFO_META[page.slug].title});
   if (kind === 'english' && ['about', 'methodology', 'licences', 'acknowledgements'].includes(data.type)) return infoJsonLd(data.type, {...options, locale: 'en', name: data.nombre});
+  if (kind === 'catalogo' && /^(evento|event)-/.test(page.slug) && data?.path) return eventJsonLd(data, options);
   if (kind === 'catalogo') {
     const date = dayFromPath(meta.path);
     if (date) return dayJsonLd(data, options, date);
@@ -210,4 +211,30 @@ export function catalogJsonLd(slug, data, {path, description, siteUrl, name}) {
   const label = String(name || '').split(' — ')[0];
   const trail = breadcrumbs(slug === 'indice' ? [['Inicio', '/es'], ['Personas', '/es/personas'], [label, path]] : [['Inicio', '/es'], [label, path]], siteUrl);
   return {'@context': 'https://schema.org', '@graph': [webPage('CollectionPage', {url, name: label, description, locale: 'es', siteUrl, extra: {mainEntity: {'@type': 'ItemList', numberOfItems: total, itemListElement: entries}}}), trail]};
+}
+
+// 8.4.0: an event page describes a historical event. ISO dates are Gregorian, so a
+// day is given only when the source date is Gregorian; otherwise the year (the page
+// shows the date in its own calendar).
+export function eventDate(fecha, anio) {
+  const value = String(fecha?.valor || '');
+  if (/^\d{4}-\d{2}-\d{2}$/.test(value) && fecha.calendario === 'gregoriano' && fecha.precision === 'dia') return value;
+  const y = value.match(/^(\d{4})/)?.[1] || (Number.isFinite(anio) ? String(anio).padStart(4, '0') : null);
+  return y || undefined;
+}
+export function eventJsonLd(data, {path, description, siteUrl}) {
+  const en = path.startsWith('/en/'), url = absolute(path, siteUrl);
+  const start = eventDate(data.fecha, data.anio), end = data.fecha?.fin ? eventDate({...data.fecha, valor: data.fecha.fin}) : undefined;
+  const event = {
+    '@type': 'Event', '@id': `${url}#event`, name: data.nombre, url, ...(description ? {description} : {}),
+    ...(start ? {startDate: start} : {}), ...(end && end !== start ? {endDate: end} : {}),
+    ...(data.lugar ? {location: {'@type': 'Place', name: data.lugar}} : {}),
+    ...(data.imagen?.src ? {image: absolute(data.imagen.src, siteUrl)} : {}),
+  };
+  const people = relatives(data.personas, en ? 'en' : 'es', siteUrl);
+  return {'@context': 'https://schema.org', '@graph': [
+    webPage('WebPage', {url, name: data.nombre, description, locale: en ? 'en' : 'es', about: {'@id': `${url}#event`}, cited: citations(data.fuentes), siteUrl, extra: people.length ? {mentions: people} : {}}),
+    event,
+    breadcrumbs([[en ? 'Home' : 'Inicio', en ? '/en' : '/es'], [en ? 'Events' : 'Acontecimientos', en ? '/en/events' : '/es/eventos'], [data.nombre, path]], siteUrl),
+  ]};
 }

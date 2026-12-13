@@ -35,8 +35,9 @@ buscadores e IA. Tampoco se tocan Oldemburgo ni Luxemburgo.
 | 8.3.3 | Mapa del Sacro Imperio (fuera del plan original). | Hecha (PR #241) |
 | 8.3.4 | **SEO · Arreglos del Site Scan de Bing** (ver «Plan SEO/GEO»). | Hecha (PR #242) |
 | 8.3.5 | **SEO · Indexación y coherencia** (ver «Plan SEO/GEO»). | En revisión |
-| 8.4.0 | **Enlaces en los textos de casas y territorios** y tercer lote, hasta unos 50 acontecimientos, con marcado `Event`. | Pendiente |
-| 8.4.1 | **SEO · Portada y resultados de búsqueda.** | Pendiente |
+| 8.4.0 | **Enlaces en los textos de casas y territorios** y marcado `Event` en las páginas de acontecimientos. | En revisión |
+| 8.4.1 | **Tercer lote**, hasta 50 acontecimientos (16 nuevos con fecha ya en el modelo). | Pendiente |
+| 8.4.2 | **SEO · Portada y resultados de búsqueda.** | Pendiente |
 | 8.5.0 | **Europa por años:** ocho páginas por idioma. | Pendiente |
 | 8.5.1 | **GEO · Datos verificables y citables.** | Pendiente |
 
@@ -82,8 +83,9 @@ a 407.950; la bajada del CTR (0,49 % → 0,14 %) se explica sobre todo por esas 
 |---|---|---|
 | 8.3.4 | **Arreglos del Site Scan de Bing** (1.000 páginas, 488 avisos). Texto alternativo en retratos y logotipo (245 páginas: Bing cuenta `alt=""` como ausente; el contenedor sigue `aria-hidden` para no repetir el nombre a los lectores de pantalla). Títulos de 70 caracteres como máximo (243 páginas): se quita primero el nombre del sitio, luego el descriptor y al final las fechas. Privacidad ES/EN como HTML estático con `<h1>`, y `X-Robots-Tag: noindex` en el Desafío oculto (de las 6 páginas sin `<h1>`, las 4 informativas ya eran estáticas desde la 7.19.0). | Nuevo Site Scan de Bing sin esos avisos. |
 | 8.3.5 | **Indexación y coherencia.** Una sola señal en las vistas `?atlas=` (HTML inicial y página cargada con la misma canónica); revisar canónicas, `hreflang` y sitemaps en una muestra ES/EN; investigar las fichas que salen vacías, empezando por Colonia; `noindex` solo para lo que no tenga contenido útil propio, y decidir qué hacer con los días de «Hoy en la Historia» que Google rastrea sin indexar. | HTML inicial y página cargada coherentes; muestra comprobada; referencias de Search Console guardadas para comparar. |
-| 8.4.0 | **Completar la V8** como estaba previsto: enlaces en casas y territorios y tercer lote hasta unos 50 acontecimientos, priorizando los que tienen búsquedas. Añadir marcado `Event` a sus páginas. | Textos, imágenes, créditos y fuentes en ambos idiomas; marcado válido. |
-| 8.4.1 | **Portada y resultados de búsqueda.** Quitar del HTML las copias de los carruseles (ahora triplicadas) y dejar contadores legibles sin animación; revisar títulos y descripciones de unas 30 fichas con muchas impresiones y pocos clics. | Navegación por teclado y móvil correcta; seguimiento de esas 30 páginas. |
+| 8.4.0 | **Completar la V8 (I):** enlaces en los textos de casas y territorios (primera mención de personas y acontecimientos) y marcado `Event` en las páginas de acontecimientos. | Enlaces en ambos idiomas; marcado válido. |
+| 8.4.1 | **Completar la V8 (II):** tercer lote hasta 50 acontecimientos, priorizando los que tienen búsquedas: Breitenfeld, Lützen (1632), Rossbach, Valmy, Marengo, Jena, Wagram, Leipzig, toma de Granada, Aljubarrota, Castillon, Marignano, Ceriñola, la Gran Armada, Narva y Almansa (todos con fecha en el modelo). | Textos, imágenes, créditos y fuentes en ambos idiomas; RAH/PARES para los hispanos. |
+| 8.4.2 | **Portada y resultados de búsqueda.** Quitar del HTML las copias de los carruseles (ahora triplicadas) y dejar contadores legibles sin animación; revisar títulos y descripciones de unas 30 fichas con muchas impresiones y pocos clics. | Navegación por teclado y móvil correcta; seguimiento de esas 30 páginas. |
 | 8.5.0 | **Europa por años.** Páginas para 1250, 1350, 1453, 1500, 1556, 1648, 1714 y 1789 en español y en inglés (16): mapa estático con texto alternativo, contexto, gobernantes enlazados con cifras calculadas para ese año, fuentes y acceso al Atlas. | 16 páginas completas, con fecha de referencia explícita y mapas coherentes. |
 | 8.5.1 | **GEO: datos verificables y citables.** Identificadores externos verificados (Wikidata, GND, VIAF) en `sameAs`; pasajes de fuente concretos junto a los datos clave; autoría y fecha de revisión visibles; prioridad RAH (DB-e), PARES y fuentes españolas para personajes hispanos. | Marcado coincidente con lo visible; datos importantes con su pasaje. |
 
@@ -93,7 +95,7 @@ La promoción (directorios, Reddit, docentes) sigue en paralelo y no espera a es
 
 - A los 28 y 56 días de cada entrega, en Search Console: clics, impresiones y CTR separados por idioma (`/es/`,
   `/en/`) y tipo de página (persona, casa, territorio, historia, acontecimiento, día, año), y consultas nuevas.
-- Bing: un Site Scan tras la 8.3.4 y otro tras la 8.4.1; páginas indexadas por URL (`GetUrlInfo`).
+- Bing: un Site Scan tras la 8.3.4 y otro tras la 8.4.2; páginas indexadas por URL (`GetUrlInfo`).
 - El objetivo son visitas a contenido útil y documentado; el número de URL indexadas es una medida secundaria.
 
 ## Primer lote (8.1.0)
@@ -112,7 +114,7 @@ de Worms, las dos fechas discutidas de Muret y la equivalencia juliana/gregorian
 los acuerdos de abril de los tratados españoles de julio. Todas las imágenes incluyen autor o atribución,
 fecha de la obra, procedencia, licencia y contexto de la representación.
 
-Para el siguiente lote quedan Lützen (1632), Rossbach, Valmy, Marengo, Jena, Wagram y Leipzig. La Paz de
+Para el siguiente lote (8.4.1) quedan Lützen (1632), Rossbach, Valmy, Marengo, Jena, Wagram y Leipzig, entre otros. La Paz de
 Westfalia y la toma de Granada necesitan antes su fecha con fuente en el modelo.
 
 ## Medida
