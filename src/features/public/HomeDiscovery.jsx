@@ -32,7 +32,11 @@ export function DiscoveryCarousel({items, renderItem, label, locale = 'es', hint
   const initialized = useRef(false), target = useRef(null), current = useRef(0);
   const id = useId(), reduced = useReducedMotion();
   const [index, setIndex] = useState(0);
-  const count = items.length, circular = count > 1;
+  // 8.4.2 · The copies that make the loop seamless are added after hydration: the static HTML lists
+  // each card once (it listed them three times), and the server and first client render agree.
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => { setMounted(true); }, []);
+  const count = items.length, circular = count > 1 && mounted;
   const nearest = element => [...element.children].reduce((best, card, i, cards) =>
     Math.abs(card.offsetLeft - element.scrollLeft) < Math.abs(cards[best].offsetLeft - element.scrollLeft) ? i : best, 0);
   const jump = (element, left) => {
@@ -76,7 +80,7 @@ export function DiscoveryCarousel({items, renderItem, label, locale = 'es', hint
     element?.addEventListener('scrollend', normalize);
     window.addEventListener('resize', resize);
     return () => {observer?.disconnect(); element?.removeEventListener('scrollend', normalize); window.removeEventListener('resize', resize); clearTimeout(settle.current); if (frame.current) cancelAnimationFrame(frame.current);};
-  }, [items]);
+  }, [items, circular]);
   const move = direction => {
     const element = track.current;
     if (!initialized.current || !circular) return;

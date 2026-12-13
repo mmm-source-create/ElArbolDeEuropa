@@ -5,6 +5,19 @@ import {isNamedDynasty} from '../../data/dynastyNames.js';
 export const DESCRIPTION_LIMIT = 160;
 
 // Cuts at a word boundary and closes with an ellipsis.
+// 8.4.2: as many whole sentences of the parts, in order, as fit in the limit; clipped only when
+// the first sentence alone is too long.
+export function fitSentences(parts, limit = DESCRIPTION_LIMIT) {
+  const sentences = parts.filter(Boolean).flatMap(part => String(part).replace(/\s+/g, ' ').trim().match(/[^.!?…]+(?:[.!?…]+|$)/g) || []).map(s => s.trim()).filter(Boolean);
+  let out = '';
+  for (const sentence of sentences) {
+    const next = out ? `${out} ${sentence}` : sentence;
+    if (next.length > limit) break;
+    out = next;
+  }
+  return out || clip(sentences.join(' '), limit);
+}
+
 export function clip(text, limit = DESCRIPTION_LIMIT) {
   const clean = String(text || '').replace(/\s+/g, ' ').trim();
   if (clean.length <= limit) return clean;
@@ -114,7 +127,10 @@ export function entityDescription(e, kind, locale = 'es') {
   const years = (e.gobiernos || []).flatMap(g => [g.desde, g.hasta]).filter(Number.isFinite);
   const span = years.length ? ` (${Math.min(...years)}–${Math.max(...years)})` : '';
   const counts = rulers ? (en ? `${rulers} recorded ${rulers === 1 ? 'ruler' : 'rulers'}${span}.` : `${rulers} ${rulers === 1 ? 'gobernante registrado' : 'gobernantes registrados'}${span}.`) : '';
-  return clip([summary, counts].filter(Boolean).join(' ')) || (en ? 'Recorded governments, dynasties and historical connections.' : 'Gobiernos, dinastías y conexiones históricas registradas.');
+  // 8.4.2: whole sentences when they fit, instead of a summary cut off mid-sentence; then the count.
+  const room = counts ? DESCRIPTION_LIMIT - counts.length - 1 : DESCRIPTION_LIMIT;
+  const lead = summary ? fitSentences([summary], room > 60 ? room : DESCRIPTION_LIMIT) : '';
+  return fitSentences([lead, counts]) || (en ? 'Recorded governments, dynasties and historical connections.' : 'Gobiernos, dinastías y conexiones históricas registradas.');
 }
 
 // 6.4.7: a house snippet names what a searcher recognises: its best-known

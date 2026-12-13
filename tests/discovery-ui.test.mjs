@@ -95,11 +95,23 @@ test('los controles del Atlas responden al teclado desde la opción enfocada',as
 test('las cifras y el progreso anuncian sus valores reales, incluso sin movimiento',async()=>{
   document.documentElement.dataset.eadeMotion='reduce';
   await mount(React.createElement('div',null,React.createElement(Odometer,{value:2483}),React.createElement(ProgressMeter,{value:3,max:5,label:'Respondidas',className:'lesson-progress'})));
-  assert.equal(node.querySelector('.ui-sr-only').textContent,new Intl.NumberFormat('es').format(2483));
+  // 8.4.2: without motion (and before it scrolls into view) the number is plain text, with no reels.
+  assert.equal(node.querySelector('.ui-odometer').textContent,new Intl.NumberFormat('es').format(2483));
+  assert.equal(node.querySelector('.ui-odometer-reel'),null);
   const progress=node.querySelector('[role=progressbar]');
   assert.equal(progress.getAttribute('aria-valuenow'),'3');assert.equal(progress.getAttribute('aria-valuemax'),'5');
   assert.ok(progress.classList.contains('lesson-progress'));
   assert.equal(progress.firstElementChild.style.transform,'scaleX(0.6)');
   await mount(React.createElement(Odometer,{value:undefined}));assert.equal(node.textContent,'—');
   await act(async()=>{delete document.documentElement.dataset.eadeMotion;});
+});
+
+test('8.4.2: el HTML estático lista cada tarjeta una vez y las cifras sin rodillos', () => {
+  const items=[{id:'a',t:'Uno'},{id:'b',t:'Dos'},{id:'c',t:'Tres'}];
+  const html=renderToString(React.createElement(DiscoveryCarousel,{items,renderItem:item=>React.createElement('a',{href:`/${item.id}`},item.t),label:'Prueba'}));
+  assert.equal((html.match(/home-carousel-slide/g)||[]).length,3);
+  assert.doesNotMatch(html,/aria-hidden="true"[^>]*home-carousel-slide|home-carousel-slide[^>]*aria-hidden/);
+  const number=renderToString(React.createElement(Odometer,{value:3262}));
+  assert.doesNotMatch(number,/ui-odometer-reel/);
+  assert.match(number,/>3\.?262</);
 });

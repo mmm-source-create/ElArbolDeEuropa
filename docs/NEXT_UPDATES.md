@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[8.4.2](releases/8.4.2.md) limpia la portada y los resultados de búsqueda: los carruseles ya no repiten cada tarjeta tres veces en el HTML, las cifras se leen como números y 32 páginas con muchas impresiones y pocos clics en Search Console llevan título propio ([seguimiento](v8/seguimiento-842.md)). Las descripciones de territorios terminan en frase completa. Siguiente: 8.5.0, Europa por años. / Home page HTML without carousel copies, readable counters, 32 hand-written titles tracked in Search Console. Next: 8.5.0, Europe by year.
+
 [8.4.1](releases/8.4.1.md) completa el tercer lote: **50 acontecimientos** con páginas en español e inglés, fuentes por apartado e imagen acreditada. Los dieciséis nuevos van de Aljubarrota (1385) a Leipzig (1813); para Granada, Ceriñola, Gravelinas y Almansa la fuente principal es la Real Academia de la Historia o PARES. Siguiente: 8.4.2, portada y resultados de búsqueda. / Third batch: 50 illustrated bilingual events, with Spanish institutional sources first for Hispanic events. Next: 8.4.2, home page and search snippets.
 
 [8.4.0](releases/8.4.0.md) lleva los enlaces de la V8 a las casas y los territorios: 1.854 enlaces en 504 fichas (ES + EN) hacia personas y acontecimientos, por primera mención y con los miembros o gobernantes para resolver homónimos. Las páginas de acontecimientos llevan marcado `Event`. Siguiente: 8.4.1, tercer lote hasta 50 acontecimientos. / House and territory texts now link people and events; Event markup. Next: third batch of events.

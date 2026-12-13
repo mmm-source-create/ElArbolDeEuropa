@@ -5,6 +5,7 @@ import {OG_DEFAULT_IMAGE, OG_DEFAULT_IMAGE_EN, OG_IMAGE_SIZE} from './ogImages.j
 import {dayTitle,dayDescription,dayPath} from './onThisDayDates.js';
 import {INFO_META} from './infoPages.js';
 import {eventFromCatalogSlug,eventPath,EVENT_INDEX,EVENT_INDEX_SLUG} from '../../content/eventos/rutas.js';
+import {withSeoOverride} from './seoOverrides.js';
 import {personTitle,personDescription,dynastyTitle,territoryTitle,entityDescription,clip,limitTitle} from './seoText.js';
 export {DEFAULT_SITE_URL} from '../../app/siteConfig.js';
 // 6.0.10: Cloudflare serves both homes without the trailing slash (/es/ answers
@@ -28,7 +29,9 @@ export function publicMeta({title,description,path='/es/',imageAlt},siteUrl=DEFA
   ['name','twitter:card','summary_large_image'],['name','twitter:title',title],['name','twitter:description',description],['name','twitter:image',imageUrl],
  ],alternates};
 }
-export function entityMeta(kind,data,slug) {
+// 8.4.2: hand-written titles for the pages tracked in Search Console win over the generated ones.
+export function entityMeta(kind,data,slug) { return withSeoOverride(baseEntityMeta(kind,data,slug)); }
+function baseEntityMeta(kind,data,slug) {
  if(kind==='english'&&data?.type==='home')return {title:ENGLISH_HOME_TITLE,description:data.description,path:'/en/',imageAlt:SITE_NAME_EN};
  if(kind==='english')return {imageAlt:SITE_NAME_EN,title:data?.type==='person'?personTitle(data,'en'):data?.type==='dynasty'?dynastyTitle(data,'en'):data?.type==='territory'?territoryTitle(data,'en'):`${data?.nombre||'English edition'} — The Tree of Europe`,description:data?.type==='person'?personDescription(data,'en'):['dynasty','territory'].includes(data?.type)?entityDescription(data,data.type==='dynasty'?'dinastia':'territorio','en'):data?.description||'Explore European families and stories.',path:data?.path||'/en/',...(data?.ogImage?{image:data.ogImage,imageAlt:`${data.type==='dynasty'?'Arms of':'Portrait of'} ${data.nombre}`}:{})};
  if(kind==='historia')return {title:`${data?.nombre || 'Historia'} — ${SITE_NAME}`,description:(data?.chapter?data.pasos[data.chapter-1].texto:data?.descripcion||'Historias de Europa, capítulo a capítulo.').slice(0,155),path:`/es/historia/${encodeURIComponent(data?.slug||slug)}${data?.chapter?`/capitulo/${data.chapter}`:''}`};
