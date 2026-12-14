@@ -108,7 +108,7 @@ export function YearsIndexPage({data, locale = 'es'}) {
     <section className="public-page-title"><span>{tr('Europa por años', 'Europe year by year')}</span><h1>{data.nombre}</h1>
       <p>{tr(`${data.items.length} momentos de la historia de Europa, de ${data.items[0]?.anio} a ${data.items.at(-1)?.anio}: el mapa político de cada año, quién gobernaba y qué estaba ocurriendo, con sus fuentes.`, `${data.items.length} moments in European history, from ${data.items[0]?.anio} to ${data.items.at(-1)?.anio}: the political map of each year, who ruled and what was happening, with sources.`)}</p></section>
     <ol className="year-index-list">{data.items.map(item => <li key={item.anio}>
-      <a href={item.path}><img src={homeMapImage(item.anio, false, true)} width="800" height="610" alt={tr(`Mapa de Europa en ${item.anio}`, `Map of Europe in ${item.anio}`)} loading="lazy" decoding="async"/><strong>{item.nombre}</strong></a>
+      <a href={item.path}>{[false, true].map(dark => <img key={dark ? 'd' : 'l'} className={dark ? 'year-map-dark' : 'year-map-light'} src={homeMapImage(item.anio, dark, true)} width="800" height="610" alt={dark ? '' : tr(`Mapa de Europa en ${item.anio}`, `Map of Europe in ${item.anio}`)} loading="lazy" decoding="async"/>)}<strong>{item.nombre}</strong></a>
       <p>{item.resumen}</p>
       <small>{tr(`${number(item.estados, locale)} unidades políticas en el mapa · ${number(item.soberanos, locale)} gobernantes en ejercicio`, `${number(item.estados, locale)} political units on the map · ${number(item.soberanos, locale)} rulers in office`)}</small>
     </li>)}</ol>
