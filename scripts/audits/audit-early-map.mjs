@@ -26,7 +26,9 @@ const WITHOUT_EARLY_CARTOGRAPHY=new Set(['OTTO2BRAND|Brandeburgo','MATEO1LORENA|
  'GUILLERMA1PALLARS|Pallars Sobirà','RAMON6TOLOSA|Toulouse','RAMONROGERFOIX|Foix','TRENCAVEL1|Vizcondado de Carcasona','ROGER2TRENCAVEL|Vizcondado de Carcasona',
  'RAMONROGERTRENCAVEL|Vizcondado de Carcasona','MARIABEARNE|Bearne','GASTON6BEARN|Bearne','GASTON6BEARN|Condado de Bigorra','PETRONILABIGORRA|Condado de Bigorra','GUILLERMO8MONTP|Montpellier',
  // 6.5.5 · Toulouse has no reviewed geometry before 1200; the earlier counts stay uncharted, as Raymond VI does.
- 'ALFONSOJORDAN|Toulouse','RAMON5TOLOSA|Toulouse']);
+ 'ALFONSOJORDAN|Toulouse','RAMON5TOLOSA|Toulouse',
+ // 8.8.0 · Dirk van Are is elected at Utrecht in 1198; the see's reviewed geometry starts in 1200.
+ 'DIRKAREUTR|Principado episcopal de Utrecht']);
 const people=earlyPeopleInventory(PERSONAS),missing=[],uncharted=[];let checked=0;
 for(const p of PERSONAS)for(const g of gobiernosDe(p).filter(g=>g.desde<1200&&gobiernoEfectivo(g)))for(let y=g.desde;y<=Math.min(g.hasta,1199);y++){
  checked++;

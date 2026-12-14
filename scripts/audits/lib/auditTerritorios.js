@@ -18,7 +18,8 @@ export function auditarTerritorios(personas, catalogo=TERRITORIOS) {
    if(!t)add('ERROR','GOV_TERRITORY_UNKNOWN',key,g.territorio);
    if(t?.naturaleza==='compuesta'&&Number.isFinite(t.desde)&&g.desde<t.desde)add('ERROR','GOV_BEFORE_ENTITY',key,`Gobierno anterior a la formación de ${g.territorio} en ${t.desde}`);
    if(t?.naturaleza==='agrupacion')add('ERROR','GROUP_GOVERNMENT',key,`${g.territorio} es una agrupación, no admite gobiernos`);
-   const provincialSovereign=g.clase==='gobierno'&&['efectivo','ocupación'].includes(g.condicion)&&t?.titulosDeGobierno?.includes(g.titulo);
+   // 8.8.0: a rival prelate (the Utrecht schism) keeps the see's own title without becoming effective.
+   const provincialSovereign=g.clase==='gobierno'&&['efectivo','ocupación','rival'].includes(g.condicion)&&t?.titulosDeGobierno?.includes(g.titulo);
    if(!TITULOS_POR_CLASE[g.clase]?.includes(g.titulo)&&!provincialSovereign)add('ERROR','TITLE_CLASS_MISMATCH',key,`${g.titulo} no corresponde a ${g.clase}`);
    if(!CONDICIONES.includes(g.condicion))add('ERROR','CONDITION_UNKNOWN',key,g.condicion);
    if(!Number.isFinite(g.desde)||!Number.isFinite(g.hasta)||g.desde>g.hasta)add('ERROR','GOV_DATES',key,'Intervalo no válido');

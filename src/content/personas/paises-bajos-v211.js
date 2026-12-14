@@ -12,7 +12,7 @@ export const PAISES_BAJOS_V211 = {
     "biografia": "Defendió los derechos de los Avesnes sobre Henao frente a sus medio hermanos Dampierre. El arbitraje de Luis IX apoyó una distribución de las herencias, pero no eliminó inmediatamente los conflictos. Murió antes que su madre; su hijo Juan II continuó la línea condal."
   },
   "ADELAHOLAVES": {
-    "biografia": "Hermana de Guillermo de Holanda, se casó con Juan de Avesnes. Por ella, su hijo Juan II estaba emparentado con la casa condal holandesa. Esa conexión fue decisiva en 1299, cuando la muerte de Juan I de Holanda permitió reunir las herencias de Holanda y Henao."
+    "biografia": "Hermana de Guillermo II de Holanda, se casó con Juan de Avesnes. Por ella, su hijo Juan II estaba emparentado con la casa condal holandesa. Esa conexión fue decisiva en 1299, cuando la muerte de Juan I de Holanda permitió reunir las herencias de Holanda y Henao."
   },
   "JOHN2AVES": {
     "biografia": "Conde de Henao desde 1280, heredó Holanda y Zelanda en 1299 por su parentesco con la casa holandesa. Los tres condados conservaron identidades propias. Su descendencia los conectó con Inglaterra, los Wittelsbach y los Borbones mediante matrimonios y sucesiones."

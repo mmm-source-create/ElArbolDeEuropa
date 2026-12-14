@@ -1,5 +1,6 @@
 import DATE_NOTES_830 from '../../content/v830/dateNotes.json' with {type:'json'};
 import DATE_NOTES_860 from '../../content/v860/dateNotes.json' with {type:'json'};
+import DATE_NOTES_880 from '../../content/v880/dateNotes.json' with {type:'json'};
 import {LABELS_651,NOTES_651} from './vocabulary651.js';
 import {LABELS_652,NOTES_652} from './vocabulary652.js';
 import {LABELS_653,NOTES_653} from './vocabulary653.js';
@@ -111,6 +112,8 @@ export const PROFILE_LABELS = {
  'Conde / Virrey':'Count / Viceroy',
  // 7.11.0
  'Arzobispo-elector':'Archbishop-Elector',
+ // 8.8.0
+ 'Margravesa consorte':'Margravine consort', 'Príncipe-obispo':'Prince-Bishop', 'Electo de Utrecht':'Bishop-elect of Utrecht',
  // 7.5.2
  'Martinengo':'Martinengo', 'Príncipe de Asturias':'Prince of Asturias', 'Príncipe / Duque':'Prince / Duke', 'Duque / Gran duque':'Duke / Grand Duke', 'Administrador / Duque':'Administrator / Duke', 'Administrador':'Administrator',
  // 7.3.1
@@ -186,7 +189,7 @@ export const ENGLISH_NAMES = {
 
 export const PROFILE_NOTES = {
  ...NOTES_6311,
- ...NOTES_641, ...NOTES_642, ...MAP_NOTES_642, ...NOTES_645, ...NOTES_646, ...NOTES_651, ...NOTES_652, ...NOTES_653, ...NOTES_654, ...NOTES_655, ...NOTES_660, ...NOTES_680, ...NOTES_870, ...NOTES_873, ...NOTES_690, ...DATE_NOTES_690, ...NOTES_701, ...NOTES_702, ...DATE_NOTES_702, ...NOTES_704, ...NOTES_703, ...DATE_NOTES_703, ...DATE_NOTES_720, ...DATE_NOTES_730, ...DATE_NOTES_731, ...DATE_NOTES_752, ...DATE_NOTES_760, ...DATE_NOTES_770, ...DATE_NOTES_780, ...DATE_NOTES_790, ...DATE_NOTES_7100, ...DATE_NOTES_830, ...DATE_NOTES_860, ...DATE_NOTES_791, ...DATE_NOTES_7170, ...DATE_NOTES_7180, ...DATE_NOTES_7140, ...NOTES_6100,
+ ...NOTES_641, ...NOTES_642, ...MAP_NOTES_642, ...NOTES_645, ...NOTES_646, ...NOTES_651, ...NOTES_652, ...NOTES_653, ...NOTES_654, ...NOTES_655, ...NOTES_660, ...NOTES_680, ...NOTES_870, ...NOTES_873, ...NOTES_690, ...DATE_NOTES_690, ...NOTES_701, ...NOTES_702, ...DATE_NOTES_702, ...NOTES_704, ...NOTES_703, ...DATE_NOTES_703, ...DATE_NOTES_720, ...DATE_NOTES_730, ...DATE_NOTES_731, ...DATE_NOTES_752, ...DATE_NOTES_760, ...DATE_NOTES_770, ...DATE_NOTES_780, ...DATE_NOTES_790, ...DATE_NOTES_7100, ...DATE_NOTES_830, ...DATE_NOTES_860, ...DATE_NOTES_880, ...DATE_NOTES_791, ...DATE_NOTES_7170, ...DATE_NOTES_7180, ...DATE_NOTES_7140, ...NOTES_6100,
  ...NOTES_622,
  ...NOTES_636,
  ...NOTES_637,...NOTES_638,...NOTES_ARCHDUCAL_638,

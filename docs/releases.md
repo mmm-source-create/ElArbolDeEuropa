@@ -2,6 +2,7 @@
 
 ## Serie 8
 
+- [8.8.0: los obispos de Utrecht (1198–1528), Guillermo I de Holanda y Carlos I de Baden](releases/8.8.0.md).
 - [8.7.3: Felipe V, duque de Anjou, y el escudo de la casa de Cilli](releases/8.7.3.md).
 - [8.7.2: guía del mapa más corta y agradecimientos en píldoras, con Moving Polygons](releases/8.7.2.md).
 - [8.7.1: laboratorio 1, V2: el mapa al lado del capítulo, con el play y el carrusel debajo](releases/8.7.1.md).
