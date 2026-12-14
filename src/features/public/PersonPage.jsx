@@ -84,7 +84,8 @@ export function PersonPage({ slug, legacyId, onExplore, initialData = null }) {
 }
 
 
-export function PersonContent({ persona, locale = 'es', path, onExplore }) {
+// 8.7.0: `mapSlot` lets the lab place a map under the profile's header (lab2, Carlos V).
+export function PersonContent({ persona, locale = 'es', path, onExplore, mapSlot = null }) {
   const en = locale === 'en';
   const label = (es, english) => en ? english : es;
   const profilePath = path || rutaEntidad('persona', persona.slug);
@@ -111,6 +112,7 @@ export function PersonContent({ persona, locale = 'es', path, onExplore }) {
         </div>
         <Portrait persona={persona} locale={locale}/>
       </header>
+      {mapSlot}
       <section className="public-long-bio" aria-labelledby="public-long-bio-title"><span>{label('Biografía','Biography')}</span><h2 id="public-long-bio-title">{label('Vida de','Life of')} {persona.nombre}</h2>{biography.map((part,index)=><section key={part.titulo}><h3>{part.titulo}</h3><p><LinkedText parts={biographyParts[index]}/></p>{!!part.fuentes?.length&&<p className="public-long-bio-refs">{label('Referencias:','References:')} {part.fuentes.map((f,i)=><React.Fragment key={f.url}>{i>0&&' · '}<a href={f.url} target="_blank" rel="noreferrer">{f.titulo}</a></React.Fragment>)}</p>}</section>)}</section>
       {en&&<p className="public-translation-note">{persona.translationComplete?'This complete profile is available in English. Bibliographic titles retain their original language. Links marked ES open the Spanish edition.':'This short profile is translated. Names of dynasties and territories, picture credits and original documentary records retain their source language. Links marked ES open the Spanish edition.'}</p>}
       <div className="public-person-columns">

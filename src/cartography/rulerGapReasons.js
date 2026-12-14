@@ -87,7 +87,6 @@ export const RULER_GAP_REASONS = Object.freeze([
   {label:  "Génova", from:  1789, through:  1796, kind:  "colectivo"},
   {label:  "Nassau-Idstein y Nassau-Usingen", from:  1789, through:  1815, kind:  "fuera-del-arbol"},
   {label:  "Oldemburgo", from:  1812, through:  1812, kind:  "ocupacion"}, // 7.9.0: Eutin while the duchy is annexed to France
-  {label:  "Parma", from:  1814, through:  1815, kind:  "celda-sin-mandato", note:  "Parma de 1814–1815: María Luisa de Austria, a quien el tratado de Fontainebleau asigna el ducado, está en el árbol, pero aún sin su gobierno de Parma.", noteEn:  "Parma in 1814–1815: Marie Louise of Austria, assigned the duchy by the Treaty of Fontainebleau, is in the tree, but not yet with her government of Parma."}, // 7.9.1: Ferdinand of Parma until 1802
   {label:  "Principado episcopal de Würzburg", from:  1789, through:  1802, kind:  "eclesiastico"},
   {label:  "Güeldres", from:  1795, through:  1797, kind:  "colectivo"},
   {label:  "Holanda", from:  1795, through:  1797, kind:  "colectivo"},

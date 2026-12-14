@@ -276,6 +276,7 @@
     {"source":"/es/historia/ricardo-i-y-felipe-ii-aliados-en-la-cruzada","destination":"/es/historia/los-reyes-cruzados","permanent":true,"workerFirst":false},
     {"source":"/es/historia/ricardo-i-y-felipe-ii-aliados-en-la-cruzada/capitulo/:n","destination":"/es/historia/los-reyes-cruzados/capitulo/:n","permanent":true,"workerFirst":false},
     {"source":"/en/person/stanis-aw-ii-august-poniatowski","destination":"/en/person/stanislaw-ii-august-poniatowski","permanent":true,"workerFirst":false},
+    {"source":"/en/person/pietro-lorenan","destination":"/en/person/pietro-loredan","permanent":true,"workerFirst":false},
     {"source":"/en/person/w-adys-aw-iv-vasa","destination":"/en/person/wladyslaw-iv-vasa","permanent":true,"workerFirst":false},
     {"source":"/en/person/w-adys-aw-ii-jagie-o","destination":"/en/person/wladyslaw-ii-jagiello","permanent":true,"workerFirst":false},
     {"source":"/en/person/micha-korybut-wisniowiecki","destination":"/en/person/michal-korybut-wisniowiecki","permanent":true,"workerFirst":false},

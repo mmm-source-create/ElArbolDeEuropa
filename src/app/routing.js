@@ -41,6 +41,7 @@ export function resolverRuta(rawPathname = "/", search = "") {
     const params = new URLSearchParams(search);
     const locale = localeDesdePath(pathname);
     if (/^\/en\/lab\/animated-maps\/?$/.test(pathname) || /^\/es\/laboratorio\/mapas-animados\/?$/.test(pathname)) return {locale,view:'lab-moving-polygons'};
+    if (/^\/en\/lab\/charles-v-profile\/?$/.test(pathname) || /^\/es\/laboratorio\/ficha-carlos-v\/?$/.test(pathname)) return {locale,view:'lab-charles-v'};
     if (/^\/en\/privacy\/?$/.test(pathname) || /^\/es\/privacidad\/?$/.test(pathname)) return {locale,view:'privacy'};
     if (/^\/en\/?$/.test(pathname) && params.get("atlas") === "1") return {locale,view:"explorer",panel:params.get("panel") || null};
     if (locale === 'en' && params.get('atlas') === '1' && /^\/en\/(?:person|dynasty|territory|story)\//.test(pathname) && englishRoute(pathname)) return {locale,view:'explorer',panel:params.get('panel') || null};

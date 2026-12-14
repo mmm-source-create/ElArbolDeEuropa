@@ -94,3 +94,14 @@ html[data-eade-theme="dark"] .mp-load { box-shadow: 0 6px 18px rgba(0, 0, 0, .35
   .mp-chapter { grid-template-columns: 92px minmax(0, 1fr); }
   .mp-credit > a { margin-left: 0; }
 }
+
+/* 8.7.0 · Lab 2: the Habsburg map inside the profile of Charles V. */
+.mp-lab2-badge { margin: 18px auto 0; }
+.mp-lab2-map { margin: 0 0 32px; }
+.mp-lab2-map > p { max-width: 68ch; }
+.mp-lab2-moments { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 16px; }
+.mp-lab2-moments button { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 2px; min-height: 44px; padding: 6px 12px; border: 1px solid var(--eade-border-strong); border-radius: var(--r-md); background: var(--eade-paper-soft); color: var(--eade-ink); font: inherit; cursor: pointer; }
+.mp-lab2-moments button b { font: 600 var(--fs-md)/1.1 var(--eade-serif); color: var(--eade-wine); }
+.mp-lab2-moments button small { color: var(--eade-muted); font-size: var(--fs-xs); }
+.mp-lab2-moments button[aria-pressed="true"] { border-color: var(--eade-wine); background: var(--eade-paper-bright); box-shadow: inset 0 0 0 1px var(--eade-wine); }
+.mp-lab2-moments button:focus-visible { outline: 2px solid var(--eade-gold); outline-offset: 2px; }

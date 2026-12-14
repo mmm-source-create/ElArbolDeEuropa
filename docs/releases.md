@@ -2,6 +2,7 @@
 
 ## Serie 8
 
+- [8.7.0: huecos de los Habsburgo en Italia y el Tirol, y laboratorio 2 con el mapa de Moving Polygons en la ficha de Carlos V](releases/8.7.0.md).
 - [8.6.1: la casa de Cilli](releases/8.6.1.md).
 - [8.6.0: muchos más enlaces en los textos](releases/8.6.0.md).
 - [8.5.3: Cervantes, Enrique I de Portugal y la familia de Juan de Austria](releases/8.5.3.md).

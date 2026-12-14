@@ -2,6 +2,10 @@
 // before and after 6.0.18; the old ones redirect. People are keyed by ID, dynasties and territories by Spanish slug.
 export const ENGLISH_SLUGS_618 = {
  "people": {
+  "PIETRO_LOREDAN_DOGE": {
+   "en": "pietro-loredan",
+   "enBefore": "pietro-lorenan"
+  },
   "STAN2PONIAT": {
    "en": "stanislaw-ii-august-poniatowski",
    "enBefore": "stanis-aw-ii-august-poniatowski"
