@@ -343,7 +343,7 @@ export const REVIEWED_NEXT_100_PROFILES = {
     "nickname": "",
     "summary": "Elected King of the Romans against the Hohenstaufen. He died on campaign against the Frisians before fully consolidating his authority.",
     "role": "King",
-    "aliases": []
+    "aliases": ["William II of Holland"]
   },
   "LADISLAOPOST": {
     "name": "Ladislaus of Habsburg",

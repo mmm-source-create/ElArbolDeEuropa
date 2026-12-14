@@ -2,6 +2,8 @@
 
 ## Serie 8
 
+- [8.8.0: los obispos de Utrecht (1198–1528), Guillermo I de Holanda y Carlos I de Baden](releases/8.8.0.md).
+
 - [8.7.0: huecos de los Habsburgo en Italia y el Tirol, y laboratorio 2 con el mapa de Moving Polygons en la ficha de Carlos V](releases/8.7.0.md).
 - [8.6.1: la casa de Cilli](releases/8.6.1.md).
 - [8.6.0: muchos más enlaces en los textos](releases/8.6.0.md).
