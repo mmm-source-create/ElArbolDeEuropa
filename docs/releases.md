@@ -2,7 +2,8 @@
 
 ## Serie 8
 
-- [8.7.2: Felipe V, duque de Anjou, y el escudo de la casa de Cilli](releases/8.7.2.md).
+- [8.7.3: Felipe V, duque de Anjou, y el escudo de la casa de Cilli](releases/8.7.3.md).
+- [8.7.2: guía del mapa más corta y agradecimientos en píldoras, con Moving Polygons](releases/8.7.2.md).
 - [8.7.1: laboratorio 1, V2: el mapa al lado del capítulo, con el play y el carrusel debajo](releases/8.7.1.md).
 - [8.7.0: huecos de los Habsburgo en Italia y el Tirol, y laboratorio 2 con el mapa de Moving Polygons en la ficha de Carlos V](releases/8.7.0.md).
 - [8.6.1: la casa de Cilli](releases/8.6.1.md).
