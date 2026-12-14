@@ -1,6 +1,6 @@
 import React, {useEffect, useRef, useState} from 'react';
 
-// 8.7.1: readers are credited in the same pills as MapChart or Heraldicon; a tap opens a short note on their contribution.
+// 8.7.2: readers are credited in the same pills as MapChart or Heraldicon; a tap opens a short note on their contribution.
 export default function AckPeople({people, locale = 'es'}) {
   const [open, setOpen] = useState(null);
   const ref = useRef(null);

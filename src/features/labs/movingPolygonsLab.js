@@ -13,12 +13,15 @@ export const MP_MAP = {
   period: [1363, 1648],
 };
 
-export const embedUrl = (map, {autoplay = true, date = null, autoload = true} = {}) => {
+export const embedUrl = (map, {autoplay = true, date = null, autoload = true, controls = true} = {}) => {
   const params = new URLSearchParams();
   // El embed carga al hacer clic por defecto; aquí ya lo ha pedido el visitante.
   if (autoload) params.set('autoload', 'true');
   if (!autoplay) params.set('autoplay', '0');
   if (date) params.set('date', date);
+  // 8.7.1: el lab trae su propio play y su línea temporal; controls=0 pide al embed
+  // que oculte su barra de reproducción (pendiente de Chris: hoy el embed lo ignora).
+  if (!controls) params.set('controls', '0');
   const query = params.toString();
   return `${MP_ORIGIN}/embed/${map.author}/${map.slug}${query ? `?${query}` : ''}`;
 };

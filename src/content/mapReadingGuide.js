@@ -1,7 +1,7 @@
 // The public methodology and both Atlas map views share the same explanation.
 export const MAP_READING_GUIDE = Object.freeze({
   id:'como-leer-el-mapa',title:'Cómo leer el mapa',
-  // 8.7.1: short on purpose. The criteria hold for every case; the inspector carries the detail.
+  // 8.7.2: short on purpose. The criteria hold for every case; the inspector carries the detail.
   paragraphs:[
     'El color agrupa los territorios que comparten gobierno exterior en el año elegido, como una monarquía compuesta o varias coronas con el mismo soberano. El color común no significa que formasen un Estado unitario: cada reino conserva sus leyes y se distingue en el inspector. Compartir dinastía, alianza o título imperial no basta para compartir color.',
     'En los mapas personales, el color sigue los gobiernos documentados de la persona elegida. Una regencia o un gobierno delegado indica una función, no la propiedad del territorio.',

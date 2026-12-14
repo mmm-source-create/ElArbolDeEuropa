@@ -189,7 +189,7 @@ html[data-eade-theme="dark"] .public-gnonai-dots { fill: #12151d; }
 .public-info-card p { margin: 8px 0; color: var(--eade-muted, #665d4e); font-size: var(--fs-sm, 12px); line-height: 1.65; }
 .public-info-links { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 7px; }
 .public-info-links a, .public-ack-person > button { display: inline-flex; align-items: center; gap: 4px; padding: 6px 8px; border-radius: 999px; background: #f1eadc; color: var(--eade-wine, #7a2e2e); font-size: var(--fs-2xs, 10px); font-weight: 700; text-decoration: none; }
-/* 8.7.1: reader credits share the link pills; the note opens under the pill instead of expanding it. */
+/* 8.7.2: reader credits share the link pills; the note opens under the pill instead of expanding it. */
 .public-ack-person { position: relative; display: inline-flex; }
 .public-ack-person > button { border: 0; font-family: inherit; line-height: inherit; cursor: pointer; }
 .public-ack-person > button[aria-expanded="true"] { background: var(--eade-wine, #7a2e2e); color: #fffdf7; }
