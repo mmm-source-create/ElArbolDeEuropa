@@ -1,5 +1,6 @@
 import {RELEASE_830_REVIEWS} from './release830Reviews.js';
 import {RELEASE_852_REVIEWS} from './release852Reviews.js';
+import {RELEASE_860_REVIEWS} from './release860Reviews.js';
 import {RELEASE_651_REVIEWS} from './release651Reviews.js';
 import {RELEASE_652_REVIEWS} from './release652Reviews.js';
 import {RELEASE_653_REVIEWS} from './release653Reviews.js';
@@ -516,5 +517,7 @@ export const CLAIM_REVIEWS = Object.freeze(currentPersonReviews(withGovernmentDa
   ...RELEASE_7110_REVIEWS,
   ...RELEASE_830_REVIEWS,
   ...RELEASE_852_REVIEWS,
+  // 8.6.1: the house of Cilli.
+  ...RELEASE_860_REVIEWS,
 }))))))))))));
 

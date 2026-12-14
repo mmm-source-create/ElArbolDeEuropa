@@ -1,4 +1,5 @@
 import {HOUSES_830,CONNECTIONS_830} from './houses830.js';
+import {HOUSES_860,CONNECTIONS_860} from './houses860.js';
 import {COLLEONI_HISTORY, MARTINENGO_HISTORY} from './colleoni.js';
 import {ALDOBRANDINI_HISTORY} from './aldobrandini.js';
 import {COSSA_642} from './cossa642.js';
@@ -143,7 +144,7 @@ const BASE_HISTORIA_DINASTIAS = {
   },
 };
 
-export const HISTORIA_DINASTIAS={...BASE_HISTORIA_DINASTIAS,...HOUSES_830};
+export const HISTORIA_DINASTIAS={...BASE_HISTORIA_DINASTIAS,...HOUSES_830,...HOUSES_860};
 
 export {DINASTIA_ALIASES} from '../../data/dynastyAliases.js';
 export const TIPOS_RAMAS = {
@@ -155,6 +156,7 @@ export const TIPOS_RAMAS = {
 };
 
 export const RAMAS_DINASTICAS = [
+  ...CONNECTIONS_860,
   ...CONNECTIONS_830,
   ...ROSES_HOUSE_RELATIONS,
   ...CONEXIONES_CASAS,

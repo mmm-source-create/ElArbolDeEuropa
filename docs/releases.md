@@ -2,6 +2,7 @@
 
 ## Serie 8
 
+- [8.6.1: la casa de Cilli](releases/8.6.1.md).
 - [8.6.0: muchos más enlaces en los textos](releases/8.6.0.md).
 - [8.5.3: Cervantes, Enrique I de Portugal y la familia de Juan de Austria](releases/8.5.3.md).
 - [8.5.2: fuentes para lo pendiente en Inglaterra y Francia](releases/8.5.2.md).

@@ -1,5 +1,7 @@
 # El Árbol de Europa
 
+**8.6.1 · La casa de Cilli / The house of Cilli.** 26 fichas nuevas en español e inglés: cuatro generaciones de condes de Cilli, sus esposas e hijas y sus alianzas con Polonia, Bosnia, Serbia, Gorizia, los Garai y Baviera, con 101 afirmaciones documentadas. Véase el [informe](docs/releases/8.6.1.md). / Four generations of the counts of Cilli and their marriage alliances, fully sourced.
+
 **8.6.0 · Muchos más enlaces en los textos / Many more in-text links.** Biografías, capítulos de historias, acontecimientos, años, casas y territorios enlazan las casas y los territorios que nombran, y los capítulos, a sus personas: unos 16.900 enlaces nuevos con reglas automáticas que dejan sin enlace lo dudoso. Véase el [informe](docs/releases/8.6.0.md). / Houses, territories and people linked inside the texts.
 
 **8.5.2 · Vexin, Berry e islas del Canal / Vexin, Berry and the Channel Islands.** Fuentes y correcciones para lo que la 8.3.2 dejó pendiente: Gisors francés en 1144–1159 y desde 1193, Châteauroux (1177) e Issoudun (1187, 1195) con fechas documentadas, islas del Canal con Normandía antes de 1200. Véase el [informe](docs/releases/8.5.2.md). / Sourced fixes for the open 8.3.2 questions.
