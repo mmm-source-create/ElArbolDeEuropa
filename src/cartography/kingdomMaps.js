@@ -761,7 +761,7 @@ const EXTERIOR_UNIONS = [
   {
     id:'monarquia-austriaca-exterior',nombre:'Monarquía de los Habsburgo austríacos',desde:1526,
     territoriosPorFecha:year=>new Set([...TIERRAS_AUSTRIACAS,...ADMINISTRACION_AUSTRO_BOHEMIA,
-      'Hungría','Croacia','Eslavonia','Transilvania habsbúrgica','Milán','Nápoles','Trinacria','Sicilia','Cerdeña',
+      'Hungría','Croacia','Eslavonia','Transilvania habsbúrgica','Milán','Mantua','Parma','Nápoles','Trinacria','Sicilia','Cerdeña', // 8.7.0: Mantua (1708–1797) and Parma (1736–1748)
       ...FEUDOS_HERENCIA_BORGONONA,...(year>=1797?['Venecia']:[])]),
     color:REINO_COLOR.Austria, aplica:active=>active.has('Austria') && (active.has('Bohemia') || active.has('Hungría')),
     nota:'Dirección común de los dominios efectivamente gobernados por este soberano. Excluye el marco imperial, la Hungría otomana y los principados transilvanos independientes o tributarios. Las ramas austríacas con otro gobernante conservan su agrupación.',

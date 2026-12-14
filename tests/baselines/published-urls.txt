@@ -3696,6 +3696,7 @@
 /en/person/pietro-colonna
 /en/person/pietro-gradenigo
 /en/person/pietro-grimani
+/en/person/pietro-loredan
 /en/person/pietro-lorenan
 /en/person/pietro-mocenigo
 /en/person/pietro-riario
