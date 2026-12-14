@@ -38,3 +38,28 @@
 .event-artwork a{color:var(--eade-wine)}.event-artwork a:focus-visible{outline:3px solid var(--eade-wine);outline-offset:-3px}
 .event-page-facts .event-date-note dd{color:var(--eade-muted);font-size:13px}
 @media(max-width:600px){.event-artwork{border-radius:10px}.event-artwork>a{padding:6px}.event-artwork figcaption{padding:12px}.event-page-steps{flex-direction:column}.event-page-facts dd{overflow-wrap:anywhere}}
+
+/* 8.5.2 · Revisión en claro y oscuro: aire entre datos y botones, botones sobre el relleno burdeos
+   (en oscuro --eade-wine es rosa claro y no admite texto blanco), listas laterales como píldoras y
+   fuentes con la tipografía de las referencias. */
+.event-page-facts{gap:8px}
+.event-page-facts a{text-decoration-color:color-mix(in srgb,currentColor 50%,transparent);text-underline-offset:3px}
+.event-page-head .event-page-actions,.event-page-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:24px 0 8px}
+.event-page-map{gap:6px;height:40px;padding:0 18px;border-color:color-mix(in srgb,var(--eade-wine) 70%,transparent);background:transparent;transition:background-color .15s,color .15s,border-color .15s}
+.public-site a.event-page-map{color:var(--eade-wine)}
+.public-site a.event-page-map:hover,.public-site a.event-page-map:focus-visible{background:var(--eade-wine-fill);border-color:var(--eade-wine-fill);color:#fff8ee}
+.event-page-side .public-content-card h2,.event-page-sources h2{margin:0 0 12px}
+.event-page-side .public-content-card>ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0}
+.event-page-side .public-content-card>ul>li{margin:0}
+.event-page-side .public-content-card>ul a{display:inline-flex;align-items:center;min-height:34px;padding:0 14px;border:1px solid var(--eade-border-strong);border-radius:999px;background:var(--eade-paper-soft);color:var(--eade-wine);font:600 14px/1.2 var(--eade-sans);text-decoration:none}
+.event-page-side .public-content-card>ul a:hover,.event-page-side .public-content-card>ul a:focus-visible{border-color:var(--eade-wine)}
+.event-page-sources ul{display:grid;gap:10px;padding-left:18px}
+.event-page-sources li{margin:0;color:var(--eade-muted);font:400 14px/1.55 var(--eade-sans)}
+.event-page-sources li::marker{color:var(--eade-gold)}
+.event-page-sources a{color:var(--eade-wine);font-weight:600;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 40%,transparent);text-underline-offset:3px}
+.event-page-sources a:hover{text-decoration-color:currentColor}
+.event-page-steps{margin:8px 0 40px}
+.event-page-steps a{text-decoration:none}
+.event-page-steps a:hover{text-decoration:underline;text-underline-offset:3px}
+.event-page .public-long-bio-refs a{text-decoration-color:color-mix(in srgb,currentColor 45%,transparent)}
+@media(max-width:600px){.event-page-head .event-page-actions{margin:20px 0 4px}.event-page-actions .event-page-map{flex:1 1 auto;justify-content:center}.event-page-steps{gap:14px}}

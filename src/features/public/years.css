@@ -35,3 +35,14 @@
 .year-index-list p{margin:0;color:var(--eade-ink);font:400 15px/1.6 var(--eade-serif)}
 .year-index-list small{color:var(--eade-muted);font:500 13px/1.5 var(--eade-sans)}
 @media(max-width:860px){.year-page-figures{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* 8.5.2 · Tarjetas de gobernantes con su altura (no la de la más larga de la fila) y año actual
+   sobre el relleno burdeos, legible en oscuro. */
+.year-page-rulers ul{align-items:start}
+.year-page-years span{background:var(--eade-wine-fill);border-color:var(--eade-wine-fill);color:#fff8ee}
+.year-page-years a:hover{border-color:var(--eade-wine)}
+.year-page-dates ol{gap:12px}
+.year-page-dates a{text-decoration-color:color-mix(in srgb,currentColor 45%,transparent);text-underline-offset:3px}
+.year-index-list .year-map-dark{display:none}
+:root[data-eade-theme="dark"] .year-index-list .year-map-light{display:none}
+:root[data-eade-theme="dark"] .year-index-list .year-map-dark{display:block}
