@@ -12,6 +12,7 @@ export {PersonPage, PersonContent} from './PersonPage.jsx';
 import ProjectSupport from '../../components/ProjectSupport.jsx';
 import DynastyArms from '../../components/DynastyArms.jsx';
 import DynastyCard from './DynastyCard.jsx';
+import AckPeople from './AckPeople.jsx';
 import {CREDITOS_ESCUDOS} from '../../content/dinastias/escudos.js';
 import {textoBusquedaPersona, normalizarBusquedaPublica, slugPublico} from '../../domain/people/personLabels.js';
 import ReadingSkeleton from '../stories/ReadingSkeleton.jsx';
@@ -48,7 +49,7 @@ const INFO_PAGES = {
         "La ausencia de una relación o de un personaje no implica que históricamente no existiera: puede significar simplemente que todavía no se ha incorporado a la base.",
         "Se priorizan figuras que conectan ramas, ejercen gobierno, fundan una línea relevante o aportan una conexión históricamente útil para la red. Las correcciones documentadas tienen prioridad sobre la mera coherencia visual."
       ]},
-      {...MAP_READING_GUIDE,paragraphs:[...MAP_READING_GUIDE.paragraphs,...MAP_READING_GUIDE.examples]},
+      MAP_READING_GUIDE,
       { title: "Ámbito principal", paragraphs: [
         "El periodo principal de trabajo es 1200–1800. El proyecto está en desarrollo y la base continúa ampliándose, corrigiéndose y documentándose.",
         "Lo mantiene Manuel Muriel Cagigal, estudiante de Estudios Europeos con especialización en Relaciones Internacionales."
@@ -87,13 +88,16 @@ const INFO_PAGES = {
       { title: "Correcciones y aportaciones", paragraphs: [
         "El Árbol de Europa está preparado para acreditar a quienes detecten errores, aporten documentación o ayuden a mejorar la base. Las correcciones documentadas forman parte esencial del crecimiento del proyecto."
       ]},
-      { title: "Lectores que han mejorado el atlas", people: [
+      { title: "Lectores que han mejorado el atlas", paragraphs: ["Pulsa un nombre para ver su aportación."], people: [
         ["DecoGambit", "Pomerania Ulterior, fuera del Sacro Imperio (corregido en la 7.6.1)."],
         ["Lars", "Fuentes sobre Frisia, Ravensberg, el obispado de Münster y la guerra de Sucesión de Limburgo."]
       ]},
       { title: "Cartografía", paragraphs: [
         "La representación territorial utiliza como base cartográfica material de MapChart, adaptado para el proyecto bajo sus condiciones de atribución."
       ], links: [["MapChart", "https://www.mapchart.net/"]]},
+      { title: "Mapas animados", paragraphs: [
+        "Gracias a Chris, de Moving Polygons, que ha convertido los datos del Atlas en mapas animados de dinastías, como el de los Habsburgo entre 1273 y 1918, y los ha adaptado al estilo del Atlas para que puedan verse dentro de él. Al revisar esos mapas encontramos y completamos gobiernos que faltaban."
+      ], links: [["Moving Polygons", "https://www.movingpolygons.com/"]]},
       { title: "Heráldica", paragraphs: [
         "Gracias a Heraldicon, la herramienta con la que Manuel Muriel Cagigal ha creado y aportado los escudos propios. La autoría y las condiciones de uso de cada dibujo se indican en sus créditos."
       ], links: [["Heraldicon", "https://heraldicon.org/"]]},
@@ -120,7 +124,7 @@ export function InfoPage({ tipo }) {
             <section className="public-info-card" key={section.title} id={section.id}>
               <h2>{section.title}</h2>
               {(section.paragraphs || []).map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
-              {!!section.people?.length && <div className="public-ack-people">{section.people.map(([name, contribution]) => <details key={name}><summary>{name}</summary><p>{contribution}</p></details>)}</div>}
+              {!!section.people?.length && <AckPeople people={section.people} />}
               {!!section.links?.length && <div className="public-info-links">{section.links.map(([label, href]) => <a key={href} href={href} target="_blank" rel="noreferrer">{label} <ExternalLink size={11} /></a>)}</div>}
             </section>
           ))}
