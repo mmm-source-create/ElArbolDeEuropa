@@ -38,7 +38,7 @@ import {withGovernments701} from './governments701.js';
 import {withGovernments702} from './governments702.js';
 import {withGovernments703} from './governments703.js';
 import {withGovernments870} from './governments870.js';
-import {withGovernments871} from './governments871.js';
+import {withGovernments872} from './governments872.js';
 import {withGovernmentDates704} from './governmentDates704.js';
 import {RELEASE_690_REVIEWS} from './release690Reviews.js';
 import {REVIEWS_620} from './reviews620.js';
@@ -281,7 +281,7 @@ const identityReview = (certainty, source, note, extra = {}) => ({
 // 8.3.0: Sigismund's Hungarian co-rule ends in 1395; each later phase has its own review.
 const SUPERSEDED_GOVERNMENTS_830 = new Set(['Hungría','Croacia','Eslavonia'].map(territory=>`person:SEGIS1:government:${territory}:1387:1437:Rey`));
 const currentPersonReviews = records => Object.fromEntries(Object.entries(records).filter(([id]) => !id.startsWith('person:SANCHAARAG:') && !SUPERSEDED_GOVERNMENTS_830.has(id)));
-export const CLAIM_REVIEWS = Object.freeze(currentPersonReviews(withGovernments871(withGovernments870(withGovernmentDates704(withGovernments703(withGovernments702(withGovernments701(withGovernments690(withGovernments680(withGovernmentDates670(withGovernmentDates660(withNapoleonicDates652(withSuccessionDates619({
+export const CLAIM_REVIEWS = Object.freeze(currentPersonReviews(withGovernments872(withGovernments870(withGovernmentDates704(withGovernments703(withGovernments702(withGovernments701(withGovernments690(withGovernments680(withGovernmentDates670(withGovernmentDates660(withNapoleonicDates652(withSuccessionDates619({
   ...V605_REVIEWS,
   ...POLISH_NEW_REVIEWS,
   ...OCTOBER_50_REVIEWS,
