@@ -171,36 +171,36 @@ export default function MovingPolygonsLabBody({locale = 'es'}) {
   <header className="public-page-title"><div className="public-page-icon"><FlaskConical size={22}/></div><span>{t.eyebrow}</span><h1>{t.title}</h1><p>{t.lead}</p></header>
   <p className="mp-badge" role="note">{t.badge}</p>
 
-  <section className="mp-map-card" aria-label={mapTitle}>
-   <div className="mp-frame">
-    {loaded
-     ? <iframe ref={frame} src={embedUrl(MP_MAP, {date: startDate})} title={`${mapTitle} — Moving Polygons`} loading="lazy" allow="fullscreen" referrerPolicy="strict-origin-when-cross-origin"/>
-     : <div className="mp-poster">
-       <a className="mp-poster-brand" href="https://www.movingpolygons.com/" target="_blank" rel="noopener">Moving Polygons <ExternalLink size={16} aria-hidden="true"/></a>
-       <p className="mp-poster-kicker">{from}–{to} · {t.chapters(MP_CHAPTERS.length)}</p>
-       <h2>{mapTitle}</h2>
-       <button type="button" className="mp-load" onClick={load}><Play size={18} aria-hidden="true"/>{t.load}</button>
-      </div>}
-   </div>
-   <p className="mp-credit">
-    <span className="mp-credit-brand">{t.mapBy} <a href="https://www.movingpolygons.com/" target="_blank" rel="noopener">Moving Polygons</a></span>
-    <span>{t.data} <a href={lang === 'en' ? '/en' : '/es'}>{t.site}</a></span>
-    <a href={fullMapUrl(MP_MAP)} target="_blank" rel="noopener">{t.full} <ExternalLink size={13} aria-hidden="true"/></a>
-    {loaded ? <button type="button" className="mp-unload" onClick={() => setLoaded(false)}>{t.unload}</button> : null}
-   </p>
-   {loaded ? <div className="mp-remote">
-    <button type="button" disabled={!link.ready} onClick={() => send(link.playing ? 'pause' : 'play')}>{link.playing ? <Pause size={22} aria-hidden="true"/> : <Play size={22} aria-hidden="true"/>}{!link.ready ? t.linkOff : link.playing ? t.pause : t.play}</button>
-   </div> : null}
-  </section>
-
-  <section className="mp-timeline" aria-label={t.timeline}>
-   <div className="mp-axis" role="group" aria-label={t.timeline}>
-    {eras.map(era => <span key={era.from} className="mp-axis-era" style={{left: `${((era.from - from) / span) * 100}%`, width: `${((Math.min(era.to, to) - era.from) / span) * 100}%`}}>{era[lang]}</span>)}
-    {MP_CHAPTERS.map((c, i) => <button key={i} type="button" className={`mp-tick${i === selected ? ' is-selected' : ''}`} style={{left: `${((yearOf(c) - from) / span) * 100}%`}} onClick={() => choose(i)} aria-label={`${formatChapterDate(c.date, lang)} · ${c[lang]}`} aria-pressed={i === selected}/>)}
-   </div>
-   <div className="mp-timeline-body">
-    <ChapterSelector selected={selected} choose={choose} lang={lang}/>
+  {/* 8.7.1 · V2: el capítulo, el play y el carrusel a la izquierda; el mapa, más estrecho, a la derecha con la línea temporal debajo. */}
+  <section className="mp-stage" aria-label={mapTitle}>
+   <div className="mp-side">
     <ChapterDetail chapter={current} lang={lang} eventPage={currentEvent}/>
+    <div className="mp-remote">
+     <button type="button" disabled={loaded && !link.ready} onClick={loaded ? () => send(link.playing ? 'pause' : 'play') : load}>{loaded && link.playing ? <Pause size={22} aria-hidden="true"/> : <Play size={22} aria-hidden="true"/>}{loaded && !link.ready ? t.linkOff : loaded && link.playing ? t.pause : t.play}</button>
+    </div>
+    <ChapterSelector selected={selected} choose={choose} lang={lang}/>
+   </div>
+   <div className="mp-map-card">
+    <div className="mp-frame">
+     {loaded
+      ? <iframe ref={frame} src={embedUrl(MP_MAP, {date: startDate, controls: false})} title={`${mapTitle} — Moving Polygons`} loading="lazy" allow="fullscreen" referrerPolicy="strict-origin-when-cross-origin"/>
+      : <div className="mp-poster">
+        <a className="mp-poster-brand" href="https://www.movingpolygons.com/" target="_blank" rel="noopener">Moving Polygons <ExternalLink size={16} aria-hidden="true"/></a>
+        <p className="mp-poster-kicker">{from}–{to} · {t.chapters(MP_CHAPTERS.length)}</p>
+        <h2>{mapTitle}</h2>
+        <button type="button" className="mp-load" onClick={load}><Play size={18} aria-hidden="true"/>{t.load}</button>
+       </div>}
+    </div>
+    <div className="mp-axis" role="group" aria-label={t.timeline}>
+     {eras.map(era => <span key={era.from} className="mp-axis-era" style={{left: `${((era.from - from) / span) * 100}%`, width: `${((Math.min(era.to, to) - era.from) / span) * 100}%`}}>{era[lang]}</span>)}
+     {MP_CHAPTERS.map((c, i) => <button key={i} type="button" className={`mp-tick${i === selected ? ' is-selected' : ''}`} style={{left: `${((yearOf(c) - from) / span) * 100}%`}} onClick={() => choose(i)} aria-label={`${formatChapterDate(c.date, lang)} · ${c[lang]}`} aria-pressed={i === selected}/>)}
+    </div>
+    <p className="mp-credit">
+     <span className="mp-credit-brand">{t.mapBy} <a href="https://www.movingpolygons.com/" target="_blank" rel="noopener">Moving Polygons</a></span>
+     <span>{t.data} <a href={lang === 'en' ? '/en' : '/es'}>{t.site}</a></span>
+     <a href={fullMapUrl(MP_MAP)} target="_blank" rel="noopener">{t.full} <ExternalLink size={13} aria-hidden="true"/></a>
+     {loaded ? <button type="button" className="mp-unload" onClick={() => setLoaded(false)}>{t.unload}</button> : null}
+    </p>
    </div>
   </section>
 
