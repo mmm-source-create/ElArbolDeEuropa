@@ -9211,8 +9211,8 @@
     },
     "pages": {
       "/en/": "aa85d6ca3ef2a41640d681d1dc94e008389584ed12d44036e194b148080f06d9",
-      "/en/about": "e11050ae8114559bb26672fea7f80c384a90ebe235a9069113212fe275302e43",
-      "/en/acknowledgements": "c2db3866d7fc8261a9ed064e720aa34b3723eaf3fa883781b1f454187cd02f47",
+      "/en/about": "eff9d482388a35584ffa71ca661d0f90e233f8d4f6d44c653e7a1ba090f6c8ad",
+      "/en/acknowledgements": "2f49e8605f071c74209922c11d5eebce5264c3839e44576ca3745020d8fd550a",
       "/en/dynasties": "67d95b7eafbacee5f808a669718b97453740fe6ad160672dab4209433c9e30c2",
       "/en/dynasty/acciaiuoli": "b943cd89f25bb887aafab6e83814b5327ebb3e4c8fbb0d0b9ce09e557b76eea5",
       "/en/dynasty/adorno": "5de29718f898a353c279628a465d42443fb7af147fcf964551a2bbd09b739193",
@@ -33039,6 +33039,6 @@
     ],
     "tree": "dd82a5ddcf942693de50927b1c8835d9d369aa5660c0e8694ef6acdd59cae71a"
   },
-  "reason": "8.8.0: 25 obispos de Utrecht y cuatro parientes; Münster y Estrasburgo ganan titular",
+  "reason": "8.8.0: 25 obispos de Utrecht y cuatro parientes, sobre 8.7.2",
   "schema": 1
 }
