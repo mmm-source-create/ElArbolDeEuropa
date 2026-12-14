@@ -517,7 +517,7 @@ export const CLAIM_REVIEWS = Object.freeze(currentPersonReviews(withGovernmentDa
   ...RELEASE_7110_REVIEWS,
   ...RELEASE_830_REVIEWS,
   ...RELEASE_852_REVIEWS,
-  // 8.6.0: the house of Cilli.
+  // 8.6.1: the house of Cilli.
   ...RELEASE_860_REVIEWS,
 }))))))))))));
 

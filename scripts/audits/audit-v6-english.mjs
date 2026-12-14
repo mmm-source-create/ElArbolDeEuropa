@@ -70,7 +70,7 @@ if(Object.keys(COMPLETE_ENGLISH_PROFILES).length!==PERSONAS.length)errors.push(`
 // 8.3.0: nine family houses with complete bilingual histories.
 // 6.4.5: the houses of Ivrea-Chalon and Molina.
 // 6.4.6: the Ivrea trunk.
-// 8.6.0: the Garai house (Celje already had an English page).
+// 8.6.1: the Garai house (Celje already had an English page).
 if(ENGLISH_DYNASTIES.length!==581)errors.push(`complete dynasties total: ${ENGLISH_DYNASTIES.length}/581`);
 // 6.8.0: the United Kingdom, the Austrian Empire and the kingdoms of Italy, Holland and Westphalia.
 if(ENGLISH_TERRITORIES.length!==1049)errors.push(`complete territories total: ${ENGLISH_TERRITORIES.length}/1049`); // 7.17.0: Prince-Primate states, Frankfurt, Benevento; 7.6.1: lordships of Horstmar and Ahaus

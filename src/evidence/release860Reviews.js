@@ -1,4 +1,4 @@
-// 8.6.0: the house of Cilli. Each parent, marriage and date cites the passage that supports it (NDB, ADB, MedLands).
+// 8.6.1: the house of Cilli. Each parent, marriage and date cites the passage that supports it (NDB, ADB, MedLands).
 export const RELEASE_860_REVIEWS={
   "person:FRIEDRICH1CILLI:death": {
     "reviewedAt": "2026-12-13",

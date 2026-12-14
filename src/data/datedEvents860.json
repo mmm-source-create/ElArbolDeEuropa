@@ -1,7 +1,7 @@
 [
  {
   "id": "key860-muer-friedrich1cilli",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "fallecimiento",
   "titulo": {
    "es": "Muerte de Federico I de Cilli",
@@ -49,7 +49,7 @@
  },
  {
   "id": "key860-muer-diemutwalsee",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "fallecimiento",
   "titulo": {
    "es": "Muerte de Diemut de Walsee",
@@ -83,7 +83,7 @@
  },
  {
   "id": "key860-nac-ulrich1cilli",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "nacimiento",
   "titulo": {
    "es": "Nacimiento de Ulrico I de Cilli",
@@ -117,7 +117,7 @@
  },
  {
   "id": "key860-muer-ulrich1cilli",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "fallecimiento",
   "titulo": {
    "es": "Muerte de Ulrico I de Cilli",
@@ -157,7 +157,7 @@
  },
  {
   "id": "key860-muer-adelheidortenburg",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "fallecimiento",
   "titulo": {
    "es": "Muerte de Adelaida de Ortenburg",
@@ -191,7 +191,7 @@
  },
  {
   "id": "key860-muer-hermann1cilli",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "fallecimiento",
   "titulo": {
    "es": "Muerte de Hermann I de Cilli",
@@ -231,7 +231,7 @@
  },
  {
   "id": "key860-nac-wilhelmcilli",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "nacimiento",
   "titulo": {
    "es": "Nacimiento de Guillermo de Cilli",
@@ -265,7 +265,7 @@
  },
  {
   "id": "key860-muer-wilhelmcilli",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "fallecimiento",
   "titulo": {
    "es": "Muerte de Guillermo de Cilli",
@@ -305,7 +305,7 @@
  },
  {
   "id": "key860-nac-annapolcilli",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "nacimiento",
   "titulo": {
    "es": "Nacimiento de Ana de Polonia, condesa de Cilli",
@@ -339,7 +339,7 @@
  },
  {
   "id": "key860-muer-annapolcilli",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "fallecimiento",
   "titulo": {
    "es": "Muerte de Ana de Polonia, condesa de Cilli",
@@ -373,7 +373,7 @@
  },
  {
   "id": "key860-nac-annacillireina",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "nacimiento",
   "titulo": {
    "es": "Nacimiento de Ana de Cilli",
@@ -407,7 +407,7 @@
  },
  {
   "id": "key860-muer-annacillireina",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "fallecimiento",
   "titulo": {
    "es": "Muerte de Ana de Cilli",
@@ -447,7 +447,7 @@
  },
  {
   "id": "key860-nac-eduvigeslit",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "nacimiento",
   "titulo": {
    "es": "Nacimiento de Eduviges de Lituania",
@@ -481,7 +481,7 @@
  },
  {
   "id": "key860-muer-eduvigeslit",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "fallecimiento",
   "titulo": {
    "es": "Muerte de Eduviges de Lituania",
@@ -515,7 +515,7 @@
  },
  {
   "id": "key860-nac-friedrich2cilli",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "nacimiento",
   "titulo": {
    "es": "Nacimiento de Federico II de Cilli",
@@ -563,7 +563,7 @@
  },
  {
   "id": "key860-muer-friedrich2cilli",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "fallecimiento",
   "titulo": {
    "es": "Muerte de Federico II de Cilli",
@@ -603,7 +603,7 @@
  },
  {
   "id": "key860-muer-elisabfrankcilli",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "fallecimiento",
   "titulo": {
    "es": "Muerte de Isabel Frankopan",
@@ -643,7 +643,7 @@
  },
  {
   "id": "key860-muer-veronikadesenice",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "fallecimiento",
   "titulo": {
    "es": "Muerte de Verónica de Desenice",
@@ -691,7 +691,7 @@
  },
  {
   "id": "key860-muer-elisabcilligorz",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "fallecimiento",
   "titulo": {
    "es": "Muerte de Isabel de Cilli, condesa de Gorizia",
@@ -731,7 +731,7 @@
  },
  {
   "id": "key860-nac-enrique4gorizia",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "nacimiento",
   "titulo": {
    "es": "Nacimiento de Enrique IV de Gorizia",
@@ -765,7 +765,7 @@
  },
  {
   "id": "key860-muer-enrique4gorizia",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "fallecimiento",
   "titulo": {
    "es": "Muerte de Enrique IV de Gorizia",
@@ -805,7 +805,7 @@
  },
  {
   "id": "key860-nac-nicolas2garai",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "nacimiento",
   "titulo": {
    "es": "Nacimiento de Nicolás II Garai",
@@ -839,7 +839,7 @@
  },
  {
   "id": "key860-muer-nicolas2garai",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "fallecimiento",
   "titulo": {
    "es": "Muerte de Nicolás II Garai",
@@ -873,7 +873,7 @@
  },
  {
   "id": "key860-nac-hermann3cilli",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "nacimiento",
   "titulo": {
    "es": "Nacimiento de Hermann III de Cilli",
@@ -907,7 +907,7 @@
  },
  {
   "id": "key860-muer-hermann3cilli",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "fallecimiento",
   "titulo": {
    "es": "Muerte de Hermann III de Cilli",
@@ -947,7 +947,7 @@
  },
  {
   "id": "key860-nac-elisababensberg",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "nacimiento",
   "titulo": {
    "es": "Nacimiento de Isabel de Abensberg",
@@ -981,7 +981,7 @@
  },
  {
   "id": "key860-muer-elisababensberg",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "fallecimiento",
   "titulo": {
    "es": "Muerte de Isabel de Abensberg",
@@ -1021,7 +1021,7 @@
  },
  {
   "id": "key860-nac-beatrizbavcilli",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "nacimiento",
   "titulo": {
    "es": "Nacimiento de Beatriz de Baviera",
@@ -1061,7 +1061,7 @@
  },
  {
   "id": "key860-muer-beatrizbavcilli",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "fallecimiento",
   "titulo": {
    "es": "Muerte de Beatriz de Baviera",
@@ -1101,7 +1101,7 @@
  },
  {
   "id": "key860-muer-margaretacilli",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "fallecimiento",
   "titulo": {
    "es": "Muerte de Margarita de Cilli",
@@ -1141,7 +1141,7 @@
  },
  {
   "id": "key860-muer-hermanncillifreising",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "fallecimiento",
   "titulo": {
    "es": "Muerte de Hermann de Cilli, obispo de Frisinga",
@@ -1187,7 +1187,7 @@
  },
  {
   "id": "key860-nac-ulrich2cilli",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "nacimiento",
   "titulo": {
    "es": "Nacimiento de Ulrico II de Cilli",
@@ -1227,7 +1227,7 @@
  },
  {
   "id": "key860-muer-ulrich2cilli",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "fallecimiento",
   "titulo": {
    "es": "Muerte de Ulrico II de Cilli",
@@ -1267,7 +1267,7 @@
  },
  {
   "id": "key860-muer-katarinabrankcilli",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "fallecimiento",
   "titulo": {
    "es": "Muerte de Catalina Branković",
@@ -1301,7 +1301,7 @@
  },
  {
   "id": "key860-nac-elisabcillicorvino",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "nacimiento",
   "titulo": {
    "es": "Nacimiento de Isabel de Cilli",
@@ -1335,7 +1335,7 @@
  },
  {
   "id": "key860-muer-elisabcillicorvino",
-  "seleccion": "8.6.0",
+  "seleccion":"8.6.1",
   "tipo": "fallecimiento",
   "titulo": {
    "es": "Muerte de Isabel de Cilli",

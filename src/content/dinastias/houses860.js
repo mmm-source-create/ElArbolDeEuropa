@@ -1,4 +1,4 @@
-// 8.6.0 · The house of Cilli (Celje) and the Garai, with their marriage alliances.
+// 8.6.1 · The house of Cilli (Celje) and the Garai, with their marriage alliances.
 import {slugPublico} from '../../domain/people/personLabels.js';
 const HOUSES={
  "Celje": {
