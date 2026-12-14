@@ -7,6 +7,7 @@ import SiteFooter from '../../components/SiteFooter.jsx';
 import ProjectSupport from '../../components/ProjectSupport.jsx';
 import { PersonaMiniCard, useJson, usePublicMeta } from '../public/publicShared.jsx';
 import DynastyCard from '../public/DynastyCard.jsx';
+import AckPeople from '../public/AckPeople.jsx';
 import {normalizarBusquedaPublica} from '../../domain/people/personLabels.js';
 import { HomeContent } from '../public/HomePage.jsx';
 import { PersonContent, CatalogPage } from '../public/PublicSite.jsx';
@@ -46,5 +47,5 @@ function EnglishCatalog({ data }) {
 }
 function EnglishInfo({ data }) {
   const methodology=data.type==='methodology';
-  return <main className="public-main public-info-page"><PageTitle data={data} Icon={Info} eyebrow={methodology?'Sources and methodology':data.type==='licences'?'Licences':data.type==='acknowledgements'?'Acknowledgements':'The project'}/><div className="public-info-grid">{data.sections.map(section => <section className="public-info-card" key={section.title} id={section.id}><h2>{section.title}</h2>{section.paragraphs?.map(text=><p key={text}>{text}</p>)}{!!section.people?.length&&<div className="public-ack-people">{section.people.map(([name,contribution])=><details key={name}><summary>{name}</summary><p>{contribution}</p></details>)}</div>}{!!section.links?.length&&<div className="public-info-links">{section.links.map(([label,href])=><a key={`${href}-${label}`} href={href} target="_blank" rel="noreferrer">{label} ↗</a>)}</div>}</section>)}{data.type==='about' && <ProjectSupport locale="en" />}</div><p className="english-catalog-note"><a href="/en?atlas=1&continuar=1">Explore the Atlas</a></p></main>;
+  return <main className="public-main public-info-page"><PageTitle data={data} Icon={Info} eyebrow={methodology?'Sources and methodology':data.type==='licences'?'Licences':data.type==='acknowledgements'?'Acknowledgements':'The project'}/><div className="public-info-grid">{data.sections.map(section => <section className="public-info-card" key={section.title} id={section.id}><h2>{section.title}</h2>{section.paragraphs?.map(text=><p key={text}>{text}</p>)}{!!section.people?.length&&<AckPeople people={section.people} locale="en"/>}{!!section.links?.length&&<div className="public-info-links">{section.links.map(([label,href])=><a key={`${href}-${label}`} href={href} target="_blank" rel="noreferrer">{label} ↗</a>)}</div>}</section>)}{data.type==='about' && <ProjectSupport locale="en" />}</div><p className="english-catalog-note"><a href="/en?atlas=1&continuar=1">Explore the Atlas</a></p></main>;
 }
