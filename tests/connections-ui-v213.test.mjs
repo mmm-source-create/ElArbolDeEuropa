@@ -98,7 +98,7 @@ test('el tutorial practica, se pliega y reanuda sin repetir acciones ni perder e
  await click(button('Ir al año 1530'));assert.equal(document.querySelector('.global-year-number').value,'1530');
  await click(button('Siguiente →'));await click(button('Mostrar cronología'));assert.ok(document.querySelector('.atlas-timeline'));
  await click(button('Completar recorrido →'));assert.match(document.querySelectorAll('.atlas-guide-courses li')[2].textContent,/Completado/);
- await click(button('Guía de lectura'));assert.ok(document.querySelector('#atlas-help-mapas'));assert.match(document.querySelector('#atlas-help-mapas').textContent,/conjuntos de poder exterior/);
+ await click(button('Guía de lectura'));assert.ok(document.querySelector('#atlas-help-mapas'));assert.match(document.querySelector('#atlas-help-mapas').textContent,/comparten gobierno exterior/);
  await click(document.querySelector('[aria-label="Cerrar guía"]'));
 });
 
