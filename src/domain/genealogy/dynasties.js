@@ -55,7 +55,7 @@ export const GRUPOS_DINASTICOS_REGIONALES = {
   "Casas irlandesas": ["Ua Conchobair", "Mac Murchada", "O’Neill", "O’Donnell", "O’Brien", "MacCarthy", "Burgh", "Bourke", "FitzGerald", "Butler", "O’Malley", "Preston", "Talbot", "Sarsfield"],
   "Casas escandinavas": ["Estridsen"],
   "Casas orientales": [
-    "Ángelo", "Báthory", "Cumanos", "Halshany", "Hunyadi", "Láscaris",
+    "Ángelo", "Báthory", "Cumanos", "Garai", "Halshany", "Hunyadi", "Láscaris",
     "Poitiers-Antioquía", "Zápolya", "Jakeli", "Alania", "Gran Comneno",
     "Hetúmida", "Rubénida", "Lusignan", "Bethlen", "Bocskai", "Apafi", "Rákóczi", "Drăculești",
   ],
