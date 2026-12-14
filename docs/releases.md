@@ -2,6 +2,7 @@
 
 ## Serie 8
 
+- [8.7.1: laboratorio 1, V2: el mapa al lado del capítulo, con el play y el carrusel debajo](releases/8.7.1.md).
 - [8.7.0: huecos de los Habsburgo en Italia y el Tirol, y laboratorio 2 con el mapa de Moving Polygons en la ficha de Carlos V](releases/8.7.0.md).
 - [8.6.1: la casa de Cilli](releases/8.6.1.md).
 - [8.6.0: muchos más enlaces en los textos](releases/8.6.0.md).

@@ -134,3 +134,14 @@ test('el título enlaza solo una ficha publicada del acontecimiento nombrado, en
   }
  }
 });
+
+test('8.7.1: el capítulo, el play y el carrusel van en una columna junto al mapa y su línea temporal', () => {
+ for (const locale of ['es', 'en']) {
+  const html = renderToStaticMarkup(createElement(MovingPolygonsLabBody, {locale}));
+  const side = html.indexOf('class="mp-side"'), detail = html.indexOf('class="mp-detail"'), play = html.indexOf('class="mp-remote"'), carousel = html.indexOf('class="mp-chapter-selector"');
+  const map = html.indexOf('class="mp-map-card"'), frame = html.indexOf('class="mp-frame"'), axis = html.indexOf('class="mp-axis"');
+  assert.ok(side >= 0 && side < detail && detail < play && play < carousel && carousel < map, locale);
+  assert.ok(map < frame && frame < axis, locale);
+ }
+ assert.match(embedUrl(MP_MAP, {controls: false}), /[?&]controls=0$/);
+});
