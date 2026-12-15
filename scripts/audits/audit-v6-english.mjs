@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import {V6_DYNASTIES,V6_PEOPLE,V6_READY,V6_STATUSES,V6_STORIES,V6_TERRITORIES} from '../../src/features/english/v6/index.js';
 import {COMPLETE_ENGLISH_PROFILES} from '../../src/features/english/fullProfiles.js';
 import {PERSONAS} from '../../src/data/personas.js';
+import {TERRITORIOS} from '../../src/data/territorios.js';
 import {ENGLISH_DYNASTIES,ENGLISH_TERRITORIES} from '../../src/features/english/entityTranslations.js';
 import {TRANSLATED_STORIES,englishPaths} from '../../src/features/english/routes.js';
 
@@ -73,7 +74,7 @@ if(Object.keys(COMPLETE_ENGLISH_PROFILES).length!==PERSONAS.length)errors.push(`
 // 8.6.1: the Garai house (Celje already had an English page).
 if(ENGLISH_DYNASTIES.length!==581)errors.push(`complete dynasties total: ${ENGLISH_DYNASTIES.length}/581`);
 // 6.8.0: the United Kingdom, the Austrian Empire and the kingdoms of Italy, Holland and Westphalia.
-if(ENGLISH_TERRITORIES.length!==1049)errors.push(`complete territories total: ${ENGLISH_TERRITORIES.length}/1049`); // 7.17.0: Prince-Primate states, Frankfurt, Benevento; 7.6.1: lordships of Horstmar and Ahaus
+if(ENGLISH_TERRITORIES.length!==Object.keys(TERRITORIOS).length)errors.push(`complete territories total: ${ENGLISH_TERRITORIES.length}/${Object.keys(TERRITORIOS).length}`); // 9.0.0: compared with the data.
 if(TRANSLATED_STORIES.filter(story=>story.chapters>0).length!==61)errors.push(`complete stories total: ${TRANSLATED_STORIES.filter(story=>story.chapters>0).length}/61`);
 if(TRANSLATED_STORIES.filter(story=>story.chapters===0).length!==0)errors.push(`planned story cards total: ${TRANSLATED_STORIES.filter(story=>story.chapters===0).length}/0`);
 unique(V6_DYNASTIES.map(item=>item.en),'dynasty slugs');

@@ -1,0 +1,28 @@
+# Notas de cambios (desde la 9.0.0)
+
+Cada rama que cambia algo visible, datos, mapas o páginas añade **una nota nueva** en esta carpeta, con un nombre propio que no choque con otras ramas (por ejemplo `obispos-de-colonia.md`). La rama no elige número de versión ni toca `package.json`, `docs/releases.md` ni `docs/releases/`.
+
+Al fusionar la PR en main, el flujo «Publicar versión» (`.github/workflows/version.yml`) lee las notas nuevas, calcula el número siguiente a partir de la última etiqueta `vX.Y.Z`, crea la etiqueta y publica la versión en GitHub Releases con el texto de la nota. Si dos ramas se fusionan seguidas, cada una recibe su número en el orden de fusión, sin renumerar nada a mano.
+
+La nota es también la explicación de la regresión: si la comparación con main (`scripts/audits/regresion.mjs`) encuentra diferencias de datos, mapas o páginas y la rama no trae nota, la CI falla.
+
+## Formato
+
+```markdown
+---
+tipo: menor
+titulo: Los obispos de Colonia (1205–1801)
+---
+
+## Español
+
+Qué cambia para el lector y por qué, con las fuentes.
+
+## English
+
+The same, in English.
+```
+
+- `tipo`: `mayor` (cambia la estructura del proyecto), `menor` (contenido o función nueva) o `parche` (correcciones).
+- `titulo`: una línea, sin número de versión.
+- Las notas se quedan en la carpeta después de publicarse: son el historial. La versión que recibió cada una está en su GitHub Release y en su etiqueta.

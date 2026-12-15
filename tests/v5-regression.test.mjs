@@ -1,21 +1,29 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {readJson} from '../scripts/schema/read-contract-data.mjs';
 import {personSnapshot, mosaicSnapshot, personalSnapshot, snapshotDifferences, semanticValue} from '../scripts/schema/regression-snapshot.mjs';
 import {canonicalJson, digest} from '../scripts/schema/canonical.mjs';
 
-test('la base cubre todos los años y protege rutas y fichas publicadas', async () => {
-  const baseline = await readJson('tests/baselines/v5-regression.json');
-  assert.equal(baseline.schema, 1);
-  assert.deepEqual(Object.keys(baseline.data.years), Array.from({length: 601}, (_, index) => String(1200 + index)));
-  assert.equal(Object.keys(baseline.data.people).length, baseline.data.counts.people);
-  assert.equal(Object.keys(baseline.public.pages).length, Object.values(baseline.public.counts).reduce((sum, count) => sum + count, 0));
-  assert.equal(baseline.public.counts.persona, baseline.data.counts.people);
-  assert(baseline.public.paths.includes('/es/persona/carlos-v'));
-  assert(baseline.public.paths.includes('/en/person/charles-v'));
-  for (const year of Object.values(baseline.data.years)) {
-    assert.match(year.mosaic, /^[a-f0-9]{64}$/); assert.match(year.personal, /^[a-f0-9]{64}$/);
-  }
+// 9.0.0: no stored baseline; main is the reference. The comparison is tested
+// with two small snapshots.
+const tinySnapshot = () => ({schema: 2, commit: null,
+  data: {counts: {}, people: {A: 'a', B: 'b'}, territories: {Reino: 'r'}, geometry: {svg: 's'},
+    years: Object.fromEntries(Array.from({length: 601}, (_, i) => [1200 + i, {mosaic: 'm', personal: 'p'}]))},
+  public: {paths: [], counts: {persona: 2}, pages: {'/es/persona/ana': 'x'}, tree: 't'},
+  commonMap: {from: 1200, through: 1201, signatures: [], cells: {}},
+  live: ['/es/persona/ana', '/es/persona/beatriz'], redirects: [], names: {A: 'Ana', B: 'Beatriz'}});
+
+test('la comparación con main nombra personas, años y direcciones perdidas', async () => {
+  const {compareSnapshots} = await import('../scripts/audits/regresion.mjs');
+  const base = tinySnapshot(), actual = tinySnapshot();
+  assert.equal((await compareSnapshots(base, actual)).changes, 0);
+  actual.data.people.A = 'otra';
+  actual.data.years[1300].mosaic = 'n'; actual.data.years[1301].mosaic = 'n';
+  actual.live = ['/es/persona/ana'];
+  const result = await compareSnapshots(base, actual);
+  assert.equal(result.changes, 3);
+  assert.match(result.lines.join('\n'), /Ana \(A\)/);
+  assert.match(result.lines.join('\n'), /1300–1301/);
+  assert.deepEqual(result.addresses, ['/es/persona/beatriz: sin página ni redirección']);
 });
 
 test('ordenar propiedades y migrar disputas no provoca un cambio histórico', () => {

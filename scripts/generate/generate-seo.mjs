@@ -1,9 +1,12 @@
 // 6.0.10: data for the static hub pages and sitemaps split by type.
 // 1. public/catalogos: the Spanish home, catalogues and the A–Z people index
 //    (both languages) as static page data.
-// 2. lastmod: the date a page's data last changed. src/data/sitemapLastmod.json
-//    keeps a hash per URL; a new or changed hash takes today's date. Commit the
-//    file after `npm run prebuild` so the dates stay stable between builds.
+// 2. lastmod: the date a page's data last changed, kept as a hash and a date per
+//    URL; a new or changed hash takes today's date. 9.0.0: the dates are no
+//    longer committed (every PR rewrote hundreds of lines and branches clashed).
+//    src/data/sitemapLastmod.json is a frozen seed (8.8.0); the production build
+//    (WORKERS_CI=1) also reads the dates the live site published in
+//    /sitemap-lastmod.json, and every build writes public/sitemap-lastmod.json.
 // 3. public/sitemap-full.xml (every URL, read by the static build) with lastmod,
 //    one sitemap per type in public/sitemaps/ and public/sitemap.xml as index.
 import fs from 'node:fs/promises';
@@ -46,7 +49,14 @@ await write('catalogos/index-en.json', {nombre: 'People from A to Z', slug: 'ind
 const xml = await fs.readFile(path.join(PUBLIC, 'sitemap-full.xml'), 'utf8');
 const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
 let previous = {};
-try { previous = JSON.parse(await fs.readFile(LASTMOD_FILE, 'utf8')); } catch { /* first run */ }
+try { previous = JSON.parse(await fs.readFile(LASTMOD_FILE, 'utf8')); } catch { /* no seed */ }
+if (process.env.WORKERS_CI === '1' || process.env.SITEMAP_LASTMOD_REMOTE === '1') {
+  try {
+    const response = await fetch(`${SITE_URL}/sitemap-lastmod.json`, {signal: AbortSignal.timeout(20000)});
+    if (response.ok) previous = {...previous, ...await response.json()};
+    console.log(`SEO: fechas publicadas leídas de ${SITE_URL}/sitemap-lastmod.json (${response.status})`);
+  } catch (error) { console.log(`SEO: sin fechas publicadas (${error.message}); se usa la semilla`); }
+}
 const lastmod = {};
 async function pageHash(pathname) {
   const route = staticRoute(pathname);
@@ -61,7 +71,7 @@ for (const url of urls) {
   const [oldHash, oldDate] = previous[pathname] || [];
   lastmod[pathname] = [hash, oldHash === hash && oldDate ? oldDate : today];
 }
-await fs.writeFile(LASTMOD_FILE, `${JSON.stringify(lastmod, null, 0).replace(/\],"/g, '],\n"')}\n`);
+await fs.writeFile(path.join(PUBLIC, 'sitemap-lastmod.json'), JSON.stringify(lastmod));
 
 // 3. Sitemaps.
 const GROUPS = [

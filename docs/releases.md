@@ -1,5 +1,7 @@
 # Versiones y GitHub Releases
 
+**Desde la 9.0.0** cada rama escribe su nota en [docs/cambios/](cambios/README.md) y el número se asigna al fusionar: el flujo «Publicar versión» crea la etiqueta y la [GitHub Release](https://github.com/mmm-source-create/ElArbolDeEuropa/releases) correspondiente. Esta lista y `docs/releases/` llegan hasta la 8.8.0.
+
 ## Serie 8
 
 - [8.8.0: los obispos de Utrecht (1198–1528), Guillermo I de Holanda y Carlos I de Baden](releases/8.8.0.md).
