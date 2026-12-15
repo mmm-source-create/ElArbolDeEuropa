@@ -4,6 +4,7 @@
 
 ## Serie 8
 
+- [8.8.1: el laboratorio 2 (ficha de Carlos V con el mapa de Moving Polygons) deja de dar 404](releases/8.8.1.md).
 - [8.8.0: los obispos de Utrecht (1198–1528), Guillermo I de Holanda y Carlos I de Baden](releases/8.8.0.md).
 - [8.7.3: Felipe V, duque de Anjou, y el escudo de la casa de Cilli](releases/8.7.3.md).
 - [8.7.2: guía del mapa más corta y agradecimientos en píldoras, con Moving Polygons](releases/8.7.2.md).

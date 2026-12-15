@@ -145,3 +145,8 @@ test('8.7.1: el capítulo, el play y el carrusel van en una columna junto al map
  }
  assert.match(embedUrl(MP_MAP, {controls: false}), /[?&]controls=0$/);
 });
+
+test('8.8.1: Cloudflare sirve la página de ambos laboratorios', () => {
+ const source = fs.readFileSync('scripts/prepare-cloudflare.mjs', 'utf8');
+ for (const route of ['/es/laboratorio/mapas-animados', '/en/lab/animated-maps', '/es/laboratorio/ficha-carlos-v', '/en/lab/charles-v-profile']) assert.ok(source.includes(`'${route}'`), route);
+});
