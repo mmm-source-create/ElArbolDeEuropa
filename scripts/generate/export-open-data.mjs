@@ -1,3 +1,4 @@
+import {execFileSync} from 'node:child_process';
 // Exportación de datos para colaboradores (7.10.x): personas, gobiernos, dinastías,
 // territorios y acontecimientos fechados, con IDs estables y slugs en español e inglés.
 // Uso: npm run generate && npm run export:data  →  exports/tree-of-europe-data.json
@@ -27,6 +28,11 @@ const [peopleEs, peopleEn, dynastiesEn, territoriesEn, pkg] = await Promise.all(
   catalogue('personas'), catalogue('people-en'), catalogue('dynasties-en'), catalogue('territories-en'),
   fs.readFile(path.join(projectRoot, 'package.json'), 'utf8').then(JSON.parse),
 ]);
+// 9.0.0: versions are git tags (vX.Y.Z) set when a branch is merged.
+function releaseVersion(fallback) {
+  try { return execFileSync('git', ['describe', '--tags', '--match', 'v[0-9]*', '--abbrev=0'], {cwd: projectRoot, stdio: ['ignore', 'pipe', 'ignore']}).toString().trim().replace(/^v/, ''); }
+  catch { return fallback; }
+}
 const esById = new Map(peopleEs.map(p => [p.id, p]));
 const enById = new Map(peopleEn.map(p => [p.id, p]));
 const dynastyByKey = new Map(dynastiesEn.map(d => [d.key, d]));
@@ -96,7 +102,7 @@ const missingSet = [...new Set(missing)];
 
 const out = {
   meta: {
-    project: 'Tree of Europe', site: SITE, version: pkg.version, generated: new Date().toISOString(),
+    project: 'Tree of Europe', site: SITE, version: releaseVersion(pkg.version), generated: new Date().toISOString(),
     terms: 'Shared for use in Moving Polygons maps. Credit "Data: Tree of Europe" with a link to treeofeurope.eu. Not for redistribution as a dataset or for building a separate genealogy product. Biographies, notes, portraits and coats of arms are not included.',
     ids: 'person.id, dynasty.key and territory.key are the stable identifiers. Slugs are derived from names and may change when a name is corrected; always map through this file. https://treeofeurope.eu/?persona=<id> resolves a person by id.',
     certainty: 'Dates carry certainty (documentada / inferida / aproximada…) and sources only where they have been reviewed; elsewhere they are null. Reign condition distinguishes effective rule from claims, regencies and disputes.',

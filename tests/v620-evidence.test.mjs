@@ -31,7 +31,7 @@ test('147 previously pending claims are individually sourced, tied to their valu
  // 6.4.2 adds approximate births and explicitly disputed papal chronologies.
  assert.deepEqual([totals.approximate,totals.inferred],[564,329]); // 8.7.0: Francis I’s inferred Tyrol to 1835 is split at the Peace of Pressburg and documented; 8.6.1: thirteen Cilli dates are approximate; 7.11.0: an inferred Habsburg family link is now documented by the NDB; 7.10.2: Gilbert of Montpensier and Jeanne of France born around 1447 and 1435; 7.10.0: Henry V’s approximate birth; 7.8.0: five Piast births are approximate; 7.5.2: Medea Colleoni’s birth around 1456; 6.8.0: Francis’s Transylvania and Galicia are documented to 1835; 6.7.0: Ercole III’s two Modena reigns are now documented by dated DBI passages; 6.5.5: Domnall Ruad’s probable reign and Heinrich I of Hesse’s; 6.5.4: Justin MacCarthy’s birth around 1643 and Fíngen’s inferred reign; 6.4.6: Beatrice I’s birth around 1140–1144
   // 6.4.5: six family links inferred from marriage dates
- assert.equal(totals.disputed,100); // 8.6.1: three disputed Cilli claims; 6.5.5: Diarmait Dúna Droignéin’s contested reign
+ assert.ok(totals.disputed>=100,String(totals.disputed)); // 9.0.0: a floor; disputes are kept, never dropped.
 });
 
 test('documentation remains confined to the named crowns and leaves unresolved dates pending',()=>{

@@ -76,7 +76,9 @@ test('SEO I: every published record URL keeps answering, checked on every build'
   assert.match(urlHistoryIssues(['/es/persona/matilde-de-inglaterra'], live)[0], /no está publicada/);
   const pkg = JSON.parse(read('package.json'));
   assert.match(pkg.scripts['build:artifacts'], /audit-url-history\.mjs/);
-  assert.match(pkg.scripts['baseline:regression'], /audit-url-history\.mjs --write/);
+  // 9.0.0: the frozen history is no longer rewritten; the comparison with main
+  // also checks every address that main served (scripts/audits/regresion.mjs).
+  assert.match(read('scripts/audits/regresion.mjs'), /addressIssues/);
   assert.match(read('scripts/build-cloudflare.mjs'), /audit-url-history\.mjs/);
 });
 

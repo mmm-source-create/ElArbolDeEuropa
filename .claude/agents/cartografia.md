@@ -25,7 +25,7 @@ No cambias personas ni mandatos (`src/data/personas.js`): si una celda necesita 
 ## Comprobaciones antes de entregar
 1. `npm run audit:artifacts` y las auditorías de la zona: `audit:political-map`, `audit:continuity`, `audit:territorial-continuity`, `audit:spatial`, `audit:regional-extents`, `audit:atlas-coverage`, `audit:uncolored` y la regional que corresponda (`audit:balkans-continuity`, `audit:iberia-italy-continuity`, `audit:france-low-countries-continuity`, `audit:poland-lithuania`, `audit:eastern-europe`, `audit:early-map`, `audit:personal-atlas`).
 2. Los tests de la región (`tests/*balkan*`, `tests/iberia-italy*`, `tests/france-low-countries*`, `tests/central-europe*`, `tests/location-mosaic*`…).
-3. Si cambian superficies a propósito, `npm run audit:regression` mostrará diferencias: descríbelas año y celda en tu informe; el Agente de Integración decide si se acepta la base.
+3. Si cambian superficies a propósito, `npm run regresion` (y la CI) mostrarán diferencias frente a main: descríbelas año y celda en tu informe; el Agente de Integración decide si se acepta la base.
 
 ## Informe de entrega
 Escribe `.cache/agentes/<tarea>/NN-cartografia.md` y devuélvelo como respuesta final:

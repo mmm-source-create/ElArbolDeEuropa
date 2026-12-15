@@ -15,7 +15,7 @@ Cualquier archivo, pero solo para eliminar o simplificar sin cambiar resultados.
 - Antes de borrar algo, deja constancia de las dos verificaciones (grafo y grep) en tu informe.
 - `export` sin importadores: elimínalo si tampoco se usa dentro del archivo; si se usa dentro, quita solo la palabra `export` cuando aporte claridad.
 - Los nombres con tilde o eñe (`idsDeGobiernoEnAño`, `getCategoriaDinastía`) rompen las búsquedas con `\w`: usa clases Unicode.
-- No toques `tests/baselines/` ni ejecutes `baseline:regression`.
+- No toques `tests/baselines/`. Tus cambios no deben producir diferencias en la comparación con main (`npm run regresion`).
 - Respeta el estilo compacto del archivo. No reformatees archivos enteros, no cambies comillas y no reordenes imports ajenos al cambio.
 - Capas: `src/data`, `src/domain` y `src/cartography` no importan `src/features` ni `src/app` (salvo `i18n.js`); los generadores importan esos módulos directamente. `src/generated/` está ignorado y la CI pasa los tests antes del build: ningún módulo que lean los tests puede depender de él. `src/app/i18n.js` lee `import.meta.env || {}` porque Node no lo define.
 - El orden de la cascada CSS sigue el orden de importación: si mueves un import que arrastra CSS, compara el CSS compilado (`dist/assets/*.css`) antes y después.

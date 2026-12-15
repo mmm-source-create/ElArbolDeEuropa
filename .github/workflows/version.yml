@@ -1,0 +1,25 @@
+name: Publicar versión
+# 9.0.0: el número de versión se asigna al fusionar, no al abrir la rama.
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency:
+  group: publicar-version
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+          fetch-tags: true
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
+      - name: Etiquetar y publicar las notas nuevas
+        run: node scripts/release/publicar-version.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -10,14 +10,14 @@ Detente en el primer paso rojo, salvo que te pidan el informe completo.
 1. `npm run audit:data-contract` y `npm run audit:security`
 2. `npm run audit:build` (auditorías de personas, territorios, mapa, continuidad, sucesiones, coronas y artefactos; las salidas van a `.cache/audits/`)
 3. `npm test` (unos 520 tests, ~5 min; lanza el comando en segundo plano y espera a que termine)
-4. `npm run build` (prebuild + Vite + prerender SSG + `audit:regression` + `audit:regression:public`). El criterio de aceptación es «0 diferencias» en las dos regresiones.
+4. `npm run build` (prebuild + Vite + prerender SSG) y `npm run regresion` (comparación con `origin/main`). Toda diferencia que informe debe estar explicada por la nota de `docs/cambios/` y los informes de los agentes; una dirección publicada que deja de responder es siempre ROJO.
 5. Opcional, si cambió una ficha pública: `npm run ssg:sample` y `EADE_SSG_SAMPLE=.ssg-sample node --import ./tests/jsx-loader.mjs --test tests/hydration.test.mjs`
 
 Para una comprobación rápida de un solo agente, ejecuta solo los tests que te indiquen: `node --import ./tests/jsx-loader.mjs --test tests/<archivo>.test.mjs`.
 
 ## Prohibido
 - Editar código, datos, tests o bases.
-- Ejecutar `npm run baseline:regression` o cualquier comando con `--write` o `--write-baseline`.
+- Ejecutar cualquier comando con `--write` o `--write-baseline`.
 - Dar por buena una regresión con diferencias.
 
 ## Cómo asignas cada fallo

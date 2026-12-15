@@ -10,7 +10,8 @@ permissions:
   contents: read
 concurrency:
   group: validacion-${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  # 9.0.0: on main every run leaves the regression snapshot of its commit.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
   validar:
     name: Tests y build
@@ -18,6 +19,9 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          # The pull request merge commit and its first parent, main.
+          fetch-depth: 2
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version-file: .nvmrc
@@ -28,6 +32,35 @@ jobs:
       - run: npm run audit:security
       - run: npm test
       - run: npm run build
+      # 9.0.0 · Regresión contra main (scripts/audits/regresion.mjs, docs/cambios/README.md).
+      - name: Foto de regresión de este commit
+        run: node --import ./tests/jsx-loader.mjs scripts/audits/regresion.mjs --foto .cache/regresion/actual.json
+      - name: Guardar la foto de main
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: cp .cache/regresion/actual.json .cache/regresion/base.json
+      - name: Subir la foto de main a la caché
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: .cache/regresion/base.json
+          key: regresion-${{ github.sha }}
+      - name: Commit base de la PR
+        id: base
+        if: github.event_name == 'pull_request'
+        run: echo "sha=$(git rev-parse HEAD^1)" >> "$GITHUB_OUTPUT"
+      - name: Foto de main en la caché
+        id: foto-base
+        if: github.event_name == 'pull_request'
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: .cache/regresion/base.json
+          key: regresion-${{ steps.base.outputs.sha }}
+      - name: Construir la foto de main si no está en la caché
+        if: github.event_name == 'pull_request' && steps.foto-base.outputs.cache-hit != 'true'
+        run: node --import ./tests/jsx-loader.mjs scripts/audits/regresion.mjs --construir-base HEAD^1 --salida .cache/regresion/base.json
+      - name: Comparar con main
+        if: github.event_name == 'pull_request'
+        run: node --import ./tests/jsx-loader.mjs scripts/audits/regresion.mjs --base .cache/regresion/base.json --actual .cache/regresion/actual.json
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version-file: .python-version
@@ -40,7 +73,7 @@ jobs:
           .venv-cartography/bin/python -m pip check
           npm run cartography:check
       - name: Conservar fuentes, mapas y resultados revisados
-        run: git diff --exit-code -- data/cartography labs/cartography docs/reports/reviewed docs/atlas-continuity-audit.json docs/atlas-continuity-audit.md tests/baselines
+        run: git diff --exit-code -- data/cartography labs/cartography docs/reports/reviewed docs/atlas-continuity-audit.json docs/atlas-continuity-audit.md tests/baselines/published-urls.txt tests/baselines/v5-legacy-formats.json
       - run: npm run ssg:sample
       - name: Hidratar una muestra de fichas reales
         run: node --import ./tests/jsx-loader.mjs --test tests/hydration.test.mjs

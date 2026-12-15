@@ -1,5 +1,7 @@
 # Versiones y GitHub Releases
 
+**Desde la 9.0.0** cada rama escribe su nota en [docs/cambios/](cambios/README.md) y el número se asigna al fusionar: el flujo «Publicar versión» crea la etiqueta y la [GitHub Release](https://github.com/mmm-source-create/ElArbolDeEuropa/releases) correspondiente. Esta lista y `docs/releases/` llegan hasta la 8.8.0.
+
 ## Serie 8
 
 - [8.8.1: el laboratorio 2 (ficha de Carlos V con el mapa de Moving Polygons) deja de dar 404](releases/8.8.1.md).

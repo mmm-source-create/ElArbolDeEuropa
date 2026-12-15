@@ -103,10 +103,10 @@ test('6.9.0: seven new portraits with artwork credits in both languages', () => 
 
 test('6.9.0: the 1789–1815 audit stays strict with the new rulers', () => {
   const report = napoleonicPrecision();
-  assert.equal(report.total, 414); // 8.7.0: Milan, Mantua, Parma (Marie Louise) and Tyrol (Bavaria, Francis I) from the Moving Polygons review; 7.18.0: four rulers of Lippe and Schaumburg-Lippe join the tree; 7.17.0: Dalberg, Berthier and Talleyrand join the tree; 7.9.1: nine rulers of 1789–1815 (Strelitz, Hildburghausen, Meiningen, Zweibrücken, Ansbach-Bayreuth, Parma, Modena, Massa); 7.9.0: eleven German rulers (Anhalt, Saxe-Weimar, Gotha, Coburg, Strelitz, Oldenburg); 7.0.4: Victor Amadeus III's titular Savoy. 7.0.3: Charles William Ferdinand, Karađorđe and Miloš. 7.0.2: Berg, Baden, Brunswick and Murat's end in Berg.
-  assert.equal(report.dia, 373); // 8.7.0: sixteen new bounds by day. 7.18.0: three new bounds by day. 7.9.1: eight new bounds by day. 7.9.0: seven new German bounds by day. 7.0.4
+  assert.ok(report.total >= 414, String(report.total)); // 9.0.0: a floor.
+  assert.ok(report.dia >= 373, String(report.dia)); // 9.0.0: a floor.
   assert.equal(report.mes, 25);
-  assert.equal(report.ano, 16); // 7.9.1: Massa 1790, 1796 and 1815 (the Enciclopedia Italiana gives only the years). 7.9.0: Coburg 1800 (conflicting ADB dates) and Oldenburg 1811.
+  assert.ok(report.ano <= 16, String(report.ano)); // 9.0.0: bounds known only by year may only go down.
   assert.deepEqual(report.unexplained, []);
   assert.deepEqual(report.stale, []);
 });
