@@ -4,6 +4,7 @@ import {readFileSync} from 'node:fs';
 import {conyugesDe, gobiernosDe, territoriosDe, intervalosDisputadosDe} from '../src/domain/genealogy/personAccessors.js';
 import {PERSONAS} from '../src/data/personas.js';
 import {readPersonLiteral} from '../scripts/schema/read-contract-data.mjs';
+import {aplicarLotes} from '../src/lotes/index.js';
 import {personClaims} from '../src/evidence/claims.js';
 import {mapAuthoritiesForPerson} from '../src/cartography/mapAuthorities.js';
 import {authorityKind} from '../src/domain/government/authorityKind.js';
@@ -15,7 +16,8 @@ import {createElement} from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';
 import BioDiscovery from '../src/features/atlas/BioDiscovery.jsx';
 
-const source = readPersonLiteral(readFileSync(new URL('../src/data/personas.js', import.meta.url), 'utf8'));
+// 9.1.0: personas.js plus the batches of src/lotes/.
+const source = aplicarLotes(readPersonLiteral(readFileSync(new URL('../src/data/personas.js', import.meta.url), 'utf8')));
 
 test('las lecturas opcionales no añaden campos ni convierten ausencia en un dato histórico', () => {
   const person = Object.freeze({id: 'A', documentacion: {ausencias: {padres: 'unknown'}}});

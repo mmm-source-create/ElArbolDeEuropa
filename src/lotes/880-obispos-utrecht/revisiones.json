@@ -1,5 +1,4 @@
-// 8.8.0: bishops of Utrecht (1198–1528), William I of Holland, Charles I of Baden and their families.
-export const RELEASE_880_REVIEWS={
+{
  "person:DIRKAREUTR:government:Principado episcopal de Utrecht:1198:1212:Príncipe-obispo": {
   "reviewedAt": "2026-12-14",
   "editor": "El Árbol de Europa",
@@ -1381,4 +1380,4 @@ export const RELEASE_880_REVIEWS={
    }
   ]
  }
-};
+}
