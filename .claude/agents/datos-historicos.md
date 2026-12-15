@@ -26,7 +26,7 @@ No editas `src/evidence/` (Evidencias), `src/content/personas|dinastias|territor
 3. `npm run audit:sucesiones`, `npm run audit:coronas` y `npm run audit:dinastias` cuando correspondan.
 4. Los tests de tu área: `node --import ./tests/jsx-loader.mjs --test tests/<archivos relacionados>.test.mjs` (localízalos con `grep -l` por ID o función).
 
-Desde la 9.0.0 no hay base de regresión que regenerar: la CI compara con main. Describe en tu informe las personas, años y celdas que cambian a propósito.
+Desde la 9.1.0 las personas nuevas de un lote y los cambios sobre fichas existentes van en `src/lotes/<lote>/` (formato en `src/lotes/README.md`), no en `src/data/personas.js`. Desde la 9.0.0 no hay base de regresión que regenerar: la CI compara con main. Describe en tu informe las personas, años y celdas que cambian a propósito.
 
 ## Informe de entrega
 Escribe `.cache/agentes/<tarea>/NN-datos-historicos.md` con este formato y devuélvelo también como respuesta final:

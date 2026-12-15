@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
 import {TERRITORIOS} from '../../src/data/territorios.js';
+import {aplicarLotes} from '../../src/lotes/index.js';
 
 export const projectRoot = fileURLToPath(new URL('../../', import.meta.url));
 export const readJson = async relative => JSON.parse(await fs.readFile(new URL(relative, new URL('../../', import.meta.url)), 'utf8'));
@@ -23,6 +24,7 @@ export async function readContractData() {
     readJson('data/cartography/corridor-locations.json'),
     readJson('data/cartography/location-inventory.json'),
   ]);
-  return {people: readPersonLiteral(source), territories: TERRITORIOS, mapData,
+  // 9.1.0: the batches of src/lotes/ are part of the data under contract.
+  return {people: aplicarLotes(readPersonLiteral(source)), territories: TERRITORIOS, mapData,
     locationIds: new Set(inventory.cells.map(cell => cell.id))};
 }

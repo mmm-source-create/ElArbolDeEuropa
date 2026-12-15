@@ -1,9 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {PERSONAS} from '../src/data/personas.js';
-import {V880_RECORDS} from '../src/content/v880/index.js';
+import {LOTES} from '../src/lotes/index.js';
 import {personClaims} from '../src/evidence/claims.js';
-import {RELEASE_880_REVIEWS} from '../src/evidence/release880Reviews.js';
+// 9.1.0: the batch lives in src/lotes/880-obispos-utrecht/.
+const LOTE = LOTES.find(lote => lote.nombre === '880-obispos-utrecht');
+const V880_RECORDS = LOTE.fichas, RELEASE_880_REVIEWS = LOTE.revisiones;
 
 const byId = new Map(PERSONAS.map(p => [p.id, p]));
 const U = 'Principado episcopal de Utrecht';
