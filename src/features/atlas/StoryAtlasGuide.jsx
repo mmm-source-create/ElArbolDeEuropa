@@ -1,15 +1,14 @@
 import StoryArtworks from '../stories/StoryArtworks.jsx';
 import {useEffect,useRef} from 'react';
 import {ArrowLeft,ArrowRight,BookOpen,Crosshair,X} from 'lucide-react';
-import {ENGLISH_STORIES} from '../english/storyContent.js';
-import runtime from '../../generated/englishStoriesRuntime.json' with {type:'json'};
+import {englishStoryRuntime,englishStoryContent} from '../english/v6/englishRuntime.js';
 import './story-atlas.css';
 import ProgressMeter from '../../ui/ProgressMeter.jsx';
 
 export default function StoryAtlasGuide({story,index,returnPath,count,onStep,onCenter,onExit,onPerson}) {
  const reading=useRef(null);
  useEffect(()=>{if(reading.current)reading.current.scrollTop=0;},[story.id,index]);
- const en=returnPath?.startsWith('/en/'),translation=en?ENGLISH_STORIES[story.id]:null,v6=en?runtime.stories[story.id]?.content:null,step=story.pasos[index];
+ const en=returnPath?.startsWith('/en/'),translation=en?englishStoryContent(story.id):null,v6=en?englishStoryRuntime(story.id)?.content:null,step=story.pasos[index];
  if(!step)return null;
  const title=v6?.titulo||translation?.title||story.titulo,chapter=translation?.chapters[index],v6step=v6?.pasos?.[index],heading=v6step?.titulo||chapter?.[0]||step.titulo,text=v6step?.texto||chapter?.[1]||step.texto;
  return <section className="story-atlas-guide" aria-label={en?'Story in the Atlas':'Historia en el Atlas'}>

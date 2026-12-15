@@ -4,7 +4,7 @@ import {rutasEntre,tipoRelacionEntre} from '../../domain/genealogy/relationshipG
 import {normalizarBusquedaPublica} from '../../domain/people/personLabels.js';
 import {CONNECTION_LIMIT,connectionUrl} from './connectionTree.js';
 import './connections.css';
-import {englishLabel} from '../english/v6/atlasPresentation.js';
+import {englishLabel} from '../english/v6/englishRuntime.js';
 export default function ConnectionControls({people,graph,ids,onChange,criterion,onCriterion,result,onSelect,locale='es'}) {
  const en=locale==='en',tr=(es,english)=>en?english:es;
  const relation=value=>en?({'padre':'father','madre':'mother','hijo':'child','hija':'child','cónyuge':'spouse','amante':'lover','pariente':'relative'}[value]||englishLabel(value)):value;

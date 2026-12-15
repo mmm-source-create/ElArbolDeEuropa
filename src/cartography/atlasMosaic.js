@@ -1,7 +1,7 @@
 import {PERSONAS} from '../data/personas.js';
 import {idsDeGobiernoEnAño} from './kingdomMaps.js';
 import {listaReinados, reinadoEsEfectivo} from '../domain/government/reigns.js';
-import {personClaims} from '../evidence/claims.js';
+import {evidenceReady, personClaims} from '../evidence/evidenceRuntime.js';
 import {mapLocationsForGovernment, pilotJurisdictionsFor, reviewedLayerCovered} from './locationMapPilot.js';
 import {compareEs, mosaicPalette, politicalMosaicAt} from './locationMosaic.js';
 import {isCompletionSupplement} from './regions/germanyCompletionRoutes.js';
@@ -14,8 +14,13 @@ function entriesByNameFor(data) {
   if (!entriesByNameCache.has(data)) entriesByNameCache.set(data, new Map(entriesFor(data).map(entry => [entry.name, entry])));
   return entriesByNameCache.get(data);
 }
-const evidenceByPerson = new Map(PERSONAS.map(person => [person.id, new Map(personClaims(person)
-  .filter(claim => claim.field === 'Gobierno').map(claim => [claim.value, claim]))]));
+// 9.3: built on first use once the evidence is there (see evidenceRuntime.js).
+let evidenceByPersonMemo = null;
+function evidenceByPerson() {
+  if (!evidenceReady()) return new Map();
+  return evidenceByPersonMemo ||= new Map(PERSONAS.map(person => [person.id, new Map(personClaims(person)
+    .filter(claim => claim.field === 'Gobierno').map(claim => [claim.value, claim]))]));
+}
 
 // The palette depends only on the map data and the people list. The annual
 // panorama asks for it on every redraw, so keep one per data/people pair.
@@ -45,7 +50,7 @@ function approximateGovernmentLayers(data, people, year, directByLocation, palet
 
   for (const person of people) {
     const claims = people === PERSONAS
-      ? evidenceByPerson.get(person.id) || new Map()
+      ? evidenceByPerson().get(person.id) || new Map()
       : new Map(personClaims(person).filter(claim => claim.field === 'Gobierno')
         .map(claim => [claim.value, claim]));
     for (const government of listaReinados(person)) {

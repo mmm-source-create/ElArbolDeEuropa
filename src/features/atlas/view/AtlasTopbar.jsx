@@ -8,7 +8,7 @@ import {civilRange} from '../../../domain/time/dayModel.js';
 import {isMonthlyYear, formatAtlasDate, formatMonth, stepAtlasDate} from '../../../domain/time/atlasDate.js';
 import {describeChange} from '../EuropeDateBar.jsx';
 import {translatedEquivalent} from '../../english/routes.js';
-import {englishLabel} from '../../english/v6/atlasPresentation.js';
+import {englishLabel} from '../../english/v6/englishRuntime.js';
 
 // Barra de trabajo: búsqueda, año, filtros activos y modos.
 export default function AtlasTopbar({vm, searchOpen, searchResults, setSearchOpen}) {

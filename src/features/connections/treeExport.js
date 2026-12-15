@@ -8,7 +8,7 @@ import {territoriosDe} from '../../domain/genealogy/personAccessors.js';
 import {SITE_NAME, DEFAULT_SITE_URL} from '../../app/siteConfig.js';
 import {documentaryLife} from '../../domain/time/documentaryDates.js';
 import {selectionLayout,edgePath} from './selectionLayout.js';
-import {englishLabel} from '../english/v6/atlasPresentation.js';
+import {englishLabel} from '../english/v6/englishRuntime.js';
 const escape=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
 export function wrapName(name,limit=25){
  const lines=[];let line='';

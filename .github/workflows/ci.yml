@@ -32,6 +32,8 @@ jobs:
       - run: npm run audit:security
       - run: npm test
       - run: npm run build
+      - name: Peso del arranque del Atlas
+        run: node scripts/audits/peso-atlas.mjs
       # 9.0.0 · Regresión contra main (scripts/audits/regresion.mjs, docs/cambios/README.md).
       - name: Foto de regresión de este commit
         run: node --import ./tests/jsx-loader.mjs scripts/audits/regresion.mjs --foto .cache/regresion/actual.json

@@ -6,7 +6,7 @@ import {coverageReport,coverageTasks,PILOT_PERSON_IDS} from '../evidence/claims.
 import {slugBasePersona,slugPublico} from '../domain/people/personLabels.js';
 import './evidence.css';
 import {translatedEquivalent} from '../features/english/routes.js';
-import {englishLabel,englishNote} from '../features/english/v6/atlasPresentation.js';
+import {englishLabel,englishNote} from '../features/english/v6/englishRuntime.js';
 
 export default function CoverageDialog({onClose,locale='es'}) {
   const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value,note=value=>en?englishNote(value):value;

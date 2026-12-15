@@ -5,7 +5,7 @@ import {AUTHORITY_LABELS} from '../../cartography/mapAuthorities.js';
 import {COLLECTIVE_AUTHORITIES} from '../../cartography/politicalMapIndex.js';
 import {componentesDe} from '../../data/territorios.js';
 import {FILTER_REGIONS,regionResolver} from '../../domain/filters/filterRegions.js';
-import {englishLabel,englishNote} from '../english/v6/atlasPresentation.js';
+import {englishLabel,englishNote} from '../english/v6/englishRuntime.js';
 import {translatedEquivalent} from '../english/routes.js';
 import {civilRange, mandatoEnDia} from '../../domain/time/dayModel.js';
 import {formatMonth} from '../../domain/time/atlasDate.js';

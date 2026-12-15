@@ -2,11 +2,17 @@ import AtlasSkeleton from './AtlasSkeleton.jsx';
 import {useEffect, useState} from 'react';
 import treeBaseUrl from '../../generated/treeBase.json?url';
 import {loadJsonAsset} from '../../utils/loadAsset.js';
+import {loadEnglishPresentation} from '../english/v6/englishRuntime.js';
+import {localeDesdePath} from '../../app/i18n.js';
 const EMPTY_TREE_BASE = {gen:{}, rows:[], layout:{positions:{}, pairContacts:{},
   units:[], rowUnits:[], rowBands:[], rowHeights:[], width:1200, height:600}};
 let explorerRequest;
 function loadExplorer() {
-  return explorerRequest ||= import('./Explorer.jsx').catch(error => {
+  // The English vocabulary travels apart from the Atlas; an English Atlas
+  // mounts only once both have arrived, so it never shows Spanish labels.
+  const english = typeof window !== 'undefined' && localeDesdePath(window.location.pathname) === 'en';
+  return explorerRequest ||= Promise.all([import('./Explorer.jsx'), english ? loadEnglishPresentation() : null])
+    .then(([module]) => module).catch(error => {
     explorerRequest = null; throw error;
   });
 }

@@ -6,7 +6,7 @@ import {ACCENTS, SIN_FECHA} from '../atlasModel.js';
 import {nRomano} from '../timelineUtils.js';
 import {Chip} from '../ExplorerPrimitives.jsx';
 import SegmentedControl from '../../../ui/SegmentedControl.jsx';
-import {englishLabel} from '../../english/v6/atlasPresentation.js';
+import {englishLabel} from '../../english/v6/englishRuntime.js';
 
 const TERRITORY_FILTER_MODES=[{value:'associated',label:'Vinculados'},{value:'government',label:'Gobernaban en el año'}];
 

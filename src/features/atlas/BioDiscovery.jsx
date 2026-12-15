@@ -1,7 +1,6 @@
 import {territoriosDe} from '../../domain/genealogy/personAccessors.js';
 import { useMemo } from "react";
-import {ENGLISH_STORIES} from '../english/storyContent.js';
-import runtime from '../../generated/englishStoriesRuntime.json' with {type:'json'};
+import {englishStoryRuntime,englishStoryContent} from '../english/v6/englishRuntime.js';
 
 export default function BioDiscovery({
   persona,
@@ -19,7 +18,7 @@ export default function BioDiscovery({
   locale='es',
 }) {
   const en=locale==='en',tr=(es,english)=>en?english:es;
-  const storyTitle=story=>en?(runtime.stories[story.id]?.content?.titulo||ENGLISH_STORIES[story.id]?.title||story.titulo):story.titulo;
+  const storyTitle=story=>en?(englishStoryRuntime(story.id)?.content?.titulo||englishStoryContent(story.id)?.title||story.titulo):story.titulo;
   const sugerencias = useMemo(() => {
     if (!persona) return { epoca: [], historias: [] };
     const familia = new Set([

@@ -1,5 +1,5 @@
 import stories from '../../generated/europeStoryLabels.json' with {type:'json'};
-import {englishLabel} from './v6/atlasPresentation.js';
+import {englishLabel} from './v6/englishRuntime.js';
 
 export const englishStoryTitle = story => stories[story.id]?.title || englishLabel(story.titulo);
 export function englishProtagonistReason(text, relatedStories) {

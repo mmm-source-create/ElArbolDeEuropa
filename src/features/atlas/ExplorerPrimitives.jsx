@@ -3,7 +3,7 @@ import {formatHistoricalDate, calendarLabel, historicalDay} from '../../domain/t
 import StoryCollectionTags from '../stories/StoryCollectionTags.jsx';
 import {governmentSummary} from '../../domain/government/governmentPresentation.js';
 import {territoriosDe} from '../../domain/genealogy/personAccessors.js';
-import { SOURCE_GROUPS, SOURCE_METHOD } from "../../content/sources.js";
+import { useEvidence } from "./useEvidence.js";
 import React, { useState } from "react";
 import { ArrowRight, BookOpen, ChevronDown, ChevronRight, ExternalLink, Flag, Heart, Mail, Scale, X } from "lucide-react";
 import { PERSONAS } from "../../data/personas.js";
@@ -14,9 +14,7 @@ import { CORRECTORES, CORREOS_CORRECCIONES } from "./atlasModel.js";
 import { HIJOS_POR_ID, listaAmantes, listaConyuges } from "../../domain/genealogy/relations.js";
 import { rutaEntidadLocalizada } from "./atlasRoutes.js";
 import { slugPublico } from "../../domain/people/personLabels.js";
-import {englishLabel} from '../english/v6/atlasPresentation.js';
-import {ENGLISH_STORIES} from '../english/storyContent.js';
-import englishStoriesRuntime from '../../generated/englishStoriesRuntime.json' with {type:'json'};
+import {englishLabel,englishStoryRuntime,englishStoryContent} from '../english/v6/englishRuntime.js';
 
 export function Chip({ label, active, onClick, color, small = false }) {
   const red = parseInt(color?.slice(1, 3) || '5c', 16);
@@ -135,8 +133,10 @@ function calcularEstadisticas(personas) {
 
 export function ModalProyecto({ seccion, onClose, persona, personasVista = PERSONAS, onStartHistoria, onOpenCoverage, locale='es' }) {
   const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value;
-  const storyCopy=story=>en?(englishStoriesRuntime.stories[story.id]?.content||ENGLISH_STORIES[story.id]||{}):{};
+  const storyCopy=story=>en?(englishStoryRuntime(story.id)?.content||englishStoryContent(story.id)||{}):{};
   const [alcanceEstadisticas, setAlcanceEstadisticas] = useState("base");
+  // 9.3: the bibliography travels with the evidence, downloaded apart.
+  const evidence = useEvidence(seccion === "fuentes");
   if (!seccion) return null;
   const correos = CORREOS_CORRECCIONES.filter(Boolean);
   const correoPrincipal = correos[0] || "";
@@ -222,12 +222,13 @@ export function ModalProyecto({ seccion, onClose, persona, personasVista = PERSO
               <div className="project-section-icon"><BookOpen size={17} /></div>
               <p className="project-lead">{tr('El Árbol de Europa se construye como una base de síntesis: combina repertorios genealógicos, biografías académicas, archivos, instituciones culturales y páginas oficiales de casas reinantes. Cuando una filiación, una fecha o un reinado es discutido, se contrasta el dato con varias referencias antes de incorporarlo.','The Tree of Europe is built as a synthesis database, combining genealogical reference works, academic biographies, archives, cultural institutions and official pages of reigning houses. When a relationship, date or reign is disputed, it is checked against several references before being included.')}</p>
 
-              {SOURCE_GROUPS.map(group => <React.Fragment key={group.title}>
+              {!evidence && <p className="project-muted" role="status">{tr('Cargando la bibliografía…','Loading the bibliography…')}</p>}
+              {(evidence?.SOURCE_GROUPS || []).map(group => <React.Fragment key={group.title}>
                 <h3>{term(group.title)}</h3>
                 <ul className="project-source-list">{group.sources.map(source => <li key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{term(source.titulo)} <ExternalLink size={12} /></a>{source.nota && <span>{term(source.nota)}</span>}</li>)}</ul>
               </React.Fragment>)}
               <h3>{tr('Criterios de trabajo','Working principles')}</h3>
-              <ul className="project-method-list">{SOURCE_METHOD.map(text => <li key={text}>{term(text)}</li>)}</ul>
+              <ul className="project-method-list">{(evidence?.SOURCE_METHOD || []).map(text => <li key={text}>{term(text)}</li>)}</ul>
             </>
           )}
 

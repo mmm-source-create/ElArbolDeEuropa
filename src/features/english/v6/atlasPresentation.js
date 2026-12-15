@@ -4,6 +4,9 @@ import {englishSourceTitle} from '../v535Vocabulary.js';
 import profilesRuntime from '../../../generated/englishProfilesRuntime.json' with {type:'json'};
 import {PROFILE_LABELS,PROFILE_NOTES,translatedProfileText} from '../profileVocabulary.js';
 import {CLAIM_TEXTS_621} from '../claimTexts621.js';
+export {ENGLISH_PROFILE_PORTRAITS} from '../profilePortraits.js';
+export {ENGLISH_STORIES} from '../storyContent.js';
+export {default as ENGLISH_STORIES_RUNTIME} from '../../../generated/englishStoriesRuntime.json' with {type:'json'};
 
 const claimsCache=new WeakMap();
 function localizeClaims() {
