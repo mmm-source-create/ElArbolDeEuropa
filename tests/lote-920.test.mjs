@@ -41,3 +41,15 @@ test('9.6: new people have bilingual biographies and every new claim is document
     }
   }
 });
+
+test("9.7: the Nemanjić branches of Zeta and Syrmia and Milutin's wives", () => {
+  assert.equal(byId.get('DJORDJEZETA').padre, 'VUKANSER');
+  assert.equal(byId.get('STEFANVLAD2SIR').padre, 'DRAGUTINSER');
+  assert.equal(byId.get('STEFANKONSTSER').madre, 'ANATERTERSER');
+  assert.equal(byId.get('ANANEDASERBUL').madre, 'JELISAVETAHUNSER');
+  for (const id of ['ANATERTERSER', 'JELISAVETAHUNSER', 'SIMONIDASER']) assert(conyugesDe(byId.get('MILUTINSER')).includes(id), id);
+  assert(byId.get('VUKANSER').gobiernos.some(g => g.territorio === 'Zeta' && g.desde === 1190));
+  const L = lote('960-nemanjic-ramas');
+  assert.equal(Object.keys(L.fichas).length, 6);
+  for (const key of Object.keys(L.revisiones)) assert.equal(personClaims(byId.get(key.split(':')[1])).find(c => c.id === key)?.certainty, 'documented', key);
+});
