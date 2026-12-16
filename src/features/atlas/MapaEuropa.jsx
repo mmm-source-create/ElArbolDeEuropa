@@ -16,8 +16,11 @@ import {
   ZoomOut,
   X,
 } from "lucide-react";
-import locationsSvgUrl from "../../../data/cartography/euv-locations-crop.svg?url";
-import locationsDataUrl from "../../../data/cartography/corridor-locations.json?url";
+// Atlas 2nd pass: browser copies written by generate-map-assets.mjs. The map
+// layers come without their sources, which load only to inspect a region.
+import locationsSvgUrl from "../../generated/euv-locations-crop.svg?url";
+import locationsDataUrl from "../../generated/corridorLocations.json?url";
+import locationSourcesUrl from "../../generated/corridorSources.json?url";
 import burgundianDataUrl from "../../../data/cartography/burgundian-locations.json?url";
 // 6.4.0: what the common map paints in every cell, precomputed at build time.
 import commonMapUrl from "../../generated/commonMapTimeline.json?url";
@@ -30,6 +33,7 @@ import {civilRange, civilDay, personaEnDia} from '../../domain/time/dayModel.js'
 import { loadTextAsset, loadJsonAsset, forgetTextAsset } from "../../utils/loadAsset.js";
 import { clampMapViewBox, clipMapToBounds, fittedMapViewBox, mapControlLimits, resizeMapViewBox, zoomMapViewBox } from "./mapViewport.js";
 import { pilotImperialFrameFor, pilotLocationContext, mapSourceReference } from "../../cartography/locationMapPilot.js";
+import { withLayerSources } from "../../cartography/layerSources.js";
 import { buildPoliticalMapIndex, inspectMapRegion, mapAuthoritySources } from "../../cartography/politicalMapIndex.js";
 import { useEvidence } from "./useEvidence.js";
 import { AUTHORITY_LABELS, mapAuthoritiesForPerson, mapAuthoritiesAcrossLife } from "../../cartography/mapAuthorities.js";
@@ -158,18 +162,27 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
   // 9.3: the inspected region lists the sources of each government; they come
   // with the evidence, so the index is rebuilt once it arrives.
   const evidence = useEvidence(Boolean(selectedRegionId));
+  // Atlas 2nd pass: the sources of the map layers, joined back on first inspection.
+  const [layerSources, setLayerSources] = useState(null);
+  useEffect(() => {
+    if (!selectedRegionId || layerSources) return undefined;
+    let cancelled = false;
+    loadJsonAsset(locationSourcesUrl).then(sources => { if (!cancelled) setLayerSources(sources); }).catch(() => {});
+    return () => { cancelled = true; };
+  }, [selectedRegionId, layerSources]);
+  const inspectionData = useMemo(() => withLayerSources(pilotData, layerSources), [pilotData, layerSources]);
   const politicalIndex = useMemo(() => selectedRegionId && Number.isInteger(anioGlobal)
-    ? buildPoliticalMapIndex(PERSONAS, anioGlobal, pilotData, {includeClaims: true, includeDependencies: true, day: monthDay}) : new Map(), [selectedRegionId, anioGlobal, pilotData, monthDay, evidence]);
+    ? buildPoliticalMapIndex(PERSONAS, anioGlobal, inspectionData, {includeClaims: true, includeDependencies: true, day: monthDay}) : new Map(), [selectedRegionId, anioGlobal, inspectionData, monthDay, evidence]);
   const inspectedRegion = useMemo(() => selectedRegionId && Number.isInteger(anioGlobal)
-    ? inspectMapRegion(selectedRegionId, anioGlobal, politicalIndex, pilotData, monthDay) : null,
-  [selectedRegionId, anioGlobal, politicalIndex, pilotData, monthDay]);
+    ? inspectMapRegion(selectedRegionId, anioGlobal, politicalIndex, inspectionData, monthDay) : null,
+  [selectedRegionId, anioGlobal, politicalIndex, inspectionData, monthDay]);
   // Dragging re-renders on every pointer move; keep the region context stable.
   const pilotContext = useMemo(() => selectedRegionId && Number.isInteger(anioGlobal)
-    ? pilotLocationContext(pilotData, selectedRegionId, anioGlobal, seleccion?.id, monthDay) : [],
-  [selectedRegionId, anioGlobal, pilotData, seleccion?.id, monthDay]);
+    ? pilotLocationContext(inspectionData, selectedRegionId, anioGlobal, seleccion?.id, monthDay) : [],
+  [selectedRegionId, anioGlobal, inspectionData, seleccion?.id, monthDay]);
   // 7.0.1: every dated change of the selected cell in 1801–1815.
   const cellHistory = useMemo(() => selectedRegionId && pilotData && anioGlobal >= 1789 && anioGlobal <= 1815
-    ? napoleonicCellHistory(pilotData, selectedRegionId) : [], [selectedRegionId, pilotData, anioGlobal]);
+    ? napoleonicCellHistory(inspectionData, selectedRegionId) : [], [selectedRegionId, inspectionData, anioGlobal]);
   const shownDay = chosenMonth ? civilRange(chosenMonth).last : Number.isInteger(anioGlobal) ? civilRange(String(anioGlobal)).last : null;
   const seleccionEnDia = useMemo(() => personaEnDia(seleccion, monthDay), [seleccion, monthDay]);
   const activeGroups = seleccion && Number.isFinite(anioGlobal)
