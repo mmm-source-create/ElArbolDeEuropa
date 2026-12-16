@@ -23,12 +23,10 @@ import {rutaEntidadLocalizada, slugPersonaPorLocale} from '../atlasRoutes.js';
 import {slugPublico} from '../../../domain/people/personLabels.js';
 import {nombrePrincipal, sobrenombreDePersona, formatoFechas, nRomano} from '../timelineUtils.js';
 import EvidencePanel from '../../../components/EvidencePanel.jsx';
-import {personClaims} from '../../../evidence/claims.js';
-import {sourcesForPerson} from '../../../content/sources.js';
+import {useEvidence} from '../useEvidence.js';
 import SegmentedControl from '../../../ui/SegmentedControl.jsx';
-import {englishLabel,englishProfileFor} from '../../english/v6/atlasPresentation.js';
+import {englishLabel,englishProfileFor,englishProfilePortraits} from '../../english/v6/englishRuntime.js';
 import {localizedPortrait} from '../../english/imageCredits.js';
-import {ENGLISH_PROFILE_PORTRAITS} from '../../english/profilePortraits.js';
 import {translatedEquivalent} from '../../english/routes.js';
 
 const bioOptions = en => ['resumen','familia','coronas','historias','fuentes'].map((value,index)=>({value,label:(en?['Summary','Family','Crowns','Stories','Sources']:['Resumen','Familia','Coronas','Historias','Fuentes'])[index],controls:`bio-section-${value}`}));
@@ -77,7 +75,8 @@ export default function AtlasBiographyPanel({vm, bioMobileOpen, bioScrollRef, bi
   const mesFicha = parseMonth(fechaMes) && Number(fechaMes.slice(0, 4)) === anioGlobal ? fechaMes : null;
   const diaFicha = mesFicha ? civilRange(mesFicha)?.last ?? null : null;
   const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value;
-  const portrait=personaBio ? (en ? localizedPortrait(personaBio.id,IMAGENES_PERSONAS[personaBio.id],ENGLISH_PROFILE_PORTRAITS) : IMAGENES_PERSONAS[personaBio.id]) : null;
+  const evidence=useEvidence(Boolean(personaBio));
+  const portrait=personaBio ? (en ? localizedPortrait(personaBio.id,IMAGENES_PERSONAS[personaBio.id],englishProfilePortraits()) : IMAGENES_PERSONAS[personaBio.id]) : null;
   const biographySummary=personaBio ? (en ? englishProfileFor(personaBio.id)?.summary || resumenCortoPersona(personaBio) : resumenCortoPersona(personaBio)) : '';
   return (
     <aside className={`workspace-inspector${personaBio ? ' has-person' : ''}${bioMobileOpen ? ' mobile-open' : ' mobile-collapsed'}`}>
@@ -289,7 +288,7 @@ export default function AtlasBiographyPanel({vm, bioMobileOpen, bioScrollRef, bi
                   <section id="bio-section-fuentes" data-bio-section="fuentes" className="bio-scroll-section bio-source-tab" aria-labelledby="bio-heading-fuentes" tabIndex={-1}>
                     <h4 id="bio-heading-fuentes" className="bio-section-heading">{tr('Fuentes','Sources')}</h4>
                     <DocumentationNotes persona={personaBio} locale={locale}/>
-                    <EvidencePanel person={personaBio} claims={personaBio.localizedClaims||personaBio.localizeClaims?.()||personClaims(personaBio)} contextual={sourcesForPerson(personaBio.id)} personNameById={id=>BY_ID[id]?.nombre} compact locale={locale}/>
+                    {evidence ? <EvidencePanel person={personaBio} claims={personaBio.localizedClaims||personaBio.localizeClaims?.()||evidence.personClaims(personaBio)} contextual={evidence.sourcesForPerson(personaBio.id)} personNameById={id=>BY_ID[id]?.nombre} compact locale={locale}/> : <p className="project-muted" role="status">{tr('Cargando las fuentes…','Loading the sources…')}</p>}
                     <p>{tr('Las fechas y relaciones incompletas se indican en la ficha. Consulta el método y la bibliografía general para interpretar los datos.','Incomplete dates and relationships are identified in the profile. Consult the methodology and general bibliography when interpreting the data.')}</p>
                     <a className="bio-full-profile-link" href={en?'/en/methodology':'/es/fuentes'}>{tr('Fuentes y metodología','Sources and methodology')} <ExternalLink size={11}/></a>
                     <button type="button" onClick={()=>setInfoProyecto('reportar')}>{tr('Sugerir una corrección documentada','Suggest a documented correction')}</button>

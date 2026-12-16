@@ -6,7 +6,7 @@ import {authorityKind} from '../domain/government/authorityKind.js';
 import {idsDeGobiernoEnAño, colorTerritorioEnMapa} from './kingdomMaps.js';
 import {authorityColor} from './mapColors.js';
 import {gobiernoEfectivo} from '../data/territorios.js';
-import {personClaims} from '../evidence/claims.js';
+import {evidenceReady, personClaims} from '../evidence/evidenceRuntime.js';
 import {mapLocationsForGovernment, pilotBurgundianGovernmentsFor,
   pilotDisputedHungarianClaimsFor, pilotLocationsFor, reviewedMapLayers, reviewedLayerNamed,
   pilotJurisdictionsFor, reviewedLayerEvidence, reviewedLayerActive, reviewedLayerLocations, reviewedAuthorityConditions} from './locationMapPilot.js';
@@ -26,6 +26,8 @@ export const AUTHORITY_LABELS = Object.freeze({
 
 const governmentClaims = new WeakMap();
 function claimsFor(person) {
+  // 9.3: before the evidence arrives (browser) there are no claims to keep.
+  if (!evidenceReady()) return new Map();
   if (!governmentClaims.has(person)) governmentClaims.set(person,
     new Map(personClaims(person).filter(c => c.field === 'Gobierno').map(c => [c.value, c])));
   return governmentClaims.get(person);
@@ -148,7 +150,7 @@ export function mapAuthoritiesForPerson(person, year, mapData = null, {includeCl
 
 // A lifetime view is a temporal union, not a projection of one reference year.
 // Yield between years so selection and year controls can cancel the work.
-const lifetimeMaps = new WeakMap(), legacyLifetimeKey = {};
+const lifetimeMaps = new WeakMap(), lifetimeMapsWithoutEvidence = new WeakMap(), legacyLifetimeKey = {};
 const nextMapTask = () => new Promise(resolve => {
   const channel = new MessageChannel();
   channel.port1.onmessage = () => { channel.port1.close(); channel.port2.close(); resolve(); };
@@ -159,8 +161,10 @@ export async function mapAuthoritiesAcrossLife(person, mapData = null, {includeD
   abort();
   if (!person) return [];
   const dataKey = mapData || legacyLifetimeKey;
-  if (!lifetimeMaps.has(dataKey)) lifetimeMaps.set(dataKey, new WeakMap());
-  const people = lifetimeMaps.get(dataKey);
+  // 9.3: maps drawn before the evidence arrived lack its sources; keep them apart.
+  const store = evidenceReady() ? lifetimeMaps : lifetimeMapsWithoutEvidence;
+  if (!store.has(dataKey)) store.set(dataKey, new WeakMap());
+  const people = store.get(dataKey);
   if (!people.has(person)) people.set(person, new Map());
   const cache = people.get(person);
   if (cache.has(includeDependencies)) return cache.get(includeDependencies);

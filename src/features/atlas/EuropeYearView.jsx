@@ -20,7 +20,7 @@ import {governmentSummary} from '../../domain/government/governmentPresentation.
 import {IMAGENES_PERSONAS} from '../../data/imagenesPersonas.js';
 import {responsiveImage} from '../../utils/responsiveImage.js';
 import {slugPublico} from '../../domain/people/personLabels.js';
-import {englishLabel,englishNote} from '../english/v6/atlasPresentation.js';
+import {englishLabel,englishNote} from '../english/v6/englishRuntime.js';
 import {translatedEquivalent} from '../english/routes.js';
 import {englishStoryTitle, englishProtagonistReason} from '../english/europePresentation.js';
 import './europe-panorama.css';

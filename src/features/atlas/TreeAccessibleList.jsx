@@ -2,7 +2,7 @@ import {textoBusquedaPersona} from '../../domain/people/personLabels.js';
 import {governmentSummary} from '../../domain/government/governmentPresentation.js';
 import React from 'react';
 import { normalizaTexto } from './atlasModel.js';
-import {englishLabel} from '../english/v6/atlasPresentation.js';
+import {englishLabel} from '../english/v6/englishRuntime.js';
 
 const PAGE_SIZE = 40;
 

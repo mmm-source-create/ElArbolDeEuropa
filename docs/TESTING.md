@@ -37,6 +37,10 @@ protección de `main`.
 `package.json`, en el cargador JSX de los tests o en `.nvmrc` selecciona todos. Como casi todo lee
 `src/data/personas.js`, un cambio en la base de personas selecciona la mayoría de los tests: es lo esperado.
 
+## Peso del Atlas (desde la 9.3)
+
+Tras `npm run build`, `node scripts/audits/peso-atlas.mjs` suma lo que el navegador descarga antes de pintar el Atlas (AtlasLoader, Explorer y sus importaciones estáticas) y falla si pasa de 3 MB en gzip o si `src/evidence/atlasEvidence.js` o `src/features/english/v6/atlasPresentation.js` vuelven a ese arranque. La CI lo ejecuta después del build.
+
 ## Regresión contra main (desde la 9.0.0)
 
 La foto de regresión (personas, territorios, los 601 años del mosaico y de los mapas personales, mapa común,

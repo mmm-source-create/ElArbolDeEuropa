@@ -14,6 +14,9 @@ import {COLLECTIVE_AUTHORITIES} from '../src/cartography/politicalMapIndex.js';
 import {englishLabel, englishNote} from '../src/features/english/v6/atlasPresentation.js';
 import {englishStoryTitle, englishProtagonistReason} from '../src/features/english/europePresentation.js';
 import {HISTORIAS} from '../src/data/historias.js';
+import {loadEnglishPresentation} from '../src/features/english/v6/englishRuntime.js';
+// 9.3: the Atlas views read the English vocabulary once it has been loaded.
+await loadEnglishPresentation();
 import {TRANSLATED_STORIES, englishRoute} from '../src/features/english/routes.js';
 
 const state = sanitizeSession({version:1, atlasScene:'europa', anioGlobal:1648, query:'Carlos', territorios:['Francia'], dinastias:['Habsburgo'], titulos:['rey'], siglos:[17], relaciones:['con-hijos'], atlasIds:['CARLOS5','FEL2ESP'], selectedId:'FEL2ESP', territorialFilterMode:'government', soloDocumentados:true, zoom:1.2, treeCenter:{x:800,y:400}, vistasActivas:{arbol:false,mapa:true}, panelesVisibles:{filtros:false,biografia:true,cronologia:false}});

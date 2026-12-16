@@ -48,8 +48,8 @@ import { useSavedViews } from "./useSavedViews.js";
 import { describeView } from "./savedViews.js";
 import { useShareStatus } from "./useShareStatus.js";
 import { useDragScroll } from "./useDragScroll.js";
-import { hasDocumentedClaim } from "../../evidence/claims.js";
-import {applyEnglishPersonPresentation,englishLabel} from '../english/v6/atlasPresentation.js';
+import { useEvidence } from "./useEvidence.js";
+import {applyEnglishPersonPresentation,englishLabel,englishPresentationReady,loadEnglishPresentation} from '../english/v6/englishRuntime.js';
 
 const SEARCH_TEXT_BY_ID = Object.fromEntries(PERSONAS.map(persona => [persona.id, normalizaTexto([textoBusquedaPersona(persona), nombrePrincipal(persona)].join(" "))]));
 
@@ -76,7 +76,16 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     if (typeof window === "undefined") return DEFAULT_LOCALE;
     return localeDesdePath(window.location.pathname);
   });
-  if (locale === 'en') {
+  // 9.3: the English vocabulary is a separate download. AtlasLoader fetches it
+  // before an English Atlas mounts; this covers a later switch to /en/.
+  const [englishReady, setEnglishReady] = useState(englishPresentationReady);
+  useEffect(() => {
+    if (locale !== 'en' || englishReady) return undefined;
+    let active = true;
+    loadEnglishPresentation().then(() => { if (active) setEnglishReady(true); }).catch(() => {});
+    return () => { active = false; };
+  }, [locale, englishReady]);
+  if (locale === 'en' && englishReady) {
     applyEnglishPersonPresentation(PERSONAS);
     for (const person of PERSONAS) SEARCH_TEXT_BY_ID[person.id]=normalizaTexto([textoBusquedaPersona(person),nombrePrincipal(person)].join(' '));
   }
@@ -534,8 +543,12 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     return true;
   };
 
+  // 9.3: the evidence arrives after the first paint; requesting it here starts
+  // the download as soon as the Atlas has painted. Until then the «documented»
+  // filter shows nobody rather than everybody.
+  const evidence = useEvidence();
   const documentedPeopleSet = useMemo(() => soloDocumentados
-    ? new Set(PERSONAS.filter(hasDocumentedClaim).map(person => person.id)) : null, [soloDocumentados]);
+    ? new Set(evidence ? PERSONAS.filter(evidence.hasDocumentedClaim).map(person => person.id) : []) : null, [soloDocumentados, evidence]);
   const visiblePeople = useMemo(() => PERSONAS.filter(matches), [atlasSet, connectionSet, hiddenByCollapse, focoSet, soloFavoritos, favoritosSet, soloDocumentados, documentedPeopleSet, territorios, dinastias, titulos, siglos, relaciones, opciones.otrasDinastias,anioGlobal,territorialFilterMode]);
   const timelinePeople=atlasScene==='europa'?PERSONAS:visiblePeople;
   const timelineRows = useMemo(()=>timelineMode === 'eventos' ? [] : buildTimelineRows(timelinePeople,timelinePxPerYear),[timelinePeople,timelinePxPerYear,timelineMode]);

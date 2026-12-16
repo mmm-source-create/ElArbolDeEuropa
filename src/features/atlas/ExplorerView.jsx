@@ -28,7 +28,8 @@ import { ModalProyecto } from "./ExplorerPrimitives.jsx";
 import AtlasGuide from "./AtlasGuide.jsx";
 import { atlasSearch } from "./atlasSearch.js";
 import '../../components/EvidencePanel.jsx';
-import CoverageDialog from '../../components/CoverageDialog.jsx';
+// 9.3: the coverage report reads all the evidence; it is downloaded when opened.
+const CoverageDialog = React.lazy(() => import('../../components/CoverageDialog.jsx'));
 import {readPreferences} from '../settings/preferences.js';
 import "./atlas-controls.css";
 import "../../ui/SegmentedControl.jsx";
@@ -42,7 +43,7 @@ import AtlasFiltersPanel from './view/AtlasFiltersPanel.jsx';
 import AtlasTreeStage from './view/AtlasTreeStage.jsx';
 import AtlasMapStage from './view/AtlasMapStage.jsx';
 import AtlasBiographyPanel from './view/AtlasBiographyPanel.jsx';
-import {englishLabel,englishNote} from '../english/v6/atlasPresentation.js';
+import {englishLabel,englishNote} from '../english/v6/englishRuntime.js';
 
 const SEARCH_DYNASTIES = [...new Set(PERSONAS.map(persona => persona.dinastia).filter(isNamedDynasty))];
 const SEARCH_TERRITORIES = Object.keys(TERRITORIOS);
@@ -357,7 +358,7 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
       )}
 
       {guideOpen && <AtlasGuide locale={locale} onClose={closeGuide} onAction={tutorialAction} selectedId={seleccion?.id} selectedInTree={Boolean(vm.positions[seleccion?.id])} canExpand={canAddFamily} exampleReady={!historiaActiva && mode === 'view' && atlasScene === 'atlas'} hasFilters={filterCount > 0} onClearFilters={vm.limpiarSoloFiltros} getExportSelection={vm.getExportSelection} favoriteSaved={vm.favoritos.includes('CARLOS5')} shareStatus={vm.shareStatus} ready={ready} />}
-      {infoProyecto === 'cobertura' && <CoverageDialog onClose={() => setInfoProyecto(null)} locale={locale} />}
+      {infoProyecto === 'cobertura' && <React.Suspense fallback={null}><CoverageDialog onClose={() => setInfoProyecto(null)} locale={locale} /></React.Suspense>}
       {infoProyecto !== 'cobertura' && <ModalProyecto seccion={infoProyecto} onClose={() => setInfoProyecto(null)} onOpenCoverage={() => setInfoProyecto('cobertura')} persona={seleccion} personasVista={visiblePeople} onStartHistoria={iniciarHistoria} locale={locale} />}
 
     </div>

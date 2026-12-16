@@ -1,3 +1,4 @@
+import {evidenceReady} from '../evidence/evidenceRuntime.js';
 import {relationsOf} from './relations/registry.js';
 import {institutionalPolityAt} from './institutionalPolities638.js';
 import {swissConfederationAt,SWISS_COLLECTIVE,SWISS_CONFEDERATION_COLOR} from './swissConfederation622.js';
@@ -111,10 +112,12 @@ export function europeMosaicOnDay(data,day,people) {
 }
 
 // 7.16.1: the annual panoramas of 1788–1800, computed once per map data and people.
-const annualMemo=new WeakMap();
+const annualMemo=new WeakMap(),annualMemoWithoutEvidence=new WeakMap();
 export function annualMosaics(data,people) {
- let byPeople=annualMemo.get(data);
- if(!byPeople)annualMemo.set(data,byPeople=new WeakMap());
+ // 9.3: panoramas computed before the evidence arrived lack its sources; keep them apart.
+ const memo=evidenceReady()?annualMemo:annualMemoWithoutEvidence;
+ let byPeople=memo.get(data);
+ if(!byPeople)memo.set(data,byPeople=new WeakMap());
  let at=byPeople.get(people);
  if(!at){const cache=new Map();at=year=>{if(!cache.has(year))cache.set(year,europeMosaicAt(data,year,people));return cache.get(year);};byPeople.set(people,at);}
  return at;

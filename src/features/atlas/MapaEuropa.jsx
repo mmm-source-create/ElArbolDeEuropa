@@ -31,6 +31,7 @@ import { loadTextAsset, loadJsonAsset, forgetTextAsset } from "../../utils/loadA
 import { clampMapViewBox, clipMapToBounds, fittedMapViewBox, mapControlLimits, resizeMapViewBox, zoomMapViewBox } from "./mapViewport.js";
 import { pilotImperialFrameFor, pilotLocationContext, mapSourceReference } from "../../cartography/locationMapPilot.js";
 import { buildPoliticalMapIndex, inspectMapRegion, mapAuthoritySources } from "../../cartography/politicalMapIndex.js";
+import { useEvidence } from "./useEvidence.js";
 import { AUTHORITY_LABELS, mapAuthoritiesForPerson, mapAuthoritiesAcrossLife } from "../../cartography/mapAuthorities.js";
 import { PERSONAS } from "../../data/personas.js";
 import { subjectRulers } from "../../cartography/tributaryRelations.js";
@@ -42,7 +43,7 @@ import {
 } from "../../cartography/kingdomMaps.js";
 import { reinadosActivos } from "../../domain/government/reigns.js";
 import {authorityFill} from './authorityPatterns.js';
-import {englishLabel,englishNote} from '../english/v6/atlasPresentation.js';
+import {englishLabel,englishNote} from '../english/v6/englishRuntime.js';
 import {conciseMapNote} from '../../cartography/mapNotes.js';
 
 const MAP_ZOOM_FACTOR = 0.82;
@@ -154,8 +155,11 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
   const dateLabel = chosenMonth ? formatMonth(chosenMonth, locale) : anioGlobal;
   const controlLimits = mapControlLimits(viewBox, originalMapFrame, viewportRef.current, MAP_MIN_ZOOM);
   const mapAssetUrl = locationsSvgUrl;
+  // 9.3: the inspected region lists the sources of each government; they come
+  // with the evidence, so the index is rebuilt once it arrives.
+  const evidence = useEvidence(Boolean(selectedRegionId));
   const politicalIndex = useMemo(() => selectedRegionId && Number.isInteger(anioGlobal)
-    ? buildPoliticalMapIndex(PERSONAS, anioGlobal, pilotData, {includeClaims: true, includeDependencies: true, day: monthDay}) : new Map(), [selectedRegionId, anioGlobal, pilotData, monthDay]);
+    ? buildPoliticalMapIndex(PERSONAS, anioGlobal, pilotData, {includeClaims: true, includeDependencies: true, day: monthDay}) : new Map(), [selectedRegionId, anioGlobal, pilotData, monthDay, evidence]);
   const inspectedRegion = useMemo(() => selectedRegionId && Number.isInteger(anioGlobal)
     ? inspectMapRegion(selectedRegionId, anioGlobal, politicalIndex, pilotData, monthDay) : null,
   [selectedRegionId, anioGlobal, politicalIndex, pilotData, monthDay]);

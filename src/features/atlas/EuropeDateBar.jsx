@@ -9,7 +9,7 @@ import {NAPOLEONIC_TRANSFERS} from '../../cartography/napoleonic/transfers1815.j
 import {TRANSFER_DATES, UNDATED_REASONS, undatedReason} from '../../cartography/napoleonic/dates1815.js';
 import {PERSONAS} from '../../data/personas.js';
 import {TL_MIN, ANIO_GLOBAL_MAX as TL_MAX} from './timelineUtils.js';
-import {englishLabel} from '../english/v6/atlasPresentation.js';
+import {englishLabel} from '../english/v6/englishRuntime.js';
 
 export const DATE_BAR_HOME = 1200;
 const SHORT = {es: ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'],

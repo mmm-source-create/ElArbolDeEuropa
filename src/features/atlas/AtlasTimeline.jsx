@@ -7,7 +7,7 @@ import {BY_ID} from '../../domain/genealogy/relations.js';
 import {TIMELINE_SCALES} from './atlasModel.js';
 import {governmentSummary} from '../../domain/government/governmentPresentation.js';
 import './atlas-timeline.css';
-import {englishLabel,englishNote} from '../english/v6/atlasPresentation.js';
+import {englishLabel,englishNote} from '../english/v6/englishRuntime.js';
 import {eventPagesByAtlasId} from '../../content/eventos/eventLinks.js';
 // 8.2.0: the chronology events that have a page of their own link it from their detail.
 const EVENT_PAGES=eventPagesByAtlasId();
