@@ -60,8 +60,10 @@ export function securityHeaders(pathname) {
 }
 
 // 7.16.1: the JSON catalogs feed the app; they are not pages for search results.
+// 9.5: /datos/ holds the data export for Moving Polygons (unlisted, readable from their site);
+// /interno/ the coverage panel.
 export function staticHeadersFile() {
-  return `/*\n${securityHeaders('/').map(([key, value]) => `  ${key}: ${value}`).join('\n')}\n\n/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/catalogos/*\n  X-Robots-Tag: noindex\n\nhttps://:worker.:subdomain.workers.dev/*\n  X-Robots-Tag: noindex, nofollow\n`;
+  return `/*\n${securityHeaders('/').map(([key, value]) => `  ${key}: ${value}`).join('\n')}\n\n/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/catalogos/*\n  X-Robots-Tag: noindex\n\n/datos/*\n  X-Robots-Tag: noindex\n  Access-Control-Allow-Origin: https://www.movingpolygons.com\n  Cache-Control: public, max-age=3600\n\n/interno/*\n  X-Robots-Tag: noindex, nofollow\n\nhttps://:worker.:subdomain.workers.dev/*\n  X-Robots-Tag: noindex, nofollow\n`;
 }
 
 // Asset routing must precede the Worker, except for canonical URL redirects.

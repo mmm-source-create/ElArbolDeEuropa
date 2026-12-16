@@ -25,6 +25,8 @@ public/tree-base.json
 public/catalogos/
 # Panel de cobertura (9.4), generado al final de npm run generate.
 public/interno/
+# Exportación para Moving Polygons (9.5), generada al final de npm run generate.
+public/datos/
 .connections-test-*/
 
 # Sitemaps derivados del mismo catálogo en prebuild.

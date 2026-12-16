@@ -2,6 +2,7 @@ import {execFileSync} from 'node:child_process';
 // Exportación de datos para colaboradores (7.10.x): personas, gobiernos, dinastías,
 // territorios y acontecimientos fechados, con IDs estables y slugs en español e inglés.
 // Uso: npm run generate && npm run export:data  →  exports/tree-of-europe-data.json
+// (desde 9.5 npm run generate lo ejecuta con --public y lo deja también en public/datos/).
 // No incluye biografías, notas editoriales, retratos ni escudos.
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -28,7 +29,14 @@ const [peopleEs, peopleEn, dynastiesEn, territoriesEn, pkg] = await Promise.all(
   catalogue('personas'), catalogue('people-en'), catalogue('dynasties-en'), catalogue('territories-en'),
   fs.readFile(path.join(projectRoot, 'package.json'), 'utf8').then(JSON.parse),
 ]);
-// 9.0.0: versions are git tags (vX.Y.Z) set when a branch is merged.
+// 9.5: the public copy is built before the merge workflow tags its version, so it names its commit instead.
+const PUBLIC = process.argv.includes('--public');
+function commitSha() {
+  if (process.env.WORKERS_CI_COMMIT_SHA) return process.env.WORKERS_CI_COMMIT_SHA;
+  try { return execFileSync('git', ['rev-parse', 'HEAD'], {cwd: projectRoot, stdio: ['ignore', 'pipe', 'ignore']}).toString().trim(); } catch { return null; }
+}
+// 9.0.0: versions are git tags (vX.Y.Z) set when a branch is merged. 9.5: null without tags (a shallow
+// clone in Cloudflare's build): package.json is frozen at 8.8.0 and would mislead; the commit says which one.
 function releaseVersion(fallback) {
   try { return execFileSync('git', ['describe', '--tags', '--match', 'v[0-9]*', '--abbrev=0'], {cwd: projectRoot, stdio: ['ignore', 'pipe', 'ignore']}).toString().trim().replace(/^v/, ''); }
   catch { return fallback; }
@@ -102,7 +110,7 @@ const missingSet = [...new Set(missing)];
 
 const out = {
   meta: {
-    project: 'Tree of Europe', site: SITE, version: releaseVersion(pkg.version), generated: new Date().toISOString(),
+    project: 'Tree of Europe', site: SITE, version: PUBLIC ? null : releaseVersion(null), commit: PUBLIC ? commitSha() : null, generated: new Date().toISOString(),
     terms: 'Shared for use in Moving Polygons maps. Credit "Data: Tree of Europe" with a link to treeofeurope.eu. Not for redistribution as a dataset or for building a separate genealogy product. Biographies, notes, portraits and coats of arms are not included.',
     ids: 'person.id, dynasty.key and territory.key are the stable identifiers. Slugs are derived from names and may change when a name is corrected; always map through this file. https://treeofeurope.eu/?persona=<id> resolves a person by id.',
     certainty: 'Dates carry certainty (documentada / inferida / aproximada…) and sources only where they have been reviewed; elsewhere they are null. Reign condition distinguishes effective rule from claims, regencies and disputes.',
@@ -112,10 +120,24 @@ const out = {
   persons, reigns, dynasties, territories, events,
 };
 
-const dir = path.join(projectRoot, 'exports');
-await fs.mkdir(dir, {recursive: true});
-const file = path.join(dir, 'tree-of-europe-data.json');
-await fs.writeFile(file, JSON.stringify(out));
-const size = (await fs.stat(file)).size;
-console.log(`Exportación: ${file} (${(size / 1048576).toFixed(1)} MB)`, out.meta.counts,
+// 9.5: `--public` also writes the fixed address served by the site, /datos/tree-of-europe-data.json,
+// with /datos/version.json beside it (commit, date, counts, size and SHA-256) so a reader can tell
+// whether the export changed without downloading it. Unlisted: noindex, out of the sitemaps and
+// robots.txt, and readable cross-origin only from movingpolygons.com (cloudflare/routing.js).
+const body = JSON.stringify(out);
+const targets = [path.join(projectRoot, 'exports')];
+if (PUBLIC) targets.push(path.join(projectRoot, 'public/datos'));
+for (const dir of targets) {
+  await fs.mkdir(dir, {recursive: true});
+  await fs.writeFile(path.join(dir, 'tree-of-europe-data.json'), body);
+}
+if (PUBLIC) {
+  const {createHash} = await import('node:crypto');
+  await fs.writeFile(path.join(projectRoot, 'public/datos/version.json'), JSON.stringify({
+    commit: out.meta.commit, generated: out.meta.generated, counts: out.meta.counts,
+    bytes: Buffer.byteLength(body), sha256: createHash('sha256').update(body).digest('hex'),
+    url: `${SITE}/datos/tree-of-europe-data.json`,
+  }, null, 1) + '\n');
+}
+console.log(`Exportación: ${targets.map(d => path.join(d, 'tree-of-europe-data.json')).join(', ')} (${(Buffer.byteLength(body) / 1048576).toFixed(1)} MB)`, out.meta.counts,
   missingSet.length ? `referencias sin resolver: ${missingSet.length}` : 'sin referencias rotas');
