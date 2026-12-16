@@ -16000,7 +16000,10 @@
       ],
       "existing": false,
       "mapFrom": 1235,
-      "mapThrough": 1341
+      "mapThrough": 1341,
+      "titulosDeGobierno": [
+        "Duque"
+      ]
     },
     "Principado de Luneburgo": {
       "clase": "gobierno",
@@ -16048,7 +16051,10 @@
       ],
       "existing": false,
       "mapFrom": 1269,
-      "mapThrough": 1800
+      "mapThrough": 1800,
+      "titulosDeGobierno": [
+        "Duque"
+      ]
     },
     "Condado de Dannenberg": {
       "clase": "gobierno",
@@ -16119,7 +16125,10 @@
       ],
       "existing": false,
       "mapFrom": 1269,
-      "mapThrough": 1344
+      "mapThrough": 1344,
+      "titulosDeGobierno": [
+        "Duque"
+      ]
     },
     "Principado de Calenberg": {
       "clase": "gobierno",
@@ -16154,7 +16163,10 @@
       ],
       "existing": false,
       "mapFrom": 1432,
-      "mapThrough": 1691
+      "mapThrough": 1691,
+      "titulosDeGobierno": [
+        "Duque"
+      ]
     },
     "Principado de Göttingen": {
       "clase": "gobierno",

@@ -1,0 +1,78 @@
+{
+ "WILLIAMYOUNGERBRUN": {
+  "reinos": [
+   "Principado de Luneburgo"
+  ],
+  "padre": "ERNESTOCONF",
+  "madre": "SOFIAMECKLUN",
+  "gobiernos": [
+   {
+    "territorio": "Principado de Luneburgo",
+    "desde": 1559,
+    "hasta": 1592,
+    "titulo": "Duque",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Gobierna desde 1559 con su hermano Enrique, que en 1569 se retira a Dannenberg; muere el 20 de agosto de 1592.",
+    "calendarioFechas": "juliano",
+    "hastaFecha": "1592-08-20"
+   }
+  ]
+ },
+ "GEORGEWILLIAMCELLE": {
+  "reinos": [
+   "Principado de Calenberg",
+   "Principado de Luneburgo"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Principado de Calenberg",
+    "desde": 1648,
+    "hasta": 1665,
+    "titulo": "Duque",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Sucede a su hermano Cristián Luis en Calenberg (residencia en Hannover) en 1648, según el pacto de 1646."
+   },
+   {
+    "territorio": "Principado de Luneburgo",
+    "desde": 1665,
+    "hasta": 1705,
+    "titulo": "Duque",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Sucede a su hermano Cristián Luis en Luneburgo (residencia en Celle) en 1665; a su muerte, el 28 de agosto de 1705, el principado pasa a su yerno y sobrino Jorge Luis de Hannover.",
+    "calendarioFechas": "gregoriano",
+    "hastaFecha": "1705-08-28"
+   }
+  ]
+ },
+ "GEORGEBRUNSCAL": {
+  "reinos": [
+   "Principado de Calenberg"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Principado de Calenberg",
+    "desde": 1636,
+    "hasta": 1641,
+    "titulo": "Duque",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Recibe Calenberg y Gotinga en 1636, tras la partición welf de 1635; muere en Hildesheim el 2/12 de abril de 1641."
+   }
+  ]
+ },
+ "SOPHIEAMALIEBRUN": {
+  "padre": "GEORGEBRUNSCAL",
+  "madre": "ANNEELEANORHESSE"
+ },
+ "CATHBRUNSAX": {
+  "padre": "ENRIQCLEMBRUN"
+ },
+ "GUILLERMOHOLANDA": {
+  "conyuges": [
+   "ISABELBRUNHOL"
+  ]
+ }
+}
