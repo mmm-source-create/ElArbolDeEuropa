@@ -51,7 +51,7 @@ export default function EvidencePanel({person,personId=person?.id,personNameById
   return <section id="historical-evidence" className={`evidence-panel${compact?' evidence-panel-compact':''}`} aria-label={label(`Evidencia histórica de ${person.nombre}`,`Historical evidence for ${person.nombre}`)}>
     <h3>{label('Evidencia de esta ficha','Evidence for this profile')}</h3>
     <p className="evidence-intro">{label(`${claims.length} afirmaciones registradas · ${unsourced} sin fuente específica. Las referencias de contexto no verifican por sí solas cada dato.`,`${claims.length} recorded claims · ${unsourced} without a claim-specific source. Context references do not by themselves verify every fact.`)}</p>
-    {groups.map(group=><details key={group.key} open={PILOT_PERSON_IDS.includes(personId) && ['dates','family'].includes(group.key) ? true : undefined}>
+    {groups.map(group=><details key={group.key}>
       <summary>{label(group.es,group.english)} <small>({group.claims.filter(c=>c.sources.length).length}/{group.claims.length} {label('con fuente precisa','with a precise source')})</small></summary>
       <ul className="evidence-claim-list">{group.claims.map(claim=><li key={claim.id} id={`evidence-${claim.id}`}>
         <div><strong>{en?fieldEn[claim.field]:claim.field}</strong><span className={`evidence-status evidence-${claim.certainty}`}>{en?certaintyEn[claim.certainty]:CERTAINTY[claim.certainty]}</span></div>
