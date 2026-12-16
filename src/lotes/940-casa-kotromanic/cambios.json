@@ -1,0 +1,19 @@
+{
+ "STEPHEN2BOS": {
+  "conyuges": [
+   "ELZBIETAKUYBOS"
+  ]
+ },
+ "ISABBOS": {
+  "madre": "ELZBIETAKUYBOS"
+ },
+ "STEPHENTHOMASBOS": {
+  "conyuges": [
+   "KATARINAKOSACABOS",
+   "VOJACABOS"
+  ]
+ },
+ "STEPHENTOMASEVICBOS": {
+  "madre": "VOJACABOS"
+ }
+}

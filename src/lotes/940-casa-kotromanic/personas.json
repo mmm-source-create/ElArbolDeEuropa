@@ -1,0 +1,8 @@
+[
+{"id":"ZIEMOMYSLKUY","nombre":"Ziemomysł de Cuyavia","dinastia":"Piast","reinos":["Polonia"],"titulo":"Duque","nac":1243,"nacAprox":true,"muer":1287,"aliases":["Ziemomysł inowrocławski","Siemomysł de Inowrocław"],"padre":"CASIM1KUY"},
+{"id":"CASIMGNIEWKOWO","nombre":"Casimiro de Gniewkowo","dinastia":"Piast","reinos":["Polonia"],"titulo":"Duque","nac":1278,"nacAprox":true,"muer":1350,"muerAprox":true,"aliases":["Kazimierz gniewkowski","Casimiro de Inowrocław"],"padre":"ZIEMOMYSLKUY"},
+{"id":"ELZBIETAKUYBOS","nombre":"Isabel de Cuyavia","dinastia":"Piast","reinos":["Polonia","Bosnia"],"titulo":"Consorte","nac":1317,"nacAprox":true,"aliases":["Elżbieta kujawska","Isabel de Gniewkowo"],"padre":"CASIMGNIEWKOWO","conyuges":["STEPHEN2BOS"]},
+{"id":"VOJACABOS","nombre":"Vojača","reinos":["Bosnia"],"titulo":"Consorte","aliases":["Vojača de Bosnia"],"conyuges":["STEPHENTHOMASBOS"]},
+{"id":"SEGISMUNDOTOMBOS","nombre":"Segismundo Tomašević","dinastia":"Kotromanić","reinos":["Bosnia","Imperio otomano"],"titulo":"Príncipe","nac":1456,"aliases":["Žigmund Tomašević","Ishak Bey Kraloğlu"],"padre":"STEPHENTHOMASBOS","madre":"KATARINAKOSACABOS"},
+{"id":"CATALINATOMBOS","nombre":"Catalina Tomašević","dinastia":"Kotromanić","reinos":["Bosnia","Imperio otomano"],"titulo":"Princesa","nac":1460,"aliases":["Katarina Tomašević","Stipana Tomašević"],"padre":"STEPHENTHOMASBOS","madre":"KATARINAKOSACABOS"}
+]
