@@ -15,6 +15,12 @@ export const HISTORICAL_NAME_EXCEPTIONS = Object.freeze({
  ESTENSTUREVIEJO:'The Elder distinguishes two regents who have no regnal number.',
  ESTENSTUREJOVEN:'The Younger distinguishes two regents who have no regnal number.',
  WILLIAMYOUNGERBRUN:'The Younger is an established identifier within the ducal genealogy.',
+ // 9.4: Welf dukes of Lüneburg whose regnal numbers differ from one genealogy to the next; the byname identifies them.
+ ENRIQCLEMBRUN:'Henry the Mild is the established identifier; his numeral differs between the Lüneburg and Wolfenbüttel lines.',
+ OTTOCOJOLUN:'Otto the Lame is the established identifier; MedLands and the NDB number the Lüneburg Ottos differently.',
+ ENRIQMEDIOLUN:'Henry the Middle is the established identifier between Henry the Elder and Henry the Younger.',
+ ERNESTOCONF:'Ernest the Confessor is the established identifier of the Lutheran duke; no numeral is in common use.',
+ AUGUSTOVIEJOLUN:'The Elder distinguishes him from his nephew Augustus the Younger of Wolfenbüttel.',
  MARTINJOVENSIC:'The Younger distinguishes the Sicilian king from his father Martin of Aragon.',
  MIHAIBRAVE:'The traditional Spanish form identifies Michael the Brave without inventing a number.',
  PETRUTANAR:'The Younger distinguishes the Wallachian ruler without inventing a number.',

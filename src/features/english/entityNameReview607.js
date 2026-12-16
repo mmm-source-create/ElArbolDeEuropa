@@ -244,6 +244,11 @@ export const TERRITORY_NAMES_607 = Object.freeze({
   'Estados Belgas Unidos':'United Belgian States',
   'Albarracín':'Albarracín',
   'Principado de Brunswick-Wolfenbüttel':'Principality of Brunswick-Wolfenbüttel',
+  // 9.4: the Welf principalities that gained their dukes (Lüneburg batch).
+  'Principado de Luneburgo':'Principality of Lüneburg',
+  'Principado de Calenberg':'Principality of Calenberg',
+  'Brunswick-Luneburgo':'Duchy of Brunswick-Lüneburg',
+  'Principado de Brunswick':'Principality of Brunswick',
   'Brunswick-Lüneburg':'Brunswick-Lüneburg',
   'Ducados de Bremen-Verden':'Duchies of Bremen-Verden',
   'Comunidad de Schwyz · derechos imperiales y habsbúrgicos':'Community of Schwyz · imperial and Habsburg rights',

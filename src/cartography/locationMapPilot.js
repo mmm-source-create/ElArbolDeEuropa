@@ -96,6 +96,9 @@ function basePilotJurisdictionsFor(territory, year, personId) {
   if (territory === 'Morea') return personId === 'THEODORE2MOREA' ? ['Núcleo de Mistra'] : [];
   if (territory === 'Lorena') return ['Núcleo de Lorena'];
   if (territory === 'Chipre') return ['Núcleo del reino de Chipre'];
+  // 9.4: the same cores follow these dukes onto their Lüneburg and Calenberg governments.
+  if (territory === 'Principado de Luneburgo' && personId === 'WILLIAMYOUNGERBRUN') return ['Núcleo de Lüneburg-Celle'];
+  if (territory === 'Principado de Calenberg' && personId === 'GEORGEBRUNSCAL') return ['Núcleo de Calenberg-Hannover'];
   if (territory === 'Brunswick') return personId === 'WILLIAMYOUNGERBRUN' ? ['Núcleo de Lüneburg-Celle']
     : personId === 'GEORGEBRUNSCAL' ? ['Núcleo de Calenberg-Hannover'] : [];
   if (territory === 'Baden') return personId === 'CHRISTOPH1BADEN' ? ['Núcleo de Baden']
