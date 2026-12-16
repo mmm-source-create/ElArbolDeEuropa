@@ -1,0 +1,20 @@
+{
+ "REIN2GUELD": {
+  "padre": "REIN1GUELD",
+  "madre": "MARGFLANGUELD"
+ },
+ "ADELHEIDGELRE": {
+  "padre": "OTTO1GUELD",
+  "madre": "RICHARDISGUELD"
+ },
+ "OTTO1GELREUTR": {
+  "padre": "OTTO1GUELD",
+  "madre": "RICHARDISGUELD"
+ },
+ "GUIDOFLA": {
+  "conyuges": [
+   "MATIBETH",
+   "ISABELLUXFLA"
+  ]
+ }
+}

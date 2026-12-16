@@ -1,0 +1,36 @@
+{
+ "MAXFRANCOLONIA": {
+  "reinos": [
+   "Austria",
+   "Sacro Imperio",
+   "Electorado de Colonia",
+   "Principado episcopal de Münster"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Electorado de Colonia",
+    "desde": 1784,
+    "hasta": 1801,
+    "titulo": "Arzobispo-elector",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Coadjutor desde el 7 de agosto de 1780, sucede a Maximiliano Federico a su muerte, el 15 de abril de 1784. Deja Bonn ante los ejércitos franceses en 1794; muere el 27 de julio de 1801.",
+    "desdeFecha": "1784-04-15",
+    "hastaFecha": "1801-07-27",
+    "calendarioFechas": "gregoriano"
+   },
+   {
+    "territorio": "Principado episcopal de Münster",
+    "desde": 1784,
+    "hasta": 1801,
+    "titulo": "Príncipe-obispo",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Coadjutor desde el 16 de agosto de 1780, sucede a Maximiliano Federico el 15 de abril de 1784; muere el 27 de julio de 1801.",
+    "desdeFecha": "1784-04-15",
+    "hastaFecha": "1801-07-27",
+    "calendarioFechas": "gregoriano"
+   }
+  ]
+ }
+}

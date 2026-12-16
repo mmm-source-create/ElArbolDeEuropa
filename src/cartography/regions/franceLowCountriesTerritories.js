@@ -267,6 +267,10 @@ export const FRANCE_LOW_COUNTRIES_TERRITORIES = Object.freeze({
     "naturaleza": "entidad",
     "componentes": [],
     "nota": "Jurisdicción territorial de identidad estable; la sucesión de titulares, una ocupación o la integración dinástica no crea otra entidad. Las superficies completas y sus fechas se documentan en la revisión de Francia y Países Bajos."
+,
+    "titulosDeGobierno": [
+      "Arzobispo-elector"
+    ]
   },
   "Electorado de Tréveris": {
     "clase": "principado",
@@ -575,6 +579,11 @@ export const FRANCE_LOW_COUNTRIES_TERRITORIES = Object.freeze({
     "naturaleza": "entidad",
     "componentes": [],
     "nota": "Jurisdicción territorial de identidad estable; la sucesión de titulares, una ocupación o la integración dinástica no crea otra entidad. Las superficies completas y sus fechas se documentan en la revisión de Francia y Países Bajos."
+,
+    "titulosDeGobierno": [
+      "Obispo",
+      "Príncipe-obispo"
+    ]
   },
   "Principado episcopal de Cambrai": {
     "clase": "principado",

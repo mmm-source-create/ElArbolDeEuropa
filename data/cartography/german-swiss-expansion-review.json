@@ -1898,7 +1898,11 @@
       ],
       "existing": false,
       "mapFrom": 1648,
-      "mapThrough": 1800
+      "mapThrough": 1800,
+      "titulosDeGobierno": [
+        "Obispo",
+        "Príncipe-obispo"
+      ]
     },
     "Principado episcopal de Osnabrück": {
       "clase": "principado",
@@ -1923,7 +1927,11 @@
       ],
       "existing": false,
       "mapFrom": 1648,
-      "mapThrough": 1800
+      "mapThrough": 1800,
+      "titulosDeGobierno": [
+        "Obispo",
+        "Príncipe-obispo"
+      ]
     },
     "Principado episcopal de Hildesheim": {
       "clase": "principado",
@@ -1948,7 +1956,11 @@
       ],
       "existing": false,
       "mapFrom": 1648,
-      "mapThrough": 1800
+      "mapThrough": 1800,
+      "titulosDeGobierno": [
+        "Obispo",
+        "Príncipe-obispo"
+      ]
     },
     "Arzobispado de Magdeburgo": {
       "clase": "principado",

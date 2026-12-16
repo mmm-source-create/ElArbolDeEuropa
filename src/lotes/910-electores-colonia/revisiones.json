@@ -1,0 +1,1087 @@
+{
+ "person:GEBHARDCOLONIA:government:Electorado de Colonia:1577:1583:Arzobispo-elector": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Gebhard Truchseß von Waldburg",
+    "url": "https://www.deutsche-biographie.de/sfz69885.html#ndbcontent",
+    "locator": "NDB: «Am 5.12.1577 wurde er in Köln mit 12:10 Stimmen gegen den von Kaiser und Kurie begünstigten Ernst von Bayern zum Erzbischof gewählt»; «G. wurde am 1.4.1583 von Gregor XIII. exkommuniziert und abgesetzt».",
+    "locatorEn": "NDB: “On 5.12.1577 he was elected archbishop in Cologne by 12 votes to 10 against Ernest of Bavaria, favoured by emperor and Curia”; “G. was excommunicated and deposed by Gregory XIII on 1.4.1583”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Gebhard Truchseß von Waldburg",
+     "url": "https://www.deutsche-biographie.de/sfz69885.html#ndbcontent",
+     "locator": "NDB: «Am 5.12.1577 wurde er in Köln mit 12:10 Stimmen gegen den von Kaiser und Kurie begünstigten Ernst von Bayern zum Erzbischof gewählt»; «G. wurde am 1.4.1583 von Gregor XIII. exkommuniziert und abgesetzt».",
+     "locatorEn": "NDB: “On 5.12.1577 he was elected archbishop in Cologne by 12 votes to 10 against Ernest of Bavaria, favoured by emperor and Curia”; “G. was excommunicated and deposed by Gregory XIII on 1.4.1583”."
+    }
+   ]
+  }
+ },
+ "person:GEBHARDCOLONIA:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Gebhard Truchseß von Waldburg",
+    "url": "https://www.deutsche-biographie.de/sfz69885.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «* 10.11.1547 Heiligenberg bei Pfullendorf (Baden)».",
+    "locatorEn": "NDB heading: “* 10.11.1547 Heiligenberg bei Pfullendorf (Baden)”."
+   }
+  ]
+ },
+ "person:GEBHARDCOLONIA:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Gebhard Truchseß von Waldburg",
+    "url": "https://www.deutsche-biographie.de/sfz69885.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «† 31.5.1601 Straßburg».",
+    "locatorEn": "NDB heading: “† 31.5.1601 Straßburg”."
+   }
+  ]
+ },
+ "person:ERNESTCOLONIA:government:Principado episcopal de Hildesheim:1573:1612:Príncipe-obispo": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+    "locator": "NDB: «schon am 18.10.1566 in Freising und am 17.3.1573 in Hildesheim zum Bischof erhoben»; encabezamiento: «† 17.2.1612 Arnsberg».",
+    "locatorEn": "NDB: “raised to bishop already on 18.10.1566 at Freising and on 17.3.1573 at Hildesheim”; heading: “† 17.2.1612 Arnsberg”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+     "locator": "NDB: «schon am 18.10.1566 in Freising und am 17.3.1573 in Hildesheim zum Bischof erhoben»; encabezamiento: «† 17.2.1612 Arnsberg».",
+     "locatorEn": "NDB: “raised to bishop already on 18.10.1566 at Freising and on 17.3.1573 at Hildesheim”; heading: “† 17.2.1612 Arnsberg”."
+    }
+   ]
+  }
+ },
+ "person:ERNESTCOLONIA:government:Principado de Lieja:1581:1612:Príncipe-obispo": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+    "locator": "NDB: «zunächst einstimmig am 29.1.1581 zum Fürstbischof von Lüttich»; encabezamiento: «† 17.2.1612 Arnsberg».",
+    "locatorEn": "NDB: “first unanimously on 29.1.1581 to Prince-Bishop of Liège”; heading: “† 17.2.1612 Arnsberg”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+     "locator": "NDB: «zunächst einstimmig am 29.1.1581 zum Fürstbischof von Lüttich»; encabezamiento: «† 17.2.1612 Arnsberg».",
+     "locatorEn": "NDB: “first unanimously on 29.1.1581 to Prince-Bishop of Liège”; heading: “† 17.2.1612 Arnsberg”."
+    }
+   ]
+  }
+ },
+ "person:ERNESTCOLONIA:government:Electorado de Colonia:1583:1612:Arzobispo-elector": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+    "locator": "NDB: «wählte das Kölner Domkapitel am 23.5.1583 den … bayerischen Prinzen zum Nachfolger»; «Bereits 1595 sah sich der … Fürst genötigt, für Kurköln seinen Neffen Ferdinand von Bayern als Koadjutor anzunehmen».",
+    "locatorEn": "NDB: “the Cologne chapter elected the … Bavarian prince as successor on 23.5.1583”; “Already in 1595 the … prince was obliged to accept his nephew Ferdinand of Bavaria as coadjutor for Electoral Cologne”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+     "locator": "NDB: «wählte das Kölner Domkapitel am 23.5.1583 den … bayerischen Prinzen zum Nachfolger»; «Bereits 1595 sah sich der … Fürst genötigt, für Kurköln seinen Neffen Ferdinand von Bayern als Koadjutor anzunehmen».",
+     "locatorEn": "NDB: “the Cologne chapter elected the … Bavarian prince as successor on 23.5.1583”; “Already in 1595 the … prince was obliged to accept his nephew Ferdinand of Bavaria as coadjutor for Electoral Cologne”."
+    }
+   ]
+  }
+ },
+ "person:ERNESTCOLONIA:government:Principado episcopal de Münster:1585:1612:Príncipe-obispo": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+    "locator": "NDB: «Da E. 1585 auch noch das Fürstbistum Münster zugefallen war».",
+    "locatorEn": "NDB: “As the prince-bishopric of Münster had also fallen to E. in 1585”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+     "locator": "NDB: «Da E. 1585 auch noch das Fürstbistum Münster zugefallen war».",
+     "locatorEn": "NDB: “As the prince-bishopric of Münster had also fallen to E. in 1585”."
+    }
+   ]
+  }
+ },
+ "person:ERNESTCOLONIA:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+    "locator": "NDB, genealogía: «V Hzg. Albrecht V. v. Bayern († 1579)».",
+    "locatorEn": "NDB, genealogy: “F[ather] Duke Albert V of Bavaria († 1579)”."
+   }
+  ]
+ },
+ "person:ERNESTCOLONIA:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+    "locator": "NDB, genealogía: «M Anna (1528–90), T des Kaisers Ferdinand I.».",
+    "locatorEn": "NDB, genealogy: “M[other] Anna (1528–90), d[aughter] of Emperor Ferdinand I”."
+   }
+  ]
+ },
+ "person:ERNESTCOLONIA:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «* 17.12.1554 München».",
+    "locatorEn": "NDB heading: “* 17.12.1554 München”."
+   }
+  ]
+ },
+ "person:ERNESTCOLONIA:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «† 17.2.1612 Arnsberg».",
+    "locatorEn": "NDB heading: “† 17.2.1612 Arnsberg”."
+   }
+  ]
+ },
+ "person:FERDCOLONIA:government:Electorado de Colonia:1612:1650:Arzobispo-elector": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ferdinand, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz56892.html#ndbcontent",
+    "locator": "NDB: «So wurde F. 1595 Koadjutor in Köln, 1601 in Lüttich, 1611 in Hildesheim und Münster … und folgte dort 1612 seinem Oheim als Bischof nach»; encabezamiento: «† 13.9.1650 Arnsberg».",
+    "locatorEn": "NDB: “So F. became coadjutor at Cologne in 1595, at Liège in 1601, at Hildesheim and Münster in 1611 … and succeeded his uncle there as bishop in 1612”; heading: “† 13.9.1650 Arnsberg”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+    "locator": "Encabezamiento NDB de su tío Ernesto: «† 17.2.1612 Arnsberg».",
+    "locatorEn": "NDB heading of his uncle Ernest: “† 17.2.1612 Arnsberg”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Ferdinand, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz56892.html#ndbcontent",
+     "locator": "NDB: «So wurde F. 1595 Koadjutor in Köln, 1601 in Lüttich, 1611 in Hildesheim und Münster … und folgte dort 1612 seinem Oheim als Bischof nach»; encabezamiento: «† 13.9.1650 Arnsberg».",
+     "locatorEn": "NDB: “So F. became coadjutor at Cologne in 1595, at Liège in 1601, at Hildesheim and Münster in 1611 … and succeeded his uncle there as bishop in 1612”; heading: “† 13.9.1650 Arnsberg”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+     "locator": "Encabezamiento NDB de su tío Ernesto: «† 17.2.1612 Arnsberg».",
+     "locatorEn": "NDB heading of his uncle Ernest: “† 17.2.1612 Arnsberg”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Ferdinand, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz56892.html#ndbcontent",
+     "locator": "NDB: «So wurde F. 1595 Koadjutor in Köln, 1601 in Lüttich, 1611 in Hildesheim und Münster … und folgte dort 1612 seinem Oheim als Bischof nach»; encabezamiento: «† 13.9.1650 Arnsberg».",
+     "locatorEn": "NDB: “So F. became coadjutor at Cologne in 1595, at Liège in 1601, at Hildesheim and Münster in 1611 … and succeeded his uncle there as bishop in 1612”; heading: “† 13.9.1650 Arnsberg”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+     "locator": "Encabezamiento NDB de su tío Ernesto: «† 17.2.1612 Arnsberg».",
+     "locatorEn": "NDB heading of his uncle Ernest: “† 17.2.1612 Arnsberg”."
+    }
+   ]
+  }
+ },
+ "person:FERDCOLONIA:government:Principado de Lieja:1612:1650:Príncipe-obispo": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ferdinand, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz56892.html#ndbcontent",
+    "locator": "NDB: «So wurde F. 1595 Koadjutor in Köln, 1601 in Lüttich, 1611 in Hildesheim und Münster … und folgte dort 1612 seinem Oheim als Bischof nach»; encabezamiento: «† 13.9.1650 Arnsberg».",
+    "locatorEn": "NDB: “So F. became coadjutor at Cologne in 1595, at Liège in 1601, at Hildesheim and Münster in 1611 … and succeeded his uncle there as bishop in 1612”; heading: “† 13.9.1650 Arnsberg”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+    "locator": "Encabezamiento NDB de su tío Ernesto: «† 17.2.1612 Arnsberg».",
+    "locatorEn": "NDB heading of his uncle Ernest: “† 17.2.1612 Arnsberg”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Ferdinand, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz56892.html#ndbcontent",
+     "locator": "NDB: «So wurde F. 1595 Koadjutor in Köln, 1601 in Lüttich, 1611 in Hildesheim und Münster … und folgte dort 1612 seinem Oheim als Bischof nach»; encabezamiento: «† 13.9.1650 Arnsberg».",
+     "locatorEn": "NDB: “So F. became coadjutor at Cologne in 1595, at Liège in 1601, at Hildesheim and Münster in 1611 … and succeeded his uncle there as bishop in 1612”; heading: “† 13.9.1650 Arnsberg”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+     "locator": "Encabezamiento NDB de su tío Ernesto: «† 17.2.1612 Arnsberg».",
+     "locatorEn": "NDB heading of his uncle Ernest: “† 17.2.1612 Arnsberg”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Ferdinand, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz56892.html#ndbcontent",
+     "locator": "NDB: «So wurde F. 1595 Koadjutor in Köln, 1601 in Lüttich, 1611 in Hildesheim und Münster … und folgte dort 1612 seinem Oheim als Bischof nach»; encabezamiento: «† 13.9.1650 Arnsberg».",
+     "locatorEn": "NDB: “So F. became coadjutor at Cologne in 1595, at Liège in 1601, at Hildesheim and Münster in 1611 … and succeeded his uncle there as bishop in 1612”; heading: “† 13.9.1650 Arnsberg”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+     "locator": "Encabezamiento NDB de su tío Ernesto: «† 17.2.1612 Arnsberg».",
+     "locatorEn": "NDB heading of his uncle Ernest: “† 17.2.1612 Arnsberg”."
+    }
+   ]
+  }
+ },
+ "person:FERDCOLONIA:government:Principado episcopal de Münster:1612:1650:Príncipe-obispo": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ferdinand, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz56892.html#ndbcontent",
+    "locator": "NDB: «So wurde F. 1595 Koadjutor in Köln, 1601 in Lüttich, 1611 in Hildesheim und Münster … und folgte dort 1612 seinem Oheim als Bischof nach»; encabezamiento: «† 13.9.1650 Arnsberg».",
+    "locatorEn": "NDB: “So F. became coadjutor at Cologne in 1595, at Liège in 1601, at Hildesheim and Münster in 1611 … and succeeded his uncle there as bishop in 1612”; heading: “† 13.9.1650 Arnsberg”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+    "locator": "Encabezamiento NDB de su tío Ernesto: «† 17.2.1612 Arnsberg».",
+    "locatorEn": "NDB heading of his uncle Ernest: “† 17.2.1612 Arnsberg”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Ferdinand, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz56892.html#ndbcontent",
+     "locator": "NDB: «So wurde F. 1595 Koadjutor in Köln, 1601 in Lüttich, 1611 in Hildesheim und Münster … und folgte dort 1612 seinem Oheim als Bischof nach»; encabezamiento: «† 13.9.1650 Arnsberg».",
+     "locatorEn": "NDB: “So F. became coadjutor at Cologne in 1595, at Liège in 1601, at Hildesheim and Münster in 1611 … and succeeded his uncle there as bishop in 1612”; heading: “† 13.9.1650 Arnsberg”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+     "locator": "Encabezamiento NDB de su tío Ernesto: «† 17.2.1612 Arnsberg».",
+     "locatorEn": "NDB heading of his uncle Ernest: “† 17.2.1612 Arnsberg”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Ferdinand, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz56892.html#ndbcontent",
+     "locator": "NDB: «So wurde F. 1595 Koadjutor in Köln, 1601 in Lüttich, 1611 in Hildesheim und Münster … und folgte dort 1612 seinem Oheim als Bischof nach»; encabezamiento: «† 13.9.1650 Arnsberg».",
+     "locatorEn": "NDB: “So F. became coadjutor at Cologne in 1595, at Liège in 1601, at Hildesheim and Münster in 1611 … and succeeded his uncle there as bishop in 1612”; heading: “† 13.9.1650 Arnsberg”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+     "locator": "Encabezamiento NDB de su tío Ernesto: «† 17.2.1612 Arnsberg».",
+     "locatorEn": "NDB heading of his uncle Ernest: “† 17.2.1612 Arnsberg”."
+    }
+   ]
+  }
+ },
+ "person:FERDCOLONIA:government:Principado episcopal de Hildesheim:1612:1650:Príncipe-obispo": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ferdinand, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz56892.html#ndbcontent",
+    "locator": "NDB: «So wurde F. 1595 Koadjutor in Köln, 1601 in Lüttich, 1611 in Hildesheim und Münster … und folgte dort 1612 seinem Oheim als Bischof nach»; encabezamiento: «† 13.9.1650 Arnsberg».",
+    "locatorEn": "NDB: “So F. became coadjutor at Cologne in 1595, at Liège in 1601, at Hildesheim and Münster in 1611 … and succeeded his uncle there as bishop in 1612”; heading: “† 13.9.1650 Arnsberg”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+    "locator": "Encabezamiento NDB de su tío Ernesto: «† 17.2.1612 Arnsberg».",
+    "locatorEn": "NDB heading of his uncle Ernest: “† 17.2.1612 Arnsberg”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Ferdinand, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz56892.html#ndbcontent",
+     "locator": "NDB: «So wurde F. 1595 Koadjutor in Köln, 1601 in Lüttich, 1611 in Hildesheim und Münster … und folgte dort 1612 seinem Oheim als Bischof nach»; encabezamiento: «† 13.9.1650 Arnsberg».",
+     "locatorEn": "NDB: “So F. became coadjutor at Cologne in 1595, at Liège in 1601, at Hildesheim and Münster in 1611 … and succeeded his uncle there as bishop in 1612”; heading: “† 13.9.1650 Arnsberg”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+     "locator": "Encabezamiento NDB de su tío Ernesto: «† 17.2.1612 Arnsberg».",
+     "locatorEn": "NDB heading of his uncle Ernest: “† 17.2.1612 Arnsberg”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Ferdinand, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz56892.html#ndbcontent",
+     "locator": "NDB: «So wurde F. 1595 Koadjutor in Köln, 1601 in Lüttich, 1611 in Hildesheim und Münster … und folgte dort 1612 seinem Oheim als Bischof nach»; encabezamiento: «† 13.9.1650 Arnsberg».",
+     "locatorEn": "NDB: “So F. became coadjutor at Cologne in 1595, at Liège in 1601, at Hildesheim and Münster in 1611 … and succeeded his uncle there as bishop in 1612”; heading: “† 13.9.1650 Arnsberg”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Ernst, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz49136.html#ndbcontent",
+     "locator": "Encabezamiento NDB de su tío Ernesto: «† 17.2.1612 Arnsberg».",
+     "locatorEn": "NDB heading of his uncle Ernest: “† 17.2.1612 Arnsberg”."
+    }
+   ]
+  }
+ },
+ "person:FERDCOLONIA:government:Principado episcopal de Paderborn:1618:1650:Príncipe-obispo": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ferdinand, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz56892.html#ndbcontent",
+    "locator": "NDB: «Dazu erhielt er 1618 noch Paderborn»; encabezamiento: «Paderborn (seit 1618) … † 13.9.1650 Arnsberg».",
+    "locatorEn": "NDB: “In addition he received Paderborn in 1618”; heading: “Paderborn (since 1618) … † 13.9.1650 Arnsberg”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Ferdinand, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz56892.html#ndbcontent",
+     "locator": "NDB: «Dazu erhielt er 1618 noch Paderborn»; encabezamiento: «Paderborn (seit 1618) … † 13.9.1650 Arnsberg».",
+     "locatorEn": "NDB: “In addition he received Paderborn in 1618”; heading: “Paderborn (since 1618) … † 13.9.1650 Arnsberg”."
+    }
+   ]
+  }
+ },
+ "person:FERDCOLONIA:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ferdinand, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz56892.html#ndbcontent",
+    "locator": "NDB, genealogía: «V Hzg. Wilh. V. v. B. († 1626)».",
+    "locatorEn": "NDB, genealogy: “F[ather] Duke William V of Bavaria († 1626)”."
+   }
+  ]
+ },
+ "person:FERDCOLONIA:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ferdinand, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz56892.html#ndbcontent",
+    "locator": "NDB, genealogía: «M Elis. Renate (1544–1602), T d. Hzg. Franz I. v. Lothringen».",
+    "locatorEn": "NDB, genealogy: “M[other] Elisabeth Renata (1544–1602), d[aughter] of Duke Francis I of Lorraine”."
+   }
+  ]
+ },
+ "person:FERDCOLONIA:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ferdinand, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz56892.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «* 7.10.1577 München».",
+    "locatorEn": "NDB heading: “* 7.10.1577 München”."
+   }
+  ]
+ },
+ "person:FERDCOLONIA:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ferdinand, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz56892.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «† 13.9.1650 Arnsberg».",
+    "locatorEn": "NDB heading: “† 13.9.1650 Arnsberg”."
+   }
+  ]
+ },
+ "person:MAXENRCOLONIA:government:Electorado de Colonia:1650:1688:Arzobispo-elector": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Maximilian Heinrich, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz59377.html#ndbcontent",
+    "locator": "NDB: «Die Wahl zum Koadjutor in Köln konnte am 10.12.1642 nur mit knapper Mehrheit realisiert werden»; «Mit dem Ableben seines Oheims am 13.9.1650 war M. Herr dreier Stifte: Kölns, Hildesheims und Lüttichs»; encabezamiento: «† 3. (4.?) 6.1688 Bonn».",
+    "locatorEn": "NDB: “The election as coadjutor at Cologne on 10.12.1642 was carried only by a narrow majority”; “With the death of his uncle on 13.9.1650 M. was lord of three sees: Cologne, Hildesheim and Liège”; heading: “† 3 (4?) June 1688 Bonn”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Maximilian Heinrich, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz59377.html#ndbcontent",
+     "locator": "NDB: «Die Wahl zum Koadjutor in Köln konnte am 10.12.1642 nur mit knapper Mehrheit realisiert werden»; «Mit dem Ableben seines Oheims am 13.9.1650 war M. Herr dreier Stifte: Kölns, Hildesheims und Lüttichs»; encabezamiento: «† 3. (4.?) 6.1688 Bonn».",
+     "locatorEn": "NDB: “The election as coadjutor at Cologne on 10.12.1642 was carried only by a narrow majority”; “With the death of his uncle on 13.9.1650 M. was lord of three sees: Cologne, Hildesheim and Liège”; heading: “† 3 (4?) June 1688 Bonn”."
+    }
+   ]
+  }
+ },
+ "person:MAXENRCOLONIA:government:Principado episcopal de Hildesheim:1650:1688:Príncipe-obispo": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Maximilian Heinrich, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz59377.html#ndbcontent",
+    "locator": "NDB: «in Hildesheim, wo er … am 18.1.1633 zum Koadjutor gewählt wurde»; «Mit dem Ableben seines Oheims am 13.9.1650 war M. Herr dreier Stifte».",
+    "locatorEn": "NDB: “at Hildesheim, where he … was elected coadjutor on 18.1.1633”; “With the death of his uncle on 13.9.1650 M. was lord of three sees”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Maximilian Heinrich, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz59377.html#ndbcontent",
+     "locator": "NDB: «in Hildesheim, wo er … am 18.1.1633 zum Koadjutor gewählt wurde»; «Mit dem Ableben seines Oheims am 13.9.1650 war M. Herr dreier Stifte».",
+     "locatorEn": "NDB: “at Hildesheim, where he … was elected coadjutor on 18.1.1633”; “With the death of his uncle on 13.9.1650 M. was lord of three sees”."
+    }
+   ]
+  }
+ },
+ "person:MAXENRCOLONIA:government:Principado de Lieja:1650:1688:Príncipe-obispo": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Maximilian Heinrich, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz59377.html#ndbcontent",
+    "locator": "NDB: «ähnlich jene in Lüttich am 19.10.1649»; «Mit dem Ableben seines Oheims am 13.9.1650 war M. Herr dreier Stifte».",
+    "locatorEn": "NDB: “likewise that at Liège on 19.10.1649”; “With the death of his uncle on 13.9.1650 M. was lord of three sees”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Maximilian Heinrich, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz59377.html#ndbcontent",
+     "locator": "NDB: «ähnlich jene in Lüttich am 19.10.1649»; «Mit dem Ableben seines Oheims am 13.9.1650 war M. Herr dreier Stifte».",
+     "locatorEn": "NDB: “likewise that at Liège on 19.10.1649”; “With the death of his uncle on 13.9.1650 M. was lord of three sees”."
+    }
+   ]
+  }
+ },
+ "person:MAXENRCOLONIA:government:Principado episcopal de Münster:1683:1688:Príncipe-obispo": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Maximilian Heinrich, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz59377.html#ndbcontent",
+    "locator": "NDB: «erreichte M. am 1.9.1683 die Postulierung zum Bischof von Münster; da er aber die päpstl. Admission nicht erhielt, mußte er sich auf die weltliche Regierung des Hochstifts beschränken».",
+    "locatorEn": "NDB: “M. obtained postulation as Bishop of Münster on 1.9.1683; but as he did not receive papal admission, he had to confine himself to the secular government of the prince-bishopric”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Maximilian Heinrich, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz59377.html#ndbcontent",
+     "locator": "NDB: «erreichte M. am 1.9.1683 die Postulierung zum Bischof von Münster; da er aber die päpstl. Admission nicht erhielt, mußte er sich auf die weltliche Regierung des Hochstifts beschränken».",
+     "locatorEn": "NDB: “M. obtained postulation as Bishop of Münster on 1.9.1683; but as he did not receive papal admission, he had to confine himself to the secular government of the prince-bishopric”."
+    }
+   ]
+  }
+ },
+ "person:MAXENRCOLONIA:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Maximilian Heinrich, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz59377.html#ndbcontent",
+    "locator": "NDB, genealogía: «V Hzg. Albrecht VI. v. B. (1584–1666), S d. Hzg. Wilhelm V.».",
+    "locatorEn": "NDB, genealogy: “F[ather] Duke Albert VI of Bavaria (1584–1666), s[on] of Duke William V”."
+   }
+  ]
+ },
+ "person:MAXENRCOLONIA:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Maximilian Heinrich, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz59377.html#ndbcontent",
+    "locator": "NDB, genealogía: «M Mathilde (1588–1634), T d. Landgf. Georg Ludwig v. Leuchtenberg».",
+    "locatorEn": "NDB, genealogy: “M[other] Mathilde (1588–1634), d[aughter] of Landgrave George Louis of Leuchtenberg”."
+   }
+  ]
+ },
+ "person:MAXENRCOLONIA:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Maximilian Heinrich, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz59377.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «* 8.10.1621 München».",
+    "locatorEn": "NDB heading: “* 8.10.1621 München”."
+   }
+  ]
+ },
+ "person:MAXENRCOLONIA:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Maximilian Heinrich, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz59377.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «† 3. (4.?) 6.1688 Bonn, ⚰ Köln, Dom»: el día es dudoso.",
+    "locatorEn": "NDB heading: “† 3 (4?) June 1688 Bonn, buried Cologne Cathedral”: the day is uncertain."
+   }
+  ]
+ },
+ "person:JOSECLEMCOLONIA:government:Electorado de Colonia:1688:1723:Arzobispo-elector": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Joseph Clemens, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz57278.html#ndbcontent",
+    "locator": "NDB: «1688 gegen den franz. Parteigänger Wilhelm Egon v. Fürstenberg von einer Minderheit des köln. Domkapitels gewählt, wurde er von Papst Innozenz XI. bestätigt»; «Bereits 1702 mußte J. vor deutschen und holländ. Truppen aus seinen Landen weichen»; «durch die Friedensschlüsse von 1714 in alle seine Würden und Länder wieder eingesetzt»; encabezamiento: «† 12.11.1723 Bonn».",
+    "locatorEn": "NDB: “elected in 1688 by a minority of the Cologne chapter against the French partisan William Egon of Fürstenberg, he was confirmed by Pope Innocent XI”; “Already in 1702 J. had to leave his lands before German and Dutch troops”; “restored to all his dignities and lands by the peace treaties of 1714”; heading: “† 12.11.1723 Bonn”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Joseph Clemens, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz57278.html#ndbcontent",
+     "locator": "NDB: «1688 gegen den franz. Parteigänger Wilhelm Egon v. Fürstenberg von einer Minderheit des köln. Domkapitels gewählt, wurde er von Papst Innozenz XI. bestätigt»; «Bereits 1702 mußte J. vor deutschen und holländ. Truppen aus seinen Landen weichen»; «durch die Friedensschlüsse von 1714 in alle seine Würden und Länder wieder eingesetzt»; encabezamiento: «† 12.11.1723 Bonn».",
+     "locatorEn": "NDB: “elected in 1688 by a minority of the Cologne chapter against the French partisan William Egon of Fürstenberg, he was confirmed by Pope Innocent XI”; “Already in 1702 J. had to leave his lands before German and Dutch troops”; “restored to all his dignities and lands by the peace treaties of 1714”; heading: “† 12.11.1723 Bonn”."
+    }
+   ]
+  }
+ },
+ "person:JOSECLEMCOLONIA:government:Principado de Lieja:1694:1723:Príncipe-obispo": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Joseph Clemens, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz57278.html#ndbcontent",
+    "locator": "NDB: «1694 auch zum Koadjutor in Hildesheim und, nach erbittertem Wahlkampf, zum Fürstbischof von Lüttich erhoben»; encabezamiento: «† 12.11.1723 Bonn».",
+    "locatorEn": "NDB: “in 1694 also raised to coadjutor at Hildesheim and, after a bitter election contest, to Prince-Bishop of Liège”; heading: “† 12.11.1723 Bonn”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Joseph Clemens, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz57278.html#ndbcontent",
+     "locator": "NDB: «1694 auch zum Koadjutor in Hildesheim und, nach erbittertem Wahlkampf, zum Fürstbischof von Lüttich erhoben»; encabezamiento: «† 12.11.1723 Bonn».",
+     "locatorEn": "NDB: “in 1694 also raised to coadjutor at Hildesheim and, after a bitter election contest, to Prince-Bishop of Liège”; heading: “† 12.11.1723 Bonn”."
+    }
+   ]
+  }
+ },
+ "person:JOSECLEMCOLONIA:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Joseph Clemens, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz57278.html#ndbcontent",
+    "locator": "NDB, genealogía: «V Kf. Ferdinand Maria v. Bayern († 1679)».",
+    "locatorEn": "NDB, genealogy: “F[ather] Elector Ferdinand Maria of Bavaria († 1679)”."
+   }
+  ]
+ },
+ "person:JOSECLEMCOLONIA:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Joseph Clemens, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz57278.html#ndbcontent",
+    "locator": "NDB, genealogía: «M Adelheid v. Savoyen († 1676)».",
+    "locatorEn": "NDB, genealogy: “M[other] Adelaide of Savoy († 1676)”."
+   }
+  ]
+ },
+ "person:JOSECLEMCOLONIA:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Joseph Clemens, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz57278.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «* 5.12.1671 München».",
+    "locatorEn": "NDB heading: “* 5.12.1671 München”."
+   }
+  ]
+ },
+ "person:JOSECLEMCOLONIA:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Joseph Clemens, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz57278.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «† 12.11.1723 Bonn».",
+    "locatorEn": "NDB heading: “† 12.11.1723 Bonn”."
+   }
+  ]
+ },
+ "person:CLEMAUGCOLONIA:government:Principado episcopal de Münster:1719:1761:Príncipe-obispo": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Clemens August, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz56748.html#ndbcontent",
+    "locator": "NDB: «schon 1719 anstelle seines plötzlich verstorbenen älteren Bruders Philipp zum Fürstbischof von Münster und Paderborn erhoben»; encabezamiento: «† 6.2.1761 Ehrenbreitstein».",
+    "locatorEn": "NDB: “already in 1719 raised to Prince-Bishop of Münster and Paderborn in place of his elder brother Philip, who had died suddenly”; heading: “† 6.2.1761 Ehrenbreitstein”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Clemens August, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz56748.html#ndbcontent",
+     "locator": "NDB: «schon 1719 anstelle seines plötzlich verstorbenen älteren Bruders Philipp zum Fürstbischof von Münster und Paderborn erhoben»; encabezamiento: «† 6.2.1761 Ehrenbreitstein».",
+     "locatorEn": "NDB: “already in 1719 raised to Prince-Bishop of Münster and Paderborn in place of his elder brother Philip, who had died suddenly”; heading: “† 6.2.1761 Ehrenbreitstein”."
+    }
+   ]
+  }
+ },
+ "person:CLEMAUGCOLONIA:government:Principado episcopal de Paderborn:1719:1761:Príncipe-obispo": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Clemens August, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz56748.html#ndbcontent",
+    "locator": "NDB: «schon 1719 … zum Fürstbischof von Münster und Paderborn erhoben»; encabezamiento: «† 6.2.1761 Ehrenbreitstein».",
+    "locatorEn": "NDB: “already in 1719 … raised to Prince-Bishop of Münster and Paderborn”; heading: “† 6.2.1761 Ehrenbreitstein”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Clemens August, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz56748.html#ndbcontent",
+     "locator": "NDB: «schon 1719 … zum Fürstbischof von Münster und Paderborn erhoben»; encabezamiento: «† 6.2.1761 Ehrenbreitstein».",
+     "locatorEn": "NDB: “already in 1719 … raised to Prince-Bishop of Münster and Paderborn”; heading: “† 6.2.1761 Ehrenbreitstein”."
+    }
+   ]
+  }
+ },
+ "person:CLEMAUGCOLONIA:government:Electorado de Colonia:1723:1761:Arzobispo-elector": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Clemens August, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz56748.html#ndbcontent",
+    "locator": "NDB: «wurde er 1722 Koadjutor seines Onkels Joseph Clemens und nach dessen Tode im November 1723 sein Nachfolger als Kurfürst-Erzbischof von Köln»; encabezamiento: «† 6.2.1761 Ehrenbreitstein».",
+    "locatorEn": "NDB: “in 1722 he became coadjutor to his uncle Joseph Clemens and after his death in November 1723 his successor as Elector-Archbishop of Cologne”; heading: “† 6.2.1761 Ehrenbreitstein”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Joseph Clemens, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz57278.html#ndbcontent",
+    "locator": "Encabezamiento NDB de José Clemente: «† 12.11.1723 Bonn».",
+    "locatorEn": "NDB heading of Joseph Clemens: “† 12.11.1723 Bonn”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Clemens August, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz56748.html#ndbcontent",
+     "locator": "NDB: «wurde er 1722 Koadjutor seines Onkels Joseph Clemens und nach dessen Tode im November 1723 sein Nachfolger als Kurfürst-Erzbischof von Köln»; encabezamiento: «† 6.2.1761 Ehrenbreitstein».",
+     "locatorEn": "NDB: “in 1722 he became coadjutor to his uncle Joseph Clemens and after his death in November 1723 his successor as Elector-Archbishop of Cologne”; heading: “† 6.2.1761 Ehrenbreitstein”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Joseph Clemens, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz57278.html#ndbcontent",
+     "locator": "Encabezamiento NDB de José Clemente: «† 12.11.1723 Bonn».",
+     "locatorEn": "NDB heading of Joseph Clemens: “† 12.11.1723 Bonn”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Clemens August, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz56748.html#ndbcontent",
+     "locator": "NDB: «wurde er 1722 Koadjutor seines Onkels Joseph Clemens und nach dessen Tode im November 1723 sein Nachfolger als Kurfürst-Erzbischof von Köln»; encabezamiento: «† 6.2.1761 Ehrenbreitstein».",
+     "locatorEn": "NDB: “in 1722 he became coadjutor to his uncle Joseph Clemens and after his death in November 1723 his successor as Elector-Archbishop of Cologne”; heading: “† 6.2.1761 Ehrenbreitstein”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Joseph Clemens, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz57278.html#ndbcontent",
+     "locator": "Encabezamiento NDB de José Clemente: «† 12.11.1723 Bonn».",
+     "locatorEn": "NDB heading of Joseph Clemens: “† 12.11.1723 Bonn”."
+    }
+   ]
+  }
+ },
+ "person:CLEMAUGCOLONIA:government:Principado episcopal de Hildesheim:1724:1761:Príncipe-obispo": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Clemens August, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz56748.html#ndbcontent",
+    "locator": "NDB: «1724 fiel ihm auch noch Hildesheim, 1728 Osnabrück … zu»; encabezamiento: «† 6.2.1761 Ehrenbreitstein».",
+    "locatorEn": "NDB: “in 1724 Hildesheim also fell to him, in 1728 Osnabrück …”; heading: “† 6.2.1761 Ehrenbreitstein”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Clemens August, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz56748.html#ndbcontent",
+     "locator": "NDB: «1724 fiel ihm auch noch Hildesheim, 1728 Osnabrück … zu»; encabezamiento: «† 6.2.1761 Ehrenbreitstein».",
+     "locatorEn": "NDB: “in 1724 Hildesheim also fell to him, in 1728 Osnabrück …”; heading: “† 6.2.1761 Ehrenbreitstein”."
+    }
+   ]
+  }
+ },
+ "person:CLEMAUGCOLONIA:government:Principado episcopal de Osnabrück:1728:1761:Príncipe-obispo": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Clemens August, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz56748.html#ndbcontent",
+    "locator": "NDB: «1724 fiel ihm auch noch Hildesheim, 1728 Osnabrück … zu»; encabezamiento: «† 6.2.1761 Ehrenbreitstein».",
+    "locatorEn": "NDB: “in 1724 Hildesheim also fell to him, in 1728 Osnabrück …”; heading: “† 6.2.1761 Ehrenbreitstein”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Clemens August, Herzog von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz56748.html#ndbcontent",
+     "locator": "NDB: «1724 fiel ihm auch noch Hildesheim, 1728 Osnabrück … zu»; encabezamiento: «† 6.2.1761 Ehrenbreitstein».",
+     "locatorEn": "NDB: “in 1724 Hildesheim also fell to him, in 1728 Osnabrück …”; heading: “† 6.2.1761 Ehrenbreitstein”."
+    }
+   ]
+  }
+ },
+ "person:CLEMAUGCOLONIA:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Clemens August, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz56748.html#ndbcontent",
+    "locator": "NDB, genealogía: «V Kf. Max II. Emanuel v. Bayern (1662–1726)».",
+    "locatorEn": "NDB, genealogy: “F[ather] Elector Max II Emanuel of Bavaria (1662–1726)”."
+   }
+  ]
+ },
+ "person:CLEMAUGCOLONIA:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Clemens August, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz56748.html#ndbcontent",
+    "locator": "NDB, genealogía: «M Therese Kunigunde Sobieska (1676–1730), T des Kg. Joh. III. v. Polen».",
+    "locatorEn": "NDB, genealogy: “M[other] Therese Kunigunde Sobieska (1676–1730), d[aughter] of King John III of Poland”."
+   }
+  ]
+ },
+ "person:CLEMAUGCOLONIA:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Clemens August, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz56748.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «* 17.8.1700 Brüssel».",
+    "locatorEn": "NDB heading: “* 17.8.1700 Brüssel”."
+   }
+  ]
+ },
+ "person:CLEMAUGCOLONIA:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Clemens August, Herzog von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz56748.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «† 6.2.1761 Ehrenbreitstein».",
+    "locatorEn": "NDB heading: “† 6.2.1761 Ehrenbreitstein”."
+   }
+  ]
+ },
+ "person:MAXFEDCOLONIA:government:Electorado de Colonia:1761:1784:Arzobispo-elector": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Maximilian Friedrich Graf von Königsegg-Rothenfels",
+    "url": "https://www.deutsche-biographie.de/pnd101008090.html",
+    "locator": "NDB: «Am 6.4.1761 wurde M. einstimmig zum Erzbischof von Köln gewählt. Am 16. 8. … erfolgte die offizielle Übertragung der Landesregierung»; encabezamiento: «† 15.4.1784 Bonn».",
+    "locatorEn": "NDB: “On 6.4.1761 M. was unanimously elected Archbishop of Cologne. On 16 Aug. … the government of the land was formally handed over”; heading: “† 15.4.1784 Bonn”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Maximilian Friedrich Graf von Königsegg-Rothenfels",
+     "url": "https://www.deutsche-biographie.de/pnd101008090.html",
+     "locator": "NDB: «Am 6.4.1761 wurde M. einstimmig zum Erzbischof von Köln gewählt. Am 16. 8. … erfolgte die offizielle Übertragung der Landesregierung»; encabezamiento: «† 15.4.1784 Bonn».",
+     "locatorEn": "NDB: “On 6.4.1761 M. was unanimously elected Archbishop of Cologne. On 16 Aug. … the government of the land was formally handed over”; heading: “† 15.4.1784 Bonn”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Maximilian Friedrich Graf von Königsegg-Rothenfels",
+     "url": "https://www.deutsche-biographie.de/pnd101008090.html",
+     "locator": "NDB: «Am 6.4.1761 wurde M. einstimmig zum Erzbischof von Köln gewählt. Am 16. 8. … erfolgte die offizielle Übertragung der Landesregierung»; encabezamiento: «† 15.4.1784 Bonn».",
+     "locatorEn": "NDB: “On 6.4.1761 M. was unanimously elected Archbishop of Cologne. On 16 Aug. … the government of the land was formally handed over”; heading: “† 15.4.1784 Bonn”."
+    }
+   ]
+  }
+ },
+ "person:MAXFEDCOLONIA:government:Principado episcopal de Münster:1762:1784:Príncipe-obispo": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Maximilian Friedrich Graf von Königsegg-Rothenfels",
+    "url": "https://www.deutsche-biographie.de/pnd101008090.html",
+    "locator": "NDB: «Die Erwählung zum Bischof von Münster am 16.9.1762»; encabezamiento: «Bischof von Münster (seit 1762) … † 15.4.1784 Bonn».",
+    "locatorEn": "NDB: “The election as Bishop of Münster on 16.9.1762”; heading: “Bishop of Münster (since 1762) … † 15.4.1784 Bonn”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Maximilian Friedrich Graf von Königsegg-Rothenfels",
+     "url": "https://www.deutsche-biographie.de/pnd101008090.html",
+     "locator": "NDB: «Die Erwählung zum Bischof von Münster am 16.9.1762»; encabezamiento: «Bischof von Münster (seit 1762) … † 15.4.1784 Bonn».",
+     "locatorEn": "NDB: “The election as Bishop of Münster on 16.9.1762”; heading: “Bishop of Münster (since 1762) … † 15.4.1784 Bonn”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Maximilian Friedrich Graf von Königsegg-Rothenfels",
+     "url": "https://www.deutsche-biographie.de/pnd101008090.html",
+     "locator": "NDB: «Die Erwählung zum Bischof von Münster am 16.9.1762»; encabezamiento: «Bischof von Münster (seit 1762) … † 15.4.1784 Bonn».",
+     "locatorEn": "NDB: “The election as Bishop of Münster on 16.9.1762”; heading: “Bishop of Münster (since 1762) … † 15.4.1784 Bonn”."
+    }
+   ]
+  }
+ },
+ "person:MAXFEDCOLONIA:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Maximilian Friedrich Graf von Königsegg-Rothenfels",
+    "url": "https://www.deutsche-biographie.de/pnd101008090.html",
+    "locator": "Encabezamiento NDB: «* 13.5.1708 Köln».",
+    "locatorEn": "NDB heading: “* 13.5.1708 Köln”."
+   }
+  ]
+ },
+ "person:MAXFEDCOLONIA:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Maximilian Friedrich Graf von Königsegg-Rothenfels",
+    "url": "https://www.deutsche-biographie.de/pnd101008090.html",
+    "locator": "Encabezamiento NDB: «† 15.4.1784 Bonn, ⚰ Köln, Dom».",
+    "locatorEn": "NDB heading: “† 15.4.1784 Bonn, buried Cologne Cathedral”."
+   }
+  ]
+ },
+ "person:MAXFRANCOLONIA:government:Electorado de Colonia:1784:1801:Arzobispo-elector": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Maximilian Franz, Erzherzog von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz59379.html#ndbcontent",
+    "locator": "NDB: «Koadjutorie für M. in Köln (7.8.1780) und Münster (16.8.1780)»; «1794 mußte er Bonn endgültig verlassen»; encabezamiento: «Kurfürst und Erzbischof von Köln (seit 1784) … † 27.7.1801 Hetzendorf bei Wien».",
+    "locatorEn": "NDB: “coadjutorship for M. at Cologne (7.8.1780) and Münster (16.8.1780)”; “In 1794 he had to leave Bonn for good”; heading: “Elector and Archbishop of Cologne (since 1784) … † 27.7.1801 Hetzendorf near Vienna”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Maximilian Friedrich Graf von Königsegg-Rothenfels",
+    "url": "https://www.deutsche-biographie.de/pnd101008090.html",
+    "locator": "Encabezamiento NDB de su predecesor: «† 15.4.1784 Bonn».",
+    "locatorEn": "NDB heading of his predecessor: “† 15.4.1784 Bonn”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Maximilian Franz, Erzherzog von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz59379.html#ndbcontent",
+     "locator": "NDB: «Koadjutorie für M. in Köln (7.8.1780) und Münster (16.8.1780)»; «1794 mußte er Bonn endgültig verlassen»; encabezamiento: «Kurfürst und Erzbischof von Köln (seit 1784) … † 27.7.1801 Hetzendorf bei Wien».",
+     "locatorEn": "NDB: “coadjutorship for M. at Cologne (7.8.1780) and Münster (16.8.1780)”; “In 1794 he had to leave Bonn for good”; heading: “Elector and Archbishop of Cologne (since 1784) … † 27.7.1801 Hetzendorf near Vienna”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Maximilian Friedrich Graf von Königsegg-Rothenfels",
+     "url": "https://www.deutsche-biographie.de/pnd101008090.html",
+     "locator": "Encabezamiento NDB de su predecesor: «† 15.4.1784 Bonn».",
+     "locatorEn": "NDB heading of his predecessor: “† 15.4.1784 Bonn”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Maximilian Franz, Erzherzog von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz59379.html#ndbcontent",
+     "locator": "NDB: «Koadjutorie für M. in Köln (7.8.1780) und Münster (16.8.1780)»; «1794 mußte er Bonn endgültig verlassen»; encabezamiento: «Kurfürst und Erzbischof von Köln (seit 1784) … † 27.7.1801 Hetzendorf bei Wien».",
+     "locatorEn": "NDB: “coadjutorship for M. at Cologne (7.8.1780) and Münster (16.8.1780)”; “In 1794 he had to leave Bonn for good”; heading: “Elector and Archbishop of Cologne (since 1784) … † 27.7.1801 Hetzendorf near Vienna”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Maximilian Friedrich Graf von Königsegg-Rothenfels",
+     "url": "https://www.deutsche-biographie.de/pnd101008090.html",
+     "locator": "Encabezamiento NDB de su predecesor: «† 15.4.1784 Bonn».",
+     "locatorEn": "NDB heading of his predecessor: “† 15.4.1784 Bonn”."
+    }
+   ]
+  }
+ },
+ "person:MAXFRANCOLONIA:government:Principado episcopal de Münster:1784:1801:Príncipe-obispo": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Maximilian Franz, Erzherzog von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz59379.html#ndbcontent",
+    "locator": "NDB: «Koadjutorie für M. in Köln (7.8.1780) und Münster (16.8.1780)»; encabezamiento: «Bischof von Münster (seit 1784) … † 27.7.1801».",
+    "locatorEn": "NDB: “coadjutorship for M. at Cologne (7.8.1780) and Münster (16.8.1780)”; heading: “Bishop of Münster (since 1784) … † 27.7.1801”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Maximilian Friedrich Graf von Königsegg-Rothenfels",
+    "url": "https://www.deutsche-biographie.de/pnd101008090.html",
+    "locator": "Encabezamiento NDB de su predecesor: «† 15.4.1784 Bonn».",
+    "locatorEn": "NDB heading of his predecessor: “† 15.4.1784 Bonn”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Maximilian Franz, Erzherzog von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz59379.html#ndbcontent",
+     "locator": "NDB: «Koadjutorie für M. in Köln (7.8.1780) und Münster (16.8.1780)»; encabezamiento: «Bischof von Münster (seit 1784) … † 27.7.1801».",
+     "locatorEn": "NDB: “coadjutorship for M. at Cologne (7.8.1780) and Münster (16.8.1780)”; heading: “Bishop of Münster (since 1784) … † 27.7.1801”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Maximilian Friedrich Graf von Königsegg-Rothenfels",
+     "url": "https://www.deutsche-biographie.de/pnd101008090.html",
+     "locator": "Encabezamiento NDB de su predecesor: «† 15.4.1784 Bonn».",
+     "locatorEn": "NDB heading of his predecessor: “† 15.4.1784 Bonn”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Maximilian Franz, Erzherzog von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz59379.html#ndbcontent",
+     "locator": "NDB: «Koadjutorie für M. in Köln (7.8.1780) und Münster (16.8.1780)»; encabezamiento: «Bischof von Münster (seit 1784) … † 27.7.1801».",
+     "locatorEn": "NDB: “coadjutorship for M. at Cologne (7.8.1780) and Münster (16.8.1780)”; heading: “Bishop of Münster (since 1784) … † 27.7.1801”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Maximilian Friedrich Graf von Königsegg-Rothenfels",
+     "url": "https://www.deutsche-biographie.de/pnd101008090.html",
+     "locator": "Encabezamiento NDB de su predecesor: «† 15.4.1784 Bonn».",
+     "locatorEn": "NDB heading of his predecessor: “† 15.4.1784 Bonn”."
+    }
+   ]
+  }
+ }
+}
