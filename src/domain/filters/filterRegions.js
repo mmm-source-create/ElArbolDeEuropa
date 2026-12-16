@@ -8,6 +8,8 @@ export const TERRITORY_REGION={
  'Lucca':4,'Confederación Suiza':3,
  // 8.8.0: the prince-bishops of Utrecht (Low Countries) and Strasbourg (Alsace, in the Empire).
  'Principado episcopal de Utrecht':1,'Principado de Lieja':1,'Obispado de Estrasburgo':3,
+ // 9.6: Thessaly, ruled by Symeon Uroš (1359–1370).
+ 'Tesalia':7,
  // 9.4: the electorates and archbishopric of the Rhine and Salzburg, painted since 1200 without a region.
  'Electorado de Colonia':3,'Electorado de Tréveris':3,'Arzobispado de Salzburgo':3,
  'República francesa':1, // 6.1.3: Napoleon’s consulate

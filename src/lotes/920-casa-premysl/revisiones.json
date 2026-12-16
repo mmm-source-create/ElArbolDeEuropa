@@ -1,17 +1,4 @@
 {
- "person:VLAD2BOH:government:Bohemia:1140:1158:Duque": {
-  "reviewedAt": "2026-12-16",
-  "editor": "El Árbol de Europa",
-  "certainty": "documented",
-  "sources": [
-   {
-    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
-    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
-    "locator": "Entrada de Vladislav II: «He succeeded in 1140 as VLADISLAV II Duke of Bohemia».",
-    "locatorEn": "Entry for Vladislaus II: “He succeeded in 1140 as VLADISLAV II Duke of Bohemia”."
-   }
-  ]
- },
  "person:VLAD2BOH:government:Bohemia:1158:1172:Rey": {
   "reviewedAt": "2026-12-16",
   "editor": "El Árbol de Europa",
@@ -71,19 +58,6 @@
     "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
     "locator": "Entrada de Vladislav II: «m secondly (1153) JUTTA von Thüringen, daughter of LUDWIG I Landgraf of Thuringia & his wife Hedwig von Gudensberg (-9 Sep after 1174)».",
     "locatorEn": "Entry for Vladislaus II: “m secondly (1153) JUTTA von Thüringen, daughter of LUDWIG I Landgraf of Thuringia & his wife Hedwig von Gudensberg (-9 Sep after 1174)”."
-   }
-  ]
- },
- "person:FEDERICOBOH:government:Bohemia:1172:1173:Duque": {
-  "reviewedAt": "2026-12-16",
-  "editor": "El Árbol de Europa",
-  "certainty": "documented",
-  "sources": [
-   {
-    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
-    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
-    "locator": "Entrada de Federico: «Duke of Olmütz 1169. He succeeded in 1172 as FRIEDRICH Duke of Bohemia, was deposed in 1173, and restored briefly in 1178. Duke of Moravia 1180».",
-    "locatorEn": "Entry for Frederick: “Duke of Olmütz 1169. He succeeded in 1172 as FRIEDRICH Duke of Bohemia, was deposed in 1173, and restored briefly in 1178. Duke of Moravia 1180”."
    }
   ]
  },
