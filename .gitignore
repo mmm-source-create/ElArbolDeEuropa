@@ -23,6 +23,8 @@ public/tree-base.json
 
 # Catálogos derivados y bundles temporales de las pruebas.
 public/catalogos/
+# Panel de cobertura (9.4), generado al final de npm run generate.
+public/interno/
 .connections-test-*/
 
 # Sitemaps derivados del mismo catálogo en prebuild.
