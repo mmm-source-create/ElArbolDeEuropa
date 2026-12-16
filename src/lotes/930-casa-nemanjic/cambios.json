@@ -1,0 +1,29 @@
+{
+ "STEFANFIRSTSER": {
+  "conyuges": [
+   "ANNADANDOLOSER",
+   "EUDOKIAANGSER"
+  ]
+ },
+ "STEFANRADOSLAVSER": {
+  "madre": "EUDOKIAANGSER"
+ },
+ "STEFANUROS1SER": {
+  "madre": "ANNADANDOLOSER"
+ },
+ "JELISAVANEMBOS": {
+  "padre": "DRAGUTINSER",
+  "madre": "CATARPHUNSER"
+ },
+ "MILUTINSER": {
+  "conyuges": [
+   "SIMONIDASER"
+  ]
+ },
+ "STEFANDECANSKI": {
+  "conyuges": [
+   "THEODORASMILETSSER",
+   "MARIAPALSER"
+  ]
+ }
+}

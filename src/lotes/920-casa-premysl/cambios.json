@@ -1,0 +1,35 @@
+{
+ "OTAK1": {
+  "padre": "VLAD2BOH",
+  "madre": "JUTTATURBOH",
+  "conyuges": [
+   "CONSTHUNBOH",
+   "ADELAMEISSEN"
+  ]
+ },
+ "VLADHENMOR": {
+  "padre": "VLAD2BOH",
+  "madre": "JUTTATURBOH"
+ },
+ "DAGMARBOH": {
+  "madre": "ADELAMEISSEN"
+ },
+ "LUDMILABOHBAV": {
+  "padre": "FEDERICOBOH"
+ },
+ "VLAD2MOR": {
+  "madre": "CONSTHUNBOH"
+ },
+ "PREMYSLMOR": {
+  "madre": "CONSTHUNBOH"
+ },
+ "VLAD3MOR": {
+  "madre": "CUNS"
+ },
+ "DIETRICHMEISSEN": {
+  "padre": "OTTORICOMEISSEN"
+ },
+ "MARGOPAVA": {
+  "padre": "NICOLAS2OPAVA"
+ }
+}
