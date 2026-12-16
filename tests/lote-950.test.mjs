@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import {PERSONAS} from '../src/data/personas.js';
 import {LOTES} from '../src/lotes/index.js';
 import {personClaims} from '../src/evidence/claims.js';
-// 9.4: the dukes of Brunswick-Lüneburg in Lüneburg (Celle), in src/lotes/920-duques-luneburgo/.
-const LOTE = LOTES.find(lote => lote.nombre === '920-duques-luneburgo');
+// 9.4: the dukes of Brunswick-Lüneburg in Lüneburg (Celle), in src/lotes/950-duques-luneburgo/.
+const LOTE = LOTES.find(lote => lote.nombre === '950-duques-luneburgo');
 const byId = new Map(PERSONAS.map(p => [p.id, p]));
 const reigns = territory => PERSONAS.flatMap(p => (p.gobiernos || []).filter(g => g.territorio === territory && g.condicion === 'efectivo').map(g => ({id: p.id, ...g})))
   .sort((a, b) => a.desde - b.desde);

@@ -3,7 +3,7 @@
 // to 1806 with no ruler at all, and Brunswick-Lüneburg (1235–1341) and the Principality of Brunswick (1269–1344)
 // were empty too. Sources: the articles of the Neue and Allgemeine Deutsche Biographie on deutsche-biographie.de
 // and MedLands (fmg.ac), quoted for every new claim.
-//   node scripts/research/aplicar-lote.mjs scripts/research/lote920/spec.mjs
+//   node scripts/research/aplicar-lote.mjs scripts/research/lote950/spec.mjs
 const DB = 'https://www.deutsche-biographie.de/';
 const S = {
   wilhelmW: ['Allgemeine Deutsche Biographie · Wilhelm von Lüneburg', DB + 'sfz75121.html#adbcontent'],
@@ -40,7 +40,7 @@ const gov = (territorio, desde, hasta, nota, extra = {}) => ({territorio, desde,
 const key = g => `government:${g.territorio}:${g.desde}:${g.hasta}:${g.titulo}`;
 const notes = (govs, en) => Object.fromEntries(govs.map((g, i) => [g.nota, en[i]]));
 
-export const LOTE = {carpeta: '920-duques-luneburgo', titulo: 'Duques de Luneburgo (1235–1705)', grupoFuentes: 'Duques de Brunswick-Luneburgo en Luneburgo', revisado: '2026-12-16'};
+export const LOTE = {carpeta: '950-duques-luneburgo', titulo: 'Duques de Luneburgo (1235–1705)', grupoFuentes: 'Duques de Brunswick-Luneburgo en Luneburgo', revisado: '2026-12-16'};
 
 // ── Governments ──────────────────────────────────────────────────────────────
 const gOtto1 = [gov(BL, 1235, 1252, 'Federico II Hohenstaufen lo enfeuda con Brunswick y Luneburgo como ducado en 1235; muere el 12 de junio de 1252.', {hastaFecha: '1252-06-12'})];
