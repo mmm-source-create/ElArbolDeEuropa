@@ -1,0 +1,2484 @@
+{
+ "person:GUILLWINCHESTER:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm von Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz75121.html#adbcontent",
+    "locator": "ADB: «der vierte Sohn Herzog Heinrich’s des Löwen aus seiner zweiten Ehe mit Mathilde, der Tochter König Heinrich’s von England».",
+    "locatorEn": "ADB: “the fourth son of Duke Henry the Lion by his second marriage to Matilda, daughter of King Henry of England”."
+   }
+  ]
+ },
+ "person:GUILLWINCHESTER:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm von Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz75121.html#adbcontent",
+    "locator": "ADB: «aus seiner zweiten Ehe mit Mathilde, der Tochter König Heinrich’s von England».",
+    "locatorEn": "ADB: “by his second marriage to Matilda, daughter of King Henry of England”."
+   }
+  ]
+ },
+ "person:GUILLWINCHESTER:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm von Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz75121.html#adbcontent",
+    "locator": "ADB: «wurde um das Ende des Monats Juli 1184 zu Winchester in England geboren».",
+    "locatorEn": "ADB: “was born at the end of July 1184 at Winchester in England”."
+   }
+  ]
+ },
+ "person:GUILLWINCHESTER:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm von Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz75121.html#adbcontent",
+    "locator": "ADB: «ein früher Tod schon am 12. December 1213».",
+    "locatorEn": "ADB: “an early death already on 12 December 1213”."
+   }
+  ]
+ },
+ "person:GUILLWINCHESTER:spouse:HELENADINLUN": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm von Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz75121.html#adbcontent",
+    "locator": "ADB: «wurde die Verlobung Wilhelm’s mit Helene, der Schwester Knud’s, gefeiert … W. aber führte schon im Frühjahr 1202 seine Braut heim».",
+    "locatorEn": "ADB: “the betrothal of William to Helena, Canute’s sister, was celebrated … W. brought his bride home already in spring 1202”."
+   }
+  ]
+ },
+ "person:HELENADINLUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm von Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz75121.html#adbcontent",
+    "locator": "ADB: «Helene, der Schwester Knud’s»; Valdemar II, «der inzwischen seinem Bruder auf dem Throne gefolgt war», es su «Schwager».",
+    "locatorEn": "ADB: “Helena, Canute’s sister”; Valdemar II, “who meanwhile had succeeded his brother on the throne”, is his “brother-in-law”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Otto I. das Kind",
+    "url": "https://www.deutsche-biographie.de/sfz74114.html#ndbcontent",
+    "locator": "NDB de su hijo, genealogía: «Om Kg. Waldemar II. v. Dänemark (1170–1241)».",
+    "locatorEn": "NDB of her son, genealogy: “maternal uncle King Valdemar II of Denmark (1170–1241)”."
+   }
+  ]
+ },
+ "person:HELENADINLUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm von Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz75121.html#adbcontent",
+    "locator": "ADB: «Wilhelm’s Wittwe Helena … starb am 22. November 1233».",
+    "locatorEn": "ADB: “William’s widow Helena … died on 22 November 1233”."
+   }
+  ]
+ },
+ "person:OTTO1BRUNLUN:government:Brunswick-Luneburgo:1235:1252:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Otto I. das Kind",
+    "url": "https://www.deutsche-biographie.de/sfz74114.html#ndbcontent",
+    "locator": "NDB: «1235 kam es mit Friedrich II. wegen dessen Erbansprüchen auf Braunschweig zum Vergleich: Er belehnte ihn mit Braunschweig und Lüneburg als Herzogtum»; encabezamiento: «† 12.6.1252».",
+    "locatorEn": "NDB: “In 1235 he came to terms with Frederick II over his claims to Brunswick: he enfeoffed him with Brunswick and Lüneburg as a duchy”; heading: “† 12.6.1252”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Otto I. das Kind",
+     "url": "https://www.deutsche-biographie.de/sfz74114.html#ndbcontent",
+     "locator": "NDB: «1235 kam es mit Friedrich II. wegen dessen Erbansprüchen auf Braunschweig zum Vergleich: Er belehnte ihn mit Braunschweig und Lüneburg als Herzogtum»; encabezamiento: «† 12.6.1252».",
+     "locatorEn": "NDB: “In 1235 he came to terms with Frederick II over his claims to Brunswick: he enfeoffed him with Brunswick and Lüneburg as a duchy”; heading: “† 12.6.1252”."
+    }
+   ]
+  }
+ },
+ "person:OTTO1BRUNLUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Otto I. das Kind",
+    "url": "https://www.deutsche-biographie.de/sfz74114.html#ndbcontent",
+    "locator": "NDB, genealogía: «V Wilhelm, Hzg. v. Lüneburg († 1212 oder 1213)».",
+    "locatorEn": "NDB, genealogy: “F[ather] William, Duke of Lüneburg († 1212 or 1213)”."
+   }
+  ]
+ },
+ "person:OTTO1BRUNLUN:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Otto I. das Kind",
+    "url": "https://www.deutsche-biographie.de/sfz74114.html#ndbcontent",
+    "locator": "NDB, genealogía: «M Helena, T d. Kg. Knut v. Dänemark (1162/63-1202)»; «Om Kg. Waldemar II. v. Dänemark».",
+    "locatorEn": "NDB, genealogy: “M[other] Helena, of the Danish royal house”; “maternal uncle King Valdemar II of Denmark”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm von Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz75121.html#adbcontent",
+    "locator": "ADB de su padre: «Er hatte nur einen Nachkommen, Herzog Otto das Kind, der, 1204 geboren …».",
+    "locatorEn": "ADB of his father: “He had only one descendant, Duke Otto the Child, who, born in 1204 …”."
+   }
+  ]
+ },
+ "person:OTTO1BRUNLUN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Otto I. das Kind",
+    "url": "https://www.deutsche-biographie.de/sfz74114.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «* 1204».",
+    "locatorEn": "NDB heading: “* 1204”."
+   }
+  ]
+ },
+ "person:OTTO1BRUNLUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Otto I. das Kind",
+    "url": "https://www.deutsche-biographie.de/sfz74114.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «† 12.6.1252».",
+    "locatorEn": "NDB heading: “† 12.6.1252”."
+   }
+  ]
+ },
+ "person:OTTO1BRUNLUN:spouse:MATILDEBRANDLUN": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Otto I. das Kind",
+    "url": "https://www.deutsche-biographie.de/sfz74114.html#ndbcontent",
+    "locator": "NDB, genealogía: «⚭ 1229 Mechthild († 1261), T d. Mgf. Albrecht II. v. Brandenburg».",
+    "locatorEn": "NDB, genealogy: “m. 1229 Matilda († 1261), d[aughter] of Margrave Albert II of Brandenburg”."
+   }
+  ]
+ },
+ "person:MATILDEBRANDLUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Otto I. das Kind",
+    "url": "https://www.deutsche-biographie.de/sfz74114.html#ndbcontent",
+    "locator": "NDB de su marido: «⚭ 1229 Mechthild († 1261), T d. Mgf. Albrecht II. v. Brandenburg».",
+    "locatorEn": "NDB of her husband: “m. 1229 Matilda († 1261), d[aughter] of Margrave Albert II of Brandenburg”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Johann, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz70264.html#ndbcontent",
+    "locator": "NDB de su hijo Juan: «M Mathilde († 1261), T d. Mgf. Albrecht II. v. Brandenburg».",
+    "locatorEn": "NDB of her son John: “M[other] Matilda († 1261), d[aughter] of Margrave Albert II of Brandenburg”."
+   }
+  ]
+ },
+ "person:MATILDEBRANDLUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Johann, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz70264.html#ndbcontent",
+    "locator": "NDB de su hijo Juan: «M Mathilde († 1261)».",
+    "locatorEn": "NDB of her son John: “M[other] Matilda († 1261)”."
+   }
+  ]
+ },
+ "person:ISABELBRUNHOL:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Otto I. das Kind",
+    "url": "https://www.deutsche-biographie.de/sfz74114.html#ndbcontent",
+    "locator": "NDB de su padre: «5 T Elisabeth (⚭ 1252 Gf. Wilhelm v. Holland, 1227/28-56)»; «Indem O. seine Tochter Elisabeth am 25.1.1252 an Wilhelm von Holland verheiratete».",
+    "locatorEn": "NDB of her father: “5 daughters: Elizabeth (m. 1252 Count William of Holland, 1227/28–56)”; “By marrying his daughter Elizabeth to William of Holland on 25.1.1252”."
+   }
+  ]
+ },
+ "person:ISABELBRUNHOL:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: la Cronica Principum Saxonie nombra a sus hermanas como hijas de «Ottonem de Lunenburch» y su esposa, y a la casada con «Wilhelmus de Hollandia rex».",
+    "locatorEn": "MedLands: the Cronica Principum Saxonie names her sisters as daughters of “Ottonem de Lunenburch” and his wife, and the one married to “Wilhelmus de Hollandia rex”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Otto I. das Kind",
+    "url": "https://www.deutsche-biographie.de/sfz74114.html#ndbcontent",
+    "locator": "NDB de su padre: «⚭ 1229 Mechthild († 1261) … 5 T Elisabeth».",
+    "locatorEn": "NDB of her father: “m. 1229 Matilda († 1261) … 5 daughters: Elizabeth”."
+   }
+  ]
+ },
+ "person:ISABELBRUNHOL:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «ELISABETH von Braunschweig (-27 May 1266, bur Middelburg Monastery)».",
+    "locatorEn": "MedLands: “ELISABETH von Braunschweig (-27 May 1266, bur Middelburg Monastery)”."
+   }
+  ]
+ },
+ "person:ISABELBRUNHOL:spouse:GUILLERMOHOLANDA": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Otto I. das Kind",
+    "url": "https://www.deutsche-biographie.de/sfz74114.html#ndbcontent",
+    "locator": "NDB de su padre: «Indem O. seine Tochter Elisabeth am 25.1.1252 an Wilhelm von Holland verheiratete».",
+    "locatorEn": "NDB of her father: “By marrying his daughter Elizabeth to William of Holland on 25.1.1252”."
+   }
+  ]
+ },
+ "person:ALB1BRUN:government:Brunswick-Luneburgo:1252:1269:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Johann, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz70264.html#ndbcontent",
+    "locator": "NDB de su hermano Juan: «lebte zuerst unter Vormundschaft seines Bruders Albrecht, mit dem er, nachdem er 1257 volljährig geworden war, die Regierung … teilte».",
+    "locatorEn": "NDB of his brother John: “lived at first under the guardianship of his brother Albert, with whom, having come of age in 1257, he shared the government”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Albrecht I., der Große",
+    "url": "https://www.deutsche-biographie.de/sfz69318.html#ndbcontent",
+    "locator": "NDB: «Im Jahre 1267 teilte er mit seinem Bruder Johann, dem bisherigen Mitregenten, die Erblande».",
+    "locatorEn": "NDB: “In 1267 he divided the hereditary lands with his brother John, until then co-ruler”."
+   }
+  ]
+ },
+ "person:ALB1BRUN:government:Principado de Brunswick:1269:1279:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Albrecht I., der Große",
+    "url": "https://www.deutsche-biographie.de/sfz69318.html#ndbcontent",
+    "locator": "NDB: «A. nahm den südlichen Teil des Gebietes mit Braunschweig und Gifhorn, Johann erhielt Lüneburg und Celle»; encabezamiento: «† 15.8.1279».",
+    "locatorEn": "NDB: “A. took the southern part of the land with Brunswick and Gifhorn, John received Lüneburg and Celle”; heading: “† 15.8.1279”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Albrecht I., Herzog von Braunschweig",
+    "url": "https://www.deutsche-biographie.de/sfz69318.html#adbcontent",
+    "locator": "ADB: «theilte A. … in den Jahren 1267 und 1269 mit seinem Bruder Johann».",
+    "locatorEn": "ADB: “A. divided … in the years 1267 and 1269 with his brother John”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Albrecht I., der Große",
+     "url": "https://www.deutsche-biographie.de/sfz69318.html#ndbcontent",
+     "locator": "NDB: «A. nahm den südlichen Teil des Gebietes mit Braunschweig und Gifhorn, Johann erhielt Lüneburg und Celle»; encabezamiento: «† 15.8.1279».",
+     "locatorEn": "NDB: “A. took the southern part of the land with Brunswick and Gifhorn, John received Lüneburg and Celle”; heading: “† 15.8.1279”."
+    },
+    {
+     "title": "Allgemeine Deutsche Biographie · Albrecht I., Herzog von Braunschweig",
+     "url": "https://www.deutsche-biographie.de/sfz69318.html#adbcontent",
+     "locator": "ADB: «theilte A. … in den Jahren 1267 und 1269 mit seinem Bruder Johann».",
+     "locatorEn": "ADB: “A. divided … in the years 1267 and 1269 with his brother John”."
+    }
+   ]
+  }
+ },
+ "person:ALB1BRUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Albrecht I., der Große",
+    "url": "https://www.deutsche-biographie.de/sfz69318.html#ndbcontent",
+    "locator": "NDB, genealogía: «V Herzog Otto das Kind von Braunschweig-Lüneburg».",
+    "locatorEn": "NDB, genealogy: “F[ather] Duke Otto the Child of Brunswick-Lüneburg”."
+   }
+  ]
+ },
+ "person:ALB1BRUN:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Albrecht I., der Große",
+    "url": "https://www.deutsche-biographie.de/sfz69318.html#ndbcontent",
+    "locator": "NDB, genealogía: «M Mathilde, T des Markgrafen Albrecht II. von Brandenburg».",
+    "locatorEn": "NDB, genealogy: “M[other] Matilda, d[aughter] of Margrave Albert II of Brandenburg”."
+   }
+  ]
+ },
+ "person:ALB1BRUN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Albrecht I., der Große",
+    "url": "https://www.deutsche-biographie.de/sfz69318.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «* 1236».",
+    "locatorEn": "NDB heading: “* 1236”."
+   }
+  ]
+ },
+ "person:ALB1BRUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Albrecht I., der Große",
+    "url": "https://www.deutsche-biographie.de/sfz69318.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «† 15.8.1279».",
+    "locatorEn": "NDB heading: “† 15.8.1279”."
+   }
+  ]
+ },
+ "person:JUANLUNEBURGO:government:Brunswick-Luneburgo:1257:1269:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Johann, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz70264.html#ndbcontent",
+    "locator": "NDB: «mit dem er, nachdem er 1257 volljährig geworden war, die Regierung des 1235 geschaffenen Herzogtums Braunschweig und Lüneburg teilte».",
+    "locatorEn": "NDB: “with whom, having come of age in 1257, he shared the government of the Duchy of Brunswick and Lüneburg created in 1235”."
+   }
+  ]
+ },
+ "person:JUANLUNEBURGO:government:Principado de Luneburgo:1269:1277:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Johann, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz70264.html#ndbcontent",
+    "locator": "NDB: «Die 1267 auf Wunsch J.s von Albrecht vorgenommene und 1269 ausgeführte Teilung …, bei der J. den Lüneburger Teil mit Hannover erhielt»; encabezamiento: «† 13.12.1277».",
+    "locatorEn": "NDB: “The partition made by Albert at J.’s wish in 1267 and carried out in 1269 …, in which J. received the Lüneburg share with Hanover”; heading: “† 13.12.1277”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Johann, Herzog von Braunschweig-Lüneburg",
+     "url": "https://www.deutsche-biographie.de/sfz70264.html#ndbcontent",
+     "locator": "NDB: «Die 1267 auf Wunsch J.s von Albrecht vorgenommene und 1269 ausgeführte Teilung …, bei der J. den Lüneburger Teil mit Hannover erhielt»; encabezamiento: «† 13.12.1277».",
+     "locatorEn": "NDB: “The partition made by Albert at J.’s wish in 1267 and carried out in 1269 …, in which J. received the Lüneburg share with Hanover”; heading: “† 13.12.1277”."
+    }
+   ]
+  }
+ },
+ "person:JUANLUNEBURGO:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Johann, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz70264.html#ndbcontent",
+    "locator": "NDB, genealogía: «V Hzg. Otto d. Kind v. B.-L. († 1252)».",
+    "locatorEn": "NDB, genealogy: “F[ather] Duke Otto the Child of B.-L. († 1252)”."
+   }
+  ]
+ },
+ "person:JUANLUNEBURGO:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Johann, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz70264.html#ndbcontent",
+    "locator": "NDB, genealogía: «M Mathilde († 1261), T d. Mgf. Albrecht II. v. Brandenburg».",
+    "locatorEn": "NDB, genealogy: “M[other] Matilda († 1261), d[aughter] of Margrave Albert II of Brandenburg”."
+   }
+  ]
+ },
+ "person:JUANLUNEBURGO:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Johann, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz70264.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «* um 1242».",
+    "locatorEn": "NDB heading: “* around 1242”."
+   }
+  ]
+ },
+ "person:JUANLUNEBURGO:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Johann, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz70264.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «† 13.12.1277».",
+    "locatorEn": "NDB heading: “† 13.12.1277”."
+   }
+  ]
+ },
+ "person:OTTO2LUN:government:Principado de Luneburgo:1277:1330:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Otto II. der Strenge",
+    "url": "https://www.deutsche-biographie.de/sfz74116.html#ndbcontent",
+    "locator": "NDB: «Da O. beim Tod seines Vaters 1277 noch unmündig war, übernahmen bis 1279 sein Oheim Albrecht der Große und bis 1282 sein Oheim Bf. Konrad von Verden die Vormundschaft»; encabezamiento: «† 9.4.1330».",
+    "locatorEn": "NDB: “As O. was still a minor at his father’s death in 1277, his uncle Albert the Great took over the guardianship until 1279 and his uncle Bishop Conrad of Verden until 1282”; heading: “† 9.4.1330”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Otto II. der Strenge",
+     "url": "https://www.deutsche-biographie.de/sfz74116.html#ndbcontent",
+     "locator": "NDB: «Da O. beim Tod seines Vaters 1277 noch unmündig war, übernahmen bis 1279 sein Oheim Albrecht der Große und bis 1282 sein Oheim Bf. Konrad von Verden die Vormundschaft»; encabezamiento: «† 9.4.1330».",
+     "locatorEn": "NDB: “As O. was still a minor at his father’s death in 1277, his uncle Albert the Great took over the guardianship until 1279 and his uncle Bishop Conrad of Verden until 1282”; heading: “† 9.4.1330”."
+    }
+   ]
+  }
+ },
+ "person:OTTO2LUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Otto II. der Strenge",
+    "url": "https://www.deutsche-biographie.de/sfz74116.html#ndbcontent",
+    "locator": "NDB, genealogía: «V Johann I., Hzg. v. B.-L. (um 1242–77), erhielt bei d. 2. welf. Landesteilung 1267 Lüneburg».",
+    "locatorEn": "NDB, genealogy: “F[ather] John I, Duke of B.-L. (c. 1242–77), received Lüneburg in the second Welf partition of 1267”."
+   }
+  ]
+ },
+ "person:OTTO2LUN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Otto II. der Strenge",
+    "url": "https://www.deutsche-biographie.de/sfz74116.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «* um 1266».",
+    "locatorEn": "NDB heading: “* around 1266”."
+   }
+  ]
+ },
+ "person:OTTO2LUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Otto II. der Strenge",
+    "url": "https://www.deutsche-biographie.de/sfz74116.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «† 9.4.1330».",
+    "locatorEn": "NDB heading: “† 9.4.1330”."
+   }
+  ]
+ },
+ "person:OTTO2LUN:spouse:MATILDEBAVLUN": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Otto II. der Strenge",
+    "url": "https://www.deutsche-biographie.de/sfz74116.html#ndbcontent",
+    "locator": "NDB, genealogía: «⚭ 1287 Mechthild (1275–1319), T d. Ludwig II., Pfalzgf. b. Rhein, Hzg. v. (Ober-) Bayern».",
+    "locatorEn": "NDB, genealogy: “m. 1287 Matilda (1275–1319), d[aughter] of Louis II, Count Palatine of the Rhine, Duke of (Upper) Bavaria”."
+   }
+  ]
+ },
+ "person:MATILDEBAVLUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Otto II. der Strenge",
+    "url": "https://www.deutsche-biographie.de/sfz74116.html#ndbcontent",
+    "locator": "NDB de su marido: «⚭ 1287 Mechthild (1275–1319), T d. Ludwig II., Pfalzgf. b. Rhein, Hzg. v. (Ober-) Bayern (1229–94)».",
+    "locatorEn": "NDB of her husband: “m. 1287 Matilda (1275–1319), d[aughter] of Louis II, Count Palatine of the Rhine, Duke of (Upper) Bavaria (1229–94)”."
+   }
+  ]
+ },
+ "person:MATILDEBAVLUN:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Otto II. der Strenge",
+    "url": "https://www.deutsche-biographie.de/sfz74116.html#ndbcontent",
+    "locator": "NDB de su marido: «T d. Ludwig II. … u. d. Mathilde v. Habsburg (1251–1304)».",
+    "locatorEn": "NDB of her husband: “d[aughter] of Louis II … and Matilda of Habsburg (1251–1304)”."
+   }
+  ]
+ },
+ "person:MATILDEBAVLUN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Otto II. der Strenge",
+    "url": "https://www.deutsche-biographie.de/sfz74116.html#ndbcontent",
+    "locator": "NDB de su marido: «Mechthild (1275–1319)».",
+    "locatorEn": "NDB of her husband: “Matilda (1275–1319)”."
+   }
+  ]
+ },
+ "person:MATILDEBAVLUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Otto II. der Strenge",
+    "url": "https://www.deutsche-biographie.de/sfz74116.html#ndbcontent",
+    "locator": "NDB de su marido: «Mechthild (1275–1319)».",
+    "locatorEn": "NDB of her husband: “Matilda (1275–1319)”."
+   }
+  ]
+ },
+ "person:OTTO3LUN:government:Principado de Luneburgo:1330:1352:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Otto II. der Strenge",
+    "url": "https://www.deutsche-biographie.de/sfz74116.html#ndbcontent",
+    "locator": "NDB de su padre: «Otto III. (1296–1352), gemeinsam mit seinem Bruder seit 1330 Hzg. in L.»; «Bereits seit 1314 ließ er seinen Sohn Otto an der Herrschaft teilhaben».",
+    "locatorEn": "NDB of his father: “Otto III (1296–1352), duke in L. jointly with his brother from 1330”; “Already from 1314 he let his son Otto share in the rule”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm, Herzog zu Braunschweig und Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz75122.html#adbcontent",
+    "locator": "ADB de su hermano: «Kurz darauf, am 19. August 1352, ist Otto gestorben».",
+    "locatorEn": "ADB of his brother: “Shortly afterwards, on 19 August 1352, Otto died”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Otto II. der Strenge",
+     "url": "https://www.deutsche-biographie.de/sfz74116.html#ndbcontent",
+     "locator": "NDB de su padre: «Otto III. (1296–1352), gemeinsam mit seinem Bruder seit 1330 Hzg. in L.»; «Bereits seit 1314 ließ er seinen Sohn Otto an der Herrschaft teilhaben».",
+     "locatorEn": "NDB of his father: “Otto III (1296–1352), duke in L. jointly with his brother from 1330”; “Already from 1314 he let his son Otto share in the rule”."
+    },
+    {
+     "title": "Allgemeine Deutsche Biographie · Wilhelm, Herzog zu Braunschweig und Lüneburg",
+     "url": "https://www.deutsche-biographie.de/sfz75122.html#adbcontent",
+     "locator": "ADB de su hermano: «Kurz darauf, am 19. August 1352, ist Otto gestorben».",
+     "locatorEn": "ADB of his brother: “Shortly afterwards, on 19 August 1352, Otto died”."
+    }
+   ]
+  }
+ },
+ "person:OTTO3LUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Otto II. der Strenge",
+    "url": "https://www.deutsche-biographie.de/sfz74116.html#ndbcontent",
+    "locator": "NDB de su padre, genealogía: «4 S … Otto III. (1296–1352)».",
+    "locatorEn": "NDB of his father, genealogy: “4 sons … Otto III (1296–1352)”."
+   }
+  ]
+ },
+ "person:OTTO3LUN:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm, Herzog zu Braunschweig und Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz75122.html#adbcontent",
+    "locator": "ADB de su hermano: hijos «Herzog Otto’s des Strengen und Mathilde’s, der Tochter Herzog Ludwig’s des Strengen von Baiern».",
+    "locatorEn": "ADB of his brother: sons “of Duke Otto the Strict and Matilda, daughter of Duke Louis the Strict of Bavaria”."
+   }
+  ]
+ },
+ "person:OTTO3LUN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Otto II. der Strenge",
+    "url": "https://www.deutsche-biographie.de/sfz74116.html#ndbcontent",
+    "locator": "NDB de su padre: «Otto III. (1296–1352)».",
+    "locatorEn": "NDB of his father: “Otto III (1296–1352)”."
+   }
+  ]
+ },
+ "person:OTTO3LUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm, Herzog zu Braunschweig und Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz75122.html#adbcontent",
+    "locator": "ADB de su hermano: «am 19. August 1352, ist Otto gestorben».",
+    "locatorEn": "ADB of his brother: “on 19 August 1352, Otto died”."
+   }
+  ]
+ },
+ "person:GUILL2LUN:government:Principado de Luneburgo:1330:1352:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm, Herzog zu Braunschweig und Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz75122.html#adbcontent",
+    "locator": "ADB: «Als der Vater am 10. April 1330 gestorben war, ließen die Brüder ihr Ländergebiet … ungetheilt und haben es in seltener Einmüthigkeit zusammen verwaltet. Die Hauptthätigkeit fiel hierbei Otto zu».",
+    "locatorEn": "ADB: “When their father died on 10 April 1330, the brothers left their lands … undivided and ran them together in rare unanimity. The main work fell to Otto”."
+   }
+  ]
+ },
+ "person:GUILL2LUN:government:Principado de Luneburgo:1352:1369:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm, Herzog zu Braunschweig und Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz75122.html#adbcontent",
+    "locator": "ADB: «am 19. August 1352, ist Otto gestorben … so führte nun W. die Regierung des Landes allein»; «Am 23. November 1369 ist er dann zu Lüneburg verstorben».",
+    "locatorEn": "ADB: “on 19 August 1352, Otto died … so W. now ruled the land alone”; “He then died at Lüneburg on 23 November 1369”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Allgemeine Deutsche Biographie · Wilhelm, Herzog zu Braunschweig und Lüneburg",
+     "url": "https://www.deutsche-biographie.de/sfz75122.html#adbcontent",
+     "locator": "ADB: «am 19. August 1352, ist Otto gestorben … so führte nun W. die Regierung des Landes allein»; «Am 23. November 1369 ist er dann zu Lüneburg verstorben».",
+     "locatorEn": "ADB: “on 19 August 1352, Otto died … so W. now ruled the land alone”; “He then died at Lüneburg on 23 November 1369”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Allgemeine Deutsche Biographie · Wilhelm, Herzog zu Braunschweig und Lüneburg",
+     "url": "https://www.deutsche-biographie.de/sfz75122.html#adbcontent",
+     "locator": "ADB: «am 19. August 1352, ist Otto gestorben … so führte nun W. die Regierung des Landes allein»; «Am 23. November 1369 ist er dann zu Lüneburg verstorben».",
+     "locatorEn": "ADB: “on 19 August 1352, Otto died … so W. now ruled the land alone”; “He then died at Lüneburg on 23 November 1369”."
+    }
+   ]
+  }
+ },
+ "person:GUILL2LUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm, Herzog zu Braunschweig und Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz75122.html#adbcontent",
+    "locator": "ADB: «wurde wol als jüngster Sohn Herzog Otto’s des Strengen und Mathilde’s … um das Jahr 1300 geboren».",
+    "locatorEn": "ADB: “was born, probably as the youngest son of Duke Otto the Strict and Matilda …, around the year 1300”."
+   }
+  ]
+ },
+ "person:GUILL2LUN:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm, Herzog zu Braunschweig und Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz75122.html#adbcontent",
+    "locator": "ADB: «Mathilde’s, der Tochter Herzog Ludwig’s des Strengen von Baiern».",
+    "locatorEn": "ADB: “Matilda, daughter of Duke Louis the Strict of Bavaria”."
+   }
+  ]
+ },
+ "person:GUILL2LUN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm, Herzog zu Braunschweig und Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz75122.html#adbcontent",
+    "locator": "ADB: «um das Jahr 1300 geboren».",
+    "locatorEn": "ADB: “born around the year 1300”."
+   }
+  ]
+ },
+ "person:GUILL2LUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm, Herzog zu Braunschweig und Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz75122.html#adbcontent",
+    "locator": "ADB: «Am 23. November 1369 ist er dann zu Lüneburg verstorben».",
+    "locatorEn": "ADB: “He then died at Lüneburg on 23 November 1369”."
+   }
+  ]
+ },
+ "person:MAGNUS2BRUN:government:Principado de Luneburgo:1369:1373:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Magnus II. junior (Torquatus)",
+    "url": "https://www.deutsche-biographie.de/sfz55635.html#ndbcontent",
+    "locator": "NDB: «wurde M. durch Wilhelm von Lüneburg zum Amtmann (19.4.1368) und designierten Nachfolger (14.9.1368) des Fürstentums Lüneburg bestellt»; «bestätigte am 3.3.1370 … alle Rechte der jungen Askanier … am Fürstentum Lüneburg»; encabezamiento: «Herzog von Braunschweig(-Lüneburg) (seit 1369), ⚔ 26.7.1373».",
+    "locatorEn": "NDB: “M. was appointed by William of Lüneburg as administrator (19.4.1368) and designated successor (14.9.1368) of the Principality of Lüneburg”; “confirmed on 3.3.1370 … all the rights of the young Ascanians … to the Principality of Lüneburg”; heading: “Duke of Brunswick(-Lüneburg) (from 1369), ⚔ 26.7.1373”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Magnus II. junior (Torquatus)",
+     "url": "https://www.deutsche-biographie.de/sfz55635.html#ndbcontent",
+     "locator": "NDB: «wurde M. durch Wilhelm von Lüneburg zum Amtmann (19.4.1368) und designierten Nachfolger (14.9.1368) des Fürstentums Lüneburg bestellt»; «bestätigte am 3.3.1370 … alle Rechte der jungen Askanier … am Fürstentum Lüneburg»; encabezamiento: «Herzog von Braunschweig(-Lüneburg) (seit 1369), ⚔ 26.7.1373».",
+     "locatorEn": "NDB: “M. was appointed by William of Lüneburg as administrator (19.4.1368) and designated successor (14.9.1368) of the Principality of Lüneburg”; “confirmed on 3.3.1370 … all the rights of the young Ascanians … to the Principality of Lüneburg”; heading: “Duke of Brunswick(-Lüneburg) (from 1369), ⚔ 26.7.1373”."
+    }
+   ]
+  }
+ },
+ "person:MAGNUS2BRUN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «MAGNUS von Braunschweig, son of MAGNUS I \"dem Frommen\" … ([1328]-killed in battle near Leveste 26 Jul 1373)».",
+    "locatorEn": "MedLands: “MAGNUS von Braunschweig, son of MAGNUS I \"dem Frommen\" … ([1328]-killed in battle near Leveste 26 Jul 1373)”."
+   }
+  ]
+ },
+ "person:MAGNUS2BRUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Magnus II. junior (Torquatus)",
+    "url": "https://www.deutsche-biographie.de/sfz55635.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «⚔ 26.7.1373 Ricklingen bei Hannover».",
+    "locatorEn": "NDB heading: “⚔ 26.7.1373 Ricklingen near Hanover”."
+   }
+  ]
+ },
+ "person:BERN1BRUN:government:Principado de Luneburgo:1388:1409:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Bernhard I.",
+    "url": "https://www.deutsche-biographie.de/sfz52585.html#ndbcontent",
+    "locator": "NDB: «schlug die Sachsen 1388 bei Winsen an der Aller, so daß sie auf Lüneburg verzichteten … B. und Heinrich regierten gemeinsam Lüneburg. Regierungssitz wurde von nun an bis 1705 Celle»; «teilten 1409 ihre Lande».",
+    "locatorEn": "NDB: “defeated the Saxons at Winsen an der Aller in 1388, so that they renounced Lüneburg … B. and Henry ruled Lüneburg jointly. From then until 1705 Celle was the seat of government”; “divided their lands in 1409”."
+   }
+  ]
+ },
+ "person:BERN1BRUN:government:Principado de Brunswick-Wolfenbüttel:1400:1428:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Bernhard I.",
+    "url": "https://www.deutsche-biographie.de/sfz52585.html#ndbcontent",
+    "locator": "NDB: «1400 folgten die Brüder dem ermordeten Friedrich in Wolfenbüttel und teilten 1409 ihre Lande. B. bekam Braunschweig»; «1428 wurde … erneut geteilt, wobei B. Lüneburg wählte».",
+    "locatorEn": "NDB: “In 1400 the brothers succeeded the murdered Frederick in Wolfenbüttel and divided their lands in 1409. B. received Brunswick”; “in 1428 … there was a new division, in which B. chose Lüneburg”."
+   }
+  ]
+ },
+ "person:BERN1BRUN:government:Principado de Luneburgo:1428:1434:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Bernhard I.",
+    "url": "https://www.deutsche-biographie.de/sfz52585.html#ndbcontent",
+    "locator": "NDB: «1428 wurde auf Drängen der Söhne Heinrichs … erneut geteilt, wobei B. Lüneburg wählte»; encabezamiento: «† 11.6.1434».",
+    "locatorEn": "NDB: “in 1428, at the urging of Henry’s sons, … there was a new division, in which B. chose Lüneburg”; heading: “† 11.6.1434”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Bernhard I.",
+     "url": "https://www.deutsche-biographie.de/sfz52585.html#ndbcontent",
+     "locator": "NDB: «1428 wurde auf Drängen der Söhne Heinrichs … erneut geteilt, wobei B. Lüneburg wählte»; encabezamiento: «† 11.6.1434».",
+     "locatorEn": "NDB: “in 1428, at the urging of Henry’s sons, … there was a new division, in which B. chose Lüneburg”; heading: “† 11.6.1434”."
+    }
+   ]
+  }
+ },
+ "person:BERN1BRUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Bernhard I.",
+    "url": "https://www.deutsche-biographie.de/sfz52585.html#ndbcontent",
+    "locator": "NDB, genealogía: «V Magnus II. Torquatus von Braunschweig-Lüneburg (gefallen 1373); M Katharina († 1390)».",
+    "locatorEn": "NDB, genealogy: “F[ather] Magnus II Torquatus of Brunswick-Lüneburg (fell 1373); M[other] Catherine († 1390)”."
+   }
+  ]
+ },
+ "person:BERN1BRUN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Bernhard I.",
+    "url": "https://www.deutsche-biographie.de/sfz52585.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «* zwischen 1358 und 1364».",
+    "locatorEn": "NDB heading: “* between 1358 and 1364”."
+   }
+  ]
+ },
+ "person:BERN1BRUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Bernhard I.",
+    "url": "https://www.deutsche-biographie.de/sfz52585.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «† 11.6.1434».",
+    "locatorEn": "NDB heading: “† 11.6.1434”."
+   }
+  ]
+ },
+ "person:ENRIQCLEMBRUN:government:Principado de Luneburgo:1388:1409:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Heinrich, Herzog von Braunschweig",
+    "url": "https://www.deutsche-biographie.de/sfz53182.html#adbcontent",
+    "locator": "ADB: «Am 15. Juni 1388 verzichteten in dem zu Uelzen abgeschlossenen Vertrage die Söhne des Kurfürsten Wenceslaus auf den Besitz des Fürstenthums Lüneburg … Bernhard und H. dagegen die Herrschaft Lüneburg gemeinschaftlich besitzen sollten»; «Bis zu diesem Jahre [1409] hatten die Brüder Bernhard und H. gemeinschaftlich regiert».",
+    "locatorEn": "ADB: “On 15 June 1388, in the treaty of Uelzen, the sons of Elector Wenceslas renounced the Principality of Lüneburg … while Bernard and H. were to hold the lordship of Lüneburg jointly”; “Until this year [1409] the brothers Bernard and H. had ruled jointly”."
+   }
+  ]
+ },
+ "person:ENRIQCLEMBRUN:government:Principado de Brunswick-Wolfenbüttel:1400:1409:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Heinrich, Herzog von Braunschweig",
+    "url": "https://www.deutsche-biographie.de/sfz53182.html#adbcontent",
+    "locator": "ADB: «Nach der Ermordung des Herzogs Friedrich bei Fritzlar (5. Juni 1400) nahmen Bernhard und H. … auch die Huldigung im Fürstenthume Wolfenbüttel ein».",
+    "locatorEn": "ADB: “After the murder of Duke Frederick near Fritzlar (5 June 1400), Bernard and H. … also received homage in the Principality of Wolfenbüttel”."
+   }
+  ]
+ },
+ "person:ENRIQCLEMBRUN:government:Principado de Luneburgo:1409:1416:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Heinrich, Herzog von Braunschweig",
+    "url": "https://www.deutsche-biographie.de/sfz53182.html#adbcontent",
+    "locator": "ADB: «am Tage Maria Magdalenä 1409 aber theilten sie das Land. Bernhard als der ältere theilte, H. als der jüngere wählte und zwar das Land Lüneburg».",
+    "locatorEn": "ADB: “but on St Mary Magdalene’s day 1409 they divided the land. Bernard as the elder divided, H. as the younger chose, namely the land of Lüneburg”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «HEINRICH von Braunschweig (-Ülzen 14 Oct 1416, bur Braunschweig)».",
+    "locatorEn": "MedLands: “HEINRICH von Braunschweig (-Ülzen 14 Oct 1416, bur Braunschweig)”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Allgemeine Deutsche Biographie · Heinrich, Herzog von Braunschweig",
+     "url": "https://www.deutsche-biographie.de/sfz53182.html#adbcontent",
+     "locator": "ADB: «am Tage Maria Magdalenä 1409 aber theilten sie das Land. Bernhard als der ältere theilte, H. als der jüngere wählte und zwar das Land Lüneburg».",
+     "locatorEn": "ADB: “but on St Mary Magdalene’s day 1409 they divided the land. Bernard as the elder divided, H. as the younger chose, namely the land of Lüneburg”."
+    },
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+     "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+     "locator": "MedLands: «HEINRICH von Braunschweig (-Ülzen 14 Oct 1416, bur Braunschweig)».",
+     "locatorEn": "MedLands: “HEINRICH von Braunschweig (-Ülzen 14 Oct 1416, bur Braunschweig)”."
+    }
+   ]
+  }
+ },
+ "person:ENRIQCLEMBRUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Heinrich, Herzog von Braunschweig",
+    "url": "https://www.deutsche-biographie.de/sfz53182.html#adbcontent",
+    "locator": "ADB: «ist der vierte Sohn des Herzogs Magnus mit der Kette von Braunschweig».",
+    "locatorEn": "ADB: “is the fourth son of Duke Magnus with the Chain of Brunswick”."
+   }
+  ]
+ },
+ "person:ENRIQCLEMBRUN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Heinrich, Herzog von Braunschweig",
+    "url": "https://www.deutsche-biographie.de/sfz53182.html#adbcontent",
+    "locator": "ADB: «geb. um 1355, gest. 1416».",
+    "locatorEn": "ADB: “born around 1355, died 1416”."
+   }
+  ]
+ },
+ "person:ENRIQCLEMBRUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «HEINRICH von Braunschweig (-Ülzen 14 Oct 1416, bur Braunschweig)».",
+    "locatorEn": "MedLands: “HEINRICH von Braunschweig (-Ülzen 14 Oct 1416, bur Braunschweig)”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Heinrich, Herzog von Braunschweig",
+    "url": "https://www.deutsche-biographie.de/sfz53182.html#adbcontent",
+    "locator": "ADB: «erkrankte er zu Uelzen an einer pestartigen Krankheit, an welcher er am 2. (14.) October 1416 starb».",
+    "locatorEn": "ADB: “he fell ill at Uelzen with a plague-like disease, of which he died on 2 (14) October 1416”."
+   }
+  ]
+ },
+ "person:GUILL1BRUN:government:Principado de Luneburgo:1416:1428:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm der Aeltere",
+    "url": "https://www.deutsche-biographie.de/sfz85557.html#adbcontent",
+    "locator": "ADB: «Als der Vater am 14. October 1416 starb … W. scheint sofort die Regierung seines Landes selbständig übernommen zu haben»; «am 22. August entschied sich Bernhard für das Fürstenthum Lüneburg».",
+    "locatorEn": "ADB: “When his father died on 14 October 1416 … W. seems to have taken over the government of his land himself at once”; “on 22 August Bernard chose the Principality of Lüneburg”."
+   }
+  ]
+ },
+ "person:GUILL1BRUN:government:Principado de Brunswick-Wolfenbüttel:1428:1482:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm der Aeltere",
+    "url": "https://www.deutsche-biographie.de/sfz85557.html#adbcontent",
+    "locator": "ADB: «W. bekam Braunschweig»; «In der Nacht vom 7. zum 8. Decbr. 1473 starb Wilhelm’s Bruder Heinrich … so fiel sein Land W. zu»; «Er starb am 25. Juli 1482».",
+    "locatorEn": "ADB: “W. received Brunswick”; “In the night of 7 to 8 Dec. 1473 William’s brother Henry died … so his land fell to W.”; “He died on 25 July 1482”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Allgemeine Deutsche Biographie · Wilhelm der Aeltere",
+     "url": "https://www.deutsche-biographie.de/sfz85557.html#adbcontent",
+     "locator": "ADB: «W. bekam Braunschweig»; «In der Nacht vom 7. zum 8. Decbr. 1473 starb Wilhelm’s Bruder Heinrich … so fiel sein Land W. zu»; «Er starb am 25. Juli 1482».",
+     "locatorEn": "ADB: “W. received Brunswick”; “In the night of 7 to 8 Dec. 1473 William’s brother Henry died … so his land fell to W.”; “He died on 25 July 1482”."
+    }
+   ]
+  }
+ },
+ "person:GUILL1BRUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm der Aeltere",
+    "url": "https://www.deutsche-biographie.de/sfz85557.html#adbcontent",
+    "locator": "ADB: «ein Sohn Herzog Heinrich’s des Milden aus seiner ersten Ehe mit Sophie, der Tochter Herzog Wratislaw’s VI. von Pommern».",
+    "locatorEn": "ADB: “a son of Duke Henry the Mild by his first marriage to Sophia, daughter of Duke Wartislaw VI of Pomerania”."
+   }
+  ]
+ },
+ "person:GUILL1BRUN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm der Aeltere",
+    "url": "https://www.deutsche-biographie.de/sfz85557.html#adbcontent",
+    "locator": "ADB: «wurde im J. 1400 geboren».",
+    "locatorEn": "ADB: “was born in 1400”."
+   }
+  ]
+ },
+ "person:GUILL1BRUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm der Aeltere",
+    "url": "https://www.deutsche-biographie.de/sfz85557.html#adbcontent",
+    "locator": "ADB: «Er starb am 25. Juli 1482 nach H. Bote’s Chronik in Wolfenbüttel, nach Brandis’ Diarium in Braunschweig».",
+    "locatorEn": "ADB: “He died on 25 July 1482, at Wolfenbüttel according to H. Bote’s chronicle, at Brunswick according to Brandis’ diary”."
+   }
+  ]
+ },
+ "person:OTTOCOJOLUN:government:Principado de Luneburgo:1434:1445:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «OTTO von Braunschweig (-27 May or 1 Jun 1445, bur Lüneburg St Michael)»; «He succeeded his father in 1434 as OTTO I \"der Hinkende\" Herzog von Braunschweig und Lüneburg»; su hermano Federico «succeeded his brother in 1445».",
+    "locatorEn": "MedLands: “OTTO von Braunschweig (-27 May or 1 Jun 1445, bur Lüneburg St Michael)”; “He succeeded his father in 1434 as OTTO I \"der Hinkende\" Herzog von Braunschweig und Lüneburg”; his brother Frederick “succeeded his brother in 1445”."
+   }
+  ]
+ },
+ "person:OTTOCOJOLUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Bernhard I.",
+    "url": "https://www.deutsche-biographie.de/sfz52585.html#ndbcontent",
+    "locator": "NDB de su padre, genealogía: «K Otto I. († 1445), Friedrich der Fromme († 1478)».",
+    "locatorEn": "NDB of his father, genealogy: “children Otto I († 1445), Frederick the Pious († 1478)”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: la crónica de Botho nombra a «Otten…hadde eyn scheyff beyn» como hijo mayor del duque Bernardo.",
+    "locatorEn": "MedLands: Botho’s chronicle names “Otten…hadde eyn scheyff beyn” as the elder son of Duke Bernard."
+   }
+  ]
+ },
+ "person:OTTOCOJOLUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Bernhard I.",
+    "url": "https://www.deutsche-biographie.de/sfz52585.html#ndbcontent",
+    "locator": "NDB de su padre: «Otto I. († 1445)».",
+    "locatorEn": "NDB of his father: “Otto I († 1445)”."
+   }
+  ]
+ },
+ "person:FED2BRUNLUN:government:Principado de Luneburgo:1434:1445:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: su hermano Otón «succeeded his father in 1434 as OTTO I \"der Hinkende\" Herzog von Braunschweig und Lüneburg»; Federico «succeeded his brother in 1445».",
+    "locatorEn": "MedLands: his brother Otto “succeeded his father in 1434 as OTTO I \"der Hinkende\" Herzog von Braunschweig und Lüneburg”; Frederick “succeeded his brother in 1445”."
+   }
+  ]
+ },
+ "person:FED2BRUNLUN:government:Principado de Luneburgo:1445:1458:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «He succeeded his brother in 1445 as FRIEDRICH \"der Fromme\" Herzog von Braunschweig in Lüneburg. Deposed 1457».",
+    "locatorEn": "MedLands: “He succeeded his brother in 1445 as FRIEDRICH \"der Fromme\" Herzog von Braunschweig in Lüneburg. Deposed 1457”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Bernhard II.",
+    "url": "https://www.deutsche-biographie.de/sfz52586.html#adbcontent",
+    "locator": "ADB de su hijo Bernardo: «in diesem Jahre [1458] dem Rufe des Vaters zu folgen, der, auf die Regierung in Lüneburg verzichtend, in Celle in ein Kloster ging».",
+    "locatorEn": "ADB of his son Bernard: “in this year [1458] to follow the call of his father, who, renouncing the government in Lüneburg, entered a friary at Celle”."
+   }
+  ]
+ },
+ "person:FED2BRUNLUN:government:Principado de Luneburgo:1471:1478:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «He was restored in 1471 after the death of his son»; «(-Celle 19 Mar 1478, bur Celle Grauemönchskloster)».",
+    "locatorEn": "MedLands: “He was restored in 1471 after the death of his son”; “(-Celle 19 Mar 1478, bur Celle Grauemönchskloster)”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Heinrich der Mittlere",
+    "url": "https://www.deutsche-biographie.de/sfz35790.html#adbcontent",
+    "locator": "ADB de su nieto: «Friedrich der Fromme … verließ dieses [Kloster] und übernahm die Vormundschaft über den Großsohn bis zu seinem am 29. März 1478 erfolgten Tode».",
+    "locatorEn": "ADB of his grandson: “Frederick the Pious … left the [friary] and took over the guardianship of his grandson until his death on 29 March 1478”."
+   }
+  ]
+ },
+ "person:FED2BRUNLUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Bernhard I.",
+    "url": "https://www.deutsche-biographie.de/sfz52585.html#ndbcontent",
+    "locator": "NDB de su padre, genealogía: «K Otto I. († 1445), Friedrich der Fromme († 1478)».",
+    "locatorEn": "NDB of his father, genealogy: “children Otto I († 1445), Frederick the Pious († 1478)”."
+   }
+  ]
+ },
+ "person:FED2BRUNLUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Bernhard I.",
+    "url": "https://www.deutsche-biographie.de/sfz52585.html#ndbcontent",
+    "locator": "NDB de su padre: «Friedrich der Fromme († 1478)».",
+    "locatorEn": "NDB of his father: “Frederick the Pious († 1478)”."
+   }
+  ]
+ },
+ "person:FED2BRUNLUN:spouse:MAGDBRANDLUN": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «m (Tangermünde 3 Jul 1429, 16 Sep 1430) MAGDALENA von Brandenburg, daughter of FRIEDRICH I Markgraf and Elector von Brandenburg».",
+    "locatorEn": "MedLands: “m (Tangermünde 3 Jul 1429, 16 Sep 1430) MAGDALENA von Brandenburg, daughter of FRIEDRICH I Markgraf and Elector von Brandenburg”."
+   }
+  ]
+ },
+ "person:MAGDBRANDLUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «MAGDALENA von Brandenburg, daughter of FRIEDRICH I Markgraf and Elector von Brandenburg & his wife Elisabeth von Bayern-Landshut ([1412]-Scharnebeck 27 Oct 1454, bur Scharnebeck)».",
+    "locatorEn": "MedLands: “MAGDALENA von Brandenburg, daughter of FRIEDRICH I Markgraf and Elector von Brandenburg & his wife Elisabeth von Bayern-Landshut ([1412]-Scharnebeck 27 Oct 1454, bur Scharnebeck)”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm der Aeltere",
+    "url": "https://www.deutsche-biographie.de/sfz85557.html#adbcontent",
+    "locator": "ADB de Guillermo I: Federico I de Brandeburgo «an demselben Tage auch seine Tochter Magdalene dem Herzoge Friedrich, Bernhard’s Sohne … verlobte».",
+    "locatorEn": "ADB of William I: Frederick I of Brandenburg “on the same day also betrothed his daughter Magdalena to Duke Frederick, Bernard’s son”."
+   }
+  ]
+ },
+ "person:MAGDBRANDLUN:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «daughter of FRIEDRICH I … & his wife Elisabeth von Bayern-Landshut».",
+    "locatorEn": "MedLands: “daughter of FRIEDRICH I … & his wife Elisabeth von Bayern-Landshut”."
+   }
+  ]
+ },
+ "person:MAGDBRANDLUN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «([1412]-Scharnebeck 27 Oct 1454)».",
+    "locatorEn": "MedLands: “([1412]-Scharnebeck 27 Oct 1454)”."
+   }
+  ]
+ },
+ "person:MAGDBRANDLUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «([1412]-Scharnebeck 27 Oct 1454, bur Scharnebeck)».",
+    "locatorEn": "MedLands: “([1412]-Scharnebeck 27 Oct 1454, bur Scharnebeck)”."
+   }
+  ]
+ },
+ "person:BERN2BRUN:government:Principado de Luneburgo:1458:1464:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Bernhard II.",
+    "url": "https://www.deutsche-biographie.de/sfz52586.html#adbcontent",
+    "locator": "ADB: «als er im J. 1458 auf das Bisthum resignirte. Es kostete ihm keinen Kampf, in diesem Jahre dem Rufe des Vaters zu folgen … B. übernahm die Regierung des väterlichen Landes»; «B. starb … zu Celle am 9. Febr. 1464».",
+    "locatorEn": "ADB: “when in 1458 he resigned the bishopric. It cost him no struggle to follow his father’s call that year … B. took over the government of his father’s land”; “B. died … at Celle on 9 Feb. 1464”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Allgemeine Deutsche Biographie · Bernhard II.",
+     "url": "https://www.deutsche-biographie.de/sfz52586.html#adbcontent",
+     "locator": "ADB: «als er im J. 1458 auf das Bisthum resignirte. Es kostete ihm keinen Kampf, in diesem Jahre dem Rufe des Vaters zu folgen … B. übernahm die Regierung des väterlichen Landes»; «B. starb … zu Celle am 9. Febr. 1464».",
+     "locatorEn": "ADB: “when in 1458 he resigned the bishopric. It cost him no struggle to follow his father’s call that year … B. took over the government of his father’s land”; “B. died … at Celle on 9 Feb. 1464”."
+    }
+   ]
+  }
+ },
+ "person:BERN2BRUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Bernhard II.",
+    "url": "https://www.deutsche-biographie.de/sfz52586.html#adbcontent",
+    "locator": "ADB: «Sohn Herzog Friedrich des Frommen von Braunschweig».",
+    "locatorEn": "ADB: “son of Duke Frederick the Pious of Brunswick”."
+   }
+  ]
+ },
+ "person:BERN2BRUN:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: la crónica de Botho nombra a «Bernd…vorstender to Hildessem» como el primero de los dos hijos de «Hertoghe Frederick» y su esposa Magdalena.",
+    "locatorEn": "MedLands: Botho’s chronicle names “Bernd…vorstender to Hildessem” as the first of the two sons of “Hertoghe Frederick” and his wife Magdalena."
+   }
+  ]
+ },
+ "person:BERN2BRUN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «BERNHARD [II] von Braunschweig (1432-9 Feb 1464, bur Lüneburg St Michael)».",
+    "locatorEn": "MedLands: “BERNHARD [II] von Braunschweig (1432-9 Feb 1464, bur Lüneburg St Michael)”."
+   }
+  ]
+ },
+ "person:BERN2BRUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Bernhard II.",
+    "url": "https://www.deutsche-biographie.de/sfz52586.html#adbcontent",
+    "locator": "ADB: «B. starb schon ein Jahr nach seiner Verheirathung zu Celle am 9. Febr. 1464».",
+    "locatorEn": "ADB: “B. died only a year after his marriage, at Celle on 9 Feb. 1464”."
+   }
+  ]
+ },
+ "person:OTTO5LUN:government:Principado de Luneburgo:1464:1471:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «OTTO von Braunschweig ([1438/39]-8/9 Jan 1471, bur Lüneburg St Michael)»; «He succeeded as OTTO II \"der Siegreiche\" Herzog von Braunschweig in Lüneburg»; su padre «was restored in 1471 after the death of his son».",
+    "locatorEn": "MedLands: “OTTO von Braunschweig ([1438/39]-8/9 Jan 1471, bur Lüneburg St Michael)”; “He succeeded as OTTO II \"der Siegreiche\" Herzog von Braunschweig in Lüneburg”; his father “was restored in 1471 after the death of his son”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Bernhard II.",
+    "url": "https://www.deutsche-biographie.de/sfz52586.html#adbcontent",
+    "locator": "ADB de su hermano: Bernardo murió en 1464 «ohne Erben zu hinterlassen, so daß sein greiser Vater gezwungen war, sich den Mühen der Regierung wieder zu unterziehen».",
+    "locatorEn": "ADB of his brother: Bernard died in 1464 “without leaving heirs, so that his aged father was obliged to take up the burdens of government again”."
+   }
+  ]
+ },
+ "person:OTTO5LUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Heinrich der Mittlere",
+    "url": "https://www.deutsche-biographie.de/sfz35790.html#ndbcontent",
+    "locator": "NDB de su hijo, genealogía: «V Hzg. Otto II. v. B.-L.-C. (1439–71), S d. Hzg. Friedrich v. B.-L.-C. († 1478)».",
+    "locatorEn": "NDB of his son, genealogy: “F[ather] Duke Otto II of B.-L.-C. (1439–71), s[on] of Duke Frederick of B.-L.-C. († 1478)”."
+   }
+  ]
+ },
+ "person:OTTO5LUN:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: la crónica de Botho nombra a «Otten» como el segundo de los dos hijos de «Hertoghe Frederick» y su esposa Magdalena.",
+    "locatorEn": "MedLands: Botho’s chronicle names “Otten” as the second of the two sons of “Hertoghe Frederick” and his wife Magdalena."
+   }
+  ]
+ },
+ "person:OTTO5LUN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Heinrich der Mittlere",
+    "url": "https://www.deutsche-biographie.de/sfz35790.html#ndbcontent",
+    "locator": "NDB de su hijo: «Otto II. v. B.-L.-C. (1439–71)».",
+    "locatorEn": "NDB of his son: “Otto II of B.-L.-C. (1439–71)”."
+   }
+  ]
+ },
+ "person:OTTO5LUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Heinrich der Mittlere",
+    "url": "https://www.deutsche-biographie.de/sfz35790.html#adbcontent",
+    "locator": "ADB de su hijo: «H. war erst drei Jahre alt, als sein Vater am 7. Jan. 1471 starb».",
+    "locatorEn": "ADB of his son: “H. was only three years old when his father died on 7 Jan. 1471”."
+   }
+  ]
+ },
+ "person:OTTO5LUN:spouse:ANANASSAULUN": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «m (Celle 25 Sep 1467) as her first husband, ANNA von Nassau-Diez, daughter of JOHANN IV Graf von Nassau-Dillenburg & his wife Marie de Looz».",
+    "locatorEn": "MedLands: “m (Celle 25 Sep 1467) as her first husband, ANNA von Nassau-Diez, daughter of JOHANN IV Graf von Nassau-Dillenburg & his wife Marie de Looz”."
+   }
+  ]
+ },
+ "person:ANANASSAULUN:government:Principado de Luneburgo:1479:1486:Regente": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Heinrich der Mittlere",
+    "url": "https://www.deutsche-biographie.de/sfz35790.html#ndbcontent",
+    "locator": "NDB de su hijo, genealogía: «M Anna (1440/41-1514), Regentin 1479–86, T d. Gf. Johann IV. v. Nassau-Dietz»; «seine Mutter Anna von Nassau (Regentin 1479–86) [hatte] die landesherrlichen Schulden … abbauen … können».",
+    "locatorEn": "NDB of her son, genealogy: “M[other] Anna (1440/41–1514), regent 1479–86, d[aughter] of Count John IV of Nassau-Dietz”; “his mother Anna of Nassau (regent 1479–86) had been able to reduce the princely debts”."
+   }
+  ]
+ },
+ "person:ANANASSAULUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Heinrich der Mittlere",
+    "url": "https://www.deutsche-biographie.de/sfz35790.html#ndbcontent",
+    "locator": "NDB de su hijo: «T d. Gf. Johann IV. v. Nassau-Dietz».",
+    "locatorEn": "NDB of her son: “d[aughter] of Count John IV of Nassau-Dietz”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «ANNA von Nassau-Diez, daughter of JOHANN IV Graf von Nassau-Dillenburg & his wife Marie de Looz».",
+    "locatorEn": "MedLands: “ANNA von Nassau-Diez, daughter of JOHANN IV Graf von Nassau-Dillenburg & his wife Marie de Looz”."
+   }
+  ]
+ },
+ "person:ANANASSAULUN:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «daughter of JOHANN IV Graf von Nassau-Dillenburg & his wife Marie de Looz».",
+    "locatorEn": "MedLands: “daughter of JOHANN IV Graf von Nassau-Dillenburg & his wife Marie de Looz”."
+   }
+  ]
+ },
+ "person:ANANASSAULUN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Heinrich der Mittlere",
+    "url": "https://www.deutsche-biographie.de/sfz35790.html#ndbcontent",
+    "locator": "NDB de su hijo: «Anna (1440/41-1514)».",
+    "locatorEn": "NDB of her son: “Anna (1440/41–1514)”."
+   }
+  ]
+ },
+ "person:ANANASSAULUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Heinrich der Mittlere",
+    "url": "https://www.deutsche-biographie.de/sfz35790.html#ndbcontent",
+    "locator": "NDB de su hijo: «Anna (1440/41-1514)».",
+    "locatorEn": "NDB of her son: “Anna (1440/41–1514)”."
+   }
+  ]
+ },
+ "person:ENRIQMEDIOLUN:government:Principado de Luneburgo:1478:1520:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Heinrich der Mittlere",
+    "url": "https://www.deutsche-biographie.de/sfz35790.html#ndbcontent",
+    "locator": "NDB: «Seit 1486 Landesherr im Fürstentum Lüneburg»; «Er wich Ende 1520 nach Frankreich aus, seinen Söhnen Otto und Ernst die Regierung und 204 000 Gulden Landesschulden hinterlassend».",
+    "locatorEn": "NDB: “From 1486 ruler of the Principality of Lüneburg”; “At the end of 1520 he withdrew to France, leaving his sons Otto and Ernest the government and 204,000 florins of debt”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Heinrich der Mittlere",
+    "url": "https://www.deutsche-biographie.de/sfz35790.html#adbcontent",
+    "locator": "ADB: tutela de su abuelo «bis zu seinem am 29. März 1478 erfolgten Tode, worauf Heinrichs Mutter, die Herzogin Anna …»; «Rasch entschlossen nahm er im Mai 1520 seine beiden Söhne Otto und Ernst zu Mitregenten an».",
+    "locatorEn": "ADB: his grandfather’s guardianship “until his death on 29 March 1478, whereupon Henry’s mother, Duchess Anna …”; “Quickly resolved, in May 1520 he took his two sons Otto and Ernest as co-rulers”."
+   }
+  ]
+ },
+ "person:ENRIQMEDIOLUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Heinrich der Mittlere",
+    "url": "https://www.deutsche-biographie.de/sfz35790.html#ndbcontent",
+    "locator": "NDB, genealogía: «V Hzg. Otto II. v. B.-L.-C. (1439–71)».",
+    "locatorEn": "NDB, genealogy: “F[ather] Duke Otto II of B.-L.-C. (1439–71)”."
+   }
+  ]
+ },
+ "person:ENRIQMEDIOLUN:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Heinrich der Mittlere",
+    "url": "https://www.deutsche-biographie.de/sfz35790.html#ndbcontent",
+    "locator": "NDB, genealogía: «M Anna (1440/41-1514), Regentin 1479–86, T d. Gf. Johann IV. v. Nassau-Dietz».",
+    "locatorEn": "NDB, genealogy: “M[other] Anna (1440/41–1514), regent 1479–86, d[aughter] of Count John IV of Nassau-Dietz”."
+   }
+  ]
+ },
+ "person:ENRIQMEDIOLUN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Heinrich der Mittlere",
+    "url": "https://www.deutsche-biographie.de/sfz35790.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «* 1468».",
+    "locatorEn": "NDB heading: “* 1468”."
+   }
+  ]
+ },
+ "person:ENRIQMEDIOLUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Heinrich der Mittlere",
+    "url": "https://www.deutsche-biographie.de/sfz35790.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «† 19.2.1532 Wienhausen bei Celle».",
+    "locatorEn": "NDB heading: “† 19.2.1532 Wienhausen near Celle”."
+   }
+  ]
+ },
+ "person:ENRIQMEDIOLUN:spouse:MARGSAJLUN": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Heinrich der Mittlere",
+    "url": "https://www.deutsche-biographie.de/sfz35790.html#ndbcontent",
+    "locator": "NDB, genealogía: «⚭ 1) 27.2.1487 Margarete (1469–1528), T d. Kf. Ernst v. Sachsen († 1486)».",
+    "locatorEn": "NDB, genealogy: “m. 1) 27.2.1487 Margaret (1469–1528), d[aughter] of Elector Ernest of Saxony († 1486)”."
+   }
+  ]
+ },
+ "person:MARGSAJLUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Heinrich der Mittlere",
+    "url": "https://www.deutsche-biographie.de/sfz35790.html#ndbcontent",
+    "locator": "NDB de su marido: «Margarete (1469–1528), T d. Kf. Ernst v. Sachsen († 1486)».",
+    "locatorEn": "NDB of her husband: “Margaret (1469–1528), d[aughter] of Elector Ernest of Saxony († 1486)”."
+   }
+  ]
+ },
+ "person:MARGSAJLUN:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «MARGARETA von Sachsen, daughter of ERNST Elector of Saxony & his wife Elisabeth von Bayern (4 Aug 1469-Weimar 7 Dec 1528)».",
+    "locatorEn": "MedLands: “MARGARETA von Sachsen, daughter of ERNST Elector of Saxony & his wife Elisabeth von Bayern (4 Aug 1469-Weimar 7 Dec 1528)”."
+   }
+  ]
+ },
+ "person:MARGSAJLUN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «(4 Aug 1469-Weimar 7 Dec 1528)».",
+    "locatorEn": "MedLands: “(4 Aug 1469-Weimar 7 Dec 1528)”."
+   }
+  ]
+ },
+ "person:MARGSAJLUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: un epitafio de Weimar recuerda la muerte el 7 de diciembre de 1528 de «Margaretha geborne Fürstin von Sachsen, Herzogin zu Braunschwig un Lüneburg».",
+    "locatorEn": "MedLands: an epitaph at Weimar records the death on 7 December 1528 of “Margaretha geborne Fürstin von Sachsen, Herzogin zu Braunschwig un Lüneburg”."
+   }
+  ]
+ },
+ "person:ERNESTOCONF:government:Principado de Luneburgo:1520:1546:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ernst der Bekenner",
+    "url": "https://www.deutsche-biographie.de/sfz69750.html#ndbcontent",
+    "locator": "NDB: «während sich aber Otto … 1527 der Mitregierung entsagte, wuchs E. mit seiner Verantwortlichkeit»; «Franz (1508–49), regiert mit E. 1536-39, dann abgefunden mit Gifhorn»; encabezamiento: «† 11.1.1546 Celle».",
+    "locatorEn": "NDB: “while Otto … renounced the joint rule in 1527, E. grew with his responsibility”; “Francis (1508–49), rules with E. 1536–39, then compensated with Gifhorn”; heading: “† 11.1.1546 Celle”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Heinrich der Mittlere",
+    "url": "https://www.deutsche-biographie.de/sfz35790.html#adbcontent",
+    "locator": "ADB de su padre: «nahm er im Mai 1520 seine beiden Söhne Otto und Ernst zu Mitregenten an».",
+    "locatorEn": "ADB of his father: “in May 1520 he took his two sons Otto and Ernest as co-rulers”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Ernst der Bekenner",
+     "url": "https://www.deutsche-biographie.de/sfz69750.html#ndbcontent",
+     "locator": "NDB: «während sich aber Otto … 1527 der Mitregierung entsagte, wuchs E. mit seiner Verantwortlichkeit»; «Franz (1508–49), regiert mit E. 1536-39, dann abgefunden mit Gifhorn»; encabezamiento: «† 11.1.1546 Celle».",
+     "locatorEn": "NDB: “while Otto … renounced the joint rule in 1527, E. grew with his responsibility”; “Francis (1508–49), rules with E. 1536–39, then compensated with Gifhorn”; heading: “† 11.1.1546 Celle”."
+    },
+    {
+     "title": "Allgemeine Deutsche Biographie · Heinrich der Mittlere",
+     "url": "https://www.deutsche-biographie.de/sfz35790.html#adbcontent",
+     "locator": "ADB de su padre: «nahm er im Mai 1520 seine beiden Söhne Otto und Ernst zu Mitregenten an».",
+     "locatorEn": "ADB of his father: “in May 1520 he took his two sons Otto and Ernest as co-rulers”."
+    }
+   ]
+  }
+ },
+ "person:ERNESTOCONF:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ernst der Bekenner",
+    "url": "https://www.deutsche-biographie.de/sfz69750.html#ndbcontent",
+    "locator": "NDB, genealogía: «V Hzg. Heinrich der Mittlere v. Braunschweig-Lüneburg (1468–1532)».",
+    "locatorEn": "NDB, genealogy: “F[ather] Duke Henry the Middle of Brunswick-Lüneburg (1468–1532)”."
+   }
+  ]
+ },
+ "person:ERNESTOCONF:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ernst der Bekenner",
+    "url": "https://www.deutsche-biographie.de/sfz69750.html#ndbcontent",
+    "locator": "NDB, genealogía: «M Margarete (1469–1528), T des Kf. Ernst I. v. Sachsen».",
+    "locatorEn": "NDB, genealogy: “M[other] Margaret (1469–1528), d[aughter] of Elector Ernest of Saxony”."
+   }
+  ]
+ },
+ "person:ERNESTOCONF:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ernst der Bekenner",
+    "url": "https://www.deutsche-biographie.de/sfz69750.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «* 26.6.1497 Ülzen».",
+    "locatorEn": "NDB heading: “* 26.6.1497 Uelzen”."
+   }
+  ]
+ },
+ "person:ERNESTOCONF:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ernst der Bekenner",
+    "url": "https://www.deutsche-biographie.de/sfz69750.html#ndbcontent",
+    "locator": "Encabezamiento NDB: «† 11.1.1546 Celle».",
+    "locatorEn": "NDB heading: “† 11.1.1546 Celle”."
+   }
+  ]
+ },
+ "person:ERNESTOCONF:spouse:SOFIAMECKLUN": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ernst der Bekenner",
+    "url": "https://www.deutsche-biographie.de/sfz69750.html#ndbcontent",
+    "locator": "NDB, genealogía: «⚭ Schwerin 2.6.1528 Sophie (1508–41), T des Hzg. Heinrich … v. Meckl.-Schwerin».",
+    "locatorEn": "NDB, genealogy: “m. Schwerin 2.6.1528 Sophia (1508–41), d[aughter] of Duke Henry … of Mecklenburg-Schwerin”."
+   }
+  ]
+ },
+ "person:SOFIAMECKLUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «SOPHIE von Mecklenburg, daughter of HEINRICH V \"der Friedfertige\" Herzog von Mecklenburg-Schwerin in Schwerin & his first wife Ursula von Brandenburg».",
+    "locatorEn": "MedLands: “SOPHIE von Mecklenburg, daughter of HEINRICH V \"der Friedfertige\" Herzog von Mecklenburg-Schwerin in Schwerin & his first wife Ursula von Brandenburg”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm der Jüngere",
+    "url": "https://www.deutsche-biographie.de/sfz38817.html#adbcontent",
+    "locator": "ADB de su hijo Guillermo: estuvo tres años «an den Hof seines Großvaters, Heinrichs des Friedfertigen von Mecklenburg».",
+    "locatorEn": "ADB of her son William: he spent three years “at the court of his grandfather, Henry the Peaceful of Mecklenburg”."
+   }
+  ]
+ },
+ "person:SOFIAMECKLUN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ernst der Bekenner",
+    "url": "https://www.deutsche-biographie.de/sfz69750.html#ndbcontent",
+    "locator": "NDB de su marido: «Sophie (1508–41)».",
+    "locatorEn": "NDB of her husband: “Sophia (1508–41)”."
+   }
+  ]
+ },
+ "person:SOFIAMECKLUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «(1508 before 12 Apr-17 Jun 1541, bur Celle Marktkirche)».",
+    "locatorEn": "MedLands: “(1508 before 12 Apr-17 Jun 1541, bur Celle Marktkirche)”."
+   }
+  ]
+ },
+ "person:FRANZOTTOLUN:government:Principado de Luneburgo:1546:1559:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm der Jüngere",
+    "url": "https://www.deutsche-biographie.de/sfz38817.html#adbcontent",
+    "locator": "ADB de su hermano: «auf Grund des mit den Ständen unterm 1. April 1555 zu Oldenstadt abgeschlossenen Recesses der älteste Bruder Franz Otto auf sieben Jahre die Regierung des Landes übernommen»; «er starb am 29. April 1559 in Celle an den Blattern».",
+    "locatorEn": "ADB of his brother: “under the recess concluded with the estates at Oldenstadt on 1 April 1555 the eldest brother Francis Otto had taken over the government of the land for seven years”; “he died of smallpox at Celle on 29 April 1559”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Ernst der Bekenner",
+    "url": "https://www.deutsche-biographie.de/sfz69750.html#ndbcontent",
+    "locator": "NDB de su padre, genealogía: «Franz Otto (1530–59), folgt zu Lüneburg 1546».",
+    "locatorEn": "NDB of his father, genealogy: “Francis Otto (1530–59), succeeds in Lüneburg 1546”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Allgemeine Deutsche Biographie · Wilhelm der Jüngere",
+     "url": "https://www.deutsche-biographie.de/sfz38817.html#adbcontent",
+     "locator": "ADB de su hermano: «auf Grund des mit den Ständen unterm 1. April 1555 zu Oldenstadt abgeschlossenen Recesses der älteste Bruder Franz Otto auf sieben Jahre die Regierung des Landes übernommen»; «er starb am 29. April 1559 in Celle an den Blattern».",
+     "locatorEn": "ADB of his brother: “under the recess concluded with the estates at Oldenstadt on 1 April 1555 the eldest brother Francis Otto had taken over the government of the land for seven years”; “he died of smallpox at Celle on 29 April 1559”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Ernst der Bekenner",
+     "url": "https://www.deutsche-biographie.de/sfz69750.html#ndbcontent",
+     "locator": "NDB de su padre, genealogía: «Franz Otto (1530–59), folgt zu Lüneburg 1546».",
+     "locatorEn": "NDB of his father, genealogy: “Francis Otto (1530–59), succeeds in Lüneburg 1546”."
+    }
+   ]
+  }
+ },
+ "person:FRANZOTTOLUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ernst der Bekenner",
+    "url": "https://www.deutsche-biographie.de/sfz69750.html#ndbcontent",
+    "locator": "NDB de su padre, genealogía: «4 S … u. a. Franz Otto (1530–59)».",
+    "locatorEn": "NDB of his father, genealogy: “4 sons … among them Francis Otto (1530–59)”."
+   }
+  ]
+ },
+ "person:FRANZOTTOLUN:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «FRANZ OTTO (1530-Celle 29 Apr 1559)», entre los diez hijos de «Ernst & his wife» Sofía de Mecklemburgo.",
+    "locatorEn": "MedLands: “FRANZ OTTO (1530-Celle 29 Apr 1559)”, among the ten children of “Ernst & his wife” Sophia of Mecklenburg."
+   }
+  ]
+ },
+ "person:FRANZOTTOLUN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Ernst der Bekenner",
+    "url": "https://www.deutsche-biographie.de/sfz69750.html#ndbcontent",
+    "locator": "NDB de su padre: «Franz Otto (1530–59)».",
+    "locatorEn": "NDB of his father: “Francis Otto (1530–59)”."
+   }
+  ]
+ },
+ "person:FRANZOTTOLUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm der Jüngere",
+    "url": "https://www.deutsche-biographie.de/sfz38817.html#adbcontent",
+    "locator": "ADB de su hermano: «er starb am 29. April 1559 in Celle an den Blattern».",
+    "locatorEn": "ADB of his brother: “he died of smallpox at Celle on 29 April 1559”."
+   }
+  ]
+ },
+ "person:ERNESTO2LUN:government:Principado de Luneburgo:1592:1611:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Ernst II.",
+    "url": "https://www.deutsche-biographie.de/sfz19574.html#adbcontent",
+    "locator": "ADB: «übernahm er … nach dem Tode des Vaters in Folge des am 29. Septbr. 1592 mit dem nächstältesten Bruder Christian und den Ständen abgeschlossenen Vergleichs die Regierung … bis zu seinem am 2. März 1611 erfolgten Tode».",
+    "locatorEn": "ADB: “after his father’s death, under the agreement concluded on 29 Sept. 1592 with his next brother Christian and the estates, he took over the government … until his death on 2 March 1611”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Allgemeine Deutsche Biographie · Ernst II.",
+     "url": "https://www.deutsche-biographie.de/sfz19574.html#adbcontent",
+     "locator": "ADB: «übernahm er … nach dem Tode des Vaters in Folge des am 29. Septbr. 1592 mit dem nächstältesten Bruder Christian und den Ständen abgeschlossenen Vergleichs die Regierung … bis zu seinem am 2. März 1611 erfolgten Tode».",
+     "locatorEn": "ADB: “after his father’s death, under the agreement concluded on 29 Sept. 1592 with his next brother Christian and the estates, he took over the government … until his death on 2 March 1611”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Allgemeine Deutsche Biographie · Ernst II.",
+     "url": "https://www.deutsche-biographie.de/sfz19574.html#adbcontent",
+     "locator": "ADB: «übernahm er … nach dem Tode des Vaters in Folge des am 29. Septbr. 1592 mit dem nächstältesten Bruder Christian und den Ständen abgeschlossenen Vergleichs die Regierung … bis zu seinem am 2. März 1611 erfolgten Tode».",
+     "locatorEn": "ADB: “after his father’s death, under the agreement concluded on 29 Sept. 1592 with his next brother Christian and the estates, he took over the government … until his death on 2 March 1611”."
+    }
+   ]
+  }
+ },
+ "person:ERNESTO2LUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Ernst II.",
+    "url": "https://www.deutsche-biographie.de/sfz19574.html#adbcontent",
+    "locator": "ADB: «Sohn des am 20. Aug. 1592 verstorbenen Herzogs Wilhelm».",
+    "locatorEn": "ADB: “son of Duke William, who died on 20 Aug. 1592”."
+   }
+  ]
+ },
+ "person:ERNESTO2LUN:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Georg, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz53053.html#ndbcontent",
+    "locator": "NDB de su hermano Jorge: «V Hzg. Wilhelm d. J. v. B.-L. zu Celle (1535–92); M Dorothea (1546–1617), T d. Christian III. … Kg. v. Dänemark; B Ernst II. (1565–1611), Hzg. seit 1592».",
+    "locatorEn": "NDB of his brother George: “F[ather] Duke William the Younger of B.-L. at Celle (1535–92); M[other] Dorothea (1546–1617), d[aughter] of Christian III … King of Denmark; brother Ernest II (1565–1611), duke from 1592”."
+   }
+  ]
+ },
+ "person:ERNESTO2LUN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Ernst II.",
+    "url": "https://www.deutsche-biographie.de/sfz19574.html#adbcontent",
+    "locator": "ADB: «Geb. 31. Decbr. 1564».",
+    "locatorEn": "ADB: “Born 31 Dec. 1564”."
+   }
+  ]
+ },
+ "person:ERNESTO2LUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Ernst II.",
+    "url": "https://www.deutsche-biographie.de/sfz19574.html#adbcontent",
+    "locator": "ADB: «bis zu seinem am 2. März 1611 erfolgten Tode».",
+    "locatorEn": "ADB: “until his death on 2 March 1611”."
+   }
+  ]
+ },
+ "person:CRISTIANLUN:government:Principado de Luneburgo:1611:1633:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Christian, Herzog von Braunschweig und Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz19477.html#adbcontent",
+    "locator": "ADB: «folgte er in der Regierung seinem am 2. März 1611 gestorbenen älteren Bruder Herzog Ernst II.»; «Er starb am 8. November 1633 unvermählt».",
+    "locatorEn": "ADB: “he succeeded in the government his elder brother Duke Ernest II, who died on 2 March 1611”; “He died unmarried on 8 November 1633”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Allgemeine Deutsche Biographie · Christian, Herzog von Braunschweig und Lüneburg",
+     "url": "https://www.deutsche-biographie.de/sfz19477.html#adbcontent",
+     "locator": "ADB: «folgte er in der Regierung seinem am 2. März 1611 gestorbenen älteren Bruder Herzog Ernst II.»; «Er starb am 8. November 1633 unvermählt».",
+     "locatorEn": "ADB: “he succeeded in the government his elder brother Duke Ernest II, who died on 2 March 1611”; “He died unmarried on 8 November 1633”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Allgemeine Deutsche Biographie · Christian, Herzog von Braunschweig und Lüneburg",
+     "url": "https://www.deutsche-biographie.de/sfz19477.html#adbcontent",
+     "locator": "ADB: «folgte er in der Regierung seinem am 2. März 1611 gestorbenen älteren Bruder Herzog Ernst II.»; «Er starb am 8. November 1633 unvermählt».",
+     "locatorEn": "ADB: “he succeeded in the government his elder brother Duke Ernest II, who died on 2 March 1611”; “He died unmarried on 8 November 1633”."
+    }
+   ]
+  }
+ },
+ "person:CRISTIANLUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Christian, Herzog von Braunschweig und Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz19477.html#adbcontent",
+    "locator": "ADB: «zweiter Sohn des Herzogs Wilhelm und der Prinzessin Dorothea von Dänemark, Tochter des Königs Christian III.».",
+    "locatorEn": "ADB: “second son of Duke William and Princess Dorothea of Denmark, daughter of King Christian III”."
+   }
+  ]
+ },
+ "person:CRISTIANLUN:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Christian, Herzog von Braunschweig und Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz19477.html#adbcontent",
+    "locator": "ADB: «der Prinzessin Dorothea von Dänemark, Tochter des Königs Christian III.».",
+    "locatorEn": "ADB: “of Princess Dorothea of Denmark, daughter of King Christian III”."
+   }
+  ]
+ },
+ "person:CRISTIANLUN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Christian, Herzog von Braunschweig und Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz19477.html#adbcontent",
+    "locator": "ADB: «Geb. am 9. Nov. 1566».",
+    "locatorEn": "ADB: “Born on 9 Nov. 1566”."
+   }
+  ]
+ },
+ "person:CRISTIANLUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Christian, Herzog von Braunschweig und Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz19477.html#adbcontent",
+    "locator": "ADB: «Er starb am 8. November 1633 unvermählt».",
+    "locatorEn": "ADB: “He died unmarried on 8 November 1633”."
+   }
+  ]
+ },
+ "person:AUGUSTOVIEJOLUN:government:Principado de Luneburgo:1633:1636:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Georg, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz53053.html#adbcontent",
+    "locator": "ADB de su hermano Jorge: «Durch den Tod seines Bruders Christians d. Ae. von Celle, dem der 65jährige Herzog August folgte, ein Mann, der allen energischen Entschließungen feind war».",
+    "locatorEn": "ADB of his brother George: “By the death of his brother Christian the Elder of Celle, who was succeeded by the 65-year-old Duke Augustus, a man averse to all energetic decisions”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Georg, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz53053.html#ndbcontent",
+    "locator": "NDB de su hermano Jorge, genealogía: «August (1568–1636)».",
+    "locatorEn": "NDB of his brother George, genealogy: “Augustus (1568–1636)”."
+   }
+  ]
+ },
+ "person:AUGUSTOVIEJOLUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Georg, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz53053.html#ndbcontent",
+    "locator": "NDB de su hermano Jorge: «V Hzg. Wilhelm d. J. v. B.-L. zu Celle (1535–92); M Dorothea (1546–1617) … B … August (1568–1636)».",
+    "locatorEn": "NDB of his brother George: “F[ather] Duke William the Younger of B.-L. at Celle (1535–92); M[other] Dorothea (1546–1617) … brother … Augustus (1568–1636)”."
+   }
+  ]
+ },
+ "person:AUGUSTOVIEJOLUN:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Georg, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz53053.html#ndbcontent",
+    "locator": "NDB de su hermano Jorge: «M Dorothea (1546–1617), T d. Christian III.».",
+    "locatorEn": "NDB of his brother George: “M[other] Dorothea (1546–1617), d[aughter] of Christian III”."
+   }
+  ]
+ },
+ "person:AUGUSTOVIEJOLUN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Georg, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz53053.html#ndbcontent",
+    "locator": "NDB de su hermano Jorge: «August (1568–1636)».",
+    "locatorEn": "NDB of his brother George: “Augustus (1568–1636)”."
+   }
+  ]
+ },
+ "person:AUGUSTOVIEJOLUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Georg, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz53053.html#ndbcontent",
+    "locator": "NDB de su hermano Jorge: «August (1568–1636)».",
+    "locatorEn": "NDB of his brother George: “Augustus (1568–1636)”."
+   }
+  ]
+ },
+ "person:FED4LUN:government:Principado de Luneburgo:1636:1648:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Georg, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz53053.html#adbcontent",
+    "locator": "ADB de su hermano Jorge: se rindió homenaje «für die Herzöge August und Friedrich von Celle».",
+    "locatorEn": "ADB of his brother George: homage was done “for Dukes Augustus and Frederick of Celle”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Christian Ludwig",
+    "url": "https://www.deutsche-biographie.de/sfz35416.html#adbcontent",
+    "locator": "ADB de su sobrino: «Als nach dem … Tode des Herzogs Friedrich die Fürstenthümer Celle-Lüneburg und Grubenhagen mit den Grafschaften Hoya und Diepholz an die Söhne Herzog Georgs gelangt waren».",
+    "locatorEn": "ADB of his nephew: “When, after the death of Duke Frederick, the principalities of Celle-Lüneburg and Grubenhagen with the counties of Hoya and Diepholz had passed to the sons of Duke George”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Georg, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz53053.html#ndbcontent",
+    "locator": "NDB de su hermano Jorge, genealogía: «Friedrich (1574–1648)».",
+    "locatorEn": "NDB of his brother George, genealogy: “Frederick (1574–1648)”."
+   }
+  ]
+ },
+ "person:FED4LUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Georg, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz53053.html#ndbcontent",
+    "locator": "NDB de su hermano Jorge: «V Hzg. Wilhelm d. J. v. B.-L. zu Celle (1535–92) … B … Friedrich (1574–1648)».",
+    "locatorEn": "NDB of his brother George: “F[ather] Duke William the Younger of B.-L. at Celle (1535–92) … brother … Frederick (1574–1648)”."
+   }
+  ]
+ },
+ "person:FED4LUN:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Georg, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz53053.html#ndbcontent",
+    "locator": "NDB de su hermano Jorge: «M Dorothea (1546–1617), T d. Christian III.».",
+    "locatorEn": "NDB of his brother George: “M[other] Dorothea (1546–1617), d[aughter] of Christian III”."
+   }
+  ]
+ },
+ "person:FED4LUN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Georg, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz53053.html#ndbcontent",
+    "locator": "NDB de su hermano Jorge: «Friedrich (1574–1648)».",
+    "locatorEn": "NDB of his brother George: “Frederick (1574–1648)”."
+   }
+  ]
+ },
+ "person:FED4LUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Georg, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz53053.html#ndbcontent",
+    "locator": "NDB de su hermano Jorge: «Friedrich (1574–1648)».",
+    "locatorEn": "NDB of his brother George: “Frederick (1574–1648)”."
+   }
+  ]
+ },
+ "person:CRISTLUISLUN:government:Principado de Calenberg:1641:1648:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Christian Ludwig",
+    "url": "https://www.deutsche-biographie.de/sfz35416.html#adbcontent",
+    "locator": "ADB: «folgte seinem am 2. April 1641 verstorbenen Vater in der Regierung des Fürstenthums Calenberg»; «überließ Ch. Ludw. in Folge des bereits am 10. Juni 1646 zu Celle mit seinem Bruder Georg Wilhelm abgeschlossenen Vertrags diesem Calenberg».",
+    "locatorEn": "ADB: “succeeded his father, who died on 2 April 1641, in the government of the Principality of Calenberg”; “Ch. Ludw., under the treaty already concluded with his brother George William at Celle on 10 June 1646, left him Calenberg”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Georg Wilhelm",
+    "url": "https://www.deutsche-biographie.de/sfz35691.html#ndbcontent",
+    "locator": "NDB de su hermano: «folgte G. … 1648 seinem Bruder Christian Ludwig in Calenberg (Residenz Hannover) und 1665 in Lüneburg (Residenz Celle)».",
+    "locatorEn": "NDB of his brother: “G. succeeded … his brother Christian Louis in Calenberg (residence Hanover) in 1648 and in Lüneburg (residence Celle) in 1665”."
+   }
+  ]
+ },
+ "person:CRISTLUISLUN:government:Principado de Luneburgo:1648:1665:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Christian Ludwig",
+    "url": "https://www.deutsche-biographie.de/sfz35416.html#adbcontent",
+    "locator": "ADB: «übernahm hiefür unter Verlegung seiner Residenz von Hannover nach Celle die vom Herzoge Friedrich ererbten Lande»; «Ch. Ludw. verschied am 15. März 1665».",
+    "locatorEn": "ADB: “in return took over the lands inherited from Duke Frederick, moving his residence from Hanover to Celle”; “Ch. Ludw. died on 15 March 1665”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Allgemeine Deutsche Biographie · Christian Ludwig",
+     "url": "https://www.deutsche-biographie.de/sfz35416.html#adbcontent",
+     "locator": "ADB: «übernahm hiefür unter Verlegung seiner Residenz von Hannover nach Celle die vom Herzoge Friedrich ererbten Lande»; «Ch. Ludw. verschied am 15. März 1665».",
+     "locatorEn": "ADB: “in return took over the lands inherited from Duke Frederick, moving his residence from Hanover to Celle”; “Ch. Ludw. died on 15 March 1665”."
+    }
+   ]
+  }
+ },
+ "person:CRISTLUISLUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Christian Ludwig",
+    "url": "https://www.deutsche-biographie.de/sfz35416.html#adbcontent",
+    "locator": "ADB: «ältester Sohn des Herzogs Georg und der Eleonore von Hessen-Darmstadt».",
+    "locatorEn": "ADB: “eldest son of Duke George and Eleonora of Hesse-Darmstadt”."
+   }
+  ]
+ },
+ "person:CRISTLUISLUN:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Christian Ludwig",
+    "url": "https://www.deutsche-biographie.de/sfz35416.html#adbcontent",
+    "locator": "ADB: «ältester Sohn des Herzogs Georg und der Eleonore von Hessen-Darmstadt».",
+    "locatorEn": "ADB: “eldest son of Duke George and Eleonora of Hesse-Darmstadt”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Georg, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz53053.html#ndbcontent",
+    "locator": "NDB de su padre: «⚭ 1617 Anna Eleonora (1601–59), T d. Landgf. Ludwig V. v. Hessen-Darmstadt».",
+    "locatorEn": "NDB of his father: “m. 1617 Anna Eleonora (1601–59), d[aughter] of Landgrave Louis V of Hesse-Darmstadt”."
+   }
+  ]
+ },
+ "person:CRISTLUISLUN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Georg Wilhelm",
+    "url": "https://www.deutsche-biographie.de/sfz35691.html#ndbcontent",
+    "locator": "NDB de su hermano, genealogía: «B Chrstn. Ludw. (1622–65)».",
+    "locatorEn": "NDB of his brother, genealogy: “brother Christian Louis (1622–65)”."
+   }
+  ]
+ },
+ "person:CRISTLUISLUN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Christian Ludwig",
+    "url": "https://www.deutsche-biographie.de/sfz35416.html#adbcontent",
+    "locator": "ADB: «Ch. Ludw. verschied am 15. März 1665 … auf einem Landhause bei Celle».",
+    "locatorEn": "ADB: “Ch. Ludw. died on 15 March 1665 … at a country house near Celle”."
+   }
+  ]
+ },
+ "person:WILLIAMYOUNGERBRUN:government:Principado de Luneburgo:1559:1592:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm der Jüngere",
+    "url": "https://www.deutsche-biographie.de/sfz38817.html#adbcontent",
+    "locator": "ADB: tras la muerte de Francisco Otón, el 12 de junio de 1559 «wurde nun eine gemeinsame Regierung der beiden Brüder [Heinrich und W.] auf fünf Jahre festgesetzt».",
+    "locatorEn": "ADB: after Francis Otto’s death, on 12 June 1559 “a joint government of the two brothers [Henry and W.] was settled for five years”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Ernst der Bekenner",
+    "url": "https://www.deutsche-biographie.de/sfz69750.html#ndbcontent",
+    "locator": "NDB de su padre: «Heinrich (1533–98), folgt zu Dannenberg 1569, Wilhelm (1535–92), folgt zu Lüneburg 1559».",
+    "locatorEn": "NDB of his father: “Henry (1533–98), succeeds at Dannenberg 1569, William (1535–92), succeeds in Lüneburg 1559”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Ernst II.",
+    "url": "https://www.deutsche-biographie.de/sfz19574.html#adbcontent",
+    "locator": "ADB de su hijo: «Sohn des am 20. Aug. 1592 verstorbenen Herzogs Wilhelm».",
+    "locatorEn": "ADB of his son: “son of Duke William, who died on 20 Aug. 1592”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Allgemeine Deutsche Biographie · Wilhelm der Jüngere",
+     "url": "https://www.deutsche-biographie.de/sfz38817.html#adbcontent",
+     "locator": "ADB: tras la muerte de Francisco Otón, el 12 de junio de 1559 «wurde nun eine gemeinsame Regierung der beiden Brüder [Heinrich und W.] auf fünf Jahre festgesetzt».",
+     "locatorEn": "ADB: after Francis Otto’s death, on 12 June 1559 “a joint government of the two brothers [Henry and W.] was settled for five years”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Ernst der Bekenner",
+     "url": "https://www.deutsche-biographie.de/sfz69750.html#ndbcontent",
+     "locator": "NDB de su padre: «Heinrich (1533–98), folgt zu Dannenberg 1569, Wilhelm (1535–92), folgt zu Lüneburg 1559».",
+     "locatorEn": "NDB of his father: “Henry (1533–98), succeeds at Dannenberg 1569, William (1535–92), succeeds in Lüneburg 1559”."
+    },
+    {
+     "title": "Allgemeine Deutsche Biographie · Ernst II.",
+     "url": "https://www.deutsche-biographie.de/sfz19574.html#adbcontent",
+     "locator": "ADB de su hijo: «Sohn des am 20. Aug. 1592 verstorbenen Herzogs Wilhelm».",
+     "locatorEn": "ADB of his son: “son of Duke William, who died on 20 Aug. 1592”."
+    }
+   ]
+  }
+ },
+ "person:WILLIAMYOUNGERBRUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm der Jüngere",
+    "url": "https://www.deutsche-biographie.de/sfz38817.html#adbcontent",
+    "locator": "ADB: «war von den vier Söhnen Herzog Ernst’s des Bekenners der jüngste und am 4. Juli 1535 geboren».",
+    "locatorEn": "ADB: “was the youngest of the four sons of Duke Ernest the Confessor and was born on 4 July 1535”."
+   }
+  ]
+ },
+ "person:WILLIAMYOUNGERBRUN:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm der Jüngere",
+    "url": "https://www.deutsche-biographie.de/sfz38817.html#adbcontent",
+    "locator": "ADB: «seine Mutter, Sophie, war die Tochter Herzog Heinrichs von Mecklenburg».",
+    "locatorEn": "ADB: “his mother, Sophia, was the daughter of Duke Henry of Mecklenburg”."
+   }
+  ]
+ },
+ "person:GEORGEWILLIAMCELLE:government:Principado de Calenberg:1648:1665:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Georg Wilhelm",
+    "url": "https://www.deutsche-biographie.de/sfz35691.html#ndbcontent",
+    "locator": "NDB: «folgte G. … 1648 seinem Bruder Christian Ludwig in Calenberg (Residenz Hannover)».",
+    "locatorEn": "NDB: “G. succeeded … his brother Christian Louis in Calenberg (residence Hanover) in 1648”."
+   }
+  ]
+ },
+ "person:GEORGEWILLIAMCELLE:government:Principado de Luneburgo:1665:1705:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Georg Wilhelm",
+    "url": "https://www.deutsche-biographie.de/sfz35691.html#ndbcontent",
+    "locator": "NDB: «und 1665 in Lüneburg (Residenz Celle)»; «sicherte sich nunmehr den Anfall des Fürstentums Lüneburg durch die Verheiratung seines Sohnes Georg Ludwig mit Sophie Dorothea»; encabezamiento: «† 28.8.1705».",
+    "locatorEn": "NDB: “and in 1665 in Lüneburg (residence Celle)”; “now secured the reversion of the Principality of Lüneburg by marrying his son George Louis to Sophia Dorothea”; heading: “† 28.8.1705”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Georg Wilhelm",
+     "url": "https://www.deutsche-biographie.de/sfz35691.html#ndbcontent",
+     "locator": "NDB: «und 1665 in Lüneburg (Residenz Celle)»; «sicherte sich nunmehr den Anfall des Fürstentums Lüneburg durch die Verheiratung seines Sohnes Georg Ludwig mit Sophie Dorothea»; encabezamiento: «† 28.8.1705».",
+     "locatorEn": "NDB: “and in 1665 in Lüneburg (residence Celle)”; “now secured the reversion of the Principality of Lüneburg by marrying his son George Louis to Sophia Dorothea”; heading: “† 28.8.1705”."
+    }
+   ]
+  }
+ },
+ "person:GEORGEBRUNSCAL:government:Principado de Calenberg:1636:1641:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Georg, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz53053.html#ndbcontent",
+    "locator": "NDB: «Infolge der welfischen Erbteilung von 1635 erhielt er 1636 die Fürstentümer Calenberg und Göttingen»; encabezamiento: «† 2./12.4.1641 Hildesheim».",
+    "locatorEn": "NDB: “As a result of the Welf partition of 1635 he received the principalities of Calenberg and Göttingen in 1636”; heading: “† 2/12.4.1641 Hildesheim”."
+   }
+  ]
+ },
+ "person:SOPHIEAMALIEBRUN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Georg, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz53053.html#ndbcontent",
+    "locator": "NDB de su padre, genealogía: «4 S, 4 T, u. a. … Sophie Amalie (1628–85, ⚭ Friedrich II., † 1670, EB v. Bremen, Kg. v. Dänemark)».",
+    "locatorEn": "NDB of her father, genealogy: “4 sons, 4 daughters, among them … Sophia Amalia (1628–85, m. Frederick, † 1670, Archbishop of Bremen, King of Denmark)”."
+   }
+  ]
+ },
+ "person:SOPHIEAMALIEBRUN:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Georg, Herzog von Braunschweig-Lüneburg",
+    "url": "https://www.deutsche-biographie.de/sfz53053.html#ndbcontent",
+    "locator": "NDB de su padre: «⚭ 1617 Anna Eleonora (1601–59), T d. Landgf. Ludwig V. v. Hessen-Darmstadt; 4 S, 4 T, u. a. … Sophie Amalie».",
+    "locatorEn": "NDB of her father: “m. 1617 Anna Eleonora (1601–59), d[aughter] of Landgrave Louis V of Hesse-Darmstadt; 4 sons, 4 daughters, among them … Sophia Amalia”."
+   }
+  ]
+ },
+ "person:CATHBRUNSAX:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Heinrich, Herzog von Braunschweig",
+    "url": "https://www.deutsche-biographie.de/sfz53182.html#adbcontent",
+    "locator": "ADB de su padre: de su primera esposa Sofía de Pomerania «waren ihm zwei Kinder geboren, ein Sohn Wilhelm, geb. 1400, und eine Tochter Katharina, später verheirathet an Kurfürst Friedrich den Streitbaren von Sachsen».",
+    "locatorEn": "ADB of her father: by his first wife Sophia of Pomerania “two children were born to him, a son William, born 1400, and a daughter Catherine, later married to Elector Frederick the Belligerent of Saxony”."
+   }
+  ]
+ },
+ "person:GUILLERMOHOLANDA:spouse:ISABELBRUNHOL": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Otto I. das Kind",
+    "url": "https://www.deutsche-biographie.de/sfz74114.html#ndbcontent",
+    "locator": "NDB de Otón I: «Indem O. seine Tochter Elisabeth am 25.1.1252 an Wilhelm von Holland verheiratete, verhalf er diesem zur Anerkennung als deutschem König».",
+    "locatorEn": "NDB of Otto I: “By marrying his daughter Elizabeth to William of Holland on 25.1.1252, he helped him to recognition as German king”."
+   }
+  ]
+ }
+}
