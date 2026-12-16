@@ -30,7 +30,9 @@ const WITHOUT_EARLY_CARTOGRAPHY=new Set(['OTTO2BRAND|Brandeburgo','MATEO1LORENA|
  // 8.8.0 · Dirk van Are is elected at Utrecht in 1198; the see's reviewed geometry starts in 1200.
  'DIRKAREUTR|Principado episcopal de Utrecht',
  // 9.6 · Otto the Rich rules Meißen from 1156; the margraviate's reviewed geometry starts in 1200.
- 'OTTORICOMEISSEN|Meißen']);
+ 'OTTORICOMEISSEN|Meißen',
+ // 9.7 · Vukan holds Zeta from 1190; Zeta's reviewed geometry starts in 1200.
+ 'VUKANSER|Zeta']);
 const people=earlyPeopleInventory(PERSONAS),missing=[],uncharted=[];let checked=0;
 for(const p of PERSONAS)for(const g of gobiernosDe(p).filter(g=>g.desde<1200&&gobiernoEfectivo(g)))for(let y=g.desde;y<=Math.min(g.hasta,1199);y++){
  checked++;
