@@ -760,7 +760,8 @@ const TERRITORIOS_BASE = Object.freeze({
   "Mazovia": {
     "clase": "principado",
     "naturaleza": "entidad",
-    "componentes": []
+    "componentes": [],
+    "titulosDeGobierno": ["Duque"]
   },
   "Moscú": {
     "clase": "principado",

@@ -1,0 +1,32 @@
+{
+ "KONRAD1MAZ": {
+  "conyuges": [
+   "AGAFIAMAZ"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Mazovia",
+    "desde": 1202,
+    "hasta": 1247,
+    "titulo": "Duque",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Hereda Mazovia y Cuyavia en 1202 a la muerte de su hermano Boleslao; en 1229 toma también Cracovia. Muere el 31 de agosto de 1247.",
+    "calendarioFechas": "juliano",
+    "hastaFecha": "1247-08-31"
+   }
+  ]
+ },
+ "CASIM1KUY": {
+  "madre": "AGAFIAMAZ"
+ },
+ "CIMBURGISMAZ": {
+  "padre": "ZIEMOWIT4MAZ",
+  "madre": "ALEKSANDRAMAZ"
+ },
+ "WILHELM2MEISSEN": {
+  "conyuges": [
+   "AMELIAMAZ"
+  ]
+ }
+}
