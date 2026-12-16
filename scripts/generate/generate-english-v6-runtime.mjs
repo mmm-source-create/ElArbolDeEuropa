@@ -36,6 +36,8 @@ await fs.mkdir(new URL('../../src/generated/',import.meta.url),{recursive:true})
 await Promise.all([
  fs.writeFile(new URL('../../src/generated/englishV6Runtime.json',import.meta.url),JSON.stringify(runtime)),
  fs.writeFile(new URL('../../src/generated/englishProfilesRuntime.json',import.meta.url),JSON.stringify({profiles})),
+ // Atlas 2nd pass: the Spanish start-up only needs each English name to build the /en/ addresses, not the profiles.
+ fs.writeFile(new URL('../../src/generated/englishSlugNames.json',import.meta.url),JSON.stringify(Object.fromEntries(Object.entries(profiles).filter(([,p])=>p?.name).map(([id,p])=>[id,p.slugName||p.name])))),
  fs.writeFile(new URL('../../src/generated/englishVocabularyRuntime.json',import.meta.url),JSON.stringify({names:V6_NAMES,labels:V6_LABELS,notes:V6_NOTES,portraits:V6_PORTRAITS,timelineLabels,timelineNotes,entityLabels:{}})),
  fs.writeFile(new URL('../../src/generated/englishStoriesRuntime.json',import.meta.url),JSON.stringify({stories:V6_STORIES})),
 ]);
@@ -54,3 +56,13 @@ await fs.writeFile(new URL('../../src/generated/englishLabelsRuntime.json',impor
 
 const {ENGLISH_STORIES}=await import('../../src/features/english/content.js');
 await fs.writeFile(new URL('../../src/generated/englishStoryContentRuntime.json',import.meta.url),JSON.stringify({stories:repairEnglishPresentation(ENGLISH_STORIES)}));
+
+// Atlas 2nd pass: the bilingual route tables, resolved here so the Spanish
+// start-up (language switch, Atlas links) does not load englishV6Runtime.json.
+const routeTables=await import('../../src/features/english/routeTables.source.js');
+await fs.writeFile(new URL('../../src/generated/englishRoutes.json',import.meta.url),JSON.stringify({
+ dynasties:routeTables.TRANSLATED_DYNASTIES.map(({es,en})=>[es,en]),
+ territories:routeTables.TRANSLATED_TERRITORIES.map(({es,en})=>[es,en]),
+ stories:routeTables.TRANSLATED_STORIES.map(({id,es,en,chapters})=>[id,es,en,chapters]),
+ people:routeTables.TRANSLATED_PEOPLE.map(({id,es,en})=>[id,es,en]),
+}));

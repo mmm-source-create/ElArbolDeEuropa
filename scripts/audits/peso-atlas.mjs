@@ -13,7 +13,7 @@ import zlib from 'node:zlib';
 
 // Megabytes en gzip. Subirlo es una decisión: explicar por qué en la nota de
 // cambios (docs/cambios/) de la rama que lo suba.
-export const PRESUPUESTO_GZIP_MB = 3.0;
+export const PRESUPUESTO_GZIP_MB = 2.7;
 const APARTE = ['src/evidence/atlasEvidence.js', 'src/features/english/v6/atlasPresentation.js'];
 
 const root = path.resolve(import.meta.dirname, '../..');
