@@ -372,3 +372,38 @@ html .public-not-found>section>span{color:var(--eade-gold)}
 .public-fact-source a, .public-authority-ids a { color:var(--eade-wine); }
 .public-authority-ids { overflow-wrap:anywhere; }
 .public-review-note { color:var(--eade-muted); font:400 13px/1.6 var(--eade-sans); }
+
+/* 9.x · «Gobiernos y reinados registrados» con muchos títulos: carrusel vertical
+   (cinco filas a la vista, flechas y contador), como el de capítulos del lab. */
+.public-site .public-reigns-carousel > .public-reigns-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 0; background: none; border: 0; margin-bottom: 2px; }
+.public-reigns-head > strong { color: var(--eade-muted); font-size: var(--fs-2xs, 10px); }
+.public-reigns-controls { display: inline-flex; align-items: center; gap: 8px; }
+.public-reigns-controls > span { min-width: 9ch; text-align: center; color: var(--eade-muted); font: 500 var(--fs-xs, 11px)/1 var(--eade-sans); font-variant-numeric: tabular-nums; }
+.public-reigns-controls button { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 28px; padding: 0; border: 1px solid var(--eade-border-strong); border-radius: 999px; background: var(--eade-paper-bright); color: var(--eade-wine); cursor: pointer; }
+.public-reigns-controls button:not(:disabled):hover { background: var(--eade-paper-soft); }
+.public-reigns-controls button:disabled { opacity: .4; cursor: default; }
+.public-reigns-controls button:focus-visible, .public-reigns-window:focus-visible { outline: 2px solid var(--eade-gold); outline-offset: 2px; }
+.public-site .public-reigns-carousel > .public-reigns-window { grid-template-columns: 1fr; padding: 0 2px 0 0; background: none; border: 0; border-radius: 0; }
+.public-reigns-window { position: relative; display: grid; gap: 5px; max-height: 264px; overflow-y: auto; overscroll-behavior: contain; scroll-snap-type: y proximity; scrollbar-width: thin; padding-right: 2px;
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 22px), transparent); }
+.public-reigns-window > div { scroll-snap-align: start; padding: 6px 8px; display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 7px; border-radius: var(--r-sm, 6px); background: #f5eee0; color: #675c4d; font-size: var(--fs-2xs, 10px); }
+.public-reigns-window > div:last-child { margin-bottom: 18px; }
+html[data-eade-theme="dark"] .public-site .public-reigns-carousel > :is(.public-reigns-head,.public-reigns-window) { background: none; border: 0; }
+html[data-eade-theme="dark"] .public-site .public-reigns-window > div { background: var(--eade-paper-soft); color: var(--eade-ink); border-color: var(--eade-border); }
+@media (max-width: 600px) { .public-reigns-window > div > b { grid-column: 1/-1; max-width: none; text-align: left; } }
+
+/* 9.x · «Fuentes de esta ficha»: lista en dos columnas, editorial en versalitas y obra
+   debajo, sin el subrayado grande de antes; igual en claro y en oscuro. */
+.public-sources-card h2 small { margin-left: 6px; padding: 2px 8px; border: 1px solid var(--eade-border); border-radius: 999px; color: var(--eade-muted); font: 600 var(--fs-xs, 11px)/1.4 var(--eade-sans); vertical-align: middle; }
+.public-sources-list { list-style: none; margin: 4px 0 12px; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 22px; counter-reset: src; }
+.public-sources-list li { counter-increment: src; border-top: 1px solid var(--eade-border); }
+.public-site a.public-source-link { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 10px; padding: 9px 4px 9px 30px; color: var(--eade-ink); text-decoration: none; font: var(--fs-sm, 12px)/1.4 var(--eade-sans); border-radius: var(--r-sm, 6px); }
+.public-source-link::before { content: counter(src); position: absolute; left: 4px; top: 10px; min-width: 18px; color: var(--eade-gold); font: 600 var(--fs-2xs, 10px)/1.6 var(--eade-sans); font-variant-numeric: tabular-nums; }
+.public-source-link small { grid-column: 1; color: var(--eade-muted); font-size: var(--fs-2xs, 10px); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.public-source-link span { grid-column: 1; }
+.public-source-link svg { grid-column: 2; grid-row: 1 / span 2; align-self: center; color: var(--eade-muted); opacity: .6; }
+.public-site a.public-source-link:hover, .public-site a.public-source-link:focus-visible { background: color-mix(in srgb, var(--eade-wine) 6%, transparent); color: var(--eade-wine); }
+.public-source-link:hover span { text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); text-underline-offset: 3px; }
+.public-source-link:hover svg { color: var(--eade-wine); opacity: 1; }
+.public-source-link:focus-visible { outline: 2px solid var(--eade-gold); outline-offset: 1px; }
+@media (max-width: 700px) { .public-sources-list { grid-template-columns: 1fr; } }

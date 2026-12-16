@@ -13,8 +13,8 @@ import DocumentationNotes from '../../components/DocumentationNotes.jsx';
 import EvidencePanel, {EvidenceMark} from '../../components/EvidencePanel.jsx';
 import {formatClaimDate} from '../../evidence/claimFormat.js';
 import {authorityLinks, reviewDate} from './authorityLinks.js';
-import React, {useState, useEffect} from 'react';
-import {Shield, ExternalLink, Users, ArrowRight, ArrowLeft, GitBranch} from 'lucide-react';
+import React, {useState, useEffect, useRef} from 'react';
+import {Shield, ExternalLink, Users, ArrowRight, ArrowLeft, GitBranch, ChevronUp, ChevronDown} from 'lucide-react';
 import {usePublicMeta, PublicLayout, Breadcrumbs, PersonaMiniCard, rutaEntidad, personaDates, BUILD_VERSION} from './publicShared.jsx';
 import {etiquetaClaseGobierno} from '../../domain/people/personLabels.js';
 import ReadingSkeleton from '../stories/ReadingSkeleton.jsx';
@@ -128,7 +128,7 @@ export function PersonContent({ persona, locale = 'es', path, onExplore, mapSlot
         <p><a href={`/${locale}?atlas=1&escena=europa&anio=1225&persona=FED2HOH`}>{label('Ver el mapa de 1225 con Federico II','See the map of 1225 with Frederick II')}</a> · <a href="https://www.deutsche-biographie.de/pnd118535765.html" target="_blank" rel="noreferrer">{label('Fuente sobre los títulos y el matrimonio','Source for the titles and marriage')}</a></p>
       </section>}
       {en && !persona.translationComplete ? <details className="public-original-content"><summary>Governments and documentary notes · Spanish original</summary><div lang="es"><RecordedGovernments persona={persona}/><CrownTimelineView key={persona.id} persona={persona} model={staticCrownModel(persona.crownTimeline)} fuentes={persona.fuentes}/><DocumentationNotes persona={persona}/></div><p className="public-translation-note"><a href={persona.esPath}>Read the complete Spanish record →</a></p></details> : <><CrownTimelineView key={persona.id} persona={persona} model={staticCrownModel(persona.crownTimeline)} fuentes={persona.fuentes} locale={locale}/><DocumentationNotes persona={persona} locale={locale}/></>}
-      {!!persona.fuentes?.length&&<section className="public-content-card"><span>{label('Documentación','Documentation')}</span><h2>{label('Fuentes de esta ficha','Sources for this profile')}</h2><ul>{persona.fuentes.map((f,i)=><li key={f.url||i}><a href={f.url} target="_blank" rel="noreferrer">{f.titulo}</a></li>)}</ul><p className="public-muted">{label('Referencias biográficas y de contexto.','Biographical and contextual references in their original language.')} <a href={sourcePath}>{label('Consultar metodología y bibliografía completa','Sources and methodology')}</a>.</p></section>}
+      <ProfileSources fuentes={persona.fuentes} sourcePath={sourcePath} locale={locale}/>
       <EvidencePanel person={persona} locale={locale} />
       <ReviewNote persona={persona} locale={locale}/>
       {!!persona.eventos?.length&&<section className="public-section public-person-section"><div className="public-section-heading"><div><span>{label('Acontecimientos','Events')}</span><h2>{label('Acontecimientos relacionados','Related events')}</h2></div></div><div className="public-event-list">{persona.eventos.map(item=><a key={item.p} className="public-event-chip" href={item.p}><small>{item.anio}</small>{item.t}<ArrowRight size={13}/></a>)}</div></section>}
@@ -160,9 +160,65 @@ function ReviewNote({persona,locale='es'}) {
   const n=persona.revision.afirmaciones;
   return <p className="public-review-note">{locale==='en'?`Documented data reviewed by ${persona.revision.editor==='El Árbol de Europa'?'The Tree of Europe':persona.revision.editor}; latest review ${date} (${n} recorded ${n===1?'claim':'claims'}).`:`Datos documentados revisados por ${persona.revision.editor}; última revisión el ${date} (${n} ${n===1?'afirmación registrada':'afirmaciones registradas'}).`}</p>;
 }
+// 9.x · Sources as a tidy two-column list: the publisher or archive in small capitals,
+// the work below it, and an arrow that marks the external link (no more big underlined text).
+function sourceParts(title='') {
+  const parts=String(title).split(' · ');
+  return parts.length>1?{publisher:parts[0],work:parts.slice(1).join(' · ')}:{publisher:'',work:parts[0]};
+}
+function ProfileSources({fuentes,sourcePath,locale='es'}) {
+  if(!fuentes?.length)return null;
+  const en=locale==='en';
+  return <section className="public-content-card public-sources-card">
+    <span>{en?'Documentation':'Documentación'}</span>
+    <h2>{en?'Sources for this profile':'Fuentes de esta ficha'} <small>{fuentes.length}</small></h2>
+    <ol className="public-sources-list">{fuentes.map((f,i)=>{const {publisher,work}=sourceParts(f.titulo);return <li key={f.url||i}><a className="public-source-link" href={f.url} target="_blank" rel="noreferrer">{publisher&&<small>{publisher}</small>}<span>{work}</span><ExternalLink size={13} aria-hidden="true"/></a></li>;})}</ol>
+    <p className="public-muted">{en?'Biographical and contextual references in their original language.':'Referencias biográficas y de contexto.'} <a href={sourcePath}>{en?'Sources and methodology':'Consultar metodología y bibliografía completa'}</a>.</p>
+  </section>;
+}
 function RecordedGovernments({persona,claims=[],locale='es'}) {
   const en=locale==='en';
   const gobiernos = gobiernosDe(persona);
   if(!gobiernos.length)return null;
-  return <div className="public-reigns"><strong>{en?'Recorded governments and reigns':'Gobiernos y reinados registrados'}</strong>{gobiernos.map((r,index)=>{const claim=claims.find(c=>c.field==='Gobierno'&&c.value.territorio===r.territorio&&c.interval.from===r.desde&&c.interval.to===r.hasta&&c.value.titulo===r.titulo);return <div key={`${r.territorio}-${r.desde}-${index}`}><span>{profileLabel(persona,r.titulo)} · {profileLabel(persona,r.territorio)|| (en?'Territory':'Territorio')} · {profileLabel(persona,etiquetaClaseGobierno(persona,r))} {claim&&<EvidenceMark claim={claim} locale={locale}/>}</span><b>{governmentDateRange(r,locale)}</b>{governmentCalendarLabel(r,locale)&&<small>{governmentCalendarLabel(r,locale)}</small>}{r.condicion&&<small>{profileLabel(persona,r.condicion)}</small>}{en&&r.nota&&<small>{(en&&CLAIM_TEXTS_621[r.nota])||profileNote(persona,r.nota)}</small>}</div>;})}</div>;
+  const title=en?'Recorded governments and reigns':'Gobiernos y reinados registrados';
+  const rows=gobiernos.map((r,index)=>{const claim=claims.find(c=>c.field==='Gobierno'&&c.value.territorio===r.territorio&&c.interval.from===r.desde&&c.interval.to===r.hasta&&c.value.titulo===r.titulo);return <div key={`${r.territorio}-${r.desde}-${index}`}><span>{profileLabel(persona,r.titulo)} · {profileLabel(persona,r.territorio)|| (en?'Territory':'Territorio')} · {profileLabel(persona,etiquetaClaseGobierno(persona,r))} {claim&&<EvidenceMark claim={claim} locale={locale}/>}</span><b>{governmentDateRange(r,locale)}</b>{governmentCalendarLabel(r,locale)&&<small>{governmentCalendarLabel(r,locale)}</small>}{r.condicion&&<small>{profileLabel(persona,r.condicion)}</small>}{en&&r.nota&&<small>{(en&&CLAIM_TEXTS_621[r.nota])||profileNote(persona,r.nota)}</small>}</div>;});
+  if(rows.length<=REIGNS_CAROUSEL_FROM)return <div className="public-reigns"><strong>{title}</strong>{rows}</div>;
+  return <ReignsCarousel title={title} rows={rows} en={en}/>;
+}
+// 9.x · With many titles the list becomes a vertical carousel, like the chapters of the
+// animated-map lab: five rows in view, arrows to move one row, a counter, and every row
+// still in the HTML (it scrolls inside a fixed-height window).
+const REIGNS_CAROUSEL_FROM=6;
+function ReignsCarousel({title,rows,en}) {
+  const view=useRef(null);
+  const total=rows.length;
+  const [range,setRange]=useState([1,Math.min(5,total)]);
+  const measure=()=>{
+    const box=view.current;
+    if(!box)return;
+    const items=[...box.children];
+    const top=box.scrollTop, bottom=top+box.clientHeight;
+    let first=items.findIndex(item=>item.offsetTop+item.offsetHeight/2>=top);
+    let last=items.length-1;
+    for(let i=items.length-1;i>=0;i--){if(items[i].offsetTop+items[i].offsetHeight/2<=bottom){last=i;break;}}
+    if(first<0)first=0;
+    setRange([first+1,Math.max(first+1,last+1)]);
+  };
+  useEffect(()=>{measure();},[total]);
+  const go=step=>{
+    const box=view.current;
+    if(!box)return;
+    const items=[...box.children];
+    const target=items[Math.max(0,Math.min(items.length-1,range[0]-1+step))];
+    if(target)box.scrollTo({top:target.offsetTop,behavior:'smooth'});
+  };
+  const label=en?{prev:'Previous titles',next:'Next titles',list:title}:{prev:'Títulos anteriores',next:'Títulos siguientes',list:title};
+  return <div className="public-reigns public-reigns-carousel">
+    <div className="public-reigns-head"><strong>{title}</strong><div className="public-reigns-controls">
+      <button type="button" onClick={()=>go(-1)} disabled={range[0]<=1} aria-label={label.prev} title={label.prev}><ChevronUp size={16} aria-hidden="true"/></button>
+      <span aria-live="polite">{range[0]}–{range[1]} / {total}</span>
+      <button type="button" onClick={()=>go(1)} disabled={range[1]>=total} aria-label={label.next} title={label.next}><ChevronDown size={16} aria-hidden="true"/></button>
+    </div></div>
+    <div ref={view} className="public-reigns-window" tabIndex={0} role="region" aria-label={label.list} onScroll={measure}>{rows}</div>
+  </div>;
 }

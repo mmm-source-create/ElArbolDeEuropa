@@ -104,3 +104,21 @@ html[data-eade-theme="dark"] .mp-load { box-shadow: 0 6px 18px rgba(0, 0, 0, .35
 .mp-lab2-moments button small { color: var(--eade-muted); font-size: var(--fs-xs); }
 .mp-lab2-moments button[aria-pressed="true"] { border-color: var(--eade-wine); background: var(--eade-paper-bright); box-shadow: inset 0 0 0 1px var(--eade-wine); }
 .mp-lab2-moments button:focus-visible { outline: 2px solid var(--eade-gold); outline-offset: 2px; }
+
+/* Alto fijo de las cajas del lab v2: ni el largo del título ni el número de personas
+   enlazadas cambian el tamaño de la ficha del capítulo o del carrusel, así que al
+   reproducir el mapa nada salta. */
+.mp-detail { --mp-chip: 36px; }
+.mp-detail h3 { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; height: calc(2 * 1.15em); }
+.mp-people { height: calc(4 * var(--mp-chip) + 3 * 6px); overflow-y: auto; }
+.mp-people > p { margin: 0; color: var(--eade-muted); font-size: var(--fs-sm); }
+.mp-person { flex: none; box-sizing: border-box; height: var(--mp-chip); align-items: center; padding: 0 10px; }
+.mp-person span { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.mp-person small { flex: none; }
+.mp-chapter-window { --mp-row: calc(2 * 1.4em + 20px); --mp-era: 34px; box-sizing: border-box; height: calc(5 * var(--mp-row) + 2 * var(--mp-era) + 24px + 16px); overflow: hidden; }
+.mp-chapter-group h3 { height: calc(var(--mp-era) - 8px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mp-chapter { box-sizing: border-box; height: var(--mp-row); min-height: 0; padding-block: 10px; align-items: start; }
+.mp-chapter span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+@media (max-width: 900px) {
+  .mp-chapter-window { height: calc(5 * var(--mp-row) + 2 * var(--mp-era) + 16px + 16px); }
+}

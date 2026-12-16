@@ -150,3 +150,16 @@ test('8.8.1: Cloudflare sirve la página de ambos laboratorios', () => {
  const source = fs.readFileSync('scripts/prepare-cloudflare.mjs', 'utf8');
  for (const route of ['/es/laboratorio/mapas-animados', '/en/lab/animated-maps', '/es/laboratorio/ficha-carlos-v', '/en/lab/charles-v-profile']) assert.ok(source.includes(`'${route}'`), route);
 });
+
+test('lab v2: la ficha del capítulo y el carrusel tienen alto fijo, sin depender del título ni de las personas', () => {
+ const css = fs.readFileSync('src/features/labs/moving-polygons-lab.css', 'utf8');
+ assert.match(css, /\.mp-detail h3 \{[^}]*-webkit-line-clamp: 2[^}]*height: calc\(2 \* 1\.15em\)/);
+ assert.match(css, /\.mp-people \{ height: calc\(4 \* var\(--mp-chip\)/);
+ assert.match(css, /\.mp-chapter-window \{[^}]*height: calc\(5 \* var\(--mp-row\)/);
+ assert.match(css, /\.mp-chapter \{[^}]*height: var\(--mp-row\)/);
+ assert(Math.max(...MP_CHAPTERS.map(c => c.people.length)) <= 4, 'la lista reserva sitio para cuatro personas');
+ for (const lang of ['es', 'en']) {
+  const empty = renderToStaticMarkup(createElement(ChapterDetail, {chapter: {...MP_CHAPTERS[0], people: []}, lang}));
+  assert.match(empty, /<div class="mp-people"><p>/, 'sin personas, el aviso ocupa el mismo hueco');
+ }
+});
