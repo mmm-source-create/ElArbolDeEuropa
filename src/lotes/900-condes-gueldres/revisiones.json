@@ -1,0 +1,726 @@
+{
+ "person:OTTO1GUELD:government:Güeldres:1182:1207:Conde": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie · Otto I., Graf von Geldern (ADB 24, 1887)",
+    "url": "https://www.deutsche-biographie.de/sfz74131.html",
+    "locator": "ADB: «trat aber gewiß erst 1182 die Regierung an»; «Er starb 1207».",
+    "locatorEn": "ADB: “but certainly took over the government only in 1182”; “He died in 1207”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «OTTO (-22 Oct 1207, bur Kloster Kamp)»; «He succeeded in 1182 as OTTO I Graaf van Gelre en Zütphen».",
+    "locatorEn": "MedLands: “OTTO (-22 Oct 1207, bur Kloster Kamp)”; “He succeeded in 1182 as OTTO I Graaf van Gelre en Zütphen”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Deutsche Biographie · Otto I., Graf von Geldern (ADB 24, 1887)",
+     "url": "https://www.deutsche-biographie.de/sfz74131.html",
+     "locator": "ADB: «trat aber gewiß erst 1182 die Regierung an»; «Er starb 1207».",
+     "locatorEn": "ADB: “but certainly took over the government only in 1182”; “He died in 1207”."
+    },
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+     "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+     "locator": "MedLands: «OTTO (-22 Oct 1207, bur Kloster Kamp)»; «He succeeded in 1182 as OTTO I Graaf van Gelre en Zütphen».",
+     "locatorEn": "MedLands: “OTTO (-22 Oct 1207, bur Kloster Kamp)”; “He succeeded in 1182 as OTTO I Graaf van Gelre en Zütphen”."
+    }
+   ]
+  }
+ },
+ "person:OTTO1GUELD:spouse:RICHARDISGUELD": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «m ([1185]) RICHARDIS of Bavaria, daughter of OTTO I Graf von Wittelsbach Duke of Bavaria»; carta de [1188]: «Otto…comes Gelrensis…cum uxore nostra Richarda».",
+    "locatorEn": "MedLands: “m ([1185]) RICHARDIS of Bavaria, daughter of OTTO I Graf von Wittelsbach Duke of Bavaria”; charter of [1188]: “Otto…comes Gelrensis…cum uxore nostra Richarda”."
+   }
+  ]
+ },
+ "person:OTTO1GUELD:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «OTTO (-22 Oct 1207, bur Kloster Kamp)».",
+    "locatorEn": "MedLands: “OTTO (-22 Oct 1207, bur Kloster Kamp)”."
+   },
+   {
+    "title": "Deutsche Biographie · Otto I., Graf von Geldern (ADB 24, 1887)",
+    "url": "https://www.deutsche-biographie.de/sfz74131.html",
+    "locator": "ADB: «Er starb 1207».",
+    "locatorEn": "ADB: “He died in 1207”."
+   }
+  ]
+ },
+ "person:RICHARDISGUELD:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «RICHARDIS of Bavaria, daughter of OTTO I Graf von Wittelsbach Duke of Bavaria & his wife Agnes van Looz»; la Genealogia Ottonis II Ducis Bavariæ hace esposa de «Otto comes de Gelre» a la cuarta hija de «Otto dictus de Schiren…dux Bawarie».",
+    "locatorEn": "MedLands: “RICHARDIS of Bavaria, daughter of OTTO I Graf von Wittelsbach Duke of Bavaria & his wife Agnes van Looz”; the Genealogia Ottonis II Ducis Bavariæ makes the fourth daughter of “Otto dictus de Schiren…dux Bawarie” the wife of “Otto comes de Gelre”."
+   }
+  ]
+ },
+ "person:RICHARDISGUELD:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «daughter of OTTO I Graf von Wittelsbach Duke of Bavaria & his wife Agnes van Looz».",
+    "locatorEn": "MedLands: “daughter of OTTO I Graf von Wittelsbach Duke of Bavaria & his wife Agnes van Looz”."
+   }
+  ]
+ },
+ "person:RICHARDISGUELD:spouse:OTTO1GUELD": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «m ([1185]) RICHARDIS of Bavaria»; carta de 1203 del conde Otón con el consentimiento de «Richardis uxoris mee».",
+    "locatorEn": "MedLands: “m ([1185]) RICHARDIS of Bavaria”; Count Otto’s charter of 1203 with the consent of “Richardis uxoris mee”."
+   }
+  ]
+ },
+ "person:RICHARDISGUELD:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «(-Roermond 21 Sep 1231, bur Roermond)»; «Abbess of the Munster Abbey at Roermond».",
+    "locatorEn": "MedLands: “(-Roermond 21 Sep 1231, bur Roermond)”; “Abbess of the Munster Abbey at Roermond”."
+   }
+  ]
+ },
+ "person:GERARDO3GUELD:government:Güeldres:1207:1229:Conde": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie · Gerhard III., Graf von Geldern (ADB 8, 1878)",
+    "url": "https://www.deutsche-biographie.de/sfz27825.html",
+    "locator": "ADB: «folgte 1206 oder 7 seinem Vater»; «Er starb 1229». La ADB numera Otón II a su padre.",
+    "locatorEn": "ADB: “succeeded his father in 1206 or 7”; “He died in 1229”. The ADB numbers his father Otto II."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «He succeeded as GERHARD III Graaf van Gelre»; la Kronik van Arent toe Bocop registra su muerte «toe Sutphen» el 22 de octubre de 1229.",
+    "locatorEn": "MedLands: “He succeeded as GERHARD III Graaf van Gelre”; the Kronik van Arent toe Bocop records his death “toe Sutphen” on 22 October 1229."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Deutsche Biographie · Gerhard III., Graf von Geldern (ADB 8, 1878)",
+     "url": "https://www.deutsche-biographie.de/sfz27825.html",
+     "locator": "ADB: «folgte 1206 oder 7 seinem Vater»; «Er starb 1229». La ADB numera Otón II a su padre.",
+     "locatorEn": "ADB: “succeeded his father in 1206 or 7”; “He died in 1229”. The ADB numbers his father Otto II."
+    },
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+     "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+     "locator": "MedLands: «He succeeded as GERHARD III Graaf van Gelre»; la Kronik van Arent toe Bocop registra su muerte «toe Sutphen» el 22 de octubre de 1229.",
+     "locatorEn": "MedLands: “He succeeded as GERHARD III Graaf van Gelre”; the Kronik van Arent toe Bocop records his death “toe Sutphen” on 22 October 1229."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Deutsche Biographie · Gerhard III., Graf von Geldern (ADB 8, 1878)",
+     "url": "https://www.deutsche-biographie.de/sfz27825.html",
+     "locator": "ADB: «folgte 1206 oder 7 seinem Vater»; «Er starb 1229». La ADB numera Otón II a su padre.",
+     "locatorEn": "ADB: “succeeded his father in 1206 or 7”; “He died in 1229”. The ADB numbers his father Otto II."
+    },
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+     "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+     "locator": "MedLands: «He succeeded as GERHARD III Graaf van Gelre»; la Kronik van Arent toe Bocop registra su muerte «toe Sutphen» el 22 de octubre de 1229.",
+     "locatorEn": "MedLands: “He succeeded as GERHARD III Graaf van Gelre”; the Kronik van Arent toe Bocop records his death “toe Sutphen” on 22 October 1229."
+    }
+   ]
+  }
+ },
+ "person:GERARDO3GUELD:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «GERHARD van Gelre, son of OTTO I Graaf van Gelre & his wife Richardis of Bavaria»; carta de 1207 por el alma de «patris mei Ottonis».",
+    "locatorEn": "MedLands: “GERHARD van Gelre, son of OTTO I Graaf van Gelre & his wife Richardis of Bavaria”; charter of 1207 for the soul of “patris mei Ottonis”."
+   }
+  ]
+ },
+ "person:GERARDO3GUELD:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: carta de 1207 con el consentimiento de «matris mee Richardis».",
+    "locatorEn": "MedLands: charter of 1207 with the consent of “matris mee Richardis”."
+   }
+  ]
+ },
+ "person:GERARDO3GUELD:spouse:MARGBRABGUELD": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «m (contract Louvain 1206) MARGUERITE de Brabant, daughter of HENRI I “le Guerroyeur” Duke of Brabant».",
+    "locatorEn": "MedLands: “m (contract Louvain 1206) MARGUERITE de Brabant, daughter of HENRI I ‘le Guerroyeur’ Duke of Brabant”."
+   }
+  ]
+ },
+ "person:GERARDO3GUELD:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «([1185]-killed in battle 22 Oct 1229)»: año estimado.",
+    "locatorEn": "MedLands: “([1185]-killed in battle 22 Oct 1229)”: estimated year."
+   }
+  ]
+ },
+ "person:GERARDO3GUELD:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «killed in battle 22 Oct 1229, bur Roermond Cistercian Abbey».",
+    "locatorEn": "MedLands: “killed in battle 22 Oct 1229, bur Roermond Cistercian Abbey”."
+   },
+   {
+    "title": "Deutsche Biographie · Gerhard III., Graf von Geldern (ADB 8, 1878)",
+    "url": "https://www.deutsche-biographie.de/sfz27825.html",
+    "locator": "ADB: «Er starb 1229».",
+    "locatorEn": "ADB: “He died in 1229”."
+   }
+  ]
+ },
+ "person:MARGBRABGUELD:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: la Genealogia Ducum Brabantiæ hace a la segunda hija de «Henricus dux» esposa de «comes Gelrie» y madre de «Ottonem comitem de Gelre»; contrato de 1206 entre «Henricus dux Lotharingie...Margaretam filiam ducis» y el conde de Güeldres.",
+    "locatorEn": "MedLands: the Genealogia Ducum Brabantiæ makes the second daughter of “Henricus dux” the wife of “comes Gelrie” and mother of “Ottonem comitem de Gelre”; contract of 1206 between “Henricus dux Lotharingie...Margaretam filiam ducis” and the Count of Guelders."
+   }
+  ]
+ },
+ "person:MARGBRABGUELD:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: la Oude Kronik van Brabant nombra a «Margaretam comitissam Gerardi comitis Ghelrie» entre las hijas de «Henricus…primus, dux Lotharingie» y de «Mechteldim, filiam Mathei Boloniensis comitis».",
+    "locatorEn": "MedLands: the Oude Kronik van Brabant names “Margaretam comitissam Gerardi comitis Ghelrie” among the daughters of “Henricus…primus, dux Lotharingie” and “Mechteldim, filiam Mathei Boloniensis comitis”."
+   }
+  ]
+ },
+ "person:MARGBRABGUELD:spouse:GERARDO3GUELD": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «m (contract Louvain 1206) MARGUERITE de Brabant».",
+    "locatorEn": "MedLands: “m (contract Louvain 1206) MARGUERITE de Brabant”."
+   }
+  ]
+ },
+ "person:MARGBRABGUELD:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «(-5 Apr or 21 Sep 1231, Roermond Cistercian Abbey)».",
+    "locatorEn": "MedLands: “(-5 Apr or 21 Sep 1231, Roermond Cistercian Abbey)”."
+   }
+  ]
+ },
+ "person:OTTO2GUELD:government:Güeldres:1229:1271:Conde": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie · Otto II., Graf von Geldern (ADB 24, 1887)",
+    "url": "https://www.deutsche-biographie.de/sfz74132.html",
+    "locator": "ADB: «Im J. 1229 folgte er seinem Vater in noch jungen Jahren»; «gestorben, Anfang 1271, nach fast zweiundvierzigjähriger Herrschaft».",
+    "locatorEn": "ADB: “In 1229 he succeeded his father at a still young age”; “died at the beginning of 1271, after nearly forty-two years of rule”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «OTTO (-10 Jan 1271, bur Grafenthal)»; «He succeeded as OTTO II Graaf van Gelre»; la Kronik van Arent toe Bocop da el 9 de enero de 1271.",
+    "locatorEn": "MedLands: “OTTO (-10 Jan 1271, bur Grafenthal)”; “He succeeded as OTTO II Graaf van Gelre”; the Kronik van Arent toe Bocop gives 9 January 1271."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Deutsche Biographie · Otto II., Graf von Geldern (ADB 24, 1887)",
+     "url": "https://www.deutsche-biographie.de/sfz74132.html",
+     "locator": "ADB: «Im J. 1229 folgte er seinem Vater in noch jungen Jahren»; «gestorben, Anfang 1271, nach fast zweiundvierzigjähriger Herrschaft».",
+     "locatorEn": "ADB: “In 1229 he succeeded his father at a still young age”; “died at the beginning of 1271, after nearly forty-two years of rule”."
+    },
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+     "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+     "locator": "MedLands: «OTTO (-10 Jan 1271, bur Grafenthal)»; «He succeeded as OTTO II Graaf van Gelre»; la Kronik van Arent toe Bocop da el 9 de enero de 1271.",
+     "locatorEn": "MedLands: “OTTO (-10 Jan 1271, bur Grafenthal)”; “He succeeded as OTTO II Graaf van Gelre”; the Kronik van Arent toe Bocop gives 9 January 1271."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Deutsche Biographie · Otto II., Graf von Geldern (ADB 24, 1887)",
+     "url": "https://www.deutsche-biographie.de/sfz74132.html",
+     "locator": "ADB: «Im J. 1229 folgte er seinem Vater in noch jungen Jahren»; «gestorben, Anfang 1271, nach fast zweiundvierzigjähriger Herrschaft».",
+     "locatorEn": "ADB: “In 1229 he succeeded his father at a still young age”; “died at the beginning of 1271, after nearly forty-two years of rule”."
+    },
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+     "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+     "locator": "MedLands: «OTTO (-10 Jan 1271, bur Grafenthal)»; «He succeeded as OTTO II Graaf van Gelre»; la Kronik van Arent toe Bocop da el 9 de enero de 1271.",
+     "locatorEn": "MedLands: “OTTO (-10 Jan 1271, bur Grafenthal)”; “He succeeded as OTTO II Graaf van Gelre”; the Kronik van Arent toe Bocop gives 9 January 1271."
+    }
+   ]
+  }
+ },
+ "person:OTTO2GUELD:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: la Kronik van Arent toe Bocop nombra a «Otto…Henderick» hijos de «Gherrit…grave van Gelre» y su esposa, «adding that Otto succeeded his father».",
+    "locatorEn": "MedLands: the Kronik van Arent toe Bocop names “Otto…Henderick” as the sons of “Gherrit…grave van Gelre” and his wife, “adding that Otto succeeded his father”."
+   }
+  ]
+ },
+ "person:OTTO2GUELD:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: la Genealogia Ducum Brabantiæ hace a la hija de «Henricus dux» madre de «Ottonem comitem de Gelre et Henricum episcopum Leodiensem».",
+    "locatorEn": "MedLands: the Genealogia Ducum Brabantiæ makes the daughter of “Henricus dux” the mother of “Ottonem comitem de Gelre et Henricum episcopum Leodiensem”."
+   }
+  ]
+ },
+ "person:OTTO2GUELD:spouse:PHILIPPADAMMGUELD": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «m secondly ([1252/54]) as her third husband, PHILIPPA de Dammartin».",
+    "locatorEn": "MedLands: “m secondly ([1252/54]) as her third husband, PHILIPPA de Dammartin”."
+   }
+  ]
+ },
+ "person:OTTO2GUELD:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «OTTO (-10 Jan 1271, bur Grafenthal)»; la Kronik van Arent toe Bocop da el 9 de enero de 1271.",
+    "locatorEn": "MedLands: “OTTO (-10 Jan 1271, bur Grafenthal)”; the Kronik van Arent toe Bocop gives 9 January 1271."
+   },
+   {
+    "title": "Deutsche Biographie · Otto II., Graf von Geldern (ADB 24, 1887)",
+    "url": "https://www.deutsche-biographie.de/sfz74132.html",
+    "locator": "ADB: «gestorben, Anfang 1271».",
+    "locatorEn": "ADB: “died at the beginning of 1271”."
+   }
+  ]
+ },
+ "person:PHILIPPADAMMGUELD:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «(-[14 Apr 1277/1281])»; en agosto de 1277 funda una capilla como «Phelippe contesse de Guelle»: murió en 1277 o poco después, antes de 1281.",
+    "locatorEn": "MedLands: “(-[14 Apr 1277/1281])”; in August 1277 she founds a chapel as “Phelippe contesse de Guelle”: she died in 1277 or shortly after, before 1281."
+   }
+  ]
+ },
+ "person:PHILIPPADAMMGUELD:spouse:OTTO2GUELD": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «m secondly ([1252/54]) as her third husband, PHILIPPA de Dammartin, widow firstly of RAOUL de Lusignan Comte d’Eu and secondly of RAOUL Seigneur de Coucy, daughter of SIMON de Dammartin Comte d’Aumâle & his wife Marie Ctss de Ponthieu (-[14 Apr 1277/1281])».",
+    "locatorEn": "MedLands: “m secondly ([1252/54]) as her third husband, PHILIPPA de Dammartin, widow firstly of RAOUL de Lusignan Comte d’Eu and secondly of RAOUL Seigneur de Coucy, daughter of SIMON de Dammartin Comte d’Aumâle & his wife Marie Ctss de Ponthieu (-[14 Apr 1277/1281])”."
+   }
+  ]
+ },
+ "person:REIN1GUELD:government:Güeldres:1271:1326:Conde": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie · Reinald I., Graf von Geldern (ADB 27, 1888)",
+    "url": "https://www.deutsche-biographie.de/sfz23126.html",
+    "locator": "ADB: «kam 1272 erst 17 Jahre alt zur Regierung»; «vom 4. November 1316 an wird [...] Reinaldus senior filius comitis Geldriensis als Regent genannt»; «im Schloß von Montfoort einschließen ließ, wo derselbe am 9. October 1326 starb».",
+    "locatorEn": "ADB: “came to rule in 1272 at only 17”; “from 4 November 1316 [...] Reinaldus senior filius comitis Geldriensis is named as regent”; “had him confined in the castle of Montfoort, where he died on 9 October 1326”."
+   },
+   {
+    "title": "Deutsche Biographie · Otto II., Graf von Geldern (ADB 24, 1887)",
+    "url": "https://www.deutsche-biographie.de/sfz74132.html",
+    "locator": "ADB de Otón II: su padre murió «Anfang 1271».",
+    "locatorEn": "ADB of Otto II: his father died “at the beginning of 1271”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Deutsche Biographie · Reinald I., Graf von Geldern (ADB 27, 1888)",
+     "url": "https://www.deutsche-biographie.de/sfz23126.html",
+     "locator": "ADB: «kam 1272 erst 17 Jahre alt zur Regierung»; «vom 4. November 1316 an wird [...] Reinaldus senior filius comitis Geldriensis als Regent genannt»; «im Schloß von Montfoort einschließen ließ, wo derselbe am 9. October 1326 starb».",
+     "locatorEn": "ADB: “came to rule in 1272 at only 17”; “from 4 November 1316 [...] Reinaldus senior filius comitis Geldriensis is named as regent”; “had him confined in the castle of Montfoort, where he died on 9 October 1326”."
+    },
+    {
+     "title": "Deutsche Biographie · Otto II., Graf von Geldern (ADB 24, 1887)",
+     "url": "https://www.deutsche-biographie.de/sfz74132.html",
+     "locator": "ADB de Otón II: su padre murió «Anfang 1271».",
+     "locatorEn": "ADB of Otto II: his father died “at the beginning of 1271”."
+    }
+   ]
+  }
+ },
+ "person:REIN1GUELD:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «REINALD van Gelre, son of OTTO II Graaf van Gelre & his second wife Philippa de Dammartin ([1255]-Montfort 9 Oct 1326, bur Grafenthal)».",
+    "locatorEn": "MedLands: “REINALD van Gelre, son of OTTO II Graaf van Gelre & his second wife Philippa de Dammartin ([1255]-Montfort 9 Oct 1326, bur Grafenthal)”."
+   },
+   {
+    "title": "Deutsche Biographie · Reinald I., Graf von Geldern (ADB 27, 1888)",
+    "url": "https://www.deutsche-biographie.de/sfz23126.html",
+    "locator": "ADB: «Sohn Otto’s „mit dem Pferdefuß“».",
+    "locatorEn": "ADB: “son of Otto ‘with the club foot’”."
+   }
+  ]
+ },
+ "person:REIN1GUELD:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: la Kronik van Arent toe Bocop nombra a «Rennolt» hijo de «Otto…grave van Gelre» y de su segunda esposa «Philippa, de grave van Syntpols dochter».",
+    "locatorEn": "MedLands: the Kronik van Arent toe Bocop names “Rennolt” as the son of “Otto…grave van Gelre” and his second wife “Philippa, de grave van Syntpols dochter”."
+   }
+  ]
+ },
+ "person:REIN1GUELD:spouse:MARGFLANGUELD": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «m secondly (Namur 3 Jul 1286) as her second husband, MARGUERITE de Flandre»; contrato del 21 de abril de 1286.",
+    "locatorEn": "MedLands: “m secondly (Namur 3 Jul 1286) as her second husband, MARGUERITE de Flandre”; contract dated 21 April 1286."
+   }
+  ]
+ },
+ "person:REIN1GUELD:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie · Reinald I., Graf von Geldern (ADB 27, 1888)",
+    "url": "https://www.deutsche-biographie.de/sfz23126.html",
+    "locator": "ADB: «kam 1272 erst 17 Jahre alt zur Regierung»; MedLands: «([1255]-Montfort 9 Oct 1326)».",
+    "locatorEn": "ADB: “came to rule in 1272 at only 17”; MedLands: “([1255]-Montfort 9 Oct 1326)”."
+   }
+  ]
+ },
+ "person:REIN1GUELD:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie · Reinald I., Graf von Geldern (ADB 27, 1888)",
+    "url": "https://www.deutsche-biographie.de/sfz23126.html",
+    "locator": "ADB: «wo derselbe am 9. October 1326 starb».",
+    "locatorEn": "ADB: “where he died on 9 October 1326”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «(-Montfort 9 Oct 1326, bur Grafenthal)».",
+    "locatorEn": "MedLands: “(-Montfort 9 Oct 1326, bur Grafenthal)”."
+   }
+  ]
+ },
+ "person:MARGFLANGUELD:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «MARGUERITE de Flandre, widow of ALEXANDER Prince of Scotland, daughter of GUY de Dampierre Count of Flanders & his second wife Isabelle de Luxembourg»; contrato de 1286 con «Guyon conte de Flandre [...] et noble damoisel Margherite fille dou conte».",
+    "locatorEn": "MedLands: “MARGUERITE de Flandre, widow of ALEXANDER Prince of Scotland, daughter of GUY de Dampierre Count of Flanders & his second wife Isabelle de Luxembourg”; contract of 1286 with “Guyon conte de Flandre [...] et noble damoisel Margherite fille dou conte”."
+   }
+  ]
+ },
+ "person:MARGFLANGUELD:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: contrato de 1286 con «Guyon conte de Flandre [...] et…dame Ysabel se feme…et noble damoisel Margherite fille dou conte et delle contesse».",
+    "locatorEn": "MedLands: contract of 1286 with “Guyon conte de Flandre [...] et…dame Ysabel se feme…et noble damoisel Margherite fille dou conte et delle contesse”."
+   }
+  ]
+ },
+ "person:MARGFLANGUELD:spouse:REIN1GUELD": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «m secondly (Namur 3 Jul 1286) as her second husband, MARGUERITE de Flandre»; el papa Juan XXII se dirige en 1327 a «Margarete relicte quondam Raynaldi comitis Gelrensis».",
+    "locatorEn": "MedLands: “m secondly (Namur 3 Jul 1286) as her second husband, MARGUERITE de Flandre”; Pope John XXII writes in 1327 to “Margarete relicte quondam Raynaldi comitis Gelrensis”."
+   }
+  ]
+ },
+ "person:ISABELLUXFLA:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Luxembourg",
+    "url": "https://fmg.ac/Projects/MedLands/LUXEMBOURG.htm",
+    "locator": "MedLands: Isabel es la cuarta de los seis hijos de «Comte Henri V & his wife» Margarita de Bar; el Chronicon de Iohannes de Thilrode la llama «Elysabeth filia Henrici comitis de Lucemborch».",
+    "locatorEn": "MedLands: Isabella is the fourth of the six children of “Comte Henri V & his wife” Margaret of Bar; Iohannes de Thilrode’s Chronicon calls her “Elysabeth filia Henrici comitis de Lucemborch”."
+   }
+  ]
+ },
+ "person:ISABELLUXFLA:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Luxembourg",
+    "url": "https://fmg.ac/Projects/MedLands/LUXEMBOURG.htm",
+    "locator": "MedLands: «Comte Henri V & his wife had six children», entre ellos «ISABELLE de Luxembourg (-25 Sep 1298)».",
+    "locatorEn": "MedLands: “Comte Henri V & his wife had six children”, among them “ISABELLE de Luxembourg (-25 Sep 1298)”."
+   }
+  ]
+ },
+ "person:ISABELLUXFLA:spouse:GUIDOFLA": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Luxembourg",
+    "url": "https://fmg.ac/Projects/MedLands/LUXEMBOURG.htm",
+    "locator": "MedLands: «m (May 1264) as his second wife, GUY joint Count of Flanders»; el Chronicon de Thilrode dice que Guido obtuvo por ella el condado de Namur.",
+    "locatorEn": "MedLands: “m (May 1264) as his second wife, GUY joint Count of Flanders”; Thilrode’s Chronicon says that Guy obtained the county of Namur through her."
+   }
+  ]
+ },
+ "person:ISABELLUXFLA:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Luxembourg",
+    "url": "https://fmg.ac/Projects/MedLands/LUXEMBOURG.htm",
+    "locator": "MedLands: «ISABELLE de Luxembourg (-25 Sep 1298)».",
+    "locatorEn": "MedLands: “ISABELLE de Luxembourg (-25 Sep 1298)”."
+   }
+  ]
+ },
+ "person:REIN2GUELD:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «REINALD van Gelre, son of REINALD I Graaf van Gelre & his second wife Marguerite de Flandre ([1295]-Arnhem 12 Oct 1343, bur Arnhem)».",
+    "locatorEn": "MedLands: “REINALD van Gelre, son of REINALD I Graaf van Gelre & his second wife Marguerite de Flandre ([1295]-Arnhem 12 Oct 1343, bur Arnhem)”."
+   },
+   {
+    "title": "Deutsche Biographie · Reinald I., Graf von Geldern (ADB 27, 1888)",
+    "url": "https://www.deutsche-biographie.de/sfz23126.html",
+    "locator": "ADB de Reinaldo I: desde 1316 gobierna como regente «Reinaldus senior filius comitis Geldriensis».",
+    "locatorEn": "ADB of Reinald I: from 1316 “Reinaldus senior filius comitis Geldriensis” rules as regent."
+   }
+  ]
+ },
+ "person:REIN2GUELD:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: carta de 1319 de «Reynaldus domini comitis Gelrensis filius» con el consentimiento de «dominæ Margaretæ nostræ matris».",
+    "locatorEn": "MedLands: charter of 1319 by “Reynaldus domini comitis Gelrensis filius” with the consent of “dominæ Margaretæ nostræ matris”."
+   }
+  ]
+ },
+ "person:ADELHEIDGELRE:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «ADELHEID van Gelre, daughter of OTTO I Graf van Gelre»; los Annales Egmundani la llaman «filiam comitis Ottonis».",
+    "locatorEn": "MedLands: “ADELHEID van Gelre, daughter of OTTO I Graf van Gelre”; the Annales Egmundani call her “filiam comitis Ottonis”."
+   }
+  ]
+ },
+ "person:ADELHEIDGELRE:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: Adelaida figura entre los «eight children» de «Otto I & his wife» Riquilda de Baviera.",
+    "locatorEn": "MedLands: Adelaide is listed among the “eight children” of “Otto I & his wife” Richardis of Bavaria."
+   }
+  ]
+ },
+ "person:OTTO1GELREUTR:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: carta de 1207 de su hermano Gerardo con el consentimiento de «matris mee Richardis et fratrum meorum Ottonis, Xanctensis prepositi»; carta de 1203 de su padre con los «heredum meorum...Gerardi, Ottonis sive Lodevici».",
+    "locatorEn": "MedLands: charter of 1207 by his brother Gerard with the consent of “matris mee Richardis et fratrum meorum Ottonis, Xanctensis prepositi”; charter of 1203 by his father naming “heredum meorum...Gerardi, Ottonis sive Lodevici”."
+   }
+  ]
+ },
+ "person:OTTO1GELREUTR:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland: condes de Gelre",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: carta de 1207 con el consentimiento de «matris mee Richardis et fratrum meorum Ottonis, Xanctensis prepositi».",
+    "locatorEn": "MedLands: charter of 1207 with the consent of “matris mee Richardis et fratrum meorum Ottonis, Xanctensis prepositi”."
+   }
+  ]
+ },
+ "person:GUIDOFLA:spouse:ISABELLUXFLA": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Luxembourg",
+    "url": "https://fmg.ac/Projects/MedLands/LUXEMBOURG.htm",
+    "locator": "MedLands: «m (May 1264) as his second wife, GUY joint Count of Flanders».",
+    "locatorEn": "MedLands: “m (May 1264) as his second wife, GUY joint Count of Flanders”."
+   }
+  ]
+ }
+}
