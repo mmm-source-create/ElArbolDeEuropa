@@ -1,0 +1,508 @@
+{
+ "person:VLAD2BOH:government:Bohemia:1140:1158:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Entrada de Vladislav II: «He succeeded in 1140 as VLADISLAV II Duke of Bohemia».",
+    "locatorEn": "Entry for Vladislaus II: “He succeeded in 1140 as VLADISLAV II Duke of Bohemia”."
+   }
+  ]
+ },
+ "person:VLAD2BOH:government:Bohemia:1158:1172:Rey": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Entrada de Vladislav II: «He was crowned King of Bohemia at Regensburg 18 Jan 1158»; entrada de Federico: «He succeeded in 1172 as FRIEDRICH Duke of Bohemia».",
+    "locatorEn": "Entry for Vladislaus II: “He was crowned King of Bohemia at Regensburg 18 Jan 1158”; entry for Frederick: “He succeeded in 1172 as FRIEDRICH Duke of Bohemia”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+     "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+     "locator": "Entrada de Vladislav II: «He was crowned King of Bohemia at Regensburg 18 Jan 1158»; entrada de Federico: «He succeeded in 1172 as FRIEDRICH Duke of Bohemia».",
+     "locatorEn": "Entry for Vladislaus II: “He was crowned King of Bohemia at Regensburg 18 Jan 1158”; entry for Frederick: “He succeeded in 1172 as FRIEDRICH Duke of Bohemia”."
+    }
+   ]
+  }
+ },
+ "person:VLAD2BOH:spouse:JUTTATURBOH": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Entrada de Vladislav II: «m secondly (1153) JUTTA von Thüringen, daughter of LUDWIG I Landgraf of Thuringia».",
+    "locatorEn": "Entry for Vladislaus II: “m secondly (1153) JUTTA von Thüringen, daughter of LUDWIG I Landgraf of Thuringia”."
+   }
+  ]
+ },
+ "person:VLAD2BOH:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Entrada de Vladislav II: «(-18 Jan 1174, bur Strahow)»; necrologios de Windberg y Pernegg: «XV Kal Feb».",
+    "locatorEn": "Entry for Vladislaus II: “(-18 Jan 1174, bur Strahow)”; necrologies of Windberg and Pernegg: “XV Kal Feb”."
+   }
+  ]
+ },
+ "person:JUTTATURBOH:spouse:VLAD2BOH": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Entrada de Vladislav II: «m secondly (1153) JUTTA von Thüringen, daughter of LUDWIG I Landgraf of Thuringia & his wife Hedwig von Gudensberg (-9 Sep after 1174)».",
+    "locatorEn": "Entry for Vladislaus II: “m secondly (1153) JUTTA von Thüringen, daughter of LUDWIG I Landgraf of Thuringia & his wife Hedwig von Gudensberg (-9 Sep after 1174)”."
+   }
+  ]
+ },
+ "person:FEDERICOBOH:government:Bohemia:1172:1173:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Entrada de Federico: «Duke of Olmütz 1169. He succeeded in 1172 as FRIEDRICH Duke of Bohemia, was deposed in 1173, and restored briefly in 1178. Duke of Moravia 1180».",
+    "locatorEn": "Entry for Frederick: “Duke of Olmütz 1169. He succeeded in 1172 as FRIEDRICH Duke of Bohemia, was deposed in 1173, and restored briefly in 1178. Duke of Moravia 1180”."
+   }
+  ]
+ },
+ "person:FEDERICOBOH:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Hijos de Vladislav II y Gertrudis: «FRIEDRICH (-25 Mar 1189)»; la Genealogia Ottonis II Ducis Bavariæ nombra a «Fridericus dux Boemie, frater Otakari Regis Boemie».",
+    "locatorEn": "Children of Vladislaus II and Gertrude: “FRIEDRICH (-25 Mar 1189)”; the Genealogia Ottonis II Ducis Bavariæ names “Fridericus dux Boemie, frater Otakari Regis Boemie”."
+   }
+  ]
+ },
+ "person:FEDERICOBOH:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Entrada de Federico: «(-25 Mar 1189)»; necrologios de Windberg y Oberaltaich: «VIII Kal Apr».",
+    "locatorEn": "Entry for Frederick: “(-25 Mar 1189)”; necrologies of Windberg and Oberaltaich: “VIII Kal Apr”."
+   }
+  ]
+ },
+ "person:OTTORICOMEISSEN:government:Meißen:1156:1190:Margrave": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Meissen",
+    "url": "https://fmg.ac/Projects/MedLands/MEISSEN.htm",
+    "locator": "Entrada de Otón: «He succeeded in 1156 as OTTO \"der Reiche\" Markgraf von Meissen»; «([1125]-18 Feb 1190, bur Meissen Cathedral, Kloster Altzelle)».",
+    "locatorEn": "Entry for Otto: “He succeeded in 1156 as OTTO \"der Reiche\" Markgraf von Meissen”; “([1125]-18 Feb 1190, bur Meissen Cathedral, Kloster Altzelle)”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Meissen",
+     "url": "https://fmg.ac/Projects/MedLands/MEISSEN.htm",
+     "locator": "Entrada de Otón: «He succeeded in 1156 as OTTO \"der Reiche\" Markgraf von Meissen»; «([1125]-18 Feb 1190, bur Meissen Cathedral, Kloster Altzelle)».",
+     "locatorEn": "Entry for Otto: “He succeeded in 1156 as OTTO \"der Reiche\" Markgraf von Meissen”; “([1125]-18 Feb 1190, bur Meissen Cathedral, Kloster Altzelle)”."
+    }
+   ]
+  }
+ },
+ "person:OTTORICOMEISSEN:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Meissen",
+    "url": "https://fmg.ac/Projects/MedLands/MEISSEN.htm",
+    "locator": "Entrada de Otón: «([1125]-18 Feb 1190 …)»; el año de nacimiento es una estimación de la fuente.",
+    "locatorEn": "Entry for Otto: “([1125]-18 Feb 1190 …)”; the birth year is the source’s estimate."
+   }
+  ]
+ },
+ "person:OTTORICOMEISSEN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Meissen",
+    "url": "https://fmg.ac/Projects/MedLands/MEISSEN.htm",
+    "locator": "Entrada de Otón: el Chronicon Montis Serreni registra la muerte «1189 XII Kal Mar» (estilo antiguo) de «Otto Misnensis marchio»: 18 de febrero de 1190.",
+    "locatorEn": "Entry for Otto: the Chronicon Montis Serreni records the death “1189 XII Kal Mar” (old style) of “Otto Misnensis marchio”: 18 February 1190."
+   }
+  ]
+ },
+ "person:ADELAMEISSEN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Meissen",
+    "url": "https://fmg.ac/Projects/MedLands/MEISSEN.htm",
+    "locator": "Entrada de Otón «el Rico»: la Genealogica Wettinensis nombra «filios Albertum et Tidericum et filias Adela et Sophiam» como hijos de «Otho Misnensis marchio».",
+    "locatorEn": "Entry for Otto “the Rich”: the Genealogica Wettinensis names “filios Albertum et Tidericum et filias Adela et Sophiam” as the children of “Otho Misnensis marchio”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Entrada de Otakar I: «m firstly (1187, divorced [1198/99]) ADELHEID von Meissen, daughter of OTTO \"der Reicher\" Markgraf von Meissen»; la Genealogica Wettinensis nombra a su marido «Odacarus qui postea fuit dux Bohemie».",
+    "locatorEn": "Entry for Otakar I: “m firstly (1187, divorced [1198/99]) ADELHEID von Meissen, daughter of OTTO \"der Reicher\" Markgraf von Meissen”; the Genealogica Wettinensis names her husband “Odacarus qui postea fuit dux Bohemie”."
+   }
+  ]
+ },
+ "person:ADELAMEISSEN:spouse:OTAK1": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Entrada de Otakar I: «m firstly (1187, divorced [1198/99]) ADELHEID von Meissen, daughter of OTTO \"der Reicher\" Markgraf von Meissen»; la Genealogica Wettinensis nombra a su marido «Odacarus qui postea fuit dux Bohemie».",
+    "locatorEn": "Entry for Otakar I: “m firstly (1187, divorced [1198/99]) ADELHEID von Meissen, daughter of OTTO \"der Reicher\" Markgraf von Meissen”; the Genealogica Wettinensis names her husband “Odacarus qui postea fuit dux Bohemie”."
+   }
+  ]
+ },
+ "person:ADELAMEISSEN:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Entrada de Otakar I, sobre su primera mujer: «(-Meissen 1 Feb 1211)».",
+    "locatorEn": "Entry for Otakar I, on his first wife: “(-Meissen 1 Feb 1211)”."
+   }
+  ]
+ },
+ "person:INESPRAGA:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Hija 13 de Otakar I: «ANEZKA [Agnes] (1211-Prague St Franciscus 2 Mar 1282)»; los continuadores de Cosmas registran que «Agnes filia regis Prziemysl» se hizo monja franciscana en 1233.",
+    "locatorEn": "Child 13 of Otakar I: “ANEZKA [Agnes] (1211-Prague St Franciscus 2 Mar 1282)”; the continuators of Cosmas record that “Agnes filia regis Prziemysl” became a Franciscan nun in 1233."
+   }
+  ]
+ },
+ "person:INESPRAGA:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "La Cronica Principum Regni Boemiæ la llama «Agnes filia Przyemisl dicti Ottagari Regis Boemiæ et filia Constantiæ sororis Andreæ Regis Ungariæ».",
+    "locatorEn": "The Cronica Principum Regni Boemiæ calls her “Agnes filia Przyemisl dicti Ottagari Regis Boemiæ et filia Constantiæ sororis Andreæ Regis Ungariæ”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Entrada de Otakar I: «King Přemysl Otakar I & his second wife had nine children», entre ellos Wenceslao, Vladislav (margrave de Moravia 1224–1228), Přemysl (margrave 1228–1239) e Inés.",
+    "locatorEn": "Entry for Otakar I: “King Přemysl Otakar I & his second wife had nine children”, among them Wenceslas, Vladislav (Margrave of Moravia 1224–1228), Přemysl (Margrave 1228–1239) and Agnes."
+   }
+  ]
+ },
+ "person:INESPRAGA:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Entrada de Inés: «(1211-Prague St Franciscus 2 Mar 1282)».",
+    "locatorEn": "Entry for Agnes: “(1211-Prague St Franciscus 2 Mar 1282)”."
+   }
+  ]
+ },
+ "person:INESPRAGA:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Entrada de Inés: muerte el «VI Non Mar» de 1281 (estilo antiguo) según la Cronica Principum Regni Boemiæ: 2 de marzo de 1282; canonizada el 12 de noviembre de 1989.",
+    "locatorEn": "Entry for Agnes: death on “VI Non Mar” 1281 (old style) according to the Cronica Principum Regni Boemiæ: 2 March 1282; canonised on 12 November 1989."
+   }
+  ]
+ },
+ "person:NICOLAS1OPAVA:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Opava)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "Capítulo «Dukes of Troppau»: «NIKOLAUS, illegitimate son of OTAKAR PŘEMYSL King of Bohemia & his mistress --- ([1255]-25 Jul 1318)»; «He was installed in 1281 as NIKOLAUS I Duke of Troppau».",
+    "locatorEn": "Chapter “Dukes of Troppau”: “NIKOLAUS, illegitimate son of OTAKAR PŘEMYSL King of Bohemia & his mistress --- ([1255]-25 Jul 1318)”; “He was installed in 1281 as NIKOLAUS I Duke of Troppau”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Opava)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "La Chronica Pragensis nombra «filium Nicolaum» entre los hijos del rey Přemysl y su amante, y añade que fue investido «Dux Oppaviæ»; «He was legitimated 6 Oct 1260, but excluded from succession to the throne of Bohemia 20 Oct 1260».",
+    "locatorEn": "The Chronica Pragensis names “filium Nicolaum” among the children of King Přemysl and his mistress, adding that he was invested as “Dux Oppaviæ”; “He was legitimated 6 Oct 1260, but excluded from succession to the throne of Bohemia 20 Oct 1260”."
+   }
+  ]
+ },
+ "person:NICOLAS1OPAVA:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Opava)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "Capítulo «Dukes of Troppau»: «NIKOLAUS, illegitimate son of OTAKAR PŘEMYSL King of Bohemia & his mistress --- ([1255]-25 Jul 1318)»; «He was installed in 1281 as NIKOLAUS I Duke of Troppau».",
+    "locatorEn": "Chapter “Dukes of Troppau”: “NIKOLAUS, illegitimate son of OTAKAR PŘEMYSL King of Bohemia & his mistress --- ([1255]-25 Jul 1318)”; “He was installed in 1281 as NIKOLAUS I Duke of Troppau”."
+   }
+  ]
+ },
+ "person:NICOLAS1OPAVA:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Opava)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "Capítulo «Dukes of Troppau»: «NIKOLAUS, illegitimate son of OTAKAR PŘEMYSL King of Bohemia & his mistress --- ([1255]-25 Jul 1318)»; «He was installed in 1281 as NIKOLAUS I Duke of Troppau».",
+    "locatorEn": "Chapter “Dukes of Troppau”: “NIKOLAUS, illegitimate son of OTAKAR PŘEMYSL King of Bohemia & his mistress --- ([1255]-25 Jul 1318)”; “He was installed in 1281 as NIKOLAUS I Duke of Troppau”."
+   }
+  ]
+ },
+ "person:NICOLAS2OPAVA:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Opava)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "«NIKOLAUS von Troppau, son of NIKOLAUS I Duke of Troppau [Přemyslid] & his wife Adelheid von Habsburg ([1288]-8 Dec 1365)»; «He succeeded his father in 1318 as NIKOLAUS II Duke of Troppau».",
+    "locatorEn": "“NIKOLAUS von Troppau, son of NIKOLAUS I Duke of Troppau [Přemyslid] & his wife Adelheid von Habsburg ([1288]-8 Dec 1365)”; “He succeeded his father in 1318 as NIKOLAUS II Duke of Troppau”."
+   }
+  ]
+ },
+ "person:NICOLAS2OPAVA:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Opava)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "«NIKOLAUS von Troppau, son of NIKOLAUS I Duke of Troppau [Přemyslid] & his wife Adelheid von Habsburg ([1288]-8 Dec 1365)»; «He succeeded his father in 1318 as NIKOLAUS II Duke of Troppau».",
+    "locatorEn": "“NIKOLAUS von Troppau, son of NIKOLAUS I Duke of Troppau [Přemyslid] & his wife Adelheid von Habsburg ([1288]-8 Dec 1365)”; “He succeeded his father in 1318 as NIKOLAUS II Duke of Troppau”."
+   }
+  ]
+ },
+ "person:NICOLAS2OPAVA:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Opava)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "«NIKOLAUS von Troppau, son of NIKOLAUS I Duke of Troppau [Přemyslid] & his wife Adelheid von Habsburg ([1288]-8 Dec 1365)»; «He succeeded his father in 1318 as NIKOLAUS II Duke of Troppau».",
+    "locatorEn": "“NIKOLAUS von Troppau, son of NIKOLAUS I Duke of Troppau [Přemyslid] & his wife Adelheid von Habsburg ([1288]-8 Dec 1365)”; “He succeeded his father in 1318 as NIKOLAUS II Duke of Troppau”."
+   }
+  ]
+ },
+ "person:OTAK1:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Entrada de Otakar I: «PŘEMYSL OTAKAR of Bohemia, son of WLADISLAW II King of Bohemia & his second wife Jutta of Thuringia (before 1170-15 Dec 1230)».",
+    "locatorEn": "Entry for Otakar I: “PŘEMYSL OTAKAR of Bohemia, son of WLADISLAW II King of Bohemia & his second wife Jutta of Thuringia (before 1170-15 Dec 1230)”."
+   }
+  ]
+ },
+ "person:OTAK1:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Entrada de Jutta de Turingia: la Historia Brevis Principum Thuringiæ dice que casó con el rey de Bohemia y nombra a sus hijos «regem Odakarum et comitem Heinricum».",
+    "locatorEn": "Entry for Jutta of Thuringia: the Historia Brevis Principum Thuringiæ says she married the king of Bohemia and names her sons “regem Odakarum et comitem Heinricum”."
+   }
+  ]
+ },
+ "person:OTAK1:spouse:ADELAMEISSEN": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Entrada de Otakar I: «m firstly (1187, divorced [1198/99]) ADELHEID von Meissen, daughter of OTTO \"der Reicher\" Markgraf von Meissen»; la Genealogica Wettinensis nombra a su marido «Odacarus qui postea fuit dux Bohemie».",
+    "locatorEn": "Entry for Otakar I: “m firstly (1187, divorced [1198/99]) ADELHEID von Meissen, daughter of OTTO \"der Reicher\" Markgraf von Meissen”; the Genealogica Wettinensis names her husband “Odacarus qui postea fuit dux Bohemie”."
+   }
+  ]
+ },
+ "person:VLADHENMOR:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Hijos de Vladislav II y Jutta: «VLADISLAV HEINRICH (-12 Aug 1222)»; «Duke of Olmütz 1193-1194 and 1197-1222».",
+    "locatorEn": "Children of Vladislaus II and Jutta: “VLADISLAV HEINRICH (-12 Aug 1222)”; “Duke of Olmütz 1193-1194 and 1197-1222”."
+   }
+  ]
+ },
+ "person:VLADHENMOR:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Entrada de Jutta de Turingia: la Historia Brevis Principum Thuringiæ dice que casó con el rey de Bohemia y nombra a sus hijos «regem Odakarum et comitem Heinricum».",
+    "locatorEn": "Entry for Jutta of Thuringia: the Historia Brevis Principum Thuringiæ says she married the king of Bohemia and names her sons “regem Odakarum et comitem Heinricum”."
+   }
+  ]
+ },
+ "person:DAGMARBOH:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Hijos de Otakar I y su primera mujer, Adela: «MARGARETA (-Ribe 24 May 1212)»; la Genealogica Wettinensis dice que una de las hijas casó con el «regi Dacie»; «She was known as DAGMAR in Denmark».",
+    "locatorEn": "Children of Otakar I and his first wife, Adelaide: “MARGARETA (-Ribe 24 May 1212)”; the Genealogica Wettinensis says one of the daughters married the “regi Dacie”; “She was known as DAGMAR in Denmark”."
+   }
+  ]
+ },
+ "person:LUDMILABOHBAV:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Hijos de Federico: «LUDMILLA ([1170]-4 Aug 1240, bur Seligenthal)»; la Genealogia Ottonis II Ducis Bavariæ nombra a «Ludmilam» como hija de «Fridericus dux Boemie» y a su segundo marido «Ludwicus dux Bawarie».",
+    "locatorEn": "Children of Frederick: “LUDMILLA ([1170]-4 Aug 1240, bur Seligenthal)”; the Genealogia Ottonis II Ducis Bavariæ names “Ludmilam” as daughter of “Fridericus dux Boemie” and her second husband “Ludwicus dux Bawarie”."
+   }
+  ]
+ },
+ "person:VLAD2MOR:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Entrada de Otakar I: «King Přemysl Otakar I & his second wife had nine children», entre ellos Wenceslao, Vladislav (margrave de Moravia 1224–1228), Přemysl (margrave 1228–1239) e Inés.",
+    "locatorEn": "Entry for Otakar I: “King Přemysl Otakar I & his second wife had nine children”, among them Wenceslas, Vladislav (Margrave of Moravia 1224–1228), Přemysl (Margrave 1228–1239) and Agnes."
+   }
+  ]
+ },
+ "person:PREMYSLMOR:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Entrada de Otakar I: «King Přemysl Otakar I & his second wife had nine children», entre ellos Wenceslao, Vladislav (margrave de Moravia 1224–1228), Přemysl (margrave 1228–1239) e Inés.",
+    "locatorEn": "Entry for Otakar I: “King Přemysl Otakar I & his second wife had nine children”, among them Wenceslas, Vladislav (Margrave of Moravia 1224–1228), Přemysl (Margrave 1228–1239) and Agnes."
+   }
+  ]
+ },
+ "person:VLAD3MOR:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "Entrada de Wenceslao I y Cunegunda de Suabia: «King Wenzel I & his wife had five children: 1. VLADISLAV (-3 Jan 1247)»; la Chronica Pragensis añade que Vladislav tuvo «Morauiæ Marchionatum».",
+    "locatorEn": "Entry for Wenceslas I and Kunigunde of Swabia: “King Wenzel I & his wife had five children: 1. VLADISLAV (-3 Jan 1247)”; the Chronica Pragensis adds that Vladislav held “Morauiæ Marchionatum”."
+   }
+  ]
+ },
+ "person:DIETRICHMEISSEN:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Meissen",
+    "url": "https://fmg.ac/Projects/MedLands/MEISSEN.htm",
+    "locator": "Entrada de Otón «el Rico»: la Genealogica Wettinensis nombra «filios Albertum et Tidericum et filias Adela et Sophiam» como hijos de «Otho Misnensis marchio».",
+    "locatorEn": "Entry for Otto “the Rich”: the Genealogica Wettinensis names “filios Albertum et Tidericum et filias Adela et Sophiam” as the children of “Otho Misnensis marchio”."
+   }
+  ]
+ },
+ "person:MARGOPAVA:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Opava)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "Hijos de Nicolás II y Ana de Ratibor: «MARGARETA ([1330]-[1363])»; la crónica de Beneš de Weitmil registra en 1350 la boda de Juan, hermano del rey Carlos, con «Margaretham, filiam Nicolai Ducis Oppauiæ».",
+    "locatorEn": "Children of Nicholas II and Anna of Ratibor: “MARGARETA ([1330]-[1363])”; the chronicle of Beneš of Weitmil records in 1350 the marriage of John, brother of King Charles, to “Margaretham, filiam Nicolai Ducis Oppauiæ”."
+   }
+  ]
+ }
+}
