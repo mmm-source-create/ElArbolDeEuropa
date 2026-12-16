@@ -70,7 +70,7 @@ function PersonChip({id, locale, t}) {
  if (!p) return null;
  const [born, died] = p.years;
  return <a className="mp-person" href={t.personPath(p[locale].slug)} data-person-id={id}>
-  <span>{p[locale].name}</span>{born && died ? <small>{born}–{died}</small> : null}
+  <span title={p[locale].name}>{p[locale].name}</span>{born && died ? <small>{born}–{died}</small> : null}
  </a>;
 }
 
@@ -98,7 +98,7 @@ export function ChapterSelector({selected, choose, lang}) {
     return <div key={era.from} className="mp-chapter-group" role="group" aria-label={era[lang]}>
      <h3 aria-hidden="true">{era[lang]} <small>{era.from}–{era.to}</small></h3>
      {chapters.map(c => <div key={c.i} id={`mp-chapter-${c.i}`} role="option" aria-selected={c.i === selected} aria-posinset={c.i + 1} aria-setsize={MP_CHAPTERS.length} className={`mp-chapter${c.i === selected ? ' is-selected' : ''}`} onClick={() => {choose(c.i); selector.current?.focus({preventScroll: true});}}>
-      <time dateTime={c.date}>{formatChapterDate(c.date, lang)}</time><span>{c[lang]}</span>
+      <time dateTime={c.date}>{formatChapterDate(c.date, lang)}</time><span title={c[lang]}>{c[lang]}</span>
      </div>)}
     </div>;
    })}
@@ -111,9 +111,10 @@ export function ChapterDetail({chapter, lang, eventPage = null}) {
  return <aside className="mp-detail" aria-live="polite">
   <span>{t.selected}</span>
   <time dateTime={chapter.date}>{formatChapterDate(chapter.date, lang)}</time>
+  {/* 9.x · Alto fijo: el título reserva dos líneas y la lista de personas cuatro filas, para que la caja no cambie de tamaño al pasar de capítulo. */}
   <h3>{eventPage ? <a href={eventPage.path}>{chapter[lang]}</a> : chapter[lang]}</h3>
   <h4>{t.people}</h4>
-  {chapter.people.length ? <div className="mp-people">{chapter.people.map(id => <PersonChip key={id} id={id} locale={lang} t={t}/>)}</div> : <p>{t.noPeople}</p>}
+  <div className="mp-people">{chapter.people.length ? chapter.people.map(id => <PersonChip key={id} id={id} locale={lang} t={t}/>) : <p>{t.noPeople}</p>}</div>
  </aside>;
 }
 
