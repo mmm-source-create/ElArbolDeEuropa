@@ -91,8 +91,9 @@ test('Spanish house pages label each government like the English edition', () =>
   assert.equal(condicionTexto('titular'), 'Título nominal');
   assert.equal(condicionTexto('gobierno delegado'), 'Gobierno delegado');
   const page = fs.readFileSync(new URL('../src/features/public/DynastyPage.jsx', import.meta.url), 'utf8');
-  assert.match(page, /<section className="public-content-card dynasty-governments"><h2>Gobiernos registrados de los miembros<\/h2>/);
-  assert.match(page, /<th>Persona<\/th><th>Territorio y título<\/th><th>Periodo<\/th><th>Condición<\/th>/);
+  assert.match(page, /<HouseGovernments gobiernos=\{d\.gobiernos\}[^\n]*conditionOf=\{g=>condicionTexto\(g\.condicion\)\}/);
+  const lists = fs.readFileSync(new URL('../src/features/public/ProfileLists.jsx', import.meta.url), 'utf8');
+  assert.match(lists, /'Gobiernos registrados de los miembros'/);
 });
 
 test('machine translations of place names, titles and sources are gone', () => {
