@@ -30,6 +30,7 @@ public/interno/
 # Sitemaps derivados del mismo catálogo en prebuild.
 public/sitemap.xml
 public/sitemap-full.xml
+public/indexnow-manifest.json
 
 public/historias-meta/
 
