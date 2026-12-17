@@ -325,30 +325,82 @@ export const REGIONAL_EXTENT_REVIEWS = Object.freeze({
     "reviewedAt": "2026-10-07",
     "editor": "El Árbol de Europa"
   },
-  "person:CARLOS6HRE:government:Norte de Serbia habsbúrgico:1718:1738:Soberano": {
+  "person:CARLOS6HRE:government:Norte de Serbia habsbúrgico:1718:1739:Soberano": {
     "certainty": "inferred",
     "sources": [
       {
         "title": "German Historical Institute · Growth of the Habsburg Empire",
         "url": "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/the-growth-of-the-habsburg-empire",
         "locator": "Mapa: Transilvania 1699, Serbia y Craiova/Oltenia 1718–1739."
+      },
+      {
+        "title": "Allgemeine Deutsche Biographie · Wilhelm Reinhard Graf von Neipperg",
+        "url": "https://www.deutsche-biographie.de/sfz70995.html#adbcontent",
+        "locator": "ADB 52 (1906): «vereinbarte N. am 1. September 1739 die höchst traurigen Präliminarien, vermöge deren der Pforte Belgrad und Szabats […], dazu Serbien, die ganze österreichische Walachei […] zuerkannt wurde; und 17 Tage darauf schloß er […] den förmlichen Friedensvertrag»."
+      },
+      {
+        "title": "Allgemeine Deutsche Biographie · Georg Olivier Graf von Wallis",
+        "url": "https://www.deutsche-biographie.de/sfz84378.html#adbcontent",
+        "locator": "ADB 40 (1896): «In dem vom FZM. Grafen Neipperg abgeschlossenen Frieden von Belgrad, 18. September, verlor Oesterreich wieder alles durch den Frieden von Passarowitz Errungene»."
       }
     ],
-    "note": "Intervalo personal inferido de la sucesión hereditaria austríaca y del corte territorial del tratado; provincia administrativamente separada.",
-    "reviewedAt": "2026-10-07",
+    "note": "Inicio inferido de la sucesión hereditaria austríaca y del tratado de Passarowitz; fin documentado en la paz de Belgrado (18 de septiembre de 1739). Provincia administrativamente separada.",
+    "dateSources": {
+      "hastaFecha": [
+        {
+          "title": "Allgemeine Deutsche Biographie · Wilhelm Reinhard Graf von Neipperg",
+          "url": "https://www.deutsche-biographie.de/sfz70995.html#adbcontent",
+          "locator": "ADB 52 (1906): «vereinbarte N. am 1. September 1739 die höchst traurigen Präliminarien, vermöge deren der Pforte Belgrad und Szabats […], dazu Serbien, die ganze österreichische Walachei […] zuerkannt wurde; und 17 Tage darauf schloß er […] den förmlichen Friedensvertrag».",
+          "locatorEn": "ADB 52 (1906): “on 1 September 1739 N. agreed the most lamentable preliminaries, by which Belgrade and Šabac […], together with Serbia and the whole of Austrian Wallachia […], were awarded to the Porte; and 17 days later he concluded […] the formal peace treaty”."
+        },
+        {
+          "title": "Allgemeine Deutsche Biographie · Georg Olivier Graf von Wallis",
+          "url": "https://www.deutsche-biographie.de/sfz84378.html#adbcontent",
+          "locator": "ADB 40 (1896): «In dem vom FZM. Grafen Neipperg abgeschlossenen Frieden von Belgrad, 18. September, verlor Oesterreich wieder alles durch den Frieden von Passarowitz Errungene».",
+          "locatorEn": "ADB 40 (1896): “In the Peace of Belgrade, concluded by Count Neipperg on 18 September, Austria again lost everything gained by the Peace of Passarowitz”."
+        }
+      ]
+    },
+    "reviewedAt": "2026-12-16",
     "editor": "El Árbol de Europa"
   },
-  "person:CARLOS6HRE:government:Oltenia habsbúrgica:1718:1738:Soberano": {
+  "person:CARLOS6HRE:government:Oltenia habsbúrgica:1718:1739:Soberano": {
     "certainty": "inferred",
     "sources": [
       {
         "title": "German Historical Institute · Growth of the Habsburg Empire",
         "url": "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/the-growth-of-the-habsburg-empire",
         "locator": "Mapa: Transilvania 1699, Serbia y Craiova/Oltenia 1718–1739."
+      },
+      {
+        "title": "Allgemeine Deutsche Biographie · Wilhelm Reinhard Graf von Neipperg",
+        "url": "https://www.deutsche-biographie.de/sfz70995.html#adbcontent",
+        "locator": "ADB 52 (1906): «vereinbarte N. am 1. September 1739 die höchst traurigen Präliminarien, vermöge deren der Pforte Belgrad und Szabats […], dazu Serbien, die ganze österreichische Walachei […] zuerkannt wurde; und 17 Tage darauf schloß er […] den förmlichen Friedensvertrag»."
+      },
+      {
+        "title": "Allgemeine Deutsche Biographie · Georg Olivier Graf von Wallis",
+        "url": "https://www.deutsche-biographie.de/sfz84378.html#adbcontent",
+        "locator": "ADB 40 (1896): «In dem vom FZM. Grafen Neipperg abgeschlossenen Frieden von Belgrad, 18. September, verlor Oesterreich wieder alles durch den Frieden von Passarowitz Errungene»."
       }
     ],
-    "note": "Intervalo personal inferido de la sucesión hereditaria austríaca y del corte territorial del tratado; provincia administrativamente separada.",
-    "reviewedAt": "2026-10-07",
+    "note": "Inicio inferido de la sucesión hereditaria austríaca y del tratado de Passarowitz; fin documentado en la paz de Belgrado (18 de septiembre de 1739). Provincia administrativamente separada.",
+    "dateSources": {
+      "hastaFecha": [
+        {
+          "title": "Allgemeine Deutsche Biographie · Wilhelm Reinhard Graf von Neipperg",
+          "url": "https://www.deutsche-biographie.de/sfz70995.html#adbcontent",
+          "locator": "ADB 52 (1906): «vereinbarte N. am 1. September 1739 die höchst traurigen Präliminarien, vermöge deren der Pforte Belgrad und Szabats […], dazu Serbien, die ganze österreichische Walachei […] zuerkannt wurde; und 17 Tage darauf schloß er […] den förmlichen Friedensvertrag».",
+          "locatorEn": "ADB 52 (1906): “on 1 September 1739 N. agreed the most lamentable preliminaries, by which Belgrade and Šabac […], together with Serbia and the whole of Austrian Wallachia […], were awarded to the Porte; and 17 days later he concluded […] the formal peace treaty”."
+        },
+        {
+          "title": "Allgemeine Deutsche Biographie · Georg Olivier Graf von Wallis",
+          "url": "https://www.deutsche-biographie.de/sfz84378.html#adbcontent",
+          "locator": "ADB 40 (1896): «In dem vom FZM. Grafen Neipperg abgeschlossenen Frieden von Belgrad, 18. September, verlor Oesterreich wieder alles durch den Frieden von Passarowitz Errungene».",
+          "locatorEn": "ADB 40 (1896): “In the Peace of Belgrade, concluded by Count Neipperg on 18 September, Austria again lost everything gained by the Peace of Passarowitz”."
+        }
+      ]
+    },
+    "reviewedAt": "2026-12-16",
     "editor": "El Árbol de Europa"
   },
   "person:MARIATERESAHAB:government:Transilvania habsbúrgica:1740:1780:Soberano": {
