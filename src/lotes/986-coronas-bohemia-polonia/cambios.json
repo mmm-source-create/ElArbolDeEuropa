@@ -1,0 +1,661 @@
+{
+ "OTAK1": {
+  "gobiernos": [
+   {
+    "territorio": "Bohemia",
+    "desde": 1198,
+    "hasta": 1230,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Moravia",
+    "desde": 1223,
+    "hasta": 1223,
+    "titulo": "Príncipe",
+    "clase": "principado",
+    "condicion": "efectivo",
+    "nota": "Título princeps Moraviae documentado en 1223 durante la administración regia posterior a Vladislav Enrique."
+   },
+   {
+    "territorio": "Alta Lusacia",
+    "desde": 1198,
+    "hasta": 1230,
+    "titulo": "Soberano",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "La tierra de Budissin (Bautzen), la futura Alta Lusacia, la conservan en su mano los reyes de Bohemia hasta que Wenceslao I la cede como dote a Brandeburgo."
+   }
+  ],
+  "reinos": [
+   "Bohemia",
+   "Moravia",
+   "Alta Lusacia"
+  ]
+ },
+ "WEN1": {
+  "gobiernos": [
+   {
+    "territorio": "Bohemia",
+    "desde": 1230,
+    "hasta": 1253,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Bohemia",
+    "desde": 1228,
+    "hasta": 1230,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "corregente",
+    "desdeFecha": "1228-02-06",
+    "calendarioFechas": "juliano",
+    "nota": "Coronado rey asociado de Bohemia el 6 de febrero de 1228, en vida de su padre, Otakar I."
+   },
+   {
+    "territorio": "Alta Lusacia",
+    "desde": 1230,
+    "hasta": 1253,
+    "titulo": "Soberano",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Conserva en su mano la tierra de Budissin (Bautzen), la futura Alta Lusacia, hasta que la cede como dote al margrave de Brandeburgo; desde 1253 el mapa la muestra bajo los ascanios."
+   }
+  ],
+  "reinos": [
+   "Bohemia",
+   "Alta Lusacia"
+  ]
+ },
+ "WEN2": {
+  "gobiernos": [
+   {
+    "territorio": "Bohemia",
+    "desde": 1278,
+    "hasta": 1305,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Moravia",
+    "desde": 1283,
+    "hasta": 1305,
+    "titulo": "Margrave",
+    "clase": "margraviato",
+    "condicion": "efectivo",
+    "nota": "Los reyes de Bohemia gobernaron Moravia directamente entre 1283 y 1334, sin otorgarla a un margrave propio."
+   },
+   {
+    "territorio": "Polonia",
+    "desde": 1300,
+    "hasta": 1305,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Ducado de Cracovia",
+    "desde": 1291,
+    "hasta": 1300,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Obtiene en 1291 que Premislao II renuncie a Cracovia y la ciudad lo acepta como duque; Ladislao el Breve, capturado, también renuncia. Desde 1300 la gobierna como rey de Polonia."
+   },
+   {
+    "territorio": "Ducado de Sandomierz",
+    "desde": 1292,
+    "hasta": 1300,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Domina Sandomierz desde 1292, junto con Cracovia: la Pequeña Polonia queda bajo la corona bohemia hasta 1305."
+   },
+   {
+    "territorio": "Ducado de Gran Polonia",
+    "desde": 1300,
+    "hasta": 1305,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Ocupa Gran Polonia a comienzos de 1300 y la gobierna como rey de Polonia tras su coronación en Gniezno en septiembre; muere el 21 de junio de 1305.",
+    "calendarioFechas": "juliano",
+    "hastaFecha": "1305-06-21"
+   },
+   {
+    "territorio": "Pomerelia",
+    "desde": 1300,
+    "hasta": 1305,
+    "titulo": "Duque",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Ocupa Pomerelia (Gdańsk) a comienzos de 1300, al expulsar a Ladislao el Breve, y la gobierna como rey de Polonia hasta su muerte en 1305.",
+    "calendarioFechas": "juliano",
+    "hastaFecha": "1305-06-21"
+   },
+   {
+    "territorio": "Ducado de Cuyavia",
+    "desde": 1300,
+    "hasta": 1305,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Ocupa Cuyavia a comienzos de 1300 y obliga a Ladislao el Breve a exiliarse; los duques de Inowrocław la tienen como vasallos suyos hasta 1305.",
+    "calendarioFechas": "juliano",
+    "hastaFecha": "1305-06-21"
+   },
+   {
+    "territorio": "Ducados de Sieradz y Łęczyca",
+    "desde": 1300,
+    "hasta": 1305,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Con el exilio de Ladislao el Breve en 1300 también Sieradz y Łęczyca pasan al rey de Bohemia y Polonia, hasta que Ladislao vuelve en 1304–1305.",
+    "calendarioFechas": "juliano",
+    "hastaFecha": "1305-06-21"
+   }
+  ],
+  "reinos": [
+   "Bohemia",
+   "Polonia",
+   "Moravia",
+   "Ducado de Cracovia",
+   "Ducado de Sandomierz",
+   "Ducado de Gran Polonia",
+   "Pomerelia",
+   "Ducado de Cuyavia",
+   "Ducados de Sieradz y Łęczyca"
+  ]
+ },
+ "JUAN1B": {
+  "gobiernos": [
+   {
+    "territorio": "Bohemia",
+    "desde": 1310,
+    "hasta": 1346,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Moravia",
+    "desde": 1311,
+    "hasta": 1334,
+    "titulo": "Margrave",
+    "clase": "margraviato",
+    "condicion": "efectivo",
+    "nota": "Los reyes de Bohemia gobernaron Moravia directamente entre 1283 y 1334, sin otorgarla a un margrave propio."
+   },
+   {
+    "territorio": "Luxemburgo",
+    "desde": 1313,
+    "hasta": 1346,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Silesia",
+    "desde": 1335,
+    "hasta": 1346,
+    "titulo": "Soberano",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "ambito": "Soberanía superior de la Corona de Bohemia sobre los ducados silesianos; no propiedad ducal directa",
+    "nota": "Los príncipes feudatarios y el obispo de Nysa conservan gobiernos propios. La superficie representa soberanía superior; Schweidnitz-Jauer se incorpora en 1392. Gran Polonia, Lusacia y Glatz quedan fuera. No se deriva del cargo imperial."
+   },
+   {
+    "territorio": "Alta Lusacia",
+    "desde": 1319,
+    "hasta": 1346,
+    "titulo": "Soberano",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Bautzen desde 1319 y Görlitz desde 1329. Los estamentos y las Seis Ciudades conservan su autonomía. Cedida al elector de Sajonia en la paz de Praga de 1635."
+   },
+   {
+    "territorio": "Polonia",
+    "desde": 1310,
+    "hasta": 1335,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "pretensión",
+    "nota": "Hereda de los Přemysl la pretensión a la corona polaca y se titula rey de Polonia frente a Ladislao el Breve y Casimiro III; renuncia en 1335 (congreso de Trenčín y Visegrado) a cambio del reconocimiento de su soberanía sobre Silesia."
+   }
+  ],
+  "reinos": [
+   "Bohemia",
+   "Luxemburgo",
+   "Silesia",
+   "Moravia",
+   "Alta Lusacia",
+   "Polonia"
+  ]
+ },
+ "PREM2": {
+  "gobiernos": [
+   {
+    "territorio": "Polonia",
+    "desde": 1295,
+    "hasta": 1296,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Ducado de Gran Polonia",
+    "desde": 1279,
+    "hasta": 1295,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Duque de Poznań desde antes de 1277 y de toda Gran Polonia desde la muerte de su tío Boleslao el Piadoso en 1279; en 1295 se corona rey."
+   },
+   {
+    "territorio": "Ducado de Cracovia",
+    "desde": 1290,
+    "hasta": 1291,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Enrique IV Probus lo designa su sucesor en Cracovia en 1290 y se titula «duque de Polonia y Cracovia»; en 1291 renuncia a favor de Wenceslao II."
+   },
+   {
+    "territorio": "Pomerelia",
+    "desde": 1294,
+    "hasta": 1295,
+    "titulo": "Duque",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Hereda Pomerelia en 1294 a la muerte del duque Mestwin II, el último de los samboridas; en 1295 se corona rey de Polonia."
+   }
+  ],
+  "reinos": [
+   "Polonia",
+   "Ducado de Gran Polonia",
+   "Ducado de Cracovia",
+   "Pomerelia"
+  ]
+ },
+ "LADI1": {
+  "gobiernos": [
+   {
+    "territorio": "Polonia",
+    "desde": 1320,
+    "hasta": 1333,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Ducado de Cuyavia",
+    "desde": 1267,
+    "hasta": 1300,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "corregente",
+    "nota": "Hereda niño en 1267 la Cuyavia meridional, con Brześć y Dobrzyń; su medio hermano Ziemomysł y sus hijos gobiernan la septentrional, con Inowrocław. Exiliado por Wenceslao II a comienzos de 1300."
+   },
+   {
+    "territorio": "Ducados de Sieradz y Łęczyca",
+    "desde": 1288,
+    "hasta": 1300,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Hereda Sieradz en 1288 a la muerte sin hijos de su medio hermano Leszek el Negro; lo pierde con el exilio de 1300."
+   },
+   {
+    "territorio": "Ducado de Gran Polonia",
+    "desde": 1296,
+    "hasta": 1300,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Los nobles de Gran Polonia lo reconocen en 1296 como sucesor de Premislao II; Wenceslao II lo expulsa a comienzos de 1300."
+   },
+   {
+    "territorio": "Pomerelia",
+    "desde": 1296,
+    "hasta": 1300,
+    "titulo": "Duque",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Reconocido en 1296 como sucesor de Premislao II también en Pomerelia, que este había heredado de Mestwin II; la pierde en 1300."
+   },
+   {
+    "territorio": "Ducado de Cuyavia",
+    "desde": 1304,
+    "hasta": 1320,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "corregente",
+    "nota": "Vuelve en septiembre de 1304 con tropas húngaras y recupera sus tierras de Cuyavia, que conserva hasta su coronación en 1320."
+   },
+   {
+    "territorio": "Ducados de Sieradz y Łęczyca",
+    "desde": 1304,
+    "hasta": 1320,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Recupera Sieradz y Łęczyca tras su vuelta de 1304; en 1320 se integran en el reino restaurado."
+   },
+   {
+    "territorio": "Ducado de Sandomierz",
+    "desde": 1305,
+    "hasta": 1320,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Duque de Sandomierz desde 1305, al morir Wenceslao II; en 1320 se integra en el reino restaurado."
+   },
+   {
+    "territorio": "Ducado de Cracovia",
+    "desde": 1306,
+    "hasta": 1320,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Toma Cracovia en 1306; sofoca en 1311–1312 la rebelión que pretendía devolverla a Bohemia y es coronado rey en su catedral el 20 de enero de 1320.",
+    "calendarioFechas": "juliano",
+    "hastaFecha": "1320-01-20"
+   },
+   {
+    "territorio": "Pomerelia",
+    "desde": 1306,
+    "hasta": 1308,
+    "titulo": "Duque",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Recupera Pomerelia tras la muerte de Wenceslao III; la rebelión de Gdańsk y la invasión de Brandeburgo de 1308 terminan con la ocupación de la Orden Teutónica."
+   },
+   {
+    "territorio": "Ducado de Gran Polonia",
+    "desde": 1314,
+    "hasta": 1320,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "En 1314 expulsa de Gran Polonia a los hijos de Enrique de Głogów y desde 1315 se titula «duque de toda Gran Polonia»."
+   }
+  ],
+  "reinos": [
+   "Polonia",
+   "Ducado de Cuyavia",
+   "Ducados de Sieradz y Łęczyca",
+   "Ducado de Gran Polonia",
+   "Pomerelia",
+   "Ducado de Sandomierz",
+   "Ducado de Cracovia"
+  ]
+ },
+ "KONRAD1MAZ": {
+  "gobiernos": [
+   {
+    "territorio": "Mazovia",
+    "desde": 1202,
+    "hasta": 1247,
+    "titulo": "Duque",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Hereda Mazovia y Cuyavia en 1202 a la muerte de su hermano Boleslao; en 1229 toma también Cracovia. Muere el 31 de agosto de 1247.",
+    "calendarioFechas": "juliano",
+    "hastaFecha": "1247-08-31"
+   },
+   {
+    "territorio": "Ducados de Sieradz y Łęczyca",
+    "desde": 1202,
+    "hasta": 1247,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Recibe en 1202 Sieradz y Łęczyca con Mazovia y Cuyavia; en 1241 se titula aún «duque de Cracovia y Łęczyca». Muere el 31 de agosto de 1247.",
+    "calendarioFechas": "juliano",
+    "hastaFecha": "1247-08-31"
+   },
+   {
+    "territorio": "Ducado de Cracovia",
+    "desde": 1229,
+    "hasta": 1231,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Conquista Cracovia en 1229 y llega a capturar a Enrique el Barbudo de Silesia; tras la muerte de Ladislao Laskonogi en 1231, el silesio se hace con Cracovia."
+   },
+   {
+    "territorio": "Ducado de Cracovia",
+    "desde": 1241,
+    "hasta": 1243,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Vuelve a Cracovia tras la muerte de Enrique el Piadoso ante los mongoles (1241); en 1243 se la arrebata su sobrino Boleslao V."
+   }
+  ],
+  "reinos": [
+   "Mazovia",
+   "Polonia",
+   "Ducados de Sieradz y Łęczyca",
+   "Ducado de Cracovia"
+  ]
+ },
+ "BOLESLAO1MAZ": {
+  "gobiernos": [
+   {
+    "territorio": "Mazovia",
+    "desde": 1234,
+    "hasta": 1247,
+    "titulo": "Duque",
+    "clase": "gobierno",
+    "condicion": "corregente",
+    "nota": "Su padre le confía Mazovia en 1234, mientras él disputa Cracovia; en 1241 los documentos lo llaman «Bolezlao Mazovie»."
+   },
+   {
+    "territorio": "Mazovia",
+    "desde": 1247,
+    "hasta": 1248,
+    "titulo": "Duque",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Gobierna solo tras la muerte de su padre (31 de agosto de 1247) y muere en 1248, sin hijos."
+   },
+   {
+    "territorio": "Ducado de Sandomierz",
+    "desde": 1230,
+    "hasta": 1232,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Su padre lo hace duque de Sandomierz de 1230 a 1232, mientras disputa Cracovia."
+   },
+   {
+    "territorio": "Ducados de Sieradz y Łęczyca",
+    "desde": 1233,
+    "hasta": 1234,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "corregente",
+    "nota": "Su padre le confía Sieradz en 1233–1234, antes de darle Mazovia."
+   }
+  ],
+  "reinos": [
+   "Mazovia",
+   "Ducado de Sandomierz",
+   "Ducados de Sieradz y Łęczyca"
+  ]
+ },
+ "ODONIC": {
+  "gobiernos": [
+   {
+    "territorio": "Ducado de Gran Polonia",
+    "desde": 1229,
+    "hasta": 1239,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Duque de Kalisz desde 1194 y de Poznań desde 1227; en 1229 se hace con Gran Polonia frente a su tío Ladislao Laskonogi. Muere el 5 de junio de 1239.",
+    "calendarioFechas": "juliano",
+    "hastaFecha": "1239-06-05"
+   }
+  ],
+  "reinos": [
+   "Ducado de Gran Polonia"
+  ]
+ },
+ "PREM1": {
+  "gobiernos": [
+   {
+    "territorio": "Ducado de Gran Polonia",
+    "desde": 1239,
+    "hasta": 1257,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Hereda Gran Polonia en 1239 con su hermano Boleslao; desde 1247 gobierna Poznań y desde 1250 también Gniezno, y muere en 1257."
+   }
+  ],
+  "reinos": [
+   "Ducado de Gran Polonia"
+  ]
+ },
+ "BOLESL": {
+  "gobiernos": [
+   {
+    "territorio": "Ducado de Gran Polonia",
+    "desde": 1247,
+    "hasta": 1257,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "corregente",
+    "nota": "Recibe en 1247 la parte de Kalisz, mientras su hermano Premislao gobierna Poznań; desde 1249–1250 tiene también Gniezno."
+   },
+   {
+    "territorio": "Ducado de Gran Polonia",
+    "desde": 1257,
+    "hasta": 1279,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Reúne toda Gran Polonia en 1257 a la muerte de su hermano; muere el 13 de abril de 1279 y deja el ducado a su sobrino Premislao II.",
+    "calendarioFechas": "juliano",
+    "hastaFecha": "1279-04-13"
+   }
+  ],
+  "reinos": [
+   "Ducado de Gran Polonia"
+  ]
+ },
+ "CASIM1KUY": {
+  "gobiernos": [
+   {
+    "territorio": "Ducado de Cuyavia",
+    "desde": 1233,
+    "hasta": 1267,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Recibe Cuyavia de su padre hacia 1233, como ducado separado de Mazovia; muere el 14 de noviembre de 1267 y la reparten sus hijos.",
+    "calendarioFechas": "juliano",
+    "hastaFecha": "1267-11-14"
+   },
+   {
+    "territorio": "Ducados de Sieradz y Łęczyca",
+    "desde": 1247,
+    "hasta": 1267,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Hereda Sieradz y Łęczyca a la muerte de su padre en 1247; en 1261 se titula aún «duque de Łęczyca y Cuyavia». Le sucede su hijo Leszek el Negro.",
+    "calendarioFechas": "juliano",
+    "hastaFecha": "1267-11-14"
+   }
+  ],
+  "reinos": [
+   "Ducado de Cuyavia",
+   "Ducados de Sieradz y Łęczyca"
+  ]
+ },
+ "ZIEMOMYSLKUY": {
+  "gobiernos": [
+   {
+    "territorio": "Ducado de Cuyavia",
+    "desde": 1267,
+    "hasta": 1287,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "corregente",
+    "nota": "Hereda en 1267 la Cuyavia septentrional, con sede en Inowrocław, mientras su medio hermano Ladislao el Breve recibe la meridional; muere en 1287."
+   }
+  ],
+  "reinos": [
+   "Ducado de Cuyavia"
+  ]
+ },
+ "BOLESLAO5CRAC": {
+  "gobiernos": [
+   {
+    "territorio": "Ducado de Cracovia",
+    "desde": 1243,
+    "hasta": 1279,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Hijo de Leszek el Blanco, recupera en 1243 el ducado de Cracovia de su padre; muere sin hijos el 7 de diciembre de 1279.",
+    "calendarioFechas": "juliano",
+    "hastaFecha": "1279-12-07"
+   },
+   {
+    "territorio": "Ducado de Sandomierz",
+    "desde": 1243,
+    "hasta": 1279,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Duque de Cracovia y Sandomierz desde 1243, como se titula en sus diplomas; muere el 7 de diciembre de 1279.",
+    "calendarioFechas": "juliano",
+    "hastaFecha": "1279-12-07"
+   }
+  ],
+  "reinos": [
+   "Ducado de Cracovia",
+   "Ducado de Sandomierz"
+  ]
+ },
+ "ENRIQUE2SIL": {
+  "gobiernos": [
+   {
+    "territorio": "Ducado de Cracovia",
+    "desde": 1238,
+    "hasta": 1241,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Sucede a su padre, Enrique el Barbudo, en 1238 en Silesia, Cracovia y Gran Polonia; muere en la batalla de Legnica contra los mongoles el 9 de abril de 1241.",
+    "calendarioFechas": "juliano",
+    "hastaFecha": "1241-04-09"
+   },
+   {
+    "territorio": "Ducado de Gran Polonia",
+    "desde": 1238,
+    "hasta": 1241,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "corregente",
+    "nota": "Hereda en 1238 la parte de Gran Polonia que dominaba su padre, frente a Ladislao Odonic y sus hijos; muere en Legnica en 1241.",
+    "calendarioFechas": "juliano",
+    "hastaFecha": "1241-04-09"
+   }
+  ],
+  "reinos": [
+   "Silesia",
+   "Ducado de Cracovia",
+   "Ducado de Gran Polonia"
+  ]
+ }
+}

@@ -18174,7 +18174,10 @@
       ],
       "existing": false,
       "mapFrom": 1200,
-      "mapThrough": 1307
+      "mapThrough": 1307,
+      "titulosDeGobierno": [
+        "Duque"
+      ]
     },
     "Prusia · guerra de los Trece Años": {
       "clase": "gobierno",

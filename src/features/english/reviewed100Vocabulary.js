@@ -389,6 +389,7 @@ export const REVIEWED_100_LABELS = {
   "Gran visir / General": "Grand vizier / General",
   "Rey / Margrave": "King / Margrave",
   "Corona de San Wenceslao": "Crown of Saint Wenceslaus",
+  "Bohemia-Polonia": "Bohemia-Poland",
   "Austria Interior; rama leopoldina": "Inner Austria; Leopoldian branch",
   "Austria bajo el Enns hasta 1463; herencia austríaca reunida después, con ocupación húngara parcial en 1485–1490": "Austria below the Enns until 1463; Austrian inheritance reunited afterwards, with partial Hungarian occupation in 1485–1490",
   "Habsburgo-Lorena": "Habsburg-Lorraine",
