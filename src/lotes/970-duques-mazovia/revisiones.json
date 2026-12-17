@@ -1,0 +1,1807 @@
+{
+ "person:AGAFIAMAZ:spouse:KONRAD1MAZ": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m (1207) AGAFIA Sviatoslavna, daughter of SVIATOSLAV Igorievich Prince of Novgorod-Sieviersk» … «with the consent of “uxore mea Agafia filiisque meis Bolezlao, Kazimiro, Semovito”, by charter dated Jun 1230»",
+    "locatorEn": "MedLands: “m (1207) AGAFIA Sviatoslavna, daughter of SVIATOSLAV Igorievich Prince of Novgorod-Sieviersk” … “with the consent of “uxore mea Agafia filiisque meis Bolezlao, Kazimiro, Semovito”, by charter dated Jun 1230”"
+   }
+  ]
+ },
+ "person:BOLESLAO1MAZ:government:Mazovia:1234:1247:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He succeeded 1230-1232 as BOLESŁAW I Prince of Sandomir, 1233-34 Prince of Sieradz, 1234 Prince of Mazovia» … «“cum filiis nostris Bolezlao Mazovie, Kazimiro Cujavie Ducibus et Duce Semovitho” … by charter dated 10 Nov 1241»",
+    "locatorEn": "MedLands: “He succeeded 1230-1232 as BOLESŁAW I Prince of Sandomir, 1233-34 Prince of Sieradz, 1234 Prince of Mazovia” … ““cum filiis nostris Bolezlao Mazovie, Kazimiro Cujavie Ducibus et Duce Semovitho” … by charter dated 10 Nov 1241”"
+   }
+  ]
+ },
+ "person:BOLESLAO1MAZ:government:Mazovia:1247:1248:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «BOLESŁAW (-1248 after 25 Feb)» … «He succeeded in 1248 as ZIEMOWIT I Prince of Mazovia»",
+    "locatorEn": "MedLands: “BOLESŁAW (-1248 after 25 Feb)” … “He succeeded in 1248 as ZIEMOWIT I Prince of Mazovia”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «The Annales Cracovienses Compilati record the death in 1247 of “dux Conradus Mazoviensis”»",
+    "locatorEn": "MedLands: “The Annales Cracovienses Compilati record the death in 1247 of “dux Conradus Mazoviensis””"
+   }
+  ]
+ },
+ "person:BOLESLAO1MAZ:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «The Annales Polonorum name (in order) “Cazimirum, Boleslaum, Szemovitum” as the three sons of “Conradus”»",
+    "locatorEn": "MedLands: “The Annales Polonorum name (in order) “Cazimirum, Boleslaum, Szemovitum” as the three sons of “Conradus””"
+   }
+  ]
+ },
+ "person:BOLESLAO1MAZ:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «with the consent of “uxore mea Agafia filiisque meis Bolezlao, Kazimiro, Semovito”, by charter dated Jun 1230»",
+    "locatorEn": "MedLands: “with the consent of “uxore mea Agafia filiisque meis Bolezlao, Kazimiro, Semovito”, by charter dated Jun 1230”"
+   }
+  ]
+ },
+ "person:BOLESLAO1MAZ:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «BOLESŁAW (-1248 after 25 Feb)»",
+    "locatorEn": "MedLands: “BOLESŁAW (-1248 after 25 Feb)”"
+   }
+  ]
+ },
+ "person:ZIEMOWIT1MAZ:government:Mazovia:1248:1262:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He succeeded in 1248 as ZIEMOWIT I Prince of Mazovia» … «The Annales Capituli Cracoviensis record that “Semovitus dux Mazovie” was killed “a Lituanis in Iazdow in Vigilia beati Iohannis baptiste”»",
+    "locatorEn": "MedLands: “He succeeded in 1248 as ZIEMOWIT I Prince of Mazovia” … “The Annales Capituli Cracoviensis record that “Semovitus dux Mazovie” was killed “a Lituanis in Iazdow in Vigilia beati Iohannis baptiste””"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+     "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+     "locator": "MedLands: «He succeeded in 1248 as ZIEMOWIT I Prince of Mazovia» … «The Annales Capituli Cracoviensis record that “Semovitus dux Mazovie” was killed “a Lituanis in Iazdow in Vigilia beati Iohannis baptiste”»",
+     "locatorEn": "MedLands: “He succeeded in 1248 as ZIEMOWIT I Prince of Mazovia” … “The Annales Capituli Cracoviensis record that “Semovitus dux Mazovie” was killed “a Lituanis in Iazdow in Vigilia beati Iohannis baptiste””"
+    }
+   ]
+  }
+ },
+ "person:ZIEMOWIT1MAZ:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «ZIEMOWIT of Poland, son of KONRAD I Prince of Mazovia & his wife Agafia Sviatoslavna of Novgorod-Sieviersk»",
+    "locatorEn": "MedLands: “ZIEMOWIT of Poland, son of KONRAD I Prince of Mazovia & his wife Agafia Sviatoslavna of Novgorod-Sieviersk”"
+   }
+  ]
+ },
+ "person:ZIEMOWIT1MAZ:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «ZIEMOWIT of Poland, son of KONRAD I Prince of Mazovia & his wife Agafia Sviatoslavna of Novgorod-Sieviersk»",
+    "locatorEn": "MedLands: “ZIEMOWIT of Poland, son of KONRAD I Prince of Mazovia & his wife Agafia Sviatoslavna of Novgorod-Sieviersk”"
+   }
+  ]
+ },
+ "person:ZIEMOWIT1MAZ:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «ZIEMOWIT of Poland … ([1228]-killed in battle Iazdow 23 Jun 1262)»",
+    "locatorEn": "MedLands: “ZIEMOWIT of Poland … ([1228]-killed in battle Iazdow 23 Jun 1262)”"
+   }
+  ]
+ },
+ "person:ZIEMOWIT1MAZ:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «([1228]-killed in battle Iazdow 23 Jun 1262)»",
+    "locatorEn": "MedLands: “([1228]-killed in battle Iazdow 23 Jun 1262)”"
+   }
+  ]
+ },
+ "person:ZIEMOWIT1MAZ:spouse:PEREYASLAVAMAZ": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m ([1248]) PEREIASLAVA Daniilovna, daughter of DANIIL Romanovich Prince [later King] of Galich»",
+    "locatorEn": "MedLands: “m ([1248]) PEREIASLAVA Daniilovna, daughter of DANIIL Romanovich Prince [later King] of Galich”"
+   }
+  ]
+ },
+ "person:PEREYASLAVAMAZ:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «PEREIASLAVA Daniilovna, daughter of DANIIL Romanovich Prince [later King] of Galich & his first wife Anna Mstislavna of Novgorod (-12 Apr 1283)»",
+    "locatorEn": "MedLands: “PEREIASLAVA Daniilovna, daughter of DANIIL Romanovich Prince [later King] of Galich & his first wife Anna Mstislavna of Novgorod (-12 Apr 1283)”"
+   }
+  ]
+ },
+ "person:KONRAD2MAZ:government:Mazovia:1262:1294:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He succeeded his father in 1262 as KONRAD II Prince of Mazovia» … «adding that Konrad died without heirs»",
+    "locatorEn": "MedLands: “He succeeded his father in 1262 as KONRAD II Prince of Mazovia” … “adding that Konrad died without heirs”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+     "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+     "locator": "MedLands: «He succeeded his father in 1262 as KONRAD II Prince of Mazovia» … «adding that Konrad died without heirs»",
+     "locatorEn": "MedLands: “He succeeded his father in 1262 as KONRAD II Prince of Mazovia” … “adding that Konrad died without heirs”"
+    }
+   ]
+  }
+ },
+ "person:KONRAD2MAZ:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «The Chronica principum Polonie name “dux Conradus…et Boleslaus dux Masovie” as the sons of “Semovito duce Mazovie”»",
+    "locatorEn": "MedLands: “The Chronica principum Polonie name “dux Conradus…et Boleslaus dux Masovie” as the sons of “Semovito duce Mazovie””"
+   }
+  ]
+ },
+ "person:KONRAD2MAZ:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Ziemowit & his wife had three children: 1. KONRAD ([1248/50]-23 Jun 1294)»",
+    "locatorEn": "MedLands: “Prince Ziemowit & his wife had three children: 1. KONRAD ([1248/50]-23 Jun 1294)”"
+   }
+  ]
+ },
+ "person:KONRAD2MAZ:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «KONRAD ([1248/50]-23 Jun 1294)»",
+    "locatorEn": "MedLands: “KONRAD ([1248/50]-23 Jun 1294)”"
+   }
+  ]
+ },
+ "person:KONRAD2MAZ:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «KONRAD ([1248/50]-23 Jun 1294)»",
+    "locatorEn": "MedLands: “KONRAD ([1248/50]-23 Jun 1294)”"
+   }
+  ]
+ },
+ "person:BOLESLAO2MAZ:government:Mazovia:1262:1294:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He succeeded in 1262 as Prince of Plock»",
+    "locatorEn": "MedLands: “He succeeded in 1262 as Prince of Plock”"
+   }
+  ]
+ },
+ "person:BOLESLAO2MAZ:government:Mazovia:1294:1313:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He succeeded his brother in 1294 as BOLESŁAW II Prince of Mazovia.  On his death, the territory of Mazovia was divided between his three sons» … «BOLESŁAW (after 1251-20 Apr 1313)»",
+    "locatorEn": "MedLands: “He succeeded his brother in 1294 as BOLESŁAW II Prince of Mazovia.  On his death, the territory of Mazovia was divided between his three sons” … “BOLESŁAW (after 1251-20 Apr 1313)”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+     "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+     "locator": "MedLands: «He succeeded his brother in 1294 as BOLESŁAW II Prince of Mazovia.  On his death, the territory of Mazovia was divided between his three sons» … «BOLESŁAW (after 1251-20 Apr 1313)»",
+     "locatorEn": "MedLands: “He succeeded his brother in 1294 as BOLESŁAW II Prince of Mazovia.  On his death, the territory of Mazovia was divided between his three sons” … “BOLESŁAW (after 1251-20 Apr 1313)”"
+    }
+   ]
+  }
+ },
+ "person:BOLESLAO2MAZ:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «The Chronica principum Polonie name “dux Conradus…et Boleslaus dux Masovie” as the sons of “Semovito duce Mazovie”»",
+    "locatorEn": "MedLands: “The Chronica principum Polonie name “dux Conradus…et Boleslaus dux Masovie” as the sons of “Semovito duce Mazovie””"
+   }
+  ]
+ },
+ "person:BOLESLAO2MAZ:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Ziemowit & his wife had three children: … 2. BOLESŁAW (after 1251-20 Apr 1313)»",
+    "locatorEn": "MedLands: “Prince Ziemowit & his wife had three children: … 2. BOLESŁAW (after 1251-20 Apr 1313)”"
+   }
+  ]
+ },
+ "person:BOLESLAO2MAZ:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «BOLESŁAW (after 1251-20 Apr 1313)»",
+    "locatorEn": "MedLands: “BOLESŁAW (after 1251-20 Apr 1313)”"
+   }
+  ]
+ },
+ "person:BOLESLAO2MAZ:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «BOLESŁAW (after 1251-20 Apr 1313)»",
+    "locatorEn": "MedLands: “BOLESŁAW (after 1251-20 Apr 1313)”"
+   }
+  ]
+ },
+ "person:BOLESLAO2MAZ:spouse:GAUDEMUNDAMAZ": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m firstly (1279) GAUDEMANTÈ of Lithuania, daughter of TRAIDENIS [Troiden] Grand Duke of Lithuania»",
+    "locatorEn": "MedLands: “m firstly (1279) GAUDEMANTÈ of Lithuania, daughter of TRAIDENIS [Troiden] Grand Duke of Lithuania”"
+   }
+  ]
+ },
+ "person:BOLESLAO2MAZ:spouse:KUNIGUNDAMAZ": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m secondly (1291, divorced before 19 Dec 1302) KUNIGUNDE of Bohemia, daughter of PŘEMYSL OTAKAR II King of Bohemia»",
+    "locatorEn": "MedLands: “m secondly (1291, divorced before 19 Dec 1302) KUNIGUNDE of Bohemia, daughter of PŘEMYSL OTAKAR II King of Bohemia”"
+   }
+  ]
+ },
+ "person:GAUDEMUNDAMAZ:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «GAUDEMANTÈ of Lithuania, daughter of TRAIDENIS [Troiden] Grand Duke of Lithuania & his wife [Ludmiła of Poland] (-1288).  She was baptised ZOFIA»",
+    "locatorEn": "MedLands: “GAUDEMANTÈ of Lithuania, daughter of TRAIDENIS [Troiden] Grand Duke of Lithuania & his wife [Ludmiła of Poland] (-1288).  She was baptised ZOFIA”"
+   }
+  ]
+ },
+ "person:GAUDEMUNDAMAZ:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «GAUDEMANTÈ of Lithuania, daughter of TRAIDENIS [Troiden] Grand Duke of Lithuania & his wife [Ludmiła of Poland] (-1288)»",
+    "locatorEn": "MedLands: “GAUDEMANTÈ of Lithuania, daughter of TRAIDENIS [Troiden] Grand Duke of Lithuania & his wife [Ludmiła of Poland] (-1288)”"
+   }
+  ]
+ },
+ "person:KUNIGUNDAMAZ:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «KUNIGUNDE of Bohemia, daughter of PŘEMYSL OTAKAR II King of Bohemia & his second wife Kunigunde [Kunguta] Rostislavna of Mačva»",
+    "locatorEn": "MedLands: “KUNIGUNDE of Bohemia, daughter of PŘEMYSL OTAKAR II King of Bohemia & his second wife Kunigunde [Kunguta] Rostislavna of Mačva”"
+   }
+  ]
+ },
+ "person:KUNIGUNDAMAZ:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «KUNIGUNDE of Bohemia, daughter of PŘEMYSL OTAKAR II King of Bohemia & his second wife Kunigunde [Kunguta] Rostislavna of Mačva»",
+    "locatorEn": "MedLands: “KUNIGUNDE of Bohemia, daughter of PŘEMYSL OTAKAR II King of Bohemia & his second wife Kunigunde [Kunguta] Rostislavna of Mačva”"
+   }
+  ]
+ },
+ "person:KUNIGUNDAMAZ:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «(Jan 1265-27 Nov 1321, bur Prague St Veit)»",
+    "locatorEn": "MedLands: “(Jan 1265-27 Nov 1321, bur Prague St Veit)”"
+   }
+  ]
+ },
+ "person:KUNIGUNDAMAZ:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «The Chronica Pragensis (Chronicon Francisci) records the death in 1321 of “Regis Przemysl filia, Abbatissa ad sanctum Georgium in castro Pragensi…Chunegundis”» … «(Jan 1265-27 Nov 1321, bur Prague St Veit)»",
+    "locatorEn": "MedLands: “The Chronica Pragensis (Chronicon Francisci) records the death in 1321 of “Regis Przemysl filia, Abbatissa ad sanctum Georgium in castro Pragensi…Chunegundis”” … “(Jan 1265-27 Nov 1321, bur Prague St Veit)”"
+   }
+  ]
+ },
+ "person:ZIEMOWIT2MAZ:government:Mazovia:1313:1345:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He succeeded his father in 1313 as ZIEMOWIT II Prince of Rawa, Sochaczew and Wiżna, the southern part of Mazovia» … «adding that Ziemowit died without heirs»",
+    "locatorEn": "MedLands: “He succeeded his father in 1313 as ZIEMOWIT II Prince of Rawa, Sochaczew and Wiżna, the southern part of Mazovia” … “adding that Ziemowit died without heirs”"
+   }
+  ]
+ },
+ "person:ZIEMOWIT2MAZ:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «The Chronica principum Polonie name “Treydam et Semovitam” as the sons of “Boleslaus dux Masovie”»",
+    "locatorEn": "MedLands: “The Chronica principum Polonie name “Treydam et Semovitam” as the sons of “Boleslaus dux Masovie””"
+   }
+  ]
+ },
+ "person:ZIEMOWIT2MAZ:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Bolesław II & his first wife had three children: a) ZIEMOWIT (1283-18 Feb 1345)»",
+    "locatorEn": "MedLands: “Prince Bolesław II & his first wife had three children: a) ZIEMOWIT (1283-18 Feb 1345)”"
+   }
+  ]
+ },
+ "person:ZIEMOWIT2MAZ:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «ZIEMOWIT (1283-18 Feb 1345)»",
+    "locatorEn": "MedLands: “ZIEMOWIT (1283-18 Feb 1345)”"
+   }
+  ]
+ },
+ "person:ZIEMOWIT2MAZ:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «ZIEMOWIT (1283-18 Feb 1345)»",
+    "locatorEn": "MedLands: “ZIEMOWIT (1283-18 Feb 1345)”"
+   }
+  ]
+ },
+ "person:TROJDEN1MAZ:government:Mazovia:1313:1341:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He succeeded his father in 1313 as TROJDEN I Prince of Czersk, Warsaw, Ciechanów, Łomża, Rożań, Nursk and Liw, the eastern part of Mazovia» … «The Ephemerides Wladislavienses record the death “1341 3 Id Mar” of “Troydinus dux Mazovie”»",
+    "locatorEn": "MedLands: “He succeeded his father in 1313 as TROJDEN I Prince of Czersk, Warsaw, Ciechanów, Łomża, Rożań, Nursk and Liw, the eastern part of Mazovia” … “The Ephemerides Wladislavienses record the death “1341 3 Id Mar” of “Troydinus dux Mazovie””"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+     "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+     "locator": "MedLands: «He succeeded his father in 1313 as TROJDEN I Prince of Czersk, Warsaw, Ciechanów, Łomża, Rożań, Nursk and Liw, the eastern part of Mazovia» … «The Ephemerides Wladislavienses record the death “1341 3 Id Mar” of “Troydinus dux Mazovie”»",
+     "locatorEn": "MedLands: “He succeeded his father in 1313 as TROJDEN I Prince of Czersk, Warsaw, Ciechanów, Łomża, Rożań, Nursk and Liw, the eastern part of Mazovia” … “The Ephemerides Wladislavienses record the death “1341 3 Id Mar” of “Troydinus dux Mazovie””"
+    }
+   ]
+  }
+ },
+ "person:TROJDEN1MAZ:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «The Chronica principum Polonie name “Treydam et Semovitam” as the sons of “Boleslaus dux Masovie”»",
+    "locatorEn": "MedLands: “The Chronica principum Polonie name “Treydam et Semovitam” as the sons of “Boleslaus dux Masovie””"
+   }
+  ]
+ },
+ "person:TROJDEN1MAZ:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Bolesław II & his first wife had three children: … b) TROJDEN ([1284/86]-13 Mar 1341)»",
+    "locatorEn": "MedLands: “Prince Bolesław II & his first wife had three children: … b) TROJDEN ([1284/86]-13 Mar 1341)”"
+   }
+  ]
+ },
+ "person:TROJDEN1MAZ:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «TROJDEN ([1284/86]-13 Mar 1341)»",
+    "locatorEn": "MedLands: “TROJDEN ([1284/86]-13 Mar 1341)”"
+   }
+  ]
+ },
+ "person:TROJDEN1MAZ:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «TROJDEN ([1284/86]-13 Mar 1341)» … «The Ephemerides Wladislavienses record the death “1341 3 Id Mar” of “Troydinus dux Mazovie”»",
+    "locatorEn": "MedLands: “TROJDEN ([1284/86]-13 Mar 1341)” … “The Ephemerides Wladislavienses record the death “1341 3 Id Mar” of “Troydinus dux Mazovie””"
+   }
+  ]
+ },
+ "person:TROJDEN1MAZ:spouse:MARIAGALMAZ": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m (before 1310) MARIA Iurievna, daughter of IURII II Levovich King of Galich & his second wife Euphemia of Poland»",
+    "locatorEn": "MedLands: “m (before 1310) MARIA Iurievna, daughter of IURII II Levovich King of Galich & his second wife Euphemia of Poland”"
+   }
+  ]
+ },
+ "person:MARIAGALMAZ:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «MARIA Iurievna, daughter of IURII II Levovich King of Galich & his second wife Euphemia of Poland (before 1293-11 Jan 1341)»",
+    "locatorEn": "MedLands: “MARIA Iurievna, daughter of IURII II Levovich King of Galich & his second wife Euphemia of Poland (before 1293-11 Jan 1341)”"
+   }
+  ]
+ },
+ "person:WENCESLAOPLOCK:government:Mazovia:1313:1336:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He succeeded his father in 1313 as WACŁAW Prince of Plock, the western part of Mazovia» … «Duke Wacław was forced to accept Bohemian suzerainty 29 Mar 1329»",
+    "locatorEn": "MedLands: “He succeeded his father in 1313 as WACŁAW Prince of Plock, the western part of Mazovia” … “Duke Wacław was forced to accept Bohemian suzerainty 29 Mar 1329”"
+   }
+  ]
+ },
+ "person:WENCESLAOPLOCK:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Bolesław II & his second wife had three children: … e) WACŁAW ([1293]-23 May 1336)»",
+    "locatorEn": "MedLands: “Prince Bolesław II & his second wife had three children: … e) WACŁAW ([1293]-23 May 1336)”"
+   }
+  ]
+ },
+ "person:WENCESLAOPLOCK:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Bolesław II & his second wife had three children: … e) WACŁAW ([1293]-23 May 1336)»",
+    "locatorEn": "MedLands: “Prince Bolesław II & his second wife had three children: … e) WACŁAW ([1293]-23 May 1336)”"
+   }
+  ]
+ },
+ "person:WENCESLAOPLOCK:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «WACŁAW ([1293]-23 May 1336)»",
+    "locatorEn": "MedLands: “WACŁAW ([1293]-23 May 1336)”"
+   }
+  ]
+ },
+ "person:WENCESLAOPLOCK:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «WACŁAW ([1293]-23 May 1336)»",
+    "locatorEn": "MedLands: “WACŁAW ([1293]-23 May 1336)”"
+   }
+  ]
+ },
+ "person:WENCESLAOPLOCK:spouse:ELZBIETAGEDMAZ": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m (before 6 Dec 1320, maybe 1316) DANNILA of Lithuania, daughter of GEDIMINAS Grand Duke of Lithuania» … «This marriage was arranged to confirm her father’s alliance with Prince Waclaw in the Mazovian civil war»",
+    "locatorEn": "MedLands: “m (before 6 Dec 1320, maybe 1316) DANNILA of Lithuania, daughter of GEDIMINAS Grand Duke of Lithuania” … “This marriage was arranged to confirm her father’s alliance with Prince Waclaw in the Mazovian civil war”"
+   }
+  ]
+ },
+ "person:ELZBIETAGEDMAZ:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «DANNILA of Lithuania, daughter of GEDIMINAS Grand Duke of Lithuania & his [third] wife [Ievna [Eva] Ivanovna] ([1306]-1364)» … «She was baptised ELŻBIETA»",
+    "locatorEn": "MedLands: “DANNILA of Lithuania, daughter of GEDIMINAS Grand Duke of Lithuania & his [third] wife [Ievna [Eva] Ivanovna] ([1306]-1364)” … “She was baptised ELŻBIETA”"
+   }
+  ]
+ },
+ "person:ELZBIETAGEDMAZ:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «DANNILA of Lithuania … ([1306]-1364)»",
+    "locatorEn": "MedLands: “DANNILA of Lithuania … ([1306]-1364)”"
+   }
+  ]
+ },
+ "person:ELZBIETAGEDMAZ:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «DANNILA of Lithuania … ([1306]-1364)» … «After the death of her son, she inherited Wyszogród and Gostynin for life»",
+    "locatorEn": "MedLands: “DANNILA of Lithuania … ([1306]-1364)” … “After the death of her son, she inherited Wyszogród and Gostynin for life”"
+   }
+  ]
+ },
+ "person:BOLESLAO3PLOCK:government:Mazovia:1336:1351:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He succeeded his father in 1336 as BOLESŁAW III Prince of Plock (Bohemian fief), Wyszogród, Zakroczym and Gostynin» … «He inherited Sochaczew and Wiżna from his uncle Ziemowit II in 1345»",
+    "locatorEn": "MedLands: “He succeeded his father in 1336 as BOLESŁAW III Prince of Plock (Bohemian fief), Wyszogród, Zakroczym and Gostynin” … “He inherited Sochaczew and Wiżna from his uncle Ziemowit II in 1345”"
+   }
+  ]
+ },
+ "person:BOLESLAO3PLOCK:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Wacław & his wife had two children: … ii) BOLESŁAW ([1322/30]-20 Aug 1351)»",
+    "locatorEn": "MedLands: “Prince Wacław & his wife had two children: … ii) BOLESŁAW ([1322/30]-20 Aug 1351)”"
+   }
+  ]
+ },
+ "person:BOLESLAO3PLOCK:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Wacław & his wife had two children: … ii) BOLESŁAW ([1322/30]-20 Aug 1351)»",
+    "locatorEn": "MedLands: “Prince Wacław & his wife had two children: … ii) BOLESŁAW ([1322/30]-20 Aug 1351)”"
+   }
+  ]
+ },
+ "person:BOLESLAO3PLOCK:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «BOLESŁAW ([1322/30]-20 Aug 1351)»",
+    "locatorEn": "MedLands: “BOLESŁAW ([1322/30]-20 Aug 1351)”"
+   }
+  ]
+ },
+ "person:BOLESLAO3PLOCK:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «BOLESŁAW ([1322/30]-20 Aug 1351)»",
+    "locatorEn": "MedLands: “BOLESŁAW ([1322/30]-20 Aug 1351)”"
+   }
+  ]
+ },
+ "person:BOLESLAOJORGE2:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «BOLESŁAW JERZY (before 1313-murdered 7 Apr 1340)» … «Prince Trojden & his wife had four children»",
+    "locatorEn": "MedLands: “BOLESŁAW JERZY (before 1313-murdered 7 Apr 1340)” … “Prince Trojden & his wife had four children”"
+   }
+  ]
+ },
+ "person:BOLESLAOJORGE2:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Baumgarten records that her origin is determined by her son Bolesław Jerzy naming King Iurii Levovich as “noster avus”»",
+    "locatorEn": "MedLands: “Baumgarten records that her origin is determined by her son Bolesław Jerzy naming King Iurii Levovich as “noster avus””"
+   }
+  ]
+ },
+ "person:BOLESLAOJORGE2:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «BOLESŁAW JERZY (before 1313-murdered 7 Apr 1340)»",
+    "locatorEn": "MedLands: “BOLESŁAW JERZY (before 1313-murdered 7 Apr 1340)”"
+   }
+  ]
+ },
+ "person:BOLESLAOJORGE2:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «BOLESŁAW JERZY (before 1313-murdered 7 Apr 1340)» … «Local boiars, discontented with the increase in Polish influence in Galich, poisoned Prince Boleslaw»",
+    "locatorEn": "MedLands: “BOLESŁAW JERZY (before 1313-murdered 7 Apr 1340)” … “Local boiars, discontented with the increase in Polish influence in Galich, poisoned Prince Boleslaw”"
+   }
+  ]
+ },
+ "person:ZIEMOWIT3MAZ:government:Mazovia:1341:1381:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «In 1355 he inherited the lands of his younger brother Kazimierz, but agreed to transfer all his holdings to Kazimierz III King of Poland who granted them back to Ziemowit as a Polish fief» … «He succeeded in 1370 as ZIEMOWIT III “Starszy” Prince of Mazovia»",
+    "locatorEn": "MedLands: “In 1355 he inherited the lands of his younger brother Kazimierz, but agreed to transfer all his holdings to Kazimierz III King of Poland who granted them back to Ziemowit as a Polish fief” … “He succeeded in 1370 as ZIEMOWIT III “Starszy” Prince of Mazovia”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «ZIEMOWIT of Mazovia, son of TROJDEN I Prince of Czersk [Piast] & his Maria Iurievna of Galich (before 1314-16 Jun 1381).  He inherited Rawa in 1345 from his uncle Ziemowit II, jointly with his brother»",
+    "locatorEn": "MedLands: “ZIEMOWIT of Mazovia, son of TROJDEN I Prince of Czersk [Piast] & his Maria Iurievna of Galich (before 1314-16 Jun 1381).  He inherited Rawa in 1345 from his uncle Ziemowit II, jointly with his brother”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+     "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+     "locator": "MedLands: «In 1355 he inherited the lands of his younger brother Kazimierz, but agreed to transfer all his holdings to Kazimierz III King of Poland who granted them back to Ziemowit as a Polish fief» … «He succeeded in 1370 as ZIEMOWIT III “Starszy” Prince of Mazovia»",
+     "locatorEn": "MedLands: “In 1355 he inherited the lands of his younger brother Kazimierz, but agreed to transfer all his holdings to Kazimierz III King of Poland who granted them back to Ziemowit as a Polish fief” … “He succeeded in 1370 as ZIEMOWIT III “Starszy” Prince of Mazovia”"
+    },
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+     "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+     "locator": "MedLands: «ZIEMOWIT of Mazovia, son of TROJDEN I Prince of Czersk [Piast] & his Maria Iurievna of Galich (before 1314-16 Jun 1381).  He inherited Rawa in 1345 from his uncle Ziemowit II, jointly with his brother»",
+     "locatorEn": "MedLands: “ZIEMOWIT of Mazovia, son of TROJDEN I Prince of Czersk [Piast] & his Maria Iurievna of Galich (before 1314-16 Jun 1381).  He inherited Rawa in 1345 from his uncle Ziemowit II, jointly with his brother”"
+    }
+   ]
+  }
+ },
+ "person:ZIEMOWIT3MAZ:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «ZIEMOWIT of Mazovia, son of TROJDEN I Prince of Czersk [Piast] & his Maria Iurievna of Galich»",
+    "locatorEn": "MedLands: “ZIEMOWIT of Mazovia, son of TROJDEN I Prince of Czersk [Piast] & his Maria Iurievna of Galich”"
+   }
+  ]
+ },
+ "person:ZIEMOWIT3MAZ:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «ZIEMOWIT of Mazovia, son of TROJDEN I Prince of Czersk [Piast] & his Maria Iurievna of Galich»",
+    "locatorEn": "MedLands: “ZIEMOWIT of Mazovia, son of TROJDEN I Prince of Czersk [Piast] & his Maria Iurievna of Galich”"
+   }
+  ]
+ },
+ "person:ZIEMOWIT3MAZ:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «(before 1314-16 Jun 1381)»",
+    "locatorEn": "MedLands: “(before 1314-16 Jun 1381)”"
+   }
+  ]
+ },
+ "person:ZIEMOWIT3MAZ:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «(before 1314-16 Jun 1381)»",
+    "locatorEn": "MedLands: “(before 1314-16 Jun 1381)”"
+   }
+  ]
+ },
+ "person:ZIEMOWIT3MAZ:spouse:EUFEMIAOPAVAMAZ": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m firstly (1335) EUPHEMIA von Troppau, daughter of NIKOLAUS II Herzog von Troppau und Ratibor [Přemyslid]»",
+    "locatorEn": "MedLands: “m firstly (1335) EUPHEMIA von Troppau, daughter of NIKOLAUS II Herzog von Troppau und Ratibor [Přemyslid]”"
+   }
+  ]
+ },
+ "person:EUFEMIAOPAVAMAZ:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «EUPHEMIA von Troppau, daughter of NIKOLAUS II Herzog von Troppau und Ratibor [Přemyslid] & his first wife Anna von Ratibor [Piast] ([1319]-before 11 Sep 1352)»",
+    "locatorEn": "MedLands: “EUPHEMIA von Troppau, daughter of NIKOLAUS II Herzog von Troppau und Ratibor [Přemyslid] & his first wife Anna von Ratibor [Piast] ([1319]-before 11 Sep 1352)”"
+   }
+  ]
+ },
+ "person:EUFEMIAOPAVAMAZ:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «EUPHEMIA von Troppau … ([1319]-before 11 Sep 1352)»",
+    "locatorEn": "MedLands: “EUPHEMIA von Troppau … ([1319]-before 11 Sep 1352)”"
+   }
+  ]
+ },
+ "person:EUFEMIAOPAVAMAZ:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «EUPHEMIA von Troppau … ([1319]-before 11 Sep 1352)»",
+    "locatorEn": "MedLands: “EUPHEMIA von Troppau … ([1319]-before 11 Sep 1352)”"
+   }
+  ]
+ },
+ "person:KAZIMIERZ1VARSOVIA:government:Mazovia:1341:1355:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He inherited Rawa in 1345 from his uncle Ziemowit II, jointly with his brother» … «He succeeded in 1349 as Prince of Ciechanów and Warsaw» … «In 1355 he inherited the lands of his younger brother Kazimierz»",
+    "locatorEn": "MedLands: “He inherited Rawa in 1345 from his uncle Ziemowit II, jointly with his brother” … “He succeeded in 1349 as Prince of Ciechanów and Warsaw” … “In 1355 he inherited the lands of his younger brother Kazimierz”"
+   }
+  ]
+ },
+ "person:KAZIMIERZ1VARSOVIA:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Trojden & his wife had four children: … iv) KAZIMIERZ ([1314]-26 Nov 1355)»",
+    "locatorEn": "MedLands: “Prince Trojden & his wife had four children: … iv) KAZIMIERZ ([1314]-26 Nov 1355)”"
+   }
+  ]
+ },
+ "person:KAZIMIERZ1VARSOVIA:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Trojden & his wife had four children: … iv) KAZIMIERZ ([1314]-26 Nov 1355)»",
+    "locatorEn": "MedLands: “Prince Trojden & his wife had four children: … iv) KAZIMIERZ ([1314]-26 Nov 1355)”"
+   }
+  ]
+ },
+ "person:KAZIMIERZ1VARSOVIA:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «KAZIMIERZ ([1314]-26 Nov 1355)»",
+    "locatorEn": "MedLands: “KAZIMIERZ ([1314]-26 Nov 1355)”"
+   }
+  ]
+ },
+ "person:KAZIMIERZ1VARSOVIA:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «KAZIMIERZ ([1314]-26 Nov 1355)»",
+    "locatorEn": "MedLands: “KAZIMIERZ ([1314]-26 Nov 1355)”"
+   }
+  ]
+ },
+ "person:JANUSZ1MAZ:government:Mazovia:1374:1381:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «JANUSZ (-8 Dec 1429).  He succeeded in 1374 as JANUSZ I Prince of Ciechanów and Warsaw»",
+    "locatorEn": "MedLands: “JANUSZ (-8 Dec 1429).  He succeeded in 1374 as JANUSZ I Prince of Ciechanów and Warsaw”"
+   }
+  ]
+ },
+ "person:JANUSZ1MAZ:government:Mazovia:1381:1429:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «JANUSZ of Mazovia, son of ZIEMOWIT III “Starszy” Prince of Mazovia … (-8 Dec 1429).  He succeeded in 1374 as Prince of Ciechanów and Warsaw» … «ZIEMOWIT (before 1352-5 Dec 1425).  He succeeded as Prince of Plock and Kujavia»",
+    "locatorEn": "MedLands: “JANUSZ of Mazovia, son of ZIEMOWIT III “Starszy” Prince of Mazovia … (-8 Dec 1429).  He succeeded in 1374 as Prince of Ciechanów and Warsaw” … “ZIEMOWIT (before 1352-5 Dec 1425).  He succeeded as Prince of Plock and Kujavia”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+     "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+     "locator": "MedLands: «JANUSZ of Mazovia, son of ZIEMOWIT III “Starszy” Prince of Mazovia … (-8 Dec 1429).  He succeeded in 1374 as Prince of Ciechanów and Warsaw» … «ZIEMOWIT (before 1352-5 Dec 1425).  He succeeded as Prince of Plock and Kujavia»",
+     "locatorEn": "MedLands: “JANUSZ of Mazovia, son of ZIEMOWIT III “Starszy” Prince of Mazovia … (-8 Dec 1429).  He succeeded in 1374 as Prince of Ciechanów and Warsaw” … “ZIEMOWIT (before 1352-5 Dec 1425).  He succeeded as Prince of Plock and Kujavia”"
+    }
+   ]
+  }
+ },
+ "person:JANUSZ1MAZ:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «JANUSZ of Mazovia, son of ZIEMOWIT III “Starszy” Prince of Mazovia & his first wife Euphemia von Troppau [Přemyslid]»",
+    "locatorEn": "MedLands: “JANUSZ of Mazovia, son of ZIEMOWIT III “Starszy” Prince of Mazovia & his first wife Euphemia von Troppau [Přemyslid]”"
+   }
+  ]
+ },
+ "person:JANUSZ1MAZ:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «JANUSZ of Mazovia, son of ZIEMOWIT III “Starszy” Prince of Mazovia & his first wife Euphemia von Troppau [Přemyslid]»",
+    "locatorEn": "MedLands: “JANUSZ of Mazovia, son of ZIEMOWIT III “Starszy” Prince of Mazovia & his first wife Euphemia von Troppau [Přemyslid]”"
+   }
+  ]
+ },
+ "person:JANUSZ1MAZ:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «JANUSZ of Mazovia … (-8 Dec 1429)»",
+    "locatorEn": "MedLands: “JANUSZ of Mazovia … (-8 Dec 1429)”"
+   }
+  ]
+ },
+ "person:JANUSZ1MAZ:spouse:DANUTEMAZ": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m (before 27 Sep 1376) DANUTÈ [Danuta] ANNA of Lithuania, daughter of KESTUTIS [Kiejstut] ALEKSANDER of Lithuania» … «The Origo Regis Jagyelo records that “magni duci Kyerstruki” married “filiam suam” to “ducis Mazowie domini Janusii”»",
+    "locatorEn": "MedLands: “m (before 27 Sep 1376) DANUTÈ [Danuta] ANNA of Lithuania, daughter of KESTUTIS [Kiejstut] ALEKSANDER of Lithuania” … “The Origo Regis Jagyelo records that “magni duci Kyerstruki” married “filiam suam” to “ducis Mazowie domini Janusii””"
+   }
+  ]
+ },
+ "person:DANUTEMAZ:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «DANUTÈ [Danuta] ANNA of Lithuania, daughter of KESTUTIS [Kiejstut] ALEKSANDER of Lithuania & his second wife Birutè --- ([1362]-25 May 1448)»",
+    "locatorEn": "MedLands: “DANUTÈ [Danuta] ANNA of Lithuania, daughter of KESTUTIS [Kiejstut] ALEKSANDER of Lithuania & his second wife Birutè --- ([1362]-25 May 1448)”"
+   }
+  ]
+ },
+ "person:DANUTEMAZ:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «DANUTÈ [Danuta] ANNA of Lithuania … ([1362]-25 May 1448)»",
+    "locatorEn": "MedLands: “DANUTÈ [Danuta] ANNA of Lithuania … ([1362]-25 May 1448)”"
+   }
+  ]
+ },
+ "person:DANUTEMAZ:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «DANUTÈ [Danuta] ANNA of Lithuania … ([1362]-25 May 1448)»",
+    "locatorEn": "MedLands: “DANUTÈ [Danuta] ANNA of Lithuania … ([1362]-25 May 1448)”"
+   }
+  ]
+ },
+ "person:ZIEMOWIT4MAZ:government:Mazovia:1381:1425:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «ZIEMOWIT (before 1352-5 Dec 1425).  He succeeded as Prince of Plock and Kujavia»",
+    "locatorEn": "MedLands: “ZIEMOWIT (before 1352-5 Dec 1425).  He succeeded as Prince of Plock and Kujavia”"
+   }
+  ]
+ },
+ "person:ZIEMOWIT4MAZ:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Ziemowit III & his first wife had five children: … 5. ZIEMOWIT (before 1352-5 Dec 1425)»",
+    "locatorEn": "MedLands: “Prince Ziemowit III & his first wife had five children: … 5. ZIEMOWIT (before 1352-5 Dec 1425)”"
+   }
+  ]
+ },
+ "person:ZIEMOWIT4MAZ:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Ziemowit III & his first wife had five children: … 5. ZIEMOWIT (before 1352-5 Dec 1425)»",
+    "locatorEn": "MedLands: “Prince Ziemowit III & his first wife had five children: … 5. ZIEMOWIT (before 1352-5 Dec 1425)”"
+   }
+  ]
+ },
+ "person:ZIEMOWIT4MAZ:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «ZIEMOWIT (before 1352-5 Dec 1425)»",
+    "locatorEn": "MedLands: “ZIEMOWIT (before 1352-5 Dec 1425)”"
+   }
+  ]
+ },
+ "person:ZIEMOWIT4MAZ:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «ZIEMOWIT (before 1352-5 Dec 1425)»",
+    "locatorEn": "MedLands: “ZIEMOWIT (before 1352-5 Dec 1425)”"
+   }
+  ]
+ },
+ "person:ZIEMOWIT4MAZ:spouse:ALEKSANDRAMAZ": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m ([1387]) ALEKSANDRA of Lithuania, daughter of ALGIRDAS [Olgierd] Grand Duke of Lithuania»",
+    "locatorEn": "MedLands: “m ([1387]) ALEKSANDRA of Lithuania, daughter of ALGIRDAS [Olgierd] Grand Duke of Lithuania”"
+   }
+  ]
+ },
+ "person:ALEKSANDRAMAZ:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «ALEKSANDRA of Lithuania, daughter of ALGIRDAS [Olgierd] Grand Duke of Lithuania & his second wife Iuliana Aleksandrovna of Tver [Rurikid] (-19 Jun 1434)»",
+    "locatorEn": "MedLands: “ALEKSANDRA of Lithuania, daughter of ALGIRDAS [Olgierd] Grand Duke of Lithuania & his second wife Iuliana Aleksandrovna of Tver [Rurikid] (-19 Jun 1434)”"
+   }
+  ]
+ },
+ "person:ALEKSANDRAMAZ:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «ALEKSANDRA of Lithuania … (-19 Jun 1434)»",
+    "locatorEn": "MedLands: “ALEKSANDRA of Lithuania … (-19 Jun 1434)”"
+   }
+  ]
+ },
+ "person:AMELIAMAZ:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Ziemowit & his wife had twelve children: … f) AMELIA ([1396/99]-after 17 May 1424)»",
+    "locatorEn": "MedLands: “Prince Ziemowit & his wife had twelve children: … f) AMELIA ([1396/99]-after 17 May 1424)”"
+   }
+  ]
+ },
+ "person:AMELIAMAZ:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Ziemowit & his wife had twelve children: … f) AMELIA ([1396/99]-after 17 May 1424)»",
+    "locatorEn": "MedLands: “Prince Ziemowit & his wife had twelve children: … f) AMELIA ([1396/99]-after 17 May 1424)”"
+   }
+  ]
+ },
+ "person:AMELIAMAZ:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «AMELIA ([1396/99]-after 17 May 1424)»",
+    "locatorEn": "MedLands: “AMELIA ([1396/99]-after 17 May 1424)”"
+   }
+  ]
+ },
+ "person:AMELIAMAZ:spouse:WILHELM2MEISSEN": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m (16 May 1413) WILHELM II “der Reiche” joint Markgraf von Meissen, son of FRIEDRICH III “der Strenge” joint Markgraf von Meissen»",
+    "locatorEn": "MedLands: “m (16 May 1413) WILHELM II “der Reiche” joint Markgraf von Meissen, son of FRIEDRICH III “der Strenge” joint Markgraf von Meissen”"
+   }
+  ]
+ },
+ "person:BOLESLAOJANUSZ:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Janusz & his wife had three children: … 2. BOLESŁAW [III] ([1385/86]-1428)»",
+    "locatorEn": "MedLands: “Prince Janusz & his wife had three children: … 2. BOLESŁAW [III] ([1385/86]-1428)”"
+   }
+  ]
+ },
+ "person:BOLESLAOJANUSZ:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Janusz & his wife had three children: … 2. BOLESŁAW [III] ([1385/86]-1428)»",
+    "locatorEn": "MedLands: “Prince Janusz & his wife had three children: … 2. BOLESŁAW [III] ([1385/86]-1428)”"
+   }
+  ]
+ },
+ "person:BOLESLAOJANUSZ:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «BOLESŁAW [III] ([1385/86]-1428)»",
+    "locatorEn": "MedLands: “BOLESŁAW [III] ([1385/86]-1428)”"
+   }
+  ]
+ },
+ "person:BOLESLAOJANUSZ:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «BOLESŁAW [III] ([1385/86]-1428)»",
+    "locatorEn": "MedLands: “BOLESŁAW [III] ([1385/86]-1428)”"
+   }
+  ]
+ },
+ "person:BOLESLAO4MAZ:government:Mazovia:1429:1454:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «BOLESŁAW of Mazovia, son of BOLESŁAW [III] Prince of Ciechanów and Warsaw & his wife Anna Ivanovna Holczánska (before 1421-10 Sep 1454).  He succeeded in 1428 as Prince of Warsaw, Ciechanów and Lomscha.  Prince of Plock 1444»",
+    "locatorEn": "MedLands: “BOLESŁAW of Mazovia, son of BOLESŁAW [III] Prince of Ciechanów and Warsaw & his wife Anna Ivanovna Holczánska (before 1421-10 Sep 1454).  He succeeded in 1428 as Prince of Warsaw, Ciechanów and Lomscha.  Prince of Plock 1444”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+     "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+     "locator": "MedLands: «BOLESŁAW of Mazovia, son of BOLESŁAW [III] Prince of Ciechanów and Warsaw & his wife Anna Ivanovna Holczánska (before 1421-10 Sep 1454).  He succeeded in 1428 as Prince of Warsaw, Ciechanów and Lomscha.  Prince of Plock 1444»",
+     "locatorEn": "MedLands: “BOLESŁAW of Mazovia, son of BOLESŁAW [III] Prince of Ciechanów and Warsaw & his wife Anna Ivanovna Holczánska (before 1421-10 Sep 1454).  He succeeded in 1428 as Prince of Warsaw, Ciechanów and Lomscha.  Prince of Plock 1444”"
+    }
+   ]
+  }
+ },
+ "person:BOLESLAO4MAZ:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «BOLESŁAW of Mazovia, son of BOLESŁAW [III] Prince of Ciechanów and Warsaw & his wife Anna Ivanovna Holczánska»",
+    "locatorEn": "MedLands: “BOLESŁAW of Mazovia, son of BOLESŁAW [III] Prince of Ciechanów and Warsaw & his wife Anna Ivanovna Holczánska”"
+   }
+  ]
+ },
+ "person:BOLESLAO4MAZ:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «(before 1421-10 Sep 1454)»",
+    "locatorEn": "MedLands: “(before 1421-10 Sep 1454)”"
+   }
+  ]
+ },
+ "person:BOLESLAO4MAZ:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «(before 1421-10 Sep 1454)»",
+    "locatorEn": "MedLands: “(before 1421-10 Sep 1454)”"
+   }
+  ]
+ },
+ "person:KONRAD3MAZ:government:Mazovia:1454:1503:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «KONRAD “Rudy/Rufus” (before 1448-28 Oct 1503).  He succeeded in 1462 as Prince of Warsaw, Plock, Ciechanów and Lomscha» … «JANUSZ (before 1455-16 Feb 1495).  He succeeded as Prince of Lomscha and Ciechanów»",
+    "locatorEn": "MedLands: “KONRAD “Rudy/Rufus” (before 1448-28 Oct 1503).  He succeeded in 1462 as Prince of Warsaw, Plock, Ciechanów and Lomscha” … “JANUSZ (before 1455-16 Feb 1495).  He succeeded as Prince of Lomscha and Ciechanów”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+     "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+     "locator": "MedLands: «KONRAD “Rudy/Rufus” (before 1448-28 Oct 1503).  He succeeded in 1462 as Prince of Warsaw, Plock, Ciechanów and Lomscha» … «JANUSZ (before 1455-16 Feb 1495).  He succeeded as Prince of Lomscha and Ciechanów»",
+     "locatorEn": "MedLands: “KONRAD “Rudy/Rufus” (before 1448-28 Oct 1503).  He succeeded in 1462 as Prince of Warsaw, Plock, Ciechanów and Lomscha” … “JANUSZ (before 1455-16 Feb 1495).  He succeeded as Prince of Lomscha and Ciechanów”"
+    }
+   ]
+  }
+ },
+ "person:KONRAD3MAZ:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Bolesław & his wife had eight children: … 6. KONRAD “Rudy/Rufus” (before 1448-28 Oct 1503)»",
+    "locatorEn": "MedLands: “Prince Bolesław & his wife had eight children: … 6. KONRAD “Rudy/Rufus” (before 1448-28 Oct 1503)”"
+   }
+  ]
+ },
+ "person:KONRAD3MAZ:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «KONRAD “Rudy/Rufus” (before 1448-28 Oct 1503)»",
+    "locatorEn": "MedLands: “KONRAD “Rudy/Rufus” (before 1448-28 Oct 1503)”"
+   }
+  ]
+ },
+ "person:KONRAD3MAZ:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «KONRAD “Rudy/Rufus” (before 1448-28 Oct 1503)»",
+    "locatorEn": "MedLands: “KONRAD “Rudy/Rufus” (before 1448-28 Oct 1503)”"
+   }
+  ]
+ },
+ "person:KONRAD3MAZ:spouse:ANNARADZIWILLMAZ": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m thirdly ([6 Oct 1496/2 Apr 1497]) ANNA Radziwiłł, daughter of NIKOLAI Radziwiłł Voivoide of Vilna»",
+    "locatorEn": "MedLands: “m thirdly ([6 Oct 1496/2 Apr 1497]) ANNA Radziwiłł, daughter of NIKOLAI Radziwiłł Voivoide of Vilna”"
+   }
+  ]
+ },
+ "person:ANNARADZIWILLMAZ:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «ANNA Radziwiłł, daughter of NIKOLAI Radziwiłł Voivoide of Vilna & his first wife Zofia Anna Monwid (1476-Liw 22 Mar 1522)»",
+    "locatorEn": "MedLands: “ANNA Radziwiłł, daughter of NIKOLAI Radziwiłł Voivoide of Vilna & his first wife Zofia Anna Monwid (1476-Liw 22 Mar 1522)”"
+   }
+  ]
+ },
+ "person:ANNARADZIWILLMAZ:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «ANNA Radziwiłł … (1476-Liw 22 Mar 1522)»",
+    "locatorEn": "MedLands: “ANNA Radziwiłł … (1476-Liw 22 Mar 1522)”"
+   }
+  ]
+ },
+ "person:STANISLAOMAZ:government:Mazovia:1503:1524:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «STANISŁAW (17 May 1501-8 Aug 1524).  He succeeded as Prince of Warsaw, Ciechanów, Lomscha and Novgorod»",
+    "locatorEn": "MedLands: “STANISŁAW (17 May 1501-8 Aug 1524).  He succeeded as Prince of Warsaw, Ciechanów, Lomscha and Novgorod”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+     "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+     "locator": "MedLands: «STANISŁAW (17 May 1501-8 Aug 1524).  He succeeded as Prince of Warsaw, Ciechanów, Lomscha and Novgorod»",
+     "locatorEn": "MedLands: “STANISŁAW (17 May 1501-8 Aug 1524).  He succeeded as Prince of Warsaw, Ciechanów, Lomscha and Novgorod”"
+    }
+   ]
+  }
+ },
+ "person:STANISLAOMAZ:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Konrad & his third wife had four children: … c) STANISŁAW (17 May 1501-8 Aug 1524)»",
+    "locatorEn": "MedLands: “Prince Konrad & his third wife had four children: … c) STANISŁAW (17 May 1501-8 Aug 1524)”"
+   }
+  ]
+ },
+ "person:STANISLAOMAZ:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Konrad & his third wife had four children: … c) STANISŁAW (17 May 1501-8 Aug 1524)»",
+    "locatorEn": "MedLands: “Prince Konrad & his third wife had four children: … c) STANISŁAW (17 May 1501-8 Aug 1524)”"
+   }
+  ]
+ },
+ "person:STANISLAOMAZ:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «STANISŁAW (17 May 1501-8 Aug 1524)»",
+    "locatorEn": "MedLands: “STANISŁAW (17 May 1501-8 Aug 1524)”"
+   }
+  ]
+ },
+ "person:STANISLAOMAZ:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «STANISŁAW (17 May 1501-8 Aug 1524)»",
+    "locatorEn": "MedLands: “STANISŁAW (17 May 1501-8 Aug 1524)”"
+   }
+  ]
+ },
+ "person:JANUSZ3MAZ:government:Mazovia:1503:1524:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «JANUSZ (1502-9/10 Mar 1526).  He succeeded as Prince of Warsaw, Ciechanów, Lomscha and Novgorod»",
+    "locatorEn": "MedLands: “JANUSZ (1502-9/10 Mar 1526).  He succeeded as Prince of Warsaw, Ciechanów, Lomscha and Novgorod”"
+   }
+  ]
+ },
+ "person:JANUSZ3MAZ:government:Mazovia:1524:1526:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «JANUSZ (1502-9/10 Mar 1526).  He succeeded as Prince of Warsaw, Ciechanów, Lomscha and Novgorod» … «STANISŁAW (17 May 1501-8 Aug 1524)» … «PRINCES OF MAZOVIA 1248-1526»",
+    "locatorEn": "MedLands: “JANUSZ (1502-9/10 Mar 1526).  He succeeded as Prince of Warsaw, Ciechanów, Lomscha and Novgorod” … “STANISŁAW (17 May 1501-8 Aug 1524)” … “PRINCES OF MAZOVIA 1248-1526”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+     "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+     "locator": "MedLands: «JANUSZ (1502-9/10 Mar 1526).  He succeeded as Prince of Warsaw, Ciechanów, Lomscha and Novgorod» … «STANISŁAW (17 May 1501-8 Aug 1524)» … «PRINCES OF MAZOVIA 1248-1526»",
+     "locatorEn": "MedLands: “JANUSZ (1502-9/10 Mar 1526).  He succeeded as Prince of Warsaw, Ciechanów, Lomscha and Novgorod” … “STANISŁAW (17 May 1501-8 Aug 1524)” … “PRINCES OF MAZOVIA 1248-1526”"
+    }
+   ]
+  }
+ },
+ "person:JANUSZ3MAZ:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Konrad & his third wife had four children: … d) JANUSZ (1502-9/10 Mar 1526)»",
+    "locatorEn": "MedLands: “Prince Konrad & his third wife had four children: … d) JANUSZ (1502-9/10 Mar 1526)”"
+   }
+  ]
+ },
+ "person:JANUSZ3MAZ:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Konrad & his third wife had four children: … d) JANUSZ (1502-9/10 Mar 1526)»",
+    "locatorEn": "MedLands: “Prince Konrad & his third wife had four children: … d) JANUSZ (1502-9/10 Mar 1526)”"
+   }
+  ]
+ },
+ "person:JANUSZ3MAZ:birth": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «JANUSZ (1502-9/10 Mar 1526)»",
+    "locatorEn": "MedLands: “JANUSZ (1502-9/10 Mar 1526)”"
+   }
+  ]
+ },
+ "person:JANUSZ3MAZ:death": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «JANUSZ (1502-9/10 Mar 1526)»",
+    "locatorEn": "MedLands: “JANUSZ (1502-9/10 Mar 1526)”"
+   }
+  ]
+ },
+ "person:KONRAD1MAZ:government:Mazovia:1202:1247:Duque": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He succeeded in 1202 as KONRAD I Prince of Mazovia, Kujavia, Sieradz and Łęczyca» … «including the conquest of Krakow in 1229» … «KONRAD ([1187/88]-31 Aug 1247)»",
+    "locatorEn": "MedLands: “He succeeded in 1202 as KONRAD I Prince of Mazovia, Kujavia, Sieradz and Łęczyca” … “including the conquest of Krakow in 1229” … “KONRAD ([1187/88]-31 Aug 1247)”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+     "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+     "locator": "MedLands: «He succeeded in 1202 as KONRAD I Prince of Mazovia, Kujavia, Sieradz and Łęczyca» … «including the conquest of Krakow in 1229» … «KONRAD ([1187/88]-31 Aug 1247)»",
+     "locatorEn": "MedLands: “He succeeded in 1202 as KONRAD I Prince of Mazovia, Kujavia, Sieradz and Łęczyca” … “including the conquest of Krakow in 1229” … “KONRAD ([1187/88]-31 Aug 1247)”"
+    }
+   ]
+  }
+ },
+ "person:KONRAD1MAZ:spouse:AGAFIAMAZ": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m (1207) AGAFIA Sviatoslavna, daughter of SVIATOSLAV Igorievich Prince of Novgorod-Sieviersk»",
+    "locatorEn": "MedLands: “m (1207) AGAFIA Sviatoslavna, daughter of SVIATOSLAV Igorievich Prince of Novgorod-Sieviersk”"
+   }
+  ]
+ },
+ "person:CASIM1KUY:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «with the consent of “uxore mea Agafia filiisque meis Bolezlao, Kazimiro, Semovito”, by charter dated Jun 1230»",
+    "locatorEn": "MedLands: “with the consent of “uxore mea Agafia filiisque meis Bolezlao, Kazimiro, Semovito”, by charter dated Jun 1230”"
+   }
+  ]
+ },
+ "person:CIMBURGISMAZ:father": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Ziemowit & his wife had twelve children: … c) CIMBURKA (Warszawa [1394/97]-Türnitz 28 Sep 1429, bur Lilienfeld Stiftskirche)» … «The Necrologium Austriacum refers to the wife of Duke Ernst as “des hertzog von der Nasaw tochter…fraw Cinburga von Polen”»",
+    "locatorEn": "MedLands: “Prince Ziemowit & his wife had twelve children: … c) CIMBURKA (Warszawa [1394/97]-Türnitz 28 Sep 1429, bur Lilienfeld Stiftskirche)” … “The Necrologium Austriacum refers to the wife of Duke Ernst as “des hertzog von der Nasaw tochter…fraw Cinburga von Polen””"
+   }
+  ]
+ },
+ "person:CIMBURGISMAZ:mother": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m ([1387]) ALEKSANDRA of Lithuania … Prince Ziemowit & his wife had twelve children: … c) CIMBURKA»",
+    "locatorEn": "MedLands: “m ([1387]) ALEKSANDRA of Lithuania … Prince Ziemowit & his wife had twelve children: … c) CIMBURKA”"
+   }
+  ]
+ },
+ "person:WILHELM2MEISSEN:spouse:AMELIAMAZ": {
+  "reviewedAt": "2026-12-16",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland (príncipes de Mazovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «AMELIA ([1396/99]-after 17 May 1424).  m (16 May 1413) WILHELM II “der Reiche” joint Markgraf von Meissen»",
+    "locatorEn": "MedLands: “AMELIA ([1396/99]-after 17 May 1424).  m (16 May 1413) WILHELM II “der Reiche” joint Markgraf von Meissen”"
+   }
+  ]
+ }
+}
