@@ -1,0 +1,1299 @@
+{
+ "person:BEATRIZPORTCAST:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica · Beatriz de Portugal",
+    "url": "https://historia-hispanica.rah.es/biografias/5735-beatriz-de-portugal",
+    "locator": "RAH: «Fue la única hija de Fernando I de Portugal y Leonor Téllez de Meneses» … «Nació en Coimbra durante el cerco castellano de la ciudad por las tropas de Enrique II»",
+    "locatorEn": "RAH: “Fue la única hija de Fernando I de Portugal y Leonor Téllez de Meneses” … “Nació en Coimbra durante el cerco castellano de la ciudad por las tropas de Enrique II”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Portugal (reyes de Portugal)",
+    "url": "https://fmg.ac/Projects/MedLands/PORTUGAL.htm",
+    "locator": "MedLands: «Infanta dona BRITES de Portugal (Coimbra end 1372-Madrigal after 24 Dec 1406 maybe [1409], bur Toledo Cathedral)» … «la Infanta Doña Beatriz fija del Rey Don Ferrando de Portugal é de la Reyna Doña Leonor su muger»",
+    "locatorEn": "MedLands: “Infanta dona BRITES de Portugal (Coimbra end 1372-Madrigal after 24 Dec 1406 maybe [1409], bur Toledo Cathedral)” … “la Infanta Doña Beatriz fija del Rey Don Ferrando de Portugal é de la Reyna Doña Leonor su muger”"
+   }
+  ]
+ },
+ "person:BEATRIZPORTCAST:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica · Beatriz de Portugal",
+    "url": "https://historia-hispanica.rah.es/biografias/5735-beatriz-de-portugal",
+    "locator": "RAH: «Fue la única hija de Fernando I de Portugal y Leonor Téllez de Meneses»",
+    "locatorEn": "RAH: “Fue la única hija de Fernando I de Portugal y Leonor Téllez de Meneses”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Portugal (reyes de Portugal)",
+    "url": "https://fmg.ac/Projects/MedLands/PORTUGAL.htm",
+    "locator": "MedLands: «la Infanta Doña Beatriz fija del Rey Don Ferrando de Portugal é de la Reyna Doña Leonor su muger»",
+    "locatorEn": "MedLands: “la Infanta Doña Beatriz fija del Rey Don Ferrando de Portugal é de la Reyna Doña Leonor su muger”"
+   }
+  ]
+ },
+ "person:BEATRIZPORTCAST:spouse:JUAN1CAST": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica · Beatriz de Portugal",
+    "url": "https://historia-hispanica.rah.es/biografias/5735-beatriz-de-portugal",
+    "locator": "RAH: «en mayo se celebra la boda real en Badajoz» … «Aún vive en 1419 … es presumible que la fecha de su fallecimiento se sitúe en torno a 1420»",
+    "locatorEn": "RAH: “en mayo se celebra la boda real en Badajoz” … “Aún vive en 1419 … es presumible que la fecha de su fallecimiento se sitúe en torno a 1420”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Castilla (reyes de Castilla y León)",
+    "url": "https://fmg.ac/Projects/MedLands/CASTILE.htm",
+    "locator": "MedLands: «m secondly (Elvas 14 May 1383) Infanta dona BRITES de Portugal, daughter of FERNANDO I King of Portugal & his wife Leonor Téllez de Meneses (Coimbra end 1372-Madrigal after 24 Dec 1406 maybe [1409], bur Toledo Cathedral)» … «She succeeded her father in 1383 as dona BRITES Queen of Portugal. Deposed 1383.»",
+    "locatorEn": "MedLands: “m secondly (Elvas 14 May 1383) Infanta dona BRITES de Portugal, daughter of FERNANDO I King of Portugal & his wife Leonor Téllez de Meneses (Coimbra end 1372-Madrigal after 24 Dec 1406 maybe [1409], bur Toledo Cathedral)” … “She succeeded her father in 1383 as dona BRITES Queen of Portugal. Deposed 1383.”"
+   }
+  ]
+ },
+ "person:LEONORCASTINF:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Castilla (reyes de Castilla y León)",
+    "url": "https://fmg.ac/Projects/MedLands/CASTILE.htm",
+    "locator": "MedLands: «Infanta doña [LEONOR] de Castilla y León (Cuellar 13 Sep 1382-young)» … «la Reyna Doña Leonor died en la villa de Cuellar de parto de una fija...la qual vivió poco tiempo despues»",
+    "locatorEn": "MedLands: “Infanta doña [LEONOR] de Castilla y León (Cuellar 13 Sep 1382-young)” … “la Reyna Doña Leonor died en la villa de Cuellar de parto de una fija...la qual vivió poco tiempo despues”"
+   }
+  ]
+ },
+ "person:LEONORCASTINF:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Castilla (reyes de Castilla y León)",
+    "url": "https://fmg.ac/Projects/MedLands/CASTILE.htm",
+    "locator": "MedLands: «la Reyna Doña Leonor died en la villa de Cuellar de parto de una fija...la qual vivió poco tiempo despues»",
+    "locatorEn": "MedLands: “la Reyna Doña Leonor died en la villa de Cuellar de parto de una fija...la qual vivió poco tiempo despues”"
+   }
+  ]
+ },
+ "person:LEONORCASTINF:birth": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Castilla (reyes de Castilla y León)",
+    "url": "https://fmg.ac/Projects/MedLands/CASTILE.htm",
+    "locator": "MedLands: «Infanta doña [LEONOR] de Castilla y León (Cuellar 13 Sep 1382-young)»",
+    "locatorEn": "MedLands: “Infanta doña [LEONOR] de Castilla y León (Cuellar 13 Sep 1382-young)”"
+   }
+  ]
+ },
+ "person:JUANACASTINF:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Castilla (reyes de Castilla y León)",
+    "url": "https://fmg.ac/Projects/MedLands/CASTILE.htm",
+    "locator": "MedLands: «Infanta JUANA de Castilla y León (before 26 Jan 1367-before 29 May 1374)» … «de la Reyna Doña Juana mi muger, é de los Infantes Don Juan é Doña Leonor é Doña Juana mios fijos é suyos de la dicha Reyna Doña Juana mi muger, by charter dated 26 Jan 1367»",
+    "locatorEn": "MedLands: “Infanta JUANA de Castilla y León (before 26 Jan 1367-before 29 May 1374)” … “de la Reyna Doña Juana mi muger, é de los Infantes Don Juan é Doña Leonor é Doña Juana mios fijos é suyos de la dicha Reyna Doña Juana mi muger, by charter dated 26 Jan 1367”"
+   }
+  ]
+ },
+ "person:JUANACASTINF:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Castilla (reyes de Castilla y León)",
+    "url": "https://fmg.ac/Projects/MedLands/CASTILE.htm",
+    "locator": "MedLands: «de la Reyna Doña Juana mi muger, é de los Infantes Don Juan é Doña Leonor é Doña Juana mios fijos é suyos de la dicha Reyna Doña Juana mi muger»",
+    "locatorEn": "MedLands: “de la Reyna Doña Juana mi muger, é de los Infantes Don Juan é Doña Leonor é Doña Juana mios fijos é suyos de la dicha Reyna Doña Juana mi muger”"
+   }
+  ]
+ },
+ "person:ODONPOZ:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «ODON ([1141/49]-20 Apr 1194)» … «He succeeded in 1177 as ODON Prince of Posen and Kalisch»",
+    "locatorEn": "MedLands: “ODON ([1141/49]-20 Apr 1194)” … “He succeeded in 1177 as ODON Prince of Posen and Kalisch”"
+   }
+  ]
+ },
+ "person:ODONPOZ:spouse:VIACHESLAVAPOZ": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m (after 1184) VIACHESLAVA Iaroslavna, daughter of IAROSLAV Vladimirkovich \"Osmomysl\" Prince of Galich & his first wife Olga Iurievna of Kiev (-after 1200)»",
+    "locatorEn": "MedLands: “m (after 1184) VIACHESLAVA Iaroslavna, daughter of IAROSLAV Vladimirkovich \"Osmomysl\" Prince of Galich & his first wife Olga Iurievna of Kiev (-after 1200)”"
+   }
+  ]
+ },
+ "person:VIACHESLAVAPOZ:spouse:ODONPOZ": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m (after 1184) VIACHESLAVA Iaroslavna, daughter of IAROSLAV Vladimirkovich \"Osmomysl\" Prince of Galich» … «Baumgarten cites another Polish source which names her and records that she survived her husband»",
+    "locatorEn": "MedLands: “m (after 1184) VIACHESLAVA Iaroslavna, daughter of IAROSLAV Vladimirkovich \"Osmomysl\" Prince of Galich” … “Baumgarten cites another Polish source which names her and records that she survived her husband”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Rus (príncipes rurikidas de Galitzia)",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «VIACHESLAVA Iaroslavna (-after 1200)» … «m (after 1184) ODON Prince of Posen, son of MIESZKO III \"Stary/the Old\" Prince of Greater Poland»",
+    "locatorEn": "MedLands: “VIACHESLAVA Iaroslavna (-after 1200)” … “m (after 1184) ODON Prince of Posen, son of MIESZKO III \"Stary/the Old\" Prince of Greater Poland”"
+   }
+  ]
+ },
+ "person:EDUVIGESODONIC:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m ([1218/20]) HEDWIG, daughter of --- (-29 Dec 1249)»",
+    "locatorEn": "MedLands: “m ([1218/20]) HEDWIG, daughter of --- (-29 Dec 1249)”"
+   }
+  ]
+ },
+ "person:EDUVIGESODONIC:spouse:ODONIC": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m ([1218/20]) HEDWIG, daughter of --- (-29 Dec 1249)» … «with the consent of \" uxoris mee Hedewigis et filiorum meorum Primizlai et Bolezlai \" by charter dated 1233»",
+    "locatorEn": "MedLands: “m ([1218/20]) HEDWIG, daughter of --- (-29 Dec 1249)” … “with the consent of \" uxoris mee Hedewigis et filiorum meorum Primizlai et Bolezlai \" by charter dated 1233”"
+   }
+  ]
+ },
+ "person:SALOMEAGNIEZNO:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «SALOMEA (before 1236-[Apr 1267/1274])» … «The Chronica principum Polonie records that \" Conradus \" married \" sororem Prymslonis, ducis GneznensisSalomea \"»",
+    "locatorEn": "MedLands: “SALOMEA (before 1236-[Apr 1267/1274])” … “The Chronica principum Polonie records that \" Conradus \" married \" sororem Prymslonis, ducis GneznensisSalomea \"”"
+   }
+  ]
+ },
+ "person:SALOMEAGNIEZNO:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Władysław & his wife had four children» … «SALOMEA (before 1236-[Apr 1267/1274])»",
+    "locatorEn": "MedLands: “Prince Władysław & his wife had four children” … “SALOMEA (before 1236-[Apr 1267/1274])”"
+   }
+  ]
+ },
+ "person:SALOMEAGNIEZNO:spouse:KONRAD1GLOGOW": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m ([1249/51]) as his first wife, KONRAD I Herzog von Glogau, son of HEINRICH II Duke of Lower Silesia, Krakow and Greater Poland & his wife Anna of Bohemia»",
+    "locatorEn": "MedLands: “m ([1249/51]) as his first wife, KONRAD I Herzog von Glogau, son of HEINRICH II Duke of Lower Silesia, Krakow and Greater Poland & his wife Anna of Bohemia”"
+   }
+  ]
+ },
+ "person:KONRAD1GLOGOW:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «KONRAD ([1228/31]-[6 Aug 1273/1274], bur Glogau St Marie)» … «Conradum Glogoviensem duces … as the four sons of Heinrich II & his wife» … «He succeeded in 1241 as KONRAD I Duke of Glogau. Bishop of Passau, resigned 1250.»",
+    "locatorEn": "MedLands: “KONRAD ([1228/31]-[6 Aug 1273/1274], bur Glogau St Marie)” … “Conradum Glogoviensem duces … as the four sons of Heinrich II & his wife” … “He succeeded in 1241 as KONRAD I Duke of Glogau. Bishop of Passau, resigned 1250.”"
+   }
+  ]
+ },
+ "person:KONRAD1GLOGOW:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «Conradum Glogoviensem duces … as the four sons of Heinrich II & his wife»",
+    "locatorEn": "MedLands: “Conradum Glogoviensem duces … as the four sons of Heinrich II & his wife”"
+   }
+  ]
+ },
+ "person:KONRAD1GLOGOW:spouse:SALOMEAGNIEZNO": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m ([1249/51]) as his first wife, KONRAD I Herzog von Glogau, son of HEINRICH II Duke of Lower Silesia»",
+    "locatorEn": "MedLands: “m ([1249/51]) as his first wife, KONRAD I Herzog von Glogau, son of HEINRICH II Duke of Lower Silesia”"
+   }
+  ]
+ },
+ "person:EUFEMIAGNIEZNO:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «EUFEMIA (-15 Feb after 1281)» … «refers to the wife of \" Vlodeslaus duces Ratheborgenses \" as \" filia ducis Gneznensis Loczislai filii Odonis \" without naming her»",
+    "locatorEn": "MedLands: “EUFEMIA (-15 Feb after 1281)” … “refers to the wife of \" Vlodeslaus duces Ratheborgenses \" as \" filia ducis Gneznensis Loczislai filii Odonis \" without naming her”"
+   }
+  ]
+ },
+ "person:EUFEMIAGNIEZNO:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Władysław & his wife had four children» … «EUFEMIA (-15 Feb after 1281)»",
+    "locatorEn": "MedLands: “Prince Władysław & his wife had four children” … “EUFEMIA (-15 Feb after 1281)”"
+   }
+  ]
+ },
+ "person:EUFEMIAGNIEZNO:spouse:WLADYSLAWOPOLE": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m (1251) WLADISLAW Duke of Oppeln, son of KASIMIR I Duke of Oppeln [Piast] & his wife Viola --- (-27 Aug or 13 Nov [1281/82])»",
+    "locatorEn": "MedLands: “m (1251) WLADISLAW Duke of Oppeln, son of KASIMIR I Duke of Oppeln [Piast] & his wife Viola --- (-27 Aug or 13 Nov [1281/82])”"
+   }
+  ]
+ },
+ "person:WLADYSLAWOPOLE:spouse:EUFEMIAGNIEZNO": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m (1251) WLADISLAW Duke of Oppeln, son of KASIMIR I Duke of Oppeln [Piast] & his wife Viola --- (-27 Aug or 13 Nov [1281/82])»",
+    "locatorEn": "MedLands: “m (1251) WLADISLAW Duke of Oppeln, son of KASIMIR I Duke of Oppeln [Piast] & his wife Viola --- (-27 Aug or 13 Nov [1281/82])”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «WLADISLAW (-18 May or 27 Aug [1281/82])» … «names \" Mesico Crassus et Vlodeslaus duces Ratheborgenses \" as sons of \" Casimirus \"» … «He succeeded as WLADISLAW Duke of Oppeln»",
+    "locatorEn": "MedLands: “WLADISLAW (-18 May or 27 Aug [1281/82])” … “names \" Mesico Crassus et Vlodeslaus duces Ratheborgenses \" as sons of \" Casimirus \"” … “He succeeded as WLADISLAW Duke of Oppeln”"
+   }
+  ]
+ },
+ "person:ELZBIETAKALISZ:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «ELŹBIETA (1263-28 Sep 1304)» … «record the birth in 1263 of \" Elizabet filia ducis Bolezlai ducis maioris Polonie \"»",
+    "locatorEn": "MedLands: “ELŹBIETA (1263-28 Sep 1304)” … “record the birth in 1263 of \" Elizabet filia ducis Bolezlai ducis maioris Polonie \"”"
+   }
+  ]
+ },
+ "person:ELZBIETAKALISZ:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Bolesław & his wife had three children» … «ELŹBIETA (1263-28 Sep 1304)»",
+    "locatorEn": "MedLands: “Prince Bolesław & his wife had three children” … “ELŹBIETA (1263-28 Sep 1304)”"
+   }
+  ]
+ },
+ "person:ELZBIETAKALISZ:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «ELŹBIETA (1263-28 Sep 1304)» … «record the death in 1304 of \" Elizabeth ducissa Silesie, mater filiorum Henrici V \"»",
+    "locatorEn": "MedLands: “ELŹBIETA (1263-28 Sep 1304)” … “record the death in 1304 of \" Elizabeth ducissa Silesie, mater filiorum Henrici V \"”"
+   }
+  ]
+ },
+ "person:ELZBIETAKALISZ:spouse:ENRIQUE5LEGNICA": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m ([1273/79]) HEINRICH von Liegnitz, son of BOLESLAW II \"Rogatka\" Duke of Silesia, Liegnitz and Glogau & his first wife Hedwig von Anhalt ([1248]-22 Feb 1296)»",
+    "locatorEn": "MedLands: “m ([1273/79]) HEINRICH von Liegnitz, son of BOLESLAW II \"Rogatka\" Duke of Silesia, Liegnitz and Glogau & his first wife Hedwig von Anhalt ([1248]-22 Feb 1296)”"
+   }
+  ]
+ },
+ "person:ENRIQUE5LEGNICA:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «HEINRICH ([1248]-22 Feb 1296)» … «He succeeded in 1278 as HEINRICH V \"the Fat\" Duke of Liegnitz» … «records the death \" 1296 in festo kathedre sancti Petri apostolic \" of \" Heinricus V Slezie dux \"»",
+    "locatorEn": "MedLands: “HEINRICH ([1248]-22 Feb 1296)” … “He succeeded in 1278 as HEINRICH V \"the Fat\" Duke of Liegnitz” … “records the death \" 1296 in festo kathedre sancti Petri apostolic \" of \" Heinricus V Slezie dux \"”"
+   }
+  ]
+ },
+ "person:ENRIQUE5LEGNICA:spouse:ELZBIETAKALISZ": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «m ([1273/79]) ELŹBIETA of Poland, daughter of BOLESŁAW \"Poboźny/the Pious\" Prince of Kalisch, Gnesen and Greater Poland & his wife Jolán [Helena] of Hungary»",
+    "locatorEn": "MedLands: “m ([1273/79]) ELŹBIETA of Poland, daughter of BOLESŁAW \"Poboźny/the Pious\" Prince of Kalisch, Gnesen and Greater Poland & his wife Jolán [Helena] of Hungary”"
+   }
+  ]
+ },
+ "person:ANNAKALISZ:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «ANNA (1278-). The Annales Polonorum record the birth in 1276 of \" Anna \" daughter of \" Ioheleth uxor Bolezlay» … «Nun at St Clara, Gnesen.»",
+    "locatorEn": "MedLands: “ANNA (1278-). The Annales Polonorum record the birth in 1276 of \" Anna \" daughter of \" Ioheleth uxor Bolezlay” … “Nun at St Clara, Gnesen.”"
+   }
+  ]
+ },
+ "person:ANNAKALISZ:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «record the birth in 1276 of \" Anna \" daughter of \" Ioheleth uxor Bolezlay»",
+    "locatorEn": "MedLands: “record the birth in 1276 of \" Anna \" daughter of \" Ioheleth uxor Bolezlay”"
+   }
+  ]
+ },
+ "person:KONSTANCJAPREM:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «KONSTANCJA ([1245/46]-8 Oct 1281)» … «names \" Constanciam filiam Primizlai ducis \" as wife of \" Conradum [filium Iohannis] \", specifying that her dowry was \" magna parte terre iuxta Wartam \"»",
+    "locatorEn": "MedLands: “KONSTANCJA ([1245/46]-8 Oct 1281)” … “names \" Constanciam filiam Primizlai ducis \" as wife of \" Conradum [filium Iohannis] \", specifying that her dowry was \" magna parte terre iuxta Wartam \"”"
+   }
+  ]
+ },
+ "person:KONSTANCJAPREM:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandeburgo (margraves ascanios)",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «KONSTANCJA of Poland, daughter of PRZEMYSŁ I Prince of Poznan, Kalisch and Gniezien [Piast] & his wife Elisabeth von Schlesien [Piast] ([1245/46]-8 Oct 1281)»",
+    "locatorEn": "MedLands: “KONSTANCJA of Poland, daughter of PRZEMYSŁ I Prince of Poznan, Kalisch and Gniezien [Piast] & his wife Elisabeth von Schlesien [Piast] ([1245/46]-8 Oct 1281)”"
+   }
+  ]
+ },
+ "person:KONSTANCJAPREM:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «KONSTANCJA ([1245/46]-8 Oct 1281)»",
+    "locatorEn": "MedLands: “KONSTANCJA ([1245/46]-8 Oct 1281)”"
+   }
+  ]
+ },
+ "person:KONSTANCJAPREM:spouse:KONRADBRAND": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m (Papal dispensation 4 o 19 Dec 1255, Zantoch 1260) KONRAD von Brandenburg, son of JOHANN I Markgraf von Brandenburg & his first wife Sophie of Denmark»",
+    "locatorEn": "MedLands: “m (Papal dispensation 4 o 19 Dec 1255, Zantoch 1260) KONRAD von Brandenburg, son of JOHANN I Markgraf von Brandenburg & his first wife Sophie of Denmark”"
+   }
+  ]
+ },
+ "person:KONRADBRAND:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandeburgo (margraves ascanios)",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «KONRAD von Brandenburg ([1236/45]-Schwedt [15 Mar/21 May] 1304, bur Kloster Chorin)» … «names (in order) \" IohannemOttonemConradumEricum \" as sons of \" Iohannes \" and his wife Sophia»",
+    "locatorEn": "MedLands: “KONRAD von Brandenburg ([1236/45]-Schwedt [15 Mar/21 May] 1304, bur Kloster Chorin)” … “names (in order) \" IohannemOttonemConradumEricum \" as sons of \" Iohannes \" and his wife Sophia”"
+   }
+  ]
+ },
+ "person:KONRADBRAND:government:Brandeburgo:1266:1304:Margrave": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandeburgo (margraves ascanios)",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «He succeeded his father in [1266/67] as KONRAD joint Markgraf von Brandenburg, jointly with his brothers» … «KONRAD von Brandenburg ([1236/45]-Schwedt [15 Mar/21 May] 1304, bur Kloster Chorin)»",
+    "locatorEn": "MedLands: “He succeeded his father in [1266/67] as KONRAD joint Markgraf von Brandenburg, jointly with his brothers” … “KONRAD von Brandenburg ([1236/45]-Schwedt [15 Mar/21 May] 1304, bur Kloster Chorin)”"
+   }
+  ]
+ },
+ "person:KONRADBRAND:spouse:KONSTANCJAPREM": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandeburgo (margraves ascanios)",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «m (Papal dispensation 4 o 19 Dec 1255, Zantoch 1260) KONSTANCJA of Poland, daughter of PRZEMYSŁ I Prince of Poznan, Kalisch and Gniezien»",
+    "locatorEn": "MedLands: “m (Papal dispensation 4 o 19 Dec 1255, Zantoch 1260) KONSTANCJA of Poland, daughter of PRZEMYSŁ I Prince of Poznan, Kalisch and Gniezien”"
+   }
+  ]
+ },
+ "person:LUTGARDAMECK:spouse:PREM2": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Mecklemburgo (señores de Mecklemburgo)",
+    "url": "https://fmg.ac/Projects/MedLands/MECKLENBURG.htm",
+    "locator": "MedLands: «LUITGARD von Mecklenburg ([1261]-murdered [9 Nov] 1283, bur Gnesen)» … «arranged the marriage of filiam suam Lutgardam and Pribizlao duci Gnesensi regni Poloniæ, adding that her husband strangled her after nine years of marriage» … «m (Stettin [1273]) as his first wife, PRZEMYSŁ of Poland»",
+    "locatorEn": "MedLands: “LUITGARD von Mecklenburg ([1261]-murdered [9 Nov] 1283, bur Gnesen)” … “arranged the marriage of filiam suam Lutgardam and Pribizlao duci Gnesensi regni Poloniæ, adding that her husband strangled her after nine years of marriage” … “m (Stettin [1273]) as his first wife, PRZEMYSŁ of Poland”"
+   }
+  ]
+ },
+ "person:MARGBRANDPREM:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandeburgo (margraves ascanios)",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «MARGARETA ([1273/81]-1 May 1315, bur Ratzeburg Cathedral)» … «records that \" Albertusfrater Ottonis longi \" had two daughters, of whom the younger married \" duci de Lawemburg \"»",
+    "locatorEn": "MedLands: “MARGARETA ([1273/81]-1 May 1315, bur Ratzeburg Cathedral)” … “records that \" Albertusfrater Ottonis longi \" had two daughters, of whom the younger married \" duci de Lawemburg \"”"
+   }
+  ]
+ },
+ "person:MARGBRANDPREM:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandeburgo (margraves ascanios)",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «MARGARETA ([1273/81]-1 May 1315, bur Ratzeburg Cathedral)»",
+    "locatorEn": "MedLands: “MARGARETA ([1273/81]-1 May 1315, bur Ratzeburg Cathedral)”"
+   }
+  ]
+ },
+ "person:MARGBRANDPREM:spouse:PREM2": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m thirdly (before 19 Apr 1293) as her first husband, MARGARETA von Brandenburg, daughter of ALBRECHT III Markgraf von Brandenburg & his wife Mathilde of Denmark ([1273/81]-1 May 1315, bur Ratzeburg Cathedral)» … «a later passage clarifying that she was \" Margaretam relictam regis de Kalys \"»",
+    "locatorEn": "MedLands: “m thirdly (before 19 Apr 1293) as her first husband, MARGARETA von Brandenburg, daughter of ALBRECHT III Markgraf von Brandenburg & his wife Mathilde of Denmark ([1273/81]-1 May 1315, bur Ratzeburg Cathedral)” … “a later passage clarifying that she was \" Margaretam relictam regis de Kalys \"”"
+   }
+  ]
+ },
+ "person:ENRIQUE2SIL:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «HEINRICH of Lower Silesia, son of HEINRICH I Duke of Lower Silesia, Krakow and Greater Poland & his wife Hedwig von Andechs-Merano ([1196]-killed in battle near Liegnitz 9 Apr 1241, bur Breslau Franciscan Church)» … «He succeeded his father in 1238 as HEINRICH II Duke of Lower Silesia, Krakow and Greater Poland»",
+    "locatorEn": "MedLands: “HEINRICH of Lower Silesia, son of HEINRICH I Duke of Lower Silesia, Krakow and Greater Poland & his wife Hedwig von Andechs-Merano ([1196]-killed in battle near Liegnitz 9 Apr 1241, bur Breslau Franciscan Church)” … “He succeeded his father in 1238 as HEINRICH II Duke of Lower Silesia, Krakow and Greater Poland”"
+   }
+  ]
+ },
+ "person:ENRIQUE2SIL:spouse:ANABOHSIL": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «m ([1214/18]) ANNA of Bohemia, daughter of PŘEMYSL OTAKAR I King of Bohemia & his second wife Konstancia of Hungary ([1201/04]-23 Jun 1265, bur St Clara, Trebnitz)»",
+    "locatorEn": "MedLands: “m ([1214/18]) ANNA of Bohemia, daughter of PŘEMYSL OTAKAR I King of Bohemia & his second wife Konstancia of Hungary ([1201/04]-23 Jun 1265, bur St Clara, Trebnitz)”"
+   }
+  ]
+ },
+ "person:ANABOHSIL:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «ANNA of Bohemia, daughter of PŘEMYSL OTAKAR I King of Bohemia & his second wife Konstancia of Hungary ([1201/04]-23 Jun 1265, bur St Clara, Trebnitz)» … «names \" Anna sorore regis Boemie monoculi \" as wife of Duke Heinrich II»",
+    "locatorEn": "MedLands: “ANNA of Bohemia, daughter of PŘEMYSL OTAKAR I King of Bohemia & his second wife Konstancia of Hungary ([1201/04]-23 Jun 1265, bur St Clara, Trebnitz)” … “names \" Anna sorore regis Boemie monoculi \" as wife of Duke Heinrich II”"
+   }
+  ]
+ },
+ "person:ANABOHSIL:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «daughter of PŘEMYSL OTAKAR I King of Bohemia & his second wife Konstancia of Hungary»",
+    "locatorEn": "MedLands: “daughter of PŘEMYSL OTAKAR I King of Bohemia & his second wife Konstancia of Hungary”"
+   }
+  ]
+ },
+ "person:ANABOHSIL:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «([1201/04]-23 Jun 1265, bur St Clara, Trebnitz)» … «name \" Anna ducissa, filia regis Bohemis, coniunx ducis Henrici \", specify that she found the monastery of St Clara, died in 1265»",
+    "locatorEn": "MedLands: “([1201/04]-23 Jun 1265, bur St Clara, Trebnitz)” … “name \" Anna ducissa, filia regis Bohemis, coniunx ducis Henrici \", specify that she found the monastery of St Clara, died in 1265”"
+   }
+  ]
+ },
+ "person:ANABOHSIL:spouse:ENRIQUE2SIL": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «m ([1214/18]) ANNA of Bohemia, daughter of PŘEMYSL OTAKAR I King of Bohemia»",
+    "locatorEn": "MedLands: “m ([1214/18]) ANNA of Bohemia, daughter of PŘEMYSL OTAKAR I King of Bohemia”"
+   }
+  ]
+ },
+ "person:KINGAHUN:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «KINGA [Kunigunde] (1224-24 Jul 1292)» … «the Annales Polonorum clarifying that she was \" Kinga fila regis Ungarie Bele et de matre Maria \"»",
+    "locatorEn": "MedLands: “KINGA [Kunigunde] (1224-24 Jul 1292)” … “the Annales Polonorum clarifying that she was \" Kinga fila regis Ungarie Bele et de matre Maria \"”"
+   }
+  ]
+ },
+ "person:KINGAHUN:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «\" Kinga fila regis Ungarie Bele et de matre Maria \"»",
+    "locatorEn": "MedLands: “\" Kinga fila regis Ungarie Bele et de matre Maria \"”"
+   }
+  ]
+ },
+ "person:KINGAHUN:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «KINGA [Kunigunde] (1224-24 Jul 1292)» … «record the death in 1292 of \" domina Kinga ducissa \" at Krakow»",
+    "locatorEn": "MedLands: “KINGA [Kunigunde] (1224-24 Jul 1292)” … “record the death in 1292 of \" domina Kinga ducissa \" at Krakow”"
+   }
+  ]
+ },
+ "person:KINGAHUN:spouse:BOLESLAO5CRAC": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «m (1239) BOLESŁAV of Poland, son of LESZKO I \"Bialy/the White\" Prince of Sandomir and Krakow» … «record that \" dux Boleslaus accepit Kingam \" in 1238»",
+    "locatorEn": "MedLands: “m (1239) BOLESŁAV of Poland, son of LESZKO I \"Bialy/the White\" Prince of Sandomir and Krakow” … “record that \" dux Boleslaus accepit Kingam \" in 1238”"
+   }
+  ]
+ },
+ "person:BOLESLAO5CRAC:birth": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «BOLESŁAW (21 Jun 1226-7 Dec 1279)» … «record the birth \" 1226 XI Kal Iul \" of \" Bolezlaus filius Lezstkonis \"»",
+    "locatorEn": "MedLands: “BOLESŁAW (21 Jun 1226-7 Dec 1279)” … “record the birth \" 1226 XI Kal Iul \" of \" Bolezlaus filius Lezstkonis \"”"
+   }
+  ]
+ },
+ "person:BOLESLAO5CRAC:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «BOLESŁAW (21 Jun 1226-7 Dec 1279)» … «record the deaths in 1279 of \" Boleslaus dux maioris Polonie, Boleslaus dux Cracowie \"»",
+    "locatorEn": "MedLands: “BOLESŁAW (21 Jun 1226-7 Dec 1279)” … “record the deaths in 1279 of \" Boleslaus dux maioris Polonie, Boleslaus dux Cracowie \"”"
+   }
+  ]
+ },
+ "person:BOLESLAO5CRAC:spouse:KINGAHUN": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m (1239) KINGA [Kunigunde] of Hungary, daughter of BÉLA IV King of Hungary & his wife Maria Laskarina of Nikaia (1224-Krakow 24 Jul 1292)» … «He succeeded in 1243 as BOLESŁAW V \"Wstydliwy/the Modest\" Prince of Krakow and Sandomir»",
+    "locatorEn": "MedLands: “m (1239) KINGA [Kunigunde] of Hungary, daughter of BÉLA IV King of Hungary & his wife Maria Laskarina of Nikaia (1224-Krakow 24 Jul 1292)” … “He succeeded in 1243 as BOLESŁAW V \"Wstydliwy/the Modest\" Prince of Krakow and Sandomir”"
+   }
+  ]
+ },
+ "person:SALOMEACRAC:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «SALOMEA of Poland, daughter of LESZKO I \"Bialy/the White\" Prince of Sandomir and Krakow & his wife Gremislava Ingvarovna of Luck and Dorogobuz [Rurikid] ([1211/12]-10 Nov 1268)»",
+    "locatorEn": "MedLands: “SALOMEA of Poland, daughter of LESZKO I \"Bialy/the White\" Prince of Sandomir and Krakow & his wife Gremislava Ingvarovna of Luck and Dorogobuz [Rurikid] ([1211/12]-10 Nov 1268)”"
+   }
+  ]
+ },
+ "person:SALOMEACRAC:spouse:COLOMANHAL": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «m (1214) SALOMEA of Poland, daughter of LESZKO I \"Bialy/the White\" Prince of Sandomir and Krakow» … «record the death \" 1269 IV Id Nov \" of \" Salomea regina relicta Colomanni regis Hungarorum, germana princeps Bolezlai ducis Cracovie et Sandomirie \"»",
+    "locatorEn": "MedLands: “m (1214) SALOMEA of Poland, daughter of LESZKO I \"Bialy/the White\" Prince of Sandomir and Krakow” … “record the death \" 1269 IV Id Nov \" of \" Salomea regina relicta Colomanni regis Hungarorum, germana princeps Bolezlai ducis Cracovie et Sandomirie \"”"
+   }
+  ]
+ },
+ "person:CONSTANZAHUNGAL:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «KONSTANCIA. Baumgarten names the wife of Prince Lev and gives her origin citing sources in support» … «King Béla IV & his wife had ten children»",
+    "locatorEn": "MedLands: “KONSTANCIA. Baumgarten names the wife of Prince Lev and gives her origin citing sources in support” … “King Béla IV & his wife had ten children”"
+   }
+  ]
+ },
+ "person:CONSTANZAHUNGAL:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «King Béla IV & his wife had ten children» … «KONSTANCIA»",
+    "locatorEn": "MedLands: “King Béla IV & his wife had ten children” … “KONSTANCIA”"
+   }
+  ]
+ },
+ "person:CONSTANZAHUNGAL:spouse:LEV1GAL": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «m ([1251/52]) LEV Daniilovich of Galich, son of DANIIL Romanovich Grand Prince of Kiev, King of Galich & his first wife Anna Mstislavna of Novgorod ([1228]-1301)»",
+    "locatorEn": "MedLands: “m ([1251/52]) LEV Daniilovich of Galich, son of DANIIL Romanovich Grand Prince of Kiev, King of Galich & his first wife Anna Mstislavna of Novgorod ([1228]-1301)”"
+   }
+  ]
+ },
+ "person:LEV1GAL:spouse:CONSTANZAHUNGAL": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Rus (príncipes rurikidas de Galitzia)",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «LEV Daniilovich ([1228]-1301)» … «He succeeded his uncle in 1269 as LEV King of Galich, under Mongol suzerainty» … «He founded the city of Lwów [Leopolis] which he made his capital» … «m ([1251/52]) KONSTANCIA of Hungary, daughter of BÉLA IV King of Hungary & his wife Maria Laskarina of Nikaia»",
+    "locatorEn": "MedLands: “LEV Daniilovich ([1228]-1301)” … “He succeeded his uncle in 1269 as LEV King of Galich, under Mongol suzerainty” … “He founded the city of Lwów [Leopolis] which he made his capital” … “m ([1251/52]) KONSTANCIA of Hungary, daughter of BÉLA IV King of Hungary & his wife Maria Laskarina of Nikaia”"
+   }
+  ]
+ },
+ "person:YURI1GAL:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Rus (príncipes rurikidas de Galitzia)",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «King Lev & his wife had two children» … «IURII Levovich ([24 Apr 1252/57]-24 Apr 1308). He succeeded his father in 1301 as IURII I King of Galich»",
+    "locatorEn": "MedLands: “King Lev & his wife had two children” … “IURII Levovich ([24 Apr 1252/57]-24 Apr 1308). He succeeded his father in 1301 as IURII I King of Galich”"
+   }
+  ]
+ },
+ "person:YURI1GAL:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Rus (príncipes rurikidas de Galitzia)",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «m ([1251/52]) KONSTANCIA of Hungary … King Lev & his wife had two children» … «IURII Levovich ([24 Apr 1252/57]-24 Apr 1308)»",
+    "locatorEn": "MedLands: “m ([1251/52]) KONSTANCIA of Hungary … King Lev & his wife had two children” … “IURII Levovich ([24 Apr 1252/57]-24 Apr 1308)”"
+   }
+  ]
+ },
+ "person:YURI1GAL:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Rus (príncipes rurikidas de Galitzia)",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «IURII Levovich ([24 Apr 1252/57]-24 Apr 1308)»",
+    "locatorEn": "MedLands: “IURII Levovich ([24 Apr 1252/57]-24 Apr 1308)”"
+   }
+  ]
+ },
+ "person:YURI1GAL:spouse:EUFEMIAKUY": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Rus (príncipes rurikidas de Galitzia)",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «m secondly (before 1300) EUFEMIA of Poland, daughter of KAZIMIERZ I Prince of Kujavia, Łęczyca and Sieradz [Piast] & his third wife Euphrosyne von Schlesien-Oppeln (-18 Mar 1308)»",
+    "locatorEn": "MedLands: “m secondly (before 1300) EUFEMIA of Poland, daughter of KAZIMIERZ I Prince of Kujavia, Łęczyca and Sieradz [Piast] & his third wife Euphrosyne von Schlesien-Oppeln (-18 Mar 1308)”"
+   }
+  ]
+ },
+ "person:EUFEMIAKUY:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «EUFEMIA (-18 Mar 1308). Baumgarten names the wife of Iuri, and states her parentage» … «m (before 1300) as his second wife, IURI I Levovich Prince of Galich and Vladimir in Volynia»",
+    "locatorEn": "MedLands: “EUFEMIA (-18 Mar 1308). Baumgarten names the wife of Iuri, and states her parentage” … “m (before 1300) as his second wife, IURI I Levovich Prince of Galich and Vladimir in Volynia”"
+   }
+  ]
+ },
+ "person:EUFEMIAKUY:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «EUFEMIA (-18 Mar 1308)»",
+    "locatorEn": "MedLands: “EUFEMIA (-18 Mar 1308)”"
+   }
+  ]
+ },
+ "person:EUFEMIAKUY:spouse:YURI1GAL": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m (before 1300) as his second wife, IURI I Levovich Prince of Galich and Vladimir in Volynia, son of LEV Daniilovich Prince of Galich and Vladimir in Volynia & his wife Konstancia of Hungary»",
+    "locatorEn": "MedLands: “m (before 1300) as his second wife, IURI I Levovich Prince of Galich and Vladimir in Volynia, son of LEV Daniilovich Prince of Galich and Vladimir in Volynia & his wife Konstancia of Hungary”"
+   }
+  ]
+ },
+ "person:MARGHUNISLA:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «MARGIT \"Boldog Margit/Szent Margit\" (1242-18 Jan 1271)» … «King Béla IV & his wife had ten children»",
+    "locatorEn": "MedLands: “MARGIT \"Boldog Margit/Szent Margit\" (1242-18 Jan 1271)” … “King Béla IV & his wife had ten children”"
+   }
+  ]
+ },
+ "person:MARGHUNISLA:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «King Béla IV & his wife had ten children» … «MARGIT \"Boldog Margit/Szent Margit\" (1242-18 Jan 1271)»",
+    "locatorEn": "MedLands: “King Béla IV & his wife had ten children” … “MARGIT \"Boldog Margit/Szent Margit\" (1242-18 Jan 1271)”"
+   }
+  ]
+ },
+ "person:MARGHUNISLA:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «MARGIT \"Boldog Margit/Szent Margit\" (1242-18 Jan 1271). Abbess on the Island of Hares/Nyulak szigete near Buda, afterwards called Margaret Island, she refused an offer of marriage from Otakar II King of Bohemia»",
+    "locatorEn": "MedLands: “MARGIT \"Boldog Margit/Szent Margit\" (1242-18 Jan 1271). Abbess on the Island of Hares/Nyulak szigete near Buda, afterwards called Margaret Island, she refused an offer of marriage from Otakar II King of Bohemia”"
+   }
+  ]
+ },
+ "person:BELASLAV:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «BÉLA ([1245]-1269, bur Esztergom)» … «names \" dux Stephanus postea rex, secundusdux Bela \" as the two sons of \" rex Bela quartus \"» … «He was installed by his father as Duke of Slavonia, Dalmatia & Croatia in 1262, territories previously held by his older brother István, who immediately rebelled against their father»",
+    "locatorEn": "MedLands: “BÉLA ([1245]-1269, bur Esztergom)” … “names \" dux Stephanus postea rex, secundusdux Bela \" as the two sons of \" rex Bela quartus \"” … “He was installed by his father as Duke of Slavonia, Dalmatia & Croatia in 1262, territories previously held by his older brother István, who immediately rebelled against their father”"
+   }
+  ]
+ },
+ "person:BELASLAV:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «\" domina Maria regina, Grecorum imperatorum stirpe progenitafilio suo Belesecundusregis filius \" was appointed duke of Croatia while still a minor»",
+    "locatorEn": "MedLands: “\" domina Maria regina, Grecorum imperatorum stirpe progenitafilio suo Belesecundusregis filius \" was appointed duke of Croatia while still a minor”"
+   }
+  ]
+ },
+ "person:BELASLAV:spouse:KUNIGBRANDBELA": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «m (24/25 Oct 1264) as her first husband, KUNIGUNDE von Brandenburg, daughter of OTTO III Markgraf von Brandenburg [Askanier] & his wife Beatrix [Boena] of Bohemia ([1247/52]-after 8 Jun 1292)»",
+    "locatorEn": "MedLands: “m (24/25 Oct 1264) as her first husband, KUNIGUNDE von Brandenburg, daughter of OTTO III Markgraf von Brandenburg [Askanier] & his wife Beatrix [Boena] of Bohemia ([1247/52]-after 8 Jun 1292)”"
+   }
+  ]
+ },
+ "person:KUNIGBRANDBELA:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «KUNIGUNDE von Brandenburg, daughter of OTTO III Markgraf von Brandenburg [Askanier] & his wife Beatrix [Boena] of Bohemia ([1247/52]-after 8 Jun 1292)» … «specifying that Kunigund married \" Bele filie Bele regis Ungarie, fratris beate Elisabet \" in 1264, and also records her second marriage to \" duci de Limburch \"»",
+    "locatorEn": "MedLands: “KUNIGUNDE von Brandenburg, daughter of OTTO III Markgraf von Brandenburg [Askanier] & his wife Beatrix [Boena] of Bohemia ([1247/52]-after 8 Jun 1292)” … “specifying that Kunigund married \" Bele filie Bele regis Ungarie, fratris beate Elisabet \" in 1264, and also records her second marriage to \" duci de Limburch \"”"
+   }
+  ]
+ },
+ "person:KUNIGBRANDBELA:spouse:BELASLAV": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «m (24/25 Oct 1264) as her first husband, KUNIGUNDE von Brandenburg» … «She married secondly ([10 Jan 1278]) as his second wife, Walram IV Duke of Limburg.»",
+    "locatorEn": "MedLands: “m (24/25 Oct 1264) as her first husband, KUNIGUNDE von Brandenburg” … “She married secondly ([10 Jan 1278]) as his second wife, Walram IV Duke of Limburg.”"
+   }
+  ]
+ },
+ "person:COLOMANHAL:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «KÁLMÁN (1208-killed in battle Sajó River 11 Apr 1241, bur Dominican church of St Mary Magdalene Čazma)» … «names \" Belam, Colomannum Andream et beatam Elyzabeth \" as the children of \" Andreas filius Bele \" and his wife \" domina Gerdrudis de Alemania \"»",
+    "locatorEn": "MedLands: “KÁLMÁN (1208-killed in battle Sajó River 11 Apr 1241, bur Dominican church of St Mary Magdalene Čazma)” … “names \" Belam, Colomannum Andream et beatam Elyzabeth \" as the children of \" Andreas filius Bele \" and his wife \" domina Gerdrudis de Alemania \"”"
+   }
+  ]
+ },
+ "person:COLOMANHAL:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «as the children of \" Andreas filius Bele \" and his wife \" domina Gerdrudis de Alemania \"»",
+    "locatorEn": "MedLands: “as the children of \" Andreas filius Bele \" and his wife \" domina Gerdrudis de Alemania \"”"
+   }
+  ]
+ },
+ "person:COLOMANHAL:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «KÁLMÁN (1208-killed in battle Sajó River 11 Apr 1241, bur Dominican church of St Mary Magdalene Čazma)» … «He was defeated and killed by the Mongols at the battle of Sajó River»",
+    "locatorEn": "MedLands: “KÁLMÁN (1208-killed in battle Sajó River 11 Apr 1241, bur Dominican church of St Mary Magdalene Čazma)” … “He was defeated and killed by the Mongols at the battle of Sajó River”"
+   }
+  ]
+ },
+ "person:COLOMANHAL:spouse:SALOMEACRAC": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «m (1214) SALOMEA of Poland, daughter of LESZKO I \"Bialy/the White\" Prince of Sandomir and Krakow»",
+    "locatorEn": "MedLands: “m (1214) SALOMEA of Poland, daughter of LESZKO I \"Bialy/the White\" Prince of Sandomir and Krakow”"
+   }
+  ]
+ },
+ "person:ANDRESHAL:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «ANDRÁS ([1210/12]-1234)» … «names \" Belam, Colomannum Andream et beatam Elyzabeth \" as the children of \" Andreas filius Bele \" and his wife \" domina Gerdrudis de Alemania \"» … «He replaced his father-in-law as Prince of Galich in 1226, until 1234»",
+    "locatorEn": "MedLands: “ANDRÁS ([1210/12]-1234)” … “names \" Belam, Colomannum Andream et beatam Elyzabeth \" as the children of \" Andreas filius Bele \" and his wife \" domina Gerdrudis de Alemania \"” … “He replaced his father-in-law as Prince of Galich in 1226, until 1234”"
+   }
+  ]
+ },
+ "person:ANDRESHAL:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «as the children of \" Andreas filius Bele \" and his wife \" domina Gerdrudis de Alemania \"»",
+    "locatorEn": "MedLands: “as the children of \" Andreas filius Bele \" and his wife \" domina Gerdrudis de Alemania \"”"
+   }
+  ]
+ },
+ "person:ANDRESHAL:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «ANDRÁS ([1210/12]-1234)» … «records the death in 1234 of \" dux Andreasregis Andree filius \"»",
+    "locatorEn": "MedLands: “ANDRÁS ([1210/12]-1234)” … “records the death in 1234 of \" dux Andreasregis Andree filius \"”"
+   }
+  ]
+ },
+ "person:JUAN1CAST:spouse:BEATRIZPORTCAST": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Diccionario Biográfico español · Juan I de Castilla",
+    "url": "https://dbe.rah.es/biografias/13435/juan-i-de-castilla",
+    "locator": "RAH: «Las capitulaciones se firmaron en Salvaterra de Magos (Portugal) el 3 de abril de 1383» … «Las bodas se celebraron con gran pompa en Badajoz los días 13 y 14 de mayo»",
+    "locatorEn": "RAH: “Las capitulaciones se firmaron en Salvaterra de Magos (Portugal) el 3 de abril de 1383” … “Las bodas se celebraron con gran pompa en Badajoz los días 13 y 14 de mayo”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Castilla (reyes de Castilla y León)",
+    "url": "https://fmg.ac/Projects/MedLands/CASTILE.htm",
+    "locator": "MedLands: «m secondly (Elvas 14 May 1383) Infanta dona BRITES de Portugal, daughter of FERNANDO I King of Portugal & his wife Leonor Téllez de Meneses»",
+    "locatorEn": "MedLands: “m secondly (Elvas 14 May 1383) Infanta dona BRITES de Portugal, daughter of FERNANDO I King of Portugal & his wife Leonor Téllez de Meneses”"
+   }
+  ]
+ },
+ "person:LEONORTRAST:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Castilla (reyes de Castilla y León)",
+    "url": "https://fmg.ac/Projects/MedLands/CASTILE.htm",
+    "locator": "MedLands: «Ayala´s Crónica de Pedro I names el Infante Don Juan, é la Infanta Doña Leonor as the children of el Conde Don Enrique and his wife la Reyna Doña Juana...fija de Don Juan fijo del Infante Don Manuel»",
+    "locatorEn": "MedLands: “Ayala´s Crónica de Pedro I names el Infante Don Juan, é la Infanta Doña Leonor as the children of el Conde Don Enrique and his wife la Reyna Doña Juana...fija de Don Juan fijo del Infante Don Manuel”"
+   }
+  ]
+ },
+ "person:ODONIC:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «WŁADYSŁAW of Poland, son of ODON Prince of Posen and Kalisch & his wife Viacheslava Iaroslavna of Galich ([1190]-5 Jun 1239)» … «names \" ducis Gneznensis Loczislai filii Odonis \"»",
+    "locatorEn": "MedLands: “WŁADYSŁAW of Poland, son of ODON Prince of Posen and Kalisch & his wife Viacheslava Iaroslavna of Galich ([1190]-5 Jun 1239)” … “names \" ducis Gneznensis Loczislai filii Odonis \"”"
+   }
+  ]
+ },
+ "person:ODONIC:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «son of ODON Prince of Posen and Kalisch & his wife Viacheslava Iaroslavna of Galich»",
+    "locatorEn": "MedLands: “son of ODON Prince of Posen and Kalisch & his wife Viacheslava Iaroslavna of Galich”"
+   }
+  ]
+ },
+ "person:ODONIC:spouse:EDUVIGESODONIC": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m ([1218/20]) HEDWIG, daughter of --- (-29 Dec 1249)»",
+    "locatorEn": "MedLands: “m ([1218/20]) HEDWIG, daughter of --- (-29 Dec 1249)”"
+   }
+  ]
+ },
+ "person:PREM1:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «with the consent of \" uxoris mee Hedewigis et filiorum meorum Primizlai et Bolezlai \" by charter dated 1233»",
+    "locatorEn": "MedLands: “with the consent of \" uxoris mee Hedewigis et filiorum meorum Primizlai et Bolezlai \" by charter dated 1233”"
+   }
+  ]
+ },
+ "person:BOLESL:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «with the consent of \" uxoris mee Hedewigis et filiorum meorum Primizlai et Bolezlai \" by charter dated 1233»",
+    "locatorEn": "MedLands: “with the consent of \" uxoris mee Hedewigis et filiorum meorum Primizlai et Bolezlai \" by charter dated 1233”"
+   }
+  ]
+ },
+ "person:ISABSILPREM:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m (1244) ELISABETH von Schlesien, daughter of HEINRICH II Duke of Silesia, Krakow and Greater Poland [Piast] & his wife Anna of Bohemia ([1224/32]-16 Jan 1265)» … «specifies that one of the four daughters of Heinrich married \" duci Gnesnensi Primisloni \"»",
+    "locatorEn": "MedLands: “m (1244) ELISABETH von Schlesien, daughter of HEINRICH II Duke of Silesia, Krakow and Greater Poland [Piast] & his wife Anna of Bohemia ([1224/32]-16 Jan 1265)” … “specifies that one of the four daughters of Heinrich married \" duci Gnesnensi Primisloni \"”"
+   }
+  ]
+ },
+ "person:ISABSILPREM:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «names \" Elisabeth et Agnethem \" as two daughters of \" Henricus occisus a Thartharis \" and his wife \" domina Anna sorore regis Bohemie monoculi \"»",
+    "locatorEn": "MedLands: “names \" Elisabeth et Agnethem \" as two daughters of \" Henricus occisus a Thartharis \" and his wife \" domina Anna sorore regis Bohemie monoculi \"”"
+   }
+  ]
+ },
+ "person:PREM2:spouse:LUTGARDAMECK": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m firstly (Stettin [1273]) LUITGARD von Mecklenburg, daughter of HEINRICH [I] Herr von Mecklenburg & his wife Anastasia von Pommern ([1261]-murdered [9 Nov] 1283, bur Gnesen)»",
+    "locatorEn": "MedLands: “m firstly (Stettin [1273]) LUITGARD von Mecklenburg, daughter of HEINRICH [I] Herr von Mecklenburg & his wife Anastasia von Pommern ([1261]-murdered [9 Nov] 1283, bur Gnesen)”"
+   }
+  ]
+ },
+ "person:PREM2:spouse:MARGBRANDPREM": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Polonia (príncipes de Gran Polonia y de Cracovia)",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m thirdly (before 19 Apr 1293) as her first husband, MARGARETA von Brandenburg, daughter of ALBRECHT III Markgraf von Brandenburg»",
+    "locatorEn": "MedLands: “m thirdly (before 19 Apr 1293) as her first husband, MARGARETA von Brandenburg, daughter of ALBRECHT III Markgraf von Brandenburg”"
+   }
+  ]
+ },
+ "person:MARIAL:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungría (reyes Árpád)",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «m (1218) MARIA Laskarina, daughter of THEODOROS Laskaris Emperor in Nikaia & his first wife Anna Angelina (-16 or 24 Jul 1270, bur Esztergom)»",
+    "locatorEn": "MedLands: “m (1218) MARIA Laskarina, daughter of THEODOROS Laskaris Emperor in Nikaia & his first wife Anna Angelina (-16 or 24 Jul 1270, bur Esztergom)”"
+   }
+  ]
+ },
+ "person:MARIAGALMAZ:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Rus (príncipes rurikidas de Galitzia)",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «MARIA Iurievna (before 1293-11 Jan 1341)» … «Baumgarten records that her origin is determined by her son Bolesław Jerzy naming King Iurii Levovich as \" noster avus \"»",
+    "locatorEn": "MedLands: “MARIA Iurievna (before 1293-11 Jan 1341)” … “Baumgarten records that her origin is determined by her son Bolesław Jerzy naming King Iurii Levovich as \" noster avus \"”"
+   }
+  ]
+ },
+ "person:MARIAGALMAZ:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Rus (príncipes rurikidas de Galitzia)",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «King Iurii I & his second wife had four children» … «MARIA Iurievna (before 1293-11 Jan 1341)»",
+    "locatorEn": "MedLands: “King Iurii I & his second wife had four children” … “MARIA Iurievna (before 1293-11 Jan 1341)”"
+   }
+  ]
+ }
+}

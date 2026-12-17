@@ -125,9 +125,6 @@ export const SUCESIONES_V27 = {
   "FEL6FRA": {
     "resumen": "Fue el primer rey de la casa de Valois. La disputa por sus derechos al trono y el conflicto con Eduardo III de Inglaterra marcaron el comienzo de la guerra de los Cien Años."
   },
-  "JUAN1CAST": {
-    "resumen": "Intentó hacer valer sus derechos a la corona portuguesa mediante su matrimonio con Beatriz. La derrota de Aljubarrota frustró ese proyecto y consolidó a la casa de Avís."
-  },
   "ENRIQ3CAST": {
     "resumen": "Reforzó la autoridad castellana tras una minoría conflictiva. Durante su reinado comenzó la conquista señorial de Canarias y se desarrollaron contactos diplomáticos con la corte de Tamerlán."
   },

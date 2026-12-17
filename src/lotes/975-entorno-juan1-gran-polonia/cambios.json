@@ -1,0 +1,59 @@
+{
+ "JUAN1CAST": {
+  "conyuges": [
+   "LEONORARAGCAST",
+   "BEATRIZPORTCAST"
+  ]
+ },
+ "LEONORTRAST": {
+  "madre": "JUANAMAN"
+ },
+ "ODONIC": {
+  "padre": "ODONPOZ",
+  "madre": "VIACHESLAVAPOZ",
+  "conyuges": [
+   "EDUVIGESODONIC"
+  ]
+ },
+ "PREM1": {
+  "madre": "EDUVIGESODONIC"
+ },
+ "BOLESL": {
+  "madre": "EDUVIGESODONIC",
+  "aliases": [
+   "Boleslao el Piadoso",
+   "Bolesław Pobożny",
+   "Bolesław the Pious",
+   "Boleslao de Gran Polonia",
+   "Boleslao de Kalisz"
+  ]
+ },
+ "VIOLP": {
+  "aliases": [
+   "Yolanda de Polonia",
+   "Yolanda de Hungría",
+   "Jolenta",
+   "Beata Yolanda",
+   "Jolenta Helena",
+   "Yolanda of Hungary"
+  ]
+ },
+ "ISABSILPREM": {
+  "padre": "ENRIQUE2SIL",
+  "madre": "ANABOHSIL"
+ },
+ "PREM2": {
+  "conyuges": [
+   "LUTGARDAMECK",
+   "RIQS",
+   "MARGBRANDPREM"
+  ]
+ },
+ "MARIAL": {
+  "padre": "THEODORE1LASKARIS"
+ },
+ "MARIAGALMAZ": {
+  "padre": "YURI1GAL",
+  "madre": "EUFEMIAKUY"
+ }
+}
