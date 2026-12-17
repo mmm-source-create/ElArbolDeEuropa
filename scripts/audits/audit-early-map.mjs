@@ -29,6 +29,8 @@ const WITHOUT_EARLY_CARTOGRAPHY=new Set(['OTTO2BRAND|Brandeburgo','MATEO1LORENA|
  'ALFONSOJORDAN|Toulouse','RAMON5TOLOSA|Toulouse',
  // 8.8.0 · Dirk van Are is elected at Utrecht in 1198; the see's reviewed geometry starts in 1200.
  'DIRKAREUTR|Principado episcopal de Utrecht',
+ // 9.x · Ottokar I holds Upper Lusatia from 1198; the Lusatian geometry starts in 1200.
+ 'OTAK1|Alta Lusacia',
  // 9.6 · Otto the Rich rules Meißen from 1156; the margraviate's reviewed geometry starts in 1200.
  'OTTORICOMEISSEN|Meißen',
  // 9.7 · Vukan holds Zeta from 1190; Zeta's reviewed geometry starts in 1200.
