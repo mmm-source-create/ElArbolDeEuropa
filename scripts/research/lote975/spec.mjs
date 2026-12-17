@@ -343,7 +343,7 @@ export const PEOPLE = [
   },
   {
     id: 'ANABOHSIL',
-    persona: {nombre: 'Ana de Bohemia', dinastia: 'Přemysl', reinos: ['Silesia', 'Bohemia'], titulo: 'Consorte', aliases: ['Anna Přemyslovna', 'Anna czeska', 'Anne of Bohemia, Duchess of Silesia'],
+    persona: {nombre: 'Ana de Bohemia', slug: 'ana-de-bohemia-duquesa-de-silesia', dinastia: 'Přemysl', reinos: ['Silesia', 'Bohemia'], titulo: 'Consorte', aliases: ['Anna Přemyslovna', 'Anna czeska', 'Anne of Bohemia, Duchess of Silesia'],
       nac: 1203, nacAprox: true, muer: 1265, padre: 'OTAK1', madre: 'CONSTHUNBOH', conyuges: ['ENRIQUE2SIL'], muerFecha: '1265-06-23'},
     en: {name: 'Anne of Bohemia', role: 'Duchess of Silesia'},
     notesEn: {},
@@ -414,7 +414,7 @@ export const PEOPLE = [
   },
   {
     id: 'CONSTANZAHUNGAL',
-    persona: {nombre: 'Constanza de Hungría', dinastia: 'Árpád', reinos: ['Hungría'], titulo: 'Consorte', aliases: ['Konstancia', 'Constance of Hungary, Queen of Galicia', 'Constanza de Galitzia'],
+    persona: {nombre: 'Constanza de Hungría', slug: 'constanza-de-hungria-princesa-de-galitzia', dinastia: 'Árpád', reinos: ['Hungría'], titulo: 'Consorte', aliases: ['Konstancia', 'Constance of Hungary, Queen of Galicia', 'Constanza de Galitzia'],
       nac: 1237, nacAprox: true, muer: 1300, muerAprox: true, padre: 'BELA4', madre: 'MARIAL', conyuges: ['LEV1GAL']},
     en: {name: 'Constance of Hungary', role: 'Princess of Galicia'},
     notesEn: {},
