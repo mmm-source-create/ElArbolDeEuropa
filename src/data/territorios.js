@@ -763,6 +763,11 @@ const TERRITORIOS_BASE = Object.freeze({
     "componentes": [],
     "titulosDeGobierno": ["Duque"]
   },
+  "Ducado de Cracovia": {"clase":"ducado","naturaleza":"entidad","componentes":[],"nota":"Ducado de la provincia señorial (Pequeña Polonia occidental) durante la fragmentación piasta, 1138–1320. Su duque era en principio el príncipe principal de Polonia; desde 1320 la tierra de Cracovia forma parte del reino restaurado."},
+  "Ducado de Sandomierz": {"clase":"ducado","naturaleza":"entidad","componentes":[],"nota":"Ducado de la Pequeña Polonia oriental durante la fragmentación piasta. Unido a Cracovia la mayor parte del siglo XIII y separado en algunas particiones; desde 1320 forma parte del reino."},
+  "Ducado de Gran Polonia": {"clase":"ducado","naturaleza":"entidad","componentes":[],"nota":"Ducado de Poznań y Gniezno (Kalisz desde mediados del siglo XIII) bajo la rama piasta de Gran Polonia, extinguida en 1296; después lo disputaron Enrique de Głogów, Wenceslao II y Ladislao el Breve hasta la restauración del reino en 1320."},
+  "Ducados de Sieradz y Łęczyca": {"clase":"ducado","naturaleza":"entidad","componentes":[],"nota":"Dos ducados vecinos de Polonia central, gobernados juntos o por separado por los Piast de Cuyavia (Casimiro I y sus hijos) en el siglo XIII; el mapa los reúne en una sola mancha."},
+  "Ducado de Cuyavia": {"clase":"ducado","naturaleza":"entidad","componentes":[],"nota":"Ducado de la rama piasta de Conrado I de Mazovia, separado de Mazovia en 1233; desde 1267 se divide entre Inowrocław y Brześć. El mapa lo representa como una sola mancha."},
   "Moscú": {
     "clase": "principado",
     "naturaleza": "entidad",

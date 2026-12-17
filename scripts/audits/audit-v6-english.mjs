@@ -63,7 +63,7 @@ if(!V6_READY)errors.push('central V6 readiness is false');
 if(Object.keys(V6_PEOPLE).length!==2094)errors.push(`pending people total: ${Object.keys(V6_PEOPLE).length}/2094`);
 if(V6_DYNASTIES.length!==493)errors.push(`pending dynasties total: ${V6_DYNASTIES.length}/493`);
 // 6.3.4–6.3.5: eight duplicate territory records were merged into their main entity.
-if(V6_TERRITORIES.length!==1032)errors.push(`pending territories total: ${V6_TERRITORIES.length}/1032`);
+if(V6_TERRITORIES.length!==1037)errors.push(`pending territories total: ${V6_TERRITORIES.length}/1037`);
 // 6.1.2: ten dynasty stories.
 // 6.1.3: six more stories.
 if(Object.keys(V6_STORIES).length!==57)errors.push(`pending story entries total: ${Object.keys(V6_STORIES).length}/57`);

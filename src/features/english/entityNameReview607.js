@@ -337,6 +337,9 @@ export const TERRITORY_NAMES_607 = Object.freeze({
   'Delfinado':'Dauphiné',
   'Rávena':'Ravenna',
   'Tesalia':'Thessaly',
+  // 9.7: the Polish duchies of the fragmentation (lote 986).
+  'Ducado de Cracovia':'Duchy of Kraków','Ducado de Sandomierz':'Duchy of Sandomierz','Ducado de Gran Polonia':'Duchy of Greater Poland',
+  'Ducados de Sieradz y Łęczyca':'Duchies of Sieradz and Łęczyca','Ducado de Cuyavia':'Duchy of Kuyavia',
   'Chobánidas':'Chobanids',
   'Pomerelia':'Pomerelia',
   'Principado de Úglich':'Principality of Uglich',

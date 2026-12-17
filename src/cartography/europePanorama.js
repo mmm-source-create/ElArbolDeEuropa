@@ -242,7 +242,11 @@ export function reviewedEuropeMosaicAt(data,year,people) {
  // 6.0.14: Poland and Lithuania share the union colour in a year when either
  // takes it (Jadwiga's and Vytautas's reigns left one side out). Years with
  // separate monarchs and no union colour (1492–1500) keep their own colours.
- const unionEntries=[...byLocation.values()].flat().filter(entry=>UNION_ENTITIES.has(entry.entityId)&&String(entry.politicalGroup||'').startsWith('union-mismo-soberano'));
+ // 9.7: only a union that holds both Poland and Lithuania lends them its colour; Wenceslas II's
+ // Polish-Bohemian crowns (1300–1306) did not reach Vilnius.
+ const unionGroups=new Map([...routes.values()].flat().map(g=>[g.id,g]));
+ const joinsBoth=entry=>{const crowns=unionGroups.get(entry.politicalGroup)?.unionCrowns;return !crowns||(crowns.includes('Polonia')&&crowns.includes('Lituania'));};
+ const unionEntries=[...byLocation.values()].flat().filter(entry=>UNION_ENTITIES.has(entry.entityId)&&String(entry.politicalGroup||'').startsWith('union-mismo-soberano')&&joinsBoth(entry));
  const jogailaUnion=year>=1392&&year<=1434?[...routes.values()].flat().find(g=>g.personId==='LADI2'&&g.unionParts?.includes('Polonia')&&g.unionParts.includes('Lituania')):null;
  if(jogailaUnion)unionEntries.unshift({mosaicColor:jogailaUnion.color,politicalGroup:jogailaUnion.id,politicalLabel:jogailaUnion.label});
  if(unionEntries.length){

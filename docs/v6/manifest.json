@@ -9,8 +9,8 @@
     "pendingPeople": 2096,
     "dynasties": 519,
     "pendingDynasties": 493,
-    "territories": 1033,
-    "pendingTerritories": 1032,
+    "territories": 1038,
+    "pendingTerritories": 1037,
     "availableStories": 22,
     "pendingAvailableStories": 18,
     "plannedStoryCards": 9
@@ -3730,7 +3730,12 @@
         "delfinado",
         "suffolk",
         "ravena",
-        "beylicato-de-coban"
+        "beylicato-de-coban",
+        "ducado-de-cracovia",
+        "ducado-de-sandomierz",
+        "ducado-de-gran-polonia",
+        "ducados-de-sieradz-y-leczyca",
+        "ducado-de-cuyavia"
       ],
       "stories": [
         "revolucion-protestante",

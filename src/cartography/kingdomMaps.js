@@ -629,6 +629,7 @@ export const MAP_GROUP_REVIEW = Object.freeze({
   'paises-bajos':{personal:true,reason:'Sucesión común desde 1549: un solo conjunto, sin dividirlo en provincias.'},
   'herencia-borgonona':{personal:true,reason:'Estados borgoñones: un solo conjunto, distinto de los demás reinos del soberano.'},
   'monarquia-premislida-exterior':{personal:false,reason:'Unión personal deshecha en 1276; cada dominio conserva su color.'},
+  'coronas-bohemia-polonia-exterior':{personal:true,reason:'Un mismo rey gobierna Bohemia, Moravia y Polonia en 1291–1306; el mapa personal muestra sus dominios con un solo tono, como el panorama.'},
   'union-polonia-hungria-exterior':{personal:false,reason:'Unión personal transitoria de dos coronas, como Portugal en 1580–1640.'},
   'ladislao-postumo-exterior':{personal:false,reason:'Unión personal de un monarca menor, deshecha en 1457.'},
   'matias-corvino-exterior':{personal:false,reason:'Conquistas reunidas por Matías y separadas en 1490.'},
@@ -704,6 +705,16 @@ const EXTERIOR_UNIONS = [
     color:REINO_COLOR.Bohemia,aplica:(_active,person)=>person?.id==='OTAK2',
     nota:'Dominios efectivamente reunidos por Otakar II, con títulos e instituciones distintos. Los ducados austríacos salen al terminar su gobierno en 1276. No anticipa la constitución de la Corona de Bohemia de 1348.',
     fuente:'https://www.habsburger.net/de/kapitel/koenig-ottokars-glueck-und-ende',
+  },
+  {
+    // 9.7: Wenceslas II and III ruled Bohemia, Moravia and the Polish duchies as one realm; Bohemia,
+    // the senior crown they held first, gives the colour (Poland's pink is shifted inside the Empire).
+    id:'coronas-bohemia-polonia-exterior',nombre:'Bohemia-Polonia',desde:1291,hasta:1306,
+    territorios:new Set(['Bohemia','Moravia','Alta Lusacia','Polonia','Ducado de Cracovia','Ducado de Sandomierz','Ducado de Gran Polonia',
+      'Ducados de Sieradz y Łęczyca','Ducado de Cuyavia','Pomerelia']),
+    color:REINO_COLOR.Bohemia,aplica:(_active,person)=>['WEN2','WEN3'].includes(person?.id),
+    nota:'Dominios de Wenceslao II y Wenceslao III: Bohemia y Moravia, los ducados de Cracovia y Sandomierz desde 1291–1292 y, tras la coronación en Gniezno de 1300, el reino de Polonia. Cada corona conserva su título e instituciones; la unión termina con el asesinato de Wenceslao III en 1306.',
+    fuente:'https://www.deutsche-biographie.de/sfz41769.html#adbcontent',
   },
   {
     id:'union-polonia-hungria-exterior',nombre:'Unión de Polonia y Hungría',desde:1370,hasta:1444,

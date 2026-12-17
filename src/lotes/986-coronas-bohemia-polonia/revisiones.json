@@ -1,0 +1,701 @@
+{
+ "person:OTAK1:government:Alta Lusacia:1198:1230:Soberano": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Adolf Bachmann · Wenzel I., König von Böhmen · ADB 41 (1896)",
+    "url": "https://www.deutsche-biographie.de/sfz75093.html#adbcontent",
+    "locator": "ADB: «Die Lausitz behielten die Könige ohnehin in der eigenen Hand» … «der ihm Böhmen und Mähren hinterließ, nachdem er die Lausitz als Mitgift seiner Tochter an Brandenburg gegeben»",
+    "locatorEn": "ADB: “Die Lausitz behielten die Könige ohnehin in der eigenen Hand” … “der ihm Böhmen und Mähren hinterließ, nachdem er die Lausitz als Mitgift seiner Tochter an Brandenburg gegeben”"
+   }
+  ]
+ },
+ "person:WEN1:government:Bohemia:1228:1230:Rey": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "MedLands: «He was crowned associate King of Bohemia 6 Feb 1228. He succeeded his father in 1230 as WENZEL I King of Bohemia»",
+    "locatorEn": "MedLands: “He was crowned associate King of Bohemia 6 Feb 1228. He succeeded his father in 1230 as WENZEL I King of Bohemia”"
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+     "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+     "locator": "MedLands: «He was crowned associate King of Bohemia 6 Feb 1228. He succeeded his father in 1230 as WENZEL I King of Bohemia»",
+     "locatorEn": "MedLands: “He was crowned associate King of Bohemia 6 Feb 1228. He succeeded his father in 1230 as WENZEL I King of Bohemia”"
+    }
+   ]
+  }
+ },
+ "person:WEN1:government:Alta Lusacia:1230:1253:Soberano": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Adolf Bachmann · Wenzel I., König von Böhmen · ADB 41 (1896)",
+    "url": "https://www.deutsche-biographie.de/sfz75093.html#adbcontent",
+    "locator": "ADB: «Die Lausitz behielten die Könige ohnehin in der eigenen Hand» … «der ihm Böhmen und Mähren hinterließ, nachdem er die Lausitz als Mitgift seiner Tochter an Brandenburg gegeben»",
+    "locatorEn": "ADB: “Die Lausitz behielten die Könige ohnehin in der eigenen Hand” … “der ihm Böhmen und Mähren hinterließ, nachdem er die Lausitz als Mitgift seiner Tochter an Brandenburg gegeben”"
+   }
+  ]
+ },
+ "person:WEN2:government:Ducado de Cracovia:1291:1300:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "MedLands: «obtained from Przemysł II Prince of Greater Poland his renunciation of claims to the duchy of Krakow in 1291» … «He was accepted by the population as Duke of Krakow and Sandomir, and captured Wladysław “Lokietek” and forced him to renounce his claims to the duchy»",
+    "locatorEn": "MedLands: “obtained from Przemysł II Prince of Greater Poland his renunciation of claims to the duchy of Krakow in 1291” … “He was accepted by the population as Duke of Krakow and Sandomir, and captured Wladysław “Lokietek” and forced him to renounce his claims to the duchy”"
+   },
+   {
+    "title": "Adolf Bachmann · Wenzel II., König von Böhmen und Polen · ADB 41 (1896)",
+    "url": "https://www.deutsche-biographie.de/sfz41769.html#adbcontent",
+    "locator": "ADB: «die böhmische Herrschaft über Kleinpolen (Krakau und Sandomir, 1292)»",
+    "locatorEn": "ADB: “die böhmische Herrschaft über Kleinpolen (Krakau und Sandomir, 1292)”"
+   }
+  ]
+ },
+ "person:WEN2:government:Ducado de Sandomierz:1292:1300:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Adolf Bachmann · Wenzel II., König von Böhmen und Polen · ADB 41 (1896)",
+    "url": "https://www.deutsche-biographie.de/sfz41769.html#adbcontent",
+    "locator": "ADB: «die böhmische Herrschaft über Kleinpolen (Krakau und Sandomir, 1292)» … «Theile Polens, die sich seit 1291, 1292 bei Böhmen befanden»",
+    "locatorEn": "ADB: “die böhmische Herrschaft über Kleinpolen (Krakau und Sandomir, 1292)” … “Theile Polens, die sich seit 1291, 1292 bei Böhmen befanden”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "MedLands: «He was accepted by the population as Duke of Krakow and Sandomir»",
+    "locatorEn": "MedLands: “He was accepted by the population as Duke of Krakow and Sandomir”"
+   }
+  ]
+ },
+ "person:WEN2:government:Ducado de Gran Polonia:1300:1305:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "MedLands: «In early 1300, he occupied Greater Poland, Pomorze and Kujavia» … «he was crowned at Gniezno in Sep 1300 as WACLAW King of Poland» … «17 Sep 1271-21 Jun 1305»",
+    "locatorEn": "MedLands: “In early 1300, he occupied Greater Poland, Pomorze and Kujavia” … “he was crowned at Gniezno in Sep 1300 as WACLAW King of Poland” … “17 Sep 1271-21 Jun 1305”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+     "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+     "locator": "MedLands: «In early 1300, he occupied Greater Poland, Pomorze and Kujavia» … «he was crowned at Gniezno in Sep 1300 as WACLAW King of Poland» … «17 Sep 1271-21 Jun 1305»",
+     "locatorEn": "MedLands: “In early 1300, he occupied Greater Poland, Pomorze and Kujavia” … “he was crowned at Gniezno in Sep 1300 as WACLAW King of Poland” … “17 Sep 1271-21 Jun 1305”"
+    }
+   ]
+  }
+ },
+ "person:WEN2:government:Pomerelia:1300:1305:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "MedLands: «In early 1300, he occupied Greater Poland, Pomorze and Kujavia, forcing Wladysław “Lokietek” into exile» … «17 Sep 1271-21 Jun 1305»",
+    "locatorEn": "MedLands: “In early 1300, he occupied Greater Poland, Pomorze and Kujavia, forcing Wladysław “Lokietek” into exile” … “17 Sep 1271-21 Jun 1305”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+     "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+     "locator": "MedLands: «In early 1300, he occupied Greater Poland, Pomorze and Kujavia, forcing Wladysław “Lokietek” into exile» … «17 Sep 1271-21 Jun 1305»",
+     "locatorEn": "MedLands: “In early 1300, he occupied Greater Poland, Pomorze and Kujavia, forcing Wladysław “Lokietek” into exile” … “17 Sep 1271-21 Jun 1305”"
+    }
+   ]
+  }
+ },
+ "person:WEN2:government:Ducado de Cuyavia:1300:1305:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "MedLands: «In early 1300, he occupied Greater Poland, Pomorze and Kujavia, forcing Wladysław “Lokietek” into exile»",
+    "locatorEn": "MedLands: “In early 1300, he occupied Greater Poland, Pomorze and Kujavia, forcing Wladysław “Lokietek” into exile”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He was forced into exile in early 1300 after King Václav occupied Greater Poland, Pomorze and Kujavia and was crowned King of Poland in Sep 1300»",
+    "locatorEn": "MedLands: “He was forced into exile in early 1300 after King Václav occupied Greater Poland, Pomorze and Kujavia and was crowned King of Poland in Sep 1300”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+     "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+     "locator": "MedLands: «In early 1300, he occupied Greater Poland, Pomorze and Kujavia, forcing Wladysław “Lokietek” into exile»",
+     "locatorEn": "MedLands: “In early 1300, he occupied Greater Poland, Pomorze and Kujavia, forcing Wladysław “Lokietek” into exile”"
+    },
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+     "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+     "locator": "MedLands: «He was forced into exile in early 1300 after King Václav occupied Greater Poland, Pomorze and Kujavia and was crowned King of Poland in Sep 1300»",
+     "locatorEn": "MedLands: “He was forced into exile in early 1300 after King Václav occupied Greater Poland, Pomorze and Kujavia and was crowned King of Poland in Sep 1300”"
+    }
+   ]
+  }
+ },
+ "person:WEN2:government:Ducados de Sieradz y Łęczyca:1300:1305:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He was forced into exile in early 1300 after King Václav occupied Greater Poland, Pomorze and Kujavia» … «returned to Poland in Sep 1304 and captured Krakow in 1306. By this time, he had reasserted control over all of Poland except Greater Poland and Silesia»",
+    "locatorEn": "MedLands: “He was forced into exile in early 1300 after King Václav occupied Greater Poland, Pomorze and Kujavia” … “returned to Poland in Sep 1304 and captured Krakow in 1306. By this time, he had reasserted control over all of Poland except Greater Poland and Silesia”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+     "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+     "locator": "MedLands: «He was forced into exile in early 1300 after King Václav occupied Greater Poland, Pomorze and Kujavia» … «returned to Poland in Sep 1304 and captured Krakow in 1306. By this time, he had reasserted control over all of Poland except Greater Poland and Silesia»",
+     "locatorEn": "MedLands: “He was forced into exile in early 1300 after King Václav occupied Greater Poland, Pomorze and Kujavia” … “returned to Poland in Sep 1304 and captured Krakow in 1306. By this time, he had reasserted control over all of Poland except Greater Poland and Silesia”"
+    }
+   ]
+  }
+ },
+ "person:JUAN1B:government:Polonia:1310:1335:Rey": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Ferdinand Seibt · Johann von Luxemburg · NDB 10 (1974) y ADB 14 (1881)",
+    "url": "https://www.deutsche-biographie.de/sfz70260.html",
+    "locator": "NDB/ADB: «Dazu übernahm J. auch die außenpolitischen Ansprüche der Přemysliden auf die Krone von Polen» … «als er schließlich 1335 im slowak. Trentschin mit dem Polenkönig Frieden schloß … endgültig auf poln. Thronansprüche verzichtete» … «auch trug er den Titel König von Polen seit dieser Zeit nicht mehr»",
+    "locatorEn": "NDB/ADB: “Dazu übernahm J. auch die außenpolitischen Ansprüche der Přemysliden auf die Krone von Polen” … “als er schließlich 1335 im slowak. Trentschin mit dem Polenkönig Frieden schloß … endgültig auf poln. Thronansprüche verzichtete” … “auch trug er den Titel König von Polen seit dieser Zeit nicht mehr”"
+   }
+  ]
+ },
+ "person:PREM2:government:Ducado de Gran Polonia:1279:1295:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He succeeded before 1277 as Prince of Poznan. Prince of Greater Poland 1279» … «He was crowned 26 Jun 1295 in Gniezno cathedral as PRZEMYSŁ II King of Poland»",
+    "locatorEn": "MedLands: “He succeeded before 1277 as Prince of Poznan. Prince of Greater Poland 1279” … “He was crowned 26 Jun 1295 in Gniezno cathedral as PRZEMYSŁ II King of Poland”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «The Annales Cracovienses Compilati record the deaths in 1279 of “Boleslaus dux maioris Polonie”»",
+    "locatorEn": "MedLands: “The Annales Cracovienses Compilati record the deaths in 1279 of “Boleslaus dux maioris Polonie””"
+   }
+  ]
+ },
+ "person:PREM2:government:Ducado de Cracovia:1290:1291:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Heinrich IV “Probus” Duke of Breslau, Prince of Krakow appointed Przemysł his successor in Little Poland in 1290» … «“Premizlius Dux Polonie et Cracouie” donated property to the deacon of Krakow by charter dated 24 Aug 1290»",
+    "locatorEn": "MedLands: “Heinrich IV “Probus” Duke of Breslau, Prince of Krakow appointed Przemysł his successor in Little Poland in 1290” … ““Premizlius Dux Polonie et Cracouie” donated property to the deacon of Krakow by charter dated 24 Aug 1290”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "MedLands: «obtained from Przemysł II Prince of Greater Poland his renunciation of claims to the duchy of Krakow in 1291»",
+    "locatorEn": "MedLands: “obtained from Przemysł II Prince of Greater Poland his renunciation of claims to the duchy of Krakow in 1291”"
+   }
+  ]
+ },
+ "person:PREM2:government:Pomerelia:1294:1295:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He succeeded as Duke of Pomorze [Pommerellen] after the death in 1294 of Mszczuj [Mestwin] II Duke of Pomorze» … «He was crowned 26 Jun 1295 in Gniezno cathedral»",
+    "locatorEn": "MedLands: “He succeeded as Duke of Pomorze [Pommerellen] after the death in 1294 of Mszczuj [Mestwin] II Duke of Pomorze” … “He was crowned 26 Jun 1295 in Gniezno cathedral”"
+   }
+  ]
+ },
+ "person:LADI1:government:Ducado de Cuyavia:1267:1300:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He succeeded his father in 1267 as WŁADYSŁAW Prince of southern Kujavia, Brześć and Dobrzyń» … «He succeeded his father in 1267 as ZIEMOMYSŁ Prince of northern Kujavia, based at Inowrocław» … «He was forced into exile in early 1300»",
+    "locatorEn": "MedLands: “He succeeded his father in 1267 as WŁADYSŁAW Prince of southern Kujavia, Brześć and Dobrzyń” … “He succeeded his father in 1267 as ZIEMOMYSŁ Prince of northern Kujavia, based at Inowrocław” … “He was forced into exile in early 1300”"
+   }
+  ]
+ },
+ "person:LADI1:government:Ducados de Sieradz y Łęczyca:1288:1300:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «On the death without heirs in 1288 of his half-brother Leszek, Wladysław inherited Sieradz» … «He was forced into exile in early 1300»",
+    "locatorEn": "MedLands: “On the death without heirs in 1288 of his half-brother Leszek, Wladysław inherited Sieradz” … “He was forced into exile in early 1300”"
+   }
+  ]
+ },
+ "person:LADI1:government:Ducado de Gran Polonia:1296:1300:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He was recognised by the nobles of Greater Poland as the successor of Przemysł II King of Poland in 1296» … «He was forced into exile in early 1300 after King Václav occupied Greater Poland, Pomorze and Kujavia»",
+    "locatorEn": "MedLands: “He was recognised by the nobles of Greater Poland as the successor of Przemysł II King of Poland in 1296” … “He was forced into exile in early 1300 after King Václav occupied Greater Poland, Pomorze and Kujavia”"
+   }
+  ]
+ },
+ "person:LADI1:government:Pomerelia:1296:1300:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Wladysław “Lokietek” who had been recognised as successor to Przemysł II King of Poland (who had inherited Pomorze from Mszczuj II Duke of Pomorze in 1294)» … «He was forced into exile in early 1300 after King Václav occupied Greater Poland, Pomorze and Kujavia»",
+    "locatorEn": "MedLands: “Wladysław “Lokietek” who had been recognised as successor to Przemysł II King of Poland (who had inherited Pomorze from Mszczuj II Duke of Pomorze in 1294)” … “He was forced into exile in early 1300 after King Václav occupied Greater Poland, Pomorze and Kujavia”"
+   }
+  ]
+ },
+ "person:LADI1:government:Ducado de Cuyavia:1304:1320:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince Wladysław, supported by Hungarian troops, returned to Poland in Sep 1304» … «he had reasserted control over all of Poland except Greater Poland and Silesia» … «He was crowned in Wawel Cathedral at Kraków 20 Jan 1320»",
+    "locatorEn": "MedLands: “Prince Wladysław, supported by Hungarian troops, returned to Poland in Sep 1304” … “he had reasserted control over all of Poland except Greater Poland and Silesia” … “He was crowned in Wawel Cathedral at Kraków 20 Jan 1320”"
+   }
+  ]
+ },
+ "person:LADI1:government:Ducados de Sieradz y Łęczyca:1304:1320:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «returned to Poland in Sep 1304 and captured Krakow in 1306. By this time, he had reasserted control over all of Poland except Greater Poland and Silesia»",
+    "locatorEn": "MedLands: “returned to Poland in Sep 1304 and captured Krakow in 1306. By this time, he had reasserted control over all of Poland except Greater Poland and Silesia”"
+   }
+  ]
+ },
+ "person:LADI1:government:Ducado de Sandomierz:1305:1320:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince of Krakow and Sandomir in 1305 and Prince of Greater Poland in 1314. He was crowned in 1320»",
+    "locatorEn": "MedLands: “Prince of Krakow and Sandomir in 1305 and Prince of Greater Poland in 1314. He was crowned in 1320”"
+   }
+  ]
+ },
+ "person:LADI1:government:Ducado de Cracovia:1306:1320:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «captured Krakow in 1306» … «In 1311, Krakow rebelled with the aim of restoring Bohemian rule, but by summer 1312 the rebellion was crushed» … «he was crowned in Wawel Cathedral at Kraków 20 Jan 1320 as WŁADYSŁAW I “Łokietek/the Short” King of Poland»",
+    "locatorEn": "MedLands: “captured Krakow in 1306” … “In 1311, Krakow rebelled with the aim of restoring Bohemian rule, but by summer 1312 the rebellion was crushed” … “he was crowned in Wawel Cathedral at Kraków 20 Jan 1320 as WŁADYSŁAW I “Łokietek/the Short” King of Poland”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+     "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+     "locator": "MedLands: «captured Krakow in 1306» … «In 1311, Krakow rebelled with the aim of restoring Bohemian rule, but by summer 1312 the rebellion was crushed» … «he was crowned in Wawel Cathedral at Kraków 20 Jan 1320 as WŁADYSŁAW I “Łokietek/the Short” King of Poland»",
+     "locatorEn": "MedLands: “captured Krakow in 1306” … “In 1311, Krakow rebelled with the aim of restoring Bohemian rule, but by summer 1312 the rebellion was crushed” … “he was crowned in Wawel Cathedral at Kraków 20 Jan 1320 as WŁADYSŁAW I “Łokietek/the Short” King of Poland”"
+    }
+   ]
+  }
+ },
+ "person:LADI1:government:Pomerelia:1306:1308:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «After the rebellion of Gdańsk in 1308, and the Askanian invasion of Pomorze, Prince Wladyslaw enlisted the help of the Teutonic Knights who, after lifting the siege, occupied the town and by end 1311 had captured eastern Pomorze for themselves»",
+    "locatorEn": "MedLands: “After the rebellion of Gdańsk in 1308, and the Askanian invasion of Pomorze, Prince Wladyslaw enlisted the help of the Teutonic Knights who, after lifting the siege, occupied the town and by end 1311 had captured eastern Pomorze for themselves”"
+   }
+  ]
+ },
+ "person:LADI1:government:Ducado de Gran Polonia:1314:1320:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «By 1314, Wladysław succeeded in expelling the sons of Heinrich I Duke of Glogau from Greater Poland, and by 1315 he styled himself “Duke of all Greater Poland”»",
+    "locatorEn": "MedLands: “By 1314, Wladysław succeeded in expelling the sons of Heinrich I Duke of Glogau from Greater Poland, and by 1315 he styled himself “Duke of all Greater Poland””"
+   }
+  ]
+ },
+ "person:KONRAD1MAZ:government:Ducados de Sieradz y Łęczyca:1202:1247:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He succeeded in 1202 as KONRAD I Prince of Mazovia, Kujavia, Sieradz and Łęczyca» … «“Conradus Cracovie et Lancicie Dux cum filiis nostris” … by charter dated 10 Nov 1241» … «The Annales Cracovienses Compilati record the death in 1247 of “dux Conradus Mazoviensis”»",
+    "locatorEn": "MedLands: “He succeeded in 1202 as KONRAD I Prince of Mazovia, Kujavia, Sieradz and Łęczyca” … ““Conradus Cracovie et Lancicie Dux cum filiis nostris” … by charter dated 10 Nov 1241” … “The Annales Cracovienses Compilati record the death in 1247 of “dux Conradus Mazoviensis””"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+     "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+     "locator": "MedLands: «He succeeded in 1202 as KONRAD I Prince of Mazovia, Kujavia, Sieradz and Łęczyca» … «“Conradus Cracovie et Lancicie Dux cum filiis nostris” … by charter dated 10 Nov 1241» … «The Annales Cracovienses Compilati record the death in 1247 of “dux Conradus Mazoviensis”»",
+     "locatorEn": "MedLands: “He succeeded in 1202 as KONRAD I Prince of Mazovia, Kujavia, Sieradz and Łęczyca” … ““Conradus Cracovie et Lancicie Dux cum filiis nostris” … by charter dated 10 Nov 1241” … “The Annales Cracovienses Compilati record the death in 1247 of “dux Conradus Mazoviensis””"
+    }
+   ]
+  }
+ },
+ "person:KONRAD1MAZ:government:Ducado de Cracovia:1229:1231:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «including the conquest of Krakow in 1229»",
+    "locatorEn": "MedLands: “including the conquest of Krakow in 1229”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «The Annales Capituli Cracoviensis record that in 1229 “Henricus dux Zlesie captus est a duce Cunrado”» … «After the death in 1231 of his cousin Władysław III “Laskonogi/Thinboned”, Heinrich attempted to establish control over Greater Poland and Krakow»",
+    "locatorEn": "MedLands: “The Annales Capituli Cracoviensis record that in 1229 “Henricus dux Zlesie captus est a duce Cunrado”” … “After the death in 1231 of his cousin Władysław III “Laskonogi/Thinboned”, Heinrich attempted to establish control over Greater Poland and Krakow”"
+   }
+  ]
+ },
+ "person:KONRAD1MAZ:government:Ducado de Cracovia:1241:1243:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «“Conradus Cracovie et Lancicie Dux cum filiis nostris Bolezlao Mazovie, Kazimiro Cujavie Ducibus et Duce Semovitho” donated property to Sulejovia by charter dated 10 Nov 1241» … «He succeeded in 1243 as BOLESŁAW V “Wstydliwy/the Modest” Prince of Krakow and Sandomir»",
+    "locatorEn": "MedLands: ““Conradus Cracovie et Lancicie Dux cum filiis nostris Bolezlao Mazovie, Kazimiro Cujavie Ducibus et Duce Semovitho” donated property to Sulejovia by charter dated 10 Nov 1241” … “He succeeded in 1243 as BOLESŁAW V “Wstydliwy/the Modest” Prince of Krakow and Sandomir”"
+   }
+  ]
+ },
+ "person:BOLESLAO1MAZ:government:Ducado de Sandomierz:1230:1232:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He succeeded 1230-1232 as BOLESŁAW I Prince of Sandomir, 1233-34 Prince of Sieradz, 1234 Prince of Mazovia»",
+    "locatorEn": "MedLands: “He succeeded 1230-1232 as BOLESŁAW I Prince of Sandomir, 1233-34 Prince of Sieradz, 1234 Prince of Mazovia”"
+   }
+  ]
+ },
+ "person:BOLESLAO1MAZ:government:Ducados de Sieradz y Łęczyca:1233:1234:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He succeeded 1230-1232 as BOLESŁAW I Prince of Sandomir, 1233-34 Prince of Sieradz, 1234 Prince of Mazovia»",
+    "locatorEn": "MedLands: “He succeeded 1230-1232 as BOLESŁAW I Prince of Sandomir, 1233-34 Prince of Sieradz, 1234 Prince of Mazovia”"
+   }
+  ]
+ },
+ "person:ODONIC:government:Ducado de Gran Polonia:1229:1239:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He succeeded in 1194 as Prince of Kalisch. Prince of Poznan 1227» … «Prince of Greater Poland 1229» … «WŁADYSŁAW of Poland, son of ODON Prince of Posen and Kalisch … ([1190]-5 Jun 1239)»",
+    "locatorEn": "MedLands: “He succeeded in 1194 as Prince of Kalisch. Prince of Poznan 1227” … “Prince of Greater Poland 1229” … “WŁADYSŁAW of Poland, son of ODON Prince of Posen and Kalisch … ([1190]-5 Jun 1239)”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+     "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+     "locator": "MedLands: «He succeeded in 1194 as Prince of Kalisch. Prince of Poznan 1227» … «Prince of Greater Poland 1229» … «WŁADYSŁAW of Poland, son of ODON Prince of Posen and Kalisch … ([1190]-5 Jun 1239)»",
+     "locatorEn": "MedLands: “He succeeded in 1194 as Prince of Kalisch. Prince of Poznan 1227” … “Prince of Greater Poland 1229” … “WŁADYSŁAW of Poland, son of ODON Prince of Posen and Kalisch … ([1190]-5 Jun 1239)”"
+    }
+   ]
+  }
+ },
+ "person:PREM1:government:Ducado de Gran Polonia:1239:1257:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «“Premisl et Boleslaus Duces Majoris Polonie” confirmed the rights of the monastery of Lubyn by charter dated 30 Apr 1242» … «He succeeded in 1247 as PRZEMYSŁ I Prince of Poznan. Prince of Kalisch 1249-1253. Prince of Gnesen/Gniezien 1250»",
+    "locatorEn": "MedLands: ““Premisl et Boleslaus Duces Majoris Polonie” confirmed the rights of the monastery of Lubyn by charter dated 30 Apr 1242” … “He succeeded in 1247 as PRZEMYSŁ I Prince of Poznan. Prince of Kalisch 1249-1253. Prince of Gnesen/Gniezien 1250”"
+   }
+  ]
+ },
+ "person:BOLESL:government:Ducado de Gran Polonia:1247:1257:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He succeeded in 1247 as BOLESŁAW “Poboźny/the Pious” Prince of Kalisch, until 1249 and 1253. Prince of Gnesen 1249/50 and Prince of Greater Poland 1257»",
+    "locatorEn": "MedLands: “He succeeded in 1247 as BOLESŁAW “Poboźny/the Pious” Prince of Kalisch, until 1249 and 1253. Prince of Gnesen 1249/50 and Prince of Greater Poland 1257”"
+   }
+  ]
+ },
+ "person:BOLESL:government:Ducado de Gran Polonia:1257:1279:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «Prince of Greater Poland 1257» … «The Annales Polonorum record the death “1279 VII Id Apr” of “Bolezlaus Polonie qui habebat uxorem Ioheleth, filiam Bele regis Ungarorum”» … «He succeeded before 1277 as Prince of Poznan. Prince of Greater Poland 1279»",
+    "locatorEn": "MedLands: “Prince of Greater Poland 1257” … “The Annales Polonorum record the death “1279 VII Id Apr” of “Bolezlaus Polonie qui habebat uxorem Ioheleth, filiam Bele regis Ungarorum”” … “He succeeded before 1277 as Prince of Poznan. Prince of Greater Poland 1279”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+     "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+     "locator": "MedLands: «Prince of Greater Poland 1257» … «The Annales Polonorum record the death “1279 VII Id Apr” of “Bolezlaus Polonie qui habebat uxorem Ioheleth, filiam Bele regis Ungarorum”» … «He succeeded before 1277 as Prince of Poznan. Prince of Greater Poland 1279»",
+     "locatorEn": "MedLands: “Prince of Greater Poland 1257” … “The Annales Polonorum record the death “1279 VII Id Apr” of “Bolezlaus Polonie qui habebat uxorem Ioheleth, filiam Bele regis Ungarorum”” … “He succeeded before 1277 as Prince of Poznan. Prince of Greater Poland 1279”"
+    }
+   ]
+  }
+ },
+ "person:CASIM1KUY:government:Ducado de Cuyavia:1233:1267:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He succeeded in [1233] as KAZIMIERZ I Prince of Kujavia» … «KAZIMIERZ ([1211]-14 Nov 1267)» … «He succeeded his father in 1267 as ZIEMOMYSŁ Prince of northern Kujavia»",
+    "locatorEn": "MedLands: “He succeeded in [1233] as KAZIMIERZ I Prince of Kujavia” … “KAZIMIERZ ([1211]-14 Nov 1267)” … “He succeeded his father in 1267 as ZIEMOMYSŁ Prince of northern Kujavia”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+     "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+     "locator": "MedLands: «He succeeded in [1233] as KAZIMIERZ I Prince of Kujavia» … «KAZIMIERZ ([1211]-14 Nov 1267)» … «He succeeded his father in 1267 as ZIEMOMYSŁ Prince of northern Kujavia»",
+     "locatorEn": "MedLands: “He succeeded in [1233] as KAZIMIERZ I Prince of Kujavia” … “KAZIMIERZ ([1211]-14 Nov 1267)” … “He succeeded his father in 1267 as ZIEMOMYSŁ Prince of northern Kujavia”"
+    }
+   ]
+  }
+ },
+ "person:CASIM1KUY:government:Ducados de Sieradz y Łęczyca:1247:1267:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He succeeded in [1233] as KAZIMIERZ I Prince of Kujavia, 1247-1260 Prince of Łęczyca and Sieradz» … «“Kazimirus Dux Lancicie et Cujavie” granted rights to the monastery of Sulejovie … by charter dated 6 Feb 1261» … «He succeeded his father in 1267 as LESZEK II “Czarny/the Black” Prince of Sieradz and Łęczyca»",
+    "locatorEn": "MedLands: “He succeeded in [1233] as KAZIMIERZ I Prince of Kujavia, 1247-1260 Prince of Łęczyca and Sieradz” … ““Kazimirus Dux Lancicie et Cujavie” granted rights to the monastery of Sulejovie … by charter dated 6 Feb 1261” … “He succeeded his father in 1267 as LESZEK II “Czarny/the Black” Prince of Sieradz and Łęczyca”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+     "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+     "locator": "MedLands: «He succeeded in [1233] as KAZIMIERZ I Prince of Kujavia, 1247-1260 Prince of Łęczyca and Sieradz» … «“Kazimirus Dux Lancicie et Cujavie” granted rights to the monastery of Sulejovie … by charter dated 6 Feb 1261» … «He succeeded his father in 1267 as LESZEK II “Czarny/the Black” Prince of Sieradz and Łęczyca»",
+     "locatorEn": "MedLands: “He succeeded in [1233] as KAZIMIERZ I Prince of Kujavia, 1247-1260 Prince of Łęczyca and Sieradz” … ““Kazimirus Dux Lancicie et Cujavie” granted rights to the monastery of Sulejovie … by charter dated 6 Feb 1261” … “He succeeded his father in 1267 as LESZEK II “Czarny/the Black” Prince of Sieradz and Łęczyca”"
+    }
+   ]
+  }
+ },
+ "person:ZIEMOMYSLKUY:government:Ducado de Cuyavia:1267:1287:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He succeeded his father in 1267 as ZIEMOMYSŁ Prince of northern Kujavia, based at Inowrocław» … «The Annales Polonorum record the death in 1287 of “Semovitus dux Cuyavie”»",
+    "locatorEn": "MedLands: “He succeeded his father in 1267 as ZIEMOMYSŁ Prince of northern Kujavia, based at Inowrocław” … “The Annales Polonorum record the death in 1287 of “Semovitus dux Cuyavie””"
+   }
+  ]
+ },
+ "person:BOLESLAO5CRAC:government:Ducado de Cracovia:1243:1279:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «He succeeded in 1243 as BOLESŁAW V “Wstydliwy/the Modest” Prince of Krakow and Sandomir» … «BOLESŁAW (21 Jun 1226-7 Dec 1279)» … «The Chronica principum Polonie name “Boleslaum, Cracovie et Sandomirie ducem et Salomeam sanctam reginam” as the children of “Lesko albus dictus”»",
+    "locatorEn": "MedLands: “He succeeded in 1243 as BOLESŁAW V “Wstydliwy/the Modest” Prince of Krakow and Sandomir” … “BOLESŁAW (21 Jun 1226-7 Dec 1279)” … “The Chronica principum Polonie name “Boleslaum, Cracovie et Sandomirie ducem et Salomeam sanctam reginam” as the children of “Lesko albus dictus””"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+     "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+     "locator": "MedLands: «He succeeded in 1243 as BOLESŁAW V “Wstydliwy/the Modest” Prince of Krakow and Sandomir» … «BOLESŁAW (21 Jun 1226-7 Dec 1279)» … «The Chronica principum Polonie name “Boleslaum, Cracovie et Sandomirie ducem et Salomeam sanctam reginam” as the children of “Lesko albus dictus”»",
+     "locatorEn": "MedLands: “He succeeded in 1243 as BOLESŁAW V “Wstydliwy/the Modest” Prince of Krakow and Sandomir” … “BOLESŁAW (21 Jun 1226-7 Dec 1279)” … “The Chronica principum Polonie name “Boleslaum, Cracovie et Sandomirie ducem et Salomeam sanctam reginam” as the children of “Lesko albus dictus””"
+    }
+   ]
+  }
+ },
+ "person:BOLESLAO5CRAC:government:Ducado de Sandomierz:1243:1279:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «“Bolezlaus filius Lestconis Dux Cracovie et Sudomirie” donated property to Wachock monastery by charter dated 25 Jul 1249» … «BOLESŁAW (21 Jun 1226-7 Dec 1279)»",
+    "locatorEn": "MedLands: ““Bolezlaus filius Lestconis Dux Cracovie et Sudomirie” donated property to Wachock monastery by charter dated 25 Jul 1249” … “BOLESŁAW (21 Jun 1226-7 Dec 1279)”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+     "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+     "locator": "MedLands: «“Bolezlaus filius Lestconis Dux Cracovie et Sudomirie” donated property to Wachock monastery by charter dated 25 Jul 1249» … «BOLESŁAW (21 Jun 1226-7 Dec 1279)»",
+     "locatorEn": "MedLands: ““Bolezlaus filius Lestconis Dux Cracovie et Sudomirie” donated property to Wachock monastery by charter dated 25 Jul 1249” … “BOLESŁAW (21 Jun 1226-7 Dec 1279)”"
+    }
+   ]
+  }
+ },
+ "person:ENRIQUE2SIL:government:Ducado de Cracovia:1238:1241:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «He succeeded his father in 1238 as HEINRICH II Duke of Lower Silesia, Krakow and Greater Poland» … «killed in battle near Liegnitz 9 Apr 1241»",
+    "locatorEn": "MedLands: “He succeeded his father in 1238 as HEINRICH II Duke of Lower Silesia, Krakow and Greater Poland” … “killed in battle near Liegnitz 9 Apr 1241”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+     "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+     "locator": "MedLands: «He succeeded his father in 1238 as HEINRICH II Duke of Lower Silesia, Krakow and Greater Poland» … «killed in battle near Liegnitz 9 Apr 1241»",
+     "locatorEn": "MedLands: “He succeeded his father in 1238 as HEINRICH II Duke of Lower Silesia, Krakow and Greater Poland” … “killed in battle near Liegnitz 9 Apr 1241”"
+    }
+   ]
+  }
+ },
+ "person:ENRIQUE2SIL:government:Ducado de Gran Polonia:1238:1241:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «He succeeded his father in 1238 as HEINRICH II Duke of Lower Silesia, Krakow and Greater Poland» … «killed in battle near Liegnitz 9 Apr 1241»",
+    "locatorEn": "MedLands: “He succeeded his father in 1238 as HEINRICH II Duke of Lower Silesia, Krakow and Greater Poland” … “killed in battle near Liegnitz 9 Apr 1241”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+     "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+     "locator": "MedLands: «He succeeded his father in 1238 as HEINRICH II Duke of Lower Silesia, Krakow and Greater Poland» … «killed in battle near Liegnitz 9 Apr 1241»",
+     "locatorEn": "MedLands: “He succeeded his father in 1238 as HEINRICH II Duke of Lower Silesia, Krakow and Greater Poland” … “killed in battle near Liegnitz 9 Apr 1241”"
+    }
+   ]
+  }
+ }
+}

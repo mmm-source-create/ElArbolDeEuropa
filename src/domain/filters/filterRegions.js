@@ -108,6 +108,8 @@ export const TERRITORY_REGION={
  'Podolia':6,'Polonia-Lituania':6,'Rusia':6,'Reino de Galicia y Lodomeria':6,
  // 9.4: Masovia gains its Piast dukes (src/lotes/970-duques-mazovia).
  'Mazovia':6,
+ // 9.7: the Polish duchies of the fragmentation, painted 1200–1320, gain their Piast and Bohemian rulers.
+ 'Ducado de Cracovia':6,'Ducado de Sandomierz':6,'Ducado de Gran Polonia':6,'Ducados de Sieradz y Łęczyca':6,'Ducado de Cuyavia':6,
  'Balcanes':7,'Bizancio y Oriente latino':7,'Atenas':7,'Ducado de Neopatria':7,'Condado de Salona':7,'Condado palatino de Cefalonia y Zacinto':7,'Despotado de Ioannina':7,'Despotado de Serres':7,'Donji Kraji':7,'Epiro de los Tocco':7,'Hum':7,'Norte de Serbia habsbúrgico':7,'Oltenia habsbúrgica':7,'Señorío de Dejanović':7,
  'Egipto':8,'Siria':8,'Georgia y Cáucaso':8,
  // 7.9.1
