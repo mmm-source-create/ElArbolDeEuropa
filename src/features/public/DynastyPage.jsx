@@ -15,6 +15,7 @@ import './dynasty.css';
 
 import {condicionTexto} from './governmentLabels.js';
 import DynastyCard from './DynastyCard.jsx';
+import {HouseGovernments,SourcesCard} from './ProfileLists.jsx';
 import '../../styles/theme.css';
 
 function DynastyConnection({branch:r,internal=false}) {
@@ -87,8 +88,8 @@ export default function DynastyPage({slug,initialData=null}) {
         {!members.length&&<p>No hay personas que coincidan con esta búsqueda.</p>}
         {members.length>limit&&<button className="public-secondary dynasty-more" onClick={()=>setLimit(n=>n+36)}>Mostrar más personas ({limit} de {members.length})</button>}
       </section>
-      {!!d.gobiernos.length&&<section className="public-content-card dynasty-governments"><h2>Gobiernos registrados de los miembros</h2><p>Incluye títulos nominales, regencias y disputas cuando constan. Los intervalos son anuales y no implican un control continuo ni exclusivo.</p><div className="territory-table"><table><thead><tr><th>Persona</th><th>Territorio y título</th><th>Periodo</th><th>Condición</th></tr></thead><tbody>{d.gobiernos.map((g,i)=><tr key={`${g.persona.id}-${i}`}><td><a href={`/es/persona/${g.persona.slug}`}>{g.persona.nombre}</a></td><td>{g.titulo} · <a href={`/es/territorio/${slugPublico(g.territorio)}`}>{g.territorio}</a></td><td>{g.desde}–{g.hasta}</td><td>{condicionTexto(g.condicion)}{g.nota&&<small>{g.nota}</small>}</td></tr>)}</tbody></table></div></section>}
-      {!!d.fuentes.length&&<section id="fuentes" className="public-content-card dynasty-sources"><span>Documentación</span><h2>Bibliografía de contexto</h2><p>Repertorios para consultar la historia de la casa. Una referencia general no verifica por sí sola cada filiación o fecha.</p><ul>{d.fuentes.map(f=><li key={f.url}><a href={f.url} target="_blank" rel="noreferrer">{f.titulo}</a></li>)}</ul><a href="/es/fuentes">Fuentes y metodología del proyecto</a></section>}
+      <HouseGovernments gobiernos={d.gobiernos} personLink={g=><a href={`/es/persona/${g.persona.slug}`}>{g.persona.nombre}</a>} territoryLink={g=><a href={`/es/territorio/${slugPublico(g.territorio)}`}>{g.territorio}</a>} titleOf={g=>g.titulo} conditionOf={g=>condicionTexto(g.condicion)} noteOf={g=>g.nota}/>
+      <SourcesCard fuentes={d.fuentes} id="fuentes" eyebrow="Documentación" title="Bibliografía de contexto" note="Repertorios para consultar la historia de la casa. Una referencia general no verifica por sí sola cada filiación o fecha." linkHref="/es/fuentes" linkLabel="Fuentes y metodología del proyecto"/>
       <ArmsCredit dinastia={d.nombre} className="dynasty-page-credit"/>
     </>}
   </main><SiteFooter/></div>;
