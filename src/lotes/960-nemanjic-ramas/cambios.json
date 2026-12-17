@@ -1,0 +1,43 @@
+{
+ "VUKANSER": {
+  "reinos": [
+   "Serbia",
+   "Zeta"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Zeta",
+    "desde": 1190,
+    "hasta": 1208,
+    "titulo": "Señor",
+    "clase": "señorío",
+    "condicion": "efectivo",
+    "nota": "Gran knez de Zeta (Duklja) como infantado de Serbia desde 1190; desde 1196 se titula rey de Duklja y Dalmacia. Abdica hacia 1208 en su hijo Đorđe."
+   },
+   {
+    "territorio": "Serbia",
+    "desde": 1202,
+    "hasta": 1203,
+    "titulo": "Gran župan",
+    "clase": "principado",
+    "condicion": "efectivo",
+    "nota": "Gobierno temporal con apoyo húngaro; no se prolonga después de la recuperación deStefan."
+   }
+  ]
+ },
+ "MILUTINSER": {
+  "conyuges": [
+   "SIMONIDASER",
+   "ANATERTERSER",
+   "JELISAVETAHUNSER"
+  ]
+ },
+ "ANANEDASERBUL": {
+  "madre": "JELISAVETAHUNSER"
+ },
+ "STEFANRADOSLAVSER": {
+  "conyuges": [
+   "ANAANGELINASER"
+  ]
+ }
+}
