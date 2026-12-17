@@ -45,7 +45,7 @@ test('the ten Montfort records form the Breton Dreux branch; the earlier homonym
 
 test('the Portuguese first dynasty is distinct from both ducal Burgundy and the Ivrea house, and connects to Avís',()=>{
   const p=house('Borgoña-Portugal');
-  assert.equal(p.total,15); // 7.7.0: Berengaria, queen of Denmark
+  assert.equal(p.total,16); // 7.7.0: Berengaria, queen of Denmark; lote 975: Beatrice, queen of Castile
   assert(p.editorial&&p.origen&&p.trayectoria&&p.legado&&p.fuentes.length);
   assert.deepEqual(p.casasOrigen.map(h=>h.nombre),['Borgoña']);
   assert(p.casasDerivadas.some(h=>h.nombre==='Avís'));

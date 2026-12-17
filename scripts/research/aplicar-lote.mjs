@@ -47,10 +47,18 @@ const people = {}, notes = {};
 for (const r of PEOPLE) {
   const refs = [];
   for (const s of Object.values(r.reviews).flat()) if (!refs.some(x => x.url === s.url)) refs.push({titulo: s.title, url: s.url});
-  people[r.id] = {name: r.en.name, role: r.en.role, aliases: r.persona.aliases || [], resumen: r.resumen, summary: r.summary, refs, parts: [r.part]};
+  people[r.id] = {name: r.en.name, role: r.en.role, aliases: r.persona.aliases || [], resumen: r.resumen, summary: r.summary, refs, parts: r.parts || [r.part]};
   Object.assign(notes, r.notesEn);
 }
-for (const l of LINKS) Object.assign(notes, l.notesEn);
+// A LINKS entry may also carry `ficha` ({en, aliases, resumen, summary, parts, refs}): a full bilingual card for an
+// existing person, which replaces the shorter text it had elsewhere.
+for (const l of LINKS) {
+  Object.assign(notes, l.notesEn);
+  if (!l.ficha) continue;
+  const f = l.ficha, refs = [...(f.refs || [])];
+  for (const s of Object.values(l.reviews || {}).flat()) if (!refs.some(x => x.url === s.url)) refs.push({titulo: s.title, url: s.url});
+  people[l.id] = {name: f.en.name, role: f.en.role, aliases: f.aliases || l.set?.aliases || byId.get(l.id).aliases || [], resumen: f.resumen, summary: f.summary, refs, parts: f.parts};
+}
 write('fichas.json', people);
 write('notas-fechas.json', notes);
 
