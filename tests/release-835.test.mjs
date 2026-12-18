@@ -23,7 +23,8 @@ test('8.3.5: una ficha territorial sin nada propio es «delgada»', () => {
 test('8.3.5: noindex en la página y fuera de los sitemaps, pero se sigue generando', () => {
   assert.match(read('src/features/public/ssg-entry.jsx'), /isThinTerritory\(page\.data\)\)meta\.meta\.push\(\['name','robots','noindex,follow'\]\)/);
   const seo = read('scripts/generate/generate-seo.mjs');
-  assert.match(seo, /const remaining = new Set\(urls\.filter\(url => !thin\.has\(url\)\)\)/);
+  assert.match(seo, /const indexable = urls\.filter\(url => !thin\.has\(url\)\)/);
+  assert.match(seo, /const remaining = new Set\(indexable\)/);
   assert.match(seo, /fs\.writeFile\(path\.join\(PUBLIC, 'sitemap-full\.xml'\), urlset\(urls\)\)/);
 });
 
