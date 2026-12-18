@@ -1,0 +1,37 @@
+import fs from 'node:fs';
+const root=new URL('../../../',import.meta.url),read=p=>fs.readFileSync(new URL(p,root),'utf8'),write=(p,s)=>fs.writeFileSync(new URL(p,root),s);
+const rows=[
+ ['Wrocław','Wroclaw',1163,'#81605c','Núcleo de la rama de Enrique I y Enrique II; separado de Legnica en 1248. En 1335 pasó al dominio directo de la Corona bohemia.','Centre of Henry I and Henry II’s branch; separated from Legnica in 1248. In 1335 it passed into the Bohemian Crown’s direct domain.'],
+ ['Legnica','Legnica',1248,'#9b7952','Ducado de la rama de Boleslao II y Enrique V; sus particiones y reuniones con Brzeg conservaron gobiernos piastas hasta el siglo XVII.','Duchy of Bolesław II and Henry V’s branch; partitions and reunions with Brzeg retained Piast government into the seventeenth century.'],
+ ['Jawor','Jawor',1278,'#976e4d','Ducado heredado por Bolko I en 1278. Su rama se reunió con Świdnica y pasó a la Corona bohemia tras el gobierno vitalicio de Inés de Austria, terminado en 1392.','Duchy inherited by Bolko I in 1278. Its branch reunited with Świdnica and passed to the Bohemian Crown after Agnes of Austria’s lifetime government ended in 1392.'],
+ ['Świdnica','Swidnica',1291,'#ad845c','Patrimonio de Bolko I y sus descendientes. Bolko II acordó la sucesión luxemburguesa, con gobierno reservado a su viuda hasta 1392.','Patrimony of Bolko I and his descendants. Bolko II arranged the Luxembourg succession, reserving government to his widow until 1392.'],
+ ['Ziębice','Ziebice',1322,'#aa8c63','Ducado separado para Bolko II en 1322. Reconoció la soberanía bohemia en 1336; tuvo después gobernantes de las casas de Poděbrady y Auersperg.','Duchy separated for Bolko II in 1322. It acknowledged Bohemian overlordship in 1336 and later had rulers from the Poděbrady and Auersperg houses.'],
+ ['Głogów','Glogow',1251,'#8e6664','Ducado de Conrado I y Enrique III. Las particiones posteriores formaron las ramas de Żagań, Oleśnica y Ścinawa.','Duchy of Konrad I and Henry III. Later partitions produced the Żagań, Oleśnica and Ścinawa branches.'],
+ ['Żagań','Zagan',1309,'#a26a5e','Ducado de la rama de Enrique IV el Fiel, surgido de las particiones de Głogów. Conservó identidad propia bajo distintos linajes.','Duchy of Henry IV the Faithful’s branch, arising from Głogów’s partitions. It retained its identity under different ruling families.'],
+ ['Oleśnica','Olesnica',1321,'#a47f6e','Ducado consolidado por Conrado I. La rama piasta terminó en 1492 y fue sucedida por los Poděbrady y los Württemberg.','Duchy consolidated by Konrad I. The Piast line ended in 1492 and was followed by the Poděbrady and Württemberg families.'],
+ ['Ścinawa','Scinawa',1317,'#987467','Una de las particiones de la herencia de Enrique III de Głogów, gobernada por su hijo Juan.','One of the partitions of Henry III of Głogów’s inheritance, governed by his son John.'],
+ ['Opole','Opole',1202,'#b48448','Núcleo de la Alta Silesia reunido con Racibórz por Miecislao Piernas Torcidas. Las divisiones de sus descendientes formaron varios ducados.','Upper Silesian centre joined to Racibórz by Mieszko Tanglefoot. Divisions among his descendants created several duchies.'],
+ ['Racibórz','Raciborz',1173,'#b77754','Patrimonio de los Piastas de la Alta Silesia. Tras extinguirse la línea masculina local en 1336, Juan de Bohemia lo concedió a Nicolás II de Opava.','Patrimony of the Upper Silesian Piasts. After the local male line ended in 1336, John of Bohemia granted it to Nicholas II of Opava.'],
+ ['Bytom','Bytom',1284,'#ba8b5a','Ducado de Casimiro, hijo de Ladislao de Opole. El homenaje a Wenceslao II de 1289 estableció su dependencia de Bohemia.','Duchy of Casimir, Władysław of Opole’s son. Homage to Wenceslaus II in 1289 established its dependence on Bohemia.'],
+ ['Cieszyn','Tesin',1290,'#c59767','Ducado de Miecislao I y sus descendientes. La rama piasta gobernó hasta 1653; el territorio quedó después en manos habsbúrgicas.','Duchy of Mieszko I and his descendants. The Piast branch ruled until 1653, after which the territory passed to the Habsburgs.'],
+ ['Oświęcim','Oswiecim',1315,'#b89472','Ducado separado de Cieszyn para Ladislao I. Juan IV lo vendió al rey de Polonia en 1457.','Duchy separated from Cieszyn for Władysław I. John IV sold it to the king of Poland in 1457.'],
+ ['Niemodlin','Niemodlin',1313,'#b69a67','Ducado separado de Opole para Bolko I después de 1313, con una rama piasta propia.','Duchy separated from Opole for Bolko I after 1313, with its own Piast branch.'],
+ ['Strzelce','Strzelce_Opolskie',1313,'#be9b58','Ducado de Alberto, hijo de Bolko I de Opole; volvió a otros miembros de la familia tras su muerte sin heredero varón.','Duchy of Albert, Bolko I of Opole’s son; it returned to other family members after his death without a male heir.'],
+ ['Opava','Opava',1281,'#8d7396','Ducado de origen moravo otorgado a Nicolás, hijo de Otakar II. Su rama Přemysl incorporó Racibórz en 1337 y se dividió después.','Duchy of Moravian origin granted to Nicholas, Ottokar II’s son. His Přemyslid branch acquired Racibórz in 1337 and was later divided.'],
+ ['Krnov','Krnov',1377,'#9a82a0','Ducado separado en el reparto de Opava de 1377, ligado inicialmente a Juan I de Racibórz.','Duchy separated in Opava’s partition of 1377, initially connected with John I of Racibórz.']
+];
+const data=rows.map(([name,cell,from,color,note,noteEn])=>({name:'Ducado de '+name,en:'Duchy of '+name,cell,from,color,note,noteEn}));
+write('src/data/silesianDuchies.json',JSON.stringify(data,null,2)+'\n');
+// Add the catalogues once, keeping the script repeatable.
+for(const [file,anchor,insert] of [
+ ['src/data/territorios.js','const TERRITORIOS_BASE = Object.freeze({','  ...SILESIAN_TERRITORIES,'],
+ ['src/domain/filters/filterRegions.js','export const TERRITORY_REGION={',' ...Object.fromEntries(SILESIAN_DUCHIES.map(d=>[d.name,3])),'],
+ ['src/features/english/entityNameReview607.js','export const TERRITORY_NAMES_607 = Object.freeze({',' ...Object.fromEntries(SILESIAN_DUCHIES.map(d=>[d.name,d.en])),']]){
+ let s=read(file);if(!s.includes(insert)){s=s.replace(anchor,anchor+'\n'+insert);s=`import SILESIAN_DUCHIES from '${file.includes('domain')?'../../data/silesianDuchies.json':file.includes('features')?'../../data/silesianDuchies.json':'./silesianDuchies.json'}' with {type:'json'};\n`+s;if(file==='src/data/territorios.js')s=s.replace('const TERRITORIOS_BASE',"const SILESIAN_TERRITORIES=Object.fromEntries(SILESIAN_DUCHIES.map(d=>[d.name,{clase:'ducado',naturaleza:'entidad',componentes:[],nota:d.note}]));\nconst TERRITORIOS_BASE");write(file,s);}
+}
+const cat=JSON.parse(read('src/content/territoryRegions.json'));const region=Object.entries(cat.regions).find(([,v])=>v.includes('Silesia'))[0];cat.regions[region]=[...new Set([...cat.regions[region],...data.map(d=>d.name)])].sort((a,b)=>a.localeCompare(b,'es'));write('src/content/territoryRegions.json',JSON.stringify(cat,null,2)+'\n');
+// English territory records are complete and do not rely on translating the display name.
+let en=read('src/features/english/entityTranslations.js');if(!en.includes('SILESIAN_DUCHIES')){
+ en="import SILESIAN_DUCHIES from '../../data/silesianDuchies.json' with {type:'json'};\n"+en;
+ en=en.replace('export const ENGLISH_TERRITORIES=([','export const ENGLISH_TERRITORIES=([...SILESIAN_DUCHIES.map(d=>({key:d.name,es:slugPublico(d.name),en:slugPublico(d.en),name:d.en,summary:d.noteEn,people:{},notes:{[d.note]:d.noteEn},translatedSource:{resumen:d.noteEn}})),');write('src/features/english/entityTranslations.js',en);
+}

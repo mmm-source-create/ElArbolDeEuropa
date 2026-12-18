@@ -358,8 +358,10 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
       )}
 
       {guideOpen && <AtlasGuide locale={locale} onClose={closeGuide} onAction={tutorialAction} selectedId={seleccion?.id} selectedInTree={Boolean(vm.positions[seleccion?.id])} canExpand={canAddFamily} exampleReady={!historiaActiva && mode === 'view' && atlasScene === 'atlas'} hasFilters={filterCount > 0} onClearFilters={vm.limpiarSoloFiltros} getExportSelection={vm.getExportSelection} favoriteSaved={vm.favoritos.includes('CARLOS5')} shareStatus={vm.shareStatus} ready={ready} />}
-      {infoProyecto === 'cobertura' && <React.Suspense fallback={null}><CoverageDialog onClose={() => setInfoProyecto(null)} locale={locale} /></React.Suspense>}
-      {infoProyecto !== 'cobertura' && <ModalProyecto seccion={infoProyecto} onClose={() => setInfoProyecto(null)} onOpenCoverage={() => setInfoProyecto('cobertura')} persona={seleccion} personasVista={visiblePeople} onStartHistoria={iniciarHistoria} locale={locale} />}
+      {infoProyecto && createPortal(infoProyecto === 'cobertura'
+        ? <React.Suspense fallback={null}><CoverageDialog onClose={() => setInfoProyecto(null)} locale={locale} /></React.Suspense>
+        : <ModalProyecto seccion={infoProyecto} onClose={() => setInfoProyecto(null)} onOpenCoverage={() => setInfoProyecto('cobertura')} persona={seleccion} personasVista={visiblePeople} onStartHistoria={iniciarHistoria} locale={locale} />,
+      document.body)}
 
     </div>
     </div>

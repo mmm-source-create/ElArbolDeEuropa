@@ -1,3 +1,4 @@
+import SILESIAN_DUCHIES from '../data/silesianDuchies.json' with {type:'json'};
 import {SOURCES_830} from './sources830.js';
 import {SOURCES_860} from './sources860.js';
 import {LOTE_FUENTES} from '../lotes/index.js';
@@ -80,6 +81,7 @@ const DOGES_1400_1605 = [
 // Bibliography shared by the public site, Atlas and generated entity pages.
 // A territorial reference supplies context; only explicit person IDs assign a biography.
 export const SOURCES = [
+ {titulo:'Foundation for Medieval Genealogy · MedLands, Silesia',url:'https://fmg.ac/Projects/MedLands/SILESIA.htm',grupo:'Ducados de Silesia y Opava',territorios:SILESIAN_DUCHIES.map(d=>d.name),personas:[]},
  ...SUCCESSION_SOURCES_619,
  ...NAPOLEONIC_SOURCES_652,
  ...SOURCES_620,

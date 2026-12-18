@@ -1,0 +1,795 @@
+{
+ "person:BOLESLAO3POL:spouse:ZBYSLAVAKIEV": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "MedLands · Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "BOLESŁAW (20 Aug [1086]-28 Oct 1138); Prince of Poland from 1102; wives Zbislava and Salome von Berg.",
+    "locatorEn": "BOLESŁAW (20 Aug [1086]-28 Oct 1138); Prince of Poland from 1102; wives Zbislava and Salome von Berg."
+   }
+  ]
+ },
+ "person:BOLESLAO3POL:spouse:SALOMEABERG": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "MedLands · Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "BOLESŁAW (20 Aug [1086]-28 Oct 1138); Prince of Poland from 1102; wives Zbislava and Salome von Berg.",
+    "locatorEn": "BOLESŁAW (20 Aug [1086]-28 Oct 1138); Prince of Poland from 1102; wives Zbislava and Salome von Berg."
+   }
+  ]
+ },
+ "person:BOLESLAO3POL:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "BOLESŁAW (20 Aug [1086]-28 Oct 1138); Prince of Poland from 1102; wives Zbislava and Salome von Berg.",
+    "locatorEn": "BOLESŁAW (20 Aug [1086]-28 Oct 1138); Prince of Poland from 1102; wives Zbislava and Salome von Berg."
+   }
+  ]
+ },
+ "person:SALOMEABERG:spouse:BOLESLAO3POL": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "SALOME von Berg; second wife of Bolesław III; children include Mieszko III and Kazimierz II.",
+    "locatorEn": "SALOME von Berg; second wife of Bolesław III; children include Mieszko III and Kazimierz II."
+   }
+  ]
+ },
+ "person:ZBYSLAVAKIEV:spouse:BOLESLAO3POL": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "ZBISLAVA Sviatopolkovna of Kiev; first wife of Bolesław III; mother of Władysław II.",
+    "locatorEn": "ZBISLAVA Sviatopolkovna of Kiev; first wife of Bolesław III; mother of Władysław II."
+   }
+  ]
+ },
+ "person:MIESZKO3POL:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MIESZKO III, Prince of Greater Poland from 1138; son of Bolesław III and Salome; died 13 Mar 1202; father of Odon and Władysław III.",
+    "locatorEn": "MIESZKO III, Prince of Greater Poland from 1138; son of Bolesław III and Salome; died 13 Mar 1202; father of Odon and Władysław III."
+   }
+  ]
+ },
+ "person:MIESZKO3POL:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MIESZKO III, Prince of Greater Poland from 1138; son of Bolesław III and Salome; died 13 Mar 1202; father of Odon and Władysław III.",
+    "locatorEn": "MIESZKO III, Prince of Greater Poland from 1138; son of Bolesław III and Salome; died 13 Mar 1202; father of Odon and Władysław III."
+   }
+  ]
+ },
+ "person:MIESZKO3POL:government:Ducado de Gran Polonia:1138:1177:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MIESZKO III, Prince of Greater Poland from 1138; son of Bolesław III and Salome; died 13 Mar 1202; father of Odon and Władysław III.",
+    "locatorEn": "MIESZKO III, Prince of Greater Poland from 1138; son of Bolesław III and Salome; died 13 Mar 1202; father of Odon and Władysław III."
+   }
+  ]
+ },
+ "person:MIESZKO3POL:government:Ducado de Gran Polonia:1181:1202:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MIESZKO III, Prince of Greater Poland from 1138; son of Bolesław III and Salome; died 13 Mar 1202; father of Odon and Władysław III.",
+    "locatorEn": "MIESZKO III, Prince of Greater Poland from 1138; son of Bolesław III and Salome; died 13 Mar 1202; father of Odon and Władysław III."
+   }
+  ]
+ },
+ "person:MIESZKO3POL:government:Ducado de Cracovia:1173:1177:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MIESZKO III, Prince of Greater Poland from 1138; son of Bolesław III and Salome; died 13 Mar 1202; father of Odon and Władysław III.",
+    "locatorEn": "MIESZKO III, Prince of Greater Poland from 1138; son of Bolesław III and Salome; died 13 Mar 1202; father of Odon and Władysław III."
+   }
+  ]
+ },
+ "person:MIESZKO3POL:government:Ducado de Cracovia:1191:1191:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MIESZKO III, Prince of Greater Poland from 1138; son of Bolesław III and Salome; died 13 Mar 1202; father of Odon and Władysław III.",
+    "locatorEn": "MIESZKO III, Prince of Greater Poland from 1138; son of Bolesław III and Salome; died 13 Mar 1202; father of Odon and Władysław III."
+   }
+  ]
+ },
+ "person:MIESZKO3POL:government:Ducado de Cracovia:1198:1199:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MIESZKO III, Prince of Greater Poland from 1138; son of Bolesław III and Salome; died 13 Mar 1202; father of Odon and Władysław III.",
+    "locatorEn": "MIESZKO III, Prince of Greater Poland from 1138; son of Bolesław III and Salome; died 13 Mar 1202; father of Odon and Władysław III."
+   }
+  ]
+ },
+ "person:MIESZKO3POL:government:Ducado de Cracovia:1202:1202:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MIESZKO III, Prince of Greater Poland from 1138; son of Bolesław III and Salome; died 13 Mar 1202; father of Odon and Władysław III.",
+    "locatorEn": "MIESZKO III, Prince of Greater Poland from 1138; son of Bolesław III and Salome; died 13 Mar 1202; father of Odon and Władysław III."
+   }
+  ]
+ },
+ "person:MIESZKO3POL:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MIESZKO III, Prince of Greater Poland from 1138; son of Bolesław III and Salome; died 13 Mar 1202; father of Odon and Władysław III.",
+    "locatorEn": "MIESZKO III, Prince of Greater Poland from 1138; son of Bolesław III and Salome; died 13 Mar 1202; father of Odon and Władysław III."
+   }
+  ]
+ },
+ "person:CASIMIRO2POL:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "KAZIMIERZ II; son of Bolesław III and Salome; Prince of Krakow from 1177; died 5 May 1194; wife Helena; sons Leszek and Konrad.",
+    "locatorEn": "KAZIMIERZ II; son of Bolesław III and Salome; Prince of Krakow from 1177; died 5 May 1194; wife Helena; sons Leszek and Konrad."
+   }
+  ]
+ },
+ "person:CASIMIRO2POL:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "KAZIMIERZ II; son of Bolesław III and Salome; Prince of Krakow from 1177; died 5 May 1194; wife Helena; sons Leszek and Konrad.",
+    "locatorEn": "KAZIMIERZ II; son of Bolesław III and Salome; Prince of Krakow from 1177; died 5 May 1194; wife Helena; sons Leszek and Konrad."
+   }
+  ]
+ },
+ "person:CASIMIRO2POL:spouse:HELENACRACOVIA": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "KAZIMIERZ II; son of Bolesław III and Salome; Prince of Krakow from 1177; died 5 May 1194; wife Helena; sons Leszek and Konrad.",
+    "locatorEn": "KAZIMIERZ II; son of Bolesław III and Salome; Prince of Krakow from 1177; died 5 May 1194; wife Helena; sons Leszek and Konrad."
+   }
+  ]
+ },
+ "person:CASIMIRO2POL:government:Ducado de Sandomierz:1166:1194:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "KAZIMIERZ II; son of Bolesław III and Salome; Prince of Krakow from 1177; died 5 May 1194; wife Helena; sons Leszek and Konrad.",
+    "locatorEn": "KAZIMIERZ II; son of Bolesław III and Salome; Prince of Krakow from 1177; died 5 May 1194; wife Helena; sons Leszek and Konrad."
+   }
+  ]
+ },
+ "person:CASIMIRO2POL:government:Ducado de Cracovia:1177:1191:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "KAZIMIERZ II; son of Bolesław III and Salome; Prince of Krakow from 1177; died 5 May 1194; wife Helena; sons Leszek and Konrad.",
+    "locatorEn": "KAZIMIERZ II; son of Bolesław III and Salome; Prince of Krakow from 1177; died 5 May 1194; wife Helena; sons Leszek and Konrad."
+   }
+  ]
+ },
+ "person:CASIMIRO2POL:government:Ducado de Cracovia:1191:1194:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "KAZIMIERZ II; son of Bolesław III and Salome; Prince of Krakow from 1177; died 5 May 1194; wife Helena; sons Leszek and Konrad.",
+    "locatorEn": "KAZIMIERZ II; son of Bolesław III and Salome; Prince of Krakow from 1177; died 5 May 1194; wife Helena; sons Leszek and Konrad."
+   }
+  ]
+ },
+ "person:CASIMIRO2POL:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "KAZIMIERZ II; son of Bolesław III and Salome; Prince of Krakow from 1177; died 5 May 1194; wife Helena; sons Leszek and Konrad.",
+    "locatorEn": "KAZIMIERZ II; son of Bolesław III and Salome; Prince of Krakow from 1177; died 5 May 1194; wife Helena; sons Leszek and Konrad."
+   }
+  ]
+ },
+ "person:HELENACRACOVIA:spouse:CASIMIRO2POL": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "HELENA, wife of Kazimierz II, witnessed charter 12 Apr 1189; died 1202/06; her proposed Moravian and Rus’ parentages are disputed.",
+    "locatorEn": "HELENA, wife of Kazimierz II, witnessed charter 12 Apr 1189; died 1202/06; her proposed Moravian and Rus’ parentages are disputed."
+   }
+  ]
+ },
+ "person:LESZEKBLANCO:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "LESZEK I, son of Kazimierz II and Helena; wife Gremislava; father of Salomea and Bolesław V. Krakow tenures vary by chronology; Sandomierz 1194–1227.",
+    "locatorEn": "LESZEK I, son of Kazimierz II and Helena; wife Gremislava; father of Salomea and Bolesław V. Krakow tenures vary by chronology; Sandomierz 1194–1227."
+   }
+  ]
+ },
+ "person:LESZEKBLANCO:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "LESZEK I, son of Kazimierz II and Helena; wife Gremislava; father of Salomea and Bolesław V. Krakow tenures vary by chronology; Sandomierz 1194–1227.",
+    "locatorEn": "LESZEK I, son of Kazimierz II and Helena; wife Gremislava; father of Salomea and Bolesław V. Krakow tenures vary by chronology; Sandomierz 1194–1227."
+   }
+  ]
+ },
+ "person:LESZEKBLANCO:spouse:GRZYMISLAWACRAC": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "LESZEK I, son of Kazimierz II and Helena; wife Gremislava; father of Salomea and Bolesław V. Krakow tenures vary by chronology; Sandomierz 1194–1227.",
+    "locatorEn": "LESZEK I, son of Kazimierz II and Helena; wife Gremislava; father of Salomea and Bolesław V. Krakow tenures vary by chronology; Sandomierz 1194–1227."
+   }
+  ]
+ },
+ "person:LESZEKBLANCO:government:Ducado de Sandomierz:1194:1227:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "LESZEK I, son of Kazimierz II and Helena; wife Gremislava; father of Salomea and Bolesław V. Krakow tenures vary by chronology; Sandomierz 1194–1227.",
+    "locatorEn": "LESZEK I, son of Kazimierz II and Helena; wife Gremislava; father of Salomea and Bolesław V. Krakow tenures vary by chronology; Sandomierz 1194–1227."
+   }
+  ]
+ },
+ "person:LESZEKBLANCO:government:Ducado de Cracovia:1194:1198:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "LESZEK I, son of Kazimierz II and Helena; wife Gremislava; father of Salomea and Bolesław V. Krakow tenures vary by chronology; Sandomierz 1194–1227.",
+    "locatorEn": "LESZEK I, son of Kazimierz II and Helena; wife Gremislava; father of Salomea and Bolesław V. Krakow tenures vary by chronology; Sandomierz 1194–1227."
+   }
+  ]
+ },
+ "person:LESZEKBLANCO:government:Ducado de Cracovia:1199:1202:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "LESZEK I, son of Kazimierz II and Helena; wife Gremislava; father of Salomea and Bolesław V. Krakow tenures vary by chronology; Sandomierz 1194–1227.",
+    "locatorEn": "LESZEK I, son of Kazimierz II and Helena; wife Gremislava; father of Salomea and Bolesław V. Krakow tenures vary by chronology; Sandomierz 1194–1227."
+   }
+  ]
+ },
+ "person:LESZEKBLANCO:government:Ducado de Cracovia:1206:1210:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "LESZEK I, son of Kazimierz II and Helena; wife Gremislava; father of Salomea and Bolesław V. Krakow tenures vary by chronology; Sandomierz 1194–1227.",
+    "locatorEn": "LESZEK I, son of Kazimierz II and Helena; wife Gremislava; father of Salomea and Bolesław V. Krakow tenures vary by chronology; Sandomierz 1194–1227."
+   }
+  ]
+ },
+ "person:LESZEKBLANCO:government:Ducado de Cracovia:1211:1227:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "LESZEK I, son of Kazimierz II and Helena; wife Gremislava; father of Salomea and Bolesław V. Krakow tenures vary by chronology; Sandomierz 1194–1227.",
+    "locatorEn": "LESZEK I, son of Kazimierz II and Helena; wife Gremislava; father of Salomea and Bolesław V. Krakow tenures vary by chronology; Sandomierz 1194–1227."
+   }
+  ]
+ },
+ "person:GRZYMISLAWACRAC:spouse:LESZEKBLANCO": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "GREMISLAVA, wife of Leszek I; charter of 1228 calls her Cracovie Ductrix et Sandomirie; Bolesław V identifies her as his mother in 1254–1255.",
+    "locatorEn": "GREMISLAVA, wife of Leszek I; charter of 1228 calls her Cracovie Ductrix et Sandomirie; Bolesław V identifies her as his mother in 1254–1255."
+   }
+  ]
+ },
+ "person:WLADYSLAW3POL:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "WŁADYSŁAW III, son of Mieszko III and a daughter of the ruler of Rus’; Greater Poland from 1202; died 3 Nov 1231.",
+    "locatorEn": "WŁADYSŁAW III, son of Mieszko III and a daughter of the ruler of Rus’; Greater Poland from 1202; died 3 Nov 1231."
+   }
+  ]
+ },
+ "person:WLADYSLAW3POL:government:Ducado de Gran Polonia:1202:1229:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "WŁADYSŁAW III, son of Mieszko III and a daughter of the ruler of Rus’; Greater Poland from 1202; died 3 Nov 1231.",
+    "locatorEn": "WŁADYSŁAW III, son of Mieszko III and a daughter of the ruler of Rus’; Greater Poland from 1202; died 3 Nov 1231."
+   }
+  ]
+ },
+ "person:WLADYSLAW3POL:government:Ducado de Cracovia:1202:1206:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "WŁADYSŁAW III, son of Mieszko III and a daughter of the ruler of Rus’; Greater Poland from 1202; died 3 Nov 1231.",
+    "locatorEn": "WŁADYSŁAW III, son of Mieszko III and a daughter of the ruler of Rus’; Greater Poland from 1202; died 3 Nov 1231."
+   }
+  ]
+ },
+ "person:WLADYSLAW3POL:government:Ducado de Cracovia:1228:1229:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "WŁADYSŁAW III, son of Mieszko III and a daughter of the ruler of Rus’; Greater Poland from 1202; died 3 Nov 1231.",
+    "locatorEn": "WŁADYSŁAW III, son of Mieszko III and a daughter of the ruler of Rus’; Greater Poland from 1202; died 3 Nov 1231."
+   }
+  ]
+ },
+ "person:WLADYSLAW3POL:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "WŁADYSŁAW III, son of Mieszko III and a daughter of the ruler of Rus’; Greater Poland from 1202; died 3 Nov 1231.",
+    "locatorEn": "WŁADYSŁAW III, son of Mieszko III and a daughter of the ruler of Rus’; Greater Poland from 1202; died 3 Nov 1231."
+   }
+  ]
+ },
+ "person:CONSTANZASILESIAKUY:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "KONSTANZE, daughter of Heinrich II and Anna of Bohemia; married Kazimierz of Kuyavia in 1239; charter 25 May 1252 names her as mother of Leszek and Siemomysł.",
+    "locatorEn": "KONSTANZE, daughter of Heinrich II and Anna of Bohemia; married Kazimierz of Kuyavia in 1239; charter 25 May 1252 names her as mother of Leszek and Siemomysł."
+   }
+  ]
+ },
+ "person:CONSTANZASILESIAKUY:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "KONSTANZE, daughter of Heinrich II and Anna of Bohemia; married Kazimierz of Kuyavia in 1239; charter 25 May 1252 names her as mother of Leszek and Siemomysł.",
+    "locatorEn": "KONSTANZE, daughter of Heinrich II and Anna of Bohemia; married Kazimierz of Kuyavia in 1239; charter 25 May 1252 names her as mother of Leszek and Siemomysł."
+   }
+  ]
+ },
+ "person:CONSTANZASILESIAKUY:spouse:CASIM1KUY": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "KONSTANZE, daughter of Heinrich II and Anna of Bohemia; married Kazimierz of Kuyavia in 1239; charter 25 May 1252 names her as mother of Leszek and Siemomysł.",
+    "locatorEn": "KONSTANZE, daughter of Heinrich II and Anna of Bohemia; married Kazimierz of Kuyavia in 1239; charter 25 May 1252 names her as mother of Leszek and Siemomysł."
+   }
+  ]
+ },
+ "person:EUFROSINAOPOLE:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "EUFROSINE von Oppeln, daughter of Kasimir of Oppeln and Viola; third wife of Kazimierz of Kuyavia, later wife of Mestwin II; mother of Władysław Łokietek.",
+    "locatorEn": "EUFROSINE von Oppeln, daughter of Kasimir of Oppeln and Viola; third wife of Kazimierz of Kuyavia, later wife of Mestwin II; mother of Władysław Łokietek."
+   }
+  ]
+ },
+ "person:EUFROSINAOPOLE:spouse:CASIM1KUY": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "EUFROSINE von Oppeln, daughter of Kasimir of Oppeln and Viola; third wife of Kazimierz of Kuyavia, later wife of Mestwin II; mother of Władysław Łokietek.",
+    "locatorEn": "EUFROSINE von Oppeln, daughter of Kasimir of Oppeln and Viola; third wife of Kazimierz of Kuyavia, later wife of Mestwin II; mother of Władysław Łokietek."
+   }
+  ]
+ },
+ "person:EUFROSINAOPOLE:spouse:MESTWIN2POM": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "EUFROSINE von Oppeln, daughter of Kasimir of Oppeln and Viola; third wife of Kazimierz of Kuyavia, later wife of Mestwin II; mother of Władysław Łokietek.",
+    "locatorEn": "EUFROSINE von Oppeln, daughter of Kasimir of Oppeln and Viola; third wife of Kazimierz of Kuyavia, later wife of Mestwin II; mother of Władysław Łokietek."
+   }
+  ]
+ },
+ "person:LESZEKNEGRO:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "LESZEK II, son of Kazimierz of Kuyavia and Constance; Sieradz and Łęczyca, Krakow and Sandomir 1279–1288; died 30 Sep 1288.",
+    "locatorEn": "LESZEK II, son of Kazimierz of Kuyavia and Constance; Sieradz and Łęczyca, Krakow and Sandomir 1279–1288; died 30 Sep 1288."
+   }
+  ]
+ },
+ "person:LESZEKNEGRO:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "LESZEK II, son of Kazimierz of Kuyavia and Constance; Sieradz and Łęczyca, Krakow and Sandomir 1279–1288; died 30 Sep 1288.",
+    "locatorEn": "LESZEK II, son of Kazimierz of Kuyavia and Constance; Sieradz and Łęczyca, Krakow and Sandomir 1279–1288; died 30 Sep 1288."
+   }
+  ]
+ },
+ "person:LESZEKNEGRO:government:Ducados de Sieradz y Łęczyca:1267:1288:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "LESZEK II, son of Kazimierz of Kuyavia and Constance; Sieradz and Łęczyca, Krakow and Sandomir 1279–1288; died 30 Sep 1288.",
+    "locatorEn": "LESZEK II, son of Kazimierz of Kuyavia and Constance; Sieradz and Łęczyca, Krakow and Sandomir 1279–1288; died 30 Sep 1288."
+   }
+  ]
+ },
+ "person:LESZEKNEGRO:government:Ducado de Cracovia:1279:1288:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "LESZEK II, son of Kazimierz of Kuyavia and Constance; Sieradz and Łęczyca, Krakow and Sandomir 1279–1288; died 30 Sep 1288.",
+    "locatorEn": "LESZEK II, son of Kazimierz of Kuyavia and Constance; Sieradz and Łęczyca, Krakow and Sandomir 1279–1288; died 30 Sep 1288."
+   }
+  ]
+ },
+ "person:LESZEKNEGRO:government:Ducado de Sandomierz:1279:1288:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "LESZEK II, son of Kazimierz of Kuyavia and Constance; Sieradz and Łęczyca, Krakow and Sandomir 1279–1288; died 30 Sep 1288.",
+    "locatorEn": "LESZEK II, son of Kazimierz of Kuyavia and Constance; Sieradz and Łęczyca, Krakow and Sandomir 1279–1288; died 30 Sep 1288."
+   }
+  ]
+ },
+ "person:LESZEKNEGRO:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "LESZEK II, son of Kazimierz of Kuyavia and Constance; Sieradz and Łęczyca, Krakow and Sandomir 1279–1288; died 30 Sep 1288.",
+    "locatorEn": "LESZEK II, son of Kazimierz of Kuyavia and Constance; Sieradz and Łęczyca, Krakow and Sandomir 1279–1288; died 30 Sep 1288."
+   }
+  ]
+ },
+ "person:MESTWIN1POM:government:Pomerelia:1205:1220:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POMERANIA.htm",
+    "locator": "MESTWIN I Herzog von Pommerellen; wife Swinislawa; father of Swantopolk II; death dated 1219/1220 in the biographical tradition.",
+    "locatorEn": "MESTWIN I Herzog von Pommerellen; wife Swinislawa; father of Swantopolk II; death dated 1219/1220 in the biographical tradition."
+   }
+  ]
+ },
+ "person:SWIETOPELK2POM:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POMERANIA.htm",
+    "locator": "SWANTOPOLK II, son of Mestwin I and Swinislawa; ruler of Gdansk; died 11 Jan 1266; father of Mestwin II.",
+    "locatorEn": "SWANTOPOLK II, son of Mestwin I and Swinislawa; ruler of Gdansk; died 11 Jan 1266; father of Mestwin II."
+   }
+  ]
+ },
+ "person:SWIETOPELK2POM:government:Pomerelia:1220:1266:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POMERANIA.htm",
+    "locator": "SWANTOPOLK II, son of Mestwin I and Swinislawa; ruler of Gdansk; died 11 Jan 1266; father of Mestwin II.",
+    "locatorEn": "SWANTOPOLK II, son of Mestwin I and Swinislawa; ruler of Gdansk; died 11 Jan 1266; father of Mestwin II."
+   }
+  ]
+ },
+ "person:MESTWIN2POM:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POMERANIA.htm",
+    "locator": "MESTWIN II, son of Swantopolk II; last Samboride duke; Kępno agreement with Przemysł II; death in December 1294.",
+    "locatorEn": "MESTWIN II, son of Swantopolk II; last Samboride duke; Kępno agreement with Przemysł II; death in December 1294."
+   }
+  ]
+ },
+ "person:MESTWIN2POM:spouse:EUFROSINAOPOLE": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POMERANIA.htm",
+    "locator": "MESTWIN II, son of Swantopolk II; last Samboride duke; Kępno agreement with Przemysł II; death in December 1294.",
+    "locatorEn": "MESTWIN II, son of Swantopolk II; last Samboride duke; Kępno agreement with Przemysł II; death in December 1294."
+   }
+  ]
+ },
+ "person:MESTWIN2POM:government:Pomerelia:1271:1294:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands",
+    "url": "https://fmg.ac/Projects/MedLands/POMERANIA.htm",
+    "locator": "MESTWIN II, son of Swantopolk II; last Samboride duke; Kępno agreement with Przemysł II; death in December 1294.",
+    "locatorEn": "MESTWIN II, son of Swantopolk II; last Samboride duke; Kępno agreement with Przemysł II; death in December 1294."
+   }
+  ]
+ },
+ "person:ODONPOZ:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "MedLands · Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "Mieszko III: first marriage, son ODON ([1141/49]–20 Apr 1194).",
+    "locatorEn": "Mieszko III: first marriage, son ODON ([1141/49]–20 Apr 1194)."
+   }
+  ]
+ },
+ "person:KONRAD1MAZ:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "MedLands · Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "Kazimierz II and Helena: son KONRAD ([1187/88]–31 Aug 1247).",
+    "locatorEn": "Kazimierz II and Helena: son KONRAD ([1187/88]–31 Aug 1247)."
+   }
+  ]
+ },
+ "person:KONRAD1MAZ:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "MedLands · Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "Kazimierz II and Helena: son KONRAD.",
+    "locatorEn": "Kazimierz II and Helena: son KONRAD."
+   }
+  ]
+ },
+ "person:BOLESLAO5CRAC:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "MedLands · Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "Leszek I and Gremislava: children SALOMEA and BOLESŁAW.",
+    "locatorEn": "Leszek I and Gremislava: children SALOMEA and BOLESŁAW."
+   }
+  ]
+ },
+ "person:BOLESLAO5CRAC:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "MedLands · Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "Leszek I and Gremislava: children SALOMEA and BOLESŁAW.",
+    "locatorEn": "Leszek I and Gremislava: children SALOMEA and BOLESŁAW."
+   }
+  ]
+ },
+ "person:SALOMEACRAC:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "MedLands · Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "Leszek I and Gremislava: children SALOMEA and BOLESŁAW.",
+    "locatorEn": "Leszek I and Gremislava: children SALOMEA and BOLESŁAW."
+   }
+  ]
+ },
+ "person:SALOMEACRAC:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "MedLands · Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "Leszek I and Gremislava: children SALOMEA and BOLESŁAW.",
+    "locatorEn": "Leszek I and Gremislava: children SALOMEA and BOLESŁAW."
+   }
+  ]
+ }
+}

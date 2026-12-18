@@ -1,0 +1,214 @@
+{
+ "ENRIQUE2SIL": {
+  "padre": "ENRIQUE1BARBUDO",
+  "madre": "EDUVIGESANDECHS",
+  "gobiernos": [
+   {
+    "territorio": "Ducado de Cracovia",
+    "desde": 1238,
+    "hasta": 1241,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Sucede a su padre, Enrique el Barbudo, en 1238 en Silesia, Cracovia y Gran Polonia; muere en la batalla de Legnica contra los mongoles el 9 de abril de 1241.",
+    "calendarioFechas": "juliano",
+    "hastaFecha": "1241-04-09"
+   },
+   {
+    "territorio": "Ducado de Gran Polonia",
+    "desde": 1238,
+    "hasta": 1241,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "corregente",
+    "nota": "Hereda en 1238 la parte de Gran Polonia que dominaba su padre, frente a Ladislao Odonic y sus hijos; muere en Legnica en 1241.",
+    "calendarioFechas": "juliano",
+    "hastaFecha": "1241-04-09"
+   },
+   {
+    "territorio": "Ducado de Wrocław",
+    "desde": 1238,
+    "hasta": 1241,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo"
+   }
+  ],
+  "reinos": [
+   "Silesia",
+   "Ducado de Cracovia",
+   "Ducado de Gran Polonia",
+   "Ducado de Wrocław"
+  ]
+ },
+ "ENRIQUE5LEGNICA": {
+  "padre": "BOLESLAO2LEGNICA",
+  "gobiernos": [
+   {
+    "territorio": "Ducado de Legnica",
+    "desde": 1278,
+    "hasta": 1296,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Ducado de Wrocław",
+    "desde": 1290,
+    "hasta": 1296,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo"
+   }
+  ],
+  "reinos": [
+   "Silesia",
+   "Ducado de Legnica",
+   "Ducado de Wrocław"
+  ]
+ },
+ "KONRAD1GLOGOW": {
+  "gobiernos": [
+   {
+    "territorio": "Ducado de Głogów",
+    "desde": 1251,
+    "hasta": 1274,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo"
+   }
+  ],
+  "reinos": [
+   "Silesia",
+   "Ducado de Głogów"
+  ]
+ },
+ "WLADYSLAWOPOLE": {
+  "padre": "CASIMIRO1OPOLE",
+  "gobiernos": [
+   {
+    "territorio": "Ducado de Opole",
+    "desde": 1246,
+    "hasta": 1281,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Ducado de Racibórz",
+    "desde": 1246,
+    "hasta": 1281,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo"
+   }
+  ],
+  "reinos": [
+   "Silesia",
+   "Ducado de Opole",
+   "Ducado de Racibórz"
+  ]
+ },
+ "NICOLAS1OPAVA": {
+  "gobiernos": [
+   {
+    "territorio": "Ducado de Opava",
+    "desde": 1281,
+    "hasta": 1295,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Ducado de Opava",
+    "desde": 1306,
+    "hasta": 1309,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo"
+   }
+  ],
+  "reinos": [
+   "Moravia",
+   "Bohemia",
+   "Ducado de Opava"
+  ]
+ },
+ "NICOLAS2OPAVA": {
+  "conyuges": [
+   "ANARACIBORZ"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Ducado de Opava",
+    "desde": 1318,
+    "hasta": 1365,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Ducado de Racibórz",
+    "desde": 1337,
+    "hasta": 1365,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo"
+   }
+  ],
+  "reinos": [
+   "Moravia",
+   "Bohemia",
+   "Ducado de Opava",
+   "Ducado de Racibórz"
+  ]
+ },
+ "EUFEMIAOPAVAMAZ": {
+  "madre": "ANARACIBORZ"
+ },
+ "MARGOPAVA": {
+  "madre": "ANARACIBORZ"
+ },
+ "ENRIQ2SWI": {
+  "padre": "BERNARDOSWIDNICA",
+  "madre": "CUNEGUNDAPOLSWID",
+  "nac": 1316,
+  "nacAprox": true,
+  "gobiernos": [
+   {
+    "territorio": "Ducado de Świdnica",
+    "desde": 1326,
+    "hasta": 1345,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "corregente"
+   }
+  ],
+  "reinos": [
+   "Silesia",
+   "Ducado de Świdnica"
+  ]
+ },
+ "BEATSIL": {
+  "padre": "BOLKO1SWIDNICA",
+  "madre": "BEATRIZBRANDSWID"
+ },
+ "JUDITASWIBAV": {
+  "padre": "BOLKO1SWIDNICA",
+  "madre": "BEATRIZBRANDSWID"
+ },
+ "AGNESGLO": {
+  "padre": "ENRIQUE3GLOGOW"
+ },
+ "MARIAPI": {
+  "padre": "CASIMIROBYTOM"
+ },
+ "MARGBRIEGBAV": {
+  "padre": "LUIS1BRZEG"
+ },
+ "KONRAD1MAZ": {
+  "conyuges": [
+   "AGAFIAMAZ"
+  ]
+ }
+}

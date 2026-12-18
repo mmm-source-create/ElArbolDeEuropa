@@ -2132,6 +2132,7 @@ html, body {
 .project-modal {
   width: min(760px, 100%);
   max-height: min(780px, calc(100vh - 44px));
+  max-height: min(780px, calc(100dvh - 44px));
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -2143,6 +2144,7 @@ html, body {
 
 .project-modal-head {
   display: flex;
+  flex-shrink: 0;
   align-items: flex-start;
   justify-content: space-between;
   gap: 20px;
@@ -2196,7 +2198,9 @@ html, body {
 }
 
 .project-modal-body {
+  min-height: 0;
   overflow: auto;
+  overscroll-behavior: contain;
   padding: 20px 24px 26px;
   font-family: -apple-system, 'Segoe UI', sans-serif;
   font-size: var(--fs-md, 13px);

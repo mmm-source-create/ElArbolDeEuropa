@@ -50,12 +50,14 @@ test('Republic is one orange entity with its collective government and provincia
  assert(personMatchesTerritory(by.get('MAURICEORANGE'),'Provincias Unidas',1600,true));assert(!personMatchesTerritory(by.get('MARGPARMA'),'Provincias Unidas',1560,true));
  const mosaic=europeMosaicAt(data,1705,PERSONAS);for(const id of ['Amsterdam','Groningen','Utrecht','Hertogenbosch'])assert(mosaic.byLocation.get(id).every(l=>l.mosaicColor===ORANGE_NASSAU),id);
 });
-test('Austria reunites only active lands, its personal colour includes Transylvania and the title keeps its dated name',()=>{
- const leopold=governmentGroupsAt(by.get('LEOP1HRE'),1700),monarchy=leopold.find(g=>g.id==='monarquia-austriaca-exterior');
- assert(monarchy.mandates.some(m=>m.territorio==='Tirol')&&monarchy.mandates.some(m=>m.territorio==='Transilvania habsbúrgica'));
- assert(!leopold.some(g=>g.id==='corona-san-esteban'),'the monarchy group absorbs the Hungarian crown in the personal map');
+test('Austria, Hungary and Transylvania keep their personal identities and dated titles',()=>{
+ const leopold=governmentGroupsAt(by.get('LEOP1HRE'),1700);
+ assert(leopold.some(g=>g.mandates.some(m=>m.territorio==='Tirol')));
+ assert(leopold.some(g=>g.mandates.some(m=>m.territorio==='Transilvania habsbúrgica')));
+ assert(leopold.some(g=>g.id==='corona-san-esteban'));
+ assert(!leopold.some(g=>g.id==='monarquia-austriaca-exterior'));
  assert.equal(identityLabel(mandateIdentity('Transilvania habsbúrgica'),1764),'Principado de Transilvania');
  assert.equal(identityLabel(mandateIdentity('Transilvania habsbúrgica'),1765),'Gran Principado de Transilvania');
- assert(governmentGroupsAt(by.get('MARIATERESAHAB'),1770).some(g=>g.id==='monarquia-austriaca-exterior'&&g.mandates.some(m=>m.territorio==='Transilvania habsbúrgica')));
+ assert(governmentGroupsAt(by.get('MARIATERESAHAB'),1770).some(g=>g.mandates.some(m=>m.territorio==='Transilvania habsbúrgica')));
  const temes=year=>europeMosaicAt(data,year,PERSONAS).byLocation.get('Timisoara');assert(temes(1750).some(l=>l.entityId==='Banato de Temes'));assert(temes(1790).some(l=>l.entityId==='Hungría'));
 });

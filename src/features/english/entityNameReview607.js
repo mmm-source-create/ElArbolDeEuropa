@@ -1,3 +1,4 @@
+import SILESIAN_DUCHIES from '../../data/silesianDuchies.json' with {type:'json'};
 // 6.0.7: English display names of the most frequent houses and territories,
 // checked against English-language historiography. Keys, IDs and published
 // URLs are unchanged; only the visible name is corrected.
@@ -64,6 +65,7 @@ export const DYNASTY_NAMES_607 = Object.freeze({
   'Patrasso':'Patrasso',
 });
 export const TERRITORY_NAMES_607 = Object.freeze({
+ ...Object.fromEntries(SILESIAN_DUCHIES.map(d=>[d.name,d.en])),
   'Moldavia':'Moldavia',
   'Países Bajos':'Low Countries',
   'Palatinado':'Palatinate',

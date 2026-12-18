@@ -1,3 +1,4 @@
+import {PRE_V10_NOTES} from './preV10Notes.js';
 import DATE_NOTES_830 from '../../content/v830/dateNotes.json' with {type:'json'};
 import DATE_NOTES_860 from '../../content/v860/dateNotes.json' with {type:'json'};
 import {LOTE_NOTAS_FECHAS} from '../../lotes/index.js';
@@ -70,6 +71,7 @@ import runtime from '../../generated/englishVocabularyRuntime.json' with {type:'
 import {CLAIM_TEXTS_621} from './claimTexts621.js';
 // Display translations only: canonical dynasty and territory keys stay intact.
 export const PROFILE_LABELS = {
+ 'Administración de Nueva Planta':'Nueva Planta administration','Austria y Corona de San Wenceslao':'Austria and the Bohemian Crown','Gran Principado de Transilvania':'Grand Principality of Transylvania',
  "Condesa palatina consorte":"Countess Palatine consort",
  "Condesa palatina consorte / Regente":"Countess Palatine consort / Regent",
  "Señor de Charolais":"Lord of Charolais",
@@ -188,6 +190,7 @@ export const ENGLISH_NAMES = {
 };
 
 export const PROFILE_NOTES = {
+ ...PRE_V10_NOTES,
  ...NOTES_6311,
  ...NOTES_641, ...NOTES_642, ...MAP_NOTES_642, ...NOTES_645, ...NOTES_646, ...NOTES_651, ...NOTES_652, ...NOTES_653, ...NOTES_654, ...NOTES_655, ...NOTES_660, ...NOTES_680, ...NOTES_870, ...NOTES_873, ...NOTES_690, ...DATE_NOTES_690, ...NOTES_701, ...NOTES_702, ...DATE_NOTES_702, ...NOTES_704, ...NOTES_703, ...DATE_NOTES_703, ...DATE_NOTES_720, ...DATE_NOTES_730, ...DATE_NOTES_731, ...DATE_NOTES_752, ...DATE_NOTES_760, ...DATE_NOTES_770, ...DATE_NOTES_780, ...DATE_NOTES_790, ...DATE_NOTES_7100, ...DATE_NOTES_830, ...DATE_NOTES_860, ...LOTE_NOTAS_FECHAS, ...DATE_NOTES_791, ...DATE_NOTES_7170, ...DATE_NOTES_7180, ...DATE_NOTES_7140, ...NOTES_6100,
  ...NOTES_622,

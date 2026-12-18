@@ -28,8 +28,8 @@ test('dated medieval unions join in the common map; transient personal unions ke
  assert.notDeepEqual(colors(1447,'Prague'),colors(1447,'Buda'),'Bohemia is still in its interregnum');
  for(const [person,territories,year] of [['OTAK2',['Bohemia','Moravia'],1270],['LUIS1',['Polonia','Hungría'],1375]])
   assert.notEqual(colorTerritorioEnMapa(by.get(person),territories[0],year),colorTerritorioEnMapa(by.get(person),territories[1],year));
- // The Bourbon crowns, ruled together from Naples, share their personal colour too.
- assert.equal(colorTerritorioEnMapa(by.get('CARLOS3ESP'),'Nápoles',1750),colorTerritorioEnMapa(by.get('CARLOS3ESP'),'Trinacria',1750));
+ // Separate administrations before the legal union of 1816.
+ assert.notEqual(colorTerritorioEnMapa(by.get('CARLOS3ESP'),'Nápoles',1750),colorTerritorioEnMapa(by.get('CARLOS3ESP'),'Trinacria',1750));
 });
 test('The Prussian colour never transfers Royal Prussia or Warmia to the Great Elector',()=>{
  // 6.4.2: the composite monarchy uses Prussian blue.

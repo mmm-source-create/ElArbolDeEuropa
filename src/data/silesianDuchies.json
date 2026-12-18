@@ -1,0 +1,164 @@
+[
+  {
+    "name": "Ducado de Wrocław",
+    "en": "Duchy of Wrocław",
+    "cell": "Wroclaw",
+    "from": 1163,
+    "color": "#81605c",
+    "note": "Núcleo de la rama de Enrique I y Enrique II; separado de Legnica en 1248. En 1335 pasó al dominio directo de la Corona bohemia.",
+    "noteEn": "Centre of Henry I and Henry II’s branch; separated from Legnica in 1248. In 1335 it passed into the Bohemian Crown’s direct domain."
+  },
+  {
+    "name": "Ducado de Legnica",
+    "en": "Duchy of Legnica",
+    "cell": "Legnica",
+    "from": 1248,
+    "color": "#9b7952",
+    "note": "Ducado de la rama de Boleslao II y Enrique V; sus particiones y reuniones con Brzeg conservaron gobiernos piastas hasta el siglo XVII.",
+    "noteEn": "Duchy of Bolesław II and Henry V’s branch; partitions and reunions with Brzeg retained Piast government into the seventeenth century."
+  },
+  {
+    "name": "Ducado de Jawor",
+    "en": "Duchy of Jawor",
+    "cell": "Jawor",
+    "from": 1278,
+    "color": "#976e4d",
+    "note": "Ducado heredado por Bolko I en 1278. Su rama se reunió con Świdnica y pasó a la Corona bohemia tras el gobierno vitalicio de Inés de Austria, terminado en 1392.",
+    "noteEn": "Duchy inherited by Bolko I in 1278. Its branch reunited with Świdnica and passed to the Bohemian Crown after Agnes of Austria’s lifetime government ended in 1392."
+  },
+  {
+    "name": "Ducado de Świdnica",
+    "en": "Duchy of Świdnica",
+    "cell": "Swidnica",
+    "from": 1291,
+    "color": "#ad845c",
+    "note": "Patrimonio de Bolko I y sus descendientes. Bolko II acordó la sucesión luxemburguesa, con gobierno reservado a su viuda hasta 1392.",
+    "noteEn": "Patrimony of Bolko I and his descendants. Bolko II arranged the Luxembourg succession, reserving government to his widow until 1392."
+  },
+  {
+    "name": "Ducado de Ziębice",
+    "en": "Duchy of Ziębice",
+    "cell": "Ziebice",
+    "from": 1322,
+    "color": "#aa8c63",
+    "note": "Ducado separado para Bolko II en 1322. Reconoció la soberanía bohemia en 1336; tuvo después gobernantes de las casas de Poděbrady y Auersperg.",
+    "noteEn": "Duchy separated for Bolko II in 1322. It acknowledged Bohemian overlordship in 1336 and later had rulers from the Poděbrady and Auersperg houses."
+  },
+  {
+    "name": "Ducado de Głogów",
+    "en": "Duchy of Głogów",
+    "cell": "Glogow",
+    "from": 1251,
+    "color": "#8e6664",
+    "note": "Ducado de Conrado I y Enrique III. Las particiones posteriores formaron las ramas de Żagań, Oleśnica y Ścinawa.",
+    "noteEn": "Duchy of Konrad I and Henry III. Later partitions produced the Żagań, Oleśnica and Ścinawa branches."
+  },
+  {
+    "name": "Ducado de Żagań",
+    "en": "Duchy of Żagań",
+    "cell": "Zagan",
+    "from": 1309,
+    "color": "#a26a5e",
+    "note": "Ducado de la rama de Enrique IV el Fiel, surgido de las particiones de Głogów. Conservó identidad propia bajo distintos linajes.",
+    "noteEn": "Duchy of Henry IV the Faithful’s branch, arising from Głogów’s partitions. It retained its identity under different ruling families."
+  },
+  {
+    "name": "Ducado de Oleśnica",
+    "en": "Duchy of Oleśnica",
+    "cell": "Olesnica",
+    "from": 1321,
+    "color": "#a47f6e",
+    "note": "Ducado consolidado por Conrado I. La rama piasta terminó en 1492 y fue sucedida por los Poděbrady y los Württemberg.",
+    "noteEn": "Duchy consolidated by Konrad I. The Piast line ended in 1492 and was followed by the Poděbrady and Württemberg families."
+  },
+  {
+    "name": "Ducado de Ścinawa",
+    "en": "Duchy of Ścinawa",
+    "cell": "Scinawa",
+    "from": 1317,
+    "color": "#987467",
+    "note": "Una de las particiones de la herencia de Enrique III de Głogów, gobernada por su hijo Juan.",
+    "noteEn": "One of the partitions of Henry III of Głogów’s inheritance, governed by his son John."
+  },
+  {
+    "name": "Ducado de Opole",
+    "en": "Duchy of Opole",
+    "cell": "Opole",
+    "from": 1202,
+    "color": "#b48448",
+    "note": "Núcleo de la Alta Silesia reunido con Racibórz por Miecislao Piernas Torcidas. Las divisiones de sus descendientes formaron varios ducados.",
+    "noteEn": "Upper Silesian centre joined to Racibórz by Mieszko Tanglefoot. Divisions among his descendants created several duchies."
+  },
+  {
+    "name": "Ducado de Racibórz",
+    "en": "Duchy of Racibórz",
+    "cell": "Raciborz",
+    "from": 1173,
+    "color": "#b77754",
+    "note": "Patrimonio de los Piastas de la Alta Silesia. Tras extinguirse la línea masculina local en 1336, Juan de Bohemia lo concedió a Nicolás II de Opava.",
+    "noteEn": "Patrimony of the Upper Silesian Piasts. After the local male line ended in 1336, John of Bohemia granted it to Nicholas II of Opava."
+  },
+  {
+    "name": "Ducado de Bytom",
+    "en": "Duchy of Bytom",
+    "cell": "Bytom",
+    "from": 1284,
+    "color": "#ba8b5a",
+    "note": "Ducado de Casimiro, hijo de Ladislao de Opole. El homenaje a Wenceslao II de 1289 estableció su dependencia de Bohemia.",
+    "noteEn": "Duchy of Casimir, Władysław of Opole’s son. Homage to Wenceslaus II in 1289 established its dependence on Bohemia."
+  },
+  {
+    "name": "Ducado de Cieszyn",
+    "en": "Duchy of Cieszyn",
+    "cell": "Tesin",
+    "from": 1290,
+    "color": "#c59767",
+    "note": "Ducado de Miecislao I y sus descendientes. La rama piasta gobernó hasta 1653; el territorio quedó después en manos habsbúrgicas.",
+    "noteEn": "Duchy of Mieszko I and his descendants. The Piast branch ruled until 1653, after which the territory passed to the Habsburgs."
+  },
+  {
+    "name": "Ducado de Oświęcim",
+    "en": "Duchy of Oświęcim",
+    "cell": "Oswiecim",
+    "from": 1315,
+    "color": "#b89472",
+    "note": "Ducado separado de Cieszyn para Ladislao I. Juan IV lo vendió al rey de Polonia en 1457.",
+    "noteEn": "Duchy separated from Cieszyn for Władysław I. John IV sold it to the king of Poland in 1457."
+  },
+  {
+    "name": "Ducado de Niemodlin",
+    "en": "Duchy of Niemodlin",
+    "cell": "Niemodlin",
+    "from": 1313,
+    "color": "#b69a67",
+    "note": "Ducado separado de Opole para Bolko I después de 1313, con una rama piasta propia.",
+    "noteEn": "Duchy separated from Opole for Bolko I after 1313, with its own Piast branch."
+  },
+  {
+    "name": "Ducado de Strzelce",
+    "en": "Duchy of Strzelce",
+    "cell": "Strzelce_Opolskie",
+    "from": 1313,
+    "color": "#be9b58",
+    "note": "Ducado de Alberto, hijo de Bolko I de Opole; volvió a otros miembros de la familia tras su muerte sin heredero varón.",
+    "noteEn": "Duchy of Albert, Bolko I of Opole’s son; it returned to other family members after his death without a male heir."
+  },
+  {
+    "name": "Ducado de Opava",
+    "en": "Duchy of Opava",
+    "cell": "Opava",
+    "from": 1281,
+    "color": "#8d7396",
+    "note": "Ducado de origen moravo otorgado a Nicolás, hijo de Otakar II. Su rama Přemysl incorporó Racibórz en 1337 y se dividió después.",
+    "noteEn": "Duchy of Moravian origin granted to Nicholas, Ottokar II’s son. His Přemyslid branch acquired Racibórz in 1337 and was later divided."
+  },
+  {
+    "name": "Ducado de Krnov",
+    "en": "Duchy of Krnov",
+    "cell": "Krnov",
+    "from": 1377,
+    "color": "#9a82a0",
+    "note": "Ducado separado en el reparto de Opava de 1377, ligado inicialmente a Juan I de Racibórz.",
+    "noteEn": "Duchy separated in Opava’s partition of 1377, initially connected with John I of Racibórz."
+  }
+]

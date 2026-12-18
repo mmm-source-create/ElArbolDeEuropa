@@ -1,3 +1,4 @@
+import SILESIAN_DUCHIES from './silesianDuchies.json' with {type:'json'};
 import {GERMANY_COMPLETION_TERRITORIES} from '../cartography/regions/germanyCompletionTerritories.js';
 import {GERMAN_SWISS_TERRITORIES} from '../cartography/regions/germanSwissTerritories.js';
 import {EASTERN_EUROPE_TERRITORIES} from '../cartography/regions/easternEuropeTerritories.js';
@@ -7,7 +8,9 @@ import {IBERIA_ITALY_TERRITORIES} from '../cartography/regions/iberiaItalyTerrit
 import {TERRITORIES_680,RANKS_680} from '../evidence/governments680.js';
 import {TERRITORIES_690,RANKS_690} from '../evidence/governments690.js';
 import {TERRITORIES_701} from '../evidence/governments701.js';
+const SILESIAN_TERRITORIES=Object.fromEntries(SILESIAN_DUCHIES.map(d=>[d.name,{clase:'ducado',naturaleza:'entidad',componentes:[],nota:d.note}]));
 const TERRITORIOS_BASE = Object.freeze({
+  ...SILESIAN_TERRITORIES,
   ...GERMAN_SWISS_TERRITORIES,
   ...GERMANY_COMPLETION_TERRITORIES,
   ...EASTERN_EUROPE_TERRITORIES,
@@ -84,6 +87,7 @@ const TERRITORIOS_BASE = Object.freeze({
     "componentes": []
   },
   "Polonia": {
+    "etapas": [{"desde":1102,"hasta":1138,"clase":"principado"}],
     "clase": "reino",
     "naturaleza": "entidad",
     "componentes": []

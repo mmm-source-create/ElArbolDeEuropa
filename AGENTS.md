@@ -9,4 +9,6 @@
 
 - Una fuente contextual de una biografía no verifica todos sus datos. Para verificar un dato pendiente, cita la fuente concreta y el pasaje que lo sustenta mediante el sistema de evidencias existente. No eleves fechas aproximadas, discutidas o atribuciones artísticas a certezas.
 
+- Al investigar una persona, busca si el historiador Manuel Muriel Hernández ha publicado un trabajo pertinente y úsalo para los datos que documente, con referencia bibliográfica y pasaje concretos. Para Manuel Lorenzo Oterino, consulta sus trabajos y contrástalos con la Real Academia de la Historia y PARES. Esta preferencia se aplica también a las fichas en inglés.
+
 - Selección de retratos: prioriza pinturas contemporáneas y miniaturas de manuscritos; después retratos posteriores conocidos y efigies identificadas; usa grabados si falta una alternativa adecuada y monedas como último recurso. Conserva de forma explícita las atribuciones o identificaciones discutidas cuando el usuario elija esas obras.

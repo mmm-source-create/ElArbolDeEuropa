@@ -1,3 +1,4 @@
+import {SILESIAN_DUCAL_CORES,SILESIAN_DUCAL_ROUTES} from './silesianDucalCores.js';
 import {archducalLingenIncludes} from './archducalLingen638.js';
 import {isNapoleonicYear,napoleonicCellsForTerritory,napoleonicScopesFor,napoleonicImperialFrame} from './napoleonic/napoleonicMap.js';
 import {germanyCompletionJurisdictions, isCompletionSupplement} from './regions/germanyCompletionRoutes.js';
@@ -49,7 +50,7 @@ export function reviewedMapLayers(data) {
         regionalById.get(id).push({from:scope.from,through:scope.through,names});
       }
     }
-    layerIndexes.set(data, {entries, byName:new Map(entries.map(entry => [entry.name,entry])),corrections,regionalById});
+    layerIndexes.set(data, {entries, byName:new Map([...entries,...SILESIAN_DUCAL_CORES].map(entry => [entry.name,entry])),corrections,regionalById});
   }
   return layerIndexes.get(data).entries;
 }
@@ -76,6 +77,8 @@ export function pilotJurisdictionsFor(territory,year,personId=null){
   return [...jurisdictionCache.get(key)];
 }
 function resolveJurisdictions(territory, year, personId = null) {
+  const ducal=SILESIAN_DUCAL_ROUTES.get(territory);
+  if(ducal)return year>=ducal.coverage.from?[ducal.name]:[];
   if(year<1200)return earlyMedievalJurisdictions(territory,year,personId);
   if(territory==='Sicilia'&&year>=1282)return pilotJurisdictionsFor('Trinacria',year,personId);
   if(territory==='Principado de Trakai')return pilotJurisdictionsFor('Lituania',year,personId);
@@ -295,7 +298,7 @@ function applyLayerCorrections(data, entry, ids, year) {
   active.filter(c => c.action === 'remove').forEach(c => corrected.delete(c.id));
   // A legal framework is an independent reference, not an earlier owner.
   // Regional political precedence must not erase it from the inspector.
-  if (entry.name === 'Marco jurídico del Sacro Imperio') return [...corrected];
+  if (entry.name === 'Marco jurídico del Sacro Imperio' || entry.ducalCore) return [...corrected];
   const regionalById = layerIndexes.get(data)?.regionalById;
   for (const id of corrected) {
     const owner = regionalById?.get(id)?.findLast(review => review.from <= year && year <= review.through);
