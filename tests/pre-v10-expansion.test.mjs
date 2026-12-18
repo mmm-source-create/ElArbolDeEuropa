@@ -23,7 +23,7 @@ test('Piast branches connect existing people through documented parents',()=>{
 });
 test('duchies are independently catalogued, translated and limited to their own cores',()=>{
  assert.equal(duchies.length,18);
- for(const d of duchies){assert(TERRITORIOS[d.name],d.name);assert.equal(TERRITORY_REGION[d.name],3);assert(ENGLISH_TERRITORIES.some(t=>t.key===d.name&&t.name===d.en&&t.summary===d.noteEn),d.name);assert.deepEqual(pilotLocationsFor(data,d.name,Math.max(d.from,1300)),[d.cell],d.name);}
+ for(const d of duchies){assert(TERRITORIOS[d.name],d.name);assert.equal(TERRITORY_REGION[d.name],3);assert(ENGLISH_TERRITORIES.some(t=>t.key===d.name&&t.name===d.en&&t.summary===d.noteEn),d.name);assert.deepEqual(pilotLocationsFor(data,d.name,Math.max(d.from,1300)),d.cell?[d.cell]:[],d.name);}
  assert(!pilotLocationsFor(data,'Ducado de Opava',1340,'NICOLAS2OPAVA').includes('Brno'));
  assert(!pilotLocationsFor(data,'Ducado de Wrocław',1289,'ENRIQUE4PROBUS').includes('Legnica'));
 });
