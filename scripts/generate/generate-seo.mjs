@@ -12,6 +12,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import {execFileSync} from 'node:child_process';
 import {loadEnv} from 'vite';
 import {resolveSiteUrl} from '../../src/app/siteConfig.js';
 import {STATIC_FOLDERS, staticRoute} from '../../src/features/public/staticData.js';
@@ -19,6 +20,7 @@ import {lifeDates} from '../../src/features/public/seoText.js';
 import {isNamedDynasty} from '../../src/data/dynastyNames.js';
 import {INFO_META} from '../../src/features/public/infoPages.js';
 import {isThinTerritory} from '../../src/features/public/thinPages.js';
+import {createIndexNowManifest} from '../lib/indexnow-manifest.mjs';
 
 const ROOT = process.cwd();
 const SITE_URL = resolveSiteUrl(loadEnv('production', ROOT, 'VITE_').VITE_SITE_URL);
@@ -98,7 +100,13 @@ for (const url of urls) {
   if (!territory) continue;
   try { if (isThinTerritory(JSON.parse(await fs.readFile(path.join(PUBLIC, STATIC_FOLDERS[route.kind], `${route.slug}.json`), 'utf8')))) thin.add(url); } catch { /* without data, it stays */ }
 }
-const remaining = new Set(urls.filter(url => !thin.has(url))), index = [];
+const indexable = urls.filter(url => !thin.has(url));
+// Publish this with the pages: the notifier never has to guess whether a build
+// is already live, and it never submits the noindex pages in sitemap-full.xml.
+let revision = process.env.CF_BUILD_COMMIT_SHA || process.env.GITHUB_SHA || null;
+if (!revision) try { revision = execFileSync('git', ['rev-parse', 'HEAD'], {cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore']}).trim(); } catch { /* local builds from a source archive */ }
+await write('indexnow-manifest.json', createIndexNowManifest({site: SITE_URL, urls: indexable, lastmod, revision}));
+const remaining = new Set(indexable), index = [];
 for (const [name, test] of GROUPS) {
   const list = [...remaining].filter(url => test(new URL(url.replace(/&amp;/g, '&')).pathname));
   list.forEach(url => remaining.delete(url));
