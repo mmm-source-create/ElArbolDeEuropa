@@ -1,0 +1,23 @@
+dialog.page-citation {
+  color: #332b23;
+  background: #faf6ec;
+  width: min(32rem, 90vw);
+  box-sizing: border-box;
+  max-height: 90dvh;
+  margin: auto;
+  padding: clamp(1rem, 4vw, 2rem);
+  border: 1px solid #99856c;
+  border-radius: 12px;
+  text-align: left;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+dialog.page-citation:not([open]) { display: none; }
+.page-citation::backdrop { background: rgb(20 15 10 / 55%); }
+html[data-eade-theme="dark"] dialog.page-citation { background: #302b26; color: #faf2dd; color-scheme: dark; }
+.page-citation h2 { font: bold 1.5rem Georgia, serif; margin: 0 0 1rem; }
+.page-citation :is(textarea, select) { display:block; box-sizing:border-box; width:100%; padding:.6rem; margin:.4rem 0 1rem; font:inherit; background:transparent; color:inherit; border:1px solid #99856c; border-radius:5px; }
+.page-citation textarea { resize:vertical; overflow-wrap:anywhere; }
+.site-footer .page-citation > div { display:flex; flex-wrap:wrap; gap:.75rem; align-items:center; }
+.site-footer .page-citation :is(button,a) { font:inherit; color:inherit; padding:.45rem; text-decoration:underline; cursor:pointer; }
+.site-footer .page-citation button:first-child { background:#853834; color:white; padding:.55rem 1rem; border-radius:6px; text-decoration:none; }
+.page-citation [role=status] { display:block; margin-top:.5rem; }

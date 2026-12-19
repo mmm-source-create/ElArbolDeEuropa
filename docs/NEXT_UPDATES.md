@@ -1,5 +1,7 @@
 # Próximas actualizaciones / Upcoming updates
 
+[Plan de acción V10 / V10 roadmap](v10/plan.md) · Próxima entrega prevista 10.1.0, acontecimientos conectados / Next milestone 10.1.0, linked events.
+
 [8.6.1](releases/8.6.1.md) amplía la casa de Cilli: 26 fichas nuevas en las dos ediciones, de Federico I (1341) a Ulrico II (1456) y Margarita (1480), con sus esposas, hijas y alianzas con Piast, Jagellón, Kotromanić, Branković, Gorizia, Garai y Wittelsbach; historias de las casas de Cilli y Garai y 101 afirmaciones con pasaje. / The house of Cilli: 26 new bilingual profiles, two house histories and 101 sourced claims.
 
 [8.6.0](releases/8.6.0.md): muchos más enlaces en los textos. Un paso nuevo del generador enlaza casas y territorios en biografías, capítulos, acontecimientos, años y fichas de casas y territorios, y personas en los capítulos de historias; cada enlace se coloca en la mención que lo justifica. Siguiente: medir a los 28 y 56 días según el plan. / Houses, territories and people linked inside the texts.

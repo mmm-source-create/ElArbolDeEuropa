@@ -1,0 +1,29 @@
+# V10 · De los acontecimientos a sus consecuencias
+
+La V9 cierra con 3.503 fichas, 50 páginas de acontecimientos por idioma y 61 historias. La V10 empieza por hacer citables las páginas y después conecta los acontecimientos con los cambios políticos y familiares. Cada entrega incluye ambas ediciones. Los números corresponden a hitos previstos y GitHub asigna la versión publicada al fusionar.
+
+## Calendario de entregas
+
+| Versión prevista | Trabajo | Comprobación para cerrar |
+|---|---|---|
+| 10.0.0 | Citar esta página en el pie público. Referencia legible, BibLaTeX y RIS. Copia, selección manual y descarga. | Comprobar título, idioma, URL canónica y consulta local en ambos idiomas. Mantener las citas por dato. |
+| 10.1.0 | Inventariar las 50 páginas y el registro de fechas. Asignar ID estable a cada acontecimiento, tipo, protagonistas con papel, lugares, territorios, casas y fuentes por consecuencia. Migrar tres ejemplos ya publicados. | Validar IDs, enlaces recíprocos, calendarios y equivalencia ES/EN. Una fecha precisa puede corresponder a una fase de un proceso. |
+| 10.2.0 | Matrimonios como categoría. Piloto de Felipe el Hermoso y Juana de Castilla, seguido de los enlaces de sus hermanos Juan y Margarita y de Luis XIV y María Teresa. | Mostrar dos ascendencias, coronas en la fecha del enlace, derechos potenciales y sucesiones posteriores fechadas. Abrir la pareja en el árbol y cada fase en el mapa. |
+| 10.3.0 | Tratado de Troyes, Unión de Lublin y Paz de los Pirineos. Ampliar la página existente o crearla si falta. | Distinguir firmantes, disposiciones, ratificación, aplicación y pretensiones. Enlazar la paz de 1659 con las capitulaciones y la boda de 1660. |
+| 10.4.0 | Westfalia, Pragmática Sanción de 1713, Nystad y particiones de Polonia. | Westfalia agrupa instrumentos separados. Polonia reúne 1772, 1793 y 1795 con participantes y territorios por fase. Cada cambio ofrece vistas anterior y posterior cuando hay cartografía. |
+| 10.5.0 | Revisión histórica y citas por afirmación. Extender los anclajes de evidencia a hechos, casas y territorios. | Un enlace directo abre el dato y muestra fuente, pasaje, certeza, editor y fecha real de revisión. Probar recarga y cambio de idioma. Distinguir revisión parcial, integral y pendiente. |
+| 10.6.0 | Heráldica dentro de las fichas de Habsburgo, Valois y Piast. | Cada ejemplo ofrece blasón, origen, primera documentación, ramas, cuarteles, pretensiones y variantes fechadas cuando consten. Cada imagen tiene crédito y licencia. Explicar solo simbolismos acreditados. |
+| 10.7.0 | Consolidación genealógica. Ordenar lagunas por número de descendientes y vínculos con acontecimientos. Tres unidades familiares por tanda, empezando por Silesia, Mazovia y el Cáucaso. | Publicar recuento antes y después, revisar ambos progenitores y reciprocidad, citar cada vínculo. Distinguir filiación, matrimonio y otras relaciones. Registrar las dudas pendientes. |
+| 10.8.0 | Historia institucional. Modelar regencia, elección, coronación, sucesión, unión personal y forma de gobierno con ejemplos de Francia, Polonia-Lituania y el Imperio. | Conservar por separado titular, gobernante efectivo, institución electora y territorio. Probar Wenceslao II y III, la elección polaca de Enrique de Valois y las regencias francesas. |
+| 10.9.0 | La emperatriz y sus dieciséis hijos y Europa sin herederos. | Reconstruir alianzas y alternativas sucesorias. Cada capítulo abre las personas implicadas en el año pertinente. |
+| 10.10.0 | El Báltico en disputa y Los repartos de Polonia. | Reutilizar Nystad y las tres particiones. Enlazar tratados y distinguir cesión jurídica y ocupación efectiva. |
+| 10.11.0 | El siglo de los validos y Las reinas regentes. | Comparar atribuciones, nombramiento y límites de Richelieu, Mazarino, Olivares y Buckingham con regencias documentadas. |
+| 10.12.0 | Las coronas de los Hannover y El poder de los Fugger. Completar la migración del catálogo inicial. | Comprobar las 50 páginas de partida, los nuevos registros y los ocho recorridos. Publicar cobertura, fuentes pendientes y enlaces rotos por idioma. |
+
+## Regla de producción
+
+1. Inventariar primero la URL y los identificadores existentes. Conservar direcciones correctas y redirigir las sustituidas. Registrar cada cambio con una fuente concreta, un localizador y un grado de certeza.
+2. En cada acontecimiento describir qué cambió, a quién afectó, cuándo surtió efecto y qué quedó pendiente. Separar causas inmediatas y resultados posteriores. Conservar fechas alternativas, calendarios y extremos de intervalos.
+3. En el piloto de Juana y Felipe, congelar las dos familias en 1496. Añadir en orden las muertes de Juan, Isabel y Miguel, la sucesión castellana de 1504 y la de 1516. Comprobar que la vista de la boda no atribuye a los esposos las coronas futuras.
+4. Generar enlaces inversos desde personas, casas, territorios e historias. Conservar el criterio de política exterior del mapa común y las administraciones del personal. Si falta geometría fiable, indicar el límite y enlazar la ficha del territorio.
+5. Cada PR incluye nota bilingüe, pruebas de rutas y fuentes, revisión móvil y escritorio, comprobación del contenido generado y comparación con main. Medir cobertura de pasajes, relaciones incompletas, enlaces resolubles y discrepancias preservadas. La fecha del despliegue nunca acredita una revisión histórica.
