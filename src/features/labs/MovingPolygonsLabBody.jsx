@@ -121,6 +121,8 @@ export function ChapterDetail({chapter, lang, eventPage = null}) {
 export default function MovingPolygonsLabBody({locale = 'es'}) {
  const t = LAB_TEXT[locale === 'en' ? 'en' : 'es'];
  const lang = locale === 'en' ? 'en' : 'es';
+ const [attempt, setAttempt] = useState(0);
+ const [slow, setSlow] = useState(false);
  const [loaded, setLoaded] = useState(false);
  const [selected, setSelected] = useState(0);
  const [startDate, setStartDate] = useState(null);
@@ -136,8 +138,14 @@ export default function MovingPolygonsLabBody({locale = 'es'}) {
   return () => controller.abort();
  }, [lang]);
  const frame = useRef(null);
+ useEffect(() => {
+  setSlow(false);
+  if (!loaded || link.ready) return;
+  const timer = setTimeout(() => setSlow(true), 15000);
+  return () => clearTimeout(timer);
+ }, [loaded, link.ready, attempt]);
  const send = useCallback((type, date) => {
-  frame.current?.contentWindow?.postMessage(embedCommand(type, date), '*');
+  frame.current?.contentWindow?.postMessage(embedCommand(type, date), 'https://www.movingpolygons.com');
  }, []);
  useEffect(() => {
   if (!loaded) { setLink({ready: false, playing: false}); return undefined; }
@@ -184,7 +192,7 @@ export default function MovingPolygonsLabBody({locale = 'es'}) {
    <div className="mp-map-card">
     <div className="mp-frame">
      {loaded
-      ? <iframe ref={frame} src={embedUrl(MP_MAP, {date: startDate, controls: false})} title={`${mapTitle} — Moving Polygons`} loading="lazy" allow="fullscreen" referrerPolicy="strict-origin-when-cross-origin"/>
+      ? <iframe key={attempt} ref={frame} src={embedUrl(MP_MAP, {date: startDate, controls: attempt > 0})} title={`${mapTitle} — Moving Polygons`} loading="eager" allow="fullscreen" referrerPolicy="strict-origin-when-cross-origin"/>
       : <div className="mp-poster">
         <a className="mp-poster-brand" href="https://www.movingpolygons.com/" target="_blank" rel="noopener">Moving Polygons <ExternalLink size={16} aria-hidden="true"/></a>
         <p className="mp-poster-kicker">{from}–{to} · {t.chapters(MP_CHAPTERS.length)}</p>
@@ -196,6 +204,10 @@ export default function MovingPolygonsLabBody({locale = 'es'}) {
      {eras.map(era => <span key={era.from} className="mp-axis-era" style={{left: `${((era.from - from) / span) * 100}%`, width: `${((Math.min(era.to, to) - era.from) / span) * 100}%`}}>{era[lang]}</span>)}
      {MP_CHAPTERS.map((c, i) => <button key={i} type="button" className={`mp-tick${i === selected ? ' is-selected' : ''}`} style={{left: `${((yearOf(c) - from) / span) * 100}%`}} onClick={() => choose(i)} aria-label={`${formatChapterDate(c.date, lang)} · ${c[lang]}`} aria-pressed={i === selected}/>)}
     </div>
+    {loaded && slow && !link.ready && <p role="status">
+     {lang === 'en' ? 'The map has not responded yet. ' : 'El mapa aún no responde. '}
+     <button type="button" onClick={()=>{load(); setAttempt(n=>n+1)}}>{lang === 'en' ? 'Retry with map controls' : 'Reintentar con los controles del mapa'}</button>
+    </p>}
     <p className="mp-credit">
      <span className="mp-credit-brand">{t.mapBy} <a href="https://www.movingpolygons.com/" target="_blank" rel="noopener">Moving Polygons</a></span>
      <span>{t.data} <a href={lang === 'en' ? '/en' : '/es'}>{t.site}</a></span>

@@ -1,3 +1,4 @@
+import SourceList from '../../components/SourceList.jsx';
 import '../public/thumbnailLookup.js';
 import {EnglishEntityLayout} from './EnglishEntityPage.jsx';
 import { lazy, Suspense, useEffect, useState } from 'react';
@@ -47,5 +48,5 @@ function EnglishCatalog({ data }) {
 }
 function EnglishInfo({ data }) {
   const methodology=data.type==='methodology';
-  return <main className="public-main public-info-page"><PageTitle data={data} Icon={Info} eyebrow={methodology?'Sources and methodology':data.type==='licences'?'Licences':data.type==='acknowledgements'?'Acknowledgements':'The project'}/><div className="public-info-grid">{data.sections.map(section => <section className="public-info-card" key={section.title} id={section.id}><h2>{section.title}</h2>{section.paragraphs?.map(text=><p key={text}>{text}</p>)}{!!section.people?.length&&<AckPeople people={section.people} locale="en"/>}{!!section.links?.length&&<div className="public-info-links">{section.links.map(([label,href])=><a key={`${href}-${label}`} href={href} target="_blank" rel="noreferrer">{label} ↗</a>)}</div>}</section>)}{data.type==='about' && <ProjectSupport locale="en" />}</div><p className="english-catalog-note"><a href="/en?atlas=1&continuar=1">Explore the Atlas</a></p></main>;
+  return <main className="public-main public-info-page"><PageTitle data={data} Icon={Info} eyebrow={methodology?'Sources and methodology':data.type==='licences'?'Licences':data.type==='acknowledgements'?'Acknowledgements':'The project'}/><div className="public-info-grid">{data.sections.map(section => <section className="public-info-card" key={section.title} id={section.id}><h2>{section.title}</h2>{section.paragraphs?.map(text=><p key={text}>{text}</p>)}{!!section.people?.length&&<AckPeople people={section.people} locale="en"/>}{!!section.links?.length&&((methodology) && section.links.length > 5 ? <SourceList links={section.links} title={section.title} locale="en"/> : <div className="public-info-links">{section.links.map(([label,href])=><a key={`${href}-${label}`} href={href} target="_blank" rel="noreferrer">{label} ↗</a>)}</div>)}</section>)}{data.type==='about' && <ProjectSupport locale="en" />}</div><p className="english-catalog-note"><a href="/en?atlas=1&continuar=1">Explore the Atlas</a></p></main>;
 }

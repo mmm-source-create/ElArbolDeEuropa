@@ -1,3 +1,4 @@
+import {eventConnections} from '../../src/content/eventos/conexiones.js';
 // 8.1.0 · The data of the event pages and of their two indexes, in public/catalogos (evento-<slug>.json,
 // event-<slug>.json, eventos.json, events-en.json). Runs after the person, story and English generators, whose
 // output it reads: names, titles and paths of the people, houses, territories and stories it links to.
@@ -83,6 +84,8 @@ const year = value => Number(String(value).slice(0, 4));
 // 8.2.0: the names by which a text may mention each event, per language (its name and its `alias`).
 const mentionTargets = locale => EVENTOS.map(event => ({id: event.id, path: eventPath(eventRouteById(event.id), locale), names: [event[locale].nombre, ...(event[locale].alias || [])]}));
 const MENTION_TARGETS = {es: mentionTargets('es'), en: mentionTargets('en')};
+const inventory = {dates: HISTORICAL_EVENTS.map(r=>r.id), events:{}, reverse:{people:{}, houses:{}, territories:{}}};
+if (DATED.size !== inventory.dates.length) throw Error('Duplicate historical date ID');
 const dated = EVENTOS.map(event => {
   const record = DATED.get(event.fecha);
   if (!record) throw new Error(`Evento ${event.id}: la fecha ${event.fecha} no está en el modelo de fechas`);
@@ -94,6 +97,8 @@ const {EVENTOS_HISTORICOS} = await import('../../src/data/historias.js');
 const ATLAS_IDS = new Set(EVENTOS_HISTORICOS.map(item => item.id));
 const index = {es: [], en: []};
 for (const [i, {event, record, anio}] of dated.entries()) {
+  if (inventory.events[event.id] || !event.tipo || !record.inicio.calendario) throw Error('Invalid event '+event.id);
+  const entry = inventory.events[event.id] = {dateId:event.fecha, type:event.tipo, people:event.personas, territories:event.territorios, pages:{}};
   const route = eventRouteById(event.id);
   for (const locale of ['es', 'en']) {
     const text = event[locale], en = locale === 'en';
@@ -109,6 +114,7 @@ for (const [i, {event, record, anio}] of dated.entries()) {
     const neighbour = item => item && {nombre: item.event[locale].nombre, path: eventPath(eventRouteById(item.event.id), locale), anio: item.anio};
     const subject = {id: `evento:${event.id}`, nac: anio - 50, muer: anio + 10};
     const data = {
+      fechaId: event.fecha, ...eventConnections(event, locale),
       id: event.id, slug: eventCatalogSlug(route, locale), path: eventPath(route, locale), alterna: eventPath(route, en ? 'es' : 'en'),
       nombre: text.nombre, tipo: event.tipo, anio, lugar: text.lugar, resumen: text.resumen,
       fecha: {...record.inicio, ...(record.fin ? {fin: record.fin.valor} : {})},
@@ -127,6 +133,13 @@ for (const [i, {event, record, anio}] of dated.entries()) {
       mapa: `/${locale}?atlas=1&escena=europa&anio=${event.anioAtlas || anio}`,
       anterior: neighbour(dated[i - 1]), siguiente: neighbour(dated[i + 1]),
     };
+    entry.pages[locale] = {path:data.path, place:data.lugar, map:data.mapa};
+    if (locale === 'es') {
+      entry.houses = dynastyNames;
+      for (const [kind, reverse] of Object.entries(inventory.reverse)) {
+        for (const key of entry[kind]) (reverse[key] ??= []).push(event.id);
+      }
+    } else if (data.alterna !== entry.pages.es.path) throw Error('Invalid alternate '+event.id);
     await writeJson(`public/catalogos/${data.slug}.json`, data);
     index[locale].push({id: event.id, nombre: text.nombre, ...(text.alias ? {alias: text.alias} : {}), path: data.path, anio, fecha: data.fecha, tipo: event.tipo, lugar: text.lugar, resumen: text.resumen});
   }
@@ -202,3 +215,10 @@ console.log(`Casas y territorios: ${entityLinks} enlaces en ${entityPages} ficha
 console.log(`Acontecimientos en fichas: ${cards} tarjetas y ${inBio} menciones enlazadas en biografías (es + en).`);
 if (EVENT_ROUTES.length !== EVENTOS.length) throw new Error('rutas.js y src/content/eventos no tienen los mismos acontecimientos');
 console.log(`Acontecimientos: ${EVENTOS.length} páginas en cada idioma.`);
+
+for (const [kind, reverse] of Object.entries(inventory.reverse)) {
+  for (const [id, entry] of Object.entries(inventory.events)) {
+    for (const key of entry[kind]) if (!reverse[key]?.includes(id)) throw Error('Missing link '+id+' '+key);
+  }
+}
+await writeJson('public/event-connections.json', inventory);

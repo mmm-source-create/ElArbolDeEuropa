@@ -27,3 +27,9 @@ La V9 cierra con 3.503 fichas, 50 páginas de acontecimientos por idioma y 61 hi
 3. En el piloto de Juana y Felipe, congelar las dos familias en 1496. Añadir en orden las muertes de Juan, Isabel y Miguel, la sucesión castellana de 1504 y la de 1516. Comprobar que la vista de la boda no atribuye a los esposos las coronas futuras.
 4. Generar enlaces inversos desde personas, casas, territorios e historias. Conservar el criterio de política exterior del mapa común y las administraciones del personal. Si falta geometría fiable, indicar el límite y enlazar la ficha del territorio.
 5. Cada PR incluye nota bilingüe, pruebas de rutas y fuentes, revisión móvil y escritorio, comprobación del contenido generado y comparación con main. Medir cobertura de pasajes, relaciones incompletas, enlaces resolubles y discrepancias preservadas. La fecha del despliegue nunca acredita una revisión histórica.
+
+## Entrega 10.1.0
+
+El generador produce `public/event-connections.json` con 841 identificadores del registro cronológico y 50 acontecimientos bilingües. Cada entrada conserva su fecha de referencia, dos rutas, lugares y mapas. El índice inverso agrupa por persona, casa y territorio. Las casas se deducen de la filiación dinástica de los protagonistas.
+
+Nancy, Bosworth y Mohács incorporan papeles y consecuencias documentadas en `src/content/eventos/conexiones.js`. Quedan 47 fichas por enriquecer. Para la 10.2.0, distinguir el enlace matrimonial de los cambios sucesorios posteriores.

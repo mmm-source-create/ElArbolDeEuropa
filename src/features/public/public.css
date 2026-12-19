@@ -407,3 +407,12 @@ html[data-eade-theme="dark"] .public-site .public-reigns-window > div { backgrou
 .public-source-link:hover svg { color: var(--eade-wine); opacity: 1; }
 .public-source-link:focus-visible { outline: 2px solid var(--eade-gold); outline-offset: 1px; }
 @media (max-width: 700px) { .public-sources-list { grid-template-columns: 1fr; } }
+
+.public-info-grid { align-items:start; }
+.public-info-card { min-width:0; }
+.source-list-controls { display:flex; align-items:center; gap:.5rem; font-size:.85rem; }
+.source-list-controls span { margin-right:auto; }
+.source-list-controls button { border:1px solid currentColor; border-radius:50%; color:inherit; background:transparent; cursor:pointer; width:2.25rem; height:2.25rem; }
+.public-info-links.source-list { display:grid; grid-template-columns:minmax(0,1fr); align-content:start; height:18rem; overflow-y:auto; scroll-snap-type:y proximity; padding:.25rem; }
+.public-info-links.source-list a { scroll-snap-align:start; overflow-wrap:anywhere; border-radius:.5rem; font-size:.85rem; min-height:2rem; }
+@media (prefers-reduced-motion:no-preference) { .source-list { scroll-behavior:smooth; } }
