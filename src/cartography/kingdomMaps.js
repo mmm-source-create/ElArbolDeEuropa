@@ -1,3 +1,4 @@
+import {SILESIAN_DUCAL_COLORS} from './silesianDucalCores.js';
 import {FORELANDS_TYROL_COLOR} from './institutionalPolities638.js';
 import {SEPARATE_EXTERIOR_POLICIES} from './foreignPolicyExceptions.js';
 import {EASTERN_EUROPE_COLORS} from './easternEuropeColors.js';
@@ -162,6 +163,7 @@ export const REINO_A_IDS = {
 // Puedes cambiar cualquier valor libremente (es solo un hex de toda la vida).
 
 export const REINO_COLOR = {
+  ...SILESIAN_DUCAL_COLORS,
   ...EASTERN_EUROPE_COLORS,
   "Aquitania": "#217eaf",
   "Normandía": "#613cb8",
@@ -533,7 +535,7 @@ const AGRUPACIONES_POLITICAS = [
     color: REINO_COLOR.España, desde: 1516,
     aplica: (activos) => activos.has('Castilla') && activos.has('Aragón'),
     nota: 'Conjunto de coronas y dominios de la monarquía. Portugal conservó una administración propia durante la unión dinástica de 1580–1640.',
-    fuente: 'https://www.cambridge.org/core/journals/social-science-history/article/turning-points-in-leadership-ship-size-in-the-portuguese-and-dutch-merchant-empires/05AA8EAB13D75D6DE5BCBDD02B8739A2',
+    fuente: 'https://www.eusko-ikaskuntza.eus/PDFAnlt/rievcuadernos/05/05013019.pdf',
   },
   {
     id: 'corona-aragon', nombre: 'Corona de Aragón', territorios: CORONA_ARAGONESA,
@@ -603,10 +605,9 @@ const AGRUPACIONES_POLITICAS = [
   },
 ];
 
-// The personal map keeps each composite monarchy together, as the panorama
-// does. Its own exceptions are classified here: the Burgundian inheritance is
-// one unit of its own, Portugal keeps its crown, and transient personal
-// unions or French fiefs are not merged. Titles stay separate in the inspector.
+// Foreign-policy groupings belong to the common map. A personal map may merge
+// jurisdictions only where a dated administrative integration is documented.
+// Sharing a monarch, dynasty, royal title or foreign policy is insufficient.
 const UNION_PERSONAL_RULE='union-mismo-soberano-exterior';
 export const MAP_GROUP_REVIEW = Object.freeze({
   'nueva-planta':{personal:true,reason:'Integración administrativa escalonada en 1707, 1715 y 1716; queda dentro de España en el mapa personal.'},
@@ -614,30 +615,30 @@ export const MAP_GROUP_REVIEW = Object.freeze({
   'austro-bohemia':{personal:true,reason:'Administración central conjunta desde 1749.'},
   'ayubi':{personal:false,reason:'Dominios reunidos por Saladino; no perpetuar la unidad tras su sucesión.'},
   'corona-inglesa':{personal:false,reason:'Feudos continentales tenidos del rey de Francia; conservan su color y su trama.'},
-  'brandeburgo-prusia':{personal:true,reason:'Dominios de un mismo elector; la Prusia ducal conserva la trama de feudo polaco hasta 1657.'},
+  'brandeburgo-prusia':{personal:false,reason:'Unión personal de Brandeburgo y Prusia en 1618–1700; sus administraciones y estatutos territoriales se mantienen separados.'},
   'reino-de-prusia':{personal:true,reason:'Monarquía prusiana con soberano y administración comunes; los títulos provinciales siguen en el inspector.'},
-  'trinacria-atenas':{personal:true,reason:'Ducados gobernados por el rey de Trinacria con vicarios; se reúnen mientras dura su gobierno.'},
+  'trinacria-atenas':{personal:false,reason:'El rey de Trinacria gobierna los ducados griegos por vicarios; los ducados conservan sus instituciones propias.'},
   'polonia-lituania':{personal:true,reason:'Mancomunidad con monarca y parlamento comunes desde 1569.'},
   'tocco':{personal:true,reason:'Condado y despotado del mismo gobernante; los títulos siguen en el inspector.'},
   'corona-san-esteban':{personal:true,reason:'Reinos de la Corona húngara; la separación transilvana sigue fechada.'},
-  'monarquia-hispanica':{personal:true,reason:'España: coronas de Castilla y Aragón, Navarra y sus dominios italianos. Portugal y los Países Bajos se muestran aparte.'},
-  'corona-aragon':{personal:true,reason:'Reinos de la Corona de Aragón gobernados por el mismo rey.'},
+  'monarquia-hispanica':{personal:false,reason:'La monarquía compuesta reúne reinos con administraciones propias; las incorporaciones de Nueva Planta se aplican por separado y por fecha.'},
+  'corona-aragon':{personal:false,reason:'Los reinos y el principado conservan instituciones y administraciones propias; Nueva Planta tiene su regla fechada.'},
   'corona-bohemia':{personal:true,reason:'Tierras de la Corona de Bohemia desde 1348.'},
   'tirol-austria-anterior':{personal:true,reason:'Tirol y las tierras anteriores bajo su propia rama soberana.'},
   'tierras-austriacas':{personal:true,reason:'Tierras austríacas reunidas por la misma persona; las particiones con otro gobernante no se funden.'},
-  'saboya':{personal:true,reason:'Estados de la casa de Saboya gobernados a la vez.'},
+  'saboya':{personal:true,excluye:new Set(['Sicilia','Cerdeña']),reason:'Los dominios continentales forman su conjunto; los reinos insulares mantienen administración propia y no se funden en el mapa personal.'},
   'paises-bajos':{personal:true,reason:'Sucesión común desde 1549: un solo conjunto, sin dividirlo en provincias.'},
   'herencia-borgonona':{personal:true,reason:'Estados borgoñones: un solo conjunto, distinto de los demás reinos del soberano.'},
   'monarquia-premislida-exterior':{personal:false,reason:'Unión personal deshecha en 1276; cada dominio conserva su color.'},
-  'coronas-bohemia-polonia-exterior':{personal:true,reason:'Un mismo rey gobierna Bohemia, Moravia y Polonia en 1291–1306; el mapa personal muestra sus dominios con un solo tono, como el panorama.'},
+  'coronas-bohemia-polonia-exterior':{personal:false,reason:'Bohemia y Polonia comparten soberano, pero conservan sus instituciones; el mapa personal distingue sus entidades.'},
   'union-polonia-hungria-exterior':{personal:false,reason:'Unión personal transitoria de dos coronas, como Portugal en 1580–1640.'},
   'ladislao-postumo-exterior':{personal:false,reason:'Unión personal de un monarca menor, deshecha en 1457.'},
   'matias-corvino-exterior':{personal:false,reason:'Conquistas reunidas por Matías y separadas en 1490.'},
   'union-bohemia-hungria-exterior':{personal:false,reason:'Unión personal de dos coronas electivas; la integración comienza con la monarquía austríaca.'},
-  'napoles-sicilia-borbon-exterior':{personal:true,reason:'Dos coronas gobernadas desde Nápoles por el mismo rey; los títulos siguen separados.'},
+  'napoles-sicilia-borbon-exterior':{personal:false,reason:'Nápoles y Sicilia conservan administraciones separadas; su unión de 1816 queda fuera de esta agrupación.'},
   'austria-interior-exterior':{personal:true,reason:'Rama de Austria Interior: reúne solo sus propios gobiernos.'},
   'monarquia-hispanica-exterior':{personal:false,reason:'En el mapa personal se usa España; Portugal y los Países Bajos forman unidades propias.'},
-  'monarquia-austriaca-exterior':{personal:true,excluye:FEUDOS_HERENCIA_BORGONONA,reason:'Monarquía austríaca: tierras austríacas, Bohemia, Hungría y dominios italianos; los Países Bajos forman una unidad propia.'},
+  'monarquia-austriaca-exterior':{personal:false,reason:'La dirección dinástica común no integra todas las administraciones; la integración austro-bohemia de 1749 tiene su regla propia y excluye Hungría.'},
   'dinamarca-noruega-exterior':{personal:true,reason:'Reinos unidos bajo dirección danesa desde 1537.'},
   'monarquia-danesa-ducados':{personal:false,reason:'Dirección exterior de la monarquía; los ducados conservan identidad jurídica y sus propios colores personales.'},
   [UNION_PERSONAL_RULE]:{personal:false,reason:'Criterio general del panorama: las coronas que un mismo soberano gobierna a la vez comparten color; en el mapa personal cada corona conserva el suyo.'},
@@ -654,7 +655,7 @@ const UNION_COLOR_OVERRIDES=[{members:['Polonia','Lituania'],color:POLAND_LITHUA
 const UNION_RULE={
   id:UNION_PERSONAL_RULE,nombre:'Unión bajo un mismo soberano',desde:1200,hasta:1800,
   nota:'Coronas gobernadas a la vez por el mismo soberano, con una dirección exterior común. Cada reino conserva su título, sus leyes y sus instituciones; el color común dura solo mientras dura el gobierno simultáneo efectivo.',
-  fuente:'https://www.britannica.com/topic/personal-union',
+  fuente:'https://www.eusko-ikaskuntza.eus/PDFAnlt/rievcuadernos/05/05013019.pdf',
 };
 const joinNames=names=>names.length<2?names.join(''):`${names.slice(0,-1).join(', ')} ${/^h?i(?!e)/i.test(names.at(-1))?'e':'y'} ${names.at(-1)}`;
 
@@ -686,7 +687,7 @@ function personalUnionInPanorama(persona,año,activeMandates,groups) {
   const merged={...UNION_RULE,regla:UNION_PERSONAL_RULE,
     id:senior.group?.id && units.filter(u=>u.group).length===1 ? senior.group.id : `${UNION_PERSONAL_RULE}:${persona.id}`,
     nombre:joinNames(parts),partesUnion:parts,coronasUnion:crownNames,
-    nota:UNION_RULE.nota,fuente:UNION_RULE.fuente,
+    nota:UNION_RULE.nota,fuente:senior.group?.fuente || UNION_RULE.fuente,
     color:override?.color || seniorColor,territorios,miembros:territorios};
   return [merged,...groups.filter(group=>!units.some(unit=>unit.group===group))];
 }
@@ -707,8 +708,8 @@ const EXTERIOR_UNIONS = [
     fuente:'https://www.habsburger.net/de/kapitel/koenig-ottokars-glueck-und-ende',
   },
   {
-    // 9.7: Wenceslas II and III ruled Bohemia, Moravia and the Polish duchies as one realm; Bohemia,
-    // the senior crown they held first, gives the colour (Poland's pink is shifted inside the Empire).
+    // The common ruler supplies the foreign-policy colour. This does not make
+    // Bohemia and Poland one administration on the personal map.
     id:'coronas-bohemia-polonia-exterior',nombre:'Bohemia-Polonia',desde:1291,hasta:1306,
     territorios:new Set(['Bohemia','Moravia','Alta Lusacia','Polonia','Ducado de Cracovia','Ducado de Sandomierz','Ducado de Gran Polonia',
       'Ducados de Sieradz y Łęczyca','Ducado de Cuyavia','Pomerelia']),
@@ -749,7 +750,7 @@ const EXTERIOR_UNIONS = [
     territorios:new Set(['Nápoles','Trinacria','Sicilia']),color:REINO_COLOR.Nápoles,
     aplica:(active,person)=>['CARLOS3ESP','FERN4NAP'].includes(person?.id)&&active.has('Nápoles')&&(active.has('Trinacria')||active.has('Sicilia')),
     nota:'Coronas reunidas bajo Carlos de Borbón y su hijo Fernando. Los dos reinos conservan su identidad; no se anticipa el Reino de las Dos Sicilias creado en 1816. La república napolitana de 1799 conserva su propia atribución territorial.',
-    fuente:'https://acc-capodimonte.cultura.gov.it/la-storia/',
+    fuente:'https://giurcost.org/contents/giurcost/cronache/memoria13/fondamentaleduesicilie.pdf',
   },
   {
     id:'austria-interior-exterior',nombre:'Austria Interior',desde:1564,hasta:1618,

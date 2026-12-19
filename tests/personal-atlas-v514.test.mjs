@@ -57,8 +57,8 @@ test('Bohemian governments share the monarchy colour, preserving titles and excl
  }
  assert(!ids('MARIATERESAHAB',1750,'Silesia').has('Wroclaw'));
  const mt=people.get('MARIATERESAHAB');assert.equal(colorTerritorioEnMapa(mt,'Austria',1750),colorTerritorioEnMapa(mt,'Moravia',1750));
- assert.equal(colorTerritorioEnMapa(mt,'Hungría',1750),colorTerritorioEnMapa(mt,'Moravia',1750));
- assert(agrupacionesPoliticasEnMapa(mt,1750).some(g=>g.id==='monarquia-austriaca-exterior'));
+ assert.notEqual(colorTerritorioEnMapa(mt,'Hungría',1750),colorTerritorioEnMapa(mt,'Moravia',1750));
+ assert(agrupacionesPoliticasEnMapa(mt,1750).some(g=>g.id==='austro-bohemia'));
  assert.notEqual(colorTerritorioEnMapa(mt,'Flandes',1750),colorTerritorioEnMapa(mt,'Austria',1750),'the Austrian Netherlands remain their own unit');
 });
 test('Republican provinces and generality lands share Orange-Nassau orange, while identities and dated owners remain',()=>{

@@ -1,9 +1,11 @@
+import SILESIAN_DUCHIES from '../../data/silesianDuchies.json' with {type:'json'};
 import completion from '../../../data/cartography/germany-completion-review.json' with {type:'json'};
 import review from '../../../data/cartography/german-swiss-expansion-review.json' with {type:'json'};
 // Shared geographic regions for filters and public indexes. Plain module (no
 // JSX imports) so the build generators can use it too.
 export const FILTER_REGIONS=['Península ibérica','Francia y Países Bajos','Islas Británicas','Sacro Imperio y Europa central','Italia y Mediterráneo','Escandinavia y Báltico','Europa oriental','Balcanes y Bizancio','Fuera de Europa','Otros'];
 export const TERRITORY_REGION={
+ ...Object.fromEntries(SILESIAN_DUCHIES.map(d=>[d.name,3])),
  'Rodez':1,'Charolais':1,'Principado episcopal de Cambrai':1,'Austria Anterior':3,'Tirol y Austria Anterior':3,
  'Lucca':4,'Confederación Suiza':3,
  // 8.8.0: the prince-bishops of Utrecht (Low Countries) and Strasbourg (Alsace, in the Empire).

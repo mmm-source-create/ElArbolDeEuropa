@@ -33,8 +33,8 @@ test('Iberian union and effective Spanish Netherlands join externally, leaving P
  assert(archducal.some(candidate=>candidate.personId==='ALB7AUST'),'Albert retains his own government');
  assert(!archducal.some(candidate=>candidate.personId==='FEL3ESP'),'Philip III does not inherit the archducal sovereign title');
  const p=by.get('FEL2ESP');assert.notEqual(colorTerritorioEnMapa(p,'Portugal',1585),colorTerritorioEnMapa(p,'Castilla',1585));
- assert.equal(colorTerritorioEnMapa(p,'Aragón',1585),colorTerritorioEnMapa(p,'Valencia',1585));
- assert.equal(colorTerritorioEnMapa(p,'Nápoles',1585),colorTerritorioEnMapa(p,'Castilla',1585));
+ assert.notEqual(colorTerritorioEnMapa(p,'Aragón',1585),colorTerritorioEnMapa(p,'Valencia',1585));
+ assert.notEqual(colorTerritorioEnMapa(p,'Nápoles',1585),colorTerritorioEnMapa(p,'Castilla',1585));
  assert.notEqual(colorTerritorioEnMapa(p,'Flandes',1585),colorTerritorioEnMapa(p,'Castilla',1585));
  assert.equal(colorTerritorioEnMapa(p,'Flandes',1585),colorTerritorioEnMapa(p,'Luxemburgo',1585));
  assert.equal(mosaic(1585).byLocation.get('Brussels')[0].entityId,'Brabante');
@@ -48,14 +48,14 @@ test('Austrian exterior unity respects partitions, junior co-kings, Ottoman cont
  assert.notDeepEqual(colors(1585,'Vienna'),colors(1585,'Madrid'));
  assert(!groups('FERN1EMP',1540).flatMap(g=>[...g.territorios]).some(t=>['Alemania','Sacro Imperio'].includes(t)));
 });
-test('personal maps keep each monarchy integrated before and after the Nueva Planta and split timeline intervals',()=>{
+test('personal maps follow dated administrative integrations and split timeline intervals',()=>{
  const p=by.get('FEL5ESP');
  for(const [territory,year] of [['Aragón',1707],['Valencia',1707],['Mallorca',1715],['Condado de Barcelona',1716],['Navarra',1720]])
-  for(const y of [year-1,year])assert.equal(colorTerritorioEnMapa(p,territory,y),colorTerritorioEnMapa(p,'Castilla',y),territory+'/'+y);
- assert(governmentGroupsAt(p,1720).some(g=>g.label==='España'&&g.mandates.some(m=>m.territorio==='Navarra')));
+  for(const y of [year-1,year])assert[y===year&&territory!=='Navarra'?'equal':'notEqual'](colorTerritorioEnMapa(p,territory,y),colorTerritorioEnMapa(p,'Castilla',y),territory+'/'+y);
+ assert(!governmentGroupsAt(p,1720).some(g=>g.label==='España'&&g.mandates.some(m=>m.territorio==='Navarra')));
  const mt=by.get('MARIATERESAHAB');
  for(const [territory,year] of [['Bohemia',1748],['Bohemia',1749],['Hungría',1750]])
-  assert.equal(colorTerritorioEnMapa(mt,territory,year),colorTerritorioEnMapa(mt,'Austria',year),territory+'/'+year);
+  assert[year===1749?'equal':'notEqual'](colorTerritorioEnMapa(mt,territory,year),colorTerritorioEnMapa(mt,'Austria',year),territory+'/'+year);
  for(const y of [1706,1707,1714,1715,1716])assert.deepEqual(groupedGovernmentIntervals(p).filter(g=>g.from<=y&&y<=g.through).map(g=>g.key).sort(),governmentGroupsAt(p,y).map(g=>g.key).sort());
 });
 test('coinciding crowns, delegates and claims cannot fabricate union membership; dependencies keep their pattern',()=>{

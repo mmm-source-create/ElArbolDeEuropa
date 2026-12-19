@@ -25,7 +25,7 @@ const newPeople = PEOPLE.map(({id, persona, reviews}) => {
   const nac = exact(nacFecha, calendarioNac, reviews.birth), muer = exact(muerFecha, calendarioMuer, reviews.death);
   if (nac) fechas.nac = nac;
   if (muer) fechas.muer = muer;
-  if (Object.keys(fechas).length) p.documentacion = {fechas};
+  if (Object.keys(fechas).length) p.documentacion = {...p.documentacion, fechas: {...p.documentacion?.fechas, ...fechas}};
   return p;
 });
 fs.writeFileSync(new URL(L + 'personas.json', root), '[\n' + newPeople.map(p => JSON.stringify(p)).join(',\n') + '\n]\n');
@@ -37,7 +37,8 @@ for (const link of LINKS) {
   const base = byId.get(link.id);
   if (!base) throw new Error(`Falta ${link.id}`);
   const fields = {...(link.set || {})};
-  for (const [k, extra] of Object.entries(link.add || {})) fields[k] = [...new Set([...(base[k] || []), ...extra])];
+  for (const [k, extra] of Object.entries(link.add || {})) fields[k] = [...new Map([...(base[k] || []), ...extra]
+    .map(value => [value && typeof value === 'object' ? JSON.stringify(Object.fromEntries(Object.entries(value).sort(([a],[b])=>a.localeCompare(b)))) : value, value])).values()];
   cambios[link.id] = fields;
 }
 write('cambios.json', cambios);
@@ -45,9 +46,9 @@ write('lote.json', {titulo: LOTE.titulo, grupoFuentes: LOTE.grupoFuentes});
 
 const people = {}, notes = {};
 for (const r of PEOPLE) {
-  const refs = [];
+  const refs = (r.refs || []).map(({titulo,title,url})=>({titulo:titulo || title,url}));
   for (const s of Object.values(r.reviews).flat()) if (!refs.some(x => x.url === s.url)) refs.push({titulo: s.title, url: s.url});
-  people[r.id] = {name: r.en.name, role: r.en.role, aliases: r.persona.aliases || [], resumen: r.resumen, summary: r.summary, refs, parts: r.parts || [r.part]};
+  people[r.id] = {name: r.en.name, role: r.en.role, ...(r.en.nickname ? {nickname:r.en.nickname} : {}), aliases: r.persona.aliases || [], resumen: r.resumen, summary: r.summary, refs, parts: r.parts || [r.part]};
   Object.assign(notes, r.notesEn);
 }
 // A LINKS entry may also carry `ficha` ({en, aliases, resumen, summary, parts, refs}): a full bilingual card for an

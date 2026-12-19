@@ -1,0 +1,12 @@
+export const SAMBORIDE_HISTORY={
+ resumen:'Los samboridas gobernaron Pomerelia desde Gdańsk y otros centros del litoral báltico. La sucesión de Mestwin II llevó su patrimonio a Premislao II de Gran Polonia en 1294.',
+ origen:'La familia aparece al frente de los distritos de la Pomerania oriental durante el siglo XII. Su autoridad se desarrolló entre la primacía de los príncipes polacos y la expansión danesa por el Báltico meridional. Mestwin I favoreció la fundación de Żukowo y dejó varios hijos con patrimonios propios.',
+ trayectoria:'Świętopełk II afirmó la autonomía ducal de Gdańsk. Sus guerras con la Orden Teutónica y las disputas con sus hermanos condicionaron la política de Pomerelia. Mestwin II reunió la mayor parte del patrimonio y pactó en Kępno, en 1282, su sucesión con Premislao II.',
+ legado:'La muerte de Mestwin II en 1294 terminó con la línea masculina gobernante y transmitió Pomerelia a Premislao. El territorio quedó después envuelto en las disputas entre los Piastas, Brandeburgo y la Orden Teutónica. Las conexiones matrimoniales de la familia la vinculaban con los gobernantes de la Pomerania occidental y Gran Polonia.',
+ territorios:['Pomerelia'],protagonistas:['MESTWIN1POM','SWIETOPELK2POM','MESTWIN2POM'],fuentes:['https://fmg.ac/Projects/MedLands/POMERANIA.htm']
+};
+export const SAMBORIDE_HISTORY_EN={key:'Samborida',es:'samborida',en:'samborides',name:'Samborides',
+ summary:'The Samborides governed Pomerelia from Gdańsk and other Baltic centres. Mestwin II’s succession transferred their patrimony to Przemysł II of Greater Poland in 1294.',
+ origin:'The family appears governing districts of eastern Pomerania during the twelfth century. Its authority developed between the Polish princes’ seniority and Danish expansion along the southern Baltic. Mestwin I supported the foundation of Żukowo and left several sons with their own patrimonies.',
+ history:'Świętopełk II asserted Gdańsk’s ducal autonomy. Wars with the Teutonic Order and disputes with his brothers shaped Pomerelian politics. Mestwin II reunited most of the patrimony and agreed its succession with Przemysł II at Kępno in 1282.',
+ legacy:'Mestwin II’s death in 1294 ended the ruling male line and transferred Pomerelia to Przemysł. The territory then became embroiled in disputes involving the Piasts, Brandenburg and the Teutonic Order. Family marriages connected the Samborides with rulers in western Pomerania and Greater Poland.',houses:{}};

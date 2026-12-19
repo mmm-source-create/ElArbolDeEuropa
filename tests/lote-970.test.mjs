@@ -21,7 +21,7 @@ test('9.4: the dukes of Masovia follow one another without gaps from 1202 to 152
 test('9.4: the Masovian Piasts are tied to Lithuania, Bohemia, Opava, the Habsburgs and the Wettins', () => {
   const up = id => { const chain = []; for (let p = byId.get(id); p; p = byId.get(p.padre)) chain.push(p.id); return chain; };
   assert.deepEqual(up('JANUSZ3MAZ'), ['JANUSZ3MAZ', 'KONRAD3MAZ', 'BOLESLAO4MAZ', 'BOLESLAOJANUSZ', 'JANUSZ1MAZ', 'ZIEMOWIT3MAZ', 'TROJDEN1MAZ',
-    'BOLESLAO2MAZ', 'ZIEMOWIT1MAZ', 'KONRAD1MAZ']);
+    'BOLESLAO2MAZ', 'ZIEMOWIT1MAZ', 'KONRAD1MAZ', 'CASIMIRO2POL', 'BOLESLAO3POL']);
   assert.equal(byId.get('CIMBURGISMAZ').padre, 'ZIEMOWIT4MAZ');
   assert.equal(byId.get('CIMBURGISMAZ').madre, 'ALEKSANDRAMAZ');
   assert.equal(byId.get('CASIM1KUY').madre, 'AGAFIAMAZ');

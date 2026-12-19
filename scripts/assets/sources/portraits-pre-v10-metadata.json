@@ -1,0 +1,2614 @@
+{
+  "query": {
+    "pages": {
+      "File:Bolesław I Wysoki tomb effigy.PNG": {
+        "pageid": 3389701,
+        "ns": 6,
+        "title": "File:Bolesław I Wysoki tomb effigy.PNG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Boles%C5%82aw_I_Wysoki_tomb_effigy.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Boles%C5%82aw_I_Wysoki_tomb_effigy.PNG",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/3389701",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2008-01-14 19:00:30",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Bolesław I Wysoki tomb effigy",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Boleslaus I, Duke of Wrocław|PD-old-100-expired|PD-Art (PD-old-100-expired)|CC-PD-Mark|PD-Art missing SDC copyright status|PD-old missing SDC copyright status|Drawings of Tomb Effigies",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Boleslaus Dux Slezie Fundator Lubensis tomb effigy (Bolesław I Wysoki)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "19<sup>th</sup> century<div style=\"display: none;\">date QS:P,+1850-00-00T00:00:00Z/7</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.sbc.org.pl/dlibra/doccontent?id=1421&amp;dirids=1\">http://www.sbc.org.pl/dlibra/doccontent?id=1421&amp;dirids=1</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Anonymoous plate",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Bolesław Rogatka z babcią.jpg": {
+        "pageid": 3320676,
+        "ns": 6,
+        "title": "File:Bolesław Rogatka z babcią.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Boles%C5%82aw_Rogatka_z_babci%C4%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Boles%C5%82aw_Rogatka_z_babci%C4%85.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/3320676",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2008-01-01 20:48:02",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Bolesław Rogatka z babcią",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Boleslaus II, Duke of Legnica|Anna of Bohemia|MS. LUDWIG XI 7 (Getty museum) - Hedwig Codex|Hedwig of Andechs|PD Old|Template Unknown (author)|CC-PD-Mark|PD-old missing SDC copyright status",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Hedwig of Andechs bathing her grandson Boleslaus II Rogatka of Silesia; Anna von Böhmen attending",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "before 1452<div style=\"display: none;\">date QS:P,+1452-00-00T00:00:00Z/7,P1326,+1452-00-00T00:00:00Z/9</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Miniatura z XV wieku. <a rel=\"nofollow\" class=\"external autonumber\" href=\"http://www.bibliotekacyfrowa.pl/dlibra/docmetadata?id=oai:www.bibliotekacyfrowa.pl:15472&amp;from=http://fbc.pionier.net.pl\">[1]</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "This image is in the <a href=\"//commons.wikimedia.org/wiki/Public_domain\" class=\"mw-redirect\" title=\"Public domain\">public domain</a> due to its age.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Bolko I. Schweidnitz.png": {
+        "pageid": 4982913,
+        "ns": 6,
+        "title": "File:Bolko I. Schweidnitz.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Bolko_I._Schweidnitz.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Bolko_I._Schweidnitz.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/4982913",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2008-10-13 11:33:26",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Bolko I. Schweidnitz",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Bolko I of Silesia|Duchy of Schweidnitz|Theodor Blätterbauer|PD-old-100-expired|PD-Art (PD-old-auto-expired)|CC-PD-Mark|Gothic tombs in Poland|Retrospective portraits|Males with belts in art|Drawings of Tomb Effigies",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Bolko I duke of Silesia-Schweidnitz † 1301",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1868",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.sbc.org.pl/dlibra/docmetadata?id=1421&amp;from=&amp;dirids=1\">Hermann Luchs (Hrsg.): <i>Schlesische Fürstenbilder des Mittelalters.</i>  Verlag v. Eduard Trewendt Breslau 1872</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q2417366\" class=\"extiw\" title=\"d:Q2417366\"><span title=\"painter (1823-1906)\">Theodor Blätterbauer</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Bolko II. von Münsterberg.png": {
+        "pageid": 4993273,
+        "ns": 6,
+        "title": "File:Bolko II. von Münsterberg.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Bolko_II._von_M%C3%BCnsterberg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Bolko_II._von_M%C3%BCnsterberg.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/4993273",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-04-22 19:55:55",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Bolko II. von Münsterberg",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Bolko II of Ziębice|Judith of Savoy|Henryków Monastery|Table tombs|Author died more than 100 years ago public domain images|Theodor Blätterbauer|CC-PD-Mark|Gothic tombs in Poland|Corrected by Jacek Halicki|Drawings of Tomb Effigies|Schlesische Fürstenbilder des Mittelalters (1872)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Tomb of duke Bolko II of Münsterberg and his wife Jutta",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "before 1872<div style=\"display: none;\">date QS:P,+1872-00-00T00:00:00Z/7,P1326,+1872-00-00T00:00:00Z/9</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.sbc.org.pl/dlibra/docmetadata?id=1421&amp;from=&amp;dirids=1\">Hermann Luchs (Hrsg.): <i>Schlesische Fürstenbilder des Mittelalters.</i>  Verlag v. Eduard Trewendt Breslau 1872</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q2417366\" class=\"extiw\" title=\"d:Q2417366\"><span title=\"painter (1823-1906)\">Theodor Blätterbauer</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:General Francisco Espoz y Mina (by anonymous author).jpg": {
+        "pageid": 3177880,
+        "ns": 6,
+        "title": "File:General Francisco Espoz y Mina (by anonymous author).jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/General_Francisco_Espoz_y_Mina_%28by_anonymous_author%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:General_Francisco_Espoz_y_Mina_(by_anonymous_author).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/3177880",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-04-29 20:35:58",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\n<div style=\"font-weight:bold;display:inline-block;\">Portrait of Francisco Espoz y Mina</div></div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Francisco Espoz y Mina|Battle of Arlabán (1811)|Battle of Arlabán (1812)|PD-old-100-expired|PD-Art (PD-old-100-expired)|19th-century portrait paintings of men, artist, location and year missing|CC-PD-Mark|Medals in portrait paintings|19th-century oil portraits of men at bust length in military uniforms|Paintings without Wikidata item|19th-century three-quarter view portrait paintings of men, facing left and looking at viewer|Template Unknown (unspecified)|Anonymous 19th-century portrait paintings from Spain|Badges of chivalric orders in portrait paintings",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"//commons.wikimedia.org/wiki/Category:19th-century_portrait_paintings_of_men,_artist,_location_and_year_missing\" title=\"Category:19th-century portrait paintings of men, artist, location and year missing\">Unidentified painter</a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "between 1815 and 1823<div style=\"display: none;\">date QS:P571,+1850-00-00T00:00:00Z/7,P1319,+1815-00-00T00:00:00Z/9,P1326,+1823-00-00T00:00:00Z/9</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/museoromanticismo/7703885326/sizes/l\">https://www.flickr.com/photos/museoromanticismo/7703885326/sizes/l</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Gryfina and Leszek II the Black.PNG": {
+        "pageid": 2823185,
+        "ns": 6,
+        "title": "File:Gryfina and Leszek II the Black.PNG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Gryfina_and_Leszek_II_the_Black.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Gryfina_and_Leszek_II_the_Black.PNG",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/2823185",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-09-27 19:32:26",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Gryfina of Halich and Leszek II the Black.",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Artworks without Wikidata item|PD-old-100-expired|Agrippina of Chernihiv|PD-Art (PD-old-auto-expired)|Artworks with known accession number|Flower crowns in art|19th-century paintings in the National Museum in Poznań|Polish paintings in the National Museum in Poznań|CC-PD-Mark|1879 paintings of people|History paintings by Jan Matejko|Leszek II of Poland in paintings",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Jan_Matejko\" class=\"extiw\" title=\"w:en:Jan Matejko\"><span title=\"Polish painter (1838–1893)\">Jan Matejko</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1879<div style=\"display: none;\">date QS:P571,+1879-00-00T00:00:00Z/9</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://rogalin.mnp.art.pl/wirtualne-muzeum/malarstwo/spor-malzenski-gryfiny-z-leszkiem-czarnytm\">rogalin.mnp.art.pl</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Grzymisława.jpg": {
+        "pageid": 11182708,
+        "ns": 6,
+        "title": "File:Grzymisława.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Grzymis%C5%82awa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Grzymis%C5%82awa.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/11182708",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-08-14 20:38:34",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Grzymisława",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD Old|Gremislava of Kyiv|CC-PD-Mark|1228 seals|PD-old missing SDC copyright status|Medieval seals|Siegel des Mittelalters von Polen, Lithauen, Schlesien, Pommern und Preussen (1854)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Grzymisława",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1854",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Siegel des Mittelalters von Polen, Lithauen, Schlesien, Pommern und Preussen",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Friedrich A. Vossberg",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Hedwig von Schlesien.jpg": {
+        "pageid": 17764340,
+        "ns": 6,
+        "title": "File:Hedwig von Schlesien.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Hedwig_von_Schlesien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Hedwig_von_Schlesien.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/17764340",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-10-30 22:37:41",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Hedwig von Schlesien",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "MS. LUDWIG XI 7 (Getty museum) - Hedwig Codex|Agnes of Głogów-Żagań, Duchess of Legnica-Brzeg|PD-old-100-expired|PD-Art (PD-old-100-expired)|Christian rosaries in art|CC-PD-Mark|Women kneeling in art|1353 works in Europe|Dimensions of people|Women looking down in art|PD-Art missing SDC copyright status|PD-old missing SDC copyright status|Paintings of women holding books|Paintings of Saint Hedwig of Andechs|Ludwik I the Fair in miniature",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Miniatur, 1353, Schlackenwerther Codex, die erste deutsche Übersetzung der Hedwigslegende",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1353",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.heiligenlexikon.de/BiographienH/Hedwig_von_Schlesien.htm\">https://www.heiligenlexikon.de/BiographienH/Hedwig_von_Schlesien.htm</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<span lang=\"en\">Anonymous</span><span style=\"display:none\">Unknown author</span>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Henryk IV Probus seal 1268.PNG": {
+        "pageid": 3387884,
+        "ns": 6,
+        "title": "File:Henryk IV Probus seal 1268.PNG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Henryk_IV_Probus_seal_1268.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Henryk_IV_Probus_seal_1268.PNG",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/3387884",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2008-01-14 13:51:08",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Henryk IV Probus seal 1268",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD-old-100-expired|PD-Art (PD-old-100-expired)|CC-PD-Mark|Seals of Henry IV of Silesia|PD-Art missing SDC copyright status|PD-old missing SDC copyright status|Henry IV of Silesia's effigy in seals",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Henryk IV Probus",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1268",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.wbc.poznan.pl/dlibra/doccontent?id=2362&amp;dirids=1\">http://www.wbc.poznan.pl/dlibra/doccontent?id=2362&amp;dirids=1</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<span lang=\"en\">Anonymous</span><span style=\"display:none\">Unknown author</span>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Henryk Probus, oryginał, Wrocław 1a.jpg": {
+        "pageid": 89117151,
+        "ns": 6,
+        "title": "File:Henryk Probus, oryginał, Wrocław 1a.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Henryk_Probus%2C_orygina%C5%82%2C_Wroc%C5%82aw_1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Henryk_Probus,_orygina%C5%82,_Wroc%C5%82aw_1a.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/89117151",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-04-13 22:53:35",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Henryk Probus, oryginał, Wrocław 1a",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "History of Silesia|Self-published work|Gothic tombs in Poland|Sculptures in front of the National Museum in Wrocław|Tomb of Henry IV of Silesia|Gothic sarcophagi",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Henry IV of Silesia, Wrocław, Poland.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2019-05",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Qkiel&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Qkiel (page does not exist)\">Qkiel</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:HenrytheBearded.jpg": {
+        "pageid": 197844009,
+        "ns": 6,
+        "title": "File:HenrytheBearded.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/HenrytheBearded.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:HenrytheBearded.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/197844009",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-08-19 22:09:19",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "HenrytheBearded",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "MS. LUDWIG XI 7 (Getty museum) - Hedwig Codex|Author died more than 70 years ago public domain images|PD US expired|CC-PD-Mark|Henry I of Poland in miniature",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Henry the Bearded, Duke of Poland and Silesia, as shown in the Hedwig Codex.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "14th century (c. 1353)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.kulturwerk-schlesien.de/storage/pic/geschichte/artikel2/579_bild3.jpg\">http://www.kulturwerk-schlesien.de/storage/pic/geschichte/artikel2/579_bild3.jpg</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Nicolaus of Prussia (attributed)",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Juan Martín Díez.jpg": {
+        "pageid": 68849205,
+        "ns": 6,
+        "title": "File:Juan Martín Díez.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Juan_Mart%C3%ADn_D%C3%ADez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Juan_Mart%C3%ADn_D%C3%ADez.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/68849205",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-05-06 17:55:29",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\n<i><b><a href=\"https://es.wikipedia.org/wiki/Juan_Mart%C3%ADn_D%C3%ADez\" class=\"extiw\" title=\"es:Juan Martín Díez\">Juan Martín Díez, el Empecinado</a></b></i></div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Juan Martín Díez|PD-old-100-expired|PD-Art (PD-old-auto-expired)|Artworks with Wikidata item|Artworks with known accession number|CC-PD-Mark|19th-century portrait paintings in the Museo del Prado|Galería de españoles ilustres (Museo del Prado)|PD-Art missing SDC copyright status|PD-old missing SDC copyright status|Artworks digital representation of 2D work|Artworks with digital representation of different depicts|Portrait paintings in the Royal Academy of History|Portrait paintings by Salvador Martínez Cubells in the Prado Museum",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Salvador_Mart%C3%ADnez_Cubells\" class=\"extiw\" title=\"w:en:Salvador Martínez Cubells\"><span title=\"Spanish artist (1845-1914)\">Salvador Martínez Cubells</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "Retrato del célebre guerrillero y militar español <b><a href=\"https://es.wikipedia.org/wiki/Juan_Mart%C3%ADn_D%C3%ADez\" class=\"extiw\" title=\"es:Juan Martín Díez\">Juan Martín Díez</a></b> (1775-1825), apodado <i>El Empecinado</i> y ejecutado en 1825 por sus ideas liberales.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "circa 1881<div style=\"display: none;\">date QS:P571,+1881-00-00T00:00:00Z/9,P1480,Q5727902</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\">Self-photographed</span>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table cellspacing=\"8\" cellpadding=\"0\" style=\"clear:both; margin:0.5em auto; background-color: var(--background-color-interactive, #f0f0f0); color: inherit; border: 2px solid var(--border-color-subtle, #e0e0e0); width:100%;\" class=\"layouttemplate\" dir=\"ltr\" lang=\"en\">\n<tbody><tr>\n<td>\n<div class=\"center\">This is a faithful photographic reproduction of a two-dimensional, <a href=\"//commons.wikimedia.org/wiki/Public_domain\" class=\"mw-redirect\" title=\"Public domain\">public domain</a> work of art. The work of art itself is in the public domain for the following reason:</div>\n<div dir=\"auto\">\n<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td>\n<p>The author died in 1914, so this work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"en:public domain\">public domain</a></b> in its country of origin and other countries and areas where the <a href=\"https://en.wikipedia.org/wiki/List_of_countries%27_copyright_lengths\" class=\"extiw\" title=\"w:List of countries' copyright lengths\">copyright term</a> is the author's <b>life plus 100 years or fewer</b>.\n</p>\n<hr>\n<p>This work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"en:public domain\">public domain</a></b> in the <a href=\"https://en.wikipedia.org/wiki/United_States\" class=\"extiw\" title=\"en:United States\">United States</a> because it was <a href=\"//commons.wikimedia.org/wiki/Commons:Publication\" title=\"Commons:Publication\">published</a> (or registered with the <a href=\"https://en.wikipedia.org/wiki/United_States_Copyright_Office\" class=\"extiw\" title=\"en:United States Copyright Office\">U.S. Copyright Office</a>) before January 1, 1931.\n</p>\n</td></tr>\n<tr>\n<td colspan=\"2\" style=\"text-align:center;font-size:x-small;line-height:140%;\"><a href=\"https://creativecommons.org/publicdomain/mark/1.0/deed.en\" class=\"extiw\" title=\"ccorg:publicdomain/mark/1.0/deed.en\">This file has been identified as being free of known restrictions under copyright law, including all related and neighboring rights.</a>\n</td></tr></tbody></table><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/publicdomain/mark/1.0/</span><span class=\"licensetpl_short\" style=\"display:none;\">PDM</span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Public Domain Mark 1.0</span><span class=\"licensetpl_link_req\" style=\"display:none;\">false</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">false</span></div>\n<div class=\"center\">The official position taken by the Wikimedia Foundation is that \"<i>faithful reproductions of two-dimensional public domain works of art are public domain</i>\".<br><b>This photographic reproduction is therefore also considered to be in the public domain in the United States.</b> In other jurisdictions, re-use of this content may be restricted; <b>see <a href=\"//commons.wikimedia.org/wiki/Commons:Reuse_of_PD-Art_photographs\" title=\"Commons:Reuse of PD-Art photographs\">Reuse of PD-Art photographs</a> for details.</b></div> \n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:KIISprawiedliwy.jpg": {
+        "pageid": 181109459,
+        "ns": 6,
+        "title": "File:KIISprawiedliwy.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/KIISprawiedliwy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:KIISprawiedliwy.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/181109459",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-01-02 14:32:32",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "KIISprawiedliwy",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Slab of Orants|Casimir II of Poland in art",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Casimir II the Just (close up) from the Slab of Orants",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2013-05-18",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a class=\"external free\" href=\"https://commons.wikimedia.org/wiki/File:Muzeum_i_bazylika_w_Wi%C5%9Blicy_1.JPG\">https://commons.wikimedia.org/wiki/File:Muzeum_i_bazylika_w_Wi%C5%9Blicy_1.JPG</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Lollencja\" title=\"User:Lollencja\">User:Lollencja</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Konrad I Oleśnicki.JPG": {
+        "pageid": 1161841,
+        "ns": 6,
+        "title": "File:Konrad I Oleśnicki.JPG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Konrad_I_Ole%C5%9Bnicki.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Konrad_I_Ole%C5%9Bnicki.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/1161841",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2006-09-11 07:49:02",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Konrad I Oleśnicki",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Conrad I, Duke of Oleśnica|Files with no machine-readable author|Files with no machine-readable source|Poland under the Piast Dynasty|PD-Art (PD-old-70)|PD-Art (PD-old default)|CC-PD-Mark|Artworks missing infobox template|PD-Art missing SDC copyright status|PD-old missing SDC copyright status",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Leszek Biały (1194-1226).jpg": {
+        "pageid": 191907685,
+        "ns": 6,
+        "title": "File:Leszek Biały (1194-1226).jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Leszek_Bia%C5%82y_%281194-1226%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Leszek_Bia%C5%82y_(1194-1226).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/191907685",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-05-13 14:05:08",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Leszek Biały (1194-1226)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Author died more than 70 years ago public domain images|PD US expired|CC-PD-Mark|PD-old missing SDC copyright status|PD-US missing SDC copyright status|All media needing categories as of 2026|Media needing categories as of 13 May 2026",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Leszek Biały (1194-1226)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1913",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://artvee.com/dl/leszek-bialy-1194-1226#00\">https://artvee.com/dl/leszek-bialy-1194-1226#00</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Jan Matejko",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Manuel Lorenzo, Military and Governor of Santiago De Cuba, by Antonio María Esquivel.jpg": {
+        "pageid": 73418847,
+        "ns": 6,
+        "title": "File:Manuel Lorenzo, Military and Governor of Santiago De Cuba, by Antonio María Esquivel.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Manuel_Lorenzo%2C_Military_and_Governor_of_Santiago_De_Cuba%2C_by_Antonio_Mar%C3%ADa_Esquivel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Manuel_Lorenzo,_Military_and_Governor_of_Santiago_De_Cuba,_by_Antonio_Mar%C3%ADa_Esquivel.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/73418847",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-12-03 03:13:21",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Manuel Lorenzo, Military and Governor of Santiago De Cuba, by Antonio María Esquivel",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD-old-100-expired|PD-Art (PD-old-auto-expired)|CC-PD-Mark|Paintings without Wikidata item|PD-Art missing SDC copyright status|PD-old missing SDC copyright status|Male portrait paintings by Antonio María Esquivel",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Antonio_Mar%C3%ADa_Esquivel\" class=\"extiw\" title=\"w:en:Antonio María Esquivel\"><span title=\"Spanish painter (1806-1857)\">Antonio María Esquivel</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "Manuel Lorenzo, Military and Governor of Santiago De Cuba",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "19<sup>th</sup> century<div style=\"display: none;\">date QS:P571,+1850-00-00T00:00:00Z/7</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.ansorena.com/lotes/2017/06/77\">Ansorena</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Mariano brandi-Retrato de Juan Palarea.jpg": {
+        "pageid": 65531361,
+        "ns": 6,
+        "title": "File:Mariano brandi-Retrato de Juan Palarea.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Mariano_brandi-Retrato_de_Juan_Palarea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Mariano_brandi-Retrato_de_Juan_Palarea.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/65531361",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-01-14 23:37:23",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Mariano brandi-Retrato de Juan Palarea",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Juan Palarea y Blanes|Mariano Brandi|Collections of the Biblioteca Nacional de España",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Retrato de Juan Palarea, Aguafuerte y buril de Mariano Brandi. Inscripción: D.N JUAN PALAREA / El Medico / Coronel de los Reales Exercitos.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "between 1814 and 1819<div style=\"display: none;\">date QS:P,+1814-00-00T00:00:00Z/8,P1319,+1814-00-00T00:00:00Z/9,P1326,+1819-00-00T00:00:00Z/9</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://bdh.bne.es/bnesearch/detalle/bdh0000036711\">https://bdh.bne.es/bnesearch/detalle/bdh0000036711</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Mariano Brandi (grabado), Zacarías González Velázquez (dibujo)-Biblioteca Nacional de España",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Mariano brandi-Retrato de Julián Sánchez el Charro.jpg": {
+        "pageid": 65531727,
+        "ns": 6,
+        "title": "File:Mariano brandi-Retrato de Julián Sánchez el Charro.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Mariano_brandi-Retrato_de_Juli%C3%A1n_S%C3%A1nchez_el_Charro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Mariano_brandi-Retrato_de_Juli%C3%A1n_S%C3%A1nchez_el_Charro.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/65531727",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-01-14 23:57:53",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Mariano brandi-Retrato de Julián Sánchez el Charro",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Mariano Brandi|Fur fashion in 1816|Collections of the Biblioteca Nacional de España|Spanish Army uniforms (19th century)|Male uniform pelisses in art|Spanish Army Cavalry Branch|Spanish Army in art|Julián Sánchez García",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Retrato de Julián Sánchez, el Charro, Grabado de Mariano Brandi. Inscripción: Dn. Julián Sánchez, Brigadier de los Rs. Exércitos. Madrid, Biblioteca Nacional",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "between 1814 and 1819<div style=\"display: none;\">date QS:P,+1814-00-00T00:00:00Z/8,P1319,+1814-00-00T00:00:00Z/9,P1326,+1819-00-00T00:00:00Z/9</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://bdh.bne.es/bnesearch/detalle/bdh0000037134\">http://bdh.bne.es/bnesearch/detalle/bdh0000037134</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Mariano Brandi (grabado)-Biblioteca Nacional de España",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Merino.JPG": {
+        "pageid": 87810673,
+        "ns": 6,
+        "title": "File:Merino.JPG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Jer%C3%B3nimo_Merino%2C_1846.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Jer%C3%B3nimo_Merino,_1846.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/7604291",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2009-08-19 21:45:09",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jerónimo Merino, 1846",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Jerónimo Merino|Generals of Spain|Carlists|PD Old|CC-PD-Mark|Galería Militar Contemporánea (portraits)|PD-old missing SDC copyright status|Art works by José Vallejo y Galeazo",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Spanish priest Jerónimo Merino",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1846",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Galería militar contemporánea, Antonio Pirala",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Propiedad Antonio Pirala",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Mieszko IV.JPG": {
+        "pageid": 5525583,
+        "ns": 6,
+        "title": "File:Mieszko IV.JPG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Mieszko_IV.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Mieszko_IV.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/5525583",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2008-12-18 19:34:26",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Mieszko IV",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Mieszko IV of Poland|PD Old|Template Unknown (author)|CC-PD-Mark|PD-old missing SDC copyright status",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Mieszko Plątonogi",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "17<sup>th</sup> century<div style=\"display: none;\">date QS:P,+1650-00-00T00:00:00Z/7</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Norbert Mika Mieszko syn Władysława II Wygnańca",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Henryk II Pobożny.jpg": {
+        "pageid": 65471454,
+        "ns": 6,
+        "title": "File:Henryk II Pobożny.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Henryk_II_Pobo%C5%BCny.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Henryk_II_Pobo%C5%BCny.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/65471454",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-01-13 10:14:41",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Henryk II Pobożny",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Artworks without Wikidata item|PD-old-100-expired|PD-Art (PD-old-auto-expired)|Engraved portraits of monarchs|CC-PD-Mark|18th-century engraved portraits of standing men at full length|PD-Art missing SDC copyright status|PD-old missing SDC copyright status|18th-century copper engravings|Henry II of Poland in engravings|Works by Bartłomiej Strachowski",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q20030742\" class=\"extiw\" title=\"d:Q20030742\">Bartłomiej Strachowski</a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "Henry II the Pious (1196/1207-1241), of the Silesian line of the Piast dynasty, Duke of Poland and Duke of Silesia",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1733<div style=\"display: none;\">date QS:P571,+1733-00-00T00:00:00Z/9</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "with: Georg Thebesius, <i>Liegnitzische Jahr-Bücher [...]</i>, Jauer 1733",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table cellspacing=\"8\" cellpadding=\"0\" style=\"clear:both; margin:0.5em auto; background-color: var(--background-color-interactive, #f0f0f0); color: inherit; border: 2px solid var(--border-color-subtle, #e0e0e0); width:100%;\" class=\"layouttemplate\" dir=\"ltr\" lang=\"en\">\n<tbody><tr>\n<td>\n<div class=\"center\">This is a faithful photographic reproduction of a two-dimensional, <a href=\"//commons.wikimedia.org/wiki/Public_domain\" class=\"mw-redirect\" title=\"Public domain\">public domain</a> work of art. The work of art itself is in the public domain for the following reason:</div>\n<div dir=\"auto\">\n<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td>\n<p>The author died in 1759, so this work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"en:public domain\">public domain</a></b> in its country of origin and other countries and areas where the <a href=\"https://en.wikipedia.org/wiki/List_of_countries%27_copyright_lengths\" class=\"extiw\" title=\"w:List of countries' copyright lengths\">copyright term</a> is the author's <b>life plus 100 years or fewer</b>.\n</p>\n<hr>\n<p>This work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"en:public domain\">public domain</a></b> in the <a href=\"https://en.wikipedia.org/wiki/United_States\" class=\"extiw\" title=\"en:United States\">United States</a> because it was <a href=\"//commons.wikimedia.org/wiki/Commons:Publication\" title=\"Commons:Publication\">published</a> (or registered with the <a href=\"https://en.wikipedia.org/wiki/United_States_Copyright_Office\" class=\"extiw\" title=\"en:United States Copyright Office\">U.S. Copyright Office</a>) before January 1, 1931.\n</p>\n</td></tr>\n<tr>\n<td colspan=\"2\" style=\"text-align:center;font-size:x-small;line-height:140%;\"><a href=\"https://creativecommons.org/publicdomain/mark/1.0/deed.en\" class=\"extiw\" title=\"ccorg:publicdomain/mark/1.0/deed.en\">This file has been identified as being free of known restrictions under copyright law, including all related and neighboring rights.</a>\n</td></tr></tbody></table><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/publicdomain/mark/1.0/</span><span class=\"licensetpl_short\" style=\"display:none;\">PDM</span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Public Domain Mark 1.0</span><span class=\"licensetpl_link_req\" style=\"display:none;\">false</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">false</span></div>\n<div class=\"center\">The official position taken by the Wikimedia Foundation is that \"<i>faithful reproductions of two-dimensional public domain works of art are public domain</i>\".<br><b>This photographic reproduction is therefore also considered to be in the public domain in the United States.</b> In other jurisdictions, re-use of this content may be restricted; <b>see <a href=\"//commons.wikimedia.org/wiki/Commons:Reuse_of_PD-Art_photographs\" title=\"Commons:Reuse of PD-Art photographs\">Reuse of PD-Art photographs</a> for details.</b></div> \n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Jan Matejko, Przemysł II.jpg": {
+        "pageid": 3001559,
+        "ns": 6,
+        "title": "File:Jan Matejko, Przemysł II.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Jan_Matejko%2C_Przemys%C5%82_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Jan_Matejko,_Przemys%C5%82_II.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/3001559",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2007-10-31 22:17:19",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jan Matejko, Przemysł II",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD Old|CC-PD-Mark|PD-old missing SDC copyright status|Template Unknown (source)|Przemysł II of Poland in drawings|The Kings and Dukes of Poland (color)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Przemysł II, król Polski. Wg Jana Matejki.",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Unknown source<span style=\"display: none;\">Unknown source</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "The original uploader was <a href=\"https://en.wikipedia.org/wiki/pl:User:Pawe%C5%82_II_z_Piast%C3%B3w\" class=\"extiw\" title=\"w:pl:User:Paweł II z Piastów\">Paweł II z Piastów</a> at <a href=\"https://en.wikipedia.org/wiki/pl:\" class=\"extiw\" title=\"w:pl:\">Polish Wikipedia</a>.. Painting by Jan Matejko.",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Juan Martín Díez, el Empecinado by Goya.jpg": {
+        "pageid": 321286,
+        "ns": 6,
+        "title": "File:Juan Martín Díez, el Empecinado by Goya.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Juan_Mart%C3%ADn_D%C3%ADez%2C_el_Empecinado_by_Goya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Juan_Mart%C3%ADn_D%C3%ADez,_el_Empecinado_by_Goya.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/321286",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-01-30 21:57:08",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nJuan Martín Díez, el Empecinado</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Juan Martín Díez|PD-old-100-expired|PD-Art (PD-old-auto-expired)|Artworks with Wikidata item|CC-PD-Mark|Male portrait paintings by Francisco de Goya|Males with red coats in art|1810s portrait paintings from Spain (male)|19th-century portrait paintings of men with red clothing|Artworks digital representation of 2D work|Paintings by Francisco Goya in private collections|1809 paintings by Francisco de Goya",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Francisco_Goya\" class=\"extiw\" title=\"w:en:Francisco Goya\"><span title=\"Spanish painter and printmaker (1746–1828)\">Francisco Goya</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "An oil-on-canvas work of <a href=\"https://en.wikipedia.org/wiki/Juan_Mart%C3%ADn_D%C3%ADez\" class=\"extiw\" title=\"en:Juan Martín Díez\">en:Juan Martín Díez</a> titled <i>El Empecinado</i> (Díez's nom de guerre: The Stubborn -praise for tenacity-).",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "between circa 1814 and circa 1815<div style=\"display: none;\">date QS:P571,+1814-00-00T00:00:00Z/8,P1319,+1814-00-00T00:00:00Z/9,P1326,+1815-00-00T00:00:00Z/9,P1480,Q5727902</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.napoleon-series.org/research/bibliographic/c_art9.html\">http://www.napoleon-series.org/research/bibliographic/c_art9.html</a> Copied from <a rel=\"nofollow\" class=\"external free\" href=\"http://www.abcgallery.com/G/goya/goya23.html\">http://www.abcgallery.com/G/goya/goya23.html</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Kazimierz Sprawiedliwy (1177-1194).jpg": {
+        "pageid": 191907814,
+        "ns": 6,
+        "title": "File:Kazimierz Sprawiedliwy (1177-1194).jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Kazimierz_Sprawiedliwy_%281177-1194%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kazimierz_Sprawiedliwy_(1177-1194).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/191907814",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-05-13 14:08:20",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kazimierz Sprawiedliwy (1177-1194)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Casimir II of Poland|Author died more than 70 years ago public domain images|PD US expired|CC-PD-Mark|PD-old missing SDC copyright status|PD-US missing SDC copyright status",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Kazimierz Sprawiedliwy (1177-1194)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1913",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://artvee.com/dl/kazimierz-sprawiedliwy-1177-1194#00\">https://artvee.com/dl/kazimierz-sprawiedliwy-1177-1194#00</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Jan Matejko",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Konrad I Mazowiecki.jpg": {
+        "pageid": 788484,
+        "ns": 6,
+        "title": "File:Konrad I Mazowiecki.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Konrad_I_Mazowiecki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Konrad_I_Mazowiecki.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/788484",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2006-07-25 13:43:33",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Konrad I Mazowiecki",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "The Kings and Dukes of Poland by Jan Matejko|Author died more than 100 years ago public domain images|CC-PD-Mark|Portrait drawings of men|Konrad I of Masovia in drawings|PD-old missing SDC copyright status|Wikiszkoła - Piastowie",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/en:Konrad_I_of_Masovia\" class=\"extiw\" title=\"w:en:Konrad I of Masovia\">Konrad I of Masovia</a>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Jan Matejko",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Jan_Matejko\" class=\"extiw\" title=\"w:en:Jan Matejko\"><span title=\"Polish painter (1838–1893)\">Jan Matejko</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Przemysł II of Poland.jpg": {
+        "pageid": 75239273,
+        "ns": 6,
+        "title": "File:Przemysł II of Poland.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Przemys%C5%82_II_of_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Przemys%C5%82_II_of_Poland.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/75239273",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-12-21 19:13:39",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Przemysł II of Poland",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Jan Matejko|PD-old-100-expired|PD-Art (PD-old-100-expired)|CC-PD-Mark|Przemysł II of Poland in drawings|The Kings and Dukes of Poland (color)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Przemysl II",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "19th century",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a class=\"external free\" href=\"https://upload.wikimedia.org/wikipedia/commons/archive/b/ba/20181125131640%21Przemysl_II.jpg\">https://upload.wikimedia.org/wikipedia/commons/archive/b/ba/20181125131640%21Przemysl_II.jpg</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Jan_Matejko\" class=\"extiw\" title=\"w:en:Jan Matejko\"><span title=\"Polish painter (1838–1893)\">Jan Matejko</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Władysław Odonic.jpg": {
+        "pageid": 70815241,
+        "ns": 6,
+        "title": "File:Władysław Odonic.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/W%C5%82adys%C5%82aw_Odonic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:W%C5%82adys%C5%82aw_Odonic.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/70815241",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-07-13 14:05:20",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Władysław Odonic",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Władysław Odonic|Images contributed by the National Library in Warsaw|PD-old-70-expired|Patrimonium (project)|CC-PD-Mark|PD-old missing SDC copyright status|Images contributed by the National Library in Warsaw - portraits|Images contributed by the National Library in Warsaw - military",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Władysław Odonic, rysunek Jana Matejki na pocztówce, wyd. w 1939 r.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1939-01-05",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://polona.pl/item/wladyslaw-odonicz-1196-1239-ksiaze-wielkopolski-wnuk-mieszka-starego,NzU3MDczMTI/0/#info:metadata\">Polona.pl</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Jan Matejko",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Boleslaw V Wstydliwy (275084).jpg": {
+        "pageid": 155016052,
+        "ns": 6,
+        "title": "File:Boleslaw V Wstydliwy (275084).jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Boleslaw_V_Wstydliwy_%28275084%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Boleslaw_V_Wstydliwy_(275084).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/155016052",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-11-08 12:34:18",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Boleslaw V Wstydliwy (275084)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Images contributed by the National Library in Warsaw|PD-old-100-expired|Extracted images|CC-PD-Mark|Boleslaus V of Poland in drawings|Files from Polona|Images from \"Królowie i książęta. Rysunki Jana Matejki\" (1893)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Bolesław V the Chaste",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "circa 1893<div style=\"display: none;\">date QS:P,+1893-00-00T00:00:00Z/9,P1480,Q5727902</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:National_Library_of_Poland\" class=\"extiw\" title=\"w:en:National Library of Poland\"><span title=\"national library\">National Library of Poland</span></a>\n</bdi>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Jan_Matejko\" class=\"extiw\" title=\"w:en:Jan Matejko\"><span title=\"Polish painter (1838–1893)\">Jan Matejko</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td>\n<p>The author died in 1893, so this work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"en:public domain\">public domain</a></b> in its country of origin and other countries and areas where the <a href=\"https://en.wikipedia.org/wiki/List_of_countries%27_copyright_lengths\" class=\"extiw\" title=\"w:List of countries' copyright lengths\">copyright term</a> is the author's <b>life plus 100 years or fewer</b>.\n</p>\n<hr>\n<p>This work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"en:public domain\">public domain</a></b> in the <a href=\"https://en.wikipedia.org/wiki/United_States\" class=\"extiw\" title=\"en:United States\">United States</a> because it was <a href=\"//commons.wikimedia.org/wiki/Commons:Publication\" title=\"Commons:Publication\">published</a> (or registered with the <a href=\"https://en.wikipedia.org/wiki/United_States_Copyright_Office\" class=\"extiw\" title=\"en:United States Copyright Office\">U.S. Copyright Office</a>) before January 1, 1931.\n</p>\n</td></tr>\n<tr>\n<td colspan=\"2\" style=\"text-align:center;font-size:x-small;line-height:140%;\"><a href=\"https://creativecommons.org/publicdomain/mark/1.0/deed.en\" class=\"extiw\" title=\"ccorg:publicdomain/mark/1.0/deed.en\">This file has been identified as being free of known restrictions under copyright law, including all related and neighboring rights.</a>\n</td></tr></tbody></table><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/publicdomain/mark/1.0/</span><span class=\"licensetpl_short\" style=\"display:none;\">PDM</span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Public Domain Mark 1.0</span><span class=\"licensetpl_link_req\" style=\"display:none;\">false</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">false</span>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Codex Manesse Heinrich von Breslau.jpg": {
+        "pageid": 193477,
+        "ns": 6,
+        "title": "File:Codex Manesse Heinrich von Breslau.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Codex_Manesse_Heinrich_von_Breslau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Codex_Manesse_Heinrich_von_Breslau.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/193477",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-03-15 16:44:40",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Codex Manesse Heinrich von Breslau",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Hennins|Eagles in heraldry|Meister des Codex Manesse (Nachtragsmaler I)|Author died more than 100 years ago public domain images|Mi-Parti|Gugel|Flower crowns in art|CC-PD-Mark|Dimensions of people|Squirrel (clothing) in art|Images by Skot|Roses in medieval miniatures|Henry IV of Silesia in miniature|Illustrations of love",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/Codex_Manesse\" title=\"Codex Manesse\">Codex Manesse</a>, fol. 11v, Herzog <a href=\"https://de.wikipedia.org/wiki/Heinrich_IV._(Schlesien)\" class=\"extiw\" title=\"de:Heinrich IV. (Schlesien)\">Heinrich von Breslau</a> (wahrscheinlich Heinrich IV. von Schlesien)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "between 1305 and 1340<div style=\"display: none;\">date QS:P,+1350-00-00T00:00:00Z/7,P1319,+1305-00-00T00:00:00Z/9,P1326,+1340-00-00T00:00:00Z/9</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://digi.ub.uni-heidelberg.de/diglit/cpg848/0018\">http://digi.ub.uni-heidelberg.de/diglit/cpg848/0018</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q59285623\" class=\"extiw\" title=\"d:Q59285623\"><span title=\"German painter\">Master of the Codex Manesse (Additional Painter I)</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Henryk II Pobożny (Hedwig Codex).jpg": {
+        "pageid": 108828535,
+        "ns": 6,
+        "title": "File:Henryk II Pobożny (Hedwig Codex).jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Henryk_II_Pobo%C5%BCny_%28Hedwig_Codex%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Henryk_II_Pobo%C5%BCny_(Hedwig_Codex).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/108828535",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-08-18 07:41:51",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Henryk II Pobożny (Hedwig Codex)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "MS. LUDWIG XI 7 (Getty museum) - Hedwig Codex|PD-old-70-expired|Template Unknown (author)|CC-PD-Mark|PD-old missing SDC copyright status|Henry II of Poland in paintings",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Excerpt from the \"Saint Hedwig's family\" folio, Hedwig Codex, c. 1353.\nHenry II of Poland stands in the center, holding a shield with the crest of Silesia.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1353",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "J. Paul Getty Museum",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "File:Władysław II (Wizerunki książąt i królów polskich).jpg": {
+        "pageid": 50192272,
+        "ns": 6,
+        "title": "File:Władysław II (Wizerunki książąt i królów polskich).jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/W%C5%82adys%C5%82aw_II_%28Wizerunki_ksi%C4%85%C5%BC%C4%85t_i_kr%C3%B3l%C3%B3w_polskich%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:W%C5%82adys%C5%82aw_II_(Wizerunki_ksi%C4%85%C5%BC%C4%85t_i_kr%C3%B3l%C3%B3w_polskich).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/50192272",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-07-16 22:41:10",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Władysław II (Wizerunki książąt i królów polskich)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Wladislaus II of Silesia|Wizerunki książąt i królów polskich|Ksawery Pillati|PD-old-70-expired|Extracted images|CC-PD-Mark|PD-old missing SDC copyright status",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "ilustracja z książki „Wizerunki książąt i królów polskich“",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1888",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "This image has been <b>extracted</b> from another file",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Ksawery Pilati (1843-1902)",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

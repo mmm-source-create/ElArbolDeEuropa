@@ -1,0 +1,29 @@
+{
+ "ODONPOZ": {
+  "padre": "MIESZKO3POL"
+ },
+ "KONRAD1MAZ": {
+  "padre": "CASIMIRO2POL",
+  "madre": "HELENACRACOVIA"
+ },
+ "BOLESLAO5CRAC": {
+  "padre": "LESZEKBLANCO",
+  "madre": "GRZYMISLAWACRAC"
+ },
+ "SALOMEACRAC": {
+  "padre": "LESZEKBLANCO",
+  "madre": "GRZYMISLAWACRAC"
+ },
+ "ZIEMOMYSLKUY": {
+  "madre": "CONSTANZASILESIAKUY"
+ },
+ "LADI1": {
+  "madre": "EUFROSINAOPOLE"
+ },
+ "CASIM1KUY": {
+  "conyuges": [
+   "CONSTANZASILESIAKUY",
+   "EUFROSINAOPOLE"
+  ]
+ }
+}

@@ -1,3 +1,4 @@
+import SILESIAN_DUCHIES from '../../data/silesianDuchies.json' with {type:'json'};
 import {AVIGNON_642} from './avignon642.js';
 import {GALICIA_VOLHYNIA_6311} from './galicia6311.js';
 import germanSwiss from './german-swiss.js';
@@ -29,6 +30,6 @@ const reviewedGermanSwiss = Object.fromEntries(Object.entries(germanSwiss).map((
   for (const event of entry.evolucion) events.set(event.anio,event);
   return [name,{...previous[name],...entry,evolucion:[...events.values()].sort((a,b) => a.anio-b.anio)}];
 }));
-export const HISTORIA_TERRITORIOS = Object.freeze({...previous,...reviewedGermanSwiss,...germanyCompletion,'Galicia-Volinia':GALICIA_VOLHYNIA_6311,'Consulado de Aviñón':AVIGNON_642});
+export const HISTORIA_TERRITORIOS = Object.freeze({...Object.fromEntries(SILESIAN_DUCHIES.map(d=>[d.name,{resumen:d.note,evolucion:[]} ])),...previous,...reviewedGermanSwiss,...germanyCompletion,'Galicia-Volinia':GALICIA_VOLHYNIA_6311,'Consulado de Aviñón':AVIGNON_642});
 
 export { FUENTES_TERRITORIOS } from "../sources.js";

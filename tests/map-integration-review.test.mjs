@@ -57,16 +57,17 @@ test('Great Britain and Hanover share the British colour, not the fallback grey;
  }
 });
 
-test('personal maps show composite monarchies whole, with Portugal and the Burgundian inheritance apart',()=>{
+test('personal maps distinguish the administrations within composite monarchies',()=>{
  const philip=personalColors('FEL2ESP',1585);
- assert.deepEqual(philip,new Set([REINO_COLOR.España,REINO_COLOR.Portugal,BURGUNDIAN_COLOR]));
- assert.equal(personalColors('LEOP1HRE',1690).size,1);
+ for(const t of ['Castilla','Aragón','Portugal','Nápoles'])assert(philip.has(REINO_COLOR[t]),t);
+ assert(philip.has(BURGUNDIAN_COLOR));
+ assert(personalColors('LEOP1HRE',1690).size>1);
  assert.equal(personalColors('FREDWIL2PRU',1789).size,1);
  assert.deepEqual(personalColors('CHRISTIAN7DEN',1772),new Set([REINO_COLOR.Dinamarca,colorTerritorioEnMapa(by.get('CHRISTIAN7DEN'),'Schleswig',1772)]));
  // From 1773 Holstein is his as an imperial duchy outside the Denmark-Norway rule.
  assert.deepEqual(personalColors('CHRISTIAN7DEN',1789),new Set([REINO_COLOR.Dinamarca,...['Schleswig','Holstein'].map(t=>colorTerritorioEnMapa(by.get('CHRISTIAN7DEN'),t,1789))]));
  assert.notEqual(colorTerritorioEnMapa(by.get('CHRISTIAN7DEN'),'Holstein',1789),REINO_COLOR.Dinamarca);
- assert.deepEqual(personalColors('MARIATERESAHAB',1750),new Set([REINO_COLOR.Austria,BURGUNDIAN_COLOR]));
+ for(const c of [REINO_COLOR.Austria,REINO_COLOR.Hungría,BURGUNDIAN_COLOR])assert(personalColors('MARIATERESAHAB',1750).has(c));
  // Transient personal unions keep their crowns apart, as Portugal does.
  assert.notEqual(colorTerritorioEnMapa(by.get('LUIS1'),'Polonia',1375),colorTerritorioEnMapa(by.get('LUIS1'),'Hungría',1375));
  assert.notEqual(colorTerritorioEnMapa(by.get('JACOBO1ING'),'Escocia',1610),colorTerritorioEnMapa(by.get('JACOBO1ING'),'Inglaterra',1610));

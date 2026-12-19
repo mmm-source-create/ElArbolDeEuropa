@@ -1,0 +1,1562 @@
+{
+ "person:WLADYSLAW2EXILIO:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "WŁADYSŁAW II (1105–30 May 1159), son of Bolesław III and Zbislava; wife Agnes of Austria; expelled in 1146.",
+    "locatorEn": "WŁADYSŁAW II (1105–30 May 1159), son of Bolesław III and Zbislava; wife Agnes of Austria; expelled in 1146."
+   }
+  ]
+ },
+ "person:WLADYSLAW2EXILIO:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "WŁADYSŁAW II (1105–30 May 1159), son of Bolesław III and Zbislava; wife Agnes of Austria; expelled in 1146.",
+    "locatorEn": "WŁADYSŁAW II (1105–30 May 1159), son of Bolesław III and Zbislava; wife Agnes of Austria; expelled in 1146."
+   }
+  ]
+ },
+ "person:WLADYSLAW2EXILIO:spouse:AGNESAUSTRIAPOL": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "WŁADYSŁAW II (1105–30 May 1159), son of Bolesław III and Zbislava; wife Agnes of Austria; expelled in 1146.",
+    "locatorEn": "WŁADYSŁAW II (1105–30 May 1159), son of Bolesław III and Zbislava; wife Agnes of Austria; expelled in 1146."
+   }
+  ]
+ },
+ "person:WLADYSLAW2EXILIO:government:Ducado de Cracovia:1138:1146:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "WŁADYSŁAW II (1105–30 May 1159), son of Bolesław III and Zbislava; wife Agnes of Austria; expelled in 1146.",
+    "locatorEn": "WŁADYSŁAW II (1105–30 May 1159), son of Bolesław III and Zbislava; wife Agnes of Austria; expelled in 1146."
+   }
+  ]
+ },
+ "person:WLADYSLAW2EXILIO:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "WŁADYSŁAW II (1105–30 May 1159), son of Bolesław III and Zbislava; wife Agnes of Austria; expelled in 1146.",
+    "locatorEn": "WŁADYSŁAW II (1105–30 May 1159), son of Bolesław III and Zbislava; wife Agnes of Austria; expelled in 1146."
+   }
+  ]
+ },
+ "person:AGNESAUSTRIAPOL:spouse:WLADYSLAW2EXILIO": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "AGNES of Austria, daughter of Leopold III and Agnes of Germany; wife of Władysław II; death 24/25 Jan 1160/63.",
+    "locatorEn": "AGNES of Austria, daughter of Leopold III and Agnes of Germany; wife of Władysław II; death 24/25 Jan 1160/63."
+   }
+  ]
+ },
+ "person:BOLESLAO1ALTO:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLESLAW I ([1127]–8 Dec 1201), son of Władysław II and Agnes; restored 1163; Henry I was born to his second wife Christina.",
+    "locatorEn": "BOLESLAW I ([1127]–8 Dec 1201), son of Władysław II and Agnes; restored 1163; Henry I was born to his second wife Christina."
+   }
+  ]
+ },
+ "person:BOLESLAO1ALTO:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLESLAW I ([1127]–8 Dec 1201), son of Władysław II and Agnes; restored 1163; Henry I was born to his second wife Christina.",
+    "locatorEn": "BOLESLAW I ([1127]–8 Dec 1201), son of Władysław II and Agnes; restored 1163; Henry I was born to his second wife Christina."
+   }
+  ]
+ },
+ "person:BOLESLAO1ALTO:spouse:CRISTINASILESIA": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLESLAW I ([1127]–8 Dec 1201), son of Władysław II and Agnes; restored 1163; Henry I was born to his second wife Christina.",
+    "locatorEn": "BOLESLAW I ([1127]–8 Dec 1201), son of Władysław II and Agnes; restored 1163; Henry I was born to his second wife Christina."
+   }
+  ]
+ },
+ "person:BOLESLAO1ALTO:government:Ducado de Wrocław:1163:1201:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLESLAW I ([1127]–8 Dec 1201), son of Władysław II and Agnes; restored 1163; Henry I was born to his second wife Christina.",
+    "locatorEn": "BOLESLAW I ([1127]–8 Dec 1201), son of Władysław II and Agnes; restored 1163; Henry I was born to his second wife Christina."
+   }
+  ]
+ },
+ "person:BOLESLAO1ALTO:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLESLAW I ([1127]–8 Dec 1201), son of Władysław II and Agnes; restored 1163; Henry I was born to his second wife Christina.",
+    "locatorEn": "BOLESLAW I ([1127]–8 Dec 1201), son of Władysław II and Agnes; restored 1163; Henry I was born to his second wife Christina."
+   }
+  ]
+ },
+ "person:CRISTINASILESIA:spouse:BOLESLAO1ALTO": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "CHRISTINA, second wife of Bolesław I; mother of Heinrich I; proposed parentages are uncertain.",
+    "locatorEn": "CHRISTINA, second wife of Bolesław I; mother of Heinrich I; proposed parentages are uncertain."
+   }
+  ]
+ },
+ "person:ENRIQUE1BARBUDO:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH ([1165/70]–Krosno 19 Mar 1238); Duke of Lower Silesia from 1201; wife Hedwig; father of Henry II.",
+    "locatorEn": "HEINRICH ([1165/70]–Krosno 19 Mar 1238); Duke of Lower Silesia from 1201; wife Hedwig; father of Henry II."
+   }
+  ]
+ },
+ "person:ENRIQUE1BARBUDO:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH ([1165/70]–Krosno 19 Mar 1238); Duke of Lower Silesia from 1201; wife Hedwig; father of Henry II.",
+    "locatorEn": "HEINRICH ([1165/70]–Krosno 19 Mar 1238); Duke of Lower Silesia from 1201; wife Hedwig; father of Henry II."
+   }
+  ]
+ },
+ "person:ENRIQUE1BARBUDO:spouse:EDUVIGESANDECHS": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH ([1165/70]–Krosno 19 Mar 1238); Duke of Lower Silesia from 1201; wife Hedwig; father of Henry II.",
+    "locatorEn": "HEINRICH ([1165/70]–Krosno 19 Mar 1238); Duke of Lower Silesia from 1201; wife Hedwig; father of Henry II."
+   }
+  ]
+ },
+ "person:ENRIQUE1BARBUDO:government:Ducado de Wrocław:1201:1238:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH ([1165/70]–Krosno 19 Mar 1238); Duke of Lower Silesia from 1201; wife Hedwig; father of Henry II.",
+    "locatorEn": "HEINRICH ([1165/70]–Krosno 19 Mar 1238); Duke of Lower Silesia from 1201; wife Hedwig; father of Henry II."
+   }
+  ]
+ },
+ "person:ENRIQUE1BARBUDO:government:Ducado de Cracovia:1232:1238:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH ([1165/70]–Krosno 19 Mar 1238); Duke of Lower Silesia from 1201; wife Hedwig; father of Henry II.",
+    "locatorEn": "HEINRICH ([1165/70]–Krosno 19 Mar 1238); Duke of Lower Silesia from 1201; wife Hedwig; father of Henry II."
+   }
+  ]
+ },
+ "person:ENRIQUE1BARBUDO:government:Ducado de Gran Polonia:1234:1238:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH ([1165/70]–Krosno 19 Mar 1238); Duke of Lower Silesia from 1201; wife Hedwig; father of Henry II.",
+    "locatorEn": "HEINRICH ([1165/70]–Krosno 19 Mar 1238); Duke of Lower Silesia from 1201; wife Hedwig; father of Henry II."
+   }
+  ]
+ },
+ "person:ENRIQUE1BARBUDO:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH ([1165/70]–Krosno 19 Mar 1238); Duke of Lower Silesia from 1201; wife Hedwig; father of Henry II.",
+    "locatorEn": "HEINRICH ([1165/70]–Krosno 19 Mar 1238); Duke of Lower Silesia from 1201; wife Hedwig; father of Henry II."
+   }
+  ]
+ },
+ "person:EDUVIGESANDECHS:spouse:ENRIQUE1BARBUDO": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEDWIG von Andechs-Merano, wife of Heinrich I and mother of Heinrich II; died 15 Oct 1243; canonised 1267.",
+    "locatorEn": "HEDWIG von Andechs-Merano, wife of Heinrich I and mother of Heinrich II; died 15 Oct 1243; canonised 1267."
+   }
+  ]
+ },
+ "person:EDUVIGESANDECHS:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEDWIG von Andechs-Merano, wife of Heinrich I and mother of Heinrich II; died 15 Oct 1243; canonised 1267.",
+    "locatorEn": "HEDWIG von Andechs-Merano, wife of Heinrich I and mother of Heinrich II; died 15 Oct 1243; canonised 1267."
+   }
+  ]
+ },
+ "person:MIESZKO4SIL:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MIESZKO, son of Władysław II and Agnes; Racibórz after the partition; Opole from 1202; died 16 May 1211.",
+    "locatorEn": "MIESZKO, son of Władysław II and Agnes; Racibórz after the partition; Opole from 1202; died 16 May 1211."
+   }
+  ]
+ },
+ "person:MIESZKO4SIL:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MIESZKO, son of Władysław II and Agnes; Racibórz after the partition; Opole from 1202; died 16 May 1211.",
+    "locatorEn": "MIESZKO, son of Władysław II and Agnes; Racibórz after the partition; Opole from 1202; died 16 May 1211."
+   }
+  ]
+ },
+ "person:MIESZKO4SIL:government:Ducado de Racibórz:1173:1211:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MIESZKO, son of Władysław II and Agnes; Racibórz after the partition; Opole from 1202; died 16 May 1211.",
+    "locatorEn": "MIESZKO, son of Władysław II and Agnes; Racibórz after the partition; Opole from 1202; died 16 May 1211."
+   }
+  ]
+ },
+ "person:MIESZKO4SIL:government:Ducado de Opole:1202:1211:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MIESZKO, son of Władysław II and Agnes; Racibórz after the partition; Opole from 1202; died 16 May 1211.",
+    "locatorEn": "MIESZKO, son of Władysław II and Agnes; Racibórz after the partition; Opole from 1202; died 16 May 1211."
+   }
+  ]
+ },
+ "person:MIESZKO4SIL:government:Ducado de Cracovia:1210:1211:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MIESZKO, son of Władysław II and Agnes; Racibórz after the partition; Opole from 1202; died 16 May 1211.",
+    "locatorEn": "MIESZKO, son of Władysław II and Agnes; Racibórz after the partition; Opole from 1202; died 16 May 1211."
+   }
+  ]
+ },
+ "person:MIESZKO4SIL:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MIESZKO, son of Władysław II and Agnes; Racibórz after the partition; Opole from 1202; died 16 May 1211.",
+    "locatorEn": "MIESZKO, son of Władysław II and Agnes; Racibórz after the partition; Opole from 1202; died 16 May 1211."
+   }
+  ]
+ },
+ "person:CASIMIRO1OPOLE:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "KASIMIR of Oppeln, son of Mieszko and Ludmilla; wife Viola; sons Mieszko and Wladislaw, daughter Eufrosine; died 13 May 1230.",
+    "locatorEn": "KASIMIR of Oppeln, son of Mieszko and Ludmilla; wife Viola; sons Mieszko and Wladislaw, daughter Eufrosine; died 13 May 1230."
+   }
+  ]
+ },
+ "person:CASIMIRO1OPOLE:government:Ducado de Opole:1211:1230:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "KASIMIR of Oppeln, son of Mieszko and Ludmilla; wife Viola; sons Mieszko and Wladislaw, daughter Eufrosine; died 13 May 1230.",
+    "locatorEn": "KASIMIR of Oppeln, son of Mieszko and Ludmilla; wife Viola; sons Mieszko and Wladislaw, daughter Eufrosine; died 13 May 1230."
+   }
+  ]
+ },
+ "person:CASIMIRO1OPOLE:government:Ducado de Racibórz:1211:1230:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "KASIMIR of Oppeln, son of Mieszko and Ludmilla; wife Viola; sons Mieszko and Wladislaw, daughter Eufrosine; died 13 May 1230.",
+    "locatorEn": "KASIMIR of Oppeln, son of Mieszko and Ludmilla; wife Viola; sons Mieszko and Wladislaw, daughter Eufrosine; died 13 May 1230."
+   }
+  ]
+ },
+ "person:CASIMIRO1OPOLE:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "KASIMIR of Oppeln, son of Mieszko and Ludmilla; wife Viola; sons Mieszko and Wladislaw, daughter Eufrosine; died 13 May 1230.",
+    "locatorEn": "KASIMIR of Oppeln, son of Mieszko and Ludmilla; wife Viola; sons Mieszko and Wladislaw, daughter Eufrosine; died 13 May 1230."
+   }
+  ]
+ },
+ "person:BOLESLAO2LEGNICA:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLESLAW ([1220/25]–26/31 Dec 1278), son of Heinrich II and Anna; inherited 1241; Legnica branch after 1248.",
+    "locatorEn": "BOLESLAW ([1220/25]–26/31 Dec 1278), son of Heinrich II and Anna; inherited 1241; Legnica branch after 1248."
+   }
+  ]
+ },
+ "person:BOLESLAO2LEGNICA:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLESLAW ([1220/25]–26/31 Dec 1278), son of Heinrich II and Anna; inherited 1241; Legnica branch after 1248.",
+    "locatorEn": "BOLESLAW ([1220/25]–26/31 Dec 1278), son of Heinrich II and Anna; inherited 1241; Legnica branch after 1248."
+   }
+  ]
+ },
+ "person:BOLESLAO2LEGNICA:government:Ducado de Wrocław:1241:1248:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLESLAW ([1220/25]–26/31 Dec 1278), son of Heinrich II and Anna; inherited 1241; Legnica branch after 1248.",
+    "locatorEn": "BOLESLAW ([1220/25]–26/31 Dec 1278), son of Heinrich II and Anna; inherited 1241; Legnica branch after 1248."
+   }
+  ]
+ },
+ "person:BOLESLAO2LEGNICA:government:Ducado de Legnica:1248:1278:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLESLAW ([1220/25]–26/31 Dec 1278), son of Heinrich II and Anna; inherited 1241; Legnica branch after 1248.",
+    "locatorEn": "BOLESLAW ([1220/25]–26/31 Dec 1278), son of Heinrich II and Anna; inherited 1241; Legnica branch after 1248."
+   }
+  ]
+ },
+ "person:ENRIQUE3BLANCO:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH III, son of Heinrich II and Anna; Duke of Breslau 1248; first wife Judyta of Mazovia; died 3 Dec 1266.",
+    "locatorEn": "HEINRICH III, son of Heinrich II and Anna; Duke of Breslau 1248; first wife Judyta of Mazovia; died 3 Dec 1266."
+   }
+  ]
+ },
+ "person:ENRIQUE3BLANCO:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH III, son of Heinrich II and Anna; Duke of Breslau 1248; first wife Judyta of Mazovia; died 3 Dec 1266.",
+    "locatorEn": "HEINRICH III, son of Heinrich II and Anna; Duke of Breslau 1248; first wife Judyta of Mazovia; died 3 Dec 1266."
+   }
+  ]
+ },
+ "person:ENRIQUE3BLANCO:spouse:JUDITMAZOVIAWRO": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH III, son of Heinrich II and Anna; Duke of Breslau 1248; first wife Judyta of Mazovia; died 3 Dec 1266.",
+    "locatorEn": "HEINRICH III, son of Heinrich II and Anna; Duke of Breslau 1248; first wife Judyta of Mazovia; died 3 Dec 1266."
+   }
+  ]
+ },
+ "person:ENRIQUE3BLANCO:government:Ducado de Wrocław:1248:1266:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH III, son of Heinrich II and Anna; Duke of Breslau 1248; first wife Judyta of Mazovia; died 3 Dec 1266.",
+    "locatorEn": "HEINRICH III, son of Heinrich II and Anna; Duke of Breslau 1248; first wife Judyta of Mazovia; died 3 Dec 1266."
+   }
+  ]
+ },
+ "person:ENRIQUE3BLANCO:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH III, son of Heinrich II and Anna; Duke of Breslau 1248; first wife Judyta of Mazovia; died 3 Dec 1266.",
+    "locatorEn": "HEINRICH III, son of Heinrich II and Anna; Duke of Breslau 1248; first wife Judyta of Mazovia; died 3 Dec 1266."
+   }
+  ]
+ },
+ "person:JUDITMAZOVIAWRO:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "JUDYTA of Mazovia ([1222/25]–[4 Dec 1257/65]), daughter of Konrad I and Agafia; widow of Mieszko of Opole; married Henry III in 1252; mother of Henry IV.",
+    "locatorEn": "JUDYTA of Mazovia ([1222/25]–[4 Dec 1257/65]), daughter of Konrad I and Agafia; widow of Mieszko of Opole; married Henry III in 1252; mother of Henry IV."
+   }
+  ]
+ },
+ "person:JUDITMAZOVIAWRO:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "JUDYTA of Mazovia ([1222/25]–[4 Dec 1257/65]), daughter of Konrad I and Agafia; widow of Mieszko of Opole; married Henry III in 1252; mother of Henry IV.",
+    "locatorEn": "JUDYTA of Mazovia ([1222/25]–[4 Dec 1257/65]), daughter of Konrad I and Agafia; widow of Mieszko of Opole; married Henry III in 1252; mother of Henry IV."
+   }
+  ]
+ },
+ "person:JUDITMAZOVIAWRO:spouse:ENRIQUE3BLANCO": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "JUDYTA of Mazovia ([1222/25]–[4 Dec 1257/65]), daughter of Konrad I and Agafia; widow of Mieszko of Opole; married Henry III in 1252; mother of Henry IV.",
+    "locatorEn": "JUDYTA of Mazovia ([1222/25]–[4 Dec 1257/65]), daughter of Konrad I and Agafia; widow of Mieszko of Opole; married Henry III in 1252; mother of Henry IV."
+   }
+  ]
+ },
+ "person:ENRIQUE4PROBUS:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH IV ([1257/58]–23 Jun 1290), son of Henry III and Judyta; inherits Wrocław as a minor; Krakow after Leszek II.",
+    "locatorEn": "HEINRICH IV ([1257/58]–23 Jun 1290), son of Henry III and Judyta; inherits Wrocław as a minor; Krakow after Leszek II."
+   }
+  ]
+ },
+ "person:ENRIQUE4PROBUS:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH IV ([1257/58]–23 Jun 1290), son of Henry III and Judyta; inherits Wrocław as a minor; Krakow after Leszek II.",
+    "locatorEn": "HEINRICH IV ([1257/58]–23 Jun 1290), son of Henry III and Judyta; inherits Wrocław as a minor; Krakow after Leszek II."
+   }
+  ]
+ },
+ "person:ENRIQUE4PROBUS:government:Ducado de Wrocław:1266:1290:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH IV ([1257/58]–23 Jun 1290), son of Henry III and Judyta; inherits Wrocław as a minor; Krakow after Leszek II.",
+    "locatorEn": "HEINRICH IV ([1257/58]–23 Jun 1290), son of Henry III and Judyta; inherits Wrocław as a minor; Krakow after Leszek II."
+   }
+  ]
+ },
+ "person:ENRIQUE4PROBUS:government:Ducado de Cracovia:1288:1290:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH IV ([1257/58]–23 Jun 1290), son of Henry III and Judyta; inherits Wrocław as a minor; Krakow after Leszek II.",
+    "locatorEn": "HEINRICH IV ([1257/58]–23 Jun 1290), son of Henry III and Judyta; inherits Wrocław as a minor; Krakow after Leszek II."
+   }
+  ]
+ },
+ "person:ENRIQUE4PROBUS:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH IV ([1257/58]–23 Jun 1290), son of Henry III and Judyta; inherits Wrocław as a minor; Krakow after Leszek II.",
+    "locatorEn": "HEINRICH IV ([1257/58]–23 Jun 1290), son of Henry III and Judyta; inherits Wrocław as a minor; Krakow after Leszek II."
+   }
+  ]
+ },
+ "person:BOLKO1SWIDNICA:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLKO I (1252/56–9 Nov 1301), son of Bolesław II; Jawor from 1278 and Świdnica from 1291; wife Beatrix of Brandenburg.",
+    "locatorEn": "BOLKO I (1252/56–9 Nov 1301), son of Bolesław II; Jawor from 1278 and Świdnica from 1291; wife Beatrix of Brandenburg."
+   }
+  ]
+ },
+ "person:BOLKO1SWIDNICA:spouse:BEATRIZBRANDSWID": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLKO I (1252/56–9 Nov 1301), son of Bolesław II; Jawor from 1278 and Świdnica from 1291; wife Beatrix of Brandenburg.",
+    "locatorEn": "BOLKO I (1252/56–9 Nov 1301), son of Bolesław II; Jawor from 1278 and Świdnica from 1291; wife Beatrix of Brandenburg."
+   }
+  ]
+ },
+ "person:BOLKO1SWIDNICA:government:Ducado de Jawor:1278:1301:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLKO I (1252/56–9 Nov 1301), son of Bolesław II; Jawor from 1278 and Świdnica from 1291; wife Beatrix of Brandenburg.",
+    "locatorEn": "BOLKO I (1252/56–9 Nov 1301), son of Bolesław II; Jawor from 1278 and Świdnica from 1291; wife Beatrix of Brandenburg."
+   }
+  ]
+ },
+ "person:BOLKO1SWIDNICA:government:Ducado de Świdnica:1291:1301:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLKO I (1252/56–9 Nov 1301), son of Bolesław II; Jawor from 1278 and Świdnica from 1291; wife Beatrix of Brandenburg.",
+    "locatorEn": "BOLKO I (1252/56–9 Nov 1301), son of Bolesław II; Jawor from 1278 and Świdnica from 1291; wife Beatrix of Brandenburg."
+   }
+  ]
+ },
+ "person:BOLKO1SWIDNICA:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLKO I (1252/56–9 Nov 1301), son of Bolesław II; Jawor from 1278 and Świdnica from 1291; wife Beatrix of Brandenburg.",
+    "locatorEn": "BOLKO I (1252/56–9 Nov 1301), son of Bolesław II; Jawor from 1278 and Świdnica from 1291; wife Beatrix of Brandenburg."
+   }
+  ]
+ },
+ "person:BEATRIZBRANDSWID:spouse:BOLKO1SWIDNICA": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BEATRIX von Brandenburg, daughter of Otto V; wife of Bolko I, later Wladislaw of Bytom; mother of the Świdnica-Jawor generation.",
+    "locatorEn": "BEATRIX von Brandenburg, daughter of Otto V; wife of Bolko I, later Wladislaw of Bytom; mother of the Świdnica-Jawor generation."
+   }
+  ]
+ },
+ "person:BERNARDOSWIDNICA:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BERNHARD, son of Bolko I and Beatrix; wife Kunigunde, daughter of Władysław Łokietek; father of Bolko II and Heinrich II.",
+    "locatorEn": "BERNHARD, son of Bolko I and Beatrix; wife Kunigunde, daughter of Władysław Łokietek; father of Bolko II and Heinrich II."
+   }
+  ]
+ },
+ "person:BERNARDOSWIDNICA:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BERNHARD, son of Bolko I and Beatrix; wife Kunigunde, daughter of Władysław Łokietek; father of Bolko II and Heinrich II.",
+    "locatorEn": "BERNHARD, son of Bolko I and Beatrix; wife Kunigunde, daughter of Władysław Łokietek; father of Bolko II and Heinrich II."
+   }
+  ]
+ },
+ "person:BERNARDOSWIDNICA:spouse:CUNEGUNDAPOLSWID": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BERNHARD, son of Bolko I and Beatrix; wife Kunigunde, daughter of Władysław Łokietek; father of Bolko II and Heinrich II.",
+    "locatorEn": "BERNHARD, son of Bolko I and Beatrix; wife Kunigunde, daughter of Władysław Łokietek; father of Bolko II and Heinrich II."
+   }
+  ]
+ },
+ "person:BERNARDOSWIDNICA:government:Ducado de Świdnica:1301:1326:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BERNHARD, son of Bolko I and Beatrix; wife Kunigunde, daughter of Władysław Łokietek; father of Bolko II and Heinrich II.",
+    "locatorEn": "BERNHARD, son of Bolko I and Beatrix; wife Kunigunde, daughter of Władysław Łokietek; father of Bolko II and Heinrich II."
+   }
+  ]
+ },
+ "person:CUNEGUNDAPOLSWID:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "KUNIGUNDE, daughter of Władysław I and Jadwiga; wife of Bernard, later Rudolf of Saxony; died 9 Apr 1331.",
+    "locatorEn": "KUNIGUNDE, daughter of Władysław I and Jadwiga; wife of Bernard, later Rudolf of Saxony; died 9 Apr 1331."
+   }
+  ]
+ },
+ "person:CUNEGUNDAPOLSWID:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "KUNIGUNDE, daughter of Władysław I and Jadwiga; wife of Bernard, later Rudolf of Saxony; died 9 Apr 1331.",
+    "locatorEn": "KUNIGUNDE, daughter of Władysław I and Jadwiga; wife of Bernard, later Rudolf of Saxony; died 9 Apr 1331."
+   }
+  ]
+ },
+ "person:CUNEGUNDAPOLSWID:spouse:BERNARDOSWIDNICA": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "KUNIGUNDE, daughter of Władysław I and Jadwiga; wife of Bernard, later Rudolf of Saxony; died 9 Apr 1331.",
+    "locatorEn": "KUNIGUNDE, daughter of Władysław I and Jadwiga; wife of Bernard, later Rudolf of Saxony; died 9 Apr 1331."
+   }
+  ]
+ },
+ "person:BOLKO2SWIDNICA:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLKO II, son of Bernard and Kunigunde; Świdnica 1326, Jawor 1346; death 28 Jul 1368; wife Agnes of Austria held widow’s rights until 1392.",
+    "locatorEn": "BOLKO II, son of Bernard and Kunigunde; Świdnica 1326, Jawor 1346; death 28 Jul 1368; wife Agnes of Austria held widow’s rights until 1392."
+   }
+  ]
+ },
+ "person:BOLKO2SWIDNICA:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLKO II, son of Bernard and Kunigunde; Świdnica 1326, Jawor 1346; death 28 Jul 1368; wife Agnes of Austria held widow’s rights until 1392.",
+    "locatorEn": "BOLKO II, son of Bernard and Kunigunde; Świdnica 1326, Jawor 1346; death 28 Jul 1368; wife Agnes of Austria held widow’s rights until 1392."
+   }
+  ]
+ },
+ "person:BOLKO2SWIDNICA:government:Ducado de Świdnica:1326:1368:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLKO II, son of Bernard and Kunigunde; Świdnica 1326, Jawor 1346; death 28 Jul 1368; wife Agnes of Austria held widow’s rights until 1392.",
+    "locatorEn": "BOLKO II, son of Bernard and Kunigunde; Świdnica 1326, Jawor 1346; death 28 Jul 1368; wife Agnes of Austria held widow’s rights until 1392."
+   }
+  ]
+ },
+ "person:BOLKO2SWIDNICA:government:Ducado de Jawor:1346:1368:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLKO II, son of Bernard and Kunigunde; Świdnica 1326, Jawor 1346; death 28 Jul 1368; wife Agnes of Austria held widow’s rights until 1392.",
+    "locatorEn": "BOLKO II, son of Bernard and Kunigunde; Świdnica 1326, Jawor 1346; death 28 Jul 1368; wife Agnes of Austria held widow’s rights until 1392."
+   }
+  ]
+ },
+ "person:BOLKO2SWIDNICA:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLKO II, son of Bernard and Kunigunde; Świdnica 1326, Jawor 1346; death 28 Jul 1368; wife Agnes of Austria held widow’s rights until 1392.",
+    "locatorEn": "BOLKO II, son of Bernard and Kunigunde; Świdnica 1326, Jawor 1346; death 28 Jul 1368; wife Agnes of Austria held widow’s rights until 1392."
+   }
+  ]
+ },
+ "person:BOLKO2ZIEBICE:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLKO, son of Bolko I and Beatrix; Duke of Münsterberg/Ziębice; died 11 Jun 1341; submitted to Bohemia in 1336.",
+    "locatorEn": "BOLKO, son of Bolko I and Beatrix; Duke of Münsterberg/Ziębice; died 11 Jun 1341; submitted to Bohemia in 1336."
+   }
+  ]
+ },
+ "person:BOLKO2ZIEBICE:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLKO, son of Bolko I and Beatrix; Duke of Münsterberg/Ziębice; died 11 Jun 1341; submitted to Bohemia in 1336.",
+    "locatorEn": "BOLKO, son of Bolko I and Beatrix; Duke of Münsterberg/Ziębice; died 11 Jun 1341; submitted to Bohemia in 1336."
+   }
+  ]
+ },
+ "person:BOLKO2ZIEBICE:government:Ducado de Ziębice:1322:1341:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLKO, son of Bolko I and Beatrix; Duke of Münsterberg/Ziębice; died 11 Jun 1341; submitted to Bohemia in 1336.",
+    "locatorEn": "BOLKO, son of Bolko I and Beatrix; Duke of Münsterberg/Ziębice; died 11 Jun 1341; submitted to Bohemia in 1336."
+   }
+  ]
+ },
+ "person:BOLKO2ZIEBICE:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLKO, son of Bolko I and Beatrix; Duke of Münsterberg/Ziębice; died 11 Jun 1341; submitted to Bohemia in 1336.",
+    "locatorEn": "BOLKO, son of Bolko I and Beatrix; Duke of Münsterberg/Ziębice; died 11 Jun 1341; submitted to Bohemia in 1336."
+   }
+  ]
+ },
+ "person:ENRIQUE3GLOGOW:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH von Glogau ([1251/60]–7/9 Dec 1309), son of Konrad I and Salomea; MedLands numbers him Henry I of Glogau, commonly Henry III.",
+    "locatorEn": "HEINRICH von Glogau ([1251/60]–7/9 Dec 1309), son of Konrad I and Salomea; MedLands numbers him Henry I of Glogau, commonly Henry III."
+   }
+  ]
+ },
+ "person:ENRIQUE3GLOGOW:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH von Glogau ([1251/60]–7/9 Dec 1309), son of Konrad I and Salomea; MedLands numbers him Henry I of Glogau, commonly Henry III.",
+    "locatorEn": "HEINRICH von Glogau ([1251/60]–7/9 Dec 1309), son of Konrad I and Salomea; MedLands numbers him Henry I of Glogau, commonly Henry III."
+   }
+  ]
+ },
+ "person:ENRIQUE3GLOGOW:government:Ducado de Głogów:1274:1309:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH von Glogau ([1251/60]–7/9 Dec 1309), son of Konrad I and Salomea; MedLands numbers him Henry I of Glogau, commonly Henry III.",
+    "locatorEn": "HEINRICH von Glogau ([1251/60]–7/9 Dec 1309), son of Konrad I and Salomea; MedLands numbers him Henry I of Glogau, commonly Henry III."
+   }
+  ]
+ },
+ "person:ENRIQUE3GLOGOW:government:Ducado de Gran Polonia:1306:1309:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH von Glogau ([1251/60]–7/9 Dec 1309), son of Konrad I and Salomea; MedLands numbers him Henry I of Glogau, commonly Henry III.",
+    "locatorEn": "HEINRICH von Glogau ([1251/60]–7/9 Dec 1309), son of Konrad I and Salomea; MedLands numbers him Henry I of Glogau, commonly Henry III."
+   }
+  ]
+ },
+ "person:ENRIQUE4ZAGAN:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH ([1292/93]–22 Jan 1342), eldest son of Heinrich of Glogau and Mechtild of Brunswick; inherited Sagan/Żagań.",
+    "locatorEn": "HEINRICH ([1292/93]–22 Jan 1342), eldest son of Heinrich of Glogau and Mechtild of Brunswick; inherited Sagan/Żagań."
+   }
+  ]
+ },
+ "person:ENRIQUE4ZAGAN:government:Ducado de Żagań:1309:1342:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH ([1292/93]–22 Jan 1342), eldest son of Heinrich of Glogau and Mechtild of Brunswick; inherited Sagan/Żagań.",
+    "locatorEn": "HEINRICH ([1292/93]–22 Jan 1342), eldest son of Heinrich of Glogau and Mechtild of Brunswick; inherited Sagan/Żagań."
+   }
+  ]
+ },
+ "person:ENRIQUE4ZAGAN:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH ([1292/93]–22 Jan 1342), eldest son of Heinrich of Glogau and Mechtild of Brunswick; inherited Sagan/Żagań.",
+    "locatorEn": "HEINRICH ([1292/93]–22 Jan 1342), eldest son of Heinrich of Glogau and Mechtild of Brunswick; inherited Sagan/Żagań."
+   }
+  ]
+ },
+ "person:CONRADO1OLESNICA:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "KONRAD von Glogau ([1293/94]–22/27 Dec 1366), son of Heinrich and Mechtild; inherited Oels; charter of homage in May 1329.",
+    "locatorEn": "KONRAD von Glogau ([1293/94]–22/27 Dec 1366), son of Heinrich and Mechtild; inherited Oels; charter of homage in May 1329."
+   }
+  ]
+ },
+ "person:CONRADO1OLESNICA:government:Ducado de Oleśnica:1321:1366:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "KONRAD von Glogau ([1293/94]–22/27 Dec 1366), son of Heinrich and Mechtild; inherited Oels; charter of homage in May 1329.",
+    "locatorEn": "KONRAD von Glogau ([1293/94]–22/27 Dec 1366), son of Heinrich and Mechtild; inherited Oels; charter of homage in May 1329."
+   }
+  ]
+ },
+ "person:MIESZKO1CIESZYN:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MIESZKO, son of Wladislaw of Oppeln and Euphemia; Teschen branch; wife’s name uncertain; died by 27 Jun 1315.",
+    "locatorEn": "MIESZKO, son of Wladislaw of Oppeln and Euphemia; Teschen branch; wife’s name uncertain; died by 27 Jun 1315."
+   }
+  ]
+ },
+ "person:MIESZKO1CIESZYN:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MIESZKO, son of Wladislaw of Oppeln and Euphemia; Teschen branch; wife’s name uncertain; died by 27 Jun 1315.",
+    "locatorEn": "MIESZKO, son of Wladislaw of Oppeln and Euphemia; Teschen branch; wife’s name uncertain; died by 27 Jun 1315."
+   }
+  ]
+ },
+ "person:MIESZKO1CIESZYN:government:Ducado de Racibórz:1282:1290:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MIESZKO, son of Wladislaw of Oppeln and Euphemia; Teschen branch; wife’s name uncertain; died by 27 Jun 1315.",
+    "locatorEn": "MIESZKO, son of Wladislaw of Oppeln and Euphemia; Teschen branch; wife’s name uncertain; died by 27 Jun 1315."
+   }
+  ]
+ },
+ "person:MIESZKO1CIESZYN:government:Ducado de Cieszyn:1290:1315:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MIESZKO, son of Wladislaw of Oppeln and Euphemia; Teschen branch; wife’s name uncertain; died by 27 Jun 1315.",
+    "locatorEn": "MIESZKO, son of Wladislaw of Oppeln and Euphemia; Teschen branch; wife’s name uncertain; died by 27 Jun 1315."
+   }
+  ]
+ },
+ "person:CASIMIROBYTOM:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "KASIMIR ([1253/57]–10 Mar 1312), son of Wladislaw and Euphemia; charter of homage to Wenzel II dated 10 Jan 1289.",
+    "locatorEn": "KASIMIR ([1253/57]–10 Mar 1312), son of Wladislaw and Euphemia; charter of homage to Wenzel II dated 10 Jan 1289."
+   }
+  ]
+ },
+ "person:CASIMIROBYTOM:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "KASIMIR ([1253/57]–10 Mar 1312), son of Wladislaw and Euphemia; charter of homage to Wenzel II dated 10 Jan 1289.",
+    "locatorEn": "KASIMIR ([1253/57]–10 Mar 1312), son of Wladislaw and Euphemia; charter of homage to Wenzel II dated 10 Jan 1289."
+   }
+  ]
+ },
+ "person:CASIMIROBYTOM:government:Ducado de Bytom:1284:1312:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "KASIMIR ([1253/57]–10 Mar 1312), son of Wladislaw and Euphemia; charter of homage to Wenzel II dated 10 Jan 1289.",
+    "locatorEn": "KASIMIR ([1253/57]–10 Mar 1312), son of Wladislaw and Euphemia; charter of homage to Wenzel II dated 10 Jan 1289."
+   }
+  ]
+ },
+ "person:CASIMIROBYTOM:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "KASIMIR ([1253/57]–10 Mar 1312), son of Wladislaw and Euphemia; charter of homage to Wenzel II dated 10 Jan 1289.",
+    "locatorEn": "KASIMIR ([1253/57]–10 Mar 1312), son of Wladislaw and Euphemia; charter of homage to Wenzel II dated 10 Jan 1289."
+   }
+  ]
+ },
+ "person:PREMISLAORACIBORZ:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "PREMISLAW, son of Wladislaw and Euphemia; Ratibor; wife Anna of Mazovia; died 7 May 1306.",
+    "locatorEn": "PREMISLAW, son of Wladislaw and Euphemia; Ratibor; wife Anna of Mazovia; died 7 May 1306."
+   }
+  ]
+ },
+ "person:PREMISLAORACIBORZ:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "PREMISLAW, son of Wladislaw and Euphemia; Ratibor; wife Anna of Mazovia; died 7 May 1306.",
+    "locatorEn": "PREMISLAW, son of Wladislaw and Euphemia; Ratibor; wife Anna of Mazovia; died 7 May 1306."
+   }
+  ]
+ },
+ "person:PREMISLAORACIBORZ:government:Ducado de Racibórz:1282:1290:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "PREMISLAW, son of Wladislaw and Euphemia; Ratibor; wife Anna of Mazovia; died 7 May 1306.",
+    "locatorEn": "PREMISLAW, son of Wladislaw and Euphemia; Ratibor; wife Anna of Mazovia; died 7 May 1306."
+   }
+  ]
+ },
+ "person:PREMISLAORACIBORZ:government:Ducado de Racibórz:1290:1306:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "PREMISLAW, son of Wladislaw and Euphemia; Ratibor; wife Anna of Mazovia; died 7 May 1306.",
+    "locatorEn": "PREMISLAW, son of Wladislaw and Euphemia; Ratibor; wife Anna of Mazovia; died 7 May 1306."
+   }
+  ]
+ },
+ "person:PREMISLAORACIBORZ:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "PREMISLAW, son of Wladislaw and Euphemia; Ratibor; wife Anna of Mazovia; died 7 May 1306.",
+    "locatorEn": "PREMISLAW, son of Wladislaw and Euphemia; Ratibor; wife Anna of Mazovia; died 7 May 1306."
+   }
+  ]
+ },
+ "person:BOLKO1OPOLE:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLESLAW/BOLKO, son of Wladislaw and Euphemia; Oppeln; died 14 May 1313.",
+    "locatorEn": "BOLESLAW/BOLKO, son of Wladislaw and Euphemia; Oppeln; died 14 May 1313."
+   }
+  ]
+ },
+ "person:BOLKO1OPOLE:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLESLAW/BOLKO, son of Wladislaw and Euphemia; Oppeln; died 14 May 1313.",
+    "locatorEn": "BOLESLAW/BOLKO, son of Wladislaw and Euphemia; Oppeln; died 14 May 1313."
+   }
+  ]
+ },
+ "person:BOLKO1OPOLE:government:Ducado de Opole:1282:1313:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLESLAW/BOLKO, son of Wladislaw and Euphemia; Oppeln; died 14 May 1313.",
+    "locatorEn": "BOLESLAW/BOLKO, son of Wladislaw and Euphemia; Oppeln; died 14 May 1313."
+   }
+  ]
+ },
+ "person:BOLKO1OPOLE:death": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "BOLESLAW/BOLKO, son of Wladislaw and Euphemia; Oppeln; died 14 May 1313.",
+    "locatorEn": "BOLESLAW/BOLKO, son of Wladislaw and Euphemia; Oppeln; died 14 May 1313."
+   }
+  ]
+ },
+ "person:ANARACIBORZ:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "ANNA von Ratibor, daughter of Premislaw and Anna of Mazovia; first wife of Nikolaus II; mother of Hanuš/John I and Euphemia.",
+    "locatorEn": "ANNA von Ratibor, daughter of Premislaw and Anna of Mazovia; first wife of Nikolaus II; mother of Hanuš/John I and Euphemia."
+   }
+  ]
+ },
+ "person:ANARACIBORZ:spouse:NICOLAS2OPAVA": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "ANNA von Ratibor, daughter of Premislaw and Anna of Mazovia; first wife of Nikolaus II; mother of Hanuš/John I and Euphemia.",
+    "locatorEn": "ANNA von Ratibor, daughter of Premislaw and Anna of Mazovia; first wife of Nikolaus II; mother of Hanuš/John I and Euphemia."
+   }
+  ]
+ },
+ "person:JUAN1OPAVARAC:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HANUŠ/Johann I, son of Nikolaus II and Anna of Ratibor; inherited Ratibor in 1365; Krnov after partition 1377; death 1380/82.",
+    "locatorEn": "HANUŠ/Johann I, son of Nikolaus II and Anna of Ratibor; inherited Ratibor in 1365; Krnov after partition 1377; death 1380/82."
+   }
+  ]
+ },
+ "person:JUAN1OPAVARAC:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HANUŠ/Johann I, son of Nikolaus II and Anna of Ratibor; inherited Ratibor in 1365; Krnov after partition 1377; death 1380/82.",
+    "locatorEn": "HANUŠ/Johann I, son of Nikolaus II and Anna of Ratibor; inherited Ratibor in 1365; Krnov after partition 1377; death 1380/82."
+   }
+  ]
+ },
+ "person:JUAN1OPAVARAC:government:Ducado de Racibórz:1365:1381:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HANUŠ/Johann I, son of Nikolaus II and Anna of Ratibor; inherited Ratibor in 1365; Krnov after partition 1377; death 1380/82.",
+    "locatorEn": "HANUŠ/Johann I, son of Nikolaus II and Anna of Ratibor; inherited Ratibor in 1365; Krnov after partition 1377; death 1380/82."
+   }
+  ]
+ },
+ "person:JUAN1OPAVARAC:government:Ducado de Opava:1365:1377:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HANUŠ/Johann I, son of Nikolaus II and Anna of Ratibor; inherited Ratibor in 1365; Krnov after partition 1377; death 1380/82.",
+    "locatorEn": "HANUŠ/Johann I, son of Nikolaus II and Anna of Ratibor; inherited Ratibor in 1365; Krnov after partition 1377; death 1380/82."
+   }
+  ]
+ },
+ "person:JUAN1OPAVARAC:government:Ducado de Krnov:1377:1381:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HANUŠ/Johann I, son of Nikolaus II and Anna of Ratibor; inherited Ratibor in 1365; Krnov after partition 1377; death 1380/82.",
+    "locatorEn": "HANUŠ/Johann I, son of Nikolaus II and Anna of Ratibor; inherited Ratibor in 1365; Krnov after partition 1377; death 1380/82."
+   }
+  ]
+ },
+ "person:BOLESLAO3LEGNICA:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "Entrada Bolesław III the Generous: filiación y sucesión en Brzeg; cronología ducal y descendencia.",
+    "locatorEn": "Entry Bolesław III the Generous: parentage and succession in Brzeg; ducal chronology and descendants."
+   }
+  ]
+ },
+ "person:BOLESLAO3LEGNICA:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "Entrada Bolesław III the Generous: filiación y sucesión en Brzeg; cronología ducal y descendencia.",
+    "locatorEn": "Entry Bolesław III the Generous: parentage and succession in Brzeg; ducal chronology and descendants."
+   }
+  ]
+ },
+ "person:BOLESLAO3LEGNICA:government:Brzeg:1311:1352:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "Entrada Bolesław III the Generous: filiación y sucesión en Brzeg; cronología ducal y descendencia.",
+    "locatorEn": "Entry Bolesław III the Generous: parentage and succession in Brzeg; ducal chronology and descendants."
+   }
+  ]
+ },
+ "person:LUIS1BRZEG:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "Entrada Louis I of Brzeg: filiación y sucesión en Brzeg; cronología ducal y descendencia.",
+    "locatorEn": "Entry Louis I of Brzeg: parentage and succession in Brzeg; ducal chronology and descendants."
+   }
+  ]
+ },
+ "person:LUIS1BRZEG:government:Brzeg:1358:1398:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "Entrada Louis I of Brzeg: filiación y sucesión en Brzeg; cronología ducal y descendencia.",
+    "locatorEn": "Entry Louis I of Brzeg: parentage and succession in Brzeg; ducal chronology and descendants."
+   }
+  ]
+ },
+ "person:WLADYSLAW1AUSCH:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "Entrada Władysław I of Oświęcim: filiación y sucesión en Ducado de Oświęcim; cronología ducal y descendencia.",
+    "locatorEn": "Entry Władysław I of Oświęcim: parentage and succession in Ducado de Oświęcim; ducal chronology and descendants."
+   }
+  ]
+ },
+ "person:WLADYSLAW1AUSCH:government:Ducado de Oświęcim:1315:1324:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "Entrada Władysław I of Oświęcim: filiación y sucesión en Ducado de Oświęcim; cronología ducal y descendencia.",
+    "locatorEn": "Entry Władysław I of Oświęcim: parentage and succession in Ducado de Oświęcim; ducal chronology and descendants."
+   }
+  ]
+ },
+ "person:BOLKO1NIEMODLIN:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "Entrada Bolko I of Niemodlin: filiación y sucesión en Ducado de Niemodlin; cronología ducal y descendencia.",
+    "locatorEn": "Entry Bolko I of Niemodlin: parentage and succession in Ducado de Niemodlin; ducal chronology and descendants."
+   }
+  ]
+ },
+ "person:BOLKO1NIEMODLIN:government:Ducado de Niemodlin:1313:1365:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "Entrada Bolko I of Niemodlin: filiación y sucesión en Ducado de Niemodlin; cronología ducal y descendencia.",
+    "locatorEn": "Entry Bolko I of Niemodlin: parentage and succession in Ducado de Niemodlin; ducal chronology and descendants."
+   }
+  ]
+ },
+ "person:ALBERTOSTRZELCE:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "Entrada Albert of Strzelce: filiación y sucesión en Ducado de Strzelce; cronología ducal y descendencia.",
+    "locatorEn": "Entry Albert of Strzelce: parentage and succession in Ducado de Strzelce; ducal chronology and descendants."
+   }
+  ]
+ },
+ "person:ALBERTOSTRZELCE:government:Ducado de Strzelce:1313:1375:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "Entrada Albert of Strzelce: filiación y sucesión en Ducado de Strzelce; cronología ducal y descendencia.",
+    "locatorEn": "Entry Albert of Strzelce: parentage and succession in Ducado de Strzelce; ducal chronology and descendants."
+   }
+  ]
+ },
+ "person:JUANSCINAWA:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "Entrada John of Ścinawa: filiación y sucesión en Ducado de Ścinawa; cronología ducal y descendencia.",
+    "locatorEn": "Entry John of Ścinawa: parentage and succession in Ducado de Ścinawa; ducal chronology and descendants."
+   }
+  ]
+ },
+ "person:JUANSCINAWA:government:Ducado de Ścinawa:1317:1365:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "Entrada John of Ścinawa: filiación y sucesión en Ducado de Ścinawa; cronología ducal y descendencia.",
+    "locatorEn": "Entry John of Ścinawa: parentage and succession in Ducado de Ścinawa; ducal chronology and descendants."
+   }
+  ]
+ },
+ "person:ENRIQUE2SIL:father": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH II, son of Heinrich I and Hedwig von Andechs-Merano.",
+    "locatorEn": "HEINRICH II, son of Heinrich I and Hedwig von Andechs-Merano."
+   }
+  ]
+ },
+ "person:ENRIQUE2SIL:mother": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "HEINRICH II, son of Heinrich I and Hedwig von Andechs-Merano.",
+    "locatorEn": "HEINRICH II, son of Heinrich I and Hedwig von Andechs-Merano."
+   }
+  ]
+ },
+ "person:NICOLAS1OPAVA:government:Ducado de Opava:1281:1295:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Damian Halmer · Symbol realnej władzy czy polityczna propaganda? (2020)",
+    "url": "https://journals.umcs.pl/f/article/view/10604/0",
+    "locator": "Pp. 74–75: traslado a Cracovia en 1295 y pérdida del poder en Opava; pp. 77–79: regreso documentado el 18 de diciembre de 1306, último diploma en 1308 y nuevos gobernantes en 1309.",
+    "locatorEn": "Pages 74–75: transfer to Kraków in 1295 and loss of power in Opava; pages 77–79: return documented on 18 December 1306, last charter in 1308 and new rulers in 1309."
+   }
+  ]
+ },
+ "person:NICOLAS1OPAVA:government:Ducado de Opava:1306:1309:Duque": {
+  "reviewedAt": "2026-12-17",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Damian Halmer · Symbol realnej władzy czy polityczna propaganda? (2020)",
+    "url": "https://journals.umcs.pl/f/article/view/10604/0",
+    "locator": "Pp. 74–75: traslado a Cracovia en 1295 y pérdida del poder en Opava; pp. 77–79: regreso documentado el 18 de diciembre de 1306, último diploma en 1308 y nuevos gobernantes en 1309.",
+    "locatorEn": "Pages 74–75: transfer to Kraków in 1295 and loss of power in Opava; pages 77–79: return documented on 18 December 1306, last charter in 1308 and new rulers in 1309."
+   }
+  ]
+ }
+}
