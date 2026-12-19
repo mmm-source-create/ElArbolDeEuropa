@@ -11,10 +11,8 @@
   "summary": "A teacher in Córdoba del Tucumán and Jesuit provincial in exile, he continued Charlevoix’s history of Paraguay and wrote on natural law and the law of nations.",
   "refs": [
    {
-    "title": "Universidad Francisco Marroquín · Domingo Muriel",
-    "url": "https://escolasticos.ufm.edu/escolastico/domingo-muriel/",
-    "locator": "Apartado Pensamiento y Obras: Rudimenta iuris naturalis et gentium (Venecia, 1791).",
-    "locatorEn": "Thought and works: Rudimenta iuris naturalis et gentium (Venice, 1791)."
+    "titulo": "Universidad Francisco Marroquín · Domingo Muriel",
+    "url": "https://escolasticos.ufm.edu/escolastico/domingo-muriel/"
    },
    {
     "titulo": "Sandra Fabiana Olivero · domingo muriel · Real Academia de la Historia",
@@ -47,10 +45,8 @@
   "summary": "He organised resistance to Napoleon’s armies in Navarre and maintained his troops through a fiscal administration. He later defended constitutional government and fought in the First Carlist War.",
   "refs": [
    {
-    "title": "Iura Vasconiae · Francisco Espoz y Mina",
-    "url": "https://www.iuravasconiae.eus/voz/espoz-y-mina-francisco-518/?letra=E",
-    "locator": "Entrada biográfica: guerrilla navarra, exilios y vida política.",
-    "locatorEn": "Biographical entry: Navarrese guerrilla, exile and political career."
+    "titulo": "Iura Vasconiae · Francisco Espoz y Mina",
+    "url": "https://www.iuravasconiae.eus/voz/espoz-y-mina-francisco-518/?letra=E"
    },
    {
     "titulo": "Andrés Cassinello Pérez · francisco espoz y mina ilundain · Real Academia de la Historia",
@@ -202,16 +198,12 @@
   "summary": "A soldier from Salamanca whose career spanned the wars in Spain and Venezuela, he fought in the First Carlist War and governed eastern Cuba. He later represented Alicante in the Senate.",
   "refs": [
    {
-    "title": "Manuel Muriel Hernández · Actividad castrense y política del general Manuel Lorenzo en España y América. Período 1830–1847",
-    "url": "https://www.catedrageneralcastanos.org/documentos/pdf/LIBRO_DE_ACTAS_DE_LAS_XIII_JORNADAS_NACIONALES_DE_HISTORIA_MILITAR-1.pdf",
-    "locator": "Páginas 216–248: trayectoria militar, gobierno de Santiago de Cuba y actividad política; p. 216, nacimiento el 29 de octubre de 1785 e ingreso en el ejército el 1 de enero de 1802.",
-    "locatorEn": "Pages 216–248: army career, government of Santiago de Cuba and political activity; p. 216, birth on 29 October 1785 and enlistment on 1 January 1802."
+    "titulo": "Manuel Muriel Hernández · Actividad castrense y política del general Manuel Lorenzo en España y América. Período 1830–1847",
+    "url": "https://www.catedrageneralcastanos.org/documentos/pdf/LIBRO_DE_ACTAS_DE_LAS_XIII_JORNADAS_NACIONALES_DE_HISTORIA_MILITAR-1.pdf"
    },
    {
-    "title": "Senado de España · Manuel Lorenzo y Oterino",
-    "url": "https://www.senado.es/web/conocersenado/senadohistoria/senado18341923/senadores/fichasenador/index.html?id1=1657",
-    "locator": "Expediente y legislaturas: senador por Alicante en 1840, 1841, 1842 y ambas legislaturas de 1843.",
-    "locatorEn": "Personal file and terms: senator for Alicante in 1840, 1841, 1842 and both 1843 legislatures."
+    "titulo": "Senado de España · Manuel Lorenzo y Oterino",
+    "url": "https://www.senado.es/web/conocersenado/senadohistoria/senado18341923/senadores/fichasenador/index.html?id1=1657"
    },
    {
     "titulo": "José Luis Isabel Sánchez · manuel lorenzo oterino · Real Academia de la Historia",

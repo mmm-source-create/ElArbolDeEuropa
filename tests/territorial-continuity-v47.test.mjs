@@ -50,8 +50,8 @@ test('los cinco cortes mantienen separados los territorios austríacos, Bohemia 
   assert.ok(imperialFrameIds(1647).includes('Friesland'));
   assert.ok(!imperialFrameIds(1648).includes('Friesland'));
   assert.ok(inspect('Oberinntal',1648).imperialLegalFrame);
-  // Personal maps join the reunited Austrian monarchy; the panorama and titles keep each land.
-  for(const realm of ['Tirol','Bohemia','Hungría'])assert.equal(colorTerritorioEnMapa(people.LEOP1HRE,realm,1666),REINO_COLOR.Austria,realm);
+  // Bohemia and Hungary retain separate administrations.
+  for(const realm of ['Tirol','Bohemia','Hungría'])assert.equal(colorTerritorioEnMapa(people.LEOP1HRE,realm,1666),REINO_COLOR[realm==='Tirol'?'Austria':realm],realm);
   assert.equal(colorTerritorioEnMapa(people.FERN2TIROL,'Tirol',1580),FORELANDS_TYROL_COLOR);
   assert.equal(colorTerritorioEnMapa(people.FERN2TIROL,'Austria Anterior',1580),FORELANDS_TYROL_COLOR);
 });

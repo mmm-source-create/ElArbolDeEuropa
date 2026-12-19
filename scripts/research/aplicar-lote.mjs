@@ -46,7 +46,7 @@ write('lote.json', {titulo: LOTE.titulo, grupoFuentes: LOTE.grupoFuentes});
 
 const people = {}, notes = {};
 for (const r of PEOPLE) {
-  const refs = [...(r.refs || [])];
+  const refs = (r.refs || []).map(({titulo,title,url})=>({titulo:titulo || title,url}));
   for (const s of Object.values(r.reviews).flat()) if (!refs.some(x => x.url === s.url)) refs.push({titulo: s.title, url: s.url});
   people[r.id] = {name: r.en.name, role: r.en.role, ...(r.en.nickname ? {nickname:r.en.nickname} : {}), aliases: r.persona.aliases || [], resumen: r.resumen, summary: r.summary, refs, parts: r.parts || [r.part]};
   Object.assign(notes, r.notesEn);

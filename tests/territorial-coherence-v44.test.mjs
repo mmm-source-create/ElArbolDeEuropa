@@ -121,10 +121,10 @@ test('Venecia, Milán y Saboya cambian de regiones cuando cambia el control', ()
   assert.ok(painted('VICTORAMADEO2SAB', 1725).has('Torino'));
 });
 
-test('el mapa personal mantiene integradas las monarquías y separa Portugal y la herencia borgoñona', () => {
+test('el mapa personal distingue las administraciones y separa Portugal y la herencia borgoñona', () => {
   const carlos = person('CARLOS5');
   for (const realm of ['Castilla', 'León', 'Aragón', 'Mallorca', 'Nápoles', 'Trinacria', 'Milán']) {
-    assert.equal(colorTerritorioEnMapa(carlos, realm, 1540), REINO_COLOR.España, realm);
+    assert.equal(colorTerritorioEnMapa(carlos, realm, 1540), REINO_COLOR[realm==='León'?'Castilla':realm], realm);
   }
   assert.equal(colorTerritorioEnMapa(carlos, 'Flandes', 1540), BURGUNDIAN_COLOR);
   assert.equal(colorTerritorioEnMapa(carlos, 'Condado de Borgoña', 1540), BURGUNDIAN_COLOR);
@@ -134,13 +134,13 @@ test('el mapa personal mantiene integradas las monarquías y separa Portugal y l
   assert.equal(colorTerritorioEnMapa(felipe, 'Flandes', 1556), BURGUNDIAN_COLOR);
   assert.equal(colorTerritorioEnMapa(felipe, 'Portugal', 1585), REINO_COLOR.Portugal);
   const fernando = person('FERN2ARAG');
-  for (const realm of ['Nápoles', 'Mallorca', 'Valencia']) assert.equal(colorTerritorioEnMapa(fernando, realm, 1510), REINO_COLOR.Aragón, realm);
+  for (const realm of ['Nápoles', 'Mallorca', 'Valencia']) assert.notEqual(colorTerritorioEnMapa(fernando, realm, 1510), REINO_COLOR.Aragón, realm);
   assert.equal(colorTerritorioEnMapa(fernando, 'Castilla', 1510), REINO_COLOR.Castilla);
   assert.notEqual(REINO_COLOR.Mallorca, REINO_COLOR.Aragón);
   assert.equal(colorTerritorioEnMapa(person('VICTORAMADEO2SAB'), 'Piamonte', 1725), REINO_COLOR.Saboya);
-  assert.equal(colorTerritorioEnMapa(person('VICTORAMADEO2SAB'), 'Cerdeña', 1725), REINO_COLOR.Saboya);
+  assert.notEqual(colorTerritorioEnMapa(person('VICTORAMADEO2SAB'), 'Cerdeña', 1725), REINO_COLOR.Saboya);
   const carlosVI = person('CARLOS6HRE');
-  for (const realm of ['Austria', 'Bohemia', 'Hungría', 'Milán']) assert.equal(colorTerritorioEnMapa(carlosVI, realm, 1725), REINO_COLOR.Austria, realm);
+  for (const realm of ['Austria', 'Bohemia', 'Hungría', 'Milán']) assert.equal(colorTerritorioEnMapa(carlosVI, realm, 1725), REINO_COLOR[realm], realm);
   const unionPersonal = {gobiernos: ['Polonia', 'Bohemia', 'Hungría'].map(territorio => ({territorio, desde: 1500, hasta: 1600, condicion: 'efectivo'}))};
   for (const realm of ['Polonia', 'Bohemia', 'Hungría']) {
     assert.equal(colorTerritorioEnMapa(unionPersonal, realm, 1550), REINO_COLOR[realm]);
