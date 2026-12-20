@@ -1,3 +1,4 @@
+import SourceList from '../../components/SourceList.jsx';
 import './thumbnailLookup.js';
 import TerritoryCatalog from './TerritoryCatalog.jsx';
 import {collectionLabels} from '../stories/storyThemes.js';
@@ -125,7 +126,7 @@ export function InfoPage({ tipo }) {
               <h2>{section.title}</h2>
               {(section.paragraphs || []).map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
               {!!section.people?.length && <AckPeople people={section.people} />}
-              {!!section.links?.length && <div className="public-info-links">{section.links.map(([label, href]) => <a key={href} href={href} target="_blank" rel="noreferrer">{label} <ExternalLink size={11} /></a>)}</div>}
+              {!!section.links?.length && ((tipo === "fuentes") && section.links.length > 5 ? <SourceList links={section.links} title={section.title} locale="es"/> : <div className="public-info-links">{section.links.map(([label, href]) => <a key={href} href={href} target="_blank" rel="noreferrer">{label} <ExternalLink size={11} /></a>)}</div>)}
             </section>
           ))}
           {tipo === 'proyecto' && <ProjectSupport />}

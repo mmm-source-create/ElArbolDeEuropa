@@ -70,3 +70,4 @@ public/llms.txt
 
 # 9.0.0: fechas de los sitemaps, generadas en cada build (src/data/sitemapLastmod.json es la semilla).
 public/sitemap-lastmod.json
+/public/event-connections.json
