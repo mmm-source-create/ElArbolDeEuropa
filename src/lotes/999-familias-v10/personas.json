@@ -1,0 +1,45 @@
+[
+  {
+    "id": "VIOLAOPOL",
+    "nombre": "Viola de Opole",
+    "titulo": "Consorte",
+    "aliases": [
+      "Wiola opolska"
+    ],
+    "reinos": [
+      "Silesia",
+      "Ducado de Opole"
+    ],
+    "conyuges": [
+      "CASIMIRO1OPOLE"
+    ]
+  },
+  {
+    "id": "BARBARAMAZV10",
+    "nombre": "Bárbara de Mazovia",
+    "titulo": "Consorte",
+    "aliases": [
+      "Barbara Aleksandrówna"
+    ],
+    "reinos": [
+      "Mazovia"
+    ],
+    "conyuges": [
+      "BOLESLAO4MAZ"
+    ]
+  },
+  {
+    "id": "NATIAGEO",
+    "nombre": "Natia Amirejibi",
+    "titulo": "Consorte",
+    "aliases": [
+      "ნათია ამირეჯიბი"
+    ],
+    "reinos": [
+      "Georgia"
+    ],
+    "conyuges": [
+      "CONST1GEO"
+    ]
+  }
+]

@@ -1,3 +1,4 @@
+import Institutions from '../../components/Institutions.jsx';
 import EntityEvidence from '../../components/ClaimLink.jsx';
 import {isNamedDynasty} from '../../data/dynastyNames.js';
 import {entityMeta} from "./publicMeta.js";
@@ -37,7 +38,8 @@ export function TerritoryPage({slug,initialData=null}) {
  {t&&<><header className="public-page-title territory-hero"><div className="public-page-icon"><Landmark size={22}/></div><span>{claseTexto(t.clase)} · {t.naturaleza==='agrupacion'?'Agrupación de exploración':t.naturaleza==='compuesta'?'Entidad compuesta':'Entidad histórica'}</span><h1>{t.nombre}</h1>
  <p>{t.resumen?<LinkedText parts={resumenParts}/>:`Esta ficha reúne los gobiernos y las conexiones documentadas en la base para ${t.nombre}. La serie puede ser incompleta: la ausencia de registros no implica que el territorio careciera de gobierno.`}</p>
  <div className="territory-actions"><a className="public-primary" href={atlas}>Abrir en el Atlas <ArrowRight size={15}/></a><a className="public-secondary" href="#sucesion">Explorar sucesión <ArrowRight size={15}/></a></div></header>
-<EntityEvidence data={t}/>
+<Institutions place={t.nombre}/>
+      <EntityEvidence data={t}/>
  {t.nota&&<p>{t.nota}</p>}
  {!!t.pertenencias?.length&&<p>Vinculado a {t.pertenencias.map((v,i)=><React.Fragment key={i}><a href={`/es/territorio/${slugPublico(v.territorio)}`}>{v.territorio}</a> desde {v.desde}. </React.Fragment>)}</p>}
  {t.naturaleza!=='entidad'&&<section><h2>Territorios del conjunto</h2><p>Cada componente conserva sus títulos y cronología. Esta agrupación no establece una soberanía continua sobre todos ellos.</p><div className="territory-links">{t.componentes.map(n=><a key={n} href={`/es/territorio/${slugPublico(n)}`}>{n}</a>)}</div></section>}

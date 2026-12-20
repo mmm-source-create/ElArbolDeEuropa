@@ -1,3 +1,4 @@
+import Institutions from '../../components/Institutions.jsx';
 // 6.3.2: la ficha de una persona vive en su propio módulo. Al hidratar una
 // ficha estática solo se carga este código: las afirmaciones, el retrato y las
 // etapas de gobierno llegan calculados en los datos de la página.
@@ -129,6 +130,7 @@ export function PersonContent({ persona, locale = 'es', path, onExplore, mapSlot
       </section>}
       {en && !persona.translationComplete ? <details className="public-original-content"><summary>Governments and documentary notes · Spanish original</summary><div lang="es"><RecordedGovernments persona={persona}/><CrownTimelineView key={persona.id} persona={persona} model={staticCrownModel(persona.crownTimeline)} fuentes={persona.fuentes}/><DocumentationNotes persona={persona}/></div><p className="public-translation-note"><a href={persona.esPath}>Read the complete Spanish record →</a></p></details> : <><CrownTimelineView key={persona.id} persona={persona} model={staticCrownModel(persona.crownTimeline)} fuentes={persona.fuentes} locale={locale}/><DocumentationNotes persona={persona} locale={locale}/></>}
       <ProfileSources fuentes={persona.fuentes} sourcePath={sourcePath} locale={locale}/>
+      <Institutions person={persona.id} en={en}/>
       <EvidencePanel person={persona} locale={locale} />
       <ReviewNote persona={persona} locale={locale}/>
       {!!persona.eventos?.length&&<section className="public-section public-person-section"><div className="public-section-heading"><div><span>{label('Acontecimientos','Events')}</span><h2>{label('Acontecimientos relacionados','Related events')}</h2></div></div><div className="public-event-list">{persona.eventos.map(item=><a key={item.p} className="public-event-chip" href={item.p}><small>{item.anio}</small>{item.t}<ArrowRight size={13}/></a>)}</div></section>}
