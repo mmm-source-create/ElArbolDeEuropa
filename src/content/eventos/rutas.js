@@ -25,6 +25,13 @@ export const EVENT_ROUTES = Object.freeze([
   {id:'lier-1496', fecha:'lier-1496', es:'juana-de-castilla-y-felipe-el-hermoso', en:'joanna-of-castile-and-philip-the-handsome'},
   {id:'burgos-1497', fecha:'burgos-1497', es:'juan-de-aragon-y-margarita-de-austria', en:'john-of-aragon-and-margaret-of-austria'},
   {id:'san-juan-luz-1660', fecha:'key645-san-juan-luz-1660', es:'luis-xiv-y-maria-teresa-de-austria', en:'louis-xiv-and-maria-theresa-of-spain'},
+  {id:'troyes-1420', fecha:'key643-troyes', es:'tratado-de-troyes', en:'treaty-of-troyes', atlas:'TROYES'},
+  {id:'lublin-1569', fecha:'key643-lublin-1569', es:'union-de-lublin', en:'union-of-lublin', atlas:'LUBLIN_1569'},
+  {id:'pirineos-1659', fecha:'key645-pirineos-1659', es:'paz-de-los-pirineos', en:'peace-of-the-pyrenees'},
+  {id:'westfalia-1648', fecha:'key643-westfalia', es:'paz-de-westfalia', en:'peace-of-westphalia', atlas:'WESTFALIA'},
+  {id:'pragmatica-1713', fecha:'key643-pragmatica-1713', es:'pragmatica-sancion-1713', en:'pragmatic-sanction-1713', atlas:'PRAGMATICA_1713'},
+  {id:'nystad-1721', fecha:'key643-nystad-1721', es:'paz-de-nystad', en:'treaty-of-nystad'},
+  {id:'repartos-1772-1795', fecha:'key643-fin-polonia-1795', es:'repartos-de-polonia', en:'partitions-of-poland', atlas:'FIN_POLONIA_1795'},
 ]);
 
 export const EVENT_BASE = Object.freeze({es: '/es/evento', en: '/en/event'});

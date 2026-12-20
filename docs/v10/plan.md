@@ -2,6 +2,16 @@
 
 La V9 cierra con 3.503 fichas, 50 páginas de acontecimientos por idioma y 61 historias. La V10 empieza por hacer citables las páginas y después conecta los acontecimientos con los cambios políticos y familiares. Cada entrega incluye ambas ediciones. Los números corresponden a hitos previstos y GitHub asigna la versión publicada al fusionar.
 
+## Cinco fases de integración
+
+Los números de la tabla identifican el alcance original. Cada pareja se publica en una única entrega menor con el número que asigna GitHub.
+
+1. 10.3 + 10.4 · Tratados y repartos.
+2. 10.5 + 10.6 · Evidencia y heráldica.
+3. 10.7 + 10.8 · Familias e instituciones.
+4. 10.9 + 10.10 · Cuatro historias de sucesión y rivalidad.
+5. 10.11 + 10.12 · Cuatro historias, catálogo y auditoría.
+
 ## Calendario de entregas
 
 | Versión prevista | Trabajo | Comprobación para cerrar |
@@ -41,3 +51,7 @@ El catálogo contiene 53 acontecimientos por idioma y el registro, 843 fechas. L
 - [Lier](../../src/content/eventos/matrimonios.js) y Burgos se documentan con la Galería de las Colecciones Reales, PARES, el Censo-Guía, el Ministerio de Cultura y la Universidad de Salamanca. El 3 de abril corresponde a las velaciones según la cronología de Zurita. El 19 de marzo se conserva como fase previa.
 - El enlace de San Juan de Luz se apoya en Mérimée y Versalles. En 10.3.0 se enlazará con la paz de 1659 y las capitulaciones.
 - Las fechas de las fases se resuelven desde el registro o desde [los hitos adicionales](../../src/data/datedEvents1020.js). Las pruebas de [reciprocidad y cronología](../../tests/release-1020.test.mjs) cubren las dos ediciones. La cartografía sigue siendo anual.
+
+### Fase 1 · Tratados, uniones y repartos
+
+Siete nuevas fichas enlazan Troyes, Lublin, los Pirineos, Westfalia, la Pragmática Sanción, Nystad y los tres repartos de Polonia con sus protagonistas y mapas antes y después de cada fase. La boda de 1660 y la paz de 1659 se enlazan en ambos sentidos.

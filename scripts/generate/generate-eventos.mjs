@@ -140,14 +140,18 @@ for (const [i, {event, record, anio}] of dated.entries()) {
     const source = record.fuentes?.[0];
     const neighbour = item => item && {nombre: item.event[locale].nombre, path: eventPath(eventRouteById(item.event.id), locale), anio: item.anio};
     const subject = {id: `evento:${event.id}`, nac: anio - 50, muer: anio + 10};
+    const pactId = {'pirineos-1659':'san-juan-luz-1660','san-juan-luz-1660':'pirineos-1659'}[event.id];
+    const pact = EVENTOS.find(e=>e.id===pactId);
     const data = {
+      pacto:pact && {nombre:pact[locale].nombre,path:eventPath(eventRouteById(pactId),locale)},
+      roles:event.roles && Object.fromEntries(Object.entries(event.roles).map(([id,n])=>[id,n[en?1:0]])),
       fechaId: event.fecha, ...eventConnections(event, locale), ...weddingLinks(event, locale),
       id: event.id, slug: eventCatalogSlug(route, locale), path: eventPath(route, locale), alterna: eventPath(route, en ? 'es' : 'en'),
       nombre: text.nombre, tipo: event.tipo, anio, lugar: text.lugar, resumen: text.resumen,
       fecha: {...record.inicio, ...(record.fin ? {fin: record.fin.valor} : {})},
       imagen: EVENT_ARTWORKS[event.id] ? {...EVENT_ARTWORKS[event.id], ...EVENT_ARTWORKS[event.id][locale], es: undefined, en: undefined} : null,
       fechaFuente: source ? {titulo: source.title, url: source.url, localizador: en ? source.locatorEn || source.locator : source.locator} : null,
-      secciones: text.secciones.map(part => ({titulo: part.titulo, texto: part.texto, fuentes: part.fuentes || []})),
+      secciones: text.secciones.map(part => ({year:part.year, titulo: part.titulo, texto: part.texto, fuentes: part.fuentes || []})),
       fuentes: event.fuentes.map(f => ({titulo: f.titulo, url: f.url, localizador: en ? f.localizadorEn || f.localizador : f.localizador})),
       enlaces: [
         ...biographyLinks(subject, [text.resumen, ...text.secciones.map(part => part.texto)], linkIndex[locale], event.personas).map(({t, p}) => ({t, p})),

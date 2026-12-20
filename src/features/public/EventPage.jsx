@@ -83,8 +83,12 @@ export default function EventPage({data, locale = 'es'}) {
         {data.secciones.map((part, index) => <section key={part.titulo}>
           <h2>{part.titulo}</h2>
           <p><Linked parts={sectionParts[index]}/></p>
+          {part.year && <div className="event-page-actions">
+            {[part.year-1,part.year,part.year+1].map(y=><a key={y} className="event-page-map" href={`/${locale}?atlas=1&escena=europa&anio=${y}`}>{tr('Mapa','Map')} · {y}</a>)}
+          </div>}
           {!!part.fuentes?.length && <p className="public-long-bio-refs">{tr('Fuentes:', 'Sources:')} {part.fuentes.map((n, i) => data.fuentes[n] && <React.Fragment key={n}>{i > 0 && ' · '}<a href={data.fuentes[n].url} target="_blank" rel="noreferrer">{data.fuentes[n].titulo}</a></React.Fragment>)}</p>}
         </section>)}
+        {data.pacto && <p><a href={data.pacto.path}>{data.pacto.nombre} →</a></p>}
         {data.consecuencias?.map((c,i) => <section id={i===0 ? "consecuencias" : undefined} key={c.url}>
           <h2>{tr('Consecuencias políticas', 'Political consequences')}</h2>
           <p>{c.texto}</p>
@@ -121,6 +125,7 @@ export function EventsIndexPage({data, locale = 'es'}) {
       <p>{tr(`${data.items.length} acontecimientos con página propia, entre ellos matrimonios, batallas y tratados. Así se explica qué ocurrió, quiénes intervinieron y en qué fuentes se apoya cada dato.`, `${data.items.length} events, including marriages, battles and treaties. Explore the people involved and the sources for each account.`)}</p></section>
     <nav className="event-highlights" aria-label={tr('Selección de acontecimientos','Selected events')}>
       {[['marriages',tr('Matrimonios dinásticos','Dynastic marriages'),item=>item.tipo==='matrimonio'],
+        ['pacts',tr('Tratados y sucesiones','Treaties and successions'),item=>['tratado','union','reparto','sancion'].includes(item.tipo)],
         ['consequences',tr('Batallas y sucesiones','Battles and successions'),item=>['nancy-1477','bosworth-1485','mohacs-1526'].includes(item.id)]
       ].map(([key,title,include])=><section className="public-content-card" key={key}>
         <h2>{title}</h2>
