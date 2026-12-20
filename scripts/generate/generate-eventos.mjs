@@ -113,6 +113,7 @@ const mentionTargets = locale => EVENTOS.map(event => ({id: event.id, path: even
 const MENTION_TARGETS = {es: mentionTargets('es'), en: mentionTargets('en')};
 const inventory = {dates: HISTORICAL_EVENTS.map(r=>r.id), events:{}, reverse:{people:{}, houses:{}, territories:{}}};
 if (DATED.size !== inventory.dates.length) throw Error('Duplicate historical date ID');
+const eventEvidence = {es:new Map(),en:new Map()};
 const dated = EVENTOS.map(event => {
   const record = DATED.get(event.fecha);
   if (!record) throw new Error(`Evento ${event.id}: la fecha ${event.fecha} no está en el modelo de fechas`);
@@ -164,6 +165,11 @@ for (const [i, {event, record, anio}] of dated.entries()) {
       mapa: `/${locale}?atlas=1&escena=europa&anio=${event.anioAtlas || anio}`,
       anterior: neighbour(dated[i - 1]), siguiente: neighbour(dated[i + 1]),
     };
+    const opening = data.secciones[0];
+    eventEvidence[locale].set(event.id, {
+      id:event.id, name:data.nombre, path:data.path+'#evidence-section-1', year:anio,
+      text:opening.texto, source:data.fuentes[opening.fuentes[0]]
+    });
     entry.pages[locale] = {path:data.path, place:data.lugar, map:data.mapa};
     if (locale === 'es') {
       entry.houses = dynastyNames;
@@ -236,6 +242,9 @@ for (const {file, kind, locale} of entityFiles) {
   const data = await readJson(file);
   if (!data?.nombre) continue;
   const before = JSON.stringify(data), texts = entityTexts(data, kind).filter(text => typeof text === 'string' && text.trim());
+  const related = inventory.reverse[kind==='dinastia'?'houses':'territories'][data.key||data.nombre] || [];
+  if(related.length) data.eventEvidence=related.map(id=>eventEvidence[locale].get(id));
+  else delete data.eventEvidence;
   const people = biographyLinks(entitySubject(data, kind, data.key || data.nombre), texts, linkIndex[locale], entityPeople(data, kind)).map(({t, p}) => ({t, p}));
   const events = eventMentions(texts, MENTION_TARGETS[locale]).map(({t, p}) => ({t, p}));
   const found = [...people, ...events.filter(event => !people.some(person => person.t === event.t))];

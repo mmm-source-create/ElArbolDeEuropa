@@ -2,6 +2,7 @@
 // (/es/eventos, /en/events). Static HTML, like the day pages: the date with its calendar and source, a link to
 // the map of its year and to the page of its day, the explanation with links to the people it names, its
 // protagonists, houses, territories and stories, and the sources of each section.
+import {ClaimLink} from '../../components/ClaimLink.jsx';
 import React from 'react';
 import {usePublicMeta, Breadcrumbs, PersonaMiniCard} from './publicShared.jsx';
 import SiteHeader from '../../components/SiteHeader.jsx';
@@ -80,13 +81,17 @@ export default function EventPage({data, locale = 'es'}) {
     </figure>}
     <div className="event-page-body">
       <article className="public-long-bio event-page-text" aria-label={tr('Qué ocurrió', 'What happened')}>
-        {data.secciones.map((part, index) => <section key={part.titulo}>
+        {data.secciones.map((part, index) => <section key={part.titulo} id={`evidence-section-${index+1}`}>
           <h2>{part.titulo}</h2>
           <p><Linked parts={sectionParts[index]}/></p>
           {part.year && <div className="event-page-actions">
             {[part.year-1,part.year,part.year+1].map(y=><a key={y} className="event-page-map" href={`/${locale}?atlas=1&escena=europa&anio=${y}`}>{tr('Mapa','Map')} · {y}</a>)}
           </div>}
           {!!part.fuentes?.length && <p className="public-long-bio-refs">{tr('Fuentes:', 'Sources:')} {part.fuentes.map((n, i) => data.fuentes[n] && <React.Fragment key={n}>{i > 0 && ' · '}<a href={data.fuentes[n].url} target="_blank" rel="noreferrer">{data.fuentes[n].titulo}</a></React.Fragment>)}</p>}
+          <details><summary>{tr('Pasajes y enlace permanente','Source passages and permalink')}</summary>
+            {part.fuentes.map(n=><p key={n}><a href={data.fuentes[n].url}>{data.fuentes[n].titulo}</a> · {data.fuentes[n].localizador}</p>)}
+            <ClaimLink anchor={`evidence-section-${index+1}`} en={en} pending/>
+          </details>
         </section>)}
         {data.pacto && <p><a href={data.pacto.path}>{data.pacto.nombre} →</a></p>}
         {data.consecuencias?.map((c,i) => <section id={i===0 ? "consecuencias" : undefined} key={c.url}>
