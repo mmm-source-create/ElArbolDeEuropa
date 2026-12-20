@@ -1,3 +1,4 @@
+import Institutions from '../../components/Institutions.jsx';
 import EntityEvidence from '../../components/ClaimLink.jsx';
 import '../public/thumbnailLookup.js';
 import {escudoDe,nombreEmblema} from '../../content/dinastias/escudos.js';
@@ -50,6 +51,7 @@ export default function EnglishEntity({data:d}){
    {dynasty?<a className="public-primary" href={d.path?`${d.path}?atlas=1`:`/en?atlas=1&dinastia=${encodeURIComponent(d.key)}`}>Explore this house in the Atlas <ArrowRight size={15}/></a>
     :<div className="territory-actions"><a className="public-primary" href={d.path?`${d.path}?atlas=1`:`/en?atlas=1&territorio=${encodeURIComponent(d.key)}`}>Open in the Atlas <ArrowRight size={15}/></a><a className="public-secondary" href="#succession">Explore succession <ArrowRight size={15}/></a></div>}
   </header>
+      {!dynasty&&<Institutions place={d.key} en/>}
       <EntityEvidence data={d} house={dynasty} en/>
   {!dynasty&&d.nota&&<p>{d.nota}</p>}
   {!dynasty&&!!d.pertenencias?.length&&<p>{d.pertenencias.map((v,i)=><span key={i}>Part of <EntityLink kind="territorio" name={v.key} label={v.name}/> from {v.desde}. </span>)}</p>}

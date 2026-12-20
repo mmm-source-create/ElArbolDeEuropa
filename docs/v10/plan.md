@@ -59,3 +59,7 @@ Siete nuevas fichas enlazan Troyes, Lublin, los Pirineos, Westfalia, la Pragmát
 ### Fase 2 · Evidencia por dato y heráldica de tres casas
 
 Enlaces a pasajes bilingües en acontecimientos, territorios, casas y personas. La revisión de un dato conserva su alcance, autoría y fecha. Siete notas explican el león de Habsburgo, las flores de lis de Valois y las águilas de los Piast junto al blasón y al crédito de cada imagen.
+
+### Fase 3 · Familias de Opole, Mazovia y Georgia y gobiernos de las coronas
+
+Viola, Bárbara y Natia tienen fichas bilingües. Catorce referencias por vínculo documentan tres matrimonios y cuatro parejas de progenitores. El inventario de filiaciones incompletas baja de 536 a 532. Ocho ejemplos de gobierno distinguen titulares, regentes, electores y pretendientes en las fichas de personas y territorios.

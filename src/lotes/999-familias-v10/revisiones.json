@@ -1,0 +1,184 @@
+{
+  "person:VIOLAOPOL:spouse:CASIMIRO1OPOLE": {
+    "reviewedAt": "2026-12-20",
+    "editor": "Codex",
+    "certainty": "documented",
+    "sources": [
+      {
+        "title": "Miasto Opole · Władczynie Opola",
+        "url": "https://www.opole.pl/dla-mieszkanca/aktualnosc/opolskie-ksiezne-byly-zaradne-i-przedsiebiorcze",
+        "locator": "Viola, esposa de Casimiro, y continuadora de su política de poblamiento.",
+        "locatorEn": "Viola, wife of Casimir, and her continuation of his settlement policy."
+      }
+    ]
+  },
+  "person:CASIMIRO1OPOLE:spouse:VIOLAOPOL": {
+    "reviewedAt": "2026-12-20",
+    "editor": "Codex",
+    "certainty": "documented",
+    "sources": [
+      {
+        "title": "Miasto Opole · Władczynie Opola",
+        "url": "https://www.opole.pl/dla-mieszkanca/aktualnosc/opolskie-ksiezne-byly-zaradne-i-przedsiebiorcze",
+        "locator": "Viola, esposa de Casimiro, y continuadora de su política de poblamiento.",
+        "locatorEn": "Viola, wife of Casimir, and her continuation of his settlement policy."
+      }
+    ]
+  },
+  "person:WLADYSLAWOPOLE:mother": {
+    "reviewedAt": "2026-12-20",
+    "editor": "Codex",
+    "certainty": "documented",
+    "sources": [
+      {
+        "title": "Miasto Opole · Miłość, która dała początek Opolu",
+        "url": "https://www.opole.pl/dla-mieszkanca/aktualnosc/milosc-ktora-dala-poczatek-opolu",
+        "locator": "Hijos de Viola y Casimiro, Ladislao y Eufrosina. Tutela tras la muerte de Casimiro.",
+        "locatorEn": "Children of Viola and Casimir, Władysław and Euphrosyne. Guardianship after Casimir’s death."
+      }
+    ]
+  },
+  "person:WLADYSLAWOPOLE:father": {
+    "reviewedAt": "2026-12-20",
+    "editor": "Codex",
+    "certainty": "documented",
+    "sources": [
+      {
+        "title": "Miasto Opole · Miłość, która dała początek Opolu",
+        "url": "https://www.opole.pl/dla-mieszkanca/aktualnosc/milosc-ktora-dala-poczatek-opolu",
+        "locator": "Hijos de Viola y Casimiro, Ladislao y Eufrosina. Tutela tras la muerte de Casimiro.",
+        "locatorEn": "Children of Viola and Casimir, Władysław and Euphrosyne. Guardianship after Casimir’s death."
+      }
+    ]
+  },
+  "person:EUFROSINAOPOLE:mother": {
+    "reviewedAt": "2026-12-20",
+    "editor": "Codex",
+    "certainty": "documented",
+    "sources": [
+      {
+        "title": "Miasto Opole · Miłość, która dała początek Opolu",
+        "url": "https://www.opole.pl/dla-mieszkanca/aktualnosc/milosc-ktora-dala-poczatek-opolu",
+        "locator": "Hijos de Viola y Casimiro, Ladislao y Eufrosina. Tutela tras la muerte de Casimiro.",
+        "locatorEn": "Children of Viola and Casimir, Władysław and Euphrosyne. Guardianship after Casimir’s death."
+      }
+    ]
+  },
+  "person:EUFROSINAOPOLE:father": {
+    "reviewedAt": "2026-12-20",
+    "editor": "Codex",
+    "certainty": "documented",
+    "sources": [
+      {
+        "title": "Miasto Opole · Miłość, która dała początek Opolu",
+        "url": "https://www.opole.pl/dla-mieszkanca/aktualnosc/milosc-ktora-dala-poczatek-opolu",
+        "locator": "Hijos de Viola y Casimiro, Ladislao y Eufrosina. Tutela tras la muerte de Casimiro.",
+        "locatorEn": "Children of Viola and Casimir, Władysław and Euphrosyne. Guardianship after Casimir’s death."
+      }
+    ]
+  },
+  "person:BARBARAMAZV10:spouse:BOLESLAO4MAZ": {
+    "reviewedAt": "2026-12-20",
+    "editor": "Codex",
+    "certainty": "documented",
+    "sources": [
+      {
+        "title": "Kronika Zamkowa · Źródła pisane do dziejów zamku książąt mazowieckich w Warszawie",
+        "url": "https://bazhum.muzhp.pl/media/texts/none/2007-tom-12-5354/kronika_zamkowa_roczniki-r2007-t1_2_53_54-s187-210.pdf#page=14",
+        "locator": "Regencia tras Boleslao IV, Bárbara como viuda y mayoría de Conrado en 1462.",
+        "locatorEn": "Regency after Bolesław IV, his widow Barbara and Konrad’s majority in 1462."
+      }
+    ]
+  },
+  "person:BOLESLAO4MAZ:spouse:BARBARAMAZV10": {
+    "reviewedAt": "2026-12-20",
+    "editor": "Codex",
+    "certainty": "documented",
+    "sources": [
+      {
+        "title": "Kronika Zamkowa · Źródła pisane do dziejów zamku książąt mazowieckich w Warszawie",
+        "url": "https://bazhum.muzhp.pl/media/texts/none/2007-tom-12-5354/kronika_zamkowa_roczniki-r2007-t1_2_53_54-s187-210.pdf#page=14",
+        "locator": "Regencia tras Boleslao IV, Bárbara como viuda y mayoría de Conrado en 1462.",
+        "locatorEn": "Regency after Bolesław IV, his widow Barbara and Konrad’s majority in 1462."
+      }
+    ]
+  },
+  "person:KONRAD3MAZ:mother": {
+    "reviewedAt": "2026-12-20",
+    "editor": "Codex",
+    "certainty": "documented",
+    "sources": [
+      {
+        "title": "AGAD · Miscellanea Historico-Archivistica XXV",
+        "url": "https://agad.gov.pl/wp-content/uploads/2022/11/tom-25.pdf#page=179",
+        "locator": "Bárbara Aleksandrówna como madre y reparto entre los cuatro hijos de Boleslao IV.",
+        "locatorEn": "Barbara Aleksandrówna as mother and partition among Bolesław IV’s four sons."
+      }
+    ]
+  },
+  "person:KONRAD3MAZ:father": {
+    "reviewedAt": "2026-12-20",
+    "editor": "Codex",
+    "certainty": "documented",
+    "sources": [
+      {
+        "title": "AGAD · Miscellanea Historico-Archivistica XXV",
+        "url": "https://agad.gov.pl/wp-content/uploads/2022/11/tom-25.pdf#page=179",
+        "locator": "Bárbara Aleksandrówna como madre y reparto entre los cuatro hijos de Boleslao IV.",
+        "locatorEn": "Barbara Aleksandrówna as mother and partition among Bolesław IV’s four sons."
+      }
+    ]
+  },
+  "person:NATIAGEO:spouse:CONST1GEO": {
+    "reviewedAt": "2026-12-20",
+    "editor": "Codex",
+    "certainty": "documented",
+    "sources": [
+      {
+        "title": "Georgian Encyclopedia · ქუცნა ამირეჯიბი",
+        "url": "https://www.georgianencyclopedia.ge/ka/form/20493",
+        "locator": "Párrafo final, Natia, hija de Kutsna y esposa de Constantino I.",
+        "locatorEn": "Final paragraph, Natia as Kutsna’s daughter and wife of Constantine I."
+      }
+    ]
+  },
+  "person:CONST1GEO:spouse:NATIAGEO": {
+    "reviewedAt": "2026-12-20",
+    "editor": "Codex",
+    "certainty": "documented",
+    "sources": [
+      {
+        "title": "Georgian Encyclopedia · ქუცნა ამირეჯიბი",
+        "url": "https://www.georgianencyclopedia.ge/ka/form/20493",
+        "locator": "Párrafo final, Natia, hija de Kutsna y esposa de Constantino I.",
+        "locatorEn": "Final paragraph, Natia as Kutsna’s daughter and wife of Constantine I."
+      }
+    ]
+  },
+  "person:ALEX1GEO:mother": {
+    "reviewedAt": "2026-12-20",
+    "editor": "Codex",
+    "certainty": "documented",
+    "sources": [
+      {
+        "title": "Georgian Encyclopedia · ალექსანდრე I დიდი",
+        "url": "https://www.georgianencyclopedia.ge/ka/pdf-export/20233#page=1",
+        "locator": "Primer párrafo, Alejandro hijo de Constantino I y Natia, criado por su abuela Rusa.",
+        "locatorEn": "Opening paragraph, Alexander as son of Constantine I and Natia, raised by his grandmother Rusa."
+      }
+    ]
+  },
+  "person:ALEX1GEO:father": {
+    "reviewedAt": "2026-12-20",
+    "editor": "Codex",
+    "certainty": "documented",
+    "sources": [
+      {
+        "title": "Georgian Encyclopedia · ალექსანდრე I დიდი",
+        "url": "https://www.georgianencyclopedia.ge/ka/pdf-export/20233#page=1",
+        "locator": "Primer párrafo, Alejandro hijo de Constantino I y Natia, criado por su abuela Rusa.",
+        "locatorEn": "Opening paragraph, Alexander as son of Constantine I and Natia, raised by his grandmother Rusa."
+      }
+    ]
+  }
+}

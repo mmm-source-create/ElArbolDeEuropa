@@ -1,0 +1,29 @@
+{
+  "CASIMIRO1OPOLE": {
+    "conyuges": [
+      "VIOLAOPOL"
+    ]
+  },
+  "WLADYSLAWOPOLE": {
+    "madre": "VIOLAOPOL"
+  },
+  "EUFROSINAOPOLE": {
+    "madre": "VIOLAOPOL"
+  },
+  "BOLESLAO4MAZ": {
+    "conyuges": [
+      "BARBARAMAZV10"
+    ]
+  },
+  "KONRAD3MAZ": {
+    "madre": "BARBARAMAZV10"
+  },
+  "CONST1GEO": {
+    "conyuges": [
+      "NATIAGEO"
+    ]
+  },
+  "ALEX1GEO": {
+    "madre": "NATIAGEO"
+  }
+}
