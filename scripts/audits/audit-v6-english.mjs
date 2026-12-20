@@ -1,3 +1,5 @@
+import {HISTORIAS} from '../../src/data/historias.js';
+import {STORIES_V10_ES} from '../../src/data/historiasV10.js';
 import fs from 'node:fs/promises';
 import {V6_DYNASTIES,V6_PEOPLE,V6_READY,V6_STATUSES,V6_STORIES,V6_TERRITORIES} from '../../src/features/english/v6/index.js';
 import {COMPLETE_ENGLISH_PROFILES} from '../../src/features/english/fullProfiles.js';
@@ -66,7 +68,12 @@ if(V6_DYNASTIES.length!==493)errors.push(`pending dynasties total: ${V6_DYNASTIE
 if(V6_TERRITORIES.length!==1037)errors.push(`pending territories total: ${V6_TERRITORIES.length}/1037`);
 // 6.1.2: ten dynasty stories.
 // 6.1.3: six more stories.
-if(Object.keys(V6_STORIES).length!==57)errors.push(`pending story entries total: ${Object.keys(V6_STORIES).length}/57`);
+const v10Ids=new Set(STORIES_V10_ES.map(s=>s.id));
+const legacy=Object.keys(V6_STORIES).filter(id=>!v10Ids.has(id));
+if(legacy.length!==57)errors.push(`legacy story entries total: ${legacy.length}/57`);
+for(const s of STORIES_V10_ES){
+  if(V6_STORIES[s.id]?.content?.pasos?.length!==s.pasos.length)errors.push(`Missing V10 chapters for ${s.id}`);
+}
 if(Object.keys(COMPLETE_ENGLISH_PROFILES).length!==PERSONAS.length)errors.push(`complete people total: ${Object.keys(COMPLETE_ENGLISH_PROFILES).length}/${PERSONAS.length}`);
 // 8.3.0: nine family houses with complete bilingual histories.
 // 6.4.5: the houses of Ivrea-Chalon and Molina.
@@ -75,7 +82,8 @@ if(Object.keys(COMPLETE_ENGLISH_PROFILES).length!==PERSONAS.length)errors.push(`
 if(ENGLISH_DYNASTIES.length!==582)errors.push(`complete dynasties total: ${ENGLISH_DYNASTIES.length}/582`);
 // 6.8.0: the United Kingdom, the Austrian Empire and the kingdoms of Italy, Holland and Westphalia.
 if(ENGLISH_TERRITORIES.length!==Object.keys(TERRITORIOS).length)errors.push(`complete territories total: ${ENGLISH_TERRITORIES.length}/${Object.keys(TERRITORIOS).length}`); // 9.0.0: compared with the data.
-if(TRANSLATED_STORIES.filter(story=>story.chapters>0).length!==61)errors.push(`complete stories total: ${TRANSLATED_STORIES.filter(story=>story.chapters>0).length}/61`);
+same(TRANSLATED_STORIES.filter(s=>s.chapters>0).map(s=>s.id),
+     HISTORIAS.filter(s=>s.disponible).map(s=>s.id),'complete story IDs');
 if(TRANSLATED_STORIES.filter(story=>story.chapters===0).length!==0)errors.push(`planned story cards total: ${TRANSLATED_STORIES.filter(story=>story.chapters===0).length}/0`);
 unique(V6_DYNASTIES.map(item=>item.en),'dynasty slugs');
 unique(V6_TERRITORIES.map(item=>item.en),'territory slugs');
