@@ -1,3 +1,4 @@
+import {catalogueRoles,additionalOutcomes} from './catalogueRoles.js';
 // The keys are permanent event and person IDs. The source locator applies to the consequence.
 export const conexiones = {
   'nancy-1477': {
@@ -38,8 +39,35 @@ export const conexiones = {
 
 export function eventConnections(event, locale) {
   const item = conexiones[event.id];
-  if (!item) return {};
   const k = locale === 'en' ? 1 : 0;
+  if (!item) {
+    // The marriage dossiers already cite each dated step. Link the final succession here.
+    if(event.tipo==='matrimonio') return {
+      roles:Object.fromEntries(event.personas.map(id=>[id,k?'Spouse':'Contrayente'])),
+      consecuencias:event.phases.slice(-1).map(([phase,index,label])=>{
+        const f=event.fuentes[index];
+        return {phase,texto:label[k],titulo:f.titulo,url:f.url,localizador:k?f.localizadorEn:f.localizador};
+      }),
+    };
+    const cast=catalogueRoles[event.id] || event.roles;
+    if(!cast||Object.keys(cast).length!==event.personas.length||event.personas.some(id=>!cast[id]?.[k]))
+      throw Error('Missing participant role in '+event.id);
+    const roles=Object.fromEntries(event.personas.map(id=>[id,cast[id][k]]));
+    const extra=additionalOutcomes[event.id];
+    if(extra){
+      const [effect,titulo,url,locator]=extra;
+      return {roles,consecuencias:[{texto:effect[k],titulo,url,localizador:locator[k]}]};
+    }
+    // Reference the existing narrative and all its passage locators without printing it twice.
+    const parts=event[locale].secciones;
+    const section=parts.length-1;
+    const {texto,fuentes}=parts[section];
+    const refs=fuentes.map(i=>event.fuentes[i]).map(f=>({
+      titulo:f.titulo,url:f.url,localizador:k?f.localizadorEn:f.localizador,
+    }));
+    if(!refs.length||refs.some(r=>!r.localizador))throw Error('Missing outcome source in '+event.id);
+    return {roles,consecuencias:[{section,texto,...refs[0],refs}]};
+  }
   if (Object.keys(item.roles).length !== event.personas.length ||
       event.personas.some(id => !item.roles[id]?.[k]) || !item.efecto[k] || !item.pasaje[k] ||
       new URL(item.url).protocol !== 'https:') throw Error('Incomplete event: ' + event.id);

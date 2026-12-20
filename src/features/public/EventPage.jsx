@@ -70,7 +70,7 @@ export default function EventPage({data, locale = 'es'}) {
         {!!dateNotes.length && <div className="event-date-note"><dt>{tr('Datación', 'Dating')}</dt><dd>{dateNotes.join(' ')}</dd></div>}
         {data.lugar && <div><dt>{tr('Lugar', 'Place')}</dt><dd>{data.lugar}</dd></div>}
       </dl>
-      <p className="event-page-actions">{!!data.consecuencias?.length && <><a className="event-page-map" href="#consecuencias">{tr('Consecuencias políticas','Political consequences')} ↓</a>{' '}</>}<a className="event-page-map" href={data.mapa}>{tr(`Ver Europa en ${data.anio} en el mapa`, `See Europe in ${data.anio} on the map`)}</a>{nearYear && <> <a className="event-page-map" href={yearPath(nearYear, locale)}>{tr(`Europa en ${nearYear}`, `Europe in ${nearYear}`)}</a></>}</p>
+      <p className="event-page-actions">{!data.matrimonio && !!data.consecuencias?.length && <><a className="event-page-map" href="#consecuencias">{tr('Consecuencias políticas','Political consequences')} ↓</a>{' '}</>}<a className="event-page-map" href={data.mapa}>{tr(`Ver Europa en ${data.anio} en el mapa`, `See Europe in ${data.anio} on the map`)}</a>{nearYear && <> <a className="event-page-map" href={yearPath(nearYear, locale)}>{tr(`Europa en ${nearYear}`, `Europe in ${nearYear}`)}</a></>}</p>
     </header>
     {data.matrimonio && <Marriage data={data} locale={locale} tr={tr}/>}
     {data.imagen && <figure className="event-artwork">
@@ -82,7 +82,7 @@ export default function EventPage({data, locale = 'es'}) {
     <div className="event-page-body">
       <article className="public-long-bio event-page-text" aria-label={tr('Qué ocurrió', 'What happened')}>
         {data.secciones.map((part, index) => <section key={part.titulo} id={`evidence-section-${index+1}`}>
-          <h2>{part.titulo}</h2>
+          <h2 id={data.consecuencias?.some(c=>c.section===index)?'consecuencias':undefined}>{part.titulo}</h2>
           <p><Linked parts={sectionParts[index]}/></p>
           {part.year && <div className="event-page-actions">
             {[part.year-1,part.year,part.year+1].map(y=><a key={y} className="event-page-map" href={`/${locale}?atlas=1&escena=europa&anio=${y}`}>{tr('Mapa','Map')} · {y}</a>)}
@@ -94,10 +94,11 @@ export default function EventPage({data, locale = 'es'}) {
           </details>
         </section>)}
         {data.pacto && <p><a href={data.pacto.path}>{data.pacto.nombre} →</a></p>}
-        {data.consecuencias?.map((c,i) => <section id={i===0 ? "consecuencias" : undefined} key={c.url}>
+        {data.consecuencias?.filter(c=>c.section==null&&!c.phase).map((c,i) => <section id={i===0 ? "consecuencias" : undefined} key={c.url}>
           <h2>{tr('Consecuencias políticas', 'Political consequences')}</h2>
           <p>{c.texto}</p>
           <p className="public-long-bio-refs"><a href={c.url}>{c.titulo}</a> · {c.localizador}</p>
+          <ClaimLink anchor="consecuencias" en={en} pending/>
         </section>)}
       </article>
       <aside className="event-page-side">

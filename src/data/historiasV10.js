@@ -1,6 +1,8 @@
 import succession from './storiesV10Succession.js';
 
-const drafts = [...succession];
+import government from './storiesV10Government.js';
+
+const drafts = [...government,...succession];
 function translate(story,lang){
   const [id,,title,subtitle,description,related,refs,chapters]=story;
   const sources=refs.map(([titulo,url,es,en])=>({titulo,url,localizador:lang?en:es,localizadorEn:en}));

@@ -20,10 +20,10 @@ export const EVENTOS_831 = [
         "localizadorEn": "“Battaglia di L.” section: 29 May, imperial defeat and the settlements at Venice and Constance."
       },
       {
-        "titulo": "Comune di Legnano · La battaglia",
-        "url": "https://legnano.archivioclienti.it/www.comune.legnano.mi.it/index8bc1.html?channel=pagine&id=8&idmenu=2&mode=view",
-        "localizador": "Relato municipal de la batalla y tradición de Alberto da Giussano.",
-        "localizadorEn": "Municipal account of the battle and the tradition of Alberto da Giussano."
+        "titulo": "Treccani · Alberto da Giussano",
+        "url": "https://www.treccani.it/enciclopedia/alberto-da-giussano/",
+        "localizador": "La tradición de Alberto da Giussano en las crónicas de Galvano Fiamma.",
+        "localizadorEn": "The tradition of Alberto da Giussano in the chronicles of Galvano Fiamma."
       }
     ],
     "es": {
@@ -51,8 +51,7 @@ export const EVENTOS_831 = [
           "titulo": "Una negociación prolongada",
           "texto": "La victoria favoreció la negociación: la tregua de Venecia llegó en 1177 y la paz de Constanza, en 1183. Esta última reconoció importantes derechos de las comunas dentro del Imperio.",
           "fuentes": [
-            0,
-            1
+            0
           ]
         }
       ]
@@ -82,8 +81,7 @@ export const EVENTOS_831 = [
           "titulo": "A prolonged negotiation",
           "texto": "Victory strengthened the League’s negotiating position: the truce of Venice followed in 1177 and the Peace of Constance in 1183. The latter recognised substantial communal rights within the Empire.",
           "fuentes": [
-            0,
-            1
+            0
           ]
         }
       ]

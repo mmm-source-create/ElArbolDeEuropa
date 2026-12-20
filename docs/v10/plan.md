@@ -67,3 +67,16 @@ Viola, Bárbara y Natia tienen fichas bilingües. Catorce referencias por víncu
 ### Fase 4 · Sucesiones, alianzas y repartos en veinte capítulos
 
 Cuatro historias bilingües recorren las alianzas de los dieciséis hijos de María Teresa, las sucesiones sin descendencia, la rivalidad por el Báltico y los repartos de Polonia. Cada capítulo abre su año y sus protagonistas. Las conexiones expresas con acontecimientos tienen prioridad sobre la búsqueda por nombre.
+
+### Fase 5 · Gobierno, crédito y cierre del catálogo V10
+
+Cuatro historias sobre los validos, las regentes, los Hannover y los Fugger completan ocho recorridos y 38 capítulos bilingües. Las 60 fichas de acontecimientos reúnen 147 papeles por idioma y permiten localizar los desenlaces en el texto, en la cronología matrimonial o en una nota propia. El informe de cobertura distingue enlaces internos, respuestas externas y revisiones pendientes.
+
+## Comprobaciones de cierre / Closing checks
+
+- [Filiaciones pendientes / Parentage backlog](lagunas.md)
+- [Cobertura por idioma y fuentes pendientes / Coverage by language and outstanding sources](cobertura.md)
+
+Las cifras de cada entrega anterior describen el estado al publicarla. En las 47 fichas restantes se conservaron los pasajes de resultados pertinentes. Viena, Waterloo y Trafalgar recibieron además una nota de consecuencias con una fuente específica. Las fichas de las bodas remiten al desenlace sucesorio en su cronología.
+
+Counts in earlier entries describe their respective releases. The remaining 47 entries retain the relevant passages on outcomes. Vienna, Waterloo and Trafalgar also receive a dedicated, sourced outcome note. The marriage dossiers link the succession outcome to the timeline.

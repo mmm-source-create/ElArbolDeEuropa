@@ -1,6 +1,6 @@
 # Próximas actualizaciones / Upcoming updates
 
-[Plan V10](v10/plan.md) · Fase 4 de 5 / Phase 4 of 5 · Sucesiones, alianzas y repartos en veinte capítulos
+[Plan V10](v10/plan.md) · Fase 5 de 5 / Phase 5 of 5 · Gobierno, crédito y cierre del catálogo V10
 
 [8.6.1](releases/8.6.1.md) amplía la casa de Cilli: 26 fichas nuevas en las dos ediciones, de Federico I (1341) a Ulrico II (1456) y Margarita (1480), con sus esposas, hijas y alianzas con Piast, Jagellón, Kotromanić, Branković, Gorizia, Garai y Wittelsbach; historias de las casas de Cilli y Garai y 101 afirmaciones con pasaje. / The house of Cilli: 26 new bilingual profiles, two house histories and 101 sourced claims.
 
