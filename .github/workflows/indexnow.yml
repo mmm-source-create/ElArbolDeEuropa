@@ -2,8 +2,11 @@ name: IndexNow
 # Detect published changes after a merge; recover missed or rejected requests daily.
 # No npm install, site rebuild, Bing Webmaster API key or paid service is needed.
 on:
-  push:
-    branches: [main]
+  workflow_call:
+    inputs:
+      revision:
+        type: string
+        required: true
   schedule:
     - cron: '17 6 * * *'
   workflow_dispatch:
@@ -16,7 +19,7 @@ permissions:
   contents: read
 concurrency:
   group: indexnow
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   avisar:
     if: github.ref == 'refs/heads/main'
@@ -36,8 +39,8 @@ jobs:
       - name: Esperar a Cloudflare y avisar de los cambios publicados
         run: node scripts/deploy/indexnow.mjs --report .cache/indexnow/report.json
         env:
-          INDEXNOW_EXPECTED_REVISION: ${{ github.event_name == 'push' && github.sha || '' }}
-          INDEXNOW_SUBMIT_ALL: ${{ github.event_name == 'workflow_dispatch' && inputs.todo && '1' || '0' }}
+          INDEXNOW_EXPECTED_REVISION: ${{ inputs.revision || '' }}
+          INDEXNOW_SUBMIT_ALL: ${{ github.event_name == 'workflow_dispatch' && !inputs.revision && inputs.todo && '1' || '0' }}
       - name: Conservar los avisos aceptados aunque otro lote haya fallado
         if: always() && hashFiles('.cache/indexnow/state.json') != ''
         uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0

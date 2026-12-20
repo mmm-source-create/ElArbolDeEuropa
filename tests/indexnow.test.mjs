@@ -5,6 +5,7 @@ import {tmpdir} from 'node:os';
 import path from 'node:path';
 import {spawnSync} from 'node:child_process';
 import {createIndexNowManifest, validateIndexNowManifest, INDEXNOW_SITE as SITE} from '../scripts/lib/indexnow-manifest.mjs';
+import {verifyRelease} from '../scripts/deploy/verify-release.mjs';
 import {findKey, planNotifications, publishedManifest, submitBatch, notifyPublishedChanges} from '../scripts/deploy/indexnow.mjs';
 
 const key = 'a'.repeat(32), revision = 'b'.repeat(40), now = new Date('2026-12-15T12:00:00Z');
@@ -154,4 +155,18 @@ test('El comando devuelve error real para un manifiesto no válido', async () =>
     assert.equal(result.status, 1);
     assert.match(result.stderr, /vacío/);
   } finally { await rm(dir, {recursive: true, force: true}); }
+});
+
+test('Una publicación requiere la revisión de GitHub y el mismo inventario en producción', async () => {
+  const local = manifest({'/es': recent, '/en': recent});
+  const noNetwork = () => assert.fail('La verificación local no consulta la red');
+  assert.equal(await verifyRelease('local', revision, local, noNetwork), 2);
+  await assert.rejects(verifyRelease('local', 'a'.repeat(40), local, noNetwork), /revisión/);
+  await assert.rejects(verifyRelease('local', null, {...local, revision: null}, noNetwork), /revisión/);
+  await assert.rejects(verifyRelease('live', revision, manifest({}), noNetwork), /vacío/);
+  await assert.rejects(verifyRelease('live', revision, local, async () => manifest({'/es': recent, '/en': edited})), /difiere/);
+  assert.equal(await verifyRelease('live', revision, local, async ({expectedRevision}) => {
+    assert.equal(expectedRevision, revision);
+    return structuredClone(local);
+  }), 2);
 });

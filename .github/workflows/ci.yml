@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: "23 7 * * 1"
   workflow_dispatch:
+    inputs:
+      publicar:
+        description: Publicar main tras superar la validación
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -83,3 +88,7 @@ jobs:
           EADE_SSG_SAMPLE: .ssg-sample
       - name: Comprobar los datos regenerados
         run: node scripts/audits/audit-personas.mjs --fail-on-errors
+  publicar:
+    needs: validar
+    if: github.event.repository.visibility == 'public' && github.ref == 'refs/heads/main' && vars.CLOUDFLARE_DEPLOY == 'true' && (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.publicar))
+    uses: ./.github/workflows/deploy-cloudflare.yml
