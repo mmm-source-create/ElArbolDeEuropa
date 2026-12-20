@@ -92,3 +92,7 @@ jobs:
     needs: validar
     if: github.event.repository.visibility == 'public' && github.ref == 'refs/heads/main' && vars.CLOUDFLARE_DEPLOY == 'true' && (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.publicar))
     uses: ./.github/workflows/deploy-cloudflare.yml
+    # GitHub requires explicit forwarding even for environment-only secrets.
+    secrets:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
