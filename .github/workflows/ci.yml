@@ -90,5 +90,5 @@ jobs:
         run: node scripts/audits/audit-personas.mjs --fail-on-errors
   publicar:
     needs: validar
-    if: github.ref == 'refs/heads/main' && vars.CLOUDFLARE_DEPLOY == 'true' && (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.publicar))
+    if: github.event.repository.visibility == 'public' && github.ref == 'refs/heads/main' && vars.CLOUDFLARE_DEPLOY == 'true' && (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.publicar))
     uses: ./.github/workflows/deploy-cloudflare.yml

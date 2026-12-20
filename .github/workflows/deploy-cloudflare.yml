@@ -34,6 +34,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           node scripts/deploy/verify-release.mjs local
+          jq -r '"Archivos de Cloudflare · \(.files) de \(.freeFileLimit). Quedan \(.remainingFiles)."' .cloudflare/report.json >> "$GITHUB_STEP_SUMMARY"
           latest=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)
           if [[ "$latest" == "$GITHUB_SHA" ]]; then
             echo "current=true" >> "$GITHUB_OUTPUT"
