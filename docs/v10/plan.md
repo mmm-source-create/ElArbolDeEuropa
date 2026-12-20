@@ -55,3 +55,7 @@ El catálogo contiene 53 acontecimientos por idioma y el registro, 843 fechas. L
 ### Fase 1 · Tratados, uniones y repartos
 
 Siete nuevas fichas enlazan Troyes, Lublin, los Pirineos, Westfalia, la Pragmática Sanción, Nystad y los tres repartos de Polonia con sus protagonistas y mapas antes y después de cada fase. La boda de 1660 y la paz de 1659 se enlazan en ambos sentidos.
+
+### Fase 2 · Evidencia por dato y heráldica de tres casas
+
+Enlaces a pasajes bilingües en acontecimientos, territorios, casas y personas. La revisión de un dato conserva su alcance, autoría y fecha. Siete notas explican el león de Habsburgo, las flores de lis de Valois y las águilas de los Piast junto al blasón y al crédito de cada imagen.

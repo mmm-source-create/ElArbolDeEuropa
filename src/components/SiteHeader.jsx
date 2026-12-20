@@ -27,6 +27,23 @@ export default function SiteHeader({
   const isAtlas = variant === "atlas";
   const path = pathname || (typeof window === "undefined" ? "/es/" : window.location.pathname);
   const active = locale === "en" ? (/\/story(?:\/|$)|\/stories/.test(path) ? "historias" : /\/person(?:\/|$)|\/people/.test(path) ? "personas" : /\/dynast(?:y|ies)/.test(path)?"dinastias":/\/territor(?:y|ies)/.test(path)?"territorios":/\/challenge/.test(path)?"desafio":null) : isAtlas ? "atlas" : /\/persona(?:s|\/|$)/.test(path) ? "personas" : /\/dinastia(?:s|\/|$)/.test(path) ? "dinastias" : /\/territorio(?:s|\/|$)/.test(path) ? "territorios" : /\/historia(?:s|\/|$)/.test(path) ? "historias" : /\/desafio/.test(path) ? "desafio" : null;
+  const [fragment,setFragment] = useState('');
+  useEffect(()=>{
+    // Browsers may already have opened a parent details before hydration on a fragment visit.
+    function reveal(){
+      const hash=window.location.hash;
+      setFragment(hash.startsWith('#evidence-')?hash:'');
+      if(!hash.startsWith('#evidence-')) return;
+      const el=document.getElementById(hash.slice(1));
+      if(!el)return;
+      for(let node=el;node;node=node.parentElement) if(node.tagName==='DETAILS') node.open=true;
+      el.querySelector('details')?.setAttribute('open','');
+      el.scrollIntoView({block:'start'});
+    }
+    const timer=setTimeout(reveal,0);
+    window.addEventListener('hashchange',reveal);
+    return ()=>{clearTimeout(timer);window.removeEventListener('hashchange',reveal)};
+  },[path]);
   const equivalent = translatedEquivalent(path, locale === "en" ? "es" : "en");
   // 8.3.4: the logo has a text alternative (Bing reads an empty alt as missing); it stays aria-hidden beside the visible name.
   const brandAlt = locale === "en" ? `${SITE_NAME_EN} logo` : `Logotipo de ${SITE_NAME}`;
@@ -38,7 +55,7 @@ export default function SiteHeader({
     if (locale === code) return <span key={code} className="site-language-option active" aria-current="page">{label}</span>;
     if (onLanguageChange) return <button key={code} type="button" className="site-language-option" onClick={() => onLanguageChange(code)}>{label}</button>;
     const title = code === "en" ? (equivalent ? "Leer esta página en inglés" : "Sin traducción de esta página; abrir portada inglesa") : (equivalent ? "Read this page in Spanish" : "Open the Spanish home page");
-    return <a key={code} className="site-language-option" href={equivalent || `/${code}/`} hrefLang={code} lang={code} title={title}>{label}</a>;
+    return <a key={code} className="site-language-option" href={equivalent ? equivalent+fragment : `/${code}/`} hrefLang={code} lang={code} title={title}>{label}</a>;
   };
   const languageControl = <div className="site-language" role="group" aria-label="Idioma / Language">{["es", "en"].map(languageOption)}</div>;
 

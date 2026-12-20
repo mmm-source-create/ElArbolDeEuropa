@@ -1,3 +1,4 @@
+import EntityEvidence from '../../components/ClaimLink.jsx';
 import './thumbnailLookup.js';
 import {connectionUrl} from '../connections/connectionTree.js';
 import {entityMeta} from "./publicMeta.js";
@@ -62,6 +63,7 @@ export default function DynastyPage({slug,initialData=null}) {
         <div className="dynasty-counts"><span><b>{d.total}</b> {d.total===1?'persona registrada':'personas registradas'}</span><span><b>{relationCount}</b> {relationCount===1?'rama o conexión':'ramas y conexiones'}</span></div>
         <a className="public-primary" href={atlas}>Explorar esta casa en el Atlas <ArrowRight size={15}/></a>
       </header>
+      <EntityEvidence data={d} house/>
       <nav className="dynasty-nav" aria-label="Secciones de la dinastía">
         {hasConnections&&<a href="#casas">Casas de origen y ramas</a>}
         {d.editorial&&<a href="#historia">Historia de la casa</a>}<a href="#miembros">Personas</a>{!!d.fuentes.length&&<a href="#fuentes">Bibliografía</a>}

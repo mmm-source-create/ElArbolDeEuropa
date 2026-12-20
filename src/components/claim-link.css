@@ -1,0 +1,8 @@
+[id^="evidence-"] {scroll-margin-top:9rem;overflow-wrap:anywhere}
+[id^="evidence-"]:target {outline:2px solid var(--eade-gold);outline-offset:4px;border-radius:4px}
+.claim-link {display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin:.75rem 0;color:var(--eade-muted);font:500 .8rem/1.5 var(--eade-sans)}
+.entity-evidence {display:grid;gap:1rem;margin:1.5rem auto;max-width:58rem}
+.entity-evidence article {padding:.8rem 0;line-height:1.55}
+.entity-evidence article+article {border-top:1px solid var(--eade-border)}
+.entity-evidence summary {font:600 1.15rem var(--eade-serif);cursor:pointer}
+.entity-evidence a,.claim-link a {color:var(--eade-wine);text-underline-offset:3px}
