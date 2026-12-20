@@ -32,8 +32,9 @@ export default function SiteHeader({
     // Browsers may already have opened a parent details before hydration on a fragment visit.
     function reveal(){
       const hash=window.location.hash;
-      setFragment(hash.startsWith('#evidence-')?hash:'');
-      if(!hash.startsWith('#evidence-')) return;
+      const supported=hash.startsWith('#evidence-')||hash==='#consecuencias';
+      setFragment(supported?hash:'');
+      if(!supported) return;
       const el=document.getElementById(hash.slice(1));
       if(!el)return;
       for(let node=el;node;node=node.parentElement) if(node.tagName==='DETAILS') node.open=true;

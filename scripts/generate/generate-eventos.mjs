@@ -146,7 +146,6 @@ for (const [i, {event, record, anio}] of dated.entries()) {
     const pact = EVENTOS.find(e=>e.id===pactId);
     const data = {
       pacto:pact && {nombre:pact[locale].nombre,path:eventPath(eventRouteById(pactId),locale)},
-      roles:event.roles && Object.fromEntries(Object.entries(event.roles).map(([id,n])=>[id,n[en?1:0]])),
       fechaId: event.fecha, ...eventConnections(event, locale), ...weddingLinks(event, locale),
       id: event.id, slug: eventCatalogSlug(route, locale), path: eventPath(route, locale), alterna: eventPath(route, en ? 'es' : 'en'),
       nombre: text.nombre, tipo: event.tipo, anio, lugar: text.lugar, resumen: text.resumen,
