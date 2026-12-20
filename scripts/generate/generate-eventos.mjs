@@ -54,7 +54,8 @@ function relatedStories(event, year, locale) {
   const list = locale === 'en' ? storiesEn : storiesEs, out = [];
   for (const story of list) {
     const steps = story.pasos || [];
-    const index = steps.findIndex((step, i) => {
+    const linked = steps.findIndex(step => step.evento === event.id);
+    const index = linked >= 0 ? linked : steps.findIndex((step, i) => {
       const stepYear = Number(step.anio ?? (locale === 'en' ? storiesEs.find(s => s.slug === story.esSlug)?.pasos?.[i]?.anio : NaN));
       const text = `${step.titulo || ''} ${step.texto || ''}`;
       return Number.isFinite(stepYear) && Math.abs(stepYear - year) <= 2 && (mentions(text, name) || mentions(text, short));
