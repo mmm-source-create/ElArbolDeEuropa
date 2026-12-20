@@ -26,6 +26,29 @@ function Page({locale, path, children}) {
   </div>;
 }
 
+function Marriage({data, locale, tr}) {
+  const {parents, tree, phases, related} = data.matrimonio;
+  return <section className="event-marriage">
+    <h2>{tr('Las dos familias', 'The two families')}</h2>
+    <div className="marriage-pair">
+      {data.personas.map((person,i)=><div className="public-content-card" key={person.id}>
+        <PersonaMiniCard persona={person} compact locale={locale}/>
+        <h3>{tr('Padres', 'Parents')}</h3>
+        {parents[i].map(p=><a href={p.path} key={p.id}>{p.nombre}</a>)}
+      </div>)}
+    </div>
+    <a className="event-page-map" href={tree}>{tr('Ver a la pareja y sus padres en el árbol','See the couple and their parents in the tree')} →</a>
+    <ol className="marriage-phases">
+      {phases.map(({fecha,texto,fuente,mapa,person})=><li key={fecha.valor}>
+        <div><time>{formatEventDate(fecha,locale)}</time><small>{eventCalendarLabel(fecha,locale)}</small></div>
+        <div>{person ? <a href={person.path}>{texto}</a> : texto} <a className="phase-source" href={data.fuentes[fuente].url} title={data.fuentes[fuente].localizador}>{tr('Fuente','Source')}</a></div>
+        <a href={mapa}>{tr('Mapa','Map')} · {fecha.valor.slice(0,4)} →</a>
+      </li>)}
+    </ol>
+    {related && <p className="marriage-related">{tr('La otra boda de la doble alianza','The other wedding in the double alliance')} · <a href={related.path}>{related.nombre} →</a></p>}
+  </section>;
+}
+
 export default function EventPage({data, locale = 'es'}) {
   const en = locale === 'en', tr = (es, english) => en ? english : es;
   usePublicMeta(catalogMeta(data.slug, data));
@@ -46,8 +69,9 @@ export default function EventPage({data, locale = 'es'}) {
         {!!dateNotes.length && <div className="event-date-note"><dt>{tr('Datación', 'Dating')}</dt><dd>{dateNotes.join(' ')}</dd></div>}
         {data.lugar && <div><dt>{tr('Lugar', 'Place')}</dt><dd>{data.lugar}</dd></div>}
       </dl>
-      <p className="event-page-actions"><a className="event-page-map" href={data.mapa}>{tr(`Ver Europa en ${data.anio} en el mapa`, `See Europe in ${data.anio} on the map`)}</a>{nearYear && <> <a className="event-page-map" href={yearPath(nearYear, locale)}>{tr(`Europa en ${nearYear}`, `Europe in ${nearYear}`)}</a></>}</p>
+      <p className="event-page-actions">{!!data.consecuencias?.length && <><a className="event-page-map" href="#consecuencias">{tr('Consecuencias políticas','Political consequences')} ↓</a>{' '}</>}<a className="event-page-map" href={data.mapa}>{tr(`Ver Europa en ${data.anio} en el mapa`, `See Europe in ${data.anio} on the map`)}</a>{nearYear && <> <a className="event-page-map" href={yearPath(nearYear, locale)}>{tr(`Europa en ${nearYear}`, `Europe in ${nearYear}`)}</a></>}</p>
     </header>
+    {data.matrimonio && <Marriage data={data} locale={locale} tr={tr}/>}
     {data.imagen && <figure className="event-artwork">
       <a href={data.imagen.source} target="_blank" rel="noreferrer" aria-label={tr('Consultar la obra y sus créditos', 'View the artwork and its credits')}>
         <img src={data.imagen.src} srcSet={data.imagen.srcSet} sizes="(max-width: 720px) 92vw, 1100px" width={data.imagen.width} height={data.imagen.height} alt={data.imagen.alt} fetchPriority="high" decoding="async"/>
@@ -61,14 +85,14 @@ export default function EventPage({data, locale = 'es'}) {
           <p><Linked parts={sectionParts[index]}/></p>
           {!!part.fuentes?.length && <p className="public-long-bio-refs">{tr('Fuentes:', 'Sources:')} {part.fuentes.map((n, i) => data.fuentes[n] && <React.Fragment key={n}>{i > 0 && ' · '}<a href={data.fuentes[n].url} target="_blank" rel="noreferrer">{data.fuentes[n].titulo}</a></React.Fragment>)}</p>}
         </section>)}
-        {data.consecuencias?.map(c => <section key={c.url}>
+        {data.consecuencias?.map((c,i) => <section id={i===0 ? "consecuencias" : undefined} key={c.url}>
           <h2>{tr('Consecuencias políticas', 'Political consequences')}</h2>
           <p>{c.texto}</p>
           <p className="public-long-bio-refs"><a href={c.url}>{c.titulo}</a> · {c.localizador}</p>
         </section>)}
       </article>
       <aside className="event-page-side">
-        {!!data.personas?.length && <section className="public-content-card"><h2>{tr('Protagonistas', 'People involved')}</h2><div className="event-page-people">{data.personas.map(p => <React.Fragment key={p.id}><PersonaMiniCard persona={p} compact locale={locale}/>{data.roles?.[p.id] && <small>{data.roles[p.id]}</small>}</React.Fragment>)}</div></section>}
+        {!data.matrimonio && !!data.personas?.length && <section className="public-content-card"><h2>{tr('Protagonistas', 'People involved')}</h2><div className="event-page-people">{data.personas.map(p => <React.Fragment key={p.id}><PersonaMiniCard persona={p} compact locale={locale}/>{data.roles?.[p.id] && <small>{data.roles[p.id]}</small>}</React.Fragment>)}</div></section>}
         {!!data.dinastias?.length && <section className="public-content-card"><h2>{tr('Casas', 'Houses')}</h2><ul>{data.dinastias.map(d => <li key={d.path}><a href={d.path}>{d.nombre}{d.es ? ' · ES' : ''}</a></li>)}</ul></section>}
         {!!data.territorios?.length && <section className="public-content-card"><h2>{tr('Territorios', 'Territories')}</h2><ul>{data.territorios.map(t => <li key={t.path}><a href={t.path}>{t.nombre}{t.es ? ' · ES' : ''}</a></li>)}</ul></section>}
         {!!data.historias?.length && <section className="public-content-card"><h2>{tr('En las historias', 'In the stories')}</h2><ul>{data.historias.map(h => <li key={h.path}><a href={h.path}>{h.titulo}</a>{h.capitulo && <small> · {h.capitulo}</small>}</li>)}</ul></section>}
@@ -94,7 +118,15 @@ export function EventsIndexPage({data, locale = 'es'}) {
   return <Page locale={locale} path={EVENT_INDEX[locale]}>
     <Breadcrumbs locale={locale} items={[{label: tr('Inicio', 'Home'), href: home}, {label: tr('Acontecimientos', 'Events')}]}/>
     <section className="public-page-title"><span>{tr('Acontecimientos', 'Events')}</span><h1>{data.nombre}</h1>
-      <p>{tr(`${data.items.length} batallas, tratados y otros acontecimientos con página propia: qué ocurrió, quiénes intervinieron y en qué fuentes se apoya cada dato.`, `${data.items.length} battles, treaties and other events with a page of their own: what happened, who took part and the sources behind each fact.`)}</p></section>
+      <p>{tr(`${data.items.length} acontecimientos con página propia, entre ellos matrimonios, batallas y tratados. Así se explica qué ocurrió, quiénes intervinieron y en qué fuentes se apoya cada dato.`, `${data.items.length} events, including marriages, battles and treaties. Explore the people involved and the sources for each account.`)}</p></section>
+    <nav className="event-highlights" aria-label={tr('Selección de acontecimientos','Selected events')}>
+      {[['marriages',tr('Matrimonios dinásticos','Dynastic marriages'),item=>item.tipo==='matrimonio'],
+        ['consequences',tr('Batallas y sucesiones','Battles and successions'),item=>['nancy-1477','bosworth-1485','mohacs-1526'].includes(item.id)]
+      ].map(([key,title,include])=><section className="public-content-card" key={key}>
+        <h2>{title}</h2>
+        {data.items.filter(include).map(item=><a key={item.id} href={item.path}><span>{item.anio}</span> {item.nombre}</a>)}
+      </section>)}
+    </nav>
     {centuries.map(century => <section key={century} className="event-index-century" aria-labelledby={`siglo-${century}`}>
       <h2 id={`siglo-${century}`}>{en ? `${century}${century % 10 === 1 && century !== 11 ? 'st' : century % 10 === 2 && century !== 12 ? 'nd' : century % 10 === 3 && century !== 13 ? 'rd' : 'th'} century` : `Siglo ${roman(century)}`}</h2>
       <ol className="event-index-list">{data.items.filter(item => Math.floor((item.anio - 1) / 100) + 1 === century).map(item => <li key={item.id}>

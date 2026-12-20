@@ -1,4 +1,3 @@
-import PageCitation from './PageCitation.jsx';
 import { useEffect, useState } from "react";
 
 import {translatedEquivalent} from '../features/english/routes.js';
@@ -44,7 +43,7 @@ export default function SiteHeader({
   const languageControl = <div className="site-language" role="group" aria-label="Idioma / Language">{["es", "en"].map(languageOption)}</div>;
 
   return (
-    <><header className="site-header">
+    <header className="site-header">
       <a className="site-brand" href={locale === "en" ? "/en" : "/es"} aria-label={locale === "en" ? `${SITE_NAME_EN} — home` : `${SITE_NAME} — inicio`}>
         {isAtlas ? <span className={isAtlas ? 'sk dim atlas-logo-holder' : undefined}><img className="site-brand-logo" src="/brand/logo-28.webp" srcSet="/brand/logo-28.webp 1x, /brand/logo-56.webp 2x, /brand/logo-84.webp 3x" width="28" height="28" alt={brandAlt} aria-hidden="true" /></span> : <img className="site-brand-logo" src="/brand/logo-28.webp" srcSet="/brand/logo-28.webp 1x, /brand/logo-56.webp 2x, /brand/logo-84.webp 3x" width="28" height="28" alt={brandAlt} aria-hidden="true" />}
         <span className="site-brand-copy">
@@ -64,6 +63,5 @@ export default function SiteHeader({
         <button type="button" onClick={dismissNotice} aria-label={locale === "en" ? "Dismiss recommendation" : "Cerrar aviso"}><span aria-hidden="true">×</span></button>
       </aside>}
     </header>
-    {!isAtlas && <div className="citation-bar"><PageCitation locale={locale}/></div>}</>
   );
 }

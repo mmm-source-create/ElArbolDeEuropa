@@ -12,9 +12,9 @@ const page = (id, locale) => json(`../public/catalogos/${eventCatalogSlug(eventR
 
 test('8.4.1: sixteen additions make 50 bilingual, illustrated events with sources by section', () => {
   assert.equal(EVENTOS_841.length,16);
-  assert.equal(EVENTOS.length,50);
-  assert.equal(EVENT_ROUTES.length,50);
-  assert.equal(new Set(EVENTOS.map(e=>e.id)).size,50);
+  assert.ok(EVENTOS.length >= 50);
+  assert.equal(EVENT_ROUTES.length,EVENTOS.length);
+  assert.equal(new Set(EVENTOS.map(e=>e.id)).size,EVENTOS.length);
   assert.equal(Object.keys(EVENT_ARTWORKS_841).length,16);
   for (const event of EVENTOS_841) for (const locale of ['es','en']) {
     const data = page(event.id,locale);

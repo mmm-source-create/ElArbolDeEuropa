@@ -1,27 +1,40 @@
-dialog.page-citation {
-  color: #332b23;
-  background: #faf6ec;
-  width: min(32rem, 90vw);
-  box-sizing: border-box;
-  max-height: 90dvh;
-  margin: auto;
-  padding: clamp(1rem, 4vw, 2rem);
-  border: 1px solid #99856c;
-  border-radius: 12px;
-  text-align: left;
-  font: 1rem/1.5 system-ui, sans-serif;
+.site-footer-actions .citation-trigger {
+  display:inline-flex; align-items:center; gap:6px; min-height:36px;
+  padding:5px 12px; border:1px solid var(--eade-border-strong); border-radius:999px;
+  color:var(--eade-wine); background:var(--eade-paper-soft);
+  font:650 var(--fs-xs,12px)/1.4 var(--eade-sans); cursor:pointer;
 }
-dialog.page-citation:not([open]) { display: none; }
-.page-citation::backdrop { background: rgb(20 15 10 / 55%); }
-html[data-eade-theme="dark"] dialog.page-citation { background: #302b26; color: #faf2dd; color-scheme: dark; }
-.page-citation h2 { font: bold 1.5rem Georgia, serif; margin: 0 0 1rem; }
-.page-citation :is(textarea, select) { display:block; box-sizing:border-box; width:100%; padding:.6rem; margin:.4rem 0 1rem; font:inherit; background:transparent; color:inherit; border:1px solid #99856c; border-radius:5px; }
+.site-footer-actions .citation-trigger:hover { border-color:currentColor; }
+dialog.page-citation {
+  width:min(34rem,92vw); max-height:90dvh; margin:auto; box-sizing:border-box;
+  background:var(--eade-paper-soft); color:var(--eade-ink);
+  padding:clamp(16px,4vw,28px); border:1px solid var(--eade-border-strong);
+  border-radius:14px; box-shadow:var(--eade-shadow-card);
+  text-align:left; font:400 15px/1.5 var(--eade-sans);
+}
+dialog.page-citation:not([open]) { display:none; }
+.page-citation::backdrop { background:rgb(24 19 14 / 58%); backdrop-filter:blur(3px); }
+.page-citation .citation-heading,.page-citation .citation-actions {
+  display:flex; align-items:center; gap:10px; flex-wrap:wrap;
+}
+.page-citation .citation-heading {
+  justify-content:space-between; border-bottom:1px solid var(--eade-border);
+  padding-bottom:14px; margin-bottom:18px;
+}
+.page-citation h2 { font:600 1.65rem/1.2 var(--eade-serif); margin:0; color:inherit; }
+.page-citation label { font:650 13px var(--eade-sans); color:var(--eade-muted); }
+.page-citation :is(textarea, select) {
+  display:block; box-sizing:border-box; width:100%; padding:12px; margin:6px 0 16px;
+  font:400 15px/1.5 var(--eade-sans); background:var(--eade-paper-bright);
+  color:var(--eade-ink); border:1px solid var(--eade-border-strong); border-radius:8px;
+}
 .page-citation textarea { resize:vertical; overflow-wrap:anywhere; }
-:is(.site-footer,.citation-bar) .page-citation > div { display:flex; flex-wrap:wrap; gap:.75rem; align-items:center; }
-:is(.site-footer,.citation-bar) .page-citation :is(button,a) { font:inherit; color:inherit; padding:.45rem; text-decoration:underline; cursor:pointer; }
-:is(.site-footer,.citation-bar) .page-citation button:first-child { background:#853834; color:white; padding:.55rem 1rem; border-radius:6px; text-decoration:none; }
-.page-citation [role=status] { display:block; margin-top:.5rem; }
-
-.citation-bar { display:flex; justify-content:flex-end; padding:.45rem 4%; }
-.citation-bar > button { font:600 .85rem/1.5 system-ui; color:inherit; border:1px solid #99856c; padding:.35rem .85rem; border-radius:2rem; background:transparent; cursor:pointer; }
-.citation-bar > button:hover { text-decoration:underline; }
+.site-footer dialog.page-citation :is(button,a) {
+  display:inline-flex; align-items:center; justify-content:center; gap:7px; color:var(--eade-wine);
+  background:transparent; min-height:38px; padding:0 14px; border-radius:999px;
+  border:1px solid var(--eade-border-strong); font:600 14px var(--eade-sans); text-decoration:none; cursor:pointer;
+}
+.site-footer dialog.page-citation .citation-heading button { padding:0; width:38px; }
+.site-footer dialog.page-citation .citation-actions button { background:var(--eade-wine-fill); color:#fff8ee; border-color:transparent; }
+.site-footer dialog.page-citation :is(a,button):hover { border-color:currentColor; }
+.page-citation [role=status]:not(:empty) { display:block; margin-top:12px; color:var(--eade-muted); }

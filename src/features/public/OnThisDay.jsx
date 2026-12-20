@@ -85,7 +85,7 @@ export default function OnThisDay({locale = 'es'}) {
         <a className="home-onthisday-page" href={dayPath(date, locale)}>{tr('Página del día', 'Page of the day')}</a>
       </div>
     </div>
-    <p className="home-onthisday-note">{tr('Lo que ocurrió un día como este: acontecimientos, nacimientos, muertes y relevos de gobierno, cada uno en el calendario de su fuente.', 'What happened on a day like this: events, births, deaths and changes of government, each in the calendar of its source.')}</p>
+    <p className="home-onthisday-note">{tr('Lo que ocurrió un día como este: acontecimientos, nacimientos, muertes y relevos de gobierno, cada uno en el calendario de su fuente.', 'What happened on a day like this: events, births, deaths and changes of government, each in the calendar of its source.')} <a href={en ? '/en/events' : '/es/eventos'}>{tr('Ver todos los acontecimientos', 'Browse all events')} →</a></p>
     {entries.length > 0 && <div className="home-onthisday-filters" role="group" aria-label={tr('Filtrar por tipo', 'Filter by kind')}>
       <button type="button" aria-pressed={filter === 'all'} onClick={() => { setFilter('all'); setExpanded(false); }}>{tr('Todo', 'All')} <span>{entries.length}</span></button>
       {GROUPS.filter(group => counts[group]).map(group => <button type="button" key={group} data-group={group} aria-pressed={filter === group} onClick={() => { setFilter(group); setExpanded(false); }}>

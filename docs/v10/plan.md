@@ -33,3 +33,11 @@ La V9 cierra con 3.503 fichas, 50 páginas de acontecimientos por idioma y 61 hi
 El generador produce `public/event-connections.json` con 841 identificadores del registro cronológico y 50 acontecimientos bilingües. Cada entrada conserva su fecha de referencia, dos rutas, lugares y mapas. El índice inverso agrupa por persona, casa y territorio. Las casas se deducen de la filiación dinástica de los protagonistas.
 
 Nancy, Bosworth y Mohács incorporan papeles y consecuencias documentadas en `src/content/eventos/conexiones.js`. Quedan 47 fichas por enriquecer. Para la 10.2.0, distinguir el enlace matrimonial de los cambios sucesorios posteriores.
+
+## Entrega 10.2.0
+
+El catálogo contiene 53 acontecimientos por idioma y el registro, 843 fechas. Las dos bodas de la alianza Trastámara-Habsburgo se enlazan entre sí. Para San Juan de Luz se reutiliza el registro de 1660. Las fichas y los mapas distinguen la celebración, los derechos y las sucesiones posteriores.
+
+- [Lier](../../src/content/eventos/matrimonios.js) y Burgos se documentan con la Galería de las Colecciones Reales, PARES, el Censo-Guía, el Ministerio de Cultura y la Universidad de Salamanca. El 3 de abril corresponde a las velaciones según la cronología de Zurita. El 19 de marzo se conserva como fase previa.
+- El enlace de San Juan de Luz se apoya en Mérimée y Versalles. En 10.3.0 se enlazará con la paz de 1659 y las capitulaciones.
+- Las fechas de las fases se resuelven desde el registro o desde [los hitos adicionales](../../src/data/datedEvents1020.js). Las pruebas de [reciprocidad y cronología](../../tests/release-1020.test.mjs) cubren las dos ediciones. La cartografía sigue siendo anual.

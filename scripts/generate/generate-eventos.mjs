@@ -1,3 +1,4 @@
+import {MARRIAGE_MILESTONES} from '../../src/data/datedEvents1020.js';
 import {eventConnections} from '../../src/content/eventos/conexiones.js';
 // 8.1.0 · The data of the event pages and of their two indexes, in public/catalogos (evento-<slug>.json,
 // event-<slug>.json, eventos.json, events-en.json). Runs after the person, story and English generators, whose
@@ -73,6 +74,32 @@ const personRef = (id, locale) => {
     ? {id, nombre: p.nombre, path: p.path, role: p.role || '', dynasty: p.dynasty || ''}
     : {id, nombre: p.nombre, slug: p.slug, path: `/es/persona/${p.slug}`, titulo: p.titulo || '', dinastia: p.dinastia || ''};
 };
+function weddingLinks(event, locale) {
+  if (event.tipo !== 'matrimonio') return {};
+  const [first, second] = event.personas;
+  if (event.personas.length !== 2 || !peopleEs.get(first).conyugesIds.includes(second))
+    throw Error('Marriage absent from family tree: '+event.id);
+  const parents = event.personas.map(id => {
+    const {padre,madre} = peopleEs.get(id);
+    return [padre,madre].map(parent=>{
+      const ref = personRef(parent,locale);
+      if (!ref?.path) throw Error('Missing parent '+parent+' in '+event.id);
+      return ref;
+    });
+  });
+  const query = new URLSearchParams({atlas:'1'});
+  for (const id of [...event.personas,...parents.flat().map(p=>p.id)]) query.append('seleccion',id);
+  const phases = event.phases.map(([key,fuente,labels,personId])=>{
+    const fecha = DATED.get(key === 'wedding' ? event.fecha : key)?.inicio || MARRIAGE_MILESTONES[key];
+    const phase = {fecha,fuente,person:personId ? personRef(personId,locale) : undefined,texto:labels[locale==='en'?1:0]};
+    if (!event.fuentes[phase.fuente]) throw Error('Missing source for '+event.id);
+    return {...phase, mapa:`/${locale}?atlas=1&escena=europa&anio=${phase.fecha.valor.slice(0,4)}`};
+  });
+  const other = event.companion && EVENTOS.find(e=>e.id===event.companion);
+  const related = other && {nombre:other[locale].nombre,path:eventPath(eventRouteById(other.id),locale)};
+  return {matrimonio:{parents, phases, related, tree:`/${locale}?${query}`}};
+}
+
 async function entityRef(kind, name, locale) {
   const path = profileEntityPath(kind, name, locale);
   if (locale === 'es') return {nombre: name, path};
@@ -114,7 +141,7 @@ for (const [i, {event, record, anio}] of dated.entries()) {
     const neighbour = item => item && {nombre: item.event[locale].nombre, path: eventPath(eventRouteById(item.event.id), locale), anio: item.anio};
     const subject = {id: `evento:${event.id}`, nac: anio - 50, muer: anio + 10};
     const data = {
-      fechaId: event.fecha, ...eventConnections(event, locale),
+      fechaId: event.fecha, ...eventConnections(event, locale), ...weddingLinks(event, locale),
       id: event.id, slug: eventCatalogSlug(route, locale), path: eventPath(route, locale), alterna: eventPath(route, en ? 'es' : 'en'),
       nombre: text.nombre, tipo: event.tipo, anio, lugar: text.lugar, resumen: text.resumen,
       fecha: {...record.inicio, ...(record.fin ? {fin: record.fin.valor} : {})},

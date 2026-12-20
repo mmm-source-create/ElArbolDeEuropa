@@ -22,6 +22,9 @@ export const EVENT_ROUTES = Object.freeze([
   {id: 'waterloo-1815', fecha: 'key706-waterloo-1815', es: 'batalla-de-waterloo', en: 'battle-of-waterloo'},
   ...EVENT_ROUTES_831,
   ...EVENT_ROUTES_841,
+  {id:'lier-1496', fecha:'lier-1496', es:'juana-de-castilla-y-felipe-el-hermoso', en:'joanna-of-castile-and-philip-the-handsome'},
+  {id:'burgos-1497', fecha:'burgos-1497', es:'juan-de-aragon-y-margarita-de-austria', en:'john-of-aragon-and-margaret-of-austria'},
+  {id:'san-juan-luz-1660', fecha:'key645-san-juan-luz-1660', es:'luis-xiv-y-maria-teresa-de-austria', en:'louis-xiv-and-maria-theresa-of-spain'},
 ]);
 
 export const EVENT_BASE = Object.freeze({es: '/es/evento', en: '/en/event'});
