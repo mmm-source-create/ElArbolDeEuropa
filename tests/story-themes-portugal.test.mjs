@@ -36,7 +36,7 @@ test('las colecciones son opcionales y admiten historias compartidas', () => {
   assert.equal(groups[0].stories.length,7);assert.equal(groups[1].stories.length,5);
   assert.deepEqual(storyCollections('balduino-saladino'),['cruzadas','cultura-popular']);
   assert.deepEqual(storyCollections('borgona'),['herencias-conflictivas']);
-  assert.deepEqual(groups[2].stories.map(s=>s.id).sort(),['mohacs-caida-buda','habsburgo-capetos','iberia','ultimo-austria','estuardo-hannover','leonor-aquitania','visconti-sforza','borgona','corona-demasiado-grande','dos-coronas-dos-hijas','dos-rosas','federico-emperador-excomulgado','mindaugas-jogaila','napoles-corona-disputada','reino-partido-dos'].sort());
+  assert.deepEqual(groups[2].stories.map(s=>s.id).sort(),['europa-sin-herederos','mohacs-caida-buda','habsburgo-capetos','iberia','ultimo-austria','estuardo-hannover','leonor-aquitania','visconti-sforza','borgona','corona-demasiado-grande','dos-coronas-dos-hijas','dos-rosas','federico-emperador-excomulgado','mindaugas-jogaila','napoles-corona-disputada','reino-partido-dos'].sort());
   assert.ok(groups[2].stories.every(s=>s.disponible&&s.pasos?.length));
   assert.equal(HISTORIAS.filter(s=>s.disponible).length,HISTORIAS.length); // 9.0.0: compared with the data, not a fixed number that every batch has to raise.
   assert.equal(HISTORIAS.filter(s=>s.titulo==='El reino de los cielos').length,1);

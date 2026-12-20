@@ -63,3 +63,7 @@ Enlaces a pasajes bilingües en acontecimientos, territorios, casas y personas. 
 ### Fase 3 · Familias de Opole, Mazovia y Georgia y gobiernos de las coronas
 
 Viola, Bárbara y Natia tienen fichas bilingües. Catorce referencias por vínculo documentan tres matrimonios y cuatro parejas de progenitores. El inventario de filiaciones incompletas baja de 536 a 532. Ocho ejemplos de gobierno distinguen titulares, regentes, electores y pretendientes en las fichas de personas y territorios.
+
+### Fase 4 · Sucesiones, alianzas y repartos en veinte capítulos
+
+Cuatro historias bilingües recorren las alianzas de los dieciséis hijos de María Teresa, las sucesiones sin descendencia, la rivalidad por el Báltico y los repartos de Polonia. Cada capítulo abre su año y sus protagonistas. Las conexiones expresas con acontecimientos tienen prioridad sobre la búsqueda por nombre.
