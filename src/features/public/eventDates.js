@@ -1,7 +1,7 @@
 // 8.1.0 · Labels and dates of the event pages, without the page (testable in Node).
 import {MONTHS} from './onThisDayDates.js';
 
-const KINDS = {batalla: ['Batalla', 'Battle'], conquista: ['Conquista', 'Conquest'], tratado: ['Tratado', 'Treaty'], revuelta: ['Revuelta', 'Uprising'], coronacion: ['Coronación', 'Coronation'], concilio: ['Concilio', 'Council'], dieta: ['Dieta', 'Diet']};
+const KINDS = {matrimonio: ['Matrimonio dinástico','Dynastic marriage'], batalla: ['Batalla', 'Battle'], conquista: ['Conquista', 'Conquest'], tratado: ['Tratado', 'Treaty'], revuelta: ['Revuelta', 'Uprising'], coronacion: ['Coronación', 'Coronation'], concilio: ['Concilio', 'Council'], dieta: ['Dieta', 'Diet']};
 export const eventKind = (tipo, locale) => (KINDS[tipo] || ['Acontecimiento', 'Event'])[locale === 'en' ? 1 : 0];
 
 // «27 de julio de 1214», with the calendar of the source when it is the Julian one.

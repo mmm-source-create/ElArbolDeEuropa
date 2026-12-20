@@ -77,3 +77,4 @@
 .day-page-month li a,.day-page-month li span{display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:36px;border:1px solid var(--eade-border);border-radius:8px}
 .day-page-month li span{background:var(--eade-wine);border-color:var(--eade-wine);color:#fff;font:600 14px var(--eade-sans)}
 @media (max-width:520px){.day-page .home-onthisday-list>li{grid-template-columns:44px minmax(0,1fr)}}
+.home-onthisday-note a { color:var(--eade-wine); font-weight:600; text-underline-offset:3px; }

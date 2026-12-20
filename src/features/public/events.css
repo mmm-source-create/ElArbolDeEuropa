@@ -63,3 +63,26 @@
 .event-page-steps a:hover{text-decoration:underline;text-underline-offset:3px}
 .event-page .public-long-bio-refs a{text-decoration-color:color-mix(in srgb,currentColor 45%,transparent)}
 @media(max-width:600px){.event-page-head .event-page-actions{margin:20px 0 4px}.event-page-actions .event-page-map{flex:1 1 auto;justify-content:center}.event-page-steps{gap:14px}}
+.event-highlights,.marriage-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin:16px 0 24px; }
+.event-highlights section,.marriage-pair > div { margin:0; min-width:0; }
+.event-highlights a,.marriage-pair .public-content-card > a:not(:first-child) {
+ display:block; padding:8px 0; color:var(--eade-wine); line-height:1.45; text-decoration:none;
+}
+.event-highlights a:hover,.marriage-pair a:hover { text-decoration:underline; }
+.event-highlights a span { font-variant-numeric:tabular-nums; color:var(--eade-muted); margin-right:6px; }
+.event-marriage { margin:30px auto; max-width:900px; }
+.event-marriage > h2 { font:600 1.5rem/1.2 var(--eade-serif); text-align:center; }
+.marriage-pair h3 { margin:14px 0 0; padding-top:12px; border-top:1px solid var(--eade-border); color:var(--eade-muted); font:650 .8rem var(--eade-sans); }
+.event-marriage > .event-page-map { display:flex; text-align:center; max-width:100%; width:fit-content; height:auto; box-sizing:border-box; margin:auto; padding:10px 16px; }
+.marriage-phases { margin:26px 0; padding:0; list-style:none; }
+.marriage-phases li { display:grid; grid-template-columns:13rem 1fr auto; gap:12px; align-items:center; padding:14px 0; border-top:1px solid var(--eade-border); font:500 .94rem/1.45 var(--eade-sans); }
+.marriage-phases small { display:block; color:var(--eade-muted); }
+.marriage-phases a { color:var(--eade-wine); font-weight:600; }
+.marriage-phases .phase-source { font-size:.8rem; margin-left:6px; }
+@media(max-width:680px){
+ .event-highlights,.marriage-pair,.marriage-phases li { grid-template-columns:minmax(0,1fr); gap:8px; }
+}
+
+.event-page-actions { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; }
+.event-page-text #consecuencias { scroll-margin-top:9rem; }
+.marriage-related a { color:var(--eade-wine); }
