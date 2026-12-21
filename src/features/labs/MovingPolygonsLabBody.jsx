@@ -3,6 +3,8 @@ import {FlaskConical, Play, Pause, ExternalLink, ChevronUp, ChevronDown} from 'l
 import {parseEmbedMessage, embedCommand, chapterIndexForDate} from './movingPolygonsBridge.js';
 import {chapterWindow, chapterIndexForKey, chapterEventPage} from './movingPolygonsNavigation.js';
 import {MP_MAP, MP_ERAS, MP_CHAPTERS, MP_PEOPLE, embedUrl, fullMapUrl} from './movingPolygonsLab.js';
+import {labByKey} from './labCatalog.js';
+import {LabBar, LabStatusList, YearPageLink} from './labShared.jsx';
 
 export const LAB_PATHS = {es: '/es/laboratorio/mapas-animados', en: '/en/lab/animated-maps'};
 
@@ -20,13 +22,6 @@ export const LAB_TEXT = {
   linkOff: 'Conectando con el mapa…',
   people: 'En el árbol', noPeople: 'Sin personas enlazadas.', selected: 'Capítulo seleccionado',
   testing: 'Qué se prueba aquí',
-  tests: [
-   'Carga al hacer clic: la página no contacta con terceros hasta que se pulsa el botón.',
-   'Crédito visible «Mapa de Moving Polygons» y enlace al mapa completo.',
-   'Cada capítulo enlaza a las fichas por su ID estable, que no cambia aunque se corrija un nombre.',
-   'Mismo contenido en español e inglés.',
-   'Control del mapa desde la página (reproducir, pausar, ir a un capítulo) con los mensajes de control de Moving Polygons.',
-  ],
   personPath: slug => `/es/persona/${slug}`, home: 'Inicio', breadcrumb: 'Migas de pan',
   description: 'Prueba de integración de los mapas animados de Moving Polygons en El Árbol de Europa.',
   other: 'English', otherHref: '/en/lab/animated-maps',
@@ -44,13 +39,6 @@ export const LAB_TEXT = {
   linkOff: 'Connecting to the map…',
   people: 'In the tree', noPeople: 'No linked people.', selected: 'Selected chapter',
   testing: 'What this page tests',
-  tests: [
-   'Click to load: the page contacts no third party until the button is pressed.',
-   'Visible “Map by Moving Polygons” credit and a link to the full map.',
-   'Each chapter links to profiles by their stable ID, which survives a corrected name.',
-   'The same content in Spanish and English.',
-   'Controlling the map from the page (play, pause, go to a chapter) through Moving Polygons’ control messages.',
-  ],
   personPath: slug => `/en/person/${slug}`, home: 'Home', breadcrumb: 'Breadcrumb',
   description: 'Integration test of Moving Polygons’ animated maps in The Tree of Europe.',
   other: 'Español', otherHref: '/es/laboratorio/mapas-animados',
@@ -113,6 +101,8 @@ export function ChapterDetail({chapter, lang, eventPage = null}) {
   <time dateTime={chapter.date}>{formatChapterDate(chapter.date, lang)}</time>
   {/* 9.x · Alto fijo: el título reserva dos líneas y la lista de personas cuatro filas, para que la caja no cambie de tamaño al pasar de capítulo. */}
   <h3>{eventPage ? <a href={eventPage.path}>{chapter[lang]}</a> : chapter[lang]}</h3>
+  {/* 10.x: la página «Europa en <año>» más cercana, para ver el continente entero en ese momento. */}
+  <YearPageLink year={yearOf(chapter)} lang={lang}/>
   <h4>{t.people}</h4>
   <div className="mp-people">{chapter.people.length ? chapter.people.map(id => <PersonChip key={id} id={id} locale={lang} t={t}/>) : <p>{t.noPeople}</p>}</div>
  </aside>;
@@ -176,7 +166,7 @@ export default function MovingPolygonsLabBody({locale = 'es'}) {
  const mapTitle = MP_MAP.title[lang];
 
  return <>
-  <nav className="public-breadcrumbs" aria-label={t.breadcrumb}><a href={lang === 'en' ? '/en' : '/es'}>{t.home}</a><span aria-hidden="true">›</span><span>{t.crumb}</span><span aria-hidden="true">›</span><span aria-current="page">{t.title}</span><a className="mp-lang" href={t.otherHref} hrefLang={lang === 'en' ? 'es' : 'en'}>{t.other}</a></nav>
+  <LabBar lang={lang} title={t.title} otherHref={t.otherHref}/>
   <header className="public-page-title"><div className="public-page-icon"><FlaskConical size={22}/></div><span>{t.eyebrow}</span><h1>{t.title}</h1><p>{t.lead}</p></header>
   <p className="mp-badge" role="note">{t.badge}</p>
 
@@ -201,10 +191,10 @@ export default function MovingPolygonsLabBody({locale = 'es'}) {
        </div>}
     </div>
     <div className="mp-axis" role="group" aria-label={t.timeline}>
-     {eras.map(era => <span key={era.from} className="mp-axis-era" style={{left: `${((era.from - from) / span) * 100}%`, width: `${((Math.min(era.to, to) - era.from) / span) * 100}%`}}>{era[lang]}</span>)}
+     {eras.map(era => <span key={era.from} className="mp-axis-era" title={`${era[lang]} · ${era.from}–${era.to}`} style={{left: `${((era.from - from) / span) * 100}%`, width: `${((Math.min(era.to, to) - era.from) / span) * 100}%`}}>{era[lang]}</span>)}
      {MP_CHAPTERS.map((c, i) => <button key={i} type="button" className={`mp-tick${i === selected ? ' is-selected' : ''}`} style={{left: `${((yearOf(c) - from) / span) * 100}%`}} onClick={() => choose(i)} aria-label={`${formatChapterDate(c.date, lang)} · ${c[lang]}`} aria-pressed={i === selected}/>)}
     </div>
-    {loaded && slow && !link.ready && <p role="status">
+    {loaded && slow && !link.ready && <p className="mp-retry" role="status">
      {lang === 'en' ? 'The map has not responded yet. ' : 'El mapa aún no responde. '}
      <button type="button" onClick={()=>{load(); setAttempt(n=>n+1)}}>{lang === 'en' ? 'Retry with map controls' : 'Reintentar con los controles del mapa'}</button>
     </p>}
@@ -217,6 +207,6 @@ export default function MovingPolygonsLabBody({locale = 'es'}) {
    </div>
   </section>
 
-  <section className="mp-testing"><h2>{t.testing}</h2><ul>{t.tests.map(x => <li key={x}>{x}</li>)}</ul></section>
+  <section className="mp-testing"><h2>{t.testing}</h2><LabStatusList tests={labByKey('mapas-animados').tests} lang={lang}/></section>
  </>;
 }

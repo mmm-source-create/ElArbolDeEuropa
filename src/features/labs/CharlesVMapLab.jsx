@@ -10,19 +10,10 @@ import {LAB2_PATHS, LAB2_DATA, LAB2_TEXT, LAB2_MOMENTS, LAB2_START_YEAR, habsbur
 import '../public/public.css';
 import '../../styles/theme.css';
 import './moving-polygons-lab.css';
+import {labByKey} from './labCatalog.js';
+import {LabStrip, YearPageLink, useNoIndex} from './labShared.jsx';
 
 // 8.7.0 · Lab 2: the real profile of Charles V, with the Habsburg map under its header.
-function useNoIndex() {
-  useEffect(() => {
-    if (typeof document === 'undefined') return undefined;
-    let robots = document.querySelector('meta[name="robots"]');
-    const created = !robots, previous = robots?.getAttribute('content');
-    if (!robots) { robots = document.createElement('meta'); robots.setAttribute('name', 'robots'); document.head.appendChild(robots); }
-    robots.setAttribute('content', 'noindex,nofollow');
-    return () => { if (created) robots.remove(); else robots.setAttribute('content', previous); };
-  }, []);
-}
-
 // The site's theme (light or dark), followed while the page is open.
 function useSiteTheme() {
   const read = () => (typeof document !== 'undefined' && document.documentElement.dataset.eadeTheme === 'dark' ? 'dark' : 'light');
@@ -49,6 +40,7 @@ export function HabsburgMapSection({lang = 'es', theme = 'light'}) {
       {LAB2_MOMENTS.map(m => <button key={m.year} type="button" aria-pressed={m.year === year} onClick={() => { setYear(m.year); setLoaded(true); }}>
         <b>{m.year}</b><small>{m[lang]}</small></button>)}
     </div>
+    <p className="mp-lab2-year"><YearPageLink year={year} lang={lang}/></p>
     <div className="mp-frame">
       {loaded
         ? <iframe key={src} src={src} title={`${t.title} — Moving Polygons`} loading="lazy" allow="fullscreen" referrerPolicy="strict-origin-when-cross-origin"/>
@@ -80,7 +72,7 @@ export default function CharlesVMapLab({locale = 'es'}) {
   }, [lang]);
   const {persona} = state;
   return <div className="public-site"><SiteHeader locale={lang} pathname={path}/>
-    <p className="mp-badge mp-lab2-badge">{t.badge} <a href={LAB2_PATHS[lang === 'en' ? 'es' : 'en']}>{t.other}</a></p>
+    <LabStrip lang={lang} lab={labByKey('ficha-carlos-v')} note={t.note}/>
     {state.loading ? <main className="public-main"><ReadingSkeleton kind="person" locale={lang}/></main>
       : persona ? <PersonContent persona={persona} locale={lang} path={persona.path} mapSlot={<HabsburgMapSection lang={lang} theme={theme}/>}/>
         : <main className="public-main"><p role="alert">{t.missing}</p></main>}
