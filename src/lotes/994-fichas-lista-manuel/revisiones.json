@@ -1,0 +1,635 @@
+{
+ "person:MATILDEBRUNGLOGOW:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «m (May 1291) MECHTILD von Braunschweig, daughter of ALBRECHT \"der Große\" Herzog von Braunschweig und Lüneburg & his second wife Alessina di Monferrato ([1276]-[26 Apr/31 Aug] 1318, bur Glogau)»",
+    "locatorEn": "MedLands: “m (May 1291) MECHTILD von Braunschweig, daughter of ALBRECHT \"der Große\" Herzog von Braunschweig und Lüneburg & his second wife Alessina di Monferrato ([1276]-[26 Apr/31 Aug] 1318, bur Glogau)”"
+   }
+  ]
+ },
+ "person:MATILDEBRUNGLOGOW:spouse:ENRIQUE3GLOGOW": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «The Chronica Principum Brunsvicensium names \" duci Glogovie \" as husband of \" Mechtildis [filia Alberti] \" and their marriage \" 1291 mense Maio \"» … «The Chronica principum Polonie records that \" Heinrico Glogoviensis \" married \" Mechtildim filiam Alberti ducis Brunswicensis \"»",
+    "locatorEn": "MedLands: “The Chronica Principum Brunsvicensium names \" duci Glogovie \" as husband of \" Mechtildis [filia Alberti] \" and their marriage \" 1291 mense Maio \"” … “The Chronica principum Polonie records that \" Heinrico Glogoviensis \" married \" Mechtildim filiam Alberti ducis Brunswicensis \"”"
+   }
+  ]
+ },
+ "person:MATILDEBRUNGLOGOW:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «([1276]-[26 Apr/31 Aug] 1318, bur Glogau)» … «The Epytaphia ducum Slezie name \" Mechtildam, filiam ducis de Brunzwik \" as wife of \" Heynricus dux Glogowie \", specifying that she was buried in Lüben»",
+    "locatorEn": "MedLands: “([1276]-[26 Apr/31 Aug] 1318, bur Glogau)” … “The Epytaphia ducum Slezie name \" Mechtildam, filiam ducis de Brunzwik \" as wife of \" Heynricus dux Glogowie \", specifying that she was buried in Lüben”"
+   }
+  ]
+ },
+ "person:PREMISLAOGLOGOW:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «PRIMKO von Glogau ([1300/08]-11 Jan 1331, bur Lüben)» … «The Chronica principum Polonie names \" Heinricum, Conradum, Johannem et Primslaumalias Primko \" as the four sons of \" Heinricus dux Glogoviensis \", adding that Primko inherited \" Glogoviam \"»",
+    "locatorEn": "MedLands: “PRIMKO von Glogau ([1300/08]-11 Jan 1331, bur Lüben)” … “The Chronica principum Polonie names \" Heinricum, Conradum, Johannem et Primslaumalias Primko \" as the four sons of \" Heinricus dux Glogoviensis \", adding that Primko inherited \" Glogoviam \"”"
+   }
+  ]
+ },
+ "person:PREMISLAOGLOGOW:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «Heinrich I & his wife had nine children» … «PRIMKO von Glogau ([1300/08]-11 Jan 1331, bur Lüben)»",
+    "locatorEn": "MedLands: “Heinrich I & his wife had nine children” … “PRIMKO von Glogau ([1300/08]-11 Jan 1331, bur Lüben)”"
+   }
+  ]
+ },
+ "person:PREMISLAOGLOGOW:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «PRIMKO von Glogau ([1300/08]-11 Jan 1331, bur Lüben)» … «Cureus records the death in 1331 sine hærede of Primislaus Glogouiensis and his burial in monasterio Leubensi»",
+    "locatorEn": "MedLands: “PRIMKO von Glogau ([1300/08]-11 Jan 1331, bur Lüben)” … “Cureus records the death in 1331 sine hærede of Primislaus Glogouiensis and his burial in monasterio Leubensi”"
+   }
+  ]
+ },
+ "person:PREMISLAOGLOGOW:government:Ducado de Głogów:1309:1331:Duque": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «He succeeded his father in 1309 as PRIMKO II Duke of Glogau» … «Cureus records the death in 1331 sine hærede of Primislaus Glogouiensis»",
+    "locatorEn": "MedLands: “He succeeded his father in 1309 as PRIMKO II Duke of Glogau” … “Cureus records the death in 1331 sine hærede of Primislaus Glogouiensis”"
+   }
+  ]
+ },
+ "person:BOLKOOLESNICA:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «BOLKO [Boleslas] von Glogau ([1293/96]-before 23 Apr 1321)» … «agreed the division of their paternal succession with fratribus nostris Conrado et Bolkone , the latter receiving Gnezna, Kalis et Olesnicz..., by charter dated 1312»",
+    "locatorEn": "MedLands: “BOLKO [Boleslas] von Glogau ([1293/96]-before 23 Apr 1321)” … “agreed the division of their paternal succession with fratribus nostris Conrado et Bolkone , the latter receiving Gnezna, Kalis et Olesnicz..., by charter dated 1312”"
+   }
+  ]
+ },
+ "person:BOLKOOLESNICA:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «Heinrich I & his wife had nine children» … «BOLKO [Boleslas] von Glogau ([1293/96]-before 23 Apr 1321)»",
+    "locatorEn": "MedLands: “Heinrich I & his wife had nine children” … “BOLKO [Boleslas] von Glogau ([1293/96]-before 23 Apr 1321)”"
+   }
+  ]
+ },
+ "person:BOLKOOLESNICA:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «BOLKO [Boleslas] von Glogau ([1293/96]-before 23 Apr 1321)»",
+    "locatorEn": "MedLands: “BOLKO [Boleslas] von Glogau ([1293/96]-before 23 Apr 1321)”"
+   }
+  ]
+ },
+ "person:BOLKOOLESNICA:government:Ducado de Oleśnica:1312:1321:Duque": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «the latter receiving Gnezna, Kalis et Olesnicz..., by charter dated 1312» … «Boleslaus...dux Sylesiæ et dominus in Olesnitz confirmed privileges of Breslau church and donated properties, with the consent of domini Conradi ducis Silesiæ et domini de Nambslavia fratris nostri , by charter dated 20 Nov 1315»",
+    "locatorEn": "MedLands: “the latter receiving Gnezna, Kalis et Olesnicz..., by charter dated 1312” … “Boleslaus...dux Sylesiæ et dominus in Olesnitz confirmed privileges of Breslau church and donated properties, with the consent of domini Conradi ducis Silesiæ et domini de Nambslavia fratris nostri , by charter dated 20 Nov 1315”"
+   }
+  ]
+ },
+ "person:CATALINAGLOGOW:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «KATHARINA ([1300/05]-[5 Dec 1323/1326])» … «Pulcawa's Bohemian Chronicle records the marriage of \" Johanni marchioni \" and \" Katherina filia ducis Glogouie \"» … «The chronology dictates that Katharina was the daughter of Duke Heinrich I.»",
+    "locatorEn": "MedLands: “KATHARINA ([1300/05]-[5 Dec 1323/1326])” … “Pulcawa's Bohemian Chronicle records the marriage of \" Johanni marchioni \" and \" Katherina filia ducis Glogouie \"” … “The chronology dictates that Katharina was the daughter of Duke Heinrich I.”"
+   }
+  ]
+ },
+ "person:CATALINAGLOGOW:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «Heinrich I & his wife had nine children» … «KATHARINA ([1300/05]-[5 Dec 1323/1326])»",
+    "locatorEn": "MedLands: “Heinrich I & his wife had nine children” … “KATHARINA ([1300/05]-[5 Dec 1323/1326])”"
+   }
+  ]
+ },
+ "person:CATALINAGLOGOW:spouse:JUAN5BRAND": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «m firstly (before 24 Mar 1317) JOHANN V Markgraf von Brandenburg , son of HERMANN Markgraf von Brandenburg & his wife Anna of Austria ([15 Apr/16 Aug] 1302-Spandau 24 Mar 1317, bur Kloster Lehnin)»",
+    "locatorEn": "MedLands: “m firstly (before 24 Mar 1317) JOHANN V Markgraf von Brandenburg , son of HERMANN Markgraf von Brandenburg & his wife Anna of Austria ([15 Apr/16 Aug] 1302-Spandau 24 Mar 1317, bur Kloster Lehnin)”"
+   }
+  ]
+ },
+ "person:ARIASBOBADILLA:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica · Francisco Arias de Bobadilla",
+    "url": "https://historia-hispanica.rah.es/biografias/4242-francisco-arias-de-bobadilla",
+    "locator": "RAH: «Madrid, 10.XII.1537 – 21.I.1610» … «Fue uno de los hijos menores de Arias Gonzalo Dávila y su esposa Ana Girón, y nieto (por parte de padre) de Juan Arias Dávila, I conde de Puñonrostro»",
+    "locatorEn": "RAH: “Madrid, 10.XII.1537 – 21.I.1610” … “Fue uno de los hijos menores de Arias Gonzalo Dávila y su esposa Ana Girón, y nieto (por parte de padre) de Juan Arias Dávila, I conde de Puñonrostro”"
+   }
+  ]
+ },
+ "person:ARIASBOBADILLA:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica · Francisco Arias de Bobadilla",
+    "url": "https://historia-hispanica.rah.es/biografias/4242-francisco-arias-de-bobadilla",
+    "locator": "RAH: «Madrid, 10.XII.1537 – 21.I.1610» … «asistió por última vez el 13 de diciembre de 1609»",
+    "locatorEn": "RAH: “Madrid, 10.XII.1537 – 21.I.1610” … “asistió por última vez el 13 de diciembre de 1609”"
+   }
+  ]
+ },
+ "person:JUANENRIQUEMOR:spouse:MARGTYROL": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Moravia (margraves de Moravia)",
+    "url": "https://fmg.ac/Projects/MedLands/MORAVIA.htm",
+    "locator": "MedLands: «m firstly (14/16 Sep 1330, divorced 1341) as her first husband, MARGARETA \"Maultasch\" von Görz-Tirol, daughter of HEINRICH II Duke of Carinthia»",
+    "locatorEn": "MedLands: “m firstly (14/16 Sep 1330, divorced 1341) as her first husband, MARGARETA \"Maultasch\" von Görz-Tirol, daughter of HEINRICH II Duke of Carinthia”"
+   },
+   {
+    "title": "Deutsche Biographie · Margarethe Maultasch (NDB 16, 1990)",
+    "url": "https://www.deutsche-biographie.de/sfz58214.html#ndbcontent",
+    "locator": "NDB: «⚭ 1) Innsbruck 1330 (⚮ 1341, 1359) Johann Heinrich v. Böhmen-Luxemburg († 1375)»",
+    "locatorEn": "NDB: “⚭ 1) Innsbruck 1330 (⚮ 1341, 1359) Johann Heinrich v. Böhmen-Luxemburg († 1375)”"
+   }
+  ]
+ },
+ "person:JUANENRIQUEMOR:spouse:MARGOPAVA": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Moravia (margraves de Moravia)",
+    "url": "https://fmg.ac/Projects/MedLands/MORAVIA.htm",
+    "locator": "MedLands: «m secondly (1350) MARGARETA von Troppau, daughter of NIKOLAUS II Herzog von Troppau und Ratibor»",
+    "locatorEn": "MedLands: “m secondly (1350) MARGARETA von Troppau, daughter of NIKOLAUS II Herzog von Troppau und Ratibor”"
+   },
+   {
+    "title": "Deutsche Biographie · Johann (Heinrich), Graf von Tirol, Markgraf von Mähren (ADB 14, 1881)",
+    "url": "https://www.deutsche-biographie.de/gnd137070292.html#adbcontent",
+    "locator": "ADB: «Von seiner zweiten Gemahlin Margaretha von Troppau, die er 1350 heirathete († 1363), hinterließ er fünf Kinder»",
+    "locatorEn": "ADB: “Von seiner zweiten Gemahlin Margaretha von Troppau, die er 1350 heirathete († 1363), hinterließ er fünf Kinder”"
+   }
+  ]
+ },
+ "person:JUANENRIQUEMOR:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Moravia (margraves de Moravia)",
+    "url": "https://fmg.ac/Projects/MedLands/MORAVIA.htm",
+    "locator": "MedLands: «JOHANN HEINRICH of Bohemia, son of JAN I King of Bohemia [JEAN I Comte de Luxembourg] & his first wife Eliska [Elisabeth] of Bohemia [Přemyslid] (Melnik 12 Feb 1322-12 Nov 1375, bur Brno Kloster St Thomas)»",
+    "locatorEn": "MedLands: “JOHANN HEINRICH of Bohemia, son of JAN I King of Bohemia [JEAN I Comte de Luxembourg] & his first wife Eliska [Elisabeth] of Bohemia [Přemyslid] (Melnik 12 Feb 1322-12 Nov 1375, bur Brno Kloster St Thomas)”"
+   }
+  ]
+ },
+ "person:JUANENRIQUEMOR:government:Tirol:1335:1341:Conde": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Moravia (margraves de Moravia)",
+    "url": "https://fmg.ac/Projects/MedLands/MORAVIA.htm",
+    "locator": "MedLands: «Graf von Tirol, by right of his first wife, 1335-1341.»",
+    "locatorEn": "MedLands: “Graf von Tirol, by right of his first wife, 1335-1341.”"
+   },
+   {
+    "title": "Deutsche Biographie · Johann (Heinrich), Graf von Tirol, Markgraf von Mähren (ADB 14, 1881)",
+    "url": "https://www.deutsche-biographie.de/gnd137070292.html#adbcontent",
+    "locator": "ADB: «Johann (Heinrich), Graf von Tirol (1335—41), dann Markgraf von Mähren (1349—75)» … «Als J. am 2. Nov. 1341 von einer Jagd ins Schloß Tirol zurückkehren wollte, waren die Thore verschlossen und sein böhmisches Gefolge vertrieben.»",
+    "locatorEn": "ADB: “Johann (Heinrich), Graf von Tirol (1335—41), dann Markgraf von Mähren (1349—75)” … “Als J. am 2. Nov. 1341 von einer Jagd ins Schloß Tirol zurückkehren wollte, waren die Thore verschlossen und sein böhmisches Gefolge vertrieben.”"
+   }
+  ]
+ },
+ "person:JUANENRIQUEMOR:government:Moravia:1349:1375:Margrave": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Moravia (margraves de Moravia)",
+    "url": "https://fmg.ac/Projects/MedLands/MORAVIA.htm",
+    "locator": "MedLands: «Markgraf of Moravia 1349.»",
+    "locatorEn": "MedLands: “Markgraf of Moravia 1349.”"
+   },
+   {
+    "title": "Deutsche Biographie · Johann (Heinrich), Graf von Tirol, Markgraf von Mähren (ADB 14, 1881)",
+    "url": "https://www.deutsche-biographie.de/gnd137070292.html#adbcontent",
+    "locator": "ADB: «Am 26. December 1349 übertrug ihm sein Bruder Karl IV. den Verfügungen seines Vaters gemäß die Markgrafschaft Mähren als böhmisches Afterlehen.»",
+    "locatorEn": "ADB: “Am 26. December 1349 übertrug ihm sein Bruder Karl IV. den Verfügungen seines Vaters gemäß die Markgrafschaft Mähren als böhmisches Afterlehen.”"
+   }
+  ]
+ },
+ "person:MARGTYROL:spouse:JUANENRIQUEMOR": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie · Margarethe Maultasch (NDB 16, 1990)",
+    "url": "https://www.deutsche-biographie.de/sfz58214.html#ndbcontent",
+    "locator": "NDB: «⚭ 1) Innsbruck 1330 (⚮ 1341, 1359) Johann Heinrich v. Böhmen-Luxemburg († 1375)»",
+    "locatorEn": "NDB: “⚭ 1) Innsbruck 1330 (⚮ 1341, 1359) Johann Heinrich v. Böhmen-Luxemburg († 1375)”"
+   }
+  ]
+ },
+ "person:MARGTYROL:spouse:LUIS5BAV": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie · Margarethe Maultasch (NDB 16, 1990)",
+    "url": "https://www.deutsche-biographie.de/sfz58214.html#ndbcontent",
+    "locator": "NDB: «2) Meran 1342 Ludwig d. Brandenburger († 1361), Mgf. v. Brandenburg, Hzg. v. Oberbayern»",
+    "locatorEn": "NDB: “2) Meran 1342 Ludwig d. Brandenburger († 1361), Mgf. v. Brandenburg, Hzg. v. Oberbayern”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Moravia (margraves de Moravia)",
+    "url": "https://fmg.ac/Projects/MedLands/MORAVIA.htm",
+    "locator": "MedLands: «She married secondly (Schloß Tirol 10 Feb 1342) Ludwig of Bavaria, Duke of Carinthia, Markgraf von Brandenburg»",
+    "locatorEn": "MedLands: “She married secondly (Schloß Tirol 10 Feb 1342) Ludwig of Bavaria, Duke of Carinthia, Markgraf von Brandenburg”"
+   }
+  ]
+ },
+ "person:MARGTYROL:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie · Margarethe Maultasch (NDB 16, 1990)",
+    "url": "https://www.deutsche-biographie.de/sfz58214.html#ndbcontent",
+    "locator": "NDB: «Gräfin von Tirol, * 1318, † 3.10.1369 Wien, ⚰ Wien, Minoritenkirche.»",
+    "locatorEn": "NDB: “Gräfin von Tirol, * 1318, † 3.10.1369 Wien, ⚰ Wien, Minoritenkirche.”"
+   }
+  ]
+ },
+ "person:MARGTYROL:government:Tirol:1335:1363:Condesa": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Moravia (margraves de Moravia)",
+    "url": "https://fmg.ac/Projects/MedLands/MORAVIA.htm",
+    "locator": "MedLands: «She succeeded in 1335 as Gräfin von Tirol.»",
+    "locatorEn": "MedLands: “She succeeded in 1335 as Gräfin von Tirol.”"
+   },
+   {
+    "title": "Deutsche Biographie · Margarethe Maultasch (NDB 16, 1990)",
+    "url": "https://www.deutsche-biographie.de/sfz58214.html#ndbcontent",
+    "locator": "NDB: «übertrug am 26.1.1363 ihre gesamten Herrschaftsrechte an ihre Verwandten, die Herzöge Rudolf IV., Albrecht III. und Leopold III. von Österreich»",
+    "locatorEn": "NDB: “übertrug am 26.1.1363 ihre gesamten Herrschaftsrechte an ihre Verwandten, die Herzöge Rudolf IV., Albrecht III. und Leopold III. von Österreich”"
+   }
+  ]
+ },
+ "person:LUIS5BAV:spouse:MARGTYROL": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie · Ludwig V. der Brandenburger (NDB 15, 1987)",
+    "url": "https://www.deutsche-biographie.de/gnd118574876.html#ndbcontent",
+    "locator": "NDB: «2) 1342 bzw. 1359 Margarete Maultasch, 1318–69, gesch. 1341 bzw. 1349 v. Johann Heinrich v. Böhmen [1322-75]), Gfn. v. Tirol»",
+    "locatorEn": "NDB: “2) 1342 bzw. 1359 Margarete Maultasch, 1318–69, gesch. 1341 bzw. 1349 v. Johann Heinrich v. Böhmen [1322-75]), Gfn. v. Tirol”"
+   }
+  ]
+ },
+ "person:LUIS5BAV:government:Tirol:1342:1361:Conde": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie · Ludwig V. der Brandenburger (NDB 15, 1987)",
+    "url": "https://www.deutsche-biographie.de/gnd118574876.html#ndbcontent",
+    "locator": "NDB: «Herzog von Bayern, Graf von Tirol (seit 1342), * Mai 1315, † 18.9.1361 Zorneding bei München»",
+    "locatorEn": "NDB: “Herzog von Bayern, Graf von Tirol (seit 1342), * Mai 1315, † 18.9.1361 Zorneding bei München”"
+   }
+  ]
+ },
+ "person:ENRIQUE3GLOGOW:spouse:MATILDEBRUNGLOGOW": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «m (May 1291) MECHTILD von Braunschweig , daughter of ALBRECHT \"der Große\" Herzog von Braunschweig und Lüneburg» … «The Chronica Principum Brunsvicensium names \" duci Glogovie \" as husband of \" Mechtildis [filia Alberti] \" and their marriage \" 1291 mense Maio \"»",
+    "locatorEn": "MedLands: “m (May 1291) MECHTILD von Braunschweig , daughter of ALBRECHT \"der Große\" Herzog von Braunschweig und Lüneburg” … “The Chronica Principum Brunsvicensium names \" duci Glogovie \" as husband of \" Mechtildis [filia Alberti] \" and their marriage \" 1291 mense Maio \"”"
+   }
+  ]
+ },
+ "person:ENRIQUE4ZAGAN:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «Heinrich I & his wife had nine children» … «The Chronica principum Polonie names \" Heinricum, Conradum, Johannem et Primslaum \" as the four sons of \" Heinricus dux Glogoviensis \"»",
+    "locatorEn": "MedLands: “Heinrich I & his wife had nine children” … “The Chronica principum Polonie names \" Heinricum, Conradum, Johannem et Primslaum \" as the four sons of \" Heinricus dux Glogoviensis \"”"
+   }
+  ]
+ },
+ "person:CONRADO1OLESNICA:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «Heinrich I & his wife had nine children» … «The Chronica principum Polonie names \" Heinricum, Conradum, Johannem et Primslaum \" as the four sons of \" Heinricus dux Glogoviensis \"»",
+    "locatorEn": "MedLands: “Heinrich I & his wife had nine children” … “The Chronica principum Polonie names \" Heinricum, Conradum, Johannem et Primslaum \" as the four sons of \" Heinricus dux Glogoviensis \"”"
+   }
+  ]
+ },
+ "person:JUANSCINAWA:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «Heinrich I & his wife had nine children» … «The Chronica principum Polonie names \" Heinricum, Conradum, Johannem et Primslaum \" as the four sons of \" Heinricus dux Glogoviensis \"»",
+    "locatorEn": "MedLands: “Heinrich I & his wife had nine children” … “The Chronica principum Polonie names \" Heinricum, Conradum, Johannem et Primslaum \" as the four sons of \" Heinricus dux Glogoviensis \"”"
+   }
+  ]
+ },
+ "person:AGNESGLO:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «Heinrich I & his wife had nine children» … «AGNES von Glogau ([1293/96]-25 Dec 1361 bur Kloster Seligenthal)»",
+    "locatorEn": "MedLands: “Heinrich I & his wife had nine children” … “AGNES von Glogau ([1293/96]-25 Dec 1361 bur Kloster Seligenthal)”"
+   }
+  ]
+ },
+ "person:JUAN5BRAND:spouse:CATALINAGLOGOW": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia (duques de Silesia)",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «Pulcawa's Bohemian Chronicle records the marriage of \" Johanni marchioni \" and \" Katherina filia ducis Glogouie \"» … «m firstly (before 24 Mar 1317) JOHANN V Markgraf von Brandenburg»",
+    "locatorEn": "MedLands: “Pulcawa's Bohemian Chronicle records the marriage of \" Johanni marchioni \" and \" Katherina filia ducis Glogouie \"” … “m firstly (before 24 Mar 1317) JOHANN V Markgraf von Brandenburg”"
+   }
+  ]
+ },
+ "person:FRAN2GONZAGA:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Francesco II Gonzaga, marchese di Mantova (Gino Benzoni)",
+    "url": "https://www.treccani.it/enciclopedia/francesco-ii-gonzaga-marchese-di-mantova_(Dizionario-Biografico)/",
+    "locator": "DBI: «Primogenito del terzo marchese di Mantova Federico I Gonzaga e di Margherita di Wittelsbach»",
+    "locatorEn": "DBI: “Primogenito del terzo marchese di Mantova Federico I Gonzaga e di Margherita di Wittelsbach”"
+   }
+  ]
+ },
+ "person:FRAN2GONZAGA:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Francesco II Gonzaga, marchese di Mantova (Gino Benzoni)",
+    "url": "https://www.treccani.it/enciclopedia/francesco-ii-gonzaga-marchese-di-mantova_(Dizionario-Biografico)/",
+    "locator": "DBI: «nasce a Mantova il 10 ag. 1466»",
+    "locatorEn": "DBI: “nasce a Mantova il 10 ag. 1466”"
+   }
+  ]
+ },
+ "person:FRAN2GONZAGA:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Isabella d’Este, marchesa di Mantova (Raffaele Tamalio)",
+    "url": "https://www.treccani.it/enciclopedia/isabella-d-este-marchesa-di-mantova_(Dizionario-Biografico)/",
+    "locator": "DBI: «Pochi mesi dopo, il 29 marzo 1519, morì Francesco Gonzaga, sofferente già da anni di una grave forma di mal francese»",
+    "locatorEn": "DBI: “Pochi mesi dopo, il 29 marzo 1519, morì Francesco Gonzaga, sofferente già da anni di una grave forma di mal francese”"
+   }
+  ]
+ },
+ "person:FRAN2GONZAGA:spouse:ISABELLAESTE": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Francesco II Gonzaga, marchese di Mantova (Gino Benzoni)",
+    "url": "https://www.treccani.it/enciclopedia/francesco-ii-gonzaga-marchese-di-mantova_(Dizionario-Biografico)/",
+    "locator": "DBI: «le prestigiose nozze - fastosamente celebrate a Mantova il 15 febbr. 1490 - con Isabella d'Este»",
+    "locatorEn": "DBI: “le prestigiose nozze - fastosamente celebrate a Mantova il 15 febbr. 1490 - con Isabella d'Este”"
+   },
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Isabella d’Este, marchesa di Mantova (Raffaele Tamalio)",
+    "url": "https://www.treccani.it/enciclopedia/isabella-d-este-marchesa-di-mantova_(Dizionario-Biografico)/",
+    "locator": "DBI: «l'ingresso ufficiale avvenne il 15 febbr. 1490, dopo la celebrazione del matrimonio, fatta per procura a Ferrara l'11 febbraio»",
+    "locatorEn": "DBI: “l'ingresso ufficiale avvenne il 15 febbr. 1490, dopo la celebrazione del matrimonio, fatta per procura a Ferrara l'11 febbraio”"
+   }
+  ]
+ },
+ "person:FRAN2GONZAGA:government:Mantua:1484:1519:Marqués": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Francesco II Gonzaga, marchese di Mantova (Gino Benzoni)",
+    "url": "https://www.treccani.it/enciclopedia/francesco-ii-gonzaga-marchese-di-mantova_(Dizionario-Biografico)/",
+    "locator": "DBI: «allorché, il 14 luglio 1484, muore il padre, F., il 24, gli subentra, come quarto marchese di Mantova»",
+    "locatorEn": "DBI: “allorché, il 14 luglio 1484, muore il padre, F., il 24, gli subentra, come quarto marchese di Mantova”"
+   },
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Isabella d’Este, marchesa di Mantova (Raffaele Tamalio)",
+    "url": "https://www.treccani.it/enciclopedia/isabella-d-este-marchesa-di-mantova_(Dizionario-Biografico)/",
+    "locator": "DBI: «il 29 marzo 1519, morì Francesco Gonzaga»",
+    "locatorEn": "DBI: “il 29 marzo 1519, morì Francesco Gonzaga”"
+   }
+  ]
+ },
+ "person:ISABELLAESTE:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Isabella d’Este, marchesa di Mantova (Raffaele Tamalio)",
+    "url": "https://www.treccani.it/enciclopedia/isabella-d-este-marchesa-di-mantova_(Dizionario-Biografico)/",
+    "locator": "DBI: «Nacque a Ferrara il 17 maggio 1474, primogenita del duca Ercole I d'Este e di Eleonora d'Aragona, figlia del re di Napoli Ferdinando I.»",
+    "locatorEn": "DBI: “Nacque a Ferrara il 17 maggio 1474, primogenita del duca Ercole I d'Este e di Eleonora d'Aragona, figlia del re di Napoli Ferdinando I.”"
+   }
+  ]
+ },
+ "person:ISABELLAESTE:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Isabella d’Este, marchesa di Mantova (Raffaele Tamalio)",
+    "url": "https://www.treccani.it/enciclopedia/isabella-d-este-marchesa-di-mantova_(Dizionario-Biografico)/",
+    "locator": "DBI: «primogenita del duca Ercole I d'Este e di Eleonora d'Aragona, figlia del re di Napoli Ferdinando I.»",
+    "locatorEn": "DBI: “primogenita del duca Ercole I d'Este e di Eleonora d'Aragona, figlia del re di Napoli Ferdinando I.”"
+   }
+  ]
+ },
+ "person:ISABELLAESTE:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Isabella d’Este, marchesa di Mantova (Raffaele Tamalio)",
+    "url": "https://www.treccani.it/enciclopedia/isabella-d-este-marchesa-di-mantova_(Dizionario-Biografico)/",
+    "locator": "DBI: «Nacque a Ferrara il 17 maggio 1474»",
+    "locatorEn": "DBI: “Nacque a Ferrara il 17 maggio 1474”"
+   }
+  ]
+ },
+ "person:ISABELLAESTE:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Isabella d’Este, marchesa di Mantova (Raffaele Tamalio)",
+    "url": "https://www.treccani.it/enciclopedia/isabella-d-este-marchesa-di-mantova_(Dizionario-Biografico)/",
+    "locator": "DBI: «fu la causa della sua morte, avvenuta il 13 febbr. 1539. Volle essere sepolta senza grandi cerimonie nella chiesa del convento di S. Paola.»",
+    "locatorEn": "DBI: “fu la causa della sua morte, avvenuta il 13 febbr. 1539. Volle essere sepolta senza grandi cerimonie nella chiesa del convento di S. Paola.”"
+   }
+  ]
+ },
+ "person:ISABELLAESTE:spouse:FRAN2GONZAGA": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Isabella d’Este, marchesa di Mantova (Raffaele Tamalio)",
+    "url": "https://www.treccani.it/enciclopedia/isabella-d-este-marchesa-di-mantova_(Dizionario-Biografico)/",
+    "locator": "DBI: «l'ingresso ufficiale avvenne il 15 febbr. 1490, dopo la celebrazione del matrimonio, fatta per procura a Ferrara l'11 febbraio»",
+    "locatorEn": "DBI: “l'ingresso ufficiale avvenne il 15 febbr. 1490, dopo la celebrazione del matrimonio, fatta per procura a Ferrara l'11 febbraio”"
+   }
+  ]
+ },
+ "person:GRANCAPITAN:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica · Gonzalo Fernández de Córdoba, el Gran Capitán",
+    "url": "https://historia-hispanica.rah.es/biografias/15450-gonzalo-fernandez-de-cordoba",
+    "locator": "RAH: «Montilla (Córdoba), 1.IX.1453 – Granada, 2.XII.1515.»",
+    "locatorEn": "RAH: “Montilla (Córdoba), 1.IX.1453 – Granada, 2.XII.1515.”"
+   }
+  ]
+ },
+ "person:GRANCAPITAN:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica · Gonzalo Fernández de Córdoba, el Gran Capitán",
+    "url": "https://historia-hispanica.rah.es/biografias/15450-gonzalo-fernandez-de-cordoba",
+    "locator": "RAH: «Montilla (Córdoba), 1.IX.1453 – Granada, 2.XII.1515.»",
+    "locatorEn": "RAH: “Montilla (Córdoba), 1.IX.1453 – Granada, 2.XII.1515.”"
+   }
+  ]
+ }
+}
