@@ -18,7 +18,7 @@ test('Juan I de Castilla has his second wife, all his children and both sisters'
 
 test('Bolesław the Pious and Yolanda have parents, siblings with spouses, uncles and children', () => {
   const up = id => { const chain = []; for (let p = byId.get(id); p; p = byId.get(p.padre)) chain.push(p.id); return chain; };
-  assert.deepEqual(up('BOLESL'), ['BOLESL', 'ODONIC', 'ODONPOZ', 'MIESZKO3POL', 'BOLESLAO3POL']);
+  assert.deepEqual(up('BOLESL'), ['BOLESL', 'ODONIC', 'ODONPOZ', 'MIESZKO3POL', 'BOLESLAO3POL', 'WLADYSLAW1POL', 'CASIMIRO1POL', 'MIESZKO2POL', 'BOLESLAO1POL', 'MIESZKO1POL']);
   assert.equal(byId.get('BOLESL').madre, 'EDUVIGESODONIC');
   assert.deepEqual(children('ODONIC'), ['BOLESL', 'EUFEMIAGNIEZNO', 'PREM1', 'SALOMEAGNIEZNO']);
   assert.deepEqual(children('BOLESL'), ['ANNAKALISZ', 'EDUVK', 'ELZBIETAKALISZ']);
