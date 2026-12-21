@@ -48,7 +48,7 @@
    }
   ]
  },
- "person:WEN2:government:Ducado de Cracovia:1291:1300:Duque": {
+ "person:WEN2:government:Ducado de Cracovia:1291:1305:Duque": {
   "reviewedAt": "2026-12-17",
   "editor": "El Árbol de Europa",
   "certainty": "documented",
@@ -56,8 +56,8 @@
    {
     "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
     "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
-    "locator": "MedLands: «obtained from Przemysł II Prince of Greater Poland his renunciation of claims to the duchy of Krakow in 1291» … «He was accepted by the population as Duke of Krakow and Sandomir, and captured Wladysław “Lokietek” and forced him to renounce his claims to the duchy»",
-    "locatorEn": "MedLands: “obtained from Przemysł II Prince of Greater Poland his renunciation of claims to the duchy of Krakow in 1291” … “He was accepted by the population as Duke of Krakow and Sandomir, and captured Wladysław “Lokietek” and forced him to renounce his claims to the duchy”"
+    "locator": "MedLands: «obtained from Przemysł II Prince of Greater Poland his renunciation of claims to the duchy of Krakow in 1291» … «He was accepted by the population as Duke of Krakow and Sandomir, and captured Wladysław “Lokietek” and forced him to renounce his claims to the duchy» … «17 Sep 1271-21 Jun 1305»",
+    "locatorEn": "MedLands: “obtained from Przemysł II Prince of Greater Poland his renunciation of claims to the duchy of Krakow in 1291” … “He was accepted by the population as Duke of Krakow and Sandomir, and captured Wladysław “Lokietek” and forced him to renounce his claims to the duchy” … “17 Sep 1271-21 Jun 1305”"
    },
    {
     "title": "Adolf Bachmann · Wenzel II., König von Böhmen und Polen · ADB 41 (1896)",
@@ -65,9 +65,25 @@
     "locator": "ADB: «die böhmische Herrschaft über Kleinpolen (Krakau und Sandomir, 1292)»",
     "locatorEn": "ADB: “die böhmische Herrschaft über Kleinpolen (Krakau und Sandomir, 1292)”"
    }
-  ]
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+     "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+     "locator": "MedLands: «obtained from Przemysł II Prince of Greater Poland his renunciation of claims to the duchy of Krakow in 1291» … «He was accepted by the population as Duke of Krakow and Sandomir, and captured Wladysław “Lokietek” and forced him to renounce his claims to the duchy» … «17 Sep 1271-21 Jun 1305»",
+     "locatorEn": "MedLands: “obtained from Przemysł II Prince of Greater Poland his renunciation of claims to the duchy of Krakow in 1291” … “He was accepted by the population as Duke of Krakow and Sandomir, and captured Wladysław “Lokietek” and forced him to renounce his claims to the duchy” … “17 Sep 1271-21 Jun 1305”"
+    },
+    {
+     "title": "Adolf Bachmann · Wenzel II., König von Böhmen und Polen · ADB 41 (1896)",
+     "url": "https://www.deutsche-biographie.de/sfz41769.html#adbcontent",
+     "locator": "ADB: «die böhmische Herrschaft über Kleinpolen (Krakau und Sandomir, 1292)»",
+     "locatorEn": "ADB: “die böhmische Herrschaft über Kleinpolen (Krakau und Sandomir, 1292)”"
+    }
+   ]
+  }
  },
- "person:WEN2:government:Ducado de Sandomierz:1292:1300:Duque": {
+ "person:WEN2:government:Ducado de Sandomierz:1292:1305:Duque": {
   "reviewedAt": "2026-12-17",
   "editor": "El Árbol de Europa",
   "certainty": "documented",
@@ -81,10 +97,26 @@
    {
     "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
     "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
-    "locator": "MedLands: «He was accepted by the population as Duke of Krakow and Sandomir»",
-    "locatorEn": "MedLands: “He was accepted by the population as Duke of Krakow and Sandomir”"
+    "locator": "MedLands: «He was accepted by the population as Duke of Krakow and Sandomir» … «17 Sep 1271-21 Jun 1305»",
+    "locatorEn": "MedLands: “He was accepted by the population as Duke of Krakow and Sandomir” … “17 Sep 1271-21 Jun 1305”"
    }
-  ]
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Adolf Bachmann · Wenzel II., König von Böhmen und Polen · ADB 41 (1896)",
+     "url": "https://www.deutsche-biographie.de/sfz41769.html#adbcontent",
+     "locator": "ADB: «die böhmische Herrschaft über Kleinpolen (Krakau und Sandomir, 1292)» … «Theile Polens, die sich seit 1291, 1292 bei Böhmen befanden»",
+     "locatorEn": "ADB: “die böhmische Herrschaft über Kleinpolen (Krakau und Sandomir, 1292)” … “Theile Polens, die sich seit 1291, 1292 bei Böhmen befanden”"
+    },
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+     "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+     "locator": "MedLands: «He was accepted by the population as Duke of Krakow and Sandomir» … «17 Sep 1271-21 Jun 1305»",
+     "locatorEn": "MedLands: “He was accepted by the population as Duke of Krakow and Sandomir” … “17 Sep 1271-21 Jun 1305”"
+    }
+   ]
+  }
  },
  "person:WEN2:government:Ducado de Gran Polonia:1300:1305:Duque": {
   "reviewedAt": "2026-12-17",
