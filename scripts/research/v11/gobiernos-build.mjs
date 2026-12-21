@@ -26,8 +26,9 @@ const RESERVADAS = new Set([
   'person:CARLOS1:government:Croacia:1308:1342:Rey',
 ]);
 // Revisiones previas (inferidas) de estas afirmaciones, sacadas de main sin
-// este lote: se conserva su nota, sus fuentes y sus fuentes de fechas, y el
-// pasaje nuevo no sube la certeza por encima de «approximate».
+// este lote: la revisión nueva lleva `amplia`, así que reviewRecords.js le
+// suma la nota, las fuentes y las fuentes de fechas de la anterior; el pasaje
+// nuevo no sube la certeza por encima de «approximate».
 const PREVIAS = JSON.parse(fs.readFileSync(`${CACHE}/previas.json`, 'utf8'));
 
 const out = {};
@@ -53,8 +54,7 @@ for (const [key, review] of Object.entries(REVISIONES)) {
   const prev = PREVIAS[key];
   let certainty = review.c || 'documented';
   if (prev && certainty === 'documented') certainty = 'approximate';
-  out[key] = {...(prev || {}), reviewedAt: review.fecha || '2026-12-21', editor: 'El Árbol de Europa', certainty,
-    sources: [...sources, ...(prev?.sources || [])]};
+  out[key] = {...(prev ? {amplia: true} : {}), reviewedAt: review.fecha || '2026-12-21', editor: 'El Árbol de Europa', certainty, sources};
 }
 const PEND = `${CACHE}/pendientes.json`;
 if (fs.existsSync(PEND)) {
