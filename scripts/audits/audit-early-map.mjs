@@ -36,7 +36,8 @@ const WITHOUT_EARLY_CARTOGRAPHY=new Set(['OTTO2BRAND|Brandeburgo','MATEO1LORENA|
  // 9.7 · Vukan holds Zeta from 1190; Zeta's reviewed geometry starts in 1200.
  'VUKANSER|Zeta',
  // The Polish partitions predate the reviewed ducal geography of 1200.
- 'CASIMIRO2POL|Ducado de Cracovia', 'CASIMIRO2POL|Ducado de Sandomierz', 'LESZEKBLANCO|Ducado de Cracovia', 'LESZEKBLANCO|Ducado de Sandomierz', 'MIESZKO3POL|Ducado de Cracovia', 'MIESZKO3POL|Ducado de Gran Polonia', 'WLADYSLAW2EXILIO|Ducado de Cracovia']);
+ 'CASIMIRO2POL|Ducado de Cracovia', 'CASIMIRO2POL|Ducado de Sandomierz', 'LESZEKBLANCO|Ducado de Cracovia', 'LESZEKBLANCO|Ducado de Sandomierz', 'MIESZKO3POL|Ducado de Cracovia', 'MIESZKO3POL|Ducado de Gran Polonia', 'WLADYSLAW2EXILIO|Ducado de Cracovia',
+ 'BOLESLAO4POL|Mazovia', 'BOLESLAO4POL|Ducado de Cracovia']);
 const people=earlyPeopleInventory(PERSONAS),missing=[],uncharted=[];let checked=0;
 for(const p of PERSONAS)for(const g of gobiernosDe(p).filter(g=>g.desde<1200&&gobiernoEfectivo(g)))for(let y=g.desde;y<=Math.min(g.hasta,1199);y++){
  checked++;

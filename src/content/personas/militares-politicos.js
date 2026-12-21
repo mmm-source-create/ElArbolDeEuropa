@@ -27,9 +27,6 @@ export const MILITARES_POLITICOS = Object.freeze({
   "FEDMONTE": {
     "resumen": "Condotiero, duque de Urbino y uno de los grandes príncipes humanistas del Renacimiento italiano. Combinó una exitosa carrera militar con una corte célebre por su cultura y mecenazgo."
   },
-  "GRANCAPITAN": {
-    "resumen": "General castellano que transformó la guerra italiana mediante una combinación flexible de infantería, fortificación y artillería. Sus victorias consolidaron el dominio español sobre Nápoles."
-  },
   "MARCANTONIO2COL": {
     "resumen": "Noble romano y almirante al servicio de la Monarquía Hispánica y del papado. Mandó una de las grandes alas de la flota de la Liga Santa en la batalla de Lepanto."
   },
