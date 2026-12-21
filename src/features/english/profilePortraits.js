@@ -1,3 +1,4 @@
+import {PORTRAITS_V11_EN} from './portraitsV11.js';
 import {PORTRAITS_PRE_V10_EN} from './portraitsPreV10.js';
 import {PORTRAITS_MATEJKO_EN} from './portraitsMatejko.js';
 import {PORTRAITS_830_EN} from './portraits830.js';
@@ -118,5 +119,6 @@ export const ENGLISH_PROFILE_PORTRAITS = {
  ...PORTRAITS_852_EN,
  ...PORTRAITS_994_EN,
  ...PORTRAITS_PRE_V10_EN,
+ ...PORTRAITS_V11_EN,
  ...PORTRAITS_MATEJKO_EN,
 };

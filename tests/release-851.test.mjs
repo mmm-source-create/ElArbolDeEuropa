@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import IDS from '../src/data/authorityIds851.json' with {type: 'json'};
+import IDS_V11 from '../src/data/authorityIdsV11.json' with {type: 'json'};
 import {authorityLinks, reviewDate} from '../src/features/public/authorityLinks.js';
 import {personJsonLd} from '../src/features/public/structuredData.js';
 
@@ -38,7 +39,7 @@ test('8.5.1: person pages carry their identifiers and review, and the markup mat
     assert.equal(page.dateModified, person.revision.fecha);
     assert.equal(page.publisher['@type'], 'Organization');
   }
-  const without = Object.keys(slugs).find(id => !IDS[id]);
+  const without = Object.keys(slugs).find(id => !IDS[id] && !IDS_V11[id]);
   const plain = readPerson(`personas-meta/${slugs[without]}.json`);
   assert.equal(plain.identificadores, undefined);
   assert.equal(personJsonLd(plain, {locale: 'es', path: `/es/persona/${plain.slug}`, siteUrl: 'https://treeofeurope.eu'})['@graph'][0].sameAs, undefined);
