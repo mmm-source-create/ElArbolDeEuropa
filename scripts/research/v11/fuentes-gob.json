@@ -1,0 +1,412 @@
+{
+  "ndb:CARLOS5": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Karl V.",
+    "url": "https://www.deutsche-biographie.de/pnd118560093.html",
+    "cache": "ndb/CARLOS5.txt"
+  },
+  "ndb:FERN1EMP": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Ferdinand I.",
+    "url": "https://www.deutsche-biographie.de/pnd118532502.html",
+    "cache": "ndb/FERN1EMP.txt"
+  },
+  "ndb:FRAN2HRE": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Franz II.",
+    "url": "https://www.deutsche-biographie.de/pnd118534955.html",
+    "cache": "ndb/FRAN2HRE.txt"
+  },
+  "ndb:CARLOS4": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Karl IV.",
+    "url": "https://www.deutsche-biographie.de/pnd118560085.html",
+    "cache": "ndb/CARLOS4.txt"
+  },
+  "ndb:JUAN1B": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Johann von Luxemburg",
+    "url": "https://www.deutsche-biographie.de/pnd11944755X.html",
+    "cache": "ndb/JUAN1B.txt"
+  },
+  "ndb:CARLOS6HRE": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Karl VI.",
+    "url": "https://www.deutsche-biographie.de/pnd118560107.html",
+    "cache": "ndb/CARLOS6HRE.txt"
+  },
+  "ndb:MARIATERESAHAB": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Maria Theresia",
+    "url": "https://www.deutsche-biographie.de/pnd118577867.html",
+    "cache": "ndb/MARIATERESAHAB.txt"
+  },
+  "ndb:MAXIM2": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Maximilian II.",
+    "url": "https://www.deutsche-biographie.de/pnd11857938X.html",
+    "cache": "ndb/MAXIM2.txt"
+  },
+  "ndb:FED2HOH": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Friedrich II.",
+    "url": "https://www.deutsche-biographie.de/pnd118535765.html",
+    "cache": "ndb/FED2HOH.txt"
+  },
+  "ndb:LEOP2HRE": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Leopold II.",
+    "url": "https://www.deutsche-biographie.de/pnd118571877.html",
+    "cache": "ndb/LEOP2HRE.txt"
+  },
+  "ndb:OTAK2": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Premysl Otakar II.",
+    "url": "https://www.deutsche-biographie.de/pnd118590898.html",
+    "cache": "ndb/OTAK2.txt"
+  },
+  "ndb:JOSE1HRE": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Joseph I.",
+    "url": "https://www.deutsche-biographie.de/pnd118558390.html",
+    "cache": "ndb/JOSE1HRE.txt"
+  },
+  "ndb:LUIS4": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Ludwig",
+    "url": "https://www.deutsche-biographie.de/pnd118574957.html",
+    "cache": "ndb/LUIS4.txt"
+  },
+  "ndb:MAXIM1": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Maximilian I.",
+    "url": "https://www.deutsche-biographie.de/pnd118579371.html",
+    "cache": "ndb/MAXIM1.txt"
+  },
+  "ndb:SEGIS1": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Sigismund",
+    "url": "https://www.deutsche-biographie.de/pnd118614185.html",
+    "cache": "ndb/SEGIS1.txt"
+  },
+  "ndb:FRED2PRUSSIA": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Friedrich II.",
+    "url": "https://www.deutsche-biographie.de/pnd118535749.html",
+    "cache": "ndb/FRED2PRUSSIA.txt"
+  },
+  "ndb:JOSE2HRE": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Joseph II.",
+    "url": "https://www.deutsche-biographie.de/pnd118558404.html",
+    "cache": "ndb/JOSE2HRE.txt"
+  },
+  "ndb:LEOP3AUS": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Leopold III.",
+    "url": "https://www.deutsche-biographie.de/pnd104089512.html",
+    "cache": "ndb/LEOP3AUS.txt"
+  },
+  "ndb:ALB2HABS": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Albrecht II.",
+    "url": "https://www.deutsche-biographie.de/pnd118501615.html",
+    "cache": "ndb/ALB2HABS.txt"
+  },
+  "ndb:CONRADO4HOH": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Konrad IV.",
+    "url": "https://www.deutsche-biographie.de/pnd118565087.html",
+    "cache": "ndb/CONRADO4HOH.txt"
+  },
+  "ndb:MATIAS1EMP": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Matthias",
+    "url": "https://www.deutsche-biographie.de/pnd119400839.html",
+    "cache": "ndb/MATIAS1EMP.txt"
+  },
+  "ndb:ROD1HAB": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Rudolf I.",
+    "url": "https://www.deutsche-biographie.de/pnd11860371X.html",
+    "cache": "ndb/ROD1HAB.txt"
+  },
+  "ndb:RODOLFO2HRE": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Rudolf II.",
+    "url": "https://www.deutsche-biographie.de/pnd118603701.html",
+    "cache": "ndb/RODOLFO2HRE.txt"
+  },
+  "ndb:ALB1HAB": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Albrecht I.",
+    "url": "https://www.deutsche-biographie.de/pnd118501607.html",
+    "cache": "ndb/ALB1HAB.txt"
+  },
+  "ndb:ALF10": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Alfons X.",
+    "url": "https://www.deutsche-biographie.de/pnd11864811X.html",
+    "cache": "ndb/ALF10.txt"
+  },
+  "ndb:CHRISTIAN3DEN": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Christian III.",
+    "url": "https://www.deutsche-biographie.de/pnd119217120.html",
+    "cache": "ndb/CHRISTIAN3DEN.txt"
+  },
+  "ndb:MAXIM3TIROL": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Maximilian",
+    "url": "https://www.deutsche-biographie.de/pnd11880099X.html",
+    "cache": "ndb/MAXIM3TIROL.txt"
+  },
+  "ndb:PETER1RUS": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Peter I.",
+    "url": "https://www.deutsche-biographie.de/pnd118592955.html",
+    "cache": "ndb/PETER1RUS.txt"
+  },
+  "ndb:FED1HERM": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Friedrich",
+    "url": "https://www.deutsche-biographie.de/pnd118535781.html",
+    "cache": "ndb/FED1HERM.txt"
+  },
+  "ndb:CONRADINOHOH": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Konradin",
+    "url": "https://www.deutsche-biographie.de/pnd118565141.html",
+    "cache": "ndb/CONRADINOHOH.txt"
+  },
+  "ndb:FREDWIL2PRU": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Friedrich Wilhelm II.",
+    "url": "https://www.deutsche-biographie.de/pnd11869362X.html",
+    "cache": "ndb/FREDWIL2PRU.txt"
+  },
+  "ndb:FED5PALBOH": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Friedrich V.",
+    "url": "https://www.deutsche-biographie.de/pnd118693522.html",
+    "cache": "ndb/FED5PALBOH.txt"
+  },
+  "ndb:ENRIQ7": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Heinrich VII.",
+    "url": "https://www.deutsche-biographie.de/pnd118548301.html",
+    "cache": "ndb/ENRIQ7.txt"
+  },
+  "ndb:FREDWIL3PRU": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Friedrich Wilhelm III.",
+    "url": "https://www.deutsche-biographie.de/pnd118535986.html",
+    "cache": "ndb/FREDWIL3PRU.txt"
+  },
+  "ndb:FERN2TIROL": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Ferdinand",
+    "url": "https://www.deutsche-biographie.de/pnd119117304.html",
+    "cache": "ndb/FERN2TIROL.txt"
+  },
+  "ndb:OTAK1": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Premysl Otakar I.",
+    "url": "https://www.deutsche-biographie.de/pnd11949129X.html",
+    "cache": "ndb/OTAK1.txt"
+  },
+  "ndb:AUGUST2SAXPOL": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Friedrich August I.",
+    "url": "https://www.deutsche-biographie.de/pnd118505084.html",
+    "cache": "ndb/AUGUST2SAXPOL.txt"
+  },
+  "ndb:AUGUST3SAXPOL": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Friedrich August II.",
+    "url": "https://www.deutsche-biographie.de/pnd118505092.html",
+    "cache": "ndb/AUGUST3SAXPOL.txt"
+  },
+  "ndb:ESTEBV": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Stephan V.",
+    "url": "https://www.deutsche-biographie.de/pnd137409346.html",
+    "cache": "ndb/ESTEBV.txt"
+  },
+  "ndb:WOLFGANGZWEIBNEUB": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Wolfgang",
+    "url": "https://www.deutsche-biographie.de/pnd101953399.html",
+    "cache": "ndb/WOLFGANGZWEIBNEUB.txt"
+  },
+  "ndb:EUGENIOSABOYA": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Eugen",
+    "url": "https://www.deutsche-biographie.de/pnd118605941.html",
+    "cache": "ndb/EUGENIOSABOYA.txt"
+  },
+  "ndb:GEORGE2GB": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Georg II.",
+    "url": "https://www.deutsche-biographie.de/pnd118538543.html",
+    "cache": "ndb/GEORGE2GB.txt"
+  },
+  "ndb:FERN2EMP": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Ferdinand II.",
+    "url": "https://www.deutsche-biographie.de/pnd118532510.html",
+    "cache": "ndb/FERN2EMP.txt"
+  },
+  "ndb:FRAN1HRE": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Franz I.",
+    "url": "https://www.deutsche-biographie.de/pnd118692925.html",
+    "cache": "ndb/FRAN1HRE.txt"
+  },
+  "ndb:LEOP1HRE": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Leopold I.",
+    "url": "https://www.deutsche-biographie.de/pnd118571869.html",
+    "cache": "ndb/LEOP1HRE.txt"
+  },
+  "ndb:FERN3HRE": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Ferdinand III.",
+    "url": "https://www.deutsche-biographie.de/pnd118532529.html",
+    "cache": "ndb/FERN3HRE.txt"
+  },
+  "ndb:CRISTIAN1NORD": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Christian I.",
+    "url": "https://www.deutsche-biographie.de/pnd12939159X.html",
+    "cache": "ndb/CRISTIAN1NORD.txt"
+  },
+  "ndb:LADISLAOPOST": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Ladislaus V. Postumus",
+    "url": "https://www.deutsche-biographie.de/pnd118725866.html",
+    "cache": "ndb/LADISLAOPOST.txt"
+  },
+  "ndb:ALB3AUST": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Albrecht III.",
+    "url": "https://www.deutsche-biographie.de/pnd118644343.html",
+    "cache": "ndb/ALB3AUST.txt"
+  },
+  "ndb:ERICOPOMERANIA": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Erich I.",
+    "url": "https://www.deutsche-biographie.de/pnd119446359.html",
+    "cache": "ndb/ERICOPOMERANIA.txt"
+  },
+  "ndb:LADISLAO7HUN": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Wladislaw II.",
+    "url": "https://www.deutsche-biographie.de/pnd118634453.html",
+    "cache": "ndb/LADISLAO7HUN.txt"
+  },
+  "ndb:CARLOS7HRE": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Karl VII.",
+    "url": "https://www.deutsche-biographie.de/pnd118560115.html",
+    "cache": "ndb/CARLOS7HRE.txt"
+  },
+  "ndb:WEN2": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Wenzel II.",
+    "url": "https://www.deutsche-biographie.de/pnd100700233.html",
+    "cache": "ndb/WEN2.txt"
+  },
+  "ndb:ALB1BAV": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Albrecht I.",
+    "url": "https://www.deutsche-biographie.de/pnd123437849.html",
+    "cache": "ndb/ALB1BAV.txt"
+  },
+  "ndb:JUAN1BORG": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Johann Ohnefurcht",
+    "url": "https://www.deutsche-biographie.de/pnd118712284.html",
+    "cache": "ndb/JUAN1BORG.txt"
+  },
+  "ndb:FRED1PRUSSIA": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Friedrich I.",
+    "url": "https://www.deutsche-biographie.de/pnd118535730.html",
+    "cache": "ndb/FRED1PRUSSIA.txt"
+  },
+  "ndb:JOHNSIGBRAND": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Johann Sigismund",
+    "url": "https://www.deutsche-biographie.de/pnd117677337.html",
+    "cache": "ndb/JOHNSIGBRAND.txt"
+  },
+  "ndb:RENATOANJOU": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · René d`Anjou",
+    "url": "https://www.deutsche-biographie.de/pnd118744526.html",
+    "cache": "ndb/RENATOANJOU.txt"
+  },
+  "ndb:FREDWILGREAT": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Friedrich Wilhelm",
+    "url": "https://www.deutsche-biographie.de/pnd11853596X.html",
+    "cache": "ndb/FREDWILGREAT.txt"
+  },
+  "ndb:GUILLERMOHOLANDA": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Wilhelm",
+    "url": "https://www.deutsche-biographie.de/pnd118632930.html",
+    "cache": "ndb/GUILLERMOHOLANDA.txt"
+  },
+  "ndb:WILHELM5CLEVES": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Wilhelm V.",
+    "url": "https://www.deutsche-biographie.de/pnd118807358.html",
+    "cache": "ndb/WILHELM5CLEVES.txt"
+  },
+  "ndb:GEORGEWILLIAMBRAND": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Georg Wilhelm",
+    "url": "https://www.deutsche-biographie.de/pnd102116156.html",
+    "cache": "ndb/GEORGEWILLIAMBRAND.txt"
+  },
+  "ndb:JOHN3CLEVES": {
+    "titulo": "Deutsche Biographie (NDB/ADB) · Johann III.",
+    "url": "https://www.deutsche-biographie.de/pnd140832165.html",
+    "cache": "ndb/JOHN3CLEVES.txt"
+  },
+  "rah:CARLOS5": {
+    "titulo": "Real Academia de la Historia · Historia Hispánica · Carlos I en los reinos de España y V emperador del Sacro Imperio Romano",
+    "url": "https://historia-hispanica.rah.es/biografias/9664-carlos-i-de-espana-y-v-de-alemania",
+    "cache": "rah/CARLOS5.txt"
+  },
+  "rah:FERN1EMP": {
+    "titulo": "Real Academia de la Historia · Historia Hispánica · Fernando I de Austria",
+    "url": "https://historia-hispanica.rah.es/biografias/16430-fernando-i-de-austria",
+    "cache": "rah/FERN1EMP.txt"
+  },
+  "rah:FEL5ESP": {
+    "titulo": "Real Academia de la Historia · Historia Hispánica · Felipe V",
+    "url": "https://historia-hispanica.rah.es/biografias/15737-felipe-v",
+    "cache": "rah/FEL5ESP.txt"
+  },
+  "rah:CARLOS6HRE": {
+    "titulo": "Real Academia de la Historia · Historia Hispánica · Carlos VI",
+    "url": "https://historia-hispanica.rah.es/biografias/9675-carlos-vi",
+    "cache": "rah/CARLOS6HRE.txt"
+  },
+  "rah:LEOP2HRE": {
+    "titulo": "Real Academia de la Historia · Historia Hispánica · Leopoldo Pedro José de Habsburgo-Lorena",
+    "url": "https://historia-hispanica.rah.es/biografias/21778-leopoldo-pedro-jose-de-habsburgo-lorena",
+    "cache": "rah/LEOP2HRE.txt"
+  },
+  "rah:PEDRO3AR": {
+    "titulo": "Real Academia de la Historia · Historia Hispánica · Pedro III de Aragón",
+    "url": "https://historia-hispanica.rah.es/biografias/35798-pedro-iii-de-aragon",
+    "cache": "rah/PEDRO3AR.txt"
+  },
+  "rah:JAIME1AR": {
+    "titulo": "Real Academia de la Historia · Historia Hispánica · Jaime I",
+    "url": "https://historia-hispanica.rah.es/biografias/23492-jaime-i",
+    "cache": "rah/JAIME1AR.txt"
+  },
+  "rah:FERN1ARAG": {
+    "titulo": "Real Academia de la Historia · Historia Hispánica · Fernando I",
+    "url": "https://historia-hispanica.rah.es/biografias/16428-fernando-i",
+    "cache": "rah/FERN1ARAG.txt"
+  },
+  "rah:PEDRO4ARAG": {
+    "titulo": "Real Academia de la Historia · Historia Hispánica · Pedro IV de Aragón",
+    "url": "https://historia-hispanica.rah.es/biografias/35799-pedro-iv-de-aragon",
+    "cache": "rah/PEDRO4ARAG.txt"
+  },
+  "rah:JAIME2AR": {
+    "titulo": "Real Academia de la Historia · Historia Hispánica · Jaime II",
+    "url": "https://historia-hispanica.rah.es/biografias/23494-jaime-ii",
+    "cache": "rah/JAIME2AR.txt"
+  },
+  "rah:PEDRO1CAST": {
+    "titulo": "Real Academia de la Historia · Historia Hispánica · Pedro I de Castilla",
+    "url": "https://historia-hispanica.rah.es/biografias/35772-pedro-i-de-castilla",
+    "cache": "rah/PEDRO1CAST.txt"
+  },
+  "rah:LUIS1ESP": {
+    "titulo": "Real Academia de la Historia · Historia Hispánica · Luis I de España",
+    "url": "https://historia-hispanica.rah.es/biografias/27846-luis-i-de-espana",
+    "cache": "rah/LUIS1ESP.txt"
+  },
+  "rah:ENRIQ2NAV": {
+    "titulo": "Real Academia de la Historia · Historia Hispánica · Enrique II de Albret",
+    "url": "https://historia-hispanica.rah.es/biografias/15074-enrique-ii-de-albret",
+    "cache": "rah/ENRIQ2NAV.txt"
+  },
+  "rah:JUANA3NAV": {
+    "titulo": "Real Academia de la Historia · Historia Hispánica · Juana III de Albret",
+    "url": "https://historia-hispanica.rah.es/biografias/24948-juana-iii-de-albret",
+    "cache": "rah/JUANA3NAV.txt"
+  },
+  "rah:CARLOS2ESP": {
+    "titulo": "Real Academia de la Historia · Historia Hispánica · Carlos II",
+    "url": "https://historia-hispanica.rah.es/biografias/9667-carlos-ii",
+    "cache": "rah/CARLOS2ESP.txt"
+  },
+  "rah:FEL4ESP": {
+    "titulo": "Real Academia de la Historia · Historia Hispánica · Felipe IV",
+    "url": "https://historia-hispanica.rah.es/biografias/15735-felipe-iv",
+    "cache": "rah/FEL4ESP.txt"
+  },
+  "rah:FERN6ESP": {
+    "titulo": "Real Academia de la Historia · Historia Hispánica · Fernando VI",
+    "url": "https://historia-hispanica.rah.es/biografias/16476-fernando-vi",
+    "cache": "rah/FERN6ESP.txt"
+  },
+  "rah:CARLOS3ESP": {
+    "titulo": "Real Academia de la Historia · Historia Hispánica · Carlos III",
+    "url": "https://historia-hispanica.rah.es/biografias/9670-carlos-iii",
+    "cache": "rah/CARLOS3ESP.txt"
+  },
+  "rah:MARTIN1ARAG": {
+    "titulo": "Real Academia de la Historia · Historia Hispánica · Martín I",
+    "url": "https://historia-hispanica.rah.es/biografias/28035-martin-i",
+    "cache": "rah/MARTIN1ARAG.txt"
+  }
+}
