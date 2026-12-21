@@ -31,6 +31,9 @@ const HOLDER_TERRITORIES = Object.freeze({
   'Administración danesa de Bremen-Verden':[{territory:'Dinamarca'}],
   'Señorío de Rostock bajo Dinamarca':[{territory:'Dinamarca'}],
   'Prusia Real':[{territory:'Polonia'}],
+  // Before the kingdom was restored (1295), the Polish lands on the Neumark frontier (Santok,
+  // Drawsko) were held by the dukes of Greater Poland, not by a «Polonia» without a king.
+  Polonia:[{territory:'Ducado de Gran Polonia',through:1259},{territory:'Polonia',from:1260}],
   'Señorío de Jever bajo Rusia':[{territory:'Rusia'}],
   // The genealogical base records the dukes of Schwerin under «Mecklemburgo».
   'Mecklemburgo-Schwerin':[{territory:'Mecklemburgo'}],

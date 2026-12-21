@@ -236,7 +236,9 @@ export function reviewedEuropeMosaicAt(data,year,people) {
   const harmonized=curated?color:harmonizeMapColor(color);
   const reviewed=tributaryRelation||crownRelation||englishCrown||layer.republic||confederation||institution?color:COLOR_612[String(harmonized).toLowerCase()]||harmonized;
   // 7.9.0: a free or imperial city of its own (not under a crown, an overlord or the Swiss Confederation) takes the city pink.
-  const freeCity=!tributaryRelation&&!crownRelation&&!englishCrown&&!institution&&!confederation&&!polity&&!layer.republic?freeImperialCityColor(layer.entityId,year):null;
+  // 10.x: a city annexed by a monarchy (Metz 1552, Colmar and Haguenau 1673) keeps its layer
+  // but takes its sovereign's colour: a governing ruler means the city is no longer free.
+  const freeCity=!applicable.length&&!tributaryRelation&&!crownRelation&&!englishCrown&&!institution&&!confederation&&!polity&&!layer.republic?freeImperialCityColor(layer.entityId,year):null;
   byLocation.get(id).push({...layer,displayName:institution?.label||layer.displayName,institution,confederation,crownRelation,tributaryRelation,englishCrown,mosaicColor:freeCity||(imperialCells.has(id)?awayFromCityPink(reviewed):reviewed),freeImperialCity:Boolean(freeCity),markColor:tributaryRelation?.preservePolityColor?overlordMarkColor(tributaryRelation,year):null,politicalLabel,politicalGroup});
  }
  // 6.0.14: Poland and Lithuania share the union colour in a year when either
