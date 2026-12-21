@@ -10,7 +10,7 @@ const reigns = territory => PERSONAS.flatMap(p => (p.gobiernos || []).filter(g =
   .sort((a, b) => a.desde - b.desde);
 
 test('9.4: the dukes of Masovia follow one another without gaps from 1202 to 1526', () => {
-  const list = reigns('Mazovia');
+  const list = reigns('Mazovia').filter(r => r.desde >= 1202); // lote 991: Bolesław IV’s Masovia (1138–1173) comes before.
   assert.deepEqual(list.map(r => r.id), ['KONRAD1MAZ', 'BOLESLAO1MAZ', 'ZIEMOWIT1MAZ', 'KONRAD2MAZ', 'BOLESLAO2MAZ', 'TROJDEN1MAZ', 'ZIEMOWIT3MAZ',
     'JANUSZ1MAZ', 'BOLESLAO4MAZ', 'KONRAD3MAZ', 'STANISLAOMAZ', 'JANUSZ3MAZ']);
   for (let i = 1; i < list.length; i++) assert.equal(list[i].desde, list[i - 1].hasta, `${list[i - 1].id} → ${list[i].id}`);
@@ -21,7 +21,8 @@ test('9.4: the dukes of Masovia follow one another without gaps from 1202 to 152
 test('9.4: the Masovian Piasts are tied to Lithuania, Bohemia, Opava, the Habsburgs and the Wettins', () => {
   const up = id => { const chain = []; for (let p = byId.get(id); p; p = byId.get(p.padre)) chain.push(p.id); return chain; };
   assert.deepEqual(up('JANUSZ3MAZ'), ['JANUSZ3MAZ', 'KONRAD3MAZ', 'BOLESLAO4MAZ', 'BOLESLAOJANUSZ', 'JANUSZ1MAZ', 'ZIEMOWIT3MAZ', 'TROJDEN1MAZ',
-    'BOLESLAO2MAZ', 'ZIEMOWIT1MAZ', 'KONRAD1MAZ', 'CASIMIRO2POL', 'BOLESLAO3POL']);
+    'BOLESLAO2MAZ', 'ZIEMOWIT1MAZ', 'KONRAD1MAZ', 'CASIMIRO2POL', 'BOLESLAO3POL',
+    'WLADYSLAW1POL', 'CASIMIRO1POL', 'MIESZKO2POL', 'BOLESLAO1POL', 'MIESZKO1POL']);
   assert.equal(byId.get('CIMBURGISMAZ').padre, 'ZIEMOWIT4MAZ');
   assert.equal(byId.get('CIMBURGISMAZ').madre, 'ALEKSANDRAMAZ');
   assert.equal(byId.get('CASIM1KUY').madre, 'AGAFIAMAZ');
