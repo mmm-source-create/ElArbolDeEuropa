@@ -2284,5 +2284,293 @@
     "reviewedAt": "2026-12-09",
     "reason": "7.6.1: Las Ommelanden, tierras frisias libres hasta la intervención sajona de 1498.",
     "source": "https://de.wikipedia.org/wiki/Friesische_Freiheit"
+  },
+  {
+    "id": "sandomierz-opoczno-1200",
+    "locationId": "Opoczno",
+    "from": 1200,
+    "through": 1299,
+    "previous": [
+      "Ducados de Sieradz y Łęczyca"
+    ],
+    "expected": [
+      "Ducado de Sandomierz"
+    ],
+    "reviewedAt": "2026-12-21",
+    "reason": "Revisión de los ducados polacos (2026-12-21), fuera del inventario alemán: Opoczno y Żarnów eran castellanías de la tierra de Sandomierz, no de Łęczyca-Sieradz. Se conserva la huella de referencia original.",
+    "source": "https://en.wikipedia.org/wiki/%C5%BBarn%C3%B3w",
+    "scope": "retained"
+  },
+  {
+    "id": "sandomierz-opoczno-1300",
+    "locationId": "Opoczno",
+    "from": 1300,
+    "through": 1305,
+    "previous": [
+      "Ducados de Sieradz y Łęczyca"
+    ],
+    "expected": [
+      "Polonia"
+    ],
+    "reviewedAt": "2026-12-21",
+    "reason": "Revisión de los ducados polacos (2026-12-21), fuera del inventario alemán: Opoczno y Żarnów eran castellanías de la tierra de Sandomierz, no de Łęczyca-Sieradz. Se conserva la huella de referencia original.",
+    "source": "https://en.wikipedia.org/wiki/%C5%BBarn%C3%B3w",
+    "scope": "retained"
+  },
+  {
+    "id": "sandomierz-opoczno-1306",
+    "locationId": "Opoczno",
+    "from": 1306,
+    "through": 1319,
+    "previous": [
+      "Ducados de Sieradz y Łęczyca"
+    ],
+    "expected": [
+      "Ducado de Sandomierz"
+    ],
+    "reviewedAt": "2026-12-21",
+    "reason": "Revisión de los ducados polacos (2026-12-21), fuera del inventario alemán: Opoczno y Żarnów eran castellanías de la tierra de Sandomierz, no de Łęczyca-Sieradz. Se conserva la huella de referencia original.",
+    "source": "https://en.wikipedia.org/wiki/%C5%BBarn%C3%B3w",
+    "scope": "retained"
+  },
+  {
+    "id": "sandomierz-zarnow-1200",
+    "locationId": "Zarnow",
+    "from": 1200,
+    "through": 1299,
+    "previous": [
+      "Ducados de Sieradz y Łęczyca"
+    ],
+    "expected": [
+      "Ducado de Sandomierz"
+    ],
+    "reviewedAt": "2026-12-21",
+    "reason": "Revisión de los ducados polacos (2026-12-21), fuera del inventario alemán: Opoczno y Żarnów eran castellanías de la tierra de Sandomierz, no de Łęczyca-Sieradz. Se conserva la huella de referencia original.",
+    "source": "https://en.wikipedia.org/wiki/%C5%BBarn%C3%B3w",
+    "scope": "retained"
+  },
+  {
+    "id": "sandomierz-zarnow-1300",
+    "locationId": "Zarnow",
+    "from": 1300,
+    "through": 1305,
+    "previous": [
+      "Ducados de Sieradz y Łęczyca"
+    ],
+    "expected": [
+      "Polonia"
+    ],
+    "reviewedAt": "2026-12-21",
+    "reason": "Revisión de los ducados polacos (2026-12-21), fuera del inventario alemán: Opoczno y Żarnów eran castellanías de la tierra de Sandomierz, no de Łęczyca-Sieradz. Se conserva la huella de referencia original.",
+    "source": "https://en.wikipedia.org/wiki/%C5%BBarn%C3%B3w",
+    "scope": "retained"
+  },
+  {
+    "id": "sandomierz-zarnow-1306",
+    "locationId": "Zarnow",
+    "from": 1306,
+    "through": 1319,
+    "previous": [
+      "Ducados de Sieradz y Łęczyca"
+    ],
+    "expected": [
+      "Ducado de Sandomierz"
+    ],
+    "reviewedAt": "2026-12-21",
+    "reason": "Revisión de los ducados polacos (2026-12-21), fuera del inventario alemán: Opoczno y Żarnów eran castellanías de la tierra de Sandomierz, no de Łęczyca-Sieradz. Se conserva la huella de referencia original.",
+    "source": "https://en.wikipedia.org/wiki/%C5%BBarn%C3%B3w",
+    "scope": "retained"
+  },
+  {
+    "id": "dobrzyn-dobrzyn-1248",
+    "locationId": "Dobrzyn",
+    "scope": "retained",
+    "from": 1248,
+    "through": 1319,
+    "previous": [
+      "Mazovia"
+    ],
+    "expected": [
+      "Ducado de Cuyavia"
+    ],
+    "reviewedAt": "2026-12-21",
+    "reason": "Revisión de los ducados polacos (2026-12-21), fuera del inventario alemán: la tierra de Dobrzyń pasa de Mazovia a Casimiro I de Cuyavia en 1248, al reino en 1320, a la Orden Teutónica en 1329 y vuelve a Polonia por el tratado de Kalisz (1343). Se conserva la huella de referencia original.",
+    "source": "https://en.wikipedia.org/wiki/Casimir_I_of_Kuyavia"
+  },
+  {
+    "id": "dobrzyn-dobrzyn-1320",
+    "locationId": "Dobrzyn",
+    "scope": "retained",
+    "from": 1320,
+    "through": 1328,
+    "previous": [
+      "Mazovia"
+    ],
+    "expected": [
+      "Polonia"
+    ],
+    "reviewedAt": "2026-12-21",
+    "reason": "Revisión de los ducados polacos (2026-12-21), fuera del inventario alemán: la tierra de Dobrzyń pasa de Mazovia a Casimiro I de Cuyavia en 1248, al reino en 1320, a la Orden Teutónica en 1329 y vuelve a Polonia por el tratado de Kalisz (1343). Se conserva la huella de referencia original.",
+    "source": "https://en.wikipedia.org/wiki/Dobrzy%C5%84_Land"
+  },
+  {
+    "id": "dobrzyn-dobrzyn-1329",
+    "locationId": "Dobrzyn",
+    "scope": "retained",
+    "from": 1329,
+    "through": 1342,
+    "previous": [
+      "Mazovia"
+    ],
+    "expected": [
+      "Prusia de la Orden"
+    ],
+    "reviewedAt": "2026-12-21",
+    "reason": "Revisión de los ducados polacos (2026-12-21), fuera del inventario alemán: la tierra de Dobrzyń pasa de Mazovia a Casimiro I de Cuyavia en 1248, al reino en 1320, a la Orden Teutónica en 1329 y vuelve a Polonia por el tratado de Kalisz (1343). Se conserva la huella de referencia original.",
+    "source": "https://en.wikipedia.org/wiki/Dobrzy%C5%84_Land"
+  },
+  {
+    "id": "dobrzyn-dobrzyn-1343",
+    "locationId": "Dobrzyn",
+    "scope": "retained",
+    "from": 1343,
+    "through": 1399,
+    "previous": [
+      "Mazovia"
+    ],
+    "expected": [
+      "Polonia"
+    ],
+    "reviewedAt": "2026-12-21",
+    "reason": "Revisión de los ducados polacos (2026-12-21), fuera del inventario alemán: la tierra de Dobrzyń pasa de Mazovia a Casimiro I de Cuyavia en 1248, al reino en 1320, a la Orden Teutónica en 1329 y vuelve a Polonia por el tratado de Kalisz (1343). Se conserva la huella de referencia original.",
+    "source": "https://en.wikipedia.org/wiki/Dobrzy%C5%84_Land"
+  },
+  {
+    "id": "dobrzyn-lipno-1248",
+    "locationId": "Lipno",
+    "scope": "retained",
+    "from": 1248,
+    "through": 1319,
+    "previous": [
+      "Mazovia"
+    ],
+    "expected": [
+      "Ducado de Cuyavia"
+    ],
+    "reviewedAt": "2026-12-21",
+    "reason": "Revisión de los ducados polacos (2026-12-21), fuera del inventario alemán: la tierra de Dobrzyń pasa de Mazovia a Casimiro I de Cuyavia en 1248, al reino en 1320, a la Orden Teutónica en 1329 y vuelve a Polonia por el tratado de Kalisz (1343). Se conserva la huella de referencia original.",
+    "source": "https://en.wikipedia.org/wiki/Casimir_I_of_Kuyavia"
+  },
+  {
+    "id": "dobrzyn-lipno-1320",
+    "locationId": "Lipno",
+    "scope": "retained",
+    "from": 1320,
+    "through": 1328,
+    "previous": [
+      "Mazovia"
+    ],
+    "expected": [
+      "Polonia"
+    ],
+    "reviewedAt": "2026-12-21",
+    "reason": "Revisión de los ducados polacos (2026-12-21), fuera del inventario alemán: la tierra de Dobrzyń pasa de Mazovia a Casimiro I de Cuyavia en 1248, al reino en 1320, a la Orden Teutónica en 1329 y vuelve a Polonia por el tratado de Kalisz (1343). Se conserva la huella de referencia original.",
+    "source": "https://en.wikipedia.org/wiki/Dobrzy%C5%84_Land"
+  },
+  {
+    "id": "dobrzyn-lipno-1329",
+    "locationId": "Lipno",
+    "scope": "retained",
+    "from": 1329,
+    "through": 1342,
+    "previous": [
+      "Mazovia"
+    ],
+    "expected": [
+      "Prusia de la Orden"
+    ],
+    "reviewedAt": "2026-12-21",
+    "reason": "Revisión de los ducados polacos (2026-12-21), fuera del inventario alemán: la tierra de Dobrzyń pasa de Mazovia a Casimiro I de Cuyavia en 1248, al reino en 1320, a la Orden Teutónica en 1329 y vuelve a Polonia por el tratado de Kalisz (1343). Se conserva la huella de referencia original.",
+    "source": "https://en.wikipedia.org/wiki/Dobrzy%C5%84_Land"
+  },
+  {
+    "id": "dobrzyn-lipno-1343",
+    "locationId": "Lipno",
+    "scope": "retained",
+    "from": 1343,
+    "through": 1399,
+    "previous": [
+      "Mazovia"
+    ],
+    "expected": [
+      "Polonia"
+    ],
+    "reviewedAt": "2026-12-21",
+    "reason": "Revisión de los ducados polacos (2026-12-21), fuera del inventario alemán: la tierra de Dobrzyń pasa de Mazovia a Casimiro I de Cuyavia en 1248, al reino en 1320, a la Orden Teutónica en 1329 y vuelve a Polonia por el tratado de Kalisz (1343). Se conserva la huella de referencia original.",
+    "source": "https://en.wikipedia.org/wiki/Dobrzy%C5%84_Land"
+  },
+  {
+    "id": "dobrzyn-rypin-1248",
+    "locationId": "Rypin",
+    "scope": "retained",
+    "from": 1248,
+    "through": 1319,
+    "previous": [
+      "Mazovia"
+    ],
+    "expected": [
+      "Ducado de Cuyavia"
+    ],
+    "reviewedAt": "2026-12-21",
+    "reason": "Revisión de los ducados polacos (2026-12-21), fuera del inventario alemán: la tierra de Dobrzyń pasa de Mazovia a Casimiro I de Cuyavia en 1248, al reino en 1320, a la Orden Teutónica en 1329 y vuelve a Polonia por el tratado de Kalisz (1343). Se conserva la huella de referencia original.",
+    "source": "https://en.wikipedia.org/wiki/Casimir_I_of_Kuyavia"
+  },
+  {
+    "id": "dobrzyn-rypin-1320",
+    "locationId": "Rypin",
+    "scope": "retained",
+    "from": 1320,
+    "through": 1328,
+    "previous": [
+      "Mazovia"
+    ],
+    "expected": [
+      "Polonia"
+    ],
+    "reviewedAt": "2026-12-21",
+    "reason": "Revisión de los ducados polacos (2026-12-21), fuera del inventario alemán: la tierra de Dobrzyń pasa de Mazovia a Casimiro I de Cuyavia en 1248, al reino en 1320, a la Orden Teutónica en 1329 y vuelve a Polonia por el tratado de Kalisz (1343). Se conserva la huella de referencia original.",
+    "source": "https://en.wikipedia.org/wiki/Dobrzy%C5%84_Land"
+  },
+  {
+    "id": "dobrzyn-rypin-1329",
+    "locationId": "Rypin",
+    "scope": "retained",
+    "from": 1329,
+    "through": 1342,
+    "previous": [
+      "Mazovia"
+    ],
+    "expected": [
+      "Prusia de la Orden"
+    ],
+    "reviewedAt": "2026-12-21",
+    "reason": "Revisión de los ducados polacos (2026-12-21), fuera del inventario alemán: la tierra de Dobrzyń pasa de Mazovia a Casimiro I de Cuyavia en 1248, al reino en 1320, a la Orden Teutónica en 1329 y vuelve a Polonia por el tratado de Kalisz (1343). Se conserva la huella de referencia original.",
+    "source": "https://en.wikipedia.org/wiki/Dobrzy%C5%84_Land"
+  },
+  {
+    "id": "dobrzyn-rypin-1343",
+    "locationId": "Rypin",
+    "scope": "retained",
+    "from": 1343,
+    "through": 1399,
+    "previous": [
+      "Mazovia"
+    ],
+    "expected": [
+      "Polonia"
+    ],
+    "reviewedAt": "2026-12-21",
+    "reason": "Revisión de los ducados polacos (2026-12-21), fuera del inventario alemán: la tierra de Dobrzyń pasa de Mazovia a Casimiro I de Cuyavia en 1248, al reino en 1320, a la Orden Teutónica en 1329 y vuelve a Polonia por el tratado de Kalisz (1343). Se conserva la huella de referencia original.",
+    "source": "https://en.wikipedia.org/wiki/Dobrzy%C5%84_Land"
   }
 ]
