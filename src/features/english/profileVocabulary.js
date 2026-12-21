@@ -72,6 +72,8 @@ import {CLAIM_TEXTS_621} from './claimTexts621.js';
 // Display translations only: canonical dynasty and territory keys stay intact.
 export const PROFILE_LABELS = {
  'Administración de Nueva Planta':'Nueva Planta administration','Austria y Corona de San Wenceslao':'Austria and the Bohemian Crown','Gran Principado de Transilvania':'Grand Principality of Transylvania',
+ "Margravina consorte":"Margravine consort",
+ "Conde / Maestre de campo":"Count / Maestre de campo",
  "Condesa palatina consorte":"Countess Palatine consort",
  "Condesa palatina consorte / Regente":"Countess Palatine consort / Regent",
  "Señor de Charolais":"Lord of Charolais",

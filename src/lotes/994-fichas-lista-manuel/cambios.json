@@ -1,0 +1,274 @@
+{
+ "JUANENRIQUEMOR": {
+  "reinos": [
+   "Moravia",
+   "Tirol"
+  ],
+  "conyuges": [
+   "MARGTYROL",
+   "MARGOPAVA"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Tirol",
+    "desde": 1335,
+    "hasta": 1341,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "jure uxoris",
+    "nota": "Conde del Tirol por su matrimonio con Margarita de Tirol, heredera de Enrique de Carintia; expulsado por la nobleza tirolesa en noviembre de 1341."
+   },
+   {
+    "territorio": "Moravia",
+    "desde": 1349,
+    "hasta": 1375,
+    "titulo": "Margrave",
+    "clase": "margraviato",
+    "condicion": "efectivo"
+   }
+  ],
+  "aliases": [
+   "Johann Heinrich von Luxemburg",
+   "Jan Jindřich Lucemburský",
+   "Juan Enrique de Luxemburgo",
+   "Juan Enrique del Tirol"
+  ]
+ },
+ "MARGTYROL": {
+  "conyuges": [
+   "JUANENRIQUEMOR",
+   "LUIS5BAV"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Tirol",
+    "desde": 1335,
+    "hasta": 1363,
+    "titulo": "Condesa",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "Heredera de su padre, Enrique de Carintia, en 1335; cede sus derechos a los duques de Austria el 26 de enero de 1363."
+   }
+  ],
+  "aliases": [
+   "Margarete Maultasch",
+   "Margarita Maultasch",
+   "Margaret Maultasch",
+   "Margarethe von Tirol"
+  ],
+  "documentacion": {
+   "fechas": {
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1369-10-03",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Deutsche Biographie · Margarethe Maultasch (NDB 16, 1990)",
+       "url": "https://www.deutsche-biographie.de/sfz58214.html#ndbcontent",
+       "locator": "NDB: «Gräfin von Tirol, * 1318, † 3.10.1369 Wien, ⚰ Wien, Minoritenkirche.»",
+       "locatorEn": "NDB: “Gräfin von Tirol, * 1318, † 3.10.1369 Wien, ⚰ Wien, Minoritenkirche.”"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "LUIS5BAV": {
+  "reinos": [
+   "Baviera",
+   "Brandeburgo",
+   "Tirol"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Baviera",
+    "desde": 1347,
+    "hasta": 1361,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "rama",
+    "ambito": "Luis V de Baviera"
+   },
+   {
+    "territorio": "Brandeburgo",
+    "desde": 1323,
+    "hasta": 1351,
+    "titulo": "Margrave",
+    "clase": "margraviato",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Tirol",
+    "desde": 1342,
+    "hasta": 1361,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "jure uxoris",
+    "nota": "Conde del Tirol por su matrimonio de 1342 con Margarita de Tirol, hasta su muerte en 1361."
+   }
+  ]
+ },
+ "ENRIQUE3GLOGOW": {
+  "conyuges": [
+   "MATILDEBRUNGLOGOW"
+  ]
+ },
+ "ENRIQUE4ZAGAN": {
+  "madre": "MATILDEBRUNGLOGOW"
+ },
+ "CONRADO1OLESNICA": {
+  "madre": "MATILDEBRUNGLOGOW"
+ },
+ "JUANSCINAWA": {
+  "madre": "MATILDEBRUNGLOGOW"
+ },
+ "AGNESGLO": {
+  "madre": "MATILDEBRUNGLOGOW",
+  "nombre": "Inés de Głogów",
+  "aliases": [
+   "Agnes von Glogau",
+   "Agnes of Głogów",
+   "Inés de Glogow"
+  ]
+ },
+ "JUAN5BRAND": {
+  "conyuges": [
+   "CATALINAGLOGOW"
+  ]
+ },
+ "FRAN2GONZAGA": {
+  "aliases": [
+   "Francesco II Gonzaga",
+   "Gianfrancesco Gonzaga",
+   "Francesco Gonzaga, marchese di Mantova"
+  ],
+  "documentacion": {
+   "fechas": {
+    "nac": {
+     "tipo": "precisa",
+     "valor": "1466-08-10",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Treccani · Dizionario Biografico degli Italiani · Francesco II Gonzaga, marchese di Mantova (Gino Benzoni)",
+       "url": "https://www.treccani.it/enciclopedia/francesco-ii-gonzaga-marchese-di-mantova_(Dizionario-Biografico)/",
+       "locator": "DBI: «Primogenito del terzo marchese di Mantova Federico I Gonzaga e di Margherita di Wittelsbach, nasce a Mantova il 10 ag. 1466»",
+       "locatorEn": "DBI: “Primogenito del terzo marchese di Mantova Federico I Gonzaga e di Margherita di Wittelsbach, nasce a Mantova il 10 ag. 1466”"
+      }
+     ]
+    },
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1519-03-29",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Treccani · Dizionario Biografico degli Italiani · Isabella d’Este, marchesa di Mantova (Raffaele Tamalio)",
+       "url": "https://www.treccani.it/enciclopedia/isabella-d-este-marchesa-di-mantova_(Dizionario-Biografico)/",
+       "locator": "DBI: «Pochi mesi dopo, il 29 marzo 1519, morì Francesco Gonzaga»",
+       "locatorEn": "DBI: “Pochi mesi dopo, il 29 marzo 1519, morì Francesco Gonzaga”"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "ISABELLAESTE": {
+  "aliases": [
+   "Isabel de Este, marquesa de Mantua",
+   "Isabella d'Este",
+   "Isabella d’Este Gonzaga",
+   "la Primadonna del Renacimiento"
+  ],
+  "documentacion": {
+   "fechas": {
+    "nac": {
+     "tipo": "precisa",
+     "valor": "1474-05-17",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Treccani · Dizionario Biografico degli Italiani · Isabella d’Este, marchesa di Mantova (Raffaele Tamalio)",
+       "url": "https://www.treccani.it/enciclopedia/isabella-d-este-marchesa-di-mantova_(Dizionario-Biografico)/",
+       "locator": "DBI: «Nacque a Ferrara il 17 maggio 1474, primogenita del duca Ercole I d'Este e di Eleonora d'Aragona»",
+       "locatorEn": "DBI: “Nacque a Ferrara il 17 maggio 1474, primogenita del duca Ercole I d'Este e di Eleonora d'Aragona”"
+      }
+     ]
+    },
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1539-02-13",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Treccani · Dizionario Biografico degli Italiani · Isabella d’Este, marchesa di Mantova (Raffaele Tamalio)",
+       "url": "https://www.treccani.it/enciclopedia/isabella-d-este-marchesa-di-mantova_(Dizionario-Biografico)/",
+       "locator": "DBI: «Il malessere non l'avrebbe più abbandonata e fu la causa della sua morte, avvenuta il 13 febbr. 1539»",
+       "locatorEn": "DBI: “Il malessere non l'avrebbe più abbandonata e fu la causa della sua morte, avvenuta il 13 febbr. 1539”"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "GRANCAPITAN": {
+  "aliases": [
+   "el Gran Capitán",
+   "Gonzalo de Córdoba",
+   "Consalvo di Cordova",
+   "the Great Captain"
+  ],
+  "documentacion": {
+   "fechas": {
+    "nac": {
+     "tipo": "precisa",
+     "valor": "1453-09-01",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Real Academia de la Historia · Historia Hispánica · Gonzalo Fernández de Córdoba, el Gran Capitán",
+       "url": "https://historia-hispanica.rah.es/biografias/15450-gonzalo-fernandez-de-cordoba",
+       "locator": "RAH: «Fernández de Córdoba, Gonzalo. El Gran Capitán. Montilla (Córdoba), 1.IX.1453 – Granada, 2.XII.1515.»",
+       "locatorEn": "RAH: “Fernández de Córdoba, Gonzalo. El Gran Capitán. Montilla (Córdoba), 1.IX.1453 – Granada, 2.XII.1515.”"
+      }
+     ]
+    },
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1515-12-02",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Real Academia de la Historia · Historia Hispánica · Gonzalo Fernández de Córdoba, el Gran Capitán",
+       "url": "https://historia-hispanica.rah.es/biografias/15450-gonzalo-fernandez-de-cordoba",
+       "locator": "RAH: «Montilla (Córdoba), 1.IX.1453 – Granada, 2.XII.1515.» … «El 30 de noviembre reforma su testamento […] Dos días después moría en Granada.»",
+       "locatorEn": "RAH: “Montilla (Córdoba), 1.IX.1453 – Granada, 2.XII.1515.” … “El 30 de noviembre reforma su testamento […] Dos días después moría en Granada.”"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

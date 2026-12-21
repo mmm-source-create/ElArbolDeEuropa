@@ -1,6 +1,7 @@
 import {PORTRAITS_PRE_V10} from './imagenesPersonasPreV10.js';
 import {PORTRAITS_830} from './imagenesPersonas830.js';
 import {PORTRAITS_852} from './imagenesPersonas852.js';
+import {PORTRAITS_994} from './imagenesPersonas994.js';
 import {PORTRAITS_7100} from './imagenesPersonas7100.js';
 import {PORTRAITS_653} from './imagenesPersonas653.js';
 import {PORTRAITS_655} from './imagenesPersonas655.js';
@@ -3156,6 +3157,7 @@ export const IMAGENES_PERSONAS = {
  ...PORTRAITS_7180,
  ...PORTRAITS_852,
  ...PORTRAITS_PRE_V10,
+ ...PORTRAITS_994,
 };
 
 export default IMAGENES_PERSONAS;
