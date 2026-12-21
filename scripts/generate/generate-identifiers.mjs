@@ -3,7 +3,8 @@
 // `reviewedAt` of the person's own claims and its editor). Recomputed on every run, so it can run again.
 import fs from 'node:fs/promises';
 const readJson = async file => JSON.parse(await fs.readFile(file, 'utf8'));
-const IDS = await readJson('src/data/authorityIds851.json');
+// V11.1: src/data/authorityIdsV11.json adds the people found by name and both life years (scripts/research/v11/authority-ids.mjs).
+const IDS = {...await readJson('src/data/authorityIdsV11.json'), ...await readJson('src/data/authorityIds851.json')};
 const files = [
   ...(await fs.readdir('public/personas-meta')).filter(f => f.endsWith('.json') && f !== 'index.json').map(f => `public/personas-meta/${f}`),
   ...(await fs.readdir('public/english-meta')).filter(f => /^person-.+\.json$/.test(f)).map(f => `public/english-meta/${f}`),
