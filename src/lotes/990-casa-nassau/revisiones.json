@@ -1,0 +1,1045 @@
+{
+ "person:GERLACH1NASSAU:government:Nassau:1305:1344:Conde": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded in 1305 as Graf von Nassau in Wiesbaden, Idstein and Weilburg… Abdicated 1344».",
+    "locatorEn": "MedLands: “He succeeded in 1305 as Graf von Nassau in Wiesbaden, Idstein and Weilburg… Abdicated 1344”."
+   }
+  ]
+ },
+ "person:GERLACH1NASSAU:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «GERLACH [I] von Nassau, son of ADOLF Graf von Nassau King of Germany & his wife Imagina von Isenburg-Limburg».",
+    "locatorEn": "MedLands: “GERLACH [I] von Nassau, son of ADOLF Graf von Nassau King of Germany & his wife Imagina von Isenburg-Limburg”."
+   }
+  ]
+ },
+ "person:GERLACH1NASSAU:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «son of ADOLF Graf von Nassau King of Germany & his wife Imagina von Isenburg-Limburg».",
+    "locatorEn": "MedLands: “son of ADOLF Graf von Nassau King of Germany & his wife Imagina von Isenburg-Limburg”."
+   }
+  ]
+ },
+ "person:GERLACH1NASSAU:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(-1 Jan 1371, bur Kloster Liebenau)».",
+    "locatorEn": "MedLands: “(-1 Jan 1371, bur Kloster Liebenau)”."
+   }
+  ]
+ },
+ "person:JOHANN1WEILBURG:government:Nassau:1355:1371:Conde": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded in 1355 as JOHANN I Graf von Nassau in Weilburg»; «(1309-Weilburg 20 Sep 1371)».",
+    "locatorEn": "MedLands: “He succeeded in 1355 as JOHANN I Graf von Nassau in Weilburg”; “(1309-Weilburg 20 Sep 1371)”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+     "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+     "locator": "MedLands: «He succeeded in 1355 as JOHANN I Graf von Nassau in Weilburg»; «(1309-Weilburg 20 Sep 1371)».",
+     "locatorEn": "MedLands: “He succeeded in 1355 as JOHANN I Graf von Nassau in Weilburg”; “(1309-Weilburg 20 Sep 1371)”."
+    }
+   ]
+  }
+ },
+ "person:JOHANN1WEILBURG:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «JOHANN Graf von Nassau, son of GERLACH [I] Graf von Nassau in Wiesbaden, Idstein and Weilburg & his first wife Agnes von Hessen».",
+    "locatorEn": "MedLands: “JOHANN Graf von Nassau, son of GERLACH [I] Graf von Nassau in Wiesbaden, Idstein and Weilburg & his first wife Agnes von Hessen”."
+   }
+  ]
+ },
+ "person:JOHANN1WEILBURG:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(1309-Weilburg 20 Sep 1371)».",
+    "locatorEn": "MedLands: “(1309-Weilburg 20 Sep 1371)”."
+   }
+  ]
+ },
+ "person:JOHANN1WEILBURG:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(1309-Weilburg 20 Sep 1371)».",
+    "locatorEn": "MedLands: “(1309-Weilburg 20 Sep 1371)”."
+   }
+  ]
+ },
+ "person:PHILIPP1WEILBURG:government:Nassau:1371:1429:Conde": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1371 as PHILIPP I Graf von Nassau-Weilburg. From (1381, in Saarbrücken… Landvogt der Wetterau 1415/17. Counsellor of the Palatinate 1416/26».",
+    "locatorEn": "MedLands: “He succeeded his father in 1371 as PHILIPP I Graf von Nassau-Weilburg. From 1381, in Saarbrücken… Landvogt der Wetterau 1415/17. Counsellor of the Palatinate 1416/26”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+     "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+     "locator": "MedLands: «He succeeded his father in 1371 as PHILIPP I Graf von Nassau-Weilburg. From (1381, in Saarbrücken… Landvogt der Wetterau 1415/17. Counsellor of the Palatinate 1416/26».",
+     "locatorEn": "MedLands: “He succeeded his father in 1371 as PHILIPP I Graf von Nassau-Weilburg. From 1381, in Saarbrücken… Landvogt der Wetterau 1415/17. Counsellor of the Palatinate 1416/26”."
+    }
+   ]
+  }
+ },
+ "person:PHILIPP1WEILBURG:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: entre los hijos de Juan I y su segunda esposa: «6. PHILIPP (1368-Wiesbaden 2 Jul 1429, bur Kloster Klarenthal)».",
+    "locatorEn": "MedLands: among the children of John I and his second wife: “6. PHILIPP (1368-Wiesbaden 2 Jul 1429, bur Kloster Klarenthal)”."
+   }
+  ]
+ },
+ "person:PHILIPP1WEILBURG:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «PHILIPP (1368-Wiesbaden 2 Jul 1429)».",
+    "locatorEn": "MedLands: “PHILIPP (1368-Wiesbaden 2 Jul 1429)”."
+   }
+  ]
+ },
+ "person:PHILIPP1WEILBURG:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «PHILIPP (1368-Wiesbaden 2 Jul 1429, bur Kloster Klarenthal)».",
+    "locatorEn": "MedLands: “PHILIPP (1368-Wiesbaden 2 Jul 1429, bur Kloster Klarenthal)”."
+   }
+  ]
+ },
+ "person:PHILIPP2WEILBURG:government:Nassau:1429:1492:Conde": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1429 as PHILIPP II Graf von Nassau-Weilburg»; su hermano Juan: «He succeeded in 1442 as JOHANN II Graf von Nassau-Saarbrücken».",
+    "locatorEn": "MedLands: “He succeeded his father in 1429 as PHILIPP II Graf von Nassau-Weilburg”; his brother John: “He succeeded in 1442 as JOHANN II Graf von Nassau-Saarbrücken”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+     "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+     "locator": "MedLands: «He succeeded his father in 1429 as PHILIPP II Graf von Nassau-Weilburg»; su hermano Juan: «He succeeded in 1442 as JOHANN II Graf von Nassau-Saarbrücken».",
+     "locatorEn": "MedLands: “He succeeded his father in 1429 as PHILIPP II Graf von Nassau-Weilburg”; his brother John: “He succeeded in 1442 as JOHANN II Graf von Nassau-Saarbrücken”."
+    }
+   ]
+  }
+ },
+ "person:PHILIPP2WEILBURG:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: entre los hijos de Felipe I y su segunda esposa: «c) PHILIPP (12 Mar 1418-Mainz 19 Mar 1492). He succeeded his father in 1429».",
+    "locatorEn": "MedLands: among the children of Philip I and his second wife: “c) PHILIPP (12 Mar 1418-Mainz 19 Mar 1492). He succeeded his father in 1429”."
+   }
+  ]
+ },
+ "person:PHILIPP2WEILBURG:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «PHILIPP (12 Mar 1418-Mainz 19 Mar 1492)».",
+    "locatorEn": "MedLands: “PHILIPP (12 Mar 1418-Mainz 19 Mar 1492)”."
+   }
+  ]
+ },
+ "person:PHILIPP2WEILBURG:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «PHILIPP (12 Mar 1418-Mainz 19 Mar 1492)».",
+    "locatorEn": "MedLands: “PHILIPP (12 Mar 1418-Mainz 19 Mar 1492)”."
+   }
+  ]
+ },
+ "person:LUDWIG1WEILBURG:government:Nassau:1492:1523:Conde": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his grandfather in 1492 as LUDWIG I Graf von Nassau-Weilburg»; su padre Juan III: «(27 Jun 1441-15 Jul 1480). He ruled jointly with his father from 1472».",
+    "locatorEn": "MedLands: “He succeeded his grandfather in 1492 as LUDWIG I Graf von Nassau-Weilburg”; his father John III: “(27 Jun 1441-15 Jul 1480). He ruled jointly with his father from 1472”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+     "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+     "locator": "MedLands: «He succeeded his grandfather in 1492 as LUDWIG I Graf von Nassau-Weilburg»; su padre Juan III: «(27 Jun 1441-15 Jul 1480). He ruled jointly with his father from 1472».",
+     "locatorEn": "MedLands: “He succeeded his grandfather in 1492 as LUDWIG I Graf von Nassau-Weilburg”; his father John III: “(27 Jun 1441-15 Jul 1480). He ruled jointly with his father from 1472”."
+    }
+   ]
+  }
+ },
+ "person:LUDWIG1WEILBURG:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «LUDWIG ([1473]-28 May 1523, bur Weilburg)».",
+    "locatorEn": "MedLands: “LUDWIG ([1473]-28 May 1523, bur Weilburg)”."
+   }
+  ]
+ },
+ "person:LUDWIG1WEILBURG:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «LUDWIG ([1473]-28 May 1523, bur Weilburg)».",
+    "locatorEn": "MedLands: “LUDWIG ([1473]-28 May 1523, bur Weilburg)”."
+   }
+  ]
+ },
+ "person:PHILIPP3WEILBURG:government:Nassau:1523:1559:Conde": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «PHILIPP (Weilnau 20 Sep 1504-Weilburg 4 Oct 1559, bur Weilburg). He succeeded his father in 1523 as PHILIPP III Graf von Nassau-Weilburg».",
+    "locatorEn": "MedLands: “PHILIPP (Weilnau 20 Sep 1504-Weilburg 4 Oct 1559, bur Weilburg). He succeeded his father in 1523 as PHILIPP III Graf von Nassau-Weilburg”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+     "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+     "locator": "MedLands: «PHILIPP (Weilnau 20 Sep 1504-Weilburg 4 Oct 1559, bur Weilburg). He succeeded his father in 1523 as PHILIPP III Graf von Nassau-Weilburg».",
+     "locatorEn": "MedLands: “PHILIPP (Weilnau 20 Sep 1504-Weilburg 4 Oct 1559, bur Weilburg). He succeeded his father in 1523 as PHILIPP III Graf von Nassau-Weilburg”."
+    }
+   ]
+  }
+ },
+ "person:PHILIPP3WEILBURG:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: entre los hijos de Luis I: «i) PHILIPP (Weilnau 20 Sep 1504-Weilburg 4 Oct 1559)».",
+    "locatorEn": "MedLands: among the children of Louis I: “i) PHILIPP (Weilnau 20 Sep 1504-Weilburg 4 Oct 1559)”."
+   }
+  ]
+ },
+ "person:PHILIPP3WEILBURG:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «PHILIPP (Weilnau 20 Sep 1504-Weilburg 4 Oct 1559)».",
+    "locatorEn": "MedLands: “PHILIPP (Weilnau 20 Sep 1504-Weilburg 4 Oct 1559)”."
+   }
+  ]
+ },
+ "person:PHILIPP3WEILBURG:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «PHILIPP (Weilnau 20 Sep 1504-Weilburg 4 Oct 1559, bur Weilburg)».",
+    "locatorEn": "MedLands: “PHILIPP (Weilnau 20 Sep 1504-Weilburg 4 Oct 1559, bur Weilburg)”."
+   }
+  ]
+ },
+ "person:ALBRECHTWEILBURG:government:Nassau:1559:1593:Conde": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded in 1574 as ALBRECHT Graf von Nassau-Weilburg in Ottweiler, Hohenburg, Kirchheim, Lahr und Mahlberg»; su padre Felipe III muere el 4 de octubre de 1559 (inicio de 1559 inferido de esa muerte).",
+    "locatorEn": "MedLands: “He succeeded in 1574 as ALBRECHT Graf von Nassau-Weilburg in Ottweiler, Hohenburg, Kirchheim, Lahr und Mahlberg”; his father Philip III died on 4 October 1559 (the 1559 start is inferred from that death)."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+     "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+     "locator": "MedLands: «He succeeded in 1574 as ALBRECHT Graf von Nassau-Weilburg in Ottweiler, Hohenburg, Kirchheim, Lahr und Mahlberg»; su padre Felipe III muere el 4 de octubre de 1559 (inicio de 1559 inferido de esa muerte).",
+     "locatorEn": "MedLands: “He succeeded in 1574 as ALBRECHT Graf von Nassau-Weilburg in Ottweiler, Hohenburg, Kirchheim, Lahr und Mahlberg”; his father Philip III died on 4 October 1559 (the 1559 start is inferred from that death)."
+    }
+   ]
+  }
+ },
+ "person:ALBRECHTWEILBURG:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «ALBRECHT Graf von Nassau-Weilburg, son of PHILIPP III Graf von Nassau-Weilburg & his second wife Anna von Mansfeld».",
+    "locatorEn": "MedLands: “ALBRECHT Graf von Nassau-Weilburg, son of PHILIPP III Graf von Nassau-Weilburg & his second wife Anna von Mansfeld”."
+   }
+  ]
+ },
+ "person:ALBRECHTWEILBURG:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Neuweilnau 26 Dec 1537-Schloß Ottweiler 11 Nov 1593)».",
+    "locatorEn": "MedLands: “(Neuweilnau 26 Dec 1537-Schloß Ottweiler 11 Nov 1593)”."
+   }
+  ]
+ },
+ "person:ALBRECHTWEILBURG:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Neuweilnau 26 Dec 1537-Schloß Ottweiler 11 Nov 1593, bur Schloß Ottweiler)».",
+    "locatorEn": "MedLands: “(Neuweilnau 26 Dec 1537-Schloß Ottweiler 11 Nov 1593, bur Schloß Ottweiler)”."
+   }
+  ]
+ },
+ "person:LUDWIG2WEILBURG:government:Nassau:1593:1627:Conde": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1593 as LUDWIG II Joint Graf von Nassau-Weilburg, jointly with his brothers, his residence being in Ottweiler»; «(Weilburg 9 Aug 1565-Saarbrücken 8/18 Nov 1627)».",
+    "locatorEn": "MedLands: “He succeeded his father in 1593 as LUDWIG II Joint Graf von Nassau-Weilburg, jointly with his brothers, his residence being in Ottweiler”; “(Weilburg 9 Aug 1565-Saarbrücken 8/18 Nov 1627)”."
+   }
+  ]
+ },
+ "person:LUDWIG2WEILBURG:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: entre los hijos de Alberto: «4. LUDWIG Graf von Nassau-Weilburg (Weilburg 9 Aug 1565-Saarbrücken 8/18 Nov 1627)».",
+    "locatorEn": "MedLands: among the children of Albert: “4. LUDWIG Graf von Nassau-Weilburg (Weilburg 9 Aug 1565-Saarbrücken 8/18 Nov 1627)”."
+   }
+  ]
+ },
+ "person:LUDWIG2WEILBURG:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Weilburg 9 Aug 1565-Saarbrücken 8/18 Nov 1627)».",
+    "locatorEn": "MedLands: “(Weilburg 9 Aug 1565-Saarbrücken 8/18 Nov 1627)”."
+   }
+  ]
+ },
+ "person:LUDWIG2WEILBURG:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Weilburg 9 Aug 1565-Saarbrücken 8/18 Nov 1627, bur St Arnoul)»: la fuente da la fecha en los dos calendarios.",
+    "locatorEn": "MedLands: “(Weilburg 9 Aug 1565-Saarbrücken 8/18 Nov 1627, bur St Arnoul)”: the source gives the date in both calendars."
+   }
+  ]
+ },
+ "person:ERNSTKASIMIRWEILBURG:government:Nassau:1629:1655:Conde": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He and his brothers divided the territories in 1629, Ernst Kasimir taking Weilburg. Exiled to Metz 1635-1646»; «(Saarbrücken 15 Nov 1607-Weilburg 16/26 Apr 1655)».",
+    "locatorEn": "MedLands: “He and his brothers divided the territories in 1629, Ernst Kasimir taking Weilburg. Exiled to Metz 1635-1646”; “(Saarbrücken 15 Nov 1607-Weilburg 16/26 Apr 1655)”."
+   }
+  ]
+ },
+ "person:ERNSTKASIMIRWEILBURG:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «ERNST KASIMIR Graf von Nassau-Saarbrücken, son of LUDWIG II Graf von Nassau-Weilburg & his wife Anna Maria Landgräfin von Hessen-Cassel».",
+    "locatorEn": "MedLands: “ERNST KASIMIR Graf von Nassau-Saarbrücken, son of LUDWIG II Graf von Nassau-Weilburg & his wife Anna Maria Landgräfin von Hessen-Cassel”."
+   }
+  ]
+ },
+ "person:ERNSTKASIMIRWEILBURG:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Saarbrücken 15 Nov 1607-Weilburg 16/26 Apr 1655)».",
+    "locatorEn": "MedLands: “(Saarbrücken 15 Nov 1607-Weilburg 16/26 Apr 1655)”."
+   }
+  ]
+ },
+ "person:ERNSTKASIMIRWEILBURG:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Saarbrücken 15 Nov 1607-Weilburg 16/26 Apr 1655)»: la fuente da la muerte en los dos calendarios.",
+    "locatorEn": "MedLands: “(Saarbrücken 15 Nov 1607-Weilburg 16/26 Apr 1655)”: the source gives the death in both calendars."
+   }
+  ]
+ },
+ "person:FRIEDRICHWEILBURG:government:Nassau:1655:1675:Conde": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1655 as FRIEDRICH Graf von Nassau-Saarbrücken in Weilburg»; «(Metz 16/26 Apr 1640-Weilburg 19/29 Sep 1675)».",
+    "locatorEn": "MedLands: “He succeeded his father in 1655 as FRIEDRICH Graf von Nassau-Saarbrücken in Weilburg”; “(Metz 16/26 Apr 1640-Weilburg 19/29 Sep 1675)”."
+   }
+  ]
+ },
+ "person:FRIEDRICHWEILBURG:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «FRIEDRICH Erbgraf von Nassau-Saarbrücken in Weilburg… He succeeded his father in 1655», entre los hijos de Ernesto Casimiro.",
+    "locatorEn": "MedLands: “FRIEDRICH Erbgraf von Nassau-Saarbrücken in Weilburg… He succeeded his father in 1655”, among the children of Ernest Casimir."
+   }
+  ]
+ },
+ "person:FRIEDRICHWEILBURG:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Metz 16/26 Apr 1640-Weilburg 19/29 Sep 1675)».",
+    "locatorEn": "MedLands: “(Metz 16/26 Apr 1640-Weilburg 19/29 Sep 1675)”."
+   }
+  ]
+ },
+ "person:FRIEDRICHWEILBURG:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Metz 16/26 Apr 1640-Weilburg 19/29 Sep 1675)».",
+    "locatorEn": "MedLands: “(Metz 16/26 Apr 1640-Weilburg 19/29 Sep 1675)”."
+   }
+  ]
+ },
+ "person:JOHANNERNSTWEILBURG:government:Nassau:1675:1688:Conde": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1675 as JOHANN ERNST Graf von Nassau-Saarbrücken in Weilburg».",
+    "locatorEn": "MedLands: “He succeeded his father in 1675 as JOHANN ERNST Graf von Nassau-Saarbrücken in Weilburg”."
+   }
+  ]
+ },
+ "person:JOHANNERNSTWEILBURG:government:Nassau:1688:1719:Príncipe": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «From 4 Aug 1688, Fürst zu Nassau-Weilburg»; «(Weilburg 13/23 Jun 1664-Heidelberg 27 Feb 1719)».",
+    "locatorEn": "MedLands: “From 4 Aug 1688, Fürst zu Nassau-Weilburg”; “(Weilburg 13/23 Jun 1664-Heidelberg 27 Feb 1719)”."
+   }
+  ]
+ },
+ "person:JOHANNERNSTWEILBURG:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: entre los hijos de Federico: «a) JOHANN ERNST Erbgraf von Nassau-Weilburg (Weilburg 13/23 Jun 1664-Heidelberg 27 Feb 1719)».",
+    "locatorEn": "MedLands: among the children of Frederick: “a) JOHANN ERNST Erbgraf von Nassau-Weilburg (Weilburg 13/23 Jun 1664-Heidelberg 27 Feb 1719)”."
+   }
+  ]
+ },
+ "person:JOHANNERNSTWEILBURG:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Weilburg 13/23 Jun 1664-Heidelberg 27 Feb 1719)».",
+    "locatorEn": "MedLands: “(Weilburg 13/23 Jun 1664-Heidelberg 27 Feb 1719)”."
+   }
+  ]
+ },
+ "person:JOHANNERNSTWEILBURG:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Weilburg 13/23 Jun 1664-Heidelberg 27 Feb 1719)»; en 1719 la Alemania protestante ya seguía el calendario gregoriano.",
+    "locatorEn": "MedLands: “(Weilburg 13/23 Jun 1664-Heidelberg 27 Feb 1719)”; by 1719 Protestant Germany already followed the Gregorian calendar."
+   }
+  ]
+ },
+ "person:KARLAUGUSTWEILBURG:government:Nassau:1719:1753:Príncipe": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1719 as KARL AUGUST Fürst zu Nassau-Weilburg»; «(Weilburg 17 Sep 1685-Weilburg 9 Nov 1753)».",
+    "locatorEn": "MedLands: “He succeeded his father in 1719 as KARL AUGUST Fürst zu Nassau-Weilburg”; “(Weilburg 17 Sep 1685-Weilburg 9 Nov 1753)”."
+   }
+  ]
+ },
+ "person:KARLAUGUSTWEILBURG:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «KARL AUGUST Fürst von Nassau-Weilburg, son of JOHANN ERNST Fürst von Nassau-Weilburg & his wife Marie Polyxena Gräfin von Leiningen-Dagsburg-Hartenburg».",
+    "locatorEn": "MedLands: “KARL AUGUST Fürst von Nassau-Weilburg, son of JOHANN ERNST Fürst von Nassau-Weilburg & his wife Marie Polyxena Gräfin von Leiningen-Dagsburg-Hartenburg”."
+   }
+  ]
+ },
+ "person:KARLAUGUSTWEILBURG:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Weilburg 17 Sep 1685-Weilburg 9 Nov 1753)».",
+    "locatorEn": "MedLands: “(Weilburg 17 Sep 1685-Weilburg 9 Nov 1753)”."
+   }
+  ]
+ },
+ "person:KARLAUGUSTWEILBURG:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Weilburg 17 Sep 1685-Weilburg 9 Nov 1753)».",
+    "locatorEn": "MedLands: “(Weilburg 17 Sep 1685-Weilburg 9 Nov 1753)”."
+   }
+  ]
+ },
+ "person:KARLCHRISTIANWEILBURG:government:Nassau:1753:1788:Príncipe": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1753 as KARL CHRISTIAN Fürst zu Nassau-Weilburg, minor until 1754. General of Infantry. Governor of Maastricht from 5 Jan 1773 to 1784».",
+    "locatorEn": "MedLands: “He succeeded his father in 1753 as KARL CHRISTIAN Fürst zu Nassau-Weilburg, minor until 1754. General of Infantry. Governor of Maastricht from 5 Jan 1773 to 1784”."
+   }
+  ]
+ },
+ "person:KARLCHRISTIANWEILBURG:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «KARL CHRISTIAN Erbgraf von Nassau-Saarbrücken-Weilburg, son of KARL AUGUST Fürst zu Nassau-Weilburg & his wife Auguste Friederike Pss von Nassau-Saarbrücken».",
+    "locatorEn": "MedLands: “KARL CHRISTIAN Erbgraf von Nassau-Saarbrücken-Weilburg, son of KARL AUGUST Fürst zu Nassau-Weilburg & his wife Auguste Friederike Pss von Nassau-Saarbrücken”."
+   }
+  ]
+ },
+ "person:KARLCHRISTIANWEILBURG:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Weilburg 16 Jan 1735-Münster-Dreissen near Kirchheim 28 Nov 1788, bur Kirchheim)».",
+    "locatorEn": "MedLands: “(Weilburg 16 Jan 1735-Münster-Dreissen near Kirchheim 28 Nov 1788, bur Kirchheim)”."
+   }
+  ]
+ },
+ "person:KARLCHRISTIANWEILBURG:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Weilburg 16 Jan 1735-Münster-Dreissen near Kirchheim 28 Nov 1788, bur Kirchheim)».",
+    "locatorEn": "MedLands: “(Weilburg 16 Jan 1735-Münster-Dreissen near Kirchheim 28 Nov 1788, bur Kirchheim)”."
+   }
+  ]
+ },
+ "person:KARLCHRISTIANWEILBURG:spouse:CAROLINAORANGENASSAU": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m [firstly] (The Hague 5 Mar 1760) WILHELMINA CAROLINA Pss van Oranje-Nassau-Diez, daughter of WILLEM IV Prince van Oranje-Nassau-Diez».",
+    "locatorEn": "MedLands: “m [firstly] (The Hague 5 Mar 1760) WILHELMINA CAROLINA Pss van Oranje-Nassau-Diez, daughter of WILLEM IV Prince van Oranje-Nassau-Diez”."
+   }
+  ]
+ },
+ "person:CAROLINAORANGENASSAU:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «WILHELMINA CAROLINA Pss van Oranje-Nassau-Diez, daughter of WILLEM IV Prince van Oranje-Nassau-Diez Stadhouder of the United Provinces & his wife Anne Pss of Great Britain».",
+    "locatorEn": "MedLands: “WILHELMINA CAROLINA Pss van Oranje-Nassau-Diez, daughter of WILLEM IV Prince van Oranje-Nassau-Diez Stadhouder of the United Provinces & his wife Anne Pss of Great Britain”."
+   }
+  ]
+ },
+ "person:CAROLINAORANGENASSAU:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «daughter of WILLEM IV… & his wife Anne Pss of Great Britain».",
+    "locatorEn": "MedLands: “daughter of WILLEM IV… & his wife Anne Pss of Great Britain”."
+   }
+  ]
+ },
+ "person:CAROLINAORANGENASSAU:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Leeuwarden 28 Feb 1743-Kirchheim 6 May 1787)».",
+    "locatorEn": "MedLands: “(Leeuwarden 28 Feb 1743-Kirchheim 6 May 1787)”."
+   }
+  ]
+ },
+ "person:CAROLINAORANGENASSAU:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Leeuwarden 28 Feb 1743-Kirchheim 6 May 1787)».",
+    "locatorEn": "MedLands: “(Leeuwarden 28 Feb 1743-Kirchheim 6 May 1787)”."
+   }
+  ]
+ },
+ "person:CAROLINAORANGENASSAU:spouse:KARLCHRISTIANWEILBURG": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m [firstly] (The Hague 5 Mar 1760) WILHELMINA CAROLINA Pss van Oranje-Nassau-Diez».",
+    "locatorEn": "MedLands: “m [firstly] (The Hague 5 Mar 1760) WILHELMINA CAROLINA Pss van Oranje-Nassau-Diez”."
+   }
+  ]
+ },
+ "person:FRIEDRICHWILHELMWEILBURG:government:Nassau:1788:1816:Príncipe": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Friedrich Wilhelm, Fürst von Nassau-Weilburg",
+    "url": "https://www.deutsche-biographie.de/sfz56977.html#ndbcontent",
+    "locator": "NDB: «trat 1806 dem Rheinbund bei. Mit dem Fürsten Friedrich August von Nassau-Usingen († 1816) begründete er das Herzogtum Nassau, das bis 1816 von Friedrich August als Herzog und von F. als Fürst gemeinschaftlich [regiert wurde]»; encabezamiento: «† 9.1.1816 Weilburg/Lahn».",
+    "locatorEn": "NDB: “joined the Confederation of the Rhine in 1806. With Prince Frederick Augustus of Nassau-Usingen († 1816) he founded the Duchy of Nassau, [ruled] jointly until 1816 by Frederick Augustus as duke and F. as prince”; heading: “† 9.1.1816 Weilburg/Lahn”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1788 as FRIEDRICH WILHELM Fürst von Nassau-Weilburg»; el capítulo se titula «FÜRSTEN von NASSAU-WEILBURG 1688-1806».",
+    "locatorEn": "MedLands: “He succeeded his father in 1788 as FRIEDRICH WILHELM Fürst von Nassau-Weilburg”; the chapter is headed “FÜRSTEN von NASSAU-WEILBURG 1688-1806”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Friedrich Wilhelm, Fürst von Nassau-Weilburg",
+     "url": "https://www.deutsche-biographie.de/sfz56977.html#ndbcontent",
+     "locator": "NDB: «trat 1806 dem Rheinbund bei. Mit dem Fürsten Friedrich August von Nassau-Usingen († 1816) begründete er das Herzogtum Nassau, das bis 1816 von Friedrich August als Herzog und von F. als Fürst gemeinschaftlich [regiert wurde]»; encabezamiento: «† 9.1.1816 Weilburg/Lahn».",
+     "locatorEn": "NDB: “joined the Confederation of the Rhine in 1806. With Prince Frederick Augustus of Nassau-Usingen († 1816) he founded the Duchy of Nassau, [ruled] jointly until 1816 by Frederick Augustus as duke and F. as prince”; heading: “† 9.1.1816 Weilburg/Lahn”."
+    },
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+     "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+     "locator": "MedLands: «He succeeded his father in 1788 as FRIEDRICH WILHELM Fürst von Nassau-Weilburg»; el capítulo se titula «FÜRSTEN von NASSAU-WEILBURG 1688-1806».",
+     "locatorEn": "MedLands: “He succeeded his father in 1788 as FRIEDRICH WILHELM Fürst von Nassau-Weilburg”; the chapter is headed “FÜRSTEN von NASSAU-WEILBURG 1688-1806”."
+    }
+   ]
+  }
+ },
+ "person:FRIEDRICHWILHELMWEILBURG:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «FRIEDRICH WILHELM Prinz von Nassau-Weilburg, son of KARL CHRISTIAN Fürst zu Nassau-Weilburg & his [first] wife Carolina Pss van Oranje-Nassau-Diez».",
+    "locatorEn": "MedLands: “FRIEDRICH WILHELM Prinz von Nassau-Weilburg, son of KARL CHRISTIAN Fürst zu Nassau-Weilburg & his [first] wife Carolina Pss van Oranje-Nassau-Diez”."
+   }
+  ]
+ },
+ "person:FRIEDRICHWILHELMWEILBURG:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «son of KARL CHRISTIAN… & his [first] wife Carolina Pss van Oranje-Nassau-Diez».",
+    "locatorEn": "MedLands: “son of KARL CHRISTIAN… & his [first] wife Carolina Pss van Oranje-Nassau-Diez”."
+   }
+  ]
+ },
+ "person:FRIEDRICHWILHELMWEILBURG:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(The Hague 25 Oct 1768-Weilburg 9 Jan 1816, bur Weilburg)».",
+    "locatorEn": "MedLands: “(The Hague 25 Oct 1768-Weilburg 9 Jan 1816, bur Weilburg)”."
+   }
+  ]
+ },
+ "person:FRIEDRICHWILHELMWEILBURG:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(The Hague 25 Oct 1768-Weilburg 9 Jan 1816, bur Weilburg)».",
+    "locatorEn": "MedLands: “(The Hague 25 Oct 1768-Weilburg 9 Jan 1816, bur Weilburg)”."
+   }
+  ]
+ },
+ "person:WILLIAMSILENT:government:Orange:1544:1584:Príncipe": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Wilhelm I. von Oranien-Nassau, genannt de Zwijger",
+    "url": "https://www.deutsche-biographie.de/sfz69142.html#ndbcontent",
+    "locator": "NDB: «1544 erbte W. von seinem Vetter René v. Chalon jene niederl. Besitzungen um das Zentrum in Breda sowie das an der Rhône gelegene kleine Fürstentum Orange»; encabezamiento: «† (ermordet) 10.7.1584 Delft».",
+    "locatorEn": "NDB: “In 1544 W. inherited from his cousin René of Chalon the Netherlandish estates centred on Breda and the small Principality of Orange on the Rhône”; heading: “† (assassinated) 10.7.1584 Delft”."
+   }
+  ]
+ },
+ "person:PHILIPWILLIAMORANGE:government:Orange:1584:1618:Príncipe": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Philipp Wilhelm, Prinz von Oranien",
+    "url": "https://www.deutsche-biographie.de/sfz68842.html#adbcontent",
+    "locator": "ADB: «Nach dessen Tode Prinz von Oranien und rechtmäßiger Besitzer eines großen Theiles der väterlichen Erbschaft blieb er doch gefangen»; «Erst 1595 erhielt er die Freiheit»; «bis er am 28. Febr. 1618 starb».",
+    "locatorEn": "ADB: “After his [father’s] death Prince of Orange and lawful owner of a large part of the paternal inheritance, he nevertheless remained a prisoner”; “Only in 1595 did he gain his freedom”; “until he died on 28 Feb. 1618”."
+   }
+  ]
+ },
+ "person:MAURICEORANGE:government:Orange:1618:1625:Príncipe": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Moritz, Prinz von Oranien",
+    "url": "https://www.deutsche-biographie.de/sfz70746.html#ndbcontent",
+    "locator": "NDB, encabezamiento: «Moritz Graf von Nassau-Katzenelnbogen, Prinz von Oranien (seit 1618) … † 23.4.1625 Den Haag».",
+    "locatorEn": "NDB, heading: “Maurice Count of Nassau-Katzenelnbogen, Prince of Orange (from 1618) … † 23.4.1625 The Hague”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Philipp Wilhelm, Prinz von Oranien",
+    "url": "https://www.deutsche-biographie.de/sfz68842.html#adbcontent",
+    "locator": "ADB de Felipe Guillermo: «Sein Halbbruder Moritz hat seine Güter geerbt».",
+    "locatorEn": "ADB of Philip William: “His half-brother Maurice inherited his estates”."
+   }
+  ]
+ },
+ "person:FREDERICKHENRYORANGE:government:Orange:1625:1647:Príncipe": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Moritz, Prinz von Oranien",
+    "url": "https://www.deutsche-biographie.de/sfz70746.html#ndbcontent",
+    "locator": "NDB de Mauricio, genealogía: «Friedrich Heinrich (1584–1647), Prinz v. Oranien … übernahm M.s Erbteil».",
+    "locatorEn": "NDB of Maurice, genealogy: “Frederick Henry (1584–1647), Prince of Orange … took over M.’s inheritance”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Friedrich Heinrich, Prinz von Oranien",
+    "url": "https://www.deutsche-biographie.de/sfz68345.html#adbcontent",
+    "locator": "ADB: «Friedrich Heinrich, Prinz von Oranien»; sucede a Mauricio, muerto «am 24. April 1625».",
+    "locatorEn": "ADB: “Frederick Henry, Prince of Orange”; succeeds Maurice, who died “on 24 April 1625”."
+   }
+  ]
+ },
+ "person:WILLIAM2ORANGE:government:Orange:1647:1650:Príncipe": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm II., Prinz von Oranien",
+    "url": "https://www.deutsche-biographie.de/sfz56465.html#adbcontent",
+    "locator": "ADB: «Wilhelm II., Prinz von Oranien, der einzige Sohn des Prinzen Friedrich Heinrich»; «als am 14. Mai des Jahres 1647 der Vater starb»; ficha: «Lebensdaten 1626 – 1650».",
+    "locatorEn": "ADB: “William II, Prince of Orange, the only son of Prince Frederick Henry”; “when his father died in 1647”; record: “Life dates 1626 – 1650”."
+   }
+  ]
+ },
+ "person:JOHN1DILL:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «JOHANN von Nassau-Dillenburg (-killed in battle Wetzlar [10 Aug] 1328)… Graf von Nassau-Dillenburg in Beilstein und Herborn 1303».",
+    "locatorEn": "MedLands: “JOHANN von Nassau-Dillenburg (-killed in battle Wetzlar [10 Aug] 1328)… Graf von Nassau-Dillenburg in Beilstein und Herborn 1303”."
+   }
+  ]
+ },
+ "person:JOHN7SIEGEN:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «JOHANN (Dillenburg 7 Jun 1561-Siegen 27 Sep 1623)… He succeeded in 1607 as JOHANN VII \"der Mittelste\" Graf von Nassau in Siegen und Freudenberg».",
+    "locatorEn": "MedLands: “JOHANN (Dillenburg 7 Jun 1561-Siegen 27 Sep 1623)… He succeeded in 1607 as JOHANN VII \"der Mittelste\" Graf von Nassau in Siegen und Freudenberg”."
+   }
+  ]
+ },
+ "person:JOHN7SIEGEN:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «JOHANN (Dillenburg 7 Jun 1561-Siegen 27 Sep 1623)».",
+    "locatorEn": "MedLands: “JOHANN (Dillenburg 7 Jun 1561-Siegen 27 Sep 1623)”."
+   }
+  ]
+ },
+ "person:GEORGDILL:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «GEORG Graf von Nassau-Dillenburg, son of JOHANN VI \"der Ältere\"… (Dillenburg 1 Sep 1562-Dillenburg 9 Aug 1623, bur Dillenburg)».",
+    "locatorEn": "MedLands: “GEORG Graf von Nassau-Dillenburg, son of JOHANN VI \"der Ältere\"… (Dillenburg 1 Sep 1562-Dillenburg 9 Aug 1623, bur Dillenburg)”."
+   }
+  ]
+ },
+ "person:GEORGDILL:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Dillenburg 1 Sep 1562-Dillenburg 9 Aug 1623, bur Dillenburg)».",
+    "locatorEn": "MedLands: “(Dillenburg 1 Sep 1562-Dillenburg 9 Aug 1623, bur Dillenburg)”."
+   }
+  ]
+ }
+}

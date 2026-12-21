@@ -94,6 +94,7 @@ export const PROFILE_LABELS = {
  "Conde / Ban":"Count / Ban",
  'Condesa consorte':'Countess consort',
  'Duque / Conde consorte':'Duke / Count consort',
+ 'Nassau-Weilburg':'Nassau-Weilburg',
  ...LABELS_6311,
  ...LABELS_6100,
  ...LABELS_641,

@@ -23,6 +23,9 @@ export function successionJurisdictions(names, territory, year, personId) {
   if (territory === 'Nassau') {
     if(year<1255) return ['Condado de Nassau'];
     if(['WALRAM2','ADOLFN'].includes(personId)) return ['Nassau · rama walramiana'];
+    // Nassau-Weilburg (lote 990): the Walramian surface is drawn only to 1360; later Weilburg counts have no surface yet.
+    if(['GERLACH1NASSAU','JOHANN1WEILBURG'].includes(personId)) return year<=1360?['Nassau · rama walramiana']:[];
+    if(/WEILBURG$/.test(personId)) return [];
     if(year<1303) return ['Nassau · rama otoniana'];
     if(['ERNSTCASIMIRNASSAU','HENRYCASIMIR1','WILLIAMFREDNASSAU','HENRYCASIMIR2',
       'JOHNWILLIAMFRISO','WILLIAM4ORANGE','WILLIAM5ORANGE'].includes(personId)) return ['Nassau-Dietz'];
