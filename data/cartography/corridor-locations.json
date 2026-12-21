@@ -265814,7 +265814,6 @@
             "Brzeznica",
             "Leczyca",
             "Lodz",
-            "Opoczno",
             "Orlow",
             "Piotrkow_Trybunalski",
             "Przedborz",
@@ -265825,7 +265824,6 @@
             "Uniejow",
             "Wielun",
             "Wieruszow",
-            "Zarnow",
             "Zgierz"
           ],
           "oldIds": [],
@@ -265859,7 +265857,6 @@
             "Brzeznica",
             "Leczyca",
             "Lodz",
-            "Opoczno",
             "Orlow",
             "Piotrkow_Trybunalski",
             "Przedborz",
@@ -265870,7 +265867,6 @@
             "Uniejow",
             "Wielun",
             "Wieruszow",
-            "Zarnow",
             "Zgierz"
           ],
           "oldIds": [],
@@ -265904,7 +265900,6 @@
             "Brzeznica",
             "Leczyca",
             "Lodz",
-            "Opoczno",
             "Orlow",
             "Piotrkow_Trybunalski",
             "Przedborz",
@@ -265915,7 +265910,6 @@
             "Uniejow",
             "Wielun",
             "Wieruszow",
-            "Zarnow",
             "Zgierz"
           ],
           "oldIds": [],
@@ -265949,7 +265943,6 @@
             "Brzeznica",
             "Leczyca",
             "Lodz",
-            "Opoczno",
             "Orlow",
             "Piotrkow_Trybunalski",
             "Przedborz",
@@ -265960,7 +265953,6 @@
             "Uniejow",
             "Wielun",
             "Wieruszow",
-            "Zarnow",
             "Zgierz"
           ],
           "oldIds": [],
@@ -265994,7 +265986,6 @@
             "Brzeznica",
             "Leczyca",
             "Lodz",
-            "Opoczno",
             "Orlow",
             "Piotrkow_Trybunalski",
             "Przedborz",
@@ -266005,7 +265996,6 @@
             "Uniejow",
             "Wielun",
             "Wieruszow",
-            "Zarnow",
             "Zgierz"
           ],
           "oldIds": [],
@@ -266467,6 +266457,7 @@
             "Lublin",
             "Lukow",
             "Opatow",
+            "Opoczno",
             "Pilzno",
             "Radom",
             "Rudnik_Poland",
@@ -266476,6 +266467,7 @@
             "Tarnow",
             "Urzedow",
             "Wislica",
+            "Zarnow",
             "Zwolen"
           ],
           "oldIds": [],
@@ -266489,6 +266481,16 @@
           "title": "ZPE · Rozbicie dzielnicowe, mapa interactivo",
           "url": "https://zpe.gov.pl/a/mapa-interaktywna/D1AjKrKOA",
           "locator": "Distritos piastas y sus superficies: Gran Polonia, Mazovia, Cuyavia, Cracovia y Sandomierz; se preservan las particiones y la reunión regia de 1320."
+        },
+        {
+          "title": "Wikipedia · Żarnów",
+          "url": "https://en.wikipedia.org/wiki/%C5%BBarn%C3%B3w",
+          "locator": "Żarnów, una de las castellanías más antiguas de Polonia (bula de 1136), figura entre las doce castellanías del ducado de Sandomierz; su castellán fue senador del voivodato de Sandomierz."
+        },
+        {
+          "title": "Wikipedia · Opoczno",
+          "url": "https://en.wikipedia.org/wiki/Opoczno",
+          "locator": "Bolesław V el Casto, duque de Sandomierz, concede el fuero urbano a mediados del siglo XIII; hasta la creación del distrito en la década de 1360 depende de la castellanía de Żarnów y, hasta las particiones, del voivodato de Sandomierz."
         }
       ],
       "precision": "regional_reconstruction",
@@ -266517,6 +266519,7 @@
             "Lublin",
             "Lukow",
             "Opatow",
+            "Opoczno",
             "Pilzno",
             "Radom",
             "Rudnik_Poland",
@@ -266526,6 +266529,7 @@
             "Tarnow",
             "Urzedow",
             "Wislica",
+            "Zarnow",
             "Zwolen"
           ],
           "oldIds": [],
@@ -266539,6 +266543,16 @@
           "title": "ZPE · Rozbicie dzielnicowe, mapa interactivo",
           "url": "https://zpe.gov.pl/a/mapa-interaktywna/D1AjKrKOA",
           "locator": "Distritos piastas y sus superficies: Gran Polonia, Mazovia, Cuyavia, Cracovia y Sandomierz; se preservan las particiones y la reunión regia de 1320."
+        },
+        {
+          "title": "Wikipedia · Żarnów",
+          "url": "https://en.wikipedia.org/wiki/%C5%BBarn%C3%B3w",
+          "locator": "Żarnów, una de las castellanías más antiguas de Polonia (bula de 1136), figura entre las doce castellanías del ducado de Sandomierz; su castellán fue senador del voivodato de Sandomierz."
+        },
+        {
+          "title": "Wikipedia · Opoczno",
+          "url": "https://en.wikipedia.org/wiki/Opoczno",
+          "locator": "Bolesław V el Casto, duque de Sandomierz, concede el fuero urbano a mediados del siglo XIII; hasta la creación del distrito en la década de 1360 depende de la castellanía de Żarnów y, hasta las particiones, del voivodato de Sandomierz."
         }
       ],
       "precision": "regional_reconstruction",
@@ -266567,6 +266581,7 @@
             "Lublin",
             "Lukow",
             "Opatow",
+            "Opoczno",
             "Pilzno",
             "Radom",
             "Rudnik_Poland",
@@ -266576,6 +266591,7 @@
             "Tarnow",
             "Urzedow",
             "Wislica",
+            "Zarnow",
             "Zwolen"
           ],
           "oldIds": [],
@@ -266589,6 +266605,16 @@
           "title": "ZPE · Rozbicie dzielnicowe, mapa interactivo",
           "url": "https://zpe.gov.pl/a/mapa-interaktywna/D1AjKrKOA",
           "locator": "Distritos piastas y sus superficies: Gran Polonia, Mazovia, Cuyavia, Cracovia y Sandomierz; se preservan las particiones y la reunión regia de 1320."
+        },
+        {
+          "title": "Wikipedia · Żarnów",
+          "url": "https://en.wikipedia.org/wiki/%C5%BBarn%C3%B3w",
+          "locator": "Żarnów, una de las castellanías más antiguas de Polonia (bula de 1136), figura entre las doce castellanías del ducado de Sandomierz; su castellán fue senador del voivodato de Sandomierz."
+        },
+        {
+          "title": "Wikipedia · Opoczno",
+          "url": "https://en.wikipedia.org/wiki/Opoczno",
+          "locator": "Bolesław V el Casto, duque de Sandomierz, concede el fuero urbano a mediados del siglo XIII; hasta la creación del distrito en la década de 1360 depende de la castellanía de Żarnów y, hasta las particiones, del voivodato de Sandomierz."
         }
       ],
       "precision": "regional_reconstruction",
@@ -266617,6 +266643,7 @@
             "Lublin",
             "Lukow",
             "Opatow",
+            "Opoczno",
             "Pilzno",
             "Radom",
             "Rudnik_Poland",
@@ -266626,6 +266653,7 @@
             "Tarnow",
             "Urzedow",
             "Wislica",
+            "Zarnow",
             "Zwolen"
           ],
           "oldIds": [],
@@ -266667,6 +266695,7 @@
             "Lublin",
             "Lukow",
             "Opatow",
+            "Opoczno",
             "Pilzno",
             "Radom",
             "Rudnik_Poland",
@@ -266676,6 +266705,7 @@
             "Tarnow",
             "Urzedow",
             "Wislica",
+            "Zarnow",
             "Zwolen"
           ],
           "oldIds": [],
@@ -266689,6 +266719,16 @@
           "title": "ZPE · Rozbicie dzielnicowe, mapa interactivo",
           "url": "https://zpe.gov.pl/a/mapa-interaktywna/D1AjKrKOA",
           "locator": "Distritos piastas y sus superficies: Gran Polonia, Mazovia, Cuyavia, Cracovia y Sandomierz; se preservan las particiones y la reunión regia de 1320."
+        },
+        {
+          "title": "Wikipedia · Żarnów",
+          "url": "https://en.wikipedia.org/wiki/%C5%BBarn%C3%B3w",
+          "locator": "Żarnów, una de las castellanías más antiguas de Polonia (bula de 1136), figura entre las doce castellanías del ducado de Sandomierz; su castellán fue senador del voivodato de Sandomierz."
+        },
+        {
+          "title": "Wikipedia · Opoczno",
+          "url": "https://en.wikipedia.org/wiki/Opoczno",
+          "locator": "Bolesław V el Casto, duque de Sandomierz, concede el fuero urbano a mediados del siglo XIII; hasta la creación del distrito en la década de 1360 depende de la castellanía de Żarnów y, hasta las particiones, del voivodato de Sandomierz."
         }
       ],
       "precision": "regional_reconstruction",
@@ -267689,14 +267729,12 @@
             "Biala_Rawska",
             "Ciechanow",
             "Czersk",
-            "Dobrzyn",
             "Gabin",
             "Garwolin",
             "Gostynin",
             "Grojec",
             "Kamieniec",
             "Kolno",
-            "Lipno",
             "Liw",
             "Lomza",
             "Nur",
@@ -267706,7 +267744,6 @@
             "Przasnysz",
             "Rawa",
             "Rozan",
-            "Rypin",
             "Sierpc",
             "Sochaczew",
             "Szrensk",
@@ -267727,6 +267764,176 @@
           "title": "ZPE · Rozbicie dzielnicowe, mapa interactivo",
           "url": "https://zpe.gov.pl/a/mapa-interaktywna/D1AjKrKOA",
           "locator": "Distritos piastas y sus superficies: Gran Polonia, Mazovia, Cuyavia, Cracovia y Sandomierz; se preservan las particiones y la reunión regia de 1320."
+        }
+      ],
+      "precision": "regional_reconstruction",
+      "limitedCore": true
+    },
+    {
+      "name": "Ducado de Mazovia · 1200–1247 · tierra de Dobrzyń",
+      "corridor": "Polonia-Lituania · principados y continuidad de las regiones orientales",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1200,
+        "through": 1247
+      },
+      "versions": [
+        {
+          "from": 1200,
+          "ids": [
+            "Dobrzyn",
+            "Lipno",
+            "Rypin"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Tierra de Dobrzyń dentro de Mazovia hasta la muerte de Bolesław I (1248)."
+        }
+      ],
+      "note": "Tierra de Dobrzyń dentro de Mazovia hasta la muerte de Bolesław I (1248).",
+      "sources": [
+        {
+          "title": "ZPE · Rozbicie dzielnicowe, mapa interactivo",
+          "url": "https://zpe.gov.pl/a/mapa-interaktywna/D1AjKrKOA",
+          "locator": "Distritos piastas y sus superficies: Gran Polonia, Mazovia, Cuyavia, Cracovia y Sandomierz; se preservan las particiones y la reunión regia de 1320."
+        },
+        {
+          "title": "Wikipedia · Casimir I of Kuyavia",
+          "url": "https://en.wikipedia.org/wiki/Casimir_I_of_Kuyavia",
+          "locator": "Cuyavia le llega en 1233 sin Dobrzyń; a comienzos de 1248, muerto Bolesław I de Mazovia, Casimiro aprovecha la confusión y se apodera de Dobrzyń; desde entonces se titula duque de Dobrzyń."
+        }
+      ],
+      "precision": "regional_reconstruction",
+      "limitedCore": true
+    },
+    {
+      "name": "Ducado de Cuyavia · 1248–1319 · tierra de Dobrzyń",
+      "corridor": "Polonia-Lituania · principados y continuidad de las regiones orientales",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1248,
+        "through": 1319
+      },
+      "versions": [
+        {
+          "from": 1248,
+          "ids": [
+            "Dobrzyn",
+            "Lipno",
+            "Rypin"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Tierra de Dobrzyń en manos de Casimiro I de Cuyavia desde 1248 y de su rama (Siemowit de Dobrzyń desde c. 1287) hasta la reunión del reino."
+        }
+      ],
+      "note": "Tierra de Dobrzyń en manos de Casimiro I de Cuyavia desde 1248 y de su rama (Siemowit de Dobrzyń desde c. 1287) hasta la reunión del reino.",
+      "sources": [
+        {
+          "title": "Wikipedia · Casimir I of Kuyavia",
+          "url": "https://en.wikipedia.org/wiki/Casimir_I_of_Kuyavia",
+          "locator": "Cuyavia le llega en 1233 sin Dobrzyń; a comienzos de 1248, muerto Bolesław I de Mazovia, Casimiro aprovecha la confusión y se apodera de Dobrzyń; desde entonces se titula duque de Dobrzyń."
+        },
+        {
+          "title": "Wikipedia · Siemowit of Dobrzyń",
+          "url": "https://en.wikipedia.org/wiki/Siemowit_of_Dobrzy%C5%84",
+          "locator": "Hacia 1287, en el reparto entre los hijos de Casimiro I de Cuyavia, Siemowit recibe el distrito de Dobrzyń."
+        }
+      ],
+      "precision": "regional_reconstruction",
+      "limitedCore": true
+    },
+    {
+      "name": "Polonia · 1320–1328 · tierra de Dobrzyń",
+      "corridor": "Polonia-Lituania · principados y continuidad de las regiones orientales",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1320,
+        "through": 1328
+      },
+      "versions": [
+        {
+          "from": 1320,
+          "ids": [
+            "Dobrzyn",
+            "Lipno",
+            "Rypin"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Tierra de Dobrzyń dentro del reino reunificado, con duques cuyavos hasta la ocupación teutónica."
+        }
+      ],
+      "note": "Tierra de Dobrzyń dentro del reino reunificado, con duques cuyavos hasta la ocupación teutónica.",
+      "sources": [
+        {
+          "title": "Wikipedia · Dobrzyń Land",
+          "url": "https://en.wikipedia.org/wiki/Dobrzy%C5%84_Land",
+          "locator": "Rama cuyava de Dobrzyń hasta la reunión del reino; ocupación de la Orden Teutónica en 1329 y devolución a Polonia por el tratado de Kalisz de 1343."
+        }
+      ],
+      "precision": "regional_reconstruction",
+      "limitedCore": true
+    },
+    {
+      "name": "Prusia de la Orden · 1329–1342 · tierra de Dobrzyń",
+      "corridor": "Polonia-Lituania · principados y continuidad de las regiones orientales",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1329,
+        "through": 1342
+      },
+      "versions": [
+        {
+          "from": 1329,
+          "ids": [
+            "Dobrzyn",
+            "Lipno",
+            "Rypin"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Ocupación de la Orden Teutónica (1329) hasta la devolución pactada en Kalisz en 1343."
+        }
+      ],
+      "note": "Ocupación de la Orden Teutónica (1329) hasta la devolución pactada en Kalisz en 1343.",
+      "sources": [
+        {
+          "title": "Wikipedia · Dobrzyń Land",
+          "url": "https://en.wikipedia.org/wiki/Dobrzy%C5%84_Land",
+          "locator": "Rama cuyava de Dobrzyń hasta la reunión del reino; ocupación de la Orden Teutónica en 1329 y devolución a Polonia por el tratado de Kalisz de 1343."
+        }
+      ],
+      "precision": "regional_reconstruction",
+      "limitedCore": true
+    },
+    {
+      "name": "Polonia · 1343–1399 · tierra de Dobrzyń",
+      "corridor": "Polonia-Lituania · principados y continuidad de las regiones orientales",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1343,
+        "through": 1399
+      },
+      "versions": [
+        {
+          "from": 1343,
+          "ids": [
+            "Dobrzyn",
+            "Lipno",
+            "Rypin"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Tierra de Dobrzyń devuelta a Polonia por el tratado de Kalisz (1343); los feudos posteriores no se dibujan aparte."
+        }
+      ],
+      "note": "Tierra de Dobrzyń devuelta a Polonia por el tratado de Kalisz (1343); los feudos posteriores no se dibujan aparte.",
+      "sources": [
+        {
+          "title": "Wikipedia · Dobrzyń Land",
+          "url": "https://en.wikipedia.org/wiki/Dobrzy%C5%84_Land",
+          "locator": "Rama cuyava de Dobrzyń hasta la reunión del reino; ocupación de la Orden Teutónica en 1329 y devolución a Polonia por el tratado de Kalisz de 1343."
         }
       ],
       "precision": "regional_reconstruction",
@@ -380245,6 +380452,11 @@
       "Lituania · 1283–1399 · continuidad oriental 47",
       "Prusia de la Orden · 1283–1399 · continuidad oriental 48",
       "Ducado de Mazovia · 1200–1399 · continuidad oriental 49",
+      "Ducado de Mazovia · 1200–1247 · tierra de Dobrzyń",
+      "Ducado de Cuyavia · 1248–1319 · tierra de Dobrzyń",
+      "Polonia · 1320–1328 · tierra de Dobrzyń",
+      "Prusia de la Orden · 1329–1342 · tierra de Dobrzyń",
+      "Polonia · 1343–1399 · tierra de Dobrzyń",
       "Ducado de Cracovia · 1200–1319 · continuidad oriental 50",
       "Polonia · 1320–1399 · continuidad oriental 51",
       "Ducado de Gran Polonia · 1200–1295 · continuidad oriental 52",

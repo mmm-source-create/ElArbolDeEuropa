@@ -269,6 +269,16 @@ export const REINO_COLOR = {
   Bohemia: '#6b56a5',
   Hungría: '#db772f',
   Polonia: '#da63cc',
+  // 10.x: the Piast duchies of the fragmentation (lots 986–988) had no swatch and drew two
+  // of the twelve fallback tones, so Greater Poland and Kraków, or Masovia and Kuyavia, looked
+  // like one state. Each duchy gets its own tone; a duke holding several takes the senior one.
+  'Ducado de Cracovia': '#C9A04A',
+  'Ducado de Sandomierz': '#6F9A7A',
+  'Ducado de Gran Polonia': '#7E8F4E',
+  'Ducados de Sieradz y Łęczyca': '#5F8FA0',
+  'Ducado de Cuyavia': '#A27A9E',
+  Mazovia: '#B98A5E',
+  Pomerelia: '#8A6A4F',
   Prusia: '#303C59',
   Austria: '#8E293C',
   'Austria Anterior': FORELANDS_TYROL_COLOR,
@@ -650,7 +660,9 @@ export const MAP_GROUP_REVIEW = Object.freeze({
 // never claims, regencies, delegated or disputed rule; fiefs keep their tint.
 const UNION_CROWN_CLASSES=new Set(['imperio','reinado','zarato','sultanato','gran_ducado','electorado']);
 const UNION_CLASS_RANK={imperio:0,reinado:1,zarato:1,sultanato:1,gran_ducado:2,electorado:3};
-const UNION_SENIOR_CROWNS=['Gran Bretaña','Inglaterra','Francia','Castilla','Polonia','Hungría','Bohemia','Dinamarca','Suecia','Nápoles','Aragón'];
+// Bavaria leads the Wittelsbach union of 1777: Charles Theodore moved his court to Munich and
+// the electorate was known as Pfalz-Bayern; the Palatinate takes the Bavarian blue, not the reverse.
+const UNION_SENIOR_CROWNS=['Gran Bretaña','Inglaterra','Francia','Castilla','Polonia','Hungría','Bohemia','Dinamarca','Suecia','Nápoles','Aragón','Baviera'];
 const UNION_COLOR_OVERRIDES=[{members:['Polonia','Lituania'],color:POLAND_LITHUANIA_COLOR}];
 const UNION_RULE={
   id:UNION_PERSONAL_RULE,nombre:'Unión bajo un mismo soberano',desde:1200,hasta:1800,
@@ -835,8 +847,18 @@ const PERSONAL_TERRITORY_COLORS = Object.freeze({
 });
 // The Castilian presidios enter the shared Spanish palette in 1516, with the crowns.
 export const datedTerritoryColor=(territory,year)=>territory==='Presidios españoles del Magreb'&&year<1516?REINO_COLOR.Castilla:REINO_COLOR[territory];
+// A Piast duke ruling several duchies at once (Boleslaus V in Kraków and Sandomierz,
+// Casimir I in Kuyavia and Łęczyca-Sieradz) paints them all with his senior duchy.
+const PIAST_DUCHY_SENIORITY=['Ducado de Cracovia','Ducado de Gran Polonia','Ducado de Sandomierz',
+  'Mazovia','Ducado de Cuyavia','Ducados de Sieradz y Łęczyca','Pomerelia'];
+const piastSeniorDuchy=(persona,territorio,año)=>{
+  if(!PIAST_DUCHY_SENIORITY.includes(territorio))return territorio;
+  const held=new Set(reinadosActivos(persona,año,{soloEfectivos:true}).map(m=>m.territorio));
+  return PIAST_DUCHY_SENIORITY.find(t=>held.has(t))||territorio;
+};
 export function colorTerritorioEnMapa(persona, territorio, año) {
-  const base=PERSONAL_TERRITORY_COLORS[territorio] || datedTerritoryColor(territorio,año) || fallbackTerritoryColor(territorio);
+  const paleta=persona?piastSeniorDuchy(persona,territorio,año):territorio;
+  const base=PERSONAL_TERRITORY_COLORS[territorio] || datedTerritoryColor(paleta,año) || fallbackTerritoryColor(territorio);
   const grupos=agrupacionesPoliticasEnMapa(persona,año);
   // A dated cartographic supplement without its own mandate (Charolais,
   // Cuijk) follows the group it belongs to; a recorded title never does.

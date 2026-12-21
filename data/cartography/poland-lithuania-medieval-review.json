@@ -486,6 +486,31 @@
       "title": "ZPE · Droga do unii realnej",
       "url": "https://zpe.gov.pl/a/droga-do-unii-realnej/DB6cUAxPR",
       "locator": "Unión de Lublin, 1569: unión real, instituciones comunes y transferencia de Podlaquia, Volinia y Ucrania a la Corona."
+    },
+    "zarnow": {
+      "title": "Wikipedia · Żarnów",
+      "url": "https://en.wikipedia.org/wiki/%C5%BBarn%C3%B3w",
+      "locator": "Żarnów, una de las castellanías más antiguas de Polonia (bula de 1136), figura entre las doce castellanías del ducado de Sandomierz; su castellán fue senador del voivodato de Sandomierz."
+    },
+    "opoczno": {
+      "title": "Wikipedia · Opoczno",
+      "url": "https://en.wikipedia.org/wiki/Opoczno",
+      "locator": "Bolesław V el Casto, duque de Sandomierz, concede el fuero urbano a mediados del siglo XIII; hasta la creación del distrito en la década de 1360 depende de la castellanía de Żarnów y, hasta las particiones, del voivodato de Sandomierz."
+    },
+    "dobrzyn1248": {
+      "title": "Wikipedia · Casimir I of Kuyavia",
+      "url": "https://en.wikipedia.org/wiki/Casimir_I_of_Kuyavia",
+      "locator": "Cuyavia le llega en 1233 sin Dobrzyń; a comienzos de 1248, muerto Bolesław I de Mazovia, Casimiro aprovecha la confusión y se apodera de Dobrzyń; desde entonces se titula duque de Dobrzyń."
+    },
+    "dobrzyn1287": {
+      "title": "Wikipedia · Siemowit of Dobrzyń",
+      "url": "https://en.wikipedia.org/wiki/Siemowit_of_Dobrzy%C5%84",
+      "locator": "Hacia 1287, en el reparto entre los hijos de Casimiro I de Cuyavia, Siemowit recibe el distrito de Dobrzyń."
+    },
+    "dobrzynLand": {
+      "title": "Wikipedia · Dobrzyń Land",
+      "url": "https://en.wikipedia.org/wiki/Dobrzy%C5%84_Land",
+      "locator": "Rama cuyava de Dobrzyń hasta la reunión del reino; ocupación de la Orden Teutónica en 1329 y devolución a Polonia por el tratado de Kalisz de 1343."
     }
   },
   "assignments": [
@@ -748,7 +773,6 @@
         "Brzeznica",
         "Leczyca",
         "Lodz",
-        "Opoczno",
         "Orlow",
         "Piotrkow_Trybunalski",
         "Przedborz",
@@ -759,7 +783,6 @@
         "Uniejow",
         "Wielun",
         "Wieruszow",
-        "Zarnow",
         "Zgierz"
       ],
       "governmentTerritories": [
@@ -781,7 +804,6 @@
         "Brzeznica",
         "Leczyca",
         "Lodz",
-        "Opoczno",
         "Orlow",
         "Piotrkow_Trybunalski",
         "Przedborz",
@@ -792,7 +814,6 @@
         "Uniejow",
         "Wielun",
         "Wieruszow",
-        "Zarnow",
         "Zgierz"
       ],
       "governmentTerritories": [
@@ -814,7 +835,6 @@
         "Brzeznica",
         "Leczyca",
         "Lodz",
-        "Opoczno",
         "Orlow",
         "Piotrkow_Trybunalski",
         "Przedborz",
@@ -825,7 +845,6 @@
         "Uniejow",
         "Wielun",
         "Wieruszow",
-        "Zarnow",
         "Zgierz"
       ],
       "governmentTerritories": [
@@ -847,7 +866,6 @@
         "Brzeznica",
         "Leczyca",
         "Lodz",
-        "Opoczno",
         "Orlow",
         "Piotrkow_Trybunalski",
         "Przedborz",
@@ -858,7 +876,6 @@
         "Uniejow",
         "Wielun",
         "Wieruszow",
-        "Zarnow",
         "Zgierz"
       ],
       "governmentTerritories": [
@@ -880,7 +897,6 @@
         "Brzeznica",
         "Leczyca",
         "Lodz",
-        "Opoczno",
         "Orlow",
         "Piotrkow_Trybunalski",
         "Przedborz",
@@ -891,7 +907,6 @@
         "Uniejow",
         "Wielun",
         "Wieruszow",
-        "Zarnow",
         "Zgierz"
       ],
       "governmentTerritories": [
@@ -1209,6 +1224,7 @@
         "Lublin",
         "Lukow",
         "Opatow",
+        "Opoczno",
         "Pilzno",
         "Radom",
         "Rudnik_Poland",
@@ -1218,13 +1234,16 @@
         "Tarnow",
         "Urzedow",
         "Wislica",
+        "Zarnow",
         "Zwolen"
       ],
       "governmentTerritories": [
         "Ducado de Sandomierz"
       ],
       "sourceKeys": [
-        "piast"
+        "piast",
+        "zarnow",
+        "opoczno"
       ],
       "precision": "regional_reconstruction",
       "limitedCore": true,
@@ -1247,6 +1266,7 @@
         "Lublin",
         "Lukow",
         "Opatow",
+        "Opoczno",
         "Pilzno",
         "Radom",
         "Rudnik_Poland",
@@ -1256,13 +1276,16 @@
         "Tarnow",
         "Urzedow",
         "Wislica",
+        "Zarnow",
         "Zwolen"
       ],
       "governmentTerritories": [
         "Ducado de Sandomierz"
       ],
       "sourceKeys": [
-        "piast"
+        "piast",
+        "zarnow",
+        "opoczno"
       ],
       "precision": "regional_reconstruction",
       "limitedCore": true,
@@ -1285,6 +1308,7 @@
         "Lublin",
         "Lukow",
         "Opatow",
+        "Opoczno",
         "Pilzno",
         "Radom",
         "Rudnik_Poland",
@@ -1294,13 +1318,16 @@
         "Tarnow",
         "Urzedow",
         "Wislica",
+        "Zarnow",
         "Zwolen"
       ],
       "governmentTerritories": [
         "Ducado de Sandomierz"
       ],
       "sourceKeys": [
-        "piast"
+        "piast",
+        "zarnow",
+        "opoczno"
       ],
       "precision": "regional_reconstruction",
       "limitedCore": true,
@@ -1323,6 +1350,7 @@
         "Lublin",
         "Lukow",
         "Opatow",
+        "Opoczno",
         "Pilzno",
         "Radom",
         "Rudnik_Poland",
@@ -1332,6 +1360,7 @@
         "Tarnow",
         "Urzedow",
         "Wislica",
+        "Zarnow",
         "Zwolen"
       ],
       "governmentTerritories": [
@@ -1361,6 +1390,7 @@
         "Lublin",
         "Lukow",
         "Opatow",
+        "Opoczno",
         "Pilzno",
         "Radom",
         "Rudnik_Poland",
@@ -1370,13 +1400,16 @@
         "Tarnow",
         "Urzedow",
         "Wislica",
+        "Zarnow",
         "Zwolen"
       ],
       "governmentTerritories": [
         "Ducado de Sandomierz"
       ],
       "sourceKeys": [
-        "piast"
+        "piast",
+        "zarnow",
+        "opoczno"
       ],
       "precision": "regional_reconstruction",
       "limitedCore": true,
@@ -2097,14 +2130,12 @@
         "Biala_Rawska",
         "Ciechanow",
         "Czersk",
-        "Dobrzyn",
         "Gabin",
         "Garwolin",
         "Gostynin",
         "Grojec",
         "Kamieniec",
         "Kolno",
-        "Lipno",
         "Liw",
         "Lomza",
         "Nur",
@@ -2114,7 +2145,6 @@
         "Przasnysz",
         "Rawa",
         "Rozan",
-        "Rypin",
         "Sierpc",
         "Sochaczew",
         "Szrensk",
@@ -2133,6 +2163,108 @@
       "precision": "regional_reconstruction",
       "limitedCore": true,
       "note": "Mazovia conserva sus ducados y su dinastía piasta hasta las incorporaciones fechadas de los siglos XV–XVI; no desaparece por no existir aún un mandato real. La unidad de dibujo es una comarca de referencia, no una frontera municipal exacta."
+    },
+    {
+      "sourceKeys": [
+        "piast",
+        "dobrzyn1248"
+      ],
+      "precision": "regional_reconstruction",
+      "limitedCore": true,
+      "name": "Ducado de Mazovia · 1200–1247 · tierra de Dobrzyń",
+      "identity": "Ducado de Mazovia",
+      "from": 1200,
+      "through": 1247,
+      "ids": [
+        "Dobrzyn",
+        "Lipno",
+        "Rypin"
+      ],
+      "governmentTerritories": [
+        "Mazovia"
+      ],
+      "note": "Tierra de Dobrzyń dentro de Mazovia hasta la muerte de Bolesław I (1248)."
+    },
+    {
+      "sourceKeys": [
+        "dobrzyn1248",
+        "dobrzyn1287"
+      ],
+      "precision": "regional_reconstruction",
+      "limitedCore": true,
+      "name": "Ducado de Cuyavia · 1248–1319 · tierra de Dobrzyń",
+      "identity": "Ducado de Cuyavia",
+      "from": 1248,
+      "through": 1319,
+      "ids": [
+        "Dobrzyn",
+        "Lipno",
+        "Rypin"
+      ],
+      "governmentTerritories": [
+        "Ducado de Cuyavia"
+      ],
+      "note": "Tierra de Dobrzyń en manos de Casimiro I de Cuyavia desde 1248 y de su rama (Siemowit de Dobrzyń desde c. 1287) hasta la reunión del reino."
+    },
+    {
+      "sourceKeys": [
+        "dobrzynLand"
+      ],
+      "precision": "regional_reconstruction",
+      "limitedCore": true,
+      "name": "Polonia · 1320–1328 · tierra de Dobrzyń",
+      "identity": "Polonia",
+      "from": 1320,
+      "through": 1328,
+      "ids": [
+        "Dobrzyn",
+        "Lipno",
+        "Rypin"
+      ],
+      "governmentTerritories": [
+        "Polonia"
+      ],
+      "note": "Tierra de Dobrzyń dentro del reino reunificado, con duques cuyavos hasta la ocupación teutónica."
+    },
+    {
+      "sourceKeys": [
+        "dobrzynLand"
+      ],
+      "precision": "regional_reconstruction",
+      "limitedCore": true,
+      "name": "Prusia de la Orden · 1329–1342 · tierra de Dobrzyń",
+      "identity": "Prusia de la Orden",
+      "from": 1329,
+      "through": 1342,
+      "ids": [
+        "Dobrzyn",
+        "Lipno",
+        "Rypin"
+      ],
+      "governmentTerritories": [
+        "Prusia de la Orden"
+      ],
+      "note": "Ocupación de la Orden Teutónica (1329) hasta la devolución pactada en Kalisz en 1343."
+    },
+    {
+      "sourceKeys": [
+        "dobrzynLand"
+      ],
+      "precision": "regional_reconstruction",
+      "limitedCore": true,
+      "name": "Polonia · 1343–1399 · tierra de Dobrzyń",
+      "identity": "Polonia",
+      "from": 1343,
+      "through": 1399,
+      "ids": [
+        "Dobrzyn",
+        "Lipno",
+        "Rypin"
+      ],
+      "governmentTerritories": [
+        "Polonia"
+      ],
+      "note": "Tierra de Dobrzyń devuelta a Polonia por el tratado de Kalisz (1343); los feudos posteriores no se dibujan aparte."
     },
     {
       "name": "Ducado de Cracovia · 1200–1319 · continuidad oriental 50",
@@ -2535,7 +2667,7 @@
         "Tczew"
       ],
       "governmentTerritories": [
-        "Ducado de Pomerelia"
+        "Pomerelia"
       ],
       "sourceKeys": [
         "piast"
@@ -2581,7 +2713,7 @@
         "Tczew"
       ],
       "governmentTerritories": [
-        "Ducado de Pomerelia"
+        "Pomerelia"
       ],
       "sourceKeys": [
         "piast"
