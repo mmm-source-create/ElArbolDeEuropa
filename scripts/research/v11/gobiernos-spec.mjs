@@ -10,7 +10,7 @@ const NDB = JSON.parse(fs.readFileSync(new URL('./fuentes-gob.json', import.meta
 
 const MEDLANDS = {HUNGARY: 'Hungary', BOHEMIA: 'Bohemia', POLAND: 'Poland', SICILY: 'Sicily (Naples)', PROVENCE: 'Provence', CAPET: 'France, Capetian kings', CYPRUS: 'Cyprus',
   'ENGLAND,%20Kings%201066-1603': 'England, kings 1066-1603', AQUITAINE: 'Aquitaine', 'ANJOU,%20MAINE': 'Anjou, Maine', NORMANDY: 'Normandy', SAVOY: 'Savoy', LORRAINE: 'Lorraine',
-  BURGUNDY: 'Burgundy', NAVARRE: 'Navarre', CASTILE: 'Castile'};
+  BURGUNDY: 'Burgundy', NAVARRE: 'Navarre', CASTILE: 'Castile', BOURBON: 'Bourbon'};
 
 const TRECCANI = {
   'ranuccio-ii-farnese-duca-di-parma-e-piacenza': 'Ranuccio II Farnese', 'ferrante-gonzaga': 'Ferrante Gonzaga', 'lorenzo-de-medici': 'Lorenzo de’ Medici',

@@ -32,4 +32,10 @@ export const REVISIONES = {
   [k('JOHNSIGBRAND', 'mother')]: {s: [{f: 'ndb:JOHNSIGBRAND', q: ['M Katharina († 1602), T d. Mgf. Johann v. B.-Küstrin']}]},
   [k('ERICOPOMERANIA', 'father')]: {s: [{f: 'ndb:ERICOPOMERANIA', q: ['Genealogie V Hzg. Wartislaw VII. v. Pommern-Stolp']}]},
   ...both('CRISTIAN1NORD', 'ndb:CRISTIAN1NORD', ['Genealogie V Gf. Dietrich der Glückliche v. Oldenburg u. Delmenhorst († 1440); M Heilwig v. Schleswig-Holstein († 1436)']),
+  // Navarra (RAH)
+  [k('ENRIQ2NAV', 'mother')]: {s: [{f: 'rah:ENRIQ2NAV', q: ['Fue el hijo y heredero de los últimos reyes de Navarra, Catalina de Foix y Juan de Albret']}]},
+  [k('JUANA3NAV', 'mother')]: {s: [{f: 'rah:JUANA3NAV', q: ['Juana de Albret fue hija y heredera de Enrique II, rey de Navarra (1517-1555), y de Margarita de Valois.']}]},
+  // Duques de Borbón (MedLands BOURBON)
+  ...Object.fromEntries([['LUIS2BORBON', '4 Aug 1337-Château de Montluçon 19 Aug 1410'], ['JUAN1BORBON', 'JEAN de Bourbon (Mar 1381-in prison London 5 Jan 1434'],
+    ['CARLOS1BORBON', 'CHARLES de Bourbon (1401-Château de Moulins 4 Dec 1456']].flatMap(([id, q]) => ['birth', 'death'].map(campo => [k(id, campo), {s: [{f: 'fmg:BOURBON', q: [q]}]}]))),
 };

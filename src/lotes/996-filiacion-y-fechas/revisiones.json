@@ -336,5 +336,109 @@
     "locatorEn": "Deutsche Biographie: “Genealogie V Gf. Dietrich der Glückliche v. Oldenburg u. Delmenhorst († 1440); M Heilwig v. Schleswig-Holstein († 1436)”"
    }
   ]
+ },
+ "person:ENRIQ2NAV:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica · Enrique II de Albret",
+    "url": "https://historia-hispanica.rah.es/biografias/15074-enrique-ii-de-albret",
+    "locator": "RAH: «Fue el hijo y heredero de los últimos reyes de Navarra, Catalina de Foix y Juan de Albret»",
+    "locatorEn": "RAH: “Fue el hijo y heredero de los últimos reyes de Navarra, Catalina de Foix y Juan de Albret”"
+   }
+  ]
+ },
+ "person:JUANA3NAV:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica · Juana III de Albret",
+    "url": "https://historia-hispanica.rah.es/biografias/24948-juana-iii-de-albret",
+    "locator": "RAH: «Juana de Albret fue hija y heredera de Enrique II, rey de Navarra (1517-1555), y de Margarita de Valois.»",
+    "locatorEn": "RAH: “Juana de Albret fue hija y heredera de Enrique II, rey de Navarra (1517-1555), y de Margarita de Valois.”"
+   }
+  ]
+ },
+ "person:LUIS2BORBON:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+    "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+    "locator": "MedLands: «4 Aug 1337-Château de Montluçon 19 Aug 1410»",
+    "locatorEn": "MedLands: “4 Aug 1337-Château de Montluçon 19 Aug 1410”"
+   }
+  ]
+ },
+ "person:LUIS2BORBON:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+    "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+    "locator": "MedLands: «4 Aug 1337-Château de Montluçon 19 Aug 1410»",
+    "locatorEn": "MedLands: “4 Aug 1337-Château de Montluçon 19 Aug 1410”"
+   }
+  ]
+ },
+ "person:JUAN1BORBON:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+    "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+    "locator": "MedLands: «JEAN de Bourbon (Mar 1381-in prison London 5 Jan 1434»",
+    "locatorEn": "MedLands: “JEAN de Bourbon (Mar 1381-in prison London 5 Jan 1434”"
+   }
+  ]
+ },
+ "person:JUAN1BORBON:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+    "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+    "locator": "MedLands: «JEAN de Bourbon (Mar 1381-in prison London 5 Jan 1434»",
+    "locatorEn": "MedLands: “JEAN de Bourbon (Mar 1381-in prison London 5 Jan 1434”"
+   }
+  ]
+ },
+ "person:CARLOS1BORBON:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+    "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+    "locator": "MedLands: «CHARLES de Bourbon (1401-Château de Moulins 4 Dec 1456»",
+    "locatorEn": "MedLands: “CHARLES de Bourbon (1401-Château de Moulins 4 Dec 1456”"
+   }
+  ]
+ },
+ "person:CARLOS1BORBON:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+    "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+    "locator": "MedLands: «CHARLES de Bourbon (1401-Château de Moulins 4 Dec 1456»",
+    "locatorEn": "MedLands: “CHARLES de Bourbon (1401-Château de Moulins 4 Dec 1456”"
+   }
+  ]
  }
 }
