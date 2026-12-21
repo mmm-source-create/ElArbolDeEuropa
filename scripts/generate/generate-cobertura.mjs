@@ -17,6 +17,10 @@ import {gobiernosDe} from '../../src/domain/genealogy/personAccessors.js';
 import {slugPublico} from '../../src/domain/people/personPresentation.js';
 import {personClaims} from '../../src/evidence/claims.js';
 import {isThinTerritory} from '../../src/features/public/thinPages.js';
+import {biografiaExtensaPersona} from '../../src/content/biografias-extensas.js';
+import {escudoDe} from '../../src/content/dinastias/escudos.js';
+import {LABELS, personImportance, personChecks, dynastyChecks, territoryChecks, eventChecks, storyChecks,
+  grade, workQueue, summarize} from '../../src/domain/coverage/completeness.js';
 
 const root = path.resolve(import.meta.dirname, '../..');
 const OUT = path.join(root, 'public/interno');
@@ -87,9 +91,79 @@ async function territoriosVacios() {
   return {vacios, leidos};
 }
 
+// V11 · Completitud por ficha: lo que le corresponde a cada una y lo que le
+// falta, a partir de los datos públicos ya generados (src/domain/coverage/completeness.js).
+async function readDir(dir, filter = () => true) {
+  const out = [];
+  for (const file of (await fs.readdir(path.join(root, dir))).filter(f => f.endsWith('.json') && f !== 'index.json' && filter(f))) {
+    try { out.push(JSON.parse(await fs.readFile(path.join(root, dir, file), 'utf8'))); } catch { /* unreadable file: not counted */ }
+  }
+  return out;
+}
+
+export async function medirCompletitud() {
+  const english = await readDir('public/english-meta', f => /^(person|dynasty|territory|story|event)-/.test(f));
+  const enByEsPath = new Map(english.filter(e => e.esPath).map(e => [e.esPath, e]));
+  const enPersonById = new Map(english.filter(e => e.type === 'person').map(e => [e.id, e]));
+  const people = await readDir('public/personas-meta');
+  const personas = people.filter(p => p.id).map(p => {
+    const longBio = Boolean(biografiaExtensaPersona(p.id) || enPersonById.get(p.id)?.biografiaExtensa?.length);
+    const importancia = personImportance(p, {children: p.hijos?.length || 0, longBio});
+    const checks = personChecks(p, {english: enPersonById.get(p.id), longBio, importance: importancia});
+    return {tipo: 'persona', id: p.id, nombre: p.nombre, ruta: `/es/persona/${p.slug}`, casa: p.dinastia || '', importancia, ...grade(checks)};
+  });
+  const governing = new Set(people.filter(p => p.gobiernos?.length).map(p => p.id));
+  const dinastiasMeta = await readDir('public/dinastias-meta');
+  const dinastias = dinastiasMeta.filter(d => d.slug).map(d => {
+    const rulers = [...new Set((d.gobiernos || []).map(g => g.persona?.id).filter(id => governing.has(id)))];
+    const portraitShare = rulers.length ? rulers.filter(id => IMAGENES_PERSONAS[id]).length / rulers.length : 0;
+    const checks = dynastyChecks(d, {english: enByEsPath.get(`/es/dinastia/${d.slug}`), arms: escudoDe(d.nombre), portraitShare});
+    return {tipo: 'dinastia', id: d.slug, nombre: d.nombre, ruta: `/es/dinastia/${d.slug}`,
+      importancia: (d.total || 0) + 2 * rulers.length, ...grade(checks)};
+  });
+  const territoriosMeta = await readDir('public/territorios-meta');
+  const territorios = territoriosMeta.filter(t => t.slug && t.naturaleza === 'entidad').map(t => {
+    const checks = territoryChecks(t, {english: enByEsPath.get(`/es/territorio/${t.slug}`)});
+    return {tipo: 'territorio', id: t.slug, nombre: t.nombre, ruta: `/es/territorio/${t.slug}`,
+      importancia: (t.gobiernos?.length || 0) + (t.personas?.length || 0) + 3 * (t.eventos?.length || 0), ...grade(checks)};
+  });
+  const eventosMeta = await readDir('public/catalogos', f => f.startsWith('evento-'));
+  const englishEvents = new Map((await readDir('public/catalogos', f => f.startsWith('event-'))).map(e => [e.alterna, e]));
+  const eventos = eventosMeta.filter(e => e.path).map(e => {
+    const checks = eventChecks(e, {english: englishEvents.get(e.path)});
+    return {tipo: 'evento', id: e.id, nombre: e.nombre, ruta: e.path, importancia: e.personas?.length || 0, ...grade(checks)};
+  });
+  const historiasMeta = await readDir('public/historias-meta');
+  const historias = [...new Map(historiasMeta.filter(h => h.id).map(h => [h.id, h])).values()].map(h => {
+    const checks = storyChecks(h, {english: enByEsPath.get(`/es/historia/${h.slug}`)});
+    return {tipo: 'historia', id: h.id, nombre: h.titulo, ruta: `/es/historia/${h.slug}`, importancia: h.pasos?.length || 0, ...grade(checks)};
+  });
+  const grupos = {persona: personas, dinastia: dinastias, territorio: territorios, evento: eventos, historia: historias};
+  return {
+    resumen: Object.fromEntries(Object.entries(grupos).map(([tipo, rows]) => [tipo, summarize(rows, LABELS[tipo])])),
+    criterios: LABELS,
+    cola: Object.fromEntries(Object.entries(grupos).map(([tipo, rows]) => [tipo, workQueue(rows).map(r => ({id: r.id, nombre: r.nombre, ruta: r.ruta,
+      importancia: r.importancia, nivel: r.nivel, faltan: r.faltan, pct: r.pct, ...(r.casa ? {casa: r.casa} : {})}))])),
+  };
+}
+
 const esc = value => String(value ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
 const tabla = (cabeceras, filas) => `<table><thead><tr>${cabeceras.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${
   filas.map(f => `<tr>${f.map((v, i) => `<td${i ? ' class="n"' : ''}>${esc(v)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+
+const NIVELES = [['completa', 'Completas'], ['casi', 'Casi completas (faltan 1–2)'], ['media', 'A medias'], ['esbozo', 'Esbozos']];
+const TIPOS = [['persona', 'Personas'], ['dinastia', 'Casas'], ['territorio', 'Territorios'], ['evento', 'Acontecimientos'], ['historia', 'Historias']];
+
+export function seccionCompletitud(c) {
+  const resumen = tabla(['Tipo', 'Fichas', ...NIVELES.map(([, l]) => l)], TIPOS.map(([tipo, label]) => [label, c.resumen[tipo].total,
+    ...NIVELES.map(([nivel]) => c.resumen[tipo].niveles[nivel])]));
+  const faltas = TIPOS.map(([tipo, label]) => `<h3>${esc(label)}: qué falta más</h3>${tabla(['Criterio', 'Fichas a las que les falta'],
+    Object.entries(c.resumen[tipo].faltas).sort((a, b) => b[1] - a[1]).map(([k, n]) => [c.criterios[tipo][k] || k, n]))}`).join('');
+  const colas = TIPOS.map(([tipo, label]) => `<h3>${esc(label)}: siguientes en la cola</h3>${tabla(['Ficha', 'Importancia', 'Nivel', '%', 'Falta'],
+    c.cola[tipo].slice(0, 60).map(r => [r.nombre, r.importancia, r.nivel, r.pct, r.faltan.map(k => c.criterios[tipo][k] || k).join(' · ')]))}`).join('');
+  return `<h2>Completitud de las fichas</h2><p>Cada ficha se mide con lo que le corresponde según su tipo y su caso (el cónyuge solo cuenta si tuvo hijos; la fuente de gobierno, si gobernó; la biografía extensa, en las figuras capitales). La cola ordena primero las casi completas y, dentro de cada escalón, las más importantes.</p>
+${resumen}${faltas}${colas}`;
+}
 
 export function paginaCobertura(r) {
   const g = r.global;
@@ -109,6 +183,7 @@ th,td{border-bottom:1px solid #ddd3c2;padding:.3rem .5rem;text-align:left}td.n{t
 <div class="kpi"><b>${g.pctPrecisa} %</b>con fecha al día y pasaje</div>
 <div class="kpi"><b>${r.territorios.vacios}</b>territorios vacíos (de ${r.territorios.total})</div>
 <div class="kpi"><b>${r.territoriosPocoPoblados.length}</b>territorios pintados con 0–2 gobernantes</div></div>
+${r.completitud ? seccionCompletitud(r.completitud) : ''}
 <h2>Territorios pintados con 0–2 gobernantes</h2><p>Años·celda: celdas del mapa común multiplicadas por los años en que el mapa las pinta con ese territorio (1200–1815). Arriba, los candidatos a lote. Solo territorios simples; las uniones toman sus gobernantes de sus partes.</p>
 ${tabla(['Territorio', 'Región', 'Años·celda', 'Desde', 'Hasta', 'Gobernantes'], r.territoriosPocoPoblados.slice(0, 100).map(t => [t.nombre, t.region, t.anosCelda, t.desde, t.hasta, t.gobernantes]))}
 <h2>Por siglo de nacimiento</h2>
@@ -131,10 +206,14 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     territoriosPocoPoblados: territoriosPocoPoblados(timeline, PERSONAS, TERRITORIOS),
     porSiglo: agrupar(filas, f => f.siglo).sort((a, b) => (a.clave ?? 99) - (b.clave ?? 99)),
     porCasa: agrupar(filas, f => f.dinastia).sort((a, b) => b.personas - a.personas || a.clave.localeCompare(b.clave, 'es')),
+    completitud: await medirCompletitud(),
   };
   await fs.mkdir(OUT, {recursive: true});
   await fs.writeFile(path.join(OUT, 'cobertura.json'), JSON.stringify(informe));
+  await fs.writeFile(path.join(OUT, 'completitud.json'), JSON.stringify(informe.completitud));
   await fs.mkdir(path.join(OUT, 'cobertura'), {recursive: true});
   await fs.writeFile(path.join(OUT, 'cobertura/index.html'), paginaCobertura(informe));
   console.log(`Cobertura: ${global.personas} personas · padres ${global.pctPadres} % · retrato ${global.pctRetrato} % · fecha con fuente ${global.pctFecha} % · al día ${global.pctPrecisa} % · ${vacios} territorios vacíos · ${informe.territoriosPocoPoblados.length} pintados con 0–2 gobernantes`);
+  const cp = informe.completitud.resumen;
+  console.log(`Completitud: ${Object.entries(cp).map(([tipo, x]) => `${tipo} ${x.niveles.completa}/${x.total} completas, ${x.niveles.casi} casi`).join(' · ')}`);
 }
