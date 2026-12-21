@@ -414,5 +414,9 @@ html[data-eade-theme="dark"] .public-site .public-reigns-window > div { backgrou
 .source-list-controls span { margin-right:auto; }
 .source-list-controls button { border:1px solid currentColor; border-radius:50%; color:inherit; background:transparent; cursor:pointer; width:2.25rem; height:2.25rem; }
 .public-info-links.source-list { display:grid; grid-template-columns:minmax(0,1fr); align-content:start; height:18rem; overflow-y:auto; scroll-snap-type:y proximity; padding:.25rem; }
-.public-info-links.source-list a { scroll-snap-align:start; overflow-wrap:anywhere; border-radius:.5rem; font-size:.85rem; min-height:2rem; }
+.public-info-links.source-list a { scroll-snap-align:start; overflow-wrap:anywhere; border-radius:.5rem; font-size:var(--fs-sm,12px); min-height:2rem; }
+.public-info-links.source-list { gap:6px; -webkit-mask-image:linear-gradient(#000 calc(100% - 2.5rem),transparent); mask-image:linear-gradient(#000 calc(100% - 2.5rem),transparent); padding-bottom:2rem; }
+.source-list-controls { margin:0 0 10px; color:var(--eade-muted); font:600 var(--fs-sm,12px) var(--eade-sans); }
+.source-list-controls button { color:var(--eade-wine); border-color:var(--eade-border-strong); }
+.source-list-controls button:hover { border-color:currentColor; }
 @media (prefers-reduced-motion:no-preference) { .source-list { scroll-behavior:smooth; } }

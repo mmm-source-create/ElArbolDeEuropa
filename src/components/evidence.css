@@ -49,3 +49,7 @@ html[data-eade-theme="dark"] .public-site :is(.public-reigns>strong,.public-rela
 .evidence-task-list li span,.evidence-task-list li small{color:var(--eade-muted);font-size:var(--fs-xs, 11px)}
 .evidence-task-list li a{flex:none;color:var(--eade-wine);font-weight:650}
 @media(max-width:600px){.evidence-task-filters{grid-template-columns:1fr}.evidence-task-list li{align-items:start}}
+/* V10 · Dentro de «Fuentes y evidencia» de una ficha: sin segunda tarjeta, separada por una línea. */
+.evidence-panel.evidence-panel-embedded{margin:18px 0 0;padding:16px 0 0;border:0;border-top:1px solid var(--eade-border);border-radius:0;background:transparent}
+.evidence-panel-embedded>h3{margin:0 0 4px;font:600 var(--fs-lg,15px)/1.3 var(--eade-serif)}
+.public-sources-card .public-review-note{margin:14px 0 0}
