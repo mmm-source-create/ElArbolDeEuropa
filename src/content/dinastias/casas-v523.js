@@ -88,12 +88,12 @@ export const CASAS_V523 = {
     fuentes:[MEDLANDS,BRITANNICA],
   },
   'Piast': {
-    resumen:'La primera dinastía polaca, de Miecislao I a Casimiro III el Grande, cuyas ramas siguieron gobernando ducados en Silesia y Mazovia durante siglos.',
+    resumen:'La primera dinastía polaca, de Miecislao I de Polonia a Casimiro III el Grande, cuyas ramas siguieron gobernando ducados en Silesia y Mazovia durante siglos.',
     origen:'Miecislao I aceptó el cristianismo en 966 y Boleslao I fue coronado rey en 1025. Desde 1138 el reino se dividió entre los hijos de Boleslao III en ducados regionales, y la dignidad real quedó en suspenso durante casi dos siglos.',
     trayectoria:'Premislao II se coronó rey en 1295, pero fue asesinado al año siguiente. Ladislao I el Breve reunificó buena parte del reino y se coronó en Cracovia en 1320. Su hijo Casimiro III el Grande codificó leyes, fundó la universidad de Cracovia (1364) y amplió el reino hacia Rutenia.',
     legado:'Casimiro murió sin hijo varón en 1370 y la corona pasó a su sobrino Luis de Anjou, y después a los Jagellón. Las ramas silesias de los Piast, como los duques de Świdnica o de Brzeg, continuaron hasta 1675, la mayoría bajo soberanía bohemia.',
     territorios:['Polonia','Silesia','Mazovia'],
-    protagonistas:['PREM2','LADI1','CASI3','ENRIQ2SWI','BOLESL'],
+    protagonistas:['MIESZKO1POL','BOLESLAO1POL','CASIMIRO1POL','BOLESLAO3POL','PREM2','LADI1','CASI3','ENRIQ2SWI','BOLESL'],
     fuentes:[MEDLANDS,BRITANNICA],
   },
 };

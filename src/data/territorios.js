@@ -87,7 +87,7 @@ const TERRITORIOS_BASE = Object.freeze({
     "componentes": []
   },
   "Polonia": {
-    "etapas": [{"desde":1102,"hasta":1138,"clase":"principado"}],
+    "etapas": [{"desde":963,"hasta":1024,"clase":"principado"},{"desde":1032,"hasta":1076,"clase":"principado"},{"desde":1080,"hasta":1138,"clase":"principado"}],
     "clase": "reino",
     "naturaleza": "entidad",
     "componentes": []
