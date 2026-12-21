@@ -15,6 +15,8 @@ Arreglos pedidos por Manuel el 21 de diciembre de 2026:
 
 Fuentes: Deutsche Biographie (ADB y NDB), MedLands (fmg.ac), Treccani (Dizionario Biografico degli Italiani) y Real Academia de la Historia (Historia Hispánica), con el pasaje citado en cada dato nuevo.
 
+El presupuesto de peso del arranque del Atlas (scripts/audits/peso-atlas.mjs) sube de 2,70 a 2,75 MB en gzip. Con este lote el arranque pesa 2,71 MB: las biografías largas y las revisiones de los lotes viajan en el mismo trozo que las fichas (biografias-extensas.js y reviewRecords.js), que el Atlas ya carga al arrancar, y separarlas en un módulo aparte no las saca de ahí. Sacar los textos largos del arranque es trabajo para otra rama; mientras tanto, cada lote de biografías suma unos kilobytes.
+
 ## English
 
 Fixes requested by Manuel on 21 December 2026:
@@ -26,3 +28,5 @@ Fixes requested by Manuel on 21 December 2026:
 - **Gonzalo Fernández de Córdoba, the Great Captain**: long biography, exact dates and portrait (Cristofano dell’Altissimo, Giovio Series, Uffizi).
 
 Sources: Deutsche Biographie (ADB and NDB), MedLands (fmg.ac), Treccani (Dizionario Biografico degli Italiani) and the Royal Academy of History (Historia Hispánica), with the passage quoted for every new claim.
+
+The weight budget for the Atlas start-up (scripts/audits/peso-atlas.mjs) rises from 2.70 to 2.75 MB gzipped. With this batch the start-up weighs 2.71 MB: the long biographies and reviews of the batches travel in the same chunk as the person records (biografias-extensas.js and reviewRecords.js), which the Atlas already loads at start-up, and moving them to a separate module does not take them out of it. Taking the long texts out of the start-up is work for another branch; until then, each batch of biographies adds a few kilobytes.
