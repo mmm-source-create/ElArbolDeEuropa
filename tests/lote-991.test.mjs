@@ -31,7 +31,7 @@ test('the Piast page names Mieszko I of Poland and leads with the founders', () 
 
 test('the Matejko portraits are registered with variants', () => {
   const matejko = Object.entries(IMAGENES_PERSONAS).filter(([, img]) => img.archivo?.endsWith('_matejko.webp'));
-  assert(matejko.length >= 15);
+  assert.equal(matejko.length, 22);
   for (const [id, img] of matejko) { assert.equal(img.autor, 'Jan Matejko', id); assert(IMAGE_VARIANTS[img.archivo], id); assert.match(img.fuenteUrl, /commons\.wikimedia\.org/); }
   for (const id of ['MIESZKO1POL', 'CASI3', 'LADI1']) assert.equal(IMAGENES_PERSONAS[id].autor, 'Jan Matejko', id);
 });
