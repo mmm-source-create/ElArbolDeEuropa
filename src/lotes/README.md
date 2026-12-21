@@ -12,7 +12,7 @@ El nombre de la carpeta fija el orden en que se aplican los lotes (alfabético, 
 | `personas.json` | Fichas nuevas, una por línea, con el formato de `PERSONAS` | `PERSONAS` (`src/data/personas.js`) |
 | `cambios.json` | `{"ID": {"campo": valor}}` sobre fichas existentes (enlaces de padres, cónyuges, gobiernos) | `PERSONAS` |
 | `fichas.json` | Textos bilingües por ID: `name`, `role`, `aliases`, `resumen`, `summary`, `refs`, `parts` | Fichas en español e inglés (`v607People.js`) y bibliografía (`sources.js`) |
-| `revisiones.json` | Revisiones de afirmaciones por clave (`person:ID:government:…`) | `CLAIM_REVIEWS` (`src/evidence/reviewRecords.js`) |
+| `revisiones.json` | Revisiones de afirmaciones por clave (`person:ID:government:…`); con `"amplia": true` se suman a la revisión anterior (nota, fuentes y fuentes de fechas) en vez de sustituirla | `CLAIM_REVIEWS` (`src/evidence/reviewRecords.js`, vía `src/lotes/revisiones.js`, fuera del arranque del Atlas) |
 | `notas-fechas.json` | Notas de fechas, español → inglés | Edición inglesa (`profileVocabulary.js`) |
 
 Un campo de `cambios.json` sustituye al de la ficha (un array se escribe entero). Una ficha nueva con un ID que ya existe, o un cambio sobre un ID que no existe, detiene la carga.

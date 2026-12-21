@@ -1,7 +1,7 @@
 import {RELEASE_830_REVIEWS} from './release830Reviews.js';
 import {RELEASE_852_REVIEWS} from './release852Reviews.js';
 import {RELEASE_860_REVIEWS} from './release860Reviews.js';
-import {LOTE_REVISIONES} from '../lotes/index.js';
+import {LOTE_REVISIONES} from '../lotes/revisiones.js';
 import {RELEASE_651_REVIEWS} from './release651Reviews.js';
 import {RELEASE_652_REVIEWS} from './release652Reviews.js';
 import {RELEASE_653_REVIEWS} from './release653Reviews.js';
@@ -282,7 +282,21 @@ const identityReview = (certainty, source, note, extra = {}) => ({
 // 8.3.0: Sigismund's Hungarian co-rule ends in 1395; each later phase has its own review.
 const SUPERSEDED_GOVERNMENTS_830 = new Set(['Hungría','Croacia','Eslavonia'].map(territory=>`person:SEGIS1:government:${territory}:1387:1437:Rey`));
 const currentPersonReviews = records => Object.fromEntries(Object.entries(records).filter(([id]) => !id.startsWith('person:SANCHAARAG:') && !SUPERSEDED_GOVERNMENTS_830.has(id)));
-export const CLAIM_REVIEWS = Object.freeze(currentPersonReviews(withGovernments873(withGovernments870(withGovernmentDates704(withGovernments703(withGovernments702(withGovernments701(withGovernments690(withGovernments680(withGovernmentDates670(withGovernmentDates660(withNapoleonicDates652(withSuccessionDates619({
+// 8.8.0 and later: the data batches of src/lotes/ (the bishops of Utrecht first) go last.
+// A batch review marked `amplia` adds its passage to the earlier review of the same claim:
+// it keeps that review's note, sources and date sources, and its own sources come first.
+function withLoteReviews(base) {
+  const merged = {...base};
+  for (const [id, review] of Object.entries(LOTE_REVISIONES)) {
+    if (!review.amplia) { merged[id] = review; continue; }
+    const {amplia, ...rest} = review;
+    const previous = base[id] || {};
+    merged[id] = {...previous, ...rest, sources: [...rest.sources, ...(previous.sources || [])]};
+  }
+  return merged;
+}
+
+export const CLAIM_REVIEWS = Object.freeze(currentPersonReviews(withGovernments873(withGovernments870(withGovernmentDates704(withGovernments703(withGovernments702(withGovernments701(withGovernments690(withGovernments680(withGovernmentDates670(withGovernmentDates660(withNapoleonicDates652(withSuccessionDates619(withLoteReviews({
   ...V605_REVIEWS,
   ...POLISH_NEW_REVIEWS,
   ...OCTOBER_50_REVIEWS,
@@ -522,7 +536,5 @@ export const CLAIM_REVIEWS = Object.freeze(currentPersonReviews(withGovernments8
   ...RELEASE_852_REVIEWS,
   // 8.6.1: the house of Cilli.
   ...RELEASE_860_REVIEWS,
-  // 8.8.0 and later: the data batches of src/lotes/ (the bishops of Utrecht first).
-  ...LOTE_REVISIONES,
-}))))))))))))));
+})))))))))))))));
 

@@ -17,11 +17,14 @@
 
 // Vite (navegador y SSR) define import.meta.env y resuelve import.meta.glob al
 // compilar; Node sin Vite (tests, generadores, auditorías) lee la carpeta.
+// Las revisiones (revisiones.json) no entran aquí con Vite: las carga
+// src/lotes/revisiones.js, que solo importa src/evidence/reviewRecords.js, para
+// que no pesen en el arranque del Atlas (V11.2).
 const FILES = import.meta.env
-  ? import.meta.glob('./*/*.json', {eager: true, import: 'default'})
+  ? import.meta.glob(['./*/*.json', '!./*/revisiones.json'], {eager: true, import: 'default'})
   : readWithNode();
 
-function readWithNode() {
+export function readWithNode() {
   const fs = globalThis.process.getBuiltinModule('node:fs');
   const root = new URL('./', import.meta.url);
   const files = {};
@@ -69,7 +72,6 @@ export function aplicarLotes(people, lotes = LOTES) {
 }
 
 export const LOTE_FICHAS = Object.freeze(Object.assign({}, ...LOTES.map(lote => lote.fichas)));
-export const LOTE_REVISIONES = Object.freeze(Object.assign({}, ...LOTES.map(lote => lote.revisiones)));
 export const LOTE_NOTAS_FECHAS = Object.freeze(Object.assign({}, ...LOTES.map(lote => lote.notasFechas)));
 
 // Bibliography entries from the references of each batch's bilingual cards.
