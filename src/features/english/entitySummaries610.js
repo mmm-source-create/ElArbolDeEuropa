@@ -21,7 +21,7 @@ export const ENTITY_SUMMARIES_610 = {
   'dynasty:hethumid': {summary: 'The Hethumids ruled Cilician Armenia and connected the crusader Mediterranean with the powers of inner Asia.'},
   'dynasty:holstein-gottorp': {summary: 'A branch of the House of Oldenburg, created by the partition of Schleswig and Holstein, that came to rule Sweden and Russia.'},
   'dynasty:jimenez': {summary: 'The Navarrese line of the Jiménez links the Pyrenean kingdom with the comital House of Champagne through Blanche of Navarre.'},
-  'dynasty:piast': {summary: 'The first Polish dynasty, from Mieszko I to Casimir III the Great, whose branches went on ruling duchies in Silesia and Masovia for centuries.'},
+  'dynasty:piast': {summary: 'The first Polish dynasty, from Mieszko I of Poland to Casimir III the Great, whose branches went on ruling duchies in Silesia and Masovia for centuries.'},
   'dynasty:piccolomini': {summary: 'Sienese merchants, bankers and landowners who divided into several branches and gave the Church two popes, Pius II and Pius III.'},
   'dynasty:saluzzo': {summary: 'An Aleramid lineage that defended its marquisate between the pressure of Savoy and the protection of France.'},
   'dynasty:stuart': {summary: 'Hereditary stewards of Scotland who became its kings in 1371, the Stuarts inherited England and Ireland in 1603 and reigned, save for the interregnum of the Commonwealth, until the death of Anne in 1714.'},

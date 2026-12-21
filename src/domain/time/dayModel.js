@@ -26,10 +26,12 @@ export function civilDate(day) {
 export function civilRange(value) {
   const [year, month] = String(value).split('-').map(Number);
   if (!Number.isInteger(year)) return null;
-  if (month === undefined) return {first: civilDay(`${year}-01-01`), last: civilDay(`${year + 1}-01-01`) - 1};
+  // Years before 1000 (the first Piasts) are written with four digits, as civilDay expects.
+  const y = n => String(n).padStart(4, '0');
+  if (month === undefined) return {first: civilDay(`${y(year)}-01-01`), last: civilDay(`${y(year + 1)}-01-01`) - 1};
   // October 1582 starts in the Julian calendar and ends in the Gregorian one.
-  const next = month === 12 ? `${year + 1}-01-01` : `${year}-${pad(month + 1)}-01`;
-  return {first: civilDay(`${year}-${pad(month)}-01`), last: civilDay(next) - 1};
+  const next = month === 12 ? `${y(year + 1)}-01-01` : `${y(year)}-${pad(month + 1)}-01`;
+  return {first: civilDay(`${y(year)}-${pad(month)}-01`), last: civilDay(next) - 1};
 }
 
 const calendarOf = (government, field) => government[field === 'desdeFecha' ? 'calendarioDesde' : 'calendarioHasta'] || government.calendarioFechas;

@@ -38,7 +38,7 @@ export const ENGLISH_DYNASTIES=([SAMBORIDE_HISTORY_EN,...HOUSES_860_EN,...HOUSES
   'Kotromanić':'The house of the Bosnian banate and kingdom, linked to Serbia, Croatia and the Hungarian monarchy.',
   'Jagellón':'Grand dukes of Lithuania who also ruled Poland after the union of 1386 and later held the crowns of Bohemia and Hungary.',
   'Luxemburgo':'A comital house from the Moselle whose rulers held the imperial, Bohemian and Hungarian crowns. Its male line ended with Sigismund in 1437.',
-  Piast:'Poland’s first ruling dynasty, from Mieszko I to Casimir III the Great. Its branches continued to govern duchies in Silesia and Masovia for centuries.',
+  Piast:'Poland’s first ruling dynasty, from Mieszko I of Poland to Casimir III the Great. Its branches continued to govern duchies in Silesia and Masovia for centuries.',
  },
  armsAuthor:'Carlodangio; elements by Sodacan',
  connections:{

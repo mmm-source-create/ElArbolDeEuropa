@@ -1,0 +1,23 @@
+{
+  "FRAN2GONZAGA": {
+    "cache": ".cache/portraits-994/FRAN2GONZAGA.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Mantegna%2C_madonna_della_vittoria%2C_dettaglio_03%2C_francesco_Gonzaga.jpg/1280px-Mantegna%2C_madonna_della_vittoria%2C_dettaglio_03%2C_francesco_Gonzaga.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Mantegna,_madonna_della_vittoria,_dettaglio_03,_francesco_Gonzaga.jpg",
+    "reviewedAt": "2026-12-21",
+    "note": "Detalle de la Virgen de la Victoria de Andrea Mantegna (1496, Louvre): Francisco II Gonzaga arrodillado con armadura."
+  },
+  "ISABELLAESTE": {
+    "cache": ".cache/portraits-994/ISABELLAESTE.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Tiziano_Vecellio%2C_gen._Tizian%2C_Kunsthistorisches_Museum_Wien_-_Isabella_d%27Este%2C_Markgr%C3%A4fin_von_Mantua_%281474-1539%29_-_GG_83_-_Kunsthistorisches_Museum.jpg/960px-Tiziano_Vecellio%2C_gen._Tizian%2C_Kunsthistorisches_Museum_Wien_-_Isabella_d%27Este%2C_Markgr%C3%A4fin_von_Mantua_%281474-1539%29_-_GG_83_-_Kunsthistorisches_Museum.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Tiziano_Vecellio,_gen._Tizian,_Kunsthistorisches_Museum_Wien_-_Isabella_d%27Este,_Markgr%C3%A4fin_von_Mantua_(1474-1539)_-_GG_83_-_Kunsthistorisches_Museum.jpg",
+    "reviewedAt": "2026-12-21",
+    "note": "Tiziano, hacia 1534–1536, Kunsthistorisches Museum, GG 83: retrato idealizado de juventud basado en uno perdido de Francesco Francia."
+  },
+  "GRANCAPITAN": {
+    "cache": ".cache/portraits-994/GRANCAPITAN.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Consalvo_Fernandez_di_Cordova%2C_il_Gran_Capitano%2C_di_Cristofano_dell%27Altissimo%2C_1569-99_-FG.jpg/1280px-Consalvo_Fernandez_di_Cordova%2C_il_Gran_Capitano%2C_di_Cristofano_dell%27Altissimo%2C_1569-99_-FG.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Consalvo_Fernandez_di_Cordova,_il_Gran_Capitano,_di_Cristofano_dell%27Altissimo,_1569-99_-FG.jpg",
+    "reviewedAt": "2026-12-21",
+    "note": "Cristofano dell'Altissimo, serie Gioviana de los Uffizi (inv. 56), copia de la galería de retratos de Paolo Giovio; recortado el marco."
+  }
+}
