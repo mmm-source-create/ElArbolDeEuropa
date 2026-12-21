@@ -101200,7 +101200,7 @@
     }
   },
   "JOHN7SIEGEN": {
-    "name": "John VII of Adolf of Nassau",
+    "name": "John VII of Nassau-Siegen",
     "role": "Count",
     "nickname": "",
     "aliases": [],
@@ -101210,7 +101210,7 @@
       "sourceFile": "juan-vii-de-nassau-siegen.json",
       "id": "JOHN7SIEGEN",
       "slug": "juan-vii-de-nassau-siegen",
-      "nombre": "John VII of Adolf of Nassau",
+      "nombre": "John VII of Nassau-Siegen",
       "sobrenombre": "",
       "aliases": [],
       "resumen": "Count of Nassau, 1607–1623 (Branch rule). Count of the Nassau dynasty.",
