@@ -1,3 +1,4 @@
+import {uniqueSources, canonicalSourceIndex, uniqueIndexes} from '../../content/uniqueSources.js';
 // 8.1.0 · The page of an event (/es/evento/<slug>, /en/event/<slug>) and the index of all events
 // (/es/eventos, /en/events). Static HTML, like the day pages: the date with its calendar and source, a link to
 // the map of its year and to the page of its day, the explanation with links to the people it names, its
@@ -52,6 +53,9 @@ function Marriage({data, locale, tr}) {
 
 export default function EventPage({data, locale = 'es'}) {
   const en = locale === 'en', tr = (es, english) => en ? english : es;
+  // Sections cite sources by position: repeated addresses point at their first entry, with every passage kept.
+  const canonical = canonicalSourceIndex(data.fuentes);
+  const passages = (refs, n) => [...new Set(refs.filter(k => canonical[k] === n).map(k => data.fuentes[k]?.localizador).filter(Boolean))].join(' · ');
   usePublicMeta(catalogMeta(data.slug, data));
   const [summaryParts, ...sectionParts] = linkedParts([data.resumen, ...data.secciones.map(part => part.texto)], data.enlaces);
   const [, month, day] = (data.fecha?.valor || '').split('-').map(Number);
@@ -87,9 +91,9 @@ export default function EventPage({data, locale = 'es'}) {
           {part.year && <div className="event-page-actions event-section-maps">
             {[part.year-1,part.year,part.year+1].map(y=><a key={y} className="event-page-map" href={`/${locale}?atlas=1&escena=europa&anio=${y}`}>{tr('Mapa','Map')} · {y}</a>)}
           </div>}
-          {!!part.fuentes?.length && <p className="public-long-bio-refs">{tr('Fuentes:', 'Sources:')} {part.fuentes.map((n, i) => data.fuentes[n] && <React.Fragment key={n}>{i > 0 && ' · '}<a href={data.fuentes[n].url} target="_blank" rel="noreferrer">{data.fuentes[n].titulo}</a></React.Fragment>)}</p>}
+          {!!part.fuentes?.length && <p className="public-long-bio-refs">{tr('Fuentes:', 'Sources:')} {uniqueIndexes(part.fuentes, canonical).map((n, i) => data.fuentes[n] && <React.Fragment key={n}>{i > 0 && ' · '}<a href={data.fuentes[n].url} target="_blank" rel="noreferrer">{data.fuentes[n].titulo}</a></React.Fragment>)}</p>}
           <details className="event-passages"><summary>{tr('Pasajes y enlace permanente','Source passages and permalink')}</summary>
-            {part.fuentes.map(n=><p key={n}><a href={data.fuentes[n].url}>{data.fuentes[n].titulo}</a> · {data.fuentes[n].localizador}</p>)}
+            {uniqueIndexes(part.fuentes, canonical).map(n=>data.fuentes[n] && <p key={n}><a href={data.fuentes[n].url}>{data.fuentes[n].titulo}</a> · {passages(part.fuentes, n)}</p>)}
             <ClaimLink anchor={`evidence-section-${index+1}`} en={en} pending/>
           </details>
         </section>)}
@@ -109,8 +113,7 @@ export default function EventPage({data, locale = 'es'}) {
       </aside>
     </div>
     <section className="public-content-card event-page-sources"><h2>{tr('Fuentes', 'Sources')}</h2><ul>
-      {data.fechaFuente && <li><a href={data.fechaFuente.url} target="_blank" rel="noreferrer">{data.fechaFuente.titulo}</a>{data.fechaFuente.localizador && <small> · {data.fechaFuente.localizador}</small>}</li>}
-      {data.fuentes.map(f => <li key={f.url}><a href={f.url} target="_blank" rel="noreferrer">{f.titulo}</a>{f.localizador && <small> · {f.localizador}</small>}</li>)}
+      {uniqueSources([data.fechaFuente, ...data.fuentes]).map(f => <li key={f.url}><a href={f.url} target="_blank" rel="noreferrer">{f.titulo}</a>{f.localizador && <small> · {f.localizador}</small>}</li>)}
     </ul></section>
     <nav className="event-page-steps" aria-label={tr('Otros acontecimientos', 'Other events')}>
       {data.anterior ? <a href={data.anterior.path} rel="prev">← {data.anterior.nombre} ({data.anterior.anio})</a> : <span/>}

@@ -1,3 +1,4 @@
+import {uniqueSources} from '../../content/uniqueSources.js';
 import Institutions from '../../components/Institutions.jsx';
 import EntityEvidence from '../../components/ClaimLink.jsx';
 import {isNamedDynasty} from '../../data/dynastyNames.js';
@@ -54,7 +55,7 @@ export function TerritoryPage({slug,initialData=null}) {
  {!!t.relacionados.length&&<section><h2>Entidades relacionadas</h2><div className="territory-links">{t.relacionados.map(n=><a key={n.slug} href={`/es/territorio/${n.slug}`}>{n.nombre}</a>)}</div></section>}
  <section><h2>Personas relacionadas</h2><div className="territory-people">{t.personas.slice(0,36).map(p=><article key={p.id}><h3><a href={`/es/persona/${p.slug}`}>{p.nombre}</a></h3><p>{p.resumen}</p></article>)}</div>{t.personas.length>36&&<p><a href={atlas}>Explorar las {t.personas.length} personas en el Atlas</a></p>}</section>
  <EntityEvidence data={t}/>
- {!!t.fuentes?.length&&<section><h2>Referencias</h2><ul>{t.fuentes.map(f=><li key={f.url}><a href={f.url} target="_blank" rel="noreferrer">{f.titulo}</a></li>)}</ul></section>}
+ {!!t.fuentes?.length&&<section><h2>Referencias</h2><ul>{uniqueSources(t.fuentes).map(f=><li key={f.url}><a href={f.url} target="_blank" rel="noreferrer">{f.titulo}</a></li>)}</ul></section>}
  </>}
  </main><SiteFooter/></div>;
 }

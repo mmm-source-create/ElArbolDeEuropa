@@ -2,6 +2,7 @@
 // and the numbered list of sources. A house shows the same look as a person's profile.
 import React, {useState, useEffect, useRef} from 'react';
 import {ExternalLink, ChevronUp, ChevronDown} from 'lucide-react';
+import {uniqueSources} from '../../content/uniqueSources.js';
 
 // Sources as a tidy two-column list: the publisher or archive in small capitals,
 // the work below it, and an arrow that marks the external link.
@@ -10,13 +11,16 @@ export function sourceParts(title='') {
   return parts.length>1?{publisher:parts[0],work:parts.slice(1).join(' · ')}:{publisher:'',work:parts[0]};
 }
 
-export function SourcesCard({fuentes,id,eyebrow,title,note,linkHref,linkLabel}) {
-  if(!fuentes?.length)return null;
+// V10 · Each address appears once, whatever the number of claims or sections that cite it.
+export function SourcesCard({fuentes:given,id,eyebrow,title,note,linkHref,linkLabel,children}) {
+  const fuentes=uniqueSources(given);
+  if(!fuentes.length&&!children)return null;
   return <section id={id} className="public-content-card public-sources-card">
     <span>{eyebrow}</span>
     <h2>{title} <small>{fuentes.length}</small></h2>
     <ol className="public-sources-list">{fuentes.map((f,i)=>{const {publisher,work}=sourceParts(f.titulo);return <li key={f.url||i}><a className="public-source-link" href={f.url} target="_blank" rel="noreferrer">{publisher&&<small>{publisher}</small>}<span>{work}</span><ExternalLink size={13} aria-hidden="true"/></a></li>;})}</ol>
     <p className="public-muted">{note} <a href={linkHref}>{linkLabel}</a>.</p>
+    {children}
   </section>;
 }
 

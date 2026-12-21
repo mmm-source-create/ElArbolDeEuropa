@@ -1,3 +1,4 @@
+import {uniqueSources} from '../../content/uniqueSources.js';
 // 6.0.21 · English counterpart of the Spanish succession section (features/atlas/Sucesion.jsx): who held
 // each office and in what order, with the hand-translated explained successions and crises.
 import React, {useMemo, useState} from 'react';
@@ -7,7 +8,7 @@ import '../atlas/succession.css';
 
 const Person = ({persona}) => <a href={persona.path}>{persona.nombre}{persona.path.startsWith('/es/') ? ' · ES' : ''}</a>;
 function References({fuentes}) {
-  return <p className="succession-references">References: {fuentes.map((s, i) => <React.Fragment key={s.url}>{i > 0 ? ' · ' : ''}<a href={s.url} target="_blank" rel="noreferrer">{s.titulo}</a></React.Fragment>)}</p>;
+  return <p className="succession-references">References: {uniqueSources(fuentes).map((s, i) => <React.Fragment key={s.url}>{i > 0 ? ' · ' : ''}<a href={s.url} target="_blank" rel="noreferrer">{s.titulo}</a></React.Fragment>)}</p>;
 }
 function Lineage({personas, label = 'Recorded family line', path = false}) {
   return <div className="succession-lineage" data-relation={path ? 'path' : 'descendencia'}><p>{label}</p><ol>{personas.map(p => <li key={p.id}><Person persona={p}/></li>)}</ol></div>;
