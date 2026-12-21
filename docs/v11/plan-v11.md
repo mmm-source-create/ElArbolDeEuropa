@@ -51,4 +51,26 @@ Entre las 387 personas importantes (importancia ≥ 15) que no están completas,
 6. **11.6 · README** al día con la V9–V11.
 7. **Valoración del repositorio privado** (recomendación a Manuel, sin cambiar la visibilidad).
 
+## Estado al cerrar la V11 (21 dic 2026)
+
+| Paso | PR | Resultado |
+| --- | --- | --- |
+| 11.0 · Medición | #294 | Panel de completitud en `/interno/completitud.json` |
+| 11.1 · Autoridad y retratos | #298 | 1.023 personas con registros de autoridad nuevos; README nuevo; [valoración del repositorio privado](repositorio-privado.md) (seguir público) |
+| 11.2 · Gobiernos con fuente | #299 | 393 gobiernos de 109 personas importantes con su pasaje |
+| 11.3 · Filiación y fechas | #300, #301 | 34 revisiones con fuente de padres y fechas de fichas importantes |
+| 11.4 · Acontecimientos e historias | #302 | 60 de 60 acontecimientos y 69 de 69 historias completos |
+| 11.5 · Kazajistán | #303 | Kanato kazajo, casa Töre y 27 janes y sultanes (lote 997) |
+| 11.6 · README | esta PR | Cifras y estado al día |
+
+| Tipo | Fichas | Completas | Casi | A medias | Esbozo |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Personas | 3.565 | 282 | 960 | 1.551 | 772 |
+| Casas | 594 | 64 | 129 | 1 | 400 |
+| Territorios | 947 | 90 | 239 | 12 | 606 |
+| Acontecimientos | 60 | 60 | 0 | 0 | 0 |
+| Historias | 69 | 69 | 0 | 0 | 0 |
+
+Pendiente para la siguiente iteración: retratos (2.552 personas sin él), filiación con fuente (2.145) y fecha con fuente (1.551); en Kazajistán, las fechas del reinado de Nuraly, Uali, Buydash y los últimos janes del zhuz Menor, y los retratos históricos de Abulkhair (John Castle, 1736) y Zhangir de la Horda de Bukéi.
+
 Después de cada lote se vuelve a medir y se sigue por la cola: personas de importancia media casi completas, casas casi completas (retratos de gobernantes), territorios casi completos (enlaces y fuentes).
