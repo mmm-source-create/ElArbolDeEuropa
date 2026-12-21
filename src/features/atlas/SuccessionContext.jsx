@@ -1,3 +1,4 @@
+import {uniqueSources} from '../../content/uniqueSources.js';
 import React from 'react';
 import {TIPOS_FECHA} from '../../domain/government/successionHistory.js';
 import './succession.css';
@@ -6,7 +7,7 @@ export function PersonLink({persona}) {
   return <a href={`/es/persona/${encodeURIComponent(persona.slug)}`}>{persona.nombre}</a>;
 }
 function References({fuentes}) {
-  return <p className="succession-references">Referencias: {fuentes.map((s,i)=><React.Fragment key={s.url}>{i>0?' · ':''}<a href={s.url} target="_blank" rel="noreferrer">{s.titulo}</a></React.Fragment>)}</p>;
+  return <p className="succession-references">Referencias: {uniqueSources(fuentes).map((s,i)=><React.Fragment key={s.url}>{i>0?' · ':''}<a href={s.url} target="_blank" rel="noreferrer">{s.titulo}</a></React.Fragment>)}</p>;
 }
 function Lineage({personas,label='Línea familiar registrada',recorrido=false}) {
   return <div className="succession-lineage" data-relation={recorrido?'path':'descendencia'}><p>{label}</p><ol>{personas.map(p=><li key={p.id}><PersonLink persona={p}/></li>)}</ol></div>;

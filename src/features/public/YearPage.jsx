@@ -1,3 +1,4 @@
+import {uniqueSources, canonicalSourceIndex, uniqueIndexes} from '../../content/uniqueSources.js';
 // 8.5.0 · «Europa por años»: the page of one year (/es/europa/<año>, /en/europe/<year>) and the index of all of
 // them (/es/europa, /en/europe). Static HTML: the map of that year (the same image as the home time line, in the
 // light and the dark theme), what was happening with its sources, who ruled, a few figures computed from the data
@@ -70,7 +71,7 @@ export default function YearPage({data, locale = 'es'}) {
         {data.secciones.map((part, index) => <section key={part.titulo}>
           <h2>{part.titulo}</h2>
           <p><Linked parts={sectionParts[index]}/></p>
-          {!!part.fuentes?.length && <p className="public-long-bio-refs">{tr('Fuentes:', 'Sources:')} {part.fuentes.map((n, i) => data.fuentes[n] && <React.Fragment key={n}>{i > 0 && ' · '}<a href={data.fuentes[n].url} target="_blank" rel="noreferrer">{data.fuentes[n].titulo}</a></React.Fragment>)}</p>}
+          {!!part.fuentes?.length && <p className="public-long-bio-refs">{tr('Fuentes:', 'Sources:')} {uniqueIndexes(part.fuentes, canonicalSourceIndex(data.fuentes)).map((n, i) => data.fuentes[n] && <React.Fragment key={n}>{i > 0 && ' · '}<a href={data.fuentes[n].url} target="_blank" rel="noreferrer">{data.fuentes[n].titulo}</a></React.Fragment>)}</p>}
         </section>)}
       </article>
       <aside className="event-page-side">
@@ -88,7 +89,7 @@ export default function YearPage({data, locale = 'es'}) {
       </li>)}</ul>
     </section>}
     <section className="public-content-card event-page-sources"><h2>{tr('Fuentes', 'Sources')}</h2><ul>
-      {data.fuentes.map(f => <li key={`${f.url}-${f.localizador || ''}`}><a href={f.url} target="_blank" rel="noreferrer">{f.titulo}</a>{f.localizador && <small> · {f.localizador}</small>}</li>)}
+      {uniqueSources(data.fuentes).map(f => <li key={`${f.url}-${f.localizador || ''}`}><a href={f.url} target="_blank" rel="noreferrer">{f.titulo}</a>{f.localizador && <small> · {f.localizador}</small>}</li>)}
       <li>{tr('Mapa, gobernantes y cifras: datos del Atlas para ese año; las fuentes de cada frontera y de cada reinado están en las fichas de territorio y de persona.', 'Map, rulers and figures: the Atlas data for that year; the sources for each border and each reign are on the territory and person pages.')}</li>
     </ul></section>
     <YearNav current={data.anio} locale={locale}/>
