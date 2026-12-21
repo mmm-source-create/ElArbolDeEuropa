@@ -237,6 +237,7 @@ export const TERRITORY_NAMES_607 = Object.freeze({
   'Tierras mordvinas':'Mordvin lands',
   'Tierras bashkirias':'Bashkir lands',
   'Kanato de Crimea':'Crimean Khanate',
+  'Kanato kazajo':'Kazakh Khanate',
   'Kanato de Kazán':'Khanate of Kazan',
   'Kanato de Siberia':'Khanate of Sibir',
   'Estonia danesa':'Danish Estonia',

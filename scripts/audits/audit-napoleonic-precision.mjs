@@ -32,6 +32,9 @@ export const NAPOLEONIC_PENDING = [
   pending(['DAVID2IMER', 'SOLOMON2IMER'], ['Imericia'],
     'Imericia: ninguna fuente leída fecha las alternancias de 1789–1791, y la deposición de Salomón II (20 de febrero de 1810) no consta con su calendario.',
     'Imereti: no source read dates the alternations of 1789–1791, and the deposition of Solomon II (20 February 1810) is not given with its calendar.'),
+  pending(['KZBOKEI'], ['Kanato kazajo'],
+    'e-history.kz solo da el año en que Bokéi pasó a ser kan (1812) y fecha su muerte el 21 de mayo de 1815 sin indicar el calendario; en juliano sería el 2 de junio gregoriano.',
+    'e-history.kz gives only the year Bokei became khan (1812) and dates his death to 21 May 1815 without stating the calendar; if Julian, it would be 2 June Gregorian.'),
 ];
 
 export const pendingReason = bound => NAPOLEONIC_PENDING.find(item => item.people.includes(bound.person) && item.territories.includes(bound.territorio));

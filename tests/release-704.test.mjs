@@ -41,7 +41,7 @@ test('7.0.4: the government bounds carry their day or month and their source', (
     for (const field of Object.keys(item.dates)) assert(review.dateSources[field]?.length);
   }
   const report = napoleonicPrecision();
-  assert.deepEqual([report.total, report.dia, report.mes, report.ano], [416, 375, 25, 16]);
+  assert.deepEqual([report.total, report.dia, report.mes, report.ano], [418, 375, 25, 18]); // V11.5: Bokei Khan's two year-only bounds (1812–1815).
   assert.equal(report.unexplained.length, 0);
 });
 
