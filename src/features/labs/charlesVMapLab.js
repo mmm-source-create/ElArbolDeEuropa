@@ -30,24 +30,24 @@ export const habsburgMapUrl = () => `${MP_ORIGIN}/map/${HABSBURG_MAP.author}/${H
 export const LAB2_TEXT = {
   es: {
     site: 'El Árbol de Europa', crumb: 'Laboratorio',
-    badge: 'Laboratorio 2 · Página experimental: la ficha de Carlos V con el mapa de los Habsburgo de Moving Polygons. No está enlazada desde el sitio ni la indexan los buscadores.',
     eyebrow: 'Mapa animado', title: 'El imperio de Carlos V en el mapa',
     lead: 'Qué tierras tenía cada rama de los Habsburgo en cada momento de su vida. Pulsa un territorio para ver quién lo gobernaba; los nombres llevan a sus fichas.',
     load: 'Cargar el mapa', moments: 'Momentos del reinado', unload: 'Quitar el mapa',
     mapBy: 'Mapa de', data: 'Datos de gobernantes:', full: 'Abrir el mapa completo',
     privacy: 'El mapa se carga desde movingpolygons.com solo al pulsar el botón.',
     missing: 'No se ha podido cargar la ficha.',
+    note: 'Página experimental: no está enlazada desde el sitio ni la indexan los buscadores.',
     description: 'Prueba: la ficha de Carlos V con el mapa animado de los Habsburgo.', other: 'English',
   },
   en: {
     site: 'The Tree of Europe', crumb: 'Lab',
-    badge: 'Lab 2 · Experimental page: the profile of Charles V with Moving Polygons’ map of the Habsburgs. It is not linked from the site and not indexed by search engines.',
     eyebrow: 'Animated map', title: 'Charles V’s empire on the map',
     lead: 'Which lands each branch of the Habsburgs held at each moment of his life. Click a territory to see who ruled it; the names lead to their profiles.',
     load: 'Load the map', moments: 'Moments of the reign', unload: 'Remove the map',
     mapBy: 'Map by', data: 'Ruler data:', full: 'Open the full map',
     privacy: 'The map loads from movingpolygons.com only when you press the button.',
     missing: 'The profile could not be loaded.',
+    note: 'Experimental page: not linked from the site and not indexed by search engines.',
     description: 'Test: the profile of Charles V with the animated map of the Habsburgs.', other: 'Español',
   },
 };
