@@ -40,6 +40,7 @@ export function resolverRuta(rawPathname = "/", search = "") {
     if (embedded) return { locale: 'es', view: 'embed', personId: embedded[1] ? decodificarSlug(embedded[1]) : null };
     const params = new URLSearchParams(search);
     const locale = localeDesdePath(pathname);
+    if (/^\/en\/lab\/?$/.test(pathname) || /^\/es\/laboratorio\/?$/.test(pathname)) return {locale,view:'lab-index'};
     if (/^\/en\/lab\/animated-maps\/?$/.test(pathname) || /^\/es\/laboratorio\/mapas-animados\/?$/.test(pathname)) return {locale,view:'lab-moving-polygons'};
     if (/^\/en\/lab\/charles-v-profile\/?$/.test(pathname) || /^\/es\/laboratorio\/ficha-carlos-v\/?$/.test(pathname)) return {locale,view:'lab-charles-v'};
     if (/^\/en\/privacy\/?$/.test(pathname) || /^\/es\/privacidad\/?$/.test(pathname)) return {locale,view:'privacy'};

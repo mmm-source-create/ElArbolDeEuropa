@@ -122,3 +122,55 @@ html[data-eade-theme="dark"] .mp-load { box-shadow: 0 6px 18px rgba(0, 0, 0, .35
 @media (max-width: 900px) {
   .mp-chapter-window { height: calc(5 * var(--mp-row) + 2 * var(--mp-era) + 16px + 16px); }
 }
+
+/* 10.x · Laboratorios: índice, barra común, estado de las pruebas y enlace a «Europa en <año>». */
+.lab-bar .public-breadcrumbs { align-items: baseline; }
+.lab-number { margin-right: 8px; color: var(--eade-wine); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; font-size: var(--fs-xs); }
+.lab-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.lab-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 22px; margin: 0 0 48px; }
+.lab-card { display: flex; flex-direction: column; gap: 12px; padding: 22px 24px; border: 1px solid var(--eade-border); border-radius: var(--r-md); background: var(--eade-paper-bright); box-shadow: var(--eade-shadow-card); }
+.lab-card header { display: flex; gap: 14px; align-items: flex-start; }
+.lab-card-number { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: var(--eade-wine-fill); color: #fff8ee; font: 600 var(--fs-xl)/1 var(--eade-serif); }
+.lab-card-meta { margin: 2px 0 2px; color: var(--eade-muted); font-size: var(--fs-xs); letter-spacing: .06em; text-transform: uppercase; }
+.lab-card h2 { margin: 0; font: 500 var(--fs-2xl)/1.15 var(--eade-serif); }
+.public-site .lab-card h2 a { color: var(--eade-ink); text-decoration: none; }
+.public-site .lab-card h2 a:hover { color: var(--eade-wine); }
+.lab-card-summary { margin: 0; color: var(--eade-ink); font-size: var(--fs-md); line-height: 1.6; }
+.lab-card h3 { margin: 6px 0 0; color: var(--eade-muted); font: 600 var(--fs-sm)/1.3 var(--eade-sans); }
+.lab-card h3 small { font-weight: 400; margin-left: 4px; }
+.public-site a.lab-card-open { display: inline-flex; align-self: flex-start; align-items: center; gap: 8px; margin-top: auto; padding: 10px 18px; border-radius: 999px; background: var(--eade-wine-fill); color: #fff8ee; font: 600 var(--fs-md)/1 var(--eade-sans); text-decoration: none; }
+.public-site a.lab-card-open:hover { background: var(--eade-wine-fill-hover); }
+.lab-card-open:focus-visible, .lab-card h2 a:focus-visible, .lab-year-link:focus-visible, .lab-strip a:focus-visible { outline: 2px solid var(--eade-gold); outline-offset: 2px; }
+
+.lab-tests { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.lab-tests li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 8px; align-items: start; color: var(--eade-muted); font-size: var(--fs-md); line-height: 1.5; }
+.lab-status { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; margin-top: 1px; border-radius: 50%; }
+.lab-tests .is-ok .lab-status { background: color-mix(in srgb, var(--eade-wine) 12%, transparent); color: var(--eade-wine); }
+.lab-tests .is-pending .lab-status { border: 1px dashed var(--eade-border-strong); color: var(--eade-muted); }
+.mp-testing .lab-tests { max-width: 860px; }
+
+.public-site a.lab-year-link { display: inline-flex; align-items: center; gap: 6px; color: var(--eade-wine); font-size: var(--fs-sm); text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); text-underline-offset: 3px; }
+.public-site a.lab-year-link:hover { text-decoration-color: currentColor; }
+.lab-year-link svg { flex: none; }
+.mp-detail .lab-year-link { margin: -8px 0 12px; }
+.mp-lab2-year { margin: -4px 0 12px; }
+
+.mp-retry { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: -12px 0 16px; padding: 10px 14px; border: 1px solid var(--eade-border-strong); border-radius: var(--r-sm); background: var(--eade-paper-soft); color: var(--eade-ink); font-size: var(--fs-sm); }
+.mp-retry button { border: 1px solid var(--eade-wine); border-radius: 999px; padding: 6px 14px; background: transparent; color: var(--eade-wine); font: 600 var(--fs-sm)/1.2 var(--eade-sans); cursor: pointer; }
+.mp-retry button:hover { background: color-mix(in srgb, var(--eade-wine) 10%, transparent); }
+
+.lab-strip { border-bottom: 1px solid var(--eade-border); background: var(--eade-paper-soft); }
+.lab-strip-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; width: min(1180px, calc(100% - 32px)); margin: 0 auto; padding: 10px 0; color: var(--eade-muted); font-size: var(--fs-sm); }
+.lab-strip-inner > svg { flex: none; color: var(--eade-wine); }
+.lab-strip p { flex: 1 1 320px; margin: 0; }
+.lab-strip p b { color: var(--eade-ink); font-weight: 600; }
+.lab-strip nav { display: flex; gap: 16px; }
+.public-site .lab-strip a { color: var(--eade-wine); text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); text-underline-offset: 3px; }
+
+@media (max-width: 600px) {
+  .lab-card { padding: 18px 16px; }
+  /* Los momentos del reinado, en una tira que se desliza en vez de tres filas desiguales. */
+  .mp-lab2-moments { flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x proximity; padding: 2px 0 6px; scrollbar-width: thin; }
+  .mp-lab2-moments button { flex: none; scroll-snap-align: start; }
+}
