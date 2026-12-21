@@ -116,6 +116,8 @@ export const TERRITORY_REGION={
  'Egipto':8,'Siria':8,'Georgia y Cáucaso':8,
  // 7.9.1
  'Palatinado-Zweibrücken':3,
+ // Lote 990: the Nassau princes of Orange (1544–1650).
+ 'Orange':1,
  // 6.3.11: the newly represented Italian lordships and Lorraine’s duchies.
  'Bar':1,'Lorena':1,
  'República de Pisa':4,'Siena':4,'Florencia':4,'Bolonia':4,'Padua':4,'Vicenza':4,'Patriarcado de Aquileia':4,'Gorizia':4,'Guastalla':4,'Marquesado de Massa':4,'Massa y Carrara':4,'Piombino':4,'Mirandola':4,'Camerino':4,'Faenza':4,'Rávena':4,'República Corsa':4,'Marquesado de Finale':4,'Marquesado de Fosdinovo':4,'Bardi y Compiano':4,'Malta':4,'Judicado de Gallura':4,

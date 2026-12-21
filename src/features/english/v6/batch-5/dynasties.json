@@ -2299,7 +2299,7 @@
         },
         {
           "id": "JOHN7SIEGEN",
-          "nombre": "John VII of Adolf of Nassau",
+          "nombre": "John VII of Nassau-Siegen",
           "dinastia": "Nassau",
           "titulo": "Count",
           "aliases": [],
@@ -2675,7 +2675,7 @@
           "ambito": "Nassau-Siegen",
           "persona": {
             "id": "JOHN7SIEGEN",
-            "nombre": "John VII of Adolf of Nassau",
+            "nombre": "John VII of Nassau-Siegen",
             "dinastia": "Nassau",
             "titulo": "Count",
             "aliases": [],
