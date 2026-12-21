@@ -1,0 +1,1045 @@
+{
+ "person:KZBARAK:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Barak khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12799",
+    "locator": "«Date of birth is unknown, died in 1428. From 1423 to 1428 was the khan of Ak Orda (White Horde). He was the son of Kuyrshik khan and grandson of Urys khan».",
+    "locatorEn": "“Date of birth is unknown, died in 1428. From 1423 to 1428 was the khan of Ak Orda (White Horde). He was the son of Kuyrshik khan and grandson of Urys khan”."
+   }
+  ]
+ },
+ "person:KZKEREI:government:Kanato kazajo:1465:1474:Kan": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Kerey Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12725",
+    "locator": "«All this led to the formation of about 1465/66 Kerey.-Hanmi and Janibek Khan of the Kazakh Khanate».",
+    "locatorEn": "“All this led to the formation of about 1465/66 Kerey.-Hanmi and Janibek Khan of the Kazakh Khanate”."
+   },
+   {
+    "title": "e-history.kz · Kerey Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12725",
+    "locator": "«His name istricheskih sources for the last time mentioned in connection with the events of winter 1473/74».",
+    "locatorEn": "“His name istricheskih sources for the last time mentioned in connection with the events of winter 1473/74”."
+   }
+  ]
+ },
+ "person:KZKEREI:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Kerey Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12725",
+    "locator": "«In the course of this struggle Kerey Khan was killed. His name istricheskih sources for the last time mentioned in connection with the events of winter 1473/74».",
+    "locatorEn": "“In the course of this struggle Kerey Khan was killed. His name istricheskih sources for the last time mentioned in connection with the events of winter 1473/74”."
+   }
+  ]
+ },
+ "person:KZJANIBEK:government:Kanato kazajo:1474:1480:Kan": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Zhanibek Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12740",
+    "locator": "«Kazakh Khan, one of the founders of the Kazakh Khanate and its ruler, presumably, in the years 1474-1480».",
+    "locatorEn": "“Kazakh Khan, one of the founders of the Kazakh Khanate and its ruler, presumably, in the years 1474-1480”."
+   }
+  ]
+ },
+ "person:KZJANIBEK:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Zhanibek Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12740",
+    "locator": "«his son Urus Khan, his son Koirchak Khan, his son Barak-Khan, his son of Abu Said, surnamed Jani Beg Khan».",
+    "locatorEn": "“his son Urus Khan, his son Koirchak Khan, his son Barak-Khan, his son of Abu Said, surnamed Jani Beg Khan”."
+   }
+  ]
+ },
+ "person:KZBURUNDUK:government:Kanato kazajo:1480:1511:Kan": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Burunduk Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12741",
+    "locator": "«Third Khan of the Kazakh Khanate, the ruler of the Kazakh Khanate presumably in the years 1480-1511, the son of Kerey Khan».",
+    "locatorEn": "“Third Khan of the Kazakh Khanate, the ruler of the Kazakh Khanate presumably in the years 1480-1511, the son of Kerey Khan”."
+   }
+  ]
+ },
+ "person:KZBURUNDUK:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Burunduk Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12741",
+    "locator": "«the son of Kerey Khan. According to the \"Tarikh-i-Rashidi\" Chipmunk Khan inherited the power of the Kazakh Khanate after his father Kerey Khan».",
+    "locatorEn": "“the son of Kerey Khan. According to the \"Tarikh-i-Rashidi\" Chipmunk Khan inherited the power of the Kazakh Khanate after his father Kerey Khan”."
+   }
+  ]
+ },
+ "person:KZBURUNDUK:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Burunduk Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12741",
+    "locator": "«Death day 1511».",
+    "locatorEn": "“Death day 1511”."
+   },
+   {
+    "title": "e-history.kz · Kasym Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12742",
+    "locator": "«Eventually he sent Baranduk Khan into exile who died at Samarkand».",
+    "locatorEn": "“Eventually he sent Baranduk Khan into exile who died at Samarkand”."
+   }
+  ]
+ },
+ "person:KZKASYM:government:Kanato kazajo:1511:1521:Kan": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Kasym Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12742",
+    "locator": "«Kasym Khan, Kasym Beg was the leader of the Kazakh Khanate from about 1511 to 1523».",
+    "locatorEn": "“Kasym Khan, Kasym Beg was the leader of the Kazakh Khanate from about 1511 to 1523”."
+   },
+   {
+    "title": "e-history.kz · Kazakh Khanate in the XVI century",
+    "url": "https://e-history.kz/en/history-of-kazakhstan/show/9555",
+    "locator": "«Kazakh Khanate reached its greatest power in the first quarter of the XVI century, especially under the rule of Kasym Khan (1512 - 1521 years)».",
+    "locatorEn": "“Kazakh Khanate reached its greatest power in the first quarter of the XVI century, especially under the rule of Kasym Khan (1512 - 1521 years)”."
+   }
+  ]
+ },
+ "person:KZKASYM:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Kasym Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12742",
+    "locator": "«He was the son of Jani Beg Khan who was one of the founding fathers of Kazakh Khanate».",
+    "locatorEn": "“He was the son of Jani Beg Khan who was one of the founding fathers of Kazakh Khanate”."
+   }
+  ]
+ },
+ "person:KZKASYM:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Mamash Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12745",
+    "locator": "«The harsh winter in 1522 and in this cold winter of seventy-six year-old Kasim Khan died».",
+    "locatorEn": "“The harsh winter in 1522 and in this cold winter of seventy-six year-old Kasim Khan died”."
+   },
+   {
+    "title": "e-history.kz · Kazakh Khanate in the XVI century",
+    "url": "https://e-history.kz/en/history-of-kazakhstan/show/9555",
+    "locator": "«after the death of Kasym Khan his son Mamash (1521-1522 years) established himself on the throne».",
+    "locatorEn": "“after the death of Kasym Khan his son Mamash (1521-1522 years) established himself on the throne”."
+   }
+  ]
+ },
+ "person:KZADIK:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Kasym Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12742",
+    "locator": "«Kasym Khan had a brother named Adik Khan who was married to Sultana Nigar Khanim, daughter of Yunus Khan of Moghulistan».",
+    "locatorEn": "“Kasym Khan had a brother named Adik Khan who was married to Sultana Nigar Khanim, daughter of Yunus Khan of Moghulistan”."
+   }
+  ]
+ },
+ "person:KZMAMASH:government:Kanato kazajo:1521:1522:Kan": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Kazakh Khanate in the XVI century",
+    "url": "https://e-history.kz/en/history-of-kazakhstan/show/9555",
+    "locator": "«after the death of Kasym Khan his son Mamash (1521-1522 years) established himself on the throne».",
+    "locatorEn": "“after the death of Kasym Khan his son Mamash (1521-1522 years) established himself on the throne”."
+   }
+  ]
+ },
+ "person:KZMAMASH:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Mamash Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12745",
+    "locator": "«Moms-Sultan became Khan of the Kazakh Khanate after the death of his father - Kasim Khan».",
+    "locatorEn": "“Moms-Sultan became Khan of the Kazakh Khanate after the death of his father - Kasim Khan”."
+   }
+  ]
+ },
+ "person:KZMAMASH:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Mamash Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12745",
+    "locator": "«in 928 AH, that is, in the period between December 1, 1521 and November 19, 1522».",
+    "locatorEn": "“in 928 AH, that is, in the period between December 1, 1521 and November 19, 1522”."
+   }
+  ]
+ },
+ "person:KZTAHIR:government:Kanato kazajo:1523:1531:Kan": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Kazakh Khanate in the XVI century",
+    "url": "https://e-history.kz/en/history-of-kazakhstan/show/9555",
+    "locator": "«Takhir Khan ruled in about 1523/24- 1531/32 years».",
+    "locatorEn": "“Takhir Khan ruled in about 1523/24- 1531/32 years”."
+   }
+  ]
+ },
+ "person:KZTAHIR:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Tahir khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12760",
+    "locator": "«He was the son of Adik sultan, the eldest brother of Kasym khan».",
+    "locatorEn": "“He was the son of Adik sultan, the eldest brother of Kasym khan”."
+   }
+  ]
+ },
+ "person:KZTAHIR:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Tahir khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12760",
+    "locator": "«He died between 1529-1531 among his Kyrgyz servants».",
+    "locatorEn": "“He died between 1529-1531 among his Kyrgyz servants”."
+   }
+  ]
+ },
+ "person:KZHAQNAZAR:government:Kanato kazajo:1538:1580:Kan": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Aknazar",
+    "url": "https://e-history.kz/en/prominent-figures/show/12756",
+    "locator": "«(around 1510/20 — 80) (reigned in 1538-1580) — statesman, military leader, khan. Son of Kasym Khan».",
+    "locatorEn": "“(around 1510/20 — 80) (reigned in 1538-1580) — statesman, military leader, khan. Son of Kasym Khan”."
+   },
+   {
+    "title": "e-history.kz · Kazakh Khanate in the XVI century",
+    "url": "https://e-history.kz/en/history-of-kazakhstan/show/9555",
+    "locator": "«Entering the imperial throne, Hak-Nazar Khan (1538 - 1580 years) battled Oirats and Abdur-Rashid Khan of Mogulistan».",
+    "locatorEn": "“Entering the imperial throne, Hak-Nazar Khan (1538 - 1580 years) battled Oirats and Abdur-Rashid Khan of Mogulistan”."
+   }
+  ]
+ },
+ "person:KZHAQNAZAR:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Aknazar",
+    "url": "https://e-history.kz/en/prominent-figures/show/12756",
+    "locator": "«statesman, military leader, khan. Son of Kasym Khan».",
+    "locatorEn": "“statesman, military leader, khan. Son of Kasym Khan”."
+   }
+  ]
+ },
+ "person:KZHAQNAZAR:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Aknazar",
+    "url": "https://e-history.kz/en/prominent-figures/show/12756",
+    "locator": "«Birthday 1510/20 Death day 1580».",
+    "locatorEn": "“Birthday 1510/20 Death day 1580”."
+   }
+  ]
+ },
+ "person:KZHAQNAZAR:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Aknazar",
+    "url": "https://e-history.kz/en/prominent-figures/show/12756",
+    "locator": "«Birthday 1510/20 Death day 1580».",
+    "locatorEn": "“Birthday 1510/20 Death day 1580”."
+   }
+  ]
+ },
+ "person:KZZHADIK:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Kazakh Khanate in the XVI century",
+    "url": "https://e-history.kz/en/history-of-kazakhstan/show/9555",
+    "locator": "«Shigay became a khan; he was the son of Zhadik Sultan, grandson of Janinek Khan».",
+    "locatorEn": "“Shigay became a khan; he was the son of Zhadik Sultan, grandson of Janinek Khan”."
+   }
+  ]
+ },
+ "person:KZSHYGAI:government:Kanato kazajo:1580:1582:Kan": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Kazakh Khanate in the XVI century",
+    "url": "https://e-history.kz/en/history-of-kazakhstan/show/9555",
+    "locator": "«After the death of Hak-Nazar Khan, Shigay became a khan».",
+    "locatorEn": "“After the death of Hak-Nazar Khan, Shigay became a khan”."
+   },
+   {
+    "title": "e-history.kz · Kazakh Khanate in the XVI century",
+    "url": "https://e-history.kz/en/history-of-kazakhstan/show/9555",
+    "locator": "«For the last time name of Shigay Khan is mentioned in 1582 according to the sources».",
+    "locatorEn": "“For the last time name of Shigay Khan is mentioned in 1582 according to the sources”."
+   }
+  ]
+ },
+ "person:KZSHYGAI:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Kazakh Khanate in the XVI century",
+    "url": "https://e-history.kz/en/history-of-kazakhstan/show/9555",
+    "locator": "«Shigay became a khan; he was the son of Zhadik Sultan, grandson of Janinek Khan».",
+    "locatorEn": "“Shigay became a khan; he was the son of Zhadik Sultan, grandson of Janinek Khan”."
+   }
+  ]
+ },
+ "person:KZSHYGAI:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Kazakh Khanate in the XVI century",
+    "url": "https://e-history.kz/en/history-of-kazakhstan/show/9555",
+    "locator": "«For the last time name of Shigay Khan is mentioned in 1582 according to the sources. He died at the age of about 80 years».",
+    "locatorEn": "“For the last time name of Shigay Khan is mentioned in 1582 according to the sources. He died at the age of about 80 years”."
+   }
+  ]
+ },
+ "person:KZTAUEKEL:government:Kanato kazajo:1582:1598:Kan": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Kazakh Khanate in the XVI century",
+    "url": "https://e-history.kz/en/history-of-kazakhstan/show/9555",
+    "locator": "«Tauekel Khan ruled after Shigay Khan. Exact starting year of his reign is not defined in sources».",
+    "locatorEn": "“Tauekel Khan ruled after Shigay Khan. Exact starting year of his reign is not defined in sources”."
+   },
+   {
+    "title": "e-history.kz · Kazakh Khanate in the XVI century",
+    "url": "https://e-history.kz/en/history-of-kazakhstan/show/9555",
+    "locator": "«Tauekel Khan was seriously wounded, went to Tashkent and died there in 1598».",
+    "locatorEn": "“Tauekel Khan was seriously wounded, went to Tashkent and died there in 1598”."
+   }
+  ]
+ },
+ "person:KZTAUEKEL:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Zh. M. Sabitov · Вопросы генеалогии и хронологии правления ханов Казахского ханства 17 – первой трети 18 века (biblioteca de e-history.kz)",
+    "url": "https://e-history.kz/storage/upload/library_ru_files/iblock/972/97208d20163847df6742f15632251a03.pdf",
+    "locator": "«По сообщению посла хана Таваккуля, сына Шигая».",
+    "locatorEn": "“По сообщению посла хана Таваккуля, сына Шигая”."
+   }
+  ]
+ },
+ "person:KZTAUEKEL:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Kazakh Khanate in the XVI century",
+    "url": "https://e-history.kz/en/history-of-kazakhstan/show/9555",
+    "locator": "«In one of the next battles, Tauekel Khan was seriously wounded, went to Tashkent and died there in 1598».",
+    "locatorEn": "“In one of the next battles, Tauekel Khan was seriously wounded, went to Tashkent and died there in 1598”."
+   }
+  ]
+ },
+ "person:KZESIM:government:Kanato kazajo:1598:1628:Kan": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Socio-economic and political situation of the Kazakh Khanate in XVII–XVIII centuries",
+    "url": "https://e-history.kz/en/history-of-kazakhstan/show/9557",
+    "locator": "«After the death of Tauekel Khan, Esim Khan (1598 - 1628) became the Khan of the Kazakhs».",
+    "locatorEn": "“After the death of Tauekel Khan, Esim Khan (1598 - 1628) became the Khan of the Kazakhs”."
+   }
+  ]
+ },
+ "person:KZESIM:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Zh. M. Sabitov · Вопросы генеалогии и хронологии правления ханов Казахского ханства 17 – первой трети 18 века (biblioteca de e-history.kz)",
+    "url": "https://e-history.kz/storage/upload/library_ru_files/iblock/972/97208d20163847df6742f15632251a03.pdf",
+    "locator": "«Ишим (1598-1628), сын Шигая, сына Джадика».",
+    "locatorEn": "“Ишим (1598-1628), сын Шигая, сына Джадика”."
+   }
+  ]
+ },
+ "person:KZESIM:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Zh. M. Sabitov · Вопросы генеалогии и хронологии правления ханов Казахского ханства 17 – первой трети 18 века (biblioteca de e-history.kz)",
+    "url": "https://e-history.kz/storage/upload/library_ru_files/iblock/972/97208d20163847df6742f15632251a03.pdf",
+    "locator": "«Ишим-хан (1627-28)».",
+    "locatorEn": "“Ишим-хан (1627-28)”."
+   }
+  ]
+ },
+ "person:KZZHANGIR:government:Kanato kazajo:1643:1652:Kan": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Zh. M. Sabitov · Вопросы генеалогии и хронологии правления ханов Казахского ханства 17 – первой трети 18 века (biblioteca de e-history.kz)",
+    "url": "https://e-history.kz/storage/upload/library_ru_files/iblock/972/97208d20163847df6742f15632251a03.pdf",
+    "locator": "«Джангир (1643-1652), сын Ишима».",
+    "locatorEn": "“Джангир (1643-1652), сын Ишима”."
+   },
+   {
+    "title": "e-history.kz · Socio-economic and political situation of the Kazakh Khanate in XVII–XVIII centuries",
+    "url": "https://e-history.kz/en/history-of-kazakhstan/show/9557",
+    "locator": "«In the end, Esim Khan’s son, Jangir (Jahangir,Yangir, Yangar) was proclaimed Khan».",
+    "locatorEn": "“In the end, Esim Khan’s son, Jangir (Jahangir,Yangir, Yangar) was proclaimed Khan”."
+   }
+  ]
+ },
+ "person:KZZHANGIR:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Socio-economic and political situation of the Kazakh Khanate in XVII–XVIII centuries",
+    "url": "https://e-history.kz/en/history-of-kazakhstan/show/9557",
+    "locator": "«In the end, Esim Khan’s son, Jangir (Jahangir,Yangir, Yangar) was proclaimed Khan».",
+    "locatorEn": "“In the end, Esim Khan’s son, Jangir (Jahangir,Yangir, Yangar) was proclaimed Khan”."
+   }
+  ]
+ },
+ "person:KZZHANGIR:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Zh. M. Sabitov · Вопросы генеалогии и хронологии правления ханов Казахского ханства 17 – первой трети 18 века (biblioteca de e-history.kz)",
+    "url": "https://e-history.kz/storage/upload/library_ru_files/iblock/972/97208d20163847df6742f15632251a03.pdf",
+    "locator": "«Джангир (?-1652), сын Ишима».",
+    "locatorEn": "“Джангир (?-1652), сын Ишима”."
+   },
+   {
+    "title": "e-history.kz · Tauke Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12748",
+    "locator": "«In 1652 after the death of Jangir khan, the son of Khan Esim».",
+    "locatorEn": "“In 1652 after the death of Jangir khan, the son of Khan Esim”."
+   }
+  ]
+ },
+ "person:KZTAUKE:government:Kanato kazajo:1680:1715:Kan": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Socio-economic and political situation of the Kazakh Khanate in XVII–XVIII centuries",
+    "url": "https://e-history.kz/en/history-of-kazakhstan/show/9557",
+    "locator": "«the son and successor of Jangir Khan, Tauke was the head of the Kazakh society for about 35 years (1680 - 1715/18's)».",
+    "locatorEn": "“the son and successor of Jangir Khan, Tauke was the head of the Kazakh society for about 35 years (1680 - 1715/18's)”."
+   },
+   {
+    "title": "Zh. M. Sabitov · Вопросы генеалогии и хронологии правления ханов Казахского ханства 17 – первой трети 18 века (biblioteca de e-history.kz)",
+    "url": "https://e-history.kz/storage/upload/library_ru_files/iblock/972/97208d20163847df6742f15632251a03.pdf",
+    "locator": "«Тауке (1680-1715), сын Джангира, сына Ишима».",
+    "locatorEn": "“Тауке (1680-1715), сын Джангира, сына Ишима”."
+   }
+  ]
+ },
+ "person:KZTAUKE:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Zh. M. Sabitov · Вопросы генеалогии и хронологии правления ханов Казахского ханства 17 – первой трети 18 века (biblioteca de e-history.kz)",
+    "url": "https://e-history.kz/storage/upload/library_ru_files/iblock/972/97208d20163847df6742f15632251a03.pdf",
+    "locator": "«Тауке (1680-1715), сын Джангира, сына Ишима».",
+    "locatorEn": "“Тауке (1680-1715), сын Джангира, сына Ишима”."
+   }
+  ]
+ },
+ "person:KZTAUKE:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Zh. M. Sabitov · Вопросы генеалогии и хронологии правления ханов Казахского ханства 17 – первой трети 18 века (biblioteca de e-history.kz)",
+    "url": "https://e-history.kz/storage/upload/library_ru_files/iblock/972/97208d20163847df6742f15632251a03.pdf",
+    "locator": "«Тауке-хан (1715), сын Джангир-хана».",
+    "locatorEn": "“Тауке-хан (1715), сын Джангир-хана”."
+   }
+  ]
+ },
+ "person:KZKAIP:government:Kanato kazajo:1715:1718:Kan": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Zh. M. Sabitov · Вопросы генеалогии и хронологии правления ханов Казахского ханства 17 – первой трети 18 века (biblioteca de e-history.kz)",
+    "url": "https://e-history.kz/storage/upload/library_ru_files/iblock/972/97208d20163847df6742f15632251a03.pdf",
+    "locator": "«Каип (1715-1718), сын Хисроу, сына Сырдака, сына Ишима».",
+    "locatorEn": "“Каип (1715-1718), сын Хисроу, сына Сырдака, сына Ишима”."
+   },
+   {
+    "title": "e-history.kz · Kaiyp khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12796",
+    "locator": "«He governed the Kazakh khanate after Tauke khan».",
+    "locatorEn": "“He governed the Kazakh khanate after Tauke khan”."
+   }
+  ]
+ },
+ "person:KZKAIP:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Kaiyp khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12796",
+    "locator": "«Kaiyp (GaiypMukambetov) is the Kazakh khan during (mid.17 century – 1719)».",
+    "locatorEn": "“Kaiyp (GaiypMukambetov) is the Kazakh khan during (mid.17 century – 1719)”."
+   }
+  ]
+ },
+ "person:KZBOLAT:government:Kanato kazajo:1718:1723:Kan": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Zh. M. Sabitov · Вопросы генеалогии и хронологии правления ханов Казахского ханства 17 – первой трети 18 века (biblioteca de e-history.kz)",
+    "url": "https://e-history.kz/storage/upload/library_ru_files/iblock/972/97208d20163847df6742f15632251a03.pdf",
+    "locator": "«Болат (1718-1723), сын Тауке».",
+    "locatorEn": "“Болат (1718-1723), сын Тауке”."
+   },
+   {
+    "title": "e-history.kz · Abulkhair (Abilkhair)",
+    "url": "https://e-history.kz/en/prominent-figures/show/12716",
+    "locator": "«However, according to the views on succession, Tauke’s son Bolat was declared the Supreme Khan».",
+    "locatorEn": "“However, according to the views on succession, Tauke’s son Bolat was declared the Supreme Khan”."
+   }
+  ]
+ },
+ "person:KZBOLAT:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Zh. M. Sabitov · Вопросы генеалогии и хронологии правления ханов Казахского ханства 17 – первой трети 18 века (biblioteca de e-history.kz)",
+    "url": "https://e-history.kz/storage/upload/library_ru_files/iblock/972/97208d20163847df6742f15632251a03.pdf",
+    "locator": "«Болат (1718-1723), сын Тауке».",
+    "locatorEn": "“Болат (1718-1723), сын Тауке”."
+   }
+  ]
+ },
+ "person:KZBOLAT:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Zh. M. Sabitov · Вопросы генеалогии и хронологии правления ханов Казахского ханства 17 – первой трети 18 века (biblioteca de e-history.kz)",
+    "url": "https://e-history.kz/storage/upload/library_ru_files/iblock/972/97208d20163847df6742f15632251a03.pdf",
+    "locator": "«Болат-хан (1723), сын Тауке-хана».",
+    "locatorEn": "“Болат-хан (1723), сын Тауке-хана”."
+   }
+  ]
+ },
+ "person:KZSAMEKE:government:Kanato kazajo:1723:1738:Kan": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Zh. M. Sabitov · Вопросы генеалогии и хронологии правления ханов Казахского ханства 17 – первой трети 18 века (biblioteca de e-history.kz)",
+    "url": "https://e-history.kz/storage/upload/library_ru_files/iblock/972/97208d20163847df6742f15632251a03.pdf",
+    "locator": "«Самеке (1723-1738), сын Тауке».",
+    "locatorEn": "“Самеке (1723-1738), сын Тауке”."
+   },
+   {
+    "title": "e-history.kz · Sameke khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12797",
+    "locator": "«was the khan of Middle horde (1724–1738) and the son of Tauke khan. Sameke’s headquarter was in Turkestan».",
+    "locatorEn": "“was the khan of Middle horde (1724–1738) and the son of Tauke khan. Sameke’s headquarter was in Turkestan”."
+   }
+  ]
+ },
+ "person:KZSAMEKE:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Sameke khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12797",
+    "locator": "«Sameke khan was the son of Tauke khan».",
+    "locatorEn": "“Sameke khan was the son of Tauke khan”."
+   }
+  ]
+ },
+ "person:KZSAMEKE:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Sameke khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12797",
+    "locator": "«(date of birth unknown – around 1738)».",
+    "locatorEn": "“(date of birth unknown – around 1738)”."
+   }
+  ]
+ },
+ "person:KZABILMAMBET:government:Kanato kazajo:1739:1771:Kan": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Abilmambet khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12800",
+    "locator": "«Abilmambet (Abulmambet) khan (near 1690-1771) is a Middle Zhuz khan».",
+    "locatorEn": "“Abilmambet (Abulmambet) khan (near 1690-1771) is a Middle Zhuz khan”."
+   },
+   {
+    "title": "e-history.kz · Abilmambet khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12800",
+    "locator": "«After his death Abylai khan became the ruler of the Middle Zhuz».",
+    "locatorEn": "“After his death Abylai khan became the ruler of the Middle Zhuz”."
+   },
+   {
+    "title": "e-history.kz · Sameke khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12797",
+    "locator": "«(date of birth unknown – around 1738) was the khan of Middle horde (1724–1738)».",
+    "locatorEn": "“(date of birth unknown – around 1738) was the khan of Middle horde (1724–1738)”."
+   }
+  ]
+ },
+ "person:KZABILMAMBET:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Abilmambet khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12800",
+    "locator": "«elder son of Bolat khan, grandson of Tauke khan and a descendant of the senior branch of the Kazakh khans from Zhadik dynasty».",
+    "locatorEn": "“elder son of Bolat khan, grandson of Tauke khan and a descendant of the senior branch of the Kazakh khans from Zhadik dynasty”."
+   }
+  ]
+ },
+ "person:KZABILMAMBET:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Abilmambet khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12800",
+    "locator": "«Birthday 1690 Death day 1771».",
+    "locatorEn": "“Birthday 1690 Death day 1771”."
+   }
+  ]
+ },
+ "person:KZABILMAMBET:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Abylay Khan (Abilmansur)",
+    "url": "https://e-history.kz/en/prominent-figures/show/12717",
+    "locator": "«In 1771 Abilmambet passed away».",
+    "locatorEn": "“In 1771 Abilmambet passed away”."
+   }
+  ]
+ },
+ "person:KZABULKHAIR:government:Kanato kazajo:1710:1748:Kan": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Abulkhair (Abilkhair)",
+    "url": "https://e-history.kz/en/prominent-figures/show/12716",
+    "locator": "«Abulkhair (Abilkhair, Abylkair), Abilkhair Mukhambet Gazi Bakhadur-Khan (1693 — 12 August 1748), military leader, Khan of the Junior Zhuz (1710–1748)».",
+    "locatorEn": "“Abulkhair (Abilkhair, Abylkair), Abilkhair Mukhambet Gazi Bakhadur-Khan (1693 — 12 August 1748), military leader, Khan of the Junior Zhuz (1710–1748)”."
+   },
+   {
+    "title": "e-history.kz · Abulkhair (Abilkhair)",
+    "url": "https://e-history.kz/en/prominent-figures/show/12716",
+    "locator": "«In October 1731 Abulkhair accepted the sovereignty of Russia».",
+    "locatorEn": "“In October 1731 Abulkhair accepted the sovereignty of Russia”."
+   }
+  ]
+ },
+ "person:KZABULKHAIR:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Abulkhair (Abilkhair)",
+    "url": "https://e-history.kz/en/prominent-figures/show/12716",
+    "locator": "«(1693 – 12 August 1748), descendant of Chingizid Osek, Khan of the Junior Zhuz».",
+    "locatorEn": "“(1693 – 12 August 1748), descendant of Chingizid Osek, Khan of the Junior Zhuz”."
+   }
+  ]
+ },
+ "person:KZABULKHAIR:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Abulkhair (Abilkhair)",
+    "url": "https://e-history.kz/en/prominent-figures/show/12716",
+    "locator": "«(1693 – 12 August 1748)».",
+    "locatorEn": "“(1693 – 12 August 1748)”."
+   },
+   {
+    "title": "e-history.kz · Abulkhair (Abilkhair)",
+    "url": "https://e-history.kz/en/prominent-figures/show/12716",
+    "locator": "«In 1748 Abulkhair was killed by Sultan Barak».",
+    "locatorEn": "“In 1748 Abulkhair was killed by Sultan Barak”."
+   }
+  ]
+ },
+ "person:KZNURALY:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Bokey Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12801",
+    "locator": "«The grandson of Abulkhair Khan, the son of Nuraly».",
+    "locatorEn": "“The grandson of Abulkhair Khan, the son of Nuraly”."
+   }
+  ]
+ },
+ "person:KZBOKEI:government:Kanato kazajo:1812:1815:Kan": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Bokey Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12801",
+    "locator": "«founder of the Bokey Horde (or the Inner Horde, the territory located behind the border, \"inside\" the Russian Empire; existed in 1801-1876) [1], Khan of the Bokey Horde (1812-1815)».",
+    "locatorEn": "“founder of the Bokey Horde (or the Inner Horde, the territory located behind the border, \"inside\" the Russian Empire; existed in 1801-1876) [1], Khan of the Bokey Horde (1812-1815)”."
+   }
+  ]
+ },
+ "person:KZBOKEI:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Bokey Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12801",
+    "locator": "«The grandson of Abulkhair Khan, the son of Nuraly».",
+    "locatorEn": "“The grandson of Abulkhair Khan, the son of Nuraly”."
+   }
+  ]
+ },
+ "person:KZBOKEI:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Bokey Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12801",
+    "locator": "«BOKEY (year of birth is unknown, date of death — May 21, 1815)».",
+    "locatorEn": "“BOKEY (year of birth is unknown, date of death — May 21, 1815)”."
+   }
+  ]
+ },
+ "person:KZZHANGIRBOKEI:government:Kanato kazajo:1828:1845:Kan": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Bokey Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12801",
+    "locator": "«In 1828 Zhangir became the Head of the Khanate».",
+    "locatorEn": "“In 1828 Zhangir became the Head of the Khanate”."
+   },
+   {
+    "title": "e-history.kz · Bokey Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12801",
+    "locator": "«After the death of Zhangir (1845) power of Khans was abolished».",
+    "locatorEn": "“After the death of Zhangir (1845) power of Khans was abolished”."
+   }
+  ]
+ },
+ "person:KZZHANGIRBOKEI:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Bokey Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12801",
+    "locator": "«After the death of Bokey (1815) until the age of majority of his son Zhangir the Bokey Horde was ruled by Sultan Shygay».",
+    "locatorEn": "“After the death of Bokey (1815) until the age of majority of his son Zhangir the Bokey Horde was ruled by Sultan Shygay”."
+   }
+  ]
+ },
+ "person:KZZHANGIRBOKEI:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Bokey Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12801",
+    "locator": "«After the death of Zhangir (1845) power of Khans was abolished».",
+    "locatorEn": "“After the death of Zhangir (1845) power of Khans was abolished”."
+   }
+  ]
+ },
+ "person:KZZHOLBARYS:government:Kanato kazajo:1720:1740:Kan": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Zh. M. Sabitov · Вопросы генеалогии и хронологии правления ханов Казахского ханства 17 – первой трети 18 века (biblioteca de e-history.kz)",
+    "url": "https://e-history.kz/storage/upload/library_ru_files/iblock/972/97208d20163847df6742f15632251a03.pdf",
+    "locator": "«Жолбарс (1720-1740), сын Абдуллы».",
+    "locatorEn": "“Жолбарс (1720-1740), сын Абдуллы”."
+   },
+   {
+    "title": "e-history.kz · Zholbarys Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12789",
+    "locator": "«April 5, 1740, Zholbarys was killed by local khoja in Tashkent mosque».",
+    "locatorEn": "“April 5, 1740, Zholbarys was killed by local khoja in Tashkent mosque”."
+   }
+  ]
+ },
+ "person:KZZHOLBARYS:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Zholbarys Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12789",
+    "locator": "«Zholbarys khan (1690-1740) was the khan of Great juz and son of Abdullah».",
+    "locatorEn": "“Zholbarys khan (1690-1740) was the khan of Great juz and son of Abdullah”."
+   }
+  ]
+ },
+ "person:KZZHOLBARYS:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Zholbarys Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12789",
+    "locator": "«April 5, 1740, Zholbarys was killed by local khoja in Tashkent mosque. He was buried in Turkestan».",
+    "locatorEn": "“April 5, 1740, Zholbarys was killed by local khoja in Tashkent mosque. He was buried in Turkestan”."
+   }
+  ]
+ },
+ "person:KZABYLAI:government:Kanato kazajo:1771:1781:Kan": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Abylay Khan (Abilmansur)",
+    "url": "https://e-history.kz/en/prominent-figures/show/12717",
+    "locator": "«However, upon the wish of main sultans, elders and Abilpeiz, influential representatives of all three Zhuzes proclaimed Abylay Khan».",
+    "locatorEn": "“However, upon the wish of main sultans, elders and Abilpeiz, influential representatives of all three Zhuzes proclaimed Abylay Khan”."
+   },
+   {
+    "title": "e-history.kz · Abylay Khan (Abilmansur)",
+    "url": "https://e-history.kz/en/prominent-figures/show/12717",
+    "locator": "«Chinese Emperor, Dzungarian Khong Tayiji, Central Asian rulers and Russian Empress Catherine II treated him as a Khan on the Middle Zhuz only».",
+    "locatorEn": "“Chinese Emperor, Dzungarian Khong Tayiji, Central Asian rulers and Russian Empress Catherine II treated him as a Khan on the Middle Zhuz only”."
+   }
+  ]
+ },
+ "person:KZABYLAI:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Abylay Khan (Abilmansur)",
+    "url": "https://e-history.kz/en/prominent-figures/show/12717",
+    "locator": "«ABYLAY, Abilmansur (1711 (in Russian sources — 1713) — 23.05.1781)».",
+    "locatorEn": "“ABYLAY, Abilmansur (1711 (in Russian sources — 1713) — 23.05.1781)”."
+   }
+  ]
+ },
+ "person:KZABYLAI:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Abylay Khan (Abilmansur)",
+    "url": "https://e-history.kz/en/prominent-figures/show/12717",
+    "locator": "«ABYLAY, Abilmansur (1711 (in Russian sources — 1713) — 23.05.1781)».",
+    "locatorEn": "“ABYLAY, Abilmansur (1711 (in Russian sources — 1713) — 23.05.1781)”."
+   }
+  ]
+ },
+ "person:KZKASYMSULTAN:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Kenesary Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12724",
+    "locator": "«Chingizid, the grandson of Khan Abylai. Father Kenesary-Kasim Sultan».",
+    "locatorEn": "“Chingizid, the grandson of Khan Abylai. Father Kenesary-Kasim Sultan”."
+   }
+  ]
+ },
+ "person:KZKENESARY:government:Kanato kazajo:1841:1847:Kan": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Kenesary Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12724",
+    "locator": "«the last khan of the Kazakh Khanate (1841-1847)».",
+    "locatorEn": "“the last khan of the Kazakh Khanate (1841-1847)”."
+   }
+  ]
+ },
+ "person:KZKENESARY:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Kenesary Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12724",
+    "locator": "«Chingizid, the grandson of Khan Abylai. Father Kenesary-Kasim Sultan».",
+    "locatorEn": "“Chingizid, the grandson of Khan Abylai. Father Kenesary-Kasim Sultan”."
+   }
+  ]
+ },
+ "person:KZKENESARY:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Kenesary Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12724",
+    "locator": "«Kenesary Kassymov (1802 near Mount Burabai, Kokshetau - 1847 Chukar Sengir hill near the river Karasu)».",
+    "locatorEn": "“Kenesary Kassymov (1802 near Mount Burabai, Kokshetau - 1847 Chukar Sengir hill near the river Karasu)”."
+   }
+  ]
+ },
+ "person:KZKENESARY:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "e-history.kz · Kenesary Khan",
+    "url": "https://e-history.kz/en/prominent-figures/show/12724",
+    "locator": "«Kenesary Kassymov (1802 near Mount Burabai, Kokshetau - 1847 Chukar Sengir hill near the river Karasu)».",
+    "locatorEn": "“Kenesary Kassymov (1802 near Mount Burabai, Kokshetau - 1847 Chukar Sengir hill near the river Karasu)”."
+   }
+  ]
+ }
+}

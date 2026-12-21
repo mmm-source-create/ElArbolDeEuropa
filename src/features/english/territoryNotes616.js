@@ -2,8 +2,10 @@ import {MAP_NOTES_642} from './mapVocabulary642.js';
 // 6.0.16 · English versions of the territory notes shared by many records (reviewed translations).
 // Notes not listed here are not shown in English until they are translated by hand.
 import duchies from '../../data/silesianDuchies.json' with {type:'json'};
+import {KAZAKH_KHANATE_NOTE,KAZAKH_KHANATE_NOTE_EN} from '../../content/territorios/kanatoKazajo.js';
 export const ENGLISH_TERRITORY_NOTES = {
  ...Object.fromEntries(duchies.map(d=>[d.note,d.noteEn])),
+ [KAZAKH_KHANATE_NOTE]:KAZAKH_KHANATE_NOTE_EN,
   ...MAP_NOTES_642,
   'Jurisdicción con fases fechadas y fuentes localizadas en la revisión de Iberia e Italia. Un cambio de gobernante, dependencia u ocupación no cambia por sí solo su identidad.':
     'A jurisdiction with dated phases and located sources in the Iberia and Italy review. A change of ruler, dependency or occupation does not by itself change its identity.',

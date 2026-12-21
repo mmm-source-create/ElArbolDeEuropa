@@ -45,6 +45,7 @@ export const TERRITORY_REGION={
  "Kanato de Astracán":6,
  "Kanato de Crimea":6,
  "Kanato de Kazán":6,
+ "Kanato kazajo":8,
  "Kanato de Siberia":6,
  "Livonia polaca":5,
  "Nueva Zembla":6,

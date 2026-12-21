@@ -1443,6 +1443,14 @@ const TERRITORIOS_BASE = Object.freeze({
       "Chipre"
     ]
   },
+  "Kanato kazajo": {
+    "clase": "gobierno",
+    "titulosDeGobierno": ["Kan"],
+    "naturaleza": "entidad",
+    "componentes": [],
+    "desde": 1465,
+    "nota": "Kanato fundado hacia 1465 por Kerei y Janibek en el valle del Chu. Desde el siglo XVIII sus janes gobiernan por separado el zhuz Menor, el Medio y el Mayor, y desde 1801 la Horda de Bukéi; los gobiernos de cada zhuz se anotan como ramas del kanato."
+  },
   "Georgia": {
     "clase": "reino",
     "naturaleza": "entidad",
