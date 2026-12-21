@@ -358,5 +358,17 @@
     "download": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Katharina_of_Austria%2C_margravine_of_Baden.jpg",
     "metadata": "https://commons.wikimedia.org/wiki/File:Katharina_of_Austria,_margravine_of_Baden.jpg",
     "reviewedAt": "2026-12-21"
+  },
+  "KZABULKHAIR": {
+    "cache": ".cache/portraits-v11b/KZABULKHAIR.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Abulkhair_Khan.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Abulkhair_Khan.jpg",
+    "reviewedAt": "2026-12-21"
+  },
+  "KZZHANGIRBOKEI": {
+    "cache": ".cache/portraits-v11b/KZZHANGIRBOKEI.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/7/70/Jangir-Kerei-khan.png",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Jangir-Kerei-khan.png",
+    "reviewedAt": "2026-12-21"
   }
 }

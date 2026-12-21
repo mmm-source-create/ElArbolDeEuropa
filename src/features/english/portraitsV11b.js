@@ -533,5 +533,22 @@ export const PORTRAITS_V11B_EN={
     "alt": "Catherine of Austria, Margravine of Baden, in the series of Habsburg portraits",
     "derechos": "Public domain",
     "institucion": "Kunsthistorisches Museum, Vienna"
+  },
+  "KZABULKHAIR": {
+    "tipo": "Engraving",
+    "obra": "Abulkhair Khan, after a drawing by John Castle",
+    "autor": "After John Castle",
+    "fecha": "Drawn in 1736; engraving published in 1784",
+    "alt": "Abulkhair Khan, after a drawing by John Castle",
+    "derechos": "Public domain",
+    "nota": "Castle, serving with the Orenburg expedition, drew the khan from life in 1736; the engraving accompanied the edition of his journal."
+  },
+  "KZZHANGIRBOKEI": {
+    "tipo": "Contemporary portrait",
+    "obra": "Zhangir-Kerei Khan",
+    "autor": "S. M. Vishnevsky",
+    "fecha": "Before 1845",
+    "alt": "Zhangir-Kerei Khan",
+    "derechos": "Public domain"
   }
 };

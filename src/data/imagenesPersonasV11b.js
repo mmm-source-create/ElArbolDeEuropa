@@ -833,5 +833,32 @@ export const PORTRAITS_V11B={
     "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Katharina_of_Austria,_margravine_of_Baden.jpg",
     "derechos": "Dominio público",
     "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "KZABULKHAIR": {
+    "archivo": "/personas-img/KZABULKHAIR_V11B.webp",
+    "encuadre": "50% 25%",
+    "tipo": "Grabado",
+    "obra": "Abulkhair Kan, según un dibujo de John Castle",
+    "autor": "Según John Castle",
+    "fecha": "Dibujo de 1736; grabado publicado en 1784",
+    "alt": "Abulkhair Kan, según un dibujo de John Castle",
+    "fuente": "Wikimedia Commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Abulkhair_Khan.jpg",
+    "derechos": "Dominio público",
+    "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "nota": "Castle, al servicio de la expedición de Orenburgo, dibujó al kan del natural en 1736; el grabado acompañó la edición de su diario."
+  },
+  "KZZHANGIRBOKEI": {
+    "archivo": "/personas-img/KZZHANGIRBOKEI_V11B.webp",
+    "encuadre": "50% 25%",
+    "tipo": "Retrato contemporáneo",
+    "obra": "Zhangir-Kerei Kan",
+    "autor": "S. M. Vishnevski",
+    "fecha": "Antes de 1845",
+    "alt": "Zhangir-Kerei Kan",
+    "fuente": "Wikimedia Commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Jangir-Kerei-khan.png",
+    "derechos": "Dominio público",
+    "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
   }
 };

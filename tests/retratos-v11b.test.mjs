@@ -9,9 +9,9 @@ import {IMAGE_VARIANTS} from '../src/data/imageVariants.js';
 import {PERSONAS} from '../src/data/personas.js';
 import SOURCES from '../scripts/assets/sources/portraits-v11b.json' with {type: 'json'};
 
-test('V11 (segunda ronda): 60 retratos con créditos en español e inglés, archivo y variantes', () => {
+test('V11 (segunda ronda): 62 retratos con créditos en español e inglés, archivo y variantes', () => {
   const ids = Object.keys(PORTRAITS_V11B);
-  assert.equal(ids.length, 60);
+  assert.equal(ids.length, 62);
   assert.deepEqual(Object.keys(PORTRAITS_V11B_EN).sort(), [...ids].sort());
   assert.deepEqual(Object.keys(SOURCES).sort(), [...ids].sort());
   const people = new Set(PERSONAS.map(p => p.id));
