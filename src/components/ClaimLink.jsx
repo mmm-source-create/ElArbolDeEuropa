@@ -19,7 +19,7 @@ export default function EntityEvidence({data,house=false,en=false}){
   const events=data.eventEvidence||[];
   if(!arms&&!events.length)return null;
   return <div className="entity-evidence">
-    {arms && <section className="public-content-card">
+    {arms && <section className="public-content-card" id="armas">
       <h2>{en?'History of the arms':'Historia de las armas'}</h2>
       {arms.map(([key,es,english,title,url,loc,locEn])=><article key={key} id={'evidence-arms-'+key}>
         <p>{en?english:es}</p>
@@ -28,9 +28,9 @@ export default function EntityEvidence({data,house=false,en=false}){
       </article>)}
     </section>}
     {!!events.length && <details className="public-content-card" suppressHydrationWarning>
-      <summary>{en?'Related events and sources':'Acontecimientos relacionados y fuentes'} ({events.length})</summary>
+      <summary>{en?'Related events and sources':'Acontecimientos relacionados y fuentes'} <small>{events.length}</small></summary>
       {events.map(item=><article key={item.id} id={'evidence-event-'+item.id}>
-        <h3><a href={item.path}>{item.name}</a> · {item.year}</h3>
+        <h3><a href={item.path}>{item.name}</a><span>{item.year}</span></h3>
         <p>{item.text}</p>
         <small><a href={item.source.url}>{item.source.titulo}</a> · {item.source.localizador}</small>
         <ClaimLink anchor={'evidence-event-'+item.id} en={en} pending/>

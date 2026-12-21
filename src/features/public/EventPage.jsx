@@ -84,16 +84,16 @@ export default function EventPage({data, locale = 'es'}) {
         {data.secciones.map((part, index) => <section key={part.titulo} id={`evidence-section-${index+1}`}>
           <h2 id={data.consecuencias?.some(c=>c.section===index)?'consecuencias':undefined}>{part.titulo}</h2>
           <p><Linked parts={sectionParts[index]}/></p>
-          {part.year && <div className="event-page-actions">
+          {part.year && <div className="event-page-actions event-section-maps">
             {[part.year-1,part.year,part.year+1].map(y=><a key={y} className="event-page-map" href={`/${locale}?atlas=1&escena=europa&anio=${y}`}>{tr('Mapa','Map')} · {y}</a>)}
           </div>}
           {!!part.fuentes?.length && <p className="public-long-bio-refs">{tr('Fuentes:', 'Sources:')} {part.fuentes.map((n, i) => data.fuentes[n] && <React.Fragment key={n}>{i > 0 && ' · '}<a href={data.fuentes[n].url} target="_blank" rel="noreferrer">{data.fuentes[n].titulo}</a></React.Fragment>)}</p>}
-          <details><summary>{tr('Pasajes y enlace permanente','Source passages and permalink')}</summary>
+          <details className="event-passages"><summary>{tr('Pasajes y enlace permanente','Source passages and permalink')}</summary>
             {part.fuentes.map(n=><p key={n}><a href={data.fuentes[n].url}>{data.fuentes[n].titulo}</a> · {data.fuentes[n].localizador}</p>)}
             <ClaimLink anchor={`evidence-section-${index+1}`} en={en} pending/>
           </details>
         </section>)}
-        {data.pacto && <p><a href={data.pacto.path}>{data.pacto.nombre} →</a></p>}
+        {data.pacto && <p className="event-page-actions event-section-maps"><a className="event-page-map" href={data.pacto.path}>{data.pacto.nombre} →</a></p>}
         {data.consecuencias?.filter(c=>c.section==null&&!c.phase).map((c,i) => <section id={i===0 ? "consecuencias" : undefined} key={c.url}>
           <h2>{tr('Consecuencias políticas', 'Political consequences')}</h2>
           <p>{c.texto}</p>
@@ -102,10 +102,10 @@ export default function EventPage({data, locale = 'es'}) {
         </section>)}
       </article>
       <aside className="event-page-side">
-        {!data.matrimonio && !!data.personas?.length && <section className="public-content-card"><h2>{tr('Protagonistas', 'People involved')}</h2><div className="event-page-people">{data.personas.map(p => <React.Fragment key={p.id}><PersonaMiniCard persona={p} compact locale={locale}/>{data.roles?.[p.id] && <small>{data.roles[p.id]}</small>}</React.Fragment>)}</div></section>}
+        {!data.matrimonio && !!data.personas?.length && <section className="public-content-card"><h2>{tr('Protagonistas', 'People involved')}</h2><div className="event-page-people">{data.personas.map(p => <React.Fragment key={p.id}><PersonaMiniCard persona={p} compact locale={locale}/>{data.roles?.[p.id] && <small className="event-role">{data.roles[p.id]}</small>}</React.Fragment>)}</div></section>}
         {!!data.dinastias?.length && <section className="public-content-card"><h2>{tr('Casas', 'Houses')}</h2><ul>{data.dinastias.map(d => <li key={d.path}><a href={d.path}>{d.nombre}{d.es ? ' · ES' : ''}</a></li>)}</ul></section>}
         {!!data.territorios?.length && <section className="public-content-card"><h2>{tr('Territorios', 'Territories')}</h2><ul>{data.territorios.map(t => <li key={t.path}><a href={t.path}>{t.nombre}{t.es ? ' · ES' : ''}</a></li>)}</ul></section>}
-        {!!data.historias?.length && <section className="public-content-card"><h2>{tr('En las historias', 'In the stories')}</h2><ul>{data.historias.map(h => <li key={h.path}><a href={h.path}>{h.titulo}</a>{h.capitulo && <small> · {h.capitulo}</small>}</li>)}</ul></section>}
+        {!!data.historias?.length && <section className="public-content-card"><h2>{tr('En las historias', 'In the stories')}</h2><ul>{data.historias.map(h => <li key={h.path}><a href={h.path}>{h.titulo}</a>{h.capitulo && <small>{h.capitulo}</small>}</li>)}</ul></section>}
       </aside>
     </div>
     <section className="public-content-card event-page-sources"><h2>{tr('Fuentes', 'Sources')}</h2><ul>

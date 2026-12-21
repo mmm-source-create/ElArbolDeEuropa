@@ -36,3 +36,4 @@
 
 .story-card-meta{display:flex;flex-direction:column;align-items:flex-start;gap:6px}.story-card-meta>.story-collection-tags{margin:0}.story-card-meta>span{color:var(--eade-gold);font-size:var(--fs-2xs,10px);font-weight:800;letter-spacing:.6px;text-transform:uppercase}
 
+.story-chapter-event{margin:22px 0 0}.story-chapter-event .public-event-chip small{font-size:var(--fs-2xs,10px);letter-spacing:.3px;text-transform:uppercase}

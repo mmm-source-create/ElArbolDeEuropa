@@ -63,13 +63,14 @@
 .event-page-steps a:hover{text-decoration:underline;text-underline-offset:3px}
 .event-page .public-long-bio-refs a{text-decoration-color:color-mix(in srgb,currentColor 45%,transparent)}
 @media(max-width:600px){.event-page-head .event-page-actions{margin:20px 0 4px}.event-page-actions .event-page-map{flex:1 1 auto;justify-content:center}.event-page-steps{gap:14px}}
-.event-highlights,.marriage-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin:16px 0 24px; }
+.event-highlights,.marriage-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin:16px 0 24px; align-items:start; }
+.event-highlights { grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr)); }
 .event-highlights section,.marriage-pair > div { margin:0; min-width:0; }
 .event-highlights a,.marriage-pair .public-content-card > a:not(:first-child) {
  display:block; padding:8px 0; color:var(--eade-wine); line-height:1.45; text-decoration:none;
 }
 .event-highlights a:hover,.marriage-pair a:hover { text-decoration:underline; }
-.event-highlights a span { font-variant-numeric:tabular-nums; color:var(--eade-muted); margin-right:6px; }
+.event-highlights a span { font:700 var(--fs-sm,12px) var(--eade-sans); font-variant-numeric:tabular-nums; color:var(--eade-gold); margin-right:8px; }
 .event-marriage { margin:30px auto; max-width:900px; }
 .event-marriage > h2 { font:600 1.5rem/1.2 var(--eade-serif); text-align:center; }
 .marriage-pair h3 { margin:14px 0 0; padding-top:12px; border-top:1px solid var(--eade-border); color:var(--eade-muted); font:650 .8rem var(--eade-sans); }
@@ -86,3 +87,18 @@
 .event-page-actions { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; }
 .event-page-text #consecuencias { scroll-margin-top:9rem; }
 .marriage-related a { color:var(--eade-wine); }
+
+/* Revisión estética V10: mapas por sección, pasajes, papeles y enlaces de pacto con los estilos del resto de la ficha. */
+.event-page-actions.event-section-maps { justify-content:flex-start; margin:12px 0 4px; }
+.event-section-maps .event-page-map { height:32px; padding:0 13px; font-size:12px; }
+.event-passages { margin:8px 0 18px; padding-top:8px; border-top:1px solid var(--eade-border); font:400 var(--fs-sm,12px)/1.55 var(--eade-sans); color:var(--eade-muted); }
+.event-passages > summary { cursor:pointer; color:var(--eade-wine); font:650 var(--fs-sm,12px) var(--eade-sans); }
+.event-passages > summary::marker { font-size:.8em; }
+.event-passages p { margin:6px 0; font:inherit; color:inherit; }
+.public-site .event-passages p a { color:var(--eade-wine); text-decoration-color:color-mix(in srgb,currentColor 45%,transparent); text-underline-offset:3px; }
+.event-page-text > section > .claim-link { margin-top:6px; }
+.event-page-people .event-role { display:block; margin:-2px 0 6px 4px; color:var(--eade-muted); font:500 var(--fs-xs,11px)/1.4 var(--eade-sans); }
+.marriage-phases a:not(.phase-source) { text-decoration:none; }
+.marriage-phases a:not(.phase-source):hover { text-decoration:underline; }
+.event-page-side .public-content-card>ul>li:has(small){flex-basis:100%}
+.event-page-side .public-content-card>ul>li>small{display:block;margin:4px 0 0 14px;font:500 var(--fs-xs,11px)/1.4 var(--eade-sans)}

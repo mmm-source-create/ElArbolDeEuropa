@@ -74,7 +74,7 @@ const chapterEvents={
 function ChapterEvent({id,locale}){
   const route=id&&eventRouteById(id);
   if(!route)return null;
-  return <p><a className="public-link" href={eventPath(route,locale)}>
-    {locale==='en'?'Related event':'Acontecimiento relacionado'} · {chapterEvents[id][locale==='en'?1:0]} →
+  return <p className="story-chapter-event"><a className="public-event-chip" href={eventPath(route,locale)}>
+    <small>{locale==='en'?'Related event':'Acontecimiento relacionado'}</small>{chapterEvents[id][locale==='en'?1:0]} <ArrowRight size={13} aria-hidden="true"/>
   </a></p>;
 }
