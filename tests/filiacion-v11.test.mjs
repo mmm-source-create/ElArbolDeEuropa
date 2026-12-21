@@ -11,7 +11,7 @@ const byId = new Map(PERSONAS.map(p => [p.id, p]));
 
 test('V11.3: every review names an existing claim, is reviewed and cites a bilingual passage', () => {
   const entries = Object.entries(LOTE.revisiones);
-  assert.ok(entries.length >= 25, `${entries.length} reviews`);
+  assert.ok(entries.length >= 34, `${entries.length} reviews`);
   for (const [key, review] of entries) {
     const [, id] = key.split(':');
     const claim = personClaims(byId.get(id)).find(c => c.id === key);
