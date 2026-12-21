@@ -62,18 +62,28 @@ for (const person of people) {
     const result = await api({action: 'wbsearchentities', search: name, language, uselang: language, type: 'item', limit: '10'});
     for (const hit of result.search || []) candidates.add(hit.id);
   }
+  // Si la búsqueda por etiqueta no da con nadie, búsqueda de texto completo entre seres humanos.
+  if (!candidates.size || !(await acceptedOf(person, candidates)).length) {
+    for (const [name] of person.searches) {
+      const result = await api({action: 'query', list: 'search', srsearch: `${name} haswbstatement:P31=Q5`, srlimit: '8', srprop: ''});
+      for (const hit of result.query?.search || []) candidates.add(hit.title);
+    }
+  }
+  const accepted = await acceptedOf(person, candidates);
+  if (accepted.length !== 1) { rejected[accepted.length ? 'ambiguous' : 'notFound']++; continue; }
+  const entity = entities.get(accepted[0]);
+  const first = property => values(entity, property)[0];
+  out[person.id] = Object.fromEntries(Object.entries({wikidata: accepted[0], gnd: first('P227'), viaf: first('P214'), bnf: first('P268'), dbe: first('P4459')}).filter(([, v]) => v));
+}
+async function acceptedOf(person, candidates) {
   await load([...candidates]);
-  const accepted = [...candidates].filter(qid => {
+  return [...candidates].filter(qid => {
     const entity = entities.get(qid);
     if (!values(entity, 'P31').some(v => v.id === 'Q5')) return false;
     const b = years(entity, 'P569'), d = years(entity, 'P570');
     if (!b.length || !d.length) return false;
     return b.some(y => Math.abs(y - person.nac) <= (person.nacAprox ? 2 : 1)) && d.some(y => Math.abs(y - person.muer) <= (person.muerAprox ? 2 : 1));
   });
-  if (accepted.length !== 1) { rejected[accepted.length ? 'ambiguous' : 'notFound']++; continue; }
-  const entity = entities.get(accepted[0]);
-  const first = property => values(entity, property)[0];
-  out[person.id] = Object.fromEntries(Object.entries({wikidata: accepted[0], gnd: first('P227'), viaf: first('P214'), bnf: first('P268'), dbe: first('P4459')}).filter(([, v]) => v));
 }
 // Un mismo elemento no puede quedar asignado a dos fichas (ni a una ya identificada en la 8.5.1).
 const taken = new Map(Object.entries(known).map(([id, v]) => [v.wikidata, id]));
