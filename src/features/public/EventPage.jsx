@@ -1,3 +1,4 @@
+import {uniqueSources, canonicalSourceIndex, uniqueIndexes} from '../../content/uniqueSources.js';
 // 8.1.0 · The page of an event (/es/evento/<slug>, /en/event/<slug>) and the index of all events
 // (/es/eventos, /en/events). Static HTML, like the day pages: the date with its calendar and source, a link to
 // the map of its year and to the page of its day, the explanation with links to the people it names, its
@@ -52,6 +53,9 @@ function Marriage({data, locale, tr}) {
 
 export default function EventPage({data, locale = 'es'}) {
   const en = locale === 'en', tr = (es, english) => en ? english : es;
+  // Sections cite sources by position: repeated addresses point at their first entry, with every passage kept.
+  const canonical = canonicalSourceIndex(data.fuentes);
+  const passages = (refs, n) => [...new Set(refs.filter(k => canonical[k] === n).map(k => data.fuentes[k]?.localizador).filter(Boolean))].join(' · ');
   usePublicMeta(catalogMeta(data.slug, data));
   const [summaryParts, ...sectionParts] = linkedParts([data.resumen, ...data.secciones.map(part => part.texto)], data.enlaces);
   const [, month, day] = (data.fecha?.valor || '').split('-').map(Number);
@@ -84,16 +88,16 @@ export default function EventPage({data, locale = 'es'}) {
         {data.secciones.map((part, index) => <section key={part.titulo} id={`evidence-section-${index+1}`}>
           <h2 id={data.consecuencias?.some(c=>c.section===index)?'consecuencias':undefined}>{part.titulo}</h2>
           <p><Linked parts={sectionParts[index]}/></p>
-          {part.year && <div className="event-page-actions">
+          {part.year && <div className="event-page-actions event-section-maps">
             {[part.year-1,part.year,part.year+1].map(y=><a key={y} className="event-page-map" href={`/${locale}?atlas=1&escena=europa&anio=${y}`}>{tr('Mapa','Map')} · {y}</a>)}
           </div>}
-          {!!part.fuentes?.length && <p className="public-long-bio-refs">{tr('Fuentes:', 'Sources:')} {part.fuentes.map((n, i) => data.fuentes[n] && <React.Fragment key={n}>{i > 0 && ' · '}<a href={data.fuentes[n].url} target="_blank" rel="noreferrer">{data.fuentes[n].titulo}</a></React.Fragment>)}</p>}
-          <details><summary>{tr('Pasajes y enlace permanente','Source passages and permalink')}</summary>
-            {part.fuentes.map(n=><p key={n}><a href={data.fuentes[n].url}>{data.fuentes[n].titulo}</a> · {data.fuentes[n].localizador}</p>)}
+          {!!part.fuentes?.length && <p className="public-long-bio-refs">{tr('Fuentes:', 'Sources:')} {uniqueIndexes(part.fuentes, canonical).map((n, i) => data.fuentes[n] && <React.Fragment key={n}>{i > 0 && ' · '}<a href={data.fuentes[n].url} target="_blank" rel="noreferrer">{data.fuentes[n].titulo}</a></React.Fragment>)}</p>}
+          <details className="event-passages"><summary>{tr('Pasajes y enlace permanente','Source passages and permalink')}</summary>
+            {uniqueIndexes(part.fuentes, canonical).map(n=>data.fuentes[n] && <p key={n}><a href={data.fuentes[n].url}>{data.fuentes[n].titulo}</a> · {passages(part.fuentes, n)}</p>)}
             <ClaimLink anchor={`evidence-section-${index+1}`} en={en} pending/>
           </details>
         </section>)}
-        {data.pacto && <p><a href={data.pacto.path}>{data.pacto.nombre} →</a></p>}
+        {data.pacto && <p className="event-page-actions event-section-maps"><a className="event-page-map" href={data.pacto.path}>{data.pacto.nombre} →</a></p>}
         {data.consecuencias?.filter(c=>c.section==null&&!c.phase).map((c,i) => <section id={i===0 ? "consecuencias" : undefined} key={c.url}>
           <h2>{tr('Consecuencias políticas', 'Political consequences')}</h2>
           <p>{c.texto}</p>
@@ -102,15 +106,14 @@ export default function EventPage({data, locale = 'es'}) {
         </section>)}
       </article>
       <aside className="event-page-side">
-        {!data.matrimonio && !!data.personas?.length && <section className="public-content-card"><h2>{tr('Protagonistas', 'People involved')}</h2><div className="event-page-people">{data.personas.map(p => <React.Fragment key={p.id}><PersonaMiniCard persona={p} compact locale={locale}/>{data.roles?.[p.id] && <small>{data.roles[p.id]}</small>}</React.Fragment>)}</div></section>}
+        {!data.matrimonio && !!data.personas?.length && <section className="public-content-card"><h2>{tr('Protagonistas', 'People involved')}</h2><div className="event-page-people">{data.personas.map(p => <React.Fragment key={p.id}><PersonaMiniCard persona={p} compact locale={locale}/>{data.roles?.[p.id] && <small className="event-role">{data.roles[p.id]}</small>}</React.Fragment>)}</div></section>}
         {!!data.dinastias?.length && <section className="public-content-card"><h2>{tr('Casas', 'Houses')}</h2><ul>{data.dinastias.map(d => <li key={d.path}><a href={d.path}>{d.nombre}{d.es ? ' · ES' : ''}</a></li>)}</ul></section>}
         {!!data.territorios?.length && <section className="public-content-card"><h2>{tr('Territorios', 'Territories')}</h2><ul>{data.territorios.map(t => <li key={t.path}><a href={t.path}>{t.nombre}{t.es ? ' · ES' : ''}</a></li>)}</ul></section>}
-        {!!data.historias?.length && <section className="public-content-card"><h2>{tr('En las historias', 'In the stories')}</h2><ul>{data.historias.map(h => <li key={h.path}><a href={h.path}>{h.titulo}</a>{h.capitulo && <small> · {h.capitulo}</small>}</li>)}</ul></section>}
+        {!!data.historias?.length && <section className="public-content-card"><h2>{tr('En las historias', 'In the stories')}</h2><ul>{data.historias.map(h => <li key={h.path}><a href={h.path}>{h.titulo}</a>{h.capitulo && <small>{h.capitulo}</small>}</li>)}</ul></section>}
       </aside>
     </div>
     <section className="public-content-card event-page-sources"><h2>{tr('Fuentes', 'Sources')}</h2><ul>
-      {data.fechaFuente && <li><a href={data.fechaFuente.url} target="_blank" rel="noreferrer">{data.fechaFuente.titulo}</a>{data.fechaFuente.localizador && <small> · {data.fechaFuente.localizador}</small>}</li>}
-      {data.fuentes.map(f => <li key={f.url}><a href={f.url} target="_blank" rel="noreferrer">{f.titulo}</a>{f.localizador && <small> · {f.localizador}</small>}</li>)}
+      {uniqueSources([data.fechaFuente, ...data.fuentes]).map(f => <li key={f.url}><a href={f.url} target="_blank" rel="noreferrer">{f.titulo}</a>{f.localizador && <small> · {f.localizador}</small>}</li>)}
     </ul></section>
     <nav className="event-page-steps" aria-label={tr('Otros acontecimientos', 'Other events')}>
       {data.anterior ? <a href={data.anterior.path} rel="prev">← {data.anterior.nombre} ({data.anterior.anio})</a> : <span/>}

@@ -8,17 +8,19 @@ export default function Institutions({person,place,en=false}){
  const items=institutions.filter(i=>person?[i.holder,i.governor,i.claimant].includes(person):i.places.includes(place));
  if(!items.length)return null;
  const k=en?1:0,lang=en?'en':'es';
- return <details className="public-content-card entity-evidence" suppressHydrationWarning>
-   <summary>{en?'Crown and government':'Corona y gobierno'} ({items.length})</summary>
+ return <details className="public-content-card entity-evidence" id="corona-gobierno" suppressHydrationWarning>
+   <summary>{en?'Crown and government':'Corona y gobierno'} <small>{items.length}</small></summary>
    {items.map(i=>{
      const id='evidence-'+i.kind+'-'+i.years[0];
      return <article id={id} key={id}>
        <h3>{headings[i.kind][k]} · {i.years.join('–')} · {en?places[i.places[0]]:i.places[0]}</h3>
-       {[[i.holder,'Titular','Sovereign'],[i.governor,'Gobierno efectivo','Effective rule'],[i.claimant,'Pretendiente','Claimant']].map(([who,es,english])=>who&&<div key={es}>{en?english:es} · <a href={`/${lang}?atlas=1&familia=${who}`}>{names[who][k]}</a></div>)}
-       {i.electors&&<div>{en?'Electors':'Electores'} · {i.electors[k]}</div>}
+       <div className="institution-roles">
+         {[[i.holder,'Titular','Sovereign'],[i.governor,'Gobierno efectivo','Effective rule'],[i.claimant,'Pretendiente','Claimant']].map(([who,es,english])=>who&&<span key={es}>{en?english:es} · <a href={`/${lang}?atlas=1&familia=${who}`}>{names[who][k]}</a></span>)}
+         {i.electors&&<span>{en?'Electors':'Electores'} · <b>{i.electors[k]}</b></span>}
+       </div>
        <p>{i.text[k]}</p>
-       {i.years.map(y=><a key={y} href={`/${lang}?atlas=1&escena=europa&anio=${y}`}>{en?'Map':'Mapa'} · {y} → </a>)}
-       {[i.source,i.endSource].filter(Boolean).map(s=><p key={s[1]}><small><a href={s[1]}>{s[0]}</a> · {s[2+k]}</small></p>)}
+       <div className="institution-maps">{i.years.map(y=><a key={y} href={`/${lang}?atlas=1&escena=europa&anio=${y}`}>{en?'Map':'Mapa'} · {y} →</a>)}</div>
+       {[i.source,i.endSource].filter(Boolean).map(s=><small key={s[1]}><a href={s[1]}>{s[0]}</a> · {s[2+k]}</small>)}
        <ClaimLink anchor={id} en={en} checked/>
      </article>
    })}
