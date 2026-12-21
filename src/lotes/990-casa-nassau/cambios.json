@@ -1,0 +1,139 @@
+{
+ "WILLIAMSILENT": {
+  "reinos": [
+   "Nassau",
+   "Países Bajos",
+   "Orange"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Países Bajos",
+    "desde": 1572,
+    "hasta": 1584,
+    "titulo": "Estatúder",
+    "clase": "estatuderato",
+    "condicion": "gobierno delegado",
+    "ambito": "Provincias con comisiones fechadas: Holanda, Utrecht, Zelanda",
+    "nota": "Cargo provincial delegado por los Estados, con ámbitos y fechas personales documentados; no soberanía hereditaria sobre toda la República ni las provincias españolas."
+   },
+   {
+    "territorio": "Orange",
+    "desde": 1544,
+    "hasta": 1584,
+    "titulo": "Príncipe",
+    "clase": "principado",
+    "condicion": "efectivo",
+    "nota": "Hereda en 1544 de su primo Renato de Chalon el principado de Orange, en el Ródano, y los bienes de Breda; asesinado en Delft el 10 de julio de 1584."
+   }
+  ]
+ },
+ "PHILIPWILLIAMORANGE": {
+  "reinos": [
+   "Países Bajos",
+   "Orange"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Orange",
+    "desde": 1584,
+    "hasta": 1618,
+    "titulo": "Príncipe",
+    "clase": "principado",
+    "condicion": "efectivo",
+    "nota": "Príncipe de Orange a la muerte de su padre, aunque cautivo en España desde 1568 hasta 1595; muere en Bruselas el 28 de febrero de 1618."
+   }
+  ]
+ },
+ "MAURICEORANGE": {
+  "reinos": [
+   "Países Bajos",
+   "Orange"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Países Bajos",
+    "desde": 1585,
+    "hasta": 1625,
+    "titulo": "Estatúder",
+    "clase": "estatuderato",
+    "condicion": "gobierno delegado",
+    "ambito": "Provincias con comisiones fechadas: Drente, Groninga, Güeldres, Holanda, Overijssel, Utrecht, Zelanda",
+    "nota": "Cargo provincial delegado por los Estados, con ámbitos y fechas personales documentados; no soberanía hereditaria sobre toda la República ni las provincias españolas."
+   },
+   {
+    "territorio": "Orange",
+    "desde": 1618,
+    "hasta": 1625,
+    "titulo": "Príncipe",
+    "clase": "principado",
+    "condicion": "efectivo",
+    "nota": "Príncipe de Orange desde la muerte de su medio hermano Felipe Guillermo en 1618; muere en La Haya el 23 de abril de 1625."
+   }
+  ]
+ },
+ "FREDERICKHENRYORANGE": {
+  "reinos": [
+   "Países Bajos",
+   "Orange"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Países Bajos",
+    "desde": 1625,
+    "hasta": 1647,
+    "titulo": "Estatúder",
+    "clase": "estatuderato",
+    "condicion": "gobierno delegado",
+    "ambito": "Provincias con comisiones fechadas: Drente, Groninga, Güeldres, Holanda, Overijssel, Utrecht, Zelanda",
+    "nota": "Cargo provincial delegado por los Estados, con ámbitos y fechas personales documentados; no soberanía hereditaria sobre toda la República ni las provincias españolas."
+   },
+   {
+    "territorio": "Orange",
+    "desde": 1625,
+    "hasta": 1647,
+    "titulo": "Príncipe",
+    "clase": "principado",
+    "condicion": "efectivo",
+    "nota": "Hereda de su medio hermano Mauricio en 1625; muere en 1647."
+   }
+  ]
+ },
+ "WILLIAM2ORANGE": {
+  "reinos": [
+   "Países Bajos",
+   "Orange"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Países Bajos",
+    "desde": 1647,
+    "hasta": 1650,
+    "titulo": "Estatúder",
+    "clase": "estatuderato",
+    "condicion": "gobierno delegado",
+    "ambito": "Provincias con comisiones fechadas: Drente, Groninga, Güeldres, Holanda, Overijssel, Utrecht, Zelanda",
+    "nota": "Cargo provincial delegado por los Estados, con ámbitos y fechas personales documentados; no soberanía hereditaria sobre toda la República ni las provincias españolas."
+   },
+   {
+    "territorio": "Orange",
+    "desde": 1647,
+    "hasta": 1650,
+    "titulo": "Príncipe",
+    "clase": "principado",
+    "condicion": "efectivo",
+    "nota": "Sucede a su padre Federico Enrique en 1647; muere en 1650."
+   }
+  ]
+ },
+ "JOHN1DILL": {
+  "muer": 1328
+ },
+ "JOHN7SIEGEN": {
+  "nac": 1561,
+  "muer": 1623
+ },
+ "GEORGDILL": {
+  "nac": 1562,
+  "muer": 1623
+ }
+}
