@@ -1,0 +1,340 @@
+{
+ "person:CARLOS1ANJ:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Provence",
+    "url": "https://fmg.ac/Projects/MedLands/PROVENCE.htm",
+    "locator": "MedLands: «CHARLES de France Comte d'Anjou et de Maine, son of LOUIS VIII King of France & Infanta doña Blanca de Castilla»",
+    "locatorEn": "MedLands: “CHARLES de France Comte d'Anjou et de Maine, son of LOUIS VIII King of France & Infanta doña Blanca de Castilla”"
+   }
+  ]
+ },
+ "person:AMEDEO8SAB:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "MedLands: «AMEDEE de Savoie, son of AMEDEE VII \"le Comte Rouge\" Comte de Savoie & his wife Bonne de Berry»",
+    "locatorEn": "MedLands: “AMEDEE de Savoie, son of AMEDEE VII \"le Comte Rouge\" Comte de Savoie & his wife Bonne de Berry”"
+   }
+  ]
+ },
+ "person:RENATOANJOU:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «RENE d'Anjou, son of LOUIS II Duc d'Anjou & his wife Infanta doña Violante de Aragón»",
+    "locatorEn": "MedLands: “RENE d'Anjou, son of LOUIS II Duc d'Anjou & his wife Infanta doña Violante de Aragón”"
+   }
+  ]
+ },
+ "person:CRISTINADIN:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «daughter of CHRISTIAN II King of Denmark, King of Norway & his wife Isabel Archduchess of Austria, Infanta of Spain (1521-Tortona 10 Dec 1590)»",
+    "locatorEn": "MedLands: “daughter of CHRISTIAN II King of Denmark, King of Norway & his wife Isabel Archduchess of Austria, Infanta of Spain (1521-Tortona 10 Dec 1590)”"
+   }
+  ]
+ },
+ "person:JUAN1BORG:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Burgundy",
+    "url": "https://fmg.ac/Projects/MedLands/BURGUNDY.htm",
+    "locator": "MedLands: «JEAN de Bourgogne, son of PHILIPPE II \"le Hardi\" Duke of Burgundy & his wife Marguerite III Ctss of Flanders»",
+    "locatorEn": "MedLands: “JEAN de Bourgogne, son of PHILIPPE II \"le Hardi\" Duke of Burgundy & his wife Marguerite III Ctss of Flanders”"
+   }
+  ]
+ },
+ "person:JUAN1BORG:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Burgundy",
+    "url": "https://fmg.ac/Projects/MedLands/BURGUNDY.htm",
+    "locator": "MedLands: «JEAN de Bourgogne, son of PHILIPPE II \"le Hardi\" Duke of Burgundy & his wife Marguerite III Ctss of Flanders»",
+    "locatorEn": "MedLands: “JEAN de Bourgogne, son of PHILIPPE II \"le Hardi\" Duke of Burgundy & his wife Marguerite III Ctss of Flanders”"
+   }
+  ]
+ },
+ "person:CARLOS6FRA:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, France, Capetian kings",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm",
+    "locator": "MedLands: «CHARLES de France, son of CHARLES V \"le Sage\" King of France & his wife Jeanne de Bourbon (Hôtel de Saint-Pol, Paris 3 Dec 1368»",
+    "locatorEn": "MedLands: “CHARLES de France, son of CHARLES V \"le Sage\" King of France & his wife Jeanne de Bourbon (Hôtel de Saint-Pol, Paris 3 Dec 1368”"
+   }
+  ]
+ },
+ "person:ENRIQ4ING:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, England, kings 1066-1603",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLAND,%20Kings%201066-1603.htm",
+    "locator": "MedLands: «HENRY \"of Bolingbroke\", son of JOHN \"of Gaunt\" Duke of Lancaster & his first wife Blanche of Lancaster»",
+    "locatorEn": "MedLands: “HENRY \"of Bolingbroke\", son of JOHN \"of Gaunt\" Duke of Lancaster & his first wife Blanche of Lancaster”"
+   }
+  ]
+ },
+ "person:EDUARDO4ING:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, England, kings 1066-1603",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLAND,%20Kings%201066-1603.htm",
+    "locator": "MedLands: «EDWARD of York, son of RICHARD Duke of York & his wife Cecily Neville (Rouen 28 Apr 1442»",
+    "locatorEn": "MedLands: “EDWARD of York, son of RICHARD Duke of York & his wife Cecily Neville (Rouen 28 Apr 1442”"
+   }
+  ]
+ },
+ "person:FEDERICO2SIC:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sicily (Naples)",
+    "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+    "locator": "MedLands: «FEDERIGO I King of Trinacria [Sicily], son of PEDRO III King of Aragon & his wife Constanza of Sicily [Hohenstaufen] (Barcelona 1272-Palermo 25 Jun 1337»",
+    "locatorEn": "MedLands: “FEDERIGO I King of Trinacria [Sicily], son of PEDRO III King of Aragon & his wife Constanza of Sicily [Hohenstaufen] (Barcelona 1272-Palermo 25 Jun 1337”"
+   }
+  ]
+ },
+ "person:LADI1:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «WŁADISŁAW of Poland Prince of Kujavia, son of KAZIMIERZ I Prince of Kujavia, Łęczyca and Sieradz [Piast] & his third wife Euphrosyne von Oppeln [Piast]»",
+    "locatorEn": "MedLands: “WŁADISŁAW of Poland Prince of Kujavia, son of KAZIMIERZ I Prince of Kujavia, Łęczyca and Sieradz [Piast] & his third wife Euphrosyne von Oppeln [Piast]”"
+   }
+  ]
+ },
+ "person:INESBORGBORBON:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Burgundy",
+    "url": "https://fmg.ac/Projects/MedLands/BURGUNDY.htm",
+    "locator": "MedLands: «AGNES de Bourgogne (1407-Château de Moulins, Allier 1 Dec 1476»",
+    "locatorEn": "MedLands: “AGNES de Bourgogne (1407-Château de Moulins, Allier 1 Dec 1476”"
+   }
+  ]
+ },
+ "person:INESBORGBORBON:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Burgundy",
+    "url": "https://fmg.ac/Projects/MedLands/BURGUNDY.htm",
+    "locator": "MedLands: «AGNES de Bourgogne (1407-Château de Moulins, Allier 1 Dec 1476»",
+    "locatorEn": "MedLands: “AGNES de Bourgogne (1407-Château de Moulins, Allier 1 Dec 1476”"
+   }
+  ]
+ },
+ "person:KONRAD1MAZ:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "approximate",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «KONRAD ([1187/88]-31 Aug 1247)»",
+    "locatorEn": "MedLands: “KONRAD ([1187/88]-31 Aug 1247)”"
+   }
+  ]
+ },
+ "person:KONRAD1MAZ:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «KONRAD ([1187/88]-31 Aug 1247)»",
+    "locatorEn": "MedLands: “KONRAD ([1187/88]-31 Aug 1247)”"
+   }
+  ]
+ },
+ "person:LESZEKBLANCO:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «LESZEK ([1186/87]-killed in battle 23 Nov 1227)»",
+    "locatorEn": "MedLands: “LESZEK ([1186/87]-killed in battle 23 Nov 1227)”"
+   }
+  ]
+ },
+ "person:CASIMIRO2POL:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "approximate",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «KAZIMIERZ (1138-5 May 1194)» (año sin día ni mes)",
+    "locatorEn": "MedLands: “KAZIMIERZ (1138-5 May 1194)” (year without day or month)"
+   }
+  ]
+ },
+ "person:MIESZKO3POL:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "approximate",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «MIESZKO ([1126/27]-13 Mar 1202)»",
+    "locatorEn": "MedLands: “MIESZKO ([1126/27]-13 Mar 1202)”"
+   }
+  ]
+ },
+ "person:LESZEKNEGRO:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "approximate",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «LESZEK ([1240/42]-30 Sep 1288)»",
+    "locatorEn": "MedLands: “LESZEK ([1240/42]-30 Sep 1288)”"
+   }
+  ]
+ },
+ "person:CASIM1KUY:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "approximate",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «KAZIMIERZ ([1211]-14 Nov 1267)»",
+    "locatorEn": "MedLands: “KAZIMIERZ ([1211]-14 Nov 1267)”"
+   }
+  ]
+ },
+ "person:CASIM1KUY:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «KAZIMIERZ ([1211]-14 Nov 1267)»",
+    "locatorEn": "MedLands: “KAZIMIERZ ([1211]-14 Nov 1267)”"
+   }
+  ]
+ },
+ "person:FRED1PRUSSIA:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie (NDB/ADB) · Friedrich I.",
+    "url": "https://www.deutsche-biographie.de/pnd118535730.html",
+    "locator": "Deutsche Biographie: «M Prn. Luise Henriette v. Oranien († 1667)»",
+    "locatorEn": "Deutsche Biographie: “M Prn. Luise Henriette v. Oranien († 1667)”"
+   }
+  ]
+ },
+ "person:JOHNSIGBRAND:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie (NDB/ADB) · Johann Sigismund",
+    "url": "https://www.deutsche-biographie.de/pnd117677337.html",
+    "locator": "Deutsche Biographie: «M Katharina († 1602), T d. Mgf. Johann v. B.-Küstrin»",
+    "locatorEn": "Deutsche Biographie: “M Katharina († 1602), T d. Mgf. Johann v. B.-Küstrin”"
+   }
+  ]
+ },
+ "person:ERICOPOMERANIA:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie (NDB/ADB) · Erich I.",
+    "url": "https://www.deutsche-biographie.de/pnd119446359.html",
+    "locator": "Deutsche Biographie: «Genealogie V Hzg. Wartislaw VII. v. Pommern-Stolp»",
+    "locatorEn": "Deutsche Biographie: “Genealogie V Hzg. Wartislaw VII. v. Pommern-Stolp”"
+   }
+  ]
+ },
+ "person:CRISTIAN1NORD:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie (NDB/ADB) · Christian I.",
+    "url": "https://www.deutsche-biographie.de/pnd12939159X.html",
+    "locator": "Deutsche Biographie: «Genealogie V Gf. Dietrich der Glückliche v. Oldenburg u. Delmenhorst († 1440); M Heilwig v. Schleswig-Holstein († 1436)»",
+    "locatorEn": "Deutsche Biographie: “Genealogie V Gf. Dietrich der Glückliche v. Oldenburg u. Delmenhorst († 1440); M Heilwig v. Schleswig-Holstein († 1436)”"
+   }
+  ]
+ },
+ "person:CRISTIAN1NORD:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie (NDB/ADB) · Christian I.",
+    "url": "https://www.deutsche-biographie.de/pnd12939159X.html",
+    "locator": "Deutsche Biographie: «Genealogie V Gf. Dietrich der Glückliche v. Oldenburg u. Delmenhorst († 1440); M Heilwig v. Schleswig-Holstein († 1436)»",
+    "locatorEn": "Deutsche Biographie: “Genealogie V Gf. Dietrich der Glückliche v. Oldenburg u. Delmenhorst († 1440); M Heilwig v. Schleswig-Holstein († 1436)”"
+   }
+  ]
+ }
+}
