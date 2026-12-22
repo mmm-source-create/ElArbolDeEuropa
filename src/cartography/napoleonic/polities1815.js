@@ -36,9 +36,9 @@ export const NAPOLEONIC_POLITIES = Object.freeze({
   brunswick: {base: 'Brunswick', labelEn: 'Brunswick-Wolfenbüttel', color: 'hsl(147.3 48.0% 52.0%)', territories: ['Brunswick', 'Principado de Brunswick-Wolfenbüttel']},
   oldenburg: {base: 'Oldenburg', labelEn: 'Oldenburg', color: 'hsl(279.39 48% 50%)'},
   bremen: {base: 'Bremen', labelEn: 'City of Bremen', color: '#c0504d'},
-  lubeck: {base: 'Lubeck', labelEn: 'Imperial city of Lübeck', color: '#c0504d'},
+  lubeck: {label: 'Ciudad libre de Lübeck', labelEn: 'Free city of Lübeck', color: '#EA2A8A', kind: 'sovereign'},
   hamburgo: {base: 'Hamburg', labelEn: 'City of Hamburg', color: '#c0504d'},
-  francfort: {base: 'Frankfurt', labelEn: 'Imperial city of Frankfurt', color: '#c0504d'},
+  francfort: {label: 'Ciudad libre de Fráncfort', labelEn: 'Free city of Frankfurt', color: '#E543A7', kind: 'sovereign'},
   'hannover-1800': {base: 'Hanover', labelEn: 'Great Britain, Scotland, Ireland and Hanover', color: '#7A4F3B'},
   baviera: {base: 'Munich', labelEn: 'Bavaria and the Palatinate', color: '#69c4c4'},
   wurttemberg: {base: 'Stuttgart', labelEn: 'Württemberg', color: '#8A684C'},
@@ -46,7 +46,7 @@ export const NAPOLEONIC_POLITIES = Object.freeze({
   'hesse-darmstadt': {base: 'Darmstadt', labelEn: 'Hesse-Darmstadt', color: '#80634D'},
   sajonia: {base: 'Dresden', labelEn: 'Saxony', color: SAXONY},
   'mecklenburgo-schwerin': {base: 'Schwerin', labelEn: 'Mecklenburg-Schwerin', color: '#6D7151'},
-  nassau: {base: 'Wiesbaden', labelEn: 'Nassau-Idstein and Nassau-Usingen', color: '#b26b25'},
+  nassau: {label: 'Ducado de Nassau', labelEn: 'Duchy of Nassau', color: '#70c2ad', kind: 'sovereign'},
 
   // 7.0.1: the union of Great Britain and Ireland in force on 1 January 1801; Hanover stays apart.
   'reino-unido': {label: 'Reino Unido de Gran Bretaña e Irlanda', labelEn: 'United Kingdom of Great Britain and Ireland',
@@ -190,6 +190,8 @@ export const NAPOLEONIC_POLITIES = Object.freeze({
 
   'horda-bukei': {label: 'Horda de Bukéi', labelEn: 'Bukey Horde', color: KAZAKH_KHANATE_COLOR, kind: 'dependency',
     overlord: 'rusia', outsideEmpire: true, territories: ['Kanato kazajo']},
+
+  'kanato-kokand': {label: 'Kanato de Kokand', labelEn: 'Khanate of Kokand', color: '#3E7C8A', kind: 'sovereign', outsideEmpire: true},
 
   // The Mediterranean.
   'ocupacion-espana': {label: 'España en guerra: José I y las Juntas', labelEn: 'Spain at war: Joseph I and the Juntas',

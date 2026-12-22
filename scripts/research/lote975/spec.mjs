@@ -26,8 +26,6 @@ const cast = q('CAST'), port = q('PORT'), pol = q('POL'), hun = q('HUN'), sil = 
 export const LOTE = {carpeta: '975-entorno-juan1-gran-polonia', titulo: 'Juan I de Castilla y las familias de Boleslao el Piadoso y Yolanda de Hungría',
   grupoFuentes: 'Juan I de Castilla; Gran Polonia y Hungría (siglo XIII)', revisado: '2026-12-17'};
 
-const gKonradBrand = [{territorio: 'Brandeburgo', desde: 1266, hasta: 1304, titulo: 'Margrave', clase: 'margraviato', condicion: 'corregente',
-  nota: 'Sucede a su padre hacia 1266–1267 como margrave de Brandeburgo, en gobierno conjunto con sus hermanos; muere en 1304.'}];
 const notes = (govs, en) => Object.fromEntries(govs.map((g, i) => [g.nota, en[i]]));
 const key = g => `government:${g.territorio}:${g.desde}:${g.hasta}:${g.titulo}`;
 
@@ -261,7 +259,7 @@ export const PEOPLE = [
   {
     id: 'KONSTANCJAPREM',
     persona: {nombre: 'Constanza de Gran Polonia', dinastia: 'Piast', reinos: ['Polonia', 'Brandeburgo'], titulo: 'Consorte', aliases: ['Konstancja wielkopolska', 'Constance of Greater Poland', 'Konstanze von Polen'],
-      nac: 1245, nacAprox: true, muer: 1281, padre: 'PREM1', madre: 'ISABSILPREM', conyuges: ['KONRADBRAND'], muerFecha: '1281-10-08'},
+      nac: 1245, nacAprox: true, muer: 1281, padre: 'PREM1', madre: 'ISABSILPREM', conyuges: ['CONRADO1BRAND'], muerFecha: '1281-10-08'},
     en: {name: 'Constance of Greater Poland', role: 'Margravine of Brandenburg'},
     notesEn: {},
     resumen: 'Hija de Premislao I de Gran Polonia y sobrina de Boleslao el Piadoso, se casó en 1260 con Conrado de Brandeburgo y llevó en dote tierras junto al Warta. Su hijo fue el margrave Juan de Brandeburgo.',
@@ -273,26 +271,11 @@ export const PEOPLE = [
       father: [pol('KONSTANCJA ([1245/46]-8 Oct 1281)', 'names " Constanciam filiam Primizlai ducis " as wife of " Conradum [filium Iohannis] ", specifying that her dowry was " magna parte terre iuxta Wartam "')],
       mother: [bra('KONSTANCJA of Poland, daughter of PRZEMYSŁ I Prince of Poznan, Kalisch and Gniezien [Piast] & his wife Elisabeth von Schlesien [Piast] ([1245/46]-8 Oct 1281)')],
       death: [pol('KONSTANCJA ([1245/46]-8 Oct 1281)')],
-      'spouse:KONRADBRAND': [pol('m (Papal dispensation 4 o 19 Dec 1255, Zantoch 1260) KONRAD von Brandenburg, son of JOHANN I Markgraf von Brandenburg & his first wife Sophie of Denmark')],
+      'spouse:CONRADO1BRAND': [pol('m (Papal dispensation 4 o 19 Dec 1255, Zantoch 1260) KONRAD von Brandenburg, son of JOHANN I Markgraf von Brandenburg & his first wife Sophie of Denmark')],
     },
   },
-  {
-    id: 'KONRADBRAND',
-    persona: {nombre: 'Conrado de Brandeburgo', dinastia: 'Ascania', reinos: ['Brandeburgo'], titulo: 'Margrave', aliases: ['Konrad von Brandenburg', 'Konrad I of Brandenburg', 'Conrado I de Brandeburgo'],
-      nac: 1240, nacAprox: true, muer: 1304, padre: 'JUAN1BRAND', conyuges: ['KONSTANCJAPREM'], gobiernos: gKonradBrand},
-    en: {name: 'Konrad of Brandenburg', role: 'Margrave of Brandenburg'},
-    notesEn: notes(gKonradBrand, ['Succeeds his father in about 1266–1267 as Margrave of Brandenburg, ruling jointly with his brothers; dies in 1304.']),
-    resumen: 'Hijo de Juan I de Brandeburgo, fue margrave de Brandeburgo con sus hermanos desde 1266–1267. En 1260 se casó con Constanza de Gran Polonia, sobrina de Boleslao el Piadoso, y murió en Schwedt en 1304.',
-    summary: 'A son of John I of Brandenburg, he was Margrave of Brandenburg with his brothers from 1266–1267. In 1260 he married Constance of Greater Poland, niece of Bolesław the Pious, and died at Schwedt in 1304.',
-    part: ['Un margrave ascanio en la frontera polaca', 'An Ascanian margrave on the Polish border',
-      'Nació entre 1236 y 1245, hijo de Juan I de Brandeburgo y de Sofía de Dinamarca. En 1260 se casó en Santok con Constanza de Gran Polonia, hija de Premislao I de Gran Polonia, que le aportó tierras junto al Warta. Hacia 1266–1267 sucedió a su padre como margrave de Brandeburgo, en un gobierno conjunto con sus hermanos y con su primo Otón, con quien en 1292 concedía privilegios a la ciudad de Königsberg en la Nueva Marca. Murió en Schwedt en 1304 y fue enterrado en el monasterio de Chorin; su hijo Juan heredó su parte del margraviato.',
-      'He was born between 1236 and 1245, the son of John I of Brandenburg and Sophia of Denmark. In 1260 he married, at Santok, Constance of Greater Poland, daughter of Przemysł I of Greater Poland, who brought him lands along the Warta. In about 1266–1267 he succeeded his father as Margrave of Brandenburg, in joint rule with his brothers and with his cousin Otto, with whom in 1292 he granted privileges to the town of Königsberg in the Neumark. He died at Schwedt in 1304 and was buried in Chorin Abbey; his son John inherited his share of the margraviate.'],
-    reviews: {
-      father: [bra('KONRAD von Brandenburg ([1236/45]-Schwedt [15 Mar/21 May] 1304, bur Kloster Chorin)', 'names (in order) " IohannemOttonemConradumEricum " as sons of " Iohannes " and his wife Sophia')],
-      [key(gKonradBrand[0])]: [bra('He succeeded his father in [1266/67] as KONRAD joint Markgraf von Brandenburg, jointly with his brothers', 'KONRAD von Brandenburg ([1236/45]-Schwedt [15 Mar/21 May] 1304, bur Kloster Chorin)')],
-      'spouse:KONSTANCJAPREM': [bra('m (Papal dispensation 4 o 19 Dec 1255, Zantoch 1260) KONSTANCJA of Poland, daughter of PRZEMYSŁ I Prince of Poznan, Kalisch and Gniezien')],
-    },
-  },
+  // V12: Conrado de Brandeburgo was a duplicate of CONRADO1BRAND (personas.js). His birth, aliases and marriage
+  // moved there; the batch only links Constance to him, and his reviews in revisiones.json were renamed by hand.
   {
     id: 'LUTGARDAMECK',
     persona: {nombre: 'Lutgarda de Mecklemburgo', dinastia: 'Mecklemburgo', reinos: ['Polonia'], titulo: 'Consorte', aliases: ['Luitgard von Mecklenburg', 'Lukarda', 'Ludgarda meklemburska', 'Luitgard of Mecklenburg'],

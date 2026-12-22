@@ -1,0 +1,272 @@
+{
+ "FEDERICO2SUABIA": {
+  "name": "Frederick II, Duke of Swabia",
+  "role": "Duke of Swabia",
+  "nickname": "the One-Eyed",
+  "aliases": [
+   "Friedrich II. von Schwaben",
+   "Federico el Tuerto",
+   "Frederick II, Duke of Swabia"
+  ],
+  "resumen": "Duque de Suabia desde 1105 y sobrino del emperador Enrique V, fue el padre de Federico Barbarroja y de Berta de Suabia, duquesa de Lorena.",
+  "summary": "Duke of Swabia from 1105 and a nephew of Emperor Henry V, he was the father of Frederick Barbarossa and of Bertha of Swabia, duchess of Lorraine.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Swabia",
+    "url": "https://fmg.ac/Projects/MedLands/SWABIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El Tuerto de Staufen",
+    "The One-Eyed of Staufen",
+    "Nació en 1090, hijo del duque Federico I de Suabia y de Inés, hija del emperador Enrique IV. Sucedió a su padre en 1105 y en 1116 fue regente de Alemania; su tío Enrique V lo consideró su sucesor y le dejó los bienes de la casa salia. Hacia 1120 se casó con Judit de Baviera, madre de Federico I del Sacro Imperio y de Berta de Suabia; tras enviudar volvió a casarse con Inés de Saarbrücken. Murió en Alzey en abril de 1147 y fue enterrado en la abadía de Walburg.",
+    "He was born in 1090, the son of Duke Frederick I of Swabia and of Agnes, daughter of Emperor Henry IV. He succeeded his father in 1105 and in 1116 was regent of Germany; his uncle Henry V regarded him as his successor and left him the properties of the Salian house. Around 1120 he married Judith of Bavaria, mother of Frederick I of the Holy Roman Empire and of Bertha of Swabia; once widowed he married Agnes of Saarbrücken. He died at Alzey in April 1147 and was buried at Walburg Abbey."
+   ]
+  ]
+ },
+ "JUDITBAVSUABIA": {
+  "name": "Judith of Bavaria",
+  "role": "Duchess consort of Swabia",
+  "aliases": [
+   "Judith von Bayern",
+   "Judith of Bavaria"
+  ],
+  "resumen": "Hija del duque Enrique el Negro de Baviera, de la casa güelfa, fue duquesa de Suabia como esposa de Federico II y madre de Federico Barbarroja.",
+  "summary": "The daughter of Duke Henry the Black of Bavaria, of the Welf house, she was duchess of Swabia as the wife of Frederick II and the mother of Frederick Barbarossa.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Swabia",
+    "url": "https://fmg.ac/Projects/MedLands/SWABIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Una güelfa entre los Staufen",
+    "A Welf among the Staufen",
+    "Hija de Enrique el Negro, duque de Baviera, y de Wulfhilda de Sajonia, la Historia Welforum la nombra la primera de sus cuatro hijas y dice que se casó con «Federico, duque de los suabos». La boda, hacia 1120, unió a las dos casas que después se disputarían el Imperio. Fue madre de Federico I del Sacro Imperio, nacido en 1122, y de Berta de Suabia, esposa de Mateo I de Lorena. Murió el 22 de febrero de 1130 o 1131 y fue enterrada en Walburg, en Alsacia.",
+    "The daughter of Henry the Black, duke of Bavaria, and Wulfhild of Saxony, she is named by the Historia Welforum as the first of their four daughters, married to “Frederick, duke of the Swabians”. The marriage, around 1120, joined the two houses that would later contend for the Empire. She was the mother of Frederick I of the Holy Roman Empire, born in 1122, and of Bertha of Swabia, wife of Matthias I of Lorraine. She died on 22 February 1130 or 1131 and was buried at Walburg in Alsace."
+   ]
+  ]
+ },
+ "KNUDLAVARD": {
+  "name": "Canute Lavard",
+  "role": "Duke of Schleswig",
+  "aliases": [
+   "Knud Lavard",
+   "Canute Lavard",
+   "San Canuto Lavard"
+  ],
+  "resumen": "Hijo del rey Erico I de Dinamarca y señor de Jutlandia del Sur, fue asesinado en 1131 por su primo Magnus; su hijo póstumo fue el rey Valdemar I.",
+  "summary": "A son of King Eric I of Denmark and lord of South Jutland, he was murdered in 1131 by his cousin Magnus; his posthumous son was King Valdemar I.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El señor de Jutlandia",
+    "The lord of Jutland",
+    "Nació en Roskilde hacia 1096, hijo legítimo del rey Erico I el Bueno. Su tío, el rey Niels, lo nombró en 1115 conde de Jutlandia del Sur (Schleswig), donde defendió la frontera frente a los eslavos y llegó a titularse rey de los abodritas. Hacia 1116 se casó con Ingeborg de Kiev, hija del gran príncipe Mstislav. El 7 de enero de 1131 lo asesinó su primo Magnus en el bosque de Haraldsted, cerca de Ringsted. Su hijo Valdemar I de Dinamarca nació días después.",
+    "He was born at Roskilde around 1096, the legitimate son of King Eric I the Good. His uncle King Niels made him count of South Jutland (Schleswig) in 1115, where he defended the border against the Slavs and came to call himself king of the Obotrites. Around 1116 he married Ingeborg of Kiev, daughter of Grand Prince Mstislav. On 7 January 1131 he was murdered by his cousin Magnus in the Haraldsted forest near Ringsted. His son Valdemar I of Denmark was born days later."
+   ]
+  ]
+ },
+ "INGEBORGKIEV": {
+  "name": "Ingeborg of Kiev",
+  "role": "Duchess consort of Schleswig",
+  "aliases": [
+   "Ingeborg Mstislavna",
+   "Ingeborg of Kiev"
+  ],
+  "resumen": "Hija del gran príncipe Mstislav I de Kiev, se casó con Canuto Lavard y fue madre del rey Valdemar I de Dinamarca.",
+  "summary": "The daughter of Grand Prince Mstislav I of Kiev, she married Canute Lavard and was the mother of King Valdemar I of Denmark.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Madre de Valdemar",
+    "Mother of Valdemar",
+    "Hija de Mstislav I Vladímirovich, gran príncipe de Kiev, y de Cristina de Suecia, las sagas nórdicas la llaman hija de «Harald», el nombre escandinavo de su padre. Su tía materna Margarita, reina de Dinamarca, concertó su boda con Canuto Lavard hacia 1116. Una carta de 1194–1195 la nombra madre del rey Valdemar I de Dinamarca, que nació en enero de 1131, días después de la muerte de su padre. Seguía viva después de 1131.",
+    "The daughter of Mstislav I Vladimirovich, grand prince of Kiev, and Christina of Sweden, she is called a daughter of “Harald”, her father’s Scandinavian name, in the Norse sagas. Her maternal aunt Margaret, queen of Denmark, arranged her marriage to Canute Lavard around 1116. A charter of 1194–1195 names her as the mother of King Valdemar I of Denmark, born in January 1131, days after his father’s death. She was still alive after 1131."
+   ]
+  ]
+ },
+ "EDUVIGESANHALT": {
+  "name": "Hedwig of Anhalt",
+  "role": "Duchess consort of Legnica",
+  "aliases": [
+   "Hedwig von Anhalt",
+   "Jadwiga anhalcka",
+   "Hedwig of Anhalt"
+  ],
+  "resumen": "Hija del conde Enrique I de Anhalt, fue la primera esposa de Boleslao II de Legnica y madre de Enrique V de Legnica y de Bolko I de Świdnica.",
+  "summary": "The daughter of Count Henry I of Anhalt, she was the first wife of Bolesław II of Legnica and the mother of Henry V of Legnica and Bolko I of Świdnica.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Anhalt",
+    "url": "https://fmg.ac/Projects/MedLands/ANHALT.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Una Ascania en Silesia",
+    "An Ascanian in Silesia",
+    "La Cronica Principum Saxonie la nombra entre las hijas del conde Enrique de Anhalt y dice que se casó con «Bolizslaus dux Slesie», Boleslao II de Legnica; la boda se celebró en 1242. Fue madre de Enrique V de Legnica, nacido hacia 1248, y de Bolko I de Świdnica. Los epitafios de los duques de Silesia fechan su muerte el 21 de diciembre de 1259 y la llaman esposa del duque de Legnica e hija del conde de Anhalt; fue enterrada en la iglesia de los dominicos de Legnica.",
+    "The Cronica Principum Saxonie names her among the daughters of Count Henry of Anhalt and says she married “Bolizslaus dux Slesie”, Bolesław II of Legnica; the marriage took place in 1242. She was the mother of Henry V of Legnica, born around 1248, and of Bolko I of Świdnica. The epitaphs of the dukes of Silesia date her death to 21 December 1259 and call her the wife of the duke of Legnica and daughter of the count of Anhalt; she was buried in the Dominican church at Legnica."
+   ]
+  ]
+ },
+ "MARGARITASAJWITT": {
+  "name": "Margaret of Saxe-Wittenberg",
+  "role": "Duchess consort of Brunswick-Lüneburg",
+  "aliases": [
+   "Margareta von Sachsen-Wittenberg",
+   "Margaret of Saxe-Wittenberg"
+  ],
+  "resumen": "Hija del elector Wenceslao de Sajonia, fue esposa de Bernardo I de Brunswick-Luneburgo y madre de los duques Otón el Cojo y Federico II.",
+  "summary": "The daughter of Elector Wenceslaus of Saxony, she was the wife of Bernard I of Brunswick-Lüneburg and the mother of Dukes Otto the Lame and Frederick II.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Dos hermanas para dos hermanos",
+    "Two sisters for two brothers",
+    "Hija de Wenceslao, elector de Sajonia, y de Cecilia de Carrara, la crónica de Botho cuenta que los hermanos Federico y Bernardo de Brunswick se casaron con dos hijas del duque Wenceslao, y que la menor, Margarita, fue la esposa de Bernardo I de Brunswick-Luneburgo. Fue madre de Otón el Cojo y de Federico II de Brunswick-Luneburgo, que gobernaron después Luneburgo. Murió el 12 de junio de 1418 y fue enterrada en San Miguel de Luneburgo.",
+    "The daughter of Wenceslaus, elector of Saxony, and Cecilia of Carrara, she is recorded by Botho’s chronicle as one of two daughters of Duke Wenceslaus married to the brothers Frederick and Bernard of Brunswick, the younger, Margaret, becoming the wife of Bernard I of Brunswick-Lüneburg. She was the mother of Otto the Lame and of Frederick II of Brunswick-Lüneburg, who later ruled Lüneburg. She died on 12 June 1418 and was buried at St Michael’s in Lüneburg."
+   ]
+  ]
+ },
+ "ADELAIDAHABSOPAVA": {
+  "name": "Adelaide of Habsburg, Duchess of Opava",
+  "role": "Duchess consort of Opava",
+  "aliases": [
+   "Adelheid von Habsburg",
+   "Adelaide of Habsburg"
+  ],
+  "resumen": "Pariente del rey Rodolfo I de Habsburgo, fue esposa de Nicolás I de Opava y madre de Nicolás II; la fuente aún no ha confirmado su filiación.",
+  "summary": "A relative of King Rudolf I of Habsburg, she was the wife of Nicholas I of Opava and the mother of Nicholas II; her parentage is not yet confirmed by the source.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La duquesa de Opava",
+    "The duchess of Opava",
+    "MedLands la presenta como sobrina de Rodolfo I de Habsburgo, sin nombrar a su padre, y advierte de que aún no se ha encontrado la fuente primaria que confirme su filiación y su matrimonio. Se casó con Nicolás I de Opava, hijo ilegítimo de Otakar II de Bohemia, y tuvo tres hijos; el mayor, Nicolás II de Opava, nacido hacia 1288, recibió el ducado de manos del rey de Bohemia en 1318. Murió en 1313.",
+    "MedLands presents her as a niece of Rudolf I of Habsburg, without naming her father, and notes that the primary source confirming her parentage and marriage has not yet been found. She married Nicholas I of Opava, an illegitimate son of Ottokar II of Bohemia, and had three children; the eldest, Nicholas II of Opava, born around 1288, received the duchy from the king of Bohemia in 1318. She died in 1313."
+   ]
+  ]
+ },
+ "MAGNUS1BRUN": {
+  "name": "Magnus I of Brunswick",
+  "role": "Duke of Brunswick",
+  "nickname": "the Pious",
+  "aliases": [
+   "Magnus der Fromme",
+   "Magnus I of Brunswick",
+   "Magnus the Pious"
+  ],
+  "resumen": "Duque de Brunswick desde 1318 junto con sus hermanos y solo en Brunswick desde 1345, fue el padre de Magnus II de Brunswick-Luneburgo.",
+  "summary": "Duke of Brunswick from 1318 jointly with his brothers and alone in Brunswick from 1345, he was the father of Magnus II of Brunswick-Lüneburg.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El Piadoso",
+    "The Pious",
+    "Hijo de Alberto II el Gordo, duque de Brunswick en Gotinga y Brunswick, y de Riquilda de Werle, nació hacia 1304. Sucedió a su padre en 1318 en un gobierno común con sus hermanos Otón y Ernesto; tras la muerte de Otón, él y Ernesto se repartieron las tierras y Magnus quedó en 1345 como duque en Brunswick. Se casó con Sofía de Brandeburgo, duquesa de Brunswick, hija de Enrique I de Brandeburgo, y tuvo nueve hijos, entre ellos Magnus II de Brunswick-Luneburgo. Murió en 1369 y fue enterrado en San Miguel de Luneburgo.",
+    "The son of Albert II the Fat, duke of Brunswick at Göttingen and Brunswick, and Richza of Werle, he was born around 1304. He succeeded his father in 1318, ruling jointly with his brothers Otto and Ernest; after Otto’s death he and Ernest divided their lands, and in 1345 Magnus became duke in Brunswick. He married Sophia of Brandenburg, Duchess of Brunswick, daughter of Henry I of Brandenburg, and had nine children, among them Magnus II of Brunswick-Lüneburg. He died in 1369 and was buried at St Michael’s in Lüneburg."
+   ]
+  ]
+ },
+ "SOFIABRANDBRUN": {
+  "name": "Sophia of Brandenburg, Duchess of Brunswick",
+  "role": "Duchess consort of Brunswick",
+  "aliases": [
+   "Sophie von Brandenburg",
+   "Sophia of Brandenburg, Duchess of Brunswick"
+  ],
+  "resumen": "Hija de Enrique I de Brandeburgo, el Sin Tierra, fue duquesa de Brunswick como esposa de Magnus I y madre de Magnus II.",
+  "summary": "The daughter of Henry I of Brandenburg, the Landless, she was duchess of Brunswick as the wife of Magnus I and the mother of Magnus II.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Una Ascania en Brunswick",
+    "An Ascanian in Brunswick",
+    "Nació en 1300, hija de Enrique I de Brandeburgo, llamado el Sin Tierra, y de Inés de Baviera. Se casó con Magnus I de Brunswick, con quien tuvo nueve hijos; el segundo, Magnus II de Brunswick-Luneburgo, nació hacia 1328 y llegó a gobernar Brunswick y Luneburgo. Murió hacia 1356.",
+    "She was born in 1300, the daughter of Henry I of Brandenburg, called the Landless, and Agnes of Bavaria. She married Magnus I of Brunswick, with whom she had nine children; the second, Magnus II of Brunswick-Lüneburg, was born around 1328 and came to rule Brunswick and Lüneburg. She died around 1356."
+   ]
+  ]
+ },
+ "CATALINAANHALTBRUN": {
+  "name": "Catherine of Anhalt, Duchess of Brunswick",
+  "role": "Duchess consort of Brunswick-Lüneburg",
+  "aliases": [
+   "Katharina von Anhalt",
+   "Catherine of Anhalt, Duchess of Brunswick"
+  ],
+  "resumen": "Hija del príncipe Bernardo III de Anhalt-Bernburg, fue esposa de Magnus II de Brunswick-Luneburgo y madre de los duques Bernardo I y Enrique el Clemente.",
+  "summary": "The daughter of Prince Bernard III of Anhalt-Bernburg, she was the wife of Magnus II of Brunswick-Lüneburg and the mother of Dukes Bernard I and Henry the Mild.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Madre de doce hijos",
+    "Mother of twelve",
+    "Hija de Bernardo III, príncipe de Anhalt-Bernburg, y de su segunda esposa, Matilde de Anhalt, se casó con Magnus II de Brunswick-Luneburgo, con quien tuvo doce hijos; entre ellos, Bernardo I de Brunswick-Luneburgo y Enrique el Clemente, que se repartieron después las tierras de la casa. Viuda en 1373, entre 1373 y 1374 se casó con Alberto III de Sajonia-Wittenberg, duque de Luneburgo. Murió el 30 de enero de 1390 y fue enterrada en San Miguel de Luneburgo.",
+    "The daughter of Bernard III, prince of Anhalt-Bernburg, and his second wife, Matilda of Anhalt, she married Magnus II of Brunswick-Lüneburg and had twelve children with him; among them Bernard I of Brunswick-Lüneburg and Henry the Mild, who later divided the lands of the house. Widowed in 1373, she married Albert III of Saxe-Wittenberg, duke of Lüneburg, in 1373–1374. She died on 30 January 1390 and was buried at St Michael’s in Lüneburg."
+   ]
+  ]
+ },
+ "SOFIAPOMBRUN": {
+  "name": "Sophia of Pomerania, Duchess of Brunswick",
+  "role": "Duchess consort of Brunswick-Lüneburg",
+  "aliases": [
+   "Sophie von Pommern",
+   "Sophia of Pomerania, Duchess of Brunswick"
+  ],
+  "resumen": "Hija del duque Wartislao VI de Pomerania-Wolgast, fue la primera esposa de Enrique el Clemente y madre de Guillermo I de Brunswick-Luneburgo.",
+  "summary": "The daughter of Duke Wartislaw VI of Pomerania-Wolgast, she was the first wife of Henry the Mild and the mother of William I of Brunswick-Lüneburg.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La duquesa de Wolgast",
+    "The duchess from Wolgast",
+    "Hija de Wartislao VI, duque de Pomerania-Wolgast, y de Ana de Mecklemburgo, la crónica de Botho cuenta que el duque Enrique, hijo de Magnus, se casó con «Sofía, hija del duque de Barth y Wolgast». De este matrimonio nacieron dos hijos: Catalina, que se casó con el margrave Federico de Meissen, y Guillermo I de Brunswick-Luneburgo, nacido en 1392. Murió el 28 de junio de 1406; tres años después su viudo, Enrique el Clemente, se casó con Margarita de Hesse.",
+    "The daughter of Wartislaw VI, duke of Pomerania-Wolgast, and Anna of Mecklenburg, she is recorded by Botho’s chronicle as “Sophia, daughter of the duke of Barth and Wolgast”, wife of Duke Henry, son of Magnus. Two children were born of the marriage: Catherine, who married Margrave Frederick of Meissen, and William I of Brunswick-Lüneburg, born in 1392. She died on 28 June 1406; three years later her widower, Henry the Mild, married Margaret of Hesse."
+   ]
+  ]
+ }
+}

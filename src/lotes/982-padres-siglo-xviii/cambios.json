@@ -1,0 +1,26 @@
+{
+ "KARLWILHFERDBRUNSWICK": {
+  "padre": "KARL1BRUN",
+  "madre": "PHILCHARLPRU"
+ },
+ "ERNST2SGA": {
+  "padre": "FRIED3SGA",
+  "madre": "LUISEDOROTHEASM",
+  "conyuges": [
+   "CHARLAMALIESGA"
+  ]
+ },
+ "AUGUSTSGA": {
+  "madre": "CHARLAMALIESGA"
+ },
+ "ERNSTFRIEDSCS": {
+  "padre": "FRANZJOSIASSCS",
+  "madre": "ANNASOPHIASCS",
+  "conyuges": [
+   "SOPHANTSCS"
+  ]
+ },
+ "FRANZSCS": {
+  "madre": "SOPHANTSCS"
+ }
+}

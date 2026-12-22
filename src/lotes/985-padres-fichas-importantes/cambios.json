@@ -1,0 +1,59 @@
+{
+ "FED1BARBARROJA": {
+  "padre": "FEDERICO2SUABIA",
+  "madre": "JUDITBAVSUABIA"
+ },
+ "BERTASUABIALOR": {
+  "padre": "FEDERICO2SUABIA",
+  "madre": "JUDITBAVSUABIA"
+ },
+ "VALDEMAR1DEN": {
+  "padre": "KNUDLAVARD",
+  "madre": "INGEBORGKIEV"
+ },
+ "ENRIQUE5LEGNICA": {
+  "madre": "EDUVIGESANHALT"
+ },
+ "BERN1BRUN": {
+  "madre": "CATALINAANHALTBRUN",
+  "conyuges": [
+   "MARGARITASAJWITT"
+  ]
+ },
+ "FED2BRUNLUN": {
+  "madre": "MARGARITASAJWITT"
+ },
+ "OTTOCOJOLUN": {
+  "madre": "MARGARITASAJWITT"
+ },
+ "NICOLAS1OPAVA": {
+  "conyuges": [
+   "ADELAIDAHABSOPAVA"
+  ]
+ },
+ "NICOLAS2OPAVA": {
+  "madre": "ADELAIDAHABSOPAVA"
+ },
+ "MAGNUS2BRUN": {
+  "padre": "MAGNUS1BRUN",
+  "madre": "SOFIABRANDBRUN",
+  "conyuges": [
+   "CATALINAANHALTBRUN"
+  ]
+ },
+ "ENRIQCLEMBRUN": {
+  "madre": "CATALINAANHALTBRUN",
+  "conyuges": [
+   "SOFIAPOMBRUN"
+  ]
+ },
+ "GUILL1BRUN": {
+  "madre": "SOFIAPOMBRUN"
+ },
+ "LUDOVICO1ETR": {
+  "madre": "MARIAAMALIAPARMA"
+ },
+ "NICOLASLORENA": {
+  "madre": "MARIABORBCALABRIA"
+ }
+}

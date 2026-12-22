@@ -1419,6 +1419,16 @@
       "source": "/historia/puertas-viena",
       "destination": "/es/historia/a-las-puertas-de-viena",
       "permanent": true
+    },
+    {
+      "source": "/es/persona/conrado-de-brandeburgo",
+      "destination": "/es/persona/conrado-i-de-brandeburgo",
+      "permanent": true
+    },
+    {
+      "source": "/en/person/konrad-of-brandenburg",
+      "destination": "/en/person/conrad-i-of-brandenburg",
+      "permanent": true
     }
   ]
 }

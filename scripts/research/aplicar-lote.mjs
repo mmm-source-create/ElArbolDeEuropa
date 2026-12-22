@@ -39,7 +39,8 @@ for (const link of LINKS) {
   const fields = {...(link.set || {})};
   for (const [k, extra] of Object.entries(link.add || {})) fields[k] = [...new Map([...(base[k] || []), ...extra]
     .map(value => [value && typeof value === 'object' ? JSON.stringify(Object.fromEntries(Object.entries(value).sort(([a],[b])=>a.localeCompare(b)))) : value, value])).values()];
-  cambios[link.id] = fields;
+  // A link with reviews only (its person is edited in a later batch's own files) adds no change.
+  if (Object.keys(fields).length) cambios[link.id] = fields;
 }
 write('cambios.json', cambios);
 write('lote.json', {titulo: LOTE.titulo, grupoFuentes: LOTE.grupoFuentes});

@@ -66,7 +66,7 @@ test('the additions are reproducible, measured SVG surfaces with independent dat
   const inventory = read('../data/cartography/location-inventory.json');
   const measured = read('../data/cartography/regional-extent-cells.json');
   const newIds = new Set(review.territories.flatMap(layer => layer.versions.flatMap(version => version.ids)));
-  assert.equal(newIds.size, 33);
+  assert.equal(newIds.size, 34);
   for (const id of newIds) {
     assert(inventory.cells.some(cell => cell.id === id && cell.visible && cell.area > 0), id);
     assert(measured.cells.some(cell => cell.id === id && cell.area > 0), id);
