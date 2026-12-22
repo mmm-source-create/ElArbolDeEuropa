@@ -262,6 +262,9 @@
     "texto": "El ejército francés ocupa Bouillon, y Luis XIV lo da a los La Tour d'Auvergne.",
     "text": "The French army occupies Bouillon, and Louis XIV gives it to the La Tour d'Auvergne family."
    }
+  ],
+  "sinEnlace": [
+   "Auvergne"
   ]
  },
  "Nemours": {
@@ -1531,8 +1534,8 @@
   "conEnlace": [
    "SULEIMAN1OSM"
   ],
-  "resumen": "Señorío veneciano en la más septentrional de las islas Cícladas. Marino Dandolo la ocupó en 1207, después de la caída de Constantinopla. Dependía del ducado del Archipiélago. La gobernaron las familias Dandolo, Sanudo, Zeno y Sommaripa, hasta que los turcos la conquistaron en el siglo XVI.",
-  "summary": "A Venetian lordship on the northernmost of the Cyclades islands. Marino Dandolo occupied it in 1207, after the fall of Constantinople. It depended on the duchy of the Archipelago. The Dandolo, Sanudo, Zeno and Sommaripa families ruled it, until the Turks conquered it in the 16th century.",
+  "resumen": "Señorío veneciano en la más septentrional de las islas Cícladas. Marino Dandolo la ocupó en 1207, después de que los cruzados tomaran Constantinopla. Dependía del ducado del Archipiélago. La gobernaron las familias Dandolo, Sanudo, Zeno y Sommaripa, hasta que los turcos la conquistaron en el siglo XVI.",
+  "summary": "A Venetian lordship on the northernmost of the Cyclades islands. Marino Dandolo occupied it in 1207, after the crusaders took Constantinople. It depended on the duchy of the Archipelago. The Dandolo, Sanudo, Zeno and Sommaripa families ruled it, until the Turks conquered it in the 16th century.",
   "historia": {
    "origen": "Los cruzados y Venecia se repartieron el Imperio bizantino en 1204. Marco Sanudo conquistó Naxos y las islas vecinas. Dandolo recibió Andros bajo su autoridad, pero los Sanudo acabaron por quitársela.",
    "gobierno": "La isla pasó por herencia a la familia Dalle Carceri. Pietro Zeno la recibió en 1384, y sus descendientes la gobernaron durante más de un siglo. Fue la época más brillante de la isla bajo los venecianos.",
@@ -1612,8 +1615,8 @@
    "STEFANDUSAN",
    "SKANDERBEG"
   ],
-  "resumen": "Estado griego que nació en el oeste de Grecia después de la caída de Constantinopla en 1204. Lo fundó Miguel Ángel Comneno, con capital en Arta. Teodoro, su hermano, llegó a coronarse emperador. Pasó después por manos de italianos, serbios y albaneses, hasta la conquista otomana.",
-  "summary": "A Greek state that arose in western Greece after the fall of Constantinople in 1204. Michael Angelos Komnenos founded it, with its capital at Arta. Theodore, his brother, went so far as to be crowned emperor. It later passed through the hands of Italians, Serbs and Albanians, until the Ottoman conquest.",
+  "resumen": "Estado griego que nació en el oeste de Grecia cuando los cruzados tomaron Constantinopla en 1204. Lo fundó Miguel Ángel Comneno, con capital en Arta. Teodoro, su hermano, llegó a coronarse emperador. Pasó después por manos de italianos, serbios y albaneses, hasta la conquista otomana.",
+  "summary": "A Greek state that arose in western Greece when the crusaders took Constantinople in 1204. Michael Angelos Komnenos founded it, with its capital at Arta. Theodore, his brother, went so far as to be crowned emperor. It later passed through the hands of Italians, Serbs and Albanians, until the Ottoman conquest.",
   "historia": {
    "origen": "Los cruzados se repartieron el Imperio bizantino, pero no pudieron ocuparlo entero. Miguel, pariente de los emperadores, reunió a los griegos del oeste entre el Adriático y los montes Pindo. Venecia se quedó con el puerto de Durazzo.",
    "gobierno": "Teodoro tomó Tesalónica y se hizo coronar emperador. Los búlgaros lo hicieron prisionero en 1230, y su Estado perdió fuerza. Los emperadores de Nicea fueron sus grandes rivales y recuperaron Constantinopla.",
