@@ -1,0 +1,1010 @@
+{
+ "person:MARIADURAZZOINF:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sicily (reyes de Sicilia y Nápoles)",
+    "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+    "locator": "MedLands: «King Charles III & his wife had three children» … «1. MARIE di Durazzo (1369-1381, bur Naples, San Lorenzo Maggiore)»",
+    "locatorEn": "MedLands: “King Charles III & his wife had three children” … “1. MARIE di Durazzo (1369-1381, bur Naples, San Lorenzo Maggiore)”"
+   }
+  ]
+ },
+ "person:MARIADURAZZOINF:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sicily (reyes de Sicilia y Nápoles)",
+    "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+    "locator": "MedLands: «King Charles III & his wife had three children» … «1. MARIE di Durazzo (1369-1381, bur Naples, San Lorenzo Maggiore)»",
+    "locatorEn": "MedLands: “King Charles III & his wife had three children” … “1. MARIE di Durazzo (1369-1381, bur Naples, San Lorenzo Maggiore)”"
+   }
+  ]
+ },
+ "person:JAIME2MARCHE:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sicily (reyes de Sicilia y Nápoles)",
+    "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+    "locator": "MedLands: «JACQUES II de Bourbon Comte de la Marche et de Castres, son of JEAN I de Bourbon Comte de la Marche et de Vendôme & his wife Catherine Ctss de Vendôme et de Castre»",
+    "locatorEn": "MedLands: “JACQUES II de Bourbon Comte de la Marche et de Castres, son of JEAN I de Bourbon Comte de la Marche et de Vendôme & his wife Catherine Ctss de Vendôme et de Castre”"
+   }
+  ]
+ },
+ "person:JAIME2MARCHE:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sicily (reyes de Sicilia y Nápoles)",
+    "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+    "locator": "MedLands: «son of JEAN I de Bourbon Comte de la Marche et de Vendôme & his wife Catherine Ctss de Vendôme et de Castre»",
+    "locatorEn": "MedLands: “son of JEAN I de Bourbon Comte de la Marche et de Vendôme & his wife Catherine Ctss de Vendôme et de Castre”"
+   }
+  ]
+ },
+ "person:JAIME2MARCHE:spouse:JUANA2NAP": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sicily (reyes de Sicilia y Nápoles)",
+    "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+    "locator": "MedLands: «m secondly (10 Aug 1415) as his second wife, JACQUES II de Bourbon Comte de la Marche»",
+    "locatorEn": "MedLands: “m secondly (10 Aug 1415) as his second wife, JACQUES II de Bourbon Comte de la Marche”"
+   },
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Giovanna II d’Angiò, regina di Sicilia (Alan Ryder)",
+    "url": "https://www.treccani.it/enciclopedia/giovanna-ii-d-angio-regina-di-sicilia_(Dizionario-Biografico)/",
+    "locator": "DBI: «Giacomo di Borbone, conte della Marche» … «disporre che il matrimonio fosse celebrato immediatamente dall’arcivescovo»",
+    "locatorEn": "DBI: “Giacomo di Borbone, conte della Marche” … “disporre che il matrimonio fosse celebrato immediatamente dall’arcivescovo”"
+   }
+  ]
+ },
+ "person:JAIME2MARCHE:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sicily (reyes de Sicilia y Nápoles)",
+    "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+    "locator": "MedLands: «([1369/70]-Besançon 24 Sep 1438, bur Besançon, couvent des Cordelières Sainte-Claire)»",
+    "locatorEn": "MedLands: “([1369/70]-Besançon 24 Sep 1438, bur Besançon, couvent des Cordelières Sainte-Claire)”"
+   }
+  ]
+ },
+ "person:JAIME2MARCHE:government:Nápoles:1415:1416:Rey": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Giovanna II d’Angiò, regina di Sicilia (Alan Ryder)",
+    "url": "https://www.treccani.it/enciclopedia/giovanna-ii-d-angio-regina-di-sicilia_(Dizionario-Biografico)/",
+    "locator": "DBI: «fino all’umiliazione finale di proclamare Giacomo sovrano e coregnante» … «che rinunciasse al titolo regale»",
+    "locatorEn": "DBI: “fino all’umiliazione finale di proclamare Giacomo sovrano e coregnante” … “che rinunciasse al titolo regale”"
+   }
+  ]
+ },
+ "person:LUIS3ANJOU:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy (condes y duques de Saboya)",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "MedLands: «LOUIS III Duc d'Anjou titular King of Sicily and titular King of Jerusalem, son of LOUIS II Duc d'Anjou titular King of Sicily [Valois-Capet] & his wife Infanta doña Violanta de Aragón»",
+    "locatorEn": "MedLands: “LOUIS III Duc d'Anjou titular King of Sicily and titular King of Jerusalem, son of LOUIS II Duc d'Anjou titular King of Sicily [Valois-Capet] & his wife Infanta doña Violanta de Aragón”"
+   }
+  ]
+ },
+ "person:LUIS3ANJOU:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy (condes y duques de Saboya)",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "MedLands: «son of LOUIS II Duc d'Anjou titular King of Sicily [Valois-Capet] & his wife Infanta doña Violanta de Aragón»",
+    "locatorEn": "MedLands: “son of LOUIS II Duc d'Anjou titular King of Sicily [Valois-Capet] & his wife Infanta doña Violanta de Aragón”"
+   }
+  ]
+ },
+ "person:LUIS3ANJOU:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy (condes y duques de Saboya)",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "MedLands: «(Angers 25 Sep 1403-Cosenza, Calabria 12 Nov 1434, bur Cosenza)»",
+    "locatorEn": "MedLands: “(Angers 25 Sep 1403-Cosenza, Calabria 12 Nov 1434, bur Cosenza)”"
+   }
+  ]
+ },
+ "person:LUIS3ANJOU:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Giovanna II d’Angiò, regina di Sicilia (Alan Ryder)",
+    "url": "https://www.treccani.it/enciclopedia/giovanna-ii-d-angio-regina-di-sicilia_(Dizionario-Biografico)/",
+    "locator": "DBI: «riportato a Cosenza, vi morì il 15 nov. 1434 alla giovane età di trentun anni»",
+    "locatorEn": "DBI: “riportato a Cosenza, vi morì il 15 nov. 1434 alla giovane età di trentun anni”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy (condes y duques de Saboya)",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "MedLands: «Cosenza, Calabria 12 Nov 1434, bur Cosenza»",
+    "locatorEn": "MedLands: “Cosenza, Calabria 12 Nov 1434, bur Cosenza”"
+   }
+  ]
+ },
+ "person:LUIS3ANJOU:spouse:MARGSABANJOU": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy (condes y duques de Saboya)",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "MedLands: «m firstly (contract 31 Mar 1431, contract Thonon-les-Bains, Savoie 22 Jul 1431, contract 31 Aug 1431) LOUIS III Duc d'Anjou»",
+    "locatorEn": "MedLands: “m firstly (contract 31 Mar 1431, contract Thonon-les-Bains, Savoie 22 Jul 1431, contract 31 Aug 1431) LOUIS III Duc d'Anjou”"
+   },
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Giovanna II d’Angiò, regina di Sicilia (Alan Ryder)",
+    "url": "https://www.treccani.it/enciclopedia/giovanna-ii-d-angio-regina-di-sicilia_(Dizionario-Biografico)/",
+    "locator": "DBI: «alla sua sposa, Margherita di Savoia»",
+    "locatorEn": "DBI: “alla sua sposa, Margherita di Savoia”"
+   }
+  ]
+ },
+ "person:MARGSABANJOU:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy (condes y duques de Saboya)",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "MedLands: «8. MARGUERITE de Savoie (Morges, Vaud 7 Aug 1420-Stuttgart 30 Sep 1479, bur Stuttgart)»",
+    "locatorEn": "MedLands: “8. MARGUERITE de Savoie (Morges, Vaud 7 Aug 1420-Stuttgart 30 Sep 1479, bur Stuttgart)”"
+   }
+  ]
+ },
+ "person:MARGSABANJOU:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy (condes y duques de Saboya)",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "MedLands: «8. MARGUERITE de Savoie (Morges, Vaud 7 Aug 1420-Stuttgart 30 Sep 1479, bur Stuttgart)»",
+    "locatorEn": "MedLands: “8. MARGUERITE de Savoie (Morges, Vaud 7 Aug 1420-Stuttgart 30 Sep 1479, bur Stuttgart)”"
+   }
+  ]
+ },
+ "person:MARGSABANJOU:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy (condes y duques de Saboya)",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "MedLands: «Margaretam de Sabaudia filiam…Amedei Ducis Sabaudiæ»",
+    "locatorEn": "MedLands: “Margaretam de Sabaudia filiam…Amedei Ducis Sabaudiæ”"
+   }
+  ]
+ },
+ "person:MARGSABANJOU:spouse:LUIS3ANJOU": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy (condes y duques de Saboya)",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "MedLands: «The marriage contract between Ludovicum Tertium…Jerusalem et Sicilæ Regem… and Margaretam de Sabaudia filiam…Amedei Ducis Sabaudiæ… is dated 31 Mar 1431»",
+    "locatorEn": "MedLands: “The marriage contract between Ludovicum Tertium…Jerusalem et Sicilæ Regem… and Margaretam de Sabaudia filiam…Amedei Ducis Sabaudiæ… is dated 31 Mar 1431”"
+   }
+  ]
+ },
+ "person:MARGSABANJOU:spouse:LUIS4PAL": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy (condes y duques de Saboya)",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "MedLands: «m secondly (contract 21 Oct 1444, Heidelberg, Heiliges Geist 18 Oct 1445) LUDWIG IV der Sanftmüthige Elector Palatine»",
+    "locatorEn": "MedLands: “m secondly (contract 21 Oct 1444, Heidelberg, Heiliges Geist 18 Oct 1445) LUDWIG IV der Sanftmüthige Elector Palatine”"
+   }
+  ]
+ },
+ "person:MARGSABANJOU:spouse:ULRICH5WURTT": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy (condes y duques de Saboya)",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "MedLands: «m thirdly (Stuttgart 9 Jul 1453, [11 Nov 1453]) as his third wife, ULRICH V der Vielgeliebte Graf von Württemberg-Stuttgart»",
+    "locatorEn": "MedLands: “m thirdly (Stuttgart 9 Jul 1453, [11 Nov 1453]) as his third wife, ULRICH V der Vielgeliebte Graf von Württemberg-Stuttgart”"
+   }
+  ]
+ },
+ "person:COSTANZACHIARNAP:spouse:LADISLAONAP": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Costanza Chiaramonte, regina di Napoli",
+    "url": "https://www.treccani.it/enciclopedia/costanza-chiaramonte-regina-di-napoli_(Dizionario-Biografico)/",
+    "locator": "DBI: «La celebrazione del matrimonio tra C. e Ladislao pare sia avvenuta soltanto il 15 ag. 1390»",
+    "locatorEn": "DBI: “La celebrazione del matrimonio tra C. e Ladislao pare sia avvenuta soltanto il 15 ag. 1390”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sicily (reyes de Sicilia y Nápoles)",
+    "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+    "locator": "MedLands: «m firstly (before 11 May 1390, separated 1393, nullified) as her first husband, COSTANZA di Chiaramonte»",
+    "locatorEn": "MedLands: “m firstly (before 11 May 1390, separated 1393, nullified) as her first husband, COSTANZA di Chiaramonte”"
+   }
+  ]
+ },
+ "person:MARIALUSIGNANNAP:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Cyprus (reyes de Chipre)",
+    "url": "https://fmg.ac/Projects/MedLands/CYPRUS.htm",
+    "locator": "MedLands: «The Lignages d'Outremer name (in order) Marietta, Isabella, Civa e Agnese as the four daughters of Giacomo, l'altro figliolo del re Hugo…re de Hierusalem e de Cypro & his wife, stating that Marietta married Lancilao re di Napoli»",
+    "locatorEn": "MedLands: “The Lignages d'Outremer name (in order) Marietta, Isabella, Civa e Agnese as the four daughters of Giacomo, l'altro figliolo del re Hugo…re de Hierusalem e de Cypro & his wife, stating that Marietta married Lancilao re di Napoli”"
+   }
+  ]
+ },
+ "person:MARIALUSIGNANNAP:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sicily (reyes de Sicilia y Nápoles)",
+    "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+    "locator": "MedLands: «MARIE of Cyprus, daughter of JACQUES I King of Cyprus & his wife Helvis von Braunschweig»",
+    "locatorEn": "MedLands: “MARIE of Cyprus, daughter of JACQUES I King of Cyprus & his wife Helvis von Braunschweig”"
+   }
+  ]
+ },
+ "person:MARIALUSIGNANNAP:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Cyprus (reyes de Chipre)",
+    "url": "https://fmg.ac/Projects/MedLands/CYPRUS.htm",
+    "locator": "MedLands: «7. MARIE of Cyprus (Genoa 1381-Naples 4 Sep 1404, bur Naples San Domenico)»",
+    "locatorEn": "MedLands: “7. MARIE of Cyprus (Genoa 1381-Naples 4 Sep 1404, bur Naples San Domenico)”"
+   }
+  ]
+ },
+ "person:MARIALUSIGNANNAP:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Cyprus (reyes de Chipre)",
+    "url": "https://fmg.ac/Projects/MedLands/CYPRUS.htm",
+    "locator": "MedLands: «7. MARIE of Cyprus (Genoa 1381-Naples 4 Sep 1404, bur Naples San Domenico)»",
+    "locatorEn": "MedLands: “7. MARIE of Cyprus (Genoa 1381-Naples 4 Sep 1404, bur Naples San Domenico)”"
+   },
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Ladislao d’Angiò Durazzo, re di Sicilia (Andreas Kiesewetter)",
+    "url": "https://www.treccani.it/enciclopedia/ladislao-d-angio-durazzo-re-di-sicilia_(Dizionario-Biografico)/",
+    "locator": "DBI: «essendo morta sua moglie Maria di Lusignano il 4 sett. 1404»",
+    "locatorEn": "DBI: “essendo morta sua moglie Maria di Lusignano il 4 sett. 1404”"
+   }
+  ]
+ },
+ "person:MARIALUSIGNANNAP:spouse:LADISLAONAP": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Cyprus (reyes de Chipre)",
+    "url": "https://fmg.ac/Projects/MedLands/CYPRUS.htm",
+    "locator": "MedLands: «m ([13/28] Feb 1403) as his second wife, LADISLAS King of Sicily»",
+    "locatorEn": "MedLands: “m ([13/28] Feb 1403) as his second wife, LADISLAS King of Sicily”"
+   }
+  ]
+ },
+ "person:MARIAENGHIENNAP:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Maria d’Enghien, regina di Sicilia",
+    "url": "https://www.treccani.it/enciclopedia/maria-d-enghien-regina-di-sicilia_(Dizionario-Biografico)/",
+    "locator": "DBI: «morì a Lecce il 9 maggio 1446 e fu sepolta nella chiesa di S. Croce»",
+    "locatorEn": "DBI: “morì a Lecce il 9 maggio 1446 e fu sepolta nella chiesa di S. Croce”"
+   }
+  ]
+ },
+ "person:MARIAENGHIENNAP:spouse:LADISLAONAP": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sicily (reyes de Sicilia y Nápoles)",
+    "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+    "locator": "MedLands: «m thirdly (Taranto 23 Apr 1407) as her second husband, MARIE d’Enghien Ctss di Lecce, widow of RAIMONDO Orsini del Balzo»",
+    "locatorEn": "MedLands: “m thirdly (Taranto 23 Apr 1407) as her second husband, MARIE d’Enghien Ctss di Lecce, widow of RAIMONDO Orsini del Balzo”"
+   },
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Ladislao d’Angiò Durazzo, re di Sicilia (Andreas Kiesewetter)",
+    "url": "https://www.treccani.it/enciclopedia/ladislao-d-angio-durazzo-re-di-sicilia_(Dizionario-Biografico)/",
+    "locator": "DBI: «L. propose il matrimonio a Maria d'Enghien, offerta accolta dalla contessa di Lecce»",
+    "locatorEn": "DBI: “L. propose il matrimonio a Maria d'Enghien, offerta accolta dalla contessa di Lecce”"
+   }
+  ]
+ },
+ "person:TOMASBEAUCHAMP11:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (condados ingleses)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+    "locator": "MedLands: «THOMAS de Beauchamp, son of GUY de Beauchamp Earl of Warwick & his wife Alice de Tosny (14 Feb 1314-Calais 13 Nov 1369, bur Warwick, St Mary's)»",
+    "locatorEn": "MedLands: “THOMAS de Beauchamp, son of GUY de Beauchamp Earl of Warwick & his wife Alice de Tosny (14 Feb 1314-Calais 13 Nov 1369, bur Warwick, St Mary's)”"
+   }
+  ]
+ },
+ "person:TOMASBEAUCHAMP11:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (condados ingleses)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+    "locator": "MedLands: «(14 Feb 1314-Calais 13 Nov 1369, bur Warwick, St Mary's)» … «He died of the plague»",
+    "locatorEn": "MedLands: “(14 Feb 1314-Calais 13 Nov 1369, bur Warwick, St Mary's)” … “He died of the plague”"
+   }
+  ]
+ },
+ "person:JUANBEAUCHAMPKG:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (condados ingleses)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+    "locator": "MedLands: «d) JOHN de Beauchamp (1315-2 Dec 1360, bur London, St Paul's)»",
+    "locatorEn": "MedLands: “d) JOHN de Beauchamp (1315-2 Dec 1360, bur London, St Paul's)”"
+   }
+  ]
+ },
+ "person:JUANBEAUCHAMPKG:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (condados ingleses)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+    "locator": "MedLands: «d) JOHN de Beauchamp (1315-2 Dec 1360, bur London, St Paul's)» … «He was elected Knight of the Garter in 1344, being one of the 25 original Knights of the order»",
+    "locatorEn": "MedLands: “d) JOHN de Beauchamp (1315-2 Dec 1360, bur London, St Paul's)” … “He was elected Knight of the Garter in 1344, being one of the 25 original Knights of the order”"
+   }
+  ]
+ },
+ "person:TOMASBEAUCHAMP12:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (condados ingleses)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+    "locator": "MedLands: «The will of Thomas Beauchamp Earl of Warwick , dated 6 Sep 1369» … «bequeathed property to “my two sons Thomas and William»",
+    "locatorEn": "MedLands: “The will of Thomas Beauchamp Earl of Warwick , dated 6 Sep 1369” … “bequeathed property to “my two sons Thomas and William”"
+   }
+  ]
+ },
+ "person:TOMASBEAUCHAMP12:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (condados ingleses)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+    "locator": "MedLands: «3. THOMAS de Beauchamp (before 16 Mar 1339-8 Apr 1401, bur Warwick, St Mary's)»",
+    "locatorEn": "MedLands: “3. THOMAS de Beauchamp (before 16 Mar 1339-8 Apr 1401, bur Warwick, St Mary's)”"
+   }
+  ]
+ },
+ "person:RICARDOBEAUCHAMP13:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (condados ingleses)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+    "locator": "MedLands: «The will of Thomas Beauchamp Earl of Warwick , dated 1 Apr 1400, bequeathed property to “Richard my son and heir»",
+    "locatorEn": "MedLands: “The will of Thomas Beauchamp Earl of Warwick , dated 1 Apr 1400, bequeathed property to “Richard my son and heir”"
+   }
+  ]
+ },
+ "person:RICARDOBEAUCHAMP13:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (condados ingleses)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+    "locator": "MedLands: «a) RICHARD (25 or 28 Jan 1382-Rouen 30 Apr 1439, bur 4 Oct 1439 Warwick, St Mary's)»",
+    "locatorEn": "MedLands: “a) RICHARD (25 or 28 Jan 1382-Rouen 30 Apr 1439, bur 4 Oct 1439 Warwick, St Mary's)”"
+   }
+  ]
+ },
+ "person:RICARDOBEAUCHAMP13:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (condados ingleses)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+    "locator": "MedLands: «a) RICHARD (25 or 28 Jan 1382-Rouen 30 Apr 1439, bur 4 Oct 1439 Warwick, St Mary's)»",
+    "locatorEn": "MedLands: “a) RICHARD (25 or 28 Jan 1382-Rouen 30 Apr 1439, bur 4 Oct 1439 Warwick, St Mary's)”"
+   }
+  ]
+ },
+ "person:GUILLERMOMONTAGU2:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (Salisbury y otros condados)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL1.htm",
+    "locator": "MedLands: «1. WILLIAM de Montagu (Donyatt, Somerset 20 Jun 1328-3 Jun 1397, bur Bisham)»",
+    "locatorEn": "MedLands: “1. WILLIAM de Montagu (Donyatt, Somerset 20 Jun 1328-3 Jun 1397, bur Bisham)”"
+   }
+  ]
+ },
+ "person:GUILLERMOMONTAGU2:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (Salisbury y otros condados)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL1.htm",
+    "locator": "MedLands: «1. WILLIAM de Montagu (Donyatt, Somerset 20 Jun 1328-3 Jun 1397, bur Bisham)»",
+    "locatorEn": "MedLands: “1. WILLIAM de Montagu (Donyatt, Somerset 20 Jun 1328-3 Jun 1397, bur Bisham)”"
+   }
+  ]
+ },
+ "person:GUILLERMOMONTAGU2:spouse:JUANAKENT": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (Salisbury y otros condados)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL1.htm",
+    "locator": "MedLands: «m firstly (bigamously, before 10 Feb 1341, annulled by Papal Bull 17 Nov 1349) JOAN of Kent»",
+    "locatorEn": "MedLands: “m firstly (bigamously, before 10 Feb 1341, annulled by Papal Bull 17 Nov 1349) JOAN of Kent”"
+   }
+  ]
+ },
+ "person:TOMASHOLLANDKENT:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (condados ingleses)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+    "locator": "MedLands: «(1314-in Normandy 26 or 28 Dec 1360, bur Stamford, Church of the Grey Friars)» … «He was one of the founder Knights of the Order of the Garter»",
+    "locatorEn": "MedLands: “(1314-in Normandy 26 or 28 Dec 1360, bur Stamford, Church of the Grey Friars)” … “He was one of the founder Knights of the Order of the Garter”"
+   }
+  ]
+ },
+ "person:TOMASHOLLANDKENT:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (condados ingleses)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+    "locator": "MedLands: «THOMAS de Holand of Broughton, Buckinghamshire, son of ROBERT de Holand of Upholland, Lancashire & his wife Matilda La Zouche (1314-in Normandy 26 or 28 Dec 1360»",
+    "locatorEn": "MedLands: “THOMAS de Holand of Broughton, Buckinghamshire, son of ROBERT de Holand of Upholland, Lancashire & his wife Matilda La Zouche (1314-in Normandy 26 or 28 Dec 1360”"
+   }
+  ]
+ },
+ "person:TOMASHOLLANDKENT:spouse:JUANAKENT": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (condados ingleses)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+    "locator": "MedLands: «m (1339 or before) as her first husband, JOAN of Kent, daughter of EDMUND Earl of Kent»",
+    "locatorEn": "MedLands: “m (1339 or before) as her first husband, JOAN of Kent, daughter of EDMUND Earl of Kent”"
+   }
+  ]
+ },
+ "person:ROGERMORTIMER2MARCH:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (Mortimer y otros linajes)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL2.htm",
+    "locator": "MedLands: «a) ROGER [VI] de Mortimer (Ludlow 11 Nov 1328-Rouvray 26 Feb 1360, bur in France, transferred to Wigmore)»",
+    "locatorEn": "MedLands: “a) ROGER [VI] de Mortimer (Ludlow 11 Nov 1328-Rouvray 26 Feb 1360, bur in France, transferred to Wigmore)”"
+   }
+  ]
+ },
+ "person:ROGERMORTIMER2MARCH:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (Mortimer y otros linajes)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL2.htm",
+    "locator": "MedLands: «a) ROGER [VI] de Mortimer (Ludlow 11 Nov 1328-Rouvray 26 Feb 1360, bur in France, transferred to Wigmore)» … «He died while on active campaign in France»",
+    "locatorEn": "MedLands: “a) ROGER [VI] de Mortimer (Ludlow 11 Nov 1328-Rouvray 26 Feb 1360, bur in France, transferred to Wigmore)” … “He died while on active campaign in France”"
+   }
+  ]
+ },
+ "person:GODOFREDO1LOV:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brabant, Louvain (duques de Brabante)",
+    "url": "https://fmg.ac/Projects/MedLands/BRABANT,%20LOUVAIN.htm",
+    "locator": "MedLands: «GODEFROI de Louvain, son of HENRI [II] Comte de Louvain & his wife Adela [Adelheid] in der Betuwe (-25 Jan 1139, bur Afflighem Abbey)»",
+    "locatorEn": "MedLands: “GODEFROI de Louvain, son of HENRI [II] Comte de Louvain & his wife Adela [Adelheid] in der Betuwe (-25 Jan 1139, bur Afflighem Abbey)”"
+   }
+  ]
+ },
+ "person:GODOFREDO1LOV:government:Brabante:1106:1139:Duque": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brabant, Louvain (duques de Brabante)",
+    "url": "https://fmg.ac/Projects/MedLands/BRABANT,%20LOUVAIN.htm",
+    "locator": "MedLands: «He succeeded his brother in 1095 as GODEFROI Comte de Louvain» … «Heinrich V King of Germany invested him as GODEFROI V le Barbu Duke of Lower Lotharingia in 1106»",
+    "locatorEn": "MedLands: “He succeeded his brother in 1095 as GODEFROI Comte de Louvain” … “Heinrich V King of Germany invested him as GODEFROI V le Barbu Duke of Lower Lotharingia in 1106”"
+   }
+  ]
+ },
+ "person:GODOFREDO2LOV:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brabant, Louvain (duques de Brabante)",
+    "url": "https://fmg.ac/Projects/MedLands/BRABANT,%20LOUVAIN.htm",
+    "locator": "MedLands: «Ducem Godefridum seniorem eiusque filium…Godefridum iuniorem donated property in parochia Braniensi…Dudinsart to Gembloux by charter dated 1131»",
+    "locatorEn": "MedLands: “Ducem Godefridum seniorem eiusque filium…Godefridum iuniorem donated property in parochia Braniensi…Dudinsart to Gembloux by charter dated 1131”"
+   }
+  ]
+ },
+ "person:GODOFREDO2LOV:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brabant, Louvain (duques de Brabante)",
+    "url": "https://fmg.ac/Projects/MedLands/BRABANT,%20LOUVAIN.htm",
+    "locator": "MedLands: «1. GODEFROI de Louvain (-[11 Nov/31 Dec] 1142, bur Louvain, église collégiale de Saint Pierre)»",
+    "locatorEn": "MedLands: “1. GODEFROI de Louvain (-[11 Nov/31 Dec] 1142, bur Louvain, église collégiale de Saint Pierre)”"
+   }
+  ]
+ },
+ "person:GODOFREDO2LOV:government:Brabante:1139:1142:Duque": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brabant, Louvain (duques de Brabante)",
+    "url": "https://fmg.ac/Projects/MedLands/BRABANT,%20LOUVAIN.htm",
+    "locator": "MedLands: «He was installed in 1140 as GODEFROI VI Duke of Lower Lotharingia by his wife's brother-in-law Konrad III King of Germany»",
+    "locatorEn": "MedLands: “He was installed in 1140 as GODEFROI VI Duke of Lower Lotharingia by his wife's brother-in-law Konrad III King of Germany”"
+   }
+  ]
+ },
+ "person:GODOFREDO3LOV:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brabant, Louvain (duques de Brabante)",
+    "url": "https://fmg.ac/Projects/MedLands/BRABANT,%20LOUVAIN.htm",
+    "locator": "MedLands: «The Annales Parchenses name Godefridus unius anni puer as successor of Godefridus dux iunior frater Heinric comitis»",
+    "locatorEn": "MedLands: “The Annales Parchenses name Godefridus unius anni puer as successor of Godefridus dux iunior frater Heinric comitis”"
+   }
+  ]
+ },
+ "person:GODOFREDO3LOV:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brabant, Louvain (duques de Brabante)",
+    "url": "https://fmg.ac/Projects/MedLands/BRABANT,%20LOUVAIN.htm",
+    "locator": "MedLands: «GODEFROI de Louvain, son of GODEFROI VI Duke of Lower Lotharingia, Duke of Louvain & his wife Lutgardis von Sulzbach (1142-10 Aug 1190»",
+    "locatorEn": "MedLands: “GODEFROI de Louvain, son of GODEFROI VI Duke of Lower Lotharingia, Duke of Louvain & his wife Lutgardis von Sulzbach (1142-10 Aug 1190”"
+   }
+  ]
+ },
+ "person:GODOFREDO3LOV:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brabant, Louvain (duques de Brabante)",
+    "url": "https://fmg.ac/Projects/MedLands/BRABANT,%20LOUVAIN.htm",
+    "locator": "MedLands: «(1142-10 Aug 1190, bur Louvain, église collégiale de Saint Pierre)»",
+    "locatorEn": "MedLands: “(1142-10 Aug 1190, bur Louvain, église collégiale de Saint Pierre)”"
+   }
+  ]
+ },
+ "person:GODOFREDO3LOV:government:Brabante:1142:1183:Duque": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brabant, Louvain (duques de Brabante)",
+    "url": "https://fmg.ac/Projects/MedLands/BRABANT,%20LOUVAIN.htm",
+    "locator": "MedLands: «He was installed in 1142 as GODEFROI VII Duke of Lower Lotharingia in succession to his father» … «Duke of Louvain 1183, until 1198»",
+    "locatorEn": "MedLands: “He was installed in 1142 as GODEFROI VII Duke of Lower Lotharingia in succession to his father” … “Duke of Louvain 1183, until 1198”"
+   }
+  ]
+ },
+ "person:JUANA2NAP:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Giovanna II d’Angiò, regina di Sicilia (Alan Ryder)",
+    "url": "https://www.treccani.it/enciclopedia/giovanna-ii-d-angio-regina-di-sicilia_(Dizionario-Biografico)/",
+    "locator": "DBI: «Figlia di Carlo III d'Angiò Durazzo e Margherita di Durazzo»",
+    "locatorEn": "DBI: “Figlia di Carlo III d'Angiò Durazzo e Margherita di Durazzo”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sicily (reyes de Sicilia y Nápoles)",
+    "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+    "locator": "MedLands: «King Charles III & his wife had three children» … «2. JEANNE di Durazzo»",
+    "locatorEn": "MedLands: “King Charles III & his wife had three children” … “2. JEANNE di Durazzo”"
+   }
+  ]
+ },
+ "person:JUANA2NAP:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Giovanna II d’Angiò, regina di Sicilia (Alan Ryder)",
+    "url": "https://www.treccani.it/enciclopedia/giovanna-ii-d-angio-regina-di-sicilia_(Dizionario-Biografico)/",
+    "locator": "DBI: «Figlia di Carlo III d'Angiò Durazzo e Margherita di Durazzo»",
+    "locatorEn": "DBI: “Figlia di Carlo III d'Angiò Durazzo e Margherita di Durazzo”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sicily (reyes de Sicilia y Nápoles)",
+    "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+    "locator": "MedLands: «King Charles III & his wife had three children» … «2. JEANNE di Durazzo»",
+    "locatorEn": "MedLands: “King Charles III & his wife had three children” … “2. JEANNE di Durazzo”"
+   }
+  ]
+ },
+ "person:JUANA2NAP:spouse:GUILLERMOAUST": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Giovanna II d’Angiò, regina di Sicilia (Alan Ryder)",
+    "url": "https://www.treccani.it/enciclopedia/giovanna-ii-d-angio-regina-di-sicilia_(Dizionario-Biografico)/",
+    "locator": "DBI: «Appena tre anni più tardi, il 15 luglio 1406, Guglielmo morì»",
+    "locatorEn": "DBI: “Appena tre anni più tardi, il 15 luglio 1406, Guglielmo morì”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sicily (reyes de Sicilia y Nápoles)",
+    "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+    "locator": "MedLands: «m firstly (Vienna [13 Oct/13 Nov] 1401) WILHELM Duke of Styria and Inner Austria, son of LEOPOLD III Duke of Austria»",
+    "locatorEn": "MedLands: “m firstly (Vienna [13 Oct/13 Nov] 1401) WILHELM Duke of Styria and Inner Austria, son of LEOPOLD III Duke of Austria”"
+   }
+  ]
+ },
+ "person:JUANA2NAP:spouse:JAIME2MARCHE": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sicily (reyes de Sicilia y Nápoles)",
+    "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+    "locator": "MedLands: «m secondly (10 Aug 1415) as his second wife, JACQUES II de Bourbon Comte de la Marche»",
+    "locatorEn": "MedLands: “m secondly (10 Aug 1415) as his second wife, JACQUES II de Bourbon Comte de la Marche”"
+   },
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Giovanna II d’Angiò, regina di Sicilia (Alan Ryder)",
+    "url": "https://www.treccani.it/enciclopedia/giovanna-ii-d-angio-regina-di-sicilia_(Dizionario-Biografico)/",
+    "locator": "DBI: «disporre che il matrimonio fosse celebrato immediatamente dall’arcivescovo»",
+    "locatorEn": "DBI: “disporre che il matrimonio fosse celebrato immediatamente dall’arcivescovo”"
+   }
+  ]
+ },
+ "person:JUANA2NAP:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sicily (reyes de Sicilia y Nápoles)",
+    "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+    "locator": "MedLands: «The Annales Ludovici di Raimo record the death 2 Feb 1435 of la Regina Giovanna II allo castiello di Capuana and her burial alla Nunziata»",
+    "locatorEn": "MedLands: “The Annales Ludovici di Raimo record the death 2 Feb 1435 of la Regina Giovanna II allo castiello di Capuana and her burial alla Nunziata”"
+   },
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Giovanna II d’Angiò, regina di Sicilia (Alan Ryder)",
+    "url": "https://www.treccani.it/enciclopedia/giovanna-ii-d-angio-regina-di-sicilia_(Dizionario-Biografico)/",
+    "locator": "DBI: «G. morì a Napoli il 2 febbr. 1435»",
+    "locatorEn": "DBI: “G. morì a Napoli il 2 febbr. 1435”"
+   }
+  ]
+ },
+ "person:JUANA2NAP:government:Nápoles:1414:1435:Reina": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sicily (reyes de Sicilia y Nápoles)",
+    "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+    "locator": "MedLands: «She succeeded her brother in 1414 as JEANNE II Queen of Sicily and Jerusalem»",
+    "locatorEn": "MedLands: “She succeeded her brother in 1414 as JEANNE II Queen of Sicily and Jerusalem”"
+   },
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Giovanna II d’Angiò, regina di Sicilia (Alan Ryder)",
+    "url": "https://www.treccani.it/enciclopedia/giovanna-ii-d-angio-regina-di-sicilia_(Dizionario-Biografico)/",
+    "locator": "DBI: «la prematura scomparsa di Ladislao, il 6 ag. 1414» … «G. morì a Napoli il 2 febbr. 1435»",
+    "locatorEn": "DBI: “la prematura scomparsa di Ladislao, il 6 ag. 1414” … “G. morì a Napoli il 2 febbr. 1435”"
+   }
+  ]
+ },
+ "person:GUILLERMOAUST:spouse:JUANA2NAP": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sicily (reyes de Sicilia y Nápoles)",
+    "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+    "locator": "MedLands: «m firstly (Vienna [13 Oct/13 Nov] 1401) WILHELM Duke of Styria and Inner Austria, son of LEOPOLD III Duke of Austria»",
+    "locatorEn": "MedLands: “m firstly (Vienna [13 Oct/13 Nov] 1401) WILHELM Duke of Styria and Inner Austria, son of LEOPOLD III Duke of Austria”"
+   }
+  ]
+ },
+ "person:LADISLAONAP:spouse:COSTANZACHIARNAP": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sicily (reyes de Sicilia y Nápoles)",
+    "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+    "locator": "MedLands: «m firstly (before 11 May 1390, separated 1393, nullified) as her first husband, COSTANZA di Chiaramonte»",
+    "locatorEn": "MedLands: “m firstly (before 11 May 1390, separated 1393, nullified) as her first husband, COSTANZA di Chiaramonte”"
+   }
+  ]
+ },
+ "person:LADISLAONAP:spouse:MARIALUSIGNANNAP": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sicily (reyes de Sicilia y Nápoles)",
+    "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+    "locator": "MedLands: «m secondly ([13/28] Feb 1403) MARIE of Cyprus, daughter of JACQUES I King of Cyprus»",
+    "locatorEn": "MedLands: “m secondly ([13/28] Feb 1403) MARIE of Cyprus, daughter of JACQUES I King of Cyprus”"
+   }
+  ]
+ },
+ "person:LADISLAONAP:spouse:MARIAENGHIENNAP": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sicily (reyes de Sicilia y Nápoles)",
+    "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+    "locator": "MedLands: «m thirdly (Taranto 23 Apr 1407) as her second husband, MARIE d’Enghien Ctss di Lecce»",
+    "locatorEn": "MedLands: “m thirdly (Taranto 23 Apr 1407) as her second husband, MARIE d’Enghien Ctss di Lecce”"
+   }
+  ]
+ },
+ "person:ULRICH5WURTT:spouse:MARGSABANJOU": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy (condes y duques de Saboya)",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "MedLands: «m thirdly (Stuttgart 9 Jul 1453, [11 Nov 1453]) as his third wife, ULRICH V der Vielgeliebte Graf von Württemberg-Stuttgart»",
+    "locatorEn": "MedLands: “m thirdly (Stuttgart 9 Jul 1453, [11 Nov 1453]) as his third wife, ULRICH V der Vielgeliebte Graf von Württemberg-Stuttgart”"
+   }
+  ]
+ },
+ "person:LUIS4PAL:spouse:MARGSABANJOU": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy (condes y duques de Saboya)",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "MedLands: «m secondly (contract 21 Oct 1444, Heidelberg, Heiliges Geist 18 Oct 1445) LUDWIG IV der Sanftmüthige Elector Palatine»",
+    "locatorEn": "MedLands: “m secondly (contract 21 Oct 1444, Heidelberg, Heiliges Geist 18 Oct 1445) LUDWIG IV der Sanftmüthige Elector Palatine”"
+   }
+  ]
+ },
+ "person:JUANAKENT:spouse:TOMASHOLLANDKENT": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (condados ingleses)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+    "locator": "MedLands: «m firstly (Spring 1340) THOMAS de Holand of Broughton, Buckinghamshire»",
+    "locatorEn": "MedLands: “m firstly (Spring 1340) THOMAS de Holand of Broughton, Buckinghamshire”"
+   }
+  ]
+ },
+ "person:JUANAKENT:spouse:GUILLERMOMONTAGU2": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (condados ingleses)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+    "locator": "MedLands: «m secondly (bigamously, before 10 Feb 1341, annulled by Papal Bull 17 Nov 1349) as his first wife, WILLIAM de Montagu»",
+    "locatorEn": "MedLands: “m secondly (bigamously, before 10 Feb 1341, annulled by Papal Bull 17 Nov 1349) as his first wife, WILLIAM de Montagu”"
+   }
+  ]
+ },
+ "person:JOHNHOLLAND1:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (condados ingleses)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+    "locator": "MedLands: «Earl Thomas & his wife had five children» … «4. JOHN de Holand (after 1358-executed 9/10 Jan 1400, bur Pleshy, Collegiate Church)»",
+    "locatorEn": "MedLands: “Earl Thomas & his wife had five children” … “4. JOHN de Holand (after 1358-executed 9/10 Jan 1400, bur Pleshy, Collegiate Church)”"
+   }
+  ]
+ },
+ "person:JOHNHOLLAND1:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (condados ingleses)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+    "locator": "MedLands: «Earl Thomas & his wife had five children» … «4. JOHN de Holand (after 1358-executed 9/10 Jan 1400, bur Pleshy, Collegiate Church)»",
+    "locatorEn": "MedLands: “Earl Thomas & his wife had five children” … “4. JOHN de Holand (after 1358-executed 9/10 Jan 1400, bur Pleshy, Collegiate Church)”"
+   }
+  ]
+ },
+ "person:JOHNHOLLAND2:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (condados ingleses)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+    "locator": "MedLands: «e) JOHN de Holand (Dartington, Devon 29 Mar 1395-5 Aug 1447 bur London, Church of St Katharine by the Tower)»",
+    "locatorEn": "MedLands: “e) JOHN de Holand (Dartington, Devon 29 Mar 1395-5 Aug 1447 bur London, Church of St Katharine by the Tower)”"
+   }
+  ]
+ },
+ "person:EDMUNDMORTIMER3:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (Salisbury y otros condados)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL1.htm",
+    "locator": "MedLands: «EDMUND [III] Mortimer, son of ROGER [VI] Mortimer Earl of March & his wife Philippa de Montagu of Salisbury (Llangoed, Llyswen, Breconshire 1 Feb 1352-Cork»",
+    "locatorEn": "MedLands: “EDMUND [III] Mortimer, son of ROGER [VI] Mortimer Earl of March & his wife Philippa de Montagu of Salisbury (Llangoed, Llyswen, Breconshire 1 Feb 1352-Cork”"
+   }
+  ]
+ },
+ "person:ANNEBEAUCHAMP:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (condados ingleses)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+    "locator": "MedLands: «The Chronica de Fundatoribus et Fundatione of Tewkesbury Abbey records the birth of “filia…Anna” to “dominus Richardus Bewchampe V comes Warwichiæ” and his wife Isabel»",
+    "locatorEn": "MedLands: “The Chronica de Fundatoribus et Fundatione of Tewkesbury Abbey records the birth of “filia…Anna” to “dominus Richardus Bewchampe V comes Warwichiæ” and his wife Isabel”"
+   }
+  ]
+ },
+ "person:ENRIQ1BR:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brabant, Louvain (duques de Brabante)",
+    "url": "https://fmg.ac/Projects/MedLands/BRABANT,%20LOUVAIN.htm",
+    "locator": "MedLands: «HENRI de Louvain, son of GODEFROI VII Duke of Lower Lotharingia, Duke of Louvain, Comte de Brabant & his first wife Margareta van Limburg (1165-Köln 5 Sep 1235»",
+    "locatorEn": "MedLands: “HENRI de Louvain, son of GODEFROI VII Duke of Lower Lotharingia, Duke of Louvain, Comte de Brabant & his first wife Margareta van Limburg (1165-Köln 5 Sep 1235”"
+   }
+  ]
+ }
+}

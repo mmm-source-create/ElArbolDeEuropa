@@ -48,7 +48,7 @@ export function completeEnglishProfile(source, translatedNames={}) {
   };
   for(const field of ['padres','conyuges','hijos','relacionadosDinastia','contemporaneos'])result[field]=source[field].map(p=>{
     const name=knownNames[p.id];if(!name)throw Error(`Missing English name: ${p.id} (${p.nombre})`);
-    const role=p.id==='JUANA2NAP'?'Queen':PROFILE_LABELS[p.titulo];if(p.titulo&&!role)throw Error(`Missing related role: ${p.titulo}`);
+    const role=PROFILE_LABELS[p.titulo];if(p.titulo&&!role)throw Error(`Missing related role: ${p.titulo}`);
     return {...p,nombre:name,role,dynasty:p.dinastia?PROFILE_LABELS[p.dinastia]||null:null};
   });
   const image=IMAGENES_PERSONAS[source.id];

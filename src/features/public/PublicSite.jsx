@@ -180,7 +180,9 @@ function GeneralCatalogPage({ tipo, locale='es', initialData=null, embedded=fals
   // V5.23 · Personas: orden por relevancia o alfabético, filtros y paginación.
   const [orden, setOrden] = useState("destacadas");
   const [filtrosPersona, setFiltrosPersona] = useState({siglo: null, papel: null, region: null, letra: null});
-  const [limite, setLimite] = useState(120);
+  // Las tarjetas de dinastía son más altas: se muestran de 36 en 36.
+  const paso = tipo === "dinastias" ? 36 : 120;
+  const [limite, setLimite] = useState(paso);
   const items = Array.isArray(data?.items) ? data.items : [];
   const filtrados = useMemo(() => {
     const q = normalizarBusquedaPublica(query);
@@ -192,8 +194,8 @@ function GeneralCatalogPage({ tipo, locale='es', initialData=null, embedded=fals
       && (!papel || item.papel === papel) && (!region || item.region === region) && (!letra || inicial(item) === letra));
     return orden === "destacadas" && !q ? featuredOrder(elegidos, locale) : elegidos.slice().sort((a,b)=>a.nombre.localeCompare(b.nombre,locale));
   }, [items, query, tipo, soloHistoria, filtrosPersona, orden, locale]);
-  useEffect(() => { setLimite(120); }, [query, filtrosPersona, orden]);
-  const visibles = tipo === "personas" ? filtrados.slice(0, limite) : filtrados;
+  useEffect(() => { setLimite(paso); }, [query, filtrosPersona, orden, soloHistoria, paso]);
+  const visibles = tipo === "personas" || tipo === "dinastias" ? filtrados.slice(0, limite) : filtrados;
   const facetas = useMemo(() => tipo !== "personas" ? null : partial?.facetas || personFacets(items), [items, tipo, partial]);
   // Progreso de lectura guardado en este navegador (solo se lee tras montar).
   const [progresoHistorias, setProgresoHistorias] = useState({});
@@ -205,6 +207,7 @@ function GeneralCatalogPage({ tipo, locale='es', initialData=null, embedded=fals
   const filtrosActivos = Object.values(filtrosPersona).filter(v => v !== null).length;
   // While only the first items are loaded, the counts are those of the whole catalogue.
   const cuenta = partial && !query.trim() && !filtrosActivos && !soloHistoria ? partial.total : filtrados.length;
+  const verMas = visibles.length < cuenta && <button type="button" className="public-secondary people-more" onClick={() => setLimite(n => n + paso)}>{tr("Ver más","Show more")} ({cuenta - visibles.length} {tr("restantes","remaining")})</button>;
   usePublicMeta({
     title: `${config.title} — ${en?SITE_NAME_EN:SITE_NAME}`,
     description: config.description,
@@ -243,14 +246,14 @@ function GeneralCatalogPage({ tipo, locale='es', initialData=null, embedded=fals
             <div className="public-catalog-note">{cuenta} {cuenta === 1 ? tr("persona","person") : tr("personas","people")}{orden === "destacadas" && !query.trim() ? tr(" · las más relevantes primero: con retrato, biografía extensa y gobiernos registrados"," · most relevant first: portraits, extended biographies and recorded governments") : ""}</div>
             <p className="public-catalog-note"><a href={en?"/en/people/a-z":"/es/personas/indice"}>{tr("Ver todas las personas en el índice de la A a la Z","See everyone in the A–Z index")}</a></p>
             <div className="public-person-list">{visibles.map((persona) => <PersonaMiniCard key={persona.id} persona={persona} compact locale={locale}/>)}</div>
-            {visibles.length < cuenta && <button type="button" className="public-secondary people-more" onClick={() => setLimite(n => n + 120)}>{tr("Ver más","Show more")} ({cuenta - visibles.length} {tr("restantes","remaining")})</button>}
+            {verMas}
             {!filtrados.length && <p className="public-muted">{tr("Ninguna persona coincide con estos filtros.","No people match these filters.")}</p>}
           </>
         )}
 
         {!loading && !error && (tipo === "dinastias" || tipo === "territorios") && (
           <div className="public-entity-grid">
-            {filtrados.map((item) => tipo === 'dinastias' ? <DynastyCard key={item.slug} item={item} locale={locale}/> : (
+            {visibles.map((item) => tipo === 'dinastias' ? <DynastyCard key={item.slug} item={item} locale={locale}/> : (
               <article key={item.slug} className="public-entity-card">
                 <div className="public-entity-card-head"><div className="public-entity-heading">{tipo === "dinastias" && <DynastyArms dinastia={item.key||item.nombre} size={30} locale={locale}/>}<div><span>{tipo === "dinastias" ? (item.editorial ? tr("Historia de la dinastía","History of the house") : tr("Dinastía","Dynasty")) : tr("Territorio","Territory")}</span><h2>{item.nombre}</h2></div></div><strong aria-label={`${item.total} ${tr("personas","people")}`}>{item.total}<small aria-hidden="true">{item.total === 1 ? tr("persona","person") : tr("personas","people")}</small></strong></div>
                 {tipo === "dinastias" && item.resumen && <p className="public-muted public-dynasty-summary">{item.resumen}</p>}
@@ -260,7 +263,7 @@ function GeneralCatalogPage({ tipo, locale='es', initialData=null, embedded=fals
             ))}
           </div>
         )}
-        {!loading && !error && partial && (tipo === "dinastias" || tipo === "territorios") && <p className="public-catalog-note">{tr(`Se muestran ${filtrados.length} de ${partial.total}; el resto se está cargando.`,`Showing ${filtrados.length} of ${partial.total}; the rest is loading.`)}</p>}
+        {!loading && !error && tipo === "dinastias" && verMas}
         {!loading && !error && tipo === "dinastias" && <p className="public-catalog-note public-arms-note">{tr("Escudos: autores, procedencia y licencias en","Arms: authors, sources and licences in")} <a href={en?"/en/licences#escudos":"/es/licencias#escudos"}>{tr("Licencias","Licences")}</a>.</p>}
 
         {!loading && !error && tipo === "historias" && <StoryCatalog items={filtrados} progress={progresoHistorias} locale={locale}/>}
