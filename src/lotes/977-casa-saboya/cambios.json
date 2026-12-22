@@ -1,0 +1,46 @@
+{
+ "SANCHO1PORT": {
+  "madre": "MATILDESABPORT"
+ },
+ "TOMAS1SAB": {
+  "padre": "HUMBERTO3SAB",
+  "madre": "BEATRIZVIENNE"
+ },
+ "PEDRO2SAB": {
+  "conyuges": [
+   "INESFAUCIGNY"
+  ]
+ },
+ "FELIPE1SAB": {
+  "conyuges": [
+   "ALIXMERANIA"
+  ]
+ },
+ "EDUARDOSAB": {
+  "conyuges": [
+   "BLANCABORGSAB"
+  ]
+ },
+ "MARIAJUANANEMOURS": {
+  "padre": "CARLOSAMADEONEMOURS",
+  "madre": "ISABELVENDOMENEM"
+ },
+ "MARIAVITTORIAFRANCESCASAB": {
+  "madre": "JUANAVERRUA"
+ },
+ "VICTOREMANUEL1SAB": {
+  "conyuges": [
+   "MARIATERESAESTESAB"
+  ]
+ },
+ "CARLOSFELIXSAB": {
+  "conyuges": [
+   "MARIACRISTINANAPSAB"
+  ]
+ },
+ "CARLOSALBERTOSAB": {
+  "conyuges": [
+   "MARIATERESATOSCSAB"
+  ]
+ }
+}

@@ -781,7 +781,8 @@ const TERRITORIOS_BASE = Object.freeze({
   "Piamonte": {
     "clase": "principado",
     "naturaleza": "entidad",
-    "componentes": []
+    "componentes": [],
+    "titulosDeGobierno": ["Señor"]
   },
   "Pólotsk": {
     "clase": "principado",

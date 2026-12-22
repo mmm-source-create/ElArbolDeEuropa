@@ -1,0 +1,2078 @@
+{
+ "person:HUMBERTO1SAB:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«HUMBERT, son of --- ([970/75]-1 Jul [1047/51], bur Saint-Jean de Maurienne).»",
+    "locatorEn": "“HUMBERT, son of --- ([970/75]-1 Jul [1047/51], bur Saint-Jean de Maurienne).”"
+   }
+  ]
+ },
+ "person:HUMBERTO1SAB:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«HUMBERT, son of --- ([970/75]-1 Jul [1047/51], bur Saint-Jean de Maurienne).»",
+    "locatorEn": "“HUMBERT, son of --- ([970/75]-1 Jul [1047/51], bur Saint-Jean de Maurienne).”"
+   }
+  ]
+ },
+ "person:HUMBERTO1SAB:government:Saboya:1032:1048:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«Humbert [I] Comte de Maurienne served Emperor Konrad II, after the emperor inherited the kingdom of Burgundy following the death in 1032 of King Rudolf III, and was rewarded with the grant of Chablais»",
+    "locatorEn": "“Humbert [I] Comte de Maurienne served Emperor Konrad II, after the emperor inherited the kingdom of Burgundy following the death in 1032 of King Rudolf III, and was rewarded with the grant of Chablais”"
+   }
+  ]
+ },
+ "person:AMEDEO1SAB:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Amedeo I, conte di Savoia»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Amedeo I, conte di Savoia”",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-i-conte-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«Quasi sicuramente primogenito di Umberto Biancamano» «la morte non può essere collocata molto dopo il 1051»",
+    "locatorEn": "“Quasi sicuramente primogenito di Umberto Biancamano” “la morte non può essere collocata molto dopo il 1051”"
+   }
+  ]
+ },
+ "person:AMEDEO1SAB:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Amedeo I, conte di Savoia»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Amedeo I, conte di Savoia”",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-i-conte-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«Quasi sicuramente primogenito di Umberto Biancamano» «la morte non può essere collocata molto dopo il 1051»",
+    "locatorEn": "“Quasi sicuramente primogenito di Umberto Biancamano” “la morte non può essere collocata molto dopo il 1051”"
+   }
+  ]
+ },
+ "person:AMEDEO1SAB:government:Saboya:1048:1051:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«He succeeded his father in [1047/51] as AMEDEE I \"la Queue\" Comte de Maurienne et de Chablais.»",
+    "locatorEn": "“He succeeded his father in [1047/51] as AMEDEE I \"la Queue\" Comte de Maurienne et de Chablais.”"
+   }
+  ]
+ },
+ "person:ODDONESAB:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«ODDON de Maurienne, son of HUMBERT Comte de Maurienne & his wife Auxilia --- ([1017]-1 Mar 1060, bur Turin, cathedral of San Giovanni).»",
+    "locatorEn": "“ODDON de Maurienne, son of HUMBERT Comte de Maurienne & his wife Auxilia --- ([1017]-1 Mar 1060, bur Turin, cathedral of San Giovanni).”"
+   }
+  ]
+ },
+ "person:ODDONESAB:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«ODDON de Maurienne, son of HUMBERT Comte de Maurienne & his wife Auxilia --- ([1017]-1 Mar 1060, bur Turin, cathedral of San Giovanni).»",
+    "locatorEn": "“ODDON de Maurienne, son of HUMBERT Comte de Maurienne & his wife Auxilia --- ([1017]-1 Mar 1060, bur Turin, cathedral of San Giovanni).”"
+   }
+  ]
+ },
+ "person:ODDONESAB:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«ODDON de Maurienne, son of HUMBERT Comte de Maurienne & his wife Auxilia --- ([1017]-1 Mar 1060, bur Turin, cathedral of San Giovanni).»",
+    "locatorEn": "“ODDON de Maurienne, son of HUMBERT Comte de Maurienne & his wife Auxilia --- ([1017]-1 Mar 1060, bur Turin, cathedral of San Giovanni).”"
+   }
+  ]
+ },
+ "person:ODDONESAB:government:Saboya:1051:1060:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«He succeeded his brother in [1051] as ODDON Comte de Maurienne et de Chablais.»",
+    "locatorEn": "“He succeeded his brother in [1051] as ODDON Comte de Maurienne et de Chablais.”"
+   }
+  ]
+ },
+ "person:ODDONESAB:spouse:ADELAIDASUSA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m ([1046]) as her third husband, ADELAIDA di Susa, Marchesa di Susa» «(Turin 1020-Canischio in Canavese 27 Dec 1091, bur Turin, cathedral of San Giovanni)»",
+    "locatorEn": "“m ([1046]) as her third husband, ADELAIDA di Susa, Marchesa di Susa” “(Turin 1020-Canischio in Canavese 27 Dec 1091, bur Turin, cathedral of San Giovanni)”"
+   }
+  ]
+ },
+ "person:ADELAIDASUSA:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m ([1046]) as her third husband, ADELAIDA di Susa, Marchesa di Susa» «(Turin 1020-Canischio in Canavese 27 Dec 1091, bur Turin, cathedral of San Giovanni)»",
+    "locatorEn": "“m ([1046]) as her third husband, ADELAIDA di Susa, Marchesa di Susa” “(Turin 1020-Canischio in Canavese 27 Dec 1091, bur Turin, cathedral of San Giovanni)”"
+   }
+  ]
+ },
+ "person:ADELAIDASUSA:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m ([1046]) as her third husband, ADELAIDA di Susa, Marchesa di Susa» «(Turin 1020-Canischio in Canavese 27 Dec 1091, bur Turin, cathedral of San Giovanni)»",
+    "locatorEn": "“m ([1046]) as her third husband, ADELAIDA di Susa, Marchesa di Susa” “(Turin 1020-Canischio in Canavese 27 Dec 1091, bur Turin, cathedral of San Giovanni)”"
+   }
+  ]
+ },
+ "person:ADELAIDASUSA:spouse:ODDONESAB": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m ([1046]) as her third husband, ADELAIDA di Susa, Marchesa di Susa» «(Turin 1020-Canischio in Canavese 27 Dec 1091, bur Turin, cathedral of San Giovanni)»",
+    "locatorEn": "“m ([1046]) as her third husband, ADELAIDA di Susa, Marchesa di Susa” “(Turin 1020-Canischio in Canavese 27 Dec 1091, bur Turin, cathedral of San Giovanni)”"
+   }
+  ]
+ },
+ "person:ADELAIDASUSA:government:Saboya:1060:1064:Regente": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«She was regent for her son in 1060 after the death of her husband, playing a significant role in support of Heinrich IV King of Germany»",
+    "locatorEn": "“She was regent for her son in 1060 after the death of her husband, playing a significant role in support of Heinrich IV King of Germany”"
+   }
+  ]
+ },
+ "person:PEDRO1SAB:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«1. PIERRE de Savoie ([1047/49]-killed 9 Aug 1078).» «He succeeded his father in 1060 as PIERRE I Comte de Savoie, Aosta, Maurienne et Chablais, Marchese di Susa, under the regency of his mother until 1064.»",
+    "locatorEn": "“1. PIERRE de Savoie ([1047/49]-killed 9 Aug 1078).” “He succeeded his father in 1060 as PIERRE I Comte de Savoie, Aosta, Maurienne et Chablais, Marchese di Susa, under the regency of his mother until 1064.”"
+   }
+  ]
+ },
+ "person:PEDRO1SAB:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«1. PIERRE de Savoie ([1047/49]-killed 9 Aug 1078).» «He succeeded his father in 1060 as PIERRE I Comte de Savoie, Aosta, Maurienne et Chablais, Marchese di Susa, under the regency of his mother until 1064.»",
+    "locatorEn": "“1. PIERRE de Savoie ([1047/49]-killed 9 Aug 1078).” “He succeeded his father in 1060 as PIERRE I Comte de Savoie, Aosta, Maurienne et Chablais, Marchese di Susa, under the regency of his mother until 1064.”"
+   }
+  ]
+ },
+ "person:PEDRO1SAB:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«1. PIERRE de Savoie ([1047/49]-killed 9 Aug 1078).» «He succeeded his father in 1060 as PIERRE I Comte de Savoie, Aosta, Maurienne et Chablais, Marchese di Susa, under the regency of his mother until 1064.»",
+    "locatorEn": "“1. PIERRE de Savoie ([1047/49]-killed 9 Aug 1078).” “He succeeded his father in 1060 as PIERRE I Comte de Savoie, Aosta, Maurienne et Chablais, Marchese di Susa, under the regency of his mother until 1064.”"
+   }
+  ]
+ },
+ "person:PEDRO1SAB:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«1. PIERRE de Savoie ([1047/49]-killed 9 Aug 1078).» «He succeeded his father in 1060 as PIERRE I Comte de Savoie, Aosta, Maurienne et Chablais, Marchese di Susa, under the regency of his mother until 1064.»",
+    "locatorEn": "“1. PIERRE de Savoie ([1047/49]-killed 9 Aug 1078).” “He succeeded his father in 1060 as PIERRE I Comte de Savoie, Aosta, Maurienne et Chablais, Marchese di Susa, under the regency of his mother until 1064.”"
+   }
+  ]
+ },
+ "person:PEDRO1SAB:government:Saboya:1060:1078:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«1. PIERRE de Savoie ([1047/49]-killed 9 Aug 1078).» «He succeeded his father in 1060 as PIERRE I Comte de Savoie, Aosta, Maurienne et Chablais, Marchese di Susa, under the regency of his mother until 1064.»",
+    "locatorEn": "“1. PIERRE de Savoie ([1047/49]-killed 9 Aug 1078).” “He succeeded his father in 1060 as PIERRE I Comte de Savoie, Aosta, Maurienne et Chablais, Marchese di Susa, under the regency of his mother until 1064.”"
+   }
+  ]
+ },
+ "person:AMEDEO2SAB:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Amedeo II, conte di Savoia»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Amedeo II, conte di Savoia”",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-ii-conte-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«Figlio secondogenito di Oddone, conte di Savoia e di Adelaide, contessa di Torino, nacque probabilmente intorno al 1050» «A. sarebbe morto in Torino il 26 genn. 1080»",
+    "locatorEn": "“Figlio secondogenito di Oddone, conte di Savoia e di Adelaide, contessa di Torino, nacque probabilmente intorno al 1050” “A. sarebbe morto in Torino il 26 genn. 1080”"
+   }
+  ]
+ },
+ "person:AMEDEO2SAB:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Amedeo II, conte di Savoia»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Amedeo II, conte di Savoia”",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-ii-conte-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«Figlio secondogenito di Oddone, conte di Savoia e di Adelaide, contessa di Torino, nacque probabilmente intorno al 1050» «A. sarebbe morto in Torino il 26 genn. 1080»",
+    "locatorEn": "“Figlio secondogenito di Oddone, conte di Savoia e di Adelaide, contessa di Torino, nacque probabilmente intorno al 1050” “A. sarebbe morto in Torino il 26 genn. 1080”"
+   }
+  ]
+ },
+ "person:AMEDEO2SAB:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Amedeo II, conte di Savoia»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Amedeo II, conte di Savoia”",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-ii-conte-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«Figlio secondogenito di Oddone, conte di Savoia e di Adelaide, contessa di Torino, nacque probabilmente intorno al 1050» «A. sarebbe morto in Torino il 26 genn. 1080»",
+    "locatorEn": "“Figlio secondogenito di Oddone, conte di Savoia e di Adelaide, contessa di Torino, nacque probabilmente intorno al 1050” “A. sarebbe morto in Torino il 26 genn. 1080”"
+   }
+  ]
+ },
+ "person:AMEDEO2SAB:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Amedeo II, conte di Savoia»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Amedeo II, conte di Savoia”",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-ii-conte-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«Figlio secondogenito di Oddone, conte di Savoia e di Adelaide, contessa di Torino, nacque probabilmente intorno al 1050» «A. sarebbe morto in Torino il 26 genn. 1080»",
+    "locatorEn": "“Figlio secondogenito di Oddone, conte di Savoia e di Adelaide, contessa di Torino, nacque probabilmente intorno al 1050” “A. sarebbe morto in Torino il 26 genn. 1080”"
+   }
+  ]
+ },
+ "person:AMEDEO2SAB:government:Saboya:1078:1080:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Amedeo II, conte di Savoia»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Amedeo II, conte di Savoia”",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-ii-conte-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«Morto Pietro il 9 ag. 1078, A. raccolse l'eredità comitale»",
+    "locatorEn": "“Morto Pietro il 9 ag. 1078, A. raccolse l'eredità comitale”"
+   }
+  ]
+ },
+ "person:AMEDEO2SAB:spouse:JUANAGINEBRASAB": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Amedeo II, conte di Savoia»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Amedeo II, conte di Savoia”",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-ii-conte-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«Pare che avesse sposato una certa Giovanna, figlia di Geroldo, conte di Ginevra, da cui avrebbe avuto vari figli»",
+    "locatorEn": "“Pare che avesse sposato una certa Giovanna, figlia di Geroldo, conte di Ginevra, da cui avrebbe avuto vari figli”"
+   }
+  ]
+ },
+ "person:JUANAGINEBRASAB:spouse:AMEDEO2SAB": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Amedeo II, conte di Savoia»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Amedeo II, conte di Savoia”",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-ii-conte-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«Pare che avesse sposato una certa Giovanna, figlia di Geroldo, conte di Ginevra, da cui avrebbe avuto vari figli»",
+    "locatorEn": "“Pare che avesse sposato una certa Giovanna, figlia di Geroldo, conte di Ginevra, da cui avrebbe avuto vari figli”"
+   }
+  ]
+ },
+ "person:HUMBERTO2SAB:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«HUMBERT de Savoie, son of AMEDEE II Comte de Savoie & his wife Jeanne [de Genève] ([1072]-Moûtiers 19 Oct 1103, bur Moûtiers).» «He succeeded his father in 1080 as HUMBERT II \"le Renforcé\" Comte de Maurienne et de Savoie, under the regency of his paternal grandmother.»",
+    "locatorEn": "“HUMBERT de Savoie, son of AMEDEE II Comte de Savoie & his wife Jeanne [de Genève] ([1072]-Moûtiers 19 Oct 1103, bur Moûtiers).” “He succeeded his father in 1080 as HUMBERT II \"le Renforcé\" Comte de Maurienne et de Savoie, under the regency of his paternal grandmother.”"
+   }
+  ]
+ },
+ "person:HUMBERTO2SAB:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«HUMBERT de Savoie, son of AMEDEE II Comte de Savoie & his wife Jeanne [de Genève] ([1072]-Moûtiers 19 Oct 1103, bur Moûtiers).» «He succeeded his father in 1080 as HUMBERT II \"le Renforcé\" Comte de Maurienne et de Savoie, under the regency of his paternal grandmother.»",
+    "locatorEn": "“HUMBERT de Savoie, son of AMEDEE II Comte de Savoie & his wife Jeanne [de Genève] ([1072]-Moûtiers 19 Oct 1103, bur Moûtiers).” “He succeeded his father in 1080 as HUMBERT II \"le Renforcé\" Comte de Maurienne et de Savoie, under the regency of his paternal grandmother.”"
+   }
+  ]
+ },
+ "person:HUMBERTO2SAB:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«HUMBERT de Savoie, son of AMEDEE II Comte de Savoie & his wife Jeanne [de Genève] ([1072]-Moûtiers 19 Oct 1103, bur Moûtiers).» «He succeeded his father in 1080 as HUMBERT II \"le Renforcé\" Comte de Maurienne et de Savoie, under the regency of his paternal grandmother.»",
+    "locatorEn": "“HUMBERT de Savoie, son of AMEDEE II Comte de Savoie & his wife Jeanne [de Genève] ([1072]-Moûtiers 19 Oct 1103, bur Moûtiers).” “He succeeded his father in 1080 as HUMBERT II \"le Renforcé\" Comte de Maurienne et de Savoie, under the regency of his paternal grandmother.”"
+   }
+  ]
+ },
+ "person:HUMBERTO2SAB:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«HUMBERT de Savoie, son of AMEDEE II Comte de Savoie & his wife Jeanne [de Genève] ([1072]-Moûtiers 19 Oct 1103, bur Moûtiers).» «He succeeded his father in 1080 as HUMBERT II \"le Renforcé\" Comte de Maurienne et de Savoie, under the regency of his paternal grandmother.»",
+    "locatorEn": "“HUMBERT de Savoie, son of AMEDEE II Comte de Savoie & his wife Jeanne [de Genève] ([1072]-Moûtiers 19 Oct 1103, bur Moûtiers).” “He succeeded his father in 1080 as HUMBERT II \"le Renforcé\" Comte de Maurienne et de Savoie, under the regency of his paternal grandmother.”"
+   }
+  ]
+ },
+ "person:HUMBERTO2SAB:government:Saboya:1080:1103:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«HUMBERT de Savoie, son of AMEDEE II Comte de Savoie & his wife Jeanne [de Genève] ([1072]-Moûtiers 19 Oct 1103, bur Moûtiers).» «He succeeded his father in 1080 as HUMBERT II \"le Renforcé\" Comte de Maurienne et de Savoie, under the regency of his paternal grandmother.»",
+    "locatorEn": "“HUMBERT de Savoie, son of AMEDEE II Comte de Savoie & his wife Jeanne [de Genève] ([1072]-Moûtiers 19 Oct 1103, bur Moûtiers).” “He succeeded his father in 1080 as HUMBERT II \"le Renforcé\" Comte de Maurienne et de Savoie, under the regency of his paternal grandmother.”"
+   }
+  ]
+ },
+ "person:HUMBERTO2SAB:spouse:GISELABORGSAB": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m ([1090]) as her first husband, GISELE de Bourgogne, daughter of GUILLAUME I Comte Palatin de Bourgogne, Comte de Vienne et de Mâcon & his wife Etiennette --- ([1075]-after 1133).»",
+    "locatorEn": "“m ([1090]) as her first husband, GISELE de Bourgogne, daughter of GUILLAUME I Comte Palatin de Bourgogne, Comte de Vienne et de Mâcon & his wife Etiennette --- ([1075]-after 1133).”"
+   }
+  ]
+ },
+ "person:GISELABORGSAB:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m ([1090]) as her first husband, GISELE de Bourgogne, daughter of GUILLAUME I Comte Palatin de Bourgogne, Comte de Vienne et de Mâcon & his wife Etiennette --- ([1075]-after 1133).»",
+    "locatorEn": "“m ([1090]) as her first husband, GISELE de Bourgogne, daughter of GUILLAUME I Comte Palatin de Bourgogne, Comte de Vienne et de Mâcon & his wife Etiennette --- ([1075]-after 1133).”"
+   }
+  ]
+ },
+ "person:GISELABORGSAB:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m ([1090]) as her first husband, GISELE de Bourgogne, daughter of GUILLAUME I Comte Palatin de Bourgogne, Comte de Vienne et de Mâcon & his wife Etiennette --- ([1075]-after 1133).»",
+    "locatorEn": "“m ([1090]) as her first husband, GISELE de Bourgogne, daughter of GUILLAUME I Comte Palatin de Bourgogne, Comte de Vienne et de Mâcon & his wife Etiennette --- ([1075]-after 1133).”"
+   }
+  ]
+ },
+ "person:GISELABORGSAB:spouse:HUMBERTO2SAB": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m ([1090]) as her first husband, GISELE de Bourgogne, daughter of GUILLAUME I Comte Palatin de Bourgogne, Comte de Vienne et de Mâcon & his wife Etiennette --- ([1075]-after 1133).»",
+    "locatorEn": "“m ([1090]) as her first husband, GISELE de Bourgogne, daughter of GUILLAUME I Comte Palatin de Bourgogne, Comte de Vienne et de Mâcon & his wife Etiennette --- ([1075]-after 1133).”"
+   }
+  ]
+ },
+ "person:AMEDEO3SAB:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Amedeo III, conte di Savoia»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Amedeo III, conte di Savoia”",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-iii-conte-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«Figlio primogenito di Umberto II conte di Savoia e di Gisela di Borgogna, figlia di Guglielmo II conte di Franca Contea, successe al padre morto il 19 ott. 1103.» «si può pensare che sia nato verso il 1094»",
+    "locatorEn": "“Figlio primogenito di Umberto II conte di Savoia e di Gisela di Borgogna, figlia di Guglielmo II conte di Franca Contea, successe al padre morto il 19 ott. 1103.” “si può pensare che sia nato verso il 1094”"
+   }
+  ]
+ },
+ "person:AMEDEO3SAB:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Amedeo III, conte di Savoia»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Amedeo III, conte di Savoia”",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-iii-conte-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«Figlio primogenito di Umberto II conte di Savoia e di Gisela di Borgogna, figlia di Guglielmo II conte di Franca Contea, successe al padre morto il 19 ott. 1103.» «si può pensare che sia nato verso il 1094»",
+    "locatorEn": "“Figlio primogenito di Umberto II conte di Savoia e di Gisela di Borgogna, figlia di Guglielmo II conte di Franca Contea, successe al padre morto il 19 ott. 1103.” “si può pensare che sia nato verso il 1094”"
+   }
+  ]
+ },
+ "person:AMEDEO3SAB:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Amedeo III, conte di Savoia»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Amedeo III, conte di Savoia”",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-iii-conte-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«Figlio primogenito di Umberto II conte di Savoia e di Gisela di Borgogna, figlia di Guglielmo II conte di Franca Contea, successe al padre morto il 19 ott. 1103.» «si può pensare che sia nato verso il 1094»",
+    "locatorEn": "“Figlio primogenito di Umberto II conte di Savoia e di Gisela di Borgogna, figlia di Guglielmo II conte di Franca Contea, successe al padre morto il 19 ott. 1103.” “si può pensare che sia nato verso il 1094”"
+   }
+  ]
+ },
+ "person:AMEDEO3SAB:government:Saboya:1103:1148:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Amedeo III, conte di Savoia»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Amedeo III, conte di Savoia”",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-iii-conte-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«Figlio primogenito di Umberto II conte di Savoia e di Gisela di Borgogna, figlia di Guglielmo II conte di Franca Contea, successe al padre morto il 19 ott. 1103.» «si può pensare che sia nato verso il 1094»",
+    "locatorEn": "“Figlio primogenito di Umberto II conte di Savoia e di Gisela di Borgogna, figlia di Guglielmo II conte di Franca Contea, successe al padre morto il 19 ott. 1103.” “si può pensare che sia nato verso il 1094”"
+   }
+  ]
+ },
+ "person:AMEDEO3SAB:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Amedeo III, conte di Savoia»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Amedeo III, conte di Savoia”",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-iii-conte-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«Figlio primogenito di Umberto II conte di Savoia e di Gisela di Borgogna, figlia di Guglielmo II conte di Franca Contea, successe al padre morto il 19 ott. 1103.» «si può pensare che sia nato verso il 1094»",
+    "locatorEn": "“Figlio primogenito di Umberto II conte di Savoia e di Gisela di Borgogna, figlia di Guglielmo II conte di Franca Contea, successe al padre morto il 19 ott. 1103.” “si può pensare che sia nato verso il 1094”"
+   },
+   {
+    "title": "Dizionario Biografico degli Italiani — «Amedeo III, conte di Savoia»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Amedeo III, conte di Savoia”",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-iii-conte-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«morì a Nicosia il 1 apr. 1148»",
+    "locatorEn": "“morì a Nicosia il 1 apr. 1148”"
+   }
+  ]
+ },
+ "person:AMEDEO3SAB:spouse:MATILDEALBON": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Amedeo III, conte di Savoia»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Amedeo III, conte di Savoia”",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-iii-conte-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«dalla seconda, Matilde d'Albon, ebbe un figlio, Umberto, che gli successe, e varie figlie»",
+    "locatorEn": "“dalla seconda, Matilde d'Albon, ebbe un figlio, Umberto, che gli successe, e varie figlie”"
+   }
+  ]
+ },
+ "person:MATILDEALBON:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m secondly ([Jul 1134/1135]) MATHILDE d'Albon, daughter of GUIGUES [V] Comte d'Albon [Viennois] & his wife Regina [Matilda] --- ([1112/16]-after 30 Mar 1148).»",
+    "locatorEn": "“m secondly ([Jul 1134/1135]) MATHILDE d'Albon, daughter of GUIGUES [V] Comte d'Albon [Viennois] & his wife Regina [Matilda] --- ([1112/16]-after 30 Mar 1148).”"
+   }
+  ]
+ },
+ "person:MATILDEALBON:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m secondly ([Jul 1134/1135]) MATHILDE d'Albon, daughter of GUIGUES [V] Comte d'Albon [Viennois] & his wife Regina [Matilda] --- ([1112/16]-after 30 Mar 1148).»",
+    "locatorEn": "“m secondly ([Jul 1134/1135]) MATHILDE d'Albon, daughter of GUIGUES [V] Comte d'Albon [Viennois] & his wife Regina [Matilda] --- ([1112/16]-after 30 Mar 1148).”"
+   }
+  ]
+ },
+ "person:MATILDEALBON:spouse:AMEDEO3SAB": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Amedeo III, conte di Savoia»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Amedeo III, conte di Savoia”",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-iii-conte-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«dalla seconda, Matilde d'Albon, ebbe un figlio, Umberto, che gli successe, e varie figlie»",
+    "locatorEn": "“dalla seconda, Matilde d'Albon, ebbe un figlio, Umberto, che gli successe, e varie figlie”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m secondly ([Jul 1134/1135]) MATHILDE d'Albon, daughter of GUIGUES [V] Comte d'Albon [Viennois] & his wife Regina [Matilda] --- ([1112/16]-after 30 Mar 1148).»",
+    "locatorEn": "“m secondly ([Jul 1134/1135]) MATHILDE d'Albon, daughter of GUIGUES [V] Comte d'Albon [Viennois] & his wife Regina [Matilda] --- ([1112/16]-after 30 Mar 1148).”"
+   }
+  ]
+ },
+ "person:MATILDESABPORT:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«2. MATHILDE de Savoie ([1125]»",
+    "locatorEn": "“2. MATHILDE de Savoie ([1125]”"
+   }
+  ]
+ },
+ "person:MATILDESABPORT:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«-Coimbra 4 Nov 1157, bur Coimbra, Church of the Cross).» «“Rex Donnus Alfonsus” and “Donnam Matildam, Comitis Amadæi de Moriana filiam”»",
+    "locatorEn": "“-Coimbra 4 Nov 1157, bur Coimbra, Church of the Cross).” ““Rex Donnus Alfonsus” and “Donnam Matildam, Comitis Amadæi de Moriana filiam””"
+   }
+  ]
+ },
+ "person:MATILDESABPORT:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«-Coimbra 4 Nov 1157, bur Coimbra, Church of the Cross).» «“Rex Donnus Alfonsus” and “Donnam Matildam, Comitis Amadæi de Moriana filiam”»",
+    "locatorEn": "“-Coimbra 4 Nov 1157, bur Coimbra, Church of the Cross).” ““Rex Donnus Alfonsus” and “Donnam Matildam, Comitis Amadæi de Moriana filiam””"
+   },
+   {
+    "title": "Dizionario Biografico degli Italiani — «Amedeo III, conte di Savoia»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Amedeo III, conte di Savoia”",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-iii-conte-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«Matilde, andò sposa ad Alfonso di Portogallo con cui iniziò la dinastia reale di quel nuovo regno»",
+    "locatorEn": "“Matilde, andò sposa ad Alfonso di Portogallo con cui iniziò la dinastia reale di quel nuovo regno”"
+   }
+  ]
+ },
+ "person:HUMBERTO3SAB:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«HUMBERT de Savoie, son of AMEDEE III Comte de Maurienne et de Savoie & his second wife Mathilde d'Albon [Viennois] (Avigliana 4 Aug 1136-Chambéry 4 Mar 1189, bur Abbaye de Hautecombe).»",
+    "locatorEn": "“HUMBERT de Savoie, son of AMEDEE III Comte de Maurienne et de Savoie & his second wife Mathilde d'Albon [Viennois] (Avigliana 4 Aug 1136-Chambéry 4 Mar 1189, bur Abbaye de Hautecombe).”"
+   }
+  ]
+ },
+ "person:HUMBERTO3SAB:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«HUMBERT de Savoie, son of AMEDEE III Comte de Maurienne et de Savoie & his second wife Mathilde d'Albon [Viennois] (Avigliana 4 Aug 1136-Chambéry 4 Mar 1189, bur Abbaye de Hautecombe).»",
+    "locatorEn": "“HUMBERT de Savoie, son of AMEDEE III Comte de Maurienne et de Savoie & his second wife Mathilde d'Albon [Viennois] (Avigliana 4 Aug 1136-Chambéry 4 Mar 1189, bur Abbaye de Hautecombe).”"
+   }
+  ]
+ },
+ "person:HUMBERTO3SAB:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«HUMBERT de Savoie, son of AMEDEE III Comte de Maurienne et de Savoie & his second wife Mathilde d'Albon [Viennois] (Avigliana 4 Aug 1136-Chambéry 4 Mar 1189, bur Abbaye de Hautecombe).»",
+    "locatorEn": "“HUMBERT de Savoie, son of AMEDEE III Comte de Maurienne et de Savoie & his second wife Mathilde d'Albon [Viennois] (Avigliana 4 Aug 1136-Chambéry 4 Mar 1189, bur Abbaye de Hautecombe).”"
+   }
+  ]
+ },
+ "person:HUMBERTO3SAB:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«HUMBERT de Savoie, son of AMEDEE III Comte de Maurienne et de Savoie & his second wife Mathilde d'Albon [Viennois] (Avigliana 4 Aug 1136-Chambéry 4 Mar 1189, bur Abbaye de Hautecombe).»",
+    "locatorEn": "“HUMBERT de Savoie, son of AMEDEE III Comte de Maurienne et de Savoie & his second wife Mathilde d'Albon [Viennois] (Avigliana 4 Aug 1136-Chambéry 4 Mar 1189, bur Abbaye de Hautecombe).”"
+   }
+  ]
+ },
+ "person:HUMBERTO3SAB:government:Saboya:1148:1189:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«He succeeded in 1150 as HUMBERT III Comte de Maurienne et de Savoie.»",
+    "locatorEn": "“He succeeded in 1150 as HUMBERT III Comte de Maurienne et de Savoie.”"
+   },
+   {
+    "title": "Dizionario Biografico degli Italiani — «Amedeo III, conte di Savoia»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Amedeo III, conte di Savoia”",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-iii-conte-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«morì a Nicosia il 1 apr. 1148»",
+    "locatorEn": "“morì a Nicosia il 1 apr. 1148”"
+   }
+  ]
+ },
+ "person:HUMBERTO3SAB:spouse:BEATRIZVIENNE": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m fourthly ([1175]) BEATRIX de Vienne, daughter of GERARD Comte de Mâcon et de Vienne [Bourgogne-Comté] & his wife Maurette de Salins (-8 Apr 1230).»",
+    "locatorEn": "“m fourthly ([1175]) BEATRIX de Vienne, daughter of GERARD Comte de Mâcon et de Vienne [Bourgogne-Comté] & his wife Maurette de Salins (-8 Apr 1230).”"
+   }
+  ]
+ },
+ "person:BEATRIZVIENNE:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m fourthly ([1175]) BEATRIX de Vienne, daughter of GERARD Comte de Mâcon et de Vienne [Bourgogne-Comté] & his wife Maurette de Salins (-8 Apr 1230).»",
+    "locatorEn": "“m fourthly ([1175]) BEATRIX de Vienne, daughter of GERARD Comte de Mâcon et de Vienne [Bourgogne-Comté] & his wife Maurette de Salins (-8 Apr 1230).”"
+   }
+  ]
+ },
+ "person:BEATRIZVIENNE:spouse:HUMBERTO3SAB": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m fourthly ([1175]) BEATRIX de Vienne, daughter of GERARD Comte de Mâcon et de Vienne [Bourgogne-Comté] & his wife Maurette de Salins (-8 Apr 1230).»",
+    "locatorEn": "“m fourthly ([1175]) BEATRIX de Vienne, daughter of GERARD Comte de Mâcon et de Vienne [Bourgogne-Comté] & his wife Maurette de Salins (-8 Apr 1230).”"
+   }
+  ]
+ },
+ "person:INESFAUCIGNY:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (Betrothed Feb 1234, after 25 Jun 1236) AGNES de Faucigny, daughter and heiress of AYMON [II] Seigneur de Faucigny & his first wife Béatrix de Bourgogne[-Comté] (-11 Aug 1268, bur Faucigny, Abbaye de Contamine).»",
+    "locatorEn": "“m (Betrothed Feb 1234, after 25 Jun 1236) AGNES de Faucigny, daughter and heiress of AYMON [II] Seigneur de Faucigny & his first wife Béatrix de Bourgogne[-Comté] (-11 Aug 1268, bur Faucigny, Abbaye de Contamine).”"
+   }
+  ]
+ },
+ "person:INESFAUCIGNY:spouse:PEDRO2SAB": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (Betrothed Feb 1234, after 25 Jun 1236) AGNES de Faucigny, daughter and heiress of AYMON [II] Seigneur de Faucigny & his first wife Béatrix de Bourgogne[-Comté] (-11 Aug 1268, bur Faucigny, Abbaye de Contamine).»",
+    "locatorEn": "“m (Betrothed Feb 1234, after 25 Jun 1236) AGNES de Faucigny, daughter and heiress of AYMON [II] Seigneur de Faucigny & his first wife Béatrix de Bourgogne[-Comté] (-11 Aug 1268, bur Faucigny, Abbaye de Contamine).”"
+   }
+  ]
+ },
+ "person:ALIXMERANIA:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (11 Jun 1267) as her second husband, ALIX [Adelheid] Ctss Palatine de Bourgogne, widow of HUGUES de Chalon Seigneur de Salins [Bourgogne-Comté], daughter of OTTO I von Andechs Comte Palatin de Bourgogne Duca di Merano & his first wife Beatrix von Hohenstaufen Ctss Palatine de Bourgogne (-Evian 8 Mar 1279).»",
+    "locatorEn": "“m (11 Jun 1267) as her second husband, ALIX [Adelheid] Ctss Palatine de Bourgogne, widow of HUGUES de Chalon Seigneur de Salins [Bourgogne-Comté], daughter of OTTO I von Andechs Comte Palatin de Bourgogne Duca di Merano & his first wife Beatrix von Hohenstaufen Ctss Palatine de Bourgogne (-Evian 8 Mar 1279).”"
+   }
+  ]
+ },
+ "person:ALIXMERANIA:spouse:FELIPE1SAB": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (11 Jun 1267) as her second husband, ALIX [Adelheid] Ctss Palatine de Bourgogne, widow of HUGUES de Chalon Seigneur de Salins [Bourgogne-Comté], daughter of OTTO I von Andechs Comte Palatin de Bourgogne Duca di Merano & his first wife Beatrix von Hohenstaufen Ctss Palatine de Bourgogne (-Evian 8 Mar 1279).»",
+    "locatorEn": "“m (11 Jun 1267) as her second husband, ALIX [Adelheid] Ctss Palatine de Bourgogne, widow of HUGUES de Chalon Seigneur de Salins [Bourgogne-Comté], daughter of OTTO I von Andechs Comte Palatin de Bourgogne Duca di Merano & his first wife Beatrix von Hohenstaufen Ctss Palatine de Bourgogne (-Evian 8 Mar 1279).”"
+   }
+  ]
+ },
+ "person:BLANCABORGSAB:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«BLANCHE de Bourgogne, daughter of ROBERT II Duke of Burgundy [Capet] & his wife Agnès de France ([1288]-Dijon 27 or 28 Jul 1348, bur Dijon, église des Cordeliers).»",
+    "locatorEn": "“BLANCHE de Bourgogne, daughter of ROBERT II Duke of Burgundy [Capet] & his wife Agnès de France ([1288]-Dijon 27 or 28 Jul 1348, bur Dijon, église des Cordeliers).”"
+   }
+  ]
+ },
+ "person:BLANCABORGSAB:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«BLANCHE de Bourgogne, daughter of ROBERT II Duke of Burgundy [Capet] & his wife Agnès de France ([1288]-Dijon 27 or 28 Jul 1348, bur Dijon, église des Cordeliers).»",
+    "locatorEn": "“BLANCHE de Bourgogne, daughter of ROBERT II Duke of Burgundy [Capet] & his wife Agnès de France ([1288]-Dijon 27 or 28 Jul 1348, bur Dijon, église des Cordeliers).”"
+   }
+  ]
+ },
+ "person:BLANCABORGSAB:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«BLANCHE de Bourgogne, daughter of ROBERT II Duke of Burgundy [Capet] & his wife Agnès de France ([1288]-Dijon 27 or 28 Jul 1348, bur Dijon, église des Cordeliers).»",
+    "locatorEn": "“BLANCHE de Bourgogne, daughter of ROBERT II Duke of Burgundy [Capet] & his wife Agnès de France ([1288]-Dijon 27 or 28 Jul 1348, bur Dijon, église des Cordeliers).”"
+   }
+  ]
+ },
+ "person:BLANCABORGSAB:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«BLANCHE de Bourgogne, daughter of ROBERT II Duke of Burgundy [Capet] & his wife Agnès de France ([1288]-Dijon 27 or 28 Jul 1348, bur Dijon, église des Cordeliers).»",
+    "locatorEn": "“BLANCHE de Bourgogne, daughter of ROBERT II Duke of Burgundy [Capet] & his wife Agnès de France ([1288]-Dijon 27 or 28 Jul 1348, bur Dijon, église des Cordeliers).”"
+   }
+  ]
+ },
+ "person:BLANCABORGSAB:spouse:EDUARDOSAB": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«BLANCHE de Bourgogne, daughter of ROBERT II Duke of Burgundy [Capet] & his wife Agnès de France ([1288]-Dijon 27 or 28 Jul 1348, bur Dijon, église des Cordeliers).»",
+    "locatorEn": "“BLANCHE de Bourgogne, daughter of ROBERT II Duke of Burgundy [Capet] & his wife Agnès de France ([1288]-Dijon 27 or 28 Jul 1348, bur Dijon, église des Cordeliers).”"
+   }
+  ]
+ },
+ "person:TOMAS3SAB:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«THOMAS [III] de Savoie, son of THOMAS [II] Conte [Marchese] del Piemonte & his second wife Beatrice Fieschi ([1252]-San Ginesio 16 May 1282).» «He succeeded his father in 1259 as Comte de Maurienne, Conte [Marchese] del Piemonte.»",
+    "locatorEn": "“THOMAS [III] de Savoie, son of THOMAS [II] Conte [Marchese] del Piemonte & his second wife Beatrice Fieschi ([1252]-San Ginesio 16 May 1282).” “He succeeded his father in 1259 as Comte de Maurienne, Conte [Marchese] del Piemonte.”"
+   }
+  ]
+ },
+ "person:TOMAS3SAB:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«THOMAS [III] de Savoie, son of THOMAS [II] Conte [Marchese] del Piemonte & his second wife Beatrice Fieschi ([1252]-San Ginesio 16 May 1282).» «He succeeded his father in 1259 as Comte de Maurienne, Conte [Marchese] del Piemonte.»",
+    "locatorEn": "“THOMAS [III] de Savoie, son of THOMAS [II] Conte [Marchese] del Piemonte & his second wife Beatrice Fieschi ([1252]-San Ginesio 16 May 1282).” “He succeeded his father in 1259 as Comte de Maurienne, Conte [Marchese] del Piemonte.”"
+   }
+  ]
+ },
+ "person:TOMAS3SAB:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«THOMAS [III] de Savoie, son of THOMAS [II] Conte [Marchese] del Piemonte & his second wife Beatrice Fieschi ([1252]-San Ginesio 16 May 1282).» «He succeeded his father in 1259 as Comte de Maurienne, Conte [Marchese] del Piemonte.»",
+    "locatorEn": "“THOMAS [III] de Savoie, son of THOMAS [II] Conte [Marchese] del Piemonte & his second wife Beatrice Fieschi ([1252]-San Ginesio 16 May 1282).” “He succeeded his father in 1259 as Comte de Maurienne, Conte [Marchese] del Piemonte.”"
+   }
+  ]
+ },
+ "person:TOMAS3SAB:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«THOMAS [III] de Savoie, son of THOMAS [II] Conte [Marchese] del Piemonte & his second wife Beatrice Fieschi ([1252]-San Ginesio 16 May 1282).» «He succeeded his father in 1259 as Comte de Maurienne, Conte [Marchese] del Piemonte.»",
+    "locatorEn": "“THOMAS [III] de Savoie, son of THOMAS [II] Conte [Marchese] del Piemonte & his second wife Beatrice Fieschi ([1252]-San Ginesio 16 May 1282).” “He succeeded his father in 1259 as Comte de Maurienne, Conte [Marchese] del Piemonte.”"
+   }
+  ]
+ },
+ "person:TOMAS3SAB:government:Piamonte:1259:1282:Señor": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«THOMAS [III] de Savoie, son of THOMAS [II] Conte [Marchese] del Piemonte & his second wife Beatrice Fieschi ([1252]-San Ginesio 16 May 1282).» «He succeeded his father in 1259 as Comte de Maurienne, Conte [Marchese] del Piemonte.»",
+    "locatorEn": "“THOMAS [III] de Savoie, son of THOMAS [II] Conte [Marchese] del Piemonte & his second wife Beatrice Fieschi ([1252]-San Ginesio 16 May 1282).” “He succeeded his father in 1259 as Comte de Maurienne, Conte [Marchese] del Piemonte.”"
+   }
+  ]
+ },
+ "person:TOMAS3SAB:spouse:GUIABORGSAB": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (May 1274) GUYE de Bourgogne, daughter of HUGUES de Chalon Comte Palatin de Bourgogne, Seigneur de Salins & his wife Alix Ctss Palatine de Bourgogne [Andechs-Merano] (-24 Jun 1316).»",
+    "locatorEn": "“m (May 1274) GUYE de Bourgogne, daughter of HUGUES de Chalon Comte Palatin de Bourgogne, Seigneur de Salins & his wife Alix Ctss Palatine de Bourgogne [Andechs-Merano] (-24 Jun 1316).”"
+   }
+  ]
+ },
+ "person:GUIABORGSAB:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (May 1274) GUYE de Bourgogne, daughter of HUGUES de Chalon Comte Palatin de Bourgogne, Seigneur de Salins & his wife Alix Ctss Palatine de Bourgogne [Andechs-Merano] (-24 Jun 1316).»",
+    "locatorEn": "“m (May 1274) GUYE de Bourgogne, daughter of HUGUES de Chalon Comte Palatin de Bourgogne, Seigneur de Salins & his wife Alix Ctss Palatine de Bourgogne [Andechs-Merano] (-24 Jun 1316).”"
+   }
+  ]
+ },
+ "person:GUIABORGSAB:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (May 1274) GUYE de Bourgogne, daughter of HUGUES de Chalon Comte Palatin de Bourgogne, Seigneur de Salins & his wife Alix Ctss Palatine de Bourgogne [Andechs-Merano] (-24 Jun 1316).»",
+    "locatorEn": "“m (May 1274) GUYE de Bourgogne, daughter of HUGUES de Chalon Comte Palatin de Bourgogne, Seigneur de Salins & his wife Alix Ctss Palatine de Bourgogne [Andechs-Merano] (-24 Jun 1316).”"
+   }
+  ]
+ },
+ "person:GUIABORGSAB:spouse:TOMAS3SAB": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (May 1274) GUYE de Bourgogne, daughter of HUGUES de Chalon Comte Palatin de Bourgogne, Seigneur de Salins & his wife Alix Ctss Palatine de Bourgogne [Andechs-Merano] (-24 Jun 1316).»",
+    "locatorEn": "“m (May 1274) GUYE de Bourgogne, daughter of HUGUES de Chalon Comte Palatin de Bourgogne, Seigneur de Salins & his wife Alix Ctss Palatine de Bourgogne [Andechs-Merano] (-24 Jun 1316).”"
+   }
+  ]
+ },
+ "person:FELIPEACAYA:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«PHILIPPE de Savoie, son of THOMAS [III] de Savoie Conte [Marchese] del Piemonte & his wife Guye de Chalon [Bourgogne-Comté] (Susa 1278-23 Sep 1334).» «He succeeded in 1294 as Signore [Sovereign Lord] del Piemonte.»",
+    "locatorEn": "“PHILIPPE de Savoie, son of THOMAS [III] de Savoie Conte [Marchese] del Piemonte & his wife Guye de Chalon [Bourgogne-Comté] (Susa 1278-23 Sep 1334).” “He succeeded in 1294 as Signore [Sovereign Lord] del Piemonte.”"
+   }
+  ]
+ },
+ "person:FELIPEACAYA:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«PHILIPPE de Savoie, son of THOMAS [III] de Savoie Conte [Marchese] del Piemonte & his wife Guye de Chalon [Bourgogne-Comté] (Susa 1278-23 Sep 1334).» «He succeeded in 1294 as Signore [Sovereign Lord] del Piemonte.»",
+    "locatorEn": "“PHILIPPE de Savoie, son of THOMAS [III] de Savoie Conte [Marchese] del Piemonte & his wife Guye de Chalon [Bourgogne-Comté] (Susa 1278-23 Sep 1334).” “He succeeded in 1294 as Signore [Sovereign Lord] del Piemonte.”"
+   }
+  ]
+ },
+ "person:FELIPEACAYA:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«PHILIPPE de Savoie, son of THOMAS [III] de Savoie Conte [Marchese] del Piemonte & his wife Guye de Chalon [Bourgogne-Comté] (Susa 1278-23 Sep 1334).» «He succeeded in 1294 as Signore [Sovereign Lord] del Piemonte.»",
+    "locatorEn": "“PHILIPPE de Savoie, son of THOMAS [III] de Savoie Conte [Marchese] del Piemonte & his wife Guye de Chalon [Bourgogne-Comté] (Susa 1278-23 Sep 1334).” “He succeeded in 1294 as Signore [Sovereign Lord] del Piemonte.”"
+   }
+  ]
+ },
+ "person:FELIPEACAYA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«PHILIPPE de Savoie, son of THOMAS [III] de Savoie Conte [Marchese] del Piemonte & his wife Guye de Chalon [Bourgogne-Comté] (Susa 1278-23 Sep 1334).» «He succeeded in 1294 as Signore [Sovereign Lord] del Piemonte.»",
+    "locatorEn": "“PHILIPPE de Savoie, son of THOMAS [III] de Savoie Conte [Marchese] del Piemonte & his wife Guye de Chalon [Bourgogne-Comté] (Susa 1278-23 Sep 1334).” “He succeeded in 1294 as Signore [Sovereign Lord] del Piemonte.”"
+   }
+  ]
+ },
+ "person:FELIPEACAYA:government:Piamonte:1294:1334:Señor": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«PHILIPPE de Savoie, son of THOMAS [III] de Savoie Conte [Marchese] del Piemonte & his wife Guye de Chalon [Bourgogne-Comté] (Susa 1278-23 Sep 1334).» «He succeeded in 1294 as Signore [Sovereign Lord] del Piemonte.»",
+    "locatorEn": "“PHILIPPE de Savoie, son of THOMAS [III] de Savoie Conte [Marchese] del Piemonte & his wife Guye de Chalon [Bourgogne-Comté] (Susa 1278-23 Sep 1334).” “He succeeded in 1294 as Signore [Sovereign Lord] del Piemonte.”"
+   }
+  ]
+ },
+ "person:FELIPEACAYA:government:Acaya:1301:1307:Príncipe": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«Prince of Achaia 23 Feb 1301, by right of his first wife» «She and Comte Philippe were forced to renounce the Principality of Achaia 11 May 1307»",
+    "locatorEn": "“Prince of Achaia 23 Feb 1301, by right of his first wife” “She and Comte Philippe were forced to renounce the Principality of Achaia 11 May 1307”"
+   }
+  ]
+ },
+ "person:FELIPEACAYA:spouse:CATALINAVIENNOIS": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m secondly (7 May 1312) CATHERINE de Viennois, daughter of HUMBERT [I] Dauphin de Viennois [de la Tour du Pin et de Coligny] & his wife Anne Dauphine de Viennois [Bourgogne-Capet] (-9 Dec 1337).»",
+    "locatorEn": "“m secondly (7 May 1312) CATHERINE de Viennois, daughter of HUMBERT [I] Dauphin de Viennois [de la Tour du Pin et de Coligny] & his wife Anne Dauphine de Viennois [Bourgogne-Capet] (-9 Dec 1337).”"
+   }
+  ]
+ },
+ "person:CATALINAVIENNOIS:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m secondly (7 May 1312) CATHERINE de Viennois, daughter of HUMBERT [I] Dauphin de Viennois [de la Tour du Pin et de Coligny] & his wife Anne Dauphine de Viennois [Bourgogne-Capet] (-9 Dec 1337).»",
+    "locatorEn": "“m secondly (7 May 1312) CATHERINE de Viennois, daughter of HUMBERT [I] Dauphin de Viennois [de la Tour du Pin et de Coligny] & his wife Anne Dauphine de Viennois [Bourgogne-Capet] (-9 Dec 1337).”"
+   }
+  ]
+ },
+ "person:CATALINAVIENNOIS:spouse:FELIPEACAYA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m secondly (7 May 1312) CATHERINE de Viennois, daughter of HUMBERT [I] Dauphin de Viennois [de la Tour du Pin et de Coligny] & his wife Anne Dauphine de Viennois [Bourgogne-Capet] (-9 Dec 1337).»",
+    "locatorEn": "“m secondly (7 May 1312) CATHERINE de Viennois, daughter of HUMBERT [I] Dauphin de Viennois [de la Tour du Pin et de Coligny] & his wife Anne Dauphine de Viennois [Bourgogne-Capet] (-9 Dec 1337).”"
+   }
+  ]
+ },
+ "person:JACOBOACAYA:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«JACQUES de Savoie, son of PHILIPPE de Savoie Signore del Piemonte, Prince of Achaia & his second wife Catherine de Viennois ([6/16] Jan 1315-Pinerolo 14 May 1367).» «He succeeded his father in 1334 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte.»",
+    "locatorEn": "“JACQUES de Savoie, son of PHILIPPE de Savoie Signore del Piemonte, Prince of Achaia & his second wife Catherine de Viennois ([6/16] Jan 1315-Pinerolo 14 May 1367).” “He succeeded his father in 1334 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte.”"
+   }
+  ]
+ },
+ "person:JACOBOACAYA:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«JACQUES de Savoie, son of PHILIPPE de Savoie Signore del Piemonte, Prince of Achaia & his second wife Catherine de Viennois ([6/16] Jan 1315-Pinerolo 14 May 1367).» «He succeeded his father in 1334 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte.»",
+    "locatorEn": "“JACQUES de Savoie, son of PHILIPPE de Savoie Signore del Piemonte, Prince of Achaia & his second wife Catherine de Viennois ([6/16] Jan 1315-Pinerolo 14 May 1367).” “He succeeded his father in 1334 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte.”"
+   }
+  ]
+ },
+ "person:JACOBOACAYA:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«JACQUES de Savoie, son of PHILIPPE de Savoie Signore del Piemonte, Prince of Achaia & his second wife Catherine de Viennois ([6/16] Jan 1315-Pinerolo 14 May 1367).» «He succeeded his father in 1334 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte.»",
+    "locatorEn": "“JACQUES de Savoie, son of PHILIPPE de Savoie Signore del Piemonte, Prince of Achaia & his second wife Catherine de Viennois ([6/16] Jan 1315-Pinerolo 14 May 1367).” “He succeeded his father in 1334 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte.”"
+   }
+  ]
+ },
+ "person:JACOBOACAYA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«JACQUES de Savoie, son of PHILIPPE de Savoie Signore del Piemonte, Prince of Achaia & his second wife Catherine de Viennois ([6/16] Jan 1315-Pinerolo 14 May 1367).» «He succeeded his father in 1334 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte.»",
+    "locatorEn": "“JACQUES de Savoie, son of PHILIPPE de Savoie Signore del Piemonte, Prince of Achaia & his second wife Catherine de Viennois ([6/16] Jan 1315-Pinerolo 14 May 1367).” “He succeeded his father in 1334 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte.”"
+   }
+  ]
+ },
+ "person:JACOBOACAYA:government:Piamonte:1334:1367:Señor": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«JACQUES de Savoie, son of PHILIPPE de Savoie Signore del Piemonte, Prince of Achaia & his second wife Catherine de Viennois ([6/16] Jan 1315-Pinerolo 14 May 1367).» «He succeeded his father in 1334 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte.»",
+    "locatorEn": "“JACQUES de Savoie, son of PHILIPPE de Savoie Signore del Piemonte, Prince of Achaia & his second wife Catherine de Viennois ([6/16] Jan 1315-Pinerolo 14 May 1367).” “He succeeded his father in 1334 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte.”"
+   }
+  ]
+ },
+ "person:JACOBOACAYA:spouse:MARGARITABEAUJEU": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«MARGUERITE de Beaujeu dame de Berzay, daughter of EDOUARD [I] Seigneur de Beaujeu [Forez] & his wife Marie du Thil (20 Dec 1346-Jan 1402).»",
+    "locatorEn": "“MARGUERITE de Beaujeu dame de Berzay, daughter of EDOUARD [I] Seigneur de Beaujeu [Forez] & his wife Marie du Thil (20 Dec 1346-Jan 1402).”"
+   }
+  ]
+ },
+ "person:MARGARITABEAUJEU:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«MARGUERITE de Beaujeu dame de Berzay, daughter of EDOUARD [I] Seigneur de Beaujeu [Forez] & his wife Marie du Thil (20 Dec 1346-Jan 1402).»",
+    "locatorEn": "“MARGUERITE de Beaujeu dame de Berzay, daughter of EDOUARD [I] Seigneur de Beaujeu [Forez] & his wife Marie du Thil (20 Dec 1346-Jan 1402).”"
+   }
+  ]
+ },
+ "person:MARGARITABEAUJEU:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«MARGUERITE de Beaujeu dame de Berzay, daughter of EDOUARD [I] Seigneur de Beaujeu [Forez] & his wife Marie du Thil (20 Dec 1346-Jan 1402).»",
+    "locatorEn": "“MARGUERITE de Beaujeu dame de Berzay, daughter of EDOUARD [I] Seigneur de Beaujeu [Forez] & his wife Marie du Thil (20 Dec 1346-Jan 1402).”"
+   }
+  ]
+ },
+ "person:MARGARITABEAUJEU:spouse:JACOBOACAYA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«MARGUERITE de Beaujeu dame de Berzay, daughter of EDOUARD [I] Seigneur de Beaujeu [Forez] & his wife Marie du Thil (20 Dec 1346-Jan 1402).»",
+    "locatorEn": "“MARGUERITE de Beaujeu dame de Berzay, daughter of EDOUARD [I] Seigneur de Beaujeu [Forez] & his wife Marie du Thil (20 Dec 1346-Jan 1402).”"
+   }
+  ]
+ },
+ "person:AMEDEOACAYA:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«3. AMEDEE de Savoie (1363-7 May 1402).» «his father in 1367 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte»",
+    "locatorEn": "“3. AMEDEE de Savoie (1363-7 May 1402).” “his father in 1367 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte”"
+   }
+  ]
+ },
+ "person:AMEDEOACAYA:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«3. AMEDEE de Savoie (1363-7 May 1402).» «his father in 1367 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte»",
+    "locatorEn": "“3. AMEDEE de Savoie (1363-7 May 1402).” “his father in 1367 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte”"
+   }
+  ]
+ },
+ "person:AMEDEOACAYA:government:Piamonte:1367:1402:Señor": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«3. AMEDEE de Savoie (1363-7 May 1402).» «his father in 1367 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte»",
+    "locatorEn": "“3. AMEDEE de Savoie (1363-7 May 1402).” “his father in 1367 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte”"
+   }
+  ]
+ },
+ "person:AMEDEOACAYA:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«3. AMEDEE de Savoie (1363-7 May 1402).» «his father in 1367 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte»",
+    "locatorEn": "“3. AMEDEE de Savoie (1363-7 May 1402).” “his father in 1367 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«\"Margarita di Beaujeu Vedova di Giacomo di Savoia Principe d'Accaja\"» «\"Amedeo Principe d'Accaja suo figlio primogenito…Lodovico secundo Genito\"»",
+    "locatorEn": "“\"Margarita di Beaujeu Vedova di Giacomo di Savoia Principe d'Accaja\"” “\"Amedeo Principe d'Accaja suo figlio primogenito…Lodovico secundo Genito\"”"
+   }
+  ]
+ },
+ "person:AMEDEOACAYA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«\"Margarita di Beaujeu Vedova di Giacomo di Savoia Principe d'Accaja\"» «\"Amedeo Principe d'Accaja suo figlio primogenito…Lodovico secundo Genito\"»",
+    "locatorEn": "“\"Margarita di Beaujeu Vedova di Giacomo di Savoia Principe d'Accaja\"” “\"Amedeo Principe d'Accaja suo figlio primogenito…Lodovico secundo Genito\"”"
+   }
+  ]
+ },
+ "person:LUISACAYA:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«4. LOUIS de Savoie (1364-Pinerolo 11 Dec 1418, bur Pinerolo).» «He succeeded his brother in 1402 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte.»",
+    "locatorEn": "“4. LOUIS de Savoie (1364-Pinerolo 11 Dec 1418, bur Pinerolo).” “He succeeded his brother in 1402 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte.”"
+   }
+  ]
+ },
+ "person:LUISACAYA:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«4. LOUIS de Savoie (1364-Pinerolo 11 Dec 1418, bur Pinerolo).» «He succeeded his brother in 1402 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte.»",
+    "locatorEn": "“4. LOUIS de Savoie (1364-Pinerolo 11 Dec 1418, bur Pinerolo).” “He succeeded his brother in 1402 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte.”"
+   }
+  ]
+ },
+ "person:LUISACAYA:government:Piamonte:1402:1418:Señor": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«4. LOUIS de Savoie (1364-Pinerolo 11 Dec 1418, bur Pinerolo).» «He succeeded his brother in 1402 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte.»",
+    "locatorEn": "“4. LOUIS de Savoie (1364-Pinerolo 11 Dec 1418, bur Pinerolo).” “He succeeded his brother in 1402 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte.”"
+   }
+  ]
+ },
+ "person:LUISACAYA:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«4. LOUIS de Savoie (1364-Pinerolo 11 Dec 1418, bur Pinerolo).» «He succeeded his brother in 1402 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte.»",
+    "locatorEn": "“4. LOUIS de Savoie (1364-Pinerolo 11 Dec 1418, bur Pinerolo).” “He succeeded his brother in 1402 as titular Prince of Achaia, Signore [Sovereign Lord] del Piemonte.”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«\"Margarita di Beaujeu Vedova di Giacomo di Savoia Principe d'Accaja\"» «\"Amedeo Principe d'Accaja suo figlio primogenito…Lodovico secundo Genito\"»",
+    "locatorEn": "“\"Margarita di Beaujeu Vedova di Giacomo di Savoia Principe d'Accaja\"” “\"Amedeo Principe d'Accaja suo figlio primogenito…Lodovico secundo Genito\"”"
+   }
+  ]
+ },
+ "person:LUISACAYA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«\"Margarita di Beaujeu Vedova di Giacomo di Savoia Principe d'Accaja\"» «\"Amedeo Principe d'Accaja suo figlio primogenito…Lodovico secundo Genito\"»",
+    "locatorEn": "“\"Margarita di Beaujeu Vedova di Giacomo di Savoia Principe d'Accaja\"” “\"Amedeo Principe d'Accaja suo figlio primogenito…Lodovico secundo Genito\"”"
+   }
+  ]
+ },
+ "person:FRANCISCOJACINTOSAB:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«3. FRANÇOIS HYACINTHE de Savoie (Turin 14 Sep 1632-Castello del Valentino, Turin 4 Oct 1638, bur Turin Cathedral). He succeeded his father in 1637 as FRANÇOIS HYACINTHE Duke of Savoy.»",
+    "locatorEn": "“3. FRANÇOIS HYACINTHE de Savoie (Turin 14 Sep 1632-Castello del Valentino, Turin 4 Oct 1638, bur Turin Cathedral). He succeeded his father in 1637 as FRANÇOIS HYACINTHE Duke of Savoy.”"
+   }
+  ]
+ },
+ "person:FRANCISCOJACINTOSAB:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«3. FRANÇOIS HYACINTHE de Savoie (Turin 14 Sep 1632-Castello del Valentino, Turin 4 Oct 1638, bur Turin Cathedral). He succeeded his father in 1637 as FRANÇOIS HYACINTHE Duke of Savoy.»",
+    "locatorEn": "“3. FRANÇOIS HYACINTHE de Savoie (Turin 14 Sep 1632-Castello del Valentino, Turin 4 Oct 1638, bur Turin Cathedral). He succeeded his father in 1637 as FRANÇOIS HYACINTHE Duke of Savoy.”"
+   }
+  ]
+ },
+ "person:FRANCISCOJACINTOSAB:government:Saboya:1637:1638:Duque": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«3. FRANÇOIS HYACINTHE de Savoie (Turin 14 Sep 1632-Castello del Valentino, Turin 4 Oct 1638, bur Turin Cathedral). He succeeded his father in 1637 as FRANÇOIS HYACINTHE Duke of Savoy.»",
+    "locatorEn": "“3. FRANÇOIS HYACINTHE de Savoie (Turin 14 Sep 1632-Castello del Valentino, Turin 4 Oct 1638, bur Turin Cathedral). He succeeded his father in 1637 as FRANÇOIS HYACINTHE Duke of Savoy.”"
+   }
+  ]
+ },
+ "person:FRANCISCOJACINTOSAB:government:Piamonte:1637:1638:Príncipe": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«3. FRANÇOIS HYACINTHE de Savoie (Turin 14 Sep 1632-Castello del Valentino, Turin 4 Oct 1638, bur Turin Cathedral). He succeeded his father in 1637 as FRANÇOIS HYACINTHE Duke of Savoy.»",
+    "locatorEn": "“3. FRANÇOIS HYACINTHE de Savoie (Turin 14 Sep 1632-Castello del Valentino, Turin 4 Oct 1638, bur Turin Cathedral). He succeeded his father in 1637 as FRANÇOIS HYACINTHE Duke of Savoy.”"
+   }
+  ]
+ },
+ "person:FRANCISCOJACINTOSAB:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«3. FRANÇOIS HYACINTHE de Savoie (Turin 14 Sep 1632-Castello del Valentino, Turin 4 Oct 1638, bur Turin Cathedral). He succeeded his father in 1637 as FRANÇOIS HYACINTHE Duke of Savoy.»",
+    "locatorEn": "“3. FRANÇOIS HYACINTHE de Savoie (Turin 14 Sep 1632-Castello del Valentino, Turin 4 Oct 1638, bur Turin Cathedral). He succeeded his father in 1637 as FRANÇOIS HYACINTHE Duke of Savoy.”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (contract Palais du Louvre, Paris 11 Jan 1619, Palais du Louvre 10 Feb 1619) CHRISTINE de France»",
+    "locatorEn": "“m (contract Palais du Louvre, Paris 11 Jan 1619, Palais du Louvre 10 Feb 1619) CHRISTINE de France”"
+   }
+  ]
+ },
+ "person:FRANCISCOJACINTOSAB:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«3. FRANÇOIS HYACINTHE de Savoie (Turin 14 Sep 1632-Castello del Valentino, Turin 4 Oct 1638, bur Turin Cathedral). He succeeded his father in 1637 as FRANÇOIS HYACINTHE Duke of Savoy.»",
+    "locatorEn": "“3. FRANÇOIS HYACINTHE de Savoie (Turin 14 Sep 1632-Castello del Valentino, Turin 4 Oct 1638, bur Turin Cathedral). He succeeded his father in 1637 as FRANÇOIS HYACINTHE Duke of Savoy.”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (contract Palais du Louvre, Paris 11 Jan 1619, Palais du Louvre 10 Feb 1619) CHRISTINE de France»",
+    "locatorEn": "“m (contract Palais du Louvre, Paris 11 Jan 1619, Palais du Louvre 10 Feb 1619) CHRISTINE de France”"
+   }
+  ]
+ },
+ "person:CARLOSAMADEONEMOURS:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Maria Giovanna Battista di Savoia Nemours»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Maria Giovanna Battista di Savoia Nemours”",
+    "url": "https://www.treccani.it/enciclopedia/maria-giovanna-battista-di-savoia-nemours-duchessa-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«Il 30 luglio 1652 il padre e lo zio, Francesco di Vendôme duca di Beaufort, si sfidarono a duello.» «Il duca di Nemours restò ucciso»",
+    "locatorEn": "“Il 30 luglio 1652 il padre e lo zio, Francesco di Vendôme duca di Beaufort, si sfidarono a duello.” “Il duca di Nemours restò ucciso”"
+   }
+  ]
+ },
+ "person:CARLOSAMADEONEMOURS:spouse:ISABELVENDOMENEM": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Maria Giovanna Battista di Savoia Nemours»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Maria Giovanna Battista di Savoia Nemours”",
+    "url": "https://www.treccani.it/enciclopedia/maria-giovanna-battista-di-savoia-nemours-duchessa-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«M. era la figlia primogenita di Carlo Amedeo di Savoia, duca del Genevese e di Nemours, e di Elisabetta di Vendôme figlia di César, duc de Vendôme, figlio legittimato del re di Francia Enrico IV.»",
+    "locatorEn": "“M. era la figlia primogenita di Carlo Amedeo di Savoia, duca del Genevese e di Nemours, e di Elisabetta di Vendôme figlia di César, duc de Vendôme, figlio legittimato del re di Francia Enrico IV.”"
+   }
+  ]
+ },
+ "person:ISABELVENDOMENEM:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Maria Giovanna Battista di Savoia Nemours»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Maria Giovanna Battista di Savoia Nemours”",
+    "url": "https://www.treccani.it/enciclopedia/maria-giovanna-battista-di-savoia-nemours-duchessa-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«M. era la figlia primogenita di Carlo Amedeo di Savoia, duca del Genevese e di Nemours, e di Elisabetta di Vendôme figlia di César, duc de Vendôme, figlio legittimato del re di Francia Enrico IV.»",
+    "locatorEn": "“M. era la figlia primogenita di Carlo Amedeo di Savoia, duca del Genevese e di Nemours, e di Elisabetta di Vendôme figlia di César, duc de Vendôme, figlio legittimato del re di Francia Enrico IV.”"
+   }
+  ]
+ },
+ "person:ISABELVENDOMENEM:spouse:CARLOSAMADEONEMOURS": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Maria Giovanna Battista di Savoia Nemours»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Maria Giovanna Battista di Savoia Nemours”",
+    "url": "https://www.treccani.it/enciclopedia/maria-giovanna-battista-di-savoia-nemours-duchessa-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«M. era la figlia primogenita di Carlo Amedeo di Savoia, duca del Genevese e di Nemours, e di Elisabetta di Vendôme figlia di César, duc de Vendôme, figlio legittimato del re di Francia Enrico IV.»",
+    "locatorEn": "“M. era la figlia primogenita di Carlo Amedeo di Savoia, duca del Genevese e di Nemours, e di Elisabetta di Vendôme figlia di César, duc de Vendôme, figlio legittimato del re di Francia Enrico IV.”"
+   }
+  ]
+ },
+ "person:JUANAVERRUA:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«Mistress (1): JEANNE BAPTISTE GENEVIÈVE d'Albert, daughter of LOUIS CHARLES d'Albert Duc de Luynes & his wife --- (18 Jan 1670-18 Nov 1736).»",
+    "locatorEn": "“Mistress (1): JEANNE BAPTISTE GENEVIÈVE d'Albert, daughter of LOUIS CHARLES d'Albert Duc de Luynes & his wife --- (18 Jan 1670-18 Nov 1736).”"
+   }
+  ]
+ },
+ "person:JUANAVERRUA:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«Mistress (1): JEANNE BAPTISTE GENEVIÈVE d'Albert, daughter of LOUIS CHARLES d'Albert Duc de Luynes & his wife --- (18 Jan 1670-18 Nov 1736).»",
+    "locatorEn": "“Mistress (1): JEANNE BAPTISTE GENEVIÈVE d'Albert, daughter of LOUIS CHARLES d'Albert Duc de Luynes & his wife --- (18 Jan 1670-18 Nov 1736).”"
+   }
+  ]
+ },
+ "person:MARIATERESAESTESAB:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (Turin 25 Apr 1789) MARIA THERESIA Archduchess of Austria, daughter of FERDINAND Archduke of Austria [later FERDINANDO Duke of Modena] & his wife Maria Beatrice d’Este Pss of Modena (Milan 1 Nov 1773-Genoa 29 Mar 1832, bur Basilica La Superga Turin).»",
+    "locatorEn": "“m (Turin 25 Apr 1789) MARIA THERESIA Archduchess of Austria, daughter of FERDINAND Archduke of Austria [later FERDINANDO Duke of Modena] & his wife Maria Beatrice d’Este Pss of Modena (Milan 1 Nov 1773-Genoa 29 Mar 1832, bur Basilica La Superga Turin).”"
+   }
+  ]
+ },
+ "person:MARIATERESAESTESAB:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (Turin 25 Apr 1789) MARIA THERESIA Archduchess of Austria, daughter of FERDINAND Archduke of Austria [later FERDINANDO Duke of Modena] & his wife Maria Beatrice d’Este Pss of Modena (Milan 1 Nov 1773-Genoa 29 Mar 1832, bur Basilica La Superga Turin).»",
+    "locatorEn": "“m (Turin 25 Apr 1789) MARIA THERESIA Archduchess of Austria, daughter of FERDINAND Archduke of Austria [later FERDINANDO Duke of Modena] & his wife Maria Beatrice d’Este Pss of Modena (Milan 1 Nov 1773-Genoa 29 Mar 1832, bur Basilica La Superga Turin).”"
+   }
+  ]
+ },
+ "person:MARIATERESAESTESAB:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (Turin 25 Apr 1789) MARIA THERESIA Archduchess of Austria, daughter of FERDINAND Archduke of Austria [later FERDINANDO Duke of Modena] & his wife Maria Beatrice d’Este Pss of Modena (Milan 1 Nov 1773-Genoa 29 Mar 1832, bur Basilica La Superga Turin).»",
+    "locatorEn": "“m (Turin 25 Apr 1789) MARIA THERESIA Archduchess of Austria, daughter of FERDINAND Archduke of Austria [later FERDINANDO Duke of Modena] & his wife Maria Beatrice d’Este Pss of Modena (Milan 1 Nov 1773-Genoa 29 Mar 1832, bur Basilica La Superga Turin).”"
+   }
+  ]
+ },
+ "person:MARIATERESAESTESAB:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (Turin 25 Apr 1789) MARIA THERESIA Archduchess of Austria, daughter of FERDINAND Archduke of Austria [later FERDINANDO Duke of Modena] & his wife Maria Beatrice d’Este Pss of Modena (Milan 1 Nov 1773-Genoa 29 Mar 1832, bur Basilica La Superga Turin).»",
+    "locatorEn": "“m (Turin 25 Apr 1789) MARIA THERESIA Archduchess of Austria, daughter of FERDINAND Archduke of Austria [later FERDINANDO Duke of Modena] & his wife Maria Beatrice d’Este Pss of Modena (Milan 1 Nov 1773-Genoa 29 Mar 1832, bur Basilica La Superga Turin).”"
+   }
+  ]
+ },
+ "person:MARIATERESAESTESAB:spouse:VICTOREMANUEL1SAB": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (Turin 25 Apr 1789) MARIA THERESIA Archduchess of Austria, daughter of FERDINAND Archduke of Austria [later FERDINANDO Duke of Modena] & his wife Maria Beatrice d’Este Pss of Modena (Milan 1 Nov 1773-Genoa 29 Mar 1832, bur Basilica La Superga Turin).»",
+    "locatorEn": "“m (Turin 25 Apr 1789) MARIA THERESIA Archduchess of Austria, daughter of FERDINAND Archduke of Austria [later FERDINANDO Duke of Modena] & his wife Maria Beatrice d’Este Pss of Modena (Milan 1 Nov 1773-Genoa 29 Mar 1832, bur Basilica La Superga Turin).”"
+   }
+  ]
+ },
+ "person:MARIACRISTINANAPSAB:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (by proxy Palermo 7 Mar 1807, in person Turin 6 Apr 1807) MARIA CRISTINA di Borbone Pss of Naples and Sicily, daughter of FERDINANDO II ex-King of Naples» «his first wife Maria Carolina Archduchess of Austria (Caserta 17 Jan 1779-Savona 11 Mar 1849»",
+    "locatorEn": "“m (by proxy Palermo 7 Mar 1807, in person Turin 6 Apr 1807) MARIA CRISTINA di Borbone Pss of Naples and Sicily, daughter of FERDINANDO II ex-King of Naples” “his first wife Maria Carolina Archduchess of Austria (Caserta 17 Jan 1779-Savona 11 Mar 1849”"
+   }
+  ]
+ },
+ "person:MARIACRISTINANAPSAB:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (by proxy Palermo 7 Mar 1807, in person Turin 6 Apr 1807) MARIA CRISTINA di Borbone Pss of Naples and Sicily, daughter of FERDINANDO II ex-King of Naples» «his first wife Maria Carolina Archduchess of Austria (Caserta 17 Jan 1779-Savona 11 Mar 1849»",
+    "locatorEn": "“m (by proxy Palermo 7 Mar 1807, in person Turin 6 Apr 1807) MARIA CRISTINA di Borbone Pss of Naples and Sicily, daughter of FERDINANDO II ex-King of Naples” “his first wife Maria Carolina Archduchess of Austria (Caserta 17 Jan 1779-Savona 11 Mar 1849”"
+   }
+  ]
+ },
+ "person:MARIACRISTINANAPSAB:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (by proxy Palermo 7 Mar 1807, in person Turin 6 Apr 1807) MARIA CRISTINA di Borbone Pss of Naples and Sicily, daughter of FERDINANDO II ex-King of Naples» «his first wife Maria Carolina Archduchess of Austria (Caserta 17 Jan 1779-Savona 11 Mar 1849»",
+    "locatorEn": "“m (by proxy Palermo 7 Mar 1807, in person Turin 6 Apr 1807) MARIA CRISTINA di Borbone Pss of Naples and Sicily, daughter of FERDINANDO II ex-King of Naples” “his first wife Maria Carolina Archduchess of Austria (Caserta 17 Jan 1779-Savona 11 Mar 1849”"
+   }
+  ]
+ },
+ "person:MARIACRISTINANAPSAB:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (by proxy Palermo 7 Mar 1807, in person Turin 6 Apr 1807) MARIA CRISTINA di Borbone Pss of Naples and Sicily, daughter of FERDINANDO II ex-King of Naples» «his first wife Maria Carolina Archduchess of Austria (Caserta 17 Jan 1779-Savona 11 Mar 1849»",
+    "locatorEn": "“m (by proxy Palermo 7 Mar 1807, in person Turin 6 Apr 1807) MARIA CRISTINA di Borbone Pss of Naples and Sicily, daughter of FERDINANDO II ex-King of Naples” “his first wife Maria Carolina Archduchess of Austria (Caserta 17 Jan 1779-Savona 11 Mar 1849”"
+   }
+  ]
+ },
+ "person:MARIACRISTINANAPSAB:spouse:CARLOSFELIXSAB": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (by proxy Palermo 7 Mar 1807, in person Turin 6 Apr 1807) MARIA CRISTINA di Borbone Pss of Naples and Sicily, daughter of FERDINANDO II ex-King of Naples» «his first wife Maria Carolina Archduchess of Austria (Caserta 17 Jan 1779-Savona 11 Mar 1849»",
+    "locatorEn": "“m (by proxy Palermo 7 Mar 1807, in person Turin 6 Apr 1807) MARIA CRISTINA di Borbone Pss of Naples and Sicily, daughter of FERDINANDO II ex-King of Naples” “his first wife Maria Carolina Archduchess of Austria (Caserta 17 Jan 1779-Savona 11 Mar 1849”"
+   }
+  ]
+ },
+ "person:MARIATERESATOSCSAB:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (Florence 30 Sep 1817) MARIA TERESA Archduchess of Austria, Pss of Tuscany, daughter of FERDINANDO III Grand Duke of Tuscany & his wife donna Luisa di Borbone Pss of Naples and Sicily (Vienna 21 Mar 1801-Turin 12 Jan 1855).»",
+    "locatorEn": "“m (Florence 30 Sep 1817) MARIA TERESA Archduchess of Austria, Pss of Tuscany, daughter of FERDINANDO III Grand Duke of Tuscany & his wife donna Luisa di Borbone Pss of Naples and Sicily (Vienna 21 Mar 1801-Turin 12 Jan 1855).”"
+   }
+  ]
+ },
+ "person:MARIATERESATOSCSAB:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (Florence 30 Sep 1817) MARIA TERESA Archduchess of Austria, Pss of Tuscany, daughter of FERDINANDO III Grand Duke of Tuscany & his wife donna Luisa di Borbone Pss of Naples and Sicily (Vienna 21 Mar 1801-Turin 12 Jan 1855).»",
+    "locatorEn": "“m (Florence 30 Sep 1817) MARIA TERESA Archduchess of Austria, Pss of Tuscany, daughter of FERDINANDO III Grand Duke of Tuscany & his wife donna Luisa di Borbone Pss of Naples and Sicily (Vienna 21 Mar 1801-Turin 12 Jan 1855).”"
+   }
+  ]
+ },
+ "person:MARIATERESATOSCSAB:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (Florence 30 Sep 1817) MARIA TERESA Archduchess of Austria, Pss of Tuscany, daughter of FERDINANDO III Grand Duke of Tuscany & his wife donna Luisa di Borbone Pss of Naples and Sicily (Vienna 21 Mar 1801-Turin 12 Jan 1855).»",
+    "locatorEn": "“m (Florence 30 Sep 1817) MARIA TERESA Archduchess of Austria, Pss of Tuscany, daughter of FERDINANDO III Grand Duke of Tuscany & his wife donna Luisa di Borbone Pss of Naples and Sicily (Vienna 21 Mar 1801-Turin 12 Jan 1855).”"
+   }
+  ]
+ },
+ "person:MARIATERESATOSCSAB:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (Florence 30 Sep 1817) MARIA TERESA Archduchess of Austria, Pss of Tuscany, daughter of FERDINANDO III Grand Duke of Tuscany & his wife donna Luisa di Borbone Pss of Naples and Sicily (Vienna 21 Mar 1801-Turin 12 Jan 1855).»",
+    "locatorEn": "“m (Florence 30 Sep 1817) MARIA TERESA Archduchess of Austria, Pss of Tuscany, daughter of FERDINANDO III Grand Duke of Tuscany & his wife donna Luisa di Borbone Pss of Naples and Sicily (Vienna 21 Mar 1801-Turin 12 Jan 1855).”"
+   }
+  ]
+ },
+ "person:MARIATERESATOSCSAB:spouse:CARLOSALBERTOSAB": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (Florence 30 Sep 1817) MARIA TERESA Archduchess of Austria, Pss of Tuscany, daughter of FERDINANDO III Grand Duke of Tuscany & his wife donna Luisa di Borbone Pss of Naples and Sicily (Vienna 21 Mar 1801-Turin 12 Jan 1855).»",
+    "locatorEn": "“m (Florence 30 Sep 1817) MARIA TERESA Archduchess of Austria, Pss of Tuscany, daughter of FERDINANDO III Grand Duke of Tuscany & his wife donna Luisa di Borbone Pss of Naples and Sicily (Vienna 21 Mar 1801-Turin 12 Jan 1855).”"
+   }
+  ]
+ },
+ "person:VICTOREMANUEL2SAB:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Vittorio Emanuele II di Savoia»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Vittorio Emanuele II di Savoia”",
+    "url": "https://www.treccani.it/enciclopedia/vittorio-emanuele-ii-di-savoia-re-d-italia_(Dizionario-Biografico)/",
+    "locator": "«nacque a Torino il 14 marzo 1820 da Carlo Alberto di Savoia Carignano e Maria Teresa d’Asburgo Toscana.»",
+    "locatorEn": "“nacque a Torino il 14 marzo 1820 da Carlo Alberto di Savoia Carignano e Maria Teresa d’Asburgo Toscana.”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«VITTORIO EMANUELE di Savoia, son of CARLO ALBERTO King of Sardinia & his wife Maria Teresa Archduchess of Austria, Pss of Tuscany (Turin 14 Mar 1820-Rome 9 Jan 1878). He succeeded in 1849 as VITTORIO EMANUELE II King of Sardinia. King of Italy 17 Mar 1861.»",
+    "locatorEn": "“VITTORIO EMANUELE di Savoia, son of CARLO ALBERTO King of Sardinia & his wife Maria Teresa Archduchess of Austria, Pss of Tuscany (Turin 14 Mar 1820-Rome 9 Jan 1878). He succeeded in 1849 as VITTORIO EMANUELE II King of Sardinia. King of Italy 17 Mar 1861.”"
+   }
+  ]
+ },
+ "person:VICTOREMANUEL2SAB:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Vittorio Emanuele II di Savoia»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Vittorio Emanuele II di Savoia”",
+    "url": "https://www.treccani.it/enciclopedia/vittorio-emanuele-ii-di-savoia-re-d-italia_(Dizionario-Biografico)/",
+    "locator": "«nacque a Torino il 14 marzo 1820 da Carlo Alberto di Savoia Carignano e Maria Teresa d’Asburgo Toscana.»",
+    "locatorEn": "“nacque a Torino il 14 marzo 1820 da Carlo Alberto di Savoia Carignano e Maria Teresa d’Asburgo Toscana.”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«VITTORIO EMANUELE di Savoia, son of CARLO ALBERTO King of Sardinia & his wife Maria Teresa Archduchess of Austria, Pss of Tuscany (Turin 14 Mar 1820-Rome 9 Jan 1878). He succeeded in 1849 as VITTORIO EMANUELE II King of Sardinia. King of Italy 17 Mar 1861.»",
+    "locatorEn": "“VITTORIO EMANUELE di Savoia, son of CARLO ALBERTO King of Sardinia & his wife Maria Teresa Archduchess of Austria, Pss of Tuscany (Turin 14 Mar 1820-Rome 9 Jan 1878). He succeeded in 1849 as VITTORIO EMANUELE II King of Sardinia. King of Italy 17 Mar 1861.”"
+   }
+  ]
+ },
+ "person:VICTOREMANUEL2SAB:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Vittorio Emanuele II di Savoia»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Vittorio Emanuele II di Savoia”",
+    "url": "https://www.treccani.it/enciclopedia/vittorio-emanuele-ii-di-savoia-re-d-italia_(Dizionario-Biografico)/",
+    "locator": "«nacque a Torino il 14 marzo 1820 da Carlo Alberto di Savoia Carignano e Maria Teresa d’Asburgo Toscana.»",
+    "locatorEn": "“nacque a Torino il 14 marzo 1820 da Carlo Alberto di Savoia Carignano e Maria Teresa d’Asburgo Toscana.”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«VITTORIO EMANUELE di Savoia, son of CARLO ALBERTO King of Sardinia & his wife Maria Teresa Archduchess of Austria, Pss of Tuscany (Turin 14 Mar 1820-Rome 9 Jan 1878). He succeeded in 1849 as VITTORIO EMANUELE II King of Sardinia. King of Italy 17 Mar 1861.»",
+    "locatorEn": "“VITTORIO EMANUELE di Savoia, son of CARLO ALBERTO King of Sardinia & his wife Maria Teresa Archduchess of Austria, Pss of Tuscany (Turin 14 Mar 1820-Rome 9 Jan 1878). He succeeded in 1849 as VITTORIO EMANUELE II King of Sardinia. King of Italy 17 Mar 1861.”"
+   }
+  ]
+ },
+ "person:VICTOREMANUEL2SAB:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«VITTORIO EMANUELE di Savoia, son of CARLO ALBERTO King of Sardinia & his wife Maria Teresa Archduchess of Austria, Pss of Tuscany (Turin 14 Mar 1820-Rome 9 Jan 1878). He succeeded in 1849 as VITTORIO EMANUELE II King of Sardinia. King of Italy 17 Mar 1861.»",
+    "locatorEn": "“VITTORIO EMANUELE di Savoia, son of CARLO ALBERTO King of Sardinia & his wife Maria Teresa Archduchess of Austria, Pss of Tuscany (Turin 14 Mar 1820-Rome 9 Jan 1878). He succeeded in 1849 as VITTORIO EMANUELE II King of Sardinia. King of Italy 17 Mar 1861.”"
+   }
+  ]
+ },
+ "person:VICTOREMANUEL2SAB:government:Cerdeña:1849:1861:Rey": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«VITTORIO EMANUELE di Savoia, son of CARLO ALBERTO King of Sardinia & his wife Maria Teresa Archduchess of Austria, Pss of Tuscany (Turin 14 Mar 1820-Rome 9 Jan 1878). He succeeded in 1849 as VITTORIO EMANUELE II King of Sardinia. King of Italy 17 Mar 1861.»",
+    "locatorEn": "“VITTORIO EMANUELE di Savoia, son of CARLO ALBERTO King of Sardinia & his wife Maria Teresa Archduchess of Austria, Pss of Tuscany (Turin 14 Mar 1820-Rome 9 Jan 1878). He succeeded in 1849 as VITTORIO EMANUELE II King of Sardinia. King of Italy 17 Mar 1861.”"
+   }
+  ]
+ },
+ "person:VICTOREMANUEL2SAB:spouse:ADELAIDAAUSTSAB": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m firstly (Stupinigi 12 Apr 1842) ADELHEID Archduchess of Austria, daughter of RAINER Archduke of Austria & his wife Elisabetta Pss of Savoie-Carignano (Milan 3 Jun 1822-Turin 20 Jan 1855).»",
+    "locatorEn": "“m firstly (Stupinigi 12 Apr 1842) ADELHEID Archduchess of Austria, daughter of RAINER Archduke of Austria & his wife Elisabetta Pss of Savoie-Carignano (Milan 3 Jun 1822-Turin 20 Jan 1855).”"
+   }
+  ]
+ },
+ "person:ADELAIDAAUSTSAB:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m firstly (Stupinigi 12 Apr 1842) ADELHEID Archduchess of Austria, daughter of RAINER Archduke of Austria & his wife Elisabetta Pss of Savoie-Carignano (Milan 3 Jun 1822-Turin 20 Jan 1855).»",
+    "locatorEn": "“m firstly (Stupinigi 12 Apr 1842) ADELHEID Archduchess of Austria, daughter of RAINER Archduke of Austria & his wife Elisabetta Pss of Savoie-Carignano (Milan 3 Jun 1822-Turin 20 Jan 1855).”"
+   }
+  ]
+ },
+ "person:ADELAIDAAUSTSAB:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m firstly (Stupinigi 12 Apr 1842) ADELHEID Archduchess of Austria, daughter of RAINER Archduke of Austria & his wife Elisabetta Pss of Savoie-Carignano (Milan 3 Jun 1822-Turin 20 Jan 1855).»",
+    "locatorEn": "“m firstly (Stupinigi 12 Apr 1842) ADELHEID Archduchess of Austria, daughter of RAINER Archduke of Austria & his wife Elisabetta Pss of Savoie-Carignano (Milan 3 Jun 1822-Turin 20 Jan 1855).”"
+   }
+  ]
+ },
+ "person:ADELAIDAAUSTSAB:spouse:VICTOREMANUEL2SAB": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m firstly (Stupinigi 12 Apr 1842) ADELHEID Archduchess of Austria, daughter of RAINER Archduke of Austria & his wife Elisabetta Pss of Savoie-Carignano (Milan 3 Jun 1822-Turin 20 Jan 1855).»",
+    "locatorEn": "“m firstly (Stupinigi 12 Apr 1842) ADELHEID Archduchess of Austria, daughter of RAINER Archduke of Austria & his wife Elisabetta Pss of Savoie-Carignano (Milan 3 Jun 1822-Turin 20 Jan 1855).”"
+   }
+  ]
+ },
+ "person:ADELAIDAMAURIENNE:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«Comte Humbert II & his wife had [seven] children:» «1. ADELAIDE de Maurienne ([1092]-Montmartre 18 Nov 1154, bur Montmartre, église abbatiale de Saint-Pierre).»",
+    "locatorEn": "“Comte Humbert II & his wife had [seven] children:” “1. ADELAIDE de Maurienne ([1092]-Montmartre 18 Nov 1154, bur Montmartre, église abbatiale de Saint-Pierre).”"
+   }
+  ]
+ },
+ "person:ADELAIDAMAURIENNE:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m ([1090]) as her first husband, GISELE de Bourgogne, daughter of GUILLAUME I Comte Palatin de Bourgogne, Comte de Vienne et de Mâcon & his wife Etiennette --- ([1075]-after 1133).»",
+    "locatorEn": "“m ([1090]) as her first husband, GISELE de Bourgogne, daughter of GUILLAUME I Comte Palatin de Bourgogne, Comte de Vienne et de Mâcon & his wife Etiennette --- ([1075]-after 1133).”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«Comte Humbert II & his wife had [seven] children:» «1. ADELAIDE de Maurienne ([1092]-Montmartre 18 Nov 1154, bur Montmartre, église abbatiale de Saint-Pierre).»",
+    "locatorEn": "“Comte Humbert II & his wife had [seven] children:” “1. ADELAIDE de Maurienne ([1092]-Montmartre 18 Nov 1154, bur Montmartre, église abbatiale de Saint-Pierre).”"
+   }
+  ]
+ },
+ "person:SANCHO1PORT:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Portugal",
+    "url": "https://fmg.ac/Projects/MedLands/PORTUGAL.htm",
+    "locator": "«King Afonso I & his wife had seven children:» «5. Infante dom SANCHO Martino de Portugal (Coimbra 11 Nov 1154-Coimbra 26 Mar 1212, bur Coimbra, Church of the Cross).»",
+    "locatorEn": "“King Afonso I & his wife had seven children:” “5. Infante dom SANCHO Martino de Portugal (Coimbra 11 Nov 1154-Coimbra 26 Mar 1212, bur Coimbra, Church of the Cross).”"
+   }
+  ]
+ },
+ "person:TOMAS1SAB:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«THOMAS de Maurienne, son of HUMBERT III Comte de Maurienne et de Savoie & his fourth wife Béatrix de Vienne [Bourgogne-Comté]»",
+    "locatorEn": "“THOMAS de Maurienne, son of HUMBERT III Comte de Maurienne et de Savoie & his fourth wife Béatrix de Vienne [Bourgogne-Comté]”"
+   }
+  ]
+ },
+ "person:TOMAS1SAB:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«THOMAS de Maurienne, son of HUMBERT III Comte de Maurienne et de Savoie & his fourth wife Béatrix de Vienne [Bourgogne-Comté]»",
+    "locatorEn": "“THOMAS de Maurienne, son of HUMBERT III Comte de Maurienne et de Savoie & his fourth wife Béatrix de Vienne [Bourgogne-Comté]”"
+   }
+  ]
+ },
+ "person:PEDRO2SAB:spouse:INESFAUCIGNY": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (Betrothed Feb 1234, after 25 Jun 1236) AGNES de Faucigny, daughter and heiress of AYMON [II] Seigneur de Faucigny & his first wife Béatrix de Bourgogne[-Comté] (-11 Aug 1268, bur Faucigny, Abbaye de Contamine).»",
+    "locatorEn": "“m (Betrothed Feb 1234, after 25 Jun 1236) AGNES de Faucigny, daughter and heiress of AYMON [II] Seigneur de Faucigny & his first wife Béatrix de Bourgogne[-Comté] (-11 Aug 1268, bur Faucigny, Abbaye de Contamine).”"
+   }
+  ]
+ },
+ "person:FELIPE1SAB:spouse:ALIXMERANIA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (11 Jun 1267) as her second husband, ALIX [Adelheid] Ctss Palatine de Bourgogne, widow of HUGUES de Chalon Seigneur de Salins [Bourgogne-Comté], daughter of OTTO I von Andechs Comte Palatin de Bourgogne Duca di Merano & his first wife Beatrix von Hohenstaufen Ctss Palatine de Bourgogne (-Evian 8 Mar 1279).»",
+    "locatorEn": "“m (11 Jun 1267) as her second husband, ALIX [Adelheid] Ctss Palatine de Bourgogne, widow of HUGUES de Chalon Seigneur de Salins [Bourgogne-Comté], daughter of OTTO I von Andechs Comte Palatin de Bourgogne Duca di Merano & his first wife Beatrix von Hohenstaufen Ctss Palatine de Bourgogne (-Evian 8 Mar 1279).”"
+   }
+  ]
+ },
+ "person:EDUARDOSAB:spouse:BLANCABORGSAB": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«BLANCHE de Bourgogne, daughter of ROBERT II Duke of Burgundy [Capet] & his wife Agnès de France ([1288]-Dijon 27 or 28 Jul 1348, bur Dijon, église des Cordeliers).»",
+    "locatorEn": "“BLANCHE de Bourgogne, daughter of ROBERT II Duke of Burgundy [Capet] & his wife Agnès de France ([1288]-Dijon 27 or 28 Jul 1348, bur Dijon, église des Cordeliers).”"
+   }
+  ]
+ },
+ "person:MARIAJUANANEMOURS:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Maria Giovanna Battista di Savoia Nemours»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Maria Giovanna Battista di Savoia Nemours”",
+    "url": "https://www.treccani.it/enciclopedia/maria-giovanna-battista-di-savoia-nemours-duchessa-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«M. era la figlia primogenita di Carlo Amedeo di Savoia, duca del Genevese e di Nemours, e di Elisabetta di Vendôme figlia di César, duc de Vendôme, figlio legittimato del re di Francia Enrico IV.»",
+    "locatorEn": "“M. era la figlia primogenita di Carlo Amedeo di Savoia, duca del Genevese e di Nemours, e di Elisabetta di Vendôme figlia di César, duc de Vendôme, figlio legittimato del re di Francia Enrico IV.”"
+   }
+  ]
+ },
+ "person:MARIAJUANANEMOURS:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani — «Maria Giovanna Battista di Savoia Nemours»",
+    "titleEn": "Dizionario Biografico degli Italiani — “Maria Giovanna Battista di Savoia Nemours”",
+    "url": "https://www.treccani.it/enciclopedia/maria-giovanna-battista-di-savoia-nemours-duchessa-di-savoia_(Dizionario-Biografico)/",
+    "locator": "«M. era la figlia primogenita di Carlo Amedeo di Savoia, duca del Genevese e di Nemours, e di Elisabetta di Vendôme figlia di César, duc de Vendôme, figlio legittimato del re di Francia Enrico IV.»",
+    "locatorEn": "“M. era la figlia primogenita di Carlo Amedeo di Savoia, duca del Genevese e di Nemours, e di Elisabetta di Vendôme figlia di César, duc de Vendôme, figlio legittimato del re di Francia Enrico IV.”"
+   }
+  ]
+ },
+ "person:MARIAVITTORIAFRANCESCASAB:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«legitimated daughter of VICTOR AMEDEE II Duke of Savoy [later VITTORIO AMEDEO I King of Sardinia] & his mistress Jeanne Baptiste Geneviève d’Albert (9 Feb 1690-8 Jul 1766)»",
+    "locatorEn": "“legitimated daughter of VICTOR AMEDEE II Duke of Savoy [later VITTORIO AMEDEO I King of Sardinia] & his mistress Jeanne Baptiste Geneviève d’Albert (9 Feb 1690-8 Jul 1766)”"
+   }
+  ]
+ },
+ "person:VICTOREMANUEL1SAB:spouse:MARIATERESAESTESAB": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (Turin 25 Apr 1789) MARIA THERESIA Archduchess of Austria, daughter of FERDINAND Archduke of Austria [later FERDINANDO Duke of Modena] & his wife Maria Beatrice d’Este Pss of Modena (Milan 1 Nov 1773-Genoa 29 Mar 1832, bur Basilica La Superga Turin).»",
+    "locatorEn": "“m (Turin 25 Apr 1789) MARIA THERESIA Archduchess of Austria, daughter of FERDINAND Archduke of Austria [later FERDINANDO Duke of Modena] & his wife Maria Beatrice d’Este Pss of Modena (Milan 1 Nov 1773-Genoa 29 Mar 1832, bur Basilica La Superga Turin).”"
+   }
+  ]
+ },
+ "person:CARLOSFELIXSAB:spouse:MARIACRISTINANAPSAB": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (by proxy Palermo 7 Mar 1807, in person Turin 6 Apr 1807) MARIA CRISTINA di Borbone Pss of Naples and Sicily, daughter of FERDINANDO II ex-King of Naples» «his first wife Maria Carolina Archduchess of Austria (Caserta 17 Jan 1779-Savona 11 Mar 1849»",
+    "locatorEn": "“m (by proxy Palermo 7 Mar 1807, in person Turin 6 Apr 1807) MARIA CRISTINA di Borbone Pss of Naples and Sicily, daughter of FERDINANDO II ex-King of Naples” “his first wife Maria Carolina Archduchess of Austria (Caserta 17 Jan 1779-Savona 11 Mar 1849”"
+   }
+  ]
+ },
+ "person:CARLOSALBERTOSAB:spouse:MARIATERESATOSCSAB": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+    "locator": "«m (Florence 30 Sep 1817) MARIA TERESA Archduchess of Austria, Pss of Tuscany, daughter of FERDINANDO III Grand Duke of Tuscany & his wife donna Luisa di Borbone Pss of Naples and Sicily (Vienna 21 Mar 1801-Turin 12 Jan 1855).»",
+    "locatorEn": "“m (Florence 30 Sep 1817) MARIA TERESA Archduchess of Austria, Pss of Tuscany, daughter of FERDINANDO III Grand Duke of Tuscany & his wife donna Luisa di Borbone Pss of Naples and Sicily (Vienna 21 Mar 1801-Turin 12 Jan 1855).”"
+   }
+  ]
+ }
+}

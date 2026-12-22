@@ -119,7 +119,7 @@ const raw = [
   ['Madre de dos duques', 'Mother of two dukes',
    'Tuvo seis hijos; entre ellos Carlos IV de Lorena, nacido el 5 de abril de 1604, y Nicolás Francisco de Lorena, nacido el 6 de diciembre de 1609, que se sucedieron en el ducado. Murió el 31 de diciembre de 1627.',
    'She had six children, among them Charles IV of Lorraine, born on 5 April 1604, and Nicholas Francis of Lorraine, born on 6 December 1609, who succeeded each other in the duchy. She died on 31 December 1627.']]],
- ['ADELAIDAMAURIENNE', W('Adelaida de Maurienne', {dinastia: 'Saboya', reinos: ['Francia', 'Saboya'], nac: 1092, nacAprox: true, muer: 1154, muerFecha: '1154-11-18', conyuges: ['LUIS6FRA'], aliases: ['Adélaïde de Maurienne', 'Adelaida de Saboya, reina de Francia', 'Adelaide of Maurienne']}),
+ ['ADELAIDAMAURIENNE', W('Adelaida de Maurienne', {dinastia: 'Saboya', reinos: ['Francia', 'Saboya'], nac: 1092, nacAprox: true, muer: 1154, muerFecha: '1154-11-18', padre: 'HUMBERTO2SAB', madre: 'GISELABORGSAB', conyuges: ['LUIS6FRA'], aliases: ['Adélaïde de Maurienne', 'Adelaida de Saboya, reina de Francia', 'Adelaide of Maurienne']}),
   {name: 'Adelaide of Maurienne', role: 'Queen consort of France'}, 'ADEL',
   'Hija del conde Humberto de Maurienne y Saboya, fue reina de Francia como esposa de Luis VI y madre de Luis VII y de Roberto I de Dreux.',
   'The daughter of Count Humbert of Maurienne and Savoy, she was queen of France as the wife of Louis VI and the mother of Louis VII and of Robert I of Dreux.',
