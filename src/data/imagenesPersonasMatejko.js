@@ -28,6 +28,20 @@ export const PORTRAITS_MATEJKO = {
     "derechos": "Dominio público",
     "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
   },
+  "BOLESLAO1POL": {
+    "archivo": "/personas-img/BOLESLAO1POL_matejko.webp",
+    "encuadre": "50% 20%",
+    "tipo": "Representación posterior",
+    "obra": "Bolesław I Chrobry, en «Królowie i książęta. Rysunki Jana Matejki»",
+    "autor": "Jan Matejko",
+    "fecha": "Dibujos de 1890–1892; edición de c. 1893",
+    "institucion": "Biblioteca Nacional de Polonia (Polona)",
+    "alt": "Retrato imaginado de Boleslao I de Polonia por Jan Matejko",
+    "fuente": "Wikimedia Commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Boleslaw_I_Chrobry_(274954).jpg",
+    "derechos": "Dominio público",
+    "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
   "MIESZKO2POL": {
     "archivo": "/personas-img/MIESZKO2POL_matejko.webp",
     "encuadre": "50% 20%",
@@ -70,6 +84,20 @@ export const PORTRAITS_MATEJKO = {
     "derechos": "Dominio público",
     "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
   },
+  "BOLESLAO2POL": {
+    "archivo": "/personas-img/BOLESLAO2POL_matejko.webp",
+    "encuadre": "50% 20%",
+    "tipo": "Representación posterior",
+    "obra": "Bolesław II Szczodry, en «Królowie i książęta. Rysunki Jana Matejki»",
+    "autor": "Jan Matejko",
+    "fecha": "Dibujos de 1890–1892; edición de c. 1893",
+    "institucion": "Biblioteca Nacional de Polonia (Polona)",
+    "alt": "Retrato imaginado de Boleslao II de Polonia por Jan Matejko",
+    "fuente": "Wikimedia Commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Boleslaw_II_Szczodry_(274986).jpg",
+    "derechos": "Dominio público",
+    "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
   "WLADYSLAW1POL": {
     "archivo": "/personas-img/WLADYSLAW1POL_matejko.webp",
     "encuadre": "50% 20%",
@@ -81,6 +109,48 @@ export const PORTRAITS_MATEJKO = {
     "alt": "Retrato imaginado de Ladislao I Herman de Polonia por Jan Matejko",
     "fuente": "Wikimedia Commons",
     "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Wladyslaw_I_Herman_(274995).jpg",
+    "derechos": "Dominio público",
+    "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "BOLESLAO3POL": {
+    "archivo": "/personas-img/BOLESLAO3POL_matejko.webp",
+    "encuadre": "50% 20%",
+    "tipo": "Representación posterior",
+    "obra": "Bolesław Krzywousty, en «Królowie i książęta. Rysunki Jana Matejki»",
+    "autor": "Jan Matejko",
+    "fecha": "Dibujos de 1890–1892; edición de c. 1893",
+    "institucion": "Biblioteca Nacional de Polonia (Polona)",
+    "alt": "Retrato imaginado de Boleslao III de Polonia por Jan Matejko",
+    "fuente": "Wikimedia Commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Boleslaw_Krzywousty_(275002).jpg",
+    "derechos": "Dominio público",
+    "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "WLADYSLAW2EXILIO": {
+    "archivo": "/personas-img/WLADYSLAW2EXILIO_matejko.webp",
+    "encuadre": "50% 20%",
+    "tipo": "Representación posterior",
+    "obra": "Władysław II Wygnaniec, en «Królowie i książęta. Rysunki Jana Matejki»",
+    "autor": "Jan Matejko",
+    "fecha": "Dibujos de 1890–1892; edición de c. 1893",
+    "institucion": "Biblioteca Nacional de Polonia (Polona)",
+    "alt": "Retrato imaginado de Ladislao II de Polonia por Jan Matejko",
+    "fuente": "Wikimedia Commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Wladyslaw_II_Wygnaniec_(275008).jpg",
+    "derechos": "Dominio público",
+    "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "BOLESLAO4POL": {
+    "archivo": "/personas-img/BOLESLAO4POL_matejko.webp",
+    "encuadre": "50% 20%",
+    "tipo": "Representación posterior",
+    "obra": "Bolesław IV Kędzierzawy, en «Królowie i książęta. Rysunki Jana Matejki»",
+    "autor": "Jan Matejko",
+    "fecha": "Dibujos de 1890–1892; edición de c. 1893",
+    "institucion": "Biblioteca Nacional de Polonia (Polona)",
+    "alt": "Retrato imaginado de Boleslao IV de Polonia por Jan Matejko",
+    "fuente": "Wikimedia Commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Boleslaw_IV_Kedzierzawy_(275016).jpg",
     "derechos": "Dominio público",
     "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
   },
@@ -154,6 +224,20 @@ export const PORTRAITS_MATEJKO = {
     "derechos": "Dominio público",
     "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
   },
+  "KONRAD1MAZ": {
+    "archivo": "/personas-img/KONRAD1MAZ_matejko.webp",
+    "encuadre": "50% 20%",
+    "tipo": "Representación posterior",
+    "obra": "Konrad I Mazowiecki, en «Królowie i książęta. Rysunki Jana Matejki»",
+    "autor": "Jan Matejko",
+    "fecha": "Dibujos de 1890–1892; edición de c. 1893",
+    "institucion": "Biblioteca Nacional de Polonia (Polona)",
+    "alt": "Retrato imaginado de Conrado I de Mazovia por Jan Matejko",
+    "fuente": "Wikimedia Commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Konrad_I_mazowiecki_(275073).jpg",
+    "derechos": "Dominio público",
+    "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
   "BOLESLAO5CRAC": {
     "archivo": "/personas-img/BOLESLAO5CRAC_matejko.webp",
     "encuadre": "50% 20%",
@@ -179,6 +263,20 @@ export const PORTRAITS_MATEJKO = {
     "alt": "Retrato imaginado de Leszek II de Cracovia por Jan Matejko",
     "fuente": "Wikimedia Commons",
     "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Leszek_Czarny_(275099).jpg",
+    "derechos": "Dominio público",
+    "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "PREM2": {
+    "archivo": "/personas-img/PREM2_matejko.webp",
+    "encuadre": "50% 20%",
+    "tipo": "Representación posterior",
+    "obra": "Przemysł II, en «Królowie i książęta. Rysunki Jana Matejki»",
+    "autor": "Jan Matejko",
+    "fecha": "Dibujos de 1890–1892; edición de c. 1893",
+    "institucion": "Biblioteca Nacional de Polonia (Polona)",
+    "alt": "Retrato imaginado de Premislao II de Polonia por Jan Matejko",
+    "fuente": "Wikimedia Commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Przemysl_II_(275108).jpg",
     "derechos": "Dominio público",
     "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
   },

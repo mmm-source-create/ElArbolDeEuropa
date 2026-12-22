@@ -18,6 +18,15 @@ export const PORTRAITS_MATEJKO_EN = {
     "institucion": "National Library of Poland (Polona)",
     "derechos": "Public domain"
   },
+  "BOLESLAO1POL": {
+    "obra": "Bolesław I Chrobry, in “Królowie i książęta. Rysunki Jana Matejki”",
+    "autor": "Jan Matejko",
+    "alt": "Imagined portrait of Bolesław I of Poland by Jan Matejko",
+    "tipo": "Later representation",
+    "fecha": "Drawings of 1890–1892; edition of c. 1893",
+    "institucion": "National Library of Poland (Polona)",
+    "derechos": "Public domain"
+  },
   "MIESZKO2POL": {
     "obra": "Mieszko II Lambert, in “Królowie i książęta. Rysunki Jana Matejki”",
     "autor": "Jan Matejko",
@@ -45,10 +54,46 @@ export const PORTRAITS_MATEJKO_EN = {
     "institucion": "National Library of Poland (Polona)",
     "derechos": "Public domain"
   },
+  "BOLESLAO2POL": {
+    "obra": "Bolesław II Szczodry, in “Królowie i książęta. Rysunki Jana Matejki”",
+    "autor": "Jan Matejko",
+    "alt": "Imagined portrait of Bolesław II of Poland by Jan Matejko",
+    "tipo": "Later representation",
+    "fecha": "Drawings of 1890–1892; edition of c. 1893",
+    "institucion": "National Library of Poland (Polona)",
+    "derechos": "Public domain"
+  },
   "WLADYSLAW1POL": {
     "obra": "Władysław I Herman, in “Królowie i książęta. Rysunki Jana Matejki”",
     "autor": "Jan Matejko",
     "alt": "Imagined portrait of Władysław I Herman of Poland by Jan Matejko",
+    "tipo": "Later representation",
+    "fecha": "Drawings of 1890–1892; edition of c. 1893",
+    "institucion": "National Library of Poland (Polona)",
+    "derechos": "Public domain"
+  },
+  "BOLESLAO3POL": {
+    "obra": "Bolesław Krzywousty, in “Królowie i książęta. Rysunki Jana Matejki”",
+    "autor": "Jan Matejko",
+    "alt": "Imagined portrait of Bolesław III Wrymouth by Jan Matejko",
+    "tipo": "Later representation",
+    "fecha": "Drawings of 1890–1892; edition of c. 1893",
+    "institucion": "National Library of Poland (Polona)",
+    "derechos": "Public domain"
+  },
+  "WLADYSLAW2EXILIO": {
+    "obra": "Władysław II Wygnaniec, in “Królowie i książęta. Rysunki Jana Matejki”",
+    "autor": "Jan Matejko",
+    "alt": "Imagined portrait of Władysław II of Poland by Jan Matejko",
+    "tipo": "Later representation",
+    "fecha": "Drawings of 1890–1892; edition of c. 1893",
+    "institucion": "National Library of Poland (Polona)",
+    "derechos": "Public domain"
+  },
+  "BOLESLAO4POL": {
+    "obra": "Bolesław IV Kędzierzawy, in “Królowie i książęta. Rysunki Jana Matejki”",
+    "autor": "Jan Matejko",
+    "alt": "Imagined portrait of Bolesław IV of Poland by Jan Matejko",
     "tipo": "Later representation",
     "fecha": "Drawings of 1890–1892; edition of c. 1893",
     "institucion": "National Library of Poland (Polona)",
@@ -99,6 +144,15 @@ export const PORTRAITS_MATEJKO_EN = {
     "institucion": "National Library of Poland (Polona)",
     "derechos": "Public domain"
   },
+  "KONRAD1MAZ": {
+    "obra": "Konrad I Mazowiecki, in “Królowie i książęta. Rysunki Jana Matejki”",
+    "autor": "Jan Matejko",
+    "alt": "Imagined portrait of Konrad I of Masovia by Jan Matejko",
+    "tipo": "Later representation",
+    "fecha": "Drawings of 1890–1892; edition of c. 1893",
+    "institucion": "National Library of Poland (Polona)",
+    "derechos": "Public domain"
+  },
   "BOLESLAO5CRAC": {
     "obra": "Bolesław V Wstydliwy, in “Królowie i książęta. Rysunki Jana Matejki”",
     "autor": "Jan Matejko",
@@ -112,6 +166,15 @@ export const PORTRAITS_MATEJKO_EN = {
     "obra": "Leszek Czarny, in “Królowie i książęta. Rysunki Jana Matejki”",
     "autor": "Jan Matejko",
     "alt": "Imagined portrait of Leszek II of Kraków by Jan Matejko",
+    "tipo": "Later representation",
+    "fecha": "Drawings of 1890–1892; edition of c. 1893",
+    "institucion": "National Library of Poland (Polona)",
+    "derechos": "Public domain"
+  },
+  "PREM2": {
+    "obra": "Przemysł II, in “Królowie i książęta. Rysunki Jana Matejki”",
+    "autor": "Jan Matejko",
+    "alt": "Imagined portrait of Przemysł II of Poland by Jan Matejko",
     "tipo": "Later representation",
     "fecha": "Drawings of 1890–1892; edition of c. 1893",
     "institucion": "National Library of Poland (Polona)",
