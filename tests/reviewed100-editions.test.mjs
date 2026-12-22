@@ -39,7 +39,7 @@ test('the reviewed 100 are distinct complete editions with preserved records and
  // lote 850 (V12): Constantine XI gains a three-section biography.
  // lote 870 (V12): Edward III, John the Fearless, Charles VII and Margaret of Flanders gain full biographies (4+4+3+3).
  // lote 860 (V12): the Black Prince and Giovanni of the Black Bands gain full biographies (3+3).
- assert.equal(sections,126);
+ assert.equal(sections,135); // lote 840: three of these people gain a three-section biography.
 });
 
 test('all seven houses retain their memberships, governments, branches, related houses and sources',async()=>{
