@@ -69,10 +69,10 @@ test('el catálogo muestra cada relato una vez, conserva progreso y localiza su 
   const doc=new JSDOM(renderToString(React.createElement(StoryCatalog,{items,progress:{'braveheart-detras-del-mito':{last:3,read:[1,2]}}}))).window.document;
   assert.equal(doc.querySelectorAll('.public-story-card').length,HISTORIAS.filter(s=>s.disponible).length);
   assert.equal(doc.querySelectorAll('.story-coming-list li').length,0);
-  assert.ok(doc.querySelector('button[aria-selected="true"]').textContent.includes('Todas'));
+  assert.equal(doc.querySelector('.people-order button[aria-pressed="true"]').textContent,'Destacadas');
   assert.ok(doc.querySelector('a[href="/es/historia/braveheart-detras-del-mito/capitulo/3"]'));
   const en=new JSDOM(renderToString(React.createElement(StoryCatalog,{items:[{id:'gioconda',nombre:'Mona Lisa',path:'/en/story/mona-lisa',pasos:11}],locale:'en'}))).window.document;
-  assert.ok(en.querySelector('[role=tablist]').textContent.includes('Collections'));
+  assert.ok(en.querySelector('.people-facets').textContent.includes('Popular Culture'));
   assert.equal(en.querySelector('a.public-secondary').getAttribute('href'),'/en/story/mona-lisa');
   assert.equal(new URL(en.querySelector('a.public-primary').getAttribute('href'),'https://example.test').searchParams.get('historia'),'gioconda');
 });

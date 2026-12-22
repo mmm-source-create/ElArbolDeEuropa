@@ -1,7 +1,6 @@
 import SourceList from '../../components/SourceList.jsx';
 import './thumbnailLookup.js';
 import TerritoryCatalog from './TerritoryCatalog.jsx';
-import {collectionLabels} from '../stories/storyThemes.js';
 import {englishLabel} from '../english/presentationLabels.js';
 import {MAP_READING_GUIDE} from '../../content/mapReadingGuide.js';
 import {SITE_NAME,SITE_NAME_EN} from '../../app/siteConfig.js';
@@ -145,9 +144,8 @@ const CATALOG_CONFIG = {
 
 const ROMANOS = {10: "X", 11: "XI", 12: "XII", 13: "XIII", 14: "XIV", 15: "XV", 16: "XVI", 17: "XVII", 18: "XVIII", 19: "XIX"};
 
-function textoCatalogoItem(item, tipo, locale='es') {
+function textoCatalogoItem(item, tipo) {
   if (tipo === "personas") return textoBusquedaPersona(item);
-  if (tipo === "historias") return [item.titulo, item.subtitulo, item.descripcion, ...collectionLabels(item,locale)].filter(Boolean).join(" ");
   return [item.nombre, ...(item.aliases||[]), ...(item.miembros || []).map((p) => p.nombre)].filter(Boolean).join(" ");
 }
 
@@ -186,7 +184,7 @@ function GeneralCatalogPage({ tipo, locale='es', initialData=null, embedded=fals
   const items = Array.isArray(data?.items) ? data.items : [];
   const filtrados = useMemo(() => {
     const q = normalizarBusquedaPublica(query);
-    const lista = items.filter(item => (!soloHistoria || tipo !== "dinastias" || item.editorial) && (!q || normalizarBusquedaPublica(textoCatalogoItem(item, tipo, locale)).includes(q)));
+    const lista = items.filter(item => (!soloHistoria || tipo !== "dinastias" || item.editorial) && (!q || normalizarBusquedaPublica(textoCatalogoItem(item, tipo)).includes(q)));
     if (tipo !== "personas") return lista;
     const {siglo, papel, region, letra} = filtrosPersona;
     const inicial = item => normalizarBusquedaPublica(item.nombre).charAt(0).toUpperCase();
@@ -221,7 +219,7 @@ function GeneralCatalogPage({ tipo, locale='es', initialData=null, embedded=fals
         <section className="public-page-title">
           <div className="public-page-icon"><Icon size={22} /></div><span>{config.eyebrow}</span><h1>{config.title}</h1><p>{config.description}</p>
         </section>
-        <label className="public-search"><Search size={16} /><input value={query} onChange={(e) => setQuery(e.target.value)} placeholder={`${tr("Buscar en","Search")} ${config.title.toLowerCase()}…`} aria-label={`${tr("Buscar en","Search")} ${config.title.toLowerCase()}`} /><span>{filtrados.length}</span></label>
+        {tipo !== "historias" && <label className="public-search"><Search size={16} /><input value={query} onChange={(e) => setQuery(e.target.value)} placeholder={`${tr("Buscar en","Search")} ${config.title.toLowerCase()}…`} aria-label={`${tr("Buscar en","Search")} ${config.title.toLowerCase()}`} /><span>{filtrados.length}</span></label>}
 
         {tipo === "dinastias" && <div className="dynasty-editorial-filter people-facet"><div><button type="button" aria-pressed={soloHistoria} onClick={()=>setSoloHistoria(value=>!value)}>{tr('Mostrar solo casas con historia desarrollada','Show only houses with a developed history')}</button></div></div>}
         {loading && <ReadingSkeleton kind="catalog-list" list={tipo === "personas" ? "people" : tipo === "historias" ? "stories" : "entities"}/>}
@@ -266,7 +264,7 @@ function GeneralCatalogPage({ tipo, locale='es', initialData=null, embedded=fals
         {!loading && !error && tipo === "dinastias" && verMas}
         {!loading && !error && tipo === "dinastias" && <p className="public-catalog-note public-arms-note">{tr("Escudos: autores, procedencia y licencias en","Arms: authors, sources and licences in")} <a href={en?"/en/licences#escudos":"/es/licencias#escudos"}>{tr("Licencias","Licences")}</a>.</p>}
 
-        {!loading && !error && tipo === "historias" && <StoryCatalog items={filtrados} progress={progresoHistorias} locale={locale}/>}
+        {!loading && !error && tipo === "historias" && <StoryCatalog items={items} progress={progresoHistorias} locale={locale}/>}
       </main>
     </Wrapper>
   );
