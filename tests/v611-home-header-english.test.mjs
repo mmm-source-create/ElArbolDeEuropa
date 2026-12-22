@@ -1,3 +1,4 @@
+import {storyFaces} from '../scripts/lib/story-card.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -24,15 +25,10 @@ test('the time line previews a year on the page; only the button opens the Atlas
 
 test('each story shows the person who appears in most chapters, ties going to the first', async () => {
   const pass = (persona, ...personas) => ({persona, personas});
-  const story = {pasos: [pass('A', 'A', 'B'), pass('B', 'B'), pass('C', 'A', 'C')]};
-  // A and B appear in two chapters each; A appears first.
-  const counts = new Map();
-  for (const step of story.pasos) for (const id of new Set([step.persona, ...step.personas])) counts.set(id, (counts.get(id) || 0) + 1);
-  const best = [...counts].sort((a, b) => b[1] - a[1])[0][0];
-  assert.equal(best, 'A');
-  const generator = read('scripts/generate/generate-home.mjs');
-  assert.match(generator, /export function storyPortrait\(story\)/);
-  assert.match(generator, /\.sort\(\(a, b\) => b\[1\] - a\[1\]\)\[0\]\?\.\[0\]/); // stable sort keeps first appearance
+  // Charles V and Philip II appear in two chapters each; Charles V appears first. People without a portrait do not count.
+  const story = {pasos: [pass('CARLOS5', 'CARLOS5', 'FEL2ESP'), pass('FEL2ESP', 'FEL2ESP', 'SIN-RETRATO'), pass('ISAB1CAST', 'CARLOS5', 'ISAB1CAST', 'SIN-RETRATO')]};
+  assert.deepEqual(storyFaces(story, 4), ['CARLOS5', 'FEL2ESP', 'ISAB1CAST']);
+  assert.match(read('scripts/generate/generate-home.mjs'), /return storyFaces\(story\)\[0\] \|\| null/);
   const home = JSON.parse(read('src/generated/home.json'));
   assert.equal(Object.keys(home.gobernantesPorAnio).length, HOME_YEARS.length);
   assert.ok(home.historiasCarrusel.filter(story => story.retrato).length >= home.historiasCarrusel.length - 2);

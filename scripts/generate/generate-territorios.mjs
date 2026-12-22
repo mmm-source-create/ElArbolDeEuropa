@@ -5,6 +5,7 @@ import {RELEVOS,CRISIS} from '../../src/content/sucesiones/index.js';
 import {prepararSucesiones} from '../../src/domain/government/successionHistory.js';
 import {SOURCES} from '../../src/content/sources.js';
 import {rankStages} from '../../src/domain/government/territoryRank.js';
+import {territoryThumb} from '../lib/territory-thumb.mjs';
 import fs from 'node:fs/promises';
 import {TERRITORIOS,componentesDe} from '../../src/data/territorios.js';
 import {HISTORIA_TERRITORIOS,FUENTES_TERRITORIOS} from '../../src/content/territorios/index.js';
@@ -41,4 +42,7 @@ for(const [nombre,entidad] of Object.entries(TERRITORIOS)) {
  historias:HISTORIAS.filter(h=>h.disponible&&(h.pasos||[]).some(p=>(p.personas||[]).some(id=>ids.has(id)))).map(h=>({titulo:h.titulo,slug:slugPublico(h.titulo)}))};
  await fs.writeFile(`${out}/${meta.slug}.json`,JSON.stringify(meta));
 }
+// Small location maps for the cards of the territory index, loaded after the page.
+await fs.mkdir('public/catalogos',{recursive:true});
+await fs.writeFile('public/catalogos/territorios-mapas.json',JSON.stringify(Object.fromEntries(Object.entries(situaciones).map(([nombre,situacion])=>[nombre,territoryThumb(situacion)]))));
 console.log(`Fichas territoriales: ${Object.keys(TERRITORIOS).length}; historias editoriales: ${Object.keys(HISTORIA_TERRITORIOS).length}`);
