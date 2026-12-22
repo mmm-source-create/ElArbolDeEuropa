@@ -2092,7 +2092,6 @@
             "Eisenach",
             "Eisenberg",
             "Gotha",
-            "Langensalza",
             "Ohrdruf",
             "Saalfeld",
             "Weimar"
@@ -2109,7 +2108,6 @@
             "Eisenach",
             "Eisenberg",
             "Gotha",
-            "Langensalza",
             "Ohrdruf",
             "Saalfeld",
             "Weimar"
@@ -2154,7 +2152,6 @@
             "Altenburg",
             "Apolda",
             "Eisenberg",
-            "Langensalza",
             "Saalfeld",
             "Weimar"
           ],
@@ -2166,7 +2163,6 @@
           "from": 1603,
           "ids": [
             "Apolda",
-            "Langensalza",
             "Weimar"
           ],
           "oldIds": [],
@@ -2179,7 +2175,6 @@
             "Apolda",
             "Eisenach",
             "Gotha",
-            "Langensalza",
             "Ohrdruf",
             "Weimar"
           ],
@@ -2191,7 +2186,6 @@
           "from": 1640,
           "ids": [
             "Apolda",
-            "Langensalza",
             "Weimar"
           ],
           "oldIds": [],
@@ -2203,7 +2197,6 @@
           "ids": [
             "Apolda",
             "Eisenach",
-            "Langensalza",
             "Weimar"
           ],
           "oldIds": [],
@@ -2214,7 +2207,6 @@
           "from": 1662,
           "ids": [
             "Apolda",
-            "Langensalza",
             "Weimar"
           ],
           "oldIds": [],
@@ -2226,7 +2218,6 @@
           "ids": [
             "Apolda",
             "Eisenach",
-            "Langensalza",
             "Weimar"
           ],
           "oldIds": [],

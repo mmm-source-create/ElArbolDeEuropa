@@ -1,0 +1,82 @@
+{
+ "person:NICHOLAS1RUS:government:Gran Ducado de Finlandia:1825:1855:Gran duque": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Archontology · Finland: Grand Princes 1809–1917",
+    "url": "https://archontology.org/nations/finland/00_1809_1917_s.php",
+    "locator": "Nicolás I, desde el «14/26 Dec 1825» (juliano y gregoriano): lectura del manifiesto de accesión ante el Consejo de Estado.",
+    "locatorEn": "Nicholas I, from “14/26 Dec 1825” (Julian and Gregorian): accession manifesto read before the Council of State."
+   },
+   {
+    "title": "Archontology · Finland: Grand Princes 1809–1917",
+    "url": "https://archontology.org/nations/finland/00_1809_1917_s.php",
+    "locator": "Fin del reinado de Nicolás I: «18 Feb/2 Mar 1855» (juliano y gregoriano).",
+    "locatorEn": "End of the reign of Nicholas I: “18 Feb/2 Mar 1855” (Julian and Gregorian)."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Archontology · Finland: Grand Princes 1809–1917",
+     "url": "https://archontology.org/nations/finland/00_1809_1917_s.php",
+     "locator": "Nicolás I, desde el «14/26 Dec 1825» (juliano y gregoriano): lectura del manifiesto de accesión ante el Consejo de Estado.",
+     "locatorEn": "Nicholas I, from “14/26 Dec 1825” (Julian and Gregorian): accession manifesto read before the Council of State."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Archontology · Finland: Grand Princes 1809–1917",
+     "url": "https://archontology.org/nations/finland/00_1809_1917_s.php",
+     "locator": "Fin del reinado de Nicolás I: «18 Feb/2 Mar 1855» (juliano y gregoriano).",
+     "locatorEn": "End of the reign of Nicholas I: “18 Feb/2 Mar 1855” (Julian and Gregorian)."
+    }
+   ]
+  }
+ },
+ "person:NICHOLAS1RUS:government:Polonia:1825:1831:Rey": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dzieje.pl · Kalendarz dat: 1831",
+    "url": "https://dzieje.pl/kalendarz-dat/1831",
+    "locator": "25 de enero de 1831: la Dieta aprueba la deposición de Nicolás I como rey de Polonia.",
+    "locatorEn": "25 January 1831: the Sejm passes the deposition of Nicholas I as King of Poland."
+   },
+   {
+    "title": "Zintegrowana Platforma Edukacyjna · Upadek powstania listopadowego i przyczyny klęski",
+    "url": "https://zpe.gov.pl/a/wprowadzenie/D9OCH1DZO",
+    "locator": "Levantamiento de noviembre: deposición del zar como rey de Polonia y derrota de 1831.",
+    "locatorEn": "November Uprising: deposition of the tsar as King of Poland and defeat in 1831."
+   },
+   {
+    "title": "Archontology · Finland: Grand Princes 1809–1917",
+    "url": "https://archontology.org/nations/finland/00_1809_1917_s.php",
+    "locator": "Nicolás I, desde el «14/26 Dec 1825» (juliano y gregoriano): lectura del manifiesto de accesión ante el Consejo de Estado.",
+    "locatorEn": "Nicholas I, from “14/26 Dec 1825” (Julian and Gregorian): accession manifesto read before the Council of State."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Archontology · Finland: Grand Princes 1809–1917",
+     "url": "https://archontology.org/nations/finland/00_1809_1917_s.php",
+     "locator": "Nicolás I, desde el «14/26 Dec 1825» (juliano y gregoriano): lectura del manifiesto de accesión ante el Consejo de Estado.",
+     "locatorEn": "Nicholas I, from “14/26 Dec 1825” (Julian and Gregorian): accession manifesto read before the Council of State."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Dzieje.pl · Kalendarz dat: 1831",
+     "url": "https://dzieje.pl/kalendarz-dat/1831",
+     "locator": "25 de enero de 1831: la Dieta aprueba la deposición de Nicolás I como rey de Polonia.",
+     "locatorEn": "25 January 1831: the Sejm passes the deposition of Nicholas I as King of Poland."
+    }
+   ]
+  }
+ }
+}

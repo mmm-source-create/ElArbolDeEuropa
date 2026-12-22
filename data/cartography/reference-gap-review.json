@@ -260,6 +260,130 @@
           "locator": "República de enero a junio de 1799 y restauración borbónica."
         }
       ]
+    },
+    {
+      "name": "Sajonia albertina · Langensalza",
+      "corridor": "Revisión de huecos por contraste cartográfico",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1485,
+        "through": 1546
+      },
+      "versions": [
+        {
+          "from": 1485,
+          "ids": [
+            "Langensalza"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Partición de Leipzig: el Amt de Langensalza quedó en la línea albertina."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Langensalza · 1485–1546",
+      "note": "Partición de Leipzig: el Amt de Langensalza quedó en la línea albertina.",
+      "sources": [
+        {
+          "title": "Landesarchiv Sachsen-Anhalt · D 21, Amt Langensalza (instrumento de descripción)",
+          "url": "https://sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MI/LHA/FB/D_21_00_Findbuch.pdf",
+          "locator": "Historia del Amt: en 1485 al ducado albertino, desde 1547 al electorado de Sajonia, de 1657 a 1746 a Sajonia-Weissenfels y en 1815 a Prusia."
+        }
+      ]
+    },
+    {
+      "name": "Sajonia · Langensalza hasta 1656",
+      "corridor": "Revisión de huecos por contraste cartográfico",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1547,
+        "through": 1656
+      },
+      "versions": [
+        {
+          "from": 1547,
+          "ids": [
+            "Langensalza"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "El electorado pasó a la línea albertina."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Langensalza · 1547–1656",
+      "note": "El electorado pasó a la línea albertina.",
+      "sources": [
+        {
+          "title": "Landesarchiv Sachsen-Anhalt · D 21, Amt Langensalza (instrumento de descripción)",
+          "url": "https://sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MI/LHA/FB/D_21_00_Findbuch.pdf",
+          "locator": "Historia del Amt: en 1485 al ducado albertino, desde 1547 al electorado de Sajonia, de 1657 a 1746 a Sajonia-Weissenfels y en 1815 a Prusia."
+        }
+      ]
+    },
+    {
+      "name": "Sajonia-Weissenfels · Langensalza",
+      "corridor": "Revisión de huecos por contraste cartográfico",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1657,
+        "through": 1745
+      },
+      "versions": [
+        {
+          "from": 1657,
+          "ids": [
+            "Langensalza"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Apanage de la rama de Weissenfels."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Langensalza · 1657–1745",
+      "note": "Apanage de la rama de Weissenfels.",
+      "sources": [
+        {
+          "title": "Landesarchiv Sachsen-Anhalt · D 21, Amt Langensalza (instrumento de descripción)",
+          "url": "https://sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MI/LHA/FB/D_21_00_Findbuch.pdf",
+          "locator": "Historia del Amt: en 1485 al ducado albertino, desde 1547 al electorado de Sajonia, de 1657 a 1746 a Sajonia-Weissenfels y en 1815 a Prusia."
+        }
+      ]
+    },
+    {
+      "name": "Sajonia · Langensalza desde 1746",
+      "corridor": "Revisión de huecos por contraste cartográfico",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1746,
+        "through": 1800
+      },
+      "versions": [
+        {
+          "from": 1746,
+          "ids": [
+            "Langensalza"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Reversión al electorado al extinguirse la rama de Weissenfels."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Langensalza · 1746–1800",
+      "note": "Reversión al electorado al extinguirse la rama de Weissenfels.",
+      "sources": [
+        {
+          "title": "Landesarchiv Sachsen-Anhalt · D 21, Amt Langensalza (instrumento de descripción)",
+          "url": "https://sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MI/LHA/FB/D_21_00_Findbuch.pdf",
+          "locator": "Historia del Amt: en 1485 al ducado albertino, desde 1547 al electorado de Sajonia, de 1657 a 1746 a Sajonia-Weissenfels y en 1815 a Prusia."
+        }
+      ]
     }
   ],
   "overrides": [],
