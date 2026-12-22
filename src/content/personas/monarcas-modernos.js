@@ -78,9 +78,6 @@ export const MONARCAS_MODERNOS = Object.freeze({
   "CHRISTIAN4DEN": {
     "resumen": "Rey de Dinamarca y Noruega durante casi seis décadas. Impulsó una activa política económica y naval, pero su intervención en la Guerra de los Treinta Años terminó debilitando la posición danesa."
   },
-  "FEL3ESP": {
-    "resumen": "Rey de España cuyo gobierno estuvo dominado por el duque de Lerma y por una política exterior inicialmente más pacífica. Su reinado vio la expulsión de los moriscos y el comienzo de la Guerra de los Treinta Años."
-  },
   "FEL4ESP": {
     "resumen": "Rey de España durante una etapa de gran brillo cultural y fuertes crisis políticas. Su reinado, asociado al conde-duque de Olivares, estuvo marcado por guerras europeas y las rebeliones de Cataluña y Portugal."
   },
