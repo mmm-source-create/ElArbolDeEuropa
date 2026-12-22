@@ -5,9 +5,6 @@ export const SUCESIONES_V27 = {
   "BELA4": {
     "resumen": "Tras la derrota húngara de Mohi frente a los mongoles, impulsó la reconstrucción del reino y la edificación de fortalezas de piedra. Por esa labor se le recuerda como un segundo fundador de Hungría."
   },
-  "PREM2": {
-    "resumen": "Su coronación representó un intento de restaurar la unidad del reino polaco tras la fragmentación en ducados. Fue asesinado poco después, dejando abierta la disputa sucesoria."
-  },
   "ANDRES3": {
     "resumen": "Fue el último rey de Hungría de la dinastía Árpád por línea masculina. Su muerte abrió una larga competencia por la corona en la que terminaron imponiéndose los Anjou."
   },
@@ -55,9 +52,6 @@ export const SUCESIONES_V27 = {
   },
   "FERN4": {
     "resumen": "Accedió al trono castellano siendo niño y dependió de la defensa de sus derechos por María de Molina. Su muerte dejó otra minoría regia, la de Alfonso XI."
-  },
-  "ALF11": {
-    "resumen": "Consolidó el poder monárquico tras una larga minoría y venció en el Salado. Murió de peste durante el asedio de Gibraltar."
   },
   "ROB1NAP": {
     "resumen": "Convirtió la corte de Nápoles en un importante centro político y cultural del Mediterráneo. Su sucesión en favor de Juana I abrió una etapa de conflictos entre ramas angevinas."
@@ -119,9 +113,6 @@ export const SUCESIONES_V27 = {
   "FEL6FRA": {
     "resumen": "Fue el primer rey de la casa de Valois. La disputa por sus derechos al trono y el conflicto con Eduardo III de Inglaterra marcaron el comienzo de la guerra de los Cien Años."
   },
-  "ENRIQ3CAST": {
-    "resumen": "Reforzó la autoridad castellana tras una minoría conflictiva. Durante su reinado comenzó la conquista señorial de Canarias y se desarrollaron contactos diplomáticos con la corte de Tamerlán."
-  },
   "LUIS1BOR": {
     "resumen": "La elevación de Borbón a ducado dio una nueva posición a esta rama de los Capeto. Sus descendientes acabarían ocupando tronos europeos siglos después."
   },
@@ -137,15 +128,6 @@ export const SUCESIONES_V27 = {
   "JUAN1PORT": {
     "resumen": "La victoria de Aljubarrota aseguró su corona y fundó la dinastía de Avís. La conquista de Ceuta durante su reinado abrió una nueva etapa de expansión portuguesa."
   },
-  "EDU1PORT": {
-    "resumen": "Su breve reinado estuvo marcado por el fracaso de la expedición a Tánger. También dejó escritos sobre el gobierno personal, la ética y la práctica ecuestre."
-  },
-  "ENRIQ4CAST": {
-    "resumen": "La disputa sobre la legitimidad y los derechos de su hija Juana dividió a la nobleza castellana. Su muerte abrió la guerra sucesoria que enfrentó a Juana con Isabel."
-  },
-  "JUAN3PORT": {
-    "resumen": "Su reinado consolidó la presencia portuguesa en Brasil y en las rutas asiáticas. La introducción de la Inquisición transformó profundamente la vida religiosa y social del reino."
-  },
   "OCTFARNESIO": {
     "resumen": "Aseguró la continuidad del ducado de Parma para los Farnesio entre las presiones del papado, Francia y los Habsburgo. Su matrimonio con Margarita de Austria reforzó esas conexiones dinásticas."
   },
@@ -157,9 +139,6 @@ export const SUCESIONES_V27 = {
   },
   "PEDRO2PORT": {
     "resumen": "Pasó de regente a rey tras apartar del poder a su hermano Alfonso VI. Durante su gobierno se reconoció la independencia portuguesa y se redefinieron las alianzas europeas del reino."
-  },
-  "JOSE1PORT": {
-    "resumen": "Su reinado quedó marcado por el terremoto de Lisboa y por la reconstrucción dirigida por el marqués de Pombal. Las reformas reforzaron el poder regio frente a otros cuerpos e instituciones."
   },
   "PEDRO3PORT": {
     "resumen": "Compartió la dignidad real con María I por su matrimonio con la reina. Su caso muestra que el título de rey no implica por sí solo una sucesión independiente."
@@ -202,9 +181,6 @@ export const SUCESIONES_V27 = {
   },
   "FELIPEVREUX": {
     "resumen": "Fue rey de Navarra por su matrimonio con Juana II. Participó en campañas peninsulares y murió tras la expedición contra Algeciras."
-  },
-  "MARTIN1ARAG": {
-    "resumen": "Su muerte sin heredero legítimo superviviente abrió el interregno aragonés. La crisis se resolvió con el Compromiso de Caspe y la elección de Fernando de Antequera."
   },
   "SANCHO1MALL": {
     "resumen": "Gobernó un reino condicionado por la supremacía de Aragón y por sus posesiones a ambos lados de los Pirineos. La ausencia de hijos hizo recaer la sucesión en su sobrino Jaime III."
@@ -332,14 +308,8 @@ export const SUCESIONES_V27 = {
   "ALF4ARAG": {
     "resumen": "Participó como infante en la conquista de Cerdeña. Su reinado estuvo condicionado por los intereses de las distintas ramas de la familia real y por los problemas de la expansión mediterránea."
   },
-  "JUAN1ARAG": {
-    "resumen": "Su corte destacó por la música, la literatura y el ceremonial. Murió sin un hijo varón superviviente y fue sucedido por su hermano Martín."
-  },
   "ENRIQ1CAST": {
     "resumen": "Heredó Castilla siendo niño y su minoría quedó bajo la influencia de los Lara. Su muerte accidental permitió la sucesión de Berenguela y, a través de ella, de Fernando III."
-  },
-  "ENRIQ3ING": {
-    "resumen": "Su largo reinado culminó en un enfrentamiento con los barones encabezados por Simón de Montfort. La crisis amplió el papel de las asambleas representativas en la política inglesa."
   },
   "ENRIQ4ING": {
     "resumen": "Depuso a Ricardo II e inauguró la dinastía Lancaster. Su reinado tuvo que hacer frente a rebeliones nobiliarias y al levantamiento galés de Owain Glyndŵr."
@@ -347,17 +317,11 @@ export const SUCESIONES_V27 = {
   "RICARDOYORK": {
     "resumen": "Su pretensión al trono desafió a la casa de Lancaster y alimentó las guerras de las Dos Rosas. Murió en Wakefield antes de que su hijo Eduardo IV se convirtiera en rey."
   },
-  "EDUARDO5ING": {
-    "resumen": "Heredó la corona siendo menor, pero fue apartado antes de ser coronado. Su desaparición junto a su hermano en la Torre de Londres sigue siendo uno de los grandes problemas de la sucesión inglesa."
-  },
   "JUANAGREY": {
     "resumen": "Fue proclamada reina en un intento de impedir la sucesión de María Tudor. La falta de apoyo suficiente acabó con su breve gobierno y condujo a su ejecución."
   },
   "JACOBO4ESCOCIA": {
     "resumen": "Reforzó la corte y la marina escocesas y mantuvo la alianza con Francia. Murió en Flodden, una derrota que dejó otra minoría regia en Escocia."
-  },
-  "JACOBO5ESCOCIA": {
-    "resumen": "Buscó afirmar su autoridad frente a la nobleza y sostuvo la alianza francesa. Su muerte dejó la corona a María Estuardo cuando tenía apenas unos días de vida."
   },
   "OTTO4HRE": {
     "resumen": "Su elección rival frente a Felipe de Suabia dividió el espacio imperial. La derrota de Bouvines debilitó decisivamente su posición frente a Federico II."
@@ -376,9 +340,6 @@ export const SUCESIONES_V27 = {
   },
   "JUAN3SUECIA": {
     "resumen": "Depuso a su hermano Erico XIV y buscó una política religiosa intermedia. Su matrimonio con Catalina Jagellón enlazó a los Vasa con la sucesión polaca."
-  },
-  "ANDRES2HUN": {
-    "resumen": "La Bula de Oro limitó determinadas prerrogativas regias y reconoció derechos a los nobles húngaros. También dirigió una expedición cruzada a Tierra Santa."
   },
   "LUIS2HUN": {
     "resumen": "Murió en la derrota de Mohács frente a Solimán el Magnífico. Su muerte abrió la competencia entre Fernando de Habsburgo y Juan de Zápolya por la corona húngara."
