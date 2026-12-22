@@ -1,0 +1,596 @@
+{
+ "Tarento": {
+  "conEnlace": [
+   "GRANCAPITAN",
+   "LADISLAONAP",
+   "MARIAENGHIENNAP"
+  ],
+  "resumen": "Principado del sur de Italia, en la región de Apulia. Nació en la época de los normandos y perteneció después a los Anjou de Nápoles. La familia Del Balzo Orsini lo convirtió en un señorío casi independiente. Isabel de Clermont, esposa de Fernando I de Nápoles, lo heredó en 1463, y quedó unido a la corona.",
+  "summary": "A principality in southern Italy, in the region of Apulia. It was born in the age of the Normans and later belonged to the Anjou of Naples. The Del Balzo Orsini family turned it into an almost independent lordship. Elizabeth of Clermont, wife of Ferdinand I of Naples, inherited it in 1463, and it was joined to the crown.",
+  "historia": {
+   "origen": "Colonos de Esparta fundaron la ciudad en el siglo VIII a. C. Fue una de las grandes ciudades griegas de Italia, hasta que los romanos la sometieron en el 272 a. C. Los bizantinos, los lombardos y los musulmanes lucharon por ella en la Alta Edad Media. El normando Roberto Guiscardo la ocupó en 1063 y la hizo centro de un gran señorío.",
+   "gobierno": "Los señores de Tarento llevaron después el título de príncipes. Carlos II de Nápoles entregó el principado a su hijo Felipe I de Tarento. Le sucedieron sus hijos, Roberto de Tarento y Felipe II de Tarento. Pasó más tarde a la familia Del Balzo y a Otón de Brunswick.",
+   "desenlace": "Raimundo Orsini del Balzo gobernó un principado muy extenso desde esta ciudad. Su viuda, María de Enghien, se casó con Ladislao de Nápoles. El principado volvió a la corona en 1463. Gonzalo Fernández de Córdoba tomó la ciudad en 1502 para los Reyes Católicos, y los españoles la fortificaron contra los turcos."
+  },
+  "history": {
+   "origen": "Settlers from Sparta founded the city in the 8th century BC. It was one of the great Greek cities of Italy, until the Romans subdued it in 272 BC. The Byzantines, the Lombards and the Muslims fought over it in the early Middle Ages. The Norman Robert Guiscard occupied it in 1063 and made it the centre of a great lordship.",
+   "gobierno": "The lords of Taranto later bore the title of prince. Charles II of Naples gave the principality to his son Philip I of Taranto. He was succeeded by his sons, Robert of Taranto and Philip II of Taranto. It later passed to the Del Balzo family and to Otto of Brunswick.",
+   "desenlace": "Raimondo Orsini del Balzo ruled a very extensive principality from this city. His widow, Mary of Enghien, married Ladislaus of Naples. The principality returned to the crown in 1463. Gonzalo Fernández de Córdoba took the city in 1502 for the Catholic Monarchs, and the Spanish fortified it against the Turks."
+  },
+  "evolucion": [
+   {
+    "anio": 1063,
+    "texto": "El normando Roberto Guiscardo ocupa la ciudad y crea un gran señorío.",
+    "text": "The Norman Robert Guiscard occupies the city and creates a great lordship."
+   },
+   {
+    "anio": 1294,
+    "texto": "Felipe I de Tarento recibe el principado de su padre, el rey de Nápoles.",
+    "text": "Philip I of Taranto receives the principality from his father, the king of Naples."
+   },
+   {
+    "anio": 1332,
+    "texto": "Muere Felipe I de Tarento, y le sucede su hijo Roberto de Tarento.",
+    "text": "Philip I of Taranto dies, and his son Robert of Taranto succeeds him."
+   },
+   {
+    "anio": 1374,
+    "texto": "Muere Felipe II de Tarento y termina esta rama de los Anjou.",
+    "text": "Philip II of Taranto dies and this branch of the Anjou ends."
+   },
+   {
+    "anio": 1463,
+    "texto": "El principado vuelve a la corona de Nápoles por la herencia de la reina.",
+    "text": "The principality returns to the crown of Naples through the queen’s inheritance."
+   },
+   {
+    "anio": 1502,
+    "texto": "Gonzalo Fernández de Córdoba conquista la ciudad para los Reyes Católicos.",
+    "text": "Gonzalo Fernández de Córdoba conquers the city for the Catholic Monarchs."
+   }
+  ]
+ },
+ "Alençon": {
+  "conEnlace": [
+   "FEL2FRA",
+   "CATAMEDICI"
+  ],
+  "resumen": "Condado y después ducado de Normandía, en el noroeste de Francia. La familia de Bellême lo gobernó hasta el siglo XIII. Los reyes de Francia lo entregaron luego a sus parientes, y una rama de los Valois lo tuvo durante dos siglos. Volvió a la corona en 1525.",
+  "summary": "A county and later a duchy in Normandy, in north-western France. The Bellême family ruled it until the 13th century. The kings of France then gave it to their relatives, and a branch of the Valois held it for two centuries. It returned to the crown in 1525.",
+  "historia": {
+   "origen": "Los duques de Normandía dejaron Alençon en manos de los señores de Bellême en el siglo X. Enrique I de Inglaterra, que era también duque de Normandía, encarceló al conde Roberto en 1113. La familia recuperó las tierras seis años después. El conde se hizo vasallo de Felipe II de Francia en 1203, y la corona heredó el condado en 1220.",
+   "gobierno": "Luis IX de Francia dio Alençon a su hijo Pedro en 1268. Felipe IV de Francia lo entregó en 1293 a su hermano, Carlos de Valois. Los descendientes de Carlos formaron una rama propia. Juan I de Alençon recibió el título de duque a comienzos del siglo XV y murió en la batalla de Azincourt, en 1415.",
+   "desenlace": "Los ingleses ocuparon el ducado, y Juan II de Alençon luchó para recuperarlo hasta 1449. Carlos IV de Alençon murió sin hijos en 1525, y la corona volvió a quedarse con las tierras. Catalina de Médici las tuvo después como renta de viuda. También llevó el título su hijo Francisco, y más tarde otros príncipes de la familia real."
+  },
+  "history": {
+   "origen": "The dukes of Normandy left Alençon in the hands of the lords of Bellême in the 10th century. Henry I of England, who was also duke of Normandy, imprisoned Count Robert in 1113. The family recovered the lands six years later. The count became a vassal of Philip II of France in 1203, and the crown inherited the county in 1220.",
+   "gobierno": "Louis IX of France gave Alençon to his son Peter in 1268. Philip IV of France gave it in 1293 to his brother, Charles of Valois. Charles’s descendants formed a branch of their own. John I of Alençon received the title of duke at the beginning of the 15th century and died at the Battle of Agincourt, in 1415.",
+   "desenlace": "The English occupied the duchy, and John II of Alençon fought to recover it until 1449. Charles IV of Alençon died without children in 1525, and the crown kept the lands once more. Catherine de’ Medici later held them as a widow’s income. The title was also borne by her son Francis, and later by other princes of the royal family."
+  },
+  "evolucion": [
+   {
+    "anio": 1113,
+    "texto": "Enrique I de Inglaterra encarcela al conde Roberto y le quita sus tierras.",
+    "text": "Henry I of England imprisons Count Robert and takes his lands."
+   },
+   {
+    "anio": 1220,
+    "texto": "Se extingue la primera familia de condes, y la corona hereda Alençon.",
+    "text": "The first family of counts dies out, and the crown inherits Alençon."
+   },
+   {
+    "anio": 1268,
+    "texto": "Luis IX de Francia entrega el condado a su hijo Pedro.",
+    "text": "Louis IX of France gives the county to his son Peter."
+   },
+   {
+    "anio": 1293,
+    "texto": "Felipe IV de Francia da Alençon a su hermano, Carlos de Valois.",
+    "text": "Philip IV of France gives Alençon to his brother, Charles of Valois."
+   },
+   {
+    "anio": 1415,
+    "texto": "Juan I de Alençon muere en la batalla de Azincourt contra los ingleses.",
+    "text": "John I of Alençon dies at the Battle of Agincourt against the English."
+   },
+   {
+    "anio": 1449,
+    "texto": "Juan II de Alençon recupera el ducado, ocupado por los ingleses.",
+    "text": "John II of Alençon recovers the duchy, occupied by the English."
+   },
+   {
+    "anio": 1525,
+    "texto": "Carlos IV de Alençon muere sin hijos, y el ducado vuelve a la corona.",
+    "text": "Charles IV of Alençon dies without children, and the duchy returns to the crown."
+   }
+  ]
+ },
+ "Ducado de Opava": {
+  "conEnlace": [
+   "JUAN1B",
+   "MATIAS1HUN"
+  ],
+  "resumen": "Ducado situado entre Moravia y Silesia, en el norte de la actual República Checa. Lo gobernó una rama ilegítima de los Přemyslidas, los reyes de Bohemia. La familia Liechtenstein lo recibió en 1613, y todavía conserva el título. Austria y Prusia se lo repartieron en 1742.",
+  "summary": "A duchy between Moravia and Silesia, in the north of the present-day Czech Republic. It was ruled by an illegitimate branch of the Přemyslids, the kings of Bohemia. The Liechtenstein family received it in 1613 and still keeps the title. Austria and Prussia divided it between them in 1742.",
+  "historia": {
+   "origen": "Opava aparece en los documentos a finales del siglo XII. El rey Wenceslao I de Bohemia le dio derecho de ciudad en 1247. La comarca formaba parte de Moravia. Otakar II de Bohemia la entregó a su hijo Nicolás I de Opava, que había nacido fuera del matrimonio.",
+   "gobierno": "Juan I de Bohemia separó Opava de Moravia en 1318 y la dio a Nicolás II de Opava. Este consiguió también el ducado vecino de Racibórz. Carlos IV declaró en 1348 que Opava dependía directamente de la corona de Bohemia. Las tierras se dividieron después entre los descendientes de la familia.",
+   "desenlace": "Matías Corvino, rey de Hungría, consiguió el ducado en 1485, y volvió a los reyes de Bohemia en 1511. El luteranismo se extendió entre la población alemana. El rey Matías dio el ducado a Carlos de Liechtenstein en 1613. Prusia conquistó la parte del norte en 1742. La ciudad fue después la capital de la Silesia austríaca."
+  },
+  "history": {
+   "origen": "Opava appears in documents at the end of the 12th century. King Wenceslaus I of Bohemia gave it town rights in 1247. The district was part of Moravia. Ottokar II of Bohemia gave it to his son Nicholas I of Opava, who had been born out of wedlock.",
+   "gobierno": "John I of Bohemia separated Opava from Moravia in 1318 and gave it to Nicholas II of Opava. He also obtained the neighbouring duchy of Racibórz. In 1348 Charles IV declared that Opava depended directly on the crown of Bohemia. The lands were later divided among the descendants of the family.",
+   "desenlace": "Matthias Corvinus, king of Hungary, acquired the duchy in 1485, and it returned to the kings of Bohemia in 1511. Lutheranism spread among the German population. King Matthias gave the duchy to Karl of Liechtenstein in 1613. Prussia conquered the northern part in 1742. The city was later the capital of Austrian Silesia."
+  },
+  "evolucion": [
+   {
+    "anio": 1247,
+    "texto": "Wenceslao I de Bohemia concede a Opava el derecho de ciudad.",
+    "text": "Wenceslaus I of Bohemia grants Opava town rights."
+   },
+   {
+    "anio": 1318,
+    "texto": "Juan I de Bohemia crea el ducado para Nicolás II de Opava.",
+    "text": "John I of Bohemia creates the duchy for Nicholas II of Opava."
+   },
+   {
+    "anio": 1348,
+    "texto": "El rey declara que el ducado depende directamente de la corona de Bohemia.",
+    "text": "The king declares that the duchy depends directly on the crown of Bohemia."
+   },
+   {
+    "anio": 1485,
+    "texto": "Matías Corvino, rey de Hungría, se hace con el ducado.",
+    "text": "Matthias Corvinus, king of Hungary, takes the duchy."
+   },
+   {
+    "anio": 1613,
+    "texto": "La familia Liechtenstein recibe el ducado del rey de Bohemia.",
+    "text": "The Liechtenstein family receives the duchy from the king of Bohemia."
+   },
+   {
+    "anio": 1742,
+    "texto": "Prusia conquista el norte del ducado, y Austria conserva el sur.",
+    "text": "Prussia conquers the north of the duchy, and Austria keeps the south."
+   }
+  ]
+ },
+ "Durazzo": {
+  "conEnlace": [
+   "CARLOS1ANJ",
+   "LADISLAONAP"
+  ],
+  "resumen": "Ducado de la costa de Albania, centrado en el puerto que hoy se llama Durrës. Los Anjou de Nápoles lo conquistaron en 1272 y lo entregaron a una rama de su familia. De ella salieron tres soberanos de Nápoles. Los otomanos tomaron la ciudad en 1501 y la conservaron hasta el siglo XX.",
+  "summary": "A duchy on the coast of Albania, centred on the port now called Durrës. The Anjou of Naples conquered it in 1272 and gave it to a branch of their family. Three sovereigns of Naples came from it. The Ottomans took the city in 1501 and kept it until the 20th century.",
+  "historia": {
+   "origen": "Los griegos fundaron la ciudad en el 626 a. C. Los romanos la llamaron Dyrrachium. Era el puerto principal entre Italia y los Balcanes, y por eso muchos quisieron tenerla. Los bizantinos, los normandos y los venecianos la dominaron en distintas épocas.",
+   "gobierno": "Carlos I de Anjou, rey de Sicilia, tomó la ciudad y se proclamó rey de Albania en 1272. Juan de Durazzo la recibió en 1332 y dio origen a la rama familiar que llevó este nombre. Su hijo Carlos de Durazzo gobernó entre 1336 y 1348. Los Anjou perdieron la ciudad en 1368.",
+   "desenlace": "La familia continuó en Italia. Un nieto de Juan de Durazzo fue rey de Nápoles desde 1381. Le sucedieron sus hijos, Ladislao de Nápoles y Juana II de Nápoles, que murió sin hijos en 1435. Los otomanos conquistaron el puerto en 1501. Fue la primera capital de la Albania independiente en 1914."
+  },
+  "history": {
+   "origen": "The Greeks founded the city in 626 BC. The Romans called it Dyrrachium. It was the main port between Italy and the Balkans, and so many wanted to have it. The Byzantines, the Normans and the Venetians controlled it at different times.",
+   "gobierno": "Charles I of Anjou, king of Sicily, took the city and proclaimed himself king of Albania in 1272. John of Durazzo received it in 1332 and gave rise to the family branch that bore this name. His son Charles of Durazzo ruled between 1336 and 1348. The Anjou lost the city in 1368.",
+   "desenlace": "The family continued in Italy. A grandson of John of Durazzo was king of Naples from 1381. He was succeeded by his children, Ladislaus of Naples and Joanna II of Naples, who died without children in 1435. The Ottomans conquered the port in 1501. It was the first capital of independent Albania in 1914."
+  },
+  "evolucion": [
+   {
+    "anio": 1272,
+    "texto": "Carlos I de Anjou domina la ciudad y se proclama rey de Albania.",
+    "text": "Charles I of Anjou controls the city and proclaims himself king of Albania."
+   },
+   {
+    "anio": 1332,
+    "texto": "Juan de Durazzo recibe el ducado y funda la rama que lleva este nombre.",
+    "text": "John of Durazzo receives the duchy and founds the branch that bears this name."
+   },
+   {
+    "anio": 1368,
+    "texto": "Los Anjou pierden la ciudad, que había sido su capital en Albania.",
+    "text": "The Anjou lose the city, which had been their capital in Albania."
+   },
+   {
+    "anio": 1501,
+    "texto": "Los otomanos conquistan el puerto y lo conservan durante cuatro siglos.",
+    "text": "The Ottomans conquer the port and keep it for four centuries."
+   },
+   {
+    "anio": 1914,
+    "texto": "La ciudad es la capital del nuevo principado independiente de Albania.",
+    "text": "The city is the capital of the new independent principality of Albania."
+   }
+  ]
+ },
+ "Faenza": {
+  "conEnlace": [
+   "CESARBORJA"
+  ],
+  "resumen": "Señorío de una ciudad de Romaña, gobernado por la familia Manfredi desde 1322. Los papas aceptaron su gobierno, y la ciudad se hizo famosa por su cerámica, que dio nombre a la loza fina de toda Europa. César Borja la conquistó en 1501. Perteneció después a los Estados Pontificios hasta 1860.",
+  "summary": "The lordship of a city in Romagna, ruled by the Manfredi family from 1322. The popes accepted their rule, and the city became famous for its pottery, which gave its name to the fine earthenware of all Europe. Cesare Borgia conquered it in 1501. It then belonged to the Papal States until 1860.",
+  "historia": {
+   "origen": "Faenza fue una ciudad romana, situada junto a la gran vía que cruzaba el norte de Italia. Los vecinos formaron un gobierno propio en el siglo XI. Lucharon contra los señores y las ciudades de los alrededores, y ampliaron su territorio.",
+   "gobierno": "Francesco Manfredi se hizo con el poder en 1322. Los papas echaron a la familia varias veces, y la ciudad estuvo un tiempo en manos de los Este. El papa reconoció en 1379 a Astorgio I Manfredi como su representante. Los Manfredi levantaron una nueva catedral desde 1474.",
+   "desenlace": "Astorre III Manfredi heredó el señorío en 1488, cuando era un niño. César Borja conquistó la ciudad en 1501, y la familia perdió el poder para siempre. Venecia la ocupó entre 1504 y 1509. Los papas la gobernaron después, salvo en la época de Napoleón, hasta que se unió al reino de Italia."
+  },
+  "history": {
+   "origen": "Faenza was a Roman city, set beside the great road that crossed northern Italy. The townspeople formed their own government in the 11th century. They fought the surrounding lords and cities, and enlarged their territory.",
+   "gobierno": "Francesco Manfredi took power in 1322. The popes drove the family out several times, and the city was for a time in the hands of the Este. In 1379 the pope recognised Astorgio I Manfredi as his representative. The Manfredi raised a new cathedral from 1474.",
+   "desenlace": "Astorre III Manfredi inherited the lordship in 1488, when he was a child. Cesare Borgia conquered the city in 1501, and the family lost power for good. Venice occupied it between 1504 and 1509. The popes then governed it, except in the age of Napoleon, until it joined the kingdom of Italy."
+  },
+  "evolucion": [
+   {
+    "anio": 1322,
+    "texto": "Francesco Manfredi se convierte en el primer señor de su familia.",
+    "text": "Francesco Manfredi becomes the first lord of his family."
+   },
+   {
+    "anio": 1379,
+    "texto": "El papa reconoce a los Manfredi como sus representantes en la ciudad.",
+    "text": "The pope recognises the Manfredi as his representatives in the city."
+   },
+   {
+    "anio": 1474,
+    "texto": "Empiezan las obras de la nueva catedral, encargada por los Manfredi.",
+    "text": "Work begins on the new cathedral, commissioned by the Manfredi."
+   },
+   {
+    "anio": 1488,
+    "texto": "Astorre III Manfredi hereda el señorío cuando todavía es un niño.",
+    "text": "Astorre III Manfredi inherits the lordship while still a child."
+   },
+   {
+    "anio": 1501,
+    "texto": "César Borja conquista la ciudad y termina el gobierno de los Manfredi.",
+    "text": "Cesare Borgia conquers the city and the rule of the Manfredi ends."
+   },
+   {
+    "anio": 1509,
+    "texto": "Los papas recuperan Faenza, que estaba en manos de Venecia.",
+    "text": "The popes recover Faenza, which was in the hands of Venice."
+   },
+   {
+    "anio": 1860,
+    "texto": "La ciudad deja los Estados Pontificios y se une al reino de Italia.",
+    "text": "The city leaves the Papal States and joins the kingdom of Italy."
+   }
+  ]
+ },
+ "Bolonia": {
+  "resumen": "Ciudad del norte de Italia, famosa por su universidad, una de las más antiguas del mundo. Fue una comuna poderosa en el siglo XIII. Los papas, los Visconti y varias familias locales se disputaron después su gobierno. Los Bentivoglio la dominaron en el siglo XV, hasta que los papas recuperaron la ciudad.",
+  "summary": "A city in northern Italy, famous for its university, one of the oldest in the world. It was a powerful commune in the 13th century. The popes, the Visconti and several local families later fought over its government. The Bentivoglio dominated it in the 15th century, until the popes recovered the city.",
+  "historia": {
+   "origen": "Los romanos fundaron aquí una colonia en el 189 a. C. La ciudad dependió de Rávena y después de los lombardos. Los reyes francos la entregaron a los papas. Los vecinos formaron una comuna en 1114, y la universidad atrajo a estudiantes de toda Europa.",
+   "gobierno": "Los partidarios del papa y los del emperador lucharon en las calles durante el siglo XIII. La victoria de los primeros sometió la ciudad a la Iglesia. La familia Pepoli la vendió en 1350 a los Visconti de Milán. El cardenal Gil de Albornoz la recuperó para el papa diez años después.",
+   "desenlace": "Los Bentivoglio se hicieron con el poder en el siglo XV. Sante Bentivoglio gobernó desde 1446, y Giovanni II Bentivoglio desde 1463. El papa Julio II los expulsó, y la ciudad volvió definitivamente a los papas en 1512. Los boloñeses recibieron bien a Napoleón. Se rebelaron contra el papa en 1831 y se unieron más tarde al reino de Italia."
+  },
+  "history": {
+   "origen": "The Romans founded a colony here in 189 BC. The city depended on Ravenna and later on the Lombards. The Frankish kings gave it to the popes. The townspeople formed a commune in 1114, and the university attracted students from all over Europe.",
+   "gobierno": "The supporters of the pope and those of the emperor fought in the streets during the 13th century. The victory of the former brought the city under the Church. The Pepoli family sold it in 1350 to the Visconti of Milan. Cardinal Gil de Albornoz recovered it for the pope ten years later.",
+   "desenlace": "The Bentivoglio took power in the 15th century. Sante Bentivoglio ruled from 1446, and Giovanni II Bentivoglio from 1463. Pope Julius II expelled them, and the city returned to the popes for good in 1512. The Bolognese welcomed Napoleon. They rebelled against the pope in 1831 and later joined the kingdom of Italy."
+  },
+  "evolucion": [
+   {
+    "anio": 1114,
+    "texto": "Los vecinos de Bolonia forman una comuna y se gobiernan solos.",
+    "text": "The townspeople of Bologna form a commune and govern themselves."
+   },
+   {
+    "anio": 1350,
+    "texto": "La familia Pepoli vende la ciudad a los Visconti de Milán.",
+    "text": "The Pepoli family sells the city to the Visconti of Milan."
+   },
+   {
+    "anio": 1360,
+    "texto": "El cardenal Gil de Albornoz recupera Bolonia para el papa.",
+    "text": "Cardinal Gil de Albornoz recovers Bologna for the pope."
+   },
+   {
+    "anio": 1446,
+    "texto": "Sante Bentivoglio dirige el gobierno, y su familia domina la ciudad.",
+    "text": "Sante Bentivoglio leads the government, and his family dominates the city."
+   },
+   {
+    "anio": 1512,
+    "texto": "Los Bentivoglio pierden el poder, y los papas gobiernan directamente.",
+    "text": "The Bentivoglio lose power, and the popes govern directly."
+   },
+   {
+    "anio": 1831,
+    "texto": "Bolonia se rebela contra el papa y dirige las Provincias Unidas italianas.",
+    "text": "Bologna rebels against the pope and leads the Italian United Provinces."
+   }
+  ]
+ },
+ "Comuna de Arezzo": {
+  "resumen": "Ciudad del este de Toscana que se gobernó sola en la Edad Media y fue rival de Florencia. Los florentinos la derrotaron en la batalla de Campaldino, en 1289. Carlos de Durazzo, rey de Nápoles, la dominó al final de su independencia. Florencia la compró en 1384 al jefe de una tropa de mercenarios.",
+  "summary": "A city in eastern Tuscany that governed itself in the Middle Ages and was a rival of Florence. The Florentines defeated it at the Battle of Campaldino, in 1289. Charles of Durazzo, king of Naples, controlled it at the end of its independence. Florence bought it in 1384 from the leader of a mercenary troop.",
+  "historia": {
+   "origen": "Arezzo fue una de las grandes ciudades etruscas. Luchó primero contra Roma y después fue su aliada. Los romanos la hicieron famosa por su cerámica roja. En la Edad Media formó una comuna, un gobierno dirigido por sus propios vecinos.",
+   "gobierno": "La ciudad creció en los siglos XII y XIII y empezó su gran catedral en 1277. Quiso extender su territorio, y eso la enfrentó con Florencia. La derrota de Campaldino detuvo su avance en 1289. Los jefes de los mercenarios la saquearon varias veces en el siglo siguiente.",
+   "desenlace": "Carlos III de Nápoles la tuvo desde 1380. El capitán francés Enguerrand de Coucy la ocupó cuatro años después y la vendió a los florentinos. Arezzo formó parte desde entonces del estado de Florencia. Los Médici construyeron una fortaleza en 1538 y transformaron el centro de la ciudad."
+  },
+  "history": {
+   "origen": "Arezzo was one of the great Etruscan cities. It first fought Rome and was later its ally. The Romans made it famous for its red pottery. In the Middle Ages it formed a commune, a government led by its own townspeople.",
+   "gobierno": "The city grew in the 12th and 13th centuries and began its great cathedral in 1277. It wanted to extend its territory, and this brought it into conflict with Florence. The defeat at Campaldino halted its advance in 1289. Mercenary leaders sacked it several times in the following century.",
+   "desenlace": "Charles III of Naples held it from 1380. The French captain Enguerrand de Coucy occupied it four years later and sold it to the Florentines. From then on Arezzo was part of the state of Florence. The Medici built a fortress in 1538 and transformed the centre of the city."
+  },
+  "evolucion": [
+   {
+    "anio": 1277,
+    "texto": "Empiezan las obras de la gran catedral de la ciudad.",
+    "text": "Work begins on the great cathedral of the city."
+   },
+   {
+    "anio": 1289,
+    "texto": "Florencia derrota a los aretinos en la batalla de Campaldino.",
+    "text": "Florence defeats the men of Arezzo at the Battle of Campaldino."
+   },
+   {
+    "anio": 1380,
+    "texto": "Carlos de Durazzo se hace con la ciudad en su camino hacia Nápoles.",
+    "text": "Charles of Durazzo takes the city on his way to Naples."
+   },
+   {
+    "anio": 1384,
+    "texto": "El capitán Enguerrand de Coucy vende Arezzo a la república de Florencia.",
+    "text": "Captain Enguerrand de Coucy sells Arezzo to the republic of Florence."
+   },
+   {
+    "anio": 1538,
+    "texto": "Los Médici construyen una fortaleza para vigilar la ciudad.",
+    "text": "The Medici build a fortress to watch over the city."
+   }
+  ]
+ },
+ "Romaña": {
+  "conEnlace": [
+   "CESARBORJA",
+   "ROD1HAB",
+   "GIROLAMORIARIO",
+   "PAPA_SIXTO4"
+  ],
+  "resumen": "Región del norte de Italia, entre los Apeninos y el Adriático. Su nombre recuerda que fue el centro del dominio bizantino en Italia. Los papas la reclamaron, pero la gobernaron muchas familias de señores. César Borja las venció y formó un ducado propio, que duró muy poco.",
+  "summary": "A region in northern Italy, between the Apennines and the Adriatic. Its name recalls that it was the centre of Byzantine rule in Italy. The popes claimed it, but it was governed by many families of lords. Cesare Borgia defeated them and formed a duchy of his own, which lasted a very short time.",
+  "historia": {
+   "origen": "Los romanos llegaron en el siglo III a. C. y fundaron Rímini. Los bizantinos conservaron la zona cuando los lombardos invadieron Italia, y la llamaron Romania. Los reyes francos la prometieron a los papas en el siglo VIII. Los emperadores siguieron mandando en ella hasta que las ciudades empezaron a gobernarse solas.",
+   "gobierno": "Rodolfo I de Habsburgo reconoció en 1278 los derechos del papa. Las ciudades, sin embargo, ya obedecían a familias como los Malatesta, los Manfredi o los Ordelaffi. El papa Sixto IV entregó Imola y Forlì a su sobrino Girolamo Riario. Alejandro VI ayudó después a su hijo, César Borja, a conquistar las demás.",
+   "desenlace": "César Borja fue duque de Romaña desde 1501, pero perdió el poder cuando murió su padre. Julio II sometió la región a la Iglesia. Los franceses la ocuparon en 1796, y los papas la recuperaron después de la caída de Napoleón. Los habitantes se rebelaron en 1831 y en otras ocasiones. Votaron su unión con Italia en 1860."
+  },
+  "history": {
+   "origen": "The Romans arrived in the 3rd century BC and founded Rimini. The Byzantines kept the area when the Lombards invaded Italy, and called it Romania. The Frankish kings promised it to the popes in the 8th century. The emperors went on commanding there until the cities began to govern themselves.",
+   "gobierno": "Rudolf I of Habsburg recognised the pope’s rights in 1278. The cities, however, already obeyed families such as the Malatesta, the Manfredi or the Ordelaffi. Pope Sixtus IV gave Imola and Forlì to his nephew Girolamo Riario. Alexander VI later helped his son, Cesare Borgia, to conquer the others.",
+   "desenlace": "Cesare Borgia was duke of Romagna from 1501, but he lost power when his father died. Julius II brought the region under the Church. The French occupied it in 1796, and the popes recovered it after the fall of Napoleon. The inhabitants rebelled in 1831 and on other occasions. They voted for union with Italy in 1860."
+  },
+  "evolucion": [
+   {
+    "anio": 1278,
+    "texto": "Rodolfo I de Habsburgo reconoce que la región pertenece a los papas.",
+    "text": "Rudolf I of Habsburg recognises that the region belongs to the popes."
+   },
+   {
+    "anio": 1501,
+    "texto": "César Borja recibe el título de duque de Romaña después de sus conquistas.",
+    "text": "Cesare Borgia receives the title of duke of Romagna after his conquests."
+   },
+   {
+    "anio": 1503,
+    "texto": "Muere Alejandro VI, y el ducado de su hijo se deshace.",
+    "text": "Alexander VI dies, and his son’s duchy falls apart."
+   },
+   {
+    "anio": 1796,
+    "texto": "Los franceses invaden la región y acaban con el gobierno del papa.",
+    "text": "The French invade the region and put an end to the pope’s government."
+   },
+   {
+    "anio": 1831,
+    "texto": "Los habitantes se rebelan, y las tropas austríacas los someten.",
+    "text": "The inhabitants rebel, and Austrian troops subdue them."
+   },
+   {
+    "anio": 1860,
+    "texto": "Los habitantes votan la unión con el reino de Italia.",
+    "text": "The inhabitants vote for union with the kingdom of Italy."
+   }
+  ]
+ },
+ "Principado de Lieja": {
+  "conEnlace": [
+   "CAR1BORG"
+  ],
+  "resumen": "Estado gobernado por los obispos de Lieja, en la actual Bélgica. Perteneció al Sacro Imperio y separó durante siglos los dominios de los duques de Borgoña y de los Habsburgo. Los gremios de la ciudad consiguieron participar en el gobierno. Los franceses lo ocuparon en 1794 y acabaron con él.",
+  "summary": "A state governed by the bishops of Liège, in present-day Belgium. It belonged to the Holy Roman Empire and for centuries separated the domains of the dukes of Burgundy and the Habsburgs. The guilds of the city managed to take part in the government. The French occupied it in 1794 and put an end to it.",
+  "historia": {
+   "origen": "Lieja era un pueblo en el siglo VII. Los obispos de la región se instalaron en ella a comienzos del siglo VIII. Fueron príncipes del Imperio después de 925, cuando Lorena volvió a unirse a Alemania. La ciudad creció con el comercio de los metales y levantó sus primeras murallas.",
+   "gobierno": "El obispo reconoció en 1185 el gobierno de los vecinos más ricos. Los gremios lucharon durante el siglo XIV para entrar en él y lo consiguieron en 1384. Los duques de Borgoña quisieron dominar el principado. Carlos I de Borgoña destruyó la ciudad en 1468, después de una rebelión.",
+   "desenlace": "Las minas de carbón y la fabricación de armas dieron nueva riqueza a la ciudad. La familia real de Baviera ocupó el puesto de obispo durante más de un siglo, con Ernesto, Fernando, Maximiliano Enrique y José Clemente. Maximiliano Enrique de Baviera quitó el poder a los gremios en 1684. Los franceses conquistaron Lieja en 1794."
+  },
+  "history": {
+   "origen": "Liège was a village in the 7th century. The bishops of the region settled there at the beginning of the 8th century. They were princes of the Empire after 925, when Lorraine was joined to Germany again. The city grew with the trade in metals and raised its first walls.",
+   "gobierno": "In 1185 the bishop recognised the government of the richest townspeople. The guilds fought during the 14th century to enter it and succeeded in 1384. The dukes of Burgundy wanted to control the principality. Charles I of Burgundy destroyed the city in 1468, after a rebellion.",
+   "desenlace": "Coal mines and the making of weapons gave new wealth to the city. The ruling family of Bavaria held the office of bishop for more than a century, with Ernest, Ferdinand, Maximilian Henry and Joseph Clemens. Maximilian Henry of Bavaria took power from the guilds in 1684. The French conquered Liège in 1794."
+  },
+  "evolucion": [
+   {
+    "anio": 925,
+    "texto": "Lorena vuelve al reino de Alemania, y los obispos ganan poder político.",
+    "text": "Lorraine returns to the kingdom of Germany, and the bishops gain political power."
+   },
+   {
+    "anio": 1185,
+    "texto": "El obispo reconoce el gobierno municipal de los vecinos más ricos.",
+    "text": "The bishop recognises the town government of the richest townspeople."
+   },
+   {
+    "anio": 1384,
+    "texto": "Los gremios de artesanos entran en el gobierno de la ciudad.",
+    "text": "The craft guilds enter the government of the city."
+   },
+   {
+    "anio": 1468,
+    "texto": "Carlos I de Borgoña destruye la ciudad para castigar una rebelión.",
+    "text": "Charles I of Burgundy destroys the city to punish a rebellion."
+   },
+   {
+    "anio": 1684,
+    "texto": "Maximiliano Enrique de Baviera quita a los gremios su poder político.",
+    "text": "Maximilian Henry of Bavaria takes political power from the guilds."
+   },
+   {
+    "anio": 1794,
+    "texto": "Las tropas francesas ocupan Lieja y termina el gobierno de los obispos.",
+    "text": "French troops occupy Liège and the rule of the bishops ends."
+   }
+  ]
+ },
+ "Principado episcopal de Münster": {
+  "resumen": "Estado gobernado por los obispos de Münster, en Westfalia, en el noroeste de Alemania. Los anabaptistas, un grupo protestante radical, dominaron la ciudad en 1534 y 1535. La paz de Westfalia se firmó en parte aquí en 1648. Varios obispos de la familia real de Baviera lo gobernaron junto con Colonia.",
+  "summary": "A state governed by the bishops of Münster, in Westphalia, in north-western Germany. The Anabaptists, a radical Protestant group, controlled the city in 1534 and 1535. The Peace of Westphalia was partly signed here in 1648. Several bishops from the ruling family of Bavaria governed it together with Cologne.",
+  "historia": {
+   "origen": "Carlomagno creó el obispado a comienzos del siglo IX para extender el cristianismo entre los sajones. Una población creció alrededor del monasterio, que le dio su nombre. Tuvo murallas desde 1150 y derechos de ciudad unos veinte años después. Los obispos levantaron entre 1174 y 1265 la catedral que aún se conserva.",
+   "gobierno": "La Reforma protestante llegó en 1529. Los anabaptistas de Juan de Leiden se hicieron después con la ciudad e impusieron sus normas. El obispo Franz von Waldeck la sitió durante más de un año y la recuperó en junio de 1535. La ciudad volvió al catolicismo.",
+   "desenlace": "Los tratados firmados en Münster y en Osnabrück pusieron fin a la guerra de los Treinta Años en 1648. Los obispos quitaron en 1661 las libertades a los vecinos. Clemente Augusto de Baviera y Maximiliano Francisco de Austria gobernaron a la vez Münster y Colonia. El principado desapareció a comienzos del siglo XIX."
+  },
+  "history": {
+   "origen": "Charlemagne created the bishopric at the beginning of the 9th century to spread Christianity among the Saxons. A settlement grew around the monastery, which gave it its name. It had walls from 1150 and town rights about twenty years later. Between 1174 and 1265 the bishops raised the cathedral that still stands.",
+   "gobierno": "The Protestant Reformation arrived in 1529. The Anabaptists of John of Leiden later took the city and imposed their rules. Bishop Franz von Waldeck besieged it for more than a year and recovered it in June 1535. The city returned to Catholicism.",
+   "desenlace": "The treaties signed at Münster and Osnabrück put an end to the Thirty Years’ War in 1648. In 1661 the bishops took away the liberties of the townspeople. Clemens August of Bavaria and Maximilian Francis of Austria governed Münster and Cologne at the same time. The principality disappeared at the beginning of the 19th century."
+  },
+  "evolucion": [
+   {
+    "anio": 802,
+    "texto": "Carlomagno convierte el lugar en sede de un obispo para los sajones.",
+    "text": "Charlemagne makes the place the seat of a bishop for the Saxons."
+   },
+   {
+    "anio": 1174,
+    "texto": "Empiezan las obras de la gran catedral, que durarán casi un siglo.",
+    "text": "Work begins on the great cathedral, which will last almost a century."
+   },
+   {
+    "anio": 1534,
+    "texto": "Los anabaptistas toman la ciudad y establecen un gobierno propio.",
+    "text": "The Anabaptists take the city and set up a government of their own."
+   },
+   {
+    "anio": 1535,
+    "texto": "El obispo recupera Münster después de un asedio de quince meses.",
+    "text": "The bishop recovers Münster after a siege of fifteen months."
+   },
+   {
+    "anio": 1648,
+    "texto": "Los tratados de paz terminan aquí la guerra de los Treinta Años.",
+    "text": "The peace treaties signed here end the Thirty Years’ War."
+   },
+   {
+    "anio": 1661,
+    "texto": "El obispo somete la ciudad y suprime las libertades de los vecinos.",
+    "text": "The bishop subdues the city and abolishes the liberties of the townspeople."
+   }
+  ]
+ },
+ "Electorado de Colonia": {
+  "resumen": "Estado gobernado por los arzobispos de Colonia, a orillas del Rin. Fueron electores, es decir, príncipes que elegían al emperador. La ciudad se libró de su dominio en el siglo XIII, y ellos gobernaron las tierras de alrededor. La familia real de Baviera ocupó el arzobispado entre 1583 y 1761.",
+  "summary": "A state governed by the archbishops of Cologne, on the banks of the Rhine. They were electors, that is, princes who chose the emperor. The city freed itself from their rule in the 13th century, and they governed the surrounding lands. The ruling family of Bavaria held the archbishopric between 1583 and 1761.",
+  "historia": {
+   "origen": "Colonia fue una gran ciudad romana y después una ciudad de los francos. Carlomagno la convirtió en sede de un arzobispo. Los normandos la destruyeron en 881. Los arzobispos recibieron el gobierno de la ciudad en el siglo X y reunieron muchas tierras en Renania y Westfalia.",
+   "gobierno": "Los vecinos lucharon contra los arzobispos durante el siglo XIII. Vencieron, y Colonia se convirtió en una ciudad libre del Imperio. La gran catedral se había empezado en 1248. Los arzobispos siguieron siendo señores de sus demás tierras y participaron en la elección de los emperadores.",
+   "desenlace": "Gebhard Truchsess de Waldburg quiso hacerse protestante y conservar el electorado. Los católicos lo expulsaron en 1583 y eligieron a Ernesto de Baviera. Cinco príncipes de su familia ocuparon el puesto hasta 1761. El último fue Clemente Augusto de Baviera. Los franceses ocuparon Colonia en 1794, y Prusia recibió la región después de Napoleón."
+  },
+  "history": {
+   "origen": "Cologne was a great Roman city and then a city of the Franks. Charlemagne made it the seat of an archbishop. The Vikings destroyed it in 881. The archbishops received the government of the city in the 10th century and gathered many lands in the Rhineland and Westphalia.",
+   "gobierno": "The townspeople fought the archbishops during the 13th century. They won, and Cologne became a free city of the Empire. The great cathedral had been begun in 1248. The archbishops went on being lords of their other lands and took part in the election of the emperors.",
+   "desenlace": "Gebhard Truchsess von Waldburg wanted to become a Protestant and keep the electorate. The Catholics expelled him in 1583 and elected Ernest of Bavaria. Five princes of his family held the office until 1761. The last was Clemens August of Bavaria. The French occupied Cologne in 1794, and Prussia received the region after Napoleon."
+  },
+  "evolucion": [
+   {
+    "anio": 1248,
+    "texto": "El arzobispo empieza la gran catedral, que tardará siglos en terminarse.",
+    "text": "The archbishop begins the great cathedral, which will take centuries to finish."
+   },
+   {
+    "anio": 1297,
+    "texto": "La ciudad se libra del dominio de los arzobispos y solo depende del emperador.",
+    "text": "The city frees itself from the archbishops and depends only on the emperor."
+   },
+   {
+    "anio": 1583,
+    "texto": "Ernesto de Baviera sustituye a Gebhard Truchsess, que se hizo protestante.",
+    "text": "Ernest of Bavaria replaces Gebhard Truchsess, who had become a Protestant."
+   },
+   {
+    "anio": 1650,
+    "texto": "Maximiliano Enrique de Baviera sucede a su tío en el arzobispado.",
+    "text": "Maximilian Henry of Bavaria succeeds his uncle in the archbishopric."
+   },
+   {
+    "anio": 1761,
+    "texto": "Muere Clemente Augusto de Baviera, el último arzobispo de su familia.",
+    "text": "Clemens August of Bavaria, the last archbishop of his family, dies."
+   },
+   {
+    "anio": 1794,
+    "texto": "Las tropas francesas ocupan la orilla izquierda del Rin, con Colonia.",
+    "text": "French troops occupy the left bank of the Rhine, including Cologne."
+   },
+   {
+    "anio": 1814,
+    "texto": "Prusia recibe la región después de la derrota de Napoleón.",
+    "text": "Prussia receives the region after the defeat of Napoleon."
+   }
+  ]
+ },
+ "Ducado de Sandomierz": {
+  "conEnlace": [
+   "CASI3"
+  ],
+  "resumen": "Ducado del sur de Polonia, junto al Vístula, que existió mientras el reino estuvo dividido entre los Piast. Muchos de sus duques gobernaron también Cracovia. La ciudad era una parada importante en las rutas de Hungría y de Rutenia. Se unió de nuevo a Polonia a comienzos del siglo XIV.",
+  "summary": "A duchy in southern Poland, beside the Vistula, that existed while the kingdom was divided among the Piasts. Many of its dukes also ruled Kraków. The city was an important stop on the routes to Hungary and Ruthenia. It was joined to Poland again at the beginning of the 14th century.",
+  "historia": {
+   "origen": "Boleslao III de Polonia repartió el reino entre sus hijos antes de morir, en 1138. Sandomierz fue uno de los ducados que nacieron entonces. La ciudad está en una colina junto al Vístula, cerca de la desembocadura del San. Allí se cruzaban las rutas que unían Cracovia con Rutenia y el Báltico con Hungría.",
+   "gobierno": "Casimiro II de Polonia gobernó Sandomierz desde 1166 y consiguió después Cracovia. Su hijo, Leszek I de Cracovia, tuvo las dos tierras. Los mongoles asaltaron la ciudad en 1241 y otra vez en 1259. Boleslao V de Cracovia y Leszek II de Cracovia la gobernaron en la segunda mitad del siglo XIII.",
+   "desenlace": "Wenceslao II de Bohemia dominó el ducado desde 1292. Ladislao I de Polonia lo recuperó en 1305 y se coronó rey en 1320. Sandomierz fue desde entonces una provincia del reino. Casimiro III de Polonia rodeó la ciudad de murallas. Los protestantes polacos firmaron en ella un acuerdo en 1570."
+  },
+  "history": {
+   "origen": "Bolesław III of Poland divided the kingdom among his sons before he died, in 1138. Sandomierz was one of the duchies born then. The city stands on a hill beside the Vistula, near the mouth of the San. The routes joining Kraków to Ruthenia and the Baltic to Hungary crossed there.",
+   "gobierno": "Casimir II of Poland ruled Sandomierz from 1166 and later obtained Kraków. His son, Leszek I of Kraków, held both lands. The Mongols attacked the city in 1241 and again in 1259. Bolesław V of Kraków and Leszek II of Kraków ruled it in the second half of the 13th century.",
+   "desenlace": "Wenceslaus II of Bohemia controlled the duchy from 1292. Władysław I of Poland recovered it in 1305 and was crowned king in 1320. From then on Sandomierz was a province of the kingdom. Casimir III of Poland surrounded the city with walls. Polish Protestants signed an agreement there in 1570."
+  },
+  "evolucion": [
+   {
+    "anio": 1166,
+    "texto": "Casimiro II de Polonia recibe el ducado y empieza su ascenso.",
+    "text": "Casimir II of Poland receives the duchy and begins his rise."
+   },
+   {
+    "anio": 1241,
+    "texto": "Los mongoles toman y saquean la ciudad en su primera invasión.",
+    "text": "The Mongols take and sack the city in their first invasion."
+   },
+   {
+    "anio": 1259,
+    "texto": "Los mongoles vuelven a destruir Sandomierz en una nueva invasión.",
+    "text": "The Mongols destroy Sandomierz again in a new invasion."
+   },
+   {
+    "anio": 1292,
+    "texto": "Wenceslao II de Bohemia se hace con el ducado y con Cracovia.",
+    "text": "Wenceslaus II of Bohemia takes the duchy and Kraków."
+   },
+   {
+    "anio": 1305,
+    "texto": "Ladislao I de Polonia recupera Sandomierz para los Piast.",
+    "text": "Władysław I of Poland recovers Sandomierz for the Piasts."
+   },
+   {
+    "anio": 1320,
+    "texto": "Ladislao se corona rey, y el ducado queda dentro del reino unido.",
+    "text": "Władysław is crowned king, and the duchy becomes part of the united kingdom."
+   },
+   {
+    "anio": 1570,
+    "texto": "Los protestantes de Polonia firman en la ciudad un acuerdo de unidad.",
+    "text": "The Protestants of Poland sign an agreement of unity in the city."
+   }
+  ]
+ }
+}

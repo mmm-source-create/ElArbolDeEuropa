@@ -1,0 +1,641 @@
+{
+ "Austria Anterior": {
+  "conEnlace": [
+   "CAR1BORG"
+  ],
+  "resumen": "Conjunto de tierras que los Habsburgo tenían al oeste del Tirol, separadas de Austria. Brisgovia, con la ciudad de Friburgo, fue su parte más estable. El conjunto incluyó también tierras en Alsacia, perdidas en 1648. Brisgovia pasó a Baden y Wurtemberg por la paz de Presburgo de 1805.",
+  "summary": "A group of lands that the Habsburgs held west of Tyrol, separated from Austria. Breisgau, with the city of Freiburg, was its most lasting part. The group also included lands in Alsace, lost in 1648. Breisgau went to Baden and Württemberg under the Peace of Pressburg of 1805.",
+  "historia": {
+   "origen": "Brisgovia fue una comarca de los alamanes y después un condado. La casa de Zähringen lo tuvo desde el siglo XI hasta 1218 y fundó Friburgo en 1120. A su muerte, varios herederos se repartieron las tierras. Los Habsburgo ya eran señores poderosos en la zona, y desde 1340 reunieron casi toda Brisgovia por herencia y por compra.",
+   "gobierno": "Los ciudadanos de Friburgo se sometieron a Austria en 1368, y la ciudad fue la capital de estas tierras. El duque Alberto VI fundó su universidad en 1457. Segismundo del Tirol cedió en 1469 parte de sus posesiones de Alsacia a Carlos I de Borgoña. Más tarde, la línea de los Habsburgo del Tirol gobernó también la Austria Anterior, hasta la muerte de Segismundo Francisco de Austria-Tirol en 1665.",
+   "desenlace": "La paz de Westfalia dio a Francia las tierras de Alsacia y la plaza de Breisach. Friburgo estuvo en manos francesas entre 1679 y 1713, con pocas interrupciones. En 1801 los Habsburgo tuvieron que ceder Brisgovia al duque de Módena, y la recuperaron por herencia poco después. La paz de Presburgo la repartió en 1805 entre Baden y Wurtemberg, y en 1810 toda la comarca quedó en Baden."
+  },
+  "history": {
+   "origen": "Breisgau was a district of the Alemanni and later a county. The house of Zähringen held it from the 11th century to 1218 and founded Freiburg in 1120. When the line died out, several heirs divided the lands. The Habsburgs were already powerful lords in the area, and from 1340 they gathered almost all of Breisgau by inheritance and purchase.",
+   "gobierno": "The citizens of Freiburg submitted to Austria in 1368, and the city was the capital of these lands. Duke Albert VI founded its university in 1457. In 1469 Sigismund of Tyrol ceded part of his possessions in Alsace to Charles I of Burgundy. Later the Tyrolean line of the Habsburgs also ruled Further Austria, until the death of Sigismund Francis of Austria-Tyrol in 1665.",
+   "desenlace": "The Peace of Westphalia gave France the lands in Alsace and the fortress of Breisach. Freiburg was in French hands between 1679 and 1713, with few interruptions. In 1801 the Habsburgs had to cede Breisgau to the duke of Modena, and they recovered it by inheritance soon afterwards. The Peace of Pressburg divided it in 1805 between Baden and Württemberg, and in 1810 the whole district was in Baden."
+  },
+  "evolucion": [
+   {
+    "anio": 1218,
+    "texto": "Se extingue la línea principal de los Zähringen y sus herederos se reparten Brisgovia.",
+    "text": "The main Zähringen line dies out and its heirs divide Breisgau."
+   },
+   {
+    "anio": 1368,
+    "texto": "Friburgo se somete a Austria y se convierte en la capital de estas tierras.",
+    "text": "Freiburg submits to Austria and becomes the capital of these lands."
+   },
+   {
+    "anio": 1457,
+    "texto": "El duque Alberto VI funda la Universidad de Friburgo.",
+    "text": "Duke Albert VI founds the University of Freiburg."
+   },
+   {
+    "anio": 1469,
+    "texto": "Segismundo del Tirol cede tierras de Alsacia al duque de Borgoña.",
+    "text": "Sigismund of Tyrol cedes lands in Alsace to the duke of Burgundy."
+   },
+   {
+    "anio": 1648,
+    "texto": "Francia recibe las tierras de Alsacia y la plaza de Breisach en la paz de Westfalia.",
+    "text": "France receives the lands in Alsace and the fortress of Breisach in the Peace of Westphalia."
+   },
+   {
+    "anio": 1801,
+    "texto": "La paz de Lunéville obliga a los Habsburgo a ceder Brisgovia al duque de Módena.",
+    "text": "The Peace of Lunéville forces the Habsburgs to cede Breisgau to the duke of Modena."
+   },
+   {
+    "anio": 1805,
+    "texto": "La paz de Presburgo reparte Brisgovia entre Baden y Wurtemberg.",
+    "text": "The Peace of Pressburg divides Breisgau between Baden and Württemberg."
+   }
+  ]
+ },
+ "Austria Interior": {
+  "resumen": "Nombre del conjunto que formaban Estiria, Carintia y Carniola bajo los Habsburgo. Tuvo gobierno propio en Graz en dos etapas, desde 1379 y entre 1564 y 1619. La segunda línea de Graz heredó con Fernando II el resto de Austria y la corona imperial. Los turcos amenazaron su frontera durante los siglos XV y XVI.",
+  "summary": "The name of the group formed by Styria, Carinthia and Carniola under the Habsburgs. It had its own government at Graz in two periods, from 1379 and between 1564 and 1619. With Ferdinand II, the second line of Graz inherited the rest of Austria and the imperial crown. The Turks threatened its border during the 15th and 16th centuries.",
+  "historia": {
+   "origen": "Los Habsburgo recibieron Estiria en 1282, después de vencer a Otakar II de Bohemia. Carintia y Carniola se unieron a ella en 1335, a la muerte de Enrique de Carintia. Los hermanos Alberto III de Austria y Leopoldo III de Austria se repartieron los dominios en 1379. Leopoldo se quedó con estas tierras del sur, y Graz fue su capital.",
+   "gobierno": "Los descendientes de Leopoldo III de Austria formaron una línea aparte. Ernesto I de Austria gobernó desde Graz, y su hijo fue el emperador Federico III del Sacro Imperio, que volvió a reunir la herencia de la familia. En 1465 se añadieron las tierras de los condes de Cilli. Los países tenían asambleas de nobles, prelados y ciudades, y debían defender la frontera contra los turcos.",
+   "desenlace": "Una nueva división dio estas tierras en 1564 a Carlos II de Estiria. La nobleza y las ciudades se habían hecho casi por completo protestantes, y en 1578 obtuvieron amplias libertades religiosas. Carlos y su hijo, Fernando II del Sacro Imperio, impusieron de nuevo el catolicismo. Fernando reunió en 1619 toda la herencia austriaca. Graz conservó una administración propia hasta el siglo XVIII."
+  },
+  "history": {
+   "origen": "The Habsburgs received Styria in 1282, after defeating Ottokar II of Bohemia. Carinthia and Carniola were joined to it in 1335, on the death of Henry of Carinthia. The brothers Albert III of Austria and Leopold III of Austria divided the dominions in 1379. Leopold kept these southern lands, and Graz was his capital.",
+   "gobierno": "The descendants of Leopold III of Austria formed a separate line. Ernest I of Austria ruled from Graz, and his son was the emperor Frederick III of the Holy Roman Empire, who reunited the family inheritance. In 1465 the lands of the counts of Cilli were added. The countries had assemblies of nobles, prelates and towns, and had to defend the border against the Turks.",
+   "desenlace": "A new division gave these lands to Charles II, Archduke of Inner Austria, in 1564. The nobility and the towns had become almost entirely Protestant, and in 1578 they obtained wide religious freedoms. Charles and his son, Ferdinand II of the Holy Roman Empire, imposed Catholicism again. In 1619 Ferdinand reunited the whole Austrian inheritance. Graz kept an administration of its own until the 18th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1282,
+    "texto": "Los hijos de Rodolfo I de Habsburgo reciben Estiria junto con Austria.",
+    "text": "The sons of Rudolf I of Habsburg receive Styria together with Austria."
+   },
+   {
+    "anio": 1335,
+    "texto": "Los Habsburgo heredan Carintia y Carniola.",
+    "text": "The Habsburgs inherit Carinthia and Carniola."
+   },
+   {
+    "anio": 1379,
+    "texto": "Los Habsburgo dividen sus dominios y Graz se convierte en capital de la Austria Interior.",
+    "text": "The Habsburgs divide their dominions and Graz becomes the capital of Inner Austria."
+   },
+   {
+    "anio": 1465,
+    "texto": "Las tierras de los condes de Cilli se incorporan a los dominios de los Habsburgo.",
+    "text": "The lands of the counts of Cilli are added to the Habsburg dominions."
+   },
+   {
+    "anio": 1564,
+    "texto": "Carlos II de Estiria recibe estas tierras en un nuevo reparto familiar.",
+    "text": "Charles II, Archduke of Inner Austria, receives these lands in a new family division."
+   },
+   {
+    "anio": 1578,
+    "texto": "Los nobles y las ciudades obtienen en Bruck amplias libertades para los protestantes.",
+    "text": "At Bruck the nobles and towns obtain wide freedoms for Protestants."
+   },
+   {
+    "anio": 1619,
+    "texto": "Fernando II del Sacro Imperio reúne la Austria Interior con el resto de la herencia familiar.",
+    "text": "Ferdinand II of the Holy Roman Empire reunites Inner Austria with the rest of the family inheritance."
+   }
+  ]
+ },
+ "Borbón": {
+  "sinEnlace": [
+   "Carlos IV",
+   "Charles IV"
+  ],
+  "conEnlace": [
+   "LUIS9",
+   "FRAN1FRA",
+   "ENRIQ4FRA"
+  ],
+  "resumen": "Señorío y después ducado del centro de Francia, entre el Loira y el Cher. Dio nombre a la dinastía que reinó más tarde en Francia, España y Nápoles. Un hijo de san Luis lo recibió por matrimonio en el siglo XIII, y en 1327 se convirtió en ducado. La Corona lo confiscó tras la rebelión del último duque.",
+  "summary": "A lordship and later a duchy in central France, between the Loire and the Cher. It gave its name to the dynasty that later reigned in France, Spain and Naples. A son of Saint Louis received it by marriage in the 13th century, and in 1327 it became a duchy. The Crown confiscated it after the rebellion of the last duke.",
+  "historia": {
+   "origen": "El territorio creció alrededor del castillo de Bourbon, hoy Bourbon-l’Archambault. Sus señores eran vasallos de los condes de Bourges y se hicieron independientes de ellos a fines del siglo X. Poco a poco ocuparon los valles del Loira, el Allier y el Cher, que eran los caminos de París hacia el sur. En el siglo XI el señorío estaba casi completo.",
+   "gobierno": "La primera familia terminó en el siglo XII, y una heredera llevó el señorío a los Dampierre. Beatriz de Borgoña se casó después con Roberto de Clermont, hijo de Luis IX de Francia. Su hijo, Luis I de Borbón, obtuvo el título de duque en 1327. Los duques fueron grandes personajes de la corte, y su poder y su riqueza se comparaban con los del rey. Moulins fue la capital.",
+   "desenlace": "La línea principal acabó en 1503 con Pedro II de Borbón. Su hija, Susana de Borbón, se casó con un pariente, Carlos III de Borbón, que fue condestable de Francia. Carlos se rebeló contra Francisco I de Francia, y el rey confiscó el ducado, que pasó a la Corona después de su muerte. Una rama menor de la familia, la de Vendôme, llegó al trono en 1589 con Enrique IV de Francia."
+  },
+  "history": {
+   "origen": "The territory grew around the castle of Bourbon, now Bourbon-l’Archambault. Its lords were vassals of the counts of Bourges and became independent of them at the end of the 10th century. Little by little they occupied the valleys of the Loire, the Allier and the Cher, which were the roads from Paris to the south. In the 11th century the lordship was almost complete.",
+   "gobierno": "The first family ended in the 12th century, and an heiress brought the lordship to the Dampierres. Beatrice of Burgundy later married Robert of Clermont, a son of Louis IX of France. Their son, Louis I of Bourbon, obtained the title of duke in 1327. The dukes were great figures at court, and their power and wealth were compared with those of the king. Moulins was the capital.",
+   "desenlace": "The main line ended in 1503 with Peter II of Bourbon. His daughter, Suzanne of Bourbon, married a relative, Charles III of Bourbon, who was constable of France. Charles rebelled against Francis I of France, and the king confiscated the duchy, which went to the Crown after his death. A younger branch of the family, that of Vendôme, reached the throne in 1589 with Henry IV of France."
+  },
+  "evolucion": [
+   {
+    "anio": 1249,
+    "texto": "Se extingue la línea masculina de los Dampierre y el señorío pasa a varias herederas.",
+    "text": "The male line of the Dampierres dies out and the lordship passes to several heiresses."
+   },
+   {
+    "anio": 1276,
+    "texto": "Beatriz de Borgoña y Roberto de Clermont, hijo de san Luis, dan origen a la casa real de Borbón.",
+    "text": "Beatrice of Burgundy and Robert of Clermont, a son of Saint Louis, give rise to the royal house of Bourbon."
+   },
+   {
+    "anio": 1327,
+    "texto": "El rey Carlos IV convierte el señorío en ducado para Luis I de Borbón.",
+    "text": "King Charles IV makes the lordship a duchy for Louis I of Bourbon."
+   },
+   {
+    "anio": 1503,
+    "texto": "Muere Pedro II de Borbón, último duque de la línea principal.",
+    "text": "Peter II of Bourbon, the last duke of the main line, dies."
+   },
+   {
+    "anio": 1527,
+    "texto": "Muere el condestable Carlos III de Borbón y el ducado confiscado queda en la Corona.",
+    "text": "The constable Charles III of Bourbon dies and the confiscated duchy stays with the Crown."
+   },
+   {
+    "anio": 1589,
+    "texto": "Enrique IV de Francia, de la rama de Vendôme, lleva la casa de Borbón al trono.",
+    "text": "Henry IV of France, of the Vendôme branch, brings the house of Bourbon to the throne."
+   }
+  ]
+ },
+ "Nevers": {
+  "resumen": "Condado, y ducado desde 1538, en el centro de Francia, a orillas del Loira. También se llamó Nivernais. Pasó por matrimonio a las casas de Flandes, Borgoña, Cléveris y Gonzaga. Mazarino lo compró en 1659 y lo dejó a un sobrino, cuya familia lo conservó hasta la Revolución.",
+  "summary": "A county, and a duchy from 1538, in central France, on the banks of the Loire. It was also called Nivernais. It passed by marriage to the houses of Flanders, Burgundy, Cleves and Gonzaga. Mazarin bought it in 1659 and left it to a nephew, whose family kept it until the Revolution.",
+  "historia": {
+   "origen": "Nevers era una ciudad gala, y tuvo obispo desde principios del siglo VI. Los primeros condes aparecen en los siglos IX y X. Landry, señor de Metz-le-Comte, fundó en 992 la primera casa de condes. Su familia reunió durante un tiempo los condados de Nevers, Auxerre y Tonnerre, que se separaron en el siglo XIII.",
+   "gobierno": "Pedro de Courtenay recibió el condado en 1181 por su esposa Inés, y participó en las cruzadas. Su yerno amplió el territorio hasta formar el Nivernais. En 1272 una heredera, Yolanda, lo llevó a los condes de Flandes. Margarita III de Flandes se casó con Felipe II de Borgoña, y Nevers quedó desde 1384 en manos de su familia. Una rama menor de la casa de Borgoña lo gobernó hasta 1491.",
+   "desenlace": "La casa de Cléveris recibió Nevers en 1491, y el condado se convirtió en ducado en 1538. Desde 1564 perteneció a los Gonzaga, que heredaron también Mantua. El cardenal Mazarino lo compró en 1659 y lo dejó dos años después a su sobrino Felipe Mancini. El último duque, Luis Mancini-Mazarini, negoció el tratado de París de 1763 y murió en 1798, después de pasar por la cárcel durante el Terror."
+  },
+  "history": {
+   "origen": "Nevers was a Gaulish city, and it had a bishop from the early 6th century. The first counts appear in the 9th and 10th centuries. Landry, lord of Metz-le-Comte, founded the first house of counts in 992. His family for a time held together the counties of Nevers, Auxerre and Tonnerre, which separated in the 13th century.",
+   "gobierno": "Peter of Courtenay received the county in 1181 through his wife Agnes, and took part in the crusades. His son-in-law enlarged the territory until it formed the Nivernais. In 1272 an heiress, Yolande, brought it to the counts of Flanders. Margaret III of Flanders married Philip II of Burgundy, and from 1384 Nevers was in the hands of their family. A younger branch of the house of Burgundy ruled it until 1491.",
+   "desenlace": "The house of Cleves received Nevers in 1491, and the county became a duchy in 1538. From 1564 it belonged to the Gonzagas, who also inherited Mantua. Cardinal Mazarin bought it in 1659 and two years later left it to his nephew Philippe Mancini. The last duke, Louis Mancini-Mazarini, negotiated the Treaty of Paris of 1763 and died in 1798, after being imprisoned during the Terror."
+  },
+  "evolucion": [
+   {
+    "anio": 992,
+    "texto": "Landry, señor de Metz-le-Comte, inicia la primera casa de los condes de Nevers.",
+    "text": "Landry, lord of Metz-le-Comte, begins the first house of the counts of Nevers."
+   },
+   {
+    "anio": 1231,
+    "texto": "La ciudad recibe una carta de privilegios que se confirmará varias veces.",
+    "text": "The city receives a charter of privileges that will be confirmed several times."
+   },
+   {
+    "anio": 1272,
+    "texto": "Se extingue la primera casa y el condado pasa a la familia de Flandes.",
+    "text": "The first house dies out and the county passes to the family of Flanders."
+   },
+   {
+    "anio": 1384,
+    "texto": "Felipe II de Borgoña y Margarita III de Flandes reciben el condado.",
+    "text": "Philip II of Burgundy and Margaret III of Flanders receive the county."
+   },
+   {
+    "anio": 1491,
+    "texto": "La casa de Cléveris sucede a la rama borgoñona de los condes.",
+    "text": "The house of Cleves succeeds the Burgundian branch of the counts."
+   },
+   {
+    "anio": 1538,
+    "texto": "El rey de Francia convierte el condado de Nevers en ducado.",
+    "text": "The king of France makes the county of Nevers a duchy."
+   },
+   {
+    "anio": 1564,
+    "texto": "El ducado de Nevers pasa a una rama de los Gonzaga de Mantua.",
+    "text": "The duchy of Nevers passes to a branch of the Gonzagas of Mantua."
+   },
+   {
+    "anio": 1659,
+    "texto": "El cardenal Mazarino compra el ducado, que dejará a su sobrino Felipe Mancini.",
+    "text": "Cardinal Mazarin buys the duchy, which he will leave to his nephew Philippe Mancini."
+   }
+  ]
+ },
+ "Orleans": {
+  "resumen": "Ducado del valle del Loira que los reyes de Francia daban a sus hijos y hermanos menores. Se creó en 1344 y volvió varias veces a la Corona por falta de herederos. Uno de sus duques fue el rey Luis XII. La última familia de Orleans, fundada en 1661, llegó al trono con Luis Felipe en 1830.",
+  "summary": "A duchy in the Loire valley that the kings of France gave to their younger sons and brothers. It was created in 1344 and returned several times to the Crown for lack of heirs. One of its dukes was King Louis XII. The last family of Orléans, founded in 1661, reached the throne with Louis Philippe in 1830.",
+  "historia": {
+   "origen": "Orleans era un centro comercial de los galos junto al Loira. Los romanos la reconstruyeron, y resistió a Atila en 451. Fue capital de uno de los reinos de los francos en el siglo VI. Carlos el Calvo y Roberto II fueron consagrados reyes en ella. Durante los siglos XII y XIII era la ciudad más importante del reino después de París.",
+   "gobierno": "Felipe VI de Francia creó el ducado en 1344 para su hijo Felipe de Valois, que murió sin herederos en 1375. Luis I de Orleans lo recibió en 1392 de su hermano, Carlos VI de Francia. Juana de Arco liberó la ciudad del asedio inglés en mayo de 1429. El nieto de Luis fue rey en 1498 con el nombre de Luis XII de Francia, y el ducado volvió a la Corona.",
+   "desenlace": "Otros hijos de reyes llevaron después el título. Gastón de Orleans, hermano de Luis XIII de Francia, murió en 1660 sin hijos varones. Luis XIV de Francia dio el ducado en 1661 a su hermano, Felipe I de Orleans. Su hijo, Felipe II de Orleans, fue regente de Francia durante la infancia de Luis XV. Un descendiente suyo apoyó la Revolución, y otro fue rey de los franceses entre 1830 y 1848."
+  },
+  "history": {
+   "origen": "Orléans was a trading centre of the Gauls on the Loire. The Romans rebuilt it, and it resisted Attila in 451. It was the capital of one of the Frankish kingdoms in the 6th century. Charles the Bald and Robert II were consecrated kings there. During the 12th and 13th centuries it was the most important city of the kingdom after Paris.",
+   "gobierno": "Philip VI of France created the duchy in 1344 for his son Philip of Valois, who died without heirs in 1375. Louis I of Orléans received it in 1392 from his brother, Charles VI of France. Joan of Arc freed the city from the English siege in May 1429. The grandson of Louis became king in 1498 as Louis XII of France, and the duchy returned to the Crown.",
+   "desenlace": "Other sons of kings later held the title. Gaston of Orléans, a brother of Louis XIII of France, died in 1660 without sons. In 1661 Louis XIV of France gave the duchy to his brother, Philippe I, Duke of Orléans. His son, Philippe II of Orléans, was regent of France during the childhood of Louis XV. One of his descendants supported the Revolution, and another was king of the French between 1830 and 1848."
+  },
+  "evolucion": [
+   {
+    "anio": 1344,
+    "texto": "Felipe VI de Francia crea el ducado de Orleans para su hijo Felipe de Valois.",
+    "text": "Philip VI of France creates the duchy of Orléans for his son Philip of Valois."
+   },
+   {
+    "anio": 1392,
+    "texto": "Luis I de Orleans recibe el ducado de su hermano, el rey Carlos VI de Francia.",
+    "text": "Louis I of Orléans receives the duchy from his brother, King Charles VI of France."
+   },
+   {
+    "anio": 1429,
+    "texto": "Juana de Arco y las tropas francesas liberan la ciudad del asedio inglés.",
+    "text": "Joan of Arc and the French troops free the city from the English siege."
+   },
+   {
+    "anio": 1498,
+    "texto": "El duque de Orleans se convierte en el rey Luis XII de Francia y une el ducado a la Corona.",
+    "text": "The duke of Orléans becomes King Louis XII of France and unites the duchy with the Crown."
+   },
+   {
+    "anio": 1660,
+    "texto": "Muere Gastón de Orleans sin hijos varones y el ducado vuelve al rey.",
+    "text": "Gaston of Orléans dies without sons and the duchy returns to the king."
+   },
+   {
+    "anio": 1661,
+    "texto": "Luis XIV de Francia da el ducado a su hermano, Felipe I de Orleans.",
+    "text": "Louis XIV of France gives the duchy to his brother, Philippe I, Duke of Orléans."
+   },
+   {
+    "anio": 1830,
+    "texto": "Luis Felipe, duque de Orleans, es proclamado rey de los franceses.",
+    "text": "Louis Philippe, duke of Orléans, is proclaimed king of the French."
+   }
+  ]
+ },
+ "Granada": {
+  "resumen": "Último reino musulmán de la península ibérica, gobernado por los nazaríes entre 1232 y 1492. Comprendía Granada, Málaga y Almería. Sus reyes se declararon vasallos de Castilla y buscaron apoyo en Marruecos. En la Alhambra tuvieron su palacio. Los Reyes Católicos tomaron la capital en enero de 1492.",
+  "summary": "The last Muslim kingdom in the Iberian peninsula, ruled by the Nasrids between 1232 and 1492. It comprised Granada, Málaga and Almería. Its kings declared themselves vassals of Castile and sought support in Morocco. They had their palace in the Alhambra. The Catholic Monarchs took the capital in January 1492.",
+  "historia": {
+   "origen": "Granada nació como campamento árabe cerca de la antigua Ilíberis. Tuvo su primer estado propio en el siglo XI, cuando cayó el califato de Córdoba. La familia bereber de los ziríes la gobernó hasta 1090. Los almorávides y los almohades acabaron después con los reinos pequeños. Al debilitarse los almohades, Muhammad I de Granada tomó varias ciudades del sur y puso su capital aquí en 1238.",
+   "gobierno": "Los nazaríes gobernaron durante más de dos siglos y medio. El reino servía de separación entre los cristianos y el Magreb, y esa posición favoreció su comercio y su cultura. Los reyes levantaron la Alhambra. El escritor Ibn al-Jatib fue el último gran autor de la Granada musulmana. Las familias rivales luchaban por el trono, y Castilla apoyaba a unas o a otras. Los castellanos tomaron Gibraltar en 1462.",
+   "desenlace": "La última guerra empezó en 1481. Abu l-Hasan Ali de Granada, su hermano y su hijo se disputaban el poder mientras avanzaban los castellanos. Málaga cayó en 1487. Muhammad XII de Granada, a quien los cristianos llamaban Boabdil, entregó la ciudad el 2 de enero de 1492. El acuerdo permitía a los musulmanes conservar su religión, pero un decreto de 1502 les obligó a elegir entre el bautismo y el exilio."
+  },
+  "history": {
+   "origen": "Granada began as an Arab camp near ancient Iliberis. It had its first state of its own in the 11th century, when the caliphate of Córdoba fell. The Berber family of the Zirids ruled it until 1090. The Almoravids and the Almohads later put an end to the small kingdoms. As the Almohads weakened, Muhammad I of Granada took several cities in the south and placed his capital here in 1238.",
+   "gobierno": "The Nasrids ruled for more than two and a half centuries. The kingdom served as a buffer between the Christians and the Maghreb, and that position favoured its trade and culture. The kings built the Alhambra. The writer Ibn al-Khatib was the last great author of Muslim Granada. Rival families fought for the throne, and Castile supported one or another. The Castilians took Gibraltar in 1462.",
+   "desenlace": "The last war began in 1481. Abu al-Hasan Ali of Granada, his brother and his son disputed power while the Castilians advanced. Málaga fell in 1487. Muhammad XII of Granada, whom the Christians called Boabdil, surrendered the city on 2 January 1492. The agreement allowed the Muslims to keep their religion, but a decree of 1502 forced them to choose between baptism and exile."
+  },
+  "evolucion": [
+   {
+    "anio": 1015,
+    "texto": "Los ziríes fundan en Granada un primer reino propio, que durará hasta 1090.",
+    "text": "The Zirids found a first kingdom of their own in Granada, which will last until 1090."
+   },
+   {
+    "anio": 1232,
+    "texto": "Muhammad I de Granada empieza el gobierno de la dinastía nazarí.",
+    "text": "Muhammad I of Granada begins the rule of the Nasrid dynasty."
+   },
+   {
+    "anio": 1238,
+    "texto": "Muhammad I de Granada ocupa la ciudad y la convierte en su capital.",
+    "text": "Muhammad I of Granada occupies the city and makes it his capital."
+   },
+   {
+    "anio": 1462,
+    "texto": "Castilla toma Gibraltar mientras las familias nazaríes luchan entre sí.",
+    "text": "Castile takes Gibraltar while the Nasrid families fight one another."
+   },
+   {
+    "anio": 1487,
+    "texto": "Málaga, segunda ciudad del reino, cae en manos de los castellanos.",
+    "text": "Málaga, the second city of the kingdom, falls to the Castilians."
+   },
+   {
+    "anio": 1492,
+    "texto": "Muhammad XII de Granada entrega la ciudad a los Reyes Católicos el 2 de enero.",
+    "text": "Muhammad XII of Granada surrenders the city to the Catholic Monarchs on 2 January."
+   },
+   {
+    "anio": 1502,
+    "texto": "Un decreto obliga a los musulmanes de Granada a convertirse o marcharse.",
+    "text": "A decree forces the Muslims of Granada to convert or leave."
+   }
+  ]
+ },
+ "Gran Bretaña": {
+  "resumen": "Reino que nació en 1707 con la unión de Inglaterra y Escocia. Ana Estuardo fue su primera reina, y desde 1714 reinó la casa de Hannover. El Parlamento y el primer ministro ganaron poder durante el siglo XVIII. El país formó un gran imperio colonial. En 1801 se unió con Irlanda y cambió de nombre.",
+  "summary": "A kingdom born in 1707 from the union of England and Scotland. Queen Anne was its first sovereign, and the house of Hanover reigned from 1714. Parliament and the prime minister gained power during the 18th century. The country built a large colonial empire. In 1801 it united with Ireland and changed its name.",
+  "historia": {
+   "origen": "Inglaterra y Escocia tenían el mismo rey desde 1603, pero eran países distintos. El Acta de Unión, en vigor desde el 1 de mayo de 1707, creó un solo reino con un solo Parlamento. Escocia conservó su iglesia, su administración y sus tribunales. Envió 16 representantes a la Cámara de los Lores y 45 a la de los Comunes.",
+   "gobierno": "Jorge I de Gran Bretaña llegó desde Hannover en 1714. Los whigs dominaron la política durante décadas, y Robert Walpole dirigió el gobierno entre 1721 y 1741. Así apareció la figura del primer ministro. La Cámara de los Comunes pesó cada vez más que la de los Lores. El país luchó casi sin descanso contra Francia. En 1763 obtuvo Canadá y Florida, y se hizo fuerte en Bengala.",
+   "desenlace": "Jorge III de Gran Bretaña quiso intervenir más en el gobierno. Trece colonias de América se rebelaron en 1775 y ganaron su independencia en 1783. En esos mismos años empezó en el país la Revolución industrial. La guerra contra la Francia revolucionaria comenzó en 1793. El Acta de Unión con Irlanda, aprobada en 1800, formó al año siguiente el Reino Unido de Gran Bretaña e Irlanda."
+  },
+  "history": {
+   "origen": "England and Scotland had shared a king since 1603, but they were separate countries. The Act of Union, in force from 1 May 1707, created a single kingdom with a single Parliament. Scotland kept its church, its administration and its courts. It sent 16 representatives to the House of Lords and 45 to the House of Commons.",
+   "gobierno": "George I of Great Britain arrived from Hanover in 1714. The Whigs dominated politics for decades, and Robert Walpole led the government between 1721 and 1741. This is how the figure of the prime minister appeared. The House of Commons came to weigh more than the House of Lords. The country fought France almost without pause. In 1763 it obtained Canada and Florida, and it grew strong in Bengal.",
+   "desenlace": "George III of Great Britain wanted to take a greater part in government. Thirteen colonies in America rebelled in 1775 and won their independence in 1783. In those same years the Industrial Revolution began in the country. The war against revolutionary France started in 1793. The Act of Union with Ireland, passed in 1800, formed the United Kingdom of Great Britain and Ireland the following year."
+  },
+  "evolucion": [
+   {
+    "anio": 1707,
+    "texto": "El Acta de Unión junta Inglaterra y Escocia en un solo reino con un solo Parlamento.",
+    "text": "The Act of Union joins England and Scotland in a single kingdom with a single Parliament."
+   },
+   {
+    "anio": 1714,
+    "texto": "Jorge I de Gran Bretaña sube al trono y empieza la dinastía de Hannover.",
+    "text": "George I of Great Britain comes to the throne and the Hanoverian dynasty begins."
+   },
+   {
+    "anio": 1721,
+    "texto": "Robert Walpole empieza a dirigir el gobierno y lo hará durante veinte años.",
+    "text": "Robert Walpole begins to lead the government and will do so for twenty years."
+   },
+   {
+    "anio": 1763,
+    "texto": "La paz de París entrega a los británicos Canadá y Florida.",
+    "text": "The Peace of Paris gives Canada and Florida to the British."
+   },
+   {
+    "anio": 1783,
+    "texto": "Termina la guerra de América y las trece colonias son independientes.",
+    "text": "The American war ends and the thirteen colonies are independent."
+   },
+   {
+    "anio": 1793,
+    "texto": "Empieza la larga guerra contra la Francia revolucionaria.",
+    "text": "The long war against revolutionary France begins."
+   },
+   {
+    "anio": 1800,
+    "texto": "Se aprueba la unión con Irlanda, que dará lugar al Reino Unido.",
+    "text": "The union with Ireland, which will give rise to the United Kingdom, is approved."
+   }
+  ]
+ },
+ "Suabia": {
+  "sinEnlace": [
+   "Enrique IV",
+   "Henry IV"
+  ],
+  "conEnlace": [
+   "FED1BARBARROJA"
+  ],
+  "resumen": "Ducado del suroeste de Alemania, heredero del país de los alamanes. Abarcó también Alsacia y la Suiza de lengua alemana. Los Hohenstaufen lo gobernaron desde 1079 y llegaron desde él a la corona imperial. Se deshizo en 1268, a la muerte de Conradino de Hohenstaufen.",
+  "summary": "A duchy in south-western Germany, heir to the country of the Alemanni. It also covered Alsace and German-speaking Switzerland. The Hohenstaufen ruled it from 1079 and from it reached the imperial crown. It broke up in 1268, on the death of Conradin of Hohenstaufen.",
+  "historia": {
+   "origen": "Los alamanes ocuparon el país en el siglo III, y su nombre se mezcló con el de los suevos. El territorio formó parte del imperio de Carlomagno. Cuando ese imperio se deshizo, Burcardo creó a principios del siglo X un ducado de Suabia. A mediados de ese siglo lo recibió Liudolfo, hijo de Otón I del Sacro Imperio, y desde entonces dependió de la familia que reinaba en Alemania.",
+   "gobierno": "El emperador Enrique IV dio el ducado en 1079 a su yerno Federico de Hohenstaufen. Su nieto fue Federico I Barbarroja, y con él la familia llegó a la corona imperial. Por eso se llama también casa de Suabia a esta dinastía. Felipe de Suabia, Federico II Hohenstaufen y sus hijos llevaron el título de duque en el siglo XIII.",
+   "desenlace": "Conradino de Hohenstaufen fue el último duque y murió en 1268. El ducado se rompió en muchas partes. Los condes de Wurtemberg y los margraves de Baden crecieron, y numerosas ciudades dependieron solo del emperador. Las ciudades formaron una liga, que fue vencida en 1388. Otra Liga de Suabia, más conocida, reunió desde 1488 a príncipes, nobles y ciudades y duró hasta 1533."
+  },
+  "history": {
+   "origen": "The Alemanni occupied the country in the 3rd century, and their name mixed with that of the Suebi. The territory was part of the empire of Charlemagne. When that empire broke up, Burchard created a duchy of Swabia in the early 10th century. In the middle of that century it went to Liudolf, a son of Otto I of the Holy Roman Empire, and from then on it depended on the family reigning in Germany.",
+   "gobierno": "The emperor Henry IV gave the duchy in 1079 to his son-in-law Frederick of Hohenstaufen. His grandson was Frederick I Barbarossa, and with him the family reached the imperial crown. That is why this dynasty is also called the house of Swabia. Philip of Swabia, Frederick II of the Holy Roman Empire and his sons held the title of duke in the 13th century.",
+   "desenlace": "Conradin of Hohenstaufen was the last duke and died in 1268. The duchy broke into many parts. The counts of Württemberg and the margraves of Baden grew, and many cities depended only on the emperor. The cities formed a league, which was defeated in 1388. Another Swabian League, better known, brought together princes, nobles and cities from 1488 and lasted until 1533."
+  },
+  "evolucion": [
+   {
+    "anio": 1079,
+    "texto": "El emperador Enrique IV da el ducado a su yerno Federico de Hohenstaufen.",
+    "text": "The emperor Henry IV gives the duchy to his son-in-law Frederick of Hohenstaufen."
+   },
+   {
+    "anio": 1268,
+    "texto": "Muere Conradino de Hohenstaufen y el ducado se divide entre señores y ciudades.",
+    "text": "Conradin of Hohenstaufen dies and the duchy is divided among lords and cities."
+   },
+   {
+    "anio": 1388,
+    "texto": "El conde de Wurtemberg vence a la liga de las ciudades suabas.",
+    "text": "The count of Württemberg defeats the league of the Swabian cities."
+   },
+   {
+    "anio": 1488,
+    "texto": "Se forma la Liga de Suabia, que durará hasta 1533.",
+    "text": "The Swabian League is formed, and it will last until 1533."
+   },
+   {
+    "anio": 1495,
+    "texto": "Los condes de Wurtemberg, los señores más fuertes de la región, reciben el título de duque.",
+    "text": "The counts of Württemberg, the strongest lords of the region, receive the title of duke."
+   }
+  ]
+ },
+ "Pomerania": {
+  "conEnlace": [
+   "FED1BARBARROJA"
+  ],
+  "resumen": "Ducado de la costa del Báltico, a los dos lados del Óder, con capital en Stettin. Su dinastía era eslava y gobernó desde el siglo XII hasta 1637. La paz de Westfalia repartió el país entre Suecia y Brandeburgo. Prusia lo reunió por completo en 1815. Hoy pertenece casi todo a Polonia.",
+  "summary": "A duchy on the Baltic coast, on both sides of the Oder, with its capital at Stettin. Its dynasty was Slavic and ruled from the 12th century to 1637. The Peace of Westphalia divided the country between Sweden and Brandenburg. Prussia reunited it completely in 1815. Today almost all of it belongs to Poland.",
+  "historia": {
+   "origen": "Los pomeranos eran un pueblo eslavo. A principios del siglo XII formaban dos estados. Uno tenía su centro en Stettin y el otro, llamado Pomerelia, en Danzig. El duque Wartislaw I aceptó en 1124 la llegada de misioneros cristianos. Después llegaron muchos colonos alemanes. Federico I Barbarroja unió Pomerania al Imperio en 1181.",
+   "gobierno": "La familia dividió el país en 1295 en dos ducados, Wolgast y Stettin, y más tarde en otros menores. Los margraves de Brandeburgo reclamaban derechos sobre el territorio. Bogislao X de Pomerania volvió a reunirlo en 1478 y reforzó el gobierno. Sus hijos consiguieron en 1529 dejar de ser vasallos de Brandeburgo. A cambio aceptaron que Brandeburgo heredara el ducado si se acababa la familia.",
+   "desenlace": "El último duque, Bogislao XIV de Pomerania, murió en 1637, durante la guerra de los Treinta Años. Los suecos ya ocupaban el país. La paz de Westfalia les dejó en 1648 la parte occidental, con Stettin y la isla de Rügen, y dio la oriental a Brandeburgo. Prusia recibió Stettin en la paz de Estocolmo y el resto de la parte sueca en 1815. La mayor parte del territorio pasó a Polonia después de la Segunda Guerra Mundial."
+  },
+  "history": {
+   "origen": "The Pomeranians were a Slavic people. In the early 12th century they formed two states. One had its centre at Stettin and the other, called Pomerelia, at Danzig. Duke Wartislaw I accepted the arrival of Christian missionaries in 1124. Many German settlers came later. Frederick I Barbarossa joined Pomerania to the Empire in 1181.",
+   "gobierno": "In 1295 the family divided the country into two duchies, Wolgast and Stettin, and later into smaller ones. The margraves of Brandenburg claimed rights over the territory. Bogislaw X of Pomerania reunited it in 1478 and strengthened the government. In 1529 his sons managed to stop being vassals of Brandenburg. In return they accepted that Brandenburg would inherit the duchy if the family died out.",
+   "desenlace": "The last duke, Bogislaw XIV of Pomerania, died in 1637, during the Thirty Years’ War. The Swedes already occupied the country. In 1648 the Peace of Westphalia left them the western part, with Stettin and the island of Rügen, and gave the eastern part to Brandenburg. Prussia received Stettin in the Peace of Stockholm and the rest of the Swedish part in 1815. Most of the territory went to Poland after the Second World War."
+  },
+  "evolucion": [
+   {
+    "anio": 1124,
+    "texto": "Empieza la conversión de los pomeranos al cristianismo con el duque Wartislaw I.",
+    "text": "The conversion of the Pomeranians to Christianity begins under Duke Wartislaw I."
+   },
+   {
+    "anio": 1181,
+    "texto": "Federico I Barbarroja convierte Pomerania en un ducado del Imperio.",
+    "text": "Frederick I Barbarossa makes Pomerania a duchy of the Empire."
+   },
+   {
+    "anio": 1295,
+    "texto": "La familia divide el país en los ducados de Wolgast y Stettin.",
+    "text": "The family divides the country into the duchies of Wolgast and Stettin."
+   },
+   {
+    "anio": 1478,
+    "texto": "Bogislao X de Pomerania reúne de nuevo todas las partes del ducado.",
+    "text": "Bogislaw X of Pomerania reunites all the parts of the duchy."
+   },
+   {
+    "anio": 1529,
+    "texto": "Pomerania deja de ser vasalla de Brandeburgo y le promete la herencia.",
+    "text": "Pomerania stops being a vassal of Brandenburg and promises it the inheritance."
+   },
+   {
+    "anio": 1637,
+    "texto": "Muere Bogislao XIV de Pomerania, último duque de la dinastía.",
+    "text": "Bogislaw XIV of Pomerania, the last duke of the dynasty, dies."
+   },
+   {
+    "anio": 1648,
+    "texto": "Suecia y Brandeburgo se reparten el ducado en la paz de Westfalia.",
+    "text": "Sweden and Brandenburg divide the duchy in the Peace of Westphalia."
+   },
+   {
+    "anio": 1815,
+    "texto": "Prusia obtiene la última parte de Pomerania que había sido sueca.",
+    "text": "Prussia obtains the last part of Pomerania that had been Swedish."
+   }
+  ]
+ },
+ "Saluzzo": {
+  "sinEnlace": [
+   "Manfredo II",
+   "Manfred II",
+   "Tomás II",
+   "Thomas II",
+   "Tomás III",
+   "Thomas III"
+  ],
+  "conEnlace": [
+   "CARLOSEMANUEL1SAB"
+  ],
+  "resumen": "Marquesado del Piamonte, al pie de los Alpes, entre el Po y el Stura. Lo gobernó durante cuatro siglos una rama de la familia del Vasto. Sus marqueses prestaban homenaje a Saboya o al Delfinado según les convenía. Francia lo ocupó en 1548 y lo cedió a Saboya en 1601.",
+  "summary": "A marquisate in Piedmont, at the foot of the Alps, between the Po and the Stura. A branch of the del Vasto family ruled it for four centuries. Its marquises did homage to Savoy or to the Dauphiné as it suited them. France occupied it in 1548 and ceded it to Savoy in 1601.",
+  "historia": {
+   "origen": "Saluzzo formaba parte de las tierras de la condesa Adelaida de Turín, que murió en 1091. Bonifacio del Vasto, sobrino suyo, se apoderó de una gran zona entre los Alpes y el mar. A su muerte la heredaron siete hijos. Uno de ellos, Manfredo, puso su residencia en Saluzzo. Su hijo fue el primero que usó el título de marqués de Saluzzo.",
+   "gobierno": "Tomás I de Saluzzo formó un estado compacto y empezó en 1270 el castillo nuevo. En el siglo XIV hubo guerras civiles por la herencia, y un ejército enemigo destruyó la ciudad en 1341. Los marqueses buscaron la protección de los reyes de Francia, señores del Delfinado, para no caer bajo Saboya. Tomás III, prisionero en su juventud, escribió la novela El caballero errante.",
+   "desenlace": "Ludovico I de Saluzzo fue mediador entre los estados italianos. Ludovico II de Saluzzo abrió un túnel bajo el Monviso y luchó junto a los reyes de Francia. Su viuda, Margarita de Foix-Candale, gobernó por sus hijos, que acabaron enfrentados entre franceses e imperiales. El último, Gabriel de Saluzzo, murió envenenado en 1548, y Francia ocupó el país. El tratado de Lyon lo entregó en 1601 a Carlos Manuel I de Saboya."
+  },
+  "history": {
+   "origen": "Saluzzo was part of the lands of Countess Adelaide of Turin, who died in 1091. Boniface del Vasto, her nephew, seized a large area between the Alps and the sea. Seven sons inherited it on his death. One of them, Manfred, took up residence at Saluzzo. His son was the first to use the title of marquis of Saluzzo.",
+   "gobierno": "Thomas I of Saluzzo formed a compact state and began the new castle in 1270. In the 14th century there were civil wars over the inheritance, and an enemy army destroyed the city in 1341. The marquises sought the protection of the kings of France, lords of the Dauphiné, so as not to fall under Savoy. Thomas III, a prisoner in his youth, wrote the romance The Knight Errant.",
+   "desenlace": "Ludovico I of Saluzzo was a mediator among the Italian states. Ludovico II of Saluzzo opened a tunnel under Monviso and fought beside the kings of France. His widow, Margaret of Foix-Candale, ruled for her sons, who ended up divided between the French and the imperial side. The last, Gabriel of Saluzzo, died of poison in 1548, and France occupied the country. The Treaty of Lyon gave it in 1601 to Charles Emmanuel I of Savoy."
+  },
+  "evolucion": [
+   {
+    "anio": 1175,
+    "texto": "Manfredo II sucede a su padre y toma el título de marqués de Saluzzo.",
+    "text": "Manfred II succeeds his father and takes the title of marquis of Saluzzo."
+   },
+   {
+    "anio": 1244,
+    "texto": "Tomás I de Saluzzo empieza un gobierno que ampliará mucho el marquesado.",
+    "text": "Thomas I of Saluzzo begins a rule that will greatly enlarge the marquisate."
+   },
+   {
+    "anio": 1341,
+    "texto": "Los enemigos de Tomás II asedian la ciudad y la destruyen.",
+    "text": "The enemies of Thomas II besiege the city and destroy it."
+   },
+   {
+    "anio": 1416,
+    "texto": "Ludovico I de Saluzzo sucede a su padre y gobierna casi sesenta años.",
+    "text": "Ludovico I of Saluzzo succeeds his father and rules for almost sixty years."
+   },
+   {
+    "anio": 1487,
+    "texto": "El duque de Saboya ocupa Saluzzo y gran parte del marquesado durante un tiempo.",
+    "text": "The duke of Savoy occupies Saluzzo and much of the marquisate for a time."
+   },
+   {
+    "anio": 1504,
+    "texto": "Margarita de Foix-Candale gobierna en nombre de su hijo Miguel Antonio de Saluzzo.",
+    "text": "Margaret of Foix-Candale rules in the name of her son Michele Antonio of Saluzzo."
+   },
+   {
+    "anio": 1548,
+    "texto": "Muere Gabriel de Saluzzo y Francia toma el marquesado.",
+    "text": "Gabriel of Saluzzo dies and France takes the marquisate."
+   },
+   {
+    "anio": 1601,
+    "texto": "El tratado de Lyon entrega Saluzzo al duque de Saboya.",
+    "text": "The Treaty of Lyon gives Saluzzo to the duke of Savoy."
+   }
+  ]
+ },
+ "Atenas": {
+  "resumen": "Estado cruzado de Grecia que nació después de la conquista de Constantinopla en 1204. Lo fundó el caballero borgoñón Otón de la Roche. La Compañía Catalana lo conquistó en 1311 y lo unió a la familia real de Sicilia y Aragón. Los Acciaiuoli de Florencia lo tuvieron hasta la llegada de los turcos en 1456.",
+  "summary": "A crusader state in Greece that arose after the conquest of Constantinople in 1204. The Burgundian knight Otto de la Roche founded it. The Catalan Company conquered it in 1311 and linked it to the royal family of Sicily and Aragon. The Acciaiuoli of Florence held it until the arrival of the Turks in 1456.",
+  "historia": {
+   "origen": "Los cruzados se repartieron el Imperio bizantino en 1204. Bonifacio de Monferrato recibió el Ática y Beocia, y las dio como feudo a Otón de la Roche, que se llamó señor de Atenas. Otón volvió a su tierra en 1225 y dejó el estado a su sobrino Guido. Este tomó el título de duque en 1259. Los mercaderes italianos dieron vida a la ciudad.",
+   "gobierno": "Gualterio de Brienne heredó el ducado en 1308 y contrató a los soldados de la Compañía Catalana. Pronto se enemistó con ellos, y los catalanes lo vencieron y lo mataron el 15 de marzo de 1311. Los nuevos dueños pidieron un señor a la familia real de Sicilia, que nombró duque a Manfredo de Atenas. Un gobernador catalán vivía en la Acrópolis. Los reyes de Aragón heredaron el título en 1377.",
+   "desenlace": "Neri Acciaiuoli, señor de Corinto y miembro de una familia de banqueros de Florencia, ocupó la ciudad en 1387 y la Acrópolis al año siguiente. El rey de Nápoles le dio el título de duque en 1394. Venecia guardó Atenas entre 1395 y 1402, hasta que Antonio Acciaiuoli la recuperó y la embelleció. Los turcos entraron en la ciudad el 4 de junio de 1456."
+  },
+  "history": {
+   "origen": "The crusaders divided the Byzantine Empire in 1204. Boniface of Montferrat received Attica and Boeotia and gave them as a fief to Otto de la Roche, who called himself lord of Athens. Otto went back to his homeland in 1225 and left the state to his nephew Guy. Guy took the title of duke in 1259. Italian merchants gave life to the city.",
+   "gobierno": "Walter of Brienne inherited the duchy in 1308 and hired the soldiers of the Catalan Company. He soon fell out with them, and the Catalans defeated and killed him on 15 March 1311. The new masters asked the royal family of Sicily for a lord, and it made Manfred of Athens duke. A Catalan governor lived on the Acropolis. The kings of Aragon inherited the title in 1377.",
+   "desenlace": "Neri Acciaiuoli, lord of Corinth and a member of a family of bankers from Florence, occupied the city in 1387 and the Acropolis the following year. The king of Naples gave him the title of duke in 1394. Venice kept Athens between 1395 and 1402, until Antonio Acciaiuoli recovered it and embellished it. The Turks entered the city on 4 June 1456."
+  },
+  "evolucion": [
+   {
+    "anio": 1205,
+    "texto": "Otón de la Roche recibe Atenas como feudo tras la cuarta cruzada.",
+    "text": "Otto de la Roche receives Athens as a fief after the Fourth Crusade."
+   },
+   {
+    "anio": 1259,
+    "texto": "Guido de la Roche toma el título de duque de Atenas.",
+    "text": "Guy de la Roche takes the title of duke of Athens."
+   },
+   {
+    "anio": 1311,
+    "texto": "La Compañía Catalana vence a Gualterio de Brienne y conquista el ducado.",
+    "text": "The Catalan Company defeats Walter of Brienne and conquers the duchy."
+   },
+   {
+    "anio": 1377,
+    "texto": "El rey de Aragón hereda el título tras la muerte de Federico III de Sicilia.",
+    "text": "The king of Aragon inherits the title after the death of Frederick IV of Sicily."
+   },
+   {
+    "anio": 1388,
+    "texto": "Neri Acciaiuoli toma la Acrópolis y termina el gobierno catalán.",
+    "text": "Neri Acciaiuoli takes the Acropolis and Catalan rule ends."
+   },
+   {
+    "anio": 1402,
+    "texto": "Antonio Acciaiuoli recupera Atenas, que Venecia guardaba desde 1395.",
+    "text": "Antonio Acciaiuoli recovers Athens, which Venice had held since 1395."
+   },
+   {
+    "anio": 1456,
+    "texto": "Los turcos ocupan la ciudad y termina el ducado cristiano.",
+    "text": "The Turks occupy the city and the Christian duchy ends."
+   }
+  ],
+  "sinEnlace": [
+   "Gualterio de Brienne",
+   "Walter of Brienne"
+  ]
+ },
+ "Ducado de Neopatria": {
+  "resumen": "Ducado que la Compañía Catalana formó en 1319 en el centro de Grecia, al norte de Atenas. Su capital era Neopatria, la antigua Hípata. Tuvo los mismos duques que Atenas, miembros de la familia real de Sicilia. Pasó en 1377 al rey de Aragón y en 1390 a los Acciaiuoli de Florencia.",
+  "summary": "A duchy that the Catalan Company formed in 1319 in central Greece, north of Athens. Its capital was Neopatras, ancient Hypata. It had the same dukes as Athens, members of the royal family of Sicily. It passed in 1377 to the king of Aragon and in 1390 to the Acciaiuoli of Florence.",
+  "historia": {
+   "origen": "Neopatria es el nombre que recibió la ciudad griega de Hípata en tiempos del Imperio latino, después de 1204. Los soldados de la Compañía Catalana habían conquistado el ducado de Atenas en 1311. Alfonso Fadrique, hijo del rey de Sicilia, los dirigía. En 1319 avanzó hacia el norte y formó un segundo ducado con tierras de Lócrida, Tesalia y Ftiótide.",
+   "gobierno": "Los dos ducados tuvieron siempre el mismo señor. Guillermo II de Atenas y Juan de Randazzo fueron duques sin vivir en Grecia. Los representaba un gobernador, y Alfonso Fadrique fue el más conocido. Federico III de Sicilia heredó después el título. El país dependía así de los reyes de Sicilia, que pertenecían a la casa de Aragón.",
+   "desenlace": "A la muerte de Federico III de Sicilia, en 1377, los ducados pasaron a Pedro IV de Aragón. Ya era difícil defenderlos desde tan lejos. Los Acciaiuoli, una familia de Florencia que se había instalado en Corinto y Atenas, se hicieron con Neopatria en 1390. La conquista turca, completada hacia 1460, acabó con los últimos señores latinos de la zona."
+  },
+  "history": {
+   "origen": "Neopatras is the name given to the Greek city of Hypata in the time of the Latin Empire, after 1204. The soldiers of the Catalan Company had conquered the duchy of Athens in 1311. Alfonso Fadrique, a son of the king of Sicily, led them. In 1319 he advanced north and formed a second duchy with lands in Locris, Thessaly and Phthiotis.",
+   "gobierno": "The two duchies always had the same lord. William II of Athens and John of Randazzo were dukes without living in Greece. A governor represented them, and Alfonso Fadrique was the best known. Frederick IV of Sicily later inherited the title. The country thus depended on the kings of Sicily, who belonged to the house of Aragon.",
+   "desenlace": "On the death of Frederick IV of Sicily, in 1377, the duchies passed to Peter IV of Aragon. By then it was hard to defend them from so far away. The Acciaiuoli, a family from Florence that had settled in Corinth and Athens, took Neopatras in 1390. The Turkish conquest, completed around 1460, put an end to the last Latin lords of the area."
+  },
+  "evolucion": [
+   {
+    "anio": 1204,
+    "texto": "La antigua Hípata recibe el nombre de Neopatria en tiempos del Imperio latino.",
+    "text": "Ancient Hypata receives the name of Neopatras in the time of the Latin Empire."
+   },
+   {
+    "anio": 1319,
+    "texto": "Alfonso Fadrique funda el ducado con las tierras conquistadas en Tesalia.",
+    "text": "Alfonso Fadrique founds the duchy with the lands conquered in Thessaly."
+   },
+   {
+    "anio": 1377,
+    "texto": "Muere Federico III de Sicilia y el ducado pasa a Pedro IV de Aragón.",
+    "text": "Frederick IV of Sicily dies and the duchy passes to Peter IV of Aragon."
+   },
+   {
+    "anio": 1390,
+    "texto": "La familia Acciaiuoli de Florencia se apodera de Neopatria.",
+    "text": "The Acciaiuoli family of Florence seizes Neopatras."
+   },
+   {
+    "anio": 1460,
+    "texto": "La conquista turca termina con los señores latinos de la región.",
+    "text": "The Turkish conquest puts an end to the Latin lords of the region."
+   }
+  ]
+ }
+}
