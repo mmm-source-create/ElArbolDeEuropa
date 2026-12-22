@@ -20,7 +20,8 @@ export function auditarTerritorios(personas, catalogo=TERRITORIOS) {
    if(t?.naturaleza==='agrupacion')add('ERROR','GROUP_GOVERNMENT',key,`${g.territorio} es una agrupación, no admite gobiernos`);
    // 8.8.0: a rival prelate (the Utrecht schism) keeps the see's own title without becoming effective.
    // 9.4: so does a co-ruling Welf brother (Lüneburg), with the ducal title of the principality.
-   const provincialSovereign=g.clase==='gobierno'&&['efectivo','ocupación','rival','corregente','rama'].includes(g.condicion)&&t?.titulosDeGobierno?.includes(g.titulo);
+   // Lote 978: and Ramon Berenguer IV, who ruled Aragon as Petronilla's consort with the title of prince.
+   const provincialSovereign=g.clase==='gobierno'&&['efectivo','ocupación','rival','corregente','rama','jure uxoris'].includes(g.condicion)&&t?.titulosDeGobierno?.includes(g.titulo);
    if(!TITULOS_POR_CLASE[g.clase]?.includes(g.titulo)&&!provincialSovereign)add('ERROR','TITLE_CLASS_MISMATCH',key,`${g.titulo} no corresponde a ${g.clase}`);
    if(!CONDICIONES.includes(g.condicion))add('ERROR','CONDITION_UNKNOWN',key,g.condicion);
    if(!Number.isFinite(g.desde)||!Number.isFinite(g.hasta)||g.desde>g.hasta)add('ERROR','GOV_DATES',key,'Intervalo no válido');

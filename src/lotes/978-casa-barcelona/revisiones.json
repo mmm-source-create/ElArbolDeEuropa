@@ -1,0 +1,2073 @@
+{
+ "person:WIFREDO1BAR:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Vifredo»",
+    "url": "https://historia-hispanica.rah.es/biografias/44815-vifredo",
+    "locator": "«Septimania (Francia), c. 840 – Valldora (Lérida), 897»",
+    "locatorEn": "“Septimania (Francia), c. 840 – Valldora (Lérida), 897”"
+   }
+  ]
+ },
+ "person:WIFREDO1BAR:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Vifredo»",
+    "url": "https://historia-hispanica.rah.es/biografias/44815-vifredo",
+    "locator": "«Septimania (Francia), c. 840 – Valldora (Lérida), 897»",
+    "locatorEn": "“Septimania (Francia), c. 840 – Valldora (Lérida), 897”"
+   }
+  ]
+ },
+ "person:WIFREDO1BAR:government:Condado de Barcelona:878:897:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Vifredo»",
+    "url": "https://historia-hispanica.rah.es/biografias/44815-vifredo",
+    "locator": "«que recibe en 878 el condado de Barcelona»",
+    "locatorEn": "“que recibe en 878 el condado de Barcelona”"
+   }
+  ]
+ },
+ "person:WIFREDO1BAR:spouse:GUINIDILDABAR": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«m (before 27 Jun 875) GUINIDILDA, daughter of SENIOFREDO & his wife --- (-[21 Aug 897/18 Feb 900]).»",
+    "locatorEn": "“m (before 27 Jun 875) GUINIDILDA, daughter of SENIOFREDO & his wife --- (-[21 Aug 897/18 Feb 900]).”"
+   }
+  ]
+ },
+ "person:GUINIDILDABAR:spouse:WIFREDO1BAR": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«m (before 27 Jun 875) GUINIDILDA, daughter of SENIOFREDO & his wife --- (-[21 Aug 897/18 Feb 900]).»",
+    "locatorEn": "“m (before 27 Jun 875) GUINIDILDA, daughter of SENIOFREDO & his wife --- (-[21 Aug 897/18 Feb 900]).”"
+   }
+  ]
+ },
+ "person:WIFREDO2BAR:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Vifredo II Borrell I»",
+    "url": "https://historia-hispanica.rah.es/biografias/44814-vifredo-ii-borrell-i",
+    "locator": "«26.IV.911. Conde Barcelona, Gerona y Ausona (¿897?-911), hijo primogénito de Vifredo el Velloso y de la condesa Guinedilda.»",
+    "locatorEn": "“26.IV.911. Conde Barcelona, Gerona y Ausona (¿897?-911), hijo primogénito de Vifredo el Velloso y de la condesa Guinedilda.”"
+   }
+  ]
+ },
+ "person:WIFREDO2BAR:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Vifredo II Borrell I»",
+    "url": "https://historia-hispanica.rah.es/biografias/44814-vifredo-ii-borrell-i",
+    "locator": "«26.IV.911. Conde Barcelona, Gerona y Ausona (¿897?-911), hijo primogénito de Vifredo el Velloso y de la condesa Guinedilda.»",
+    "locatorEn": "“26.IV.911. Conde Barcelona, Gerona y Ausona (¿897?-911), hijo primogénito de Vifredo el Velloso y de la condesa Guinedilda.”"
+   }
+  ]
+ },
+ "person:WIFREDO2BAR:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Vifredo II Borrell I»",
+    "url": "https://historia-hispanica.rah.es/biografias/44814-vifredo-ii-borrell-i",
+    "locator": "«26.IV.911. Conde Barcelona, Gerona y Ausona (¿897?-911), hijo primogénito de Vifredo el Velloso y de la condesa Guinedilda.»",
+    "locatorEn": "“26.IV.911. Conde Barcelona, Gerona y Ausona (¿897?-911), hijo primogénito de Vifredo el Velloso y de la condesa Guinedilda.”"
+   }
+  ]
+ },
+ "person:WIFREDO2BAR:government:Condado de Barcelona:897:911:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Vifredo II Borrell I»",
+    "url": "https://historia-hispanica.rah.es/biografias/44814-vifredo-ii-borrell-i",
+    "locator": "«26.IV.911. Conde Barcelona, Gerona y Ausona (¿897?-911), hijo primogénito de Vifredo el Velloso y de la condesa Guinedilda.»",
+    "locatorEn": "“26.IV.911. Conde Barcelona, Gerona y Ausona (¿897?-911), hijo primogénito de Vifredo el Velloso y de la condesa Guinedilda.”"
+   }
+  ]
+ },
+ "person:SUNERBAR:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Suniario»",
+    "url": "https://historia-hispanica.rah.es/biografias/43260-suniario",
+    "locator": "«c. 890-892 – Monasterio de la Grassa, Languedoc (Francia), 15.X.950. Conde de Barcelona, Gerona y Ausona (911-947).» «Hijo pequeño del conde Vifredo el Velloso y de la condesa Guinedilda.»",
+    "locatorEn": "“c. 890-892 – Monasterio de la Grassa, Languedoc (Francia), 15.X.950. Conde de Barcelona, Gerona y Ausona (911-947).” “Hijo pequeño del conde Vifredo el Velloso y de la condesa Guinedilda.”"
+   }
+  ]
+ },
+ "person:SUNERBAR:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Suniario»",
+    "url": "https://historia-hispanica.rah.es/biografias/43260-suniario",
+    "locator": "«c. 890-892 – Monasterio de la Grassa, Languedoc (Francia), 15.X.950. Conde de Barcelona, Gerona y Ausona (911-947).» «Hijo pequeño del conde Vifredo el Velloso y de la condesa Guinedilda.»",
+    "locatorEn": "“c. 890-892 – Monasterio de la Grassa, Languedoc (Francia), 15.X.950. Conde de Barcelona, Gerona y Ausona (911-947).” “Hijo pequeño del conde Vifredo el Velloso y de la condesa Guinedilda.”"
+   }
+  ]
+ },
+ "person:SUNERBAR:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Suniario»",
+    "url": "https://historia-hispanica.rah.es/biografias/43260-suniario",
+    "locator": "«c. 890-892 – Monasterio de la Grassa, Languedoc (Francia), 15.X.950. Conde de Barcelona, Gerona y Ausona (911-947).» «Hijo pequeño del conde Vifredo el Velloso y de la condesa Guinedilda.»",
+    "locatorEn": "“c. 890-892 – Monasterio de la Grassa, Languedoc (Francia), 15.X.950. Conde de Barcelona, Gerona y Ausona (911-947).” “Hijo pequeño del conde Vifredo el Velloso y de la condesa Guinedilda.”"
+   }
+  ]
+ },
+ "person:SUNERBAR:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Suniario»",
+    "url": "https://historia-hispanica.rah.es/biografias/43260-suniario",
+    "locator": "«c. 890-892 – Monasterio de la Grassa, Languedoc (Francia), 15.X.950. Conde de Barcelona, Gerona y Ausona (911-947).» «Hijo pequeño del conde Vifredo el Velloso y de la condesa Guinedilda.»",
+    "locatorEn": "“c. 890-892 – Monasterio de la Grassa, Languedoc (Francia), 15.X.950. Conde de Barcelona, Gerona y Ausona (911-947).” “Hijo pequeño del conde Vifredo el Velloso y de la condesa Guinedilda.”"
+   }
+  ]
+ },
+ "person:SUNERBAR:government:Condado de Barcelona:911:947:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Suniario»",
+    "url": "https://historia-hispanica.rah.es/biografias/43260-suniario",
+    "locator": "«c. 890-892 – Monasterio de la Grassa, Languedoc (Francia), 15.X.950. Conde de Barcelona, Gerona y Ausona (911-947).» «Hijo pequeño del conde Vifredo el Velloso y de la condesa Guinedilda.»",
+    "locatorEn": "“c. 890-892 – Monasterio de la Grassa, Languedoc (Francia), 15.X.950. Conde de Barcelona, Gerona y Ausona (911-947).” “Hijo pequeño del conde Vifredo el Velloso y de la condesa Guinedilda.”"
+   }
+  ]
+ },
+ "person:SUNERBAR:spouse:RIQUILDABAR": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Riquilda de Barcelona»",
+    "url": "https://historia-hispanica.rah.es/biografias/38183-riquilda-de-barcelona",
+    "locator": "«910 – 955. Condesa de Barcelona.» «Esposa del conde Suñer, Sunyer o Suniario (911- 947), hijo de Vifredo el Velloso.»",
+    "locatorEn": "“910 – 955. Condesa de Barcelona.” “Esposa del conde Suñer, Sunyer o Suniario (911- 947), hijo de Vifredo el Velloso.”"
+   }
+  ]
+ },
+ "person:RIQUILDABAR:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Riquilda de Barcelona»",
+    "url": "https://historia-hispanica.rah.es/biografias/38183-riquilda-de-barcelona",
+    "locator": "«910 – 955. Condesa de Barcelona.» «Esposa del conde Suñer, Sunyer o Suniario (911- 947), hijo de Vifredo el Velloso.»",
+    "locatorEn": "“910 – 955. Condesa de Barcelona.” “Esposa del conde Suñer, Sunyer o Suniario (911- 947), hijo de Vifredo el Velloso.”"
+   }
+  ]
+ },
+ "person:RIQUILDABAR:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Riquilda de Barcelona»",
+    "url": "https://historia-hispanica.rah.es/biografias/38183-riquilda-de-barcelona",
+    "locator": "«910 – 955. Condesa de Barcelona.» «Esposa del conde Suñer, Sunyer o Suniario (911- 947), hijo de Vifredo el Velloso.»",
+    "locatorEn": "“910 – 955. Condesa de Barcelona.” “Esposa del conde Suñer, Sunyer o Suniario (911- 947), hijo de Vifredo el Velloso.”"
+   }
+  ]
+ },
+ "person:RIQUILDABAR:spouse:SUNERBAR": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Riquilda de Barcelona»",
+    "url": "https://historia-hispanica.rah.es/biografias/38183-riquilda-de-barcelona",
+    "locator": "«910 – 955. Condesa de Barcelona.» «Esposa del conde Suñer, Sunyer o Suniario (911- 947), hijo de Vifredo el Velloso.»",
+    "locatorEn": "“910 – 955. Condesa de Barcelona.” “Esposa del conde Suñer, Sunyer o Suniario (911- 947), hijo de Vifredo el Velloso.”"
+   }
+  ]
+ },
+ "person:BORRELL2BAR:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Borrell II»",
+    "url": "https://historia-hispanica.rah.es/biografias/7950-borrell-ii",
+    "locator": "«c. 934 – ¿Seo de Urgell? (Lérida), 30.IX.992. Conde de Barcelona, Gerona y Vic (947- 992), conde de Urgell (948-992).» «Hijo del conde Suñer y de Riquilda de Barcelona.»",
+    "locatorEn": "“c. 934 – ¿Seo de Urgell? (Lérida), 30.IX.992. Conde de Barcelona, Gerona y Vic (947- 992), conde de Urgell (948-992).” “Hijo del conde Suñer y de Riquilda de Barcelona.”"
+   }
+  ]
+ },
+ "person:BORRELL2BAR:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Borrell II»",
+    "url": "https://historia-hispanica.rah.es/biografias/7950-borrell-ii",
+    "locator": "«c. 934 – ¿Seo de Urgell? (Lérida), 30.IX.992. Conde de Barcelona, Gerona y Vic (947- 992), conde de Urgell (948-992).» «Hijo del conde Suñer y de Riquilda de Barcelona.»",
+    "locatorEn": "“c. 934 – ¿Seo de Urgell? (Lérida), 30.IX.992. Conde de Barcelona, Gerona y Vic (947- 992), conde de Urgell (948-992).” “Hijo del conde Suñer y de Riquilda de Barcelona.”"
+   }
+  ]
+ },
+ "person:BORRELL2BAR:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Borrell II»",
+    "url": "https://historia-hispanica.rah.es/biografias/7950-borrell-ii",
+    "locator": "«c. 934 – ¿Seo de Urgell? (Lérida), 30.IX.992. Conde de Barcelona, Gerona y Vic (947- 992), conde de Urgell (948-992).» «Hijo del conde Suñer y de Riquilda de Barcelona.»",
+    "locatorEn": "“c. 934 – ¿Seo de Urgell? (Lérida), 30.IX.992. Conde de Barcelona, Gerona y Vic (947- 992), conde de Urgell (948-992).” “Hijo del conde Suñer y de Riquilda de Barcelona.”"
+   }
+  ]
+ },
+ "person:BORRELL2BAR:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Borrell II»",
+    "url": "https://historia-hispanica.rah.es/biografias/7950-borrell-ii",
+    "locator": "«c. 934 – ¿Seo de Urgell? (Lérida), 30.IX.992. Conde de Barcelona, Gerona y Vic (947- 992), conde de Urgell (948-992).» «Hijo del conde Suñer y de Riquilda de Barcelona.»",
+    "locatorEn": "“c. 934 – ¿Seo de Urgell? (Lérida), 30.IX.992. Conde de Barcelona, Gerona y Vic (947- 992), conde de Urgell (948-992).” “Hijo del conde Suñer y de Riquilda de Barcelona.”"
+   }
+  ]
+ },
+ "person:BORRELL2BAR:government:Condado de Barcelona:947:992:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Borrell II»",
+    "url": "https://historia-hispanica.rah.es/biografias/7950-borrell-ii",
+    "locator": "«c. 934 – ¿Seo de Urgell? (Lérida), 30.IX.992. Conde de Barcelona, Gerona y Vic (947- 992), conde de Urgell (948-992).» «Hijo del conde Suñer y de Riquilda de Barcelona.»",
+    "locatorEn": "“c. 934 – ¿Seo de Urgell? (Lérida), 30.IX.992. Conde de Barcelona, Gerona y Vic (947- 992), conde de Urgell (948-992).” “Hijo del conde Suñer y de Riquilda de Barcelona.”"
+   }
+  ]
+ },
+ "person:BORRELL2BAR:spouse:LEDGARDABAR": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Borrell II»",
+    "url": "https://historia-hispanica.rah.es/biografias/7950-borrell-ii",
+    "locator": "«En 967 casó con Letgarda, hija del conde Ramón Borrell I de Roergue»",
+    "locatorEn": "“En 967 casó con Letgarda, hija del conde Ramón Borrell I de Roergue”"
+   }
+  ]
+ },
+ "person:LEDGARDABAR:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«m firstly (968 or before) LEDGARDE, daughter of --- ([950/53]-after 16 Apr 980).»",
+    "locatorEn": "“m firstly (968 or before) LEDGARDE, daughter of --- ([950/53]-after 16 Apr 980).”"
+   }
+  ]
+ },
+ "person:LEDGARDABAR:spouse:BORRELL2BAR": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Borrell II»",
+    "url": "https://historia-hispanica.rah.es/biografias/7950-borrell-ii",
+    "locator": "«En 967 casó con Letgarda, hija del conde Ramón Borrell I de Roergue»",
+    "locatorEn": "“En 967 casó con Letgarda, hija del conde Ramón Borrell I de Roergue”"
+   }
+  ]
+ },
+ "person:RAMONBORRELLBAR:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Borrell»",
+    "url": "https://historia-hispanica.rah.es/biografias/37068-ramon-borrell",
+    "locator": "«972 – Barcelona, 8.IX.1017. Conde de Barcelona, Gerona y Ausona (993-1017).» «Hijo de Borrell II y de su esposa Ledgarda de Roergue.»",
+    "locatorEn": "“972 – Barcelona, 8.IX.1017. Conde de Barcelona, Gerona y Ausona (993-1017).” “Hijo de Borrell II y de su esposa Ledgarda de Roergue.”"
+   }
+  ]
+ },
+ "person:RAMONBORRELLBAR:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Borrell»",
+    "url": "https://historia-hispanica.rah.es/biografias/37068-ramon-borrell",
+    "locator": "«972 – Barcelona, 8.IX.1017. Conde de Barcelona, Gerona y Ausona (993-1017).» «Hijo de Borrell II y de su esposa Ledgarda de Roergue.»",
+    "locatorEn": "“972 – Barcelona, 8.IX.1017. Conde de Barcelona, Gerona y Ausona (993-1017).” “Hijo de Borrell II y de su esposa Ledgarda de Roergue.”"
+   }
+  ]
+ },
+ "person:RAMONBORRELLBAR:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Borrell»",
+    "url": "https://historia-hispanica.rah.es/biografias/37068-ramon-borrell",
+    "locator": "«972 – Barcelona, 8.IX.1017. Conde de Barcelona, Gerona y Ausona (993-1017).» «Hijo de Borrell II y de su esposa Ledgarda de Roergue.»",
+    "locatorEn": "“972 – Barcelona, 8.IX.1017. Conde de Barcelona, Gerona y Ausona (993-1017).” “Hijo de Borrell II y de su esposa Ledgarda de Roergue.”"
+   }
+  ]
+ },
+ "person:RAMONBORRELLBAR:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Borrell»",
+    "url": "https://historia-hispanica.rah.es/biografias/37068-ramon-borrell",
+    "locator": "«972 – Barcelona, 8.IX.1017. Conde de Barcelona, Gerona y Ausona (993-1017).» «Hijo de Borrell II y de su esposa Ledgarda de Roergue.»",
+    "locatorEn": "“972 – Barcelona, 8.IX.1017. Conde de Barcelona, Gerona y Ausona (993-1017).” “Hijo de Borrell II y de su esposa Ledgarda de Roergue.”"
+   }
+  ]
+ },
+ "person:RAMONBORRELLBAR:government:Condado de Barcelona:992:1017:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«He succeeded his father in 992 as Comte de Barcelona, Girona, i Osona.»",
+    "locatorEn": "“He succeeded his father in 992 as Comte de Barcelona, Girona, i Osona.”"
+   },
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Borrell»",
+    "url": "https://historia-hispanica.rah.es/biografias/37068-ramon-borrell",
+    "locator": "«972 – Barcelona, 8.IX.1017. Conde de Barcelona, Gerona y Ausona (993-1017).» «Hijo de Borrell II y de su esposa Ledgarda de Roergue.»",
+    "locatorEn": "“972 – Barcelona, 8.IX.1017. Conde de Barcelona, Gerona y Ausona (993-1017).” “Hijo de Borrell II y de su esposa Ledgarda de Roergue.”"
+   }
+  ]
+ },
+ "person:RAMONBORRELLBAR:spouse:ERMESINDACARC": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ermesinda de Carcasona»",
+    "url": "https://historia-hispanica.rah.es/biografias/14650-ermesinda-de-carcasona",
+    "locator": "«San Quirico de Besora (Barcelona), 1058. Condesa de Barcelona.» «Casó poco antes de 993 con el conde Ramón Borell.»",
+    "locatorEn": "“San Quirico de Besora (Barcelona), 1058. Condesa de Barcelona.” “Casó poco antes de 993 con el conde Ramón Borell.”"
+   }
+  ]
+ },
+ "person:ERMESINDACARC:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«m ([990/91]) ERMESINDE de Carcassonne, daughter of ROGER [I] de Comminges Comte de Carcassonne & his wife Adelais de Rouergue (-1 Mar 1058).»",
+    "locatorEn": "“m ([990/91]) ERMESINDE de Carcassonne, daughter of ROGER [I] de Comminges Comte de Carcassonne & his wife Adelais de Rouergue (-1 Mar 1058).”"
+   }
+  ]
+ },
+ "person:ERMESINDACARC:spouse:RAMONBORRELLBAR": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ermesinda de Carcasona»",
+    "url": "https://historia-hispanica.rah.es/biografias/14650-ermesinda-de-carcasona",
+    "locator": "«San Quirico de Besora (Barcelona), 1058. Condesa de Barcelona.» «Casó poco antes de 993 con el conde Ramón Borell.»",
+    "locatorEn": "“San Quirico de Besora (Barcelona), 1058. Condesa de Barcelona.” “Casó poco antes de 993 con el conde Ramón Borell.”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«m ([990/91]) ERMESINDE de Carcassonne, daughter of ROGER [I] de Comminges Comte de Carcassonne & his wife Adelais de Rouergue (-1 Mar 1058).»",
+    "locatorEn": "“m ([990/91]) ERMESINDE de Carcassonne, daughter of ROGER [I] de Comminges Comte de Carcassonne & his wife Adelais de Rouergue (-1 Mar 1058).”"
+   }
+  ]
+ },
+ "person:ERMESINDACARC:government:Condado de Barcelona:1017:1023:Regente": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ermesinda de Carcasona»",
+    "url": "https://historia-hispanica.rah.es/biografias/14650-ermesinda-de-carcasona",
+    "locator": "«A la muerte de su esposo en 1018, ejerció hasta 1023 la tutela durante la minoridad de su hijo Berenguer Ramón I.» «A la muerte de su hijo en 1035, volvió a la escena política como tutora de su nieto Ramón Berenguer I.»",
+    "locatorEn": "“A la muerte de su esposo en 1018, ejerció hasta 1023 la tutela durante la minoridad de su hijo Berenguer Ramón I.” “A la muerte de su hijo en 1035, volvió a la escena política como tutora de su nieto Ramón Berenguer I.”"
+   }
+  ]
+ },
+ "person:BERENGUERRAMON1BAR:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Berenguer Ramón I»",
+    "url": "https://historia-hispanica.rah.es/biografias/7125-berenguer-ramon-i",
+    "locator": "«1006 – Barcelona, 31.III.1035. Conde de Barcelona.» «Hijo único del conde Ramón Borrell y de la condesa Ermesenda.»",
+    "locatorEn": "“1006 – Barcelona, 31.III.1035. Conde de Barcelona.” “Hijo único del conde Ramón Borrell y de la condesa Ermesenda.”"
+   }
+  ]
+ },
+ "person:BERENGUERRAMON1BAR:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Berenguer Ramón I»",
+    "url": "https://historia-hispanica.rah.es/biografias/7125-berenguer-ramon-i",
+    "locator": "«1006 – Barcelona, 31.III.1035. Conde de Barcelona.» «Hijo único del conde Ramón Borrell y de la condesa Ermesenda.»",
+    "locatorEn": "“1006 – Barcelona, 31.III.1035. Conde de Barcelona.” “Hijo único del conde Ramón Borrell y de la condesa Ermesenda.”"
+   }
+  ]
+ },
+ "person:BERENGUERRAMON1BAR:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Berenguer Ramón I»",
+    "url": "https://historia-hispanica.rah.es/biografias/7125-berenguer-ramon-i",
+    "locator": "«1006 – Barcelona, 31.III.1035. Conde de Barcelona.» «Hijo único del conde Ramón Borrell y de la condesa Ermesenda.»",
+    "locatorEn": "“1006 – Barcelona, 31.III.1035. Conde de Barcelona.” “Hijo único del conde Ramón Borrell y de la condesa Ermesenda.”"
+   }
+  ]
+ },
+ "person:BERENGUERRAMON1BAR:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Berenguer Ramón I»",
+    "url": "https://historia-hispanica.rah.es/biografias/7125-berenguer-ramon-i",
+    "locator": "«1006 – Barcelona, 31.III.1035. Conde de Barcelona.» «Hijo único del conde Ramón Borrell y de la condesa Ermesenda.»",
+    "locatorEn": "“1006 – Barcelona, 31.III.1035. Conde de Barcelona.” “Hijo único del conde Ramón Borrell y de la condesa Ermesenda.”"
+   }
+  ]
+ },
+ "person:BERENGUERRAMON1BAR:government:Condado de Barcelona:1017:1035:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«He succeeded his father in 1017 as BERENGUER RAMON I \"el Curvo\" Comte de Barcelona, Girona, i Osona.»",
+    "locatorEn": "“He succeeded his father in 1017 as BERENGUER RAMON I \"el Curvo\" Comte de Barcelona, Girona, i Osona.”"
+   }
+  ]
+ },
+ "person:BERENGUERRAMON1BAR:spouse:SANCHACASTBAR": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«m firstly (betrothed 1016, Zaragoza 1021[292]) SANCHA Sánchez de Castilla, daughter of SANCHO [I] García Conde de Castilla & his wife Urraca Salvadórez ([1006/07]-26 June 1026, bur Santa Maria de Ripoll).»",
+    "locatorEn": "“m firstly (betrothed 1016, Zaragoza 1021[292]) SANCHA Sánchez de Castilla, daughter of SANCHO [I] García Conde de Castilla & his wife Urraca Salvadórez ([1006/07]-26 June 1026, bur Santa Maria de Ripoll).”"
+   }
+  ]
+ },
+ "person:SANCHACASTBAR:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«m firstly (betrothed 1016, Zaragoza 1021[292]) SANCHA Sánchez de Castilla, daughter of SANCHO [I] García Conde de Castilla & his wife Urraca Salvadórez ([1006/07]-26 June 1026, bur Santa Maria de Ripoll).»",
+    "locatorEn": "“m firstly (betrothed 1016, Zaragoza 1021[292]) SANCHA Sánchez de Castilla, daughter of SANCHO [I] García Conde de Castilla & his wife Urraca Salvadórez ([1006/07]-26 June 1026, bur Santa Maria de Ripoll).”"
+   }
+  ]
+ },
+ "person:SANCHACASTBAR:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«m firstly (betrothed 1016, Zaragoza 1021[292]) SANCHA Sánchez de Castilla, daughter of SANCHO [I] García Conde de Castilla & his wife Urraca Salvadórez ([1006/07]-26 June 1026, bur Santa Maria de Ripoll).»",
+    "locatorEn": "“m firstly (betrothed 1016, Zaragoza 1021[292]) SANCHA Sánchez de Castilla, daughter of SANCHO [I] García Conde de Castilla & his wife Urraca Salvadórez ([1006/07]-26 June 1026, bur Santa Maria de Ripoll).”"
+   }
+  ]
+ },
+ "person:SANCHACASTBAR:spouse:BERENGUERRAMON1BAR": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«m firstly (betrothed 1016, Zaragoza 1021[292]) SANCHA Sánchez de Castilla, daughter of SANCHO [I] García Conde de Castilla & his wife Urraca Salvadórez ([1006/07]-26 June 1026, bur Santa Maria de Ripoll).»",
+    "locatorEn": "“m firstly (betrothed 1016, Zaragoza 1021[292]) SANCHA Sánchez de Castilla, daughter of SANCHO [I] García Conde de Castilla & his wife Urraca Salvadórez ([1006/07]-26 June 1026, bur Santa Maria de Ripoll).”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER1BAR:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer I»",
+    "url": "https://historia-hispanica.rah.es/biografias/37061-ramon-berenguer-i",
+    "locator": "«c. 1024 – Barcelona, 26.V.1076. Conde de Barcelona, Gerona y Osona-Vic.» «Su madre, Sancha de Castilla, primera esposa del padre, había fallecido con anterioridad.»",
+    "locatorEn": "“c. 1024 – Barcelona, 26.V.1076. Conde de Barcelona, Gerona y Osona-Vic.” “Su madre, Sancha de Castilla, primera esposa del padre, había fallecido con anterioridad.”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER1BAR:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer I»",
+    "url": "https://historia-hispanica.rah.es/biografias/37061-ramon-berenguer-i",
+    "locator": "«c. 1024 – Barcelona, 26.V.1076. Conde de Barcelona, Gerona y Osona-Vic.» «Su madre, Sancha de Castilla, primera esposa del padre, había fallecido con anterioridad.»",
+    "locatorEn": "“c. 1024 – Barcelona, 26.V.1076. Conde de Barcelona, Gerona y Osona-Vic.” “Su madre, Sancha de Castilla, primera esposa del padre, había fallecido con anterioridad.”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER1BAR:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer I»",
+    "url": "https://historia-hispanica.rah.es/biografias/37061-ramon-berenguer-i",
+    "locator": "«c. 1024 – Barcelona, 26.V.1076. Conde de Barcelona, Gerona y Osona-Vic.» «Su madre, Sancha de Castilla, primera esposa del padre, había fallecido con anterioridad.»",
+    "locatorEn": "“c. 1024 – Barcelona, 26.V.1076. Conde de Barcelona, Gerona y Osona-Vic.” “Su madre, Sancha de Castilla, primera esposa del padre, había fallecido con anterioridad.”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER1BAR:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer I»",
+    "url": "https://historia-hispanica.rah.es/biografias/37061-ramon-berenguer-i",
+    "locator": "«c. 1024 – Barcelona, 26.V.1076. Conde de Barcelona, Gerona y Osona-Vic.» «Su madre, Sancha de Castilla, primera esposa del padre, había fallecido con anterioridad.»",
+    "locatorEn": "“c. 1024 – Barcelona, 26.V.1076. Conde de Barcelona, Gerona y Osona-Vic.” “Su madre, Sancha de Castilla, primera esposa del padre, había fallecido con anterioridad.”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«He succeeded his father in 1035 as Comte de Barcelona, Girona, i Osona.»",
+    "locatorEn": "“He succeeded his father in 1035 as Comte de Barcelona, Girona, i Osona.”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER1BAR:government:Condado de Barcelona:1035:1076:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«He succeeded his father in 1035 as Comte de Barcelona, Girona, i Osona.»",
+    "locatorEn": "“He succeeded his father in 1035 as Comte de Barcelona, Girona, i Osona.”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER1BAR:spouse:ALMODISMARCA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Almodis de la Marca»",
+    "url": "https://historia-hispanica.rah.es/biografias/2480-almodis-de-la-marca",
+    "locator": "«Tercera esposa de Ramón Berenguer I de Barcelona, hija de los condes lemosinos Bernardo de la Marca y Amelia.»",
+    "locatorEn": "“Tercera esposa de Ramón Berenguer I de Barcelona, hija de los condes lemosinos Bernardo de la Marca y Amelia.”"
+   }
+  ]
+ },
+ "person:ALMODISMARCA:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Almodis de la Marca»",
+    "url": "https://historia-hispanica.rah.es/biografias/2480-almodis-de-la-marca",
+    "locator": "«c. 1020 – Barcelona, 1071. Condesa de Barcelona.»",
+    "locatorEn": "“c. 1020 – Barcelona, 1071. Condesa de Barcelona.”"
+   }
+  ]
+ },
+ "person:ALMODISMARCA:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer I»",
+    "url": "https://historia-hispanica.rah.es/biografias/37061-ramon-berenguer-i",
+    "locator": "«El 16 de octubre de 1071 Almodis murió a manos de este último»",
+    "locatorEn": "“El 16 de octubre de 1071 Almodis murió a manos de este último”"
+   }
+  ]
+ },
+ "person:ALMODISMARCA:spouse:RAMONBERENGUER1BAR": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Almodis de la Marca»",
+    "url": "https://historia-hispanica.rah.es/biografias/2480-almodis-de-la-marca",
+    "locator": "«Tercera esposa de Ramón Berenguer I de Barcelona, hija de los condes lemosinos Bernardo de la Marca y Amelia.»",
+    "locatorEn": "“Tercera esposa de Ramón Berenguer I de Barcelona, hija de los condes lemosinos Bernardo de la Marca y Amelia.”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER2BAR:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer II»",
+    "url": "https://historia-hispanica.rah.es/biografias/37086-ramon-berenguer-ii",
+    "locator": "«Nació en 1053, hijo del conde Ramón Berenguer I el Viejo y de la condesa Almodis de La Marca, se casó en mayo o junio de 1078 con Mafalda Guiscard de Poglia-Calabria» «Barcelona, 1053 – Gualba (Barcelona), 1082.»",
+    "locatorEn": "“Nació en 1053, hijo del conde Ramón Berenguer I el Viejo y de la condesa Almodis de La Marca, se casó en mayo o junio de 1078 con Mafalda Guiscard de Poglia-Calabria” “Barcelona, 1053 – Gualba (Barcelona), 1082.”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER2BAR:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer II»",
+    "url": "https://historia-hispanica.rah.es/biografias/37086-ramon-berenguer-ii",
+    "locator": "«Nació en 1053, hijo del conde Ramón Berenguer I el Viejo y de la condesa Almodis de La Marca, se casó en mayo o junio de 1078 con Mafalda Guiscard de Poglia-Calabria» «Barcelona, 1053 – Gualba (Barcelona), 1082.»",
+    "locatorEn": "“Nació en 1053, hijo del conde Ramón Berenguer I el Viejo y de la condesa Almodis de La Marca, se casó en mayo o junio de 1078 con Mafalda Guiscard de Poglia-Calabria” “Barcelona, 1053 – Gualba (Barcelona), 1082.”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER2BAR:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer II»",
+    "url": "https://historia-hispanica.rah.es/biografias/37086-ramon-berenguer-ii",
+    "locator": "«Nació en 1053, hijo del conde Ramón Berenguer I el Viejo y de la condesa Almodis de La Marca, se casó en mayo o junio de 1078 con Mafalda Guiscard de Poglia-Calabria» «Barcelona, 1053 – Gualba (Barcelona), 1082.»",
+    "locatorEn": "“Nació en 1053, hijo del conde Ramón Berenguer I el Viejo y de la condesa Almodis de La Marca, se casó en mayo o junio de 1078 con Mafalda Guiscard de Poglia-Calabria” “Barcelona, 1053 – Gualba (Barcelona), 1082.”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER2BAR:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer II»",
+    "url": "https://historia-hispanica.rah.es/biografias/37086-ramon-berenguer-ii",
+    "locator": "«Nació en 1053, hijo del conde Ramón Berenguer I el Viejo y de la condesa Almodis de La Marca, se casó en mayo o junio de 1078 con Mafalda Guiscard de Poglia-Calabria» «Barcelona, 1053 – Gualba (Barcelona), 1082.»",
+    "locatorEn": "“Nació en 1053, hijo del conde Ramón Berenguer I el Viejo y de la condesa Almodis de La Marca, se casó en mayo o junio de 1078 con Mafalda Guiscard de Poglia-Calabria” “Barcelona, 1053 – Gualba (Barcelona), 1082.”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER2BAR:spouse:MAFALDAAPULIA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer II»",
+    "url": "https://historia-hispanica.rah.es/biografias/37086-ramon-berenguer-ii",
+    "locator": "«Nació en 1053, hijo del conde Ramón Berenguer I el Viejo y de la condesa Almodis de La Marca, se casó en mayo o junio de 1078 con Mafalda Guiscard de Poglia-Calabria» «Barcelona, 1053 – Gualba (Barcelona), 1082.»",
+    "locatorEn": "“Nació en 1053, hijo del conde Ramón Berenguer I el Viejo y de la condesa Almodis de La Marca, se casó en mayo o junio de 1078 con Mafalda Guiscard de Poglia-Calabria” “Barcelona, 1053 – Gualba (Barcelona), 1082.”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER2BAR:government:Condado de Barcelona:1076:1082:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«He succeeded his father in 1076 as Comte de Barcelona, Girona, i Osona, jointly with his brother Berenguer Ramon II.»",
+    "locatorEn": "“He succeeded his father in 1076 as Comte de Barcelona, Girona, i Osona, jointly with his brother Berenguer Ramon II.”"
+   }
+  ]
+ },
+ "person:MAFALDAAPULIA:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«m (1078) as her first husband, MATHILDE di Apulia, daughter of ROBERT \"Guiscard\" Duke of Apulia and Calabria & his second wife Sichelgaita di Salerno ([1059]-after 6 Jun 1112, bur Girona).»",
+    "locatorEn": "“m (1078) as her first husband, MATHILDE di Apulia, daughter of ROBERT \"Guiscard\" Duke of Apulia and Calabria & his second wife Sichelgaita di Salerno ([1059]-after 6 Jun 1112, bur Girona).”"
+   }
+  ]
+ },
+ "person:MAFALDAAPULIA:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«m (1078) as her first husband, MATHILDE di Apulia, daughter of ROBERT \"Guiscard\" Duke of Apulia and Calabria & his second wife Sichelgaita di Salerno ([1059]-after 6 Jun 1112, bur Girona).»",
+    "locatorEn": "“m (1078) as her first husband, MATHILDE di Apulia, daughter of ROBERT \"Guiscard\" Duke of Apulia and Calabria & his second wife Sichelgaita di Salerno ([1059]-after 6 Jun 1112, bur Girona).”"
+   }
+  ]
+ },
+ "person:MAFALDAAPULIA:spouse:RAMONBERENGUER2BAR": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«m (1078) as her first husband, MATHILDE di Apulia, daughter of ROBERT \"Guiscard\" Duke of Apulia and Calabria & his second wife Sichelgaita di Salerno ([1059]-after 6 Jun 1112, bur Girona).»",
+    "locatorEn": "“m (1078) as her first husband, MATHILDE di Apulia, daughter of ROBERT \"Guiscard\" Duke of Apulia and Calabria & his second wife Sichelgaita di Salerno ([1059]-after 6 Jun 1112, bur Girona).”"
+   }
+  ]
+ },
+ "person:BERENGUERRAMON2BAR:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Berenguer Ramón II»",
+    "url": "https://historia-hispanica.rah.es/biografias/7126-berenguer-ramon-ii",
+    "locator": "«c. 1053 – Tierra Santa (Israel), 1097. Conde de Barcelona, Gerona y Osona-Vic.» «Era hijo del conde Ramón Berenguer I el viejo y de la condesa Almodis de la Marca, tercera esposa de su padre.»",
+    "locatorEn": "“c. 1053 – Tierra Santa (Israel), 1097. Conde de Barcelona, Gerona y Osona-Vic.” “Era hijo del conde Ramón Berenguer I el viejo y de la condesa Almodis de la Marca, tercera esposa de su padre.”"
+   }
+  ]
+ },
+ "person:BERENGUERRAMON2BAR:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Berenguer Ramón II»",
+    "url": "https://historia-hispanica.rah.es/biografias/7126-berenguer-ramon-ii",
+    "locator": "«c. 1053 – Tierra Santa (Israel), 1097. Conde de Barcelona, Gerona y Osona-Vic.» «Era hijo del conde Ramón Berenguer I el viejo y de la condesa Almodis de la Marca, tercera esposa de su padre.»",
+    "locatorEn": "“c. 1053 – Tierra Santa (Israel), 1097. Conde de Barcelona, Gerona y Osona-Vic.” “Era hijo del conde Ramón Berenguer I el viejo y de la condesa Almodis de la Marca, tercera esposa de su padre.”"
+   }
+  ]
+ },
+ "person:BERENGUERRAMON2BAR:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Berenguer Ramón II»",
+    "url": "https://historia-hispanica.rah.es/biografias/7126-berenguer-ramon-ii",
+    "locator": "«c. 1053 – Tierra Santa (Israel), 1097. Conde de Barcelona, Gerona y Osona-Vic.» «Era hijo del conde Ramón Berenguer I el viejo y de la condesa Almodis de la Marca, tercera esposa de su padre.»",
+    "locatorEn": "“c. 1053 – Tierra Santa (Israel), 1097. Conde de Barcelona, Gerona y Osona-Vic.” “Era hijo del conde Ramón Berenguer I el viejo y de la condesa Almodis de la Marca, tercera esposa de su padre.”"
+   }
+  ]
+ },
+ "person:BERENGUERRAMON2BAR:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Berenguer Ramón II»",
+    "url": "https://historia-hispanica.rah.es/biografias/7126-berenguer-ramon-ii",
+    "locator": "«c. 1053 – Tierra Santa (Israel), 1097. Conde de Barcelona, Gerona y Osona-Vic.» «Era hijo del conde Ramón Berenguer I el viejo y de la condesa Almodis de la Marca, tercera esposa de su padre.»",
+    "locatorEn": "“c. 1053 – Tierra Santa (Israel), 1097. Conde de Barcelona, Gerona y Osona-Vic.” “Era hijo del conde Ramón Berenguer I el viejo y de la condesa Almodis de la Marca, tercera esposa de su padre.”"
+   }
+  ]
+ },
+ "person:BERENGUERRAMON2BAR:government:Condado de Barcelona:1076:1097:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«He succeeded his father in 1076 as Comte de Barcelona, Girona, i Osona, jointly with his brother Ramon Berenguer [II].» «Berenguer Ramon was named guardian of his minor nephew for the next 11 years.»",
+    "locatorEn": "“He succeeded his father in 1076 as Comte de Barcelona, Girona, i Osona, jointly with his brother Ramon Berenguer [II].” “Berenguer Ramon was named guardian of his minor nephew for the next 11 years.”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER3BAR:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«RAMON BERENGUER [III] \"el Grande\" de Barcelona, son of RAMON BERENGUER [II] \"Cap d'Estopes\" Comte de Barcelona & his wife Mathilde di Apulia (11 Nov 1082-19 Jul 1131, bur Ripoll Monastery).» «He succeeded his uncle in [1097] as Comte de Barcelona, Girona, i Osona.»",
+    "locatorEn": "“RAMON BERENGUER [III] \"el Grande\" de Barcelona, son of RAMON BERENGUER [II] \"Cap d'Estopes\" Comte de Barcelona & his wife Mathilde di Apulia (11 Nov 1082-19 Jul 1131, bur Ripoll Monastery).” “He succeeded his uncle in [1097] as Comte de Barcelona, Girona, i Osona.”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER3BAR:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«RAMON BERENGUER [III] \"el Grande\" de Barcelona, son of RAMON BERENGUER [II] \"Cap d'Estopes\" Comte de Barcelona & his wife Mathilde di Apulia (11 Nov 1082-19 Jul 1131, bur Ripoll Monastery).» «He succeeded his uncle in [1097] as Comte de Barcelona, Girona, i Osona.»",
+    "locatorEn": "“RAMON BERENGUER [III] \"el Grande\" de Barcelona, son of RAMON BERENGUER [II] \"Cap d'Estopes\" Comte de Barcelona & his wife Mathilde di Apulia (11 Nov 1082-19 Jul 1131, bur Ripoll Monastery).” “He succeeded his uncle in [1097] as Comte de Barcelona, Girona, i Osona.”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER3BAR:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«RAMON BERENGUER [III] \"el Grande\" de Barcelona, son of RAMON BERENGUER [II] \"Cap d'Estopes\" Comte de Barcelona & his wife Mathilde di Apulia (11 Nov 1082-19 Jul 1131, bur Ripoll Monastery).» «He succeeded his uncle in [1097] as Comte de Barcelona, Girona, i Osona.»",
+    "locatorEn": "“RAMON BERENGUER [III] \"el Grande\" de Barcelona, son of RAMON BERENGUER [II] \"Cap d'Estopes\" Comte de Barcelona & his wife Mathilde di Apulia (11 Nov 1082-19 Jul 1131, bur Ripoll Monastery).” “He succeeded his uncle in [1097] as Comte de Barcelona, Girona, i Osona.”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER3BAR:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«RAMON BERENGUER [III] \"el Grande\" de Barcelona, son of RAMON BERENGUER [II] \"Cap d'Estopes\" Comte de Barcelona & his wife Mathilde di Apulia (11 Nov 1082-19 Jul 1131, bur Ripoll Monastery).» «He succeeded his uncle in [1097] as Comte de Barcelona, Girona, i Osona.»",
+    "locatorEn": "“RAMON BERENGUER [III] \"el Grande\" de Barcelona, son of RAMON BERENGUER [II] \"Cap d'Estopes\" Comte de Barcelona & his wife Mathilde di Apulia (11 Nov 1082-19 Jul 1131, bur Ripoll Monastery).” “He succeeded his uncle in [1097] as Comte de Barcelona, Girona, i Osona.”"
+   },
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer III»",
+    "url": "https://historia-hispanica.rah.es/biografias/37063-ramon-berenguer-iii",
+    "locator": "«el 19 de julio de 1131, a la edad de cuarenta y ocho años»",
+    "locatorEn": "“el 19 de julio de 1131, a la edad de cuarenta y ocho años”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER3BAR:government:Condado de Barcelona:1097:1131:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«RAMON BERENGUER [III] \"el Grande\" de Barcelona, son of RAMON BERENGUER [II] \"Cap d'Estopes\" Comte de Barcelona & his wife Mathilde di Apulia (11 Nov 1082-19 Jul 1131, bur Ripoll Monastery).» «He succeeded his uncle in [1097] as Comte de Barcelona, Girona, i Osona.»",
+    "locatorEn": "“RAMON BERENGUER [III] \"el Grande\" de Barcelona, son of RAMON BERENGUER [II] \"Cap d'Estopes\" Comte de Barcelona & his wife Mathilde di Apulia (11 Nov 1082-19 Jul 1131, bur Ripoll Monastery).” “He succeeded his uncle in [1097] as Comte de Barcelona, Girona, i Osona.”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER3BAR:government:Provenza:1113:1131:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Provence",
+    "url": "https://fmg.ac/Projects/MedLands/PROVENCE.htm",
+    "locator": "«He succeeded in 1113 as RAYMOND BERENGER I Comte de Provence, by right of his wife.»",
+    "locatorEn": "“He succeeded in 1113 as RAYMOND BERENGER I Comte de Provence, by right of his wife.”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER3BAR:spouse:DULCEPROVENZA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Dulce de Provenza»",
+    "url": "https://historia-hispanica.rah.es/biografias/13977-dulce-de-provenza",
+    "locator": "«Tercera esposa de Ramón Berenguer III el Grande, conde de Barcelona. Hija primogénita de Gerberto de Gavaldá y de Gerberga de Provenza» «Francia, 1095 – c. 1131.»",
+    "locatorEn": "“Tercera esposa de Ramón Berenguer III el Grande, conde de Barcelona. Hija primogénita de Gerberto de Gavaldá y de Gerberga de Provenza” “Francia, 1095 – c. 1131.”"
+   }
+  ]
+ },
+ "person:DULCEPROVENZA:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Dulce de Provenza»",
+    "url": "https://historia-hispanica.rah.es/biografias/13977-dulce-de-provenza",
+    "locator": "«Tercera esposa de Ramón Berenguer III el Grande, conde de Barcelona. Hija primogénita de Gerberto de Gavaldá y de Gerberga de Provenza» «Francia, 1095 – c. 1131.»",
+    "locatorEn": "“Tercera esposa de Ramón Berenguer III el Grande, conde de Barcelona. Hija primogénita de Gerberto de Gavaldá y de Gerberga de Provenza” “Francia, 1095 – c. 1131.”"
+   }
+  ]
+ },
+ "person:DULCEPROVENZA:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Dulce de Provenza»",
+    "url": "https://historia-hispanica.rah.es/biografias/13977-dulce-de-provenza",
+    "locator": "«Tercera esposa de Ramón Berenguer III el Grande, conde de Barcelona. Hija primogénita de Gerberto de Gavaldá y de Gerberga de Provenza» «Francia, 1095 – c. 1131.»",
+    "locatorEn": "“Tercera esposa de Ramón Berenguer III el Grande, conde de Barcelona. Hija primogénita de Gerberto de Gavaldá y de Gerberga de Provenza” “Francia, 1095 – c. 1131.”"
+   }
+  ]
+ },
+ "person:DULCEPROVENZA:spouse:RAMONBERENGUER3BAR": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Dulce de Provenza»",
+    "url": "https://historia-hispanica.rah.es/biografias/13977-dulce-de-provenza",
+    "locator": "«Tercera esposa de Ramón Berenguer III el Grande, conde de Barcelona. Hija primogénita de Gerberto de Gavaldá y de Gerberga de Provenza» «Francia, 1095 – c. 1131.»",
+    "locatorEn": "“Tercera esposa de Ramón Berenguer III el Grande, conde de Barcelona. Hija primogénita de Gerberto de Gavaldá y de Gerberga de Provenza” “Francia, 1095 – c. 1131.”"
+   }
+  ]
+ },
+ "person:DULCEPROVENZA:government:Provenza:1112:1113:Condesa": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Dulce de Provenza»",
+    "url": "https://historia-hispanica.rah.es/biografias/13977-dulce-de-provenza",
+    "locator": "«su madre, el 1 de febrero de 1112, le cedió solemnemente todos sus dominios» «En enero de 1113, Dulce hizo donación inter vivos, confiando todos sus derechos sobre la herencia paterna y materna a su marido.»",
+    "locatorEn": "“su madre, el 1 de febrero de 1112, le cedió solemnemente todos sus dominios” “En enero de 1113, Dulce hizo donación inter vivos, confiando todos sus derechos sobre la herencia paterna y materna a su marido.”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER4BAR:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer IV»",
+    "url": "https://historia-hispanica.rah.es/biografias/37064-ramon-berenguer-iv",
+    "locator": "«6.VIII.1162. Conde de Barcelona (1131-1162) y de Provenza (1155-1157), Príncipe de Aragón (1137- 1162).» «Hijo de Ramón Berenguer III y de Dulce de Provenza»",
+    "locatorEn": "“6.VIII.1162. Conde de Barcelona (1131-1162) y de Provenza (1155-1157), Príncipe de Aragón (1137- 1162).” “Hijo de Ramón Berenguer III y de Dulce de Provenza”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER4BAR:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer IV»",
+    "url": "https://historia-hispanica.rah.es/biografias/37064-ramon-berenguer-iv",
+    "locator": "«6.VIII.1162. Conde de Barcelona (1131-1162) y de Provenza (1155-1157), Príncipe de Aragón (1137- 1162).» «Hijo de Ramón Berenguer III y de Dulce de Provenza»",
+    "locatorEn": "“6.VIII.1162. Conde de Barcelona (1131-1162) y de Provenza (1155-1157), Príncipe de Aragón (1137- 1162).” “Hijo de Ramón Berenguer III y de Dulce de Provenza”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER4BAR:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer IV»",
+    "url": "https://historia-hispanica.rah.es/biografias/37064-ramon-berenguer-iv",
+    "locator": "«6.VIII.1162. Conde de Barcelona (1131-1162) y de Provenza (1155-1157), Príncipe de Aragón (1137- 1162).» «Hijo de Ramón Berenguer III y de Dulce de Provenza»",
+    "locatorEn": "“6.VIII.1162. Conde de Barcelona (1131-1162) y de Provenza (1155-1157), Príncipe de Aragón (1137- 1162).” “Hijo de Ramón Berenguer III y de Dulce de Provenza”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER4BAR:government:Condado de Barcelona:1131:1162:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer IV»",
+    "url": "https://historia-hispanica.rah.es/biografias/37064-ramon-berenguer-iv",
+    "locator": "«6.VIII.1162. Conde de Barcelona (1131-1162) y de Provenza (1155-1157), Príncipe de Aragón (1137- 1162).» «Hijo de Ramón Berenguer III y de Dulce de Provenza»",
+    "locatorEn": "“6.VIII.1162. Conde de Barcelona (1131-1162) y de Provenza (1155-1157), Príncipe de Aragón (1137- 1162).” “Hijo de Ramón Berenguer III y de Dulce de Provenza”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER4BAR:government:Aragón:1137:1162:Príncipe": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer IV»",
+    "url": "https://historia-hispanica.rah.es/biografias/37064-ramon-berenguer-iv",
+    "locator": "«6.VIII.1162. Conde de Barcelona (1131-1162) y de Provenza (1155-1157), Príncipe de Aragón (1137- 1162).» «Hijo de Ramón Berenguer III y de Dulce de Provenza»",
+    "locatorEn": "“6.VIII.1162. Conde de Barcelona (1131-1162) y de Provenza (1155-1157), Príncipe de Aragón (1137- 1162).” “Hijo de Ramón Berenguer III y de Dulce de Provenza”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER4BAR:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm",
+    "locator": "«RAMON BERENGUER [IV] de Barcelona (1113-San Dalmacio near Turin 6 Aug 1162»",
+    "locatorEn": "“RAMON BERENGUER [IV] de Barcelona (1113-San Dalmacio near Turin 6 Aug 1162”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER4BAR:spouse:PETRONILAARAG": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Petronila de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/36725-petronila-de-aragon",
+    "locator": "«Huesca, 11.VIII.1136 – ¿Barcelona?, 1173. Reina de los aragoneses y condesa de los barceloneses (1137-1164), esposa de Ramón Berenguer IV.» «Hija del rey de Aragón Ramiro II el Monje y de Inés de Poitiers»",
+    "locatorEn": "“Huesca, 11.VIII.1136 – ¿Barcelona?, 1173. Reina de los aragoneses y condesa de los barceloneses (1137-1164), esposa de Ramón Berenguer IV.” “Hija del rey de Aragón Ramiro II el Monje y de Inés de Poitiers”"
+   }
+  ]
+ },
+ "person:PETRONILAARAG:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Petronila de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/36725-petronila-de-aragon",
+    "locator": "«Huesca, 11.VIII.1136 – ¿Barcelona?, 1173. Reina de los aragoneses y condesa de los barceloneses (1137-1164), esposa de Ramón Berenguer IV.» «Hija del rey de Aragón Ramiro II el Monje y de Inés de Poitiers»",
+    "locatorEn": "“Huesca, 11.VIII.1136 – ¿Barcelona?, 1173. Reina de los aragoneses y condesa de los barceloneses (1137-1164), esposa de Ramón Berenguer IV.” “Hija del rey de Aragón Ramiro II el Monje y de Inés de Poitiers”"
+   }
+  ]
+ },
+ "person:PETRONILAARAG:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Petronila de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/36725-petronila-de-aragon",
+    "locator": "«Huesca, 11.VIII.1136 – ¿Barcelona?, 1173. Reina de los aragoneses y condesa de los barceloneses (1137-1164), esposa de Ramón Berenguer IV.» «Hija del rey de Aragón Ramiro II el Monje y de Inés de Poitiers»",
+    "locatorEn": "“Huesca, 11.VIII.1136 – ¿Barcelona?, 1173. Reina de los aragoneses y condesa de los barceloneses (1137-1164), esposa de Ramón Berenguer IV.” “Hija del rey de Aragón Ramiro II el Monje y de Inés de Poitiers”"
+   }
+  ]
+ },
+ "person:PETRONILAARAG:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Petronila de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/36725-petronila-de-aragon",
+    "locator": "«Huesca, 11.VIII.1136 – ¿Barcelona?, 1173. Reina de los aragoneses y condesa de los barceloneses (1137-1164), esposa de Ramón Berenguer IV.» «Hija del rey de Aragón Ramiro II el Monje y de Inés de Poitiers»",
+    "locatorEn": "“Huesca, 11.VIII.1136 – ¿Barcelona?, 1173. Reina de los aragoneses y condesa de los barceloneses (1137-1164), esposa de Ramón Berenguer IV.” “Hija del rey de Aragón Ramiro II el Monje y de Inés de Poitiers”"
+   }
+  ]
+ },
+ "person:PETRONILAARAG:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Petronila de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/36725-petronila-de-aragon",
+    "locator": "«Huesca, 11.VIII.1136 – ¿Barcelona?, 1173. Reina de los aragoneses y condesa de los barceloneses (1137-1164), esposa de Ramón Berenguer IV.» «Hija del rey de Aragón Ramiro II el Monje y de Inés de Poitiers»",
+    "locatorEn": "“Huesca, 11.VIII.1136 – ¿Barcelona?, 1173. Reina de los aragoneses y condesa de los barceloneses (1137-1164), esposa de Ramón Berenguer IV.” “Hija del rey de Aragón Ramiro II el Monje y de Inés de Poitiers”"
+   }
+  ]
+ },
+ "person:PETRONILAARAG:government:Aragón:1137:1164:Reina": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Petronila de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/36725-petronila-de-aragon",
+    "locator": "«Huesca, 11.VIII.1136 – ¿Barcelona?, 1173. Reina de los aragoneses y condesa de los barceloneses (1137-1164), esposa de Ramón Berenguer IV.» «Hija del rey de Aragón Ramiro II el Monje y de Inés de Poitiers»",
+    "locatorEn": "“Huesca, 11.VIII.1136 – ¿Barcelona?, 1173. Reina de los aragoneses y condesa de los barceloneses (1137-1164), esposa de Ramón Berenguer IV.” “Hija del rey de Aragón Ramiro II el Monje y de Inés de Poitiers”"
+   }
+  ]
+ },
+ "person:PETRONILAARAG:spouse:RAMONBERENGUER4BAR": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Petronila de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/36725-petronila-de-aragon",
+    "locator": "«Huesca, 11.VIII.1136 – ¿Barcelona?, 1173. Reina de los aragoneses y condesa de los barceloneses (1137-1164), esposa de Ramón Berenguer IV.» «Hija del rey de Aragón Ramiro II el Monje y de Inés de Poitiers»",
+    "locatorEn": "“Huesca, 11.VIII.1136 – ¿Barcelona?, 1173. Reina de los aragoneses y condesa de los barceloneses (1137-1164), esposa de Ramón Berenguer IV.” “Hija del rey de Aragón Ramiro II el Monje y de Inés de Poitiers”"
+   }
+  ]
+ },
+ "person:RAMIRO2ARAG:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramiro II de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/37046-ramiro-ii-de-aragon",
+    "locator": "«c. 1087 – San Pedro del Viejo (Huesca), 16.VIII.1157. Rey de Aragón.»",
+    "locatorEn": "“c. 1087 – San Pedro del Viejo (Huesca), 16.VIII.1157. Rey de Aragón.”"
+   }
+  ]
+ },
+ "person:RAMIRO2ARAG:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramiro II de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/37046-ramiro-ii-de-aragon",
+    "locator": "«c. 1087 – San Pedro del Viejo (Huesca), 16.VIII.1157. Rey de Aragón.»",
+    "locatorEn": "“c. 1087 – San Pedro del Viejo (Huesca), 16.VIII.1157. Rey de Aragón.”"
+   }
+  ]
+ },
+ "person:RAMIRO2ARAG:government:Aragón:1134:1137:Rey": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm",
+    "locator": "«He succeeded in 1134 as RAMIRO II “el Monje” King of Aragon, proclaimed king at Jaca.» «He conceded the government of Aragon 13 Nov 1137 to Ramón Berenguer IV Conde de Barcelona, betrothed to his infant daughter, but retained the title king[256].»",
+    "locatorEn": "“He succeeded in 1134 as RAMIRO II “el Monje” King of Aragon, proclaimed king at Jaca.” “He conceded the government of Aragon 13 Nov 1137 to Ramón Berenguer IV Conde de Barcelona, betrothed to his infant daughter, but retained the title king[256].”"
+   }
+  ]
+ },
+ "person:RAMIRO2ARAG:spouse:INESPOITOUARAG": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm",
+    "locator": "«AGNES [Mathilde] de Poitou, widow of AIMERY [VI] Vicomte de Thouars, daughter of GUILLAUME IX Duke of Aquitaine [GUILLAUME VII Comte de Poitou] & his second wife Philippa de Toulouse ([late 1103]-8 Mar [1160 or before]).»",
+    "locatorEn": "“AGNES [Mathilde] de Poitou, widow of AIMERY [VI] Vicomte de Thouars, daughter of GUILLAUME IX Duke of Aquitaine [GUILLAUME VII Comte de Poitou] & his second wife Philippa de Toulouse ([late 1103]-8 Mar [1160 or before]).”"
+   }
+  ]
+ },
+ "person:INESPOITOUARAG:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm",
+    "locator": "«AGNES [Mathilde] de Poitou, widow of AIMERY [VI] Vicomte de Thouars, daughter of GUILLAUME IX Duke of Aquitaine [GUILLAUME VII Comte de Poitou] & his second wife Philippa de Toulouse ([late 1103]-8 Mar [1160 or before]).»",
+    "locatorEn": "“AGNES [Mathilde] de Poitou, widow of AIMERY [VI] Vicomte de Thouars, daughter of GUILLAUME IX Duke of Aquitaine [GUILLAUME VII Comte de Poitou] & his second wife Philippa de Toulouse ([late 1103]-8 Mar [1160 or before]).”"
+   }
+  ]
+ },
+ "person:INESPOITOUARAG:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm",
+    "locator": "«AGNES [Mathilde] de Poitou, widow of AIMERY [VI] Vicomte de Thouars, daughter of GUILLAUME IX Duke of Aquitaine [GUILLAUME VII Comte de Poitou] & his second wife Philippa de Toulouse ([late 1103]-8 Mar [1160 or before]).»",
+    "locatorEn": "“AGNES [Mathilde] de Poitou, widow of AIMERY [VI] Vicomte de Thouars, daughter of GUILLAUME IX Duke of Aquitaine [GUILLAUME VII Comte de Poitou] & his second wife Philippa de Toulouse ([late 1103]-8 Mar [1160 or before]).”"
+   }
+  ]
+ },
+ "person:INESPOITOUARAG:spouse:RAMIRO2ARAG": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm",
+    "locator": "«AGNES [Mathilde] de Poitou, widow of AIMERY [VI] Vicomte de Thouars, daughter of GUILLAUME IX Duke of Aquitaine [GUILLAUME VII Comte de Poitou] & his second wife Philippa de Toulouse ([late 1103]-8 Mar [1160 or before]).»",
+    "locatorEn": "“AGNES [Mathilde] de Poitou, widow of AIMERY [VI] Vicomte de Thouars, daughter of GUILLAUME IX Duke of Aquitaine [GUILLAUME VII Comte de Poitou] & his second wife Philippa de Toulouse ([late 1103]-8 Mar [1160 or before]).”"
+   }
+  ]
+ },
+ "person:BERENGUERRAMONPROV:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Provence",
+    "url": "https://fmg.ac/Projects/MedLands/PROVENCE.htm",
+    "locator": "«BERENGUER RAMÓN de Barcelona ([1114]-murdered Melgueil Mar 1144).» «He succeeded his father in 1131 as BERENGER RAYMOND I Comte de Provence»",
+    "locatorEn": "“BERENGUER RAMÓN de Barcelona ([1114]-murdered Melgueil Mar 1144).” “He succeeded his father in 1131 as BERENGER RAYMOND I Comte de Provence”"
+   }
+  ]
+ },
+ "person:BERENGUERRAMONPROV:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Provence",
+    "url": "https://fmg.ac/Projects/MedLands/PROVENCE.htm",
+    "locator": "«BERENGUER RAMÓN de Barcelona ([1114]-murdered Melgueil Mar 1144).» «He succeeded his father in 1131 as BERENGER RAYMOND I Comte de Provence»",
+    "locatorEn": "“BERENGUER RAMÓN de Barcelona ([1114]-murdered Melgueil Mar 1144).” “He succeeded his father in 1131 as BERENGER RAYMOND I Comte de Provence”"
+   }
+  ]
+ },
+ "person:BERENGUERRAMONPROV:government:Provenza:1131:1144:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Provence",
+    "url": "https://fmg.ac/Projects/MedLands/PROVENCE.htm",
+    "locator": "«BERENGUER RAMÓN de Barcelona ([1114]-murdered Melgueil Mar 1144).» «He succeeded his father in 1131 as BERENGER RAYMOND I Comte de Provence»",
+    "locatorEn": "“BERENGUER RAMÓN de Barcelona ([1114]-murdered Melgueil Mar 1144).” “He succeeded his father in 1131 as BERENGER RAYMOND I Comte de Provence”"
+   }
+  ]
+ },
+ "person:BERENGUERRAMONPROV:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Provence",
+    "url": "https://fmg.ac/Projects/MedLands/PROVENCE.htm",
+    "locator": "«BERENGUER RAMÓN de Barcelona ([1114]-murdered Melgueil Mar 1144).» «He succeeded his father in 1131 as BERENGER RAYMOND I Comte de Provence»",
+    "locatorEn": "“BERENGUER RAMÓN de Barcelona ([1114]-murdered Melgueil Mar 1144).” “He succeeded his father in 1131 as BERENGER RAYMOND I Comte de Provence”"
+   }
+  ]
+ },
+ "person:BERENGUERRAMONPROV:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Provence",
+    "url": "https://fmg.ac/Projects/MedLands/PROVENCE.htm",
+    "locator": "«BERENGUER RAMÓN de Barcelona ([1114]-murdered Melgueil Mar 1144).» «He succeeded his father in 1131 as BERENGER RAYMOND I Comte de Provence»",
+    "locatorEn": "“BERENGUER RAMÓN de Barcelona ([1114]-murdered Melgueil Mar 1144).” “He succeeded his father in 1131 as BERENGER RAYMOND I Comte de Provence”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER2PROV:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Provence",
+    "url": "https://fmg.ac/Projects/MedLands/PROVENCE.htm",
+    "locator": "«RAYMOND BERENGER de Provence ([1140]-murdered Nice 1166).» «He succeeded his father 1144 as RAYMOND BERENGER II Comte de Provence»",
+    "locatorEn": "“RAYMOND BERENGER de Provence ([1140]-murdered Nice 1166).” “He succeeded his father 1144 as RAYMOND BERENGER II Comte de Provence”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER2PROV:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Provence",
+    "url": "https://fmg.ac/Projects/MedLands/PROVENCE.htm",
+    "locator": "«RAYMOND BERENGER de Provence ([1140]-murdered Nice 1166).» «He succeeded his father 1144 as RAYMOND BERENGER II Comte de Provence»",
+    "locatorEn": "“RAYMOND BERENGER de Provence ([1140]-murdered Nice 1166).” “He succeeded his father 1144 as RAYMOND BERENGER II Comte de Provence”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER2PROV:government:Provenza:1144:1166:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Provence",
+    "url": "https://fmg.ac/Projects/MedLands/PROVENCE.htm",
+    "locator": "«RAYMOND BERENGER de Provence ([1140]-murdered Nice 1166).» «He succeeded his father 1144 as RAYMOND BERENGER II Comte de Provence»",
+    "locatorEn": "“RAYMOND BERENGER de Provence ([1140]-murdered Nice 1166).” “He succeeded his father 1144 as RAYMOND BERENGER II Comte de Provence”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER2PROV:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Provence",
+    "url": "https://fmg.ac/Projects/MedLands/PROVENCE.htm",
+    "locator": "«RAYMOND BERENGER de Provence ([1140]-murdered Nice 1166).» «He succeeded his father 1144 as RAYMOND BERENGER II Comte de Provence»",
+    "locatorEn": "“RAYMOND BERENGER de Provence ([1140]-murdered Nice 1166).” “He succeeded his father 1144 as RAYMOND BERENGER II Comte de Provence”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER3PROV:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer IV de Provenza»",
+    "url": "https://historia-hispanica.rah.es/biografias/37065-ramon-berenguer-iv-de-provenza",
+    "locator": "«1159 – Montpellier (Francia), 5.IV.1181.» «Hijo segundo de Ramón Berenguer IV, conde de Barcelona, y de Petronila, reina de Aragón.» «Alfonso II cedió el gobierno de los territorios provenzales a su hermano Pedro (1168), conde de Cerdaña»",
+    "locatorEn": "“1159 – Montpellier (Francia), 5.IV.1181.” “Hijo segundo de Ramón Berenguer IV, conde de Barcelona, y de Petronila, reina de Aragón.” “Alfonso II cedió el gobierno de los territorios provenzales a su hermano Pedro (1168), conde de Cerdaña”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER3PROV:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer IV de Provenza»",
+    "url": "https://historia-hispanica.rah.es/biografias/37065-ramon-berenguer-iv-de-provenza",
+    "locator": "«1159 – Montpellier (Francia), 5.IV.1181.» «Hijo segundo de Ramón Berenguer IV, conde de Barcelona, y de Petronila, reina de Aragón.» «Alfonso II cedió el gobierno de los territorios provenzales a su hermano Pedro (1168), conde de Cerdaña»",
+    "locatorEn": "“1159 – Montpellier (Francia), 5.IV.1181.” “Hijo segundo de Ramón Berenguer IV, conde de Barcelona, y de Petronila, reina de Aragón.” “Alfonso II cedió el gobierno de los territorios provenzales a su hermano Pedro (1168), conde de Cerdaña”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER3PROV:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer IV de Provenza»",
+    "url": "https://historia-hispanica.rah.es/biografias/37065-ramon-berenguer-iv-de-provenza",
+    "locator": "«1159 – Montpellier (Francia), 5.IV.1181.» «Hijo segundo de Ramón Berenguer IV, conde de Barcelona, y de Petronila, reina de Aragón.» «Alfonso II cedió el gobierno de los territorios provenzales a su hermano Pedro (1168), conde de Cerdaña»",
+    "locatorEn": "“1159 – Montpellier (Francia), 5.IV.1181.” “Hijo segundo de Ramón Berenguer IV, conde de Barcelona, y de Petronila, reina de Aragón.” “Alfonso II cedió el gobierno de los territorios provenzales a su hermano Pedro (1168), conde de Cerdaña”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER3PROV:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer IV de Provenza»",
+    "url": "https://historia-hispanica.rah.es/biografias/37065-ramon-berenguer-iv-de-provenza",
+    "locator": "«1159 – Montpellier (Francia), 5.IV.1181.» «Hijo segundo de Ramón Berenguer IV, conde de Barcelona, y de Petronila, reina de Aragón.» «Alfonso II cedió el gobierno de los territorios provenzales a su hermano Pedro (1168), conde de Cerdaña»",
+    "locatorEn": "“1159 – Montpellier (Francia), 5.IV.1181.” “Hijo segundo de Ramón Berenguer IV, conde de Barcelona, y de Petronila, reina de Aragón.” “Alfonso II cedió el gobierno de los territorios provenzales a su hermano Pedro (1168), conde de Cerdaña”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER3PROV:government:Provenza:1168:1181:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer IV de Provenza»",
+    "url": "https://historia-hispanica.rah.es/biografias/37065-ramon-berenguer-iv-de-provenza",
+    "locator": "«1159 – Montpellier (Francia), 5.IV.1181.» «Hijo segundo de Ramón Berenguer IV, conde de Barcelona, y de Petronila, reina de Aragón.» «Alfonso II cedió el gobierno de los territorios provenzales a su hermano Pedro (1168), conde de Cerdaña»",
+    "locatorEn": "“1159 – Montpellier (Francia), 5.IV.1181.” “Hijo segundo de Ramón Berenguer IV, conde de Barcelona, y de Petronila, reina de Aragón.” “Alfonso II cedió el gobierno de los territorios provenzales a su hermano Pedro (1168), conde de Cerdaña”"
+   }
+  ]
+ },
+ "person:SANCHOPROV:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Sancho de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/2985-sancho-de-aragon",
+    "locator": "«Tercer hijo de Ramón Berenguer IV y de Petronila» «fue conde de Provenza entre 1181 y 1185» «s. m. s. xii – ?, 1223.»",
+    "locatorEn": "“Tercer hijo de Ramón Berenguer IV y de Petronila” “fue conde de Provenza entre 1181 y 1185” “s. m. s. xii – ?, 1223.”"
+   }
+  ]
+ },
+ "person:SANCHOPROV:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Sancho de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/2985-sancho-de-aragon",
+    "locator": "«Tercer hijo de Ramón Berenguer IV y de Petronila» «fue conde de Provenza entre 1181 y 1185» «s. m. s. xii – ?, 1223.»",
+    "locatorEn": "“Tercer hijo de Ramón Berenguer IV y de Petronila” “fue conde de Provenza entre 1181 y 1185” “s. m. s. xii – ?, 1223.”"
+   }
+  ]
+ },
+ "person:SANCHOPROV:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Sancho de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/2985-sancho-de-aragon",
+    "locator": "«Tercer hijo de Ramón Berenguer IV y de Petronila» «fue conde de Provenza entre 1181 y 1185» «s. m. s. xii – ?, 1223.»",
+    "locatorEn": "“Tercer hijo de Ramón Berenguer IV y de Petronila” “fue conde de Provenza entre 1181 y 1185” “s. m. s. xii – ?, 1223.”"
+   }
+  ]
+ },
+ "person:SANCHOPROV:government:Provenza:1181:1185:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Sancho de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/2985-sancho-de-aragon",
+    "locator": "«Tercer hijo de Ramón Berenguer IV y de Petronila» «fue conde de Provenza entre 1181 y 1185» «s. m. s. xii – ?, 1223.»",
+    "locatorEn": "“Tercer hijo de Ramón Berenguer IV y de Petronila” “fue conde de Provenza entre 1181 y 1185” “s. m. s. xii – ?, 1223.”"
+   }
+  ]
+ },
+ "person:GARSENDASABRAN:spouse:ALF2PROVENZA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Provence",
+    "url": "https://fmg.ac/Projects/MedLands/PROVENCE.htm",
+    "locator": "«m (Aix-en-Provence Jul 1193) GERSENDE de Sabran Ctss de Forcalquier, daughter of RAINON [I] de Sabran Seigneur du Caylar et d’Ansouis & his wife Gersende Ctss de Forcalquier»",
+    "locatorEn": "“m (Aix-en-Provence Jul 1193) GERSENDE de Sabran Ctss de Forcalquier, daughter of RAINON [I] de Sabran Seigneur du Caylar et d’Ansouis & his wife Gersende Ctss de Forcalquier”"
+   }
+  ]
+ },
+ "person:DULCEARAGPORT:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm",
+    "locator": "«Infanta doña DULCIA de Aragón ([1160]-Coimbra 1 Sep 1198, bur Church of the Cross Coimbra).»",
+    "locatorEn": "“Infanta doña DULCIA de Aragón ([1160]-Coimbra 1 Sep 1198, bur Church of the Cross Coimbra).”"
+   }
+  ]
+ },
+ "person:DULCEARAGPORT:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Dulcia de Barcelona»",
+    "url": "https://historia-hispanica.rah.es/biografias/14002-dulcia-de-barcelona",
+    "locator": "«Coímbra (Portugal), 1.IX.1198. Reina de Portugal.» «Hija de Ramón Berenguer IV, conde de Barcelona, y de su esposa Petronila, reina de Aragón.» «casó con Sancho I, rey de Portugal (1174)»",
+    "locatorEn": "“Coímbra (Portugal), 1.IX.1198. Reina de Portugal.” “Hija de Ramón Berenguer IV, conde de Barcelona, y de su esposa Petronila, reina de Aragón.” “casó con Sancho I, rey de Portugal (1174)”"
+   }
+  ]
+ },
+ "person:DULCEARAGPORT:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Dulcia de Barcelona»",
+    "url": "https://historia-hispanica.rah.es/biografias/14002-dulcia-de-barcelona",
+    "locator": "«Coímbra (Portugal), 1.IX.1198. Reina de Portugal.» «Hija de Ramón Berenguer IV, conde de Barcelona, y de su esposa Petronila, reina de Aragón.» «casó con Sancho I, rey de Portugal (1174)»",
+    "locatorEn": "“Coímbra (Portugal), 1.IX.1198. Reina de Portugal.” “Hija de Ramón Berenguer IV, conde de Barcelona, y de su esposa Petronila, reina de Aragón.” “casó con Sancho I, rey de Portugal (1174)”"
+   }
+  ]
+ },
+ "person:DULCEARAGPORT:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Dulcia de Barcelona»",
+    "url": "https://historia-hispanica.rah.es/biografias/14002-dulcia-de-barcelona",
+    "locator": "«Coímbra (Portugal), 1.IX.1198. Reina de Portugal.» «Hija de Ramón Berenguer IV, conde de Barcelona, y de su esposa Petronila, reina de Aragón.» «casó con Sancho I, rey de Portugal (1174)»",
+    "locatorEn": "“Coímbra (Portugal), 1.IX.1198. Reina de Portugal.” “Hija de Ramón Berenguer IV, conde de Barcelona, y de su esposa Petronila, reina de Aragón.” “casó con Sancho I, rey de Portugal (1174)”"
+   }
+  ]
+ },
+ "person:DULCEARAGPORT:spouse:SANCHO1PORT": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Dulcia de Barcelona»",
+    "url": "https://historia-hispanica.rah.es/biografias/14002-dulcia-de-barcelona",
+    "locator": "«Coímbra (Portugal), 1.IX.1198. Reina de Portugal.» «Hija de Ramón Berenguer IV, conde de Barcelona, y de su esposa Petronila, reina de Aragón.» «casó con Sancho I, rey de Portugal (1174)»",
+    "locatorEn": "“Coímbra (Portugal), 1.IX.1198. Reina de Portugal.” “Hija de Ramón Berenguer IV, conde de Barcelona, y de su esposa Petronila, reina de Aragón.” “casó con Sancho I, rey de Portugal (1174)”"
+   }
+  ]
+ },
+ "person:PEDRORIBAGORZA:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Pedro de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/2957-pedro-de-aragon",
+    "locator": "«Barcelona, 1305 – Pisa (Italia), 4.XI.1381.» «Octavo hijo de Jaime II y Blanca de Anjou (Nápoles)»",
+    "locatorEn": "“Barcelona, 1305 – Pisa (Italia), 4.XI.1381.” “Octavo hijo de Jaime II y Blanca de Anjou (Nápoles)”"
+   }
+  ]
+ },
+ "person:PEDRORIBAGORZA:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Pedro de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/2957-pedro-de-aragon",
+    "locator": "«Barcelona, 1305 – Pisa (Italia), 4.XI.1381.» «Octavo hijo de Jaime II y Blanca de Anjou (Nápoles)»",
+    "locatorEn": "“Barcelona, 1305 – Pisa (Italia), 4.XI.1381.” “Octavo hijo de Jaime II y Blanca de Anjou (Nápoles)”"
+   }
+  ]
+ },
+ "person:PEDRORIBAGORZA:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Pedro de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/2957-pedro-de-aragon",
+    "locator": "«Barcelona, 1305 – Pisa (Italia), 4.XI.1381.» «Octavo hijo de Jaime II y Blanca de Anjou (Nápoles)»",
+    "locatorEn": "“Barcelona, 1305 – Pisa (Italia), 4.XI.1381.” “Octavo hijo de Jaime II y Blanca de Anjou (Nápoles)”"
+   }
+  ]
+ },
+ "person:PEDRORIBAGORZA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Pedro de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/2957-pedro-de-aragon",
+    "locator": "«Barcelona, 1305 – Pisa (Italia), 4.XI.1381.» «Octavo hijo de Jaime II y Blanca de Anjou (Nápoles)»",
+    "locatorEn": "“Barcelona, 1305 – Pisa (Italia), 4.XI.1381.” “Octavo hijo de Jaime II y Blanca de Anjou (Nápoles)”"
+   }
+  ]
+ },
+ "person:PEDRORIBAGORZA:spouse:JUANAFOIXRIB": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm",
+    "locator": "«m (Castellón de Ampurias May 1331) JEANNE de Foix, daughter of GASTON I Comte de Foix & his wife Jeanne d'Artois [Capet] (-before 9 May 1348).»",
+    "locatorEn": "“m (Castellón de Ampurias May 1331) JEANNE de Foix, daughter of GASTON I Comte de Foix & his wife Jeanne d'Artois [Capet] (-before 9 May 1348).”"
+   }
+  ]
+ },
+ "person:JUANAFOIXRIB:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm",
+    "locator": "«m (Castellón de Ampurias May 1331) JEANNE de Foix, daughter of GASTON I Comte de Foix & his wife Jeanne d'Artois [Capet] (-before 9 May 1348).»",
+    "locatorEn": "“m (Castellón de Ampurias May 1331) JEANNE de Foix, daughter of GASTON I Comte de Foix & his wife Jeanne d'Artois [Capet] (-before 9 May 1348).”"
+   }
+  ]
+ },
+ "person:JUANAFOIXRIB:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm",
+    "locator": "«m (Castellón de Ampurias May 1331) JEANNE de Foix, daughter of GASTON I Comte de Foix & his wife Jeanne d'Artois [Capet] (-before 9 May 1348).»",
+    "locatorEn": "“m (Castellón de Ampurias May 1331) JEANNE de Foix, daughter of GASTON I Comte de Foix & his wife Jeanne d'Artois [Capet] (-before 9 May 1348).”"
+   }
+  ]
+ },
+ "person:JUANAFOIXRIB:spouse:PEDRORIBAGORZA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm",
+    "locator": "«m (Castellón de Ampurias May 1331) JEANNE de Foix, daughter of GASTON I Comte de Foix & his wife Jeanne d'Artois [Capet] (-before 9 May 1348).»",
+    "locatorEn": "“m (Castellón de Ampurias May 1331) JEANNE de Foix, daughter of GASTON I Comte de Foix & his wife Jeanne d'Artois [Capet] (-before 9 May 1348).”"
+   }
+  ]
+ },
+ "person:CONSTANZAARAGSIC:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Constanza de Aragón (V)»",
+    "url": "https://historia-hispanica.rah.es/biografias/12359-constanza-de-aragon-v",
+    "locator": "«c. 1340 – 1363. Infanta de Aragón y reina de Sicilia (1361-1363).» «Hija de Pedro el Ceremonioso de Aragón y de María de Navarra.»",
+    "locatorEn": "“c. 1340 – 1363. Infanta de Aragón y reina de Sicilia (1361-1363).” “Hija de Pedro el Ceremonioso de Aragón y de María de Navarra.”"
+   }
+  ]
+ },
+ "person:CONSTANZAARAGSIC:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Constanza de Aragón (V)»",
+    "url": "https://historia-hispanica.rah.es/biografias/12359-constanza-de-aragon-v",
+    "locator": "«c. 1340 – 1363. Infanta de Aragón y reina de Sicilia (1361-1363).» «Hija de Pedro el Ceremonioso de Aragón y de María de Navarra.»",
+    "locatorEn": "“c. 1340 – 1363. Infanta de Aragón y reina de Sicilia (1361-1363).” “Hija de Pedro el Ceremonioso de Aragón y de María de Navarra.”"
+   }
+  ]
+ },
+ "person:CONSTANZAARAGSIC:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Constanza de Aragón (V)»",
+    "url": "https://historia-hispanica.rah.es/biografias/12359-constanza-de-aragon-v",
+    "locator": "«c. 1340 – 1363. Infanta de Aragón y reina de Sicilia (1361-1363).» «Hija de Pedro el Ceremonioso de Aragón y de María de Navarra.»",
+    "locatorEn": "“c. 1340 – 1363. Infanta de Aragón y reina de Sicilia (1361-1363).” “Hija de Pedro el Ceremonioso de Aragón y de María de Navarra.”"
+   }
+  ]
+ },
+ "person:CONSTANZAARAGSIC:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Constanza de Aragón (V)»",
+    "url": "https://historia-hispanica.rah.es/biografias/12359-constanza-de-aragon-v",
+    "locator": "«c. 1340 – 1363. Infanta de Aragón y reina de Sicilia (1361-1363).» «Hija de Pedro el Ceremonioso de Aragón y de María de Navarra.»",
+    "locatorEn": "“c. 1340 – 1363. Infanta de Aragón y reina de Sicilia (1361-1363).” “Hija de Pedro el Ceremonioso de Aragón y de María de Navarra.”"
+   }
+  ]
+ },
+ "person:CONSTANZAARAGSIC:spouse:FEDERICO3SIC": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Constanza de Aragón (V)»",
+    "url": "https://historia-hispanica.rah.es/biografias/12359-constanza-de-aragon-v",
+    "locator": "«c. 1340 – 1363. Infanta de Aragón y reina de Sicilia (1361-1363).» «Hija de Pedro el Ceremonioso de Aragón y de María de Navarra.»",
+    "locatorEn": "“c. 1340 – 1363. Infanta de Aragón y reina de Sicilia (1361-1363).” “Hija de Pedro el Ceremonioso de Aragón y de María de Navarra.”"
+   }
+  ]
+ },
+ "person:ISABELARAGURGEL:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm",
+    "locator": "«Infanta doña ISABEL de Aragón (Jan 1377-Alcolea del Cinca 7 Nov 1424).» «m (Valencia 29 Jul 1407) JAIME de Urgel, son of PEDRO de Aragón Conde de Urgel & his second wife Margherita di Monferrato»",
+    "locatorEn": "“Infanta doña ISABEL de Aragón (Jan 1377-Alcolea del Cinca 7 Nov 1424).” “m (Valencia 29 Jul 1407) JAIME de Urgel, son of PEDRO de Aragón Conde de Urgel & his second wife Margherita di Monferrato”"
+   }
+  ]
+ },
+ "person:ISABELARAGURGEL:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm",
+    "locator": "«Infanta doña ISABEL de Aragón (Jan 1377-Alcolea del Cinca 7 Nov 1424).» «m (Valencia 29 Jul 1407) JAIME de Urgel, son of PEDRO de Aragón Conde de Urgel & his second wife Margherita di Monferrato»",
+    "locatorEn": "“Infanta doña ISABEL de Aragón (Jan 1377-Alcolea del Cinca 7 Nov 1424).” “m (Valencia 29 Jul 1407) JAIME de Urgel, son of PEDRO de Aragón Conde de Urgel & his second wife Margherita di Monferrato”"
+   }
+  ]
+ },
+ "person:ISABELARAGURGEL:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Isabel de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/2865-isabel-de-aragon",
+    "locator": "«Hija primogénita de Pedro IV y Sibila de Fortiá»",
+    "locatorEn": "“Hija primogénita de Pedro IV y Sibila de Fortiá”"
+   }
+  ]
+ },
+ "person:ISABELARAGURGEL:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Isabel de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/2865-isabel-de-aragon",
+    "locator": "«Hija primogénita de Pedro IV y Sibila de Fortiá»",
+    "locatorEn": "“Hija primogénita de Pedro IV y Sibila de Fortiá”"
+   }
+  ]
+ },
+ "person:ISABELARAGURGEL:spouse:JAIME2URGEL": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm",
+    "locator": "«Infanta doña ISABEL de Aragón (Jan 1377-Alcolea del Cinca 7 Nov 1424).» «m (Valencia 29 Jul 1407) JAIME de Urgel, son of PEDRO de Aragón Conde de Urgel & his second wife Margherita di Monferrato»",
+    "locatorEn": "“Infanta doña ISABEL de Aragón (Jan 1377-Alcolea del Cinca 7 Nov 1424).” “m (Valencia 29 Jul 1407) JAIME de Urgel, son of PEDRO de Aragón Conde de Urgel & his second wife Margherita di Monferrato”"
+   }
+  ]
+ },
+ "person:ALF2AR:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer IV»",
+    "url": "https://historia-hispanica.rah.es/biografias/37064-ramon-berenguer-iv",
+    "locator": "«dejando como heredero al que fue Alfonso II de Aragón»",
+    "locatorEn": "“dejando como heredero al que fue Alfonso II de Aragón”"
+   }
+  ]
+ },
+ "person:ALF2AR:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Petronila de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/36725-petronila-de-aragon",
+    "locator": "«en la persona del descendiente de dicho enlace esponsalicio, Alfonso II el Casto o el Trovador»",
+    "locatorEn": "“en la persona del descendiente de dicho enlace esponsalicio, Alfonso II el Casto o el Trovador”"
+   }
+  ]
+ },
+ "person:ALF2AR:government:Condado de Barcelona:1162:1196:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm",
+    "locator": "«He succeeded his father in 1162 as RAMÓN Conde de Barcelona, Girona, Osona, Besalú, Cerdagne/Cerdaña and Roussillon.»",
+    "locatorEn": "“He succeeded his father in 1162 as RAMÓN Conde de Barcelona, Girona, Osona, Besalú, Cerdagne/Cerdaña and Roussillon.”"
+   }
+  ]
+ },
+ "person:ALF2PROVENZA:spouse:GARSENDASABRAN": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Provence",
+    "url": "https://fmg.ac/Projects/MedLands/PROVENCE.htm",
+    "locator": "«m (Aix-en-Provence Jul 1193) GERSENDE de Sabran Ctss de Forcalquier, daughter of RAINON [I] de Sabran Seigneur du Caylar et d’Ansouis & his wife Gersende Ctss de Forcalquier»",
+    "locatorEn": "“m (Aix-en-Provence Jul 1193) GERSENDE de Sabran Ctss de Forcalquier, daughter of RAINON [I] de Sabran Seigneur du Caylar et d’Ansouis & his wife Gersende Ctss de Forcalquier”"
+   }
+  ]
+ },
+ "person:RAMONBERENGUER4PROV:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Provence",
+    "url": "https://fmg.ac/Projects/MedLands/PROVENCE.htm",
+    "locator": "«RAYMOND BERENGER de Provence, son of ALPHONSE II Comte de Provence [Aragon-Barcelona] & his wife Gersende de Sabran Ctss de Forcalquier»",
+    "locatorEn": "“RAYMOND BERENGER de Provence, son of ALPHONSE II Comte de Provence [Aragon-Barcelona] & his wife Gersende de Sabran Ctss de Forcalquier”"
+   }
+  ]
+ },
+ "person:SANCHO1PORT:spouse:DULCEARAGPORT": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Dulcia de Barcelona»",
+    "url": "https://historia-hispanica.rah.es/biografias/14002-dulcia-de-barcelona",
+    "locator": "«Coímbra (Portugal), 1.IX.1198. Reina de Portugal.» «Hija de Ramón Berenguer IV, conde de Barcelona, y de su esposa Petronila, reina de Aragón.» «casó con Sancho I, rey de Portugal (1174)»",
+    "locatorEn": "“Coímbra (Portugal), 1.IX.1198. Reina de Portugal.” “Hija de Ramón Berenguer IV, conde de Barcelona, y de su esposa Petronila, reina de Aragón.” “casó con Sancho I, rey de Portugal (1174)”"
+   }
+  ]
+ },
+ "person:ALFONSO2PORT:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Dulcia de Barcelona»",
+    "url": "https://historia-hispanica.rah.es/biografias/14002-dulcia-de-barcelona",
+    "locator": "«el heredero de la Corona portuguesa, Alfonso II (1185)»",
+    "locatorEn": "“el heredero de la Corona portuguesa, Alfonso II (1185)”"
+   }
+  ]
+ },
+ "person:BERENGPORTDEN:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Dulcia de Barcelona»",
+    "url": "https://historia-hispanica.rah.es/biografias/14002-dulcia-de-barcelona",
+    "locator": "«Blanca (1192) y Berenguela (1195)»",
+    "locatorEn": "“Blanca (1192) y Berenguela (1195)”"
+   }
+  ]
+ },
+ "person:LEONORARAGCYP:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm",
+    "locator": "«LEONOR de Aragón ([1334]-Barcelona 26 Dec 1417).» «Her parentage is confirmed by a later passage in the Chronicle of Amadi which records that the father of the queen \"fra Piero di Aragona\" presented letters to the Pope»",
+    "locatorEn": "“LEONOR de Aragón ([1334]-Barcelona 26 Dec 1417).” “Her parentage is confirmed by a later passage in the Chronicle of Amadi which records that the father of the queen \"fra Piero di Aragona\" presented letters to the Pope”"
+   }
+  ]
+ },
+ "person:LEONORARAGCYP:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm",
+    "locator": "«LEONOR de Aragón ([1334]-Barcelona 26 Dec 1417).» «Her parentage is confirmed by a later passage in the Chronicle of Amadi which records that the father of the queen \"fra Piero di Aragona\" presented letters to the Pope»",
+    "locatorEn": "“LEONOR de Aragón ([1334]-Barcelona 26 Dec 1417).” “Her parentage is confirmed by a later passage in the Chronicle of Amadi which records that the father of the queen \"fra Piero di Aragona\" presented letters to the Pope”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm",
+    "locator": "«m (Castellón de Ampurias May 1331) JEANNE de Foix, daughter of GASTON I Comte de Foix & his wife Jeanne d'Artois [Capet] (-before 9 May 1348).»",
+    "locatorEn": "“m (Castellón de Ampurias May 1331) JEANNE de Foix, daughter of GASTON I Comte de Foix & his wife Jeanne d'Artois [Capet] (-before 9 May 1348).”"
+   }
+  ]
+ },
+ "person:FEDERICO3SIC:spouse:CONSTANZAARAGSIC": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Constanza de Aragón (V)»",
+    "url": "https://historia-hispanica.rah.es/biografias/12359-constanza-de-aragon-v",
+    "locator": "«c. 1340 – 1363. Infanta de Aragón y reina de Sicilia (1361-1363).» «Hija de Pedro el Ceremonioso de Aragón y de María de Navarra.»",
+    "locatorEn": "“c. 1340 – 1363. Infanta de Aragón y reina de Sicilia (1361-1363).” “Hija de Pedro el Ceremonioso de Aragón y de María de Navarra.”"
+   }
+  ]
+ },
+ "person:MARIA1SIC:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «Constanza de Aragón (V)»",
+    "url": "https://historia-hispanica.rah.es/biografias/12359-constanza-de-aragon-v",
+    "locator": "«Pero el nacimiento de María, hija de Federico IV y de Constanza, en 1363»",
+    "locatorEn": "“Pero el nacimiento de María, hija de Federico IV y de Constanza, en 1363”"
+   }
+  ]
+ },
+ "person:JAIME2URGEL:spouse:ISABELARAGURGEL": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm",
+    "locator": "«Infanta doña ISABEL de Aragón (Jan 1377-Alcolea del Cinca 7 Nov 1424).» «m (Valencia 29 Jul 1407) JAIME de Urgel, son of PEDRO de Aragón Conde de Urgel & his second wife Margherita di Monferrato»",
+    "locatorEn": "“Infanta doña ISABEL de Aragón (Jan 1377-Alcolea del Cinca 7 Nov 1424).” “m (Valencia 29 Jul 1407) JAIME de Urgel, son of PEDRO de Aragón Conde de Urgel & his second wife Margherita di Monferrato”"
+   }
+  ]
+ },
+ "person:ISABURG:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm",
+    "locator": "«Infanta doña ISABEL de Aragón (Jan 1377-Alcolea del Cinca 7 Nov 1424).» «m (Valencia 29 Jul 1407) JAIME de Urgel, son of PEDRO de Aragón Conde de Urgel & his second wife Margherita di Monferrato»",
+    "locatorEn": "“Infanta doña ISABEL de Aragón (Jan 1377-Alcolea del Cinca 7 Nov 1424).” “m (Valencia 29 Jul 1407) JAIME de Urgel, son of PEDRO de Aragón Conde de Urgel & his second wife Margherita di Monferrato”"
+   }
+  ]
+ },
+ "person:LEONORSIC:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm",
+    "locator": "«m thirdly (Valencia 13 Jun 1349) LEONOR of Sicily, daughter of PIETRO II King of Sicily [Aragon] & his wife Elisabeth of Carinthia [Görz]»",
+    "locatorEn": "“m thirdly (Valencia 13 Jun 1349) LEONOR of Sicily, daughter of PIETRO II King of Sicily [Aragon] & his wife Elisabeth of Carinthia [Görz]”"
+   }
+  ]
+ },
+ "person:LEONORSIC:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm",
+    "locator": "«m thirdly (Valencia 13 Jun 1349) LEONOR of Sicily, daughter of PIETRO II King of Sicily [Aragon] & his wife Elisabeth of Carinthia [Görz]»",
+    "locatorEn": "“m thirdly (Valencia 13 Jun 1349) LEONOR of Sicily, daughter of PIETRO II King of Sicily [Aragon] & his wife Elisabeth of Carinthia [Görz]”"
+   }
+  ]
+ },
+ "person:MARIANAVARRA:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica, «María de Evreux y de Navarra»",
+    "url": "https://historia-hispanica.rah.es/biografias/28610-maria-de-evreux-y-de-navarra",
+    "locator": "«Evreux (Francia), 1326 – Valencia, 16.IV.1347. Reina de Aragón, infanta de Navarra.»",
+    "locatorEn": "“Evreux (Francia), 1326 – Valencia, 16.IV.1347. Reina de Aragón, infanta de Navarra.”"
+   }
+  ]
+ }
+}

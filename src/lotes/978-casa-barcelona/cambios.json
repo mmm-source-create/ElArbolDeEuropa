@@ -1,0 +1,72 @@
+{
+ "ALF2AR": {
+  "padre": "RAMONBERENGUER4BAR",
+  "madre": "PETRONILAARAG",
+  "gobiernos": [
+   {
+    "territorio": "Aragón",
+    "desde": 1164,
+    "hasta": 1196,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Condado de Barcelona",
+    "desde": 1162,
+    "hasta": 1196,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "Heredó de su padre los condados catalanes en 1162; su madre le cedió Aragón en 1164."
+   }
+  ]
+ },
+ "ALF2PROVENZA": {
+  "conyuges": [
+   "GARSENDASABRAN"
+  ]
+ },
+ "RAMONBERENGUER4PROV": {
+  "madre": "GARSENDASABRAN"
+ },
+ "SANCHO1PORT": {
+  "conyuges": [
+   "DULCEARAGPORT"
+  ]
+ },
+ "ALFONSO2PORT": {
+  "madre": "DULCEARAGPORT"
+ },
+ "BERENGPORTDEN": {
+  "madre": "DULCEARAGPORT"
+ },
+ "LEONORARAGCYP": {
+  "padre": "PEDRORIBAGORZA",
+  "madre": "JUANAFOIXRIB"
+ },
+ "FEDERICO3SIC": {
+  "conyuges": [
+   "ANTONIABAUX",
+   "CONSTANZAARAGSIC"
+  ]
+ },
+ "MARIA1SIC": {
+  "madre": "CONSTANZAARAGSIC"
+ },
+ "JAIME2URGEL": {
+  "conyuges": [
+   "ISABELARAGURGEL"
+  ]
+ },
+ "ISABURG": {
+  "madre": "ISABELARAGURGEL"
+ },
+ "LEONORSIC": {
+  "padre": "PEDRO2SIC",
+  "madre": "ISABELCARINTIA"
+ },
+ "MARIANAVARRA": {
+  "nac": 1326
+ }
+}

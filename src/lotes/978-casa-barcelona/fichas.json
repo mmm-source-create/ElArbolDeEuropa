@@ -1,0 +1,961 @@
+{
+ "WIFREDO1BAR": {
+  "name": "Wilfred I of Barcelona",
+  "role": "Count of Barcelona",
+  "nickname": "the Hairy",
+  "aliases": [
+   "Wifredo el Velloso",
+   "Vifredo el Velloso",
+   "Guifré el Pilós",
+   "Wilfred the Hairy"
+  ],
+  "resumen": "Fundador de la casa de Barcelona. Conde de Urgel y Cerdaña desde hacia 870 y de Barcelona desde 878, repobló las tierras de Osona, fundó el monasterio de Ripoll y dejó los condados a sus hijos sin que interviniera el rey franco.",
+  "summary": "The founder of the house of Barcelona. Count of Urgell and Cerdanya from about 870 and of Barcelona from 878, he resettled the lands of Osona, founded the monastery of Ripoll and left the counties to his sons without the Frankish king stepping in.",
+  "refs": [
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Vifredo»",
+    "url": "https://historia-hispanica.rah.es/biografias/44815-vifredo"
+   },
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Los condados de la frontera",
+    "The counties of the frontier",
+    "Era hijo de Seniofredo, conde de Urgel y Cerdaña, de un linaje poderoso en Septimania. Carlos el Calvo le entregó hacia 870 esos dos condados. En 877 y 878 se enfrentó a Bernardo de Gotia, que se había rebelado contra el rey, y en el concilio de Troyes recibió los condados de Barcelona y Gerona que Bernardo perdió.",
+    "He was a son of Seniofred, Count of Urgell and Cerdanya, from a powerful lineage in Septimania. Charles the Bald gave him those two counties about 870. In 877 and 878 he opposed Bernard of Gothia, who had rebelled against the king, and at the Council of Troyes he received the counties of Barcelona and Girona that Bernard lost."
+   ],
+   [
+    "La herencia y la leyenda",
+    "Inheritance and legend",
+    "Con su esposa Guinidilda de Barcelona fundó las abadías de San Juan y de Santa María de Ripoll. Murió en 897 y sus hijos se repartieron los condados por herencia. La crónica de los condes, escrita en el siglo XII, le dio el sobrenombre de «el Velloso»; la historia de las cuatro barras pintadas con su sangre se publicó en 1551 y es legendaria.",
+    "With his wife Guinidilda of Barcelona he founded the abbeys of Sant Joan and Santa Maria de Ripoll. He died in 897 and his sons shared the counties by inheritance. The chronicle of the counts, written in the twelfth century, gave him the nickname “the Hairy”; the story of the four bars painted with his blood was published in 1551 and is a legend."
+   ]
+  ]
+ },
+ "GUINIDILDABAR": {
+  "name": "Guinidilda of Barcelona",
+  "role": "Countess consort of Barcelona",
+  "aliases": [
+   "Guinedilda",
+   "Winidilda"
+  ],
+  "resumen": "Esposa de Wifredo el Velloso y madre de los condes Wifredo Borrell y Suñer. Dotó con su marido el monasterio de San Juan, hoy San Juan de las Abadesas.",
+  "summary": "The wife of Wilfred the Hairy and the mother of Counts Wilfred Borrell and Sunyer. With her husband she endowed the monastery of Sant Joan, today Sant Joan de les Abadesses.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La condesa de San Juan",
+    "The countess of Sant Joan",
+    "Se casó con Wifredo I de Barcelona antes de junio de 875, cuando ambos dotaron el monasterio de San Juan, del que fue abadesa su hija Emma. Los documentos la llaman hija de un Seniofredo que tenía tierras en Ampurias. Una crónica posterior la hizo hija del conde de Flandes, noticia que Medieval Lands considera poco fiable. Murió entre agosto de 897 y febrero de 900.",
+    "She married Wilfred I of Barcelona before June 875, when the couple endowed the monastery of Sant Joan, where their daughter Emma became abbess. The charters call her the daughter of a Seniofred who held land in Empúries. A later chronicle made her a daughter of the Count of Flanders, which Medieval Lands considers unreliable. She died between August 897 and February 900."
+   ]
+  ]
+ },
+ "WIFREDO2BAR": {
+  "name": "Wilfred II Borrell of Barcelona",
+  "role": "Count of Barcelona",
+  "aliases": [
+   "Wifredo Borrell",
+   "Guifré Borrell",
+   "Wilfred Borrell"
+  ],
+  "resumen": "Hijo mayor de Wifredo el Velloso, gobernó Barcelona, Gerona y Osona de 897 a 911. Fue el último conde de Barcelona que acudió a rendir homenaje al rey de los francos.",
+  "summary": "The eldest son of Wilfred the Hairy, he ruled Barcelona, Girona and Osona from 897 to 911. He was the last Count of Barcelona who went in person to do homage to the king of the Franks.",
+  "refs": [
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Vifredo II Borrell I»",
+    "url": "https://historia-hispanica.rah.es/biografias/44814-vifredo-ii-borrell-i"
+   }
+  ],
+  "parts": [
+   [
+    "El primer heredero",
+    "The first heir",
+    "A la muerte de Wifredo I de Barcelona, en 897, sus hijos le sucedieron sin nombramiento del rey franco. En 899 Wifredo Borrell viajó a Tours-sur-Marne, juró fidelidad a Carlos el Simple y recibió tierras fiscales y derechos sobre la moneda de Osona. Tuvo dos hijas y ningún hijo varón, así que asoció al gobierno a su hermano Suñer de Barcelona, que heredó en 911. Fue enterrado en San Pablo del Campo, en Barcelona.",
+    "When Wilfred I of Barcelona died in 897 his sons succeeded him without being appointed by the Frankish king. In 899 Wilfred Borrell travelled to Tours-sur-Marne, swore loyalty to Charles the Simple and received crown lands and rights over the coinage of Osona. He had two daughters and no son, so he associated his brother Sunyer of Barcelona with his rule, and Sunyer inherited in 911. He was buried at Sant Pau del Camp in Barcelona."
+   ]
+  ]
+ },
+ "SUNERBAR": {
+  "name": "Sunyer of Barcelona",
+  "role": "Count of Barcelona",
+  "aliases": [
+   "Suniario",
+   "Suniario de Barcelona",
+   "Sunyer I"
+  ],
+  "resumen": "Hijo menor de Wifredo el Velloso, gobernó Barcelona, Gerona y Osona de 911 a 947 sin pedir nada al rey de los francos. Dejó el poder a sus hijos y se hizo monje.",
+  "summary": "The youngest son of Wilfred the Hairy, he ruled Barcelona, Girona and Osona from 911 to 947 without asking the king of the Franks for anything. He left power to his sons and became a monk.",
+  "refs": [
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Suniario»",
+    "url": "https://historia-hispanica.rah.es/biografias/43260-suniario"
+   },
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Riquilda de Barcelona»",
+    "url": "https://historia-hispanica.rah.es/biografias/38183-riquilda-de-barcelona"
+   }
+  ],
+  "parts": [
+   [
+    "Un gobierno sin rey",
+    "Ruling without a king",
+    "Era niño cuando murió Wifredo I de Barcelona, y su hermano Wifredo II Borrell de Barcelona lo hizo su heredero. Sus documentos no reconocieron a Raúl de Borgoña cuando este ocupó el trono franco, y tampoco prestó homenaje a Luis de Ultramar. Con su esposa Riquilda de Barcelona fundó el monasterio de San Pedro de las Puellas.",
+    "He was a child when Wilfred I of Barcelona died, and his brother Wilfred II Borrell of Barcelona made him his heir. His charters did not recognise Ralph of Burgundy when he took the Frankish throne, and he did no homage to Louis from Overseas either. With his wife Richilda of Barcelona he founded the monastery of Sant Pere de les Puel·les."
+   ],
+   [
+    "El retiro",
+    "Retirement",
+    "Su hijo mayor, Armengol, murió hacia 943 luchando contra los magiares en la Cerdaña. En 947 Suñer dejó los condados a sus hijos Mirón y Borrell II de Barcelona y se retiró, probablemente, al monasterio de La Grassa, en Languedoc. La Real Academia de la Historia sitúa su muerte en octubre de 950; Medieval Lands da el año 954.",
+    "His eldest son, Ermengol, died about 943 fighting the Magyars in Cerdanya. In 947 Sunyer left the counties to his sons Miró and Borrell II of Barcelona and retired, probably, to the monastery of Lagrasse in Languedoc. The Real Academia de la Historia places his death in October 950; Medieval Lands gives 954."
+   ]
+  ]
+ },
+ "RIQUILDABAR": {
+  "name": "Richilda of Barcelona",
+  "role": "Countess consort of Barcelona",
+  "aliases": [
+   "Riquilda",
+   "Richilda de Barcelona"
+  ],
+  "resumen": "Esposa del conde Suñer de Barcelona y madre de Borrell II. Promovió la fundación de San Pedro de las Puellas y de Santa Cecilia de Montserrat.",
+  "summary": "The wife of Count Sunyer of Barcelona and the mother of Borrell II. She promoted the foundation of Sant Pere de les Puel·les and Santa Cecília de Montserrat.",
+  "refs": [
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Riquilda de Barcelona»",
+    "url": "https://historia-hispanica.rah.es/biografias/38183-riquilda-de-barcelona"
+   }
+  ],
+  "parts": [
+   [
+    "Fundadora de monasterios",
+    "A founder of monasteries",
+    "Se casó con Suñer de Barcelona hacia 917–923 y aparece a menudo a su lado en los actos de gobierno. Impulsó el monasterio de San Pedro de las Puellas, para las jóvenes nobles de Barcelona, y apoyó a Cesáreo en la fundación de Santa Cecilia de Montserrat, consagrada en 945. Cuando su marido se hizo monje, en 947, siguió haciendo donaciones por el alma de su familia. Fue madre de Borrell II de Barcelona.",
+    "She married Sunyer of Barcelona about 917–923 and often appears at his side in acts of government. She supported the monastery of Sant Pere de les Puel·les, for the young noblewomen of Barcelona, and helped Cesari to found Santa Cecília de Montserrat, consecrated in 945. When her husband became a monk in 947 she went on making donations for the souls of her family. She was the mother of Borrell II of Barcelona."
+   ]
+  ]
+ },
+ "BORRELL2BAR": {
+  "name": "Borrell II of Barcelona",
+  "role": "Count of Barcelona and Urgell",
+  "aliases": [
+   "Borrell II",
+   "Borrell II de Urgel"
+  ],
+  "resumen": "Conde de Barcelona, Gerona, Osona y Urgel. Buscó el apoyo de Roma y la paz con Córdoba, y vio cómo Almanzor saqueaba Barcelona en 985.",
+  "summary": "Count of Barcelona, Girona, Osona and Urgell. He sought the support of Rome and peace with Córdoba, and saw Almanzor sack Barcelona in 985.",
+  "refs": [
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Borrell II»",
+    "url": "https://historia-hispanica.rah.es/biografias/7950-borrell-ii"
+   }
+  ],
+  "parts": [
+   [
+    "Entre Roma y Córdoba",
+    "Between Rome and Córdoba",
+    "Hijo de Suñer de Barcelona, gobernó desde 947 con su hermano Mirón y desde 966 en solitario. En 948 heredó Urgel de su tío Sunifredo. En 970 viajó a Roma con el obispo Atón de Vic y con Gerberto de Aurillac, el futuro papa Silvestre II, para pedir que Vic fuera sede metropolitana y sus obispados dejaran de depender de Narbona.",
+    "A son of Sunyer of Barcelona, he ruled from 947 with his brother Miró and from 966 alone. In 948 he inherited Urgell from his uncle Sunifred. In 970 he travelled to Rome with Bishop Ató of Vic and Gerbert of Aurillac, the future Pope Sylvester II, to ask for Vic to become a metropolitan see so that his bishoprics would no longer depend on Narbonne."
+   ],
+   [
+    "El saqueo de 985",
+    "The sack of 985",
+    "En julio de 985 Almanzor tomó y saqueó Barcelona. La historia de que Borrell murió en el asedio es falsa: vivió varios años más. La Real Academia de la Historia sitúa su muerte después de septiembre de 992 y Medieval Lands en 993. Dejó Barcelona, Gerona y Osona a Ramón Borrell de Barcelona, y Urgel a Armengol.",
+    "In July 985 Almanzor took and sacked Barcelona. The story that Borrell died in the siege is false: he lived for several more years. The Real Academia de la Historia places his death after September 992 and Medieval Lands in 993. He left Barcelona, Girona and Osona to Ramon Borrell of Barcelona, and Urgell to Ermengol."
+   ]
+  ]
+ },
+ "LEDGARDABAR": {
+  "name": "Ledgarda of Rouergue",
+  "role": "Countess consort of Barcelona",
+  "aliases": [
+   "Letgarda de Roergue",
+   "Ledgarda",
+   "Letgarda de Tolosa"
+  ],
+  "resumen": "Primera esposa de Borrell II de Barcelona. Con ella la casa condal empezó a buscar alianzas matrimoniales al norte de los Pirineos.",
+  "summary": "The first wife of Borrell II of Barcelona. With her the comital house began to seek marriage alliances north of the Pyrenees.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm"
+   },
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Borrell II»",
+    "url": "https://historia-hispanica.rah.es/biografias/7950-borrell-ii"
+   }
+  ],
+  "parts": [
+   [
+    "Una alianza ultrapirenaica",
+    "An alliance beyond the Pyrenees",
+    "Según la Real Academia de la Historia, era hija del conde Ramón de Rouergue y se casó con Borrell II de Barcelona en 967. Medieval Lands advierte de que su filiación no consta en los documentos. Fue madre de Ramón Borrell de Barcelona y de Armengol I de Urgel. Vivía aún en abril de 980.",
+    "According to the Real Academia de la Historia, she was a daughter of Count Raymond of Rouergue and married Borrell II of Barcelona in 967. Medieval Lands warns that no charter records her parentage. She was the mother of Ramon Borrell of Barcelona and of Ermengol I of Urgell. She was still alive in April 980."
+   ]
+  ]
+ },
+ "RAMONBORRELLBAR": {
+  "name": "Ramon Borrell of Barcelona",
+  "role": "Count of Barcelona",
+  "aliases": [
+   "Ramón Borrell",
+   "Ramon Borrell I"
+  ],
+  "resumen": "Conde de Barcelona, Gerona y Osona. En 1010 llevó un ejército catalán hasta Córdoba y la saqueó, veinticinco años después del saqueo de Barcelona por Almanzor.",
+  "summary": "Count of Barcelona, Girona and Osona. In 1010 he led a Catalan army to Córdoba and sacked it, twenty-five years after Almanzor had sacked Barcelona.",
+  "refs": [
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Ramón Borrell»",
+    "url": "https://historia-hispanica.rah.es/biografias/37068-ramon-borrell"
+   },
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm"
+   },
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Ermesinda de Carcasona»",
+    "url": "https://historia-hispanica.rah.es/biografias/14650-ermesinda-de-carcasona"
+   }
+  ],
+  "parts": [
+   [
+    "De la defensa al ataque",
+    "From defence to attack",
+    "Hijo de Borrell II de Barcelona y de Ledgarda de Rouergue, soportó al principio los ataques de Almanzor y de su hijo. La guerra civil del califato cambió la situación: en 1010 intervino a favor de Muhammad al-Mahdi, entró en Córdoba con los condes de Urgel y Besalú y volvió con un gran botín, aunque su hermano Armengol murió en la campaña.",
+    "A son of Borrell II of Barcelona and Ledgarda of Rouergue, he at first endured the attacks of Almanzor and his son. The civil war in the caliphate changed the situation: in 1010 he intervened in favour of Muhammad al-Mahdi, entered Córdoba with the counts of Urgell and Besalú and returned with great plunder, although his brother Ermengol died on the campaign."
+   ],
+   [
+    "La alianza castellana",
+    "The Castilian alliance",
+    "En 1015 y 1016 ocupó castillos más allá de Balaguer y pactó en Zaragoza con Sancho García de Castilla la boda de sus hijos, Berenguer Ramón I de Barcelona y Sancha de Castilla. Murió en 1017; la Real Academia de la Historia da el 8 de septiembre y Medieval Lands el 25 de febrero. Su viuda, Ermesinda de Carcasona, gobernó en nombre del heredero.",
+    "In 1015 and 1016 he took castles beyond Balaguer and agreed in Zaragoza with Sancho García of Castile the marriage of their children, Berenguer Ramon I of Barcelona and Sancha of Castile. He died in 1017; the Real Academia de la Historia gives 8 September and Medieval Lands 25 February. His widow, Ermesinde of Carcassonne, ruled for the heir."
+   ]
+  ]
+ },
+ "ERMESINDACARC": {
+  "name": "Ermesinde of Carcassonne",
+  "role": "Countess consort and regent of Barcelona",
+  "aliases": [
+   "Ermesenda de Carcasona",
+   "Ermessenda de Carcassona"
+  ],
+  "resumen": "Condesa de Barcelona y una de las gobernantes más poderosas de su tiempo. Rigió los condados durante la minoría de su hijo y la de su nieto, a lo largo de tres generaciones.",
+  "summary": "Countess of Barcelona and one of the most powerful rulers of her time. She governed the counties during the minorities of her son and her grandson, over three generations.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm"
+   },
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Ermesinda de Carcasona»",
+    "url": "https://historia-hispanica.rah.es/biografias/14650-ermesinda-de-carcasona"
+   }
+  ],
+  "parts": [
+   [
+    "La condesa que gobernó tres veces",
+    "The countess who ruled three times",
+    "Hija del conde Roger I de Carcasona, se casó con Ramón Borrell de Barcelona poco antes de 993 y lo acompañó en sus campañas. Al enviudar ejerció la tutela de su hijo Berenguer Ramón I de Barcelona hasta 1023, y no soltó el poder sin conflicto. Desde 1035 fue también tutora de su nieto Ramón Berenguer I de Barcelona.",
+    "A daughter of Count Roger I of Carcassonne, she married Ramon Borrell of Barcelona shortly before 993 and accompanied him on his campaigns. As a widow she was guardian of her son Berenguer Ramon I of Barcelona until 1023, and did not give up power without conflict. From 1035 she was also guardian of her grandson Ramon Berenguer I of Barcelona."
+   ],
+   [
+    "El pleito con su nieto",
+    "The dispute with her grandson",
+    "Se enfrentó a su nieto cuando este quiso prescindir de ella y, de nuevo, cuando se casó con Almodis de la Marca, matrimonio por el que la pareja fue excomulgada. En 1057 le vendió todos sus derechos sobre Barcelona, Gerona y Osona. Murió al año siguiente en Besora y está enterrada en la catedral de Gerona.",
+    "She clashed with her grandson when he wanted to do without her and again when he married Almodis of La Marche, a marriage for which the couple were excommunicated. In 1057 she sold him all her rights over Barcelona, Girona and Osona. She died the following year at Besora and is buried in Girona cathedral."
+   ]
+  ]
+ },
+ "BERENGUERRAMON1BAR": {
+  "name": "Berenguer Ramon I of Barcelona",
+  "role": "Count of Barcelona",
+  "nickname": "the Crooked",
+  "aliases": [
+   "Berenguer Ramón I",
+   "Berenguer Ramon el Corbat"
+  ],
+  "resumen": "Conde de Barcelona bajo la sombra de su madre, Ermesinda. En 1025 confirmó las libertades de los habitantes de Barcelona, Olérdola y el Penedés, y repartió los condados entre sus hijos.",
+  "summary": "Count of Barcelona in the shadow of his mother, Ermesinde. In 1025 he confirmed the liberties of the people of Barcelona, Olèrdola and the Penedès, and he divided the counties among his sons.",
+  "refs": [
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Berenguer Ramón I»",
+    "url": "https://historia-hispanica.rah.es/biografias/7125-berenguer-ramon-i"
+   },
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Paz con los vecinos",
+    "Peace with the neighbours",
+    "Heredó con unos doce años a Ramón Borrell de Barcelona. Ermesinda de Carcasona ejerció la tutela hasta 1023. Prefirió los pactos a la guerra: acordó amistad con Besalú y Cerdaña y recibió el homenaje del conde de Urgel. Se casó en primeras nupcias con Sancha de Castilla y en segundas con Guisla.",
+    "He was about twelve when he inherited from Ramon Borrell of Barcelona. Ermesinde of Carcassonne was his guardian until 1023. He preferred treaties to war: he agreed friendship with Besalú and Cerdanya and received the homage of the Count of Urgell. He married first Sancha of Castile and then Guisla."
+   ],
+   [
+    "La división de la herencia",
+    "Dividing the inheritance",
+    "Murió en 1035, antes de cumplir los treinta años. Su testamento repartía los condados entre tres hijos: Ramón Berenguer I de Barcelona recibió Barcelona y Gerona, Sancho las tierras de frontera del Penedés y Guillermo el condado de Osona. El primogénito reunió las tres partes antes de 1055.",
+    "He died in 1035, before he was thirty. His will divided the counties among three sons: Ramon Berenguer I of Barcelona received Barcelona and Girona, Sancho the frontier lands of the Penedès, and William the county of Osona. The eldest had reunited the three parts before 1055."
+   ]
+  ]
+ },
+ "SANCHACASTBAR": {
+  "name": "Sancha of Castile, Countess of Barcelona",
+  "role": "Countess consort of Barcelona",
+  "aliases": [
+   "Sancha Sánchez de Castilla"
+  ],
+  "resumen": "Hija del conde Sancho García de Castilla y primera esposa de Berenguer Ramón I de Barcelona. Fue la madre de Ramón Berenguer I el Viejo.",
+  "summary": "A daughter of Count Sancho García of Castile and the first wife of Berenguer Ramon I of Barcelona. She was the mother of Ramon Berenguer I the Old.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La alianza de Zaragoza",
+    "The alliance of Zaragoza",
+    "Su padre, el conde Sancho García de Castilla, y Ramón Borrell de Barcelona acordaron la boda en Zaragoza en 1016, y el matrimonio con Berenguer Ramón I de Barcelona se celebró hacia 1021. Entre 1021 y 1023 firmó con su marido actos de gobierno, lo que la enfrentó a su suegra, Ermesinda de Carcasona. Murió en junio de 1026 y fue enterrada en Ripoll.",
+    "Her father, Count Sancho García of Castile, and Ramon Borrell of Barcelona agreed the match in Zaragoza in 1016, and the marriage to Berenguer Ramon I of Barcelona took place about 1021. Between 1021 and 1023 she signed acts of government with her husband, which set her against her mother-in-law, Ermesinde of Carcassonne. She died in June 1026 and was buried at Ripoll."
+   ]
+  ]
+ },
+ "RAMONBERENGUER1BAR": {
+  "name": "Ramon Berenguer I of Barcelona",
+  "role": "Count of Barcelona",
+  "nickname": "the Old",
+  "aliases": [
+   "Ramón Berenguer el Viejo",
+   "Ramon Berenguer el Vell"
+  ],
+  "resumen": "El conde que rehízo el poder de Barcelona tras veinte años de revueltas nobiliarias. Compró Carcasona y Razès, cobró parias a los reinos taifas y promulgó normas que después se recogieron en los Usatges.",
+  "summary": "The count who rebuilt the power of Barcelona after twenty years of noble revolts. He bought Carcassonne and Razès, collected tribute from the taifa kingdoms and issued rules later gathered in the Usatges.",
+  "refs": [
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer I»",
+    "url": "https://historia-hispanica.rah.es/biografias/37061-ramon-berenguer-i"
+   },
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm"
+   },
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Almodis de la Marca»",
+    "url": "https://historia-hispanica.rah.es/biografias/2480-almodis-de-la-marca"
+   }
+  ],
+  "parts": [
+   [
+    "La crisis feudal",
+    "The feudal crisis",
+    "Hijo de Berenguer Ramón I de Barcelona, heredó en 1035 bajo la tutela de su abuela, Ermesinda de Carcasona. Desde 1040 se le enfrentó Mir Geribert, que se titulaba príncipe de Olérdola y no se sometió hasta 1059. El conde recuperó la autoridad comprando castillos y devolviéndolos en feudo a cambio de juramentos de fidelidad.",
+    "A son of Berenguer Ramon I of Barcelona, he inherited in 1035 under the guardianship of his grandmother, Ermesinde of Carcassonne. From 1040 he was opposed by Mir Geribert, who styled himself prince of Olèrdola and did not submit until 1059. The count recovered his authority by buying castles and granting them back as fiefs in return for oaths of loyalty."
+   ],
+   [
+    "Almodis y la herencia",
+    "Almodis and the inheritance",
+    "Repudió a su segunda esposa, Blanca, para casarse con Almodis de la Marca, y ambos fueron excomulgados. En 1071 la condesa murió a manos de Pedro Ramón, hijo del primer matrimonio, que perdió la herencia. Ramón Berenguer murió el 26 de mayo de 1076 y dejó los condados sin dividir a sus dos hijos, Ramón Berenguer II de Barcelona y Berenguer Ramón II de Barcelona.",
+    "He repudiated his second wife, Blanca, to marry Almodis of La Marche, and both were excommunicated. In 1071 the countess was killed by Peter Ramon, a son of the first marriage, who lost his inheritance. Ramon Berenguer died on 26 May 1076 and left the counties undivided to his two sons, Ramon Berenguer II of Barcelona and Berenguer Ramon II of Barcelona."
+   ]
+  ]
+ },
+ "ALMODISMARCA": {
+  "name": "Almodis of La Marche",
+  "role": "Countess consort of Barcelona",
+  "aliases": [
+   "Almodis de la Marche",
+   "Almodis de La Marca"
+  ],
+  "resumen": "Condesa de Barcelona, antes esposa de Hugo V de Lusignan y del conde Pons de Tolosa. Gobernó junto a Ramón Berenguer I y fue asesinada por su hijastro en 1071.",
+  "summary": "Countess of Barcelona, earlier the wife of Hugh V of Lusignan and of Count Pons of Toulouse. She governed beside Ramon Berenguer I and was murdered by her stepson in 1071.",
+  "refs": [
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Almodis de la Marca»",
+    "url": "https://historia-hispanica.rah.es/biografias/2480-almodis-de-la-marca"
+   },
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer I»",
+    "url": "https://historia-hispanica.rah.es/biografias/37061-ramon-berenguer-i"
+   }
+  ],
+  "parts": [
+   [
+    "Tres matrimonios",
+    "Three marriages",
+    "Hija del conde Bernardo de la Marca y de Amelia, se casó con Hugo V de Lusignan, que la repudió por parentesco, y con Pons de Tolosa, con quien tuvo a los condes Guillermo IV y Raimundo IV de Tolosa. En 1053 dejó Tolosa por Ramón Berenguer I de Barcelona. La boda les costó la excomunión, levantada en 1057 cuando Ermesinda de Carcasona llegó a un acuerdo con ellos.",
+    "A daughter of Count Bernard of La Marche and Amelia, she married Hugh V of Lusignan, who repudiated her for kinship, and Pons of Toulouse, with whom she had Counts William IV and Raymond IV of Toulouse. In 1053 she left Toulouse for Ramon Berenguer I of Barcelona. The marriage brought excommunication on both, lifted in 1057 when Ermesinde of Carcassonne came to terms with them."
+   ],
+   [
+    "La condesa y su muerte",
+    "The countess and her death",
+    "Firmó con su marido actos de gobierno y sus lazos familiares sirvieron a la política condal en el sur de Francia. Quiso que heredaran sus propios hijos, Ramón Berenguer II de Barcelona y Berenguer Ramón II de Barcelona. El 16 de octubre de 1071 la mató su hijastro Pedro Ramón, a quien el papa Gregorio VII impuso penitencia.",
+    "She signed acts of government with her husband, and her family ties served the count’s policy in the south of France. She wanted her own sons, Ramon Berenguer II of Barcelona and Berenguer Ramon II of Barcelona, to inherit. On 16 October 1071 she was killed by her stepson Peter Ramon, on whom Pope Gregory VII imposed penance."
+   ]
+  ]
+ },
+ "RAMONBERENGUER2BAR": {
+  "name": "Ramon Berenguer II of Barcelona",
+  "role": "Count of Barcelona",
+  "nickname": "the Towhead",
+  "aliases": [
+   "Ramón Berenguer Cap d’Estopes",
+   "Ramon Berenguer Cap d’Estopes"
+  ],
+  "resumen": "Conde de Barcelona junto con su hermano Berenguer Ramón II. Lo asesinaron en diciembre de 1082 cuando su hijo tenía pocas semanas, y la opinión general culpó a su hermano.",
+  "summary": "Count of Barcelona together with his brother Berenguer Ramon II. He was murdered in December 1082 when his son was a few weeks old, and general opinion blamed his brother.",
+  "refs": [
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer II»",
+    "url": "https://historia-hispanica.rah.es/biografias/37086-ramon-berenguer-ii"
+   },
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Un condado para dos",
+    "One county for two",
+    "Hijo de Ramón Berenguer I de Barcelona y de Almodis de la Marca, heredó en 1076 a medias con Berenguer Ramón II de Barcelona. Los hermanos no se entendieron: en 1079, con mediación del papa, se repartieron la ciudad, los castillos y las rentas, y acordaron alternarse cada seis meses en el palacio condal.",
+    "A son of Ramon Berenguer I of Barcelona and Almodis of La Marche, he inherited in 1076 jointly with Berenguer Ramon II of Barcelona. The brothers did not get on: in 1079, with papal mediation, they divided the city, the castles and the revenues, and agreed to take turns every six months in the comital palace."
+   ],
+   [
+    "El crimen de la Percha del Azor",
+    "The murder at the Hawk’s Perch",
+    "Se había casado en 1078 con Mafalda de Apulia, hija de Roberto Guiscardo. Su hijo Ramón Berenguer III de Barcelona nació en noviembre de 1082. En los primeros días de diciembre el conde fue asesinado en un lugar llamado la Percha del Azor, cerca de Gualba. Está enterrado en la catedral de Gerona.",
+    "In 1078 he had married Mafalda of Apulia, a daughter of Robert Guiscard. Their son Ramon Berenguer III of Barcelona was born in November 1082. In the first days of December the count was murdered at a place called the Hawk’s Perch, near Gualba. He is buried in Girona cathedral."
+   ]
+  ]
+ },
+ "MAFALDAAPULIA": {
+  "name": "Mafalda of Apulia",
+  "role": "Countess consort of Barcelona",
+  "aliases": [
+   "Mahalta de Apulia",
+   "Matilde de Apulia",
+   "Matilda of Apulia"
+  ],
+  "resumen": "Hija del normando Roberto Guiscardo y esposa de Ramón Berenguer II de Barcelona. Viuda a las pocas semanas de nacer su hijo, defendió sus derechos frente a Berenguer Ramón II.",
+  "summary": "A daughter of the Norman Robert Guiscard and the wife of Ramon Berenguer II of Barcelona. Widowed a few weeks after her son’s birth, she defended his rights against Berenguer Ramon II.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Una normanda en Barcelona",
+    "A Norman in Barcelona",
+    "Hija de Roberto Guiscardo, duque de Apulia y Calabria, y de Sikelgaita de Salerno, se casó en 1078 con Ramón Berenguer II de Barcelona. En Cataluña la llamaron Mahalta. Tras el asesinato de su marido contó con el apoyo del senescal Guillermo Ramón para proteger a su hijo, Ramón Berenguer III de Barcelona. Se volvió a casar con el vizconde Aimerico I de Narbona y vivía aún en junio de 1112.",
+    "A daughter of Robert Guiscard, Duke of Apulia and Calabria, and Sikelgaita of Salerno, she married Ramon Berenguer II of Barcelona in 1078. In Catalonia she was called Mahalta. After her husband’s murder she had the support of the seneschal William Ramon in protecting her son, Ramon Berenguer III of Barcelona. She married again, to Viscount Aimery I of Narbonne, and was still alive in June 1112."
+   ]
+  ]
+ },
+ "BERENGUERRAMON2BAR": {
+  "name": "Berenguer Ramon II of Barcelona",
+  "role": "Count of Barcelona",
+  "nickname": "the Fratricide",
+  "aliases": [
+   "Berenguer Ramon el Fratricida"
+  ],
+  "resumen": "Conde de Barcelona al que se atribuyó el asesinato de su hermano. El Cid lo derrotó y capturó en Tévar en 1090, y perdió el condado tras un duelo judicial.",
+  "summary": "The Count of Barcelona who was held responsible for his brother’s murder. El Cid defeated and captured him at Tévar in 1090, and he lost the county after a judicial duel.",
+  "refs": [
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Berenguer Ramón II»",
+    "url": "https://historia-hispanica.rah.es/biografias/7126-berenguer-ramon-ii"
+   },
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Bajo sospecha",
+    "Under suspicion",
+    "Hijo de Ramón Berenguer I de Barcelona, gobernó desde 1076 con su hermano Ramón Berenguer II de Barcelona. Cuando este murió asesinado, en 1082, parte de la nobleza lo acusó y ofreció sus castillos al rey de Castilla. En 1086 se llegó a un acuerdo: Berenguer Ramón sería tutor de su sobrino durante once años.",
+    "A son of Ramon Berenguer I of Barcelona, he ruled from 1076 with his brother Ramon Berenguer II of Barcelona. When his brother was murdered in 1082 part of the nobility accused him and offered their castles to the king of Castile. In 1086 an agreement was reached: Berenguer Ramon would be guardian of his nephew for eleven years."
+   ],
+   [
+    "Tévar y el final",
+    "Tévar and the end",
+    "Quiso extender su influencia a Valencia y chocó con el Cid, que lo venció en Tévar en 1090. En 1091 el papa Urbano II restableció el arzobispado de Tarragona y el conde se declaró su vasallo. En el invierno de 1096 a 1097 fue hallado culpable de fratricidio por combate judicial ante Alfonso VI. Murió poco después, en Tierra Santa. Le sucedió Ramón Berenguer III de Barcelona.",
+    "He tried to extend his influence to Valencia and clashed with El Cid, who beat him at Tévar in 1090. In 1091 Pope Urban II restored the archbishopric of Tarragona and the count declared himself the pope’s vassal. In the winter of 1096–1097 he was found guilty of fratricide by judicial combat before Alfonso VI. He died soon afterwards in the Holy Land. Ramon Berenguer III of Barcelona succeeded him."
+   ]
+  ]
+ },
+ "RAMONBERENGUER3BAR": {
+  "name": "Ramon Berenguer III of Barcelona",
+  "role": "Count of Barcelona and Provence",
+  "nickname": "the Great",
+  "aliases": [
+   "Ramón Berenguer el Grande",
+   "Ramon Berenguer el Gran"
+  ],
+  "resumen": "Conde de Barcelona y, por matrimonio, de Provenza. Unió Besalú y Cerdaña a sus condados, atacó Mallorca con la flota de Pisa e inició la restauración de Tarragona.",
+  "summary": "Count of Barcelona and, by marriage, of Provence. He joined Besalú and Cerdanya to his counties, attacked Mallorca with the fleet of Pisa and began the restoration of Tarragona.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm"
+   },
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer III»",
+    "url": "https://historia-hispanica.rah.es/biografias/37063-ramon-berenguer-iii"
+   },
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Provence",
+    "url": "https://fmg.ac/Projects/MedLands/PROVENCE.htm"
+   },
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Dulce de Provenza»",
+    "url": "https://historia-hispanica.rah.es/biografias/13977-dulce-de-provenza"
+   }
+  ],
+  "parts": [
+   [
+    "A ambos lados del Pirineo",
+    "On both sides of the Pyrenees",
+    "Nació el 11 de noviembre de 1082, pocas semanas antes del asesinato de su padre, Ramón Berenguer II de Barcelona. Se casó con María Rodríguez, hija del Cid; con Almodis; y en 1112 con Dulce de Provenza, que le llevó Provenza y tierras en Gévaudan, Millau y Rodez. En 1111 heredó Besalú y en 1117 Cerdaña. En 1125 se repartió Provenza con el conde de Tolosa.",
+    "He was born on 11 November 1082, a few weeks before the murder of his father, Ramon Berenguer II of Barcelona. He married María Rodríguez, a daughter of El Cid; Almodis; and, in 1112, Douce of Provence, who brought him Provence and lands in Gévaudan, Millau and Rodez. He inherited Besalú in 1111 and Cerdanya in 1117. In 1125 he divided Provence with the Count of Toulouse."
+   ],
+   [
+    "El mar y Tarragona",
+    "The sea and Tarragona",
+    "En 1114 y 1115 dirigió con Pisa una expedición que tomó Mallorca, aunque los almorávides la recuperaron enseguida. En 1118 empezó la restauración de Tarragona con el obispo Olegario. Murió el 19 de julio de 1131. Dejó los condados catalanes a Ramón Berenguer IV de Barcelona y Provenza a Berenguer Ramón I de Provenza.",
+    "In 1114 and 1115 he led, with Pisa, an expedition that took Mallorca, although the Almoravids soon recovered it. In 1118 the restoration of Tarragona began with Bishop Oleguer. He died on 19 July 1131. He left the Catalan counties to Ramon Berenguer IV of Barcelona and Provence to Berenguer Ramon I of Provence."
+   ]
+  ]
+ },
+ "DULCEPROVENZA": {
+  "name": "Douce of Provence",
+  "role": "Countess of Provence and countess consort of Barcelona",
+  "aliases": [
+   "Dulce I de Provenza",
+   "Dolça de Provença",
+   "Douce of Provence"
+  ],
+  "resumen": "Heredera de Provenza. Su matrimonio con Ramón Berenguer III, en 1112, llevó la casa de Barcelona al sur de Francia, donde gobernó hasta 1245 en línea masculina.",
+  "summary": "The heiress of Provence. Her marriage to Ramon Berenguer III in 1112 brought the house of Barcelona to the south of France, where it ruled in the male line until 1245.",
+  "refs": [
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Dulce de Provenza»",
+    "url": "https://historia-hispanica.rah.es/biografias/13977-dulce-de-provenza"
+   }
+  ],
+  "parts": [
+   [
+    "La herencia provenzal",
+    "The Provençal inheritance",
+    "Hija de Gilberto de Gévaudan y de Gerberga de Provenza, su madre le cedió todos sus dominios el 1 de febrero de 1112 y dos días después la casó con Ramón Berenguer III de Barcelona. En enero de 1113 Dulce transmitió sus derechos a su marido. Gobernó los condados catalanes mientras él estaba en la expedición de Mallorca. Fue madre de Ramón Berenguer IV de Barcelona, de Berenguer Ramón I de Provenza y de Berenguela, esposa de Alfonso VII de León.",
+    "A daughter of Gilbert of Gévaudan and Gerberga of Provence, she received all her mother’s domains on 1 February 1112 and two days later was married to Ramon Berenguer III of Barcelona. In January 1113 Douce passed her rights to her husband. She governed the Catalan counties while he was on the expedition to Mallorca. She was the mother of Ramon Berenguer IV of Barcelona, of Berenguer Ramon I of Provence and of Berengaria, wife of Alfonso VII of León."
+   ]
+  ]
+ },
+ "RAMONBERENGUER4BAR": {
+  "name": "Ramon Berenguer IV of Barcelona",
+  "role": "Count of Barcelona and Prince of Aragon",
+  "nickname": "the Saint",
+  "aliases": [
+   "Ramón Berenguer el Santo",
+   "Ramon Berenguer el Sant"
+  ],
+  "resumen": "El conde cuyo matrimonio con Petronila unió Barcelona y Aragón. Conquistó Tortosa y Lérida y acordó con Castilla el reparto de las futuras conquistas.",
+  "summary": "The count whose marriage to Petronilla united Barcelona and Aragon. He conquered Tortosa and Lleida and agreed with Castile how future conquests would be divided.",
+  "refs": [
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer IV»",
+    "url": "https://historia-hispanica.rah.es/biografias/37064-ramon-berenguer-iv"
+   },
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Catalan Nobility",
+    "url": "https://fmg.ac/Projects/MedLands/CATALAN%20NOBILITY.htm"
+   },
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Petronila de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/36725-petronila-de-aragon"
+   }
+  ],
+  "parts": [
+   [
+    "La unión con Aragón",
+    "The union with Aragon",
+    "Hijo de Ramón Berenguer III de Barcelona, heredó en 1131. En agosto de 1137 Ramiro II de Aragón le prometió a su hija Petronila de Aragón, que tenía un año, y en noviembre le entregó el gobierno del reino. Ramón Berenguer se tituló príncipe, no rey. Entre 1140 y 1143 logró que las órdenes militares renunciaran a los derechos que les daba el testamento de Alfonso el Batallador.",
+    "A son of Ramon Berenguer III of Barcelona, he inherited in 1131. In August 1137 Ramiro II of Aragon promised him his daughter Petronilla of Aragon, who was one year old, and in November handed him the government of the kingdom. Ramon Berenguer styled himself prince, not king. Between 1140 and 1143 he persuaded the military orders to give up the rights they held under the will of Alfonso the Battler."
+   ],
+   [
+    "Las conquistas",
+    "The conquests",
+    "Participó en la toma de Almería en 1147 y conquistó Tortosa en 1148 y Lérida y Fraga en 1149. El tratado de Tudillén, de 1151, reservó a él y a sus sucesores la conquista de Valencia. Defendió también Provenza durante la minoría de su sobrino, Ramón Berenguer II de Provenza. Murió el 6 de agosto de 1162 cerca de Turín, camino de una entrevista con Federico Barbarroja. Su hijo Alfonso II de Aragón heredó ambos Estados.",
+    "He took part in the capture of Almería in 1147 and conquered Tortosa in 1148 and Lleida and Fraga in 1149. The Treaty of Tudilén of 1151 reserved the conquest of Valencia for him and his successors. He also defended Provence during the minority of his nephew, Ramon Berenguer II of Provence. He died on 6 August 1162 near Turin, on his way to a meeting with Frederick Barbarossa. His son Alfonso II of Aragon inherited both states."
+   ]
+  ]
+ },
+ "PETRONILAARAG": {
+  "name": "Petronilla of Aragon",
+  "role": "Queen of Aragon",
+  "aliases": [
+   "Petronila I de Aragón",
+   "Peronella d’Aragó",
+   "Petronilla of Aragon"
+  ],
+  "resumen": "Reina de Aragón desde niña y última de la casa Jimena en ese trono. Su matrimonio con el conde de Barcelona dio origen a la Corona de Aragón, que heredó su hijo Alfonso II.",
+  "summary": "Queen of Aragon from infancy and the last of the Jiménez house on that throne. Her marriage to the Count of Barcelona gave rise to the Crown of Aragon, inherited by her son Alfonso II.",
+  "refs": [
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Petronila de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/36725-petronila-de-aragon"
+   }
+  ],
+  "parts": [
+   [
+    "La heredera",
+    "The heiress",
+    "Nació en Huesca el 11 de agosto de 1136, hija de Ramiro II de Aragón y de Inés de Poitou. Al año siguiente su padre la prometió a Ramón Berenguer IV de Barcelona y se retiró. La costumbre aragonesa le permitía transmitir la realeza, pero no ejercerla. La boda se celebró en Lérida en 1150, cuando ella tenía catorce años.",
+    "She was born in Huesca on 11 August 1136, a daughter of Ramiro II of Aragon and Agnes of Poitou. The following year her father betrothed her to Ramon Berenguer IV of Barcelona and withdrew. Aragonese custom allowed her to transmit the kingship but not to exercise it. The wedding took place in Lleida in 1150, when she was fourteen."
+   ],
+   [
+    "La cesión a su hijo",
+    "Ceding the crown to her son",
+    "Al enviudar confirmó el testamento de su marido y en 1164 cedió el reino a su hijo mayor, que reinó como Alfonso II de Aragón. Hizo testamento en octubre de 1173 y murió poco después según la Real Academia de la Historia; Medieval Lands sitúa su muerte en octubre de 1174.",
+    "As a widow she confirmed her husband’s will, and in 1164 she ceded the kingdom to her eldest son, who reigned as Alfonso II of Aragon. She made her will in October 1173 and died soon afterwards according to the Real Academia de la Historia; Medieval Lands places her death in October 1174."
+   ]
+  ]
+ },
+ "RAMIRO2ARAG": {
+  "name": "Ramiro II of Aragon",
+  "role": "King of Aragon",
+  "nickname": "the Monk",
+  "aliases": [
+   "Ramiro el Monje",
+   "Ramiro the Monk"
+  ],
+  "resumen": "El rey monje de Aragón. Dejó la Iglesia para dar un heredero al reino, casó a su hija Petronila con el conde de Barcelona y volvió al claustro.",
+  "summary": "The monk king of Aragon. He left the Church to give the kingdom an heir, betrothed his daughter Petronilla to the Count of Barcelona and went back to the cloister.",
+  "refs": [
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Ramiro II de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/37046-ramiro-ii-de-aragon"
+   },
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "De obispo a rey",
+    "From bishop to king",
+    "Hijo de Sancho Ramírez y de Felicia de Roucy, entró de niño en el monasterio de Saint-Pons de Thomières. Era obispo electo de Barbastro cuando su hermano Alfonso el Batallador murió sin hijos en septiembre de 1134 y dejó el reino a las órdenes militares. Los nobles aragoneses no aceptaron el testamento y proclamaron rey a Ramiro; los navarros eligieron a García Ramírez.",
+    "A son of Sancho Ramírez and Felicia of Roucy, he entered the monastery of Saint-Pons de Thomières as a child. He was bishop-elect of Barbastro when his brother Alfonso the Battler died childless in September 1134 and left the kingdom to the military orders. The Aragonese nobles rejected the will and proclaimed Ramiro king; the Navarrese chose García Ramírez."
+   ],
+   [
+    "Tres años de reinado",
+    "Three years of rule",
+    "En 1135 se casó con Inés de Poitou, y en agosto de 1136 nació Petronila de Aragón. Una revuelta de nobles, reprimida con dureza, dio origen a la leyenda de la campana de Huesca. En 1137 entregó su hija y el gobierno a Ramón Berenguer IV de Barcelona y se retiró a San Pedro el Viejo de Huesca, donde murió el 16 de agosto de 1157.",
+    "In 1135 he married Agnes of Poitou, and Petronilla of Aragon was born in August 1136. A noble revolt, harshly put down, gave rise to the legend of the bell of Huesca. In 1137 he handed his daughter and the government to Ramon Berenguer IV of Barcelona and retired to San Pedro el Viejo in Huesca, where he died on 16 August 1157."
+   ]
+  ]
+ },
+ "INESPOITOUARAG": {
+  "name": "Agnes of Poitou",
+  "role": "Queen consort of Aragon",
+  "aliases": [
+   "Inés de Aquitania",
+   "Agnès de Poitou",
+   "Agnes of Aquitaine"
+  ],
+  "resumen": "Hija del duque trovador Guillermo IX de Aquitania y esposa de Ramiro II de Aragón. El matrimonio duró lo justo para que naciera Petronila.",
+  "summary": "A daughter of the troubadour duke William IX of Aquitaine and the wife of Ramiro II of Aragon. The marriage lasted just long enough for Petronilla to be born.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Una boda para tener heredero",
+    "A marriage for an heir",
+    "Hija de Guillermo IX de Aquitania y de Felipa de Tolosa, era viuda del vizconde Aimerico de Thouars y ya había tenido hijos cuando se casó en Jaca con Ramiro II de Aragón, a finales de 1135. Tras el nacimiento de Petronila de Aragón, en 1136, los esposos se separaron y ella volvió a Francia. Murió un 8 de marzo, no más tarde de 1160.",
+    "A daughter of William IX of Aquitaine and Philippa of Toulouse, she was the widow of Viscount Aimery of Thouars and already had children when she married Ramiro II of Aragon in Jaca at the end of 1135. After Petronilla of Aragon was born in 1136 the couple separated and she returned to France. She died on an 8 March, no later than 1160."
+   ]
+  ]
+ },
+ "BERENGUERRAMONPROV": {
+  "name": "Berenguer Ramon I of Provence",
+  "role": "Count of Provence",
+  "aliases": [
+   "Berenguer Ramon I de Provença",
+   "Bérenger-Raymond de Provence"
+  ],
+  "resumen": "Segundo hijo de Ramón Berenguer III de Barcelona y de Dulce de Provenza. Inició la rama provenzal de la casa de Barcelona.",
+  "summary": "The second son of Ramon Berenguer III of Barcelona and Douce of Provence. He began the Provençal branch of the house of Barcelona.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Provence",
+    "url": "https://fmg.ac/Projects/MedLands/PROVENCE.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El condado de su madre",
+    "His mother’s county",
+    "Heredó en 1131 Provenza y las tierras de Dulce de Provenza en Gévaudan, Rodez y Carlat, mientras su hermano Ramón Berenguer IV de Barcelona recibía los condados catalanes. Se casó con Beatriz, heredera de Melgueil. Murió en marzo de 1144 en ese puerto, en un combate con naves genovesas, y dejó un hijo menor, Ramón Berenguer II de Provenza.",
+    "In 1131 he inherited Provence and the lands of Douce of Provence in Gévaudan, Rodez and Carlat, while his brother Ramon Berenguer IV of Barcelona received the Catalan counties. He married Beatrice, heiress of Melgueil. He died in March 1144 at that port, in a fight with Genoese ships, and left a young son, Ramon Berenguer II of Provence."
+   ]
+  ]
+ },
+ "RAMONBERENGUER2PROV": {
+  "name": "Ramon Berenguer II of Provence",
+  "role": "Count of Provence",
+  "aliases": [
+   "Raymond-Bérenger II de Provence"
+  ],
+  "resumen": "Conde de Provenza desde niño. Su tío, el conde de Barcelona, defendió su herencia frente a la casa de Baux; murió ante Niza sin hijos varones.",
+  "summary": "Count of Provence from childhood. His uncle, the Count of Barcelona, defended his inheritance against the house of Baux; he died before Nice without sons.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Provence",
+    "url": "https://fmg.ac/Projects/MedLands/PROVENCE.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Un conde bajo tutela",
+    "A count under guardianship",
+    "Hijo de Berenguer Ramón I de Provenza, heredó en 1144 con unos cuatro años. Ramón Berenguer IV de Barcelona gobernó por él y se tituló marqués de Provenza. Se casó con Riquilda de Polonia, viuda de Alfonso VII y pariente del emperador Federico Barbarroja, que reconoció los derechos de la casa de Barcelona sobre Provenza. Murió en 1166 en el sitio de Niza. Solo dejó una hija, y Provenza pasó a su primo Alfonso II de Aragón.",
+    "A son of Berenguer Ramon I of Provence, he inherited in 1144 at about the age of four. Ramon Berenguer IV of Barcelona governed for him and styled himself marquis of Provence. He married Richeza of Poland, widow of Alfonso VII and a relative of Emperor Frederick Barbarossa, who recognised the rights of the house of Barcelona over Provence. He died in 1166 at the siege of Nice. He left only a daughter, and Provence passed to his cousin Alfonso II of Aragon."
+   ]
+  ]
+ },
+ "RAMONBERENGUER3PROV": {
+  "name": "Ramon Berenguer III of Provence",
+  "role": "Count of Provence",
+  "aliases": [
+   "Pedro de Barcelona",
+   "Pedro I de Cerdaña",
+   "Raymond-Bérenger III de Provence"
+  ],
+  "resumen": "Hijo de Ramón Berenguer IV de Barcelona y de Petronila. Se llamaba Pedro y cambió de nombre al recibir Provenza de su hermano, el rey de Aragón. Murió asesinado.",
+  "summary": "A son of Ramon Berenguer IV of Barcelona and Petronilla. He was called Peter and changed his name when his brother, the king of Aragon, gave him Provence. He was murdered.",
+  "refs": [
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Ramón Berenguer IV de Provenza»",
+    "url": "https://historia-hispanica.rah.es/biografias/37065-ramon-berenguer-iv-de-provenza"
+   }
+  ],
+  "parts": [
+   [
+    "El conde que cambió de nombre",
+    "The count who changed his name",
+    "Heredó Cerdaña de su padre, Ramón Berenguer IV de Barcelona. En 1168 su hermano Alfonso II de Aragón le cedió el gobierno de Provenza, y él dejó el nombre de Pedro para continuar la serie de los condes. Combatió con el rey a Raimundo V de Tolosa. El 5 de abril de 1181 lo asesinaron cerca de Montpellier. Le sucedió su hermano Sancho de Provenza.",
+    "He inherited Cerdanya from his father, Ramon Berenguer IV of Barcelona. In 1168 his brother Alfonso II of Aragon granted him the government of Provence, and he gave up the name Peter to continue the line of the counts. With the king he fought Raymond V of Toulouse. On 5 April 1181 he was murdered near Montpellier. His brother Sancho of Provence succeeded him."
+   ]
+  ]
+ },
+ "SANCHOPROV": {
+  "name": "Sancho of Provence",
+  "role": "Count of Provence, Cerdanya and Roussillon",
+  "aliases": [
+   "Sancho de Aragón, conde de Provenza",
+   "Sancho de Cerdaña"
+  ],
+  "resumen": "Hijo menor de Ramón Berenguer IV de Barcelona y de Petronila. Fue conde de Provenza y, ya anciano, procurador de Aragón durante la minoría de Jaime I.",
+  "summary": "The youngest son of Ramon Berenguer IV of Barcelona and Petronilla. He was Count of Provence and, in old age, procurator of Aragon during the minority of James I.",
+  "refs": [
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Sancho de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/2985-sancho-de-aragon"
+   }
+  ],
+  "parts": [
+   [
+    "Provenza y la procuración",
+    "Provence and the regency",
+    "Su hermano Alfonso II de Aragón le dio Provenza en 1181, tras el asesinato de Ramón Berenguer III de Provenza, y se la quitó en 1185 porque había firmado un tratado con Tolosa. Conservó Rosellón y Cerdaña. Luchó en Las Navas de Tolosa en 1212 con su sobrino Pedro II de Aragón. De 1214 a 1218 fue procurador general durante la infancia de Jaime I de Aragón. La Real Academia de la Historia da 1223 como año de su muerte y Medieval Lands 1226.",
+    "His brother Alfonso II of Aragon gave him Provence in 1181, after the murder of Ramon Berenguer III of Provence, and took it back in 1185 because he had signed a treaty with Toulouse. He kept Roussillon and Cerdanya. He fought at Las Navas de Tolosa in 1212 with his nephew Peter II of Aragon. From 1214 to 1218 he was procurator general during the childhood of James I of Aragon. The Real Academia de la Historia gives 1223 as the year of his death and Medieval Lands 1226."
+   ]
+  ]
+ },
+ "GARSENDASABRAN": {
+  "name": "Garsenda of Sabran",
+  "role": "Countess of Forcalquier and countess consort of Provence",
+  "aliases": [
+   "Garsenda de Forcalquier",
+   "Garsenda de Proensa"
+  ],
+  "resumen": "Heredera de Forcalquier y esposa de Alfonso II de Provenza. Transmitió el condado a su hijo Ramón Berenguer IV de Provenza y acabó sus días como monja.",
+  "summary": "The heiress of Forcalquier and the wife of Alfonso II of Provence. She passed the county to her son Ramon Berenguer IV of Provence and ended her days as a nun.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Provence",
+    "url": "https://fmg.ac/Projects/MedLands/PROVENCE.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La unión de Provenza y Forcalquier",
+    "Uniting Provence and Forcalquier",
+    "Hija de Rainon de Sabran y nieta del conde Guillermo de Forcalquier, se casó en Aix en julio de 1193 con Alfonso II de Provenza, y con ella Forcalquier volvió a unirse a Provenza. Viuda desde 1209, el 30 de noviembre de ese año cedió sus derechos a su hijo Ramón Berenguer IV de Provenza. En 1222 era monja en La Celle.",
+    "A daughter of Rainon of Sabran and granddaughter of Count William of Forcalquier, she married Alfonso II of Provence in Aix in July 1193, and through her Forcalquier was joined to Provence again. Widowed in 1209, on 30 November of that year she ceded her rights to her son Ramon Berenguer IV of Provence. In 1222 she was a nun at La Celle."
+   ]
+  ]
+ },
+ "DULCEARAGPORT": {
+  "name": "Dulce of Aragon",
+  "role": "Queen consort of Portugal",
+  "aliases": [
+   "Dulce de Barcelona",
+   "Dulcia de Barcelona",
+   "Dulce de Aragão"
+  ],
+  "resumen": "Hija de Ramón Berenguer IV de Barcelona y de Petronila, y reina de Portugal por su matrimonio con Sancho I. Fue la madre de Alfonso II.",
+  "summary": "A daughter of Ramon Berenguer IV of Barcelona and Petronilla, and queen of Portugal through her marriage to Sancho I. She was the mother of Alfonso II.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm"
+   },
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Dulcia de Barcelona»",
+    "url": "https://historia-hispanica.rah.es/biografias/14002-dulcia-de-barcelona"
+   }
+  ],
+  "parts": [
+   [
+    "Reina de Portugal",
+    "Queen of Portugal",
+    "Hermana de Alfonso II de Aragón, se casó en 1174 con Sancho I de Portugal. Tuvo once hijos, entre ellos Alfonso II de Portugal, Pedro, que fue conde de Urgel, y Berenguela de Portugal, reina de Dinamarca. En 1192 dio fuero a la villa de Mortágua, uno de sus pocos actos conocidos como reina. Murió en Coímbra el 1 de septiembre de 1198.",
+    "A sister of Alfonso II of Aragon, she married Sancho I of Portugal in 1174. She had eleven children, among them Afonso II of Portugal, Peter, who was Count of Urgell, and Berengaria of Portugal, Queen of Denmark. In 1192 she granted a charter to the town of Mortágua, one of her few known acts as queen. She died in Coimbra on 1 September 1198."
+   ]
+  ]
+ },
+ "PEDRORIBAGORZA": {
+  "name": "Peter of Aragon, Count of Ribagorza",
+  "role": "Infante of Aragon, Count of Ribagorza, Empúries and Prades",
+  "aliases": [
+   "Pedro de Ribagorza",
+   "Pere de Ribagorça",
+   "fray Pedro de Aragón"
+  ],
+  "resumen": "Hijo de Jaime II de Aragón, conde de Ribagorza, Ampurias y Prades. Sirvió a tres reyes como consejero y lugarteniente antes de hacerse franciscano.",
+  "summary": "A son of James II of Aragon, Count of Ribagorza, Empúries and Prades. He served three kings as counsellor and lieutenant before becoming a Franciscan.",
+  "refs": [
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Pedro de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/2957-pedro-de-aragon"
+   },
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Consejero de tres reyes",
+    "Counsellor to three kings",
+    "Hijo de Jaime II de Aragón y de Blanca de Anjou, recibió Ribagorza en 1322 y Ampurias en 1325; en 1341 cambió Ampurias por Prades. Fue procurador general durante la conquista de Cerdeña y consejero de su hermano Alfonso IV de Aragón y de su sobrino Pedro IV de Aragón. El cronista Ramón Muntaner lo tenía por uno de los señores más sutiles del mundo.",
+    "A son of James II of Aragon and Blanche of Anjou, he received Ribagorza in 1322 and Empúries in 1325; in 1341 he exchanged Empúries for Prades. He was procurator general during the conquest of Sardinia and counsellor to his brother Alfonso IV of Aragon and his nephew Peter IV of Aragon. The chronicler Ramon Muntaner thought him one of the subtlest lords in the world."
+   ],
+   [
+    "El hábito franciscano",
+    "The Franciscan habit",
+    "Viudo de Juana de Foix, dejó sus títulos en 1358 y entró en la orden de San Francisco. Desde el convento siguió interviniendo en los asuntos de la Iglesia y de su familia: presentó al papa las quejas de su hija Leonor de Aragón, reina de Chipre, tras el asesinato de su marido. Murió en Pisa el 4 de noviembre de 1381.",
+    "A widower of Joan of Foix, he gave up his titles in 1358 and entered the Franciscan order. From the convent he went on taking part in Church and family affairs: he presented to the pope the complaints of his daughter Eleanor of Aragon, Queen of Cyprus, after her husband’s murder. He died in Pisa on 4 November 1381."
+   ]
+  ]
+ },
+ "JUANAFOIXRIB": {
+  "name": "Joan of Foix",
+  "role": "Countess consort of Ribagorza",
+  "aliases": [
+   "Juana de Foix, condesa de Ribagorza",
+   "Jeanne de Foix"
+  ],
+  "resumen": "Hija de Gastón I de Foix y esposa de Pedro de Aragón, conde de Ribagorza. Fue la madre de Leonor de Aragón, reina de Chipre.",
+  "summary": "A daughter of Gaston I of Foix and the wife of Peter of Aragon, Count of Ribagorza. She was the mother of Eleanor of Aragon, Queen of Cyprus.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "De Foix a Aragón",
+    "From Foix to Aragon",
+    "Hija de Gastón I de Foix y de Juana de Artois, se casó en mayo de 1331 en Castellón de Ampurias con el infante Pedro, hijo de Jaime II de Aragón. Fue madre de Alfonso de Aragón, primer duque de Gandía, y de Leonor de Aragón, reina de Chipre. Había muerto antes del 9 de mayo de 1348, cuando Pedro IV de Aragón envió su pésame al viudo.",
+    "A daughter of Gaston I of Foix and Joan of Artois, she married Infante Peter, a son of James II of Aragon, at Castelló d’Empúries in May 1331. She was the mother of Alfonso of Aragon, first Duke of Gandía, and of Eleanor of Aragon, Queen of Cyprus. She had died before 9 May 1348, when Peter IV of Aragon sent his condolences to the widower."
+   ]
+  ]
+ },
+ "CONSTANZAARAGSIC": {
+  "name": "Constance of Aragon, Queen of Sicily",
+  "role": "Queen consort of Sicily",
+  "aliases": [
+   "Constanza de Aragón y Navarra",
+   "Costanza d’Aragona"
+  ],
+  "resumen": "Hija mayor de Pedro IV de Aragón y primera esposa de Federico III de Sicilia. Murió al nacer su única hija, la reina María de Sicilia.",
+  "summary": "The eldest daughter of Peter IV of Aragon and the first wife of Frederick III of Sicily. She died when her only child, Queen Mary of Sicily, was born.",
+  "refs": [
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Constanza de Aragón (V)»",
+    "url": "https://historia-hispanica.rah.es/biografias/12359-constanza-de-aragon-v"
+   }
+  ],
+  "parts": [
+   [
+    "Heredera discutida y reina",
+    "Disputed heiress and queen",
+    "Hija de Pedro IV de Aragón y de María de Navarra, su padre quiso nombrarla heredera en 1347, cuando no tenía hijos varones, y la nobleza se opuso. En 1361 se casó en Catania con Federico III de Sicilia, con lo que Aragón ganaba influencia en la isla. Murió en 1363, el año en que nació su hija María de Sicilia. Por ese matrimonio reclamó Pedro IV más tarde la corona siciliana.",
+    "A daughter of Peter IV of Aragon and Maria of Navarre, she was put forward as heiress by her father in 1347, when he had no sons, and the nobility opposed it. In 1361 she married Frederick III of Sicily in Catania, which gave Aragon influence on the island. She died in 1363, the year her daughter Mary of Sicily was born. The marriage was one of the grounds on which Peter IV later claimed the Sicilian crown."
+   ]
+  ]
+ },
+ "ISABELARAGURGEL": {
+  "name": "Isabella of Aragon, Countess of Urgell",
+  "role": "Countess consort of Urgell",
+  "aliases": [
+   "Isabel de Aragón y Fortiá",
+   "Isabel d’Aragó i Fortià"
+  ],
+  "resumen": "Hija menor de Pedro IV de Aragón y esposa de Jaime II de Urgel, el pretendiente vencido tras el Compromiso de Caspe. Negoció la rendición de Balaguer.",
+  "summary": "The youngest daughter of Peter IV of Aragon and the wife of James II of Urgell, the claimant defeated after the Compromise of Caspe. She negotiated the surrender of Balaguer.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Aragon & Catalonia",
+    "url": "https://fmg.ac/Projects/MedLands/ARAGON%20&%20CATALONIA.htm"
+   },
+   {
+    "titulo": "Real Academia de la Historia · Historia Hispánica, «Isabel de Aragón»",
+    "url": "https://historia-hispanica.rah.es/biografias/2865-isabel-de-aragon"
+   }
+  ],
+  "parts": [
+   [
+    "La condesa de Balaguer",
+    "The countess of Balaguer",
+    "Hija de Pedro IV de Aragón y de su cuarta esposa, Sibila de Fortiá, se casó en Valencia el 29 de julio de 1407 con Jaime II de Urgel. Tras el Compromiso de Caspe su marido se rebeló contra Fernando I de Aragón. En 1413, con Balaguer sitiada, Isabel, embarazada, salió a pactar la entrega. Los bienes del matrimonio fueron confiscados. Murió en Alcolea de Cinca el 7 de noviembre de 1424. Su hija Isabel de Urgel se casó con el infante Pedro de Portugal.",
+    "A daughter of Peter IV of Aragon and his fourth wife, Sibila of Fortià, she married James II of Urgell in Valencia on 29 July 1407. After the Compromise of Caspe her husband rebelled against Ferdinand I of Aragon. In 1413, with Balaguer under siege, Isabella, who was pregnant, went out to negotiate the surrender. The couple’s property was confiscated. She died at Alcolea de Cinca on 7 November 1424. Her daughter Isabella of Urgell married Infante Peter of Portugal."
+   ]
+  ]
+ }
+}
