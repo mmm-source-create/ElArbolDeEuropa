@@ -392,6 +392,7 @@ export const PORTRAITS_200_EN = {
     "autor": "Antoni Boys (Anton Waiss)",
     "fecha": "sixteenth century",
     "institucion": "Kunsthistorisches Museum, Vienna",
+    "nota": "The inscription “ALBERTVS SAPIENS ARCH: AVS:” (Albert the Wise, Archduke of Austria) identifies the duke.",
     "alt": "Albert II of Austria · dynastic portrait series"
   },
   "ANNEQUEEN": {

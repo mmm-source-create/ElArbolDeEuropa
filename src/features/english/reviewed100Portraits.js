@@ -265,10 +265,11 @@ export const REVIEWED_100_PORTRAITS = {
   },
   "ALB2HABS": {
     "tipo": "Posthumous portrait",
-    "obra": "Albert II of Austria",
-    "autor": "Antoni Boys",
+    "obra": "King Albert II (1397–1439), bust-length",
+    "autor": "Unidentified painter",
     "fecha": "Sixteenth century",
-    "institucion": "Kulturpool / historical portrait in an Austrian collection"
+    "institucion": "Kunsthistorisches Museum, Vienna · GG 5631",
+    "alt": "Albert II of Germany, King of the Romans, in a fur hat and jewelled collar against a red background"
   },
   "ISABPORTBORG": {
     "tipo": "Contemporary workshop portrait",

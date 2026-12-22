@@ -37,6 +37,7 @@ export const IMAGENES_TUTORIAL = {
     "autor": "Antoni Boys (Anton Waiss)",
     "fecha": "siglo XVI",
     "institucion": "Kunsthistorisches Museum, Viena",
+    "nota": "La inscripción «ALBERTVS SAPIENS ARCH: AVS:» (Alberto el Sabio, archiduque de Austria) identifica al duque.",
     "fuente": "Wikimedia Commons",
     "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Albert_II_of_Austria.jpg",
     "derechos": "Dominio público · PDM 1.0",
