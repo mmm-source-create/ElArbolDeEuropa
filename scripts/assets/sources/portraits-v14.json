@@ -1,0 +1,74 @@
+{
+ "JUANGRAILLYCAPTAL": {
+  "cache": ".cache/portraits-v14/GRAILLYCAPTAL.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/1/18/De_Grailly_1430.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:De_Grailly_1430.jpg",
+  "reviewedAt": "2026-12-22"
+ },
+ "JAIMEAUDLEY": {
+  "cache": ".cache/portraits-v14/JAMESAUDLEY.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/6/62/JamesDeAudley_BrugesGarterBook.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:JamesDeAudley_BrugesGarterBook.jpg",
+  "reviewedAt": "2026-12-22"
+ },
+ "BARTBURGHERSH": {
+  "cache": ".cache/portraits-v14/BURGHERSH.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Burghersh_1430.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Burghersh_1430.jpg",
+  "reviewedAt": "2026-12-22"
+ },
+ "HUGOCOURTENAYKG": {
+  "cache": ".cache/portraits-v14/COURTENAYKG.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/9/91/Courtenay_1430.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Courtenay_1430.jpg",
+  "reviewedAt": "2026-12-22"
+ },
+ "JUANMOHUN": {
+  "cache": ".cache/portraits-v14/MOHUN.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Mohun_1430.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Mohun_1430.jpg",
+  "reviewedAt": "2026-12-22"
+ },
+ "JUANLISLE": {
+  "cache": ".cache/portraits-v14/LISLE.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/5/54/De_Lisle.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:De_Lisle.jpg",
+  "reviewedAt": "2026-12-22"
+ },
+ "JUANGREYROTH": {
+  "cache": ".cache/portraits-v14/GREYROTH.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Grey_1430.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Grey_1430.jpg",
+  "reviewedAt": "2026-12-22"
+ },
+ "NIGELLORING": {
+  "cache": ".cache/portraits-v14/LORING.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Lorying_1430.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Lorying_1430.jpg",
+  "reviewedAt": "2026-12-22"
+ },
+ "OTONHOLLAND": {
+  "cache": ".cache/portraits-v14/OTHOHOLLAND.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/8/81/Holland_1430.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Holland_1430.jpg",
+  "reviewedAt": "2026-12-22"
+ },
+ "MILESSTAPLETON": {
+  "cache": ".cache/portraits-v14/STAPLETON.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Stapleton_1430.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Stapleton_1430.jpg",
+  "reviewedAt": "2026-12-22"
+ },
+ "WALTERPAVELEY": {
+  "cache": ".cache/portraits-v14/PAVELEY.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/8/83/Paveley_1430.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Paveley_1430.jpg",
+  "reviewedAt": "2026-12-22"
+ },
+ "TOMASWALE": {
+  "cache": ".cache/portraits-v14/WALE.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Walle_1430.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Walle_1430.jpg",
+  "reviewedAt": "2026-12-22"
+ }
+}
