@@ -64,6 +64,7 @@ const sources = {
   belucistan: T('belucistan', 'Belucistan', 'Tierras de los baluchis y del janato de Kalat, desde el siglo XVII.'),
   sind: T('sind', 'Sind', 'Dinastías del Sind: Soomra, Samma, Arghun y Tarján, provincia mogola, Kalhora y Talpur.'),
   georgia: T('georgia', 'Georgia', 'Reino de Georgia; división hacia 1490 en Kartli, Kajetia e Imericia y los principados de Mingrelia, Guria y Abjasia; unión de Kartli y Kajetia (1762).'),
+  batumi: T('batumi', 'Batumi', 'Ocupada por los turcos en 1564 y rusa desde el congreso de Berlín de 1878.'),
   mingrelia: T('mingrelia', 'Mingrelia', 'Principado de Georgia occidental, entre Imericia y Abjasia.'),
   azerbaigian: T('azerbaigian', 'Azerbaigian', 'Shirván y Arrán: shirvanshahs, safávidas, ocupaciones otomana y rusa (1722–1735) y janatos de la segunda mitad del siglo XVIII.'),
   derbent: T('derbent', 'Derbent', 'Ciudad caspia en el paso del Cáucaso oriental, de los emires locales, los mongoles, los shirvanshahs y Persia.'),
@@ -307,6 +308,13 @@ const CHRONOLOGY = {
     P(1500, 1597, 'Kanato de Bujará', ['uzbekistan'], 'Uzbekos shaybánidas.'),
     P(1598, THROUGH, 'Kanato kazajo', ['kazakistan'], 'Tashkent y el Syr Daria medio bajo los kazajos.'),
   ],
+  hisar: [
+    P(FROM, 1219, 'Imperio corasmio', ['uzbekistan'], 'Transoxiana corasmia.'),
+    P(1220, 1369, 'Kanato de Chagatai', ['uzbekistan'], 'Kanato de Chagatai.'),
+    P(1370, 1499, 'Imperio timúrida', ['timuridi'], 'Hisar timúrida.'),
+    P(1500, 1597, 'Kanato de Bujará', ['uzbekistan'], 'Uzbekos shaybánidas.'),
+    P(1598, THROUGH, 'Kanato de Bujará', ['uzbekistan'], 'Hisar y los valles del Surján y el Kafirnigán, bajo los janíes de Bujará y Balj y los señores uzbekos.'),
+  ],
   sirdaria: [
     P(FROM, 1219, 'Imperio corasmio', ['kazakistan'], 'Otrar y el Syr Daria corasmios.'),
     P(1220, 1369, 'Kanato de Chagatai', ['kazakistan'], 'Kanato de Chagatai y Horda Blanca, que el mapa no separa.'),
@@ -376,6 +384,11 @@ const CHRONOLOGY = {
     P(FROM, 1489, 'Georgia', ['georgia'], 'Reino de Georgia.'),
     P(1490, THROUGH, 'Reino de Imericia', ['georgia', 'mingrelia'], 'Imericia, con los principados de Mingrelia y Guria; tributaria de los otomanos desde 1555.'),
   ],
+  batumi: [
+    P(FROM, 1489, 'Georgia', ['georgia'], 'Reino de Georgia.'),
+    P(1490, 1563, 'Reino de Imericia', ['georgia', 'batumi'], 'Batumi, en la costa de Guria, antes de la ocupación otomana.'),
+    P(1564, THROUGH, 'Imperio otomano', ['batumi'], 'Batumi otomana desde 1564.'),
+  ],
   kartli: [
     P(FROM, 1489, 'Georgia', ['georgia'], 'Reino de Georgia.'),
     P(1490, 1761, 'Reino de Kartli', ['georgia'], 'Reino de Kartli, vasallo de Persia; ocupaciones otomanas de Tiflis (1578–1606 y 1723–1735).'),
@@ -432,6 +445,7 @@ const LL = ([x, y]) => ({lon: (x - 563) / 3.3, lat: (359 - y) / 4.3});
 const OVERRIDES = {
   Sukhumi: 'abjasia', Anacopia: 'abjasia', Pitsunda: 'abjasia', Bedia: 'abjasia',
   Ushguli: 'georgia-oeste', Lentekhi: 'georgia-oeste', Lata_Georgia: 'georgia-oeste', Shamkir: 'arran',
+  Batumi: 'batumi', Aiwanj: 'hisar', Denov: 'hisar', Hissar: 'hisar', Hissar_Mountains3: 'hisar', Qubodijon: 'hisar',
   Merv: 'merv', Hazarasp: 'jorezm', Pulzhai: 'jorezm', Qonirat: 'jorezm', Shimbay: 'jorezm', Khurgancha: 'jorezm',
   Gamrun: 'ormuz', Julfar: 'oman-norte', Khor_Fakkan: 'oman-norte', Shikarpur: 'sind', Kalmat: 'kalat', Qasr_e_Qand: 'makran',
   Badra: 'iraq-sur', Bakusaya: 'iraq-sur', Al_Madar: 'iraq-sur', Ash_Shuaybah: 'hasa',
@@ -568,7 +582,8 @@ function buildReview() {
   let n = 0;
   const assignments = [...groups.values()].sort((a, b) => a.zone.localeCompare(b.zone) || a.from - b.from || a.ids[0].localeCompare(b.ids[0])).map(({zone, phase, from, through, ids}) => ({
     name: `${phase.identity} · ${from}–${through} · revisión Oriente Medio ${++n}`,
-    identity: phase.identity, from, through, ids: ids.sort(), governmentTerritories: [],
+    identity: phase.identity, from, through, ids: ids.sort(),
+    governmentTerritories: phase.identity === 'Kanato kazajo' ? ['Kanato kazajo'] : [],
     sourceKeys: phase.sourceKeys, precision: 'regional_approximation', limitedCore: false, note: phase.note,
     scopeLabel: `${zone} · ${from}–${through}`,
     ...(phase.authorityCondition ? {authorityCondition: phase.authorityCondition} : {}),

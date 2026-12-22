@@ -5,13 +5,21 @@
 // kind: sovereign | dependency (a state under another's protection or ruled
 // by a member of the imperial family; marked with the overlord's colour) |
 // disputed (an occupation or provisional government; hatched).
+import {SWISS_CONFEDERATION_COLOR} from '../swissConfederation622.js';
+import {KAZAKH_KHANATE_COLOR} from '../mapColors.js';
+
+// One ruler, one colour: the lands Napoleon ruled himself take the French blue, the Duchy of Warsaw the
+// green of its Saxon duke, and Finland and Poland the green of the Emperor of Russia. The biographical
+// map keeps a colour for each territory.
 const FR = '#295D8E';
+const RU = '#60784A';
+const SAXONY = '#6B7A47';
 
 export const NAPOLEONIC_POLITIES = Object.freeze({
   // States that already existed in 1800.
   prusia: {base: 'Berlin', labelEn: 'Prussian monarchy', color: '#303C59'},
   austria: {base: 'Vienna', labelEn: 'Austrian Habsburg monarchy', color: '#8E293C'},
-  rusia: {base: 'Moscow', labelEn: 'Russia', color: '#60784A'},
+  rusia: {base: 'Moscow', labelEn: 'Russia', color: RU},
   otomano: {base: 'Constantinople', labelEn: 'Ottoman Empire', color: '#397C70'},
   'monarquia-hispanica': {base: 'Madrid', labelEn: 'Spanish Monarchy', color: '#C5A62B'},
   'napoles-borbon': {base: 'Naples', labelEn: 'Monarchy of Naples and Sicily', color: '#56298E'},
@@ -36,7 +44,8 @@ export const NAPOLEONIC_POLITIES = Object.freeze({
   wurttemberg: {base: 'Stuttgart', labelEn: 'Württemberg', color: '#8A684C'},
   baden: {base: 'Durlach', labelEn: 'Baden', color: '#7B5968'},
   'hesse-darmstadt': {base: 'Darmstadt', labelEn: 'Hesse-Darmstadt', color: '#80634D'},
-  sajonia: {base: 'Dresden', labelEn: 'Saxony', color: '#6B7A47'},
+  sajonia: {base: 'Dresden', labelEn: 'Saxony', color: SAXONY},
+  'mecklenburgo-schwerin': {base: 'Schwerin', labelEn: 'Mecklenburg-Schwerin', color: '#6D7151'},
   nassau: {base: 'Wiesbaden', labelEn: 'Nassau-Idstein and Nassau-Usingen', color: '#b26b25'},
 
   // 7.0.1: the union of Great Britain and Ireland in force on 1 January 1801; Hanover stays apart.
@@ -49,16 +58,16 @@ export const NAPOLEONIC_POLITIES = Object.freeze({
   'reino-francia': {label: 'Reino de Francia', labelEn: 'Kingdom of France', color: FR, kind: 'sovereign',
     territories: ['Francia']},
   // 7.0.2: the Illyrian Provinces were governed from Paris as part of the Empire: their ruler is the Emperor.
-  'provincias-ilirias': {label: 'Provincias Ilirias', labelEn: 'Illyrian Provinces', color: '#3d6fa3',
+  'provincias-ilirias': {label: 'Provincias Ilirias', labelEn: 'Illyrian Provinces', color: FR,
     kind: 'dependency', overlord: 'imperio-frances', territories: ['Francia'], outsideEmpire: true},
-  'republica-italiana': {label: 'República Italiana', labelEn: 'Italian Republic', color: 'hsl(171.7 48.0% 44.0%)',
+  'republica-italiana': {label: 'República Italiana', labelEn: 'Italian Republic', color: FR,
     kind: 'dependency', overlord: 'imperio-frances', territories: ['República Cisalpina'], outsideEmpire: true},
-  'reino-italia': {label: 'Reino de Italia', labelEn: 'Kingdom of Italy', color: 'hsl(171.7 48.0% 44.0%)',
+  'reino-italia': {label: 'Reino de Italia', labelEn: 'Kingdom of Italy', color: FR,
     kind: 'dependency', overlord: 'imperio-frances', territories: ['Reino de Italia'], outsideEmpire: true},
   'reino-etruria': {label: 'Reino de Etruria', labelEn: 'Kingdom of Etruria', color: '#9E5863',
     kind: 'dependency', overlord: 'imperio-frances', territories: ['Reino de Etruria'], outsideEmpire: true},
   'parma-francesa': {label: 'Parma y Guastalla bajo administración francesa', labelEn: 'Parma and Guastalla under French administration',
-    color: '#4db359', kind: 'dependency', overlord: 'imperio-frances', outsideEmpire: true},
+    color: FR, kind: 'dependency', overlord: 'imperio-frances', outsideEmpire: true},
   'lucca-piombino': {label: 'Principado de Lucca y Piombino', labelEn: 'Principality of Lucca and Piombino', color: '#4db34d',
     kind: 'dependency', overlord: 'imperio-frances', territories: ['Lucca'], outsideEmpire: true},
   'napoles-bonaparte': {label: 'Reino de Nápoles', labelEn: 'Kingdom of Naples', color: '#56298E',
@@ -67,35 +76,41 @@ export const NAPOLEONIC_POLITIES = Object.freeze({
     kind: 'dependency', overlord: 'imperio-frances', outsideEmpire: true, territories: ['Principado de Benevento']}, // 7.17.0: Talleyrand
   'reino-holanda': {label: 'Reino de Holanda', labelEn: 'Kingdom of Holland', color: '#C08A38',
     kind: 'dependency', overlord: 'imperio-frances', territories: ['Reino de Holanda'], outsideEmpire: true},
-  'confederacion-suiza': {label: 'Confederación Suiza', labelEn: 'Swiss Confederation', color: 'hsl(210.6 48.0% 47.0%)',
+  'confederacion-suiza': {label: 'Confederación Suiza', labelEn: 'Swiss Confederation', color: SWISS_CONFEDERATION_COLOR,
     kind: 'dependency', overlord: 'imperio-frances', outsideEmpire: true},
+  // The Act of Mediation lapsed on 29 December 1813: from then on the Confederation has no French tutelage.
+  'suiza-restaurada': {label: 'Confederación Suiza', labelEn: 'Swiss Confederation', color: SWISS_CONFEDERATION_COLOR,
+    kind: 'sovereign', outsideEmpire: true},
   'republica-valais': {label: 'República del Valais', labelEn: 'Republic of the Valais', color: '#9c6b4e',
     kind: 'dependency', overlord: 'imperio-frances', outsideEmpire: true},
   'principado-neuchatel': {label: 'Principado de Neuchâtel', labelEn: 'Principality of Neuchâtel', color: '#7a8fb5',
     kind: 'dependency', overlord: 'imperio-frances', outsideEmpire: true, territories: ['Neuchâtel']}, // 7.17.0: Berthier
   'gran-ducado-berg': {label: 'Gran Ducado de Berg', labelEn: 'Grand Duchy of Berg', color: '#c07a3a',
     kind: 'dependency', overlord: 'imperio-frances', territories: ['Berg']},
+  // Between Murat and Napoleon Louis, from 1 August 1808 to 3 March 1809, the grand duke was Napoleon himself.
+  'berg-napoleon': {label: 'Gran Ducado de Berg', labelEn: 'Grand Duchy of Berg', color: FR,
+    kind: 'dependency', overlord: 'imperio-frances', territories: ['Berg']},
   'reino-westfalia': {label: 'Reino de Westfalia', labelEn: 'Kingdom of Westphalia', color: '#d9a441',
     kind: 'dependency', overlord: 'imperio-frances', territories: ['Reino de Westfalia']},
   'dominios-imperiales': {label: 'Territorios reservados al Emperador', labelEn: 'Territories reserved to the Emperor',
-    color: '#5a7fae', kind: 'dependency', overlord: 'imperio-frances'},
-  'ducado-varsovia': {label: 'Ducado de Varsovia', labelEn: 'Duchy of Warsaw', color: '#c75b5b',
+    color: FR, kind: 'dependency', overlord: 'imperio-frances'},
+  'ducado-varsovia': {label: 'Ducado de Varsovia', labelEn: 'Duchy of Warsaw', color: SAXONY,
     kind: 'dependency', overlord: 'imperio-frances', territories: ['Ducado de Varsovia'], outsideEmpire: true},
   danzig: {label: 'Ciudad libre de Danzig', labelEn: 'Free City of Danzig', color: '#8fb3c9',
     kind: 'dependency', overlord: 'imperio-frances', outsideEmpire: true},
   'cataluna-francesa': {label: 'Cataluña bajo administración francesa', labelEn: 'Catalonia under French administration',
-    color: '#5f86b3', kind: 'dependency', overlord: 'imperio-frances', outsideEmpire: true},
+    color: FR, kind: 'dependency', overlord: 'imperio-frances', outsideEmpire: true},
 
   // German states of 1803–1815.
   'reino-baviera': {label: 'Reino de Baviera', labelEn: 'Kingdom of Bavaria', color: '#69c4c4', kind: 'sovereign',
-    territories: ['Baviera']},
+    territories: ['Baviera', 'Tirol']},
   'reino-wurttemberg': {label: 'Reino de Württemberg', labelEn: 'Kingdom of Württemberg', color: '#8A684C',
     kind: 'sovereign', territories: ['Württemberg']},
   'gran-ducado-baden': {label: 'Gran Ducado de Baden', labelEn: 'Grand Duchy of Baden', color: '#7B5968',
     kind: 'sovereign', territories: ['Baden']},
   'gran-ducado-hesse': {label: 'Gran Ducado de Hesse', labelEn: 'Grand Duchy of Hesse', color: '#80634D',
     kind: 'sovereign', territories: ['Hesse-Darmstadt']},
-  'reino-sajonia': {label: 'Reino de Sajonia', labelEn: 'Kingdom of Saxony', color: '#6B7A47', kind: 'sovereign',
+  'reino-sajonia': {label: 'Reino de Sajonia', labelEn: 'Kingdom of Saxony', color: SAXONY, kind: 'sovereign',
     territories: ['Sajonia']},
   'electorado-salzburgo': {label: 'Electorado de Salzburgo', labelEn: 'Electorate of Salzburg', color: '#d6b656',
     kind: 'sovereign', territories: ['Electorado de Salzburgo']},
@@ -138,11 +153,11 @@ export const NAPOLEONIC_POLITIES = Object.freeze({
     kind: 'sovereign', territories: ['Principado de Elba']},
 
   // The north and the east.
-  'gran-ducado-finlandia': {label: 'Gran Ducado de Finlandia', labelEn: 'Grand Duchy of Finland', color: '#7f9a63',
+  'gran-ducado-finlandia': {label: 'Gran Ducado de Finlandia', labelEn: 'Grand Duchy of Finland', color: RU,
     kind: 'dependency', overlord: 'rusia',
     territories: ['Gran Ducado de Finlandia']},
   'ocupacion-rusa-finlandia': {label: 'Finlandia bajo ocupación rusa', labelEn: 'Finland under Russian occupation',
-    color: '#7f9a63', kind: 'disputed'},
+    color: RU, kind: 'disputed'},
   'reino-noruega': {label: 'Reino de Noruega', labelEn: 'Kingdom of Norway', color: '#a35d58', kind: 'sovereign',
     territories: ['Noruega']},
   // 7.0.1: after Kiel, Iceland and the Faroes stay with the Danish crown: drawn as the Danish
@@ -163,9 +178,9 @@ export const NAPOLEONIC_POLITIES = Object.freeze({
   'ocupacion-rusa-principados': {label: 'Moldavia y Valaquia bajo ocupación rusa',
     labelEn: 'Moldavia and Wallachia under Russian occupation', color: '#8dbfa9', kind: 'disputed'},
   'ocupacion-rusa-varsovia': {label: 'Ducado de Varsovia bajo ocupación rusa', labelEn: 'Duchy of Warsaw under Russian occupation',
-    color: '#c75b5b', kind: 'disputed', territories: ['Ducado de Varsovia']},
-  'reino-polonia': {label: 'Reino de Polonia', labelEn: 'Kingdom of Poland', color: '#c75b5b', kind: 'dependency',
-    overlord: 'rusia'},
+    color: SAXONY, kind: 'disputed', territories: ['Ducado de Varsovia']},
+  'reino-polonia': {label: 'Reino de Polonia', labelEn: 'Kingdom of Poland', color: RU, kind: 'dependency',
+    overlord: 'rusia', territories: ['Polonia']},
   'ciudad-libre-cracovia': {label: 'Ciudad libre de Cracovia', labelEn: 'Free City of Kraków', color: '#d98c8c',
     kind: 'sovereign'},
   'daguestan-ruso': {label: 'Daguestán bajo soberanía rusa', labelEn: 'Dagestan under Russian sovereignty',
@@ -173,13 +188,18 @@ export const NAPOLEONIC_POLITIES = Object.freeze({
   'abjasia-rusa': {label: 'Principado de Abjasia bajo soberanía rusa', labelEn: 'Principality of Abkhazia under Russian sovereignty',
     color: '#9aa86f', kind: 'dependency', overlord: 'rusia'},
 
+  'horda-bukei': {label: 'Horda de Bukéi', labelEn: 'Bukey Horde', color: KAZAKH_KHANATE_COLOR, kind: 'dependency',
+    overlord: 'rusia', outsideEmpire: true, territories: ['Kanato kazajo']},
+
   // The Mediterranean.
   'ocupacion-espana': {label: 'España en guerra: José I y las Juntas', labelEn: 'Spain at war: Joseph I and the Juntas',
     color: '#C5A62B', kind: 'disputed', territories: ['Castilla', 'Aragón', 'León', 'Navarra', 'Valencia', 'Condado de Barcelona']},
   'ocupacion-ragusa': {label: 'Ragusa bajo ocupación francesa', labelEn: 'Ragusa under French occupation',
     color: '#86BBAE', kind: 'disputed'},
   'ocupacion-rusa-kotor': {label: 'Bocas de Kotor bajo ocupación rusa', labelEn: 'Bay of Kotor under Russian occupation',
-    color: '#60784A', kind: 'disputed'},
+    color: RU, kind: 'disputed'},
   'ocupacion-britanica-jonicas': {label: 'Islas Jónicas bajo ocupación británica',
     labelEn: 'Ionian Islands under British occupation', color: '#7A4F3B', kind: 'disputed'},
+  'estados-jonicos': {label: 'Estados Unidos de las Islas Jónicas', labelEn: 'United States of the Ionian Islands',
+    color: '#9A7F5C', kind: 'dependency', overlord: 'reino-unido'},
 });

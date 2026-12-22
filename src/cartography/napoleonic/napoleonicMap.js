@@ -128,7 +128,8 @@ export function napoleonicBase(data) {
     // follows a transferred cell only if the cell itself belonged to it in 1800.
     const holders = new Map();
     for (const [id, state] of states) for (const name of state.territories) holders.set(name, (holders.get(name) || 0) + 1);
-    const shared = new Set([...holders].filter(([, count]) => count > 1).map(([name]) => name));
+    // Tyrol was Bavarian from 1806 and Austrian again from 1814, while Salzburg went the other way: it is also told by the cell.
+    const shared = new Set([...[...holders].filter(([, count]) => count > 1).map(([name]) => name), 'Tirol']);
     baseCache.set(data, {cells, states, shared, ...buildOwnership(cells), years: new Map()});
   }
   return baseCache.get(data);
@@ -243,14 +244,16 @@ export function napoleonicCellsForTerritory(data, territory, year, day = null, p
   // governs only the cells of the state he rules through his other titles.
   if (base.shared.has(territory) && personId) {
     const others = new Set(gobiernosActivos(personId, year).filter(name => name !== territory));
-    const states = [...base.states].filter(([, state]) => state.territories.some(name => others.has(name))).map(([id]) => id);
+    const states = Object.keys(NAPOLEONIC_POLITIES).filter(id => territoriesOf(base, id).some(name => others.has(name)));
     if (states.length) return [...new Set(states.flatMap(id => index.get(`${territory}@${id}`) || []))];
   }
   return [...(index.get(territory) || [])];
 }
 
 function stateWithLabel(base, label) {
-  for (const [id, state] of base.states) if (state.label === label) return id;
+  // A frontier cell carries the labels of both its states.
+  const names = [label, ...label.split(' / ')];
+  for (const name of names) for (const [id, state] of base.states) if (state.label === name) return id;
   return null;
 }
 

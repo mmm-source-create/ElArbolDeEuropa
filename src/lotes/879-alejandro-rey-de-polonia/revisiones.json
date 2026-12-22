@@ -1,0 +1,39 @@
+{
+ "person:ALEXANDER1RUS:government:Polonia:1815:1825:Rey": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Wiener Congreß-Acte, 9 de junio de 1815 (e-archiv.li)",
+    "url": "https://e-archiv.li/files/1815_06_09_Wiener_Kongress_Akte.pdf",
+    "locator": "Art. 1: el ducado de Varsovia «wird mit dem russischen Reiche vereinigt»; el emperador toma «auch den eines Czars und Königs von Polen».",
+    "locatorEn": "Art. 1: the Duchy of Warsaw “wird mit dem russischen Reiche vereinigt”; the emperor takes “auch den eines Czars und Königs von Polen”."
+   },
+   {
+    "title": "Archontology · Finland: Grand Princes 1809–1917",
+    "url": "https://archontology.org/nations/finland/00_1809_1917_s.php",
+    "locator": "Muerte de Alejandro I en Taganrog: «19 Nov/1 Dec 1825» (fechas juliana y gregoriana).",
+    "locatorEn": "Death of Alexander I at Taganrog: “19 Nov/1 Dec 1825” (Julian and Gregorian dates)."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Wiener Congreß-Acte, 9 de junio de 1815 (e-archiv.li)",
+     "url": "https://e-archiv.li/files/1815_06_09_Wiener_Kongress_Akte.pdf",
+     "locator": "Art. 1: el ducado de Varsovia «wird mit dem russischen Reiche vereinigt»; el emperador toma «auch den eines Czars und Königs von Polen».",
+     "locatorEn": "Art. 1: the Duchy of Warsaw “wird mit dem russischen Reiche vereinigt”; the emperor takes “auch den eines Czars und Königs von Polen”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Archontology · Finland: Grand Princes 1809–1917",
+     "url": "https://archontology.org/nations/finland/00_1809_1917_s.php",
+     "locator": "Muerte de Alejandro I en Taganrog: «19 Nov/1 Dec 1825» (fechas juliana y gregoriana).",
+     "locatorEn": "Death of Alexander I at Taganrog: “19 Nov/1 Dec 1825” (Julian and Gregorian dates)."
+    }
+   ]
+  }
+ }
+}

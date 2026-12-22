@@ -7,9 +7,25 @@ import {bosniaHumScope} from './regions/bosniaHumRoutes.js';
 import {posavinaRagusaScope} from './regions/posavinaRagusaRoutes.js';
 import {balkansFullScope} from './regions/balkansFullRoutes.js';
 import {netherlandsGovernorScope} from './netherlandsGovernorScopes.js';
+// The khans of one zhuz governed its pastures, not the whole Kazakh khanate.
+const ZHUZ_SOURCE = {title: 'e-history.kz · Completion of the formation of the Kazakh nation', url: 'https://e-history.kz/en/history-of-kazakhstan/show/9550',
+  locator: 'El zhuz Mayor, del Syr Daria a los Siete Ríos; el Medio, en el centro y el nordeste; el Menor, en el bajo Syr Daria, las orillas del Aral y el norte del Caspio.'};
+const JUNIOR_ZHUZ = ['Buzikkala', 'Chet_Irgiz', 'Emba', 'Irgiz', 'Karasay', 'Kayrakty', 'Or_Aktobe', 'Sazanbay', 'Turgay', 'Ulkayak',
+  'Yangikent', 'Jubara', 'Jand', 'Karmakshi', 'Barchkend'];
+const MIDDLE_ZHUZ = ['Aitbulat', 'Alashakhan', 'Arykbalyk', 'Atbasar', 'Aybas', 'Baskamyr', 'Belen_Ana', 'Bolgan_Ana', 'Kabyrga', 'Karasu',
+  'Karaturgay', 'Kokshetau', 'Kon_Tengiz', 'Orda_Bazar', 'Sarykopa', 'Saryozen', 'Shoindykol', 'Talmas_Ata', 'Tengiz', 'Ulytau', 'Zhaldama',
+  'Aksumbe', 'Aktas_Kystagy', 'Artyk_Ata', 'Asanas', 'Kamyskala', 'Karnak', 'Kyr_Uzkand', 'Otrar', 'Ran', 'Sawran', 'Sighnaq', 'Sozak',
+  'Tasty', 'Turkestan', 'Zemukh'];
+const SENIOR_ZHUZ = ['Chach', 'Pishagar', 'Zhaushikumtobe', 'Zomin'];
+const zhuz = (personId, from, through, ids, name) => ({personId, territory: 'Kanato kazajo', from, through, ids, source: ZHUZ_SOURCE,
+  note: `Solo las tierras del zhuz ${name}, no todo el kanato. Los límites entre los zhuzes son aproximados: las zonas de pasto cambiaban con las estaciones.`});
 // Dated regional scopes shared by painting, inspection and the coverage audit.
 // Each ID remains an approximate map cell; sources document authority and named sites.
 const AUTHORITY_MAP_SCOPES = Object.freeze([
+  zhuz('KZABULKHAIR', 1710, 1748, JUNIOR_ZHUZ, 'Menor'),
+  zhuz('KZSAMEKE', 1723, 1738, MIDDLE_ZHUZ, 'Medio'),
+  zhuz('KZABILMAMBET', 1739, 1771, MIDDLE_ZHUZ, 'Medio'),
+  zhuz('KZZHOLBARYS', 1720, 1740, SENIOR_ZHUZ, 'Mayor'),
   // 6.3.4: la ocupación francesa de Saboya no comprende Aosta ni Niza.
   {personId:'FRAN1FRA',territory:'Saboya',from:1536,through:1547,ids:['Chambery','Annecy','Faucigny','La_Roche_Sur_Foron','Sallanches','Moutiers','Saint_Jean_de_Maurienne','Graian_Alps1','Bourg_En_Bresse','Bage','Belley','Thoire'],source:{title:'Enciclopedia Italiana · Savoia',url:'https://www.treccani.it/enciclopedia/savoia_%28Enciclopedia-Italiana%29/',locator:'Ocupación francesa de 1536–1559 y restitución a Manuel Filiberto en la paz de Cateau-Cambrésis.'},note:'Saboya propia, Bresse y Bugey bajo ocupación francesa. Aosta y Niza siguen con el duque; el Chablais y Gex pasan a Berna y al Valais en 1536.'},
   // 6.3.4: la ocupación francesa de Saboya no comprende Aosta ni Niza.
