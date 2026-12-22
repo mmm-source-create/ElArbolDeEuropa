@@ -17,12 +17,6 @@ export const SUCESIONES_V27 = {
   "CARLOS1": {
     "resumen": "Carlos Roberto de Anjou afirmó su autoridad frente a los grandes magnates húngaros. La reorganización de los ingresos regios y de la explotación minera fortaleció a la monarquía."
   },
-  "WEN2": {
-    "resumen": "Reunió las coronas de Bohemia y Polonia y convirtió la riqueza argentífera de Kutná Hora en un apoyo de su poder. Su expansión dinástica preparó la candidatura de su hijo al trono húngaro."
-  },
-  "LADI1": {
-    "resumen": "Su coronación en Cracovia simbolizó la reunificación de una parte importante de las tierras polacas. Combatió a la Orden Teutónica y legó la corona a Casimiro III."
-  },
   "LADI4": {
     "resumen": "Su cercanía a los cumanos provocó tensiones con la Iglesia y con parte de la nobleza húngara. Su reinado estuvo marcado por conflictos internos y terminó con su asesinato."
   },
@@ -134,9 +128,6 @@ export const SUCESIONES_V27 = {
   "PEDRO1BOR": {
     "resumen": "Participó en la guerra de los Cien Años al servicio de la monarquía francesa. Murió en Poitiers, donde Juan II de Francia cayó prisionero."
   },
-  "FERN1ARAG": {
-    "resumen": "El Compromiso de Caspe lo eligió para suceder a Martín I, inaugurando la rama Trastámara de Aragón. Antes había ejercido la regencia de Castilla durante la minoría de Juan II."
-  },
   "JUAN2CAST": {
     "resumen": "Su largo reinado estuvo marcado por la influencia de Álvaro de Luna y por las disputas con la alta nobleza. Fue padre de Enrique IV y de Isabel la Católica."
   },
@@ -226,9 +217,6 @@ export const SUCESIONES_V27 = {
   },
   "JUAN1BERRY": {
     "resumen": "Fue un gran mecenas y coleccionista en la Francia de los Valois. Las Très Riches Heures, encargadas a los hermanos Limbourg, son el ejemplo más célebre de su patrocinio."
-  },
-  "LADISLAO7HUN": {
-    "resumen": "Unió las coronas de Bohemia y Hungría bajo la casa Jagellón. La creciente influencia nobiliaria limitó su capacidad de acción en ambos reinos."
   },
   "RICARDOCORNUALLES": {
     "resumen": "Hermano de Enrique III de Inglaterra, fue elegido rey de Romanos por una parte de los electores. Su candidatura compitió con la de Alfonso X de Castilla durante el interregno imperial."

@@ -587,15 +587,6 @@ export const SOURCES = [
     "general": true
   },
   {
-    "titulo": "Wikipedia",
-    "url": "https://en.wikipedia.org/",
-    "grupo": "Repertorios principales",
-    "territorios": [],
-    "personas": [],
-    "nota": "Herramienta auxiliar de localización, cronología y orientación bibliográfica. Los datos sensibles o dudosos se contrastan siempre que es posible con fuentes más especializadas.",
-    "general": true
-  },
-  {
     "titulo": "Historia Hispánica · Real Academia de la Historia",
     "url": "https://historia-hispanica.rah.es/",
     "grupo": "Archivos e instituciones",
@@ -1601,8 +1592,10 @@ for (let i = SOURCES.length - 1; i >= 0; i--) {
   if (SHARED_TITLES[kept.url]) kept.titulo = SHARED_TITLES[kept.url];
 }
 
-export const SOURCE_PUBLICATIONS = SOURCES.filter(source => source.general);
-export const SOURCE_GROUPS = [...new Set(SOURCE_PUBLICATIONS.map(source => source.grupo))].map(title => ({
+// V12: la bibliografía se publica en orden alfabético; los grupos, también.
+const alfabetico = new Intl.Collator('es', {sensitivity: 'base', numeric: true, ignorePunctuation: true}).compare;
+export const SOURCE_PUBLICATIONS = SOURCES.filter(source => source.general).sort((a, b) => alfabetico(a.titulo, b.titulo));
+export const SOURCE_GROUPS = [...new Set(SOURCE_PUBLICATIONS.map(source => source.grupo))].sort(alfabetico).map(title => ({
   title, sources: SOURCE_PUBLICATIONS.filter(source => source.grupo === title),
 }));
 export const SOURCE_METHOD = [
