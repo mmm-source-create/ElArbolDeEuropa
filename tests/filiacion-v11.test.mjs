@@ -30,3 +30,26 @@ test('V11.3: bracketed MedLands years stay approximate', () => {
     assert.equal(LOTE.revisiones[`person:${id}:birth`].certainty, 'approximate', id);
   }
 });
+
+// V11, second round: src/lotes/993-filiacion-y-fechas-2/ (MedLands, every passage checked against the source).
+const LOTE2 = LOTES.find(lote => lote.nombre === '993-filiacion-y-fechas-2');
+
+test('V11 second round: 46 parent and date reviews with a MedLands passage', () => {
+  const entries = Object.entries(LOTE2.revisiones);
+  assert.equal(entries.length, 46);
+  for (const [key, review] of entries) {
+    const [, id] = key.split(':');
+    const claim = personClaims(byId.get(id)).find(c => c.id === key);
+    assert.ok(claim, key);
+    assert.equal(claim.certainty, review.certainty, key);
+    assert.equal(CLAIM_REVIEWS[key]?.certainty, review.certainty, key);
+    for (const source of review.sources) {
+      assert.match(source.url, /^https:\/\/fmg\.ac\/Projects\/MedLands\//, key);
+      assert.match(source.locator, /«.+»/, key);
+      assert.match(source.locatorEn, /“.+”/, key);
+    }
+  }
+  for (const id of ['ODONIC', 'SALOMEACRAC', 'ENRIQUE2SIL', 'JUANAFRABORBON', 'LUIS7FRA', 'MILUTINSER']) {
+    assert.equal(LOTE2.revisiones[`person:${id}:birth`].certainty, 'approximate', id);
+  }
+});
