@@ -1,4 +1,5 @@
 import {normalizarBusquedaPublica} from '../../domain/people/personLabels.js';
+import {centuriesBetween} from './centuries.js';
 
 export const TERRITORY_REGIONS = {
   iberia: ['Península ibérica', 'Iberian Peninsula'],
@@ -59,24 +60,43 @@ export const territoryLabel = (labels, key, locale='es') => labels[key]?.[locale
 export const territoryPath = item => item.path || `/es/territorio/${item.slug}`;
 export const territoryOrder = (items,locale='es') => items.slice().sort((a,b)=>a.nombre.localeCompare(b.nombre,locale));
 
+export const territoryCenturies = item => new Set((item.intervalos||[]).flatMap(([from,to])=>centuriesBetween(from,to)));
+
 export function territoryFacets(items) {
-  const regiones={}, clases={}, naturalezas={};
+  const regiones={}, clases={}, naturalezas={}, siglos={};
   for(const item of items) {
     for(const region of item.regiones || []) regiones[region]=(regiones[region]||0)+1;
+    for(const century of territoryCenturies(item)) siglos[century]=(siglos[century]||0)+1;
     clases[item.clase]=(clases[item.clase]||0)+1;
     naturalezas[item.naturaleza]=(naturalezas[item.naturaleza]||0)+1;
   }
-  return {regiones,clases,naturalezas};
+  return {regiones,clases,naturalezas,siglos};
 }
 
-export function filterTerritories(items,{query='',region='',nature='',type='',year='',history=false}={}) {
+export function filterTerritories(items,{query='',region='',nature='',type='',century='',year='',history=false}={}) {
   const q=normalizarBusquedaPublica(query.trim());
   const hasYear=String(year).trim()!=='';
   const value=Number(year);
   return items.filter(item=>(!q || normalizarBusquedaPublica([item.nombre,...(item.aliases||[]),...(item.searchAliases||[]),...(item.miembros||[]).map(p=>p.nombre)].join(' ')).includes(q))
     && (!region || item.regiones?.includes(region)) && (!nature || item.naturaleza===nature)
     && (!type || item.clase===type) && (!history || item.editorial)
+    && (!century || territoryCenturies(item).has(Number(century)))
     && (!hasYear || (Number.isInteger(value) && item.intervalos?.some(([from,to])=>value>=from&&value<=to))));
+}
+
+// What the reader typed comes first in the name, then in its variants and
+// last in the people of the territory, where a common name matches many.
+export function territoryMatchOrder(items,query) {
+  const q=normalizarBusquedaPublica(query.trim());
+  if(!q)return items;
+  const rank=item=>{
+    const name=normalizarBusquedaPublica(item.nombre);
+    if(name===q)return 0;
+    if(name.startsWith(q))return 1;
+    if(name.includes(q))return 2;
+    return [...(item.aliases||[]),...(item.searchAliases||[])].some(alias=>normalizarBusquedaPublica(alias).includes(q))?3:4;
+  };
+  return items.map(item=>[rank(item),item]).sort((a,b)=>a[0]-b[0]).map(([,item])=>item);
 }
 
 // Balanced regional previews, rather than the 120 territories with most people.

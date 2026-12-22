@@ -1,4 +1,5 @@
 import {territoryCatalogMetadata} from './territory-catalog.mjs';
+import {storyCardExtras} from '../lib/story-card.mjs';
 import {HISTORIA_TERRITORIOS} from '../../src/content/territorios/index.js';
 import {conyugesDe, gobiernosDe, territoriosDe} from '../../src/domain/genealogy/personAccessors.js';
 import {ACCESOS_CORONAS} from '../../src/content/coronas/index.js';
@@ -334,6 +335,7 @@ async function generarCatalogosPublicos() {
     minutos: Array.isArray(historia.pasos) && historia.pasos.length
       ? Math.max(2, Math.round(historia.pasos.map(paso => [paso.titulo, paso.texto].filter(Boolean).join(" ")).join(" ").split(/\s+/).filter(Boolean).length / 180 + historia.pasos.length * 0.5))
       : 0,
+    ...storyCardExtras(historia),
   }));
 
   // Puertas de distintas épocas con imágenes y créditos ya disponibles en el Atlas.

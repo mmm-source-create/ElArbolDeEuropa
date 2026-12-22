@@ -8,6 +8,8 @@ import {JSDOM} from 'jsdom';
 import {PERSONAS} from '../src/data/personas.js';
 import {HISTORIAS} from '../src/data/historias.js';
 import StoryCatalog from '../src/features/stories/StoryCatalog.jsx';
+import {readCatalogParams,writeCatalogParams} from '../src/features/public/useCatalogParams.js';
+import {storyCardExtras} from '../scripts/lib/story-card.mjs';
 import DynastyArms from '../src/components/DynastyArms.jsx';
 import {escudoDe} from '../src/content/dinastias/escudos.js';
 import {mapAuthoritiesForPerson} from '../src/cartography/mapAuthorities.js';
@@ -16,39 +18,52 @@ import {completeEnglishProfile} from '../scripts/generate/complete-english-profi
 import {personClaims} from '../src/evidence/claims.js';
 import {biografiaExtensaPersona} from '../src/content/biografias-extensas.js';
 
-test('las colecciones se abren de una en una, comparten relatos y Todas no duplica', async () => {
+test('las colecciones, el orden y la búsqueda filtran las historias y quedan en la dirección', async () => {
   const dom = new JSDOM('<div id="root"></div>', {url:'https://example.org/es/historias'});
   const previous = {window:global.window, document:global.document, IS_REACT_ACT_ENVIRONMENT:global.IS_REACT_ACT_ENVIRONMENT};
   global.window=dom.window;global.document=dom.window.document;global.IS_REACT_ACT_ENVIRONMENT=true;
   const root=createRoot(document.getElementById('root'));
-  const items=HISTORIAS.map(s=>({...s,slug:s.id}));
+  const items=HISTORIAS.map(s=>({...s,slug:s.id,...storyCardExtras(s)}));
+  const total=HISTORIAS.filter(s=>s.disponible).length;
+  const cards=()=>[...document.querySelectorAll('.public-story-card')];
+  const chip=label=>[...document.querySelectorAll('.people-facet button')].find(b=>b.firstChild.textContent===label);
+  const press=button=>act(()=>button.click());
   try {
     await act(()=>root.render(React.createElement(StoryCatalog,{items})));
-    const tabs=[...document.querySelectorAll('[role=tab]')];
-    assert.deepEqual(tabs.map(t=>t.textContent),['Todas','Colecciones']);
-    assert.equal(document.querySelectorAll('.public-story-card').length,HISTORIAS.filter(s=>s.disponible).length); // 9.0.0: compared with the data, not a fixed number that every batch has to raise.
-    assert.equal(document.querySelectorAll('.story-review-note').length,0);
-    await act(()=>tabs[0].dispatchEvent(new window.KeyboardEvent('keydown',{key:'ArrowRight',bubbles:true})));
-    assert.equal(document.activeElement,tabs[1]);assert.equal(tabs[1].getAttribute('aria-selected'),'true');
-    const buttons=[...document.querySelectorAll('[aria-expanded]')];
-    assert.equal(buttons.length,5);assert.ok(buttons.every(b=>b.getAttribute('aria-expanded')==='false'));
-    await act(()=>buttons[0].click());
-    assert.equal(buttons[0].getAttribute('aria-expanded'),'true');
-    assert.equal(document.querySelectorAll('.story-collection-card .public-story-card').length,7);
-    assert.equal([...document.querySelectorAll('h3')].filter(h=>h.textContent==='El reino de los cielos').length,1);
-    await act(()=>buttons[1].click());
-    assert.equal(buttons[0].getAttribute('aria-expanded'),'false');assert.equal(buttons[1].getAttribute('aria-expanded'),'true');
-    assert.equal(document.querySelectorAll('.story-collection-card .public-story-card').length,5);
-    assert.equal([...document.querySelectorAll('h3')].filter(h=>h.textContent==='El reino de los cielos').length,1);
-    await act(()=>buttons[1].click());assert.ok(buttons.every(b=>b.getAttribute('aria-expanded')==='false'));
-    await act(()=>buttons[2].click());assert.equal(buttons[2].getAttribute('aria-expanded'),'true');assert.equal(document.querySelectorAll('.story-collection-card .public-story-card').length,16);assert.equal(document.querySelectorAll('.story-collection-card .story-coming-list li').length,0);
-    await act(()=>tabs[0].click());assert.equal(document.querySelectorAll('.public-story-card').length,HISTORIAS.filter(s=>s.disponible).length);
-    await act(()=>root.render(React.createElement(StoryCatalog,{items:[{id:'gioconda',nombre:'Mona Lisa',pasos:11,path:'/en/story/mona-lisa'}],locale:'en'})));
-    await act(()=>document.querySelectorAll('[role=tab]')[1].click());
-    assert.equal(document.querySelectorAll('[aria-expanded]')[1].textContent,'Popular Culture1 story');
+    // Every story keeps its link in the page; the ones after the first 24 wait for «Ver más».
+    assert.equal(cards().length,total);
+    assert.equal(cards().filter(c=>!c.hidden).length,24);
+    await press(document.querySelector('.people-more'));
+    assert.equal(cards().filter(c=>!c.hidden).length,Math.min(48,total));
+    for(const [label,n] of [['Cruzadas',7],['Cultura Popular',5],['Herencias conflictivas',16]]){
+      await press(chip(label));
+      assert.equal(chip(label).getAttribute('aria-pressed'),'true');
+      assert.equal(cards().length,n,label);
+      assert.equal(cards().filter(c=>c.querySelector('h3').textContent==='El reino de los cielos').length,label==='Herencias conflictivas'?0:1);
+    }
+    assert.equal(window.location.search,'?coleccion=herencias-conflictivas');
+    await press(document.querySelector('.people-facets-clear'));
+    assert.equal(cards().length,total);assert.equal(window.location.search,'');
+    await press([...document.querySelectorAll('.people-order button')].find(b=>b.textContent==='Cronológico'));
+    assert.equal(cards()[0].querySelector('h3').textContent,'Leonor de Aquitania: dos coronas y una dinastía');
+    await press(chip('s. XII'));
+    assert.ok(cards().length>0&&cards().length<total);
+    // Reading progress adds its own filter and the shortcut to go on.
+    await act(()=>root.render(React.createElement(StoryCatalog,{items,progress:{gioconda:{last:3,read:[1,2]}}})));
+    await press(document.querySelector('.people-facets-clear'));
+    assert.equal(document.querySelector('.story-resume a').getAttribute('href'),'/es/historia/gioconda/capitulo/3');
+    await press(chip('Empezadas'));
+    assert.deepEqual(cards().map(c=>c.querySelector('h3').textContent),['En busca de la Gioconda']);
   } finally {
     await act(()=>root.unmount());dom.window.close();Object.assign(global,previous);
   }
+});
+
+test('la dirección solo acepta filtros conocidos y conserva los demás parámetros', () => {
+  const schema={region:{param:'region',initial:'',valid:v=>v==='italy'},order:{param:'orden',initial:'a'}};
+  assert.deepEqual(readCatalogParams(schema,'?region=nada&orden=b'),{region:'',order:'b'});
+  assert.equal(writeCatalogParams(schema,{region:'italy',order:'a'},'?otro=1&orden=b'),'?otro=1&region=italy');
+  assert.equal(writeCatalogParams(schema,{region:'',order:'a'},'?region=italy'),'');
 });
 
 test('la Beltraneja tiene filiación, matrimonio recíproco y traducción completa sin posesión territorial', () => {
