@@ -1,0 +1,188 @@
+{
+ "ENRIQUEGROSMONT": {
+  "cache": ".cache/portraits-v12/ENRIQUEGROSMONT.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/1/13/Portrait_of_Henry%2C_Duke_of_Lancaster_-_William_Bruges%27s_Garter_Book_%28c.1440-1450%29%2C_f.8_-_BL_Stowe_MS_594.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Portrait_of_Henry,_Duke_of_Lancaster_-_William_Bruges's_Garter_Book_(c.1440-1450),_f.8_-_BL_Stowe_MS_594.jpg",
+  "reviewedAt": "2026-12-22"
+ },
+ "JUANCHANDOS": {
+  "cache": ".cache/portraits-v12/JUANCHANDOS.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Chandos_1430.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Chandos_1430.jpg",
+  "reviewedAt": "2026-12-22"
+ },
+ "EDUNEGRO": {
+  "cache": ".cache/portraits-v12/EDUNEGRO.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/9/99/Edward_the_Black_Prince_1430.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Edward_the_Black_Prince_1430.jpg",
+  "reviewedAt": "2026-12-22"
+ },
+ "TOMASBEAUCHAMP11": {
+  "cache": ".cache/portraits-v12/TOMASBEAUCHAMP11.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Warwick_1430.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Warwick_1430.jpg",
+  "reviewedAt": "2026-12-22"
+ },
+ "JUANBEAUCHAMPKG": {
+  "cache": ".cache/portraits-v12/JUANBEAUCHAMPKG.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Beauchamp_1430.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Beauchamp_1430.jpg",
+  "reviewedAt": "2026-12-22"
+ },
+ "GUILLERMOMONTAGU2": {
+  "cache": ".cache/portraits-v12/GUILLERMOMONTAGU2.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/6/68/Salisbury_1430.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Salisbury_1430.jpg",
+  "reviewedAt": "2026-12-22"
+ },
+ "TOMASHOLLANDKENT": {
+  "cache": ".cache/portraits-v12/TOMASHOLLANDKENT.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Thomas_Holland_1430.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Thomas_Holland_1430.jpg",
+  "reviewedAt": "2026-12-22"
+ },
+ "ROGERMORTIMER2MARCH": {
+  "cache": ".cache/portraits-v12/ROGERMORTIMER2MARCH.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Conte_de_la_Marsche.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Conte_de_la_Marsche.jpg",
+  "reviewedAt": "2026-12-22"
+ },
+ "GODOFREDO1LOV": {
+  "cache": ".cache/portraits-v12/GODOFREDO1LOV.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Godfrid1.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Godfrid1.jpg",
+  "reviewedAt": "2026-12-22"
+ },
+ "GODOFREDO2LOV": {
+  "cache": ".cache/portraits-v12/GODOFREDO2LOV.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Godfrei2.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Godfrei2.jpg",
+  "crop": [
+   0.07,
+   0.925,
+   0.036,
+   0.945
+  ],
+  "reviewedAt": "2026-12-22"
+ },
+ "GODOFREDO3LOV": {
+  "cache": ".cache/portraits-v12/GODOFREDO3LOV.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/1/15/Godfrei3.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Godfrei3.jpg",
+  "reviewedAt": "2026-12-22"
+ },
+ "ENRIQ1BR": {
+  "cache": ".cache/portraits-v12/ENRIQ1BR.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Henry_I%2C_Duke_of_Brabant.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Henry_I,_Duke_of_Brabant.jpg",
+  "crop": [
+   0.083,
+   0.885,
+   0.034,
+   0.958
+  ],
+  "reviewedAt": "2026-12-22"
+ },
+ "ENRIQ2BR": {
+  "cache": ".cache/portraits-v12/ENRIQ2BR.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Jindra2_Brabant.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Jindra2_Brabant.jpg",
+  "crop": [
+   0.083,
+   0.875,
+   0.03,
+   0.957
+  ],
+  "reviewedAt": "2026-12-22"
+ },
+ "ENRIQ3BR": {
+  "cache": ".cache/portraits-v12/ENRIQ3BR.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/2/24/Jindra3_Brabant.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Jindra3_Brabant.jpg",
+  "crop": [
+   0.07,
+   0.86,
+   0.034,
+   0.96
+  ],
+  "reviewedAt": "2026-12-22"
+ },
+ "JUAN1BR": {
+  "cache": ".cache/portraits-v12/JUAN1BR.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/1/12/John_I_of_Brabant_%28engraving%2C_1600%29.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:John_I_of_Brabant_(engraving,_1600).jpg",
+  "crop": [
+   0.075,
+   0.875,
+   0.033,
+   0.96
+  ],
+  "reviewedAt": "2026-12-22"
+ },
+ "JUAN2BRAB": {
+  "cache": ".cache/portraits-v12/JUAN2BRAB.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/6/61/Jan2Brabant.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Jan2Brabant.jpg",
+  "crop": [
+   0.054,
+   0.85,
+   0.036,
+   0.955
+  ],
+  "reviewedAt": "2026-12-22"
+ },
+ "JUAN3BRAB": {
+  "cache": ".cache/portraits-v12/JUAN3BRAB.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Jan3Brabant.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Jan3Brabant.jpg",
+  "reviewedAt": "2026-12-22"
+ },
+ "WEN1LUX": {
+  "cache": ".cache/portraits-v12/WEN1LUX.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Johana_Vaclav.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Johana_Vaclav.jpg",
+  "crop": [
+   0.065,
+   0.485,
+   0.028,
+   0.88
+  ],
+  "reviewedAt": "2026-12-22"
+ },
+ "JUANABR": {
+  "cache": ".cache/portraits-v12/JUANABR.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Johana_Vaclav.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Johana_Vaclav.jpg",
+  "crop": [
+   0.47,
+   0.875,
+   0.028,
+   0.88
+  ],
+  "reviewedAt": "2026-12-22"
+ },
+ "JOHN4BRAB": {
+  "cache": ".cache/portraits-v12/JOHN4BRAB.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/f/f4/JanOdAnt.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:JanOdAnt.jpg",
+  "crop": [
+   0.08,
+   0.905,
+   0.03,
+   0.96
+  ],
+  "reviewedAt": "2026-12-22"
+ },
+ "PHILSTPOL": {
+  "cache": ".cache/portraits-v12/PHILSTPOL.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Filipodant.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Filipodant.jpg",
+  "crop": [
+   0.07,
+   0.895,
+   0.036,
+   0.945
+  ],
+  "reviewedAt": "2026-12-22"
+ }
+}

@@ -1,6 +1,5 @@
 // V5.23 · Resúmenes para figuras relevantes que aún no tenían texto editorial.
 export const MINIBIOGRAFIAS_V523 = Object.freeze({
-  "MARGFLAN": {"resumen": "Heredera de Flandes, Artois y el condado de Borgoña, se casó en 1369 con Felipe el Atrevido, duque de Borgoña. Su herencia fue la base del gran estado borgoñón de sus descendientes."},
   "CATVALCOUR": {"resumen": "Hija de Carlos de Valois y Catalina de Courtenay, heredó el título de emperatriz latina de Constantinopla, ya sin territorio. Casada con Felipe de Tarento, residió en la corte angevina de Nápoles."},
   "JOHNSIGBRAND": {"resumen": "Elector de Brandeburgo desde 1608. En 1613 adoptó el calvinismo y en 1618 heredó el ducado de Prusia, que unió a Brandeburgo bajo los Hohenzollern."},
   "MARIADEMEDICI": {"resumen": "Hija del gran duque Francisco I de Toscana y segunda esposa de Enrique IV de Francia. Regente por su hijo Luis XIII tras el asesinato del rey en 1610, terminó desterrada tras enfrentarse a Richelieu."},

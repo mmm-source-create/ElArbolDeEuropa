@@ -63,17 +63,11 @@ export const MONARCAS_MEDIEVALES = Object.freeze({
   "RAYMOND3TRIPOLI": {
     "biografia": "Conde de Trípoli y uno de los grandes barones del reino. Actuó como regente y fue una figura central en las luchas políticas que precedieron a Hattin."
   },
-  "HENRY2ING": {
-    "resumen": "Rey Plantagenet que construyó un extenso dominio anglo-francés y reforzó la justicia regia en Inglaterra. Su conflicto con Tomás Becket y la rivalidad entre sus hijos marcaron el final de su reinado."
-  },
   "ELEANORAQUIT": {
     "resumen": "Duquesa de Aquitania y reina consorte de Francia y después de Inglaterra. Su extraordinaria red familiar la convirtió en una de las figuras dinásticas más influyentes de la Europa del siglo XII."
   },
   "FEL2FRA": {
     "resumen": "Rey capeto que reforzó decisivamente la monarquía francesa frente a los Plantagenet. La victoria de Bouvines en 1214 consolidó su autoridad y transformó el equilibrio político de Francia."
-  },
-  "JUANSINTIERRA": {
-    "resumen": "Rey de Inglaterra cuyo reinado estuvo marcado por la pérdida de gran parte de los dominios continentales de los Plantagenet y por la crisis que desembocó en la Carta Magna de 1215."
   },
   "ALF8CAST": {
     "resumen": "Rey de Castilla durante la expansión cristiana hacia el sur peninsular. Tras la derrota de Alarcos, su victoria en Las Navas de Tolosa en 1212 reforzó decisivamente la posición castellana."
@@ -112,9 +106,6 @@ export const MONARCAS_MEDIEVALES = Object.freeze({
   "ENRIQ7": {
     "resumen": "Primer emperador de la casa de Luxemburgo. Intentó restaurar la autoridad imperial en Italia, pero su temprana muerte dejó incompleto un proyecto que anticipaba el ascenso de su dinastía."
   },
-  "EDUARDO3ING": {
-    "resumen": "Rey de Inglaterra que inició la fase dinástica de la Guerra de los Cien Años al reclamar la corona francesa. Las victorias de Crécy y Poitiers elevaron temporalmente el poder militar inglés."
-  },
   "JUAN2FRA": {
     "resumen": "Rey de Francia capturado por los ingleses en la batalla de Poitiers de 1356. Su cautiverio agravó la crisis política y financiera de la monarquía francesa durante la Guerra de los Cien Años."
   },
@@ -129,9 +120,6 @@ export const MONARCAS_MEDIEVALES = Object.freeze({
   },
   "PEDRO1CAST": {
     "resumen": "Rey de Castilla enfrentado a una poderosa coalición nobiliaria y a su hermanastro Enrique de Trastámara. Su muerte en Montiel puso fin a la rama legítima de la casa de Borgoña en el trono castellano."
-  },
-  "ENRIQ2CAST": {
-    "resumen": "Primer rey de la casa de Trastámara en Castilla. Alcanzó el trono tras una guerra civil contra Pedro I y fundó una nueva dinastía destinada a dominar buena parte de la política ibérica del siglo XV."
   },
   "CARLOS5FRA": {
     "resumen": "Rey de Francia que reconstruyó la autoridad monárquica tras las grandes derrotas iniciales de la Guerra de los Cien Años. Su gobierno recuperó territorios y fortaleció la administración real."
@@ -151,9 +139,6 @@ export const MONARCAS_MEDIEVALES = Object.freeze({
   },
   "CARLOS6FRA": {
     "resumen": "Rey de Francia cuyo prolongado reinado quedó condicionado por graves crisis de salud y por la guerra civil entre Armagnacs y borgoñones, en plena ofensiva inglesa de la Guerra de los Cien Años."
-  },
-  "JUAN1BORG": {
-    "resumen": "Duque de Borgoña y protagonista de la guerra civil francesa. Ordenó el asesinato de Luis de Orleans y acabó asesinado en Montereau, alimentando la alianza borgoñona con Inglaterra."
   },
   "CARLOS7FRA": {
     "resumen": "Rey de Francia que recuperó la mayor parte del territorio perdido frente a Inglaterra. La intervención de Juana de Arco, la reforma militar y la reconciliación con Borgoña fueron claves de su recuperación."
@@ -175,12 +160,6 @@ export const MONARCAS_MEDIEVALES = Object.freeze({
   },
   "FED3HAB": {
     "resumen": "Emperador Habsburgo de larguísimo reinado que preservó y amplió pacientemente los intereses de su casa. El matrimonio de su hijo Maximiliano con María de Borgoña transformó el futuro de la dinastía."
-  },
-  "CASI4": {
-    "resumen": "Rey de Polonia y gran duque de Lituania cuya numerosa descendencia extendió a los Jagellón por varias coronas de Europa central. Su victoria sobre la Orden Teutónica reforzó el peso regional de Polonia."
-  },
-  "JUAN2ARAG": {
-    "resumen": "Rey de Aragón y de Navarra, figura central de los conflictos dinásticos de la península ibérica del siglo XV. Fue padre de Fernando el Católico y pieza clave en la expansión de los Trastámara."
   },
   "JUANA1CAST": {
     "resumen": "Reina de Castilla y Aragón, hija de los Reyes Católicos y madre de Carlos V. Conservó sus coronas mientras Felipe, Fernando y Carlos ejercieron sucesivamente el gobierno."
