@@ -71,9 +71,6 @@ button.public-door-card { width: 100%; font: inherit; }
 .public-about-strip p { max-width: 780px; margin: 0; color: #6c6253; font-size: var(--fs-sm, 12px); line-height: 1.6; }
 .public-about-actions { display: grid; gap: 7px; }
 .public-about-actions button { border: 1px solid #c8bca3; border-radius: var(--r-sm, 6px); background: #fffdf7; color: var(--eade-muted); padding: 8px 10px; font-size: var(--fs-2xs, 10px); font-weight: 650; cursor: pointer; }
-.public-breadcrumbs { padding: 2px 0 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 7px; color: var(--eade-muted-soft); font-size: var(--fs-2xs, 10px); }
-.public-breadcrumbs a { text-decoration: none; }
-.public-breadcrumbs a:hover { color: var(--eade-wine); }
 .public-page-title { max-width: 760px; margin: 8px auto 30px; text-align: center; }
 .public-page-icon { width: 42px; height: 42px; margin: 0 auto 11px; display: grid; place-items: center; border-radius: 999px; background: #efe5d3; color: var(--eade-wine); }
 .public-page-title h1 { margin: 7px 0 9px; font: 500 clamp(38px, 6vw, 60px)/1 "Iowan Old Style", "Palatino Linotype", Georgia, serif; }
@@ -177,7 +174,7 @@ html[data-eade-theme="dark"] .public-gnonai-dots { fill: #12151d; }
   text-align: center;
 }
 .public-about-actions a:hover { border-color: #a99575; color: var(--eade-wine, #7a2e2e); }
-.public-info-page { max-width: 1080px; }
+.public-info-page { --page-width: 1080px; max-width: 1080px; }
 .public-info-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .public-info-card {
   padding: 22px;
@@ -197,7 +194,7 @@ html[data-eade-theme="dark"] .public-gnonai-dots { fill: #12151d; }
 .public-ack-note strong { color: var(--eade-ink, #2c2620); font-size: var(--fs-xs, 11px); }
 .public-ack-close { position: absolute; top: 3px; right: 5px; border: 0; background: none; color: inherit; font-size: 15px; line-height: 1; padding: 2px 4px; cursor: pointer; }
 @media (max-width: 760px) { .public-info-grid { grid-template-columns: 1fr; } }
-.territory-page { max-width:1120px; font-size:var(--fs-sm, 12px); line-height:1.65; }
+.territory-page { --page-width:1120px; max-width:1120px; font-size:var(--fs-sm, 12px); line-height:1.65; }
 .territory-page .territory-hero {max-width:820px;margin:8px auto 32px;padding:24px 0 34px;border-bottom:1px solid var(--eade-border)}
 .territory-page .territory-hero h1 {font:500 clamp(38px,6vw,60px)/1 var(--eade-serif);margin:7px 0 9px}
 .territory-page .territory-hero p {font-size:var(--fs-md, 13px);line-height:1.6}

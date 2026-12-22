@@ -1,3 +1,4 @@
+import Breadcrumbs from '../../components/Breadcrumbs.jsx';
 import {ensureCanonical} from "../public/headMetadata.js";
 import {resolveSiteUrl, SITE_NAME} from "../../app/siteConfig.js";
 import "../../styles/app.css";
@@ -30,9 +31,7 @@ export default function DesafioPage() {
     <div className="desafio-page">
       <SiteHeader />
       <main className="desafio-page-main">
-        <nav className="desafio-breadcrumbs" aria-label="Migas de pan">
-          <a href="/es">Inicio</a><span aria-hidden="true">›</span><span aria-current="page">Desafío</span>
-        </nav>
+        <Breadcrumbs items={[{label:'Inicio',href:'/es'},{label:'Desafío'}]}/>
         <Desafio personas={PERSONAS} />
       </main>
       <SiteFooter />

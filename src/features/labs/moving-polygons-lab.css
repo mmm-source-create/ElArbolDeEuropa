@@ -1,7 +1,7 @@
 /* 7.15.0 · Laboratorio de mapas animados (Moving Polygons). */
-.mp-lab { max-width: 1120px; }
-.mp-lab .public-breadcrumbs { align-items: baseline; }
-.mp-lang { margin-left: auto; color: var(--eade-wine); }
+.mp-lab { --page-width: 1120px; max-width: 1120px; }
+.lab-bar-trail { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
+.mp-lang { flex: none; color: var(--eade-wine); font: 500 var(--fs-xs)/1.5 var(--eade-sans); }
 .mp-badge { max-width: 760px; margin: -12px auto 26px; padding: 8px 14px; border: 1px dashed var(--eade-border-strong); border-radius: var(--r-md); color: var(--eade-muted); font-size: var(--fs-sm); text-align: center; background: var(--eade-paper-soft); }
 
 .mp-stage { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 28px; align-items: start; margin: 0 auto 40px; }
@@ -124,7 +124,6 @@ html[data-eade-theme="dark"] .mp-load { box-shadow: 0 6px 18px rgba(0, 0, 0, .35
 }
 
 /* 10.x · Laboratorios: índice, barra común, estado de las pruebas y enlace a «Europa en <año>». */
-.lab-bar .public-breadcrumbs { align-items: baseline; }
 .lab-number { margin-right: 8px; color: var(--eade-wine); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; font-size: var(--fs-xs); }
 .lab-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 

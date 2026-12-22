@@ -1,3 +1,4 @@
+import Breadcrumbs from '../../components/Breadcrumbs.jsx';
 import Institutions from '../../components/Institutions.jsx';
 import EntityEvidence from '../../components/ClaimLink.jsx';
 import {ArrowRight} from 'lucide-react';
@@ -18,7 +19,7 @@ export default function EnglishTerritory({data:d}){
  const partes=d.relacionados.filter(t=>!(d.componentes||[]).some(c=>c.name===t.nombre)).map(t=>({nombre:t.nombre,href:relatedPath(t)}));
  const kind=d.naturaleza==='agrupacion'?'Exploration grouping':d.naturaleza==='compuesta'?'Composite entity':'Historical entity';
  return <main className="public-main territory-page">
-  <nav className="public-breadcrumbs" aria-label="Breadcrumb"><a href="/en">Home</a><span>›</span><a href="/en/territories">Territories</a><span>›</span><span aria-current="page">{d.nombre}</span></nav>
+  <Breadcrumbs locale="en" items={[{label:'Home',href:'/en'},{label:'Territories',href:'/en/territories'},{label:d.nombre}]}/>
   <header className={`public-page-title territory-hero${d.situacion?' has-map':''}`}><div className="territory-hero-copy"><TerritoryIcon/>
    <span>{rankLabel(d.clase)} · {kind}</span><h1>{d.nombre}</h1>
    <p>{d.resumen?.trim()?<LinkedText parts={resumenParts}/>:d.nota||`This page gathers the governments and connections recorded for ${d.nombre}. The series may be incomplete: a missing record does not mean that the territory had no government.`}</p>
