@@ -29,11 +29,10 @@ export default function Sucesion({territorio}) {
     <div className="territory-succession-columns">{grupos.map(t => <div className="territory-succession-group" key={t}>
       {(grupos.length > 1 || t !== territorio.nombre) && <h3>{t}</h3>}
       <ol className="territory-succession-list">{filas.filter(f => f.gobierno.territorio === t).map(({persona:p, gobierno:g, key, solapados, contextoDesde}) => <li key={key}>
-        <div className="territory-succession-date">{g.desde}–{g.hasta}</div>
+        <div className="territory-succession-date">{g.desde === g.hasta ? g.desde : `${g.desde}–${g.hasta}`}</div>
         <div className="territory-succession-card">
           <h4><a href={`/es/persona/${encodeURIComponent(p.slug)}`}>{p.nombre}</a></h4>
-          <p>{g.titulo}<span className="territory-succession-condition">{g.condicion}</span></p>
-          <p className="territory-succession-meta">{p.dinastia}{g.ambito ? ` · ${g.ambito}` : ''}</p>
+          <p>{g.titulo}{(p.dinastia || g.ambito) && <span className="territory-succession-condition">{[p.dinastia, g.ambito].filter(Boolean).join(' · ')}</span>}{g.condicion !== 'efectivo' && <span className="territory-succession-condition">{g.condicion}</span>}</p>
           {contextoDesde > g.desde && <p className="territory-succession-meta">En este conjunto desde {contextoDesde}; el mandato comenzó antes.</p>}
           {g.nota && <p className="territory-succession-meta">{g.nota}</p>}
           {(territorio.sucesiones?.relevos || []).filter(r=>r.sucesor.persona.id===p.id&&coincideMandato(g,r.sucesor,r.territorio)).map(r=><RelevoExplicado key={r.id} relevo={r}/>)}

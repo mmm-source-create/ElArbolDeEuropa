@@ -70,11 +70,10 @@ export default function EnglishSuccession({territory: d}) {
     <div className="territory-succession-columns">{groups.map(t => <div className="territory-succession-group" key={t}>
       {(groups.length > 1 || t !== d.key) && <h3>{rows.find(r => r.gobierno.territorio === t)?.gobierno.englishTerritory || t}</h3>}
       <ol className="territory-succession-list">{rows.filter(r => r.gobierno.territorio === t).map(({persona: p, gobierno: g, key, solapados, contextoDesde}) => <li key={key}>
-        <div className="territory-succession-date">{g.desde}–{g.hasta}</div>
+        <div className="territory-succession-date">{g.desde === g.hasta ? g.desde : `${g.desde}–${g.hasta}`}</div>
         <div className="territory-succession-card">
           <h4><Person persona={p}/></h4>
-          <p>{g.englishTitle}<span className="territory-succession-condition">{g.englishCondition}</span></p>
-          {g.englishDynasty && <p className="territory-succession-meta">{g.englishDynasty}</p>}
+          <p>{g.englishTitle}{g.englishDynasty && <span className="territory-succession-condition">{g.englishDynasty}</span>}{g.condicion !== 'efectivo' && <span className="territory-succession-condition">{g.englishCondition}</span>}</p>
           {contextoDesde > g.desde && <p className="territory-succession-meta">In this group from {contextoDesde}; the term began earlier.</p>}
           {g.englishNote && <p className="territory-succession-meta">{g.englishNote}</p>}
           {relevos.filter(r => r.sucesor.persona.id === p.id && coincideMandato(g, r.sucesor, r.territorio)).map(r => <Explained key={r.id} relevo={r}/>)}

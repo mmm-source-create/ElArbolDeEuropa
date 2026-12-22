@@ -48,7 +48,8 @@ export const DYNASTY_CRITERIA = Object.freeze({
 
 export const TERRITORY_CRITERIA = Object.freeze({
   texto: 'Texto editorial (resumen)',
-  evolucion: 'Cronología (evolución)',
+  historia: 'Origen, gobierno y desenlace',
+  evolucion: 'Cronología explicada (cuatro hitos o más, en frases completas)',
   fuentes: 'Fuentes',
   gobernantes: 'Gobernantes registrados',
   dinastias: 'Casas reinantes enlazadas',
@@ -119,11 +120,16 @@ export function dynastyChecks(dynasty, {english = null, arms = false, portraitSh
   };
 }
 
+// A milestone of two or three words («Carta Magna») names a fact without telling it.
+const explainedTimeline = (steps = []) => steps.length >= 4
+  && steps.reduce((sum, step) => sum + step.texto.length, 0) / steps.length >= 60;
+
 export function territoryChecks(territory, {english = null} = {}) {
   const governed = (territory.gobiernos || []).length > 0;
   return {
     texto: Boolean(territory.editorial && (territory.resumen || '').trim()),
-    evolucion: (territory.evolucion || []).length > 0,
+    historia: Boolean(territory.historia?.origen && territory.historia.gobierno && territory.historia.desenlace),
+    evolucion: explainedTimeline(territory.evolucion),
     fuentes: (territory.fuentes || []).length > 0,
     gobernantes: governed,
     ...(governed ? {dinastias: (territory.dinastias || []).length > 0} : {}),

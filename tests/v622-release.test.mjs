@@ -62,6 +62,6 @@ test('English territory pages show every territory note and the rank of the terr
     const t = JSON.parse(fs.readFileSync(new URL(`../public/territorios-meta/${file}`, import.meta.url)));
     if (t.nota) assert.ok(ENGLISH_TERRITORY_NOTES[t.nota] || ENGLISH_TERRITORY_NOTES_622[t.nota] || ENGLISH_TERRITORY_NOTES_680[t.nota] || ENGLISH_TERRITORY_NOTES_690[t.nota] || ENGLISH_TERRITORY_NOTES_701[t.nota], t.nota);
   }
-  assert.match(read('src/features/english/EnglishEntity.jsx'), /Rank of the territory/);
+  assert.match(read('src/features/public/TerritoryProfile.jsx'), /en \? 'Rank' : 'Rango'/);
   assert.match(read('scripts/generate/generate-english.mjs'), /fuentes:source\.fuentes/);
 });

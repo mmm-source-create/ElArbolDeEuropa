@@ -227,7 +227,7 @@ console.log(`Acontecimientos en historias: ${inStories} menciones enlazadas en c
 // and the years they cover stand for the subject's lifetime. Recomputed on every run.
 const entityTexts = (data, kind) => kind === 'dinastia'
   ? [data.resumen, data.origen, data.trayectoria, data.legado]
-  : [data.resumen, ...(data.evolucion || []).map(item => item.texto)];
+  : [data.resumen, data.historia?.origen, data.historia?.gobierno, data.historia?.desenlace, ...(data.evolucion || []).map(item => item.texto)];
 const entityPeople = (data, kind) => kind === 'dinastia' ? (data.miembros || []).map(p => p.id) : (data.gobiernos || []).map(g => g.persona?.id);
 function entitySubject(data, kind, key) {
   const years = [...(data.gobiernos || []).flatMap(g => [g.desde, g.hasta]), ...(data.miembros || []).flatMap(p => [p.nac, p.muer])].filter(Number.isFinite);
@@ -246,7 +246,7 @@ for (const {file, kind, locale} of entityFiles) {
   const related = inventory.reverse[kind==='dinastia'?'houses':'territories'][data.key||data.nombre] || [];
   if(related.length) data.eventEvidence=related.map(id=>eventEvidence[locale].get(id));
   else delete data.eventEvidence;
-  const people = biographyLinks(entitySubject(data, kind, data.key || data.nombre), texts, linkIndex[locale], entityPeople(data, kind)).map(({t, p}) => ({t, p}));
+  const people = biographyLinks(entitySubject(data, kind, data.key || data.nombre), texts, linkIndex[locale], entityPeople(data, kind)).filter(({t}) => !data.sinEnlace?.includes(t)).map(({t, p}) => ({t, p}));
   const events = eventMentions(texts, MENTION_TARGETS[locale]).map(({t, p}) => ({t, p}));
   const found = [...people, ...events.filter(event => !people.some(person => person.t === event.t))];
   if (found.length) { data.enlaces = found; entityPages++; entityLinks += found.length; } else delete data.enlaces;

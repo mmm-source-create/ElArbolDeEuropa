@@ -53,8 +53,8 @@ test('English territory pages show the succession, its crises and the linked eve
     for (const c of t.sucesiones?.crisis || []) for (const text of [c.periodo, c.titulo, c.resumen, c.desenlace, ...c.candidatos.flatMap(k => [k.fundamento, k.resultado])]) assert.ok(ENGLISH_SUCCESSION_TEXTS[text], text);
     for (const e of t.eventos || []) assert.ok(ENGLISH_SUCCESSION_TEXTS[e.titulo || e.nombre], e.titulo || e.nombre);
   }
-  assert.match(read('src/features/english/EnglishEntity.jsx'), /<EnglishSuccession territory=\{d\}\/>/);
-  assert.match(read('src/features/english/EnglishEntity.jsx'), /Events linked to its people/);
+  assert.match(read('src/features/english/EnglishTerritory.jsx'), /<EnglishSuccession territory=\{d\}\/>/);
+  assert.match(read('src/features/english/EnglishTerritory.jsx'), /Events linked to its people/);
   assert.equal(ENGLISH_SUCCESSION_TEXTS['Felipe el Atrevido recibe Borgoña'], 'Philip the Bold receives Burgundy');
 });
 

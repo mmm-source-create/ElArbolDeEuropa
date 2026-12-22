@@ -1,3 +1,4 @@
+import {FICHAS_TERRITORIOS} from '../src/content/territorios/fichas.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -34,13 +35,15 @@ test('the NDB is cited by the name of the article, not the website', () => {
 });
 
 test('every political-evolution line of a territory has a hand-made English version', () => {
+  // The reviewed cards (V12) carry each milestone in both languages in their own file.
+  const cards = new Map(Object.values(FICHAS_TERRITORIOS).flatMap(card => card.evolucion.map(item => [item.texto, item.text])));
   const lines = new Set();
   for (const file of fs.readdirSync(new URL('../public/territorios-meta/', import.meta.url))) {
     for (const entry of JSON.parse(fs.readFileSync(new URL(`../public/territorios-meta/${file}`, import.meta.url))).evolucion || []) lines.add(entry.texto);
   }
-  for (const line of lines) assert.ok(ENGLISH_TERRITORY_EVOLUTION[line], line);
+  for (const line of lines) assert.ok(cards.get(line) || ENGLISH_TERRITORY_EVOLUTION[line], line);
   assert.equal(ENGLISH_TERRITORY_EVOLUTION['Fernando III accede a Castilla'], 'Ferdinand III accedes in Castile');
-  assert.match(read('src/features/english/EnglishEntity.jsx'), /Political evolution/);
+  assert.match(read('src/features/english/EnglishTerritory.jsx'), /Political evolution/);
 });
 
 test('machine-translated English names are repaired, with their URLs', () => {
