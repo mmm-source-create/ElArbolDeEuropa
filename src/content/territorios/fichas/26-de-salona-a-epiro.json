@@ -1,0 +1,906 @@
+{
+ "Condado de Salona": {
+  "resumen": "Condado del centro de Grecia, cerca del monte Parnaso. Nació en 1318 en las tierras que habían conquistado los mercenarios catalanes. Lo gobernó durante casi todo el siglo XIV la familia Fadrique, descendiente de un rey de Sicilia. Los otomanos conquistaron el castillo en 1394.",
+  "summary": "A county in central Greece, near Mount Parnassus. It was born in 1318 in the lands that the Catalan mercenaries had conquered. For almost the whole of the 14th century it was ruled by the Fadrique family, descended from a king of Sicily. The Ottomans conquered the castle in 1394.",
+  "historia": {
+   "origen": "Una familia de caballeros franceses, los Autremencourt, gobernó Salona después de la cuarta cruzada. La Compañía Catalana venció a los señores franceses de la zona en 1311. Roger Desllor, un caballero del Rosellón, recibió el castillo y dirigió a los vencedores durante un breve tiempo.",
+   "gobierno": "Alfonso Fadrique, hijo natural del rey Federico II de Sicilia, consiguió después el territorio y lo convirtió en condado. Gobernaba además en nombre de su padre los ducados de Atenas y de Neopatria. Su hijo Pedro Fadrique navegó como corsario y luchó contra los venecianos. Jaime Fadrique heredó el condado de su hermano.",
+   "desenlace": "Luis Fadrique, hijo de Jaime, defendió las tierras catalanas en sus últimos años. Murió en 1382 y dejó el condado a su hija María Fadrique. Ella fue la última condesa. Los otomanos ocuparon Salona en 1394. Los griegos de Morea la recuperaron en 1402 y se la cedieron a los caballeros de San Juan dos años después."
+  },
+  "history": {
+   "origen": "A family of French knights, the Autremencourts, ruled Salona after the Fourth Crusade. The Catalan Company defeated the French lords of the area in 1311. Roger Desllor, a knight from Roussillon, received the castle and led the victors for a short time.",
+   "gobierno": "Alfonso Fadrique, a natural son of King Frederick II of Sicily, later obtained the territory and turned it into a county. He also governed the duchies of Athens and Neopatras in his father’s name. His son Peter Fadrique sailed as a corsair and fought the Venetians. James Fadrique inherited the county from his brother.",
+   "desenlace": "Louis Fadrique, son of James, defended the Catalan lands in their last years. He died in 1382 and left the county to his daughter Maria Fadrique. She was the last countess. The Ottomans occupied Salona in 1394. The Greeks of the Morea recovered it in 1402 and ceded it to the Knights of Saint John two years later."
+  },
+  "evolucion": [
+   {
+    "anio": 1311,
+    "texto": "Los mercenarios catalanes conquistan Salona a sus señores franceses.",
+    "text": "The Catalan mercenaries conquer Salona from its French lords."
+   },
+   {
+    "anio": 1318,
+    "texto": "Alfonso Fadrique empieza a gobernar Salona, que se convierte en condado.",
+    "text": "Alfonso Fadrique begins to rule Salona, which becomes a county."
+   },
+   {
+    "anio": 1338,
+    "texto": "Pedro Fadrique hereda el condado y continúa la guerra contra Venecia.",
+    "text": "Peter Fadrique inherits the county and continues the war against Venice."
+   },
+   {
+    "anio": 1382,
+    "texto": "Muere Luis Fadrique, y su hija María Fadrique recibe el condado.",
+    "text": "Louis Fadrique dies, and his daughter Maria Fadrique receives the county."
+   },
+   {
+    "anio": 1394,
+    "texto": "Los otomanos toman el castillo y ponen fin al gobierno de la familia.",
+    "text": "The Ottomans take the castle and put an end to the rule of the family."
+   },
+   {
+    "anio": 1404,
+    "texto": "El déspota de Morea cede Salona a los caballeros de San Juan.",
+    "text": "The despot of the Morea cedes Salona to the Knights of Saint John."
+   }
+  ]
+ },
+ "Charolais": {
+  "conEnlace": [
+   "FEL1CAST",
+   "CARLOS5",
+   "CAR1BORG"
+  ],
+  "resumen": "Condado del sur de Borgoña, famoso por su ganado. Perteneció a los duques de Borgoña desde 1390, y sus herederos usaron el título de condes. Los Habsburgo lo conservaron después de perder el ducado. Fue durante casi dos siglos una pequeña tierra de los reyes de España dentro de Francia.",
+  "summary": "A county in southern Burgundy, famous for its cattle. It belonged to the dukes of Burgundy from 1390, and their heirs used the title of counts. The Habsburgs kept it after losing the duchy. For almost two centuries it was a small land of the kings of Spain inside France.",
+  "historia": {
+   "origen": "Charolais formaba parte del condado de Chalon y perteneció a los señores de Borbón. Se convirtió en un condado propio en 1316. La primera condesa fue Beatriz de Clermont. Ella se casó con Juan I de Armagnac, y las tierras quedaron en manos de esta familia del sur de Francia.",
+   "gobierno": "Felipe II de Borgoña consiguió el condado en 1390. Carlos I de Borgoña, el Temerario, llevó el título de conde de Charolais antes de ser duque. El rey de Francia ocupó estas tierras cuando Carlos murió en 1477. Tuvo que devolverlas en 1493 a su nieto, Felipe el Hermoso, y así llegaron a los Habsburgo.",
+   "desenlace": "El emperador Carlos V y los reyes de España lo heredaron después. Alberto VII de Austria e Isabel Clara Eugenia lo recibieron en 1598 junto con los Países Bajos. Los príncipes de Condé, parientes del rey de Francia, se quedaron con el condado en 1684. La corona francesa lo recuperó en 1761."
+  },
+  "history": {
+   "origen": "Charolais was part of the county of Chalon and belonged to the lords of Bourbon. It became a county of its own in 1316. The first countess was Beatrice of Clermont. She married John I of Armagnac, and the lands remained in the hands of this family from the south of France.",
+   "gobierno": "Philip II of Burgundy obtained the county in 1390. Charles I of Burgundy, the Bold, bore the title of count of Charolais before he became duke. The king of France occupied these lands when Charles died in 1477. He had to return them in 1493 to his grandson, Philip the Handsome, and thus they reached the Habsburgs.",
+   "desenlace": "Emperor Charles V and the kings of Spain inherited it afterwards. Albert VII, Archduke of Austria and Isabella Clara Eugenia received it in 1598 together with the Low Countries. The princes of Condé, relatives of the king of France, took the county in 1684. The French crown recovered it in 1761."
+  },
+  "evolucion": [
+   {
+    "anio": 1316,
+    "texto": "Charolais se separa de Chalon y se convierte en un condado propio.",
+    "text": "Charolais is separated from Chalon and becomes a county of its own."
+   },
+   {
+    "anio": 1390,
+    "texto": "El duque Felipe II de Borgoña consigue el condado de los Armagnac.",
+    "text": "Duke Philip II of Burgundy obtains the county from the Armagnacs."
+   },
+   {
+    "anio": 1477,
+    "texto": "Muere Carlos el Temerario, y el rey de Francia ocupa sus tierras.",
+    "text": "Charles the Bold dies, and the king of France occupies his lands."
+   },
+   {
+    "anio": 1493,
+    "texto": "Carlos VIII de Francia devuelve el condado al heredero de Borgoña.",
+    "text": "Charles VIII of France returns the county to the heir of Burgundy."
+   },
+   {
+    "anio": 1598,
+    "texto": "Alberto e Isabel Clara Eugenia reciben Charolais y los Países Bajos.",
+    "text": "Albert and Isabella Clara Eugenia receive Charolais and the Low Countries."
+   },
+   {
+    "anio": 1684,
+    "texto": "El condado pasa a los príncipes de Condé, de la familia de los Borbones.",
+    "text": "The county passes to the princes of Condé, of the Bourbon family."
+   }
+  ]
+ },
+ "Gales": {
+  "conEnlace": [
+   "EDUARDO1ING",
+   "ENRIQ8ING",
+   "HENRY2ING"
+  ],
+  "resumen": "País del oeste de Gran Bretaña, montañoso y de lengua celta. Estuvo dividido en varios reinos durante la Edad Media. Eduardo I de Inglaterra lo conquistó en 1282 y dio a su hijo el título de príncipe de Gales. Los herederos de la corona inglesa han llevado desde entonces ese nombre.",
+  "summary": "A country in the west of Great Britain, mountainous and Celtic in language. It was divided into several kingdoms during the Middle Ages. Edward I of England conquered it in 1282 and gave his son the title of prince of Wales. The heirs of the English crown have borne that name ever since.",
+  "historia": {
+   "origen": "Los celtas vivían en Gales antes de la conquista romana. Los sajones los empujaron hacia las montañas del oeste. Rodrigo el Grande reunió casi todo el país en el siglo IX, pero sus hijos lo dividieron. Gwynedd, Powys y Deheubarth fueron los reinos más importantes.",
+   "gobierno": "Los normandos ocuparon las tierras del sur después de conquistar Inglaterra. Los príncipes galeses resistieron en el norte. Llywelyn el Grande, yerno del rey Juan de Inglaterra, dirigió a casi todos ellos hasta su muerte en 1240. Su nieto Llywelyn consiguió en 1267 que el rey inglés reconociera su poder.",
+   "desenlace": "Eduardo I de Inglaterra invadió el país pocos años después. Llywelyn murió en la guerra de 1282, y el principado perdió su independencia. El rey dividió la tierra en condados y dio el título de príncipe a su heredero. Las leyes de Enrique VIII unieron Gales con Inglaterra en 1536."
+  },
+  "history": {
+   "origen": "The Celts lived in Wales before the Roman conquest. The Saxons pushed them towards the mountains of the west. Rhodri the Great united almost the whole country in the 9th century, but his sons divided it. Gwynedd, Powys and Deheubarth were the most important kingdoms.",
+   "gobierno": "The Normans occupied the lands of the south after conquering England. The Welsh princes resisted in the north. Llywelyn the Great, son-in-law of King John of England, led almost all of them until his death in 1240. In 1267 his grandson Llywelyn got the English king to recognise his power.",
+   "desenlace": "Edward I of England invaded the country a few years later. Llywelyn died in the war of 1282, and the principality lost its independence. The king divided the land into counties and gave the title of prince to his heir. The laws of Henry VIII united Wales with England in 1536."
+  },
+  "evolucion": [
+   {
+    "anio": 877,
+    "texto": "Muere Rodrigo el Grande, y sus hijos se reparten los reinos de Gales.",
+    "text": "Rhodri the Great dies, and his sons divide the kingdoms of Wales."
+   },
+   {
+    "anio": 1171,
+    "texto": "El príncipe Rhys, señor del sur, firma la paz con el rey Enrique II.",
+    "text": "Prince Rhys, lord of the south, signs peace with King Henry II."
+   },
+   {
+    "anio": 1240,
+    "texto": "Muere Llywelyn el Grande, que había reunido a los príncipes galeses.",
+    "text": "Llywelyn the Great dies, having united the Welsh princes."
+   },
+   {
+    "anio": 1267,
+    "texto": "El rey de Inglaterra reconoce como príncipe de Gales a otro Llywelyn.",
+    "text": "The king of England recognises another Llywelyn as prince of Wales."
+   },
+   {
+    "anio": 1282,
+    "texto": "Llywelyn muere en la guerra, y Eduardo I de Inglaterra ocupa el país.",
+    "text": "Llywelyn dies in the war, and Edward I of England occupies the country."
+   },
+   {
+    "anio": 1536,
+    "texto": "Enrique VIII une Gales con Inglaterra y le da asientos en el Parlamento.",
+    "text": "Henry VIII unites Wales with England and gives it seats in Parliament."
+   }
+  ]
+ },
+ "Squillace": {
+  "conEnlace": [
+   "GOFFREDOBORJA",
+   "CESARBORJA",
+   "LUCRECIABORJA",
+   "SANCIABORGIA"
+  ],
+  "resumen": "Ciudad y principado del sur de Italia, en la costa jónica de Calabria. Fue primero un condado de los normandos. El rey de Nápoles la convirtió en principado para Jofré Borja, el hijo menor del papa Alejandro VI. La ciudad conserva el castillo de sus antiguos señores.",
+  "summary": "A town and principality in southern Italy, on the Ionian coast of Calabria. It was first a county of the Normans. The king of Naples turned it into a principality for Goffredo Borgia, the youngest son of Pope Alexander VI. The town preserves the castle of its former lords.",
+  "historia": {
+   "origen": "Los griegos fundaron la ciudad, y los romanos enviaron allí a sus colonos. Tuvo obispo desde los primeros siglos del cristianismo. Cerca de ella nació Casiodoro, que creó un monasterio donde los monjes copiaban libros antiguos. Los musulmanes la saquearon varias veces en los siglos IX y X.",
+   "gobierno": "Los normandos ocuparon Calabria en el siglo XI. Hicieron de Squillace la capital de un condado y construyeron su castillo. El almirante Roger de Lauria tomó la ciudad en 1296. Los reyes de Nápoles de la casa de Anjou se la dieron después a dos grandes familias, los Del Balzo y los Ruffo.",
+   "desenlace": "Jofré Borja se casó muy joven con Sancha de Aragón, hija natural del rey de Nápoles, y recibió Squillace como principado. Fue hermano de César Borja y de Lucrecia Borja. Conservó sus tierras cuando murió su padre, el papa. Un pueblo cercano se llama todavía Borgia en recuerdo de la familia."
+  },
+  "history": {
+   "origen": "The Greeks founded the town, and the Romans sent their settlers there. It had a bishop from the first centuries of Christianity. Cassiodorus was born near it and created a monastery where the monks copied ancient books. The Muslims sacked it several times in the 9th and 10th centuries.",
+   "gobierno": "The Normans occupied Calabria in the 11th century. They made Squillace the capital of a county and built its castle. Admiral Roger of Lauria took the town in 1296. The kings of Naples of the house of Anjou later gave it to two great families, the Del Balzos and the Ruffos.",
+   "desenlace": "Goffredo Borgia married Sancha of Aragon, a natural daughter of the king of Naples, when he was very young, and received Squillace as a principality. He was the brother of Cesare Borgia and Lucrezia Borgia. He kept his lands when his father, the pope, died. A nearby town is still called Borgia in memory of the family."
+  },
+  "evolucion": [
+   {
+    "anio": 1296,
+    "texto": "El almirante Roger de Lauria toma la ciudad en la guerra de Sicilia.",
+    "text": "Admiral Roger of Lauria takes the town in the war over Sicily."
+   },
+   {
+    "anio": 1494,
+    "texto": "Jofré Borja se casa con Sancha de Aragón y recibe tierras en el reino.",
+    "text": "Goffredo Borgia marries Sancha of Aragon and receives lands in the kingdom."
+   },
+   {
+    "anio": 1497,
+    "texto": "El rey de Nápoles confirma a Jofré Borja como príncipe de Squillace.",
+    "text": "The king of Naples confirms Goffredo Borgia as prince of Squillace."
+   },
+   {
+    "anio": 1517,
+    "texto": "Muere Jofré Borja por estos años, y su hijo Francisco hereda el principado.",
+    "text": "Goffredo Borgia dies around this year, and his son Francesco inherits the principality."
+   }
+  ]
+ },
+ "Como": {
+  "conEnlace": [
+   "FED1BARBARROJA"
+  ],
+  "resumen": "Ciudad del norte de Italia, junto al lago del mismo nombre y cerca de los pasos de los Alpes. Fue una ciudad libre en la Edad Media y la gran rival de Milán. Los Visconti la ocuparon en el siglo XIV. Se hizo rica con la lana y después con la seda.",
+  "summary": "A city in northern Italy, beside the lake of the same name and near the passes of the Alps. It was a free city in the Middle Ages and the great rival of Milan. The Visconti occupied it in the 14th century. It grew rich with wool and later with silk.",
+  "historia": {
+   "origen": "Los romanos conquistaron el lugar en el año 196 antes de Cristo, y Julio César fundó allí una colonia. Plinio el Viejo y Plinio el Joven nacieron en ella. Los obispos gobernaron la ciudad durante la Alta Edad Media. Los vecinos tomaron el poder en el siglo XI y eligieron a sus propias autoridades.",
+   "gobierno": "Como luchó contra Milán por el control del campo y de los caminos. Se puso por eso al lado del emperador Federico I Barbarroja contra las demás ciudades. Dos familias enemigas, los Rusca y los Vitani, se disputaron después el gobierno. Los Visconti de Milán la dominaron desde 1335.",
+   "desenlace": "La familia Rusca recuperó el poder en 1408, cuando los Visconti estaban débiles. Como volvió a manos de Milán y formó parte de su ducado para siempre desde 1451. Sus talleres vendían paños de lana en todo el Mediterráneo. La ciudad empezó a trabajar la seda en 1510, y todavía es famosa por ella."
+  },
+  "history": {
+   "origen": "The Romans conquered the place in 196 BC, and Julius Caesar founded a colony there. Pliny the Elder and Pliny the Younger were born in it. The bishops ruled the city during the early Middle Ages. The citizens took power in the 11th century and elected their own authorities.",
+   "gobierno": "Como fought Milan for control of the countryside and the roads. For that reason it took the side of Emperor Frederick I Barbarossa against the other cities. Two enemy families, the Ruscas and the Vitanis, later fought over the government. The Visconti of Milan dominated it from 1335.",
+   "desenlace": "The Rusca family recovered power in 1408, when the Visconti were weak. Como returned to the hands of Milan and formed part of its duchy for good from 1451. Its workshops sold woollen cloth throughout the Mediterranean. The city began to work silk in 1510, and it is still famous for it."
+  },
+  "evolucion": [
+   {
+    "anio": 1303,
+    "texto": "Los partidarios del papa expulsan a sus rivales y gobiernan la ciudad.",
+    "text": "The supporters of the pope drive out their rivals and rule the city."
+   },
+   {
+    "anio": 1335,
+    "texto": "Los Visconti, señores de Milán, ocupan Como y acaban con su libertad.",
+    "text": "The Visconti, lords of Milan, occupy Como and end its freedom."
+   },
+   {
+    "anio": 1408,
+    "texto": "La familia Rusca expulsa a los Visconti y gobierna durante unos años.",
+    "text": "The Rusca family drives out the Visconti and rules for some years."
+   },
+   {
+    "anio": 1451,
+    "texto": "Como queda unida para siempre al ducado de Milán, ya de los Sforza.",
+    "text": "Como is joined for good to the duchy of Milan, now under the Sforza."
+   },
+   {
+    "anio": 1510,
+    "texto": "Se instala en Como el trabajo de la seda, que dará fama a la ciudad.",
+    "text": "Silk work is established in Como and will bring fame to the city."
+   }
+  ]
+ },
+ "Ischia": {
+  "conEnlace": [
+   "ALF5ARAG",
+   "VITTORIACOL",
+   "FED1NAP"
+  ],
+  "resumen": "Isla volcánica a la entrada del golfo de Nápoles. Los griegos fundaron allí una de sus primeras colonias en Italia. Su castillo, construido sobre una roca unida a la isla por un puente, defendió a los reyes de Nápoles. Alfonso V de Aragón lo reconstruyó y llevó a la isla vecinos catalanes.",
+  "summary": "A volcanic island at the entrance to the Gulf of Naples. The Greeks founded one of their first colonies in Italy there. Its castle, built on a rock joined to the island by a bridge, defended the kings of Naples. Alfonso V of Aragon rebuilt it and brought Catalan settlers to the island.",
+  "historia": {
+   "origen": "Los griegos de Eubea llegaron a la isla en el siglo VIII antes de Cristo y trabajaron allí el hierro. Los terremotos y las erupciones los obligaron a marcharse. La isla perteneció después a Siracusa, a Nápoles y a Roma. El volcán entró en erupción por última vez en 1301.",
+   "gobierno": "El almirante Roger de Lauria ocupó Ischia en 1284, durante la guerra entre los Anjou y los reyes de Aragón. Los reyes de Nápoles la recuperaron más tarde. Alfonso V de Aragón la conquistó otra vez en 1423, veinte años antes de entrar en Nápoles. Prometió a los habitantes que no la separaría nunca de la corona.",
+   "desenlace": "La isla fue un refugio para la familia real napolitana. El rey Federico I de Nápoles se retiró a su castillo en 1501, cuando los franceses y los españoles se repartieron el reino. La poetisa Vittoria Colonna vivió allí después de casarse con un noble de la familia que lo guardaba. Reunió a escritores y artistas."
+  },
+  "history": {
+   "origen": "The Greeks of Euboea reached the island in the 8th century BC and worked iron there. Earthquakes and eruptions forced them to leave. The island later belonged to Syracuse, Naples and Rome. The volcano erupted for the last time in 1301.",
+   "gobierno": "Admiral Roger of Lauria occupied Ischia in 1284, during the war between the Angevins and the kings of Aragon. The kings of Naples later recovered it. Alfonso V of Aragon conquered it again in 1423, twenty years before entering Naples. He promised the inhabitants that he would never separate it from the crown.",
+   "desenlace": "The island was a refuge for the Neapolitan royal family. King Frederick I of Naples withdrew to its castle in 1501, when the French and the Spanish divided the kingdom. The poet Vittoria Colonna lived there after marrying a nobleman of the family that guarded it. She gathered writers and artists."
+  },
+  "evolucion": [
+   {
+    "anio": 1284,
+    "texto": "El almirante Roger de Lauria ocupa la isla para el rey de Aragón.",
+    "text": "Admiral Roger of Lauria occupies the island for the king of Aragon."
+   },
+   {
+    "anio": 1301,
+    "texto": "El volcán de la isla entra en erupción, y la lava llega hasta el mar.",
+    "text": "The island’s volcano erupts, and the lava reaches the sea."
+   },
+   {
+    "anio": 1423,
+    "texto": "Alfonso V de Aragón conquista Ischia en su lucha por el reino de Nápoles.",
+    "text": "Alfonso V of Aragon conquers Ischia in his struggle for the kingdom of Naples."
+   },
+   {
+    "anio": 1443,
+    "texto": "Alfonso entra en Nápoles y llena la isla de colonos catalanes.",
+    "text": "Alfonso enters Naples and fills the island with Catalan settlers."
+   }
+  ]
+ },
+ "Penthièvre": {
+  "resumen": "Condado del norte de Bretaña, creado en el siglo XI para un hijo del duque. Su heredera, Juana de Penthièvre, se casó con Carlos de Blois y reclamó el ducado bretón. La disputa causó una guerra de más de veinte años. El condado pasó después por muchas familias y fue ducado desde 1569.",
+  "summary": "A county in northern Brittany, created in the 11th century for a son of the duke. Its heiress, Joan of Penthièvre, married Charles of Blois and claimed the Breton duchy. The dispute caused a war of more than twenty years. The county later passed through many families and was a duchy from 1569.",
+  "historia": {
+   "origen": "Eudes, el hijo menor del duque de Bretaña, recibió estas tierras hacia 1039. Sus descendientes las gobernaron durante dos siglos. La familia Lusignan las tuvo desde 1235 hasta 1272. Después volvieron a los duques. Arturo II de Bretaña se las dejó a su hijo menor, Guy de Bretaña.",
+   "gobierno": "Juana de Penthièvre heredó el condado de su padre en 1331. Se casó en 1337 con Carlos de Blois, sobrino del rey de Francia. El duque de Bretaña murió sin hijos en 1341, y Juana reclamó la herencia. Juan de Montfort, su tío, la reclamó también. Francia ayudó a Juana, e Inglaterra a los Montfort.",
+   "desenlace": "Carlos de Blois murió en la batalla de Auray, en 1364. Juana renunció al ducado por el tratado de Guérande, pero conservó Penthièvre hasta su muerte. Las familias Brosse y Luxemburgo heredaron el condado. Los Borbones lo consiguieron a finales del siglo XVII. El último duque de aquella familia murió en 1793."
+  },
+  "history": {
+   "origen": "Eudes, the younger son of the duke of Brittany, received these lands around 1039. His descendants ruled them for two centuries. The Lusignan family held them from 1235 to 1272. They then returned to the dukes. Arthur II of Brittany left them to his younger son, Guy of Brittany.",
+   "gobierno": "Joan of Penthièvre inherited the county from her father in 1331. In 1337 she married Charles of Blois, nephew of the king of France. The duke of Brittany died without children in 1341, and Joan claimed the inheritance. John of Montfort, her uncle, also claimed it. France helped Joan, and England helped the Montforts.",
+   "desenlace": "Charles of Blois died at the Battle of Auray, in 1364. Joan gave up the duchy by the Treaty of Guérande, but kept Penthièvre until her death. The Brosse and Luxembourg families inherited the county. The Bourbons obtained it at the end of the 17th century. The last duke of that family died in 1793."
+  },
+  "evolucion": [
+   {
+    "anio": 1039,
+    "texto": "El duque de Bretaña da estas tierras a Eudes, su hermano menor.",
+    "text": "The duke of Brittany gives these lands to Eudes, his younger brother."
+   },
+   {
+    "anio": 1331,
+    "texto": "Juana de Penthièvre hereda el condado de su padre, Guy de Bretaña.",
+    "text": "Joan of Penthièvre inherits the county from her father, Guy of Brittany."
+   },
+   {
+    "anio": 1337,
+    "texto": "Juana se casa con Carlos de Blois, sobrino del rey de Francia.",
+    "text": "Joan marries Charles of Blois, nephew of the king of France."
+   },
+   {
+    "anio": 1341,
+    "texto": "Empieza la guerra entre Juana y los Montfort por el ducado de Bretaña.",
+    "text": "The war between Joan and the Montforts over the duchy of Brittany begins."
+   },
+   {
+    "anio": 1365,
+    "texto": "Juana renuncia al ducado en Guérande y conserva el condado.",
+    "text": "Joan gives up the duchy at Guérande and keeps the county."
+   },
+   {
+    "anio": 1569,
+    "texto": "El rey de Francia convierte Penthièvre en ducado para los Luxemburgo.",
+    "text": "The king of France turns Penthièvre into a duchy for the Luxembourgs."
+   }
+  ],
+  "sinEnlace": [
+   "Luxemburgo"
+  ]
+ },
+ "Marquesado de Finale": {
+  "conEnlace": [
+   "MAXIM1"
+  ],
+  "resumen": "Pequeño Estado de la costa de Liguria, entre Génova y Francia. La familia Del Carretto lo gobernó durante cuatro siglos y solo reconoció la autoridad del emperador. España lo compró en 1598 porque era un puerto para llegar a Milán. Génova consiguió por fin sus tierras en 1713.",
+  "summary": "A small state on the coast of Liguria, between Genoa and France. The Del Carretto family ruled it for four centuries and recognised only the authority of the emperor. Spain bought it in 1598 because it was a port for reaching Milan. Genoa finally obtained its lands in 1713.",
+  "historia": {
+   "origen": "Los Del Carretto conservaron este territorio cuando vendieron sus otras tierras a la ciudad de Savona, a finales del siglo XII. El marquesado de Finale aparece por primera vez en un documento de 1213. Iba desde el mar hasta los montes. Los emperadores confirmaron varias veces sus derechos.",
+   "gobierno": "Génova quiso dominar el marquesado desde el siglo XIII. Las dos partes lucharon en una guerra dura en 1447 y 1448. Juan Del Carretto tuvo que aceptar en 1451 la autoridad genovesa sobre un tercio de sus tierras. Su sucesor la rechazó en 1496 y buscó el apoyo del emperador Maximiliano.",
+   "desenlace": "Alfonso II del Carretto gobernó desde 1535. Los vecinos se levantaron contra él en 1558, y tuvo que marcharse durante un tiempo. La familia vendió el país a España en 1598. Los soldados españoles desembarcaban allí para ir a Milán. El emperador lo vendió a Génova en 1713."
+  },
+  "history": {
+   "origen": "The Del Carrettos kept this territory when they sold their other lands to the city of Savona, at the end of the 12th century. The marquisate of Finale appears for the first time in a document of 1213. It stretched from the sea to the mountains. The emperors confirmed its rights several times.",
+   "gobierno": "Genoa wanted to dominate the marquisate from the 13th century. The two sides fought a hard war in 1447 and 1448. In 1451 Giovanni Del Carretto had to accept Genoese authority over a third of his lands. His successor rejected it in 1496 and sought the support of Emperor Maximilian.",
+   "desenlace": "Alfonso II del Carretto ruled from 1535. The inhabitants rose against him in 1558, and he had to leave for a time. The family sold the country to Spain in 1598. Spanish soldiers landed there on their way to Milan. The emperor sold it to Genoa in 1713."
+  },
+  "evolucion": [
+   {
+    "anio": 1213,
+    "texto": "Un documento menciona por primera vez el marquesado de Finale.",
+    "text": "A document mentions the marquisate of Finale for the first time."
+   },
+   {
+    "anio": 1451,
+    "texto": "El marqués acepta la autoridad de Génova sobre un tercio de sus tierras.",
+    "text": "The marquis accepts the authority of Genoa over a third of his lands."
+   },
+   {
+    "anio": 1496,
+    "texto": "El emperador Maximiliano confirma los derechos de los Del Carretto.",
+    "text": "Emperor Maximilian confirms the rights of the Del Carrettos."
+   },
+   {
+    "anio": 1558,
+    "texto": "Los habitantes se levantan contra Alfonso II del Carretto y lo expulsan.",
+    "text": "The inhabitants rise against Alfonso II del Carretto and drive him out."
+   },
+   {
+    "anio": 1598,
+    "texto": "España compra el marquesado para tener un puerto cerca de Milán.",
+    "text": "Spain buys the marquisate to have a port near Milan."
+   },
+   {
+    "anio": 1713,
+    "texto": "El emperador vende Finale a Génova, su enemiga durante siglos.",
+    "text": "The emperor sells Finale to Genoa, its enemy for centuries."
+   }
+  ]
+ },
+ "Piombino": {
+  "conEnlace": [
+   "CESARBORJA",
+   "ELISABONAPARTE",
+   "RODRIGOBORJA",
+   "NAPOLEON1"
+  ],
+  "resumen": "Pequeño Estado de la costa de Toscana, frente a la isla de Elba. Nació en 1399, cuando los Appiani vendieron Pisa y se quedaron con este puerto. Fue principado desde 1594. Napoleón se lo dio a su hermana Elisa Bonaparte en 1805, y el congreso de Viena lo unió a Toscana diez años después.",
+  "summary": "A small state on the coast of Tuscany, opposite the island of Elba. It was born in 1399, when the Appiani sold Pisa and kept this port. It was a principality from 1594. Napoleon gave it to his sister Elisa Bonaparte in 1805, and the Congress of Vienna joined it to Tuscany ten years later.",
+  "historia": {
+   "origen": "Los monjes de una abadía cercana fueron los primeros señores del castillo. Pisa lo usó después para defenderse de Génova. Gherardo Appiani, señor de Pisa, vendió su ciudad a los Visconti en 1399. Conservó Piombino, varios pueblos y la isla de Elba, rica en minas de hierro.",
+   "gobierno": "Los Appiani buscaron la protección de los reyes de Nápoles. Jacopo IV Appiani heredó el señorío en 1474 y sirvió a varios Estados como capitán. César Borja lo expulsó en 1501. Recuperó su tierra cuando murió el papa Alejandro VI, y se puso bajo la protección de España.",
+   "desenlace": "Los Médici quisieron quedarse con el puerto durante el siglo XVI. Los Appiani perdieron el principado en 1634, y lo recibieron los Ludovisi y más tarde los Boncompagni. Ambas familias vivieron casi siempre lejos. Los franceses lo ocuparon durante las guerras de Napoleón. Pertenece a Toscana desde 1815."
+  },
+  "history": {
+   "origen": "The monks of a nearby abbey were the first lords of the castle. Pisa later used it to defend itself against Genoa. Gherardo Appiani, lord of Pisa, sold his city to the Visconti in 1399. He kept Piombino, several towns and the island of Elba, rich in iron mines.",
+   "gobierno": "The Appiani sought the protection of the kings of Naples. Jacopo IV Appiani inherited the lordship in 1474 and served several states as a captain. Cesare Borgia drove him out in 1501. He recovered his land when Pope Alexander VI died, and placed himself under the protection of Spain.",
+   "desenlace": "The Medici wanted to keep the port during the 16th century. The Appiani lost the principality in 1634, and it was received by the Ludovisi and later by the Boncompagni. Both families almost always lived far away. The French occupied it during the Napoleonic Wars. It has belonged to Tuscany since 1815."
+  },
+  "evolucion": [
+   {
+    "anio": 1399,
+    "texto": "Gherardo Appiani vende Pisa y conserva Piombino y la isla de Elba.",
+    "text": "Gherardo Appiani sells Pisa and keeps Piombino and the island of Elba."
+   },
+   {
+    "anio": 1501,
+    "texto": "César Borja conquista Piombino y expulsa a Jacopo IV Appiani.",
+    "text": "Cesare Borgia conquers Piombino and drives out Jacopo IV Appiani."
+   },
+   {
+    "anio": 1503,
+    "texto": "Jacopo IV Appiani recupera el señorío tras la muerte de Alejandro VI.",
+    "text": "Jacopo IV Appiani recovers the lordship after the death of Alexander VI."
+   },
+   {
+    "anio": 1594,
+    "texto": "El emperador Rodolfo II convierte el señorío en un principado.",
+    "text": "Emperor Rudolf II turns the lordship into a principality."
+   },
+   {
+    "anio": 1634,
+    "texto": "La familia Ludovisi, protegida por España, recibe el principado.",
+    "text": "The Ludovisi family, protected by Spain, receives the principality."
+   },
+   {
+    "anio": 1805,
+    "texto": "Napoleón entrega Piombino a su hermana Elisa y a su marido.",
+    "text": "Napoleon gives Piombino to his sister Elisa and her husband."
+   },
+   {
+    "anio": 1815,
+    "texto": "El congreso de Viena une Piombino al gran ducado de Toscana.",
+    "text": "The Congress of Vienna joins Piombino to the Grand Duchy of Tuscany."
+   }
+  ]
+ },
+ "Lippe": {
+  "conEnlace": [
+   "PAULINELIPPE"
+  ],
+  "resumen": "Pequeño Estado del noroeste de Alemania, con capital en Detmold. Una misma familia lo gobernó desde el siglo XII hasta 1918. Fue señorío, condado y principado. La princesa Paulina lo salvó durante las guerras de Napoleón y suprimió la servidumbre de los campesinos.",
+  "summary": "A small state in north-western Germany, with its capital in Detmold. The same family ruled it from the 12th century until 1918. It was a lordship, a county and a principality. Princess Pauline saved it during the Napoleonic Wars and abolished the serfdom of the peasants.",
+  "historia": {
+   "origen": "Los señores de Lippe aparecen en el siglo XII como vasallos del duque de Sajonia. Bernardo II fue un fiel compañero de Enrique el León y fundó las ciudades de Lippstadt y de Lemgo. Se hizo monje al final de su vida y viajó a Letonia como misionero. Allí fue obispo.",
+   "gobierno": "Simón V fue el primero que llevó el título de conde. La religión protestante llegó al país en tiempos suyos. La familia se dividió en tres ramas en 1613. La principal vivió en Detmold. Otra de ellas heredó una parte del condado de Schaumburg y formó el pequeño Estado de Schaumburg-Lippe.",
+   "desenlace": "Leopoldo I de Lippe consiguió el título de príncipe del Imperio en 1789. Murió en 1802, y su viuda Paulina gobernó en nombre de su hijo hasta 1820. Entró en la Confederación del Rin y así evitó que Napoleón suprimiera el país. Abolió la servidumbre y abrió escuelas. El último príncipe renunció en 1918."
+  },
+  "history": {
+   "origen": "The lords of Lippe appear in the 12th century as vassals of the duke of Saxony. Bernard II was a faithful companion of Henry the Lion and founded the towns of Lippstadt and Lemgo. He became a monk at the end of his life and travelled to Latvia as a missionary. He was a bishop there.",
+   "gobierno": "Simon V was the first to bear the title of count. The Protestant religion reached the country in his time. The family was divided into three branches in 1613. The main one lived in Detmold. Another of them inherited a part of the county of Schaumburg and formed the small state of Schaumburg-Lippe.",
+   "desenlace": "Leopold I, Prince of Lippe obtained the title of prince of the Empire in 1789. He died in 1802, and his widow Pauline ruled in the name of her son until 1820. She joined the Confederation of the Rhine and thus prevented Napoleon from abolishing the country. She ended serfdom and opened schools. The last prince resigned in 1918."
+  },
+  "evolucion": [
+   {
+    "anio": 1613,
+    "texto": "La familia reparte sus tierras y se divide en tres ramas distintas.",
+    "text": "The family shares out its lands and divides into three different branches."
+   },
+   {
+    "anio": 1789,
+    "texto": "Leopoldo I de Lippe recibe del emperador el título de príncipe.",
+    "text": "Leopold I, Prince of Lippe receives the title of prince from the emperor."
+   },
+   {
+    "anio": 1802,
+    "texto": "Muere Leopoldo, y su viuda Paulina gobierna en nombre de su hijo.",
+    "text": "Leopold dies, and his widow Pauline rules in the name of her son."
+   },
+   {
+    "anio": 1807,
+    "texto": "Paulina entra en la Confederación del Rin y conserva la independencia.",
+    "text": "Pauline joins the Confederation of the Rhine and keeps independence."
+   },
+   {
+    "anio": 1820,
+    "texto": "El hijo de Paulina empieza a gobernar cuando su madre deja el poder.",
+    "text": "Pauline’s son begins to rule when his mother leaves power."
+   }
+  ],
+  "sinEnlace": [
+   "León"
+  ]
+ },
+ "Malta": {
+  "conEnlace": [
+   "CARLOS5",
+   "NAPOLEON1",
+   "SULEIMAN1OSM"
+  ],
+  "resumen": "Archipiélago del centro del Mediterráneo, entre Sicilia y África. Perteneció al reino de Sicilia hasta que Carlos V se lo dio a los caballeros de San Juan en 1530. Los caballeros resistieron un gran ataque otomano en 1565. Napoleón los expulsó en 1798, y la isla pasó después a los británicos.",
+  "summary": "An archipelago in the middle of the Mediterranean, between Sicily and Africa. It belonged to the kingdom of Sicily until Charles V gave it to the Knights of Saint John in 1530. The knights resisted a great Ottoman attack in 1565. Napoleon expelled them in 1798, and the island then passed to the British.",
+  "historia": {
+   "origen": "Fenicios, cartagineses, romanos y bizantinos dominaron la isla en la Antigüedad. Los árabes la conquistaron en el siglo IX. Los normandos de Sicilia la ocuparon en 1091. Malta tuvo desde entonces los mismos reyes que Sicilia, primero los Anjou y desde 1283 los reyes de Aragón.",
+   "gobierno": "Los otomanos expulsaron de Rodas a los caballeros de San Juan en 1522. Carlos V les entregó Malta ocho años después, y Philippe Villiers de L’Isle-Adam se instaló allí con ellos. Jean de Valette defendió la isla en 1565 contra el ejército de Solimán. La capital, La Valeta, lleva su nombre.",
+   "desenlace": "Los grandes maestres gobernaron Malta durante más de dos siglos. Sus barcos luchaban contra los corsarios musulmanes. La población soportó cada vez peor su autoridad. Napoleón ocupó la isla en 1798, de camino a Egipto. Los británicos expulsaron a los franceses poco después y la conservaron en 1814."
+  },
+  "history": {
+   "origen": "Phoenicians, Carthaginians, Romans and Byzantines dominated the island in antiquity. The Arabs conquered it in the 9th century. The Normans of Sicily occupied it in 1091. From then on Malta had the same kings as Sicily, first the Angevins and from 1283 the kings of Aragon.",
+   "gobierno": "The Ottomans expelled the Knights of Saint John from Rhodes in 1522. Charles V gave them Malta eight years later, and Philippe Villiers de L’Isle-Adam settled there with them. Jean de Valette defended the island in 1565 against the army of Suleiman. The capital, Valletta, bears his name.",
+   "desenlace": "The grand masters ruled Malta for more than two centuries. Their ships fought the Muslim corsairs. The population found their authority harder and harder to bear. Napoleon occupied the island in 1798, on his way to Egypt. The British expelled the French shortly afterwards and kept it in 1814."
+  },
+  "evolucion": [
+   {
+    "anio": 1091,
+    "texto": "El conde Roger de Sicilia ocupa Malta, que era de los musulmanes.",
+    "text": "Count Roger of Sicily occupies Malta, which belonged to the Muslims."
+   },
+   {
+    "anio": 1283,
+    "texto": "Los reyes de Aragón consiguen la isla durante la guerra de Sicilia.",
+    "text": "The kings of Aragon obtain the island during the war over Sicily."
+   },
+   {
+    "anio": 1530,
+    "texto": "Carlos V entrega Malta a los caballeros de San Juan, expulsados de Rodas.",
+    "text": "Charles V gives Malta to the Knights of Saint John, expelled from Rhodes."
+   },
+   {
+    "anio": 1565,
+    "texto": "Jean de Valette resiste durante cuatro meses el ataque de los otomanos.",
+    "text": "Jean de Valette resists the attack of the Ottomans for four months."
+   },
+   {
+    "anio": 1798,
+    "texto": "Napoleón ocupa la isla y pone fin al gobierno de los caballeros.",
+    "text": "Napoleon occupies the island and puts an end to the rule of the knights."
+   },
+   {
+    "anio": 1814,
+    "texto": "El tratado de París reconoce Malta como una colonia británica.",
+    "text": "The Treaty of Paris recognises Malta as a British colony."
+   }
+  ]
+ },
+ "Kulmbach": {
+  "resumen": "Margraviato de Franconia, en el sur de Alemania, gobernado por los Hohenzollern. Los príncipes vivieron en el castillo de Plassenburg, sobre la ciudad de Kulmbach. El territorio nació de un reparto familiar en 1398. Desde el siglo XVII se conoció con el nombre de Bayreuth, su nueva capital.",
+  "summary": "A margraviate in Franconia, in southern Germany, ruled by the Hohenzollerns. The princes lived in the castle of Plassenburg, above the town of Kulmbach. The territory was born from a family division in 1398. From the 17th century it was known by the name of Bayreuth, its new capital.",
+  "historia": {
+   "origen": "Los Hohenzollern eran burgraves de Núremberg y tenían muchas tierras en Franconia. Consiguieron Bayreuth en 1248, cuando se extinguieron los condes de Andechs. Federico V dividió sus dominios entre sus hijos en 1398. La parte de las montañas tuvo su capital en Kulmbach.",
+   "gobierno": "Los husitas, unos rebeldes religiosos de Bohemia, saquearon la región y destruyeron Bayreuth. El margrave Juan reconstruyó la ciudad y gobernó hasta 1457. La familia reunió Kulmbach y Ansbach en 1474. Federico I de Brandeburgo-Ansbach heredó Kulmbach de su hermano en 1495.",
+   "desenlace": "La rama de los margraves se extinguió en 1603, y Kulmbach pasó a otra familia de los Hohenzollern. El margrave Cristián eligió Bayreuth como capital y se instaló en ella. El país tuvo su propia corte hasta 1769. Después volvió a unirse a Ansbach, y Prusia recibió los dos territorios en 1791."
+  },
+  "history": {
+   "origen": "The Hohenzollerns were burgraves of Nuremberg and had many lands in Franconia. They obtained Bayreuth in 1248, when the counts of Andechs died out. Frederick V divided his domains between his sons in 1398. The part in the mountains had its capital in Kulmbach.",
+   "gobierno": "The Hussites, religious rebels from Bohemia, sacked the region and destroyed Bayreuth. Margrave John rebuilt the town and ruled until 1457. The family reunited Kulmbach and Ansbach in 1474. Frederick I of Brandenburg-Ansbach inherited Kulmbach from his brother in 1495.",
+   "desenlace": "The branch of the margraves died out in 1603, and Kulmbach passed to another family of the Hohenzollerns. Margrave Christian chose Bayreuth as his capital and settled in it. The country had its own court until 1769. It then rejoined Ansbach, and Prussia received the two territories in 1791."
+  },
+  "evolucion": [
+   {
+    "anio": 1398,
+    "texto": "Los Hohenzollern reparten sus tierras, y nace el Estado de Kulmbach.",
+    "text": "The Hohenzollerns divide their lands, and the state of Kulmbach is born."
+   },
+   {
+    "anio": 1440,
+    "texto": "El margrave Juan, hermano del elector de Brandeburgo, gobierna Kulmbach.",
+    "text": "Margrave John, brother of the elector of Brandenburg, rules Kulmbach."
+   },
+   {
+    "anio": 1495,
+    "texto": "Federico I de Brandeburgo-Ansbach hereda Kulmbach de su hermano.",
+    "text": "Frederick I of Brandenburg-Ansbach inherits Kulmbach from his brother."
+   },
+   {
+    "anio": 1603,
+    "texto": "Se extingue la rama de Franconia, y otro Hohenzollern recibe el país.",
+    "text": "The Franconian branch dies out, and another Hohenzollern receives the country."
+   },
+   {
+    "anio": 1604,
+    "texto": "El margrave Cristián traslada la capital de Kulmbach a Bayreuth.",
+    "text": "Margrave Christian moves the capital from Kulmbach to Bayreuth."
+   }
+  ]
+ },
+ "Bayreuth-Kulmbach": {
+  "conEnlace": [
+   "NAPOLEON1"
+  ],
+  "resumen": "Margraviato de Franconia, en el sur de Alemania, gobernado por una rama de los Hohenzollern. Kulmbach fue su primera capital, y Bayreuth lo fue desde el siglo XVII. Sus príncipes gastaron en palacios y teatros más de lo que podían pagar. Prusia recibió el territorio en 1791, y Baviera en 1810.",
+  "summary": "A margraviate in Franconia, in southern Germany, ruled by a branch of the Hohenzollerns. Kulmbach was its first capital, and Bayreuth from the 17th century. Its princes spent more on palaces and theatres than they could afford. Prussia received the territory in 1791, and Bavaria in 1810.",
+  "historia": {
+   "origen": "Bayreuth era ya una ciudad en 1231. Perteneció a los condes de Andechs y pasó en 1248 a los Hohenzollern, burgraves de Núremberg. La familia dividió sus tierras de Franconia en 1398. Ansbach fue la capital de una parte, y Kulmbach la de la otra. Las dos se unieron de nuevo en varias ocasiones.",
+   "gobierno": "Otra rama de los Hohenzollern recibió el país en 1603. El margrave Cristián trasladó la corte de Kulmbach a Bayreuth y cambió así el nombre del Estado. Sus sucesores embellecieron la ciudad durante el siglo XVIII. La familia de los margraves se extinguió en 1769.",
+   "desenlace": "Carlos Alejandro de Brandeburgo-Ansbach heredó Bayreuth y unió los dos margraviatos. No tenía hijos y los cedió a Prusia en 1791. Napoleón ocupó Bayreuth durante la guerra contra los prusianos y se quedó con ella en 1807. Tres años después la cedió a Baviera, a la que todavía pertenece."
+  },
+  "history": {
+   "origen": "Bayreuth was already a town in 1231. It belonged to the counts of Andechs and passed in 1248 to the Hohenzollerns, burgraves of Nuremberg. The family divided its Franconian lands in 1398. Ansbach was the capital of one part, and Kulmbach of the other. The two were united again on several occasions.",
+   "gobierno": "Another branch of the Hohenzollerns received the country in 1603. Margrave Christian moved the court from Kulmbach to Bayreuth and thus changed the name of the state. His successors beautified the town during the 18th century. The family of the margraves died out in 1769.",
+   "desenlace": "Charles Alexander of Brandenburg-Ansbach inherited Bayreuth and united the two margraviates. He had no children and ceded them to Prussia in 1791. Napoleon occupied Bayreuth during the war against the Prussians and kept it in 1807. Three years later he ceded it to Bavaria, to which it still belongs."
+  },
+  "evolucion": [
+   {
+    "anio": 1398,
+    "texto": "Los Hohenzollern dividen Franconia, y Kulmbach tiene su propio príncipe.",
+    "text": "The Hohenzollerns divide Franconia, and Kulmbach has its own prince."
+   },
+   {
+    "anio": 1604,
+    "texto": "El margrave Cristián hace de Bayreuth la nueva capital del país.",
+    "text": "Margrave Christian makes Bayreuth the new capital of the country."
+   },
+   {
+    "anio": 1769,
+    "texto": "Se extingue la familia de Bayreuth, y el margrave de Ansbach la hereda.",
+    "text": "The family of Bayreuth dies out, and the margrave of Ansbach inherits from it."
+   },
+   {
+    "anio": 1791,
+    "texto": "Carlos Alejandro de Brandeburgo-Ansbach cede el país a Prusia.",
+    "text": "Charles Alexander of Brandenburg-Ansbach cedes the country to Prussia."
+   },
+   {
+    "anio": 1807,
+    "texto": "Prusia pierde la guerra, y Napoleón se queda con Bayreuth.",
+    "text": "Prussia loses the war, and Napoleon keeps Bayreuth."
+   },
+   {
+    "anio": 1810,
+    "texto": "Napoleón entrega Bayreuth y sus tierras al reino de Baviera.",
+    "text": "Napoleon hands Bayreuth and its lands to the kingdom of Bavaria."
+   }
+  ]
+ },
+ "Poitou": {
+  "conEnlace": [
+   "ELEANORAQUIT",
+   "LUIS7FRA",
+   "HENRY2ING",
+   "LUIS9"
+  ],
+  "resumen": "Región del oeste de Francia, con capital en Poitiers. Sus condes fueron también duques de Aquitania y tuvieron más tierras que el propio rey. Leonor de Aquitania la llevó a la corona inglesa con su matrimonio. Los reyes de Francia la recuperaron en el siglo XIII y se la dieron a sus hermanos.",
+  "summary": "A region in western France, with its capital in Poitiers. Its counts were also dukes of Aquitaine and had more lands than the king himself. Eleanor of Aquitaine brought it to the English crown through her marriage. The kings of France recovered it in the 13th century and gave it to their brothers.",
+  "historia": {
+   "origen": "Los francos vencieron a los musulmanes cerca de Poitiers en 732. La región tuvo condes propios desde el siglo IX. Ellos dominaron también Aquitania y buena parte del suroeste. Guillermo el Grande gobernó como un rey a comienzos del siglo XI. Su familia protegió a los poetas trovadores.",
+   "gobierno": "Leonor de Aquitania heredó todas estas tierras en 1137. Se casó primero con Luis VII de Francia y después con Enrique II de Inglaterra. Los reyes ingleses perdieron Poitou a comienzos del siglo XIII. Alfonso de Poitiers, hermano de Luis IX de Francia, lo gobernó desde 1241. Murió sin hijos en 1271.",
+   "desenlace": "Los ingleses recibieron Poitou otra vez en 1360, durante la guerra de los Cien Años. Los franceses lo reconquistaron pocos años después. Juan I de Berry, hermano del rey, fue su conde y embelleció el palacio de Poitiers. La región quedó unida para siempre a la corona después de su muerte."
+  },
+  "history": {
+   "origen": "The Franks defeated the Muslims near Poitiers in 732. The region had its own counts from the 9th century. They also dominated Aquitaine and much of the south-west. William the Great ruled like a king at the beginning of the 11th century. His family protected the troubadour poets.",
+   "gobierno": "Eleanor of Aquitaine inherited all these lands in 1137. She first married Louis VII of France and then Henry II of England. The English kings lost Poitou at the beginning of the 13th century. Alphonse of Poitiers, brother of Louis IX of France, ruled it from 1241. He died without children in 1271.",
+   "desenlace": "The English received Poitou again in 1360, during the Hundred Years’ War. The French reconquered it a few years later. John of Berry, the king’s brother, was its count and beautified the palace of Poitiers. The region was joined to the crown for good after his death."
+  },
+  "evolucion": [
+   {
+    "anio": 732,
+    "texto": "Carlos Martel vence a un ejército musulmán cerca de Poitiers.",
+    "text": "Charles Martel defeats a Muslim army near Poitiers."
+   },
+   {
+    "anio": 1137,
+    "texto": "Leonor de Aquitania hereda Poitou y se casa con el rey de Francia.",
+    "text": "Eleanor of Aquitaine inherits Poitou and marries the king of France."
+   },
+   {
+    "anio": 1241,
+    "texto": "Alfonso de Poitiers recibe el condado de su hermano, Luis IX de Francia.",
+    "text": "Alphonse of Poitiers receives the county from his brother, Louis IX of France."
+   },
+   {
+    "anio": 1271,
+    "texto": "Muere Alfonso de Poitiers, y Poitou vuelve a la corona de Francia.",
+    "text": "Alphonse of Poitiers dies, and Poitou returns to the crown of France."
+   },
+   {
+    "anio": 1360,
+    "texto": "El tratado de Brétigny entrega Poitou al rey de Inglaterra.",
+    "text": "The Treaty of Brétigny hands Poitou to the king of England."
+   },
+   {
+    "anio": 1416,
+    "texto": "Muere Juan I de Berry, el último gran conde de la familia real.",
+    "text": "John of Berry dies, the last great count of the royal family."
+   }
+  ]
+ },
+ "Principado episcopal de Paderborn": {
+  "conEnlace": [
+   "CARLOMAGNO"
+  ],
+  "resumen": "Estado de los obispos de Paderborn, en el oeste de Alemania. Carlomagno creó el obispado para convertir a los sajones. Los obispos lucharon durante siglos con los vecinos de la ciudad. Varios príncipes de Baviera ocuparon el cargo en los siglos XVII y XVIII. Prusia lo suprimió en 1802.",
+  "summary": "The state of the bishops of Paderborn, in western Germany. Charlemagne created the bishopric to convert the Saxons. The bishops fought for centuries with the townspeople. Several princes of Bavaria held the office in the 17th and 18th centuries. Prussia abolished it in 1802.",
+  "historia": {
+   "origen": "Carlomagno reunió en Paderborn a los nobles de su reino en 777, durante la guerra contra los sajones. Recibió allí al papa León III, que huía de Roma. El obispado nació a comienzos del siglo IX. El obispo Meinwerk, consejero de los emperadores, construyó iglesias y amplió la ciudad en el siglo XI.",
+   "gobierno": "Los vecinos de Paderborn entraron en la Liga Hanseática en 1295 y gobernaron su ciudad por sí mismos. Muchos se hicieron luteranos en el siglo XVI. El obispo Teodoro de Fürstenberg tomó la ciudad en 1604 con sus soldados. Impuso de nuevo la religión católica y terminó con las libertades de los vecinos.",
+   "desenlace": "Fernando de Baviera, arzobispo de Colonia, gobernó también Paderborn durante la guerra de los Treinta Años. La paz de Westfalia conservó el obispado en 1648. Clemente Augusto de Baviera fue obispo durante más de cuarenta años. Prusia ocupó el país en 1802 y quitó el poder a los obispos."
+  },
+  "history": {
+   "origen": "Charlemagne gathered the nobles of his kingdom in Paderborn in 777, during the war against the Saxons. He received Pope Leo III there, who was fleeing from Rome. The bishopric was born at the beginning of the 9th century. Bishop Meinwerk, an adviser of the emperors, built churches and enlarged the town in the 11th century.",
+   "gobierno": "The people of Paderborn joined the Hanseatic League in 1295 and governed their town by themselves. Many became Lutheran in the 16th century. Bishop Dietrich of Fürstenberg took the town in 1604 with his soldiers. He imposed the Catholic religion again and ended the freedoms of the townspeople.",
+   "desenlace": "Ferdinand of Bavaria, Archbishop of Cologne also ruled Paderborn during the Thirty Years’ War. The Peace of Westphalia preserved the bishopric in 1648. Clemens August of Bavaria was bishop for more than forty years. Prussia occupied the country in 1802 and took power from the bishops."
+  },
+  "evolucion": [
+   {
+    "anio": 777,
+    "texto": "Carlomagno reúne a sus nobles en Paderborn tras vencer a los sajones.",
+    "text": "Charlemagne gathers his nobles in Paderborn after defeating the Saxons."
+   },
+   {
+    "anio": 1295,
+    "texto": "La ciudad entra en la Liga Hanseática, una alianza de comerciantes.",
+    "text": "The town joins the Hanseatic League, an alliance of merchants."
+   },
+   {
+    "anio": 1604,
+    "texto": "El obispo ocupa la ciudad y prohíbe la religión de los luteranos.",
+    "text": "The bishop occupies the town and bans the religion of the Lutherans."
+   },
+   {
+    "anio": 1618,
+    "texto": "Fernando de Baviera es elegido obispo al empezar una larga guerra.",
+    "text": "Ferdinand of Bavaria is elected bishop as a long war begins."
+   },
+   {
+    "anio": 1719,
+    "texto": "Clemente Augusto de Baviera se convierte en obispo a los dieciocho años.",
+    "text": "Clemens August of Bavaria becomes bishop at the age of eighteen."
+   },
+   {
+    "anio": 1802,
+    "texto": "Las tropas de Prusia ocupan Paderborn y termina el Estado del obispo.",
+    "text": "Prussian troops occupy Paderborn and the bishop’s state ends."
+   }
+  ]
+ },
+ "Soissons": {
+  "conEnlace": [
+   "EUGENIOSABOYA"
+  ],
+  "resumen": "Condado del norte de Francia, a orillas del río Aisne. La ciudad fue capital de los reyes francos en el siglo VI. Los condes compartieron el poder con el obispo. El condado pasó por matrimonio a los Borbones y después a los Saboya-Carignano, la familia del príncipe Eugenio.",
+  "summary": "A county in northern France, on the banks of the river Aisne. The city was a capital of the Frankish kings in the 6th century. The counts shared power with the bishop. The county passed by marriage to the Bourbons and then to the Savoy-Carignanos, the family of Prince Eugene.",
+  "historia": {
+   "origen": "Clodoveo venció cerca de Soissons, en 486, al último jefe romano de la Galia. Varios reyes francos vivieron en la ciudad durante el siglo siguiente. El rey Carlos el Simple perdió allí una batalla decisiva en 923. Los condes aparecieron por esos años y se enfrentaron al poder de los obispos.",
+   "gobierno": "El conde Renaldo dio a los vecinos una carta de derechos en 1131. El condado perteneció a varias familias nobles, como los Nesle, los Coucy y los Bar. María de Luxemburgo-Saint-Pol lo heredó en 1482. Se casó con Francisco de Borbón-Vendôme, y sus descendientes fueron más tarde reyes de Francia.",
+   "desenlace": "Una rama menor de los Borbones llevó el título de condes de Soissons desde el siglo XVI. Una hija de esta familia se casó con un príncipe de Saboya. Su hijo, Eugenio Mauricio de Saboya-Carignano, fue padre del gran general Eugenio de Saboya. El condado se unió a la corona en 1734."
+  },
+  "history": {
+   "origen": "Clovis defeated the last Roman leader of Gaul near Soissons in 486. Several Frankish kings lived in the city during the following century. King Charles the Simple lost a decisive battle there in 923. The counts appeared around those years and confronted the power of the bishops.",
+   "gobierno": "Count Renaud gave the townspeople a charter of rights in 1131. The county belonged to several noble families, such as the Nesles, the Coucys and the Bars. Marie of Luxembourg inherited it in 1482. She married Francis of Bourbon-Vendôme, and her descendants were later kings of France.",
+   "desenlace": "A younger branch of the Bourbons bore the title of counts of Soissons from the 16th century. A daughter of this family married a prince of Savoy. Her son, Eugene Maurice of Savoy-Carignano, was the father of the great general Eugene of Savoy. The county was joined to the crown in 1734."
+  },
+  "evolucion": [
+   {
+    "anio": 486,
+    "texto": "Clodoveo vence en Soissons al último jefe romano del norte de la Galia.",
+    "text": "Clovis defeats the last Roman leader of northern Gaul at Soissons."
+   },
+   {
+    "anio": 923,
+    "texto": "El rey Carlos el Simple es derrotado cerca de la ciudad y pierde el trono.",
+    "text": "King Charles the Simple is defeated near the city and loses the throne."
+   },
+   {
+    "anio": 1131,
+    "texto": "El conde concede a los vecinos una carta que reconoce sus derechos.",
+    "text": "The count grants the townspeople a charter that recognises their rights."
+   },
+   {
+    "anio": 1482,
+    "texto": "María de Luxemburgo-Saint-Pol hereda el condado, que irá a los Borbones.",
+    "text": "Marie of Luxembourg inherits the county, which will go to the Bourbons."
+   },
+   {
+    "anio": 1656,
+    "texto": "Eugenio Mauricio de Saboya-Carignano recibe el título de conde.",
+    "text": "Eugene Maurice of Savoy-Carignano receives the title of count."
+   },
+   {
+    "anio": 1734,
+    "texto": "El condado se une definitivamente a las tierras del rey de Francia.",
+    "text": "The county is finally joined to the lands of the king of France."
+   }
+  ]
+ },
+ "Condado de Temes": {
+  "conEnlace": [
+   "EUGENIOSABOYA",
+   "JUAN1ZAPOLYA"
+  ],
+  "resumen": "Condado del sur del reino de Hungría, alrededor de Timișoara, hoy en Rumanía. Su fortaleza defendió la frontera contra los otomanos durante más de siglo y medio. Los jefes militares del condado estuvieron entre los hombres más poderosos del reino. Los otomanos lo conquistaron en 1552.",
+  "summary": "A county in the south of the kingdom of Hungary, around Timișoara, now in Romania. Its fortress defended the border against the Ottomans for more than a century and a half. The military chiefs of the county were among the most powerful men in the kingdom. The Ottomans conquered it in 1552.",
+  "historia": {
+   "origen": "Timișoara era ya una ciudad con muchos habitantes en el siglo XIV. El rey Carlos Roberto de Hungría vivió allí varios años con su corte. La ciudad quedaba cerca de la frontera del Danubio. Los reyes la convirtieron en una gran base militar cuando los otomanos llegaron a los Balcanes.",
+   "gobierno": "Los otomanos atacaron la región muchas veces durante el siglo XV. Los campesinos húngaros se rebelaron en 1514 y rodearon la fortaleza, pero el noble Juan I de Zápolya los venció. Bálint Török fue el jefe del condado en 1529. Péter Petrovics lo gobernó desde 1541 en nombre de la familia Zápolya.",
+   "desenlace": "El condado pasó a los soldados de los Habsburgo en 1551. Un ejército otomano tomó Timișoara al año siguiente, después de una defensa muy dura. La ciudad fue la capital de una provincia otomana hasta 1716. Eugenio de Saboya la conquistó entonces, y los Habsburgo restauraron el condado en 1779."
+  },
+  "history": {
+   "origen": "Timișoara was already a town with many inhabitants in the 14th century. King Charles Robert of Hungary lived there for several years with his court. The town was near the Danube border. The kings turned it into a great military base when the Ottomans reached the Balkans.",
+   "gobierno": "The Ottomans attacked the region many times during the 15th century. The Hungarian peasants rebelled in 1514 and surrounded the fortress, but the nobleman John Zápolya defeated them. Bálint Török was the head of the county in 1529. Péter Petrovics governed it from 1541 in the name of the Zápolya family.",
+   "desenlace": "The county passed to the soldiers of the Habsburgs in 1551. An Ottoman army took Timișoara the following year, after a very hard defence. The city was the capital of an Ottoman province until 1716. Eugene of Savoy then conquered it, and the Habsburgs restored the county in 1779."
+  },
+  "evolucion": [
+   {
+    "anio": 1514,
+    "texto": "Juan Zápolya derrota junto a Timișoara a los campesinos rebeldes.",
+    "text": "John Zápolya defeats the rebel peasants beside Timișoara."
+   },
+   {
+    "anio": 1529,
+    "texto": "Bálint Török gobierna el condado durante la guerra por el trono húngaro.",
+    "text": "Bálint Török governs the county during the war for the Hungarian throne."
+   },
+   {
+    "anio": 1541,
+    "texto": "Péter Petrovics defiende el condado para el hijo del rey Juan Zápolya.",
+    "text": "Péter Petrovics defends the county for the son of King John Zápolya."
+   },
+   {
+    "anio": 1552,
+    "texto": "Los otomanos conquistan la fortaleza y crean allí una provincia.",
+    "text": "The Ottomans conquer the fortress and create a province there."
+   },
+   {
+    "anio": 1716,
+    "texto": "Eugenio de Saboya toma Timișoara, y termina el dominio otomano.",
+    "text": "Eugene of Savoy takes Timișoara, and Ottoman rule ends."
+   },
+   {
+    "anio": 1779,
+    "texto": "Los Habsburgo restauran el condado dentro del reino de Hungría.",
+    "text": "The Habsburgs restore the county within the kingdom of Hungary."
+   }
+  ]
+ },
+ "Despotado de Ioannina": {
+  "conEnlace": [
+   "STEFANDUSAN",
+   "CARLO1TOCCO"
+  ],
+  "resumen": "Pequeño Estado del norte de Epiro, en el noroeste de Grecia. Nació cuando se rompió el Imperio serbio. Lo gobernaron un noble serbio, Thomas Preljubović, y después un florentino, Esau Buondelmonti. La ciudad se entregó a la familia Tocco en 1411 y a los otomanos en 1430.",
+  "summary": "A small state in northern Epirus, in north-western Greece. It was born when the Serbian Empire broke up. It was ruled by a Serbian nobleman, Thomas Preljubović, and then by a Florentine, Esau Buondelmonti. The city surrendered to the Tocco family in 1411 and to the Ottomans in 1430.",
+  "historia": {
+   "origen": "Ioannina creció junto a un lago y tuvo obispo desde muy pronto. Los normandos la ocuparon en 1081. Muchos griegos se refugiaron en la ciudad cuando los cruzados tomaron Constantinopla en 1204. Perteneció al despotado de Epiro, y el zar serbio Esteban Dušan la conquistó hacia 1345.",
+   "gobierno": "Los vecinos pidieron un gobernante que los defendiera de los albaneses. Thomas Preljubović llegó en 1367 y resistió varios ataques. Los griegos lo recuerdan como un tirano, porque les quitó tierras y dinero. Fue asesinado en 1384. Su viuda, María Angelina, tomó el poder con el apoyo de la ciudad.",
+   "desenlace": "María se casó con Esau Buondelmonti, un noble de Florencia. Él firmó la paz con los albaneses y devolvió los bienes robados a los vecinos. Gobernó hasta 1411. La ciudad llamó después a su sobrino, Carlo I Tocco, conde de Cefalonia. Los otomanos la ocuparon tras la muerte de Carlo."
+  },
+  "history": {
+   "origen": "Ioannina grew beside a lake and had a bishop from very early on. The Normans occupied it in 1081. Many Greeks took refuge in the city when the crusaders took Constantinople in 1204. It belonged to the despotate of Epirus, and the Serbian tsar Stefan Dušan conquered it around 1345.",
+   "gobierno": "The citizens asked for a ruler who would defend them from the Albanians. Thomas Preljubović arrived in 1367 and resisted several attacks. The Greeks remember him as a tyrant, because he took land and money from them. He was murdered in 1384. His widow, Maria Angelina, took power with the support of the city.",
+   "desenlace": "Maria married Esau Buondelmonti, a nobleman from Florence. He made peace with the Albanians and returned the stolen goods to the citizens. He ruled until 1411. The city then called on his nephew, Carlo I Tocco, count of Cephalonia. The Ottomans occupied it after Carlo’s death."
+  },
+  "evolucion": [
+   {
+    "anio": 1345,
+    "texto": "El zar serbio Esteban Dušan conquista Ioannina y gran parte de Epiro.",
+    "text": "The Serbian tsar Stefan Dušan conquers Ioannina and much of Epirus."
+   },
+   {
+    "anio": 1367,
+    "texto": "Thomas Preljubović recibe el gobierno de la ciudad con el título de déspota.",
+    "text": "Thomas Preljubović receives the rule of the city with the title of despot."
+   },
+   {
+    "anio": 1385,
+    "texto": "Esau Buondelmonti se casa con la viuda de Thomas y le sucede.",
+    "text": "Esau Buondelmonti marries Thomas’s widow and succeeds him."
+   },
+   {
+    "anio": 1411,
+    "texto": "Muere Esau Buondelmonti, y los vecinos llaman a su sobrino Carlo Tocco.",
+    "text": "Esau Buondelmonti dies, and the citizens call on his nephew Carlo Tocco."
+   },
+   {
+    "anio": 1430,
+    "texto": "La ciudad se entrega a los otomanos, que respetan sus derechos.",
+    "text": "The city surrenders to the Ottomans, who respect its rights."
+   }
+  ]
+ },
+ "Epiro de los Tocco": {
+  "resumen": "Último Estado cristiano de Epiro, en el oeste de Grecia, a comienzos del siglo XV. Lo creó Carlo I Tocco, un conde de origen italiano que gobernaba las islas de Cefalonia y Zacinto. Reunió Ioannina y Arta, las dos capitales del país. Sus herederos lo perdieron frente a los otomanos.",
+  "summary": "The last Christian state of Epirus, in western Greece, at the beginning of the 15th century. It was created by Carlo I Tocco, a count of Italian origin who ruled the islands of Cephalonia and Zakynthos. He united Ioannina and Arta, the two capitals of the country. His heirs lost it to the Ottomans.",
+  "historia": {
+   "origen": "El despotado de Epiro había sido un Estado griego muy fuerte en el siglo XIII. Serbios, albaneses y nobles italianos se lo repartieron después. La familia Tocco venía del reino de Nápoles. Gobernaba desde el siglo XIV las islas que están frente a la costa, y quiso extenderse por tierra firme.",
+   "gobierno": "Carlo I Tocco era sobrino de Esau Buondelmonti, el déspota de Ioannina. Los vecinos de esta ciudad lo llamaron en 1411. Luchó contra los jefes albaneses y entró en Arta pocos años después. El emperador bizantino le concedió el título de déspota. Reconstruyó así, durante un tiempo, el antiguo Estado.",
+   "desenlace": "Carlo murió en 1429 sin hijos legítimos. Su sobrino Carlo II Tocco le sucedió, pero los hijos naturales del difunto pidieron ayuda al sultán. Los otomanos ocuparon Ioannina en 1430 y Arta en 1449. Leonardo III Tocco conservó unos pocos castillos y las islas hasta 1479. La familia volvió después a Italia."
+  },
+  "history": {
+   "origen": "The despotate of Epirus had been a very strong Greek state in the 13th century. Serbs, Albanians and Italian nobles later divided it among themselves. The Tocco family came from the kingdom of Naples. From the 14th century it ruled the islands opposite the coast, and it wanted to expand on the mainland.",
+   "gobierno": "Carlo I Tocco was a nephew of Esau Buondelmonti, the despot of Ioannina. The people of this city called on him in 1411. He fought the Albanian chiefs and entered Arta a few years later. The Byzantine emperor granted him the title of despot. He thus rebuilt the old state for a time.",
+   "desenlace": "Carlo died in 1429 without legitimate children. His nephew Carlo II Tocco succeeded him, but the natural sons of the deceased asked the sultan for help. The Ottomans occupied Ioannina in 1430 and Arta in 1449. Leonardo III Tocco kept a few castles and the islands until 1479. The family then returned to Italy."
+  },
+  "evolucion": [
+   {
+    "anio": 1411,
+    "texto": "Carlo I Tocco entra en Ioannina, llamado por los vecinos de la ciudad.",
+    "text": "Carlo I Tocco enters Ioannina, called by the people of the city."
+   },
+   {
+    "anio": 1416,
+    "texto": "Carlo conquista Arta a los albaneses y reúne todo el país.",
+    "text": "Carlo conquers Arta from the Albanians and unites the whole country."
+   },
+   {
+    "anio": 1429,
+    "texto": "Muere Carlo I Tocco, y su sobrino Carlo II Tocco lo hereda.",
+    "text": "Carlo I Tocco dies, and his nephew Carlo II Tocco inherits from him."
+   },
+   {
+    "anio": 1449,
+    "texto": "Los otomanos ocupan Arta, la última capital de los Tocco en Epiro.",
+    "text": "The Ottomans occupy Arta, the last capital of the Toccos in Epirus."
+   },
+   {
+    "anio": 1479,
+    "texto": "Leonardo III Tocco pierde sus últimas tierras y huye a Italia.",
+    "text": "Leonardo III Tocco loses his last lands and flees to Italy."
+   }
+  ]
+ }
+}

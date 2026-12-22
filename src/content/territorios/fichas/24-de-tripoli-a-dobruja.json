@@ -1,0 +1,273 @@
+{
+ "Trípoli": {
+  "resumen": "Condado que los cruzados fundaron en la costa del actual Líbano a comienzos del siglo XII. Lo gobernaron los condes de Toulouse y después los príncipes de Antioquía. Vivió del comercio de telas y de vidrio. El sultán mameluco Qalawun conquistó la ciudad en 1289 y puso fin al condado.",
+  "summary": "A county that the crusaders founded on the coast of present-day Lebanon at the beginning of the 12th century. It was ruled by the counts of Toulouse and later by the princes of Antioch. It lived off trade in cloth and glass. The Mamluk sultan Qalawun conquered the city in 1289 and put an end to the county.",
+  "historia": {
+   "origen": "Raimundo IV, conde de Toulouse, fue uno de los jefes de la primera cruzada. Quiso conquistar Trípoli, pero murió antes de conseguirlo. Su hijo Bertrán tomó la ciudad en 1109 y reconoció la autoridad del rey de Jerusalén. Muchos colonos llegaron del sur de Francia.",
+   "gobierno": "Los ataques de los musulmanes empezaron hacia 1137. El conde entregó tierras a los templarios y a los hospitalarios para que las defendieran. Los hospitalarios recibieron en 1142 el Krak de los Caballeros, uno de los castillos más famosos de la época. Raimundo III de Trípoli murió sin hijos en 1187, el año en que Saladino conquistó Jerusalén.",
+   "desenlace": "Bohemundo IV de Antioquía heredó el condado y desde 1201 gobernó también Antioquía. Bohemundo VI de Antioquía perdió aquella ciudad en 1268 y se refugió en Trípoli. Lucía de Trípoli sucedió a su hermano en 1287, pero una parte de los habitantes no la aceptó. Los mamelucos aprovecharon la disputa y tomaron la ciudad dos años después."
+  },
+  "history": {
+   "origen": "Raymond IV, count of Toulouse, was one of the leaders of the First Crusade. He wanted to conquer Tripoli, but died before he could do so. His son Bertrand took the city in 1109 and recognised the authority of the king of Jerusalem. Many settlers came from the south of France.",
+   "gobierno": "Muslim attacks began around 1137. The count gave lands to the Templars and the Hospitallers so that they would defend them. In 1142 the Hospitallers received Krak des Chevaliers, one of the most famous castles of the time. Raymond III of Tripoli died without children in 1187, the year in which Saladin conquered Jerusalem.",
+   "desenlace": "Bohemond IV of Antioch inherited the county and from 1201 also ruled Antioch. Bohemond VI of Antioch lost that city in 1268 and took refuge in Tripoli. Lucia of Tripoli succeeded her brother in 1287, but some of the inhabitants did not accept her. The Mamluks took advantage of the dispute and captured the city two years later."
+  },
+  "evolucion": [
+   {
+    "anio": 1109,
+    "texto": "Los cruzados toman la ciudad de Trípoli, que será la capital del condado.",
+    "text": "The crusaders take the city of Tripoli, which will be the capital of the county."
+   },
+   {
+    "anio": 1142,
+    "texto": "El conde entrega el Krak de los Caballeros a la orden del Hospital.",
+    "text": "The count gives Krak des Chevaliers to the Order of the Hospital."
+   },
+   {
+    "anio": 1187,
+    "texto": "Muere Raimundo III de Trípoli, y lo hereda la familia de Antioquía.",
+    "text": "Raymond III of Tripoli dies, and the family of Antioch inherits from him."
+   },
+   {
+    "anio": 1201,
+    "texto": "Bohemundo IV de Antioquía reúne los gobiernos de Trípoli y de Antioquía.",
+    "text": "Bohemond IV of Antioch brings together the governments of Tripoli and Antioch."
+   },
+   {
+    "anio": 1268,
+    "texto": "Los mamelucos conquistan Antioquía, y el conde se refugia en Trípoli.",
+    "text": "The Mamluks conquer Antioch, and the count takes refuge in Tripoli."
+   },
+   {
+    "anio": 1289,
+    "texto": "El sultán Qalawun toma Trípoli y termina el condado de los cruzados.",
+    "text": "Sultan Qalawun takes Tripoli and the crusader county ends."
+   }
+  ]
+ },
+ "Ansbach": {
+  "resumen": "Margraviato de Franconia, en el sur de Alemania, gobernado por una rama de los Hohenzollern. Su capital creció alrededor de un monasterio. Estuvo unido varias veces al vecino Kulmbach-Bayreuth. El último margrave, Carlos Alejandro, lo vendió a Prusia en 1791, y Napoleón se lo dio a Baviera en 1806.",
+  "summary": "A margraviate in Franconia, in southern Germany, ruled by a branch of the Hohenzollerns. Its capital grew up around a monastery. It was united several times to neighbouring Kulmbach-Bayreuth. The last margrave, Charles Alexander, sold it to Prussia in 1791, and Napoleon gave it to Bavaria in 1806.",
+  "historia": {
+   "origen": "San Gumberto fundó en este lugar un monasterio en el siglo VIII. La población que creció a su lado ya era una ciudad en 1221. Los Hohenzollern, que eran burgraves de Núremberg, la consiguieron en 1331. Dividieron sus tierras de Franconia en dos partes a finales del siglo XIV, y una de ellas fue Ansbach.",
+   "gobierno": "Alberto III Aquiles de Brandeburgo vivió en la ciudad antes de ser elector. Su hijo, Federico I de Brandeburgo-Ansbach, gobernó desde 1486. El margrave Jorge hizo oficial la religión luterana en 1533. La primera rama se extinguió en 1603, y dos hermanos menores del elector de Brandeburgo recibieron Ansbach y Bayreuth.",
+   "desenlace": "Los margraves del siglo XVIII construyeron un gran palacio y una fábrica de porcelana. Carlos Alejandro de Brandeburgo-Ansbach heredó también Bayreuth en 1769. No tenía hijos y cedió los dos territorios a Prusia en 1791 a cambio de una renta. Se marchó a vivir a Inglaterra. Ansbach pertenece a Baviera desde 1806."
+  },
+  "history": {
+   "origen": "Saint Gumbert founded a monastery in this place in the 8th century. The settlement that grew beside it was already a town in 1221. The Hohenzollerns, who were burgraves of Nuremberg, obtained it in 1331. They divided their Franconian lands into two parts at the end of the 14th century, and one of them was Ansbach.",
+   "gobierno": "Albert III Achilles of Brandenburg lived in the town before he became elector. His son, Frederick I of Brandenburg-Ansbach, ruled from 1486. Margrave George made the Lutheran religion official in 1533. The first branch died out in 1603, and two younger brothers of the elector of Brandenburg received Ansbach and Bayreuth.",
+   "desenlace": "The margraves of the 18th century built a great palace and a porcelain factory. Charles Alexander of Brandenburg-Ansbach also inherited Bayreuth in 1769. He had no children and ceded the two territories to Prussia in 1791 in exchange for an income. He went to live in England. Ansbach has belonged to Bavaria since 1806."
+  },
+  "evolucion": [
+   {
+    "anio": 1331,
+    "texto": "Los Hohenzollern, burgraves de Núremberg, se hacen con la ciudad.",
+    "text": "The Hohenzollerns, burgraves of Nuremberg, take possession of the town."
+   },
+   {
+    "anio": 1398,
+    "texto": "La familia divide sus tierras, y Ansbach tiene desde entonces su propio señor.",
+    "text": "The family divides its lands, and from then on Ansbach has its own lord."
+   },
+   {
+    "anio": 1486,
+    "texto": "Federico I de Brandeburgo-Ansbach sucede a su padre en el margraviato.",
+    "text": "Frederick I of Brandenburg-Ansbach succeeds his father in the margraviate."
+   },
+   {
+    "anio": 1533,
+    "texto": "El margrave Jorge adopta la Reforma luterana en todo el territorio.",
+    "text": "Margrave George adopts the Lutheran Reformation throughout the territory."
+   },
+   {
+    "anio": 1603,
+    "texto": "Se extingue la primera rama, y el margraviato pasa a otros Hohenzollern.",
+    "text": "The first branch dies out, and the margraviate passes to other Hohenzollerns."
+   },
+   {
+    "anio": 1769,
+    "texto": "Carlos Alejandro de Brandeburgo-Ansbach hereda también Bayreuth.",
+    "text": "Charles Alexander of Brandenburg-Ansbach also inherits Bayreuth."
+   },
+   {
+    "anio": 1791,
+    "texto": "Carlos Alejandro cede sus dos territorios al rey de Prusia y se retira.",
+    "text": "Charles Alexander cedes his two territories to the king of Prussia and retires."
+   },
+   {
+    "anio": 1806,
+    "texto": "Napoleón quita Ansbach a los prusianos y se lo entrega a Baviera.",
+    "text": "Napoleon takes Ansbach from the Prussians and gives it to Bavaria."
+   }
+  ]
+ },
+ "Dreux": {
+  "conEnlace": [
+   "CARLOS5FRA",
+   "CATAMEDICI",
+   "ENRIQ4FRA"
+  ],
+  "resumen": "Condado del norte de Francia, entre París y Normandía. Un hijo del rey Luis VI de Francia, Roberto I de Dreux, fundó allí una rama de la casa real. Sus descendientes gobernaron también Bretaña. El condado volvió a la corona en el siglo XIV y pasó después por muchas familias.",
+  "summary": "A county in northern France, between Paris and Normandy. A son of King Louis VI of France, Robert I of Dreux, founded a branch of the royal house there. His descendants also ruled Brittany. The county returned to the crown in the 14th century and later passed through many families.",
+  "historia": {
+   "origen": "Dreux ya era la capital de un pueblo galo antes de la conquista romana. Tuvo condes propios desde el siglo X. Los duques de Normandía y los condes de Chartres se la disputaron. El rey Roberto II de Francia la consiguió, y desde entonces defendió la frontera con los normandos.",
+   "gobierno": "El rey entregó el condado a su hijo Roberto I de Dreux hacia 1137. Los vecinos recibieron en 1159 una carta con sus derechos. Roberto II de Dreux le sucedió en 1184 y luchó junto al rey en la batalla de Bouvines. Uno de sus hijos, Pedro, se casó con la heredera de Bretaña y fundó una familia de duques.",
+   "desenlace": "La rama de los condes se extinguió en el siglo XIV, y Carlos V de Francia recuperó Dreux. La familia Albret la tuvo después durante mucho tiempo. Catalina de Médici la recibió en 1559 para su viudedad. Los católicos vencieron allí en 1562, en la primera gran batalla de las guerras de religión. Enrique IV la asedió dos veces."
+  },
+  "history": {
+   "origen": "Dreux was already the capital of a Gallic people before the Roman conquest. It had its own counts from the 10th century. The dukes of Normandy and the counts of Chartres fought over it. King Robert II of France obtained it, and from then on it defended the border with the Normans.",
+   "gobierno": "The king gave the county to his son Robert I of Dreux around 1137. The townspeople received a charter with their rights in 1159. Robert II of Dreux succeeded him in 1184 and fought alongside the king at the Battle of Bouvines. One of his sons, Peter, married the heiress of Brittany and founded a family of dukes.",
+   "desenlace": "The branch of the counts died out in the 14th century, and Charles V of France recovered Dreux. The Albret family then held it for a long time. Catherine de’ Medici received it in 1559 for her widowhood. The Catholics won there in 1562, in the first great battle of the Wars of Religion. Henry IV besieged it twice."
+  },
+  "evolucion": [
+   {
+    "anio": 1137,
+    "texto": "Roberto I de Dreux recibe el condado y funda una rama de los Capetos.",
+    "text": "Robert I of Dreux receives the county and founds a branch of the Capetians."
+   },
+   {
+    "anio": 1159,
+    "texto": "Los vecinos de Dreux reciben una carta que reconoce sus derechos.",
+    "text": "The townspeople of Dreux receive a charter that recognises their rights."
+   },
+   {
+    "anio": 1184,
+    "texto": "Roberto II de Dreux hereda el condado de su padre y sirve al rey.",
+    "text": "Robert II of Dreux inherits the county from his father and serves the king."
+   },
+   {
+    "anio": 1378,
+    "texto": "El rey de Francia recupera el condado después de dos siglos y medio.",
+    "text": "The king of France recovers the county after two and a half centuries."
+   },
+   {
+    "anio": 1562,
+    "texto": "Los católicos derrotan a los protestantes en la batalla de Dreux.",
+    "text": "The Catholics defeat the Protestants at the Battle of Dreux."
+   }
+  ]
+ },
+ "Gran Ducado de Würzburg": {
+  "resumen": "Estado alemán de la época de Napoleón, en las orillas del río Meno. Se creó con las tierras de los antiguos obispos de Würzburg. Fernando III de Toscana, un Habsburgo que había perdido su país, lo gobernó desde 1805. El ducado se unió a Baviera en 1814, y Fernando volvió a Florencia.",
+  "summary": "A German state of the Napoleonic age, on the banks of the river Main. It was created with the lands of the former bishops of Würzburg. Ferdinand III of Tuscany, a Habsburg who had lost his country, ruled it from 1805. The duchy was joined to Bavaria in 1814, and Ferdinand returned to Florence.",
+  "historia": {
+   "origen": "San Bonifacio fundó el obispado de Würzburg en 741. Los obispos fueron también señores del territorio, y Federico I Barbarroja les reconoció en 1167 los derechos de los duques de Franconia. La familia Schönborn llenó la ciudad de edificios barrocos. El gobierno de los obispos terminó a comienzos del siglo XIX.",
+   "gobierno": "Baviera ocupó primero el principado, pero lo cedió en la paz de Presburgo de 1805. Napoleón se lo dio entonces a Fernando III de Toscana, hermano del emperador Francisco II. Fernando recibió el título de elector. Entró en la Confederación del Rin en 1806 y tomó el de gran duque.",
+   "desenlace": "El gran duque fue aliado de Napoleón, aunque era un Habsburgo. Sus soldados lucharon junto a los franceses. La alianza terminó en 1813, después de la derrota de los franceses en Alemania. Baviera recibió casi todo el territorio en 1814, y Fernando recuperó Toscana."
+  },
+  "history": {
+   "origen": "Saint Boniface founded the bishopric of Würzburg in 741. The bishops were also lords of the territory, and in 1167 Frederick I Barbarossa recognised their rights as dukes of Franconia. The Schönborn family filled the city with baroque buildings. The rule of the bishops ended at the beginning of the 19th century.",
+   "gobierno": "Bavaria occupied the principality first, but ceded it in the Peace of Pressburg of 1805. Napoleon then gave it to Ferdinand III of Tuscany, brother of Emperor Francis II. Ferdinand received the title of elector. He joined the Confederation of the Rhine in 1806 and took that of grand duke.",
+   "desenlace": "The grand duke was an ally of Napoleon, although he was a Habsburg. His soldiers fought alongside the French. The alliance ended in 1813, after the defeat of the French in Germany. Bavaria received almost all the territory in 1814, and Ferdinand recovered Tuscany."
+  },
+  "evolucion": [
+   {
+    "anio": 1801,
+    "texto": "La paz de Lunéville anuncia el final del gobierno de los obispos.",
+    "text": "The Peace of Lunéville announces the end of the rule of the bishops."
+   },
+   {
+    "anio": 1805,
+    "texto": "Fernando III de Toscana recibe Würzburg en la paz de Presburgo.",
+    "text": "Ferdinand III of Tuscany receives Würzburg in the Peace of Pressburg."
+   },
+   {
+    "anio": 1806,
+    "texto": "Fernando entra en la Confederación del Rin y toma el título de gran duque.",
+    "text": "Ferdinand joins the Confederation of the Rhine and takes the title of grand duke."
+   },
+   {
+    "anio": 1814,
+    "texto": "El ducado desaparece, y la mayor parte de sus tierras pasa a Baviera.",
+    "text": "The duchy disappears, and most of its lands pass to Bavaria."
+   }
+  ]
+ },
+ "Donji Kraji": {
+  "resumen": "Región medieval del oeste de Bosnia, en los valles de los ríos Vrbas y Sana. Su nombre significa «tierras bajas». La gobernó la familia Hrvatinić, que sirvió unas veces al rey de Bosnia y otras al de Hungría. Hrvoje Vukčić Hrvatinić fue uno de los señores más poderosos de los Balcanes de su tiempo.",
+  "summary": "A medieval region in western Bosnia, in the valleys of the rivers Vrbas and Sana. Its name means “lower lands”. It was ruled by the Hrvatinić family, which sometimes served the king of Bosnia and sometimes the king of Hungary. Hrvoje Vukčić Hrvatinić was one of the most powerful lords in the Balkans of his time.",
+  "historia": {
+   "origen": "Un documento del rey de Hungría nombra esta región en 1244 como parte de Bosnia. Los señores croatas de la familia Šubić la dominaron a finales del siglo XIII. Hrvatin Stjepanić, que era pariente suyo, aparece como señor de Donji Kraji en 1301. De él viene el nombre de la familia.",
+   "gobierno": "Los hijos de Hrvatin se aliaron con el ban de Bosnia, Esteban II Kotromanić, y recibieron nuevas tierras. El rey de Hungría atacó la región en 1363. Vlatko Vukoslavić le entregó el castillo de Ključ y tuvo que exiliarse. Su primo Vukac defendió el de Sokol, y el ban lo premió con las tierras del traidor.",
+   "desenlace": "Hrvoje Vukčić Hrvatinić, hijo de Vukac, llevó a la familia a su mayor poder. Su sobrino Juraj Vojsalić gobernó después de él. Los últimos reyes de Bosnia vivieron a menudo en esta región. El último de ellos fue coronado en Jajce en 1461. Los otomanos conquistaron el país dos años más tarde."
+  },
+  "history": {
+   "origen": "A document of the king of Hungary names this region in 1244 as part of Bosnia. The Croatian lords of the Šubić family controlled it at the end of the 13th century. Hrvatin Stjepanić, who was a relative of theirs, appears as lord of Donji Kraji in 1301. The name of the family comes from him.",
+   "gobierno": "Hrvatin’s sons allied themselves with the ban of Bosnia, Stephen II Kotromanić, and received new lands. The king of Hungary attacked the region in 1363. Vlatko Vukoslavić handed him the castle of Ključ and had to go into exile. His cousin Vukac defended that of Sokol, and the ban rewarded him with the traitor’s lands.",
+   "desenlace": "Hrvoje Vukčić Hrvatinić, son of Vukac, took the family to the height of its power. His nephew Juraj Vojsalić ruled after him. The last kings of Bosnia often lived in this region. The last of them was crowned in Jajce in 1461. The Ottomans conquered the country two years later."
+  },
+  "evolucion": [
+   {
+    "anio": 1244,
+    "texto": "Un documento húngaro menciona por primera vez Donji Kraji.",
+    "text": "A Hungarian document mentions Donji Kraji for the first time."
+   },
+   {
+    "anio": 1301,
+    "texto": "Hrvatin Stjepanić aparece como señor de la región en un documento.",
+    "text": "Hrvatin Stjepanić appears in a document as lord of the region."
+   },
+   {
+    "anio": 1363,
+    "texto": "El rey de Hungría ataca la región, y el castillo de Sokol resiste.",
+    "text": "The king of Hungary attacks the region, and the castle of Sokol resists."
+   },
+   {
+    "anio": 1366,
+    "texto": "El ban de Bosnia premia a Vukac con nuevas tierras por su defensa.",
+    "text": "The ban of Bosnia rewards Vukac with new lands for his defence."
+   },
+   {
+    "anio": 1412,
+    "texto": "Hrvoje Vukčić Hrvatinić firma como señor de Donji Kraji con sus vasallos.",
+    "text": "Hrvoje Vukčić Hrvatinić signs as lord of Donji Kraji with his vassals."
+   },
+   {
+    "anio": 1461,
+    "texto": "El último rey de Bosnia es coronado en la ciudad de Jajce.",
+    "text": "The last king of Bosnia is crowned in the town of Jajce."
+   }
+  ]
+ },
+ "Dobruja": {
+  "resumen": "Despotado de la costa del mar Negro, entre el Danubio y las tierras búlgaras. Se separó de Bulgaria en el siglo XIV. Su nombre viene de Dobrotitsa, su gobernante más importante. El príncipe de Valaquia lo ocupó cuando murió Ivanko de Dobruja, y los otomanos lo conquistaron pocos años después.",
+  "summary": "A despotate on the Black Sea coast, between the Danube and the Bulgarian lands. It broke away from Bulgaria in the 14th century. Its name comes from Dobrotitsa, its most important ruler. The prince of Wallachia occupied it when Ivanko of Dobruja died, and the Ottomans conquered it a few years later.",
+  "historia": {
+   "origen": "Esta llanura fue durante siglos la puerta de entrada de los pueblos de las estepas. Los cumanos, un pueblo turco, se instalaron allí y reconocieron a los zares de Bulgaria. El señorío nació alrededor del puerto de Karvuna. Balik de Karvuna lo gobernaba a mediados del siglo XIV.",
+   "gobierno": "Dobrotitsa le sucedió en 1347 y dejó de obedecer a los búlgaros. Tuvo una flota propia. Participó en las luchas por el trono de Constantinopla, porque su yerno era uno de los hijos del emperador. Se enfrentó también a los genoveses, que dominaban el comercio del mar Negro. Murió en 1385.",
+   "desenlace": "Ivanko de Dobruja firmó la paz con Génova en 1387 y le dio ventajas para comerciar. Los otomanos ocuparon Silistra un año después. Mircea I de Valaquia se hizo con el país a la muerte de Ivanko. Los turcos lo dominaron por completo hacia 1420 y lo conservaron hasta 1878. Hoy se lo reparten Rumanía y Bulgaria."
+  },
+  "history": {
+   "origen": "For centuries this plain was the gateway for the peoples of the steppes. The Cumans, a Turkic people, settled there and recognised the tsars of Bulgaria. The lordship was born around the port of Karvuna. Balik of Karvuna ruled it in the middle of the 14th century.",
+   "gobierno": "Dobrotitsa succeeded him in 1347 and stopped obeying the Bulgarians. He had a fleet of his own. He took part in the struggles for the throne of Constantinople, because his son-in-law was one of the emperor’s sons. He also confronted the Genoese, who dominated trade in the Black Sea. He died in 1385.",
+   "desenlace": "Ivanko of Dobruja signed peace with Genoa in 1387 and gave it trading advantages. The Ottomans occupied Silistra a year later. Mircea I of Wallachia took the country on Ivanko’s death. The Turks controlled it completely by about 1420 and kept it until 1878. Today it is shared by Romania and Bulgaria."
+  },
+  "evolucion": [
+   {
+    "anio": 1347,
+    "texto": "Dobrotitsa sucede a Balik de Karvuna y se separa de Bulgaria.",
+    "text": "Dobrotitsa succeeds Balik of Karvuna and breaks away from Bulgaria."
+   },
+   {
+    "anio": 1385,
+    "texto": "Muere Dobrotitsa, y su hijo Ivanko de Dobruja hereda el país.",
+    "text": "Dobrotitsa dies, and his son Ivanko of Dobruja inherits the country."
+   },
+   {
+    "anio": 1387,
+    "texto": "Ivanko de Dobruja firma un tratado de paz y comercio con Génova.",
+    "text": "Ivanko of Dobruja signs a treaty of peace and trade with Genoa."
+   },
+   {
+    "anio": 1388,
+    "texto": "Los otomanos entran en el país y ocupan la ciudad de Silistra.",
+    "text": "The Ottomans enter the country and occupy the city of Silistra."
+   },
+   {
+    "anio": 1420,
+    "texto": "Los otomanos terminan la conquista de toda la región por estos años.",
+    "text": "The Ottomans complete the conquest of the whole region around these years."
+   }
+  ]
+ }
+}

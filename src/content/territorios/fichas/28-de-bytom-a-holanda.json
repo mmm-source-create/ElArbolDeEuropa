@@ -1,0 +1,1023 @@
+{
+ "Ducado de Bytom": {
+  "conEnlace": [
+   "WEN2",
+   "VACLAV2BOH",
+   "CARLOS1"
+  ],
+  "resumen": "Pequeño ducado de la Alta Silesia, en el sur de la actual Polonia, rico en minas de plomo. Nació en 1281, cuando los cuatro hijos del duque Ladislao de Opole se repartieron sus tierras. Casimiro de Bytom fue el primer duque silesio que reconoció como señor al rey de Bohemia. Su familia se extinguió hacia 1354.",
+  "summary": "A small duchy in Upper Silesia, in the south of present-day Poland, rich in lead mines. It was born in 1281, when the four sons of Duke Władysław of Opole shared out his lands. Casimir of Bytom was the first Silesian duke to recognise the king of Bohemia as his lord. His family died out around 1354.",
+  "historia": {
+   "origen": "Bytom recibió los derechos de ciudad en 1254. Sus vecinos sacaban plomo y zinc de las minas cercanas. El duque Ladislao de Opole gobernaba entonces toda la Alta Silesia. Murió hacia 1281, y sus cuatro hijos dividieron la herencia. El segundo, Casimiro, recibió Bytom y la ciudad de Koźle.",
+   "gobierno": "Casimiro de Bytom juró fidelidad en enero de 1289 a Wenceslao II de Bohemia. Buscaba un aliado fuerte contra sus propios parientes. Casó a su hija María con el rey Carlos Roberto de Hungría. Conservó el gobierno del ducado hasta su muerte, y sus hijos lo sucedieron.",
+   "desenlace": "El último duque de la familia, Bolko II, murió hacia 1354 sin hijos varones. El duque de Cieszyn y el duque de Oleśnica, marido de una de sus hijas, se repartieron las tierras. La ciudad de Bytom quedó dividida en dos. El ducado no volvió a tener una familia propia."
+  },
+  "history": {
+   "origen": "Bytom received town rights in 1254. Its inhabitants took lead and zinc from the nearby mines. Duke Władysław of Opole then ruled all of Upper Silesia. He died around 1281, and his four sons divided the inheritance. The second, Casimir, received Bytom and the town of Koźle.",
+   "gobierno": "Casimir of Bytom swore loyalty in January 1289 to Wenceslaus II of Bohemia. He was looking for a strong ally against his own relatives. He married his daughter Maria to King Charles Robert of Hungary. He kept the government of the duchy until his death, and his sons succeeded him.",
+   "desenlace": "The last duke of the family, Bolko II, died around 1354 without male children. The duke of Cieszyn and the duke of Oleśnica, husband of one of his daughters, shared out the lands. The town of Bytom was divided in two. The duchy never again had a family of its own."
+  },
+  "evolucion": [
+   {
+    "anio": 1254,
+    "texto": "Bytom recibe los derechos de ciudad y desarrolla sus minas de plomo.",
+    "text": "Bytom receives town rights and develops its lead mines."
+   },
+   {
+    "anio": 1281,
+    "texto": "Los hijos del duque de Opole se reparten la herencia de su padre.",
+    "text": "The sons of the duke of Opole share out their father’s inheritance."
+   },
+   {
+    "anio": 1289,
+    "texto": "Casimiro de Bytom reconoce como señor al rey Wenceslao II de Bohemia.",
+    "text": "Casimir of Bytom recognises King Wenceslaus II of Bohemia as his lord."
+   },
+   {
+    "anio": 1312,
+    "texto": "Muere Casimiro, y sus hijos continúan el gobierno del ducado.",
+    "text": "Casimir dies, and his sons continue the government of the duchy."
+   },
+   {
+    "anio": 1354,
+    "texto": "Se extingue la familia, y los duques de Cieszyn y Oleśnica se lo reparten.",
+    "text": "The family dies out, and the dukes of Cieszyn and Oleśnica share it out."
+   }
+  ]
+ },
+ "Ducado de Cieszyn": {
+  "conEnlace": [
+   "WEN2",
+   "WEN3",
+   "JUAN1B"
+  ],
+  "resumen": "Ducado de la Alta Silesia, dividido hoy entre Polonia y la República Checa. Una misma rama de los Piast lo gobernó desde el siglo XIII hasta 1653. Conservó el poder durante mucho tiempo en aquella región fronteriza. Los Habsburgo lo recibieron después. En su capital se firmó una paz europea en 1779.",
+  "summary": "A duchy in Upper Silesia, divided today between Poland and the Czech Republic. The same branch of the Piasts ruled it from the 13th century until 1653. It kept power for a very long time in that border region. The Habsburgs received it afterwards. A European peace was signed in its capital in 1779.",
+  "historia": {
+   "origen": "Cieszyn está a orillas del río Olza, en el camino que unía Polonia con Hungría. El duque Ladislao de Opole murió hacia 1281, y sus hijos se repartieron la Alta Silesia. El mayor, Miecislao I de Cieszyn, formó este ducado hacia 1290. Incluía también las tierras de Oświęcim.",
+   "gobierno": "Miecislao fue amigo del rey Wenceslao II de Bohemia. Su hija Viola se casó en 1305 con el heredero de aquel rey y fue reina. Los hijos del duque dividieron sus tierras cuando murió. Casimiro, el menor, se quedó con Cieszyn y aceptó en 1327 la autoridad de Juan I de Bohemia.",
+   "desenlace": "Sus descendientes gobernaron más de tres siglos. La duquesa Isabel Lucrecia, la última de ellos, murió en 1653. El ducado pasó a los Habsburgo como reyes de Bohemia. Austria y Prusia firmaron allí en 1779 la paz que terminó su guerra por la herencia de Baviera."
+  },
+  "history": {
+   "origen": "Cieszyn is on the banks of the river Olza, on the road that linked Poland with Hungary. Duke Władysław of Opole died around 1281, and his sons shared out Upper Silesia. The eldest, Mieszko I of Cieszyn, formed this duchy around 1290. It also included the lands of Oświęcim.",
+   "gobierno": "Mieszko was a friend of King Wenceslaus II of Bohemia. His daughter Viola married the heir of that king in 1305 and was queen. The duke’s sons divided his lands when he died. Casimir, the younger, kept Cieszyn and in 1327 accepted the authority of John of Bohemia.",
+   "desenlace": "His descendants ruled for more than three centuries. Duchess Elizabeth Lucretia, the last of them, died in 1653. The duchy passed to the Habsburgs as kings of Bohemia. Austria and Prussia signed there in 1779 the peace that ended their war over the inheritance of Bavaria."
+  },
+  "evolucion": [
+   {
+    "anio": 1290,
+    "texto": "Miecislao I de Cieszyn separa su ducado de las tierras de sus hermanos.",
+    "text": "Mieszko I of Cieszyn separates his duchy from the lands of his brothers."
+   },
+   {
+    "anio": 1305,
+    "texto": "Viola, hija de Miecislao, se casa con el rey Wenceslao III de Bohemia.",
+    "text": "Viola, daughter of Mieszko, marries King Wenceslaus III of Bohemia."
+   },
+   {
+    "anio": 1315,
+    "texto": "Muere Miecislao, y sus hijos separan Oświęcim del resto del ducado.",
+    "text": "Mieszko dies, and his sons separate Oświęcim from the rest of the duchy."
+   },
+   {
+    "anio": 1327,
+    "texto": "El duque Casimiro reconoce como señor al rey de Bohemia.",
+    "text": "Duke Casimir recognises the king of Bohemia as his lord."
+   },
+   {
+    "anio": 1653,
+    "texto": "Muere la última duquesa de la familia, y los Habsburgo reciben Cieszyn.",
+    "text": "The last duchess of the family dies, and the Habsburgs receive Cieszyn."
+   },
+   {
+    "anio": 1779,
+    "texto": "Austria y Prusia firman en la ciudad la paz de Teschen, su nombre alemán.",
+    "text": "Austria and Prussia sign in the town the Peace of Teschen, its German name."
+   }
+  ]
+ },
+ "Ducado de Krnov": {
+  "conEnlace": [
+   "OTAK2",
+   "OTTOKAR2BOH",
+   "PREMYSLOTAKAR2"
+  ],
+  "resumen": "Pequeño ducado de la frontera entre Moravia y Silesia, hoy en la República Checa. Formó parte del ducado de Opava hasta que sus dueños se lo repartieron en 1377. Sus primeros duques descendían de un hijo natural del rey Otakar II de Bohemia. Perteneció siempre al reino de Bohemia.",
+  "summary": "A small duchy on the border between Moravia and Silesia, now in the Czech Republic. It was part of the duchy of Opava until its owners divided it in 1377. Its first dukes descended from a natural son of King Ottokar II of Bohemia. It always belonged to the kingdom of Bohemia.",
+  "historia": {
+   "origen": "La región de Krnov perteneció a Moravia y no a los duques polacos de Silesia. El rey Otakar II de Bohemia dio en 1269 las tierras de Opava a su hijo natural Nicolás. Krnov estaba dentro de ellas. Los descendientes de Nicolás recibieron el título de duques y crecieron hacia el este.",
+   "gobierno": "La familia heredó en 1336 el ducado silesio de Racibórz por un matrimonio. Nicolás II de Opava murió en 1365 y dejó cuatro hijos de varias esposas. El mayor, Juan I de Opava-Racibórz, tenía derechos propios sobre la herencia de su madre. Los hermanos discutieron durante doce años.",
+   "desenlace": "El reparto de 1377 creó el ducado de Krnov y se lo dio a Juan. Él murió pocos años después. Sus descendientes gobernaron Racibórz hasta comienzos del siglo XVI."
+  },
+  "history": {
+   "origen": "The region of Krnov belonged to Moravia and not to the Polish dukes of Silesia. King Ottokar II of Bohemia gave the lands of Opava to his natural son Nicholas in 1269. Krnov lay within them. Nicholas’s descendants received the title of dukes and grew towards the east.",
+   "gobierno": "The family inherited the Silesian duchy of Racibórz in 1336 through a marriage. Nicholas II of Opava died in 1365 and left four sons by several wives. The eldest, John I of Opava-Racibórz, had rights of his own over his mother’s inheritance. The brothers argued for twelve years.",
+   "desenlace": "The division of 1377 created the duchy of Krnov and gave it to John. He died a few years later. His descendants ruled Racibórz until the beginning of the 16th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1269,
+    "texto": "El rey Otakar II de Bohemia entrega la región a su hijo Nicolás.",
+    "text": "King Ottokar II of Bohemia hands the region to his son Nicholas."
+   },
+   {
+    "anio": 1336,
+    "texto": "Los duques de Opava heredan también el ducado silesio de Racibórz.",
+    "text": "The dukes of Opava also inherit the Silesian duchy of Racibórz."
+   },
+   {
+    "anio": 1365,
+    "texto": "Muere Nicolás II de Opava, y sus hijos discuten por la herencia.",
+    "text": "Nicholas II of Opava dies, and his sons argue over the inheritance."
+   },
+   {
+    "anio": 1377,
+    "texto": "Los hermanos dividen las tierras, y Juan recibe el ducado de Krnov.",
+    "text": "The brothers divide the lands, and John receives the duchy of Krnov."
+   }
+  ]
+ },
+ "Ducado de Niemodlin": {
+  "conEnlace": [
+   "JUAN1B"
+  ],
+  "resumen": "Pequeño ducado de la Alta Silesia, en el suroeste de la actual Polonia. Se separó del ducado de Opole en 1313 para Bolko I, uno de los hijos del duque. Los señores de Niemodlin fueron vasallos del rey de Bohemia desde 1327. La rama desapareció pocas generaciones después, y otros parientes heredaron sus tierras.",
+  "summary": "A small duchy in Upper Silesia, in the south-west of present-day Poland. It was separated from the duchy of Opole in 1313 for Bolko I, one of the duke’s sons. The lords of Niemodlin were vassals of the king of Bohemia from 1327. The branch died out a few generations later, and other relatives inherited its lands.",
+  "historia": {
+   "origen": "Niemodlin estaba al oeste de Opole, en el camino hacia las montañas de Bohemia. El duque Bolko I de Opole murió en 1313 y dejó tres hijos. Los duques de Silesia no daban la herencia entera al mayor. Todos los hermanos recibían una parte, y cada reparto creaba un Estado más pequeño.",
+   "gobierno": "Bolko I de Niemodlin recibió este territorio. Sus hermanos se quedaron con Opole y con Strzelce. El rey Juan I de Bohemia entró en Silesia con un ejército en 1327, y Bolko lo reconoció como su señor. Conservó su corte y su gobierno, y participó en la política de aquel rey.",
+   "desenlace": "Bolko murió hacia 1365. Sus hijos conservaron Niemodlin como vasallos de Bohemia. Uno de ellos, Wenceslao, murió en 1369 sin herederos. Las tierras volvieron después a otras ramas de la familia, y toda la región acabó en manos de los reyes de Bohemia."
+  },
+  "history": {
+   "origen": "Niemodlin was west of Opole, on the road to the mountains of Bohemia. Duke Bolko I of Opole died in 1313 and left three sons. The dukes of Silesia did not give the whole inheritance to the eldest. All the brothers received a share, and each division created a smaller state.",
+   "gobierno": "Bolko I of Niemodlin received this territory. His brothers kept Opole and Strzelce. King John of Bohemia entered Silesia with an army in 1327, and Bolko recognised him as his lord. He kept his court and his government, and took part in that king’s politics.",
+   "desenlace": "Bolko died around 1365. His sons kept Niemodlin as vassals of Bohemia. One of them, Wenceslaus, died in 1369 without heirs. The lands later returned to other branches of the family, and the whole region ended up in the hands of the kings of Bohemia."
+  },
+  "evolucion": [
+   {
+    "anio": 1313,
+    "texto": "Los hijos del duque de Opole se reparten sus tierras en tres partes.",
+    "text": "The sons of the duke of Opole divide his lands into three parts."
+   },
+   {
+    "anio": 1325,
+    "texto": "Bolko I de Niemodlin se casa con Eufemia, de los duques de Breslavia.",
+    "text": "Bolko I of Niemodlin marries Euphemia, of the dukes of Wrocław."
+   },
+   {
+    "anio": 1327,
+    "texto": "Bolko reconoce como señor al rey Juan I de Bohemia.",
+    "text": "Bolko recognises King John of Bohemia as his lord."
+   },
+   {
+    "anio": 1365,
+    "texto": "Muere Bolko, y sus hijos continúan el gobierno de Niemodlin.",
+    "text": "Bolko dies, and his sons continue the government of Niemodlin."
+   }
+  ]
+ },
+ "Ducado de Oświęcim": {
+  "conEnlace": [
+   "JUAN1B",
+   "CASI4",
+   "CASIM4POL"
+  ],
+  "resumen": "Ducado situado a orillas del Vístula, entre Silesia y Cracovia, en el sur de la actual Polonia. Se separó de Cieszyn en 1315. Sus duques fueron vasallos del rey de Bohemia. El último lo vendió al rey de Polonia en 1457. La ciudad se conoce también por su nombre alemán, Auschwitz.",
+  "summary": "A duchy located on the banks of the Vistula, between Silesia and Kraków, in the south of present-day Poland. It was separated from Cieszyn in 1315. Its dukes were vassals of the king of Bohemia. The last one sold it to the king of Poland in 1457. The town is also known by its German name, Auschwitz.",
+  "historia": {
+   "origen": "Oświęcim fue en la Edad Media la esquina oriental de Silesia, a poca distancia de Cracovia. Perteneció al ducado de Cieszyn. El duque Miecislao I de Cieszyn murió en 1315, y sus dos hijos se repartieron las tierras. El mayor, Ladislao I de Oświęcim, recibió esta parte.",
+   "gobierno": "Ladislao se casó con Eufrosina de Mazovia, hija de otro duque polaco. Murió pocos años después, y su hijo Juan heredó el ducado. El rey Juan I de Bohemia entró en Silesia en 1327 y obligó a sus duques a reconocerlo como señor. Oświęcim quedó así dentro de la órbita de Praga.",
+   "desenlace": "La primera familia se extinguió en 1405, y los duques de Cieszyn volvieron a gobernar. El último duque, Juan IV, juró fidelidad en 1454 a Casimiro IV de Polonia. Le vendió el ducado tres años después. Los nazis construyeron junto a la ciudad, en 1940, el mayor de sus campos de exterminio."
+  },
+  "history": {
+   "origen": "Oświęcim was in the Middle Ages the eastern corner of Silesia, a short distance from Kraków. It belonged to the duchy of Cieszyn. Duke Mieszko I of Cieszyn died in 1315, and his two sons shared out the lands. The elder, Władysław I of Oświęcim, received this part.",
+   "gobierno": "Władysław married Euphrosyne of Mazovia, daughter of another Polish duke. He died a few years later, and his son John inherited the duchy. King John of Bohemia entered Silesia in 1327 and forced its dukes to recognise him as their lord. Oświęcim thus remained within the orbit of Prague.",
+   "desenlace": "The first family died out in 1405, and the dukes of Cieszyn ruled again. The last duke, John IV, swore loyalty to Casimir IV of Poland in 1454. He sold him the duchy three years later. The Nazis built beside the town, in 1940, the largest of their extermination camps."
+  },
+  "evolucion": [
+   {
+    "anio": 1315,
+    "texto": "Los hijos del duque de Cieszyn dividen sus tierras y nace Oświęcim.",
+    "text": "The sons of the duke of Cieszyn divide his lands and Oświęcim is born."
+   },
+   {
+    "anio": 1327,
+    "texto": "El ejército de Bohemia entra en Silesia y somete a sus duques.",
+    "text": "The army of Bohemia enters Silesia and subdues its dukes."
+   },
+   {
+    "anio": 1405,
+    "texto": "Se extingue la primera familia, y vuelve a gobernar la de Cieszyn.",
+    "text": "The first family dies out, and that of Cieszyn rules again."
+   },
+   {
+    "anio": 1454,
+    "texto": "El duque Juan IV jura fidelidad al rey Casimiro IV de Polonia.",
+    "text": "Duke John IV swears loyalty to King Casimir IV of Poland."
+   },
+   {
+    "anio": 1457,
+    "texto": "El rey de Polonia compra el ducado y termina su independencia.",
+    "text": "The king of Poland buys the duchy and its independence ends."
+   }
+  ],
+  "sinEnlace": [
+   "Praga",
+   "Prague"
+  ]
+ },
+ "Ducado de Ścinawa": {
+  "conEnlace": [
+   "JUAN1B"
+  ],
+  "resumen": "Pequeño ducado de la Baja Silesia, junto al río Oder, en el oeste de la actual Polonia. Nació al dividirse las tierras de Enrique III de Głogów, que había querido ser rey de Polonia. Su hijo Juan fue el único duque de la rama. Vendió y prometió varias veces sus tierras a los parientes y al rey de Bohemia.",
+  "summary": "A small duchy in Lower Silesia, beside the river Oder, in the west of present-day Poland. It was born when the lands of Henry III of Głogów, who had wanted to be king of Poland, were divided. His son John was the only duke of the branch. He sold and promised his lands several times to his relatives and to the king of Bohemia.",
+  "historia": {
+   "origen": "Enrique III de Głogów gobernó una gran parte de Silesia y dominó también la Gran Polonia. Aspiraba a la corona polaca. Murió en 1309 y dejó varios hijos de su esposa Matilde de Brunswick. Los hermanos gobernaron juntos al principio y perdieron muy pronto las tierras polacas.",
+   "gobierno": "Se repartieron después lo que quedaba. Enrique recibió Żagań, Conrado se quedó con Oleśnica y Primko con Głogów. Juan de Ścinawa gobernó desde la ciudad que da nombre al ducado, junto con la de Góra. Prestó homenaje al rey Juan I de Bohemia en 1329, como los demás duques de la región.",
+   "desenlace": "Juan se enfrentó con sus hermanos y negoció muchas veces la venta de sus tierras. No tuvo hijos, y todos esperaban su herencia. Murió hacia 1365. Las ramas de Głogów y de Żagań negociaron por el territorio, y Ścinawa dejó de ser un ducado separado."
+  },
+  "history": {
+   "origen": "Henry III of Głogów ruled a large part of Silesia and also dominated Greater Poland. He aspired to the Polish crown. He died in 1309 and left several sons by his wife Matilda of Brunswick. The brothers ruled together at first and very soon lost the Polish lands.",
+   "gobierno": "They then shared out what was left. Henry received Żagań, Conrad kept Oleśnica and Primko took Głogów. John of Ścinawa ruled from the town that gives the duchy its name, together with that of Góra. He paid homage to King John of Bohemia in 1329, like the other dukes of the region.",
+   "desenlace": "John confronted his brothers and often negotiated the sale of his lands. He had no children, and everyone was waiting for his inheritance. He died around 1365. The branches of Głogów and Żagań negotiated over the territory, and Ścinawa ceased to be a separate duchy."
+  },
+  "evolucion": [
+   {
+    "anio": 1309,
+    "texto": "Muere Enrique III de Głogów, y sus hijos heredan juntos sus tierras.",
+    "text": "Henry III of Głogów dies, and his sons inherit his lands together."
+   },
+   {
+    "anio": 1317,
+    "texto": "Los hermanos se separan, y Juan gobierna desde la ciudad de Ścinawa.",
+    "text": "The brothers separate, and John rules from the town of Ścinawa."
+   },
+   {
+    "anio": 1329,
+    "texto": "Juan de Ścinawa se declara vasallo del rey Juan I de Bohemia.",
+    "text": "John of Ścinawa declares himself a vassal of King John of Bohemia."
+   },
+   {
+    "anio": 1365,
+    "texto": "Muere Juan sin hijos, y sus parientes discuten por la herencia.",
+    "text": "John dies without children, and his relatives argue over the inheritance."
+   }
+  ]
+ },
+ "Ducado de Strzelce": {
+  "resumen": "Pequeño ducado de la Alta Silesia, al este de Opole, en el sur de la actual Polonia. Solo tuvo un duque de la primera familia, Alberto de Strzelce, que gobernó durante la mayor parte del siglo XIV. No dejó hijos varones, y sus tierras volvieron a los demás descendientes de los duques de Opole.",
+  "summary": "A small duchy in Upper Silesia, east of Opole, in the south of present-day Poland. It had only one duke of the first family, Albert of Strzelce, who ruled for most of the 14th century. He left no male children, and his lands returned to the other descendants of the dukes of Opole.",
+  "historia": {
+   "origen": "Strzelce era una pequeña ciudad de los duques de Opole. El duque Bolko I murió en 1313 y dejó tres hijos. Alberto, el más joven, era todavía un niño. Sus hermanos administraron las tierras de la familia hasta que él pudo gobernar.",
+   "gobierno": "Alberto recibió Strzelce como su parte de la herencia. Mantuvo relaciones con sus hermanos de Opole y de Niemodlin. Los reyes de Bohemia eran entonces los señores de casi toda Silesia, y el duque tuvo que contar siempre con ellos. Las fuentes de la época lo mencionan pocas veces.",
+   "desenlace": "Alberto murió hacia 1375 sin un hijo que lo heredara. Había llevado su título más de medio siglo. El ducado pasó a sus parientes. Strzelce volvió a ser después parte de un territorio mayor, bajo la autoridad de los reyes de Bohemia."
+  },
+  "history": {
+   "origen": "Strzelce was a small town of the dukes of Opole. Duke Bolko I died in 1313 and left three sons. Albert, the youngest, was still a child. His brothers administered the family’s lands until he could rule.",
+   "gobierno": "Albert received Strzelce as his share of the inheritance. He kept relations with his brothers of Opole and Niemodlin. The kings of Bohemia were then the lords of almost all of Silesia, and the duke always had to reckon with them. The sources of the time seldom mention him.",
+   "desenlace": "Albert died around 1375 without a son to inherit from him. He had held his title for more than half a century. The duchy passed to his relatives. Strzelce then became part of a larger territory again, under the authority of the kings of Bohemia."
+  },
+  "evolucion": [
+   {
+    "anio": 1313,
+    "texto": "Muere el duque de Opole, y Alberto recibe Strzelce como herencia.",
+    "text": "The duke of Opole dies, and Albert receives Strzelce as his inheritance."
+   },
+   {
+    "anio": 1327,
+    "texto": "Los duques de la región se convierten en vasallos del rey de Bohemia.",
+    "text": "The dukes of the region become vassals of the king of Bohemia."
+   },
+   {
+    "anio": 1365,
+    "texto": "Muere hacia este año Bolko I de Niemodlin, hermano de Alberto.",
+    "text": "Bolko I of Niemodlin, Albert’s brother, dies around this year."
+   },
+   {
+    "anio": 1375,
+    "texto": "Muere Alberto de Strzelce sin hijos varones, y termina su rama.",
+    "text": "Albert of Strzelce dies without male children, and his branch ends."
+   }
+  ]
+ },
+ "Ducado de Żagań": {
+  "conEnlace": [
+   "JUAN1B",
+   "MAURICIOSAJ",
+   "MORITZSAX",
+   "WALLENSTEIN",
+   "FERN1EMP",
+   "FERN2EMP"
+  ],
+  "resumen": "Ducado de la Baja Silesia, en el oeste de la actual Polonia. Los descendientes de Enrique IV de Żagań lo gobernaron hasta 1475. Lo compraron los príncipes de Sajonia y después lo tuvieron los Habsburgo. El general Wallenstein fue duque de Żagań durante la guerra de los Treinta Años.",
+  "summary": "A duchy in Lower Silesia, in the west of present-day Poland. The descendants of Henry IV of Żagań ruled it until 1475. The princes of Saxony bought it and the Habsburgs held it afterwards. General Wallenstein was duke of Żagań during the Thirty Years’ War.",
+  "historia": {
+   "origen": "Żagań está junto al río Bóbr, cerca de la frontera alemana. Enrique III de Głogów fue uno de los duques más poderosos de Silesia y murió en 1309. Su hijo mayor, Enrique IV de Żagań, llamado el Fiel, recibió esta ciudad cuando los hermanos se repartieron las tierras.",
+   "gobierno": "Enrique quiso conservar la Gran Polonia, que su padre había conquistado, pero la perdió. Prestó homenaje al rey Juan I de Bohemia en 1329. Sus herederos gobernaron el ducado durante más de un siglo. Juan II, el último de ellos, se lo vendió a los príncipes de Sajonia en 1475.",
+   "desenlace": "El elector Mauricio de Sajonia lo entregó en 1549 a Fernando I de Habsburgo. El general Albrecht von Wallenstein lo compró en 1627. El emperador se lo dio a los príncipes de Lobkowicz después del asesinato del general. Prusia conquistó Żagań con el resto de Silesia en el siglo XVIII."
+  },
+  "history": {
+   "origen": "Żagań is beside the river Bóbr, near the German border. Henry III of Głogów was one of the most powerful dukes of Silesia and died in 1309. His eldest son, Henry IV of Żagań, called the Faithful, received this town when the brothers shared out the lands.",
+   "gobierno": "Henry wanted to keep Greater Poland, which his father had conquered, but he lost it. He paid homage to King John of Bohemia in 1329. His heirs ruled the duchy for more than a century. John II, the last of them, sold it to the princes of Saxony in 1475.",
+   "desenlace": "Elector Maurice of Saxony handed it in 1549 to Ferdinand I of Habsburg. General Albrecht von Wallenstein bought it in 1627. The emperor gave it to the princes of Lobkowicz after the general’s murder. Prussia conquered Żagań with the rest of Silesia in the 18th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1309,
+    "texto": "Muere Enrique III de Głogów, y su hijo mayor recibe Żagań.",
+    "text": "Henry III of Głogów dies, and his eldest son receives Żagań."
+   },
+   {
+    "anio": 1329,
+    "texto": "Enrique IV de Żagań se declara vasallo del rey de Bohemia.",
+    "text": "Henry IV of Żagań declares himself a vassal of the king of Bohemia."
+   },
+   {
+    "anio": 1475,
+    "texto": "El duque Juan II vende sus tierras a los príncipes de Sajonia.",
+    "text": "Duke John II sells his lands to the princes of Saxony."
+   },
+   {
+    "anio": 1549,
+    "texto": "Mauricio de Sajonia entrega el ducado a la familia Habsburgo.",
+    "text": "Maurice of Saxony hands the duchy to the Habsburg family."
+   },
+   {
+    "anio": 1627,
+    "texto": "El general Wallenstein compra Żagań al emperador Fernando II.",
+    "text": "General Wallenstein buys Żagań from Emperor Ferdinand II."
+   },
+   {
+    "anio": 1646,
+    "texto": "Los príncipes de Lobkowicz, nobles de Bohemia, reciben el ducado.",
+    "text": "The princes of Lobkowicz, nobles of Bohemia, receive the duchy."
+   }
+  ]
+ },
+ "Ducado de Ziębice": {
+  "conEnlace": [
+   "JORGEPODE",
+   "GEORGEPODEBRADY",
+   "JIRIPODEBRADY",
+   "JUAN1B"
+  ],
+  "resumen": "Ducado de la Baja Silesia, en el suroeste de la actual Polonia, llamado Münsterberg en alemán. Se creó para Bolko II de Ziębice, el hijo menor del duque de Świdnica. El rey Jorge de Bohemia lo compró en 1456. Los descendientes de este rey lo gobernaron hasta 1647 y lo recibieron después los Auersperg.",
+  "summary": "A duchy in Lower Silesia, in the south-west of present-day Poland, called Münsterberg in German. It was created for Bolko II of Ziębice, the youngest son of the duke of Świdnica. King George of Bohemia bought it in 1456. The descendants of this king ruled it until 1647, and the Auerspergs received it afterwards.",
+  "historia": {
+   "origen": "Ziębice perteneció a los duques de Świdnica y Jawor. El duque Bolko I murió en 1301 y dejó tres hijos muy pequeños. Bolko II, el menor de ellos, nació poco antes de la muerte de su padre. Recibió su propio ducado hacia 1322, cuando los hermanos dividieron la herencia.",
+   "gobierno": "Bolko II de Ziębice tuvo siempre problemas de dinero y discutió con la Iglesia. Tuvo que reconocer como señor al rey de Bohemia en 1336. Sus descendientes gobernaron hasta 1428. El último, Juan, murió aquel año sin hijos, y varios nobles se disputaron el ducado.",
+   "desenlace": "El rey Jorge de Poděbrady compró Ziębice en 1456 y se lo dejó a sus hijos. Esta familia gobernó también Oleśnica. El duque Carlos Federico, el último de la rama, murió en 1647. El emperador entregó el ducado a los príncipes de Auersperg. Prusia conquistó la región en el siglo XVIII."
+  },
+  "history": {
+   "origen": "Ziębice belonged to the dukes of Świdnica and Jawor. Duke Bolko I died in 1301 and left three very young sons. Bolko II, the youngest of them, was born shortly before his father’s death. He received his own duchy around 1322, when the brothers divided the inheritance.",
+   "gobierno": "Bolko II of Ziębice always had money problems and quarrelled with the Church. He had to recognise the king of Bohemia as his lord in 1336. His descendants ruled until 1428. The last, John, died that year without children, and several nobles disputed the duchy.",
+   "desenlace": "King George of Poděbrady bought Ziębice in 1456 and left it to his sons. This family also ruled Oleśnica. Duke Charles Frederick, the last of the branch, died in 1647. The emperor handed the duchy to the princes of Auersperg. Prussia conquered the region in the 18th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1322,
+    "texto": "Bolko II de Ziębice recibe un ducado propio en el reparto familiar.",
+    "text": "Bolko II of Ziębice receives a duchy of his own in the family division."
+   },
+   {
+    "anio": 1336,
+    "texto": "Bolko reconoce como señor al rey de Bohemia, Juan I de Luxemburgo.",
+    "text": "Bolko recognises the king of Bohemia, John of Luxembourg, as his lord."
+   },
+   {
+    "anio": 1428,
+    "texto": "Muere el último duque de la familia, y varios nobles luchan por Ziębice.",
+    "text": "The last duke of the family dies, and several nobles fight over Ziębice."
+   },
+   {
+    "anio": 1456,
+    "texto": "El futuro rey Jorge de Bohemia compra el ducado para su familia.",
+    "text": "The future King George of Bohemia buys the duchy for his family."
+   },
+   {
+    "anio": 1647,
+    "texto": "Se extingue la familia del rey Jorge, y el emperador recupera Ziębice.",
+    "text": "King George’s family dies out, and the emperor recovers Ziębice."
+   },
+   {
+    "anio": 1654,
+    "texto": "El emperador concede el ducado a los príncipes de Auersperg.",
+    "text": "The emperor grants the duchy to the princes of Auersperg."
+   }
+  ]
+ },
+ "Mecklemburgo-Strelitz": {
+  "conEnlace": [
+   "NAPOLEON1"
+  ],
+  "resumen": "Pequeño ducado del norte de Alemania, creado en 1701 para una rama menor de los duques de Mecklemburgo. Una princesa de esta familia, Carlota, fue reina de Gran Bretaña, y otra, Luisa, reina de Prusia. Fue gran ducado desde 1815. Su última línea de soberanos se extinguió en 1918.",
+  "summary": "A small duchy in northern Germany, created in 1701 for a younger branch of the dukes of Mecklenburg. One princess of this family, Charlotte, was queen of Great Britain, and another, Louise, queen of Prussia. It was a grand duchy from 1815. Its last line of sovereigns died out in 1918.",
+  "historia": {
+   "origen": "Los duques de Mecklemburgo se repartían sus tierras desde la Edad Media. Dos ramas discutieron por la herencia de un pariente a finales del siglo XVII. El acuerdo de 1701 dio la mayor parte del país a los duques de Schwerin. La otra rama recibió la región de Stargard y las tierras de Ratzeburg.",
+   "gobierno": "Los duques tuvieron su capital en la ciudad nueva de Neustrelitz. Adolfo Federico IV de Mecklemburgo-Strelitz gobernó desde 1752. Se apoyó en Prusia, gastó más de lo que tenía y se hizo famoso por sus rarezas. Los nobles conservaron mucho poder.",
+   "desenlace": "Carlos II de Mecklemburgo-Strelitz sucedió a su hermano en 1794. Fue el padre de la reina Luisa de Prusia. Entró en la Confederación del Rin en 1808 y se pasó después al bando contrario a Napoleón. Recibió el título de gran duque en 1815. El Estado se unió con Schwerin en 1934."
+  },
+  "history": {
+   "origen": "The dukes of Mecklenburg had shared out their lands since the Middle Ages. Two branches quarrelled over the inheritance of a relative at the end of the 17th century. The agreement of 1701 gave most of the country to the dukes of Schwerin. The other branch received the region of Stargard and the lands of Ratzeburg.",
+   "gobierno": "The dukes had their capital in the new town of Neustrelitz. Adolphus Frederick IV of Mecklenburg-Strelitz ruled from 1752. He relied on Prussia, spent more than he had and became famous for his oddities. The nobles kept much power.",
+   "desenlace": "Charles II of Mecklenburg-Strelitz succeeded his brother in 1794. He was the father of Queen Louise of Prussia. He joined the Confederation of the Rhine in 1808 and later the side against Napoleon. He received the title of grand duke in 1815. The state was joined with Schwerin in 1934."
+  },
+  "evolucion": [
+   {
+    "anio": 1701,
+    "texto": "Los duques de Mecklemburgo se reparten el país, y nace Strelitz.",
+    "text": "The dukes of Mecklenburg divide the country, and Strelitz is born."
+   },
+   {
+    "anio": 1752,
+    "texto": "Adolfo Federico IV de Mecklemburgo-Strelitz hereda el ducado de su tío.",
+    "text": "Adolphus Frederick IV of Mecklenburg-Strelitz inherits the duchy from his uncle."
+   },
+   {
+    "anio": 1794,
+    "texto": "Muere Adolfo Federico, y su hermano Carlos II empieza a gobernar.",
+    "text": "Adolphus Frederick dies, and his brother Charles II begins to rule."
+   },
+   {
+    "anio": 1808,
+    "texto": "El ducado entra en la Confederación del Rin, aliada de Napoleón.",
+    "text": "The duchy joins the Confederation of the Rhine, an ally of Napoleon."
+   },
+   {
+    "anio": 1815,
+    "texto": "Carlos II recibe el título de gran duque de Mecklemburgo-Strelitz.",
+    "text": "Charles II receives the title of grand duke of Mecklenburg-Strelitz."
+   },
+   {
+    "anio": 1918,
+    "texto": "Muere el último gran duque, y el país se convierte en república.",
+    "text": "The last grand duke dies, and the country becomes a republic."
+   }
+  ]
+ },
+ "Sajonia-Lauenburgo": {
+  "conEnlace": [
+   "NAPOLEON1"
+  ],
+  "resumen": "Pequeño ducado del norte de Alemania, a orillas del Elba, cerca de Hamburgo. Lo gobernó durante cinco siglos la familia de los Ascania. Sus duques creían tener derecho a elegir al emperador, pero lo perdieron en 1356. Dos hijas de Magnus I fueron reinas, una de Dinamarca y otra de Suecia.",
+  "summary": "A small duchy in northern Germany, on the banks of the Elbe, near Hamburg. The Ascania family ruled it for five centuries. Its dukes believed they had the right to elect the emperor, but lost it in 1356. Two daughters of Magnus I were queens, one of Denmark and the other of Sweden.",
+  "historia": {
+   "origen": "Los eslavos vivían en esta región antes de la conquista alemana. El duque de Sajonia y Baviera, Enrique el León, fundó allí el obispado de Ratzeburg. Perdió sus tierras en 1180 por desobedecer al emperador. La familia Ascania recibió Lauenburg y el título de duques de Sajonia.",
+   "gobierno": "La familia se dividió en dos ramas en el siglo XIII. Los duques de Lauenburg reclamaban el derecho a votar en las elecciones de emperadores. La Bula de Oro de 1356 dio aquel derecho solo a la rama de Wittenberg. Magnus I de Sajonia-Lauenburgo gobernó desde 1507. Sus hijas Dorotea y Catalina se casaron con dos reyes.",
+   "desenlace": "El país aceptó la reforma protestante durante el siglo XVI. La familia se extinguió en 1689, y los duques de Brunswick-Luneburgo se quedaron con Lauenburg. Perteneció después a los reyes de Gran Bretaña, que lo eran también de Hannover. Pasó a Dinamarca en el siglo XIX y más tarde a Prusia."
+  },
+  "history": {
+   "origen": "The Slavs lived in this region before the German conquest. The duke of Saxony and Bavaria, Henry the Lion, founded the bishopric of Ratzeburg there. He lost his lands in 1180 for disobeying the emperor. The Ascania family received Lauenburg and the title of dukes of Saxony.",
+   "gobierno": "The family was divided into two branches in the 13th century. The dukes of Lauenburg claimed the right to vote in the elections of emperors. The Golden Bull of 1356 gave that right only to the Wittenberg branch. Magnus I of Saxe-Lauenburg ruled from 1507. His daughters Dorothea and Catherine married two kings.",
+   "desenlace": "The country accepted the Protestant reform during the 16th century. The family died out in 1689, and the dukes of Brunswick-Lüneburg kept Lauenburg. It later belonged to the kings of Great Britain, who were also rulers of Hanover. It passed to Denmark in the 19th century and later to Prussia."
+  },
+  "evolucion": [
+   {
+    "anio": 1180,
+    "texto": "La familia Ascania recibe Lauenburg al caer Enrique el León.",
+    "text": "The Ascania family receives Lauenburg on the fall of Henry the Lion."
+   },
+   {
+    "anio": 1356,
+    "texto": "La Bula de Oro quita a estos duques el derecho a elegir emperador.",
+    "text": "The Golden Bull takes from these dukes the right to elect the emperor."
+   },
+   {
+    "anio": 1507,
+    "texto": "Magnus I de Sajonia-Lauenburgo empieza a gobernar el ducado.",
+    "text": "Magnus I of Saxe-Lauenburg begins to rule the duchy."
+   },
+   {
+    "anio": 1585,
+    "texto": "El ducado aprueba leyes propias y una Iglesia luterana.",
+    "text": "The duchy approves laws of its own and a Lutheran Church."
+   },
+   {
+    "anio": 1689,
+    "texto": "Se extingue la familia, y los duques de Brunswick ocupan el país.",
+    "text": "The family dies out, and the dukes of Brunswick occupy the country."
+   },
+   {
+    "anio": 1810,
+    "texto": "Napoleón une Lauenburg al Imperio francés durante unos años.",
+    "text": "Napoleon joins Lauenburg to the French Empire for some years."
+   }
+  ],
+  "sinEnlace": [
+   "León",
+   "Enrique el León"
+  ]
+ },
+ "Sajonia-Hildburghausen": {
+  "conEnlace": [
+   "ERNST1GOTHA",
+   "NAPOLEON1"
+  ],
+  "resumen": "Pequeño ducado de Turingia, en el centro de Alemania, creado en 1680 para uno de los hijos de Ernesto I de Sajonia-Gotha. Sus duques gastaron tanto que una comisión del emperador tuvo que administrar sus rentas. El último duque, Federico, lo cambió en 1826 por el ducado de Altenburgo.",
+  "summary": "A small duchy in Thuringia, in central Germany, created in 1680 for one of the sons of Ernest I of Saxe-Gotha. Its dukes spent so much that a commission of the emperor had to administer their revenues. The last duke, Frederick, exchanged it in 1826 for the duchy of Altenburg.",
+  "historia": {
+   "origen": "Ernesto I de Sajonia-Gotha murió en 1675 y dejó siete hijos. Gobernaron juntos durante unos años y se repartieron las tierras en 1680. Otro Ernesto, uno de los menores, recibió la pequeña ciudad de Hildburghausen. El nuevo Estado era muy pequeño y vivía con las ambiciones de una corte de príncipes.",
+   "gobierno": "Los duques acumularon deudas durante el siglo XVIII. El emperador envió una comisión para administrar el dinero del Estado. Federico de Sajonia-Hildburghausen heredó el ducado en 1780, cuando era un muchacho. Un pariente gobernó en su nombre hasta 1787. La comisión se marchó en 1806.",
+   "desenlace": "Federico entró en la Confederación del Rin en 1806. Fundó una escuela para maestros y dio al país una constitución en 1818. La rama de Gotha se extinguió en 1825, y los demás duques hicieron un nuevo reparto. Federico recibió Altenburgo y dejó Hildburghausen al duque de Meiningen."
+  },
+  "history": {
+   "origen": "Ernest I of Saxe-Gotha died in 1675 and left seven sons. They ruled together for some years and shared out the lands in 1680. Another Ernest, one of the younger ones, received the small town of Hildburghausen. The new state was very small and lived with the ambitions of a princely court.",
+   "gobierno": "The dukes piled up debts during the 18th century. The emperor sent a commission to administer the state’s money. Frederick of Saxe-Hildburghausen inherited the duchy in 1780, when he was a boy. A relative ruled in his name until 1787. The commission left in 1806.",
+   "desenlace": "Frederick joined the Confederation of the Rhine in 1806. He founded a school for teachers and gave the country a constitution in 1818. The Gotha branch died out in 1825, and the other dukes made a new division. Frederick received Altenburg and left Hildburghausen to the duke of Meiningen."
+  },
+  "evolucion": [
+   {
+    "anio": 1680,
+    "texto": "Los hijos de Ernesto I de Sajonia-Gotha se reparten sus tierras.",
+    "text": "The sons of Ernest I of Saxe-Gotha share out his lands."
+   },
+   {
+    "anio": 1780,
+    "texto": "Federico hereda el ducado con diecisiete años y muchas deudas.",
+    "text": "Frederick inherits the duchy at seventeen, with many debts."
+   },
+   {
+    "anio": 1787,
+    "texto": "Muere el tutor de Federico, que empieza a gobernar por sí mismo.",
+    "text": "Frederick’s guardian dies, and he begins to rule by himself."
+   },
+   {
+    "anio": 1806,
+    "texto": "El ducado entra en la Confederación del Rin, aliada de Napoleón.",
+    "text": "The duchy joins the Confederation of the Rhine, an ally of Napoleon."
+   },
+   {
+    "anio": 1818,
+    "texto": "Federico da a su país una constitución con un parlamento de estamentos.",
+    "text": "Frederick gives his country a constitution with a parliament of estates."
+   },
+   {
+    "anio": 1826,
+    "texto": "Federico cambia Hildburghausen por el ducado de Altenburgo.",
+    "text": "Frederick exchanges Hildburghausen for the duchy of Altenburg."
+   }
+  ]
+ },
+ "Sajonia-Coburgo-Eisenach": {
+  "conEnlace": [
+   "MAXIM2",
+   "MAXIM2",
+   "MAXIMILIANO2"
+  ],
+  "resumen": "Ducado de Turingia, en el centro de Alemania, que existió entre 1572 y 1596. El emperador lo creó para los dos hijos de un duque al que tenía en prisión. Los hermanos Juan Casimiro y Juan Ernesto lo gobernaron juntos y después lo dividieron. Uno se quedó con Coburgo y el otro con Eisenach.",
+  "summary": "A duchy in Thuringia, in central Germany, that existed between 1572 and 1596. The emperor created it for the two sons of a duke whom he held in prison. The brothers John Casimir and John Ernest ruled it together and then divided it. One kept Coburg and the other Eisenach.",
+  "historia": {
+   "origen": "Los duques de Sajonia de la rama mayor habían perdido casi todas sus tierras en 1547. Conservaron la región de Turingia. El duque Juan Federico II ayudó a un caballero rebelde y se enfrentó al emperador Maximiliano II. El emperador lo hizo prisionero en 1567 y entregó el gobierno a su hermano.",
+   "gobierno": "Los hijos del preso recuperaron una parte de la herencia en 1572. Eran todavía niños, y unos tutores gobernaron en su nombre. Juan Casimiro de Sajonia-Coburgo organizó desde Coburgo un gobierno moderno. Juan Ernesto de Sajonia-Eisenach, el menor, le cedió el poder en 1590 durante cinco años.",
+   "desenlace": "Los dos hermanos dividieron el ducado en diciembre de 1596. Casimiro conservó Coburgo y embelleció la ciudad. Fundó en ella una escuela famosa. Ernesto se instaló en Eisenach y construyó allí un palacio. Ninguno dejó hijos, y otras ramas de la familia los heredaron en 1640."
+  },
+  "history": {
+   "origen": "The dukes of Saxony of the elder branch had lost almost all their lands in 1547. They kept the region of Thuringia. Duke John Frederick II helped a rebel knight and confronted Emperor Maximilian II. The emperor took him prisoner in 1567 and handed the government to his brother.",
+   "gobierno": "The prisoner’s sons recovered a part of the inheritance in 1572. They were still children, and guardians ruled in their name. John Casimir of Saxe-Coburg organised a modern government from Coburg. John Ernest of Saxe-Eisenach, the younger, ceded power to him in 1590 for five years.",
+   "desenlace": "The two brothers divided the duchy in December 1596. Casimir kept Coburg and beautified the town. He founded a famous school in it. Ernest settled in Eisenach and built a palace there. Neither had surviving children, and other branches of the family inherited from them in 1640."
+  },
+  "evolucion": [
+   {
+    "anio": 1567,
+    "texto": "El emperador hace prisionero al duque Juan Federico II de Sajonia.",
+    "text": "The emperor takes Duke John Frederick II of Saxony prisoner."
+   },
+   {
+    "anio": 1572,
+    "texto": "Los dos hijos del duque reciben Coburgo, Eisenach y otras ciudades.",
+    "text": "The duke’s two sons receive Coburg, Eisenach and other towns."
+   },
+   {
+    "anio": 1590,
+    "texto": "Juan Ernesto deja a su hermano el gobierno durante cinco años.",
+    "text": "John Ernest leaves the government to his brother for five years."
+   },
+   {
+    "anio": 1596,
+    "texto": "Los hermanos dividen el ducado en dos, Coburgo y Eisenach.",
+    "text": "The brothers divide the duchy in two, Coburg and Eisenach."
+   }
+  ]
+ },
+ "Sajonia-Eisenach": {
+  "resumen": "Pequeño ducado del oeste de Turingia, en el centro de Alemania. Allí está el castillo de Wartburg, donde Lutero tradujo el Nuevo Testamento. Tuvo duque propio desde 1596, cuando dos hermanos se repartieron sus tierras. Se unió varias veces con Weimar, y de forma definitiva en 1741.",
+  "summary": "A small duchy in western Thuringia, in central Germany. The castle of Wartburg, where Luther translated the New Testament, is there. It had its own duke from 1596, when two brothers shared out their lands. It was joined with Weimar several times, and for good in 1741.",
+  "historia": {
+   "origen": "Eisenach creció debajo del castillo de Wartburg, en la entrada del bosque de Turingia. Perteneció a los príncipes de la casa de Wettin. Los hermanos Juan Casimiro y Juan Ernesto gobernaron juntos desde 1572 un ducado que incluía Coburgo y Eisenach. Lo dividieron en diciembre de 1596.",
+   "gobierno": "Juan Ernesto de Sajonia-Eisenach construyó un palacio en la ciudad. Heredó también Coburgo cuando murió su hermano, en 1633. La guerra de los Treinta Años arruinó el país. El duque murió en 1638 sin hijos, y sus parientes de Weimar y de Altenburgo se repartieron la herencia en 1640.",
+   "desenlace": "Alberto de Sajonia-Eisenach, de la rama de Weimar, recibió entonces el ducado. Murió en 1644 y tampoco dejó hijos. Sus hermanos Guillermo y Ernesto se dividieron las tierras. Eisenach volvió a tener duques propios hasta 1741. Se unió después para siempre a Weimar."
+  },
+  "history": {
+   "origen": "Eisenach grew below the castle of Wartburg, at the entrance to the Thuringian forest. It belonged to the princes of the house of Wettin. The brothers John Casimir and John Ernest ruled together from 1572 a duchy that included Coburg and Eisenach. They divided it in December 1596.",
+   "gobierno": "John Ernest of Saxe-Eisenach built a palace in the town. He also inherited Coburg when his brother died, in 1633. The Thirty Years’ War ruined the country. The duke died in 1638 without children, and his relatives of Weimar and Altenburg shared out the inheritance in 1640.",
+   "desenlace": "Albert of Saxe-Eisenach, of the Weimar branch, then received the duchy. He died in 1644 and left no children either. His brothers William and Ernest divided the lands. Eisenach had dukes of its own again until 1741. It was then joined to Weimar for good."
+  },
+  "evolucion": [
+   {
+    "anio": 1596,
+    "texto": "Dos hermanos dividen sus tierras, y Juan Ernesto recibe Eisenach.",
+    "text": "Two brothers divide their lands, and John Ernest receives Eisenach."
+   },
+   {
+    "anio": 1633,
+    "texto": "Juan Ernesto hereda también el ducado de Coburgo de su hermano.",
+    "text": "John Ernest also inherits the duchy of Coburg from his brother."
+   },
+   {
+    "anio": 1638,
+    "texto": "Muere Juan Ernesto sin hijos durante la guerra de los Treinta Años.",
+    "text": "John Ernest dies without children during the Thirty Years’ War."
+   },
+   {
+    "anio": 1640,
+    "texto": "Alberto de Sajonia-Eisenach recibe el ducado en un nuevo reparto.",
+    "text": "Albert of Saxe-Eisenach receives the duchy in a new division."
+   },
+   {
+    "anio": 1644,
+    "texto": "Muere Alberto, y sus hermanos Guillermo y Ernesto lo heredan.",
+    "text": "Albert dies, and his brothers William and Ernest inherit."
+   }
+  ]
+ },
+ "Principado de Brunswick": {
+  "conEnlace": [
+   "FED2HOH",
+   "ROD1HAB",
+   "RUDOLF1HAB",
+   "RODOLFO1",
+   "OTTO1BRUNLUN",
+   "OTTO1BL"
+  ],
+  "resumen": "Parte sur de las tierras de los güelfos, en el norte de Alemania. Nació cuando los hermanos Alberto y Juan se repartieron el ducado de Brunswick-Luneburgo. Alberto I de Brunswick gobernó desde la ciudad que da nombre al Estado. Sus hijos volvieron a dividirlo después de su muerte.",
+  "summary": "The southern part of the lands of the Welfs, in northern Germany. It was born when the brothers Albert and John shared out the duchy of Brunswick-Lüneburg. Albert I of Brunswick ruled from the city that gives the state its name. His sons divided it again after his death.",
+  "historia": {
+   "origen": "El emperador Federico II Hohenstaufen creó en 1235 el ducado de Brunswick-Luneburgo para Otón I, nieto de Enrique el León. Otón murió en 1252. Su hijo mayor, Alberto I de Brunswick, gobernó primero en nombre de todos sus hermanos. Juan, el segundo, pidió que se dividiera la herencia.",
+   "gobierno": "Los dos acordaron el reparto en 1267 y lo terminaron en 1269. Alberto recibió Brunswick y las tierras del sur, y Juan se quedó con Luneburgo. El duque luchó en muchas guerras, desde Dinamarca hasta Turingia. La ciudad de Brunswick se hizo rica con el comercio durante su gobierno.",
+   "desenlace": "Rodolfo I de Habsburgo confió a Alberto las tierras imperiales de la Baja Sajonia en 1277. El duque murió dos años después. Sus hijos dividieron el principado otra vez y formaron las ramas de Grubenhagen, Gotinga y Wolfenbüttel. La ciudad de Brunswick siguió siendo propiedad común de todos."
+  },
+  "history": {
+   "origen": "Emperor Frederick II Hohenstaufen created in 1235 the duchy of Brunswick-Lüneburg for Otto I, grandson of Henry the Lion. Otto died in 1252. His eldest son, Albert I of Brunswick, ruled first in the name of all his brothers. John, the second, asked for the inheritance to be divided.",
+   "gobierno": "The two agreed on the division in 1267 and completed it in 1269. Albert received Brunswick and the southern lands, and John kept Lüneburg. The duke fought in many wars, from Denmark to Thuringia. The city of Brunswick grew rich through trade during his rule.",
+   "desenlace": "Rudolf I of Habsburg entrusted Albert with the imperial lands of Lower Saxony in 1277. The duke died two years later. His sons divided the principality again and formed the branches of Grubenhagen, Göttingen and Wolfenbüttel. The city of Brunswick remained the common property of all."
+  },
+  "evolucion": [
+   {
+    "anio": 1235,
+    "texto": "El emperador crea el ducado de Brunswick-Luneburgo para Otón I.",
+    "text": "The emperor creates the duchy of Brunswick-Lüneburg for Otto I."
+   },
+   {
+    "anio": 1252,
+    "texto": "Muere Otón, y su hijo Alberto gobierna en nombre de sus hermanos.",
+    "text": "Otto dies, and his son Albert rules in the name of his brothers."
+   },
+   {
+    "anio": 1269,
+    "texto": "Alberto y Juan completan el reparto y separan Brunswick de Luneburgo.",
+    "text": "Albert and John complete the division and separate Brunswick from Lüneburg."
+   },
+   {
+    "anio": 1277,
+    "texto": "El rey Rodolfo I de Habsburgo confía a Alberto las tierras imperiales.",
+    "text": "King Rudolf I of Habsburg entrusts Albert with the imperial lands."
+   },
+   {
+    "anio": 1279,
+    "texto": "Muere Alberto I de Brunswick, y sus hijos se reparten el principado.",
+    "text": "Albert I of Brunswick dies, and his sons share out the principality."
+   }
+  ],
+  "sinEnlace": [
+   "León",
+   "Enrique el León"
+  ]
+ },
+ "Habsburgo": {
+  "conEnlace": [
+   "ROD1HAB",
+   "RUDOLF1HAB",
+   "RODOLFO1"
+  ],
+  "resumen": "Condado del norte de la actual Suiza, alrededor del castillo que dio nombre a la dinastía. Sus condes reunieron tierras en Argovia y en Alsacia. El conde Rodolfo fue elegido rey de Alemania en 1273 y conquistó Austria. La familia se marchó allí y perdió su castillo frente a los suizos en 1415.",
+  "summary": "A county in the north of present-day Switzerland, around the castle that gave its name to the dynasty. Its counts gathered lands in Aargau and Alsace. Count Rudolf was elected king of Germany in 1273 and conquered Austria. The family moved there and lost its castle to the Swiss in 1415.",
+  "historia": {
+   "origen": "La familia construyó el castillo de Habsburgo sobre una colina junto al río Aar en el siglo XI. Werner fue el primero que se llamó conde de Habsburgo. Sus descendientes gobernaron también tierras de Alsacia y protegieron varios monasterios. Estos cargos les daban dinero y poder.",
+   "gobierno": "Rodolfo II recibió del emperador la región de Argovia y otros derechos en los valles suizos. Murió en 1232. Sus hijos, Alberto IV de Habsburgo y Rodolfo III, dividieron la herencia. Alberto se quedó con la parte principal. Murió pocos años después, y su hijo Rodolfo heredó el condado.",
+   "desenlace": "El hijo de Alberto fue elegido rey con el nombre de Rodolfo I de Habsburgo. Venció al rey de Bohemia y dio Austria a sus hijos en 1282. La familia hizo de Viena el centro de su poder. Los suizos se rebelaron contra ella y ocuparon Argovia y el viejo castillo en 1415."
+  },
+  "history": {
+   "origen": "The family built the castle of Habsburg on a hill beside the river Aar in the 11th century. Werner was the first to be called count of Habsburg. His descendants also ruled lands in Alsace and protected several monasteries. These offices gave them money and power.",
+   "gobierno": "Rudolf II received from the emperor the region of Aargau and other rights in the Swiss valleys. He died in 1232. His sons, Albert IV of Habsburg and Rudolf III, divided the inheritance. Albert kept the main part. He died a few years later, and his son Rudolf inherited the county.",
+   "desenlace": "Albert’s son was elected king with the name of Rudolf I of Habsburg. He defeated the king of Bohemia and gave Austria to his sons in 1282. The family made Vienna the centre of its power. The Swiss rebelled against it and occupied Aargau and the old castle in 1415."
+  },
+  "evolucion": [
+   {
+    "anio": 1199,
+    "texto": "Muere el conde Alberto III el Rico, y su hijo Rodolfo II lo hereda.",
+    "text": "Count Albert III the Rich dies, and his son Rudolf II inherits."
+   },
+   {
+    "anio": 1232,
+    "texto": "Alberto IV de Habsburgo y su hermano dividen las tierras de su padre.",
+    "text": "Albert IV of Habsburg and his brother divide their father’s lands."
+   },
+   {
+    "anio": 1239,
+    "texto": "Muere Alberto durante una cruzada, y su hijo Rodolfo es el nuevo conde.",
+    "text": "Albert dies during a crusade, and his son Rudolf is the new count."
+   },
+   {
+    "anio": 1273,
+    "texto": "Los príncipes alemanes eligen rey a Rodolfo I de Habsburgo.",
+    "text": "The German princes elect Rudolf I of Habsburg king."
+   },
+   {
+    "anio": 1282,
+    "texto": "Rodolfo entrega Austria a sus hijos, y la familia se instala allí.",
+    "text": "Rudolf hands Austria to his sons, and the family settles there."
+   },
+   {
+    "anio": 1415,
+    "texto": "Los suizos conquistan Argovia y el castillo de Habsburgo.",
+    "text": "The Swiss conquer Aargau and the castle of Habsburg."
+   }
+  ],
+  "sinEnlace": [
+   "Viena",
+   "Vienna",
+   "Rodolfo III",
+   "Rudolf III",
+   "Rodolfo II",
+   "Rudolf II"
+  ]
+ },
+ "Obispado de Estrasburgo": {
+  "conEnlace": [
+   "LUIS14FRA",
+   "OTON2HRE",
+   "OTTO2HRE"
+  ],
+  "resumen": "Estado de los obispos de Estrasburgo, en Alsacia, a los dos lados del Rin. Los obispos gobernaron también la ciudad hasta que sus vecinos se rebelaron en 1262. Conservaron desde entonces solo las tierras de alrededor. Francia ocupó la región en el siglo XVII, y la Revolución acabó con su poder.",
+  "summary": "The state of the bishops of Strasbourg, in Alsace, on both sides of the Rhine. The bishops also ruled the city until its citizens rebelled in 1262. From then on they kept only the surrounding lands. France occupied the region in the 17th century, and the Revolution ended their power.",
+  "historia": {
+   "origen": "Estrasburgo fue una fortaleza romana y tuvo obispo desde muy pronto. La ciudad entró en el reino de Alemania en el siglo X. El emperador Otón II entregó su gobierno al obispo en 982. Los obispos eran desde entonces príncipes, con soldados, impuestos y tribunales propios.",
+   "gobierno": "Los vecinos se enriquecieron con el comercio y pidieron más libertad. Derrotaron al obispo en 1262, y la ciudad se gobernó sola. Federico de Blankenheim fue obispo desde 1375. Se alió con los nobles de la región para atacar Estrasburgo en 1392, pero fracasó. Cambió su puesto por el de Utrecht al año siguiente.",
+   "desenlace": "La ciudad se hizo luterana en el siglo XVI, y el obispo siguió siendo católico. Luis XIV de Francia ocupó Estrasburgo en 1681. Los obispos conservaron sus tierras como súbditos del rey. Las perdieron durante la Revolución francesa."
+  },
+  "history": {
+   "origen": "Strasbourg was a Roman fortress and had a bishop from very early on. The city entered the kingdom of Germany in the 10th century. Emperor Otto II handed its government to the bishop in 982. From then on the bishops were princes, with their own soldiers, taxes and courts.",
+   "gobierno": "The citizens grew rich through trade and asked for more freedom. They defeated the bishop in 1262, and the city governed itself. Frederick of Blankenheim was bishop from 1375. He allied with the nobles of the region to attack Strasbourg in 1392, but he failed. He exchanged his post for that of Utrecht the following year.",
+   "desenlace": "The city became Lutheran in the 16th century, and the bishop remained Catholic. Louis XIV of France occupied Strasbourg in 1681. The bishops kept their lands as subjects of the king. They lost them during the French Revolution."
+  },
+  "evolucion": [
+   {
+    "anio": 982,
+    "texto": "El emperador Otón II entrega al obispo el gobierno de la ciudad.",
+    "text": "Emperor Otto II hands the government of the city to the bishop."
+   },
+   {
+    "anio": 1262,
+    "texto": "Los vecinos vencen al obispo, y Estrasburgo se gobierna sola.",
+    "text": "The citizens defeat the bishop, and Strasbourg governs itself."
+   },
+   {
+    "anio": 1375,
+    "texto": "Federico de Blankenheim, muy joven todavía, es elegido obispo.",
+    "text": "Frederick of Blankenheim, still very young, is elected bishop."
+   },
+   {
+    "anio": 1392,
+    "texto": "El obispo y los nobles atacan la ciudad, pero no logran tomarla.",
+    "text": "The bishop and the nobles attack the city, but fail to take it."
+   },
+   {
+    "anio": 1393,
+    "texto": "Federico cambia Estrasburgo por el obispado de Utrecht, en el norte.",
+    "text": "Frederick exchanges Strasbourg for the bishopric of Utrecht."
+   },
+   {
+    "anio": 1681,
+    "texto": "Los soldados de Luis XIV ocupan la ciudad y la unen a Francia.",
+    "text": "The soldiers of Louis XIV occupy the city and join it to France."
+   }
+  ]
+ },
+ "Patriarcado de Aquileia": {
+  "resumen": "Estado de los patriarcas de Aquileya, en el noreste de Italia. Gobernaron Friul desde 1077 con ayuda de los emperadores alemanes. Tuvieron un parlamento donde se sentaban nobles, clérigos y vecinos de las ciudades. Venecia conquistó sus tierras en 1420, y el patriarca perdió su poder.",
+  "summary": "The state of the patriarchs of Aquileia, in north-eastern Italy. They ruled Friuli from 1077 with the help of the German emperors. They had a parliament in which nobles, clergy and townspeople sat. Venice conquered their lands in 1420, and the patriarch lost his power.",
+  "historia": {
+   "origen": "Aquileya fue una de las grandes ciudades del Imperio romano. Atila la destruyó en 452. Sus obispos conservaron el título de patriarcas. El patriarca Popón reconstruyó la catedral en el siglo XI. El emperador Enrique IV le entregó a uno de sus sucesores el gobierno de Friul en 1077.",
+   "gobierno": "Los patriarcas protegieron las ciudades de Cividale y Udine. Lucharon contra los condes de Gorizia y los duques de Austria. Bertrando de Saint-Geniès, un jurista francés, gobernó desde 1334. Se ocupó de la justicia y de la seguridad de los caminos. Varios nobles lo asesinaron en 1350.",
+   "desenlace": "Las guerras entre los nobles y las ciudades debilitaron el Estado. Venecia lo conquistó casi entero en 1420. El patriarca siguió siendo una gran autoridad religiosa, pero ya sin tierras importantes. Los Habsburgo ocuparon la propia Aquileya en 1509. El papa suprimió el patriarcado en 1751."
+  },
+  "history": {
+   "origen": "Aquileia was one of the great cities of the Roman Empire. Attila destroyed it in 452. Its bishops kept the title of patriarchs. Patriarch Poppo rebuilt the cathedral in the 11th century. Emperor Henry IV handed one of his successors the government of Friuli in 1077.",
+   "gobierno": "The patriarchs protected the towns of Cividale and Udine. They fought the counts of Gorizia and the dukes of Austria. Bertrand of Saint-Geniès, a French jurist, ruled from 1334. He saw to justice and the safety of the roads. Several nobles murdered him in 1350.",
+   "desenlace": "The wars between the nobles and the towns weakened the state. Venice conquered almost all of it in 1420. The patriarch remained a great religious authority, but now without important lands. The Habsburgs occupied Aquileia itself in 1509. The pope abolished the patriarchate in 1751."
+  },
+  "evolucion": [
+   {
+    "anio": 1077,
+    "texto": "El emperador entrega al patriarca el gobierno de la región de Friul.",
+    "text": "The emperor hands the patriarch the government of the region of Friuli."
+   },
+   {
+    "anio": 1334,
+    "texto": "El papa nombra patriarca a Bertrando de Saint-Geniès, un jurista.",
+    "text": "The pope appoints Bertrand of Saint-Geniès, a jurist, as patriarch."
+   },
+   {
+    "anio": 1348,
+    "texto": "Un gran terremoto daña la catedral de Aquileya y muchas ciudades.",
+    "text": "A great earthquake damages the cathedral of Aquileia and many towns."
+   },
+   {
+    "anio": 1350,
+    "texto": "Varios nobles rebeldes matan a Bertrando cuando volvía de Padua.",
+    "text": "Several rebel nobles kill Bertrand as he was returning from Padua."
+   },
+   {
+    "anio": 1420,
+    "texto": "Venecia conquista Friul y acaba con el Estado de los patriarcas.",
+    "text": "Venice conquers Friuli and ends the state of the patriarchs."
+   },
+   {
+    "anio": 1751,
+    "texto": "El papa suprime el patriarcado y crea dos arzobispados.",
+    "text": "The pope abolishes the patriarchate and creates two archbishoprics."
+   }
+  ],
+  "sinEnlace": [
+   "Enrique IV",
+   "Henry IV"
+  ]
+ },
+ "Estados del príncipe primado": {
+  "conEnlace": [
+   "NAPOLEON1"
+  ],
+  "resumen": "Conjunto de tierras que gobernó Carlos Teodoro de Dalberg entre 1803 y 1810. Dalberg era arzobispo y el único príncipe de la Iglesia alemana que conservó un Estado en tiempos de Napoleón. Tuvo Ratisbona, Aschaffenburg, Wetzlar y más tarde Fráncfort. Napoleón cambió después aquellas tierras por otras.",
+  "summary": "A group of lands ruled by Karl Theodor von Dalberg between 1803 and 1810. Dalberg was an archbishop and the only prince of the German Church who kept a state in the time of Napoleon. He had Regensburg, Aschaffenburg, Wetzlar and later Frankfurt. Napoleon then exchanged those lands for others.",
+  "historia": {
+   "origen": "Francia ocupó la orilla izquierda del Rin durante las guerras de la Revolución. Los príncipes alemanes que perdieron tierras pidieron otras a cambio. Se decidió en 1803 quitárselas a los obispos y a los monasterios. Solo el arzobispo de Maguncia conservó un Estado, aunque en otro lugar.",
+   "gobierno": "Carlos Teodoro de Dalberg era arzobispo desde 1802. Recibió Ratisbona, Aschaffenburg y Wetzlar. Era también canciller del Imperio. Se acercó cada vez más a Napoleón. Nombró sucesor suyo al cardenal Fesch, tío del emperador francés.",
+   "desenlace": "Napoleón creó la Confederación del Rin en 1806 y dio a Dalberg el título de príncipe primado. Le dio además la ciudad de Fráncfort. Dalberg tuvo que entregar Ratisbona a Baviera en 1810. Recibió Fulda y Hanau a cambio y se convirtió en gran duque de Fráncfort."
+  },
+  "history": {
+   "origen": "France occupied the left bank of the Rhine during the wars of the Revolution. The German princes who lost lands asked for others in exchange. In 1803 it was decided to take them from the bishops and the monasteries. Only the archbishop of Mainz kept a state, although in another place.",
+   "gobierno": "Karl Theodor von Dalberg had been archbishop since 1802. He received Regensburg, Aschaffenburg and Wetzlar. He was also chancellor of the Empire. He drew closer and closer to Napoleon. He appointed as his successor Cardinal Fesch, uncle of the French emperor.",
+   "desenlace": "Napoleon created the Confederation of the Rhine in 1806 and made Dalberg its prince primate. He also gave him the city of Frankfurt. Dalberg had to hand Regensburg to Bavaria in 1810. He received Fulda and Hanau in exchange and became grand duke of Frankfurt."
+  },
+  "evolucion": [
+   {
+    "anio": 1802,
+    "texto": "Carlos Teodoro de Dalberg hereda el arzobispado de Maguncia.",
+    "text": "Karl Theodor von Dalberg inherits the archbishopric of Mainz."
+   },
+   {
+    "anio": 1803,
+    "texto": "Los príncipes alemanes se reparten las tierras de los demás obispos.",
+    "text": "The German princes share out the lands of the other bishops."
+   },
+   {
+    "anio": 1806,
+    "texto": "Napoleón nombra a Dalberg príncipe primado y le da Fráncfort.",
+    "text": "Napoleon appoints Dalberg prince primate and gives him Frankfurt."
+   },
+   {
+    "anio": 1810,
+    "texto": "Dalberg entrega Ratisbona a Baviera y recibe otras tierras.",
+    "text": "Dalberg hands Regensburg to Bavaria and receives other lands."
+   }
+  ]
+ },
+ "Gran Ducado de Fráncfort": {
+  "conEnlace": [
+   "NAPOLEON1",
+   "EUGBEAUHARNAIS",
+   "EUGENEBEAUHARNAIS"
+  ],
+  "resumen": "Estado que Napoleón creó en 1810 en el centro de Alemania para el arzobispo Carlos Teodoro de Dalberg. Reunía Fráncfort, Aschaffenburg, Fulda, Hanau y Wetzlar. El príncipe Eugenio, hijastro de Napoleón, debía heredarlo. Los aliados lo suprimieron tres años después, y Fráncfort volvió a ser libre.",
+  "summary": "A state that Napoleon created in 1810 in central Germany for Archbishop Karl Theodor von Dalberg. It brought together Frankfurt, Aschaffenburg, Fulda, Hanau and Wetzlar. Prince Eugène, Napoleon’s stepson, was to inherit it. The Allies abolished it three years later, and Frankfurt was free again.",
+  "historia": {
+   "origen": "Fráncfort había sido durante siglos una ciudad libre, donde los príncipes elegían a los emperadores. Perdió su libertad en 1806, cuando desapareció el Sacro Imperio. Napoleón se la entregó a Carlos Teodoro de Dalberg, el último arzobispo elector de Maguncia. Dalberg gobernaba también otras tierras dispersas.",
+   "gobierno": "El emperador reorganizó aquel Estado en 1810. Dalberg entregó Ratisbona a los bávaros y recibió Fulda y Hanau. Tomó el título de gran duque de Fráncfort. Organizó el pequeño Estado a la manera francesa. Cuidó mucho las cuentas en unos años de guerra continua.",
+   "desenlace": "Eugenio de Beauharnais, hijo de la emperatriz Josefina, era el heredero oficial. Napoleón perdió la batalla de Leipzig en 1813. Dalberg renunció en favor de Eugenio, pero los aliados no lo aceptaron. Fráncfort recuperó su libertad en diciembre de aquel año. Los aliados administraron el resto."
+  },
+  "history": {
+   "origen": "Frankfurt had been for centuries a free city, where the princes elected the emperors. It lost its freedom in 1806, when the Holy Roman Empire disappeared. Napoleon handed it to Karl Theodor von Dalberg, the last archbishop-elector of Mainz. Dalberg also ruled other scattered lands.",
+   "gobierno": "The emperor reorganised that state in 1810. Dalberg handed Regensburg to the Bavarians and received Fulda and Hanau. He took the title of grand duke of Frankfurt. He organised the small state in the French manner. He took great care of its finances in years of constant war.",
+   "desenlace": "Eugène de Beauharnais, son of Empress Joséphine, was the official heir. Napoleon lost the Battle of Leipzig in 1813. Dalberg resigned in favour of Eugène, but the Allies did not accept it. Frankfurt recovered its freedom in December of that year. The Allies administered the rest."
+  },
+  "evolucion": [
+   {
+    "anio": 1806,
+    "texto": "Fráncfort deja de ser una ciudad libre y pasa a manos de Dalberg.",
+    "text": "Frankfurt ceases to be a free city and passes into Dalberg’s hands."
+   },
+   {
+    "anio": 1810,
+    "texto": "Napoleón crea el gran ducado y nombra heredero al príncipe Eugenio.",
+    "text": "Napoleon creates the grand duchy and names Prince Eugène as heir."
+   },
+   {
+    "anio": 1813,
+    "texto": "Los aliados vencen en Leipzig y devuelven la libertad a la ciudad.",
+    "text": "The Allies win at Leipzig and give the city back its freedom."
+   },
+   {
+    "anio": 1815,
+    "texto": "Fráncfort se convierte en la sede de la Confederación Germánica.",
+    "text": "Frankfurt becomes the seat of the German Confederation."
+   }
+  ]
+ },
+ "Electorado de Salzburgo": {
+  "conEnlace": [
+   "NAPOLEON1",
+   "FERN3TOSC"
+  ],
+  "resumen": "Estado que existió entre 1803 y 1805 en la actual Austria. Los arzobispos de Salzburgo perdieron entonces el gobierno que habían tenido durante siglos. Napoleón y el emperador dieron el país a Fernando III de Toscana, que se había quedado sin su ducado. Austria lo recibió poco después.",
+  "summary": "A state that existed between 1803 and 1805 in present-day Austria. The archbishops of Salzburg then lost the government they had held for centuries. Napoleon and the emperor gave the country to Ferdinand III of Tuscany, who had lost his duchy. Austria received it shortly afterwards.",
+  "historia": {
+   "origen": "Los arzobispos de Salzburgo eran príncipes del Imperio desde 1278. Sus minas de sal y de oro los hicieron muy ricos. Construyeron iglesias, palacios y una universidad. El arzobispo Leopoldo Antonio de Firmian expulsó a los protestantes en 1731. Mozart nació en la ciudad y sirvió al último arzobispo que gobernó.",
+   "gobierno": "Los franceses echaron de Florencia a Fernando III de Toscana en 1799. La paz de Lunéville le quitó el ducado en 1801. Recibió Salzburgo a cambio, con otras tierras de la Iglesia. Obtuvo también el título de elector, aunque ya no llegó a votar a ningún emperador.",
+   "desenlace": "Austria perdió otra guerra contra Napoleón en 1805. La paz de Presburgo dio Salzburgo a los austriacos y Wurzburgo a Fernando. Baviera ocupó el país en 1809 y lo devolvió en 1816. Fernando regresó a Florencia en 1814 y gobernó Toscana hasta su muerte."
+  },
+  "history": {
+   "origen": "The archbishops of Salzburg had been princes of the Empire since 1278. Their salt and gold mines made them very rich. They built churches, palaces and a university. Archbishop Leopold Anton von Firmian expelled the Protestants in 1731. Mozart was born in the city and served the last archbishop who ruled.",
+   "gobierno": "The French drove Ferdinand III of Tuscany out of Florence in 1799. The Peace of Lunéville took his duchy from him in 1801. He received Salzburg in exchange, with other lands of the Church. He also obtained the title of elector, although he never got to vote for any emperor.",
+   "desenlace": "Austria lost another war against Napoleon in 1805. The Peace of Pressburg gave Salzburg to the Austrians and Würzburg to Ferdinand. Bavaria occupied the country in 1809 and returned it in 1816. Ferdinand went back to Florence in 1814 and ruled Tuscany until his death."
+  },
+  "evolucion": [
+   {
+    "anio": 1278,
+    "texto": "El rey reconoce a los arzobispos como príncipes del Sacro Imperio.",
+    "text": "The king recognises the archbishops as princes of the Holy Roman Empire."
+   },
+   {
+    "anio": 1803,
+    "texto": "Fernando III de Toscana recibe Salzburgo y el título de elector.",
+    "text": "Ferdinand III of Tuscany receives Salzburg and the title of elector."
+   },
+   {
+    "anio": 1805,
+    "texto": "La paz de Presburgo entrega el país a Austria y termina el electorado.",
+    "text": "The Peace of Pressburg hands the country to Austria and ends the electorate."
+   },
+   {
+    "anio": 1809,
+    "texto": "Baviera, aliada de Napoleón, ocupa Salzburgo durante siete años.",
+    "text": "Bavaria, an ally of Napoleon, holds Salzburg for seven years."
+   },
+   {
+    "anio": 1816,
+    "texto": "Baviera devuelve la región, que pertenece desde entonces a Austria.",
+    "text": "Bavaria returns the region, which has belonged to Austria ever since."
+   }
+  ]
+ },
+ "Reino de Holanda": {
+  "conEnlace": [
+   "NAPOLEON1",
+   "LUISBONAPARTE",
+   "HORTENSEBEAUHARNAIS"
+  ],
+  "resumen": "Reino que Napoleón creó en 1806 en los Países Bajos para su hermano Luis Bonaparte. Sustituyó a la antigua república de las provincias unidas. Luis quiso defender a sus nuevos súbditos y discutió con el emperador por el comercio con los británicos. Napoleón lo obligó a renunciar en 1810.",
+  "summary": "A kingdom that Napoleon created in 1806 in the Netherlands for his brother Louis Bonaparte. It replaced the old republic of the united provinces. Louis wanted to defend his new subjects and quarrelled with the emperor over trade with the British. Napoleon forced him to give up the throne in 1810.",
+  "historia": {
+   "origen": "Los franceses ocuparon las provincias unidas en 1795 y crearon una república aliada. Los príncipes de Orange huyeron a Inglaterra. El país tuvo varias constituciones en pocos años. Napoleón, emperador desde 1804, no confiaba en aquella república. Decidió convertirla en un reino para su familia.",
+   "gobierno": "Luis Bonaparte llegó en 1806 con su esposa, Hortensia de Beauharnais, hija de la emperatriz Josefina. Se tomó en serio su trabajo y quiso ser un verdadero rey de los holandeses. Su hermano le pedía soldados y le prohibía comerciar con los británicos. Los puertos se arruinaban con aquella prohibición.",
+   "desenlace": "Luis defendió el comercio holandés y chocó con su hermano. El rey abdicó en 1810, y Francia se quedó con todo el país. Los holandeses se rebelaron tres años después y llamaron al príncipe de Orange. El hijo de Luis fue más tarde Napoleón III."
+  },
+  "history": {
+   "origen": "The French occupied the united provinces in 1795 and created an allied republic. The princes of Orange fled to England. The country had several constitutions in a few years. Napoleon, emperor from 1804, did not trust that republic. He decided to turn it into a kingdom for his family.",
+   "gobierno": "Louis Bonaparte arrived in 1806 with his wife, Hortense de Beauharnais, daughter of Empress Joséphine. He took his work seriously and wanted to be a true king of the Dutch. His brother asked him for soldiers and forbade him to trade with the British. The ports were being ruined by that ban.",
+   "desenlace": "Louis defended Dutch trade and clashed with his brother. The king abdicated in 1810, and France kept the whole country. The Dutch rebelled three years later and called on the prince of Orange. Louis’s son was later Napoleon III."
+  },
+  "evolucion": [
+   {
+    "anio": 1795,
+    "texto": "El ejército francés ocupa el país y ayuda a crear una nueva república.",
+    "text": "The French army occupies the country and helps create a new republic."
+   },
+   {
+    "anio": 1806,
+    "texto": "Napoleón convierte la república en un reino para su hermano Luis.",
+    "text": "Napoleon turns the republic into a kingdom for his brother Louis."
+   },
+   {
+    "anio": 1810,
+    "texto": "Luis Bonaparte abdica, y Napoleón une Holanda al Imperio francés.",
+    "text": "Louis Bonaparte abdicates, and Napoleon joins Holland to the French Empire."
+   },
+   {
+    "anio": 1813,
+    "texto": "Los holandeses se rebelan contra los franceses y llaman a los Orange.",
+    "text": "The Dutch rebel against the French and call on the Oranges."
+   }
+  ]
+ }
+}

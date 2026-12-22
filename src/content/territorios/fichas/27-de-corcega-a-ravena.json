@@ -1,0 +1,1129 @@
+{
+ "Córcega": {
+  "conEnlace": [
+   "ALF5ARAG",
+   "PASQUALEPAOLI"
+  ],
+  "resumen": "Isla montañosa del Mediterráneo, al norte de Cerdeña. Los obispos de Pisa la gobernaron en nombre del papa. Génova la dominó desde finales del siglo XIII, aunque los nobles corsos se rebelaron muchas veces. Los genoveses la entregaron a Francia en 1768, un año antes de que naciera Napoleón.",
+  "summary": "A mountainous Mediterranean island, north of Sardinia. The bishops of Pisa governed it in the name of the pope. Genoa dominated it from the end of the 13th century, although the Corsican nobles often rebelled. The Genoese handed it to France in 1768, a year before Napoleon was born.",
+  "historia": {
+   "origen": "Etruscos, griegos, cartagineses y romanos lucharon por la isla en la Antigüedad. Los lombardos la ocuparon en el siglo VIII, y los musulmanes la saquearon en el siguiente. El papa reclamó Córcega en 1077 y encargó su gobierno al obispo de Pisa. Los artistas de Toscana construyeron allí muchas iglesias.",
+   "gobierno": "Génova tomó el puerto de Bonifacio en 1195 y venció a Pisa en 1284. Quedó entonces como dueña de la isla. Alfonso V de Aragón intentó conquistarla con ayuda del noble corso Vincentello d’Istria, pero no lo consiguió. Los genoveses dejaron el gobierno en manos de su gran banco, el de San Jorge, en 1453.",
+   "desenlace": "Los corsos se levantaron contra los impuestos en 1729. La rebelión duró cuarenta años. Pasquale Paoli creó en 1755 un gobierno independiente en el interior. Génova, sin dinero para seguir la guerra, cedió sus derechos a Francia en 1768. Los franceses vencieron a Paoli al año siguiente."
+  },
+  "history": {
+   "origen": "Etruscans, Greeks, Carthaginians and Romans fought over the island in antiquity. The Lombards occupied it in the 8th century, and the Muslims sacked it in the following one. The pope claimed Corsica in 1077 and entrusted its government to the bishop of Pisa. The artists of Tuscany built many churches there.",
+   "gobierno": "Genoa took the port of Bonifacio in 1195 and defeated Pisa in 1284. It then remained the owner of the island. Alfonso V of Aragon tried to conquer it with the help of the Corsican nobleman Vincentello d’Istria, but he did not succeed. The Genoese left the government in the hands of their great bank, that of Saint George, in 1453.",
+   "desenlace": "The Corsicans rose against taxes in 1729. The rebellion lasted forty years. Pasquale Paoli created an independent government in the interior in 1755. Genoa, without money to continue the war, ceded its rights to France in 1768. The French defeated Paoli the following year."
+  },
+  "evolucion": [
+   {
+    "anio": 1195,
+    "texto": "Los genoveses ocupan Bonifacio, un puerto del extremo sur de la isla.",
+    "text": "The Genoese occupy Bonifacio, a port at the southern tip of the island."
+   },
+   {
+    "anio": 1284,
+    "texto": "Génova derrota a la flota de Pisa y se queda con toda la isla.",
+    "text": "Genoa defeats the fleet of Pisa and keeps the whole island."
+   },
+   {
+    "anio": 1434,
+    "texto": "Los genoveses capturan y matan a Vincentello d’Istria, aliado de Aragón.",
+    "text": "The Genoese capture and kill Vincentello d’Istria, an ally of Aragon."
+   },
+   {
+    "anio": 1453,
+    "texto": "Génova entrega el gobierno de Córcega a su banco de San Jorge.",
+    "text": "Genoa hands the government of Corsica to its Bank of Saint George."
+   },
+   {
+    "anio": 1729,
+    "texto": "Los corsos se rebelan contra los impuestos de los genoveses.",
+    "text": "The Corsicans rebel against the taxes of the Genoese."
+   },
+   {
+    "anio": 1768,
+    "texto": "Génova cede a Francia sus derechos sobre la isla a cambio de dinero.",
+    "text": "Genoa cedes its rights over the island to France in exchange for money."
+   }
+  ]
+ },
+ "República Corsa": {
+  "conEnlace": [
+   "PASQUALEPAOLI",
+   "LUIS15FRA"
+  ],
+  "resumen": "Estado independiente que Pasquale Paoli creó en el interior de Córcega en 1755. Los genoveses conservaron solo los puertos. Paoli gobernó con el título de general y fundó una universidad en la ciudad de Corte. Los franceses derrotaron a su ejército en 1769 y ocuparon toda la isla.",
+  "summary": "An independent state that Pasquale Paoli created in the interior of Corsica in 1755. The Genoese kept only the ports. Paoli ruled with the title of general and founded a university in the town of Corte. The French defeated his army in 1769 and occupied the whole island.",
+  "historia": {
+   "origen": "Los corsos llevaban en guerra contra Génova desde 1729. Los soldados del emperador y los del rey de Francia ayudaron por turnos a los genoveses. Las tropas francesas se marcharon en 1753, y la rebelión empezó de nuevo. Los jefes corsos llamaron a Pasquale Paoli, que vivía en Nápoles con su padre.",
+   "gobierno": "Paoli tomó el mando en 1755. Gobernó desde Corte, en las montañas, con el título de general. Abrió allí una universidad en 1765. Génova pidió otra vez ayuda a Francia en 1764. Los soldados franceses ocuparon las plazas de la costa, pero Paoli no quiso entregar las armas.",
+   "desenlace": "Génova cedió Córcega a Francia en 1768. El rey Luis XV envió un ejército mucho mayor que el de Paoli. Los corsos perdieron la batalla de Ponte Nuovo en mayo de 1769. Paoli se marchó a Inglaterra. Volvió a la isla durante la Revolución y se enfrentó otra vez a los franceses."
+  },
+  "history": {
+   "origen": "The Corsicans had been at war with Genoa since 1729. The soldiers of the emperor and those of the king of France took turns helping the Genoese. The French troops left in 1753, and the rebellion began again. The Corsican leaders called on Pasquale Paoli, who lived in Naples with his father.",
+   "gobierno": "Paoli took command in 1755. He ruled from Corte, in the mountains, with the title of general. He opened a university there in 1765. Genoa asked France for help again in 1764. French soldiers occupied the strongholds on the coast, but Paoli refused to hand over his weapons.",
+   "desenlace": "Genoa ceded Corsica to France in 1768. King Louis XV sent an army much larger than Paoli’s. The Corsicans lost the Battle of Ponte Nuovo in May 1769. Paoli left for England. He returned to the island during the Revolution and confronted the French again."
+  },
+  "evolucion": [
+   {
+    "anio": 1755,
+    "texto": "Pasquale Paoli toma el mando de los corsos con el título de general.",
+    "text": "Pasquale Paoli takes command of the Corsicans with the title of general."
+   },
+   {
+    "anio": 1764,
+    "texto": "Francia envía soldados a los puertos de la isla para ayudar a Génova.",
+    "text": "France sends soldiers to the island’s ports to help Genoa."
+   },
+   {
+    "anio": 1765,
+    "texto": "Paoli abre una universidad en Corte, la capital de su gobierno.",
+    "text": "Paoli opens a university in Corte, the capital of his government."
+   },
+   {
+    "anio": 1768,
+    "texto": "Génova entrega Córcega a Francia, y empieza una nueva guerra.",
+    "text": "Genoa hands Corsica to France, and a new war begins."
+   },
+   {
+    "anio": 1769,
+    "texto": "Los franceses vencen en Ponte Nuovo, y Paoli abandona la isla.",
+    "text": "The French win at Ponte Nuovo, and Paoli leaves the island."
+   }
+  ]
+ },
+ "Reino de Córcega": {
+  "conEnlace": [
+   "PASQUALEPAOLI",
+   "NAPOLEON1",
+   "GEORGE3GB"
+  ],
+  "resumen": "Nombre que usaron dos Estados muy breves de la isla de Córcega en el siglo XVIII. El aventurero alemán Teodoro de Neuhoff fue proclamado rey en 1736, durante la guerra contra Génova. Los británicos dominaron la isla unos años después de la Revolución francesa. Francia la recuperó en 1796.",
+  "summary": "A name used by two very brief states on the island of Corsica in the 18th century. The German adventurer Theodore of Neuhoff was proclaimed king in 1736, during the war against Genoa. The British dominated the island for a few years after the French Revolution. France recovered it in 1796.",
+  "historia": {
+   "origen": "Los corsos se rebelaron contra Génova en 1729. El emperador envió soldados para ayudar a los genoveses, y las dos partes firmaron la paz en 1732. La guerra empezó de nuevo tres años después. Los jefes rebeldes buscaban un aliado extranjero que les diera armas y dinero.",
+   "gobierno": "Teodoro de Neuhoff, un noble de Westfalia, desembarcó en la isla y prometió ayuda. Los corsos lo proclamaron rey en 1736. Se marchó pocos meses después sin haber vencido a Génova. Las tropas francesas ocuparon entonces Córcega y se la devolvieron a los genoveses.",
+   "desenlace": "Pasquale Paoli gobernó más tarde la isla y perdió la guerra contra Francia en 1769. Regresó durante la Revolución, se enfrentó a los jacobinos y pidió ayuda a los británicos en 1793. Una asamblea de corsos reconoció como soberano al rey Jorge III de Gran Bretaña en 1794. Las victorias de Napoleón en Italia obligaron a los británicos a marcharse en 1796."
+  },
+  "history": {
+   "origen": "The Corsicans rebelled against Genoa in 1729. The emperor sent soldiers to help the Genoese, and the two sides signed peace in 1732. The war began again three years later. The rebel leaders were looking for a foreign ally who would give them weapons and money.",
+   "gobierno": "Theodore of Neuhoff, a nobleman from Westphalia, landed on the island and promised help. The Corsicans proclaimed him king in 1736. He left a few months later without having defeated Genoa. French troops then occupied Corsica and returned it to the Genoese.",
+   "desenlace": "Pasquale Paoli later governed the island and lost the war against France in 1769. He returned during the Revolution, confronted the Jacobins and asked the British for help in 1793. An assembly of Corsicans recognised King George III of Great Britain as sovereign in 1794. Napoleon’s victories in Italy forced the British to leave in 1796."
+  },
+  "evolucion": [
+   {
+    "anio": 1732,
+    "texto": "Los corsos y los genoveses firman la paz con la ayuda del emperador.",
+    "text": "The Corsicans and the Genoese sign peace with the emperor’s help."
+   },
+   {
+    "anio": 1736,
+    "texto": "Los rebeldes proclaman rey de Córcega a Teodoro de Neuhoff.",
+    "text": "The rebels proclaim Theodore of Neuhoff king of Corsica."
+   },
+   {
+    "anio": 1752,
+    "texto": "Francia devuelve la isla a Génova después de varias campañas.",
+    "text": "France returns the island to Genoa after several campaigns."
+   },
+   {
+    "anio": 1793,
+    "texto": "Pasquale Paoli pide a los británicos que lo ayuden contra Francia.",
+    "text": "Pasquale Paoli asks the British to help him against France."
+   },
+   {
+    "anio": 1794,
+    "texto": "Una asamblea de corsos reconoce como soberano al rey Jorge III.",
+    "text": "An assembly of Corsicans recognises King George III as sovereign."
+   },
+   {
+    "anio": 1796,
+    "texto": "Los británicos abandonan la isla, y los franceses vuelven a ocuparla.",
+    "text": "The British leave the island, and the French occupy it again."
+   }
+  ]
+ },
+ "Fano": {
+  "conEnlace": [
+   "SIGISMALAT",
+   "FEDEMONTEFELTRO"
+  ],
+  "resumen": "Ciudad de la costa del Adriático, en el centro de Italia, entre Pesaro y Ancona. Fue una ciudad libre hasta que los Malatesta tomaron el poder. Pandolfo III Malatesta tuvo allí su corte. El papa Pío II la recuperó en 1463 con un ejército que dirigía Federico de Montefeltro.",
+  "summary": "A city on the Adriatic coast, in central Italy, between Pesaro and Ancona. It was a free city until the Malatesta took power. Pandolfo III Malatesta had his court there. Pope Pius II recovered it in 1463 with an army led by Federico da Montefeltro.",
+  "historia": {
+   "origen": "Los romanos levantaron allí un templo dedicado a la diosa Fortuna. El emperador Augusto rodeó la ciudad de murallas y construyó un arco que todavía existe. Los godos la destruyeron en 538. El rey de los francos se la dio más tarde al papa, pero los vecinos se gobernaron solos desde el siglo XII.",
+   "gobierno": "Las familias nobles lucharon entre sí por el poder. Los Malatesta, señores de Rímini, aprovecharon aquella guerra para quedarse con Fano. El papa los reconoció como sus representantes en 1355. Pandolfo III Malatesta la heredó en 1385. Fue un gran capitán y dominó también Brescia y Bérgamo.",
+   "desenlace": "El papa Pío II declaró la guerra a Sigismondo Pandolfo Malatesta, hijo de Pandolfo. Fano resistió cuatro meses y se rindió en 1463. Los vecinos consiguieron que el papa prometiera no darla nunca a otro señor. La ciudad perteneció a los Estados Pontificios casi sin interrupción hasta 1860."
+  },
+  "history": {
+   "origen": "The Romans raised a temple there dedicated to the goddess Fortune. Emperor Augustus surrounded the city with walls and built an arch that still exists. The Goths destroyed it in 538. The king of the Franks later gave it to the pope, but the citizens governed themselves from the 12th century.",
+   "gobierno": "The noble families fought each other for power. The Malatesta, lords of Rimini, took advantage of that war to keep Fano. The pope recognised them as his representatives in 1355. Pandolfo III Malatesta inherited it in 1385. He was a great captain and also dominated Brescia and Bergamo.",
+   "desenlace": "Pope Pius II declared war on Sigismondo Pandolfo Malatesta, son of Pandolfo. Fano resisted for four months and surrendered in 1463. The citizens got the pope to promise never to give it to another lord. The city belonged to the Papal States almost without interruption until 1860."
+  },
+  "evolucion": [
+   {
+    "anio": 1141,
+    "texto": "Fano firma un pacto con Venecia, que le promete protección en el mar.",
+    "text": "Fano signs a pact with Venice, which promises it protection at sea."
+   },
+   {
+    "anio": 1355,
+    "texto": "El papa reconoce a los Malatesta como señores de la ciudad.",
+    "text": "The pope recognises the Malatesta as lords of the city."
+   },
+   {
+    "anio": 1357,
+    "texto": "El cardenal Albornoz reúne en Fano a los representantes de la región.",
+    "text": "Cardinal Albornoz gathers the representatives of the region in Fano."
+   },
+   {
+    "anio": 1385,
+    "texto": "Pandolfo III Malatesta hereda la ciudad y establece en ella su corte.",
+    "text": "Pandolfo III Malatesta inherits the city and establishes his court in it."
+   },
+   {
+    "anio": 1463,
+    "texto": "Federico de Montefeltro conquista Fano para el papa tras cuatro meses.",
+    "text": "Federico da Montefeltro conquers Fano for the pope after four months."
+   }
+  ]
+ },
+ "Cesena": {
+  "conEnlace": [
+   "CESARBORJA",
+   "GALEOTTOROBMAL"
+  ],
+  "resumen": "Ciudad de la Romaña, en el norte de Italia, junto a la antigua vía Emilia. Los soldados del papa mataron a miles de sus vecinos en 1377. Los Malatesta la gobernaron después y la reconstruyeron. Domenico Malatesta fundó allí una biblioteca que aún conserva sus libros en su lugar.",
+  "summary": "A city in Romagna, in northern Italy, beside the ancient Via Aemilia. The pope’s soldiers killed thousands of its citizens in 1377. The Malatesta ruled it afterwards and rebuilt it. Domenico Malatesta founded a library there that still keeps its books in their place.",
+  "historia": {
+   "origen": "Cesena fue una ciudad romana y perteneció después al arzobispo de Rávena. Los vecinos formaron su propio gobierno en el siglo XI. Lucharon durante años contra Forlì, Cervia y Rímini. Dante escribió hacia 1300 que la ciudad vivía entre la tiranía y la libertad.",
+   "gobierno": "Francesco Ordelaffi, señor de Forlì, ocupó Cesena en 1333. Su esposa, Cia degli Ubaldini, la defendió con las armas en 1357 contra el cardenal Albornoz. La ciudad volvió al papa. El cardenal Roberto de Ginebra envió en 1377 a sus soldados bretones, que mataron a unas cinco mil personas.",
+   "desenlace": "El papa entregó la ciudad vacía a Galeotto Malatesta en 1379, y sus descendientes la levantaron de nuevo. Domenico Malatesta, el último de ellos, gobernó desde 1429. Construyó iglesias y la biblioteca. Cesena volvió a la Iglesia cuando murió, en 1465. César Borja la hizo capital de su ducado."
+  },
+  "history": {
+   "origen": "Cesena was a Roman town and later belonged to the archbishop of Ravenna. The citizens formed their own government in the 11th century. They fought for years against Forlì, Cervia and Rimini. Dante wrote around 1300 that the city lived between tyranny and freedom.",
+   "gobierno": "Francesco Ordelaffi, lord of Forlì, occupied Cesena in 1333. His wife, Cia degli Ubaldini, defended it by arms in 1357 against Cardinal Albornoz. The city returned to the pope. In 1377 Cardinal Robert of Geneva sent his Breton soldiers, who killed about five thousand people.",
+   "desenlace": "The pope handed the empty city to Galeotto Malatesta in 1379, and his descendants raised it again. Domenico Malatesta, the last of them, ruled from 1429. He built churches and the library. Cesena returned to the Church when he died, in 1465. Cesare Borgia made it the capital of his duchy."
+  },
+  "evolucion": [
+   {
+    "anio": 1333,
+    "texto": "Francesco Ordelaffi, señor de Forlì, se apodera de la ciudad.",
+    "text": "Francesco Ordelaffi, lord of Forlì, seizes the city."
+   },
+   {
+    "anio": 1357,
+    "texto": "Cia degli Ubaldini defiende Cesena, pero el cardenal Albornoz la toma.",
+    "text": "Cia degli Ubaldini defends Cesena, but Cardinal Albornoz takes it."
+   },
+   {
+    "anio": 1377,
+    "texto": "Los soldados bretones del papa matan a unas cinco mil personas.",
+    "text": "The pope’s Breton soldiers kill about five thousand people."
+   },
+   {
+    "anio": 1379,
+    "texto": "El papa Urbano VI entrega la ciudad a la familia Malatesta.",
+    "text": "Pope Urban VI hands the city to the Malatesta family."
+   },
+   {
+    "anio": 1429,
+    "texto": "Domenico Malatesta empieza a gobernar y embellece la ciudad.",
+    "text": "Domenico Malatesta begins to rule and beautifies the city."
+   },
+   {
+    "anio": 1465,
+    "texto": "Muere Domenico Malatesta, y Cesena vuelve a los Estados Pontificios.",
+    "text": "Domenico Malatesta dies, and Cesena returns to the Papal States."
+   },
+   {
+    "anio": 1502,
+    "texto": "César Borja hace de Cesena la capital de su ducado de Romaña.",
+    "text": "Cesare Borgia makes Cesena the capital of his duchy of Romagna."
+   }
+  ]
+ },
+ "Gorizia": {
+  "conEnlace": [
+   "MAXIM1"
+  ],
+  "resumen": "Condado situado entre Italia, Austria y Eslovenia, junto al río Isonzo. Lo gobernó una familia de condes alemanes que protegía al patriarca de Aquileya. El último de ellos, Leonardo de Gorizia, murió sin hijos en 1500. Los Habsburgo heredaron sus tierras y las conservaron hasta 1918.",
+  "summary": "A county located between Italy, Austria and Slovenia, beside the river Isonzo. It was ruled by a family of German counts who protected the patriarch of Aquileia. The last of them, Leonhard of Gorizia, died without children in 1500. The Habsburgs inherited his lands and kept them until 1918.",
+  "historia": {
+   "origen": "El emperador Otón III mencionó Gorizia por primera vez en un documento de 1001. Una familia de condes procedente de los Alpes se instaló en el castillo. Sus miembros fueron desde el siglo XII los protectores del patriarca de Aquileya. Aquel cargo les dio tierras, rentas y soldados.",
+   "gobierno": "Los condes hablaban alemán, pero la mayoría de los vecinos eran italianos. El conde Enrique dio en 1307 los derechos de ciudad al barrio del castillo. Una rama de la familia gobernó también el Tirol. Leonardo de Gorizia recibió el condado en 1454 y luchó contra venecianos y otomanos.",
+   "desenlace": "Leonardo murió en 1500, y Maximiliano I de Habsburgo heredó el condado. Venecia lo reclamó y ocupó la ciudad en 1508, pero la perdió enseguida. Gorizia vivió después varios siglos tranquilos dentro de los dominios austriacos. Italia la recibió al terminar la Primera Guerra Mundial."
+  },
+  "history": {
+   "origen": "Emperor Otto III mentioned Gorizia for the first time in a document of 1001. A family of counts from the Alps settled in the castle. Its members were from the 12th century the protectors of the patriarch of Aquileia. That office gave them lands, revenues and soldiers.",
+   "gobierno": "The counts spoke German, but most of the townspeople were Italian. In 1307 Count Henry gave town rights to the castle district. A branch of the family also ruled Tyrol. Leonhard of Gorizia received the county in 1454 and fought Venetians and Ottomans.",
+   "desenlace": "Leonhard died in 1500, and Maximilian I of Habsburg inherited the county. Venice claimed it and occupied the town in 1508, but lost it at once. Gorizia then lived several quiet centuries within the Austrian domains. Italy received it at the end of the First World War."
+  },
+  "evolucion": [
+   {
+    "anio": 1307,
+    "texto": "El conde Enrique concede los derechos de ciudad a los vecinos de Gorizia.",
+    "text": "Count Henry grants town rights to the people of Gorizia."
+   },
+   {
+    "anio": 1454,
+    "texto": "Leonardo de Gorizia, el último conde de la familia, recibe el gobierno.",
+    "text": "Leonhard of Gorizia, the last count of the family, receives the government."
+   },
+   {
+    "anio": 1500,
+    "texto": "Muere Leonardo sin hijos, y los Habsburgo heredan el condado.",
+    "text": "Leonhard dies without children, and the Habsburgs inherit the county."
+   },
+   {
+    "anio": 1508,
+    "texto": "Los venecianos ocupan Gorizia, pero los Habsburgo la recuperan pronto.",
+    "text": "The Venetians occupy Gorizia, but the Habsburgs soon recover it."
+   },
+   {
+    "anio": 1751,
+    "texto": "El papa crea un arzobispado en Gorizia al suprimir el de Aquileya.",
+    "text": "The pope creates an archbishopric in Gorizia when that of Aquileia is abolished."
+   }
+  ]
+ },
+ "Rodez": {
+  "conEnlace": [
+   "ENRIQ4FRA"
+  ],
+  "resumen": "Condado del sur de Francia, en la región montañosa de Rouergue. La capital estaba partida en dos, una para el conde y otra para el obispo. La familia Armagnac lo heredó a comienzos del siglo XIV y ganó con él mucho poder. Enrique IV de Francia lo unió a la corona.",
+  "summary": "A county in southern France, in the mountainous region of Rouergue. The capital was split in two, one part for the count and one for the bishop. The Armagnac family inherited it at the beginning of the 14th century and gained much power with it. Henry IV of France joined it to the crown.",
+  "historia": {
+   "origen": "Rodez era una ciudad gala y romana construida sobre una colina. Tuvo obispo desde comienzos del siglo V. El obispo mandaba en el barrio de la catedral, y los condes en otro barrio, con sus propias murallas. Las dos partes lucharon muchas veces entre sí durante la Edad Media.",
+   "gobierno": "La familia Armagnac recibió el condado por un matrimonio. Juan I de Armagnac gobernó durante sesenta años y luchó junto a los reyes de Francia en la guerra de los Cien Años. Los ingleses ocuparon Rodez desde 1360 hasta 1368. Juan fue uno de los primeros que se rebelaron contra ellos.",
+   "desenlace": "Juan II de Armagnac heredó las tierras de su padre en 1373. Sus descendientes se enfrentaron a los reyes en el siglo XV y perdieron casi todo. El condado pasó más tarde a la familia real de Navarra. Enrique IV de Francia, que era también rey de Navarra, lo unió a la corona francesa."
+  },
+  "history": {
+   "origen": "Rodez was a Gallic and Roman town built on a hill. It had a bishop from the beginning of the 5th century. The bishop ruled the cathedral district, and the counts another district with its own walls. The two sides often fought each other during the Middle Ages.",
+   "gobierno": "The Armagnac family received the county through a marriage. John I of Armagnac ruled for sixty years and fought alongside the kings of France in the Hundred Years’ War. The English occupied Rodez from 1360 to 1368. John was one of the first to rebel against them.",
+   "desenlace": "John II of Armagnac inherited his father’s lands in 1373. His descendants confronted the kings in the 15th century and lost almost everything. The county later passed to the royal family of Navarre. Henry IV of France, who was also king of Navarre, joined it to the French crown."
+  },
+  "evolucion": [
+   {
+    "anio": 1277,
+    "texto": "Empiezan las obras de la gran catedral gótica de la ciudad.",
+    "text": "Work begins on the city’s great Gothic cathedral."
+   },
+   {
+    "anio": 1313,
+    "texto": "Juan I de Armagnac empieza a gobernar el condado de su madre.",
+    "text": "John I of Armagnac begins to rule his mother’s county."
+   },
+   {
+    "anio": 1360,
+    "texto": "Los ingleses ocupan Rodez después de vencer al rey de Francia.",
+    "text": "The English occupy Rodez after defeating the king of France."
+   },
+   {
+    "anio": 1368,
+    "texto": "Los vecinos y el conde se levantan contra los ingleses y los echan.",
+    "text": "The citizens and the count rise against the English and drive them out."
+   },
+   {
+    "anio": 1373,
+    "texto": "Muere Juan I de Armagnac, y su hijo Juan II de Armagnac lo hereda.",
+    "text": "John I of Armagnac dies, and his son John II of Armagnac inherits."
+   }
+  ]
+ },
+ "Berry": {
+  "conEnlace": [
+   "JUAN2FRA",
+   "JEAN2FRA",
+   "CARLOS7FRA",
+   "MARGARITAFRANCIASAB",
+   "ENRIQ2FRA"
+  ],
+  "resumen": "Región del centro de Francia, con capital en Bourges. Fue ducado desde 1360 para Juan I de Berry, hermano del rey y gran amante de los libros y del arte. Carlos VII de Francia se refugió allí cuando los ingleses ocuparon París. Varias princesas francesas recibieron después el ducado.",
+  "summary": "A region in central France, with its capital in Bourges. It was a duchy from 1360 for John of Berry, the king’s brother and a great lover of books and art. Charles VII of France took refuge there when the English occupied Paris. Several French princesses later received the duchy.",
+  "historia": {
+   "origen": "Los galos de Berry resistieron con fuerza a Julio César, que tomó y saqueó Bourges. Varios nobles se repartieron la región en la Edad Media. El vizconde de Bourges vendió sus derechos al rey de Francia en 1120. Los reyes de Inglaterra dominaron otras partes hasta 1200.",
+   "gobierno": "Juan II de Francia creó el ducado en 1360 para su tercer hijo, Juan I de Berry. El duque se instaló en Bourges y construyó palacios y capillas. Encargó libros con pinturas que se cuentan entre los más bellos de la Edad Media. Pagó aquellas obras con impuestos muy altos.",
+   "desenlace": "El futuro Carlos VII de Francia recibió Berry poco después de la muerte de Juan. Bourges fue su capital, y desde allí empezó la lucha para expulsar a los ingleses. Margarita de Francia, hermana de Enrique II de Francia, fue duquesa en el siglo XVI. El ducado volvió a la corona en 1601."
+  },
+  "history": {
+   "origen": "The Gauls of Berry strongly resisted Julius Caesar, who took and sacked Bourges. Several nobles divided the region among themselves in the Middle Ages. The viscount of Bourges sold his rights to the king of France in 1120. The kings of England dominated other parts until 1200.",
+   "gobierno": "John II of France created the duchy in 1360 for his third son, John of Berry. The duke settled in Bourges and built palaces and chapels. He commissioned books with paintings that are among the most beautiful of the Middle Ages. He paid for those works with very high taxes.",
+   "desenlace": "The future Charles VII of France received Berry shortly after John’s death. Bourges was his capital, and from there the struggle to expel the English began. Margaret of France, sister of Henry II of France, was duchess in the 16th century. The duchy returned to the crown in 1601."
+  },
+  "evolucion": [
+   {
+    "anio": 1120,
+    "texto": "El vizconde de Bourges vende sus tierras al rey de Francia.",
+    "text": "The viscount of Bourges sells his lands to the king of France."
+   },
+   {
+    "anio": 1200,
+    "texto": "El rey de Inglaterra entrega Berry a Francia como dote de una boda.",
+    "text": "The king of England hands Berry to France as the dowry of a wedding."
+   },
+   {
+    "anio": 1360,
+    "texto": "Juan II de Francia crea el ducado de Berry para su hijo Juan.",
+    "text": "John II of France creates the duchy of Berry for his son John."
+   },
+   {
+    "anio": 1416,
+    "texto": "Muere Juan I de Berry, y el futuro rey Carlos recibe pronto el ducado.",
+    "text": "John of Berry dies, and the future King Charles soon receives the duchy."
+   },
+   {
+    "anio": 1562,
+    "texto": "Los protestantes ocupan Bourges, y las tropas del rey la saquean.",
+    "text": "The Protestants occupy Bourges, and the king’s troops sack it."
+   },
+   {
+    "anio": 1601,
+    "texto": "Muere la reina Luisa de Lorena, y el ducado vuelve a la corona.",
+    "text": "Queen Louise of Lorraine dies, and the duchy returns to the crown."
+   }
+  ],
+  "sinEnlace": [
+   "París"
+  ]
+ },
+ "Auvernia": {
+  "conEnlace": [
+   "JUANAAUVERNIA",
+   "CATAMEDICI",
+   "MARGVALOIS",
+   "JUAN2FRA",
+   "FEL2FRA"
+  ],
+  "resumen": "Condado del centro de Francia, en una región de volcanes apagados. Sus condes perdieron muchas tierras a manos de los reyes. El condado, ya muy pequeño, pasó por matrimonio a varias familias. Catalina de Médici, reina de Francia, lo heredó de su madre en el siglo XVI.",
+  "summary": "A county in central France, in a region of extinct volcanoes. Its counts lost many lands to the kings. The county, by then very small, passed by marriage to several families. Catherine de’ Medici, queen of France, inherited it from her mother in the 16th century.",
+  "historia": {
+   "origen": "Los arvernos, un pueblo galo, vencieron allí a Julio César en Gergovia. Guillermo el Piadoso fue conde de Auvernia desde 886 y también duque de Aquitania. Fundó la famosa abadía de Cluny. Los condes fueron después vasallos de los duques de Aquitania y evitaron obedecer al rey de Francia.",
+   "gobierno": "El conde Guillermo el Joven perdió casi todo hacia 1169 frente a su propio tío, a quien ayudaba el rey. Solo conservó una parte, que se llamó el delfinado. Felipe II de Francia ocupó después otra buena parte del condado. Los obispos se quedaron con la ciudad de Clermont.",
+   "desenlace": "Juana I de Auvernia se casó en 1350 con Juan II de Francia. El condado no quedó unido a la corona, y la familia La Tour lo recibió en el siglo XV. Catalina de Médici lo heredó en 1524. Su hija Margarita de Valois fue la última en tenerlo, y desde 1615 perteneció a la corona."
+  },
+  "history": {
+   "origen": "The Arverni, a Gallic people, defeated Julius Caesar there at Gergovia. William the Pious was count of Auvergne from 886 and also duke of Aquitaine. He founded the famous abbey of Cluny. The counts were later vassals of the dukes of Aquitaine and avoided obeying the king of France.",
+   "gobierno": "Count William the Young lost almost everything around 1169 to his own uncle, who was helped by the king. He kept only one part, which was called the dauphinate. Philip II of France later occupied another large part of the county. The bishops kept the city of Clermont.",
+   "desenlace": "Joan I of Auvergne married John II of France in 1350. The county was not joined to the crown, and the La Tour family received it in the 15th century. Catherine de’ Medici inherited it in 1524. Her daughter Margaret of Valois was its last holder, and from 1615 it belonged to the crown."
+  },
+  "evolucion": [
+   {
+    "anio": 886,
+    "texto": "Guillermo el Piadoso empieza a gobernar Auvernia como conde.",
+    "text": "William the Pious begins to rule Auvergne as count."
+   },
+   {
+    "anio": 1202,
+    "texto": "El conde Guido II deja la ciudad de Clermont a su hermano, el obispo.",
+    "text": "Count Guy II leaves the city of Clermont to his brother, the bishop."
+   },
+   {
+    "anio": 1350,
+    "texto": "Juana I de Auvernia se casa con Juan, que ese mismo año será rey de Francia.",
+    "text": "Joan I of Auvergne marries John, who becomes king of France that same year."
+   },
+   {
+    "anio": 1422,
+    "texto": "El condado pasa a la familia La Tour d’Auvergne por herencia.",
+    "text": "The county passes to the La Tour d’Auvergne family by inheritance."
+   },
+   {
+    "anio": 1524,
+    "texto": "Catalina de Médici recibe el condado, que era de la familia de su madre.",
+    "text": "Catherine de’ Medici receives the county, which belonged to her mother’s family."
+   },
+   {
+    "anio": 1615,
+    "texto": "Muere Margarita de Valois, y Auvernia se une a la corona de Francia.",
+    "text": "Margaret of Valois dies, and Auvergne is joined to the crown of France."
+   }
+  ]
+ },
+ "Ducado de Auvernia": {
+  "conEnlace": [
+   "CARLOS3BORBON",
+   "CARLOS5",
+   "FRAN1FRA",
+   "JUAN2FRA",
+   "JUAN1BORBON",
+   "LUIS9",
+   "FEL2FRA"
+  ],
+  "resumen": "Ducado del centro de Francia, con capital en Riom. Eran las tierras que los reyes habían quitado a los condes de Auvernia. El primer duque fue Juan I de Berry, hijo del rey. Los duques de Borbón lo heredaron después y lo perdieron por la traición del condestable Carlos III de Borbón.",
+  "summary": "A duchy in central France, with its capital in Riom. It was formed by the lands that the kings had taken from the counts of Auvergne. The first duke was John of Berry, the king’s son. The dukes of Bourbon later inherited it and lost it through the betrayal of Constable Charles III of Bourbon.",
+  "historia": {
+   "origen": "Felipe II de Francia luchó a comienzos del siglo XIII contra los condes de Auvernia, aliados de los ingleses. Les quitó gran parte de sus tierras. La ciudad de Riom fue la capital de esta zona. Alfonso de Poitiers, hermano de Luis IX de Francia, la gobernó hasta que murió sin hijos en 1271.",
+   "gobierno": "Juan II de Francia dio estas tierras a su hijo Juan I de Berry en 1360 y creó con ellas un ducado. El duque construyó un palacio en Riom. Su hija María se casó con Juan I de Borbón. Los duques de Borbón consiguieron así la herencia cuando Juan I de Berry murió en 1416.",
+   "desenlace": "Los Borbones gobernaron el ducado durante un siglo. El condestable Carlos III de Borbón discutió con el rey Francisco I por la herencia de su mujer y se pasó al bando de Carlos V. El rey ocupó todas sus tierras en 1523. El ducado quedó después unido a la corona."
+  },
+  "history": {
+   "origen": "Philip II of France fought at the beginning of the 13th century against the counts of Auvergne, allies of the English. He took a large part of their lands from them. The town of Riom was the capital of this area. Alphonse of Poitiers, brother of Louis IX of France, ruled it until he died without children in 1271.",
+   "gobierno": "John II of France gave these lands to his son John of Berry in 1360 and created a duchy with them. The duke built a palace in Riom. His daughter Marie married John I of Bourbon. The dukes of Bourbon thus obtained the inheritance when John of Berry died in 1416.",
+   "desenlace": "The Bourbons ruled the duchy for a century. Constable Charles III of Bourbon quarrelled with King Francis I over his wife’s inheritance and went over to the side of Charles V. The king occupied all his lands in 1523. The duchy was then joined to the crown."
+  },
+  "evolucion": [
+   {
+    "anio": 1241,
+    "texto": "Alfonso de Poitiers recibe de su hermano las tierras reales de Auvernia.",
+    "text": "Alphonse of Poitiers receives the royal lands of Auvergne from his brother."
+   },
+   {
+    "anio": 1271,
+    "texto": "Muere Alfonso sin hijos, y las tierras vuelven a la corona.",
+    "text": "Alphonse dies without children, and the lands return to the crown."
+   },
+   {
+    "anio": 1360,
+    "texto": "El rey crea el ducado de Auvernia para su hijo Juan I de Berry.",
+    "text": "The king creates the duchy of Auvergne for his son John of Berry."
+   },
+   {
+    "anio": 1416,
+    "texto": "Muere Juan I de Berry, y su yerno, el duque de Borbón, lo hereda.",
+    "text": "John of Berry dies, and his son-in-law, the duke of Bourbon, inherits."
+   },
+   {
+    "anio": 1523,
+    "texto": "El rey Francisco I ocupa las tierras del condestable de Borbón.",
+    "text": "King Francis I occupies the lands of the constable of Bourbon."
+   }
+  ]
+ },
+ "Delfinado de Auvernia": {
+  "conEnlace": [
+   "CARLOS3BORBON",
+   "LUIS7FRA",
+   "LUIS14FRA",
+   "LUIS1MONTPENSIER"
+  ],
+  "resumen": "Pequeño Estado del centro de Francia, con capital en Issoire. Nació en el siglo XII, cuando el conde de Auvernia perdió casi todas sus tierras frente a su tío. Sus señores llevaron el título de delfín. Los Borbones lo heredaron en el siglo XV, y la corona lo recibió en 1693.",
+  "summary": "A small state in central France, with its capital in Issoire. It was born in the 12th century, when the count of Auvergne lost almost all his lands to his uncle. Its lords bore the title of dauphin. The Bourbons inherited it in the 15th century, and the crown received it in 1693.",
+  "historia": {
+   "origen": "El conde Guillermo el Joven heredó Auvernia muy pronto. Su tío, Guillermo el Viejo, le quitó la mayor parte del condado con ayuda del rey Luis VII de Francia. La guerra terminó hacia 1169. El sobrino conservó las tierras situadas al este del río Allier y la mitad de la ciudad de Clermont.",
+   "gobierno": "La madre de Guillermo procedía de la familia de los delfines, que gobernaba el Delfinado, cerca de los Alpes. Sus descendientes usaron ese nombre como título. Gobernaron durante más de dos siglos este territorio. Su capital era la ciudad de Issoire.",
+   "desenlace": "Juana, la heredera de la familia, se casó en 1428 con Luis I de Borbón-Montpensier. El condestable Carlos III de Borbón fue descendiente suyo. El rey le quitó las tierras en 1523. La familia recuperó el delfinado en 1560. La duquesa de Montpensier, prima de Luis XIV, fue la última en tenerlo."
+  },
+  "history": {
+   "origen": "Count William the Young inherited Auvergne very early. His uncle, William the Old, took most of the county from him with the help of King Louis VII of France. The war ended around 1169. The nephew kept the lands to the east of the river Allier and half of the city of Clermont.",
+   "gobierno": "William’s mother came from the family of the dauphins, who ruled the Dauphiné, near the Alps. Her descendants used that name as a title. They ruled this territory for more than two centuries. Their capital was the town of Issoire.",
+   "desenlace": "Joan, the heiress of the family, married Louis I of Bourbon-Montpensier in 1428. Constable Charles III of Bourbon was a descendant of theirs. The king took his lands in 1523. The family recovered the dauphinate in 1560. The duchess of Montpensier, a cousin of Louis XIV, was the last to hold it."
+  },
+  "evolucion": [
+   {
+    "anio": 1169,
+    "texto": "El conde Guillermo pierde Auvernia y conserva solo este territorio.",
+    "text": "Count William loses Auvergne and keeps only this territory."
+   },
+   {
+    "anio": 1428,
+    "texto": "La heredera Juana se casa con un príncipe de la casa de Borbón.",
+    "text": "The heiress Joan marries a prince of the house of Bourbon."
+   },
+   {
+    "anio": 1523,
+    "texto": "El rey de Francia ocupa las tierras del condestable Carlos III de Borbón.",
+    "text": "The king of France occupies the lands of Constable Charles III of Bourbon."
+   },
+   {
+    "anio": 1560,
+    "texto": "La familia Borbón-Montpensier recupera el delfinado de Auvernia.",
+    "text": "The Bourbon-Montpensier family recovers the dauphinate of Auvergne."
+   },
+   {
+    "anio": 1693,
+    "texto": "Muere la duquesa de Montpensier, y el territorio pasa a la corona.",
+    "text": "The duchess of Montpensier dies, and the territory passes to the crown."
+   }
+  ]
+ },
+ "Judicado de Torres": {
+  "conEnlace": [
+   "FED2HOH",
+   "ENZO",
+   "ENZOCERD"
+  ],
+  "resumen": "Reino del noroeste de Cerdeña, llamado también Logudoro. Fue uno de los cuatro que se repartían la isla en la Edad Media. Sus reyes llevaban el título de jueces. La última reina, Adelasia de Torres, se casó con Enzo, hijo del emperador Federico II, y murió sin herederos.",
+  "summary": "A kingdom in north-western Sardinia, also called Logudoro. It was one of the four that shared the island in the Middle Ages. Its kings bore the title of judges. The last queen, Adelasia of Torres, married Enzo, son of Emperor Frederick II, and died without heirs.",
+  "historia": {
+   "origen": "Cerdeña quedó lejos del gobierno de Constantinopla en la Alta Edad Media. Los jueces, antiguos funcionarios, se convirtieron poco a poco en reyes. Torres estaba en la costa del norte. Génova y Pisa querían comerciar en la isla y buscaron la amistad de estos pequeños monarcas.",
+   "gobierno": "Mariano II de Torres luchó junto a los genoveses contra la familia Visconti de Pisa. Firmó la paz en 1218 y casó a su hija Adelasia con Ubaldo Visconti. Barisone III de Torres heredó el trono con diez años. Una rebelión lo mató en 1236, y su hermana Adelasia fue elegida reina.",
+   "desenlace": "Ubaldo murió en 1238. Adelasia se casó el mismo año con Enzo, hijo natural de Federico II Hohenstaufen. Él tomó el título de rey de Cerdeña, pero se marchó pocos meses después y no volvió. La reina vivió sus últimos años en un castillo. Los genoveses y la ciudad de Sassari se repartieron el país."
+  },
+  "history": {
+   "origen": "Sardinia lay far from the government of Constantinople in the early Middle Ages. The judges, former officials, gradually became kings. Torres was on the northern coast. Genoa and Pisa wanted to trade on the island and sought the friendship of these small monarchs.",
+   "gobierno": "Marianus II of Torres fought alongside the Genoese against the Visconti family of Pisa. He made peace in 1218 and married his daughter Adelasia to Ubaldo Visconti. Barisone III of Torres inherited the throne at the age of ten. A rebellion killed him in 1236, and his sister Adelasia was elected queen.",
+   "desenlace": "Ubaldo died in 1238. Adelasia married Enzo, a natural son of Frederick II Hohenstaufen, the same year. He took the title of king of Sardinia, but left a few months later and did not return. The queen lived her last years in a castle. The Genoese and the city of Sassari divided the country."
+  },
+  "evolucion": [
+   {
+    "anio": 1218,
+    "texto": "Mariano II de Torres firma la paz con los Visconti de Pisa.",
+    "text": "Marianus II of Torres makes peace with the Visconti of Pisa."
+   },
+   {
+    "anio": 1236,
+    "texto": "Los rebeldes matan a Barisone III de Torres, y su hermana le sucede.",
+    "text": "Rebels kill Barisone III of Torres, and his sister succeeds him."
+   },
+   {
+    "anio": 1237,
+    "texto": "Adelasia de Torres reconoce al papa como señor de su reino.",
+    "text": "Adelasia of Torres recognises the pope as lord of her kingdom."
+   },
+   {
+    "anio": 1238,
+    "texto": "Adelasia se casa con Enzo, hijo del emperador Federico II.",
+    "text": "Adelasia marries Enzo, son of Emperor Frederick II."
+   },
+   {
+    "anio": 1294,
+    "texto": "La ciudad de Sassari, antigua parte del reino, se une a Génova.",
+    "text": "The city of Sassari, once part of the kingdom, joins Genoa."
+   }
+  ],
+  "sinEnlace": [
+   "Visconti",
+   "Federico II",
+   "Frederick II"
+  ]
+ },
+ "Judicado de Cagliari": {
+  "resumen": "Reino del sur de Cerdeña, uno de los cuatro en que se dividía la isla. Sus reyes llevaban el título de jueces. Los mercaderes de Pisa construyeron una fortaleza en la colina de Cagliari y obligaron a la reina Benedetta de Massa a obedecerlos. Los aragoneses expulsaron a Pisa en 1326.",
+  "summary": "A kingdom in southern Sardinia, one of the four into which the island was divided. Its kings bore the title of judges. The merchants of Pisa built a fortress on the hill of Cagliari and forced Queen Benedetta of Massa to obey them. The Aragonese drove out Pisa in 1326.",
+  "historia": {
+   "origen": "Los fenicios fundaron Cagliari, que fue la capital de la isla con cartagineses, romanos y bizantinos. Sus gobernadores se hicieron independientes en la Alta Edad Media y se llamaron jueces. Guillermo, marqués de Massa y amigo de Pisa, se convirtió en rey a finales del siglo XII.",
+   "gobierno": "Benedetta de Massa heredó el trono de su padre en 1214. Se casó con Barisone, hijo del juez de Arborea, para terminar una guerra entre las dos familias. Lamberto Visconti, un noble de Pisa, desembarcó en 1215 con un ejército. Se quedó con la colina de Cagliari y levantó allí un gran castillo.",
+   "desenlace": "La reina pidió ayuda al papa Honorio III. Él protestó y expulsó de la Iglesia a sus enemigos, pero no consiguió nada. Benedetta prometió al papa en 1224 que recibiría el reino si ella no dejaba herederos. Los pisanos dominaron la ciudad durante un siglo. Tuvieron que entregarla al rey de Aragón en 1326."
+  },
+  "history": {
+   "origen": "The Phoenicians founded Cagliari, which was the capital of the island under Carthaginians, Romans and Byzantines. Its governors became independent in the early Middle Ages and were called judges. William, marquis of Massa and a friend of Pisa, became king at the end of the 12th century.",
+   "gobierno": "Benedetta of Massa inherited the throne from her father in 1214. She married Barisone, son of the judge of Arborea, to end a war between the two families. Lamberto Visconti, a nobleman of Pisa, landed in 1215 with an army. He kept the hill of Cagliari and raised a great castle there.",
+   "desenlace": "The queen asked Pope Honorius III for help. He protested and expelled her enemies from the Church, but achieved nothing. In 1224 Benedetta promised the pope that he would receive the kingdom if she had no heirs. The Pisans dominated the city for a century. They had to hand it to the king of Aragon in 1326."
+  },
+  "evolucion": [
+   {
+    "anio": 1214,
+    "texto": "Benedetta de Massa hereda el reino y se casa con Barisone de Arborea.",
+    "text": "Benedetta of Massa inherits the kingdom and marries Barisone of Arborea."
+   },
+   {
+    "anio": 1215,
+    "texto": "Lamberto Visconti desembarca en Cagliari con soldados de Pisa.",
+    "text": "Lamberto Visconti lands in Cagliari with soldiers from Pisa."
+   },
+   {
+    "anio": 1224,
+    "texto": "Benedetta jura fidelidad al papa y le promete el reino si muere sin herederos.",
+    "text": "Benedetta swears loyalty to the pope and promises him the kingdom if she has no heirs."
+   },
+   {
+    "anio": 1284,
+    "texto": "Los genoveses derrotan en aguas de Cagliari a una flota de Pisa.",
+    "text": "The Genoese defeat a fleet from Pisa in the waters of Cagliari."
+   },
+   {
+    "anio": 1326,
+    "texto": "Los pisanos entregan el castillo de Cagliari al rey de Aragón.",
+    "text": "The Pisans hand the castle of Cagliari to the king of Aragon."
+   }
+  ],
+  "sinEnlace": [
+   "Visconti"
+  ]
+ },
+ "Judicado de Gallura": {
+  "conEnlace": [
+   "ADELASIATORRES",
+   "UGOLINOVISC"
+  ],
+  "resumen": "Reino del noreste de Cerdeña, frente a Córcega. Fue el más pequeño de los cuatro que dividían la isla. La familia Visconti de Pisa lo consiguió por un matrimonio a comienzos del siglo XIII. Dante, amigo del último juez, Nino Visconti, lo recordó en su «Divina comedia».",
+  "summary": "A kingdom in north-eastern Sardinia, opposite Corsica. It was the smallest of the four that divided the island. The Visconti family of Pisa obtained it through a marriage at the beginning of the 13th century. Dante, a friend of the last judge, Nino Visconti, remembered him in his “Divine Comedy”.",
+  "historia": {
+   "origen": "Gallura es una tierra de montañas de granito, con una costa llena de pequeñas bahías. El juez Constantino la gobernaba hacia 1073. Varias familias sardas ocuparon después el trono. Los mercaderes y los obispos de Pisa tuvieron allí mucha influencia desde el principio.",
+   "gobierno": "Elena, la heredera del reino, se casó con Lamberto Visconti, un noble de Pisa. Su hijo Ubaldo gobernó después y se casó con Adelasia de Torres. Murió en 1238. Dejó Gallura a su primo Giovanni Visconti, que fue uno de los hombres más poderosos de Pisa.",
+   "desenlace": "Ugolino Visconti, llamado Nino, heredó el reino de su padre, Giovanni. Se disputó el gobierno de Pisa con su abuelo, el conde Ugolino. La ciudad lo expulsó y lo declaró rebelde. Su hija Giovanna reclamó en vano Gallura, y el rey de Aragón conquistó la isla en el siglo XIV."
+  },
+  "history": {
+   "origen": "Gallura is a land of granite mountains, with a coast full of small bays. Judge Constantine ruled it around 1073. Several Sardinian families later occupied the throne. The merchants and bishops of Pisa had much influence there from the beginning.",
+   "gobierno": "Elena, the heiress of the kingdom, married Lamberto Visconti, a nobleman from Pisa. His son Ubaldo ruled afterwards and married Adelasia of Torres. He died in 1238. He left Gallura to his cousin Giovanni Visconti, who was one of the most powerful men in Pisa.",
+   "desenlace": "Nino Visconti inherited the kingdom from his father, Giovanni. He disputed the government of Pisa with his grandfather, Count Ugolino. The city drove him out and declared him a rebel. His daughter Giovanna claimed Gallura in vain, and the king of Aragon conquered the island in the 14th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1073,
+    "texto": "El juez Constantino gobierna Gallura, según los primeros documentos.",
+    "text": "Judge Constantine rules Gallura, according to the first documents."
+   },
+   {
+    "anio": 1219,
+    "texto": "Ubaldo Visconti se casa con Adelasia, la hija del juez de Torres.",
+    "text": "Ubaldo Visconti marries Adelasia, the daughter of the judge of Torres."
+   },
+   {
+    "anio": 1238,
+    "texto": "Muere Ubaldo Visconti, y su primo Giovanni recibe el reino.",
+    "text": "Ubaldo Visconti dies, and his cousin Giovanni receives the kingdom."
+   },
+   {
+    "anio": 1275,
+    "texto": "Ugolino Visconti, llamado Nino, sucede a su padre en Gallura.",
+    "text": "Nino Visconti succeeds his father in Gallura."
+   },
+   {
+    "anio": 1286,
+    "texto": "Nino Visconti gobierna Pisa con su abuelo y cambia las leyes de la ciudad.",
+    "text": "Nino Visconti governs Pisa with his grandfather and changes the city’s laws."
+   }
+  ],
+  "sinEnlace": [
+   "Visconti"
+  ]
+ },
+ "Montbéliard": {
+  "conEnlace": [
+   "CAR1BORG",
+   "LUIS14FRA",
+   "CARLOMAGNO"
+  ],
+  "resumen": "Condado del este de Francia, cerca de Suiza, que perteneció durante cuatro siglos a una familia alemana. Los Württemberg lo recibieron por un matrimonio en 1397. Hicieron de él un refugio para los protestantes. Los vecinos pidieron en 1793 que su tierra se uniera a Francia.",
+  "summary": "A county in eastern France, near Switzerland, that belonged for four centuries to a German family. The Württembergs received it through a marriage in 1397. They made it a refuge for Protestants. In 1793 the inhabitants asked for their land to be joined to France.",
+  "historia": {
+   "origen": "Montbéliard nació alrededor de un castillo construido sobre una roca. Formó parte de las tierras que recibió Lotario cuando se dividió el Imperio de Carlomagno. Tuvo después sus propios condes. Perteneció al reino de Borgoña y más tarde al Sacro Imperio, aunque sus habitantes hablaban francés.",
+   "gobierno": "La familia Württemberg recibió el condado en 1397. Enrique de Württemberg lo gobernó en el siglo XV. Carlos I de Borgoña, el Temerario, lo hizo prisionero y quiso obligarlo a entregar el castillo, pero los soldados que lo defendían no se rindieron. Los príncipes aceptaron más tarde la reforma de Lutero.",
+   "desenlace": "Los nobles católicos de Lorena atacaron el país en 1587 y 1588. Los franceses lo ocuparon en 1676 y derribaron sus murallas. La paz de Ryswick lo devolvió a los Württemberg en 1697. Los habitantes proclamaron en 1793 su unión con la Francia de la Revolución."
+  },
+  "history": {
+   "origen": "Montbéliard was born around a castle built on a rock. It formed part of the lands that Lothair received when the Empire of Charlemagne was divided. It later had its own counts. It belonged to the kingdom of Burgundy and later to the Holy Roman Empire, although its inhabitants spoke French.",
+   "gobierno": "The Württemberg family received the county in 1397. Henry of Württemberg ruled it in the 15th century. Charles I of Burgundy, the Bold, took him prisoner and tried to force him to hand over the castle, but the soldiers who defended it did not surrender. The princes later accepted the reform of Luther.",
+   "desenlace": "The Catholic nobles of Lorraine attacked the country in 1587 and 1588. The French occupied it in 1676 and pulled down its walls. The Peace of Ryswick returned it to the Württembergs in 1697. In 1793 the inhabitants proclaimed their union with the France of the Revolution."
+  },
+  "evolucion": [
+   {
+    "anio": 1397,
+    "texto": "La familia Württemberg consigue el condado por un matrimonio.",
+    "text": "The Württemberg family obtains the county through a marriage."
+   },
+   {
+    "anio": 1473,
+    "texto": "Enrique de Württemberg recibe Montbéliard y se enfrenta a Borgoña.",
+    "text": "Henry of Württemberg receives Montbéliard and confronts Burgundy."
+   },
+   {
+    "anio": 1588,
+    "texto": "El ejército católico de Lorena ataca por segunda vez el condado.",
+    "text": "The Catholic army of Lorraine attacks the county for the second time."
+   },
+   {
+    "anio": 1676,
+    "texto": "Los soldados de Luis XIV ocupan el país y destruyen sus murallas.",
+    "text": "The soldiers of Louis XIV occupy the country and destroy its walls."
+   },
+   {
+    "anio": 1697,
+    "texto": "La paz de Ryswick devuelve Montbéliard a la familia Württemberg.",
+    "text": "The Peace of Ryswick returns Montbéliard to the Württemberg family."
+   },
+   {
+    "anio": 1793,
+    "texto": "Los habitantes proclaman la unión de su tierra con Francia.",
+    "text": "The inhabitants proclaim the union of their land with France."
+   }
+  ]
+ },
+ "Neuchâtel": {
+  "conEnlace": [
+   "NAPOLEON1",
+   "FRED1PRUSSIA"
+  ],
+  "resumen": "Condado y después principado del oeste de Suiza, junto a un lago del mismo nombre. Sus vecinos se aliaron con la ciudad de Berna y aceptaron la reforma protestante en 1530. Los reyes de Prusia lo heredaron en el siglo XVIII. Napoleón se lo dio en 1806 al mariscal Luis Alejandro Berthier.",
+  "summary": "A county and later a principality in western Switzerland, beside a lake of the same name. Its citizens allied with the city of Bern and accepted the Protestant reform in 1530. The kings of Prussia inherited it in the 18th century. Napoleon gave it in 1806 to Marshal Louis-Alexandre Berthier.",
+  "historia": {
+   "origen": "El rey de Borgoña tenía allí en 1011 una fortaleza que se llamaba «castillo nuevo». De ese nombre viene el de Neuchâtel. Los condes se instalaron en ella y construyeron una iglesia en el siglo XII. Dieron a los vecinos una carta de derechos en 1214, porque la ciudad había crecido mucho.",
+   "gobierno": "Los vecinos se hicieron ricos y quisieron gobernarse solos. Firmaron una alianza con Berna en 1406. El conde firmó otra para no quedarse aislado. Berna se convirtió así en la verdadera dueña de la situación. El predicador Guillermo Farel llevó a la ciudad la reforma protestante en 1530.",
+   "desenlace": "La casa francesa de Orleans-Longueville gobernó Neuchâtel hasta 1707. Los habitantes eligieron entonces como príncipe al rey de Prusia. Luis Alejandro Berthier, jefe del Estado Mayor de Napoleón, recibió el principado en 1806. Lo perdió en 1814, y Neuchâtel se unió a Suiza."
+  },
+  "history": {
+   "origen": "The king of Burgundy had a fortress there in 1011 called the “new castle”. The name of Neuchâtel comes from it. The counts settled in it and built a church in the 12th century. They gave the citizens a charter of rights in 1214, because the town had grown a great deal.",
+   "gobierno": "The citizens became rich and wanted to govern themselves. They signed an alliance with Bern in 1406. The count signed another so as not to be left isolated. Bern thus became the true master of the situation. The preacher William Farel brought the Protestant reform to the city in 1530.",
+   "desenlace": "The French house of Orléans-Longueville ruled Neuchâtel until 1707. The inhabitants then chose the king of Prussia as their prince. Louis-Alexandre Berthier, chief of Napoleon’s staff, received the principality in 1806. He lost it in 1814, and Neuchâtel joined Switzerland."
+  },
+  "evolucion": [
+   {
+    "anio": 1214,
+    "texto": "Los condes conceden a los vecinos una carta con sus derechos.",
+    "text": "The counts grant the citizens a charter with their rights."
+   },
+   {
+    "anio": 1406,
+    "texto": "Los vecinos y el conde se alían por separado con la ciudad de Berna.",
+    "text": "The citizens and the count ally separately with the city of Bern."
+   },
+   {
+    "anio": 1530,
+    "texto": "La ciudad acepta la reforma protestante que predica Guillermo Farel.",
+    "text": "The city accepts the Protestant reform preached by William Farel."
+   },
+   {
+    "anio": 1707,
+    "texto": "Los habitantes eligen como príncipe a Federico I, rey de Prusia.",
+    "text": "The inhabitants choose Frederick I, king of Prussia, as their prince."
+   },
+   {
+    "anio": 1806,
+    "texto": "Napoleón entrega Neuchâtel al mariscal Luis Alejandro Berthier.",
+    "text": "Napoleon gives Neuchâtel to Marshal Louis-Alexandre Berthier."
+   },
+   {
+    "anio": 1814,
+    "texto": "Berthier pierde el principado, que entra en la Confederación Suiza.",
+    "text": "Berthier loses the principality, which enters the Swiss Confederation."
+   }
+  ]
+ },
+ "Principado de Benevento": {
+  "conEnlace": [
+   "FED2HOH",
+   "JUANA2NAP",
+   "CARLOS5",
+   "NAPOLEON1",
+   "CARLOS1ANJ"
+  ],
+  "resumen": "Ciudad del sur de Italia, rodeada por el reino de Nápoles, que perteneció a los papas durante siete siglos. Había sido antes la capital de un gran Estado lombardo. Napoleón la convirtió en 1806 en un principado para su ministro Talleyrand. El papa la recuperó en 1815.",
+  "summary": "A city in southern Italy, surrounded by the kingdom of Naples, that belonged to the popes for seven centuries. It had earlier been the capital of a great Lombard state. Napoleon turned it in 1806 into a principality for his minister Talleyrand. The pope recovered it in 1815.",
+  "historia": {
+   "origen": "Los romanos cambiaron el nombre de la ciudad después de vencer al rey Pirro, porque el antiguo sonaba a mala suerte. Los lombardos la hicieron capital de un ducado en 571. Fue después un principado que dominó casi todo el sur de Italia. El papa la recibió en 1051.",
+   "gobierno": "Los reyes de Nápoles quisieron quedarse con ella muchas veces. Federico II Hohenstaufen y su hijo Manfredo la ocuparon en el siglo XIII. Carlos de Anjou venció y mató a Manfredo a sus puertas en 1266. La reina Juana II de Nápoles la tuvo entre 1414 y 1418, y Carlos V la ocupó en 1528.",
+   "desenlace": "Napoleón quitó Benevento al papa en 1806. Creó con ella un principado para Carlos Mauricio de Talleyrand, su ministro de Asuntos Exteriores. Él no vivió en la ciudad y la gobernó por medio de dos representantes. El congreso de Viena la devolvió al papa Pío VII. Se unió a Italia en 1860."
+  },
+  "history": {
+   "origen": "The Romans changed the name of the city after defeating King Pyrrhus, because the old one sounded like bad luck. The Lombards made it the capital of a duchy in 571. It was later a principality that dominated almost all of southern Italy. The pope received it in 1051.",
+   "gobierno": "The kings of Naples tried to keep it many times. Frederick II Hohenstaufen and his son Manfred occupied it in the 13th century. Charles of Anjou defeated and killed Manfred at its gates in 1266. Queen Joanna II of Naples held it between 1414 and 1418, and Charles V occupied it in 1528.",
+   "desenlace": "Napoleon took Benevento from the pope in 1806. He created with it a principality for Charles-Maurice de Talleyrand-Périgord, his foreign minister. He did not live in the city and governed it through two representatives. The Congress of Vienna returned it to Pope Pius VII. It joined Italy in 1860."
+  },
+  "evolucion": [
+   {
+    "anio": 1266,
+    "texto": "Carlos de Anjou vence y mata al rey Manfredo a las puertas de la ciudad.",
+    "text": "Charles of Anjou defeats and kills King Manfred at the gates of the city."
+   },
+   {
+    "anio": 1528,
+    "texto": "El ejército de Carlos V ocupa Benevento durante la guerra con el papa.",
+    "text": "The army of Charles V occupies Benevento during the war with the pope."
+   },
+   {
+    "anio": 1768,
+    "texto": "Los Borbones de Nápoles ocupan la ciudad durante seis años.",
+    "text": "The Bourbons of Naples occupy the city for six years."
+   },
+   {
+    "anio": 1806,
+    "texto": "Napoleón crea el principado para Carlos Mauricio de Talleyrand.",
+    "text": "Napoleon creates the principality for Charles-Maurice de Talleyrand-Périgord."
+   },
+   {
+    "anio": 1815,
+    "texto": "El congreso de Viena devuelve Benevento a los Estados Pontificios.",
+    "text": "The Congress of Vienna returns Benevento to the Papal States."
+   }
+  ]
+ },
+ "Reino de Westfalia": {
+  "conEnlace": [
+   "NAPOLEON1",
+   "JERONIMOBONAPARTE"
+  ],
+  "resumen": "Reino que Napoleón creó en 1807 en el noroeste de Alemania para su hermano menor, Jerónimo Bonaparte. La capital fue Kassel. Tuvo una constitución moderna copiada de la francesa. Los impuestos y las guerras lo arruinaron, y desapareció en 1813, después de la batalla de Leipzig.",
+  "summary": "A kingdom that Napoleon created in 1807 in north-western Germany for his younger brother, Jérôme Bonaparte. The capital was Kassel. It had a modern constitution copied from the French one. Taxes and wars ruined it, and it disappeared in 1813, after the Battle of Leipzig.",
+  "historia": {
+   "origen": "Napoleón venció a Prusia en 1806 y le quitó la mitad de sus tierras por la paz de Tilsit. Unió algunas de ellas con Hesse-Kassel, Brunswick y una parte de Hannover. Formó así un reino nuevo en agosto de 1807. Quería que fuera un modelo para el resto de Alemania.",
+   "gobierno": "Jerónimo Bonaparte se instaló en Kassel con veintitrés años. Dio al país una constitución y las leyes francesas. Acabaron los privilegios de los nobles y la servidumbre de los campesinos. La corte vivía con mucho lujo, y el reino tenía que pagar además a los soldados franceses.",
+   "desenlace": "Los impuestos provocaron varias rebeliones. Napoleón se quedó en 1811 con los territorios del norte. Miles de soldados del reino murieron en la campaña de Rusia. Los aliados ocuparon Kassel en 1813, y Jerónimo huyó. Los antiguos príncipes volvieron, y Prusia recibió Westfalia en 1815."
+  },
+  "history": {
+   "origen": "Napoleon defeated Prussia in 1806 and took half of its lands by the Peace of Tilsit. He joined some of them with Hesse-Kassel, Brunswick and a part of Hanover. He thus formed a new kingdom in August 1807. He wanted it to be a model for the rest of Germany.",
+   "gobierno": "Jérôme Bonaparte settled in Kassel at the age of twenty-three. He gave the country a constitution and the French laws. The privileges of the nobles and the serfdom of the peasants came to an end. The court lived in great luxury, and the kingdom also had to pay the French soldiers.",
+   "desenlace": "Taxes provoked several rebellions. In 1811 Napoleon kept the northern territories. Thousands of the kingdom’s soldiers died in the Russian campaign. The Allies occupied Kassel in 1813, and Jérôme fled. The former princes returned, and Prussia received Westphalia in 1815."
+  },
+  "evolucion": [
+   {
+    "anio": 1807,
+    "texto": "Napoleón crea el reino y se lo entrega a su hermano Jerónimo Bonaparte.",
+    "text": "Napoleon creates the kingdom and gives it to his brother Jérôme Bonaparte."
+   },
+   {
+    "anio": 1809,
+    "texto": "Varios grupos de oficiales se rebelan sin éxito contra el rey.",
+    "text": "Several groups of officers rebel against the king without success."
+   },
+   {
+    "anio": 1811,
+    "texto": "Napoleón separa del reino las tierras del norte y las une a Francia.",
+    "text": "Napoleon separates the northern lands from the kingdom and joins them to France."
+   },
+   {
+    "anio": 1813,
+    "texto": "Los aliados ocupan Kassel, y Jerónimo Bonaparte abandona el trono.",
+    "text": "The Allies occupy Kassel, and Jérôme Bonaparte leaves the throne."
+   },
+   {
+    "anio": 1815,
+    "texto": "El congreso de Viena entrega a Prusia casi toda la región de Westfalia.",
+    "text": "The Congress of Vienna gives Prussia almost the whole region of Westphalia."
+   }
+  ]
+ },
+ "Sajonia-Meiningen": {
+  "conEnlace": [
+   "ERNST1SG",
+   "ERNESTO1SG"
+  ],
+  "resumen": "Pequeño ducado de Turingia, en el centro de Alemania, gobernado por una rama de los Wettin. Nació en 1680 para uno de los hijos de Ernesto I de Sajonia-Gotha. El duque Jorge II hizo famoso su teatro en toda Europa en el siglo XIX. El último duque renunció al trono en 1918.",
+  "summary": "A small duchy in Thuringia, in central Germany, ruled by a branch of the Wettins. It was born in 1680 for one of the sons of Ernest I of Saxe-Gotha. Duke George II made its theatre famous throughout Europe in the 19th century. The last duke gave up the throne in 1918.",
+  "historia": {
+   "origen": "Ernesto I de Sajonia-Gotha dejó siete hijos, que se repartieron sus tierras. Bernardo, el tercero de ellos, recibió la región de Meiningen, junto al río Werra. Construyó allí un gran palacio. Sus hijos añadieron otros pueblos que habían pertenecido a una rama extinguida de la familia.",
+   "gobierno": "Jorge I de Sajonia-Meiningen gobernó desde 1782 y murió joven en 1803. Su hijo Bernardo tenía tres años. La viuda del duque, Luisa Leonor de Hohenlohe-Langenburg, gobernó en su nombre hasta 1821. Entró en la Confederación del Rin y se pasó a los aliados en 1813.",
+   "desenlace": "El ducado ganó muchas tierras en 1826, después de que desapareciera la rama de Gotha. Bernardo ayudó a Austria contra Prusia en la guerra de 1866 y tuvo que dejar el trono a su hijo. Jorge II fue un príncipe muy amante de las artes. El ducado se unió al nuevo estado de Turingia en 1920."
+  },
+  "history": {
+   "origen": "Ernest I of Saxe-Gotha left seven sons, who shared out his lands. Bernard, the third of them, received the region of Meiningen, beside the river Werra. He built a great palace there. His sons added other towns that had belonged to an extinct branch of the family.",
+   "gobierno": "George I of Saxe-Meiningen ruled from 1782 and died young in 1803. His son Bernard was three years old. The duke’s widow, Louise Eleonore of Hohenlohe-Langenburg, ruled in his name until 1821. She joined the Confederation of the Rhine and went over to the Allies in 1813.",
+   "desenlace": "The duchy gained many lands in 1826, after the Gotha branch disappeared. Bernard helped Austria against Prussia in the war of 1866 and had to leave the throne to his son. George II was a prince very fond of the arts. The duchy joined the new state of Thuringia in 1920."
+  },
+  "evolucion": [
+   {
+    "anio": 1680,
+    "texto": "Los hijos de Ernesto I de Sajonia-Gotha se reparten sus tierras.",
+    "text": "The sons of Ernest I of Saxe-Gotha share out his lands."
+   },
+   {
+    "anio": 1782,
+    "texto": "Jorge I de Sajonia-Meiningen se queda como único duque del país.",
+    "text": "George I of Saxe-Meiningen remains the only duke of the country."
+   },
+   {
+    "anio": 1803,
+    "texto": "Muere Jorge, y su viuda, Luisa Leonor, gobierna en nombre de su hijo.",
+    "text": "George dies, and his widow, Louise Eleonore, rules in the name of her son."
+   },
+   {
+    "anio": 1826,
+    "texto": "El ducado recibe Hildburghausen y Saalfeld en un nuevo reparto.",
+    "text": "The duchy receives Hildburghausen and Saalfeld in a new division."
+   },
+   {
+    "anio": 1866,
+    "texto": "Prusia obliga al duque Bernardo a dejar el trono a su hijo Jorge.",
+    "text": "Prussia forces Duke Bernard to leave the throne to his son George."
+   },
+   {
+    "anio": 1918,
+    "texto": "El último duque renuncia al trono durante la revolución alemana.",
+    "text": "The last duke gives up the throne during the German revolution."
+   }
+  ],
+  "sinEnlace": [
+   "Jorge II",
+   "George II"
+  ]
+ },
+ "Schaumburg-Lippe": {
+  "resumen": "Uno de los Estados más pequeños de Alemania, entre Hannover y Westfalia, con capital en Bückeburg. Nació cuando un conde de Lippe heredó una parte del antiguo condado de Schaumburg. Fue principado desde 1807. Conservó a su propia familia de príncipes hasta el final del Imperio alemán.",
+  "summary": "One of the smallest states in Germany, between Hanover and Westphalia, with its capital in Bückeburg. It was born when a count of Lippe inherited a part of the old county of Schaumburg. It was a principality from 1807. It kept its own family of princes until the end of the German Empire.",
+  "historia": {
+   "origen": "Los condes de Schaumburg gobernaron esta tierra desde el siglo XII. El emperador les dio también Holstein, mucho más grande, junto a Dinamarca. La última rama de la familia se extinguió en 1640. La madre del último conde dejó la herencia a su hermano, Felipe de Lippe.",
+   "gobierno": "Felipe se instaló en Bückeburg y formó un Estado pequeño, vasallo de Hesse-Kassel. El conde Guillermo, un descendiente suyo, fue un militar famoso. Luchó en el siglo XVIII al servicio de los británicos en Alemania y en la península ibérica. Fundó una escuela donde estudiaron grandes oficiales.",
+   "desenlace": "Juliana de Hesse-Philippsthal gobernó desde 1787 en nombre de su hijo pequeño. Las tropas de Hesse ocuparon el país, pero los demás Estados las obligaron a marcharse. Jorge Guillermo de Schaumburg-Lippe se unió a la Confederación del Rin y recibió el título de príncipe. Gobernó hasta 1860."
+  },
+  "history": {
+   "origen": "The counts of Schaumburg ruled this land from the 12th century. The emperor also gave them Holstein, much larger, next to Denmark. The last branch of the family died out in 1640. The last count’s mother left the inheritance to her brother, Philip of Lippe.",
+   "gobierno": "Philip settled in Bückeburg and formed a small state, a vassal of Hesse-Kassel. Count William, a descendant of his, was a famous soldier. He fought in the 18th century in the service of the British in Germany and in the Iberian Peninsula. He founded a school where great officers studied.",
+   "desenlace": "Juliane of Hesse-Philippsthal ruled from 1787 in the name of her young son. The troops of Hesse occupied the country, but the other states forced them to leave. George William, Prince of Schaumburg-Lippe joined the Confederation of the Rhine and received the title of prince. He ruled until 1860."
+  },
+  "evolucion": [
+   {
+    "anio": 1640,
+    "texto": "Muere el último conde de Schaumburg, y Felipe de Lippe recibe tierras.",
+    "text": "The last count of Schaumburg dies, and Philip of Lippe receives lands."
+   },
+   {
+    "anio": 1647,
+    "texto": "Los herederos se reparten el condado, y nace Schaumburg-Lippe.",
+    "text": "The heirs divide the county, and Schaumburg-Lippe is born."
+   },
+   {
+    "anio": 1787,
+    "texto": "Juliana de Hesse-Philippsthal gobierna en nombre de su hijo Jorge.",
+    "text": "Juliane of Hesse-Philippsthal rules in the name of her son George."
+   },
+   {
+    "anio": 1807,
+    "texto": "El país entra en la Confederación del Rin y se convierte en principado.",
+    "text": "The country joins the Confederation of the Rhine and becomes a principality."
+   },
+   {
+    "anio": 1860,
+    "texto": "Muere Jorge Guillermo después de más de setenta años como soberano.",
+    "text": "George William dies after more than seventy years as sovereign."
+   }
+  ]
+ },
+ "Principado episcopal de Osnabrück": {
+  "conEnlace": [
+   "CARLOMAGNO"
+  ],
+  "resumen": "Estado de los obispos de Osnabrück, en el noroeste de Alemania. Carlomagno fundó allí una misión para convertir a los sajones. Una parte de la paz de Westfalia se firmó en la ciudad en 1648. Desde entonces gobernaron por turnos un obispo católico y un príncipe protestante de la casa de Brunswick.",
+  "summary": "The state of the bishops of Osnabrück, in north-western Germany. Charlemagne founded a mission there to convert the Saxons. A part of the Peace of Westphalia was signed in the city in 1648. From then on a Catholic bishop and a Protestant prince of the house of Brunswick ruled in turn.",
+  "historia": {
+   "origen": "Carlomagno creó Osnabrück durante su larga guerra contra los sajones. El obispo Benno II fue un fiel consejero del emperador Enrique IV en el siglo XI. La ciudad vendía paños y telas de lino y entró en la Liga Hanseática. Los obispos reunieron mucho territorio y se llamaron príncipes desde el siglo XIII.",
+   "gobierno": "El protestantismo llegó en 1521, y el obispo Francisco de Waldeck lo apoyó. Católicos y protestantes se disputaron el país durante casi un siglo. Los suecos lo ocuparon en 1633, durante la guerra de los Treinta Años. Los diplomáticos de media Europa se reunieron después en la ciudad para negociar la paz.",
+   "desenlace": "El tratado de 1648 creó un sistema único. Un obispo católico y otro protestante se sucedían en el gobierno. Clemente Augusto de Baviera, arzobispo de Colonia, fue uno de los católicos. Los protestantes pertenecían siempre a la casa de Brunswick-Luneburgo. El país se unió a Hannover en 1803."
+  },
+  "history": {
+   "origen": "Charlemagne created Osnabrück during his long war against the Saxons. Bishop Benno II was a faithful adviser of Emperor Henry IV in the 11th century. The city sold woollen and linen cloth and joined the Hanseatic League. The bishops gathered much territory and were called princes from the 13th century.",
+   "gobierno": "Protestantism arrived in 1521, and Bishop Francis of Waldeck supported it. Catholics and Protestants disputed the country for almost a century. The Swedes occupied it in 1633, during the Thirty Years’ War. Diplomats from half of Europe later met in the city to negotiate peace.",
+   "desenlace": "The treaty of 1648 created a unique system. A Catholic bishop and a Protestant one succeeded each other in government. Clemens August of Bavaria, archbishop of Cologne, was one of the Catholics. The Protestants always belonged to the house of Brunswick-Lüneburg. The country was joined to Hanover in 1803."
+  },
+  "evolucion": [
+   {
+    "anio": 1253,
+    "texto": "Los obispos usan por primera vez el título de príncipes.",
+    "text": "The bishops use the title of princes for the first time."
+   },
+   {
+    "anio": 1521,
+    "texto": "Las ideas de Lutero llegan a Osnabrück y ganan muchos seguidores.",
+    "text": "Luther’s ideas reach Osnabrück and gain many followers."
+   },
+   {
+    "anio": 1633,
+    "texto": "El ejército de Suecia ocupa la ciudad durante la guerra de los Treinta Años.",
+    "text": "The army of Sweden occupies the city during the war."
+   },
+   {
+    "anio": 1648,
+    "texto": "Se firma en Osnabrück una parte de la paz de Westfalia.",
+    "text": "A part of the Peace of Westphalia is signed in Osnabrück."
+   },
+   {
+    "anio": 1728,
+    "texto": "Clemente Augusto de Baviera, arzobispo de Colonia, es elegido obispo.",
+    "text": "Clemens August of Bavaria, archbishop of Cologne, is elected bishop."
+   },
+   {
+    "anio": 1803,
+    "texto": "El obispado pierde sus tierras, que pasan a manos de Hannover.",
+    "text": "The bishopric loses its lands, which pass into the hands of Hanover."
+   }
+  ],
+  "sinEnlace": [
+   "Enrique IV",
+   "Henry IV"
+  ]
+ },
+ "Vicenza": {
+  "conEnlace": [
+   "FED1BARBARROJA",
+   "FED2HOH",
+   "CANGRANDE1SCALA",
+   "GIANGAL1",
+   "NAPOLEON1"
+  ],
+  "resumen": "Ciudad del noreste de Italia, entre Verona y Padua. Luchó por su libertad contra los emperadores, pero cayó después en manos de varios señores. Ezzelino III da Romano la gobernó con dureza durante más de veinte años. Se entregó a Venecia en 1404 y se llenó de palacios en el siglo XVI.",
+  "summary": "A city in north-eastern Italy, between Verona and Padua. It fought for its freedom against the emperors, but later fell into the hands of several lords. Ezzelino III da Romano ruled it harshly for more than twenty years. It surrendered to Venice in 1404 and filled with palaces in the 16th century.",
+  "historia": {
+   "origen": "Vicenza fue una ciudad romana y después la capital de un ducado de los lombardos. Se alió con Verona y Padua en 1164 contra el emperador Federico I Barbarroja. Aquella alianza se unió pronto a la Liga Lombarda. Las familias nobles de la ciudad lucharon después entre sí por el poder.",
+   "gobierno": "Ezzelino II, de la familia Da Romano, dirigió Vicenza durante tres años. Su hijo, Ezzelino III da Romano, la tomó en 1236 con ayuda del emperador Federico II Hohenstaufen. Dominó también Verona y Padua, y sus enemigos lo acusaron de una crueldad enorme. Murió en 1259 después de perder una batalla.",
+   "desenlace": "Padua ocupó Vicenza en 1266. Cangrande I della Scala, señor de Verona, la conquistó en 1311. Gian Galeazzo Visconti la recibió en 1387. Los vecinos prefirieron entregarse a Venecia en 1404. El arquitecto Andrea Palladio la embelleció en el siglo XVI. Napoleón acabó con el gobierno de Venecia en 1797."
+  },
+  "history": {
+   "origen": "Vicenza was a Roman city and later the capital of a Lombard duchy. It allied with Verona and Padua in 1164 against Emperor Frederick I Barbarossa. That alliance soon joined the Lombard League. The city’s noble families then fought each other for power.",
+   "gobierno": "Ezzelino II, of the Da Romano family, led Vicenza for three years. His son, Ezzelino III da Romano, took it in 1236 with the help of Emperor Frederick II Hohenstaufen. He also dominated Verona and Padua, and his enemies accused him of enormous cruelty. He died in 1259 after losing a battle.",
+   "desenlace": "Padua occupied Vicenza in 1266. Cangrande I della Scala, lord of Verona, conquered it in 1311. Gian Galeazzo Visconti received it in 1387. The citizens preferred to surrender to Venice in 1404. The architect Andrea Palladio beautified it in the 16th century. Napoleon ended the rule of Venice in 1797."
+  },
+  "evolucion": [
+   {
+    "anio": 1164,
+    "texto": "Vicenza se alía con Verona y Padua contra el emperador.",
+    "text": "Vicenza allies with Verona and Padua against the emperor."
+   },
+   {
+    "anio": 1236,
+    "texto": "Ezzelino III da Romano toma la ciudad con ayuda de Federico II.",
+    "text": "Ezzelino III da Romano takes the city with the help of Frederick II."
+   },
+   {
+    "anio": 1259,
+    "texto": "Muere Ezzelino III da Romano, y la ciudad recupera su libertad.",
+    "text": "Ezzelino III da Romano dies, and the city recovers its freedom."
+   },
+   {
+    "anio": 1311,
+    "texto": "Cangrande I della Scala, señor de Verona, conquista Vicenza.",
+    "text": "Cangrande I della Scala, lord of Verona, conquers Vicenza."
+   },
+   {
+    "anio": 1387,
+    "texto": "Gian Galeazzo Visconti ocupa las tierras de los señores de Verona.",
+    "text": "Gian Galeazzo Visconti occupies the lands of the lords of Verona."
+   },
+   {
+    "anio": 1404,
+    "texto": "Los vecinos entregan la ciudad a Venecia, que la gobierna hasta 1797.",
+    "text": "The citizens hand the city to Venice, which rules it until 1797."
+   }
+  ],
+  "sinEnlace": [
+   "Federico II",
+   "Frederick II"
+  ]
+ },
+ "Rávena": {
+  "conEnlace": [
+   "JULIO2",
+   "JULIUS2"
+  ],
+  "resumen": "Ciudad del noreste de Italia, cerca del mar Adriático, famosa por sus mosaicos. Fue capital de los últimos emperadores romanos de Occidente. La familia Da Polenta la gobernó en los siglos XIV y XV y dio refugio al poeta Dante. Venecia la ocupó en 1441, y el papa en 1509.",
+  "summary": "A city in north-eastern Italy, near the Adriatic Sea, famous for its mosaics. It was the capital of the last Roman emperors of the West. The Da Polenta family ruled it in the 14th and 15th centuries and gave refuge to the poet Dante. Venice occupied it in 1441, and the pope in 1509.",
+  "historia": {
+   "origen": "El emperador Honorio se refugió en Rávena a comienzos del siglo V, porque los pantanos la protegían. El rey godo Teodorico vivió también en ella. Los bizantinos gobernaron desde allí sus tierras de Italia hasta el siglo VIII. Los arzobispos fueron después los señores de la ciudad.",
+   "gobierno": "Los Da Polenta tomaron el poder a finales del siglo XIII. Guido Novello da Polenta recibió en su casa a Dante, que terminó allí la «Divina comedia» y murió en 1321. Francesca, una mujer de esta familia, aparece en el poema. Los Da Polenta dependieron cada vez más de sus vecinos venecianos.",
+   "desenlace": "Ostasio III da Polenta fue el último señor. Venecia lo apartó del gobierno en 1441 y lo envió al exilio con su familia. Los venecianos reconstruyeron la ciudad y levantaron una gran fortaleza. El papa Julio II la recuperó en 1509. Los franceses la saquearon tres años después, tras una batalla terrible."
+  },
+  "history": {
+   "origen": "Emperor Honorius took refuge in Ravenna at the beginning of the 5th century, because the marshes protected it. The Gothic king Theodoric also lived in it. The Byzantines governed their Italian lands from there until the 8th century. The archbishops were later the lords of the city.",
+   "gobierno": "The Da Polentas took power at the end of the 13th century. Guido Novello da Polenta received Dante in his house, and the poet finished the “Divine Comedy” there and died in 1321. Francesca, a woman of this family, appears in the poem. The Da Polentas depended more and more on their Venetian neighbours.",
+   "desenlace": "Ostasio III da Polenta was the last lord. Venice removed him from government in 1441 and sent him into exile with his family. The Venetians rebuilt the city and raised a great fortress. Pope Julius II recovered it in 1509. The French sacked it three years later, after a terrible battle."
+  },
+  "evolucion": [
+   {
+    "anio": 1282,
+    "texto": "Guido da Polenta consigue para su familia el gobierno de la ciudad.",
+    "text": "Guido da Polenta obtains the government of the city for his family."
+   },
+   {
+    "anio": 1321,
+    "texto": "Muere en Rávena el poeta Dante, invitado de los Da Polenta.",
+    "text": "The poet Dante, a guest of the Da Polentas, dies in Ravenna."
+   },
+   {
+    "anio": 1441,
+    "texto": "Venecia expulsa a Ostasio III da Polenta y ocupa la ciudad.",
+    "text": "Venice drives out Ostasio III da Polenta and occupies the city."
+   },
+   {
+    "anio": 1509,
+    "texto": "El papa Julio II recupera Rávena después de vencer a Venecia.",
+    "text": "Pope Julius II recovers Ravenna after Venice is defeated."
+   },
+   {
+    "anio": 1512,
+    "texto": "El ejército francés vence cerca de la ciudad y la saquea.",
+    "text": "The French army wins near the city and sacks it."
+   }
+  ]
+ }
+}

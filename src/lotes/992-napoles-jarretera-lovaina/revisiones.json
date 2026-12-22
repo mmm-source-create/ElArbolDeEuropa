@@ -516,6 +516,19 @@
    }
   ]
  },
+ "person:GUILLERMOMONTAGU2:spouse:ISABELMOHUN": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (Salisbury y otros condados)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL1.htm",
+    "locator": "MedLands: «m secondly ELIZABETH Mohun, daughter of JOHN [V] Mohun Lord Mohun of Dunster & his wife Joan Burghersh»",
+    "locatorEn": "MedLands: “m secondly ELIZABETH Mohun, daughter of JOHN [V] Mohun Lord Mohun of Dunster & his wife Joan Burghersh”"
+   }
+  ]
+ },
  "person:GUILLERMOMONTAGU2:spouse:JUANAKENT": {
   "reviewedAt": "2026-12-22",
   "editor": "El Árbol de Europa",

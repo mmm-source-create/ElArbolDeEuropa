@@ -1,0 +1,405 @@
+{
+ "person:JUANGRAILLYCAPTAL:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Bibliothèque nationale de France · Grailly, Jean de (1331?-1376)",
+    "url": "https://catalogue.bnf.fr/ark:/12148/cb16521001v",
+    "locator": "BnF: «Mort : 1376» … «DBF : Grailly, Jean de, captal de Buch (1331-1376)»",
+    "locatorEn": "BnF: “Mort : 1376” … “DBF : Grailly, Jean de, captal de Buch (1331-1376)”"
+   },
+   {
+    "title": "G. F. Beltz, Memorials of the Most Noble Order of the Garter (Londres, 1841)",
+    "url": "https://archive.org/stream/memorialsofmostn00beltuoft/memorialsofmostn00beltuoft_djvu.txt",
+    "locator": "Beltz, p. 32: «remained in prison until his death, which happened in 1377, after a detention of five years»",
+    "locatorEn": "Beltz, p. 32: “remained in prison until his death, which happened in 1377, after a detention of five years”"
+   }
+  ]
+ },
+ "person:JAIMEAUDLEY:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "British History Online · Victoria County History, Gloucestershire X: Eastington",
+    "url": "https://www.british-history.ac.uk/vch/glos/vol10/pp127-131",
+    "locator": "«Sir James, who died in 1369, held it in 1357 and 1368»",
+    "locatorEn": "“Sir James, who died in 1369, held it in 1357 and 1368”"
+   },
+   {
+    "title": "G. F. Beltz, Memorials of the Most Noble Order of the Garter (Londres, 1841)",
+    "url": "https://archive.org/stream/memorialsofmostn00beltuoft/memorialsofmostn00beltuoft_djvu.txt",
+    "locator": "Beltz, p. 81: «where he was taken ill of a painful disease, of which he died»",
+    "locatorEn": "Beltz, p. 81: “where he was taken ill of a painful disease, of which he died”"
+   }
+  ]
+ },
+ "person:BARTBURGHERSH:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "G. F. Beltz, Memorials of the Most Noble Order of the Garter (Londres, 1841)",
+    "url": "https://archive.org/stream/memorialsofmostn00beltuoft/memorialsofmostn00beltuoft_djvu.txt",
+    "locator": "Beltz, p. 46: «He made his will at Hendine, 4th April 1369, and died on the day following»",
+    "locatorEn": "Beltz, p. 46: “He made his will at Hendine, 4th April 1369, and died on the day following”"
+   },
+   {
+    "title": "British History Online · Victoria County History, Wiltshire X: Stert",
+    "url": "https://www.british-history.ac.uk/vch/wilts/vol10/pp155-159",
+    "locator": "«Bartholomew Burghersh, the younger, died in 1369»",
+    "locatorEn": "“Bartholomew Burghersh, the younger, died in 1369”"
+   }
+  ]
+ },
+ "person:HUGOCOURTENAYDEV:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (Salisbury y otros condados)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL1.htm",
+    "locator": "MedLands: «HUGH (12 Jul 1303-2 May 1377, bur Exeter Cathedral)»",
+    "locatorEn": "MedLands: “HUGH (12 Jul 1303-2 May 1377, bur Exeter Cathedral)”"
+   }
+  ]
+ },
+ "person:HUGOCOURTENAYDEV:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (Salisbury y otros condados)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL1.htm",
+    "locator": "MedLands: «HUGH (12 Jul 1303-2 May 1377, bur Exeter Cathedral)» … «note that he died “on 2 May last»",
+    "locatorEn": "MedLands: “HUGH (12 Jul 1303-2 May 1377, bur Exeter Cathedral)” … “note that he died “on 2 May last”"
+   }
+  ]
+ },
+ "person:HUGOCOURTENAYDEV:spouse:MARGBOHUNDEVON": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (Salisbury y otros condados)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL1.htm",
+    "locator": "MedLands: «m (contract 27 Sep 1314, 11 Aug 1325) MARGARET de Bohun, daughter of HUMPHREY de Bohun Earl of Hertford and Essex & his wife Elizabeth of England»",
+    "locatorEn": "MedLands: “m (contract 27 Sep 1314, 11 Aug 1325) MARGARET de Bohun, daughter of HUMPHREY de Bohun Earl of Hertford and Essex & his wife Elizabeth of England”"
+   }
+  ]
+ },
+ "person:MARGBOHUNDEVON:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (Salisbury y otros condados)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL1.htm",
+    "locator": "MedLands: «MARGARET de Bohun, daughter of HUMPHREY de Bohun Earl of Hertford and Essex & his wife Elizabeth of England (-16 Dec 1391, bur Exeter Cathedral)»",
+    "locatorEn": "MedLands: “MARGARET de Bohun, daughter of HUMPHREY de Bohun Earl of Hertford and Essex & his wife Elizabeth of England (-16 Dec 1391, bur Exeter Cathedral)”"
+   }
+  ]
+ },
+ "person:MARGBOHUNDEVON:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (Salisbury y otros condados)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL1.htm",
+    "locator": "MedLands: «“dominæ Margaretæ filiæ comitis Herefordiæ domini Humphredi de Bohun”»",
+    "locatorEn": "MedLands: ““dominæ Margaretæ filiæ comitis Herefordiæ domini Humphredi de Bohun””"
+   }
+  ]
+ },
+ "person:MARGBOHUNDEVON:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (Salisbury y otros condados)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL1.htm",
+    "locator": "MedLands: «adding that her mother was “dominam Elizabetham…regis…Edwardi…primi filiam”»",
+    "locatorEn": "MedLands: “adding that her mother was “dominam Elizabetham…regis…Edwardi…primi filiam””"
+   }
+  ]
+ },
+ "person:MARGBOHUNDEVON:spouse:HUGOCOURTENAYDEV": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (Salisbury y otros condados)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL1.htm",
+    "locator": "MedLands: «records the marriage ”1325 III Id Aug” of “Hugonem tertium” and “dominæ Margaretæ filiæ comitis Herefordiæ domini Humphredi de Bohun”»",
+    "locatorEn": "MedLands: “records the marriage ”1325 III Id Aug” of “Hugonem tertium” and “dominæ Margaretæ filiæ comitis Herefordiæ domini Humphredi de Bohun””"
+   }
+  ]
+ },
+ "person:HUGOCOURTENAYKG:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (Salisbury y otros condados)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL1.htm",
+    "locator": "MedLands: «HUGH de Courtenay (22 Mar 1327-before 2 Sep 1349, bur Forde Abbey)»",
+    "locatorEn": "MedLands: “HUGH de Courtenay (22 Mar 1327-before 2 Sep 1349, bur Forde Abbey)”"
+   }
+  ]
+ },
+ "person:HUGOCOURTENAYKG:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (Salisbury y otros condados)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL1.htm",
+    "locator": "MedLands: «names ”Hugonem…quartum…Thomam, Edwardum, Johannem, Margaretam, Elizabetham, Catherinam” as the children of “Hugonem tertium” and his wife»",
+    "locatorEn": "MedLands: “names ”Hugonem…quartum…Thomam, Edwardum, Johannem, Margaretam, Elizabetham, Catherinam” as the children of “Hugonem tertium” and his wife”"
+   },
+   {
+    "title": "G. F. Beltz, Memorials of the Most Noble Order of the Garter (Londres, 1841)",
+    "url": "https://archive.org/stream/memorialsofmostn00beltuoft/memorialsofmostn00beltuoft_djvu.txt",
+    "locator": "Beltz, p. 52: «six sons, of whom the eldest was sir Hugh Courtenay»",
+    "locatorEn": "Beltz, p. 52: “six sons, of whom the eldest was sir Hugh Courtenay”"
+   }
+  ]
+ },
+ "person:HUGOCOURTENAYKG:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (Salisbury y otros condados)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL1.htm",
+    "locator": "MedLands: «“Hugo et Margareta de Courtenay, Elizabeth, Thomas, Edwardus, Johannes, Alianore, Caterina, Guenevera, Willielmus, Humfredus, Johannes et Isabella” as the children of “domino Hugoni de Cortney…comitem de Devonschire” and his wife Margaret»",
+    "locatorEn": "MedLands: ““Hugo et Margareta de Courtenay, Elizabeth, Thomas, Edwardus, Johannes, Alianore, Caterina, Guenevera, Willielmus, Humfredus, Johannes et Isabella” as the children of “domino Hugoni de Cortney…comitem de Devonschire” and his wife Margaret”"
+   }
+  ]
+ },
+ "person:JUANMOHUN:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "British History Online · Victoria County History, Hampshire IV: Greywell",
+    "url": "https://www.british-history.ac.uk/vch/hants/vol4/pp76-79",
+    "locator": "«Sir John de Mohun died in 1376»",
+    "locatorEn": "“Sir John de Mohun died in 1376”"
+   },
+   {
+    "title": "G. F. Beltz, Memorials of the Most Noble Order of the Garter (Londres, 1841)",
+    "url": "https://archive.org/stream/memorialsofmostn00beltuoft/memorialsofmostn00beltuoft_djvu.txt",
+    "locator": "Beltz, p. 50: «it is clear that it happened between the 14th April, 49 Edw. 3, 1375»",
+    "locatorEn": "Beltz, p. 50: “it is clear that it happened between the 14th April, 49 Edw. 3, 1375”"
+   }
+  ]
+ },
+ "person:ISABELMOHUN:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (Salisbury y otros condados)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL1.htm",
+    "locator": "MedLands: «ELIZABETH Mohun, daughter of JOHN [V] Mohun Lord Mohun of Dunster & his wife Joan Burghersh (1343-[14/16] Jan 1415)»",
+    "locatorEn": "MedLands: “ELIZABETH Mohun, daughter of JOHN [V] Mohun Lord Mohun of Dunster & his wife Joan Burghersh (1343-[14/16] Jan 1415)”"
+   }
+  ]
+ },
+ "person:ISABELMOHUN:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (Salisbury y otros condados)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL1.htm",
+    "locator": "MedLands: «ELIZABETH Mohun, daughter of JOHN [V] Mohun Lord Mohun of Dunster & his wife Joan Burghersh (1343-[14/16] Jan 1415)»",
+    "locatorEn": "MedLands: “ELIZABETH Mohun, daughter of JOHN [V] Mohun Lord Mohun of Dunster & his wife Joan Burghersh (1343-[14/16] Jan 1415)”"
+   }
+  ]
+ },
+ "person:ISABELMOHUN:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "British History Online · Inquisitions Post Mortem, Henry IV, n.º 1127",
+    "url": "https://www.british-history.ac.uk/inquis-post-mortem/vol18/pp376-398",
+    "locator": "«Elizabeth countess of Salisbury, one daughter of John de Mohun and Joan»",
+    "locatorEn": "“Elizabeth countess of Salisbury, one daughter of John de Mohun and Joan”"
+   }
+  ]
+ },
+ "person:ISABELMOHUN:spouse:GUILLERMOMONTAGU2": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility medieval (Salisbury y otros condados)",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL1.htm",
+    "locator": "MedLands: «m secondly ELIZABETH Mohun, daughter of JOHN [V] Mohun Lord Mohun of Dunster & his wife Joan Burghersh»",
+    "locatorEn": "MedLands: “m secondly ELIZABETH Mohun, daughter of JOHN [V] Mohun Lord Mohun of Dunster & his wife Joan Burghersh”"
+   }
+  ]
+ },
+ "person:JUANLISLE:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "British History Online · Victoria County History, Cambridgeshire X: Great Wilbraham",
+    "url": "https://www.british-history.ac.uk/vch/cambs/vol10/pp306-311",
+    "locator": "«After John, Lord Lisle, fell fighting in France in 1355»",
+    "locatorEn": "“After John, Lord Lisle, fell fighting in France in 1355”"
+   },
+   {
+    "title": "British History Online · Victoria County History, Bedfordshire II: Campton",
+    "url": "https://www.british-history.ac.uk/vch/beds/vol2/pp266-276",
+    "locator": "«John, who was one of the first founders of the order of the Garter, was summoned to Parliament from 1350 to 1354, and died in 1356»",
+    "locatorEn": "“John, who was one of the first founders of the order of the Garter, was summoned to Parliament from 1350 to 1354, and died in 1356”"
+   },
+   {
+    "title": "G. F. Beltz, Memorials of the Most Noble Order of the Garter (Londres, 1841)",
+    "url": "https://archive.org/stream/memorialsofmostn00beltuoft/memorialsofmostn00beltuoft_djvu.txt",
+    "locator": "Beltz, p. 43: «wounded by a quarrel, shot from a cross-bow, and died on the 14th October 1356»",
+    "locatorEn": "Beltz, p. 43: “wounded by a quarrel, shot from a cross-bow, and died on the 14th October 1356”"
+   }
+  ]
+ },
+ "person:JUANGREYROTH:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "G. F. Beltz, Memorials of the Most Noble Order of the Garter (Londres, 1841)",
+    "url": "https://archive.org/stream/memorialsofmostn00beltuoft/memorialsofmostn00beltuoft_djvu.txt",
+    "locator": "Beltz, p. 59: «his death, which happened on the 1st September 1359»",
+    "locatorEn": "Beltz, p. 59: “his death, which happened on the 1st September 1359”"
+   },
+   {
+    "title": "British History Online · Victoria County History, Oxfordshire XVI: Rotherfield Greys",
+    "url": "https://www.british-history.ac.uk/vch/oxon/vol16/pp266-302",
+    "locator": "«John, 1st Lord Grey of Rotherfield (d. 1359)» … «John came of age only in 1321»",
+    "locatorEn": "“John, 1st Lord Grey of Rotherfield (d. 1359)” … “John came of age only in 1321”"
+   }
+  ]
+ },
+ "person:NIGELLORING:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "G. F. Beltz, Memorials of the Most Noble Order of the Garter (Londres, 1841)",
+    "url": "https://archive.org/stream/memorialsofmostn00beltuoft/memorialsofmostn00beltuoft_djvu.txt",
+    "locator": "Beltz, p. 67: «dying on the 18th March 1385-6, he was buried in the priory of Dunstaple»",
+    "locatorEn": "Beltz, p. 67: “dying on the 18th March 1385-6, he was buried in the priory of Dunstaple”"
+   },
+   {
+    "title": "British History Online · Victoria County History, Bedfordshire III: Chalgrave",
+    "url": "https://www.british-history.ac.uk/vch/beds/vol3/pp345-349",
+    "locator": "«He retired to Chalgrave about 1365 and died c. 1386»",
+    "locatorEn": "“He retired to Chalgrave about 1365 and died c. 1386”"
+   }
+  ]
+ },
+ "person:OTONHOLLAND:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "G. F. Beltz, Memorials of the Most Noble Order of the Garter (Londres, 1841)",
+    "url": "https://archive.org/stream/memorialsofmostn00beltuoft/memorialsofmostn00beltuoft_djvu.txt",
+    "locator": "Beltz, p. 85: «He died soon afterwards, 3rd September 1359, in Normandy, without issue»",
+    "locatorEn": "Beltz, p. 85: “He died soon afterwards, 3rd September 1359, in Normandy, without issue”"
+   },
+   {
+    "title": "British History Online · Victoria County History, Surrey III: Long Ditton",
+    "url": "https://www.british-history.ac.uk/vch/surrey/vol3/pp516-522",
+    "locator": "«granted the manor of Talworth for life to Sir Otho de Holand, his younger brother, who died in 1359»",
+    "locatorEn": "“granted the manor of Talworth for life to Sir Otho de Holand, his younger brother, who died in 1359”"
+   }
+  ]
+ },
+ "person:MILESSTAPLETON:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "G. F. Beltz, Memorials of the Most Noble Order of the Garter (Londres, 1841)",
+    "url": "https://archive.org/stream/memorialsofmostn00beltuoft/memorialsofmostn00beltuoft_djvu.txt",
+    "locator": "Beltz, p. 62: «He died on Wednesday next before the feast of St. Nicholas, 4th December 1364, and was buried at Ingham, in Norfolk»",
+    "locatorEn": "Beltz, p. 62: “He died on Wednesday next before the feast of St. Nicholas, 4th December 1364, and was buried at Ingham, in Norfolk”"
+   },
+   {
+    "title": "British History Online · Blomefield, Topographical History of Norfolk IX: Ingham",
+    "url": "https://www.british-history.ac.uk/topographical-hist-norfolk/vol9/pp316-327",
+    "locator": "«was Knight of the Garter, one of the founders, and in the wars of France with King Edward III. from his 16th to the 38th year of his reign»",
+    "locatorEn": "“was Knight of the Garter, one of the founders, and in the wars of France with King Edward III. from his 16th to the 38th year of his reign”"
+   },
+   {
+    "title": "British History Online · Victoria County History, Yorkshire North Riding I: Bedale",
+    "url": "https://www.british-history.ac.uk/vch/yorks/north/vol1/pp291-301",
+    "locator": "«He died in 1363 and was succeeded by Sir Miles»",
+    "locatorEn": "“He died in 1363 and was succeeded by Sir Miles”"
+   }
+  ]
+ },
+ "person:WALTERPAVELEY:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "G. F. Beltz, Memorials of the Most Noble Order of the Garter (Londres, 1841)",
+    "url": "https://archive.org/stream/memorialsofmostn00beltuoft/memorialsofmostn00beltuoft_djvu.txt",
+    "locator": "Beltz, p. 95: «Sir Walter Paveley died on the 28th June 1375 and was buried in the church of the Friars Preachers, or Blackfriars, London»",
+    "locatorEn": "Beltz, p. 95: “Sir Walter Paveley died on the 28th June 1375 and was buried in the church of the Friars Preachers, or Blackfriars, London”"
+   },
+   {
+    "title": "British History Online · Hasted, History of Kent VIII: Stowting",
+    "url": "https://www.british-history.ac.uk/survey-kent/vol8/pp46-51",
+    "locator": "«Sir Walter de Pavely, knight of the garter, died possessed of it in the 49th year of that reign»",
+    "locatorEn": "“Sir Walter de Pavely, knight of the garter, died possessed of it in the 49th year of that reign”"
+   }
+  ]
+ },
+ "person:TOMASWALE:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "G. F. Beltz, Memorials of the Most Noble Order of the Garter (Londres, 1841)",
+    "url": "https://archive.org/stream/memorialsofmostn00beltuoft/memorialsofmostn00beltuoft_djvu.txt",
+    "locator": "Beltz, p. 63: «He died in Gascony 26th October 1352, leaving no issue by Nichola, his wife»",
+    "locatorEn": "Beltz, p. 63: “He died in Gascony 26th October 1352, leaving no issue by Nichola, his wife”"
+   }
+  ]
+ }
+}
