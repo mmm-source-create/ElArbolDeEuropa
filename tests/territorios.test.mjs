@@ -15,7 +15,7 @@ const codes=rows=>auditarTerritorios(rows).map(i=>i.code);
 test('cada gobierno migrado es explícito; el título personal no determina la clase',()=>{
  assert.equal(auditarTerritorios(PERSONAS).filter(i=>i.severity==='ERROR').length,0);
  assert.equal(etiquetaClaseGobierno({titulo:'Rey'},gov('Austria',{clase:'ducado',titulo:'Duque'})),'Ducado');
- assert.deepEqual(by.ENRIQCAR.gobiernos.map(g=>[g.territorio,g.titulo]),[['Carintia','Duque'],['Tirol','Conde'],['Bohemia','Rey'],['Bohemia','Rey']]);
+ assert.deepEqual(by.ENRIQCAR.gobiernos.map(g=>[g.territorio,g.titulo]),[['Carintia','Duque'],['Tirol','Conde'],['Bohemia','Rey'],['Bohemia','Rey'],['Moravia','Margrave']]);
  assert.equal(by.CARLOS5.gobiernos.find(g=>g.territorio==='Flandes').titulo,'Conde');
 });
 test('agrupaciones, títulos incompatibles y campos ausentes se rechazan',()=>{

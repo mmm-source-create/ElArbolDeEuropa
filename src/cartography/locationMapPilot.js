@@ -78,7 +78,9 @@ export function pilotJurisdictionsFor(territory,year,personId=null){
 }
 function resolveJurisdictions(territory, year, personId = null) {
   const ducal=SILESIAN_DUCAL_ROUTES.get(territory);
-  if(ducal)return year>=ducal.coverage.from?[ducal.name]:[];
+  // The ducal core is the personal map's seat; the common map's synthetic Piast layer of the same lands is added
+  // only in the years its holder is linked to it (germanyCompletionRoutes, HOLDER_TERRITORIES).
+  if(ducal)return germanyCompletionJurisdictions(year>=ducal.coverage.from?[ducal.name]:[],territory,year,personId);
   if(year<1200)return earlyMedievalJurisdictions(territory,year,personId);
   if(territory==='Sicilia'&&year>=1282)return pilotJurisdictionsFor('Trinacria',year,personId);
   if(territory==='Principado de Trakai')return pilotJurisdictionsFor('Lituania',year,personId);

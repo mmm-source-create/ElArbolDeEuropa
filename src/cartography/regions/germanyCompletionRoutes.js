@@ -35,6 +35,29 @@ const HOLDER_TERRITORIES = Object.freeze({
   // Drawsko) were held by the dukes of Greater Poland, not by a «Polonia» without a king.
   Polonia:[{territory:'Ducado de Gran Polonia',through:1259},{territory:'Polonia',from:1260}],
   'Señorío de Jever bajo Rusia':[{territory:'Rusia'}],
+  // The Piast duchies of Silesia keep one synthetic layer each on the common map. Their dukes are linked only
+  // while one duke holds the whole layer (Lower Silesia stays united under Wrocław until 1248); partitions
+  // after those years stay unassigned rather than credit one branch with its cousins' lands.
+  'Ducados piastas de Breslavia':[{territory:'Ducado de Wrocław',through:1296}],
+  'Ducados piastas de Legnica y Jawor':[{territory:'Ducado de Wrocław',through:1247},{territory:'Ducado de Legnica',from:1248,through:1277}],
+  'Ducados piastas de Świdnica-Jawor':[{territory:'Ducado de Wrocław',through:1247},{territory:'Ducado de Legnica',from:1248,through:1277},
+    {territory:'Ducado de Jawor',from:1278,through:1290},{territory:'Ducado de Świdnica',from:1291,through:1301},{territory:'Ducado de Świdnica',from:1346,through:1368}],
+  'Ducados piastas de Głogów-Żagań':[{territory:'Ducado de Wrocław',through:1250},{territory:'Ducado de Głogów',from:1251,through:1309}],
+  'Ducados piastas de Opole-Racibórz':[{territory:'Ducado de Racibórz',through:1201},{territory:'Ducado de Opole',from:1202,through:1281}],
+  // Opava is a Moravian province until Ottokar II grants it to his son Nicholas (1269; documented as duke from 1281).
+  'Moravia y ducados de Opava':[{territory:'Moravia',through:1280},{territory:'Ducado de Opava',from:1281}],
+  'Señorío de Jever bajo Rusia':[{territory:'Rusia'}],
+  // The Piast duchies of Silesia keep one synthetic layer each on the common map; their dukes are recorded on
+  // the duchy that held those lands in each period (Lower Silesia stays united under Wrocław until 1248).
+  'Ducados piastas de Breslavia':[{territory:'Ducado de Wrocław'}],
+  'Ducados piastas de Legnica y Jawor':[{territory:'Ducado de Wrocław',through:1247},{territory:'Ducado de Legnica',from:1248}],
+  'Ducados piastas de Świdnica-Jawor':[{territory:'Ducado de Wrocław',through:1247},{territory:'Ducado de Legnica',from:1248,through:1277},
+    {territory:'Ducado de Jawor',from:1278,through:1290},{territory:'Ducado de Świdnica',from:1291}],
+  'Ducados piastas de Głogów-Żagań':[{territory:'Ducado de Wrocław',through:1250},{territory:'Ducado de Głogów',from:1251,through:1331},
+    {territory:'Ducado de Żagań',from:1332}],
+  'Ducados piastas de Opole-Racibórz':[{territory:'Ducado de Racibórz',through:1201},{territory:'Ducado de Opole',from:1202}],
+  // Opava is a Moravian province until Ottokar II grants it to his son Nicholas (1269; documented as duke from 1281).
+  'Moravia y ducados de Opava':[{territory:'Moravia',through:1280},{territory:'Ducado de Opava',from:1281}],
   // The genealogical base records the dukes of Schwerin under «Mecklemburgo».
   'Mecklemburgo-Schwerin':[{territory:'Mecklemburgo'}],
 });
