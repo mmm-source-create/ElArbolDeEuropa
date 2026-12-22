@@ -1,0 +1,116 @@
+{
+ "JUANA2NAP": {
+  "titulo": "Reina",
+  "nac": 1371,
+  "aliases": [
+   "Giovanna II d’Angiò",
+   "Juana de Durazzo",
+   "Joanna II of Naples",
+   "Joan II of Naples"
+  ],
+  "padre": "CARLOS3NAP",
+  "madre": "MARGDUR",
+  "conyuges": [
+   "GUILLERMOAUST",
+   "JAIME2MARCHE"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Nápoles",
+    "desde": 1414,
+    "hasta": 1435,
+    "titulo": "Reina",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   }
+  ],
+  "documentacion": {
+   "fechas": {
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1435-02-02",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Sicily (reyes de Sicilia y Nápoles)",
+       "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+       "locator": "MedLands: «The Annales Ludovici di Raimo record the death 2 Feb 1435 of la Regina Giovanna II allo castiello di Capuana and her burial alla Nunziata»",
+       "locatorEn": "MedLands: “The Annales Ludovici di Raimo record the death 2 Feb 1435 of la Regina Giovanna II allo castiello di Capuana and her burial alla Nunziata”"
+      },
+      {
+       "title": "Treccani · Dizionario Biografico degli Italiani · Giovanna II d’Angiò, regina di Sicilia (Alan Ryder)",
+       "url": "https://www.treccani.it/enciclopedia/giovanna-ii-d-angio-regina-di-sicilia_(Dizionario-Biografico)/",
+       "locator": "DBI: «G. morì a Napoli il 2 febbr. 1435»",
+       "locatorEn": "DBI: “G. morì a Napoli il 2 febbr. 1435”"
+      }
+     ]
+    }
+   },
+   "notas": [
+    {
+     "campo": "Fechas",
+     "estado": "discutida",
+     "texto": "Treccani sitúa su nacimiento en Hungría en 1371; MedLands da Zara, 25 de junio de 1373. Se conserva el año de Treccani y la discrepancia queda abierta."
+    }
+   ]
+  }
+ },
+ "GUILLERMOAUST": {
+  "conyuges": [
+   "JUANA2NAP"
+  ]
+ },
+ "LADISLAONAP": {
+  "conyuges": [
+   "COSTANZACHIARNAP",
+   "MARIALUSIGNANNAP",
+   "MARIAENGHIENNAP"
+  ]
+ },
+ "ULRICH5WURTT": {
+  "conyuges": [
+   "MARGSABANJOU"
+  ]
+ },
+ "LUIS4PAL": {
+  "conyuges": [
+   "MARGSABANJOU"
+  ]
+ },
+ "JUANAKENT": {
+  "conyuges": [
+   "TOMASHOLLANDKENT",
+   "GUILLERMOMONTAGU2",
+   "EDUNEGRO"
+  ],
+  "documentacion": {
+   "notas": [
+    {
+     "campo": "Matrimonio",
+     "estado": "aclaracion",
+     "texto": "Casada primero con Tomás de Holland; su unión con Guillermo de Montagu fue anulada por bula papal el 17 de noviembre de 1349. En octubre de 1361 se casó con Eduardo de Woodstock."
+    }
+   ]
+  }
+ },
+ "JOHNHOLLAND1": {
+  "padre": "TOMASHOLLANDKENT",
+  "madre": "JUANAKENT"
+ },
+ "JOHNHOLLAND2": {
+  "padre": "JOHNHOLLAND1",
+  "madre": "ISABLANCASTER"
+ },
+ "EDMUNDMORTIMER3": {
+  "padre": "ROGERMORTIMER2MARCH"
+ },
+ "ANNEBEAUCHAMP": {
+  "padre": "RICARDOBEAUCHAMP13"
+ },
+ "ENRIQ1BR": {
+  "padre": "GODOFREDO3LOV"
+ }
+}

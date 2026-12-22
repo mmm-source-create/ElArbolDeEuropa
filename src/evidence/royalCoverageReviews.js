@@ -196,19 +196,6 @@ export const ROYAL_COVERAGE_REVIEWS = Object.freeze({
     "reviewedAt": "2026-10-20",
     "editor": "El Árbol de Europa"
   },
-  "person:JUANA2NAP:government:Nápoles:1414:1435:Rey": {
-    "certainty": "documented",
-    "sources": [
-      {
-        "title": "Treccani · Giovanna II d’Angiò, regina di Napoli",
-        "url": "https://www.treccani.it/enciclopedia/giovanna-ii-d-angio-regina-di-napoli/",
-        "locator": "Sucesora de Ladislao en 1414, hasta 1435."
-      }
-    ],
-    "note": "Sucesora de Ladislao en 1414, hasta 1435.",
-    "reviewedAt": "2026-10-20",
-    "editor": "El Árbol de Europa"
-  },
   "person:BORISGODUNOV:government:Rusia:1598:1605:Zar": {
     "certainty": "documented",
     "sources": [
