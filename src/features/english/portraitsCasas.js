@@ -99,7 +99,7 @@ export const PORTRAITS_CASAS_EN={
     "obra": "Maria Cristina of Naples and Sicily",
     "autor": "Giacomo Berger",
     "fecha": "Before 1822",
-    "institucion": "Castillo de Agliè",
+    "institucion": "Agliè Castle",
     "alt": "Maria Cristina standing in a white dress and feathered headdress",
     "derechos": "Public domain"
   },
@@ -132,7 +132,7 @@ export const PORTRAITS_CASAS_EN={
     "obra": "Anthony Günther, Count of Oldenburg",
     "autor": "Wolfgang Heimbach",
     "fecha": "About 1664",
-    "institucion": "Landesmuseum für Kunst und Kulturgeschichte, Oldemburgo",
+    "institucion": "Landesmuseum für Kunst und Kulturgeschichte, Oldenburg",
     "alt": "Anthony Günther in old age, in profile, with a white beard and pleated collar",
     "nota": "By Heimbach, painter at the Oldenburg court.",
     "derechos": "Public domain"
@@ -142,7 +142,7 @@ export const PORTRAITS_CASAS_EN={
     "obra": "Frederick Augustus I of Oldenburg",
     "autor": "Theodor Friedrich Stein",
     "fecha": "1781",
-    "institucion": "Castillo de Eutin",
+    "institucion": "Eutin Castle",
     "alt": "Frederick Augustus seated at a table in a white wig and blue sash",
     "nota": "Portrayed as duke and prince-bishop of Lübeck.",
     "derechos": "Public domain"
@@ -152,7 +152,7 @@ export const PORTRAITS_CASAS_EN={
     "obra": "Hedwig Elizabeth Charlotte, Duchess of Södermanland",
     "autor": "Alexander Roslin",
     "fecha": "1775",
-    "institucion": "Museo Nacional de Suecia, palacio de Drottningholm",
+    "institucion": "Nationalmuseum, Drottningholm Palace, Sweden",
     "alt": "The young Hedwig Elizabeth Charlotte with a high coiffure and a lace gown",
     "nota": "Painted while she was duchess of Södermanland, before she became queen.",
     "derechos": "Public domain"
@@ -162,7 +162,7 @@ export const PORTRAITS_CASAS_EN={
     "obra": "Prince Friedrich, heir of Holstein-Oldenburg",
     "autor": "José de Madrazo",
     "fecha": "About 1810",
-    "institucion": "Museo Nacional de Bellas Artes de Cuba",
+    "institucion": "National Museum of Fine Arts of Cuba",
     "alt": "The young Augustus of Oldenburg seated in a dark uniform with a blue sash",
     "nota": "Painted as hereditary prince, before his reign.",
     "derechos": "Public domain"
@@ -172,7 +172,7 @@ export const PORTRAITS_CASAS_EN={
     "obra": "Cecilia, Grand Duchess of Oldenburg",
     "autor": "After Moritz Michael Daffinger",
     "fecha": "About 1837",
-    "institucion": "Colección no indicada",
+    "institucion": "Collection not stated",
     "alt": "Cecilia of Sweden with her curled hair dressed high",
     "nota": "A print after a portrait by Daffinger.",
     "derechos": "Public domain"
@@ -182,7 +182,7 @@ export const PORTRAITS_CASAS_EN={
     "obra": "Queen Amalia of Greece",
     "autor": "Joseph Karl Stieler",
     "fecha": "1836–1837",
-    "institucion": "Administración de Palacios de Baviera, Nueva Residencia de Bamberg",
+    "institucion": "Bavarian Palace Administration, New Residence, Bamberg",
     "alt": "Amalia of Oldenburg with a diadem, lace veil and dark red gown",
     "nota": "Painted by Stieler around the time of her marriage to Otto of Greece.",
     "derechos": "Public domain"
@@ -192,7 +192,7 @@ export const PORTRAITS_CASAS_EN={
     "obra": "Princess Elisabeth of Saxe-Altenburg",
     "autor": "Joseph Karl Stieler",
     "fecha": "About 1846",
-    "institucion": "Colección no indicada",
+    "institucion": "Collection not stated",
     "alt": "Elisabeth of Saxe-Altenburg with a wreath of roses and a white gown",
     "nota": "A detail of a group portrait of the ducal family.",
     "derechos": "Public domain"
@@ -202,7 +202,7 @@ export const PORTRAITS_CASAS_EN={
     "obra": "Queen Caroline Amalie",
     "autor": "Louis Aumont",
     "fecha": "1830",
-    "institucion": "Castillo de Rosenborg, Copenhague",
+    "institucion": "Rosenborg Castle, Copenhagen",
     "alt": "Caroline Amalie of Augustenburg in a black gown with a long gold chain",
     "nota": "Cropped from a full-length portrait.",
     "derechos": "Public domain"
@@ -212,7 +212,7 @@ export const PORTRAITS_CASAS_EN={
     "obra": "Frederick VII of Denmark",
     "autor": "August Schiøtt",
     "fecha": "About 1850",
-    "institucion": "Castillo de Rosenborg, Copenhague",
+    "institucion": "Rosenborg Castle, Copenhagen",
     "alt": "Frederick VII, bearded, in a blue uniform with gold epaulettes",
     "nota": "Painted at the beginning of his reign.",
     "derechos": "Public domain"
@@ -222,7 +222,7 @@ export const PORTRAITS_CASAS_EN={
     "obra": "Princess Vilhelmine Marie of Denmark",
     "autor": "Christian Albrecht Jensen",
     "fecha": "1825",
-    "institucion": "Museo de Historia Nacional de Frederiksborg",
+    "institucion": "Museum of National History, Frederiksborg",
     "alt": "Vilhelmine of Denmark with a wreath of roses and a white gown",
     "nota": "Painted when she was seventeen, before her first marriage.",
     "derechos": "Public domain"
@@ -288,7 +288,7 @@ export const PORTRAITS_CASAS_EN={
     "obra": "Grand Duke Charles Alexander",
     "autor": "Ludwig Held",
     "fecha": "Second half of the 19th century",
-    "institucion": "Museo del palacio, Weimar",
+    "institucion": "Palace Museum, Weimar",
     "alt": "Charles Alexander of Saxe-Weimar-Eisenach in cuirassier uniform",
     "derechos": "Public domain"
   },
@@ -322,7 +322,7 @@ export const PORTRAITS_CASAS_EN={
     "obra": "Frederick II of Saxe-Gotha-Altenburg",
     "autor": "Christian Schilbach",
     "fecha": "First third of the 18th century",
-    "institucion": "Castillo de Friedenstein, Gotha",
+    "institucion": "Friedenstein Palace, Gotha",
     "alt": "Frederick II of Saxe-Gotha in a white wig and gold-embroidered coat",
     "derechos": "Public domain"
   },
@@ -348,7 +348,7 @@ export const PORTRAITS_CASAS_EN={
     "obra": "Anna Amalia, Duchess of Saxe-Weimar",
     "autor": "Johann Ernst Heinsius",
     "fecha": "Second half of the 18th century",
-    "institucion": "Museo Goethe, Fráncfort",
+    "institucion": "Goethe Museum, Frankfurt",
     "alt": "Anna Amalia of Brunswick with a high hairstyle and golden gown, holding rolled sheets",
     "derechos": "Public domain"
   },
@@ -368,6 +368,125 @@ export const PORTRAITS_CASAS_EN={
     "fecha": "1871",
     "institucion": "Royal Collection",
     "alt": "George II of Saxe-Meiningen in uniform, with a long beard and folded arms",
+    "derechos": "Public domain"
+  },
+  "JORGEANSB": {
+    "tipo": "Portrait",
+    "obra": "George the Pious",
+    "autor": "Lucas Cranach the Younger",
+    "fecha": "1560s or 1571",
+    "institucion": "Grunewald Hunting Lodge, Berlin",
+    "alt": "George of Brandenburg-Ansbach with a white beard, black coat and gold chains",
+    "nota": "Posthumous portrait.",
+    "derechos": "Public domain"
+  },
+  "ALBERTOALCIB": {
+    "tipo": "Portrait",
+    "obra": "Margrave Albert Alcibiades",
+    "autor": "After Andreas Riehl the Elder",
+    "fecha": "1557",
+    "institucion": "Plassenburg, Kulmbach",
+    "alt": "Albert Alcibiades in armour, with a tall hat and a long reddish beard",
+    "nota": "Partial copy of a posthumous full-length portrait.",
+    "derechos": "Public domain"
+  },
+  "FEDERICOBAY": {
+    "tipo": "Portrait",
+    "obra": "Margrave Frederick of Bayreuth",
+    "autor": "Attributed to Georg Lisiewski",
+    "fecha": "18th century",
+    "institucion": "Blankenburg Castle",
+    "alt": "Frederick of Brandenburg-Bayreuth in a powdered wig, armour and an orange sash",
+    "derechos": "Public domain"
+  },
+  "SUSANABAVKUL": {
+    "tipo": "Portrait",
+    "obra": "Susanna of Bavaria",
+    "autor": "After Barthel Beham",
+    "fecha": "1533",
+    "institucion": "Kunsthistorisches Museum, Vienna",
+    "alt": "Susanna of Bavaria in a wide fur hat and embroidered dress",
+    "derechos": "Public domain"
+  },
+  "JUANKUSTRIN": {
+    "tipo": "Portrait",
+    "obra": "Margrave John of Küstrin",
+    "autor": "Lucas Cranach the Younger",
+    "fecha": "1556",
+    "institucion": "Grunewald Hunting Lodge, Berlin",
+    "alt": "John of Brandenburg-Küstrin in red fur-lined clothes among other figures",
+    "nota": "Detail of a panel with several figures.",
+    "derechos": "Public domain"
+  },
+  "CRISTIANBAY": {
+    "tipo": "Portrait",
+    "obra": "Christian, Margrave of Brandenburg",
+    "autor": "Unknown painter",
+    "fecha": "17th century",
+    "alt": "Christian of Brandenburg-Bayreuth, white-haired, with a lace collar and gold sash",
+    "derechos": "Public domain"
+  },
+  "JORGEGUIBAY": {
+    "tipo": "Engraving",
+    "obra": "Margrave George William",
+    "autor": "Christoph Weigel the Elder",
+    "fecha": "About 1720",
+    "alt": "George William of Brandenburg-Bayreuth in armour in an inscribed oval",
+    "derechos": "Public domain"
+  },
+  "GUILLERMINAPRUBAY": {
+    "tipo": "Portrait",
+    "obra": "Wilhelmine, Margravine of Bayreuth",
+    "autor": "Antoine Pesne",
+    "fecha": "1740s",
+    "institucion": "New Palace, Potsdam",
+    "alt": "Wilhelmine of Prussia with a book and a dog on her lap",
+    "derechos": "Public domain"
+  },
+  "ISABELCRISPRU": {
+    "tipo": "Portrait",
+    "obra": "Queen Elisabeth Christine of Prussia",
+    "autor": "Antoine Pesne",
+    "fecha": "About 1739",
+    "institucion": "Prussian Palaces and Gardens, Berlin-Brandenburg",
+    "alt": "Elisabeth Christine of Brunswick-Bevern in a blue and white gown, holding a rose",
+    "derechos": "Public domain"
+  },
+  "ISABELBAVPRU": {
+    "tipo": "Portrait",
+    "obra": "Elisabeth, Queen of Prussia",
+    "autor": "Joseph Karl Stieler",
+    "fecha": "First half of the 19th century",
+    "institucion": "Nationalmuseum, Sweden",
+    "alt": "Elisabeth Ludovika of Bavaria with a pearl diadem and lace gown",
+    "derechos": "Public domain"
+  },
+  "AUGUSTAWEIMPRU": {
+    "tipo": "Portrait",
+    "obra": "Empress Augusta",
+    "autor": "Gustav Richter; photograph by F. Jamrath und Sohn",
+    "fecha": "1870; photographed in 1885",
+    "alt": "Augusta of Saxe-Weimar-Eisenach with long strings of pearls",
+    "nota": "Photograph of a painting.",
+    "derechos": "Public domain"
+  },
+  "FEDERICO3PRU": {
+    "tipo": "Photograph",
+    "obra": "Crown Prince Frederick William of Prussia",
+    "autor": "Reichard & Lindener",
+    "fecha": "1878",
+    "institucion": "Royal Collection",
+    "alt": "Frederick III, bearded, in uniform with orders",
+    "nota": "Ten years before his reign.",
+    "derechos": "Public domain"
+  },
+  "VICTORIAREALPRU": {
+    "tipo": "Photograph",
+    "obra": "Empress Victoria",
+    "autor": "Thomas Heinrich Voigt",
+    "fecha": "About 1895",
+    "institucion": "Royal Collection",
+    "alt": "The widowed Victoria standing in a black dress with orders",
     "derechos": "Public domain"
   }
 };
