@@ -10,6 +10,7 @@ import {evidenceReady, personClaims} from '../evidence/evidenceRuntime.js';
 import {mapLocationsForGovernment, pilotBurgundianGovernmentsFor,
   pilotDisputedHungarianClaimsFor, pilotLocationsFor, reviewedMapLayers, reviewedLayerNamed,
   pilotJurisdictionsFor, reviewedLayerEvidence, reviewedLayerActive, reviewedLayerLocations, reviewedAuthorityConditions} from './locationMapPilot.js';
+import {satelliteEntriesFor} from './napoleonic/satelliteEntries.js';
 import {authorityExtensionFor, REVOLT_SOURCE} from './atlasAuthorityExtensions.js';
 import {authorityMapScope} from './authorityMapScopes.js';
 import {cerdanyaBorderCorrection, southernPyreneesCorrection} from './mapBorderCorrections.js';
@@ -145,7 +146,8 @@ export function mapAuthoritiesForPerson(person, year, mapData = null, {includeCl
       if(other.length){entries[i]={...entry,ids:other};entries.push(marked);}else entries[i]=marked;
     }
   }
-  return [...entries,...frenchCrownEntries(person,year,mapData,entries),...aragonCrownEntries(person,year,mapData,entries), ...(includeDependencies ? tributaryEntriesFor(person, year, mapData, entries) : [])].filter(entry => entry.ids.length);
+  return [...entries,...frenchCrownEntries(person,year,mapData,entries),...aragonCrownEntries(person,year,mapData,entries), ...(includeDependencies ? [...tributaryEntriesFor(person, year, mapData, entries),
+    ...satelliteEntriesFor(person, year, mapData, new Set(entries.filter(entry => entry.paint).flatMap(entry => entry.ids)), day)] : [])].filter(entry => entry.ids.length);
 }
 
 // A lifetime view is a temporal union, not a projection of one reference year.
@@ -195,6 +197,9 @@ export async function mapAuthoritiesAcrossLife(person, mapData = null, {includeD
     }
   }
   abort();
+  // A dependent state he later ruled himself (Holland, annexed in 1810) keeps the colour of his own rule.
+  const ruled = new Set([...territories.values()].filter(({entry}) => !entry.satellite).flatMap(({cells}) => [...cells.keys()]));
+  for (const {entry, cells} of territories.values()) if (entry.satellite) for (const id of ruled) cells.delete(id);
   const result = [];
   for (const {entry, cells, colors} of territories.values()) {
     const color=[...colors].sort((a,b)=>b[1].size-a[1].size || Math.max(...b[1])-Math.max(...a[1]))[0][0];
