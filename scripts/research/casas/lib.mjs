@@ -20,6 +20,15 @@ export function missingPassages(Q) {
   return out;
 }
 
+/**
+ * Date fields of a profile: a full date ('1570-05-22'), a year, or [year] when the source gives it in brackets.
+ * Dates from March 1700, when Protestant Germany changed calendar, are Gregorian.
+ */
+export const fecha = (campo, v) => typeof v === 'string' ? {[campo]: +v.slice(0, 4), [`${campo}Fecha`]: v, ...(v >= '1700-03' ? {[campo === 'nac' ? 'calendarioNac' : 'calendarioMuer']: 'gregoriano'} : {})} : Array.isArray(v) ? {[campo]: v[0], [`${campo}Aprox`]: true} : v ? {[campo]: v} : {};
+/** Compact `person`: [Spanish name, English name, English role, nickname?], data (n, m = birth, death), reviews, [resumen, summary], sections, links. */
+export const fichas = (person, dinastia) => (id, [nombre, ...en], {n, m, ...datos}, rev, [resumen, summary], parts, rel) =>
+  person(id, {nombre, dinastia, ...fecha('nac', n), ...fecha('muer', m), ...datos}, en, rev, resumen, summary, parts, rel);
+
 export function casa({PAGES, Q}) {
   const people = [], links = [], notes = {};
   const missing = missingPassages(Q);
@@ -55,8 +64,8 @@ export function casa({PAGES, Q}) {
       en: {name, role, ...(nickname ? {nickname} : {})}, notesEn: used, refs: [], resumen, summary, parts, reviews});
   };
   /** Change to an existing person. */
-  const change = (id, set, rev, extra = {}) => links.push({id, set, reviews: expand(rev, set.gobiernos),
-    notesEn: Object.fromEntries((set.gobiernos || []).filter(g => notes[g.nota]).map(g => [g.nota, notes[g.nota]])), ...extra});
+  const change = (id, set, rev, extra = {}) => links.push({id, set, reviews: expand(rev, set?.gobiernos),
+    notesEn: Object.fromEntries((set?.gobiernos || []).filter(g => notes[g.nota]).map(g => [g.nota, notes[g.nota]])), ...extra});
   const result = () => ({PEOPLE: people, LINKS: [...links.reduce((m, l) => {
     const o = m.get(l.id) || {id: l.id}, add = {};
     for (const src of [o.add, l.add]) for (const [k, v] of Object.entries(src || {})) add[k] = [...(add[k] || []), ...v];

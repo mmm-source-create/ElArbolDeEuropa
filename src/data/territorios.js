@@ -1725,7 +1725,9 @@ const RANKS_790={Oldemburgo:[{desde:1774,hasta:1829,clase:'ducado'},{desde:1829,
   'Neuchâtel':[{desde:1806,hasta:1814,clase:'principado'}],
   // 7.18.0: Lippe was a county raised to a principality in 1789; Schaumburg-Lippe a county until Georg Wilhelm took the princely title in 1807.
   Lippe:[{desde:1528,hasta:1789,clase:'condado'},{desde:1789,clase:'principado'}],
-  'Schaumburg-Lippe':[{desde:1647,hasta:1807,clase:'condado'},{desde:1807,clase:'principado'}]};
+  'Schaumburg-Lippe':[{desde:1647,hasta:1807,clase:'condado'},{desde:1807,clase:'principado'}],
+  // Lote 972: Saxe-Weimar-Eisenach becomes a grand duchy at the Congress of Vienna.
+  'Sajonia-Weimar':[{desde:null,hasta:1815,clase:'ducado'},{desde:1815,clase:'gran_ducado'}]};
 const RANKED_790=Object.fromEntries(Object.entries(RANKS_790).map(([name,etapas])=>[name,Object.freeze({...TERRITORIOS_BASE[name],etapas,...(name==='Oldemburgo'?{titulosDeGobierno:['Administrador']}:{})})]));
 export const TERRITORIOS = Object.freeze({...TERRITORIOS_BASE,...RANKED_680,...RANKED_690,...RANKED_790});
 

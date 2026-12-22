@@ -18,16 +18,18 @@ const plain = list => list.map(({title, url, locator, locatorEn}) => ({title, ur
 // Day-precise births and deaths carry the dated model (AGENTS.md, 6.4.2).
 const exact = (iso, calendario, reviewList) => iso && reviewList?.length ? {tipo: 'precisa', valor: iso, calendario, precision: 'dia',
   certeza: 'documentada', nota: 'Fecha conservada en el calendario de la fuente citada.', fuentes: plain(reviewList)} : null;
-const newPeople = PEOPLE.map(({id, persona, reviews}) => {
+/** Record without the spec-only dates, which move to documentacion.fechas. */
+const dated = (persona, reviews = {}) => {
   const {nacFecha, muerFecha, calendario = 'juliano', calendarioNac = calendario, calendarioMuer = calendario, ...rest} = persona;
-  const p = {id, ...rest};
+  const p = {...rest};
   const fechas = {};
   const nac = exact(nacFecha, calendarioNac, reviews.birth), muer = exact(muerFecha, calendarioMuer, reviews.death);
   if (nac) fechas.nac = nac;
   if (muer) fechas.muer = muer;
   if (Object.keys(fechas).length) p.documentacion = {...p.documentacion, fechas: {...p.documentacion?.fechas, ...fechas}};
   return p;
-});
+};
+const newPeople = PEOPLE.map(({id, persona, reviews}) => ({id, ...dated(persona, reviews)}));
 fs.writeFileSync(new URL(L + 'personas.json', root), '[\n' + newPeople.map(p => JSON.stringify(p)).join(',\n') + '\n]\n');
 
 // cambios.json replaces whole fields: list additions (`add`) are merged with the current value.
@@ -36,7 +38,7 @@ const cambios = {};
 for (const link of LINKS) {
   const base = byId.get(link.id);
   if (!base) throw new Error(`Falta ${link.id}`);
-  const fields = {...(link.set || {})};
+  const fields = link.set ? dated({...(link.set.nacFecha || link.set.muerFecha ? {documentacion: base.documentacion} : {}), ...link.set}, link.reviews) : {};
   for (const [k, extra] of Object.entries(link.add || {})) fields[k] = [...new Map([...(base[k] || []), ...extra]
     .map(value => [value && typeof value === 'object' ? JSON.stringify(Object.fromEntries(Object.entries(value).sort(([a],[b])=>a.localeCompare(b)))) : value, value])).values()];
   // A link with reviews only (its person is edited in a later batch's own files) adds no change.
