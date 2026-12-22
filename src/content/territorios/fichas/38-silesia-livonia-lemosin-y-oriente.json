@@ -1,0 +1,1165 @@
+{
+ "Señorío de Thun": {
+  "sinEnlace": [
+   "Borgoña",
+   "Burgundy"
+  ],
+  "resumen": "Thun, a la entrada de los Alpes de Berna, fue la sede de unos señores locales. Los duques de Zähringen la recibieron en el siglo XII y construyeron allí un gran castillo. Pasó después a los condes de Kyburg, que la vendieron a la ciudad de Berna en 1323.",
+  "summary": "Thun, at the entrance to the Bernese Alps, was the seat of some local lords. The dukes of Zähringen received it in the 12th century and built a great castle there. It then passed to the counts of Kyburg, who sold it to the city of Bern in 1323.",
+  "historia": {
+   "origen": "La ciudad domina el punto donde el río Aare sale del lago. Sus primeros señores llevaban el nombre de Thun. En 1127 perdieron el gobierno en favor de los Zähringen, que representaban al emperador en Borgoña.",
+   "gobierno": "Los Zähringen levantaron la torre del castillo, que todavía domina la ciudad. Al extinguirse la familia, Thun pasó a los Kyburg. En 1322, el conde Eberardo mató allí a su hermano Hartmann en una pelea por la herencia.",
+   "desenlace": "Eberardo buscó la protección de Berna y le vendió la ciudad. El acuerdo se confirmó en 1375. Desde entonces gobernó allí un alcalde enviado por los berneses. Entre 1798 y 1802, Thun fue la capital de un cantón propio."
+  },
+  "history": {
+   "origen": "The town dominates the point where the river Aare leaves the lake. Its first lords bore the name of Thun. In 1127 they lost the government to the Zähringens, who represented the emperor in Burgundy.",
+   "gobierno": "The Zähringens built the tower of the castle, which still dominates the town. When the family died out, Thun passed to the Kyburgs. In 1322, Count Eberhard killed his brother Hartmann there in a quarrel over the inheritance.",
+   "desenlace": "Eberhard sought the protection of Bern and sold it the town. The agreement was confirmed in 1375. From then on it was governed by a bailiff sent by the Bernese. Between 1798 and 1802, Thun was the capital of a canton of its own."
+  },
+  "evolucion": [
+   {
+    "anio": 1127,
+    "texto": "Los duques de Zähringen se hacen con Thun, que tenía señores propios.",
+    "text": "The dukes of Zähringen take over Thun, which had lords of its own."
+   },
+   {
+    "anio": 1218,
+    "texto": "Se extinguen los Zähringen, y la ciudad pasa a los condes de Kyburg.",
+    "text": "The Zähringens die out, and the town passes to the counts of Kyburg."
+   },
+   {
+    "anio": 1323,
+    "texto": "El conde Eberardo de Kyburg vende el castillo y la ciudad a Berna.",
+    "text": "Count Eberhard of Kyburg sells the castle and the town to Bern."
+   },
+   {
+    "anio": 1375,
+    "texto": "Berna obtiene la confirmación definitiva de la compra de Thun.",
+    "text": "Bern obtains the final confirmation of the purchase of Thun."
+   },
+   {
+    "anio": 1798,
+    "texto": "Thun se convierte en capital del cantón del Oberland, que dura cuatro años.",
+    "text": "Thun becomes the capital of the canton of Oberland, which lasts four years."
+   }
+  ]
+ },
+ "Señorío de Belfort": {
+  "conEnlace": [
+   "LUIS14FRA"
+  ],
+  "resumen": "Belfort vigila el paso entre los Vosgos y el Jura, por donde se entra en Francia desde el Rin. Los condes de Montbéliard la tuvieron en la Edad Media, y pasó por matrimonio a los Habsburgo. Francia la recibió en 1648, y Vauban la convirtió en una gran fortaleza.",
+  "summary": "Belfort watches over the pass between the Vosges and the Jura, by which France is entered from the Rhine. The counts of Montbéliard held it in the Middle Ages, and it passed by marriage to the Habsburgs. France received it in 1648, and Vauban turned it into a great fortress.",
+  "historia": {
+   "origen": "El castillo aparece en el siglo XIII, cuando los condes de Montbéliard y los de Ferrette se lo disputaban. Se quedó en la familia de Montbéliard, que en 1307 concedió a los vecinos una carta de libertades.",
+   "gobierno": "A mediados del siglo XIV, los duques de Austria heredaron Belfort por un matrimonio. Confirmaron las libertades de la villa y la gobernaron durante tres siglos, junto con sus otras tierras de Alsacia. El comercio la hizo crecer.",
+   "desenlace": "La paz de Westfalia entregó la ciudad a Francia. Luis XIV encargó a Vauban unas defensas nuevas, que se empezaron en 1686. La fortaleza resistió más de cien días al ejército alemán en la guerra de 1870."
+  },
+  "history": {
+   "origen": "The castle appears in the 13th century, when the counts of Montbéliard and those of Ferrette disputed it. It remained in the family of Montbéliard, which in 1307 granted the townspeople a charter of liberties.",
+   "gobierno": "In the middle of the 14th century, the dukes of Austria inherited Belfort through a marriage. They confirmed the town's liberties and ruled it for three centuries, together with their other lands in Alsace. Trade made it grow.",
+   "desenlace": "The Peace of Westphalia handed the town to France. Louis XIV commissioned new defences from Vauban, which were begun in 1686. The fortress resisted the German army for more than a hundred days in the war of 1870."
+  },
+  "evolucion": [
+   {
+    "anio": 1226,
+    "texto": "Un acuerdo entre dos condes menciona por primera vez el castillo de Belfort.",
+    "text": "An agreement between two counts mentions the castle of Belfort for the first time."
+   },
+   {
+    "anio": 1307,
+    "texto": "El conde de Montbéliard concede a los vecinos una carta de libertades.",
+    "text": "The count of Montbéliard grants the townspeople a charter of liberties."
+   },
+   {
+    "anio": 1350,
+    "texto": "Belfort pasa por estos años a los duques de Austria, por matrimonio.",
+    "text": "Belfort passes to the dukes of Austria around this time, by marriage."
+   },
+   {
+    "anio": 1648,
+    "texto": "La paz de Westfalia entrega Belfort al reino de Francia.",
+    "text": "The Peace of Westphalia hands Belfort to the kingdom of France."
+   },
+   {
+    "anio": 1686,
+    "texto": "Vauban empieza las nuevas fortificaciones por orden de Luis XIV.",
+    "text": "Vauban begins the new fortifications by order of Louis XIV."
+   }
+  ]
+ },
+ "Ducados piastas de Głogów-Żagań": {
+  "resumen": "Głogów, a orillas del Óder, fue la capital de un ducado de los Piastas de Silesia desde mediados del siglo XIII. Sus duques atrajeron a colonos alemanes. El ducado se dividió con el de Żagań, se hizo vasallo de Bohemia en el siglo XIV y perdió sus últimos duques propios en 1506.",
+  "summary": "Głogów, on the banks of the Oder, was the capital of a duchy of the Silesian Piasts from the middle of the 13th century. Its dukes attracted German settlers. The duchy was divided with that of Żagań, became a vassal of Bohemia in the 14th century and lost its last dukes of its own in 1506.",
+  "historia": {
+   "origen": "La ciudad era una de las fortalezas más antiguas de Silesia. En 1109, los polacos la defendieron con éxito contra el emperador Enrique V. Quedó incendiada en 1157, durante la guerra con Federico I.",
+   "gobierno": "Conrado I recibió Głogów cuando los nietos de Enrique I el Barbudo se repartieron Silesia. Dio a la ciudad las leyes alemanas y levantó un castillo. Su hijo Enrique III llegó a gobernar también la Gran Polonia.",
+   "desenlace": "Los hijos de Enrique III se dividieron las tierras. Juan de Bohemia aprovechó sus peleas para someterlos en 1331. Juan II el Loco vendió Żagań a los Wettin y perdió Głogów en 1488 ante Matías Corvino."
+  },
+  "history": {
+   "origen": "The city was one of the oldest fortresses in Silesia. In 1109, the Poles defended it successfully against the emperor Henry V. It was burned in 1157, during the war with Frederick I.",
+   "gobierno": "Conrad I received Głogów when the grandsons of Henry I the Bearded divided Silesia. He gave the city German law and built a castle. His son Henry III came to rule Greater Poland as well.",
+   "desenlace": "The sons of Henry III divided the lands. John of Bohemia took advantage of their quarrels to subdue them in 1331. John II the Mad sold Żagań to the Wettins and lost Głogów in 1488 to Matthias Corvinus."
+  },
+  "evolucion": [
+   {
+    "anio": 1109,
+    "texto": "Głogów resiste el asedio del emperador Enrique V contra los polacos.",
+    "text": "Głogów withstands the siege of the emperor Henry V against the Poles."
+   },
+   {
+    "anio": 1252,
+    "texto": "Conrado I convierte la ciudad en la capital de su propio ducado.",
+    "text": "Conrad I makes the city the capital of his own duchy."
+   },
+   {
+    "anio": 1331,
+    "texto": "Juan de Bohemia se apodera de Głogów y somete a sus duques.",
+    "text": "John of Bohemia seizes Głogów and subdues its dukes."
+   },
+   {
+    "anio": 1488,
+    "texto": "Matías Corvino expulsa de Głogów al duque Juan II de Żagań.",
+    "text": "Matthias Corvinus expels Duke John II of Żagań from Głogów."
+   },
+   {
+    "anio": 1506,
+    "texto": "El ducado de Głogów deja de existir y se une a Bohemia.",
+    "text": "The duchy of Głogów ceases to exist and is joined to Bohemia."
+   }
+  ]
+ },
+ "Ducados piastas de Legnica y Jawor": {
+  "resumen": "Legnica fue la capital de una rama de los Piastas de Silesia que duró más que todas las demás. Sus duques gobernaron desde el siglo XIII hasta 1675, primero junto con Jawor y más tarde con Brzeg. En 1241, un ejército cristiano fue derrotado allí por los mongoles.",
+  "summary": "Legnica was the capital of a branch of the Silesian Piasts that lasted longer than all the others. Its dukes ruled from the 13th century until 1675, first together with Jawor and later with Brzeg. In 1241, a Christian army was defeated there by the Mongols.",
+  "historia": {
+   "origen": "Los Piastas tenían en Legnica un castillo desde el siglo XII. Enrique II el Piadoso murió cerca de la ciudad luchando contra los mongoles. Su hijo Boleslao II el Calvo recibió Legnica al repartirse la herencia.",
+   "gobierno": "Los hijos de Boleslao II se dividieron el ducado, y uno de ellos, Bolko I, se quedó con Jawor. Legnica se hizo vasalla de Bohemia en 1329. Los duques atrajeron a colonos y vivieron de las minas de oro de la comarca.",
+   "desenlace": "Los duques adoptaron la Reforma en el siglo XVI. Jorge Guillermo, el último Piasta, murió en 1675 a los quince años, y el emperador se quedó con sus tierras. Prusia conquistó Legnica en el siglo XVIII."
+  },
+  "history": {
+   "origen": "The Piasts had a castle at Legnica from the 12th century. Henry II the Pious died near the city fighting the Mongols. His son Bolesław II the Bald received Legnica when the inheritance was divided.",
+   "gobierno": "The sons of Bolesław II divided the duchy, and one of them, Bolko I, took Jawor. Legnica became a vassal of Bohemia in 1329. The dukes attracted settlers and lived from the gold mines of the district.",
+   "desenlace": "The dukes adopted the Reformation in the 16th century. George William, the last Piast, died in 1675 at the age of fifteen, and the emperor took his lands. Prussia conquered Legnica in the 18th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1241,
+    "texto": "Los mongoles derrotan y matan cerca de Legnica a Enrique II el Piadoso.",
+    "text": "The Mongols defeat and kill Henry II the Pious near Legnica."
+   },
+   {
+    "anio": 1248,
+    "texto": "Boleslao II el Calvo recibe Legnica en el reparto de Silesia.",
+    "text": "Bolesław II the Bald receives Legnica in the division of Silesia."
+   },
+   {
+    "anio": 1278,
+    "texto": "Muere Boleslao II, y sus hijos dividen el ducado entre Legnica y Jawor.",
+    "text": "Bolesław II dies, and his sons divide the duchy between Legnica and Jawor."
+   },
+   {
+    "anio": 1329,
+    "texto": "El duque de Legnica se hace vasallo del rey Juan de Bohemia.",
+    "text": "The duke of Legnica becomes a vassal of King John of Bohemia."
+   },
+   {
+    "anio": 1675,
+    "texto": "Muere el último Piasta de Silesia, y el emperador hereda Legnica.",
+    "text": "The last Silesian Piast dies, and the emperor inherits Legnica."
+   }
+  ]
+ },
+ "Ducados piastas de Świdnica-Jawor": {
+  "resumen": "Świdnica y Jawor formaron el último ducado de Silesia que se mantuvo independiente de Bohemia. Lo gobernaron los descendientes de Bolko I. Bolko II resistió a los reyes de Bohemia y casó a su sobrina Ana con Carlos IV, que recibió así el ducado.",
+  "summary": "Świdnica and Jawor formed the last duchy of Silesia to remain independent of Bohemia. It was ruled by the descendants of Bolko I. Bolko II resisted the kings of Bohemia and married his niece Anna to Charles IV, who thus received the duchy.",
+  "historia": {
+   "origen": "Bolko I, hijo de Boleslao II de Legnica, recibió Jawor en 1278 y añadió después Świdnica. Construyó una línea de castillos en las montañas para defenderse de Bohemia y fundó el monasterio de Krzeszów.",
+   "gobierno": "Casi todos los duques de Silesia se sometieron a Juan de Bohemia. Bolko II se negó y se apoyó en su abuelo, Vladislao I de Polonia. Juan atacó el ducado varias veces sin poder vencerlo.",
+   "desenlace": "Bolko II no tuvo hijos vivos que lo heredaran. Su sobrina Ana se casó con Carlos IV en 1353 y fue emperatriz. La viuda de Bolko gobernó hasta su muerte, en 1392, y el país pasó entonces a la Corona de Bohemia."
+  },
+  "history": {
+   "origen": "Bolko I, the son of Bolesław II of Legnica, received Jawor in 1278 and later added Świdnica. He built a line of castles in the mountains to defend himself from Bohemia and founded the monastery of Krzeszów.",
+   "gobierno": "Almost all the dukes of Silesia submitted to John of Bohemia. Bolko II refused and relied on his grandfather, Władysław I of Poland. John attacked the duchy several times without being able to defeat it.",
+   "desenlace": "Bolko II had no living children to succeed him. His niece Anna married Charles IV in 1353 and was empress. Bolko's widow ruled until her death, in 1392, and the country then passed to the Crown of Bohemia."
+  },
+  "evolucion": [
+   {
+    "anio": 1291,
+    "texto": "Bolko I gobierna ya Świdnica, que añade a sus tierras de Jawor.",
+    "text": "Bolko I now rules Świdnica, which he adds to his lands of Jawor."
+   },
+   {
+    "anio": 1326,
+    "texto": "Bolko II empieza su gobierno en Świdnica y rechaza someterse a Bohemia.",
+    "text": "Bolko II begins his rule in Świdnica and refuses to submit to Bohemia."
+   },
+   {
+    "anio": 1353,
+    "texto": "Ana, sobrina y heredera de Bolko II, se casa con Carlos IV.",
+    "text": "Anna, the niece and heiress of Bolko II, marries Charles IV."
+   },
+   {
+    "anio": 1368,
+    "texto": "Muere Bolko II, y su viuda gobierna el ducado hasta que muere ella.",
+    "text": "Bolko II dies, and his widow rules the duchy until her own death."
+   },
+   {
+    "anio": 1392,
+    "texto": "El ducado se une a la Corona de Bohemia, según lo acordado.",
+    "text": "The duchy is joined to the Crown of Bohemia, as agreed."
+   }
+  ]
+ },
+ "Brabante de los Estados": {
+  "sinEnlace": [
+   "Münster"
+  ],
+  "conEnlace": [
+   "FEL2ESP"
+  ],
+  "resumen": "El norte del ducado de Brabante quedó en manos de la República neerlandesa durante la guerra contra España. Lo gobernaban directamente los Estados Generales, sin darle voto en su asamblea. Era un país católico dentro de una república protestante. Obtuvo los mismos derechos que los demás en 1795.",
+  "summary": "The north of the duchy of Brabant was left in the hands of the Dutch Republic during the war against Spain. The States General governed it directly, without giving it a vote in their assembly. It was a Catholic country within a Protestant republic. It obtained the same rights as the others in 1795.",
+  "historia": {
+   "origen": "El ducado de Brabante fue uno de los más ricos de los Países Bajos. Durante la rebelión contra Felipe II de España, los dos ejércitos lucharon por sus ciudades. Mauricio de Nassau tomó Breda en 1590.",
+   "gobierno": "Federico Enrique de Orange conquistó Bolduque en 1629, después de un asedio famoso. La paz de Münster dejó el norte de Brabante a la República. Los Estados Generales cobraban altos impuestos y prohibieron el culto católico en público.",
+   "desenlace": "La región sirvió de barrera contra los ejércitos que venían del sur. Los franceses la conquistaron en 1794. La República Bátava la reconoció como provincia igual a las demás, y hoy se llama Brabante Septentrional."
+  },
+  "history": {
+   "origen": "The duchy of Brabant was one of the richest in the Low Countries. During the rebellion against Philip II of Spain, the two armies fought over its cities. Maurice of Nassau took Breda in 1590.",
+   "gobierno": "Frederick Henry of Orange conquered 's-Hertogenbosch in 1629, after a famous siege. The peace of Münster left the north of Brabant to the Republic. The States General collected high taxes and forbade public Catholic worship.",
+   "desenlace": "The region served as a barrier against the armies coming from the south. The French conquered it in 1794. The Batavian Republic recognised it as a province equal to the others, and today it is called North Brabant."
+  },
+  "evolucion": [
+   {
+    "anio": 1590,
+    "texto": "Mauricio de Nassau toma Breda por sorpresa a los españoles.",
+    "text": "Maurice of Nassau takes Breda from the Spanish by surprise."
+   },
+   {
+    "anio": 1629,
+    "texto": "Federico Enrique de Orange conquista Bolduque después de un largo asedio.",
+    "text": "Frederick Henry of Orange conquers 's-Hertogenbosch after a long siege."
+   },
+   {
+    "anio": 1648,
+    "texto": "La paz de Münster divide Brabante entre la República y España.",
+    "text": "The peace of Münster divides Brabant between the Republic and Spain."
+   },
+   {
+    "anio": 1795,
+    "texto": "Brabante obtiene los mismos derechos que las demás provincias.",
+    "text": "Brabant obtains the same rights as the other provinces."
+   }
+  ]
+ },
+ "Güeldres prusiano": {
+  "sinEnlace": [
+   "Utrecht"
+  ],
+  "conEnlace": [
+   "CARLOS5"
+  ],
+  "resumen": "Prusia obtuvo en 1713 una parte del antiguo ducado de Güeldres, alrededor de la ciudad de Geldern. Era un territorio pequeño y católico, junto a los dominios que los Hohenzollern tenían ya en Cléveris y Moers. Francia lo ocupó en 1794 y se lo quedó hasta 1814.",
+  "summary": "Prussia obtained in 1713 a part of the old duchy of Guelders, around the town of Geldern. It was a small Catholic territory, beside the domains that the Hohenzollerns already had in Cleves and Moers. France occupied it in 1794 and kept it until 1814.",
+  "historia": {
+   "origen": "Carlos V había unido el ducado de Güeldres a sus Países Bajos en 1543. Cuando estalló la rebelión, tres de sus cuatro comarcas pasaron a la República, y la del sur, con Roermond y Geldern, siguió siendo española.",
+   "gobierno": "Los prusianos ocuparon Geldern en la guerra de Sucesión española. El tratado de Utrecht repartió la comarca entre Prusia, Austria y la República. Federico Guillermo I de Prusia prometió respetar la religión católica y las costumbres del país.",
+   "desenlace": "Los franceses se quedaron con todas las tierras al oeste del Rin. En 1815, el Congreso de Viena devolvió a Prusia la ciudad de Geldern y dio al nuevo reino de los Países Bajos las orillas del Mosa."
+  },
+  "history": {
+   "origen": "Charles V had joined the duchy of Guelders to his Low Countries in 1543. When the rebellion broke out, three of its four districts passed to the Republic, and the southern one, with Roermond and Geldern, remained Spanish.",
+   "gobierno": "The Prussians occupied Geldern in the War of the Spanish Succession. The treaty of Utrecht divided the district among Prussia, Austria and the Republic. Frederick William I of Prussia promised to respect the Catholic religion and the customs of the country.",
+   "desenlace": "The French took all the lands west of the Rhine. In 1815, the Congress of Vienna returned the town of Geldern to Prussia and gave the new kingdom of the Netherlands the banks of the Meuse."
+  },
+  "evolucion": [
+   {
+    "anio": 1543,
+    "texto": "Carlos V obtiene Güeldres y lo une a los Países Bajos.",
+    "text": "Charles V obtains Guelders and joins it to the Low Countries."
+   },
+   {
+    "anio": 1703,
+    "texto": "Los prusianos toman la fortaleza de Geldern a los españoles.",
+    "text": "The Prussians take the fortress of Geldern from the Spanish."
+   },
+   {
+    "anio": 1713,
+    "texto": "La paz con Francia reconoce a Prusia una parte de Güeldres.",
+    "text": "The peace with France recognises Prussia's part of Guelders."
+   },
+   {
+    "anio": 1794,
+    "texto": "Los ejércitos de la Revolución francesa ocupan el territorio.",
+    "text": "The armies of the French Revolution occupy the territory."
+   },
+   {
+    "anio": 1815,
+    "texto": "El Congreso de Viena reparte la comarca entre Prusia y los Países Bajos.",
+    "text": "The Congress of Vienna divides the district between Prussia and the Netherlands."
+   }
+  ]
+ },
+ "República calvinista de Gante": {
+  "conEnlace": [
+   "CARLOS5"
+  ],
+  "resumen": "Los calvinistas se hicieron con el gobierno de Gante en 1577 y convirtieron la ciudad en una república. Desde ella quisieron extender la Reforma por toda Flandes. El gobierno duró siete años. Alejandro Farnesio rindió la ciudad en 1584, y miles de protestantes se marcharon al norte.",
+  "summary": "The Calvinists took over the government of Ghent in 1577 and turned the city into a republic. From it they wanted to spread the Reformation throughout Flanders. Their government lasted seven years. Alexander Farnese forced the city to surrender in 1584, and thousands of Protestants left for the north.",
+  "historia": {
+   "origen": "Gante tenía una larga tradición de rebeldía. Carlos V, que había nacido allí, le quitó sus privilegios en 1540. En 1576 se firmó en la ciudad la Pacificación de Gante, que unió a las provincias contra las tropas españolas.",
+   "gobierno": "Jan van Hembyze y François van Ryhove detuvieron en 1577 al gobernador y a varios nobles católicos. Los nuevos dirigentes prohibieron la misa, cerraron los conventos y fundaron una escuela de teología. Guillermo de Orange intentó frenarlos.",
+   "desenlace": "Farnesio cortó los ríos por los que llegaban los alimentos, y la ciudad se rindió por hambre. Los protestantes tuvieron dos años para convertirse o marcharse. Gante perdió casi la mitad de sus habitantes."
+  },
+  "history": {
+   "origen": "Ghent had a long tradition of rebellion. Charles V, who had been born there, took away its privileges in 1540. In 1576 the Pacification of Ghent was signed in the city, uniting the provinces against the Spanish troops.",
+   "gobierno": "Jan van Hembyze and François van Ryhove arrested the governor and several Catholic nobles in 1577. The new leaders forbade the mass, closed the convents and founded a school of theology. William of Orange tried to restrain them.",
+   "desenlace": "Farnese cut the rivers by which food arrived, and the city surrendered through hunger. The Protestants had two years to convert or leave. Ghent lost almost half of its inhabitants."
+  },
+  "evolucion": [
+   {
+    "anio": 1540,
+    "texto": "Carlos V castiga la rebelión de Gante y le quita sus privilegios.",
+    "text": "Charles V punishes the rebellion of Ghent and takes away its privileges."
+   },
+   {
+    "anio": 1576,
+    "texto": "Se firma en la ciudad la Pacificación de Gante contra las tropas españolas.",
+    "text": "The Pacification of Ghent is signed in the city against the Spanish troops."
+   },
+   {
+    "anio": 1577,
+    "texto": "Los calvinistas detienen a los nobles católicos y toman el poder.",
+    "text": "The Calvinists arrest the Catholic nobles and take power."
+   },
+   {
+    "anio": 1584,
+    "texto": "Alejandro Farnesio rinde Gante y restablece la religión católica.",
+    "text": "Alexander Farnese forces Ghent to surrender and restores the Catholic religion."
+   }
+  ]
+ },
+ "Obispado de Ösel-Wiek": {
+  "sinEnlace": [
+   "Münster"
+  ],
+  "resumen": "El obispado de Ösel-Wiek reunía la isla de Saaremaa y la costa occidental de Estonia. Los cruzados alemanes lo crearon en 1228, después de someter a los isleños. El obispo residía en Haapsalu y en Kuressaare. El último vendió el país al rey de Dinamarca en 1559.",
+  "summary": "The bishopric of Ösel-Wiek brought together the island of Saaremaa and the western coast of Estonia. The German crusaders created it in 1228, after subduing the islanders. The bishop resided at Haapsalu and Kuressaare. The last one sold the country to the king of Denmark in 1559.",
+  "historia": {
+   "origen": "Los habitantes de la isla, que los alemanes llamaban Ösel, eran marinos y piratas temidos en todo el Báltico. En 1227, un ejército de cruzados cruzó a pie el mar helado y tomó sus fortalezas.",
+   "gobierno": "El obispo gobernaba la mayor parte del país como príncipe del Imperio, y la Orden Teutónica tenía el resto. Los isleños se rebelaron varias veces, la última en 1343. Los castillos de Haapsalu y de Kuressaare recuerdan aquel gobierno.",
+   "desenlace": "El obispo Johannes von Münchhausen vio llegar la guerra de Livonia y vendió sus derechos. Federico II de Dinamarca dio el país a su hermano Magnus. Dinamarca cedió la isla a Suecia en 1645, y Rusia la tomó en 1710."
+  },
+  "history": {
+   "origen": "The inhabitants of the island, which the Germans called Ösel, were sailors and pirates feared throughout the Baltic. In 1227, an army of crusaders crossed the frozen sea on foot and took their fortresses.",
+   "gobierno": "The bishop ruled most of the country as a prince of the Empire, and the Teutonic Order held the rest. The islanders rebelled several times, the last in 1343. The castles of Haapsalu and Kuressaare recall that government.",
+   "desenlace": "Bishop Johannes von Münchhausen saw the Livonian War coming and sold his rights. Frederick II of Denmark gave the country to his brother Magnus. Denmark ceded the island to Sweden in 1645, and Russia took it in 1710."
+  },
+  "evolucion": [
+   {
+    "anio": 1227,
+    "texto": "Los cruzados atraviesan el mar helado y someten la isla de Saaremaa.",
+    "text": "The crusaders cross the frozen sea and subdue the island of Saaremaa."
+   },
+   {
+    "anio": 1228,
+    "texto": "Nace el obispado de las islas y de la costa occidental de Estonia.",
+    "text": "The bishopric of the islands and the western coast of Estonia is born."
+   },
+   {
+    "anio": 1343,
+    "texto": "Los isleños se rebelan contra los alemanes, que tardan dos años en vencerlos.",
+    "text": "The islanders rebel against the Germans, who take two years to defeat them."
+   },
+   {
+    "anio": 1559,
+    "texto": "El último obispo vende sus tierras a Federico II de Dinamarca.",
+    "text": "The last bishop sells his lands to Frederick II of Denmark."
+   },
+   {
+    "anio": 1645,
+    "texto": "Dinamarca cede la isla de Saaremaa a Suecia, después de una guerra.",
+    "text": "Denmark cedes the island of Saaremaa to Sweden, after a war."
+   }
+  ]
+ },
+ "Livonia polaca": {
+  "resumen": "Cuando Livonia se deshizo, en 1561, la mayor parte se sometió al rey de Polonia, que prometió protegerla de Rusia. Suecia conquistó después casi todo el país. Polonia conservó solo el sudeste, Latgalia, que siguió siendo católico y pasó a Rusia en 1772.",
+  "summary": "When Livonia broke up, in 1561, most of it submitted to the king of Poland, who promised to protect it from Russia. Sweden later conquered almost the whole country. Poland kept only the south-east, Latgale, which remained Catholic and passed to Russia in 1772.",
+  "historia": {
+   "origen": "Iván IV de Rusia invadió Livonia en 1558. El último maestre de la Orden, Gotthard Kettler, no podía defenderla. Se convirtió al luteranismo y entregó el país a Segismundo II Augusto, a cambio del ducado de Curlandia.",
+   "gobierno": "El rey respetó la religión protestante y las leyes de los nobles alemanes. Esteban Báthory expulsó a los rusos en 1582. Sus sucesores favorecieron a los católicos, y los jesuitas abrieron colegios en Riga y en Dorpat.",
+   "desenlace": "Gustavo II Adolfo de Suecia tomó Riga en 1621. La paz de Oliva, en 1660, dejó a Polonia únicamente la región de Daugavpils. Aquel resto se llamó Livonia polaca hasta el primer reparto de Polonia."
+  },
+  "history": {
+   "origen": "Ivan IV of Russia invaded Livonia in 1558. The last master of the Order, Gotthard Kettler, could not defend it. He converted to Lutheranism and handed the country to Sigismund II Augustus, in exchange for the duchy of Courland.",
+   "gobierno": "The king respected the Protestant religion and the laws of the German nobles. Stephen Báthory expelled the Russians in 1582. His successors favoured the Catholics, and the Jesuits opened colleges in Riga and Dorpat.",
+   "desenlace": "Gustavus Adolphus of Sweden took Riga in 1621. The peace of Oliva, in 1660, left Poland only the region of Daugavpils. That remnant was called Polish Livonia until the first partition of Poland."
+  },
+  "evolucion": [
+   {
+    "anio": 1558,
+    "texto": "Iván IV invade Livonia y empieza una guerra de veinticinco años.",
+    "text": "Ivan IV invades Livonia and begins a war of twenty-five years."
+   },
+   {
+    "anio": 1561,
+    "texto": "Livonia se somete a Segismundo II Augusto, rey de Polonia.",
+    "text": "Livonia submits to Sigismund II Augustus, king of Poland."
+   },
+   {
+    "anio": 1621,
+    "texto": "Gustavo II Adolfo de Suecia conquista Riga a los polacos.",
+    "text": "Gustavus Adolphus of Sweden conquers Riga from the Poles."
+   },
+   {
+    "anio": 1660,
+    "texto": "La paz de Oliva reconoce a Suecia la mayor parte de Livonia.",
+    "text": "The peace of Oliva recognises Sweden's hold on most of Livonia."
+   },
+   {
+    "anio": 1772,
+    "texto": "Rusia recibe el resto de la Livonia polaca en el primer reparto.",
+    "text": "Russia receives the rest of Polish Livonia in the first partition."
+   }
+  ]
+ },
+ "Reino de Livonia": {
+  "resumen": "El reino de Livonia fue un Estado creado por Iván IV de Rusia durante la guerra de Livonia. En 1570 dio el título de rey a Magnus, un príncipe danés que tenía tierras en la región. El reino nunca llegó a funcionar, y Magnus se pasó a los polacos en 1578.",
+  "summary": "The kingdom of Livonia was a state created by Ivan IV of Russia during the Livonian War. In 1570 he gave the title of king to Magnus, a Danish prince who held lands in the region. The kingdom never came to function, and Magnus went over to the Poles in 1578.",
+  "historia": {
+   "origen": "Magnus, hermano menor de Federico II de Dinamarca, había recibido el obispado de Ösel-Wiek y el de Curlandia. Iván IV vio en él al hombre que podía ganarse a los alemanes de Livonia sin espantarlos.",
+   "gobierno": "El zar lo coronó en Moscú como rey vasallo y lo casó con una sobrina suya, María de Staritsa. Magnus asedió Tallin con tropas rusas y fracasó. Muy pocos nobles lo reconocieron como soberano.",
+   "desenlace": "En 1577, el zar sospechó de él, lo detuvo y le quitó casi todas las ciudades. Magnus huyó y se puso bajo la protección de Esteban Báthory. Murió pobre en Curlandia, en 1583, el mismo año en que acabó la guerra."
+  },
+  "history": {
+   "origen": "Magnus, a younger brother of Frederick II of Denmark, had received the bishoprics of Ösel-Wiek and Courland. Ivan IV saw in him the man who could win over the Germans of Livonia without frightening them away.",
+   "gobierno": "The tsar crowned him in Moscow as a vassal king and married him to a relative of his, Maria of Staritsa. Magnus besieged Tallinn with Russian troops and failed. Very few nobles recognised him as sovereign.",
+   "desenlace": "In 1577, the tsar suspected him, arrested him and took almost all his towns. Magnus fled and placed himself under the protection of Stephen Báthory. He died poor in Courland, in 1583, the same year in which the war ended."
+  },
+  "evolucion": [
+   {
+    "anio": 1560,
+    "texto": "El príncipe danés Magnus llega a Saaremaa para gobernar sus obispados.",
+    "text": "The Danish prince Magnus arrives in Saaremaa to rule his bishoprics."
+   },
+   {
+    "anio": 1570,
+    "texto": "Iván IV proclama en Moscú a Magnus rey de Livonia, vasallo suyo.",
+    "text": "Ivan IV proclaims Magnus king of Livonia in Moscow, as his vassal."
+   },
+   {
+    "anio": 1571,
+    "texto": "Magnus levanta el asedio de Tallin, que defienden los suecos.",
+    "text": "Magnus lifts the siege of Tallinn, which the Swedes are defending."
+   },
+   {
+    "anio": 1578,
+    "texto": "Magnus abandona al zar y reconoce al rey de Polonia.",
+    "text": "Magnus abandons the tsar and recognises the king of Poland."
+   },
+   {
+    "anio": 1583,
+    "texto": "Muere Magnus, y con él desaparece el título de rey de Livonia.",
+    "text": "Magnus dies, and the title of king of Livonia disappears with him."
+   }
+  ]
+ },
+ "Sambios": {
+  "conEnlace": [
+   "OTAK2"
+  ],
+  "resumen": "Los sambios fueron un pueblo prusiano de la península de Sambia, en la costa del Báltico. Eran famosos en toda Europa por el ámbar, que recogían en sus playas. La Orden Teutónica los sometió en 1255 y fundó en su país la ciudad de Königsberg.",
+  "summary": "The Sambians were a Prussian people of the peninsula of Sambia, on the Baltic coast. They were famous throughout Europe for amber, which they gathered on their beaches. The Teutonic Order subdued them in 1255 and founded the city of Königsberg in their country.",
+  "historia": {
+   "origen": "Los prusianos no formaban un solo Estado. Vivían repartidos en una docena de tierras, con aldeas pequeñas y dispersas. Los sambios eran de los más ricos y numerosos, gracias al comercio del ámbar con los vikingos.",
+   "gobierno": "El misionero Adalberto de Praga murió en Prusia en 997. Los daneses atacaron la península varias veces. Cada comarca tenía sus propios jefes, y las decisiones importantes se tomaban en asambleas.",
+   "desenlace": "Otakar II de Bohemia dirigió la campaña que venció a los sambios. Muchos nobles aceptaron el bautismo y conservaron sus tierras. La lengua prusiana se habló en la península hasta finales del siglo XVII."
+  },
+  "history": {
+   "origen": "The Prussians did not form a single state. They lived spread over a dozen lands, in small, scattered villages. The Sambians were among the richest and most numerous, thanks to the amber trade with the Vikings.",
+   "gobierno": "The missionary Adalbert of Prague died in Prussia in 997. The Danes attacked the peninsula several times. Each district had its own chiefs, and important decisions were taken in assemblies.",
+   "desenlace": "Ottokar II of Bohemia led the campaign that defeated the Sambians. Many nobles accepted baptism and kept their lands. The Prussian language was spoken on the peninsula until the end of the 17th century."
+  },
+  "evolucion": [
+   {
+    "anio": 997,
+    "texto": "Adalberto de Praga muere a manos de los prusianos durante su misión.",
+    "text": "Adalbert of Prague dies at the hands of the Prussians during his mission."
+   },
+   {
+    "anio": 1255,
+    "texto": "Otakar II de Bohemia y la Orden Teutónica conquistan Sambia.",
+    "text": "Ottokar II of Bohemia and the Teutonic Order conquer Sambia."
+   },
+   {
+    "anio": 1260,
+    "texto": "Los sambios se unen a la gran rebelión de los prusianos contra la Orden.",
+    "text": "The Sambians join the great rebellion of the Prussians against the Order."
+   },
+   {
+    "anio": 1326,
+    "texto": "Pedro de Dusburgo describe a los prusianos en su crónica de la conquista.",
+    "text": "Peter of Dusburg describes the Prussians in his chronicle of the conquest."
+   }
+  ]
+ },
+ "Bulgaria del Volga": {
+  "resumen": "La Bulgaria del Volga fue un Estado de comerciantes y campesinos en la unión del Volga y el Kama. Lo fundó un pueblo turco emparentado con los búlgaros del Danubio. Adoptó el islam en 922 y se enriqueció con las pieles, hasta que los mongoles lo destruyeron en 1236.",
+  "summary": "Volga Bulgaria was a state of traders and farmers at the meeting of the Volga and the Kama. It was founded by a Turkic people related to the Bulgars of the Danube. It adopted Islam in 922 and grew rich from furs, until the Mongols destroyed it in 1236.",
+  "historia": {
+   "origen": "Los búlgaros vivían al norte del mar Negro. Cuando los jázaros los vencieron, en el siglo VII, una parte marchó hacia el Danubio y otra subió por el Volga. Allí sometieron a pueblos de lengua ugrofinesa y se hicieron sedentarios.",
+   "gobierno": "El rey Almish pidió al califa de Bagdad maestros y constructores. Ibn Fadlán, uno de los enviados, dejó un relato famoso del viaje. La ciudad de Bolgar era un gran mercado de pieles, de miel y de esclavos.",
+   "desenlace": "Los búlgaros vencieron a los mongoles en su primera llegada, en 1223. Batu volvió con un ejército mucho mayor y arrasó las ciudades. El país quedó en la Horda de Oro y después en el kanato de Kazán."
+  },
+  "history": {
+   "origen": "The Bulgars lived north of the Black Sea. When the Khazars defeated them, in the 7th century, one part marched towards the Danube and another went up the Volga. There they subdued peoples of Finno-Ugric language and became settled.",
+   "gobierno": "King Almish asked the caliph of Baghdad for teachers and builders. Ibn Fadlan, one of the envoys, left a famous account of the journey. The city of Bolghar was a great market of furs, honey and slaves.",
+   "desenlace": "The Bulgars defeated the Mongols on their first arrival, in 1223. Batu returned with a much larger army and razed the cities. The country was left in the Golden Horde and later in the khanate of Kazan."
+  },
+  "evolucion": [
+   {
+    "anio": 922,
+    "texto": "El rey Almish recibe a los enviados del califa y adopta el islam.",
+    "text": "King Almish receives the caliph's envoys and adopts Islam."
+   },
+   {
+    "anio": 985,
+    "texto": "Vladímir I de Kiev ataca a los búlgaros y firma después la paz.",
+    "text": "Vladimir I of Kiev attacks the Bulgars and then makes peace."
+   },
+   {
+    "anio": 1223,
+    "texto": "Los búlgaros derrotan a los mongoles que vuelven de la estepa rusa.",
+    "text": "The Bulgars defeat the Mongols returning from the Russian steppe."
+   },
+   {
+    "anio": 1236,
+    "texto": "Batu conquista el país y destruye la ciudad de Bolgar.",
+    "text": "Batu conquers the country and destroys the city of Bolghar."
+   },
+   {
+    "anio": 1438,
+    "texto": "El país forma parte por estos años del nuevo kanato de Kazán.",
+    "text": "The country is part of the new khanate of Kazan around this time."
+   }
+  ]
+ },
+ "Tonnerre": {
+  "sinEnlace": [
+   "Clermont",
+   "Clermonts"
+  ],
+  "conEnlace": [
+   "CARLOS1ANJ",
+   "LUIS14FRA"
+  ],
+  "resumen": "Tonnerre, en el norte de Borgoña, fue la capital de un condado que pasó por muchas familias. Una de sus señoras, Margarita de Borgoña, viuda de Carlos I de Anjou, fundó allí en 1293 un gran hospital que aún existe. En el siglo XVII lo compró Louvois, ministro de Luis XIV.",
+  "summary": "Tonnerre, in northern Burgundy, was the capital of a county that passed through many families. One of its ladies, Margaret of Burgundy, the widow of Charles I of Anjou, founded a great hospital there in 1293 that still exists. In the 17th century it was bought by Louvois, minister of Louis XIV.",
+  "historia": {
+   "origen": "El condado se formó en el siglo X y estuvo mucho tiempo unido a los de Nevers y Auxerre. Los vecinos de Tonnerre consiguieron en 1174 una carta que reconocía sus libertades.",
+   "gobierno": "Margarita de Borgoña, que había sido reina de Sicilia, se retiró a Tonnerre al quedar viuda. Construyó el hospital de Notre-Dame des Fontenilles, con una sala inmensa para los enfermos, y vivió junto a él hasta su muerte.",
+   "desenlace": "El condado pasó a los Chalon y después a los Clermont, que levantaron cerca el palacio de Ancy-le-Franc. El marqués de Louvois lo compró en 1684. Sus descendientes lo conservaron hasta la Revolución francesa."
+  },
+  "history": {
+   "origen": "The county took shape in the 10th century and was for a long time joined to those of Nevers and Auxerre. The townspeople of Tonnerre obtained in 1174 a charter that recognised their liberties.",
+   "gobierno": "Margaret of Burgundy, who had been queen of Sicily, withdrew to Tonnerre on being widowed. She built the hospital of Notre-Dame des Fontenilles, with an immense hall for the sick, and lived beside it until her death.",
+   "desenlace": "The county passed to the Chalons and then to the Clermonts, who built the palace of Ancy-le-Franc nearby. The marquis of Louvois bought it in 1684. His descendants kept it until the French Revolution."
+  },
+  "evolucion": [
+   {
+    "anio": 1174,
+    "texto": "Los vecinos de Tonnerre reciben una carta que reconoce sus libertades.",
+    "text": "The townspeople of Tonnerre receive a charter recognising their liberties."
+   },
+   {
+    "anio": 1293,
+    "texto": "Margarita de Borgoña, reina viuda de Sicilia, funda el gran hospital.",
+    "text": "Margaret of Burgundy, dowager queen of Sicily, founds the great hospital."
+   },
+   {
+    "anio": 1684,
+    "texto": "El marqués de Louvois, ministro de Luis XIV, compra el condado.",
+    "text": "The marquis of Louvois, minister of Louis XIV, buys the county."
+   },
+   {
+    "anio": 1814,
+    "texto": "Las tropas austríacas bombardean y saquean la ciudad.",
+    "text": "Austrian troops bombard and sack the town."
+   }
+  ]
+ },
+ "Vizcondado de Limoges": {
+  "conEnlace": [
+   "ENRIQ4FRA",
+   "HENRY2ING"
+  ],
+  "resumen": "El vizcondado de Limoges fue uno de los señoríos más grandes del Lemosín. Los vizcondes compartían la ciudad con el obispo y con la abadía de San Marcial. Pasó por herencia a los duques de Bretaña y a los Albret, y Enrique IV lo unió a la Corona de Francia en 1607.",
+  "summary": "The viscounty of Limoges was one of the largest lordships in Limousin. The viscounts shared the city with the bishop and the abbey of Saint Martial. It passed by inheritance to the dukes of Brittany and the Albrets, and Henry IV joined it to the Crown of France in 1607.",
+  "historia": {
+   "origen": "Los primeros vizcondes gobernaron en el siglo X como delegados de los duques de Aquitania. Limoges estaba formada por dos ciudades con murallas propias: la del obispo y la del castillo, donde mandaban el abad y el vizconde.",
+   "gobierno": "El matrimonio de Leonor de Aquitania con Enrique II de Inglaterra puso el país bajo los reyes ingleses. Los vizcondes se rebelaron contra ellos. Ricardo I murió en 1199 de una herida recibida en el asedio de Châlus, un castillo del vizconde.",
+   "desenlace": "En 1370, el Príncipe Negro tomó y saqueó la ciudad del obispo, que se había pasado a los franceses. El vizcondado llegó después a los Albret, reyes de Navarra. Al subir al trono Enrique IV, se incorporó a la Corona."
+  },
+  "history": {
+   "origen": "The first viscounts ruled in the 10th century as delegates of the dukes of Aquitaine. Limoges was made up of two towns with walls of their own: that of the bishop and that of the castle, where the abbot and the viscount ruled.",
+   "gobierno": "The marriage of Eleanor of Aquitaine to Henry II of England placed the country under the English kings. The viscounts rebelled against them. Richard I died in 1199 of a wound received at the siege of Châlus, a castle of the viscount.",
+   "desenlace": "In 1370, the Black Prince took and sacked the bishop's town, which had gone over to the French. The viscounty later came to the Albrets, kings of Navarre. When Henry IV came to the throne, it was joined to the Crown."
+  },
+  "evolucion": [
+   {
+    "anio": 1152,
+    "texto": "Leonor de Aquitania se casa con el futuro Enrique II de Inglaterra.",
+    "text": "Eleanor of Aquitaine marries the future Henry II of England."
+   },
+   {
+    "anio": 1199,
+    "texto": "Ricardo I de Inglaterra muere de una herida recibida en Châlus.",
+    "text": "Richard I of England dies of a wound received at Châlus."
+   },
+   {
+    "anio": 1370,
+    "texto": "El Príncipe Negro toma por asalto la ciudad del obispo de Limoges.",
+    "text": "The Black Prince storms the town of the bishop of Limoges."
+   },
+   {
+    "anio": 1371,
+    "texto": "La ciudad del castillo se somete también al rey de Francia.",
+    "text": "The castle town also submits to the king of France."
+   },
+   {
+    "anio": 1607,
+    "texto": "Enrique IV une el vizcondado de Limoges a la Corona de Francia.",
+    "text": "Henry IV joins the viscounty of Limoges to the Crown of France."
+   }
+  ]
+ },
+ "Vizcondado de Turena": {
+  "sinEnlace": [
+   "Turena",
+   "Turenne",
+   "Beaufort",
+   "Beauforts"
+  ],
+  "conEnlace": [
+   "LUIS15FRA"
+  ],
+  "resumen": "Los vizcondes de Turena, en el sur del Lemosín, fueron señores casi independientes hasta el siglo XVIII. No pagaban impuestos al rey, acuñaban moneda y reunían su propia asamblea. El más famoso fue el mariscal Turenne. Luis XV compró el vizcondado en 1738.",
+  "summary": "The viscounts of Turenne, in southern Limousin, were almost independent lords until the 18th century. They paid no taxes to the king, minted coins and gathered their own assembly. The most famous was Marshal Turenne. Louis XV bought the viscounty in 1738.",
+  "historia": {
+   "origen": "El castillo de Turenne se levanta sobre una roca, entre el Lemosín y el Quercy. Los primeros vizcondes aparecen en el siglo X. Varios de ellos fueron a las cruzadas y gobernaron un territorio con cientos de aldeas.",
+   "gobierno": "Los reyes de Francia y de Inglaterra les reconocieron grandes privilegios para ganar su apoyo. El vizcondado pasó a los Comminges, a los Beaufort, que eran la familia de los papas Clemente VI y Gregorio XI, y por fin a los La Tour.",
+   "desenlace": "Los La Tour fueron también duques de Bouillon y apoyaron a los protestantes. El último vizconde estaba lleno de deudas y vendió su Estado al rey. Los habitantes empezaron entonces a pagar los mismos impuestos que los demás."
+  },
+  "history": {
+   "origen": "The castle of Turenne stands on a rock, between Limousin and Quercy. The first viscounts appear in the 10th century. Several of them went on the crusades and ruled a territory with hundreds of villages.",
+   "gobierno": "The kings of France and England recognised great privileges for them in order to win their support. The viscounty passed to the Comminges, to the Beauforts, who were the family of the popes Clement VI and Gregory XI, and finally to the La Tours.",
+   "desenlace": "The La Tours were also dukes of Bouillon and supported the Protestants. The last viscount was deep in debt and sold his state to the king. The inhabitants then began to pay the same taxes as everyone else."
+  },
+  "evolucion": [
+   {
+    "anio": 1096,
+    "texto": "El vizconde Raimundo I participa por estos años en la primera cruzada.",
+    "text": "Viscount Raymond I takes part in the First Crusade around this time."
+   },
+   {
+    "anio": 1350,
+    "texto": "Guillermo Roger de Beaufort, sobrino de un papa, compra el vizcondado.",
+    "text": "William Roger of Beaufort, the nephew of a pope, buys the viscounty."
+   },
+   {
+    "anio": 1444,
+    "texto": "El vizcondado pasa por matrimonio a la familia La Tour.",
+    "text": "The viscounty passes by marriage to the La Tour family."
+   },
+   {
+    "anio": 1738,
+    "texto": "Luis XV compra el vizcondado y acaba con sus privilegios.",
+    "text": "Louis XV buys the viscounty and puts an end to its privileges."
+   }
+  ]
+ },
+ "Hesse-Rheinfels": {
+  "sinEnlace": [
+   "Felipe II",
+   "Philip II",
+   "Felipe I",
+   "Philip I"
+  ],
+  "conEnlace": [
+   "LUIS14FRA"
+  ],
+  "resumen": "Hesse-Rheinfels fue un pequeño landgraviato a orillas del Rin, alrededor del castillo de Rheinfels. Nació en 1567, cuando Felipe I de Hesse repartió sus Estados entre sus cuatro hijos. Duró solo dieciséis años en su primera etapa y volvió a separarse de Kassel en el siglo XVII.",
+  "summary": "Hesse-Rheinfels was a small landgraviate on the banks of the Rhine, around the castle of Rheinfels. It was born in 1567, when Philip I of Hesse divided his states among his four sons. It lasted only sixteen years in its first period and separated again from Kassel in the 17th century.",
+  "historia": {
+   "origen": "El castillo de Rheinfels, sobre Sankt Goar, había sido de los condes de Katzenelnbogen, que cobraban allí un peaje a los barcos. Los landgraves de Hesse heredaron sus tierras en 1479.",
+   "gobierno": "Felipe II de Hesse-Rheinfels recibió esta parte de la herencia de su padre. Murió sin hijos en 1583, y sus hermanos se repartieron las tierras. El castillo quedó en manos de los landgraves de Kassel.",
+   "desenlace": "En el siglo XVII, una rama menor de Kassel tomó de nuevo el nombre de Rheinfels. El landgrave Ernesto se hizo católico en 1652. En 1692, la fortaleza resistió a un gran ejército de Luis XIV."
+  },
+  "history": {
+   "origen": "The castle of Rheinfels, above Sankt Goar, had belonged to the counts of Katzenelnbogen, who collected a toll from ships there. The landgraves of Hesse inherited their lands in 1479.",
+   "gobierno": "Philip II of Hesse-Rheinfels received this part of his father's inheritance. He died without children in 1583, and his brothers divided the lands. The castle was left in the hands of the landgraves of Kassel.",
+   "desenlace": "In the 17th century, a junior branch of Kassel again took the name of Rheinfels. The landgrave Ernest became a Catholic in 1652. In 1692, the fortress withstood a great army of Louis XIV."
+  },
+  "evolucion": [
+   {
+    "anio": 1479,
+    "texto": "Los landgraves de Hesse heredan el condado de Katzenelnbogen.",
+    "text": "The landgraves of Hesse inherit the county of Katzenelnbogen."
+   },
+   {
+    "anio": 1567,
+    "texto": "Muere Felipe I de Hesse, y su hijo Felipe recibe Rheinfels.",
+    "text": "Philip I of Hesse dies, and his son Philip receives Rheinfels."
+   },
+   {
+    "anio": 1583,
+    "texto": "Muere sin hijos Felipe II, y sus hermanos se reparten las tierras.",
+    "text": "Philip II dies without children, and his brothers divide the lands."
+   },
+   {
+    "anio": 1652,
+    "texto": "El landgrave Ernesto de Hesse-Rheinfels se convierte al catolicismo.",
+    "text": "The landgrave Ernest of Hesse-Rheinfels converts to Catholicism."
+   },
+   {
+    "anio": 1692,
+    "texto": "El castillo de Rheinfels resiste el asedio de un ejército francés.",
+    "text": "The castle of Rheinfels withstands the siege of a French army."
+   }
+  ]
+ },
+ "Hesse · herencia de Marburgo disputada": {
+  "resumen": "En 1604 murió sin hijos Luis IV, landgrave de Hesse-Marburgo. Sus sobrinos de Kassel y de Darmstadt se disputaron la herencia durante más de cuarenta años. La pelea enfrentó a un príncipe calvinista con otro luterano y se mezcló con la guerra de los Treinta Años.",
+  "summary": "In 1604 Louis IV, landgrave of Hesse-Marburg, died without children. His nephews of Kassel and Darmstadt disputed the inheritance for more than forty years. The quarrel set a Calvinist prince against a Lutheran one and became mixed up with the Thirty Years' War.",
+  "historia": {
+   "origen": "Luis IV era hijo de Felipe I de Hesse y había recibido Marburgo y el Alto Hesse en 1567. En su testamento dejó la mitad a cada sobrino, con la condición de que el país siguiera siendo luterano.",
+   "gobierno": "Mauricio de Hesse-Kassel introdujo el calvinismo en Marburgo. Los profesores luteranos de la universidad se marcharon a Giessen, donde Luis V de Darmstadt fundó otra. El tribunal del Imperio dio la razón a Darmstadt en 1623.",
+   "desenlace": "Kassel se alió con Suecia y con Francia, y Darmstadt, con el emperador. En 1645, la landgravina Amalia Isabel de Kassel atacó a sus parientes. El acuerdo de 1648 dejó Marburgo a Kassel, y Giessen, a Darmstadt."
+  },
+  "history": {
+   "origen": "Louis IV was a son of Philip I of Hesse and had received Marburg and Upper Hesse in 1567. In his will he left half to each nephew, on condition that the country should remain Lutheran.",
+   "gobierno": "Maurice of Hesse-Kassel introduced Calvinism in Marburg. The Lutheran professors of the university left for Giessen, where Louis V of Darmstadt founded another. The court of the Empire ruled in favour of Darmstadt in 1623.",
+   "desenlace": "Kassel allied with Sweden and France, and Darmstadt with the emperor. In 1645, the landgravine Amalie Elisabeth of Kassel attacked her relatives. The agreement of 1648 left Marburg to Kassel, and Giessen to Darmstadt."
+  },
+  "evolucion": [
+   {
+    "anio": 1604,
+    "texto": "Muere sin hijos Luis IV, y sus sobrinos se reparten el Alto Hesse.",
+    "text": "Louis IV dies without children, and his nephews divide Upper Hesse."
+   },
+   {
+    "anio": 1607,
+    "texto": "Luis V de Darmstadt funda la universidad luterana de Giessen.",
+    "text": "Louis V of Darmstadt founds the Lutheran University of Giessen."
+   },
+   {
+    "anio": 1623,
+    "texto": "Un tribunal del Imperio concede toda la herencia a Hesse-Darmstadt.",
+    "text": "A court of the Empire awards the whole inheritance to Hesse-Darmstadt."
+   },
+   {
+    "anio": 1645,
+    "texto": "Hesse-Kassel empieza una guerra para recuperar la ciudad de Marburgo.",
+    "text": "Hesse-Kassel begins a war to recover the city of Marburg."
+   },
+   {
+    "anio": 1648,
+    "texto": "Las dos ramas firman la paz y se reparten definitivamente el país.",
+    "text": "The two branches make peace and divide the country for good."
+   }
+  ]
+ },
+ "Señoríos de las Cícladas": {
+  "resumen": "Las islas Cícladas quedaron divididas, después de la cuarta cruzada, entre varias familias venecianas. Los Sanudo tenían Naxos y se consideraban señores de todas. Otras familias, como los Ghisi, los Querini y los Barozzi, gobernaban islas propias, muchas veces en guerra con sus vecinos.",
+  "summary": "After the Fourth Crusade, the Cyclades were divided among several Venetian families. The Sanudos held Naxos and considered themselves lords of them all. Other families, such as the Ghisis, the Querinis and the Barozzis, ruled islands of their own, often at war with their neighbours.",
+  "historia": {
+   "origen": "Marco Sanudo conquistó el archipiélago en 1207 con ocho galeras y un grupo de aventureros. Marino Dandolo recibió Andros, los hermanos Ghisi, Tinos y Mykonos, y los Barozzi, Santorini.",
+   "gobierno": "Cada señor vivía en un castillo y cobraba rentas a los campesinos griegos. Los conflictos por la herencia de las islas llegaban a los tribunales de Venecia. Los piratas y los turcos saqueaban las costas y se llevaban cautivos a los habitantes.",
+   "desenlace": "Los otomanos impusieron un tributo a los señores en 1537 y los fueron expulsando. Tinos fue la última en caer: Venecia la conservó hasta 1715. Muchas familias católicas siguieron viviendo en las islas."
+  },
+  "history": {
+   "origen": "Marco Sanudo conquered the archipelago in 1207 with eight galleys and a group of adventurers. Marino Dandolo received Andros, the Ghisi brothers Tinos and Mykonos, and the Barozzis Santorini.",
+   "gobierno": "Each lord lived in a castle and collected rents from the Greek peasants. Conflicts over the inheritance of the islands reached the courts of Venice. Pirates and Turks plundered the coasts and carried off the inhabitants as captives.",
+   "desenlace": "The Ottomans imposed a tribute on the lords in 1537 and gradually expelled them. Tinos was the last to fall: Venice kept it until 1715. Many Catholic families went on living in the islands."
+  },
+  "evolucion": [
+   {
+    "anio": 1207,
+    "texto": "Marco Sanudo y sus compañeros se reparten las islas del archipiélago.",
+    "text": "Marco Sanudo and his companions divide the islands of the archipelago."
+   },
+   {
+    "anio": 1384,
+    "texto": "Pietro Zeno recibe el gobierno de Andros, que su familia tendrá un siglo.",
+    "text": "Pietro Zeno receives the government of Andros, which his family will hold for a century."
+   },
+   {
+    "anio": 1537,
+    "texto": "Barbarroja saquea las Cícladas y obliga a sus señores a pagar tributo.",
+    "text": "Barbarossa plunders the Cyclades and forces their lords to pay tribute."
+   },
+   {
+    "anio": 1566,
+    "texto": "El sultán acaba con el ducado de Naxos y ocupa la mayoría de las islas.",
+    "text": "The sultan puts an end to the duchy of Naxos and occupies most of the islands."
+   },
+   {
+    "anio": 1715,
+    "texto": "Los otomanos toman Tinos, la última isla que quedaba a Venecia.",
+    "text": "The Ottomans take Tinos, the last island left to Venice."
+   }
+  ]
+ },
+ "Emirato artúquida de Harput": {
+  "resumen": "Harput fue una fortaleza de la alta Mesopotamia, sobre una roca que domina la llanura del Éufrates. Los artúquidas, una familia turca, la gobernaron en el siglo XII. En ella estuvo preso Balduino II de Jerusalén, y unos soldados armenios intentaron rescatarlo por sorpresa.",
+  "summary": "Harput was a fortress in upper Mesopotamia, on a rock that dominates the plain of the Euphrates. The Artuqids, a Turkish family, ruled it in the 12th century. Baldwin II of Jerusalem was held prisoner there, and a group of Armenian soldiers tried to rescue him by surprise.",
+  "historia": {
+   "origen": "La ciudad tenía un nombre armenio, Kharberd. Los árabes la conquistaron en los primeros tiempos del islam, y los bizantinos la recuperaron en el siglo X. Los turcos llegaron después de la batalla de Mantzikert.",
+   "gobierno": "El emir Balak, de la familia de Artuq, hizo de Harput la base de sus guerras contra los cruzados. En 1123 capturó al rey de Jerusalén. Una rama de la familia formó allí un pequeño Estado a finales del siglo XII.",
+   "desenlace": "El sultán selyúcida de Rum conquistó la fortaleza en 1234 y acabó con los artúquidas de Harput. Tuvo después varios señores turcomanos. Los otomanos la dominaron desde comienzos del siglo XVI."
+  },
+  "history": {
+   "origen": "The city had an Armenian name, Kharberd. The Arabs conquered it in the early days of Islam, and the Byzantines recovered it in the 10th century. The Turks arrived after the battle of Manzikert.",
+   "gobierno": "The emir Balak, of the family of Artuq, made Harput the base of his wars against the crusaders. In 1123 he captured the king of Jerusalem. A branch of the family formed a small state there at the end of the 12th century.",
+   "desenlace": "The Seljuk sultan of Rum conquered the fortress in 1234 and put an end to the Artuqids of Harput. It then had several Turkmen lords. The Ottomans ruled it from the beginning of the 16th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1113,
+    "texto": "El emir Balak, de la familia de Artuq, domina por estos años Harput.",
+    "text": "The emir Balak, of the family of Artuq, controls Harput around this time."
+   },
+   {
+    "anio": 1123,
+    "texto": "Balduino II de Jerusalén queda prisionero en la fortaleza.",
+    "text": "Baldwin II of Jerusalem is held prisoner in the fortress."
+   },
+   {
+    "anio": 1185,
+    "texto": "Una rama de los artúquidas forma su propio Estado en Harput.",
+    "text": "A branch of the Artuqids forms its own state in Harput."
+   },
+   {
+    "anio": 1234,
+    "texto": "El sultán de Rum conquista la ciudad y expulsa a los artúquidas.",
+    "text": "The sultan of Rum conquers the city and expels the Artuqids."
+   },
+   {
+    "anio": 1516,
+    "texto": "Los otomanos incorporan Harput durante la guerra contra Persia.",
+    "text": "The Ottomans incorporate Harput during the war against Persia."
+   }
+  ]
+ },
+ "Emirato de Bitlis": {
+  "resumen": "Bitlis, al sudoeste del lago Van, fue la capital de un emirato kurdo. Sus príncipes dominaban uno de los pasos entre Armenia y Mesopotamia. Obedecieron unas veces a los otomanos y otras a los persas, y se mantuvieron casi independientes hasta el siglo XIX.",
+  "summary": "Bitlis, south-west of Lake Van, was the capital of a Kurdish emirate. Its princes controlled one of the passes between Armenia and Mesopotamia. They sometimes obeyed the Ottomans and sometimes the Persians, and remained almost independent until the 19th century.",
+  "historia": {
+   "origen": "La ciudad está en un valle estrecho del Tauro, bajo un castillo medieval. Los príncipes, de la tribu de los rojaki, la gobernaban al final de la Edad Media. En ella vivían kurdos, armenios, sirios y turcos.",
+   "gobierno": "En 1514, el príncipe de Bitlis apoyó al sultán Selim I contra los persas y conservó su Estado. Uno de sus descendientes, Sharaf Khan, escribió en 1597 la primera historia de los kurdos, en lengua persa.",
+   "desenlace": "El viajero Evliya Çelebi visitó en el siglo XVII la corte y su gran biblioteca. El gobierno otomano quiso acabar en el siglo XIX con los príncipes kurdos y ocupó definitivamente Bitlis en 1849."
+  },
+  "history": {
+   "origen": "The city lies in a narrow valley of the Taurus, beneath a medieval castle. The princes, of the Rojaki tribe, ruled it at the end of the Middle Ages. Kurds, Armenians, Syrians and Turks lived there.",
+   "gobierno": "In 1514, the prince of Bitlis supported the sultan Selim I against the Persians and kept his state. One of his descendants, Sharaf Khan, wrote in 1597 the first history of the Kurds, in the Persian language.",
+   "desenlace": "The traveller Evliya Çelebi visited the court and its great library in the 17th century. The Ottoman government sought in the 19th century to put an end to the Kurdish princes and occupied Bitlis for good in 1849."
+  },
+  "evolucion": [
+   {
+    "anio": 1514,
+    "texto": "El príncipe de Bitlis se alía con Selim I en la guerra contra Persia.",
+    "text": "The prince of Bitlis allies with Selim I in the war against Persia."
+   },
+   {
+    "anio": 1597,
+    "texto": "Sharaf Khan de Bitlis termina su historia de los príncipes kurdos.",
+    "text": "Sharaf Khan of Bitlis finishes his history of the Kurdish princes."
+   },
+   {
+    "anio": 1655,
+    "texto": "El gobernador otomano de Van ataca la ciudad y expulsa a su príncipe.",
+    "text": "The Ottoman governor of Van attacks the city and expels its prince."
+   },
+   {
+    "anio": 1849,
+    "texto": "El gobierno otomano suprime el emirato y nombra a sus propios funcionarios.",
+    "text": "The Ottoman government abolishes the emirate and appoints its own officials."
+   }
+  ]
+ },
+ "Ibelin": {
+  "conEnlace": [
+   "SALADIN",
+   "FED2HOH"
+  ],
+  "resumen": "Ibelin fue un castillo del reino de Jerusalén, cerca de Jaffa, y dio nombre a la familia más influyente de los Estados cruzados. Balián de Ibelin defendió Jerusalén contra Saladino en 1187. Sus descendientes se instalaron en Chipre y dirigieron la política de la isla.",
+  "summary": "Ibelin was a castle in the kingdom of Jerusalem, near Jaffa, and gave its name to the most influential family in the crusader states. Balian of Ibelin defended Jerusalem against Saladin in 1187. His descendants settled in Cyprus and directed the politics of the island.",
+  "historia": {
+   "origen": "El rey Fulco levantó el castillo en 1141, en el lugar de la antigua Yabneh, para vigilar a los egipcios de Ascalón. Se lo dio a Balián, un caballero de origen dudoso que había servido bien en Jaffa.",
+   "gobierno": "Los hijos de Balián se casaron con herederas ricas y reunieron Ramla, Mirabel y Nablus. El más joven, llamado también Balián, se casó con María Comnena, viuda del rey Amalarico I de Jerusalén.",
+   "desenlace": "Saladino tomó Ibelin en 1187, y la familia no lo recuperó hasta mucho después. Juan de Ibelin, señor de Beirut, encabezó a los nobles contra Federico II. Los mamelucos ocuparon el lugar a mediados del siglo XIII."
+  },
+  "history": {
+   "origen": "King Fulk built the castle in 1141, on the site of ancient Yavne, to watch the Egyptians of Ascalon. He gave it to Balian, a knight of doubtful origin who had served well at Jaffa.",
+   "gobierno": "Balian's sons married rich heiresses and brought together Ramla, Mirabel and Nablus. The youngest, also called Balian, married Maria Komnene, the widow of King Amalric I of Jerusalem.",
+   "desenlace": "Saladin took Ibelin in 1187, and the family did not recover it until much later. John of Ibelin, lord of Beirut, led the nobles against Frederick II. The Mamluks occupied the place in the middle of the 13th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1141,
+    "texto": "El rey Fulco de Jerusalén construye el castillo y se lo da a Balián.",
+    "text": "King Fulk of Jerusalem builds the castle and gives it to Balian."
+   },
+   {
+    "anio": 1177,
+    "texto": "Balián, el hijo menor, se casa con la reina viuda María Comnena.",
+    "text": "Balian, the youngest son, marries the dowager queen Maria Komnene."
+   },
+   {
+    "anio": 1187,
+    "texto": "Balián de Ibelin negocia con Saladino la rendición de Jerusalén.",
+    "text": "Balian of Ibelin negotiates the surrender of Jerusalem with Saladin."
+   },
+   {
+    "anio": 1232,
+    "texto": "Los Ibelin derrotan en Chipre a los partidarios de Federico II.",
+    "text": "The Ibelins defeat the supporters of Frederick II in Cyprus."
+   }
+  ]
+ },
+ "Nablus": {
+  "conEnlace": [
+   "SALADIN"
+  ],
+  "resumen": "Nablus, en el centro de Palestina, fue una de las ciudades principales del reino de Jerusalén. Perteneció casi siempre a los reyes, que la dieron a veces a las reinas viudas. Los cruzados la ocuparon en 1099 sin luchar y la perdieron en 1187 frente a Saladino.",
+  "summary": "Nablus, in the centre of Palestine, was one of the main cities of the kingdom of Jerusalem. It almost always belonged to the kings, who sometimes gave it to the dowager queens. The crusaders occupied it in 1099 without fighting and lost it in 1187 to Saladin.",
+  "historia": {
+   "origen": "La fundó el emperador Vespasiano con el nombre de Flavia Neápolis, junto a la antigua Siquem. Los samaritanos la consideran su centro religioso. Los árabes la conquistaron en el siglo VII y le dieron su nombre actual.",
+   "gobierno": "Tancredo la recibió al poco de tomar Jerusalén. En 1120 se reunió allí un concilio que aprobó algunas de las primeras leyes del reino. Vivían en ella musulmanes, samaritanos, cristianos orientales y francos.",
+   "desenlace": "La reina Melisenda se retiró a Nablus cuando la venció su hijo, Balduino III. La viuda de Amalarico I la llevó después a Balián de Ibelin. Tras la batalla de Hattin, la ciudad se rindió a los musulmanes."
+  },
+  "history": {
+   "origen": "The emperor Vespasian founded it under the name of Flavia Neapolis, beside ancient Shechem. The Samaritans regard it as their religious centre. The Arabs conquered it in the 7th century and gave it its present name.",
+   "gobierno": "Tancred received it shortly after the capture of Jerusalem. In 1120 a council met there that approved some of the first laws of the kingdom. Muslims, Samaritans, Eastern Christians and Franks lived in it.",
+   "desenlace": "Queen Melisende withdrew to Nablus when her son, Baldwin III, defeated her. The widow of Amalric I later brought it to Balian of Ibelin. After the battle of Hattin, the city surrendered to the Muslims."
+  },
+  "evolucion": [
+   {
+    "anio": 1099,
+    "texto": "Los cruzados ocupan Nablus sin luchar, después de tomar Jerusalén.",
+    "text": "The crusaders occupy Nablus without fighting, after taking Jerusalem."
+   },
+   {
+    "anio": 1120,
+    "texto": "Un concilio reunido en la ciudad aprueba leyes para todo el reino.",
+    "text": "A council meeting in the city approves laws for the whole kingdom."
+   },
+   {
+    "anio": 1152,
+    "texto": "Melisenda pierde el gobierno y recibe Nablus para vivir en ella.",
+    "text": "Melisende loses the government and receives Nablus to live in."
+   },
+   {
+    "anio": 1187,
+    "texto": "Nablus se rinde a las tropas de Saladino después de Hattin.",
+    "text": "Nablus surrenders to Saladin's troops after Hattin."
+   }
+  ]
+ },
+ "Orden Teutónica en Mergentheim": {
+  "conEnlace": [
+   "NAPOLEON1"
+  ],
+  "resumen": "Mergentheim, en Franconia, fue la capital de la Orden Teutónica después de que esta perdiera Prusia. Los grandes maestres residieron allí desde el siglo XVI y gobernaron un pequeño Estado repartido por el sur de Alemania. Napoleón lo suprimió en 1809.",
+  "summary": "Mergentheim, in Franconia, was the capital of the Teutonic Order after it lost Prussia. The grand masters resided there from the 16th century and ruled a small state scattered across southern Germany. Napoleon abolished it in 1809.",
+  "historia": {
+   "origen": "La Orden tenía casas en Mergentheim desde el siglo XIII, regaladas por los señores de Hohenlohe. En 1525, el gran maestre Alberto de Brandeburgo se hizo luterano y convirtió Prusia en un ducado para su familia.",
+   "gobierno": "Los caballeros que siguieron siendo católicos se reunieron alrededor del maestre de Alemania, que tomó también el título de gran maestre. El castillo de Mergentheim fue su residencia. Muchos de los grandes maestres fueron archiduques de Austria.",
+   "desenlace": "La Orden ayudó a los emperadores en las guerras contra los otomanos. Al perder sus tierras, que pasaron al rey de Württemberg, se refugió en Austria. Hoy es una orden religiosa con sede en Viena."
+  },
+  "history": {
+   "origen": "The Order had houses at Mergentheim from the 13th century, given by the lords of Hohenlohe. In 1525, the grand master Albert of Brandenburg became a Lutheran and turned Prussia into a duchy for his family.",
+   "gobierno": "The knights who remained Catholic gathered around the master of Germany, who also took the title of grand master. The castle of Mergentheim was his residence. Many of the grand masters were archdukes of Austria.",
+   "desenlace": "The Order helped the emperors in the wars against the Ottomans. On losing its lands, which passed to the king of Württemberg, it took refuge in Austria. Today it is a religious order with its seat in Vienna."
+  },
+  "evolucion": [
+   {
+    "anio": 1219,
+    "texto": "Los señores de Hohenlohe dan a la Orden sus bienes en Mergentheim.",
+    "text": "The lords of Hohenlohe give the Order their possessions in Mergentheim."
+   },
+   {
+    "anio": 1525,
+    "texto": "La Orden pierde Prusia, que se convierte en un ducado luterano.",
+    "text": "The Order loses Prussia, which becomes a Lutheran duchy."
+   },
+   {
+    "anio": 1530,
+    "texto": "El maestre de Alemania recibe del emperador los derechos de gran maestre.",
+    "text": "The master of Germany receives from the emperor the rights of grand master."
+   },
+   {
+    "anio": 1809,
+    "texto": "Napoleón suprime la Orden en Alemania y da Mergentheim a Württemberg.",
+    "text": "Napoleon abolishes the Order in Germany and gives Mergentheim to Württemberg."
+   }
+  ]
+ },
+ "Principado de Gran Perm": {
+  "resumen": "La Gran Perm fue un país de los bosques del alto Kama, al oeste de los Urales. Lo habitaban los komi de Perm, un pueblo emparentado con los finlandeses. Tuvo príncipes propios, que pagaban tributo en pieles, hasta que Moscú los sustituyó por gobernadores en 1505.",
+  "summary": "Great Perm was a country of the forests of the upper Kama, west of the Urals. It was inhabited by the Komi of Perm, a people related to the Finns. It had princes of its own, who paid tribute in furs, until Moscow replaced them with governors in 1505.",
+  "historia": {
+   "origen": "Los permios vivían de la caza, de la pesca y del cultivo de pequeños claros en el bosque. Los nórdicos hablaban ya en los siglos IX y X de un país rico llamado Bjarmaland, que algunos autores relacionan con ellos.",
+   "gobierno": "Los colonos rusos empezaron a llegar en el siglo XII. Los príncipes de Perm residían en Cherdýn y pagaban tributo a Nóvgorod y más tarde a Moscú. El obispo Jonás bautizó al príncipe y a su pueblo en 1462.",
+   "desenlace": "Iván III mandó un ejército en 1472, que capturó al príncipe Mijaíl y lo obligó a obedecer. Su familia siguió gobernando durante una generación. La región fue después el punto de partida para la conquista de Siberia."
+  },
+  "history": {
+   "origen": "The Permians lived from hunting, fishing and the cultivation of small forest clearings. In the 9th and 10th centuries the Norse already spoke of a rich country called Bjarmaland, which some authors connect with them.",
+   "gobierno": "Russian settlers began to arrive in the 12th century. The princes of Perm resided at Cherdyn and paid tribute to Novgorod and later to Moscow. Bishop Jonah baptised the prince and his people in 1462.",
+   "desenlace": "Ivan III sent an army in 1472, which captured Prince Mikhail and forced him to obey. His family went on ruling for a generation. The region was later the starting point for the conquest of Siberia."
+  },
+  "evolucion": [
+   {
+    "anio": 1462,
+    "texto": "El obispo Jonás bautiza al príncipe de Gran Perm y a sus súbditos.",
+    "text": "Bishop Jonah baptises the prince of Great Perm and his subjects."
+   },
+   {
+    "anio": 1472,
+    "texto": "Un ejército de Iván III somete el país y captura a su príncipe.",
+    "text": "An army of Ivan III subdues the country and captures its prince."
+   },
+   {
+    "anio": 1505,
+    "texto": "Moscú destituye al último príncipe y envía a un gobernador ruso.",
+    "text": "Moscow removes the last prince and sends a Russian governor."
+   },
+   {
+    "anio": 1558,
+    "texto": "Los Stróganov reciben del zar grandes tierras junto al río Kama.",
+    "text": "The Stroganovs receive large lands by the river Kama from the tsar."
+   }
+  ]
+ },
+ "Nueva Zembla": {
+  "resumen": "Nueva Zembla son dos grandes islas del océano Ártico, que prolongan los montes Urales hacia el norte. Los cazadores rusos las conocían desde la Edad Media. El holandés Willem Barents pasó en ellas el invierno de 1596, cuando buscaba un camino hacia Asia.",
+  "summary": "Novaya Zemlya is a pair of large islands in the Arctic Ocean, which extend the Ural mountains northwards. Russian hunters had known them since the Middle Ages. The Dutchman Willem Barents spent the winter of 1596 there, when he was looking for a route to Asia.",
+  "historia": {
+   "origen": "Su nombre significa «tierra nueva» en ruso. El hielo cubre buena parte de la isla del norte. No tuvieron población fija. Los cazadores de la costa rusa iban a ellas en verano en busca de morsas, focas y zorros.",
+   "gobierno": "Los ingleses y los holandeses las exploraron en el siglo XVI, porque buscaban un paso por el norte hacia China. El barco de Barents quedó atrapado en el hielo. Él murió durante el regreso, y sus hombres se salvaron.",
+   "desenlace": "Rusia instaló allí a algunas familias de nenets en el siglo XIX para asegurar su dominio sobre las islas. En el siglo XX, la Unión Soviética usó el archipiélago para sus pruebas de armas nucleares."
+  },
+  "history": {
+   "origen": "Its name means “new land” in Russian. Ice covers much of the northern island. It had no permanent population. Hunters from the Russian coast went there in summer in search of walruses, seals and foxes.",
+   "gobierno": "The English and the Dutch explored it in the 16th century, because they were looking for a northern passage to China. Barents's ship was trapped in the ice. He died on the way back, and his men were saved.",
+   "desenlace": "Russia settled some Nenets families there in the 19th century to secure its hold on the islands. In the 20th century, the Soviet Union used the archipelago for its nuclear weapons tests."
+  },
+  "evolucion": [
+   {
+    "anio": 1553,
+    "texto": "Una expedición inglesa que busca el paso hacia Asia llega a estas aguas.",
+    "text": "An English expedition looking for the passage to Asia reaches these waters."
+   },
+   {
+    "anio": 1594,
+    "texto": "Willem Barents explora la costa occidental para los holandeses.",
+    "text": "Willem Barents explores the western coast for the Dutch."
+   },
+   {
+    "anio": 1596,
+    "texto": "El hielo atrapa el barco de Barents, que pasa el invierno en la isla.",
+    "text": "The ice traps the ship of Barents, who spends the winter on the island."
+   },
+   {
+    "anio": 1877,
+    "texto": "Rusia instala a varias familias de nenets en la isla del sur.",
+    "text": "Russia settles several Nenets families on the southern island."
+   }
+  ]
+ },
+ "Alta Lusacia bajo Brandeburgo": {
+  "conEnlace": [
+   "WEN1"
+  ],
+  "resumen": "Los margraves de Brandeburgo, de la casa de Ascania, gobernaron la Alta Lusacia desde mediados del siglo XIII. La recibieron de los reyes de Bohemia como dote. La dividieron en dos partes, con Bautzen y Görlitz como capitales. Al extinguirse la familia, en 1319, volvió a Bohemia.",
+  "summary": "The margraves of Brandenburg, of the house of Ascania, ruled Upper Lusatia from the middle of the 13th century. They received it from the kings of Bohemia as a dowry. They divided it into two parts, with Bautzen and Görlitz as capitals. When the family died out, in 1319, it returned to Bohemia.",
+  "historia": {
+   "origen": "El país, llamado entonces tierra de Bautzen, era de los reyes de Bohemia. Otón III de Brandeburgo se casó con Beatriz, hija de Wenceslao I de Bohemia, y la familia recibió la región hacia 1253.",
+   "gobierno": "Las dos ramas de los margraves se repartieron las tierras en 1268. Fundaron villas y dieron libertades a las ciudades, que crecieron junto al camino que unía Sajonia con Polonia. La población sorabia siguió viviendo en las aldeas.",
+   "desenlace": "El margrave Valdemar murió sin hijos en 1319. Juan de Bohemia recuperó Bautzen, y el duque de Jawor ocupó Görlitz durante unos años. Desde 1329, toda la Alta Lusacia perteneció de nuevo a la Corona de Bohemia."
+  },
+  "history": {
+   "origen": "The country, then called the land of Bautzen, belonged to the kings of Bohemia. Otto III of Brandenburg married Beatrice, the daughter of Wenceslaus I of Bohemia, and the family received the region around 1253.",
+   "gobierno": "The two branches of the margraves divided the lands in 1268. They founded towns and gave liberties to the cities, which grew beside the road linking Saxony with Poland. The Sorbian population went on living in the villages.",
+   "desenlace": "The margrave Waldemar died without children in 1319. John of Bohemia recovered Bautzen, and the duke of Jawor occupied Görlitz for some years. From 1329, all of Upper Lusatia belonged to the Crown of Bohemia again."
+  },
+  "evolucion": [
+   {
+    "anio": 1253,
+    "texto": "Los margraves de Brandeburgo reciben por estos años la tierra de Bautzen.",
+    "text": "The margraves of Brandenburg receive the land of Bautzen around this time."
+   },
+   {
+    "anio": 1268,
+    "texto": "Las dos ramas de la familia dividen el país entre Bautzen y Görlitz.",
+    "text": "The two branches of the family divide the country between Bautzen and Görlitz."
+   },
+   {
+    "anio": 1319,
+    "texto": "Muere el margrave Valdemar, y Juan de Bohemia recupera Bautzen.",
+    "text": "The margrave Waldemar dies, and John of Bohemia recovers Bautzen."
+   },
+   {
+    "anio": 1329,
+    "texto": "Görlitz vuelve también al rey de Bohemia, por acuerdo con el duque de Jawor.",
+    "text": "Görlitz also returns to the king of Bohemia, by agreement with the duke of Jawor."
+   }
+  ]
+ },
+ "Baja Lusacia bajo Brandeburgo": {
+  "sinEnlace": [
+   "Federico II",
+   "Frederick II"
+  ],
+  "resumen": "Los margraves de Brandeburgo compraron la Baja Lusacia a los Wettin en 1303. La región pasó de los Ascanios a los Wittelsbach, y estos la empeñaron varias veces por falta de dinero. Carlos IV la compró para Bohemia en 1367. Brandeburgo conservó después la comarca de Cottbus.",
+  "summary": "The margraves of Brandenburg bought Lower Lusatia from the Wettins in 1303. The region passed from the Ascanians to the Wittelsbachs, who pledged it several times for lack of money. Charles IV bought it for Bohemia in 1367. Brandenburg later held the district of Cottbus.",
+  "historia": {
+   "origen": "Los Wettin habían gobernado la marca desde el siglo XI. Uno de ellos, Dietrich, la vendió a los margraves ascanios, que querían unir sus tierras del Havel con la Alta Lusacia, que ya poseían.",
+   "gobierno": "Al extinguirse los Ascanios, en 1319, varios príncipes ocuparon la región. Luis de Baviera, el nuevo margrave, la recuperó en parte. Sus hermanos la entregaron como prenda a los Wettin en 1353.",
+   "desenlace": "Carlos IV pagó la deuda, se quedó con el país y lo unió a la Corona de Bohemia. En 1445, Federico II de Brandeburgo compró Cottbus, que fue de su familia hasta el siglo XIX."
+  },
+  "history": {
+   "origen": "The Wettins had ruled the march since the 11th century. One of them, Dietrich, sold it to the Ascanian margraves, who wanted to join their lands on the Havel with Upper Lusatia, which they already held.",
+   "gobierno": "When the Ascanians died out, in 1319, several princes occupied the region. Louis of Bavaria, the new margrave, recovered part of it. His brothers gave it as a pledge to the Wettins in 1353.",
+   "desenlace": "Charles IV paid the debt, kept the country and joined it to the Crown of Bohemia. In 1445, Frederick II of Brandenburg bought Cottbus, which belonged to his family until the 19th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1303,
+    "texto": "Los margraves de Brandeburgo compran la marca de Lusacia a los Wettin.",
+    "text": "The margraves of Brandenburg buy the march of Lusatia from the Wettins."
+   },
+   {
+    "anio": 1319,
+    "texto": "Se extingue la familia de los margraves, y varios príncipes se disputan el país.",
+    "text": "The family of the margraves dies out, and several princes dispute the country."
+   },
+   {
+    "anio": 1353,
+    "texto": "Los Wittelsbach entregan la región a los Wettin como garantía de una deuda.",
+    "text": "The Wittelsbachs hand the region to the Wettins as security for a debt."
+   },
+   {
+    "anio": 1367,
+    "texto": "Carlos IV compra la Baja Lusacia y la une a la Corona de Bohemia.",
+    "text": "Charles IV buys Lower Lusatia and joins it to the Crown of Bohemia."
+   },
+   {
+    "anio": 1445,
+    "texto": "Federico II de Brandeburgo compra Cottbus, dentro de la región.",
+    "text": "Frederick II of Brandenburg buys Cottbus, within the region."
+   }
+  ]
+ }
+}
