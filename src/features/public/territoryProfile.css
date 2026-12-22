@@ -20,6 +20,7 @@
 .territory-nav { display:flex; flex-wrap:wrap; gap:12px 24px; margin:0 0 28px; padding:16px 0; border-block:1px solid var(--eade-border); font-size:var(--fs-sm,12px); }
 .territory-nav a { text-underline-offset:4px; }
 .territory-page section.territory-history { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:14px; margin-top:0; padding-top:0; border-top:0; }
+.territory-page :is(section,p) + section.territory-history { margin-top:28px; }
 .territory-history .public-content-card { margin:0; }
 .territory-history .public-content-card p { font-size:var(--fs-md,13px); line-height:1.7; }
 .territory-page section[id],.territory-page details[id] { scroll-margin-top:110px; }
