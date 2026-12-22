@@ -1,0 +1,135 @@
+{
+ "ALB2BRAND": {
+  "padre": "OTTO1BRAND",
+  "madre": "ADELAIDABRAND",
+  "conyuges": [
+   "MATILDELANDSBERG"
+  ]
+ },
+ "JUAN1BRAND": {
+  "madre": "MATILDELANDSBERG",
+  "conyuges": [
+   "SOFIADENBRAND",
+   "JUTTASAJBRAND"
+  ]
+ },
+ "OTTO3BRAND": {
+  "madre": "MATILDELANDSBERG",
+  "conyuges": [
+   "BEATRIZBOHBRAND"
+  ]
+ },
+ "MATILDEBRANDLUN": {
+  "madre": "MATILDELANDSBERG"
+ },
+ "CONRADO1BRAND": {
+  "madre": "SOFIADENBRAND"
+ },
+ "ENRIQUE1BRAND": {
+  "madre": "JUTTASAJBRAND"
+ },
+ "OTTO5BRAND": {
+  "madre": "BEATRIZBOHBRAND"
+ },
+ "WALDEMARBRAND": {
+  "madre": "KONSTANCJAPREM"
+ },
+ "LUDOVICO3GONZAGA": {
+  "conyuges": [
+   "BARBARABRANDMANT"
+  ]
+ },
+ "FEDERICO1GONZAGA": {
+  "madre": "BARBARABRANDMANT",
+  "conyuges": [
+   "MARGARITABAVMANT"
+  ]
+ },
+ "FRAN2GONZAGA": {
+  "madre": "MARGARITABAVMANT"
+ },
+ "YOLANDAANJOUBAR": {
+  "conyuges": [
+   "FERRYVAUDEMONT"
+  ]
+ },
+ "RENATO2LORENA": {
+  "padre": "FERRYVAUDEMONT"
+ },
+ "BOLESLAOJANUSZ": {
+  "conyuges": [
+   "ANNAHOLSZANSKA"
+  ]
+ },
+ "BOLESLAO4MAZ": {
+  "madre": "ANNAHOLSZANSKA"
+ },
+ "NICCOLO3ESTE": {
+  "padre": "ALBERTO5ESTE",
+  "madre": "ISOTTAALBARESANI",
+  "amantes": [
+   "STELLATOLOMEI"
+  ]
+ },
+ "LEONELLOESTE": {
+  "madre": "STELLATOLOMEI"
+ },
+ "BORSOESTE": {
+  "madre": "STELLATOLOMEI"
+ },
+ "ORHANOSM": {
+  "padre": "OSMAN1OSM",
+  "conyuges": [
+   "NILUFEROSM"
+  ]
+ },
+ "MURAD1OSM": {
+  "padre": "ORHANOSM",
+  "madre": "NILUFEROSM",
+  "conyuges": [
+   "GULCICEKOSM"
+  ]
+ },
+ "BAYEZID1OSM": {
+  "madre": "GULCICEKOSM"
+ },
+ "MEHMED1OSM": {
+  "padre": "BAYEZID1OSM"
+ },
+ "MURAD2OSM": {
+  "padre": "MEHMED1OSM",
+  "conyuges": [
+   "HUMAHATUNOSM"
+  ]
+ },
+ "MEHMED2OSM": {
+  "madre": "HUMAHATUNOSM"
+ },
+ "MATIAS1HUN": {
+  "padre": "JUANHUNYADI",
+  "madre": "ERZSEBETSZILAGYI"
+ },
+ "JORGEPODE": {
+  "padre": "VIKTORINKUNSTAT",
+  "madre": "ANNAWARTENBERG"
+ },
+ "HAAKON3NOR": {
+  "padre": "SVERRERENOR",
+  "muer": 1204,
+  "amantes": [
+   "INGAVARTEIG"
+  ]
+ },
+ "HAAKON4NOR": {
+  "padre": "HAAKON3NOR",
+  "madre": "INGAVARTEIG"
+ },
+ "VASILI4RUS": {
+  "padre": "IVANSHUISKI",
+  "madre": "MARTASHUISKAIA"
+ },
+ "CARLOS8SUE": {
+  "padre": "KNUTTORDSSONBONDE",
+  "madre": "MARGARETAKARLSDOTTER"
+ }
+}
