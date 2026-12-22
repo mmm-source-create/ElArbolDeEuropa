@@ -2,43 +2,43 @@
   "schema": 1,
   "assets": {
     "mapa-1250-claro-800.webp": {
-      "input": "83d194f0c1f2c7e3b7d5fbc5c358992d5ce54717432bc1ee0cde5f3bc0533a35",
-      "hash": "31957b7a92df267e",
+      "input": "7098c722d3ceda6f5f954f08d51912c740000036d2806adfe7673238431cb5c9",
+      "hash": "ddd55a119b195853",
       "width": 800
     },
     "mapa-1250-claro.webp": {
-      "input": "c3105533c4a41a9fa2bdae25088926dd5ba8c65dfc91287f48208d750a24b8a7",
-      "hash": "8eff23be91323c02",
+      "input": "c852f2b3e81e7e75f464767569577114f06b9357d7b0584a0a9808074d67d217",
+      "hash": "e99ca97a15c68233",
       "width": 2000
     },
     "mapa-1250-oscuro-800.webp": {
-      "input": "7fb3af4e43d0767ceb046a4cc24b4fdf09436c60801b06536355f9a649d69067",
-      "hash": "4625045d667af493",
+      "input": "09d7b5097220777b681e4f5c0eef79b8d96d6e18656322fea148be828777578b",
+      "hash": "dadef056ce867e70",
       "width": 800
     },
     "mapa-1250-oscuro.webp": {
-      "input": "5de0ec2c57fd4572248af8ebb278f9f842fdd2628cab8852bfec8c491cc922ea",
-      "hash": "e4dbc9245a2d3a16",
+      "input": "b9ba932ca8314ab99d486f1013d90e360e3a8a2cc57e050bb2a3b296cf0229b4",
+      "hash": "c5f5f1f091de3c00",
       "width": 2000
     },
     "mapa-1350-claro-800.webp": {
-      "input": "665cfec027cb481a7cc738508fc0c9cd3234deba919e34fd74da4f9331c8735b",
-      "hash": "0a950d8a594eeb65",
+      "input": "cd8d6b086ee30fbf14d1a09568deb488445a750c3ae0fb5ac803f4bd2d70e81a",
+      "hash": "147a2be74aef6f1b",
       "width": 800
     },
     "mapa-1350-claro.webp": {
-      "input": "c353110f3deb8eeb1717af2c9cc137bab44bd16ea06872dd59c2e38ac7805da1",
-      "hash": "f8de3dfc92217c51",
+      "input": "ed2d7a63a83406b96ab5214df869809e893a7708cfb9bed97f159ed0ccef5045",
+      "hash": "0fbcda902ca5fdd5",
       "width": 2000
     },
     "mapa-1350-oscuro-800.webp": {
-      "input": "b44427ef72ed40b3641d27eef17ed049b02c3dabef004be341eaaea8edaa1f25",
-      "hash": "24e8699a4823ec8f",
+      "input": "aeaf37aac982c6385ffe1042f9dca5c19177307d87ccbfcd8955babc45529290",
+      "hash": "8f70b916f5095b93",
       "width": 800
     },
     "mapa-1350-oscuro.webp": {
-      "input": "77557cd702084353c9e4800c54795a40853b6f9cb22202f229d8b7d125ffad91",
-      "hash": "debc9da6ce4ba155",
+      "input": "0c16cbf4719e7a4bba9cdd2aae5c7055def653e4888c30d95eab15efedb11243",
+      "hash": "2afb50526ca5488d",
       "width": 2000
     },
     "mapa-1453-claro-800.webp": {

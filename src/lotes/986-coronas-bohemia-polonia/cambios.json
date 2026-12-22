@@ -100,20 +100,24 @@
    {
     "territorio": "Ducado de Cracovia",
     "desde": 1291,
-    "hasta": 1300,
+    "hasta": 1305,
     "titulo": "Duque",
     "clase": "ducado",
     "condicion": "efectivo",
-    "nota": "Obtiene en 1291 que Premislao II renuncie a Cracovia y la ciudad lo acepta como duque; Ladislao el Breve, capturado, también renuncia. Desde 1300 la gobierna como rey de Polonia."
+    "nota": "Obtiene en 1291 que Premislao II renuncie a Cracovia y la ciudad lo acepta como duque; Ladislao el Breve, capturado, también renuncia. Desde 1300 la gobierna como rey de Polonia, hasta su muerte el 21 de junio de 1305.",
+    "calendarioFechas": "juliano",
+    "hastaFecha": "1305-06-21"
    },
    {
     "territorio": "Ducado de Sandomierz",
     "desde": 1292,
-    "hasta": 1300,
+    "hasta": 1305,
     "titulo": "Duque",
     "clase": "ducado",
     "condicion": "efectivo",
-    "nota": "Domina Sandomierz desde 1292, junto con Cracovia: la Pequeña Polonia queda bajo la corona bohemia hasta 1305."
+    "nota": "Domina Sandomierz desde 1292, junto con Cracovia: la Pequeña Polonia queda bajo la corona bohemia hasta su muerte el 21 de junio de 1305.",
+    "calendarioFechas": "juliano",
+    "hastaFecha": "1305-06-21"
    },
    {
     "territorio": "Ducado de Gran Polonia",
