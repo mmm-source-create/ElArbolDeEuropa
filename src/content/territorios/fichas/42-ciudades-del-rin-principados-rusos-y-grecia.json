@@ -1,0 +1,825 @@
+{
+ "Núremberg": {
+  "sinEnlace": [
+   "Enrique III",
+   "Henry III"
+  ],
+  "resumen": "Los burgraves de Núremberg eran los guardianes del castillo del emperador. El cargo pasó hacia 1192 a los Zollern, que lo convirtieron en un señorío hereditario en Franconia. De esta familia salieron los electores de Brandeburgo y los reyes de Prusia.",
+  "summary": "The burgraves of Nuremberg were the guardians of the emperor's castle. Around 1192 the office passed to the Zollerns, who turned it into a hereditary lordship in Franconia. From this family came the electors of Brandenburg and the kings of Prussia.",
+  "historia": {
+   "origen": "Núremberg aparece por primera vez en un documento de 1050. Los emperadores tenían allí un castillo y pasaban en él largas temporadas. El burgrave lo guardaba en su nombre: mandaba a los soldados, juzgaba los delitos y cobraba las rentas.",
+   "gobierno": "La familia austriaca de los Raabs tuvo el cargo durante mucho tiempo. Hacia 1192 lo recibió Federico de Zollern, y sus descendientes lo hicieron hereditario. Poseían muchas tierras alrededor, pero en la ciudad apenas tenían poder.",
+   "desenlace": "Los vecinos fueron ganando derechos y se gobernaron con su propio consejo. En 1427, los burgraves les vendieron el castillo y sus tierras cercanas. Los Zollern conservaron el resto de Franconia y siguieron peleando con la ciudad en el siglo XV y en el XVI."
+  },
+  "history": {
+   "origen": "Nuremberg appears for the first time in a document of 1050. The emperors had a castle there and spent long periods in it. The burgrave guarded it in their name: he commanded the soldiers, judged crimes and collected the revenues.",
+   "gobierno": "The Austrian family of the Raabs held the office for a long time. Around 1192 Frederick of Zollern received it, and his descendants made it hereditary. They owned many lands around, but in the city they had hardly any power.",
+   "desenlace": "The townspeople gradually won rights and governed themselves with their own council. In 1427, the burgraves sold them the castle and their nearby lands. The Zollerns kept the rest of Franconia and went on fighting with the city in the 15th and 16th centuries."
+  },
+  "evolucion": [
+   {
+    "anio": 1050,
+    "texto": "Un documento de Enrique III nombra Núremberg por primera vez.",
+    "text": "A document of Henry III names Nuremberg for the first time."
+   },
+   {
+    "anio": 1192,
+    "texto": "Federico de Zollern recibe el cargo de burgrave por estos años.",
+    "text": "Frederick of Zollern receives the office of burgrave around this time."
+   },
+   {
+    "anio": 1322,
+    "texto": "El burgrave y la ciudad ayudan a Luis de Baviera a vencer en Mühldorf.",
+    "text": "The burgrave and the city help Louis of Bavaria to win at Mühldorf."
+   },
+   {
+    "anio": 1427,
+    "texto": "Los burgraves venden a la ciudad el castillo y las tierras vecinas.",
+    "text": "The burgraves sell the castle and the neighbouring lands to the city."
+   },
+   {
+    "anio": 1449,
+    "texto": "Empieza la primera guerra entre los Zollern y la ciudad de Núremberg.",
+    "text": "The first war between the Zollerns and the city of Nuremberg begins."
+   }
+  ]
+ },
+ "Zúrich · ciudad imperial y Fraumünster": {
+  "resumen": "Zúrich creció alrededor de dos grandes iglesias, la abadía de Fraumünster y la colegiata de Grossmünster. Desde 1218 no tuvo más señor que el emperador. Los comerciantes y los artesanos fueron ocupando el lugar de la abadesa en el gobierno de la ciudad.",
+  "summary": "Zurich grew around two great churches, the abbey of Fraumünster and the collegiate church of Grossmünster. From 1218 it had no lord but the emperor. The merchants and craftsmen gradually took the place of the abbess in the government of the city.",
+  "historia": {
+   "origen": "La ciudad nació de un pequeño puesto romano a orillas de su lago. Los carolingios fundaron las dos iglesias en el siglo IX y les dieron muchas tierras y derechos. Los comerciantes y los artesanos llegaron en el siglo X.",
+   "gobierno": "Los condes de Lenzburg y los duques de Zähringen gobernaron Zúrich en nombre del emperador. Los Zähringen se extinguieron en 1218, y la ciudad quedó unida directamente al Imperio. Desde 1220 hay noticias de un consejo de vecinos.",
+   "desenlace": "La ciudad se enfrentó a los Habsburgo en 1291 y fue derrotada al año siguiente en Winterthur. En 1336, el caballero Rodolfo Brun se alió con los gremios y tomó el poder. Buscó la ayuda de los suizos, y Zúrich firmó su alianza con ellos en 1351."
+  },
+  "history": {
+   "origen": "The city was born from a small Roman post on the shores of its lake. The Carolingians founded the two churches in the 9th century and gave them many lands and rights. The merchants and craftsmen came in the 10th century.",
+   "gobierno": "The counts of Lenzburg and the dukes of Zähringen governed Zurich in the name of the emperor. The Zähringens died out in 1218, and the city was joined directly to the Empire. From 1220 there is news of a council of townspeople.",
+   "desenlace": "The city confronted the Habsburgs in 1291 and was defeated the following year at Winterthur. In 1336, the knight Rudolf Brun allied himself with the guilds and took power. He sought the help of the Swiss, and Zurich signed its alliance with them in 1351."
+  },
+  "evolucion": [
+   {
+    "anio": 1218,
+    "texto": "Se extinguen los Zähringen, y Zúrich depende solo del emperador.",
+    "text": "The Zähringens die out, and Zurich depends only on the emperor."
+   },
+   {
+    "anio": 1262,
+    "texto": "El rey Ricardo de Cornualles confirma las libertades de la ciudad.",
+    "text": "King Richard of Cornwall confirms the liberties of the city."
+   },
+   {
+    "anio": 1292,
+    "texto": "Los zuriqueses pierden la batalla de Winterthur contra los Habsburgo.",
+    "text": "The people of Zurich lose the battle of Winterthur against the Habsburgs."
+   },
+   {
+    "anio": 1336,
+    "texto": "Rodolfo Brun toma el poder con el apoyo de los gremios.",
+    "text": "Rudolf Brun takes power with the support of the guilds."
+   },
+   {
+    "anio": 1351,
+    "texto": "Zúrich se alía con los cantones suizos el 1 de mayo.",
+    "text": "Zurich allies itself with the Swiss cantons on 1 May."
+   }
+  ]
+ },
+ "Fráncfort · ciudad imperial y derechos regios": {
+  "sinEnlace": [
+   "Federico II",
+   "Frederick II"
+  ],
+  "resumen": "Fráncfort del Meno nació junto a un palacio de los reyes francos. Fue el lugar donde los príncipes alemanes elegían a su rey. Sus ferias atraían a comerciantes de media Europa, y la ciudad consiguió no tener otro señor que el emperador.",
+  "summary": "Frankfurt am Main was born beside a palace of the Frankish kings. It was the place where the German princes elected their king. Its fairs drew merchants from half of Europe, and the city managed to have no lord but the emperor.",
+  "historia": {
+   "origen": "El lugar permitía cruzar el río Meno, y por eso los romanos levantaron allí un fuerte. Los reyes francos tuvieron después un palacio. Carlomagno reunió en él una gran asamblea en 794, y Luis el Germánico lo visitó a menudo.",
+   "gobierno": "Los príncipes eligieron allí al rey desde el siglo XII. Federico Barbarroja fue elegido en 1152. Federico II favoreció a la ciudad y la hizo libre. Los funcionarios del rey seguían cobrando impuestos, mientras los vecinos ganaban peso en el gobierno.",
+   "desenlace": "Fráncfort entró en la liga de las ciudades del Rin en 1256 para proteger el camino de sus ferias. La Bula de Oro de Carlos IV de Luxemburgo la confirmó en 1356 como lugar de las elecciones. Más tarde fue también la ciudad de las coronaciones."
+  },
+  "history": {
+   "origen": "The place allowed the river Main to be crossed, and that is why the Romans built a fort there. The Frankish kings later had a palace. Charlemagne held a great assembly in it in 794, and Louis the German visited it often.",
+   "gobierno": "The princes elected the king there from the 12th century. Frederick Barbarossa was elected in 1152. Frederick II favoured the city and made it free. The king's officials went on collecting taxes, while the townspeople gained weight in the government.",
+   "desenlace": "Frankfurt joined the league of the cities of the Rhine in 1256 to protect the road to its fairs. The Golden Bull of Charles IV of Luxembourg confirmed it in 1356 as the place of the elections. Later it was also the city of the coronations."
+  },
+  "evolucion": [
+   {
+    "anio": 794,
+    "texto": "Carlomagno reúne una gran asamblea en su palacio de Fráncfort.",
+    "text": "Charlemagne holds a great assembly in his palace of Frankfurt."
+   },
+   {
+    "anio": 1152,
+    "texto": "Los príncipes eligen rey en Fráncfort a Federico Barbarroja.",
+    "text": "The princes elect Frederick Barbarossa king in Frankfurt."
+   },
+   {
+    "anio": 1212,
+    "texto": "Federico II es elegido rey en la ciudad, a la que concede favores.",
+    "text": "Frederick II is elected king in the city, to which he grants favours."
+   },
+   {
+    "anio": 1256,
+    "texto": "Fráncfort se une a la liga de las ciudades del Rin para proteger sus ferias.",
+    "text": "Frankfurt joins the league of the cities of the Rhine to protect its fairs."
+   },
+   {
+    "anio": 1356,
+    "texto": "La Bula de Oro fija en Fráncfort la elección de los reyes.",
+    "text": "The Golden Bull fixes the election of the kings in Frankfurt."
+   }
+  ]
+ },
+ "Señorío de Rostock bajo Dinamarca": {
+  "sinEnlace": [
+   "León",
+   "Enrique el León"
+  ],
+  "resumen": "Rostock, un puerto del Báltico, tuvo como señor al rey de Dinamarca a principios del siglo XIV. El señor de Mecklemburgo se la había cedido en 1300. Era ya una de las ciudades más ricas de la Hansa y defendió su autonomía frente a los dos príncipes.",
+  "summary": "Rostock, a port on the Baltic, had the king of Denmark as its lord at the beginning of the 14th century. The lord of Mecklenburg had given it to him in 1300. It was already one of the richest cities of the Hanse and defended its autonomy against the two princes.",
+  "historia": {
+   "origen": "Los eslavos vivían en el lugar antes de la llegada de los alemanes, y de su lengua viene el nombre de Rostock. La colonización empezó hacia 1160, en tiempos de Enrique el León. La ciudad tuvo su propio derecho desde 1218.",
+   "gobierno": "El comercio marítimo la hizo crecer deprisa en el siglo XIII, cuando entró en la Hansa. En 1300 pasó como feudo al rey Erik de Dinamarca, que quería dominar la costa sur del Báltico. Los comerciantes soportaban mal la autoridad de los príncipes.",
+   "desenlace": "El dominio danés fue breve, y Rostock volvió con los señores de Mecklemburgo. La ciudad siguió prosperando hasta el declive de la Hansa, a finales del siglo XV. Desde 1419 tuvo una universidad, fundada por sus duques."
+  },
+  "history": {
+   "origen": "The Slavs lived in the place before the arrival of the Germans, and the name of Rostock comes from their language. Colonisation began around 1160, in the time of Henry the Lion. The city had its own law from 1218.",
+   "gobierno": "Maritime trade made it grow quickly in the 13th century, when it joined the Hanse. In 1300 it passed as a fief to King Eric of Denmark, who wanted to dominate the south coast of the Baltic. The merchants did not easily bear the authority of the princes.",
+   "desenlace": "Danish rule was brief, and Rostock returned to the lords of Mecklenburg. The city went on prospering until the decline of the Hanse, at the end of the 15th century. From 1419 it had a university, founded by its dukes."
+  },
+  "evolucion": [
+   {
+    "anio": 1160,
+    "texto": "Un documento nombra Rostock durante la conquista de Enrique el León.",
+    "text": "A document names Rostock during the conquest of Henry the Lion."
+   },
+   {
+    "anio": 1218,
+    "texto": "La ciudad se gobierna ya con el derecho de los colonos alemanes.",
+    "text": "The city is already governed under German law."
+   },
+   {
+    "anio": 1300,
+    "texto": "El señor de Mecklemburgo cede Rostock al rey Erik de Dinamarca.",
+    "text": "The lord of Mecklenburg gives Rostock to King Eric of Denmark."
+   },
+   {
+    "anio": 1419,
+    "texto": "Los duques de Mecklemburgo fundan la universidad de Rostock.",
+    "text": "The dukes of Mecklenburg found the university of Rostock."
+   }
+  ]
+ },
+ "Suffolk": {
+  "resumen": "Suffolk, en la costa este de Inglaterra, dio nombre a un título de conde y después de duque. Lo tuvieron varias familias, y casi todas acabaron mal: un duque murió asesinado en 1450, otro fue el padre de Juana Grey, la reina que duró unos días.",
+  "summary": "Suffolk, on the east coast of England, gave its name to a title of earl and later of duke. Several families held it, and almost all of them came to a bad end: one duke was killed in 1450, and another was the father of Jane Grey, the queen who lasted a few days.",
+  "historia": {
+   "origen": "La región formó parte del reino anglosajón de los anglos del este y fue saqueada por los daneses. Los normandos la hicieron condado y levantaron castillos. La iglesia de Ely mandaba en una parte de sus tierras.",
+   "gobierno": "Eduardo III nombró conde a Roberto de Ufford en 1337. Ricardo II dio el título a Miguel de la Pole, hijo de un comerciante. Su descendiente Guillermo gobernó en nombre de Enrique VI y llegó a ser duque. Lo mataron en 1450, tras las derrotas en Francia.",
+   "desenlace": "Enrique VIII nombró duque en 1514 a su amigo Carlos Brandon. El título pasó después a Enrique Grey, que fue ejecutado en 1554 por rebelarse contra María Tudor. Los Howard son condes de Suffolk desde 1603."
+  },
+  "history": {
+   "origen": "The region was part of the Anglo-Saxon kingdom of the East Angles and was raided by the Danes. The Normans made it a county and built castles. The church of Ely ruled a part of its lands.",
+   "gobierno": "Edward III made Robert Ufford earl in 1337. Richard II gave the title to Michael de la Pole, the son of a merchant. His descendant William governed in the name of Henry VI and became duke. He was killed in 1450, after the defeats in France.",
+   "desenlace": "Henry VIII made his friend Charles Brandon duke in 1514. The title later passed to Henry Grey, who was executed in 1554 for rebelling against Mary Tudor. The Howards have been earls of Suffolk since 1603."
+  },
+  "evolucion": [
+   {
+    "anio": 1337,
+    "texto": "Eduardo III nombra conde de Suffolk a Roberto de Ufford.",
+    "text": "Edward III makes Robert Ufford earl of Suffolk."
+   },
+   {
+    "anio": 1385,
+    "texto": "Ricardo II entrega el título de conde a Miguel de la Pole.",
+    "text": "Richard II gives the title of earl to Michael de la Pole."
+   },
+   {
+    "anio": 1450,
+    "texto": "El duque Guillermo de la Pole muere asesinado cuando iba al destierro.",
+    "text": "Duke William de la Pole is killed on his way into exile."
+   },
+   {
+    "anio": 1514,
+    "texto": "Enrique VIII nombra duque de Suffolk a Carlos Brandon.",
+    "text": "Henry VIII makes Charles Brandon duke of Suffolk."
+   },
+   {
+    "anio": 1554,
+    "texto": "El duque Enrique Grey es ejecutado por rebelarse contra la reina María.",
+    "text": "Duke Henry Grey is executed for rebelling against Queen Mary."
+   },
+   {
+    "anio": 1603,
+    "texto": "Tomás Howard recibe el título de conde, que su familia conserva.",
+    "text": "Thomas Howard receives the title of earl, which his family keeps."
+   }
+  ]
+ },
+ "Señorío de Landau": {
+  "resumen": "Landau es una ciudad del Palatinado, cerca de la frontera de Francia. Perteneció a los condes de Leiningen y fue después ciudad imperial. Luis XIV la convirtió en una de las fortalezas más disputadas de Europa: cambió de manos cuatro veces en once años.",
+  "summary": "Landau is a city of the Palatinate, near the border of France. It belonged to the counts of Leiningen and was later an imperial city. Louis XIV turned it into one of the most disputed fortresses in Europe: it changed hands four times in eleven years.",
+  "historia": {
+   "origen": "La ciudad aparece a mediados del siglo XIII a orillas del río Queich. El conde Emich de Leiningen era su señor en 1274. El rey le quitó pronto ese papel, y Landau tuvo desde 1290 la categoría de ciudad imperial.",
+   "gobierno": "El emperador Maximiliano la unió a las ciudades de la Baja Alsacia, y los vecinos aceptaron la Reforma en 1522. La guerra de los Treinta Años le trajo varios saqueos. Después de la paz de Westfalia quedó en poder de Francia.",
+   "desenlace": "El ingeniero Vauban la rodeó de murallas modernas. En la guerra de Sucesión española la perdieron y la recuperaron por turnos los franceses y los imperiales. Fue de Francia desde 1713, y Baviera la recibió en 1815."
+  },
+  "history": {
+   "origen": "The city appears in the middle of the 13th century on the banks of the river Queich. Count Emich of Leiningen was its lord in 1274. That role soon ended, and Landau had the rank of imperial city from 1290.",
+   "gobierno": "The emperor Maximilian joined it to the cities of Lower Alsace, and the townspeople accepted the Reformation in 1522. The Thirty Years' War brought it several sackings. After the Peace of Westphalia it was left in the power of France.",
+   "desenlace": "The engineer Vauban surrounded it with modern walls. In the War of the Spanish Succession the French and the imperial troops lost and recovered it in turns. It was French from 1713, and Bavaria received it in 1815."
+  },
+  "evolucion": [
+   {
+    "anio": 1274,
+    "texto": "Landau pertenece a los condes de Leiningen, sus primeros señores.",
+    "text": "Landau belongs to the counts of Leiningen, its first lords."
+   },
+   {
+    "anio": 1290,
+    "texto": "La ciudad consigue la categoría de ciudad imperial, sin otro señor que el rey.",
+    "text": "The city obtains the rank of imperial city."
+   },
+   {
+    "anio": 1522,
+    "texto": "Los habitantes de Landau aceptan la Reforma y dejan la obediencia al papa.",
+    "text": "The inhabitants of Landau accept the Protestant Reformation."
+   },
+   {
+    "anio": 1702,
+    "texto": "Las tropas del emperador toman Landau a los franceses.",
+    "text": "The emperor's troops take Landau from the French."
+   },
+   {
+    "anio": 1713,
+    "texto": "Francia recupera la ciudad por última vez en esta guerra.",
+    "text": "France recovers the city for the last time in this war."
+   },
+   {
+    "anio": 1815,
+    "texto": "Landau deja de ser francesa y pasa al reino de Baviera.",
+    "text": "Landau ceases to be French and passes to the kingdom of Bavaria."
+   }
+  ]
+ },
+ "Maguncia · transición revolucionaria": {
+  "resumen": "Maguncia fue durante unos meses la capital de la primera república de Alemania. Los franceses entraron en la ciudad en octubre de 1792 y el arzobispo tuvo que huir. Los prusianos la recuperaron en julio de 1793, después de un asedio que dejó muchas ruinas.",
+  "summary": "Mainz was for a few months the capital of the first republic in Germany. The French entered the city in October 1792, and the archbishop had to flee. The Prussians recovered it in July 1793, after a siege that left many ruins.",
+  "historia": {
+   "origen": "El arzobispo de Maguncia era el primero de los príncipes electores del Imperio y gobernaba la ciudad desde 1462. Las ideas de la Revolución francesa tenían allí partidarios. El general Custine ocupó la ciudad en 1792.",
+   "gobierno": "Los partidarios de la Revolución formaron un club y expulsaron al arzobispo Federico Carlos de Erthal. Después proclamaron una república en la orilla izquierda del Rin. Dependía por completo del ejército francés.",
+   "desenlace": "Los prusianos y sus aliados sitiaron Maguncia en 1793. El general Kléber y los demás defensores resistieron varios meses y pudieron salir con honores. Francia volvió a quedarse con la ciudad en 1797 y la hizo capital de un departamento."
+  },
+  "history": {
+   "origen": "The archbishop of Mainz was the first of the prince-electors of the Empire and had ruled the city since 1462. The ideas of the French Revolution had supporters in it. General Custine occupied the city in 1792.",
+   "gobierno": "The supporters of the Revolution formed a club and expelled Archbishop Friedrich Karl von Erthal. Then they proclaimed a republic on the left bank of the Rhine. It depended on the French army.",
+   "desenlace": "The Prussians and their allies besieged Mainz in 1793. General Kléber and the other defenders held out for several months and were able to leave with honours. France took the city again in 1797 and made it the capital of a department."
+  },
+  "evolucion": [
+   {
+    "anio": 1462,
+    "texto": "La ciudad pierde su libertad y queda bajo el mando del arzobispo.",
+    "text": "The city loses its freedom and comes under the rule of the archbishop."
+   },
+   {
+    "anio": 1792,
+    "texto": "El general Custine ocupa Maguncia, y el arzobispo abandona la ciudad.",
+    "text": "General Custine occupies Mainz, and the archbishop leaves the city."
+   },
+   {
+    "anio": 1793,
+    "texto": "Los prusianos recuperan la ciudad y acaban con la república.",
+    "text": "The Prussians recover the city and put an end to the republic."
+   },
+   {
+    "anio": 1797,
+    "texto": "La paz de Campoformio entrega Maguncia y su comarca a Francia.",
+    "text": "The Peace of Campo Formio gives Mainz to France."
+   },
+   {
+    "anio": 1815,
+    "texto": "Maguncia pasa al gran ducado de Hesse-Darmstadt tras la caída de Napoleón.",
+    "text": "Mainz passes to the grand duchy of Hesse-Darmstadt."
+   }
+  ]
+ },
+ "Espira y Worms · transición revolucionaria": {
+  "resumen": "Espira y Worms eran dos ciudades libres del Rin, sedes de obispos y de famosas dietas del Imperio. Las tropas de la Revolución francesa las ocuparon en 1792 y pusieron fin a su autonomía. Fueron francesas hasta 1814 y se repartieron después entre Baviera y Hesse.",
+  "summary": "Speyer and Worms were two free cities of the Rhine, seats of bishops and of famous diets of the Empire. The troops of the French Revolution occupied them in 1792 and put an end to their autonomy. They were French until 1814 and were then divided between Bavaria and Hesse.",
+  "historia": {
+   "origen": "Espira logró en 1294 la categoría de ciudad libre, y Worms obtuvo el mismo reconocimiento en 1519. En las dos se celebraron dietas decisivas para la Reforma. Los franceses las destruyeron en 1689, y ya no recuperaron su antigua riqueza.",
+   "gobierno": "El general Custine llegó en otoño de 1792. Incendió Espira y obligó a Worms a pagar una gran suma. Durante los años siguientes, los franceses y los ejércitos del emperador se turnaron en la ocupación de la región.",
+   "desenlace": "Francia se quedó con la orilla izquierda del Rin en 1797, y la paz de Lunéville lo confirmó en 1801. Las dos ciudades formaron parte de un departamento con capital en Maguncia. Espira fue para Baviera en 1815, y Worms para Hesse en 1816."
+  },
+  "history": {
+   "origen": "Speyer obtained the rank of free city in 1294, and Worms gained the same recognition in 1519. Diets decisive for the Reformation were held in both. The French destroyed them in 1689, and they never recovered their former wealth.",
+   "gobierno": "General Custine arrived in the autumn of 1792. He set fire to Speyer and forced Worms to pay a large sum. During the following years, the French and the emperor's armies took turns in occupying the region.",
+   "desenlace": "France took the left bank of the Rhine in 1797, and the Peace of Lunéville confirmed it in 1801. The two cities were part of a department with its capital in Mainz. Speyer went to Bavaria in 1815, and Worms to Hesse in 1816."
+  },
+  "evolucion": [
+   {
+    "anio": 1689,
+    "texto": "Los franceses destruyen Espira y Worms en la guerra del Palatinado.",
+    "text": "The French destroy Speyer and Worms in the war of the Palatinate."
+   },
+   {
+    "anio": 1792,
+    "texto": "El general Custine ocupa las dos ciudades con el ejército francés.",
+    "text": "General Custine occupies the two cities with the French army."
+   },
+   {
+    "anio": 1797,
+    "texto": "Francia vuelve a ocupar Worms y se queda con la región.",
+    "text": "France occupies Worms again and keeps the region."
+   },
+   {
+    "anio": 1801,
+    "texto": "La paz de Lunéville reconoce a Francia la orilla izquierda del Rin.",
+    "text": "The Peace of Lunéville recognises the left bank of the Rhine as French."
+   },
+   {
+    "anio": 1816,
+    "texto": "Worms pasa a Hesse, un año después de que Espira pase a Baviera.",
+    "text": "Worms passes to Hesse, a year after Speyer passed to Bavaria."
+   }
+  ]
+ },
+ "Ferrette": {
+  "sinEnlace": [
+   "Federico II"
+  ],
+  "resumen": "Ferrette, que los alemanes llaman Pfirt, fue un condado del sur de Alsacia, entre Basilea y Montbéliard. Lo gobernó durante dos siglos una rama de los condes de Montbéliard. La última heredera, Juana, se casó con un duque de Austria y lo llevó a los Habsburgo.",
+  "summary": "Ferrette, which the Germans call Pfirt, was a county in the south of Alsace, between Basel and Montbéliard. A branch of the counts of Montbéliard ruled it for two centuries. The last heiress, Joanna, married a duke of Austria and brought it to the Habsburgs.",
+  "historia": {
+   "origen": "Federico, hijo del conde Thierry de Montbéliard, heredó hacia 1125 la parte sur de las tierras de su familia. Tomó el nombre del castillo de Ferrette. En 1144 fundó el monasterio de Feldbach, donde se enterraron varios de sus descendientes.",
+   "gobierno": "Los condes vivieron entre guerras con sus vecinos. Ulrico fue asesinado en 1197, y Federico II de Ferrette corrió la misma suerte hacia 1233. Una boda puso fin en 1226 a la guerra con Montbéliard. Fueron también vasallos del obispo de Basilea.",
+   "desenlace": "El último conde, Ulrico III, no tuvo hijos varones y consiguió que sus hijas pudieran heredar. Murió en 1324. Su hija Juana se había casado con el duque Alberto de Austria, y desde entonces Ferrette siguió la suerte de las tierras de los Habsburgo en Alsacia."
+  },
+  "history": {
+   "origen": "Frederick, son of Count Thierry of Montbéliard, inherited the southern part of his family's lands around 1125. He took the name of the castle of Ferrette. In 1144 he founded the monastery of Feldbach, where several of his descendants were buried.",
+   "gobierno": "The counts lived among wars with their neighbours. Ulrich was murdered in 1197, and Frederick II of Ferrette met the same fate around 1233. A wedding put an end to the war with Montbéliard in 1226. They were also vassals of the bishop of Basel.",
+   "desenlace": "The last count, Ulrich III, had no sons and arranged for his daughters to be able to inherit. He died in 1324. His daughter Joanna had married Duke Albert of Austria, and from then on Ferrette followed the fate of the Habsburg lands in Alsace."
+  },
+  "evolucion": [
+   {
+    "anio": 1144,
+    "texto": "El conde Federico de Ferrette funda el monasterio de Feldbach.",
+    "text": "Count Frederick of Ferrette founds the monastery of Feldbach."
+   },
+   {
+    "anio": 1197,
+    "texto": "El conde Ulrico muere asesinado por orden de Otón de Borgoña.",
+    "text": "Count Ulrich is murdered on the orders of Otto of Burgundy."
+   },
+   {
+    "anio": 1226,
+    "texto": "Los condes de Ferrette y de Montbéliard hacen la paz con una boda.",
+    "text": "The counts of Ferrette and Montbéliard make peace with a wedding."
+   },
+   {
+    "anio": 1318,
+    "texto": "El obispo de Basilea acepta que las hijas del conde puedan heredar.",
+    "text": "The bishop of Basel accepts that the count's daughters may inherit."
+   },
+   {
+    "anio": 1324,
+    "texto": "Muere Ulrico III, y el condado pasa a su hija Juana y a los Habsburgo.",
+    "text": "Ulrich III dies, and the county passes to his daughter Joanna and to the Habsburgs."
+   }
+  ]
+ },
+ "Marquesado de Bodonitsa": {
+  "resumen": "Bodonitsa era una fortaleza que vigilaba el paso de las Termópilas, en el centro de Grecia. Después de la cuarta cruzada fue la capital de un marquesado de caballeros italianos. Lo gobernaron los Pallavicini y después los Zorzi, hasta la conquista turca de 1414.",
+  "summary": "Bodonitsa was a fortress that watched over the pass of Thermopylae, in central Greece. After the Fourth Crusade it was the capital of a marquisate of Italian knights. The Pallavicini and later the Zorzi ruled it, until the Turkish conquest of 1414.",
+  "historia": {
+   "origen": "Los cruzados crearon el marquesado para defender la frontera norte de sus nuevas tierras griegas. Lo recibió Guido Pallavicini, un noble del norte de Italia, que construyó el castillo. Sus tierras seguían la costa frente a la isla de Eubea.",
+   "gobierno": "El marquesado dependía de los príncipes de Acaya. Alberto Pallavicini murió en 1311 luchando contra los catalanes que conquistaron Atenas. Su hija Guglielma llevó Bodonitsa a su marido, el veneciano Nicolò Zorzi, con el que se casó en 1335.",
+   "desenlace": "Los Zorzi pagaron tributo a los turcos para conservar sus tierras. En 1410, el marqués Giacomo murió durante un ataque, y la fortaleza cayó en 1414. Venecia logró que un tratado devolviera el título a la familia, pero el marquesado ya no existía."
+  },
+  "history": {
+   "origen": "The crusaders created the marquisate to defend the northern border of their new Greek lands. Guido Pallavicini, a nobleman from the north of Italy, received it and built the castle. Its lands followed the coast opposite the island of Euboea.",
+   "gobierno": "The marquisate depended on the princes of Achaea. Alberto Pallavicini died in 1311 fighting the Catalans who conquered Athens. His daughter Guglielma brought Bodonitsa to her husband, the Venetian Nicolò Zorzi, whom she married in 1335.",
+   "desenlace": "The Zorzi paid tribute to the Turks to keep their lands. In 1410, the marquis Giacomo died during an attack, and the fortress fell in 1414. Venice obtained a treaty that returned the title to the family, but the marquisate no longer existed."
+  },
+  "evolucion": [
+   {
+    "anio": 1237,
+    "texto": "Guido Pallavicini, el primer marqués, gobierna Bodonitsa por estos años.",
+    "text": "Guido Pallavicini, the first marquis, rules Bodonitsa around this time."
+   },
+   {
+    "anio": 1311,
+    "texto": "El marqués Alberto muere luchando contra los catalanes junto al río Cefiso.",
+    "text": "The marquis Alberto dies fighting the Catalans beside the river Cephissus."
+   },
+   {
+    "anio": 1335,
+    "texto": "Guglielma Pallavicini se casa con el veneciano Nicolò Zorzi.",
+    "text": "Guglielma Pallavicini marries the Venetian Nicolò Zorzi."
+   },
+   {
+    "anio": 1410,
+    "texto": "Los turcos atacan la fortaleza, y el marqués Giacomo muere asesinado.",
+    "text": "The Turks attack the fortress, and the marquis Giacomo is murdered."
+   },
+   {
+    "anio": 1414,
+    "texto": "El sultán Mehmed I conquista Bodonitsa el 20 de junio.",
+    "text": "Sultan Mehmed I conquers Bodonitsa on 20 June."
+   }
+  ]
+ },
+ "Morea veneciana · núcleos": {
+  "resumen": "Venecia dominó toda la Morea, el antiguo Peloponeso, a finales del siglo XVII. La conquistó Francesco Morosini en una guerra contra los turcos. El gobierno veneciano mejoró el campo y la cultura, pero duró unos treinta años: los turcos volvieron en 1715.",
+  "summary": "Venice dominated the whole of the Morea, the ancient Peloponnese, at the end of the 17th century. Francesco Morosini conquered it in a war against the Turks. The Venetian government improved farming and culture, but it lasted about thirty years: the Turks returned in 1715.",
+  "historia": {
+   "origen": "Los venecianos habían tenido puertos en la Morea desde la Edad Media y los fueron perdiendo ante los turcos. La gran guerra que empezó en 1684 les dio la ocasión de volver. Los turcos estaban debilitados tras su derrota en Viena.",
+   "gobierno": "Morosini tomó una fortaleza tras otra y recibió el apodo de «el Peloponesíaco». Venecia repartió las tierras vacías entre colonos y reparó los puertos. El sultán reconoció la conquista en 1699, en la paz de Carlowitz.",
+   "desenlace": "El nuevo dominio necesitaba muchos soldados, y la república no podía pagarlos. En 1715, un gran ejército turco recuperó la Morea en pocos meses. Los griegos vivieron desde entonces bajo un gobierno más duro, hasta su independencia."
+  },
+  "history": {
+   "origen": "The Venetians had held ports in the Morea since the Middle Ages and gradually lost them to the Turks. The great war that began in 1684 gave them the chance to return. The Turks were weakened after their defeat at Vienna.",
+   "gobierno": "Morosini took one fortress after another and received the nickname of «the Peloponnesian». Venice divided the empty lands among settlers and repaired the ports. The sultan recognised the conquest in 1699, in the Peace of Carlowitz.",
+   "desenlace": "The new possession needed many soldiers, and the republic could not pay for them. In 1715, a great Turkish army recovered the Morea in a few months. The Greeks lived from then on under a harsher government, until their independence."
+  },
+  "evolucion": [
+   {
+    "anio": 1684,
+    "texto": "Venecia entra en guerra contra los turcos junto con el emperador.",
+    "text": "Venice goes to war against the Turks together with the emperor."
+   },
+   {
+    "anio": 1687,
+    "texto": "Las tropas de Francesco Morosini dominan casi toda la Morea.",
+    "text": "Morosini's troops control almost the whole of the Morea."
+   },
+   {
+    "anio": 1699,
+    "texto": "La paz de Carlowitz reconoce la Morea como posesión de Venecia.",
+    "text": "The Peace of Carlowitz recognises the Morea as a possession of Venice."
+   },
+   {
+    "anio": 1715,
+    "texto": "Los turcos recuperan la Morea en una campaña de pocos meses.",
+    "text": "The Turks recover the Morea in a campaign of a few months."
+   }
+  ]
+ },
+ "Principado de Yaroslavl": {
+  "resumen": "Yaroslavl es una ciudad del alto Volga que tuvo príncipes propios desde 1218. Los mongoles la atacaron en 1238. Una rama de los príncipes de Smolensk la heredó por matrimonio y la gobernó hasta 1463, cuando pasó a los grandes príncipes de Moscú.",
+  "summary": "Yaroslavl is a city on the upper Volga that had its own princes from 1218. The Mongols attacked it in 1238. A branch of the princes of Smolensk inherited it by marriage and ruled it until 1463, when it passed to the grand princes of Moscow.",
+  "historia": {
+   "origen": "El principado nació al repartirse las tierras de Rostov. Konstantín, gran príncipe de Vladímir, murió en 1218, y su hijo Vsévolod recibió Yaroslavl. Este príncipe luchó contra los mongoles en 1238, en la batalla del río Sit, y no se supo más de él.",
+   "gobierno": "La familia se quedó sin hijos varones. La heredera, María, se casó con Fiódor el Negro, de la casa de Smolensk. Fiódor pasó largas temporadas con los mongoles, luchó en sus guerras y se casó después con una hija del kan.",
+   "desenlace": "Los príncipes de Yaroslavl se aliaron a veces con Tver contra Moscú. Las tierras se dividieron entre muchos parientes, cada vez más débiles. El último príncipe, Alejandro, dejó el gobierno en 1463, y Moscú se quedó con la ciudad."
+  },
+  "history": {
+   "origen": "The principality was born when the lands of Rostov were divided. Konstantin, grand prince of Vladimir, died in 1218, and his son Vsevolod received Yaroslavl. This prince fought the Mongols in 1238, at the battle of the river Sit, and nothing more was known of him.",
+   "gobierno": "The family was left without sons. The heiress, Maria, married Fyodor the Black, of the house of Smolensk. Fyodor spent long periods with the Mongols, fought in their wars and later married a daughter of the khan.",
+   "desenlace": "The princes of Yaroslavl sometimes allied themselves with Tver against Moscow. The lands were divided among many relatives, who grew weaker and weaker. The last prince, Alexander, left the government in 1463, and Moscow took the city."
+  },
+  "evolucion": [
+   {
+    "anio": 1218,
+    "texto": "Vsévolod Konstantínovich es el primer príncipe de Yaroslavl.",
+    "text": "Vsevolod Konstantinovich is the first prince of Yaroslavl."
+   },
+   {
+    "anio": 1238,
+    "texto": "Los mongoles vencen a los príncipes rusos junto al río Sit.",
+    "text": "The Mongols defeat the Russian princes beside the river Sit."
+   },
+   {
+    "anio": 1281,
+    "texto": "Fiódor el Negro gobierna Yaroslavl con el apoyo de los mongoles.",
+    "text": "Fyodor the Black rules Yaroslavl with the support of the Mongols."
+   },
+   {
+    "anio": 1321,
+    "texto": "Vasili Mijáilovich, llamado Ojos Terribles, se convierte en príncipe.",
+    "text": "Vasily Mikhailovich, called Terrible Eyes, becomes prince."
+   },
+   {
+    "anio": 1463,
+    "texto": "El príncipe Alejandro deja el poder, y Moscú se queda con Yaroslavl.",
+    "text": "Prince Alexander gives up power, and Moscow takes Yaroslavl."
+   }
+  ]
+ },
+ "Principado de Dmitrov": {
+  "resumen": "Dmitrov, al norte de Moscú, fue primero parte del principado de Gálich. Desde 1389 perteneció a la familia de los grandes príncipes de Moscú, que la daban a uno de sus hijos menores. El último de ellos, Yuri, murió en la cárcel en 1536.",
+  "summary": "Dmitrov, north of Moscow, was first part of the principality of Galich. From 1389 it belonged to the family of the grand princes of Moscow, who gave it to one of their younger sons. The last of them, Yuri, died in prison in 1536.",
+  "historia": {
+   "origen": "La ciudad estaba en un cruce de caminos entre Moscú y el Volga. Alejandro Nevski la gobernó de joven, y a mediados del siglo XIII pasó a los príncipes de Gálich. Uno de sus descendientes, Borís, fue príncipe de Dmitrov hasta 1334.",
+   "gobierno": "Dmitri Donskói la dejó en herencia a su hijo Piotr en 1389. A la muerte de este, el kan de los mongoles se la dio a su hermano Yuri de Zvenígorod, que quería ser gran príncipe. Esa rivalidad acabó en una guerra dentro de la familia.",
+   "desenlace": "Iván III incorporó Dmitrov a Moscú en 1473, tras la muerte de su hermano. La recibió después su hijo Yuri, y el gobierno lo encerró en 1533 para que no disputara el trono al niño Iván IV. Murió de hambre en la prisión."
+  },
+  "history": {
+   "origen": "The town stood at a crossing of roads between Moscow and the Volga. Alexander Nevsky ruled it as a young man, and in the middle of the 13th century it passed to the princes of Galich. One of their descendants, Boris, was prince of Dmitrov until 1334.",
+   "gobierno": "Dmitry Donskoy left it to his son Pyotr in 1389. At his death, the khan of the Mongols gave it to his brother Yuri of Zvenigorod, who wanted to be grand prince. That rivalry ended in a war within the family.",
+   "desenlace": "Ivan III joined Dmitrov to Moscow in 1473, after the death of his brother. His son Yuri later received it, and the government locked him up in 1533 so that he would not dispute the throne with the child Ivan IV. He starved to death in prison."
+  },
+  "evolucion": [
+   {
+    "anio": 1255,
+    "texto": "Dmitrov y Gálich tienen un mismo príncipe, David Konstantínovich.",
+    "text": "Dmitrov and Galich have the same prince, David Konstantinovich."
+   },
+   {
+    "anio": 1389,
+    "texto": "Dmitri Donskói deja Dmitrov a su hijo Piotr en su testamento.",
+    "text": "Dmitry Donskoy leaves Dmitrov to his son Pyotr in his will."
+   },
+   {
+    "anio": 1473,
+    "texto": "Iván III une las tierras de su hermano Yuri a Moscú.",
+    "text": "Ivan III joins the lands of his brother Yuri to Moscow."
+   },
+   {
+    "anio": 1505,
+    "texto": "Yuri Ivánovich, hijo de Iván III, recibe el principado de Dmitrov.",
+    "text": "Yuri Ivanovich, son of Ivan III, receives the principality of Dmitrov."
+   },
+   {
+    "anio": 1533,
+    "texto": "El gobierno de Moscú detiene al príncipe Yuri, y Dmitrov pierde su autonomía.",
+    "text": "The government of Moscow arrests Prince Yuri, and Dmitrov loses its autonomy."
+   }
+  ]
+ },
+ "Principado de Pereyáslavl": {
+  "resumen": "Pereyáslavl, al sureste de Kiev, defendía la frontera de la Rus frente a los nómadas de la estepa. Era una de las tres grandes herencias que dejó Yaroslav el Sabio en 1054. Muchos de sus príncipes acabaron siendo grandes príncipes de Kiev.",
+  "summary": "Pereyaslavl, south-east of Kyiv, defended the border of Rus against the nomads of the steppe. It was one of the three great inheritances that Yaroslav the Wise left in 1054. Many of its princes ended up as grand princes of Kyiv.",
+  "historia": {
+   "origen": "Yaroslav el Sabio repartió sus tierras entre sus hijos. Vsévolod recibió Pereyáslavl junto con Rostov y las lejanas comarcas del alto Volga. La ciudad estaba junto a la estepa, y los cumanos lo derrotaron en su primer ataque a la Rus.",
+   "gobierno": "Vladímir Monómaco obtuvo el principado en 1097, en la reunión de príncipes de Liúbech. Desde allí dirigió las campañas contra los cumanos. Sus hijos se turnaron en la ciudad, que se veía como el paso anterior al trono de Kiev.",
+   "desenlace": "Las ramas de la familia se la disputaron durante el siglo XII. Los hijos de Yuri Dolgoruki la dominaron desde 1149, y uno de ellos, Gleb, llegó a Kiev en 1169. Los mongoles tomaron la ciudad en marzo de 1239, y el principado desapareció."
+  },
+  "history": {
+   "origen": "Yaroslav the Wise divided his lands among his sons. Vsevolod received Pereyaslavl together with Rostov and the distant districts of the upper Volga. The city stood beside the steppe, and the Cumans defeated him in their first attack on Rus.",
+   "gobierno": "Vladimir Monomakh obtained the principality in 1097, at the meeting of princes at Liubech. From there he led the campaigns against the Cumans. His sons took turns in the city, which was seen as the step before the throne of Kyiv.",
+   "desenlace": "The branches of the family disputed it during the 12th century. The sons of Yuri Dolgoruky dominated it from 1149, and one of them, Gleb, reached Kyiv in 1169. The Mongols took the city in March 1239, and the principality disappeared."
+  },
+  "evolucion": [
+   {
+    "anio": 1054,
+    "texto": "Vsévolod recibe Pereyáslavl en el testamento de Yaroslav el Sabio.",
+    "text": "Vsevolod receives Pereyaslavl in the will of Yaroslav the Wise."
+   },
+   {
+    "anio": 1097,
+    "texto": "La reunión de Liúbech confirma el principado a Vladímir Monómaco.",
+    "text": "The meeting of Liubech confirms the principality to Vladimir Monomakh."
+   },
+   {
+    "anio": 1132,
+    "texto": "El príncipe Yaropolk deja Pereyáslavl para gobernar en Kiev.",
+    "text": "Prince Yaropolk leaves Pereyaslavl to rule in Kyiv."
+   },
+   {
+    "anio": 1155,
+    "texto": "Gleb, hijo de Yuri Dolgoruki, se instala como príncipe.",
+    "text": "Gleb, son of Yuri Dolgoruky, settles as prince."
+   },
+   {
+    "anio": 1239,
+    "texto": "Los mongoles conquistan Pereyáslavl en el mes de marzo.",
+    "text": "The Mongols conquer Pereyaslavl in the month of March."
+   }
+  ]
+ },
+ "Principado de Pereyáslavl-Zalesski": {
+  "resumen": "Pereyáslavl-Zalesski, «la de más allá de los bosques», está a orillas de un lago entre Moscú y Rostov. Fue la tierra familiar de Alejandro Nevski. Su último príncipe, Iván, murió sin hijos en 1302, y Moscú se quedó con ella. Fue el primer gran paso de su crecimiento.",
+  "summary": "Pereyaslavl-Zalessky, «the one beyond the forests», stands on the shores of a lake between Moscow and Rostov. It was the family land of Alexander Nevsky. Its last prince, Ivan, died without children in 1302, and Moscow took it. It was the first great step in its growth.",
+  "historia": {
+   "origen": "La ciudad tomó el nombre de la antigua Pereyáslavl del sur, cerca de Kiev. Perteneció a los grandes príncipes de Vladímir, que la daban a uno de sus hijos. Yaroslav, el padre de Alejandro Nevski, fue su príncipe a principios del siglo XIII.",
+   "gobierno": "Alejandro Nevski gobernó Pereyáslavl entre 1238 y 1252, en los mismos años en que venció a los suecos y a los caballeros alemanes. Su hijo Dmitri la conservó, pero tuvo que luchar contra su hermano Andréi, que llamó en su ayuda a los mongoles.",
+   "desenlace": "Iván, hijo de Dmitri, la heredó en 1294. Su tío Andréi intentó quitársela dos veces, y los príncipes de Moscú y de Tver lo defendieron. Al morir sin hijos en 1302, Daniel de Moscú ocupó el principado y ya no lo devolvió."
+  },
+  "history": {
+   "origen": "The city took the name of the old Pereyaslavl of the south, near Kyiv. It belonged to the grand princes of Vladimir, who gave it to one of their sons. Yaroslav, the father of Alexander Nevsky, was its prince at the beginning of the 13th century.",
+   "gobierno": "Alexander Nevsky ruled Pereyaslavl between 1238 and 1252, in the same years in which he defeated the Swedes and the German knights. His son Dmitry kept it, but had to fight his brother Andrey, who called the Mongols to his aid.",
+   "desenlace": "Ivan, son of Dmitry, inherited it in 1294. His uncle Andrey tried to take it from him twice, and the princes of Moscow and Tver defended him. When he died without children in 1302, Daniel of Moscow occupied the principality and never gave it back."
+  },
+  "evolucion": [
+   {
+    "anio": 1238,
+    "texto": "Alejandro Nevski recibe el principado de su padre, Yaroslav.",
+    "text": "Alexander Nevsky receives the principality from his father, Yaroslav."
+   },
+   {
+    "anio": 1294,
+    "texto": "Iván Dmítrievich hereda Pereyáslavl-Zalesski de su padre.",
+    "text": "Ivan Dmitrievich inherits Pereyaslavl-Zalessky from his father."
+   },
+   {
+    "anio": 1296,
+    "texto": "Una reunión de príncipes permite a Iván conservar su ciudad.",
+    "text": "A meeting of princes allows Ivan to keep his city."
+   },
+   {
+    "anio": 1302,
+    "texto": "Iván muere sin hijos, y Daniel de Moscú se queda con Pereyáslavl.",
+    "text": "Ivan dies without children, and Daniel of Moscow takes Pereyaslavl."
+   }
+  ]
+ },
+ "Flandes de los Estados": {
+  "resumen": "Flandes de los Estados era la franja norte del antiguo condado de Flandes, junto a la desembocadura del Escalda. Los holandeses la conquistaron a los españoles a principios del siglo XVII. No fue una provincia con voto: la gobernaban directamente los Estados Generales.",
+  "summary": "States Flanders was the northern strip of the old county of Flanders, beside the mouth of the Scheldt. The Dutch conquered it from the Spanish at the beginning of the 17th century. It was not a province with a vote: the States General governed it directly.",
+  "historia": {
+   "origen": "La comarca había seguido durante siglos la suerte de Flandes. Era un laberinto de islas, canales y marismas, y el mar se tragaba a menudo las tierras. Quien la dominaba podía cerrar el paso de los barcos hacia el puerto de Amberes.",
+   "gobierno": "Mauricio de Nassau tomó Sluis y Aardenburg en 1604. Los holandeses hicieron de aquella franja una «tierra de la Generalidad», es decir, un territorio sin gobierno propio. Las grandes obras de desecación fueron uniendo las islas en tierra firme.",
+   "desenlace": "España reconoció la conquista en 1648, en la paz de Münster. Los franceses la ocuparon a finales del siglo XVIII, durante sus guerras de la Revolución. Tras la caída de Napoleón volvió a los Países Bajos, y hoy es la parte continental de Zelanda."
+  },
+  "history": {
+   "origen": "The district had followed the fate of Flanders for centuries. It was a maze of islands, channels and marshes, and the sea often swallowed the land. Whoever controlled it could close the passage of ships towards the port of Antwerp.",
+   "gobierno": "Maurice of Nassau took Sluis and Aardenburg in 1604. The Dutch made that strip a «Generality Land», that is, a territory without a government of its own. The great drainage works gradually joined the islands into firm land.",
+   "desenlace": "Spain recognised the conquest in 1648, in the Peace of Münster. The French occupied it at the end of the 18th century, during their wars of the Revolution. After the fall of Napoleon it returned to the Netherlands, and today it is the mainland part of Zeeland."
+  },
+  "evolucion": [
+   {
+    "anio": 1604,
+    "texto": "Mauricio de Nassau conquista Sluis y Aardenburg a los españoles.",
+    "text": "Maurice of Nassau conquers Sluis and Aardenburg from the Spanish."
+   },
+   {
+    "anio": 1648,
+    "texto": "España reconoce la independencia holandesa y la pérdida de la comarca.",
+    "text": "Spain recognises Dutch independence and the loss of the district."
+   },
+   {
+    "anio": 1795,
+    "texto": "Francia incorpora Flandes de los Estados a su territorio.",
+    "text": "France incorporates States Flanders into its territory."
+   },
+   {
+    "anio": 1814,
+    "texto": "La comarca vuelve a los Países Bajos y se une a Zelanda.",
+    "text": "The district returns to the Netherlands and joins Zeeland."
+   }
+  ]
+ },
+ "Güeldres de los Estados": {
+  "sinEnlace": [
+   "Felipe II",
+   "Philip II"
+  ],
+  "conEnlace": [
+   "CARLOS5",
+   "LUIS14FRA"
+  ],
+  "resumen": "Güeldres fue la última de las diecisiete provincias que consiguió Carlos V. La mayor parte se unió a la rebelión contra España en 1579 y formó una de las siete provincias de la república holandesa. El sur, con la ciudad de Geldern, siguió en manos de los españoles.",
+  "summary": "Guelders was the last of the seventeen provinces that Charles V obtained. Most of it joined the rebellion against Spain in 1579 and formed one of the seven provinces of the Dutch republic. The south, with the town of Geldern, remained in the hands of the Spanish.",
+  "historia": {
+   "origen": "Güeldres era un ducado desde el siglo XIV, y sus duques lucharon mucho tiempo contra los de Borgoña. Guillermo de Cléveris se rindió a Carlos V en 1543. Las ciudades y los nobles conservaron una asamblea propia, los Estados de Güeldres.",
+   "gobierno": "La provincia se dividió en la guerra contra España. Nimega entró en la Unión de Utrecht en 1579, pero volvió enseguida al lado español. Zutphen sufrió una matanza en 1572. Mauricio de Nassau recuperó las dos ciudades en 1591.",
+   "desenlace": "La provincia tenía tres distritos, dirigidos por Nimega, Zutphen y Arnhem, y enviaba sus delegados a los Estados Generales. Luis XIV la ocupó entre 1672 y 1674. La república y sus provincias terminaron con la invasión francesa de 1795."
+  },
+  "history": {
+   "origen": "Guelders had been a duchy since the 14th century, and its dukes fought for a long time against those of Burgundy. William of Cleves surrendered to Charles V in 1543. The towns and the nobles kept an assembly of their own, the States of Guelders.",
+   "gobierno": "The province was divided in the war against Spain. Nijmegen joined the Union of Utrecht in 1579, but soon returned to the Spanish side. Zutphen suffered a massacre in 1572. Maurice of Nassau recovered the two towns in 1591.",
+   "desenlace": "The province had three districts, led by Nijmegen, Zutphen and Arnhem, and sent its delegates to the States General. Louis XIV occupied it between 1672 and 1674. The republic and its provinces ended with the French invasion of 1795."
+  },
+  "evolucion": [
+   {
+    "anio": 1543,
+    "texto": "Guillermo de Cléveris renuncia a Güeldres en favor de Carlos V.",
+    "text": "William of Cleves gives up Guelders in favour of Charles V."
+   },
+   {
+    "anio": 1572,
+    "texto": "Las tropas españolas arrasan Zutphen y matan a muchos de sus vecinos.",
+    "text": "Spanish troops lay waste Zutphen and kill many of its townspeople."
+   },
+   {
+    "anio": 1579,
+    "texto": "Güeldres participa en la Unión de Utrecht contra Felipe II.",
+    "text": "Guelders takes part in the Union of Utrecht against Philip II."
+   },
+   {
+    "anio": 1591,
+    "texto": "Mauricio de Nassau conquista Zutphen y Nimega para la república.",
+    "text": "Maurice of Nassau conquers Zutphen and Nijmegen for the republic."
+   },
+   {
+    "anio": 1672,
+    "texto": "El ejército de Luis XIV ocupa la provincia durante dos años.",
+    "text": "The army of Louis XIV occupies the province for two years."
+   }
+  ]
+ },
+ "Principado abacial de Stavelot-Malmedy": {
+  "resumen": "Stavelot y Malmedy eran dos abadías de las Ardenas con un solo abad. San Remaclo las fundó en el siglo VII. Sus tierras formaron un pequeño principado de la Iglesia dentro del Imperio, que duró más de mil años, hasta la llegada de los franceses.",
+  "summary": "Stavelot and Malmedy were two abbeys of the Ardennes with a single abbot. Saint Remaclus founded them in the 7th century. Their lands formed a small principality of the Church within the Empire, which lasted more than a thousand years, until the arrival of the French.",
+  "historia": {
+   "origen": "Remaclo llegó hacia 651 a los bosques de las Ardenas para convertir a sus habitantes. Fundó dos monasterios a pocos kilómetros uno del otro. Los reyes francos les dieron tierras, y los dos pueblos crecieron alrededor de sus iglesias.",
+   "gobierno": "El abad gobernaba las dos casas y era a la vez príncipe del Imperio. Los monjes de Stavelot encargaron grandes obras de orfebrería, como el relicario de san Remaclo, del siglo XIII. Los dos monasterios discutieron a menudo por cuál era el primero.",
+   "desenlace": "El ejército de la Revolución francesa ocupó el principado, y la paz de Lunéville lo entregó a Francia en 1801. En 1815, Malmedy fue para Prusia, mientras Stavelot quedó en los Países Bajos. Bélgica reunió las dos ciudades después de la Primera Guerra Mundial."
+  },
+  "history": {
+   "origen": "Remaclus arrived around 651 in the forests of the Ardennes to convert their inhabitants. He founded two monasteries a few kilometres from each other. The Frankish kings gave them lands, and the two towns grew around their churches.",
+   "gobierno": "The abbot governed the two houses and was at the same time a prince of the Empire. The monks of Stavelot commissioned great works by goldsmiths, such as the reliquary of Saint Remaclus, of the 13th century. The two monasteries often argued over which was the first.",
+   "desenlace": "The army of the French Revolution occupied the principality, and the Peace of Lunéville gave it to France in 1801. In 1815, Malmedy went to Prussia, while Stavelot remained in the Netherlands. Belgium reunited the two towns after the First World War."
+  },
+  "evolucion": [
+   {
+    "anio": 651,
+    "texto": "San Remaclo funda la abadía de Stavelot, en las Ardenas, por estos años.",
+    "text": "Saint Remaclus founds the abbey of Stavelot around this time."
+   },
+   {
+    "anio": 1268,
+    "texto": "Los orfebres terminan el relicario de san Remaclo.",
+    "text": "The goldsmiths finish the reliquary of Saint Remaclus."
+   },
+   {
+    "anio": 1801,
+    "texto": "La paz de Lunéville entrega a Francia las tierras de la abadía.",
+    "text": "The Peace of Lunéville gives the lands of the abbey to France."
+   },
+   {
+    "anio": 1815,
+    "texto": "El congreso de Viena separa las dos ciudades: Malmedy pasa a Prusia.",
+    "text": "The Congress of Vienna separates the two towns: Malmedy passes to Prussia."
+   }
+  ]
+ },
+ "Perche": {
+  "resumen": "El Perche es una comarca de bosques y colinas al sur de Normandía. Los señores de Châteaudun se hicieron condes de Mortagne y del Perche en el siglo XI. Fueron grandes viajeros y cruzados. La familia se extinguió en 1226, y el condado pasó a la corona de Francia.",
+  "summary": "The Perche is a district of forests and hills in the south of Normandy. The lords of Châteaudun became counts of Mortagne and of the Perche in the 11th century. They were great travellers and crusaders. The family died out in 1226, and the county passed to the crown of France.",
+  "historia": {
+   "origen": "Un gran bosque cubría la comarca y la separaba de sus vecinos. Rotrou de Châteaudun unió Mortagne y Nogent en el siglo XI. Su hijo Geoffroy luchó en 1066 en Hastings, con Guillermo el Conquistador, y murió en 1100.",
+   "gobierno": "Rotrou el Grande tomó el título de conde del Perche y murió en 1144 en el asedio de Ruan. Su familia estaba emparentada con los reyes de Inglaterra y de Navarra. Un hijo suyo, Esteban, fue canciller de Sicilia y arzobispo de Palermo.",
+   "desenlace": "Rotrou II murió en 1191 en la cruzada, en el asedio de Acre. El conde Tomás cayó en 1217 en la batalla de Lincoln, con las tropas francesas que habían invadido Inglaterra. Lo heredó su tío Guillermo, obispo de Châlons, el último de la familia."
+  },
+  "history": {
+   "origen": "A great forest covered the district and separated it from its neighbours. Rotrou of Châteaudun joined Mortagne and Nogent in the 11th century. His son Geoffrey fought at Hastings in 1066, with William the Conqueror, and died in 1100.",
+   "gobierno": "Rotrou the Great took the title of count of the Perche and died in 1144 at the siege of Rouen. His family was related to the kings of England and Navarre. A son of his, Stephen, was chancellor of Sicily and archbishop of Palermo.",
+   "desenlace": "Rotrou II died in 1191 on crusade, at the siege of Acre. Count Thomas fell in 1217 at the battle of Lincoln, with the French troops that had invaded England. His uncle William, bishop of Châlons, the last of the family, inherited from him."
+  },
+  "evolucion": [
+   {
+    "anio": 1066,
+    "texto": "Geoffroy, hijo del conde Rotrou, combate en la batalla de Hastings.",
+    "text": "Geoffrey, son of Count Rotrou, fights at the battle of Hastings."
+   },
+   {
+    "anio": 1144,
+    "texto": "El conde Rotrou el Grande muere en combate durante el asedio de Ruan.",
+    "text": "Rotrou the Great dies at the siege of Rouen."
+   },
+   {
+    "anio": 1191,
+    "texto": "Rotrou II muere durante la cruzada, en el asedio de Acre.",
+    "text": "Rotrou II dies during the crusade, at the siege of Acre."
+   },
+   {
+    "anio": 1217,
+    "texto": "El conde Tomás muere en la batalla de Lincoln, en Inglaterra.",
+    "text": "Count Thomas dies at the battle of Lincoln, in England."
+   },
+   {
+    "anio": 1226,
+    "texto": "Muere el obispo Guillermo de Châlons, el último conde de la familia.",
+    "text": "Bishop William, the last count of the family, dies."
+   }
+  ]
+ },
+ "Brescia": {
+  "resumen": "Brescia, al pie de los Alpes, fue una ciudad libre de Lombardía y después una de las posesiones más fieles de Venecia. Sus armeros eran famosos en toda Europa. Antes de ser veneciana la dominaron el tirano Ezzelino, los Scaligeri, los Visconti y Pandolfo Malatesta.",
+  "summary": "Brescia, at the foot of the Alps, was a free city of Lombardy and later one of the most loyal possessions of Venice. Its armourers were famous throughout Europe. Before it was Venetian it was dominated by the tyrant Ezzelino, the Scaligeri, the Visconti and Pandolfo Malatesta.",
+  "historia": {
+   "origen": "Los galos cenomanos fundaron la ciudad, que los romanos llamaron Brixia. En el siglo XII, los vecinos eligieron cónsules y quitaron poder al obispo. Entre ellos predicó Arnaldo de Brescia, que atacaba las riquezas de la Iglesia.",
+   "gobierno": "Las luchas entre las grandes familias abrieron la puerta a los señores de fuera. El obispo Berardo Maggi gobernó para poner paz. Después mandaron por turnos los Scaligeri de Verona, los Visconti de Milán y Pandolfo Malatesta.",
+   "desenlace": "Los brescianos se rebelaron contra Filippo Maria Visconti y se entregaron a Venecia en 1426. Gastón de Foix saqueó la ciudad en 1512, cuando volvió al lado veneciano. Dos rectores enviados por la república la gobernaron hasta 1797."
+  },
+  "history": {
+   "origen": "The Cenomani Gauls founded the city, which the Romans called Brixia. In the 12th century, the townspeople elected consuls and took power from the bishop. Among them preached Arnold of Brescia, who attacked the riches of the Church.",
+   "gobierno": "The struggles between the great families opened the door to outside lords. Bishop Berardo Maggi governed in order to bring peace. Afterwards the Scaligeri of Verona, the Visconti of Milan and Pandolfo Malatesta ruled in turn.",
+   "desenlace": "The people of Brescia rebelled against Filippo Maria Visconti and gave themselves to Venice in 1426. Gaston of Foix sacked the city in 1512, when it returned to the Venetian side. Two rectors sent by the republic governed it until 1797."
+  },
+  "evolucion": [
+   {
+    "anio": 1127,
+    "texto": "Un documento nombra a los cónsules que gobiernan la ciudad.",
+    "text": "A document names the consuls who govern the city."
+   },
+   {
+    "anio": 1426,
+    "texto": "Brescia se rebela contra los Visconti de Milán y se entrega a Venecia.",
+    "text": "Brescia rebels against the Visconti and gives itself to Venice."
+   },
+   {
+    "anio": 1512,
+    "texto": "Las tropas francesas de Gastón de Foix saquean la ciudad.",
+    "text": "The French troops of Gaston of Foix sack the city."
+   },
+   {
+    "anio": 1797,
+    "texto": "Termina el dominio de Venecia con la llegada de los franceses.",
+    "text": "The rule of Venice ends with the arrival of the French."
+   }
+  ]
+ }
+}
