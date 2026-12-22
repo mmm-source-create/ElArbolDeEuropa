@@ -97,9 +97,6 @@ export const MONARCAS_MEDIEVALES = Object.freeze({
   "DION1": {
     "resumen": "Rey de Portugal que reforzó la administración, la agricultura y la organización del reino. Su reinado consolidó la frontera portuguesa y favoreció el desarrollo institucional y cultural de la monarquía."
   },
-  "JAIME2AR": {
-    "resumen": "Rey de Aragón que consolidó la proyección mediterránea de la Corona tras la crisis siciliana. Su diplomacia y sus alianzas situaron a la casa de Aragón en el centro de la política del Mediterráneo occidental."
-  },
   "ENRIQ7": {
     "resumen": "Primer emperador de la casa de Luxemburgo. Intentó restaurar la autoridad imperial en Italia, pero su temprana muerte dejó incompleto un proyecto que anticipaba el ascenso de su dinastía."
   },
@@ -123,9 +120,6 @@ export const MONARCAS_MEDIEVALES = Object.freeze({
   },
   "MARGARITA1NORD": {
     "resumen": "Reina y regente que reunió Dinamarca, Noruega y Suecia bajo su autoridad y sentó las bases de la Unión de Kalmar. Fue la figura política dominante del norte de Europa a finales del siglo XIV."
-  },
-  "LADI2": {
-    "resumen": "Gran duque de Lituania convertido en rey de Polonia por su matrimonio con Eduviges. Su bautismo y la unión dinástica polaco-lituana abrieron una nueva etapa en la historia de Europa oriental."
   },
   "EDUV1": {
     "resumen": "Reina de Polonia por derecho propio y esposa de Ladislao Jagellón. Su matrimonio vinculó Polonia con Lituania y tuvo consecuencias decisivas para la cristianización y la política de Europa oriental."
