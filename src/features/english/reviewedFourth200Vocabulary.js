@@ -375,6 +375,7 @@ export const FOURTH_200_LABELS = {"Estatuderato":"Stadtholdership","Gran princip
   "Rey / Déspota": "King / Despot",
   "Consorte": "Consort",
   "Señor": "Lord",
+  "Señora consorte": "Lady consort",
   "Conde": "Count",
   "Duque": "Duke",
   "Papa": "Pope",

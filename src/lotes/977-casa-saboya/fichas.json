@@ -1,0 +1,901 @@
+{
+ "HUMBERTO1SAB": {
+  "name": "Humbert I of Savoy",
+  "role": "Count in Maurienne and Chablais",
+  "nickname": "Whitehand",
+  "aliases": [
+   "Humberto Blancamano",
+   "Umberto Biancamano",
+   "Humbert aux Blanches Mains"
+  ],
+  "resumen": "Primer antepasado seguro de la casa de Saboya. Conde en los Alpes al servicio del último rey de Borgoña y después del emperador Conrado II, reunió tierras a ambos lados de los pasos alpinos.",
+  "summary": "The first certain ancestor of the house of Savoy. A count in the Alps in the service of the last king of Burgundy and then of Emperor Conrad II, he gathered lands on both sides of the Alpine passes.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Un conde del reino de Borgoña",
+    "A count of the kingdom of Burgundy",
+    "Su origen no está probado; los autores antiguos lo hicieron sajón, y los modernos lo relacionan con familias condales de Belley o de Troyes. Fue hombre de confianza de la reina Ermengarda, viuda de Rodolfo III de Borgoña. Cuando el reino pasó en 1032 al emperador Conrado II, lo apoyó y recibió el Chablais.",
+    "His origin is unproven; older authors made him a Saxon, and modern ones link him to the comital families of Belley or Troyes. He was a trusted man of Queen Ermengarde, widow of Rudolf III of Burgundy. When the kingdom passed to Emperor Conrad II in 1032 he supported him and received the Chablais."
+   ],
+   [
+    "El comienzo de la dinastía",
+    "The start of the dynasty",
+    "Con su esposa Ausilia tuvo cuatro hijos: Amadeo I de Saboya, el arzobispo Burcardo, el obispo Aimón de Sion y Oddone de Saboya. Los dos laicos le sucedieron uno tras otro. Murió un 1 de julio, entre 1047 y 1051, y fue enterrado en Saint-Jean-de-Maurienne.",
+    "With his wife Auxilia he had four sons: Amadeus I of Savoy, Archbishop Burchard, Bishop Aymon of Sion and Otto of Savoy. The two laymen succeeded him one after the other. He died on a 1 July, between 1047 and 1051, and was buried at Saint-Jean-de-Maurienne."
+   ]
+  ]
+ },
+ "AMEDEO1SAB": {
+  "name": "Amadeus I of Savoy",
+  "role": "Count of Savoy",
+  "aliases": [
+   "Amadeo la Cola",
+   "Amedeo I di Savoia",
+   "Amédée la Queue"
+  ],
+  "resumen": "Hijo mayor de Humberto Blancamano. Las crónicas lo llamaron «la Cola» por el largo séquito con el que se presentó ante el emperador en Verona.",
+  "summary": "The eldest son of Humbert Whitehand. Chroniclers called him “the Tail” because of the long retinue with which he came before the emperor in Verona.",
+  "refs": [
+   {
+    "titulo": "Dizionario Biografico degli Italiani — «Amedeo I, conte di Savoia»",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-i-conte-di-savoia_(Dizionario-Biografico)/"
+   },
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Un séquito que dio nombre",
+    "A retinue that gave a name",
+    "Aparece junto a Humberto I de Saboya desde 1022 y con el título de conde desde 1030, cuando dio con su esposa Adelaida la iglesia de Matassine al monasterio de Cluny. Su hijo Humberto murió antes que él. La última noticia segura es del 10 de diciembre de 1051; el condado pasó a su hermano Oddone de Saboya.",
+    "He appears beside Humbert I of Savoy from 1022 and with the title of count from 1030, when he and his wife Adelaide gave the church of Matassine to the monastery of Cluny. His son Humbert died before him. The last certain record is of 10 December 1051; the county passed to his brother Otto of Savoy."
+   ]
+  ]
+ },
+ "ODDONESAB": {
+  "name": "Otto of Savoy",
+  "role": "Count of Savoy",
+  "aliases": [
+   "Otón de Saboya",
+   "Odón de Saboya",
+   "Oddon de Maurienne"
+  ],
+  "resumen": "Hijo menor de Humberto Blancamano. Su matrimonio con Adelaida de Susa, hacia 1046, llevó a la casa de Saboya a Turín y al Piamonte.",
+  "summary": "The youngest son of Humbert Whitehand. His marriage to Adelaide of Susa, about 1046, brought the house of Savoy to Turin and Piedmont.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Los pasos de los Alpes",
+    "The Alpine passes",
+    "Se casó con Adelaida de Susa, heredera de la marca de Turín. Las tierras de la pareja iban de los Alpes al Po y dominaban los pasos del Mont-Cenis y del Gran San Bernardo. Hacia 1051 heredó también el condado de su hermano Amadeo I de Saboya. Su hija Berta se casó con el futuro emperador Enrique IV. Murió en 1060; le sucedió Pedro I de Saboya.",
+    "He married Adelaide of Susa, heiress of the march of Turin. The couple’s lands ran from the Alps to the Po and controlled the passes of Mont Cenis and the Great St Bernard. About 1051 he also inherited the county of his brother Amadeus I of Savoy. His daughter Bertha married the future Emperor Henry IV. He died in 1060; Peter I of Savoy succeeded him."
+   ]
+  ]
+ },
+ "ADELAIDASUSA": {
+  "name": "Adelaide of Susa",
+  "role": "Marchioness of Turin and Susa, countess consort and regent of Savoy",
+  "aliases": [
+   "Adelaida de Turín",
+   "Adelaide di Torino",
+   "Adelaide di Susa"
+  ],
+  "resumen": "Marquesa de Turín y Susa. Gobernó sus tierras durante medio siglo, por encima de tres maridos y dos hijos, y acompañó a su yerno Enrique IV a Canosa en 1077.",
+  "summary": "Marchioness of Turin and Susa. She ruled her lands for half a century, outlasting three husbands and two sons, and accompanied her son-in-law Henry IV to Canossa in 1077.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La heredera de Turín",
+    "The heiress of Turin",
+    "Hija del marqués Manfredo Udalrico y de Berta, se casó primero con el duque Germán IV de Suabia y después con Enrique de Monferrato. Hacia 1046 se casó con Oddone de Saboya, padre de sus cinco hijos. Viuda en 1060, fue regente por Pedro I de Saboya y siguió firmando los actos de la familia cuando él y Amadeo II de Saboya fueron mayores.",
+    "A daughter of Marquis Manfred Udalric and Bertha, she married first Duke Hermann IV of Swabia and then Henry of Montferrat. About 1046 she married Otto of Savoy, the father of her five children. Widowed in 1060, she was regent for Peter I of Savoy and went on signing the family’s acts when he and Amadeus II of Savoy came of age."
+   ],
+   [
+    "Canosa",
+    "Canossa",
+    "Su hija Berta era esposa de Enrique IV. A principios de 1077 Adelaida escoltó a la pareja hasta Canosa, tomó parte en las conversaciones con Gregorio VII y se hizo garante de la buena voluntad del rey. Fue también tutora de su nieto Humberto II de Saboya. Cuando murió, en diciembre de 1091, la marca de Turín se deshizo entre varios herederos y ciudades.",
+    "Her daughter Bertha was the wife of Henry IV. Early in 1077 Adelaide escorted the couple to Canossa, took part in the talks with Gregory VII and stood surety for the king’s good faith. She was also guardian of her grandson Humbert II of Savoy. When she died in December 1091 the march of Turin broke up among several heirs and cities."
+   ]
+  ]
+ },
+ "PEDRO1SAB": {
+  "name": "Peter I of Savoy",
+  "role": "Count of Savoy",
+  "aliases": [
+   "Pietro I di Savoia",
+   "Pierre I de Savoie"
+  ],
+  "resumen": "Hijo mayor de Oddone de Saboya y de Adelaida de Susa. Fue conde y marqués a la sombra de su madre, y murió de forma violenta sin hijos varones.",
+  "summary": "The eldest son of Otto of Savoy and Adelaide of Susa. He was count and marquis in his mother’s shadow, and died violently without sons.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El hijo de Adelaida",
+    "Adelaide’s son",
+    "Heredó en 1060, todavía niño, y Adelaida de Susa gobernó por él hasta 1064. Ese año se casó con Inés de Aquitania, con la que tuvo a Inés, casada con Federico de Montbéliard. Participó con su madre y con su hermano en la acogida a Enrique IV de camino a Canosa. Lo mataron el 9 de agosto de 1078. Le sucedió Amadeo II de Saboya.",
+    "He inherited in 1060, while still a child, and Adelaide of Susa ruled for him until 1064. That year he married Agnes of Aquitaine, with whom he had Agnes, who married Frederick of Montbéliard. With his mother and brother he received Henry IV on the way to Canossa. He was killed on 9 August 1078. Amadeus II of Savoy succeeded him."
+   ]
+  ]
+ },
+ "AMEDEO2SAB": {
+  "name": "Amadeus II of Savoy",
+  "role": "Count of Savoy",
+  "aliases": [
+   "Amedeo II di Savoia",
+   "Amédée II de Savoie"
+  ],
+  "resumen": "Segundo hijo de Oddone de Saboya y de Adelaida de Susa. Escoltó a su cuñado Enrique IV hasta Canosa y fue conde menos de dos años.",
+  "summary": "The second son of Otto of Savoy and Adelaide of Susa. He escorted his brother-in-law Henry IV to Canossa and was count for less than two years.",
+  "refs": [
+   {
+    "titulo": "Dizionario Biografico degli Italiani — «Amedeo II, conte di Savoia»",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-ii-conte-di-savoia_(Dizionario-Biografico)/"
+   }
+  ],
+  "parts": [
+   [
+    "Con el papa y con el emperador",
+    "With the pope and with the emperor",
+    "Hacia 1070 juró en Roma, con otros nobles borgoñones, proteger a la Santa Sede, y en 1074 Gregorio VII se lo recordó al invitarlo a socorrer Bizancio. En 1077 acompañó con Adelaida de Susa a Enrique IV hasta Canosa y salió garante de él ante el papa. Sucedió a Pedro I de Saboya en agosto de 1078 y murió en Turín el 26 de enero de 1080. Le heredó Humberto II de Saboya.",
+    "About 1070 he swore in Rome, with other Burgundian nobles, to protect the Holy See, and in 1074 Gregory VII reminded him of it when he invited him to help Byzantium. In 1077, with Adelaide of Susa, he accompanied Henry IV to Canossa and stood surety for him before the pope. He succeeded Peter I of Savoy in August 1078 and died in Turin on 26 January 1080. Humbert II of Savoy inherited."
+   ]
+  ]
+ },
+ "JUANAGINEBRASAB": {
+  "name": "Joan of Geneva",
+  "role": "Countess consort of Savoy",
+  "aliases": [
+   "Giovanna di Ginevra",
+   "Jeanne de Genève"
+  ],
+  "resumen": "Esposa de Amadeo II de Saboya y madre de Humberto II. De ella apenas se conoce el nombre y su probable origen en la casa condal de Ginebra.",
+  "summary": "The wife of Amadeus II of Savoy and the mother of Humbert II. Little more is known of her than her name and her probable origin in the comital house of Geneva.",
+  "refs": [
+   {
+    "titulo": "Dizionario Biografico degli Italiani — «Amedeo II, conte di Savoia»",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-ii-conte-di-savoia_(Dizionario-Biografico)/"
+   }
+  ],
+  "parts": [
+   [
+    "Una condesa casi desconocida",
+    "An almost unknown countess",
+    "El Dizionario Biografico degli Italiani la presenta con cautela: «parece» que Amadeo II de Saboya se casó con una Juana, hija del conde Geroldo de Ginebra. Se le atribuyen como hijos Humberto II de Saboya, Adelaida, esposa de Manasés de Coligny, Ausilia, esposa de Humberto de Beaujeu, y Oddone.",
+    "The Dizionario Biografico degli Italiani presents her with caution: it “seems” that Amadeus II of Savoy married a Joan, daughter of Count Gerold of Geneva. The children attributed to her are Humbert II of Savoy, Adelaide, wife of Manasses of Coligny, Auxilia, wife of Humbert of Beaujeu, and Oddone."
+   ]
+  ]
+ },
+ "HUMBERTO2SAB": {
+  "name": "Humbert II of Savoy",
+  "role": "Count of Savoy",
+  "nickname": "the Fat",
+  "aliases": [
+   "Umberto il Rinforzato",
+   "Humbert le Renforcé"
+  ],
+  "resumen": "Conde de Saboya desde niño. Al morir su abuela Adelaida perdió casi todo el Piamonte y volvió la política de su casa hacia Francia.",
+  "summary": "Count of Savoy from childhood. When his grandmother Adelaide died he lost almost all of Piedmont, and he turned the policy of his house towards France.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La herencia perdida",
+    "The lost inheritance",
+    "Hijo de Amadeo II de Saboya, heredó en 1080 bajo la tutela de Adelaida de Susa. Cuando ella murió, en 1091, otros pretendientes y las ciudades ocuparon la marca de Turín, y Humberto solo conservó el valle de Susa. Hacia 1090 se casó con Gisela de Borgoña, hermana del futuro papa Calixto II.",
+    "A son of Amadeus II of Savoy, he inherited in 1080 under the guardianship of Adelaide of Susa. When she died in 1091 other claimants and the cities took the march of Turin, and Humbert kept only the valley of Susa. About 1090 he married Gisela of Burgundy, a sister of the future Pope Callixtus II."
+   ],
+   [
+    "Hacia Francia",
+    "Towards France",
+    "Murió en Moûtiers el 19 de octubre de 1103. Su hijo Amadeo III de Saboya era menor de edad. Su hija Adelaida de Maurienne se casó en 1115 con Luis VI de Francia, y los reyes de Francia posteriores descienden de ella.",
+    "He died at Moûtiers on 19 October 1103. His son Amadeus III of Savoy was a minor. His daughter Adelaide of Maurienne married Louis VI of France in 1115, and the later kings of France descend from her."
+   ]
+  ]
+ },
+ "GISELABORGSAB": {
+  "name": "Gisela of Burgundy",
+  "role": "Countess consort of Savoy and marchioness of Montferrat",
+  "aliases": [
+   "Gisela de Borgoña-Condado",
+   "Gisèle de Bourgogne"
+  ],
+  "resumen": "Hija del conde palatino Guillermo I de Borgoña y hermana del papa Calixto II. Fue condesa de Saboya y después marquesa de Monferrato.",
+  "summary": "A daughter of Count Palatine William I of Burgundy and a sister of Pope Callixtus II. She was Countess of Savoy and later Marchioness of Montferrat.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Entre Saboya y Monferrato",
+    "Between Savoy and Montferrat",
+    "Se casó hacia 1090 con Humberto II de Saboya. Al enviudar, en 1103, gobernó por su hijo Amadeo III de Saboya con un consejo de vasallos fieles, pero pronto dejó la corte para casarse con el marqués Rainiero de Monferrato. De su primer matrimonio nació también Adelaida de Maurienne, reina de Francia. Vivía aún en 1133.",
+    "She married Humbert II of Savoy about 1090. Widowed in 1103, she governed for her son Amadeus III of Savoy with a council of loyal vassals, but soon left the court to marry Marquis Rainier of Montferrat. Adelaide of Maurienne, Queen of France, was also a child of her first marriage. She was still alive in 1133."
+   ]
+  ]
+ },
+ "AMEDEO3SAB": {
+  "name": "Amadeus III of Savoy",
+  "role": "Count of Savoy",
+  "aliases": [
+   "Amedeo III di Savoia",
+   "Amédée III de Savoie"
+  ],
+  "resumen": "Conde de Saboya, cuñado de Luis VI de Francia y fundador de la abadía de Hautecombe. Murió en Chipre durante la Segunda Cruzada.",
+  "summary": "Count of Savoy, brother-in-law of Louis VI of France and founder of the abbey of Hautecombe. He died in Cyprus during the Second Crusade.",
+  "refs": [
+   {
+    "titulo": "Dizionario Biografico degli Italiani — «Amedeo III, conte di Savoia»",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-iii-conte-di-savoia_(Dizionario-Biografico)/"
+   }
+  ],
+  "parts": [
+   [
+    "Turín, ida y vuelta",
+    "Turin, there and back",
+    "Hijo de Humberto II de Saboya y de Gisela de Borgoña, llegó a la mayoría de edad en 1109. Tomó el título de conde de Turín en 1131, pero el emperador Lotario III lo expulsó de la ciudad en 1136. Fundó o apoyó las casas de Saint-Sulpice, Hautecombe y Chézery. Hautecombe fue desde el siglo XII panteón de su familia.",
+    "A son of Humbert II of Savoy and Gisela of Burgundy, he came of age in 1109. He took the title of Count of Turin in 1131, but Emperor Lothair III drove him out of the city in 1136. He founded or supported the houses of Saint-Sulpice, Hautecombe and Chézery. From the twelfth century Hautecombe was his family’s burial place."
+   ],
+   [
+    "La cruzada",
+    "The crusade",
+    "En marzo de 1147 recibió en Susa al papa Eugenio III y tomó la cruz. Viajó con su hermanastro Guillermo de Monferrato y con su sobrino Luis VII de Francia. Murió en Nicosia; el Dizionario Biografico degli Italiani da el 1 de abril de 1148 y Medieval Lands el 30 de agosto. Le sucedió Humberto III de Saboya. Su hija Mafalda de Saboya fue la primera reina de Portugal.",
+    "In March 1147 he received Pope Eugene III at Susa and took the cross. He travelled with his half-brother William of Montferrat and his nephew Louis VII of France. He died in Nicosia; the Dizionario Biografico degli Italiani gives 1 April 1148 and Medieval Lands 30 August. Humbert III of Savoy succeeded him. His daughter Mafalda of Savoy was the first queen of Portugal."
+   ]
+  ]
+ },
+ "MATILDEALBON": {
+  "name": "Matilda of Albon",
+  "role": "Countess consort of Savoy",
+  "aliases": [
+   "Mahaut d’Albon",
+   "Mathilde d’Albon",
+   "Matilde de Viennois"
+  ],
+  "resumen": "Hija del conde Guigo de Albon y segunda esposa de Amadeo III de Saboya. Fue la madre de Humberto III el Beato.",
+  "summary": "A daughter of Count Guigues of Albon and the second wife of Amadeus III of Savoy. She was the mother of Humbert III the Blessed.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   },
+   {
+    "titulo": "Dizionario Biografico degli Italiani — «Amedeo III, conte di Savoia»",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-iii-conte-di-savoia_(Dizionario-Biografico)/"
+   }
+  ],
+  "parts": [
+   [
+    "Entre dos casas rivales",
+    "Between two rival houses",
+    "Venía de la familia de los condes de Albon, señores del Delfinado, con los que los Saboya tuvieron guerras de frontera. Medieval Lands fecha su boda con Amadeo III de Saboya en 1134 o 1135, después de un primer matrimonio de él; otras genealogías la adelantan a 1123. Aparece en documentos con su marido y con su hijo Humberto III de Saboya hasta marzo de 1148. El Dizionario Biografico degli Italiani la da también como madre de Mafalda de Saboya; Medieval Lands lo ve improbable por las fechas.",
+    "She came from the family of the counts of Albon, lords of the Dauphiné, with whom the Savoys fought border wars. Medieval Lands dates her marriage to Amadeus III of Savoy to 1134 or 1135, after a first marriage of his; other genealogies put it back to 1123. She appears in charters with her husband and her son Humbert III of Savoy until March 1148. The Dizionario Biografico degli Italiani also makes her the mother of Mafalda of Savoy; Medieval Lands finds this unlikely because of the dates."
+   ]
+  ]
+ },
+ "MATILDESABPORT": {
+  "name": "Mafalda of Savoy",
+  "role": "Queen consort of Portugal",
+  "aliases": [
+   "Matilde de Saboya",
+   "Mafalda de Saboia",
+   "Mafalda de Maurienne"
+  ],
+  "resumen": "Primera reina de Portugal, por su matrimonio con Alfonso Enríquez. Fue la madre de Sancho I.",
+  "summary": "The first queen of Portugal, through her marriage to Afonso Henriques. She was the mother of Sancho I.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   },
+   {
+    "titulo": "Dizionario Biografico degli Italiani — «Amedeo III, conte di Savoia»",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-iii-conte-di-savoia_(Dizionario-Biografico)/"
+   }
+  ],
+  "parts": [
+   [
+    "La primera reina",
+    "The first queen",
+    "Hija de Amadeo III de Saboya, se casó con Alfonso Enríquez, primer rey de Portugal; los documentos del rey sitúan la boda en 1146 y una crónica un año antes. Tuvieron tres hijos y tres hijas, entre ellos Sancho I de Portugal. Medieval Lands da su muerte en Coímbra el 4 de noviembre de 1157; está enterrada en el monasterio de Santa Cruz.",
+    "A daughter of Amadeus III of Savoy, she married Afonso Henriques, the first king of Portugal; the king’s charters place the marriage in 1146 and a chronicle a year earlier. They had three sons and three daughters, among them Sancho I of Portugal. Medieval Lands gives her death in Coimbra on 4 November 1157; she is buried in the monastery of Santa Cruz."
+   ]
+  ]
+ },
+ "HUMBERTO3SAB": {
+  "name": "Humbert III of Savoy",
+  "role": "Count of Savoy",
+  "nickname": "the Blessed",
+  "aliases": [
+   "Umberto il Beato",
+   "Humbert le Bienheureux"
+  ],
+  "resumen": "Conde de Saboya durante cuarenta años, enemigo de Federico Barbarroja en Italia y beatificado en 1836. Se casó cuatro veces antes de tener un hijo varón.",
+  "summary": "Count of Savoy for forty years, an enemy of Frederick Barbarossa in Italy, and beatified in 1836. He married four times before he had a son.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   },
+   {
+    "titulo": "Dizionario Biografico degli Italiani — «Amedeo III, conte di Savoia»",
+    "url": "https://www.treccani.it/enciclopedia/amedeo-iii-conte-di-savoia_(Dizionario-Biografico)/"
+   }
+  ],
+  "parts": [
+   [
+    "Contra Barbarroja",
+    "Against Barbarossa",
+    "Hijo de Amadeo III de Saboya y de Matilde de Albon, quiso recuperar Turín y chocó con el emperador Federico Barbarroja. En 1174 el emperador quemó Susa y puso los obispados de Turín, Belley y Tarentaise bajo su autoridad directa. Humberto no acudió al tribunal imperial y fue condenado en ausencia al destierro y a la pérdida de sus tierras. La sentencia se estaba ejecutando cuando murió.",
+    "A son of Amadeus III of Savoy and Matilda of Albon, he tried to recover Turin and clashed with Emperor Frederick Barbarossa. In 1174 the emperor burned Susa and put the bishoprics of Turin, Belley and Tarentaise under his direct authority. Humbert did not appear before the imperial court and was condemned in his absence to banishment and the loss of his lands. The sentence was being enforced when he died."
+   ],
+   [
+    "Cuatro matrimonios",
+    "Four marriages",
+    "Se casó con Faydiva, con Gertrudis de Flandes, con Clemencia de Zähringen, divorciada de Enrique el León, y hacia 1175 con Beatriz de Vienne, madre de su único hijo varón, Tomás I de Saboya. Murió en Chambéry el 4 de marzo de 1189 y fue enterrado en Hautecombe.",
+    "He married Faydiva, Gertrude of Flanders, Clementia of Zähringen, who was divorced from Henry the Lion, and, about 1175, Beatrice of Vienne, the mother of his only son, Thomas I of Savoy. He died in Chambéry on 4 March 1189 and was buried at Hautecombe."
+   ]
+  ]
+ },
+ "BEATRIZVIENNE": {
+  "name": "Beatrice of Vienne",
+  "role": "Countess consort of Savoy",
+  "aliases": [
+   "Beatriz de Mâcon",
+   "Béatrix de Vienne"
+  ],
+  "resumen": "Cuarta esposa de Humberto III de Saboya y madre de Tomás I. Ayudó a gobernar durante la minoría de su hijo.",
+  "summary": "The fourth wife of Humbert III of Savoy and the mother of Thomas I. She helped to govern during her son’s minority.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La madre del heredero",
+    "The mother of the heir",
+    "Hija del conde Gerardo de Mâcon y Vienne, de la familia de los condes de Borgoña, se casó con Humberto III de Saboya hacia 1175. En junio de 1189 Tomás I de Saboya confirmó las donaciones de su padre con el consejo de Beatriz y de su tutor, el marqués Bonifacio de Monferrato. Murió el 8 de abril de 1230, fecha que recuerda el necrologio de Hautecombe.",
+    "A daughter of Count Gerard of Mâcon and Vienne, from the family of the counts of Burgundy, she married Humbert III of Savoy about 1175. In June 1189 Thomas I of Savoy confirmed his father’s donations with the advice of Beatrice and of his guardian, Marquis Boniface of Montferrat. She died on 8 April 1230, a date recorded in the necrology of Hautecombe."
+   ]
+  ]
+ },
+ "INESFAUCIGNY": {
+  "name": "Agnes of Faucigny",
+  "role": "Lady of Faucigny and countess consort of Savoy",
+  "aliases": [
+   "Agnès de Faucigny",
+   "Señora de Faucigny"
+  ],
+  "resumen": "Heredera de Faucigny y esposa de Pedro II de Saboya. Su única hija llevó el señorío a los delfines de Viennois.",
+  "summary": "The heiress of Faucigny and the wife of Peter II of Savoy. Her only daughter took the lordship to the dauphins of Viennois.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Una herencia disputada",
+    "A disputed inheritance",
+    "Hija y heredera de Aimón II de Faucigny, se casó hacia 1236 con Pedro de Saboya, que era entonces un hijo menor sin tierras y acabó siendo Pedro II de Saboya. Heredó Faucigny en 1253. En sus testamentos de 1262 dejó como herederos a su marido y a su hija Beatriz, casada con el delfín Guigo. Faucigny pasó así a los delfines, rivales de los Saboya. Murió el 11 de agosto de 1268.",
+    "The daughter and heiress of Aymon II of Faucigny, she married Peter of Savoy about 1236; he was then a younger son without land and ended as Peter II of Savoy. She inherited Faucigny in 1253. In her wills of 1262 she named as heirs her husband and her daughter Beatrice, wife of the dauphin Guigues. Faucigny thus passed to the dauphins, rivals of the Savoys. She died on 11 August 1268."
+   ]
+  ]
+ },
+ "ALIXMERANIA": {
+  "name": "Adelaide of Merania",
+  "role": "Countess palatine of Burgundy and countess consort of Savoy",
+  "aliases": [
+   "Alix de Merania",
+   "Alix de Borgoña",
+   "Adelaida de Borgoña, condesa palatina"
+  ],
+  "resumen": "Condesa palatina de Borgoña. Viuda de Hugo de Chalon, se casó en 1267 con el futuro Felipe I de Saboya, que había dejado la carrera eclesiástica.",
+  "summary": "Countess palatine of Burgundy. The widow of Hugh of Chalon, in 1267 she married the future Philip I of Savoy, who had left his career in the Church.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Condesa palatina de Borgoña",
+    "Countess palatine of Burgundy",
+    "Hija de Otón de Andechs, duque de Merania, y de Beatriz de Hohenstaufen, fue condesa palatina de Borgoña. De su primer marido, Hugo de Chalon, tuvo a Guía de Borgoña, casada con Tomás III de Saboya. El 11 de junio de 1267 se casó con Felipe I de Saboya, que había sido arzobispo electo de Lyon. Murió en Évian el 8 de marzo de 1279.",
+    "A daughter of Otto of Andechs, Duke of Merania, and Beatrice of Hohenstaufen, she was countess palatine of Burgundy. By her first husband, Hugh of Chalon, she had Guia of Burgundy, who married Thomas III of Savoy. On 11 June 1267 she married Philip I of Savoy, who had been archbishop-elect of Lyon. She died at Évian on 8 March 1279."
+   ]
+  ]
+ },
+ "BLANCABORGSAB": {
+  "name": "Blanche of Burgundy, Countess of Savoy",
+  "role": "Countess consort of Savoy",
+  "aliases": [
+   "Blanca de Borgoña y Francia",
+   "Blanche de Bourgogne"
+  ],
+  "resumen": "Hija del duque Roberto II de Borgoña y nieta de san Luis. Fue esposa de Eduardo de Saboya, a quien no sobrevivió ningún hijo varón.",
+  "summary": "A daughter of Duke Robert II of Burgundy and a granddaughter of Saint Louis. She was the wife of Edward of Savoy, who left no son.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Nieta de san Luis",
+    "A granddaughter of Saint Louis",
+    "Hija de Roberto II de Borgoña y de Inés de Francia, se casó en Montbard el 18 de octubre de 1307 con el futuro Eduardo de Saboya, conde desde 1323. Cuando él murió cerca de París, en 1329, el condado pasó a su hermano Aimón de Saboya. Blanca murió en Dijon a finales de julio de 1348.",
+    "A daughter of Robert II of Burgundy and Agnes of France, she married the future Edward of Savoy, count from 1323, at Montbard on 18 October 1307. When he died near Paris in 1329 the county passed to his brother Aymon of Savoy. Blanche died in Dijon at the end of July 1348."
+   ]
+  ]
+ },
+ "TOMAS3SAB": {
+  "name": "Thomas III of Savoy",
+  "role": "Lord of Piedmont",
+  "aliases": [
+   "Tomás III de Piamonte",
+   "Tommaso III di Savoia"
+  ],
+  "resumen": "Hijo mayor de Tomás II de Saboya. Gobernó el Piamonte y murió antes que su tío, de modo que el condado de Saboya pasó a su hermano Amadeo V.",
+  "summary": "The eldest son of Thomas II of Savoy. He ruled Piedmont and died before his uncle, so the county of Savoy passed to his brother Amadeus V.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La rama del Piamonte",
+    "The Piedmont branch",
+    "Heredó en 1259 las tierras italianas de Tomás II de Saboya, que estaban en gran parte perdidas, y adquirió Pinerolo y Turín. Se casó en 1274 con Guía de Borgoña. Murió el 16 de mayo de 1282, dos días después de hacer testamento. Su hijo mayor, Felipe de Saboya-Acaya, era un niño, y la sucesión de Saboya fue en 1285 para Amadeo V de Saboya.",
+    "In 1259 he inherited the Italian lands of Thomas II of Savoy, which were largely lost, and he acquired Pinerolo and Turin. In 1274 he married Guia of Burgundy. He died on 16 May 1282, two days after making his will. His eldest son, Philip of Savoy-Achaea, was a child, and in 1285 the succession to Savoy went to Amadeus V of Savoy."
+   ]
+  ]
+ },
+ "GUIABORGSAB": {
+  "name": "Guia of Burgundy",
+  "role": "Lady consort of Piedmont",
+  "aliases": [
+   "Guía de Chalon",
+   "Guye de Bourgogne",
+   "Guida di Borgogna"
+  ],
+  "resumen": "Hija de Hugo de Chalon y de Adelaida de Merania, y esposa de Tomás III de Saboya. Defendió los derechos de sus hijos al enviudar.",
+  "summary": "A daughter of Hugh of Chalon and Adelaide of Merania, and the wife of Thomas III of Savoy. As a widow she defended her sons’ rights.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Viuda con cinco hijos",
+    "A widow with five sons",
+    "Se casó en mayo de 1274 con Tomás III de Saboya, cuando su madre, Adelaida de Merania, era esposa del conde Felipe. Viuda en 1282, un documento de 1286 sobre el Piamonte la nombra con sus cinco hijos: Felipe de Saboya-Acaya, Pedro, Tomás, Amadeo y Guillermo. Murió el 24 de junio de 1316.",
+    "She married Thomas III of Savoy in May 1274, when her mother, Adelaide of Merania, was the wife of Count Philip. Widowed in 1282, she is named in a document of 1286 on Piedmont with her five sons: Philip of Savoy-Achaea, Peter, Thomas, Amadeus and William. She died on 24 June 1316."
+   ]
+  ]
+ },
+ "FELIPEACAYA": {
+  "name": "Philip of Savoy-Achaea",
+  "role": "Lord of Piedmont and Prince of Achaea",
+  "aliases": [
+   "Felipe I de Piamonte",
+   "Filippo di Savoia-Acaia",
+   "Felipe de Acaya"
+  ],
+  "resumen": "Señor del Piamonte y, durante seis años, príncipe de Acaya en Grecia. Sus descendientes conservaron el título griego y gobernaron desde Pinerolo hasta 1418.",
+  "summary": "Lord of Piedmont and, for six years, Prince of Achaea in Greece. His descendants kept the Greek title and ruled from Pinerolo until 1418.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El sobrino relegado",
+    "The nephew passed over",
+    "Era el varón mayor de la familia cuando murió Felipe I de Saboya, en 1285, pero tenía siete años y el condado fue para su tío Amadeo V de Saboya. A cambio recibió Turín y Pinerolo, y tomó posesión del Piamonte en 1295.",
+    "He was the senior male of the family when Philip I of Savoy died in 1285, but he was seven years old and the county went to his uncle Amadeus V of Savoy. In exchange he received Turin and Pinerolo, and he took possession of Piedmont in 1295."
+   ],
+   [
+    "Príncipe en Grecia",
+    "A prince in Greece",
+    "En febrero de 1301 se casó en Roma con Isabel de Villehardouin, princesa de Acaya. En 1307 los dos tuvieron que renunciar al principado en favor de Felipe I de Tarento, y se separaron. En 1312 se casó con Catalina de Viennois, madre de su heredero, Jacobo de Saboya-Acaya. Murió el 23 de septiembre de 1334.",
+    "In February 1301 he married Isabella of Villehardouin, Princess of Achaea, in Rome. In 1307 the two had to renounce the principality in favour of Philip I of Taranto, and they separated. In 1312 he married Catherine of Viennois, the mother of his heir, James of Savoy-Achaea. He died on 23 September 1334."
+   ]
+  ]
+ },
+ "CATALINAVIENNOIS": {
+  "name": "Catherine of Viennois",
+  "role": "Lady consort of Piedmont",
+  "aliases": [
+   "Catalina de La Tour du Pin",
+   "Catherine de Viennois"
+  ],
+  "resumen": "Hija del delfín Humberto I y segunda esposa de Felipe de Saboya-Acaya. Fue tutora de sus hijos y rigió por ellos el Piamonte.",
+  "summary": "A daughter of the dauphin Humbert I and the second wife of Philip of Savoy-Achaea. She was guardian of her sons and governed Piedmont for them.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Tutora de cuatro hijos",
+    "Guardian of four sons",
+    "Hija de Humberto de La Tour du Pin, delfín de Viennois, y de Ana, se casó el 7 de mayo de 1312 con Felipe de Saboya-Acaya. Él la nombró tutora en su testamento de 1330, y el conde Aimón de Saboya lo confirmó en octubre de 1334. En 1337 negoció una boda para Jacobo de Saboya-Acaya con una hija del marqués de Saluzzo. Murió el 9 de diciembre de ese año.",
+    "A daughter of Humbert of La Tour du Pin, Dauphin of Viennois, and Anne, she married Philip of Savoy-Achaea on 7 May 1312. He named her guardian in his will of 1330, and Count Aymon of Savoy confirmed it in October 1334. In 1337 she negotiated a marriage for James of Savoy-Achaea with a daughter of the Marquis of Saluzzo. She died on 9 December of that year."
+   ]
+  ]
+ },
+ "JACOBOACAYA": {
+  "name": "James of Savoy-Achaea",
+  "role": "Lord of Piedmont",
+  "aliases": [
+   "Jacobo de Piamonte",
+   "Giacomo di Savoia-Acaia"
+  ],
+  "resumen": "Señor del Piamonte que se enfrentó a su primo el Conde Verde. Amadeo VI lo capturó en Pinerolo y le devolvió sus tierras en 1362.",
+  "summary": "The Lord of Piedmont who defied his cousin the Green Count. Amadeus VI captured him at Pinerolo and returned his lands in 1362.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Contra el Conde Verde",
+    "Against the Green Count",
+    "Heredó en 1334 a Felipe de Saboya-Acaya bajo la tutela de Catalina de Viennois. Disputó sin éxito Acaya a los Anjou y la autoridad a Amadeo VI de Saboya, que lo hizo prisionero en Pinerolo y ocupó todo el Piamonte. Lo recuperó por un tratado firmado el 2 de julio de 1362.",
+    "He inherited from Philip of Savoy-Achaea in 1334 under the guardianship of Catherine of Viennois. He unsuccessfully disputed Achaea with the Angevins, and authority with Amadeus VI of Savoy, who took him prisoner at Pinerolo and occupied all Piedmont. He recovered it by a treaty signed on 2 July 1362."
+   ],
+   [
+    "Un hijo desheredado",
+    "A disinherited son",
+    "Se casó tres veces. Excluyó de la herencia a su primogénito, Felipe, hijo de Sibila de Baux, a favor de los hijos de Margarita de Beaujeu. Felipe se rebeló, fue encerrado en Avigliana en 1368 y murió poco después. Jacobo había muerto en Pinerolo el 14 de mayo de 1367. Le sucedió Amadeo de Saboya-Acaya.",
+    "He married three times. He excluded his first-born, Philip, a son of Sibylla of Baux, from the inheritance in favour of the sons of Margaret of Beaujeu. Philip rebelled, was shut up at Avigliana in 1368 and died soon afterwards. James had died at Pinerolo on 14 May 1367. Amadeus of Savoy-Achaea succeeded him."
+   ]
+  ]
+ },
+ "MARGARITABEAUJEU": {
+  "name": "Margaret of Beaujeu",
+  "role": "Lady consort of Piedmont",
+  "aliases": [
+   "Marguerite de Beaujeu",
+   "Señora de Berzé"
+  ],
+  "resumen": "Tercera esposa de Jacobo de Saboya-Acaya. Consiguió que heredaran sus hijos, Amadeo y Luis, en lugar del primogénito de su marido.",
+  "summary": "The third wife of James of Savoy-Achaea. She secured the inheritance for her sons, Amadeus and Louis, instead of her husband’s first-born.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La herencia de sus hijos",
+    "Her sons’ inheritance",
+    "Hija de Eduardo I de Beaujeu, tenía quince años cuando se casó, en julio de 1362, con Jacobo de Saboya-Acaya. Tras enviudar denunció a su hijastro Felipe ante la corte de Saboya. Amadeo VI de Saboya la obligó a ceder la tutela de sus hijos, que se criaron en Chambéry. En 1388 los nombró herederos: Amadeo de Saboya-Acaya y Luis de Saboya-Acaya.",
+    "A daughter of Edward I of Beaujeu, she was fifteen when she married James of Savoy-Achaea in July 1362. After his death she accused her stepson Philip before the court of Savoy. Amadeus VI of Savoy forced her to give up the guardianship of her sons, who were brought up in Chambéry. In 1388 she named them her heirs: Amadeus of Savoy-Achaea and Louis of Savoy-Achaea."
+   ]
+  ]
+ },
+ "AMEDEOACAYA": {
+  "name": "Amadeus of Savoy-Achaea",
+  "role": "Lord of Piedmont",
+  "aliases": [
+   "Amadeo de Piamonte",
+   "Amedeo di Savoia-Acaia"
+  ],
+  "resumen": "Señor del Piamonte desde los cuatro años. En 1391 preparó una expedición a Grecia para recobrar Acaya, que nunca salió.",
+  "summary": "Lord of Piedmont from the age of four. In 1391 he prepared an expedition to Greece to recover Achaea, which never sailed.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El plan de Morea",
+    "The Morea plan",
+    "Hijo de Jacobo de Saboya-Acaya y de Margarita de Beaujeu, se crió en Chambéry junto a Amadeo VI de Saboya y volvió al Piamonte en 1378. En 1380 se casó con Catalina de Ginebra. En 1391 se tituló príncipe de Morea y quiso viajar a Grecia, pero la muerte del conde de Saboya obligó a aplazarlo. Solo tuvo hijas y le sucedió su hermano Luis de Saboya-Acaya.",
+    "A son of James of Savoy-Achaea and Margaret of Beaujeu, he was brought up in Chambéry beside Amadeus VI of Savoy and returned to Piedmont in 1378. In 1380 he married Catherine of Geneva. In 1391 he styled himself Prince of Morea and meant to travel to Greece, but the death of the Count of Savoy forced a delay. He had only daughters, and his brother Louis of Savoy-Achaea succeeded him."
+   ]
+  ]
+ },
+ "LUISACAYA": {
+  "name": "Louis of Savoy-Achaea",
+  "role": "Lord of Piedmont",
+  "aliases": [
+   "Luis de Piamonte",
+   "Ludovico di Savoia-Acaia"
+  ],
+  "resumen": "Último señor del Piamonte de la rama de Acaya y fundador de la Universidad de Turín.",
+  "summary": "The last lord of Piedmont from the Achaea branch and the founder of the University of Turin.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La universidad y el final de la rama",
+    "The university and the end of the branch",
+    "Sucedió en 1402 a su hermano Amadeo de Saboya-Acaya. En 1403 se casó con Bona de Saboya, hija de Amadeo VII de Saboya. Fundó la Universidad de Turín en 1405, según la fecha de Medieval Lands. Murió en Pinerolo el 11 de diciembre de 1418 sin hijos legítimos, y sus tierras se reunieron con las de Amadeo VIII de Saboya.",
+    "In 1402 he succeeded his brother Amadeus of Savoy-Achaea. In 1403 he married Bona of Savoy, a daughter of Amadeus VII of Savoy. He founded the University of Turin in 1405, according to the date in Medieval Lands. He died at Pinerolo on 11 December 1418 without legitimate children, and his lands were reunited with those of Amadeus VIII of Savoy."
+   ]
+  ]
+ },
+ "FRANCISCOJACINTOSAB": {
+  "name": "Francis Hyacinth of Savoy",
+  "role": "Duke of Savoy",
+  "aliases": [
+   "Francesco Giacinto di Savoia",
+   "François-Hyacinthe de Savoie"
+  ],
+  "resumen": "Duque de Saboya a los cinco años y muerto a los seis. Su breve reinado abrió la regencia de su madre, Cristina de Francia.",
+  "summary": "Duke of Savoy at five and dead at six. His short reign opened the regency of his mother, Christine of France.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Un duque de cinco años",
+    "A duke aged five",
+    "Heredó en octubre de 1637 a Víctor Amadeo I de Saboya. Gobernó por él Cristina de Francia, hermana de Luis XIII de Francia, cuya regencia discutieron los tíos del niño. Enfermó de fiebres el día en que cumplía seis años y murió en el castillo del Valentino, en Turín, el 4 de octubre de 1638. Le sucedió su hermano Carlos Manuel II de Saboya.",
+    "In October 1637 he inherited from Victor Amadeus I of Savoy. Christine of France, a sister of Louis XIII of France, governed for him, and the boy’s uncles disputed her regency. He fell ill with a fever on his sixth birthday and died in the castle of Valentino in Turin on 4 October 1638. His brother Charles Emmanuel II of Savoy succeeded him."
+   ]
+  ]
+ },
+ "CARLOSAMADEONEMOURS": {
+  "name": "Charles Amadeus of Savoy-Nemours",
+  "role": "Duke of Nemours and Genevois",
+  "aliases": [
+   "Carlos Amadeo de Nemours",
+   "Charles-Amédée de Savoie",
+   "Duque de Nemours"
+  ],
+  "resumen": "Duque de Nemours y del Genevois. Combatió contra Mazarino en la Fronda y murió en un duelo con su cuñado, el duque de Beaufort.",
+  "summary": "Duke of Nemours and Genevois. He fought against Mazarin in the Fronde and died in a duel with his brother-in-law, the Duke of Beaufort.",
+  "refs": [
+   {
+    "titulo": "Dizionario Biografico degli Italiani — «Maria Giovanna Battista di Savoia Nemours»",
+    "url": "https://www.treccani.it/enciclopedia/maria-giovanna-battista-di-savoia-nemours-duchessa-di-savoia_(Dizionario-Biografico)/"
+   }
+  ],
+  "parts": [
+   [
+    "Un duelo entre cuñados",
+    "A duel between brothers-in-law",
+    "Era cabeza de la rama de los Saboya instalada en Francia y se casó con Isabel de Vendôme. En la Fronda mandó tropas del príncipe de Condé. Beaufort, hermano de su esposa, mandaba las del duque de Orleans; los dos eran rivales en la política y en el amor. Se batieron el 30 de julio de 1652 y Nemours murió. Su hija mayor fue María Juana Bautista de Saboya-Nemours.",
+    "He was the head of the Savoy branch settled in France and married Elisabeth of Vendôme. In the Fronde he commanded troops of the Prince of Condé. Beaufort, his wife’s brother, commanded those of the Duke of Orléans; the two were rivals in politics and in love. They fought on 30 July 1652 and Nemours was killed. His eldest daughter was Marie Jeanne Baptiste of Savoy-Nemours."
+   ]
+  ]
+ },
+ "ISABELVENDOMENEM": {
+  "name": "Elisabeth of Vendôme",
+  "role": "Duchess consort of Nemours",
+  "aliases": [
+   "Isabel de Borbón-Vendôme",
+   "Élisabeth de Bourbon-Vendôme"
+  ],
+  "resumen": "Nieta de Enrique IV de Francia por la rama legitimada de Vendôme y esposa del duque de Nemours, a quien mató en duelo su propio hermano.",
+  "summary": "A granddaughter of Henry IV of France through the legitimated Vendôme line, and the wife of the Duke of Nemours, who was killed in a duel by her own brother.",
+  "refs": [
+   {
+    "titulo": "Dizionario Biografico degli Italiani — «Maria Giovanna Battista di Savoia Nemours»",
+    "url": "https://www.treccani.it/enciclopedia/maria-giovanna-battista-di-savoia-nemours-duchessa-di-savoia_(Dizionario-Biografico)/"
+   }
+  ],
+  "parts": [
+   [
+    "Entre el marido y el hermano",
+    "Between husband and brother",
+    "Hija de César de Borbón-Vendôme, se casó con Carlos Amadeo de Saboya-Nemours. Sus tres hijos varones murieron en la infancia. En 1652 su hermano, el duque de Beaufort, mató en duelo a su marido. Sus dos hijas hicieron grandes bodas: María Juana Bautista de Saboya-Nemours fue duquesa de Saboya, y María Francisca, reina de Portugal.",
+    "A daughter of César of Bourbon-Vendôme, she married Charles Amadeus of Savoy-Nemours. Their three sons died in infancy. In 1652 her brother, the Duke of Beaufort, killed her husband in a duel. Her two daughters made great marriages: Marie Jeanne Baptiste of Savoy-Nemours became Duchess of Savoy, and Maria Francisca, Queen of Portugal."
+   ]
+  ]
+ },
+ "JUANAVERRUA": {
+  "name": "Jeanne Baptiste d’Albert de Luynes",
+  "role": "Countess of Verrua",
+  "aliases": [
+   "Condesa de Verrua",
+   "Comtesse de Verrue",
+   "Jeanne-Baptiste d’Albert de Luynes"
+  ],
+  "resumen": "Condesa de Verrua, hija del duque de Luynes y amante de Víctor Amadeo II de Saboya. Fue la madre de María Victoria Francisca, princesa de Carignano.",
+  "summary": "Countess of Verrua, a daughter of the Duke of Luynes and the mistress of Victor Amadeus II of Savoy. She was the mother of Maria Vittoria Francesca, Princess of Carignano.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Una francesa en Turín",
+    "A Frenchwoman in Turin",
+    "Hija de Luis Carlos de Albert, duque de Luynes, fue la amante de Víctor Amadeo II de Saboya. Tuvieron dos hijos que el duque legitimó: María Victoria Francisca de Saboya, nacida en 1690, y Víctor Francisco, marqués de Susa. La hija se casó con Víctor Amadeo I de Saboya-Carignano, y los reyes de Cerdeña desde Carlos Alberto de Saboya descienden de esa unión. Murió el 18 de noviembre de 1736.",
+    "A daughter of Louis Charles d’Albert, Duke of Luynes, she was the mistress of Victor Amadeus II of Savoy. They had two children whom the duke legitimated: Maria Vittoria Francesca of Savoy, born in 1690, and Vittorio Francesco, Marquis of Susa. The daughter married Victor Amadeus I of Savoy-Carignano, and the kings of Sardinia from Charles Albert of Savoy descend from that union. She died on 18 November 1736."
+   ]
+  ]
+ },
+ "MARIATERESAESTESAB": {
+  "name": "Maria Theresa of Austria-Este",
+  "role": "Queen consort of Sardinia",
+  "aliases": [
+   "María Teresa de Austria-Este, reina de Cerdeña",
+   "Maria Teresa d’Asburgo-Este"
+  ],
+  "resumen": "Archiduquesa nacida en Milán y reina de Cerdeña por su matrimonio con Víctor Manuel I. Compartió con él los años de exilio en la isla.",
+  "summary": "An archduchess born in Milan and queen of Sardinia through her marriage to Victor Emmanuel I. She shared his years of exile on the island.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Del exilio al trono",
+    "From exile to the throne",
+    "Hija de Fernando Carlos de Austria-Este y de María Beatriz de Este, se casó en Turín el 25 de abril de 1789 con Víctor Manuel I de Saboya, entonces duque de Aosta. Fue reina desde 1802, cuando Napoleón dominaba el Piamonte, y volvió a Turín tras la restauración. Su marido abdicó en marzo de 1821. Solo tuvieron hijas que llegaran a adultas. Murió en Génova el 29 de marzo de 1832.",
+    "A daughter of Ferdinand Karl of Austria-Este and Maria Beatrice d’Este, she married Victor Emmanuel I of Savoy, then Duke of Aosta, in Turin on 25 April 1789. She was queen from 1802, when Napoleon controlled Piedmont, and returned to Turin after the restoration. Her husband abdicated in March 1821. Only daughters of theirs reached adulthood. She died in Genoa on 29 March 1832."
+   ]
+  ]
+ },
+ "MARIACRISTINANAPSAB": {
+  "name": "Maria Cristina of Naples and Sicily",
+  "role": "Queen consort of Sardinia",
+  "aliases": [
+   "María Cristina de Borbón, reina de Cerdeña",
+   "Maria Cristina di Borbone-Napoli"
+  ],
+  "resumen": "Hija de Fernando IV de Nápoles y reina de Cerdeña como esposa de Carlos Félix. Con ellos terminó la línea principal de los Saboya.",
+  "summary": "A daughter of Ferdinand IV of Naples and queen of Sardinia as the wife of Charles Felix. The senior line of the Savoys ended with them.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El final de la línea mayor",
+    "The end of the senior line",
+    "Hija de Fernando IV de Nápoles y de María Carolina de Austria, se casó por poderes en Palermo el 7 de marzo de 1807 con Carlos Félix de Saboya. Fue reina entre 1821 y 1831. No tuvieron hijos, y la corona pasó a Carlos Alberto de Saboya, de la rama de Carignano. Murió en Savona el 11 de marzo de 1849 y está enterrada en Hautecombe junto a su marido.",
+    "A daughter of Ferdinand IV of Naples and Archduchess Maria Carolina, she married Charles Felix of Savoy by proxy in Palermo on 7 March 1807. She was queen from 1821 to 1831. They had no children, and the crown passed to Charles Albert of Savoy, of the Carignano branch. She died in Savona on 11 March 1849 and is buried at Hautecombe beside her husband."
+   ]
+  ]
+ },
+ "MARIATERESATOSCSAB": {
+  "name": "Maria Theresa of Tuscany",
+  "role": "Queen consort of Sardinia",
+  "aliases": [
+   "María Teresa de Austria-Toscana",
+   "Maria Teresa d’Asburgo-Lorena"
+  ],
+  "resumen": "Hija del gran duque Fernando III de Toscana y esposa de Carlos Alberto de Saboya. Fue la madre de Víctor Manuel II, primer rey de Italia.",
+  "summary": "A daughter of Grand Duke Ferdinand III of Tuscany and the wife of Charles Albert of Savoy. She was the mother of Victor Emmanuel II, the first king of Italy.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La madre del primer rey de Italia",
+    "The mother of the first king of Italy",
+    "Nació en Viena, donde Fernando III de Toscana vivía exiliado. Se casó en Florencia el 30 de septiembre de 1817 con Carlos Alberto de Saboya, y con él vivió allí cuando Carlos Félix lo alejó de Turín por los sucesos de 1821. Fue reina de 1831 a 1849. Murió en Turín el 12 de enero de 1855, ocho días antes que su nuera, Adelaida de Austria.",
+    "She was born in Vienna, where Ferdinand III of Tuscany was living in exile. She married Charles Albert of Savoy in Florence on 30 September 1817, and lived there with him when Charles Felix kept him away from Turin over the events of 1821. She was queen from 1831 to 1849. She died in Turin on 12 January 1855, eight days before her daughter-in-law, Adelaide of Austria."
+   ]
+  ]
+ },
+ "VICTOREMANUEL2SAB": {
+  "name": "Victor Emmanuel II of Italy",
+  "role": "King of Sardinia, first king of Italy",
+  "aliases": [
+   "Víctor Manuel II de Cerdeña",
+   "Víctor Manuel II de Saboya",
+   "Vittorio Emanuele II"
+  ],
+  "resumen": "Último rey de Cerdeña y primer rey de Italia. Subió al trono el día de una derrota y lo dejó con capital en Roma.",
+  "summary": "The last king of Sardinia and the first king of Italy. He came to the throne on the day of a defeat and left it with Rome as his capital.",
+  "refs": [
+   {
+    "titulo": "Dizionario Biografico degli Italiani — «Vittorio Emanuele II di Savoia»",
+    "url": "https://www.treccani.it/enciclopedia/vittorio-emanuele-ii-di-savoia-re-d-italia_(Dizionario-Biografico)/"
+   },
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El heredero de una derrota",
+    "The heir to a defeat",
+    "Hijo de Carlos Alberto de Saboya y de María Teresa de Toscana, prefería la acción al estudio. En marzo de 1849 su padre, vencido por Austria, abdicó en él. En 1842 se había casado con Adelaida de Austria, con la que tuvo siete hijos. Desde 1869 su esposa morganática fue Rosa Vercellana, a quien conoció en 1847.",
+    "A son of Charles Albert of Savoy and Maria Theresa of Tuscany, he preferred action to study. In March 1849 his father, defeated by Austria, abdicated in his favour. In 1842 he had married Adelaide of Austria, with whom he had seven children. From 1869 his morganatic wife was Rosa Vercellana, whom he had met in 1847."
+   ],
+   [
+    "Rey de Italia",
+    "King of Italy",
+    "El 17 de marzo de 1861 tomó el título de rey de Italia. La guerra de 1866 le dio el Véneto pese a las derrotas militares, y en 1870, cuando cayó Napoleón III, sus tropas entraron en Roma. Mantuvo una diplomacia personal, a menudo a espaldas de sus ministros. Murió en Roma el 9 de enero de 1878.",
+    "On 17 March 1861 he took the title of King of Italy. The war of 1866 gave him the Veneto despite military defeats, and in 1870, when Napoleon III fell, his troops entered Rome. He kept up a personal diplomacy, often behind his ministers’ backs. He died in Rome on 9 January 1878."
+   ]
+  ]
+ },
+ "ADELAIDAAUSTSAB": {
+  "name": "Adelaide of Austria",
+  "role": "Queen consort of Sardinia",
+  "aliases": [
+   "María Adelaida de Austria",
+   "Maria Adelaide d’Asburgo-Lorena"
+  ],
+  "resumen": "Hija del archiduque Raniero, virrey de Lombardía-Véneto, y esposa de Víctor Manuel II. Murió a los treinta y dos años, tras siete partos en doce años.",
+  "summary": "A daughter of Archduke Rainer, viceroy of Lombardy-Venetia, and the wife of Victor Emmanuel II. She died at thirty-two, after seven births in twelve years.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Savoy",
+    "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Una reina discreta",
+    "A quiet queen",
+    "Era sobrina de Carlos Alberto de Saboya por su madre, María Isabel. Se casó en Stupinigi el 12 de abril de 1842 con el futuro Víctor Manuel II de Italia. Entre sus hijos estuvieron Humberto, rey de Italia; Amadeo, rey de España; María Clotilde y María Pía, reina de Portugal. Murió en Turín el 20 de enero de 1855, seis años antes de la unidad de Italia.",
+    "Through her mother, Maria Elisabeth, she was a niece of Charles Albert of Savoy. She married the future Victor Emmanuel II of Italy at Stupinigi on 12 April 1842. Among her children were Umberto, King of Italy; Amadeo, King of Spain; Maria Clotilde; and Maria Pia, Queen of Portugal. She died in Turin on 20 January 1855, six years before Italy was unified."
+   ]
+  ]
+ }
+}
