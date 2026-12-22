@@ -83,7 +83,7 @@ const CHRONOLOGY = {
   'leinster-sur': [LORDSHIP(FROM, 1346, 'Leinster anglonormando, dentro del señorío de Irlanda.'),
     P(1347, 1602, 'Leinster', ['Leinster'], ['irlanda'], 'Reino gaélico de los MacMurrough Kavanagh en el sur del Leinster; Kilkenny, sede de los Butler, y los O’Byrne de Wicklow no se separan.', {authorityCondition: 'control disputado'}),
     AFTER_1603],
-  ormond: [LORDSHIP(FROM, 1538, 'Tierras de los Butler dentro del señorío de Irlanda; el condado de Ormond se registra en el Atlas desde 1539.'), KINGDOM(1541)],
+  ormond: [LORDSHIP(FROM, 1538, 'Tierras de los Butler dentro del señorío de Irlanda; el condado de Ormond se registra en el Atlas desde 1539.'), LORDSHIP(1539, 1540), KINGDOM(1541)],
   'desmond-geraldino': [LORDSHIP(FROM, 1519, 'Tierras de los FitzGerald de Desmond dentro del señorío de Irlanda; el condado de Desmond se registra en el Atlas desde 1520.'),
     P(1520, 1583, 'Condado de Desmond', ['Condado de Desmond'], ['irlanda'], 'Condado de los FitzGerald de Desmond.'),
     KINGDOM(1584, 'Reino de Irlanda tras el último conde de Desmond registrado (1583).')],
