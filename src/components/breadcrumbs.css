@@ -1,0 +1,32 @@
+/* Breadcrumbs. Narrow pages (stories, information, territories, labs) set
+   --page-width; the trail steps out to the 1180px column of the other pages, so
+   its left edge does not move from one page to the next. */
+.public-breadcrumbs {
+  --trail-outset: max(0px, (min(1180px, 100vw - 32px) - var(--page-width, 1180px)) / 2);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 8px;
+  min-height: 24px;
+  margin: 0 calc(-1 * var(--trail-outset)) 16px;
+  padding: 0;
+  color: var(--eade-muted);
+  font: 500 var(--fs-xs, 11px)/1.5 var(--eade-sans);
+  text-align: left;
+}
+nav.public-breadcrumbs a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  border-radius: 3px;
+  color: var(--eade-muted);
+  text-decoration: underline transparent;
+  text-underline-offset: 4px;
+  transition: color .15s, text-decoration-color .15s;
+}
+nav.public-breadcrumbs a:is(:hover, :focus-visible) { color: var(--eade-wine); text-decoration-color: currentColor; }
+nav.public-breadcrumbs a:focus-visible { outline: 2px solid var(--eade-gold); outline-offset: 2px; }
+.public-breadcrumbs-separator { color: var(--eade-gold); }
+.public-breadcrumbs [aria-current="page"] { min-width: 0; color: var(--eade-ink); font-weight: 650; overflow-wrap: anywhere; }
+html[data-eade-motion="reduce"] .public-breadcrumbs a { transition: none; }
+@media (prefers-reduced-motion: reduce) { .public-breadcrumbs a { transition: none; } }

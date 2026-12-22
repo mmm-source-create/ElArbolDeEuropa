@@ -1,4 +1,5 @@
 // 10.x · Piezas comunes de los laboratorios: noindex, la barra de migas con el aviso y el enlace a «Europa en <año>».
+import Breadcrumbs from '../../components/Breadcrumbs.jsx';
 import {useEffect} from 'react';
 import {ArrowRight, CalendarRange, Check, Clock, FlaskConical} from 'lucide-react';
 import {LAB_INDEX_PATHS, LAB_INDEX_TEXT, nearYearPage} from './labCatalog.js';
@@ -18,12 +19,10 @@ export function useNoIndex() {
 export function LabBar({lang = 'es', title = null, otherHref, badge = null, number = null}) {
   const t = LAB_INDEX_TEXT[lang === 'en' ? 'en' : 'es'];
   return <div className="lab-bar">
-    <nav className="public-breadcrumbs" aria-label={t.breadcrumb}>
-      <a href={lang === 'en' ? '/en' : '/es'}>{t.home}</a><span aria-hidden="true">›</span>
-      {title ? <><a href={LAB_INDEX_PATHS[lang]}>{t.crumb}</a><span aria-hidden="true">›</span><span aria-current="page">{title}</span></>
-        : <span aria-current="page">{t.crumb}</span>}
+    <div className="lab-bar-trail">
+      <Breadcrumbs locale={lang} items={[{label: t.home, href: lang === 'en' ? '/en' : '/es'}, ...(title ? [{label: t.crumb, href: LAB_INDEX_PATHS[lang]}, {label: title}] : [{label: t.crumb}])]}/>
       {otherHref ? <a className="mp-lang" href={otherHref} hrefLang={lang === 'en' ? 'es' : 'en'}>{t.other}</a> : null}
-    </nav>
+    </div>
     {badge ? <p className="mp-badge" role="note">{number ? <b className="lab-number">{t.lab} {number}</b> : null}{badge}</p> : null}
   </div>;
 }

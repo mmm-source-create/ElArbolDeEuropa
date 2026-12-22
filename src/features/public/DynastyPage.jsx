@@ -1,3 +1,4 @@
+import Breadcrumbs from '../../components/Breadcrumbs.jsx';
 import EntityEvidence from '../../components/ClaimLink.jsx';
 import './thumbnailLookup.js';
 import {connectionUrl} from '../connections/connectionTree.js';
@@ -54,7 +55,7 @@ export default function DynastyPage({slug,initialData=null}) {
   const relationCount=(d?.casasOrigen?.length||0)+(d?.casasDerivadas?.length||0)+(d?.casasConectadas?.length||0)+internalBranches.length;
   const hasConnections=relationCount>0||branches.length>0;
   return <div className="public-site"><SiteHeader pathname={`/es/dinastia/${slug}`} prerendered={Boolean(initialData)}/><main className="public-main dynasty-page">
-    <nav className="public-breadcrumbs" aria-label="Migas de pan"><a href="/es">Inicio</a><span>›</span><a href="/es/dinastias">Dinastías</a><span>›</span><span aria-current="page">{d?.nombre||'Ficha'}</span></nav>
+    <Breadcrumbs items={[{label:'Inicio',href:'/es'},{label:'Dinastías',href:'/es/dinastias'},{label:d?.nombre||'Ficha'}]}/>
     {loading?<ReadingSkeleton kind="entity-body"/>:error||!d?<section className="public-error"><h1>Ficha no disponible</h1><p>No se ha podido cargar esta casa.</p><a href="/es/dinastias">Volver al catálogo de dinastías</a></section>:<>
       <header className="public-page-title dynasty-hero">
         {escudo?<figure className="dynasty-hero-figure"><DynastyArms dinastia={d.nombre} size={76} className="dynasty-hero-arms"/></figure>:<div className="public-page-icon"><Shield size={22}/></div>}<span>Casas y linajes · {d.editorial?'Historia de la dinastía':'Personas del Atlas'}</span>

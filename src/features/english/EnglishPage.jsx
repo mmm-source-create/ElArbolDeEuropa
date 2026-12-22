@@ -1,3 +1,4 @@
+import Breadcrumbs from '../../components/Breadcrumbs.jsx';
 import SourceList from '../../components/SourceList.jsx';
 import '../public/thumbnailLookup.js';
 import {EnglishEntityLayout} from './EnglishEntityPage.jsx';
@@ -39,7 +40,7 @@ export default function EnglishPage({ page = null, pathname, challengeContent = 
 }
 
 function PageTitle({ data, Icon, eyebrow }) {
-  return <><nav className="public-breadcrumbs" aria-label="Breadcrumb"><a href="/en">Home</a><span aria-hidden="true">›</span><span aria-current="page">{data.nombre}</span></nav><section className="public-page-title"><div className="public-page-icon"><Icon size={22}/></div><span>{eyebrow}</span><h1>{data.nombre}</h1><p>{data.description}</p></section></>;
+  return <><Breadcrumbs locale="en" items={[{label:'Home',href:'/en'},{label:data.nombre}]}/><section className="public-page-title"><div className="public-page-icon"><Icon size={22}/></div><span>{eyebrow}</span><h1>{data.nombre}</h1><p>{data.description}</p></section></>;
 }
 function EnglishCatalog({ data }) {
   const tipo = {people:'personas',dynasties:'dinastias',territories:'territorios',stories:'historias'}[data.type];

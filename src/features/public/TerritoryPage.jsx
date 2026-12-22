@@ -1,3 +1,4 @@
+import Breadcrumbs from '../../components/Breadcrumbs.jsx';
 import Institutions from '../../components/Institutions.jsx';
 import EntityEvidence from '../../components/ClaimLink.jsx';
 import {isNamedDynasty} from '../../data/dynastyNames.js';
@@ -39,7 +40,7 @@ export function TerritoryPage({slug,initialData=null}) {
  const casas=(t?.dinastias||[]).filter(isNamedDynasty).map(n=>({nombre:n,href:`/es/dinastia/${slugPublico(n)}`}));
  const partes=(t?.relacionados||[]).filter(n=>!t.componentes.includes(n.nombre)).map(n=>({nombre:n.nombre,href:`/es/territorio/${n.slug}`}));
  return <div className="public-site"><SiteHeader locale="es" pathname={`/es/territorio/${slug}`} prerendered={Boolean(initialData)}/><main className="public-main territory-page">
- <nav className="public-breadcrumbs" aria-label="Migas de pan"><a href="/es">Inicio</a><span aria-hidden="true">›</span><a href="/es/territorios">Territorios</a><span aria-hidden="true">›</span><span aria-current="page">{t?.nombre||'Ficha'}</span></nav>
+ <Breadcrumbs items={[{label:'Inicio',href:'/es'},{label:'Territorios',href:'/es/territorios'},{label:t?.nombre||'Ficha'}]}/>
  {loading&&<ReadingSkeleton kind="entity-body"/>}{error&&<p role="alert">No se ha podido cargar esta ficha. <a href="/es/territorios">Consultar el catálogo</a></p>}
  {t&&<><header className={`public-page-title territory-hero${t.situacion?' has-map':''}`}><div className="territory-hero-copy"><TerritoryIcon/><span>{rangoTexto(t.clase)} · {t.naturaleza==='agrupacion'?'Agrupación de exploración':t.naturaleza==='compuesta'?'Entidad compuesta':'Entidad histórica'}</span><h1>{t.nombre}</h1>
  <p>{t.resumen?<LinkedText parts={resumenParts}/>:t.nota||`Esta ficha reúne los gobiernos y las conexiones documentadas en la base para ${t.nombre}. La serie puede ser incompleta: la ausencia de registros no implica que el territorio careciera de gobierno.`}</p>
