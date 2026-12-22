@@ -32,12 +32,14 @@ test('Bolesław the Pious and Yolanda have parents, siblings with spouses, uncle
 });
 
 test('every card is bilingual and every new claim is documented', () => {
-  assert.equal(LOTE.personas.length, 31);
-  assert.equal(Object.keys(LOTE.fichas).length, 34);
+  // V12: Conrado de Brandeburgo (KONRADBRAND) merged into the older CONRADO1BRAND; his joint government,
+  // inferred there before, is now cited and stays approximate.
+  assert.equal(LOTE.personas.length, 30);
+  assert.equal(Object.keys(LOTE.fichas).length, 33);
   for (const [id, r] of Object.entries(LOTE.fichas)) assert(byId.has(id) && r.resumen && r.summary && r.refs.length && r.parts.every(p => p.length === 4), id);
   for (const key of Object.keys(LOTE.revisiones)) {
     const claim = personClaims(byId.get(key.split(':')[1])).find(c => c.id === key);
     assert(claim, key);
-    assert.equal(claim.certainty, 'documented', key);
+    assert.equal(claim.certainty, key === 'person:CONRADO1BRAND:government:Brandeburgo:1266:1304:Margrave' ? 'approximate' : 'documented', key);
   }
 });

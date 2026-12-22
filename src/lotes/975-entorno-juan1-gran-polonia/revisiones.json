@@ -471,7 +471,7 @@
    }
   ]
  },
- "person:KONSTANCJAPREM:spouse:KONRADBRAND": {
+ "person:KONSTANCJAPREM:spouse:CONRADO1BRAND": {
   "reviewedAt": "2026-12-17",
   "editor": "El Árbol de Europa",
   "certainty": "documented",
@@ -484,23 +484,11 @@
    }
   ]
  },
- "person:KONRADBRAND:father": {
+ "person:CONRADO1BRAND:government:Brandeburgo:1266:1304:Margrave": {
+  "amplia": true,
   "reviewedAt": "2026-12-17",
   "editor": "El Árbol de Europa",
-  "certainty": "documented",
-  "sources": [
-   {
-    "title": "Foundation for Medieval Genealogy · MedLands, Brandeburgo (margraves ascanios)",
-    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
-    "locator": "MedLands: «KONRAD von Brandenburg ([1236/45]-Schwedt [15 Mar/21 May] 1304, bur Kloster Chorin)» … «names (in order) \" IohannemOttonemConradumEricum \" as sons of \" Iohannes \" and his wife Sophia»",
-    "locatorEn": "MedLands: “KONRAD von Brandenburg ([1236/45]-Schwedt [15 Mar/21 May] 1304, bur Kloster Chorin)” … “names (in order) \" IohannemOttonemConradumEricum \" as sons of \" Iohannes \" and his wife Sophia”"
-   }
-  ]
- },
- "person:KONRADBRAND:government:Brandeburgo:1266:1304:Margrave": {
-  "reviewedAt": "2026-12-17",
-  "editor": "El Árbol de Europa",
-  "certainty": "documented",
+  "certainty": "approximate",
   "sources": [
    {
     "title": "Foundation for Medieval Genealogy · MedLands, Brandeburgo (margraves ascanios)",
@@ -510,7 +498,7 @@
    }
   ]
  },
- "person:KONRADBRAND:spouse:KONSTANCJAPREM": {
+ "person:CONRADO1BRAND:spouse:KONSTANCJAPREM": {
   "reviewedAt": "2026-12-17",
   "editor": "El Árbol de Europa",
   "certainty": "documented",
