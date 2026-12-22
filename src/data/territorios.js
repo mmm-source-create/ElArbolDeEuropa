@@ -1720,7 +1720,7 @@ const TERRITORIOS_BASE = Object.freeze({
 const RANKED_680=Object.fromEntries(Object.entries(RANKS_680).map(([name,etapas])=>[name,Object.freeze({...TERRITORIOS_BASE[name],etapas})]));
 const RANKED_690=Object.fromEntries(Object.entries(RANKS_690).map(([name,etapas])=>[name,Object.freeze({...TERRITORIOS_BASE[name],etapas})]));
 // 7.9.0: Oldenburg is raised to a duchy in 1774 (Peter Frederick Louis governs it as administrator for his cousin, 1785–1823); Strelitz is a duchy from 1701 and a grand duchy from 1815.
-const RANKS_790={Oldemburgo:[{desde:1774,clase:'ducado'}],'Mecklemburgo-Strelitz':[{desde:1701,hasta:1815,clase:'ducado'},{desde:1815,clase:'gran_ducado'}],
+const RANKS_790={Oldemburgo:[{desde:1774,hasta:1829,clase:'ducado'},{desde:1829,clase:'gran_ducado'}],'Mecklemburgo-Strelitz':[{desde:1701,hasta:1815,clase:'ducado'},{desde:1815,clase:'gran_ducado'}],
   // 7.17.0: Berthier's sovereign principality of Neuchâtel and Valangin (1806–1814).
   'Neuchâtel':[{desde:1806,hasta:1814,clase:'principado'}],
   // 7.18.0: Lippe was a county raised to a principality in 1789; Schaumburg-Lippe a county until Georg Wilhelm took the princely title in 1807.

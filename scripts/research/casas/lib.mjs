@@ -5,6 +5,7 @@ import fs from 'node:fs';
 const fold = t => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 export const medlands = (file, title) => ({title: `Foundation for Medieval Genealogy · MedLands, ${title}`, url: `https://fmg.ac/Projects/MedLands/${file}.htm`});
 export const rah = (nid, title) => ({title: `Real Academia de la Historia · Historia Hispánica, «${title}»`, url: `https://historia-hispanica.rah.es/biografias/${nid}-${fold(title)}`});
+export const ndb = (gnd, title, work, part = 'ndbcontent') => ({title: `${work} — «${title}»`, titleEn: `${work} — “${title}”`, url: `https://www.deutsche-biographie.de/gnd${gnd}.html#${part}`});
 const norm = t => t.normalize('NFC').replace(/\u00ad/g, '').replace(/\s+/g, ' ').trim();
 const CACHE = new URL('../../../.cache/casas/', import.meta.url);
 
