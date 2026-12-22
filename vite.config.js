@@ -15,21 +15,24 @@ const minifyJsonAssets = () => ({
   },
 });
 
-// V12 · The English chapters of the data batches (src/lotes/<name>/fichas.json) only feed the generators,
-// which run in Node: the browser reads them already written in the page or in public/english-meta/.
-// Leaving them out of the client bundle keeps them from weighing on the start of the Atlas.
-export const stripEnglishChapters = text => {
-  const cards = JSON.parse(text);
-  for (const card of Object.values(cards)) card.parts = card.parts.map(([titulo, , texto]) => [titulo, '', texto, '']);
-  return JSON.stringify(cards);
+// V12 · The bilingual cards of the data batches (src/lotes/<name>/fichas.json) and of the older deliveries
+// (src/content/v<number>/*.json) carry the long biographies and the English summary. Only the generators, which run
+// in Node, use them: the browser reads a biography already written in its page or in public/personas-meta/ and
+// public/english-meta/, and the Atlas shows the short `resumen`. The client bundle keeps every other field.
+const CARD_FILES = /\/src\/(lotes\/[^/]+\/fichas|content\/v\d+\/[^/]+|content\/v\d+People)\.json$/;
+export const stripLongTexts = text => {
+  const cards = JSON.parse(text), records = Object.values(cards);
+  if (Array.isArray(cards) || !records.length || !records.every(card => Array.isArray(card?.parts) && card.resumen)) return null;
+  return JSON.stringify(Object.fromEntries(Object.entries(cards).map(([id, {summary, ...card}]) => [id, {...card, parts: []}])));
 };
-const lightBatchCards = () => ({
-  name: 'light-batch-cards',
+const lightCards = () => ({
+  name: 'light-cards',
   apply: 'build',
   enforce: 'pre',
   transform(code, id, options) {
-    if (options?.ssr || !/\/src\/lotes\/[^/]+\/fichas\.json$/.test(id.split('?')[0].replaceAll('\\', '/'))) return null;
-    return {code: stripEnglishChapters(code), map: null};
+    if (options?.ssr || !CARD_FILES.test(id.split('?')[0].replaceAll('\\', '/'))) return null;
+    const light = stripLongTexts(code);
+    return light && {code: light, map: null};
   },
 });
 
@@ -37,7 +40,7 @@ const lightBatchCards = () => ({
 // imports and map assets bundled by the same build as the Atlas.
 export default defineConfig({
   publicDir: process.env.VITE_HOSTING_PROVIDER === 'cloudflare' ? false : 'public',
-  plugins: [minifyJsonAssets(), lightBatchCards()],
+  plugins: [minifyJsonAssets(), lightCards()],
   build: {
     // Public profiles and the Atlas share chunks. Keep module initialization
     // in source order so a lazy profile cannot call an uninitialized icon factory.
