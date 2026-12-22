@@ -1,0 +1,1582 @@
+{
+ "Principado de Valona": {
+  "conEnlace": [
+   "STEFANDUSAN"
+  ],
+  "resumen": "Valona, hoy Vlorë, es un puerto del sur de Albania, frente al talón de Italia. Los normandos, los bizantinos, los angevinos y los serbios se lo disputaron en la Edad Media. En el siglo XIV fue la capital de un pequeño principado, hasta que los otomanos lo conquistaron en 1414.",
+  "summary": "Valona, now Vlorë, is a port in southern Albania, facing the heel of Italy. Normans, Byzantines, Angevins and Serbs disputed it in the Middle Ages. In the 14th century it was the capital of a small principality, until the Ottomans conquered it in 1414.",
+  "historia": {
+   "origen": "La ciudad creció cerca de la antigua Aulón, un puerto del Imperio bizantino. Roberto Guiscardo la ocupó en 1080 y la usó como base para invadir los Balcanes. Los bizantinos la recuperaron cinco años después.",
+   "gobierno": "Después de la cuarta cruzada perteneció a los déspotas de Epiro y a los reyes de Sicilia. Los serbios de Esteban Dušan la tomaron en el siglo XIV. Al deshacerse su imperio, Valona quedó en manos de señores locales.",
+   "desenlace": "La familia Balšić, que gobernaba Zeta, llegó a dominar la ciudad. Los otomanos la conquistaron en 1414 y la conservaron casi quinientos años. En ella se proclamó la independencia de Albania en 1912."
+  },
+  "history": {
+   "origen": "The city grew near ancient Aulon, a port of the Byzantine Empire. Robert Guiscard occupied it in 1080 and used it as a base to invade the Balkans. The Byzantines recovered it five years later.",
+   "gobierno": "After the Fourth Crusade it belonged to the despots of Epirus and the kings of Sicily. The Serbs of Stefan Dušan took it in the 14th century. As their empire broke up, Valona was left in the hands of local lords.",
+   "desenlace": "The Balšić family, which ruled Zeta, came to dominate the city. The Ottomans conquered it in 1414 and kept it for almost five hundred years. The independence of Albania was proclaimed there in 1912."
+  },
+  "evolucion": [
+   {
+    "anio": 1080,
+    "texto": "Roberto Guiscardo ocupa el puerto para lanzar desde él su guerra en los Balcanes.",
+    "text": "Robert Guiscard occupies the port to launch his war in the Balkans from it."
+   },
+   {
+    "anio": 1204,
+    "texto": "La cuarta cruzada deshace el Imperio bizantino, y Valona pasa a Epiro.",
+    "text": "The Fourth Crusade breaks up the Byzantine Empire, and Valona passes to Epirus."
+   },
+   {
+    "anio": 1314,
+    "texto": "El emperador de Constantinopla recupera la ciudad para los bizantinos.",
+    "text": "The emperor of Constantinople recovers the city for the Byzantines."
+   },
+   {
+    "anio": 1414,
+    "texto": "Los otomanos conquistan Valona y acaban con sus señores cristianos.",
+    "text": "The Ottomans conquer Valona and put an end to its Christian lords."
+   }
+  ]
+ },
+ "Principado de Rostov": {
+  "resumen": "Rostov, a orillas del lago Nero, es una de las ciudades más antiguas de Rusia. Fue la primera capital de las tierras del nordeste, antes que Súzdal y Vladímir. Después de la invasión mongola quedó como centro de un principado pequeño, que Moscú absorbió en 1474.",
+  "summary": "Rostov, on the shore of Lake Nero, is one of the oldest cities in Russia. It was the first capital of the north-eastern lands, before Suzdal and Vladimir. After the Mongol invasion it was left as the centre of a small principality, which Moscow absorbed in 1474.",
+  "historia": {
+   "origen": "Las crónicas mencionan Rostov ya en el año 862. Los príncipes de Kiev gobernaron la región hasta el siglo XII, cuando la recibió Yuri Dolgoruki, hijo menor de Vladímir Monómaco.",
+   "gobierno": "Andréi Bogoliubski, el hijo de Yuri, prefirió residir en Vladímir, y Rostov perdió el primer lugar. La ciudad siguió siendo rica en iglesias y tuvo sus propios príncipes en la época de los mongoles.",
+   "desenlace": "Los mongoles la saquearon, y su decadencia fue rápida. Los príncipes de Moscú se hicieron con ella en 1474. Durante los dos siglos siguientes sufrió ataques de tártaros, lituanos y polacos."
+  },
+  "history": {
+   "origen": "The chronicles mention Rostov as early as 862. The princes of Kiev ruled the region until the 12th century, when it was received by Yuri Dolgoruky, a younger son of Vladimir Monomakh.",
+   "gobierno": "Andrei Bogolyubsky, Yuri's son, preferred to reside in Vladimir, and Rostov lost its first place. The city remained rich in churches and had its own princes in the time of the Mongols.",
+   "desenlace": "The Mongols sacked it, and its decline was rapid. The princes of Moscow took possession of it in 1474. During the following two centuries it suffered attacks by Tatars, Lithuanians and Poles."
+  },
+  "evolucion": [
+   {
+    "anio": 862,
+    "texto": "Las crónicas rusas mencionan Rostov por primera vez.",
+    "text": "The Russian chronicles mention Rostov for the first time."
+   },
+   {
+    "anio": 1125,
+    "texto": "Yuri Dolgoruki gobierna Rostov y Súzdal después de la muerte de su padre.",
+    "text": "Yuri Dolgoruky rules Rostov and Suzdal after the death of his father."
+   },
+   {
+    "anio": 1157,
+    "texto": "Andréi Bogoliubski hereda el país y traslada su capital a Vladímir.",
+    "text": "Andrei Bogolyubsky inherits the country and moves his capital to Vladimir."
+   },
+   {
+    "anio": 1239,
+    "texto": "Los mongoles han conquistado ya la región, y Rostov entra en decadencia.",
+    "text": "The Mongols have by now conquered the region, and Rostov goes into decline."
+   },
+   {
+    "anio": 1474,
+    "texto": "Los príncipes de Moscú incorporan Rostov a sus dominios.",
+    "text": "The princes of Moscow incorporate Rostov into their dominions."
+   }
+  ]
+ },
+ "Principado de Nizhni Nóvgorod-Súzdal": {
+  "resumen": "Nizhni Nóvgorod se fundó donde el Oká se une al Volga, en la frontera con los pueblos del este. En el siglo XIV fue la capital de un principado rico por el comercio, unido al de Súzdal. Compitió con Moscú, que lo absorbió entre 1390 y 1417.",
+  "summary": "Nizhny Novgorod was founded where the Oka joins the Volga, on the border with the peoples of the east. In the 14th century it was the capital of a principality rich from trade, joined to that of Suzdal. It competed with Moscow, which absorbed it between 1390 and 1417.",
+  "historia": {
+   "origen": "El gran príncipe Yuri de Vladímir levantó la ciudad como fortaleza hacia 1220, en tierras de los mordvinos. Muy pronto se convirtió en un gran mercado, porque dominaba el tráfico de los dos ríos.",
+   "gobierno": "Dependió al principio de los príncipes de Súzdal. En el siglo XIV tuvo sus propios grandes príncipes, que trataban directamente con los mongoles y discutían a Moscú el primer lugar entre los rusos.",
+   "desenlace": "Basilio I de Moscú la ocupó con la ayuda de la Horda de Oro. Los príncipes de Súzdal intentaron recuperarla durante años. Moscú la fortificó y la usó como base contra los tártaros de Kazán."
+  },
+  "history": {
+   "origen": "The grand prince Yuri of Vladimir built the city as a fortress around 1220, in the lands of the Mordvins. It very soon became a great market, because it dominated the traffic of the two rivers.",
+   "gobierno": "It depended at first on the princes of Suzdal. In the 14th century it had its own grand princes, who dealt directly with the Mongols and disputed with Moscow the first place among the Russians.",
+   "desenlace": "Vasily I of Moscow occupied it with the help of the Golden Horde. The princes of Suzdal tried to recover it for years. Moscow fortified it and used it as a base against the Tatars of Kazan."
+  },
+  "evolucion": [
+   {
+    "anio": 1221,
+    "texto": "Yuri de Vladímir funda la fortaleza en la unión del Oká y el Volga.",
+    "text": "Yuri of Vladimir founds the fortress at the meeting of the Oka and the Volga."
+   },
+   {
+    "anio": 1246,
+    "texto": "Los príncipes de Súzdal y Nizhni Nóvgorod gobiernan juntos la región.",
+    "text": "The princes of Suzdal and Nizhny Novgorod rule the region together."
+   },
+   {
+    "anio": 1390,
+    "texto": "Basilio I de Moscú ocupa la ciudad con la ayuda de los mongoles.",
+    "text": "Vasily I of Moscow occupies the city with the help of the Mongols."
+   },
+   {
+    "anio": 1417,
+    "texto": "La ciudad pasa definitivamente a formar parte del Estado de Moscú.",
+    "text": "The city finally becomes part of the state of Moscow."
+   },
+   {
+    "anio": 1445,
+    "texto": "Los tártaros de Ulug Mehmed se apoderan de la ciudad por un tiempo.",
+    "text": "The Tatars of Ulugh Muhammad seize the city for a time."
+   }
+  ]
+ },
+ "Principado de Úglich": {
+  "resumen": "Úglich, a orillas del Volga, fue la capital de un pequeño principado ruso en los siglos XIII y XIV. Los mongoles la devastaron varias veces. Iván I de Moscú adquirió el principado en 1329, y la ciudad quedó desde entonces dentro de los dominios moscovitas.",
+  "summary": "Uglich, on the banks of the Volga, was the capital of a small Russian principality in the 13th and 14th centuries. The Mongols devastated it several times. Ivan I of Moscow acquired the principality in 1329, and from then on the city lay within the Muscovite dominions.",
+  "historia": {
+   "origen": "Úglich es una de las ciudades antiguas del alto Volga. Cuando los príncipes de Rostov repartieron sus tierras entre los hijos, la ciudad se convirtió en la capital de un principado propio.",
+   "gobierno": "Era un Estado muy pequeño, sin fuerzas para defenderse. Los mongoles la saquearon en 1237, y sus ejércitos volvieron en 1284 y en 1293, cuando los príncipes rusos luchaban entre ellos.",
+   "desenlace": "Iván I de Moscú se hizo con el principado. En el siglo XVI Úglich era una ciudad grande y próspera. La ocupación polaca, entre 1610 y 1618, la dejó arruinada, y nunca recuperó su antigua importancia."
+  },
+  "history": {
+   "origen": "Uglich is one of the old towns of the upper Volga. When the princes of Rostov divided their lands among their sons, the town became the capital of its own principality.",
+   "gobierno": "It was a very small state, without the strength to defend itself. The Mongols sacked it in 1237, and their armies returned in 1284 and 1293, when the Russian princes were fighting each other.",
+   "desenlace": "Ivan I of Moscow obtained the principality. In the 16th century Uglich was a large and prosperous city. The Polish occupation, between 1610 and 1618, left it ruined, and it never recovered its former importance."
+  },
+  "evolucion": [
+   {
+    "anio": 1237,
+    "texto": "Los mongoles saquean Úglich durante la conquista de las tierras rusas.",
+    "text": "The Mongols sack Uglich during the conquest of the Russian lands."
+   },
+   {
+    "anio": 1293,
+    "texto": "Un nuevo ejército mongol devasta la ciudad, por tercera vez en el siglo.",
+    "text": "A new Mongol army devastates the city, for the third time that century."
+   },
+   {
+    "anio": 1329,
+    "texto": "Iván I de Moscú adquiere el principado y lo une a sus dominios.",
+    "text": "Ivan I of Moscow acquires the principality and joins it to his dominions."
+   },
+   {
+    "anio": 1408,
+    "texto": "Los tártaros vuelven a devastar la ciudad en una campaña contra Moscú.",
+    "text": "The Tatars devastate the city again in a campaign against Moscow."
+   },
+   {
+    "anio": 1610,
+    "texto": "Los polacos ocupan Úglich, donde permanecen ocho años.",
+    "text": "The Poles occupy Uglich, where they remain for eight years."
+   }
+  ]
+ },
+ "Podolia": {
+  "conEnlace": [
+   "ALGIRDASLIT",
+   "VYTAUTASLIT"
+  ],
+  "resumen": "Podolia es una meseta fértil entre el Dniéster y el Bug, en la actual Ucrania. Los lituanos la conquistaron a los tártaros en el siglo XIV. Polonia y Lituania se la repartieron después, y la parte occidental fue polaca desde 1400. Los otomanos la dominaron entre 1672 y 1699.",
+  "summary": "Podolia is a fertile plateau between the Dniester and the Bug, in present-day Ukraine. The Lithuanians conquered it from the Tatars in the 14th century. Poland and Lithuania then divided it, and the western part was Polish from 1400. The Ottomans ruled it between 1672 and 1699.",
+  "historia": {
+   "origen": "Durante la Edad Media vivía en Podolia una población rutena, expuesta a los nómadas de la estepa. Los cumanos, los pechenegos y los mongoles la dominaron, unos después de otros.",
+   "gobierno": "El gran duque Algirdas de Lituania expulsó a los tártaros. La región pasó a los hijos de su hermano Karijotas, que reconocieron a veces a Polonia, a veces a Hungría y a veces a Lituania. Vitautas les quitó el gobierno en 1393.",
+   "desenlace": "La parte occidental pasó a Polonia, y la oriental siguió unida a Lituania hasta 1569. Los polacos atrajeron a muchos colonos. La región sufrió las incursiones de los tártaros y la conquista otomana, y Rusia la recibió al final del siglo XVIII."
+  },
+  "history": {
+   "origen": "During the Middle Ages a Ruthenian population lived in Podolia, exposed to the nomads of the steppe. The Cumans, the Pechenegs and the Mongols ruled it one after another.",
+   "gobierno": "The grand duke Algirdas of Lithuania drove out the Tatars. The region passed to the sons of his brother Karijotas, who sometimes recognised Poland, sometimes Hungary and sometimes Lithuania. Vytautas removed them from power in 1393.",
+   "desenlace": "The western part passed to Poland, and the eastern part remained joined to Lithuania until 1569. The Poles attracted many settlers. The region suffered Tatar raids and Ottoman conquest, and Russia received it at the end of the 18th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1362,
+    "texto": "Por estos años, Algirdas de Lituania libra Podolia del dominio tártaro.",
+    "text": "Around this time, Algirdas of Lithuania frees Podolia from Tatar rule."
+   },
+   {
+    "anio": 1393,
+    "texto": "Vitautas expulsa a Fiódor, el último de los príncipes de la familia de Karijotas.",
+    "text": "Vytautas expels Fyodor, the last of the princes of the family of Karijotas."
+   },
+   {
+    "anio": 1395,
+    "texto": "El noble polaco Spytek de Melsztyn recibe la parte occidental del país.",
+    "text": "The Polish nobleman Spytek of Melsztyn receives the western part of the country."
+   },
+   {
+    "anio": 1400,
+    "texto": "Muerto ya Spytek, Podolia occidental se une de nuevo a Polonia.",
+    "text": "With Spytek now dead, western Podolia is joined to Poland again."
+   },
+   {
+    "anio": 1569,
+    "texto": "La parte oriental, que era lituana, pasa también a la Corona polaca.",
+    "text": "The eastern part, which was Lithuanian, also passes to the Polish Crown."
+   }
+  ]
+ },
+ "Señorío de Argos y Nauplia": {
+  "sinEnlace": [
+   "Atenas",
+   "Athens"
+  ],
+  "conEnlace": [
+   "SULEIMAN1OSM"
+  ],
+  "resumen": "Argos y el puerto de Nauplia, en el este del Peloponeso, formaron un señorío de los duques de Atenas desde el siglo XIII. Los Brienne y los Enghien lo conservaron cuando los catalanes conquistaron el ducado. María de Enghien lo vendió a Venecia en 1388.",
+  "summary": "Argos and the port of Nauplia, in the eastern Peloponnese, formed a lordship of the dukes of Athens from the 13th century. The Briennes and the Enghiens kept it when the Catalans conquered the duchy. Mary of Enghien sold it to Venice in 1388.",
+  "historia": {
+   "origen": "Los cruzados de Godofredo de Villehardouin conquistaron estas ciudades con la ayuda de barcos venecianos y del señor de Atenas, Otón de la Roche. Otón las recibió como feudo del príncipe de Acaya.",
+   "gobierno": "Los señores de Atenas gobernaron desde lejos la comarca, defendida por el castillo de Argos y por las murallas de Nauplia. Después de la victoria catalana de 1311, fue lo único que conservó en Grecia la casa de Brienne.",
+   "desenlace": "María, viuda del veneciano Pietro Cornaro, vendió las dos plazas a la República. Nauplia resistió a Mehmed II y a Solimán el Magnífico, pero Venecia la entregó a los otomanos en 1540 para conseguir la paz."
+  },
+  "history": {
+   "origen": "The crusaders of Geoffrey of Villehardouin conquered these towns with the help of Venetian ships and of the lord of Athens, Otto de la Roche. Otto received them as a fief of the prince of Achaea.",
+   "gobierno": "The lords of Athens governed from afar the district, defended by the castle of Argos and the walls of Nauplia. After the Catalan victory of 1311, it was all that the house of Brienne kept in Greece.",
+   "desenlace": "Mary, the widow of the Venetian Pietro Cornaro, sold the two strongholds to the Republic. Nauplia resisted Mehmed II and Suleiman the Magnificent, but Venice handed it to the Ottomans in 1540 to obtain peace."
+  },
+  "evolucion": [
+   {
+    "anio": 1211,
+    "texto": "Godofredo de Villehardouin toma Nauplia y la entrega a Otón de la Roche.",
+    "text": "Geoffrey of Villehardouin takes Nauplia and gives it to Otto de la Roche."
+   },
+   {
+    "anio": 1311,
+    "texto": "Los catalanes conquistan Atenas, pero Argos y Nauplia resisten.",
+    "text": "The Catalans conquer Athens, but Argos and Nauplia hold out."
+   },
+   {
+    "anio": 1388,
+    "texto": "María de Enghien vende Argos y Nauplia a la República de Venecia.",
+    "text": "Mary of Enghien sells Argos and Nauplia to the Republic of Venice."
+   },
+   {
+    "anio": 1540,
+    "texto": "Venecia cede Nauplia a los otomanos para poner fin a la guerra.",
+    "text": "Venice cedes Nauplia to the Ottomans to end the war."
+   }
+  ]
+ },
+ "Señorío de Lesbos": {
+  "resumen": "Los Gattilusio, una familia noble de Génova, gobernaron Lesbos durante más de un siglo. Francesco recibió la isla en 1355 por ayudar a Juan V Paleólogo a recuperar el trono de Constantinopla. La isla vivió una época próspera hasta la conquista otomana de 1462.",
+  "summary": "The Gattilusio, a noble family of Genoa, ruled Lesbos for more than a century. Francesco received the island in 1355 for helping John V Palaiologos to recover the throne of Constantinople. The island enjoyed a prosperous period until the Ottoman conquest of 1462.",
+  "historia": {
+   "origen": "Francesco Gattilusio, un aventurero genovés, puso sus barcos al servicio de Juan V, que luchaba contra Juan Cantacuceno. El emperador le dio como esposa a su hermana María, con Lesbos como dote.",
+   "gobierno": "Cinco señores de la familia se sucedieron en la isla. Alquilaron las minas de alumbre de Focea, se casaron con princesas bizantinas y fortificaron Mitilene. Dorino I obtuvo también las islas de Lemnos y Tasos.",
+   "desenlace": "Después de la caída de Constantinopla, los Gattilusio pagaron tributo al sultán. Mehmed II los acusó de acoger a corsarios catalanes. Tomó la isla al segundo intento y se llevó prisionero a Niccolò, el último señor."
+  },
+  "history": {
+   "origen": "Francesco Gattilusio, a Genoese adventurer, put his ships at the service of John V, who was fighting John Kantakouzenos. The emperor gave him his sister Maria as a wife, with Lesbos as her dowry.",
+   "gobierno": "Five lords of the family followed one another on the island. They leased the alum mines of Phocaea, married Byzantine princesses and fortified Mytilene. Dorino I also obtained the islands of Lemnos and Thasos.",
+   "desenlace": "After the fall of Constantinople, the Gattilusio paid tribute to the sultan. Mehmed II accused them of sheltering Catalan corsairs. He took the island at the second attempt and carried off Niccolò, the last lord, as a prisoner."
+  },
+  "evolucion": [
+   {
+    "anio": 1355,
+    "texto": "Francesco Gattilusio recibe Lesbos al casarse con la hermana de Juan V.",
+    "text": "Francesco Gattilusio receives Lesbos on marrying the sister of John V."
+   },
+   {
+    "anio": 1373,
+    "texto": "Los Gattilusio reconstruyen el gran castillo que domina Mitilene.",
+    "text": "The Gattilusio rebuild the great castle that dominates Mytilene."
+   },
+   {
+    "anio": 1427,
+    "texto": "Dorino I empieza su gobierno, en el que gana Lemnos y Tasos.",
+    "text": "Dorino I begins his rule, during which he gains Lemnos and Thasos."
+   },
+   {
+    "anio": 1458,
+    "texto": "Niccolò Gattilusio hace matar a su hermano Domenico y ocupa su lugar.",
+    "text": "Niccolò Gattilusio has his brother Domenico killed and takes his place."
+   },
+   {
+    "anio": 1462,
+    "texto": "Mehmed II conquista Lesbos y se lleva cautivo a su último señor.",
+    "text": "Mehmed II conquers Lesbos and takes its last lord captive."
+   }
+  ]
+ },
+ "Señorío de Faucigny": {
+  "resumen": "El Faucigny es un valle de los Alpes, al norte del Mont Blanc. Sus barones fueron señores casi independientes desde el siglo XI. Por herencia pasó a Pedro II de Saboya y luego a los delfines de Viennois, y los condes de Saboya lo conquistaron en 1354.",
+  "summary": "The Faucigny is a valley in the Alps, north of Mont Blanc. Its barons were almost independent lords from the 11th century. It passed by inheritance to Peter II of Savoy and then to the dauphins of Viennois, and the counts of Savoy conquered it in 1354.",
+  "historia": {
+   "origen": "La baronía se formó en el siglo XI alrededor del castillo de Faucigny, que dominaba el valle del Arve. Sus señores eran vecinos y rivales de los condes de Ginebra.",
+   "gobierno": "Agnes de Faucigny llevó la baronía a su marido, Pedro II de Saboya. Su única hija, Beatriz, la transmitió a la familia de los delfines. Los condes de Saboya quedaron así con un enemigo en medio de sus tierras.",
+   "desenlace": "Amadeo VI de Saboya ocupó el Faucigny por las armas. Desde entonces siguió la suerte de Saboya hasta 1860, cuando el reino de Cerdeña cedió la región a Francia por el tratado de Turín."
+  },
+  "history": {
+   "origen": "The barony took shape in the 11th century around the castle of Faucigny, which dominated the Arve valley. Its lords were neighbours and rivals of the counts of Geneva.",
+   "gobierno": "Agnes of Faucigny brought the barony to her husband, Peter II of Savoy. Their only daughter, Beatrice, passed it on to the family of the dauphins. The counts of Savoy were thus left with an enemy in the middle of their lands.",
+   "desenlace": "Amadeus VI of Savoy occupied the Faucigny by force of arms. From then on it shared the fate of Savoy until 1860, when the kingdom of Sardinia ceded the region to France by the treaty of Turin."
+  },
+  "evolucion": [
+   {
+    "anio": 1268,
+    "texto": "Muere Agnes de Faucigny, y la herencia pasa a su hija Beatriz.",
+    "text": "Agnes of Faucigny dies, and the inheritance passes to her daughter Beatrice."
+   },
+   {
+    "anio": 1354,
+    "texto": "Amadeo VI de Saboya se apodera del Faucigny por la fuerza.",
+    "text": "Amadeus VI of Savoy takes possession of the Faucigny by force."
+   },
+   {
+    "anio": 1815,
+    "texto": "El Congreso de Viena declara neutral la región en caso de guerra.",
+    "text": "The Congress of Vienna declares the region neutral in case of war."
+   },
+   {
+    "anio": 1860,
+    "texto": "El Faucigny pasa a Francia, junto con el resto de Saboya.",
+    "text": "The Faucigny passes to France, together with the rest of Savoy."
+   }
+  ]
+ },
+ "Looz": {
+  "resumen": "Looz, en neerlandés Loon, fue un condado del este de la actual Bélgica, parecido en extensión a la provincia de Limburgo. Sus condes se hicieron vasallos de la Iglesia de Lieja en el siglo XII. Al extinguirse la familia, el obispo incorporó el condado a su principado.",
+  "summary": "Looz, in Dutch Loon, was a county in the east of present-day Belgium, similar in extent to the province of Limburg. Its counts became vassals of the Church of Liège in the 12th century. When the family died out, the bishop incorporated the county into his principality.",
+  "historia": {
+   "origen": "Los condes reunieron en el siglo X dos antiguos condados, el de Avernas y el de Huste, a orillas del Mosa. Desde 1015 usaron el título de condes de Looz, por el nombre de su castillo.",
+   "gobierno": "Durante los siglos XII y XIII tuvieron también tierras en Alemania: fueron condes de Rieneck, en Franconia, y castellanos de Maguncia. Hacia 1180 convirtieron su condado en feudo de la Iglesia de Lieja.",
+   "desenlace": "El último conde de la familia, Thierry, murió en 1361. El obispo de Lieja reclamó el feudo y lo unió a su principado. En el siglo XVIII, los Corswarem se presentaron como herederos de los antiguos condes y consiguieron el título de duques."
+  },
+  "history": {
+   "origen": "In the 10th century the counts brought together two old counties, that of Avernas and that of Huste, on the banks of the Meuse. From 1015 they used the title of counts of Looz, after the name of their castle.",
+   "gobierno": "During the 12th and 13th centuries they also had lands in Germany: they were counts of Rieneck, in Franconia, and castellans of Mainz. Around 1180 they turned their county into a fief of the Church of Liège.",
+   "desenlace": "The last count of the family, Thierry, died in 1361. The bishop of Liège claimed the fief and joined it to his principality. In the 18th century, the Corswarems presented themselves as heirs of the old counts and obtained the title of dukes."
+  },
+  "evolucion": [
+   {
+    "anio": 1015,
+    "texto": "El título de conde aparece unido al castillo de Looz por primera vez.",
+    "text": "The title of count appears linked to the castle of Looz for the first time."
+   },
+   {
+    "anio": 1190,
+    "texto": "Por estos años, el condado es ya un feudo de la Iglesia de Lieja.",
+    "text": "By about this time, the county is already a fief of the Church of Liège."
+   },
+   {
+    "anio": 1361,
+    "texto": "Muere el conde Thierry, y el obispo de Lieja reclama el condado.",
+    "text": "Count Thierry dies, and the bishop of Liège claims the county."
+   },
+   {
+    "anio": 1734,
+    "texto": "El emperador Carlos VI da el título de duque de Looz a los Corswarem.",
+    "text": "The emperor Charles VI gives the title of duke of Looz to the Corswarems."
+   }
+  ]
+ },
+ "Joigny": {
+  "resumen": "Joigny, a orillas del Yonne, fue la capital de un condado del norte de Borgoña. Dependía de los condes de Champaña, y sus señores ocupaban uno de los primeros puestos entre los vasallos de estos. La ciudad consiguió sus libertades en 1300.",
+  "summary": "Joigny, on the banks of the Yonne, was the capital of a county in northern Burgundy. It depended on the counts of Champagne, and its lords held one of the first places among their vassals. The town obtained its liberties in 1300.",
+  "historia": {
+   "origen": "La comarca pertenecía al condado de Sens. El conde Rainard levantó en el siglo X un castillo sobre el río, y su hija Adelaida fue la primera que gobernó Joigny como condado separado.",
+   "gobierno": "Los condes de Joigny eran vasallos de los de Champaña y figuraban entre los pares de aquel condado. En septiembre de 1300 concedieron a los vecinos una carta que los libraba de la servidumbre.",
+   "desenlace": "Los ingleses sitiaron la ciudad durante la guerra de los Cien Años. En las guerras de religión apoyó a la Liga católica. El condado pasó después a los La Trémoille, a los Conti y a los Villeroy, hasta la Revolución."
+  },
+  "history": {
+   "origen": "The district belonged to the county of Sens. Count Rainard built a castle above the river in the 10th century, and his daughter Adelaide was the first to rule Joigny as a separate county.",
+   "gobierno": "The counts of Joigny were vassals of those of Champagne and were among the peers of that county. In September 1300 they granted the townspeople a charter that freed them from serfdom.",
+   "desenlace": "The English besieged the town during the Hundred Years' War. In the Wars of Religion it supported the Catholic League. The county then passed to the La Trémoilles, the Contis and the Villeroys, until the Revolution."
+  },
+  "evolucion": [
+   {
+    "anio": 1000,
+    "texto": "Por estos años, Adelaida gobierna Joigny, separado ya del condado de Sens.",
+    "text": "Around this time, Adelaide rules Joigny, now separate from the county of Sens."
+   },
+   {
+    "anio": 1300,
+    "texto": "El conde concede a los vecinos de Joigny una carta de libertades.",
+    "text": "The count grants the townspeople of Joigny a charter of liberties."
+   },
+   {
+    "anio": 1429,
+    "texto": "Los ingleses ponen sitio a la ciudad en la guerra de los Cien Años.",
+    "text": "The English besiege the town in the Hundred Years' War."
+   },
+   {
+    "anio": 1789,
+    "texto": "La Revolución francesa acaba con los derechos de los condes de Joigny.",
+    "text": "The French Revolution ends the rights of the counts of Joigny."
+   }
+  ]
+ },
+ "Beaujolais": {
+  "resumen": "El Beaujolais fue la baronía de los señores de Beaujeu, en las montañas que separan el Loira del Saona, al norte de Lyon. Pasó a los condes de Forez y en 1400 a los duques de Borbón. La Corona de Francia lo confiscó en el siglo XVI.",
+  "summary": "The Beaujolais was the barony of the lords of Beaujeu, in the hills that separate the Loire from the Saône, north of Lyon. It passed to the counts of Forez and in 1400 to the dukes of Bourbon. The Crown of France confiscated it in the 16th century.",
+  "historia": {
+   "origen": "Los señores de Beaujeu crearon la baronía alrededor de su castillo y la extendieron hasta la orilla del Saona. Fundaron allí Villefranche, que llegó a ser la capital del país.",
+   "gobierno": "En 1265, la heredera de la familia llevó el Beaujolais a la casa de Forez por matrimonio. El último señor de esta línea lo dejó en 1400 a Luis II de Borbón, que lo unió a sus grandes dominios del centro de Francia.",
+   "desenlace": "La Corona confiscó las tierras del condestable Carlos III de Borbón y las dio a Luisa de Saboya, madre del rey. Los Montpensier recuperaron el Beaujolais en 1560. Después fue de la casa de Orleans, hasta la Revolución."
+  },
+  "history": {
+   "origen": "The lords of Beaujeu created the barony around their castle and extended it to the bank of the Saône. There they founded Villefranche, which became the capital of the country.",
+   "gobierno": "In 1265, the heiress of the family brought the Beaujolais to the house of Forez by marriage. The last lord of this line left it in 1400 to Louis II of Bourbon, who joined it to his great domains in central France.",
+   "desenlace": "The Crown confiscated the lands of the constable Charles III of Bourbon and gave them to Louise of Savoy, the king's mother. The Montpensiers recovered the Beaujolais in 1560. It then belonged to the house of Orléans, until the Revolution."
+  },
+  "evolucion": [
+   {
+    "anio": 1265,
+    "texto": "El Beaujolais pasa por matrimonio a la familia de los condes de Forez.",
+    "text": "The Beaujolais passes by marriage to the family of the counts of Forez."
+   },
+   {
+    "anio": 1400,
+    "texto": "El último señor de Beaujeu lega sus tierras a Luis II de Borbón.",
+    "text": "The last lord of Beaujeu bequeaths his lands to Louis II of Bourbon."
+   },
+   {
+    "anio": 1522,
+    "texto": "La Corona confisca los bienes del condestable de Borbón en su favor.",
+    "text": "The Crown confiscates the possessions of the constable of Bourbon."
+   },
+   {
+    "anio": 1560,
+    "texto": "Luis de Borbón, duque de Montpensier, recupera el Beaujolais.",
+    "text": "Louis of Bourbon, duke of Montpensier, recovers the Beaujolais."
+   }
+  ]
+ },
+ "Bresse": {
+  "conEnlace": [
+   "ENRIQ4FRA",
+   "CAR1BORG"
+  ],
+  "resumen": "La Bresse es una llanura entre el Saona y los montes del Jura. La mayor parte fue de los señores de Bâgé y pasó en 1272 a la casa de Saboya. Enrique IV de Francia la obtuvo en 1601, a cambio de sus derechos sobre Saluzzo.",
+  "summary": "The Bresse is a plain between the Saône and the Jura mountains. Most of it belonged to the lords of Bâgé and passed in 1272 to the house of Savoy. Henry IV of France obtained it in 1601, in exchange for his rights over Saluzzo.",
+  "historia": {
+   "origen": "El norte de la Bresse, alrededor de Louhans, perteneció a los duques de Borgoña. El sur, con Bourg como centro, fue el dominio de los señores de Bâgé, que gobernaban con mucha independencia.",
+   "gobierno": "La heredera de los Bâgé, Sibila, se casó con Amadeo V de Saboya. Los condes de Saboya gobernaron el sur durante más de tres siglos e hicieron de Bourg su capital a este lado de los Alpes.",
+   "desenlace": "Francia se quedó con la parte borgoñona al morir Carlos I de Borgoña en 1477. La parte saboyana pasó a Enrique IV por el tratado de Lyon de 1601, después de una guerra breve con el duque Carlos Manuel I."
+  },
+  "history": {
+   "origen": "The north of the Bresse, around Louhans, belonged to the dukes of Burgundy. The south, with Bourg as its centre, was the domain of the lords of Bâgé, who ruled with great independence.",
+   "gobierno": "The heiress of the Bâgés, Sibylle, married Amadeus V of Savoy. The counts of Savoy ruled the south for more than three centuries and made Bourg their capital on this side of the Alps.",
+   "desenlace": "France took the Burgundian part on the death of Charles I of Burgundy in 1477. The Savoyard part passed to Henry IV by the treaty of Lyon of 1601, after a short war with Duke Charles Emmanuel I."
+  },
+  "evolucion": [
+   {
+    "anio": 1272,
+    "texto": "El sur de la Bresse pasa por matrimonio a la casa de Saboya.",
+    "text": "The south of the Bresse passes by marriage to the house of Savoy."
+   },
+   {
+    "anio": 1477,
+    "texto": "Muere Carlos I de Borgoña, y Francia se queda con el norte de la Bresse.",
+    "text": "Charles I of Burgundy dies, and France takes the north of the Bresse."
+   },
+   {
+    "anio": 1601,
+    "texto": "Saboya cede la Bresse a Enrique IV de Francia por el tratado de Lyon.",
+    "text": "Savoy cedes the Bresse to Henry IV of France by the treaty of Lyon."
+   },
+   {
+    "anio": 1790,
+    "texto": "La región queda dividida entre varios departamentos franceses.",
+    "text": "The region is divided among several French departments."
+   }
+  ]
+ },
+ "Étampes": {
+  "conEnlace": [
+   "FEL4FRA",
+   "FRAN1FRA",
+   "LUIS14FRA"
+  ],
+  "resumen": "Étampes, al sur de París, fue una de las residencias de los primeros Capetos. En el siglo XIV se convirtió en un condado para parientes del rey, y más tarde en un ducado. Francisco I se lo dio a su amante, Ana de Pisseleu. Volvió a la Corona en 1712.",
+  "summary": "Étampes, south of Paris, was one of the residences of the first Capetians. In the 14th century it became a county for relatives of the king, and later a duchy. Francis I gave it to his mistress, Anne de Pisseleu. It returned to the Crown in 1712.",
+  "historia": {
+   "origen": "Hugo Capeto unió la ciudad al dominio de los reyes. Los Capetos residieron allí con frecuencia hasta 1200. En Étampes se reunieron seis concilios, y el de 1130 reconoció a Inocencio II como papa legítimo.",
+   "gobierno": "Felipe IV de Francia dio la ciudad a su hermano Luis de Évreux. Carlos IV de Francia la convirtió en condado en 1327. Los títulos pasaron de una familia a otra, según el favor de los reyes.",
+   "desenlace": "Francisco I la elevó a ducado para Ana de Pisseleu, que construyó allí una casa renacentista. Más tarde fue de Diana de Poitiers. La Corona recuperó definitivamente Étampes en los últimos años de Luis XIV."
+  },
+  "history": {
+   "origen": "Hugh Capet joined the town to the kings' domain. The Capetians often resided there until 1200. Six councils met at Étampes, and that of 1130 recognised Innocent II as the legitimate pope.",
+   "gobierno": "Philip IV of France gave the town to his brother Louis of Évreux. Charles IV of France turned it into a county in 1327. The titles passed from one family to another, according to the favour of the kings.",
+   "desenlace": "Francis I raised it to a duchy for Anne de Pisseleu, who built a Renaissance house there. Later it belonged to Diane de Poitiers. The Crown finally recovered Étampes in the last years of Louis XIV."
+  },
+  "evolucion": [
+   {
+    "anio": 1130,
+    "texto": "Un concilio reunido en Étampes reconoce a Inocencio II como papa.",
+    "text": "A council meeting at Étampes recognises Innocent II as pope."
+   },
+   {
+    "anio": 1200,
+    "texto": "Por estos años, los reyes de Francia dejan de residir en la ciudad.",
+    "text": "Around this time, the kings of France cease to reside in the town."
+   },
+   {
+    "anio": 1327,
+    "texto": "Carlos IV de Francia convierte Étampes en un condado para la casa de Évreux.",
+    "text": "Charles IV of France turns Étampes into a county for the house of Évreux."
+   },
+   {
+    "anio": 1712,
+    "texto": "El ducado vuelve definitivamente a la Corona de Francia.",
+    "text": "The duchy finally returns to the Crown of France."
+   }
+  ]
+ },
+ "Blois": {
+  "conEnlace": [
+   "FRAN1FRA"
+  ],
+  "resumen": "Blois, sobre el Loira, fue la capital de un condado que perteneció a una de las familias más poderosas de Francia, señora también de Champaña. Luis de Orleans lo compró en 1397. Su nieto fue rey con el nombre de Luis XII, y Blois se convirtió en residencia real.",
+  "summary": "Blois, on the Loire, was the capital of a county that belonged to one of the most powerful families in France, also lords of Champagne. Louis of Orléans bought it in 1397. His grandson was king as Louis XII, and Blois became a royal residence.",
+  "historia": {
+   "origen": "La ciudad creció alrededor de una fortaleza y sobrevivió a un incendio de los normandos en 854. Fue de los condes de París y después de los descendientes de Teobaldo, que dominaron Blois, Chartres, Turena y Champaña.",
+   "gobierno": "El condado pasó a la casa de Châtillon en 1230. Durante la guerra de los Cien Años cambió varias veces de manos. Los Châtillon, arruinados, lo vendieron a Luis de Orleans, hermano de Carlos VI de Francia.",
+   "desenlace": "Luis XII y Francisco I ampliaron el castillo con dos alas famosas. Las guerras de religión dañaron la ciudad en 1562 y en 1567. Gastón de Orleans levantó la última parte del castillo en el siglo XVII."
+  },
+  "history": {
+   "origen": "The town grew around a fortress and survived a fire set by the Normans in 854. It belonged to the counts of Paris and then to the descendants of Theobald, who dominated Blois, Chartres, Touraine and Champagne.",
+   "gobierno": "The county passed to the house of Châtillon in 1230. During the Hundred Years' War it changed hands several times. The Châtillons, ruined, sold it to Louis of Orléans, the brother of Charles VI of France.",
+   "desenlace": "Louis XII and Francis I enlarged the castle with two famous wings. The Wars of Religion damaged the town in 1562 and 1567. Gaston of Orléans built the last part of the castle in the 17th century."
+  },
+  "evolucion": [
+   {
+    "anio": 854,
+    "texto": "Los normandos incendian la fortaleza de Blois, que se reconstruye después.",
+    "text": "The Normans burn the fortress of Blois, which is later rebuilt."
+   },
+   {
+    "anio": 1230,
+    "texto": "El condado de Blois pasa a la casa de Châtillon por herencia.",
+    "text": "The county of Blois passes to the house of Châtillon by inheritance."
+   },
+   {
+    "anio": 1397,
+    "texto": "Luis de Orleans compra el condado a los Châtillon, que están arruinados.",
+    "text": "Louis of Orléans buys the county from the Châtillons, who are ruined."
+   },
+   {
+    "anio": 1498,
+    "texto": "El conde de Blois se convierte en rey de Francia, como Luis XII.",
+    "text": "The count of Blois becomes king of France, as Louis XII."
+   },
+   {
+    "anio": 1635,
+    "texto": "Gastón de Orleans empieza a construir una nueva ala del castillo.",
+    "text": "Gaston of Orléans begins to build a new wing of the castle."
+   }
+  ]
+ },
+ "Turena": {
+  "conEnlace": [
+   "FEL2FRA",
+   "CARLOS7FRA",
+   "LUIS11FRA",
+   "HENRY2ING",
+   "JUAN2FRA"
+  ],
+  "resumen": "Turena, la región de Tours, fue el campo de batalla entre las casas de Blois y de Anjou. Desde 1044 la dominaron los Anjou, que serían reyes de Inglaterra. Felipe II de Francia la conquistó en 1205, y después sirvió muchas veces para dotar a los hijos de los reyes.",
+  "summary": "Touraine, the region of Tours, was the battlefield between the houses of Blois and Anjou. From 1044 it was ruled by the Angevins, who would become kings of England. Philip II of France conquered it in 1205, and it later served many times to provide for the kings' sons.",
+  "historia": {
+   "origen": "Tours era una ciudad muy visitada por los peregrinos, que acudían a la tumba de san Martín. Al final del siglo IX, Teobaldo, yerno de Roberto el Fuerte, fundó la primera dinastía de condes.",
+   "gobierno": "Godofredo Martel, conde de Anjou, venció a la casa de Blois y se quedó con Turena. Sus descendientes, los Plantagenet, residieron a menudo en Chinon, donde murió Enrique II de Inglaterra.",
+   "desenlace": "Felipe II quitó la región a Juan de Inglaterra. En 1360 fue un ducado para Felipe el Atrevido, que lo cambió por Borgoña. Lo tuvieron después otros príncipes de la casa real. Carlos VII y Luis XI vivieron largo tiempo en sus castillos."
+  },
+  "history": {
+   "origen": "Tours was a city much visited by pilgrims, who came to the tomb of Saint Martin. At the end of the 9th century, Theobald, son-in-law of Robert the Strong, founded the first dynasty of counts.",
+   "gobierno": "Geoffrey Martel, count of Anjou, defeated the house of Blois and took Touraine. His descendants, the Plantagenets, often resided at Chinon, where Henry II of England died.",
+   "desenlace": "Philip II took the region from John of England. In 1360 it was a duchy for Philip the Bold, who exchanged it for Burgundy. Other princes of the royal house held it afterwards. Charles VII and Louis XI lived for a long time in its castles."
+  },
+  "evolucion": [
+   {
+    "anio": 1044,
+    "texto": "Godofredo Martel, conde de Anjou, conquista Turena a la casa de Blois.",
+    "text": "Geoffrey Martel, count of Anjou, conquers Touraine from the house of Blois."
+   },
+   {
+    "anio": 1205,
+    "texto": "Felipe II de Francia completa la conquista de la región contra Juan de Inglaterra.",
+    "text": "Philip II of France completes the conquest of the region from John of England."
+   },
+   {
+    "anio": 1360,
+    "texto": "Turena se convierte en ducado para Felipe, hijo menor de Juan II de Francia.",
+    "text": "Touraine becomes a duchy for Philip, the youngest son of John II of France."
+   },
+   {
+    "anio": 1386,
+    "texto": "El ducado pasa a Luis, hermano de Carlos VI, que lo cambia después por Orleans.",
+    "text": "The duchy passes to Louis, brother of Charles VI, who later exchanges it for Orléans."
+   },
+   {
+    "anio": 1422,
+    "texto": "El delfín Carlos, que era duque de Turena, se convierte en Carlos VII.",
+    "text": "The dauphin Charles, who was duke of Touraine, becomes Charles VII."
+   }
+  ]
+ },
+ "Emirato artúquida de Mardin": {
+  "resumen": "Los artúquidas, una dinastía turca, gobernaron la fortaleza de Mardin durante más de tres siglos. La ciudad domina el paso entre la llanura de Mesopotamia y el alto Tigris. Sobrevivieron como vasallos de los ayubíes y de los mongoles, y Tamerlán no consiguió tomar su castillo.",
+  "summary": "The Artuqids, a Turkish dynasty, ruled the fortress of Mardin for more than three centuries. The city dominates the passage between the plain of Mesopotamia and the upper Tigris. They survived as vassals of the Ayyubids and the Mongols, and Timur failed to take their castle.",
+  "historia": {
+   "origen": "Los árabes conquistaron Mardin en 640. La ciudad perteneció a los hamdaníes y pasó después a los turcos selyúcidas. Al final del siglo XI se instaló en ella una rama de la familia de Artuq, uno de sus jefes.",
+   "gobierno": "Los artúquidas construyeron mezquitas, baños y mercados. Un siglo después de su llegada tuvieron que reconocer la superioridad de los ayubíes, la familia de Saladino. Cuando llegaron los mongoles, se rindieron y conservaron el gobierno.",
+   "desenlace": "Tamerlán sitió dos veces la fortaleza. A comienzos del siglo XV, los turcomanos de la Oveja Negra acabaron con la dinastía. La ciudad fue más tarde de los safávidas de Persia y de los otomanos."
+  },
+  "history": {
+   "origen": "The Arabs conquered Mardin in 640. The city belonged to the Hamdanids and then passed to the Seljuk Turks. At the end of the 11th century a branch of the family of Artuq, one of their chiefs, settled there.",
+   "gobierno": "The Artuqids built mosques, baths and markets. A century after their arrival they had to recognise the superiority of the Ayyubids, the family of Saladin. When the Mongols arrived, they surrendered and kept the government.",
+   "desenlace": "Timur besieged the fortress twice. At the beginning of the 15th century, the Turkmens of the Black Sheep put an end to the dynasty. The city later belonged to the Safavids of Persia and the Ottomans."
+  },
+  "evolucion": [
+   {
+    "anio": 640,
+    "texto": "Los árabes conquistan Mardin, junto con el norte de Mesopotamia.",
+    "text": "The Arabs conquer Mardin, together with northern Mesopotamia."
+   },
+   {
+    "anio": 1100,
+    "texto": "Por estos años, los artúquidas se instalan en la fortaleza de Mardin.",
+    "text": "Around this time, the Artuqids settle in the fortress of Mardin."
+   },
+   {
+    "anio": 1258,
+    "texto": "La ciudad se rinde a los mongoles, que respetan a la dinastía.",
+    "text": "The city surrenders to the Mongols, who spare the dynasty."
+   },
+   {
+    "anio": 1401,
+    "texto": "Por estos años, Tamerlán sitia Mardin, pero no logra tomar el castillo.",
+    "text": "Around this time, Timur besieges Mardin but fails to take the castle."
+   },
+   {
+    "anio": 1410,
+    "texto": "Los turcomanos de la Oveja Negra dominan por estos años la ciudad.",
+    "text": "The Turkmens of the Black Sheep control the city around this time."
+   }
+  ]
+ },
+ "Confederaciones cumanas": {
+  "conEnlace": [
+   "BELA4"
+  ],
+  "resumen": "Los cumanos, a los que los rusos llamaban polovtsianos, eran un pueblo turco de jinetes nómadas. Dominaron las estepas del norte del mar Negro entre los siglos XI y XIII. Los mongoles los derrotaron, y muchos huyeron a Hungría y a Bulgaria.",
+  "summary": "The Cumans, whom the Russians called Polovtsians, were a Turkic people of nomadic horsemen. They dominated the steppes north of the Black Sea between the 11th and 13th centuries. The Mongols defeated them, and many fled to Hungary and Bulgaria.",
+  "historia": {
+   "origen": "Los cumanos llegaron desde Asia central. En el siglo XI ocupaban un territorio inmenso, desde el río Irtish hasta las estepas del sur de Rusia. No formaron un solo Estado, sino varias agrupaciones de tribus con sus propios jefes.",
+   "gobierno": "Vivían del ganado y de la guerra. Atacaron Hungría, el Imperio bizantino y los principados rusos, pero también se casaron con familias de príncipes y sirvieron como soldados. Mercaderes italianos compusieron un diccionario de su lengua.",
+   "desenlace": "Lucharon junto a los rusos contra los mongoles y fueron vencidos. Béla IV de Hungría acogió a siete tribus junto al Tisza. Ladislao IV de Hungría era hijo de una cumana. Con el tiempo se hicieron cristianos y olvidaron su lengua."
+  },
+  "history": {
+   "origen": "The Cumans came from Central Asia. In the 11th century they occupied an immense territory, from the river Irtysh to the steppes of southern Russia. They did not form a single state, but several groups of tribes with their own chiefs.",
+   "gobierno": "They lived from their herds and from war. They attacked Hungary, the Byzantine Empire and the Russian principalities, but they also married into princely families and served as soldiers. Italian merchants compiled a dictionary of their language.",
+   "desenlace": "They fought beside the Russians against the Mongols and were defeated. Béla IV of Hungary took in seven tribes beside the Tisza. Ladislaus IV of Hungary was the son of a Cuman woman. In time they became Christians and forgot their language."
+  },
+  "evolucion": [
+   {
+    "anio": 1091,
+    "texto": "Ladislao I de Hungría derrota a los cumanos en su primera invasión.",
+    "text": "Ladislaus I of Hungary defeats the Cumans in their first invasion."
+   },
+   {
+    "anio": 1100,
+    "texto": "Por estos años, los cumanos ocupan Moldavia y atacan desde allí a Kiev.",
+    "text": "Around this time, the Cumans occupy Moldavia and attack Kiev from there."
+   },
+   {
+    "anio": 1239,
+    "texto": "Béla IV de Hungría acoge a las tribus que huyen de los mongoles.",
+    "text": "Béla IV of Hungary takes in the tribes fleeing from the Mongols."
+   },
+   {
+    "anio": 1272,
+    "texto": "Ladislao IV, hijo de una cumana, se convierte en rey de Hungría.",
+    "text": "Ladislaus IV, the son of a Cuman woman, becomes king of Hungary."
+   }
+  ]
+ },
+ "Gran Horda": {
+  "resumen": "La Gran Horda fue lo que quedó de la Horda de Oro en el siglo XV, cuando se separaron los kanatos de Kazán y de Crimea. Sus kanes dominaban las estepas entre el Volga y el Dniéper y exigían tributo a los rusos. Iván III de Moscú dejó de obedecerlos en 1480.",
+  "summary": "The Great Horde was what remained of the Golden Horde in the 15th century, when the khanates of Kazan and Crimea broke away. Its khans dominated the steppes between the Volga and the Dnieper and demanded tribute from the Russians. Ivan III of Moscow ceased to obey them in 1480.",
+  "historia": {
+   "origen": "La Horda de Oro se debilitó por las guerras entre sus príncipes. Tojtamish la unió de nuevo y quemó Moscú en 1382. Tamerlán lo venció en 1395 y destruyó las ciudades del Volga, de cuyos daños no se recuperaron nunca.",
+   "gobierno": "Los kanes de la Gran Horda se consideraban los herederos legítimos de Batu. Gobernaban a tribus nómadas de lengua turca y religión musulmana. Tuvieron por rivales a los kanes de Crimea, que se aliaron con Moscú.",
+   "desenlace": "El kan Ajmat intentó dos veces someter a Iván III. Su ejército se retiró sin combatir, después de esperar semanas frente a los rusos junto al río Ugrá. Los tártaros de Crimea acabaron con la Horda a comienzos del siglo XVI."
+  },
+  "history": {
+   "origen": "The Golden Horde was weakened by the wars among its princes. Tokhtamysh reunited it and burned Moscow in 1382. Timur defeated him in 1395 and destroyed the cities of the Volga, which never recovered from the damage.",
+   "gobierno": "The khans of the Great Horde considered themselves the legitimate heirs of Batu. They ruled nomadic tribes of Turkic speech and Muslim religion. Their rivals were the khans of Crimea, who allied with Moscow.",
+   "desenlace": "Khan Ahmed tried twice to subdue Ivan III. His army withdrew without fighting, after waiting for weeks opposite the Russians by the river Ugra. The Tatars of Crimea destroyed the Horde at the beginning of the 16th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1395,
+    "texto": "Tamerlán derrota a Tojtamish y arrasa las ciudades de la Horda de Oro.",
+    "text": "Timur defeats Tokhtamysh and razes the cities of the Golden Horde."
+   },
+   {
+    "anio": 1437,
+    "texto": "Se separa el kanato de Kazán, en el curso medio del Volga.",
+    "text": "The khanate of Kazan breaks away, on the middle course of the Volga."
+   },
+   {
+    "anio": 1449,
+    "texto": "Crimea se convierte también en un kanato independiente.",
+    "text": "Crimea also becomes an independent khanate."
+   },
+   {
+    "anio": 1459,
+    "texto": "Ajmat llega a kan e intenta que los rusos vuelvan a obedecer.",
+    "text": "Ahmed becomes khan and tries to make the Russians obey again."
+   },
+   {
+    "anio": 1480,
+    "texto": "Iván III de Moscú resiste a Ajmat, que se retira de la frontera.",
+    "text": "Ivan III of Moscow resists Ahmed, who withdraws from the border."
+   }
+  ]
+ },
+ "Horda de Nogái": {
+  "resumen": "Nogái fue un jefe militar mongol que llegó a tener más poder que los propios kanes de la Horda de Oro. En la segunda mitad del siglo XIII dominó las estepas del mar Negro hasta el Danubio. Sometió a Bulgaria y a varios príncipes rusos, y murió luchando contra el kan que él mismo había elegido.",
+  "summary": "Nogai was a Mongol military leader who came to have more power than the khans of the Golden Horde themselves. In the second half of the 13th century he dominated the steppes of the Black Sea as far as the Danube. He subdued Bulgaria and several Russian princes, and died fighting the khan he himself had chosen.",
+  "historia": {
+   "origen": "Nogái mandó las tropas de los kanes Batu y Berke. Hacia 1270 se separó de la Horda de Oro y llevó a su gente hacia el oeste, a las orillas del mar Negro y del Danubio.",
+   "gobierno": "Amenazó al Imperio bizantino y se casó después con una hija del emperador Miguel VIII Paleólogo. Los pueblos eslavos de los Balcanes y los príncipes de Galitzia y Volinia tuvieron que obedecerle. Los rusos lucharon a sus órdenes contra Polonia.",
+   "desenlace": "Nogái puso en el trono de la Horda a Tojta, pero el nuevo kan se rebeló contra él. Los dos ejércitos se enfrentaron, y Nogái murió en la derrota. La Horda de Oro recuperó entonces todo su territorio."
+  },
+  "history": {
+   "origen": "Nogai commanded the troops of the khans Batu and Berke. Around 1270 he separated from the Golden Horde and led his people westwards, to the shores of the Black Sea and the Danube.",
+   "gobierno": "He threatened the Byzantine Empire and then married a daughter of the emperor Michael VIII Palaiologos. The Slavic peoples of the Balkans and the princes of Galicia and Volhynia had to obey him. The Russians fought under his orders against Poland.",
+   "desenlace": "Nogai placed Tokhta on the throne of the Horde, but the new khan rebelled against him. The two armies met, and Nogai died in the defeat. The Golden Horde then recovered all its territory."
+  },
+  "evolucion": [
+   {
+    "anio": 1237,
+    "texto": "Batu funda el Estado mongol de Occidente, en el que servirá Nogái.",
+    "text": "Batu founds the Mongol state of the west, in which Nogai will serve."
+   },
+   {
+    "anio": 1257,
+    "texto": "Berke llega a kan y confía a Nogái el mando de sus ejércitos.",
+    "text": "Berke becomes khan and entrusts the command of his armies to Nogai."
+   },
+   {
+    "anio": 1270,
+    "texto": "Nogái se separa de la Horda de Oro y se instala junto al mar Negro.",
+    "text": "Nogai separates from the Golden Horde and settles by the Black Sea."
+   },
+   {
+    "anio": 1300,
+    "texto": "Por estos años, Nogái muere al ser vencido por el kan Tojta.",
+    "text": "Around this time, Nogai dies after being defeated by Khan Tokhta."
+   }
+  ]
+ },
+ "Tierras komi y del Pechora": {
+  "resumen": "Los komi, llamados antes zirianos, son un pueblo emparentado con los finlandeses. Viven en los bosques del nordeste de Europa, junto a los ríos Víchegda y Pechora. Pagaron tributo a Nóvgorod desde el siglo XII, se hicieron cristianos en el XIV y pasaron a Moscú en 1478.",
+  "summary": "The Komi, formerly called Zyrians, are a people related to the Finns. They live in the forests of north-eastern Europe, by the rivers Vychegda and Pechora. They paid tribute to Novgorod from the 12th century, became Christians in the 14th and passed to Moscow in 1478.",
+  "historia": {
+   "origen": "Los antepasados de los komi llegaron durante el primer milenio desde el alto Kama. Vivían de la caza, de la pesca y, en el norte, de los renos. Se conoce muy poco de su historia antes del siglo XIV.",
+   "gobierno": "Los mercaderes de Nóvgorod recorrían la región en busca de pieles y cobraban tributo a sus habitantes. El obispo Esteban de Perm los convirtió al cristianismo ortodoxo y creó un alfabeto para su lengua.",
+   "desenlace": "La conquista de Nóvgorod por Iván III entregó el país a Moscú. En los siglos siguientes se desarrollaron el comercio y la producción de sal y de hierro. Desde 1992 existe una República de Komi dentro de Rusia."
+  },
+  "history": {
+   "origen": "The ancestors of the Komi arrived during the first millennium from the upper Kama. They lived from hunting, fishing and, in the north, reindeer. Very little is known of their history before the 14th century.",
+   "gobierno": "The merchants of Novgorod travelled through the region in search of furs and collected tribute from its inhabitants. Bishop Stephen of Perm converted them to Orthodox Christianity and created an alphabet for their language.",
+   "desenlace": "The conquest of Novgorod by Ivan III handed the country to Moscow. In the following centuries trade and the production of salt and iron developed. Since 1992 there has been a Komi Republic within Russia."
+  },
+  "evolucion": [
+   {
+    "anio": 1150,
+    "texto": "Por estos años, los komi pagan ya tributo a los mercaderes de Nóvgorod.",
+    "text": "By about this time, the Komi are already paying tribute to the merchants of Novgorod."
+   },
+   {
+    "anio": 1380,
+    "texto": "El cristianismo ortodoxo se extiende por estos años entre los komi.",
+    "text": "Orthodox Christianity spreads among the Komi around this time."
+   },
+   {
+    "anio": 1478,
+    "texto": "Moscú conquista Nóvgorod y se queda con las tierras de los komi.",
+    "text": "Moscow conquers Novgorod and takes over the lands of the Komi."
+   },
+   {
+    "anio": 1866,
+    "texto": "Los campesinos de la región dejan de estar sometidos a la servidumbre.",
+    "text": "The peasants of the region cease to be subject to serfdom."
+   }
+  ]
+ },
+ "Tierras mordvinas": {
+  "resumen": "Los mordvinos son un pueblo de lengua ugrofinesa, dividido en dos grupos: los erzya y los moksha. Viven desde hace más de dos mil años entre el Volga, el Oká y el Surá. Lucharon contra los príncipes rusos, obedecieron a los mongoles y acabaron dentro de Rusia en el siglo XVI.",
+  "summary": "The Mordvins are a people of Finno-Ugric language, divided into two groups: the Erzya and the Moksha. They have lived for more than two thousand years between the Volga, the Oka and the Sura. They fought the Russian princes, obeyed the Mongols and ended up within Russia in the 16th century.",
+  "historia": {
+   "origen": "Los textos mencionan a los mordvinos desde el siglo VI. Eran campesinos, cazadores y apicultores. No tuvieron un Estado propio, sino comunidades con sus jefes y sus fortalezas de madera.",
+   "gobierno": "Los príncipes rusos avanzaron por el Volga y ocuparon en 1172 el lugar donde fundarían Nizhni Nóvgorod. Desde el siglo XIII, los mordvinos estuvieron bajo los mongoles y, más tarde, bajo los tártaros de Kazán.",
+   "desenlace": "Cuando Iván IV conquistó Kazán, el país mordvino quedó dentro de Rusia. La Iglesia ortodoxa los convirtió, y muchos adoptaron la lengua rusa. Hoy tienen una república dentro de la Federación Rusa."
+  },
+  "history": {
+   "origen": "Texts mention the Mordvins from the 6th century. They were farmers, hunters and beekeepers. They did not have a state of their own, but communities with their chiefs and their wooden fortresses.",
+   "gobierno": "The Russian princes advanced along the Volga and in 1172 occupied the place where they would found Nizhny Novgorod. From the 13th century, the Mordvins were under the Mongols and, later, under the Tatars of Kazan.",
+   "desenlace": "When Ivan IV conquered Kazan, the Mordvin country was left within Russia. The Orthodox Church converted them, and many adopted the Russian language. Today they have a republic within the Russian Federation."
+  },
+  "evolucion": [
+   {
+    "anio": 1172,
+    "texto": "Los príncipes rusos ocupan el principal centro de los mordvinos.",
+    "text": "The Russian princes occupy the main centre of the Mordvins."
+   },
+   {
+    "anio": 1221,
+    "texto": "La fundación de Nizhni Nóvgorod asegura el avance ruso por el Volga.",
+    "text": "The foundation of Nizhny Novgorod secures the Russian advance along the Volga."
+   },
+   {
+    "anio": 1239,
+    "texto": "Por estos años, los mongoles someten a los mordvinos.",
+    "text": "Around this time, the Mongols subdue the Mordvins."
+   },
+   {
+    "anio": 1552,
+    "texto": "Iván IV conquista Kazán, y las tierras mordvinas quedan en Rusia.",
+    "text": "Ivan IV conquers Kazan, and the Mordvin lands remain in Russia."
+   }
+  ]
+ },
+ "Tierras bashkirias": {
+  "resumen": "Los bashkires son un pueblo de lengua turca del sur de los Urales, dedicado durante siglos al pastoreo nómada. Obedecieron a la Horda de Oro y a los kanatos que la sucedieron. Se sometieron a Rusia después de la caída de Kazán, en 1552, y conservaron parte de sus privilegios.",
+  "summary": "The Bashkirs are a people of Turkic language in the southern Urals, devoted for centuries to nomadic herding. They obeyed the Golden Horde and the khanates that succeeded it. They submitted to Russia after the fall of Kazan, in 1552, and kept part of their privileges.",
+  "historia": {
+   "origen": "Los bashkires se organizaban en tribus. Sus príncipes tenían poco poder, y las decisiones importantes correspondían a la asamblea del pueblo. Vivían de los caballos, del ganado y de la caza.",
+   "gobierno": "Los mongoles los incorporaron a la Horda de Oro, y en el siglo XIV se hicieron musulmanes, como sus kanes. Cuando la Horda se deshizo, quedaron repartidos entre los kanatos de Kazán, de Astracán y de Siberia.",
+   "desenlace": "Los bashkires buscaron la protección del zar frente a sus vecinos nómadas. Muchos quedaron libres de pagar tributo a cambio de servir en el ejército. La llegada de colonos rusos y tártaros provocó más tarde grandes rebeliones."
+  },
+  "history": {
+   "origen": "The Bashkirs were organised in tribes. Their princes had little power, and important decisions belonged to the assembly of the people. They lived from horses, cattle and hunting.",
+   "gobierno": "The Mongols incorporated them into the Golden Horde, and in the 14th century they became Muslims, like their khans. When the Horde broke up, they were divided among the khanates of Kazan, Astrakhan and Siberia.",
+   "desenlace": "The Bashkirs sought the tsar's protection against their nomadic neighbours. Many were freed from paying tribute in exchange for serving in the army. The arrival of Russian and Tatar settlers later caused great rebellions."
+  },
+  "evolucion": [
+   {
+    "anio": 1313,
+    "texto": "Uzbek llega a kan de la Horda de Oro y extiende el islam entre sus pueblos.",
+    "text": "Uzbek becomes khan of the Golden Horde and spreads Islam among its peoples."
+   },
+   {
+    "anio": 1468,
+    "texto": "Un ejército ruso penetra por primera vez en las tierras bashkirias.",
+    "text": "A Russian army enters the Bashkir lands for the first time."
+   },
+   {
+    "anio": 1552,
+    "texto": "Rusia conquista Kazán, y los bashkires aceptan la autoridad del zar.",
+    "text": "Russia conquers Kazan, and the Bashkirs accept the tsar's authority."
+   },
+   {
+    "anio": 1586,
+    "texto": "Los rusos fundan la fortaleza de Ufá para proteger la región.",
+    "text": "The Russians found the fortress of Ufa to protect the region."
+   }
+  ]
+ },
+ "Comunidades cosacas del Don": {
+  "resumen": "Los cosacos del Don fueron comunidades de hombres libres, formadas sobre todo por campesinos rusos que huían de la servidumbre. Vivían en aldeas fortificadas a lo largo del río y elegían a su jefe, el atamán. Rusia les fue quitando la autonomía durante el siglo XVIII.",
+  "summary": "The Don Cossacks were communities of free men, formed above all by Russian peasants fleeing serfdom. They lived in fortified villages along the river and elected their leader, the ataman. Russia gradually took away their autonomy during the 18th century.",
+  "historia": {
+   "origen": "En la segunda mitad del siglo XVI, el curso medio y bajo del Don se llenó de poblados cosacos. Su centro fue primero Razdory y después Cherkassk. Se gobernaban en asamblea, con igualdad entre los miembros.",
+   "gobierno": "Los cosacos vivían de la pesca, del pillaje y de la paga del zar. Luchaban sin descanso contra los tártaros de Crimea. En 1637 tomaron la fortaleza otomana de Azov, en la boca del río, y la defendieron de un enorme ejército.",
+   "desenlace": "Moscú no quiso una guerra con el sultán, y los cosacos tuvieron que dejar Azov. Desde 1738 fue el gobierno ruso quien nombró al atamán. Los cosacos se convirtieron en un cuerpo militar al servicio del zar."
+  },
+  "history": {
+   "origen": "In the second half of the 16th century, the middle and lower course of the Don filled with Cossack settlements. Their centre was first Razdory and later Cherkassk. They governed themselves in assembly, with equality among the members.",
+   "gobierno": "The Cossacks lived from fishing, plunder and the tsar's pay. They fought tirelessly against the Tatars of Crimea. In 1637 they took the Ottoman fortress of Azov, at the mouth of the river, and defended it against an enormous army.",
+   "desenlace": "Moscow did not want a war with the sultan, and the Cossacks had to leave Azov. From 1738 it was the Russian government that appointed the ataman. The Cossacks became a military corps in the service of the tsar."
+  },
+  "evolucion": [
+   {
+    "anio": 1582,
+    "texto": "El atamán Yermak, llegado de las tierras cosacas, empieza la conquista de Siberia.",
+    "text": "The ataman Yermak, from the Cossack lands, begins the conquest of Siberia."
+   },
+   {
+    "anio": 1637,
+    "texto": "Los cosacos toman por sorpresa la fortaleza otomana de Azov.",
+    "text": "The Cossacks take the Ottoman fortress of Azov by surprise."
+   },
+   {
+    "anio": 1641,
+    "texto": "Los cosacos resisten en Azov el asedio de un gran ejército otomano.",
+    "text": "The Cossacks withstand the siege of a great Ottoman army at Azov."
+   },
+   {
+    "anio": 1642,
+    "texto": "Sin la ayuda de Moscú, los cosacos abandonan la fortaleza de Azov.",
+    "text": "Without help from Moscow, the Cossacks abandon the fortress of Azov."
+   },
+   {
+    "anio": 1738,
+    "texto": "El gobierno de San Petersburgo empieza a nombrar al atamán del Don.",
+    "text": "The government in Saint Petersburg begins to appoint the ataman of the Don."
+   }
+  ]
+ },
+ "Obispado de Dorpat": {
+  "resumen": "Dorpat, hoy Tartu, en Estonia, fue la sede de un obispo que gobernaba como príncipe del Sacro Imperio. Los cruzados alemanes tomaron la fortaleza en 1224. El principado hacía frontera con los rusos y desapareció en 1558, cuando el ejército de Iván IV ocupó la ciudad.",
+  "summary": "Dorpat, now Tartu, in Estonia, was the seat of a bishop who ruled as a prince of the Holy Roman Empire. The German crusaders took the fortress in 1224. The principality bordered on the Russians and disappeared in 1558, when the army of Ivan IV occupied the city.",
+  "historia": {
+   "origen": "Los estonios tenían allí una fortaleza sobre el río Emajõgi. Yaroslav el Sabio, príncipe de Kiev, la conquistó en el siglo XI y la llamó Yúriev. Los estonios la recuperaron después de unos treinta años.",
+   "gobierno": "El obispo gobernaba la ciudad y las tierras del sudeste de Estonia. Dorpat perteneció a la Liga Hanseática y prosperó gracias al comercio con Nóvgorod y Pskov, que pasaba por el lago Peipus.",
+   "desenlace": "Los rusos tomaron Dorpat al principio de la guerra de Livonia y se llevaron prisionero al último obispo. En 1582 la ciudad pasó a Polonia y más tarde a Suecia. Gustavo II Adolfo fundó en ella una universidad."
+  },
+  "history": {
+   "origen": "The Estonians had a fortress there above the river Emajõgi. Yaroslav the Wise, prince of Kiev, conquered it in the 11th century and called it Yuryev. The Estonians recovered it after about thirty years.",
+   "gobierno": "The bishop ruled the city and the lands of south-eastern Estonia. Dorpat belonged to the Hanseatic League and prospered from the trade with Novgorod and Pskov, which passed by Lake Peipus.",
+   "desenlace": "The Russians took Dorpat at the beginning of the Livonian War and carried off the last bishop as a prisoner. In 1582 the city passed to Poland and later to Sweden. Gustavus Adolphus founded a university there."
+  },
+  "evolucion": [
+   {
+    "anio": 1030,
+    "texto": "Yaroslav el Sabio conquista la fortaleza y la llama Yúriev.",
+    "text": "Yaroslav the Wise conquers the fortress and calls it Yuryev."
+   },
+   {
+    "anio": 1224,
+    "texto": "Los cruzados alemanes toman la ciudad, que será la sede de un obispo.",
+    "text": "The German crusaders take the city, which will be the seat of a bishop."
+   },
+   {
+    "anio": 1558,
+    "texto": "El ejército de Iván IV ocupa Dorpat y acaba con el principado.",
+    "text": "The army of Ivan IV occupies Dorpat and puts an end to the principality."
+   },
+   {
+    "anio": 1582,
+    "texto": "Rusia entrega la ciudad a Polonia al terminar la guerra de Livonia.",
+    "text": "Russia hands the city to Poland at the end of the Livonian War."
+   },
+   {
+    "anio": 1632,
+    "texto": "Gustavo II Adolfo de Suecia funda la universidad de Dorpat.",
+    "text": "Gustavus Adolphus of Sweden founds the University of Dorpat."
+   }
+  ]
+ },
+ "Obispado de Curlandia": {
+  "resumen": "El obispado de Curlandia fue el más pequeño de los principados eclesiásticos de Livonia. Se formó en el siglo XIII con las tierras de los curonios, un pueblo báltico de la costa. Estaba repartido entre las posesiones de la Orden Teutónica y acabó vendido en el siglo XVI.",
+  "summary": "The bishopric of Courland was the smallest of the ecclesiastical principalities of Livonia. It was formed in the 13th century with the lands of the Curonians, a Baltic people of the coast. It was scattered among the possessions of the Teutonic Order and was eventually sold in the 16th century.",
+  "historia": {
+   "origen": "Los curonios se dedicaban a la agricultura, a la pesca y a la piratería. En 1230 aceptaron la autoridad de los cruzados alemanes, y al año siguiente se convirtieron al cristianismo.",
+   "gobierno": "El obispo gobernaba una parte del país, y la Orden Teutónica el resto. Los alemanes formaban la nobleza y los vecinos de las ciudades. Los campesinos, que hablaban lenguas bálticas, quedaron sometidos a ellos.",
+   "desenlace": "El último obispo vendió sus derechos a Federico II de Dinamarca, que los dio a su hermano Magnus. El resto de Curlandia se convirtió en 1561 en un ducado para Gotthard Kettler, último maestre de la Orden en Livonia."
+  },
+  "history": {
+   "origen": "The Curonians lived from farming, fishing and piracy. In 1230 they accepted the authority of the German crusaders, and the following year they converted to Christianity.",
+   "gobierno": "The bishop ruled one part of the country, and the Teutonic Order the rest. The Germans formed the nobility and the townspeople. The peasants, who spoke Baltic languages, were subject to them.",
+   "desenlace": "The last bishop sold his rights to Frederick II of Denmark, who gave them to his brother Magnus. The rest of Courland became a duchy in 1561 for Gotthard Kettler, the last master of the Order in Livonia."
+  },
+  "evolucion": [
+   {
+    "anio": 1230,
+    "texto": "Los curonios se someten a los cruzados alemanes de Livonia.",
+    "text": "The Curonians submit to the German crusaders of Livonia."
+   },
+   {
+    "anio": 1245,
+    "texto": "La Orden Teutónica obtiene la mayor parte de las tierras de Curlandia.",
+    "text": "The Teutonic Order obtains most of the lands of Courland."
+   },
+   {
+    "anio": 1559,
+    "texto": "El obispo vende sus derechos al rey de Dinamarca, que los da a su hermano.",
+    "text": "The bishop sells his rights to the king of Denmark, who gives them to his brother."
+   },
+   {
+    "anio": 1561,
+    "texto": "El resto del país se convierte en el ducado de Curlandia, vasallo de Polonia.",
+    "text": "The rest of the country becomes the duchy of Courland, a vassal of Poland."
+   }
+  ]
+ },
+ "Condado de Leiningen": {
+  "resumen": "Los Leiningen fueron una familia de condes del Palatinado, con castillos entre el Rin y los bosques de los Vosgos. Se dividieron muchas veces y sus tierras quedaron muy repartidas. Francia ocupó sus posesiones del Rin, y en 1803 recibieron otras a cambio.",
+  "summary": "The Leiningens were a family of counts from the Palatinate, with castles between the Rhine and the forests of the Vosges. They divided many times and their lands were left widely scattered. France occupied their possessions on the Rhine, and in 1803 they received others in exchange.",
+  "historia": {
+   "origen": "La familia aparece a comienzos del siglo XII con el conde Emich. La primera línea se extinguió en 1220. La herencia pasó por una mujer, Liutgarda, a un hijo de los condes de Saarbrücken.",
+   "gobierno": "En 1317 la familia se dividió en dos ramas. La mayor llevó el título de landgraves y se extinguió en 1467; sus bienes pasaron a los señores de Westerburg. La otra, la de Hartenburg, se mantuvo hasta el siglo XX.",
+   "desenlace": "La rama de Hartenburg recibió el título de príncipes en 1779. Perdió sus tierras del Rin en 1801 y obtuvo otras en Baden, Baviera y Hesse. El príncipe Carlos de Leiningen fue hermano por parte de madre de la reina Victoria."
+  },
+  "history": {
+   "origen": "The family appears at the beginning of the 12th century with Count Emich. The first line died out in 1220. The inheritance passed through a woman, Liutgard, to a son of the counts of Saarbrücken.",
+   "gobierno": "In 1317 the family divided into two branches. The elder bore the title of landgraves and died out in 1467; its possessions passed to the lords of Westerburg. The other, that of Hartenburg, lasted until the 20th century.",
+   "desenlace": "The Hartenburg branch received the title of princes in 1779. It lost its Rhine lands in 1801 and obtained others in Baden, Bavaria and Hesse. Prince Charles of Leiningen was half-brother to Queen Victoria on their mother's side."
+  },
+  "evolucion": [
+   {
+    "anio": 1220,
+    "texto": "Se extingue la primera línea, y la herencia pasa a los Saarbrücken.",
+    "text": "The first line dies out, and the inheritance passes to the Saarbrückens."
+   },
+   {
+    "anio": 1317,
+    "texto": "La familia se divide en dos ramas, que se reparten los castillos.",
+    "text": "The family divides into two branches, which share out the castles."
+   },
+   {
+    "anio": 1467,
+    "texto": "Se extingue la rama mayor, y Westerburg recibe su herencia.",
+    "text": "The elder branch dies out, and Westerburg receives its inheritance."
+   },
+   {
+    "anio": 1779,
+    "texto": "La rama de Hartenburg recibe el título de príncipes del Imperio.",
+    "text": "The Hartenburg branch receives the title of princes of the Empire."
+   },
+   {
+    "anio": 1803,
+    "texto": "Los príncipes reciben tierras al este del Rin por las que habían perdido.",
+    "text": "The princes receive lands east of the Rhine for those they had lost."
+   }
+  ]
+ },
+ "Waldeck": {
+  "resumen": "Waldeck fue un pequeño condado de los bosques del norte de Hesse, que se convirtió en principado en 1712. Se unió con Pyrmont, una ciudad de aguas medicinales. Mantuvo su existencia como Estado hasta el siglo XX, aunque desde 1867 lo administraba Prusia.",
+  "summary": "Waldeck was a small county in the forests of northern Hesse, which became a principality in 1712. It was joined with Pyrmont, a spa town. It kept its existence as a state until the 20th century, although Prussia administered it from 1867.",
+  "historia": {
+   "origen": "La familia procedía de los condes de Schwalenberg y tomó el nombre del castillo de Waldeck, que ocupó en el siglo XII. El conde Adolfo, en el XIII, reunió las tierras que formarían el condado.",
+   "gobierno": "El emperador reconoció a los condes en 1349 como señores directos del Imperio. Las divisiones entre hermanos fueron constantes. En el siglo XVII heredaron Pyrmont, y Cristián Luis volvió a juntar todas las tierras en 1692.",
+   "desenlace": "Los príncipes entraron en la Confederación Germánica y, en 1866, se pusieron del lado de Prusia. Las deudas los obligaron a cederle la administración. La monarquía cayó en 1918, y el país se unió después a Prusia."
+  },
+  "history": {
+   "origen": "The family came from the counts of Schwalenberg and took its name from the castle of Waldeck, which it occupied in the 12th century. Count Adolf, in the 13th, gathered the lands that would form the county.",
+   "gobierno": "The emperor recognised the counts in 1349 as direct lords of the Empire. Divisions between brothers were constant. In the 17th century they inherited Pyrmont, and Christian Louis brought all the lands together again in 1692.",
+   "desenlace": "The princes joined the German Confederation and, in 1866, took the side of Prussia. Debts forced them to hand over the administration to it. The monarchy fell in 1918, and the country was later joined to Prussia."
+  },
+  "evolucion": [
+   {
+    "anio": 1150,
+    "texto": "Por estos años, los condes de Schwalenberg se hacen con el castillo de Waldeck.",
+    "text": "Around this time, the counts of Schwalenberg take over the castle of Waldeck."
+   },
+   {
+    "anio": 1349,
+    "texto": "El condado queda reconocido como feudo directo del emperador.",
+    "text": "The county is recognised as a direct fief of the emperor."
+   },
+   {
+    "anio": 1397,
+    "texto": "Los condes dividen sus tierras entre dos ramas de la familia.",
+    "text": "The counts divide their lands between two branches of the family."
+   },
+   {
+    "anio": 1712,
+    "texto": "Federico Antonio Ulrico recibe el título hereditario de príncipe.",
+    "text": "Frederick Anthony Ulrich receives the hereditary title of prince."
+   },
+   {
+    "anio": 1867,
+    "texto": "Prusia se hace cargo de la administración, a causa de las deudas.",
+    "text": "Prussia takes over the administration, because of the debts."
+   }
+  ]
+ },
+ "Landgraviato de Leuchtenberg": {
+  "resumen": "Leuchtenberg fue un pequeño landgraviato del Alto Palatinado, junto a la frontera de Bohemia. Su familia se extinguió en 1646, y las tierras pasaron a la casa de Baviera. En 1817, el título de duque de Leuchtenberg sirvió para honrar a Eugenio de Beauharnais.",
+  "summary": "Leuchtenberg was a small landgraviate in the Upper Palatinate, near the border of Bohemia. Its family died out in 1646, and the lands passed to the house of Bavaria. In 1817, the title of duke of Leuchtenberg served to honour Eugène de Beauharnais.",
+  "historia": {
+   "origen": "Los landgraves tomaron su nombre del castillo de Leuchtenberg y eran ya poderosos en el siglo XIV. Tuvieron muy cerca a dos vecinos más fuertes, los Wittelsbach del Palatinado y los reyes de Bohemia.",
+   "gobierno": "El último de la familia, Maximiliano Adán, murió sin hijos varones. La herencia pasó a la casa de Baviera por el matrimonio de una hija de la familia con el duque Alberto VI, hermano del elector.",
+   "desenlace": "Desde 1712, los electores de Baviera dieron el landgraviato a sus hermanos menores. El rey Maximiliano I José creó con el mismo nombre un ducado para su yerno, Eugenio de Beauharnais, que había sido virrey de Italia."
+  },
+  "history": {
+   "origen": "The landgraves took their name from the castle of Leuchtenberg and were already powerful in the 14th century. They had two stronger neighbours very close by, the Wittelsbachs of the Palatinate and the kings of Bohemia.",
+   "gobierno": "The last of the family, Maximilian Adam, died without sons. The inheritance passed to the house of Bavaria through the marriage of a daughter of the family to Duke Albert VI, brother of the elector.",
+   "desenlace": "From 1712, the electors of Bavaria gave the landgraviate to their younger brothers. King Maximilian I Joseph created a duchy with the same name for his son-in-law, Eugène de Beauharnais, who had been viceroy of Italy."
+  },
+  "evolucion": [
+   {
+    "anio": 1646,
+    "texto": "Muere el último landgrave, y la herencia pasa a la casa de Baviera.",
+    "text": "The last landgrave dies, and the inheritance passes to the house of Bavaria."
+   },
+   {
+    "anio": 1712,
+    "texto": "El landgraviato se destina a los hermanos menores del elector.",
+    "text": "The landgraviate is set aside for the elector's younger brothers."
+   },
+   {
+    "anio": 1806,
+    "texto": "Eugenio de Beauharnais se casa con Augusta, hija del rey de Baviera.",
+    "text": "Eugène de Beauharnais marries Augusta, daughter of the king of Bavaria."
+   },
+   {
+    "anio": 1817,
+    "texto": "Eugenio de Beauharnais recibe el título de duque de Leuchtenberg.",
+    "text": "Eugène de Beauharnais receives the title of duke of Leuchtenberg."
+   }
+  ]
+ },
+ "Condado de Andechs-Merania": {
+  "resumen": "Los condes de Andechs fueron una de las familias más poderosas de Baviera alrededor del año 1200. Gobernaban tierras en los Alpes, en Franconia y en la costa del Adriático, de donde venía su título de duques de Merania. Su línea se extinguió en 1248.",
+  "summary": "The counts of Andechs were one of the most powerful families in Bavaria around the year 1200. They ruled lands in the Alps, in Franconia and on the Adriatic coast, from which their title of dukes of Merania came. Their line died out in 1248.",
+  "historia": {
+   "origen": "La familia tomó en el siglo XI el nombre del castillo de Andechs, sobre el lago Ammer. Allí hubo también un monasterio, que guardaba reliquias muy veneradas y atraía a los peregrinos.",
+   "gobierno": "Los condes dominaron el camino que cruza los Alpes por el Brennero, y fundaron Innsbruck junto al puente del Inn. Una de sus hijas, Inés, se casó con Felipe II de Francia, y otra, Eduvigis de Silesia, fue santa.",
+   "desenlace": "Otón VIII murió sin hijos en 1248. Los duques de Baviera, los condes de Tirol y los obispos de Bamberg, entre otros, se repartieron la herencia. El monasterio se fundó de nuevo en el siglo XV y duró hasta 1803."
+  },
+  "history": {
+   "origen": "In the 11th century the family took the name of the castle of Andechs, above the Ammersee. There was also a monastery there, which kept much venerated relics and attracted pilgrims.",
+   "gobierno": "The counts dominated the road that crosses the Alps by the Brenner, and founded Innsbruck beside the bridge over the Inn. One of their daughters, Agnes, married Philip II of France, and another, Hedwig of Silesia, was a saint.",
+   "desenlace": "Otto VIII died without children in 1248. The dukes of Bavaria, the counts of Tyrol and the bishops of Bamberg, among others, shared out the inheritance. The monastery was founded again in the 15th century and lasted until 1803."
+  },
+  "evolucion": [
+   {
+    "anio": 1060,
+    "texto": "Los condes empiezan por estos años a usar el nombre de Andechs.",
+    "text": "The counts begin around this time to use the name of Andechs."
+   },
+   {
+    "anio": 1200,
+    "texto": "La familia vive su momento de mayor poder, con tierras hasta el Adriático.",
+    "text": "The family enjoys its moment of greatest power, with lands as far as the Adriatic."
+   },
+   {
+    "anio": 1234,
+    "texto": "Muere Otón VII, duque de Merania y conde palatino de Borgoña.",
+    "text": "Otto VII, duke of Merania and count palatine of Burgundy, dies."
+   },
+   {
+    "anio": 1248,
+    "texto": "Muere sin hijos Otón VIII, y sus vecinos se reparten la herencia.",
+    "text": "Otto VIII dies without children, and his neighbours share out the inheritance."
+   }
+  ]
+ },
+ "Condado de Arnsberg": {
+  "sinEnlace": [
+   "León"
+  ],
+  "resumen": "Arnsberg fue un condado de las montañas de Westfalia, al este de Colonia. Sus condes dominaron la región en el siglo XII. El último de ellos vendió el condado en 1368 a los arzobispos de Colonia, que lo unieron a su ducado de Westfalia.",
+  "summary": "Arnsberg was a county in the hills of Westphalia, east of Cologne. Its counts dominated the region in the 12th century. The last of them sold the county in 1368 to the archbishops of Cologne, who joined it to their duchy of Westphalia.",
+  "historia": {
+   "origen": "El conde Federico levantó el castillo de Arnsberg a comienzos del siglo XII. Enrique el León lo destruyó en 1166. Cuando cayó el poderoso duque, el arzobispo de Colonia recibió la parte occidental de sus dominios.",
+   "gobierno": "Los condes quedaron cada vez más sometidos al arzobispo. Godofredo III dio libertades a la ciudad en 1237 y cedió a su primo Conrado las tierras de Rietberg, que formaron un condado aparte.",
+   "desenlace": "Engelberto III de la Marca incendió la ciudad en 1366. Godofredo IV, que no tenía hijos, vendió el condado dos años más tarde. Fue de Colonia hasta 1803. Después perteneció a Hesse y, desde el Congreso de Viena, a Prusia."
+  },
+  "history": {
+   "origen": "Count Frederick built the castle of Arnsberg at the beginning of the 12th century. Henry the Lion destroyed it in 1166. When the powerful duke fell, the archbishop of Cologne received the western part of his domains.",
+   "gobierno": "The counts became more and more subject to the archbishop. Godfrey III gave liberties to the town in 1237 and ceded to his cousin Conrad the lands of Rietberg, which formed a separate county.",
+   "desenlace": "Engelbert III of the Mark burned the town in 1366. Godfrey IV, who had no children, sold the county two years later. It belonged to Cologne until 1803. It then belonged to Hesse and, from the Congress of Vienna, to Prussia."
+  },
+  "evolucion": [
+   {
+    "anio": 1166,
+    "texto": "Enrique el León destruye el castillo de los condes de Arnsberg.",
+    "text": "Henry the Lion destroys the castle of the counts of Arnsberg."
+   },
+   {
+    "anio": 1237,
+    "texto": "Godofredo III da estatutos a la ciudad y separa el condado de Rietberg.",
+    "text": "Godfrey III gives statutes to the town and separates the county of Rietberg."
+   },
+   {
+    "anio": 1366,
+    "texto": "El conde Engelberto III de la Marca conquista y destruye la ciudad.",
+    "text": "Count Engelbert III of the Mark conquers and destroys the town."
+   },
+   {
+    "anio": 1368,
+    "texto": "Godofredo IV vende el condado al arzobispo de Colonia por 130.000 florines.",
+    "text": "Godfrey IV sells the county to the archbishop of Cologne for 130,000 florins."
+   },
+   {
+    "anio": 1815,
+    "texto": "El Congreso de Viena entrega Arnsberg a Prusia.",
+    "text": "The Congress of Vienna hands Arnsberg to Prussia."
+   }
+  ]
+ },
+ "Abadía de Prüm": {
+  "resumen": "La abadía de Prüm, en las montañas del Eifel, fue uno de los monasterios preferidos de la familia de Carlomagno. El emperador Lotario I se retiró a ella para morir. Sus abades gobernaron un pequeño principado, que los arzobispos de Tréveris incorporaron en el siglo XVI.",
+  "summary": "The abbey of Prüm, in the Eifel hills, was one of the favourite monasteries of Charlemagne's family. The emperor Lothair I withdrew there to die. Its abbots ruled a small principality, which the archbishops of Trier incorporated in the 16th century.",
+  "historia": {
+   "origen": "La fundaron en 720 una noble llamada Bertrada y su hijo Cariberto. La nieta de Bertrada se casó con Pipino el Breve, y el rey protegió el monasterio, lo enriqueció y levantó en él grandes edificios.",
+   "gobierno": "Lotario I tomó el hábito de monje en Prüm en 855 y murió pocos días después. Los normandos saquearon la abadía dos veces. El abad Regino escribió en ella una crónica muy útil para conocer aquella época.",
+   "desenlace": "La abadía llegó a ser un principado del Imperio. Desde el siglo XIII perdió fuerza. Al final del XVI quedó unida a Tréveris. Los franceses la suprimieron, y desde 1815 la comarca perteneció a Prusia."
+  },
+  "history": {
+   "origen": "It was founded in 720 by a noblewoman called Bertrada and her son Charibert. Bertrada's granddaughter married Pepin the Short, and the king protected the monastery, enriched it and raised great buildings in it.",
+   "gobierno": "Lothair I took the monk's habit at Prüm in 855 and died a few days later. The Normans sacked the abbey twice. Abbot Regino wrote there a chronicle that is very useful for knowing that period.",
+   "desenlace": "The abbey became a principality of the Empire. From the 13th century it lost strength. At the end of the 16th it was joined to Trier. The French suppressed it, and from 1815 the district belonged to Prussia."
+  },
+  "evolucion": [
+   {
+    "anio": 720,
+    "texto": "Bertrada y su hijo Cariberto fundan el monasterio de Prüm.",
+    "text": "Bertrada and her son Charibert found the monastery of Prüm."
+   },
+   {
+    "anio": 855,
+    "texto": "El emperador Lotario I se hace monje en Prüm y muere allí.",
+    "text": "The emperor Lothair I becomes a monk at Prüm and dies there."
+   },
+   {
+    "anio": 882,
+    "texto": "Los normandos saquean la abadía, a la que volverán diez años más tarde.",
+    "text": "The Normans sack the abbey, to which they will return ten years later."
+   },
+   {
+    "anio": 1801,
+    "texto": "Francia se queda con la orilla izquierda del Rin, y la abadía desaparece.",
+    "text": "France keeps the left bank of the Rhine, and the abbey disappears."
+   },
+   {
+    "anio": 1815,
+    "texto": "El Congreso de Viena entrega la comarca de Prüm a Prusia.",
+    "text": "The Congress of Vienna hands the district of Prüm to Prussia."
+   }
+  ]
+ },
+ "Kempten · ciudad y abadía": {
+  "resumen": "En Kempten, en el sur de Suabia, vivieron una junto a otra dos ciudades enemigas. Una pertenecía a los abades benedictinos, que eran príncipes del Imperio. La otra era una ciudad imperial, libre y protestante. Baviera se quedó con las dos en 1803 y las unió.",
+  "summary": "In Kempten, in southern Swabia, two rival towns lived side by side. One belonged to the Benedictine abbots, who were princes of the Empire. The other was an imperial city, free and Protestant. Bavaria took both in 1803 and united them.",
+  "historia": {
+   "origen": "La ciudad romana de Cambodunum estuvo en el mismo lugar y fue destruida en el siglo III. En la época de los carolingios se levantó junto al río Iller un monasterio benedictino, que recibió muchas tierras.",
+   "gobierno": "Los vecinos que vivían en el valle se libraron de los abades y formaron una ciudad libre en 1289. Los abades tuvieron rango de príncipes desde 1360 y gobernaron su propia ciudad, crecida alrededor del monasterio.",
+   "desenlace": "La ciudad libre adoptó la Reforma, y la de los abades siguió siendo católica. Las dos sufrieron mucho en la guerra de los Treinta Años. Con el fin de los principados eclesiásticos pasaron a Baviera, y hoy son una sola ciudad."
+  },
+  "history": {
+   "origen": "The Roman city of Cambodunum stood in the same place and was destroyed in the 3rd century. In the time of the Carolingians a Benedictine monastery rose beside the river Iller, and it received many lands.",
+   "gobierno": "The inhabitants who lived in the valley freed themselves from the abbots and formed a free city in 1289. The abbots had the rank of princes from 1360 and ruled their own town, which had grown around the monastery.",
+   "desenlace": "The free city adopted the Reformation, and that of the abbots remained Catholic. Both suffered greatly in the Thirty Years' War. With the end of the ecclesiastical principalities they passed to Bavaria, and today they are a single city."
+  },
+  "evolucion": [
+   {
+    "anio": 1289,
+    "texto": "Los vecinos del valle obtienen la condición de ciudad libre del Imperio.",
+    "text": "The inhabitants of the valley obtain the status of a free city of the Empire."
+   },
+   {
+    "anio": 1360,
+    "texto": "Los abades de Kempten son reconocidos como príncipes del Imperio.",
+    "text": "The abbots of Kempten are recognised as princes of the Empire."
+   },
+   {
+    "anio": 1532,
+    "texto": "La ciudad libre ha adoptado ya la Reforma, contra la voluntad del abad.",
+    "text": "The free city has by now adopted the Reformation, against the abbot's will."
+   },
+   {
+    "anio": 1803,
+    "texto": "Baviera se queda con la ciudad y con la abadía, y las reúne.",
+    "text": "Bavaria takes the city and the abbey, and brings them together."
+   }
+  ]
+ },
+ "Principado de Göttingen": {
+  "conEnlace": [
+   "OTTO1BRUNLUN"
+  ],
+  "resumen": "Göttingen, en el sur de la Baja Sajonia, fue la capital de un pequeño principado de la casa de Brunswick entre los siglos XIV y XV. La ciudad perteneció a la Hansa y se enriqueció con los paños de lana. Desde 1734 fue famosa por su universidad.",
+  "summary": "Göttingen, in the south of Lower Saxony, was the capital of a small principality of the house of Brunswick between the 14th and 15th centuries. The city belonged to the Hanseatic League and grew rich from woollen cloth. From 1734 it was famous for its university.",
+  "historia": {
+   "origen": "El lugar aparece en un documento de 953 como una simple aldea. Otón IV le dio derechos de ciudad en 1210. Creció entonces como centro de artesanos y mercaderes, en el valle del Leine.",
+   "gobierno": "Los duques de Brunswick repartían sus tierras entre los hijos. Una de sus ramas gobernó Göttingen desde 1345. Los duques tuvieron que respetar la autonomía de los vecinos, que eran ricos y tenían sus propias murallas.",
+   "desenlace": "En el siglo XV el principado se unió al de Calenberg, que sería después el electorado de Hannover. La ciudad se hizo protestante en 1531 y sufrió mucho en la guerra de los Treinta Años. La universidad le devolvió la prosperidad."
+  },
+  "history": {
+   "origen": "The place appears in a document of 953 as a simple village. Otto IV gave it town rights in 1210. It then grew as a centre of craftsmen and merchants, in the valley of the Leine.",
+   "gobierno": "The dukes of Brunswick divided their lands among their sons. One of their branches ruled Göttingen from 1345. The dukes had to respect the autonomy of the townspeople, who were rich and had their own walls.",
+   "desenlace": "In the 15th century the principality was joined to that of Calenberg, which would later be the electorate of Hanover. The city became Protestant in 1531 and suffered greatly in the Thirty Years' War. The university restored its prosperity."
+  },
+  "evolucion": [
+   {
+    "anio": 953,
+    "texto": "Un documento menciona por primera vez la aldea de Göttingen.",
+    "text": "A document mentions the village of Göttingen for the first time."
+   },
+   {
+    "anio": 1210,
+    "texto": "El emperador Otón IV concede a Göttingen derechos de ciudad.",
+    "text": "The emperor Otto IV grants Göttingen town rights."
+   },
+   {
+    "anio": 1345,
+    "texto": "Göttingen se convierte en capital de una rama de los duques de Brunswick.",
+    "text": "Göttingen becomes the capital of a branch of the dukes of Brunswick."
+   },
+   {
+    "anio": 1531,
+    "texto": "La ciudad adopta la Reforma protestante, con el apoyo de sus artesanos.",
+    "text": "The city adopts the Protestant Reformation, with the support of its craftsmen."
+   },
+   {
+    "anio": 1734,
+    "texto": "Jorge II de Gran Bretaña, elector de Hannover, funda la universidad.",
+    "text": "George II of Great Britain, elector of Hanover, founds the university."
+   }
+  ]
+ },
+ "Despotado de Arta": {
+  "conEnlace": [
+   "STEFANDUSAN"
+  ],
+  "resumen": "Arta, la antigua Ambracia, fue la capital de los déspotas de Epiro después de la cuarta cruzada. En la segunda mitad del siglo XIV, unos jefes albaneses gobernaron desde ella un despotado propio. Los italianos Tocco la tomaron en 1416, y los otomanos en 1449.",
+  "summary": "Arta, the ancient Ambracia, was the capital of the despots of Epirus after the Fourth Crusade. In the second half of the 14th century, some Albanian chiefs ruled a despotate of their own from it. The Italian Toccos took it in 1416, and the Ottomans in 1449.",
+  "historia": {
+   "origen": "La ciudad ocupa el lugar de Ambracia, que había sido la capital del rey Pirro. En la Edad Media creció junto al río Aracto, famoso por su puente, y los déspotas de Epiro la llenaron de iglesias.",
+   "gobierno": "Cuando se deshizo el imperio serbio de Esteban Dušan, los jefes albaneses ocuparon el sur de Epiro. Arta fue la capital de la familia Spata, que luchó sin descanso contra los señores de Ioánina.",
+   "desenlace": "Carlo I Tocco, conde de Cefalonia, reunió Arta con Ioánina a comienzos del siglo XV. Los otomanos la tomaron en 1449. Venecia y Francia la ocuparon por poco tiempo, y pasó a Grecia en 1881."
+  },
+  "history": {
+   "origen": "The city stands on the site of Ambracia, which had been the capital of King Pyrrhus. In the Middle Ages it grew beside the river Arachthos, famous for its bridge, and the despots of Epirus filled it with churches.",
+   "gobierno": "When the Serbian empire of Stefan Dušan broke up, Albanian chiefs occupied southern Epirus. Arta was the capital of the Spata family, who fought tirelessly against the lords of Ioannina.",
+   "desenlace": "Carlo I Tocco, count of Cephalonia, brought Arta together with Ioannina at the beginning of the 15th century. The Ottomans took it in 1449. Venice and France occupied it for a short time, and it passed to Greece in 1881."
+  },
+  "evolucion": [
+   {
+    "anio": 1204,
+    "texto": "Arta se convierte por estos años en la capital de los déspotas de Epiro.",
+    "text": "Around this time, Arta becomes the capital of the despots of Epirus."
+   },
+   {
+    "anio": 1416,
+    "texto": "Carlo I Tocco se apodera de Arta y acaba con sus señores albaneses.",
+    "text": "Carlo I Tocco takes possession of Arta and puts an end to its Albanian lords."
+   },
+   {
+    "anio": 1449,
+    "texto": "Los otomanos conquistan la ciudad, que dominarán durante siglos.",
+    "text": "The Ottomans conquer the city, which they will rule for centuries."
+   },
+   {
+    "anio": 1688,
+    "texto": "Los venecianos toman Arta y la conservan mientras dominan Morea.",
+    "text": "The Venetians take Arta and keep it while they rule the Morea."
+   },
+   {
+    "anio": 1881,
+    "texto": "Arta pasa al reino de Grecia, con una parte de Epiro.",
+    "text": "Arta passes to the kingdom of Greece, with part of Epirus."
+   }
+  ]
+ },
+ "Principado de Teodoro": {
+  "resumen": "Teodoro fue un pequeño principado cristiano de las montañas de Crimea. Lo habitaban sobre todo descendientes de los godos, que habían llegado allí en el siglo III. Sobrevivió entre los tártaros y los genoveses de la costa, hasta que los otomanos lo conquistaron en 1475.",
+  "summary": "Theodoro was a small Christian principality in the mountains of Crimea. It was inhabited above all by descendants of the Goths, who had arrived there in the 3rd century. It survived between the Tatars and the Genoese of the coast, until the Ottomans conquered it in 1475.",
+  "historia": {
+   "origen": "Los godos entraron en Crimea en el siglo III. Cuando los hunos destruyeron su reino, una parte del pueblo se refugió en las montañas del sur. Allí conservó su lengua y su identidad durante toda la Edad Media.",
+   "gobierno": "La región había sido bizantina, y sus habitantes seguían la religión ortodoxa. El principado tuvo su capital en la fortaleza de Mangup. Los príncipes vivían en guerra casi constante con las colonias genovesas de la costa.",
+   "desenlace": "Los otomanos desembarcaron en 1475 y tomaron las colonias de Génova. Mangup cayó después de un largo asedio. El kan de Crimea se hizo vasallo del sultán, y la península fue suya hasta la conquista rusa de 1783."
+  },
+  "history": {
+   "origen": "The Goths entered Crimea in the 3rd century. When the Huns destroyed their kingdom, part of the people took refuge in the mountains of the south. There they kept their language and their identity throughout the Middle Ages.",
+   "gobierno": "The region had been Byzantine, and its inhabitants followed the Orthodox religion. The principality had its capital in the fortress of Mangup. The princes lived in almost constant war with the Genoese colonies of the coast.",
+   "desenlace": "The Ottomans landed in 1475 and took the colonies of Genoa. Mangup fell after a long siege. The khan of Crimea became a vassal of the sultan, and the peninsula was his until the Russian conquest of 1783."
+  },
+  "evolucion": [
+   {
+    "anio": 1238,
+    "texto": "Los mongoles ocupan por estos años la mayor parte de Crimea.",
+    "text": "The Mongols occupy most of Crimea around this time."
+   },
+   {
+    "anio": 1313,
+    "texto": "Uzbek, kan de la Horda de Oro, empieza su gobierno sobre las estepas de Crimea.",
+    "text": "Uzbek, khan of the Golden Horde, begins his rule over the steppes of Crimea."
+   },
+   {
+    "anio": 1449,
+    "texto": "Crimea se convierte en un kanato tártaro, separado de la Horda de Oro.",
+    "text": "Crimea becomes a Tatar khanate, separate from the Golden Horde."
+   },
+   {
+    "anio": 1475,
+    "texto": "Los otomanos conquistan las colonias genovesas y el principado de Teodoro.",
+    "text": "The Ottomans conquer the Genoese colonies and the principality of Theodoro."
+   }
+  ]
+ },
+ "Señorío de Citera": {
+  "resumen": "Citera, que los italianos llamaron Cerigo, es una isla al sur del Peloponeso. La familia veneciana de los Venier la gobernó desde el siglo XIII. Venecia la conservó casi sin interrupción hasta 1797, como punto de vigilancia entre el mar Jónico y el Egeo.",
+  "summary": "Kythira, which the Italians called Cerigo, is an island south of the Peloponnese. The Venetian family of the Veniers ruled it from the 13th century. Venice kept it almost without interruption until 1797, as a lookout point between the Ionian Sea and the Aegean.",
+  "historia": {
+   "origen": "En la Antigüedad, la isla fue famosa por el culto de Afrodita, que según la leyenda había nacido en sus aguas. Perteneció después a Esparta, a Roma y al Imperio bizantino.",
+   "gobierno": "Los venecianos la ocuparon tras la cuarta cruzada. Los Venier la recibieron como feudo y decían descender de la diosa Venus. La isla controlaba el paso de los barcos que iban hacia Creta y hacia Constantinopla.",
+   "desenlace": "La República gobernó Citera hasta su caída. La isla formó parte más tarde de la República de las Islas Jónicas y del protectorado británico. Se unió a Grecia en 1863, junto con las otras islas Jónicas."
+  },
+  "history": {
+   "origen": "In Antiquity, the island was famous for the cult of Aphrodite, who according to legend had been born in its waters. It later belonged to Sparta, Rome and the Byzantine Empire.",
+   "gobierno": "The Venetians occupied it after the Fourth Crusade. The Veniers received it as a fief and claimed descent from the goddess Venus. The island controlled the passage of the ships bound for Crete and Constantinople.",
+   "desenlace": "The Republic governed Kythira until its fall. The island was later part of the Republic of the Ionian Islands and of the British protectorate. It was united with Greece in 1863, together with the other Ionian Islands."
+  },
+  "evolucion": [
+   {
+    "anio": 1207,
+    "texto": "Los venecianos ocupan la isla, que pasa a la familia Venier.",
+    "text": "The Venetians occupy the island, which passes to the Venier family."
+   },
+   {
+    "anio": 1537,
+    "texto": "El corsario Barbarroja saquea la isla en la guerra contra Venecia.",
+    "text": "The corsair Barbarossa sacks the island in the war against Venice."
+   },
+   {
+    "anio": 1797,
+    "texto": "Cae la República de Venecia, y Francia ocupa las islas Jónicas.",
+    "text": "The Republic of Venice falls, and France occupies the Ionian Islands."
+   },
+   {
+    "anio": 1815,
+    "texto": "Las islas Jónicas quedan bajo la protección de Gran Bretaña.",
+    "text": "The Ionian Islands come under the protection of Great Britain."
+   },
+   {
+    "anio": 1863,
+    "texto": "Citera pasa a Grecia, con el resto de las islas Jónicas.",
+    "text": "Kythira passes to Greece, with the rest of the Ionian Islands."
+   }
+  ]
+ },
+ "Tierras de los janty y mansi": {
+  "resumen": "Los janty y los mansi, llamados antes ostiacos y vogulos, son dos pueblos emparentados con los húngaros. Viven a los dos lados de los Urales del norte y junto al río Obi. Pagaron tributo en pieles a los rusos y conservaron sus costumbres hasta el siglo XX.",
+  "summary": "The Khanty and the Mansi, formerly called Ostyaks and Voguls, are two peoples related to the Hungarians. They live on both sides of the northern Urals and by the river Ob. They paid tribute in furs to the Russians and kept their customs until the 20th century.",
+  "historia": {
+   "origen": "Las crónicas rusas hablan desde el siglo XI del país de Yugra, donde vivían estos pueblos. Eran cazadores, pescadores y criadores de renos. Sus lenguas son las más cercanas al húngaro.",
+   "gobierno": "Los mercaderes de Nóvgorod cruzaban los Urales para comprar o exigir pieles. Desde el siglo XIV, los textos rusos distinguen a los mansi con el nombre de vogulos. No tuvieron un Estado común, sino jefes locales.",
+   "desenlace": "Moscú conquistó Siberia occidental al final del siglo XVI y los obligó a pagar tributo. En los siglos XVII y XVIII los bautizaron, pero mantuvieron el culto a los antepasados y los ritos de sus chamanes."
+  },
+  "history": {
+   "origen": "The Russian chronicles speak from the 11th century of the country of Yugra, where these peoples lived. They were hunters, fishermen and reindeer herders. Their languages are the closest to Hungarian.",
+   "gobierno": "The merchants of Novgorod crossed the Urals to buy or demand furs. From the 14th century, Russian texts distinguish the Mansi under the name of Voguls. They did not have a common state, but local chiefs.",
+   "desenlace": "Moscow conquered western Siberia at the end of the 16th century and forced them to pay tribute. In the 17th and 18th centuries they were baptised, but they kept the cult of the ancestors and the rites of their shamans."
+  },
+  "evolucion": [
+   {
+    "anio": 1096,
+    "texto": "Una crónica rusa menciona por estos años el lejano país de Yugra.",
+    "text": "A Russian chronicle mentions around this time the distant country of Yugra."
+   },
+   {
+    "anio": 1478,
+    "texto": "Moscú conquista Nóvgorod y hereda su comercio de pieles con los Urales.",
+    "text": "Moscow conquers Novgorod and inherits its fur trade with the Urals."
+   },
+   {
+    "anio": 1582,
+    "texto": "Los cosacos de Yermak cruzan los Urales y empieza la conquista rusa.",
+    "text": "Yermak's Cossacks cross the Urals, and the Russian conquest begins."
+   },
+   {
+    "anio": 1700,
+    "texto": "El cristianismo ortodoxo se impone por estos años entre los dos pueblos.",
+    "text": "Orthodox Christianity is imposed on the two peoples around this time."
+   }
+  ]
+ },
+ "Galindios y sudovios": {
+  "resumen": "Los galindios y los sudovios fueron dos pueblos bálticos de los bosques y lagos del este de Prusia. Los galindios desaparecieron pronto. Los sudovios, llamados también yotvingios, resistieron a la Orden Teutónica hasta 1283, cuando su país quedó casi despoblado.",
+  "summary": "The Galindians and the Sudovians were two Baltic peoples of the forests and lakes of eastern Prussia. The Galindians disappeared early. The Sudovians, also called Yotvingians, resisted the Teutonic Order until 1283, when their country was left almost depopulated.",
+  "historia": {
+   "origen": "El geógrafo Tolomeo ya mencionaba a los dos pueblos en el siglo II. Hablaban lenguas parecidas a las de los prusianos. Vivían en aldeas pequeñas y dispersas, sin una autoridad común.",
+   "gobierno": "Los sudovios tenían fama de guerreros y atacaban con frecuencia a los polacos y a los rusos. Lituania fue a veces su aliada. La Orden Teutónica, instalada en Prusia desde 1230, los convirtió en su último objetivo.",
+   "desenlace": "La guerra terminó en 1283. Unos sudovios murieron, otros huyeron a Lituania y otros fueron llevados al norte de Prusia. El país se cubrió de bosques, y los colonos no llegaron hasta varios siglos después."
+  },
+  "history": {
+   "origen": "The geographer Ptolemy already mentioned the two peoples in the 2nd century. They spoke languages similar to those of the Prussians. They lived in small, scattered villages, without a common authority.",
+   "gobierno": "The Sudovians had a reputation as warriors and often attacked the Poles and the Russians. Lithuania was sometimes their ally. The Teutonic Order, settled in Prussia from 1230, made them its last target.",
+   "desenlace": "The war ended in 1283. Some Sudovians died, others fled to Lithuania and others were taken to the north of Prussia. The country became covered with forests, and settlers did not arrive until several centuries later."
+  },
+  "evolucion": [
+   {
+    "anio": 1230,
+    "texto": "La Orden Teutónica empieza la conquista de las tierras prusianas.",
+    "text": "The Teutonic Order begins the conquest of the Prussian lands."
+   },
+   {
+    "anio": 1260,
+    "texto": "Los prusianos se rebelan contra la Orden, y la guerra se alarga.",
+    "text": "The Prussians rebel against the Order, and the war drags on."
+   },
+   {
+    "anio": 1283,
+    "texto": "La Orden derrota a los sudovios, y su país queda casi vacío.",
+    "text": "The Order defeats the Sudovians, and their country is left almost empty."
+   },
+   {
+    "anio": 1326,
+    "texto": "Pedro de Dusburgo cuenta la conquista en su crónica de Prusia.",
+    "text": "Peter of Dusburg tells of the conquest in his chronicle of Prussia."
+   }
+  ]
+ },
+ "Abadía imperial de Essen": {
+  "resumen": "Essen fue durante casi mil años el principado de una abadía de mujeres nobles. La abadesa gobernaba la ciudad y las tierras vecinas, sin más superior que el emperador y el papa. Prusia la incorporó en 1803, poco antes de que la industria transformara la región.",
+  "summary": "Essen was for almost a thousand years the principality of an abbey of noblewomen. The abbess ruled the town and the neighbouring lands, with no superior but the emperor and the pope. Prussia incorporated it in 1803, shortly before industry transformed the region.",
+  "historia": {
+   "origen": "El obispo Altfrido de Hildesheim fundó el monasterio hacia 873, y lo dedicó a la Virgen y a los santos Cosme y Damián. Lo destinó a las hijas de las familias nobles de Sajonia.",
+   "gobierno": "Varias nietas de Otón I fueron abadesas y dieron a la iglesia un tesoro de orfebrería que todavía se conserva. Con el tiempo, la abadesa se convirtió en princesa del Imperio. Discutió siempre con los vecinos quién mandaba en la ciudad.",
+   "desenlace": "Cuando se suprimió la abadía, en 1803, Essen seguía siendo un pueblo de campesinos y artesanos. La familia Krupp fundó allí en 1811 su primera fábrica de acero, y la ciudad llegó a ser el centro de la cuenca del Ruhr."
+  },
+  "history": {
+   "origen": "Bishop Altfrid of Hildesheim founded the monastery around 873, and dedicated it to the Virgin and to Saints Cosmas and Damian. He intended it for the daughters of the noble families of Saxony.",
+   "gobierno": "Several granddaughters of Otto I were abbesses and gave the church a treasure of goldsmiths' work that still survives. In time, the abbess became a princess of the Empire. She always disputed with the townspeople who was in charge of the town.",
+   "desenlace": "When the abbey was suppressed, in 1803, Essen was still a town of peasants and craftsmen. The Krupp family founded its first steelworks there in 1811, and the city became the centre of the Ruhr basin."
+  },
+  "evolucion": [
+   {
+    "anio": 873,
+    "texto": "Altfrido, obispo de Hildesheim, funda por estos años la abadía.",
+    "text": "Altfrid, bishop of Hildesheim, founds the abbey around this time."
+   },
+   {
+    "anio": 973,
+    "texto": "Matilde, nieta de Otón I, gobierna la abadía por estos años.",
+    "text": "Matilda, granddaughter of Otto I, rules the abbey around this time."
+   },
+   {
+    "anio": 1803,
+    "texto": "La abadía queda suprimida, y Prusia se queda con sus tierras.",
+    "text": "The abbey is suppressed, and Prussia takes its lands."
+   },
+   {
+    "anio": 1811,
+    "texto": "La familia Krupp abre en Essen su primera fábrica de acero.",
+    "text": "The Krupp family opens its first steelworks in Essen."
+   }
+  ]
+ },
+ "Ciudad imperial de Goslar": {
+  "resumen": "Goslar, al pie del Harz, creció gracias a las minas de plata del monte Rammelsberg. Los emperadores tuvieron allí uno de sus palacios preferidos. Después fue una ciudad libre y miembro de la Hansa, hasta que perdió las minas y, en 1802, la independencia.",
+  "summary": "Goslar, at the foot of the Harz, grew thanks to the silver mines of the Rammelsberg. The emperors had one of their favourite palaces there. It was later a free city and a member of the Hanseatic League, until it lost the mines and, in 1802, its independence.",
+  "historia": {
+   "origen": "Las minas se empezaron a explotar en el siglo X. De ellas salían plata, cobre y plomo. La riqueza atrajo a los emperadores, que levantaron un palacio y fundaron en 1047 una gran iglesia.",
+   "gobierno": "Enrique III pasó en Goslar largas temporadas, y Enrique IV nació allí. Cuando los emperadores dejaron de visitarla, los vecinos se gobernaron solos. En el siglo XV la ciudad tenía quince mil habitantes.",
+   "desenlace": "Los duques de Brunswick le quitaron las minas en el siglo XVI, y Goslar empobreció. Prusia la ocupó en 1802, cuando le quedaban cinco mil vecinos. La casa del emperador se restauró en el siglo XIX."
+  },
+  "history": {
+   "origen": "The mines began to be worked in the 10th century. Silver, copper and lead came from them. The wealth attracted the emperors, who built a palace and founded a great church in 1047.",
+   "gobierno": "Henry III spent long periods in Goslar, and Henry IV was born there. When the emperors stopped visiting it, the townspeople governed themselves. In the 15th century the city had fifteen thousand inhabitants.",
+   "desenlace": "The dukes of Brunswick took the mines from it in the 16th century, and Goslar grew poor. Prussia occupied it in 1802, when it had five thousand inhabitants left. The emperor's house was restored in the 19th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1047,
+    "texto": "El emperador Enrique III funda la iglesia de San Simón y San Judas.",
+    "text": "The emperor Henry III founds the church of Saints Simon and Jude."
+   },
+   {
+    "anio": 1050,
+    "texto": "Nace en el palacio de Goslar el futuro emperador Enrique IV.",
+    "text": "The future emperor Henry IV is born in Goslar."
+   },
+   {
+    "anio": 1552,
+    "texto": "La ciudad pierde sus minas en favor del duque de Brunswick.",
+    "text": "The city loses its mines to the duke of Brunswick."
+   },
+   {
+    "anio": 1802,
+    "texto": "Prusia ocupa Goslar, que pierde así su condición de ciudad libre.",
+    "text": "Prussia occupies Goslar, which ceases to be a free city."
+   },
+   {
+    "anio": 1873,
+    "texto": "Comienza la restauración del antiguo palacio de los emperadores.",
+    "text": "The restoration of the old palace of the emperors begins."
+   }
+  ]
+ }
+}
