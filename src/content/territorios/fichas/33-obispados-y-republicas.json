@@ -1,0 +1,1450 @@
+{
+ "República Helvética": {
+  "conEnlace": [
+   "NAPOLEON1"
+  ],
+  "resumen": "Estado suizo creado por Francia en 1798. Sustituyó a la antigua alianza de cantones por un gobierno único, con capital sucesivamente en Aarau, Lucerna y Berna. Acabó con las tierras sometidas a otros cantones. No logró estabilidad, y Napoleón la disolvió en 1803.",
+  "summary": "A Swiss state created by France in 1798. It replaced the old alliance of cantons with a single government, with its capital successively at Aarau, Lucerne and Bern. It put an end to the lands subject to other cantons. It did not achieve stability, and Napoleon dissolved it in 1803.",
+  "historia": {
+   "origen": "Los franceses tomaron Berna en 1798 e impusieron una constitución que había redactado en París Peter Ochs, un político de Basilea. Los trece cantones independientes dejaron paso a un Estado dividido en diecinueve cantones sin poder propio.",
+   "gobierno": "Un Directorio gobernaba el país, y dos cámaras aprobaban las leyes. La república quitó los derechos feudales y las tierras sometidas. Tuvo que firmar una alianza con Francia, y Suiza se convirtió en campo de batalla en 1799.",
+   "desenlace": "Los partidarios de los cantones dieron un golpe de Estado en 1801. Las tropas francesas se retiraron, y estalló una guerra civil. Napoleón volvió a intervenir y devolvió en 1803 una gran parte del poder a los cantones con el Acta de Mediación."
+  },
+  "history": {
+   "origen": "The French took Bern in 1798 and imposed a constitution drafted in Paris by Peter Ochs, a politician from Basel. The thirteen independent cantons gave way to a state divided into nineteen cantons without power of their own.",
+   "gobierno": "A Directory governed the country, and two chambers passed the laws. The republic abolished feudal rights and subject lands. It had to sign an alliance with France, and Switzerland became a battlefield in 1799.",
+   "desenlace": "The supporters of the cantons staged a coup in 1801. The French troops withdrew, and a civil war broke out. Napoleon intervened again and in 1803 returned a large part of the power to the cantons with the Act of Mediation."
+  },
+  "evolucion": [
+   {
+    "anio": 1798,
+    "texto": "Francia ocupa Suiza e impone una república con un gobierno central.",
+    "text": "France occupies Switzerland and imposes a republic with a central government."
+   },
+   {
+    "anio": 1799,
+    "texto": "Los ejércitos de Francia, Austria y Rusia luchan en suelo suizo.",
+    "text": "The armies of France, Austria and Russia fight on Swiss soil."
+   },
+   {
+    "anio": 1801,
+    "texto": "Los defensores de los antiguos cantones toman el poder por la fuerza en octubre.",
+    "text": "The defenders of the old cantons take power by force in October."
+   },
+   {
+    "anio": 1802,
+    "texto": "Napoleón llama a París a los representantes suizos para mediar entre ellos.",
+    "text": "Napoleon summons the Swiss representatives to Paris to mediate between them."
+   },
+   {
+    "anio": 1803,
+    "texto": "El Acta de Mediación disuelve la república y restablece los cantones.",
+    "text": "The Act of Mediation dissolves the republic and restores the cantons."
+   }
+  ]
+ },
+ "República Bátava": {
+  "conEnlace": [
+   "NAPOLEON1",
+   "LUISBONAPARTE"
+  ],
+  "resumen": "Nombre que tomaron los Países Bajos en 1795, cuando los revolucionarios locales y el ejército francés expulsaron a Guillermo V de Orange. Recordaba a los bátavos, el antiguo pueblo de la región. Fue aliada obligada de Francia. Napoleón la convirtió en 1806 en un reino para su hermano Luis.",
+  "summary": "The name the Netherlands took in 1795, when the local revolutionaries and the French army drove out William V of Orange. It recalled the Batavians, the ancient people of the region. It was a forced ally of France. Napoleon turned it in 1806 into a kingdom for his brother Louis.",
+  "historia": {
+   "origen": "Muchos holandeses partidarios de la reforma vivían exiliados en París desde 1787. El general Pichegru cruzó los ríos helados con ellos en el invierno de 1794 a 1795. El estatúder huyó a Inglaterra el 18 de enero.",
+   "gobierno": "Los Estados Generales suprimieron el cargo de estatúder y proclamaron los derechos del hombre. La república luchó durante años por darse una constitución. Francia le exigió dinero, barcos y soldados para la guerra contra Gran Bretaña.",
+   "desenlace": "El poder pasó en 1805 a un solo gobernante, que llevaba el antiguo título de gran pensionario. Napoleón acabó con el régimen al año siguiente. Luis Bonaparte fue rey de Holanda desde el 5 de junio de 1806."
+  },
+  "history": {
+   "origen": "Many Dutch supporters of reform had lived in exile in Paris since 1787. General Pichegru crossed the frozen rivers with them in the winter of 1794 to 1795. The stadtholder fled to England on 18 January.",
+   "gobierno": "The States General abolished the office of stadtholder and proclaimed the rights of man. The republic struggled for years to give itself a constitution. France demanded money, ships and soldiers from it for the war against Great Britain.",
+   "desenlace": "Power passed in 1805 to a single ruler, who bore the old title of grand pensionary. Napoleon put an end to the regime the following year. Louis Bonaparte was king of Holland from 5 June 1806."
+  },
+  "evolucion": [
+   {
+    "anio": 1793,
+    "texto": "Fracasa el primer intento francés de conquistar las Provincias Unidas.",
+    "text": "The first French attempt to conquer the United Provinces fails."
+   },
+   {
+    "anio": 1794,
+    "texto": "El ejército del general Pichegru cruza el Mosa a finales de diciembre.",
+    "text": "The army of General Pichegru crosses the Meuse at the end of December."
+   },
+   {
+    "anio": 1795,
+    "texto": "Guillermo V huye a Inglaterra, y nace la República Bátava.",
+    "text": "William V flees to England, and the Batavian Republic is born."
+   },
+   {
+    "anio": 1805,
+    "texto": "Una nueva constitución entrega el gobierno a un gran pensionario.",
+    "text": "A new constitution hands the government to a grand pensionary."
+   },
+   {
+    "anio": 1806,
+    "texto": "Napoleón sustituye la república por un reino para su hermano Luis.",
+    "text": "Napoleon replaces the republic with a kingdom for his brother Louis."
+   }
+  ]
+ },
+ "República Ligur": {
+  "conEnlace": [
+   "NAPOLEON1"
+  ],
+  "resumen": "Estado que sustituyó a la vieja república de Génova en 1797, bajo la protección de Francia. Copió las leyes de la Revolución y quitó el poder a los nobles. Sufrió el hambre durante el asedio de Génova en 1800. Napoleón la incorporó a su imperio en 1805.",
+  "summary": "A state that replaced the old republic of Genoa in 1797, under the protection of France. It copied the laws of the Revolution and took power from the nobles. It suffered hunger during the siege of Genoa in 1800. Napoleon incorporated it into his empire in 1805.",
+  "historia": {
+   "origen": "Bonaparte se reunió con los enviados de Génova en Mombello, en junio de 1797. Allí acordaron cambiar el gobierno. Los nobles y los campesinos se resistieron, y en septiembre hubo una revuelta contra los franceses.",
+   "gobierno": "La constitución se aprobó en votación popular en diciembre. Creaba dos asambleas y un Directorio de cinco miembros. Los partidos se enfrentaron sin descanso, y los generales franceses suspendieron las asambleas en 1799.",
+   "desenlace": "El general Masséna defendió Génova de los austríacos en 1800. La victoria francesa de Marengo devolvió la república a sus aliados. Desde entonces, su independencia fue solo aparente. Francia la incorporó cinco años después."
+  },
+  "history": {
+   "origen": "Bonaparte met the envoys of Genoa at Mombello in June 1797. There they agreed to change the government. The nobles and the peasants resisted, and in September there was a revolt against the French.",
+   "gobierno": "The constitution was approved by popular vote in December. It created two assemblies and a Directory of five members. The parties clashed without rest, and the French generals suspended the assemblies in 1799.",
+   "desenlace": "General Masséna defended Genoa against the Austrians in 1800. The French victory of Marengo returned the republic to its allies. From then on, its independence was only apparent. France annexed it five years later."
+  },
+  "evolucion": [
+   {
+    "anio": 1797,
+    "texto": "Génova acepta en Mombello una república según el modelo francés.",
+    "text": "Genoa accepts at Mombello a republic on the French model."
+   },
+   {
+    "anio": 1798,
+    "texto": "Se reúnen las nuevas asambleas, y el Directorio empieza a gobernar.",
+    "text": "The new assemblies meet, and the Directory begins to govern."
+   },
+   {
+    "anio": 1799,
+    "texto": "Un golpe de los generales franceses suspende las asambleas.",
+    "text": "A coup by the French generals suspends the assemblies."
+   },
+   {
+    "anio": 1800,
+    "texto": "Los austríacos toman Génova tras un duro asedio y la pierden después de Marengo.",
+    "text": "The Austrians take Genoa after a harsh siege and lose it after Marengo."
+   },
+   {
+    "anio": 1805,
+    "texto": "Napoleón incorpora la República Ligur al Imperio francés.",
+    "text": "Napoleon incorporates the Ligurian Republic into the French Empire."
+   }
+  ]
+ },
+ "República Cispadana": {
+  "conEnlace": [
+   "NAPOLEON1"
+  ],
+  "resumen": "Primera república creada en Italia por los ejércitos de la Revolución. Unió Bolonia, Ferrara, Módena y Reggio, al sur del río Po. Su nombre significa eso: «del lado de acá del Po». Duró menos de un año, pero adoptó la bandera verde, blanca y roja que hoy es la de Italia.",
+  "summary": "The first republic created in Italy by the armies of the Revolution. It united Bologna, Ferrara, Modena and Reggio, south of the river Po. Its name means just that: “on this side of the Po”. It lasted less than a year, but adopted the green, white and red flag that today is the flag of Italy.",
+  "historia": {
+   "origen": "Bolonia y Ferrara pertenecían al papa, y Módena y Reggio, a la casa de Este. Bonaparte las liberó de sus soberanos en 1796. Los representantes de las cuatro ciudades se reunieron para estudiar una federación.",
+   "gobierno": "El congreso de Reggio, abierto el 27 de diciembre de 1796, decidió formar un solo Estado. Bolonia quería imponer su propia constitución, y Módena y Reggio discutían entre ellas. El texto se publicó en marzo de 1797.",
+   "desenlace": "El papa tuvo que ceder la Romaña en el tratado de Tolentino, y la república creció. También recibió Massa y Carrara. Bonaparte la unió en julio de 1797 a la República Cisalpina, con capital en Milán."
+  },
+  "history": {
+   "origen": "Bologna and Ferrara belonged to the pope, and Modena and Reggio to the house of Este. Bonaparte freed them from their sovereigns in 1796. The representatives of the four cities met to consider a federation.",
+   "gobierno": "The congress of Reggio, opened on 27 December 1796, decided to form a single state. Bologna wanted to impose its own constitution, and Modena and Reggio argued with each other. The text was published in March 1797.",
+   "desenlace": "The pope had to cede Romagna in the Treaty of Tolentino, and the republic grew. It also received Massa and Carrara. In July 1797 Bonaparte joined it to the Cisalpine Republic, with its capital in Milan."
+  },
+  "evolucion": [
+   {
+    "anio": 1796,
+    "texto": "Un congreso en Reggio decide unir las cuatro ciudades en una sola república.",
+    "text": "A congress at Reggio decides to unite the four cities in a single republic."
+   },
+   {
+    "anio": 1797,
+    "texto": "Bonaparte une la Cispadana a la República Cisalpina el 17 de julio.",
+    "text": "Bonaparte joins the Cispadane to the Cisalpine Republic on 17 July."
+   },
+   {
+    "anio": 1802,
+    "texto": "La República Cisalpina, ya reconstituida, pasa a llamarse República Italiana.",
+    "text": "The Cisalpine Republic, now restored, is renamed the Italian Republic."
+   },
+   {
+    "anio": 1805,
+    "texto": "Napoleón convierte la República Italiana en un reino y se corona en Milán.",
+    "text": "Napoleon turns the Italian Republic into a kingdom and is crowned in Milan."
+   }
+  ]
+ },
+ "República Romana": {
+  "resumen": "República proclamada en Roma en 1798, cuando el ejército francés acabó con el gobierno del papa. Tuvo siete cónsules, como si volviera la Antigüedad, pero mandaban los generales. El pueblo se levantó varias veces contra ella. Los napolitanos la derribaron en 1799.",
+  "summary": "A republic proclaimed in Rome in 1798, when the French army ended the government of the pope. It had seven consuls, as if Antiquity were returning, but the generals were in command. The people rose against it several times. The Neapolitans brought it down in 1799.",
+  "historia": {
+   "origen": "Las relaciones entre Roma y la Francia revolucionaria eran muy malas desde 1791. El papa Pío VI rechazaba las leyes francesas sobre el clero. El general Berthier ocupó la ciudad en febrero de 1798.",
+   "gobierno": "Un grupo de partidarios se reunió en el Foro el 15 de febrero y declaró terminado el poder del papa. Pío VI salió desterrado cinco días después. El barrio del Trastévere se levantó en su favor y sufrió una dura represión.",
+   "desenlace": "El rey de Nápoles entró en Roma en noviembre de 1798, pero los franceses volvieron en pocas semanas. Las derrotas de Francia en el norte de Italia dejaron sola a la república. Cayó en septiembre de 1799."
+  },
+  "history": {
+   "origen": "Relations between Rome and revolutionary France had been very bad since 1791. Pope Pius VI rejected the French laws on the clergy. General Berthier occupied the city in February 1798.",
+   "gobierno": "A group of supporters gathered in the Forum on 15 February and declared the power of the pope at an end. Pius VI went into exile five days later. The Trastevere district rose in his favour and suffered harsh repression.",
+   "desenlace": "The king of Naples entered Rome in November 1798, but the French returned within a few weeks. The defeats of France in northern Italy left the republic alone. It fell in September 1799."
+  },
+  "evolucion": [
+   {
+    "anio": 1791,
+    "texto": "El papa Pío VI condena las leyes francesas sobre el clero.",
+    "text": "Pope Pius VI condemns the French laws on the clergy."
+   },
+   {
+    "anio": 1793,
+    "texto": "Muere asesinado en Roma el enviado francés Hugon de Basseville.",
+    "text": "The French envoy Hugon de Basseville is murdered in Rome."
+   },
+   {
+    "anio": 1798,
+    "texto": "El general Berthier entra en Roma, y se proclama la república.",
+    "text": "General Berthier enters Rome, and the republic is proclaimed."
+   },
+   {
+    "anio": 1799,
+    "texto": "Los napolitanos ocupan la ciudad y ponen fin a la república.",
+    "text": "The Neapolitans occupy the city and put an end to the republic."
+   }
+  ]
+ },
+ "República Partenopea": {
+  "resumen": "República proclamada en Nápoles en enero de 1799. Tomó su nombre de Parténope, la sirena que da nombre antiguo a la ciudad. La dirigieron escritores y juristas partidarios de la Revolución. El pueblo siguió fiel al rey, y un ejército reunido por el cardenal Ruffo la destruyó en junio.",
+  "summary": "A republic proclaimed in Naples in January 1799. It took its name from Parthenope, the siren who gave the city its ancient name. It was led by writers and jurists who supported the Revolution. The people remained loyal to the king, and an army gathered by Cardinal Ruffo destroyed it in June.",
+  "historia": {
+   "origen": "El rey Fernando IV de Nápoles atacó a los franceses en Roma y fue derrotado. Huyó a Sicilia en un barco inglés el 21 de diciembre de 1798. El general Championnet avanzó hacia la capital con la ayuda de los republicanos.",
+   "gobierno": "La gente humilde defendió Nápoles en las calles, y murieron unas tres mil personas. Mario Pagano redactó la constitución. El gobierno suprimió algunos privilegios, pero no llegó a repartir las tierras de los señores.",
+   "desenlace": "El cardenal Fabrizio Ruffo reunió en Calabria el ejército de la Santa Fe. Los franceses se marcharon en abril, y los republicanos quedaron solos. La ciudad cayó el 13 de junio. La escritora Eleonora Pimentel Fonseca fue ejecutada."
+  },
+  "history": {
+   "origen": "King Ferdinand IV of Naples attacked the French in Rome and was defeated. He fled to Sicily on an English ship on 21 December 1798. General Championnet advanced on the capital with the help of the republicans.",
+   "gobierno": "The poor defended Naples in the streets, and some three thousand people died. Mario Pagano drafted the constitution. The government abolished some privileges, but did not manage to distribute the lands of the lords.",
+   "desenlace": "Cardinal Fabrizio Ruffo gathered the army of the Holy Faith in Calabria. The French left in April, and the republicans were left alone. The city fell on 13 June. The writer Eleonora Pimentel Fonseca was executed."
+  },
+  "evolucion": [
+   {
+    "anio": 1793,
+    "texto": "Nápoles se une a los enemigos de la Francia revolucionaria.",
+    "text": "Naples joins the enemies of revolutionary France."
+   },
+   {
+    "anio": 1798,
+    "texto": "El rey huye a Sicilia el 21 de diciembre ante el avance francés.",
+    "text": "The king flees to Sicily on 21 December before the French advance."
+   },
+   {
+    "anio": 1799,
+    "texto": "Se proclama la república en enero, y el cardenal Ruffo la derriba en junio.",
+    "text": "The republic is proclaimed in January, and Cardinal Ruffo brings it down in June."
+   },
+   {
+    "anio": 1806,
+    "texto": "Los franceses vuelven a Nápoles, y José Bonaparte recibe el trono.",
+    "text": "The French return to Naples, and Joseph Bonaparte receives the throne."
+   }
+  ]
+ },
+ "Arzobispado de Salzburgo": {
+  "conEnlace": [
+   "FERN3TOSC"
+  ],
+  "resumen": "Principado de los arzobispos de Salzburgo, en los Alpes austríacos. Se hizo rico con la sal y el oro. Los arzobispos fueron príncipes del Imperio y llenaron su capital de edificios barrocos. Uno de ellos expulsó en 1731 a miles de protestantes. El principado desapareció a comienzos del siglo XIX.",
+  "summary": "The principality of the archbishops of Salzburg, in the Austrian Alps. It grew rich on salt and gold. The archbishops were princes of the Empire and filled their capital with Baroque buildings. One of them expelled thousands of Protestants in 1731. The principality disappeared at the beginning of the 19th century.",
+  "historia": {
+   "origen": "San Ruperto fundó un monasterio en las ruinas de una ciudad romana a comienzos del siglo VIII. San Bonifacio creó el obispado en 739, y en 798 pasó a ser arzobispado. Desde allí se cristianizó y se pobló buena parte de Austria.",
+   "gobierno": "Las minas de sal de Hallein y las de oro de Gastein pagaban el gobierno. El rey Rodolfo de Habsburgo reconoció a los arzobispos como príncipes en 1278. Los vecinos y los campesinos se rebelaron en 1511 y en 1525.",
+   "desenlace": "Wolf Dietrich von Raitenau transformó la ciudad y expulsó a los protestantes que vivían en ella. Paris von Lodron fundó la universidad en 1623. El último príncipe, Hieronymus von Colloredo, perdió sus tierras tras la paz de Lunéville."
+  },
+  "history": {
+   "origen": "Saint Rupert founded a monastery in the ruins of a Roman city at the beginning of the 8th century. Saint Boniface created the bishopric in 739, and in 798 it became an archbishopric. From there much of Austria was Christianised and settled.",
+   "gobierno": "The salt mines of Hallein and the gold mines of Gastein paid for the government. King Rudolf of Habsburg recognised the archbishops as princes in 1278. The citizens and the peasants rebelled in 1511 and in 1525.",
+   "desenlace": "Wolf Dietrich von Raitenau transformed the city and expelled the Protestants who lived in it. Paris von Lodron founded the university in 1623. The last prince, Hieronymus von Colloredo, lost his lands after the Peace of Lunéville."
+  },
+  "evolucion": [
+   {
+    "anio": 739,
+    "texto": "San Bonifacio crea el obispado de Salzburgo.",
+    "text": "Saint Boniface creates the bishopric of Salzburg."
+   },
+   {
+    "anio": 798,
+    "texto": "Salzburgo se convierte en sede de un arzobispo.",
+    "text": "Salzburg becomes the seat of an archbishop."
+   },
+   {
+    "anio": 1278,
+    "texto": "El rey Rodolfo de Habsburgo reconoce al arzobispo como príncipe del Imperio.",
+    "text": "King Rudolf of Habsburg recognises the archbishop as a prince of the Empire."
+   },
+   {
+    "anio": 1525,
+    "texto": "Los campesinos y los mineros se levantan contra Matthäus Lang.",
+    "text": "The peasants and miners rise against Matthäus Lang."
+   },
+   {
+    "anio": 1623,
+    "texto": "El arzobispo Paris von Lodron funda la universidad.",
+    "text": "Archbishop Paris von Lodron founds the university."
+   },
+   {
+    "anio": 1731,
+    "texto": "El arzobispo Firmian ordena la expulsión de los protestantes del país.",
+    "text": "Archbishop Firmian orders the expulsion of the Protestants from the country."
+   },
+   {
+    "anio": 1803,
+    "texto": "El principado pasa a Fernando III de Toscana y deja de ser eclesiástico.",
+    "text": "The principality passes to Ferdinand III of Tuscany and ceases to be ecclesiastical."
+   }
+  ]
+ },
+ "Electorado de Tréveris": {
+  "conEnlace": [
+   "LUIS14FRA"
+  ],
+  "resumen": "Principado de los arzobispos de Tréveris, a lo largo del Mosela y del Rin. Tréveris había sido capital del Imperio romano, y su arzobispo era uno de los siete electores del emperador. Balduino de Luxemburgo dio al Estado su mayor fuerza en el siglo XIV. Los franceses lo ocuparon en 1794.",
+  "summary": "The principality of the archbishops of Trier, along the Moselle and the Rhine. Trier had been a capital of the Roman Empire, and its archbishop was one of the seven electors of the emperor. Baldwin of Luxembourg gave the state its greatest strength in the 14th century. The French occupied it in 1794.",
+  "historia": {
+   "origen": "Tréveris fue capital de los emperadores romanos en el siglo IV. El arzobispo Radbod recibió en 898 los poderes del conde y se convirtió en señor de la ciudad. Los reyes de Alemania apoyaron a sus sucesores.",
+   "gobierno": "Balduino, hermano del emperador Enrique VII, gobernó entre 1307 y 1354. Reunió tierras, construyó castillos e intervino en la elección de varios reyes. Los vecinos de Tréveris no consiguieron liberarse de los arzobispos.",
+   "desenlace": "El principado resistió en 1522 al caballero Franz von Sickingen y rechazó la Reforma en 1559. Las guerras de Luis XIV lo arruinaron. Los franceses entraron en agosto de 1794, y Prusia recibió el territorio en 1815."
+  },
+  "history": {
+   "origen": "Trier was a capital of the Roman emperors in the 4th century. Archbishop Radbod received the powers of the count in 898 and became lord of the city. The kings of Germany supported his successors.",
+   "gobierno": "Baldwin, brother of the emperor Henry VII, ruled between 1307 and 1354. He gathered lands, built castles and took part in the election of several kings. The citizens of Trier did not manage to free themselves from the archbishops.",
+   "desenlace": "The principality resisted the knight Franz von Sickingen in 1522 and rejected the Reformation in 1559. The wars of Louis XIV ruined it. The French entered in August 1794, and Prussia received the territory in 1815."
+  },
+  "evolucion": [
+   {
+    "anio": 898,
+    "texto": "El arzobispo Radbod recibe los derechos de los condes de Tréveris.",
+    "text": "Archbishop Radbod receives the rights of the counts of Trier."
+   },
+   {
+    "anio": 1307,
+    "texto": "Balduino de Luxemburgo comienza su largo gobierno como arzobispo.",
+    "text": "Baldwin of Luxembourg begins his long rule as archbishop."
+   },
+   {
+    "anio": 1356,
+    "texto": "La Bula de Oro confirma al arzobispo como elector del emperador.",
+    "text": "The Golden Bull confirms the archbishop as an elector of the emperor."
+   },
+   {
+    "anio": 1473,
+    "texto": "Se inaugura la universidad de la ciudad de Tréveris.",
+    "text": "The university of the city of Trier is opened."
+   },
+   {
+    "anio": 1522,
+    "texto": "Tréveris resiste el ataque del caballero Franz von Sickingen.",
+    "text": "Trier resists the attack of the knight Franz von Sickingen."
+   },
+   {
+    "anio": 1794,
+    "texto": "El ejército de la Revolución francesa ocupa el principado.",
+    "text": "The army of the French Revolution occupies the principality."
+   }
+  ]
+ },
+ "Electorado de Maguncia": {
+  "resumen": "Principado de los arzobispos de Maguncia, repartido entre el Rin, el Meno y Turingia. Su titular era el primer príncipe de Alemania: archicanciller del Imperio y director de la elección del rey. Las guerras con Francia lo destruyeron. El último arzobispo perdió la ciudad en 1797.",
+  "summary": "The principality of the archbishops of Mainz, spread between the Rhine, the Main and Thuringia. Its holder was the first prince of Germany: archchancellor of the Empire and director of the election of the king. The wars with France destroyed it. The last archbishop lost the city in 1797.",
+  "historia": {
+   "origen": "San Bonifacio dirigió desde Maguncia la Iglesia de Alemania en el siglo VIII. El arzobispado llegó a abarcar desde los Alpes hasta Sajonia, e incluyó un tiempo Bohemia. Los emperadores confiaron en sus titulares para gobernar.",
+   "gobierno": "El arzobispo convocaba a los príncipes y votaba el último en la elección del rey. La ciudad se había liberado de él, pero volvió a ser suya en 1462. Desde entonces fue la capital de un Estado muy disperso.",
+   "desenlace": "Los suecos ocuparon Maguncia en 1631 y los franceses en 1644. Los revolucionarios proclamaron en ella una república en 1793, que duró pocos meses. El tratado de Campoformio entregó la ciudad a Francia."
+  },
+  "history": {
+   "origen": "Saint Boniface directed the Church of Germany from Mainz in the 8th century. The archbishopric came to stretch from the Alps to Saxony, and for a time included Bohemia. The emperors relied on its holders to govern.",
+   "gobierno": "The archbishop summoned the princes and voted last in the election of the king. The city had freed itself from him, but was his again in 1462. From then on it was the capital of a very scattered state.",
+   "desenlace": "The Swedes occupied Mainz in 1631 and the French in 1644. The revolutionaries proclaimed a republic in it in 1793, which lasted a few months. The Treaty of Campo Formio handed the city to France."
+  },
+  "evolucion": [
+   {
+    "anio": 1356,
+    "texto": "La Bula de Oro pone al arzobispo de Maguncia entre los siete electores.",
+    "text": "The Golden Bull places the archbishop of Mainz among the seven electors."
+   },
+   {
+    "anio": 1462,
+    "texto": "El arzobispo somete de nuevo la ciudad de Maguncia.",
+    "text": "The archbishop again subdues the city of Mainz."
+   },
+   {
+    "anio": 1631,
+    "texto": "El ejército de Suecia ocupa la capital del principado.",
+    "text": "The army of Sweden occupies the capital of the principality."
+   },
+   {
+    "anio": 1689,
+    "texto": "Las tropas imperiales recuperan Maguncia después de dos meses de asedio.",
+    "text": "The imperial troops recover Mainz after two months of siege."
+   },
+   {
+    "anio": 1793,
+    "texto": "Los revolucionarios proclaman una república que resiste hasta el verano.",
+    "text": "The revolutionaries proclaim a republic that holds out until the summer."
+   },
+   {
+    "anio": 1797,
+    "texto": "El tratado de Campoformio cede la ciudad a Francia.",
+    "text": "The Treaty of Campo Formio cedes the city to France."
+   }
+  ]
+ },
+ "Arzobispado de Magdeburgo": {
+  "conEnlace": [
+   "FED2HOH",
+   "MORITZSAX"
+  ],
+  "resumen": "Principado de los arzobispos de Magdeburgo, junto al río Elba. Otón I creó el arzobispado en 968 para cristianizar a los pueblos eslavos. Sus leyes municipales se copiaron en muchas ciudades del este. La guerra de los Treinta Años lo destrozó, y Brandeburgo lo incorporó en 1680.",
+  "summary": "The principality of the archbishops of Magdeburg, on the river Elbe. Otto I created the archbishopric in 968 to Christianise the Slavic peoples. Its municipal laws were copied in many cities of the east. The Thirty Years' War wrecked it, and Brandenburg annexed it in 1680.",
+  "historia": {
+   "origen": "Magdeburgo era un mercado en la frontera con los eslavos. Otón I regaló la ciudad a su esposa Edith y fundó allí un monasterio en 937. Treinta años después consiguió del papa que fuera sede de un arzobispo.",
+   "gobierno": "El arzobispo Wichmann luchó contra Enrique el León y mandó reunir las leyes de la ciudad. Alberto I apoyó al emperador Federico II. Los vecinos entraron en la Hansa, pero nunca lograron ser una ciudad libre.",
+   "desenlace": "La ciudad y el arzobispado aceptaron la Reforma en 1524. El conde de Tilly tomó Magdeburgo en 1631, y murieron unas 30.000 personas. La paz de Westfalia lo convirtió en un ducado y se lo prometió a Brandeburgo."
+  },
+  "history": {
+   "origen": "Magdeburg was a market on the frontier with the Slavs. Otto I gave the city to his wife Edith and founded a monastery there in 937. Thirty years later he obtained from the pope that it should be the seat of an archbishop.",
+   "gobierno": "Archbishop Wichmann fought against Henry the Lion and had the laws of the city collected. Albert I supported the emperor Frederick II. The citizens joined the Hanse, but never managed to become a free city.",
+   "desenlace": "The city and the archbishopric accepted the Reformation in 1524. The count of Tilly took Magdeburg in 1631, and some 30,000 people died. The Peace of Westphalia turned it into a duchy and promised it to Brandenburg."
+  },
+  "evolucion": [
+   {
+    "anio": 937,
+    "texto": "Otón I funda en Magdeburgo el monasterio de San Mauricio.",
+    "text": "Otto I founds the monastery of Saint Maurice in Magdeburg."
+   },
+   {
+    "anio": 968,
+    "texto": "Se crea el arzobispado para dirigir la conversión de los eslavos.",
+    "text": "The archbishopric is created to direct the conversion of the Slavs."
+   },
+   {
+    "anio": 1524,
+    "texto": "La ciudad de Magdeburgo adopta la Reforma luterana.",
+    "text": "The city of Magdeburg adopts the Lutheran Reformation."
+   },
+   {
+    "anio": 1551,
+    "texto": "Mauricio de Sajonia toma la ciudad después de un largo asedio.",
+    "text": "Maurice of Saxony takes the city after a long siege."
+   },
+   {
+    "anio": 1631,
+    "texto": "El ejército de Tilly conquista Magdeburgo, la incendia y mata a sus habitantes.",
+    "text": "The army of Tilly conquers Magdeburg, burns it and kills its inhabitants."
+   },
+   {
+    "anio": 1680,
+    "texto": "Brandeburgo incorpora el antiguo arzobispado como ducado.",
+    "text": "Brandenburg annexes the former archbishopric as a duchy."
+   }
+  ],
+  "sinEnlace": [
+   "León"
+  ]
+ },
+ "Principado episcopal de Würzburg": {
+  "conEnlace": [
+   "FERN3TOSC"
+  ],
+  "resumen": "Principado de los obispos de Würzburg, en Franconia, a orillas del Meno. Federico Barbarroja les dio en 1167 los poderes de un duque. La familia Schönborn levantó en el siglo XVIII una de las residencias barrocas más grandes de Europa. Baviera recibió el territorio en 1803.",
+  "summary": "The principality of the bishops of Würzburg, in Franconia, on the banks of the Main. Frederick Barbarossa gave them the powers of a duke in 1167. In the 18th century the Schönborn family built one of the largest Baroque residences in Europe. Bavaria received the territory in 1803.",
+  "historia": {
+   "origen": "Los reyes carolingios hicieron grandes regalos al obispado. El emperador Conrado II concedió al obispo en 1030 la moneda, las aduanas y la justicia. Los prelados quisieron después mandar en toda la Franconia oriental.",
+   "gobierno": "El emperador reconoció en 1167 su poder de duque dentro de la diócesis. Los vecinos se rebelaron muchas veces y fueron vencidos en el siglo XV. Julius Echter fundó de nuevo la universidad en 1582 y restauró el catolicismo.",
+   "desenlace": "Suecia hizo de Würzburg y Bamberg un ducado en 1633, que duró un año. La paz de Lunéville puso fin al gobierno de los obispos. Fernando III de Toscana gobernó el país entre 1805 y 1814, y después volvió a Baviera."
+  },
+  "history": {
+   "origen": "The Carolingian kings made great gifts to the bishopric. Emperor Conrad II granted the bishop the mint, the customs and justice in 1030. The prelates later wanted to rule the whole of eastern Franconia.",
+   "gobierno": "The emperor recognised in 1167 their ducal power within the diocese. The citizens rebelled many times and were defeated in the 15th century. Julius Echter refounded the university in 1582 and restored Catholicism.",
+   "desenlace": "Sweden made Würzburg and Bamberg a duchy in 1633, which lasted a year. The Peace of Lunéville put an end to the rule of the bishops. Ferdinand III of Tuscany ruled the country between 1805 and 1814, and it then returned to Bavaria."
+  },
+  "evolucion": [
+   {
+    "anio": 1030,
+    "texto": "El emperador Conrado II concede al obispo moneda, aduanas y justicia.",
+    "text": "Emperor Conrad II grants the bishop the mint, customs and justice."
+   },
+   {
+    "anio": 1167,
+    "texto": "Federico Barbarroja reconoce a los obispos los poderes de un duque.",
+    "text": "Frederick Barbarossa recognises the bishops' ducal powers."
+   },
+   {
+    "anio": 1180,
+    "texto": "Una dieta en Würzburg castiga a Enrique el León con la pérdida de sus tierras.",
+    "text": "A diet at Würzburg punishes Henry the Lion with the loss of his lands."
+   },
+   {
+    "anio": 1582,
+    "texto": "El obispo Julius Echter funda de nuevo la universidad.",
+    "text": "Bishop Julius Echter refounds the university."
+   },
+   {
+    "anio": 1633,
+    "texto": "Suecia entrega el principado a Bernardo de Weimar durante un año.",
+    "text": "Sweden hands the principality to Bernard of Weimar for a year."
+   },
+   {
+    "anio": 1803,
+    "texto": "El territorio de los obispos pasa a Baviera.",
+    "text": "The territory of the bishops passes to Bavaria."
+   }
+  ],
+  "sinEnlace": [
+   "León"
+  ]
+ },
+ "Principado episcopal de Bamberg": {
+  "conEnlace": [
+   "CARLOS5",
+   "FED2HOH"
+  ],
+  "resumen": "Principado de los obispos de Bamberg, en Franconia. Lo fundó en 1007 el emperador Enrique II, que está enterrado en su catedral. Uno de sus obispos fue papa y otro predicó en Pomerania. Tuvo muchas deudas y sufrió varias guerras. Baviera lo incorporó en 1803.",
+  "summary": "The principality of the bishops of Bamberg, in Franconia. The emperor Henry II, who is buried in its cathedral, founded it in 1007. One of its bishops became pope and another preached in Pomerania. It had many debts and suffered several wars. Bavaria annexed it in 1803.",
+  "historia": {
+   "origen": "Enrique II eligió Bamberg como residencia y dio el nuevo obispado a su canciller Eberardo. La misión era convertir a los eslavos que vivían cerca. El segundo obispo, Suidger, fue papa en 1046 con el nombre de Clemente II.",
+   "gobierno": "San Otón evangelizó Pomerania en el siglo XII. El emperador Federico II dio a los obispos el rango de príncipes. Los vecinos de la ciudad lucharon contra ellos en 1291, 1379 y 1435, y no consiguieron la libertad.",
+   "desenlace": "El obispo Jorge III publicó en 1507 un código penal que sirvió de modelo al del emperador Carlos V. El margrave Alberto de Brandeburgo saqueó el país a mediados del siglo XVI. El principado se suprimió en 1802."
+  },
+  "history": {
+   "origen": "Henry II chose Bamberg as his residence and gave the new bishopric to his chancellor Eberhard. Its mission was to convert the Slavs who lived nearby. The second bishop, Suidger, became pope in 1046 under the name of Clement II.",
+   "gobierno": "Saint Otto evangelised Pomerania in the 12th century. Emperor Frederick II gave the bishops the rank of princes. The citizens fought against them in 1291, 1379 and 1435, and did not obtain their freedom.",
+   "desenlace": "Bishop George III published in 1507 a criminal code that served as a model for that of the emperor Charles V. Margrave Albert of Brandenburg plundered the country in the middle of the 16th century. The principality was abolished in 1802."
+  },
+  "evolucion": [
+   {
+    "anio": 1007,
+    "texto": "El emperador Enrique II funda el obispado de Bamberg.",
+    "text": "Emperor Henry II founds the bishopric of Bamberg."
+   },
+   {
+    "anio": 1046,
+    "texto": "El obispo Suidger es elegido papa y toma el nombre de Clemente II.",
+    "text": "Bishop Suidger is elected pope and takes the name of Clement II."
+   },
+   {
+    "anio": 1080,
+    "texto": "Enrique IV reúne en Bamberg a los obispos que rechazan a Gregorio VII.",
+    "text": "Henry IV gathers at Bamberg the bishops who reject Gregory VII."
+   },
+   {
+    "anio": 1507,
+    "texto": "Jorge III de Limpurg publica un código penal muy influyente.",
+    "text": "George III of Limpurg publishes a very influential criminal code."
+   },
+   {
+    "anio": 1557,
+    "texto": "La dieta de Ratisbona pone fin a la guerra con el margrave de Brandeburgo.",
+    "text": "The diet of Regensburg puts an end to the war with the margrave of Brandenburg."
+   },
+   {
+    "anio": 1802,
+    "texto": "El principado se suprime y pasa a formar parte de Baviera.",
+    "text": "The principality is abolished and becomes part of Bavaria."
+   }
+  ]
+ },
+ "Principado episcopal de Passau": {
+  "resumen": "Principado de los obispos de Passau, donde se unen el Danubio, el Inno y el Ilz. Su diócesis llegaba hasta Hungría, y desde ella se cristianizó Austria. El comercio de la sal pasaba por la ciudad camino de Bohemia. Los obispos fueron sus señores hasta 1803.",
+  "summary": "The principality of the bishops of Passau, where the Danube, the Inn and the Ilz meet. Its diocese reached as far as Hungary, and Austria was Christianised from it. The salt trade passed through the city on its way to Bohemia. The bishops were its lords until 1803.",
+  "historia": {
+   "origen": "Passau ocupa el lugar de un campamento romano. El obispado llegaba desde el río Isar hasta las tierras húngaras. Fue la avanzada de los misioneros hacia el este, a lo largo del Danubio.",
+   "gobierno": "El emperador Otón III dio al obispo el poder sobre la ciudad. Los obispos fueron príncipes del Imperio desde comienzos del siglo XIII. Los barcos llevaban la sal de Salzburgo hasta sus muelles, y de allí seguía a Bohemia.",
+   "desenlace": "Un gran incendio destruyó la ciudad en 1662, y se reconstruyó al estilo barroco. El principado se suprimió en 1803. Baviera recibió entonces la capital, y dos años después el resto del territorio."
+  },
+  "history": {
+   "origen": "Passau occupies the site of a Roman camp. The bishopric stretched from the river Isar to the Hungarian lands. It was the outpost of the missionaries towards the east, along the Danube.",
+   "gobierno": "Emperor Otto III gave the bishop power over the city. The bishops were princes of the Empire from the beginning of the 13th century. Ships carried the salt of Salzburg to its quays, and from there it went on to Bohemia.",
+   "desenlace": "A great fire destroyed the city in 1662, and it was rebuilt in the Baroque style. The principality was abolished in 1803. Bavaria then received the capital, and two years later the rest of the territory."
+  },
+  "evolucion": [
+   {
+    "anio": 999,
+    "texto": "El emperador Otón III entrega al obispo el gobierno de la ciudad.",
+    "text": "Emperor Otto III hands the bishop the government of the city."
+   },
+   {
+    "anio": 1217,
+    "texto": "El obispo de Passau tiene ya el rango de príncipe del Imperio alemán.",
+    "text": "The bishop of Passau already holds the rank of prince of the German Empire."
+   },
+   {
+    "anio": 1662,
+    "texto": "Un incendio destruye Passau, que se reconstruye en estilo barroco.",
+    "text": "A fire destroys Passau, which is rebuilt in the Baroque style."
+   },
+   {
+    "anio": 1803,
+    "texto": "Se suprime el principado, y la ciudad pasa a Baviera.",
+    "text": "The principality is abolished, and the city passes to Bavaria."
+   },
+   {
+    "anio": 1805,
+    "texto": "Baviera recibe el resto de las tierras del obispado.",
+    "text": "Bavaria receives the rest of the lands of the bishopric."
+   }
+  ]
+ },
+ "Principado episcopal de Freising": {
+  "resumen": "Pequeño principado de los obispos de Freising, al norte de Múnich. Lo inició el misionero san Corbiniano en el siglo VIII. Su obispo más famoso fue el historiador Otón, tío del emperador Federico Barbarroja. Baviera lo incorporó en 1803.",
+  "summary": "A small principality of the bishops of Freising, north of Munich. It was begun by the missionary Saint Corbinian in the 8th century. Its most famous bishop was the historian Otto, uncle of the emperor Frederick Barbarossa. Bavaria annexed it in 1803, and the see later moved to Munich.",
+  "historia": {
+   "origen": "San Corbiniano predicó en Freising a comienzos del siglo VIII. San Bonifacio nombró obispo a su hermano Erimberto. La ciudad creció alrededor de la colina de la catedral, sobre el río Isar.",
+   "gobierno": "Otón de Freising fue obispo a mediados del siglo XII y escribió una célebre historia del mundo. Era hijo del margrave de Austria. El obispado poseía poco territorio, muy separado y rodeado por el ducado de Baviera.",
+   "desenlace": "Los ejércitos saquearon la capital varias veces en la guerra de los Treinta Años. El Estado desapareció en 1803. La diócesis volvió en 1817 como arzobispado, pero su sede se trasladó a Múnich."
+  },
+  "history": {
+   "origen": "Saint Corbinian preached at Freising at the beginning of the 8th century. Saint Boniface appointed his brother Erimbert as bishop. The city grew around the cathedral hill, above the river Isar.",
+   "gobierno": "Otto of Freising was bishop in the middle of the 12th century and wrote a famous history of the world. He was a son of the margrave of Austria. The bishopric owned little territory, widely scattered and surrounded by the duchy of Bavaria.",
+   "desenlace": "Armies sacked the capital several times in the Thirty Years' War. The state disappeared in 1803. The diocese returned in 1817 as an archbishopric, but its seat was moved to Munich."
+  },
+  "evolucion": [
+   {
+    "anio": 739,
+    "texto": "San Bonifacio organiza el obispado, y su primer titular es Erimberto.",
+    "text": "Saint Boniface organises the bishopric, and its first holder is Erimbert."
+   },
+   {
+    "anio": 1138,
+    "texto": "El historiador Otón, tío de Federico Barbarroja, es nombrado obispo.",
+    "text": "The historian Otto, uncle of Frederick Barbarossa, is appointed bishop."
+   },
+   {
+    "anio": 1632,
+    "texto": "La guerra de los Treinta Años trae varios saqueos a la ciudad.",
+    "text": "The Thirty Years' War brings several sackings to the city."
+   },
+   {
+    "anio": 1803,
+    "texto": "Baviera suprime el principado y se queda con sus tierras.",
+    "text": "Bavaria abolishes the principality and keeps its lands."
+   },
+   {
+    "anio": 1817,
+    "texto": "La diócesis renace como arzobispado, con sede en Múnich.",
+    "text": "The diocese is reborn as an archbishopric, with its seat in Munich."
+   }
+  ]
+ },
+ "Principado episcopal de Halberstadt": {
+  "resumen": "Principado de los obispos de Halberstadt, al norte de las montañas del Harz. Los reyes francos y sajones lo usaron para cristianizar el este. Perdió importancia cuando se creó el arzobispado de Magdeburgo. La paz de Westfalia lo convirtió en un principado de Brandeburgo.",
+  "summary": "The principality of the bishops of Halberstadt, north of the Harz mountains. The Frankish and Saxon kings used it to Christianise the east. It lost importance when the archbishopric of Magdeburg was created. The Peace of Westphalia turned it into a principality of Brandenburg.",
+  "historia": {
+   "origen": "El obispado se fundó en 814. Otón I lo favoreció, porque quería extender su poder hacia los pueblos eslavos. En 968 puso la nueva sede en Magdeburgo, y Halberstadt perdió parte de su territorio.",
+   "gobierno": "La ciudad obtuvo derechos en tiempos del obispo Arnulfo, entre 996 y 1023. El obispado luchó en la guerra de los sajones contra Enrique IV. Enrique V incendió la ciudad en 1113, y Enrique el León lo hizo en 1179.",
+   "desenlace": "Los imperiales y los suecos se turnaron en la ocupación durante la guerra de los Treinta Años. El obispado se suprimió en 1648. Los Hohenzollern lo gobernaron desde entonces como un principado más."
+  },
+  "history": {
+   "origen": "The bishopric was founded in 814. Otto I favoured it, because he wanted to extend his power towards the Slavic peoples. In 968 he placed the new see at Magdeburg, and Halberstadt lost part of its territory.",
+   "gobierno": "The city obtained rights in the time of Bishop Arnulf, between 996 and 1023. The bishopric fought in the war of the Saxons against Henry IV. Henry V burned the city in 1113, and Henry the Lion did so in 1179.",
+   "desenlace": "The imperial troops and the Swedes took turns in occupying it during the Thirty Years' War. The bishopric was abolished in 1648. The Hohenzollerns ruled it from then on as one more principality."
+  },
+  "evolucion": [
+   {
+    "anio": 814,
+    "texto": "Se funda el obispado de Halberstadt en tierras de los sajones.",
+    "text": "The bishopric of Halberstadt is founded in the lands of the Saxons."
+   },
+   {
+    "anio": 968,
+    "texto": "La creación del arzobispado de Magdeburgo le quita territorio.",
+    "text": "The creation of the archbishopric of Magdeburg takes territory from it."
+   },
+   {
+    "anio": 1113,
+    "texto": "El emperador Enrique V incendia la ciudad en la guerra de Sajonia.",
+    "text": "Emperor Henry V burns the city in the war of Saxony."
+   },
+   {
+    "anio": 1179,
+    "texto": "Enrique el León ataca y quema Halberstadt.",
+    "text": "Henry the Lion attacks and burns Halberstadt."
+   },
+   {
+    "anio": 1648,
+    "texto": "La paz de Westfalia entrega el obispado a Brandeburgo como principado.",
+    "text": "The Peace of Westphalia hands the bishopric to Brandenburg as a principality."
+   }
+  ],
+  "sinEnlace": [
+   "León"
+  ]
+ },
+ "Principado episcopal de Minden": {
+  "resumen": "Pequeño principado de los obispos de Minden, a orillas del Weser, en Westfalia. Carlomagno fundó el obispado. La ciudad se unió a sus vecinas y entró en la Hansa. Aceptó la Reforma en el siglo XVI. Brandeburgo recibió el principado en la paz de Westfalia, en 1648.",
+  "summary": "A small principality of the bishops of Minden, on the banks of the Weser, in Westphalia. Charlemagne founded the bishopric. The city united with its neighbours and joined the Hanse. It accepted the Reformation in the 16th century. Brandenburg received the principality in the Peace of Westphalia in 1648.",
+  "historia": {
+   "origen": "Minden era ya un mercado en tiempos de Carlomagno. El emperador creó allí un obispado, que dependía de Colonia, para convertir a los sajones. La ciudad creció junto a un paso del río Weser.",
+   "gobierno": "Los mercaderes de Minden se unieron en el siglo XIII con los de Münster y Osnabrück para defender sus derechos. De esa alianza nació la liga de Westfalia. La ciudad entró en la Hansa a finales de siglo.",
+   "desenlace": "Los vecinos adoptaron la Reforma antes que su obispo. El principado se suprimió en 1648. En sus campos se libró en 1759 una batalla célebre, en la que los británicos y los hannoverianos vencieron a los franceses."
+  },
+  "history": {
+   "origen": "Minden was already a market in the time of Charlemagne. The emperor created a bishopric there, dependent on Cologne, to convert the Saxons. The city grew beside a crossing of the river Weser.",
+   "gobierno": "The merchants of Minden united in the 13th century with those of Münster and Osnabrück to defend their rights. The league of Westphalia was born of that alliance. The city joined the Hanse at the end of the century.",
+   "desenlace": "The citizens adopted the Reformation before their bishop. The principality was abolished in 1648. In 1759 a famous battle was fought in its fields, in which the British and the Hanoverians defeated the French."
+  },
+  "evolucion": [
+   {
+    "anio": 1216,
+    "texto": "Minden se alía con Münster y Osnabrück para defender su comercio.",
+    "text": "Minden allies itself with Münster and Osnabrück to defend its trade."
+   },
+   {
+    "anio": 1295,
+    "texto": "La ciudad entra en la Hansa, la liga de las ciudades mercantiles.",
+    "text": "The city joins the Hanse, the league of trading cities."
+   },
+   {
+    "anio": 1526,
+    "texto": "Los vecinos de Minden empiezan a aceptar la Reforma.",
+    "text": "The citizens of Minden begin to accept the Reformation."
+   },
+   {
+    "anio": 1648,
+    "texto": "La paz de Westfalia da el principado a los electores de Brandeburgo.",
+    "text": "The Peace of Westphalia gives the principality to the electors of Brandenburg."
+   },
+   {
+    "anio": 1759,
+    "texto": "El ejército francés pierde la batalla de Minden en la guerra de los Siete Años.",
+    "text": "The French army loses the battle of Minden in the Seven Years' War."
+   }
+  ]
+ },
+ "Abadía principesca de Fulda": {
+  "resumen": "Principado de los abades de Fulda, en el centro de Alemania. San Bonifacio impulsó la fundación del monasterio en 744 y está enterrado en él. Fue uno de los grandes centros de estudio de la época carolingia. Sus abades eran príncipes del Imperio y gobernaron hasta el siglo XVIII.",
+  "summary": "The principality of the abbots of Fulda, in central Germany. Saint Boniface promoted the foundation of the monastery in 744 and is buried in it. It was one of the great centres of learning of the Carolingian age. Its abbots were princes of the Empire and ruled until the 18th century.",
+  "historia": {
+   "origen": "El monje Sturmi, discípulo de san Bonifacio, eligió el lugar entre Maguncia y Turingia. El papa dejó al monasterio libre de los obispos. Los reyes le dieron muchas tierras, y sus monjes predicaron a los sajones.",
+   "gobierno": "El sabio Rabano Mauro dirigió la escuela en el siglo IX. El papa Juan XIII declaró en 969 que el abad era el primero de Alemania y de la Galia. La ciudad se rebeló a comienzos del siglo XIV y fue castigada.",
+   "desenlace": "Los campesinos ocuparon Fulda en 1525, y la liberó Felipe I de Hesse. Los jesuitas ayudaron a restaurar el catolicismo. La guerra de los Treinta Años dispersó la biblioteca. Los abades construyeron después una ciudad barroca."
+  },
+  "history": {
+   "origen": "The monk Sturmi, a disciple of Saint Boniface, chose the place between Mainz and Thuringia. The pope left the monastery free from the bishops. The kings gave it many lands, and its monks preached to the Saxons.",
+   "gobierno": "The scholar Rabanus Maurus directed the school in the 9th century. Pope John XIII declared in 969 that the abbot was the first of Germany and Gaul. The city rebelled at the beginning of the 14th century and was punished.",
+   "desenlace": "The peasants occupied Fulda in 1525, and Philip I of Hesse freed it. The Jesuits helped to restore Catholicism. The Thirty Years' War scattered the library. The abbots later built a Baroque city."
+  },
+  "evolucion": [
+   {
+    "anio": 744,
+    "texto": "El monje Sturmi funda el monasterio por encargo de san Bonifacio.",
+    "text": "The monk Sturmi founds the monastery on behalf of Saint Boniface."
+   },
+   {
+    "anio": 969,
+    "texto": "El papa da al abad el primer lugar entre los abades de Alemania.",
+    "text": "The pope gives the abbot first place among the abbots of Germany."
+   },
+   {
+    "anio": 1170,
+    "texto": "Los abades de Fulda llevan el título de príncipes del Imperio.",
+    "text": "The abbots of Fulda bear the title of princes of the Empire."
+   },
+   {
+    "anio": 1208,
+    "texto": "La población que rodea el monasterio recibe el rango de ciudad.",
+    "text": "The settlement around the monastery receives the rank of a town."
+   },
+   {
+    "anio": 1525,
+    "texto": "Felipe I de Hesse libera Fulda de los campesinos sublevados.",
+    "text": "Philip I of Hesse frees Fulda from the rebel peasants."
+   }
+  ]
+ },
+ "Abadía imperial de Quedlinburg": {
+  "resumen": "Abadía de mujeres al norte del Harz, gobernada por princesas. El rey Enrique I está enterrado allí, y su familia fundó la comunidad. Las primeras abadesas fueron hijas de reyes e intervinieron en el gobierno del Imperio. Se hizo protestante en 1539 y duró hasta 1803.",
+  "summary": "An abbey for women north of the Harz, ruled by princesses. King Henry I is buried there, and his family founded the community. The first abbesses were daughters of kings and took part in the government of the Empire. It became Protestant in 1539 and lasted until 1803.",
+  "historia": {
+   "origen": "Enrique I tenía tierras en Quedlinburg y quiso fundar un convento para las hijas de los nobles. Las reinas y las princesas de la casa de Sajonia lo dirigieron en los siglos X y XI. La ciudad creció bajo su protección.",
+   "gobierno": "Las abadesas eran princesas del Imperio. Las distintas ramas de los condes de Ascania defendieron la abadía con las armas desde el siglo XII. Los vecinos quisieron liberarse de ella en el siglo XV y no lo lograron.",
+   "desenlace": "La abadesa aceptó la Reforma en 1539, y la comunidad siguió existiendo como institución luterana. El elector Federico III de Brandeburgo compró en 1697 el cargo de protector. Prusia se quedó con todo en 1803."
+  },
+  "history": {
+   "origen": "Henry I had lands at Quedlinburg and wanted to found a convent for the daughters of the nobles. The queens and princesses of the house of Saxony directed it in the 10th and 11th centuries. The town grew under its protection.",
+   "gobierno": "The abbesses were princesses of the Empire. The various branches of the counts of Ascania defended the abbey with arms from the 12th century. The citizens wanted to free themselves from it in the 15th century and failed.",
+   "desenlace": "The abbess accepted the Reformation in 1539, and the community continued as a Lutheran institution. Elector Frederick III of Brandenburg bought the office of protector in 1697. Prussia took everything in 1803."
+  },
+  "evolucion": [
+   {
+    "anio": 936,
+    "texto": "Enrique I es enterrado en Quedlinburg, y su viuda organiza la abadía.",
+    "text": "Henry I is buried at Quedlinburg, and his widow organises the abbey."
+   },
+   {
+    "anio": 1539,
+    "texto": "La abadesa adopta la Reforma, y la comunidad se hace luterana.",
+    "text": "The abbess adopts the Reformation, and the community becomes Lutheran."
+   },
+   {
+    "anio": 1697,
+    "texto": "Brandeburgo compra los derechos de protección sobre la abadía.",
+    "text": "Brandenburg buys the rights of protection over the abbey."
+   },
+   {
+    "anio": 1803,
+    "texto": "Prusia suprime el Estado de las abadesas y ocupa la ciudad.",
+    "text": "Prussia abolishes the state of the abbesses and occupies the town."
+   },
+   {
+    "anio": 1807,
+    "texto": "Quedlinburg forma parte del reino napoleónico de Westfalia.",
+    "text": "Quedlinburg becomes part of the Napoleonic kingdom of Westphalia."
+   }
+  ]
+ },
+ "Principado abacial de Murbach": {
+  "resumen": "Principado de los abades de Murbach, en un valle de los Vosgos, en el sur de Alsacia. San Pirmino fundó el monasterio en el siglo VIII. Los abades fueron príncipes del Imperio y tuvieron tierras hasta en Lucerna. Los campesinos destruyeron lo que quedaba durante la Revolución.",
+  "summary": "The principality of the abbots of Murbach, in a valley of the Vosges, in southern Alsace. Saint Pirmin founded the monastery in the 8th century. The abbots were princes of the Empire and held lands as far away as Lucerne. The peasants destroyed what was left during the Revolution.",
+  "historia": {
+   "origen": "San Pirmino llegó con monjes de la isla de Reichenau y fundó el monasterio en 726. Fue pronto una de las abadías más famosas de la región. Los húngaros la destruyeron en 929.",
+   "gobierno": "La abadía se reconstruyó más tarde. Dirigía el monasterio de Lucerna y fue señora de esa ciudad hasta que la vendió a los Habsburgo en 1291. El abad se sentaba con los príncipes en las dietas del Imperio.",
+   "desenlace": "El principado se dividía en tres distritos: Guebwiller, Saint-Amarin y Wattwiller. Los suecos lo saquearon en la guerra de los Treinta Años. El papa Clemente XIII suprimió la vida monástica en 1764."
+  },
+  "history": {
+   "origen": "Saint Pirmin arrived with monks from the island of Reichenau and founded the monastery in 726. It was soon one of the most famous abbeys in the region. The Hungarians destroyed the abbey in 929.",
+   "gobierno": "The abbey was rebuilt. It directed the monastery of Lucerne and was lady of that city until it sold it to the Habsburgs in 1291. The abbot sat with the princes in the diets of the Empire.",
+   "desenlace": "The principality was divided into three districts: Guebwiller, Saint-Amarin and Wattwiller. The Swedes sacked it in the Thirty Years' War. Pope Clement XIII abolished monastic life there in 1764."
+  },
+  "evolucion": [
+   {
+    "anio": 726,
+    "texto": "San Pirmino funda el monasterio con monjes llegados de Reichenau.",
+    "text": "Saint Pirmin founds the monastery with monks from Reichenau."
+   },
+   {
+    "anio": 929,
+    "texto": "Los húngaros destruyen la abadía durante una de sus incursiones.",
+    "text": "The Hungarians destroy the abbey during one of their raids."
+   },
+   {
+    "anio": 1291,
+    "texto": "El abad vende la ciudad de Lucerna a los Habsburgo.",
+    "text": "The abbot sells the city of Lucerne to the Habsburgs."
+   },
+   {
+    "anio": 1764,
+    "texto": "El papa Clemente XIII pone fin a la vida de los monjes en la abadía.",
+    "text": "Pope Clement XIII puts an end to the life of the monks in the abbey."
+   },
+   {
+    "anio": 1790,
+    "texto": "Los campesinos sublevados destruyen los edificios de los antiguos abades.",
+    "text": "The rebel peasants destroy the buildings of the former abbots."
+   }
+  ]
+ },
+ "Abadía principesca de Kempten": {
+  "resumen": "Principado de los abades de Kempten, en el Algovia, al pie de los Alpes bávaros. El monasterio y la ciudad vecina fueron dos Estados distintos y casi siempre enemigos. La abadía siguió siendo católica, y la ciudad se hizo protestante. Baviera reunió a los dos en 1803.",
+  "summary": "The principality of the abbots of Kempten, in the Allgäu, at the foot of the Bavarian Alps. The monastery and the neighbouring city were two different states and almost always enemies. The abbey remained Catholic, and the city became Protestant. Bavaria brought the two together in 1803.",
+  "historia": {
+   "origen": "Los benedictinos fundaron el monasterio en la época de los reyes carolingios, cerca de una antigua ciudad romana. A su alrededor creció una población que obedecía al abad. Se la llamó la ciudad nueva.",
+   "gobierno": "Los vecinos del valle consiguieron separarse. Su barrio fue ciudad libre del Imperio desde 1289. Los abades fueron reconocidos en 1360 como príncipes que solo dependían del emperador.",
+   "desenlace": "La ciudad libre aceptó la Reforma, y las disputas con el abad se hicieron más duras. Las tropas de los dos bandos arruinaron el lugar en la guerra de los Treinta Años. La abadía y la ciudad pasaron juntas a Baviera."
+  },
+  "history": {
+   "origen": "The Benedictines founded the monastery in the age of the Carolingian kings, near an ancient Roman city. A settlement that obeyed the abbot grew around it. It was called the new town.",
+   "gobierno": "The people of the valley managed to separate. Their district was a free city of the Empire from 1289. The abbots were recognised in 1360 as princes who depended only on the emperor.",
+   "desenlace": "The free city accepted the Reformation, and the disputes with the abbot became harsher. The troops of both sides ruined the place in the Thirty Years' War. The abbey and the city passed together to Bavaria."
+  },
+  "evolucion": [
+   {
+    "anio": 1289,
+    "texto": "La parte baja de Kempten se convierte en ciudad libre, separada del abad.",
+    "text": "The lower part of Kempten becomes a free city, separate from the abbot."
+   },
+   {
+    "anio": 1360,
+    "texto": "El emperador reconoce a los abades como príncipes del Imperio.",
+    "text": "The emperor recognises the abbots as princes of the Empire."
+   },
+   {
+    "anio": 1532,
+    "texto": "La ciudad vecina ya es protestante, mientras la abadía sigue siendo católica.",
+    "text": "The neighbouring city is already Protestant, while the abbey remains Catholic."
+   },
+   {
+    "anio": 1803,
+    "texto": "Baviera suprime el principado y une la abadía con la ciudad.",
+    "text": "Bavaria abolishes the principality and unites the abbey with the city."
+   }
+  ]
+ },
+ "Hermanos de la Espada": {
+  "resumen": "Orden de monjes caballeros que conquistó Livonia y Estonia, en las actuales Letonia y Estonia. Nació en Riga hacia 1202 y seguía la regla de los templarios. Discutió con el obispo por el reparto de las tierras. Los lituanos la destrozaron en 1236, y sus restos se unieron a la Orden Teutónica.",
+  "summary": "An order of knight-monks that conquered Livonia and Estonia, in what are now Latvia and Estonia. It arose in Riga around 1202 and followed the rule of the Templars. It quarrelled with the bishop over the division of the lands. The Lithuanians crushed it in 1236, and its remnants joined the Teutonic Order.",
+  "historia": {
+   "origen": "El obispo Alberto de Riga necesitaba soldados que no volvieran a su país después de cada campaña. Los caballeros llevaban un manto con una espada bajo la cruz. El papa Inocencio III aprobó la orden al año siguiente.",
+   "gobierno": "Un acuerdo de 1207 dio a la orden la tercera parte de lo conquistado. Los caballeros ocuparon casi toda Estonia y la isla de Ösel. El rey de Dinamarca se instaló en Reval en 1219, y el papa envió legados para poner paz.",
+   "desenlace": "El maestre Volkwin murió en 1236 en la derrota contra los lituanos. El papa Gregorio IX unió en 1237 a los supervivientes con la Orden Teutónica. Desde entonces fueron su rama de Livonia."
+  },
+  "history": {
+   "origen": "Bishop Albert of Riga needed soldiers who would not return home after each campaign. The knights wore a cloak with a sword beneath the cross. Pope Innocent III approved the order the following year.",
+   "gobierno": "An agreement of 1207 gave the order a third of what was conquered. The knights occupied almost all Estonia and the island of Ösel. The king of Denmark settled in Reval in 1219, and the pope sent legates to make peace.",
+   "desenlace": "Master Volkwin died in 1236 in the defeat by the Lithuanians. Pope Gregory IX united the survivors with the Teutonic Order in 1237. From then on they were its Livonian branch."
+  },
+  "evolucion": [
+   {
+    "anio": 1202,
+    "texto": "Se funda en Riga la orden de los Hermanos de la Espada.",
+    "text": "The order of the Brothers of the Sword is founded in Riga."
+   },
+   {
+    "anio": 1207,
+    "texto": "El obispo Alberto cede a los caballeros una tercera parte de Livonia.",
+    "text": "Bishop Albert cedes a third of Livonia to the knights."
+   },
+   {
+    "anio": 1212,
+    "texto": "La orden domina la mayor parte del territorio de Estonia.",
+    "text": "The order controls the greater part of the territory of Estonia."
+   },
+   {
+    "anio": 1236,
+    "texto": "Los lituanos derrotan a los caballeros y muere el maestre Volkwin.",
+    "text": "The Lithuanians defeat the knights and Master Volkwin dies."
+   },
+   {
+    "anio": 1237,
+    "texto": "El papa une a los supervivientes con la Orden Teutónica.",
+    "text": "The pope unites the survivors with the Teutonic Order."
+   }
+  ]
+ },
+ "Aq Qoyunlu": {
+  "resumen": "Confederación de tribus turcomanas llamada «los del Carnero Blanco». Nació en el este de Anatolia, con centro en Diyarbakır. Uzún Hasán la convirtió en un gran imperio persa en el siglo XV y pactó con Venecia contra los otomanos. Se deshizo tras su muerte, y los safávidas ocuparon su lugar.",
+  "summary": "A confederation of Turkmen tribes called “those of the White Sheep”. It arose in eastern Anatolia, with its centre at Diyarbakır. Uzun Hasan turned it into a great Persian empire in the 15th century and made pacts with Venice against the Ottomans. It broke up after his death, and the Safavids took its place.",
+  "historia": {
+   "origen": "Los turcomanos del Carnero Blanco eran pastores nómadas. A finales del siglo XIV luchaban por las tierras del este de Anatolia con el emirato vecino de Eretna. Sus grandes rivales eran los del Carnero Negro.",
+   "gobierno": "Uzún Hasán gobernó entre 1453 y 1478. Destruyó en 1467 el Estado del Carnero Negro y venció al año siguiente al príncipe timúrida Abú Said. Llevó entonces su capital a Tabriz y dominó gran parte de Persia.",
+   "desenlace": "La caída de Trebisonda en 1461 lo había enfrentado con los otomanos, y buscó la ayuda de Venecia. El Estado se dividió cuando murió. Ismaíl I, fundador de la dinastía safávida, conquistó los restos a comienzos del siglo XVI."
+  },
+  "history": {
+   "origen": "The White Sheep Turkmens were nomadic herders. At the end of the 14th century they fought with the neighbouring emirate of Eretna for the lands of eastern Anatolia. Their great rivals were those of the Black Sheep.",
+   "gobierno": "Uzun Hasan ruled between 1453 and 1478. In 1467 he destroyed the state of the Black Sheep and the following year defeated the Timurid prince Abu Said. He then moved his capital to Tabriz and controlled much of Persia.",
+   "desenlace": "The fall of Trebizond in 1461 had set him against the Ottomans, and he sought the help of Venice. The state divided when he died. Ismail I, founder of the Safavid dynasty, conquered the remains at the beginning of the 16th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1453,
+    "texto": "Uzún Hasán comienza a gobernar a las tribus del Carnero Blanco.",
+    "text": "Uzun Hasan begins to rule the tribes of the White Sheep."
+   },
+   {
+    "anio": 1461,
+    "texto": "Los otomanos toman Trebisonda y se convierten en enemigos de Uzún Hasán.",
+    "text": "The Ottomans take Trebizond and become enemies of Uzun Hasan."
+   },
+   {
+    "anio": 1467,
+    "texto": "Uzún Hasán destruye el Estado rival del Carnero Negro.",
+    "text": "Uzun Hasan destroys the rival state of the Black Sheep."
+   },
+   {
+    "anio": 1468,
+    "texto": "La victoria sobre Abú Said le permite trasladar su capital a Tabriz.",
+    "text": "The victory over Abu Said allows him to move his capital to Tabriz."
+   },
+   {
+    "anio": 1478,
+    "texto": "Muere Uzún Hasán, y sus herederos se disputan el imperio.",
+    "text": "Uzun Hasan dies, and his heirs dispute the empire."
+   }
+  ]
+ },
+ "Qara Qoyunlu": {
+  "resumen": "Confederación de tribus turcomanas llamada «los del Carnero Negro». Dominó Azerbaiyán e Irak desde finales del siglo XIV, con capital en Tabriz. Se liberó de los mongoles jalayíridas y luchó contra los timúridas. Sus rivales del Carnero Blanco la destruyeron en el decenio de 1460.",
+  "summary": "A confederation of Turkmen tribes called “those of the Black Sheep”. It controlled Azerbaijan and Iraq from the end of the 14th century, with its capital at Tabriz. It freed itself from the Mongol Jalayirids and fought against the Timurids. Its White Sheep rivals destroyed it in the 1460s.",
+  "historia": {
+   "origen": "Los turcomanos del Carnero Negro empezaron como vasallos de los jalayíridas, los mongoles que gobernaban en Bagdad. Hacia 1380 ya tenían un poder propio en las tierras de Azerbaiyán y del este de Anatolia.",
+   "gobierno": "Dejaron de obedecer a los jalayíridas en 1411 y ocuparon Irak. Tabriz fue su capital. Tuvieron que defenderse de los timúridas, los descendientes de Tamerlán, que querían recuperar Persia occidental.",
+   "desenlace": "Los del Carnero Blanco eran sus vecinos y sus peores enemigos. Las dos confederaciones se enfrentaron durante todo el siglo XV. Uzún Hasán acabó con el Carnero Negro entre 1467 y 1469."
+  },
+  "history": {
+   "origen": "The Black Sheep Turkmens began as vassals of the Jalayirids, the Mongols who ruled in Baghdad. Around 1380 they already had power of their own in the lands of Azerbaijan and eastern Anatolia.",
+   "gobierno": "They ceased to obey the Jalayirids in 1411 and occupied Iraq. Tabriz was their capital. They had to defend themselves against the Timurids, the descendants of Tamerlane, who wanted to recover western Persia.",
+   "desenlace": "The White Sheep were their neighbours and their worst enemies. The two confederations fought each other throughout the 15th century. Uzun Hasan finished off the Black Sheep between 1467 and 1469."
+  },
+  "evolucion": [
+   {
+    "anio": 1380,
+    "texto": "Las tribus del Carnero Negro forman por estos años un Estado en Azerbaiyán.",
+    "text": "Around these years the Black Sheep tribes form a state in Azerbaijan."
+   },
+   {
+    "anio": 1411,
+    "texto": "La confederación se libera de los jalayíridas y ocupa Irak.",
+    "text": "The confederation frees itself from the Jalayirids and occupies Iraq."
+   },
+   {
+    "anio": 1467,
+    "texto": "Uzún Hasán, jefe del Carnero Blanco, derrota al Carnero Negro.",
+    "text": "Uzun Hasan, chief of the White Sheep, defeats the Black Sheep."
+   },
+   {
+    "anio": 1469,
+    "texto": "El Carnero Blanco elimina los últimos restos de la confederación.",
+    "text": "The White Sheep eliminate the last remains of the confederation."
+   }
+  ]
+ },
+ "Jalayíridas": {
+  "resumen": "Dinastía de origen mongol que gobernó Irak y el oeste de Persia, con capital en Bagdad. Apareció cuando se deshizo el Estado de los ilkanes mongoles. Ocupó el tiempo que va desde ese final hasta el avance de Tamerlán. Los turcomanos del Carnero Negro la derribaron en 1411.",
+  "summary": "A dynasty of Mongol origin that ruled Iraq and western Persia, with its capital at Baghdad. It appeared when the state of the Mongol Ilkhans broke up. It filled the time between that end and the advance of Tamerlane. The Turkmens of the Black Sheep brought it down in 1411.",
+  "historia": {
+   "origen": "Los ilkanes, descendientes de Gengis Kan, gobernaron Persia desde el siglo XIII. Su poder se hundió en 1335, y varias familias se repartieron el país. Los jalayíridas se quedaron con Irak al año siguiente.",
+   "gobierno": "La dinastía gobernó durante tres cuartos de siglo. Dominó Bagdad y extendió su autoridad hacia Azerbaiyán. Los turcomanos del Carnero Negro la sirvieron como vasallos en las tierras del norte.",
+   "desenlace": "Las campañas de Tamerlán a finales del siglo XIV hundieron el Estado. Los turcomanos aprovecharon su debilidad para hacerse independientes. En 1411 ocuparon Irak y pusieron fin a la dinastía."
+  },
+  "history": {
+   "origen": "The Ilkhans, descendants of Genghis Khan, ruled Persia from the 13th century. Their power collapsed in 1335, and several families divided the country. The Jalayirids took Iraq the following year.",
+   "gobierno": "The dynasty ruled for three-quarters of a century. It controlled Baghdad and extended its authority towards Azerbaijan. The Turkmens of the Black Sheep served it as vassals in the northern lands.",
+   "desenlace": "The campaigns of Tamerlane at the end of the 14th century undermined the state. The Turkmens took advantage of its weakness to become independent. In 1411 they occupied Iraq and put an end to the dynasty."
+  },
+  "evolucion": [
+   {
+    "anio": 1336,
+    "texto": "Los jalayíridas empiezan a gobernar Irak tras el fin de los ilkanes.",
+    "text": "The Jalayirids begin to rule Iraq after the end of the Ilkhans."
+   },
+   {
+    "anio": 1380,
+    "texto": "Sus vasallos del Carnero Negro forman un Estado propio en Azerbaiyán.",
+    "text": "Their Black Sheep vassals form a state of their own in Azerbaijan."
+   },
+   {
+    "anio": 1401,
+    "texto": "Tamerlán toma Bagdad y causa graves daños en la ciudad.",
+    "text": "Tamerlane takes Baghdad and causes serious damage in the city."
+   },
+   {
+    "anio": 1411,
+    "texto": "Los turcomanos del Carnero Negro ponen fin a la dinastía.",
+    "text": "The Turkmens of the Black Sheep put an end to the dynasty."
+   }
+  ]
+ },
+ "Imperio corasmio": {
+  "resumen": "Gran imperio musulmán que nació en Corasmia, al sur del mar de Aral. Sus soberanos usaban el título de sah. Llegó a dominar desde el mar Caspio y casi el Éufrates hasta el río Indo. Era la mayor potencia de Asia central cuando Gengis Kan lo destruyó, a partir de 1220.",
+  "summary": "A great Muslim empire that arose in Khwarazm, south of the Aral Sea. Its sovereigns used the title of shah. It came to rule from the Caspian Sea and almost from the Euphrates to the river Indus. It was the greatest power in Central Asia when Genghis Khan destroyed it, from 1220.",
+  "historia": {
+   "origen": "Corasmia es un gran oasis en la desembocadura del Amu Daria, famoso por sus canales y por su comercio. Los árabes la conquistaron en 712. Los turcos selyúcidas la gobernaron por medio de una familia de administradores.",
+   "gobierno": "Atsiz se rebeló contra el sultán selyúcida Sanyar, que murió en 1157. Sus herederos ocuparon Persia y la ciudad de Bujará. El sah Muhammad derrotó en 1210 a los Kara-Kitai, a los que sus antepasados pagaban tributo.",
+   "desenlace": "Los mongoles tomaron la capital en 1221. El príncipe Yalal ad-Din resistió durante años y se retiró hacia el oeste. El país quedó en manos de la Horda de Oro, y Tamerlán lo arrasó en 1388."
+  },
+  "history": {
+   "origen": "Khwarazm is a great oasis at the mouth of the Amu Darya, famous for its canals and its trade. The Arabs conquered it in 712. The Seljuk Turks governed it through a family of administrators.",
+   "gobierno": "Atsiz rebelled against the Seljuk sultan Sanjar, who died in 1157. His heirs occupied Persia and the city of Bukhara. Shah Muhammad defeated in 1210 the Kara-Khitai, to whom his ancestors had paid tribute.",
+   "desenlace": "The Mongols took the capital in 1221. Prince Jalal ad-Din resisted for years and withdrew westwards. The country was left in the hands of the Golden Horde, and Tamerlane laid it waste in 1388."
+  },
+  "evolucion": [
+   {
+    "anio": 1157,
+    "texto": "Muere el sultán selyúcida Sanyar, y Corasmia se hace independiente.",
+    "text": "The Seljuk sultan Sanjar dies, and Khwarazm becomes independent."
+   },
+   {
+    "anio": 1210,
+    "texto": "El sah Muhammad vence a los Kara-Kitai y deja de pagarles tributo.",
+    "text": "Shah Muhammad defeats the Kara-Khitai and stops paying them tribute."
+   },
+   {
+    "anio": 1220,
+    "texto": "Gengis Kan invade el imperio con un gran ejército mongol.",
+    "text": "Genghis Khan invades the empire with a great Mongol army."
+   },
+   {
+    "anio": 1221,
+    "texto": "Los mongoles conquistan la capital, Gurganch, después de un duro asedio.",
+    "text": "The Mongols conquer the capital, Gurganj, after a harsh siege."
+   },
+   {
+    "anio": 1388,
+    "texto": "Tamerlán destruye el Estado que había renacido en Corasmia.",
+    "text": "Tamerlane destroys the state that had been reborn in Khwarazm."
+   }
+  ]
+ },
+ "Atabegato de Mosul": {
+  "conEnlace": [
+   "SALADIN"
+  ],
+  "resumen": "Estado de la dinastía zengí en el norte de Mesopotamia, con capital en Mosul, a orillas del Tigris. Un atabeg era un gobernador militar turco. Zengi, el fundador, inició la reconquista musulmana frente a los cruzados. Saladino dejó a sus herederos en Mosul, pero como vasallos.",
+  "summary": "A state of the Zengid dynasty in northern Mesopotamia, with its capital at Mosul, on the banks of the Tigris. An atabeg was a Turkish military governor. Zengi, the founder, began the Muslim reconquest against the crusaders. Saladin left his heirs in Mosul, but as vassals.",
+  "historia": {
+   "origen": "Mosul ocupaba un cruce de caminos entre Siria, Anatolia y Persia. Los sultanes selyúcidas la entregaron en 1127 a Imad ad-Din Zengi. Este gobernador se hizo pronto casi independiente.",
+   "gobierno": "Zengi extendió su poder por el norte de Siria y luchó contra los cruzados. La ciudad vivió entonces su mejor época. Sus telas de algodón dieron nombre a la muselina, y sus artesanos trabajaban el bronce.",
+   "desenlace": "Saladino sometió la región a finales del siglo XII y mantuvo en ella a la antigua dinastía. Mosul se libró de la primera invasión mongola, pero fue saqueada en 1262. Después formó parte del Estado de los ilkanes."
+  },
+  "history": {
+   "origen": "Mosul stood at a crossroads between Syria, Anatolia and Persia. The Seljuk sultans gave it in 1127 to Imad ad-Din Zengi. This governor soon became almost independent.",
+   "gobierno": "Zengi extended his power over northern Syria and fought against the crusaders. The city then enjoyed its best period. Its cotton cloth gave its name to muslin, and its craftsmen worked in bronze.",
+   "desenlace": "Saladin subdued the region at the end of the 12th century and kept the old dynasty in it. Mosul escaped the first Mongol invasion, but was sacked in 1262. It then became part of the state of the Ilkhans."
+  },
+  "evolucion": [
+   {
+    "anio": 1127,
+    "texto": "Zengi recibe el gobierno de Mosul y funda su dinastía.",
+    "text": "Zengi receives the government of Mosul and founds his dynasty."
+   },
+   {
+    "anio": 1144,
+    "texto": "Zengi conquista Edesa, la primera gran pérdida de los cruzados.",
+    "text": "Zengi conquers Edessa, the first great loss of the crusaders."
+   },
+   {
+    "anio": 1146,
+    "texto": "Muere Zengi, y sus hijos se reparten las tierras de Siria y de Mosul.",
+    "text": "Zengi dies, and his sons divide the lands of Syria and Mosul."
+   },
+   {
+    "anio": 1262,
+    "texto": "Los mongoles saquean la ciudad y acaban con su independencia.",
+    "text": "The Mongols sack the city and put an end to its independence."
+   }
+  ]
+ },
+ "Sultanato meriní": {
+  "resumen": "Estado de los benimerines, una dinastía bereber que gobernó Marruecos desde el siglo XIII, con capital en Fez. Acabó con los almohades en 1269. Sus sultanes cruzaron varias veces el estrecho para ayudar a los musulmanes de la península ibérica. La derrota del Salado, en 1340, puso fin a esas campañas.",
+  "summary": "The state of the Marinids, a Berber dynasty that ruled Morocco from the 13th century, with its capital at Fez. It ended the Almohads in 1269. Its sultans crossed the strait several times to help the Muslims of the Iberian Peninsula. The defeat of the Salado in 1340 put an end to those campaigns.",
+  "historia": {
+   "origen": "Los benimerines eran nómadas del borde del Sáhara. Aprovecharon la debilidad de los almohades para instalarse en los valles del norte de Marruecos. Conquistaron una ciudad tras otra y tomaron Marrakech en 1269.",
+   "gobierno": "El sultán Abu Yusuf Yaqub luchó en la península a finales del siglo XIII. Los benimerines disputaron al mismo tiempo Tremecén a la dinastía vecina. Abul Hasan la ocupó en 1337 y llegó con sus tropas hasta Túnez.",
+   "desenlace": "Castilla y Portugal vencieron juntos a Abul Hasan junto al río Salado. El imperio africano se deshizo poco después. Una familia emparentada, los watasíes, ocupó el poder en el siglo XV."
+  },
+  "history": {
+   "origen": "The Marinids were nomads from the edge of the Sahara. They took advantage of the weakness of the Almohads to settle in the valleys of northern Morocco. They conquered one city after another and took Marrakesh in 1269.",
+   "gobierno": "Sultan Abu Yusuf Yaqub fought in the peninsula at the end of the 13th century. At the same time the Marinids disputed Tlemcen with the neighbouring dynasty. Abul Hasan occupied it in 1337 and reached Tunis with his troops.",
+   "desenlace": "Castile and Portugal together defeated Abul Hasan by the river Salado. The African empire broke up soon afterwards. A related family, the Wattasids, took power in the 15th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1269,
+    "texto": "Los benimerines toman Marrakech y acaban con el imperio almohade.",
+    "text": "The Marinids take Marrakesh and put an end to the Almohad empire."
+   },
+   {
+    "anio": 1333,
+    "texto": "El ejército benimerín recupera Gibraltar a los castellanos.",
+    "text": "The Marinid army recovers Gibraltar from the Castilians."
+   },
+   {
+    "anio": 1337,
+    "texto": "El sultán Abul Hasan conquista la ciudad de Tremecén.",
+    "text": "Sultan Abul Hasan conquers the city of Tlemcen."
+   },
+   {
+    "anio": 1340,
+    "texto": "Castilla y Portugal derrotan al sultán junto al río Salado, cerca de Tarifa.",
+    "text": "Castile and Portugal defeat the sultan by the river Salado, near Tarifa."
+   }
+  ]
+ },
+ "Beylicato de Karaman": {
+  "resumen": "Principado turco del sur de Anatolia, con sedes en Karaman y en Konya. Fue el más fuerte de los Estados que nacieron al hundirse el sultanato selyúcida. Durante siglo y medio fue el gran rival de los otomanos en Asia Menor. Mehmed II lo conquistó en 1468.",
+  "summary": "A Turkish principality in southern Anatolia, with seats at Karaman and Konya. It was the strongest of the states that arose when the Seljuk sultanate collapsed. For a century and a half it was the great rival of the Ottomans in Asia Minor. Mehmed II conquered it in 1468.",
+  "historia": {
+   "origen": "La ciudad de Karaman es la antigua Laranda, al norte de los montes Tauro. Una familia turcomana la hizo capital de sus dominios en el siglo XIII. Los mongoles debilitaban entonces a los sultanes selyúcidas de Konya.",
+   "gobierno": "Los príncipes de Karaman ocuparon también Konya, la antigua capital de los sultanes. Construyeron mezquitas, tumbas y escuelas en las dos ciudades. Los otomanos empezaron a amenazarlos a finales del siglo XIV.",
+   "desenlace": "El sultán Bayaceto I conquistó el país en la década de 1390. La victoria de Tamerlán en Ankara permitió recuperarlo en 1402. Las luchas entre los herederos facilitaron la conquista definitiva de Mehmed II."
+  },
+  "history": {
+   "origen": "The city of Karaman is ancient Laranda, north of the Taurus mountains. A Turkmen family made it the capital of its dominions in the 13th century. The Mongols were then weakening the Seljuk sultans of Konya.",
+   "gobierno": "The princes of Karaman also occupied Konya, the old capital of the sultans. They built mosques, tombs and schools in both cities. The Ottomans began to threaten them at the end of the 14th century.",
+   "desenlace": "Sultan Bayezid I conquered the country in the 1390s. The victory of Tamerlane at Ankara allowed it to be recovered in 1402. The struggles between the heirs made the final conquest by Mehmed II easier."
+  },
+  "evolucion": [
+   {
+    "anio": 1391,
+    "texto": "El sultán otomano Bayaceto I somete a los príncipes de Karaman.",
+    "text": "The Ottoman sultan Bayezid I subdues the princes of Karaman."
+   },
+   {
+    "anio": 1397,
+    "texto": "Los otomanos ocupan todo el principado y su capital.",
+    "text": "The Ottomans occupy the whole principality and its capital."
+   },
+   {
+    "anio": 1402,
+    "texto": "El Estado renace tras la victoria de Tamerlán en Ankara.",
+    "text": "The state is reborn after the victory of Tamerlane at Ankara."
+   },
+   {
+    "anio": 1468,
+    "texto": "Mehmed II aprovecha una disputa familiar y conquista Karaman.",
+    "text": "Mehmed II takes advantage of a family dispute and conquers Karaman."
+   },
+   {
+    "anio": 1486,
+    "texto": "El sultán Bayaceto II incorpora la región a su imperio de manera definitiva.",
+    "text": "Sultan Bayezid II annexes the region to his empire for good."
+   }
+  ]
+ },
+ "Kanato de Siberia": {
+  "resumen": "Kanato tártaro de Siberia occidental, entre los ríos Tobol e Irtish. Nació de los restos de la Horda de Oro. Su capital, Isker, se llamaba también Sibir, y de ahí viene el nombre de toda Siberia. Los cosacos de Yermak derrotaron al kan Kuchum en 1581 y abrieron el camino a los rusos.",
+  "summary": "A Tatar khanate in western Siberia, between the rivers Tobol and Irtysh. It grew out of the remains of the Golden Horde. Its capital, Isker, was also called Sibir, and the name of all Siberia comes from it. The Cossacks of Yermak defeated Khan Kuchum in 1581 and opened the way for the Russians.",
+  "historia": {
+   "origen": "Los rusos llegaron al norte del Obi en el siglo XI, atraídos por las pieles. Los tártaros dominaban las tierras más al sur. Las campañas de 1499 a 1502 llevaron por primera vez al ejército de Moscú al otro lado de los Urales.",
+   "gobierno": "Iván IV conquistó Kazán y Astracán a mediados del siglo XVI. La familia de comerciantes Stróganov recibió tierras junto a los Urales y organizó su propia defensa contra los tártaros de Siberia.",
+   "desenlace": "Los Stróganov enviaron al cosaco Yermak contra el kan Kuchum. La capital cayó en 1581. Los rusos fundaron después las fortalezas de Tiumén y Tobolsk, y en pocas décadas avanzaron hasta el Pacífico."
+  },
+  "history": {
+   "origen": "The Russians reached the north of the Ob in the 11th century, attracted by furs. The Tatars controlled the lands farther south. The campaigns of 1499 to 1502 took the army of Moscow beyond the Urals for the first time.",
+   "gobierno": "Ivan IV conquered Kazan and Astrakhan in the middle of the 16th century. The Stroganov merchant family received lands beside the Urals and organised its own defence against the Tatars of Siberia.",
+   "desenlace": "The Stroganovs sent the Cossack Yermak against Khan Kuchum. The capital fell in 1581. The Russians then founded the fortresses of Tyumen and Tobolsk, and in a few decades they advanced to the Pacific."
+  },
+  "evolucion": [
+   {
+    "anio": 1499,
+    "texto": "Moscú inicia una campaña contra los pueblos del norte de los Urales.",
+    "text": "Moscow begins a campaign against the peoples of the northern Urals."
+   },
+   {
+    "anio": 1581,
+    "texto": "El cosaco Yermak toma Isker, la capital del kan Kuchum.",
+    "text": "The Cossack Yermak takes Isker, the capital of Khan Kuchum."
+   },
+   {
+    "anio": 1586,
+    "texto": "Los rusos fundan Tiumén, su primera fortaleza en Siberia.",
+    "text": "The Russians found Tyumen, their first fortress in Siberia."
+   },
+   {
+    "anio": 1587,
+    "texto": "Los rusos levantan Tobolsk cerca de la antigua capital tártara.",
+    "text": "The Russians build Tobolsk near the old Tatar capital."
+   }
+  ]
+ },
+ "Kanato calmuco": {
+  "resumen": "Estado de los calmucos, un pueblo mongol y budista, en las estepas del bajo Volga. Llegaron desde Asia central a comienzos del siglo XVII. Fueron aliados de los zares, que limitaron cada vez más su libertad. La mayoría volvió a Asia en 1771, y casi todos murieron en el camino.",
+  "summary": "A state of the Kalmyks, a Mongol and Buddhist people, in the steppes of the lower Volga. They came from Central Asia at the beginning of the 17th century. They were allies of the tsars, who limited their freedom more and more. The majority returned to Asia in 1771, and most died on the way.",
+  "historia": {
+   "origen": "Los calmucos son mongoles occidentales, u oirates, originarios de Yungaria. Las tribus de los torgutes y los derbetes se instalaron entre el Volga y el Don. Eran pastores nómadas, famosos por sus caballos.",
+   "gobierno": "Formaron un Estado en 1664, con un kan reconocido por los rusos. Vivían en tiendas, en grupos de diez o doce familias. Vendían ganado en las ciudades del Volga y conservaron la religión de los lamas.",
+   "desenlace": "Los colonos rusos ocuparon los pastos en el siglo XVIII, y el gobierno redujo la autoridad del kan. Ubashi dirigió en 1771 el regreso hacia Yungaria. Rusia suprimió el kanato y gobernó a los que se quedaron."
+  },
+  "history": {
+   "origen": "The Kalmyks are western Mongols, or Oirats, originally from Dzungaria. The Torgut and Derbet tribes settled between the Volga and the Don. They were nomadic herders, famous for their horses.",
+   "gobierno": "They formed a state in 1664, with a khan recognised by the Russians. They lived in tents, in groups of ten or twelve families. They sold livestock in the towns of the Volga and kept the religion of the lamas.",
+   "desenlace": "Russian settlers occupied the pastures in the 18th century, and the government reduced the authority of the khan. Ubashi led the return to Dzungaria in 1771. Russia abolished the khanate and ruled those who stayed."
+  },
+  "evolucion": [
+   {
+    "anio": 1630,
+    "texto": "Por estos años, los calmucos ocupan ya las estepas del mar Caspio.",
+    "text": "By about this time, the Kalmyks already occupy the Caspian steppes."
+   },
+   {
+    "anio": 1664,
+    "texto": "Las tribus calmucas forman un Estado en las estepas del bajo Volga.",
+    "text": "The Kalmyk tribes form a state in the steppes of the lower Volga."
+   },
+   {
+    "anio": 1671,
+    "texto": "Muchos calmucos participan en la rebelión de Stenka Razin.",
+    "text": "Many Kalmyks take part in the rebellion of Stenka Razin."
+   },
+   {
+    "anio": 1771,
+    "texto": "El kan Ubashi dirige el regreso a Asia, y Rusia suprime el kanato.",
+    "text": "Khan Ubashi leads the return to Asia, and Russia abolishes the khanate."
+   }
+  ]
+ },
+ "Ejército cosaco del Don": {
+  "resumen": "Comunidad de cosacos que vivía en las orillas del Don y se gobernaba sola. Nació en el siglo XVI con campesinos que huían de la servidumbre. Elegía a sus jefes en asamblea. Atacó a turcos y tártaros, sirvió a los zares y perdió poco a poco su independencia.",
+  "summary": "A community of Cossacks that lived on the banks of the Don and governed itself. It arose in the 16th century from peasants fleeing serfdom. It chose its leaders in an assembly. It attacked Turks and Tatars, served the tsars and gradually lost its independence.",
+  "historia": {
+   "origen": "La Horda de Oro se deshizo en el siglo XV y dejó casi vacías las estepas del sur. Muchos campesinos rusos huyeron hacia ellas. En la segunda mitad del siglo XVI ya había pueblos cosacos en todo el curso del Don.",
+   "gobierno": "Una asamblea elegía al atamán, el jefe de todos. La capital estuvo primero en Razdory y después en Cherkassk. Los zares les enviaban dinero, trigo y pólvora, aunque decían a los turcos que no les obedecían.",
+   "desenlace": "Los cosacos tomaron la fortaleza turca de Azov en 1637. Resistieron un gran asedio en 1641 y tuvieron que abandonarla al año siguiente. Stenka Razin, un cosaco del Don, dirigió una rebelión. Los zares sometieron a todos en el siglo XVIII."
+  },
+  "history": {
+   "origen": "The Golden Horde broke up in the 15th century and left the southern steppes almost empty. Many Russian peasants fled to them. In the second half of the 16th century there were already Cossack villages along the whole course of the Don.",
+   "gobierno": "An assembly chose the ataman, the leader of all. The capital was first at Razdory and then at Cherkassk. The tsars sent them money, grain and gunpowder, although they told the Turks that they did not obey them.",
+   "desenlace": "The Cossacks took the Turkish fortress of Azov in 1637. They withstood a great siege in 1641 and had to abandon it the following year. Stenka Razin, a Don Cossack, led a rebellion. The tsars subdued them all in the 18th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1637,
+    "texto": "Los cosacos del Don conquistan a los turcos la fortaleza de Azov.",
+    "text": "The Don Cossacks conquer the fortress of Azov from the Turks."
+   },
+   {
+    "anio": 1641,
+    "texto": "Los cosacos resisten en Azov el asedio de un enorme ejército turco.",
+    "text": "The Cossacks withstand at Azov the siege of a huge Turkish army."
+   },
+   {
+    "anio": 1642,
+    "texto": "Sin ayuda de Moscú, los cosacos abandonan la fortaleza.",
+    "text": "Without help from Moscow, the Cossacks abandon the fortress."
+   },
+   {
+    "anio": 1671,
+    "texto": "Los rusos ejecutan a Stenka Razin y acaban con su rebelión.",
+    "text": "The Russians execute Stenka Razin and end his rebellion."
+   }
+  ]
+ },
+ "Ejército Zaporogo": {
+  "resumen": "Comunidad de cosacos ucranianos establecida en las islas del Dniéper, más allá de los rápidos. Su campamento se llamaba Sich. Todos los cargos se elegían en asamblea. Luchó contra tártaros, turcos y polacos, y Catalina II de Rusia ordenó destruirla en 1775.",
+  "summary": "A community of Ukrainian Cossacks established on the islands of the Dnieper, beyond the rapids. Its camp was called the Sich. All offices were elected in an assembly. It fought against Tatars, Turks and Poles, and Catherine II of Russia ordered its destruction in 1775.",
+  "historia": {
+   "origen": "Campesinos de Ucrania se refugiaron en el siglo XVI en las islas del Dniéper, difíciles de atacar. «Zaporogo» quiere decir «de más allá de los rápidos». Vivían de la pesca, la caza y las incursiones por el mar Negro.",
+   "gobierno": "La región pasó a Polonia en 1569. El rey tomó a su servicio a una parte de los cosacos, inscritos en una lista, y quiso devolver a los demás al trabajo del campo. Esa medida provocó muchas revueltas.",
+   "desenlace": "El atamán Bohdán Jmelnitski dirigió la gran rebelión de 1648. Los zares protegieron después a los zaporogos, pero no toleraban su autonomía. Las tropas rusas arrasaron el campamento en 1775 y llevaron más tarde a muchos al Kubán."
+  },
+  "history": {
+   "origen": "Peasants from Ukraine took refuge in the 16th century on the islands of the Dnieper, which were hard to attack. “Zaporozhian” means “from beyond the rapids”. They lived from fishing, hunting and raids across the Black Sea.",
+   "gobierno": "The region passed to Poland in 1569. The king took part of the Cossacks into his service, entered on a list, and wanted to return the rest to work in the fields. That measure caused many revolts.",
+   "desenlace": "The hetman Bohdan Khmelnytsky led the great rebellion of 1648. The tsars later protected the Zaporozhians, but did not tolerate their autonomy. Russian troops razed the camp in 1775 and later took many of them to the Kuban."
+  },
+  "evolucion": [
+   {
+    "anio": 1569,
+    "texto": "La Unión de Lublin pone el Dniéper medio bajo el poder de Polonia.",
+    "text": "The Union of Lublin places the middle Dnieper under the power of Poland."
+   },
+   {
+    "anio": 1648,
+    "texto": "Bohdán Jmelnitski encabeza la rebelión de los cosacos contra Polonia.",
+    "text": "Bohdan Khmelnytsky heads the rebellion of the Cossacks against Poland."
+   },
+   {
+    "anio": 1654,
+    "texto": "Los cosacos aceptan la protección del zar de Rusia en Pereyáslav.",
+    "text": "The Cossacks accept the protection of the tsar of Russia at Pereiaslav."
+   },
+   {
+    "anio": 1775,
+    "texto": "Las tropas de Catalina II destruyen el campamento de los zaporogos.",
+    "text": "The troops of Catherine II destroy the camp of the Zaporozhians."
+   },
+   {
+    "anio": 1792,
+    "texto": "Parte de los cosacos recibe tierras en la región del Kubán.",
+    "text": "Part of the Cossacks receives lands in the Kuban region."
+   }
+  ]
+ },
+ "Hetmanato cosaco": {
+  "resumen": "Estado de los cosacos en Ucrania, dirigido por un jefe elegido, el hetmán. Nació de la rebelión contra Polonia que empezó en 1648. Aceptó la protección de los zares en 1654. Se dividió entre Rusia y Polonia, y Catalina II de Rusia suprimió el cargo de hetmán en 1764.",
+  "summary": "The state of the Cossacks in Ukraine, led by an elected chief, the hetman. It arose from the rebellion against Poland that began in 1648. It accepted the protection of the tsars in 1654. It was divided between Russia and Poland, and Catherine II of Russia abolished the office of hetman in 1764.",
+  "historia": {
+   "origen": "Los reyes de Polonia querían reducir el número y los derechos de los cosacos. Bohdán Jmelnitski los sublevó en 1648 con el apoyo de los campesinos. La guerra duró seis años y separó a Ucrania de Polonia.",
+   "gobierno": "El país se organizó en regimientos y centurias, que eran también sus distritos. La asamblea elegía al hetmán. El pacto de Pereyáslav puso el Estado bajo la autoridad de Moscú, con sus propias leyes.",
+   "desenlace": "Polonia, Rusia y Turquía se disputaron Ucrania en la segunda mitad del siglo XVII. Rusia conservó la orilla izquierda del Dniéper. Los zares recortaron la autonomía, y los regimientos cosacos desaparecieron en tiempos de Catalina II."
+  },
+  "history": {
+   "origen": "The kings of Poland wanted to reduce the number and the rights of the Cossacks. Bohdan Khmelnytsky raised them in revolt in 1648 with the support of the peasants. The war lasted six years and separated Ukraine from Poland.",
+   "gobierno": "The country was organised in regiments and companies, which were also its districts. The assembly elected the hetman. The pact of Pereiaslav placed the state under the authority of Moscow, with its own laws.",
+   "desenlace": "Poland, Russia and Turkey disputed Ukraine in the second half of the 17th century. Russia kept the left bank of the Dnieper. The tsars cut back its autonomy, and the Cossack regiments disappeared in the time of Catherine II."
+  },
+  "evolucion": [
+   {
+    "anio": 1648,
+    "texto": "Bohdán Jmelnitski inicia la rebelión que dará origen al Estado cosaco.",
+    "text": "Bohdan Khmelnytsky begins the rebellion that will give rise to the Cossack state."
+   },
+   {
+    "anio": 1654,
+    "texto": "El pacto de Pereyáslav une la Ucrania cosaca a los dominios del zar.",
+    "text": "The pact of Pereiaslav joins Cossack Ukraine to the dominions of the tsar."
+   },
+   {
+    "anio": 1667,
+    "texto": "Rusia y Polonia se reparten Ucrania a lo largo del río Dniéper.",
+    "text": "Russia and Poland divide Ukraine along the river Dnieper."
+   },
+   {
+    "anio": 1764,
+    "texto": "Catalina II de Rusia suprime el cargo de hetmán.",
+    "text": "Catherine II of Russia abolishes the office of hetman."
+   }
+  ]
+ },
+ "Tierras de Samogitia": {
+  "conEnlace": [
+   "VYTAUTASLIT"
+  ],
+  "resumen": "Región del oeste de Lituania, llamada Žemaitija en lituano. Separaba las tierras de la Orden Teutónica en Prusia de las de Livonia, y por eso los caballeros quisieron conquistarla. Fue una de las últimas regiones paganas de Europa. Volvió a Lituania en 1411, después de la batalla de Grunwald.",
+  "summary": "A region of western Lithuania, called Žemaitija in Lithuanian. It separated the lands of the Teutonic Order in Prussia from those in Livonia, and for that reason the knights wanted to conquer it. It was one of the last pagan regions of Europe. It returned to Lithuania in 1411, after the battle of Grunwald.",
+  "historia": {
+   "origen": "Samogitia se unió a Lituania en tiempos de Mindaugas, a mediados del siglo XIII. Sus guerreros vencieron en 1260 a la Orden Teutónica. Esa victoria frenó durante mucho tiempo el avance de los caballeros.",
+   "gobierno": "La región fue el centro de la guerra entre Lituania y la Orden. El gran duque Jogaila la cedió a los caballeros en 1382, y Vytautas confirmó más tarde esa entrega. Los samogitios se rebelaron varias veces.",
+   "desenlace": "La derrota de la Orden en Grunwald permitió recuperar el país. Samogitia siguió la suerte de Polonia y Lituania hasta 1795, cuando pasó a Rusia."
+  },
+  "history": {
+   "origen": "Samogitia joined Lithuania in the time of Mindaugas, in the middle of the 13th century. Its warriors defeated the Teutonic Order in 1260. That victory held back the advance of the knights for a long time.",
+   "gobierno": "The region was the centre of the war between Lithuania and the Order. Grand Duke Jogaila ceded it to the knights in 1382, and Vytautas later confirmed that cession. The Samogitians rebelled several times.",
+   "desenlace": "The defeat of the Order at Grunwald allowed the country to be recovered. Samogitia followed the fate of Poland and Lithuania until 1795, when it passed to Russia."
+  },
+  "evolucion": [
+   {
+    "anio": 1260,
+    "texto": "Los samogitios derrotan a la Orden Teutónica en la batalla de Durbe.",
+    "text": "The Samogitians defeat the Teutonic Order at the battle of Durbe."
+   },
+   {
+    "anio": 1382,
+    "texto": "Lituania cede Samogitia a los caballeros de la Orden Teutónica.",
+    "text": "Lithuania cedes Samogitia to the knights of the Teutonic Order."
+   },
+   {
+    "anio": 1411,
+    "texto": "La paz de Thorn, firmada tras la batalla de Grunwald, devuelve la región a Lituania.",
+    "text": "The Peace of Thorn, signed after the battle of Grunwald, returns the region to Lithuania."
+   },
+   {
+    "anio": 1795,
+    "texto": "Samogitia pasa a Rusia en el último reparto de Polonia y Lituania.",
+    "text": "Samogitia passes to Russia in the last partition of Poland and Lithuania."
+   }
+  ]
+ },
+ "Confederación cumana": {
+  "conEnlace": [
+   "BELA4"
+  ],
+  "resumen": "Conjunto de tribus turcas nómadas que dominó las estepas al norte del mar Negro entre los siglos XI y XIII. Los rusos los llamaban polovtsianos y los árabes, kipchak. Atacaron la Rus y sirvieron a muchos reyes como jinetes. Los mongoles los derrotaron, y muchos huyeron a Hungría.",
+  "summary": "A group of nomadic Turkic tribes that controlled the steppes north of the Black Sea between the 11th and 13th centuries. The Russians called them Polovtsians and the Arabs Kipchaks. They attacked Rus and served many kings as horsemen. The Mongols defeated them, and many fled to Hungary.",
+  "historia": {
+   "origen": "Los cumanos llegaron desde las orillas del Irtish en el siglo XI. Ocuparon las estepas del Don y del Dniéper y empujaron a otros pueblos hacia el oeste. El rey Ladislao I de Hungría los rechazó en 1091.",
+   "gobierno": "No tuvieron un rey común. Cada grupo seguía a su propio jefe y pastoreaba sus rebaños por la estepa. Saqueaban las tierras de Kiev, pero también se casaban con los príncipes rusos y comerciaban en Crimea.",
+   "desenlace": "Los mongoles vencieron a cumanos y rusos en 1223, junto al río Kalka, y conquistaron la estepa quince años después. Béla IV de Hungría acogió a siete tribus a orillas del Tisza. Otros se instalaron en Bulgaria y Asia Menor."
+  },
+  "history": {
+   "origen": "The Cumans came from the banks of the Irtysh in the 11th century. They occupied the steppes of the Don and the Dnieper and pushed other peoples westwards. King Ladislaus I of Hungary drove them back in 1091.",
+   "gobierno": "They had no common king. Each group followed its own chief and grazed its herds across the steppe. They plundered the lands of Kiev, but also married into the Russian princely families and traded in Crimea.",
+   "desenlace": "The Mongols defeated Cumans and Russians in 1223, by the river Kalka, and conquered the steppe fifteen years later. Béla IV of Hungary took in seven tribes on the banks of the Tisza. Others settled in Bulgaria and Asia Minor."
+  },
+  "evolucion": [
+   {
+    "anio": 1091,
+    "texto": "El rey Ladislao I vence a los cumanos que habían invadido Hungría.",
+    "text": "King Ladislaus I defeats the Cumans who had invaded Hungary."
+   },
+   {
+    "anio": 1223,
+    "texto": "Los mongoles derrotan a cumanos y rusos junto al río Kalka.",
+    "text": "The Mongols defeat Cumans and Russians by the river Kalka."
+   },
+   {
+    "anio": 1238,
+    "texto": "La conquista mongola de la estepa obliga a huir a muchas tribus.",
+    "text": "The Mongol conquest of the steppe forces many tribes to flee."
+   },
+   {
+    "anio": 1239,
+    "texto": "Béla IV permite a siete tribus cumanas instalarse en Hungría.",
+    "text": "Béla IV allows seven Cuman tribes to settle in Hungary."
+   }
+  ]
+ }
+}
