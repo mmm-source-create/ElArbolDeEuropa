@@ -34,6 +34,6 @@ test('8.4.0: los textos de casas y territorios enlazan la primera mención', () 
   assert.match(generator, /data\.enlaces = found/);
   assert.match(generator, /\[data\.resumen, data\.origen, data\.trayectoria, data\.legado\]/);
   assert.match(read('src/features/public/DynastyPage.jsx'), /linkedParts\(\[d\?\.resumen\|\|'',d\?\.origen,d\?\.trayectoria,d\?\.legado\],d\?\.enlaces\)/);
-  assert.match(read('src/features/public/TerritoryPage.jsx'), /linkedParts\(\[t\?\.resumen\|\|'',\.\.\.\(t\?\.evolucion\|\|\[\]\)\.map\(e=>e\.texto\)\],t\?\.enlaces\)/);
+  assert.match(read('src/features/public/TerritoryPage.jsx'), /linkedParts\(territoryTexts\(t\),t\?\.enlaces\)/);
   assert.match(read('src/features/english/EnglishEntity.jsx'), /<LinkedText parts=\{historyParts\[title\]\}\/>/);
 });
