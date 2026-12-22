@@ -116,6 +116,7 @@ const TERRITORIOS_BASE = Object.freeze({
   },
   "Aragón": {
     "clase": "reino",
+    "titulosDeGobierno": ["Príncipe"],
     "naturaleza": "entidad",
     "componentes": [],
     "pertenencias": [

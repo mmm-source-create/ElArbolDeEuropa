@@ -55,7 +55,8 @@ test('every partition cell remains attributed in every year through 1800, with m
 });
 test('the medieval inventory distinguishes birth, effective government, later titles and family associations',()=>{
  const inv=earlyPeopleInventory(PERSONAS);assert.ok(inv.length>=210);assert.equal(new Set(inv.map(p=>p.id)).size,inv.length); // 8.8.0: Dirk van Are, bishop of Utrecht. 7.14.0: Hildegard of Bingen. 7.10.0: Ermesinde of Luxembourg. 7.8.0: Władysław Odonic and Konrad I of Masovia. 7.7.0: Valdemar I, Sophia of Minsk and Dagmar of Bohemia. 6.5.5: five rulers of Desmond, Toulouse and Egypt. 6.4.1: three additional profiles before 1200 and the Brandenburg mandate. 6.4.6: Beatrice I of Burgundy. 6.5.1: Henry VI. 6.5.2: Constance I of Sicily.
- assert.equal(inv[0].birth,930); // lote 991: Mieszko I (born 920/930) opens the inventory.const louis=inv.find(p=>p.id==='LUIS6FRA');assert(louis.governments.some(g=>g.territory==='Francia'&&g.from===1108));
+ assert.equal(inv[0].birth,840); // lote 978: Wilfred the Hairy opens the inventory (before him, lote 991: Mieszko I).
+ const louis=inv.find(p=>p.id==='LUIS6FRA');assert(louis.governments.some(g=>g.territory==='Francia'&&g.from===1108));
  const family=inv.find(p=>p.id==='EDUVKYB');assert.equal(family.governments.length,0);assert(family.familyAssociations.includes('Habsburgo'));
  assert.ok(new Set(inv.flatMap(p=>p.governments.map(g=>g.territory))).size>=73); // 9.0.0: a floor.
  const barbarossa=inv.find(p=>p.id==='FED1BARBARROJA');assert.equal(barbarossa.birth,1122);assert(barbarossa.governments.some(g=>g.territory==='Sacro Imperio'&&g.from===1155&&g.through===1190));

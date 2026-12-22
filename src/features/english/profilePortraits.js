@@ -3,6 +3,7 @@ import {PORTRAITS_V11B_EN} from './portraitsV11b.js';
 import {PORTRAITS_V12_EN} from './portraitsV12.js';
 import {PORTRAITS_V13_EN} from './portraitsV13.js';
 import {PORTRAITS_V14_EN} from './portraitsV14.js';
+import {PORTRAITS_CASAS_EN} from './portraitsCasas.js';
 import {PORTRAITS_PRE_V10_EN} from './portraitsPreV10.js';
 import {PORTRAITS_MATEJKO_EN} from './portraitsMatejko.js';
 import {PORTRAITS_830_EN} from './portraits830.js';
@@ -128,5 +129,6 @@ export const ENGLISH_PROFILE_PORTRAITS = {
  ...PORTRAITS_V12_EN,
  ...PORTRAITS_V13_EN,
  ...PORTRAITS_V14_EN,
+ ...PORTRAITS_CASAS_EN,
  ...PORTRAITS_MATEJKO_EN,
 };

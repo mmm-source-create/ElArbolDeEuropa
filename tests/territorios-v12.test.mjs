@@ -44,8 +44,10 @@ test('the page data carry the history, its links and the map', () => {
   assert.deepEqual(poland.historia, FICHAS_TERRITORIOS.Polonia.historia);
   assert.ok(poland.enlaces.some(link => link.p.startsWith('/es/persona/')));
   assert.equal(poland.situacion.caja.length, 4);
-  // A person the database lacks does not borrow the link of a namesake.
-  assert.ok(!meta('Condado de Barcelona').enlaces.some(link => link.t.includes('Ramón Berenguer')));
+  // A count of Barcelona does not borrow the link of his namesake in Provence (lote 978 added both).
+  const counts = meta('Condado de Barcelona').enlaces.filter(link => link.t.startsWith('Ramón Berenguer'));
+  assert.ok(counts.length >= 3);
+  for (const link of counts) assert.match(link.p, /-de-barcelona$/, link.t);
   const english = JSON.parse(fs.readFileSync('public/english-meta/territory-poland.json', 'utf8'));
   assert.deepEqual(english.historia, FICHAS_TERRITORIOS.Polonia.history);
   assert.equal(english.evolucion.length, poland.evolucion.length);
