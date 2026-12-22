@@ -1,0 +1,839 @@
+{
+ "Aquitania": {
+  "resumen": "Gran ducado del suroeste de Francia, entre el Loira y los Pirineos. Fue provincia romana, reino carolingio y ducado de los condes de Poitiers. Leonor de Aquitania lo llevó en 1152 a la familia de los reyes de Inglaterra. Ingleses y franceses lucharon por él durante tres siglos, hasta 1453.",
+  "summary": "A great duchy in south-western France, between the Loire and the Pyrenees. It was a Roman province, a Carolingian kingdom and a duchy of the counts of Poitiers. Eleanor of Aquitaine brought it in 1152 to the family of the kings of England. The English and the French fought over it for three centuries, until 1453.",
+  "historia": {
+   "origen": "Roma organizó aquí una provincia, y los visigodos ocuparon el país en el siglo V. Los francos lo conquistaron después. Carlomagno creó en 778 un reino de Aquitania para su hijo Luis, que duró un siglo. El ducado posterior quedó en manos de los condes de Poitiers, que lo gobernaron durante casi trescientos años y añadieron Gascuña en el siglo XI.",
+   "gobierno": "El duque Guillermo IX fue uno de los primeros poetas en lengua provenzal. Su nieta, Leonor de Aquitania, heredó el país en 1137 y se casó con el rey de Francia. El matrimonio fue anulado en 1152, y Leonor se casó con el futuro Enrique II de Inglaterra. Su hijo Ricardo I de Inglaterra gobernó el ducado antes de ser rey. Desde el siglo XIII se usó más el nombre de Guyena para las tierras que seguían siendo inglesas.",
+   "desenlace": "Los reyes de Inglaterra tenían el ducado como vasallos del rey de Francia, y esa dependencia causó guerras continuas. Eduardo III de Inglaterra se lo dio a su hijo, Eduardo de Woodstock, que tuvo su corte en Burdeos. Los franceses avanzaron después durante la guerra de los Cien Años. La derrota inglesa en Castillon, en 1453, entregó Burdeos y todo el país a Carlos VII de Francia."
+  },
+  "history": {
+   "origen": "Rome organised a province here, and the Visigoths occupied the country in the 5th century. The Franks later conquered it. In 778 Charlemagne created a kingdom of Aquitaine for his son Louis, which lasted a century. The later duchy fell to the counts of Poitiers, who ruled it for almost three hundred years and added Gascony in the 11th century.",
+   "gobierno": "Duke William IX was one of the first poets in the Provençal language. His granddaughter, Eleanor of Aquitaine, inherited the country in 1137 and married the king of France. The marriage was annulled in 1152, and Eleanor married the future Henry II of England. Her son Richard I of England ruled the duchy before he was king. From the 13th century the name Guyenne was more often used for the lands that remained English.",
+   "desenlace": "The kings of England held the duchy as vassals of the king of France, and that dependence caused continual wars. Edward III of England gave it to his son, Edward of Woodstock, who held his court at Bordeaux. The French later advanced during the Hundred Years' War. The English defeat at Castillon in 1453 delivered Bordeaux and the whole country to Charles VII of France."
+  },
+  "evolucion": [
+   {
+    "anio": 778,
+    "texto": "Carlomagno crea el reino de Aquitania para su hijo Luis.",
+    "text": "Charlemagne creates the kingdom of Aquitaine for his son Louis."
+   },
+   {
+    "anio": 877,
+    "texto": "El reino vuelve a unirse a la corona de los francos occidentales.",
+    "text": "The kingdom is reunited with the crown of the West Franks."
+   },
+   {
+    "anio": 1137,
+    "texto": "Leonor de Aquitania hereda el ducado de su padre y se casa con el heredero de Francia.",
+    "text": "Eleanor of Aquitaine inherits the duchy from her father and marries the heir of France."
+   },
+   {
+    "anio": 1152,
+    "texto": "Leonor se casa con Enrique Plantagenet, que será rey de Inglaterra dos años después.",
+    "text": "Eleanor marries Henry Plantagenet, who will be king of England two years later."
+   },
+   {
+    "anio": 1204,
+    "texto": "Muere Leonor de Aquitania y hereda su hijo, Juan I de Inglaterra.",
+    "text": "Eleanor of Aquitaine dies and her son, John of England, inherits."
+   },
+   {
+    "anio": 1362,
+    "texto": "Eduardo III de Inglaterra entrega el gobierno a su hijo Eduardo de Woodstock.",
+    "text": "Edward III of England gives the government to his son Edward of Woodstock."
+   },
+   {
+    "anio": 1453,
+    "texto": "La batalla de Castillon termina con el dominio inglés en el suroeste de Francia.",
+    "text": "The battle of Castillon ends English rule in south-western France."
+   }
+  ]
+ },
+ "Bearne": {
+  "resumen": "Vizcondado de los Pirineos occidentales con leyes y asambleas propias. Sus señores actuaron como soberanos desde el siglo XI. Compartió gobernante con Foix desde 1290 y después con Navarra. Sus señores de la casa de Albret introdujeron el calvinismo. Luis XIII lo unió a Francia en 1620.",
+  "summary": "A viscounty of the western Pyrenees with laws and assemblies of its own. Its lords acted as sovereigns from the 11th century. It shared a ruler with Foix from 1290 and later with Navarre. Its lords of the house of Albret introduced Calvinism. Louis XIII joined it to France in 1620.",
+  "historia": {
+   "origen": "Los primeros vizcondes aparecen en el siglo X. En el siglo siguiente dejaron de rendir homenaje a los duques de Gascuña, acuñaban moneda y administraban justicia. Las relaciones con sus súbditos se regían por los fueros, que se fueron reuniendo en un cuerpo de leyes común a todo el país.",
+   "gobierno": "Gastón VII de Bearne luchó contra los ingleses, unificó el territorio y llevó la capital a Orthez. Su hija, Margarita de Bearne, se casó con Roger Bernardo III de Foix, y desde 1290 los dos países tuvieron el mismo señor. Gastón III de Foix, llamado Febo, mantuvo el Bearne neutral en la guerra de los Cien Años y reunió por primera vez a los estamentos. Después de su muerte, esas asambleas exigieron a Isabel de Foix-Castellbó que jurara sus derechos.",
+   "desenlace": "Catalina I de Navarra heredó el Bearne, Foix y Navarra, y se casó con un señor de Albret en 1484. Su nieta, Juana III de Navarra, prohibió el culto católico. Enrique IV de Francia, hijo de Juana, permitió de nuevo ese culto en 1599 y dejó al país su autonomía. Luis XIII de Francia la suprimió en 1620 y unió el Bearne a la Corona."
+  },
+  "history": {
+   "origen": "The first viscounts appear in the 10th century. In the following century they ceased to do homage to the dukes of Gascony, minted coin and administered justice. Relations with their subjects were governed by the fors, customary charters that were gradually gathered into one body of laws for the whole country.",
+   "gobierno": "Gaston VII of Béarn fought the English, unified the territory and moved the capital to Orthez. His daughter, Margaret of Béarn, married Roger Bernard III of Foix, and from 1290 the two countries had the same lord. Gaston III, Count of Foix, known as Phoebus, kept Béarn neutral in the Hundred Years' War and convened the estates for the first time. After his death those assemblies required Isabella of Foix-Castellbó to swear to their rights.",
+   "desenlace": "Catherine of Navarre inherited Béarn, Foix and Navarre, and married a lord of Albret in 1484. Her granddaughter, Joan III of Navarre, banned Catholic worship. Henry IV of France, Joan's son, allowed that worship again in 1599 and left the country its autonomy. Louis XIII of France abolished it in 1620 and joined Béarn to the Crown."
+  },
+  "evolucion": [
+   {
+    "anio": 1229,
+    "texto": "Gastón VII de Bearne sucede a su padre y extiende su autoridad a todo el país.",
+    "text": "Gaston VII of Béarn succeeds his father and extends his authority to the whole country."
+   },
+   {
+    "anio": 1290,
+    "texto": "Margarita de Bearne hereda el vizcondado, que se une a Foix por su matrimonio.",
+    "text": "Margaret of Béarn inherits the viscounty, which is joined to Foix by her marriage."
+   },
+   {
+    "anio": 1343,
+    "texto": "Gastón III de Foix empieza a gobernar el Bearne y mantiene en él una corte brillante.",
+    "text": "Gaston III, Count of Foix, begins to rule Béarn and keeps a brilliant court there."
+   },
+   {
+    "anio": 1391,
+    "texto": "Mateo de Foix, pariente de una rama menor, hereda las tierras de Gastón.",
+    "text": "Matthew of Foix, a relative from a junior branch, inherits Gaston's lands."
+   },
+   {
+    "anio": 1398,
+    "texto": "Isabel de Foix-Castellbó y su marido, Archambaud de Grailly, suceden a Mateo.",
+    "text": "Isabella of Foix-Castellbó and her husband, Archambaud of Grailly, succeed Matthew."
+   },
+   {
+    "anio": 1484,
+    "texto": "Catalina I de Navarra se casa con el heredero de Albret, elegido por las asambleas.",
+    "text": "Catherine of Navarre marries the heir of Albret, chosen by the assemblies."
+   },
+   {
+    "anio": 1599,
+    "texto": "Enrique IV de Francia restablece el culto católico en el país.",
+    "text": "Henry IV of France restores Catholic worship in the country."
+   },
+   {
+    "anio": 1620,
+    "texto": "Luis XIII de Francia une el Bearne a la Corona y suprime su autonomía.",
+    "text": "Louis XIII of France joins Béarn to the Crown and abolishes its autonomy."
+   }
+  ]
+ },
+ "Foix": {
+  "resumen": "Condado de los Pirineos centrales, en el valle del Ariège. Sus condes tomaron parte en la guerra contra los cátaros y después heredaron Bearne. Gastón III de Foix hizo de su corte una de las más famosas del siglo XIV. La familia llegó al trono de Navarra, y Enrique IV de Francia unió el condado a la Corona.",
+  "summary": "A county of the central Pyrenees, in the Ariège valley. Its counts took part in the war against the Cathars and later inherited Béarn. Gaston III, Count of Foix, made his court one of the most famous of the 14th century. The family came to the throne of Navarre, and Henry IV of France joined the county to the Crown.",
+  "historia": {
+   "origen": "El país formaba parte del condado de Carcasona. A comienzos del siglo XI se separó para una rama de la misma familia, que gobernaba desde el castillo de Foix. Raimundo Roger de Foix y Roger Bernardo II de Foix lucharon contra los cruzados que atacaron a los cátaros. Roger Bernardo se sometió al rey de Francia en 1229.",
+   "gobierno": "Roger Bernardo III de Foix se casó con Margarita de Bearne, y en 1290 los dos señoríos quedaron unidos. Gastón I de Foix y Gastón II de Foix se enfrentaron a los condes de Armagnac por esa herencia. Gastón III de Foix, llamado Febo, gobernó desde 1343 hasta 1391, supo mantenerse entre Francia e Inglaterra y reunió a poetas y músicos. Murió sin hijos legítimos.",
+   "desenlace": "La herencia pasó a Mateo de Foix y luego a Isabel de Foix-Castellbó, casada con Archambaud de Grailly. Su hijo Juan I de Foix añadió Bigorra en 1425. Gastón IV de Foix se casó con Leonor I de Navarra, y sus nietos Francisco Febo de Navarra y Catalina I de Navarra fueron reyes. El condado pasó después a los Albret y a los Borbones. Enrique IV de Francia lo incorporó a la Corona, aunque conservó sus asambleas hasta la Revolución."
+  },
+  "history": {
+   "origen": "The country was part of the county of Carcassonne. At the beginning of the 11th century it was separated for a branch of the same family, which ruled from the castle of Foix. Raymond Roger of Foix and Roger Bernard II of Foix fought the crusaders who attacked the Cathars. Roger Bernard submitted to the king of France in 1229.",
+   "gobierno": "Roger Bernard III of Foix married Margaret of Béarn, and in 1290 the two lordships were united. Gaston I of Foix and Gaston II of Foix faced the counts of Armagnac over that inheritance. Gaston III, Count of Foix, known as Phoebus, ruled from 1343 to 1391, managed to hold his ground between France and England and gathered poets and musicians. He died without legitimate children.",
+   "desenlace": "The inheritance passed to Matthew of Foix and then to Isabella of Foix-Castellbó, married to Archambaud of Grailly. Her son John I of Foix added Bigorre in 1425. Gaston IV of Foix married Eleanor of Navarre, and his grandchildren Francis Phoebus of Navarre and Catherine of Navarre were monarchs. The county later passed to the Albrets and the Bourbons. Henry IV of France incorporated it into the Crown, although it kept its assemblies until the Revolution."
+  },
+  "evolucion": [
+   {
+    "anio": 1012,
+    "texto": "El condado se separa de Carcasona para una rama de la misma familia.",
+    "text": "The county is separated from Carcassonne for a branch of the same family."
+   },
+   {
+    "anio": 1229,
+    "texto": "Roger Bernardo II de Foix se somete al rey de Francia al final de la guerra contra los cátaros.",
+    "text": "Roger Bernard II of Foix submits to the king of France at the end of the war against the Cathars."
+   },
+   {
+    "anio": 1290,
+    "texto": "La herencia de Margarita de Bearne une los dos señoríos.",
+    "text": "The inheritance of Margaret of Béarn unites the two lordships."
+   },
+   {
+    "anio": 1343,
+    "texto": "Gastón III de Foix, llamado Febo, sucede a su padre.",
+    "text": "Gaston III, Count of Foix, known as Phoebus, succeeds his father."
+   },
+   {
+    "anio": 1380,
+    "texto": "Muere el único hijo legítimo de Gastón y la herencia queda abierta.",
+    "text": "Gaston's only legitimate son dies and the inheritance is left open."
+   },
+   {
+    "anio": 1391,
+    "texto": "Mateo de Foix, de la rama de Castellbó, recibe las tierras de Gastón.",
+    "text": "Matthew of Foix, of the Castellbó branch, receives Gaston's lands."
+   },
+   {
+    "anio": 1398,
+    "texto": "Isabel de Foix-Castellbó sucede a su hermano junto con su marido, Archambaud de Grailly.",
+    "text": "Isabella of Foix-Castellbó succeeds her brother together with her husband, Archambaud of Grailly."
+   },
+   {
+    "anio": 1479,
+    "texto": "Francisco Febo de Navarra, conde de Foix, hereda el trono de Navarra.",
+    "text": "Francis Phoebus of Navarre, count of Foix, inherits the throne of Navarre."
+   },
+   {
+    "anio": 1484,
+    "texto": "Catalina I de Navarra se casa con Juan de Albret y une las dos familias.",
+    "text": "Catherine of Navarre marries John of Albret and joins the two families."
+   },
+   {
+    "anio": 1607,
+    "texto": "Enrique IV de Francia une definitivamente el condado a la Corona.",
+    "text": "Henry IV of France joins the county to the Crown for good."
+   }
+  ]
+ },
+ "Albret": {
+  "resumen": "Señorío de las Landas, en el suroeste de Francia, que dio nombre a una familia poderosa. Sus señores sirvieron primero a los ingleses y después a los reyes de Francia. Un matrimonio los llevó al trono de Navarra en 1484. Fue ducado en el siglo XVI y se unió a la Corona con Enrique IV de Francia.",
+  "summary": "A lordship of the Landes, in south-western France, that gave its name to a powerful family. Its lords first served the English and then the kings of France. A marriage brought them to the throne of Navarre in 1484. It was a duchy in the 16th century and was joined to the Crown under Henry IV of France.",
+  "historia": {
+   "origen": "La familia tomó el nombre de un castillo situado en el camino de Bayona a Burdeos. El primer señor conocido murió hacia 1060. Las tierras eran pobres, pero daban buenos soldados y protegían el paso hacia Burdeos. Los señores participaron en la primera cruzada y en la guerra contra los cátaros, y ampliaron sus dominios con Bazas y Tartas.",
+   "gobierno": "Los Albret se aliaron con los ingleses al comienzo de la guerra de los Cien Años y después apoyaron a Francia. Arnaud-Amanieu de Albret se casó con una princesa de la casa de Borbón. Carlos I de Albret fue condestable de Francia y murió en Azincourt en 1415. Carlos II de Albret ayudó a expulsar a los ingleses de Guyena y ordenó que las tierras pasaran enteras al hijo mayor.",
+   "desenlace": "El señorío alcanzó su mayor extensión con Alain I de Albret. Su hijo se casó en 1484 con Catalina I de Navarra y fue rey de Navarra. Enrique II de Navarra se casó con una hermana de Francisco I de Francia, y su hija, Juana III de Navarra, fue duquesa de Albret. Enrique IV de Francia, hijo de Juana, llevó estas tierras a la Corona. En 1651 se entregaron a la casa de Bouillon."
+  },
+  "history": {
+   "origen": "The family took its name from a castle on the road from Bayonne to Bordeaux. The first known lord died about 1060. The lands were poor, but they produced good soldiers and protected the way to Bordeaux. The lords took part in the First Crusade and in the war against the Cathars, and enlarged their dominions with Bazas and Tartas.",
+   "gobierno": "The Albrets allied with the English at the beginning of the Hundred Years' War and later supported France. Arnaud-Amanieu de Albret married a princess of the house of Bourbon. Charles I of Albret was constable of France and died at Agincourt in 1415. Charles II of Albret helped to drive the English out of Guyenne and ordered that the lands should pass whole to the eldest son.",
+   "desenlace": "The lordship reached its greatest extent under Alain I of Albret. His son married Catherine of Navarre in 1484 and became king of Navarre. Henry II of Navarre married a sister of Francis I of France, and their daughter, Joan III of Navarre, was duchess of Albret. Henry IV of France, Joan's son, brought these lands to the Crown. In 1651 they were given to the house of Bouillon."
+  },
+  "evolucion": [
+   {
+    "anio": 1368,
+    "texto": "Arnaud-Amanieu de Albret se casa con Margarita de Borbón y se acerca al rey de Francia.",
+    "text": "Arnaud-Amanieu de Albret marries Margaret of Bourbon and draws close to the king of France."
+   },
+   {
+    "anio": 1415,
+    "texto": "Carlos I de Albret muere en Azincourt y le sucede Carlos II de Albret.",
+    "text": "Charles I of Albret dies at Agincourt and Charles II of Albret succeeds him."
+   },
+   {
+    "anio": 1456,
+    "texto": "Carlos II de Albret prohíbe dividir o vender las tierras de la familia.",
+    "text": "Charles II of Albret forbids the division or sale of the family lands."
+   },
+   {
+    "anio": 1471,
+    "texto": "Alain I de Albret sucede a su abuelo Carlos II de Albret.",
+    "text": "Alain I of Albret succeeds his grandfather, Charles II of Albret."
+   },
+   {
+    "anio": 1484,
+    "texto": "El heredero de Albret se casa con Catalina I de Navarra y llega al trono de ese reino.",
+    "text": "The heir of Albret marries Catherine of Navarre and comes to the throne of that kingdom."
+   },
+   {
+    "anio": 1550,
+    "texto": "El rey de Francia eleva el señorío de Albret a ducado.",
+    "text": "The king of France raises the lordship of Albret to a duchy."
+   },
+   {
+    "anio": 1607,
+    "texto": "Enrique IV de Francia une sus tierras familiares a la Corona.",
+    "text": "Henry IV of France joins his family lands to the Crown."
+   },
+   {
+    "anio": 1651,
+    "texto": "El ducado se separa de la Corona y se entrega a la casa de Bouillon.",
+    "text": "The duchy is detached from the Crown and given to the house of Bouillon."
+   }
+  ]
+ },
+ "Condado de Bigorra": {
+  "resumen": "Condado de los Pirineos centrales con capital en Tarbes. Tuvo una de las recopilaciones de leyes más antiguas de Europa. La sucesión de la condesa Petronila, casada cinco veces, abrió un pleito que duró más de siglo y medio. Los condes de Foix lo recibieron en 1425, y se unió a Francia en 1607.",
+  "summary": "A county of the central Pyrenees with its capital at Tarbes. It had one of the oldest collections of laws in Europe. The succession of Countess Petronilla, who married five times, opened a lawsuit that lasted more than a century and a half. The counts of Foix received it in 1425, and it was joined to France in 1607.",
+  "historia": {
+   "origen": "El condado se formó en el siglo IX, cuando se debilitó el poder de los reyes carolingios en Aquitania. El primer conde seguro es Raimundo, que vivía en 945. Bernardo I prometió en 1062 una renta anual a la iglesia de Le Puy, y esa promesa sirvió más tarde a la iglesia para reclamar el condado.",
+   "gobierno": "El fuero de Bigorra se puso por escrito en 1097. Los condes dieron libertades a Tarbes, Lourdes y otras villas en el siglo XII. Petronila de Bigorra se casó cinco veces, y su primer marido fue Gastón VI de Bearne. Cuando murió, en 1251, los descendientes de sus matrimonios y Simón de Montfort se disputaron la herencia.",
+   "desenlace": "El parlamento de París dio la razón a la iglesia de Le Puy, que cedió sus derechos en 1307 a Felipe IV de Francia. La Corona gobernó el país hasta 1425. Ese año Carlos VII de Francia lo entregó a Juan I de Foix en pago de sus servicios. Desde entonces tuvo los mismos señores que Foix y Bearne. Enrique IV de Francia lo unió a la Corona en 1607."
+  },
+  "history": {
+   "origen": "The county took shape in the 9th century, when the power of the Carolingian kings weakened in Aquitaine. The first count known for certain is Raymond, who was living in 945. In 1062 Bernard I promised a yearly rent to the church of Le Puy, and the church later used that promise to claim the county.",
+   "gobierno": "The law code of Bigorre was written down in 1097. The counts granted liberties to Tarbes, Lourdes and other towns in the 12th century. Petronilla of Bigorre married five times, and her first husband was Gaston VI of Béarn. When she died in 1251, the descendants of her marriages and Simon de Montfort contended for the inheritance.",
+   "desenlace": "The parlement of Paris found for the church of Le Puy, which ceded its rights in 1307 to Philip IV of France. The Crown governed the country until 1425. That year Charles VII of France gave it to John I of Foix in payment for his services. From then on it had the same lords as Foix and Béarn. Henry IV of France joined it to the Crown in 1607."
+  },
+  "evolucion": [
+   {
+    "anio": 1097,
+    "texto": "El conde Bernardo II hace poner por escrito el fuero de Bigorra.",
+    "text": "Count Bernard II has the law code of Bigorre written down."
+   },
+   {
+    "anio": 1190,
+    "texto": "Petronila de Bigorra hereda el condado siendo una niña.",
+    "text": "Petronilla of Bigorre inherits the county as a child."
+   },
+   {
+    "anio": 1251,
+    "texto": "Muere Petronila de Bigorra y sus descendientes se disputan la herencia.",
+    "text": "Petronilla of Bigorre dies and her descendants contend for the inheritance."
+   },
+   {
+    "anio": 1307,
+    "texto": "La iglesia de Le Puy cede sus derechos sobre el condado al rey de Francia.",
+    "text": "The church of Le Puy cedes its rights over the county to the king of France."
+   },
+   {
+    "anio": 1425,
+    "texto": "Carlos VII de Francia entrega Bigorra a Juan I de Foix por sus servicios.",
+    "text": "Charles VII of France gives Bigorre to John I of Foix for his services."
+   },
+   {
+    "anio": 1607,
+    "texto": "Enrique IV de Francia incorpora el condado a la Corona.",
+    "text": "Henry IV of France incorporates the county into the Crown."
+   }
+  ],
+  "sinEnlace": [
+   "Bernardo I",
+   "Bernardo II",
+   "Bernard I",
+   "Bernard II"
+  ]
+ },
+ "Piamonte": {
+  "conEnlace": [
+   "CARLOS5",
+   "TOMAS2SAB"
+  ],
+  "resumen": "Territorio del noroeste de Italia, al pie de los Alpes, con capital en Turín. Estuvo dividido entre marqueses, ciudades libres y ramas de la casa de Saboya. Amadeo VIII de Saboya lo reunió en 1418. Fue el centro del Estado saboyano desde el siglo XVI y, más tarde, del reino de Cerdeña.",
+  "summary": "A territory in north-western Italy, at the foot of the Alps, with its capital at Turin. It was divided among marquises, free cities and branches of the house of Savoy. Amadeus VIII of Savoy brought it together in 1418. It was the centre of the Savoyard state from the 16th century and, later, of the kingdom of Sardinia.",
+  "historia": {
+   "origen": "El país perteneció en el siglo X a las marcas de Ivrea y Turín. Adelaida, heredera de Turín, se casó con Odón de Saboya y dio a esa familia un pie en Italia. A su muerte, en 1091, el territorio se dividió. Surgieron los marquesados de Saluzzo y Monferrato y varias ciudades libres. El nombre de Piamonte aparece en el siglo XIII, para una zona pequeña junto al Po.",
+   "gobierno": "Una rama de los Saboya, llamada de Acaya, gobernó gran parte del país desde finales del siglo XIII. Se extinguió en 1418, y sus tierras pasaron al duque Amadeo VIII de Saboya. Este dio a su heredero el título de príncipe de Piamonte y añadió Vercelli. Los franceses ocuparon casi todo el territorio en 1536, en tiempos de Carlos III de Saboya.",
+   "desenlace": "Manuel Filiberto de Saboya recuperó sus Estados en 1559 e hizo de Turín la capital. Carlos Manuel I de Saboya obtuvo Saluzzo en 1601. Víctor Amadeo II de Saboya fue el primero de la familia que llevó una corona real, y sus sucesores gobernaron el reino de Cerdeña desde Turín. Francia ocupó el Piamonte a finales del siglo XVIII. Volvió a Víctor Manuel I de Saboya en 1814, y desde aquí se dirigió la unificación de Italia."
+  },
+  "history": {
+   "origen": "In the 10th century the country belonged to the marches of Ivrea and Turin. Adelaide, heiress of Turin, married Odo of Savoy and gave that family a foothold in Italy. On her death in 1091 the territory broke up. The marquisates of Saluzzo and Montferrat and several free cities emerged. The name Piedmont appears in the 13th century, for a small area by the Po.",
+   "gobierno": "A branch of the Savoys, known as the Achaea branch, ruled much of the country from the end of the 13th century. It died out in 1418, and its lands passed to Duke Amadeus VIII of Savoy. He gave his heir the title of prince of Piedmont and added Vercelli. The French occupied almost the whole territory in 1536, in the time of Charles III of Savoy.",
+   "desenlace": "Emmanuel Philibert of Savoy recovered his states in 1559 and made Turin the capital. Charles Emmanuel I of Savoy obtained Saluzzo in 1601. Victor Amadeus II of Savoy was the first of the family to wear a royal crown, and his successors ruled the kingdom of Sardinia from Turin. France occupied Piedmont at the end of the 18th century. It returned to Victor Emmanuel I of Savoy in 1814, and the unification of Italy was directed from here."
+  },
+  "evolucion": [
+   {
+    "anio": 1091,
+    "texto": "Muere Adelaida de Turín y sus grandes dominios se reparten entre varios señores.",
+    "text": "Adelaide of Turin dies and her great dominions are divided among several lords."
+   },
+   {
+    "anio": 1233,
+    "texto": "Tomás II de Saboya recibe tierras de su familia en la parte italiana.",
+    "text": "Thomas II of Savoy receives family lands on the Italian side."
+   },
+   {
+    "anio": 1294,
+    "texto": "Una rama menor de los Saboya empieza a gobernar buena parte del Piamonte.",
+    "text": "A junior branch of the Savoys begins to rule a good part of Piedmont."
+   },
+   {
+    "anio": 1418,
+    "texto": "Se extingue la rama de Acaya y Amadeo VIII de Saboya reúne sus tierras.",
+    "text": "The Achaea branch dies out and Amadeus VIII of Savoy takes over its lands."
+   },
+   {
+    "anio": 1424,
+    "texto": "El heredero de Saboya recibe el título de príncipe de Piamonte.",
+    "text": "The heir of Savoy receives the title of prince of Piedmont."
+   },
+   {
+    "anio": 1536,
+    "texto": "Francia ocupa casi todo el territorio durante su guerra con Carlos V.",
+    "text": "France occupies almost the whole territory during its war with Charles V."
+   },
+   {
+    "anio": 1563,
+    "texto": "Manuel Filiberto de Saboya traslada la capital de Chambéry a Turín.",
+    "text": "Emmanuel Philibert of Savoy moves the capital from Chambéry to Turin."
+   },
+   {
+    "anio": 1601,
+    "texto": "Francia cede el marquesado de Saluzzo a Carlos Manuel I de Saboya.",
+    "text": "France cedes the marquisate of Saluzzo to Charles Emmanuel I of Savoy."
+   },
+   {
+    "anio": 1814,
+    "texto": "Víctor Manuel I de Saboya regresa a Turín tras la ocupación francesa.",
+    "text": "Victor Emmanuel I of Savoy returns to Turin after the French occupation."
+   }
+  ]
+ },
+ "Ducado de Cracovia": {
+  "sinEnlace": [
+   "Magdeburgo",
+   "Magdeburg"
+  ],
+  "resumen": "Territorio del sur de Polonia, alrededor de la ciudad de Cracovia. Tras la división del reino en 1138, su duque tenía la primacía entre los príncipes de la familia Piast. Las ramas de la dinastía se lo disputaron durante casi dos siglos. Ladislao I de Polonia partió de aquí para restaurar el reino en 1320.",
+  "summary": "A territory in southern Poland, around the city of Kraków. After the kingdom was divided in 1138, its duke had primacy among the princes of the Piast family. The branches of the dynasty contended for it for almost two centuries. Władysław I of Poland set out from here to restore the kingdom in 1320.",
+  "historia": {
+   "origen": "Cracovia era sede de un obispo y un centro de comercio desde alrededor del año 1000. Boleslao III de Polonia repartió el país entre sus hijos al morir, en 1138. Reservó Cracovia para el mayor de la familia, que debía estar por encima de los demás duques. El primero fue Ladislao II de Polonia, expulsado por sus hermanos en 1146.",
+   "gobierno": "Quien tenía la ciudad se consideraba señor de toda Polonia, y por eso cambió de manos muchas veces. Casimiro II de Polonia se la quitó a su hermano Miecislao III de Polonia en 1177 y la dejó a su hijo Leszek I de Cracovia. Enrique I de Silesia y Enrique II de Silesia gobernaron en el siglo XIII. Los mongoles destruyeron la ciudad en 1241. Boleslao V de Cracovia le dio en 1257 una carta de derechos y atrajo a colonos alemanes.",
+   "desenlace": "Leszek II de Cracovia murió sin hijos en 1288, y lucharon por la herencia príncipes de Silesia, de Gran Polonia y de Cuyavia. Wenceslao II de Bohemia ocupó el ducado en 1291 y se hizo coronar rey de Polonia. Ladislao I de Polonia tomó la ciudad en 1306. Se coronó en la catedral de Wawel en 1320, y Cracovia fue desde entonces la capital del reino restaurado."
+  },
+  "history": {
+   "origen": "Kraków was the see of a bishop and a trading centre from about the year 1000. Bolesław III of Poland divided the country among his sons on his death in 1138. He reserved Kraków for the eldest of the family, who was to stand above the other dukes. The first was Władysław II of Poland, driven out by his brothers in 1146.",
+   "gobierno": "Whoever held the city was considered lord of all Poland, and so it changed hands many times. Casimir II of Poland took it from his brother Mieszko III of Poland in 1177 and left it to his son Leszek I of Kraków. Henry I of Silesia and Henry II of Silesia ruled in the 13th century. The Mongols destroyed the city in 1241. Bolesław V of Kraków gave it a charter of rights in 1257 and attracted German settlers.",
+   "desenlace": "Leszek II of Kraków died without children in 1288, and princes from Silesia, Greater Poland and Kuyavia fought over the inheritance. Wenceslaus II of Bohemia occupied the duchy in 1291 and had himself crowned king of Poland. Władysław I of Poland took the city in 1306. He was crowned in Wawel cathedral in 1320, and Kraków was the capital of the restored kingdom from then on."
+  },
+  "evolucion": [
+   {
+    "anio": 1138,
+    "texto": "El reino se divide y Cracovia queda para el mayor de los hijos del duque.",
+    "text": "The kingdom is divided and Kraków goes to the eldest of the duke's sons."
+   },
+   {
+    "anio": 1177,
+    "texto": "Casimiro II de Polonia desplaza a su hermano Miecislao III de Polonia.",
+    "text": "Casimir II of Poland displaces his brother Mieszko III of Poland."
+   },
+   {
+    "anio": 1227,
+    "texto": "El asesinato de Leszek I de Cracovia abre una larga lucha por el ducado.",
+    "text": "The murder of Leszek I of Kraków opens a long struggle for the duchy."
+   },
+   {
+    "anio": 1241,
+    "texto": "Los mongoles destruyen la ciudad, y Enrique II de Silesia muere luchando contra ellos.",
+    "text": "The Mongols destroy the city, and Henry II of Silesia dies fighting them."
+   },
+   {
+    "anio": 1257,
+    "texto": "Boleslao V de Cracovia concede a la ciudad el derecho de Magdeburgo.",
+    "text": "Bolesław V of Kraków grants the city Magdeburg law."
+   },
+   {
+    "anio": 1291,
+    "texto": "Wenceslao II de Bohemia se hace con el ducado.",
+    "text": "Wenceslaus II of Bohemia takes possession of the duchy."
+   },
+   {
+    "anio": 1306,
+    "texto": "Ladislao I de Polonia entra en Cracovia después de años de guerra.",
+    "text": "Władysław I of Poland enters Kraków after years of war."
+   },
+   {
+    "anio": 1320,
+    "texto": "El duque se corona rey y el territorio pasa a formar parte de la Corona.",
+    "text": "The duke is crowned king and the territory becomes part of the Crown."
+   }
+  ],
+  "conEnlace": [
+   "BOLESLAO3POL"
+  ]
+ },
+ "Holstein": {
+  "resumen": "Territorio del norte de Alemania, entre el Elba y el río Eider. Fue condado y después ducado del Imperio, pero desde 1460 tuvo como señor al rey de Dinamarca. Una rama de la familia real gobernó una parte desde Gottorp y llegó al trono de Rusia. Prusia lo anexionó tras las guerras de 1864 y 1866.",
+  "summary": "A territory in northern Germany, between the Elbe and the river Eider. It was a county and later a duchy of the Empire, but from 1460 its lord was the king of Denmark. A branch of the royal family ruled part of it from Gottorp and came to the throne of Russia. Prussia annexed it after the wars of 1864 and 1866.",
+  "historia": {
+   "origen": "El nombre viene de un pueblo sajón que vivía al norte del Elba. El duque de Sajonia dio el condado en 1111 a Adolfo de Schauenburg. Sus descendientes atrajeron a colonos alemanes hacia el este del país y se hicieron casi independientes. Los daneses lo ocuparon a comienzos del siglo XIII, y el conde Adolfo IV lo recuperó. La familia gobernó más tarde también Schleswig.",
+   "gobierno": "Los Schauenburg se extinguieron en 1459. Las asambleas eligieron señor a Cristián I de Dinamarca, que prometió mantener unidos Schleswig y Holstein. El emperador elevó Holstein a ducado en 1474. En 1544 los hermanos de la casa real se repartieron las tierras, y Adolfo de Holstein-Gottorp fundó una rama propia. Esta se alió con Suecia para independizarse de Dinamarca.",
+   "desenlace": "Dinamarca derrotó a los Gottorp en la gran guerra del Norte. Uno de sus duques llegó a ser zar con el nombre de Pedro III de Rusia. Pablo I de Rusia, su hijo, cambió en 1773 su parte de Holstein por el condado de Oldemburgo, y todo el país quedó bajo Cristián VII de Dinamarca. Holstein entró en la Confederación Germánica en 1815. Prusia y Austria lo conquistaron en 1864, y Prusia se lo quedó dos años después."
+  },
+  "history": {
+   "origen": "The name comes from a Saxon people who lived north of the Elbe. The duke of Saxony gave the county in 1111 to Adolf of Schauenburg. His descendants attracted German settlers to the east of the country and became almost independent. The Danes occupied it at the beginning of the 13th century, and Count Adolf IV recovered it. The family later ruled Schleswig as well.",
+   "gobierno": "The Schauenburgs died out in 1459. The assemblies elected as their lord Christian I of Denmark, who promised to keep Schleswig and Holstein united. The emperor raised Holstein to a duchy in 1474. In 1544 the brothers of the royal house divided the lands, and Adolf of Holstein-Gottorp founded a branch of his own. It allied with Sweden to free itself from Denmark.",
+   "desenlace": "Denmark defeated the Gottorps in the Great Northern War. One of their dukes became tsar as Peter III of Russia. Paul I of Russia, his son, exchanged his part of Holstein in 1773 for the county of Oldenburg, and the whole country came under Christian VII of Denmark. Holstein joined the German Confederation in 1815. Prussia and Austria conquered it in 1864, and Prussia kept it two years later."
+  },
+  "evolucion": [
+   {
+    "anio": 1111,
+    "texto": "Adolfo de Schauenburg recibe el condado del duque de Sajonia.",
+    "text": "Adolf of Schauenburg receives the county from the duke of Saxony."
+   },
+   {
+    "anio": 1460,
+    "texto": "Las asambleas eligen señor a Cristián I de Dinamarca.",
+    "text": "The assemblies elect Christian I of Denmark as their lord."
+   },
+   {
+    "anio": 1474,
+    "texto": "El emperador eleva Holstein a ducado del Imperio.",
+    "text": "The emperor raises Holstein to a duchy of the Empire."
+   },
+   {
+    "anio": 1544,
+    "texto": "El reparto entre los hermanos de la casa real crea la rama de Gottorp.",
+    "text": "The division among the brothers of the royal house creates the Gottorp branch."
+   },
+   {
+    "anio": 1762,
+    "texto": "El duque de Holstein-Gottorp llega al trono ruso como Pedro III de Rusia.",
+    "text": "The duke of Holstein-Gottorp comes to the Russian throne as Peter III of Russia."
+   },
+   {
+    "anio": 1773,
+    "texto": "Pablo I de Rusia cede su parte y Cristián VII de Dinamarca reúne todo el ducado.",
+    "text": "Paul I of Russia cedes his part and Christian VII of Denmark holds the whole duchy."
+   },
+   {
+    "anio": 1815,
+    "texto": "Holstein entra en la Confederación Germánica sin dejar de tener por duque al rey danés.",
+    "text": "Holstein joins the German Confederation while still having the Danish king as its duke."
+   },
+   {
+    "anio": 1867,
+    "texto": "Prusia convierte los dos ducados en una provincia propia.",
+    "text": "Prussia turns the two duchies into a province of its own."
+   }
+  ],
+  "conEnlace": [
+   "CRISTIAN1NORD"
+  ]
+ },
+ "Schleswig": {
+  "conEnlace": [
+   "FRED4DEN",
+   "CRISTIAN1NORD"
+  ],
+  "resumen": "Territorio de frontera entre Dinamarca y Alemania, en el sur de la península de Jutlandia. Fue un ducado dependiente de la corona danesa. Se unió a Holstein en la Edad Media, aunque este pertenecía al Imperio. Daneses y alemanes lo reclamaron en el siglo XIX, y se dividió por votación en 1920.",
+  "summary": "A border territory between Denmark and Germany, in the south of the Jutland peninsula. It was a duchy dependent on the Danish crown. It was joined to Holstein in the Middle Ages, although the latter belonged to the Empire. Danes and Germans claimed it in the 19th century, and it was divided by a vote in 1920.",
+  "historia": {
+   "origen": "Los reyes de Dinamarca necesitaban defender esta frontera frente al Imperio. La entregaron a príncipes de su familia, que tuvieron el título de duque desde comienzos del siglo XII. El feudo se hizo hereditario en 1261. La línea ducal se extinguió en 1375, y Schleswig pasó a los condes de Holstein, de la familia Schauenburg.",
+   "gobierno": "Cristián I de Dinamarca fue elegido señor de Schleswig y de Holstein en 1460, y prometió que no se separarían. Las particiones de 1544 dejaron tierras del rey y tierras de los duques de Gottorp mezcladas en los dos países. Los duques se declararon independientes en 1658 con el apoyo de Suecia. Federico IV de Dinamarca ocupó su parte de Schleswig en 1713 y la incorporó en 1721.",
+   "desenlace": "Los reyes daneses gobernaron todo Schleswig durante el siglo XVIII, con una administración propia. En el siglo XIX unos querían unirlo a Dinamarca y otros a Alemania. Hubo una primera guerra entre 1848 y 1850. Prusia y Austria vencieron a Dinamarca en 1864, y el territorio pasó a Prusia. En 1920 los habitantes del norte votaron volver a Dinamarca, y el sur siguió siendo alemán."
+  },
+  "history": {
+   "origen": "The kings of Denmark needed to defend this frontier against the Empire. They gave it to princes of their family, who held the title of duke from the beginning of the 12th century. The fief became hereditary in 1261. The ducal line died out in 1375, and Schleswig passed to the counts of Holstein, of the Schauenburg family.",
+   "gobierno": "Christian I of Denmark was elected lord of Schleswig and Holstein in 1460, and promised that they would not be separated. The partitions of 1544 left lands of the king and lands of the dukes of Gottorp mixed together in both countries. The dukes declared themselves independent in 1658 with the support of Sweden. Frederick IV of Denmark occupied their part of Schleswig in 1713 and incorporated it in 1721.",
+   "desenlace": "The Danish kings ruled the whole of Schleswig during the 18th century, with an administration of its own. In the 19th century some wanted to join it to Denmark and others to Germany. There was a first war between 1848 and 1850. Prussia and Austria defeated Denmark in 1864, and the territory passed to Prussia. In 1920 the inhabitants of the north voted to return to Denmark, and the south remained German."
+  },
+  "evolucion": [
+   {
+    "anio": 1261,
+    "texto": "El ducado se convierte en feudo hereditario de una rama de la casa real danesa.",
+    "text": "The duchy becomes a hereditary fief of a branch of the Danish royal house."
+   },
+   {
+    "anio": 1386,
+    "texto": "El rey entrega Schleswig a los condes de Holstein.",
+    "text": "The king gives Schleswig to the counts of Holstein."
+   },
+   {
+    "anio": 1460,
+    "texto": "Cristián I de Dinamarca es elegido señor de los dos territorios.",
+    "text": "Christian I of Denmark is elected lord of both territories."
+   },
+   {
+    "anio": 1544,
+    "texto": "El rey y sus hermanos se reparten las tierras de Schleswig y Holstein.",
+    "text": "The king and his brothers divide the lands of Schleswig and Holstein."
+   },
+   {
+    "anio": 1713,
+    "texto": "Dinamarca ocupa las posesiones de los duques de Gottorp en Schleswig.",
+    "text": "Denmark occupies the possessions of the dukes of Gottorp in Schleswig."
+   },
+   {
+    "anio": 1721,
+    "texto": "Federico IV de Dinamarca incorpora la parte ducal a la Corona.",
+    "text": "Frederick IV of Denmark incorporates the ducal part into the Crown."
+   },
+   {
+    "anio": 1864,
+    "texto": "Dinamarca pierde la guerra y cede Schleswig a Prusia y Austria.",
+    "text": "Denmark loses the war and cedes Schleswig to Prussia and Austria."
+   },
+   {
+    "anio": 1920,
+    "texto": "Una votación devuelve el norte de Schleswig a Dinamarca.",
+    "text": "A vote returns the north of Schleswig to Denmark."
+   }
+  ]
+ },
+ "Meißen": {
+  "sinEnlace": [
+   "Enrique I de Alemania",
+   "Henry I of Germany",
+   "Otón I",
+   "Otto I",
+   "Enrique IV",
+   "Henry IV"
+  ],
+  "resumen": "Margraviato del Elba medio, en la actual Sajonia. Nació en el siglo X como frontera fortificada contra los eslavos. La casa de Wettin lo recibió a finales del siglo XI y formó con él la base de su poder. La plata de sus montañas lo hizo rico. Desde 1423 compartió la historia del electorado de Sajonia.",
+  "summary": "A margraviate on the middle Elbe, in present-day Saxony. It arose in the 10th century as a fortified frontier against the Slavs. The house of Wettin received it at the end of the 11th century and made it the basis of its power. The silver of its mountains made it rich. From 1423 it shared the history of the electorate of Saxony.",
+  "historia": {
+   "origen": "El rey Enrique I de Alemania levantó un castillo en Meißen hacia 929 para vigilar a los sorbios. Otón I creó allí una de las cinco marcas de la región en 965 y fundó poco después un obispado que llegaba hasta Lusacia. Varias familias gobernaron el territorio antes de que Enrique IV lo entregara a los Wettin, en 1088.",
+   "gobierno": "Otón de Meißen gobernó cuando se descubrió la plata de Freiberg, en el siglo XII. Enrique III de Meißen heredó Turingia y fue uno de los príncipes más ricos de su tiempo. Los reyes de Romanos intentaron después quedarse con el país, pero Federico I de Meißen lo recuperó en 1307. Sus descendientes repartieron las tierras y las reunieron varias veces.",
+   "desenlace": "Federico I de Sajonia recibió en 1423 el ducado de Sajonia y su voto en la elección imperial. El nombre de Sajonia se extendió desde entonces a las tierras de Meißen. Federico II de Sajonia dejó dos hijos, que se dividieron la herencia en 1485. Meißen quedó para la rama de Alberto, que gobernó desde Dresde. La ciudad se hizo famosa en el siglo XVIII por su fábrica de porcelana."
+  },
+  "history": {
+   "origen": "King Henry I of Germany raised a castle at Meissen about 929 to watch over the Sorbs. Otto I created one of the five marches of the region there in 965 and soon afterwards founded a bishopric that reached as far as Lusatia. Several families ruled the territory before Henry IV gave it to the Wettins in 1088.",
+   "gobierno": "Otto of Meissen ruled when the silver of Freiberg was discovered in the 12th century. Henry III of Meißen inherited Thuringia and was one of the richest princes of his time. The kings of the Romans later tried to keep the country, but Frederick I of Meißen recovered it in 1307. His descendants divided the lands and reunited them several times.",
+   "desenlace": "Frederick I of Saxony received the duchy of Saxony and its vote in the imperial election in 1423. The name of Saxony spread from then on to the lands of Meissen. Frederick II of Saxony left two sons, who divided the inheritance in 1485. Meissen went to Albert's branch, which ruled from Dresden. The city became famous in the 18th century for its porcelain factory."
+  },
+  "evolucion": [
+   {
+    "anio": 929,
+    "texto": "El rey Enrique I de Alemania levanta un castillo junto al Elba.",
+    "text": "King Henry I of Germany raises a castle beside the Elbe."
+   },
+   {
+    "anio": 965,
+    "texto": "El emperador organiza la marca de Meißen en las tierras de los sorbios.",
+    "text": "The emperor organises the march of Meissen in the lands of the Sorbs."
+   },
+   {
+    "anio": 1088,
+    "texto": "El emperador entrega el margraviato a la casa de Wettin.",
+    "text": "The emperor gives the margraviate to the house of Wettin."
+   },
+   {
+    "anio": 1247,
+    "texto": "Enrique III de Meißen reclama Turingia, y logra quedarse con ella tras una larga guerra.",
+    "text": "Henry III of Meißen claims Thuringia, and manages to keep it after a long war."
+   },
+   {
+    "anio": 1307,
+    "texto": "Federico I de Meißen derrota a las tropas del rey y recupera sus tierras.",
+    "text": "Frederick I of Meißen defeats the king's troops and recovers his lands."
+   },
+   {
+    "anio": 1423,
+    "texto": "El margrave recibe el electorado de Sajonia como Federico I de Sajonia.",
+    "text": "The margrave receives the electorate of Saxony as Frederick I of Saxony."
+   },
+   {
+    "anio": 1485,
+    "texto": "Ernesto de Sajonia y su hermano Alberto se reparten las tierras de la familia.",
+    "text": "Ernest of Saxony and his brother Albert divide the family lands."
+   },
+   {
+    "anio": 1539,
+    "texto": "El país adopta la Reforma luterana.",
+    "text": "The country adopts the Lutheran Reformation."
+   }
+  ]
+ },
+ "Tournai": {
+  "conEnlace": [
+   "CARLOS5",
+   "ALEJFARNESIO",
+   "EDUARDO3ING",
+   "FEL2FRA"
+  ],
+  "resumen": "Ciudad y territorio a orillas del Escalda, en la frontera entre Francia y los Países Bajos. Fue uno de los primeros centros de los reyes francos. En la Edad Media se gobernó casi por sí misma, bajo la protección del rey de Francia. Carlos V la conquistó en 1521 y la unió a los Países Bajos.",
+  "summary": "A city and territory on the banks of the Scheldt, on the border between France and the Low Countries. It was one of the first centres of the Frankish kings. In the Middle Ages it almost governed itself, under the protection of the king of France. Charles V conquered it in 1521 and joined it to the Low Countries.",
+  "historia": {
+   "origen": "Los francos ocuparon la ciudad romana en el siglo V. El rey Childerico murió allí en 482, y su hijo Clodoveo salió de Tournai para conquistar la Galia. La ciudad perteneció más tarde a su obispo, bajo la soberanía del rey de Francia, mientras el campo de alrededor pasaba a Flandes. La piedra de sus canteras se vendía hasta en Inglaterra.",
+   "gobierno": "Los comerciantes lograron que el obispo reconociera su gobierno municipal hacia 1147. Felipe II de Francia les confirmó en 1188 sus libertades y tomó la ciudad bajo su protección. Tournai resistió un asedio de Eduardo III de Inglaterra en 1340 y fue leal a la corona francesa en los peores momentos de la guerra. Fue famosa por sus tapices en el siglo XV.",
+   "desenlace": "Carlos V tomó la ciudad en 1521. Muchos de sus habitantes se hicieron protestantes, y Alejandro Farnesio la recuperó para Felipe II de España en 1581, tras un asedio. Luis XIV de Francia la conquistó en 1667 y puso en ella un tribunal superior. Los aliados la tomaron en 1709, y la paz de Utrecht la dejó en los Países Bajos austriacos, donde siguió hasta la Revolución francesa."
+  },
+  "history": {
+   "origen": "The Franks occupied the Roman city in the 5th century. King Childeric died there in 482, and his son Clovis set out from Tournai to conquer Gaul. The city later belonged to its bishop, under the sovereignty of the king of France, while the surrounding countryside passed to Flanders. Stone from its quarries was sold as far away as England.",
+   "gobierno": "The merchants got the bishop to recognise their municipal government about 1147. Philip II of France confirmed their liberties in 1188 and took the city under his protection. Tournai withstood a siege by Edward III of England in 1340 and was loyal to the French crown in the worst moments of the war. It was famous for its tapestries in the 15th century.",
+   "desenlace": "Charles V took the city in 1521. Many of its inhabitants became Protestants, and Alexander Farnese recovered it for Philip II of Spain in 1581, after a siege. Louis XIV of France conquered it in 1667 and set up a high court there. The allies took it in 1709, and the Peace of Utrecht left it in the Austrian Low Countries, where it remained until the French Revolution."
+  },
+  "evolucion": [
+   {
+    "anio": 482,
+    "texto": "Muere en Tournai el rey franco Childerico, padre de Clodoveo.",
+    "text": "The Frankish king Childeric, father of Clovis, dies at Tournai."
+   },
+   {
+    "anio": 1188,
+    "texto": "Felipe II de Francia confirma las libertades de la ciudad.",
+    "text": "Philip II of France confirms the liberties of the city."
+   },
+   {
+    "anio": 1340,
+    "texto": "La ciudad resiste el asedio de Eduardo III de Inglaterra.",
+    "text": "The city withstands the siege of Edward III of England."
+   },
+   {
+    "anio": 1521,
+    "texto": "Carlos V conquista Tournai y la une a los Países Bajos.",
+    "text": "Charles V conquers Tournai and joins it to the Low Countries."
+   },
+   {
+    "anio": 1581,
+    "texto": "Alejandro Farnesio recupera la ciudad para el rey de España tras un asedio.",
+    "text": "Alexander Farnese recovers the city for the king of Spain after a siege."
+   },
+   {
+    "anio": 1667,
+    "texto": "Luis XIV de Francia toma la ciudad y la conserva durante cuarenta años.",
+    "text": "Louis XIV of France takes the city and keeps it for forty years."
+   },
+   {
+    "anio": 1709,
+    "texto": "El duque de Marlborough y Eugenio de Saboya la conquistan para los aliados.",
+    "text": "The duke of Marlborough and Eugene of Savoy conquer it for the allies."
+   },
+   {
+    "anio": 1713,
+    "texto": "La paz de Utrecht asigna Tournai a los Habsburgo de Austria.",
+    "text": "The Peace of Utrecht assigns Tournai to the Habsburgs of Austria."
+   },
+   {
+    "anio": 1745,
+    "texto": "El ejército de Luis XV ocupa la ciudad, que se devuelve tres años después.",
+    "text": "The army of Louis XV occupies the city, which is returned three years later."
+   }
+  ]
+ },
+ "Señorío de Malinas": {
+  "conEnlace": [
+   "CARLOS5",
+   "MARGAUST",
+   "ALEJFARNESIO",
+   "LUIS2FLA"
+  ],
+  "resumen": "Pequeño señorío de los Países Bajos, rodeado por las tierras de Brabante. Perteneció al obispo de Lieja y pasó en el siglo XIV a los condes de Flandes. La ciudad fue sede del tribunal supremo de los Países Bajos. Margarita de Austria tuvo en ella su corte y crio allí al futuro Carlos V.",
+  "summary": "A small lordship of the Low Countries, surrounded by the lands of Brabant. It belonged to the bishop of Liège and passed in the 14th century to the counts of Flanders. The city was the seat of the supreme court of the Low Countries. Margaret of Austria held her court there and brought up the future Charles V in it.",
+  "historia": {
+   "origen": "La abadía de San Rumoldo y sus tierras eran de la iglesia de Lieja desde antes de 912. Una ciudad de mercaderes creció junto al río Dyle, en el cruce de los caminos entre Flandes, Amberes y Lovaina. Su riqueza venía de los paños. La familia Berthout, que administraba el lugar para el obispo, tomó hacia 1220 el título de señores de Malinas.",
+   "gobierno": "El obispo de Lieja no podía gobernar bien un territorio tan alejado, y lo cedió o empeñó varias veces en el siglo XIV. En 1333 lo dio como feudo al conde de Flandes, y eso provocó un conflicto con Brabante. Un tratado de 1357 lo dejó en manos de Luis II de Flandes. Desde entonces Malinas fue un señorío aparte, aunque tuvo los mismos señores que Flandes.",
+   "desenlace": "Carlos I de Borgoña estableció aquí en 1473 el tribunal supremo de sus dominios. Margarita de Austria gobernó los Países Bajos desde Malinas a comienzos del siglo XVI. La ciudad fue sede de un arzobispo desde 1559. El duque de Alba la saqueó en 1572, y los calvinistas la gobernaron entre 1580 y 1585. Fue después española y austriaca, y el señorío desapareció con la Revolución francesa."
+  },
+  "history": {
+   "origen": "The abbey of Saint Rumbold and its lands belonged to the church of Liège from before 912. A city of merchants grew beside the river Dyle, at the crossing of the roads between Flanders, Antwerp and Leuven. Its wealth came from cloth. The Berthout family, which administered the place for the bishop, took the title of lords of Mechelen about 1220.",
+   "gobierno": "The bishop of Liège could not govern such a distant territory well, and he ceded or pledged it several times in the 14th century. In 1333 he gave it as a fief to the count of Flanders, and that caused a conflict with Brabant. A treaty of 1357 left it in the hands of Louis II of Flanders. From then on Mechelen was a separate lordship, although it had the same lords as Flanders.",
+   "desenlace": "Charles I of Burgundy set up the supreme court of his dominions here in 1473. Margaret of Austria governed the Low Countries from Mechelen at the beginning of the 16th century. The city was the seat of an archbishop from 1559. The duke of Alba sacked it in 1572, and the Calvinists governed it between 1580 and 1585. It was later Spanish and Austrian, and the lordship disappeared with the French Revolution."
+  },
+  "evolucion": [
+   {
+    "anio": 1220,
+    "texto": "Los Berthout toman el título de señores de Malinas.",
+    "text": "The Berthouts take the title of lords of Mechelen."
+   },
+   {
+    "anio": 1333,
+    "texto": "El obispo de Lieja entrega Malinas como feudo al conde de Flandes.",
+    "text": "The bishop of Liège gives Mechelen as a fief to the count of Flanders."
+   },
+   {
+    "anio": 1357,
+    "texto": "Luis II de Flandes se queda con el señorío al firmar la paz con Brabante.",
+    "text": "Louis II of Flanders keeps the lordship on making peace with Brabant."
+   },
+   {
+    "anio": 1473,
+    "texto": "Carlos I de Borgoña crea el Parlamento de Malinas, tribunal supremo de sus tierras.",
+    "text": "Charles I of Burgundy creates the Parlement of Mechelen, the supreme court of his lands."
+   },
+   {
+    "anio": 1507,
+    "texto": "Margarita de Austria establece en la ciudad el gobierno de los Países Bajos.",
+    "text": "Margaret of Austria sets up the government of the Low Countries in the city."
+   },
+   {
+    "anio": 1559,
+    "texto": "Malinas se convierte en sede del arzobispo principal de los Países Bajos.",
+    "text": "Mechelen becomes the seat of the leading archbishop of the Low Countries."
+   },
+   {
+    "anio": 1572,
+    "texto": "Las tropas del duque de Alba saquean la ciudad durante la rebelión.",
+    "text": "The duke of Alba's troops sack the city during the revolt."
+   },
+   {
+    "anio": 1585,
+    "texto": "Alejandro Farnesio devuelve la ciudad a la obediencia del rey de España.",
+    "text": "Alexander Farnese brings the city back to the obedience of the king of Spain."
+   }
+  ]
+ },
+ "Reino de Galicia y Lodomeria": {
+  "sinEnlace": [
+   "Galicia"
+  ],
+  "resumen": "Reino de la monarquía austriaca formado en 1772 con tierras del sur de Polonia. Su capital fue Leópolis. El nombre recordaba al antiguo principado ruso de Hálych, que los reyes de Hungría habían reclamado. Vivían en él polacos, ucranianos y una gran comunidad judía. Desapareció en 1918.",
+  "summary": "A kingdom of the Austrian monarchy formed in 1772 from lands in southern Poland. Its capital was Lviv. The name recalled the old Rus principality of Halych, which the kings of Hungary had claimed. Poles, Ukrainians and a large Jewish community lived in it. It disappeared in 1918.",
+  "historia": {
+   "origen": "Hálych fue desde el siglo XII la capital de un principado de la antigua Rus. Sus príncipes tuvieron que defenderse de húngaros y polacos, y un rey de Hungría llegó a poner allí a su hijo. El príncipe Daniel gobernó el país en el siglo XIII y sufrió la invasión mongola. Casimiro III de Polonia lo ocupó en 1349, y fue polaco durante más de cuatro siglos.",
+   "gobierno": "Austria recibió el territorio en el primer reparto de Polonia, en 1772. María Teresa de Austria lo convirtió en reino usando los viejos derechos de la corona húngara. José II del Sacro Imperio y sus sucesores impusieron funcionarios y escuelas en alemán. La asamblea del reino tuvo poco poder. En 1846 los campesinos se levantaron contra los propietarios, y ese año se añadió la ciudad de Cracovia.",
+   "desenlace": "Las revoluciones de 1848 fueron reprimidas en Cracovia y en Leópolis. Austria necesitó después el apoyo de los polacos y les concedió una amplia autonomía. El polaco fue la lengua de la administración, las escuelas y los tribunales desde los años sesenta, a pesar de las protestas de los ucranianos. El reino terminó en 1918 con el Imperio austrohúngaro, y el país pasó a la nueva república de Polonia."
+  },
+  "history": {
+   "origen": "From the 12th century Halych was the capital of a principality of ancient Rus. Its princes had to defend themselves against Hungarians and Poles, and a king of Hungary even set up his son there. Prince Daniel ruled the country in the 13th century and suffered the Mongol invasion. Casimir III of Poland occupied it in 1349, and it was Polish for more than four centuries.",
+   "gobierno": "Austria received the territory in the first partition of Poland in 1772. Maria Theresa of Austria made it a kingdom, using the old rights of the Hungarian crown. Joseph II of the Holy Roman Empire and his successors imposed German-speaking officials and schools. The assembly of the kingdom had little power. In 1846 the peasants rose against the landowners, and that year the city of Kraków was added.",
+   "desenlace": "The revolutions of 1848 were put down in Kraków and Lviv. Austria later needed the support of the Poles and granted them broad autonomy. Polish was the language of administration, schools and courts from the 1860s, in spite of the protests of the Ukrainians. The kingdom ended in 1918 with the Austro-Hungarian Empire, and the country passed to the new republic of Poland."
+  },
+  "evolucion": [
+   {
+    "anio": 1349,
+    "texto": "Casimiro III de Polonia ocupa el antiguo principado de Hálych.",
+    "text": "Casimir III of Poland occupies the old principality of Halych."
+   },
+   {
+    "anio": 1772,
+    "texto": "María Teresa de Austria recibe el territorio en el primer reparto de Polonia.",
+    "text": "Maria Theresa of Austria receives the territory in the first partition of Poland."
+   },
+   {
+    "anio": 1780,
+    "texto": "José II del Sacro Imperio hereda el reino y refuerza el uso del alemán.",
+    "text": "Joseph II of the Holy Roman Empire inherits the kingdom and extends the use of German."
+   },
+   {
+    "anio": 1846,
+    "texto": "Los campesinos se sublevan, y Austria incorpora la ciudad libre de Cracovia.",
+    "text": "The peasants rebel, and Austria incorporates the free city of Kraków."
+   },
+   {
+    "anio": 1848,
+    "texto": "El ejército bombardea Cracovia y Leópolis para acabar con la revolución.",
+    "text": "The army bombards Kraków and Lviv to put an end to the revolution."
+   },
+   {
+    "anio": 1861,
+    "texto": "La asamblea de Galicia se reúne en Leópolis con más poder que antes.",
+    "text": "The assembly of Galicia meets in Lviv with more power than before."
+   },
+   {
+    "anio": 1918,
+    "texto": "El reino desaparece al deshacerse el Imperio austrohúngaro.",
+    "text": "The kingdom disappears when the Austro-Hungarian Empire breaks up."
+   }
+  ],
+  "conEnlace": [
+   "CASI3"
+  ]
+ },
+ "Principado de Luneburgo": {
+  "resumen": "Territorio del norte de Alemania, entre el Elba y el Aller. Surgió en 1269, cuando la familia Welf dividió el ducado de Brunswick. Sus príncipes vivieron en Luneburgo y después en Celle. La línea fue una de las más duraderas de la familia. Se unió a Hannover en 1705, al morir su último duque sin hijos varones.",
+  "summary": "A territory in northern Germany, between the Elbe and the Aller. It arose in 1269, when the Welf family divided the duchy of Brunswick. Its princes lived at Lüneburg and later at Celle. The line was one of the longest-lasting of the family. It was joined to Hanover in 1705, when its last duke died without sons.",
+  "historia": {
+   "origen": "Los descendientes de Enrique el León conservaron tierras propias entre el Elba y el Weser. En 1269 dos hermanos las dividieron, y Juan de Brunswick-Luneburgo recibió la parte de Luneburgo. La ciudad era rica por sus salinas y perteneció a la Hansa. Otón II de Brunswick-Luneburgo amplió el territorio durante su largo gobierno.",
+   "gobierno": "Guillermo II de Brunswick-Luneburgo murió en 1369 sin hijos varones, y los duques de Sajonia-Wittenberg reclamaron la herencia. La guerra duró hasta 1388, y ganaron los Welf. Bernardo I de Brunswick-Luneburgo y Enrique el Clemente gobernaron después. La residencia de los príncipes pasó a Celle. Ernesto el Confesor introdujo la Reforma luterana en el siglo XVI.",
+   "desenlace": "Ernesto II de Brunswick-Luneburgo y sus hermanos se sucedieron unos a otros sin dividir el país. Jorge Guillermo de Brunswick-Lüneburg fue el último príncipe de Celle, desde 1665. Ocupó el ducado vecino de Lauenburgo en 1689. Su única hija, Sofía Dorotea de Celle, se casó con el futuro Jorge I de Gran Bretaña. A la muerte de Jorge Guillermo, en 1705, el principado se unió a Hannover."
+  },
+  "history": {
+   "origen": "The descendants of Henry the Lion kept lands of their own between the Elbe and the Weser. In 1269 two brothers divided them, and John of Brunswick-Lüneburg received the Lüneburg part. The city was rich because of its salt works and belonged to the Hanse. Otto II of Brunswick-Lüneburg enlarged the territory during his long rule.",
+   "gobierno": "William II of Brunswick-Lüneburg died in 1369 without sons, and the dukes of Saxe-Wittenberg claimed the inheritance. The war lasted until 1388, and the Welfs won. Bernard I of Brunswick-Lüneburg and Henry the Mild ruled afterwards. The residence of the princes moved to Celle. Ernest the Confessor introduced the Lutheran Reformation in the 16th century.",
+   "desenlace": "Ernest II of Brunswick-Lüneburg and his brothers succeeded one another without dividing the country. George William of Brunswick-Lüneburg was the last prince of Celle, from 1665. He occupied the neighbouring duchy of Lauenburg in 1689. His only daughter, Sophia Dorothea of Celle, married the future George I of Great Britain. On George William's death in 1705 the principality was joined to Hanover."
+  },
+  "evolucion": [
+   {
+    "anio": 1269,
+    "texto": "Los Welf dividen el ducado y Juan de Brunswick-Luneburgo recibe este territorio.",
+    "text": "The Welfs divide the duchy and John of Brunswick-Lüneburg receives this territory."
+   },
+   {
+    "anio": 1303,
+    "texto": "Los duques de Luneburgo compran el condado de Wölpe.",
+    "text": "The dukes of Lüneburg buy the county of Wölpe."
+   },
+   {
+    "anio": 1388,
+    "texto": "Los Welf ganan la guerra por la herencia contra los duques de Sajonia-Wittenberg.",
+    "text": "The Welfs win the war over the inheritance against the dukes of Saxe-Wittenberg."
+   },
+   {
+    "anio": 1520,
+    "texto": "Ernesto el Confesor empieza a gobernar y apoya pronto a Lutero.",
+    "text": "Ernest the Confessor begins to rule and soon supports Luther."
+   },
+   {
+    "anio": 1617,
+    "texto": "Los príncipes de Celle reciben Grubenhagen tras un largo pleito con sus parientes.",
+    "text": "The princes of Celle receive Grubenhagen after a long lawsuit with their relatives."
+   },
+   {
+    "anio": 1665,
+    "texto": "Jorge Guillermo de Brunswick-Lüneburg sucede a su hermano en Celle.",
+    "text": "George William of Brunswick-Lüneburg succeeds his brother at Celle."
+   },
+   {
+    "anio": 1689,
+    "texto": "Las tropas de Celle ocupan el ducado de Lauenburgo al extinguirse sus señores.",
+    "text": "Troops from Celle occupy the duchy of Lauenburg when its lords die out."
+   },
+   {
+    "anio": 1705,
+    "texto": "Muere el último príncipe de Celle y el territorio se une a Hannover.",
+    "text": "The last prince of Celle dies and the territory is joined to Hanover."
+   }
+  ],
+  "sinEnlace": [
+   "León"
+  ]
+ }
+}

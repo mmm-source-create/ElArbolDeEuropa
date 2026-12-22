@@ -14,7 +14,7 @@
 {"anio":1106,"texto":"Godofredo I de Lovaina recibe el título ducal.","text":"Godfrey I of Louvain receives the ducal title."},
 {"anio":1267,"texto":"Enrique IV de Brabante renuncia en favor de su hermano, Juan I de Brabante.","text":"Henry IV of Brabant renounces in favour of his brother, John I of Brabant."},
 {"anio":1288,"texto":"La victoria de Worringen une Limburgo al ducado.","text":"The victory of Worringen joins Limburg to the duchy."},
-{"anio":1355,"texto":"Juana de Brabante hereda el ducado de su padre.","text":"Joanna of Brabant inherits the duchy from her father."},
+{"anio":1355,"texto":"Juana de Brabante hereda el ducado de su padre y gobierna con su marido, Venceslao.","text":"Joanna of Brabant inherits the duchy from her father and rules with her husband, Wenceslaus."},
 {"anio":1356,"texto":"Los duques juran la carta de derechos, y el conde de Flandes invade el país.","text":"The rulers swear the charter of rights, and the count of Flanders invades the country."},
 {"anio":1406,"texto":"Antonio de Borgoña sucede a su tía abuela Juana.","text":"Anthony of Burgundy succeeds his great-aunt Joanna."},
 {"anio":1430,"texto":"Felipe III de Borgoña hereda el ducado de Felipe de Saint-Pol.","text":"Philip III of Burgundy inherits the duchy from Philip of Saint-Pol."},
@@ -170,7 +170,7 @@
 {"anio":1322,"texto":"Esteban II Kotromanić se impone tras la caída de Mladen II Šubić Bribirski.","text":"Stephen II of Bosnia prevails after the fall of Mladen II Šubić Bribirski."},
 {"anio":1353,"texto":"Tvrtko I de Bosnia sucede a su tío siendo muy joven.","text":"Tvrtko I of Bosnia succeeds his uncle at a very young age."},
 {"anio":1366,"texto":"Los nobles sustituyen a Tvrtko por su hermano, Vuk Kotromanić.","text":"The nobles replace Tvrtko with his brother, Vuk Kotromanić."},
-{"anio":1377,"texto":"Tvrtko I de Bosnia se corona rey.","text":"Tvrtko I of Bosnia is crowned king."},
+{"anio":1377,"texto":"Tvrtko I de Bosnia se corona rey y reclama también la herencia de los reyes serbios.","text":"Tvrtko I of Bosnia is crowned king and also claims the inheritance of the Serbian kings."},
 {"anio":1395,"texto":"Los magnates reconocen como reina a Jelena Gruba.","text":"The magnates recognise Jelena Gruba as queen."},
 {"anio":1428,"texto":"Tvrtko II de Bosnia acepta pagar tributo al sultán.","text":"Tvrtko II of Bosnia agrees to pay tribute to the sultan."},
 {"anio":1446,"texto":"Esteban Tomás de Bosnia se casa con Catalina Kosača.","text":"Stephen Thomas of Bosnia marries Catherine Kosača."},
@@ -187,12 +187,12 @@
 "gobierno":"George III of Georgia put down a revolt of the nobles and associated his daughter to the throne. Tamar of Georgia reigned in the golden age of trade, architecture and literature. The Mongols appeared in 1222 and subdued the kingdom under Rusudan of Georgia. George V of Georgia restored unity in the 14th century, but Timur devastated the country again.",
 "desenlace":"Alexander I of Georgia began the reconstruction in 1412. The fall of Constantinople and Trebizond left the kingdom isolated from the West. Bagrat VI of Georgia proclaimed himself king in Imereti, and Constantine II of Kartli had to accept the division. The Georgian kings sought the protection of Russia, which incorporated Kartli and Kakheti in 1801."},
 "evolucion":[
-{"anio":1184,"texto":"Tamar de Georgia empieza a reinar en solitario.","text":"Tamar of Georgia begins to reign alone."},
+{"anio":1184,"texto":"Tamar de Georgia empieza a reinar en solitario tras la muerte de su padre, Jorge III.","text":"Tamar of Georgia begins to reign alone after the death of her father, George III."},
 {"anio":1222,"texto":"Los mongoles entran por primera vez en el reino.","text":"The Mongols enter the kingdom for the first time."},
 {"anio":1346,"texto":"David IX de Georgia sucede a su padre, Jorge V de Georgia.","text":"David IX of Georgia succeeds his father, George V of Georgia."},
 {"anio":1386,"texto":"Tamerlán toma Tiflis y captura a Bagrat V de Georgia.","text":"Timur takes Tbilisi and captures Bagrat V of Georgia."},
 {"anio":1412,"texto":"Alejandro I de Georgia inicia la reconstrucción del reino.","text":"Alexander I of Georgia begins the reconstruction of the kingdom."},
 {"anio":1463,"texto":"Bagrat VI de Georgia se proclama rey en Imericia.","text":"Bagrat VI of Georgia proclaims himself king in Imereti."},
-{"anio":1490,"texto":"Los tres reinos reconocen su separación.","text":"The three kingdoms recognise their separation."},
-{"anio":1801,"texto":"Rusia incorpora el este de Georgia.","text":"Russia incorporates eastern Georgia."}]}
+{"anio":1490,"texto":"Los tres reinos reconocen su separación, que durará más de dos siglos y medio.","text":"The three kingdoms recognise their separation, which will last more than two and a half centuries."},
+{"anio":1801,"texto":"Rusia incorpora el este de Georgia y pone fin al gobierno de los Bagrationi.","text":"Russia incorporates eastern Georgia and puts an end to the rule of the Bagrationi."}]}
 }

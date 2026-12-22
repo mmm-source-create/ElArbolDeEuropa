@@ -39,13 +39,13 @@
 {"anio":1328,"texto":"Iván I de Moscú obtiene la primacía entre los príncipes rusos.","text":"Ivan I of Moscow obtains primacy among the Russian princes."},
 {"anio":1478,"texto":"Iván III de Moscú incorpora la república de Nóvgorod.","text":"Ivan III of Moscow incorporates the republic of Novgorod."},
 {"anio":1480,"texto":"Moscú deja de reconocer la supremacía mongola.","text":"Moscow ceases to recognise Mongol supremacy."},
-{"anio":1547,"texto":"Iván IV de Rusia es coronado zar.","text":"Ivan IV of Russia is crowned tsar."},
+{"anio":1547,"texto":"Iván IV de Rusia es coronado zar, el primer soberano de Moscú que recibe ese título.","text":"Ivan IV of Russia is crowned tsar, the first ruler of Moscow to receive that title."},
 {"anio":1552,"texto":"La conquista de Kazán abre el camino del Volga.","text":"The conquest of Kazan opens the way down the Volga."},
-{"anio":1589,"texto":"Moscú obtiene un patriarcado propio.","text":"Moscow obtains a patriarchate of its own."},
+{"anio":1589,"texto":"Moscú obtiene un patriarcado propio, y su Iglesia se iguala a las grandes sedes de Oriente.","text":"Moscow obtains a patriarchate of its own, and its Church ranks with the great sees of the East."},
 {"anio":1613,"texto":"La asamblea elige zar a Miguel I de Rusia.","text":"The assembly elects Michael I of Russia as tsar."},
 {"anio":1703,"texto":"Pedro I de Rusia funda San Petersburgo, su nueva capital.","text":"Peter I of Russia founds Saint Petersburg, his new capital."},
 {"anio":1721,"texto":"La paz de Nystad entrega a Rusia la costa báltica y Pedro toma el título de emperador.","text":"The Peace of Nystad gives Russia the Baltic coast and Peter takes the title of emperor."},
-{"anio":1783,"texto":"Catalina II de Rusia se anexiona Crimea.","text":"Catherine II of Russia annexes Crimea."},
+{"anio":1783,"texto":"Catalina II de Rusia se anexiona Crimea, que había dependido de los otomanos.","text":"Catherine II of Russia annexes Crimea, which had depended on the Ottomans."},
 {"anio":1861,"texto":"Alejandro II de Rusia suprime la servidumbre.","text":"Alexander II of Russia abolishes serfdom."}]},
 "Bizancio":{
 "sinEnlace":["León III","Leo III"],
@@ -61,7 +61,7 @@
 "desenlace":"The restored empire had little land left. The civil war between the supporters of John V Palaiologos and those of John Kantakouzenos, from 1341 to 1347, made the conquests of Stefan Dušan easier. The Ottomans settled at Gallipoli in 1354. The emperors offered Rome the union of the Churches, but western help was scarce. Constantine XI Palaiologos died defending the city on 29 May 1453."},
 "evolucion":[
 {"anio":395,"texto":"La mitad oriental del Imperio romano recibe un emperador propio.","text":"The eastern half of the Roman Empire receives an emperor of its own."},
-{"anio":1054,"texto":"La Iglesia ortodoxa y la de Roma se separan.","text":"The Orthodox Church and that of Rome separate."},
+{"anio":1054,"texto":"La Iglesia ortodoxa y la de Roma se separan después de siglos de diferencias.","text":"The Orthodox Church and that of Rome separate after centuries of differences."},
 {"anio":1204,"texto":"Los cruzados y los venecianos conquistan Constantinopla.","text":"The crusaders and the Venetians conquer Constantinople."},
 {"anio":1261,"texto":"Miguel VIII Paleólogo entra en Constantinopla y restaura el imperio.","text":"Michael VIII Palaiologos enters Constantinople and restores the empire."},
 {"anio":1328,"texto":"Andrónico III Paleólogo vence a su abuelo tras años de guerra civil.","text":"Andronikos III Palaiologos defeats his grandfather after years of civil war."},
@@ -90,7 +90,7 @@
 {"anio":1547,"texto":"Mauricio de Sajonia obtiene el voto imperial de su primo derrotado.","text":"Maurice of Saxony obtains the imperial vote of his defeated cousin."},
 {"anio":1697,"texto":"El elector de Sajonia es elegido rey de Polonia como Augusto II.","text":"The elector of Saxony is elected king of Poland as Augustus II."},
 {"anio":1763,"texto":"La paz de Hubertusburgo pone fin a la ocupación prusiana.","text":"The Peace of Hubertusburg ends the Prussian occupation."},
-{"anio":1806,"texto":"Napoleón concede el título de rey al elector.","text":"Napoleon grants the elector the title of king."},
+{"anio":1806,"texto":"Napoleón concede el título de rey al elector, que se convierte en su aliado.","text":"Napoleon grants the elector the title of king, and he becomes his ally."},
 {"anio":1815,"texto":"El Congreso de Viena entrega a Prusia la mitad norte del país.","text":"The Congress of Vienna gives the northern half of the country to Prussia."}]},
 "Bulgaria":{
 "resumen":"Estado de los Balcanes orientales con capital en Tarnovo, levantado por la familia Asen contra Bizancio a finales del siglo XII. Alcanzó su mayor extensión con Iván Asen II, después de la victoria de Klokotnitsa. Los tártaros, las guerras internas y la división entre Tarnovo y Vidin lo debilitaron. Los otomanos lo conquistaron en la última década del siglo XIV.",
@@ -111,6 +111,6 @@
 {"anio":1285,"texto":"Jorge I Terter reconoce la autoridad del kan tártaro Nogai.","text":"George I Terter recognises the authority of the Tatar khan Nogai."},
 {"anio":1330,"texto":"Los serbios vencen en Velbazhd, y muere Miguel III Shishman.","text":"The Serbs win at Velbazhd, and Michael Shishman dies."},
 {"anio":1365,"texto":"El rey de Hungría ocupa Vidin durante cuatro años.","text":"The king of Hungary occupies Vidin for four years."},
-{"anio":1393,"texto":"Los otomanos conquistan Tarnovo, la capital.","text":"The Ottomans conquer Tarnovo, the capital."},
+{"anio":1393,"texto":"Los otomanos conquistan Tarnovo, la capital, tras un asedio de varios meses.","text":"The Ottomans conquer Tarnovo, the capital, after a siege of several months."},
 {"anio":1396,"texto":"La caída de Vidin termina con el último Estado búlgaro medieval.","text":"The fall of Vidin ends the last medieval Bulgarian state."}]}
 }
