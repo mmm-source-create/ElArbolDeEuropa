@@ -1,0 +1,1153 @@
+{
+ "Condado de Genevois": {
+  "resumen": "El condado de Genevois rodeaba la ciudad de Ginebra, pero no la incluía, porque en ella mandaba el obispo. Sus condes gobernaron desde el siglo XI hasta 1392 y rivalizaron con la casa de Saboya. Uno de ellos fue el papa Clemente VII de Aviñón. Saboya compró el condado en 1401.",
+  "summary": "The county of Genevois surrounded the city of Geneva but did not include it, because the bishop ruled there. Its counts governed from the 11th century until 1392 and were rivals of the house of Savoy. One of them was Pope Clement VII of Avignon. Savoy bought the county in 1401.",
+  "historia": {
+   "origen": "El condado perteneció al reino de Borgoña, que heredó el emperador en 1032. La ciudad de Ginebra quedó en manos de su obispo, y los condes gobernaron las tierras de alrededor. A finales del siglo XI fundaron el priorato de Chamonix.",
+   "gobierno": "Los condes de Saboya fueron sus grandes rivales. En 1285, el conde Amadeo V se declaró protector de la ciudad de Ginebra. Dos años después obligó al conde de Ginebra y al delfín de Vienne a hacerse sus vasallos.",
+   "desenlace": "Los últimos condes fueron hermanos y murieron sin hijos. Uno de ellos, Roberto, había sido elegido papa en 1378, y con él empezó el cisma de Occidente. El condado pasó a los señores de Thoire y Villars, que lo vendieron a Saboya en 1401."
+  },
+  "history": {
+   "origen": "The county belonged to the kingdom of Burgundy, which the emperor inherited in 1032. The city of Geneva remained in the hands of its bishop, and the counts ruled the lands around it. At the end of the 11th century they founded the priory of Chamonix.",
+   "gobierno": "The counts of Savoy were their great rivals. In 1285, Count Amadeus V declared himself protector of the city of Geneva. Two years later he forced the count of Geneva and the dauphin of Vienne to become his vassals.",
+   "desenlace": "The last counts were brothers and died without children. One of them, Robert, had been elected pope in 1378, and the Western Schism began with him. The county passed to the lords of Thoire and Villars, who sold it to Savoy in 1401."
+  },
+  "evolucion": [
+   {
+    "anio": 1032,
+    "texto": "El emperador hereda el reino de Borgoña, al que pertenece el condado.",
+    "text": "The emperor inherits the kingdom of Burgundy, to which the county belongs."
+   },
+   {
+    "anio": 1179,
+    "texto": "El conde Guillermo I funda la cartuja de Pommiers con sus hijos.",
+    "text": "Count William I founds the charterhouse of Pommiers with his sons."
+   },
+   {
+    "anio": 1287,
+    "texto": "El tratado de Annemasse convierte al conde en vasallo de Saboya.",
+    "text": "The Treaty of Annemasse makes the count a vassal of Savoy."
+   },
+   {
+    "anio": 1378,
+    "texto": "Roberto de Ginebra es elegido papa en Aviñón como Clemente VII.",
+    "text": "Robert of Geneva is elected pope of Avignon as Clement VII."
+   },
+   {
+    "anio": 1392,
+    "texto": "Muere el conde Pedro, y hereda su sobrino Humberto de Villars.",
+    "text": "Count Peter dies, and his nephew Humbert of Villars inherits."
+   },
+   {
+    "anio": 1401,
+    "texto": "Eudes de Villars vende el condado al conde Amadeo VIII de Saboya.",
+    "text": "Eudes of Villars sells the county to Count Amadeus VIII of Savoy."
+   }
+  ]
+ },
+ "Sancerre": {
+  "resumen": "Sancerre, sobre una colina junto al Loira, fue la cabeza de un condado de la familia de los condes de Blois. Sus señores dependían de los condes de Champaña y fueron a las cruzadas. En el siglo XV, el condado pasó por herencia a la familia Bueil.",
+  "summary": "Sancerre, on a hill beside the Loire, was the seat of a county of the family of the counts of Blois. Its lords depended on the counts of Champagne and went on the crusades. In the 15th century, the county passed by inheritance to the Bueil family.",
+  "historia": {
+   "origen": "Los condes de Blois consiguieron el castillo de Sancerre a principios del siglo XI, a cambio del condado de Beauvais. A mediados del siglo XII se lo dieron a Esteban, un hijo menor del conde Teobaldo IV, que fundó la rama de Sancerre.",
+   "gobierno": "Esteban murió en el asedio de Acre, en 1191. Su hijo Guillermo I reconoció en 1209 que tenía el condado de manos de la condesa de Champaña. Cayó prisionero en las montañas de Albania y murió en Epiro en 1217.",
+   "desenlace": "Juan III murió a principios del siglo XV y dejó una hija, Margarita. El Parlamento de París resolvió después el pleito por la herencia a favor de Juan V de Bueil. Su hijo Antonio se casó con una hija del rey Carlos VII de Francia y de Agnès Sorel."
+  },
+  "history": {
+   "origen": "The counts of Blois obtained the castle of Sancerre at the beginning of the 11th century, in exchange for the county of Beauvais. In the middle of the 12th century they gave it to Stephen, a younger son of Count Theobald IV, who founded the Sancerre branch.",
+   "gobierno": "Stephen died at the siege of Acre, in 1191. His son William I acknowledged in 1209 that he held the county from the countess of Champagne. He was captured in the mountains of Albania and died in Epirus in 1217.",
+   "desenlace": "John III died at the beginning of the 15th century and left a daughter, Margaret. The Parlement of Paris later settled the lawsuit over the inheritance in favour of John V of Bueil. His son Antoine married a daughter of King Charles VII of France and Agnès Sorel."
+  },
+  "evolucion": [
+   {
+    "anio": 1191,
+    "texto": "El conde Esteban de Sancerre muere de enfermedad en el asedio de Acre.",
+    "text": "Count Stephen of Sancerre dies of disease at the siege of Acre."
+   },
+   {
+    "anio": 1209,
+    "texto": "Guillermo I se reconoce vasallo de la condesa Blanca de Champaña.",
+    "text": "William I acknowledges himself a vassal of Countess Blanche of Champagne."
+   },
+   {
+    "anio": 1217,
+    "texto": "Guillermo I muere en Epiro, prisionero de Teodoro Ángelo.",
+    "text": "William I dies in Epirus, a prisoner of Theodore Angelos."
+   },
+   {
+    "anio": 1419,
+    "texto": "Muere Margarita de Sancerre, heredera del condado y de otros señoríos.",
+    "text": "Margaret of Sancerre, heiress of the county and other lordships, dies."
+   },
+   {
+    "anio": 1461,
+    "texto": "Antonio de Bueil se casa con Juana, hija del rey Carlos VII.",
+    "text": "Antoine of Bueil marries Joan, a daughter of King Charles VII."
+   }
+  ]
+ },
+ "Clermont-en-Beauvaisis": {
+  "resumen": "Clermont-en-Beauvaisis, al norte de París, tuvo condes propios hasta principios del siglo XIII, cuando lo compró el rey de Francia. San Luis se lo dio en 1269 a su hijo Roberto. Los descendientes de Roberto fueron los duques de Borbón, de los que salió después la casa real.",
+  "summary": "Clermont-en-Beauvaisis, north of Paris, had counts of its own until the beginning of the 13th century, when the king of France bought it. Saint Louis gave it in 1269 to his son Robert. Robert's descendants were the dukes of Bourbon, from whom the royal house later came.",
+  "historia": {
+   "origen": "Los señores de Clermont empezaron a llamarse condes en 1103, cuando Renaud se casó con la condesa de Vermandois. Una hija de la familia, Margarita, se casó con el conde Carlos de Flandes. La condesa Catalina heredó Clermont en 1192 y se casó con Luis de Blois.",
+   "gobierno": "Luis de Blois murió en 1205 cerca de Adrianópolis, durante la cuarta cruzada. Su hijo Teobaldo VI murió sin hijos en 1218. Varios parientes renunciaron entonces a sus derechos, y el condado se vendió a la corona de Francia.",
+   "desenlace": "Roberto, el hijo menor de Luis IX, recibió Clermont y se casó con la heredera de Borbón. Quedó enfermo por los golpes recibidos en un torneo. Su hijo Luis fue el primer duque de Borbón, por concesión del rey en 1327."
+  },
+  "history": {
+   "origen": "The lords of Clermont began to call themselves counts in 1103, when Renaud married the countess of Vermandois. A daughter of the family, Margaret, married Count Charles of Flanders. Countess Catherine inherited Clermont in 1192 and married Louis of Blois.",
+   "gobierno": "Louis of Blois died in 1205 near Adrianople, during the Fourth Crusade. His son Theobald VI died without children in 1218. Several relatives then gave up their rights, and the county was sold to the crown of France.",
+   "desenlace": "Robert, the youngest son of Louis IX, received Clermont and married the heiress of Bourbon. He was left ill by the blows he received in a tournament. His son Louis was the first duke of Bourbon, by grant of the king in 1327."
+  },
+  "evolucion": [
+   {
+    "anio": 1192,
+    "texto": "Catalina hereda el condado de Clermont, casada con Luis de Blois.",
+    "text": "Catherine, married to Louis of Blois, inherits the county of Clermont."
+   },
+   {
+    "anio": 1205,
+    "texto": "El conde Luis de Blois muere en combate cerca de Adrianópolis.",
+    "text": "Count Louis of Blois dies in battle near Adrianople."
+   },
+   {
+    "anio": 1218,
+    "texto": "Muere Teobaldo VI de Blois, y el condado se vende a la corona de Francia.",
+    "text": "Theobald VI of Blois dies, and the county is sold to the crown of France."
+   },
+   {
+    "anio": 1269,
+    "texto": "Luis IX de Francia entrega Clermont a su hijo Roberto.",
+    "text": "Louis IX of France gives Clermont to his son Robert."
+   },
+   {
+    "anio": 1317,
+    "texto": "Muere Roberto de Clermont, y hereda su hijo mayor, Luis.",
+    "text": "Robert of Clermont dies, and his eldest son, Louis, inherits."
+   },
+   {
+    "anio": 1327,
+    "texto": "Carlos IV de Francia nombra a Luis de Clermont duque de Borbón.",
+    "text": "Charles IV of France makes Louis of Clermont duke of Bourbon."
+   }
+  ],
+  "sinEnlace": [
+   "Clermont"
+  ]
+ },
+ "Vizcondado de Thouars": {
+  "resumen": "Los vizcondes de Thouars fueron de los señores más poderosos del Poitou, entre el Loira y el Atlántico. Aparecen en el siglo IX y gobernaron durante quinientos años. Cambiaron varias veces de bando entre los reyes de Francia y los de Inglaterra.",
+  "summary": "The viscounts of Thouars were among the most powerful lords of Poitou, between the Loire and the Atlantic. They appear in the 9th century and ruled for five hundred years. They changed sides several times between the kings of France and those of England.",
+  "historia": {
+   "origen": "Un documento del año 833 menciona ya el vizcondado, y el primer vizconde conocido aparece en 876. Los vizcondes dominaron la parte norte del Poitou y protegieron las abadías de Saint-Jouin y de Saint-Laon.",
+   "gobierno": "El vizconde Aimerico IV murió asesinado en 1093, y su hijo Arberto II cayó en Jaffa durante una cruzada. En 1202, varios Thouars se unieron a la rebelión de Arturo de Bretaña contra Juan sin Tierra y acabaron presos.",
+   "desenlace": "Los vizcondes rindieron homenaje a Luis IX en 1227 y en 1230. Tuvieron que pagar después un rescate por sus tierras a Alfonso de Poitiers, hermano del rey. Luis de Thouars, muerto en 1370, solo dejó hijas, y el vizcondado pasó a otras familias."
+  },
+  "history": {
+   "origen": "A document of the year 833 already mentions the viscounty, and the first known viscount appears in 876. The viscounts dominated the northern part of Poitou and protected the abbeys of Saint-Jouin and Saint-Laon.",
+   "gobierno": "Viscount Aimery IV was murdered in 1093, and his son Arbert II fell at Jaffa during a crusade. In 1202, several of the Thouars joined the rebellion of Arthur of Brittany against John Lackland and ended up as prisoners.",
+   "desenlace": "The viscounts paid homage to Louis IX in 1227 and in 1230. They later had to pay Alphonse of Poitiers, the king's brother, to recover their lands. Louis of Thouars, who died in 1370, left only daughters, and the viscounty passed to other families."
+  },
+  "evolucion": [
+   {
+    "anio": 833,
+    "texto": "Un documento de Saumur menciona por primera vez el vizcondado de Thouars.",
+    "text": "A document from Saumur mentions the viscounty of Thouars for the first time."
+   },
+   {
+    "anio": 1102,
+    "texto": "El vizconde Arberto II muere en Jaffa durante una cruzada.",
+    "text": "Viscount Arbert II dies at Jaffa during a crusade."
+   },
+   {
+    "anio": 1202,
+    "texto": "Los Thouars apoyan la rebelión de Arturo de Bretaña y son capturados.",
+    "text": "The Thouars support the rebellion of Arthur of Brittany and are captured."
+   },
+   {
+    "anio": 1230,
+    "texto": "El vizconde Raimundo rinde homenaje al rey Luis IX de Francia.",
+    "text": "Viscount Raymond pays homage to King Louis IX of France."
+   },
+   {
+    "anio": 1370,
+    "texto": "Muere Luis de Thouars, y el vizcondado pasa a su hija Peronela.",
+    "text": "Louis of Thouars dies, and the viscounty passes to his daughter Péronelle."
+   }
+  ]
+ },
+ "Forez": {
+  "sinEnlace": [
+   "Albon",
+   "Ana",
+   "Anne"
+  ],
+  "resumen": "El Forez ocupa la cuenca alta del Loira, al oeste de Lyon. Sus condes lo fueron también de Lyon hasta 1173, cuando cedieron esa ciudad a su arzobispo. La segunda familia de condes gobernó hasta 1372, y el condado pasó después a los duques de Borbón.",
+  "summary": "Forez occupies the upper basin of the Loire, west of Lyon. Its counts were also counts of Lyon until 1173, when they gave that city up to its archbishop. The second family of counts ruled until 1372, and the county then passed to the dukes of Bourbon.",
+  "historia": {
+   "origen": "En el siglo X, Lyon y el Forez formaban parte del reino de Borgoña. Los condes compartían el poder en la ciudad con los arzobispos. El conde Guillermo I murió en 1097 en el asedio de Nicea, durante la primera cruzada.",
+   "gobierno": "Heredó una rama de los condes de Albon. Un acuerdo de 1173 dejó Lyon al arzobispo y el Forez al conde. Guido IV fue también conde de Nevers por su matrimonio, y fundó la iglesia de Nuestra Señora de Montbrison.",
+   "desenlace": "El conde Luis murió en 1362 en la batalla de Brignais contra las compañías de mercenarios. Su hermano Juan II murió diez años después sin hijos. El condado pasó al duque Luis II de Borbón, casado con la heredera Ana."
+  },
+  "history": {
+   "origen": "In the 10th century, Lyon and Forez were part of the kingdom of Burgundy. The counts shared power in the city with the archbishops. Count William I died in 1097 at the siege of Nicaea, during the First Crusade.",
+   "gobierno": "A branch of the counts of Albon inherited. An agreement of 1173 left Lyon to the archbishop and Forez to the count. Guy IV was also count of Nevers through his marriage, and founded the church of Notre-Dame de Montbrison.",
+   "desenlace": "Count Louis died in 1362 at the battle of Brignais against the companies of mercenaries. His brother John II died ten years later without children. The county passed to Duke Louis II of Bourbon, married to the heiress Anne."
+  },
+  "evolucion": [
+   {
+    "anio": 1097,
+    "texto": "El conde Guillermo I muere en el asedio de Nicea, en la primera cruzada.",
+    "text": "Count William I dies at the siege of Nicaea, in the First Crusade."
+   },
+   {
+    "anio": 1173,
+    "texto": "Los condes ceden Lyon a su arzobispo y se quedan con el Forez.",
+    "text": "The counts give Lyon up to its archbishop and keep Forez."
+   },
+   {
+    "anio": 1241,
+    "texto": "Guido IV muere en el sur de Italia al volver de Tierra Santa.",
+    "text": "Guy IV dies in southern Italy on his way back from the Holy Land."
+   },
+   {
+    "anio": 1362,
+    "texto": "El conde Luis muere en la batalla de Brignais contra los mercenarios.",
+    "text": "Count Louis dies at the battle of Brignais against the mercenaries."
+   },
+   {
+    "anio": 1372,
+    "texto": "Muere Juan II sin hijos, y heredan los duques de Borbón.",
+    "text": "John II dies without children, and the dukes of Bourbon inherit."
+   }
+  ]
+ },
+ "Coucy": {
+  "resumen": "Los señores de Coucy, entre Laon y Soissons, fueron de los barones más orgullosos de Francia, aunque nunca llevaron el título de conde de Coucy. Enguerrando VII se casó con una hija del rey de Inglaterra y murió prisionero de los turcos en 1397. Sus tierras pasaron después al duque de Orleans.",
+  "summary": "The lords of Coucy, between Laon and Soissons, were among the proudest barons of France, although they never bore the title of count of Coucy. Enguerrand VII married a daughter of the king of England and died a prisoner of the Turks in 1397. His lands later passed to the duke of Orléans.",
+  "historia": {
+   "origen": "Los Coucy reunieron en el siglo XII los señoríos de Coucy, Marle y La Fère. Enguerrando II participó en la segunda cruzada. Su hijo Raúl I murió en 1191 en el asedio de Acre, y su cuerpo fue llevado a la abadía de Foigny.",
+   "gobierno": "Enguerrando III gobernó durante la primera mitad del siglo XIII, cuando se levantó el gran castillo. Su hija María fue reina de Escocia. Raúl II murió en Egipto en 1250, y Enguerrando IV, su hermano, vivió hasta 1310 sin dejar hijos.",
+   "desenlace": "Heredó un sobrino de la familia de Guînes, que tomó el nombre de Coucy. Enguerrando VII fue rehén en Inglaterra desde 1360 y yerno de Eduardo III. Cayó prisionero en Nicópolis y murió de peste en Bursa. Luis de Orleans restauró el castillo hacia 1400."
+  },
+  "history": {
+   "origen": "In the 12th century the Coucys brought together the lordships of Coucy, Marle and La Fère. Enguerrand II took part in the Second Crusade. His son Raoul I died in 1191 at the siege of Acre, and his body was taken to the abbey of Foigny.",
+   "gobierno": "Enguerrand III ruled during the first half of the 13th century, when the great castle was built. His daughter Mary was queen of Scotland. Raoul II died in Egypt in 1250, and Enguerrand IV, his brother, lived until 1310 without leaving children.",
+   "desenlace": "A nephew of the family of Guînes inherited and took the name of Coucy. Enguerrand VII was a hostage in England from 1360 and a son-in-law of Edward III. He was captured at Nicopolis and died of plague in Bursa. Louis of Orléans restored the castle around 1400."
+  },
+  "evolucion": [
+   {
+    "anio": 1191,
+    "texto": "Raúl I de Coucy muere en el asedio de Acre, durante la tercera cruzada.",
+    "text": "Raoul I of Coucy dies at the siege of Acre, during the Third Crusade."
+   },
+   {
+    "anio": 1239,
+    "texto": "María, hija de Enguerrando III, se casa con Alejandro II de Escocia.",
+    "text": "Mary, a daughter of Enguerrand III, marries Alexander II of Scotland."
+   },
+   {
+    "anio": 1310,
+    "texto": "Muere Enguerrando IV, y el señorío pasa a la familia de Guînes.",
+    "text": "Enguerrand IV dies, and the lordship passes to the family of Guînes."
+   },
+   {
+    "anio": 1366,
+    "texto": "El rey de Inglaterra nombra a Enguerrando VII conde de Bedford.",
+    "text": "The king of England makes Enguerrand VII earl of Bedford."
+   },
+   {
+    "anio": 1397,
+    "texto": "Enguerrando VII muere de peste en Bursa, prisionero de los turcos.",
+    "text": "Enguerrand VII dies of plague in Bursa, a prisoner of the Turks."
+   }
+  ]
+ },
+ "Marle": {
+  "sinEnlace": [
+   "María",
+   "Marie"
+  ],
+  "resumen": "Marle es una pequeña ciudad de Picardía, al norte de Laon. Perteneció a la familia de los condes de Roucy y pasó por matrimonio a la de los condes de Amiens. Desde el siglo XII estuvo unida al señorío de Coucy, con el que compartió casi toda su historia.",
+  "summary": "Marle is a small town in Picardy, north of Laon. It belonged to the family of the counts of Roucy and passed by marriage to that of the counts of Amiens. From the 12th century it was joined to the lordship of Coucy, with which it shared almost all its history.",
+  "historia": {
+   "origen": "A principios del siglo XI, Marle era de Letaldo, hermano menor del conde Ebles de Roucy. Ebles dejó las armas y fue elegido arzobispo de Reims en 1021. La hija de Letaldo llevó el señorío a la familia de los condes de Amiens.",
+   "gobierno": "Los señores de Coucy reunieron las dos herencias. Enguerrando II, que fue a la segunda cruzada, se titulaba ya señor de Coucy y de Marle. Sus sucesores conservaron Marle junto con La Fère y otros castillos de la comarca.",
+   "desenlace": "En 1310 se extinguió la primera familia de Coucy, y Marle pasó a sus parientes de Guînes. El último señor, Enguerrando VII, murió en 1397 en poder de los turcos. Su hija María heredó sus tierras de Picardía."
+  },
+  "history": {
+   "origen": "At the beginning of the 11th century, Marle belonged to Létaud, a younger brother of Count Ebles of Roucy. Ebles gave up arms and was elected archbishop of Reims in 1021. Létaud's daughter brought the lordship to the family of the counts of Amiens.",
+   "gobierno": "The lords of Coucy brought the two inheritances together. Enguerrand II, who went on the Second Crusade, already styled himself lord of Coucy and Marle. His successors kept Marle together with La Fère and other castles of the district.",
+   "desenlace": "In 1310 the first family of Coucy died out, and Marle passed to its relatives of Guînes. The last lord, Enguerrand VII, died in 1397 in the hands of the Turks. His daughter Marie inherited his lands in Picardy."
+  },
+  "evolucion": [
+   {
+    "anio": 1021,
+    "texto": "Ebles de Roucy, hermano del señor de Marle, es elegido arzobispo de Reims.",
+    "text": "Ebles of Roucy, brother of the lord of Marle, is elected archbishop of Reims."
+   },
+   {
+    "anio": 1147,
+    "texto": "Enguerrando II, señor de Coucy y de Marle, parte a la segunda cruzada.",
+    "text": "Enguerrand II, lord of Coucy and Marle, leaves on the Second Crusade."
+   },
+   {
+    "anio": 1250,
+    "texto": "Enguerrando IV sucede a su hermano, muerto en la cruzada de Egipto.",
+    "text": "Enguerrand IV succeeds his brother, killed on the crusade in Egypt."
+   },
+   {
+    "anio": 1310,
+    "texto": "Marle pasa con Coucy a la familia de los condes de Guînes.",
+    "text": "Marle passes with Coucy to the family of the counts of Guînes."
+   },
+   {
+    "anio": 1397,
+    "texto": "Muere Enguerrando VII, y su hija María hereda Coucy y Marle.",
+    "text": "Enguerrand VII dies, and his daughter Marie inherits Coucy and Marle."
+   }
+  ]
+ },
+ "Condado de Gruyère": {
+  "resumen": "El condado de Gruyère ocupaba el valle alto del Sarine, en los Alpes de la actual Suiza. Sus condes aparecen en el siglo XI y se hicieron vasallos de Saboya en el XIII. Fueron señores de pastores y ganaderos, a los que concedieron libertades.",
+  "summary": "The county of Gruyère occupied the upper valley of the Sarine, in the Alps of present-day Switzerland. Its counts appear in the 11th century and became vassals of Savoy in the 13th. They were lords of shepherds and cattle farmers, to whom they granted liberties.",
+  "historia": {
+   "origen": "La comarca se llamaba antes Ogo, o tierra alta, y pertenecía al reino de Borgoña. Cuando el obispo de Lausana recibió el condado de Vaud, en el siglo XI, Gruyère se separó con señores propios. Hacia 1136 fundaron la abadía de Humilimont.",
+   "gobierno": "En 1244, el conde Rodolfo III entregó su castillo a Pedro de Saboya, que lo devolvió como feudo a uno de sus hijos. En 1289, el conde Amadeo V de Saboya confirmó esa dependencia. Los condes fundaron la cartuja de La Part-Dieu en 1307.",
+   "desenlace": "Los condes liberaron a la gente de Gessenay, en la parte alta del valle, y ganaron otros señoríos, como Aubonne. La línea principal acabó con Antonio, muerto hacia 1433. Le sucedieron sus hijos, y una hermana les disputó la herencia."
+  },
+  "history": {
+   "origen": "The district was formerly called Ogo, or high land, and belonged to the kingdom of Burgundy. When the bishop of Lausanne received the county of Vaud, in the 11th century, Gruyère separated with lords of its own. Around 1136 they founded the abbey of Humilimont.",
+   "gobierno": "In 1244, Count Rudolf III handed his castle to Peter of Savoy, who gave it back as a fief to one of his sons. In 1289, Count Amadeus V of Savoy confirmed that dependence. The counts founded the charterhouse of La Part-Dieu in 1307.",
+   "desenlace": "The counts freed the people of Gessenay, in the upper part of the valley, and gained other lordships, such as Aubonne. The main line ended with Antoine, who died around 1433. His sons succeeded him, and a sister disputed the inheritance with them."
+  },
+  "evolucion": [
+   {
+    "anio": 1136,
+    "texto": "Los condes de Gruyère fundan la abadía de Humilimont, junto a Marsens.",
+    "text": "The counts of Gruyère found the abbey of Humilimont, beside Marsens."
+   },
+   {
+    "anio": 1244,
+    "texto": "El conde Rodolfo III reconoce como señor a Pedro de Saboya.",
+    "text": "Count Rudolf III recognises Peter of Savoy as his lord."
+   },
+   {
+    "anio": 1307,
+    "texto": "La familia funda la cartuja de La Part-Dieu, cerca de Gruyères.",
+    "text": "The family founds the charterhouse of La Part-Dieu, near Gruyères."
+   },
+   {
+    "anio": 1312,
+    "texto": "El conde Pedro libera de cargas a los habitantes de Gessenay.",
+    "text": "Count Peter frees the inhabitants of Gessenay from their burdens."
+   },
+   {
+    "anio": 1393,
+    "texto": "Rodolfo de Gruyère compra el señorío de Aubonne a la regente de Saboya.",
+    "text": "Rudolf of Gruyère buys the lordship of Aubonne from the regent of Savoy."
+   }
+  ]
+ },
+ "Condado de Toggenburgo": {
+  "sinEnlace": [
+   "Federico VII",
+   "Frederick VII",
+   "Federico V",
+   "Frederick V"
+  ],
+  "resumen": "El Toggenburgo es el valle alto del río Thur, en el este de Suiza. Sus condes aparecen en el siglo XI y reunieron muchas tierras entre Zúrich y los Grisones. El último, Federico VII, murió sin hijos en 1436, y su herencia provocó una guerra entre los suizos.",
+  "summary": "Toggenburg is the upper valley of the river Thur, in the east of Switzerland. Its counts appear in the 11th century and gathered many lands between Zurich and the Grisons. The last, Frederick VII, died without children in 1436, and his inheritance caused a war among the Swiss.",
+  "historia": {
+   "origen": "Diethelm de Toggenburgo y sus hijos aparecen en un documento de 1044. Tenían por vecina a la abadía de San Galo, y uno de la familia, Folknand, murió en 1081 durante un ataque contra ella. En el siglo XIII ya se titulaban condes.",
+   "gobierno": "Diethelm VII mató en 1226 a su hermano Federico. La familia favoreció a los hospitalarios de Bubikon y al monasterio de San Juan en el valle del Thur. Diethelm X murió en 1337 en el combate de Grynau.",
+   "desenlace": "Federico V se casó con Cunegunda de Vaz, heredera de tierras en los Grisones. Su nieto Federico VII murió en Feldkirch en 1436 sin herederos ni testamento claro. La abadía de San Galo compró el valle en 1468 y lo gobernó hasta 1798."
+  },
+  "history": {
+   "origen": "Diethelm of Toggenburg and his sons appear in a document of 1044. The abbey of Saint Gall was their neighbour, and one of the family, Folknand, died in 1081 during an attack on it. By the 13th century they already styled themselves counts.",
+   "gobierno": "Diethelm VII killed his brother Frederick in 1226. The family favoured the Hospitallers of Bubikon and the monastery of Saint John in the Thur valley. Diethelm X died in 1337 in the fight at Grynau.",
+   "desenlace": "Frederick V married Kunigunde of Vaz, heiress of lands in the Grisons. His grandson Frederick VII died in Feldkirch in 1436 without heirs or a clear will. The abbey of Saint Gall bought the valley in 1468 and ruled it until 1798."
+  },
+  "evolucion": [
+   {
+    "anio": 1044,
+    "texto": "Un documento de Estrasburgo menciona a Diethelm de Toggenburgo y a sus hijos.",
+    "text": "A document from Strasbourg mentions Diethelm of Toggenburg and his sons."
+   },
+   {
+    "anio": 1226,
+    "texto": "El conde Diethelm VII asesina a su hermano menor, Federico.",
+    "text": "Count Diethelm VII murders his younger brother, Frederick."
+   },
+   {
+    "anio": 1337,
+    "texto": "Federico V se casa con Cunegunda de Vaz, heredera en los Grisones.",
+    "text": "Frederick V marries Kunigunde of Vaz, an heiress in the Grisons."
+   },
+   {
+    "anio": 1436,
+    "texto": "Muere en Feldkirch Federico VII, el último conde de Toggenburgo.",
+    "text": "Frederick VII, the last count of Toggenburg, dies in Feldkirch."
+   },
+   {
+    "anio": 1468,
+    "texto": "La abadía de San Galo compra el valle a los herederos.",
+    "text": "The abbey of Saint Gall buys the valley from the heirs."
+   },
+   {
+    "anio": 1798,
+    "texto": "Termina el gobierno de los abades con la reorganización de Suiza.",
+    "text": "The rule of the abbots ends with the reorganisation of Switzerland."
+   }
+  ]
+ },
+ "Montfort": {
+  "resumen": "Los condes de Montfort gobernaron tierras a ambos lados del alto Rin, en el actual Vorarlberg, y al norte del lago de Constanza. La familia se dividió en las ramas de Feldkirch, Bregenz y Tettnang. Los duques de Austria fueron comprando la mayor parte de sus señoríos.",
+  "summary": "The counts of Montfort ruled lands on both sides of the upper Rhine, in present-day Vorarlberg, and north of Lake Constance. The family divided into the branches of Feldkirch, Bregenz and Tettnang. The dukes of Austria gradually bought most of their lordships.",
+  "historia": {
+   "origen": "El nombre procede de un castillo cercano a Götzis. Los condes descendían de los condes palatinos de Tubinga y extendieron sus dominios a Bregenz, Feldkirch y Tettnang. El conde Hugo aparece con el título de Montfort en 1209, en un documento del obispo de Constanza.",
+   "gobierno": "A finales del siglo XIII ya había tres ramas. La de Feldkirch gobernaba el valle del Rin, la de Bregenz la orilla del lago y la de Tettnang las tierras del norte. Uno de los Montfort, Rodolfo, fue obispo de Constanza y murió en 1334.",
+   "desenlace": "La rama de Feldkirch se extinguió a finales del siglo XIV. La de Bregenz se repartió la ciudad en 1409 con sus parientes, y los de Tettnang se dividieron en 1408. Juan, conde de esta familia, tuvo Rothenfels hasta su muerte en 1529."
+  },
+  "history": {
+   "origen": "The name comes from a castle near Götzis. The counts descended from the counts palatine of Tübingen and extended their domains to Bregenz, Feldkirch and Tettnang. Count Hugo appears with the title of Montfort in 1209, in a document of the bishop of Constance.",
+   "gobierno": "By the end of the 13th century there were already three branches. That of Feldkirch ruled the Rhine valley, that of Bregenz the shore of the lake and that of Tettnang the lands to the north. One of the Montforts, Rudolf, was bishop of Constance and died in 1334.",
+   "desenlace": "The Feldkirch branch died out at the end of the 14th century. That of Bregenz divided the town in 1409 with its relatives, and those of Tettnang divided in 1408. John, a count of this family, held Rothenfels until his death in 1529."
+  },
+  "evolucion": [
+   {
+    "anio": 1209,
+    "texto": "El conde Hugo de Montfort aparece en un documento del obispo de Constanza.",
+    "text": "Count Hugo of Montfort appears in a document of the bishop of Constance."
+   },
+   {
+    "anio": 1310,
+    "texto": "Muere Hugo IV, conde de Montfort en Feldkirch, y heredan sus hijos.",
+    "text": "Hugo IV, count of Montfort in Feldkirch, dies, and his sons inherit."
+   },
+   {
+    "anio": 1338,
+    "texto": "Los condes se reparten las tierras de la rama de Bregenz.",
+    "text": "The counts divide the lands of the Bregenz branch among themselves."
+   },
+   {
+    "anio": 1354,
+    "texto": "Los hermanos de la rama de Tettnang dividen la herencia de su padre.",
+    "text": "The brothers of the Tettnang branch divide their father's inheritance."
+   },
+   {
+    "anio": 1409,
+    "texto": "El conde Ulrico pacta el reparto de Bregenz con sus parientes.",
+    "text": "Count Ulrich agrees on the division of Bregenz with his relatives."
+   }
+  ],
+  "sinEnlace": [
+   "Montforts"
+  ]
+ },
+ "Condado de Werdenberg": {
+  "sinEnlace": [
+   "Rodolfo I",
+   "Rudolf I",
+   "Hugo I",
+   "Montforts"
+  ],
+  "resumen": "Los condes de Werdenberg eran una rama de los Montfort, con castillos en el alto valle del Rin, entre Suiza y Austria. Se dividieron en las líneas de Sargans y de Heiligenberg, y una de ellas llegó a tener Sigmaringen, junto al Danubio.",
+  "summary": "The counts of Werdenberg were a branch of the Montforts, with castles in the upper Rhine valley, between Switzerland and Austria. They divided into the lines of Sargans and Heiligenberg, and one of them came to hold Sigmaringen, beside the Danube.",
+  "historia": {
+   "origen": "El primer conde, Rodolfo I, era hijo de Hugo I de Montfort y murió hacia 1245. Sus hijos Hugo y Hartmann se repartieron la herencia. Hugo compró el condado de Heiligenberg, y el rey Rodolfo I lo confirmó en 1270.",
+   "gobierno": "La línea de Hartmann gobernó Sargans y se unió por matrimonio con los señores de Vaz. La de Hugo se quedó con Heiligenberg y Rheineck. Las dos vendieron y empeñaron muchas tierras durante el siglo XIV.",
+   "desenlace": "Eberardo de Werdenberg recibió Sigmaringen del conde de Wurtemberg en 1399. Sus hijos se repartieron las tierras de Suabia en 1441. Los castillos del valle del Rin se fueron perdiendo a favor de los suizos y de Austria."
+  },
+  "history": {
+   "origen": "The first count, Rudolf I, was a son of Hugo I of Montfort and died around 1245. His sons Hugo and Hartmann divided the inheritance. Hugo bought the county of Heiligenberg, and King Rudolf I confirmed it in 1270.",
+   "gobierno": "Hartmann's line ruled Sargans and was joined by marriage to the lords of Vaz. That of Hugo kept Heiligenberg and Rheineck. Both sold and pledged many lands during the 14th century.",
+   "desenlace": "Eberhard of Werdenberg received Sigmaringen from the count of Württemberg in 1399. His sons divided the lands in Swabia in 1441. The castles of the Rhine valley were gradually lost to the Swiss and to Austria."
+  },
+  "evolucion": [
+   {
+    "anio": 1270,
+    "texto": "El rey Rodolfo I confirma a Hugo I la compra del condado de Heiligenberg.",
+    "text": "King Rudolf I confirms to Hugo I the purchase of the county of Heiligenberg."
+   },
+   {
+    "anio": 1337,
+    "texto": "Rodolfo IV de Sargans se casa por estos años con Úrsula de Vaz.",
+    "text": "Rudolf IV of Sargans marries Ursula of Vaz around this time."
+   },
+   {
+    "anio": 1361,
+    "texto": "Muere Rodolfo IV, conde de Werdenberg en Sargans, y hereda su línea.",
+    "text": "Rudolf IV, count of Werdenberg in Sargans, dies, and his line inherits."
+   },
+   {
+    "anio": 1399,
+    "texto": "El conde de Wurtemberg vende Sigmaringen a Eberardo de Werdenberg.",
+    "text": "The count of Württemberg sells Sigmaringen to Eberhard of Werdenberg."
+   },
+   {
+    "anio": 1441,
+    "texto": "Los hijos de Eberardo se reparten las tierras de la familia en Suabia.",
+    "text": "Eberhard's sons divide the family's lands in Swabia."
+   }
+  ]
+ },
+ "Ventadour": {
+  "resumen": "Ventadour, en las montañas del Lemosín, fue la cuna de una familia de vizcondes unida a la poesía de los trovadores. Salió de la casa de Comborn en el siglo XI. En el XIV, sus señores recibieron el título de condes, y la herencia pasó después a los Lévis.",
+  "summary": "Ventadour, in the mountains of the Limousin, was the cradle of a family of viscounts linked to the poetry of the troubadours. It came from the house of Comborn in the 11th century. In the 14th, its lords received the title of counts, and the inheritance later passed to the Lévis.",
+  "historia": {
+   "origen": "Ebles, de la familia de los vizcondes de Comborn, se repartió las tierras con sus hermanos y se quedó con Ventadour. Murió en 1095. Su hijo Ebles II, llamado el Cantor, amó hasta la vejez las canciones alegres, según un cronista de la época.",
+   "gobierno": "Ebles II murió en Montecassino, igual que su hijo Ebles III. Casi todos los vizcondes llevaron ese mismo nombre. La familia se casó con las de Turena y Montpellier. Ebles VI partió a la cruzada en 1249 y rindió homenaje al rey de Francia.",
+   "desenlace": "Bernardo aparece como conde de Ventadour en 1363. Jacques de Ventadour murió en 1424 luchando contra los ingleses en Verneuil. El conde Luis, muerto en 1500, solo dejó una hija, Blanca, casada con Luis de Lévis, y heredó el hijo de ambos."
+  },
+  "history": {
+   "origen": "Ebles, of the family of the viscounts of Comborn, divided the lands with his brothers and kept Ventadour. He died in 1095. His son Ebles II, called the Singer, loved joyful songs until his old age, according to a chronicler of the time.",
+   "gobierno": "Ebles II died at Montecassino, like his son Ebles III. Almost all the viscounts bore that same name. The family married into those of Turenne and Montpellier. Ebles VI left on crusade in 1249 and paid homage to the king of France.",
+   "desenlace": "Bernard appears as count of Ventadour in 1363. Jacques of Ventadour died in 1424 fighting the English at Verneuil. Count Louis, who died in 1500, left only a daughter, Blanche, married to Louis of Lévis, and their son inherited."
+  },
+  "evolucion": [
+   {
+    "anio": 1095,
+    "texto": "Muere Ebles, el primer vizconde de Ventadour, y le sucede su hijo.",
+    "text": "Ebles, the first viscount of Ventadour, dies, and his son succeeds him."
+   },
+   {
+    "anio": 1170,
+    "texto": "Ebles III muere en Montecassino, y hereda su hijo Ebles IV.",
+    "text": "Ebles III dies at Montecassino, and his son Ebles IV inherits."
+   },
+   {
+    "anio": 1363,
+    "texto": "Bernardo de Ventadour aparece ya con el título de conde.",
+    "text": "Bernard of Ventadour already appears with the title of count."
+   },
+   {
+    "anio": 1424,
+    "texto": "Jacques de Ventadour muere en la batalla de Verneuil contra los ingleses.",
+    "text": "Jacques of Ventadour dies at the battle of Verneuil against the English."
+   },
+   {
+    "anio": 1500,
+    "texto": "Muere el conde Luis, y el condado pasa a su nieto Carlos de Lévis.",
+    "text": "Count Louis dies, and the county passes to his grandson Charles of Lévis."
+   }
+  ]
+ },
+ "Laval": {
+  "sinEnlace": [
+   "Clermont",
+   "Emma",
+   "Ana",
+   "Anne"
+  ],
+  "resumen": "Laval creció alrededor de un castillo levantado junto al río Mayenne, en la frontera entre el Maine y Bretaña. Sus señores se llamaron casi todos Guido. El señorío pasó en el siglo XIII a los Montmorency, y Carlos VII lo hizo condado en 1429.",
+  "summary": "Laval grew around a castle built beside the river Mayenne, on the border between Maine and Brittany. Its lords were almost all called Guy. The lordship passed in the 13th century to the Montmorencys, and Charles VII made it a county in 1429.",
+  "historia": {
+   "origen": "Guido I construyó el castillo a principios del siglo XI, como vasallo de los condes del Maine. La primera familia dio seis señores llamados Guido. Uno de ellos fundó en 1152 la abadía cisterciense de Clermont, donde se enterraron sus sucesores.",
+   "gobierno": "La heredera, Emma, se casó con Mateo II de Montmorency. Su hijo recibió Laval y tomó también el nombre de Guido, que se hizo obligatorio para los herederos. A principios del siglo XV, la heredera Ana llevó el señorío a otra familia bretona.",
+   "desenlace": "Guido XIV fue nombrado conde el día de la coronación de Carlos VII, en 1429. Sus descendientes se casaron con hijas de duques y de reyes. En 1793, los contrarrevolucionarios de la Vendée vencieron cerca de la ciudad al ejército de la República."
+  },
+  "history": {
+   "origen": "Guy I built the castle at the beginning of the 11th century, as a vassal of the counts of Maine. The first family produced six lords called Guy. One of them founded in 1152 the Cistercian abbey of Clermont, where his successors were buried.",
+   "gobierno": "The heiress, Emma, married Matthew II of Montmorency. Her son received Laval and also took the name of Guy, which became compulsory for the heirs. At the beginning of the 15th century, the heiress Anne brought the lordship to another Breton family.",
+   "desenlace": "Guy XIV was made a count on the day of the coronation of Charles VII, in 1429. His descendants married daughters of dukes and kings. In 1793, the counter-revolutionaries of the Vendée defeated the army of the Republic near the town."
+  },
+  "evolucion": [
+   {
+    "anio": 1002,
+    "texto": "Guido I levanta por estos años el castillo de Laval, junto al Mayenne.",
+    "text": "Guy I builds the castle of Laval beside the Mayenne around this time."
+   },
+   {
+    "anio": 1152,
+    "texto": "Guido de Laval funda la abadía de Clermont con su madre, Emma.",
+    "text": "Guy of Laval founds the abbey of Clermont with his mother, Emma."
+   },
+   {
+    "anio": 1264,
+    "texto": "Muere Emma de Laval, y el señorío queda en manos de los Montmorency.",
+    "text": "Emma of Laval dies, and the lordship remains in the hands of the Montmorencys."
+   },
+   {
+    "anio": 1429,
+    "texto": "Carlos VII convierte el señorío de Laval en condado.",
+    "text": "Charles VII turns the lordship of Laval into a county."
+   },
+   {
+    "anio": 1500,
+    "texto": "Guido XVI hereda de su tío y se casa con Carlota de Nápoles.",
+    "text": "Guy XVI inherits from his uncle and marries Charlotte of Naples."
+   }
+  ]
+ },
+ "Beylicato de Eşref": {
+  "sinEnlace": [
+   "Solimán",
+   "Mehmed",
+   "Süleyman"
+  ],
+  "resumen": "El beylicato de Eşref fue uno de los pequeños Estados turcos que surgieron al debilitarse los selyúcidas. Tuvo su centro en Beyşehir, junto a un gran lago al oeste de Konya. Duró hasta 1326, cuando un gobernador de los mongoles mató a su último señor.",
+  "summary": "The beylik of Eşref was one of the small Turkish states that arose as the Seljuks weakened. Its centre was Beyşehir, beside a large lake west of Konya. It lasted until 1326, when a governor of the Mongols killed its last lord.",
+  "historia": {
+   "origen": "La familia de Eşref se estableció al oeste de los karamánidas a finales del siglo XIII. Los sultanes de Konya ya no podían imponerse, y cada jefe turco gobernaba su comarca por su cuenta, bajo la autoridad lejana de los mongoles de Persia.",
+   "gobierno": "Solimán, hijo de Eşref, fortificó Beyşehir. Una inscripción sobre la puerta de la muralla recuerda su nombre, y la ciudad llegó a llamarse Süleymanşehir. Murió en 1302 y dejó el gobierno a su hijo Mehmed.",
+   "desenlace": "Mehmed extendió su poder hacia Akşehir y Bolvadin. En 1314 se sometió a Timurtaş, el gobernador mongol. Doce años después, Timurtaş se rebeló, tomó Beyşehir y lo mató. Los karamánidas y los señores de Hamid se repartieron sus tierras."
+  },
+  "history": {
+   "origen": "The family of Eşref settled to the west of the Karamanids at the end of the 13th century. The sultans of Konya could no longer impose themselves, and each Turkish chief ruled his district on his own, under the distant authority of the Mongols of Persia.",
+   "gobierno": "Süleyman, a son of Eşref, fortified Beyşehir. An inscription over the gate of the wall recalls his name, and the town came to be called Süleymanşehir. He died in 1302 and left the government to his son Mehmed.",
+   "desenlace": "Mehmed extended his power towards Akşehir and Bolvadin. In 1314 he submitted to Timurtash, the Mongol governor. Twelve years later, Timurtash rebelled, took Beyşehir and killed him. The Karamanids and the lords of Hamid divided his lands."
+  },
+  "evolucion": [
+   {
+    "anio": 1302,
+    "texto": "Muere Solimán, que había fortificado Beyşehir, y le sucede Mehmed.",
+    "text": "Süleyman, who had fortified Beyşehir, dies, and Mehmed succeeds him."
+   },
+   {
+    "anio": 1314,
+    "texto": "Mehmed rinde homenaje al gobernador mongol Timurtaş.",
+    "text": "Mehmed pays homage to the Mongol governor Timurtash."
+   },
+   {
+    "anio": 1325,
+    "texto": "Mehmed domina también Akşehir y Bolvadin en sus últimos años.",
+    "text": "Mehmed also controls Akşehir and Bolvadin in his last years."
+   },
+   {
+    "anio": 1326,
+    "texto": "Timurtaş toma Beyşehir y mata a Mehmed; los vecinos se reparten sus tierras.",
+    "text": "Timurtash takes Beyşehir and kills Mehmed; the neighbours divide his lands."
+   }
+  ]
+ },
+ "Palatinado-Sulzbach": {
+  "resumen": "El Palatinado-Sulzbach fue un pequeño Estado de los Wittelsbach en el norte de Baviera. Nació en 1615 como parte de una herencia y fue ducado desde 1660. Su último duque, Carlos Teodoro, reunió por herencia el Palatinado y Baviera.",
+  "summary": "Palatinate-Sulzbach was a small state of the Wittelsbachs in the north of Bavaria. It was born in 1615 as part of an inheritance and was a duchy from 1660. Its last duke, Charles Theodore, brought together the Palatinate and Bavaria by inheritance.",
+  "historia": {
+   "origen": "A la muerte del conde palatino de Neoburgo, sus hijos se repartieron las tierras. Augusto recibió Sulzbach en 1615 y gobernó hasta 1632. Murió durante la guerra de los Treinta Años, y le sucedió un niño de diez años.",
+   "gobierno": "Ese niño, Cristián Augusto, gobernó hasta 1708. Se casó en Estocolmo con una viuda de la casa de Nassau, y el emperador le dio en 1660 el título de duque. Su hijo Teodoro Eustaquio mantuvo la corte en la ciudad.",
+   "desenlace": "La línea principal de los Wittelsbach se quedaba sin herederos. Carlos Teodoro, duque desde 1733, heredó el Palatinado electoral en 1743 y Baviera en 1777. Sulzbach quedó unido desde entonces a los dominios bávaros."
+  },
+  "history": {
+   "origen": "On the death of the count palatine of Neuburg, his sons divided the lands. Augustus received Sulzbach in 1615 and ruled until 1632. He died during the Thirty Years' War, and a boy of ten succeeded him.",
+   "gobierno": "That boy, Christian Augustus, ruled until 1708. He married a widow of the house of Nassau in Stockholm, and the emperor gave him the title of duke in 1660. His son Theodore Eustace kept the court in the town.",
+   "desenlace": "The main line of the Wittelsbachs was running out of heirs. Charles Theodore, duke from 1733, inherited the Electoral Palatinate in 1743 and Bavaria in 1777. From then on Sulzbach was joined to the Bavarian domains."
+  },
+  "evolucion": [
+   {
+    "anio": 1615,
+    "texto": "Augusto, hijo del conde palatino de Neoburgo, recibe Sulzbach.",
+    "text": "Augustus, a son of the count palatine of Neuburg, receives Sulzbach."
+   },
+   {
+    "anio": 1632,
+    "texto": "Muere Augusto, y hereda su hijo Cristián Augusto, menor de edad.",
+    "text": "Augustus dies, and his son Christian Augustus inherits as a minor."
+   },
+   {
+    "anio": 1660,
+    "texto": "El emperador concede a Cristián Augusto el título de duque de Sulzbach.",
+    "text": "The emperor grants Christian Augustus the title of duke of Sulzbach."
+   },
+   {
+    "anio": 1733,
+    "texto": "Carlos Teodoro hereda el ducado de su padre a los ocho años.",
+    "text": "Charles Theodore inherits the duchy from his father at the age of eight."
+   },
+   {
+    "anio": 1743,
+    "texto": "Carlos Teodoro hereda el Palatinado electoral de un primo lejano.",
+    "text": "Charles Theodore inherits the Electoral Palatinate from a distant cousin."
+   },
+   {
+    "anio": 1777,
+    "texto": "Carlos Teodoro hereda también Baviera, y Sulzbach se une a ella.",
+    "text": "Charles Theodore also inherits Bavaria, and Sulzbach is joined to it."
+   }
+  ]
+ },
+ "Hesse-Rotenburg": {
+  "sinEnlace": [
+   "Carlos Manuel",
+   "Charles Emmanuel",
+   "Ernesto",
+   "Ernest",
+   "Víctor Amadeo",
+   "Victor Amadeus"
+  ],
+  "resumen": "Hesse-Rotenburg fue un pequeño Estado católico formado con una parte de Hesse-Kassel, junto al río Fulda. Sus landgraves dependían de la rama principal de la familia. Dieron una reina a Cerdeña y duraron hasta 1834, cuando se extinguió la línea.",
+  "summary": "Hesse-Rotenburg was a small Catholic state formed with a part of Hesse-Kassel, beside the river Fulda. Its landgraves depended on the main branch of the family. They gave a queen to Sardinia and lasted until 1834, when the line died out.",
+  "historia": {
+   "origen": "Los hijos menores de Mauricio de Hesse-Kassel recibieron en 1627 una cuarta parte de las tierras. Uno de ellos, Ernesto, reunió poco a poco las partes de sus hermanos. En 1652 se hizo católico y fijó su residencia en Rotenburg y Rheinfels.",
+   "gobierno": "Sus dos hijos se repartieron la herencia en 1693. El mayor siguió la línea de Rotenburg, y el otro fundó la de Wanfried. Una nieta del mayor, Polixena, se casó con Carlos Manuel III de Cerdeña, y otra, Carolina, con el duque de Borbón.",
+   "desenlace": "Carlos Manuel fue landgrave hasta 1812. Su hijo Víctor Amadeo recibió del rey de Prusia el ducado de Racibórz y el principado de Corvey en 1821. Murió sin hijos en 1834, y las tierras de Hesse volvieron a la rama principal."
+  },
+  "history": {
+   "origen": "The younger sons of Maurice of Hesse-Kassel received a quarter of the lands in 1627. One of them, Ernest, gradually brought together his brothers' shares. In 1652 he became a Catholic and took up residence in Rotenburg and Rheinfels.",
+   "gobierno": "His two sons divided the inheritance in 1693. The elder continued the line of Rotenburg, and the other founded that of Wanfried. A granddaughter of the elder, Polyxena, married Charles Emmanuel III of Sardinia, and another, Caroline, the duke of Bourbon.",
+   "desenlace": "Charles Emmanuel was landgrave until 1812. His son Victor Amadeus received the duchy of Racibórz and the principality of Corvey from the king of Prussia in 1821. He died without children in 1834, and the lands in Hesse returned to the main branch."
+  },
+  "evolucion": [
+   {
+    "anio": 1627,
+    "texto": "Los hijos menores del landgrave Mauricio reciben una cuarta parte de Hesse-Kassel.",
+    "text": "The younger sons of Landgrave Maurice receive a quarter of Hesse-Kassel."
+   },
+   {
+    "anio": 1652,
+    "texto": "El landgrave Ernesto se convierte al catolicismo con su familia.",
+    "text": "Landgrave Ernest converts to Catholicism with his family."
+   },
+   {
+    "anio": 1693,
+    "texto": "Muere Ernesto, y sus dos hijos se reparten Rotenburg y Wanfried.",
+    "text": "Ernest dies, and his two sons divide Rotenburg and Wanfried."
+   },
+   {
+    "anio": 1724,
+    "texto": "Polixena de Hesse-Rotenburg se casa con el heredero de Cerdeña.",
+    "text": "Polyxena of Hesse-Rotenburg marries the heir to Sardinia."
+   },
+   {
+    "anio": 1821,
+    "texto": "Víctor Amadeo recibe de Prusia los títulos de Racibórz y Corvey.",
+    "text": "Victor Amadeus receives from Prussia the titles of Racibórz and Corvey."
+   },
+   {
+    "anio": 1834,
+    "texto": "Muere Víctor Amadeo, el último landgrave de Hesse-Rotenburg.",
+    "text": "Victor Amadeus, the last landgrave of Hesse-Rotenburg, dies."
+   }
+  ]
+ },
+ "Veldenz": {
+  "sinEnlace": [
+   "Federico III",
+   "Frederick III",
+   "Enrique III",
+   "Henry III",
+   "Federico II",
+   "Frederick II",
+   "Gerlach V"
+  ],
+  "resumen": "Veldenz, cerca del río Mosela, dio nombre a un condado formado por tierras dispersas entre el Mosela y el Palatinado. Pasó por herencia a la familia Geroldseck en el siglo XIII y a los Wittelsbach en el XV. Entre 1543 y 1694 tuvo condes palatinos propios.",
+  "summary": "Veldenz, near the river Moselle, gave its name to a county made up of scattered lands between the Moselle and the Palatinate. It passed by inheritance to the Geroldseck family in the 13th century and to the Wittelsbachs in the 15th. Between 1543 and 1694 it had counts palatine of its own.",
+  "historia": {
+   "origen": "Los condes aparecen en el siglo XII, casi todos con el nombre de Gerlach. Tenían tierras de los obispos de Verdún y de Worms. Gerlach V murió hacia 1260 y dejó una hija, que llevó el condado a la familia Geroldseck.",
+   "gobierno": "Los nuevos condes se dividieron las tierras en 1387. El último, Federico III, murió antes de octubre de 1444. Su hija Ana se había casado en 1410 con Esteban, conde palatino, que reunió así Veldenz, Simmern y Zweibrücken.",
+   "desenlace": "En 1543, un miembro menor de la familia, Ruperto, recibió Veldenz y Lauterecken de su sobrino. Su hijo Jorge Juan se casó con una hija de Gustavo I de Suecia. La línea terminó con Leopoldo Luis, muerto en Estrasburgo en 1694."
+  },
+  "history": {
+   "origen": "The counts appear in the 12th century, almost all with the name of Gerlach. They held lands from the bishops of Verdun and Worms. Gerlach V died around 1260 and left a daughter, who brought the county to the Geroldseck family.",
+   "gobierno": "The new counts divided the lands in 1387. The last, Frederick III, died before October 1444. His daughter Anna had married Stephen, count palatine, in 1410, who thus brought together Veldenz, Simmern and Zweibrücken.",
+   "desenlace": "In 1543, a younger member of the family, Rupert, received Veldenz and Lauterecken from his nephew. His son George John married a daughter of Gustav I of Sweden. The line ended with Leopold Louis, who died in Strasbourg in 1694."
+  },
+  "evolucion": [
+   {
+    "anio": 1260,
+    "texto": "Muere por estos años Gerlach V, y su hija hereda el condado.",
+    "text": "Gerlach V dies around this time, and his daughter inherits the county."
+   },
+   {
+    "anio": 1387,
+    "texto": "Los hermanos Enrique III y Federico II se reparten las tierras.",
+    "text": "The brothers Henry III and Frederick II divide the lands."
+   },
+   {
+    "anio": 1410,
+    "texto": "Ana de Veldenz, la heredera, se casa con el conde palatino Esteban.",
+    "text": "Anna of Veldenz, the heiress, marries Count Palatine Stephen."
+   },
+   {
+    "anio": 1444,
+    "texto": "Muere Federico III, y Veldenz pasa a los Wittelsbach de Zweibrücken.",
+    "text": "Frederick III dies, and Veldenz passes to the Wittelsbachs of Zweibrücken."
+   },
+   {
+    "anio": 1543,
+    "texto": "Ruperto recibe Veldenz y Lauterecken de su sobrino Wolfgang.",
+    "text": "Rupert receives Veldenz and Lauterecken from his nephew Wolfgang."
+   },
+   {
+    "anio": 1694,
+    "texto": "Muere en Estrasburgo Leopoldo Luis, el último conde palatino de Veldenz.",
+    "text": "Leopold Louis, the last count palatine of Veldenz, dies in Strasbourg."
+   }
+  ]
+ },
+ "Señorío de Thoire-Villars": {
+  "sinEnlace": [
+   "Humberto III",
+   "Humbert III"
+  ],
+  "resumen": "Los señores de Thoire y Villars gobernaron las montañas del Bugey y la llanura de la Dombes, al nordeste de Lyon. Heredaron el condado de Ginebra en 1392, pero lo perdieron pronto. A principios del siglo XV vendieron casi todas sus tierras.",
+  "summary": "The lords of Thoire and Villars ruled the mountains of Bugey and the plain of the Dombes, north-east of Lyon. They inherited the county of Geneva in 1392 but soon lost it. At the beginning of the 15th century they sold almost all their lands.",
+  "historia": {
+   "origen": "El castillo de Thoire dominaba el pueblo de Thoirette, a orillas del Ain. A esas montañas se unió en el siglo XII o XIII el señorío de Villars, en la llanura. Esteban II se titulaba ya señor de las dos tierras a mediados del siglo XIII.",
+   "gobierno": "Los señores se llamaron casi siempre Humberto. Vivieron entre vecinos poderosos: el arzobispo de Lyon, el conde de Saboya, el delfín y el duque de Borgoña. Humberto III fue enterrado en Saint-Claude en 1301.",
+   "desenlace": "Humberto VI se casó con una hermana del conde de Ginebra. Su hijo Humberto VII heredó ese condado y murió en 1400 antes que su padre. Eudes de Villars, un pariente, vendió Ginebra a Saboya. Humberto VI murió en Trévoux en 1423, el último de la familia."
+  },
+  "history": {
+   "origen": "The castle of Thoire dominated the village of Thoirette, on the banks of the Ain. The lordship of Villars, in the plain, was joined to those mountains in the 12th or 13th century. Stephen II already styled himself lord of both lands in the middle of the 13th century.",
+   "gobierno": "The lords were almost always called Humbert. They lived among powerful neighbours: the archbishop of Lyon, the count of Savoy, the dauphin and the duke of Burgundy. Humbert III was buried at Saint-Claude in 1301.",
+   "desenlace": "Humbert VI married a sister of the count of Geneva. His son Humbert VII inherited that county and died in 1400 before his father. Eudes of Villars, a relative, sold Geneva to Savoy. Humbert VI died at Trévoux in 1423, the last of the family."
+  },
+  "evolucion": [
+   {
+    "anio": 1301,
+    "texto": "Muere Humberto III, señor de Thoire y Villars, y es enterrado en Saint-Claude.",
+    "text": "Humbert III, lord of Thoire and Villars, dies and is buried at Saint-Claude."
+   },
+   {
+    "anio": 1372,
+    "texto": "Humberto VI hereda de su padre las tierras de la familia.",
+    "text": "Humbert VI inherits the family's lands from his father."
+   },
+   {
+    "anio": 1392,
+    "texto": "Humberto VII hereda el condado de Ginebra de su tío Pedro.",
+    "text": "Humbert VII inherits the county of Geneva from his uncle Peter."
+   },
+   {
+    "anio": 1401,
+    "texto": "Eudes de Villars vende el condado de Ginebra al conde de Saboya.",
+    "text": "Eudes of Villars sells the county of Geneva to the count of Savoy."
+   },
+   {
+    "anio": 1423,
+    "texto": "Humberto VI muere en Trévoux después de haber perdido a su único hijo.",
+    "text": "Humbert VI dies at Trévoux after losing his only son."
+   }
+  ]
+ },
+ "Kyburg": {
+  "sinEnlace": [
+   "Borgoña",
+   "Burgundy"
+  ],
+  "conEnlace": [
+   "ROD1HAB"
+  ],
+  "resumen": "Los condes de Kyburg fueron los señores más poderosos del norte de Suiza en la primera mitad del siglo XIII. Heredaron tierras de los Zähringen en 1218. Al extinguirse la familia en 1264, sus dominios pasaron a Rodolfo de Habsburgo, el futuro rey de Alemania.",
+  "summary": "The counts of Kyburg were the most powerful lords of northern Switzerland in the first half of the 13th century. They inherited lands from the Zähringens in 1218. When the family died out in 1264, its domains passed to Rudolf of Habsburg, the future king of Germany.",
+  "historia": {
+   "origen": "El castillo de Kyburg se levanta cerca de Winterthur. En 1027, el conde Werner resistió allí un asedio del emperador Conrado II. Murió tres años después junto al duque Ernesto de Suabia, en rebelión contra el emperador.",
+   "gobierno": "El castillo pasó por matrimonio a los condes de Dillingen, que formaron una segunda familia de condes de Kyburg. En 1218 heredaron tierras de los Zähringen. Heilwig, hija del conde Ulrico, fue la madre de Rodolfo de Habsburgo.",
+   "desenlace": "Hartmann, el último conde, murió en 1264. Una rama menor de los Habsburgo se casó con la heredera Ana y siguió usando el título. En 1322, el conde Hartmann II fue asesinado en el castillo de Thun, y le sucedió su hermano Eberardo."
+  },
+  "history": {
+   "origen": "The castle of Kyburg stands near Winterthur. In 1027, Count Werner withstood a siege there by the emperor Conrad II. He died three years later beside Duke Ernest of Swabia, in rebellion against the emperor.",
+   "gobierno": "The castle passed by marriage to the counts of Dillingen, who formed a second family of counts of Kyburg. In 1218 they inherited lands from the Zähringens. Heilwig, a daughter of Count Ulrich, was the mother of Rudolf of Habsburg.",
+   "desenlace": "Hartmann, the last count, died in 1264. A minor branch of the Habsburgs married the heiress Anna and continued to use the title. In 1322, Count Hartmann II was murdered in the castle of Thun, and his brother Eberhard succeeded him."
+  },
+  "evolucion": [
+   {
+    "anio": 1027,
+    "texto": "El conde Werner resiste en Kyburg el asedio del emperador Conrado II.",
+    "text": "Count Werner withstands the siege of the emperor Conrad II at Kyburg."
+   },
+   {
+    "anio": 1218,
+    "texto": "Se extinguen los Zähringen, y los Kyburg heredan tierras en Borgoña.",
+    "text": "The Zähringens die out, and the Kyburgs inherit lands in Burgundy."
+   },
+   {
+    "anio": 1264,
+    "texto": "Muere Hartmann, y Rodolfo de Habsburgo se queda con sus dominios.",
+    "text": "Hartmann dies, and Rudolf of Habsburg takes over his domains."
+   },
+   {
+    "anio": 1284,
+    "texto": "Muere Eberardo de Habsburgo, conde de Kyburg por su mujer Ana.",
+    "text": "Eberhard of Habsburg, count of Kyburg through his wife Anna, dies."
+   },
+   {
+    "anio": 1322,
+    "texto": "Hartmann II es asesinado en Thun, y su hermano Eberardo le sucede.",
+    "text": "Hartmann II is murdered at Thun, and his brother Eberhard succeeds him."
+   }
+  ]
+ },
+ "Condado de Dillingen": {
+  "resumen": "Los condes de Dillingen, a orillas del Danubio, fueron una de las grandes familias de Suabia en los siglos XII y XIII. De ellos salieron los condes de Kyburg. El último de la familia, Hartmann, fue obispo de Augsburgo durante casi cuarenta años y murió en 1286.",
+  "summary": "The counts of Dillingen, on the banks of the Danube, were one of the great families of Swabia in the 12th and 13th centuries. The counts of Kyburg came from them. The last of the family, Hartmann, was bishop of Augsburg for almost forty years and died in 1286.",
+  "historia": {
+   "origen": "Hartmann I fundó el monasterio de Neresheim y fue enterrado en él en 1120. Se había casado con Adelaida de Winterthur, y su familia tuvo desde entonces tierras en Suiza. Uno de sus hijos, Ulrico, fue obispo de Constanza y fundó el monasterio de San Ulrico y Santa Afra en Kreuzlingen.",
+   "gobierno": "Hartmann III murió en 1180, y sus hijos se repartieron la herencia. Ulrico se quedó con Kyburg, en Suiza, y Adalberto III con Dillingen. Adalberto tomó la cruz en 1190, murió en 1214 y descansa en Neresheim.",
+   "desenlace": "El conde Hartmann IV casó a sus hijas con los señores de Zollern y de Helfenstein, entre otros. Su hijo Hartmann V había sido elegido obispo de Augsburgo en 1248. En 1258, el conde dio tierras de Söflingen a unas monjas de Ulm, con permiso de sus hijos, y murió ese año. El obispo murió en 1286, y con él la familia."
+  },
+  "history": {
+   "origen": "Hartmann I founded the monastery of Neresheim and was buried there in 1120. He had married Adelaide of Winterthur, and from then on his family had lands in Switzerland. One of their sons, Ulrich, was bishop of Constance and founded the monastery of Saint Ulrich and Saint Afra at Kreuzlingen.",
+   "gobierno": "Hartmann III died in 1180, and his sons divided the inheritance. Ulrich kept Kyburg, in Switzerland, and Adalbert III Dillingen. Adalbert took the cross in 1190, died in 1214 and rests at Neresheim.",
+   "desenlace": "Count Hartmann IV married his daughters to the lords of Zollern and Helfenstein, among others. His son Hartmann V had been elected bishop of Augsburg in 1248. In 1258, the count gave lands at Söflingen to a convent in Ulm, with his children's consent, and died that year. The bishop died in 1286, and the family with him."
+  },
+  "evolucion": [
+   {
+    "anio": 1120,
+    "texto": "Muere Hartmann I, conde de Dillingen, y es enterrado en Neresheim.",
+    "text": "Hartmann I, count of Dillingen, dies and is buried at Neresheim."
+   },
+   {
+    "anio": 1180,
+    "texto": "Muere Hartmann III, y sus hijos se reparten Dillingen y Kyburg.",
+    "text": "Hartmann III dies, and his sons divide Dillingen and Kyburg."
+   },
+   {
+    "anio": 1248,
+    "texto": "Hartmann V, hijo del conde, es elegido obispo de Augsburgo.",
+    "text": "Hartmann V, the count's son, is elected bishop of Augsburg."
+   },
+   {
+    "anio": 1258,
+    "texto": "Muere el conde Hartmann IV, y su hijo el obispo queda como último heredero.",
+    "text": "Count Hartmann IV dies, and his son the bishop remains as the last heir."
+   },
+   {
+    "anio": 1286,
+    "texto": "Muere el obispo Hartmann, el último de los condes de Dillingen.",
+    "text": "Bishop Hartmann, the last of the counts of Dillingen, dies."
+   }
+  ]
+ },
+ "Beylicato de Ahlat": {
+  "sinEnlace": [
+   "Ibrahim",
+   "Ahmed"
+  ],
+  "conEnlace": [
+   "SALADIN"
+  ],
+  "resumen": "Ahlat, en la orilla noroeste del lago Van, fue la capital de un Estado turco fundado en 1100 por un antiguo esclavo llamado Sokman. Sus señores usaron el título de reyes de los armenios. Los ayubíes, la familia de Saladino, la conquistaron en 1207.",
+  "summary": "Ahlat, on the north-western shore of Lake Van, was the capital of a Turkish state founded in 1100 by a former slave called Sokman. Its lords used the title of kings of the Armenians. The Ayyubids, the family of Saladin, conquered it in 1207.",
+  "historia": {
+   "origen": "Sokman había servido a un príncipe selyúcida que gobernaba en Azerbaiyán. En torno a 1100 le quitó Ahlat a los marwánidas, una familia de Diyarbakır. Murió pocos años después y dejó la ciudad a sus hijos.",
+   "gobierno": "Ibrahim murió en 1127, y su hermano Ahmed diez meses más tarde. La madre de los dos, Inanç, tomó entonces el poder y gobernó en nombre de su nieto, otro Sokman, que solo tenía seis años.",
+   "desenlace": "Al-Awhad, sobrino de Saladino, venció a Balaban, señor de Ahlat, y ocupó la ciudad. A su muerte la heredó su hermano al-Ashraf, que tomó el título de rey de los armenios y la cedió más tarde a otro hermano, al-Muzaffar Gazi."
+  },
+  "history": {
+   "origen": "Sokman had served a Seljuk prince who ruled in Azerbaijan. Around 1100 he took Ahlat from the Marwanids, a family from Diyarbakır. He died a few years later and left the city to his sons.",
+   "gobierno": "Ibrahim died in 1127, and his brother Ahmed ten months later. The mother of both, Inanch, then took power and ruled in the name of her grandson, another Sokman, who was only six years old.",
+   "desenlace": "Al-Awhad, a nephew of Saladin, defeated Balaban, lord of Ahlat, and occupied the city. On his death his brother al-Ashraf inherited it, took the title of king of the Armenians and later gave it to another brother, al-Muzaffar Ghazi."
+  },
+  "evolucion": [
+   {
+    "anio": 1100,
+    "texto": "Sokman, un antiguo esclavo de los selyúcidas, se apodera de Ahlat.",
+    "text": "Sokman, a former slave of the Seljuks, seizes Ahlat."
+   },
+   {
+    "anio": 1127,
+    "texto": "Muere Ibrahim, hijo de Sokman, y le sucede su hermano Ahmed.",
+    "text": "Ibrahim, a son of Sokman, dies, and his brother Ahmed succeeds him."
+   },
+   {
+    "anio": 1128,
+    "texto": "La viuda de Sokman gobierna en nombre de su nieto de seis años.",
+    "text": "Sokman's widow rules in the name of her six-year-old grandson."
+   },
+   {
+    "anio": 1207,
+    "texto": "El ayubí al-Awhad derrota a Balaban y conquista la ciudad.",
+    "text": "The Ayyubid al-Awhad defeats Balaban and conquers the city."
+   },
+   {
+    "anio": 1210,
+    "texto": "Al-Ashraf sucede a su hermano en Ahlat y se titula rey de los armenios.",
+    "text": "Al-Ashraf succeeds his brother in Ahlat and styles himself king of the Armenians."
+   }
+  ]
+ },
+ "Atabegato de Azerbaiyán": {
+  "sinEnlace": [
+   "Mohamed",
+   "Abu Bakr",
+   "Uzbek",
+   "Masud",
+   "Arslan"
+  ],
+  "resumen": "Los atabegs de Azerbaiyán fueron una familia de origen esclavo que gobernó el noroeste de Persia y el sur del Cáucaso en el siglo XII. Llegaron a dominar a los últimos sultanes selyúcidas. En 1225, un ejército que huía de los mongoles acabó con ellos.",
+  "summary": "The atabegs of Azerbaijan were a family of slave origin that ruled the north-west of Persia and the southern Caucasus in the 12th century. They came to dominate the last Seljuk sultans. In 1225, an army fleeing from the Mongols put an end to them.",
+  "historia": {
+   "origen": "El fundador, Ildeguiz, fue un esclavo comprado por el sultán Masud. Recibió Arrán y una parte de Azerbaiyán. Se casó con la madre del sultán Arslan y gobernó en su nombre desde Hamadán hasta Ispahán y Rey.",
+   "gobierno": "Su hijo Mohamed Pahlaván le sucedió en 1173 y fue tutor del último sultán selyúcida, Toghril. Después gobernó Qizil Arslan, hermano de Mohamed. Llegó a encarcelar al sultán, y unos asesinos lo mataron en Hamadán.",
+   "desenlace": "Abu Bakr, el siguiente atabeg, descuidó el gobierno, según los cronistas, y perdió Dvin ante los georgianos. Su hermano Uzbek reinó quince años. Yalal al-Din, el sultán de Corasmia expulsado por los mongoles, le quitó Tabriz y hasta su mujer."
+  },
+  "history": {
+   "origen": "The founder, Ildeguz, was a slave bought by the sultan Masud. He received Arran and a part of Azerbaijan. He married the mother of the sultan Arslan and ruled in his name from Hamadan to Isfahan and Rey.",
+   "gobierno": "His son Muhammad Pahlavan succeeded him in 1173 and was guardian of the last Seljuk sultan, Toghril. Afterwards Qizil Arslan, Muhammad's brother, ruled. He went as far as to imprison the sultan, and assassins killed him in Hamadan.",
+   "desenlace": "Abu Bakr, the next atabeg, neglected the government, according to the chroniclers, and lost Dvin to the Georgians. His brother Uzbek reigned for fifteen years. Jalal al-Din, the sultan of Khwarazm expelled by the Mongols, took Tabriz and even his wife from him."
+  },
+  "evolucion": [
+   {
+    "anio": 1173,
+    "texto": "Muere en Hamadán el atabeg Ildeguiz, y le sucede su hijo Mohamed.",
+    "text": "The atabeg Ildeguz dies in Hamadan, and his son Muhammad succeeds him."
+   },
+   {
+    "anio": 1186,
+    "texto": "Muere Mohamed Pahlaván, y gobierna su hermano Qizil Arslan.",
+    "text": "Muhammad Pahlavan dies, and his brother Qizil Arslan rules."
+   },
+   {
+    "anio": 1192,
+    "texto": "Qizil Arslan muere asesinado en Hamadán, y hereda Abu Bakr.",
+    "text": "Qizil Arslan is murdered in Hamadan, and Abu Bakr inherits."
+   },
+   {
+    "anio": 1203,
+    "texto": "Los georgianos conquistan la ciudad de Dvin al atabeg Abu Bakr.",
+    "text": "The Georgians conquer the city of Dvin from the atabeg Abu Bakr."
+   },
+   {
+    "anio": 1225,
+    "texto": "Yalal al-Din de Corasmia ocupa Azerbaiyán, y muere el atabeg Uzbek.",
+    "text": "Jalal al-Din of Khwarazm occupies Azerbaijan, and the atabeg Uzbek dies."
+   }
+  ]
+ },
+ "Señorío de Leucas y Vonitsa": {
+  "sinEnlace": [
+   "Leonardo I",
+   "Carlos I",
+   "Carlo I",
+   "Carlos II",
+   "Leonardo III",
+   "Cinco"
+  ],
+  "resumen": "Leucas, llamada entonces Santa Maura, es una isla de la costa oeste de Grecia, y Vonitsa una fortaleza de la costa vecina. La familia Tocco, de origen napolitano, las gobernó desde 1362 junto con Cefalonia. Los turcos las ocuparon en 1479.",
+  "summary": "Leucas, then called Santa Maura, is an island on the west coast of Greece, and Vonitsa a fortress on the neighbouring coast. The Tocco family, of Neapolitan origin, ruled them from 1362 together with Cephalonia. The Turks occupied them in 1479.",
+  "historia": {
+   "origen": "Los Tocco venían de Benevento y servían a los Anjou de Nápoles. Leonardo I ayudó a liberar a Roberto de Tarento, preso en Hungría, y recibió por ello el condado de Cefalonia en 1357. Cinco años después conquistó Santa Maura y Vonitsa.",
+   "gobierno": "Su hijo Carlos I extendió el poder de la familia por el continente. Heredó Corinto por su matrimonio, aunque lo perdió en 1396, y murió en Ioánina en 1429. Su sobrino Carlos II le sucedió como déspota en el Epiro.",
+   "desenlace": "Leonardo III heredó siendo un niño en 1448. Un año después, los otomanos tomaron Arta y casi todas las tierras del continente, salvo Vonitsa y dos castillos más. En 1479, una flota de Mehmed II ocupó también Santa Maura. Leonardo murió en Roma."
+  },
+  "history": {
+   "origen": "The Toccos came from Benevento and served the Anjou of Naples. Leonardo I helped to free Robert of Taranto, a prisoner in Hungary, and received the county of Cephalonia for it in 1357. Five years later he conquered Santa Maura and Vonitsa.",
+   "gobierno": "His son Carlo I extended the family's power on the mainland. He inherited Corinth through his marriage, although he lost it in 1396, and died in Ioannina in 1429. His nephew Carlo II succeeded him as despot in Epirus.",
+   "desenlace": "Leonardo III inherited as a child in 1448. A year later, the Ottomans took Arta and almost all the lands on the mainland, except Vonitsa and two other castles. In 1479, a fleet of Mehmed II also occupied Santa Maura. Leonardo died in Rome."
+  },
+  "evolucion": [
+   {
+    "anio": 1357,
+    "texto": "Roberto de Tarento nombra a Leonardo Tocco conde de Cefalonia.",
+    "text": "Robert of Taranto makes Leonardo Tocco count of Cephalonia."
+   },
+   {
+    "anio": 1362,
+    "texto": "Leonardo I conquista la isla de Santa Maura y el fuerte de Vonitsa.",
+    "text": "Leonardo I conquers the island of Santa Maura and the fort of Vonitsa."
+   },
+   {
+    "anio": 1429,
+    "texto": "Muere en Ioánina Carlos I Tocco, y hereda su sobrino Carlos II.",
+    "text": "Carlo I Tocco dies in Ioannina, and his nephew Carlo II inherits."
+   },
+   {
+    "anio": 1449,
+    "texto": "Los otomanos toman Arta y casi todas las tierras del continente.",
+    "text": "The Ottomans take Arta and almost all the lands on the mainland."
+   },
+   {
+    "anio": 1479,
+    "texto": "Los otomanos ocupan Santa Maura y expulsan a Leonardo III Tocco.",
+    "text": "The Ottomans occupy Santa Maura and expel Leonardo III Tocco."
+   }
+  ]
+ },
+ "Beloózero": {
+  "sinEnlace": [
+   "Miguel",
+   "Michael",
+   "Román",
+   "Roman"
+  ],
+  "resumen": "Beloózero, junto al lago Blanco, fue un principado del norte de Rusia, separado de Rostov en el siglo XIII. Su primer príncipe propio se casó con una princesa mongola. Dos de sus sucesores murieron en la batalla de Kulikovo, en 1380.",
+  "summary": "Beloozero, beside the White Lake, was a principality in northern Russia, separated from Rostov in the 13th century. Its first prince of its own married a Mongol princess. Two of his successors died at the battle of Kulikovo, in 1380.",
+  "historia": {
+   "origen": "La ciudad es una de las más antiguas de Rusia. Según la leyenda del origen de los Rúrikidas, en ella se estableció Sineus, uno de los tres hermanos llamados por los eslavos. Perteneció después a los príncipes de Rostov.",
+   "gobierno": "Gleb, hijo del príncipe Basilio de Rostov, recibió Beloózero después de la conquista mongola. En 1257 se casó con una hija del kan Sartak, que se bautizó con el nombre de Teodora. Su hijo Miguel perdió por un tiempo parte de las tierras ante un primo.",
+   "desenlace": "El príncipe Fiódor y su hijo Iván acompañaron a Dmitri Donskói contra los tártaros y murieron los dos en Kulikovo. Otra rama de la familia continuó, sin el poder de antes. De ella salieron los príncipes Belosselski-Belozerski."
+  },
+  "history": {
+   "origen": "The town is one of the oldest in Russia. According to the legend of the origin of the Rurikids, Sineus, one of the three brothers called by the Slavs, settled there. It later belonged to the princes of Rostov.",
+   "gobierno": "Gleb, a son of Prince Vasilko of Rostov, received Beloozero after the Mongol conquest. In 1257 he married a daughter of Khan Sartak, who was baptised with the name of Theodora. His son Michael lost part of the lands to a cousin for a time.",
+   "desenlace": "Prince Fyodor and his son Ivan accompanied Dmitry Donskoy against the Tatars and both died at Kulikovo. Another branch of the family continued, without its former power. The princes Belosselsky-Belozersky came from it."
+  },
+  "evolucion": [
+   {
+    "anio": 1257,
+    "texto": "El príncipe Gleb se casa con una hija del kan mongol Sartak.",
+    "text": "Prince Gleb marries a daughter of the Mongol khan Sartak."
+   },
+   {
+    "anio": 1278,
+    "texto": "Muere Gleb, y su hijo Miguel hereda el principado de Beloózero.",
+    "text": "Gleb dies, and his son Michael inherits the principality of Beloozero."
+   },
+   {
+    "anio": 1339,
+    "texto": "Román, hijo de Miguel, aparece como príncipe de Beloózero.",
+    "text": "Roman, a son of Michael, appears as prince of Beloozero."
+   },
+   {
+    "anio": 1380,
+    "texto": "El príncipe Fiódor y su hijo Iván mueren en la batalla de Kulikovo.",
+    "text": "Prince Fyodor and his son Ivan die at the battle of Kulikovo."
+   }
+  ]
+ },
+ "Mecklemburgo-Stargard": {
+  "sinEnlace": [
+   "Juan I",
+   "John I",
+   "Juan II",
+   "John II",
+   "Juan III",
+   "John III",
+   "Ulrico I",
+   "Ulrich I",
+   "Ulrico II",
+   "Ulrich II"
+  ],
+  "resumen": "Mecklemburgo-Stargard fue un ducado separado de Mecklemburgo entre 1352 y 1471, al sur del Báltico. Lo fundó Juan I, hermano menor del duque Alberto II. Al extinguirse la familia, sus tierras volvieron a la rama de Schwerin.",
+  "summary": "Mecklenburg-Stargard was a duchy separated from Mecklenburg between 1352 and 1471, south of the Baltic. It was founded by John I, the younger brother of Duke Albert II. When the family died out, its lands returned to the Schwerin branch.",
+  "historia": {
+   "origen": "El rey Carlos IV nombró duques a los hermanos Alberto y Juan de Mecklemburgo en Praga, en 1348. Cuatro años después se repartieron el país. Juan recibió Stargard, Sternberg y Eldenburg, al este y al sur.",
+   "gobierno": "Los hijos de Juan I se dividieron otra vez las tierras. Juan II gobernó en Sternberg y se casó con una hija del gran duque Algirdas de Lituania. Ulrico I tuvo Neubrandenburg y Strelitz. Otro hermano, Rodolfo, fue obispo de Schwerin.",
+   "desenlace": "La línea de Sternberg terminó con Juan III, muerto el último día de 1438. La de Ulrico siguió hasta su nieto Ulrico II, que murió en 1471 sin hijos varones y fue enterrado en el monasterio de Wanzka. Los duques de Schwerin reunieron de nuevo todo Mecklemburgo."
+  },
+  "history": {
+   "origen": "King Charles IV made the brothers Albert and John of Mecklenburg dukes in Prague, in 1348. Four years later they divided the country. John received Stargard, Sternberg and Eldenburg, to the east and the south.",
+   "gobierno": "The sons of John I divided the lands again. John II ruled in Sternberg and married a daughter of Grand Duke Algirdas of Lithuania. Ulrich I had Neubrandenburg and Strelitz. Another brother, Rudolf, was bishop of Schwerin.",
+   "desenlace": "The Sternberg line ended with John III, who died on the last day of 1438. Ulrich's continued until his grandson Ulrich II, who died in 1471 without sons and was buried in the monastery of Wanzka. The dukes of Schwerin brought all Mecklenburg together again."
+  },
+  "evolucion": [
+   {
+    "anio": 1348,
+    "texto": "Carlos IV nombra duques a los hermanos Alberto y Juan de Mecklemburgo.",
+    "text": "Charles IV makes the brothers Albert and John of Mecklenburg dukes."
+   },
+   {
+    "anio": 1352,
+    "texto": "Juan I recibe Stargard y Sternberg en el reparto con su hermano.",
+    "text": "John I receives Stargard and Sternberg in the division with his brother."
+   },
+   {
+    "anio": 1388,
+    "texto": "Juan II se casa con una hija del gran duque Algirdas de Lituania.",
+    "text": "John II marries a daughter of Grand Duke Algirdas of Lithuania."
+   },
+   {
+    "anio": 1438,
+    "texto": "Muere Juan III, el último de la línea de Sternberg.",
+    "text": "John III, the last of the Sternberg line, dies."
+   },
+   {
+    "anio": 1471,
+    "texto": "Muere Ulrico II sin hijos varones, y Stargard vuelve a Schwerin.",
+    "text": "Ulrich II dies without sons, and Stargard returns to Schwerin."
+   }
+  ]
+ }
+}
