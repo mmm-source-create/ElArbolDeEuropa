@@ -43,6 +43,14 @@ const D = {
   norwaySweden: doc('Archontology · Norway: Heads of State 1814–1905', 'https://archontology.org/nations/norway/00_1814_1905_s.php'),
   bogdan: doc('TDV İslâm Ansiklopedisi · Boğdan', 'https://islamansiklopedisi.org.tr/bogdan'),
   dubrovnik: doc('Hrvatska enciklopedija · Dubrovačka Republika', 'https://enciklopedija.hr/clanak/dubrovacka-republika'),
+  mediationEnd: doc('Historisches Lexikon der Schweiz · Mediationsakte', 'https://hls-dhs-dss.ch/de/articles/009808/'),
+  ionianProtectorate: doc('Enciclopedia on line · Treccani · Isole Ionie', 'https://www.treccani.it/enciclopedia/isole-ionie/'),
+  imereti: doc('Georgian Encyclopedia · Bagrationi Dynasty', 'https://georgianencyclopedia.ge/en/form_eng/207'),
+  wismar: doc('Jahrbücher des Vereins für Mecklenburgische Geschichte und Altertumskunde 77 (1912), artículo sobre el Pfandvertrag de Malmö',
+    'https://mvdok.lbmv.de/mjbrenderer?id=mvdok_document_00003455'),
+  bergRulers: doc('Christian Hallen y Karl-Heinz Kieckers · Drei Landesherren 1806 bis 1813 (napoleon-online.de)',
+    'https://napoleon-online.de/Dokumente/Berg_Landesherren1806-1813.pdf'),
+  bokei: doc('e-history.kz · Bokey Khan', 'https://e-history.kz/en/prominent-figures/show/12801'),
   // 7.0.5
   erfurt: doc('Stadtverwaltung Erfurt · «Die Belagerung von Erfurt 1813 – 1814», Amtsblatt der Landeshauptstadt Erfurt, 2013, n.º 14',
     'https://www.erfurt.de/mam/ef/service/mediathek/publikationen/amtsblatt/2013/abl_2013_nr.14.pdf'),
@@ -150,7 +158,7 @@ const POSEN_1815 = ['Babimost', 'Buk', 'Czarnkow', 'Gniezno', 'Grodzisk_Wielkopo
 const SAXONY_TO_PRUSSIA = ['Wittenberg', 'Torgau', 'Merseburg', 'Naumburg', 'Weissenfels', 'Bitterfeld', 'Delitzsch',
   'Juterbog', 'Belzig', 'Annaburg', 'Schweinitz', 'Liebenwerda', 'Beichlingen', 'Schleusingen', 'Gorlitz',
   'Rothenburg_Oberlausitz', 'Hoyerswerda', 'Calau', 'Guben', 'Lubben', 'Luckau', 'Spremberg', 'Zary', 'Cottbus',
-  'Eisleben', 'Sangerhausen', 'Freyburg'];
+  'Eisleben', 'Sangerhausen', 'Freyburg', 'Langensalza'];
 const WESTPHALIA_FROM_PRUSSIA = ['Stendal', 'Salzwedel', 'Gardelegen', 'Osterburg', 'Haldensleben', 'Wolmirstedt',
   'Calbe', 'Magdeburg', 'Halberstadt', 'Halle_an_der_Saale', 'Quedlinburg', 'Hildesheim', 'Alfeld', 'Goslar',
   'Nordhausen', 'Muhlhausen', 'Duderstadt', 'Paderborn', 'Buren', 'Warburg', 'Minden', 'Bielefeld'];
@@ -183,6 +191,9 @@ const KHANATES_1806 = ['Shamkir', 'Gardman', 'Hereti', 'Haterk', 'Ganja', 'Kasha
 const IMERETI = ['Lata_Georgia', 'Anaklia', 'Poti_Caucasus', 'Ozurgeti', 'Tsalenjikha', 'Ushguli', 'Lesser_Caucasus_Mountains1',
   'Kutaisi', 'Tsageri', 'Vartsikhe', 'Lentekhi', 'Skande', 'Tsesi', 'Shorapani'];
 
+// The steppe between the lower Volga and the Ural (Naryn sands).
+const BUKEY_HORDE = ['Bokey', 'Ryn', 'Saryadyn', 'Zhanybek', 'Botkul'];
+
 const t = (id, from, polity, select, note, noteEn, sources, extra = {}) =>
   ({id, from, polity, select, note, noteEn, sources, ...extra});
 
@@ -194,6 +205,10 @@ export const NAPOLEONIC_TRANSFERS = Object.freeze([
     'On 1 January 1801 the union of Great Britain and Ireland into the United Kingdom came into force; Hanover remained a separate state of the same king.',
     // Malta keeps its 1800 state (a British occupation); Minorca returns to Spain at Amiens (menorca-1802).
     [at(D.george3, 'rey del Reino Unido de Gran Bretaña e Irlanda desde el 1 ene. 1801', 'King of the United Kingdom of Great Britain and Ireland from 1 Jan 1801')]),
+  t('horda-bukei-1801', 1801, 'horda-bukei', {ids: BUKEY_HORDE},
+    'El sultán Bokéi, del zhuz Menor, se estableció con su gente entre el Ural y el Volga, dentro de las fronteras rusas: la Horda de Bukéi o Interior existió de 1801 a 1876. Las celdas son una aproximación.',
+    'Sultan Bokei of the Junior Zhuz settled with his people between the Ural and the Volga, inside the Russian border: the Bukey or Inner Horde existed from 1801 to 1876. The cells are an approximation.',
+    [at(D.bokei, '«the Bokey Horde (or the Inner Horde, the territory located behind the border, "inside" the Russian Empire; existed in 1801-1876)»')]),
   t('egipto-1801', 1801, 'otomano', {members: ['Egipto y Sinaí'], labels: ['Ocupación francesa de Egipto']},
     'El 31 de agosto de 1801 Menou y sus tropas capitularon en Alejandría; Egipto volvió a la soberanía otomana.',
     'On 31 August 1801 Menou and his troops surrendered at Alexandria; Egypt returned to Ottoman sovereignty.',
@@ -317,6 +332,11 @@ export const NAPOLEONIC_TRANSFERS = Object.freeze([
     'La República Helvética dio paso a la Confederación Suiza del Acta de Mediación; Napoleón firma en 1809 como «Médiateur de la Confédération suisse».',
     'The Helvetic Republic gave way to the Swiss Confederation of the Act of Mediation; in 1809 Napoleon signs as “Médiateur de la Confédération suisse”.',
     [at(D.vienne1809, 'preámbulo', 'preamble'), map(M.it1804, 'Schweiz'), map(M.d1806, 'Schweiz')], {except: VALAIS}),
+
+  t('wismar-1803', 1803, 'mecklenburgo-schwerin', {ids: ['Wismar']},
+    'Suecia entregó en prenda la ciudad y el señorío de Wismar, con Poel y Neukloster, al duque de Mecklemburgo-Schwerin por el tratado de Malmö.',
+    'Sweden pledged the city and lordship of Wismar, with Poel and Neukloster, to the Duke of Mecklenburg-Schwerin by the Treaty of Malmö.',
+    [at(D.wismar, 'prenda de Wismar, Poel y Neukloster, 1803', 'pledge of Wismar, Poel and Neukloster, 1803')]),
 
   // 1804
   t('imperio-1804', 1804, 'imperio-frances', {labels: ['República francesa'], polities: ['republica-francesa']},
@@ -474,7 +494,7 @@ export const NAPOLEONIC_TRANSFERS = Object.freeze([
     'Hesse-Darmstadt fue gran ducado desde la Confederación del Rin.',
     'Hesse-Darmstadt was a grand duchy from the Confederation of the Rhine.',
     [at(D.rheinbund, 'art. 5'), map(M.d1806, 'Ghzm. Hessen-Darmstadt')]),
-  t('sajonia-reino-1806', 1806, 'reino-sajonia', {labels: ['Sajonia'], polities: ['sajonia']},
+  t('sajonia-reino-1806', 1806, 'reino-sajonia', {labels: ['Sajonia'], ids: ['Freyburg', 'Sangerhausen', 'Wurzen', 'Langensalza'], polities: ['sajonia']},
     'Sajonia fue reino desde diciembre de 1806; el mapa de fin de 1806 la nombra «Kgr. Sachsen».',
     'Saxony was a kingdom from December 1806; the end-of-1806 map calls it “Kgr. Sachsen”.',
     [map(IEG(344, 'mappEu806_31.12Serie1.htm', 'Europa 31.12.1806'), 'Sachsen')]),
@@ -485,6 +505,15 @@ export const NAPOLEONIC_TRANSFERS = Object.freeze([
     {through: 1811}),
 
   // 1807 · Tilsit (7 and 9 July 1807).
+  // Two cells lie on both banks of the Neman, the border of 1795: each follows the bank that the note names.
+  t('niemen-varsovia-1807', 1807, 'ducado-varsovia', {ids: ['Alytus']},
+    'La orilla izquierda del Niemen, prusiana desde 1795, pasó al ducado de Varsovia (Tilsit, arts. 13 y 15). La celda abarca ambas orillas.',
+    'The left bank of the Neman, Prussian since 1795, passed to the Duchy of Warsaw (Tilsit, arts. 13 and 15). The cell covers both banks.',
+    [at(D.tilsitP, 'arts. 13 y 15', 'arts. 13 and 15'), map(M.om1807)]),
+  t('niemen-rusia-1807', 1807, 'rusia', {ids: ['Kaunas']},
+    'Prusia perdió la orilla izquierda del Niemen (Tilsit, arts. 13 y 15); la ciudad de Kaunas, en la derecha, siguió siendo rusa. La celda abarca ambas orillas.',
+    'Prussia lost the left bank of the Neman (Tilsit, arts. 13 and 15); the city of Kaunas, on the right bank, remained Russian. The cell covers both banks.',
+    [at(D.tilsitP, 'arts. 13 y 15', 'arts. 13 and 15'), map(M.om1807)]),
   t('westfalia-1807', 1807, 'reino-westfalia', {ids: [...WESTPHALIA_FROM_PRUSSIA, ...WESTPHALIA_OTHERS]},
     'Prusia cedió todo lo que poseía entre el Rin y el Elba; con esas provincias y otros Estados se formó el reino de Westfalia (Tilsit, arts. 7 y 8).',
     'Prussia ceded everything it held between the Rhine and the Elbe; those provinces and other states formed the Kingdom of Westphalia (Tilsit, arts. 7 and 8).',
@@ -547,10 +576,18 @@ export const NAPOLEONIC_TRANSFERS = Object.freeze([
     'José Bonaparte fue rey de España, pero desde el 2 de mayo de 1808 el país estaba en levantamiento.',
     'Joseph Bonaparte was King of Spain, but from 2 May 1808 the country was in revolt.',
     [map(M.sued1808, 'Kgr. Spanien (ab 2. Mai 1808 im Aufstand)')], {except: CANARY_AND_AFRICA}),
-  t('berg-1808', 1808, 'gran-ducado-berg', {ids: BERG_1808},
+  t('berg-1808', 1808, 'berg-napoleon', {ids: BERG_1808},
     'El Gran Ducado de Berg incorporó en 1808 la Marca, Münster, Tecklenburg, Lingen, Essen y Dortmund.',
     'In 1808 the Grand Duchy of Berg incorporated Mark, Münster, Tecklenburg, Lingen, Essen and Dortmund.',
     [map(M.d1809, 'Ghzm. Berg'), map(M.d1812, 'Berg')]),
+  t('berg-napoleon-1808', 1808, 'berg-napoleon', {polities: ['gran-ducado-berg']},
+    'Al pasar Murat al trono de Nápoles, Napoleón fue gran duque de Berg desde el 1 de agosto de 1808.',
+    'When Murat took the throne of Naples, Napoleon was Grand Duke of Berg from 1 August 1808.',
+    [at(D.bergRulers, '«Mit Wirkung zum 1. August 1808 übertrug Murat […] das Großherzogtum an Kaiser Napoléon»')]),
+  t('berg-napoleon-luis-1809', 1809, 'gran-ducado-berg', {polities: ['berg-napoleon']},
+    'El 3 de marzo de 1809 Napoleón cedió el gran ducado a su sobrino Napoleón Luis.',
+    'On 3 March 1809 Napoleon ceded the grand duchy to his nephew Napoleon Louis.',
+    [at(D.bergRulers, '«Mit Urkunde vom 3. März 1809 wurde das Großherzogtum an den Vierjährigen […] übertragen»')]),
   t('ragusa-1808', 1808, 'ocupacion-ragusa', {ids: RAGUSA},
     'Marmont disolvió el Senado y suprimió la independencia de Ragusa el 31 de enero de 1808.',
     'Marmont dissolved the Senate and abolished the independence of Ragusa on 31 January 1808.',
@@ -657,6 +694,11 @@ export const NAPOLEONIC_TRANSFERS = Object.freeze([
     'Eastern Tyrol appears joined to the Illyrian Provinces in 1812.',
     [map(M.d1812, 'Illyrische Provinzen')]),
 
+  t('imericia-1810', 1810, 'rusia', {ids: IMERETI},
+    'En 1810 el reino de Imericia se incorporó al Imperio ruso y Salomón II perdió el trono.',
+    'In 1810 the Kingdom of Imereti was incorporated into the Russian Empire and Solomon II lost his throne.',
+    [at(D.imereti, 'Salomón II, último rey de Imericia; incorporación de 1810', 'Solomon II, the last king of Imereti; incorporation of 1810')]),
+
   // 1811
   t('vieja-finlandia-1811', 1811, 'gran-ducado-finlandia', {members: ['Finlandia sudoriental y frontera de Åbo',
     'Viborg y Carelia occidental', 'Kexholm y Carelia del Ladoga']},
@@ -675,7 +717,7 @@ export const NAPOLEONIC_TRANSFERS = Object.freeze([
     [at(D.departements, 'décret du 26 janvier 1812', 'decree of 26 January 1812'), map(M.eu1812, 'Barcelona')]),
 
   // 1813
-  t('golestan-1813', 1813, 'rusia', {ids: [...KHANATES_1806, ...IMERETI]},
+  t('golestan-1813', 1813, 'rusia', {ids: KHANATES_1806},
     'Por el tratado de Golestán (24 de octubre de 1813, art. 3) Persia reconoció la soberanía del zar sobre Georgia, Ganja, Karabaj, Shaki, Shirván, Baku, Quba y Derbent.',
     'By the Treaty of Golestan (24 October 1813, art. 3) Persia recognised the tsar’s sovereignty over Georgia, Ganja, Karabakh, Shaki, Shirvan, Baku, Quba and Derbent.',
     [at(D.golestan, 'art. 3; 29 Šawwāl 1228/24 de octubre de 1813', 'art. 3; 29 Šawwāl 1228/24 October 1813')]),
@@ -756,6 +798,10 @@ export const NAPOLEONIC_TRANSFERS = Object.freeze([
     'Lübeck recuperó su condición de ciudad libre.',
     'Lübeck recovered its status as a free city.',
     [map(M.d1814, 'Freie Städte')]),
+  t('suiza-1813', 1813, 'suiza-restaurada', {polities: ['confederacion-suiza']},
+    'El 29 de diciembre de 1813 diez cantones declararon sin vigor el Acta de Mediación: terminó la tutela de Napoleón sobre la Confederación.',
+    'On 29 December 1813 ten cantons declared the Act of Mediation void: Napoleon’s tutelage over the Confederation ended.',
+    [at(D.mediationEnd, 'fin del Acta de Mediación, 1813', 'end of the Act of Mediation, 1813')]),
   t('paises-bajos-1813', 1813, 'principado-paises-bajos', {ids: BATAVIAN},
     'Holanda se separó de Francia a finales de 1813 bajo la casa de Orange; el tratado de París confirma su soberanía (art. 6).',
     'Holland broke away from France at the end of 1813 under the house of Orange; the Treaty of Paris confirms its sovereignty (art. 6).',
@@ -870,7 +916,7 @@ export const NAPOLEONIC_TRANSFERS = Object.freeze([
     'Génova tuvo un gobierno provisional en 1814; el congreso de Viena la unió a Cerdeña (art. 86).',
     'Genoa had a provisional government in 1814; the Congress of Vienna joined it to Sardinia (art. 86).',
     [at(D.wien1815, 'art. 86')]),
-  t('suiza-1814', 1814, 'confederacion-suiza', {ids: [...VALAIS, 'Geneve']},
+  t('suiza-1814', 1814, 'suiza-restaurada', {ids: [...VALAIS, 'Geneve']},
     'El Valais y Ginebra se separaron de Francia; el congreso de Viena los unió a Suiza como cantones (art. 75).',
     'The Valais and Geneva separated from France; the Congress of Vienna joined them to Switzerland as cantons (art. 75).',
     [at(D.wien1815, 'art. 75'), at(D.paris1814, 'art. 4')]),
@@ -903,6 +949,10 @@ export const NAPOLEONIC_TRANSFERS = Object.freeze([
     'Corfú, la última isla jónica en manos francesas, pasó a los británicos al terminar la guerra.',
     'Corfu, the last Ionian island in French hands, passed to the British at the end of the war.',
     [map(M.se1812, 'Korfu (frz. besetzt)'), at(D.paris1814, 'art. 3')]),
+  t('malta-1814', 1814, 'reino-unido', {ids: ['Malta']},
+    'Malta y sus dependencias quedaron en plena propiedad y soberanía del rey británico (París, art. 7).',
+    'Malta and its dependencies came under the full property and sovereignty of the British king (Paris, art. 7).',
+    [at(D.paris1814, 'art. 7')]),
   t('hannover-reino-1814', 1814, 'reino-hannover', {polities: ['hannover-1800'], members: ['Electorado de Hannover', 'Hannover', 'Bremen-Verden']},
     'Hannover fue reino desde 1814 (Viena, art. 26).',
     'Hanover was a kingdom from 1814 (Vienna, art. 26).',
@@ -936,10 +986,27 @@ export const NAPOLEONIC_TRANSFERS = Object.freeze([
     [at(D.wien1815, 'art. 15')]),
   t('rin-prusia-1815', 1815, 'prusia', {ids: [...RHINE_PRUSSIA_1815, 'Saarbrucken', 'Wallerfangen', 'Altenkirchen', 'Wied',
     'Dusseldorf', 'Remscheid', 'Siegburg', 'Solingen', 'Gummersbach', 'Siegen', 'Dortmund', 'Recklinghausen', 'Ahaus',
-    'Horstmar', 'Dulmen', 'Rheine', 'Wetzlar']},
+    'Horstmar', 'Dulmen', 'Rheine', 'Rietberg', 'Wetzlar']},
     'Prusia recibió Berg, la orilla izquierda del Rin al norte del Nahe y los territorios mediatizados de Westfalia (Viena, arts. 24, 25 y 43).',
     'Prussia received Berg, the left bank of the Rhine north of the Nahe and the mediatised lands of Westphalia (Vienna, arts. 24, 25 and 43).',
     [at(D.wien1815, 'arts. 24, 25 y 43', 'arts. 24, 25 and 43'), map(M.ne1815)]),
+  t('wernigerode-1815', 1815, 'prusia', {ids: ['Wernigerode']},
+    'Prusia recuperó la soberanía sobre el condado de Wernigerode (Viena, art. 23).',
+    'Prussia recovered sovereignty over the County of Wernigerode (Vienna, art. 23).',
+    [at(D.wien1815, 'art. 23, «Souverainetäts- und oberlehnsherrschaftlichen Rechte über die Grafschaft Wernigerode»')]),
+  t('bentheim-1815', 1815, 'reino-hannover', {ids: ['Bentheim']},
+    'El condado de Bentheim siguió vinculado a Hannover por los tratados de hipoteca, como territorio mediatizado (Viena, art. 32).',
+    'The County of Bentheim remained tied to Hanover by the mortgage treaties, as a mediatised territory (Vienna, art. 32).',
+    [at(D.wien1815, 'art. 32')]),
+  t('isenburg-1815', 1815, 'austria', {labels: ['Isenburg'], ids: ['Budingen', 'Offenbach']},
+    'El principado de Isenburg quedó bajo la soberanía del emperador de Austria (Viena, art. 52).',
+    'The Principality of Isenburg came under the sovereignty of the Emperor of Austria (Vienna, art. 52).',
+    [at(D.wien1815, 'art. 52')]),
+  t('jonicas-1815', 1815, 'estados-jonicos', {polities: ['ocupacion-britanica-jonicas']},
+    'El tratado de París de noviembre de 1815 hizo de las Islas Jónicas un Estado bajo la protección exclusiva de Gran Bretaña.',
+    'The Treaty of Paris of November 1815 made the Ionian Islands a state under the exclusive protection of Great Britain.',
+    [at(D.ionianProtectorate, 'protectorado británico por los tratados de París de 1814 y 1815',
+      'British protectorate by the Treaties of Paris of 1814 and 1815')]),
   t('serbia-1815', 1815, 'serbia-insurgente', {ids: BELGRADE_PASHALIK},
     'Miloš Obrenović reunió a sus partidarios en Takovo y empezó el segundo levantamiento serbio el Domingo de Ramos de abril de 1815.',
     'Miloš Obrenović gathered his followers at Takovo and began the Second Serbian Uprising on Palm Sunday, April 1815.',
@@ -977,7 +1044,7 @@ export const NAPOLEONIC_TRANSFERS = Object.freeze([
     'Sankt Vith quedó para Prusia en la frontera de Luxemburgo (Viena, art. 25).',
     'Sankt Vith went to Prussia on the Luxembourg border (Vienna, art. 25).',
     [at(D.wien1815, 'art. 25')]),
-  t('suiza-1815', 1815, 'confederacion-suiza', {ids: ['Delemont', 'Bienne']},
+  t('suiza-1815', 1815, 'suiza-restaurada', {ids: ['Delemont', 'Bienne']},
     'El obispado de Basilea y la ciudad de Biel se unieron al cantón de Berna (Viena, art. 76).',
     'The bishopric of Basel and the city of Biel were joined to the canton of Bern (Vienna, art. 76).',
     [at(D.wien1815, 'art. 76')]),

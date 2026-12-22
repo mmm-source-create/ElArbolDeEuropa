@@ -3181,17 +3181,14 @@
       "from": 1598,
       "through": 1800,
       "ids": [
-        "Aiwanj",
         "Chach",
-        "Denov",
-        "Hissar",
-        "Hissar_Mountains3",
         "Pishagar",
-        "Qubodijon",
         "Zhaushikumtobe",
         "Zomin"
       ],
-      "governmentTerritories": [],
+      "governmentTerritories": [
+        "Kanato kazajo"
+      ],
       "sourceKeys": [
         "kazakistan"
       ],
@@ -3806,7 +3803,9 @@
         "Yangikent",
         "Zhaldama"
       ],
-      "governmentTerritories": [],
+      "governmentTerritories": [
+        "Kanato kazajo"
+      ],
       "sourceKeys": [
         "kazakistan"
       ],
@@ -3968,7 +3967,9 @@
         "Shatyrlysay",
         "Temir"
       ],
-      "governmentTerritories": [],
+      "governmentTerritories": [
+        "Kanato kazajo"
+      ],
       "sourceKeys": [
         "kazakistan",
         "calmucchi"
@@ -4777,7 +4778,6 @@
       "through": 1800,
       "ids": [
         "Anaklia",
-        "Batumi",
         "Kutaisi",
         "Lata_Georgia",
         "Lentekhi",
@@ -11515,7 +11515,9 @@
         "Uchkuduk",
         "Vezir"
       ],
-      "governmentTerritories": [],
+      "governmentTerritories": [
+        "Kanato kazajo"
+      ],
       "sourceKeys": [
         "kazakistan"
       ],
@@ -12740,7 +12742,9 @@
         "Turkestan",
         "Zemukh"
       ],
-      "governmentTerritories": [],
+      "governmentTerritories": [
+        "Kanato kazajo"
+      ],
       "sourceKeys": [
         "kazakistan"
       ],
@@ -13301,6 +13305,62 @@
       "limitedCore": false,
       "note": "Celda pequeña aislada: sigue al territorio vecino en cada año.",
       "scopeLabel": "vecino · 1798–1800"
+    },
+    {
+      "name": "Kanato de Bujará · 1598–1800 · revisión Oriente Medio 263",
+      "identity": "Kanato de Bujará",
+      "from": 1598,
+      "through": 1800,
+      "ids": [
+        "Aiwanj",
+        "Denov",
+        "Hissar",
+        "Hissar_Mountains3",
+        "Qubodijon"
+      ],
+      "governmentTerritories": [],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "sourceKeys": [
+        "uzbekistan"
+      ],
+      "note": "Hisar y los valles del Surján y el Kafirnigán, bajo los janíes de Bujará y Balj y los señores uzbekos.",
+      "scopeLabel": "hisar · 1598–1800"
+    },
+    {
+      "name": "Reino de Imericia · 1490–1563 · revisión Oriente Medio 264",
+      "identity": "Reino de Imericia",
+      "from": 1490,
+      "through": 1563,
+      "ids": [
+        "Batumi"
+      ],
+      "governmentTerritories": [],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "sourceKeys": [
+        "georgia",
+        "batumi"
+      ],
+      "note": "Batumi, en la costa de Guria, antes de la ocupación otomana.",
+      "scopeLabel": "batumi · 1490–1563"
+    },
+    {
+      "name": "Imperio otomano · 1564–1800 · revisión Oriente Medio 265",
+      "identity": "Imperio otomano",
+      "from": 1564,
+      "through": 1800,
+      "ids": [
+        "Batumi"
+      ],
+      "governmentTerritories": [],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "sourceKeys": [
+        "batumi"
+      ],
+      "note": "Batumi otomana desde 1564.",
+      "scopeLabel": "batumi · 1564–1800"
     }
   ],
   "sources": {
@@ -13498,6 +13558,11 @@
       "title": "Treccani · Danimarca",
       "url": "https://www.treccani.it/enciclopedia/danimarca/",
       "locator": "Costas y estrechos daneses."
+    },
+    "batumi": {
+      "title": "Treccani · Batumi",
+      "url": "https://www.treccani.it/enciclopedia/batumi/",
+      "locator": "Ocupada por los turcos en 1564 y rusa desde el congreso de Berlín de 1878."
     }
   },
   "limitations": [

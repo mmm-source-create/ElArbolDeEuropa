@@ -312510,13 +312510,8 @@
         {
           "from": 1598,
           "ids": [
-            "Aiwanj",
             "Chach",
-            "Denov",
-            "Hissar",
-            "Hissar_Mountains3",
             "Pishagar",
-            "Qubodijon",
             "Zhaushikumtobe",
             "Zomin"
           ],
@@ -314720,7 +314715,6 @@
           "from": 1490,
           "ids": [
             "Anaklia",
-            "Batumi",
             "Kutaisi",
             "Lata_Georgia",
             "Lentekhi",
@@ -325820,6 +325814,108 @@
       "precision": "regional_approximation",
       "limitedCore": false,
       "scopeLabel": "vecino · 1798–1800"
+    },
+    {
+      "name": "Kanato de Bujará · 1598–1800 · revisión Oriente Medio 263",
+      "corridor": "Oriente Medio y Asia central",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1598,
+        "through": 1800
+      },
+      "versions": [
+        {
+          "from": 1598,
+          "ids": [
+            "Aiwanj",
+            "Denov",
+            "Hissar",
+            "Hissar_Mountains3",
+            "Qubodijon"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Hisar y los valles del Surján y el Kafirnigán, bajo los janíes de Bujará y Balj y los señores uzbekos."
+        }
+      ],
+      "note": "Hisar y los valles del Surján y el Kafirnigán, bajo los janíes de Bujará y Balj y los señores uzbekos.",
+      "sources": [
+        {
+          "title": "Treccani · Uzbekistan",
+          "url": "https://www.treccani.it/enciclopedia/uzbekistan/",
+          "locator": "Corasmia y Transoxiana: corasmios, mongoles y Chagatai, timúridas, uzbekos de Shaybani; janatos de Jiva y Bujará."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "hisar · 1598–1800"
+    },
+    {
+      "name": "Reino de Imericia · 1490–1563 · revisión Oriente Medio 264",
+      "corridor": "Oriente Medio y Asia central",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1490,
+        "through": 1563
+      },
+      "versions": [
+        {
+          "from": 1490,
+          "ids": [
+            "Batumi"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Batumi, en la costa de Guria, antes de la ocupación otomana."
+        }
+      ],
+      "note": "Batumi, en la costa de Guria, antes de la ocupación otomana.",
+      "sources": [
+        {
+          "title": "Treccani · Georgia",
+          "url": "https://www.treccani.it/enciclopedia/georgia/",
+          "locator": "Reino de Georgia; división hacia 1490 en Kartli, Kajetia e Imericia y los principados de Mingrelia, Guria y Abjasia; unión de Kartli y Kajetia (1762)."
+        },
+        {
+          "title": "Treccani · Batumi",
+          "url": "https://www.treccani.it/enciclopedia/batumi/",
+          "locator": "Ocupada por los turcos en 1564 y rusa desde el congreso de Berlín de 1878."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "batumi · 1490–1563"
+    },
+    {
+      "name": "Imperio otomano · 1564–1800 · revisión Oriente Medio 265",
+      "corridor": "Oriente Medio y Asia central",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1564,
+        "through": 1800
+      },
+      "versions": [
+        {
+          "from": 1564,
+          "ids": [
+            "Batumi"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Batumi otomana desde 1564."
+        }
+      ],
+      "note": "Batumi otomana desde 1564.",
+      "sources": [
+        {
+          "title": "Treccani · Batumi",
+          "url": "https://www.treccani.it/enciclopedia/batumi/",
+          "locator": "Ocupada por los turcos en 1564 y rusa desde el congreso de Berlín de 1878."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "batumi · 1564–1800"
     },
     {
       "name": "Schleswig · partes reales y ducales · 1651–1712 · ampliación germano-suiza",
@@ -395784,7 +395880,10 @@
       "Suecia · 1658–1800 · revisión Oriente Medio 259",
       "Francia · 1794–1800 · revisión Oriente Medio 260",
       "Ocupación francesa de Egipto · 1798–1800 · revisión Oriente Medio 261",
-      "Ocupación francesa de Egipto · 1798–1800 · revisión Oriente Medio 262"
+      "Ocupación francesa de Egipto · 1798–1800 · revisión Oriente Medio 262",
+      "Kanato de Bujará · 1598–1800 · revisión Oriente Medio 263",
+      "Reino de Imericia · 1490–1563 · revisión Oriente Medio 264",
+      "Imperio otomano · 1564–1800 · revisión Oriente Medio 265"
     ],
     "limitations": [
       "Solo se colorean los años en que ninguna otra capa del Atlas cubre la celda: la revisión no sustituye a las anteriores.",

@@ -25,6 +25,6 @@ test('7.2.4: Augsburg and the Ionian Islands carry the day of their own event', 
   assert.equal(owner('Leukas', '1810-04-16'), 'ocupacion-britanica-jonicas');
   assert.notEqual(owner('Leukas', '1809-12-31'), 'ocupacion-britanica-jonicas');
   assert.equal(owner('Cephalonia', '1809-10-05'), 'ocupacion-britanica-jonicas');
-  assert.equal(NAPOLEONIC_TRANSFERS.length, 180);
-  assert.equal(NAPOLEONIC_TRANSFERS.filter(t => !TRANSFER_DATES[t.id]).length, 16);
+  assert.equal(NAPOLEONIC_TRANSFERS.length, 193);
+  assert.equal(NAPOLEONIC_TRANSFERS.filter(t => !TRANSFER_DATES[t.id]).length, 19);
 });
