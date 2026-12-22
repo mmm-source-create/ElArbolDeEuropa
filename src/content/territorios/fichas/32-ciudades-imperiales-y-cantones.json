@@ -696,10 +696,10 @@
   "conEnlace": [
    "CARLOS5"
   ],
-  "resumen": "Ciudad del río Neckar, al norte de Suabia. Fue castillo real, propiedad del obispo de Wurzburgo y posesión de los Staufer antes de quedar libre. Entró en 1331 en la liga de las ciudades de Suabia. Los campesinos rebeldes se reunieron en ella en 1525, y los aliados de Suecia, en 1633.",
+  "resumen": "Ciudad del río Neckar, al norte de Suabia. Fue castillo real, propiedad del obispo de Würzburg y posesión de los Staufer antes de quedar libre. Entró en 1331 en la liga de las ciudades de Suabia. Los campesinos rebeldes se reunieron en ella en 1525, y los aliados de Suecia, en 1633.",
   "summary": "A city on the river Neckar, in northern Swabia. It was a royal castle, property of the bishop of Würzburg and a possession of the Staufer before it became free. It joined the league of Swabian cities in 1331. The rebel peasants met in it in 1525, and the allies of Sweden in 1633.",
   "historia": {
-   "origen": "Los francos tenían un castillo en Heilbronn en 741. Los obispos de Wurzburgo recibieron después el lugar, y los Staufer lo obtuvieron en 1225. Sus vecinos se gobernaron con la protección del emperador.",
+   "origen": "Los francos tenían un castillo en Heilbronn en 741. Los obispos de Würzburg recibieron después el lugar, y los Staufer lo obtuvieron en 1225. Sus vecinos se gobernaron con la protección del emperador.",
    "gobierno": "La ciudad se alió en 1331 con las demás de Suabia para defender sus libertades. En 1525 aceptó la Reforma y vio entrar a los campesinos sublevados, que discutieron allí un plan para reformar el Imperio.",
    "desenlace": "Heilbronn luchó contra Carlos V al lado de los protestantes, y el emperador le impuso un fuerte pago. En 1633 el canciller sueco Oxenstierna reunió en ella a sus aliados alemanes para continuar la guerra."
   },
@@ -716,7 +716,7 @@
    },
    {
     "anio": 1225,
-    "texto": "El obispo de Wurzburgo cede el lugar a la familia de los Staufer.",
+    "texto": "El obispo de Würzburg cede el lugar a la familia de los Staufer.",
     "text": "The bishop of Würzburg cedes the place to the Staufer family."
    },
    {
