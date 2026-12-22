@@ -1451,6 +1451,10 @@
     "Zuwayr"
   ],
   "reason": "Revisiones del Atlántico norte (6.0.13) y de Oriente Medio y Asia central (6.0.14), fuera del inventario alemán: colorean o reasignan solo sus celdas, que se excluyen de la huella global; el resto del mapa debe coincidir con el anterior a ambas revisiones.",
+  "correctedIds": [
+    "Gallipoliita",
+    "Lecce"
+  ],
   "annualPreservation": {
     "1200": "a73115c97e0a6e5e8d5052110dc9047d86a0a79f6843b101c1a40e24296134c3",
     "1201": "86e043c75adbbceff6d90ecd2c6e27434f3590dc5bac026bd8261224fc52dc1c",
