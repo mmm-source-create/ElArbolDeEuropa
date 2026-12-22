@@ -39,7 +39,8 @@
 .story-resume a>span:not(.story-card-faces){display:grid;flex:1;gap:4px;min-width:0}
 .story-resume strong{font:600 var(--fs-lg,15px)/1.25 var(--eade-serif)}
 .story-resume small{color:var(--eade-muted);font-size:var(--fs-xs,11px)}
-.story-resume .story-card-progress{display:block;margin:2px 0 0}
+.story-resume-bar{height:4px;margin-top:2px;border-radius:999px;background:var(--eade-border);overflow:hidden}
+.story-resume-bar>i{display:block;height:100%;border-radius:inherit;background:var(--eade-gold)}
 .story-resume a>svg{flex:none;color:var(--eade-wine)}
 .story-catalog :is(a,button):focus-visible{outline:2px solid var(--eade-wine);outline-offset:3px}
 .story-next-reading{margin:36px 0;scroll-margin-top:100px}

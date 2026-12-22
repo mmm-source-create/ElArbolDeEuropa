@@ -70,7 +70,7 @@ export default function StoryCatalog({items,progress={},locale='es'}) {
       {(facets.estados.started||facets.estados.finished||filters.state)&&<div className="people-facet"><span>{tr('Lectura','Reading')}</span><div>{STORY_STATES.map(state=>chip('state',state,states[state],facets.estados[state]||0))}</div></div>}
     </section>
     {started.length>0&&<section className="story-resume" aria-labelledby="story-resume-title"><h2 id="story-resume-title">{tr('Sigue leyendo','Continue reading')}</h2><div>{started.map(({story,reading})=><a key={story.id} href={storyHref(story,reading,en)}>
-      <Portraits story={{retratos:story.retratos?.slice(0,1)}}/><span><strong>{storyTitle(story)}</strong><small>{tr(`Capítulo ${reading.last} de ${reading.count}`,`Chapter ${reading.last} of ${reading.count}`)}</small><i className="story-card-progress" aria-hidden="true"><i style={{width:`${Math.round(reading.read/reading.count*100)}%`}}/></i></span><ArrowRight size={15} aria-hidden="true"/>
+      <Portraits story={{retratos:story.retratos?.slice(0,1)}}/><span><strong>{storyTitle(story)}</strong><small>{tr(`Capítulo ${reading.last} de ${reading.count}`,`Chapter ${reading.last} of ${reading.count}`)}</small><span className="story-resume-bar" aria-hidden="true"><i style={{width:`${Math.round(reading.read/reading.count*100)}%`}}/></span></span><ArrowRight size={15} aria-hidden="true"/>
     </a>)}</div></section>}
     <p className="public-catalog-note" role="status">{found.length} {found.length===1?tr('historia','story'):tr('historias','stories')}</p>
     {/* Every story stays in the page, so its link does not depend on «Show more». */}
