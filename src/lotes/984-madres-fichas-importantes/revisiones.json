@@ -1,0 +1,730 @@
+{
+ "person:INESBARLORENA:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «AGNES de Bar, Dame d'Amance, de Longwy et de Stenay, daughter of THIBAUT Comte de Bar & his first wife Laurette de Looz ([1177]-19 Jun 1226, bur Abbaye de Beaupré)» … «Duke Ferry II & his wife had [seven] children»",
+    "locatorEn": "MedLands: “AGNES de Bar, Dame d'Amance, de Longwy et de Stenay, daughter of THIBAUT Comte de Bar & his first wife Laurette de Looz ([1177]-19 Jun 1226, bur Abbaye de Beaupré)” … “Duke Ferry II & his wife had [seven] children”"
+   }
+  ]
+ },
+ "person:INESBARLORENA:spouse:FERRY2LORENA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «AGNES de Bar, Dame d'Amance, de Longwy et de Stenay, daughter of THIBAUT Comte de Bar & his first wife Laurette de Looz ([1177]-19 Jun 1226, bur Abbaye de Beaupré)» … «Duke Ferry II & his wife had [seven] children»",
+    "locatorEn": "MedLands: “AGNES de Bar, Dame d'Amance, de Longwy et de Stenay, daughter of THIBAUT Comte de Bar & his first wife Laurette de Looz ([1177]-19 Jun 1226, bur Abbaye de Beaupré)” … “Duke Ferry II & his wife had [seven] children”"
+   }
+  ]
+ },
+ "person:CATALINALIMBLORENA:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «m (Aug 1225) CATHERINE de Limbourg, daughter of WALRAM III Duke of Limburg & his second wife Ermensende Ctss de Luxembourg ([1215]-18 Apr 1255, Beaupré Abbey)» … «FERRY de Lorraine, son of MATHIEU II Duke of Lorraine & his wife Catherine de Limbourg (early 1240-31 Dec 1303»",
+    "locatorEn": "MedLands: “m (Aug 1225) CATHERINE de Limbourg, daughter of WALRAM III Duke of Limburg & his second wife Ermensende Ctss de Luxembourg ([1215]-18 Apr 1255, Beaupré Abbey)” … “FERRY de Lorraine, son of MATHIEU II Duke of Lorraine & his wife Catherine de Limbourg (early 1240-31 Dec 1303”"
+   }
+  ]
+ },
+ "person:CATALINALIMBLORENA:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «m (Aug 1225) CATHERINE de Limbourg, daughter of WALRAM III Duke of Limburg & his second wife Ermensende Ctss de Luxembourg ([1215]-18 Apr 1255, Beaupré Abbey)» … «FERRY de Lorraine, son of MATHIEU II Duke of Lorraine & his wife Catherine de Limbourg (early 1240-31 Dec 1303»",
+    "locatorEn": "MedLands: “m (Aug 1225) CATHERINE de Limbourg, daughter of WALRAM III Duke of Limburg & his second wife Ermensende Ctss de Luxembourg ([1215]-18 Apr 1255, Beaupré Abbey)” … “FERRY de Lorraine, son of MATHIEU II Duke of Lorraine & his wife Catherine de Limbourg (early 1240-31 Dec 1303”"
+   }
+  ]
+ },
+ "person:CATALINALIMBLORENA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «m (Aug 1225) CATHERINE de Limbourg, daughter of WALRAM III Duke of Limburg & his second wife Ermensende Ctss de Luxembourg ([1215]-18 Apr 1255, Beaupré Abbey)» … «FERRY de Lorraine, son of MATHIEU II Duke of Lorraine & his wife Catherine de Limbourg (early 1240-31 Dec 1303»",
+    "locatorEn": "MedLands: “m (Aug 1225) CATHERINE de Limbourg, daughter of WALRAM III Duke of Limburg & his second wife Ermensende Ctss de Luxembourg ([1215]-18 Apr 1255, Beaupré Abbey)” … “FERRY de Lorraine, son of MATHIEU II Duke of Lorraine & his wife Catherine de Limbourg (early 1240-31 Dec 1303”"
+   }
+  ]
+ },
+ "person:CATALINALIMBLORENA:spouse:MATEO2LORENA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «m (Aug 1225) CATHERINE de Limbourg, daughter of WALRAM III Duke of Limburg & his second wife Ermensende Ctss de Luxembourg ([1215]-18 Apr 1255, Beaupré Abbey)» … «FERRY de Lorraine, son of MATHIEU II Duke of Lorraine & his wife Catherine de Limbourg (early 1240-31 Dec 1303»",
+    "locatorEn": "MedLands: “m (Aug 1225) CATHERINE de Limbourg, daughter of WALRAM III Duke of Limburg & his second wife Ermensende Ctss de Luxembourg ([1215]-18 Apr 1255, Beaupré Abbey)” … “FERRY de Lorraine, son of MATHIEU II Duke of Lorraine & his wife Catherine de Limbourg (early 1240-31 Dec 1303”"
+   }
+  ]
+ },
+ "person:MARGARITACHAMPLORENA:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «MARGUERITE de Champagne Infanta de Navarra, daughter of THIBAUT IV Comte de Champagne [Teobaldo King of Navarre] & his third wife Marguerite de Bourbon ([1240]-3 Oct 1307, bur Nancy, église des Précheresses)» … «THIBAUT de Lorraine, son of FERRY III Duke of Lorraine & his wife Marguerite de Champagne Infanta de Navarra (1263-13 May 1312»",
+    "locatorEn": "MedLands: “MARGUERITE de Champagne Infanta de Navarra, daughter of THIBAUT IV Comte de Champagne [Teobaldo King of Navarre] & his third wife Marguerite de Bourbon ([1240]-3 Oct 1307, bur Nancy, église des Précheresses)” … “THIBAUT de Lorraine, son of FERRY III Duke of Lorraine & his wife Marguerite de Champagne Infanta de Navarra (1263-13 May 1312”"
+   }
+  ]
+ },
+ "person:MARGARITACHAMPLORENA:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «MARGUERITE de Champagne Infanta de Navarra, daughter of THIBAUT IV Comte de Champagne [Teobaldo King of Navarre] & his third wife Marguerite de Bourbon ([1240]-3 Oct 1307, bur Nancy, église des Précheresses)» … «THIBAUT de Lorraine, son of FERRY III Duke of Lorraine & his wife Marguerite de Champagne Infanta de Navarra (1263-13 May 1312»",
+    "locatorEn": "MedLands: “MARGUERITE de Champagne Infanta de Navarra, daughter of THIBAUT IV Comte de Champagne [Teobaldo King of Navarre] & his third wife Marguerite de Bourbon ([1240]-3 Oct 1307, bur Nancy, église des Précheresses)” … “THIBAUT de Lorraine, son of FERRY III Duke of Lorraine & his wife Marguerite de Champagne Infanta de Navarra (1263-13 May 1312”"
+   }
+  ]
+ },
+ "person:MARGARITACHAMPLORENA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «MARGUERITE de Champagne Infanta de Navarra, daughter of THIBAUT IV Comte de Champagne [Teobaldo King of Navarre] & his third wife Marguerite de Bourbon ([1240]-3 Oct 1307, bur Nancy, église des Précheresses)» … «THIBAUT de Lorraine, son of FERRY III Duke of Lorraine & his wife Marguerite de Champagne Infanta de Navarra (1263-13 May 1312»",
+    "locatorEn": "MedLands: “MARGUERITE de Champagne Infanta de Navarra, daughter of THIBAUT IV Comte de Champagne [Teobaldo King of Navarre] & his third wife Marguerite de Bourbon ([1240]-3 Oct 1307, bur Nancy, église des Précheresses)” … “THIBAUT de Lorraine, son of FERRY III Duke of Lorraine & his wife Marguerite de Champagne Infanta de Navarra (1263-13 May 1312”"
+   }
+  ]
+ },
+ "person:MARGARITACHAMPLORENA:spouse:FERRY3LORENA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «MARGUERITE de Champagne Infanta de Navarra, daughter of THIBAUT IV Comte de Champagne [Teobaldo King of Navarre] & his third wife Marguerite de Bourbon ([1240]-3 Oct 1307, bur Nancy, église des Précheresses)» … «THIBAUT de Lorraine, son of FERRY III Duke of Lorraine & his wife Marguerite de Champagne Infanta de Navarra (1263-13 May 1312»",
+    "locatorEn": "MedLands: “MARGUERITE de Champagne Infanta de Navarra, daughter of THIBAUT IV Comte de Champagne [Teobaldo King of Navarre] & his third wife Marguerite de Bourbon ([1240]-3 Oct 1307, bur Nancy, église des Précheresses)” … “THIBAUT de Lorraine, son of FERRY III Duke of Lorraine & his wife Marguerite de Champagne Infanta de Navarra (1263-13 May 1312”"
+   }
+  ]
+ },
+ "person:ISABELRUMIGNYLORENA:spouse:TEOBALDO2LORENA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «ISABELLE de Rumigny Dame de Florennes, de Boves, de Rumigny, de Martigny et d'Aubenton, daughter of HUGUES [II] Seigneur de Rumigny & his second wife Philippa van Beveren (Jun 1263-after 7 Dec 1325» … «Duke Thibaut II & his wife had seven children: 1. FERRY de Lorraine (Château de Gondréville 15 Apr 1282-Paris 21 Apr 1329, bur Beaupré Abbey)»",
+    "locatorEn": "MedLands: “ISABELLE de Rumigny Dame de Florennes, de Boves, de Rumigny, de Martigny et d'Aubenton, daughter of HUGUES [II] Seigneur de Rumigny & his second wife Philippa van Beveren (Jun 1263-after 7 Dec 1325” … “Duke Thibaut II & his wife had seven children: 1. FERRY de Lorraine (Château de Gondréville 15 Apr 1282-Paris 21 Apr 1329, bur Beaupré Abbey)”"
+   }
+  ]
+ },
+ "person:ISABELAUSTRIALORENA:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «ELISABETH of Austria, daughter of ALBRECHT I King of Germany, Duke of Austria & his wife Elisabeth von Görz-Tirol (-19 May 1352, bur Nancy, transferred to St Paul im Lavanttal, Carinthia)» … «RAOUL de Lorraine, son of FERRY IV Duke of Lorraine & his wife Elisabeth of Austria ([Mar/Apr] 1320-killed in battle Crécy 26 Aug 1346»",
+    "locatorEn": "MedLands: “ELISABETH of Austria, daughter of ALBRECHT I King of Germany, Duke of Austria & his wife Elisabeth von Görz-Tirol (-19 May 1352, bur Nancy, transferred to St Paul im Lavanttal, Carinthia)” … “RAOUL de Lorraine, son of FERRY IV Duke of Lorraine & his wife Elisabeth of Austria ([Mar/Apr] 1320-killed in battle Crécy 26 Aug 1346”"
+   }
+  ]
+ },
+ "person:ISABELAUSTRIALORENA:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «ELISABETH of Austria, daughter of ALBRECHT I King of Germany, Duke of Austria & his wife Elisabeth von Görz-Tirol (-19 May 1352, bur Nancy, transferred to St Paul im Lavanttal, Carinthia)» … «RAOUL de Lorraine, son of FERRY IV Duke of Lorraine & his wife Elisabeth of Austria ([Mar/Apr] 1320-killed in battle Crécy 26 Aug 1346»",
+    "locatorEn": "MedLands: “ELISABETH of Austria, daughter of ALBRECHT I King of Germany, Duke of Austria & his wife Elisabeth von Görz-Tirol (-19 May 1352, bur Nancy, transferred to St Paul im Lavanttal, Carinthia)” … “RAOUL de Lorraine, son of FERRY IV Duke of Lorraine & his wife Elisabeth of Austria ([Mar/Apr] 1320-killed in battle Crécy 26 Aug 1346”"
+   }
+  ]
+ },
+ "person:ISABELAUSTRIALORENA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «ELISABETH of Austria, daughter of ALBRECHT I King of Germany, Duke of Austria & his wife Elisabeth von Görz-Tirol (-19 May 1352, bur Nancy, transferred to St Paul im Lavanttal, Carinthia)» … «RAOUL de Lorraine, son of FERRY IV Duke of Lorraine & his wife Elisabeth of Austria ([Mar/Apr] 1320-killed in battle Crécy 26 Aug 1346»",
+    "locatorEn": "MedLands: “ELISABETH of Austria, daughter of ALBRECHT I King of Germany, Duke of Austria & his wife Elisabeth von Görz-Tirol (-19 May 1352, bur Nancy, transferred to St Paul im Lavanttal, Carinthia)” … “RAOUL de Lorraine, son of FERRY IV Duke of Lorraine & his wife Elisabeth of Austria ([Mar/Apr] 1320-killed in battle Crécy 26 Aug 1346”"
+   }
+  ]
+ },
+ "person:ISABELAUSTRIALORENA:spouse:FERRY4LORENA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «ELISABETH of Austria, daughter of ALBRECHT I King of Germany, Duke of Austria & his wife Elisabeth von Görz-Tirol (-19 May 1352, bur Nancy, transferred to St Paul im Lavanttal, Carinthia)» … «RAOUL de Lorraine, son of FERRY IV Duke of Lorraine & his wife Elisabeth of Austria ([Mar/Apr] 1320-killed in battle Crécy 26 Aug 1346»",
+    "locatorEn": "MedLands: “ELISABETH of Austria, daughter of ALBRECHT I King of Germany, Duke of Austria & his wife Elisabeth von Görz-Tirol (-19 May 1352, bur Nancy, transferred to St Paul im Lavanttal, Carinthia)” … “RAOUL de Lorraine, son of FERRY IV Duke of Lorraine & his wife Elisabeth of Austria ([Mar/Apr] 1320-killed in battle Crécy 26 Aug 1346”"
+   }
+  ]
+ },
+ "person:MARIACHATILLONLORENA:spouse:RODOLFOLORENA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «MARIE de Châtillon dite de Blois, daughter of GUY de Châtillon Comte de Blois et de Dunois & his wife Marguerite de Valois ([1323]-1363)» … «JEAN de Lorraine, son of RAOUL Duke of Lorraine & his second wife Marie de Châtillon dite de Blois (early 1346-Paris 23 Sep 1390»",
+    "locatorEn": "MedLands: “MARIE de Châtillon dite de Blois, daughter of GUY de Châtillon Comte de Blois et de Dunois & his wife Marguerite de Valois ([1323]-1363)” … “JEAN de Lorraine, son of RAOUL Duke of Lorraine & his second wife Marie de Châtillon dite de Blois (early 1346-Paris 23 Sep 1390”"
+   }
+  ]
+ },
+ "person:SOFIAWURTTLORENA:spouse:JUAN1LORENA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «m (Stuttgart 16 Dec 1361) SOPHIE von Württemberg, daughter of EBERHARD II \"dem Greiner\" Graf von Württemberg & his wife Elisabeth von Henneberg-Schleusingen (1343-Stuttgart 26/27 Jul 1369, bur Stuttgart Stiftskirche)» … «CHARLES de Lorraine, son of JEAN I Duke of Lorraine & his wife Sophie von Württemberg ([1364]-Nancy 25 Jan 1431»",
+    "locatorEn": "MedLands: “m (Stuttgart 16 Dec 1361) SOPHIE von Württemberg, daughter of EBERHARD II \"dem Greiner\" Graf von Württemberg & his wife Elisabeth von Henneberg-Schleusingen (1343-Stuttgart 26/27 Jul 1369, bur Stuttgart Stiftskirche)” … “CHARLES de Lorraine, son of JEAN I Duke of Lorraine & his wife Sophie von Württemberg ([1364]-Nancy 25 Jan 1431”"
+   }
+  ]
+ },
+ "person:FELIPAGUELDRES:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «PHILIPPA van Gelre, daughter of ADOLF van Egmond Duke of Gelre & his wife Catherine de Bourbon ([1465]-Pont-à-Mousson 26 Feb 1547, bur Pont-à-Mousson). She became a Clarissan nun at Pont-à-Mousson in 1519.» … «René II & his second wife had twelve children»",
+    "locatorEn": "MedLands: “PHILIPPA van Gelre, daughter of ADOLF van Egmond Duke of Gelre & his wife Catherine de Bourbon ([1465]-Pont-à-Mousson 26 Feb 1547, bur Pont-à-Mousson). She became a Clarissan nun at Pont-à-Mousson in 1519.” … “René II & his second wife had twelve children”"
+   }
+  ]
+ },
+ "person:FELIPAGUELDRES:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «PHILIPPA van Gelre, daughter of ADOLF van Egmond Duke of Gelre & his wife Catherine de Bourbon ([1465]-Pont-à-Mousson 26 Feb 1547, bur Pont-à-Mousson). She became a Clarissan nun at Pont-à-Mousson in 1519.» … «René II & his second wife had twelve children»",
+    "locatorEn": "MedLands: “PHILIPPA van Gelre, daughter of ADOLF van Egmond Duke of Gelre & his wife Catherine de Bourbon ([1465]-Pont-à-Mousson 26 Feb 1547, bur Pont-à-Mousson). She became a Clarissan nun at Pont-à-Mousson in 1519.” … “René II & his second wife had twelve children”"
+   }
+  ]
+ },
+ "person:FELIPAGUELDRES:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «PHILIPPA van Gelre, daughter of ADOLF van Egmond Duke of Gelre & his wife Catherine de Bourbon ([1465]-Pont-à-Mousson 26 Feb 1547, bur Pont-à-Mousson). She became a Clarissan nun at Pont-à-Mousson in 1519.» … «René II & his second wife had twelve children»",
+    "locatorEn": "MedLands: “PHILIPPA van Gelre, daughter of ADOLF van Egmond Duke of Gelre & his wife Catherine de Bourbon ([1465]-Pont-à-Mousson 26 Feb 1547, bur Pont-à-Mousson). She became a Clarissan nun at Pont-à-Mousson in 1519.” … “René II & his second wife had twelve children”"
+   }
+  ]
+ },
+ "person:FELIPAGUELDRES:spouse:RENATO2LORENA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «PHILIPPA van Gelre, daughter of ADOLF van Egmond Duke of Gelre & his wife Catherine de Bourbon ([1465]-Pont-à-Mousson 26 Feb 1547, bur Pont-à-Mousson). She became a Clarissan nun at Pont-à-Mousson in 1519.» … «René II & his second wife had twelve children»",
+    "locatorEn": "MedLands: “PHILIPPA van Gelre, daughter of ADOLF van Egmond Duke of Gelre & his wife Catherine de Bourbon ([1465]-Pont-à-Mousson 26 Feb 1547, bur Pont-à-Mousson). She became a Clarissan nun at Pont-à-Mousson in 1519.” … “René II & his second wife had twelve children”"
+   }
+  ]
+ },
+ "person:CRISTINASALMLORENA:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «m (contract Nancy 12 Mar 1597) CHRISTINE KATHARINA Gräfin von Salm, daughter of PAUL Graf von Salm & his wife --- (1575-31 Dec 1627). Heiress of half Grafschaft Salm 1600.» … «CHARLES de Lorraine, son of FRANÇOIS II Duke of Lorraine and Bar & his wife Christina Katharina Gräfin von Salm (5 Apr 1604-Bernkastel 18 Sep 1675»",
+    "locatorEn": "MedLands: “m (contract Nancy 12 Mar 1597) CHRISTINE KATHARINA Gräfin von Salm, daughter of PAUL Graf von Salm & his wife --- (1575-31 Dec 1627). Heiress of half Grafschaft Salm 1600.” … “CHARLES de Lorraine, son of FRANÇOIS II Duke of Lorraine and Bar & his wife Christina Katharina Gräfin von Salm (5 Apr 1604-Bernkastel 18 Sep 1675”"
+   }
+  ]
+ },
+ "person:CRISTINASALMLORENA:spouse:FRANCISCO2LORENA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «m (contract Nancy 12 Mar 1597) CHRISTINE KATHARINA Gräfin von Salm, daughter of PAUL Graf von Salm & his wife --- (1575-31 Dec 1627). Heiress of half Grafschaft Salm 1600.» … «CHARLES de Lorraine, son of FRANÇOIS II Duke of Lorraine and Bar & his wife Christina Katharina Gräfin von Salm (5 Apr 1604-Bernkastel 18 Sep 1675»",
+    "locatorEn": "MedLands: “m (contract Nancy 12 Mar 1597) CHRISTINE KATHARINA Gräfin von Salm, daughter of PAUL Graf von Salm & his wife --- (1575-31 Dec 1627). Heiress of half Grafschaft Salm 1600.” … “CHARLES de Lorraine, son of FRANÇOIS II Duke of Lorraine and Bar & his wife Christina Katharina Gräfin von Salm (5 Apr 1604-Bernkastel 18 Sep 1675”"
+   }
+  ]
+ },
+ "person:ADELAIDAMAURIENNE:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Capet",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm",
+    "locator": "MedLands: «ADELAIDE de Maurienne, daughter of HUMBERT III \"le Renforcé\" Comte de Maurienne et de Savoie & his wife Gisèle de Bourgogne [Comté] ([1092]-Montmartre 18 Nov 1154, bur Montmartre, église abbatiale de Saint-Pierre)» … «LOUIS de France, son of LOUIS VI King of France & his wife Adélaïde de Maurienne [Savoie] (1120-Paris, Palais Royal de la Cité 18/19 Sep 1180»",
+    "locatorEn": "MedLands: “ADELAIDE de Maurienne, daughter of HUMBERT III \"le Renforcé\" Comte de Maurienne et de Savoie & his wife Gisèle de Bourgogne [Comté] ([1092]-Montmartre 18 Nov 1154, bur Montmartre, église abbatiale de Saint-Pierre)” … “LOUIS de France, son of LOUIS VI King of France & his wife Adélaïde de Maurienne [Savoie] (1120-Paris, Palais Royal de la Cité 18/19 Sep 1180”"
+   }
+  ]
+ },
+ "person:ADELAIDAMAURIENNE:spouse:LUIS6FRA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Capet",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm",
+    "locator": "MedLands: «ADELAIDE de Maurienne, daughter of HUMBERT III \"le Renforcé\" Comte de Maurienne et de Savoie & his wife Gisèle de Bourgogne [Comté] ([1092]-Montmartre 18 Nov 1154, bur Montmartre, église abbatiale de Saint-Pierre)» … «LOUIS de France, son of LOUIS VI King of France & his wife Adélaïde de Maurienne [Savoie] (1120-Paris, Palais Royal de la Cité 18/19 Sep 1180»",
+    "locatorEn": "MedLands: “ADELAIDE de Maurienne, daughter of HUMBERT III \"le Renforcé\" Comte de Maurienne et de Savoie & his wife Gisèle de Bourgogne [Comté] ([1092]-Montmartre 18 Nov 1154, bur Montmartre, église abbatiale de Saint-Pierre)” … “LOUIS de France, son of LOUIS VI King of France & his wife Adélaïde de Maurienne [Savoie] (1120-Paris, Palais Royal de la Cité 18/19 Sep 1180”"
+   }
+  ]
+ },
+ "person:ULIANATVER:spouse:ALGIRDASLIT": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lithuania",
+    "url": "https://fmg.ac/Projects/MedLands/LITHUANIA.htm",
+    "locator": "MedLands: «m secondly ([1350]) IULIANA Aleksandrovna of Tver , daughter of ALEXANDER I Mikhailovich Prince of Tver, ex-Grand Prince of Vladimir & his wife Anastasia [Iurievna of Galich] ([1325]-1392)» … «Algirdas & his second wife had twelve children»",
+    "locatorEn": "MedLands: “m secondly ([1350]) IULIANA Aleksandrovna of Tver , daughter of ALEXANDER I Mikhailovich Prince of Tver, ex-Grand Prince of Vladimir & his wife Anastasia [Iurievna of Galich] ([1325]-1392)” … “Algirdas & his second wife had twelve children”"
+   }
+  ]
+ },
+ "person:FERRY2LORENA:spouse:INESBARLORENA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «AGNES de Bar, Dame d'Amance, de Longwy et de Stenay, daughter of THIBAUT Comte de Bar & his first wife Laurette de Looz ([1177]-19 Jun 1226, bur Abbaye de Beaupré)» … «Duke Ferry II & his wife had [seven] children»",
+    "locatorEn": "MedLands: “AGNES de Bar, Dame d'Amance, de Longwy et de Stenay, daughter of THIBAUT Comte de Bar & his first wife Laurette de Looz ([1177]-19 Jun 1226, bur Abbaye de Beaupré)” … “Duke Ferry II & his wife had [seven] children”"
+   }
+  ]
+ },
+ "person:MATEO2LORENA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «AGNES de Bar, Dame d'Amance, de Longwy et de Stenay, daughter of THIBAUT Comte de Bar & his first wife Laurette de Looz ([1177]-19 Jun 1226, bur Abbaye de Beaupré)» … «Duke Ferry II & his wife had [seven] children»",
+    "locatorEn": "MedLands: “AGNES de Bar, Dame d'Amance, de Longwy et de Stenay, daughter of THIBAUT Comte de Bar & his first wife Laurette de Looz ([1177]-19 Jun 1226, bur Abbaye de Beaupré)” … “Duke Ferry II & his wife had [seven] children”"
+   }
+  ]
+ },
+ "person:MATEO2LORENA:spouse:CATALINALIMBLORENA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «m (Aug 1225) CATHERINE de Limbourg, daughter of WALRAM III Duke of Limburg & his second wife Ermensende Ctss de Luxembourg ([1215]-18 Apr 1255, Beaupré Abbey)» … «FERRY de Lorraine, son of MATHIEU II Duke of Lorraine & his wife Catherine de Limbourg (early 1240-31 Dec 1303»",
+    "locatorEn": "MedLands: “m (Aug 1225) CATHERINE de Limbourg, daughter of WALRAM III Duke of Limburg & his second wife Ermensende Ctss de Luxembourg ([1215]-18 Apr 1255, Beaupré Abbey)” … “FERRY de Lorraine, son of MATHIEU II Duke of Lorraine & his wife Catherine de Limbourg (early 1240-31 Dec 1303”"
+   }
+  ]
+ },
+ "person:TEOBALDO1LORENA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «AGNES de Bar, Dame d'Amance, de Longwy et de Stenay, daughter of THIBAUT Comte de Bar & his first wife Laurette de Looz ([1177]-19 Jun 1226, bur Abbaye de Beaupré)» … «Duke Ferry II & his wife had [seven] children»",
+    "locatorEn": "MedLands: “AGNES de Bar, Dame d'Amance, de Longwy et de Stenay, daughter of THIBAUT Comte de Bar & his first wife Laurette de Looz ([1177]-19 Jun 1226, bur Abbaye de Beaupré)” … “Duke Ferry II & his wife had [seven] children”"
+   }
+  ]
+ },
+ "person:FERRY3LORENA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «m (Aug 1225) CATHERINE de Limbourg, daughter of WALRAM III Duke of Limburg & his second wife Ermensende Ctss de Luxembourg ([1215]-18 Apr 1255, Beaupré Abbey)» … «FERRY de Lorraine, son of MATHIEU II Duke of Lorraine & his wife Catherine de Limbourg (early 1240-31 Dec 1303»",
+    "locatorEn": "MedLands: “m (Aug 1225) CATHERINE de Limbourg, daughter of WALRAM III Duke of Limburg & his second wife Ermensende Ctss de Luxembourg ([1215]-18 Apr 1255, Beaupré Abbey)” … “FERRY de Lorraine, son of MATHIEU II Duke of Lorraine & his wife Catherine de Limbourg (early 1240-31 Dec 1303”"
+   }
+  ]
+ },
+ "person:FERRY3LORENA:spouse:MARGARITACHAMPLORENA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «MARGUERITE de Champagne Infanta de Navarra, daughter of THIBAUT IV Comte de Champagne [Teobaldo King of Navarre] & his third wife Marguerite de Bourbon ([1240]-3 Oct 1307, bur Nancy, église des Précheresses)» … «THIBAUT de Lorraine, son of FERRY III Duke of Lorraine & his wife Marguerite de Champagne Infanta de Navarra (1263-13 May 1312»",
+    "locatorEn": "MedLands: “MARGUERITE de Champagne Infanta de Navarra, daughter of THIBAUT IV Comte de Champagne [Teobaldo King of Navarre] & his third wife Marguerite de Bourbon ([1240]-3 Oct 1307, bur Nancy, église des Précheresses)” … “THIBAUT de Lorraine, son of FERRY III Duke of Lorraine & his wife Marguerite de Champagne Infanta de Navarra (1263-13 May 1312”"
+   }
+  ]
+ },
+ "person:TEOBALDO2LORENA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «MARGUERITE de Champagne Infanta de Navarra, daughter of THIBAUT IV Comte de Champagne [Teobaldo King of Navarre] & his third wife Marguerite de Bourbon ([1240]-3 Oct 1307, bur Nancy, église des Précheresses)» … «THIBAUT de Lorraine, son of FERRY III Duke of Lorraine & his wife Marguerite de Champagne Infanta de Navarra (1263-13 May 1312»",
+    "locatorEn": "MedLands: “MARGUERITE de Champagne Infanta de Navarra, daughter of THIBAUT IV Comte de Champagne [Teobaldo King of Navarre] & his third wife Marguerite de Bourbon ([1240]-3 Oct 1307, bur Nancy, église des Précheresses)” … “THIBAUT de Lorraine, son of FERRY III Duke of Lorraine & his wife Marguerite de Champagne Infanta de Navarra (1263-13 May 1312”"
+   }
+  ]
+ },
+ "person:TEOBALDO2LORENA:spouse:ISABELRUMIGNYLORENA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «ISABELLE de Rumigny Dame de Florennes, de Boves, de Rumigny, de Martigny et d'Aubenton, daughter of HUGUES [II] Seigneur de Rumigny & his second wife Philippa van Beveren (Jun 1263-after 7 Dec 1325» … «Duke Thibaut II & his wife had seven children: 1. FERRY de Lorraine (Château de Gondréville 15 Apr 1282-Paris 21 Apr 1329, bur Beaupré Abbey)»",
+    "locatorEn": "MedLands: “ISABELLE de Rumigny Dame de Florennes, de Boves, de Rumigny, de Martigny et d'Aubenton, daughter of HUGUES [II] Seigneur de Rumigny & his second wife Philippa van Beveren (Jun 1263-after 7 Dec 1325” … “Duke Thibaut II & his wife had seven children: 1. FERRY de Lorraine (Château de Gondréville 15 Apr 1282-Paris 21 Apr 1329, bur Beaupré Abbey)”"
+   }
+  ]
+ },
+ "person:FERRY4LORENA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «ISABELLE de Rumigny Dame de Florennes, de Boves, de Rumigny, de Martigny et d'Aubenton, daughter of HUGUES [II] Seigneur de Rumigny & his second wife Philippa van Beveren (Jun 1263-after 7 Dec 1325» … «Duke Thibaut II & his wife had seven children: 1. FERRY de Lorraine (Château de Gondréville 15 Apr 1282-Paris 21 Apr 1329, bur Beaupré Abbey)»",
+    "locatorEn": "MedLands: “ISABELLE de Rumigny Dame de Florennes, de Boves, de Rumigny, de Martigny et d'Aubenton, daughter of HUGUES [II] Seigneur de Rumigny & his second wife Philippa van Beveren (Jun 1263-after 7 Dec 1325” … “Duke Thibaut II & his wife had seven children: 1. FERRY de Lorraine (Château de Gondréville 15 Apr 1282-Paris 21 Apr 1329, bur Beaupré Abbey)”"
+   }
+  ]
+ },
+ "person:FERRY4LORENA:spouse:ISABELAUSTRIALORENA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «ELISABETH of Austria, daughter of ALBRECHT I King of Germany, Duke of Austria & his wife Elisabeth von Görz-Tirol (-19 May 1352, bur Nancy, transferred to St Paul im Lavanttal, Carinthia)» … «RAOUL de Lorraine, son of FERRY IV Duke of Lorraine & his wife Elisabeth of Austria ([Mar/Apr] 1320-killed in battle Crécy 26 Aug 1346»",
+    "locatorEn": "MedLands: “ELISABETH of Austria, daughter of ALBRECHT I King of Germany, Duke of Austria & his wife Elisabeth von Görz-Tirol (-19 May 1352, bur Nancy, transferred to St Paul im Lavanttal, Carinthia)” … “RAOUL de Lorraine, son of FERRY IV Duke of Lorraine & his wife Elisabeth of Austria ([Mar/Apr] 1320-killed in battle Crécy 26 Aug 1346”"
+   }
+  ]
+ },
+ "person:RODOLFOLORENA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «ELISABETH of Austria, daughter of ALBRECHT I King of Germany, Duke of Austria & his wife Elisabeth von Görz-Tirol (-19 May 1352, bur Nancy, transferred to St Paul im Lavanttal, Carinthia)» … «RAOUL de Lorraine, son of FERRY IV Duke of Lorraine & his wife Elisabeth of Austria ([Mar/Apr] 1320-killed in battle Crécy 26 Aug 1346»",
+    "locatorEn": "MedLands: “ELISABETH of Austria, daughter of ALBRECHT I King of Germany, Duke of Austria & his wife Elisabeth von Görz-Tirol (-19 May 1352, bur Nancy, transferred to St Paul im Lavanttal, Carinthia)” … “RAOUL de Lorraine, son of FERRY IV Duke of Lorraine & his wife Elisabeth of Austria ([Mar/Apr] 1320-killed in battle Crécy 26 Aug 1346”"
+   }
+  ]
+ },
+ "person:RODOLFOLORENA:spouse:MARIACHATILLONLORENA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «MARIE de Châtillon dite de Blois, daughter of GUY de Châtillon Comte de Blois et de Dunois & his wife Marguerite de Valois ([1323]-1363)» … «JEAN de Lorraine, son of RAOUL Duke of Lorraine & his second wife Marie de Châtillon dite de Blois (early 1346-Paris 23 Sep 1390»",
+    "locatorEn": "MedLands: “MARIE de Châtillon dite de Blois, daughter of GUY de Châtillon Comte de Blois et de Dunois & his wife Marguerite de Valois ([1323]-1363)” … “JEAN de Lorraine, son of RAOUL Duke of Lorraine & his second wife Marie de Châtillon dite de Blois (early 1346-Paris 23 Sep 1390”"
+   }
+  ]
+ },
+ "person:JUAN1LORENA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «MARIE de Châtillon dite de Blois, daughter of GUY de Châtillon Comte de Blois et de Dunois & his wife Marguerite de Valois ([1323]-1363)» … «JEAN de Lorraine, son of RAOUL Duke of Lorraine & his second wife Marie de Châtillon dite de Blois (early 1346-Paris 23 Sep 1390»",
+    "locatorEn": "MedLands: “MARIE de Châtillon dite de Blois, daughter of GUY de Châtillon Comte de Blois et de Dunois & his wife Marguerite de Valois ([1323]-1363)” … “JEAN de Lorraine, son of RAOUL Duke of Lorraine & his second wife Marie de Châtillon dite de Blois (early 1346-Paris 23 Sep 1390”"
+   }
+  ]
+ },
+ "person:JUAN1LORENA:spouse:SOFIAWURTTLORENA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «m (Stuttgart 16 Dec 1361) SOPHIE von Württemberg, daughter of EBERHARD II \"dem Greiner\" Graf von Württemberg & his wife Elisabeth von Henneberg-Schleusingen (1343-Stuttgart 26/27 Jul 1369, bur Stuttgart Stiftskirche)» … «CHARLES de Lorraine, son of JEAN I Duke of Lorraine & his wife Sophie von Württemberg ([1364]-Nancy 25 Jan 1431»",
+    "locatorEn": "MedLands: “m (Stuttgart 16 Dec 1361) SOPHIE von Württemberg, daughter of EBERHARD II \"dem Greiner\" Graf von Württemberg & his wife Elisabeth von Henneberg-Schleusingen (1343-Stuttgart 26/27 Jul 1369, bur Stuttgart Stiftskirche)” … “CHARLES de Lorraine, son of JEAN I Duke of Lorraine & his wife Sophie von Württemberg ([1364]-Nancy 25 Jan 1431”"
+   }
+  ]
+ },
+ "person:CARLOS2LORENA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «m (Stuttgart 16 Dec 1361) SOPHIE von Württemberg, daughter of EBERHARD II \"dem Greiner\" Graf von Württemberg & his wife Elisabeth von Henneberg-Schleusingen (1343-Stuttgart 26/27 Jul 1369, bur Stuttgart Stiftskirche)» … «CHARLES de Lorraine, son of JEAN I Duke of Lorraine & his wife Sophie von Württemberg ([1364]-Nancy 25 Jan 1431»",
+    "locatorEn": "MedLands: “m (Stuttgart 16 Dec 1361) SOPHIE von Württemberg, daughter of EBERHARD II \"dem Greiner\" Graf von Württemberg & his wife Elisabeth von Henneberg-Schleusingen (1343-Stuttgart 26/27 Jul 1369, bur Stuttgart Stiftskirche)” … “CHARLES de Lorraine, son of JEAN I Duke of Lorraine & his wife Sophie von Württemberg ([1364]-Nancy 25 Jan 1431”"
+   }
+  ]
+ },
+ "person:RENATO2LORENA:spouse:FELIPAGUELDRES": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «PHILIPPA van Gelre, daughter of ADOLF van Egmond Duke of Gelre & his wife Catherine de Bourbon ([1465]-Pont-à-Mousson 26 Feb 1547, bur Pont-à-Mousson). She became a Clarissan nun at Pont-à-Mousson in 1519.» … «René II & his second wife had twelve children»",
+    "locatorEn": "MedLands: “PHILIPPA van Gelre, daughter of ADOLF van Egmond Duke of Gelre & his wife Catherine de Bourbon ([1465]-Pont-à-Mousson 26 Feb 1547, bur Pont-à-Mousson). She became a Clarissan nun at Pont-à-Mousson in 1519.” … “René II & his second wife had twelve children”"
+   }
+  ]
+ },
+ "person:ANTONIOLORENA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «PHILIPPA van Gelre, daughter of ADOLF van Egmond Duke of Gelre & his wife Catherine de Bourbon ([1465]-Pont-à-Mousson 26 Feb 1547, bur Pont-à-Mousson). She became a Clarissan nun at Pont-à-Mousson in 1519.» … «René II & his second wife had twelve children»",
+    "locatorEn": "MedLands: “PHILIPPA van Gelre, daughter of ADOLF van Egmond Duke of Gelre & his wife Catherine de Bourbon ([1465]-Pont-à-Mousson 26 Feb 1547, bur Pont-à-Mousson). She became a Clarissan nun at Pont-à-Mousson in 1519.” … “René II & his second wife had twelve children”"
+   }
+  ]
+ },
+ "person:CLAUDIOGUISA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «PHILIPPA van Gelre, daughter of ADOLF van Egmond Duke of Gelre & his wife Catherine de Bourbon ([1465]-Pont-à-Mousson 26 Feb 1547, bur Pont-à-Mousson). She became a Clarissan nun at Pont-à-Mousson in 1519.» … «René II & his second wife had twelve children»",
+    "locatorEn": "MedLands: “PHILIPPA van Gelre, daughter of ADOLF van Egmond Duke of Gelre & his wife Catherine de Bourbon ([1465]-Pont-à-Mousson 26 Feb 1547, bur Pont-à-Mousson). She became a Clarissan nun at Pont-à-Mousson in 1519.” … “René II & his second wife had twelve children”"
+   }
+  ]
+ },
+ "person:FRANCISCO1LORENA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «FRANÇOIS de Lorraine, son of ANTOINE II Duke of Lorraine and Bar & his wife Renée de Bourbon-Montpensier (Nancy 15 Feb or 23 Aug 1517-Remiremont, Plombières 12 Jun 1545»",
+    "locatorEn": "MedLands: “FRANÇOIS de Lorraine, son of ANTOINE II Duke of Lorraine and Bar & his wife Renée de Bourbon-Montpensier (Nancy 15 Feb or 23 Aug 1517-Remiremont, Plombières 12 Jun 1545”"
+   }
+  ]
+ },
+ "person:FRANCISCO2LORENA:spouse:CRISTINASALMLORENA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «m (contract Nancy 12 Mar 1597) CHRISTINE KATHARINA Gräfin von Salm, daughter of PAUL Graf von Salm & his wife --- (1575-31 Dec 1627). Heiress of half Grafschaft Salm 1600.» … «CHARLES de Lorraine, son of FRANÇOIS II Duke of Lorraine and Bar & his wife Christina Katharina Gräfin von Salm (5 Apr 1604-Bernkastel 18 Sep 1675»",
+    "locatorEn": "MedLands: “m (contract Nancy 12 Mar 1597) CHRISTINE KATHARINA Gräfin von Salm, daughter of PAUL Graf von Salm & his wife --- (1575-31 Dec 1627). Heiress of half Grafschaft Salm 1600.” … “CHARLES de Lorraine, son of FRANÇOIS II Duke of Lorraine and Bar & his wife Christina Katharina Gräfin von Salm (5 Apr 1604-Bernkastel 18 Sep 1675”"
+   }
+  ]
+ },
+ "person:CARLOS4LORENA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «m (contract Nancy 12 Mar 1597) CHRISTINE KATHARINA Gräfin von Salm, daughter of PAUL Graf von Salm & his wife --- (1575-31 Dec 1627). Heiress of half Grafschaft Salm 1600.» … «CHARLES de Lorraine, son of FRANÇOIS II Duke of Lorraine and Bar & his wife Christina Katharina Gräfin von Salm (5 Apr 1604-Bernkastel 18 Sep 1675»",
+    "locatorEn": "MedLands: “m (contract Nancy 12 Mar 1597) CHRISTINE KATHARINA Gräfin von Salm, daughter of PAUL Graf von Salm & his wife --- (1575-31 Dec 1627). Heiress of half Grafschaft Salm 1600.” … “CHARLES de Lorraine, son of FRANÇOIS II Duke of Lorraine and Bar & his wife Christina Katharina Gräfin von Salm (5 Apr 1604-Bernkastel 18 Sep 1675”"
+   }
+  ]
+ },
+ "person:NICOLASFRANLORENA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «NICOLAS FRANÇOIS Duke of Lorraine, son of FRANÇOIS II Duke of Lorraine and Bar & his wife Christina Katharina Gräfin von Salm (6 Dec 1609-25 Jan 1670»",
+    "locatorEn": "MedLands: “NICOLAS FRANÇOIS Duke of Lorraine, son of FRANÇOIS II Duke of Lorraine and Bar & his wife Christina Katharina Gräfin von Salm (6 Dec 1609-25 Jan 1670”"
+   }
+  ]
+ },
+ "person:LUIS6FRA:spouse:ADELAIDAMAURIENNE": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Capet",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm",
+    "locator": "MedLands: «ADELAIDE de Maurienne, daughter of HUMBERT III \"le Renforcé\" Comte de Maurienne et de Savoie & his wife Gisèle de Bourgogne [Comté] ([1092]-Montmartre 18 Nov 1154, bur Montmartre, église abbatiale de Saint-Pierre)» … «LOUIS de France, son of LOUIS VI King of France & his wife Adélaïde de Maurienne [Savoie] (1120-Paris, Palais Royal de la Cité 18/19 Sep 1180»",
+    "locatorEn": "MedLands: “ADELAIDE de Maurienne, daughter of HUMBERT III \"le Renforcé\" Comte de Maurienne et de Savoie & his wife Gisèle de Bourgogne [Comté] ([1092]-Montmartre 18 Nov 1154, bur Montmartre, église abbatiale de Saint-Pierre)” … “LOUIS de France, son of LOUIS VI King of France & his wife Adélaïde de Maurienne [Savoie] (1120-Paris, Palais Royal de la Cité 18/19 Sep 1180”"
+   }
+  ]
+ },
+ "person:LUIS7FRA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Capet",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm",
+    "locator": "MedLands: «ADELAIDE de Maurienne, daughter of HUMBERT III \"le Renforcé\" Comte de Maurienne et de Savoie & his wife Gisèle de Bourgogne [Comté] ([1092]-Montmartre 18 Nov 1154, bur Montmartre, église abbatiale de Saint-Pierre)» … «LOUIS de France, son of LOUIS VI King of France & his wife Adélaïde de Maurienne [Savoie] (1120-Paris, Palais Royal de la Cité 18/19 Sep 1180»",
+    "locatorEn": "MedLands: “ADELAIDE de Maurienne, daughter of HUMBERT III \"le Renforcé\" Comte de Maurienne et de Savoie & his wife Gisèle de Bourgogne [Comté] ([1092]-Montmartre 18 Nov 1154, bur Montmartre, église abbatiale de Saint-Pierre)” … “LOUIS de France, son of LOUIS VI King of France & his wife Adélaïde de Maurienne [Savoie] (1120-Paris, Palais Royal de la Cité 18/19 Sep 1180”"
+   }
+  ]
+ },
+ "person:ROBERT1DREUX:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Capet",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm",
+    "locator": "MedLands: «King Louis VI & his wife had nine children» … «ROBERT de France ([1124/26]-Braine [10/12] Oct 1188»",
+    "locatorEn": "MedLands: “King Louis VI & his wife had nine children” … “ROBERT de France ([1124/26]-Braine [10/12] Oct 1188”"
+   }
+  ]
+ },
+ "person:ALGIRDASLIT:spouse:ULIANATVER": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lithuania",
+    "url": "https://fmg.ac/Projects/MedLands/LITHUANIA.htm",
+    "locator": "MedLands: «m secondly ([1350]) IULIANA Aleksandrovna of Tver , daughter of ALEXANDER I Mikhailovich Prince of Tver, ex-Grand Prince of Vladimir & his wife Anastasia [Iurievna of Galich] ([1325]-1392)» … «Algirdas & his second wife had twelve children»",
+    "locatorEn": "MedLands: “m secondly ([1350]) IULIANA Aleksandrovna of Tver , daughter of ALEXANDER I Mikhailovich Prince of Tver, ex-Grand Prince of Vladimir & his wife Anastasia [Iurievna of Galich] ([1325]-1392)” … “Algirdas & his second wife had twelve children”"
+   }
+  ]
+ },
+ "person:LADI2:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lithuania",
+    "url": "https://fmg.ac/Projects/MedLands/LITHUANIA.htm",
+    "locator": "MedLands: «m secondly ([1350]) IULIANA Aleksandrovna of Tver , daughter of ALEXANDER I Mikhailovich Prince of Tver, ex-Grand Prince of Vladimir & his wife Anastasia [Iurievna of Galich] ([1325]-1392)» … «Algirdas & his second wife had twelve children»",
+    "locatorEn": "MedLands: “m secondly ([1350]) IULIANA Aleksandrovna of Tver , daughter of ALEXANDER I Mikhailovich Prince of Tver, ex-Grand Prince of Vladimir & his wife Anastasia [Iurievna of Galich] ([1325]-1392)” … “Algirdas & his second wife had twelve children”"
+   }
+  ]
+ },
+ "person:SKIRGAILALIT:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lithuania",
+    "url": "https://fmg.ac/Projects/MedLands/LITHUANIA.htm",
+    "locator": "MedLands: «m secondly ([1350]) IULIANA Aleksandrovna of Tver , daughter of ALEXANDER I Mikhailovich Prince of Tver, ex-Grand Prince of Vladimir & his wife Anastasia [Iurievna of Galich] ([1325]-1392)» … «Algirdas & his second wife had twelve children»",
+    "locatorEn": "MedLands: “m secondly ([1350]) IULIANA Aleksandrovna of Tver , daughter of ALEXANDER I Mikhailovich Prince of Tver, ex-Grand Prince of Vladimir & his wife Anastasia [Iurievna of Galich] ([1325]-1392)” … “Algirdas & his second wife had twelve children”"
+   }
+  ]
+ },
+ "person:SVITRIGAILALIT:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lithuania",
+    "url": "https://fmg.ac/Projects/MedLands/LITHUANIA.htm",
+    "locator": "MedLands: «m secondly ([1350]) IULIANA Aleksandrovna of Tver , daughter of ALEXANDER I Mikhailovich Prince of Tver, ex-Grand Prince of Vladimir & his wife Anastasia [Iurievna of Galich] ([1325]-1392)» … «Algirdas & his second wife had twelve children»",
+    "locatorEn": "MedLands: “m secondly ([1350]) IULIANA Aleksandrovna of Tver , daughter of ALEXANDER I Mikhailovich Prince of Tver, ex-Grand Prince of Vladimir & his wife Anastasia [Iurievna of Galich] ([1325]-1392)” … “Algirdas & his second wife had twelve children”"
+   }
+  ]
+ },
+ "person:ALEKSANDRAMAZ:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lithuania",
+    "url": "https://fmg.ac/Projects/MedLands/LITHUANIA.htm",
+    "locator": "MedLands: «m secondly ([1350]) IULIANA Aleksandrovna of Tver , daughter of ALEXANDER I Mikhailovich Prince of Tver, ex-Grand Prince of Vladimir & his wife Anastasia [Iurievna of Galich] ([1325]-1392)» … «Algirdas & his second wife had twelve children»",
+    "locatorEn": "MedLands: “m secondly ([1350]) IULIANA Aleksandrovna of Tver , daughter of ALEXANDER I Mikhailovich Prince of Tver, ex-Grand Prince of Vladimir & his wife Anastasia [Iurievna of Galich] ([1325]-1392)” … “Algirdas & his second wife had twelve children”"
+   }
+  ]
+ }
+}
