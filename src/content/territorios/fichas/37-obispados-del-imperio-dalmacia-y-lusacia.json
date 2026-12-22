@@ -1,0 +1,1953 @@
+{
+ "Señorío latino de Antalya": {
+  "conEnlace": [
+   "LUIS7FRA"
+  ],
+  "resumen": "Antalya, a la que los occidentales llamaban Satalia, era el mejor puerto del sur de Anatolia. Pedro I de Chipre la conquistó en 1361 y la conservó como una avanzada cristiana frente a los turcos. Los reyes de Chipre la perdieron doce años después, durante su guerra con Génova.",
+  "summary": "Antalya, which westerners called Satalia, was the best port in southern Anatolia. Peter I of Cyprus conquered it in 1361 and held it as a Christian outpost against the Turks. The kings of Cyprus lost it twelve years later, during their war with Genoa.",
+  "historia": {
+   "origen": "La ciudad había sido una base naval de los bizantinos. Luis VII de Francia embarcó en ella durante la segunda cruzada. Los turcos selyúcidas la tomaron a comienzos del siglo XIII, y después gobernaron allí los emires de Teke.",
+   "gobierno": "Pedro I de Chipre reunió una flota con la ayuda del papa y de los caballeros de Rodas. Tomó la ciudad en agosto de 1361 y dejó en ella una guarnición. El puerto servía para proteger la isla y el comercio.",
+   "desenlace": "Los emires intentaron recuperarla varias veces. En 1373, cuando los genoveses atacaban Chipre, el gobierno de la isla prefirió entregársela a los turcos. Los otomanos se hicieron con la ciudad pocos años más tarde."
+  },
+  "history": {
+   "origen": "The city had been a naval base of the Byzantines. Louis VII of France embarked there during the Second Crusade. The Seljuk Turks took it at the beginning of the 13th century, and the emirs of Teke then ruled there.",
+   "gobierno": "Peter I of Cyprus gathered a fleet with the help of the pope and the knights of Rhodes. He took the city in August 1361 and left a garrison in it. The port served to protect the island and its trade.",
+   "desenlace": "The emirs tried to recover it several times. In 1373, when the Genoese were attacking Cyprus, the government of the island preferred to hand it over to the Turks. The Ottomans took possession of the city a few years later."
+  },
+  "evolucion": [
+   {
+    "anio": 1148,
+    "texto": "Luis VII de Francia llega a la ciudad con los restos de su ejército cruzado.",
+    "text": "Louis VII of France reaches the city with what is left of his crusading army."
+   },
+   {
+    "anio": 1207,
+    "texto": "Los turcos selyúcidas conquistan por estos años el puerto de Antalya.",
+    "text": "The Seljuk Turks conquer the port of Antalya around this time."
+   },
+   {
+    "anio": 1361,
+    "texto": "Pedro I de Chipre toma la ciudad con la ayuda de los caballeros de Rodas.",
+    "text": "Peter I of Cyprus takes the city with the help of the knights of Rhodes."
+   },
+   {
+    "anio": 1373,
+    "texto": "Los chipriotas pierden Antalya, que vuelve al poder de los turcos.",
+    "text": "The Cypriots lose Antalya, which returns to Turkish rule."
+   }
+  ]
+ },
+ "Beylicato de Teke": {
+  "resumen": "El beylicato de Teke fue uno de los pequeños Estados turcos que nacieron en Anatolia al debilitarse los selyúcidas. Ocupaba la costa de Antalya y las montañas vecinas. Perdió la capital durante doce años a manos de los reyes de Chipre y acabó absorbido por los otomanos.",
+  "summary": "The beylik of Teke was one of the small Turkish states born in Anatolia as the Seljuks grew weaker. It occupied the coast of Antalya and the neighbouring mountains. It lost its capital for twelve years to the kings of Cyprus and was finally absorbed by the Ottomans.",
+  "historia": {
+   "origen": "Hacia 1300, un jefe turcomano se hizo independiente en Antalya, que había sido uno de los grandes puertos del sultanato de Rum. Su familia estaba emparentada con los emires de Hamid, señores de la región de los lagos.",
+   "gobierno": "Los emires vivían del comercio con Egipto y con las ciudades italianas, y de los pastos de las montañas. Pedro I de Chipre les quitó Antalya en 1361. La recuperaron en 1373, y levantaron allí una mezquita en esos mismos años.",
+   "desenlace": "El sultán Bayezid I incorporó el país a finales del siglo XIV. Tamerlán devolvió la libertad a muchos emires de Anatolia, pero Antalya resistió en manos otomanas. Un ataque de los karamánidas fracasó hacia 1424."
+  },
+  "history": {
+   "origen": "Around 1300, a Turkmen chief became independent in Antalya, which had been one of the great ports of the sultanate of Rum. His family was related to the emirs of Hamid, lords of the lake district.",
+   "gobierno": "The emirs lived from trade with Egypt and with the Italian cities, and from the pastures of the mountains. Peter I of Cyprus took Antalya from them in 1361. They recovered it in 1373, and built a mosque there in those same years.",
+   "desenlace": "The sultan Bayezid I incorporated the country at the end of the 14th century. Timur restored freedom to many emirs of Anatolia, but Antalya held out in Ottoman hands. An attack by the Karamanids failed around 1424."
+  },
+  "evolucion": [
+   {
+    "anio": 1299,
+    "texto": "Un emir turcomano funda por estos años un señorío propio en Antalya.",
+    "text": "A Turkmen emir founds his own lordship in Antalya around this time."
+   },
+   {
+    "anio": 1361,
+    "texto": "Pedro I de Chipre conquista Antalya, la capital de los emires.",
+    "text": "Peter I of Cyprus conquers Antalya, the emirs' capital."
+   },
+   {
+    "anio": 1373,
+    "texto": "Los turcos recuperan la ciudad, que los chipriotas no pueden defender.",
+    "text": "The Turks recover the city, which the Cypriots cannot defend."
+   },
+   {
+    "anio": 1391,
+    "texto": "Los otomanos han incorporado ya Antalya y toda su comarca.",
+    "text": "The Ottomans have by now incorporated Antalya and all its district."
+   },
+   {
+    "anio": 1424,
+    "texto": "El emir de Karaman muere por estos años mientras asedia la ciudad.",
+    "text": "The emir of Karaman dies around this time while besieging the city."
+   }
+  ]
+ },
+ "Señorío de Lemnos": {
+  "resumen": "Lemnos es una isla del norte del Egeo, cerca de la entrada de los Dardanelos. Después de la cuarta cruzada la gobernó una familia veneciana, los Navigaioso. Volvió a los bizantinos, fue de los Gattilusio de Lesbos y pasó por fin a los otomanos.",
+  "summary": "Lemnos is an island in the northern Aegean, near the entrance to the Dardanelles. After the Fourth Crusade it was ruled by a Venetian family, the Navigaiosos. It returned to the Byzantines, belonged to the Gattilusio of Lesbos and finally passed to the Ottomans.",
+  "historia": {
+   "origen": "Quien tenía Lemnos podía vigilar los barcos que iban a Constantinopla. En el reparto del Imperio bizantino, la isla correspondió a los venecianos. El emperador latino Enrique la dio como feudo a los Navigaioso.",
+   "gobierno": "Los Navigaioso resistieron largo tiempo a los griegos, que habían recuperado Constantinopla en 1261. Miguel VIII Paleólogo los expulsó unos años después. En el siglo XV, el emperador entregó la isla a Dorino Gattilusio, señor de Lesbos.",
+   "desenlace": "Mehmed II la conquistó en 1456. Venecia la ocupó durante la guerra siguiente y tuvo que devolverla al hacer la paz. Fue otomana hasta las guerras de los Balcanes, cuando pasó a Grecia."
+  },
+  "history": {
+   "origen": "Whoever held Lemnos could watch the ships bound for Constantinople. In the division of the Byzantine Empire, the island fell to the Venetians. The Latin emperor Henry gave it as a fief to the Navigaiosos.",
+   "gobierno": "The Navigaiosos resisted the Greeks, who had recovered Constantinople in 1261, for a long time. Michael VIII Palaiologos expelled them some years later. In the 15th century, the emperor handed the island to Dorino Gattilusio, lord of Lesbos.",
+   "desenlace": "Mehmed II conquered it in 1456. Venice occupied it during the following war and had to give it back when peace was made. It was Ottoman until the Balkan Wars, when it passed to Greece."
+  },
+  "evolucion": [
+   {
+    "anio": 1207,
+    "texto": "El emperador latino Enrique da la isla por estos años a los Navigaioso.",
+    "text": "The Latin emperor Henry gives the island to the Navigaiosos around this time."
+   },
+   {
+    "anio": 1268,
+    "texto": "Miguel VIII Paleólogo recupera Lemnos para el Imperio bizantino.",
+    "text": "Michael VIII Palaiologos recovers Lemnos for the Byzantine Empire."
+   },
+   {
+    "anio": 1456,
+    "texto": "Los otomanos de Mehmed II conquistan la isla a los Gattilusio.",
+    "text": "The Ottomans of Mehmed II conquer the island from the Gattilusio."
+   },
+   {
+    "anio": 1464,
+    "texto": "Los venecianos ocupan Lemnos durante su guerra contra el sultán.",
+    "text": "The Venetians occupy Lemnos during their war against the sultan."
+   },
+   {
+    "anio": 1479,
+    "texto": "Venecia devuelve la isla a los otomanos al firmar la paz.",
+    "text": "Venice returns the island to the Ottomans on signing the peace."
+   }
+  ]
+ },
+ "Monte Athos autónomo bajo autoridad otomana": {
+  "resumen": "El monte Athos, en el norte de Grecia, es desde hace más de mil años un país de monjes ortodoxos. Se sometió al sultán en 1430 y conservó su gobierno propio a cambio de un tributo. Sus monasterios guardaron libros, iconos y tradiciones del mundo bizantino.",
+  "summary": "Mount Athos, in northern Greece, has been a land of Orthodox monks for more than a thousand years. It submitted to the sultan in 1430 and kept its own government in exchange for a tribute. Its monasteries preserved books, icons and traditions of the Byzantine world.",
+  "historia": {
+   "origen": "Los primeros ermitaños se instalaron en la montaña en el siglo IX. Atanasio fundó en 963 el primer gran monasterio, con la ayuda del emperador Nicéforo II Focas. Después llegaron monjes georgianos, serbios, búlgaros y rusos.",
+   "gobierno": "La comunidad se gobernaba por medio de una asamblea de abades, reunida en Karyes. Cuando los otomanos tomaron Salónica, los monjes ya habían reconocido al sultán. Pagaban cada año una suma fija, y nadie se metía en sus asuntos.",
+   "desenlace": "Los príncipes de Valaquia y de Moldavia y los zares de Rusia ayudaron a mantener los monasterios. En el siglo XVIII hubo allí una academia famosa. La montaña pasó a Grecia en 1912 y sigue siendo autónoma."
+  },
+  "history": {
+   "origen": "The first hermits settled on the mountain in the 9th century. Athanasius founded the first great monastery in 963, with the help of the emperor Nikephoros II Phokas. Georgian, Serbian, Bulgarian and Russian monks came later.",
+   "gobierno": "The community governed itself through an assembly of abbots, meeting at Karyes. When the Ottomans took Thessaloniki, the monks had already recognised the sultan. They paid a fixed sum every year, and nobody interfered in their affairs.",
+   "desenlace": "The princes of Wallachia and Moldavia and the tsars of Russia helped to maintain the monasteries. In the 18th century there was a famous academy there. The mountain passed to Greece in 1912 and is still autonomous."
+  },
+  "evolucion": [
+   {
+    "anio": 963,
+    "texto": "Atanasio funda la Gran Laura, el primer gran monasterio de la montaña.",
+    "text": "Athanasius founds the Great Lavra, the first great monastery on the mountain."
+   },
+   {
+    "anio": 1430,
+    "texto": "Los monjes se someten al sultán, que confirma sus antiguos privilegios.",
+    "text": "The monks submit to the sultan, who confirms their old privileges."
+   },
+   {
+    "anio": 1749,
+    "texto": "Se funda junto al monasterio de Vatopedi una academia de letras y filosofía.",
+    "text": "An academy of letters and philosophy is founded beside the monastery of Vatopedi."
+   },
+   {
+    "anio": 1783,
+    "texto": "El patriarca de Constantinopla reforma el gobierno de la comunidad.",
+    "text": "The patriarch of Constantinople reforms the government of the community."
+   },
+   {
+    "anio": 1912,
+    "texto": "La marina griega ocupa la montaña y acaba con el dominio otomano.",
+    "text": "The Greek navy occupies the mountain and puts an end to Ottoman rule."
+   }
+  ]
+ },
+ "Estado de los Presidios": {
+  "sinEnlace": [
+   "Etruria"
+  ],
+  "conEnlace": [
+   "FEL2ESP",
+   "CARLOS5",
+   "COSIMO1TOSC"
+  ],
+  "resumen": "El Estado de los Presidios fue un pequeño territorio español en la costa de Toscana. Lo formaban varias fortalezas, como Orbetello, Porto Ercole y Porto Santo Stefano. Felipe II de España se lo reservó en 1557 para proteger la ruta de sus barcos entre España, Nápoles y Milán.",
+  "summary": "The State of the Presidi was a small Spanish territory on the coast of Tuscany. It was made up of several fortresses, such as Orbetello, Porto Ercole and Porto Santo Stefano. Philip II of Spain kept it for himself in 1557 to protect the route of his ships between Spain, Naples and Milan.",
+  "historia": {
+   "origen": "Estas plazas habían sido de la República de Siena, que las tropas de Carlos V rindieron en 1555. Felipe II de España entregó Siena a Cosme I de Médici, pero se quedó con los puertos de la costa.",
+   "gobierno": "Los virreyes de Nápoles nombraban a los gobernadores y pagaban a las guarniciones. En 1646, los franceses asediaron Orbetello sin éxito. Los españoles tuvieron también fortalezas en la vecina isla de Elba.",
+   "desenlace": "Austria ocupó los Presidios en la guerra de Sucesión española. En 1736 fueron de Carlos de Borbón, rey de Nápoles. Francia los unió al reino de Etruria en 1801, y el Congreso de Viena los dejó dentro de Toscana."
+  },
+  "history": {
+   "origen": "These strongholds had belonged to the Republic of Siena, which the troops of Charles V forced to surrender in 1555. Philip II of Spain gave Siena to Cosimo I de' Medici, but kept the ports of the coast.",
+   "gobierno": "The viceroys of Naples appointed the governors and paid the garrisons. In 1646, the French besieged Orbetello without success. The Spanish also had fortresses on the neighbouring island of Elba.",
+   "desenlace": "Austria occupied the Presidi in the War of the Spanish Succession. In 1736 they belonged to Charles of Bourbon, king of Naples. France joined them to the kingdom of Etruria in 1801, and the Congress of Vienna left them within Tuscany."
+  },
+  "evolucion": [
+   {
+    "anio": 1557,
+    "texto": "Felipe II de España se reserva los puertos al ceder Siena a Cosme I.",
+    "text": "Philip II of Spain keeps the ports for himself on ceding Siena to Cosimo I."
+   },
+   {
+    "anio": 1646,
+    "texto": "Los franceses asedian Orbetello, que los españoles logran defender.",
+    "text": "The French besiege Orbetello, which the Spanish manage to defend."
+   },
+   {
+    "anio": 1707,
+    "texto": "Austria se hace con los Presidios, a la vez que con el reino de Nápoles.",
+    "text": "Austria takes the Presidi, at the same time as the kingdom of Naples."
+   },
+   {
+    "anio": 1736,
+    "texto": "Los Presidios pasan a Carlos de Borbón, rey de Nápoles y de Sicilia.",
+    "text": "The Presidi pass to Charles of Bourbon, king of Naples and Sicily."
+   },
+   {
+    "anio": 1801,
+    "texto": "Francia los incorpora al nuevo reino de Etruria, en la Toscana.",
+    "text": "France incorporates them into the new kingdom of Etruria, in Tuscany."
+   }
+  ]
+ },
+ "Comunidad de Schwyz · derechos imperiales y habsbúrgicos": {
+  "conEnlace": [
+   "FED2HOH"
+  ],
+  "resumen": "Schwyz fue una comunidad de campesinos libres de los Alpes, junto al lago de los Cuatro Cantones. Defendió sus derechos frente a los Habsburgo y firmó en 1291 una alianza con Uri y Unterwalden. De aquel pacto nació la Confederación suiza, que tomó de Schwyz su nombre y su bandera.",
+  "summary": "Schwyz was a community of free peasants in the Alps, by Lake Lucerne. It defended its rights against the Habsburgs and in 1291 signed an alliance with Uri and Unterwalden. From that pact was born the Swiss Confederation, which took its name and its flag from Schwyz.",
+  "historia": {
+   "origen": "Schwyz aparece en un documento del emperador Otón II, en 972. Sus habitantes talaron los bosques y abrieron pastos. Discutieron durante siglos con el monasterio de Einsiedeln por los límites de sus tierras.",
+   "gobierno": "Los Habsburgo tenían derechos de justicia sobre el valle. Los campesinos preferían depender solo del emperador, y Federico II les reconoció ese privilegio en 1240. Elegían en asamblea a su propio jefe.",
+   "desenlace": "En 1315, los de Schwyz y sus aliados derrotaron al duque Leopoldo de Austria en Morgarten. A la alianza se unieron más tarde Lucerna, Zúrich y Berna. En el siglo XVI, Schwyz siguió siendo católica."
+  },
+  "history": {
+   "origen": "Schwyz appears in a document of the emperor Otto II, in 972. Its inhabitants felled the forests and opened pastures. They argued for centuries with the monastery of Einsiedeln over the boundaries of their lands.",
+   "gobierno": "The Habsburgs had rights of justice over the valley. The peasants preferred to depend only on the emperor, and Frederick II recognised that privilege in 1240. They elected their own leader in assembly.",
+   "desenlace": "In 1315, the people of Schwyz and their allies defeated Duke Leopold of Austria at Morgarten. Lucerne, Zürich and Bern later joined the alliance. In the 16th century, Schwyz remained Catholic."
+  },
+  "evolucion": [
+   {
+    "anio": 972,
+    "texto": "Un documento de Otón II menciona por primera vez el nombre de Schwyz.",
+    "text": "A document of Otto II mentions the name of Schwyz for the first time."
+   },
+   {
+    "anio": 1240,
+    "texto": "El emperador Federico II acepta que Schwyz dependa directamente del Imperio.",
+    "text": "The emperor Frederick II accepts that Schwyz depends directly on the Empire."
+   },
+   {
+    "anio": 1291,
+    "texto": "Schwyz firma un pacto de ayuda mutua con Uri y Unterwalden.",
+    "text": "Schwyz signs a pact of mutual aid with Uri and Unterwalden."
+   },
+   {
+    "anio": 1315,
+    "texto": "Los campesinos derrotan en Morgarten al ejército de los Habsburgo.",
+    "text": "The peasants defeat the Habsburg army at Morgarten."
+   },
+   {
+    "anio": 1386,
+    "texto": "Los confederados vencen de nuevo a los Habsburgo en Sempach.",
+    "text": "The confederates defeat the Habsburgs again at Sempach."
+   }
+  ]
+ },
+ "Constanza · ciudad y obispo": {
+  "conEnlace": [
+   "CARLOS5"
+  ],
+  "resumen": "Constanza, junto al lago de su nombre, fue la sede de uno de los obispados más grandes de Alemania. La ciudad se libró del poder del obispo y fue libre desde 1192. Entre 1414 y 1418 se reunió allí el concilio que acabó con el Cisma de Occidente.",
+  "summary": "Constance, by the lake of the same name, was the seat of one of the largest bishoprics in Germany. The city freed itself from the bishop's power and was free from 1192. Between 1414 and 1418 the council that ended the Western Schism met there.",
+  "historia": {
+   "origen": "El obispado existía ya en la época de los francos. Algunos obispos tuvieron gran influencia: Salomón III ayudó a gobernar el reino a comienzos del siglo X. Federico I firmó en la ciudad la paz con las comunas de Lombardía, en 1183.",
+   "gobierno": "Los vecinos se enriquecieron con las telas de lino y con el comercio de los Alpes. El concilio eligió papa a Martín V y condenó a Jan Hus, que murió en la hoguera en 1415.",
+   "desenlace": "La ciudad se hizo protestante, y el obispo se marchó. Carlos V la castigó en 1548 y se la dio a su hermano Fernando. Fue austríaca hasta 1805, cuando pasó a Baden. El obispado se suprimió en 1821."
+  },
+  "history": {
+   "origen": "The bishopric already existed in the time of the Franks. Some bishops had great influence: Solomon III helped to govern the kingdom at the beginning of the 10th century. Frederick I signed peace with the communes of Lombardy in the city, in 1183.",
+   "gobierno": "The townspeople grew rich from linen cloth and the trade of the Alps. The council elected Martin V as pope and condemned Jan Hus, who died at the stake in 1415.",
+   "desenlace": "The city became Protestant, and the bishop left. Charles V punished it in 1548 and gave it to his brother Ferdinand. It was Austrian until 1805, when it passed to Baden. The bishopric was abolished in 1821."
+  },
+  "evolucion": [
+   {
+    "anio": 1183,
+    "texto": "Federico I firma en Constanza la paz con las ciudades de Lombardía.",
+    "text": "Frederick I signs peace with the cities of Lombardy at Constance."
+   },
+   {
+    "anio": 1192,
+    "texto": "La ciudad obtiene la condición de ciudad libre del Imperio.",
+    "text": "The city obtains the status of a free city of the Empire."
+   },
+   {
+    "anio": 1414,
+    "texto": "Se abre el concilio que pondrá fin a la división de la Iglesia.",
+    "text": "The council that will end the division of the Church opens."
+   },
+   {
+    "anio": 1548,
+    "texto": "Carlos V quita la libertad a la ciudad y la entrega a su hermano Fernando.",
+    "text": "Charles V takes away the city's freedom and gives it to his brother Ferdinand."
+   },
+   {
+    "anio": 1805,
+    "texto": "Austria pierde Constanza, que pasa a los dominios de Baden.",
+    "text": "Austria loses Constance, which passes to the dominions of Baden."
+   }
+  ]
+ },
+ "Colonia · ciudad y arzobispo": {
+  "resumen": "Colonia, a orillas del Rin, fue la ciudad más poblada de Alemania en la Edad Media. Sus arzobispos eran príncipes electores, pero los vecinos se libraron de su gobierno en el siglo XIII. Desde entonces hubo dos poderes: el de la ciudad y el del arzobispo, que vivía fuera.",
+  "summary": "Cologne, on the banks of the Rhine, was the most populous city in Germany in the Middle Ages. Its archbishops were prince-electors, but the townspeople freed themselves from their rule in the 13th century. From then on there were two powers: that of the city and that of the archbishop, who lived outside.",
+  "historia": {
+   "origen": "La ciudad nació como una colonia de los romanos. Carlomagno la convirtió en sede de un arzobispo. Los normandos la destruyeron en 881, y se rehízo pronto gracias al comercio del río.",
+   "gobierno": "Los arzobispos dominaron la ciudad y empezaron en 1248 la gran catedral. Los vecinos lucharon contra ellos y vencieron en la batalla de Worringen, en 1288. En 1396, los gremios se hicieron con el gobierno municipal.",
+   "desenlace": "Colonia perteneció a la Hansa y fundó en 1388 una universidad. La ciudad siguió siendo católica después de la Reforma. Los franceses la ocuparon en 1794, y Prusia la recibió al acabar las guerras de Napoleón."
+  },
+  "history": {
+   "origen": "The city was born as a colony of the Romans. Charlemagne made it the seat of an archbishop. The Normans destroyed it in 881, and it soon recovered thanks to the trade of the river.",
+   "gobierno": "The archbishops dominated the city and began the great cathedral in 1248. The townspeople fought them and won the battle of Worringen, in 1288. In 1396, the guilds took over the city government.",
+   "desenlace": "Cologne belonged to the Hanseatic League and founded a university in 1388. The city remained Catholic after the Reformation. The French occupied it in 1794, and Prussia received it at the end of the Napoleonic Wars."
+  },
+  "evolucion": [
+   {
+    "anio": 881,
+    "texto": "Los normandos destruyen Colonia, que los arzobispos vuelven a levantar.",
+    "text": "The Normans destroy Cologne, which the archbishops rebuild."
+   },
+   {
+    "anio": 1248,
+    "texto": "Comienzan las obras de la catedral, que durarán más de seis siglos.",
+    "text": "Work begins on the cathedral, which will last more than six centuries."
+   },
+   {
+    "anio": 1288,
+    "texto": "Los vecinos y sus aliados derrotan al arzobispo en Worringen.",
+    "text": "The townspeople and their allies defeat the archbishop at Worringen."
+   },
+   {
+    "anio": 1396,
+    "texto": "Los gremios de artesanos se hacen con el gobierno de la ciudad.",
+    "text": "The craft guilds take over the government of the city."
+   },
+   {
+    "anio": 1794,
+    "texto": "Las tropas de la Revolución francesa ocupan la ciudad.",
+    "text": "The troops of the French Revolution occupy the city."
+   }
+  ]
+ },
+ "Principado episcopal de Augsburgo": {
+  "resumen": "Los obispos de Augsburgo gobernaron un principado de Suabia, entre el río Lech y los Alpes. Perdieron pronto la ciudad, que era libre, y residieron en Dillingen. El Estado del obispo siguió siendo católico después de la Reforma, y Baviera lo incorporó en 1803.",
+  "summary": "The bishops of Augsburg ruled a principality in Swabia, between the river Lech and the Alps. They soon lost the city, which was free, and resided at Dillingen. The bishop's state remained Catholic after the Reformation, and Bavaria incorporated it in 1803.",
+  "historia": {
+   "origen": "Hubo obispos en Augsburgo desde el tiempo de los romanos. El más famoso fue Ulrico, que defendió la ciudad contra los húngaros en 955, hasta que llegó el ejército de Otón I y los derrotó junto al Lech.",
+   "gobierno": "Los obispos reunieron tierras en Suabia y recibieron en el siglo XIII el castillo de Dillingen. Desde allí gobernaban sus dominios. En 1549 fundaron una universidad, que fue un centro importante de la Iglesia católica.",
+   "desenlace": "El último obispo que fue príncipe era también arzobispo de Tréveris. En 1803 los principados eclesiásticos desaparecieron, y Baviera se quedó con las tierras del obispo."
+  },
+  "history": {
+   "origen": "There were bishops in Augsburg from the time of the Romans. The most famous was Ulrich, who defended the city against the Hungarians in 955, until the army of Otto I arrived and defeated them beside the Lech.",
+   "gobierno": "The bishops gathered lands in Swabia and received the castle of Dillingen in the 13th century. They ruled their domains from there. In 1549 they founded a university, which was an important centre of the Catholic Church.",
+   "desenlace": "The last bishop to be a prince was also archbishop of Trier. In 1803 the ecclesiastical principalities disappeared, and Bavaria took the bishop's lands."
+  },
+  "evolucion": [
+   {
+    "anio": 955,
+    "texto": "El obispo Ulrico defiende Augsburgo hasta la victoria de Otón I en el Lech.",
+    "text": "Bishop Ulrich defends Augsburg until the victory of Otto I at the Lech."
+   },
+   {
+    "anio": 1276,
+    "texto": "La ciudad se convierte en libre y queda fuera del poder del obispo.",
+    "text": "The city becomes free and is left outside the bishop's power."
+   },
+   {
+    "anio": 1549,
+    "texto": "El obispo Otón Truchsess funda en Dillingen un colegio, luego universidad.",
+    "text": "Bishop Otto Truchsess founds a college at Dillingen, later a university."
+   },
+   {
+    "anio": 1803,
+    "texto": "Baviera incorpora el principado de los obispos de Augsburgo.",
+    "text": "Bavaria incorporates the principality of the bishops of Augsburg."
+   }
+  ]
+ },
+ "Augsburgo · ciudad y obispo": {
+  "conEnlace": [
+   "CARLOS5",
+   "ROD1HAB"
+  ],
+  "resumen": "Augsburgo fue una de las ciudades más ricas de Alemania. Los obispos la gobernaron hasta el siglo XIII, y desde 1276 fue libre. En el XVI vivieron en ella los banqueros Fugger y Welser, y se firmó la paz que permitió convivir a católicos y protestantes.",
+  "summary": "Augsburg was one of the richest cities in Germany. The bishops ruled it until the 13th century, and from 1276 it was free. In the 16th century the Fugger and Welser bankers lived there, and the peace that allowed Catholics and Protestants to live together was signed there.",
+  "historia": {
+   "origen": "Los romanos fundaron la ciudad en el camino de Italia. En la Edad Media creció alrededor de la catedral. Las murallas del obispo Ulrico resistieron a los húngaros en 955.",
+   "gobierno": "Los vecinos consiguieron del rey Rodolfo I un derecho propio. Los mercaderes de Augsburgo vendían telas y plata en toda Europa. Jakob Fugger prestó el dinero con el que Carlos V ganó la elección imperial.",
+   "desenlace": "La Dieta de 1530 conoció allí la confesión de los luteranos, y la de 1555 aprobó la paz religiosa. La guerra de los Treinta Años arruinó la ciudad. Perdió su libertad en 1806, cuando se la quedó Baviera."
+  },
+  "history": {
+   "origen": "The Romans founded the city on the road to Italy. In the Middle Ages it grew around the cathedral. The walls of Bishop Ulrich withstood the Hungarians in 955.",
+   "gobierno": "The townspeople obtained their own law from King Rudolf I. The merchants of Augsburg sold cloth and silver throughout Europe. Jakob Fugger lent the money with which Charles V won the imperial election.",
+   "desenlace": "The Diet of 1530 heard the confession of the Lutherans there, and that of 1555 approved the religious peace. The Thirty Years' War ruined the city. It lost its freedom in 1806, when Bavaria took it."
+  },
+  "evolucion": [
+   {
+    "anio": 955,
+    "texto": "Las murallas de Augsburgo resisten el ataque de los húngaros.",
+    "text": "The walls of Augsburg withstand the attack of the Hungarians."
+   },
+   {
+    "anio": 1276,
+    "texto": "La ciudad se libra del obispo y pasa a depender solo del emperador.",
+    "text": "The city frees itself from the bishop and comes to depend only on the emperor."
+   },
+   {
+    "anio": 1530,
+    "texto": "Los luteranos presentan a Carlos V la Confesión de Augsburgo.",
+    "text": "The Lutherans present the Augsburg Confession to Charles V."
+   },
+   {
+    "anio": 1555,
+    "texto": "La paz de Augsburgo reconoce a los príncipes protestantes del Imperio.",
+    "text": "The Peace of Augsburg recognises the Protestant princes of the Empire."
+   },
+   {
+    "anio": 1806,
+    "texto": "La ciudad pierde su independencia y se incorpora a Baviera.",
+    "text": "The city loses its independence and is incorporated into Bavaria."
+   }
+  ]
+ },
+ "Núremberg · ciudad y burgraves": {
+  "conEnlace": [
+   "FED2HOH"
+  ],
+  "resumen": "Núremberg creció alrededor de un castillo de los emperadores, en Franconia. El burgrave mandaba en la fortaleza, y los vecinos, en la ciudad, que fue libre desde 1219. Llegó a ser una capital de los artesanos, de los impresores y de los pintores, como Durero.",
+  "summary": "Nuremberg grew around a castle of the emperors, in Franconia. The burgrave commanded the fortress, and the townspeople the city, which was free from 1219. It became a capital of craftsmen, printers and painters, such as Dürer.",
+  "historia": {
+   "origen": "El nombre de la ciudad aparece en 1050. Los emperadores pusieron en el castillo a un burgrave para que lo guardara. A finales del siglo XII el cargo pasó a los condes de Zollern.",
+   "gobierno": "Federico II dio a los vecinos una carta de libertades. La ciudad discutió muchas veces con los burgraves, hasta que les compró sus últimos derechos en 1427. Carlos IV promulgó aquí la primera parte de la Bula de Oro.",
+   "desenlace": "En la ciudad se guardaron las joyas de los emperadores desde 1424. Núremberg adoptó la Reforma en 1525. Las guerras y las deudas la arruinaron más tarde, y Baviera la ocupó en 1806."
+  },
+  "history": {
+   "origen": "The name of the city appears in 1050. The emperors placed a burgrave in the castle to guard it. At the end of the 12th century the office passed to the counts of Zollern.",
+   "gobierno": "Frederick II gave the townspeople a charter of liberties. The city often argued with the burgraves, until it bought their last rights in 1427. Charles IV promulgated the first part of the Golden Bull here.",
+   "desenlace": "The emperors' jewels were kept in the city from 1424. Nuremberg adopted the Reformation in 1525. Wars and debts later ruined it, and Bavaria occupied it in 1806."
+  },
+  "evolucion": [
+   {
+    "anio": 1050,
+    "texto": "Un documento imperial menciona por primera vez el nombre de Núremberg.",
+    "text": "An imperial document mentions the name of Nuremberg for the first time."
+   },
+   {
+    "anio": 1191,
+    "texto": "Los condes de Zollern reciben por estos años el cargo de burgraves.",
+    "text": "The counts of Zollern receive the office of burgraves around this time."
+   },
+   {
+    "anio": 1219,
+    "texto": "Federico II concede a los vecinos de Núremberg una gran carta de libertades.",
+    "text": "Frederick II grants the townspeople of Nuremberg a great charter of liberties."
+   },
+   {
+    "anio": 1356,
+    "texto": "Carlos IV promulga en la ciudad la primera parte de la Bula de Oro.",
+    "text": "Charles IV promulgates the first part of the Golden Bull in the city."
+   },
+   {
+    "anio": 1806,
+    "texto": "Baviera incorpora la ciudad, que deja de ser libre.",
+    "text": "Bavaria incorporates the city, which ceases to be free."
+   }
+  ]
+ },
+ "Burgraviato de Núremberg": {
+  "sinEnlace": [
+   "Federico III",
+   "Frederick III"
+  ],
+  "conEnlace": [
+   "ROD1HAB"
+  ],
+  "resumen": "Los burgraves de Núremberg empezaron como guardianes del castillo imperial y acabaron como príncipes de Franconia. Eran de la familia de Zollern. Uno de ellos, Federico VI, recibió del emperador el margraviato de Brandeburgo, y de él descienden los reyes de Prusia.",
+  "summary": "The burgraves of Nuremberg began as guardians of the imperial castle and ended as princes of Franconia. They were of the Zollern family. One of them, Frederick VI, received the margraviate of Brandenburg from the emperor, and the kings of Prussia descend from him.",
+  "historia": {
+   "origen": "El emperador nombraba al burgrave para guardar el castillo y hacer justicia. Federico de Zollern obtuvo el cargo a finales del siglo XII, por su matrimonio con la hija del burgrave anterior.",
+   "gobierno": "La familia compró y heredó tierras por toda Franconia, como Bayreuth, Ansbach y Kulmbach. Los burgraves fueron consejeros fieles de los emperadores. Federico III apoyó la elección de Rodolfo I, y Carlos IV los hizo príncipes en 1363.",
+   "desenlace": "Segismundo dio Brandeburgo a Federico VI en 1415. El burgrave vendió después a los vecinos de Núremberg el castillo y sus derechos en la ciudad. Sus tierras formaron los principados de Ansbach y de Kulmbach."
+  },
+  "history": {
+   "origen": "The emperor appointed the burgrave to guard the castle and administer justice. Frederick of Zollern obtained the office at the end of the 12th century, through his marriage to the daughter of the previous burgrave.",
+   "gobierno": "The family bought and inherited lands throughout Franconia, such as Bayreuth, Ansbach and Kulmbach. The burgraves were faithful counsellors of the emperors. Frederick III supported the election of Rudolf I, and Charles IV made them princes in 1363.",
+   "desenlace": "Sigismund gave Brandenburg to Frederick VI in 1415. The burgrave later sold the castle and his rights in the city to the townspeople of Nuremberg. His lands formed the principalities of Ansbach and Kulmbach."
+  },
+  "evolucion": [
+   {
+    "anio": 1191,
+    "texto": "Federico de Zollern hereda por estos años el cargo de burgrave.",
+    "text": "Frederick of Zollern inherits the office of burgrave around this time."
+   },
+   {
+    "anio": 1273,
+    "texto": "El burgrave Federico ayuda a Rodolfo de Habsburgo a ser elegido rey.",
+    "text": "The burgrave Frederick helps Rudolf of Habsburg to be elected king."
+   },
+   {
+    "anio": 1363,
+    "texto": "El emperador Carlos IV reconoce a los burgraves como príncipes.",
+    "text": "The emperor Charles IV recognises the burgraves as princes."
+   },
+   {
+    "anio": 1415,
+    "texto": "El burgrave Federico VI recibe el margraviato de Brandeburgo.",
+    "text": "The burgrave Frederick VI receives the margraviate of Brandenburg."
+   },
+   {
+    "anio": 1427,
+    "texto": "La ciudad compra al burgrave el castillo y sus últimos derechos.",
+    "text": "The city buys the castle and his last rights from the burgrave."
+   }
+  ]
+ },
+ "Ratisbona · ciudad y autoridades ducales": {
+  "conEnlace": [
+   "FED2HOH",
+   "NAPOLEON1"
+  ],
+  "resumen": "Ratisbona, sobre el Danubio, fue la primera capital de los duques de Baviera. La ciudad se hizo rica con el comercio y consiguió la libertad en el siglo XIII. Desde 1663 se reunió en ella de forma permanente la Dieta del Imperio, hasta que este desapareció en 1806.",
+  "summary": "Regensburg, on the Danube, was the first capital of the dukes of Bavaria. The city grew rich from trade and gained its freedom in the 13th century. From 1663 the Diet of the Empire met there permanently, until the Empire disappeared in 1806.",
+  "historia": {
+   "origen": "Los romanos levantaron allí una gran fortaleza. Los duques de Baviera la usaron después como residencia, y san Bonifacio organizó el obispado en 739. En el siglo XII se construyó sobre el Danubio un puente de piedra de dieciséis arcos.",
+   "gobierno": "El duque, el obispo y los vecinos compartían el poder en la ciudad. Federico II permitió a los vecinos gobernarse solos en 1245. Los mercaderes de Ratisbona comerciaban con Venecia, con Praga y con Kiev.",
+   "desenlace": "La ciudad adoptó la Reforma en 1542, aunque dentro de sus murallas siguieron el obispo y varias abadías católicas. Los embajadores de los príncipes vivieron en ella durante la Dieta. Baviera la recibió en 1810."
+  },
+  "history": {
+   "origen": "The Romans built a great fortress there. The dukes of Bavaria later used it as a residence, and Saint Boniface organised the bishopric in 739. In the 12th century a stone bridge of sixteen arches was built over the Danube.",
+   "gobierno": "The duke, the bishop and the townspeople shared power in the city. Frederick II allowed the townspeople to govern themselves in 1245. The merchants of Regensburg traded with Venice, Prague and Kiev.",
+   "desenlace": "The city adopted the Reformation in 1542, although the bishop and several Catholic abbeys remained within its walls. The princes' ambassadors lived there during the Diet. Bavaria received it in 1810."
+  },
+  "evolucion": [
+   {
+    "anio": 739,
+    "texto": "San Bonifacio organiza el obispado de Ratisbona, en la capital de los duques.",
+    "text": "Saint Boniface organises the bishopric of Regensburg, in the dukes' capital."
+   },
+   {
+    "anio": 1135,
+    "texto": "Empieza la construcción del gran puente de piedra sobre el Danubio.",
+    "text": "Construction begins on the great stone bridge over the Danube."
+   },
+   {
+    "anio": 1245,
+    "texto": "Federico II permite a los vecinos elegir a su propio gobierno.",
+    "text": "Frederick II allows the townspeople to choose their own government."
+   },
+   {
+    "anio": 1663,
+    "texto": "La Dieta del Imperio se instala en la ciudad de forma permanente.",
+    "text": "The Diet of the Empire settles permanently in the city."
+   },
+   {
+    "anio": 1810,
+    "texto": "Ratisbona pasa al reino de Baviera por decisión de Napoleón.",
+    "text": "Regensburg passes to the kingdom of Bavaria by Napoleon's decision."
+   }
+  ]
+ },
+ "Obispado de Basilea": {
+  "resumen": "Los obispos de Basilea fueron príncipes del Sacro Imperio. Gobernaron la ciudad hasta el siglo XV y, durante mucho más tiempo, un territorio en las montañas del Jura. En su sede se reunió desde 1431 un concilio que se enfrentó al papa. Francia ocupó el principado en 1792.",
+  "summary": "The bishops of Basel were princes of the Holy Roman Empire. They ruled the city until the 15th century and, for much longer, a territory in the Jura mountains. From 1431 a council that confronted the pope met in their see. France occupied the principality in 1792.",
+  "historia": {
+   "origen": "Los húngaros destruyeron Basilea en 917. El emperador Enrique II protegió al obispo y ayudó a construir la catedral. Los reyes de Borgoña le habían dado ya extensas tierras en el Jura.",
+   "gobierno": "Los vecinos formaron su propio consejo y fueron quitando poderes al obispo. El concilio reunido en la ciudad intentó gobernar la Iglesia sin el papa y eligió otro, Félix V, que era Amadeo VIII de Saboya.",
+   "desenlace": "Basilea entró en la Confederación suiza en 1501 y adoptó la Reforma en 1529. El obispo trasladó su residencia a Porrentruy. Los franceses ocuparon su principado, y el Congreso de Viena dio la mayor parte a Berna."
+  },
+  "history": {
+   "origen": "The Hungarians destroyed Basel in 917. The emperor Henry II protected the bishop and helped to build the cathedral. The kings of Burgundy had already given him extensive lands in the Jura.",
+   "gobierno": "The townspeople formed their own council and gradually took powers away from the bishop. The council meeting in the city tried to govern the Church without the pope and elected another, Felix V, who was Amadeus VIII of Savoy.",
+   "desenlace": "Basel joined the Swiss Confederation in 1501 and adopted the Reformation in 1529. The bishop moved his residence to Porrentruy. The French occupied his principality, and the Congress of Vienna gave most of it to Bern."
+  },
+  "evolucion": [
+   {
+    "anio": 917,
+    "texto": "Los húngaros destruyen Basilea, que se levanta de nuevo en un siglo.",
+    "text": "The Hungarians destroy Basel, which rises again within a century."
+   },
+   {
+    "anio": 1431,
+    "texto": "Se abre en la ciudad un concilio que se enfrentará al papa Eugenio IV.",
+    "text": "A council that will confront Pope Eugene IV opens in the city."
+   },
+   {
+    "anio": 1501,
+    "texto": "La ciudad de Basilea entra en la Confederación suiza sin su obispo.",
+    "text": "The city of Basel joins the Swiss Confederation without its bishop."
+   },
+   {
+    "anio": 1529,
+    "texto": "Triunfa la Reforma en la ciudad, y el clero católico la abandona.",
+    "text": "The Reformation triumphs in the city, and the Catholic clergy leave it."
+   },
+   {
+    "anio": 1792,
+    "texto": "Las tropas francesas ocupan las tierras del obispo en el Jura.",
+    "text": "French troops occupy the bishop's lands in the Jura."
+   }
+  ]
+ },
+ "Arzobispado de Lyon": {
+  "conEnlace": [
+   "FEL4FRA",
+   "FED2HOH"
+  ],
+  "resumen": "Los arzobispos de Lyon gobernaron la ciudad y una parte de su comarca desde el siglo XII. Eran vasallos del emperador, no del rey de Francia. Los vecinos se rebelaron muchas veces contra ellos, y Felipe IV de Francia aprovechó el conflicto para quedarse con la ciudad.",
+  "summary": "The archbishops of Lyon ruled the city and part of its district from the 12th century. They were vassals of the emperor, not of the king of France. The townspeople often rebelled against them, and Philip IV of France took advantage of the conflict to take the city.",
+  "historia": {
+   "origen": "Lyon había sido la capital de las Galias romanas. En la Edad Media perteneció al reino de Borgoña y pasó con él al Imperio en 1032. El arzobispo se convirtió poco a poco en el verdadero señor de la ciudad.",
+   "gobierno": "En 1173, el conde de Forez renunció a sus derechos en favor de la Iglesia. El papa Inocencio IV vivió varios años en Lyon y depuso allí a Federico II. Los vecinos formaron una comuna en el siglo XIII.",
+   "desenlace": "Felipe IV de Francia ocupó la ciudad y la unió a su reino al comienzo del siglo XIV. El arzobispo conservó sus rentas, y los vecinos obtuvieron en 1320 sus libertades. Lyon fue después un gran centro de la seda y de las ferias."
+  },
+  "history": {
+   "origen": "Lyon had been the capital of Roman Gaul. In the Middle Ages it belonged to the kingdom of Burgundy and passed with it to the Empire in 1032. The archbishop gradually became the true lord of the city.",
+   "gobierno": "In 1173, the count of Forez gave up his rights in favour of the Church. Pope Innocent IV lived in Lyon for several years and deposed Frederick II there. The townspeople formed a commune in the 13th century.",
+   "desenlace": "Philip IV of France occupied the city and joined it to his kingdom at the beginning of the 14th century. The archbishop kept his revenues, and the townspeople obtained their liberties in 1320. Lyon was later a great centre of silk and fairs."
+  },
+  "evolucion": [
+   {
+    "anio": 1032,
+    "texto": "Lyon pasa al Imperio, con el resto del reino de Borgoña.",
+    "text": "Lyon passes to the Empire, with the rest of the kingdom of Burgundy."
+   },
+   {
+    "anio": 1173,
+    "texto": "El arzobispo se queda como único señor de la ciudad, sin los condes.",
+    "text": "The archbishop is left as sole lord of the city, without the counts."
+   },
+   {
+    "anio": 1245,
+    "texto": "Un concilio reunido en Lyon depone al emperador Federico II.",
+    "text": "A council meeting in Lyon deposes the emperor Frederick II."
+   },
+   {
+    "anio": 1307,
+    "texto": "Felipe IV de Francia impone su autoridad en la ciudad y en su comarca.",
+    "text": "Philip IV of France imposes his authority on the city and its district."
+   },
+   {
+    "anio": 1320,
+    "texto": "Los vecinos de Lyon consiguen una carta con sus libertades.",
+    "text": "The townspeople of Lyon obtain a charter with their liberties."
+   }
+  ]
+ },
+ "Obispado de Toul": {
+  "sinEnlace": [
+   "León",
+   "Leo"
+  ],
+  "conEnlace": [
+   "ENRIQ2FRA"
+  ],
+  "resumen": "Los obispos de Toul gobernaron la ciudad y sus alrededores como príncipes del Sacro Imperio. Su territorio, muy pequeño, estaba rodeado por el ducado de Lorena. Enrique II de Francia ocupó Toul en 1552, junto con Metz y Verdún, y los reyes no la devolvieron nunca.",
+  "summary": "The bishops of Toul ruled the city and its surroundings as princes of the Holy Roman Empire. Their territory, very small, was surrounded by the duchy of Lorraine. Henry II of France occupied Toul in 1552, together with Metz and Verdun, and the kings never gave it back.",
+  "historia": {
+   "origen": "Toul fue sede de un obispo desde el siglo IV. En el X, los emperadores dieron a los obispos el gobierno de la ciudad. El más famoso, Bruno, fue elegido papa en 1049 con el nombre de León IX.",
+   "gobierno": "Los vecinos discutieron el poder del obispo y formaron una comuna. La ciudad y el obispo necesitaron muchas veces la protección de los duques de Lorena o de los reyes de Francia, que se la cobraban cara.",
+   "desenlace": "Enrique II de Francia entró en Toul en 1552 como aliado de los príncipes protestantes alemanes. La paz de Westfalia reconoció la anexión en 1648. La ciudad quedó convertida en una plaza fuerte de la frontera."
+  },
+  "history": {
+   "origen": "Toul was the seat of a bishop from the 4th century. In the 10th, the emperors gave the bishops the government of the city. The most famous, Bruno, was elected pope in 1049 under the name of Leo IX.",
+   "gobierno": "The townspeople disputed the bishop's power and formed a commune. The city and the bishop often needed the protection of the dukes of Lorraine or the kings of France, who charged dearly for it.",
+   "desenlace": "Henry II of France entered Toul in 1552 as an ally of the German Protestant princes. The Peace of Westphalia recognised the annexation in 1648. The city was turned into a stronghold of the frontier."
+  },
+  "evolucion": [
+   {
+    "anio": 1049,
+    "texto": "El obispo Bruno de Toul llega a papa con el nombre de León IX.",
+    "text": "Bishop Bruno of Toul becomes pope under the name of Leo IX."
+   },
+   {
+    "anio": 1552,
+    "texto": "Enrique II de Francia ocupa la ciudad y su pequeño territorio.",
+    "text": "Henry II of France occupies the city and its small territory."
+   },
+   {
+    "anio": 1648,
+    "texto": "La paz de Westfalia reconoce que Toul pertenece a Francia.",
+    "text": "The Peace of Westphalia recognises that Toul belongs to France."
+   },
+   {
+    "anio": 1870,
+    "texto": "El ejército alemán bombardea y toma la plaza en la guerra con Francia.",
+    "text": "The German army bombards and takes the stronghold in the war with France."
+   }
+  ]
+ },
+ "Arzobispado de Riga": {
+  "resumen": "Los arzobispos de Riga fueron los príncipes eclesiásticos más importantes de Livonia. El obispo Alberto fundó la ciudad en 1201 y dirigió desde ella la conquista de la región. Sus sucesores discutieron el poder a la Orden Teutónica durante tres siglos, hasta la guerra de Livonia.",
+  "summary": "The archbishops of Riga were the most important ecclesiastical princes of Livonia. Bishop Albert founded the city in 1201 and directed the conquest of the region from it. His successors disputed power with the Teutonic Order for three centuries, until the Livonian War.",
+  "historia": {
+   "origen": "Alberto de Buxhoeveden llegó de Bremen con mercaderes y cruzados. Fundó Riga cerca de la boca del Daugava y creó una orden militar, los Hermanos de la Espada. El rey Felipe de Suabia lo reconoció como señor de Livonia en 1207.",
+   "gobierno": "Las tierras conquistadas se repartieron entre el obispo, la Orden y la ciudad. Riga se convirtió en arzobispado a mediados del siglo XIII. La Orden Teutónica venció a los vecinos y les impuso su autoridad en 1330.",
+   "desenlace": "La ciudad adoptó la Reforma en 1522. El último arzobispo, Guillermo de Brandeburgo, vio el hundimiento de Livonia. Sus tierras pasaron a Polonia, y la propia ciudad se sometió al rey polaco unos años después."
+  },
+  "history": {
+   "origen": "Albert of Buxhoeveden came from Bremen with merchants and crusaders. He founded Riga near the mouth of the Daugava and created a military order, the Brothers of the Sword. King Philip of Swabia recognised him as lord of Livonia in 1207.",
+   "gobierno": "The conquered lands were divided among the bishop, the Order and the city. Riga became an archbishopric in the middle of the 13th century. The Teutonic Order defeated the townspeople and imposed its authority on them in 1330.",
+   "desenlace": "The city adopted the Reformation in 1522. The last archbishop, William of Brandenburg, saw the collapse of Livonia. His lands passed to Poland, and the city itself submitted to the Polish king some years later."
+  },
+  "evolucion": [
+   {
+    "anio": 1201,
+    "texto": "El obispo Alberto funda la ciudad de Riga a orillas del Daugava.",
+    "text": "Bishop Albert founds the city of Riga on the banks of the Daugava."
+   },
+   {
+    "anio": 1207,
+    "texto": "Felipe de Suabia reconoce Livonia como un feudo del Imperio.",
+    "text": "Philip of Swabia recognises Livonia as a fief of the Empire."
+   },
+   {
+    "anio": 1282,
+    "texto": "Riga entra en la Liga Hanseática, la gran unión de los mercaderes.",
+    "text": "Riga joins the Hanseatic League, the great union of merchants."
+   },
+   {
+    "anio": 1330,
+    "texto": "La Orden Teutónica somete a la ciudad después de una larga guerra.",
+    "text": "The Teutonic Order subdues the city after a long war."
+   },
+   {
+    "anio": 1561,
+    "texto": "Livonia se deshace, y las tierras del arzobispo pasan a Polonia.",
+    "text": "Livonia breaks up, and the archbishop's lands pass to Poland."
+   }
+  ]
+ },
+ "Tierras de livonios y letones": {
+  "resumen": "Antes de la llegada de los cruzados, en la actual Letonia vivían varios pueblos. Los livonios, de lengua parecida al estonio, ocupaban la costa. Los letones, de lengua báltica, vivían en el interior. Los alemanes los sometieron a comienzos del siglo XIII.",
+  "summary": "Before the arrival of the crusaders, several peoples lived in present-day Latvia. The Livonians, whose language resembled Estonian, occupied the coast. The Latvians, of Baltic language, lived inland. The Germans subdued them at the beginning of the 13th century.",
+  "historia": {
+   "origen": "Estos pueblos vivían en aldeas defendidas por fortalezas de madera. En el siglo XII existían ya dos pequeños Estados de los letones, Tálava y Jersika, que pagaban tributo a los príncipes rusos de Pskov y de Pólotsk.",
+   "gobierno": "Los mercaderes alemanes llegaron por el río Daugava, y detrás de ellos los misioneros. El papa declaró que luchar en Livonia valía tanto como ir a Tierra Santa. Los livonios se rebelaron varias veces y fueron derrotados.",
+   "desenlace": "Los cruzados se repartieron la tierra, y los campesinos perdieron su libertad. La lengua livonia fue desapareciendo, porque sus hablantes se mezclaron con los letones. Los letones formaron un Estado propio en 1918."
+  },
+  "history": {
+   "origen": "These peoples lived in villages defended by wooden fortresses. In the 12th century there were already two small Latvian states, Tālava and Jersika, which paid tribute to the Russian princes of Pskov and Polotsk.",
+   "gobierno": "The German merchants came along the river Daugava, and the missionaries behind them. The pope declared that fighting in Livonia was worth as much as going to the Holy Land. The Livonians rebelled several times and were defeated.",
+   "desenlace": "The crusaders divided the land among themselves, and the peasants lost their freedom. The Livonian language gradually disappeared, because its speakers mixed with the Latvians. The Latvians formed a state of their own in 1918."
+  },
+  "evolucion": [
+   {
+    "anio": 1199,
+    "texto": "Alberto de Buxhoeveden es nombrado obispo de Livonia y prepara la conquista.",
+    "text": "Albert of Buxhoeveden is appointed bishop of Livonia and prepares the conquest."
+   },
+   {
+    "anio": 1201,
+    "texto": "La fundación de Riga da a los alemanes una base en el país.",
+    "text": "The foundation of Riga gives the Germans a base in the country."
+   },
+   {
+    "anio": 1202,
+    "texto": "Nace la orden de los Hermanos de la Espada para someter a los livonios.",
+    "text": "The order of the Brothers of the Sword is born to subdue the Livonians."
+   },
+   {
+    "anio": 1226,
+    "texto": "El obispo, la Orden y la ciudad de Riga se reparten las tierras.",
+    "text": "The bishop, the Order and the city of Riga divide the lands."
+   },
+   {
+    "anio": 1236,
+    "texto": "Los lituanos derrotan a los Hermanos de la Espada en la batalla de Saule.",
+    "text": "The Lithuanians defeat the Brothers of the Sword at the battle of Saule."
+   }
+  ]
+ },
+ "Tierras estonias": {
+  "resumen": "Los estonios vivían al sur del golfo de Finlandia, en regiones gobernadas por sus propios jefes. No formaron un reino. Los alemanes atacaron desde el sur y los daneses desde el norte, y hacia 1227 todo el país estaba en manos de los cruzados.",
+  "summary": "The Estonians lived south of the Gulf of Finland, in regions governed by their own chiefs. They did not form a kingdom. The Germans attacked from the south and the Danes from the north, and by about 1227 the whole country was in the hands of the crusaders.",
+  "historia": {
+   "origen": "Los estonios eran campesinos y marineros de lengua parecida al finés. Los vikingos cruzaban su país para llegar a Nóvgorod. Yaroslav el Sabio fundó en 1030 una fortaleza en Tartu, que los estonios recuperaron más tarde.",
+   "gobierno": "Los Hermanos de la Espada invadieron el sur y derrotaron al jefe Lembitu en 1217. Valdemar II de Dinamarca desembarcó en el norte dos años después y fundó la fortaleza de Tallin. Las islas fueron las últimas en rendirse.",
+   "desenlace": "El país quedó dividido entre Dinamarca, la Orden y los obispos. En 1343 los campesinos se rebelaron, y la Orden aplastó la revuelta. Dinamarca vendió su parte tres años más tarde."
+  },
+  "history": {
+   "origen": "The Estonians were farmers and sailors whose language resembled Finnish. The Vikings crossed their country to reach Novgorod. Yaroslav the Wise founded a fortress at Tartu in 1030, which the Estonians later recovered.",
+   "gobierno": "The Brothers of the Sword invaded the south and defeated the chief Lembitu in 1217. Valdemar II of Denmark landed in the north two years later and founded the fortress of Tallinn. The islands were the last to surrender.",
+   "desenlace": "The country was divided among Denmark, the Order and the bishops. In 1343 the peasants rebelled, and the Order crushed the revolt. Denmark sold its part three years later."
+  },
+  "evolucion": [
+   {
+    "anio": 1030,
+    "texto": "Yaroslav el Sabio funda una fortaleza rusa en el lugar de Tartu.",
+    "text": "Yaroslav the Wise founds a Russian fortress on the site of Tartu."
+   },
+   {
+    "anio": 1217,
+    "texto": "Los cruzados alemanes vencen a los estonios del sur y a su jefe Lembitu.",
+    "text": "The German crusaders defeat the southern Estonians and their chief Lembitu."
+   },
+   {
+    "anio": 1219,
+    "texto": "Valdemar II de Dinamarca desembarca en Tallin y ocupa el norte.",
+    "text": "Valdemar II of Denmark lands at Tallinn and occupies the north."
+   },
+   {
+    "anio": 1227,
+    "texto": "Se rinden los habitantes de las islas, los últimos que resistían.",
+    "text": "The inhabitants of the islands, the last still resisting, surrender."
+   },
+   {
+    "anio": 1343,
+    "texto": "Los campesinos estonios se rebelan, y la Orden los derrota.",
+    "text": "The Estonian peasants rebel, and the Order defeats them."
+   }
+  ]
+ },
+ "Dominio imperial de Eger": {
+  "conEnlace": [
+   "OTAK2",
+   "FED2HOH"
+  ],
+  "resumen": "Eger, hoy Cheb, fue una ciudad del emperador en la frontera entre Alemania y Bohemia. Los Hohenstaufen construyeron en ella un palacio. Pasó varias veces a manos de los reyes de Bohemia, que se la quedaron definitivamente en 1322 y respetaron sus privilegios.",
+  "summary": "Eger, now Cheb, was a city of the emperor on the border between Germany and Bohemia. The Hohenstaufens built a palace in it. It passed several times into the hands of the kings of Bohemia, who took it definitively in 1322 and respected its privileges.",
+  "historia": {
+   "origen": "Colonos alemanes poblaron la comarca, que en el siglo XII era un margraviato. Federico I la obtuvo por su primer matrimonio, con Adela de Vohburg, y levantó un palacio cuya capilla todavía existe.",
+   "gobierno": "Los emperadores residieron a menudo en Eger. En el siglo XIII, cuando se apagó la familia Hohenstaufen, Otakar II de Bohemia ocupó la ciudad. Volvió al Imperio y fue entregada después como prenda.",
+   "desenlace": "Luis IV de Baviera la cedió a Juan de Luxemburgo como garantía de una deuda, que no se pagó nunca. La comarca conservó leyes propias dentro de Bohemia. En 1634 fue asesinado allí el general Wallenstein."
+  },
+  "history": {
+   "origen": "German settlers populated the district, which in the 12th century was a margraviate. Frederick I obtained it through his first marriage, to Adela of Vohburg, and built a palace whose chapel still exists.",
+   "gobierno": "The emperors often resided at Eger. In the 13th century, when the Hohenstaufen family died out, Ottokar II of Bohemia occupied the city. It returned to the Empire and was later handed over as a pledge.",
+   "desenlace": "Louis IV of Bavaria ceded it to John of Luxembourg as security for a debt that was never paid. The district kept its own laws within Bohemia. The general Wallenstein was murdered there in 1634."
+  },
+  "evolucion": [
+   {
+    "anio": 1149,
+    "texto": "Federico de Suabia, el futuro emperador, se casa por estos años con Adela de Vohburg.",
+    "text": "Frederick of Swabia, the future emperor, marries Adela of Vohburg around this time."
+   },
+   {
+    "anio": 1213,
+    "texto": "Federico II promulga en Eger un acuerdo con el papa Inocencio III.",
+    "text": "Frederick II promulgates at Eger an agreement with Pope Innocent III."
+   },
+   {
+    "anio": 1266,
+    "texto": "Otakar II de Bohemia ocupa por estos años la ciudad y su comarca.",
+    "text": "Ottokar II of Bohemia occupies the city and its district around this time."
+   },
+   {
+    "anio": 1322,
+    "texto": "Eger queda unida a Bohemia como garantía de una deuda del rey.",
+    "text": "Eger is joined to Bohemia as security for a debt of the king."
+   },
+   {
+    "anio": 1634,
+    "texto": "Unos oficiales matan en la ciudad al general Albrecht von Wallenstein.",
+    "text": "A group of officers kill the general Albrecht von Wallenstein in the city."
+   }
+  ]
+ },
+ "Lusacia": {
+  "conEnlace": [
+   "FERN2EMP"
+  ],
+  "resumen": "Lusacia es una región situada entre el Elba y el Óder, habitada por los sorabos, un pueblo eslavo. Los reyes alemanes la conquistaron en el siglo X y crearon en ella una marca. La gobernaron los Wettin, los margraves de Brandeburgo, los reyes de Bohemia y los electores de Sajonia.",
+  "summary": "Lusatia is a region between the Elbe and the Oder, inhabited by the Sorbs, a Slavic people. The German kings conquered it in the 10th century and created a march in it. It was ruled by the Wettins, the margraves of Brandenburg, the kings of Bohemia and the electors of Saxony.",
+  "historia": {
+   "origen": "El margrave Gerón sometió a los lusacios en el siglo X. Los polacos ocuparon la región durante algún tiempo. En 1034 pasó a la familia Wettin, que la gobernó durante más de dos siglos y medio.",
+   "gobierno": "Los Wettin la vendieron en 1303 a los margraves de Brandeburgo. Carlos IV la compró para la Corona de Bohemia en la segunda mitad del siglo XIV. El sur, alrededor de Bautzen y Görlitz, empezó a llamarse Alta Lusacia.",
+   "desenlace": "Matías Corvino la dominó hasta 1490. Fernando II la entregó en 1635 a Sajonia, y Prusia se quedó con la mayor parte en 1815. Los sorabos conservan todavía hoy su lengua y sus costumbres."
+  },
+  "history": {
+   "origen": "The margrave Gero subdued the Lusatians in the 10th century. The Poles occupied the region for some time. In 1034 it passed to the Wettin family, which ruled it for more than two and a half centuries.",
+   "gobierno": "The Wettins sold it to the margraves of Brandenburg in 1303. Charles IV bought it for the Crown of Bohemia in the second half of the 14th century. The south, around Bautzen and Görlitz, began to be called Upper Lusatia.",
+   "desenlace": "Matthias Corvinus held it until 1490. Ferdinand II handed it to Saxony in 1635, and Prussia took most of it in 1815. The Sorbs still keep their language and their customs today."
+  },
+  "evolucion": [
+   {
+    "anio": 963,
+    "texto": "El margrave Gerón completa por estos años la conquista de los lusacios.",
+    "text": "The margrave Gero completes the conquest of the Lusatians around this time."
+   },
+   {
+    "anio": 1034,
+    "texto": "La marca de Lusacia pasa por primera vez a la familia Wettin.",
+    "text": "The march of Lusatia passes to the Wettin family for the first time."
+   },
+   {
+    "anio": 1303,
+    "texto": "Los Wettin venden Lusacia a los margraves de Brandeburgo.",
+    "text": "The Wettins sell Lusatia to the margraves of Brandenburg."
+   },
+   {
+    "anio": 1368,
+    "texto": "Carlos IV une la región a la Corona de Bohemia, de forma permanente.",
+    "text": "Charles IV joins the region to the Crown of Bohemia permanently."
+   },
+   {
+    "anio": 1635,
+    "texto": "El emperador Fernando II cede las dos Lusacias a Sajonia.",
+    "text": "The emperor Ferdinand II cedes the two Lusatias to Saxony."
+   }
+  ]
+ },
+ "Alta Lusacia bajo Sajonia": {
+  "conEnlace": [
+   "FERN2EMP"
+  ],
+  "resumen": "La Alta Lusacia es la parte sur de Lusacia, con capital en Bautzen. Sus seis ciudades principales formaron una liga muy poderosa. Fernando II la entregó en 1635 al elector de Sajonia, que tuvo que respetar sus leyes propias. Prusia se quedó con una parte en 1815.",
+  "summary": "Upper Lusatia is the southern part of Lusatia, with its capital at Bautzen. Its six main towns formed a very powerful league. Ferdinand II handed it in 1635 to the elector of Saxony, who had to respect its own laws. Prussia took a part of it in 1815.",
+  "historia": {
+   "origen": "El país había sido de Bohemia desde el siglo XIV. Bautzen, Görlitz, Zittau, Kamenz, Löbau y Lauban se unieron en una liga, que defendía los caminos del comercio y dictaba la política de la región.",
+   "gobierno": "Juan Jorge I de Sajonia ocupó la región en 1620 por encargo del emperador y se quedó con ella como pago de sus gastos. La paz de Praga de 1635 confirmó la entrega. Los nobles y las ciudades siguieron reuniéndose en su asamblea.",
+   "desenlace": "La Alta Lusacia fue un refugio para los protestantes de Bohemia. Uno de sus nobles, el conde Zinzendorf, los acogió en Herrnhut. El Congreso de Viena dio el norte y el este a Prusia y dejó el resto a Sajonia."
+  },
+  "history": {
+   "origen": "The country had belonged to Bohemia since the 14th century. Bautzen, Görlitz, Zittau, Kamenz, Löbau and Lauban joined in a league, which defended the trade roads and dictated the policy of the region.",
+   "gobierno": "John George I of Saxony occupied the region in 1620 on the emperor's behalf and kept it as payment for his expenses. The Peace of Prague of 1635 confirmed the transfer. The nobles and the towns continued to meet in their assembly.",
+   "desenlace": "Upper Lusatia was a refuge for the Protestants of Bohemia. One of its nobles, Count Zinzendorf, took them in at Herrnhut. The Congress of Vienna gave the north and the east to Prussia and left the rest to Saxony."
+  },
+  "evolucion": [
+   {
+    "anio": 1620,
+    "texto": "Las tropas de Sajonia ocupan Bautzen en nombre del emperador.",
+    "text": "The troops of Saxony occupy Bautzen in the emperor's name."
+   },
+   {
+    "anio": 1635,
+    "texto": "La paz de Praga reconoce la entrega de la región a Sajonia.",
+    "text": "The Peace of Prague recognises the transfer of the region to Saxony."
+   },
+   {
+    "anio": 1722,
+    "texto": "Unos protestantes llegados de Moravia fundan Herrnhut en las tierras de Zinzendorf.",
+    "text": "A group of Protestants from Moravia found Herrnhut on Zinzendorf's lands."
+   },
+   {
+    "anio": 1815,
+    "texto": "El Congreso de Viena divide la Alta Lusacia entre Prusia y Sajonia.",
+    "text": "The Congress of Vienna divides Upper Lusatia between Prussia and Saxony."
+   }
+  ]
+ },
+ "Baja Lusacia bajo Sajonia": {
+  "conEnlace": [
+   "FERN2EMP",
+   "NAPOLEON1"
+  ],
+  "resumen": "La Baja Lusacia, al norte de la región, es una llanura de bosques y canales. Sajonia la recibió en 1635, a la vez que la Alta Lusacia. Durante ochenta años tuvo sus propios duques, de la rama de Sajonia-Merseburgo. Pasó entera a Prusia en 1815.",
+  "summary": "Lower Lusatia, in the north of the region, is a plain of forests and canals. Saxony received it in 1635, at the same time as Upper Lusatia. For eighty years it had its own dukes, of the branch of Saxe-Merseburg. It passed whole to Prussia in 1815.",
+  "historia": {
+   "origen": "La antigua marca de Lusacia, centrada en Luckau y Lübben, había dependido de Bohemia desde el siglo XIV. Los Hohenzollern habían comprado allí Cottbus, que quedó como una isla de Brandeburgo en medio del país.",
+   "gobierno": "El elector Juan Jorge I la dejó en su testamento a uno de sus hijos menores, Cristián, duque de Merseburgo. Su familia construyó palacios en Lübben y en otras ciudades, y se extinguió en 1738.",
+   "desenlace": "La región volvió entonces a la línea principal de Sajonia. Los nobles conservaron su asamblea en Lübben. Como el rey de Sajonia había apoyado a Napoleón, perdió la Baja Lusacia en el Congreso de Viena."
+  },
+  "history": {
+   "origen": "The old march of Lusatia, centred on Luckau and Lübben, had depended on Bohemia since the 14th century. The Hohenzollerns had bought Cottbus there, which remained as an island of Brandenburg in the middle of the country.",
+   "gobierno": "The elector John George I left it in his will to one of his younger sons, Christian, duke of Merseburg. His family built palaces in Lübben and other towns, and died out in 1738.",
+   "desenlace": "The region then returned to the main line of Saxony. The nobles kept their assembly at Lübben. As the king of Saxony had supported Napoleon, he lost Lower Lusatia at the Congress of Vienna."
+  },
+  "evolucion": [
+   {
+    "anio": 1635,
+    "texto": "El emperador Fernando II entrega la Baja Lusacia al elector de Sajonia.",
+    "text": "The emperor Ferdinand II hands Lower Lusatia to the elector of Saxony."
+   },
+   {
+    "anio": 1657,
+    "texto": "La región pasa a Cristián, duque de Merseburgo e hijo del elector.",
+    "text": "The region passes to Christian, duke of Merseburg and son of the elector."
+   },
+   {
+    "anio": 1738,
+    "texto": "Se extingue la familia de Merseburgo, y el país vuelve al elector.",
+    "text": "The family of Merseburg dies out, and the country returns to the elector."
+   },
+   {
+    "anio": 1815,
+    "texto": "Prusia recibe toda la Baja Lusacia en el Congreso de Viena.",
+    "text": "Prussia receives all of Lower Lusatia at the Congress of Vienna."
+   }
+  ]
+ },
+ "Dunkerque": {
+  "sinEnlace": [
+   "Utrecht",
+   "Turenne"
+  ],
+  "conEnlace": [
+   "CARLOS2ING",
+   "LUIS14FRA"
+  ],
+  "resumen": "Dunkerque, un puerto de la costa de Flandes, tuvo en pocos años tres dueños. Los franceses lo tomaron a los españoles en 1658 y lo entregaron a los ingleses. Carlos II de Inglaterra lo vendió en 1662 a Luis XIV, que lo convirtió en la base de sus corsarios.",
+  "summary": "Dunkirk, a port on the coast of Flanders, had three owners in a few years. The French took it from the Spanish in 1658 and handed it to the English. Charles II of England sold it in 1662 to Louis XIV, who turned it into the base of his corsairs.",
+  "historia": {
+   "origen": "El nombre significa «iglesia de las dunas». La villa creció con la pesca y perteneció a los condes de Flandes. Bajo los reyes de España, sus corsarios atacaron durante décadas los barcos holandeses.",
+   "gobierno": "Turenne derrotó a los españoles en la batalla de las Dunas con la ayuda de tropas inglesas, y la ciudad fue el premio para Cromwell. Al volver la monarquía, Carlos II de Inglaterra necesitaba dinero y la vendió a Francia.",
+   "desenlace": "Vauban rodeó el puerto de grandes fortificaciones. De él salía Jean Bart, el corsario más famoso de su época. Los ingleses exigieron en el tratado de Utrecht que se destruyeran las defensas, que se rehicieron después."
+  },
+  "history": {
+   "origen": "The name means “church of the dunes”. The town grew from fishing and belonged to the counts of Flanders. Under the kings of Spain, its corsairs attacked Dutch ships for decades.",
+   "gobierno": "Turenne defeated the Spanish at the battle of the Dunes with the help of English troops, and the town was the prize for Cromwell. When the monarchy returned, Charles II of England needed money and sold it to France.",
+   "desenlace": "Vauban surrounded the port with great fortifications. Jean Bart, the most famous corsair of his time, sailed from it. In the treaty of Utrecht the English demanded that the defences be destroyed, and they were later rebuilt."
+  },
+  "evolucion": [
+   {
+    "anio": 1646,
+    "texto": "El príncipe de Condé toma la ciudad a los españoles, que la recuperan pronto.",
+    "text": "The prince of Condé takes the city from the Spanish, who soon recover it."
+   },
+   {
+    "anio": 1658,
+    "texto": "Franceses e ingleses conquistan Dunkerque, que queda en manos de Inglaterra.",
+    "text": "French and English conquer Dunkirk, which is left in England's hands."
+   },
+   {
+    "anio": 1662,
+    "texto": "Carlos II de Inglaterra vende la ciudad a Luis XIV de Francia.",
+    "text": "Charles II of England sells the city to Louis XIV of France."
+   },
+   {
+    "anio": 1713,
+    "texto": "La paz con los ingleses obliga a Francia a destruir las fortificaciones.",
+    "text": "The peace with the English forces France to destroy the fortifications."
+   }
+  ]
+ },
+ "Principado de Rügen": {
+  "resumen": "Rügen es la isla más grande de Alemania, en el mar Báltico. Vivían en ella los rani, un pueblo eslavo que adoraba al dios Svantevit en el cabo Arkona. Los daneses la conquistaron en 1168, y sus príncipes fueron vasallos de Dinamarca hasta que se extinguieron en 1325.",
+  "summary": "Rügen is the largest island in Germany, in the Baltic Sea. It was home to the Rani, a Slavic people who worshipped the god Svantevit at Cape Arkona. The Danes conquered it in 1168, and its princes were vassals of Denmark until they died out in 1325.",
+  "historia": {
+   "origen": "El templo de Arkona era el lugar más sagrado de los eslavos del Báltico. Valdemar I de Dinamarca y el obispo Absalón lo tomaron, derribaron la estatua del dios y obligaron a los habitantes a bautizarse.",
+   "gobierno": "Los príncipes de Rügen conservaron el gobierno a cambio de obedecer al rey danés. Extendieron su poder a la costa vecina, donde fundaron Stralsund en 1234, y llamaron a colonos alemanes para cultivar la tierra.",
+   "desenlace": "El último príncipe, Vitslav III, fue también poeta. Al morir sin herederos, la isla pasó a los duques de Pomerania. Suecia la recibió en 1648, y Prusia en 1815."
+  },
+  "history": {
+   "origen": "The temple of Arkona was the most sacred place of the Baltic Slavs. Valdemar I of Denmark and Bishop Absalon took it, pulled down the statue of the god and forced the inhabitants to be baptised.",
+   "gobierno": "The princes of Rügen kept the government in exchange for obeying the Danish king. They extended their power to the neighbouring coast, where they founded Stralsund in 1234, and called in German settlers to farm the land.",
+   "desenlace": "The last prince, Vitslav III, was also a poet. When he died without heirs, the island passed to the dukes of Pomerania. Sweden received it in 1648, and Prussia in 1815."
+  },
+  "evolucion": [
+   {
+    "anio": 1168,
+    "texto": "Valdemar I de Dinamarca conquista la isla y destruye el templo de Arkona.",
+    "text": "Valdemar I of Denmark conquers the island and destroys the temple of Arkona."
+   },
+   {
+    "anio": 1234,
+    "texto": "El príncipe Vitslav I da derechos de ciudad a Stralsund, en la costa.",
+    "text": "Prince Vitslav I gives town rights to Stralsund, on the coast."
+   },
+   {
+    "anio": 1325,
+    "texto": "Muere el último príncipe, y la isla pasa a los duques de Pomerania.",
+    "text": "The last prince dies, and the island passes to the dukes of Pomerania."
+   },
+   {
+    "anio": 1648,
+    "texto": "Suecia recibe Rügen en la paz de Westfalia, con parte de Pomerania.",
+    "text": "Sweden receives Rügen in the Peace of Westphalia, with part of Pomerania."
+   },
+   {
+    "anio": 1815,
+    "texto": "El Congreso de Viena entrega la isla al reino de Prusia.",
+    "text": "The Congress of Vienna hands the island to the kingdom of Prussia."
+   }
+  ]
+ },
+ "Zúrich bajo los Zähringer": {
+  "conEnlace": [
+   "FED2HOH"
+  ],
+  "resumen": "Los duques de Zähringen gobernaron Zúrich en nombre del emperador durante el siglo XII. La ciudad era ya un mercado rico, dominado por la abadía de Fraumünster. Cuando se extinguió la familia, en 1218, Zúrich pasó a depender solo del emperador.",
+  "summary": "The dukes of Zähringen ruled Zürich in the emperor's name during the 12th century. The city was already a rich market, dominated by the abbey of Fraumünster. When the family died out, in 1218, Zürich came to depend only on the emperor.",
+  "historia": {
+   "origen": "Luis el Germánico fundó la abadía de Fraumünster en el siglo IX, para su hija Hildegarda. La abadesa acuñaba moneda y cobraba impuestos. Los mercaderes y los artesanos se instalaron alrededor de la iglesia.",
+   "gobierno": "El emperador dio a Bertoldo II de Zähringen el gobierno de Zúrich hacia 1100, a cambio de que renunciara al ducado de Suabia. Los condes de Lenzburg lo ejercieron en su nombre hasta que se extinguieron.",
+   "desenlace": "Bertoldo V, el fundador de Berna, murió sin hijos. Federico II tomó Zúrich bajo su protección. Los vecinos formaron un consejo y fueron quitando poder a la abadesa. La ciudad entró en la Confederación suiza en 1351."
+  },
+  "history": {
+   "origen": "Louis the German founded the abbey of Fraumünster in the 9th century, for his daughter Hildegard. The abbess minted coins and collected taxes. Merchants and craftsmen settled around the church.",
+   "gobierno": "The emperor gave Berthold II of Zähringen the government of Zürich around 1100, in exchange for his giving up the duchy of Swabia. The counts of Lenzburg exercised it in his name until they died out.",
+   "desenlace": "Berthold V, the founder of Bern, died without children. Frederick II took Zürich under his protection. The townspeople formed a council and gradually took power away from the abbess. The city joined the Swiss Confederation in 1351."
+  },
+  "evolucion": [
+   {
+    "anio": 853,
+    "texto": "Luis el Germánico funda la abadía de Fraumünster para su hija.",
+    "text": "Louis the German founds the abbey of Fraumünster for his daughter."
+   },
+   {
+    "anio": 1100,
+    "texto": "Los Zähringen reciben por estos años el gobierno de Zúrich.",
+    "text": "The Zähringens receive the government of Zürich around this time."
+   },
+   {
+    "anio": 1218,
+    "texto": "Muere el último duque de Zähringen, y la ciudad queda libre.",
+    "text": "The last duke of Zähringen dies, and the city is left free."
+   },
+   {
+    "anio": 1336,
+    "texto": "Rodolfo Brun encabeza la revuelta de los artesanos contra los mercaderes.",
+    "text": "Rudolf Brun leads the revolt of the craftsmen against the merchants."
+   },
+   {
+    "anio": 1351,
+    "texto": "Zúrich firma una alianza perpetua con los cantones suizos.",
+    "text": "Zürich signs a perpetual alliance with the Swiss cantons."
+   }
+  ]
+ },
+ "Señorío de Berthoud": {
+  "sinEnlace": [
+   "Borgoña",
+   "Burgundy"
+  ],
+  "resumen": "Berthoud, en alemán Burgdorf, es una ciudad del centro de la actual Suiza, dominada por un gran castillo. Los duques de Zähringen la fortificaron en el siglo XII. La heredaron los condes de Kyburg, que arruinados por las guerras la vendieron a Berna en 1384.",
+  "summary": "Berthoud, in German Burgdorf, is a town in the centre of present-day Switzerland, dominated by a great castle. The dukes of Zähringen fortified it in the 12th century. It was inherited by the counts of Kyburg, who, ruined by war, sold it to Bern in 1384.",
+  "historia": {
+   "origen": "Los Zähringen gobernaban en nombre del emperador las tierras del este de Borgoña. Construyeron en Berthoud uno de sus principales castillos, de ladrillo, y rodearon la villa de murallas a finales del siglo XII.",
+   "gobierno": "Cuando se extinguió la familia, en 1218, la ciudad pasó a los condes de Kyburg. Después la tuvo una rama de los Habsburgo que tomó también el nombre de Kyburg y que hizo de Berthoud su residencia.",
+   "desenlace": "Los condes intentaron tomar la ciudad de Solothurn y fracasaron. Berna aprovechó la ocasión, los atacó y les compró después Berthoud y Thun. En el castillo tuvo su escuela el pedagogo Pestalozzi desde 1799."
+  },
+  "history": {
+   "origen": "The Zähringens ruled the lands of eastern Burgundy in the emperor's name. They built one of their main castles, in brick, at Berthoud, and surrounded the town with walls at the end of the 12th century.",
+   "gobierno": "When the family died out, in 1218, the town passed to the counts of Kyburg. It was then held by a branch of the Habsburgs that also took the name of Kyburg and made Berthoud its residence.",
+   "desenlace": "The counts tried to take the city of Solothurn and failed. Bern seized the opportunity, attacked them and then bought Berthoud and Thun from them. The educator Pestalozzi had his school in the castle from 1799."
+  },
+  "evolucion": [
+   {
+    "anio": 1186,
+    "texto": "Los duques de Zähringen rodean Berthoud de murallas por estos años.",
+    "text": "The dukes of Zähringen surround Berthoud with walls around this time."
+   },
+   {
+    "anio": 1218,
+    "texto": "Se extinguen los Zähringen, y los condes de Kyburg heredan la ciudad.",
+    "text": "The Zähringens die out, and the counts of Kyburg inherit the town."
+   },
+   {
+    "anio": 1384,
+    "texto": "Los condes de Kyburg venden Berthoud a la ciudad de Berna.",
+    "text": "The counts of Kyburg sell Berthoud to the city of Bern."
+   },
+   {
+    "anio": 1799,
+    "texto": "Johann Heinrich Pestalozzi empieza a enseñar en el castillo.",
+    "text": "Johann Heinrich Pestalozzi begins to teach in the castle."
+   }
+  ]
+ },
+ "Principados y comunidades circasianas": {
+  "resumen": "Los circasianos viven en el norte del Cáucaso, entre el mar Negro y las montañas. No formaron un reino, sino varios principados y tribus con sus propias asambleas. Resistieron a Rusia durante décadas. Su derrota, en 1864, obligó a la mayoría a marcharse al Imperio otomano.",
+  "summary": "The Circassians live in the north of the Caucasus, between the Black Sea and the mountains. They did not form a kingdom, but several principalities and tribes with their own assemblies. They resisted Russia for decades. Their defeat, in 1864, forced most of them to leave for the Ottoman Empire.",
+  "historia": {
+   "origen": "Los circasianos, que se llaman a sí mismos adigués, son uno de los pueblos más antiguos del Cáucaso. Los genoveses comerciaron con ellos desde la costa. Muchos de sus jóvenes sirvieron como mamelucos en Egipto.",
+   "gobierno": "Unas tribus tenían príncipes y nobles, y otras se gobernaban en asamblea. Los kabardinos, los del este, se aliaron con Iván IV de Rusia, que se casó con una de sus princesas. Entre los siglos XVI y XVIII adoptaron el islam.",
+   "desenlace": "Rusia avanzó hacia el Cáucaso en el siglo XIX. Los circasianos lucharon contra ella más tiempo que ningún otro pueblo de la región. Después de su derrota, cientos de miles cruzaron el mar Negro, y muchos murieron en el viaje."
+  },
+  "history": {
+   "origen": "The Circassians, who call themselves Adyghe, are one of the oldest peoples of the Caucasus. The Genoese traded with them from the coast. Many of their young men served as Mamluks in Egypt.",
+   "gobierno": "Some tribes had princes and nobles, and others governed themselves in assembly. The Kabardians, those of the east, allied with Ivan IV of Russia, who married one of their princesses. Between the 16th and 18th centuries they adopted Islam.",
+   "desenlace": "Russia advanced towards the Caucasus in the 19th century. The Circassians fought against it for longer than any other people of the region. After their defeat, hundreds of thousands crossed the Black Sea, and many died on the journey."
+  },
+  "evolucion": [
+   {
+    "anio": 1561,
+    "texto": "Iván IV de Rusia se casa con María, hija de un príncipe de Kabardia.",
+    "text": "Ivan IV of Russia marries Maria, the daughter of a prince of Kabardia."
+   },
+   {
+    "anio": 1829,
+    "texto": "El sultán cede a Rusia la costa circasiana por el tratado de Adrianópolis.",
+    "text": "The sultan cedes the Circassian coast to Russia by the treaty of Adrianople."
+   },
+   {
+    "anio": 1859,
+    "texto": "Se rinde Shamil, el jefe de la resistencia en el este del Cáucaso.",
+    "text": "Shamil, the leader of the resistance in the eastern Caucasus, surrenders."
+   },
+   {
+    "anio": 1864,
+    "texto": "Rusia completa la conquista, y empieza el éxodo de los circasianos.",
+    "text": "Russia completes the conquest, and the exodus of the Circassians begins."
+   }
+  ]
+ },
+ "Arzobispado de Bremen": {
+  "sinEnlace": [
+   "Zutphen"
+  ],
+  "resumen": "Los arzobispos de Bremen gobernaron las tierras llanas entre las bocas del Elba y del Weser. Desde allí salieron los misioneros que convirtieron el norte de Europa. La ciudad se libró de su poder en el siglo XIV, y Suecia convirtió el principado en un ducado en 1648.",
+  "summary": "The archbishops of Bremen ruled the flat lands between the mouths of the Elbe and the Weser. The missionaries who converted northern Europe set out from there. The city freed itself from their power in the 14th century, and Sweden turned the principality into a duchy in 1648.",
+  "historia": {
+   "origen": "Carlomagno fundó el obispado para convertir a los sajones. En el siglo IX se unió con el arzobispado de Hamburgo, cuyo primer titular, san Óscar, predicó en Dinamarca y en Suecia. Otón I dio a los arzobispos el mercado y la justicia de la ciudad.",
+   "gobierno": "El arzobispo Adalberto fue uno de los hombres más poderosos de Alemania en el siglo XI. Sus sucesores llamaron a colonos holandeses para secar los pantanos. Los vecinos de Bremen, enriquecidos por el comercio, dejaron de obedecerlos.",
+   "desenlace": "La Reforma llegó pronto a la región. Los últimos arzobispos fueron príncipes protestantes de familias vecinas, como los reyes de Dinamarca. Suecia ocupó el país en la guerra de los Treinta Años y se quedó con él en la paz de Westfalia."
+  },
+  "history": {
+   "origen": "Charlemagne founded the bishopric to convert the Saxons. In the 9th century it was joined with the archbishopric of Hamburg, whose first holder, Saint Ansgar, preached in Denmark and Sweden. Otto I gave the archbishops the market and the justice of the city.",
+   "gobierno": "Archbishop Adalbert was one of the most powerful men in Germany in the 11th century. His successors called in Dutch settlers to drain the marshes. The townspeople of Bremen, enriched by trade, stopped obeying them.",
+   "desenlace": "The Reformation came early to the region. The last archbishops were Protestant princes from neighbouring families, such as the kings of Denmark. Sweden occupied the country in the Thirty Years' War and kept it in the Peace of Westphalia."
+  },
+  "evolucion": [
+   {
+    "anio": 787,
+    "texto": "Carlomagno crea el obispado de Bremen en las tierras de los sajones.",
+    "text": "Charlemagne creates the bishopric of Bremen in the lands of the Saxons."
+   },
+   {
+    "anio": 965,
+    "texto": "Otón I concede al arzobispo el derecho a tener un mercado en Bremen.",
+    "text": "Otto I grants the archbishop the right to hold a market in Bremen."
+   },
+   {
+    "anio": 1358,
+    "texto": "La ciudad de Bremen vuelve a la Hansa, libre ya del arzobispo.",
+    "text": "The city of Bremen returns to the Hanseatic League, by now free of the archbishop."
+   },
+   {
+    "anio": 1522,
+    "texto": "Un discípulo de Lutero, Enrique de Zutphen, predica en Bremen.",
+    "text": "A disciple of Luther, Henry of Zutphen, preaches in Bremen."
+   },
+   {
+    "anio": 1648,
+    "texto": "Suecia recibe las tierras del arzobispo, convertidas en ducado.",
+    "text": "Sweden receives the archbishop's lands, turned into a duchy."
+   }
+  ]
+ },
+ "Condado de Ventimiglia": {
+  "resumen": "El condado de Ventimiglia ocupaba el extremo occidental de Liguria, entre el mar y los Alpes. Sus condes perdieron la ciudad frente a Génova en el siglo XIII, pero conservaron los valles del interior. Una rama de la familia gobernó Tenda, y otra se instaló en Sicilia.",
+  "summary": "The county of Ventimiglia occupied the western end of Liguria, between the sea and the Alps. Its counts lost the city to Genoa in the 13th century, but kept the inland valleys. One branch of the family ruled Tenda, and another settled in Sicily.",
+  "historia": {
+   "origen": "Los carolingios incluyeron Ventimiglia en la marca que defendía la costa. Los sarracenos la saquearon en el siglo X. Los condes aparecen en los documentos desde 962 y dependían de los marqueses.",
+   "gobierno": "En el siglo XII, los vecinos formaron un municipio que discutía el poder a los condes. Génova atacó la ciudad varias veces y la sometió en 1222. Los condes se retiraron a las montañas y buscaron el apoyo de Provenza.",
+   "desenlace": "La ciudad cambió muchas veces de dueño: los Anjou, los Grimaldi, los Visconti y los Saboya la tuvieron por algún tiempo. Desde 1505 perteneció de forma estable a la República de Génova, que respetó sus costumbres."
+  },
+  "history": {
+   "origen": "The Carolingians included Ventimiglia in the march that defended the coast. The Saracens sacked it in the 10th century. The counts appear in documents from 962 and depended on the marquises.",
+   "gobierno": "In the 12th century, the townspeople formed a commune that disputed the counts' power. Genoa attacked the city several times and subdued it in 1222. The counts withdrew to the mountains and sought the support of Provence.",
+   "desenlace": "The city changed owners many times: the Angevins, the Grimaldis, the Viscontis and the Savoys held it for a time. From 1505 it belonged permanently to the Republic of Genoa, which respected its customs."
+  },
+  "evolucion": [
+   {
+    "anio": 962,
+    "texto": "Los documentos mencionan por primera vez el condado de Ventimiglia.",
+    "text": "The documents mention the county of Ventimiglia for the first time."
+   },
+   {
+    "anio": 1222,
+    "texto": "Génova somete la ciudad después de un largo asedio.",
+    "text": "Genoa subdues the city after a long siege."
+   },
+   {
+    "anio": 1261,
+    "texto": "El conde Guillermo Pedro se casa con Eudoxia Láscaris, hija de un emperador.",
+    "text": "Count William Peter marries Eudokia Laskarina, the daughter of an emperor."
+   },
+   {
+    "anio": 1505,
+    "texto": "La República de Génova domina ya la ciudad de forma estable.",
+    "text": "The Republic of Genoa now controls the city permanently."
+   }
+  ]
+ },
+ "Condado de Bobbio": {
+  "resumen": "Bobbio, en las montañas entre Génova y Piacenza, creció junto a un monasterio famoso por su biblioteca. Lo fundó el irlandés san Columbano en el siglo VII. En el XI, el monasterio y sus tierras se convirtieron en un obispado con un pequeño condado.",
+  "summary": "Bobbio, in the mountains between Genoa and Piacenza, grew beside a monastery famous for its library. It was founded by the Irishman Saint Columbanus in the 7th century. In the 11th, the monastery and its lands became a bishopric with a small county.",
+  "historia": {
+   "origen": "El rey lombardo Agilulfo dio a Columbano unas tierras en el valle del Trebbia. El monasterio copió muchos libros antiguos y llegó a ser uno de los más ricos de Italia. Gerberto, el futuro papa Silvestre II, fue su abad.",
+   "gobierno": "Enrique II creó el obispado en 1014. El obispo fue también abad hasta 1143, y hubo largos pleitos entre los monjes y los obispos. La ciudad quedó después bajo el dominio de Piacenza y de los Visconti.",
+   "desenlace": "La familia Dal Verme recibió Bobbio en el siglo XV y construyó un castillo. La comarca pasó a los reyes de Cerdeña en el siglo XVIII. Los franceses cerraron el monasterio, y sus libros se repartieron por Europa."
+  },
+  "history": {
+   "origen": "The Lombard king Agilulf gave Columbanus some land in the Trebbia valley. The monastery copied many ancient books and became one of the richest in Italy. Gerbert, the future Pope Sylvester II, was its abbot.",
+   "gobierno": "Henry II created the bishopric in 1014. The bishop was also abbot until 1143, and there were long lawsuits between the monks and the bishops. The town later came under the rule of Piacenza and the Viscontis.",
+   "desenlace": "The Dal Verme family received Bobbio in the 15th century and built a castle. The district passed to the kings of Sardinia in the 18th century. The French closed the monastery, and its books were scattered across Europe."
+  },
+  "evolucion": [
+   {
+    "anio": 614,
+    "texto": "San Columbano funda el monasterio en el valle del río Trebbia.",
+    "text": "Saint Columbanus founds the monastery in the valley of the river Trebbia."
+   },
+   {
+    "anio": 1014,
+    "texto": "Enrique II convierte Bobbio en la sede de un obispo.",
+    "text": "Henry II makes Bobbio the seat of a bishop."
+   },
+   {
+    "anio": 1208,
+    "texto": "Los obispos ganan el largo pleito que mantenían con los monjes.",
+    "text": "The bishops win the long lawsuit they had with the monks."
+   },
+   {
+    "anio": 1440,
+    "texto": "Los Dal Verme, señores de la villa, terminan por estos años su castillo.",
+    "text": "The Dal Vermes, lords of the town, finish their castle around this time."
+   },
+   {
+    "anio": 1743,
+    "texto": "El rey de Cerdeña obtiene Bobbio por el tratado de Worms.",
+    "text": "The king of Sardinia obtains Bobbio by the treaty of Worms."
+   }
+  ]
+ },
+ "Señorío de Sarzana": {
+  "conEnlace": [
+   "CARLOS8FRA"
+  ],
+  "resumen": "Sarzana, en la frontera entre Liguria y Toscana, fue una plaza muy disputada por su posición en el camino de Roma. Dependió de los obispos de Luni, de Pisa, de Castruccio Castracani, de Florencia y de Génova. La familia Fregoso la gobernó en el siglo XV.",
+  "summary": "Sarzana, on the border between Liguria and Tuscany, was a much disputed stronghold because of its position on the road to Rome. It depended on the bishops of Luni, on Pisa, on Castruccio Castracani, on Florence and on Genoa. The Fregoso family ruled it in the 15th century.",
+  "historia": {
+   "origen": "El pueblo creció en la vía Francígena, el camino de los peregrinos. Federico I confirmó sus libertades en 1163. La antigua ciudad de Luni estaba arruinada, y el obispo trasladó su sede a Sarzana en 1201.",
+   "gobierno": "Los vecinos lucharon contra el poder del obispo. Castruccio Castracani, señor de Lucca, dominó la villa en el siglo XIV y levantó cerca una fortaleza. Sarzana recibió el título de ciudad del papa Pablo II en 1465.",
+   "desenlace": "Lorenzo de Médici la conquistó en 1487. Su hijo Pedro la entregó a Carlos VIII de Francia, y los capitanes franceses la vendieron a los banqueros de San Jorge, de Génova. La República la gobernó directamente desde 1572."
+  },
+  "history": {
+   "origen": "The town grew on the Via Francigena, the pilgrims' road. Frederick I confirmed its liberties in 1163. The old city of Luni lay in ruins, and the bishop moved his seat to Sarzana in 1201.",
+   "gobierno": "The townspeople fought against the bishop's power. Castruccio Castracani, lord of Lucca, controlled the town in the 14th century and built a fortress nearby. Sarzana received the title of city from Pope Paul II in 1465.",
+   "desenlace": "Lorenzo de' Medici conquered it in 1487. His son Piero handed it to Charles VIII of France, and the French captains sold it to the bankers of Saint George, of Genoa. The Republic ruled it directly from 1572."
+  },
+  "evolucion": [
+   {
+    "anio": 1163,
+    "texto": "El emperador Federico I confirma las libertades de los vecinos.",
+    "text": "The emperor Frederick I confirms the townspeople's liberties."
+   },
+   {
+    "anio": 1201,
+    "texto": "El obispo de Luni, ciudad ya arruinada, traslada su sede a Sarzana.",
+    "text": "The bishop of Luni, a city by then in ruins, moves his seat to Sarzana."
+   },
+   {
+    "anio": 1465,
+    "texto": "El papa Pablo II concede a Sarzana el título de ciudad.",
+    "text": "Pope Paul II grants Sarzana the title of city."
+   },
+   {
+    "anio": 1495,
+    "texto": "Los capitanes de Carlos VIII la venden al Banco de San Jorge.",
+    "text": "The captains of Charles VIII sell it to the Bank of Saint George."
+   },
+   {
+    "anio": 1572,
+    "texto": "Sarzana pasa a depender directamente de la República de Génova.",
+    "text": "Sarzana comes to depend directly on the Republic of Genoa."
+   }
+  ]
+ },
+ "Señorío de Duino": {
+  "resumen": "Duino es un castillo sobre un acantilado del Adriático, al norte de Trieste. Sus señores vigilaban el camino de la costa y vivieron enfrentados con Venecia. Eran vasallos de los patriarcas de Aquilea y se acercaron después a los duques de Austria.",
+  "summary": "Duino is a castle on a cliff above the Adriatic, north of Trieste. Its lords watched over the coast road and lived in conflict with Venice. They were vassals of the patriarchs of Aquileia and later drew closer to the dukes of Austria.",
+  "historia": {
+   "origen": "El primer castillo, hoy en ruinas, se levantó sobre una roca junto al mar. Los señores de Duino cobraban peajes y asaltaban a los viajeros. Una tradición dice que Dante fue huésped de uno de ellos, Hugo IV.",
+   "gobierno": "Venecia ocupó en 1234 la boca del Timavo, muy cerca del castillo. Los señores buscaron entonces la protección de los Habsburgo. Llegaron a dominar tierras en el Carso, en Istria y en la costa de Fiume.",
+   "desenlace": "La familia se extinguió al final del siglo XIV. La herencia pasó a los Walsee y después a los Habsburgo. Los Della Torre recibieron el castillo en 1587. El poeta Rilke empezó allí sus Elegías de Duino, en 1912."
+  },
+  "history": {
+   "origen": "The first castle, now in ruins, was built on a rock beside the sea. The lords of Duino collected tolls and attacked travellers. A tradition says that Dante was a guest of one of them, Hugh IV.",
+   "gobierno": "In 1234 Venice occupied the mouth of the Timavo, very close to the castle. The lords then sought the protection of the Habsburgs. They came to control lands in the Karst, in Istria and on the coast of Fiume.",
+   "desenlace": "The family died out at the end of the 14th century. The inheritance passed to the Walsees and then to the Habsburgs. The Della Torres received the castle in 1587. The poet Rilke began his Duino Elegies there, in 1912."
+  },
+  "evolucion": [
+   {
+    "anio": 1234,
+    "texto": "Venecia ocupa la boca del Timavo y se enfrenta a los señores de Duino.",
+    "text": "Venice occupies the mouth of the Timavo and clashes with the lords of Duino."
+   },
+   {
+    "anio": 1400,
+    "texto": "Los Walsee reciben por estos años la herencia de los señores de Duino.",
+    "text": "The Walsees receive the inheritance of the lords of Duino around this time."
+   },
+   {
+    "anio": 1587,
+    "texto": "La familia Della Torre se instala como señora del castillo.",
+    "text": "The Della Torre family settles as lords of the castle."
+   },
+   {
+    "anio": 1912,
+    "texto": "Rainer Maria Rilke empieza en el castillo sus Elegías de Duino.",
+    "text": "Rainer Maria Rilke begins his Duino Elegies in the castle."
+   }
+  ]
+ },
+ "Señorío de Modigliana": {
+  "resumen": "Modigliana, en los Apeninos de Romaña, fue una de las primeras sedes de los condes Guidi. Desde ella, la familia extendió su poder por las montañas entre Florencia y Rávena. Los Guidi se dividieron en muchas ramas, y Florencia se hizo con el pueblo en el siglo XIV.",
+  "summary": "Modigliana, in the Apennines of Romagna, was one of the first seats of the Guidi counts. From it, the family extended its power over the mountains between Florence and Ravenna. The Guidi divided into many branches, and Florence took the town in the 14th century.",
+  "historia": {
+   "origen": "El lugar era ya conocido por los romanos. En el siglo IX formaba parte de las tierras de Rávena. Teudegrimo, el primero de los Guidi, se casó en el siglo X con Ingelrada, hija de un duque, y recibió Modigliana.",
+   "gobierno": "Los Guidi dominaron el paso de las montañas desde su castillo. En el siglo XIII, la familia se repartió los dominios. Una de sus ramas tomó el nombre de Modigliana, y otras, los de Poppi, Romena y Battifolle.",
+   "desenlace": "Los vecinos se cansaron de los condes y prefirieron la protección de Florencia. La comarca formó la llamada Romaña toscana, que fue de los grandes duques. En 1923 pasó a la provincia de Forlì."
+  },
+  "history": {
+   "origen": "The place was already known to the Romans. In the 9th century it formed part of the lands of Ravenna. Teudegrimo, the first of the Guidi, married Ingelrada, a duke's daughter, in the 10th century and received Modigliana.",
+   "gobierno": "The Guidi controlled the mountain pass from their castle. In the 13th century, the family divided its domains. One of its branches took the name of Modigliana, and others those of Poppi, Romena and Battifolle.",
+   "desenlace": "The townspeople grew tired of the counts and preferred the protection of Florence. The district formed what was called Tuscan Romagna, which belonged to the grand dukes. In 1923 it passed to the province of Forlì."
+  },
+  "evolucion": [
+   {
+    "anio": 925,
+    "texto": "Teudegrimo, conde y yerno de un duque, posee por estos años Modigliana.",
+    "text": "Teudegrimo, a count and a duke's son-in-law, holds Modigliana around this time."
+   },
+   {
+    "anio": 1164,
+    "texto": "El emperador Federico I confirma a los Guidi sus muchos castillos.",
+    "text": "The emperor Frederick I confirms the Guidi in their many castles."
+   },
+   {
+    "anio": 1377,
+    "texto": "Modigliana se pone por estos años bajo la protección de Florencia.",
+    "text": "Modigliana places itself under the protection of Florence around this time."
+   },
+   {
+    "anio": 1859,
+    "texto": "Cae el gran duque de Toscana, y Modigliana se une al nuevo reino de Italia.",
+    "text": "The grand duke of Tuscany falls, and Modigliana joins the new kingdom of Italy."
+   }
+  ]
+ },
+ "Señorío de Castelgenovese": {
+  "conEnlace": [
+   "ALF5ARAG"
+  ],
+  "resumen": "Castelgenovese, hoy Castelsardo, es una fortaleza del norte de Cerdeña, sobre una roca junto al mar. La fundó la familia Doria, de Génova, a comienzos del siglo XII. Resistió más que ninguna otra plaza a los reyes de Aragón, que la tomaron en 1448.",
+  "summary": "Castelgenovese, now Castelsardo, is a fortress in northern Sardinia, on a rock beside the sea. It was founded by the Doria family, from Genoa, at the beginning of the 12th century. It resisted the kings of Aragon longer than any other stronghold, and they took it in 1448.",
+  "historia": {
+   "origen": "Los Doria, mercaderes y marinos, buscaban un puerto seguro en Cerdeña. Según la tradición, levantaron el castillo en 1102. La villa que creció a su lado tuvo sus propios estatutos, dictados por la familia.",
+   "gobierno": "Los Doria se casaron con familias de la isla y dominaron buena parte del noroeste. Cuando Jaime II de Aragón conquistó Cerdeña, primero se aliaron con él y después se rebelaron. Lucharon durante más de un siglo.",
+   "desenlace": "Las tropas de Alfonso V de Aragón tomaron la fortaleza en 1448, y pasó a llamarse Castillo Aragonés. En 1769, cuando la isla era ya de los Saboya, recibió su nombre actual, Castelsardo."
+  },
+  "history": {
+   "origen": "The Dorias, merchants and sailors, were looking for a safe port in Sardinia. According to tradition, they built the castle in 1102. The town that grew beside it had its own statutes, issued by the family.",
+   "gobierno": "The Dorias married into the families of the island and dominated much of the north-west. When James II of Aragon conquered Sardinia, they first allied with him and then rebelled. They fought for more than a century.",
+   "desenlace": "The troops of Alfonso V of Aragon took the fortress in 1448, and it came to be called the Aragonese Castle. In 1769, when the island already belonged to the Savoys, it received its present name, Castelsardo."
+  },
+  "evolucion": [
+   {
+    "anio": 1102,
+    "texto": "La familia Doria funda el castillo, según la tradición de la isla.",
+    "text": "The Doria family founds the castle, according to the tradition of the island."
+   },
+   {
+    "anio": 1323,
+    "texto": "Los aragoneses desembarcan en Cerdeña y empiezan la conquista.",
+    "text": "The Aragonese land in Sardinia and begin the conquest."
+   },
+   {
+    "anio": 1448,
+    "texto": "Las tropas de Alfonso V de Aragón toman la fortaleza a los Doria.",
+    "text": "The troops of Alfonso V of Aragon take the fortress from the Dorias."
+   },
+   {
+    "anio": 1769,
+    "texto": "La villa cambia su nombre de Castillo Aragonés por el de Castelsardo.",
+    "text": "The town changes its name from Aragonese Castle to Castelsardo."
+   }
+  ]
+ },
+ "Dalmacia veneciana": {
+  "conEnlace": [
+   "NAPOLEON1"
+  ],
+  "resumen": "Venecia gobernó la mayor parte de Dalmacia desde comienzos del siglo XV hasta 1797. Compró sus derechos al rey Ladislao de Nápoles y ocupó después las ciudades una por una. Zara era la capital. Durante tres siglos defendió la costa frente a los otomanos.",
+  "summary": "Venice ruled most of Dalmatia from the beginning of the 15th century until 1797. It bought its rights from King Ladislaus of Naples and then occupied the cities one by one. Zadar was the capital. For three centuries it defended the coast against the Ottomans.",
+  "historia": {
+   "origen": "Los venecianos habían luchado durante siglos por esta costa, que necesitaban para sus barcos. La perdieron en 1358 ante Luis I de Hungría. En 1409, Ladislao de Nápoles les vendió sus derechos por cien mil ducados.",
+   "gobierno": "Hacia 1420 dominaban casi todas las ciudades, menos Ragusa, que siguió libre. Un conde o un capitán enviado desde Venecia gobernaba cada una. Los nobles locales conservaron sus privilegios, y la lengua croata, su literatura.",
+   "desenlace": "Los otomanos conquistaron el interior y dejaron a Venecia una franja estrecha. La República recuperó terreno en las guerras de Candía y de Morea. Cuando Napoleón acabó con ella, en 1797, Dalmacia pasó a Austria."
+  },
+  "history": {
+   "origen": "The Venetians had fought for centuries for this coast, which they needed for their ships. They lost it in 1358 to Louis I of Hungary. In 1409, Ladislaus of Naples sold them his rights for a hundred thousand ducats.",
+   "gobierno": "By about 1420 they controlled almost all the cities, except Ragusa, which remained free. A count or captain sent from Venice governed each one. The local nobles kept their privileges, and the Croatian language its literature.",
+   "desenlace": "The Ottomans conquered the interior and left Venice a narrow strip. The Republic recovered ground in the wars of Candia and the Morea. When Napoleon put an end to it, in 1797, Dalmatia passed to Austria."
+  },
+  "evolucion": [
+   {
+    "anio": 1358,
+    "texto": "Por la paz de Zara, Venecia renuncia a Dalmacia en favor de Hungría.",
+    "text": "By the peace of Zadar, Venice gives up Dalmatia in favour of Hungary."
+   },
+   {
+    "anio": 1409,
+    "texto": "Ladislao de Nápoles vende a Venecia sus derechos sobre Dalmacia.",
+    "text": "Ladislaus of Naples sells Venice his rights over Dalmatia."
+   },
+   {
+    "anio": 1420,
+    "texto": "Los venecianos son ya dueños de Split, de Trogir y de las islas.",
+    "text": "The Venetians are by now masters of Split, Trogir and the islands."
+   },
+   {
+    "anio": 1699,
+    "texto": "La paz de Karlowitz da a Venecia nuevas tierras en el interior.",
+    "text": "The peace of Karlowitz gives Venice new lands in the interior."
+   },
+   {
+    "anio": 1797,
+    "texto": "Cae la República de Venecia, y Austria recibe Dalmacia.",
+    "text": "The Republic of Venice falls, and Austria receives Dalmatia."
+   }
+  ]
+ },
+ "Dalmacia austríaca": {
+  "conEnlace": [
+   "NAPOLEON1"
+  ],
+  "resumen": "Austria recibió Dalmacia en 1797, cuando Napoleón repartió las tierras de la República de Venecia. La perdió ocho años después y la recuperó al caer el emperador. Desde entonces fue un reino dentro de la monarquía de los Habsburgo, con Ragusa y Cattaro, hasta 1918.",
+  "summary": "Austria received Dalmatia in 1797, when Napoleon divided the lands of the Republic of Venice. It lost it eight years later and recovered it on the emperor's fall. From then on it was a kingdom within the Habsburg monarchy, with Ragusa and Cattaro, until 1918.",
+  "historia": {
+   "origen": "El tratado de Campo Formio dio a Austria la costa que había sido de Venecia. El gobierno de Viena mantuvo las leyes de la República y no unió el país con Croacia, aunque muchos dálmatas lo pedían.",
+   "gobierno": "Francia ocupó Dalmacia después de la batalla de Austerlitz. El mariscal Marmont construyó carreteras y acabó con la República de Ragusa. Desde 1809 el país formó parte de las Provincias Ilirias, que gobernaban los franceses.",
+   "desenlace": "Los austríacos volvieron en 1813. El italiano fue durante décadas la lengua del gobierno, y la mayoría de la población hablaba croata. Al acabar la Primera Guerra Mundial, casi todo el país se unió a Yugoslavia."
+  },
+  "history": {
+   "origen": "The treaty of Campo Formio gave Austria the coast that had belonged to Venice. The government in Vienna kept the laws of the Republic and did not unite the country with Croatia, although many Dalmatians asked for it.",
+   "gobierno": "France occupied Dalmatia after the battle of Austerlitz. Marshal Marmont built roads and put an end to the Republic of Ragusa. From 1809 the country was part of the Illyrian Provinces, ruled by the French.",
+   "desenlace": "The Austrians returned in 1813. Italian was for decades the language of government, while most of the population spoke Croatian. At the end of the First World War, almost the whole country joined Yugoslavia."
+  },
+  "evolucion": [
+   {
+    "anio": 1797,
+    "texto": "Austria ocupa Dalmacia al desaparecer la República de Venecia.",
+    "text": "Austria occupies Dalmatia when the Republic of Venice disappears."
+   },
+   {
+    "anio": 1805,
+    "texto": "Austria cede Dalmacia a Napoleón después de la derrota de Austerlitz.",
+    "text": "Austria cedes Dalmatia to Napoleon after the defeat of Austerlitz."
+   },
+   {
+    "anio": 1809,
+    "texto": "El país entra a formar parte de las Provincias Ilirias, bajo Francia.",
+    "text": "The country becomes part of the Illyrian Provinces, under France."
+   },
+   {
+    "anio": 1814,
+    "texto": "Los austríacos completan la recuperación de la costa y se quedan con Ragusa.",
+    "text": "The Austrians complete the recovery of the coast and take Ragusa."
+   },
+   {
+    "anio": 1918,
+    "texto": "Cae la monarquía de los Habsburgo, y Dalmacia se une a los eslavos del sur.",
+    "text": "The Habsburg monarchy falls, and Dalmatia joins the South Slavs."
+   }
+  ]
+ },
+ "Dalmacia bajo la Corona croata": {
+  "resumen": "Las ciudades de la costa dálmata, antiguas posesiones bizantinas, pasaron desde el siglo XI a los reyes de Croacia y después a los de Hungría. Colomán de Hungría se coronó rey de Croacia y Dalmacia en 1102. Venecia les disputó siempre este dominio.",
+  "summary": "The cities of the Dalmatian coast, former Byzantine possessions, passed from the 11th century to the kings of Croatia and then to those of Hungary. Coloman of Hungary was crowned king of Croatia and Dalmatia in 1102. Venice always disputed this dominion with them.",
+  "historia": {
+   "origen": "Zara, Split y Trogir eran ciudades de lengua latina, rodeadas de croatas. Obedecían al emperador de Constantinopla, que estaba muy lejos. Pedro Krešimir IV y Zvonimir de Croacia las unieron a su reino en el siglo XI.",
+   "gobierno": "Los reyes de Hungría heredaron la corona de Croacia y prometieron respetar las libertades de las ciudades. Venecia les quitó Zara muchas veces. Los cruzados la tomaron para ella en 1202, a cambio del viaje a Oriente.",
+   "desenlace": "Luis I de Hungría derrotó a los venecianos y los obligó a dejar toda la costa. Aquellos años fueron muy prósperos. A su muerte hubo una guerra por el trono, y Ladislao de Nápoles vendió Dalmacia a Venecia."
+  },
+  "history": {
+   "origen": "Zadar, Split and Trogir were cities of Latin language, surrounded by Croats. They obeyed the emperor of Constantinople, who was very far away. Peter Krešimir IV and Zvonimir of Croatia joined them to their kingdom in the 11th century.",
+   "gobierno": "The kings of Hungary inherited the crown of Croatia and promised to respect the cities' liberties. Venice took Zadar from them many times. The crusaders took it for Venice in 1202, in exchange for the voyage to the East.",
+   "desenlace": "Louis I of Hungary defeated the Venetians and forced them to leave the whole coast. Those years were very prosperous. On his death there was a war for the throne, and Ladislaus of Naples sold Dalmatia to Venice."
+  },
+  "evolucion": [
+   {
+    "anio": 1069,
+    "texto": "Pedro Krešimir IV de Croacia domina por estos años las ciudades de la costa.",
+    "text": "Peter Krešimir IV of Croatia rules the cities of the coast around this time."
+   },
+   {
+    "anio": 1102,
+    "texto": "Colomán de Hungría se corona rey de Croacia y Dalmacia en Biograd.",
+    "text": "Coloman of Hungary is crowned king of Croatia and Dalmatia at Biograd."
+   },
+   {
+    "anio": 1202,
+    "texto": "Los cruzados toman Zara por encargo de los venecianos.",
+    "text": "The crusaders take Zadar on behalf of the Venetians."
+   },
+   {
+    "anio": 1358,
+    "texto": "Luis I de Hungría obliga a Venecia a renunciar a toda Dalmacia.",
+    "text": "Louis I of Hungary forces Venice to give up all of Dalmatia."
+   },
+   {
+    "anio": 1409,
+    "texto": "Venecia compra Dalmacia y empieza a ocuparla ciudad por ciudad.",
+    "text": "Venice buys Dalmatia and begins to occupy it city by city."
+   }
+  ]
+ },
+ "Protectorado ruso-otomano de las Islas Jónicas": {
+  "conEnlace": [
+   "NAPOLEON1"
+  ],
+  "resumen": "En 1800, las islas Jónicas se convirtieron en una república bajo la protección del zar y del sultán. Se llamó República de las Siete Islas y tuvo su capital en Corfú. Fue el primer Estado griego con gobierno propio desde la caída de Bizancio. Duró hasta 1807.",
+  "summary": "In 1800, the Ionian Islands became a republic under the protection of the tsar and the sultan. It was called the Republic of the Seven Islands and had its capital in Corfu. It was the first Greek state with its own government since the fall of Byzantium. It lasted until 1807.",
+  "historia": {
+   "origen": "Corfú, Cefalonia, Zante y las demás islas habían sido venecianas. Francia las ocupó en 1797. Una escuadra de rusos y otomanos, mandada por el almirante Ushakov, expulsó a los franceses en 1799.",
+   "gobierno": "Rusia y el sultán acordaron crear un Estado nuevo, que pagaba tributo a Constantinopla y recibía tropas rusas. Los nobles redactaron la constitución. El corfiota Juan Capodistria empezó allí su carrera política.",
+   "desenlace": "El zar Alejandro I cedió las islas a Napoleón en Tilsit. Los británicos las fueron ocupando desde 1809 y las gobernaron como protectorado. Las entregaron a Grecia en 1864, después de muchas protestas de los isleños."
+  },
+  "history": {
+   "origen": "Corfu, Cephalonia, Zante and the other islands had been Venetian. France occupied them in 1797. A squadron of Russians and Ottomans, commanded by Admiral Ushakov, expelled the French in 1799.",
+   "gobierno": "Russia and the sultan agreed to create a new state, which paid tribute to Constantinople and received Russian troops. The nobles drew up the constitution. The Corfiot John Capodistrias began his political career there.",
+   "desenlace": "Tsar Alexander I ceded the islands to Napoleon at Tilsit. The British occupied them gradually from 1809 and ruled them as a protectorate. They handed them to Greece in 1864, after many protests by the islanders."
+  },
+  "evolucion": [
+   {
+    "anio": 1797,
+    "texto": "Francia ocupa las islas al desaparecer la República de Venecia.",
+    "text": "France occupies the islands when the Republic of Venice disappears."
+   },
+   {
+    "anio": 1799,
+    "texto": "Una flota de rusos y otomanos expulsa a los franceses de Corfú.",
+    "text": "A fleet of Russians and Ottomans expels the French from Corfu."
+   },
+   {
+    "anio": 1800,
+    "texto": "Rusia y el Imperio otomano reconocen la República de las Siete Islas.",
+    "text": "Russia and the Ottoman Empire recognise the Republic of the Seven Islands."
+   },
+   {
+    "anio": 1807,
+    "texto": "El zar entrega las islas a Napoleón por el tratado de Tilsit.",
+    "text": "The tsar hands the islands to Napoleon by the treaty of Tilsit."
+   },
+   {
+    "anio": 1815,
+    "texto": "Gran Bretaña recibe las islas Jónicas como protectorado.",
+    "text": "Great Britain receives the Ionian Islands as a protectorate."
+   }
+  ]
+ },
+ "Ginebra": {
+  "resumen": "Ginebra, a orillas del lago Lemán, fue gobernada por sus obispos, vigilados de cerca por los condes de Saboya. Los vecinos se libraron de ambos en el siglo XVI. Calvino convirtió después la ciudad en la capital de la Reforma. Entró en la Confederación suiza en 1815.",
+  "summary": "Geneva, on the shore of its lake, was ruled by its bishops, closely watched by the counts of Savoy. The townspeople freed themselves from both in the 16th century. Calvin then turned the city into the capital of the Reformation. It joined the Swiss Confederation in 1815.",
+  "historia": {
+   "origen": "Ginebra perteneció al reino de Borgoña y pasó con él al Imperio. El obispo discutió el gobierno de la ciudad a los condes de Ginebra y fue reconocido como señor en 1124. Las ferias enriquecieron a los vecinos.",
+   "gobierno": "En 1387, el obispo confirmó los derechos de la ciudad. Los duques de Saboya compraron el condado vecino y pusieron a sus parientes como obispos. Los ginebrinos buscaron la ayuda de Friburgo y de Berna, y el último obispo se marchó en 1533.",
+   "desenlace": "La ciudad adoptó la Reforma en 1536, y Calvino la dirigió hasta su muerte. En 1602 rechazó un ataque nocturno de Saboya. Francia la ocupó entre 1798 y 1813, y dos años más tarde se convirtió en un cantón suizo."
+  },
+  "history": {
+   "origen": "Geneva belonged to the kingdom of Burgundy and passed with it to the Empire. The bishop disputed the government of the city with the counts of Geneva and was recognised as its lord in 1124. The fairs enriched the townspeople.",
+   "gobierno": "In 1387, the bishop confirmed the city's rights. The dukes of Savoy bought the neighbouring county and installed their relatives as bishops. The Genevans sought the help of Fribourg and Bern, and the last bishop left in 1533.",
+   "desenlace": "The city adopted the Reformation in 1536, and Calvin directed it until his death. In 1602 it repelled a night attack by Savoy. France occupied it between 1798 and 1813, and two years later it became a Swiss canton."
+  },
+  "evolucion": [
+   {
+    "anio": 1124,
+    "texto": "El conde reconoce al obispo como señor de la ciudad de Ginebra.",
+    "text": "The count recognises the bishop as lord of the city of Geneva."
+   },
+   {
+    "anio": 1387,
+    "texto": "El obispo confirma por escrito los derechos de los vecinos.",
+    "text": "The bishop confirms the townspeople's rights in writing."
+   },
+   {
+    "anio": 1536,
+    "texto": "Ginebra adopta la Reforma protestante, y Calvino llega a la ciudad.",
+    "text": "Geneva adopts the Protestant Reformation, and Calvin arrives in the city."
+   },
+   {
+    "anio": 1603,
+    "texto": "El duque de Saboya reconoce la independencia de la ciudad.",
+    "text": "The duke of Savoy recognises the city's independence."
+   },
+   {
+    "anio": 1815,
+    "texto": "Ginebra entra como un nuevo cantón en la Confederación suiza.",
+    "text": "Geneva joins the Swiss Confederation as a new canton."
+   }
+  ]
+ },
+ "Pomerania-Wolgast": {
+  "sinEnlace": [
+   "Otón I",
+   "Otto I"
+  ],
+  "resumen": "Pomerania-Wolgast fue uno de los dos ducados en que se dividió Pomerania en 1295. Ocupaba la costa occidental, con Wolgast como residencia. Sus duques heredaron Rügen en 1325 y fundaron la universidad de Greifswald. Se reunió varias veces con Stettin, hasta que la familia se extinguió.",
+  "summary": "Pomerania-Wolgast was one of the two duchies into which Pomerania was divided in 1295. It occupied the western coast, with Wolgast as its residence. Its dukes inherited Rügen in 1325 and founded the University of Greifswald. It was reunited with Stettin several times, until the family died out.",
+  "historia": {
+   "origen": "Los duques de Pomerania, de la familia de los Grifones, eran vasallos del Imperio desde 1181. Los hijos de Barnim I se repartieron la herencia: Bogislao IV recibió Wolgast, y Otón I, Stettin.",
+   "gobierno": "La costa vivía del comercio de Stralsund y de Greifswald, ciudades de la Hansa casi independientes. El ducado se dividió en ramas menores. Una de ellas dio un rey a Dinamarca, Noruega y Suecia: Erico de Pomerania.",
+   "desenlace": "Bogislao X reunió todo el país en 1478, y sus nietos lo dividieron de nuevo. La familia se extinguió en 1637, en plena guerra de los Treinta Años. Suecia se quedó con la parte occidental, y Brandeburgo, con la oriental."
+  },
+  "history": {
+   "origen": "The dukes of Pomerania, of the Griffin family, had been vassals of the Empire since 1181. The sons of Barnim I divided the inheritance: Bogislaw IV received Wolgast, and Otto I, Stettin.",
+   "gobierno": "The coast lived from the trade of Stralsund and Greifswald, almost independent Hanseatic cities. The duchy divided into lesser branches. One of them gave a king to Denmark, Norway and Sweden: Eric of Pomerania.",
+   "desenlace": "Bogislaw X reunited the whole country in 1478, and his grandsons divided it again. The family died out in 1637, in the middle of the Thirty Years' War. Sweden took the western part, and Brandenburg the eastern."
+  },
+  "evolucion": [
+   {
+    "anio": 1295,
+    "texto": "Los hijos de Barnim I dividen Pomerania entre Wolgast y Stettin.",
+    "text": "The sons of Barnim I divide Pomerania between Wolgast and Stettin."
+   },
+   {
+    "anio": 1325,
+    "texto": "Los duques de Wolgast heredan la isla y el principado de Rügen.",
+    "text": "The dukes of Wolgast inherit the island and principality of Rügen."
+   },
+   {
+    "anio": 1456,
+    "texto": "El duque Vartislao IX funda la universidad de Greifswald.",
+    "text": "Duke Wartislaw IX founds the University of Greifswald."
+   },
+   {
+    "anio": 1478,
+    "texto": "Bogislao X reúne bajo su gobierno todas las tierras de Pomerania.",
+    "text": "Bogislaw X reunites all the lands of Pomerania under his rule."
+   },
+   {
+    "anio": 1648,
+    "texto": "La paz de Westfalia entrega a Suecia la Pomerania occidental.",
+    "text": "The Peace of Westphalia hands western Pomerania to Sweden."
+   }
+  ]
+ },
+ "Ducado del Archipiélago": {
+  "resumen": "El ducado del Archipiélago reunió las islas Cícladas bajo una familia veneciana, los Sanudo. Marco Sanudo las conquistó hacia 1207, después de la cuarta cruzada, y puso su capital en Naxos. El ducado sobrevivió más de tres siglos y medio, hasta que los otomanos lo suprimieron.",
+  "summary": "The Duchy of the Archipelago brought the Cyclades together under a Venetian family, the Sanudos. Marco Sanudo conquered them around 1207, after the Fourth Crusade, and placed his capital at Naxos. The duchy survived for more than three and a half centuries, until the Ottomans abolished it.",
+  "historia": {
+   "origen": "Marco Sanudo era sobrino del dux Enrico Dandolo. Reunió unos barcos y a varios amigos, y ocupó las islas por su cuenta. Se quedó con Naxos, Paros y Milos, y repartió las demás: Andros fue para Marino Dandolo.",
+   "gobierno": "Los duques eran vasallos del emperador latino y después de los príncipes de Acaya, y Venecia los protegía. Los señores eran católicos, y los campesinos, ortodoxos. En 1383, Francesco Crispo mató al duque y ocupó su lugar.",
+   "desenlace": "El corsario Barbarroja obligó al duque a pagar tributo al sultán en 1537. Selim II lo destituyó en 1566 y dio las islas a su favorito José Nasí. Las Cícladas formaron parte de Grecia desde su independencia."
+  },
+  "history": {
+   "origen": "Marco Sanudo was a nephew of the doge Enrico Dandolo. He gathered some ships and several friends, and occupied the islands on his own account. He kept Naxos, Paros and Milos, and distributed the others: Andros went to Marino Dandolo.",
+   "gobierno": "The dukes were vassals of the Latin emperor and later of the princes of Achaea, and Venice protected them. The lords were Catholic, and the peasants Orthodox. In 1383, Francesco Crispo killed the duke and took his place.",
+   "desenlace": "The corsair Barbarossa forced the duke to pay tribute to the sultan in 1537. Selim II deposed him in 1566 and gave the islands to his favourite Joseph Nasi. The Cyclades were part of Greece from its independence."
+  },
+  "evolucion": [
+   {
+    "anio": 1207,
+    "texto": "Marco Sanudo conquista Naxos y reparte las islas entre sus compañeros.",
+    "text": "Marco Sanudo conquers Naxos and distributes the islands among his companions."
+   },
+   {
+    "anio": 1383,
+    "texto": "Francesco Crispo asesina al duque y funda una nueva dinastía.",
+    "text": "Francesco Crispo murders the duke and founds a new dynasty."
+   },
+   {
+    "anio": 1537,
+    "texto": "Barbarroja ataca las Cícladas, y el duque acepta pagar tributo al sultán.",
+    "text": "Barbarossa attacks the Cyclades, and the duke agrees to pay tribute to the sultan."
+   },
+   {
+    "anio": 1566,
+    "texto": "El sultán Selim II destituye al último duque de la familia Crispo.",
+    "text": "The sultan Selim II deposes the last duke of the Crispo family."
+   },
+   {
+    "anio": 1832,
+    "texto": "Las islas forman parte del nuevo reino de Grecia, ya independiente.",
+    "text": "The islands are part of the new kingdom of Greece, now independent."
+   }
+  ]
+ },
+ "Voivodatos de Valaquia": {
+  "conEnlace": [
+   "BELA4",
+   "CARLOS1"
+  ],
+  "resumen": "Antes de que existiera el principado de Valaquia, el país entre los Cárpatos y el Danubio estaba dividido entre varios jefes rumanos, los voivodas. Reconocían al rey de Hungría y sufrían a los mongoles. Basarab los reunió en el siglo XIV y derrotó a los húngaros.",
+  "summary": "Before the principality of Wallachia existed, the country between the Carpathians and the Danube was divided among several Romanian chiefs, the voivodes. They recognised the king of Hungary and suffered the Mongols. Basarab united them in the 14th century and defeated the Hungarians.",
+  "historia": {
+   "origen": "Los cumanos dominaron estas llanuras hasta la invasión de los mongoles. Un documento de Béla IV de Hungría, de 1247, menciona en ellas a dos voivodas rumanos, Litovoi y Seneslau, y a otros jefes menores.",
+   "gobierno": "Los voivodas mandaban a los guerreros, hacían justicia y cobraban tributos en ganado y en grano. Litovoi quiso librarse de Hungría hacia 1277 y murió luchando. Su hermano tuvo que pagar un rescate muy alto.",
+   "desenlace": "Basarab I unió los voivodatos a comienzos del siglo XIV. Carlos Roberto de Hungría quiso someterlo y cayó en una emboscada en las montañas, en 1330. Valaquia fue desde entonces un principado con sus propios soberanos."
+  },
+  "history": {
+   "origen": "The Cumans dominated these plains until the invasion of the Mongols. A document of Béla IV of Hungary, from 1247, mentions two Romanian voivodes there, Litovoi and Seneslau, and other lesser chiefs.",
+   "gobierno": "The voivodes commanded the warriors, administered justice and collected tribute in cattle and grain. Litovoi tried to free himself from Hungary around 1277 and died fighting. His brother had to pay a very high ransom.",
+   "desenlace": "Basarab I united the voivodates at the beginning of the 14th century. Charles Robert of Hungary tried to subdue him and fell into an ambush in the mountains, in 1330. From then on Wallachia was a principality with its own sovereigns."
+  },
+  "evolucion": [
+   {
+    "anio": 1241,
+    "texto": "Los mongoles invaden el país y acaban con el dominio de los cumanos.",
+    "text": "The Mongols invade the country and put an end to the rule of the Cumans."
+   },
+   {
+    "anio": 1247,
+    "texto": "Béla IV de Hungría menciona en un documento a los voivodas Litovoi y Seneslau.",
+    "text": "Béla IV of Hungary mentions the voivodes Litovoi and Seneslau in a document."
+   },
+   {
+    "anio": 1277,
+    "texto": "Litovoi muere por estos años al rebelarse contra el rey de Hungría.",
+    "text": "Litovoi dies around this time on rebelling against the king of Hungary."
+   },
+   {
+    "anio": 1330,
+    "texto": "Basarab I vence a Carlos Roberto de Hungría y asegura la independencia.",
+    "text": "Basarab I defeats Charles Robert of Hungary and secures independence."
+   }
+  ]
+ },
+ "Kanato de Ereván": {
+  "resumen": "El kanato de Ereván fue un Estado vasallo de Persia en la Armenia oriental. Lo gobernaban kanes musulmanes, y muchos de sus habitantes eran armenios cristianos. Los rusos asediaron la fortaleza varias veces y la tomaron en 1827. Al año siguiente, Persia les cedió el país.",
+  "summary": "The khanate of Erivan was a vassal state of Persia in eastern Armenia. It was ruled by Muslim khans, and many of its inhabitants were Christian Armenians. The Russians besieged the fortress several times and took it in 1827. The following year, Persia ceded the country to them.",
+  "historia": {
+   "origen": "Los otomanos y los persas se disputaron Ereván durante los siglos XVI y XVII. La ciudad quedó por fin en manos de Persia. Tras la muerte de Nader Sah, en 1747, sus gobernadores se hicieron casi independientes.",
+   "gobierno": "El kan gobernaba desde una gran fortaleza sobre el río Hrazdan. Pagó tributo, según la ocasión, a los persas o al rey de Georgia, Heraclio II. En el mismo territorio estaba Echmiadzin, la sede del jefe de la Iglesia armenia.",
+   "desenlace": "Los rusos fracasaron ante la fortaleza en 1804 y en 1808. El general Paskévich la conquistó en 1827. Por el tratado de Turkmenchay, Persia entregó el kanato, y muchos armenios de Persia se mudaron a él."
+  },
+  "history": {
+   "origen": "The Ottomans and the Persians disputed Yerevan during the 16th and 17th centuries. The city was finally left in Persian hands. After the death of Nader Shah, in 1747, its governors became almost independent.",
+   "gobierno": "The khan ruled from a great fortress above the river Hrazdan. He paid tribute, according to circumstances, to the Persians or to the king of Georgia, Heraclius II. In the same territory was Echmiadzin, the seat of the head of the Armenian Church.",
+   "desenlace": "The Russians failed before the fortress in 1804 and in 1808. General Paskevich conquered it in 1827. By the treaty of Turkmenchay, Persia handed over the khanate, and many Armenians from Persia moved to it."
+  },
+  "evolucion": [
+   {
+    "anio": 1747,
+    "texto": "Muere Nader Sah, y los kanes de Ereván se gobiernan casi solos.",
+    "text": "Nader Shah dies, and the khans of Erivan govern themselves almost alone."
+   },
+   {
+    "anio": 1804,
+    "texto": "Los rusos asedian Ereván por primera vez y tienen que retirarse.",
+    "text": "The Russians besiege Yerevan for the first time and have to withdraw."
+   },
+   {
+    "anio": 1827,
+    "texto": "El general ruso Iván Paskévich toma la fortaleza de Ereván.",
+    "text": "The Russian general Ivan Paskevich takes the fortress of Yerevan."
+   },
+   {
+    "anio": 1828,
+    "texto": "Persia cede el kanato a Rusia por el tratado de Turkmenchay.",
+    "text": "Persia cedes the khanate to Russia by the treaty of Turkmenchay."
+   }
+  ]
+ },
+ "Prusia · guerra de los Trece Años": {
+  "conEnlace": [
+   "CASI4"
+  ],
+  "resumen": "Entre 1454 y 1466, Prusia fue el campo de batalla de una guerra entre la Orden Teutónica y sus propios súbditos. Las ciudades y los nobles pidieron ayuda al rey de Polonia. La Orden perdió la mitad más rica del país y se hizo vasalla de los polacos.",
+  "summary": "Between 1454 and 1466, Prussia was the battlefield of a war between the Teutonic Order and its own subjects. The cities and the nobles asked the king of Poland for help. The Order lost the richer half of the country and became a vassal of the Poles.",
+  "historia": {
+   "origen": "La Orden quedó muy débil después de la derrota de Tannenberg, en 1410. Subió los impuestos para pagar sus deudas. Las ciudades y los nobles formaron en 1440 una liga, la Confederación Prusiana, para defender sus derechos.",
+   "gobierno": "En 1454, la liga expulsó a los caballeros de casi todas las fortalezas y ofreció el país a Casimiro IV de Polonia. La Orden ganó la batalla de Chojnice, pero no tenía dinero para pagar a sus soldados. Los suyos vendieron Marienburg al rey.",
+   "desenlace": "Danzig pagó buena parte de la guerra. La segunda paz de Toruń dio a Polonia el oeste, que se llamó Prusia Real. La Orden conservó el este, con capital en Königsberg, y su gran maestre tuvo que jurar fidelidad al rey."
+  },
+  "history": {
+   "origen": "The Order was left very weak after the defeat of Tannenberg, in 1410. It raised taxes to pay its debts. In 1440 the cities and the nobles formed a league, the Prussian Confederation, to defend their rights.",
+   "gobierno": "In 1454, the league drove the knights out of almost all the fortresses and offered the country to Casimir IV of Poland. The Order won the battle of Chojnice, but had no money to pay its soldiers. Its own men sold Marienburg to the king.",
+   "desenlace": "Danzig paid for much of the war. The second Peace of Toruń gave Poland the west, which was called Royal Prussia. The Order kept the east, with its capital at Königsberg, and its grand master had to swear loyalty to the king."
+  },
+  "evolucion": [
+   {
+    "anio": 1440,
+    "texto": "Las ciudades y los nobles crean la Confederación Prusiana contra la Orden.",
+    "text": "The cities and the nobles create the Prussian Confederation against the Order."
+   },
+   {
+    "anio": 1454,
+    "texto": "Los prusianos se rebelan y reconocen como señor al rey de Polonia.",
+    "text": "The Prussians rebel and recognise the king of Poland as their lord."
+   },
+   {
+    "anio": 1457,
+    "texto": "Los soldados de la Orden, sin paga, venden la fortaleza de Marienburg.",
+    "text": "The Order's soldiers, unpaid, sell the fortress of Marienburg."
+   },
+   {
+    "anio": 1466,
+    "texto": "La segunda paz de Toruń divide Prusia entre Polonia y la Orden.",
+    "text": "The second Peace of Toruń divides Prussia between Poland and the Order."
+   }
+  ]
+ },
+ "Principado de Múrom": {
+  "resumen": "Múrom, a orillas del Oká, es una de las ciudades más antiguas de Rusia. Desde finales del siglo XI tuvo un príncipe propio, de la familia de los príncipes de Chernígov. Los mongoles la saquearon varias veces, y Moscú la incorporó al final del siglo XIV.",
+  "summary": "Murom, on the banks of the Oka, is one of the oldest cities in Russia. From the end of the 11th century it had its own prince, of the family of the princes of Chernigov. The Mongols sacked it several times, and Moscow incorporated it at the end of the 14th century.",
+  "historia": {
+   "origen": "La ciudad debe su nombre a los múroma, un pueblo de lengua ugrofinesa que vivía en la región. Las crónicas la mencionan en 862. Era el puesto más avanzado de los rusos hacia el este, y comerciaba con los búlgaros del Volga.",
+   "gobierno": "Los príncipes de la familia de Chernígov gobernaron juntos Múrom y Riazán, hasta que las separaron en el siglo XII. La ciudad es famosa por sus leyendas, como la del gigante Iliá de Múrom y la de los santos Pedro y Fevronia.",
+   "desenlace": "Las invasiones de los mongoles la dejaron desierta durante un tiempo. En el siglo XIV la reconstruyó el príncipe Yuri Yaroslávich. Basilio I de Moscú compró a la Horda de Oro el derecho a gobernarla."
+  },
+  "history": {
+   "origen": "The city owes its name to the Muroma, a people of Finno-Ugric language who lived in the region. The chronicles mention it in 862. It was the Russians' furthest outpost towards the east, and it traded with the Volga Bulgars.",
+   "gobierno": "The princes of the family of Chernigov ruled Murom and Ryazan together, until they separated them in the 12th century. The city is famous for its legends, such as that of the giant Ilya of Murom and that of Saints Peter and Fevronia.",
+   "desenlace": "The Mongol invasions left it deserted for a time. In the 14th century it was rebuilt by Prince Yuri Yaroslavich. Vasily I of Moscow bought the right to rule it from the Golden Horde."
+  },
+  "evolucion": [
+   {
+    "anio": 862,
+    "texto": "Las crónicas rusas mencionan por primera vez la ciudad de Múrom.",
+    "text": "The Russian chronicles mention the city of Murom for the first time."
+   },
+   {
+    "anio": 1097,
+    "texto": "Los príncipes rusos se reparten las tierras, y Múrom tiene el suyo propio.",
+    "text": "The Russian princes divide the lands, and Murom has one of its own."
+   },
+   {
+    "anio": 1239,
+    "texto": "Los mongoles incendian Múrom en su segunda campaña contra los rusos.",
+    "text": "The Mongols burn Murom in their second campaign against the Russians."
+   },
+   {
+    "anio": 1392,
+    "texto": "Basilio I de Moscú consigue de la Horda de Oro el gobierno de Múrom.",
+    "text": "Vasily I of Moscow obtains the government of Murom from the Golden Horde."
+   }
+  ]
+ },
+ "Obispado de Urgell": {
+  "resumen": "Los obispos de Urgell, en el Pirineo catalán, fueron señores de varios valles, entre ellos Andorra. En 1278 acordaron con el conde de Foix compartir ese señorío. El pacto sigue vigente: el obispo es hoy copríncipe de Andorra, junto con el presidente de Francia.",
+  "summary": "The bishops of Urgell, in the Catalan Pyrenees, were lords of several valleys, among them Andorra. In 1278 they agreed with the count of Foix to share that lordship. The pact is still in force: the bishop is today co-prince of Andorra, together with the president of France.",
+  "historia": {
+   "origen": "El obispado existía ya en el siglo VI. Sobrevivió a la conquista musulmana. A finales del siglo VIII, el obispo Félix defendió una doctrina que Carlomagno hizo condenar, y fue depuesto.",
+   "gobierno": "Los condes de Urgell dieron a los obispos sus tierras en Andorra. Como necesitaban protección, los obispos las encomendaron a unos señores vecinos, y los derechos llegaron por herencia a los condes de Foix.",
+   "desenlace": "Después de muchas guerras, dos acuerdos fijaron en 1278 y 1288 un señorío compartido. Los derechos del conde de Foix pasaron a los reyes de Francia. El obispo tuvo también el gobierno de la ciudad de La Seu hasta el siglo XIX."
+  },
+  "history": {
+   "origen": "The bishopric already existed in the 6th century. It survived the Muslim conquest. At the end of the 8th century, Bishop Felix defended a doctrine that Charlemagne had condemned, and he was deposed.",
+   "gobierno": "The counts of Urgell gave the bishops their lands in Andorra. As they needed protection, the bishops entrusted them to some neighbouring lords, and the rights came by inheritance to the counts of Foix.",
+   "desenlace": "After many wars, two agreements in 1278 and 1288 established a shared lordship. The rights of the count of Foix passed to the kings of France. The bishop also held the government of the town of La Seu until the 19th century."
+  },
+  "evolucion": [
+   {
+    "anio": 527,
+    "texto": "El obispo Justo de Urgell asiste a un concilio reunido en Toledo.",
+    "text": "Bishop Justus of Urgell attends a council meeting in Toledo."
+   },
+   {
+    "anio": 799,
+    "texto": "El obispo Félix es depuesto por su doctrina y confinado en Lyon.",
+    "text": "Bishop Felix is deposed for his doctrine and confined in Lyon."
+   },
+   {
+    "anio": 1278,
+    "texto": "El obispo y el conde de Foix acuerdan compartir el señorío de Andorra.",
+    "text": "The bishop and the count of Foix agree to share the lordship of Andorra."
+   },
+   {
+    "anio": 1288,
+    "texto": "Un segundo acuerdo completa el reparto de los derechos sobre Andorra.",
+    "text": "A second agreement completes the division of the rights over Andorra."
+   },
+   {
+    "anio": 1993,
+    "texto": "Andorra aprueba su constitución y mantiene al obispo como copríncipe.",
+    "text": "Andorra approves its constitution and keeps the bishop as co-prince."
+   }
+  ]
+ }
+}
