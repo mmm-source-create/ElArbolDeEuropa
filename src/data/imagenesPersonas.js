@@ -1,5 +1,6 @@
 import {PORTRAITS_V11} from './imagenesPersonasV11.js';
 import {PORTRAITS_V11B} from './imagenesPersonasV11b.js';
+import {PORTRAITS_V12} from './imagenesPersonasV12.js';
 import {PORTRAITS_PRE_V10} from './imagenesPersonasPreV10.js';
 import {PORTRAITS_MATEJKO} from './imagenesPersonasMatejko.js';
 import {PORTRAITS_830} from './imagenesPersonas830.js';
@@ -746,7 +747,7 @@ export const IMAGENES_PERSONAS = {
     fecha: "s. XVI",
     institucion: "Wikipedia / Wikimedia",
     fuente: "Wikipedia",
-    fuenteUrl: "https://es.wikipedia.org/wiki/Archivo:Cesare_Borgia,_Duke_of_Valentinois.jpg",
+    fuenteUrl: "https://commons.wikimedia.org/wiki/File:Cesare_Borgia,_Duke_of_Valentinois.jpg",
     derechos: "Dominio público · PDM 1.0",
     derechosUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
   },
@@ -970,7 +971,7 @@ export const IMAGENES_PERSONAS = {
     fecha: "s. XVI",
     institucion: "Google Art Project / Wikimedia",
     fuente: "Wikipedia",
-    fuenteUrl: "https://es.wikipedia.org/wiki/Archivo:Hans_Holbein,_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg",
+    fuenteUrl: "https://commons.wikimedia.org/wiki/File:Hans_Holbein,_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg",
     derechos: "Dominio público · PDM 1.0",
     derechosUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
   },
@@ -1018,7 +1019,7 @@ export const IMAGENES_PERSONAS = {
     fecha: "s. XVI",
     institucion: "Wikipedia / Wikimedia",
     fuente: "Wikipedia",
-    fuenteUrl: "https://es.wikipedia.org/wiki/Thomas_Cranmer#/media/Archivo:Thomas_Cranmer_by_Gerlach_Flicke.jpg",
+    fuenteUrl: "https://commons.wikimedia.org/wiki/File:Thomas_Cranmer_by_Gerlach_Flicke.jpg",
     derechos: "Dominio público · PDM 1.0",
     derechosUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
   },
@@ -3162,6 +3163,7 @@ export const IMAGENES_PERSONAS = {
  ...PORTRAITS_PRE_V10,
  ...PORTRAITS_V11,
  ...PORTRAITS_V11B,
+ ...PORTRAITS_V12,
  ...PORTRAITS_MATEJKO,
  ...PORTRAITS_994,
 };

@@ -111,9 +111,6 @@ export const MONARCAS_MODERNOS = Object.freeze({
   "JOSE2HRE": {
     "resumen": "Emperador Habsburgo asociado al despotismo ilustrado. Intentó modernizar profundamente la administración, la Iglesia y la sociedad de sus territorios mediante un programa reformista muy ambicioso."
   },
-  "CARLOS7HRE": {
-    "resumen": "Elector de Baviera elegido emperador durante la Guerra de Sucesión austríaca. Su elección rompió por unos años la larga continuidad de los Habsburgo en la dignidad imperial."
-  },
   "LUIS15FRA": {
     "resumen": "Rey de Francia durante gran parte del siglo XVIII. Su reinado combinó prestigio cortesano, guerras costosas y crecientes problemas fiscales y políticos que heredaría la monarquía posterior."
   },
