@@ -29,3 +29,12 @@ test('the English cards keep their nicknames', () => {
   assert.equal(V607_PROFILES.OTONAUST.nickname, 'the Merry');
   assert(V607_PROFILES.GIOVBANDENERE.aliases.includes('Giovanni dalle Bande Nere'));
 });
+
+test('the client bundle keeps only the Spanish chapters of the batches', async () => {
+  const {stripEnglishChapters} = await import('../vite.config.js');
+  const light = JSON.parse(stripEnglishChapters(JSON.stringify(FICHAS)));
+  for (const [id, f] of Object.entries(FICHAS)) {
+    assert.deepEqual(light[id].parts, f.parts.map(p => [p[0], '', p[2], '']), id);
+    assert.equal(light[id].summary, f.summary, id);
+  }
+});
