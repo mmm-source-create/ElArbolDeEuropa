@@ -62,9 +62,10 @@ export function originalPreservationMap(retained,year,corrections=preservationCo
 }
 
 // Later reviews elsewhere (germany-completion-later-reviews.json) leave out
-// exactly their own cells; the rest must match the map before them.
+// exactly their own cells, plus those a later correction moved to another review
+// (correctedIds); the rest must match the map before them.
 export function auditGermanyCompletion(data, review, geography, baseline, later=null) {
-  const laterIds = later ? [...new Set(later.reviews.flatMap(key => data[key]?.scope.ids || []))].sort() : [];
+  const laterIds = later ? [...new Set([...later.reviews.flatMap(key => data[key]?.scope.ids || []), ...(later.correctedIds || [])])].sort() : [];
   if(later && (later.schema!==1 || JSON.stringify([...later.ids].sort())!==JSON.stringify(laterIds)))
     throw Error('Later review exclusions do not match the scope of the later reviews');
   const before = validateGermanyCompletion(review,geography,baseline);

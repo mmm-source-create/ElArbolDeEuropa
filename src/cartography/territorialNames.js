@@ -77,6 +77,8 @@ export const EDITORIAL_ALIASES = Object.freeze({
   'Valaquia · comarcas interiores': 'Principado de Valaquia',
   'Moldavia · valles interiores orientales': 'Principado de Moldavia',
   'Istria veneciana': 'Venecia',
+  'Nápoles · Salento en 1799': 'Nápoles',
+  'República Partenopea · Salento en 1799': 'República Partenopea',
   'Istria bajo administración austríaca': 'Austria',
   'Reino de Suecia': 'Suecia',
   'Reino de Gran Bretaña': 'Gran Bretaña',

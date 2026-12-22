@@ -4,6 +4,8 @@ export function referenceGapJurisdictions(names, territory) {
   const supplement = territory === 'Noruega' ? 'Islandia bajo la Corona noruega'
     : territory === 'Austria' ? 'Istria bajo administración austríaca'
     : territory === 'Moldavia' ? 'Moldavia · comarcas meridionales'
+    : territory === 'Nápoles' ? 'Nápoles · Salento en 1799'
+    : territory === 'República Partenopea' ? 'República Partenopea · Salento en 1799'
     : ['Venecia', 'República de Venecia'].includes(territory) ? 'Istria veneciana' : null;
   return supplement ? [...new Set([...names, supplement])] : names;
 }

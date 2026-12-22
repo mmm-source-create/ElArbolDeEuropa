@@ -32,7 +32,7 @@ test('English URLs built from mistranslated names use the reviewed name, and the
 test('historical unions of territories have hand-made English texts shown on the English pages', () => {
   assert.equal(ENGLISH_UNION_TEXTS['Castilla y Aragón: una monarquía compuesta'], 'Castile and Aragon: a composite monarchy');
   assert.equal(Object.keys(ENGLISH_UNION_TEXTS).length, 94);
-  assert.match(read('src/features/english/EnglishEntity.jsx'), /Unions and separations/);
+  assert.match(read('src/features/english/EnglishTerritory.jsx'), /Unions and separations/);
 });
 
 test('Medieval Lands also identifies people with one sure year through a parent’s children list', () => {

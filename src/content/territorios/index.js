@@ -18,6 +18,7 @@ import r4 from "./europa-oriental.js";
 import r5 from "./islas-norte.js";
 import bosniaHum from './bosnia-hum.js';
 import {KAZAKH_KHANATE_HISTORY} from './kanatoKazajo.js';
+import {FICHAS_TERRITORIOS} from './fichas.js';
 const historiaAnterior = {...r0,...r1,...r2,...r3,...r4,...r5,...fronteras,...ampliacion,...casas,...paisesBajos,...escandinavia,...alpes};
 // Conserva los hitos anteriores. Una revisión del mismo año sustituye solo ese hito.
 const ampliacionAdriatica = Object.fromEntries(Object.entries({...TERRITORIOS_ADRIATICO,Transilvania:TRANSILVANIA_ADRIATICO}).map(([nombre,historia])=>{
@@ -31,6 +32,8 @@ const reviewedGermanSwiss = Object.fromEntries(Object.entries(germanSwiss).map((
   for (const event of entry.evolucion) events.set(event.anio,event);
   return [name,{...previous[name],...entry,evolucion:[...events.values()].sort((a,b) => a.anio-b.anio)}];
 }));
-export const HISTORIA_TERRITORIOS = Object.freeze({...Object.fromEntries(SILESIAN_DUCHIES.map(d=>[d.name,{resumen:d.note,evolucion:[]} ])),...previous,...reviewedGermanSwiss,...germanyCompletion,'Galicia-Volinia':GALICIA_VOLHYNIA_6311,'Consulado de Aviñón':AVIGNON_642,'Kanato kazajo':KAZAKH_KHANATE_HISTORY});
+export const HISTORIA_TERRITORIOS = Object.freeze({...Object.fromEntries(SILESIAN_DUCHIES.map(d=>[d.name,{resumen:d.note,evolucion:[]} ])),...previous,...reviewedGermanSwiss,...germanyCompletion,'Galicia-Volinia':GALICIA_VOLHYNIA_6311,'Consulado de Aviñón':AVIGNON_642,'Kanato kazajo':KAZAKH_KHANATE_HISTORY,
+  // V12: reviewed cards replace the earlier summary and milestones.
+  ...Object.fromEntries(Object.entries(FICHAS_TERRITORIOS).map(([nombre,f])=>[nombre,{resumen:f.resumen,...(f.sinEnlace?{sinEnlace:f.sinEnlace}:{}),historia:f.historia,evolucion:f.evolucion.map(({anio,texto})=>({anio,texto}))}]))});
 
 export { FUENTES_TERRITORIOS } from "../sources.js";
