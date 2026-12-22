@@ -59,9 +59,6 @@ export const SUCESIONES_V27 = {
   "ROB1ART": {
     "resumen": "Hermano de Luis IX, participó en la cruzada de Egipto. Murió en Mansura tras una ofensiva que dejó a las fuerzas francesas en una situación muy comprometida."
   },
-  "WEN4LUX": {
-    "resumen": "Fue rey de Bohemia y rey de Romanos, aunque los electores lo depusieron de este segundo cargo. Las tensiones religiosas y políticas de su época precedieron a las guerras husitas."
-  },
   "CARLOSVAL": {
     "resumen": "Aunque nunca llegó a reinar, acumuló proyectos dinásticos y una considerable influencia en la corte francesa. Su hijo Felipe VI inauguró la dinastía Valois."
   },
@@ -122,9 +119,6 @@ export const SUCESIONES_V27 = {
   "JUAN2CAST": {
     "resumen": "Su largo reinado estuvo marcado por la influencia de Álvaro de Luna y por las disputas con la alta nobleza. Fue padre de Enrique IV y de Isabel la Católica."
   },
-  "FEL2BORG": {
-    "resumen": "Recibió el ducado de Borgoña de su padre, Juan II de Francia. Su matrimonio con Margarita de Flandes sentó las bases de la expansión borgoñona en los Países Bajos."
-  },
   "JUAN1PORT": {
     "resumen": "La victoria de Aljubarrota aseguró su corona y fundó la dinastía de Avís. La conquista de Ceuta durante su reinado abrió una nueva etapa de expansión portuguesa."
   },
@@ -160,9 +154,6 @@ export const SUCESIONES_V27 = {
   },
   "CRISTIAN2DIN": {
     "resumen": "Intentó reforzar el poder regio en los reinos escandinavos. El baño de sangre de Estocolmo intensificó la resistencia sueca y contribuyó a la ruptura de la unión."
-  },
-  "PEDRO4ARAG": {
-    "resumen": "Reintegró Mallorca en sus dominios y combatió a Pedro I de Castilla. Su reinado reforzó el ceremonial regio y dejó una importante crónica autobiográfica."
   },
   "CARLOS3NAVAR": {
     "resumen": "Favoreció la estabilidad interna y el desarrollo de la corte navarra en Olite. El Privilegio de la Unión puso fin a la división institucional de los burgos de Pamplona."
@@ -340,9 +331,6 @@ export const SUCESIONES_V27 = {
   },
   "JUAN3SUECIA": {
     "resumen": "Depuso a su hermano Erico XIV y buscó una política religiosa intermedia. Su matrimonio con Catalina Jagellón enlazó a los Vasa con la sucesión polaca."
-  },
-  "LUIS2HUN": {
-    "resumen": "Murió en la derrota de Mohács frente a Solimán el Magnífico. Su muerte abrió la competencia entre Fernando de Habsburgo y Juan de Zápolya por la corona húngara."
   },
   "STAN2PONIAT": {
     "resumen": "Intentó reformar la Mancomunidad polaco-lituana en medio de fuertes presiones exteriores. Las particiones y la derrota de los proyectos constitucionales acabaron con su monarquía."
