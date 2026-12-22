@@ -9,8 +9,8 @@
  "JUAN1BRAND": {
   "madre": "MATILDELANDSBERG",
   "conyuges": [
-   "JUTTASAJBRAND",
-   "SOFIADENBRAND"
+   "SOFIADENBRAND",
+   "JUTTASAJBRAND"
   ]
  },
  "OTTO3BRAND": {
@@ -76,5 +76,60 @@
  },
  "BORSOESTE": {
   "madre": "STELLATOLOMEI"
+ },
+ "ORHANOSM": {
+  "padre": "OSMAN1OSM",
+  "conyuges": [
+   "NILUFEROSM"
+  ]
+ },
+ "MURAD1OSM": {
+  "padre": "ORHANOSM",
+  "madre": "NILUFEROSM",
+  "conyuges": [
+   "GULCICEKOSM"
+  ]
+ },
+ "BAYEZID1OSM": {
+  "madre": "GULCICEKOSM"
+ },
+ "MEHMED1OSM": {
+  "padre": "BAYEZID1OSM"
+ },
+ "MURAD2OSM": {
+  "padre": "MEHMED1OSM",
+  "conyuges": [
+   "HUMAHATUNOSM"
+  ]
+ },
+ "MEHMED2OSM": {
+  "madre": "HUMAHATUNOSM"
+ },
+ "MATIAS1HUN": {
+  "padre": "JUANHUNYADI",
+  "madre": "ERZSEBETSZILAGYI"
+ },
+ "JORGEPODE": {
+  "padre": "VIKTORINKUNSTAT",
+  "madre": "ANNAWARTENBERG"
+ },
+ "HAAKON3NOR": {
+  "padre": "SVERRERENOR",
+  "muer": 1204,
+  "amantes": [
+   "INGAVARTEIG"
+  ]
+ },
+ "HAAKON4NOR": {
+  "padre": "HAAKON3NOR",
+  "madre": "INGAVARTEIG"
+ },
+ "VASILI4RUS": {
+  "padre": "IVANSHUISKI",
+  "madre": "MARTASHUISKAIA"
+ },
+ "CARLOS8SUE": {
+  "padre": "KNUTTORDSSONBONDE",
+  "madre": "MARGARETAKARLSDOTTER"
  }
 }

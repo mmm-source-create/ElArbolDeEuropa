@@ -324,6 +324,240 @@
    }
   ]
  },
+ "person:NILUFEROSM:spouse:ORHANOSM": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Turks",
+    "url": "https://fmg.ac/Projects/MedLands/TURKS.htm",
+    "locator": "MedLands: «m secondly (1299) ---, daughter of an Akritic chieftain in Greece. She was known as NILÜFER [Water-lily].»",
+    "locatorEn": "MedLands: “m secondly (1299) ---, daughter of an Akritic chieftain in Greece. She was known as NILÜFER [Water-lily].”"
+   }
+  ]
+ },
+ "person:GULCICEKOSM:spouse:MURAD1OSM": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Turks",
+    "url": "https://fmg.ac/Projects/MedLands/TURKS.htm",
+    "locator": "MedLands: «m firstly (1359) ---, a Greek slave. Known as GÜLCHICHEK [Rose flower].»",
+    "locatorEn": "MedLands: “m firstly (1359) ---, a Greek slave. Known as GÜLCHICHEK [Rose flower].”"
+   }
+  ]
+ },
+ "person:HUMAHATUNOSM:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Turks",
+    "url": "https://fmg.ac/Projects/MedLands/TURKS.htm",
+    "locator": "MedLands: «m fourthly HÜMA Hatun , a slave girl (-Sep 1449, bur Bursa). Freely suggests that she was probably a Greek of humble birth»",
+    "locatorEn": "MedLands: “m fourthly HÜMA Hatun , a slave girl (-Sep 1449, bur Bursa). Freely suggests that she was probably a Greek of humble birth”"
+   }
+  ]
+ },
+ "person:HUMAHATUNOSM:spouse:MURAD2OSM": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Turks",
+    "url": "https://fmg.ac/Projects/MedLands/TURKS.htm",
+    "locator": "MedLands: «m fourthly HÜMA Hatun , a slave girl (-Sep 1449, bur Bursa). Freely suggests that she was probably a Greek of humble birth»",
+    "locatorEn": "MedLands: “m fourthly HÜMA Hatun , a slave girl (-Sep 1449, bur Bursa). Freely suggests that she was probably a Greek of humble birth”"
+   }
+  ]
+ },
+ "person:JUANHUNYADI:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungary",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «JÁNOS Hunyadi (1407-Semlin 11 Aug 1456» … «Voivoda of Transylvania [Erdelyi vajda], where he built the fortress of Vajdahunyad» … «He was appointed regent on the accession of King László V in 1444, assuming the title Governor in 1446» … «He won a major victory against the Ottomans defending Beograd 22 Jul 1456, but shortly after died of plague»",
+    "locatorEn": "MedLands: “JÁNOS Hunyadi (1407-Semlin 11 Aug 1456” … “Voivoda of Transylvania [Erdelyi vajda], where he built the fortress of Vajdahunyad” … “He was appointed regent on the accession of King László V in 1444, assuming the title Governor in 1446” … “He won a major victory against the Ottomans defending Beograd 22 Jul 1456, but shortly after died of plague”"
+   }
+  ]
+ },
+ "person:JUANHUNYADI:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungary",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «JÁNOS Hunyadi (1407-Semlin 11 Aug 1456» … «Voivoda of Transylvania [Erdelyi vajda], where he built the fortress of Vajdahunyad» … «He was appointed regent on the accession of King László V in 1444, assuming the title Governor in 1446» … «He won a major victory against the Ottomans defending Beograd 22 Jul 1456, but shortly after died of plague»",
+    "locatorEn": "MedLands: “JÁNOS Hunyadi (1407-Semlin 11 Aug 1456” … “Voivoda of Transylvania [Erdelyi vajda], where he built the fortress of Vajdahunyad” … “He was appointed regent on the accession of King László V in 1444, assuming the title Governor in 1446” … “He won a major victory against the Ottomans defending Beograd 22 Jul 1456, but shortly after died of plague”"
+   }
+  ]
+ },
+ "person:JUANHUNYADI:spouse:ERZSEBETSZILAGYI": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungary",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «m ERSZÉBET Szilágyi de Horogszeg, daughter of --- Szilágyi de Horogszeg & his wife --- (-1484).» … «at a council of nobles convened by his maternal uncle Mihály Szilágyi at the Rákos meadow»",
+    "locatorEn": "MedLands: “m ERSZÉBET Szilágyi de Horogszeg, daughter of --- Szilágyi de Horogszeg & his wife --- (-1484).” … “at a council of nobles convened by his maternal uncle Mihály Szilágyi at the Rákos meadow”"
+   }
+  ]
+ },
+ "person:ERZSEBETSZILAGYI:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungary",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «m ERSZÉBET Szilágyi de Horogszeg, daughter of --- Szilágyi de Horogszeg & his wife --- (-1484).» … «at a council of nobles convened by his maternal uncle Mihály Szilágyi at the Rákos meadow»",
+    "locatorEn": "MedLands: “m ERSZÉBET Szilágyi de Horogszeg, daughter of --- Szilágyi de Horogszeg & his wife --- (-1484).” … “at a council of nobles convened by his maternal uncle Mihály Szilágyi at the Rákos meadow”"
+   }
+  ]
+ },
+ "person:ERZSEBETSZILAGYI:spouse:JUANHUNYADI": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungary",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «m ERSZÉBET Szilágyi de Horogszeg, daughter of --- Szilágyi de Horogszeg & his wife --- (-1484).» … «at a council of nobles convened by his maternal uncle Mihály Szilágyi at the Rákos meadow»",
+    "locatorEn": "MedLands: “m ERSZÉBET Szilágyi de Horogszeg, daughter of --- Szilágyi de Horogszeg & his wife --- (-1484).” … “at a council of nobles convened by his maternal uncle Mihály Szilágyi at the Rákos meadow”"
+   }
+  ]
+ },
+ "person:VIKTORINKUNSTAT:spouse:ANNAWARTENBERG": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "MedLands: «JIŘI [Georg] [von Podiebrad], son of VIKTORYN [Vitek] von Kunštát & his wife Anna von Wartenberg [Wartemberk]»",
+    "locatorEn": "MedLands: “JIŘI [Georg] [von Podiebrad], son of VIKTORYN [Vitek] von Kunštát & his wife Anna von Wartenberg [Wartemberk]”"
+   }
+  ]
+ },
+ "person:ANNAWARTENBERG:spouse:VIKTORINKUNSTAT": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "MedLands: «JIŘI [Georg] [von Podiebrad], son of VIKTORYN [Vitek] von Kunštát & his wife Anna von Wartenberg [Wartemberk]»",
+    "locatorEn": "MedLands: “JIŘI [Georg] [von Podiebrad], son of VIKTORYN [Vitek] von Kunštát & his wife Anna von Wartenberg [Wartemberk]”"
+   }
+  ]
+ },
+ "person:INGAVARTEIG:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Norway",
+    "url": "https://fmg.ac/Projects/MedLands/NORWAY.htm",
+    "locator": "MedLands: «Mistress (1) : INGE from Varteig (-1235).» … «The Icelandic Annals record that \" Inga mater Haquini regis \" carried hot iron (\" ferrum candens gessit \") in 1218» … «The Icelandic Annals record the death in 1235 of \" Inga mater Haqvini regis \"»",
+    "locatorEn": "MedLands: “Mistress (1) : INGE from Varteig (-1235).” … “The Icelandic Annals record that \" Inga mater Haquini regis \" carried hot iron (\" ferrum candens gessit \") in 1218” … “The Icelandic Annals record the death in 1235 of \" Inga mater Haqvini regis \"”"
+   }
+  ]
+ },
+ "person:SWINISLAWAPOM:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Pomerania",
+    "url": "https://fmg.ac/Projects/MedLands/POMERANIA.htm",
+    "locator": "MedLands: «m SWINISLAWA , daughter of --- (-4 Sep 1228/29). Her marriage is confirmed by the charter dated to [1220] under which her son \" Swantopolcus princeps de Gdanizo \" confirmed donations to Kloster Oliva, witnessed by \" …mater mea Svinizlaua, uxor mea Eufrosina… \"» … «Mestwin & his wife had eight children: a) SWANTOPOLK [I] (-10 Jan 1266)»",
+    "locatorEn": "MedLands: “m SWINISLAWA , daughter of --- (-4 Sep 1228/29). Her marriage is confirmed by the charter dated to [1220] under which her son \" Swantopolcus princeps de Gdanizo \" confirmed donations to Kloster Oliva, witnessed by \" …mater mea Svinizlaua, uxor mea Eufrosina… \"” … “Mestwin & his wife had eight children: a) SWANTOPOLK [I] (-10 Jan 1266)”"
+   }
+  ]
+ },
+ "person:SWINISLAWAPOM:spouse:MESTWIN1POM": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Pomerania",
+    "url": "https://fmg.ac/Projects/MedLands/POMERANIA.htm",
+    "locator": "MedLands: «m SWINISLAWA , daughter of --- (-4 Sep 1228/29). Her marriage is confirmed by the charter dated to [1220] under which her son \" Swantopolcus princeps de Gdanizo \" confirmed donations to Kloster Oliva, witnessed by \" …mater mea Svinizlaua, uxor mea Eufrosina… \"» … «Mestwin & his wife had eight children: a) SWANTOPOLK [I] (-10 Jan 1266)»",
+    "locatorEn": "MedLands: “m SWINISLAWA , daughter of --- (-4 Sep 1228/29). Her marriage is confirmed by the charter dated to [1220] under which her son \" Swantopolcus princeps de Gdanizo \" confirmed donations to Kloster Oliva, witnessed by \" …mater mea Svinizlaua, uxor mea Eufrosina… \"” … “Mestwin & his wife had eight children: a) SWANTOPOLK [I] (-10 Jan 1266)”"
+   }
+  ]
+ },
+ "person:IVANSHUISKI:spouse:MARTASHUISKAIA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «VASILY Ivanovich Shuisky , son of IVAN Andreievich Shuisky & his wife Marta Feodorovna (1553-in prison in Poland 22 Sep 1612)»",
+    "locatorEn": "MedLands: “VASILY Ivanovich Shuisky , son of IVAN Andreievich Shuisky & his wife Marta Feodorovna (1553-in prison in Poland 22 Sep 1612)”"
+   }
+  ]
+ },
+ "person:MARTASHUISKAIA:spouse:IVANSHUISKI": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «VASILY Ivanovich Shuisky , son of IVAN Andreievich Shuisky & his wife Marta Feodorovna (1553-in prison in Poland 22 Sep 1612)»",
+    "locatorEn": "MedLands: “VASILY Ivanovich Shuisky , son of IVAN Andreievich Shuisky & his wife Marta Feodorovna (1553-in prison in Poland 22 Sep 1612)”"
+   }
+  ]
+ },
+ "person:KNUTTORDSSONBONDE:spouse:MARGARETAKARLSDOTTER": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sweden",
+    "url": "https://fmg.ac/Projects/MedLands/SWEDEN.htm",
+    "locator": "MedLands: «KARL Knutsson , son of KNUT Tordsson Bonde, lord of Tullgam, castellan of Turku (Finland) & his wife Margareta Karlsdotter av Tofta heiress of Fogelvik, Ekholmen, Tofta ([Finland?] Oct [1408/09]-Stockholm royal castle 15 May 1470)»",
+    "locatorEn": "MedLands: “KARL Knutsson , son of KNUT Tordsson Bonde, lord of Tullgam, castellan of Turku (Finland) & his wife Margareta Karlsdotter av Tofta heiress of Fogelvik, Ekholmen, Tofta ([Finland?] Oct [1408/09]-Stockholm royal castle 15 May 1470)”"
+   }
+  ]
+ },
+ "person:MARGARETAKARLSDOTTER:spouse:KNUTTORDSSONBONDE": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sweden",
+    "url": "https://fmg.ac/Projects/MedLands/SWEDEN.htm",
+    "locator": "MedLands: «KARL Knutsson , son of KNUT Tordsson Bonde, lord of Tullgam, castellan of Turku (Finland) & his wife Margareta Karlsdotter av Tofta heiress of Fogelvik, Ekholmen, Tofta ([Finland?] Oct [1408/09]-Stockholm royal castle 15 May 1470)»",
+    "locatorEn": "MedLands: “KARL Knutsson , son of KNUT Tordsson Bonde, lord of Tullgam, castellan of Turku (Finland) & his wife Margareta Karlsdotter av Tofta heiress of Fogelvik, Ekholmen, Tofta ([Finland?] Oct [1408/09]-Stockholm royal castle 15 May 1470)”"
+   }
+  ]
+ },
  "person:ALB2BRAND:father": {
   "reviewedAt": "2026-12-22",
   "editor": "El Árbol de Europa",
@@ -646,6 +880,318 @@
     "url": "https://www.treccani.it/enciclopedia/borso-d-este-duca-di-modena-reggio-e-ferrara_%28Dizionario-Biografico%29/",
     "locator": "«Nacque a Ferrara il 24 ag. 1413 dal marchese Niccolò III d'Este e da Stella dei Tolomei dell'Assassino, madre, oltre che di B., di Lionello e di Ugo.»",
     "locatorEn": "“Nacque a Ferrara il 24 ag. 1413 dal marchese Niccolò III d'Este e da Stella dei Tolomei dell'Assassino, madre, oltre che di B., di Lionello e di Ugo.”"
+   }
+  ]
+ },
+ "person:ORHANOSM:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Turks",
+    "url": "https://fmg.ac/Projects/MedLands/TURKS.htm",
+    "locator": "MedLands: «ORKHAN , son of Sultan OTHMAN I (-Bursa Mar 1362, bur Bursa)»",
+    "locatorEn": "MedLands: “ORKHAN , son of Sultan OTHMAN I (-Bursa Mar 1362, bur Bursa)”"
+   }
+  ]
+ },
+ "person:ORHANOSM:spouse:NILUFEROSM": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Turks",
+    "url": "https://fmg.ac/Projects/MedLands/TURKS.htm",
+    "locator": "MedLands: «m secondly (1299) ---, daughter of an Akritic chieftain in Greece. She was known as NILÜFER [Water-lily].»",
+    "locatorEn": "MedLands: “m secondly (1299) ---, daughter of an Akritic chieftain in Greece. She was known as NILÜFER [Water-lily].”"
+   }
+  ]
+ },
+ "person:MURAD1OSM:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Turks",
+    "url": "https://fmg.ac/Projects/MedLands/TURKS.htm",
+    "locator": "MedLands: «MURAD , son of Sultan ORKHAN & his second wife Nilüfer (Sogut Mar 1326-murdered Kosovo 15 Jun 1389, bur Borsa)»",
+    "locatorEn": "MedLands: “MURAD , son of Sultan ORKHAN & his second wife Nilüfer (Sogut Mar 1326-murdered Kosovo 15 Jun 1389, bur Borsa)”"
+   }
+  ]
+ },
+ "person:MURAD1OSM:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Turks",
+    "url": "https://fmg.ac/Projects/MedLands/TURKS.htm",
+    "locator": "MedLands: «MURAD , son of Sultan ORKHAN & his second wife Nilüfer (Sogut Mar 1326-murdered Kosovo 15 Jun 1389, bur Borsa)»",
+    "locatorEn": "MedLands: “MURAD , son of Sultan ORKHAN & his second wife Nilüfer (Sogut Mar 1326-murdered Kosovo 15 Jun 1389, bur Borsa)”"
+   }
+  ]
+ },
+ "person:MURAD1OSM:spouse:GULCICEKOSM": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Turks",
+    "url": "https://fmg.ac/Projects/MedLands/TURKS.htm",
+    "locator": "MedLands: «m firstly (1359) ---, a Greek slave. Known as GÜLCHICHEK [Rose flower].»",
+    "locatorEn": "MedLands: “m firstly (1359) ---, a Greek slave. Known as GÜLCHICHEK [Rose flower].”"
+   }
+  ]
+ },
+ "person:BAYEZID1OSM:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Turks",
+    "url": "https://fmg.ac/Projects/MedLands/TURKS.htm",
+    "locator": "MedLands: «BAYEZID , son of Sultan MURAD I & his first wife Gülchichek (Bursa 1360-Akshahir 9 Mar 1403, bur Brusa Mausoleum)»",
+    "locatorEn": "MedLands: “BAYEZID , son of Sultan MURAD I & his first wife Gülchichek (Bursa 1360-Akshahir 9 Mar 1403, bur Brusa Mausoleum)”"
+   }
+  ]
+ },
+ "person:MEHMED1OSM:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Turks",
+    "url": "https://fmg.ac/Projects/MedLands/TURKS.htm",
+    "locator": "MedLands: «MOHAMMED , son of Sultan BAYEZID & --- (Adrianople 1382-Adrianople Dec 1421, bur Yeshil Turbe, Bursa)»",
+    "locatorEn": "MedLands: “MOHAMMED , son of Sultan BAYEZID & --- (Adrianople 1382-Adrianople Dec 1421, bur Yeshil Turbe, Bursa)”"
+   }
+  ]
+ },
+ "person:MURAD2OSM:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Turks",
+    "url": "https://fmg.ac/Projects/MedLands/TURKS.htm",
+    "locator": "MedLands: «MURAD , son of Sultan MOHAMED I (Amasya Jun 1404-Adrianople 13 Feb 1451, bur Bursa, near Muradiya Mosque)»",
+    "locatorEn": "MedLands: “MURAD , son of Sultan MOHAMED I (Amasya Jun 1404-Adrianople 13 Feb 1451, bur Bursa, near Muradiya Mosque)”"
+   }
+  ]
+ },
+ "person:MURAD2OSM:spouse:HUMAHATUNOSM": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Turks",
+    "url": "https://fmg.ac/Projects/MedLands/TURKS.htm",
+    "locator": "MedLands: «m fourthly HÜMA Hatun , a slave girl (-Sep 1449, bur Bursa). Freely suggests that she was probably a Greek of humble birth»",
+    "locatorEn": "MedLands: “m fourthly HÜMA Hatun , a slave girl (-Sep 1449, bur Bursa). Freely suggests that she was probably a Greek of humble birth”"
+   }
+  ]
+ },
+ "person:MEHMED2OSM:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Turks",
+    "url": "https://fmg.ac/Projects/MedLands/TURKS.htm",
+    "locator": "MedLands: «Sultan Murad II & his fourth wife had three children: 1. AHMED (-Amasya May 1437).» … «3. MOHAMMED (Adrianople 30 Mar 1432-Gebze 3 May 1481)»",
+    "locatorEn": "MedLands: “Sultan Murad II & his fourth wife had three children: 1. AHMED (-Amasya May 1437).” … “3. MOHAMMED (Adrianople 30 Mar 1432-Gebze 3 May 1481)”"
+   }
+  ]
+ },
+ "person:MATIAS1HUN:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungary",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «MÁTYÁS Hunyadi, son of JÁNOS Hunyadi & his wife Erszebet Szilágyi de Horogszeg»",
+    "locatorEn": "MedLands: “MÁTYÁS Hunyadi, son of JÁNOS Hunyadi & his wife Erszebet Szilágyi de Horogszeg”"
+   }
+  ]
+ },
+ "person:MATIAS1HUN:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungary",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «MÁTYÁS Hunyadi, son of JÁNOS Hunyadi & his wife Erszebet Szilágyi de Horogszeg»",
+    "locatorEn": "MedLands: “MÁTYÁS Hunyadi, son of JÁNOS Hunyadi & his wife Erszebet Szilágyi de Horogszeg”"
+   }
+  ]
+ },
+ "person:JORGEPODE:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "MedLands: «JIŘI [Georg] [von Podiebrad], son of VIKTORYN [Vitek] von Kunštát & his wife Anna von Wartenberg [Wartemberk]»",
+    "locatorEn": "MedLands: “JIŘI [Georg] [von Podiebrad], son of VIKTORYN [Vitek] von Kunštát & his wife Anna von Wartenberg [Wartemberk]”"
+   }
+  ]
+ },
+ "person:JORGEPODE:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "MedLands: «JIŘI [Georg] [von Podiebrad], son of VIKTORYN [Vitek] von Kunštát & his wife Anna von Wartenberg [Wartemberk]»",
+    "locatorEn": "MedLands: “JIŘI [Georg] [von Podiebrad], son of VIKTORYN [Vitek] von Kunštát & his wife Anna von Wartenberg [Wartemberk]”"
+   }
+  ]
+ },
+ "person:HAAKON3NOR:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Norway",
+    "url": "https://fmg.ac/Projects/MedLands/NORWAY.htm",
+    "locator": "MedLands: «4. HAAKON [III] Sverresson (-Bergen 1 Jan 1204, bur Bergen Cathedral).» … «The Icelandic Annals record the death in 1204 of \" rex Haquinus, Sverreri filius \"»",
+    "locatorEn": "MedLands: “4. HAAKON [III] Sverresson (-Bergen 1 Jan 1204, bur Bergen Cathedral).” … “The Icelandic Annals record the death in 1204 of \" rex Haquinus, Sverreri filius \"”"
+   }
+  ]
+ },
+ "person:HAAKON3NOR:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Norway",
+    "url": "https://fmg.ac/Projects/MedLands/NORWAY.htm",
+    "locator": "MedLands: «4. HAAKON [III] Sverresson (-Bergen 1 Jan 1204, bur Bergen Cathedral).» … «The Icelandic Annals record the death in 1204 of \" rex Haquinus, Sverreri filius \"»",
+    "locatorEn": "MedLands: “4. HAAKON [III] Sverresson (-Bergen 1 Jan 1204, bur Bergen Cathedral).” … “The Icelandic Annals record the death in 1204 of \" rex Haquinus, Sverreri filius \"”"
+   }
+  ]
+ },
+ "person:HAAKON4NOR:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Norway",
+    "url": "https://fmg.ac/Projects/MedLands/NORWAY.htm",
+    "locator": "MedLands: «Haakon had one illegitimate child by Mistress (1): a) HAAKON Haakonsson (posthumously 1204-Orkney [5/16] Dec 1263)» … «Mistress (1) : INGE from Varteig (-1235).» … «The Icelandic Annals record that \" Inga mater Haquini regis \" carried hot iron (\" ferrum candens gessit \") in 1218» … «The Icelandic Annals record the death in 1235 of \" Inga mater Haqvini regis \"»",
+    "locatorEn": "MedLands: “Haakon had one illegitimate child by Mistress (1): a) HAAKON Haakonsson (posthumously 1204-Orkney [5/16] Dec 1263)” … “Mistress (1) : INGE from Varteig (-1235).” … “The Icelandic Annals record that \" Inga mater Haquini regis \" carried hot iron (\" ferrum candens gessit \") in 1218” … “The Icelandic Annals record the death in 1235 of \" Inga mater Haqvini regis \"”"
+   }
+  ]
+ },
+ "person:HAAKON4NOR:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Norway",
+    "url": "https://fmg.ac/Projects/MedLands/NORWAY.htm",
+    "locator": "MedLands: «Haakon had one illegitimate child by Mistress (1): a) HAAKON Haakonsson (posthumously 1204-Orkney [5/16] Dec 1263)» … «Mistress (1) : INGE from Varteig (-1235).» … «The Icelandic Annals record that \" Inga mater Haquini regis \" carried hot iron (\" ferrum candens gessit \") in 1218» … «The Icelandic Annals record the death in 1235 of \" Inga mater Haqvini regis \"»",
+    "locatorEn": "MedLands: “Haakon had one illegitimate child by Mistress (1): a) HAAKON Haakonsson (posthumously 1204-Orkney [5/16] Dec 1263)” … “Mistress (1) : INGE from Varteig (-1235).” … “The Icelandic Annals record that \" Inga mater Haquini regis \" carried hot iron (\" ferrum candens gessit \") in 1218” … “The Icelandic Annals record the death in 1235 of \" Inga mater Haqvini regis \"”"
+   }
+  ]
+ },
+ "person:MESTWIN1POM:spouse:SWINISLAWAPOM": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Pomerania",
+    "url": "https://fmg.ac/Projects/MedLands/POMERANIA.htm",
+    "locator": "MedLands: «m SWINISLAWA , daughter of --- (-4 Sep 1228/29). Her marriage is confirmed by the charter dated to [1220] under which her son \" Swantopolcus princeps de Gdanizo \" confirmed donations to Kloster Oliva, witnessed by \" …mater mea Svinizlaua, uxor mea Eufrosina… \"» … «Mestwin & his wife had eight children: a) SWANTOPOLK [I] (-10 Jan 1266)»",
+    "locatorEn": "MedLands: “m SWINISLAWA , daughter of --- (-4 Sep 1228/29). Her marriage is confirmed by the charter dated to [1220] under which her son \" Swantopolcus princeps de Gdanizo \" confirmed donations to Kloster Oliva, witnessed by \" …mater mea Svinizlaua, uxor mea Eufrosina… \"” … “Mestwin & his wife had eight children: a) SWANTOPOLK [I] (-10 Jan 1266)”"
+   }
+  ]
+ },
+ "person:SWIETOPELK2POM:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Pomerania",
+    "url": "https://fmg.ac/Projects/MedLands/POMERANIA.htm",
+    "locator": "MedLands: «m SWINISLAWA , daughter of --- (-4 Sep 1228/29). Her marriage is confirmed by the charter dated to [1220] under which her son \" Swantopolcus princeps de Gdanizo \" confirmed donations to Kloster Oliva, witnessed by \" …mater mea Svinizlaua, uxor mea Eufrosina… \"» … «Mestwin & his wife had eight children: a) SWANTOPOLK [I] (-10 Jan 1266)»",
+    "locatorEn": "MedLands: “m SWINISLAWA , daughter of --- (-4 Sep 1228/29). Her marriage is confirmed by the charter dated to [1220] under which her son \" Swantopolcus princeps de Gdanizo \" confirmed donations to Kloster Oliva, witnessed by \" …mater mea Svinizlaua, uxor mea Eufrosina… \"” … “Mestwin & his wife had eight children: a) SWANTOPOLK [I] (-10 Jan 1266)”"
+   }
+  ]
+ },
+ "person:VASILI4RUS:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «VASILY Ivanovich Shuisky , son of IVAN Andreievich Shuisky & his wife Marta Feodorovna (1553-in prison in Poland 22 Sep 1612)»",
+    "locatorEn": "MedLands: “VASILY Ivanovich Shuisky , son of IVAN Andreievich Shuisky & his wife Marta Feodorovna (1553-in prison in Poland 22 Sep 1612)”"
+   }
+  ]
+ },
+ "person:VASILI4RUS:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «VASILY Ivanovich Shuisky , son of IVAN Andreievich Shuisky & his wife Marta Feodorovna (1553-in prison in Poland 22 Sep 1612)»",
+    "locatorEn": "MedLands: “VASILY Ivanovich Shuisky , son of IVAN Andreievich Shuisky & his wife Marta Feodorovna (1553-in prison in Poland 22 Sep 1612)”"
+   }
+  ]
+ },
+ "person:CARLOS8SUE:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sweden",
+    "url": "https://fmg.ac/Projects/MedLands/SWEDEN.htm",
+    "locator": "MedLands: «KARL Knutsson , son of KNUT Tordsson Bonde, lord of Tullgam, castellan of Turku (Finland) & his wife Margareta Karlsdotter av Tofta heiress of Fogelvik, Ekholmen, Tofta ([Finland?] Oct [1408/09]-Stockholm royal castle 15 May 1470)»",
+    "locatorEn": "MedLands: “KARL Knutsson , son of KNUT Tordsson Bonde, lord of Tullgam, castellan of Turku (Finland) & his wife Margareta Karlsdotter av Tofta heiress of Fogelvik, Ekholmen, Tofta ([Finland?] Oct [1408/09]-Stockholm royal castle 15 May 1470)”"
+   }
+  ]
+ },
+ "person:CARLOS8SUE:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sweden",
+    "url": "https://fmg.ac/Projects/MedLands/SWEDEN.htm",
+    "locator": "MedLands: «KARL Knutsson , son of KNUT Tordsson Bonde, lord of Tullgam, castellan of Turku (Finland) & his wife Margareta Karlsdotter av Tofta heiress of Fogelvik, Ekholmen, Tofta ([Finland?] Oct [1408/09]-Stockholm royal castle 15 May 1470)»",
+    "locatorEn": "MedLands: “KARL Knutsson , son of KNUT Tordsson Bonde, lord of Tullgam, castellan of Turku (Finland) & his wife Margareta Karlsdotter av Tofta heiress of Fogelvik, Ekholmen, Tofta ([Finland?] Oct [1408/09]-Stockholm royal castle 15 May 1470)”"
    }
   ]
  }
