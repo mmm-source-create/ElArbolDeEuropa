@@ -102,7 +102,7 @@ test('portraits have a 576 px variant, which phones use on the home cards', () =
 test('English summaries of houses and territories are rewritten by hand, without calques', () => {
   assert.ok(Object.keys(ENTITY_SUMMARIES_610).length >= 140);
   const flanders = json('public/english-meta/territory-flanders.json');
-  assert.match(flanders.description, /^The County of Flanders had a history of its own/);
+  assert.match(flanders.description, /^A county on the North Sea coast/);
   assert.equal(json('public/english-meta/territory-mecklemburgo-strelitz.json').nombre, 'Mecklenburg-Strelitz');
   assert.equal(normalizeGrouping('Mapping of jurisdictions, communities or transition phases; does not establish a single government. More.'), `${CARTOGRAPHIC_GROUPING} More.`);
   const bad = /\b(kroner|Oldburgh|San Galo|Gold Bullet|habsburgic|Magnanimousus|preposterous|Buy for|Senescales|Condal|Abasial|cysterciense|feudenite|trilvane|Koropanić|Cirkrena|Lusacia|Mecklemburgo)\b/;
