@@ -1,0 +1,786 @@
+{
+ "Holanda": {
+  "conEnlace": [
+   "CARLOS5"
+  ],
+  "resumen": "Condado de la costa del mar del Norte, entre las bocas del Escalda y el antiguo Zuiderzee. Creció a costa de los frisones y de los obispos de Utrecht. Pasó por las casas de Avesnes, Baviera y Borgoña antes de llegar a los Habsburgo. En el siglo XVI fue el centro de la rebelión contra Felipe II de España.",
+  "summary": "A county on the North Sea coast, between the mouths of the Scheldt and the old Zuiderzee. It grew at the expense of the Frisians and the bishops of Utrecht. It passed through the houses of Avesnes, Bavaria and Burgundy before it came to the Habsburgs. In the 16th century it was the centre of the revolt against Philip II of Spain.",
+  "historia": {
+   "origen": "El condado se formó en el siglo XI, en tierras del bajo Rin. El conde Teodorico III fundó Dordrecht en 1018. Sus sucesores fueron rivales constantes de los obispos de Utrecht, que en 1064 llegaron a recibir del emperador casi todo el país. Los condes ampliaron sus dominios con guerras largas y de resultado variable durante los siglos XII y XIII.",
+   "gobierno": "Guillermo de Holanda fue elegido rey de Romanos. Su hijo, Floris V de Holanda, sometió Frisia occidental, quitó al obispo de Utrecht la región de Amstel y gobernó también Zelanda. Fue asesinado en 1296. Al morir Juan I de Holanda sin hijos, en 1299, heredó Juan II de Avesnes, conde de Henao. Holanda, Zelanda y Henao tuvieron desde entonces el mismo señor y pasaron a la casa de Baviera en 1345.",
+   "desenlace": "Desde 1350 el país se dividió en dos partidos, los Hoeken y los Kabeljauwen, que lucharon durante siglo y medio. Jacoba de Baviera defendió su herencia hasta que tuvo que cederla en 1433 a Felipe III de Borgoña. María de Borgoña la transmitió a los Habsburgo. Carlos V reunió todos los Países Bajos, pero Holanda se rebeló contra su hijo y fue la provincia más poderosa de la nueva república."
+  },
+  "history": {
+   "origen": "The county took shape in the 11th century, on the lower Rhine. Count Dirk III founded Dordrecht in 1018. His successors were constant rivals of the bishops of Utrecht, who in 1064 even received almost the whole country from the emperor. The counts enlarged their dominions through long wars with mixed results in the 12th and 13th centuries.",
+   "gobierno": "William of Holland was elected king of the Romans. His son, Floris V of Holland, subdued West Frisia, took the Amstel region from the bishop of Utrecht and also ruled Zeeland. He was murdered in 1296. When John I of Holland died childless in 1299, John II of Avesnes, count of Hainaut, inherited. Holland, Zeeland and Hainaut had the same lord from then on and passed to the house of Bavaria in 1345.",
+   "desenlace": "From 1350 the country was divided between two parties, the Hoeken and the Kabeljauwen, who fought for a century and a half. Jacqueline of Bavaria defended her inheritance until she had to cede it in 1433 to Philip III of Burgundy. Mary of Burgundy passed it to the Habsburgs. Charles V brought all the Low Countries together, but Holland rebelled against his son and was the most powerful province of the new republic."
+  },
+  "evolucion": [
+   {
+    "anio": 1018,
+    "texto": "El conde Teodorico III funda Dordrecht.",
+    "text": "Count Dirk III founds Dordrecht."
+   },
+   {
+    "anio": 1064,
+    "texto": "El emperador entrega casi toda Holanda al obispo de Utrecht.",
+    "text": "The emperor gives almost all of Holland to the bishop of Utrecht."
+   },
+   {
+    "anio": 1256,
+    "texto": "Floris V de Holanda sucede a su padre, Guillermo de Holanda.",
+    "text": "Floris V of Holland succeeds his father, William of Holland."
+   },
+   {
+    "anio": 1296,
+    "texto": "Floris V de Holanda es asesinado y le sucede su hijo Juan I.",
+    "text": "Floris V of Holland is murdered and his son John I succeeds him."
+   },
+   {
+    "anio": 1299,
+    "texto": "Se extingue la línea de los condes y hereda Juan II de Avesnes.",
+    "text": "The line of the counts dies out and John II of Avesnes inherits."
+   },
+   {
+    "anio": 1345,
+    "texto": "El condado pasa a Margarita II de Henao y a la casa de Baviera.",
+    "text": "The county passes to Margaret II of Hainaut and the house of Bavaria."
+   },
+   {
+    "anio": 1354,
+    "texto": "Margarita II de Henao y su hijo Guillermo llegan a un acuerdo sobre la herencia.",
+    "text": "Margaret II of Hainaut and her son William reach an agreement on the inheritance."
+   },
+   {
+    "anio": 1428,
+    "texto": "Jacoba de Baviera conserva el título, pero el duque de Borgoña obtiene el gobierno.",
+    "text": "Jacqueline of Bavaria keeps the title, but the duke of Burgundy obtains the government."
+   },
+   {
+    "anio": 1433,
+    "texto": "Jacoba de Baviera cede sus condados a Felipe III de Borgoña.",
+    "text": "Jacqueline of Bavaria cedes her counties to Philip III of Burgundy."
+   },
+   {
+    "anio": 1477,
+    "texto": "María de Borgoña hereda el condado.",
+    "text": "Mary of Burgundy inherits the county."
+   },
+   {
+    "anio": 1581,
+    "texto": "Los Estados rechazan la soberanía de Felipe II de España.",
+    "text": "The States reject the sovereignty of Philip II of Spain."
+   }
+  ]
+ },
+ "Zelanda": {
+  "resumen": "Condado de islas en la desembocadura del Escalda, con centro en Middelburg. Flandes y Holanda se lo disputaron durante más de dos siglos. Desde la Edad Media tuvo casi siempre los mismos señores que Holanda, aunque conservó su propio título. Fue una de las provincias que se rebelaron contra Felipe II de España.",
+  "summary": "A county of islands at the mouth of the Scheldt, centred on Middelburg. Flanders and Holland contended for it for more than two centuries. From the Middle Ages it almost always had the same lords as Holland, although it kept its own title. It was one of the provinces that rebelled against Philip II of Spain.",
+  "historia": {
+   "origen": "Las islas estuvieron en la frontera entre Flandes y Holanda. El emperador Enrique II dio a comienzos del siglo XI una parte de ellas al conde de Flandes. Los condes de Holanda las tuvieron después como feudo flamenco, y esa dependencia provocó guerras repetidas. El tratado de Hedensee intentó ordenar los derechos de ambos en 1167.",
+   "gobierno": "Floris V de Holanda gobernó de hecho todas las islas desde 1256. La herencia pasó en 1299 a Juan II de Avesnes, conde de Henao. Flandes renunció a sus derechos en 1323, cuando Guillermo I de Henao llegó a un acuerdo con el conde flamenco. Siguieron las casas de Baviera y de Borgoña, con los mismos titulares que en Holanda. Middelburg fue un puerto comercial muy activo.",
+   "desenlace": "Jacoba de Baviera cedió el condado en 1433 a Felipe III de Borgoña, y María de Borgoña lo llevó a los Habsburgo. En 1572 el puerto de Flesinga se negó a recibir una guarnición española y se unió a la rebelión. Zelanda firmó la Unión de Utrecht en 1579 y formó parte de la república de las Provincias Unidas. En 1815 entró en el reino de los Países Bajos."
+  },
+  "history": {
+   "origen": "The islands lay on the border between Flanders and Holland. The emperor Henry II gave part of them to the count of Flanders at the beginning of the 11th century. The counts of Holland later held them as a Flemish fief, and that dependence caused repeated wars. The treaty of Hedensee tried to settle the rights of both in 1167.",
+   "gobierno": "Floris V of Holland was the effective ruler of all the islands from 1256. The inheritance passed in 1299 to John II of Avesnes, count of Hainaut. Flanders gave up its rights in 1323, when William I of Hainaut reached an agreement with the Flemish count. The houses of Bavaria and Burgundy followed, with the same holders as in Holland. Middelburg was a very active trading port.",
+   "desenlace": "Jacqueline of Bavaria ceded the county in 1433 to Philip III of Burgundy, and Mary of Burgundy brought it to the Habsburgs. In 1572 the port of Flushing refused to admit a Spanish garrison and joined the revolt. Zeeland signed the Union of Utrecht in 1579 and was part of the republic of the United Provinces. In 1815 it entered the kingdom of the Netherlands."
+  },
+  "evolucion": [
+   {
+    "anio": 1167,
+    "texto": "Un tratado regula los derechos de Flandes y Holanda sobre las islas.",
+    "text": "A treaty regulates the rights of Flanders and Holland over the islands."
+   },
+   {
+    "anio": 1256,
+    "texto": "Los condes de Holanda pasan a gobernar solos todas las islas.",
+    "text": "The counts of Holland come to rule all the islands alone."
+   },
+   {
+    "anio": 1299,
+    "texto": "Juan II de Avesnes reúne Zelanda y Holanda con Henao.",
+    "text": "John II of Avesnes joins Zeeland and Holland to Hainaut."
+   },
+   {
+    "anio": 1323,
+    "texto": "El conde de Flandes renuncia a sus derechos sobre Zelanda.",
+    "text": "The count of Flanders gives up his rights over Zeeland."
+   },
+   {
+    "anio": 1345,
+    "texto": "Margarita II de Henao hereda el condado, que pasa a la casa de Baviera.",
+    "text": "Margaret II of Hainaut inherits the county, which passes to the house of Bavaria."
+   },
+   {
+    "anio": 1433,
+    "texto": "Jacoba de Baviera cede el condado a Felipe III de Borgoña.",
+    "text": "Jacqueline of Bavaria cedes the county to Philip III of Burgundy."
+   },
+   {
+    "anio": 1477,
+    "texto": "María de Borgoña hereda Zelanda con los demás dominios de su padre en los Países Bajos.",
+    "text": "Mary of Burgundy inherits Zeeland with the rest of her father's dominions in the Low Countries."
+   },
+   {
+    "anio": 1572,
+    "texto": "Flesinga rechaza a la guarnición española y se suma a la rebelión.",
+    "text": "Flushing turns away the Spanish garrison and joins the revolt."
+   },
+   {
+    "anio": 1579,
+    "texto": "La provincia firma la Unión de Utrecht.",
+    "text": "The province signs the Union of Utrecht."
+   },
+   {
+    "anio": 1581,
+    "texto": "Las provincias rebeldes rompen con Felipe II de España.",
+    "text": "The rebel provinces break with Philip II of Spain."
+   }
+  ]
+ },
+ "Frisia": {
+  "sinEnlace": [
+   "Alberto de Sajonia",
+   "Albert of Saxony"
+  ],
+  "conEnlace": [
+   "CARLOS5",
+   "FEL3BORG",
+   "CAR1BORG",
+   "MAXIM1",
+   "FRED2PRUSSIA"
+  ],
+  "resumen": "País de la costa del mar del Norte, habitado por el pueblo germánico de los frisones. Los francos lo sometieron en el siglo VIII. Durante la Edad Media vivió sin un señor efectivo, organizado en pequeñas comunidades campesinas. Carlos V lo incorporó a los Países Bajos en 1523 y 1524.",
+  "summary": "Friesland is a country on the North Sea coast, inhabited by the Germanic people of the Frisians. The Franks subdued it in the 8th century. In the Middle Ages it lived without an effective lord, organised in small peasant communities. Charles V joined it to the Low Countries in 1523 and 1524.",
+  "historia": {
+   "origen": "Los frisones conservaron sus tierras durante las migraciones de los pueblos germánicos. El rey Radbod se enfrentó a los francos y perdió frente a ellos la parte occidental en 689. Los misioneros anglosajones predicaron el cristianismo en el país. Todo el territorio quedó unido al reino franco en 785, y sus leyes se pusieron por escrito en esa época.",
+   "gobierno": "La parte occidental fue absorbida poco a poco por el condado de Holanda. El resto dependía solo de nombre del Imperio y estaba formado por pequeñas repúblicas de campesinos. Felipe III de Borgoña y Carlos I de Borgoña intentaron someterlas sin éxito. El emperador dio en 1498 el país al duque Alberto de Sajonia, y una rebelión lo expulsó en 1500.",
+   "desenlace": "Carlos V impuso su dominio en 1523 y fue reconocido como señor al año siguiente. La provincia se unió a la rebelión de los Países Bajos y firmó la Unión de Utrecht en 1579. Fue una de las siete Provincias Unidas. Frisia oriental siguió otro camino: tuvo sus propios condes desde 1454 y pasó a Federico II de Prusia en 1744."
+  },
+  "history": {
+   "origen": "The Frisians kept their lands during the migrations of the Germanic peoples. King Radbod opposed the Franks and lost the western part to them in 689. Anglo-Saxon missionaries preached Christianity in the country. The whole territory was joined to the Frankish kingdom in 785, and its laws were written down in that period.",
+   "gobierno": "The western part was gradually absorbed by the county of Holland. The rest depended on the Empire in name only and was made up of small peasant republics. Philip III of Burgundy and Charles I of Burgundy tried without success to subdue them. In 1498 the emperor gave the country to Duke Albert of Saxony, and a revolt drove him out in 1500.",
+   "desenlace": "Charles V imposed his rule in 1523 and was recognised as lord the following year. The province joined the revolt of the Low Countries and signed the Union of Utrecht in 1579. It was one of the seven United Provinces. East Frisia took another path: it had its own counts from 1454 and passed to Frederick II of Prussia in 1744."
+  },
+  "evolucion": [
+   {
+    "anio": 689,
+    "texto": "Los francos vencen al rey Radbod y ocupan la parte occidental.",
+    "text": "The Franks defeat King Radbod and occupy the western part."
+   },
+   {
+    "anio": 785,
+    "texto": "Todo el país queda unido al reino franco en tiempos de Carlomagno.",
+    "text": "The whole country is joined to the Frankish kingdom in the time of Charlemagne."
+   },
+   {
+    "anio": 1454,
+    "texto": "El emperador eleva Frisia oriental a condado, separado del resto del país.",
+    "text": "The emperor raises East Frisia to a county, separate from the rest of the country."
+   },
+   {
+    "anio": 1498,
+    "texto": "Maximiliano I entrega el país a Alberto de Sajonia.",
+    "text": "Maximilian I gives the country to Albert of Saxony."
+   },
+   {
+    "anio": 1500,
+    "texto": "Una rebelión de los frisones expulsa al duque de Sajonia.",
+    "text": "A revolt of the Frisians drives out the duke of Saxony."
+   },
+   {
+    "anio": 1524,
+    "texto": "Carlos V es reconocido como señor de Frisia.",
+    "text": "Charles V is recognised as lord of Friesland."
+   },
+   {
+    "anio": 1579,
+    "texto": "La provincia se adhiere a la Unión de Utrecht contra el rey de España.",
+    "text": "The province joins the Union of Utrecht against the king of Spain."
+   }
+  ]
+ },
+ "Principado episcopal de Utrecht": {
+  "conEnlace": [
+   "CARLOS5",
+   "OTTO2LIPPEUTR"
+  ],
+  "resumen": "Territorio gobernado por los obispos de Utrecht en el centro y el nordeste de los actuales Países Bajos. Los emperadores lo ampliaron para frenar a los condes vecinos. Holanda y Güeldres lo debilitaron después e influyeron en la elección de los obispos. Carlos V acabó con su gobierno temporal en 1528.",
+  "summary": "A territory ruled by the bishops of Utrecht in the centre and north-east of the present Netherlands. The emperors enlarged it to hold back the neighbouring counts. Holland and Guelders later weakened it and influenced the election of the bishops. Charles V put an end to its temporal rule in 1528.",
+  "historia": {
+   "origen": "Willibrord, consagrado arzobispo de los frisones en 695, fijó su sede en la fortaleza de Utrecht. Los normandos obligaron a los obispos a refugiarse en Deventer en el siglo IX. Balderico volvió a la ciudad en el siglo X y recibió tierras del emperador. Los emperadores añadieron Drente en 1024, Groninga en 1040 y Deventer en 1046, y los obispos fueron consejeros habituales de la corte.",
+   "gobierno": "Desde el concordato de Worms, en 1122, los emperadores pesaron menos en las elecciones, y muchos obispos fueron candidatos de Holanda o de Güeldres. Otón II de Lippe murió en 1227 en una guerra contra los campesinos de Drente. Güeldres ocupó la región de Veluwe y partió el territorio en dos. Federico de Blankenheim recuperó Drente en 1402 y Groninga en 1419.",
+   "desenlace": "A la muerte de Federico de Blankenheim, varios candidatos lucharon por la sede durante el llamado cisma de Utrecht. Felipe III de Borgoña impuso en 1456 a su hijo David de Borgoña. En 1528 el último obispo que gobernó el país, expulsado por su propia capital, pidió ayuda a Carlos V y le cedió el poder temporal. Los estamentos de Utrecht reconocieron al emperador como señor."
+  },
+  "history": {
+   "origen": "Willibrord, consecrated archbishop of the Frisians in 695, set up his see in the fortress of Utrecht. The Normans forced the bishops to take refuge in Deventer in the 9th century. Balderic returned to the city in the 10th century and received lands from the emperor. The emperors added Drenthe in 1024, Groningen in 1040 and Deventer in 1046, and the bishops were regular counsellors of the court.",
+   "gobierno": "After the concordat of Worms in 1122 the emperors carried less weight in the elections, and many bishops were candidates of Holland or of Guelders. Otto II of Lippe died in 1227 in a war against the peasants of Drenthe. Guelders occupied the Veluwe region and cut the territory in two. Frederick of Blankenheim recovered Drenthe in 1402 and Groningen in 1419.",
+   "desenlace": "On the death of Frederick of Blankenheim, several candidates fought for the see in what is known as the Utrecht schism. Philip III of Burgundy imposed his son David of Burgundy in 1456. In 1528 the last bishop to rule the country, driven out by his own capital, sought help from Charles V and ceded his temporal power to him. The estates of Utrecht recognised the emperor as their lord."
+  },
+  "evolucion": [
+   {
+    "anio": 695,
+    "texto": "Willibrord es consagrado arzobispo de los frisones.",
+    "text": "Willibrord is consecrated archbishop of the Frisians."
+   },
+   {
+    "anio": 1024,
+    "texto": "El obispo recibe del emperador el condado de Drente.",
+    "text": "The bishop receives the county of Drenthe from the emperor."
+   },
+   {
+    "anio": 1122,
+    "texto": "El concordato de Worms reduce el apoyo imperial a los obispos.",
+    "text": "The concordat of Worms reduces imperial support for the bishops."
+   },
+   {
+    "anio": 1220,
+    "texto": "El último conde de Utrecht vende sus derechos al obispo.",
+    "text": "The last count of Utrecht sells his rights to the bishop."
+   },
+   {
+    "anio": 1227,
+    "texto": "Otón II de Lippe muere luchando contra los campesinos de Drente.",
+    "text": "Otto II of Lippe dies fighting the peasants of Drenthe."
+   },
+   {
+    "anio": 1402,
+    "texto": "Federico de Blankenheim recupera Drente, que vivía al margen del obispo.",
+    "text": "Frederick of Blankenheim recovers Drenthe, which had lived outside the bishop's authority."
+   },
+   {
+    "anio": 1456,
+    "texto": "Felipe III de Borgoña impone como obispo a su hijo David de Borgoña.",
+    "text": "Philip III of Burgundy imposes his son David of Burgundy as bishop."
+   },
+   {
+    "anio": 1484,
+    "texto": "Maximiliano de Habsburgo toma la ciudad tras un asedio de tres meses.",
+    "text": "Maximilian of Habsburg takes the city after a three-month siege."
+   },
+   {
+    "anio": 1528,
+    "texto": "Carlos V recibe el poder temporal de los obispos.",
+    "text": "Charles V receives the temporal power of the bishops."
+   }
+  ]
+ },
+ "Borgoña": {
+  "resumen": "Ducado del reino de Francia con capital en Dijon. Lo gobernó durante más de tres siglos una rama de los Capetos. En 1363 pasó a un hijo del rey, y sus descendientes formaron un gran conjunto de dominios que incluía los Países Bajos. Luis XI de Francia lo ocupó en 1477, a la muerte de Carlos I de Borgoña.",
+  "summary": "A duchy of the kingdom of France with its capital at Dijon. A branch of the Capetians ruled it for more than three centuries. In 1363 it passed to a son of the king, and his descendants built up a great group of dominions that included the Low Countries. Louis XI of France occupied it in 1477, on the death of Charles I of Burgundy.",
+  "historia": {
+   "origen": "Carlos el Calvo creó el ducado para defender el país. Su primer duque importante fue Ricardo el Justiciero, que gobernó hasta 921. La capital se estableció en Dijon en 1015. Desde 1032 lo tuvo una rama de los Capetos, que incluye a Eudes III de Borgoña, Hugo IV de Borgoña y Roberto II de Borgoña. Esa línea terminó en 1361.",
+   "gobierno": "Juan II de Francia recogió la herencia y se la dio en 1363 a su hijo Felipe II de Borgoña. El nuevo duque se casó con Margarita III de Flandes y recibió con ella Flandes, Artois y el condado de Borgoña en 1384. Su nieto Felipe III de Borgoña reunió casi todos los Países Bajos. La corte ducal fue una de las más ricas de Europa, y los estamentos del ducado votaban los impuestos.",
+   "desenlace": "Carlos I de Borgoña quiso unir sus tierras del norte y del sur, y murió en Nancy en 1477. Luis XI de Francia ocupó el ducado. El resto de la herencia pasó a María de Borgoña y a los Habsburgo. El tratado de Senlis confirmó ese reparto en 1493. Los Habsburgo siguieron usando el título de duque de Borgoña, pero el ducado fue desde entonces una provincia francesa."
+  },
+  "history": {
+   "origen": "Charles the Bald created the duchy to defend the country. Its first important duke was Richard the Justiciar, who ruled until 921. The capital was established at Dijon in 1015. From 1032 it was held by a branch of the Capetians, which includes Odo III of Burgundy, Hugh IV of Burgundy and Robert II of Burgundy. That line ended in 1361.",
+   "gobierno": "John II of France took up the inheritance and gave it in 1363 to his son Philip II of Burgundy. The new duke married Margaret III of Flanders and through her received Flanders, Artois and the county of Burgundy in 1384. His grandson Philip III of Burgundy brought together almost all the Low Countries. The ducal court was one of the richest in Europe, and the estates of the duchy voted the taxes.",
+   "desenlace": "Charles I of Burgundy wanted to join his northern and southern lands, and died at Nancy in 1477. Louis XI of France occupied the duchy. The rest of the inheritance passed to Mary of Burgundy and the Habsburgs. The treaty of Senlis confirmed that division in 1493. The Habsburgs went on using the title of duke of Burgundy, but the duchy was a French province from then on."
+  },
+  "evolucion": [
+   {
+    "anio": 1015,
+    "texto": "La ciudad de Dijon se convierte en la capital del ducado de Borgoña.",
+    "text": "The city of Dijon becomes the capital of the duchy of Burgundy."
+   },
+   {
+    "anio": 1032,
+    "texto": "Comienza la línea de duques de la familia de los Capetos.",
+    "text": "The line of dukes from the Capetian family begins."
+   },
+   {
+    "anio": 1361,
+    "texto": "Se extingue la primera línea ducal y el rey de Francia recoge la herencia.",
+    "text": "The first ducal line dies out and the king of France takes up the inheritance."
+   },
+   {
+    "anio": 1363,
+    "texto": "Felipe II de Borgoña recibe el ducado de su padre.",
+    "text": "Philip II of Burgundy receives the duchy from his father."
+   },
+   {
+    "anio": 1384,
+    "texto": "El duque suma Flandes, Artois y el condado de Borgoña.",
+    "text": "The duke adds Flanders, Artois and the county of Burgundy."
+   },
+   {
+    "anio": 1419,
+    "texto": "Felipe III de Borgoña sucede a su padre, Juan I de Borgoña.",
+    "text": "Philip III of Burgundy succeeds his father, John I of Burgundy."
+   },
+   {
+    "anio": 1477,
+    "texto": "Muere Carlos I de Borgoña y el rey de Francia ocupa el ducado.",
+    "text": "Charles I of Burgundy dies and the king of France occupies the duchy."
+   },
+   {
+    "anio": 1493,
+    "texto": "El tratado de Senlis deja el ducado en manos de Francia y el condado en las de los Habsburgo.",
+    "text": "The treaty of Senlis leaves the duchy in French hands and the county in those of the Habsburgs."
+   }
+  ]
+ },
+ "Condado de Borgoña": {
+  "sinEnlace": [
+   "Felipe IV",
+   "Philip IV",
+   "Rodolfo III",
+   "Rudolf III"
+  ],
+  "conEnlace": [
+   "CARLOS5"
+  ],
+  "resumen": "Territorio del Imperio situado al este del ducado de Borgoña, con centro en Besançon y Dole. Se conoce también como Franco Condado. Compartió señores con el ducado desde 1384 y pasó después a los Habsburgo. Los reyes de España lo gobernaron hasta que Luis XIV de Francia lo conquistó en el siglo XVII.",
+  "summary": "A territory of the Empire to the east of the duchy of Burgundy, centred on Besançon and Dole. It is also known as Franche-Comté. It shared lords with the duchy from 1384 and later passed to the Habsburgs. The kings of Spain ruled it until Louis XIV of France conquered it in the 17th century.",
+  "historia": {
+   "origen": "El país formó parte del reino de Borgoña, que se extinguió con Rodolfo III en 1032 y pasó al Imperio. Los condes compitieron por el poder con los arzobispos de Besançon. La condesa Beatriz se casó en 1156 con Federico I Barbarroja, y el emperador gobernó el país directamente durante un tiempo.",
+   "gobierno": "Otón IV de Borgoña se acercó a Francia a finales del siglo XIII y cedió el condado al rey Felipe IV. Su hija, Juana II de Borgoña, se casó con un príncipe francés. El territorio pasó después a los condes de Flandes. En 1384 lo recibieron Margarita III de Flandes y su marido, Felipe II de Borgoña, y el ducado y el condado tuvieron desde entonces el mismo señor.",
+   "desenlace": "A la muerte de Carlos I de Borgoña, en 1477, lo ocupó el rey de Francia. El tratado de Senlis lo devolvió a los Habsburgo en 1493. Carlos V lo dejó a la rama española, y Alberto VII de Austria e Isabel Clara Eugenia lo gobernaron desde Bruselas. Las tropas de Luis XIV de Francia lo conquistaron en 1674, y la paz de Nimega lo hizo francés en 1678."
+  },
+  "history": {
+   "origen": "The country was part of the kingdom of Burgundy, which ended with Rudolf III in 1032 and passed to the Empire. The counts competed for power with the archbishops of Besançon. Countess Beatrice married Frederick I Barbarossa in 1156, and the emperor ruled the country directly for a time.",
+   "gobierno": "Otto IV of Burgundy drew close to France at the end of the 13th century and ceded the county to King Philip IV. His daughter, Joan II of Burgundy, married a French prince. The territory later passed to the counts of Flanders. In 1384 it came to Margaret III of Flanders and her husband, Philip II of Burgundy, and the duchy and the county had the same lord from then on.",
+   "desenlace": "On the death of Charles I of Burgundy in 1477 it was occupied by the king of France. The treaty of Senlis returned it to the Habsburgs in 1493. Charles V left it to the Spanish branch, and Albert VII, Archduke of Austria, and Isabella Clara Eugenia ruled it from Brussels. The troops of Louis XIV of France conquered it in 1674, and the Peace of Nijmegen made it French in 1678."
+  },
+  "evolucion": [
+   {
+    "anio": 1032,
+    "texto": "El reino de Borgoña se extingue y el país pasa al Imperio.",
+    "text": "The kingdom of Burgundy ends and the country passes to the Empire."
+   },
+   {
+    "anio": 1156,
+    "texto": "La condesa Beatriz se casa con el emperador Federico I Barbarroja.",
+    "text": "Countess Beatrice marries the emperor Frederick I Barbarossa."
+   },
+   {
+    "anio": 1303,
+    "texto": "Juana II de Borgoña sucede a su padre, Otón IV de Borgoña.",
+    "text": "Joan II of Burgundy succeeds her father, Otto IV of Burgundy."
+   },
+   {
+    "anio": 1384,
+    "texto": "El condado queda unido a los dominios del duque de Borgoña.",
+    "text": "The county is joined to the dominions of the duke of Burgundy."
+   },
+   {
+    "anio": 1477,
+    "texto": "El rey de Francia lo ocupa a la muerte de Carlos I de Borgoña.",
+    "text": "The king of France occupies it on the death of Charles I of Burgundy."
+   },
+   {
+    "anio": 1493,
+    "texto": "El tratado de Senlis lo devuelve a los Habsburgo.",
+    "text": "The treaty of Senlis returns it to the Habsburgs."
+   },
+   {
+    "anio": 1598,
+    "texto": "Alberto VII de Austria e Isabel Clara Eugenia reciben el condado con los Países Bajos.",
+    "text": "Albert VII, Archduke of Austria, and Isabella Clara Eugenia receive the county with the Low Countries."
+   },
+   {
+    "anio": 1674,
+    "texto": "El ejército de Luis XIV de Francia conquista el país.",
+    "text": "The army of Louis XIV of France conquers the country."
+   },
+   {
+    "anio": 1678,
+    "texto": "España cede el condado a Francia en la paz de Nimega.",
+    "text": "Spain cedes the county to France in the Peace of Nijmegen."
+   }
+  ]
+ },
+ "Ducado de Estiria": {
+  "resumen": "Territorio de los Alpes orientales con capital en Graz. Se separó de Baviera y fue ducado en 1180. Los Babenberg, el rey de Bohemia y los Habsburgo lo gobernaron de forma sucesiva. Desde 1282 perteneció a la casa de Austria, que lo conservó hasta 1918. Su parte sur es hoy eslovena.",
+  "summary": "A territory of the eastern Alps with its capital at Graz. It separated from Bavaria and became a duchy in 1180. The Babenbergs, the king of Bohemia and the Habsburgs ruled it in turn. From 1282 it belonged to the house of Austria, which kept it until 1918. Its southern part is Slovenian today.",
+  "historia": {
+   "origen": "El país dependió al principio de los duques de Baviera. Federico I Barbarroja lo elevó a ducado en 1180. Pasó después a los Babenberg, duques de Austria. Leopoldo VI de Babenberg y Federico II de Babenberg gobernaron los dos países a la vez.",
+   "gobierno": "Federico II de Babenberg murió en 1246 sin herederos varones. Otakar II de Bohemia se hizo con Estiria en 1261 y la perdió frente a Rodolfo I de Habsburgo. Desde 1282 la gobernaron los Habsburgo, empezando por Alberto I de Habsburgo. Los hermanos Leopoldo III de Austria y Alberto III de Austria la heredaron juntos en 1365.",
+   "desenlace": "Los turcos atacaron el país varias veces. La Reforma protestante tuvo muchos seguidores, y el futuro Fernando II del Sacro Imperio dirigió su vuelta al catolicismo. Estiria siguió unida a las demás tierras austriacas hasta el fin del Imperio. En 1918 el sur, de población eslovena, pasó al nuevo Estado yugoslavo, y el resto quedó en la república de Austria."
+  },
+  "history": {
+   "origen": "The country at first depended on the dukes of Bavaria. Frederick I Barbarossa raised it to a duchy in 1180. It then passed to the Babenbergs, dukes of Austria. Leopold VI of Babenberg and Frederick II of Babenberg ruled both countries at once.",
+   "gobierno": "Frederick II of Babenberg died in 1246 without male heirs. Ottokar II of Bohemia took Styria in 1261 and lost it to Rudolf I of Habsburg. From 1282 the Habsburgs ruled it, beginning with Albert I of Habsburg. The brothers Leopold III of Austria and Albert III of Austria inherited it together in 1365.",
+   "desenlace": "The Turks attacked the country several times. The Protestant Reformation had many followers, and the future Ferdinand II of the Holy Roman Empire led its return to Catholicism. Styria remained joined to the other Austrian lands until the end of the Empire. In 1918 the south, with a Slovene population, passed to the new Yugoslav state, and the rest stayed in the republic of Austria."
+  },
+  "evolucion": [
+   {
+    "anio": 1180,
+    "texto": "Federico I Barbarroja eleva Estiria a ducado.",
+    "text": "Frederick I Barbarossa raises Styria to a duchy."
+   },
+   {
+    "anio": 1198,
+    "texto": "Leopoldo VI de Babenberg empieza a gobernar el ducado.",
+    "text": "Leopold VI of Babenberg begins to rule the duchy."
+   },
+   {
+    "anio": 1246,
+    "texto": "Muere sin herederos varones Federico II de Babenberg.",
+    "text": "Frederick II of Babenberg dies without male heirs."
+   },
+   {
+    "anio": 1261,
+    "texto": "Otakar II de Bohemia se hace con el ducado tras años de disputa.",
+    "text": "Ottokar II of Bohemia takes the duchy after years of dispute."
+   },
+   {
+    "anio": 1282,
+    "texto": "Los Habsburgo reciben Austria y Estiria y empiezan a gobernar en los Alpes orientales.",
+    "text": "The Habsburgs receive Austria and Styria and begin to rule in the eastern Alps."
+   },
+   {
+    "anio": 1365,
+    "texto": "Alberto III de Austria y Leopoldo III de Austria suceden a su hermano Rodolfo IV de Austria.",
+    "text": "Albert III of Austria and Leopold III of Austria succeed their brother Rudolf IV of Austria."
+   },
+   {
+    "anio": 1918,
+    "texto": "El territorio se reparte entre Austria y el nuevo Estado yugoslavo.",
+    "text": "The territory is divided between Austria and the new Yugoslav state."
+   }
+  ]
+ },
+ "Carintia": {
+  "resumen": "Ducado de los Alpes orientales, en el curso alto del Drava. Nació de un antiguo principado eslavo y se separó de Baviera en el siglo X. Tuvo varias dinastías propias antes de pasar a los Habsburgo en 1335. Desde entonces compartió la historia de Austria, a la que pertenece hoy la mayor parte.",
+  "summary": "A duchy of the eastern Alps, on the upper Drava. It grew out of an old Slavic principality and separated from Bavaria in the 10th century. It had several dynasties of its own before it passed to the Habsburgs in 1335. From then on it shared the history of Austria, to which most of it belongs today.",
+  "historia": {
+   "origen": "El país fue la antigua Carantania, un principado de los eslavos alpinos que quedó bajo Baviera y después bajo los francos. Se separó de Baviera a finales del siglo X y fue desde entonces un ducado del Imperio. Los duques pertenecieron a varias familias. Los Eppenstein lo recibieron en 1077, y los Spanheim gobernaron desde 1122 hasta 1269.",
+   "gobierno": "Otakar II de Bohemia heredó el ducado y lo perdió frente a Rodolfo I de Habsburgo. Meinhard II de Gorizia-Tirol lo recibió en 1286. Su hijo Enrique de Carintia fue también conde del Tirol y durante unos años rey de Bohemia. Murió en 1335 sin hijos varones, y el emperador dio Carintia a los Habsburgo.",
+   "desenlace": "Otón de Austria y su hermano Alberto II de Austria fueron los primeros duques de la nueva casa. Los turcos hicieron varias incursiones a finales del siglo XV. Napoleón separó la región de Villach y la unió a las Provincias Ilirias, y Austria la recuperó después. Tras la Primera Guerra Mundial, un plebiscito decidió que el sur del país siguiera en Austria."
+  },
+  "history": {
+   "origen": "The country was ancient Carantania, a principality of the Alpine Slavs that came under Bavaria and then under the Franks. It separated from Bavaria at the end of the 10th century and was a duchy of the Empire from then on. The dukes belonged to several families. The Eppensteins received it in 1077, and the Spanheims ruled from 1122 to 1269.",
+   "gobierno": "Ottokar II of Bohemia inherited the duchy and lost it to Rudolf I of Habsburg. Meinhard II of Gorizia-Tyrol received it in 1286. His son Henry of Carinthia was also count of Tyrol and for some years king of Bohemia. He died in 1335 without sons, and the emperor gave Carinthia to the Habsburgs.",
+   "desenlace": "Otto of Austria and his brother Albert II of Austria were the first dukes of the new house. The Turks made several raids at the end of the 15th century. Napoleon detached the Villach region and joined it to the Illyrian Provinces, and Austria later recovered it. After the First World War, a plebiscite decided that the south of the country should remain in Austria."
+  },
+  "evolucion": [
+   {
+    "anio": 1077,
+    "texto": "El emperador entrega el ducado a la familia Eppenstein.",
+    "text": "The emperor gives the duchy to the Eppenstein family."
+   },
+   {
+    "anio": 1122,
+    "texto": "Comienza el gobierno de los Spanheim, que durará casi siglo y medio.",
+    "text": "The rule of the Spanheims begins and will last almost a century and a half."
+   },
+   {
+    "anio": 1269,
+    "texto": "Otakar II de Bohemia hereda Carintia al extinguirse los Spanheim.",
+    "text": "Ottokar II of Bohemia inherits Carinthia when the Spanheims die out."
+   },
+   {
+    "anio": 1286,
+    "texto": "Meinhard II de Gorizia-Tirol recibe el ducado con el acuerdo de Rodolfo I de Habsburgo.",
+    "text": "Meinhard II of Gorizia-Tyrol receives the duchy with the agreement of Rudolf I of Habsburg."
+   },
+   {
+    "anio": 1295,
+    "texto": "Los hijos de Meinhard suceden a su padre en el ducado.",
+    "text": "Meinhard's sons succeed their father in the duchy."
+   },
+   {
+    "anio": 1335,
+    "texto": "Muere Enrique de Carintia y el ducado pasa a los Habsburgo.",
+    "text": "Henry of Carinthia dies and the duchy passes to the Habsburgs."
+   },
+   {
+    "anio": 1920,
+    "texto": "Un plebiscito mantiene en Austria el sur del país.",
+    "text": "A plebiscite keeps the south of the country in Austria."
+   }
+  ]
+ },
+ "Carniola": {
+  "resumen": "Territorio de los Alpes y del alto Sava, con capital en Liubliana. Fue una marca del Imperio y perteneció a los patriarcas de Aquilea. Los Habsburgo lo recibieron en 1335 y lo elevaron a ducado en 1364. Formó el centro de la actual Eslovenia y dejó de existir como país propio en 1918.",
+  "summary": "A territory of the Alps and the upper Sava, with its capital at Ljubljana. It was a march of the Empire and belonged to the patriarchs of Aquileia. The Habsburgs received it in 1335 and raised it to a duchy in 1364. It formed the core of present-day Slovenia and ceased to exist as a separate country in 1918.",
+  "historia": {
+   "origen": "Los eslavos se asentaron en el país desde el siglo VI, y Carlomagno lo sometió a finales del VIII. El nombre de Carniola aparece en 820. Hacia 973 se formó una marca en la parte alta del territorio. El emperador la dio a los patriarcas de Aquilea en 1077 y de nuevo en 1093, pero los nobles locales limitaron su poder.",
+   "gobierno": "Federico II de Babenberg fue el primero que se llamó señor de Carniola, en 1232. Otakar II de Bohemia la gobernó entre 1269 y 1276. Después la tuvo en prenda Meinhard II de Gorizia-Tirol. En 1335 pasó a Otón de Austria y a su hermano Alberto II de Austria. Rodolfo IV de Austria la convirtió en ducado, y sus estamentos ganaron fuerza en el siglo XV.",
+   "desenlace": "Los estamentos compartieron el gobierno con el príncipe hasta mediados del siglo XVIII, cuando perdieron casi todo su poder. Napoleón hizo de Liubliana la capital de las Provincias Ilirias en 1809. El Congreso de Viena devolvió el país a los Habsburgo, que lo incluyeron en el reino de Iliria. En 1918 la mayor parte entró en el nuevo Estado yugoslavo, y una parte menor pasó a Italia."
+  },
+  "history": {
+   "origen": "Slavs settled in the country from the 6th century, and Charlemagne subdued it at the end of the 8th. The name Carniola appears in 820. A march was formed in the upper part of the territory about 973. The emperor gave it to the patriarchs of Aquileia in 1077 and again in 1093, but the local nobles limited their power.",
+   "gobierno": "Frederick II of Babenberg was the first to call himself lord of Carniola, in 1232. Ottokar II of Bohemia ruled it from 1269 to 1276. Meinhard II of Gorizia-Tyrol then held it in pledge. In 1335 it passed to Otto of Austria and his brother Albert II of Austria. Rudolf IV of Austria made it a duchy, and its estates grew stronger in the 15th century.",
+   "desenlace": "The estates shared government with the prince until the middle of the 18th century, when they lost almost all their power. Napoleon made Ljubljana the capital of the Illyrian Provinces in 1809. The Congress of Vienna returned the country to the Habsburgs, who included it in the kingdom of Illyria. In 1918 most of it entered the new Yugoslav state, and a smaller part passed to Italy."
+  },
+  "evolucion": [
+   {
+    "anio": 820,
+    "texto": "El nombre de Carniola aparece por primera vez en un texto.",
+    "text": "The name Carniola appears for the first time in a text."
+   },
+   {
+    "anio": 1077,
+    "texto": "El patriarca de Aquilea recibe la marca de Carniola.",
+    "text": "The patriarch of Aquileia receives the march of Carniola."
+   },
+   {
+    "anio": 1232,
+    "texto": "Federico II de Babenberg se titula señor de Carniola.",
+    "text": "Frederick II of Babenberg styles himself lord of Carniola."
+   },
+   {
+    "anio": 1269,
+    "texto": "Otakar II de Bohemia empieza a gobernar el país con la herencia de Carintia.",
+    "text": "Ottokar II of Bohemia begins to rule the country with the Carinthian inheritance."
+   },
+   {
+    "anio": 1335,
+    "texto": "Los Habsburgo reciben Carniola junto con Carintia.",
+    "text": "The Habsburgs receive Carniola together with Carinthia."
+   },
+   {
+    "anio": 1364,
+    "texto": "Rodolfo IV de Austria eleva Carniola a ducado dentro de las tierras de los Habsburgo.",
+    "text": "Rudolf IV of Austria raises Carniola to a duchy within the Habsburg lands."
+   },
+   {
+    "anio": 1809,
+    "texto": "Liubliana se convierte en capital de las Provincias Ilirias.",
+    "text": "Ljubljana becomes the capital of the Illyrian Provinces."
+   },
+   {
+    "anio": 1918,
+    "texto": "El territorio se divide entre el nuevo Estado yugoslavo e Italia.",
+    "text": "The territory is divided between the new Yugoslav state and Italy."
+   }
+  ]
+ },
+ "Trinacria": {
+  "resumen": "Reino de la isla de Sicilia después de las Vísperas de 1282. La isla se separó de Nápoles y eligió reyes de la casa de Aragón. El nombre de Trinacria se fijó en la paz de Caltabellotta para distinguirlo del reino de los Anjou. Desde 1409 tuvo los mismos soberanos que la Corona de Aragón, y después los de España.",
+  "summary": "The kingdom of the island of Sicily after the Vespers of 1282. The island separated from Naples and chose kings of the house of Aragon. The name Trinacria was fixed in the peace of Caltabellotta to distinguish it from the kingdom of the Angevins. From 1409 it had the same sovereigns as the Crown of Aragon, and later those of Spain.",
+  "historia": {
+   "origen": "La isla se levantó en 1282 contra Carlos I de Anjou, que había llevado la capital a Nápoles. Los sicilianos ofrecieron la corona a Pedro III de Aragón. Su hijo Jaime II de Aragón aceptó devolver la isla en 1295, pero los sicilianos se negaron y coronaron a su hermano Federico II de Sicilia. La paz de Caltabellotta le reconoció en 1302 como rey vitalicio de Trinacria.",
+   "gobierno": "Federico II de Sicilia asoció al trono a su hijo Pedro II de Sicilia, en contra de lo pactado, y la guerra con Nápoles continuó. Las grandes familias, como los Chiaromonte, los Palizzi y los Ventimiglia, se repartieron el poder. Federico III de Sicilia firmó en 1372 un tratado que reconocía el reino como vasallo de Nápoles y del papa. Le sucedió en 1377 su hija, María de Sicilia, que era menor de edad.",
+   "desenlace": "María de Sicilia y su marido, Martín el Joven de Sicilia, se establecieron en la isla en 1392 con ayuda aragonesa. Martín murió en 1409, y heredó su padre, Martín I de Aragón. Con Fernando I de Aragón la isla empezó a tener virreyes, y Alfonso V de Aragón fundó la universidad de Catania en 1434. Sicilia perteneció después a España, a Saboya, a Austria y a los Borbones de Nápoles. En 1816 se integró en el reino de las Dos Sicilias."
+  },
+  "history": {
+   "origen": "The island rose in 1282 against Charles I of Anjou, who had moved the capital to Naples. The Sicilians offered the crown to Peter III of Aragon. His son James II of Aragon agreed to return the island in 1295, but the Sicilians refused and crowned his brother Frederick III of Sicily. The peace of Caltabellotta recognised him in 1302 as king of Trinacria for life.",
+   "gobierno": "Frederick III of Sicily associated his son Peter II of Sicily with the throne, against what had been agreed, and the war with Naples went on. The great families, such as the Chiaromonte, the Palizzi and the Ventimiglia, shared out power among themselves. Frederick IV of Sicily signed a treaty in 1372 that recognised the kingdom as a vassal of Naples and of the pope. In 1377 he was succeeded by his daughter, Mary of Sicily, who was under age.",
+   "desenlace": "Mary of Sicily and her husband, Martin I of Sicily, established themselves on the island in 1392 with Aragonese help. Martin died in 1409, and his father, Martin I of Aragon, inherited. Under Ferdinand I of Aragon the island began to have viceroys, and Alfonso V of Aragon founded the university of Catania in 1434. Sicily later belonged to Spain, to Savoy, to Austria and to the Bourbons of Naples. In 1816 it was merged into the kingdom of the Two Sicilies."
+  },
+  "evolucion": [
+   {
+    "anio": 1282,
+    "texto": "Las Vísperas expulsan a los franceses y Pedro III de Aragón acepta la corona.",
+    "text": "The Vespers drive out the French and Peter III of Aragon accepts the crown."
+   },
+   {
+    "anio": 1295,
+    "texto": "Jaime II de Aragón renuncia a la isla y los sicilianos rechazan el acuerdo.",
+    "text": "James II of Aragon gives up the island and the Sicilians reject the agreement."
+   },
+   {
+    "anio": 1296,
+    "texto": "Federico II de Sicilia es coronado en Palermo en contra de lo acordado con el papa.",
+    "text": "Frederick III of Sicily is crowned in Palermo against what had been agreed with the pope."
+   },
+   {
+    "anio": 1302,
+    "texto": "La paz de Caltabellotta reconoce el reino de Trinacria.",
+    "text": "The peace of Caltabellotta recognises the kingdom of Trinacria."
+   },
+   {
+    "anio": 1321,
+    "texto": "El rey asocia al trono a su hijo, Pedro II de Sicilia.",
+    "text": "The king associates his son, Peter II of Sicily, with the throne."
+   },
+   {
+    "anio": 1372,
+    "texto": "Un tratado con Nápoles pone fin a casi un siglo de guerra.",
+    "text": "A treaty with Naples ends almost a century of war."
+   },
+   {
+    "anio": 1377,
+    "texto": "María de Sicilia hereda la corona siendo menor de edad.",
+    "text": "Mary of Sicily inherits the crown while under age."
+   },
+   {
+    "anio": 1392,
+    "texto": "Los reyes María y Martín llegan a la isla con apoyo aragonés.",
+    "text": "Queen Mary and King Martin arrive on the island with Aragonese support."
+   },
+   {
+    "anio": 1409,
+    "texto": "Martín I de Aragón hereda el reino de su hijo.",
+    "text": "Martin I of Aragon inherits his son's kingdom."
+   },
+   {
+    "anio": 1415,
+    "texto": "Llega a la isla el primer virrey, que gobierna en nombre del rey de Aragón.",
+    "text": "The first viceroy arrives on the island and governs in the name of the king of Aragon."
+   },
+   {
+    "anio": 1816,
+    "texto": "El reino se integra en el de las Dos Sicilias.",
+    "text": "The kingdom is merged into that of the Two Sicilies."
+   }
+  ]
+ },
+ "Hannover": {
+  "sinEnlace": [
+   "Ernesto Augusto",
+   "Ernest Augustus"
+  ],
+  "resumen": "Estado del norte de Alemania gobernado por una rama de la casa de Brunswick-Luneburgo. Su príncipe fue elector del Imperio desde 1692 y rey de Gran Bretaña desde 1714. La unión con la corona británica duró hasta 1837. Hannover fue reino desde 1814, y Prusia lo anexionó en 1866.",
+  "summary": "A state in northern Germany ruled by a branch of the house of Brunswick-Lüneburg. Its prince was an elector of the Empire from 1692 and king of Great Britain from 1714. The union with the British crown lasted until 1837. Hanover was a kingdom from 1814, and Prussia annexed it in 1866.",
+  "historia": {
+   "origen": "La casa de Brunswick-Luneburgo dividió sus tierras muchas veces entre sus hijos. Una de sus ramas estableció la residencia en la ciudad de Hannover en 1636 y dio nombre al Estado. En 1682 se implantó la herencia del hijo mayor, que puso fin a las particiones. Ernesto Augusto de Hannover obtuvo la dignidad de elector en 1692.",
+   "gobierno": "Jorge I de Gran Bretaña se casó con su prima Sofía Dorotea de Celle, y esa unión preparó la reunión de las tierras de Celle. Heredó el trono británico en 1714, porque su madre descendía de los Estuardo. Jorge II de Gran Bretaña y Jorge III de Gran Bretaña fueron también electores de Hannover. Cada país conservó sus leyes y su gobierno.",
+   "desenlace": "Prusia y el reino napoleónico de Westfalia ocuparon el Estado durante las guerras contra Napoleón. En 1814 fue restaurado como reino y ganó territorios. La unión terminó en 1837, porque Victoria del Reino Unido no podía heredar Hannover. Su tío Ernesto Augusto subió al trono y abolió la constitución de 1833. En la guerra de 1866 el reino apoyó a Austria, y Prusia lo anexionó."
+  },
+  "history": {
+   "origen": "The house of Brunswick-Lüneburg divided its lands many times among its sons. One of its branches set up its residence in the city of Hanover in 1636 and gave the state its name. Inheritance by the eldest son was introduced in 1682 and put an end to the partitions. Ernest Augustus of Hanover obtained the dignity of elector in 1692.",
+   "gobierno": "George I of Great Britain married his cousin Sophia Dorothea of Celle, and that marriage prepared the way for the reunion of the Celle lands. He inherited the British throne in 1714, because his mother was descended from the Stuarts. George II of Great Britain and George III of Great Britain were also electors of Hanover. Each country kept its own laws and government.",
+   "desenlace": "Prussia and the Napoleonic kingdom of Westphalia occupied the state during the wars against Napoleon. In 1814 it was restored as a kingdom and gained territory. The union ended in 1837, because Victoria of the United Kingdom could not inherit Hanover. Her uncle Ernest Augustus came to the throne and abolished the constitution of 1833. In the war of 1866 the kingdom supported Austria, and Prussia annexed it."
+  },
+  "evolucion": [
+   {
+    "anio": 1636,
+    "texto": "La ciudad de Hannover pasa a ser residencia de los príncipes.",
+    "text": "The city of Hanover becomes the residence of the princes."
+   },
+   {
+    "anio": 1682,
+    "texto": "Se establece la herencia del hijo mayor, que evita nuevas divisiones del territorio.",
+    "text": "Inheritance by the eldest son is established, which avoids further divisions of the territory."
+   },
+   {
+    "anio": 1692,
+    "texto": "Ernesto Augusto de Hannover recibe el rango de elector.",
+    "text": "Ernest Augustus of Hanover receives the rank of elector."
+   },
+   {
+    "anio": 1698,
+    "texto": "El futuro Jorge I de Gran Bretaña sucede a su padre.",
+    "text": "The future George I of Great Britain succeeds his father."
+   },
+   {
+    "anio": 1714,
+    "texto": "El elector hereda el trono británico y reina con el nombre de Jorge I.",
+    "text": "The elector inherits the British throne and reigns as George I."
+   },
+   {
+    "anio": 1814,
+    "texto": "Hannover se convierte en reino al terminar la ocupación francesa.",
+    "text": "Hanover becomes a kingdom at the end of the French occupation."
+   },
+   {
+    "anio": 1837,
+    "texto": "Termina la unión con la corona británica al heredar esta Victoria.",
+    "text": "The union with the British crown ends when Victoria inherits the latter."
+   },
+   {
+    "anio": 1866,
+    "texto": "Prusia se anexiona el reino, que había apoyado a Austria en la guerra.",
+    "text": "Prussia annexes the kingdom, which had supported Austria in the war."
+   }
+  ]
+ },
+ "Alta Lusacia": {
+  "resumen": "Territorio situado entre Sajonia, Silesia y Bohemia, con centro en Bautzen y Görlitz. Lo habitaban los sorbios, un pueblo eslavo. Perteneció durante siglos a la Corona de Bohemia, y sus ciudades formaron una liga propia. Pasó a Sajonia en 1635 y se dividió en 1815 entre Sajonia y Prusia.",
+  "summary": "A territory between Saxony, Silesia and Bohemia, centred on Bautzen and Görlitz. It was inhabited by the Sorbs, a Slavic people. It belonged for centuries to the Crown of Bohemia, and its cities formed a league of their own. It passed to Saxony in 1635 and was divided in 1815 between Saxony and Prussia.",
+  "historia": {
+   "origen": "El margrave Gerón sometió en el siglo X a los eslavos de la región. El país de Bautzen, llamado entonces Budissin, estuvo después bajo los reyes de Bohemia. Lo gobernaron Otakar I de Bohemia y su hijo Wenceslao I de Bohemia en la primera mitad del siglo XIII.",
+   "gobierno": "El territorio pasó un tiempo a los margraves de Brandeburgo. Juan I de Bohemia lo recuperó en 1319. Seis ciudades se unieron en una liga en 1346, para defenderse y mantener el orden. Con Carlos IV de Luxemburgo las dos Lusacias quedaron unidas a la Corona de Bohemia, aunque conservaron sus instituciones. Matías Corvino las gobernó como rey de Hungría hasta 1490.",
+   "desenlace": "Los Habsburgo heredaron el país con Bohemia en 1526. Durante la guerra de los Treinta Años, Fernando II del Sacro Imperio cedió las dos Lusacias al elector de Sajonia por la paz de Praga de 1635. En 1815 el Congreso de Viena castigó a Sajonia, aliada de Napoleón. Prusia recibió una parte de la Alta Lusacia, y el resto siguió siendo sajón."
+  },
+  "history": {
+   "origen": "The margrave Gero subdued the Slavs of the region in the 10th century. The land of Bautzen, then called Budissin, was later under the kings of Bohemia. Otakar I of Bohemia and his son Wenceslaus I of Bohemia ruled it in the first half of the 13th century.",
+   "gobierno": "The territory passed for a time to the margraves of Brandenburg. John of Bohemia recovered it in 1319. Six cities joined in a league in 1346, to defend themselves and keep order. Under Charles IV of Luxembourg both Lusatias were joined to the Crown of Bohemia, although they kept their institutions. Matthias Corvinus ruled them as king of Hungary until 1490.",
+   "desenlace": "The Habsburgs inherited the country with Bohemia in 1526. During the Thirty Years' War, Ferdinand II of the Holy Roman Empire ceded both Lusatias to the elector of Saxony in the Peace of Prague of 1635. In 1815 the Congress of Vienna punished Saxony, an ally of Napoleon. Prussia received part of Upper Lusatia, and the rest remained Saxon."
+  },
+  "evolucion": [
+   {
+    "anio": 1200,
+    "texto": "El país de Bautzen pertenece a la Corona de Bohemia.",
+    "text": "The land of Bautzen belongs to the Crown of Bohemia."
+   },
+   {
+    "anio": 1319,
+    "texto": "Juan I de Bohemia recupera el territorio tras el gobierno de Brandeburgo.",
+    "text": "John of Bohemia recovers the territory after the rule of Brandenburg."
+   },
+   {
+    "anio": 1346,
+    "texto": "Seis ciudades forman una liga para defenderse.",
+    "text": "Six cities form a league to defend themselves."
+   },
+   {
+    "anio": 1490,
+    "texto": "Vladislao II de Bohemia gobierna de nuevo el país tras la muerte de Matías Corvino.",
+    "text": "Vladislaus II of Bohemia rules the country again after the death of Matthias Corvinus."
+   },
+   {
+    "anio": 1526,
+    "texto": "Fernando I de Habsburgo hereda las tierras de Bohemia, y con ellas la Alta Lusacia.",
+    "text": "Ferdinand I, the future emperor, inherits the lands of Bohemia, and with them Upper Lusatia."
+   },
+   {
+    "anio": 1635,
+    "texto": "El emperador cede el territorio al elector de Sajonia.",
+    "text": "The emperor cedes the territory to the elector of Saxony."
+   },
+   {
+    "anio": 1815,
+    "texto": "Prusia y Sajonia se reparten la Alta Lusacia.",
+    "text": "Prussia and Saxony divide Upper Lusatia."
+   }
+  ]
+ },
+ "Baja Lusacia": {
+  "resumen": "Margraviato situado al sur de Brandeburgo, en las tierras bajas del río Spree. Lo habitaban los sorbios, un pueblo eslavo. Perteneció a los Wettin, a Brandeburgo y, desde 1367, a la Corona de Bohemia. Pasó a Sajonia en 1635 y quedó por completo en manos de Prusia en 1815.",
+  "summary": "A margraviate south of Brandenburg, in the lowlands of the river Spree. It was inhabited by the Sorbs, a Slavic people. It belonged to the Wettins, to Brandenburg and, from 1367, to the Crown of Bohemia. It passed to Saxony in 1635 and came entirely into Prussian hands in 1815.",
+  "historia": {
+   "origen": "El país era el antiguo territorio de los lusacios, que dieron nombre a toda la región. El margrave Gerón los sometió en el siglo X, y el Imperio creó allí una marca fronteriza. La casa de Wettin, que gobernaba también Meissen, la recibió en el siglo XI.",
+   "gobierno": "Los Wettin vendieron el margraviato a comienzos del siglo XIV a los ascanios de Brandeburgo. Carlos IV de Luxemburgo lo adquirió en 1367 y lo unió a la Corona de Bohemia, a la que ya pertenecía la Alta Lusacia. Los estamentos conservaron sus privilegios. Matías Corvino lo gobernó como rey de Hungría hasta 1490, y después volvió a Vladislao II de Bohemia.",
+   "desenlace": "Fernando I de Habsburgo heredó las tierras de Bohemia en 1526. Su nieto Rodolfo II del Sacro Imperio fue también margrave. Fernando II del Sacro Imperio cedió el territorio al elector de Sajonia por la paz de Praga de 1635. El Congreso de Viena se lo quitó a Sajonia en 1815 y lo entregó entero a Prusia."
+  },
+  "history": {
+   "origen": "The country was the old territory of the Lusatians, who gave their name to the whole region. The margrave Gero subdued them in the 10th century, and the Empire set up a border march there. The house of Wettin, which also ruled Meissen, received it in the 11th century.",
+   "gobierno": "The Wettins sold the margraviate to the Ascanians of Brandenburg at the beginning of the 14th century. Charles IV of Luxembourg acquired it in 1367 and joined it to the Crown of Bohemia, to which Upper Lusatia already belonged. The estates kept their privileges. Matthias Corvinus ruled it as king of Hungary until 1490, and it then returned to Vladislaus II of Bohemia.",
+   "desenlace": "Ferdinand I of the Holy Roman Empire inherited the lands of Bohemia in 1526. His grandson Rudolf II of the Holy Roman Empire was also margrave. Ferdinand II of the Holy Roman Empire ceded the territory to the elector of Saxony in the Peace of Prague of 1635. The Congress of Vienna took it from Saxony in 1815 and gave the whole of it to Prussia."
+  },
+  "evolucion": [
+   {
+    "anio": 1200,
+    "texto": "La casa de Wettin gobierna el margraviato, vecino de sus tierras de Meissen.",
+    "text": "The house of Wettin rules the margraviate, next to its lands of Meissen."
+   },
+   {
+    "anio": 1303,
+    "texto": "Los Wettin venden el país a los margraves de Brandeburgo.",
+    "text": "The Wettins sell the country to the margraves of Brandenburg."
+   },
+   {
+    "anio": 1367,
+    "texto": "Carlos IV de Luxemburgo adquiere la Baja Lusacia para la Corona de Bohemia.",
+    "text": "Charles IV of Luxembourg acquires Lower Lusatia for the Crown of Bohemia."
+   },
+   {
+    "anio": 1490,
+    "texto": "Vladislao II de Bohemia recupera el territorio.",
+    "text": "Vladislaus II of Bohemia recovers the territory."
+   },
+   {
+    "anio": 1526,
+    "texto": "El país pasa a los Habsburgo con el resto de las tierras de Bohemia.",
+    "text": "The country passes to the Habsburgs with the rest of the lands of Bohemia."
+   },
+   {
+    "anio": 1635,
+    "texto": "Sajonia recibe el margraviato en la paz de Praga.",
+    "text": "Saxony receives the margraviate in the Peace of Prague."
+   },
+   {
+    "anio": 1815,
+    "texto": "El Congreso de Viena entrega el territorio a Prusia.",
+    "text": "The Congress of Vienna gives the territory to Prussia."
+   }
+  ]
+ }
+}

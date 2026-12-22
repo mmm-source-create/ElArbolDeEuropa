@@ -31,7 +31,7 @@ test('second 100 editions are disjoint and preserve every record, relation, biog
  for(const key of ['padres','conyuges','hijos','relacionadosDinastia','contemporaneos'])assert.deepEqual(en[key].map(p=>p.id),s[key].map(p=>p.id));
  assert(en.translationComplete&&en.summary&&en.role);assert.equal(en.biografiaExtensa.length,(s.biografiaExtensa||[]).length);sections+=en.biografiaExtensa.length;assert.equal(s.nombre,review.after.nombre);
  assert.equal(translatedEquivalent(`/en/person/${r.en}`,'es'),`/es/persona/${r.es}`);
- }assert.equal(sections,87); // lote 860: Margaret of Valois, Margaret of Parma, William of Austria and Maximilian II Emanuel gain biographies (3+3+2+3). lote 870: Casimir IV gains a three-section biography. lote 994: the Great Captain gains a three-section biography. 8.5.2: Cervantes gains a six-section reference biography. 6.1.3: Hus and Gutenberg have three sections each, not two. 7.11.1: Ladislaus the Posthumous gains three sections. 7.12.0: long reference biographies replace short ones.
+ }assert.equal(sections,90); // lote 840: Wenceslaus IV gains a three-section biography. lote 860: Margaret of Valois, Margaret of Parma, William of Austria and Maximilian II Emanuel gain biographies (3+3+2+3). lote 870: Casimir IV gains a three-section biography. lote 994: the Great Captain gains a three-section biography. 8.5.2: Cervantes gains a six-section reference biography. 6.1.3: Hus and Gutenberg have three sections each, not two. 7.11.1: Ladislaus the Posthumous gains three sections. 7.12.0: long reference biographies replace short ones.
  // // V6.0.5 adds Maximilian III’s three sourced chapters.
 });
 test('seven further houses retain all memberships, governments, related houses, branches and sources',async()=>{
