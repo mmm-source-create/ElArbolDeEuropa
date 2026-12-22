@@ -8,7 +8,8 @@ import {projectRoot, mapDataFile} from './project-paths.mjs';
 export const COMMON_MAP_FILE = path.join(projectRoot, 'src/generated/commonMapTimeline.json');
 export const COMMON_MAP_RANGE = {from: 1200, through: 1815};
 // Everything the panorama reads: map data, people, territories and the code.
-const INPUT_DIRECTORIES = ['data/cartography', 'src/cartography', 'src/data', 'src/domain', 'src/evidence'];
+// Batches (src/lotes) add and change governments, so they are inputs too.
+const INPUT_DIRECTORIES = ['data/cartography', 'src/cartography', 'src/data', 'src/domain', 'src/evidence', 'src/lotes'];
 
 function walk(directory) {
   const absolute = path.join(projectRoot, directory);

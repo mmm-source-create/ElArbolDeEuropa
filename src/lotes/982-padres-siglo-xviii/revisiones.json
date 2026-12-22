@@ -1,0 +1,509 @@
+{
+ "person:KARL1BRUN:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Rudolf Meier · Karl I. · Neue Deutsche Biographie 11 (1977), S. 223–224",
+    "url": "https://www.deutsche-biographie.de/gnd10044220X.html#ndbcontent",
+    "locator": "«Karl I. Herzog zu Braunschweig-Lüneburg [-Wolfenbüttel], * 1.8.1713 Braunschweig, † 26.3.1780 Braunschweig» … «⚭ Berlin 1733 Philippine Charlotte»",
+    "locatorEn": "“Karl I. Herzog zu Braunschweig-Lüneburg [-Wolfenbüttel], * 1.8.1713 Braunschweig, † 26.3.1780 Braunschweig” … “⚭ Berlin 1733 Philippine Charlotte”"
+   }
+  ]
+ },
+ "person:KARL1BRUN:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Rudolf Meier · Karl I. · Neue Deutsche Biographie 11 (1977), S. 223–224",
+    "url": "https://www.deutsche-biographie.de/gnd10044220X.html#ndbcontent",
+    "locator": "«Karl I. Herzog zu Braunschweig-Lüneburg [-Wolfenbüttel], * 1.8.1713 Braunschweig, † 26.3.1780 Braunschweig» … «⚭ Berlin 1733 Philippine Charlotte»",
+    "locatorEn": "“Karl I. Herzog zu Braunschweig-Lüneburg [-Wolfenbüttel], * 1.8.1713 Braunschweig, † 26.3.1780 Braunschweig” … “⚭ Berlin 1733 Philippine Charlotte”"
+   }
+  ]
+ },
+ "person:KARL1BRUN:spouse:PHILCHARLPRU": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Rudolf Meier · Karl I. · Neue Deutsche Biographie 11 (1977), S. 223–224",
+    "url": "https://www.deutsche-biographie.de/gnd10044220X.html#ndbcontent",
+    "locator": "«Karl I. Herzog zu Braunschweig-Lüneburg [-Wolfenbüttel], * 1.8.1713 Braunschweig, † 26.3.1780 Braunschweig» … «⚭ Berlin 1733 Philippine Charlotte»",
+    "locatorEn": "“Karl I. Herzog zu Braunschweig-Lüneburg [-Wolfenbüttel], * 1.8.1713 Braunschweig, † 26.3.1780 Braunschweig” … “⚭ Berlin 1733 Philippine Charlotte”"
+   }
+  ]
+ },
+ "person:KARL1BRUN:government:Principado de Brunswick-Wolfenbüttel:1735:1780:Duque": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Paul Zimmermann · Karl I. · Allgemeine Deutsche Biographie 15 (1882), S. 266–272",
+    "url": "https://www.deutsche-biographie.de/gnd10044220X.html#adbcontent",
+    "locator": "«kaum nach 6 Monaten machte ein plötzlicher Tod (3. Septbr. 1735) seiner Herrschaft ein Ende. Dieselbe ging nun auf seinen Sohn, den Herzog K. , über»",
+    "locatorEn": "“kaum nach 6 Monaten machte ein plötzlicher Tod (3. Septbr. 1735) seiner Herrschaft ein Ende. Dieselbe ging nun auf seinen Sohn, den Herzog K. , über”"
+   },
+   {
+    "title": "Rudolf Meier · Karl I. · Neue Deutsche Biographie 11 (1977), S. 223–224",
+    "url": "https://www.deutsche-biographie.de/gnd10044220X.html#ndbcontent",
+    "locator": "«Karl I. Herzog zu Braunschweig-Lüneburg [-Wolfenbüttel], * 1.8.1713 Braunschweig, † 26.3.1780 Braunschweig» … «⚭ Berlin 1733 Philippine Charlotte»",
+    "locatorEn": "“Karl I. Herzog zu Braunschweig-Lüneburg [-Wolfenbüttel], * 1.8.1713 Braunschweig, † 26.3.1780 Braunschweig” … “⚭ Berlin 1733 Philippine Charlotte”"
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Paul Zimmermann · Karl I. · Allgemeine Deutsche Biographie 15 (1882), S. 266–272",
+     "url": "https://www.deutsche-biographie.de/gnd10044220X.html#adbcontent",
+     "locator": "«kaum nach 6 Monaten machte ein plötzlicher Tod (3. Septbr. 1735) seiner Herrschaft ein Ende. Dieselbe ging nun auf seinen Sohn, den Herzog K. , über»",
+     "locatorEn": "“kaum nach 6 Monaten machte ein plötzlicher Tod (3. Septbr. 1735) seiner Herrschaft ein Ende. Dieselbe ging nun auf seinen Sohn, den Herzog K. , über”"
+    },
+    {
+     "title": "Rudolf Meier · Karl I. · Neue Deutsche Biographie 11 (1977), S. 223–224",
+     "url": "https://www.deutsche-biographie.de/gnd10044220X.html#ndbcontent",
+     "locator": "«Karl I. Herzog zu Braunschweig-Lüneburg [-Wolfenbüttel], * 1.8.1713 Braunschweig, † 26.3.1780 Braunschweig» … «⚭ Berlin 1733 Philippine Charlotte»",
+     "locatorEn": "“Karl I. Herzog zu Braunschweig-Lüneburg [-Wolfenbüttel], * 1.8.1713 Braunschweig, † 26.3.1780 Braunschweig” … “⚭ Berlin 1733 Philippine Charlotte”"
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Paul Zimmermann · Karl I. · Allgemeine Deutsche Biographie 15 (1882), S. 266–272",
+     "url": "https://www.deutsche-biographie.de/gnd10044220X.html#adbcontent",
+     "locator": "«kaum nach 6 Monaten machte ein plötzlicher Tod (3. Septbr. 1735) seiner Herrschaft ein Ende. Dieselbe ging nun auf seinen Sohn, den Herzog K. , über»",
+     "locatorEn": "“kaum nach 6 Monaten machte ein plötzlicher Tod (3. Septbr. 1735) seiner Herrschaft ein Ende. Dieselbe ging nun auf seinen Sohn, den Herzog K. , über”"
+    },
+    {
+     "title": "Rudolf Meier · Karl I. · Neue Deutsche Biographie 11 (1977), S. 223–224",
+     "url": "https://www.deutsche-biographie.de/gnd10044220X.html#ndbcontent",
+     "locator": "«Karl I. Herzog zu Braunschweig-Lüneburg [-Wolfenbüttel], * 1.8.1713 Braunschweig, † 26.3.1780 Braunschweig» … «⚭ Berlin 1733 Philippine Charlotte»",
+     "locatorEn": "“Karl I. Herzog zu Braunschweig-Lüneburg [-Wolfenbüttel], * 1.8.1713 Braunschweig, † 26.3.1780 Braunschweig” … “⚭ Berlin 1733 Philippine Charlotte”"
+    }
+   ]
+  }
+ },
+ "person:PHILCHARLPRU:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Rudolf Meier · Karl I. · Neue Deutsche Biographie 11 (1977), S. 223–224",
+    "url": "https://www.deutsche-biographie.de/gnd10044220X.html#ndbcontent",
+    "locator": "«⚭ Berlin 1733 Philippine Charlotte (1710–1801), T d. Kg. Friedrich Wilhelm I. in Preußen»",
+    "locatorEn": "“⚭ Berlin 1733 Philippine Charlotte (1710–1801), T d. Kg. Friedrich Wilhelm I. in Preußen”"
+   }
+  ]
+ },
+ "person:PHILCHARLPRU:spouse:KARL1BRUN": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Rudolf Meier · Karl I. · Neue Deutsche Biographie 11 (1977), S. 223–224",
+    "url": "https://www.deutsche-biographie.de/gnd10044220X.html#ndbcontent",
+    "locator": "«⚭ Berlin 1733 Philippine Charlotte (1710–1801), T d. Kg. Friedrich Wilhelm I. in Preußen»",
+    "locatorEn": "“⚭ Berlin 1733 Philippine Charlotte (1710–1801), T d. Kg. Friedrich Wilhelm I. in Preußen”"
+   }
+  ]
+ },
+ "person:FRIED3SGA:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Wolfgang Huschke · Friedrich III. · Neue Deutsche Biographie 5 (1961), S. 578",
+    "url": "https://www.deutsche-biographie.de/gnd119314002.html#ndbcontent",
+    "locator": "«Friedrich III. Herzog von Sachsen-Gotha-Altenburg, * 14.4.1699 Gotha, † 10.3.1772 Gotha» … «V Hzg. Friedrich II. v. S.-G.-A. (1676–1732, s. ADB VIII)» … «⚭ 1729 Luise Dorothea (1710–67 , s. ADB 19), T d. Hzg. Ernst Ludw. I. v. S. -Meiningen (1672–1724) ; 4 S , 2 T , u. a. Hzg. Ernst II. Ludwig v. S.-G.-A. (1745–1804 , s. ADB VI)»",
+    "locatorEn": "“Friedrich III. Herzog von Sachsen-Gotha-Altenburg, * 14.4.1699 Gotha, † 10.3.1772 Gotha” … “V Hzg. Friedrich II. v. S.-G.-A. (1676–1732, s. ADB VIII)” … “⚭ 1729 Luise Dorothea (1710–67 , s. ADB 19), T d. Hzg. Ernst Ludw. I. v. S. -Meiningen (1672–1724) ; 4 S , 2 T , u. a. Hzg. Ernst II. Ludwig v. S.-G.-A. (1745–1804 , s. ADB VI)”"
+   }
+  ]
+ },
+ "person:FRIED3SGA:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Wolfgang Huschke · Friedrich III. · Neue Deutsche Biographie 5 (1961), S. 578",
+    "url": "https://www.deutsche-biographie.de/gnd119314002.html#ndbcontent",
+    "locator": "«Friedrich III. Herzog von Sachsen-Gotha-Altenburg, * 14.4.1699 Gotha, † 10.3.1772 Gotha» … «V Hzg. Friedrich II. v. S.-G.-A. (1676–1732, s. ADB VIII)» … «⚭ 1729 Luise Dorothea (1710–67 , s. ADB 19), T d. Hzg. Ernst Ludw. I. v. S. -Meiningen (1672–1724) ; 4 S , 2 T , u. a. Hzg. Ernst II. Ludwig v. S.-G.-A. (1745–1804 , s. ADB VI)»",
+    "locatorEn": "“Friedrich III. Herzog von Sachsen-Gotha-Altenburg, * 14.4.1699 Gotha, † 10.3.1772 Gotha” … “V Hzg. Friedrich II. v. S.-G.-A. (1676–1732, s. ADB VIII)” … “⚭ 1729 Luise Dorothea (1710–67 , s. ADB 19), T d. Hzg. Ernst Ludw. I. v. S. -Meiningen (1672–1724) ; 4 S , 2 T , u. a. Hzg. Ernst II. Ludwig v. S.-G.-A. (1745–1804 , s. ADB VI)”"
+   }
+  ]
+ },
+ "person:FRIED3SGA:spouse:LUISEDOROTHEASM": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Wolfgang Huschke · Friedrich III. · Neue Deutsche Biographie 5 (1961), S. 578",
+    "url": "https://www.deutsche-biographie.de/gnd119314002.html#ndbcontent",
+    "locator": "«Friedrich III. Herzog von Sachsen-Gotha-Altenburg, * 14.4.1699 Gotha, † 10.3.1772 Gotha» … «V Hzg. Friedrich II. v. S.-G.-A. (1676–1732, s. ADB VIII)» … «⚭ 1729 Luise Dorothea (1710–67 , s. ADB 19), T d. Hzg. Ernst Ludw. I. v. S. -Meiningen (1672–1724) ; 4 S , 2 T , u. a. Hzg. Ernst II. Ludwig v. S.-G.-A. (1745–1804 , s. ADB VI)»",
+    "locatorEn": "“Friedrich III. Herzog von Sachsen-Gotha-Altenburg, * 14.4.1699 Gotha, † 10.3.1772 Gotha” … “V Hzg. Friedrich II. v. S.-G.-A. (1676–1732, s. ADB VIII)” … “⚭ 1729 Luise Dorothea (1710–67 , s. ADB 19), T d. Hzg. Ernst Ludw. I. v. S. -Meiningen (1672–1724) ; 4 S , 2 T , u. a. Hzg. Ernst II. Ludwig v. S.-G.-A. (1745–1804 , s. ADB VI)”"
+   }
+  ]
+ },
+ "person:FRIED3SGA:government:Sajonia-Gotha:1732:1772:Duque": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Wolfgang Huschke · Friedrich III. · Neue Deutsche Biographie 5 (1961), S. 578",
+    "url": "https://www.deutsche-biographie.de/gnd119314002.html#ndbcontent",
+    "locator": "«Friedrich III. Herzog von Sachsen-Gotha-Altenburg, * 14.4.1699 Gotha, † 10.3.1772 Gotha» … «V Hzg. Friedrich II. v. S.-G.-A. (1676–1732, s. ADB VIII)» … «⚭ 1729 Luise Dorothea (1710–67 , s. ADB 19), T d. Hzg. Ernst Ludw. I. v. S. -Meiningen (1672–1724) ; 4 S , 2 T , u. a. Hzg. Ernst II. Ludwig v. S.-G.-A. (1745–1804 , s. ADB VI)»",
+    "locatorEn": "“Friedrich III. Herzog von Sachsen-Gotha-Altenburg, * 14.4.1699 Gotha, † 10.3.1772 Gotha” … “V Hzg. Friedrich II. v. S.-G.-A. (1676–1732, s. ADB VIII)” … “⚭ 1729 Luise Dorothea (1710–67 , s. ADB 19), T d. Hzg. Ernst Ludw. I. v. S. -Meiningen (1672–1724) ; 4 S , 2 T , u. a. Hzg. Ernst II. Ludwig v. S.-G.-A. (1745–1804 , s. ADB VI)”"
+   },
+   {
+    "title": "August Beck · Ernst II. Ludwig · Allgemeine Deutsche Biographie 6 (1877), S. 308–313",
+    "url": "https://www.deutsche-biographie.de/gnd102109109.html#adbcontent",
+    "locator": "«Als dann (10. März 1772) sein kränkelnder Vater starb, trat er die Regierung des Landes an.»",
+    "locatorEn": "“Als dann (10. März 1772) sein kränkelnder Vater starb, trat er die Regierung des Landes an.”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Wolfgang Huschke · Friedrich III. · Neue Deutsche Biographie 5 (1961), S. 578",
+     "url": "https://www.deutsche-biographie.de/gnd119314002.html#ndbcontent",
+     "locator": "«Friedrich III. Herzog von Sachsen-Gotha-Altenburg, * 14.4.1699 Gotha, † 10.3.1772 Gotha» … «V Hzg. Friedrich II. v. S.-G.-A. (1676–1732, s. ADB VIII)» … «⚭ 1729 Luise Dorothea (1710–67 , s. ADB 19), T d. Hzg. Ernst Ludw. I. v. S. -Meiningen (1672–1724) ; 4 S , 2 T , u. a. Hzg. Ernst II. Ludwig v. S.-G.-A. (1745–1804 , s. ADB VI)»",
+     "locatorEn": "“Friedrich III. Herzog von Sachsen-Gotha-Altenburg, * 14.4.1699 Gotha, † 10.3.1772 Gotha” … “V Hzg. Friedrich II. v. S.-G.-A. (1676–1732, s. ADB VIII)” … “⚭ 1729 Luise Dorothea (1710–67 , s. ADB 19), T d. Hzg. Ernst Ludw. I. v. S. -Meiningen (1672–1724) ; 4 S , 2 T , u. a. Hzg. Ernst II. Ludwig v. S.-G.-A. (1745–1804 , s. ADB VI)”"
+    },
+    {
+     "title": "August Beck · Ernst II. Ludwig · Allgemeine Deutsche Biographie 6 (1877), S. 308–313",
+     "url": "https://www.deutsche-biographie.de/gnd102109109.html#adbcontent",
+     "locator": "«Als dann (10. März 1772) sein kränkelnder Vater starb, trat er die Regierung des Landes an.»",
+     "locatorEn": "“Als dann (10. März 1772) sein kränkelnder Vater starb, trat er die Regierung des Landes an.”"
+    }
+   ]
+  }
+ },
+ "person:LUISEDOROTHEASM:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie · Luise Dorothea, Herzogin von Sachsen-Gotha-Altenburg · Neue Deutsche Biographie 15 (1987), S. 502",
+    "url": "https://www.deutsche-biographie.de/sfz55097.html",
+    "locator": "«Luise Dorothea , Herzogin von Sachsen-Gotha-Altenburg, geborene Prinzessin von Sachsen-Meiningen * 10.8.1710 Coburg, † 22.10.1767 Gotha.» … «⚭ 1729 Hzg. Friedrich III. v. S.-G.-A. ( † 1772 , Vt , s. NDB V); 4 S , 2 T , u. a. Erbprinz Friedrich (1735–56) , Hzg. Ernst II. Ludwig (1745–1804 , s. ADB VI)»",
+    "locatorEn": "“Luise Dorothea , Herzogin von Sachsen-Gotha-Altenburg, geborene Prinzessin von Sachsen-Meiningen * 10.8.1710 Coburg, † 22.10.1767 Gotha.” … “⚭ 1729 Hzg. Friedrich III. v. S.-G.-A. ( † 1772 , Vt , s. NDB V); 4 S , 2 T , u. a. Erbprinz Friedrich (1735–56) , Hzg. Ernst II. Ludwig (1745–1804 , s. ADB VI)”"
+   }
+  ]
+ },
+ "person:LUISEDOROTHEASM:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie · Luise Dorothea, Herzogin von Sachsen-Gotha-Altenburg · Neue Deutsche Biographie 15 (1987), S. 502",
+    "url": "https://www.deutsche-biographie.de/sfz55097.html",
+    "locator": "«Luise Dorothea , Herzogin von Sachsen-Gotha-Altenburg, geborene Prinzessin von Sachsen-Meiningen * 10.8.1710 Coburg, † 22.10.1767 Gotha.» … «⚭ 1729 Hzg. Friedrich III. v. S.-G.-A. ( † 1772 , Vt , s. NDB V); 4 S , 2 T , u. a. Erbprinz Friedrich (1735–56) , Hzg. Ernst II. Ludwig (1745–1804 , s. ADB VI)»",
+    "locatorEn": "“Luise Dorothea , Herzogin von Sachsen-Gotha-Altenburg, geborene Prinzessin von Sachsen-Meiningen * 10.8.1710 Coburg, † 22.10.1767 Gotha.” … “⚭ 1729 Hzg. Friedrich III. v. S.-G.-A. ( † 1772 , Vt , s. NDB V); 4 S , 2 T , u. a. Erbprinz Friedrich (1735–56) , Hzg. Ernst II. Ludwig (1745–1804 , s. ADB VI)”"
+   }
+  ]
+ },
+ "person:LUISEDOROTHEASM:spouse:FRIED3SGA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie · Luise Dorothea, Herzogin von Sachsen-Gotha-Altenburg · Neue Deutsche Biographie 15 (1987), S. 502",
+    "url": "https://www.deutsche-biographie.de/sfz55097.html",
+    "locator": "«Luise Dorothea , Herzogin von Sachsen-Gotha-Altenburg, geborene Prinzessin von Sachsen-Meiningen * 10.8.1710 Coburg, † 22.10.1767 Gotha.» … «⚭ 1729 Hzg. Friedrich III. v. S.-G.-A. ( † 1772 , Vt , s. NDB V); 4 S , 2 T , u. a. Erbprinz Friedrich (1735–56) , Hzg. Ernst II. Ludwig (1745–1804 , s. ADB VI)»",
+    "locatorEn": "“Luise Dorothea , Herzogin von Sachsen-Gotha-Altenburg, geborene Prinzessin von Sachsen-Meiningen * 10.8.1710 Coburg, † 22.10.1767 Gotha.” … “⚭ 1729 Hzg. Friedrich III. v. S.-G.-A. ( † 1772 , Vt , s. NDB V); 4 S , 2 T , u. a. Erbprinz Friedrich (1735–56) , Hzg. Ernst II. Ludwig (1745–1804 , s. ADB VI)”"
+   }
+  ]
+ },
+ "person:CHARLAMALIESGA:spouse:ERNST2SGA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "August Beck · Ernst II. Ludwig · Allgemeine Deutsche Biographie 6 (1877), S. 308–313",
+    "url": "https://www.deutsche-biographie.de/gnd102109109.html#adbcontent",
+    "locator": "«vermählte sich (21. März 1769) mit der Prinzessin Maria Charlotte Amalie, der ältesten Tochter des Herzogs Anton Ulrich von Sachsen-Meiningen»",
+    "locatorEn": "“vermählte sich (21. März 1769) mit der Prinzessin Maria Charlotte Amalie, der ältesten Tochter des Herzogs Anton Ulrich von Sachsen-Meiningen”"
+   }
+  ]
+ },
+ "person:FRANZJOSIASSCS:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "August Beck · Franz Josias · Allgemeine Deutsche Biographie 7 (1878), S. 296",
+    "url": "https://www.deutsche-biographie.de/gnd102109079.html#adbcontent",
+    "locator": "«geboren am 25. September 1697 zu Saalfeld, gestorben am 16. September 1764 zu Rodach» … «Nach dem Tode seines Vaters (17. December 1729) regierte er mit seinem Halbbruder Christian Ernst gemeinschaftlich, als dieser aber im J. 1745 starb, allein.»",
+    "locatorEn": "“geboren am 25. September 1697 zu Saalfeld, gestorben am 16. September 1764 zu Rodach” … “Nach dem Tode seines Vaters (17. December 1729) regierte er mit seinem Halbbruder Christian Ernst gemeinschaftlich, als dieser aber im J. 1745 starb, allein.”"
+   }
+  ]
+ },
+ "person:FRANZJOSIASSCS:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "August Beck · Franz Josias · Allgemeine Deutsche Biographie 7 (1878), S. 296",
+    "url": "https://www.deutsche-biographie.de/gnd102109079.html#adbcontent",
+    "locator": "«geboren am 25. September 1697 zu Saalfeld, gestorben am 16. September 1764 zu Rodach» … «Nach dem Tode seines Vaters (17. December 1729) regierte er mit seinem Halbbruder Christian Ernst gemeinschaftlich, als dieser aber im J. 1745 starb, allein.»",
+    "locatorEn": "“geboren am 25. September 1697 zu Saalfeld, gestorben am 16. September 1764 zu Rodach” … “Nach dem Tode seines Vaters (17. December 1729) regierte er mit seinem Halbbruder Christian Ernst gemeinschaftlich, als dieser aber im J. 1745 starb, allein.”"
+   }
+  ]
+ },
+ "person:FRANZJOSIASSCS:spouse:ANNASOPHIASCS": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "August Beck · Franz Josias · Allgemeine Deutsche Biographie 7 (1878), S. 296",
+    "url": "https://www.deutsche-biographie.de/gnd102109079.html#adbcontent",
+    "locator": "«Er ward am 2. Februar 1723 mit der Prinzessin Anna Sophia, Tochter des Fürsten Ludwig Friedrich von Schwarzburg-Rudolstadt vermählt, die nach ihres Gemahles Tode das Schloß Römhild zu ihrem Wittwensitze wählte, wo sie am 12. December 1780 starb.»",
+    "locatorEn": "“Er ward am 2. Februar 1723 mit der Prinzessin Anna Sophia, Tochter des Fürsten Ludwig Friedrich von Schwarzburg-Rudolstadt vermählt, die nach ihres Gemahles Tode das Schloß Römhild zu ihrem Wittwensitze wählte, wo sie am 12. December 1780 starb.”"
+   }
+  ]
+ },
+ "person:FRANZJOSIASSCS:government:Sajonia-Coburgo:1729:1745:Duque": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "August Beck · Franz Josias · Allgemeine Deutsche Biographie 7 (1878), S. 296",
+    "url": "https://www.deutsche-biographie.de/gnd102109079.html#adbcontent",
+    "locator": "«geboren am 25. September 1697 zu Saalfeld, gestorben am 16. September 1764 zu Rodach» … «Nach dem Tode seines Vaters (17. December 1729) regierte er mit seinem Halbbruder Christian Ernst gemeinschaftlich, als dieser aber im J. 1745 starb, allein.»",
+    "locatorEn": "“geboren am 25. September 1697 zu Saalfeld, gestorben am 16. September 1764 zu Rodach” … “Nach dem Tode seines Vaters (17. December 1729) regierte er mit seinem Halbbruder Christian Ernst gemeinschaftlich, als dieser aber im J. 1745 starb, allein.”"
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "August Beck · Franz Josias · Allgemeine Deutsche Biographie 7 (1878), S. 296",
+     "url": "https://www.deutsche-biographie.de/gnd102109079.html#adbcontent",
+     "locator": "«geboren am 25. September 1697 zu Saalfeld, gestorben am 16. September 1764 zu Rodach» … «Nach dem Tode seines Vaters (17. December 1729) regierte er mit seinem Halbbruder Christian Ernst gemeinschaftlich, als dieser aber im J. 1745 starb, allein.»",
+     "locatorEn": "“geboren am 25. September 1697 zu Saalfeld, gestorben am 16. September 1764 zu Rodach” … “Nach dem Tode seines Vaters (17. December 1729) regierte er mit seinem Halbbruder Christian Ernst gemeinschaftlich, als dieser aber im J. 1745 starb, allein.”"
+    }
+   ]
+  }
+ },
+ "person:FRANZJOSIASSCS:government:Sajonia-Coburgo:1745:1764:Duque": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "August Beck · Franz Josias · Allgemeine Deutsche Biographie 7 (1878), S. 296",
+    "url": "https://www.deutsche-biographie.de/gnd102109079.html#adbcontent",
+    "locator": "«geboren am 25. September 1697 zu Saalfeld, gestorben am 16. September 1764 zu Rodach» … «Nach dem Tode seines Vaters (17. December 1729) regierte er mit seinem Halbbruder Christian Ernst gemeinschaftlich, als dieser aber im J. 1745 starb, allein.»",
+    "locatorEn": "“geboren am 25. September 1697 zu Saalfeld, gestorben am 16. September 1764 zu Rodach” … “Nach dem Tode seines Vaters (17. December 1729) regierte er mit seinem Halbbruder Christian Ernst gemeinschaftlich, als dieser aber im J. 1745 starb, allein.”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "August Beck · Franz Josias · Allgemeine Deutsche Biographie 7 (1878), S. 296",
+     "url": "https://www.deutsche-biographie.de/gnd102109079.html#adbcontent",
+     "locator": "«geboren am 25. September 1697 zu Saalfeld, gestorben am 16. September 1764 zu Rodach» … «Nach dem Tode seines Vaters (17. December 1729) regierte er mit seinem Halbbruder Christian Ernst gemeinschaftlich, als dieser aber im J. 1745 starb, allein.»",
+     "locatorEn": "“geboren am 25. September 1697 zu Saalfeld, gestorben am 16. September 1764 zu Rodach” … “Nach dem Tode seines Vaters (17. December 1729) regierte er mit seinem Halbbruder Christian Ernst gemeinschaftlich, als dieser aber im J. 1745 starb, allein.”"
+    }
+   ]
+  }
+ },
+ "person:ANNASOPHIASCS:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "August Beck · Franz Josias · Allgemeine Deutsche Biographie 7 (1878), S. 296",
+    "url": "https://www.deutsche-biographie.de/gnd102109079.html#adbcontent",
+    "locator": "«Er ward am 2. Februar 1723 mit der Prinzessin Anna Sophia, Tochter des Fürsten Ludwig Friedrich von Schwarzburg-Rudolstadt vermählt, die nach ihres Gemahles Tode das Schloß Römhild zu ihrem Wittwensitze wählte, wo sie am 12. December 1780 starb.»",
+    "locatorEn": "“Er ward am 2. Februar 1723 mit der Prinzessin Anna Sophia, Tochter des Fürsten Ludwig Friedrich von Schwarzburg-Rudolstadt vermählt, die nach ihres Gemahles Tode das Schloß Römhild zu ihrem Wittwensitze wählte, wo sie am 12. December 1780 starb.”"
+   }
+  ]
+ },
+ "person:ANNASOPHIASCS:spouse:FRANZJOSIASSCS": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "August Beck · Franz Josias · Allgemeine Deutsche Biographie 7 (1878), S. 296",
+    "url": "https://www.deutsche-biographie.de/gnd102109079.html#adbcontent",
+    "locator": "«Er ward am 2. Februar 1723 mit der Prinzessin Anna Sophia, Tochter des Fürsten Ludwig Friedrich von Schwarzburg-Rudolstadt vermählt, die nach ihres Gemahles Tode das Schloß Römhild zu ihrem Wittwensitze wählte, wo sie am 12. December 1780 starb.»",
+    "locatorEn": "“Er ward am 2. Februar 1723 mit der Prinzessin Anna Sophia, Tochter des Fürsten Ludwig Friedrich von Schwarzburg-Rudolstadt vermählt, die nach ihres Gemahles Tode das Schloß Römhild zu ihrem Wittwensitze wählte, wo sie am 12. December 1780 starb.”"
+   }
+  ]
+ },
+ "person:SOPHANTSCS:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "August Beck · Ernst Friedrich · Allgemeine Deutsche Biographie 6 (1877), S. 317",
+    "url": "https://www.deutsche-biographie.de/gnd100265979.html#adbcontent",
+    "locator": "«Am 23. April 1799 feierte er sein funfzigjähriges Ehejubiläum mit seiner Gemahlin Sophia Antoinette, der dritten Tochter des Herzogs Ferdinand Albrecht von Braunschweig-Wolfenbüttel (gest. am 17. Mai 1802).»",
+    "locatorEn": "“Am 23. April 1799 feierte er sein funfzigjähriges Ehejubiläum mit seiner Gemahlin Sophia Antoinette, der dritten Tochter des Herzogs Ferdinand Albrecht von Braunschweig-Wolfenbüttel (gest. am 17. Mai 1802).”"
+   }
+  ]
+ },
+ "person:SOPHANTSCS:spouse:ERNSTFRIEDSCS": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "August Beck · Ernst Friedrich · Allgemeine Deutsche Biographie 6 (1877), S. 317",
+    "url": "https://www.deutsche-biographie.de/gnd100265979.html#adbcontent",
+    "locator": "«Am 23. April 1799 feierte er sein funfzigjähriges Ehejubiläum mit seiner Gemahlin Sophia Antoinette, der dritten Tochter des Herzogs Ferdinand Albrecht von Braunschweig-Wolfenbüttel (gest. am 17. Mai 1802).»",
+    "locatorEn": "“Am 23. April 1799 feierte er sein funfzigjähriges Ehejubiläum mit seiner Gemahlin Sophia Antoinette, der dritten Tochter des Herzogs Ferdinand Albrecht von Braunschweig-Wolfenbüttel (gest. am 17. Mai 1802).”"
+   }
+  ]
+ },
+ "person:KARLWILHFERDBRUNSWICK:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Joseph König · Karl Wilhelm Ferdinand · Neue Deutsche Biographie 11 (1977), S. 224–225",
+    "url": "https://www.deutsche-biographie.de/gnd11913988X.html#ndbcontent",
+    "locator": "«Genealogie V Hzg. Karl I. v. B. u. L. ( † 1780 , s. NDB XI); M Philippine Charlotte ( † 1801), T d. Kg. Friedrich Wilhelm I. in Preußen»",
+    "locatorEn": "“Genealogie V Hzg. Karl I. v. B. u. L. ( † 1780 , s. NDB XI); M Philippine Charlotte ( † 1801), T d. Kg. Friedrich Wilhelm I. in Preußen”"
+   }
+  ]
+ },
+ "person:KARLWILHFERDBRUNSWICK:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Joseph König · Karl Wilhelm Ferdinand · Neue Deutsche Biographie 11 (1977), S. 224–225",
+    "url": "https://www.deutsche-biographie.de/gnd11913988X.html#ndbcontent",
+    "locator": "«Genealogie V Hzg. Karl I. v. B. u. L. ( † 1780 , s. NDB XI); M Philippine Charlotte ( † 1801), T d. Kg. Friedrich Wilhelm I. in Preußen»",
+    "locatorEn": "“Genealogie V Hzg. Karl I. v. B. u. L. ( † 1780 , s. NDB XI); M Philippine Charlotte ( † 1801), T d. Kg. Friedrich Wilhelm I. in Preußen”"
+   }
+  ]
+ },
+ "person:ERNST2SGA:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "August Beck · Ernst II. Ludwig · Allgemeine Deutsche Biographie 6 (1877), S. 308–313",
+    "url": "https://www.deutsche-biographie.de/gnd102109109.html#adbcontent",
+    "locator": "«war der Sohn des Herzogs Friedrich III. und der Prinzessin Louise Dorothea, Tochter Herzog Ernst Ludwigs I. von Sachsen-Meiningen»",
+    "locatorEn": "“war der Sohn des Herzogs Friedrich III. und der Prinzessin Louise Dorothea, Tochter Herzog Ernst Ludwigs I. von Sachsen-Meiningen”"
+   }
+  ]
+ },
+ "person:ERNST2SGA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "August Beck · Ernst II. Ludwig · Allgemeine Deutsche Biographie 6 (1877), S. 308–313",
+    "url": "https://www.deutsche-biographie.de/gnd102109109.html#adbcontent",
+    "locator": "«war der Sohn des Herzogs Friedrich III. und der Prinzessin Louise Dorothea, Tochter Herzog Ernst Ludwigs I. von Sachsen-Meiningen»",
+    "locatorEn": "“war der Sohn des Herzogs Friedrich III. und der Prinzessin Louise Dorothea, Tochter Herzog Ernst Ludwigs I. von Sachsen-Meiningen”"
+   }
+  ]
+ },
+ "person:ERNST2SGA:spouse:CHARLAMALIESGA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "August Beck · Ernst II. Ludwig · Allgemeine Deutsche Biographie 6 (1877), S. 308–313",
+    "url": "https://www.deutsche-biographie.de/gnd102109109.html#adbcontent",
+    "locator": "«vermählte sich (21. März 1769) mit der Prinzessin Maria Charlotte Amalie, der ältesten Tochter des Herzogs Anton Ulrich von Sachsen-Meiningen»",
+    "locatorEn": "“vermählte sich (21. März 1769) mit der Prinzessin Maria Charlotte Amalie, der ältesten Tochter des Herzogs Anton Ulrich von Sachsen-Meiningen”"
+   }
+  ]
+ },
+ "person:AUGUSTSGA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "A. B. · August, Emil Leopold · Allgemeine Deutsche Biographie 1 (1875), S. 681–683",
+    "url": "https://www.deutsche-biographie.de/gnd100289614.html#adbcontent",
+    "locator": "«der zweitgeborene Sohn Herzog Ernsts II. und der Prinzessin Charlotte Amalia von Sachsen-Meiningen»",
+    "locatorEn": "“der zweitgeborene Sohn Herzog Ernsts II. und der Prinzessin Charlotte Amalia von Sachsen-Meiningen”"
+   }
+  ]
+ },
+ "person:ERNSTFRIEDSCS:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "August Beck · Ernst Friedrich · Allgemeine Deutsche Biographie 6 (1877), S. 317",
+    "url": "https://www.deutsche-biographie.de/gnd100265979.html#adbcontent",
+    "locator": "«war der Sohn des Herzogs Franz Josias von Sachsen-Saalfeld und der Prinzessin Anna Sophia, Tochter des Fürsten Ludwig Friedrich von Schwarzburg-Rudolstadt»",
+    "locatorEn": "“war der Sohn des Herzogs Franz Josias von Sachsen-Saalfeld und der Prinzessin Anna Sophia, Tochter des Fürsten Ludwig Friedrich von Schwarzburg-Rudolstadt”"
+   }
+  ]
+ },
+ "person:ERNSTFRIEDSCS:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "August Beck · Ernst Friedrich · Allgemeine Deutsche Biographie 6 (1877), S. 317",
+    "url": "https://www.deutsche-biographie.de/gnd100265979.html#adbcontent",
+    "locator": "«war der Sohn des Herzogs Franz Josias von Sachsen-Saalfeld und der Prinzessin Anna Sophia, Tochter des Fürsten Ludwig Friedrich von Schwarzburg-Rudolstadt»",
+    "locatorEn": "“war der Sohn des Herzogs Franz Josias von Sachsen-Saalfeld und der Prinzessin Anna Sophia, Tochter des Fürsten Ludwig Friedrich von Schwarzburg-Rudolstadt”"
+   }
+  ]
+ },
+ "person:ERNSTFRIEDSCS:spouse:SOPHANTSCS": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "August Beck · Ernst Friedrich · Allgemeine Deutsche Biographie 6 (1877), S. 317",
+    "url": "https://www.deutsche-biographie.de/gnd100265979.html#adbcontent",
+    "locator": "«Am 23. April 1799 feierte er sein funfzigjähriges Ehejubiläum mit seiner Gemahlin Sophia Antoinette, der dritten Tochter des Herzogs Ferdinand Albrecht von Braunschweig-Wolfenbüttel (gest. am 17. Mai 1802).»",
+    "locatorEn": "“Am 23. April 1799 feierte er sein funfzigjähriges Ehejubiläum mit seiner Gemahlin Sophia Antoinette, der dritten Tochter des Herzogs Ferdinand Albrecht von Braunschweig-Wolfenbüttel (gest. am 17. Mai 1802).”"
+   }
+  ]
+ },
+ "person:FRANZSCS:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "August Beck · Franz Friedrich Anton · Allgemeine Deutsche Biographie 7 (1878), S. 296–297",
+    "url": "https://www.deutsche-biographie.de/gnd11940124X.html#adbcontent",
+    "locator": "«war der Sohn des Herzogs Ernst Friedrich und der Prinzessin Sophia Antonia, der Tochter des Herzogs Ferdinand Albrecht II. von Braunschweig-Wolfenbüttel»",
+    "locatorEn": "“war der Sohn des Herzogs Ernst Friedrich und der Prinzessin Sophia Antonia, der Tochter des Herzogs Ferdinand Albrecht II. von Braunschweig-Wolfenbüttel”"
+   }
+  ]
+ }
+}

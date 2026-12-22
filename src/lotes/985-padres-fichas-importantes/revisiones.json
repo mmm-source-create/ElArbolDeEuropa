@@ -1,0 +1,535 @@
+{
+ "person:FEDERICO2SUABIA:spouse:JUDITBAVSUABIA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Swabia",
+    "url": "https://fmg.ac/Projects/MedLands/SWABIA.htm",
+    "locator": "MedLands: «3. FRIEDRICH von Staufen (1090-Alzey 4 or 6 Apr 1147, bur Walburg Abbey)» … «He succeeded his father as FRIEDRICH II \"der Einäugige\" Duke of Swabia in 1105. Regent of Germany 1116.»",
+    "locatorEn": "MedLands: “3. FRIEDRICH von Staufen (1090-Alzey 4 or 6 Apr 1147, bur Walburg Abbey)” … “He succeeded his father as FRIEDRICH II \"der Einäugige\" Duke of Swabia in 1105. Regent of Germany 1116.”"
+   }
+  ]
+ },
+ "person:JUDITBAVSUABIA:spouse:FEDERICO2SUABIA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Swabia",
+    "url": "https://fmg.ac/Projects/MedLands/SWABIA.htm",
+    "locator": "MedLands: «m firstly ([1119/21]) JUDITH of Bavaria , daughter of HEINRICH \"dem Schwarzen\" Duke of Bavaria [Welf] & his wife Wulfhild of Saxony [Billung] (after 1100-22 Feb [1130/31], bur Walburg im Heiligen Forst, Alsace )»",
+    "locatorEn": "MedLands: “m firstly ([1119/21]) JUDITH of Bavaria , daughter of HEINRICH \"dem Schwarzen\" Duke of Bavaria [Welf] & his wife Wulfhild of Saxony [Billung] (after 1100-22 Feb [1130/31], bur Walburg im Heiligen Forst, Alsace )”"
+   }
+  ]
+ },
+ "person:KNUDLAVARD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "MedLands: «KNUD \"Lavard/the Lord\" (Roskilde 12 [Mar/Apr] [1096]-murdered Haraldsted Skov, near Ringsted 7 Jan 1131, bur Ringsted)» … «He was appointed Count in Sønderjylland [Schleswig] in 1115 by his uncle Niels King of Denmark.»",
+    "locatorEn": "MedLands: “KNUD \"Lavard/the Lord\" (Roskilde 12 [Mar/Apr] [1096]-murdered Haraldsted Skov, near Ringsted 7 Jan 1131, bur Ringsted)” … “He was appointed Count in Sønderjylland [Schleswig] in 1115 by his uncle Niels King of Denmark.”"
+   }
+  ]
+ },
+ "person:KNUDLAVARD:spouse:INGEBORGKIEV": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "MedLands: «KNUD \"Lavard/the Lord\" (Roskilde 12 [Mar/Apr] [1096]-murdered Haraldsted Skov, near Ringsted 7 Jan 1131, bur Ringsted)» … «He was appointed Count in Sønderjylland [Schleswig] in 1115 by his uncle Niels King of Denmark.»",
+    "locatorEn": "MedLands: “KNUD \"Lavard/the Lord\" (Roskilde 12 [Mar/Apr] [1096]-murdered Haraldsted Skov, near Ringsted 7 Jan 1131, bur Ringsted)” … “He was appointed Count in Sønderjylland [Schleswig] in 1115 by his uncle Niels King of Denmark.”"
+   }
+  ]
+ },
+ "person:INGEBORGKIEV:spouse:KNUDLAVARD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "MedLands: «m ([1116]) INGEBORG Mstislavna , daughter of MSTISLAV I Vladimirovich Grand Prince of Kiev & his first wife Christine of Sweden (-after 1131)»",
+    "locatorEn": "MedLands: “m ([1116]) INGEBORG Mstislavna , daughter of MSTISLAV I Vladimirovich Grand Prince of Kiev & his first wife Christine of Sweden (-after 1131)”"
+   }
+  ]
+ },
+ "person:EDUVIGESANHALT:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Anhalt",
+    "url": "https://fmg.ac/Projects/MedLands/ANHALT.htm",
+    "locator": "MedLands: «HEDWIG von Anhalt (-21 Dec 1259, bur Liegnitz Dominikanerkirche)» … «The Epytaphia ducum Slezie record the death \" 1259 12 Kal Ian \" of \" Hedwigis uxor eiusdem ducis Bolezlai Legnitzensis filia comitis de Anhalt \"»",
+    "locatorEn": "MedLands: “HEDWIG von Anhalt (-21 Dec 1259, bur Liegnitz Dominikanerkirche)” … “The Epytaphia ducum Slezie record the death \" 1259 12 Kal Ian \" of \" Hedwigis uxor eiusdem ducis Bolezlai Legnitzensis filia comitis de Anhalt \"”"
+   }
+  ]
+ },
+ "person:EDUVIGESANHALT:spouse:BOLESLAO2LEGNICA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Anhalt",
+    "url": "https://fmg.ac/Projects/MedLands/ANHALT.htm",
+    "locator": "MedLands: «HEDWIG von Anhalt (-21 Dec 1259, bur Liegnitz Dominikanerkirche)» … «The Epytaphia ducum Slezie record the death \" 1259 12 Kal Ian \" of \" Hedwigis uxor eiusdem ducis Bolezlai Legnitzensis filia comitis de Anhalt \"»",
+    "locatorEn": "MedLands: “HEDWIG von Anhalt (-21 Dec 1259, bur Liegnitz Dominikanerkirche)” … “The Epytaphia ducum Slezie record the death \" 1259 12 Kal Ian \" of \" Hedwigis uxor eiusdem ducis Bolezlai Legnitzensis filia comitis de Anhalt \"”"
+   }
+  ]
+ },
+ "person:MARGARITASAJWITT:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «MARGARETA von Sachsen-Wittenberg , daughter of WENZEL Elector of Saxony & his wife Cecilia di Carrara (-12 Jun 1418, bur Lüneburg St Michael)» … «the younger daughter Margarete married Bernhard»",
+    "locatorEn": "MedLands: “MARGARETA von Sachsen-Wittenberg , daughter of WENZEL Elector of Saxony & his wife Cecilia di Carrara (-12 Jun 1418, bur Lüneburg St Michael)” … “the younger daughter Margarete married Bernhard”"
+   }
+  ]
+ },
+ "person:MARGARITASAJWITT:spouse:BERN1BRUN": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «MARGARETA von Sachsen-Wittenberg , daughter of WENZEL Elector of Saxony & his wife Cecilia di Carrara (-12 Jun 1418, bur Lüneburg St Michael)» … «the younger daughter Margarete married Bernhard»",
+    "locatorEn": "MedLands: “MARGARETA von Sachsen-Wittenberg , daughter of WENZEL Elector of Saxony & his wife Cecilia di Carrara (-12 Jun 1418, bur Lüneburg St Michael)” … “the younger daughter Margarete married Bernhard”"
+   }
+  ]
+ },
+ "person:ADELAIDAHABSOPAVA:spouse:NICOLAS1OPAVA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «ADELHEID von Habsburg , [671] [niece of RUDOLF I Graf von Habsburg King of Germany] , daughter of --- (-1313). The primary source which confirms her parentage and marriage has not yet been identified.»",
+    "locatorEn": "MedLands: “ADELHEID von Habsburg , [671] [niece of RUDOLF I Graf von Habsburg King of Germany] , daughter of --- (-1313). The primary source which confirms her parentage and marriage has not yet been identified.”"
+   }
+  ]
+ },
+ "person:MAGNUS1BRUN:spouse:SOFIABRANDBRUN": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «MAGNUS von Braunschweig , son of ALBRECHT II \"der Fette/der Feiste\" Herzog von Braunschweig und Lüneburg in Göttingen und Braunschweig & his wife Richza von Werle ([1304]-[15 Jun/15 Aug] 1369, bur Lüneburg St Michaelis)» … «Magnus becoming Herzog von Braunschweig in Braunschweig 1345»",
+    "locatorEn": "MedLands: “MAGNUS von Braunschweig , son of ALBRECHT II \"der Fette/der Feiste\" Herzog von Braunschweig und Lüneburg in Göttingen und Braunschweig & his wife Richza von Werle ([1304]-[15 Jun/15 Aug] 1369, bur Lüneburg St Michaelis)” … “Magnus becoming Herzog von Braunschweig in Braunschweig 1345”"
+   }
+  ]
+ },
+ "person:SOFIABRANDBRUN:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «SOPHIE von Brandenburg , daughter of HEINRICH I \"Ohne Land\" Markgraf von Brandenburg [Askanier] & his wife Agnes von Bayern (1300-[1356])» … «Magnus I & his wife had nine children»",
+    "locatorEn": "MedLands: “SOPHIE von Brandenburg , daughter of HEINRICH I \"Ohne Land\" Markgraf von Brandenburg [Askanier] & his wife Agnes von Bayern (1300-[1356])” … “Magnus I & his wife had nine children”"
+   }
+  ]
+ },
+ "person:SOFIABRANDBRUN:spouse:MAGNUS1BRUN": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «SOPHIE von Brandenburg , daughter of HEINRICH I \"Ohne Land\" Markgraf von Brandenburg [Askanier] & his wife Agnes von Bayern (1300-[1356])» … «Magnus I & his wife had nine children»",
+    "locatorEn": "MedLands: “SOPHIE von Brandenburg , daughter of HEINRICH I \"Ohne Land\" Markgraf von Brandenburg [Askanier] & his wife Agnes von Bayern (1300-[1356])” … “Magnus I & his wife had nine children”"
+   }
+  ]
+ },
+ "person:CATALINAANHALTBRUN:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «KATHARINA von Anhalt , daughter of BERNHARD III Fürst von Anhalt-Bernburg & his second wife Mathilde von Anhalt in Köthen und Zerbst (-30 Jan 1390, bur Lüneburg St Michaelis)» … «Magnus II & his wife had twelve children»",
+    "locatorEn": "MedLands: “KATHARINA von Anhalt , daughter of BERNHARD III Fürst von Anhalt-Bernburg & his second wife Mathilde von Anhalt in Köthen und Zerbst (-30 Jan 1390, bur Lüneburg St Michaelis)” … “Magnus II & his wife had twelve children”"
+   }
+  ]
+ },
+ "person:CATALINAANHALTBRUN:spouse:MAGNUS2BRUN": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «KATHARINA von Anhalt , daughter of BERNHARD III Fürst von Anhalt-Bernburg & his second wife Mathilde von Anhalt in Köthen und Zerbst (-30 Jan 1390, bur Lüneburg St Michaelis)» … «Magnus II & his wife had twelve children»",
+    "locatorEn": "MedLands: “KATHARINA von Anhalt , daughter of BERNHARD III Fürst von Anhalt-Bernburg & his second wife Mathilde von Anhalt in Köthen und Zerbst (-30 Jan 1390, bur Lüneburg St Michaelis)” … “Magnus II & his wife had twelve children”"
+   }
+  ]
+ },
+ "person:SOFIAPOMBRUN:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «SOPHIE von Pommern , daughter of WARTISLAW VI Duke of Pomerania-Wolgast & his wife Anna von Mecklenburg (-28 Jun 1406)» … «married “ Soffyam des Hertoghen dochter van Bard unde Wolgast ”»",
+    "locatorEn": "MedLands: “SOPHIE von Pommern , daughter of WARTISLAW VI Duke of Pomerania-Wolgast & his wife Anna von Mecklenburg (-28 Jun 1406)” … “married “ Soffyam des Hertoghen dochter van Bard unde Wolgast ””"
+   }
+  ]
+ },
+ "person:SOFIAPOMBRUN:spouse:ENRIQCLEMBRUN": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «SOPHIE von Pommern , daughter of WARTISLAW VI Duke of Pomerania-Wolgast & his wife Anna von Mecklenburg (-28 Jun 1406)» … «married “ Soffyam des Hertoghen dochter van Bard unde Wolgast ”»",
+    "locatorEn": "MedLands: “SOPHIE von Pommern , daughter of WARTISLAW VI Duke of Pomerania-Wolgast & his wife Anna von Mecklenburg (-28 Jun 1406)” … “married “ Soffyam des Hertoghen dochter van Bard unde Wolgast ””"
+   }
+  ]
+ },
+ "person:FED1BARBARROJA:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Swabia",
+    "url": "https://fmg.ac/Projects/MedLands/SWABIA.htm",
+    "locator": "MedLands: «FRIEDRICH von Staufen , son of FRIEDRICH II \"der Einäugige\" von Staufen Duke of Swabia & his first wife Judith of Bavaria (1122-drowned Göks or Saleph River, Asia Minor 10 Jun 1190»",
+    "locatorEn": "MedLands: “FRIEDRICH von Staufen , son of FRIEDRICH II \"der Einäugige\" von Staufen Duke of Swabia & his first wife Judith of Bavaria (1122-drowned Göks or Saleph River, Asia Minor 10 Jun 1190”"
+   }
+  ]
+ },
+ "person:FED1BARBARROJA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Swabia",
+    "url": "https://fmg.ac/Projects/MedLands/SWABIA.htm",
+    "locator": "MedLands: «FRIEDRICH von Staufen , son of FRIEDRICH II \"der Einäugige\" von Staufen Duke of Swabia & his first wife Judith of Bavaria (1122-drowned Göks or Saleph River, Asia Minor 10 Jun 1190»",
+    "locatorEn": "MedLands: “FRIEDRICH von Staufen , son of FRIEDRICH II \"der Einäugige\" von Staufen Duke of Swabia & his first wife Judith of Bavaria (1122-drowned Göks or Saleph River, Asia Minor 10 Jun 1190”"
+   }
+  ]
+ },
+ "person:BERTASUABIALOR:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Swabia",
+    "url": "https://fmg.ac/Projects/MedLands/SWABIA.htm",
+    "locator": "MedLands: «The Historia Welforum names \" Fridericum imperatorem nostrum et uxorem Mathei ducis Lotharingiæ \" as the children of \" Friderico Suevorum duci \" and his wife Judith»",
+    "locatorEn": "MedLands: “The Historia Welforum names \" Fridericum imperatorem nostrum et uxorem Mathei ducis Lotharingiæ \" as the children of \" Friderico Suevorum duci \" and his wife Judith”"
+   }
+  ]
+ },
+ "person:BERTASUABIALOR:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Swabia",
+    "url": "https://fmg.ac/Projects/MedLands/SWABIA.htm",
+    "locator": "MedLands: «The Historia Welforum names \" Fridericum imperatorem nostrum et uxorem Mathei ducis Lotharingiæ \" as the children of \" Friderico Suevorum duci \" and his wife Judith»",
+    "locatorEn": "MedLands: “The Historia Welforum names \" Fridericum imperatorem nostrum et uxorem Mathei ducis Lotharingiæ \" as the children of \" Friderico Suevorum duci \" and his wife Judith”"
+   }
+  ]
+ },
+ "person:VALDEMAR1DEN:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "MedLands: «VALDEMAR Knudsen , son of KNUT \"Lavard\" Duke of South Jutland/Sønderjylland [Schleswig] and King of the Obotriten & his wife Ingeborg Mstislavna of Kiev (14 Jan 1131-Vordingborg 12 May 1182»",
+    "locatorEn": "MedLands: “VALDEMAR Knudsen , son of KNUT \"Lavard\" Duke of South Jutland/Sønderjylland [Schleswig] and King of the Obotriten & his wife Ingeborg Mstislavna of Kiev (14 Jan 1131-Vordingborg 12 May 1182”"
+   }
+  ]
+ },
+ "person:VALDEMAR1DEN:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "MedLands: «VALDEMAR Knudsen , son of KNUT \"Lavard\" Duke of South Jutland/Sønderjylland [Schleswig] and King of the Obotriten & his wife Ingeborg Mstislavna of Kiev (14 Jan 1131-Vordingborg 12 May 1182»",
+    "locatorEn": "MedLands: “VALDEMAR Knudsen , son of KNUT \"Lavard\" Duke of South Jutland/Sønderjylland [Schleswig] and King of the Obotriten & his wife Ingeborg Mstislavna of Kiev (14 Jan 1131-Vordingborg 12 May 1182”"
+   }
+  ]
+ },
+ "person:BOLESLAO2LEGNICA:spouse:EDUVIGESANHALT": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Anhalt",
+    "url": "https://fmg.ac/Projects/MedLands/ANHALT.htm",
+    "locator": "MedLands: «HEDWIG von Anhalt (-21 Dec 1259, bur Liegnitz Dominikanerkirche)» … «The Epytaphia ducum Slezie record the death \" 1259 12 Kal Ian \" of \" Hedwigis uxor eiusdem ducis Bolezlai Legnitzensis filia comitis de Anhalt \"»",
+    "locatorEn": "MedLands: “HEDWIG von Anhalt (-21 Dec 1259, bur Liegnitz Dominikanerkirche)” … “The Epytaphia ducum Slezie record the death \" 1259 12 Kal Ian \" of \" Hedwigis uxor eiusdem ducis Bolezlai Legnitzensis filia comitis de Anhalt \"”"
+   }
+  ]
+ },
+ "person:BOLKO1SWIDNICA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «BOLKO von Liegnitz , son of BOLESLAW Duke of Lower Silesia, Liegnitz and Glogau & his first wife Hedwig von Anhalt ([1252/56]-Grüssow [Krzeszów] 9 Nov 1301»",
+    "locatorEn": "MedLands: “BOLKO von Liegnitz , son of BOLESLAW Duke of Lower Silesia, Liegnitz and Glogau & his first wife Hedwig von Anhalt ([1252/56]-Grüssow [Krzeszów] 9 Nov 1301”"
+   }
+  ]
+ },
+ "person:ENRIQUE5LEGNICA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «HEINRICH von Liegnitz, son of BOLESLAW II \"Rogatka\" Duke of Silesia, Liegnitz and Glogau & his first wife Hedwig von Anhalt ([1248]-22 Feb 1296)»",
+    "locatorEn": "MedLands: “HEINRICH von Liegnitz, son of BOLESLAW II \"Rogatka\" Duke of Silesia, Liegnitz and Glogau & his first wife Hedwig von Anhalt ([1248]-22 Feb 1296)”"
+   }
+  ]
+ },
+ "person:BERN1BRUN:spouse:MARGARITASAJWITT": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «MARGARETA von Sachsen-Wittenberg , daughter of WENZEL Elector of Saxony & his wife Cecilia di Carrara (-12 Jun 1418, bur Lüneburg St Michael)» … «the younger daughter Margarete married Bernhard»",
+    "locatorEn": "MedLands: “MARGARETA von Sachsen-Wittenberg , daughter of WENZEL Elector of Saxony & his wife Cecilia di Carrara (-12 Jun 1418, bur Lüneburg St Michael)” … “the younger daughter Margarete married Bernhard”"
+   }
+  ]
+ },
+ "person:BERN1BRUN:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «Magnus II & his wife had twelve children» … «6. BERNHARD von Braunschweig-Lüneburg (-11 Jun Winsen 1434, bur Lüneburg St Michael)»",
+    "locatorEn": "MedLands: “Magnus II & his wife had twelve children” … “6. BERNHARD von Braunschweig-Lüneburg (-11 Jun Winsen 1434, bur Lüneburg St Michael)”"
+   }
+  ]
+ },
+ "person:FED2BRUNLUN:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «FRIEDRICH von Braunschweig , son of BERNHARD I Herzog von Braunschweig und Lüneburg & his wife Margareta von Sachsen-Wittenberg (-Celle 19 Mar 1478»",
+    "locatorEn": "MedLands: “FRIEDRICH von Braunschweig , son of BERNHARD I Herzog von Braunschweig und Lüneburg & his wife Margareta von Sachsen-Wittenberg (-Celle 19 Mar 1478”"
+   }
+  ]
+ },
+ "person:OTTOCOJOLUN:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «Bernhard I & his wife had [four] children: a) OTTO von Braunschweig (-27 May or 1 Jun 1445, bur Lüneburg St Michael)»",
+    "locatorEn": "MedLands: “Bernhard I & his wife had [four] children: a) OTTO von Braunschweig (-27 May or 1 Jun 1445, bur Lüneburg St Michael)”"
+   }
+  ]
+ },
+ "person:NICOLAS1OPAVA:spouse:ADELAIDAHABSOPAVA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «ADELHEID von Habsburg , [671] [niece of RUDOLF I Graf von Habsburg King of Germany] , daughter of --- (-1313). The primary source which confirms her parentage and marriage has not yet been identified.»",
+    "locatorEn": "MedLands: “ADELHEID von Habsburg , [671] [niece of RUDOLF I Graf von Habsburg King of Germany] , daughter of --- (-1313). The primary source which confirms her parentage and marriage has not yet been identified.”"
+   }
+  ]
+ },
+ "person:NICOLAS2OPAVA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «NIKOLAUS von Troppau , son of NIKOLAUS I Duke of Troppau [Přemyslid] & his wife Adelheid von Habsburg ([1288]-8 Dec 1365)»",
+    "locatorEn": "MedLands: “NIKOLAUS von Troppau , son of NIKOLAUS I Duke of Troppau [Přemyslid] & his wife Adelheid von Habsburg ([1288]-8 Dec 1365)”"
+   }
+  ]
+ },
+ "person:MAGNUS2BRUN:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «MAGNUS von Braunschweig , son of MAGNUS I \"dem Frommen\" Herzog von Braunschweig in Braunschweig und Göttingen & his wife Sophie von Brandenburg ([1328]-killed in battle near Leveste 26 Jul 1373»",
+    "locatorEn": "MedLands: “MAGNUS von Braunschweig , son of MAGNUS I \"dem Frommen\" Herzog von Braunschweig in Braunschweig und Göttingen & his wife Sophie von Brandenburg ([1328]-killed in battle near Leveste 26 Jul 1373”"
+   }
+  ]
+ },
+ "person:MAGNUS2BRUN:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «MAGNUS von Braunschweig , son of MAGNUS I \"dem Frommen\" Herzog von Braunschweig in Braunschweig und Göttingen & his wife Sophie von Brandenburg ([1328]-killed in battle near Leveste 26 Jul 1373»",
+    "locatorEn": "MedLands: “MAGNUS von Braunschweig , son of MAGNUS I \"dem Frommen\" Herzog von Braunschweig in Braunschweig und Göttingen & his wife Sophie von Brandenburg ([1328]-killed in battle near Leveste 26 Jul 1373”"
+   }
+  ]
+ },
+ "person:MAGNUS2BRUN:spouse:CATALINAANHALTBRUN": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «KATHARINA von Anhalt , daughter of BERNHARD III Fürst von Anhalt-Bernburg & his second wife Mathilde von Anhalt in Köthen und Zerbst (-30 Jan 1390, bur Lüneburg St Michaelis)» … «Magnus II & his wife had twelve children»",
+    "locatorEn": "MedLands: “KATHARINA von Anhalt , daughter of BERNHARD III Fürst von Anhalt-Bernburg & his second wife Mathilde von Anhalt in Köthen und Zerbst (-30 Jan 1390, bur Lüneburg St Michaelis)” … “Magnus II & his wife had twelve children”"
+   }
+  ]
+ },
+ "person:ENRIQCLEMBRUN:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «Magnus II & his wife had twelve children» … «7. HEINRICH von Braunschweig (-Ülzen 14 Oct 1416, bur Braunschweig)»",
+    "locatorEn": "MedLands: “Magnus II & his wife had twelve children” … “7. HEINRICH von Braunschweig (-Ülzen 14 Oct 1416, bur Braunschweig)”"
+   }
+  ]
+ },
+ "person:ENRIQCLEMBRUN:spouse:SOFIAPOMBRUN": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «SOPHIE von Pommern , daughter of WARTISLAW VI Duke of Pomerania-Wolgast & his wife Anna von Mecklenburg (-28 Jun 1406)» … «married “ Soffyam des Hertoghen dochter van Bard unde Wolgast ”»",
+    "locatorEn": "MedLands: “SOPHIE von Pommern , daughter of WARTISLAW VI Duke of Pomerania-Wolgast & his wife Anna von Mecklenburg (-28 Jun 1406)” … “married “ Soffyam des Hertoghen dochter van Bard unde Wolgast ””"
+   }
+  ]
+ },
+ "person:GUILL1BRUN:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brunswick",
+    "url": "https://fmg.ac/Projects/MedLands/BRUNSWICK.htm",
+    "locator": "MedLands: «Heinrich II & his first wife had two children» … «2. WILHELM von Braunschweig-Wolfenbüttel (1392-Braunschweig 25 Jul 1482, bur Braunschweig Cathedral)»",
+    "locatorEn": "MedLands: “Heinrich II & his first wife had two children” … “2. WILHELM von Braunschweig-Wolfenbüttel (1392-Braunschweig 25 Jul 1482, bur Braunschweig Cathedral)”"
+   }
+  ]
+ },
+ "person:LUDOVICO1ETR:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Northern Italy after 1400",
+    "url": "https://fmg.ac/Projects/MedLands/NORTHERN%20ITALY%20after%201400.htm",
+    "locator": "MedLands: «LODOVICO di Borbone Prince of Parma , son of FERDINANDO di Borbone Duke of Parma, Piacenza, and Guastalla & his wife Maria Amalie Archduchess of Austria (Piacenza 5 Jul 1773-Palazzo Pitti, Florence 27 May 1803»",
+    "locatorEn": "MedLands: “LODOVICO di Borbone Prince of Parma , son of FERDINANDO di Borbone Duke of Parma, Piacenza, and Guastalla & his wife Maria Amalie Archduchess of Austria (Piacenza 5 Jul 1773-Palazzo Pitti, Florence 27 May 1803”"
+   }
+  ]
+ },
+ "person:NICOLASLORENA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Capet",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm",
+    "locator": "MedLands: «NICOLAS d'Anjou Duca di Calabria, son of JEAN d'Anjou Duca di Calabria & his wife Marie de Bourbon (Nancy [1/7] Jul 1448-Nancy 27 Jul 1473»",
+    "locatorEn": "MedLands: “NICOLAS d'Anjou Duca di Calabria, son of JEAN d'Anjou Duca di Calabria & his wife Marie de Bourbon (Nancy [1/7] Jul 1448-Nancy 27 Jul 1473”"
+   }
+  ]
+ },
+ "person:BEATRIZBRANDSWID:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «daughter of OTTO V Markgraf von Brandenburg & his wife Judith von Henneberg (1270-[10 Apr 1312/26 Apr 1316])»",
+    "locatorEn": "MedLands: “daughter of OTTO V Markgraf von Brandenburg & his wife Judith von Henneberg (1270-[10 Apr 1312/26 Apr 1316])”"
+   }
+  ]
+ }
+}
