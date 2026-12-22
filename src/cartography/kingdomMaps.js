@@ -2,7 +2,7 @@ import {SILESIAN_DUCAL_COLORS} from './silesianDucalCores.js';
 import {FORELANDS_TYROL_COLOR} from './institutionalPolities638.js';
 import {SEPARATE_EXTERIOR_POLICIES} from './foreignPolicyExceptions.js';
 import {EASTERN_EUROPE_COLORS} from './easternEuropeColors.js';
-import {ORANGE_NASSAU, POLAND_LITHUANIA_COLOR, BURGUNDIAN_COLOR, ENGLISH_CROWN_COLOR, GREAT_BRITAIN_COLOR, SAVOY_COLOR} from './mapColors.js';
+import {ORANGE_NASSAU, POLAND_LITHUANIA_COLOR, BURGUNDIAN_COLOR, ENGLISH_CROWN_COLOR, GREAT_BRITAIN_COLOR, SAVOY_COLOR, KAZAKH_KHANATE_COLOR} from './mapColors.js';
 import {authorityKind} from '../domain/government/authorityKind.js';
 import {reinadosActivos} from '../domain/government/reigns.js';
 import {fnv1a} from '../utils/hash.js';
@@ -416,6 +416,7 @@ export const REINO_COLOR = {
   Baden: '#7B5968',
   Brunswick: '#536F7E',
   Mecklemburgo: '#6D7151',
+  'Kanato kazajo': KAZAKH_KHANATE_COLOR,
   Módena: '#7E5E42',
   Alençon: '#5D7090',
   Foix: '#6F7650',

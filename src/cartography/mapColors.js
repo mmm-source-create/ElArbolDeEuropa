@@ -11,6 +11,7 @@ export const SAVOY_COLOR = '#8175A7';
 // The Commonwealth stays apart from the violet Bohemian crown, Moravia and
 // Transylvania that border it.
 export const POLAND_LITHUANIA_COLOR = '#C4627A';
+export const KAZAKH_KHANATE_COLOR = '#9E389F';
 // Lighter tints of the royal blue: a fief or apanage reads as part of the
 // kingdom, while each principality keeps a tone of its own. Neighbours never
 // share a tint (see build-french-fief-tints.mjs).
