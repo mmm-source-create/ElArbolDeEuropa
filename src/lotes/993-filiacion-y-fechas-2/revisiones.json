@@ -1,0 +1,600 @@
+{
+ "person:FEL3FRA:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, France, Capetian kings",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm",
+    "locator": "MedLands: «PHILIPPE de France, son of LOUIS IX King of France & his wife Marguerite de Provence»",
+    "locatorEn": "MedLands: “PHILIPPE de France, son of LOUIS IX King of France & his wife Marguerite de Provence”"
+   }
+  ]
+ },
+ "person:CARLOS5FRA:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, France, Capetian kings",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm",
+    "locator": "MedLands: «CHARLES de France, son of JEAN de France Duc de Guyenne [later JEAN II \"le Bon\" King of France] & his first wife Jutta [Bonne] of Bohemia [Luxembourg]»",
+    "locatorEn": "MedLands: “CHARLES de France, son of JEAN de France Duc de Guyenne [later JEAN II \"le Bon\" King of France] & his first wife Jutta [Bonne] of Bohemia [Luxembourg]”"
+   }
+  ]
+ },
+ "person:LUIS7FRA:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "approximate",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, France, Capetian kings",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm",
+    "locator": "MedLands: «LOUIS de France, son of LOUIS VI King of France & his wife Adélaïde de Maurienne [Savoie] (1120-Paris»",
+    "locatorEn": "MedLands: “LOUIS de France, son of LOUIS VI King of France & his wife Adélaïde de Maurienne [Savoie] (1120-Paris”"
+   }
+  ]
+ },
+ "person:JUANAFRABORBON:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "approximate",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, France, Capetian kings",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm",
+    "locator": "MedLands: «7. JEANNE de France ([1435]-Château de Moulins, Allier 4 May 1482»",
+    "locatorEn": "MedLands: “7. JEANNE de France ([1435]-Château de Moulins, Allier 4 May 1482”"
+   }
+  ]
+ },
+ "person:JUANAFRABORBON:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, France, Capetian kings",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm",
+    "locator": "MedLands: «7. JEANNE de France ([1435]-Château de Moulins, Allier 4 May 1482»",
+    "locatorEn": "MedLands: “7. JEANNE de France ([1435]-Château de Moulins, Allier 4 May 1482”"
+   }
+  ]
+ },
+ "person:SUSANABORBON:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+    "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+    "locator": "MedLands: «SUZANNE de Bourbon (10 May 1491-Château de Châtellerault 28 Apr 1521»",
+    "locatorEn": "MedLands: “SUZANNE de Bourbon (10 May 1491-Château de Châtellerault 28 Apr 1521”"
+   }
+  ]
+ },
+ "person:SUSANABORBON:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+    "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+    "locator": "MedLands: «SUZANNE de Bourbon (10 May 1491-Château de Châtellerault 28 Apr 1521»",
+    "locatorEn": "MedLands: “SUZANNE de Bourbon (10 May 1491-Château de Châtellerault 28 Apr 1521”"
+   }
+  ]
+ },
+ "person:CARLOS3BORBON:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+    "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+    "locator": "MedLands: «CHARLES de Bourbon (17 Feb 1490-killed in battle Rome 6 May 1527»",
+    "locatorEn": "MedLands: “CHARLES de Bourbon (17 Feb 1490-killed in battle Rome 6 May 1527”"
+   }
+  ]
+ },
+ "person:CARLOS3BORBON:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+    "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+    "locator": "MedLands: «CHARLES de Bourbon (17 Feb 1490-killed in battle Rome 6 May 1527»",
+    "locatorEn": "MedLands: “CHARLES de Bourbon (17 Feb 1490-killed in battle Rome 6 May 1527”"
+   }
+  ]
+ },
+ "person:CARLOSCARDBORBON:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+    "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+    "locator": "MedLands: «5. CHARLES de Bourbon (Château de Moulins 1434-Lyon 13 Sep 1488»",
+    "locatorEn": "MedLands: “5. CHARLES de Bourbon (Château de Moulins 1434-Lyon 13 Sep 1488”"
+   }
+  ]
+ },
+ "person:CARLOSCARDBORBON:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+    "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+    "locator": "MedLands: «5. CHARLES de Bourbon (Château de Moulins 1434-Lyon 13 Sep 1488»",
+    "locatorEn": "MedLands: “5. CHARLES de Bourbon (Château de Moulins 1434-Lyon 13 Sep 1488”"
+   }
+  ]
+ },
+ "person:LUISBORBLIEJA:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+    "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+    "locator": "MedLands: «6. LOUIS de Bourbon (1437-murdered at Werz, near Liège 30 Aug 1482»",
+    "locatorEn": "MedLands: “6. LOUIS de Bourbon (1437-murdered at Werz, near Liège 30 Aug 1482”"
+   }
+  ]
+ },
+ "person:LUISBORBLIEJA:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+    "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+    "locator": "MedLands: «6. LOUIS de Bourbon (1437-murdered at Werz, near Liège 30 Aug 1482»",
+    "locatorEn": "MedLands: “6. LOUIS de Bourbon (1437-murdered at Werz, near Liège 30 Aug 1482”"
+   }
+  ]
+ },
+ "person:RICARDOYORK:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, England, kings 1066-1603",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLAND,%20Kings%201066-1603.htm",
+    "locator": "MedLands: «RICHARD of York, son of RICHARD \"of Conisburgh\" Earl of Cambridge & his first wife Anne Mortimer»",
+    "locatorEn": "MedLands: “RICHARD of York, son of RICHARD \"of Conisburgh\" Earl of Cambridge & his first wife Anne Mortimer”"
+   }
+  ]
+ },
+ "person:JUANGASTE:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, England, kings 1066-1603",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLAND,%20Kings%201066-1603.htm",
+    "locator": "MedLands: «JOHN \"of Gaunt\", son of EDWARD III King of England & his wife Philippa de Hainaut»",
+    "locatorEn": "MedLands: “JOHN \"of Gaunt\", son of EDWARD III King of England & his wife Philippa de Hainaut”"
+   }
+  ]
+ },
+ "person:ENRIQ5ING:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, England, kings 1066-1603",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLAND,%20Kings%201066-1603.htm",
+    "locator": "MedLands: «King Henry IV & his first wife had seven children» … «2. HENRY \"of Monmouth\" (Monmouth Castle 9 Aug 1387»",
+    "locatorEn": "MedLands: “King Henry IV & his first wife had seven children” … “2. HENRY \"of Monmouth\" (Monmouth Castle 9 Aug 1387”"
+   }
+  ]
+ },
+ "person:ENRIQ5ING:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, England, kings 1066-1603",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLAND,%20Kings%201066-1603.htm",
+    "locator": "MedLands: «MARY de Bohun, daughter of HUMPHREY de Bohun Earl of Hereford, Essex and Northampton & his wife Joan FitzAlan» … «King Henry IV & his first wife had seven children» … «2. HENRY \"of Monmouth\" (Monmouth Castle 9 Aug 1387»",
+    "locatorEn": "MedLands: “MARY de Bohun, daughter of HUMPHREY de Bohun Earl of Hereford, Essex and Northampton & his wife Joan FitzAlan” … “King Henry IV & his first wife had seven children” … “2. HENRY \"of Monmouth\" (Monmouth Castle 9 Aug 1387”"
+   }
+  ]
+ },
+ "person:KINGAHUN:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «KINGA [Kunigunde] of Hungary, daughter of BÉLA IV King of Hungary & his wife Maria Laskarina of Nikaia (1224-Krakow 24 Jul 1292)»",
+    "locatorEn": "MedLands: “KINGA [Kunigunde] of Hungary, daughter of BÉLA IV King of Hungary & his wife Maria Laskarina of Nikaia (1224-Krakow 24 Jul 1292)”"
+   }
+  ]
+ },
+ "person:ANDRESHAL:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "approximate",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungary",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «5. ANDRÁS ([1210/12]-1234)»",
+    "locatorEn": "MedLands: “5. ANDRÁS ([1210/12]-1234)”"
+   }
+  ]
+ },
+ "person:COLOMANHAL:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Hungary",
+    "url": "https://fmg.ac/Projects/MedLands/HUNGARY.htm",
+    "locator": "MedLands: «4. KÁLMÁN (1208-killed in battle Sajó River 11 Apr 1241»",
+    "locatorEn": "MedLands: “4. KÁLMÁN (1208-killed in battle Sajó River 11 Apr 1241”"
+   }
+  ]
+ },
+ "person:ANABOHSIL:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "approximate",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "MedLands: «7. ANNA ([1201/04]-23 Jun 1265»",
+    "locatorEn": "MedLands: “7. ANNA ([1201/04]-23 Jun 1265”"
+   }
+  ]
+ },
+ "person:ODONIC:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "approximate",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «a) WŁADYSŁAW ([1190]-5 Jun 1239)»",
+    "locatorEn": "MedLands: “a) WŁADYSŁAW ([1190]-5 Jun 1239)”"
+   }
+  ]
+ },
+ "person:ODONIC:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «a) WŁADYSŁAW ([1190]-5 Jun 1239)»",
+    "locatorEn": "MedLands: “a) WŁADYSŁAW ([1190]-5 Jun 1239)”"
+   }
+  ]
+ },
+ "person:WLADYSLAW2EXILIO:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «1. WŁADYSŁAW (1105-30 May 1159)»",
+    "locatorEn": "MedLands: “1. WŁADYSŁAW (1105-30 May 1159)”"
+   }
+  ]
+ },
+ "person:WLADYSLAW3POL:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "approximate",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «8. WŁADYSŁAW ([1161/67]-3 Nov 1231)»",
+    "locatorEn": "MedLands: “8. WŁADYSŁAW ([1161/67]-3 Nov 1231)”"
+   }
+  ]
+ },
+ "person:SALOMEACRAC:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "approximate",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «a) SALOMEA ([1211/12]-10 Nov 1268)»",
+    "locatorEn": "MedLands: “a) SALOMEA ([1211/12]-10 Nov 1268)”"
+   }
+  ]
+ },
+ "person:EUFEMIAOPAVAMAZ:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «EUPHEMIA von Troppau, daughter of NIKOLAUS II Herzog von Troppau und Ratibor [Přemyslid] & his first wife Anna von Ratibor [Piast]»",
+    "locatorEn": "MedLands: “EUPHEMIA von Troppau, daughter of NIKOLAUS II Herzog von Troppau und Ratibor [Přemyslid] & his first wife Anna von Ratibor [Piast]”"
+   }
+  ]
+ },
+ "person:ENRIQUE1BARBUDO:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "approximate",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «7. HEINRICH ([1165/70]-Krosno 19 Mar 1238)»",
+    "locatorEn": "MedLands: “7. HEINRICH ([1165/70]-Krosno 19 Mar 1238)”"
+   }
+  ]
+ },
+ "person:ENRIQUE2SIL:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "approximate",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «4. HEINRICH ([1196]-killed in battle near Liegnitz 9 Apr 1241)»",
+    "locatorEn": "MedLands: “4. HEINRICH ([1196]-killed in battle near Liegnitz 9 Apr 1241)”"
+   }
+  ]
+ },
+ "person:ENRIQUE3BLANCO:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "approximate",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «5. HEINRICH ([1222/30]-3 Dec 1266»",
+    "locatorEn": "MedLands: “5. HEINRICH ([1222/30]-3 Dec 1266”"
+   }
+  ]
+ },
+ "person:ENRIQUE4PROBUS:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "approximate",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «b) HEINRICH ([1257/58]-murdered 23 Jun 1290»",
+    "locatorEn": "MedLands: “b) HEINRICH ([1257/58]-murdered 23 Jun 1290”"
+   }
+  ]
+ },
+ "person:BERNARDOSWIDNICA:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "approximate",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «3. BERNHARD ([1288/91]-6 May 1326)»",
+    "locatorEn": "MedLands: “3. BERNHARD ([1288/91]-6 May 1326)”"
+   }
+  ]
+ },
+ "person:BERNARDOSWIDNICA:death": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «3. BERNHARD ([1288/91]-6 May 1326)»",
+    "locatorEn": "MedLands: “3. BERNHARD ([1288/91]-6 May 1326)”"
+   }
+  ]
+ },
+ "person:JUANSCINAWA:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "approximate",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Silesia",
+    "url": "https://fmg.ac/Projects/MedLands/SILESIA.htm",
+    "locator": "MedLands: «5. JOHANN ([1296/1300]-[17 Oct 1361/1364])»",
+    "locatorEn": "MedLands: “5. JOHANN ([1296/1300]-[17 Oct 1361/1364])”"
+   }
+  ]
+ },
+ "person:ALB3AUST:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Austria",
+    "url": "https://fmg.ac/Projects/MedLands/AUSTRIA.htm",
+    "locator": "MedLands: «ALBRECHT von Habsburg , son of ALBRECHT II \"Dem Weise\" Duke of Austria & his wife Jeanne de Ferrette»",
+    "locatorEn": "MedLands: “ALBRECHT von Habsburg , son of ALBRECHT II \"Dem Weise\" Duke of Austria & his wife Jeanne de Ferrette”"
+   }
+  ]
+ },
+ "person:FRED2SAX:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Saxony",
+    "url": "https://fmg.ac/Projects/MedLands/SAXONY.htm",
+    "locator": "MedLands: «FRIEDRICH von Sachsen , son of FRIEDRICH I \"der Streitbare\" Elector of Saxony & his wife Katharina von Braunschweig»",
+    "locatorEn": "MedLands: “FRIEDRICH von Sachsen , son of FRIEDRICH I \"der Streitbare\" Elector of Saxony & his wife Katharina von Braunschweig”"
+   }
+  ]
+ },
+ "person:ERNSTSAX:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Saxony",
+    "url": "https://fmg.ac/Projects/MedLands/SAXONY.htm",
+    "locator": "MedLands: «ERNST von Sachsen , son of FRIEDRICH II \"der Sanftmütige\" Elector of Saxony & his wife Margareta of Austria»",
+    "locatorEn": "MedLands: “ERNST von Sachsen , son of FRIEDRICH II \"der Sanftmütige\" Elector of Saxony & his wife Margareta of Austria”"
+   }
+  ]
+ },
+ "person:FRED2DEN:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "MedLands: «FREDERIK of Denmark , son of CHRISTIAN III King of Denmark, King of Norway & his wife Dorothea von Sachsen-Lauenburg»",
+    "locatorEn": "MedLands: “FREDERIK of Denmark , son of CHRISTIAN III King of Denmark, King of Norway & his wife Dorothea von Sachsen-Lauenburg”"
+   }
+  ]
+ },
+ "person:ROBERT1BRUCE:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Scotland",
+    "url": "https://fmg.ac/Projects/MedLands/SCOTLAND.htm",
+    "locator": "MedLands: «ROBERT [VII] Bruce , son of ROBERT [VI] de Brus, Earl of Carrick, Lord of Annandale & his first wife Margaret Ctss of Carrick»",
+    "locatorEn": "MedLands: “ROBERT [VII] Bruce , son of ROBERT [VI] de Brus, Earl of Carrick, Lord of Annandale & his first wife Margaret Ctss of Carrick”"
+   }
+  ]
+ },
+ "person:ROBERT1BRUCE:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Scotland",
+    "url": "https://fmg.ac/Projects/MedLands/SCOTLAND.htm",
+    "locator": "MedLands: «ROBERT [VII] Bruce , son of ROBERT [VI] de Brus, Earl of Carrick, Lord of Annandale & his first wife Margaret Ctss of Carrick»",
+    "locatorEn": "MedLands: “ROBERT [VII] Bruce , son of ROBERT [VI] de Brus, Earl of Carrick, Lord of Annandale & his first wife Margaret Ctss of Carrick”"
+   }
+  ]
+ },
+ "person:ROB1NAP:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sicily (Naples)",
+    "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+    "locator": "MedLands: «ROBERT of Sicily, son of CHARLES II King of Sicily [Anjou-Capet] & his wife Maria of Hungary»",
+    "locatorEn": "MedLands: “ROBERT of Sicily, son of CHARLES II King of Sicily [Anjou-Capet] & his wife Maria of Hungary”"
+   }
+  ]
+ },
+ "person:CARLOS3NAP:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sicily (Naples)",
+    "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+    "locator": "MedLands: «CHARLES di Durazzo, son of LOUIS di Durazzo Conte di Gravina & his wife Margherita Sanseverino»",
+    "locatorEn": "MedLands: “CHARLES di Durazzo, son of LOUIS di Durazzo Conte di Gravina & his wife Margherita Sanseverino”"
+   }
+  ]
+ },
+ "person:LADISLAONAP:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Cyprus",
+    "url": "https://fmg.ac/Projects/MedLands/CYPRUS.htm",
+    "locator": "MedLands: «LADISLAS King of Sicily, son of CHARLES III King of Sicily [Anjou-Capet] & his wife Marguerite di Durazzo [Anjou-Capet]»",
+    "locatorEn": "MedLands: “LADISLAS King of Sicily, son of CHARLES III King of Sicily [Anjou-Capet] & his wife Marguerite di Durazzo [Anjou-Capet]”"
+   }
+  ]
+ },
+ "person:LADISLAONAP:mother": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Cyprus",
+    "url": "https://fmg.ac/Projects/MedLands/CYPRUS.htm",
+    "locator": "MedLands: «LADISLAS King of Sicily, son of CHARLES III King of Sicily [Anjou-Capet] & his wife Marguerite di Durazzo [Anjou-Capet]»",
+    "locatorEn": "MedLands: “LADISLAS King of Sicily, son of CHARLES III King of Sicily [Anjou-Capet] & his wife Marguerite di Durazzo [Anjou-Capet]”"
+   }
+  ]
+ },
+ "person:MILUTINSER:father": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Serbia",
+    "url": "https://fmg.ac/Projects/MedLands/SERBIA.htm",
+    "locator": "MedLands: «STEFAN UROŠ MILUTIN , son of STEFAN UROŠ I \"Veliki/the Great\" or \"Arapavi/the Holy\" King of Serbia & his wife Jelena ---»",
+    "locatorEn": "MedLands: “STEFAN UROŠ MILUTIN , son of STEFAN UROŠ I \"Veliki/the Great\" or \"Arapavi/the Holy\" King of Serbia & his wife Jelena ---”"
+   }
+  ]
+ },
+ "person:MILUTINSER:birth": {
+  "reviewedAt": "2026-12-21",
+  "editor": "El Árbol de Europa",
+  "certainty": "approximate",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Serbia",
+    "url": "https://fmg.ac/Projects/MedLands/SERBIA.htm",
+    "locator": "MedLands: «STEFAN UROŠ MILUTIN , son of STEFAN UROŠ I \"Veliki/the Great\" or \"Arapavi/the Holy\" King of Serbia & his wife Jelena --- ([1253]-Castle Nerodimlja»",
+    "locatorEn": "MedLands: “STEFAN UROŠ MILUTIN , son of STEFAN UROŠ I \"Veliki/the Great\" or \"Arapavi/the Holy\" King of Serbia & his wife Jelena --- ([1253]-Castle Nerodimlja”"
+   }
+  ]
+ }
+}
