@@ -1,0 +1,189 @@
+{
+"Palatinado":{
+"resumen":"Principado del Rin gobernado desde 1214 por la familia Wittelsbach, con Heidelberg como capital durante siglos. Su conde era uno de los siete electores del emperador. Fue el principal Estado calvinista de Alemania. Federico V aceptó la corona de Bohemia en 1619 y perdió sus tierras, que su hijo solo recuperó en parte.",
+"summary":"A principality on the Rhine ruled from 1214 by the Wittelsbach family, with Heidelberg as its capital for centuries. Its count was one of the seven electors of the emperor. It was the chief Calvinist state in Germany. Frederick V accepted the crown of Bohemia in 1619 and lost his lands, which his son recovered only in part.",
+"historia":{
+"origen":"El emperador Federico Barbarroja nombró en 1156 a su hermano Conrado conde palatino del Rin. Le sucedió en 1195 su yerno, de la familia güelfa, y en 1214 el territorio pasó a los duques de Baviera. Luis IV de Baviera lo separó en 1329 y lo entregó a la rama mayor de su familia, junto con el Alto Palatinado.",
+"gobierno":"La Bula de Oro confirmó el voto de los condes. Heidelberg tuvo universidad desde 1386. Ruperto de Alemania fue elegido rey, y a su muerte los cuatro hijos se repartieron las tierras. Federico I del Palatinado reforzó el Estado con las armas. Otón Enrique del Palatinado introdujo la Reforma, y Federico III del Palatinado, de la rama de Simmern, eligió el calvinismo.",
+"desenlace":"Federico V del Palatinado reinó un solo invierno en Bohemia. Baviera recibió su voto y el Alto Palatinado. Carlos Luis del Palatinado recuperó en 1648 el resto, con un octavo voto creado para él. Luis XIV de Francia reclamó la herencia al extinguirse su línea y devastó el país. Carlos Teodoro del Palatinado-Neoburgo reunió el Palatinado con Baviera en 1777. Francia ocupó la orilla izquierda del Rin, y el territorio se repartió en 1815."},
+"history":{
+"origen":"In 1156 Emperor Frederick Barbarossa made his brother Conrad count palatine of the Rhine. He was succeeded in 1195 by his son-in-law, of the Welf family, and in 1214 the territory passed to the dukes of Bavaria. Louis IV of Bavaria separated it in 1329 and gave it to the senior branch of his family, together with the Upper Palatinate.",
+"gobierno":"The Golden Bull confirmed the vote of the counts. Heidelberg had a university from 1386. Rupert of Germany was elected king, and on his death his four sons divided the lands. Frederick I of the Palatinate strengthened the state by arms. Otto Henry of the Palatinate introduced the Reformation, and Frederick III of the Palatinate, of the Simmern branch, chose Calvinism.",
+"desenlace":"Frederick V of the Palatinate reigned in Bohemia for a single winter. Bavaria received his vote and the Upper Palatinate. In 1648 Charles Louis of the Palatinate recovered the rest, with an eighth vote created for him. Louis XIV of France claimed the inheritance when his line died out and devastated the country. Charles Theodore of the Palatinate-Neuburg reunited the Palatinate with Bavaria in 1777. France occupied the left bank of the Rhine, and the territory was divided in 1815."},
+"evolucion":[
+{"anio":1156,"texto":"El hermano del emperador recibe el título de conde palatino del Rin.","text":"The emperor's brother receives the title of count palatine of the Rhine."},
+{"anio":1214,"texto":"El territorio pasa a la familia Wittelsbach.","text":"The territory passes to the Wittelsbach family."},
+{"anio":1329,"texto":"Una rama propia de los Wittelsbach empieza a gobernar separada de Baviera.","text":"A separate branch of the Wittelsbachs begins to rule apart from Bavaria."},
+{"anio":1356,"texto":"La Bula de Oro confirma el voto del conde en la elección imperial.","text":"The Golden Bull confirms the count's vote in the imperial election."},
+{"anio":1410,"texto":"Los hijos de Ruperto de Alemania se reparten el país.","text":"The sons of Rupert of Germany divide the country."},
+{"anio":1619,"texto":"Federico V del Palatinado acepta la corona de Bohemia.","text":"Frederick V of the Palatinate accepts the crown of Bohemia."},
+{"anio":1648,"texto":"La paz de Westfalia devuelve a su hijo una parte del territorio y un voto nuevo.","text":"The Peace of Westphalia returns part of the territory and a new vote to his son."},
+{"anio":1685,"texto":"Muere Carlos II del Palatinado y hereda la rama de Neoburgo.","text":"Charles II of the Palatinate dies and the Neuburg branch inherits."},
+{"anio":1777,"texto":"El elector palatino hereda también Baviera.","text":"The elector palatine also inherits Bavaria."},
+{"anio":1801,"texto":"Francia se anexiona las tierras de la orilla izquierda del Rin.","text":"France annexes the lands on the left bank of the Rhine."}]},
+"Württemberg":{
+"conEnlace":["ULRICHWURTT","FREDERIC1WURTTKING"],
+"resumen":"Estado de Suabia, en el suroeste de Alemania, con capital en Stuttgart. Una familia de condes lo formó con los restos del poder de los Hohenstaufen. Fue ducado desde 1495 y adoptó la Reforma en 1534. Napoleón lo amplió mucho y lo convirtió en reino a comienzos de 1806.",
+"summary":"A state in Swabia, in south-west Germany, with its capital at Stuttgart. A family of counts formed it from the remains of Hohenstaufen power. It was a duchy from 1495 and adopted the Reformation in 1534. Napoleon greatly enlarged it and made it a kingdom at the beginning of 1806.",
+"historia":{
+"origen":"El nombre procede de un castillo junto al Neckar, y la familia aparece a finales del siglo XI. Cuando cayeron los Hohenstaufen, el conde Ulrico I se quedó con muchas de sus tierras. Su hijo Eberardo las defendió frente a los primeros reyes de la casa de Habsburgo.",
+"gobierno":"Los condes lucharon contra las ciudades libres de la región, que se aliaron en 1376 para conservar su independencia. El país se dividió en 1442 entre dos hermanos. Eberhard I de Württemberg volvió a unirlo y recibió el título de duque. Ulrich de Württemberg fue expulsado en 1519 y los Habsburgo ocuparon el ducado, hasta que lo recuperó en 1534 e introdujo la Reforma. Cristóbal de Württemberg organizó la nueva Iglesia.",
+"desenlace":"La guerra de los Treinta Años devastó el ducado. Desde entonces tuvo que elegir entre Francia y Austria en cada guerra. Federico I de Wurtemberg se alió con Napoleón, recibió ciudades imperiales y abadías y fue elector en 1803 y rey tres años después. Cambió de bando en 1813 y conservó la corona. El reino entró en el Imperio alemán en 1871 y duró hasta 1918."},
+"history":{
+"origen":"The name comes from a castle by the Neckar, and the family appears at the end of the 11th century. When the Hohenstaufen fell, Count Ulrich I kept many of their lands. His son Eberhard defended them against the first kings of the House of Habsburg.",
+"gobierno":"The counts fought the free cities of the region, which allied in 1376 to keep their independence. The country was divided in 1442 between two brothers. Eberhard I of Württemberg reunited it and received the title of duke. Ulrich of Württemberg was driven out in 1519 and the Habsburgs occupied the duchy, until he recovered it in 1534 and introduced the Reformation. Christoph of Württemberg organised the new Church.",
+"desenlace":"The Thirty Years' War devastated the duchy. From then on it had to choose between France and Austria in every war. Frederick I of Württemberg allied with Napoleon, received imperial cities and abbeys, and became elector in 1803 and king three years later. He changed sides in 1813 and kept the crown. The kingdom entered the German Empire in 1871 and lasted until 1918."},
+"evolucion":[
+{"anio":1376,"texto":"Las ciudades de Suabia forman una liga contra el conde.","text":"The cities of Swabia form a league against the count."},
+{"anio":1442,"texto":"Luis I de Württemberg y Ulrich V de Württemberg dividen el condado.","text":"Louis I of Württemberg and Ulrich V of Württemberg divide the county."},
+{"anio":1495,"texto":"El emperador concede el título de duque a Eberhard I de Württemberg.","text":"The emperor grants Eberhard I of Württemberg the title of duke."},
+{"anio":1519,"texto":"La Liga de Suabia expulsa a Ulrich de Württemberg.","text":"The Swabian League drives out Ulrich of Württemberg."},
+{"anio":1534,"texto":"Ulrich de Württemberg regresa e introduce la Reforma.","text":"Ulrich of Württemberg returns and introduces the Reformation."},
+{"anio":1649,"texto":"El ducado establece la escuela elemental obligatoria.","text":"The duchy establishes compulsory elementary schooling."},
+{"anio":1803,"texto":"El duque recibe la dignidad de elector y nuevas tierras.","text":"The duke receives the dignity of elector and new lands."},
+{"anio":1806,"texto":"Federico I de Wurtemberg toma el título de rey.","text":"Frederick I of Württemberg takes the title of king."},
+{"anio":1819,"texto":"El reino recibe una constitución.","text":"The kingdom receives a constitution."}]},
+"Mantua":{
+"resumen":"Ciudad de la llanura del Po, rodeada de lagos, que los Gonzaga gobernaron desde 1328 hasta 1707. Fueron señores, marqueses desde 1433 y duques desde 1530. Su corte reunió a artistas como Mantegna y Giulio Romano. La extinción de la línea principal provocó una guerra europea y el saqueo de la ciudad en 1630.",
+"summary":"A city on the Po plain, surrounded by lakes, ruled by the Gonzaga from 1328 to 1707. They were lords, marquises from 1433 and dukes from 1530. Their court brought together artists such as Mantegna and Giulio Romano. The extinction of the main line caused a European war and the sack of the city in 1630.",
+"historia":{
+"origen":"Mantua fue municipio libre y miembro de la Liga Lombarda. Las luchas entre familias dieron el poder a los Bonacolsi en el siglo XIII. Un levantamiento dirigido por los Gonzaga los derribó en 1328. Los nuevos señores resistieron los ataques de los Visconti de Milán.",
+"gobierno":"El emperador nombró marqués a Juan Francisco Gonzaga en 1433. Ludovico III Gonzaga llamó a su corte a Mantegna. Francisco II Gonzaga e Isabella d’Este hicieron de Mantua uno de los centros del Renacimiento. Federico II Gonzaga recibió de Carlos V el título de duque y añadió Monferrato por su matrimonio. Guillermo Gonzaga y Vicente I Gonzaga llevaron el ducado a su mayor esplendor.",
+"desenlace":"Vicente II Gonzaga murió en 1627 sin herederos directos. Carlos I Gonzaga, de la rama francesa de Nevers, reclamó la herencia, y Francia y España fueron a la guerra. Las tropas imperiales saquearon Mantua en 1630. Fernando Carlos Gonzaga se alió con Francia y perdió el ducado, que Austria unió a sus posesiones de Lombardía. Napoleón lo conquistó en 1797."},
+"history":{
+"origen":"Mantua was a free commune and a member of the Lombard League. Struggles between families gave power to the Bonacolsi in the 13th century. A rising led by the Gonzaga overthrew them in 1328. The new lords withstood the attacks of the Visconti of Milan.",
+"gobierno":"In 1433 the emperor made Gian Francesco Gonzaga a marquis. Ludovico III Gonzaga called Mantegna to his court. Francesco II Gonzaga and Isabella d’Este made Mantua one of the centres of the Renaissance. Federico II Gonzaga received the title of duke from Charles V and added Montferrat through his marriage. Guglielmo Gonzaga and Vincenzo I Gonzaga brought the duchy to its greatest splendour.",
+"desenlace":"Vincenzo II Gonzaga died in 1627 without direct heirs. Charles I Gonzaga, of the French branch of Nevers, claimed the inheritance, and France and Spain went to war. Imperial troops sacked Mantua in 1630. Ferdinando Carlo Gonzaga allied with France and lost the duchy, which Austria joined to its possessions in Lombardy. Napoleon conquered it in 1797."},
+"evolucion":[
+{"anio":1328,"texto":"Los Gonzaga derriban a los Bonacolsi y toman el gobierno.","text":"The Gonzaga overthrow the Bonacolsi and take over the government."},
+{"anio":1433,"texto":"El emperador convierte Mantua en marquesado.","text":"The emperor makes Mantua a marquisate."},
+{"anio":1530,"texto":"Federico II Gonzaga recibe el título de duque.","text":"Federico II Gonzaga receives the title of duke."},
+{"anio":1536,"texto":"El emperador adjudica Monferrato a los Gonzaga.","text":"The emperor awards Montferrat to the Gonzaga."},
+{"anio":1627,"texto":"Muere Vicente II Gonzaga y comienza la disputa por la herencia.","text":"Vincenzo II Gonzaga dies and the dispute over the inheritance begins."},
+{"anio":1630,"texto":"El ejército imperial toma y saquea la ciudad.","text":"The imperial army takes and sacks the city."},
+{"anio":1707,"texto":"Los Gonzaga pierden el ducado, que pasa a Austria.","text":"The Gonzaga lose the duchy, which passes to Austria."},
+{"anio":1797,"texto":"La guarnición austríaca se rinde ante los franceses.","text":"The Austrian garrison surrenders to the French."}],
+"conEnlace":["CARLOS5","FRAN2GONZAGA"]},
+"Monferrato":{
+"resumen":"Marquesado del Piamonte, entre el Po y los Apeninos, con capital en Chivasso y después en Casale. Lo gobernaron los Aleramici, muy activos en las cruzadas. En 1306 lo heredó un hijo del emperador de Bizancio, que fundó la rama italiana de los Paleólogos. Pasó a los Gonzaga en 1536 y a Saboya en 1708.",
+"summary":"A marquisate in Piedmont, between the Po and the Apennines, with its capital at Chivasso and later at Casale. It was ruled by the Aleramici, very active in the crusades. In 1306 it was inherited by a son of the emperor of Byzantium, who founded the Italian branch of the Palaiologoi. It passed to the Gonzaga in 1536 and to Savoy in 1708.",
+"historia":{
+"origen":"El marquesado surgió entre los siglos X y XI, al dividirse las tierras de la familia Aleramici. Era un conjunto de feudos del Imperio que nunca se repartía, porque lo heredaba el hijo mayor. Guillermo VII de Monferrato quiso dominar las ciudades del Piamonte y amplió mucho su influencia.",
+"gobierno":"Su hijo Juan I murió en 1305 sin herederos. La hermana de este, Violante, llamada Irene en Constantinopla, era la esposa de Andrónico II Paleólogo, y envió a su hijo Teodoro I de Monferrato. Juan II de Monferrato y Teodoro II de Monferrato resistieron a los Visconti. Entre Milán y Saboya, los marqueses conservaron su independencia gracias al apoyo de los emperadores.",
+"desenlace":"La familia se extinguió en 1533 con Juan Jorge de Monferrato. El emperador Carlos V entregó el marquesado a Federico II Gonzaga, marido de Margarita Paleólogo. El territorio fue ducado desde 1574. Los duques de Saboya lo reclamaron en dos guerras y ganaron Alba y Trino. Fernando Carlos Gonzaga cedió Casale a Francia, y el emperador lo castigó dando Monferrato a Saboya."},
+"history":{
+"origen":"The marquisate emerged between the 10th and 11th centuries, when the lands of the Aleramici family were divided. It was a group of fiefs of the Empire that was never split, because the eldest son inherited it. William VII of Montferrat wanted to dominate the cities of Piedmont and greatly extended his influence.",
+"gobierno":"His son John I died in 1305 without heirs. John's sister Violante, called Irene in Constantinople, was the wife of Andronikos II Palaiologos, and sent her son Theodore I of Montferrat. John II of Montferrat and Theodore II of Montferrat withstood the Visconti. Between Milan and Savoy, the marquises kept their independence thanks to the support of the emperors.",
+"desenlace":"The family died out in 1533 with Gian Giorgio of Montferrat. Emperor Charles V gave the marquisate to Federico II Gonzaga, husband of Margaret Palaiologina. The territory was a duchy from 1574. The dukes of Savoy claimed it in two wars and won Alba and Trino. Ferdinando Carlo Gonzaga ceded Casale to France, and the emperor punished him by giving Montferrat to Savoy."},
+"evolucion":[
+{"anio":1306,"texto":"Teodoro I de Monferrato llega de Constantinopla para tomar la herencia de su madre.","text":"Theodore I of Montferrat arrives from Constantinople to take up his mother's inheritance."},
+{"anio":1310,"texto":"El rey de Romanos confirma los derechos de Teodoro.","text":"The king of the Romans confirms Theodore's rights."},
+{"anio":1338,"texto":"Juan II de Monferrato sucede a su padre.","text":"John II of Montferrat succeeds his father."},
+{"anio":1483,"texto":"Bonifacio III de Monferrato sucede a su hermano, Guillermo VIII de Monferrato.","text":"Boniface III of Montferrat succeeds his brother, William VIII of Montferrat."},
+{"anio":1533,"texto":"Muere Juan Jorge de Monferrato, el último marqués Paleólogo.","text":"Gian Giorgio of Montferrat, the last Palaiologos marquis, dies."},
+{"anio":1536,"texto":"Carlos V entrega Monferrato a los Gonzaga.","text":"Charles V gives Montferrat to the Gonzaga."},
+{"anio":1574,"texto":"El marquesado pasa a ser ducado.","text":"The marquisate becomes a duchy."},
+{"anio":1631,"texto":"La paz de Cherasco da una parte del territorio a Saboya.","text":"The Peace of Cherasco gives part of the territory to Savoy."},
+{"anio":1708,"texto":"El emperador concede el resto a Saboya.","text":"The emperor grants the rest to Savoy."}],
+"conEnlace":["CARLOS5"]},
+"Limburgo":{
+"resumen":"Ducado pequeño situado entre el Mosa y Aquisgrán, nacido alrededor de un castillo sobre el río Vesdre. La extinción de su familia ducal provocó una guerra entre los príncipes del Rin. El duque de Brabante la ganó en 1288, y desde entonces los dos ducados tuvieron el mismo soberano y conservaron tribunales y asambleas distintos.",
+"summary":"A small duchy between the Meuse and Aachen, born around a castle above the river Vesdre. The extinction of its ducal family caused a war between the princes of the Rhine. The duke of Brabant won it in 1288, and from then on the two duchies had the same sovereign and kept separate courts and assemblies.",
+"historia":{
+"origen":"El conde Udo de Arlon levantó el castillo hacia 1064 en tierras heredadas de su suegro, el duque de la Baja Lorena. Su hijo Enrique recibió en 1101 el título ducal y lo perdió cinco años después. La familia siguió usándolo, y así el condado acabó por llamarse ducado.",
+"gobierno":"Waleran III de Limburgo reunió también Luxemburgo por su matrimonio, pero las dos herencias se separaron a su muerte. El último duque dejó solo una hija, casada con Reinaldo I de Güeldres, que murió sin hijos en 1283. Güeldres, el arzobispo de Colonia y Brabante se disputaron el país. Juan I de Brabante decidió la contienda en Worringen.",
+"desenlace":"La carta de derechos de 1356 declaró que Brabante y Limburgo no podían separarse. Con Brabante pasó a los duques de Borgoña y a los Habsburgo. Era una tierra agrícola y pobre hasta que en el siglo XVII creció la industria de los paños. Francia se lo anexionó en 1795. El Congreso de Viena lo dividió entre Prusia y el reino de los Países Bajos, que dio su nombre a otra provincia."},
+"history":{
+"origen":"Count Udo of Arlon built the castle around 1064 on lands inherited from his father-in-law, the duke of Lower Lorraine. His son Henry received the ducal title in 1101 and lost it five years later. The family went on using it, and so the county came to be called a duchy.",
+"gobierno":"Waleran III of Limburg also brought in Luxembourg through his marriage, but the two inheritances separated on his death. The last duke left only a daughter, married to Reinald I of Guelders, who died childless in 1283. Guelders, the archbishop of Cologne and Brabant disputed the country. John I of Brabant decided the contest at Worringen.",
+"desenlace":"The charter of rights of 1356 declared that Brabant and Limburg could not be separated. With Brabant it passed to the dukes of Burgundy and the Habsburgs. It was a poor farming land until the cloth industry grew in the 17th century. France annexed it in 1795. The Congress of Vienna divided it between Prussia and the kingdom of the Netherlands, which gave its name to another province."},
+"evolucion":[
+{"anio":1101,"texto":"El conde de Limburgo recibe el título de duque de la Baja Lorena.","text":"The count of Limburg receives the title of duke of Lower Lorraine."},
+{"anio":1226,"texto":"Muere Waleran III de Limburgo y Luxemburgo queda separado del ducado.","text":"Waleran III of Limburg dies and Luxembourg is separated from the duchy."},
+{"anio":1283,"texto":"La muerte de la última duquesa abre una guerra por la herencia.","text":"The death of the last duchess opens a war over the inheritance."},
+{"anio":1288,"texto":"Juan I de Brabante vence en Worringen y se queda con Limburgo.","text":"John I of Brabant wins at Worringen and keeps Limburg."},
+{"anio":1406,"texto":"Antonio de Borgoña recibe Brabante y Limburgo.","text":"Anthony of Burgundy receives Brabant and Limburg."},
+{"anio":1430,"texto":"Felipe III de Borgoña hereda los dos ducados.","text":"Philip III of Burgundy inherits both duchies."},
+{"anio":1795,"texto":"Francia incorpora el ducado a su territorio.","text":"France incorporates the duchy into its territory."},
+{"anio":1815,"texto":"El Congreso de Viena reparte Limburgo entre Prusia y los Países Bajos.","text":"The Congress of Vienna divides Limburg between Prussia and the Netherlands."}]},
+"Armenia cilicia":{
+"resumen":"Estado creado por armenios que huyeron de la conquista turca de su país y se instalaron en Cilicia, en la costa sur de Asia Menor. Fue aliado de los cruzados y reino desde finales del siglo XII. Buscó después la protección de los mongoles. Los mamelucos de Egipto tomaron su capital, Sis, en 1375.",
+"summary":"A state created by Armenians who fled the Turkish conquest of their country and settled in Cilicia, on the south coast of Asia Minor. It was an ally of the crusaders and a kingdom from the end of the 12th century. It then sought the protection of the Mongols. The Mamluks of Egypt took its capital, Sis, in 1375.",
+"historia":{
+"origen":"Rubén, un noble armenio, obtuvo en 1080 un pequeño señorío en las montañas que dominan el paso hacia el interior. Sus descendientes ampliaron el dominio a costa de Bizancio y recibieron con agrado a los cruzados en 1098. Los bizantinos ocuparon el país desde 1137, hasta que uno de los príncipes escapó y lo sublevó.",
+"gobierno":"León I de Armenia cilicia negoció con el papa y con el emperador, y un cardenal lo coronó en Tarso. Copió las leyes de Antioquía y atrajo a los comerciantes genoveses y venecianos. Su hija, Isabel de Armenia cilicia, se casó en segundas nupcias con Hetum I de Armenia. Este viajó hasta Mongolia para someterse al gran kan y salvar el reino.",
+"desenlace":"El sultán Baibars derrotó a los armenios en 1266 y saqueó el país. Los reyes siguientes sufrieron ataques constantes y conspiraciones dentro de la familia. La unión con la Iglesia de Roma dividió a los nobles. En 1342 heredó Constantino II de Armenia cilicia, de la familia Lusignan, que fue asesinado. León V de Armenia cilicia se rindió en Sis y murió en el exilio. Los reyes de Chipre conservaron el título."},
+"history":{
+"origen":"Ruben, an Armenian noble, obtained in 1080 a small lordship in the mountains above the pass to the interior. His descendants enlarged the dominion at the expense of Byzantium and welcomed the crusaders in 1098. The Byzantines occupied the country from 1137, until one of the princes escaped and raised it in revolt.",
+"gobierno":"Leo I of Cilician Armenia negotiated with the pope and the emperor, and a cardinal crowned him at Tarsus. He copied the laws of Antioch and attracted Genoese and Venetian merchants. His daughter, Isabella of Cilician Armenia, took Hethum I of Armenia as her second husband. He travelled as far as Mongolia to submit to the great khan and save the kingdom.",
+"desenlace":"Sultan Baybars defeated the Armenians in 1266 and plundered the country. The following kings suffered constant attacks and conspiracies within the family. Union with the Church of Rome divided the nobles. In 1342 the inheritance fell to Constantine II of Cilician Armenia, of the Lusignan family, who was murdered. Leo V of Cilician Armenia surrendered at Sis and died in exile. The kings of Cyprus kept the title."},
+"evolucion":[
+{"anio":1080,"texto":"Rubén funda el primer señorío armenio de Cilicia.","text":"Ruben founds the first Armenian lordship of Cilicia."},
+{"anio":1198,"texto":"León I de Armenia cilicia recibe la corona real.","text":"Leo I of Cilician Armenia receives the royal crown."},
+{"anio":1219,"texto":"Isabel de Armenia cilicia hereda el reino siendo una niña.","text":"Isabella of Cilician Armenia inherits the kingdom as a child."},
+{"anio":1226,"texto":"El matrimonio de Isabel y Hetum I de Armenia une a dos familias rivales.","text":"The marriage of Isabella and Hethum I of Armenia unites two rival families."},
+{"anio":1266,"texto":"Los mamelucos vencen en Mari y arrasan el país.","text":"The Mamluks win at Mari and lay waste the country."},
+{"anio":1303,"texto":"La derrota de los mongoles deja a los armenios sin su principal aliado.","text":"The defeat of the Mongols leaves the Armenians without their main ally."},
+{"anio":1342,"texto":"La familia Lusignan llega al trono armenio.","text":"The Lusignan family comes to the Armenian throne."},
+{"anio":1375,"texto":"Los mamelucos toman Sis y capturan al rey.","text":"The Mamluks take Sis and capture the king."},
+{"anio":1393,"texto":"Muere León V de Armenia cilicia y su título pasa al rey de Chipre.","text":"Leo V of Cilician Armenia dies and his title passes to the king of Cyprus."}]},
+"Kartli":{
+"resumen":"Reino del centro de Georgia, con capital en Tiflis, nacido de la división del Estado georgiano a finales del siglo XV. Los persas y los otomanos se disputaron su dominio, y muchos de sus reyes gobernaron como dependientes del sah. En 1762 se unió con Kajetia bajo Heraclio II. Rusia se anexionó el reino conjunto en 1801.",
+"summary":"A kingdom in central Georgia, with its capital at Tbilisi, born of the division of the Georgian state at the end of the 15th century. The Persians and Ottomans contended for control of it, and many of its kings ruled as dependants of the shah. In 1762 it was united with Kakheti under Heraclius II. Russia annexed the joint kingdom in 1801.",
+"historia":{
+"origen":"Constantino II de Kartli intentó mantener unida Georgia, pero Imericia y Kajetia tenían ya reyes propios. En los primeros años de la década de 1490 aceptó la separación y se quedó con el centro del país y con Tiflis. Sus sucesores eran de la misma familia Bagrationi que reinaba en los otros dos reinos.",
+"gobierno":"Luarsab I de Kartli sufrió cuatro campañas del sah entre 1541 y 1554, y su hijo, Simón I de Kartli, continuó la resistencia y cayó prisionero. El tratado de 1555 entre otomanos y persas dejó Kartli dentro de la zona de Persia. Rostom de Kartli, que había servido al sah, gobernó desde 1633. Adoptó a Vajtang V de Kartli, de la rama de Mukhrani, que mantuvo la paz con Persia y dio al país años de prosperidad.",
+"desenlace":"Vajtang VI de Kartli reunió las leyes del país, fundó la imprenta de Tiflis y buscó la alianza de Rusia. Los otomanos ocuparon Tiflis en 1723, y él murió en el exilio. Teimuraz II de Georgia recuperó la corona en 1744. Su hijo, Heraclio II de Georgia, unió Kartli y Kajetia y se puso bajo la protección rusa en 1783. El zar suprimió el reino en 1801."},
+"history":{
+"origen":"Constantine II of Kartli tried to keep Georgia united, but Imereti and Kakheti already had kings of their own. In the early 1490s he accepted the separation and kept the centre of the country and Tbilisi. His successors were of the same Bagrationi family that reigned in the other two kingdoms.",
+"gobierno":"Luarsab I of Kartli faced four campaigns by the shah between 1541 and 1554, and his son, Simon I of Kartli, continued the resistance and was taken prisoner. The treaty of 1555 between Ottomans and Persians left Kartli within the Persian zone. Rostom of Kartli, who had served the shah, ruled from 1633. He adopted Vakhtang V of Kartli, of the Mukhrani branch, who kept the peace with Persia and gave the country years of prosperity.",
+"desenlace":"Vakhtang VI of Kartli collected the laws of the country, founded the printing press of Tbilisi and sought an alliance with Russia. The Ottomans occupied Tbilisi in 1723, and he died in exile. Teimuraz II of Georgia recovered the crown in 1744. His son, Heraclius II of Georgia, united Kartli and Kakheti and placed himself under Russian protection in 1783. The tsar abolished the kingdom in 1801."},
+"evolucion":[
+{"anio":1490,"texto":"Constantino II de Kartli reconoce la independencia de Kajetia.","text":"Constantine II of Kartli recognises the independence of Kakheti."},
+{"anio":1556,"texto":"Simón I de Kartli sucede a su padre y sigue la guerra contra Persia.","text":"Simon I of Kartli succeeds his father and goes on with the war against Persia."},
+{"anio":1633,"texto":"Rostom de Kartli gobierna con el apoyo del sah.","text":"Rostom of Kartli rules with the shah's support."},
+{"anio":1658,"texto":"Vajtang V de Kartli inaugura la rama de Mukhrani.","text":"Vakhtang V of Kartli opens the Mukhrani branch."},
+{"anio":1723,"texto":"Los otomanos toman el control de Tiflis.","text":"The Ottomans take control of Tbilisi."},
+{"anio":1744,"texto":"Teimuraz II de Georgia es reconocido como rey de Kartli.","text":"Teimuraz II of Georgia is recognised as king of Kartli."},
+{"anio":1762,"texto":"Heraclio II de Georgia une Kartli y Kajetia.","text":"Heraclius II of Georgia unites Kartli and Kakheti."},
+{"anio":1801,"texto":"Rusia suprime el reino y se anexiona el país.","text":"Russia abolishes the kingdom and annexes the country."}]},
+"Kajetia":{
+"resumen":"Reino del este de Georgia, separado de los demás desde 1466. Vivió un siglo de prosperidad gracias a la prudencia de sus reyes ante Persia. Las campañas del sah Abás I lo devastaron a comienzos del siglo XVII. Teimuraz I, rey y poeta, dedicó su vida a recuperarlo. Se unió con Kartli en 1762.",
+"summary":"A kingdom in eastern Georgia, separate from the others from 1466. It enjoyed a century of prosperity thanks to the prudence of its kings towards Persia. The campaigns of Shah Abbas I devastated it at the beginning of the 17th century. Teimuraz I, king and poet, spent his life trying to recover it. It was united with Kartli in 1762.",
+"historia":{
+"origen":"Jorge VIII de Georgia cayó prisionero en 1465 y un rival ocupó su trono. Al año siguiente se instaló en Kajetia, donde reinó hasta su muerte. Su hijo, Alejandro I de Kajetia, mantuvo la independencia y la paz con sus vecinos. Kartli sometió el reino en 1513, y Levan de Kajetia lo restauró en 1520.",
+"gobierno":"Levan reinó más de medio siglo como vasallo del sah y evitó las invasiones. Alejandro II de Kajetia juró fidelidad al zar en 1587. Su hijo Constantino, educado en Persia, lo asesinó en 1605, y murió en una revuelta en la que destacó Ketevan de Kajetia. Teimuraz I de Kajetia subió entonces al trono.",
+"desenlace":"Abás I arrasó el reino en varias campañas entre 1614 y 1617. Ketevan murió ejecutada en Persia en 1624 por negarse a abandonar el cristianismo. Rostom de Kartli venció a Teimuraz en 1648 y añadió Kajetia a su gobierno. La familia volvió al trono en el siglo XVIII. Heraclio II de Georgia unió los dos reinos del este, que Rusia incorporó en 1801."},
+"history":{
+"origen":"George VIII of Georgia was taken prisoner in 1465 and a rival took his throne. The following year he settled in Kakheti, where he reigned until his death. His son, Alexander I of Kakheti, kept independence and peace with his neighbours. Kartli subdued the kingdom in 1513, and Levan of Kakheti restored it in 1520.",
+"gobierno":"Levan reigned for more than half a century as a vassal of the shah and avoided invasions. Alexander II of Kakheti swore allegiance to the tsar in 1587. His son Constantine, brought up in Persia, murdered him in 1605, and died in a revolt in which Ketevan of Kakheti stood out. Teimuraz I of Kakheti then came to the throne.",
+"desenlace":"Abbas I laid waste the kingdom in several campaigns between 1614 and 1617. Ketevan was executed in Persia in 1624 for refusing to abandon Christianity. Rostom of Kartli defeated Teimuraz in 1648 and added Kakheti to his government. The family returned to the throne in the 18th century. Heraclius II of Georgia united the two eastern kingdoms, which Russia incorporated in 1801."},
+"evolucion":[
+{"anio":1466,"texto":"Jorge VIII de Georgia establece su gobierno en Kajetia.","text":"George VIII of Georgia establishes his government in Kakheti."},
+{"anio":1520,"texto":"Levan de Kajetia restaura el reino ocupado por Kartli.","text":"Levan of Kakheti restores the kingdom occupied by Kartli."},
+{"anio":1605,"texto":"Constantino I de Kajetia mata a su padre y muere en la revuelta posterior.","text":"Constantine I of Kakheti kills his father and dies in the revolt that follows."},
+{"anio":1606,"texto":"Teimuraz I de Kajetia recibe la corona.","text":"Teimuraz I of Kakheti receives the crown."},
+{"anio":1624,"texto":"Ketevan de Kajetia es ejecutada en Persia.","text":"Ketevan of Kakheti is executed in Persia."},
+{"anio":1648,"texto":"Rostom de Kartli derrota a Teimuraz y ocupa el reino.","text":"Rostom of Kartli defeats Teimuraz and occupies the kingdom."},
+{"anio":1744,"texto":"Heraclio II de Georgia es reconocido como rey de Kajetia.","text":"Heraclius II of Georgia is recognised as king of Kakheti."},
+{"anio":1762,"texto":"Kajetia y Kartli forman un solo reino.","text":"Kakheti and Kartli form a single kingdom."}]},
+"Imericia":{
+"resumen":"Reino del oeste de Georgia, con capital en Kutaisi, separado definitivamente en el siglo XV. Sus reyes tuvieron que contar con príncipes casi independientes y con la supremacía otomana. Entre 1660 y 1750 el trono cambió de manos muchas veces. Salomón I recuperó la autoridad real, y Rusia depuso a su último rey en 1810.",
+"summary":"A kingdom in western Georgia, with its capital at Kutaisi, finally separated in the 15th century. Its kings had to reckon with almost independent princes and with Ottoman supremacy. Between 1660 and 1750 the throne changed hands many times. Solomon I recovered royal authority, and Russia deposed its last king in 1810.",
+"historia":{
+"origen":"Bajo el dominio mongol, David VI Narin de Georgia gobernó el oeste por separado en la segunda mitad del siglo XIII. La región volvió después a la corona común. Bagrat VI de Georgia se proclamó rey en 1463, y su hijo, Alejandro II de Imericia, consolidó el reino.",
+"gobierno":"Bagrat III de Imericia reinó más de medio siglo y combatió a los otomanos. El tratado de 1555 entre el sultán y el sah dejó el oeste de Georgia en la zona otomana. Los príncipes de Mingrelia, Guria y Abjasia se fueron separando del rey. El de Mingrelia capturó a Jorge III de Imericia y exigió tierras y tesoros por su rescate. Alejandro III de Imericia pidió por eso la protección de Moscú en 1649.",
+"desenlace":"Tras la muerte de Alejandro III, los nobles, los otomanos y los reyes del este pusieron y quitaron monarcas. Bagrat V de Imericia, a quien dejaron ciego, ocupó el trono varias veces. Salomón I de Imericia venció a los otomanos, recuperó las fortalezas del reino y prohibió la venta de cautivos. Salomón II de Imericia aceptó en 1804 la soberanía rusa, se rebeló después y murió en el exilio."},
+"history":{
+"origen":"Under Mongol rule, David VI Narin of Georgia governed the west separately in the second half of the 13th century. The region later returned to the common crown. Bagrat VI of Georgia proclaimed himself king in 1463, and his son, Alexander II of Imereti, consolidated the kingdom.",
+"gobierno":"Bagrat III of Imereti reigned for more than half a century and fought the Ottomans. The treaty of 1555 between the sultan and the shah left western Georgia in the Ottoman zone. The princes of Mingrelia, Guria and Abkhazia gradually broke away from the king. The prince of Mingrelia captured George III of Imereti and demanded lands and treasure as his ransom. For this reason Alexander III of Imereti asked for the protection of Moscow in 1649.",
+"desenlace":"After the death of Alexander III, the nobles, the Ottomans and the kings of the east made and unmade monarchs. Bagrat V of Imereti, who was blinded, held the throne several times. Solomon I of Imereti defeated the Ottomans, recovered the fortresses of the kingdom and forbade the sale of captives. Solomon II of Imereti accepted Russian sovereignty in 1804, later rebelled and died in exile."},
+"evolucion":[
+{"anio":1259,"texto":"David VI Narin de Georgia gobierna el oeste por separado.","text":"David VI Narin of Georgia rules the west separately."},
+{"anio":1463,"texto":"Bagrat VI de Georgia se proclama rey en Imericia.","text":"Bagrat VI of Georgia proclaims himself king in Imereti."},
+{"anio":1510,"texto":"Comienza el largo reinado de Bagrat III de Imericia.","text":"The long reign of Bagrat III of Imereti begins."},
+{"anio":1555,"texto":"El oeste de Georgia queda dentro de la zona otomana.","text":"Western Georgia falls within the Ottoman zone."},
+{"anio":1660,"texto":"Muere Alejandro III de Imericia y empieza una larga crisis.","text":"Alexander III of Imereti dies and a long crisis begins."},
+{"anio":1757,"texto":"Salomón I de Imericia vence en la batalla de Jresili.","text":"Solomon I of Imereti wins the battle of Khresili."},
+{"anio":1810,"texto":"Rusia depone a Salomón II de Imericia y se anexiona el reino.","text":"Russia deposes Solomon II of Imereti and annexes the kingdom."}]}
+}
