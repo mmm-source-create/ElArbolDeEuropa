@@ -1,0 +1,45 @@
+{
+ "ALEXANDER1RUS": {
+  "gobiernos": [
+   {
+    "territorio": "Rusia",
+    "desde": 1801,
+    "hasta": 1825,
+    "titulo": "Emperador",
+    "clase": "imperio",
+    "condicion": "efectivo",
+    "desdeFecha": "1801-03-12",
+    "calendarioFechas": "juliano"
+   },
+   {
+    "territorio": "Gran Ducado de Finlandia",
+    "desde": 1809,
+    "hasta": 1825,
+    "titulo": "Gran duque",
+    "clase": "gran_ducado",
+    "condicion": "efectivo",
+    "nota": "Gran duque («storfurste», gran príncipe) de Finlandia hasta su muerte. La fuente da las fechas en los calendarios juliano y gregoriano; aquí, en el gregoriano.",
+    "desdeFecha": "1809-01-06",
+    "hastaFecha": "1825-12-01",
+    "calendarioFechas": "gregoriano"
+   },
+   {
+    "territorio": "Polonia",
+    "desde": 1815,
+    "hasta": 1825,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo",
+    "nota": "El Congreso de Viena unió a Rusia la mayor parte del ducado de Varsovia, y Alejandro tomó el título de zar y rey de Polonia. El reino tuvo constitución y administración propias.",
+    "desdeFecha": "1815-06-09",
+    "hastaFecha": "1825-12-01",
+    "calendarioFechas": "gregoriano"
+   }
+  ],
+  "reinos": [
+   "Rusia",
+   "Gran Ducado de Finlandia",
+   "Polonia"
+  ]
+ }
+}
