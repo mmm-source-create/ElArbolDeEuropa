@@ -28,6 +28,8 @@ const WITHOUT_EARLY_CARTOGRAPHY=new Set(['OTTO2BRAND|Brandeburgo','MATEO1LORENA|
  // 6.5.5 · Toulouse has no reviewed geometry before 1200; the earlier counts stay uncharted, as Raymond VI does.
  'ALFONSOJORDAN|Toulouse','RAMON5TOLOSA|Toulouse',
  // 8.8.0 · Dirk van Are is elected at Utrecht in 1198; the see's reviewed geometry starts in 1200.
+ // Lote 976 · Oldenburg has no reviewed geometry before 1200.
+ 'EGILMAR1OLD|Oldemburgo','EGILMAR2OLD|Oldemburgo','CHRISTIAN1OLD|Oldemburgo','MORITZ1OLD|Oldemburgo',
  'DIRKAREUTR|Principado episcopal de Utrecht',
  // 9.x · Ottokar I holds Upper Lusatia from 1198; the Lusatian geometry starts in 1200.
  'OTAK1|Alta Lusacia',

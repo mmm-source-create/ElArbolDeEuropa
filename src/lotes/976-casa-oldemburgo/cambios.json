@@ -1,0 +1,331 @@
+{
+ "DIETRICHOLD": {
+  "padre": "CHRISTIAN5OLD",
+  "madre": "INESHONSTEIN"
+ },
+ "CARLOS13SUE": {
+  "conyuges": [
+   "EDUVIGISCARLOTA"
+  ]
+ },
+ "SOFIACHARBECK": {
+  "padre": "FEDGUILLERMOBECK",
+  "madre": "URSULADOHNA"
+ },
+ "FRED6DEN": {
+  "conyuges": [
+   "MARIAHESSEDIN"
+  ]
+ },
+ "CHRISTIAN8DEN": {
+  "conyuges": [
+   "CARLOTAMECKDIN",
+   "CAROLINAAUGDIN"
+  ]
+ },
+ "CRISTIAN1NORD": {
+  "reinos": [
+   "Dinamarca",
+   "Noruega",
+   "Suecia",
+   "Oldemburgo"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Dinamarca",
+    "desde": 1448,
+    "hasta": 1481,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Noruega",
+    "desde": 1450,
+    "hasta": 1481,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Suecia",
+    "desde": 1457,
+    "hasta": 1464,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Oldemburgo",
+    "desde": 1440,
+    "hasta": 1450,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "Con sus hermanos; al ser elegido rey les fue cediendo su parte."
+   }
+  ]
+ },
+ "FRED3DEN": {
+  "reinos": [
+   "Dinamarca",
+   "Noruega",
+   "Oldemburgo"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Dinamarca",
+    "desde": 1648,
+    "hasta": 1670,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Noruega",
+    "desde": 1648,
+    "hasta": 1670,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Oldemburgo",
+    "desde": 1667,
+    "hasta": 1670,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "Heredó el condado con el acuerdo de Antonio Günther; lo compartía en derecho con Holstein-Gottorp."
+   }
+  ]
+ },
+ "CHRISTIAN5DEN": {
+  "reinos": [
+   "Dinamarca",
+   "Noruega",
+   "Oldemburgo"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Dinamarca",
+    "desde": 1670,
+    "hasta": 1699,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Noruega",
+    "desde": 1670,
+    "hasta": 1699,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Oldemburgo",
+    "desde": 1670,
+    "hasta": 1699,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "El condado, heredado en 1667, se gobernaba desde Copenhague."
+   }
+  ]
+ },
+ "FRED4DEN": {
+  "reinos": [
+   "Dinamarca",
+   "Noruega",
+   "Schleswig",
+   "Oldemburgo"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Dinamarca",
+    "desde": 1699,
+    "hasta": 1730,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Noruega",
+    "desde": 1699,
+    "hasta": 1730,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Schleswig",
+    "desde": 1721,
+    "hasta": 1730,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Gobierno de la Corona sobre el ducado reunido jurídicamente en 1721. Conserva leyes e instituciones ducales; no se retrotrae a las partes de Gottorp anteriores a la incorporación."
+   },
+   {
+    "territorio": "Oldemburgo",
+    "desde": 1699,
+    "hasta": 1730,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "El condado, heredado en 1667, se gobernaba desde Copenhague."
+   }
+  ]
+ },
+ "CHRISTIAN6DEN": {
+  "reinos": [
+   "Dinamarca",
+   "Noruega",
+   "Schleswig",
+   "Oldemburgo"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Dinamarca",
+    "desde": 1730,
+    "hasta": 1746,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Noruega",
+    "desde": 1730,
+    "hasta": 1746,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Schleswig",
+    "desde": 1730,
+    "hasta": 1746,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Gobierno de la Corona sobre el ducado reunido jurídicamente en 1721. Conserva leyes e instituciones ducales; no se retrotrae a las partes de Gottorp anteriores a la incorporación."
+   },
+   {
+    "territorio": "Oldemburgo",
+    "desde": 1730,
+    "hasta": 1746,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "El condado, heredado en 1667, se gobernaba desde Copenhague."
+   }
+  ]
+ },
+ "FRED5DEN": {
+  "reinos": [
+   "Dinamarca",
+   "Noruega",
+   "Schleswig",
+   "Oldemburgo"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Dinamarca",
+    "desde": 1746,
+    "hasta": 1766,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Noruega",
+    "desde": 1746,
+    "hasta": 1766,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Schleswig",
+    "desde": 1746,
+    "hasta": 1766,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Gobierno de la Corona sobre el ducado reunido jurídicamente en 1721. Conserva leyes e instituciones ducales; no se retrotrae a las partes de Gottorp anteriores a la incorporación."
+   },
+   {
+    "territorio": "Oldemburgo",
+    "desde": 1746,
+    "hasta": 1766,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "El condado, heredado en 1667, se gobernaba desde Copenhague."
+   }
+  ]
+ },
+ "CHRISTIAN7DEN": {
+  "reinos": [
+   "Dinamarca",
+   "Noruega",
+   "Holstein",
+   "Schleswig",
+   "Oldemburgo"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Dinamarca",
+    "desde": 1766,
+    "hasta": 1808,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo",
+    "hastaFecha": "1808-03-13",
+    "calendarioFechas": "gregoriano"
+   },
+   {
+    "territorio": "Noruega",
+    "desde": 1766,
+    "hasta": 1808,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo",
+    "hastaFecha": "1808-03-13",
+    "calendarioFechas": "gregoriano"
+   },
+   {
+    "territorio": "Holstein",
+    "desde": 1773,
+    "hasta": 1808,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Por el canje de 1773 (Mageskiftet) recibe de Pablo de Holstein-Gottorp la parte gottorpiana, entregada en Kiel el 16 de noviembre, y queda como duque de todo Holstein.",
+    "hastaFecha": "1808-03-13",
+    "calendarioFechas": "gregoriano"
+   },
+   {
+    "territorio": "Schleswig",
+    "desde": 1766,
+    "hasta": 1808,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Gobierno de la Corona sobre el ducado reunido jurídicamente en 1721. Conserva leyes e instituciones ducales; no se retrotrae a las partes de Gottorp anteriores a la incorporación.",
+    "hastaFecha": "1808-03-13",
+    "calendarioFechas": "gregoriano"
+   },
+   {
+    "territorio": "Oldemburgo",
+    "desde": 1766,
+    "hasta": 1773,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "Entregó el condado en diciembre de 1773 a cambio de la parte de Holstein de los Gottorp."
+   }
+  ]
+ }
+}

@@ -1,0 +1,3251 @@
+{
+ "person:EGILMAR1OLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«a) EGILMAR [I] (-1108 or after).»",
+    "locatorEn": "“a) EGILMAR [I] (-1108 or after).”"
+   }
+  ]
+ },
+ "person:EGILMAR1OLD:government:Oldemburgo:1091:1108:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«\"Eigilmarus comes in confinio Saxonie et Frisie…et…eius coniuge Richeza\"» «by charter dated 1108»",
+    "locatorEn": "“\"Eigilmarus comes in confinio Saxonie et Frisie…et…eius coniuge Richeza\"” “by charter dated 1108”"
+   }
+  ]
+ },
+ "person:EGILMAR2OLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«ii) EGILMAR [II] (-before 1145).»",
+    "locatorEn": "“ii) EGILMAR [II] (-before 1145).”"
+   }
+  ]
+ },
+ "person:EGILMAR2OLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«The Annales Stadenses name \"Eilmarus iunior comes de Aldenburg\" as son of \"Eilmari et Rikencen\"» «“Nobiles: Egilmarus comes, Gerbertus comes...” witnessed the charter dated 2 Sep 1142»",
+    "locatorEn": "“The Annales Stadenses name \"Eilmarus iunior comes de Aldenburg\" as son of \"Eilmari et Rikencen\"” ““Nobiles: Egilmarus comes, Gerbertus comes...” witnessed the charter dated 2 Sep 1142”"
+   }
+  ]
+ },
+ "person:EGILMAR2OLD:government:Oldemburgo:1108:1145:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«The Annales Stadenses name \"Eilmarus iunior comes de Aldenburg\" as son of \"Eilmari et Rikencen\"» «“Nobiles: Egilmarus comes, Gerbertus comes...” witnessed the charter dated 2 Sep 1142»",
+    "locatorEn": "“The Annales Stadenses name \"Eilmarus iunior comes de Aldenburg\" as son of \"Eilmari et Rikencen\"” ““Nobiles: Egilmarus comes, Gerbertus comes...” witnessed the charter dated 2 Sep 1142”"
+   }
+  ]
+ },
+ "person:CHRISTIAN1OLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«CHRISTIAN [I] [von Oldenburg], son of EGILMAR [II] Graf & his wife Eilika von Rietberg (-1167).» «Graf von Oldenburg. In 1166, he joined the alliance of Saxon princes against Heinrich \"der Löwe\" Duke of Saxony»",
+    "locatorEn": "“CHRISTIAN [I] [von Oldenburg], son of EGILMAR [II] Graf & his wife Eilika von Rietberg (-1167).” “Graf von Oldenburg. In 1166, he joined the alliance of Saxon princes against Heinrich \"der Löwe\" Duke of Saxony”"
+   }
+  ]
+ },
+ "person:CHRISTIAN1OLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«CHRISTIAN [I] [von Oldenburg], son of EGILMAR [II] Graf & his wife Eilika von Rietberg (-1167).» «Graf von Oldenburg. In 1166, he joined the alliance of Saxon princes against Heinrich \"der Löwe\" Duke of Saxony»",
+    "locatorEn": "“CHRISTIAN [I] [von Oldenburg], son of EGILMAR [II] Graf & his wife Eilika von Rietberg (-1167).” “Graf von Oldenburg. In 1166, he joined the alliance of Saxon princes against Heinrich \"der Löwe\" Duke of Saxony”"
+   }
+  ]
+ },
+ "person:CHRISTIAN1OLD:government:Oldemburgo:1145:1167:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«CHRISTIAN [I] [von Oldenburg], son of EGILMAR [II] Graf & his wife Eilika von Rietberg (-1167).» «Graf von Oldenburg. In 1166, he joined the alliance of Saxon princes against Heinrich \"der Löwe\" Duke of Saxony»",
+    "locatorEn": "“CHRISTIAN [I] [von Oldenburg], son of EGILMAR [II] Graf & his wife Eilika von Rietberg (-1167).” “Graf von Oldenburg. In 1166, he joined the alliance of Saxon princes against Heinrich \"der Löwe\" Duke of Saxony”"
+   }
+  ]
+ },
+ "person:MORITZ1OLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«1. MORITZ [I] von Oldenburg (-before 1209, bur Rastede). The Annales Stadenses names \"Mauricium et Christianum\" as the sons of \"Christianus [de Aldenburg]\"»",
+    "locatorEn": "“1. MORITZ [I] von Oldenburg (-before 1209, bur Rastede). The Annales Stadenses names \"Mauricium et Christianum\" as the sons of \"Christianus [de Aldenburg]\"”"
+   }
+  ]
+ },
+ "person:MORITZ1OLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«1. MORITZ [I] von Oldenburg (-before 1209, bur Rastede). The Annales Stadenses names \"Mauricium et Christianum\" as the sons of \"Christianus [de Aldenburg]\"»",
+    "locatorEn": "“1. MORITZ [I] von Oldenburg (-before 1209, bur Rastede). The Annales Stadenses names \"Mauricium et Christianum\" as the sons of \"Christianus [de Aldenburg]\"”"
+   }
+  ]
+ },
+ "person:MORITZ1OLD:government:Oldemburgo:1167:1209:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«1. MORITZ [I] von Oldenburg (-before 1209, bur Rastede). The Annales Stadenses names \"Mauricium et Christianum\" as the sons of \"Christianus [de Aldenburg]\"»",
+    "locatorEn": "“1. MORITZ [I] von Oldenburg (-before 1209, bur Rastede). The Annales Stadenses names \"Mauricium et Christianum\" as the sons of \"Christianus [de Aldenburg]\"”"
+   }
+  ]
+ },
+ "person:MORITZ1OLD:spouse:SALOMEWICKRATH": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m SALOME von Wickrath»",
+    "locatorEn": "“m SALOME von Wickrath”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«with the consent of “uxore mea Salome et filiis...Christiano et Ottone...et filiabus meis Hathewige, Cunigunde, Salome et Oda”»",
+    "locatorEn": "“with the consent of “uxore mea Salome et filiis...Christiano et Ottone...et filiabus meis Hathewige, Cunigunde, Salome et Oda””"
+   }
+  ]
+ },
+ "person:SALOMEWICKRATH:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m SALOME von Wickrath» «(-after 1211, bur Rastede)»",
+    "locatorEn": "“m SALOME von Wickrath” “(-after 1211, bur Rastede)”"
+   }
+  ]
+ },
+ "person:SALOMEWICKRATH:spouse:MORITZ1OLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m SALOME von Wickrath»",
+    "locatorEn": "“m SALOME von Wickrath”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«with the consent of “uxore mea Salome et filiis...Christiano et Ottone...et filiabus meis Hathewige, Cunigunde, Salome et Oda”»",
+    "locatorEn": "“with the consent of “uxore mea Salome et filiis...Christiano et Ottone...et filiabus meis Hathewige, Cunigunde, Salome et Oda””"
+   }
+  ]
+ },
+ "person:CHRISTIAN3OLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«CHRISTIAN [III] von Oldenburg, son of MORITZ [I] Graf von Oldenburg & his wife Salome von Wickrath (-1233 or after).»",
+    "locatorEn": "“CHRISTIAN [III] von Oldenburg, son of MORITZ [I] Graf von Oldenburg & his wife Salome von Wickrath (-1233 or after).”"
+   }
+  ]
+ },
+ "person:CHRISTIAN3OLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«CHRISTIAN [III] von Oldenburg, son of MORITZ [I] Graf von Oldenburg & his wife Salome von Wickrath (-1233 or after).»",
+    "locatorEn": "“CHRISTIAN [III] von Oldenburg, son of MORITZ [I] Graf von Oldenburg & his wife Salome von Wickrath (-1233 or after).”"
+   }
+  ]
+ },
+ "person:CHRISTIAN3OLD:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«CHRISTIAN [III] von Oldenburg, son of MORITZ [I] Graf von Oldenburg & his wife Salome von Wickrath (-1233 or after).»",
+    "locatorEn": "“CHRISTIAN [III] von Oldenburg, son of MORITZ [I] Graf von Oldenburg & his wife Salome von Wickrath (-1233 or after).”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«“domina Salome comitissa de Oldenborg et filius eius Christianus...comitem Mauricium premortuum”»",
+    "locatorEn": "““domina Salome comitissa de Oldenborg et filius eius Christianus...comitem Mauricium premortuum””"
+   }
+  ]
+ },
+ "person:CHRISTIAN3OLD:government:Oldemburgo:1209:1233:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«CHRISTIAN [III] von Oldenburg, son of MORITZ [I] Graf von Oldenburg & his wife Salome von Wickrath (-1233 or after).»",
+    "locatorEn": "“CHRISTIAN [III] von Oldenburg, son of MORITZ [I] Graf von Oldenburg & his wife Salome von Wickrath (-1233 or after).”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«“domina Salome comitissa de Oldenborg et filius eius Christianus...comitem Mauricium premortuum”»",
+    "locatorEn": "““domina Salome comitissa de Oldenborg et filius eius Christianus...comitem Mauricium premortuum””"
+   }
+  ]
+ },
+ "person:OTTO1OLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«c) OTTO [I] von Oldenburg (-before 10 Jul 1256, bur Hude). The Historia Monasterii Rastedensis states that \"Otto comes de Aldenborgh\" died without heirs» «appointing fiduciaries on behalf of “Ottone domicello adhuc infantulo”, by charter dated 1209»",
+    "locatorEn": "“c) OTTO [I] von Oldenburg (-before 10 Jul 1256, bur Hude). The Historia Monasterii Rastedensis states that \"Otto comes de Aldenborgh\" died without heirs” “appointing fiduciaries on behalf of “Ottone domicello adhuc infantulo”, by charter dated 1209”"
+   }
+  ]
+ },
+ "person:OTTO1OLD:government:Oldemburgo:1233:1256:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«c) OTTO [I] von Oldenburg (-before 10 Jul 1256, bur Hude). The Historia Monasterii Rastedensis states that \"Otto comes de Aldenborgh\" died without heirs» «appointing fiduciaries on behalf of “Ottone domicello adhuc infantulo”, by charter dated 1209»",
+    "locatorEn": "“c) OTTO [I] von Oldenburg (-before 10 Jul 1256, bur Hude). The Historia Monasterii Rastedensis states that \"Otto comes de Aldenborgh\" died without heirs” “appointing fiduciaries on behalf of “Ottone domicello adhuc infantulo”, by charter dated 1209”"
+   }
+  ]
+ },
+ "person:OTTO1OLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«with the consent of “uxore mea Salome et filiis...Christiano et Ottone...et filiabus meis Hathewige, Cunigunde, Salome et Oda”»",
+    "locatorEn": "“with the consent of “uxore mea Salome et filiis...Christiano et Ottone...et filiabus meis Hathewige, Cunigunde, Salome et Oda””"
+   }
+  ]
+ },
+ "person:OTTO1OLD:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«with the consent of “uxore mea Salome et filiis...Christiano et Ottone...et filiabus meis Hathewige, Cunigunde, Salome et Oda”»",
+    "locatorEn": "“with the consent of “uxore mea Salome et filiis...Christiano et Ottone...et filiabus meis Hathewige, Cunigunde, Salome et Oda””"
+   }
+  ]
+ },
+ "person:JOHANN1OLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«1. JOHANN [I] von Oldenburg (-1262 or after). The Historia Monasterii Rastedensis names \"Iohannem comitem de Oldenborgh\" as son of \"Cristianum\", brother of \"Otto comes de Aldenborgh\"»",
+    "locatorEn": "“1. JOHANN [I] von Oldenburg (-1262 or after). The Historia Monasterii Rastedensis names \"Iohannem comitem de Oldenborgh\" as son of \"Cristianum\", brother of \"Otto comes de Aldenborgh\"”"
+   }
+  ]
+ },
+ "person:JOHANN1OLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«1. JOHANN [I] von Oldenburg (-1262 or after). The Historia Monasterii Rastedensis names \"Iohannem comitem de Oldenborgh\" as son of \"Cristianum\", brother of \"Otto comes de Aldenborgh\"»",
+    "locatorEn": "“1. JOHANN [I] von Oldenburg (-1262 or after). The Historia Monasterii Rastedensis names \"Iohannem comitem de Oldenborgh\" as son of \"Cristianum\", brother of \"Otto comes de Aldenborgh\"”"
+   }
+  ]
+ },
+ "person:JOHANN1OLD:government:Oldemburgo:1256:1262:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«1. JOHANN [I] von Oldenburg (-1262 or after). The Historia Monasterii Rastedensis names \"Iohannem comitem de Oldenborgh\" as son of \"Cristianum\", brother of \"Otto comes de Aldenborgh\"»",
+    "locatorEn": "“1. JOHANN [I] von Oldenburg (-1262 or after). The Historia Monasterii Rastedensis names \"Iohannem comitem de Oldenborgh\" as son of \"Cristianum\", brother of \"Otto comes de Aldenborgh\"”"
+   }
+  ]
+ },
+ "person:JOHANN1OLD:spouse:RICHZAHOYA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m RICHZA von Hoya, daughter of HEINRICH [II] Graf von Hoya & his first wife --- (-before 1270).»",
+    "locatorEn": "“m RICHZA von Hoya, daughter of HEINRICH [II] Graf von Hoya & his first wife --- (-before 1270).”"
+   }
+  ]
+ },
+ "person:RICHZAHOYA:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m RICHZA von Hoya, daughter of HEINRICH [II] Graf von Hoya & his first wife --- (-before 1270).»",
+    "locatorEn": "“m RICHZA von Hoya, daughter of HEINRICH [II] Graf von Hoya & his first wife --- (-before 1270).”"
+   }
+  ]
+ },
+ "person:RICHZAHOYA:spouse:JOHANN1OLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m RICHZA von Hoya, daughter of HEINRICH [II] Graf von Hoya & his first wife --- (-before 1270).»",
+    "locatorEn": "“m RICHZA von Hoya, daughter of HEINRICH [II] Graf von Hoya & his first wife --- (-before 1270).”"
+   }
+  ]
+ },
+ "person:CHRISTIAN4OLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«CHRISTIAN [IV] von Oldenburg, son of JOHANN [II] Graf von Oldenburg & his wife Richeza von Hoya (-Bremen [27 Nov 1285/3 Feb 1287], bur Hude).» «Graf von Oldenburg in Oldenburg.»",
+    "locatorEn": "“CHRISTIAN [IV] von Oldenburg, son of JOHANN [II] Graf von Oldenburg & his wife Richeza von Hoya (-Bremen [27 Nov 1285/3 Feb 1287], bur Hude).” “Graf von Oldenburg in Oldenburg.”"
+   }
+  ]
+ },
+ "person:CHRISTIAN4OLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«CHRISTIAN [IV] von Oldenburg, son of JOHANN [II] Graf von Oldenburg & his wife Richeza von Hoya (-Bremen [27 Nov 1285/3 Feb 1287], bur Hude).» «Graf von Oldenburg in Oldenburg.»",
+    "locatorEn": "“CHRISTIAN [IV] von Oldenburg, son of JOHANN [II] Graf von Oldenburg & his wife Richeza von Hoya (-Bremen [27 Nov 1285/3 Feb 1287], bur Hude).” “Graf von Oldenburg in Oldenburg.”"
+   }
+  ]
+ },
+ "person:CHRISTIAN4OLD:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«CHRISTIAN [IV] von Oldenburg, son of JOHANN [II] Graf von Oldenburg & his wife Richeza von Hoya (-Bremen [27 Nov 1285/3 Feb 1287], bur Hude).» «Graf von Oldenburg in Oldenburg.»",
+    "locatorEn": "“CHRISTIAN [IV] von Oldenburg, son of JOHANN [II] Graf von Oldenburg & his wife Richeza von Hoya (-Bremen [27 Nov 1285/3 Feb 1287], bur Hude).” “Graf von Oldenburg in Oldenburg.”"
+   }
+  ]
+ },
+ "person:CHRISTIAN4OLD:government:Oldemburgo:1262:1286:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«CHRISTIAN [IV] von Oldenburg, son of JOHANN [II] Graf von Oldenburg & his wife Richeza von Hoya (-Bremen [27 Nov 1285/3 Feb 1287], bur Hude).» «Graf von Oldenburg in Oldenburg.»",
+    "locatorEn": "“CHRISTIAN [IV] von Oldenburg, son of JOHANN [II] Graf von Oldenburg & his wife Richeza von Hoya (-Bremen [27 Nov 1285/3 Feb 1287], bur Hude).” “Graf von Oldenburg in Oldenburg.”"
+   }
+  ]
+ },
+ "person:JOHANN2OLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«1. JOHANN [II] von Oldenburg (-[7 Sep 1314/4 Dec 1316). The Historia Monasterii Rastedensis names \"comes Iohannes filius suus\" when recording that he succeeded \"comes Cristianus de Oldenburg\"» «Graf von Oldenburg. “Johannes et Cristianus...comites in Oldenborch” donated land at Dalsper to Bremen church»",
+    "locatorEn": "“1. JOHANN [II] von Oldenburg (-[7 Sep 1314/4 Dec 1316). The Historia Monasterii Rastedensis names \"comes Iohannes filius suus\" when recording that he succeeded \"comes Cristianus de Oldenburg\"” “Graf von Oldenburg. “Johannes et Cristianus...comites in Oldenborch” donated land at Dalsper to Bremen church”"
+   }
+  ]
+ },
+ "person:JOHANN2OLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«1. JOHANN [II] von Oldenburg (-[7 Sep 1314/4 Dec 1316). The Historia Monasterii Rastedensis names \"comes Iohannes filius suus\" when recording that he succeeded \"comes Cristianus de Oldenburg\"» «Graf von Oldenburg. “Johannes et Cristianus...comites in Oldenborch” donated land at Dalsper to Bremen church»",
+    "locatorEn": "“1. JOHANN [II] von Oldenburg (-[7 Sep 1314/4 Dec 1316). The Historia Monasterii Rastedensis names \"comes Iohannes filius suus\" when recording that he succeeded \"comes Cristianus de Oldenburg\"” “Graf von Oldenburg. “Johannes et Cristianus...comites in Oldenborch” donated land at Dalsper to Bremen church”"
+   }
+  ]
+ },
+ "person:JOHANN2OLD:government:Oldemburgo:1286:1315:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«1. JOHANN [II] von Oldenburg (-[7 Sep 1314/4 Dec 1316). The Historia Monasterii Rastedensis names \"comes Iohannes filius suus\" when recording that he succeeded \"comes Cristianus de Oldenburg\"» «Graf von Oldenburg. “Johannes et Cristianus...comites in Oldenborch” donated land at Dalsper to Bremen church»",
+    "locatorEn": "“1. JOHANN [II] von Oldenburg (-[7 Sep 1314/4 Dec 1316). The Historia Monasterii Rastedensis names \"comes Iohannes filius suus\" when recording that he succeeded \"comes Cristianus de Oldenburg\"” “Graf von Oldenburg. “Johannes et Cristianus...comites in Oldenborch” donated land at Dalsper to Bremen church”"
+   }
+  ]
+ },
+ "person:KONRAD1OLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«KONRAD von Oldenburg, son of JOHANN [II] Graf von Oldenburg & his second wife Hedwig von Diepholz (-8 Jul 1350). Graf von Oldenburg in Oldenburg. “Johan, Conraidt unde Mauritius brodere...greven tho Oldenborch” granted property to “hern Tideriche van Elmendorpe...”, by charter dated 28 Sep 1331»",
+    "locatorEn": "“KONRAD von Oldenburg, son of JOHANN [II] Graf von Oldenburg & his second wife Hedwig von Diepholz (-8 Jul 1350). Graf von Oldenburg in Oldenburg. “Johan, Conraidt unde Mauritius brodere...greven tho Oldenborch” granted property to “hern Tideriche van Elmendorpe...”, by charter dated 28 Sep 1331”"
+   }
+  ]
+ },
+ "person:KONRAD1OLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«KONRAD von Oldenburg, son of JOHANN [II] Graf von Oldenburg & his second wife Hedwig von Diepholz (-8 Jul 1350). Graf von Oldenburg in Oldenburg. “Johan, Conraidt unde Mauritius brodere...greven tho Oldenborch” granted property to “hern Tideriche van Elmendorpe...”, by charter dated 28 Sep 1331»",
+    "locatorEn": "“KONRAD von Oldenburg, son of JOHANN [II] Graf von Oldenburg & his second wife Hedwig von Diepholz (-8 Jul 1350). Graf von Oldenburg in Oldenburg. “Johan, Conraidt unde Mauritius brodere...greven tho Oldenborch” granted property to “hern Tideriche van Elmendorpe...”, by charter dated 28 Sep 1331”"
+   }
+  ]
+ },
+ "person:KONRAD1OLD:government:Oldemburgo:1331:1350:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«KONRAD von Oldenburg, son of JOHANN [II] Graf von Oldenburg & his second wife Hedwig von Diepholz (-8 Jul 1350). Graf von Oldenburg in Oldenburg. “Johan, Conraidt unde Mauritius brodere...greven tho Oldenborch” granted property to “hern Tideriche van Elmendorpe...”, by charter dated 28 Sep 1331»",
+    "locatorEn": "“KONRAD von Oldenburg, son of JOHANN [II] Graf von Oldenburg & his second wife Hedwig von Diepholz (-8 Jul 1350). Graf von Oldenburg in Oldenburg. “Johan, Conraidt unde Mauritius brodere...greven tho Oldenborch” granted property to “hern Tideriche van Elmendorpe...”, by charter dated 28 Sep 1331”"
+   }
+  ]
+ },
+ "person:KONRAD1OLD:spouse:INGEBORGHOLSOLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m INGEBORG von Holstein, daughter of GERHARD [IV] Graf von Holstein-Schauenburg in Plön & his wife Anastasia von Schwerin.» «Konrad & his wife had three children:»",
+    "locatorEn": "“m INGEBORG von Holstein, daughter of GERHARD [IV] Graf von Holstein-Schauenburg in Plön & his wife Anastasia von Schwerin.” “Konrad & his wife had three children:”"
+   }
+  ]
+ },
+ "person:INGEBORGHOLSOLD:spouse:KONRAD1OLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m INGEBORG von Holstein, daughter of GERHARD [IV] Graf von Holstein-Schauenburg in Plön & his wife Anastasia von Schwerin.» «Konrad & his wife had three children:»",
+    "locatorEn": "“m INGEBORG von Holstein, daughter of GERHARD [IV] Graf von Holstein-Schauenburg in Plön & his wife Anastasia von Schwerin.” “Konrad & his wife had three children:”"
+   }
+  ]
+ },
+ "person:KONRAD2OLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«1. KONRAD [II] von Oldenburg (-23 Aug 1401/15 Feb 1402]). Graf von Oldenburg in Oldenburg.» «founded St Lambert's in Oldenburg»",
+    "locatorEn": "“1. KONRAD [II] von Oldenburg (-23 Aug 1401/15 Feb 1402]). Graf von Oldenburg in Oldenburg.” “founded St Lambert's in Oldenburg”"
+   }
+  ]
+ },
+ "person:KONRAD2OLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«1. KONRAD [II] von Oldenburg (-23 Aug 1401/15 Feb 1402]). Graf von Oldenburg in Oldenburg.» «founded St Lambert's in Oldenburg»",
+    "locatorEn": "“1. KONRAD [II] von Oldenburg (-23 Aug 1401/15 Feb 1402]). Graf von Oldenburg in Oldenburg.” “founded St Lambert's in Oldenburg”"
+   }
+  ]
+ },
+ "person:KONRAD2OLD:government:Oldemburgo:1350:1401:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«1. KONRAD [II] von Oldenburg (-23 Aug 1401/15 Feb 1402]). Graf von Oldenburg in Oldenburg.» «founded St Lambert's in Oldenburg»",
+    "locatorEn": "“1. KONRAD [II] von Oldenburg (-23 Aug 1401/15 Feb 1402]). Graf von Oldenburg in Oldenburg.” “founded St Lambert's in Oldenburg”"
+   }
+  ]
+ },
+ "person:KONRAD2OLD:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m INGEBORG von Holstein, daughter of GERHARD [IV] Graf von Holstein-Schauenburg in Plön & his wife Anastasia von Schwerin.» «Konrad & his wife had three children:»",
+    "locatorEn": "“m INGEBORG von Holstein, daughter of GERHARD [IV] Graf von Holstein-Schauenburg in Plön & his wife Anastasia von Schwerin.” “Konrad & his wife had three children:”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«1. KONRAD [II] von Oldenburg (-23 Aug 1401/15 Feb 1402]). Graf von Oldenburg in Oldenburg.» «founded St Lambert's in Oldenburg»",
+    "locatorEn": "“1. KONRAD [II] von Oldenburg (-23 Aug 1401/15 Feb 1402]). Graf von Oldenburg in Oldenburg.” “founded St Lambert's in Oldenburg”"
+   }
+  ]
+ },
+ "person:MORITZ3OLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«b) MORITZ [III] von Oldenburg (-4 Sep 1420, bur Rastede).»",
+    "locatorEn": "“b) MORITZ [III] von Oldenburg (-4 Sep 1420, bur Rastede).”"
+   }
+  ]
+ },
+ "person:MORITZ3OLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«Konrad [II] & his wife had four children:»",
+    "locatorEn": "“Konrad [II] & his wife had four children:”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«b) MORITZ [III] von Oldenburg (-4 Sep 1420, bur Rastede).»",
+    "locatorEn": "“b) MORITZ [III] von Oldenburg (-4 Sep 1420, bur Rastede).”"
+   }
+  ]
+ },
+ "person:MORITZ3OLD:government:Oldemburgo:1401:1420:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«b) MORITZ [III] von Oldenburg (-4 Sep 1420, bur Rastede).»",
+    "locatorEn": "“b) MORITZ [III] von Oldenburg (-4 Sep 1420, bur Rastede).”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«Konrad [II] & his wife had four children:»",
+    "locatorEn": "“Konrad [II] & his wife had four children:”"
+   }
+  ]
+ },
+ "person:CHRISTIAN5OLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«3. CHRISTIAN [XI] von Oldenburg (-[10 Nov 1399/22 Apr 1403]). m (before 29 Aug 1377) AGNES von Honstein, daughter of DIETRICH [V] Graf von Honstein in Beringen & his wife --- (-after 1394).»",
+    "locatorEn": "“3. CHRISTIAN [XI] von Oldenburg (-[10 Nov 1399/22 Apr 1403]). m (before 29 Aug 1377) AGNES von Honstein, daughter of DIETRICH [V] Graf von Honstein in Beringen & his wife --- (-after 1394).”"
+   }
+  ]
+ },
+ "person:CHRISTIAN5OLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«3. CHRISTIAN [XI] von Oldenburg (-[10 Nov 1399/22 Apr 1403]). m (before 29 Aug 1377) AGNES von Honstein, daughter of DIETRICH [V] Graf von Honstein in Beringen & his wife --- (-after 1394).»",
+    "locatorEn": "“3. CHRISTIAN [XI] von Oldenburg (-[10 Nov 1399/22 Apr 1403]). m (before 29 Aug 1377) AGNES von Honstein, daughter of DIETRICH [V] Graf von Honstein in Beringen & his wife --- (-after 1394).”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m INGEBORG von Holstein, daughter of GERHARD [IV] Graf von Holstein-Schauenburg in Plön & his wife Anastasia von Schwerin.» «Konrad & his wife had three children:»",
+    "locatorEn": "“m INGEBORG von Holstein, daughter of GERHARD [IV] Graf von Holstein-Schauenburg in Plön & his wife Anastasia von Schwerin.” “Konrad & his wife had three children:”"
+   }
+  ]
+ },
+ "person:CHRISTIAN5OLD:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m INGEBORG von Holstein, daughter of GERHARD [IV] Graf von Holstein-Schauenburg in Plön & his wife Anastasia von Schwerin.» «Konrad & his wife had three children:»",
+    "locatorEn": "“m INGEBORG von Holstein, daughter of GERHARD [IV] Graf von Holstein-Schauenburg in Plön & his wife Anastasia von Schwerin.” “Konrad & his wife had three children:”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«3. CHRISTIAN [XI] von Oldenburg (-[10 Nov 1399/22 Apr 1403]). m (before 29 Aug 1377) AGNES von Honstein, daughter of DIETRICH [V] Graf von Honstein in Beringen & his wife --- (-after 1394).»",
+    "locatorEn": "“3. CHRISTIAN [XI] von Oldenburg (-[10 Nov 1399/22 Apr 1403]). m (before 29 Aug 1377) AGNES von Honstein, daughter of DIETRICH [V] Graf von Honstein in Beringen & his wife --- (-after 1394).”"
+   }
+  ]
+ },
+ "person:CHRISTIAN5OLD:government:Oldemburgo:1350:1399:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 6 (1964) — «Gerhard VI. der Mutige»",
+    "titleEn": "Neue Deutsche Biographie 6 (1964) — “Gerhard VI. der Mutige”",
+    "url": "https://www.deutsche-biographie.de/gnd138742537.html#ndbcontent",
+    "locator": "«S d. Gf. Christian V. v. O. ( erw. 1342-99) u. d. Agnes Gfn. Honstein ( erw. 1377-94)»",
+    "locatorEn": "“S d. Gf. Christian V. v. O. ( erw. 1342-99) u. d. Agnes Gfn. Honstein ( erw. 1377-94)”"
+   }
+  ]
+ },
+ "person:CHRISTIAN5OLD:spouse:INESHONSTEIN": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«3. CHRISTIAN [XI] von Oldenburg (-[10 Nov 1399/22 Apr 1403]). m (before 29 Aug 1377) AGNES von Honstein, daughter of DIETRICH [V] Graf von Honstein in Beringen & his wife --- (-after 1394).»",
+    "locatorEn": "“3. CHRISTIAN [XI] von Oldenburg (-[10 Nov 1399/22 Apr 1403]). m (before 29 Aug 1377) AGNES von Honstein, daughter of DIETRICH [V] Graf von Honstein in Beringen & his wife --- (-after 1394).”"
+   },
+   {
+    "title": "Neue Deutsche Biographie 6 (1964) — «Gerhard VI. der Mutige»",
+    "titleEn": "Neue Deutsche Biographie 6 (1964) — “Gerhard VI. der Mutige”",
+    "url": "https://www.deutsche-biographie.de/gnd138742537.html#ndbcontent",
+    "locator": "«S d. Gf. Christian V. v. O. ( erw. 1342-99) u. d. Agnes Gfn. Honstein ( erw. 1377-94)»",
+    "locatorEn": "“S d. Gf. Christian V. v. O. ( erw. 1342-99) u. d. Agnes Gfn. Honstein ( erw. 1377-94)”"
+   }
+  ]
+ },
+ "person:INESHONSTEIN:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«3. CHRISTIAN [XI] von Oldenburg (-[10 Nov 1399/22 Apr 1403]). m (before 29 Aug 1377) AGNES von Honstein, daughter of DIETRICH [V] Graf von Honstein in Beringen & his wife --- (-after 1394).»",
+    "locatorEn": "“3. CHRISTIAN [XI] von Oldenburg (-[10 Nov 1399/22 Apr 1403]). m (before 29 Aug 1377) AGNES von Honstein, daughter of DIETRICH [V] Graf von Honstein in Beringen & his wife --- (-after 1394).”"
+   }
+  ]
+ },
+ "person:INESHONSTEIN:spouse:CHRISTIAN5OLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«3. CHRISTIAN [XI] von Oldenburg (-[10 Nov 1399/22 Apr 1403]). m (before 29 Aug 1377) AGNES von Honstein, daughter of DIETRICH [V] Graf von Honstein in Beringen & his wife --- (-after 1394).»",
+    "locatorEn": "“3. CHRISTIAN [XI] von Oldenburg (-[10 Nov 1399/22 Apr 1403]). m (before 29 Aug 1377) AGNES von Honstein, daughter of DIETRICH [V] Graf von Honstein in Beringen & his wife --- (-after 1394).”"
+   }
+  ]
+ },
+ "person:GERHARD6OLD:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 6 (1964) — «Gerhard VI. der Mutige»",
+    "titleEn": "Neue Deutsche Biographie 6 (1964) — “Gerhard VI. der Mutige”",
+    "url": "https://www.deutsche-biographie.de/gnd138742537.html#ndbcontent",
+    "locator": "«der Mutige Graf von Oldenburg, * 1430, † 22.2.1500» «V Gf. Dietrich d. Glücklichen v. O. ( † 1440»",
+    "locatorEn": "“der Mutige Graf von Oldenburg, * 1430, † 22.2.1500” “V Gf. Dietrich d. Glücklichen v. O. ( † 1440”"
+   }
+  ]
+ },
+ "person:GERHARD6OLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 6 (1964) — «Gerhard VI. der Mutige»",
+    "titleEn": "Neue Deutsche Biographie 6 (1964) — “Gerhard VI. der Mutige”",
+    "url": "https://www.deutsche-biographie.de/gnd138742537.html#ndbcontent",
+    "locator": "«der Mutige Graf von Oldenburg, * 1430, † 22.2.1500» «V Gf. Dietrich d. Glücklichen v. O. ( † 1440»",
+    "locatorEn": "“der Mutige Graf von Oldenburg, * 1430, † 22.2.1500” “V Gf. Dietrich d. Glücklichen v. O. ( † 1440”"
+   }
+  ]
+ },
+ "person:GERHARD6OLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 6 (1964) — «Gerhard VI. der Mutige»",
+    "titleEn": "Neue Deutsche Biographie 6 (1964) — “Gerhard VI. der Mutige”",
+    "url": "https://www.deutsche-biographie.de/gnd138742537.html#ndbcontent",
+    "locator": "«der Mutige Graf von Oldenburg, * 1430, † 22.2.1500» «V Gf. Dietrich d. Glücklichen v. O. ( † 1440»",
+    "locatorEn": "“der Mutige Graf von Oldenburg, * 1430, † 22.2.1500” “V Gf. Dietrich d. Glücklichen v. O. ( † 1440”"
+   }
+  ]
+ },
+ "person:GERHARD6OLD:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 6 (1964) — «Gerhard VI. der Mutige»",
+    "titleEn": "Neue Deutsche Biographie 6 (1964) — “Gerhard VI. der Mutige”",
+    "url": "https://www.deutsche-biographie.de/gnd138742537.html#ndbcontent",
+    "locator": "«M Heilwig ( † um 1436), T d. Gf. Gerhard VI. v. Holstein, Hzg. v. Schleswig»",
+    "locatorEn": "“M Heilwig ( † um 1436), T d. Gf. Gerhard VI. v. Holstein, Hzg. v. Schleswig”"
+   }
+  ]
+ },
+ "person:GERHARD6OLD:government:Oldemburgo:1450:1482:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 6 (1964) — «Gerhard VI. der Mutige»",
+    "titleEn": "Neue Deutsche Biographie 6 (1964) — “Gerhard VI. der Mutige”",
+    "url": "https://www.deutsche-biographie.de/gnd138742537.html#ndbcontent",
+    "locator": "«die sie seit etwa 1450 selbständig regierten und nach längeren Zerwürfnissen 1463 aufteilten, wobei G. Oldenburg erhielt»",
+    "locatorEn": "“die sie seit etwa 1450 selbständig regierten und nach längeren Zerwürfnissen 1463 aufteilten, wobei G. Oldenburg erhielt”"
+   },
+   {
+    "title": "Neue Deutsche Biographie 10 (1974) — «Johann XIV. (V.)»",
+    "titleEn": "Neue Deutsche Biographie 10 (1974) — “Johann XIV. (V.)”",
+    "url": "https://www.deutsche-biographie.de/gnd138779562.html#ndbcontent",
+    "locator": "«Als Gerhard der Mutige wegen seiner unglücklichen Politik 1482 die Regierung niederlegen mußte»",
+    "locatorEn": "“Als Gerhard der Mutige wegen seiner unglücklichen Politik 1482 die Regierung niederlegen mußte”"
+   }
+  ]
+ },
+ "person:GERHARD6OLD:spouse:ADELAIDATECKLEN": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«ADELHEID von Tecklenburg, daughter of OTTO [VII] Graf von Tecklenburg [Schwerin] & his wife --- (-2 Mar 1477, bur Oldenburg St Lambert).»",
+    "locatorEn": "“ADELHEID von Tecklenburg, daughter of OTTO [VII] Graf von Tecklenburg [Schwerin] & his wife --- (-2 Mar 1477, bur Oldenburg St Lambert).”"
+   },
+   {
+    "title": "Neue Deutsche Biographie 6 (1964) — «Gerhard VI. der Mutige»",
+    "titleEn": "Neue Deutsche Biographie 6 (1964) — “Gerhard VI. der Mutige”",
+    "url": "https://www.deutsche-biographie.de/gnd138742537.html#ndbcontent",
+    "locator": "«⚭ 1453 Adelheid ( † 1477), T d. Gf. Nikolaus II. v. Tecklenburg u. d. Anna Gfn. v. Mörs»",
+    "locatorEn": "“⚭ 1453 Adelheid ( † 1477), T d. Gf. Nikolaus II. v. Tecklenburg u. d. Anna Gfn. v. Mörs”"
+   }
+  ]
+ },
+ "person:ADELAIDATECKLEN:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«ADELHEID von Tecklenburg, daughter of OTTO [VII] Graf von Tecklenburg [Schwerin] & his wife --- (-2 Mar 1477, bur Oldenburg St Lambert).»",
+    "locatorEn": "“ADELHEID von Tecklenburg, daughter of OTTO [VII] Graf von Tecklenburg [Schwerin] & his wife --- (-2 Mar 1477, bur Oldenburg St Lambert).”"
+   }
+  ]
+ },
+ "person:ADELAIDATECKLEN:spouse:GERHARD6OLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«ADELHEID von Tecklenburg, daughter of OTTO [VII] Graf von Tecklenburg [Schwerin] & his wife --- (-2 Mar 1477, bur Oldenburg St Lambert).»",
+    "locatorEn": "“ADELHEID von Tecklenburg, daughter of OTTO [VII] Graf von Tecklenburg [Schwerin] & his wife --- (-2 Mar 1477, bur Oldenburg St Lambert).”"
+   }
+  ]
+ },
+ "person:JOHANN5OLD:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 10 (1974) — «Johann XIV. (V.)»",
+    "titleEn": "Neue Deutsche Biographie 10 (1974) — “Johann XIV. (V.)”",
+    "url": "https://www.deutsche-biographie.de/gnd138779562.html#ndbcontent",
+    "locator": "«Graf von Oldenburg und Delmenhorst (seit 1482), * 1460 (Oldenburg?), † 10.2.1526 Oldenburg.» «V Gf. Gerhard VI. (Gerd) v. O. ( † 1500»",
+    "locatorEn": "“Graf von Oldenburg und Delmenhorst (seit 1482), * 1460 (Oldenburg?), † 10.2.1526 Oldenburg.” “V Gf. Gerhard VI. (Gerd) v. O. ( † 1500”"
+   }
+  ]
+ },
+ "person:JOHANN5OLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 10 (1974) — «Johann XIV. (V.)»",
+    "titleEn": "Neue Deutsche Biographie 10 (1974) — “Johann XIV. (V.)”",
+    "url": "https://www.deutsche-biographie.de/gnd138779562.html#ndbcontent",
+    "locator": "«Graf von Oldenburg und Delmenhorst (seit 1482), * 1460 (Oldenburg?), † 10.2.1526 Oldenburg.» «V Gf. Gerhard VI. (Gerd) v. O. ( † 1500»",
+    "locatorEn": "“Graf von Oldenburg und Delmenhorst (seit 1482), * 1460 (Oldenburg?), † 10.2.1526 Oldenburg.” “V Gf. Gerhard VI. (Gerd) v. O. ( † 1500”"
+   }
+  ]
+ },
+ "person:JOHANN5OLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 10 (1974) — «Johann XIV. (V.)»",
+    "titleEn": "Neue Deutsche Biographie 10 (1974) — “Johann XIV. (V.)”",
+    "url": "https://www.deutsche-biographie.de/gnd138779562.html#ndbcontent",
+    "locator": "«Graf von Oldenburg und Delmenhorst (seit 1482), * 1460 (Oldenburg?), † 10.2.1526 Oldenburg.» «V Gf. Gerhard VI. (Gerd) v. O. ( † 1500»",
+    "locatorEn": "“Graf von Oldenburg und Delmenhorst (seit 1482), * 1460 (Oldenburg?), † 10.2.1526 Oldenburg.” “V Gf. Gerhard VI. (Gerd) v. O. ( † 1500”"
+   }
+  ]
+ },
+ "person:JOHANN5OLD:government:Oldemburgo:1482:1526:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 10 (1974) — «Johann XIV. (V.)»",
+    "titleEn": "Neue Deutsche Biographie 10 (1974) — “Johann XIV. (V.)”",
+    "url": "https://www.deutsche-biographie.de/gnd138779562.html#ndbcontent",
+    "locator": "«Graf von Oldenburg und Delmenhorst (seit 1482), * 1460 (Oldenburg?), † 10.2.1526 Oldenburg.» «V Gf. Gerhard VI. (Gerd) v. O. ( † 1500»",
+    "locatorEn": "“Graf von Oldenburg und Delmenhorst (seit 1482), * 1460 (Oldenburg?), † 10.2.1526 Oldenburg.” “V Gf. Gerhard VI. (Gerd) v. O. ( † 1500”"
+   }
+  ]
+ },
+ "person:JOHANN5OLD:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«JOHANN [V] von Oldenburg, son of GERHARD VI Graf von Oldenburg und Delmenhorst & his wife Adelheid von Tecklenburg (1460-Oldenburg 10 Feb 1526»",
+    "locatorEn": "“JOHANN [V] von Oldenburg, son of GERHARD VI Graf von Oldenburg und Delmenhorst & his wife Adelheid von Tecklenburg (1460-Oldenburg 10 Feb 1526”"
+   }
+  ]
+ },
+ "person:JOHANN5OLD:spouse:ANAANHALTOLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m (contract Gernrode 24 Jan 1498, Gandersheim 20 Jun 1498) ANNA von Anhalt, daughter of GEORG I Fürst von Anhalt Herr zu Zerbst und Dessau & his fourth wife Anna von Lindau-Ruppin (-10 Oct 1531, bur Oldenburg St Lambert).»",
+    "locatorEn": "“m (contract Gernrode 24 Jan 1498, Gandersheim 20 Jun 1498) ANNA von Anhalt, daughter of GEORG I Fürst von Anhalt Herr zu Zerbst und Dessau & his fourth wife Anna von Lindau-Ruppin (-10 Oct 1531, bur Oldenburg St Lambert).”"
+   }
+  ]
+ },
+ "person:ANAANHALTOLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m (contract Gernrode 24 Jan 1498, Gandersheim 20 Jun 1498) ANNA von Anhalt, daughter of GEORG I Fürst von Anhalt Herr zu Zerbst und Dessau & his fourth wife Anna von Lindau-Ruppin (-10 Oct 1531, bur Oldenburg St Lambert).»",
+    "locatorEn": "“m (contract Gernrode 24 Jan 1498, Gandersheim 20 Jun 1498) ANNA von Anhalt, daughter of GEORG I Fürst von Anhalt Herr zu Zerbst und Dessau & his fourth wife Anna von Lindau-Ruppin (-10 Oct 1531, bur Oldenburg St Lambert).”"
+   }
+  ]
+ },
+ "person:ANAANHALTOLD:spouse:JOHANN5OLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m (contract Gernrode 24 Jan 1498, Gandersheim 20 Jun 1498) ANNA von Anhalt, daughter of GEORG I Fürst von Anhalt Herr zu Zerbst und Dessau & his fourth wife Anna von Lindau-Ruppin (-10 Oct 1531, bur Oldenburg St Lambert).»",
+    "locatorEn": "“m (contract Gernrode 24 Jan 1498, Gandersheim 20 Jun 1498) ANNA von Anhalt, daughter of GEORG I Fürst von Anhalt Herr zu Zerbst und Dessau & his fourth wife Anna von Lindau-Ruppin (-10 Oct 1531, bur Oldenburg St Lambert).”"
+   }
+  ]
+ },
+ "person:ANTON1OLD:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «Anton I.»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “Anton I.”",
+    "url": "https://www.deutsche-biographie.de/gnd133161951.html#ndbcontent",
+    "locator": "«Graf von Oldenburg (Regent seit 1529), * 1505, † 22.1.1573 Oldenburg.» «V Graf Johann von Oldenburg: M Anna, T des Fürsten Georg I. von Anhalt»",
+    "locatorEn": "“Graf von Oldenburg (Regent seit 1529), * 1505, † 22.1.1573 Oldenburg.” “V Graf Johann von Oldenburg: M Anna, T des Fürsten Georg I. von Anhalt”"
+   }
+  ]
+ },
+ "person:ANTON1OLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «Anton I.»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “Anton I.”",
+    "url": "https://www.deutsche-biographie.de/gnd133161951.html#ndbcontent",
+    "locator": "«Graf von Oldenburg (Regent seit 1529), * 1505, † 22.1.1573 Oldenburg.» «V Graf Johann von Oldenburg: M Anna, T des Fürsten Georg I. von Anhalt»",
+    "locatorEn": "“Graf von Oldenburg (Regent seit 1529), * 1505, † 22.1.1573 Oldenburg.” “V Graf Johann von Oldenburg: M Anna, T des Fürsten Georg I. von Anhalt”"
+   }
+  ]
+ },
+ "person:ANTON1OLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «Anton I.»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “Anton I.”",
+    "url": "https://www.deutsche-biographie.de/gnd133161951.html#ndbcontent",
+    "locator": "«Graf von Oldenburg (Regent seit 1529), * 1505, † 22.1.1573 Oldenburg.» «V Graf Johann von Oldenburg: M Anna, T des Fürsten Georg I. von Anhalt»",
+    "locatorEn": "“Graf von Oldenburg (Regent seit 1529), * 1505, † 22.1.1573 Oldenburg.” “V Graf Johann von Oldenburg: M Anna, T des Fürsten Georg I. von Anhalt”"
+   }
+  ]
+ },
+ "person:ANTON1OLD:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «Anton I.»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “Anton I.”",
+    "url": "https://www.deutsche-biographie.de/gnd133161951.html#ndbcontent",
+    "locator": "«Graf von Oldenburg (Regent seit 1529), * 1505, † 22.1.1573 Oldenburg.» «V Graf Johann von Oldenburg: M Anna, T des Fürsten Georg I. von Anhalt»",
+    "locatorEn": "“Graf von Oldenburg (Regent seit 1529), * 1505, † 22.1.1573 Oldenburg.” “V Graf Johann von Oldenburg: M Anna, T des Fürsten Georg I. von Anhalt”"
+   }
+  ]
+ },
+ "person:ANTON1OLD:government:Oldemburgo:1526:1573:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «Anton I.»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “Anton I.”",
+    "url": "https://www.deutsche-biographie.de/gnd133161951.html#ndbcontent",
+    "locator": "«Graf von Oldenburg (Regent seit 1529), * 1505, † 22.1.1573 Oldenburg.» «V Graf Johann von Oldenburg: M Anna, T des Fürsten Georg I. von Anhalt»",
+    "locatorEn": "“Graf von Oldenburg (Regent seit 1529), * 1505, † 22.1.1573 Oldenburg.” “V Graf Johann von Oldenburg: M Anna, T des Fürsten Georg I. von Anhalt”"
+   },
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «Anton I.»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “Anton I.”",
+    "url": "https://www.deutsche-biographie.de/gnd133161951.html#ndbcontent",
+    "locator": "«Graf A. regierte erst (1526) mit seinen älteren Brüdern Johan XV. , Georg und Christoph gemeinschaftlich, erhielt aber dann (1529) die alleinige Regierung»",
+    "locatorEn": "“Graf A. regierte erst (1526) mit seinen älteren Brüdern Johan XV. , Georg und Christoph gemeinschaftlich, erhielt aber dann (1529) die alleinige Regierung”"
+   }
+  ]
+ },
+ "person:ANTON1OLD:spouse:SOFIASAJLAUOLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m (Oldenburg 1 Jan 1537) SOPHIE von Sachsen-Lauenburg, daughter of MAGNUS II Herzog von Sachsen-Lauenburg & his wife Katharina von Braunschweig-Wolfenbüttel (-Oevelgönne 13 May 1571).»",
+    "locatorEn": "“m (Oldenburg 1 Jan 1537) SOPHIE von Sachsen-Lauenburg, daughter of MAGNUS II Herzog von Sachsen-Lauenburg & his wife Katharina von Braunschweig-Wolfenbüttel (-Oevelgönne 13 May 1571).”"
+   },
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «Anton I.»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “Anton I.”",
+    "url": "https://www.deutsche-biographie.de/gnd133161951.html#ndbcontent",
+    "locator": "«1.1.1537 Sophie, T des Herzogs Magnus I. von Sachsen-Lauenburg und der Katharina von Braunschweig»",
+    "locatorEn": "“1.1.1537 Sophie, T des Herzogs Magnus I. von Sachsen-Lauenburg und der Katharina von Braunschweig”"
+   }
+  ]
+ },
+ "person:SOFIASAJLAUOLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m (Oldenburg 1 Jan 1537) SOPHIE von Sachsen-Lauenburg, daughter of MAGNUS II Herzog von Sachsen-Lauenburg & his wife Katharina von Braunschweig-Wolfenbüttel (-Oevelgönne 13 May 1571).»",
+    "locatorEn": "“m (Oldenburg 1 Jan 1537) SOPHIE von Sachsen-Lauenburg, daughter of MAGNUS II Herzog von Sachsen-Lauenburg & his wife Katharina von Braunschweig-Wolfenbüttel (-Oevelgönne 13 May 1571).”"
+   }
+  ]
+ },
+ "person:SOFIASAJLAUOLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «Anton I.»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “Anton I.”",
+    "url": "https://www.deutsche-biographie.de/gnd133161951.html#ndbcontent",
+    "locator": "«1.1.1537 Sophie, T des Herzogs Magnus I. von Sachsen-Lauenburg und der Katharina von Braunschweig»",
+    "locatorEn": "“1.1.1537 Sophie, T des Herzogs Magnus I. von Sachsen-Lauenburg und der Katharina von Braunschweig”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m (Oldenburg 1 Jan 1537) SOPHIE von Sachsen-Lauenburg, daughter of MAGNUS II Herzog von Sachsen-Lauenburg & his wife Katharina von Braunschweig-Wolfenbüttel (-Oevelgönne 13 May 1571).»",
+    "locatorEn": "“m (Oldenburg 1 Jan 1537) SOPHIE von Sachsen-Lauenburg, daughter of MAGNUS II Herzog von Sachsen-Lauenburg & his wife Katharina von Braunschweig-Wolfenbüttel (-Oevelgönne 13 May 1571).”"
+   }
+  ]
+ },
+ "person:SOFIASAJLAUOLD:spouse:ANTON1OLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «Anton I.»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “Anton I.”",
+    "url": "https://www.deutsche-biographie.de/gnd133161951.html#ndbcontent",
+    "locator": "«1.1.1537 Sophie, T des Herzogs Magnus I. von Sachsen-Lauenburg und der Katharina von Braunschweig»",
+    "locatorEn": "“1.1.1537 Sophie, T des Herzogs Magnus I. von Sachsen-Lauenburg und der Katharina von Braunschweig”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m (Oldenburg 1 Jan 1537) SOPHIE von Sachsen-Lauenburg, daughter of MAGNUS II Herzog von Sachsen-Lauenburg & his wife Katharina von Braunschweig-Wolfenbüttel (-Oevelgönne 13 May 1571).»",
+    "locatorEn": "“m (Oldenburg 1 Jan 1537) SOPHIE von Sachsen-Lauenburg, daughter of MAGNUS II Herzog von Sachsen-Lauenburg & his wife Katharina von Braunschweig-Wolfenbüttel (-Oevelgönne 13 May 1571).”"
+   }
+  ]
+ },
+ "person:JOHANN7OLD:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 10 (1974) — «Johann XVI. (VII.)»",
+    "titleEn": "Neue Deutsche Biographie 10 (1974) — “Johann XVI. (VII.)”",
+    "url": "https://www.deutsche-biographie.de/gnd138779600.html#ndbcontent",
+    "locator": "«Graf von Oldenburg und Delmenhorst (seit 1573), * 9.9.1540 (Oldenburg?), † 12.11.1603 Oldenburg.» «V Gf. Anton I. v. O. ( † 1573»",
+    "locatorEn": "“Graf von Oldenburg und Delmenhorst (seit 1573), * 9.9.1540 (Oldenburg?), † 12.11.1603 Oldenburg.” “V Gf. Anton I. v. O. ( † 1573”"
+   }
+  ]
+ },
+ "person:JOHANN7OLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 10 (1974) — «Johann XVI. (VII.)»",
+    "titleEn": "Neue Deutsche Biographie 10 (1974) — “Johann XVI. (VII.)”",
+    "url": "https://www.deutsche-biographie.de/gnd138779600.html#ndbcontent",
+    "locator": "«Graf von Oldenburg und Delmenhorst (seit 1573), * 9.9.1540 (Oldenburg?), † 12.11.1603 Oldenburg.» «V Gf. Anton I. v. O. ( † 1573»",
+    "locatorEn": "“Graf von Oldenburg und Delmenhorst (seit 1573), * 9.9.1540 (Oldenburg?), † 12.11.1603 Oldenburg.” “V Gf. Anton I. v. O. ( † 1573”"
+   }
+  ]
+ },
+ "person:JOHANN7OLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 10 (1974) — «Johann XVI. (VII.)»",
+    "titleEn": "Neue Deutsche Biographie 10 (1974) — “Johann XVI. (VII.)”",
+    "url": "https://www.deutsche-biographie.de/gnd138779600.html#ndbcontent",
+    "locator": "«Graf von Oldenburg und Delmenhorst (seit 1573), * 9.9.1540 (Oldenburg?), † 12.11.1603 Oldenburg.» «V Gf. Anton I. v. O. ( † 1573»",
+    "locatorEn": "“Graf von Oldenburg und Delmenhorst (seit 1573), * 9.9.1540 (Oldenburg?), † 12.11.1603 Oldenburg.” “V Gf. Anton I. v. O. ( † 1573”"
+   }
+  ]
+ },
+ "person:JOHANN7OLD:government:Oldemburgo:1573:1603:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 10 (1974) — «Johann XVI. (VII.)»",
+    "titleEn": "Neue Deutsche Biographie 10 (1974) — “Johann XVI. (VII.)”",
+    "url": "https://www.deutsche-biographie.de/gnd138779600.html#ndbcontent",
+    "locator": "«Graf von Oldenburg und Delmenhorst (seit 1573), * 9.9.1540 (Oldenburg?), † 12.11.1603 Oldenburg.» «V Gf. Anton I. v. O. ( † 1573»",
+    "locatorEn": "“Graf von Oldenburg und Delmenhorst (seit 1573), * 9.9.1540 (Oldenburg?), † 12.11.1603 Oldenburg.” “V Gf. Anton I. v. O. ( † 1573”"
+   }
+  ]
+ },
+ "person:JOHANN7OLD:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m (Oldenburg 1 Jan 1537) SOPHIE von Sachsen-Lauenburg, daughter of MAGNUS II Herzog von Sachsen-Lauenburg & his wife Katharina von Braunschweig-Wolfenbüttel (-Oevelgönne 13 May 1571).»",
+    "locatorEn": "“m (Oldenburg 1 Jan 1537) SOPHIE von Sachsen-Lauenburg, daughter of MAGNUS II Herzog von Sachsen-Lauenburg & his wife Katharina von Braunschweig-Wolfenbüttel (-Oevelgönne 13 May 1571).”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«Anton I & his wife had six children:» «3. JOHANN (9 Sep 1540-Oldenburg 12 Nov 1603, bur Oldenburg St Lambert).»",
+    "locatorEn": "“Anton I & his wife had six children:” “3. JOHANN (9 Sep 1540-Oldenburg 12 Nov 1603, bur Oldenburg St Lambert).”"
+   }
+  ]
+ },
+ "person:JOHANN7OLD:spouse:ISABELSCHWARZOLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«ELISABETH Gräfin von Schwarzburg-Sondershausen, daughter of GÜNTHER XXII Graf von Schwarzburg-Sondershausen & his wife --- (Sondershausen 13 Apr 1541-Oldenburg 26 Dec 1612).»",
+    "locatorEn": "“ELISABETH Gräfin von Schwarzburg-Sondershausen, daughter of GÜNTHER XXII Graf von Schwarzburg-Sondershausen & his wife --- (Sondershausen 13 Apr 1541-Oldenburg 26 Dec 1612).”"
+   },
+   {
+    "title": "Neue Deutsche Biographie 10 (1974) — «Johann XVI. (VII.)»",
+    "titleEn": "Neue Deutsche Biographie 10 (1974) — “Johann XVI. (VII.)”",
+    "url": "https://www.deutsche-biographie.de/gnd138779600.html#ndbcontent",
+    "locator": "«Graf von Oldenburg und Delmenhorst (seit 1573), * 9.9.1540 (Oldenburg?), † 12.11.1603 Oldenburg.» «V Gf. Anton I. v. O. ( † 1573»",
+    "locatorEn": "“Graf von Oldenburg und Delmenhorst (seit 1573), * 9.9.1540 (Oldenburg?), † 12.11.1603 Oldenburg.” “V Gf. Anton I. v. O. ( † 1573”"
+   }
+  ]
+ },
+ "person:ISABELSCHWARZOLD:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«ELISABETH Gräfin von Schwarzburg-Sondershausen, daughter of GÜNTHER XXII Graf von Schwarzburg-Sondershausen & his wife --- (Sondershausen 13 Apr 1541-Oldenburg 26 Dec 1612).»",
+    "locatorEn": "“ELISABETH Gräfin von Schwarzburg-Sondershausen, daughter of GÜNTHER XXII Graf von Schwarzburg-Sondershausen & his wife --- (Sondershausen 13 Apr 1541-Oldenburg 26 Dec 1612).”"
+   }
+  ]
+ },
+ "person:ISABELSCHWARZOLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«ELISABETH Gräfin von Schwarzburg-Sondershausen, daughter of GÜNTHER XXII Graf von Schwarzburg-Sondershausen & his wife --- (Sondershausen 13 Apr 1541-Oldenburg 26 Dec 1612).»",
+    "locatorEn": "“ELISABETH Gräfin von Schwarzburg-Sondershausen, daughter of GÜNTHER XXII Graf von Schwarzburg-Sondershausen & his wife --- (Sondershausen 13 Apr 1541-Oldenburg 26 Dec 1612).”"
+   }
+  ]
+ },
+ "person:ISABELSCHWARZOLD:spouse:JOHANN7OLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«ELISABETH Gräfin von Schwarzburg-Sondershausen, daughter of GÜNTHER XXII Graf von Schwarzburg-Sondershausen & his wife --- (Sondershausen 13 Apr 1541-Oldenburg 26 Dec 1612).»",
+    "locatorEn": "“ELISABETH Gräfin von Schwarzburg-Sondershausen, daughter of GÜNTHER XXII Graf von Schwarzburg-Sondershausen & his wife --- (Sondershausen 13 Apr 1541-Oldenburg 26 Dec 1612).”"
+   }
+  ]
+ },
+ "person:ANTONGUNTHEROLD:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «Anton Günther»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “Anton Günther”",
+    "url": "https://www.deutsche-biographie.de/gnd118736183.html#ndbcontent",
+    "locator": "«Graf von Oldenburg (seit 12.11.1603), * 31.10.1583 Oldenburg, † 19.6.1667 Rastede (Oldenburg).» «V Johann Graf von Oldenburg; M Elisabeth von Schwarzburg»",
+    "locatorEn": "“Graf von Oldenburg (seit 12.11.1603), * 31.10.1583 Oldenburg, † 19.6.1667 Rastede (Oldenburg).” “V Johann Graf von Oldenburg; M Elisabeth von Schwarzburg”"
+   }
+  ]
+ },
+ "person:ANTONGUNTHEROLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «Anton Günther»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “Anton Günther”",
+    "url": "https://www.deutsche-biographie.de/gnd118736183.html#ndbcontent",
+    "locator": "«Graf von Oldenburg (seit 12.11.1603), * 31.10.1583 Oldenburg, † 19.6.1667 Rastede (Oldenburg).» «V Johann Graf von Oldenburg; M Elisabeth von Schwarzburg»",
+    "locatorEn": "“Graf von Oldenburg (seit 12.11.1603), * 31.10.1583 Oldenburg, † 19.6.1667 Rastede (Oldenburg).” “V Johann Graf von Oldenburg; M Elisabeth von Schwarzburg”"
+   }
+  ]
+ },
+ "person:ANTONGUNTHEROLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «Anton Günther»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “Anton Günther”",
+    "url": "https://www.deutsche-biographie.de/gnd118736183.html#ndbcontent",
+    "locator": "«Graf von Oldenburg (seit 12.11.1603), * 31.10.1583 Oldenburg, † 19.6.1667 Rastede (Oldenburg).» «V Johann Graf von Oldenburg; M Elisabeth von Schwarzburg»",
+    "locatorEn": "“Graf von Oldenburg (seit 12.11.1603), * 31.10.1583 Oldenburg, † 19.6.1667 Rastede (Oldenburg).” “V Johann Graf von Oldenburg; M Elisabeth von Schwarzburg”"
+   }
+  ]
+ },
+ "person:ANTONGUNTHEROLD:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «Anton Günther»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “Anton Günther”",
+    "url": "https://www.deutsche-biographie.de/gnd118736183.html#ndbcontent",
+    "locator": "«Graf von Oldenburg (seit 12.11.1603), * 31.10.1583 Oldenburg, † 19.6.1667 Rastede (Oldenburg).» «V Johann Graf von Oldenburg; M Elisabeth von Schwarzburg»",
+    "locatorEn": "“Graf von Oldenburg (seit 12.11.1603), * 31.10.1583 Oldenburg, † 19.6.1667 Rastede (Oldenburg).” “V Johann Graf von Oldenburg; M Elisabeth von Schwarzburg”"
+   }
+  ]
+ },
+ "person:ANTONGUNTHEROLD:government:Oldemburgo:1603:1667:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «Anton Günther»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “Anton Günther”",
+    "url": "https://www.deutsche-biographie.de/gnd118736183.html#ndbcontent",
+    "locator": "«Graf von Oldenburg (seit 12.11.1603), * 31.10.1583 Oldenburg, † 19.6.1667 Rastede (Oldenburg).» «V Johann Graf von Oldenburg; M Elisabeth von Schwarzburg»",
+    "locatorEn": "“Graf von Oldenburg (seit 12.11.1603), * 31.10.1583 Oldenburg, † 19.6.1667 Rastede (Oldenburg).” “V Johann Graf von Oldenburg; M Elisabeth von Schwarzburg”"
+   }
+  ]
+ },
+ "person:ANTONGUNTHEROLD:spouse:SOFIACATSOND": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«9. SOPHIE KATHARINA (28 Jun 1617-Neuenburg, Kr Friesland 22 Nov 1696, bur Oldenburg St Lambert). m (contract Oldenburg 28 May 1635, Oldenburg 30 May 1635) ANTON GÜNTHER Graf von Oldenburg»",
+    "locatorEn": "“9. SOPHIE KATHARINA (28 Jun 1617-Neuenburg, Kr Friesland 22 Nov 1696, bur Oldenburg St Lambert). m (contract Oldenburg 28 May 1635, Oldenburg 30 May 1635) ANTON GÜNTHER Graf von Oldenburg”"
+   }
+  ]
+ },
+ "person:SOFIACATSOND:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«9. SOPHIE KATHARINA (28 Jun 1617-Neuenburg, Kr Friesland 22 Nov 1696, bur Oldenburg St Lambert). m (contract Oldenburg 28 May 1635, Oldenburg 30 May 1635) ANTON GÜNTHER Graf von Oldenburg»",
+    "locatorEn": "“9. SOPHIE KATHARINA (28 Jun 1617-Neuenburg, Kr Friesland 22 Nov 1696, bur Oldenburg St Lambert). m (contract Oldenburg 28 May 1635, Oldenburg 30 May 1635) ANTON GÜNTHER Graf von Oldenburg”"
+   }
+  ]
+ },
+ "person:SOFIACATSOND:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«9. SOPHIE KATHARINA (28 Jun 1617-Neuenburg, Kr Friesland 22 Nov 1696, bur Oldenburg St Lambert). m (contract Oldenburg 28 May 1635, Oldenburg 30 May 1635) ANTON GÜNTHER Graf von Oldenburg»",
+    "locatorEn": "“9. SOPHIE KATHARINA (28 Jun 1617-Neuenburg, Kr Friesland 22 Nov 1696, bur Oldenburg St Lambert). m (contract Oldenburg 28 May 1635, Oldenburg 30 May 1635) ANTON GÜNTHER Graf von Oldenburg”"
+   }
+  ]
+ },
+ "person:SOFIACATSOND:spouse:ANTONGUNTHEROLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«9. SOPHIE KATHARINA (28 Jun 1617-Neuenburg, Kr Friesland 22 Nov 1696, bur Oldenburg St Lambert). m (contract Oldenburg 28 May 1635, Oldenburg 30 May 1635) ANTON GÜNTHER Graf von Oldenburg»",
+    "locatorEn": "“9. SOPHIE KATHARINA (28 Jun 1617-Neuenburg, Kr Friesland 22 Nov 1696, bur Oldenburg St Lambert). m (contract Oldenburg 28 May 1635, Oldenburg 30 May 1635) ANTON GÜNTHER Graf von Oldenburg”"
+   }
+  ]
+ },
+ "person:SOFIACATSOND:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«Alexander & his wife had eleven children:»",
+    "locatorEn": "“Alexander & his wife had eleven children:”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«ALEXANDER von Schleswig-Holstein-Sonderburg, son of JOHAN of Denmark Herzog von Schleswig-Holstein-Sonderburg & his first wife Elisabeth Herzogin von Braunschweig-Grubenhagen (Sonderburg 20 Feb 1573-Sonderburg 13 May 1627, bur Sonderburg Schloßkapelle).» «Alexander & his wife had eleven children:»",
+    "locatorEn": "“ALEXANDER von Schleswig-Holstein-Sonderburg, son of JOHAN of Denmark Herzog von Schleswig-Holstein-Sonderburg & his first wife Elisabeth Herzogin von Braunschweig-Grubenhagen (Sonderburg 20 Feb 1573-Sonderburg 13 May 1627, bur Sonderburg Schloßkapelle).” “Alexander & his wife had eleven children:”"
+   }
+  ]
+ },
+ "person:SOFIACATSOND:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«Alexander & his wife had eleven children:»",
+    "locatorEn": "“Alexander & his wife had eleven children:”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«ALEXANDER von Schleswig-Holstein-Sonderburg, son of JOHAN of Denmark Herzog von Schleswig-Holstein-Sonderburg & his first wife Elisabeth Herzogin von Braunschweig-Grubenhagen (Sonderburg 20 Feb 1573-Sonderburg 13 May 1627, bur Sonderburg Schloßkapelle).» «Alexander & his wife had eleven children:»",
+    "locatorEn": "“ALEXANDER von Schleswig-Holstein-Sonderburg, son of JOHAN of Denmark Herzog von Schleswig-Holstein-Sonderburg & his first wife Elisabeth Herzogin von Braunschweig-Grubenhagen (Sonderburg 20 Feb 1573-Sonderburg 13 May 1627, bur Sonderburg Schloßkapelle).” “Alexander & his wife had eleven children:”"
+   }
+  ]
+ },
+ "person:ANTONALDENBURG:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«ANTON von Aldenburg und Kniphausen, illegitimate son of ANTON GÜNTHER Graf von Oldenburg & his mistress Elisabeth Margareta Ungnad Freiin von Sonnegg (1 Feb 1633-27 Oct 1680).»",
+    "locatorEn": "“ANTON von Aldenburg und Kniphausen, illegitimate son of ANTON GÜNTHER Graf von Oldenburg & his mistress Elisabeth Margareta Ungnad Freiin von Sonnegg (1 Feb 1633-27 Oct 1680).”"
+   }
+  ]
+ },
+ "person:ANTONALDENBURG:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«ANTON von Aldenburg und Kniphausen, illegitimate son of ANTON GÜNTHER Graf von Oldenburg & his mistress Elisabeth Margareta Ungnad Freiin von Sonnegg (1 Feb 1633-27 Oct 1680).»",
+    "locatorEn": "“ANTON von Aldenburg und Kniphausen, illegitimate son of ANTON GÜNTHER Graf von Oldenburg & his mistress Elisabeth Margareta Ungnad Freiin von Sonnegg (1 Feb 1633-27 Oct 1680).”"
+   }
+  ]
+ },
+ "person:ANTONALDENBURG:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«ANTON von Aldenburg und Kniphausen, illegitimate son of ANTON GÜNTHER Graf von Oldenburg & his mistress Elisabeth Margareta Ungnad Freiin von Sonnegg (1 Feb 1633-27 Oct 1680).»",
+    "locatorEn": "“ANTON von Aldenburg und Kniphausen, illegitimate son of ANTON GÜNTHER Graf von Oldenburg & his mistress Elisabeth Margareta Ungnad Freiin von Sonnegg (1 Feb 1633-27 Oct 1680).”"
+   }
+  ]
+ },
+ "person:FEDERICOAUGOLD:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«son of CHRISTIAN AUGUST Herzog von Schleswig-Holstein-Eutin, Bishop of Lübeck & his wife Albertine Friederike Markgräfin von Baden-Durlach (Gottorf 20 Sep 1711-Oldenburg 6 Jul 1785, bur Lübeck Cathedral)»",
+    "locatorEn": "“son of CHRISTIAN AUGUST Herzog von Schleswig-Holstein-Eutin, Bishop of Lübeck & his wife Albertine Friederike Markgräfin von Baden-Durlach (Gottorf 20 Sep 1711-Oldenburg 6 Jul 1785, bur Lübeck Cathedral)”"
+   }
+  ]
+ },
+ "person:FEDERICOAUGOLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«son of CHRISTIAN AUGUST Herzog von Schleswig-Holstein-Eutin, Bishop of Lübeck & his wife Albertine Friederike Markgräfin von Baden-Durlach (Gottorf 20 Sep 1711-Oldenburg 6 Jul 1785, bur Lübeck Cathedral)»",
+    "locatorEn": "“son of CHRISTIAN AUGUST Herzog von Schleswig-Holstein-Eutin, Bishop of Lübeck & his wife Albertine Friederike Markgräfin von Baden-Durlach (Gottorf 20 Sep 1711-Oldenburg 6 Jul 1785, bur Lübeck Cathedral)”"
+   }
+  ]
+ },
+ "person:FEDERICOAUGOLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«son of CHRISTIAN AUGUST Herzog von Schleswig-Holstein-Eutin, Bishop of Lübeck & his wife Albertine Friederike Markgräfin von Baden-Durlach (Gottorf 20 Sep 1711-Oldenburg 6 Jul 1785, bur Lübeck Cathedral)»",
+    "locatorEn": "“son of CHRISTIAN AUGUST Herzog von Schleswig-Holstein-Eutin, Bishop of Lübeck & his wife Albertine Friederike Markgräfin von Baden-Durlach (Gottorf 20 Sep 1711-Oldenburg 6 Jul 1785, bur Lübeck Cathedral)”"
+   }
+  ]
+ },
+ "person:FEDERICOAUGOLD:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«son of CHRISTIAN AUGUST Herzog von Schleswig-Holstein-Eutin, Bishop of Lübeck & his wife Albertine Friederike Markgräfin von Baden-Durlach (Gottorf 20 Sep 1711-Oldenburg 6 Jul 1785, bur Lübeck Cathedral)»",
+    "locatorEn": "“son of CHRISTIAN AUGUST Herzog von Schleswig-Holstein-Eutin, Bishop of Lübeck & his wife Albertine Friederike Markgräfin von Baden-Durlach (Gottorf 20 Sep 1711-Oldenburg 6 Jul 1785, bur Lübeck Cathedral)”"
+   }
+  ]
+ },
+ "person:FEDERICOAUGOLD:government:Oldemburgo:1773:1785:Duque": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie 7 (1878) — «Friedrich August»",
+    "titleEn": "Allgemeine Deutsche Biographie 7 (1878) — “Friedrich August”",
+    "url": "https://www.deutsche-biographie.de/gnd138778981.html#adbcontent",
+    "locator": "«am 14. Decbr. 1773 dem angekommenen Fürstbischof die Grafschaften feierlich übertrug und als Landesherrn huldigen ließ» «Durch ein kaiserl. Diplom vom 29. Decbr. 1774 wurden die Grafschaften zu einem Herzogthume unter dem Namen Oldenburg erhoben» «Nach dem am 6. Juli 1785 erfolgten Tode Friedrich Augusts»",
+    "locatorEn": "“am 14. Decbr. 1773 dem angekommenen Fürstbischof die Grafschaften feierlich übertrug und als Landesherrn huldigen ließ” “Durch ein kaiserl. Diplom vom 29. Decbr. 1774 wurden die Grafschaften zu einem Herzogthume unter dem Namen Oldenburg erhoben” “Nach dem am 6. Juli 1785 erfolgten Tode Friedrich Augusts”"
+   }
+  ]
+ },
+ "person:FEDERICOAUGOLD:spouse:FEDERICAHESSEOLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m (Kassel 21 Nov 1752) ULRICA FRIEDERICA WILHELMINA Landgräfin von Hessen-Kassel, daughter of MAXIMILIAN Landgraf von Hessen-Kassel & his wife Friederike Charlotte Landgräfin von Hessen-Darmstadt (Kassel 31 Oct 1722-Eutin 28 Feb 1787, bur Lübeck Cathedral).»",
+    "locatorEn": "“m (Kassel 21 Nov 1752) ULRICA FRIEDERICA WILHELMINA Landgräfin von Hessen-Kassel, daughter of MAXIMILIAN Landgraf von Hessen-Kassel & his wife Friederike Charlotte Landgräfin von Hessen-Darmstadt (Kassel 31 Oct 1722-Eutin 28 Feb 1787, bur Lübeck Cathedral).”"
+   }
+  ]
+ },
+ "person:FEDERICAHESSEOLD:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m (Kassel 21 Nov 1752) ULRICA FRIEDERICA WILHELMINA Landgräfin von Hessen-Kassel, daughter of MAXIMILIAN Landgraf von Hessen-Kassel & his wife Friederike Charlotte Landgräfin von Hessen-Darmstadt (Kassel 31 Oct 1722-Eutin 28 Feb 1787, bur Lübeck Cathedral).»",
+    "locatorEn": "“m (Kassel 21 Nov 1752) ULRICA FRIEDERICA WILHELMINA Landgräfin von Hessen-Kassel, daughter of MAXIMILIAN Landgraf von Hessen-Kassel & his wife Friederike Charlotte Landgräfin von Hessen-Darmstadt (Kassel 31 Oct 1722-Eutin 28 Feb 1787, bur Lübeck Cathedral).”"
+   }
+  ]
+ },
+ "person:FEDERICAHESSEOLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m (Kassel 21 Nov 1752) ULRICA FRIEDERICA WILHELMINA Landgräfin von Hessen-Kassel, daughter of MAXIMILIAN Landgraf von Hessen-Kassel & his wife Friederike Charlotte Landgräfin von Hessen-Darmstadt (Kassel 31 Oct 1722-Eutin 28 Feb 1787, bur Lübeck Cathedral).»",
+    "locatorEn": "“m (Kassel 21 Nov 1752) ULRICA FRIEDERICA WILHELMINA Landgräfin von Hessen-Kassel, daughter of MAXIMILIAN Landgraf von Hessen-Kassel & his wife Friederike Charlotte Landgräfin von Hessen-Darmstadt (Kassel 31 Oct 1722-Eutin 28 Feb 1787, bur Lübeck Cathedral).”"
+   }
+  ]
+ },
+ "person:FEDERICAHESSEOLD:spouse:FEDERICOAUGOLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m (Kassel 21 Nov 1752) ULRICA FRIEDERICA WILHELMINA Landgräfin von Hessen-Kassel, daughter of MAXIMILIAN Landgraf von Hessen-Kassel & his wife Friederike Charlotte Landgräfin von Hessen-Darmstadt (Kassel 31 Oct 1722-Eutin 28 Feb 1787, bur Lübeck Cathedral).»",
+    "locatorEn": "“m (Kassel 21 Nov 1752) ULRICA FRIEDERICA WILHELMINA Landgräfin von Hessen-Kassel, daughter of MAXIMILIAN Landgraf von Hessen-Kassel & his wife Friederike Charlotte Landgräfin von Hessen-Darmstadt (Kassel 31 Oct 1722-Eutin 28 Feb 1787, bur Lübeck Cathedral).”"
+   }
+  ]
+ },
+ "person:GUILLERMOOLD:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«a) WILHELM Herzog von Holstein-Gottorp (Eutin 3 Jan 1754-Schloß Plön 2 Jul 1823).» «He succeeded his father in 1785 as Herzog von Oldenburg, but was placed under the regency of his uncle Peter Friedrich Ludwig due to his mental disability.»",
+    "locatorEn": "“a) WILHELM Herzog von Holstein-Gottorp (Eutin 3 Jan 1754-Schloß Plön 2 Jul 1823).” “He succeeded his father in 1785 as Herzog von Oldenburg, but was placed under the regency of his uncle Peter Friedrich Ludwig due to his mental disability.”"
+   }
+  ]
+ },
+ "person:GUILLERMOOLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«a) WILHELM Herzog von Holstein-Gottorp (Eutin 3 Jan 1754-Schloß Plön 2 Jul 1823).» «He succeeded his father in 1785 as Herzog von Oldenburg, but was placed under the regency of his uncle Peter Friedrich Ludwig due to his mental disability.»",
+    "locatorEn": "“a) WILHELM Herzog von Holstein-Gottorp (Eutin 3 Jan 1754-Schloß Plön 2 Jul 1823).” “He succeeded his father in 1785 as Herzog von Oldenburg, but was placed under the regency of his uncle Peter Friedrich Ludwig due to his mental disability.”"
+   }
+  ]
+ },
+ "person:GUILLERMOOLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«a) WILHELM Herzog von Holstein-Gottorp (Eutin 3 Jan 1754-Schloß Plön 2 Jul 1823).» «He succeeded his father in 1785 as Herzog von Oldenburg, but was placed under the regency of his uncle Peter Friedrich Ludwig due to his mental disability.»",
+    "locatorEn": "“a) WILHELM Herzog von Holstein-Gottorp (Eutin 3 Jan 1754-Schloß Plön 2 Jul 1823).” “He succeeded his father in 1785 as Herzog von Oldenburg, but was placed under the regency of his uncle Peter Friedrich Ludwig due to his mental disability.”"
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie 7 (1878) — «Friedrich August»",
+    "titleEn": "Allgemeine Deutsche Biographie 7 (1878) — “Friedrich August”",
+    "url": "https://www.deutsche-biographie.de/gnd138778981.html#adbcontent",
+    "locator": "«aus dieser Ehe einen Sohn, Peter Friedrich Wilhelm (geb. den 3. Jan. 1754, † den 2. Juli 1823 zu Plön)»",
+    "locatorEn": "“aus dieser Ehe einen Sohn, Peter Friedrich Wilhelm (geb. den 3. Jan. 1754, † den 2. Juli 1823 zu Plön)”"
+   }
+  ]
+ },
+ "person:GUILLERMOOLD:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie 7 (1878) — «Friedrich August»",
+    "titleEn": "Allgemeine Deutsche Biographie 7 (1878) — “Friedrich August”",
+    "url": "https://www.deutsche-biographie.de/gnd138778981.html#adbcontent",
+    "locator": "«aus dieser Ehe einen Sohn, Peter Friedrich Wilhelm (geb. den 3. Jan. 1754, † den 2. Juli 1823 zu Plön)»",
+    "locatorEn": "“aus dieser Ehe einen Sohn, Peter Friedrich Wilhelm (geb. den 3. Jan. 1754, † den 2. Juli 1823 zu Plön)”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m (Kassel 21 Nov 1752) ULRICA FRIEDERICA WILHELMINA Landgräfin von Hessen-Kassel, daughter of MAXIMILIAN Landgraf von Hessen-Kassel & his wife Friederike Charlotte Landgräfin von Hessen-Darmstadt (Kassel 31 Oct 1722-Eutin 28 Feb 1787, bur Lübeck Cathedral).»",
+    "locatorEn": "“m (Kassel 21 Nov 1752) ULRICA FRIEDERICA WILHELMINA Landgräfin von Hessen-Kassel, daughter of MAXIMILIAN Landgraf von Hessen-Kassel & his wife Friederike Charlotte Landgräfin von Hessen-Darmstadt (Kassel 31 Oct 1722-Eutin 28 Feb 1787, bur Lübeck Cathedral).”"
+   }
+  ]
+ },
+ "person:GUILLERMOOLD:government:Oldemburgo:1785:1823:Duque": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«a) WILHELM Herzog von Holstein-Gottorp (Eutin 3 Jan 1754-Schloß Plön 2 Jul 1823).» «He succeeded his father in 1785 as Herzog von Oldenburg, but was placed under the regency of his uncle Peter Friedrich Ludwig due to his mental disability.»",
+    "locatorEn": "“a) WILHELM Herzog von Holstein-Gottorp (Eutin 3 Jan 1754-Schloß Plön 2 Jul 1823).” “He succeeded his father in 1785 as Herzog von Oldenburg, but was placed under the regency of his uncle Peter Friedrich Ludwig due to his mental disability.”"
+   }
+  ]
+ },
+ "person:EDUVIGISCARLOTA:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«c) HEDWIG SOPHIE CHARLOTTE Pss von Holstein-Gottorp (Eutin 22 Mar 1759-Stockholm 20 Jun 1818). m (by proxy Wismar 22 Jun 1774 in person Stockholm 7 Jul 1774) CARL Prince of Sweden»",
+    "locatorEn": "“c) HEDWIG SOPHIE CHARLOTTE Pss von Holstein-Gottorp (Eutin 22 Mar 1759-Stockholm 20 Jun 1818). m (by proxy Wismar 22 Jun 1774 in person Stockholm 7 Jul 1774) CARL Prince of Sweden”"
+   }
+  ]
+ },
+ "person:EDUVIGISCARLOTA:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«c) HEDWIG SOPHIE CHARLOTTE Pss von Holstein-Gottorp (Eutin 22 Mar 1759-Stockholm 20 Jun 1818). m (by proxy Wismar 22 Jun 1774 in person Stockholm 7 Jul 1774) CARL Prince of Sweden»",
+    "locatorEn": "“c) HEDWIG SOPHIE CHARLOTTE Pss von Holstein-Gottorp (Eutin 22 Mar 1759-Stockholm 20 Jun 1818). m (by proxy Wismar 22 Jun 1774 in person Stockholm 7 Jul 1774) CARL Prince of Sweden”"
+   }
+  ]
+ },
+ "person:EDUVIGISCARLOTA:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m (Kassel 21 Nov 1752) ULRICA FRIEDERICA WILHELMINA Landgräfin von Hessen-Kassel, daughter of MAXIMILIAN Landgraf von Hessen-Kassel & his wife Friederike Charlotte Landgräfin von Hessen-Darmstadt (Kassel 31 Oct 1722-Eutin 28 Feb 1787, bur Lübeck Cathedral).»",
+    "locatorEn": "“m (Kassel 21 Nov 1752) ULRICA FRIEDERICA WILHELMINA Landgräfin von Hessen-Kassel, daughter of MAXIMILIAN Landgraf von Hessen-Kassel & his wife Friederike Charlotte Landgräfin von Hessen-Darmstadt (Kassel 31 Oct 1722-Eutin 28 Feb 1787, bur Lübeck Cathedral).”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«c) HEDWIG SOPHIE CHARLOTTE Pss von Holstein-Gottorp (Eutin 22 Mar 1759-Stockholm 20 Jun 1818). m (by proxy Wismar 22 Jun 1774 in person Stockholm 7 Jul 1774) CARL Prince of Sweden»",
+    "locatorEn": "“c) HEDWIG SOPHIE CHARLOTTE Pss von Holstein-Gottorp (Eutin 22 Mar 1759-Stockholm 20 Jun 1818). m (by proxy Wismar 22 Jun 1774 in person Stockholm 7 Jul 1774) CARL Prince of Sweden”"
+   }
+  ]
+ },
+ "person:EDUVIGISCARLOTA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m (Kassel 21 Nov 1752) ULRICA FRIEDERICA WILHELMINA Landgräfin von Hessen-Kassel, daughter of MAXIMILIAN Landgraf von Hessen-Kassel & his wife Friederike Charlotte Landgräfin von Hessen-Darmstadt (Kassel 31 Oct 1722-Eutin 28 Feb 1787, bur Lübeck Cathedral).»",
+    "locatorEn": "“m (Kassel 21 Nov 1752) ULRICA FRIEDERICA WILHELMINA Landgräfin von Hessen-Kassel, daughter of MAXIMILIAN Landgraf von Hessen-Kassel & his wife Friederike Charlotte Landgräfin von Hessen-Darmstadt (Kassel 31 Oct 1722-Eutin 28 Feb 1787, bur Lübeck Cathedral).”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«c) HEDWIG SOPHIE CHARLOTTE Pss von Holstein-Gottorp (Eutin 22 Mar 1759-Stockholm 20 Jun 1818). m (by proxy Wismar 22 Jun 1774 in person Stockholm 7 Jul 1774) CARL Prince of Sweden»",
+    "locatorEn": "“c) HEDWIG SOPHIE CHARLOTTE Pss von Holstein-Gottorp (Eutin 22 Mar 1759-Stockholm 20 Jun 1818). m (by proxy Wismar 22 Jun 1774 in person Stockholm 7 Jul 1774) CARL Prince of Sweden”"
+   }
+  ]
+ },
+ "person:EDUVIGISCARLOTA:spouse:CARLOS13SUE": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«c) HEDWIG SOPHIE CHARLOTTE Pss von Holstein-Gottorp (Eutin 22 Mar 1759-Stockholm 20 Jun 1818). m (by proxy Wismar 22 Jun 1774 in person Stockholm 7 Jul 1774) CARL Prince of Sweden»",
+    "locatorEn": "“c) HEDWIG SOPHIE CHARLOTTE Pss von Holstein-Gottorp (Eutin 22 Mar 1759-Stockholm 20 Jun 1818). m (by proxy Wismar 22 Jun 1774 in person Stockholm 7 Jul 1774) CARL Prince of Sweden”"
+   }
+  ]
+ },
+ "person:AUGUSTOOLD:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «August I.»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “August I.”",
+    "url": "https://www.deutsche-biographie.de/gnd11775031X.html#ndbcontent",
+    "locator": "«Großherzog von Oldenburg (seit 28.5.1829), * 13.7.1783 Schloß Rastede (Oldenburg), † 27.2.1853 Oldenburg.» «V Peter Friedrich Ludwig, Fürstbischof von Lübeck und Administrator, seit 1823 Herzog von Oldenburg»",
+    "locatorEn": "“Großherzog von Oldenburg (seit 28.5.1829), * 13.7.1783 Schloß Rastede (Oldenburg), † 27.2.1853 Oldenburg.” “V Peter Friedrich Ludwig, Fürstbischof von Lübeck und Administrator, seit 1823 Herzog von Oldenburg”"
+   }
+  ]
+ },
+ "person:AUGUSTOOLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «August I.»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “August I.”",
+    "url": "https://www.deutsche-biographie.de/gnd11775031X.html#ndbcontent",
+    "locator": "«Großherzog von Oldenburg (seit 28.5.1829), * 13.7.1783 Schloß Rastede (Oldenburg), † 27.2.1853 Oldenburg.» «V Peter Friedrich Ludwig, Fürstbischof von Lübeck und Administrator, seit 1823 Herzog von Oldenburg»",
+    "locatorEn": "“Großherzog von Oldenburg (seit 28.5.1829), * 13.7.1783 Schloß Rastede (Oldenburg), † 27.2.1853 Oldenburg.” “V Peter Friedrich Ludwig, Fürstbischof von Lübeck und Administrator, seit 1823 Herzog von Oldenburg”"
+   }
+  ]
+ },
+ "person:AUGUSTOOLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «August I.»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “August I.”",
+    "url": "https://www.deutsche-biographie.de/gnd11775031X.html#ndbcontent",
+    "locator": "«Großherzog von Oldenburg (seit 28.5.1829), * 13.7.1783 Schloß Rastede (Oldenburg), † 27.2.1853 Oldenburg.» «V Peter Friedrich Ludwig, Fürstbischof von Lübeck und Administrator, seit 1823 Herzog von Oldenburg»",
+    "locatorEn": "“Großherzog von Oldenburg (seit 28.5.1829), * 13.7.1783 Schloß Rastede (Oldenburg), † 27.2.1853 Oldenburg.” “V Peter Friedrich Ludwig, Fürstbischof von Lübeck und Administrator, seit 1823 Herzog von Oldenburg”"
+   }
+  ]
+ },
+ "person:AUGUSTOOLD:government:Oldemburgo:1829:1853:Gran duque": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «August I.»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “August I.”",
+    "url": "https://www.deutsche-biographie.de/gnd11775031X.html#ndbcontent",
+    "locator": "«Großherzog von Oldenburg (seit 28.5.1829), * 13.7.1783 Schloß Rastede (Oldenburg), † 27.2.1853 Oldenburg.» «V Peter Friedrich Ludwig, Fürstbischof von Lübeck und Administrator, seit 1823 Herzog von Oldenburg»",
+    "locatorEn": "“Großherzog von Oldenburg (seit 28.5.1829), * 13.7.1783 Schloß Rastede (Oldenburg), † 27.2.1853 Oldenburg.” “V Peter Friedrich Ludwig, Fürstbischof von Lübeck und Administrator, seit 1823 Herzog von Oldenburg”"
+   }
+  ]
+ },
+ "person:AUGUSTOOLD:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «August I.»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “August I.”",
+    "url": "https://www.deutsche-biographie.de/gnd11775031X.html#ndbcontent",
+    "locator": "«M Friedrike Elisabeth Amalie, T Herzog Friedrich Eugens von Württemberg»",
+    "locatorEn": "“M Friedrike Elisabeth Amalie, T Herzog Friedrich Eugens von Württemberg”"
+   }
+  ]
+ },
+ "person:AUGUSTOOLD:spouse:ADELAIDAANHOLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m firstly (Schaumburg 24 Jul 1817) ADELHEID Pss von Anhalt-Bernburg-Schaumburg-Hoym, daughter of VICTOR II KARL FRIEDRICH Fürst von Anhalt-Bernburg-Schaumburg-Hoym & his wife Amalie Pss von Nassau-Weilburg (Hoym 23 Feb 1800-Oldenburg 13 Sep 1820, bur Oldenburg Gertrudenfriedhof).»",
+    "locatorEn": "“m firstly (Schaumburg 24 Jul 1817) ADELHEID Pss von Anhalt-Bernburg-Schaumburg-Hoym, daughter of VICTOR II KARL FRIEDRICH Fürst von Anhalt-Bernburg-Schaumburg-Hoym & his wife Amalie Pss von Nassau-Weilburg (Hoym 23 Feb 1800-Oldenburg 13 Sep 1820, bur Oldenburg Gertrudenfriedhof).”"
+   }
+  ]
+ },
+ "person:AUGUSTOOLD:spouse:IDAANHOLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m secondly (Schaumburg 24 Jun 1825) the sister of his first wife, IDA Pss von Anhalt-Bernburg-Schaumburg-Hoym, daughter of VICTOR II KARL FRIEDRICH Fürst von Anhalt-Bernburg-Schaumburg-Hoym & his wife Amalie Pss von Nassau-Weilburg (Schaumburg 10 Mar 1804-Oldenburg 31 Mar 1828, bur Oldenburg Gertrudenfriedhof).»",
+    "locatorEn": "“m secondly (Schaumburg 24 Jun 1825) the sister of his first wife, IDA Pss von Anhalt-Bernburg-Schaumburg-Hoym, daughter of VICTOR II KARL FRIEDRICH Fürst von Anhalt-Bernburg-Schaumburg-Hoym & his wife Amalie Pss von Nassau-Weilburg (Schaumburg 10 Mar 1804-Oldenburg 31 Mar 1828, bur Oldenburg Gertrudenfriedhof).”"
+   }
+  ]
+ },
+ "person:AUGUSTOOLD:spouse:CECILIASUEOLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m thirdly (Vienna 5 May 1831) CECILIA Pss of Sweden, daughter of GUSTAF IV ADOLF ex-King of Sweden & his wife Friederike Pss von Baden (Stockholm 22 Jun 1807-Oldenburg 27 Jan 1844).»",
+    "locatorEn": "“m thirdly (Vienna 5 May 1831) CECILIA Pss of Sweden, daughter of GUSTAF IV ADOLF ex-King of Sweden & his wife Friederike Pss von Baden (Stockholm 22 Jun 1807-Oldenburg 27 Jan 1844).”"
+   }
+  ]
+ },
+ "person:ADELAIDAANHOLD:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m firstly (Schaumburg 24 Jul 1817) ADELHEID Pss von Anhalt-Bernburg-Schaumburg-Hoym, daughter of VICTOR II KARL FRIEDRICH Fürst von Anhalt-Bernburg-Schaumburg-Hoym & his wife Amalie Pss von Nassau-Weilburg (Hoym 23 Feb 1800-Oldenburg 13 Sep 1820, bur Oldenburg Gertrudenfriedhof).»",
+    "locatorEn": "“m firstly (Schaumburg 24 Jul 1817) ADELHEID Pss von Anhalt-Bernburg-Schaumburg-Hoym, daughter of VICTOR II KARL FRIEDRICH Fürst von Anhalt-Bernburg-Schaumburg-Hoym & his wife Amalie Pss von Nassau-Weilburg (Hoym 23 Feb 1800-Oldenburg 13 Sep 1820, bur Oldenburg Gertrudenfriedhof).”"
+   }
+  ]
+ },
+ "person:ADELAIDAANHOLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m firstly (Schaumburg 24 Jul 1817) ADELHEID Pss von Anhalt-Bernburg-Schaumburg-Hoym, daughter of VICTOR II KARL FRIEDRICH Fürst von Anhalt-Bernburg-Schaumburg-Hoym & his wife Amalie Pss von Nassau-Weilburg (Hoym 23 Feb 1800-Oldenburg 13 Sep 1820, bur Oldenburg Gertrudenfriedhof).»",
+    "locatorEn": "“m firstly (Schaumburg 24 Jul 1817) ADELHEID Pss von Anhalt-Bernburg-Schaumburg-Hoym, daughter of VICTOR II KARL FRIEDRICH Fürst von Anhalt-Bernburg-Schaumburg-Hoym & his wife Amalie Pss von Nassau-Weilburg (Hoym 23 Feb 1800-Oldenburg 13 Sep 1820, bur Oldenburg Gertrudenfriedhof).”"
+   }
+  ]
+ },
+ "person:ADELAIDAANHOLD:spouse:AUGUSTOOLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m firstly (Schaumburg 24 Jul 1817) ADELHEID Pss von Anhalt-Bernburg-Schaumburg-Hoym, daughter of VICTOR II KARL FRIEDRICH Fürst von Anhalt-Bernburg-Schaumburg-Hoym & his wife Amalie Pss von Nassau-Weilburg (Hoym 23 Feb 1800-Oldenburg 13 Sep 1820, bur Oldenburg Gertrudenfriedhof).»",
+    "locatorEn": "“m firstly (Schaumburg 24 Jul 1817) ADELHEID Pss von Anhalt-Bernburg-Schaumburg-Hoym, daughter of VICTOR II KARL FRIEDRICH Fürst von Anhalt-Bernburg-Schaumburg-Hoym & his wife Amalie Pss von Nassau-Weilburg (Hoym 23 Feb 1800-Oldenburg 13 Sep 1820, bur Oldenburg Gertrudenfriedhof).”"
+   }
+  ]
+ },
+ "person:IDAANHOLD:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m secondly (Schaumburg 24 Jun 1825) the sister of his first wife, IDA Pss von Anhalt-Bernburg-Schaumburg-Hoym, daughter of VICTOR II KARL FRIEDRICH Fürst von Anhalt-Bernburg-Schaumburg-Hoym & his wife Amalie Pss von Nassau-Weilburg (Schaumburg 10 Mar 1804-Oldenburg 31 Mar 1828, bur Oldenburg Gertrudenfriedhof).»",
+    "locatorEn": "“m secondly (Schaumburg 24 Jun 1825) the sister of his first wife, IDA Pss von Anhalt-Bernburg-Schaumburg-Hoym, daughter of VICTOR II KARL FRIEDRICH Fürst von Anhalt-Bernburg-Schaumburg-Hoym & his wife Amalie Pss von Nassau-Weilburg (Schaumburg 10 Mar 1804-Oldenburg 31 Mar 1828, bur Oldenburg Gertrudenfriedhof).”"
+   }
+  ]
+ },
+ "person:IDAANHOLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m secondly (Schaumburg 24 Jun 1825) the sister of his first wife, IDA Pss von Anhalt-Bernburg-Schaumburg-Hoym, daughter of VICTOR II KARL FRIEDRICH Fürst von Anhalt-Bernburg-Schaumburg-Hoym & his wife Amalie Pss von Nassau-Weilburg (Schaumburg 10 Mar 1804-Oldenburg 31 Mar 1828, bur Oldenburg Gertrudenfriedhof).»",
+    "locatorEn": "“m secondly (Schaumburg 24 Jun 1825) the sister of his first wife, IDA Pss von Anhalt-Bernburg-Schaumburg-Hoym, daughter of VICTOR II KARL FRIEDRICH Fürst von Anhalt-Bernburg-Schaumburg-Hoym & his wife Amalie Pss von Nassau-Weilburg (Schaumburg 10 Mar 1804-Oldenburg 31 Mar 1828, bur Oldenburg Gertrudenfriedhof).”"
+   }
+  ]
+ },
+ "person:IDAANHOLD:spouse:AUGUSTOOLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m secondly (Schaumburg 24 Jun 1825) the sister of his first wife, IDA Pss von Anhalt-Bernburg-Schaumburg-Hoym, daughter of VICTOR II KARL FRIEDRICH Fürst von Anhalt-Bernburg-Schaumburg-Hoym & his wife Amalie Pss von Nassau-Weilburg (Schaumburg 10 Mar 1804-Oldenburg 31 Mar 1828, bur Oldenburg Gertrudenfriedhof).»",
+    "locatorEn": "“m secondly (Schaumburg 24 Jun 1825) the sister of his first wife, IDA Pss von Anhalt-Bernburg-Schaumburg-Hoym, daughter of VICTOR II KARL FRIEDRICH Fürst von Anhalt-Bernburg-Schaumburg-Hoym & his wife Amalie Pss von Nassau-Weilburg (Schaumburg 10 Mar 1804-Oldenburg 31 Mar 1828, bur Oldenburg Gertrudenfriedhof).”"
+   }
+  ]
+ },
+ "person:CECILIASUEOLD:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m thirdly (Vienna 5 May 1831) CECILIA Pss of Sweden, daughter of GUSTAF IV ADOLF ex-King of Sweden & his wife Friederike Pss von Baden (Stockholm 22 Jun 1807-Oldenburg 27 Jan 1844).»",
+    "locatorEn": "“m thirdly (Vienna 5 May 1831) CECILIA Pss of Sweden, daughter of GUSTAF IV ADOLF ex-King of Sweden & his wife Friederike Pss von Baden (Stockholm 22 Jun 1807-Oldenburg 27 Jan 1844).”"
+   }
+  ]
+ },
+ "person:CECILIASUEOLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m thirdly (Vienna 5 May 1831) CECILIA Pss of Sweden, daughter of GUSTAF IV ADOLF ex-King of Sweden & his wife Friederike Pss von Baden (Stockholm 22 Jun 1807-Oldenburg 27 Jan 1844).»",
+    "locatorEn": "“m thirdly (Vienna 5 May 1831) CECILIA Pss of Sweden, daughter of GUSTAF IV ADOLF ex-King of Sweden & his wife Friederike Pss von Baden (Stockholm 22 Jun 1807-Oldenburg 27 Jan 1844).”"
+   }
+  ]
+ },
+ "person:CECILIASUEOLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m thirdly (Vienna 5 May 1831) CECILIA Pss of Sweden, daughter of GUSTAF IV ADOLF ex-King of Sweden & his wife Friederike Pss von Baden (Stockholm 22 Jun 1807-Oldenburg 27 Jan 1844).»",
+    "locatorEn": "“m thirdly (Vienna 5 May 1831) CECILIA Pss of Sweden, daughter of GUSTAF IV ADOLF ex-King of Sweden & his wife Friederike Pss von Baden (Stockholm 22 Jun 1807-Oldenburg 27 Jan 1844).”"
+   }
+  ]
+ },
+ "person:CECILIASUEOLD:spouse:AUGUSTOOLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m thirdly (Vienna 5 May 1831) CECILIA Pss of Sweden, daughter of GUSTAF IV ADOLF ex-King of Sweden & his wife Friederike Pss von Baden (Stockholm 22 Jun 1807-Oldenburg 27 Jan 1844).»",
+    "locatorEn": "“m thirdly (Vienna 5 May 1831) CECILIA Pss of Sweden, daughter of GUSTAF IV ADOLF ex-King of Sweden & his wife Friederike Pss von Baden (Stockholm 22 Jun 1807-Oldenburg 27 Jan 1844).”"
+   }
+  ]
+ },
+ "person:AMALIAGRECIA:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«August & his first wife had two children:» «1. AMALIE Herzogin von Holstein-Gottorp (Oldenburg 21 Dec 1818-Bamberg 20 May 1875, bur Munich Theatinerkirche).» «m (Oldenburg 22 Nov 1836) OTTO King of Greece»",
+    "locatorEn": "“August & his first wife had two children:” “1. AMALIE Herzogin von Holstein-Gottorp (Oldenburg 21 Dec 1818-Bamberg 20 May 1875, bur Munich Theatinerkirche).” “m (Oldenburg 22 Nov 1836) OTTO King of Greece”"
+   }
+  ]
+ },
+ "person:AMALIAGRECIA:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«August & his first wife had two children:» «1. AMALIE Herzogin von Holstein-Gottorp (Oldenburg 21 Dec 1818-Bamberg 20 May 1875, bur Munich Theatinerkirche).» «m (Oldenburg 22 Nov 1836) OTTO King of Greece»",
+    "locatorEn": "“August & his first wife had two children:” “1. AMALIE Herzogin von Holstein-Gottorp (Oldenburg 21 Dec 1818-Bamberg 20 May 1875, bur Munich Theatinerkirche).” “m (Oldenburg 22 Nov 1836) OTTO King of Greece”"
+   }
+  ]
+ },
+ "person:AMALIAGRECIA:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«August & his first wife had two children:» «1. AMALIE Herzogin von Holstein-Gottorp (Oldenburg 21 Dec 1818-Bamberg 20 May 1875, bur Munich Theatinerkirche).» «m (Oldenburg 22 Nov 1836) OTTO King of Greece»",
+    "locatorEn": "“August & his first wife had two children:” “1. AMALIE Herzogin von Holstein-Gottorp (Oldenburg 21 Dec 1818-Bamberg 20 May 1875, bur Munich Theatinerkirche).” “m (Oldenburg 22 Nov 1836) OTTO King of Greece”"
+   }
+  ]
+ },
+ "person:AMALIAGRECIA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«August & his first wife had two children:» «1. AMALIE Herzogin von Holstein-Gottorp (Oldenburg 21 Dec 1818-Bamberg 20 May 1875, bur Munich Theatinerkirche).» «m (Oldenburg 22 Nov 1836) OTTO King of Greece»",
+    "locatorEn": "“August & his first wife had two children:” “1. AMALIE Herzogin von Holstein-Gottorp (Oldenburg 21 Dec 1818-Bamberg 20 May 1875, bur Munich Theatinerkirche).” “m (Oldenburg 22 Nov 1836) OTTO King of Greece”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m firstly (Schaumburg 24 Jul 1817) ADELHEID Pss von Anhalt-Bernburg-Schaumburg-Hoym, daughter of VICTOR II KARL FRIEDRICH Fürst von Anhalt-Bernburg-Schaumburg-Hoym & his wife Amalie Pss von Nassau-Weilburg (Hoym 23 Feb 1800-Oldenburg 13 Sep 1820, bur Oldenburg Gertrudenfriedhof).»",
+    "locatorEn": "“m firstly (Schaumburg 24 Jul 1817) ADELHEID Pss von Anhalt-Bernburg-Schaumburg-Hoym, daughter of VICTOR II KARL FRIEDRICH Fürst von Anhalt-Bernburg-Schaumburg-Hoym & his wife Amalie Pss von Nassau-Weilburg (Hoym 23 Feb 1800-Oldenburg 13 Sep 1820, bur Oldenburg Gertrudenfriedhof).”"
+   }
+  ]
+ },
+ "person:PEDRO2OLD:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 20 (2001) — «Nikolaus Friedrich Peter»",
+    "titleEn": "Neue Deutsche Biographie 20 (2001) — “Nikolaus Friedrich Peter”",
+    "url": "https://www.deutsche-biographie.de/gnd121613801.html#ndbcontent",
+    "locator": "«Großherzog von Oldenburg, * 8.7.1827 Oldenburg, † 13.6.1900 Rastede (Oldenburg).» «V August Ghzg. v. O. , (1783-1853)» «M Ida (1804–28)»",
+    "locatorEn": "“Großherzog von Oldenburg, * 8.7.1827 Oldenburg, † 13.6.1900 Rastede (Oldenburg).” “V August Ghzg. v. O. , (1783-1853)” “M Ida (1804–28)”"
+   }
+  ]
+ },
+ "person:PEDRO2OLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 20 (2001) — «Nikolaus Friedrich Peter»",
+    "titleEn": "Neue Deutsche Biographie 20 (2001) — “Nikolaus Friedrich Peter”",
+    "url": "https://www.deutsche-biographie.de/gnd121613801.html#ndbcontent",
+    "locator": "«Großherzog von Oldenburg, * 8.7.1827 Oldenburg, † 13.6.1900 Rastede (Oldenburg).» «V August Ghzg. v. O. , (1783-1853)» «M Ida (1804–28)»",
+    "locatorEn": "“Großherzog von Oldenburg, * 8.7.1827 Oldenburg, † 13.6.1900 Rastede (Oldenburg).” “V August Ghzg. v. O. , (1783-1853)” “M Ida (1804–28)”"
+   }
+  ]
+ },
+ "person:PEDRO2OLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 20 (2001) — «Nikolaus Friedrich Peter»",
+    "titleEn": "Neue Deutsche Biographie 20 (2001) — “Nikolaus Friedrich Peter”",
+    "url": "https://www.deutsche-biographie.de/gnd121613801.html#ndbcontent",
+    "locator": "«Großherzog von Oldenburg, * 8.7.1827 Oldenburg, † 13.6.1900 Rastede (Oldenburg).» «V August Ghzg. v. O. , (1783-1853)» «M Ida (1804–28)»",
+    "locatorEn": "“Großherzog von Oldenburg, * 8.7.1827 Oldenburg, † 13.6.1900 Rastede (Oldenburg).” “V August Ghzg. v. O. , (1783-1853)” “M Ida (1804–28)”"
+   }
+  ]
+ },
+ "person:PEDRO2OLD:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 20 (2001) — «Nikolaus Friedrich Peter»",
+    "titleEn": "Neue Deutsche Biographie 20 (2001) — “Nikolaus Friedrich Peter”",
+    "url": "https://www.deutsche-biographie.de/gnd121613801.html#ndbcontent",
+    "locator": "«Großherzog von Oldenburg, * 8.7.1827 Oldenburg, † 13.6.1900 Rastede (Oldenburg).» «V August Ghzg. v. O. , (1783-1853)» «M Ida (1804–28)»",
+    "locatorEn": "“Großherzog von Oldenburg, * 8.7.1827 Oldenburg, † 13.6.1900 Rastede (Oldenburg).” “V August Ghzg. v. O. , (1783-1853)” “M Ida (1804–28)”"
+   }
+  ]
+ },
+ "person:PEDRO2OLD:government:Oldemburgo:1853:1900:Gran duque": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie 20 (2001) — «Nikolaus Friedrich Peter»",
+    "titleEn": "Neue Deutsche Biographie 20 (2001) — “Nikolaus Friedrich Peter”",
+    "url": "https://www.deutsche-biographie.de/gnd121613801.html#ndbcontent",
+    "locator": "«Großherzog von Oldenburg, * 8.7.1827 Oldenburg, † 13.6.1900 Rastede (Oldenburg).» «V August Ghzg. v. O. , (1783-1853)» «M Ida (1804–28)»",
+    "locatorEn": "“Großherzog von Oldenburg, * 8.7.1827 Oldenburg, † 13.6.1900 Rastede (Oldenburg).” “V August Ghzg. v. O. , (1783-1853)” “M Ida (1804–28)”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«He succeeded his father in 1853 as PETER II Großherzog von Oldenburg.»",
+    "locatorEn": "“He succeeded his father in 1853 as PETER II Großherzog von Oldenburg.”"
+   }
+  ]
+ },
+ "person:PEDRO2OLD:spouse:ISABELALTENBOLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m (Altenburg 10 Feb 1852) ELISABETH Pss von Sachsen-Altenburg, daughter of JOSEPH Herzog von Sachsen-Altenburg & his wife Amalie Herzogin von Württemberg (Hildburghausen 26 Mar 1826-Oldenburg 2 Feb 1896).»",
+    "locatorEn": "“m (Altenburg 10 Feb 1852) ELISABETH Pss von Sachsen-Altenburg, daughter of JOSEPH Herzog von Sachsen-Altenburg & his wife Amalie Herzogin von Württemberg (Hildburghausen 26 Mar 1826-Oldenburg 2 Feb 1896).”"
+   }
+  ]
+ },
+ "person:ISABELALTENBOLD:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m (Altenburg 10 Feb 1852) ELISABETH Pss von Sachsen-Altenburg, daughter of JOSEPH Herzog von Sachsen-Altenburg & his wife Amalie Herzogin von Württemberg (Hildburghausen 26 Mar 1826-Oldenburg 2 Feb 1896).»",
+    "locatorEn": "“m (Altenburg 10 Feb 1852) ELISABETH Pss von Sachsen-Altenburg, daughter of JOSEPH Herzog von Sachsen-Altenburg & his wife Amalie Herzogin von Württemberg (Hildburghausen 26 Mar 1826-Oldenburg 2 Feb 1896).”"
+   }
+  ]
+ },
+ "person:ISABELALTENBOLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m (Altenburg 10 Feb 1852) ELISABETH Pss von Sachsen-Altenburg, daughter of JOSEPH Herzog von Sachsen-Altenburg & his wife Amalie Herzogin von Württemberg (Hildburghausen 26 Mar 1826-Oldenburg 2 Feb 1896).»",
+    "locatorEn": "“m (Altenburg 10 Feb 1852) ELISABETH Pss von Sachsen-Altenburg, daughter of JOSEPH Herzog von Sachsen-Altenburg & his wife Amalie Herzogin von Württemberg (Hildburghausen 26 Mar 1826-Oldenburg 2 Feb 1896).”"
+   }
+  ]
+ },
+ "person:ISABELALTENBOLD:spouse:PEDRO2OLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m (Altenburg 10 Feb 1852) ELISABETH Pss von Sachsen-Altenburg, daughter of JOSEPH Herzog von Sachsen-Altenburg & his wife Amalie Herzogin von Württemberg (Hildburghausen 26 Mar 1826-Oldenburg 2 Feb 1896).»",
+    "locatorEn": "“m (Altenburg 10 Feb 1852) ELISABETH Pss von Sachsen-Altenburg, daughter of JOSEPH Herzog von Sachsen-Altenburg & his wife Amalie Herzogin von Württemberg (Hildburghausen 26 Mar 1826-Oldenburg 2 Feb 1896).”"
+   }
+  ]
+ },
+ "person:JUANSOND:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«JOHAN of Denmark, son of CHRISTIAN III King of Denmark, King of Norway & his wife Dorothea von Sachsen-Lauenburg (Koldinghus 25 Mar 1545-Glücksburg 9 Oct 1622, bur Sonderburg Schloßkapelle).»",
+    "locatorEn": "“JOHAN of Denmark, son of CHRISTIAN III King of Denmark, King of Norway & his wife Dorothea von Sachsen-Lauenburg (Koldinghus 25 Mar 1545-Glücksburg 9 Oct 1622, bur Sonderburg Schloßkapelle).”"
+   }
+  ]
+ },
+ "person:JUANSOND:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«JOHAN of Denmark, son of CHRISTIAN III King of Denmark, King of Norway & his wife Dorothea von Sachsen-Lauenburg (Koldinghus 25 Mar 1545-Glücksburg 9 Oct 1622, bur Sonderburg Schloßkapelle).»",
+    "locatorEn": "“JOHAN of Denmark, son of CHRISTIAN III King of Denmark, King of Norway & his wife Dorothea von Sachsen-Lauenburg (Koldinghus 25 Mar 1545-Glücksburg 9 Oct 1622, bur Sonderburg Schloßkapelle).”"
+   }
+  ]
+ },
+ "person:JUANSOND:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«JOHAN of Denmark, son of CHRISTIAN III King of Denmark, King of Norway & his wife Dorothea von Sachsen-Lauenburg (Koldinghus 25 Mar 1545-Glücksburg 9 Oct 1622, bur Sonderburg Schloßkapelle).»",
+    "locatorEn": "“JOHAN of Denmark, son of CHRISTIAN III King of Denmark, King of Norway & his wife Dorothea von Sachsen-Lauenburg (Koldinghus 25 Mar 1545-Glücksburg 9 Oct 1622, bur Sonderburg Schloßkapelle).”"
+   }
+  ]
+ },
+ "person:JUANSOND:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«JOHAN of Denmark, son of CHRISTIAN III King of Denmark, King of Norway & his wife Dorothea von Sachsen-Lauenburg (Koldinghus 25 Mar 1545-Glücksburg 9 Oct 1622, bur Sonderburg Schloßkapelle).»",
+    "locatorEn": "“JOHAN of Denmark, son of CHRISTIAN III King of Denmark, King of Norway & his wife Dorothea von Sachsen-Lauenburg (Koldinghus 25 Mar 1545-Glücksburg 9 Oct 1622, bur Sonderburg Schloßkapelle).”"
+   }
+  ]
+ },
+ "person:JUANSOND:spouse:ISABELGRUBSOND": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«m firstly (Kolding 19 Sep 1568) ELISABETH Herzogin von Braunschweig-Grubenhagen, daughter of ERNST V Herzog von Braunschweig-Grubenhagen & his wife Margareta von Pommern (Salzderhelden 20 Mar 1550-Osterholm auf Alsen 11 Feb 1586, bur Sonderburg Schloßkapelle).»",
+    "locatorEn": "“m firstly (Kolding 19 Sep 1568) ELISABETH Herzogin von Braunschweig-Grubenhagen, daughter of ERNST V Herzog von Braunschweig-Grubenhagen & his wife Margareta von Pommern (Salzderhelden 20 Mar 1550-Osterholm auf Alsen 11 Feb 1586, bur Sonderburg Schloßkapelle).”"
+   }
+  ]
+ },
+ "person:ISABELGRUBSOND:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«m firstly (Kolding 19 Sep 1568) ELISABETH Herzogin von Braunschweig-Grubenhagen, daughter of ERNST V Herzog von Braunschweig-Grubenhagen & his wife Margareta von Pommern (Salzderhelden 20 Mar 1550-Osterholm auf Alsen 11 Feb 1586, bur Sonderburg Schloßkapelle).»",
+    "locatorEn": "“m firstly (Kolding 19 Sep 1568) ELISABETH Herzogin von Braunschweig-Grubenhagen, daughter of ERNST V Herzog von Braunschweig-Grubenhagen & his wife Margareta von Pommern (Salzderhelden 20 Mar 1550-Osterholm auf Alsen 11 Feb 1586, bur Sonderburg Schloßkapelle).”"
+   }
+  ]
+ },
+ "person:ISABELGRUBSOND:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«m firstly (Kolding 19 Sep 1568) ELISABETH Herzogin von Braunschweig-Grubenhagen, daughter of ERNST V Herzog von Braunschweig-Grubenhagen & his wife Margareta von Pommern (Salzderhelden 20 Mar 1550-Osterholm auf Alsen 11 Feb 1586, bur Sonderburg Schloßkapelle).»",
+    "locatorEn": "“m firstly (Kolding 19 Sep 1568) ELISABETH Herzogin von Braunschweig-Grubenhagen, daughter of ERNST V Herzog von Braunschweig-Grubenhagen & his wife Margareta von Pommern (Salzderhelden 20 Mar 1550-Osterholm auf Alsen 11 Feb 1586, bur Sonderburg Schloßkapelle).”"
+   }
+  ]
+ },
+ "person:ISABELGRUBSOND:spouse:JUANSOND": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«m firstly (Kolding 19 Sep 1568) ELISABETH Herzogin von Braunschweig-Grubenhagen, daughter of ERNST V Herzog von Braunschweig-Grubenhagen & his wife Margareta von Pommern (Salzderhelden 20 Mar 1550-Osterholm auf Alsen 11 Feb 1586, bur Sonderburg Schloßkapelle).»",
+    "locatorEn": "“m firstly (Kolding 19 Sep 1568) ELISABETH Herzogin von Braunschweig-Grubenhagen, daughter of ERNST V Herzog von Braunschweig-Grubenhagen & his wife Margareta von Pommern (Salzderhelden 20 Mar 1550-Osterholm auf Alsen 11 Feb 1586, bur Sonderburg Schloßkapelle).”"
+   }
+  ]
+ },
+ "person:ALEJANDROSOND:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«ALEXANDER von Schleswig-Holstein-Sonderburg, son of JOHAN of Denmark Herzog von Schleswig-Holstein-Sonderburg & his first wife Elisabeth Herzogin von Braunschweig-Grubenhagen (Sonderburg 20 Feb 1573-Sonderburg 13 May 1627, bur Sonderburg Schloßkapelle).» «Alexander & his wife had eleven children:»",
+    "locatorEn": "“ALEXANDER von Schleswig-Holstein-Sonderburg, son of JOHAN of Denmark Herzog von Schleswig-Holstein-Sonderburg & his first wife Elisabeth Herzogin von Braunschweig-Grubenhagen (Sonderburg 20 Feb 1573-Sonderburg 13 May 1627, bur Sonderburg Schloßkapelle).” “Alexander & his wife had eleven children:”"
+   }
+  ]
+ },
+ "person:ALEJANDROSOND:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«ALEXANDER von Schleswig-Holstein-Sonderburg, son of JOHAN of Denmark Herzog von Schleswig-Holstein-Sonderburg & his first wife Elisabeth Herzogin von Braunschweig-Grubenhagen (Sonderburg 20 Feb 1573-Sonderburg 13 May 1627, bur Sonderburg Schloßkapelle).» «Alexander & his wife had eleven children:»",
+    "locatorEn": "“ALEXANDER von Schleswig-Holstein-Sonderburg, son of JOHAN of Denmark Herzog von Schleswig-Holstein-Sonderburg & his first wife Elisabeth Herzogin von Braunschweig-Grubenhagen (Sonderburg 20 Feb 1573-Sonderburg 13 May 1627, bur Sonderburg Schloßkapelle).” “Alexander & his wife had eleven children:”"
+   }
+  ]
+ },
+ "person:ALEJANDROSOND:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«ALEXANDER von Schleswig-Holstein-Sonderburg, son of JOHAN of Denmark Herzog von Schleswig-Holstein-Sonderburg & his first wife Elisabeth Herzogin von Braunschweig-Grubenhagen (Sonderburg 20 Feb 1573-Sonderburg 13 May 1627, bur Sonderburg Schloßkapelle).» «Alexander & his wife had eleven children:»",
+    "locatorEn": "“ALEXANDER von Schleswig-Holstein-Sonderburg, son of JOHAN of Denmark Herzog von Schleswig-Holstein-Sonderburg & his first wife Elisabeth Herzogin von Braunschweig-Grubenhagen (Sonderburg 20 Feb 1573-Sonderburg 13 May 1627, bur Sonderburg Schloßkapelle).” “Alexander & his wife had eleven children:”"
+   }
+  ]
+ },
+ "person:ALEJANDROSOND:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«ALEXANDER von Schleswig-Holstein-Sonderburg, son of JOHAN of Denmark Herzog von Schleswig-Holstein-Sonderburg & his first wife Elisabeth Herzogin von Braunschweig-Grubenhagen (Sonderburg 20 Feb 1573-Sonderburg 13 May 1627, bur Sonderburg Schloßkapelle).» «Alexander & his wife had eleven children:»",
+    "locatorEn": "“ALEXANDER von Schleswig-Holstein-Sonderburg, son of JOHAN of Denmark Herzog von Schleswig-Holstein-Sonderburg & his first wife Elisabeth Herzogin von Braunschweig-Grubenhagen (Sonderburg 20 Feb 1573-Sonderburg 13 May 1627, bur Sonderburg Schloßkapelle).” “Alexander & his wife had eleven children:”"
+   }
+  ]
+ },
+ "person:ALEJANDROSOND:spouse:DOROTEASCHWARZ": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«m (Oldenburg 26 Nov 1605) DOROTHEA Gräfin von Schwarzburg-Sondershausen, daughter of JOHANN GÜNTHER I Graf von Schwarzburg in Arnstadt, Sondershausen und Käfernburg & his wife --- (Sondershausen 23 Aug 1579-Gammelgaard 5 Jul 1639, bur Sonderburg).»",
+    "locatorEn": "“m (Oldenburg 26 Nov 1605) DOROTHEA Gräfin von Schwarzburg-Sondershausen, daughter of JOHANN GÜNTHER I Graf von Schwarzburg in Arnstadt, Sondershausen und Käfernburg & his wife --- (Sondershausen 23 Aug 1579-Gammelgaard 5 Jul 1639, bur Sonderburg).”"
+   }
+  ]
+ },
+ "person:DOROTEASCHWARZ:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«m (Oldenburg 26 Nov 1605) DOROTHEA Gräfin von Schwarzburg-Sondershausen, daughter of JOHANN GÜNTHER I Graf von Schwarzburg in Arnstadt, Sondershausen und Käfernburg & his wife --- (Sondershausen 23 Aug 1579-Gammelgaard 5 Jul 1639, bur Sonderburg).»",
+    "locatorEn": "“m (Oldenburg 26 Nov 1605) DOROTHEA Gräfin von Schwarzburg-Sondershausen, daughter of JOHANN GÜNTHER I Graf von Schwarzburg in Arnstadt, Sondershausen und Käfernburg & his wife --- (Sondershausen 23 Aug 1579-Gammelgaard 5 Jul 1639, bur Sonderburg).”"
+   }
+  ]
+ },
+ "person:DOROTEASCHWARZ:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«m (Oldenburg 26 Nov 1605) DOROTHEA Gräfin von Schwarzburg-Sondershausen, daughter of JOHANN GÜNTHER I Graf von Schwarzburg in Arnstadt, Sondershausen und Käfernburg & his wife --- (Sondershausen 23 Aug 1579-Gammelgaard 5 Jul 1639, bur Sonderburg).»",
+    "locatorEn": "“m (Oldenburg 26 Nov 1605) DOROTHEA Gräfin von Schwarzburg-Sondershausen, daughter of JOHANN GÜNTHER I Graf von Schwarzburg in Arnstadt, Sondershausen und Käfernburg & his wife --- (Sondershausen 23 Aug 1579-Gammelgaard 5 Jul 1639, bur Sonderburg).”"
+   }
+  ]
+ },
+ "person:DOROTEASCHWARZ:spouse:ALEJANDROSOND": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«m (Oldenburg 26 Nov 1605) DOROTHEA Gräfin von Schwarzburg-Sondershausen, daughter of JOHANN GÜNTHER I Graf von Schwarzburg in Arnstadt, Sondershausen und Käfernburg & his wife --- (Sondershausen 23 Aug 1579-Gammelgaard 5 Jul 1639, bur Sonderburg).»",
+    "locatorEn": "“m (Oldenburg 26 Nov 1605) DOROTHEA Gräfin von Schwarzburg-Sondershausen, daughter of JOHANN GÜNTHER I Graf von Schwarzburg in Arnstadt, Sondershausen und Käfernburg & his wife --- (Sondershausen 23 Aug 1579-Gammelgaard 5 Jul 1639, bur Sonderburg).”"
+   }
+  ]
+ },
+ "person:ANTON2DELMEN:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«6. ANTON von Oldenburg (8 Sep 1550-25 Oct 1619, bur Delmenhorst).»",
+    "locatorEn": "“6. ANTON von Oldenburg (8 Sep 1550-25 Oct 1619, bur Delmenhorst).”"
+   }
+  ]
+ },
+ "person:ANTON2DELMEN:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«6. ANTON von Oldenburg (8 Sep 1550-25 Oct 1619, bur Delmenhorst).»",
+    "locatorEn": "“6. ANTON von Oldenburg (8 Sep 1550-25 Oct 1619, bur Delmenhorst).”"
+   }
+  ]
+ },
+ "person:ANTON2DELMEN:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m (Oldenburg 1 Jan 1537) SOPHIE von Sachsen-Lauenburg, daughter of MAGNUS II Herzog von Sachsen-Lauenburg & his wife Katharina von Braunschweig-Wolfenbüttel (-Oevelgönne 13 May 1571).»",
+    "locatorEn": "“m (Oldenburg 1 Jan 1537) SOPHIE von Sachsen-Lauenburg, daughter of MAGNUS II Herzog von Sachsen-Lauenburg & his wife Katharina von Braunschweig-Wolfenbüttel (-Oevelgönne 13 May 1571).”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«6. ANTON von Oldenburg (8 Sep 1550-25 Oct 1619, bur Delmenhorst).»",
+    "locatorEn": "“6. ANTON von Oldenburg (8 Sep 1550-25 Oct 1619, bur Delmenhorst).”"
+   }
+  ]
+ },
+ "person:ANTON2DELMEN:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«m (Oldenburg 1 Jan 1537) SOPHIE von Sachsen-Lauenburg, daughter of MAGNUS II Herzog von Sachsen-Lauenburg & his wife Katharina von Braunschweig-Wolfenbüttel (-Oevelgönne 13 May 1571).»",
+    "locatorEn": "“m (Oldenburg 1 Jan 1537) SOPHIE von Sachsen-Lauenburg, daughter of MAGNUS II Herzog von Sachsen-Lauenburg & his wife Katharina von Braunschweig-Wolfenbüttel (-Oevelgönne 13 May 1571).”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«6. ANTON von Oldenburg (8 Sep 1550-25 Oct 1619, bur Delmenhorst).»",
+    "locatorEn": "“6. ANTON von Oldenburg (8 Sep 1550-25 Oct 1619, bur Delmenhorst).”"
+   }
+  ]
+ },
+ "person:SIDONIAOLD:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«h) SIDONIE (10 Jun 1611-Beck 1 Jan 1650).» «m (Jun 1649) as his second wife, AUGUST PHILIPP Herzog von Schleswig-Holstein-Sonderburg-Beck»",
+    "locatorEn": "“h) SIDONIE (10 Jun 1611-Beck 1 Jan 1650).” “m (Jun 1649) as his second wife, AUGUST PHILIPP Herzog von Schleswig-Holstein-Sonderburg-Beck”"
+   }
+  ]
+ },
+ "person:SIDONIAOLD:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«h) SIDONIE (10 Jun 1611-Beck 1 Jan 1650).» «m (Jun 1649) as his second wife, AUGUST PHILIPP Herzog von Schleswig-Holstein-Sonderburg-Beck»",
+    "locatorEn": "“h) SIDONIE (10 Jun 1611-Beck 1 Jan 1650).” “m (Jun 1649) as his second wife, AUGUST PHILIPP Herzog von Schleswig-Holstein-Sonderburg-Beck”"
+   }
+  ]
+ },
+ "person:SIDONIAOLD:spouse:AUGUSTOFELIPEBECK": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«h) SIDONIE (10 Jun 1611-Beck 1 Jan 1650).» «m (Jun 1649) as his second wife, AUGUST PHILIPP Herzog von Schleswig-Holstein-Sonderburg-Beck»",
+    "locatorEn": "“h) SIDONIE (10 Jun 1611-Beck 1 Jan 1650).” “m (Jun 1649) as his second wife, AUGUST PHILIPP Herzog von Schleswig-Holstein-Sonderburg-Beck”"
+   }
+  ]
+ },
+ "person:SIDONIAOLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«h) SIDONIE (10 Jun 1611-Beck 1 Jan 1650).» «m (Jun 1649) as his second wife, AUGUST PHILIPP Herzog von Schleswig-Holstein-Sonderburg-Beck»",
+    "locatorEn": "“h) SIDONIE (10 Jun 1611-Beck 1 Jan 1650).” “m (Jun 1649) as his second wife, AUGUST PHILIPP Herzog von Schleswig-Holstein-Sonderburg-Beck”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«m secondly (Jun 1649) SIDONIE Gräfin von Oldenburg, daughter of ANTON II Graf von Oldenburg in Delmenhorst & his wife Sibylle Elisabeth von Braunschweig-Dannenberg (10 Jun 1611-Beck 1 Jan 1650).»",
+    "locatorEn": "“m secondly (Jun 1649) SIDONIE Gräfin von Oldenburg, daughter of ANTON II Graf von Oldenburg in Delmenhorst & his wife Sibylle Elisabeth von Braunschweig-Dannenberg (10 Jun 1611-Beck 1 Jan 1650).”"
+   }
+  ]
+ },
+ "person:AUGUSTOFELIPEBECK:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«AUGUST PHILIPP Herzog von Schleswig-Holstein-Sonderburg, son of ALEXANDER Herzog von Schleswig-Holstein zu Sonderburg & his wife Dorothea Gräfin von Schwarzburg-Sondershausen (11 or 15 Nov 1612-Beck 1 Jan or 6 May 1675).»",
+    "locatorEn": "“AUGUST PHILIPP Herzog von Schleswig-Holstein-Sonderburg, son of ALEXANDER Herzog von Schleswig-Holstein zu Sonderburg & his wife Dorothea Gräfin von Schwarzburg-Sondershausen (11 or 15 Nov 1612-Beck 1 Jan or 6 May 1675).”"
+   }
+  ]
+ },
+ "person:AUGUSTOFELIPEBECK:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«AUGUST PHILIPP Herzog von Schleswig-Holstein-Sonderburg, son of ALEXANDER Herzog von Schleswig-Holstein zu Sonderburg & his wife Dorothea Gräfin von Schwarzburg-Sondershausen (11 or 15 Nov 1612-Beck 1 Jan or 6 May 1675).»",
+    "locatorEn": "“AUGUST PHILIPP Herzog von Schleswig-Holstein-Sonderburg, son of ALEXANDER Herzog von Schleswig-Holstein zu Sonderburg & his wife Dorothea Gräfin von Schwarzburg-Sondershausen (11 or 15 Nov 1612-Beck 1 Jan or 6 May 1675).”"
+   }
+  ]
+ },
+ "person:AUGUSTOFELIPEBECK:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«AUGUST PHILIPP Herzog von Schleswig-Holstein-Sonderburg, son of ALEXANDER Herzog von Schleswig-Holstein zu Sonderburg & his wife Dorothea Gräfin von Schwarzburg-Sondershausen (11 or 15 Nov 1612-Beck 1 Jan or 6 May 1675).»",
+    "locatorEn": "“AUGUST PHILIPP Herzog von Schleswig-Holstein-Sonderburg, son of ALEXANDER Herzog von Schleswig-Holstein zu Sonderburg & his wife Dorothea Gräfin von Schwarzburg-Sondershausen (11 or 15 Nov 1612-Beck 1 Jan or 6 May 1675).”"
+   }
+  ]
+ },
+ "person:AUGUSTOFELIPEBECK:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«AUGUST PHILIPP Herzog von Schleswig-Holstein-Sonderburg, son of ALEXANDER Herzog von Schleswig-Holstein zu Sonderburg & his wife Dorothea Gräfin von Schwarzburg-Sondershausen (11 or 15 Nov 1612-Beck 1 Jan or 6 May 1675).»",
+    "locatorEn": "“AUGUST PHILIPP Herzog von Schleswig-Holstein-Sonderburg, son of ALEXANDER Herzog von Schleswig-Holstein zu Sonderburg & his wife Dorothea Gräfin von Schwarzburg-Sondershausen (11 or 15 Nov 1612-Beck 1 Jan or 6 May 1675).”"
+   }
+  ]
+ },
+ "person:AUGUSTOFELIPEBECK:spouse:SIDONIAOLD": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«m secondly (Jun 1649) SIDONIE Gräfin von Oldenburg, daughter of ANTON II Graf von Oldenburg in Delmenhorst & his wife Sibylle Elisabeth von Braunschweig-Dannenberg (10 Jun 1611-Beck 1 Jan 1650).»",
+    "locatorEn": "“m secondly (Jun 1649) SIDONIE Gräfin von Oldenburg, daughter of ANTON II Graf von Oldenburg in Delmenhorst & his wife Sibylle Elisabeth von Braunschweig-Dannenberg (10 Jun 1611-Beck 1 Jan 1650).”"
+   }
+  ]
+ },
+ "person:FEDERICOLUISBECK:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«3. FRIEDRICH LUDWIG Herzog von Schleswig-Holstein-Sonderburg-Beck (Beck 6 Apr 1653-Königsberg 7 Mar 1728, bur Königsberg Cathedral). General Field Marshal in the Prussian army.»",
+    "locatorEn": "“3. FRIEDRICH LUDWIG Herzog von Schleswig-Holstein-Sonderburg-Beck (Beck 6 Apr 1653-Königsberg 7 Mar 1728, bur Königsberg Cathedral). General Field Marshal in the Prussian army.”"
+   }
+  ]
+ },
+ "person:FEDERICOLUISBECK:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«3. FRIEDRICH LUDWIG Herzog von Schleswig-Holstein-Sonderburg-Beck (Beck 6 Apr 1653-Königsberg 7 Mar 1728, bur Königsberg Cathedral). General Field Marshal in the Prussian army.»",
+    "locatorEn": "“3. FRIEDRICH LUDWIG Herzog von Schleswig-Holstein-Sonderburg-Beck (Beck 6 Apr 1653-Königsberg 7 Mar 1728, bur Königsberg Cathedral). General Field Marshal in the Prussian army.”"
+   }
+  ]
+ },
+ "person:FEDERICOLUISBECK:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«m thirdly (Beck 1651) MARIE SIBYLLE Gräfin von Nassau-Saarbrücken» «3. FRIEDRICH LUDWIG Herzog von Schleswig-Holstein-Sonderburg-Beck»",
+    "locatorEn": "“m thirdly (Beck 1651) MARIE SIBYLLE Gräfin von Nassau-Saarbrücken” “3. FRIEDRICH LUDWIG Herzog von Schleswig-Holstein-Sonderburg-Beck”"
+   }
+  ]
+ },
+ "person:FEDGUILLERMOBECK:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«Friedrich Ludwig & his wife had thirteen children:» «b) FRIEDRICH WILHELM Herzog von Schleswig-Holstein-Sonderburg-Beck (Potsdam 18 Jun 1687-Königsberg 11 Nov 1749).» «General Field Marshal in the Prussian army.»",
+    "locatorEn": "“Friedrich Ludwig & his wife had thirteen children:” “b) FRIEDRICH WILHELM Herzog von Schleswig-Holstein-Sonderburg-Beck (Potsdam 18 Jun 1687-Königsberg 11 Nov 1749).” “General Field Marshal in the Prussian army.”"
+   }
+  ]
+ },
+ "person:FEDGUILLERMOBECK:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«Friedrich Ludwig & his wife had thirteen children:» «b) FRIEDRICH WILHELM Herzog von Schleswig-Holstein-Sonderburg-Beck (Potsdam 18 Jun 1687-Königsberg 11 Nov 1749).» «General Field Marshal in the Prussian army.»",
+    "locatorEn": "“Friedrich Ludwig & his wife had thirteen children:” “b) FRIEDRICH WILHELM Herzog von Schleswig-Holstein-Sonderburg-Beck (Potsdam 18 Jun 1687-Königsberg 11 Nov 1749).” “General Field Marshal in the Prussian army.”"
+   }
+  ]
+ },
+ "person:FEDGUILLERMOBECK:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«Friedrich Ludwig & his wife had thirteen children:» «b) FRIEDRICH WILHELM Herzog von Schleswig-Holstein-Sonderburg-Beck (Potsdam 18 Jun 1687-Königsberg 11 Nov 1749).» «General Field Marshal in the Prussian army.»",
+    "locatorEn": "“Friedrich Ludwig & his wife had thirteen children:” “b) FRIEDRICH WILHELM Herzog von Schleswig-Holstein-Sonderburg-Beck (Potsdam 18 Jun 1687-Königsberg 11 Nov 1749).” “General Field Marshal in the Prussian army.”"
+   }
+  ]
+ },
+ "person:FEDGUILLERMOBECK:spouse:URSULADOHNA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«m secondly (Schlodien 5 Nov 1721) URSULA ANNA Burggräfin und Gräfin zu Dohna-Schlodien, daughter of CHRISTOPH Burggraf und Graf zu Dohna & his wife --- (Carwinden 31 Dec 1700-Königsberg 17 Mar 1761). Friedrich Wilhelm & his second wife had two children:» «i) SOPHIE CHARLOTTE (Schlodien 31 Dec 1722-Hamburg 7 Aug 1763).»",
+    "locatorEn": "“m secondly (Schlodien 5 Nov 1721) URSULA ANNA Burggräfin und Gräfin zu Dohna-Schlodien, daughter of CHRISTOPH Burggraf und Graf zu Dohna & his wife --- (Carwinden 31 Dec 1700-Königsberg 17 Mar 1761). Friedrich Wilhelm & his second wife had two children:” “i) SOPHIE CHARLOTTE (Schlodien 31 Dec 1722-Hamburg 7 Aug 1763).”"
+   }
+  ]
+ },
+ "person:URSULADOHNA:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«m secondly (Schlodien 5 Nov 1721) URSULA ANNA Burggräfin und Gräfin zu Dohna-Schlodien, daughter of CHRISTOPH Burggraf und Graf zu Dohna & his wife --- (Carwinden 31 Dec 1700-Königsberg 17 Mar 1761). Friedrich Wilhelm & his second wife had two children:» «i) SOPHIE CHARLOTTE (Schlodien 31 Dec 1722-Hamburg 7 Aug 1763).»",
+    "locatorEn": "“m secondly (Schlodien 5 Nov 1721) URSULA ANNA Burggräfin und Gräfin zu Dohna-Schlodien, daughter of CHRISTOPH Burggraf und Graf zu Dohna & his wife --- (Carwinden 31 Dec 1700-Königsberg 17 Mar 1761). Friedrich Wilhelm & his second wife had two children:” “i) SOPHIE CHARLOTTE (Schlodien 31 Dec 1722-Hamburg 7 Aug 1763).”"
+   }
+  ]
+ },
+ "person:URSULADOHNA:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«m secondly (Schlodien 5 Nov 1721) URSULA ANNA Burggräfin und Gräfin zu Dohna-Schlodien, daughter of CHRISTOPH Burggraf und Graf zu Dohna & his wife --- (Carwinden 31 Dec 1700-Königsberg 17 Mar 1761). Friedrich Wilhelm & his second wife had two children:» «i) SOPHIE CHARLOTTE (Schlodien 31 Dec 1722-Hamburg 7 Aug 1763).»",
+    "locatorEn": "“m secondly (Schlodien 5 Nov 1721) URSULA ANNA Burggräfin und Gräfin zu Dohna-Schlodien, daughter of CHRISTOPH Burggraf und Graf zu Dohna & his wife --- (Carwinden 31 Dec 1700-Königsberg 17 Mar 1761). Friedrich Wilhelm & his second wife had two children:” “i) SOPHIE CHARLOTTE (Schlodien 31 Dec 1722-Hamburg 7 Aug 1763).”"
+   }
+  ]
+ },
+ "person:URSULADOHNA:spouse:FEDGUILLERMOBECK": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«m secondly (Schlodien 5 Nov 1721) URSULA ANNA Burggräfin und Gräfin zu Dohna-Schlodien, daughter of CHRISTOPH Burggraf und Graf zu Dohna & his wife --- (Carwinden 31 Dec 1700-Königsberg 17 Mar 1761). Friedrich Wilhelm & his second wife had two children:» «i) SOPHIE CHARLOTTE (Schlodien 31 Dec 1722-Hamburg 7 Aug 1763).»",
+    "locatorEn": "“m secondly (Schlodien 5 Nov 1721) URSULA ANNA Burggräfin und Gräfin zu Dohna-Schlodien, daughter of CHRISTOPH Burggraf und Graf zu Dohna & his wife --- (Carwinden 31 Dec 1700-Königsberg 17 Mar 1761). Friedrich Wilhelm & his second wife had two children:” “i) SOPHIE CHARLOTTE (Schlodien 31 Dec 1722-Hamburg 7 Aug 1763).”"
+   }
+  ]
+ },
+ "person:MARIAHESSEDIN:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«m (Gottorf 31 Jul 1790) his first cousin, MARIE SOPHIE FRIEDERIKE Landgräfin von Hessen-Kassel, daughter of KARL Landgraf von Hessen-Kassel & his wife Lovisa Pss of Denmark (Hanau 28 Oct 1767-Amalienborg Castle 21 Mar 1852, bur Roskilde Cathedral).»",
+    "locatorEn": "“m (Gottorf 31 Jul 1790) his first cousin, MARIE SOPHIE FRIEDERIKE Landgräfin von Hessen-Kassel, daughter of KARL Landgraf von Hessen-Kassel & his wife Lovisa Pss of Denmark (Hanau 28 Oct 1767-Amalienborg Castle 21 Mar 1852, bur Roskilde Cathedral).”"
+   }
+  ]
+ },
+ "person:MARIAHESSEDIN:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«m (Gottorf 31 Jul 1790) his first cousin, MARIE SOPHIE FRIEDERIKE Landgräfin von Hessen-Kassel, daughter of KARL Landgraf von Hessen-Kassel & his wife Lovisa Pss of Denmark (Hanau 28 Oct 1767-Amalienborg Castle 21 Mar 1852, bur Roskilde Cathedral).»",
+    "locatorEn": "“m (Gottorf 31 Jul 1790) his first cousin, MARIE SOPHIE FRIEDERIKE Landgräfin von Hessen-Kassel, daughter of KARL Landgraf von Hessen-Kassel & his wife Lovisa Pss of Denmark (Hanau 28 Oct 1767-Amalienborg Castle 21 Mar 1852, bur Roskilde Cathedral).”"
+   }
+  ]
+ },
+ "person:MARIAHESSEDIN:spouse:FRED6DEN": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«m (Gottorf 31 Jul 1790) his first cousin, MARIE SOPHIE FRIEDERIKE Landgräfin von Hessen-Kassel, daughter of KARL Landgraf von Hessen-Kassel & his wife Lovisa Pss of Denmark (Hanau 28 Oct 1767-Amalienborg Castle 21 Mar 1852, bur Roskilde Cathedral).»",
+    "locatorEn": "“m (Gottorf 31 Jul 1790) his first cousin, MARIE SOPHIE FRIEDERIKE Landgräfin von Hessen-Kassel, daughter of KARL Landgraf von Hessen-Kassel & his wife Lovisa Pss of Denmark (Hanau 28 Oct 1767-Amalienborg Castle 21 Mar 1852, bur Roskilde Cathedral).”"
+   }
+  ]
+ },
+ "person:CARLOTAMECKDIN:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«m firstly (Ludwigslust 21 Jun 1806, divorced 31 Mar 1810) CHARLOTTE FRIEDERIKE Herzogin zu Mecklenburg-Schwerin, daughter of FRIEDRICH FRANZ I Herzog zu Mecklenburg-Schwerin [later Großherzog von Mecklenburg-Schwerin] & his wife Luise Herzogin von Sachsen-Gotha-Altenburg (Ludwigslust 4 Dec 1784-Rome 13 Jul 1840»",
+    "locatorEn": "“m firstly (Ludwigslust 21 Jun 1806, divorced 31 Mar 1810) CHARLOTTE FRIEDERIKE Herzogin zu Mecklenburg-Schwerin, daughter of FRIEDRICH FRANZ I Herzog zu Mecklenburg-Schwerin [later Großherzog von Mecklenburg-Schwerin] & his wife Luise Herzogin von Sachsen-Gotha-Altenburg (Ludwigslust 4 Dec 1784-Rome 13 Jul 1840”"
+   }
+  ]
+ },
+ "person:CARLOTAMECKDIN:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«m firstly (Ludwigslust 21 Jun 1806, divorced 31 Mar 1810) CHARLOTTE FRIEDERIKE Herzogin zu Mecklenburg-Schwerin, daughter of FRIEDRICH FRANZ I Herzog zu Mecklenburg-Schwerin [later Großherzog von Mecklenburg-Schwerin] & his wife Luise Herzogin von Sachsen-Gotha-Altenburg (Ludwigslust 4 Dec 1784-Rome 13 Jul 1840»",
+    "locatorEn": "“m firstly (Ludwigslust 21 Jun 1806, divorced 31 Mar 1810) CHARLOTTE FRIEDERIKE Herzogin zu Mecklenburg-Schwerin, daughter of FRIEDRICH FRANZ I Herzog zu Mecklenburg-Schwerin [later Großherzog von Mecklenburg-Schwerin] & his wife Luise Herzogin von Sachsen-Gotha-Altenburg (Ludwigslust 4 Dec 1784-Rome 13 Jul 1840”"
+   }
+  ]
+ },
+ "person:CARLOTAMECKDIN:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«m firstly (Ludwigslust 21 Jun 1806, divorced 31 Mar 1810) CHARLOTTE FRIEDERIKE Herzogin zu Mecklenburg-Schwerin, daughter of FRIEDRICH FRANZ I Herzog zu Mecklenburg-Schwerin [later Großherzog von Mecklenburg-Schwerin] & his wife Luise Herzogin von Sachsen-Gotha-Altenburg (Ludwigslust 4 Dec 1784-Rome 13 Jul 1840»",
+    "locatorEn": "“m firstly (Ludwigslust 21 Jun 1806, divorced 31 Mar 1810) CHARLOTTE FRIEDERIKE Herzogin zu Mecklenburg-Schwerin, daughter of FRIEDRICH FRANZ I Herzog zu Mecklenburg-Schwerin [later Großherzog von Mecklenburg-Schwerin] & his wife Luise Herzogin von Sachsen-Gotha-Altenburg (Ludwigslust 4 Dec 1784-Rome 13 Jul 1840”"
+   }
+  ]
+ },
+ "person:CARLOTAMECKDIN:spouse:CHRISTIAN8DEN": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«m firstly (Ludwigslust 21 Jun 1806, divorced 31 Mar 1810) CHARLOTTE FRIEDERIKE Herzogin zu Mecklenburg-Schwerin, daughter of FRIEDRICH FRANZ I Herzog zu Mecklenburg-Schwerin [later Großherzog von Mecklenburg-Schwerin] & his wife Luise Herzogin von Sachsen-Gotha-Altenburg (Ludwigslust 4 Dec 1784-Rome 13 Jul 1840»",
+    "locatorEn": "“m firstly (Ludwigslust 21 Jun 1806, divorced 31 Mar 1810) CHARLOTTE FRIEDERIKE Herzogin zu Mecklenburg-Schwerin, daughter of FRIEDRICH FRANZ I Herzog zu Mecklenburg-Schwerin [later Großherzog von Mecklenburg-Schwerin] & his wife Luise Herzogin von Sachsen-Gotha-Altenburg (Ludwigslust 4 Dec 1784-Rome 13 Jul 1840”"
+   }
+  ]
+ },
+ "person:CAROLINAAUGDIN:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«m secondly (Schloß Augustenburg 22 May 1815) KAROLINE AMALIE Pss von Schleswig-Holstein-Sonderburg-Augustenburg, daughter of FRIEDRICH CHRISTIAN II Herzog von Schleswig-Holstein-Sonderburg-Augustenburg & his wife Louise Augusta Pss of Denmark (Copenhagen 28 Jun 1796-Amalienborg Castle, Copenhagen 9 Mar 1881, bur Roskilde Cathedral).»",
+    "locatorEn": "“m secondly (Schloß Augustenburg 22 May 1815) KAROLINE AMALIE Pss von Schleswig-Holstein-Sonderburg-Augustenburg, daughter of FRIEDRICH CHRISTIAN II Herzog von Schleswig-Holstein-Sonderburg-Augustenburg & his wife Louise Augusta Pss of Denmark (Copenhagen 28 Jun 1796-Amalienborg Castle, Copenhagen 9 Mar 1881, bur Roskilde Cathedral).”"
+   }
+  ]
+ },
+ "person:CAROLINAAUGDIN:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«m secondly (Schloß Augustenburg 22 May 1815) KAROLINE AMALIE Pss von Schleswig-Holstein-Sonderburg-Augustenburg, daughter of FRIEDRICH CHRISTIAN II Herzog von Schleswig-Holstein-Sonderburg-Augustenburg & his wife Louise Augusta Pss of Denmark (Copenhagen 28 Jun 1796-Amalienborg Castle, Copenhagen 9 Mar 1881, bur Roskilde Cathedral).»",
+    "locatorEn": "“m secondly (Schloß Augustenburg 22 May 1815) KAROLINE AMALIE Pss von Schleswig-Holstein-Sonderburg-Augustenburg, daughter of FRIEDRICH CHRISTIAN II Herzog von Schleswig-Holstein-Sonderburg-Augustenburg & his wife Louise Augusta Pss of Denmark (Copenhagen 28 Jun 1796-Amalienborg Castle, Copenhagen 9 Mar 1881, bur Roskilde Cathedral).”"
+   }
+  ]
+ },
+ "person:CAROLINAAUGDIN:spouse:CHRISTIAN8DEN": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«m secondly (Schloß Augustenburg 22 May 1815) KAROLINE AMALIE Pss von Schleswig-Holstein-Sonderburg-Augustenburg, daughter of FRIEDRICH CHRISTIAN II Herzog von Schleswig-Holstein-Sonderburg-Augustenburg & his wife Louise Augusta Pss of Denmark (Copenhagen 28 Jun 1796-Amalienborg Castle, Copenhagen 9 Mar 1881, bur Roskilde Cathedral).»",
+    "locatorEn": "“m secondly (Schloß Augustenburg 22 May 1815) KAROLINE AMALIE Pss von Schleswig-Holstein-Sonderburg-Augustenburg, daughter of FRIEDRICH CHRISTIAN II Herzog von Schleswig-Holstein-Sonderburg-Augustenburg & his wife Louise Augusta Pss of Denmark (Copenhagen 28 Jun 1796-Amalienborg Castle, Copenhagen 9 Mar 1881, bur Roskilde Cathedral).”"
+   }
+  ]
+ },
+ "person:FRED7DEN:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«ii) FREDERIK Prince of Denmark (Amalienborg Castle, Copenhagen 6 Oct 1808-Schloß Glücksburg 15 Nov 1863, bur Roskilde Cathedral). He succeeded his father in 1848 as FREDERIK VII King of Denmark.»",
+    "locatorEn": "“ii) FREDERIK Prince of Denmark (Amalienborg Castle, Copenhagen 6 Oct 1808-Schloß Glücksburg 15 Nov 1863, bur Roskilde Cathedral). He succeeded his father in 1848 as FREDERIK VII King of Denmark.”"
+   }
+  ]
+ },
+ "person:FRED7DEN:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«ii) FREDERIK Prince of Denmark (Amalienborg Castle, Copenhagen 6 Oct 1808-Schloß Glücksburg 15 Nov 1863, bur Roskilde Cathedral). He succeeded his father in 1848 as FREDERIK VII King of Denmark.»",
+    "locatorEn": "“ii) FREDERIK Prince of Denmark (Amalienborg Castle, Copenhagen 6 Oct 1808-Schloß Glücksburg 15 Nov 1863, bur Roskilde Cathedral). He succeeded his father in 1848 as FREDERIK VII King of Denmark.”"
+   }
+  ]
+ },
+ "person:FRED7DEN:government:Dinamarca:1848:1863:Rey": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«ii) FREDERIK Prince of Denmark (Amalienborg Castle, Copenhagen 6 Oct 1808-Schloß Glücksburg 15 Nov 1863, bur Roskilde Cathedral). He succeeded his father in 1848 as FREDERIK VII King of Denmark.»",
+    "locatorEn": "“ii) FREDERIK Prince of Denmark (Amalienborg Castle, Copenhagen 6 Oct 1808-Schloß Glücksburg 15 Nov 1863, bur Roskilde Cathedral). He succeeded his father in 1848 as FREDERIK VII King of Denmark.”"
+   }
+  ]
+ },
+ "person:FRED7DEN:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«FREDERIK Prince of Denmark, son of CHRISTIAN VIII King of Denmark & his wife Charlotte Friederike Herzogin von Mecklenburg-Schwerin (Amalienborg 6 Oct 1808-Schloß Glücksburg 15 Nov 1863).»",
+    "locatorEn": "“FREDERIK Prince of Denmark, son of CHRISTIAN VIII King of Denmark & his wife Charlotte Friederike Herzogin von Mecklenburg-Schwerin (Amalienborg 6 Oct 1808-Schloß Glücksburg 15 Nov 1863).”"
+   }
+  ]
+ },
+ "person:FRED7DEN:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«FREDERIK Prince of Denmark, son of CHRISTIAN VIII King of Denmark & his wife Charlotte Friederike Herzogin von Mecklenburg-Schwerin (Amalienborg 6 Oct 1808-Schloß Glücksburg 15 Nov 1863).»",
+    "locatorEn": "“FREDERIK Prince of Denmark, son of CHRISTIAN VIII King of Denmark & his wife Charlotte Friederike Herzogin von Mecklenburg-Schwerin (Amalienborg 6 Oct 1808-Schloß Glücksburg 15 Nov 1863).”"
+   }
+  ]
+ },
+ "person:FRED7DEN:spouse:GUILLERMINADIN": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«viii) WILHELMINE Pss of Denmark (Kiel 18 Jan 1808-Glücksburg 30 May 1891, bur Glücksburg). m firstly (Copenhagen 1 Nov 1828, divorced 1834, rendered official 6 Sep 1837) as his first wife, FREDERIK Prince of Denmark»",
+    "locatorEn": "“viii) WILHELMINE Pss of Denmark (Kiel 18 Jan 1808-Glücksburg 30 May 1891, bur Glücksburg). m firstly (Copenhagen 1 Nov 1828, divorced 1834, rendered official 6 Sep 1837) as his first wife, FREDERIK Prince of Denmark”"
+   }
+  ]
+ },
+ "person:GUILLERMINADIN:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«viii) WILHELMINE Pss of Denmark (Kiel 18 Jan 1808-Glücksburg 30 May 1891, bur Glücksburg). m firstly (Copenhagen 1 Nov 1828, divorced 1834, rendered official 6 Sep 1837) as his first wife, FREDERIK Prince of Denmark»",
+    "locatorEn": "“viii) WILHELMINE Pss of Denmark (Kiel 18 Jan 1808-Glücksburg 30 May 1891, bur Glücksburg). m firstly (Copenhagen 1 Nov 1828, divorced 1834, rendered official 6 Sep 1837) as his first wife, FREDERIK Prince of Denmark”"
+   }
+  ]
+ },
+ "person:GUILLERMINADIN:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«viii) WILHELMINE Pss of Denmark (Kiel 18 Jan 1808-Glücksburg 30 May 1891, bur Glücksburg). m firstly (Copenhagen 1 Nov 1828, divorced 1834, rendered official 6 Sep 1837) as his first wife, FREDERIK Prince of Denmark»",
+    "locatorEn": "“viii) WILHELMINE Pss of Denmark (Kiel 18 Jan 1808-Glücksburg 30 May 1891, bur Glücksburg). m firstly (Copenhagen 1 Nov 1828, divorced 1834, rendered official 6 Sep 1837) as his first wife, FREDERIK Prince of Denmark”"
+   }
+  ]
+ },
+ "person:GUILLERMINADIN:spouse:FRED7DEN": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«viii) WILHELMINE Pss of Denmark (Kiel 18 Jan 1808-Glücksburg 30 May 1891, bur Glücksburg). m firstly (Copenhagen 1 Nov 1828, divorced 1834, rendered official 6 Sep 1837) as his first wife, FREDERIK Prince of Denmark»",
+    "locatorEn": "“viii) WILHELMINE Pss of Denmark (Kiel 18 Jan 1808-Glücksburg 30 May 1891, bur Glücksburg). m firstly (Copenhagen 1 Nov 1828, divorced 1834, rendered official 6 Sep 1837) as his first wife, FREDERIK Prince of Denmark”"
+   }
+  ]
+ },
+ "person:GUILLERMINADIN:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«m (Gottorf 31 Jul 1790) his first cousin, MARIE SOPHIE FRIEDERIKE Landgräfin von Hessen-Kassel, daughter of KARL Landgraf von Hessen-Kassel & his wife Lovisa Pss of Denmark (Hanau 28 Oct 1767-Amalienborg Castle 21 Mar 1852, bur Roskilde Cathedral).»",
+    "locatorEn": "“m (Gottorf 31 Jul 1790) his first cousin, MARIE SOPHIE FRIEDERIKE Landgräfin von Hessen-Kassel, daughter of KARL Landgraf von Hessen-Kassel & his wife Lovisa Pss of Denmark (Hanau 28 Oct 1767-Amalienborg Castle 21 Mar 1852, bur Roskilde Cathedral).”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«Frederik VI & his wife had eight children:»",
+    "locatorEn": "“Frederik VI & his wife had eight children:”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«viii) WILHELMINE Pss of Denmark (Kiel 18 Jan 1808-Glücksburg 30 May 1891, bur Glücksburg). m firstly (Copenhagen 1 Nov 1828, divorced 1834, rendered official 6 Sep 1837) as his first wife, FREDERIK Prince of Denmark»",
+    "locatorEn": "“viii) WILHELMINE Pss of Denmark (Kiel 18 Jan 1808-Glücksburg 30 May 1891, bur Glücksburg). m firstly (Copenhagen 1 Nov 1828, divorced 1834, rendered official 6 Sep 1837) as his first wife, FREDERIK Prince of Denmark”"
+   }
+  ]
+ },
+ "person:GUILLERMINADIN:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«m (Gottorf 31 Jul 1790) his first cousin, MARIE SOPHIE FRIEDERIKE Landgräfin von Hessen-Kassel, daughter of KARL Landgraf von Hessen-Kassel & his wife Lovisa Pss of Denmark (Hanau 28 Oct 1767-Amalienborg Castle 21 Mar 1852, bur Roskilde Cathedral).»",
+    "locatorEn": "“m (Gottorf 31 Jul 1790) his first cousin, MARIE SOPHIE FRIEDERIKE Landgräfin von Hessen-Kassel, daughter of KARL Landgraf von Hessen-Kassel & his wife Lovisa Pss of Denmark (Hanau 28 Oct 1767-Amalienborg Castle 21 Mar 1852, bur Roskilde Cathedral).”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«Frederik VI & his wife had eight children:»",
+    "locatorEn": "“Frederik VI & his wife had eight children:”"
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«viii) WILHELMINE Pss of Denmark (Kiel 18 Jan 1808-Glücksburg 30 May 1891, bur Glücksburg). m firstly (Copenhagen 1 Nov 1828, divorced 1834, rendered official 6 Sep 1837) as his first wife, FREDERIK Prince of Denmark»",
+    "locatorEn": "“viii) WILHELMINE Pss of Denmark (Kiel 18 Jan 1808-Glücksburg 30 May 1891, bur Glücksburg). m firstly (Copenhagen 1 Nov 1828, divorced 1834, rendered official 6 Sep 1837) as his first wife, FREDERIK Prince of Denmark”"
+   }
+  ]
+ },
+ "person:DIETRICHOLD:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«DIETRICH von Oldenburg, son of CHRISTIAN [XI] Graf von Oldenburg & his wife Agnes von Honstein (-Delmenhorst 14 Feb 1440, bur Oldenburg St Lambert).»",
+    "locatorEn": "“DIETRICH von Oldenburg, son of CHRISTIAN [XI] Graf von Oldenburg & his wife Agnes von Honstein (-Delmenhorst 14 Feb 1440, bur Oldenburg St Lambert).”"
+   }
+  ]
+ },
+ "person:DIETRICHOLD:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«DIETRICH von Oldenburg, son of CHRISTIAN [XI] Graf von Oldenburg & his wife Agnes von Honstein (-Delmenhorst 14 Feb 1440, bur Oldenburg St Lambert).»",
+    "locatorEn": "“DIETRICH von Oldenburg, son of CHRISTIAN [XI] Graf von Oldenburg & his wife Agnes von Honstein (-Delmenhorst 14 Feb 1440, bur Oldenburg St Lambert).”"
+   }
+  ]
+ },
+ "person:CARLOS13SUE:spouse:EDUVIGISCARLOTA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«c) HEDWIG SOPHIE CHARLOTTE Pss von Holstein-Gottorp (Eutin 22 Mar 1759-Stockholm 20 Jun 1818). m (by proxy Wismar 22 Jun 1774 in person Stockholm 7 Jul 1774) CARL Prince of Sweden»",
+    "locatorEn": "“c) HEDWIG SOPHIE CHARLOTTE Pss von Holstein-Gottorp (Eutin 22 Mar 1759-Stockholm 20 Jun 1818). m (by proxy Wismar 22 Jun 1774 in person Stockholm 7 Jul 1774) CARL Prince of Sweden”"
+   }
+  ]
+ },
+ "person:SOFIACHARBECK:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«m secondly (Schlodien 5 Nov 1721) URSULA ANNA Burggräfin und Gräfin zu Dohna-Schlodien, daughter of CHRISTOPH Burggraf und Graf zu Dohna & his wife --- (Carwinden 31 Dec 1700-Königsberg 17 Mar 1761). Friedrich Wilhelm & his second wife had two children:» «i) SOPHIE CHARLOTTE (Schlodien 31 Dec 1722-Hamburg 7 Aug 1763).»",
+    "locatorEn": "“m secondly (Schlodien 5 Nov 1721) URSULA ANNA Burggräfin und Gräfin zu Dohna-Schlodien, daughter of CHRISTOPH Burggraf und Graf zu Dohna & his wife --- (Carwinden 31 Dec 1700-Königsberg 17 Mar 1761). Friedrich Wilhelm & his second wife had two children:” “i) SOPHIE CHARLOTTE (Schlodien 31 Dec 1722-Hamburg 7 Aug 1763).”"
+   }
+  ]
+ },
+ "person:SOFIACHARBECK:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Schleswig-Holstein",
+    "url": "https://fmg.ac/Projects/MedLands/SCHLESWIG-HOLSTEIN.htm",
+    "locator": "«m secondly (Schlodien 5 Nov 1721) URSULA ANNA Burggräfin und Gräfin zu Dohna-Schlodien, daughter of CHRISTOPH Burggraf und Graf zu Dohna & his wife --- (Carwinden 31 Dec 1700-Königsberg 17 Mar 1761). Friedrich Wilhelm & his second wife had two children:» «i) SOPHIE CHARLOTTE (Schlodien 31 Dec 1722-Hamburg 7 Aug 1763).»",
+    "locatorEn": "“m secondly (Schlodien 5 Nov 1721) URSULA ANNA Burggräfin und Gräfin zu Dohna-Schlodien, daughter of CHRISTOPH Burggraf und Graf zu Dohna & his wife --- (Carwinden 31 Dec 1700-Königsberg 17 Mar 1761). Friedrich Wilhelm & his second wife had two children:” “i) SOPHIE CHARLOTTE (Schlodien 31 Dec 1722-Hamburg 7 Aug 1763).”"
+   }
+  ]
+ },
+ "person:FRED6DEN:spouse:MARIAHESSEDIN": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«m (Gottorf 31 Jul 1790) his first cousin, MARIE SOPHIE FRIEDERIKE Landgräfin von Hessen-Kassel, daughter of KARL Landgraf von Hessen-Kassel & his wife Lovisa Pss of Denmark (Hanau 28 Oct 1767-Amalienborg Castle 21 Mar 1852, bur Roskilde Cathedral).»",
+    "locatorEn": "“m (Gottorf 31 Jul 1790) his first cousin, MARIE SOPHIE FRIEDERIKE Landgräfin von Hessen-Kassel, daughter of KARL Landgraf von Hessen-Kassel & his wife Lovisa Pss of Denmark (Hanau 28 Oct 1767-Amalienborg Castle 21 Mar 1852, bur Roskilde Cathedral).”"
+   }
+  ]
+ },
+ "person:CHRISTIAN8DEN:spouse:CARLOTAMECKDIN": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«m firstly (Ludwigslust 21 Jun 1806, divorced 31 Mar 1810) CHARLOTTE FRIEDERIKE Herzogin zu Mecklenburg-Schwerin, daughter of FRIEDRICH FRANZ I Herzog zu Mecklenburg-Schwerin [later Großherzog von Mecklenburg-Schwerin] & his wife Luise Herzogin von Sachsen-Gotha-Altenburg (Ludwigslust 4 Dec 1784-Rome 13 Jul 1840»",
+    "locatorEn": "“m firstly (Ludwigslust 21 Jun 1806, divorced 31 Mar 1810) CHARLOTTE FRIEDERIKE Herzogin zu Mecklenburg-Schwerin, daughter of FRIEDRICH FRANZ I Herzog zu Mecklenburg-Schwerin [later Großherzog von Mecklenburg-Schwerin] & his wife Luise Herzogin von Sachsen-Gotha-Altenburg (Ludwigslust 4 Dec 1784-Rome 13 Jul 1840”"
+   }
+  ]
+ },
+ "person:CHRISTIAN8DEN:spouse:CAROLINAAUGDIN": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Denmark",
+    "url": "https://fmg.ac/Projects/MedLands/DENMARK.htm",
+    "locator": "«m secondly (Schloß Augustenburg 22 May 1815) KAROLINE AMALIE Pss von Schleswig-Holstein-Sonderburg-Augustenburg, daughter of FRIEDRICH CHRISTIAN II Herzog von Schleswig-Holstein-Sonderburg-Augustenburg & his wife Louise Augusta Pss of Denmark (Copenhagen 28 Jun 1796-Amalienborg Castle, Copenhagen 9 Mar 1881, bur Roskilde Cathedral).»",
+    "locatorEn": "“m secondly (Schloß Augustenburg 22 May 1815) KAROLINE AMALIE Pss von Schleswig-Holstein-Sonderburg-Augustenburg, daughter of FRIEDRICH CHRISTIAN II Herzog von Schleswig-Holstein-Sonderburg-Augustenburg & his wife Louise Augusta Pss of Denmark (Copenhagen 28 Jun 1796-Amalienborg Castle, Copenhagen 9 Mar 1881, bur Roskilde Cathedral).”"
+   }
+  ]
+ },
+ "person:CRISTIAN1NORD:government:Oldemburgo:1440:1450:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Oldenburg",
+    "url": "https://fmg.ac/Projects/MedLands/OLDENBURG.htm",
+    "locator": "«He succeeded his father in 1440 as joint Graf von Oldenburg in Oldenburg und Delmenhorst. He was chosen to succeed as CHRISTIAN I King of Denmark and Norway»",
+    "locatorEn": "“He succeeded his father in 1440 as joint Graf von Oldenburg in Oldenburg und Delmenhorst. He was chosen to succeed as CHRISTIAN I King of Denmark and Norway”"
+   },
+   {
+    "title": "Neue Deutsche Biographie 6 (1964) — «Gerhard VI. der Mutige»",
+    "titleEn": "Neue Deutsche Biographie 6 (1964) — “Gerhard VI. der Mutige”",
+    "url": "https://www.deutsche-biographie.de/gnd138742537.html#ndbcontent",
+    "locator": "«seinen Anteil an den Grafschaften an seine Brüder ab, die sie seit etwa 1450 selbständig regierten»",
+    "locatorEn": "“seinen Anteil an den Grafschaften an seine Brüder ab, die sie seit etwa 1450 selbständig regierten”"
+   }
+  ]
+ },
+ "person:FRED3DEN:government:Oldemburgo:1667:1670:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie 7 (1878) — «Friedrich August»",
+    "titleEn": "Allgemeine Deutsche Biographie 7 (1878) — “Friedrich August”",
+    "url": "https://www.deutsche-biographie.de/gnd138778981.html#adbcontent",
+    "locator": "«die Grafschaften Oldenburg und Delmenhorst, welche damals unter dänischer Botmäßigkeit standen»",
+    "locatorEn": "“die Grafschaften Oldenburg und Delmenhorst, welche damals unter dänischer Botmäßigkeit standen”"
+   },
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «Anton Günther»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “Anton Günther”",
+    "url": "https://www.deutsche-biographie.de/gnd118736183.html#ndbcontent",
+    "locator": "«übertrug er schon bei Lebzeiten die Grafschaften mit allen Lehns-Pertinenzien» «am 1. Oct. 1664 an den königl. dänischen und herzogl. Gottorpischen Bevollmächtigten»",
+    "locatorEn": "“übertrug er schon bei Lebzeiten die Grafschaften mit allen Lehns-Pertinenzien” “am 1. Oct. 1664 an den königl. dänischen und herzogl. Gottorpischen Bevollmächtigten”"
+   }
+  ]
+ },
+ "person:CHRISTIAN5DEN:government:Oldemburgo:1670:1699:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie 7 (1878) — «Friedrich August»",
+    "titleEn": "Allgemeine Deutsche Biographie 7 (1878) — “Friedrich August”",
+    "url": "https://www.deutsche-biographie.de/gnd138778981.html#adbcontent",
+    "locator": "«die Grafschaften Oldenburg und Delmenhorst, welche damals unter dänischer Botmäßigkeit standen»",
+    "locatorEn": "“die Grafschaften Oldenburg und Delmenhorst, welche damals unter dänischer Botmäßigkeit standen”"
+   },
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «Anton Günther»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “Anton Günther”",
+    "url": "https://www.deutsche-biographie.de/gnd118736183.html#ndbcontent",
+    "locator": "«übertrug er schon bei Lebzeiten die Grafschaften mit allen Lehns-Pertinenzien» «am 1. Oct. 1664 an den königl. dänischen und herzogl. Gottorpischen Bevollmächtigten»",
+    "locatorEn": "“übertrug er schon bei Lebzeiten die Grafschaften mit allen Lehns-Pertinenzien” “am 1. Oct. 1664 an den königl. dänischen und herzogl. Gottorpischen Bevollmächtigten”"
+   }
+  ]
+ },
+ "person:FRED4DEN:government:Oldemburgo:1699:1730:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie 7 (1878) — «Friedrich August»",
+    "titleEn": "Allgemeine Deutsche Biographie 7 (1878) — “Friedrich August”",
+    "url": "https://www.deutsche-biographie.de/gnd138778981.html#adbcontent",
+    "locator": "«die Grafschaften Oldenburg und Delmenhorst, welche damals unter dänischer Botmäßigkeit standen»",
+    "locatorEn": "“die Grafschaften Oldenburg und Delmenhorst, welche damals unter dänischer Botmäßigkeit standen”"
+   },
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «Anton Günther»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “Anton Günther”",
+    "url": "https://www.deutsche-biographie.de/gnd118736183.html#ndbcontent",
+    "locator": "«übertrug er schon bei Lebzeiten die Grafschaften mit allen Lehns-Pertinenzien» «am 1. Oct. 1664 an den königl. dänischen und herzogl. Gottorpischen Bevollmächtigten»",
+    "locatorEn": "“übertrug er schon bei Lebzeiten die Grafschaften mit allen Lehns-Pertinenzien” “am 1. Oct. 1664 an den königl. dänischen und herzogl. Gottorpischen Bevollmächtigten”"
+   }
+  ]
+ },
+ "person:CHRISTIAN6DEN:government:Oldemburgo:1730:1746:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie 7 (1878) — «Friedrich August»",
+    "titleEn": "Allgemeine Deutsche Biographie 7 (1878) — “Friedrich August”",
+    "url": "https://www.deutsche-biographie.de/gnd138778981.html#adbcontent",
+    "locator": "«die Grafschaften Oldenburg und Delmenhorst, welche damals unter dänischer Botmäßigkeit standen»",
+    "locatorEn": "“die Grafschaften Oldenburg und Delmenhorst, welche damals unter dänischer Botmäßigkeit standen”"
+   },
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «Anton Günther»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “Anton Günther”",
+    "url": "https://www.deutsche-biographie.de/gnd118736183.html#ndbcontent",
+    "locator": "«übertrug er schon bei Lebzeiten die Grafschaften mit allen Lehns-Pertinenzien» «am 1. Oct. 1664 an den königl. dänischen und herzogl. Gottorpischen Bevollmächtigten»",
+    "locatorEn": "“übertrug er schon bei Lebzeiten die Grafschaften mit allen Lehns-Pertinenzien” “am 1. Oct. 1664 an den königl. dänischen und herzogl. Gottorpischen Bevollmächtigten”"
+   }
+  ]
+ },
+ "person:FRED5DEN:government:Oldemburgo:1746:1766:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie 7 (1878) — «Friedrich August»",
+    "titleEn": "Allgemeine Deutsche Biographie 7 (1878) — “Friedrich August”",
+    "url": "https://www.deutsche-biographie.de/gnd138778981.html#adbcontent",
+    "locator": "«die Grafschaften Oldenburg und Delmenhorst, welche damals unter dänischer Botmäßigkeit standen»",
+    "locatorEn": "“die Grafschaften Oldenburg und Delmenhorst, welche damals unter dänischer Botmäßigkeit standen”"
+   },
+   {
+    "title": "Neue Deutsche Biographie 1 (1953) — «Anton Günther»",
+    "titleEn": "Neue Deutsche Biographie 1 (1953) — “Anton Günther”",
+    "url": "https://www.deutsche-biographie.de/gnd118736183.html#ndbcontent",
+    "locator": "«übertrug er schon bei Lebzeiten die Grafschaften mit allen Lehns-Pertinenzien» «am 1. Oct. 1664 an den königl. dänischen und herzogl. Gottorpischen Bevollmächtigten»",
+    "locatorEn": "“übertrug er schon bei Lebzeiten die Grafschaften mit allen Lehns-Pertinenzien” “am 1. Oct. 1664 an den königl. dänischen und herzogl. Gottorpischen Bevollmächtigten”"
+   }
+  ]
+ },
+ "person:CHRISTIAN7DEN:government:Oldemburgo:1766:1773:Conde": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie 7 (1878) — «Friedrich August»",
+    "titleEn": "Allgemeine Deutsche Biographie 7 (1878) — “Friedrich August”",
+    "url": "https://www.deutsche-biographie.de/gnd138778981.html#adbcontent",
+    "locator": "«die Grafschaften Oldenburg und Delmenhorst, welche damals unter dänischer Botmäßigkeit standen»",
+    "locatorEn": "“die Grafschaften Oldenburg und Delmenhorst, welche damals unter dänischer Botmäßigkeit standen”"
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie 7 (1878) — «Friedrich August»",
+    "titleEn": "Allgemeine Deutsche Biographie 7 (1878) — “Friedrich August”",
+    "url": "https://www.deutsche-biographie.de/gnd138778981.html#adbcontent",
+    "locator": "«Die Ausführung des Tractats geschah am 10. Decbr. 1773 zu Oldenburg»",
+    "locatorEn": "“Die Ausführung des Tractats geschah am 10. Decbr. 1773 zu Oldenburg”"
+   }
+  ]
+ }
+}

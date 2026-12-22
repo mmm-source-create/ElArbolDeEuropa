@@ -126,5 +126,105 @@ export const PORTRAITS_CASAS_EN={
     "fecha": "About 1848",
     "alt": "Adelaide of Austria on a terrace, in a white lace dress",
     "derechos": "Public domain"
+  },
+  "ANTONGUNTHEROLD": {
+    "tipo": "Portrait",
+    "obra": "Anthony Günther, Count of Oldenburg",
+    "autor": "Wolfgang Heimbach",
+    "fecha": "About 1664",
+    "institucion": "Landesmuseum für Kunst und Kulturgeschichte, Oldemburgo",
+    "alt": "Anthony Günther in old age, in profile, with a white beard and pleated collar",
+    "nota": "By Heimbach, painter at the Oldenburg court.",
+    "derechos": "Public domain"
+  },
+  "FEDERICOAUGOLD": {
+    "tipo": "Portrait",
+    "obra": "Frederick Augustus I of Oldenburg",
+    "autor": "Theodor Friedrich Stein",
+    "fecha": "1781",
+    "institucion": "Castillo de Eutin",
+    "alt": "Frederick Augustus seated at a table in a white wig and blue sash",
+    "nota": "Portrayed as duke and prince-bishop of Lübeck.",
+    "derechos": "Public domain"
+  },
+  "EDUVIGISCARLOTA": {
+    "tipo": "Portrait",
+    "obra": "Hedwig Elizabeth Charlotte, Duchess of Södermanland",
+    "autor": "Alexander Roslin",
+    "fecha": "1775",
+    "institucion": "Museo Nacional de Suecia, palacio de Drottningholm",
+    "alt": "The young Hedwig Elizabeth Charlotte with a high coiffure and a lace gown",
+    "nota": "Painted while she was duchess of Södermanland, before she became queen.",
+    "derechos": "Public domain"
+  },
+  "AUGUSTOOLD": {
+    "tipo": "Portrait",
+    "obra": "Prince Friedrich, heir of Holstein-Oldenburg",
+    "autor": "José de Madrazo",
+    "fecha": "About 1810",
+    "institucion": "Museo Nacional de Bellas Artes de Cuba",
+    "alt": "The young Augustus of Oldenburg seated in a dark uniform with a blue sash",
+    "nota": "Painted as hereditary prince, before his reign.",
+    "derechos": "Public domain"
+  },
+  "CECILIASUEOLD": {
+    "tipo": "Engraving",
+    "obra": "Cecilia, Grand Duchess of Oldenburg",
+    "autor": "After Moritz Michael Daffinger",
+    "fecha": "About 1837",
+    "institucion": "Colección no indicada",
+    "alt": "Cecilia of Sweden with her curled hair dressed high",
+    "nota": "A print after a portrait by Daffinger.",
+    "derechos": "Public domain"
+  },
+  "AMALIAGRECIA": {
+    "tipo": "Portrait",
+    "obra": "Queen Amalia of Greece",
+    "autor": "Joseph Karl Stieler",
+    "fecha": "1836–1837",
+    "institucion": "Administración de Palacios de Baviera, Nueva Residencia de Bamberg",
+    "alt": "Amalia of Oldenburg with a diadem, lace veil and dark red gown",
+    "nota": "Painted by Stieler around the time of her marriage to Otto of Greece.",
+    "derechos": "Public domain"
+  },
+  "ISABELALTENBOLD": {
+    "tipo": "Portrait",
+    "obra": "Princess Elisabeth of Saxe-Altenburg",
+    "autor": "Joseph Karl Stieler",
+    "fecha": "About 1846",
+    "institucion": "Colección no indicada",
+    "alt": "Elisabeth of Saxe-Altenburg with a wreath of roses and a white gown",
+    "nota": "A detail of a group portrait of the ducal family.",
+    "derechos": "Public domain"
+  },
+  "CAROLINAAUGDIN": {
+    "tipo": "Portrait",
+    "obra": "Queen Caroline Amalie",
+    "autor": "Louis Aumont",
+    "fecha": "1830",
+    "institucion": "Castillo de Rosenborg, Copenhague",
+    "alt": "Caroline Amalie of Augustenburg in a black gown with a long gold chain",
+    "nota": "Cropped from a full-length portrait.",
+    "derechos": "Public domain"
+  },
+  "FRED7DEN": {
+    "tipo": "Portrait",
+    "obra": "Frederick VII of Denmark",
+    "autor": "August Schiøtt",
+    "fecha": "About 1850",
+    "institucion": "Castillo de Rosenborg, Copenhague",
+    "alt": "Frederick VII, bearded, in a blue uniform with gold epaulettes",
+    "nota": "Painted at the beginning of his reign.",
+    "derechos": "Public domain"
+  },
+  "GUILLERMINADIN": {
+    "tipo": "Portrait",
+    "obra": "Princess Vilhelmine Marie of Denmark",
+    "autor": "Christian Albrecht Jensen",
+    "fecha": "1825",
+    "institucion": "Museo de Historia Nacional de Frederiksborg",
+    "alt": "Vilhelmine of Denmark with a wreath of roses and a white gown",
+    "nota": "Painted when she was seventeen, before her first marriage.",
+    "derechos": "Public domain"
   }
 };
