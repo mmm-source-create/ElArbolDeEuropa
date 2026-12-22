@@ -1,0 +1,102 @@
+{
+ "FERRY2LORENA": {
+  "conyuges": [
+   "INESBARLORENA"
+  ]
+ },
+ "MATEO2LORENA": {
+  "madre": "INESBARLORENA",
+  "conyuges": [
+   "CATALINALIMBLORENA"
+  ]
+ },
+ "TEOBALDO1LORENA": {
+  "madre": "INESBARLORENA"
+ },
+ "FERRY3LORENA": {
+  "madre": "CATALINALIMBLORENA",
+  "conyuges": [
+   "MARGARITACHAMPLORENA"
+  ]
+ },
+ "TEOBALDO2LORENA": {
+  "madre": "MARGARITACHAMPLORENA",
+  "conyuges": [
+   "ISABELRUMIGNYLORENA"
+  ]
+ },
+ "FERRY4LORENA": {
+  "madre": "ISABELRUMIGNYLORENA",
+  "conyuges": [
+   "ISABELAUSTRIALORENA"
+  ]
+ },
+ "RODOLFOLORENA": {
+  "madre": "ISABELAUSTRIALORENA",
+  "conyuges": [
+   "MARIACHATILLONLORENA"
+  ]
+ },
+ "JUAN1LORENA": {
+  "madre": "MARIACHATILLONLORENA",
+  "conyuges": [
+   "SOFIAWURTTLORENA"
+  ]
+ },
+ "CARLOS2LORENA": {
+  "madre": "SOFIAWURTTLORENA"
+ },
+ "RENATO2LORENA": {
+  "conyuges": [
+   "FELIPAGUELDRES"
+  ]
+ },
+ "ANTONIOLORENA": {
+  "madre": "FELIPAGUELDRES"
+ },
+ "CLAUDIOGUISA": {
+  "madre": "FELIPAGUELDRES"
+ },
+ "FRANCISCO1LORENA": {
+  "madre": "RENATABORBON"
+ },
+ "FRANCISCO2LORENA": {
+  "conyuges": [
+   "CRISTINASALMLORENA"
+  ]
+ },
+ "CARLOS4LORENA": {
+  "madre": "CRISTINASALMLORENA"
+ },
+ "NICOLASFRANLORENA": {
+  "madre": "CRISTINASALMLORENA"
+ },
+ "LUIS6FRA": {
+  "conyuges": [
+   "ADELAIDAMAURIENNE"
+  ]
+ },
+ "LUIS7FRA": {
+  "madre": "ADELAIDAMAURIENNE"
+ },
+ "ROBERT1DREUX": {
+  "madre": "ADELAIDAMAURIENNE"
+ },
+ "ALGIRDASLIT": {
+  "conyuges": [
+   "ULIANATVER"
+  ]
+ },
+ "LADI2": {
+  "madre": "ULIANATVER"
+ },
+ "SKIRGAILALIT": {
+  "madre": "ULIANATVER"
+ },
+ "SVITRIGAILALIT": {
+  "madre": "ULIANATVER"
+ },
+ "ALEKSANDRAMAZ": {
+  "madre": "ULIANATVER"
+ }
+}
