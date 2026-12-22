@@ -70104,6 +70104,82 @@
       "color": "#cb6525"
     },
     {
+      "name": "Nápoles · Salento en 1799",
+      "corridor": "Revisión de huecos por contraste cartográfico",
+      "color": "#56298E",
+      "coverage": {
+        "from": 1799,
+        "through": 1799
+      },
+      "versions": [
+        {
+          "from": 1799,
+          "ids": [
+            "Gallipoliita",
+            "Lecce"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "República y restauración borbónica dentro del mismo año."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "authorityCondition": "control disputado",
+      "scopeLabel": "Nápoles · 1799–1799",
+      "note": "Lecce y Gallipoli en 1799: gobierno republicano, reacción realista y restauración borbónica dentro del año. La doble atribución representa la sucesión y el control disputado, no una frontera entre dos mitades fijas.",
+      "sources": [
+        {
+          "title": "Treccani · Lecce",
+          "url": "https://www.treccani.it/enciclopedia/lecce_(Enciclopedia-Italiana)/",
+          "locator": "Lecce, democratizada el 9 de febrero de 1799; la reacción empezó antes de que llegaran las tropas del cardenal Ruffo."
+        },
+        {
+          "title": "Treccani · Repubblica napoletana",
+          "url": "https://www.treccani.it/enciclopedia/repubblica-napoletana-del-1799_(Dizionario-di-Storia)/",
+          "locator": "República de enero a junio de 1799 y restauración borbónica."
+        }
+      ]
+    },
+    {
+      "name": "República Partenopea · Salento en 1799",
+      "corridor": "Revisión de huecos por contraste cartográfico",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1799,
+        "through": 1799
+      },
+      "versions": [
+        {
+          "from": 1799,
+          "ids": [
+            "Gallipoliita",
+            "Lecce"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "República y restauración borbónica dentro del mismo año."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "authorityCondition": "control disputado",
+      "scopeLabel": "República Partenopea · 1799–1799",
+      "note": "Lecce y Gallipoli en 1799: gobierno republicano, reacción realista y restauración borbónica dentro del año. La doble atribución representa la sucesión y el control disputado, no una frontera entre dos mitades fijas.",
+      "sources": [
+        {
+          "title": "Treccani · Lecce",
+          "url": "https://www.treccani.it/enciclopedia/lecce_(Enciclopedia-Italiana)/",
+          "locator": "Lecce, democratizada el 9 de febrero de 1799; la reacción empezó antes de que llegaran las tropas del cardenal Ruffo."
+        },
+        {
+          "title": "Treccani · Repubblica napoletana",
+          "url": "https://www.treccani.it/enciclopedia/repubblica-napoletana-del-1799_(Dizionario-di-Storia)/",
+          "locator": "República de enero a junio de 1799 y restauración borbónica."
+        }
+      ]
+    },
+    {
       "name": "Bosnia · relieve interior",
       "corridor": "Continuidad balcánica medieval",
       "coverage": {
@@ -309765,6 +309841,37 @@
       "scopeLabel": "ulster-este · 1603–1650"
     },
     {
+      "name": "Irlanda · 1539–1540 · revisión Atlántico norte 71",
+      "corridor": "Atlántico norte · Irlanda, Gales, Man, Islandia, Gotland, Finlandia, Laponia, Kola y Groenlandia",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1539,
+        "through": 1540
+      },
+      "versions": [
+        {
+          "from": 1539,
+          "ids": [
+            "Carrickbeg"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Señorío de Irlanda de los reyes de Inglaterra."
+        }
+      ],
+      "note": "Señorío de Irlanda de los reyes de Inglaterra.",
+      "sources": [
+        {
+          "title": "Treccani · Irlanda",
+          "url": "https://www.treccani.it/enciclopedia/irlanda/",
+          "locator": "Provincias de Ulster, Leinster, Connacht, Desmond y Thomond; caballeros normandos en 1170 y reparto de tierras por Enrique II; estatutos de Kilkenny (1367); título de rey de Irlanda (1541); centralismo administrativo desde Jacobo I (1603)."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "ormond · 1539–1540"
+    },
+    {
       "name": "Georgia · 1200–1489 · revisión Oriente Medio 1",
       "corridor": "Oriente Medio y Asia central",
       "color": "#86715d",
@@ -309872,38 +309979,6 @@
       "limitedCore": false,
       "scopeLabel": "abjasia · 1578–1800",
       "authorityCondition": "autonomía tributaria"
-    },
-    {
-      "name": "Imperio otomano · 1799–1799 · revisión Oriente Medio 4",
-      "corridor": "Oriente Medio y Asia central",
-      "color": "#86715d",
-      "coverage": {
-        "from": 1799,
-        "through": 1799
-      },
-      "versions": [
-        {
-          "from": 1799,
-          "ids": [
-            "Gallipoliita",
-            "Lecce"
-          ],
-          "oldIds": [],
-          "borderline": [],
-          "event": "Adjaria y Batumi otomanas."
-        }
-      ],
-      "note": "Adjaria y Batumi otomanas.",
-      "sources": [
-        {
-          "title": "Treccani · Georgia",
-          "url": "https://www.treccani.it/enciclopedia/georgia/",
-          "locator": "Reino de Georgia; división hacia 1490 en Kartli, Kajetia e Imericia y los principados de Mingrelia, Guria y Abjasia; unión de Kartli y Kajetia (1762)."
-        }
-      ],
-      "precision": "regional_approximation",
-      "limitedCore": false,
-      "scopeLabel": "adjara · 1799–1799"
     },
     {
       "name": "Arabia · tribus beduinas · 1200–1800 · revisión Oriente Medio 5",
@@ -312565,38 +312640,6 @@
       "precision": "regional_approximation",
       "limitedCore": false,
       "scopeLabel": "circasia · 1200–1800",
-      "authorityCondition": "autoridad regional"
-    },
-    {
-      "name": "Principados y comunidades circasianas · 1539–1540 · revisión Oriente Medio 53",
-      "corridor": "Oriente Medio y Asia central",
-      "color": "#86715d",
-      "coverage": {
-        "from": 1539,
-        "through": 1540
-      },
-      "versions": [
-        {
-          "from": 1539,
-          "ids": [
-            "Carrickbeg"
-          ],
-          "oldIds": [],
-          "borderline": [],
-          "event": "Costa y montañas de los circasianos y abjasios del norte, sin un Estado común."
-        }
-      ],
-      "note": "Costa y montañas de los circasianos y abjasios del norte, sin un Estado común.",
-      "sources": [
-        {
-          "title": "Treccani · Daghestàn",
-          "url": "https://www.treccani.it/enciclopedia/daghestan/",
-          "locator": "Comunidades montañesas y el shamjalato de los cumucos, sin un Estado unitario."
-        }
-      ],
-      "precision": "regional_approximation",
-      "limitedCore": false,
-      "scopeLabel": "circasia · 1539–1540",
       "authorityCondition": "autoridad regional"
     },
     {
@@ -367403,7 +367446,9 @@
       "Islandia bajo la Corona noruega",
       "Istria veneciana",
       "Moldavia · comarcas meridionales",
-      "Istria bajo administración austríaca"
+      "Istria bajo administración austríaca",
+      "Nápoles · Salento en 1799",
+      "República Partenopea · Salento en 1799"
     ],
     "limitations": [
       "El HTML de referencia sirve para detectar huecos, no como prueba de soberanía ni de fronteras. No se ejecuta su código ni se importan automáticamente sus máscaras.",
@@ -394406,7 +394451,8 @@
       "Irlanda · 1608–1650 · revisión Atlántico norte 67",
       "Condado de Ulster · 1200–1263 · revisión Atlántico norte 68",
       "Ulster gaélico · 1327–1602 · revisión Atlántico norte 69",
-      "Irlanda · 1603–1650 · revisión Atlántico norte 70"
+      "Irlanda · 1603–1650 · revisión Atlántico norte 70",
+      "Irlanda · 1539–1540 · revisión Atlántico norte 71"
     ],
     "limitations": [
       "Solo se colorean los años en que ninguna otra capa del Atlas cubre la celda: la revisión no sustituye a las anteriores.",
@@ -394709,7 +394755,6 @@
         "Buraydah",
         "Buwat",
         "Buzikkala",
-        "Carrickbeg",
         "Chach",
         "Chagai",
         "Chak",
@@ -394840,7 +394885,6 @@
         "Firuzkuh_Afghanistan",
         "Fuman",
         "Gagi",
-        "Gallipoliita",
         "Gamrun",
         "Gandava",
         "Gandzasar",
@@ -395102,7 +395146,6 @@
         "Lash_Joveyn",
         "Lasjerd",
         "Lata_Georgia",
-        "Lecce",
         "Lemberan",
         "Lentekhi",
         "Lesser_Caucasus_Mountains1",
@@ -395622,7 +395665,6 @@
       "Georgia · 1200–1489 · revisión Oriente Medio 1",
       "Principado de Abjasia · 1490–1577 · revisión Oriente Medio 2",
       "Principado de Abjasia · 1578–1800 · revisión Oriente Medio 3",
-      "Imperio otomano · 1799–1799 · revisión Oriente Medio 4",
       "Arabia · tribus beduinas · 1200–1800 · revisión Oriente Medio 5",
       "Atabegato de Azerbaiyán · 1200–1224 · revisión Oriente Medio 6",
       "Imperio corasmio · 1225–1230 · revisión Oriente Medio 7",
@@ -395671,7 +395713,6 @@
       "Kanato de Bujará · 1500–1597 · revisión Oriente Medio 50",
       "Kanato kazajo · 1598–1800 · revisión Oriente Medio 51",
       "Principados y comunidades circasianas · 1200–1800 · revisión Oriente Medio 52",
-      "Principados y comunidades circasianas · 1539–1540 · revisión Oriente Medio 53",
       "Costa de Omán · tribus · 1200–1800 · revisión Oriente Medio 54",
       "Daguestán · poderes locales · 1200–1800 · revisión Oriente Medio 55",
       "Emirato de Derbent · 1200–1238 · revisión Oriente Medio 56",

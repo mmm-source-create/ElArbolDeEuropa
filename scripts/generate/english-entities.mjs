@@ -15,6 +15,7 @@ import {ENGLISH_NAMES,PROFILE_LABELS,translatedProfileText} from '../../src/feat
 import {COMPLETE_ENGLISH_PROFILES} from '../../src/features/english/fullProfiles.js';
 import {escudoDe} from '../../src/content/dinastias/escudos.js';
 import {V6_STORIES} from '../../src/features/english/v6/index.js';
+import {FICHAS_TERRITORIOS} from '../../src/content/territorios/fichas.js';
 import {ENGLISH_TERRITORY_NOTES} from '../../src/features/english/territoryNotes616.js';
 import {ENGLISH_TERRITORY_NOTES_622} from '../../src/features/english/territoryNotes622.js';
 import {ENGLISH_TERRITORY_NOTES_680} from '../../src/evidence/governments680.js';
@@ -25,7 +26,7 @@ import {ENGLISH_UNION_TEXTS} from '../../src/features/english/territoryUnions618
 import {ENGLISH_SUCCESSION_TEXTS as SUCC,ENGLISH_SUCCESSION_MOTIVES,ENGLISH_SUCCESSION_DATE_TYPES} from '../../src/features/english/territorySuccession621.js';
 // 6.0.21: explained successions, succession crises and linked events, translated by hand. A territory
 // shows them only when every text has its English version.
-const RANKS={reino:'kingdom',ducado:'duchy',principado:'principality',condado:'county','señorío':'lordship',archiducado:'archduchy',banato:'banate',imperio:'empire',gobierno:'government',electorado:'electorate',reinado:'kingdom',marquesado:'marquisate',gran_principado:'grand principality',zarato:'tsardom',voivodato:'voivodeship',margraviato:'margraviate',landgraviato:'landgraviate',gran_ducado:'grand duchy'};
+const RANKS={reino:'kingdom',ducado:'duchy',principado:'principality',condado:'county','señorío':'lordship',archiducado:'archduchy',banato:'banate',imperio:'empire',gobierno:'government',electorado:'electorate',reinado:'kingdom',marquesado:'marquisate',gran_principado:'grand principality',zarato:'tsardom',voivodato:'voivodeship',margraviato:'margraviate',landgraviato:'landgraviate',gran_ducado:'grand duchy',ciudad:'city',emirato:'emirate',sultanato:'sultanate',califato:'caliphate',despotado:'despotate',judicado:'judicate',vizcondado:'viscounty',burgraviato:'burgraviate',republica:'republic',estado_pontificio:'papal state',corona_compuesta:'composite crown',union_compuesta:'composite union',territorio_compuesto:'composite territory',grupo_geografico:'geographical group',grupo_historico:'historical group'};
 const personLink=p=>({id:p.id,nombre:names[p.id]||p.nombre,path:translatedEquivalent(`/es/persona/${p.slug}`,'en')||`/es/persona/${p.slug}`});
 const succession=(s,sources)=>{
  if(!s)return null;
@@ -70,10 +71,12 @@ export async function englishEntityPages(people){
  }
  for(const t of ENGLISH_TERRITORIES){
   const source=JSON.parse(await fs.readFile(`public/territorios-meta/${t.es}.json`));
-  const translatedSource=t.translatedSource||{};
+  const ficha=FICHAS_TERRITORIOS[source.nombre];
+  // V12: a reviewed card (src/content/territorios/fichas) carries both languages.
+  const translatedSource={...t.translatedSource,...(ficha?{evolucion:ficha.evolucion}:{})};
   for(const field of ['evolucion','uniones','eventos'])if(source[field]?.length&&!translatedSource[field]?.length&&!(field==='eventos'&&source.eventos.every(e=>SUCC[e.titulo||e.nombre])))throw Error(`Translate new territory section: ${t.key}/${field}`);
   if((source.sucesiones?.relevos?.length||source.sucesiones?.crisis?.length)&&!translatedSource.sucesiones)throw Error(`Translate new succession: ${t.key}`);
-  pages.push({...source,...translatedSource,type:'territory',path:`/en/territory/${t.en}`,esPath:`/es/territorio/${t.es}`,key:source.nombre,clase:source.clase,fuentes:sources(source.fuentes),nombre:entityDisplayName('territory',t.en,entityName(t)),description:entitySummary('territory',t.en,t.summary),resumen:entitySummary('territory',t.en,t.summary),
+  pages.push({...source,...translatedSource,type:'territory',path:`/en/territory/${t.en}`,esPath:`/es/territorio/${t.es}`,key:source.nombre,clase:source.clase,fuentes:sources(source.fuentes),nombre:entityDisplayName('territory',t.en,entityName(t)),description:ficha?.summary||entitySummary('territory',t.en,t.summary),resumen:ficha?.summary||entitySummary('territory',t.en,t.summary),historia:ficha?.history||undefined,
    gobiernos:source.gobiernos.map(g=>government(g,people,t.notes)),personas:source.personas.map(p=>{const translated=people.find(t=>t.id===p.id),summary=translated?.summary||t.people[p.id];if(p.resumen&&!summary)throw Error(`Missing territory biography: ${p.id}`);return {...card(p,people),resumen:summary};}),
    historias:(source.historias||[]).map(englishEntityStory),
    dinastias:source.dinastias.map(key=>({key,name:term(key)})),relacionados:source.relacionados.map(r=>({...r,nombre:term(r.nombre)})),
@@ -85,12 +88,12 @@ export async function englishEntityPages(people){
     titulo:ENGLISH_UNION_TEXTS[u.titulo],resumen:ENGLISH_UNION_TEXTS[u.resumen],instituciones:ENGLISH_UNION_TEXTS[u.instituciones],
     territorios:u.territorios.map(key=>({key,name:PROFILE_LABELS[key]||key})),fuentes:sources(u.fuentes),
     etapas:u.etapas.map(e=>({anio:e.anio,titulo:ENGLISH_UNION_TEXTS[e.titulo],texto:ENGLISH_UNION_TEXTS[e.texto],personas:(e.personas||[]).filter(p=>names[p.id]).map(p=>({id:p.id,nombre:names[p.id],path:translatedEquivalent(`/es/persona/${p.slug}`,'en')||`/es/persona/${p.slug}`}))}))})),
-   evolucion:(source.evolucion||[]).every(e=>ENGLISH_TERRITORY_EVOLUTION[e.texto])?(source.evolucion||[]).map(e=>({anio:e.anio,texto:ENGLISH_TERRITORY_EVOLUTION[e.texto]})):[],
+   evolucion:ficha?ficha.evolucion.map(e=>({anio:e.anio,texto:e.text})):(source.evolucion||[]).every(e=>ENGLISH_TERRITORY_EVOLUTION[e.texto])?(source.evolucion||[]).map(e=>({anio:e.anio,texto:ENGLISH_TERRITORY_EVOLUTION[e.texto]})):[],
    pertenencias:(source.pertenencias||[]).filter(v=>PROFILE_LABELS[v.territorio]).map(v=>({key:v.territorio,name:PROFILE_LABELS[v.territorio],desde:v.desde})),
    componentes:(source.componentes||[]).filter(key=>PROFILE_LABELS[key]).map(key=>({key,name:PROFILE_LABELS[key]})),
    sucesiones:succession(source.sucesiones,sources),
    // 6.0.22: the rank of the territory over time, as on the Spanish page.
-   etapas:(source.etapas||[]).map(e=>({desde:e.desde,clase:RANKS[e.clase]||(()=>{throw Error(`Missing rank: ${e.clase}`);})()})),
+   etapas:(source.etapas||[]).map(e=>({desde:e.desde,hasta:e.hasta,clase:RANKS[e.clase]||(()=>{throw Error(`Missing rank: ${e.clase}`);})()})),
    eventos:(source.eventos||[]).every(e=>SUCC[e.titulo||e.nombre])?(source.eventos||[]).map(e=>({id:e.id,anio:e.anio||e.desde||e.fecha,titulo:SUCC[e.titulo||e.nombre]})):[],
   });
  }

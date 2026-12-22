@@ -294,7 +294,6 @@
       "Buraydah",
       "Buwat",
       "Buzikkala",
-      "Carrickbeg",
       "Chach",
       "Chagai",
       "Chak",
@@ -425,7 +424,6 @@
       "Firuzkuh_Afghanistan",
       "Fuman",
       "Gagi",
-      "Gallipoliita",
       "Gamrun",
       "Gandava",
       "Gandzasar",
@@ -687,7 +685,6 @@
       "Lash_Joveyn",
       "Lasjerd",
       "Lata_Georgia",
-      "Lecce",
       "Lemberan",
       "Lentekhi",
       "Lesser_Caucasus_Mountains1",
@@ -1267,24 +1264,6 @@
       "note": "Abjasia bajo la soberanía otomana.",
       "scopeLabel": "abjasia · 1578–1800",
       "authorityCondition": "autonomía tributaria"
-    },
-    {
-      "name": "Imperio otomano · 1799–1799 · revisión Oriente Medio 4",
-      "identity": "Imperio otomano",
-      "from": 1799,
-      "through": 1799,
-      "ids": [
-        "Gallipoliita",
-        "Lecce"
-      ],
-      "governmentTerritories": [],
-      "sourceKeys": [
-        "georgia"
-      ],
-      "precision": "regional_approximation",
-      "limitedCore": false,
-      "note": "Adjaria y Batumi otomanas.",
-      "scopeLabel": "adjara · 1799–1799"
     },
     {
       "name": "Arabia · tribus beduinas · 1200–1800 · revisión Oriente Medio 5",
@@ -3216,24 +3195,6 @@
       "limitedCore": false,
       "note": "Costa y montañas de los circasianos y abjasios del norte, sin un Estado común.",
       "scopeLabel": "circasia · 1200–1800",
-      "authorityCondition": "autoridad regional"
-    },
-    {
-      "name": "Principados y comunidades circasianas · 1539–1540 · revisión Oriente Medio 53",
-      "identity": "Principados y comunidades circasianas",
-      "from": 1539,
-      "through": 1540,
-      "ids": [
-        "Carrickbeg"
-      ],
-      "governmentTerritories": [],
-      "sourceKeys": [
-        "daghestan"
-      ],
-      "precision": "regional_approximation",
-      "limitedCore": false,
-      "note": "Costa y montañas de los circasianos y abjasios del norte, sin un Estado común.",
-      "scopeLabel": "circasia · 1539–1540",
       "authorityCondition": "autoridad regional"
     },
     {

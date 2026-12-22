@@ -24,7 +24,7 @@ test('fuentes: todas las listas públicas pasan por uniqueSources', () => {
   'src/features/public/ProfileLists.jsx': /uniqueSources\(given\)/,
   'src/features/public/EventPage.jsx': /uniqueSources\(\[data\.fechaFuente/,
   'src/features/public/YearPage.jsx': /uniqueSources\(data\.fuentes\)/,
-  'src/features/public/TerritoryPage.jsx': /uniqueSources\(t\.fuentes\)/,
+  'src/features/public/TerritoryPage.jsx': /<SourcesCard fuentes=\{t\.fuentes\}/,
   'src/features/stories/StoryPage.jsx': /uniqueSources\(data\.fuentes/,
   'src/features/public/PersonPage.jsx': /uniqueSources\(part\.fuentes\)/,
  };
