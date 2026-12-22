@@ -36,9 +36,6 @@ export const MONARCAS_MEDIEVALES = Object.freeze({
   "ALEXANDER2SCOT": {
     "biografia": "Hijo de Guillermo el León. Reinó de 1214 a 1249 y consolidó la frontera anglo-escocesa antes de morir durante una campaña en el oeste."
   },
-  "ALEXANDER3SCOT": {
-    "biografia": "Su muerte accidental en 1286 dejó a la monarquía escocesa sin un heredero adulto directo y abrió la gran crisis sucesoria de finales del siglo XIII."
-  },
   "MAIDNORWAY": {
     "biografia": "Nieta de Alejandro III y heredera reconocida de la corona escocesa. Murió en 1290 durante el viaje hacia Escocia, desencadenando la disputa sucesoria conocida como la Gran Causa."
   },
@@ -148,12 +145,6 @@ export const MONARCAS_MEDIEVALES = Object.freeze({
   },
   "ENRIQ6ING": {
     "resumen": "Rey de Inglaterra durante la pérdida de casi todas las posesiones francesas y el comienzo de las Guerras de las Rosas. Sus crisis políticas y personales debilitaron profundamente a la casa de Lancaster."
-  },
-  "EDUARDO4ING": {
-    "resumen": "Primer rey de la casa de York, alcanzó el trono durante las Guerras de las Rosas. Recuperó la corona tras un breve exilio y estabilizó temporalmente el poder yorkista."
-  },
-  "RICARDO3ING": {
-    "resumen": "Último rey de la casa de York y último monarca inglés muerto en batalla. Su derrota frente a Enrique Tudor en Bosworth en 1485 cerró simbólicamente las Guerras de las Rosas."
   },
   "ENRIQ7ING": {
     "resumen": "Fundador de la dinastía Tudor tras vencer a Ricardo III en Bosworth. Su política matrimonial y financiera consolidó una monarquía que salía de décadas de guerra civil."

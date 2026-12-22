@@ -171,9 +171,6 @@ export const MONARCAS_MODERNOS = Object.freeze({
   "CATHERINE1RUS": {
     "resumen": "Esposa de Pedro el Grande y primera mujer que gobernó Rusia como emperatriz. Su breve reinado aseguró la continuidad política inmediata tras la muerte de Pedro I."
   },
-  "ELIZABETHPETROVNA": {
-    "resumen": "Emperatriz de Rusia e hija de Pedro el Grande. Su reinado consolidó la posición europea del imperio y estuvo marcado por la participación rusa en la Guerra de los Siete Años."
-  },
   "PETER3RUS": {
     "resumen": "Emperador ruso de brevísimo reinado. Su admiración por Federico II alteró la política exterior rusa y su rápida caída abrió el camino al poder de Catalina II."
   },

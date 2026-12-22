@@ -15,9 +15,6 @@ export const PRINCIPADOS_DUCADOS = Object.freeze({
   BOGISLAW14POM: {
     resumen: "Último duque masculino de la casa de los Grifos. Murió sin descendencia en 1637, y la cuestión de su herencia contribuyó a repartir Pomerania entre Suecia y Brandeburgo."
   },
-  WILHELM5CLEVES: {
-    resumen: "Duque de Jülich-Cléveris-Berg, apodado «el Rico», y gobernante de uno de los conjuntos territoriales más importantes del bajo Rin. Su herencia acabaría provocando una crisis internacional cuando su hijo murió sin descendencia."
-  },
   JOHNWILLIAMCLEVES: {
     resumen: "Último duque de Jülich-Cléveris-Berg de su línea. Su muerte sin hijos en 1609 abrió una disputa sucesoria que involucró a Brandeburgo, Palatinado-Neuburg y las grandes potencias vecinas."
   },

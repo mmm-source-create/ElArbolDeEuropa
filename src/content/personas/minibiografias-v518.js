@@ -50,7 +50,6 @@ export const MINIBIOGRAFIAS_V518 = Object.freeze({
   "JUAN2CASIVASA": {"resumen": "Rey de Polonia desde 1648, hermano de Ladislao IV. Su reinado sufrió la rebelión cosaca de Jmelnitski y la invasión sueca conocida como el Diluvio; abdicó en 1668."},
   "MIGUELKORYBUT": {"resumen": "Noble polaco-lituano elegido rey en 1669. Su breve reinado estuvo marcado por las divisiones internas y por la pérdida de Podolia ante los otomanos en 1672."},
   "MUSTAFA1OSM": {"resumen": "Sultán otomano en dos breves períodos, 1617–1618 y 1622–1623. Considerado incapaz de gobernar, fue depuesto en ambas ocasiones."},
-  "MANUEL2PALA": {"resumen": "Emperador bizantino desde 1391. Viajó por Europa occidental buscando ayuda contra los otomanos; la derrota de Bayezid ante Tamerlán en 1402 dio a Constantinopla un respiro."},
   "AMALRIC1JER": {"resumen": "Rey de Jerusalén desde 1163. Intentó varias veces conquistar el Egipto fatimí; su muerte en 1174 coincidió con el ascenso de Saladino."},
   "ISABELLA1JER": {"resumen": "Reina de Jerusalén desde 1190, hija de Amalarico I. Sus sucesivos maridos, Conrado de Montferrato, Enrique de Champaña y Amalarico de Lusignan, gobernaron el reino con ella."},
   "VALDEMAR2DEN": {"resumen": "Rey de Dinamarca desde 1202. Conquistó Estonia en 1219; tras su derrota en Bornhöved (1227) perdió casi todas sus posesiones en el norte de Alemania. Promulgó la ley de Jutlandia."},
