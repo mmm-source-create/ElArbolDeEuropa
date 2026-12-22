@@ -1,0 +1,43 @@
+{
+ "NICHOLAS1RUS": {
+  "gobiernos": [
+   {
+    "territorio": "Rusia",
+    "desde": 1825,
+    "hasta": 1855,
+    "titulo": "Emperador",
+    "clase": "imperio",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Gran Ducado de Finlandia",
+    "desde": 1825,
+    "hasta": 1855,
+    "titulo": "Gran duque",
+    "clase": "gran_ducado",
+    "condicion": "efectivo",
+    "nota": "Gran duque («storfurste», gran príncipe) de Finlandia hasta su muerte. La fuente da las fechas en los calendarios juliano y gregoriano; aquí, en el gregoriano.",
+    "desdeFecha": "1825-12-26",
+    "hastaFecha": "1855-03-02",
+    "calendarioFechas": "gregoriano"
+   },
+   {
+    "territorio": "Polonia",
+    "desde": 1825,
+    "hasta": 1831,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo",
+    "nota": "Sucedió a su hermano Alejandro I como rey de Polonia. La Dieta lo depuso el 25 de enero de 1831, durante el levantamiento de noviembre; Rusia venció a los insurrectos ese mismo año y conservó el país.",
+    "desdeFecha": "1825-12-26",
+    "hastaFecha": "1831-01-25",
+    "calendarioFechas": "gregoriano"
+   }
+  ],
+  "reinos": [
+   "Rusia",
+   "Gran Ducado de Finlandia",
+   "Polonia"
+  ]
+ }
+}
