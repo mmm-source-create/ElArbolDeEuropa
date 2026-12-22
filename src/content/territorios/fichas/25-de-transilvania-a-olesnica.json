@@ -1,0 +1,753 @@
+{
+ "Transilvania habsbúrgica": {
+  "resumen": "Gran región del este del reino de Hungría, hoy en Rumanía, que los Habsburgo gobernaron por separado desde finales del siglo XVII. Conservó su propia asamblea y sus leyes. Húngaros, sículos y sajones compartían el poder, y los campesinos rumanos quedaban fuera.",
+  "summary": "A large region in the east of the kingdom of Hungary, now in Romania, which the Habsburgs governed separately from the end of the 17th century. It kept its own assembly and its laws. Hungarians, Székelys and Saxons shared power, and the Romanian peasants were left out.",
+  "historia": {
+   "origen": "Transilvania fue un principado casi independiente durante los siglos XVI y XVII. Sus príncipes buscaron el equilibrio entre los otomanos y los Habsburgo. La derrota otomana ante Viena en 1683 cambió la situación. La asamblea del país negoció con el emperador y aceptó su autoridad.",
+   "gobierno": "Leopoldo I del Sacro Imperio confirmó en 1691 las leyes, los privilegios y las religiones reconocidas del país. Los otomanos aceptaron la pérdida en la paz de Karlowitz de 1699. Francisco II Rákóczi dirigió después una rebelión contra los Habsburgo. Carlos VI del Sacro Imperio logró que la asamblea aceptara su ley de sucesión.",
+   "desenlace": "María Teresa de Austria llevó a Transilvania el sistema de los soldados de frontera, que mejoró la vida de muchos rumanos. José II del Sacro Imperio suprimió los viejos privilegios. Los campesinos rumanos se rebelaron contra los nobles en tiempos suyos. Su sucesor devolvió los privilegios, y la región siguió separada de Hungría hasta el siglo XIX."
+  },
+  "history": {
+   "origen": "Transylvania was an almost independent principality during the 16th and 17th centuries. Its princes sought a balance between the Ottomans and the Habsburgs. The Ottoman defeat before Vienna in 1683 changed the situation. The country’s assembly negotiated with the emperor and accepted his authority.",
+   "gobierno": "Leopold I of the Holy Roman Empire confirmed the country’s laws, privileges and recognised religions in 1691. The Ottomans accepted the loss in the Peace of Karlowitz of 1699. Francis II Rákóczi later led a rebellion against the Habsburgs. Charles VI of the Holy Roman Empire got the assembly to accept his law of succession.",
+   "desenlace": "Maria Theresa of Austria brought to Transylvania the system of frontier soldiers, which improved the lives of many Romanians. Joseph II of the Holy Roman Empire abolished the old privileges. The Romanian peasants rebelled against the nobles in his time. His successor restored the privileges, and the region remained separate from Hungary until the 19th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1691,
+    "texto": "El emperador Leopoldo I confirma las leyes y las religiones de Transilvania.",
+    "text": "Emperor Leopold I confirms the laws and the religions of Transylvania."
+   },
+   {
+    "anio": 1699,
+    "texto": "Los otomanos reconocen el dominio de los Habsburgo en la paz de Karlowitz.",
+    "text": "The Ottomans recognise the rule of the Habsburgs in the Peace of Karlowitz."
+   },
+   {
+    "anio": 1704,
+    "texto": "Los rebeldes eligen príncipe de Transilvania a Francisco II Rákóczi.",
+    "text": "The rebels elect Francis II Rákóczi as prince of Transylvania."
+   },
+   {
+    "anio": 1721,
+    "texto": "La asamblea acepta la ley que permite heredar a las hijas del emperador.",
+    "text": "The assembly accepts the law that allows the emperor’s daughters to inherit."
+   },
+   {
+    "anio": 1791,
+    "texto": "Los rumanos piden los mismos derechos que los demás, y la asamblea se niega.",
+    "text": "The Romanians ask for the same rights as the others, and the assembly refuses."
+   },
+   {
+    "anio": 1848,
+    "texto": "La revolución une Transilvania a Hungría, pero la unión dura muy poco.",
+    "text": "The revolution unites Transylvania with Hungary, but the union lasts very little."
+   }
+  ]
+ },
+ "Rethel": {
+  "conEnlace": [
+   "CARLOS1GONZAGANEVERS"
+  ],
+  "resumen": "Condado del norte de Francia, en la región de las Ardenas. Tuvo casi siempre los mismos señores que Nevers. Pasó de los condes de Flandes a los duques de Borgoña a finales del siglo XIV. Una rama menor de Borgoña lo gobernó después, y más tarde lo heredaron los Gonzaga.",
+  "summary": "A county in northern France, in the region of the Ardennes. It almost always had the same lords as Nevers. It passed from the counts of Flanders to the dukes of Burgundy at the end of the 14th century. A younger branch of Burgundy then ruled it, and later the Gonzagas inherited it.",
+  "historia": {
+   "origen": "Luis II de Flandes heredó Rethel en 1346, junto con Flandes y Nevers. Su única hija fue Margarita III de Flandes. Ella se casó en 1369 con Felipe II de Borgoña, hermano del rey de Francia. El matrimonio recibió todas las tierras del conde en 1384, y Rethel entró así en los dominios de Borgoña.",
+   "gobierno": "Felipe y Margarita repartieron sus tierras entre sus hijos. Antonio de Borgoña recibió Rethel en 1393. Lo dejó en 1406, cuando obtuvo el ducado de Brabante, y el condado pasó a su hermano Felipe II de Nevers. Este murió en 1415. Su hijo Carlos I de Nevers gobernó casi cincuenta años.",
+   "desenlace": "Juan II de Nevers sucedió a su hermano Carlos en 1464 y murió en 1491. Las hijas y las nietas de la familia llevaron la herencia a otras casas. Los Gonzaga gobernaron Rethel desde el siglo XVI con el título de duques. Carlos Gonzaga fundó la ciudad de Charleville en 1606 y la hizo capital de sus tierras en Francia."
+  },
+  "history": {
+   "origen": "Louis II of Flanders inherited Rethel in 1346, together with Flanders and Nevers. His only daughter was Margaret III of Flanders. In 1369 she married Philip II of Burgundy, brother of the king of France. The couple received all the count’s lands in 1384, and Rethel thus entered the domains of Burgundy.",
+   "gobierno": "Philip and Margaret divided their lands among their sons. Anthony of Burgundy received Rethel in 1393. He left it in 1406, when he obtained the duchy of Brabant, and the county passed to his brother Philip II of Nevers. He died in 1415. His son Charles I of Nevers ruled for almost fifty years.",
+   "desenlace": "John II of Nevers succeeded his brother Charles in 1464 and died in 1491. The daughters and granddaughters of the family took the inheritance to other houses. The Gonzagas ruled Rethel from the 16th century with the title of dukes. Charles Gonzaga founded the town of Charleville in 1606 and made it the capital of his lands in France."
+  },
+  "evolucion": [
+   {
+    "anio": 1346,
+    "texto": "Luis II de Flandes hereda Rethel junto con Flandes y Nevers.",
+    "text": "Louis II of Flanders inherits Rethel together with Flanders and Nevers."
+   },
+   {
+    "anio": 1384,
+    "texto": "Rethel pasa a Margarita III de Flandes y a su marido, el duque de Borgoña.",
+    "text": "Rethel passes to Margaret III of Flanders and her husband, the duke of Burgundy."
+   },
+   {
+    "anio": 1393,
+    "texto": "Antonio de Borgoña recibe el condado en el reparto entre los hermanos.",
+    "text": "Anthony of Burgundy receives the county in the division among the brothers."
+   },
+   {
+    "anio": 1406,
+    "texto": "Felipe II de Nevers sustituye a Antonio y reúne de nuevo Nevers y Rethel.",
+    "text": "Philip II of Nevers replaces Anthony and reunites Nevers and Rethel."
+   },
+   {
+    "anio": 1491,
+    "texto": "Muere Juan II de Nevers, el último conde de la rama de Borgoña.",
+    "text": "John II of Nevers dies, the last count of the branch of Burgundy."
+   },
+   {
+    "anio": 1606,
+    "texto": "Carlos Gonzaga funda Charleville, la nueva capital de sus tierras.",
+    "text": "Charles Gonzaga founds Charleville, the new capital of his lands."
+   }
+  ]
+ },
+ "Ducado de Racibórz": {
+  "resumen": "Ducado de la Alta Silesia, en el curso alto del río Óder, hoy en el sur de Polonia. Fue una de las primeras tierras de los Piastas de Silesia. Los duques de Opava, de la familia Přemysl, lo recibieron en el siglo XIV. Desde entonces dependió de los reyes de Bohemia.",
+  "summary": "A duchy in Upper Silesia, on the upper course of the river Oder, now in southern Poland. It was one of the first lands of the Piasts of Silesia. The dukes of Opava, of the Přemysl family, received it in the 14th century. From then on it depended on the kings of Bohemia.",
+  "historia": {
+   "origen": "Miecislao IV de Polonia recuperó la herencia de su padre en Silesia con la ayuda del emperador. Se repartió el país con su hermano mayor en 1173 y recibió Racibórz. Consiguió también Opole en 1202. Casimiro I de Opole le sucedió en 1211 y gobernó los dos territorios.",
+   "gobierno": "Ladislao de Opole dejó sus tierras a sus cuatro hijos hacia 1281. Miecislao I de Cieszyn y Premislao de Racibórz gobernaron juntos durante unos años. Premislao se quedó solo en Racibórz en 1290, y su hermano se instaló en Cieszyn. El hijo de Premislao fue el último duque de esta rama.",
+   "desenlace": "El rey Juan de Bohemia entregó el ducado a Nicolás II de Opava, casado con una hija de Premislao. Juan I de Opava-Racibórz lo heredó en 1365. La ciudad tuvo duques propios hasta 1532. Después perteneció a los Habsburgo, y Prusia la conquistó en el siglo XVIII."
+  },
+  "history": {
+   "origen": "Mieszko IV of Poland recovered his father’s inheritance in Silesia with the help of the emperor. He divided the country with his elder brother in 1173 and received Racibórz. He also obtained Opole in 1202. Casimir I of Opole succeeded him in 1211 and ruled the two territories.",
+   "gobierno": "Władysław of Opole left his lands to his four sons around 1281. Mieszko I of Cieszyn and Przemysław of Racibórz ruled together for some years. Przemysław remained alone in Racibórz in 1290, and his brother settled in Cieszyn. Przemysław’s son was the last duke of this branch.",
+   "desenlace": "King John of Bohemia gave the duchy to Nicholas II of Opava, who was married to a daughter of Przemysław. John I of Opava-Racibórz inherited it in 1365. The town had its own dukes until 1532. It then belonged to the Habsburgs, and Prussia conquered it in the 18th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1173,
+    "texto": "Miecislao IV de Polonia recibe Racibórz en el reparto con su hermano.",
+    "text": "Mieszko IV of Poland receives Racibórz in the division with his brother."
+   },
+   {
+    "anio": 1202,
+    "texto": "El duque consigue también Opole, que será la capital de la familia.",
+    "text": "The duke also obtains Opole, which will be the capital of the family."
+   },
+   {
+    "anio": 1290,
+    "texto": "Premislao se queda solo en Racibórz, y su hermano gobierna en Cieszyn.",
+    "text": "Przemysław remains alone in Racibórz, and his brother rules in Cieszyn."
+   },
+   {
+    "anio": 1337,
+    "texto": "Nicolás II de Opava recibe el ducado de manos del rey de Bohemia.",
+    "text": "Nicholas II of Opava receives the duchy from the king of Bohemia."
+   },
+   {
+    "anio": 1532,
+    "texto": "La ciudad deja de tener duques propios y pasa a los Habsburgo.",
+    "text": "The town ceases to have its own dukes and passes to the Habsburgs."
+   },
+   {
+    "anio": 1742,
+    "texto": "Prusia se queda con Racibórz y con casi toda Silesia tras la guerra.",
+    "text": "Prussia keeps Racibórz and almost all of Silesia after the war."
+   }
+  ]
+ },
+ "Pomerelia": {
+  "resumen": "Región de la costa del Báltico, al oeste del río Vístula, con capital en Gdańsk. Tuvo duques propios durante el siglo XIII. El último, Mestwin II, la dejó en herencia a la Gran Polonia. La Orden Teutónica se apoderó de ella en 1308 y la separó de Polonia durante siglo y medio.",
+  "summary": "A region on the Baltic coast, west of the river Vistula, with its capital in Gdańsk. It had its own dukes during the 13th century. The last one, Mestwin II, left it to Greater Poland. The Teutonic Order seized it in 1308 and separated it from Poland for a century and a half.",
+  "historia": {
+   "origen": "Mestwin I de Pomerelia gobernaba el país a comienzos del siglo XIII. Los príncipes polacos lo trataban ya como a un igual. Llamó a monjas de Polonia y protegió el monasterio de Oliwa, donde está enterrado. Dejó el poder a su hijo Świętopełk en 1220, y los hijos menores recibieron otras tierras.",
+   "gobierno": "Świętopełk II de Pomerelia luchó varias veces contra la Orden Teutónica, que conquistaba la vecina Prusia. Tuvo que entregar a su hijo como rehén. Mestwin II de Pomerelia se enfrentó después a su hermano y a sus tíos. Los brandeburgueses ocuparon Gdańsk, y él la recuperó en 1272 con ayuda polaca.",
+   "desenlace": "Mestwin II no tenía hijos varones vivos. Nombró heredero en 1282 a Premislao II de Polonia, duque de la Gran Polonia, que gobernó desde 1294. Wenceslao II de Bohemia y Ladislao I de Polonia le siguieron. Los caballeros teutónicos llegaron en 1308 como aliados de Ladislao, pero se quedaron con Gdańsk y con toda la región."
+  },
+  "history": {
+   "origen": "Mestwin I of Pomerelia ruled the country at the beginning of the 13th century. The Polish princes already treated him as an equal. He invited nuns from Poland and protected the monastery of Oliwa, where he is buried. He left power to his son Świętopełk in 1220, and the younger sons received other lands.",
+   "gobierno": "Świętopełk II of Pomerelia fought several times against the Teutonic Order, which was conquering neighbouring Prussia. He had to hand over his son as a hostage. Mestwin II of Pomerelia later confronted his brother and his uncles. The Brandenburgers occupied Gdańsk, and he recovered it in 1272 with Polish help.",
+   "desenlace": "Mestwin II had no living sons. In 1282 he named as his heir Przemysł II of Poland, duke of Greater Poland, who ruled from 1294. Wenceslaus II of Bohemia and Władysław I of Poland followed him. The Teutonic Knights arrived in 1308 as allies of Władysław, but they kept Gdańsk and the whole region."
+  },
+  "evolucion": [
+   {
+    "anio": 1220,
+    "texto": "Muere Mestwin I de Pomerelia, y su hijo Świętopełk recibe el poder.",
+    "text": "Mestwin I of Pomerelia dies, and his son Świętopełk receives power."
+   },
+   {
+    "anio": 1248,
+    "texto": "Świętopełk firma la paz con la Orden Teutónica y recupera a su hijo.",
+    "text": "Świętopełk signs peace with the Teutonic Order and recovers his son."
+   },
+   {
+    "anio": 1272,
+    "texto": "Mestwin II de Pomerelia recupera Gdańsk con la ayuda de los polacos.",
+    "text": "Mestwin II of Pomerelia recovers Gdańsk with the help of the Poles."
+   },
+   {
+    "anio": 1282,
+    "texto": "Mestwin II nombra heredero al duque de la Gran Polonia, su pariente.",
+    "text": "Mestwin II names as his heir the duke of Greater Poland, his relative."
+   },
+   {
+    "anio": 1294,
+    "texto": "Premislao II de Polonia hereda el país a la muerte del último duque.",
+    "text": "Przemysł II of Poland inherits the country on the death of the last duke."
+   },
+   {
+    "anio": 1308,
+    "texto": "La Orden Teutónica se apodera de Gdańsk y mata a muchos habitantes.",
+    "text": "The Teutonic Order seizes Gdańsk and kills many of its inhabitants."
+   }
+  ]
+ },
+ "Ducados de Sieradz y Łęczyca": {
+  "resumen": "Dos ducados vecinos del centro de Polonia, que casi siempre compartieron gobernante. Pertenecieron a los Piastas de Mazovia y de Cuyavia. Ladislao I de Polonia los heredó en 1288 y los usó como base para reunir el país. Quedaron incorporados al reino de Polonia en el siglo XIV.",
+  "summary": "Two neighbouring duchies in central Poland, which almost always shared a ruler. They belonged to the Piasts of Masovia and Kuyavia. Władysław I of Poland inherited them in 1288 and used them as a base to reunite the country. They were incorporated into the kingdom of Poland in the 14th century.",
+  "historia": {
+   "origen": "Polonia se dividió en muchos ducados durante el siglo XII. Conrado I de Mazovia gobernó Sieradz y Łęczyca desde 1202, junto con Mazovia y Cuyavia. Su hijo Boleslao I de Mazovia dirigió Sieradz entre 1233 y 1234. Conrado conservó Łęczyca durante sus luchas por el trono de Cracovia.",
+   "gobierno": "Casimiro I de Cuyavia recibió los dos ducados cuando murió su padre, en 1247. Su hijo mayor, Leszek II de Cracovia, le sucedió en 1267. Leszek consiguió además Cracovia y Sandomierz en 1279. Murió sin hijos en 1288, y su hermanastro Ladislao heredó las tierras del centro del país.",
+   "desenlace": "Ladislao I de Polonia, llamado Łokietek, luchó durante años por el trono. El rey Wenceslao II de Bohemia lo expulsó en 1300 y ocupó sus tierras. Ladislao volvió en 1304 y recuperó Sieradz poco después. Fue coronado rey en Cracovia en 1320, y los dos ducados formaron parte de su reino."
+  },
+  "history": {
+   "origen": "Poland was divided into many duchies during the 12th century. Konrad I of Masovia ruled Sieradz and Łęczyca from 1202, together with Masovia and Kuyavia. His son Bolesław I of Masovia governed Sieradz between 1233 and 1234. Konrad kept Łęczyca during his struggles for the throne of Kraków.",
+   "gobierno": "Casimir I of Kuyavia received the two duchies when his father died in 1247. His eldest son, Leszek II of Kraków, succeeded him in 1267. Leszek also obtained Kraków and Sandomierz in 1279. He died without children in 1288, and his half-brother Władysław inherited the lands in the centre of the country.",
+   "desenlace": "Władysław I of Poland, called Łokietek, fought for the throne for years. King Wenceslaus II of Bohemia drove him out in 1300 and occupied his lands. Władysław returned in 1304 and recovered Sieradz shortly afterwards. He was crowned king in Kraków in 1320, and the two duchies formed part of his kingdom."
+  },
+  "evolucion": [
+   {
+    "anio": 1202,
+    "texto": "Conrado I de Mazovia recibe Sieradz y Łęczyca junto con Mazovia.",
+    "text": "Konrad I of Masovia receives Sieradz and Łęczyca together with Masovia."
+   },
+   {
+    "anio": 1247,
+    "texto": "Casimiro I de Cuyavia hereda los dos ducados a la muerte de su padre.",
+    "text": "Casimir I of Kuyavia inherits the two duchies on his father’s death."
+   },
+   {
+    "anio": 1267,
+    "texto": "Leszek II de Cracovia, hijo mayor de Casimiro, gobierna en los dos ducados.",
+    "text": "Leszek II of Kraków, Casimir’s eldest son, rules in the two duchies."
+   },
+   {
+    "anio": 1288,
+    "texto": "Leszek muere sin hijos, y su hermano Ladislao hereda sus tierras.",
+    "text": "Leszek dies without children, and his brother Władysław inherits his lands."
+   },
+   {
+    "anio": 1300,
+    "texto": "Wenceslao II de Bohemia, coronado rey de Polonia, ocupa los ducados.",
+    "text": "Wenceslaus II of Bohemia, crowned king of Poland, occupies the duchies."
+   },
+   {
+    "anio": 1320,
+    "texto": "Ladislao I de Polonia es coronado rey, y los ducados siguen unidos a él.",
+    "text": "Władysław I of Poland is crowned king, and the duchies remain united to him."
+   }
+  ]
+ },
+ "Ducado de Cuyavia": {
+  "resumen": "Ducado del centro de Polonia, entre los ríos Vístula y Noteć, en una de las llanuras más fértiles del país. Una rama de los Piastas lo gobernó desde el siglo XIII. De ella salieron Ladislao I y Casimiro III, los reyes que reunieron y reforzaron Polonia en el siglo XIV.",
+  "summary": "A duchy in central Poland, between the rivers Vistula and Noteć, in one of the most fertile plains of the country. A branch of the Piasts ruled it from the 13th century. From it came Władysław I and Casimir III, the kings who reunited and strengthened Poland in the 14th century.",
+  "historia": {
+   "origen": "Cuyavia pertenecía a Conrado I de Mazovia a comienzos del siglo XIII. Él llamó a los caballeros teutónicos para defenderse de los prusianos y les dio tierras al norte del ducado. Su hijo Casimiro I de Cuyavia recibió el país hacia 1233 y fundó una rama propia de la familia.",
+   "gobierno": "Las tierras de Casimiro se repartieron en 1267. Ziemomysł de Cuyavia se quedó con el norte y vivió en Inowrocław. Su hermanastro Ladislao recibió el sur, con la ciudad de Brześć. Los hijos de Ziemomysł gobernaron la parte del norte después de él, y su hija Fenena fue reina de Hungría.",
+   "desenlace": "Wenceslao II de Bohemia expulsó a Ladislao en 1300, pero este volvió cuatro años después. Ladislao I de Polonia fue coronado rey en 1320. La Orden Teutónica atacó Cuyavia muchas veces. Los polacos ganaron la batalla de Płowce en 1331, y los caballeros ocuparon el país un año más tarde."
+  },
+  "history": {
+   "origen": "Kuyavia belonged to Konrad I of Masovia at the beginning of the 13th century. He called in the Teutonic Knights to defend himself against the Prussians and gave them lands to the north of the duchy. His son Casimir I of Kuyavia received the country around 1233 and founded his own branch of the family.",
+   "gobierno": "Casimir’s lands were divided in 1267. Ziemomysł of Kuyavia kept the north and lived in Inowrocław. His half-brother Władysław received the south, with the town of Brześć. Ziemomysł’s sons ruled the northern part after him, and his daughter Fenenna was queen of Hungary.",
+   "desenlace": "Wenceslaus II of Bohemia drove out Władysław in 1300, but he returned four years later. Władysław I of Poland was crowned king in 1320. The Teutonic Order attacked Kuyavia many times. The Poles won the Battle of Płowce in 1331, and the knights occupied the country a year later."
+  },
+  "evolucion": [
+   {
+    "anio": 1233,
+    "texto": "Casimiro I de Cuyavia recibe el ducado en vida de su padre, Conrado.",
+    "text": "Casimir I of Kuyavia receives the duchy during the life of his father, Konrad."
+   },
+   {
+    "anio": 1267,
+    "texto": "El ducado se divide entre dos de los hijos de Casimiro, al norte y al sur.",
+    "text": "The duchy is divided between two of Casimir’s sons, north and south."
+   },
+   {
+    "anio": 1287,
+    "texto": "Muere Ziemomysł de Cuyavia, y sus hijos heredan la parte del norte.",
+    "text": "Ziemomysł of Kuyavia dies, and his sons inherit the northern part."
+   },
+   {
+    "anio": 1300,
+    "texto": "Wenceslao II de Bohemia ocupa el país y expulsa a Ladislao Łokietek.",
+    "text": "Wenceslaus II of Bohemia occupies the country and drives out Władysław Łokietek."
+   },
+   {
+    "anio": 1331,
+    "texto": "Los polacos vencen a la Orden Teutónica en la batalla de Płowce.",
+    "text": "The Poles defeat the Teutonic Order at the Battle of Płowce."
+   },
+   {
+    "anio": 1332,
+    "texto": "La Orden Teutónica ocupa las ciudades de Brześć y de Inowrocław.",
+    "text": "The Teutonic Order occupies the towns of Brześć and Inowrocław."
+   }
+  ]
+ },
+ "Brunswick-Luneburgo": {
+  "resumen": "Ducado del norte de Alemania, creado en 1235 para la familia de los Güelfos. Reunió las tierras que les quedaron después de la caída de Enrique el León. La familia lo dividió pronto en dos partes, Brunswick y Luneburgo. De sus ramas descienden los reyes de Gran Bretaña desde 1714.",
+  "summary": "A duchy in northern Germany, created in 1235 for the Guelph family. It brought together the lands they had left after the fall of Henry the Lion. It was soon divided into two parts, Brunswick and Lüneburg. The kings of Great Britain from 1714 descend from its branches.",
+  "historia": {
+   "origen": "Enrique el León, duque de Sajonia y de Baviera, perdió sus ducados en 1180. El emperador solo le dejó las tierras heredadas de su familia. Brunswick era la ciudad más importante. Sus tres hijos se las repartieron, y su nieto Otón las reunió de nuevo.",
+   "gobierno": "Otón I de Brunswick-Luneburgo entregó sus tierras al emperador Federico II en 1235. El emperador se las devolvió convertidas en un ducado que podían heredar sus hijos. La paz entre las dos familias quedó sellada así. Otón, conocido como el Niño, gobernó hasta 1252.",
+   "desenlace": "Alberto I de Brunswick y Juan de Brunswick-Luneburgo sucedieron a su padre. Los dos hermanos se repartieron el ducado entre 1267 y 1269. Alberto se quedó con Brunswick y Juan con Luneburgo. La familia volvió a dividirse muchas veces, pero todos sus miembros conservaron el título común de duques."
+  },
+  "history": {
+   "origen": "Henry the Lion, duke of Saxony and Bavaria, lost his duchies in 1180. The emperor left him only the lands inherited from his family. Brunswick was the most important town. His three sons divided them, and his grandson Otto reunited them.",
+   "gobierno": "Otto I of Brunswick-Lüneburg handed his lands to Emperor Frederick II in 1235. The emperor returned them turned into a duchy that his sons could inherit. Peace between the two families was thus sealed. Otto, known as the Child, ruled until 1252.",
+   "desenlace": "Albert I of Brunswick and John of Brunswick-Lüneburg succeeded their father. The two brothers divided the duchy between 1267 and 1269. Albert kept Brunswick and John kept Lüneburg. The family divided again many times, but all its members kept the common title of dukes."
+  },
+  "evolucion": [
+   {
+    "anio": 1180,
+    "texto": "Enrique el León pierde sus ducados y conserva solo las tierras familiares.",
+    "text": "Henry the Lion loses his duchies and keeps only the family lands."
+   },
+   {
+    "anio": 1235,
+    "texto": "El emperador Federico II crea el ducado para Otón, nieto de Enrique.",
+    "text": "Emperor Frederick II creates the duchy for Otto, grandson of Henry."
+   },
+   {
+    "anio": 1252,
+    "texto": "Muere Otón I de Brunswick-Luneburgo, y sus hijos heredan el ducado.",
+    "text": "Otto I of Brunswick-Lüneburg dies, and his sons inherit the duchy."
+   },
+   {
+    "anio": 1269,
+    "texto": "Alberto y Juan terminan el reparto del ducado entre Brunswick y Luneburgo.",
+    "text": "Albert and John complete the division of the duchy between Brunswick and Lüneburg."
+   }
+  ],
+  "sinEnlace": [
+   "León"
+  ]
+ },
+ "Principado de Brunswick-Wolfenbüttel": {
+  "conEnlace": [
+   "FRED2PRUSSIA"
+  ],
+  "resumen": "Principado de los Güelfos en el norte de Alemania. Sus duques vivieron en Wolfenbüttel, porque la rica ciudad de Brunswick no los obedecía. Crearon allí una de las bibliotecas más famosas de Europa. Varios de ellos fueron generales del rey de Prusia en el siglo XVIII.",
+  "summary": "A principality of the Guelphs in northern Germany. Its dukes lived in Wolfenbüttel, because the rich city of Brunswick did not obey them. They created one of the most famous libraries in Europe there. Several of them were generals of the king of Prussia in the 18th century.",
+  "historia": {
+   "origen": "Los descendientes de Alberto I de Brunswick se repartieron sus tierras varias veces. La residencia pasó de Brunswick a Wolfenbüttel a comienzos del siglo XIV. Enrique el Clemente y Bernardo I de Brunswick-Luneburgo gobernaron juntos desde 1400. Un nuevo reparto dejó el país a Guillermo I de Brunswick-Luneburgo en 1428.",
+   "gobierno": "El duque Julio introdujo la religión luterana desde 1568 y organizó el gobierno. Su familia se extinguió en 1634, durante la guerra de los Treinta Años. Augusto el Joven recibió entonces el principado. Reparó los daños de la guerra y reunió en Wolfenbüttel una enorme biblioteca, que todavía existe.",
+   "desenlace": "Las tropas del duque sometieron la ciudad de Brunswick en 1671. Carlos I de Brunswick-Wolfenbüttel trasladó allí la corte en 1753. Estaba casado con una hermana de Federico II de Prusia. Su hijo Carlos Guillermo Fernando de Brunswick mandó el ejército prusiano y murió en 1806, herido en la guerra contra Napoleón."
+  },
+  "history": {
+   "origen": "The descendants of Albert I of Brunswick divided their lands several times. The residence moved from Brunswick to Wolfenbüttel at the beginning of the 14th century. Henry the Mild and Bernard I of Brunswick-Lüneburg ruled together from 1400. A new division left the country to William I of Brunswick-Lüneburg in 1428.",
+   "gobierno": "Duke Julius introduced the Lutheran religion from 1568 and organised the government. His family died out in 1634, during the Thirty Years’ War. Augustus the Younger then received the principality. He repaired the damage of the war and gathered an enormous library in Wolfenbüttel, which still exists.",
+   "desenlace": "The duke’s troops subdued the city of Brunswick in 1671. Charles I, Duke of Brunswick-Wolfenbüttel moved the court there in 1753. He was married to a sister of Frederick II of Prussia. His son Charles William Ferdinand, Duke of Brunswick commanded the Prussian army and died in 1806, wounded in the war against Napoleon."
+  },
+  "evolucion": [
+   {
+    "anio": 1308,
+    "texto": "Los duques dejan Brunswick y se instalan en el castillo de Wolfenbüttel.",
+    "text": "The dukes leave Brunswick and settle in the castle of Wolfenbüttel."
+   },
+   {
+    "anio": 1428,
+    "texto": "Los Güelfos reparten de nuevo sus tierras entre Wolfenbüttel y Luneburgo.",
+    "text": "The Guelphs again divide their lands between Wolfenbüttel and Lüneburg."
+   },
+   {
+    "anio": 1568,
+    "texto": "El duque Julio empieza a gobernar e introduce la religión luterana.",
+    "text": "Duke Julius begins to rule and introduces the Lutheran religion."
+   },
+   {
+    "anio": 1634,
+    "texto": "Se extingue la familia de los duques, y otra rama recibe el principado.",
+    "text": "The family of the dukes dies out, and another branch receives the principality."
+   },
+   {
+    "anio": 1671,
+    "texto": "El duque conquista la ciudad de Brunswick y acaba con su independencia.",
+    "text": "The duke conquers the city of Brunswick and ends its independence."
+   },
+   {
+    "anio": 1753,
+    "texto": "La corte deja Wolfenbüttel después de cuatro siglos y vuelve a Brunswick.",
+    "text": "The court leaves Wolfenbüttel after four centuries and returns to Brunswick."
+   },
+   {
+    "anio": 1806,
+    "texto": "Muere el duque Carlos Guillermo Fernando, y Napoleón ocupa el país.",
+    "text": "Duke Charles William Ferdinand dies, and Napoleon occupies the country."
+   }
+  ]
+ },
+ "Principado de Calenberg": {
+  "resumen": "Principado de los Güelfos en el norte de Alemania, a orillas del río Leine. Tomó el nombre de un castillo cercano a Hannover. Jorge de Brunswick-Luneburgo trasladó la corte a esta ciudad en 1636. De este pequeño Estado nació el electorado de Hannover, cuyos príncipes llegaron al trono británico.",
+  "summary": "A principality of the Guelphs in northern Germany, on the banks of the river Leine. It took its name from a castle near Hanover. George of Brunswick-Lüneburg moved the court to this city in 1636. From this small state was born the electorate of Hanover, whose princes reached the British throne.",
+  "historia": {
+   "origen": "Calenberg formó parte de las tierras de los duques de Brunswick desde el siglo XIII. Guillermo el Joven dividió sus dominios a finales del siglo XV. Su hijo Erico recibió Calenberg y Gotinga. El hijo de Erico murió sin herederos en 1584, y el país volvió a los duques de Wolfenbüttel.",
+   "gobierno": "Los duques de Wolfenbüttel se extinguieron en 1634. Las demás ramas de la familia se repartieron sus tierras, y Jorge de Brunswick-Lüneburg obtuvo Calenberg. Era un militar que había luchado con el emperador y con los suecos. Eligió Hannover como residencia y murió en 1641.",
+   "desenlace": "Sus hijos le sucedieron uno detrás de otro. Cristián Luis de Brunswick-Luneburgo gobernó hasta 1648 y se marchó a Celle. Jorge Guillermo de Brunswick-Lüneburg hizo lo mismo en 1665. El hermano menor, Ernesto Augusto, consiguió el título de elector en 1692. Desde entonces el Estado se conoció como Hannover."
+  },
+  "history": {
+   "origen": "Calenberg formed part of the lands of the dukes of Brunswick from the 13th century. William the Younger divided his domains at the end of the 15th century. His son Eric received Calenberg and Göttingen. Eric’s son died without heirs in 1584, and the country returned to the dukes of Wolfenbüttel.",
+   "gobierno": "The dukes of Wolfenbüttel died out in 1634. The other branches of the family divided their lands, and George of Brunswick-Lüneburg obtained Calenberg. He was a soldier who had fought with the emperor and with the Swedes. He chose Hanover as his residence and died in 1641.",
+   "desenlace": "His sons succeeded him one after another. Christian Louis of Brunswick-Lüneburg ruled until 1648 and left for Celle. George William of Brunswick-Lüneburg did the same in 1665. The youngest brother, Ernest Augustus, obtained the title of elector in 1692. From then on the state was known as Hanover."
+  },
+  "evolucion": [
+   {
+    "anio": 1495,
+    "texto": "El duque Guillermo divide sus tierras, y su hijo Erico recibe Calenberg.",
+    "text": "Duke William divides his lands, and his son Eric receives Calenberg."
+   },
+   {
+    "anio": 1584,
+    "texto": "La rama de Calenberg se extingue, y Wolfenbüttel hereda el principado.",
+    "text": "The branch of Calenberg dies out, and Wolfenbüttel inherits the principality."
+   },
+   {
+    "anio": 1636,
+    "texto": "Jorge de Brunswick-Lüneburg gobierna Calenberg y elige Hannover para vivir.",
+    "text": "George of Brunswick-Lüneburg rules Calenberg and chooses Hanover to live in."
+   },
+   {
+    "anio": 1648,
+    "texto": "Cristián Luis se marcha a Celle, y su hermano Jorge Guillermo le sucede.",
+    "text": "Christian Louis leaves for Celle, and his brother George William succeeds him."
+   },
+   {
+    "anio": 1692,
+    "texto": "Ernesto Augusto recibe el título de elector, y nace el Estado de Hannover.",
+    "text": "Ernest Augustus receives the title of elector, and the state of Hanover is born."
+   }
+  ]
+ },
+ "Évreux": {
+  "conEnlace": [
+   "FEL4FRA",
+   "FEL2FRA",
+   "CARLOS5FRA",
+   "CARLOS3NAVAR"
+  ],
+  "resumen": "Condado de Normandía, al oeste de París. El rey Felipe IV de Francia se lo dio a su hermano menor, Luis de Évreux. El hijo de Luis se casó con la heredera de Navarra, y sus descendientes reinaron en Pamplona durante un siglo. El condado volvió a la corona francesa en 1404.",
+  "summary": "A county in Normandy, west of Paris. King Philip IV of France gave it to his younger brother, Louis of Évreux. Louis’s son married the heiress of Navarre, and his descendants reigned in Pamplona for a century. The county returned to the French crown in 1404.",
+  "historia": {
+   "origen": "Évreux era ya una ciudad importante en época romana. Los normandos la saquearon en el siglo IX. Sus primeros condes fueron parientes de los duques de Normandía. El condado pasó en 1118 a los señores de Montfort. Felipe II de Francia lo consiguió hacia 1200, cuando luchaba contra los reyes ingleses.",
+   "gobierno": "Luis de Évreux, hijo de Felipe III de Francia, recibió el condado y fundó una rama de la casa real. Su hijo Felipe le sucedió en 1319. Se casó con Juana II de Navarra y se convirtió en Felipe III de Navarra. El matrimonio unió las tierras de Normandía con el pequeño reino de los Pirineos.",
+   "desenlace": "Carlos II de Navarra se sirvió de sus castillos normandos para enfrentarse a los reyes de Francia. Se alió con los ingleses durante la guerra de los Cien Años. El rey Carlos V ocupó sus tierras en 1378. Carlos III de Navarra renunció al condado en 1404. Los duques de Bouillon lo tuvieron desde el siglo XVII."
+  },
+  "history": {
+   "origen": "Évreux was already an important town in Roman times. The Normans sacked it in the 9th century. Its first counts were relatives of the dukes of Normandy. The county passed in 1118 to the lords of Montfort. Philip II of France obtained it around 1200, when he was fighting the English kings.",
+   "gobierno": "Louis of Évreux, son of Philip III of France, received the county and founded a branch of the royal house. His son Philip succeeded him in 1319. He married Joan II of Navarre and became Philip III of Navarre. The marriage united the lands of Normandy with the small kingdom of the Pyrenees.",
+   "desenlace": "Charles II of Navarre used his Norman castles to confront the kings of France. He allied himself with the English during the Hundred Years’ War. King Charles V occupied his lands in 1378. Charles III of Navarre gave up the county in 1404. The dukes of Bouillon held it from the 17th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1118,
+    "texto": "El condado pasa a los señores de Montfort, una familia cercana a París.",
+    "text": "The county passes to the lords of Montfort, a family from near Paris."
+   },
+   {
+    "anio": 1200,
+    "texto": "El rey Felipe II de Francia une Évreux a las tierras de la corona.",
+    "text": "King Philip II of France joins Évreux to the lands of the crown."
+   },
+   {
+    "anio": 1319,
+    "texto": "Muere Luis de Évreux, y lo hereda su hijo, futuro rey de Navarra.",
+    "text": "Louis of Évreux dies, and his son, the future king of Navarre, inherits it."
+   },
+   {
+    "anio": 1378,
+    "texto": "Carlos V de Francia ocupa las tierras normandas de Carlos II de Navarra.",
+    "text": "Charles V of France occupies the Norman lands of Charles II of Navarre."
+   },
+   {
+    "anio": 1404,
+    "texto": "Carlos III de Navarra cede el condado al rey de Francia.",
+    "text": "Charles III of Navarre cedes the county to the king of France."
+   },
+   {
+    "anio": 1642,
+    "texto": "Luis XIII cede Évreux al duque de Bouillon a cambio de Sedán.",
+    "text": "Louis XIII cedes Évreux to the duke of Bouillon in exchange for Sedan."
+   }
+  ]
+ },
+ "Kartli-Kajetia": {
+  "conEnlace": [
+   "CATHERINE2RUS",
+   "ALEXANDER1RUS"
+  ],
+  "resumen": "Reino del este de Georgia, con capital en Tiflis. Heraclio II unió en 1762 los reinos de Kartli y de Kajetia, que llevaban tres siglos separados. Buscó la protección de Rusia frente a persas y otomanos. Rusia no evitó el saqueo de la capital y suprimió el reino en 1801.",
+  "summary": "A kingdom in eastern Georgia, with its capital in Tbilisi. In 1762 Heraclius II united the kingdoms of Kartli and Kakheti, which had been separate for three centuries. He sought the protection of Russia against Persians and Ottomans. Russia did not prevent the sack of the capital and abolished the kingdom in 1801.",
+  "historia": {
+   "origen": "El reino medieval de Georgia se rompió en varios Estados durante el siglo XV. Kartli y Kajetia quedaron en el este y dependieron de Persia. Teimuraz II de Georgia y su hijo Heraclio ayudaron al sah persa en sus guerras. Recibieron a cambio los dos tronos en 1744, el padre en Kartli y el hijo en Kajetia.",
+   "gobierno": "Heraclio II de Georgia heredó Kartli en 1762 y formó un solo reino. Limitó el poder de los nobles y mejoró la situación de los campesinos. Firmó en 1783 el tratado de Gueórguievsk con Catalina II de Rusia. El rey conservaba el trono, pero dejaba la política exterior en manos rusas.",
+   "desenlace": "El sah de Persia atacó en 1795 y destruyó Tiflis. Los rusos no llegaron a tiempo para defenderla. Jorge XII de Kartli-Kajetia sucedió a su padre en 1798 y pidió una unión más estrecha con Rusia. Murió dos años después. El zar Alejandro I suprimió el reino en 1801 y envió un gobernador ruso."
+  },
+  "history": {
+   "origen": "The medieval kingdom of Georgia broke into several states during the 15th century. Kartli and Kakheti remained in the east and depended on Persia. Teimuraz II of Georgia and his son Heraclius helped the Persian shah in his wars. In return they received the two thrones in 1744, the father in Kartli and the son in Kakheti.",
+   "gobierno": "Heraclius II of Georgia inherited Kartli in 1762 and formed a single kingdom. He limited the power of the nobles and improved the situation of the peasants. In 1783 he signed the Treaty of Georgievsk with Catherine II of Russia. The king kept the throne, but left foreign policy in Russian hands.",
+   "desenlace": "The shah of Persia attacked in 1795 and destroyed Tbilisi. The Russians did not arrive in time to defend it. George XII of Kartli-Kakheti succeeded his father in 1798 and asked for a closer union with Russia. He died two years later. Tsar Alexander I abolished the kingdom in 1801 and sent a Russian governor."
+  },
+  "evolucion": [
+   {
+    "anio": 1744,
+    "texto": "Teimuraz II de Georgia recibe Kartli, y su hijo Heraclio recibe Kajetia.",
+    "text": "Teimuraz II of Georgia receives Kartli, and his son Heraclius receives Kakheti."
+   },
+   {
+    "anio": 1762,
+    "texto": "Heraclio II de Georgia une los dos reinos cuando muere su padre.",
+    "text": "Heraclius II of Georgia unites the two kingdoms when his father dies."
+   },
+   {
+    "anio": 1783,
+    "texto": "El tratado de Gueórguievsk pone el reino bajo la protección de Rusia.",
+    "text": "The Treaty of Georgievsk places the kingdom under the protection of Russia."
+   },
+   {
+    "anio": 1795,
+    "texto": "El ejército del sah de Persia vence a Heraclio y destruye Tiflis.",
+    "text": "The army of the shah of Persia defeats Heraclius and destroys Tbilisi."
+   },
+   {
+    "anio": 1798,
+    "texto": "Jorge XII de Kartli-Kajetia, el último rey, sucede a su padre.",
+    "text": "George XII of Kartli-Kakheti, the last king, succeeds his father."
+   },
+   {
+    "anio": 1801,
+    "texto": "El zar Alejandro I suprime el reino y une el país al Imperio ruso.",
+    "text": "Tsar Alexander I abolishes the kingdom and joins the country to the Russian Empire."
+   }
+  ]
+ },
+ "Ducado de Świdnica": {
+  "conEnlace": [
+   "CARLOS4",
+   "ANASWI"
+  ],
+  "resumen": "Ducado de Silesia, al pie de los montes Sudetes, hoy en el suroeste de Polonia. Fue el último de la región que aceptó la autoridad de los reyes de Bohemia. Su heredera, Ana, se casó con el emperador Carlos IV en 1353. El ducado se unió a Bohemia en 1392.",
+  "summary": "A duchy in Silesia, at the foot of the Sudetes mountains, now in south-western Poland. It was the last in the region to accept the authority of the kings of Bohemia. Its heiress, Anne, married Emperor Charles IV in 1353. The duchy was joined to Bohemia in 1392.",
+  "historia": {
+   "origen": "Bolko I de Świdnica, un duque de la familia de los Piastas, recibió la ciudad en el reparto de una herencia hacia 1290. Construyó muchos castillos para protegerse del rey de Bohemia. Vivió en uno de ellos, el de Książ. Puso sus tierras bajo la protección del papa en 1298 y fundó varios conventos.",
+   "gobierno": "Bernardo de Świdnica sucedió a su padre y se casó con una hija del rey de Polonia. Su hijo Bolko II de Świdnica gobernó desde 1326, al principio junto a su hermano Enrique II de Świdnica. Los demás duques de Silesia obedecían ya al rey de Bohemia. Bolko se negó y resistió un ataque en 1345.",
+   "desenlace": "El emperador Carlos IV prefirió negociar. Se casó en 1353 con Ana, la sobrina y heredera de Bolko, que no tenía hijos. El duque recibió a cambio la Baja Lusacia en 1364. Murió en 1368, y su viuda, Inés de Austria, gobernó hasta su muerte. El ducado pasó entonces al rey de Bohemia."
+  },
+  "history": {
+   "origen": "Bolko I of Świdnica, a duke of the Piast family, received the town in the division of an inheritance around 1290. He built many castles to protect himself from the king of Bohemia. He lived in one of them, that of Książ. He placed his lands under the protection of the pope in 1298 and founded several convents.",
+   "gobierno": "Bernard of Świdnica succeeded his father and married a daughter of the king of Poland. His son Bolko II of Świdnica ruled from 1326, at first together with his brother Henry II of Świdnica. The other dukes of Silesia already obeyed the king of Bohemia. Bolko refused and resisted an attack in 1345.",
+   "desenlace": "Emperor Charles IV preferred to negotiate. In 1353 he married Anne, the niece and heiress of Bolko, who had no children. In return the duke received Lower Lusatia in 1364. He died in 1368, and his widow, Agnes of Austria, ruled until her death. The duchy then passed to the king of Bohemia."
+  },
+  "evolucion": [
+   {
+    "anio": 1290,
+    "texto": "Bolko I recibe Świdnica en el reparto de la herencia de un primo.",
+    "text": "Bolko I receives Świdnica in the division of a cousin’s inheritance."
+   },
+   {
+    "anio": 1298,
+    "texto": "Bolko pone su ducado bajo la protección del papa contra Bohemia.",
+    "text": "Bolko places his duchy under the protection of the pope against Bohemia."
+   },
+   {
+    "anio": 1326,
+    "texto": "Bolko II de Świdnica sucede a su padre junto con su hermano Enrique.",
+    "text": "Bolko II of Świdnica succeeds his father together with his brother Henry."
+   },
+   {
+    "anio": 1345,
+    "texto": "El rey de Bohemia ataca Świdnica, pero no consigue tomar la ciudad.",
+    "text": "The king of Bohemia attacks Świdnica, but does not manage to take the town."
+   },
+   {
+    "anio": 1353,
+    "texto": "Ana, la heredera del ducado, se casa con el emperador Carlos IV.",
+    "text": "Anne, the heiress of the duchy, marries Emperor Charles IV."
+   },
+   {
+    "anio": 1392,
+    "texto": "Muere la viuda de Bolko II, y el ducado queda unido a Bohemia.",
+    "text": "The widow of Bolko II dies, and the duchy is joined to Bohemia."
+   }
+  ]
+ },
+ "Ducado de Jawor": {
+  "conEnlace": [
+   "CARLOS4",
+   "ANASWI"
+  ],
+  "resumen": "Pequeño ducado de Silesia, entre Legnica y los montes de Bohemia. Fue la primera tierra que gobernó Bolko I de Świdnica. Tuvo duque propio durante la primera mitad del siglo XIV y se unió después a Świdnica. Los reyes de Bohemia recibieron los dos ducados juntos en 1392.",
+  "summary": "A small duchy in Silesia, between Legnica and the mountains of Bohemia. It was the first land ruled by Bolko I of Świdnica. It had its own duke for the first half of the 14th century and was later joined to Świdnica. The kings of Bohemia received the two duchies together in 1392.",
+  "historia": {
+   "origen": "Boleslao II de Legnica murió en 1278 y dejó varios hijos. Enrique, el mayor, se quedó con Legnica. Bolko I de Świdnica recibió Jawor y añadió más tarde las tierras de la montaña, cuando murió otro hermano. La herencia de un primo le dio Świdnica y otras ciudades hacia 1290.",
+   "gobierno": "Los hijos de Bolko se repartieron el país después de su muerte. Enrique gobernó en Jawor, y Bernardo en Świdnica. Enrique de Jawor se negó, igual que su sobrino, a obedecer al rey Juan de Bohemia. Los dos firmaron un acuerdo en 1345 para que uno heredara las tierras del otro.",
+   "desenlace": "Bolko II de Świdnica recibió Jawor en 1346 y volvió a unir los ducados de la familia. Su sobrina Ana se casó con el emperador Carlos IV. El acuerdo de boda decía que la viuda de Bolko gobernaría hasta su muerte. Así ocurrió entre 1368 y 1392, y Jawor pasó después a los reyes de Bohemia."
+  },
+  "history": {
+   "origen": "Bolesław II of Legnica died in 1278 and left several sons. Henry, the eldest, kept Legnica. Bolko I of Świdnica received Jawor and later added the mountain lands, when another brother died. The inheritance of a cousin gave him Świdnica and other towns around 1290.",
+   "gobierno": "Bolko’s sons divided the country after his death. Henry ruled in Jawor, and Bernard in Świdnica. Henry of Jawor, like his nephew, refused to obey King John of Bohemia. The two signed an agreement in 1345 so that one would inherit the lands of the other.",
+   "desenlace": "Bolko II of Świdnica received Jawor in 1346 and reunited the duchies of the family. His niece Anne married Emperor Charles IV. The marriage agreement said that Bolko’s widow would rule until her death. This is what happened between 1368 and 1392, and Jawor then passed to the kings of Bohemia."
+  },
+  "evolucion": [
+   {
+    "anio": 1278,
+    "texto": "Bolko I de Świdnica recibe Jawor a la muerte de su padre, Boleslao.",
+    "text": "Bolko I of Świdnica receives Jawor on the death of his father, Bolesław."
+   },
+   {
+    "anio": 1301,
+    "texto": "Muere Bolko I, y su hijo Enrique será el duque de Jawor.",
+    "text": "Bolko I dies, and his son Henry will be the duke of Jawor."
+   },
+   {
+    "anio": 1345,
+    "texto": "Enrique de Jawor y su sobrino Bolko II acuerdan heredarse el uno al otro.",
+    "text": "Henry of Jawor and his nephew Bolko II agree to inherit from each other."
+   },
+   {
+    "anio": 1346,
+    "texto": "Bolko II de Świdnica hereda Jawor y reúne las tierras de la familia.",
+    "text": "Bolko II of Świdnica inherits Jawor and reunites the lands of the family."
+   },
+   {
+    "anio": 1392,
+    "texto": "Jawor y Świdnica pasan juntos a los reyes de Bohemia.",
+    "text": "Jawor and Świdnica pass together to the kings of Bohemia."
+   }
+  ],
+  "sinEnlace": [
+   "Boleslao",
+   "Bolesław"
+  ]
+ },
+ "Ducado de Legnica": {
+  "resumen": "Ducado de la Baja Silesia, gobernado por una rama de los Piastas desde 1248 hasta 1675. Fue la última familia que quedó de los antiguos reyes de Polonia. Sus duques dependieron de Bohemia desde el siglo XIV. Adoptaron la religión luterana y fundaron allí una universidad que duró pocos años.",
+  "summary": "A duchy in Lower Silesia, ruled by a branch of the Piasts from 1248 to 1675. It was the last surviving family of the ancient kings of Poland. Its dukes depended on Bohemia from the 14th century. They adopted the Lutheran religion and founded a university there that lasted a few years.",
+  "historia": {
+   "origen": "Los mongoles vencieron al duque Enrique II de Silesia cerca de Legnica en 1241, y él murió en la batalla. Sus hijos se repartieron el país. Boleslao II de Legnica se quedó con esta parte en 1248. Hizo de la ciudad su capital, le dio el derecho alemán y llamó a muchos colonos de Alemania.",
+   "gobierno": "Enrique V de Legnica sucedió a su padre en 1278 y consiguió además Wrocław. Su hijo Boleslao III de Legnica se declaró vasallo del rey de Bohemia. La familia se dividió entre Legnica y Brzeg. La rama mayor se extinguió a comienzos del siglo XV, y los duques de Brzeg heredaron la ciudad.",
+   "desenlace": "Federico II de Legnica introdujo la Reforma en 1523 y abrió una universidad protestante en 1526. Firmó un pacto de herencia con los príncipes de Brandeburgo en 1537, pero Fernando I lo anuló. El último duque murió en 1675, y los Habsburgo ocuparon sus tierras. Prusia usó aquel pacto para reclamar Silesia en 1740."
+  },
+  "history": {
+   "origen": "The Mongols defeated Duke Henry II of Silesia near Legnica in 1241, and he died in the battle. His sons divided the country. Bolesław II of Legnica kept this part in 1248. He made the town his capital, gave it German law and invited many settlers from Germany.",
+   "gobierno": "Henry V of Legnica succeeded his father in 1278 and also obtained Wrocław. His son Bolesław III of Legnica declared himself a vassal of the king of Bohemia. The family was divided between Legnica and Brzeg. The elder branch died out at the beginning of the 15th century, and the dukes of Brzeg inherited the town.",
+   "desenlace": "Frederick II of Legnica introduced the Reformation in 1523 and opened a Protestant university in 1526. He signed an inheritance pact with the princes of Brandenburg in 1537, but Ferdinand I annulled it. The last duke died in 1675, and the Habsburgs occupied his lands. Prussia used that pact to claim Silesia in 1740."
+  },
+  "evolucion": [
+   {
+    "anio": 1248,
+    "texto": "Boleslao II de Legnica recibe el ducado en el reparto con sus hermanos.",
+    "text": "Bolesław II of Legnica receives the duchy in the division with his brothers."
+   },
+   {
+    "anio": 1252,
+    "texto": "Legnica se convierte en la capital del duque y recibe el derecho alemán.",
+    "text": "Legnica becomes the duke’s capital and receives German law."
+   },
+   {
+    "anio": 1278,
+    "texto": "Enrique V de Legnica sucede a su padre, y sus hermanos reciben otras tierras.",
+    "text": "Henry V of Legnica succeeds his father, and his brothers receive other lands."
+   },
+   {
+    "anio": 1526,
+    "texto": "El duque Federico II abre una universidad protestante en la ciudad.",
+    "text": "Duke Frederick II opens a Protestant university in the town."
+   },
+   {
+    "anio": 1537,
+    "texto": "El duque firma un pacto de herencia con los príncipes de Brandeburgo.",
+    "text": "The duke signs an inheritance pact with the princes of Brandenburg."
+   },
+   {
+    "anio": 1675,
+    "texto": "Muere el último Piasta de Silesia, y los Habsburgo ocupan el ducado.",
+    "text": "The last Piast of Silesia dies, and the Habsburgs occupy the duchy."
+   }
+  ]
+ },
+ "Brzeg": {
+  "resumen": "Ducado de Silesia, a orillas del río Óder, entre Wrocław y Opole. Lo gobernó una rama de los Piastas de Legnica. Luis I de Brzeg fue el gran protector del arte y de la historia de su familia. Jorge II de Brzeg convirtió la ciudad en un centro de cultura protestante en el siglo XVI.",
+  "summary": "A duchy in Silesia, on the banks of the river Oder, between Wrocław and Opole. It was ruled by a branch of the Piasts of Legnica. Louis I of Brzeg was the great patron of the art and history of his family. George II of Brzeg turned the town into a centre of Protestant culture in the 16th century.",
+  "historia": {
+   "origen": "Los tres hijos de Enrique V de Legnica se repartieron su herencia en 1311. Boleslao III de Legnica eligió Brzeg, y consiguió después también Legnica. Se hizo vasallo del rey de Bohemia. Sus hijos volvieron a dividir las tierras, y Luis I de Brzeg fundó la rama de los duques de esta ciudad.",
+   "gobierno": "Luis mandó escribir en 1353 un famoso libro con dibujos sobre la vida de santa Eduvigis, antepasada de los Piastas. Murió en 1398. Sus descendientes heredaron Legnica en el siglo XV. Federico II de Legnica gobernó los dos ducados desde 1521, y sus hijos los separaron otra vez.",
+   "desenlace": "Jorge II de Brzeg gobernó desde 1547 hasta 1586. Amplió el castillo renacentista, reunió una biblioteca y abrió un famoso colegio en 1569. Defendió a los protestantes de Silesia ante los Habsburgo. La familia se extinguió en 1675. Prusia conquistó la ciudad en 1741."
+  },
+  "history": {
+   "origen": "The three sons of Henry V of Legnica divided his inheritance in 1311. Bolesław III of Legnica chose Brzeg, and later also obtained Legnica. He became a vassal of the king of Bohemia. His sons divided the lands again, and Louis I of Brzeg founded the branch of the dukes of this town.",
+   "gobierno": "In 1353 Louis commissioned a famous illustrated book on the life of Saint Hedwig, an ancestor of the Piasts. He died in 1398. His descendants inherited Legnica in the 15th century. Frederick II of Legnica ruled the two duchies from 1521, and his sons separated them again.",
+   "desenlace": "George II of Brzeg ruled from 1547 to 1586. He enlarged the Renaissance castle, gathered a library and opened a famous school in 1569. He defended the Protestants of Silesia before the Habsburgs. The family died out in 1675. Prussia conquered the town in 1741."
+  },
+  "evolucion": [
+   {
+    "anio": 1311,
+    "texto": "Boleslao III de Legnica elige Brzeg en el reparto con sus hermanos.",
+    "text": "Bolesław III of Legnica chooses Brzeg in the division with his brothers."
+   },
+   {
+    "anio": 1353,
+    "texto": "Luis I de Brzeg encarga un libro con dibujos sobre santa Eduvigis.",
+    "text": "Louis I of Brzeg commissions an illustrated book on Saint Hedwig."
+   },
+   {
+    "anio": 1398,
+    "texto": "Muere Luis I de Brzeg después de unos cuarenta años de gobierno.",
+    "text": "Louis I of Brzeg dies after about forty years of rule."
+   },
+   {
+    "anio": 1547,
+    "texto": "Jorge II de Brzeg hereda el ducado, y su hermano recibe Legnica.",
+    "text": "George II of Brzeg inherits the duchy, and his brother receives Legnica."
+   },
+   {
+    "anio": 1569,
+    "texto": "Jorge II abre en la ciudad un colegio que será famoso en toda Silesia.",
+    "text": "George II opens a school in the town that will be famous throughout Silesia."
+   },
+   {
+    "anio": 1675,
+    "texto": "Se extingue la familia de los duques, y Brzeg pasa a los Habsburgo.",
+    "text": "The family of the dukes dies out, and Brzeg passes to the Habsburgs."
+   }
+  ]
+ },
+ "Ducado de Oleśnica": {
+  "resumen": "Ducado de Silesia, al noreste de Wrocław. Nació de la división de las tierras de los duques de Głogów en 1312. Conrado I de Oleśnica fundó una familia en la que casi todos los hombres se llamaron Conrado. Se extinguió en 1492, y el ducado pasó a otras familias de príncipes.",
+  "summary": "A duchy in Silesia, north-east of Wrocław. It was born from the division of the lands of the dukes of Głogów in 1312. Konrad I of Oleśnica founded a family in which almost all the men were called Konrad. It died out in 1492, and the duchy passed to other princely families.",
+  "historia": {
+   "origen": "Enrique III de Głogów murió en 1309 y dejó muchos hijos y muchas tierras. Los hermanos hicieron el reparto en 1312. Boleslao de Oleśnica recibió esta ciudad y una parte de la Gran Polonia, que perdió muy pronto. Murió joven y sin hijos hacia 1321.",
+   "gobierno": "Conrado I de Oleśnica heredó las tierras de su hermano. Aceptó la autoridad del rey Juan de Bohemia, como casi todos los duques de Silesia. Se casó con una princesa de la Alta Silesia, y su familia consiguió la ciudad de Koźle. Gobernó cuarenta y cinco años y murió en 1366.",
+   "desenlace": "Los cinco bisnietos de Conrado se llamaron todos Conrado. El mayor fue obispo de Wrocław desde 1417 y dirigió la defensa de Silesia contra los husitas. El último duque murió en 1492 sin hijos. Los Poděbrady, descendientes de un rey de Bohemia, recibieron el ducado. Los duques de Wurtemberg lo heredaron después."
+  },
+  "history": {
+   "origen": "Henry III of Głogów died in 1309 and left many sons and many lands. The brothers made the division in 1312. Bolko of Oleśnica received this town and a part of Greater Poland, which he very soon lost. He died young and without children around 1321.",
+   "gobierno": "Konrad I of Oleśnica inherited his brother’s lands. He accepted the authority of King John of Bohemia, like almost all the dukes of Silesia. He married a princess from Upper Silesia, and his family obtained the town of Koźle. He ruled for forty-five years and died in 1366.",
+   "desenlace": "Konrad’s five great-grandsons were all called Konrad. The eldest was bishop of Wrocław from 1417 and led the defence of Silesia against the Hussites. The last duke died in 1492 without children. The Poděbradys, descendants of a king of Bohemia, received the duchy. The dukes of Württemberg inherited it later."
+  },
+  "evolucion": [
+   {
+    "anio": 1312,
+    "texto": "Los hijos del duque de Głogów se reparten sus tierras, y nace Oleśnica.",
+    "text": "The sons of the duke of Głogów divide his lands, and Oleśnica is born."
+   },
+   {
+    "anio": 1321,
+    "texto": "Conrado I de Oleśnica hereda el ducado de su hermano Boleslao.",
+    "text": "Konrad I of Oleśnica inherits the duchy from his brother Bolko."
+   },
+   {
+    "anio": 1366,
+    "texto": "Muere Conrado I de Oleśnica después de cuarenta y cinco años de gobierno.",
+    "text": "Konrad I of Oleśnica dies after forty-five years of rule."
+   },
+   {
+    "anio": 1417,
+    "texto": "Un duque de Oleśnica, también llamado Conrado, es obispo de Wrocław.",
+    "text": "A duke of Oleśnica, also called Konrad, becomes bishop of Wrocław."
+   },
+   {
+    "anio": 1492,
+    "texto": "Se extingue la familia, y los Poděbrady reciben después el ducado.",
+    "text": "The family dies out, and the Poděbradys later receive the duchy."
+   }
+  ],
+  "sinEnlace": [
+   "Boleslao",
+   "Bolesław"
+  ]
+ }
+}
