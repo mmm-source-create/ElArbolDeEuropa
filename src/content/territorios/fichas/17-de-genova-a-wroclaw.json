@@ -1,0 +1,717 @@
+{
+ "Génova": {
+  "resumen": "República marítima del noroeste de Italia, gobernada desde la Edad Media por sus grandes familias. Sus barcos comerciaron por todo el Mediterráneo y compitieron con Pisa y Venecia. Los dogos la dirigieron desde 1339. Napoleón acabó con la república aristocrática en 1797, y el Congreso de Viena entregó la ciudad a los Saboya.",
+  "summary": "A maritime republic in north-western Italy, governed from the Middle Ages by its great families. Its ships traded across the Mediterranean and competed with Pisa and Venice. Doges led it from 1339. Napoleon put an end to the aristocratic republic in 1797, and the Congress of Vienna gave the city to the House of Savoy.",
+  "historia": {
+   "origen": "Génova ya era un puerto activo en el siglo V a. C. y fue aliada de Roma. En la Edad Media dependió de los bizantinos, los lombardos y los francos. Los piratas sarracenos la saquearon en el siglo X. Los vecinos consiguieron en 958 que se reconocieran sus costumbres. La ciudad participó en la primera cruzada y ganó puestos comerciales en Oriente.",
+   "gobierno": "Los genoveses derrotaron a Pisa en la batalla naval de Meloria, en 1284, y a los venecianos en 1298. Las familias Doria, Spinola, Fieschi y Grimaldi se disputaron el gobierno. Un movimiento contra los nobles hizo dogo vitalicio a Simone Boccanegra en 1339. La república se puso varias veces bajo la protección de Milán o de Francia. Perdió la guerra de Chioggia contra Venecia en 1381.",
+   "desenlace": "El almirante Andrea Doria se pasó al bando de Carlos V en 1528 y dio a la ciudad una nueva constitución, con dogos elegidos cada dos años. Córcega se rebeló en 1729, y Génova la cedió a Francia en 1768. La república aristocrática cayó en 1797 por la presión de Napoleón. Francia se anexionó después la ciudad, y los Saboya la ocuparon a comienzos de 1815."
+  },
+  "history": {
+   "origen": "Genoa was already an active port in the 5th century BC and was an ally of Rome. In the Middle Ages it depended on the Byzantines, the Lombards and the Franks. Saracen pirates sacked it in the 10th century. In 958 the townspeople had their customs recognised. The city took part in the First Crusade and gained trading posts in the East.",
+   "gobierno": "The Genoese defeated Pisa in the naval battle of Meloria, in 1284, and the Venetians in 1298. The Doria, Spinola, Fieschi and Grimaldi families fought over the government. A movement against the nobles made Simone Boccanegra doge for life in 1339. The republic placed itself several times under the protection of Milan or France. It failed to defeat Venice in the War of Chioggia, which ended in 1381.",
+   "desenlace": "Admiral Andrea Doria went over to the side of Charles V in 1528 and gave the city a new constitution, with doges elected every two years. Corsica rebelled in 1729, and Genoa ceded it to France in 1768. The aristocratic republic fell in 1797 under pressure from Napoleon. France later annexed the city, and the House of Savoy occupied it early in 1815."
+  },
+  "evolucion": [
+   {
+    "anio": 958,
+    "texto": "Los genoveses consiguen que se reconozcan sus costumbres y sus bienes.",
+    "text": "The Genoese have their customs and property recognised."
+   },
+   {
+    "anio": 1284,
+    "texto": "La flota genovesa derrota a la de Pisa en la batalla de Meloria.",
+    "text": "The Genoese fleet defeats that of Pisa at the Battle of Meloria."
+   },
+   {
+    "anio": 1339,
+    "texto": "Simone Boccanegra se convierte en el primer dogo, con un cargo para toda la vida.",
+    "text": "Simone Boccanegra becomes the first doge, holding office for life."
+   },
+   {
+    "anio": 1381,
+    "texto": "La paz de Turín pone fin a la guerra de Chioggia contra Venecia.",
+    "text": "The Peace of Turin ends the War of Chioggia against Venice."
+   },
+   {
+    "anio": 1528,
+    "texto": "Andrea Doria se une a Carlos V y la república recibe una nueva constitución.",
+    "text": "Andrea Doria joins Charles V and the republic receives a new constitution."
+   },
+   {
+    "anio": 1768,
+    "texto": "Génova cede a Francia la isla de Córcega, que llevaba décadas en rebelión.",
+    "text": "Genoa cedes to France the island of Corsica, in rebellion for decades."
+   },
+   {
+    "anio": 1797,
+    "texto": "La república aristocrática termina bajo la presión de Napoleón.",
+    "text": "The aristocratic republic ends under pressure from Napoleon."
+   },
+   {
+    "anio": 1815,
+    "texto": "Los Saboya ocupan la ciudad por decisión del Congreso de Viena.",
+    "text": "The House of Savoy occupies the city by decision of the Congress of Vienna."
+   }
+  ]
+ },
+ "Siena": {
+  "resumen": "República del sur de Toscana y gran rival de Florencia. Sus banqueros trabajaron en media Europa, y un gobierno de nueve ciudadanos le dio su época más próspera. La familia Petrucci dominó la ciudad entre 1487 y 1523. Siena se rindió a las tropas imperiales en 1555 y pasó después a los Médici.",
+  "summary": "A republic in southern Tuscany and the great rival of Florence. Its bankers worked across much of Europe, and a government of nine citizens gave it its most prosperous age. The Petrucci family dominated the city between 1487 and 1523. Siena surrendered to imperial troops in 1555 and later passed to the Medici.",
+  "historia": {
+   "origen": "Siena fue una colonia romana. Su posición en alto la convirtió en un refugio durante las invasiones. Los obispos ganaron poder frente a los condes en el siglo XI, y los vecinos se lo quitaron después a los obispos. Los primeros cónsules aparecen en 1147. Un magistrado llamado podestá ocupó su lugar desde 1199.",
+   "gobierno": "La ciudad apoyó al emperador Federico II y a los gibelinos. Los sieneses vencieron a Florencia en Montaperti, en 1260, pero fueron derrotados nueve años después. El gobierno de los Nueve duró desde 1287 hasta 1355 y se llevó bien con Florencia. La peste de 1348 golpeó la ciudad. Después se sucedieron muchos gobiernos, y Siena se entregó en 1399 a Gian Galeazzo Visconti durante unos años.",
+   "desenlace": "Pandolfo Petrucci volvió del destierro en 1487 y se hizo el verdadero dueño de la ciudad. Sus sucesores fueron expulsados en 1523. Carlos V envió una guarnición en 1530, y los sieneses la echaron en 1552 con la ayuda de Francia. El asedio, el hambre y la peste los obligaron a rendirse en 1555. Felipe II de España cedió Siena a Cosimo I de Médici."
+  },
+  "history": {
+   "origen": "Siena was a Roman colony. Its high position made it a refuge during the invasions. The bishops gained power over the counts in the 11th century, and the townspeople later took it from the bishops. The first consuls appear in 1147. A magistrate called the podestà took their place from 1199.",
+   "gobierno": "The city supported Emperor Frederick II and the Ghibellines. The Sienese defeated Florence at Montaperti, in 1260, but were beaten nine years later. The government of the Nine lasted from 1287 to 1355 and was on good terms with Florence. The plague of 1348 struck the city. Many governments followed, and in 1399 Siena gave itself to Gian Galeazzo Visconti for a few years.",
+   "desenlace": "Pandolfo Petrucci returned from exile in 1487 and became the real master of the city. His successors were expelled in 1523. Charles V sent a garrison in 1530, and the Sienese drove it out in 1552 with the help of France. Siege, hunger and plague forced them to surrender in 1555. Philip II of Spain ceded Siena to Cosimo I de’ Medici."
+  },
+  "evolucion": [
+   {
+    "anio": 1147,
+    "texto": "Aparecen los primeros cónsules, que sustituyen al obispo en el gobierno.",
+    "text": "The first consuls appear, replacing the bishop in government."
+   },
+   {
+    "anio": 1260,
+    "texto": "Los sieneses vencen a Florencia en la batalla de Montaperti.",
+    "text": "The Sienese defeat Florence at the Battle of Montaperti."
+   },
+   {
+    "anio": 1287,
+    "texto": "Empieza el gobierno de los Nueve, la época más próspera de la ciudad.",
+    "text": "The government of the Nine begins, the most prosperous age of the city."
+   },
+   {
+    "anio": 1355,
+    "texto": "Una rebelión de nobles y artesanos derriba el gobierno de los Nueve.",
+    "text": "A rebellion of nobles and craftsmen brings down the government of the Nine."
+   },
+   {
+    "anio": 1399,
+    "texto": "Siena se entrega a Gian Galeazzo Visconti para defenderse de Florencia.",
+    "text": "Siena gives itself to Gian Galeazzo Visconti to defend itself against Florence."
+   },
+   {
+    "anio": 1487,
+    "texto": "Pandolfo Petrucci vuelve del destierro y empieza a dominar la ciudad.",
+    "text": "Pandolfo Petrucci returns from exile and begins to dominate the city."
+   },
+   {
+    "anio": 1552,
+    "texto": "Los sieneses expulsan a la guarnición de Carlos V y se alían con Francia.",
+    "text": "The Sienese expel the garrison of Charles V and ally with France."
+   },
+   {
+    "anio": 1555,
+    "texto": "La ciudad se rinde después de un largo asedio y pierde su independencia.",
+    "text": "The city surrenders after a long siege and loses its independence."
+   }
+  ]
+ },
+ "Forlì": {
+  "resumen": "Señorío de una ciudad de Romaña, en el norte de Italia. La familia Ordelaffi la gobernó durante casi dos siglos, en lucha con los papas. Sixto IV la entregó en 1480 a Girolamo Riario, y su viuda, Catalina Sforza, la defendió después. César Borja la conquistó en 1500, y quedó unida a los Estados Pontificios.",
+  "summary": "The lordship of a city in Romagna, in northern Italy. The Ordelaffi family ruled it for almost two centuries, in conflict with the popes. In 1480 Sixtus IV gave it to Girolamo Riario, and his widow, Caterina Sforza, later defended it. Cesare Borgia conquered it in 1500, and it was then joined to the Papal States.",
+  "historia": {
+   "origen": "La ciudad nació como un mercado romano, llamado Forum Livii. Durante la Alta Edad Media compartió la historia del territorio bizantino de Rávena. Los vecinos formaron un gobierno propio en el siglo XI. Lucharon a menudo con las ciudades cercanas, sobre todo con Faenza en el siglo XII.",
+   "gobierno": "La familia Ordelaffi se hizo con el poder y lo mantuvo durante casi dos siglos, aunque los papas reclamaban la ciudad. El papa Sixto IV la dio en 1480 a Girolamo Riario, que ya era señor de Imola. Girolamo murió en 1488. Su viuda, Catalina Sforza, gobernó las dos ciudades junto a su hijo Ottaviano Riario.",
+   "desenlace": "César Borja, hijo del papa Alejandro VI, quiso formar un estado propio en Romaña. Tomó Imola a finales de 1499 y Forlì en 1500. Su poder se hundió pocos años después. La ciudad no volvió a sus antiguos señores, sino que pasó a depender directamente de los papas."
+  },
+  "history": {
+   "origen": "The city began as a Roman market, called Forum Livii. During the early Middle Ages it shared the history of the Byzantine territory of Ravenna. The townspeople formed their own government in the 11th century. They often fought the neighbouring cities, above all Faenza in the 12th century.",
+   "gobierno": "The Ordelaffi family took power and kept it for almost two centuries, although the popes claimed the city. In 1480 Pope Sixtus IV gave it to Girolamo Riario, who was already lord of Imola. Girolamo died in 1488. His widow, Caterina Sforza, governed the two cities together with her son Ottaviano Riario.",
+   "desenlace": "Cesare Borgia, son of Pope Alexander VI, wanted to form a state of his own in Romagna. He took Imola at the end of 1499 and Forlì in 1500. His power collapsed a few years later. The city did not return to its former lords but came to depend directly on the popes."
+  },
+  "evolucion": [
+   {
+    "anio": 1480,
+    "texto": "El papa Sixto IV entrega Forlì a Girolamo Riario, señor de Imola.",
+    "text": "Pope Sixtus IV gives Forlì to Girolamo Riario, lord of Imola."
+   },
+   {
+    "anio": 1488,
+    "texto": "Muere Girolamo Riario, y su viuda, Catalina Sforza, toma el gobierno.",
+    "text": "Girolamo Riario dies, and his widow, Caterina Sforza, takes over the government."
+   },
+   {
+    "anio": 1500,
+    "texto": "César Borja conquista la ciudad y acaba con el gobierno de los Riario.",
+    "text": "Cesare Borgia conquers the city and ends the rule of the Riario family."
+   },
+   {
+    "anio": 1503,
+    "texto": "El poder de César Borja se hunde, y Forlì pasa a depender de los papas.",
+    "text": "The power of Cesare Borgia collapses, and Forlì comes to depend on the popes."
+   }
+  ],
+  "conEnlace": [
+   "PAPA_SIXTO4",
+   "CESARBORJA"
+  ]
+ },
+ "Imola": {
+  "resumen": "Señorío de una ciudad situada entre Bolonia y Romaña. Los papas reclamaban su dominio, pero la gobernaron varias familias desde finales del siglo XIII. Los Alidosi fueron sus señores hasta 1424. Girolamo Riario y Catalina Sforza la recibieron después de los Sforza de Milán. César Borja la conquistó en 1499.",
+  "summary": "The lordship of a city between Bologna and Romagna. The popes claimed it, but several families ruled it from the end of the 13th century. The Alidosi were its lords until 1424. Girolamo Riario and Caterina Sforza later received it from the Sforza of Milan. Cesare Borgia conquered it in 1499.",
+  "historia": {
+   "origen": "Los romanos fundaron aquí una ciudad llamada Forum Cornelii. Fue una fortaleza de la frontera lombarda en el siglo VIII. Los reyes francos la dieron a la Iglesia, y la gobernaron los obispos. Los vecinos se libraron de su autoridad en 1084 y formaron un gobierno propio.",
+   "gobierno": "La familia Pagani dominó la ciudad a finales del siglo XIII, y los Alidosi entre 1341 y 1424. Filippo Maria Visconti, duque de Milán, la tuvo durante dos años. Los Manfredi de Faenza llegaron en 1438, y Galeazzo Maria Sforza la consiguió en 1473. El matrimonio de Catalina Sforza con Girolamo Riario puso la ciudad en manos de este.",
+   "desenlace": "Girolamo Riario gobernó Imola y Forlì hasta su muerte, en 1488. Catalina Sforza dirigió después las dos ciudades. César Borja tomó Imola en diciembre de 1499. Cuando su poder se hundió, los papas la gobernaron directamente y desapareció el señorío."
+  },
+  "history": {
+   "origen": "The Romans founded a city here called Forum Cornelii. It was a fortress on the Lombard border in the 8th century. The Frankish kings gave it to the Church, and the bishops governed it. In 1084 the townspeople freed themselves from their authority and formed their own government.",
+   "gobierno": "The Pagani family dominated the city at the end of the 13th century, and the Alidosi between 1341 and 1424. Filippo Maria Visconti, duke of Milan, held it for two years. The Manfredi of Faenza arrived in 1438, and Galeazzo Maria Sforza obtained it in 1473. The marriage of Caterina Sforza to Girolamo Riario placed the city in his hands.",
+   "desenlace": "Girolamo Riario ruled Imola and Forlì until his death, in 1488. Caterina Sforza then led the two cities. Cesare Borgia took Imola in December 1499. When his power collapsed, the popes governed it directly and the lordship disappeared."
+  },
+  "evolucion": [
+   {
+    "anio": 1084,
+    "texto": "Los vecinos se libran de la autoridad del obispo y forman su gobierno.",
+    "text": "The townspeople free themselves from the bishop and form their own government."
+   },
+   {
+    "anio": 1341,
+    "texto": "La familia Alidosi se hace con el señorío y lo mantiene hasta 1424.",
+    "text": "The Alidosi family takes the lordship and keeps it until 1424."
+   },
+   {
+    "anio": 1438,
+    "texto": "Los Manfredi, señores de Faenza, consiguen el dominio de la ciudad.",
+    "text": "The Manfredi, lords of Faenza, gain control of the city."
+   },
+   {
+    "anio": 1473,
+    "texto": "Galeazzo Maria Sforza obtiene Imola, que pasa a Girolamo Riario.",
+    "text": "Galeazzo Maria Sforza obtains Imola, which passes to Girolamo Riario."
+   },
+   {
+    "anio": 1488,
+    "texto": "Muere Girolamo Riario, y Catalina Sforza gobierna Imola y Forlì.",
+    "text": "Girolamo Riario dies, and Caterina Sforza governs Imola and Forlì."
+   },
+   {
+    "anio": 1499,
+    "texto": "César Borja conquista la ciudad en el mes de diciembre.",
+    "text": "Cesare Borgia conquers the city in the month of December."
+   }
+  ],
+  "conEnlace": [
+   "CESARBORJA"
+  ]
+ },
+ "Orange": {
+  "resumen": "Pequeño principado del sur de Francia, junto al Ródano, que dio nombre a la dinastía de los Países Bajos. Perteneció a las familias de Baux y de Chalon. Guillermo de Orange lo heredó en 1544, y sus descendientes conservaron el título. Luis XIV ocupó la ciudad varias veces, y Francia se quedó con ella en 1713.",
+  "summary": "A small principality in southern France, near the Rhône, that gave its name to the dynasty of the Netherlands. It belonged to the families of Baux and Chalon. William of Orange inherited it in 1544, and his descendants kept the title. Louis XIV occupied the city several times, and France kept it in 1713.",
+  "historia": {
+   "origen": "Orange fue una colonia romana, y todavía conserva su teatro y su arco. Después perteneció a los burgundios y a los francos, y más tarde al reino de Arlés. Sus señores fueron primero condes y usaron el título de príncipes en el siglo XII. La familia de Baux heredó el dominio en 1174.",
+   "gobierno": "Los vecinos se rebelaron contra sus señores en 1247 y obtuvieron privilegios en 1262. La ciudad tuvo una universidad desde 1365. El principado pasó de los Baux a la familia de Chalon. La herencia de Filiberto de Chalon lo llevó a la casa de Nassau. Guillermo de Orange, el jefe de la rebelión de los Países Bajos, fue su príncipe desde 1544.",
+   "desenlace": "Las guerras de religión causaron graves daños en la ciudad. Mauricio de Orange la convirtió en una fortaleza en 1622. Luis XIV la ocupó y mandó derribar sus defensas entre 1660 y 1673. El principado pasó definitivamente a la corona francesa en 1713. Los Nassau siguieron usando el título, y por eso los reyes de los Países Bajos son de la casa de Orange."
+  },
+  "history": {
+   "origen": "Orange was a Roman colony, and it still keeps its theatre and its arch. It then belonged to the Burgundians and the Franks, and later to the kingdom of Arles. Its lords were first counts and used the title of prince in the 12th century. The family of Baux inherited the lordship in 1174.",
+   "gobierno": "The townspeople rebelled against their lords in 1247 and obtained privileges in 1262. The city had a university from 1365. The principality passed from the Baux to the family of Chalon. The inheritance of Philibert of Chalon brought it to the House of Nassau. William of Orange, leader of the revolt of the Netherlands, was its prince from 1544.",
+   "desenlace": "The wars of religion caused serious damage in the city. Maurice of Orange turned it into a fortress in 1622. Louis XIV occupied it and had its defences torn down between 1660 and 1673. The principality passed for good to the French crown in 1713. The Nassau family went on using the title, and that is why the kings of the Netherlands belong to the House of Orange."
+  },
+  "evolucion": [
+   {
+    "anio": 1174,
+    "texto": "El señorío pasa de la familia Adhémar a la familia de Baux.",
+    "text": "The lordship passes from the Adhémar family to the family of Baux."
+   },
+   {
+    "anio": 1262,
+    "texto": "Los vecinos obtienen privilegios para su gobierno municipal.",
+    "text": "The townspeople obtain privileges for their town government."
+   },
+   {
+    "anio": 1365,
+    "texto": "Se funda la universidad de Orange, que da prestigio a la pequeña ciudad.",
+    "text": "The university of Orange is founded and brings prestige to the small city."
+   },
+   {
+    "anio": 1544,
+    "texto": "Guillermo de Orange, de la casa de Nassau, hereda el principado.",
+    "text": "William of Orange, of the House of Nassau, inherits the principality."
+   },
+   {
+    "anio": 1622,
+    "texto": "Mauricio de Orange convierte la ciudad en una plaza fortificada.",
+    "text": "Maurice of Orange turns the city into a fortified town."
+   },
+   {
+    "anio": 1673,
+    "texto": "Las tropas de Luis XIV terminan de derribar las defensas de la ciudad.",
+    "text": "The troops of Louis XIV finish tearing down the defences of the city."
+   },
+   {
+    "anio": 1713,
+    "texto": "Orange pasa definitivamente a los dominios de la corona francesa.",
+    "text": "Orange passes for good into the domains of the French crown."
+   }
+  ],
+  "conEnlace": [
+   "WILLIAMSILENT"
+  ]
+ },
+ "Judicado de Arborea": {
+  "resumen": "El último de los cuatro reinos medievales de Cerdeña, llamados judicados, con capital en Oristán. Sus gobernantes tenían el título de juez. Mariano IV de Arborea y su hija Eleonora de Arborea lucharon contra los reyes de Aragón por el dominio de la isla. El judicado terminó a comienzos del siglo XV.",
+  "summary": "The last of the four medieval kingdoms of Sardinia, called judicates, with its capital at Oristano. Its rulers had the title of judge. Marianus IV of Arborea and his daughter Eleanor of Arborea fought the kings of Aragon for control of the island. The judicate ended at the beginning of the 15th century.",
+  "historia": {
+   "origen": "Cerdeña estaba dividida en cuatro judicados en el siglo XI. Arborea ocupaba el centro y el oeste de la isla. El primer juez conocido se llamaba Mariano, y su hijo pagaba un tributo al papa Gregorio VII. El juez Comita firmó en 1131 un tratado con Génova para intentar dominar toda la isla.",
+   "gobierno": "Los genoveses y los pisanos intervinieron a menudo en las luchas por la sucesión. Los otros tres judicados se hundieron en el siglo XIII, y Mariano II amplió sus tierras. Ugone II de Arborea ayudó a los aragoneses a conquistar Cerdeña y conservó el judicado como vasallo. Mariano IV de Arborea cambió de política y encabezó la rebelión contra ellos.",
+   "desenlace": "Ugone III de Arborea fue asesinado en 1383. Su hermana, Eleonora de Arborea, siguió la guerra con su marido, Brancaleone Doria. Los sardos eligieron después a Guillermo de Narbona, que perdió la batalla de Sanluri contra los aragoneses. El siguiente gobernante, Leonardo Cubello, entregó Oristán y aceptó la autoridad del rey de Aragón."
+  },
+  "history": {
+   "origen": "Sardinia was divided into four judicates in the 11th century. Arborea occupied the centre and west of the island. The first known judge was called Marianus, and his son paid tribute to Pope Gregory VII. In 1131 Judge Comita signed a treaty with Genoa to try to control the whole island.",
+   "gobierno": "The Genoese and the Pisans often intervened in the struggles over the succession. The other three judicates collapsed in the 13th century, and Marianus II enlarged his lands. Ugone II of Arborea helped the Aragonese conquer Sardinia and kept the judicate as a vassal. Marianus IV of Arborea changed policy and led the rebellion against them.",
+   "desenlace": "Hugh III of Arborea was murdered in 1383. His sister, Eleanor of Arborea, continued the war with her husband, Brancaleone Doria. The Sardinians then chose William of Narbonne, who lost the Battle of Sanluri against the Aragonese. The next ruler, Leonardo Cubello, handed over Oristano and accepted the authority of the king of Aragon."
+  },
+  "evolucion": [
+   {
+    "anio": 1131,
+    "texto": "El juez Comita firma un tratado con Génova para dominar toda Cerdeña.",
+    "text": "Judge Comita signs a treaty with Genoa to control the whole of Sardinia."
+   },
+   {
+    "anio": 1297,
+    "texto": "El papa concede Cerdeña al rey de Aragón, que tardará en conquistarla.",
+    "text": "The pope grants Sardinia to the king of Aragon, who will take time to conquer it."
+   },
+   {
+    "anio": 1347,
+    "texto": "Mariano IV de Arborea recibe el gobierno y prepara la lucha contra Aragón.",
+    "text": "Marianus IV of Arborea takes office and prepares the struggle against Aragon."
+   },
+   {
+    "anio": 1383,
+    "texto": "Ugone III de Arborea es asesinado, y su hermana Eleonora toma el mando.",
+    "text": "Hugh III of Arborea is murdered, and his sister Eleanor takes command."
+   },
+   {
+    "anio": 1404,
+    "texto": "Muere Eleonora de Arborea y empiezan las disputas por la sucesión.",
+    "text": "Eleanor of Arborea dies and disputes over the succession begin."
+   },
+   {
+    "anio": 1410,
+    "texto": "Oristán se rinde a los aragoneses después de la derrota de Sanluri.",
+    "text": "Oristano surrenders to the Aragonese after the defeat at Sanluri."
+   }
+  ]
+ },
+ "Califato almohade": {
+  "resumen": "Imperio bereber que unió el norte de África y el sur de la península ibérica en los siglos XII y XIII. Nació de un movimiento religioso y derrotó a los almorávides. Su capital fue Marrakech. La derrota de las Navas de Tolosa, en 1212, abrió su crisis, y los benimerines tomaron la capital en 1269.",
+  "summary": "A Berber empire that united North Africa and the south of the Iberian Peninsula in the 12th and 13th centuries. It was born of a religious movement and defeated the Almoravids. Its capital was Marrakesh. The defeat at Las Navas de Tolosa, in 1212, opened its crisis, and the Marinids took the capital in 1269.",
+  "historia": {
+   "origen": "El predicador Ibn Tumart defendía en Marruecos que Dios es absolutamente único. Sus seguidores se llamaron almohades, que significa los que proclaman la unidad. Se proclamó mahdi, el guía enviado por Dios, y se enfrentó a los almorávides. Su compañero Abd al-Mumin fue el primer califa y extendió las conquistas.",
+   "gobierno": "Los almohades vencieron a los almorávides en el norte de África y en al-Ándalus. Gobernaron con un ejército bereber, una flota bien organizada y una administración eficaz. Derrotaron a los castellanos en la batalla de Alarcos, en 1195. Muhammad al-Násir recibió el califato cuatro años más tarde.",
+   "desenlace": "Los reinos cristianos se unieron y vencieron a Muhammad al-Násir en las Navas de Tolosa, en 1212. Los califas siguientes se disputaron el trono, y varios señores locales se independizaron. Castilla y Aragón conquistaron las tierras de al-Ándalus. Los benimerines ocuparon Marrakech en 1269 y pusieron fin al califato."
+  },
+  "history": {
+   "origen": "The preacher Ibn Tumart taught in Morocco that God is absolutely one. His followers were called Almohads, which means those who proclaim unity. He proclaimed himself mahdi, the guide sent by God, and confronted the Almoravids. His companion Abd al-Mumin was the first caliph and extended the conquests.",
+   "gobierno": "The Almohads defeated the Almoravids in North Africa and in al-Andalus. They governed with a Berber army, a well organised fleet and an efficient administration. They defeated the Castilians at the Battle of Alarcos, in 1195. Muhammad al-Nasir received the caliphate four years later.",
+   "desenlace": "The Christian kingdoms joined forces and defeated Muhammad al-Nasir at Las Navas de Tolosa, in 1212. The following caliphs fought over the throne, and several local lords became independent. Castile and Aragon conquered the lands of al-Andalus. The Marinids occupied Marrakesh in 1269 and put an end to the caliphate."
+  },
+  "evolucion": [
+   {
+    "anio": 1195,
+    "texto": "Los almohades derrotan a los castellanos en la batalla de Alarcos.",
+    "text": "The Almohads defeat the Castilians at the Battle of Alarcos."
+   },
+   {
+    "anio": 1199,
+    "texto": "Muhammad al-Násir sucede a su padre al frente del califato.",
+    "text": "Muhammad al-Nasir succeeds his father at the head of the caliphate."
+   },
+   {
+    "anio": 1212,
+    "texto": "Los reinos cristianos vencen a los almohades en las Navas de Tolosa.",
+    "text": "The Christian kingdoms defeat the Almohads at Las Navas de Tolosa."
+   },
+   {
+    "anio": 1224,
+    "texto": "Muere Yusuf al-Mustánsir, y varios parientes se disputan el trono.",
+    "text": "Yusuf al-Mustansir dies, and several relatives fight over the throne."
+   },
+   {
+    "anio": 1269,
+    "texto": "Los benimerines ocupan Marrakech y termina el poder de los almohades.",
+    "text": "The Marinids occupy Marrakesh and the power of the Almohads ends."
+   }
+  ]
+ },
+ "Curlandia": {
+  "resumen": "Ducado del oeste de la actual Letonia, vasallo de Polonia. Nació en el siglo XVI, cuando desapareció la Orden de Livonia. La familia Kettler lo gobernó hasta 1737 y llegó a tener posesiones en África y América. Rusia impuso después a la familia Biron y se anexionó el ducado en 1795.",
+  "summary": "A duchy in the west of present-day Latvia, a vassal of Poland. It was born in the 16th century, when the Livonian Order disappeared. The Kettler family ruled it until 1737 and came to hold possessions in Africa and America. Russia later imposed the Biron family and annexed the duchy in 1795.",
+  "historia": {
+   "origen": "Los curonios y los semigalos vivían en esta costa del Báltico. Los mercaderes y los misioneros alemanes llegaron en el siglo XII. La Orden de Livonia se hizo con el territorio en el siglo XIII, y los habitantes se convirtieron al cristianismo. La historia de Curlandia fue la de la Orden hasta 1562.",
+   "gobierno": "Gotthard Kettler, el último maestre de la Orden, fue el primer duque y aceptó la autoridad de Polonia. Organizó la Iglesia y las escuelas del ducado. Su nieto, Jacobo Kettler, impulsó las fábricas y el comercio. Construyó una flota y obtuvo posesiones en la costa de Guinea y en la isla de Tobago. Los suecos lo hicieron prisionero en 1658, y el ducado quedó arruinado.",
+   "desenlace": "La influencia rusa creció cuando el duque Federico Guillermo se casó con la futura emperatriz Ana de Rusia. La familia Kettler se extinguió en 1737, y Ana hizo elegir duque a su favorito, Ernesto Juan de Biron. Su hijo, Pedro de Biron, se enfrentó a la nobleza. La asamblea del ducado aprobó en 1795 la unión con Rusia, después del último reparto de Polonia."
+  },
+  "history": {
+   "origen": "The Curonians and the Semigallians lived on this Baltic coast. German merchants and missionaries arrived in the 12th century. The Livonian Order took the territory in the 13th century, and the inhabitants converted to Christianity. The history of Courland was that of the Order until 1562.",
+   "gobierno": "Gotthard Kettler, the last master of the Order, was the first duke and accepted the authority of Poland. He organised the Church and the schools of the duchy. His grandson, Jacob Kettler, promoted factories and trade. He built a fleet and obtained possessions on the coast of Guinea and on the island of Tobago. The Swedes took him prisoner in 1658, and the duchy was ruined.",
+   "desenlace": "Russian influence grew when Duke Frederick William married the future Empress Anna of Russia. The Kettler family died out in 1737, and Anna had her favourite, Ernst Johann von Biron, elected duke. His son, Peter von Biron, clashed with the nobility. In 1795 the assembly of the duchy approved union with Russia, after the last partition of Poland."
+  },
+  "evolucion": [
+   {
+    "anio": 1562,
+    "texto": "Gotthard Kettler, maestre de la Orden de Livonia, se convierte en duque.",
+    "text": "Gotthard Kettler, master of the Livonian Order, becomes duke."
+   },
+   {
+    "anio": 1642,
+    "texto": "Jacobo Kettler empieza su gobierno y fomenta las fábricas y el comercio.",
+    "text": "Jacob Kettler begins his rule and promotes factories and trade."
+   },
+   {
+    "anio": 1658,
+    "texto": "Los suecos invaden el ducado y hacen prisionero a Jacobo Kettler.",
+    "text": "The Swedes invade the duchy and take Jacob Kettler prisoner."
+   },
+   {
+    "anio": 1737,
+    "texto": "Se extingue la familia Kettler, y Ernesto Juan de Biron es elegido duque.",
+    "text": "The Kettler family dies out, and Ernst Johann von Biron is elected duke."
+   },
+   {
+    "anio": 1758,
+    "texto": "Carlos de Sajonia, hijo del rey de Polonia, recibe el gobierno del ducado.",
+    "text": "Charles of Saxony, son of the king of Poland, receives the government of the duchy."
+   },
+   {
+    "anio": 1769,
+    "texto": "Ernesto Juan de Biron renuncia al ducado en favor de su hijo Pedro.",
+    "text": "Ernst Johann von Biron gives up the duchy in favour of his son Peter."
+   },
+   {
+    "anio": 1795,
+    "texto": "La asamblea del ducado aprueba la anexión de Curlandia a Rusia.",
+    "text": "The assembly of the duchy approves the annexation of Courland to Russia."
+   }
+  ],
+  "conEnlace": [
+   "ANNAIVANOVNA"
+  ]
+ },
+ "Armagnac": {
+  "resumen": "Condado del suroeste de Francia, en Gascuña, con capital en Auch. Sus condes lucharon contra los de Foix y contra los ingleses. Bernardo VII de Armagnac dirigió uno de los dos bandos de la guerra civil francesa de comienzos del siglo XV. La familia se extinguió en 1497, y la corona recuperó el condado en 1607.",
+  "summary": "A county in south-western France, in Gascony, with its capital at Auch. Its counts fought the counts of Foix and the English. Bernard VII of Armagnac led one of the two sides in the French civil war of the early 15th century. The family died out in 1497, and the crown recovered the county in 1607.",
+  "historia": {
+   "origen": "El condado formaba parte de Gascuña y se separó del de Fézensac en el siglo X. Bernardo el Bizco fue su primer conde. La familia recuperó Fézensac hacia 1140. El conde Géraud V, en el siglo XIII, se hizo vasallo del rey de Inglaterra, que era duque de Guyena. Fue derrotado por los franceses y pasó dos años en prisión.",
+   "gobierno": "Los condes de Armagnac y de Foix se disputaron la herencia de Bearne. El conde de Foix hizo prisionero a Juan I de Armagnac en 1362. Este apoyó después al rey de Francia contra los ingleses. Bernardo VII de Armagnac defendió a la familia de Orleans contra los borgoñones, y su partido recibió el nombre de armañac. Fue condestable de Francia en 1415 y murió en París tres años después.",
+   "desenlace": "Juan IV de Armagnac se enfrentó al rey y pasó por la cárcel. Juan V de Armagnac conspiró varias veces contra Luis XI de Francia. Las tropas reales lo sitiaron en Lectoure y lo mataron en 1473. Su hermano Carlos recuperó una parte de las tierras, pero murió en 1497 y con él se extinguió la familia. Los bienes pasaron a los Albret, y Enrique IV de Francia los unió a la corona en 1607."
+  },
+  "history": {
+   "origen": "The county was part of Gascony and separated from that of Fézensac in the 10th century. Bernard the Cross-Eyed was its first count. The family recovered Fézensac around 1140. Count Géraud V, in the 13th century, became a vassal of the king of England, who was duke of Guyenne. He was defeated by the French and spent two years in prison.",
+   "gobierno": "The counts of Armagnac and Foix fought over the inheritance of Béarn. The count of Foix took John I of Armagnac prisoner in 1362. John later supported the king of France against the English. Bernard VII of Armagnac defended the Orléans family against the Burgundians, and his party took the name Armagnac. He was constable of France in 1415 and died in Paris three years later.",
+   "desenlace": "John IV of Armagnac clashed with the king and spent time in prison. John V of Armagnac conspired several times against Louis XI of France. Royal troops besieged him at Lectoure and killed him in 1473. His brother Charles recovered part of the lands, but he died in 1497 and the family died out with him. The property passed to the Albret family, and Henry IV of France joined it to the crown in 1607."
+  },
+  "evolucion": [
+   {
+    "anio": 1140,
+    "texto": "El conde Géraud III hereda Fézensac y une de nuevo los dos condados.",
+    "text": "Count Géraud III inherits Fézensac and joins the two counties again."
+   },
+   {
+    "anio": 1362,
+    "texto": "El conde de Foix derrota y hace prisionero a Juan I de Armagnac.",
+    "text": "The count of Foix defeats John I of Armagnac and takes him prisoner."
+   },
+   {
+    "anio": 1415,
+    "texto": "Bernardo VII de Armagnac es nombrado condestable de Francia.",
+    "text": "Bernard VII of Armagnac is appointed constable of France."
+   },
+   {
+    "anio": 1418,
+    "texto": "Los borgoñones entran en París, y la multitud mata a Bernardo VII de Armagnac.",
+    "text": "The Burgundians enter Paris, and the crowd kills Bernard VII of Armagnac."
+   },
+   {
+    "anio": 1473,
+    "texto": "Las tropas reales toman Lectoure y matan a Juan V de Armagnac.",
+    "text": "Royal troops take Lectoure and kill John V of Armagnac."
+   },
+   {
+    "anio": 1497,
+    "texto": "Muere Carlos I de Armagnac y se extingue la familia de los condes.",
+    "text": "Charles I of Armagnac dies and the family of the counts dies out."
+   },
+   {
+    "anio": 1607,
+    "texto": "Enrique IV de Francia une definitivamente el condado a la corona.",
+    "text": "Henry IV of France joins the county to the crown for good."
+   }
+  ],
+  "conEnlace": [
+   "LUIS11FRA",
+   "ENRIQ4FRA"
+  ]
+ },
+ "Acaya": {
+  "resumen": "Principado que los cruzados franceses crearon en el Peloponeso después de la cuarta cruzada. Los Villehardouin lo gobernaron en su mejor época. Los reyes de Nápoles, de la casa de Anjou, lo dominaron desde 1278 y lo repartieron entre sus parientes. Los griegos de Mistrá recuperaron las últimas tierras en 1432.",
+  "summary": "A principality that French crusaders created in the Peloponnese after the Fourth Crusade. The Villehardouin family ruled it in its best age. The kings of Naples, of the House of Anjou, controlled it from 1278 and shared it out among their relatives. The Greeks of Mystras recovered the last lands in 1432.",
+  "historia": {
+   "origen": "Guillermo de Champlitte y Godofredo de Villehardouin empezaron la conquista en 1205, con cien caballeros y unos cientos de soldados. Champlitte fue el primer príncipe, pero volvió a Francia. Los barones eligieron a Villehardouin, que tuvo el título reconocido en 1210. El país se dividió en doce baronías, y los nuevos señores levantaron muchos castillos.",
+   "gobierno": "Guillermo de Villehardouin gobernó desde 1245 y tomó Monemvasía, la última plaza griega. También construyó la fortaleza de Mistrá. Los griegos de Nicea lo hicieron prisionero en Pelagonia, en 1259. Tuvo que entregar Mistrá y otras fortalezas para recuperar la libertad. Casó a su hija Isabel con un hijo de Carlos I de Anjou, y este recibió el principado en 1278.",
+   "desenlace": "Los Anjou de Nápoles dieron el título a varios parientes, como Felipe I de Tarento, Juan de Durazzo y Roberto de Tarento. Los barones apenas les obedecían. Una compañía de mercenarios navarros se hizo dueña del país después de 1383. Centurión Zaccaria fue el último príncipe. Su yerno, Tomás Paleólogo, unió sus tierras al dominio bizantino en 1432."
+  },
+  "history": {
+   "origen": "William of Champlitte and Geoffrey of Villehardouin began the conquest in 1205, with a hundred knights and a few hundred soldiers. Champlitte was the first prince, but he returned to France. The barons chose Villehardouin, whose title was recognised in 1210. The country was divided into twelve baronies, and the new lords built many castles.",
+   "gobierno": "William of Villehardouin ruled from 1245 and took Monemvasia, the last Greek stronghold. He also built the fortress of Mystras. The Greeks of Nicaea took him prisoner at Pelagonia, in 1259. He had to hand over Mystras and other fortresses to regain his freedom. He married his daughter Isabella to a son of Charles I of Anjou, who received the principality in 1278.",
+   "desenlace": "The Anjou of Naples gave the title to several relatives, such as Philip I of Taranto, John of Durazzo and Robert of Taranto. The barons hardly obeyed them. A company of Navarrese mercenaries became masters of the country after 1383. Centurione Zaccaria was the last prince. His son-in-law, Thomas Palaiologos, joined his lands to the Byzantine domain in 1432."
+  },
+  "evolucion": [
+   {
+    "anio": 1205,
+    "texto": "Guillermo de Champlitte y Godofredo de Villehardouin empiezan la conquista.",
+    "text": "William of Champlitte and Geoffrey of Villehardouin begin the conquest."
+   },
+   {
+    "anio": 1210,
+    "texto": "Godofredo de Villehardouin es reconocido como príncipe de Acaya.",
+    "text": "Geoffrey of Villehardouin is recognised as prince of Achaea."
+   },
+   {
+    "anio": 1259,
+    "texto": "Los griegos de Nicea derrotan y capturan al príncipe en Pelagonia.",
+    "text": "The Greeks of Nicaea defeat and capture the prince at Pelagonia."
+   },
+   {
+    "anio": 1278,
+    "texto": "Muere Guillermo de Villehardouin, y el principado pasa a Carlos I de Anjou.",
+    "text": "William of Villehardouin dies, and the principality passes to Charles I of Anjou."
+   },
+   {
+    "anio": 1307,
+    "texto": "Isabel de Villehardouin pierde el principado, que pasa a Felipe I de Tarento.",
+    "text": "Isabella of Villehardouin loses the principality, which passes to Philip I of Taranto."
+   },
+   {
+    "anio": 1333,
+    "texto": "Juan de Durazzo cede sus derechos a su sobrino Roberto de Tarento.",
+    "text": "John of Durazzo cedes his rights to his nephew Robert of Taranto."
+   },
+   {
+    "anio": 1396,
+    "texto": "El jefe de los mercenarios navarros recibe el título de príncipe.",
+    "text": "The leader of the Navarrese mercenaries receives the title of prince."
+   },
+   {
+    "anio": 1432,
+    "texto": "Tomás Paleólogo hereda las últimas tierras y termina el principado.",
+    "text": "Thomas Palaiologos inherits the last lands and the principality ends."
+   }
+  ],
+  "conEnlace": [
+   "THOMASPALA"
+  ]
+ },
+ "Sajonia-Weimar": {
+  "conEnlace": [
+   "GOETHE",
+   "JUANFED1SAX"
+  ],
+  "resumen": "Ducado de Turingia gobernado por una rama de los Wettin. Nació de los repartos entre los hijos de Juan Federico I de Sajonia. El duque Carlos Augusto llevó a Weimar a Goethe y a otros escritores, y la ciudad fue la capital de la cultura alemana. Fue gran ducado desde 1815 y desapareció en 1918.",
+  "summary": "A duchy in Thuringia ruled by a branch of the Wettins. It was born of the divisions among the sons of John Frederick I of Saxony. Duke Charles Augustus brought Goethe and other writers to Weimar, and the city was the capital of German culture. It was a grand duchy from 1815 and disappeared in 1918.",
+  "historia": {
+   "origen": "Juan Federico I de Sajonia prohibió dividir sus tierras, pero sus hijos se las repartieron después de su muerte, en 1554. También fundaron la universidad de Jena en 1558. Juan Guillermo de Sajonia-Weimar, el hijo menor, dio origen a la rama de Weimar. Su nieto Guillermo IV de Sajonia-Weimar fue un buen gobernante en la época de la guerra de los Treinta Años.",
+   "gobierno": "El duque Ernesto Augusto fijó en 1724 que solo heredara el hijo mayor, y recuperó Eisenach. La duquesa Ana Amalia gobernó hasta 1775 en nombre de su hijo. Carlos Augusto de Sajonia-Weimar-Eisenach fue amigo de Goethe, Schiller, Herder y Wieland. La universidad de Jena vivió entonces sus mejores años.",
+   "desenlace": "Napoleón venció a los prusianos en Jena, en 1806, y el duque tuvo que unirse a la Confederación del Rin. El Congreso de Viena le dio más tierras y el título de gran duque. Carlos Augusto concedió una constitución en 1816. El último gran duque, Guillermo Ernesto, abdicó en noviembre de 1918. El territorio se unió en 1920 al nuevo estado de Turingia."
+  },
+  "history": {
+   "origen": "John Frederick I of Saxony forbade the division of his lands, but his sons shared them out after his death, in 1554. They also founded the University of Jena in 1558. John William of Saxe-Weimar, the younger son, gave rise to the Weimar branch. His grandson William IV of Saxony-Weimar was a good ruler in the age of the Thirty Years’ War.",
+   "gobierno": "In 1724 Duke Ernest Augustus laid down that only the eldest son should inherit, and he recovered Eisenach. Duchess Anna Amalia governed until 1775 in the name of her son. Charles Augustus of Saxe-Weimar-Eisenach was a friend of Goethe, Schiller, Herder and Wieland. The University of Jena then had its best years.",
+   "desenlace": "Napoleon defeated the Prussians at Jena, in 1806, and the duke had to join the Confederation of the Rhine. The Congress of Vienna gave him more land and the title of grand duke. Charles Augustus granted a constitution in 1816. The last grand duke, William Ernest, abdicated in November 1918. In 1920 the territory joined the new state of Thuringia."
+  },
+  "evolucion": [
+   {
+    "anio": 1558,
+    "texto": "Los hijos de Juan Federico I de Sajonia fundan la universidad de Jena.",
+    "text": "The sons of John Frederick I of Saxony found the University of Jena."
+   },
+   {
+    "anio": 1572,
+    "texto": "Juan Guillermo de Sajonia-Weimar empieza el gobierno de la nueva rama.",
+    "text": "John William of Saxe-Weimar begins the rule of the new branch."
+   },
+   {
+    "anio": 1724,
+    "texto": "Una ley de la familia establece que solo hereda el hijo mayor.",
+    "text": "A family law establishes that only the eldest son inherits."
+   },
+   {
+    "anio": 1775,
+    "texto": "Carlos Augusto empieza a gobernar, y Goethe llega poco después a Weimar.",
+    "text": "Charles Augustus begins to rule, and Goethe arrives in Weimar soon after."
+   },
+   {
+    "anio": 1815,
+    "texto": "El Congreso de Viena convierte el ducado en gran ducado y lo amplía.",
+    "text": "The Congress of Vienna turns the duchy into a grand duchy and enlarges it."
+   },
+   {
+    "anio": 1816,
+    "texto": "El gran duque concede una constitución a sus habitantes.",
+    "text": "The grand duke grants a constitution to his people."
+   },
+   {
+    "anio": 1918,
+    "texto": "El gran duque Guillermo Ernesto abdica en los últimos días de la guerra.",
+    "text": "Grand Duke William Ernest abdicates in the last days of the war."
+   },
+   {
+    "anio": 1920,
+    "texto": "El territorio se une a sus vecinos y forma el estado de Turingia.",
+    "text": "The territory joins its neighbours and forms the state of Thuringia."
+   }
+  ]
+ },
+ "Champaña": {
+  "resumen": "Condado del noreste de Francia, con capital en Troyes. Sus ferias reunían en la Edad Media a mercaderes de Italia, Flandes y Alemania. Los condes eran de la casa de Blois, y desde 1234 fueron también reyes de Navarra. El matrimonio de Juana I de Navarra con Felipe IV de Francia lo llevó a la corona.",
+  "summary": "A county in north-eastern France, with its capital at Troyes. In the Middle Ages its fairs brought together merchants from Italy, Flanders and Germany. The counts belonged to the House of Blois, and from 1234 they were also kings of Navarre. The marriage of Joan I of Navarre to Philip IV of France brought it to the crown.",
+  "historia": {
+   "origen": "La región se extiende entre los ríos Aube, Marne, Aisne y Sena. Los galos y los romanos vivieron aquí. El condado de Troyes apareció en el siglo IX y pasó a la casa de Blois en 1019. El conde Teobaldo el Grande reunió bajo su mando toda la región antes de su muerte, en 1152.",
+   "gobierno": "Las rutas de Italia a Flandes y de Francia a Alemania se cruzaban en Champaña. Las ferias atraían a mercaderes de muchos países. El condado tuvo un papel importante entre Francia, Borgoña y Lorena. Teobaldo I de Navarra participó en una liga de nobles contra Blanca de Castilla, regente de Francia. Heredó el reino de Navarra en 1234.",
+   "desenlace": "Enrique I de Navarra murió en 1274 y dejó una sola hija, Juana. Ella se casó en 1284 con el futuro Felipe IV de Francia. El condado quedó unido a los bienes de los reyes franceses. Conservó una administración propia hasta 1362, cuando perdió su autonomía."
+  },
+  "history": {
+   "origen": "The region extends between the rivers Aube, Marne, Aisne and Seine. The Gauls and the Romans lived here. The county of Troyes appeared in the 9th century and passed to the House of Blois in 1019. Count Theobald the Great brought the whole region under his command before his death, in 1152.",
+   "gobierno": "The routes from Italy to Flanders and from France to Germany crossed in Champagne. The fairs attracted merchants from many countries. The county played an important role between France, Burgundy and Lorraine. Theobald I of Navarre took part in a league of nobles against Blanche of Castile, regent of France. He inherited the kingdom of Navarre in 1234.",
+   "desenlace": "Henry I of Navarre died in 1274 and left an only daughter, Joan. In 1284 she married the future Philip IV of France. The county was joined to the property of the French kings. It kept its own administration until 1362, when it lost its autonomy."
+  },
+  "evolucion": [
+   {
+    "anio": 1019,
+    "texto": "El condado de Troyes pasa a la casa de Blois, que irá ampliando sus tierras.",
+    "text": "The county of Troyes passes to the House of Blois, which will enlarge its lands."
+   },
+   {
+    "anio": 1152,
+    "texto": "Muere Teobaldo el Grande, que había reunido toda la región.",
+    "text": "Theobald the Great, who had brought the whole region together, dies."
+   },
+   {
+    "anio": 1229,
+    "texto": "El conde se une a una liga de nobles contra Blanca de Castilla.",
+    "text": "The count joins a league of nobles against Blanche of Castile."
+   },
+   {
+    "anio": 1234,
+    "texto": "El conde Teobaldo hereda el reino de Navarra y une las dos coronas.",
+    "text": "Count Theobald inherits the kingdom of Navarre and unites the two titles."
+   },
+   {
+    "anio": 1284,
+    "texto": "Juana I de Navarra se casa con el futuro Felipe IV de Francia.",
+    "text": "Joan I of Navarre marries the future Philip IV of France."
+   },
+   {
+    "anio": 1362,
+    "texto": "Champaña pierde la administración propia que aún conservaba.",
+    "text": "Champagne loses the administration of its own that it still kept."
+   }
+  ],
+  "conEnlace": [
+   "BLANCACAST",
+   "FEL4FRA"
+  ]
+ },
+ "Gran Ducado de Finlandia": {
+  "resumen": "Territorio autónomo del Imperio ruso entre 1809 y 1917. El zar llevaba el título de gran duque. Suecia perdió Finlandia en una guerra con Rusia, y Alejandro I permitió que conservara sus leyes y su asamblea. La capital pasó a Helsinki en 1812. Finlandia proclamó su independencia durante la Revolución rusa.",
+  "summary": "An autonomous territory of the Russian Empire between 1809 and 1917. The tsar held the title of grand duke. Sweden lost Finland in a war with Russia, and Alexander I allowed it to keep its laws and its assembly. The capital moved to Helsinki in 1812. Finland declared its independence during the Russian Revolution.",
+  "historia": {
+   "origen": "Finlandia perteneció a Suecia durante siglos. Rusia le quitó algunas comarcas en el siglo XVIII. La guerra de 1808 terminó con la conquista rusa de todo el país. Suecia lo cedió en el tratado de Hamina, en 1809. Alejandro I de Rusia lo convirtió en un gran ducado con una amplia autonomía.",
+   "gobierno": "El país mantuvo las leyes de la época sueca y una asamblea con cuatro grupos sociales. Recuperó además las tierras que Rusia había ganado en el siglo XVIII. Helsinki fue la nueva capital desde 1812. La administración propia ayudó a formar una identidad finlandesa, distinta de la sueca y de la rusa.",
+   "desenlace": "El zar Alejandro III quiso imponer la lengua y las leyes de Rusia. La resistencia de los finlandeses llevó a la creación de un parlamento moderno. El país proclamó su independencia en 1917. Los blancos y los rojos lucharon después en una guerra civil, que ganaron los blancos en 1918. La constitución de 1919 estableció la república."
+  },
+  "history": {
+   "origen": "Finland belonged to Sweden for centuries. Russia took some districts from it in the 18th century. The war of 1808 ended with the Russian conquest of the whole country. Sweden ceded it in the Treaty of Hamina, in 1809. Alexander I of Russia turned it into a grand duchy with wide autonomy.",
+   "gobierno": "The country kept the laws of the Swedish period and an assembly of four social groups. It also recovered the lands that Russia had gained in the 18th century. Helsinki was the new capital from 1812. Having its own administration helped to form a Finnish identity, different from the Swedish and the Russian.",
+   "desenlace": "Tsar Alexander III wanted to impose the language and laws of Russia. The resistance of the Finns led to the creation of a modern parliament. The country declared its independence in 1917. The Whites and the Reds then fought a civil war, which the Whites won in 1918. The constitution of 1919 established the republic."
+  },
+  "evolucion": [
+   {
+    "anio": 1808,
+    "texto": "Rusia ataca a Suecia y conquista el territorio de Finlandia.",
+    "text": "Russia attacks Sweden and conquers the territory of Finland."
+   },
+   {
+    "anio": 1809,
+    "texto": "Suecia cede el país, y Alejandro I de Rusia es el primer gran duque.",
+    "text": "Sweden cedes the country, and Alexander I of Russia is the first grand duke."
+   },
+   {
+    "anio": 1812,
+    "texto": "La capital del gran ducado se traslada a la ciudad de Helsinki.",
+    "text": "The capital of the grand duchy moves to the city of Helsinki."
+   },
+   {
+    "anio": 1917,
+    "texto": "Finlandia proclama su independencia durante la Revolución rusa.",
+    "text": "Finland declares its independence during the Russian Revolution."
+   },
+   {
+    "anio": 1919,
+    "texto": "Una nueva constitución convierte el país en una república.",
+    "text": "A new constitution turns the country into a republic."
+   }
+  ]
+ },
+ "Ducado de Wrocław": {
+  "resumen": "Ducado de Silesia gobernado por una rama de los Piast, la primera dinastía polaca. Su capital, Wrocław, se reconstruyó después de la invasión mongola de 1241 y se llenó de colonos alemanes. El último duque murió en 1335, y el territorio pasó al rey Juan I de Bohemia.",
+  "summary": "A Silesian duchy ruled by a branch of the Piasts, the first Polish dynasty. Its capital, Wrocław, was rebuilt after the Mongol invasion of 1241 and filled with German settlers. The last duke died in 1335, and the territory passed to King John I of Bohemia.",
+  "historia": {
+   "origen": "El nombre de Wrocław aparece por primera vez en el año 1000. La ciudad era una fortaleza junto al río Óder y una de las principales del reino de Polonia hacia 1100. Boleslao I de Silesia fue el primer duque de esta rama. Su hijo, Enrique I de Silesia, y su nieto, Enrique II de Silesia, extendieron su poder fuera de la región.",
+   "gobierno": "Los mongoles arrasaron la ciudad en 1241, y Enrique II de Silesia murió luchando contra ellos. Boleslao II de Legnica la mandó reconstruir para atraer a colonos alemanes. Las tierras se repartieron en 1248, y Wrocław quedó para Enrique III de Wrocław. La ciudad adoptó en 1261 las leyes de Magdeburgo y recibió importantes privilegios comerciales.",
+   "desenlace": "Enrique IV de Wrocław murió en 1290, y lo heredó Enrique V de Legnica. El último duque, Enrique VI, no dejó hijos varones. A su muerte, en 1335, la ciudad y el ducado pasaron a Juan I de Bohemia, de la casa de Luxemburgo. Los reyes de Bohemia dieron al consejo de la ciudad el gobierno del territorio en 1357."
+  },
+  "history": {
+   "origen": "The name of Wrocław appears for the first time in the year 1000. The city was a fortress on the river Oder and one of the main ones in the kingdom of Poland around 1100. Bolesław I of Silesia was the first duke of this branch. His son, Henry I of Silesia, and his grandson, Henry II of Silesia, extended their power beyond the region.",
+   "gobierno": "The Mongols destroyed the city in 1241, and Henry II of Silesia died fighting them. Bolesław II of Legnica had it rebuilt to attract German settlers. The lands were divided in 1248, and Wrocław went to Henry III of Wrocław. In 1261 the city adopted the laws of Magdeburg and received important trading privileges.",
+   "desenlace": "Henry IV of Wrocław died in 1290, and Henry V of Legnica inherited from him. The last duke, Henry VI, left no sons. On his death, in 1335, the city and the duchy passed to John I of Bohemia, of the House of Luxembourg. In 1357 the kings of Bohemia gave the city council the government of the territory."
+  },
+  "evolucion": [
+   {
+    "anio": 1163,
+    "texto": "Boleslao I de Silesia empieza su gobierno en las tierras de sus padres.",
+    "text": "Bolesław I of Silesia begins his rule in the lands of his parents."
+   },
+   {
+    "anio": 1241,
+    "texto": "Los mongoles arrasan la ciudad, y Enrique II de Silesia muere en la lucha.",
+    "text": "The Mongols destroy the city, and Henry II of Silesia dies in the fighting."
+   },
+   {
+    "anio": 1248,
+    "texto": "Los hermanos se reparten las tierras, y Wrocław queda para Enrique III.",
+    "text": "The brothers divide the lands, and Wrocław goes to Henry III."
+   },
+   {
+    "anio": 1261,
+    "texto": "La ciudad adopta las leyes de Magdeburgo, como otras muchas de la región.",
+    "text": "The city adopts the laws of Magdeburg, like many others in the region."
+   },
+   {
+    "anio": 1290,
+    "texto": "Muere Enrique IV de Wrocław, y le sucede Enrique V de Legnica.",
+    "text": "Henry IV of Wrocław dies, and Henry V of Legnica succeeds him."
+   },
+   {
+    "anio": 1335,
+    "texto": "Muere el último duque, y el territorio pasa a Juan I de Bohemia.",
+    "text": "The last duke dies, and the territory passes to John I of Bohemia."
+   },
+   {
+    "anio": 1357,
+    "texto": "El consejo de la ciudad recibe el gobierno de todo el ducado.",
+    "text": "The city council receives the government of the whole duchy."
+   }
+  ],
+  "conEnlace": [
+   "JUAN1B"
+  ]
+ }
+}

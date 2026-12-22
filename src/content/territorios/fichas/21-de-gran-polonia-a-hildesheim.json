@@ -1,0 +1,693 @@
+{
+ "Ducado de Gran Polonia": {
+  "resumen": "Región del oeste de Polonia, con centro en Poznań y Gniezno, donde nació el estado polaco. Fue un ducado propio mientras el reino estuvo dividido entre los Piast. Premislao II de Polonia, su duque, recuperó el título de rey en 1295. Ladislao I de Polonia la unió definitivamente al reino en 1314.",
+  "summary": "A region in western Poland, centred on Poznań and Gniezno, where the Polish state was born. It was a duchy of its own while the kingdom was divided among the Piasts. Przemysł II of Poland, its duke, recovered the title of king in 1295. Władysław I of Poland joined it to the kingdom for good in 1314.",
+  "historia": {
+   "origen": "Los primeros Piast formaron aquí su estado en el siglo X. Gniezno fue la primera sede de los arzobispos polacos. Boleslao III de Polonia repartió el reino entre sus hijos en 1138, y Miecislao III de Polonia recibió esta región. Conservó el poder durante décadas, aunque sus parientes lo expulsaron durante unos años.",
+   "gobierno": "Los descendientes de Miecislao se disputaron la herencia. Ladislao Odonic luchó contra su tío, Ladislao III de Gran Polonia. Enrique I de Silesia y su hijo dominaron después una parte del ducado. Los hermanos Premislao I de Gran Polonia y Boleslao recuperaron la región y se la repartieron.",
+   "desenlace": "Premislao II de Polonia reunió todo el ducado en 1279 y fue coronado rey en 1295. Lo asesinaron a los pocos meses. Wenceslao II de Bohemia gobernó la región desde 1300, y los duques de Głogów desde 1306. Los nobles se rebelaron contra ellos y aceptaron en 1314 a Ladislao I de Polonia, que se coronó seis años más tarde."
+  },
+  "history": {
+   "origen": "The first Piasts formed their state here in the 10th century. Gniezno was the first seat of the Polish archbishops. Bolesław III of Poland divided the kingdom among his sons in 1138, and Mieszko III of Poland received this region. He kept power for decades, although his relatives expelled him for some years.",
+   "gobierno": "The descendants of Mieszko fought over the inheritance. Władysław Odonic fought his uncle, Władysław III of Greater Poland. Henry I of Silesia and his son later controlled part of the duchy. The brothers Przemysł I of Greater Poland and Bolesław recovered the region and shared it out.",
+   "desenlace": "Przemysł II of Poland brought the whole duchy together in 1279 and was crowned king in 1295. He was murdered a few months later. Wenceslaus II of Bohemia ruled the region from 1300, and the dukes of Głogów from 1306. The nobles rebelled against them and in 1314 accepted Władysław I of Poland, who was crowned six years later."
+  },
+  "evolucion": [
+   {
+    "anio": 1138,
+    "texto": "El reino se divide, y Miecislao III de Polonia recibe la región.",
+    "text": "The kingdom is divided, and Mieszko III of Poland receives the region."
+   },
+   {
+    "anio": 1202,
+    "texto": "Muere Miecislao III de Polonia, y sus herederos se disputan el ducado.",
+    "text": "Mieszko III of Poland dies, and his heirs fight over the duchy."
+   },
+   {
+    "anio": 1247,
+    "texto": "Premislao I de Gran Polonia y su hermano Boleslao se reparten las tierras.",
+    "text": "Przemysł I of Greater Poland and his brother Bolesław divide the lands."
+   },
+   {
+    "anio": 1279,
+    "texto": "Premislao II de Polonia reúne de nuevo todo el ducado.",
+    "text": "Przemysł II of Poland brings the whole duchy together again."
+   },
+   {
+    "anio": 1295,
+    "texto": "Premislao II de Polonia es coronado rey y recupera el título de sus antepasados.",
+    "text": "Przemysł II of Poland is crowned king and recovers the title of his ancestors."
+   },
+   {
+    "anio": 1300,
+    "texto": "Wenceslao II de Bohemia se hace con la región y con el trono de Polonia.",
+    "text": "Wenceslaus II of Bohemia takes the region and the throne of Poland."
+   },
+   {
+    "anio": 1314,
+    "texto": "Ladislao I de Polonia une definitivamente Gran Polonia a sus dominios.",
+    "text": "Władysław I of Poland joins Greater Poland to his domains for good."
+   }
+  ]
+ },
+ "Mark": {
+  "resumen": "Condado de Westfalia, en el oeste de Alemania, entre los ríos Lippe y Ruhr. Sus condes heredaron Cléveris en 1368, y las dos tierras tuvieron desde entonces la misma familia. Brandeburgo lo recibió en 1614, después de una larga disputa. Fue una de las primeras posesiones de los Hohenzollern en el oeste.",
+  "summary": "A county in Westphalia, in western Germany, between the rivers Lippe and Ruhr. Its counts inherited Cleves in 1368, and from then on the two lands had the same family. Brandenburg received it in 1614, after a long dispute. It was one of the first possessions of the Hohenzollerns in the west.",
+  "historia": {
+   "origen": "Los condes de Mark eran una rama de los condes de Berg. Gobernaron una comarca de colinas y bosques al sur de Westfalia. Lucharon a menudo contra los arzobispos de Colonia, que también querían dominar la región. Uno de sus parientes heredó el condado de Cléveris en 1368.",
+   "gobierno": "Juan I de Cléveris reunió de nuevo Cléveris y Mark en 1461. Su nieto, Juan III de Cléveris, se casó con la heredera de Jülich, Berg y Ravensberg. Desde 1521 gobernó todos esos territorios a la vez. Le sucedió en 1539 su hijo, Guillermo V de Cléveris.",
+   "desenlace": "Juan Guillermo de Jülich-Cléveris-Berg murió sin hijos en 1609, y varios príncipes reclamaron su herencia. Juan Segismundo de Brandeburgo recibió Mark y Cléveris en el reparto de 1614. El condado siguió unido a Brandeburgo y después al reino de Prusia, creado por Federico I de Prusia en 1701."
+  },
+  "history": {
+   "origen": "The counts of Mark were a branch of the counts of Berg. They ruled a district of hills and forests in the south of Westphalia. They often fought the archbishops of Cologne, who also wanted to control the region. One of their relatives inherited the county of Cleves in 1368.",
+   "gobierno": "John I of Cleves reunited Cleves and Mark in 1461. His grandson, John III of Cleves, married the heiress of Jülich, Berg and Ravensberg. From 1521 he ruled all those territories at once. He was succeeded in 1539 by his son, William V of Cleves.",
+   "desenlace": "John William of Jülich-Cleves-Berg died without children in 1609, and several princes claimed his inheritance. John Sigismund of Brandenburg received Mark and Cleves in the division of 1614. The county stayed united to Brandenburg and later to the kingdom of Prussia, created by Frederick I of Prussia in 1701."
+  },
+  "evolucion": [
+   {
+    "anio": 1368,
+    "texto": "La familia de los condes de Mark hereda también el condado de Cléveris.",
+    "text": "The family of the counts of Mark also inherits the county of Cleves."
+   },
+   {
+    "anio": 1461,
+    "texto": "Juan I de Cléveris reúne Mark y Cléveris bajo un mismo gobierno.",
+    "text": "John I of Cleves brings Mark and Cleves together under one government."
+   },
+   {
+    "anio": 1521,
+    "texto": "Juan III de Cléveris gobierna Mark, Cléveris, Jülich y Berg.",
+    "text": "John III of Cleves rules Mark, Cleves, Jülich and Berg."
+   },
+   {
+    "anio": 1609,
+    "texto": "Se extingue la familia ducal y empieza la disputa por la herencia.",
+    "text": "The ducal family dies out and the dispute over the inheritance begins."
+   },
+   {
+    "anio": 1614,
+    "texto": "Juan Segismundo de Brandeburgo recibe Mark en el reparto de la herencia.",
+    "text": "John Sigismund of Brandenburg receives Mark in the division of the inheritance."
+   },
+   {
+    "anio": 1701,
+    "texto": "Mark pasa a ser una de las tierras del nuevo reino de Prusia.",
+    "text": "Mark becomes one of the lands of the new kingdom of Prussia."
+   }
+  ]
+ },
+ "Jülich": {
+  "conEnlace": [
+   "ENRIQ8ING"
+  ],
+  "resumen": "Ducado del oeste de Alemania, entre el Rin y el Mosa, llamado también Juliers. Se unió a Berg y después a Cléveris por los matrimonios de sus herederas. La extinción de la familia en 1609 provocó una crisis en toda Europa. Pasó a los príncipes de Neoburgo y siguió unido al Palatinado hasta la época de Napoleón.",
+  "summary": "A duchy in western Germany, between the Rhine and the Meuse. It was joined to Berg and later to Cleves through the marriages of its heiresses. The end of the family in 1609 caused a crisis throughout Europe. It passed to the princes of Neuburg and stayed united to the Palatinate until the age of Napoleon.",
+  "historia": {
+   "origen": "Jülich nació alrededor de una antigua población romana. Sus señores fueron primero condes y alcanzaron el rango de duques en el siglo XIV. Guillermo II de Jülich gobernó entre 1361 y 1393. La familia que tenía Jülich consiguió también el vecino ducado de Berg.",
+   "gobierno": "Guillermo IV de Jülich-Berg murió en 1511 y dejó solo una hija, María. Su marido, Juan III de Cléveris, heredó Jülich, Berg y Ravensberg. Su hijo, Guillermo V de Cléveris, gobernó uno de los estados más extensos del oeste de Alemania. La hermana de Guillermo, Ana, fue la cuarta esposa de Enrique VIII de Inglaterra.",
+   "desenlace": "Juan Guillermo de Jülich-Cléveris-Berg murió sin hijos en 1609. Brandeburgo y Neoburgo estuvieron a punto de ir a la guerra, y otras potencias tomaron partido. El tratado de 1614 dio Jülich a Wolfgang Guillermo del Palatinado-Neuburg. Sus descendientes heredaron el Palatinado y gobernaron el ducado hasta la ocupación francesa."
+  },
+  "history": {
+   "origen": "Jülich was born around an old Roman settlement. Its lords were first counts and reached the rank of duke in the 14th century. William II of Jülich ruled between 1361 and 1393. The family that held Jülich also obtained the neighbouring duchy of Berg.",
+   "gobierno": "William IV of Jülich-Berg died in 1511 and left only a daughter, Maria. Her husband, John III of Cleves, inherited Jülich, Berg and Ravensberg. His son, William V of Cleves, ruled one of the most extensive states in western Germany. William’s sister, Anne, was the fourth wife of Henry VIII of England.",
+   "desenlace": "John William of Jülich-Cleves-Berg died without children in 1609. Brandenburg and Neuburg came close to war, and other powers took sides. The treaty of 1614 gave Jülich to Wolfgang William of Palatinate-Neuburg. His descendants inherited the Palatinate and ruled the duchy until the French occupation."
+  },
+  "evolucion": [
+   {
+    "anio": 1361,
+    "texto": "Guillermo II de Jülich empieza su gobierno al frente del ducado.",
+    "text": "William II of Jülich begins his rule at the head of the duchy."
+   },
+   {
+    "anio": 1475,
+    "texto": "Guillermo IV de Jülich-Berg hereda Jülich, Berg y Ravensberg.",
+    "text": "William IV of Jülich-Berg inherits Jülich, Berg and Ravensberg."
+   },
+   {
+    "anio": 1511,
+    "texto": "Muere Guillermo IV de Jülich-Berg, y su yerno, Juan de Cléveris, lo hereda.",
+    "text": "William IV of Jülich-Berg dies, and his son-in-law, John of Cleves, inherits from him."
+   },
+   {
+    "anio": 1609,
+    "texto": "Muere el último duque sin hijos, y varios príncipes reclaman sus tierras.",
+    "text": "The last duke dies without children, and several princes claim his lands."
+   },
+   {
+    "anio": 1614,
+    "texto": "Wolfgang Guillermo del Palatinado-Neuburg recibe Jülich y Berg.",
+    "text": "Wolfgang William of Palatinate-Neuburg receives Jülich and Berg."
+   },
+   {
+    "anio": 1742,
+    "texto": "Carlos Teodoro del Palatinado-Neoburgo hereda el ducado y el Palatinado.",
+    "text": "Charles Theodore of the Palatinate-Neuburg inherits the duchy and the Palatinate."
+   },
+   {
+    "anio": 1794,
+    "texto": "Las tropas francesas ocupan la orilla izquierda del Rin, con Jülich.",
+    "text": "French troops occupy the left bank of the Rhine, including Jülich."
+   }
+  ]
+ },
+ "Ravensberg": {
+  "resumen": "Condado del este de Westfalia, en Alemania, alrededor de Bielefeld. Los duques de Jülich y Berg lo tuvieron desde la Edad Media, y siguió después a la herencia de Cléveris. Brandeburgo lo consiguió en 1614. Permaneció unido a los Hohenzollern hasta que Napoleón cambió el mapa de Alemania.",
+  "summary": "A county in eastern Westphalia, in Germany, around Bielefeld. The dukes of Jülich and Berg held it from the Middle Ages, and it then followed the inheritance of Cleves. Brandenburg obtained it in 1614. It stayed united to the Hohenzollerns until Napoleon changed the map of Germany.",
+  "historia": {
+   "origen": "El condado tomó su nombre de un castillo situado en los montes de Teutoburgo. Quedaba lejos del Rin, separado de las demás tierras de sus señores. Los condes de Berg lo consiguieron por herencia, y desde entonces compartió soberano con ellos y con los duques de Jülich.",
+   "gobierno": "Guillermo IV de Jülich-Berg lo heredó en 1475 junto con los dos ducados. Su yerno, Juan III de Cléveris, lo recibió en 1511. Los señores vivían en Cléveris o en Düsseldorf, y Ravensberg tenía sus propios funcionarios. Le sucedieron Guillermo V de Cléveris y Juan Guillermo de Jülich-Cléveris-Berg.",
+   "desenlace": "La muerte del último duque, en 1609, abrió una disputa por todos sus territorios. Juan Segismundo de Brandeburgo recibió Ravensberg en 1614, con Cléveris y Mark. Federico Guillermo de Brandeburgo, llamado el Gran Elector, reforzó su autoridad en estas tierras. El condado formó parte del reino de Prusia desde 1701."
+  },
+  "history": {
+   "origen": "The county took its name from a castle in the Teutoburg hills. It lay far from the Rhine, separated from the other lands of its lords. The counts of Berg obtained it by inheritance, and from then on it shared a sovereign with them and with the dukes of Jülich.",
+   "gobierno": "William IV of Jülich-Berg inherited it in 1475 together with the two duchies. His son-in-law, John III of Cleves, received it in 1511. The lords lived in Cleves or Düsseldorf, and Ravensberg had its own officials. He was succeeded by William V of Cleves and John William of Jülich-Cleves-Berg.",
+   "desenlace": "The death of the last duke, in 1609, opened a dispute over all his territories. John Sigismund of Brandenburg received Ravensberg in 1614, with Cleves and Mark. Frederick William of Brandenburg, called the Great Elector, strengthened his authority in these lands. The county was part of the kingdom of Prussia from 1701."
+  },
+  "evolucion": [
+   {
+    "anio": 1475,
+    "texto": "Guillermo IV de Jülich-Berg hereda el condado con sus dos ducados.",
+    "text": "William IV of Jülich-Berg inherits the county with his two duchies."
+   },
+   {
+    "anio": 1511,
+    "texto": "Juan III de Cléveris recibe Ravensberg por su matrimonio.",
+    "text": "John III of Cleves receives Ravensberg through his marriage."
+   },
+   {
+    "anio": 1609,
+    "texto": "Muere sin hijos el último duque, y empieza la lucha por su herencia.",
+    "text": "The last duke dies without children, and the struggle for his inheritance begins."
+   },
+   {
+    "anio": 1614,
+    "texto": "El reparto de la herencia da Ravensberg a Juan Segismundo de Brandeburgo.",
+    "text": "The division of the inheritance gives Ravensberg to John Sigismund of Brandenburg."
+   },
+   {
+    "anio": 1701,
+    "texto": "El condado pasa a formar parte del nuevo reino de Prusia.",
+    "text": "The county becomes part of the new kingdom of Prussia."
+   }
+  ]
+ },
+ "Kanato kazajo": {
+  "resumen": "Estado de los nómadas kazajos, en las estepas de Asia Central. Kerei Kan y Janibek Kan, descendientes de Gengis Kan, lo fundaron hacia 1465 en el valle del Chu. Se dividió después en tres grandes grupos, llamados zhuzes. Rusia impuso su autoridad desde el siglo XVIII, y Kenesary Kan fue el último kan.",
+  "summary": "The state of the Kazakh nomads, on the steppes of Central Asia. Kerei Khan and Janibek Khan, descendants of Genghis Khan, founded it around 1465 in the Chu valley. It later divided into three large groups, called zhuzes. Russia imposed its authority from the 18th century, and Kenesary Khan was the last khan.",
+  "historia": {
+   "origen": "Los kazajos descienden de tribus turcas y mongolas que vivían en las estepas. Kerei Kan y Janibek Kan eran descendientes de Jochi, el hijo mayor de Gengis Kan. Se separaron del kan uzbeko Abulkhair y se llevaron a sus seguidores al valle del Chu. Allí formaron un estado propio.",
+   "gobierno": "Kasym Kan extendió el kanato a comienzos del siglo XVI. Haqnazar Kan lo reunió de nuevo desde 1538, después de una época de divisiones. Tauekel Kan luchó por las ciudades del río Sir Daria a finales del siglo. Tauke Kan gobernó entre 1680 y 1715, y su reinado se recuerda como una edad de oro.",
+   "desenlace": "Los tres zhuzes tuvieron luego sus propios kanes. Los ataques de los dzungaros, un pueblo mongol, los debilitaron. Abulkhair Kan aceptó la protección de Rusia en 1731. Abylai Kan mantuvo el equilibrio entre rusos y chinos. Los rusos suprimieron el poder de los kanes en el siglo XIX, y la rebelión de Kenesary Kan terminó con su muerte en 1847."
+  },
+  "history": {
+   "origen": "The Kazakhs descend from Turkic and Mongol tribes that lived on the steppes. Kerei Khan and Janibek Khan were descendants of Jochi, the eldest son of Genghis Khan. They broke away from the Uzbek khan Abulkhair and took their followers to the Chu valley. There they formed a state of their own.",
+   "gobierno": "Kasym Khan extended the khanate at the beginning of the 16th century. Haqnazar Khan reunited it from 1538, after a time of divisions. Tauekel Khan fought for the cities of the Syr Darya river at the end of the century. Tauke Khan ruled between 1680 and 1715, and his reign is remembered as a golden age.",
+   "desenlace": "The three zhuzes then had their own khans. Attacks by the Dzungars, a Mongol people, weakened them. Abulkhair Khan accepted the protection of Russia in 1731. Abylai Khan kept a balance between the Russians and the Chinese. The Russians abolished the power of the khans in the 19th century, and the rebellion of Kenesary Khan ended with his death in 1847."
+  },
+  "evolucion": [
+   {
+    "anio": 1465,
+    "texto": "Kerei Kan y Janibek Kan fundan el kanato en el valle del Chu.",
+    "text": "Kerei Khan and Janibek Khan found the khanate in the Chu valley."
+   },
+   {
+    "anio": 1511,
+    "texto": "Kasym Kan empieza su reinado y extiende el kanato por las estepas.",
+    "text": "Kasym Khan begins his reign and extends the khanate across the steppes."
+   },
+   {
+    "anio": 1538,
+    "texto": "Haqnazar Kan llega al poder y vuelve a reunir a las tribus kazajas.",
+    "text": "Haqnazar Khan comes to power and reunites the Kazakh tribes."
+   },
+   {
+    "anio": 1680,
+    "texto": "Tauke Kan empieza un reinado que se recuerda como una edad de oro.",
+    "text": "Tauke Khan begins a reign remembered as a golden age."
+   },
+   {
+    "anio": 1731,
+    "texto": "Abulkhair Kan acepta la soberanía de Rusia para defenderse de sus vecinos.",
+    "text": "Abulkhair Khan accepts Russian sovereignty to defend himself against his neighbours."
+   },
+   {
+    "anio": 1771,
+    "texto": "Abylai Kan es reconocido como el kan más poderoso de los kazajos.",
+    "text": "Abylai Khan is recognised as the most powerful khan of the Kazakhs."
+   },
+   {
+    "anio": 1847,
+    "texto": "Muere Kenesary Kan, el último kan, y termina la resistencia contra Rusia.",
+    "text": "Kenesary Khan, the last khan, dies, and the resistance against Russia ends."
+   }
+  ]
+ },
+ "Morea": {
+  "resumen": "Despotado bizantino en el Peloponeso, con capital en Mistrá. Los emperadores lo entregaban a sus hijos y hermanos. Fue un centro del arte y del pensamiento griego en el siglo XV. Constantino XI Paleólogo, el último emperador, lo gobernó antes de subir al trono. Los otomanos lo conquistaron en 1460.",
+  "summary": "A Byzantine despotate in the Peloponnese, with its capital at Mystras. The emperors gave it to their sons and brothers. It was a centre of Greek art and thought in the 15th century. Constantine XI Palaiologos, the last emperor, ruled it before coming to the throne. The Ottomans conquered it in 1460.",
+  "historia": {
+   "origen": "Los cruzados franceses dominaron el Peloponeso desde comienzos del siglo XIII. Su príncipe cayó prisionero de los griegos en 1259 y entregó Mistrá y otras fortalezas en 1262 para quedar libre. Los bizantinos recuperaron desde allí el sureste de la región. La ciudad creció junto a la antigua Esparta.",
+   "gobierno": "El emperador Juan VI Cantacuceno creó el despotado en 1348 para su hijo Manuel. Los Paleólogo lo recibieron en 1384. Teodoro II Paleólogo gobernó desde 1407 con la ayuda de su padre, el emperador. Los bizantinos acogieron a muchos albaneses para repoblar los campos y reconstruyeron la muralla del istmo de Corinto.",
+   "desenlace": "Los hermanos Paleólogo dominaron casi todo el Peloponeso desde 1428. Constantino XI Paleólogo fue emperador en 1449. Tomás Paleólogo y Demetrio Paleólogo se repartieron el despotado y se enfrentaron entre ellos. Los otomanos lo ocuparon en 1460, siete años después de la caída de Constantinopla. Tomás se refugió en Italia."
+  },
+  "history": {
+   "origen": "The French crusaders dominated the Peloponnese from the beginning of the 13th century. Their prince was taken prisoner by the Greeks in 1259 and handed over Mystras and other fortresses in 1262 to go free. From there the Byzantines recovered the south-east of the region. The city grew beside ancient Sparta.",
+   "gobierno": "Emperor John VI Kantakouzenos created the despotate in 1348 for his son Manuel. The Palaiologos family received it in 1384. Theodore II Palaiologos ruled from 1407 with the help of his father, the emperor. The Byzantines took in many Albanians to repopulate the countryside and rebuilt the wall of the Isthmus of Corinth.",
+   "desenlace": "The Palaiologos brothers controlled almost all of the Peloponnese from 1428. Constantine XI Palaiologos became emperor in 1449. Thomas Palaiologos and Demetrios Palaiologos shared the despotate and clashed with each other. The Ottomans occupied it in 1460, seven years after the fall of Constantinople. Thomas took refuge in Italy."
+  },
+  "evolucion": [
+   {
+    "anio": 1262,
+    "texto": "El príncipe de Acaya entrega Mistrá al emperador bizantino.",
+    "text": "The prince of Achaea hands Mystras to the Byzantine emperor."
+   },
+   {
+    "anio": 1348,
+    "texto": "Juan VI Cantacuceno crea el despotado para su hijo Manuel.",
+    "text": "John VI Kantakouzenos creates the despotate for his son Manuel."
+   },
+   {
+    "anio": 1384,
+    "texto": "La familia Paleólogo recibe el despotado, con Teodoro, hijo del emperador.",
+    "text": "The Palaiologos family receives the despotate, with Theodore, the emperor’s son."
+   },
+   {
+    "anio": 1407,
+    "texto": "Teodoro II Paleólogo sucede a su tío al frente de Mistrá.",
+    "text": "Theodore II Palaiologos succeeds his uncle at the head of Mystras."
+   },
+   {
+    "anio": 1428,
+    "texto": "Los hermanos Paleólogo dominan casi toda la península.",
+    "text": "The Palaiologos brothers control almost the whole peninsula."
+   },
+   {
+    "anio": 1449,
+    "texto": "Constantino XI Paleólogo deja Mistrá para ser emperador en Constantinopla.",
+    "text": "Constantine XI Palaiologos leaves Mystras to be emperor in Constantinople."
+   },
+   {
+    "anio": 1460,
+    "texto": "Los otomanos ocupan Mistrá, y termina el despotado de los Paleólogo.",
+    "text": "The Ottomans occupy Mystras and the despotate ends."
+   }
+  ]
+ },
+ "Urgel": {
+  "resumen": "Condado catalán de los Pirineos y del valle del Segre, uno de los más antiguos y duraderos de Cataluña. Sus condes extendieron el territorio hacia el sur y tuvieron su capital en Balaguer. Jaime II de Urgel aspiró al trono de Aragón en 1412. Fernando I de Aragón lo venció y suprimió el condado en 1413.",
+  "summary": "A Catalan county in the Pyrenees and the Segre valley, one of the oldest and longest-lasting in Catalonia. Its counts extended the territory southwards and had their capital at Balaguer. James II of Urgell aspired to the throne of Aragon in 1412. Ferdinand I of Aragon defeated him and abolished the county in 1413.",
+  "historia": {
+   "origen": "Los francos ocuparon el Alto Urgel a finales del siglo VIII y nombraron condes para gobernarlo. Wifredo el Velloso lo recibió en 870 y lo dejó a uno de sus hijos. Volvió después a los condes de Barcelona. Ermengol I fundó en 992 la primera familia propia de condes.",
+   "gobierno": "Los condes avanzaron por el valle del Segre contra los musulmanes. Conquistaron Balaguer en 1105 y la hicieron su capital. Participaron también en la conquista de Lérida, en 1149. La familia se extinguió con la condesa Aurembiaix en 1231. La sustituyeron los Cabrera, hasta la muerte de Ermengol X de Urgel en 1314.",
+   "desenlace": "Teresa de Entenza heredó el condado y se casó con el futuro Alfonso IV de Aragón. Su hijo, Jaime I de Urgel, inició una rama de la casa real. Le sucedieron Pedro II de Urgel y Jaime II de Urgel. Este no aceptó el Compromiso de Caspe, que dio la corona a Fernando I de Aragón. Se rebeló, y el rey lo encarceló y se quedó con sus tierras."
+  },
+  "history": {
+   "origen": "The Franks occupied the upper Urgell at the end of the 8th century and appointed counts to govern it. Wilfred the Hairy received it in 870 and left it to one of his sons. It later returned to the counts of Barcelona. Ermengol I founded the first family of its own counts in 992.",
+   "gobierno": "The counts advanced down the Segre valley against the Muslims. They conquered Balaguer in 1105 and made it their capital. They also took part in the conquest of Lleida, in 1149. The family died out with Countess Aurembiaix in 1231. They were replaced by the Cabrera family, until the death of Ermengol X of Urgell in 1314.",
+   "desenlace": "Teresa of Entenza inherited the county and married the future Alfonso IV of Aragon. Their son, James I of Urgell, began a branch of the royal house. He was succeeded by Peter II of Urgell and James II of Urgell. The latter did not accept the Compromise of Caspe, which gave the crown to Ferdinand I of Aragon. He rebelled, and the king imprisoned him and took his lands."
+  },
+  "evolucion": [
+   {
+    "anio": 992,
+    "texto": "Ermengol I recibe el condado y funda la primera familia propia de condes.",
+    "text": "Ermengol I receives the county and founds the first family of its own counts."
+   },
+   {
+    "anio": 1105,
+    "texto": "Los condes conquistan Balaguer, que será su nueva capital.",
+    "text": "The counts conquer Balaguer, which will be their new capital."
+   },
+   {
+    "anio": 1149,
+    "texto": "El conde participa en la conquista de Lérida y recibe parte de la ciudad.",
+    "text": "The count takes part in the conquest of Lleida and receives part of the city."
+   },
+   {
+    "anio": 1231,
+    "texto": "Muere la condesa Aurembiaix y se extingue la primera familia.",
+    "text": "Countess Aurembiaix dies and the first family dies out."
+   },
+   {
+    "anio": 1314,
+    "texto": "Teresa de Entenza hereda Urgel y se casa con un hijo del rey de Aragón.",
+    "text": "Teresa of Entenza inherits Urgell and marries a son of the king of Aragon."
+   },
+   {
+    "anio": 1408,
+    "texto": "Jaime II de Urgel recibe el condado y será el último en gobernarlo.",
+    "text": "James II of Urgell receives the county and will be the last to rule it."
+   },
+   {
+    "anio": 1413,
+    "texto": "Fernando I de Aragón vence a Jaime II de Urgel y suprime el condado.",
+    "text": "Ferdinand I of Aragon defeats James II of Urgell and abolishes the county."
+   }
+  ]
+ },
+ "Gandía": {
+  "conEnlace": [
+   "JUANBORJACATT"
+  ],
+  "resumen": "Ducado del reino de Valencia, creado en 1399 para un miembro de la familia real de Aragón. Los Borja lo consiguieron en 1485, y fue el centro de su poder en España. San Francisco de Borja fue duque antes de entrar en los jesuitas. Pasó en el siglo XVIII a la familia Pimentel.",
+  "summary": "A duchy in the kingdom of Valencia, created in 1399 for a member of the royal family of Aragon. The Borgias obtained it in 1485, and it was the centre of their power in Spain. Saint Francis Borgia was duke before joining the Jesuits. In the 18th century it passed to the Pimentel family.",
+  "historia": {
+   "origen": "El rey de Aragón entregó Gandía en 1323 a su hijo Pedro, conde de Ribagorza. El hijo de Pedro, Alfonso, fue el primer duque desde 1399. Era el primer ducado que se creaba en el reino de Valencia. La ciudad estaba rodeada de huertas, cerca del mar.",
+   "gobierno": "La primera familia de duques se extinguió pronto, y sus parientes pleitearon por la herencia. El ducado volvió a la corona. Lo tuvo desde 1433 el futuro Juan II de Aragón, que lo cedió seis años después a su hijo, el príncipe Carlos de Viana. Cuando Carlos murió, en 1461, pasó a la reina Juana Enríquez.",
+   "desenlace": "Fernando II de Aragón lo concedió en 1485 a Pedro Luis de Borja, hijo del futuro papa Alejandro VI. Le sucedió su hermano, Juan de Borja y Cattanei, asesinado en Roma en 1497. Francisco de Borja renunció al ducado para dedicarse a la Iglesia. Los Pimentel lo heredaron en 1748, y los duques de Osuna en 1834."
+  },
+  "history": {
+   "origen": "The king of Aragon gave Gandía in 1323 to his son Peter, count of Ribagorza. Peter’s son, Alfonso, was the first duke from 1399. It was the first duchy to be created in the kingdom of Valencia. The town was surrounded by irrigated fields, near the sea.",
+   "gobierno": "The first family of dukes soon died out, and their relatives went to court over the inheritance. The duchy returned to the crown. From 1433 it was held by the future John II of Aragon, who ceded it six years later to his son, Prince Charles of Viana. When Charles died, in 1461, it passed to Queen Juana Enríquez.",
+   "desenlace": "Ferdinand II of Aragon granted it in 1485 to Pedro Luis de Borja, son of the future Pope Alexander VI. He was succeeded by his brother, Giovanni Borgia, murdered in Rome in 1497. Francis Borgia gave up the duchy to devote himself to the Church. The Pimentel family inherited it in 1748, and the dukes of Osuna in 1834."
+  },
+  "evolucion": [
+   {
+    "anio": 1399,
+    "texto": "El rey crea el ducado para Alfonso, nieto de Jaime II de Aragón.",
+    "text": "The king creates the duchy for Alfonso, grandson of James II of Aragon."
+   },
+   {
+    "anio": 1439,
+    "texto": "Carlos de Viana, hijo del futuro Juan II de Aragón, recibe el ducado.",
+    "text": "Charles of Viana, son of the future John II of Aragon, receives the duchy."
+   },
+   {
+    "anio": 1485,
+    "texto": "Pedro Luis de Borja consigue Gandía, que será el centro de su familia.",
+    "text": "Pedro Luis de Borja obtains Gandía, which will be the centre of his family."
+   },
+   {
+    "anio": 1497,
+    "texto": "Juan de Borja y Cattanei muere asesinado en Roma, y lo hereda su hijo.",
+    "text": "Giovanni Borgia is murdered in Rome, and his son inherits from him."
+   },
+   {
+    "anio": 1543,
+    "texto": "Francisco de Borja, el futuro santo, recibe el gobierno del ducado.",
+    "text": "Francis Borgia, the future saint, receives the government of the duchy."
+   },
+   {
+    "anio": 1551,
+    "texto": "Francisco de Borja renuncia al título para vivir como jesuita.",
+    "text": "Francis Borgia gives up the title to live as a Jesuit."
+   },
+   {
+    "anio": 1748,
+    "texto": "La familia Pimentel hereda el ducado de los Borja.",
+    "text": "The Pimentel family inherits the duchy of the Borgias."
+   }
+  ]
+ },
+ "Hum": {
+  "resumen": "Señorío medieval de la actual Herzegovina, entre el río Neretva y la costa del Adriático. Se llamó también Zahumlje. Lo dominaron señores serbios, croatas y bosnios, y a veces el rey de Hungría. La familia Kosača lo gobernó en el siglo XV, y de su título de herceg viene el nombre de Herzegovina.",
+  "summary": "A medieval lordship in present-day Herzegovina, between the river Neretva and the Adriatic coast. It was also called Zahumlje. Serbian, Croatian and Bosnian lords controlled it, and at times the king of Hungary. The Kosača family ruled it in the 15th century, and the name of Herzegovina comes from their title of herceg.",
+  "historia": {
+   "origen": "Un emperador bizantino describió esta tierra en el siglo X y nombró sus ciudades, como Ston y Blagaj. El príncipe Mihajlo Višević la gobernó con independencia en aquella época. Los señores de Duklja y los reyes de Croacia la dominaron después. Miroslav, hermano del gran príncipe serbio Stefan Nemanja, fue su señor a finales del siglo XII.",
+   "gobierno": "Una familia local gobernó durante el siglo XIII. Pavao I Šubić Bribirski conquistó Hum a comienzos del siglo XIV, y su hijo Mladen II Šubić Bribirski llevó el título de señor de toda esta tierra. El ban de Bosnia, Esteban II Kotromanić, la ocupó en 1326. El rey de Hungría la tuvo entre 1357 y 1382.",
+   "desenlace": "Hum pasó luego al reino de Bosnia. Sandalj Hranić Kosača la dominó desde 1392, y lo heredó su sobrino, Esteban Vukčić Kosača. Este tomó el título de herceg, es decir, duque, en 1448. Por eso los otomanos llamaron a sus tierras Hercegovina. Las conquistaron en la segunda mitad del siglo XV."
+  },
+  "history": {
+   "origen": "A Byzantine emperor described this land in the 10th century and named its towns, such as Ston and Blagaj. Prince Mihajlo Višević ruled it independently at that time. The lords of Duklja and the kings of Croatia controlled it later. Miroslav, brother of the Serbian grand prince Stefan Nemanja, was its lord at the end of the 12th century.",
+   "gobierno": "A local family ruled during the 13th century. Paul I Šubić of Bribir conquered Hum at the beginning of the 14th century, and his son Mladen II Šubić Bribirski bore the title of lord of all this land. The ban of Bosnia, Stephen II Kotromanić, occupied it in 1326. The king of Hungary held it between 1357 and 1382.",
+   "desenlace": "Hum then passed to the kingdom of Bosnia. Sandalj Hranić Kosača controlled it from 1392, and his nephew, Stjepan Vukčić Kosača, inherited it. In 1448 he took the title of herceg, that is, duke. That is why the Ottomans called his lands Hercegovina. They conquered them in the second half of the 15th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1186,
+    "texto": "El señor de Hum firma la paz con la ciudad de Dubrovnik.",
+    "text": "The lord of Hum signs peace with the city of Dubrovnik."
+   },
+   {
+    "anio": 1305,
+    "texto": "Mladen II Šubić Bribirski se titula señor de toda la tierra de Hum.",
+    "text": "Mladen II Šubić Bribirski styles himself lord of all the land of Hum."
+   },
+   {
+    "anio": 1326,
+    "texto": "El ban de Bosnia, Esteban II Kotromanić, conquista el señorío.",
+    "text": "The ban of Bosnia, Stephen II Kotromanić, conquers the lordship."
+   },
+   {
+    "anio": 1357,
+    "texto": "El rey de Hungría obliga a Bosnia a entregarle Hum.",
+    "text": "The king of Hungary forces Bosnia to hand Hum over to him."
+   },
+   {
+    "anio": 1382,
+    "texto": "Muere el rey de Hungría, y Hum vuelve poco a poco a Bosnia.",
+    "text": "The king of Hungary dies, and Hum gradually returns to Bosnia."
+   },
+   {
+    "anio": 1392,
+    "texto": "Sandalj Hranić Kosača empieza a gobernar una gran parte de la región.",
+    "text": "Sandalj Hranić Kosača begins to rule a large part of the region."
+   },
+   {
+    "anio": 1435,
+    "texto": "Esteban Vukčić Kosača hereda las tierras de su tío Sandalj.",
+    "text": "Stjepan Vukčić Kosača inherits the lands of his uncle Sandalj."
+   },
+   {
+    "anio": 1448,
+    "texto": "Esteban Vukčić Kosača toma el título de herceg, origen de Herzegovina.",
+    "text": "Stjepan Vukčić Kosača takes the title of herceg, the origin of Herzegovina."
+   }
+  ]
+ },
+ "Condado palatino de Cefalonia y Zacinto": {
+  "conEnlace": [
+   "GRANCAPITAN"
+  ],
+  "resumen": "Señorío latino de las islas Jónicas, en la costa oeste de Grecia. Nació cuando los normandos y los cruzados se repartieron las tierras bizantinas. La familia Tocco, venida de Nápoles, lo gobernó hasta 1479. Los otomanos lo conquistaron, pero Venecia recuperó Cefalonia en 1500 y la conservó tres siglos.",
+  "summary": "A Latin lordship in the Ionian Islands, on the west coast of Greece. It was born when the Normans and the crusaders shared out the Byzantine lands. The Tocco family, which came from Naples, ruled it until 1479. The Ottomans conquered it, but Venice recovered Cephalonia in 1500 and kept it for three centuries.",
+  "historia": {
+   "origen": "Las islas fueron una provincia marítima bizantina que defendía Grecia de los piratas y de los pueblos eslavos. El normando Roberto Guiscardo las atacó a finales del siglo XI. El reparto de 1204 las asignó a Venecia, pero las gobernó en realidad un señor llamado Maio, bajo la protección de los venecianos.",
+   "gobierno": "El señorío pasó a la familia Tocco, que servía a los reyes de Nápoles de la casa de Anjou. Carlo I Tocco gobernó desde 1381 y amplió su poder en la costa de Epiro. Le sucedió en 1429 Carlo II Tocco. Los condes tuvieron que mantener el equilibrio entre Venecia y los otomanos.",
+   "desenlace": "Leonardo III Tocco perdió las islas en 1479, cuando los otomanos las invadieron. Venecia y el general español Gonzalo Fernández de Córdoba conquistaron Cefalonia en 1500. La isla fue veneciana hasta la caída de la república, en 1797. Pasó después por manos de los franceses y de los británicos antes de unirse a Grecia."
+  },
+  "history": {
+   "origen": "The islands were a Byzantine maritime province that defended Greece from pirates and from the Slavic peoples. The Norman Robert Guiscard attacked them at the end of the 11th century. The division of 1204 assigned them to Venice, but in reality they were ruled by a lord called Maio, under Venetian protection.",
+   "gobierno": "The lordship passed to the Tocco family, which served the kings of Naples of the House of Anjou. Carlo I Tocco ruled from 1381 and extended his power on the coast of Epirus. Carlo II Tocco succeeded him in 1429. The counts had to keep a balance between Venice and the Ottomans.",
+   "desenlace": "Leonardo III Tocco lost the islands in 1479, when the Ottomans invaded them. Venice and the Spanish general Gonzalo Fernández de Córdoba conquered Cephalonia in 1500. The island was Venetian until the fall of the republic, in 1797. It then passed through French and British hands before joining Greece."
+  },
+  "evolucion": [
+   {
+    "anio": 1204,
+    "texto": "El reparto del Imperio bizantino asigna las islas a Venecia.",
+    "text": "The division of the Byzantine Empire assigns the islands to Venice."
+   },
+   {
+    "anio": 1381,
+    "texto": "Carlo I Tocco empieza su largo gobierno al frente de las islas.",
+    "text": "Carlo I Tocco begins his long rule at the head of the islands."
+   },
+   {
+    "anio": 1429,
+    "texto": "Muere Carlo I Tocco, y lo hereda su sobrino Carlo II Tocco.",
+    "text": "Carlo I Tocco dies, and his nephew Carlo II Tocco inherits from him."
+   },
+   {
+    "anio": 1479,
+    "texto": "Los otomanos invaden las islas y expulsan a Leonardo III Tocco.",
+    "text": "The Ottomans invade the islands and expel Leonardo III Tocco."
+   },
+   {
+    "anio": 1500,
+    "texto": "Venecia conquista Cefalonia con la ayuda de una flota española.",
+    "text": "Venice conquers Cephalonia with the help of a Spanish fleet."
+   },
+   {
+    "anio": 1797,
+    "texto": "Cae la república de Venecia, y los franceses ocupan las islas.",
+    "text": "The republic of Venice falls, and the French occupy the islands."
+   }
+  ]
+ },
+ "Ducado de Varsovia": {
+  "resumen": "Estado polaco que Napoleón creó en 1807 con las tierras que Prusia había tomado en los repartos de Polonia. Federico Augusto III de Sajonia fue su único duque. Sus soldados lucharon junto a los franceses en Rusia. El Congreso de Viena lo suprimió en 1815 y entregó la mayor parte al zar.",
+  "summary": "A Polish state that Napoleon created in 1807 with the lands that Prussia had taken in the partitions of Poland. Frederick Augustus III of Saxony was its only duke. Its soldiers fought alongside the French in Russia. The Congress of Vienna abolished it in 1815 and gave most of it to the tsar.",
+  "historia": {
+   "origen": "Rusia, Prusia y Austria se repartieron Polonia entre 1772 y 1795. Varsovia se rebeló en 1794, pero los rusos la vencieron. La ciudad quedó en manos de Prusia. Muchos polacos se unieron a los ejércitos franceses con la esperanza de recuperar su país.",
+   "gobierno": "Napoleón derrotó a Prusia y firmó la paz de Tilsit en 1807. Formó entonces un ducado polaco y se lo dio a Federico Augusto III de Sajonia, cuyos antepasados habían sido reyes de Polonia. El ducado incluía Varsovia y Poznań. Una guerra contra Austria lo amplió en 1809 con tierras del sur, como Sandomierz.",
+   "desenlace": "Los polacos participaron en la invasión de Rusia de 1812. La derrota de Napoleón dejó el ducado en manos de los rusos desde 1813. El Congreso de Viena creó en 1815 un reino de Polonia, unido a Rusia, con Varsovia como capital. Prusia recuperó Poznań y su región."
+  },
+  "history": {
+   "origen": "Russia, Prussia and Austria divided Poland between 1772 and 1795. Warsaw rebelled in 1794, but the Russians defeated it. The city was left in the hands of Prussia. Many Poles joined the French armies in the hope of recovering their country.",
+   "gobierno": "Napoleon defeated Prussia and signed the Peace of Tilsit in 1807. He then formed a Polish duchy and gave it to Frederick Augustus III of Saxony, whose ancestors had been kings of Poland. The duchy included Warsaw and Poznań. A war against Austria enlarged it in 1809 with lands in the south, such as Sandomierz.",
+   "desenlace": "The Poles took part in the invasion of Russia in 1812. Napoleon’s defeat left the duchy in Russian hands from 1813. In 1815 the Congress of Vienna created a kingdom of Poland, united to Russia, with Warsaw as its capital. Prussia recovered Poznań and its region."
+  },
+  "evolucion": [
+   {
+    "anio": 1807,
+    "texto": "Napoleón crea el ducado y lo entrega a Federico Augusto III de Sajonia.",
+    "text": "Napoleon creates the duchy and gives it to Frederick Augustus III of Saxony."
+   },
+   {
+    "anio": 1809,
+    "texto": "El ducado crece después de una guerra victoriosa contra Austria.",
+    "text": "The duchy grows after a victorious war against Austria."
+   },
+   {
+    "anio": 1812,
+    "texto": "Los soldados polacos participan en la invasión de Rusia con Napoleón.",
+    "text": "Polish soldiers take part in the invasion of Russia with Napoleon."
+   },
+   {
+    "anio": 1813,
+    "texto": "Las tropas rusas ocupan el país después de la retirada francesa.",
+    "text": "Russian troops occupy the country after the French retreat."
+   },
+   {
+    "anio": 1815,
+    "texto": "El Congreso de Viena suprime el ducado y crea un reino unido a Rusia.",
+    "text": "The Congress of Vienna abolishes the duchy and creates a kingdom united to Russia."
+   }
+  ]
+ },
+ "Sajonia-Coburgo": {
+  "resumen": "Ducado del sur de Turingia gobernado por una rama de los Wettin. Sus tierras eran pequeñas, pero sus matrimonios la convirtieron en una de las familias más influyentes de Europa. De ella salieron los reyes de Bélgica, Portugal y Bulgaria. Se unió a Gotha en 1826.",
+  "summary": "A duchy in southern Thuringia ruled by a branch of the Wettins. Its lands were small, but its marriages made it one of the most influential families in Europe. The kings of Belgium, Portugal and Bulgaria came from it. It was joined to Gotha in 1826.",
+  "historia": {
+   "origen": "Coburgo aparece en los documentos en 1056. Fue de los condes de Henneberg y pasó a los Wettin en 1353. Juan Casimiro de Sajonia-Coburgo la hizo residencia de un ducado propio a finales del siglo XVI. Murió en 1633 sin hijos, y sus tierras pasaron a otras ramas de la familia.",
+   "gobierno": "El duque Ernesto I de Sajonia-Gotha reunió gran parte de Turingia en el siglo XVII. Sus hijos la dividieron después de su muerte. Uno de ellos recibió Coburgo y otro Saalfeld. La rama de Saalfeld heredó Coburgo en el siglo XVIII, después de un largo pleito con sus parientes.",
+   "desenlace": "Ernesto I de Sajonia-Coburgo y Gotha gobernó desde 1806 y luchó contra Napoleón. Consiguió Gotha en 1826 y entregó Saalfeld a otra rama. Su hermano Leopoldo fue rey de los belgas en 1831, y su sobrino Fernando fue rey de Portugal por matrimonio. Su hijo Alberto se casó con la reina Victoria en 1840."
+  },
+  "history": {
+   "origen": "Coburg appears in documents in 1056. It belonged to the counts of Henneberg and passed to the Wettins in 1353. John Casimir of Saxe-Coburg made it the residence of a duchy of its own at the end of the 16th century. He died in 1633 without children, and his lands passed to other branches of the family.",
+   "gobierno": "Duke Ernest I of Saxe-Gotha brought together a large part of Thuringia in the 17th century. His sons divided it after his death. One of them received Coburg and another Saalfeld. The Saalfeld branch inherited Coburg in the 18th century, after a long lawsuit with its relatives.",
+   "desenlace": "Ernest I of Saxe-Coburg and Gotha ruled from 1806 and fought Napoleon. He obtained Gotha in 1826 and handed Saalfeld to another branch. His brother Leopold was king of the Belgians in 1831, and his nephew Ferdinand was king of Portugal by marriage. His son Albert married Queen Victoria in 1840."
+  },
+  "evolucion": [
+   {
+    "anio": 1353,
+    "texto": "Coburgo pasa de los condes de Henneberg a la familia Wettin.",
+    "text": "Coburg passes from the counts of Henneberg to the Wettin family."
+   },
+   {
+    "anio": 1596,
+    "texto": "Juan Casimiro de Sajonia-Coburgo empieza a gobernar su propio ducado.",
+    "text": "John Casimir of Saxe-Coburg begins to rule his own duchy."
+   },
+   {
+    "anio": 1633,
+    "texto": "Muere Juan Casimiro de Sajonia-Coburgo sin dejar herederos.",
+    "text": "John Casimir of Saxe-Coburg dies without leaving heirs."
+   },
+   {
+    "anio": 1806,
+    "texto": "Ernesto I de Sajonia-Coburgo y Gotha hereda el ducado en plena guerra.",
+    "text": "Ernest I of Saxe-Coburg and Gotha inherits the duchy in the middle of the war."
+   },
+   {
+    "anio": 1826,
+    "texto": "Coburgo y Gotha se unen bajo un mismo duque.",
+    "text": "Coburg and Gotha are united under a single duke."
+   },
+   {
+    "anio": 1840,
+    "texto": "Alberto, hijo del duque, se casa con la reina Victoria del Reino Unido.",
+    "text": "Albert, son of the duke, marries Queen Victoria of the United Kingdom."
+   }
+  ]
+ },
+ "Sajonia-Gotha": {
+  "conEnlace": [
+   "ERNST1SCG"
+  ],
+  "resumen": "Ducado de Turingia que Ernesto I de Sajonia-Gotha convirtió en un estado modelo en el siglo XVII. Construyó allí el gran palacio de Friedenstein. Sus descendientes gobernaron Gotha y Altenburgo hasta 1825. La familia se extinguió, y Gotha se unió a Coburgo un año después.",
+  "summary": "A duchy in Thuringia that Ernest I of Saxe-Gotha turned into a model state in the 17th century. He built the great palace of Friedenstein there. His descendants ruled Gotha and Altenburg until 1825. The family died out, and Gotha was joined to Coburg a year later.",
+  "historia": {
+   "origen": "Gotha era una aldea de un monasterio en el siglo X. Creció como ciudad de los landgraves de Turingia y pasó a los Wettin en 1440. Los príncipes de la rama Ernestina la recibieron en el reparto de 1485. Esta rama se dividió muchas veces entre los hermanos.",
+   "gobierno": "Ernesto I de Sajonia-Gotha, llamado el Piadoso, recibió la ciudad en 1640. Reconstruyó el país después de la guerra de los Treinta Años y cuidó las escuelas. Heredó nuevas tierras de sus parientes. Tuvo muchos hijos, y estos se repartieron el ducado. Una ley de 1685 estableció que Gotha y Altenburgo no se podían dividir.",
+   "desenlace": "Ernesto II de Sajonia-Gotha-Altenburgo gobernó en la época de la Ilustración. Augusto de Sajonia-Gotha-Altenburgo fue un gran admirador de Napoleón. Su hermano, el último duque, murió en 1825. Los parientes se repartieron la herencia, y Ernesto I de Sajonia-Coburgo y Gotha se quedó con Gotha."
+  },
+  "history": {
+   "origen": "Gotha was a village belonging to a monastery in the 10th century. It grew as a town of the landgraves of Thuringia and passed to the Wettins in 1440. The princes of the Ernestine branch received it in the division of 1485. This branch was divided many times among brothers.",
+   "gobierno": "Ernest I of Saxe-Gotha, called the Pious, received the city in 1640. He rebuilt the country after the Thirty Years’ War and looked after the schools. He inherited new lands from his relatives. He had many sons, and they shared out the duchy. A law of 1685 laid down that Gotha and Altenburg could not be divided.",
+   "desenlace": "Ernest II of Saxe-Gotha-Altenburg ruled in the age of the Enlightenment. Augustus of Saxe-Gotha-Altenburg was a great admirer of Napoleon. His brother, the last duke, died in 1825. The relatives divided the inheritance, and Ernest I of Saxe-Coburg and Gotha kept Gotha."
+  },
+  "evolucion": [
+   {
+    "anio": 1440,
+    "texto": "La ciudad de Gotha pasa a la familia Wettin con el resto de Turingia.",
+    "text": "The city of Gotha passes to the Wettin family with the rest of Thuringia."
+   },
+   {
+    "anio": 1640,
+    "texto": "Ernesto I de Sajonia-Gotha recibe la ciudad y organiza el ducado.",
+    "text": "Ernest I of Saxe-Gotha receives the city and organises the duchy."
+   },
+   {
+    "anio": 1672,
+    "texto": "Ernesto I de Sajonia-Gotha hereda Altenburgo y amplía sus tierras.",
+    "text": "Ernest I of Saxe-Gotha inherits Altenburg and enlarges his lands."
+   },
+   {
+    "anio": 1685,
+    "texto": "Una ley de la familia prohíbe separar Gotha y Altenburgo.",
+    "text": "A family law forbids the separation of Gotha and Altenburg."
+   },
+   {
+    "anio": 1804,
+    "texto": "Augusto de Sajonia-Gotha-Altenburgo, admirador de Napoleón, hereda el ducado.",
+    "text": "Augustus of Saxe-Gotha-Altenburg, an admirer of Napoleon, inherits the duchy."
+   },
+   {
+    "anio": 1825,
+    "texto": "Se extingue la familia ducal y sus parientes se reparten las tierras.",
+    "text": "The ducal family dies out and its relatives divide the lands."
+   }
+  ]
+ },
+ "Principado episcopal de Hildesheim": {
+  "resumen": "Estado gobernado por los obispos de Hildesheim, en el norte de Alemania. El emperador Luis I el Piadoso fundó el obispado en el siglo IX. Perdió casi todas sus tierras en una guerra a comienzos del siglo XVI y las recuperó en el XVII. Prusia lo suprimió en 1802.",
+  "summary": "A state governed by the bishops of Hildesheim, in northern Germany. Emperor Louis I the Pious founded the bishopric in the 9th century. It lost almost all its lands in a war at the beginning of the 16th century and recovered them in the 17th. Prussia abolished it in 1802.",
+  "historia": {
+   "origen": "Luis el Piadoso creó el obispado para la tierra de los sajones, que su padre, Carlomagno, había conquistado. Dependía del arzobispo de Maguncia. El obispo Bernward, maestro del emperador Otón III, gobernó entre 993 y 1022. Protegió a los artistas y levantó la gran iglesia de San Miguel.",
+   "gobierno": "La ciudad recibió sus derechos en 1249. Los vecinos y los obispos se enfrentaron a menudo. Una guerra con los duques de Brunswick empezó en 1514 y acabó muy mal para el obispo. Los duques se quedaron en 1523 con casi todas las tierras del principado.",
+   "desenlace": "La familia real de Baviera ocupó el obispado desde 1573, con Ernesto, Fernando y Maximiliano Enrique. Las victorias católicas de la guerra de los Treinta Años le devolvieron las tierras perdidas. Clemente Augusto de Baviera fue el último obispo de esa familia. Prusia ocupó el principado en 1802, y Hannover lo recibió en 1813."
+  },
+  "history": {
+   "origen": "Louis the Pious created the bishopric for the land of the Saxons, which his father, Charlemagne, had conquered. It depended on the archbishop of Mainz. Bishop Bernward, tutor of Emperor Otto III, governed between 993 and 1022. He protected artists and raised the great church of Saint Michael.",
+   "gobierno": "The city received its rights in 1249. The townspeople and the bishops often clashed. A war with the dukes of Brunswick began in 1514 and ended very badly for the bishop. In 1523 the dukes took almost all the lands of the principality.",
+   "desenlace": "The ruling family of Bavaria held the bishopric from 1573, with Ernest, Ferdinand and Maximilian Henry. The Catholic victories of the Thirty Years’ War gave it back the lost lands. Clemens August of Bavaria was the last bishop of that family. Prussia occupied the principality in 1802, and Hanover received it in 1813."
+  },
+  "evolucion": [
+   {
+    "anio": 993,
+    "texto": "Bernward empieza su gobierno y hace de Hildesheim un centro del arte.",
+    "text": "Bernward begins his rule and makes Hildesheim a centre of art."
+   },
+   {
+    "anio": 1249,
+    "texto": "La ciudad obtiene sus derechos y reclama más libertad a los obispos.",
+    "text": "The city obtains its rights and demands more freedom from the bishops."
+   },
+   {
+    "anio": 1523,
+    "texto": "Los duques de Brunswick se quedan con casi todas las tierras del obispo.",
+    "text": "The dukes of Brunswick take almost all the bishop’s lands."
+   },
+   {
+    "anio": 1573,
+    "texto": "Ernesto de Baviera es el primer obispo de la familia real bávara.",
+    "text": "Ernest of Bavaria is the first bishop from the ruling family of Bavaria."
+   },
+   {
+    "anio": 1629,
+    "texto": "Las tropas católicas devuelven al obispo las tierras perdidas.",
+    "text": "Catholic troops return the lost lands to the bishop."
+   },
+   {
+    "anio": 1802,
+    "texto": "Prusia ocupa el principado y termina el gobierno de los obispos.",
+    "text": "Prussia occupies the principality and the rule of the bishops ends."
+   },
+   {
+    "anio": 1813,
+    "texto": "Hannover recibe Hildesheim después de la derrota de Napoleón.",
+    "text": "Hanover receives Hildesheim after the defeat of Napoleon."
+   }
+  ]
+ }
+}

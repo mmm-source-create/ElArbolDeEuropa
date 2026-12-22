@@ -1,0 +1,596 @@
+{
+ "La Marche": {
+  "conEnlace": [
+   "CARLOS5",
+   "JUANA2NAP"
+  ],
+  "resumen": "Condado del centro de Francia, entre el Limusín y el Berry. Estaba dividido en dos partes, con capital en Guéret y en Bellac. Fue de los Lusignan y después de una rama de la casa de Borbón. Francisco I se lo quitó al condestable de Borbón en el siglo XVI y lo unió a la corona.",
+  "summary": "A county in central France, between the Limousin and Berry. It was divided into two parts, with capitals at Guéret and Bellac. It belonged to the Lusignans and later to a branch of the House of Bourbon. Francis I took it from the constable of Bourbon in the 16th century and joined it to the crown.",
+  "historia": {
+   "origen": "La Marche era una tierra de frontera, y de ahí viene su nombre. La familia Lusignan, que dio reyes a Chipre y a Jerusalén, la consiguió a finales del siglo XII. El rey Felipe IV de Francia la confiscó a comienzos del siglo XIV. Su hijo la convirtió en 1316 en un condado para un hermano menor.",
+   "gobierno": "Los Borbones la recibieron poco después. Jaime I de Borbón-La Marche fue condestable de Francia y murió en 1362 de las heridas de una batalla. Le sucedió su hijo, Juan I de Borbón-La Marche. Su nieto, Jaime II de Borbón-La Marche, se casó con la reina Juana II de Nápoles, pero no consiguió gobernar allí.",
+   "desenlace": "La hija de Jaime II llevó el condado a la familia Armagnac con su matrimonio. Luis XI castigó a los Armagnac por rebelarse y entregó La Marche a otra rama de los Borbones. Francisco I la confiscó en 1525, cuando el condestable de Borbón se pasó al bando de Carlos V. La unió para siempre a la corona en 1531."
+  },
+  "history": {
+   "origen": "La Marche was a borderland, and that is where its name comes from. The Lusignan family, which gave kings to Cyprus and Jerusalem, obtained it at the end of the 12th century. King Philip IV of France confiscated it at the beginning of the 14th century. In 1316 his son turned it into a county for a younger brother.",
+   "gobierno": "The Bourbons received it soon afterwards. James I of Bourbon-La Marche was constable of France and died in 1362 of the wounds from a battle. He was succeeded by his son, John I of Bourbon-La Marche. His grandson, James II of Bourbon-La Marche, married Queen Joanna II of Naples, but did not manage to rule there.",
+   "desenlace": "The daughter of James II took the county to the Armagnac family with her marriage. Louis XI punished the Armagnacs for rebelling and gave La Marche to another branch of the Bourbons. Francis I confiscated it in 1525, when the constable of Bourbon went over to the side of Charles V. He joined it to the crown for ever in 1531."
+  },
+  "evolucion": [
+   {
+    "anio": 1316,
+    "texto": "El rey de Francia hace de La Marche un condado para su hermano.",
+    "text": "The king of France makes La Marche a county for his brother."
+   },
+   {
+    "anio": 1342,
+    "texto": "Jaime I de Borbón-La Marche recibe el condado y funda una nueva rama.",
+    "text": "James I of Bourbon-La Marche receives the county and founds a new branch."
+   },
+   {
+    "anio": 1393,
+    "texto": "Jaime II de Borbón-La Marche hereda el condado de su padre.",
+    "text": "James II of Bourbon-La Marche inherits the county from his father."
+   },
+   {
+    "anio": 1429,
+    "texto": "Un matrimonio lleva La Marche a la familia de los Armagnac.",
+    "text": "A marriage takes La Marche to the Armagnac family."
+   },
+   {
+    "anio": 1525,
+    "texto": "Francisco I confisca el condado al condestable de Borbón, que lo había traicionado.",
+    "text": "Francis I confiscates the county from the constable of Bourbon, who had betrayed him."
+   },
+   {
+    "anio": 1531,
+    "texto": "La Marche se une definitivamente a la corona de Francia.",
+    "text": "La Marche is joined to the crown of France for good."
+   }
+  ]
+ },
+ "Angulema": {
+  "conEnlace": [
+   "FRAN1FRA",
+   "LUISASAB"
+  ],
+  "resumen": "Condado del oeste de Francia, con centro en una ciudad fortificada sobre una colina. Isabel, su heredera, fue reina de Inglaterra en el siglo XIII. Lo recibió después una rama de la casa de Orleans. De ella nacieron Francisco I de Francia y su hermana Margarita, y el condado se convirtió en ducado en 1515.",
+  "summary": "A county in western France, centred on a fortified city on a hill. Isabella, its heiress, was queen of England in the 13th century. It was later given to a branch of the House of Orléans. Francis I of France and his sister Marguerite were born into it, and the county became a duchy in 1515.",
+  "historia": {
+   "origen": "La ciudad fue de los visigodos y pasó a los francos en 507. Los normandos la destruyeron en el siglo IX. Se convirtió después en la capital de un condado. La familia de los Taillefer lo gobernó desde el siglo X hasta finales del XII. La catedral de San Pedro se levantó en aquella época.",
+   "gobierno": "Isabel, hija del último conde, se casó con Juan I de Inglaterra. Cuando enviudó, volvió a Francia y se casó en 1220 con Hugo de Lusignan. Sus descendientes tuvieron el condado hasta comienzos del siglo XIV. El rey Felipe IV de Francia lo unió a la corona. Los ingleses lo ocuparon entre 1360 y 1373.",
+   "desenlace": "El condado pasó a los Orleans. Juan de Orleans fue rehén de los ingleses durante más de treinta años y volvió en 1445. Le sucedió su hijo, Carlos de Orleans-Angulema, casado con Luisa de Saboya. El hijo de ambos fue rey de Francia en 1515, y ese año hizo de Angulema un ducado para su madre."
+  },
+  "history": {
+   "origen": "The city belonged to the Visigoths and passed to the Franks in 507. The Normans destroyed it in the 9th century. It later became the capital of a county. The Taillefer family ruled it from the 10th century to the end of the 12th. The cathedral of Saint Peter was built at that time.",
+   "gobierno": "Isabella, daughter of the last count, married John, King of England. When she was widowed, she returned to France and in 1220 married Hugh of Lusignan. Their descendants held the county until the beginning of the 14th century. King Philip IV of France joined it to the crown. The English occupied it between 1360 and 1373.",
+   "desenlace": "The county passed to the Orléans family. John of Orléans was a hostage of the English for more than thirty years and returned in 1445. He was succeeded by his son, Charles of Orléans-Angoulême, married to Louise of Savoy. Their son became king of France in 1515, and that year he made Angoulême a duchy for his mother."
+  },
+  "evolucion": [
+   {
+    "anio": 1220,
+    "texto": "Isabel de Angulema, viuda del rey de Inglaterra, se casa con un Lusignan.",
+    "text": "Isabella of Angoulême, widow of the king of England, marries a Lusignan."
+   },
+   {
+    "anio": 1302,
+    "texto": "Felipe IV de Francia une la ciudad y el condado a la corona.",
+    "text": "Philip IV of France joins the city and the county to the crown."
+   },
+   {
+    "anio": 1373,
+    "texto": "Los franceses recuperan la ciudad, que habían ocupado los ingleses.",
+    "text": "The French recover the city, which the English had occupied."
+   },
+   {
+    "anio": 1407,
+    "texto": "Juan de Orleans recibe el condado y funda la rama de Angulema.",
+    "text": "John of Orléans receives the county and founds the Angoulême branch."
+   },
+   {
+    "anio": 1467,
+    "texto": "Carlos de Orleans-Angulema hereda el condado de su padre.",
+    "text": "Charles of Orléans-Angoulême inherits the county from his father."
+   },
+   {
+    "anio": 1515,
+    "texto": "Francisco I de Francia, nacido en esta familia, crea el ducado de Angulema.",
+    "text": "Francis I of France, born into this family, creates the duchy of Angoulême."
+   }
+  ]
+ },
+ "Ducado de Głogów": {
+  "conEnlace": [
+   "FRED2PRUSSIA"
+  ],
+  "resumen": "Ducado del norte de Silesia, en la actual Polonia, situado junto al río Óder. Lo gobernó una rama de los Piast desde mediados del siglo XIII. Enrique III de Głogów dominó también Gran Polonia. El ducado quedó bajo la autoridad de Bohemia en el siglo XIV y desapareció en 1506.",
+  "summary": "A duchy in northern Silesia, in present-day Poland, on the river Oder. A branch of the Piasts ruled it from the middle of the 13th century. Henry III of Głogów also controlled Greater Poland. The duchy came under the authority of Bohemia in the 14th century and disappeared in 1506.",
+  "historia": {
+   "origen": "La ciudad resistió en 1109 el asedio del emperador Enrique V, que luchaba contra Boleslao III de Polonia. Los propios polacos la quemaron en 1157 para que no la aprovechara Federico I Barbarroja. Los nietos de Enrique I de Silesia se repartieron la región, y Głogów fue la capital de un ducado propio.",
+   "gobierno": "Conrado I de Głogów fue el primer duque. Construyó un castillo y dio a la ciudad las leyes alemanas para atraer a nuevos vecinos. Su hijo, Enrique III de Głogów, quiso ser rey de Polonia. Ocupó Gran Polonia en 1306, pero murió tres años después, y sus hijos perdieron aquella región.",
+   "desenlace": "Premislao de Głogów murió en 1331, y el rey de Bohemia se quedó con una parte de la ciudad. Los duques siguientes fueron vasallos de Praga. El ducado dejó de existir como estado en 1506, y pasó a los Habsburgo en 1526 con el resto de Bohemia. Federico II de Prusia lo conquistó en 1741."
+  },
+  "history": {
+   "origen": "In 1109 the city resisted the siege of Emperor Henry V, who was fighting Bolesław III of Poland. The Poles themselves burned it in 1157 so that Frederick I Barbarossa could not make use of it. The grandsons of Henry I of Silesia divided the region, and Głogów was the capital of a duchy of its own.",
+   "gobierno": "Konrad I of Głogów was the first duke. He built a castle and gave the city German law to attract new townspeople. His son, Henry III of Głogów, wanted to be king of Poland. He occupied Greater Poland in 1306, but died three years later, and his sons lost that region.",
+   "desenlace": "Przemko of Głogów died in 1331, and the king of Bohemia took part of the city. The dukes who followed were vassals of Prague. The duchy ceased to exist as a state in 1506, and passed to the Habsburgs in 1526 with the rest of Bohemia. Frederick II of Prussia conquered it in 1741."
+  },
+  "evolucion": [
+   {
+    "anio": 1109,
+    "texto": "La ciudad resiste el asedio del ejército del emperador Enrique V.",
+    "text": "The city resists the siege of the army of Emperor Henry V."
+   },
+   {
+    "anio": 1251,
+    "texto": "Conrado I de Głogów recibe la ciudad y funda el nuevo ducado.",
+    "text": "Konrad I of Głogów receives the city and founds the new duchy."
+   },
+   {
+    "anio": 1274,
+    "texto": "Enrique III de Głogów sucede a su padre y aspira al trono polaco.",
+    "text": "Henry III of Głogów succeeds his father and aspires to the Polish throne."
+   },
+   {
+    "anio": 1331,
+    "texto": "Muere Premislao de Głogów, y el rey de Bohemia interviene en el ducado.",
+    "text": "Przemko of Głogów dies, and the king of Bohemia intervenes in the duchy."
+   },
+   {
+    "anio": 1506,
+    "texto": "Głogów deja de ser un estado y queda unido a la corona de Bohemia.",
+    "text": "Głogów ceases to be a state and is united to the crown of Bohemia."
+   },
+   {
+    "anio": 1741,
+    "texto": "El ejército de Federico II de Prusia toma la ciudad por sorpresa.",
+    "text": "The army of Frederick II of Prussia takes the city by surprise."
+   }
+  ]
+ },
+ "República Cisalpina": {
+  "resumen": "Estado del norte de Italia creado por Napoleón Bonaparte en 1797, con capital en Milán. Tenía leyes propias, pero dependía de Francia. Los austriacos y los rusos la ocuparon en 1799, y Napoleón la restableció un año después. Se llamó República Italiana desde 1802 y fue reino desde 1805.",
+  "summary": "A state in northern Italy created by Napoleon Bonaparte in 1797, with its capital at Milan. It had its own laws, but depended on France. The Austrians and Russians occupied it in 1799, and Napoleon restored it a year later. It was called the Italian Republic from 1802 and was a kingdom from 1805.",
+  "historia": {
+   "origen": "El ejército francés venció a los austriacos en el norte de Italia en 1796. Napoleón unió las tierras de Milán, Módena, Bérgamo y Cremona con las del sur del Po. La nueva república se inauguró en Milán el 9 de julio de 1797. Austria la reconoció unos meses más tarde en el tratado de Campoformio.",
+   "gobierno": "La constitución imitaba a la francesa, con cinco directores y dos asambleas. El territorio se dividió en departamentos que llevaban nombres de ríos y montañas. Había libertad de cultos. Los franceses exigían dinero y soldados, y muchos campesinos se rebelaron. Los austriacos y los rusos entraron en Milán en abril de 1799.",
+   "desenlace": "La victoria de Marengo, en 1800, devolvió el país a los franceses. Napoleón reunió en Lyon a los diputados y cambió el nombre del estado por el de República Italiana en 1802. Fue su presidente, y Francesco Melzi d’Eril la gobernó en su ausencia. Napoleón la convirtió en 1805 en el reino de Italia."
+  },
+  "history": {
+   "origen": "The French army defeated the Austrians in northern Italy in 1796. Napoleon joined the lands of Milan, Modena, Bergamo and Cremona with those south of the Po. The new republic was inaugurated in Milan on 9 July 1797. Austria recognised it a few months later in the Treaty of Campo Formio.",
+   "gobierno": "The constitution imitated the French one, with five directors and two assemblies. The territory was divided into departments named after rivers and mountains. There was freedom of worship. The French demanded money and soldiers, and many peasants rebelled. The Austrians and Russians entered Milan in April 1799.",
+   "desenlace": "The victory at Marengo, in 1800, returned the country to the French. Napoleon gathered the deputies in Lyon and changed the name of the state to the Italian Republic in 1802. He was its president, and Francesco Melzi d’Eril governed it in his absence. Napoleon turned it into the kingdom of Italy in 1805."
+  },
+  "evolucion": [
+   {
+    "anio": 1797,
+    "texto": "La república se inaugura en Milán con una gran fiesta popular.",
+    "text": "The republic is inaugurated in Milan with a great popular festival."
+   },
+   {
+    "anio": 1799,
+    "texto": "Los austriacos y los rusos derrotan a los franceses y ocupan Milán.",
+    "text": "The Austrians and Russians defeat the French and occupy Milan."
+   },
+   {
+    "anio": 1800,
+    "texto": "Napoleón vence en Marengo y restablece la República Cisalpina.",
+    "text": "Napoleon wins at Marengo and restores the Cisalpine Republic."
+   },
+   {
+    "anio": 1802,
+    "texto": "La república cambia de nombre, y Napoleón Bonaparte es su presidente.",
+    "text": "The republic changes its name, and Napoleon Bonaparte is its president."
+   },
+   {
+    "anio": 1805,
+    "texto": "Napoleón se corona rey de Italia en Milán y termina la república.",
+    "text": "Napoleon crowns himself king of Italy in Milan and the republic ends."
+   }
+  ]
+ },
+ "Reino de Italia": {
+  "resumen": "Estado del norte y del este de Italia que existió entre 1805 y 1814. Napoleón Bonaparte fue su rey, y su hijastro Eugenio de Beauharnais lo gobernó desde Milán. Llegó a incluir Venecia, las Marcas y el Trentino. Desapareció con la derrota del emperador, y Austria ocupó una gran parte del territorio.",
+  "summary": "A state in northern and eastern Italy that existed between 1805 and 1814. Napoleon Bonaparte was its king, and his stepson Eugène de Beauharnais governed it from Milan. It came to include Venice, the Marches and Trentino. It disappeared with the emperor’s defeat, and Austria occupied a large part of the territory.",
+  "historia": {
+   "origen": "Napoleón era presidente de la República Italiana desde 1802. Cuando se hizo emperador de los franceses, decidió convertirla también en una monarquía. Se coronó en la catedral de Milán en mayo de 1805. Dejó el gobierno en manos de Eugenio de Beauharnais, hijo de la emperatriz Josefina, con el título de virrey.",
+   "gobierno": "El reino creció con las victorias francesas. Recibió Venecia, Istria y Dalmacia en 1806, las Marcas en 1808 y el Trentino en 1810. Napoleón tenía un poder casi sin límites y suprimió la asamblea. Mejoraron el comercio y las escuelas, pero miles de italianos murieron en las guerras del emperador.",
+   "desenlace": "El ejército de Eugenio participó en la campaña de Rusia de 1812 y defendió después el norte de Italia. Napoleón abdicó en abril de 1814. Un grupo de milaneses se rebeló contra los ministros del reino, y Eugenio se retiró a Baviera. El Congreso de Viena entregó Lombardía y Venecia a los austriacos."
+  },
+  "history": {
+   "origen": "Napoleon had been president of the Italian Republic since 1802. When he became emperor of the French, he decided to turn it into a monarchy as well. He was crowned in Milan Cathedral in May 1805. He left the government in the hands of Eugène de Beauharnais, son of Empress Josephine, with the title of viceroy.",
+   "gobierno": "The kingdom grew with the French victories. It received Venice, Istria and Dalmatia in 1806, the Marches in 1808 and Trentino in 1810. Napoleon had almost unlimited power and abolished the assembly. Trade and schools improved, but thousands of Italians died in the emperor’s wars.",
+   "desenlace": "Eugène’s army took part in the Russian campaign of 1812 and later defended northern Italy. Napoleon abdicated in April 1814. A group of Milanese rebelled against the ministers of the kingdom, and Eugène withdrew to Bavaria. The Congress of Vienna gave Lombardy and Venice to the Austrians."
+  },
+  "evolucion": [
+   {
+    "anio": 1805,
+    "texto": "Napoleón Bonaparte se corona rey de Italia en la catedral de Milán.",
+    "text": "Napoleon Bonaparte is crowned king of Italy in Milan Cathedral."
+   },
+   {
+    "anio": 1806,
+    "texto": "El reino recibe Venecia, que Austria había perdido en la guerra.",
+    "text": "The kingdom receives Venice, which Austria had lost in the war."
+   },
+   {
+    "anio": 1808,
+    "texto": "Napoleón quita las Marcas al papa y las une al reino.",
+    "text": "Napoleon takes the Marches from the pope and joins them to the kingdom."
+   },
+   {
+    "anio": 1810,
+    "texto": "El reino se extiende hacia los Alpes con la llegada del Trentino.",
+    "text": "The kingdom extends towards the Alps with the arrival of Trentino."
+   },
+   {
+    "anio": 1814,
+    "texto": "Napoleón abdica, y los austriacos ocupan Milán y el norte del país.",
+    "text": "Napoleon abdicates, and the Austrians occupy Milan and the north of the country."
+   }
+  ]
+ },
+ "Reino de Etruria": {
+  "conEnlace": [
+   "CARLOS4ESP"
+  ],
+  "resumen": "Estado creado en 1801 con las tierras de Toscana y capital en Florencia. Napoleón se lo dio a los Borbones de Parma, parientes del rey de España. Luis I de Etruria murió dos años después, y su viuda gobernó por su hijo. Francia ocupó el país en 1807 y puso fin al reino.",
+  "summary": "A state created in 1801 with the lands of Tuscany and its capital at Florence. Napoleon gave it to the Bourbons of Parma, relatives of the king of Spain. Louis I of Etruria died two years later, and his widow ruled for their son. France occupied the country in 1807 and put an end to the kingdom.",
+  "historia": {
+   "origen": "Toscana era un gran ducado de los Habsburgo. Napoleón venció a Austria y firmó con ella la paz de Lunéville en 1801. El gran duque perdió su estado. Francia quería la amistad de España y los ducados de Parma, y ofreció Toscana al heredero de Parma, casado con una hija de Carlos IV. El nombre recordaba a los antiguos etruscos.",
+   "gobierno": "Luis I de Etruria llegó a Florencia en agosto de 1801. Estaba enfermo, y su esposa se ocupaba de los asuntos del gobierno. Murió en 1803. María Luisa de Borbón, reina de Etruria, fue regente en nombre de su hijo, Carlos Luis de Borbón, que tenía tres años. Las tropas extranjeras recorrían el país y vivían a su costa.",
+   "desenlace": "Francia y España firmaron el tratado de Fontainebleau en 1807. La reina tuvo que abandonar Florencia ese mismo año. Napoleón le había prometido otro reino en el norte de Portugal, pero no cumplió su palabra. Toscana formó tres departamentos franceses. Los Habsburgo la recuperaron en 1814, y los Borbones recibieron Lucca."
+  },
+  "history": {
+   "origen": "Tuscany was a grand duchy of the Habsburgs. Napoleon defeated Austria and signed the Peace of Lunéville with it in 1801. The grand duke lost his state. France wanted the friendship of Spain and the duchies of Parma, and offered Tuscany to the heir of Parma, married to a daughter of Charles IV. The name recalled the ancient Etruscans.",
+   "gobierno": "Louis I of Etruria arrived in Florence in August 1801. He was ill, and his wife dealt with the affairs of government. He died in 1803. Maria Luisa of Spain, Queen of Etruria, was regent in the name of her son, Charles Louis of Bourbon, who was three years old. Foreign troops crossed the country and lived at its expense.",
+   "desenlace": "France and Spain signed the Treaty of Fontainebleau in 1807. The queen had to leave Florence that same year. Napoleon had promised her another kingdom in northern Portugal, but did not keep his word. Tuscany formed three French departments. The Habsburgs recovered it in 1814, and the Bourbons received Lucca."
+  },
+  "evolucion": [
+   {
+    "anio": 1801,
+    "texto": "Napoleón crea el reino para Luis I de Etruria, de la familia de Parma.",
+    "text": "Napoleon creates the kingdom for Louis I of Etruria, of the Parma family."
+   },
+   {
+    "anio": 1803,
+    "texto": "Muere Luis I de Etruria, y su viuda gobierna en nombre de su hijo.",
+    "text": "Louis I of Etruria dies, and his widow rules in the name of their son."
+   },
+   {
+    "anio": 1807,
+    "texto": "El tratado de Fontainebleau suprime el reino, y la reina deja Florencia.",
+    "text": "The Treaty of Fontainebleau abolishes the kingdom, and the queen leaves Florence."
+   },
+   {
+    "anio": 1808,
+    "texto": "Toscana queda dividida en tres departamentos del Imperio francés.",
+    "text": "Tuscany is divided into three departments of the French Empire."
+   }
+  ]
+ },
+ "Principado de Elba": {
+  "resumen": "Isla del mar Tirreno, frente a la costa de Toscana, que fue un pequeño estado para Napoleón entre 1814 y 1815. El emperador vencido conservó allí su título y un ejército diminuto. Escapó diez meses después para recuperar el trono de Francia. El Congreso de Viena entregó la isla a Toscana.",
+  "summary": "An island in the Tyrrhenian Sea, off the coast of Tuscany, that was a small state for Napoleon between 1814 and 1815. The defeated emperor kept his title and a tiny army there. He escaped ten months later to recover the throne of France. The Congress of Vienna gave the island to Tuscany.",
+  "historia": {
+   "origen": "Elba tenía minas de hierro que ya explotaban los etruscos. Perteneció a Pisa durante la Edad Media y pasó después a los señores de Piombino. Los piratas la atacaron muchas veces. Cosme I de Médici consiguió en 1557 el puerto principal y construyó allí la fortaleza de Portoferraio.",
+   "gobierno": "Los ingleses ocuparon la isla en 1796, y los franceses en 1799. Fue de Francia desde 1802. Napoleón Bonaparte abdicó en abril de 1814, y sus enemigos le dieron Elba como estado propio. Desembarcó en mayo. Mejoró los caminos, las minas y los cultivos, y recibió la visita de su madre y de su hermana Paulina.",
+   "desenlace": "Napoleón temía que lo llevaran a un lugar más lejano y sabía que muchos franceses lo echaban de menos. Salió en secreto de Portoferraio el 26 de febrero de 1815 con unos mil soldados. Llegó a París y gobernó durante cien días, hasta Waterloo. Elba formó parte del gran ducado de Toscana y se unió a Italia en 1860."
+  },
+  "history": {
+   "origen": "Elba had iron mines that the Etruscans already worked. It belonged to Pisa during the Middle Ages and later passed to the lords of Piombino. Pirates attacked it many times. Cosimo I de’ Medici obtained the main port in 1557 and built the fortress of Portoferraio there.",
+   "gobierno": "The English occupied the island in 1796, and the French in 1799. It belonged to France from 1802. Napoleon Bonaparte abdicated in April 1814, and his enemies gave him Elba as a state of his own. He landed in May. He improved the roads, mines and crops, and received visits from his mother and his sister Pauline.",
+   "desenlace": "Napoleon feared that he would be taken to a more distant place and knew that many French people missed him. He left Portoferraio in secret on 26 February 1815 with about a thousand soldiers. He reached Paris and ruled for a hundred days, until Waterloo. Elba was part of the grand duchy of Tuscany and joined Italy in 1860."
+  },
+  "evolucion": [
+   {
+    "anio": 1557,
+    "texto": "Cosme I de Médici consigue Portoferraio y levanta su fortaleza.",
+    "text": "Cosimo I de’ Medici obtains Portoferraio and raises its fortress."
+   },
+   {
+    "anio": 1802,
+    "texto": "La paz de Amiens deja la isla de Elba en manos de Francia.",
+    "text": "The Peace of Amiens leaves the island of Elba in French hands."
+   },
+   {
+    "anio": 1814,
+    "texto": "Napoleón Bonaparte recibe la isla después de perder el trono de Francia.",
+    "text": "Napoleon Bonaparte receives the island after losing the throne of France."
+   },
+   {
+    "anio": 1815,
+    "texto": "Napoleón escapa a Francia, y la isla pasa al gran ducado de Toscana.",
+    "text": "Napoleon escapes to France, and the island passes to the grand duchy of Tuscany."
+   }
+  ]
+ },
+ "Anhalt": {
+  "resumen": "Principado del centro de Alemania, entre las montañas del Harz y el río Elba. Lo gobernó durante siete siglos la casa de Ascania, descendiente de Alberto el Oso. La familia se dividió muchas veces entre los hermanos. Las distintas ramas se reunieron en 1863 en un solo ducado, que terminó en 1918.",
+  "summary": "A principality in central Germany, between the Harz mountains and the river Elbe. The House of Ascania, descended from Albert the Bear, ruled it for seven centuries. The family was divided many times among brothers. The different branches came together in 1863 in a single duchy, which ended in 1918.",
+  "historia": {
+   "origen": "La familia procedía de los condes de Ballenstedt, en el Harz. Alberto el Oso conquistó Brandeburgo en el siglo XII. Sus hijos se repartieron la herencia: el mayor recibió Brandeburgo, y Bernardo se quedó con Anhalt. El nombre viene de un castillo del bosque, del que solo quedan ruinas.",
+   "gobierno": "La primera división llegó en el siglo XIII, y hubo muchas más. Los príncipes aceptaron la Reforma protestante entre 1527 y 1534. Joaquín Ernesto reunió todo el país en 1570, pero sus hijos lo repartieron de nuevo en 1603. Nacieron así las ramas de Dessau, Bernburg, Köthen y Zerbst.",
+   "desenlace": "Los príncipes de Bernburg y sus parientes recibieron el título de duque en tiempos de Napoleón. Alejo Federico Cristián de Anhalt-Bernburg fue el primero de ellos en usarlo, en 1806. Las ramas se fueron extinguiendo, y la de Dessau heredó a todas las demás. El último duque renunció al trono en la revolución de noviembre de 1918."
+  },
+  "history": {
+   "origen": "The family came from the counts of Ballenstedt, in the Harz. Albert the Bear conquered Brandenburg in the 12th century. His sons shared out the inheritance: the eldest received Brandenburg, and Bernard kept Anhalt. The name comes from a castle in the forest, of which only ruins remain.",
+   "gobierno": "The first division came in the 13th century, and there were many more. The princes accepted the Protestant Reformation between 1527 and 1534. Joachim Ernest brought the whole country together in 1570, but his sons divided it again in 1603. This is how the branches of Dessau, Bernburg, Köthen and Zerbst were born.",
+   "desenlace": "The princes of Bernburg and their relatives received the title of duke in the time of Napoleon. Alexius Frederick Christian of Anhalt-Bernburg was the first of them to use it, in 1806. The branches gradually died out, and that of Dessau inherited from all the others. The last duke gave up the throne in the revolution of November 1918."
+  },
+  "evolucion": [
+   {
+    "anio": 1570,
+    "texto": "Joaquín Ernesto reúne todas las tierras de la familia en un solo principado.",
+    "text": "Joachim Ernest brings all the family’s lands together in a single principality."
+   },
+   {
+    "anio": 1603,
+    "texto": "Los hijos de Joaquín Ernesto dividen Anhalt en cuatro partes.",
+    "text": "The sons of Joachim Ernest divide Anhalt into four parts."
+   },
+   {
+    "anio": 1793,
+    "texto": "Se extingue la rama de Zerbst, y las demás se reparten sus tierras.",
+    "text": "The Zerbst branch dies out, and the others divide its lands."
+   },
+   {
+    "anio": 1806,
+    "texto": "La rama de Bernburg recibe el título de duque del último emperador.",
+    "text": "The Bernburg branch receives the title of duke from the last emperor."
+   },
+   {
+    "anio": 1863,
+    "texto": "La rama de Dessau hereda Bernburg y reúne de nuevo todo el país.",
+    "text": "The Dessau branch inherits Bernburg and reunites the whole country."
+   },
+   {
+    "anio": 1918,
+    "texto": "La revolución alemana pone fin al gobierno de los duques de Anhalt.",
+    "text": "The German revolution puts an end to the rule of the dukes of Anhalt."
+   }
+  ]
+ },
+ "Anhalt-Dessau": {
+  "resumen": "Principado del centro de Alemania, a orillas del río Mulde, gobernado por una rama de la casa de Ascania desde 1603. Leopoldo I de Anhalt-Dessau fue uno de los generales más famosos de Prusia. Su nieto, Leopoldo III, dedicó su gobierno a las escuelas, la agricultura y los jardines.",
+  "summary": "A principality in central Germany, on the banks of the river Mulde, ruled by a branch of the House of Ascania from 1603. Leopold I, Prince of Anhalt-Dessau, was one of the most famous generals of Prussia. His grandson, Leopold III, devoted his reign to schools, agriculture and gardens.",
+  "historia": {
+   "origen": "Dessau aparece en los documentos en 1213. La fundaron colonos flamencos y alemanes. Los príncipes de Anhalt vivieron allí desde el siglo XVI. Cuando la familia se repartió sus tierras en 1603, la ciudad fue la capital de una de las ramas. Wallenstein venció cerca de ella a los protestantes en 1626.",
+   "gobierno": "Juan Jorge II de Anhalt-Dessau se casó con Enriqueta Catalina de Orange-Nassau, que trajo artistas y arquitectos holandeses. Ella gobernó después de la muerte de su marido, hasta 1698. El hijo de ambos, Leopoldo I de Anhalt-Dessau, sirvió a los reyes de Prusia durante medio siglo. Los soldados lo llamaban «el viejo de Dessau».",
+   "desenlace": "Leopoldo III Federico Francisco de Anhalt-Dessau dejó el ejército y viajó por Inglaterra, Francia e Italia. Mejoró los cultivos y la enseñanza. Mandó hacer en Wörlitz uno de los primeros jardines de estilo inglés de Alemania. Fue duque desde 1807. Sus descendientes reunieron todo Anhalt en 1863."
+  },
+  "history": {
+   "origen": "Dessau appears in documents in 1213. Flemish and German settlers founded it. The princes of Anhalt lived there from the 16th century. When the family divided its lands in 1603, the city was the capital of one of the branches. Wallenstein defeated the Protestants near it in 1626.",
+   "gobierno": "John George II, Prince of Anhalt-Dessau, married Henrietta Catherine of Orange-Nassau, who brought Dutch artists and architects. She ruled after her husband’s death, until 1698. Their son, Leopold I, Prince of Anhalt-Dessau, served the kings of Prussia for half a century. The soldiers called him “the Old Dessauer”.",
+   "desenlace": "Leopold III Frederick Francis of Anhalt-Dessau left the army and travelled through England, France and Italy. He improved farming and education. He had one of the first English-style gardens in Germany made at Wörlitz. He was duke from 1807. His descendants brought the whole of Anhalt together in 1863."
+  },
+  "evolucion": [
+   {
+    "anio": 1603,
+    "texto": "Dessau se convierte en la capital de una rama de la familia Ascania.",
+    "text": "Dessau becomes the capital of a branch of the Ascania family."
+   },
+   {
+    "anio": 1660,
+    "texto": "Juan Jorge II de Anhalt-Dessau hereda el principado de su padre.",
+    "text": "John George II, Prince of Anhalt-Dessau, inherits the principality from his father."
+   },
+   {
+    "anio": 1693,
+    "texto": "Enriqueta Catalina de Orange-Nassau gobierna en nombre de su hijo.",
+    "text": "Henrietta Catherine of Orange-Nassau rules in the name of her son."
+   },
+   {
+    "anio": 1698,
+    "texto": "Leopoldo I de Anhalt-Dessau toma el poder y sigue en el ejército prusiano.",
+    "text": "Leopold I, Prince of Anhalt-Dessau, takes power and remains in the Prussian army."
+   },
+   {
+    "anio": 1758,
+    "texto": "Leopoldo III Federico Francisco de Anhalt-Dessau empieza un reinado de reformas.",
+    "text": "Leopold III Frederick Francis of Anhalt-Dessau begins a reign of reforms."
+   },
+   {
+    "anio": 1807,
+    "texto": "El principado pasa a ser un ducado y entra en la Confederación del Rin.",
+    "text": "The principality becomes a duchy and joins the Confederation of the Rhine."
+   }
+  ]
+ },
+ "Anhalt-Zerbst": {
+  "conEnlace": [
+   "CATHERINE2RUS"
+  ],
+  "resumen": "Pequeño principado del centro de Alemania, al norte del río Elba, gobernado por una rama de la casa de Ascania desde 1603. De esta familia salió Catalina II de Rusia, que nació como princesa Sofía de Anhalt-Zerbst. La rama se extinguió en 1793, y sus parientes se repartieron las tierras.",
+  "summary": "A small principality in central Germany, north of the river Elbe, ruled by a branch of the House of Ascania from 1603. Catherine II of Russia, who was born Princess Sophie of Anhalt-Zerbst, came from this family. The branch died out in 1793, and its relatives divided the lands.",
+  "historia": {
+   "origen": "Zerbst fue la residencia de una rama de los príncipes de Anhalt desde la Edad Media. Aquella familia se extinguió, y la ciudad pasó a otros parientes. El reparto de 1603 creó un nuevo principado para Rodolfo, uno de los hijos de Joaquín Ernesto. Sus descendientes heredaron también Jever, junto al mar del Norte.",
+   "gobierno": "Cristián Augusto de Anhalt-Zerbst sirvió en el ejército de Prusia y mandó la plaza de Stettin, donde nació su hija Sofía en 1729. La madre, Juana Isabel de Holstein-Gottorp, era pariente de los zares. Consiguió casar a la joven con el heredero de Rusia. Sofía viajó a San Petersburgo en 1744 y tomó el nombre de Catalina.",
+   "desenlace": "Federico Augusto de Anhalt-Zerbst heredó el principado en 1747, y su madre gobernó por él durante cinco años. Se enemistó con Prusia y vivió casi siempre lejos de su país. Murió en 1793 sin hijos. Las otras ramas de Anhalt se repartieron el principado, y Catalina II de Rusia heredó Jever."
+  },
+  "history": {
+   "origen": "Zerbst was the residence of a branch of the princes of Anhalt from the Middle Ages. That family died out, and the city passed to other relatives. The division of 1603 created a new principality for Rudolph, one of the sons of Joachim Ernest. His descendants also inherited Jever, by the North Sea.",
+   "gobierno": "Christian August of Anhalt-Zerbst served in the Prussian army and commanded the fortress of Stettin, where his daughter Sophie was born in 1729. Her mother, Joanna Elisabeth of Holstein-Gottorp, was a relative of the tsars. She managed to marry the girl to the heir of Russia. Sophie travelled to Saint Petersburg in 1744 and took the name of Catherine.",
+   "desenlace": "Frederick Augustus, Prince of Anhalt-Zerbst, inherited the principality in 1747, and his mother ruled for him for five years. He fell out with Prussia and almost always lived far from his country. He died in 1793 without children. The other branches of Anhalt divided the principality, and Catherine II of Russia inherited Jever."
+  },
+  "evolucion": [
+   {
+    "anio": 1603,
+    "texto": "Rodolfo de Anhalt recibe Zerbst en el reparto con sus hermanos.",
+    "text": "Rudolph of Anhalt receives Zerbst in the division with his brothers."
+   },
+   {
+    "anio": 1667,
+    "texto": "La familia hereda el señorío de Jever, en la costa del mar del Norte.",
+    "text": "The family inherits the lordship of Jever, on the North Sea coast."
+   },
+   {
+    "anio": 1742,
+    "texto": "Cristián Augusto de Anhalt-Zerbst empieza a gobernar con su hermano.",
+    "text": "Christian August of Anhalt-Zerbst begins to rule with his brother."
+   },
+   {
+    "anio": 1747,
+    "texto": "Juana Isabel de Holstein-Gottorp gobierna en nombre de su hijo.",
+    "text": "Joanna Elisabeth of Holstein-Gottorp rules in the name of her son."
+   },
+   {
+    "anio": 1793,
+    "texto": "Muere Federico Augusto de Anhalt-Zerbst y se extingue la familia.",
+    "text": "Frederick Augustus, Prince of Anhalt-Zerbst, dies and the family dies out."
+   }
+  ]
+ },
+ "República francesa": {
+  "conEnlace": [
+   "LUIS16FRA"
+  ],
+  "resumen": "Régimen que nació en Francia en septiembre de 1792, cuando la Revolución suprimió la monarquía. Luis XVI fue ejecutado unos meses después. La república pasó por la época del Terror, por un gobierno de cinco directores y por el de Napoleón Bonaparte. Terminó en 1804, cuando este se hizo emperador.",
+  "summary": "A regime born in France in September 1792, when the Revolution abolished the monarchy. Louis XVI was executed a few months later. The republic went through the age of the Terror, a government of five directors and that of Napoleon Bonaparte. It ended in 1804, when he became emperor.",
+  "historia": {
+   "origen": "La Revolución había empezado en 1789. Los parisinos asaltaron el palacio del rey el 10 de agosto de 1792 y lo encerraron con su familia. Una nueva asamblea, la Convención, proclamó la república el 21 de septiembre. El día anterior, los franceses habían detenido al ejército prusiano en Valmy.",
+   "gobierno": "La guerra contra los reyes de Europa y las revueltas del interior llevaron al Terror. Robespierre dirigió el Comité de Salvación Pública y mandó a la guillotina a miles de personas. Cayó en julio de 1794. Una nueva constitución dio el poder en 1795 a cinco directores, que necesitaron al ejército para mantenerse.",
+   "desenlace": "Napoleón Bonaparte dio un golpe de Estado en noviembre de 1799 y gobernó como primer cónsul. Venció a Austria, firmó la paz con el papa y mandó redactar el Código Civil. Fue cónsul para toda la vida en 1802. El Senado lo nombró emperador en mayo de 1804, y la república desapareció."
+  },
+  "history": {
+   "origen": "The Revolution had begun in 1789. The Parisians stormed the king’s palace on 10 August 1792 and locked him up with his family. A new assembly, the Convention, proclaimed the republic on 21 September. The day before, the French had stopped the Prussian army at Valmy.",
+   "gobierno": "The war against the kings of Europe and the revolts at home led to the Terror. Robespierre directed the Committee of Public Safety and sent thousands of people to the guillotine. He fell in July 1794. In 1795 a new constitution gave power to five directors, who needed the army to stay in office.",
+   "desenlace": "Napoleon Bonaparte carried out a coup d’état in November 1799 and governed as first consul. He defeated Austria, signed peace with the pope and had the Civil Code drawn up. He became consul for life in 1802. The Senate named him emperor in May 1804, and the republic disappeared."
+  },
+  "evolucion": [
+   {
+    "anio": 1792,
+    "texto": "La Convención suprime la monarquía y proclama la república en París.",
+    "text": "The Convention abolishes the monarchy and proclaims the republic in Paris."
+   },
+   {
+    "anio": 1793,
+    "texto": "Luis XVI muere en la guillotina, y empieza la época del Terror.",
+    "text": "Louis XVI dies on the guillotine, and the age of the Terror begins."
+   },
+   {
+    "anio": 1794,
+    "texto": "Robespierre cae y es ejecutado, y termina la época del Terror.",
+    "text": "Robespierre falls and is executed, and the age of the Terror ends."
+   },
+   {
+    "anio": 1795,
+    "texto": "Una nueva constitución entrega el gobierno a cinco directores.",
+    "text": "A new constitution hands the government to five directors."
+   },
+   {
+    "anio": 1799,
+    "texto": "Napoleón Bonaparte da un golpe de Estado y gobierna como primer cónsul.",
+    "text": "Napoleon Bonaparte carries out a coup d’état and governs as first consul."
+   },
+   {
+    "anio": 1804,
+    "texto": "Napoleón Bonaparte es nombrado emperador, y la república termina.",
+    "text": "Napoleon Bonaparte is named emperor, and the republic ends."
+   }
+  ]
+ },
+ "Guisa": {
+  "conEnlace": [
+   "CARLOS5",
+   "FEL2ESP",
+   "MARIAESTUARDO",
+   "FRAN1FRA",
+   "ENRIQ3FRA",
+   "MARIAGUISA"
+  ],
+  "resumen": "Ducado del norte de Francia, junto al río Oise, creado en 1528 para una rama de la casa de Lorena. Los duques de Guisa dirigieron el partido católico en las guerras de religión. Fueron más poderosos que muchos reyes, y dos de ellos murieron asesinados. María de Guisa, hija del primer duque, fue reina de Escocia.",
+  "summary": "A duchy in northern France, beside the river Oise, created in 1528 for a branch of the House of Lorraine. The dukes of Guise led the Catholic party in the Wars of Religion. They were more powerful than many kings, and two of them were murdered. Mary of Guise, daughter of the first duke, was queen of Scotland.",
+  "historia": {
+   "origen": "Un castillo defendía el lugar desde el siglo XI. El señorío pasó por varias familias hasta llegar a los duques de Lorena. Claudio de Lorena, un hijo menor del duque, se instaló en Francia y luchó con Francisco I. El rey lo nombró duque de Guisa en 1528. Fue un honor poco común para una familia extranjera.",
+   "gobierno": "Francisco I de Guisa defendió Metz contra Carlos V en el invierno de 1552 y quitó Calais a los ingleses en 1558. Su sobrina, María Estuardo, se casó con el heredero de Francia. El duque dirigió a los católicos contra los protestantes. Uno de ellos lo hirió de muerte en Orleans en 1563.",
+   "desenlace": "Enrique I de Guisa participó en la matanza de San Bartolomé, en 1572. Fue el jefe de la Liga Católica, que tenía el apoyo de Felipe II. París se levantó en su favor en 1588, y Enrique III tuvo que huir. El rey se vengó unos meses después y mandó matar al duque en el castillo de Blois."
+  },
+  "history": {
+   "origen": "A castle had defended the place since the 11th century. The lordship passed through several families until it reached the dukes of Lorraine. Claude of Lorraine, a younger son of the duke, settled in France and fought alongside Francis I. The king made him duke of Guise in 1528. It was an unusual honour for a foreign family.",
+   "gobierno": "Francis of Guise defended Metz against Charles V in the winter of 1552 and took Calais from the English in 1558. His niece, Mary Stuart, married the heir of France. The duke led the Catholics against the Protestants. One of them wounded him fatally at Orléans in 1563.",
+   "desenlace": "Henry I of Guise took part in the St Bartholomew’s Day massacre, in 1572. He was the head of the Catholic League, which had the support of Philip II. Paris rose in his favour in 1588, and Henry III had to flee. The king took his revenge a few months later and had the duke killed in the castle of Blois."
+  },
+  "evolucion": [
+   {
+    "anio": 1528,
+    "texto": "Francisco I crea el ducado para su compañero de armas, Claudio de Lorena.",
+    "text": "Francis I creates the duchy for his companion in arms, Claude of Lorraine."
+   },
+   {
+    "anio": 1550,
+    "texto": "Francisco I de Guisa hereda el ducado y brilla como general.",
+    "text": "Francis of Guise inherits the duchy and shines as a general."
+   },
+   {
+    "anio": 1558,
+    "texto": "El duque toma Calais, la última ciudad inglesa en Francia.",
+    "text": "The duke takes Calais, the last English town in France."
+   },
+   {
+    "anio": 1563,
+    "texto": "Un protestante mata a Francisco I de Guisa durante un asedio.",
+    "text": "A Protestant kills Francis of Guise during a siege."
+   },
+   {
+    "anio": 1588,
+    "texto": "Enrique III manda asesinar a Enrique I de Guisa en el castillo de Blois.",
+    "text": "Henry III has Henry I of Guise murdered in the castle of Blois."
+   }
+  ]
+ },
+ "Massa y Carrara": {
+  "conEnlace": [
+   "CARLOS5"
+  ],
+  "resumen": "Pequeño estado italiano de la costa del Tirreno, famoso por el mármol blanco de sus montañas. Lo gobernaron los Malaspina y después los Cybo-Malaspina, parientes de los papas y de los Médici. Fue principado desde 1568 y ducado desde 1664. Su última duquesa, María Beatriz de Este, lo dejó a los señores de Módena.",
+  "summary": "A small Italian state on the Tyrrhenian coast, famous for the white marble of its mountains. It was ruled by the Malaspina family and then by the Cybo-Malaspinas, relatives of the popes and of the Medici. It was a principality from 1568 and a duchy from 1664. Its last duchess, Maria Beatrice d’Este, left it to the lords of Modena.",
+  "historia": {
+   "origen": "Los romanos ya sacaban mármol de las canteras de Carrara. El emperador Otón I dio el lugar al obispo de Luni en 963. Pasó por las manos de Castruccio Castracani, de Lucca y de los Visconti. Los Malaspina se quedaron con Massa y con Carrara en el siglo XV.",
+   "gobierno": "Ricciarda Malaspina heredó el señorío y se casó con Lorenzo Cybo, nieto de un papa y de Lorenzo el Magnífico. El hijo de ambos, Alberico I Cybo-Malaspina, recibió el estado en 1554. Gobernó casi setenta años. Amplió las ciudades, protegió a los artistas y obtuvo el título de príncipe del Imperio.",
+   "desenlace": "El emperador convirtió el principado en ducado en 1664. La última heredera de la familia se casó con el heredero de Módena. La hija de este matrimonio, María Beatriz de Este, gobernó desde 1790. Perdió el estado cuando llegaron los franceses y lo recuperó en 1815. A su muerte, en 1829, se unió al ducado de Módena."
+  },
+  "history": {
+   "origen": "The Romans already took marble from the quarries of Carrara. Emperor Otto I gave the place to the bishop of Luni in 963. It passed through the hands of Castruccio Castracani, Lucca and the Visconti. The Malaspina family took Massa and Carrara in the 15th century.",
+   "gobierno": "Ricciarda Malaspina inherited the lordship and married Lorenzo Cybo, grandson of a pope and of Lorenzo the Magnificent. Their son, Alberico I Cybo-Malaspina, received the state in 1554. He ruled for almost seventy years. He enlarged the towns, protected artists and obtained the title of prince of the Empire.",
+   "desenlace": "The emperor turned the principality into a duchy in 1664. The last heiress of the family married the heir of Modena. The daughter of this marriage, Maria Beatrice d’Este, ruled from 1790. She lost the state when the French arrived and recovered it in 1815. On her death, in 1829, it was joined to the duchy of Modena."
+  },
+  "evolucion": [
+   {
+    "anio": 1554,
+    "texto": "Carlos V entrega el señorío a Alberico I Cybo-Malaspina.",
+    "text": "Charles V grants the lordship to Alberico I Cybo-Malaspina."
+   },
+   {
+    "anio": 1568,
+    "texto": "Alberico I Cybo-Malaspina recibe el título de príncipe del Imperio.",
+    "text": "Alberico I Cybo-Malaspina receives the title of prince of the Empire."
+   },
+   {
+    "anio": 1623,
+    "texto": "Muere Alberico I Cybo-Malaspina con más de noventa años de edad.",
+    "text": "Alberico I Cybo-Malaspina dies at more than ninety years of age."
+   },
+   {
+    "anio": 1664,
+    "texto": "El emperador convierte el principado de Massa en un ducado.",
+    "text": "The emperor turns the principality of Massa into a duchy."
+   },
+   {
+    "anio": 1790,
+    "texto": "María Beatriz de Este hereda el ducado de la familia de su madre.",
+    "text": "Maria Beatrice d’Este inherits the duchy of her mother’s family."
+   },
+   {
+    "anio": 1815,
+    "texto": "María Beatriz de Este recupera el ducado después de la época francesa.",
+    "text": "Maria Beatrice d’Este recovers the duchy after the French period."
+   },
+   {
+    "anio": 1829,
+    "texto": "Muere la duquesa, y su hijo une Massa y Carrara al ducado de Módena.",
+    "text": "The duchess dies, and her son joins Massa and Carrara to the duchy of Modena."
+   }
+  ]
+ }
+}

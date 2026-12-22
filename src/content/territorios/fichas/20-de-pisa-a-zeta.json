@@ -1,0 +1,557 @@
+{
+ "República de Pisa": {
+  "resumen": "República marítima de Toscana, una de las grandes potencias del Mediterráneo en los siglos XI y XII. Sus barcos lucharon contra los musulmanes y dominaron parte de Cerdeña y Córcega. Génova la derrotó en Meloria, en 1284. Florencia la conquistó en 1406, y desde entonces perteneció a Toscana.",
+  "summary": "A maritime republic in Tuscany, one of the great powers of the Mediterranean in the 11th and 12th centuries. Its ships fought the Muslims and controlled part of Sardinia and Corsica. Genoa defeated it at Meloria, in 1284. Florence conquered it in 1406, and from then on it belonged to Tuscany.",
+  "historia": {
+   "origen": "Pisa fue un puerto romano y perdió importancia al final del Imperio. Los musulmanes la ocuparon por poco tiempo en 1004. Los pisanos respondieron con ataques a Cerdeña, al norte de África y a Palermo. Conquistaron las Baleares en 1114, aunque no las conservaron. Los primeros cónsules aparecen hacia 1050.",
+   "gobierno": "La ciudad apoyó a los emperadores contra los papas y compitió con Génova, Lucca y Florencia. Las familias de la ciudad se enfrentaron entre ellas. La derrota de Meloria, en 1284, acabó con su poder en el mar. Ugolino della Gherardesca intentó gobernar como señor, pero los nobles lo derribaron en 1288.",
+   "desenlace": "El papa entregó Cerdeña a los reyes de Aragón, y Pisa se empobreció. Uguccione della Faggiola y Castruccio Castracani la gobernaron durante unos años. La ciudad fue vendida en 1399 a Gian Galeazzo Visconti y recuperó la libertad en 1402. Florencia la conquistó cuatro años después. Los Médici favorecieron su recuperación."
+  },
+  "history": {
+   "origen": "Pisa was a Roman port and lost importance at the end of the Empire. The Muslims occupied it for a short time in 1004. The Pisans responded with attacks on Sardinia, North Africa and Palermo. They conquered the Balearic Islands in 1114, although they did not keep them. The first consuls appear around 1050.",
+   "gobierno": "The city supported the emperors against the popes and competed with Genoa, Lucca and Florence. The families of the city clashed with one another. The defeat at Meloria, in 1284, put an end to its power at sea. Ugolino della Gherardesca tried to rule as a lord, but the nobles brought him down in 1288.",
+   "desenlace": "The pope gave Sardinia to the kings of Aragon, and Pisa grew poorer. Uguccione della Faggiola and Castruccio Castracani ruled it for some years. The city was sold in 1399 to Gian Galeazzo Visconti and recovered its freedom in 1402. Florence conquered it four years later. The Medici favoured its recovery."
+  },
+  "evolucion": [
+   {
+    "anio": 1063,
+    "texto": "La flota de Pisa ataca Palermo, que estaba en manos de los musulmanes.",
+    "text": "The fleet of Pisa attacks Palermo, which was in Muslim hands."
+   },
+   {
+    "anio": 1114,
+    "texto": "Los pisanos conquistan las islas Baleares durante un tiempo.",
+    "text": "The Pisans conquer the Balearic Islands for a time."
+   },
+   {
+    "anio": 1284,
+    "texto": "Génova destruye la flota de Pisa en la batalla de Meloria.",
+    "text": "Genoa destroys the fleet of Pisa at the Battle of Meloria."
+   },
+   {
+    "anio": 1288,
+    "texto": "Los nobles derriban a Ugolino della Gherardesca, que gobernaba como señor.",
+    "text": "The nobles bring down Ugolino della Gherardesca, who ruled as a lord."
+   },
+   {
+    "anio": 1313,
+    "texto": "Uguccione della Faggiola se hace con el gobierno de la ciudad.",
+    "text": "Uguccione della Faggiola takes over the government of the city."
+   },
+   {
+    "anio": 1399,
+    "texto": "Pisa es vendida a Gian Galeazzo Visconti, señor de Milán.",
+    "text": "Pisa is sold to Gian Galeazzo Visconti, lord of Milan."
+   },
+   {
+    "anio": 1406,
+    "texto": "Florencia conquista la ciudad y termina la república de Pisa.",
+    "text": "Florence conquers the city and the republic of Pisa ends."
+   }
+  ]
+ },
+ "Verona": {
+  "resumen": "Ciudad del noreste de Italia, situada en el camino de Alemania. La familia Della Scala la gobernó en los siglos XIII y XIV y la convirtió en la capital de un gran estado. Cangrande I della Scala fue su señor más famoso. Verona se entregó a Venecia en 1405 y siguió con ella hasta la llegada de Napoleón.",
+  "summary": "A city in north-eastern Italy, on the road to Germany. The Della Scala family ruled it in the 13th and 14th centuries and made it the capital of a large state. Cangrande I della Scala was its most famous lord. Verona gave itself to Venice in 1405 and stayed with it until the arrival of Napoleon.",
+  "historia": {
+   "origen": "Verona fue una colonia romana y una de las residencias de los reyes godos y lombardos. El emperador Otón I creó aquí una marca para asegurar el paso hacia Italia. Los nobles y los mercaderes formaron una comuna. La ciudad se unió en 1164 a sus vecinas contra el emperador Federico I Barbarroja.",
+   "gobierno": "Ezzelino III da Romano dominó Verona, Vicenza y Padua, y murió en 1259. Los gremios dieron entonces el poder al capitán Mastino, de la familia Della Scala. Cangrande I della Scala conquistó Vicenza, Padua y Treviso. Su sobrino, Mastino II della Scala, se enfrentó a una liga de ciudades y perdió casi todas esas tierras.",
+   "desenlace": "Los Visconti de Milán conquistaron Verona en 1387. La familia Della Scala volvió por poco tiempo en 1404. La ciudad se entregó a Venecia al año siguiente. Los franceses llegaron en 1796, y los vecinos se rebelaron contra ellos. Austria la tuvo entre 1814 y 1866, cuando se unió a Italia."
+  },
+  "history": {
+   "origen": "Verona was a Roman colony and one of the residences of the Gothic and Lombard kings. Emperor Otto I created a march here to secure the way into Italy. The nobles and the merchants formed a commune. In 1164 the city joined its neighbours against Emperor Frederick I Barbarossa.",
+   "gobierno": "Ezzelino III da Romano controlled Verona, Vicenza and Padua, and died in 1259. The guilds then gave power to Captain Mastino, of the Della Scala family. Cangrande I della Scala conquered Vicenza, Padua and Treviso. His nephew, Mastino II della Scala, faced a league of cities and lost almost all those lands.",
+   "desenlace": "The Visconti of Milan conquered Verona in 1387. The Della Scala family returned for a short time in 1404. The city gave itself to Venice the following year. The French arrived in 1796, and the townspeople rebelled against them. Austria held it between 1814 and 1866, when it joined Italy."
+  },
+  "evolucion": [
+   {
+    "anio": 1164,
+    "texto": "Verona forma con sus vecinas una liga contra el emperador Federico I Barbarroja.",
+    "text": "Verona forms a league with its neighbours against Emperor Frederick I Barbarossa."
+   },
+   {
+    "anio": 1236,
+    "texto": "Ezzelino III da Romano se convierte en señor de Verona.",
+    "text": "Ezzelino III da Romano becomes lord of Verona."
+   },
+   {
+    "anio": 1259,
+    "texto": "Muere Ezzelino, y los gremios dan el poder a la familia Della Scala.",
+    "text": "Ezzelino dies, and the guilds give power to the Della Scala family."
+   },
+   {
+    "anio": 1311,
+    "texto": "Cangrande I della Scala empieza su gobierno y extiende sus dominios.",
+    "text": "Cangrande I della Scala begins his rule and extends his domains."
+   },
+   {
+    "anio": 1339,
+    "texto": "Una liga de ciudades quita a Mastino II della Scala casi todas sus conquistas.",
+    "text": "A league of cities takes almost all his conquests from Mastino II della Scala."
+   },
+   {
+    "anio": 1387,
+    "texto": "Los Visconti de Milán conquistan la ciudad a los Della Scala.",
+    "text": "The Visconti of Milan conquer the city from the Della Scala."
+   },
+   {
+    "anio": 1405,
+    "texto": "Verona se entrega a Venecia, que la gobernará casi cuatro siglos.",
+    "text": "Verona gives itself to Venice, which will govern it for almost four centuries."
+   },
+   {
+    "anio": 1866,
+    "texto": "La ciudad deja de ser austríaca y se une al reino de Italia.",
+    "text": "The city ceases to be Austrian and joins the kingdom of Italy."
+   }
+  ]
+ },
+ "Padua": {
+  "resumen": "Ciudad del noreste de Italia, famosa por su universidad, fundada en 1222. Ezzelino III da Romano la gobernó con dureza durante casi veinte años. La familia Da Carrara la convirtió en el centro de un estado fuerte en el siglo XIV. Venecia la conquistó en 1405 y acabó con sus señores.",
+  "summary": "A city in north-eastern Italy, famous for its university, founded in 1222. Ezzelino III da Romano ruled it harshly for almost twenty years. The Da Carrara family made it the centre of a strong state in the 14th century. Venice conquered it in 1405 and put an end to its lords.",
+  "historia": {
+   "origen": "Padua fue una de las ciudades más ricas de la Italia romana. Los lombardos la destruyeron casi por completo en 601. La gobernaron después los obispos y los condes. Tenía cónsules propios en 1138. Fue la primera ciudad del norte de Italia que expulsó al enviado del emperador, en 1164.",
+   "gobierno": "La ciudad prosperó con la lana y la seda y dominó a sus vecinas. San Antonio predicó en ella y murió allí en 1231. Ezzelino III da Romano la sometió en 1237. Una liga promovida por el papa la liberó en 1256. La amenaza de los señores de Verona llevó a los vecinos a dar el poder a Jacopo da Carrara en 1318.",
+   "desenlace": "Los Da Carrara llenaron la ciudad de monumentos y protegieron la universidad. Los Visconti ocuparon Padua en 1388. Francisco II da Carrara la recuperó dos años después y luchó contra Venecia. Los venecianos tomaron la ciudad en noviembre de 1405, y desde entonces formó parte de su estado."
+  },
+  "history": {
+   "origen": "Padua was one of the richest cities of Roman Italy. The Lombards destroyed it almost completely in 601. It was later governed by bishops and counts. It had its own consuls in 1138. It was the first city in northern Italy to expel the emperor’s envoy, in 1164.",
+   "gobierno": "The city prospered with wool and silk and dominated its neighbours. Saint Anthony preached there and died there in 1231. Ezzelino III da Romano subdued it in 1237. A league promoted by the pope freed it in 1256. The threat from the lords of Verona led the townspeople to give power to Jacopo da Carrara in 1318.",
+   "desenlace": "The Da Carrara filled the city with monuments and protected the university. The Visconti occupied Padua in 1388. Francesco II da Carrara recovered it two years later and fought Venice. The Venetians took the city in November 1405, and from then on it was part of their state."
+  },
+  "evolucion": [
+   {
+    "anio": 1164,
+    "texto": "Los vecinos expulsan al enviado del emperador Federico I Barbarroja.",
+    "text": "The townspeople expel the envoy of Emperor Frederick I Barbarossa."
+   },
+   {
+    "anio": 1222,
+    "texto": "Se funda la universidad de Padua, una de las más antiguas de Europa.",
+    "text": "The University of Padua is founded, one of the oldest in Europe."
+   },
+   {
+    "anio": 1237,
+    "texto": "Ezzelino III da Romano se hace con el gobierno de la ciudad.",
+    "text": "Ezzelino III da Romano takes over the government of the city."
+   },
+   {
+    "anio": 1256,
+    "texto": "Una liga promovida por el papa libera Padua de Ezzelino.",
+    "text": "A league promoted by the pope frees Padua from Ezzelino."
+   },
+   {
+    "anio": 1318,
+    "texto": "Los vecinos dan el poder a Jacopo da Carrara, primer señor de su familia.",
+    "text": "The townspeople give power to Jacopo da Carrara, first lord of his family."
+   },
+   {
+    "anio": 1390,
+    "texto": "Francisco II da Carrara recupera la ciudad, ocupada por los Visconti.",
+    "text": "Francesco II da Carrara recovers the city, occupied by the Visconti."
+   },
+   {
+    "anio": 1405,
+    "texto": "Venecia conquista Padua y termina el señorío de los Da Carrara.",
+    "text": "Venice conquers Padua and the lordship of the Da Carrara ends."
+   }
+  ]
+ },
+ "Mirandola": {
+  "resumen": "Pequeño estado del norte de Italia, cerca de Módena, gobernado por la familia Pico durante más de tres siglos. De ella salió el filósofo Giovanni Pico della Mirandola. Sus señores fueron príncipes y después duques. El emperador se lo quitó en 1708 y lo vendió a los duques de Módena.",
+  "summary": "A small state in northern Italy, near Modena, ruled by the Pico family for more than three centuries. The philosopher Giovanni Pico della Mirandola came from it. Its lords were princes and later dukes. The emperor took it from them in 1708 and sold it to the dukes of Modena.",
+  "historia": {
+   "origen": "Mirandola aparece en los documentos en 1102, como propiedad de la condesa Matilde de Toscana, que construyó un castillo. Los vecinos formaron una comuna en el siglo XII. Los señores de los alrededores quisieron dominarla y frenaron su crecimiento.",
+   "gobierno": "El emperador Carlos IV reconoció en 1354 a los Pico como señores de Mirandola. Gianfrancesco II Pico, sobrino del filósofo, perdió y recuperó el poder varias veces, porque sus propios parientes se lo disputaban. Murió en 1533. La familia acuñó monedas con su nombre.",
+   "desenlace": "Los Pico recibieron el título de príncipes en 1596 y el de duques en 1617. El último duque, Francesco Maria, entregó la ciudad a los franceses en 1703. El emperador José I lo castigó y le quitó el ducado cinco años después. Los duques de Módena lo compraron y lo conservaron hasta 1860."
+  },
+  "history": {
+   "origen": "Mirandola appears in documents in 1102, as the property of Countess Matilda of Tuscany, who built a castle. The townspeople formed a commune in the 12th century. The surrounding lords wanted to control it and slowed its growth.",
+   "gobierno": "In 1354 Emperor Charles IV recognised the Pico as lords of Mirandola. Gianfrancesco II Pico, nephew of the philosopher, lost and recovered power several times, because his own relatives disputed it. He died in 1533. The family minted coins bearing its name.",
+   "desenlace": "The Pico received the title of prince in 1596 and that of duke in 1617. The last duke, Francesco Maria, handed the city to the French in 1703. Emperor Joseph I punished him and took the duchy from him five years later. The dukes of Modena bought it and kept it until 1860."
+  },
+  "evolucion": [
+   {
+    "anio": 1354,
+    "texto": "El emperador Carlos IV reconoce a la familia Pico como señores.",
+    "text": "Emperor Charles IV recognises the Pico family as lords."
+   },
+   {
+    "anio": 1502,
+    "texto": "Los parientes de Gianfrancesco II Pico lo expulsan de la ciudad.",
+    "text": "The relatives of Gianfrancesco II Pico expel him from the city."
+   },
+   {
+    "anio": 1514,
+    "texto": "Gianfrancesco II Pico recupera el gobierno y lo conserva hasta su muerte.",
+    "text": "Gianfrancesco II Pico recovers the government and keeps it until his death."
+   },
+   {
+    "anio": 1596,
+    "texto": "El señor de Mirandola recibe el título de príncipe del Imperio.",
+    "text": "The lord of Mirandola receives the title of prince of the Empire."
+   },
+   {
+    "anio": 1617,
+    "texto": "Mirandola se convierte en un ducado, todavía en manos de los Pico.",
+    "text": "Mirandola becomes a duchy, still in the hands of the Pico."
+   },
+   {
+    "anio": 1708,
+    "texto": "El emperador José I quita el ducado al último de los Pico.",
+    "text": "Emperor Joseph I takes the duchy from the last of the Pico."
+   },
+   {
+    "anio": 1860,
+    "texto": "El territorio se une al nuevo estado italiano junto con Módena.",
+    "text": "The territory joins the new Italian state together with Modena."
+   }
+  ]
+ },
+ "Guastalla": {
+  "resumen": "Pequeño ducado del norte de Italia, junto al Po. La familia Torelli lo gobernó desde 1406 como condado. Ferrante Gonzaga lo compró en 1539, y una rama de los Gonzaga de Mantua reinó en él durante dos siglos. Quedó unido al ducado de Parma en 1748.",
+  "summary": "A small duchy in northern Italy, beside the Po. The Torelli family ruled it from 1406 as a county. Ferrante Gonzaga acquired it in 1539, and a branch of the Gonzaga of Mantua ruled it for two centuries. It was joined to the duchy of Parma in 1748.",
+  "historia": {
+   "origen": "Carlomagno entregó Guastalla en 781 a los obispos de Reggio. Perteneció después a la familia de Canossa, la de la condesa Matilde de Toscana. La tuvieron más tarde los señores de Correggio y los Visconti de Milán. Su posición junto al Po la hacía útil para vigilar el río.",
+   "gobierno": "Los Visconti dieron la ciudad en 1406 al conde Guido Torelli, con el derecho de dejarla a sus hijos. Fue condado desde 1428. Ferrante Gonzaga, hermano del duque de Mantua y general de Carlos V, consiguió Guastalla en 1539. Sus descendientes la gobernaron primero como condes y después como duques.",
+   "desenlace": "La rama de los Gonzaga se extinguió en 1746, y los austríacos ocuparon el ducado. La paz de Aquisgrán lo unió en 1748 a Parma y Plasencia, que recibieron los Borbones. El duque de Módena se quedó con Guastalla en 1848. Once años después se incorporó a la nueva Italia."
+  },
+  "history": {
+   "origen": "Charlemagne gave Guastalla in 781 to the bishops of Reggio. It later belonged to the Canossa family, that of Countess Matilda of Tuscany. It was then held by the lords of Correggio and the Visconti of Milan. Its position beside the Po made it useful for watching the river.",
+   "gobierno": "In 1406 the Visconti gave the city to Count Guido Torelli, with the right to leave it to his children. It was a county from 1428. Ferrante Gonzaga, brother of the duke of Mantua and a general of Charles V, obtained Guastalla in 1539. His descendants ruled it first as counts and later as dukes.",
+   "desenlace": "The Gonzaga branch died out in 1746, and the Austrians occupied the duchy. In 1748 the Peace of Aix-la-Chapelle joined it to Parma and Piacenza, which were given to the Bourbons. The duke of Modena took Guastalla in 1848. Eleven years later it was incorporated into the new Italy."
+  },
+  "evolucion": [
+   {
+    "anio": 1406,
+    "texto": "Los Visconti entregan Guastalla al conde Guido Torelli y a sus hijos.",
+    "text": "The Visconti give Guastalla to Count Guido Torelli and his children."
+   },
+   {
+    "anio": 1428,
+    "texto": "El señorío de los Torelli recibe el rango de condado.",
+    "text": "The lordship of the Torelli receives the rank of county."
+   },
+   {
+    "anio": 1539,
+    "texto": "Ferrante Gonzaga consigue Guastalla y funda una nueva rama de su familia.",
+    "text": "Ferrante Gonzaga obtains Guastalla and founds a new branch of his family."
+   },
+   {
+    "anio": 1746,
+    "texto": "Se extinguen los Gonzaga de Guastalla, y los austríacos ocupan el ducado.",
+    "text": "The Gonzaga of Guastalla die out, and the Austrians occupy the duchy."
+   },
+   {
+    "anio": 1748,
+    "texto": "La paz de Aquisgrán une Guastalla al ducado de Parma.",
+    "text": "The Peace of Aix-la-Chapelle joins Guastalla to the duchy of Parma."
+   },
+   {
+    "anio": 1848,
+    "texto": "El ducado de Módena recibe la ciudad y su comarca.",
+    "text": "The duchy of Modena receives the city and its district."
+   }
+  ]
+ },
+ "Brasil": {
+  "resumen": "Antigua colonia de Portugal en América del Sur. La familia real portuguesa se refugió allí en 1808, y el país fue reino desde 1815. Pedro I de Brasil proclamó la independencia en 1822 y fue el primer emperador. La monarquía terminó en 1889, un año después de la abolición de la esclavitud.",
+  "summary": "A former colony of Portugal in South America. The Portuguese royal family took refuge there in 1808, and the country was a kingdom from 1815. Pedro I of Brazil declared independence in 1822 and was the first emperor. The monarchy ended in 1889, a year after the abolition of slavery.",
+  "historia": {
+   "origen": "Portugal colonizó la costa de Brasil en el siglo XVI y avanzó después hacia el interior. Un tratado con España puso fin en 1777 a una larga disputa sobre las fronteras del sur. Las tropas francesas invadieron Portugal en 1807. El regente Juan se marchó a Brasil con toda la corte.",
+   "gobierno": "La llegada de la corte abrió los puertos al comercio con los ingleses. Brasil dejó de ser una colonia y formó un reino unido con Portugal. El regente fue rey en 1816 con el nombre de Juan VI de Portugal. Una revolución lo obligó a volver a Lisboa en 1821, y su hijo Pedro se quedó como regente.",
+   "desenlace": "Pedro I de Brasil proclamó la independencia en 1822 y concedió una constitución dos años después. Perdió el territorio que hoy es Uruguay y abdicó en 1831. Su hijo Pedro II tenía cinco años. Durante su largo reinado llegaron el ferrocarril y muchos emigrantes europeos. Un golpe militar proclamó la república en 1889."
+  },
+  "history": {
+   "origen": "Portugal colonised the coast of Brazil in the 16th century and later advanced inland. In 1777 a treaty with Spain ended a long dispute over the southern borders. French troops invaded Portugal in 1807. The regent John left for Brazil with the whole court.",
+   "gobierno": "The arrival of the court opened the ports to trade with the English. Brazil ceased to be a colony and formed a united kingdom with Portugal. The regent became king in 1816 with the name John VI of Portugal. A revolution forced him to return to Lisbon in 1821, and his son Pedro stayed on as regent.",
+   "desenlace": "Pedro I of Brazil declared independence in 1822 and granted a constitution two years later. He lost the territory that is now Uruguay and abdicated in 1831. His son Pedro II was five years old. During his long reign the railway and many European emigrants arrived. A military coup declared the republic in 1889."
+  },
+  "evolucion": [
+   {
+    "anio": 1808,
+    "texto": "La familia real portuguesa llega a Brasil huyendo de los franceses.",
+    "text": "The Portuguese royal family arrives in Brazil fleeing the French."
+   },
+   {
+    "anio": 1815,
+    "texto": "Brasil deja de ser colonia y forma un reino unido con Portugal.",
+    "text": "Brazil ceases to be a colony and forms a united kingdom with Portugal."
+   },
+   {
+    "anio": 1822,
+    "texto": "Pedro I de Brasil proclama la independencia y es coronado emperador.",
+    "text": "Pedro I of Brazil declares independence and is crowned emperor."
+   },
+   {
+    "anio": 1825,
+    "texto": "Portugal reconoce la independencia de su antigua colonia.",
+    "text": "Portugal recognises the independence of its former colony."
+   },
+   {
+    "anio": 1831,
+    "texto": "Pedro I de Brasil abdica en su hijo, que solo tenía cinco años.",
+    "text": "Pedro I of Brazil abdicates in favour of his son, who was only five years old."
+   },
+   {
+    "anio": 1888,
+    "texto": "La princesa Isabel firma la ley que termina con la esclavitud.",
+    "text": "Princess Isabel signs the law that ends slavery."
+   },
+   {
+    "anio": 1889,
+    "texto": "Los militares derriban al emperador y proclaman la república.",
+    "text": "The military overthrow the emperor and declare the republic."
+   }
+  ]
+ },
+ "Egipto": {
+  "resumen": "Sultanato musulmán que dominó el Mediterráneo oriental entre los siglos XII y XVI. Saladino lo fundó en 1171 y quitó Jerusalén a los cruzados. Los mamelucos, soldados de origen esclavo, tomaron después el poder y expulsaron a los últimos cruzados. Los otomanos conquistaron el país en 1517.",
+  "summary": "A Muslim sultanate that dominated the eastern Mediterranean between the 12th and 16th centuries. Saladin founded it in 1171 and took Jerusalem from the crusaders. The Mamluks, soldiers of slave origin, later took power and expelled the last crusaders. The Ottomans conquered the country in 1517.",
+  "historia": {
+   "origen": "Los árabes conquistaron Egipto en el siglo VII. La dinastía de los fatimíes, que era chií, llegó en 969 y fundó El Cairo. Fue uno de los países más ricos del islam. Saladino, un general kurdo, puso fin a esa dinastía y tomó el poder en 1171.",
+   "gobierno": "Saladino unió Egipto y Siria y derrotó a los cruzados en Hattin, en 1187. Su familia, los ayubíes, gobernó hasta mediados del siglo XIII. Al-Kamil devolvió Jerusalén a los cristianos por un tratado con el emperador Federico II. Los ayubíes formaron su ejército con esclavos turcos, llamados mamelucos.",
+   "desenlace": "Los mamelucos se hicieron con el trono. Baibars y Qalawun conquistaron casi todas las ciudades de los cruzados, y la última cayó en 1291. Los otomanos vencieron al último sultán en 1517. Los mamelucos conservaron mucho poder hasta que Mehmet Alí los eliminó en 1811. Napoleón había invadido el país en 1798."
+  },
+  "history": {
+   "origen": "The Arabs conquered Egypt in the 7th century. The Fatimid dynasty, which was Shia, arrived in 969 and founded Cairo. It was one of the richest countries of Islam. Saladin, a Kurdish general, put an end to that dynasty and took power in 1171.",
+   "gobierno": "Saladin united Egypt and Syria and defeated the crusaders at Hattin, in 1187. His family, the Ayyubids, ruled until the middle of the 13th century. Al-Kamil returned Jerusalem to the Christians by a treaty with Emperor Frederick II. The Ayyubids formed their army with Turkish slaves, called Mamluks.",
+   "desenlace": "The Mamluks took the throne. Baybars and Qalawun conquered almost all the crusader cities, and the last fell in 1291. The Ottomans defeated the last sultan in 1517. The Mamluks kept much power until Muhammad Ali eliminated them in 1811. Napoleon had invaded the country in 1798."
+  },
+  "evolucion": [
+   {
+    "anio": 969,
+    "texto": "Los fatimíes conquistan Egipto y fundan la ciudad de El Cairo.",
+    "text": "The Fatimids conquer Egypt and found the city of Cairo."
+   },
+   {
+    "anio": 1171,
+    "texto": "Saladino toma el poder y empieza la dinastía de los ayubíes.",
+    "text": "Saladin takes power and the Ayyubid dynasty begins."
+   },
+   {
+    "anio": 1187,
+    "texto": "Saladino vence a los cruzados en Hattin y conquista Jerusalén.",
+    "text": "Saladin defeats the crusaders at Hattin and conquers Jerusalem."
+   },
+   {
+    "anio": 1260,
+    "texto": "Baibars se convierte en sultán y refuerza el poder de los mamelucos.",
+    "text": "Baybars becomes sultan and strengthens the power of the Mamluks."
+   },
+   {
+    "anio": 1289,
+    "texto": "Qalawun conquista la ciudad de Trípoli a los cruzados.",
+    "text": "Qalawun conquers the city of Tripoli from the crusaders."
+   },
+   {
+    "anio": 1517,
+    "texto": "Los otomanos derrotan al último sultán mameluco y ocupan Egipto.",
+    "text": "The Ottomans defeat the last Mamluk sultan and occupy Egypt."
+   },
+   {
+    "anio": 1798,
+    "texto": "Napoleón invade el país y rompe el dominio de los mamelucos.",
+    "text": "Napoleon invades the country and breaks the rule of the Mamluks."
+   }
+  ]
+ },
+ "Siria": {
+  "conEnlace": [
+   "SELIM1OSM"
+  ],
+  "resumen": "Región de Oriente Próximo que los cruzados y los musulmanes se disputaron en los siglos XII y XIII. Saladino la unió a Egipto en 1174, con Damasco como segunda capital. Los mamelucos la conservaron hasta 1516. Los mongoles y Tamerlán la invadieron y causaron grandes daños.",
+  "summary": "A region of the Near East that the crusaders and the Muslims fought over in the 12th and 13th centuries. Saladin joined it to Egypt in 1174, with Damascus as a second capital. The Mamluks kept it until 1516. The Mongols and Timur invaded it and caused great damage.",
+  "historia": {
+   "origen": "Siria fue una de las provincias más ricas del Imperio romano y después del bizantino. Los árabes la conquistaron en el siglo VII, y Damasco fue la capital de sus primeros califas. Los cruzados tomaron Antioquía en 1098 y Jerusalén en 1099. Se quedaron con la costa, pero no con las ciudades del interior.",
+   "gobierno": "El príncipe turco Nur al-Din reunió las tierras musulmanas y luchó contra los cruzados. Saladino, que había sido su general, tomó Damasco en 1174 y venció en Hattin en 1187. Sus herederos se repartieron las ciudades de Siria y pelearon a menudo contra sus parientes de Egipto.",
+   "desenlace": "Los mamelucos de Egipto frenaron a los mongoles. Baibars y sus sucesores quitaron la costa a los cruzados y destruyeron los puertos para evitar nuevos desembarcos. Tamerlán saqueó Damasco a comienzos del siglo XV. El sultán otomano Selim I conquistó Siria en 1516, y siguió en su imperio hasta la Primera Guerra Mundial."
+  },
+  "history": {
+   "origen": "Syria was one of the richest provinces of the Roman and later the Byzantine Empire. The Arabs conquered it in the 7th century, and Damascus was the capital of their first caliphs. The crusaders took Antioch in 1098 and Jerusalem in 1099. They kept the coast, but not the cities of the interior.",
+   "gobierno": "The Turkish prince Nur al-Din brought the Muslim lands together and fought the crusaders. Saladin, who had been his general, took Damascus in 1174 and won at Hattin in 1187. His heirs shared out the cities of Syria and often fought their relatives in Egypt.",
+   "desenlace": "The Mamluks of Egypt halted the Mongols. Baybars and his successors took the coast from the crusaders and destroyed the ports to prevent new landings. Timur sacked Damascus at the beginning of the 15th century. The Ottoman sultan Selim I conquered Syria in 1516, and it stayed in his empire until the First World War."
+  },
+  "evolucion": [
+   {
+    "anio": 1098,
+    "texto": "Los cruzados conquistan Antioquía después de un largo asedio.",
+    "text": "The crusaders conquer Antioch after a long siege."
+   },
+   {
+    "anio": 1174,
+    "texto": "Saladino toma Damasco y une Siria con Egipto bajo su mando.",
+    "text": "Saladin takes Damascus and unites Syria with Egypt under his command."
+   },
+   {
+    "anio": 1187,
+    "texto": "La victoria de Hattin da a Saladino casi todas las tierras cruzadas.",
+    "text": "The victory at Hattin gives Saladin almost all the crusader lands."
+   },
+   {
+    "anio": 1260,
+    "texto": "El sultán mameluco Baibars domina Siria después de vencer a los mongoles.",
+    "text": "The Mamluk sultan Baybars controls Syria after defeating the Mongols."
+   },
+   {
+    "anio": 1291,
+    "texto": "Los mamelucos expulsan de la costa a los últimos cruzados.",
+    "text": "The Mamluks expel the last crusaders from the coast."
+   },
+   {
+    "anio": 1516,
+    "texto": "El sultán otomano Selim I vence a los mamelucos y conquista Siria.",
+    "text": "The Ottoman sultan Selim I defeats the Mamluks and conquers Syria."
+   }
+  ]
+ },
+ "Imperio austríaco": {
+  "resumen": "Estado que Francisco II del Sacro Imperio creó en 1804 con todas las tierras de los Habsburgo. Reunía a alemanes, húngaros, checos, polacos, italianos, croatas y otros pueblos. Fue una de las potencias que vencieron a Napoleón. Se transformó en 1867 en la monarquía de Austria-Hungría, que desapareció en 1918.",
+  "summary": "A state that Francis II of the Holy Roman Empire created in 1804 with all the lands of the Habsburgs. It brought together Germans, Hungarians, Czechs, Poles, Italians, Croats and other peoples. It was one of the powers that defeated Napoleon. In 1867 it became the monarchy of Austria-Hungary, which disappeared in 1918.",
+  "historia": {
+   "origen": "Napoleón se proclamó emperador de los franceses en 1804. Francisco II del Sacro Imperio respondió con un nuevo título, el de emperador de Austria. El viejo Sacro Imperio desapareció dos años después. Austria perdió varias guerras contra Napoleón y tuvo que darle por esposa a la archiduquesa María Luisa en 1810.",
+   "gobierno": "El ministro Metternich dirigió la política durante décadas. Austria volvió a la guerra en 1813 y salió muy reforzada del Congreso de Viena. Recibió Lombardía y Venecia y presidió la Confederación Germánica. El gobierno persiguió a los liberales y a los nacionalistas. La revolución de 1848 obligó al emperador Fernando a abdicar en su sobrino Francisco José.",
+   "desenlace": "Austria perdió Lombardía en 1859. La derrota contra Prusia, en 1866, la dejó fuera de Alemania y le costó Venecia. El emperador firmó en 1867 un acuerdo con los húngaros, y el imperio se dividió en dos estados con un mismo soberano. La Primera Guerra Mundial lo destruyó, y nacieron varios países nuevos."
+  },
+  "history": {
+   "origen": "Napoleon proclaimed himself emperor of the French in 1804. Francis II of the Holy Roman Empire responded with a new title, that of emperor of Austria. The old Holy Roman Empire disappeared two years later. Austria lost several wars against Napoleon and had to give him Archduchess Marie Louise as a wife in 1810.",
+   "gobierno": "The minister Metternich directed policy for decades. Austria returned to war in 1813 and emerged greatly strengthened from the Congress of Vienna. It received Lombardy and Venetia and presided over the German Confederation. The government persecuted liberals and nationalists. The revolution of 1848 forced Emperor Ferdinand to abdicate in favour of his nephew Franz Joseph.",
+   "desenlace": "Austria lost Lombardy in 1859. Defeat by Prussia, in 1866, left it out of Germany and cost it Venetia. In 1867 the emperor signed an agreement with the Hungarians, and the empire was divided into two states with one sovereign. The First World War destroyed it, and several new countries were born."
+  },
+  "evolucion": [
+   {
+    "anio": 1804,
+    "texto": "Francisco II del Sacro Imperio toma el título de emperador de Austria.",
+    "text": "Francis II of the Holy Roman Empire takes the title of emperor of Austria."
+   },
+   {
+    "anio": 1809,
+    "texto": "Napoleón derrota a los austríacos en Wagram e impone una paz muy dura.",
+    "text": "Napoleon defeats the Austrians at Wagram and imposes a very harsh peace."
+   },
+   {
+    "anio": 1815,
+    "texto": "El Congreso de Viena devuelve a Austria su poder y le da Lombardía y Venecia.",
+    "text": "The Congress of Vienna restores Austria’s power and gives it Lombardy and Venetia."
+   },
+   {
+    "anio": 1848,
+    "texto": "La revolución lleva al trono al joven emperador Francisco José.",
+    "text": "The revolution brings the young Emperor Franz Joseph to the throne."
+   },
+   {
+    "anio": 1859,
+    "texto": "Austria pierde Lombardía en la guerra contra Francia y el Piamonte.",
+    "text": "Austria loses Lombardy in the war against France and Piedmont."
+   },
+   {
+    "anio": 1866,
+    "texto": "Prusia vence a Austria y la deja fuera de la política alemana.",
+    "text": "Prussia defeats Austria and leaves it out of German politics."
+   },
+   {
+    "anio": 1867,
+    "texto": "El acuerdo con los húngaros crea la monarquía de Austria-Hungría.",
+    "text": "The agreement with the Hungarians creates the monarchy of Austria-Hungary."
+   }
+  ]
+ },
+ "York": {
+  "conEnlace": [
+   "EDUARDO3ING",
+   "RICARDO2ING",
+   "EDUARDO4ING",
+   "RICARDO3ING"
+  ],
+  "resumen": "Ducado inglés creado en 1385 para un hijo del rey Eduardo III. Fue un título de la familia real, no un territorio con gobierno propio. Sus herederos reclamaron la corona y lucharon contra los Lancaster en la guerra de las Dos Rosas. La casa de York dio tres reyes a Inglaterra entre 1461 y 1485.",
+  "summary": "An English duchy created in 1385 for a son of King Edward III. It was a title of the royal family, not a territory with its own government. Its heirs claimed the crown and fought the Lancasters in the Wars of the Roses. The House of York gave England three kings between 1461 and 1485.",
+  "historia": {
+   "origen": "Edmundo de Langley, hijo de Eduardo III de Inglaterra, luchó en Francia y en la península ibérica. Se casó con una hija del rey Pedro I de Castilla. Su sobrino, el rey Ricardo II de Inglaterra, lo hizo duque de York en 1385. Gobernó el país varias veces en ausencia del rey.",
+   "gobierno": "Su hijo, Eduardo de Norwich, murió en la batalla de Azincourt, en 1415. El título pasó a un sobrino, Ricardo de York. Este descendía de dos hijos de Eduardo III y tenía buenos argumentos para reclamar el trono. Se enfrentó a los consejeros de Enrique VI de Inglaterra y tomó las armas en 1455.",
+   "desenlace": "El Parlamento reconoció a Ricardo como heredero en 1460, pero murió en combate aquel mismo año. Su hijo fue rey con el nombre de Eduardo IV de Inglaterra. Ricardo III de Inglaterra, el último rey de la familia, cayó en Bosworth en 1485. Enrique VII de Inglaterra se casó con la heredera de York y unió las dos casas rivales."
+  },
+  "history": {
+   "origen": "Edmund of Langley, son of Edward III of England, fought in France and in the Iberian Peninsula. He married a daughter of King Peter I of Castile. His nephew, King Richard II of England, made him duke of York in 1385. He governed the country several times in the king’s absence.",
+   "gobierno": "His son, Edward of Norwich, died at the Battle of Agincourt, in 1415. The title passed to a nephew, Richard of York. He descended from two sons of Edward III and had good arguments for claiming the throne. He clashed with the counsellors of Henry VI of England and took up arms in 1455.",
+   "desenlace": "Parliament recognised Richard as heir in 1460, but he died in battle that same year. His son was king with the name Edward IV of England. Richard III of England, the last king of the family, fell at Bosworth in 1485. Henry VII of England married the heiress of York and united the two rival houses."
+  },
+  "evolucion": [
+   {
+    "anio": 1385,
+    "texto": "Edmundo de Langley recibe el título de duque de York.",
+    "text": "Edmund of Langley receives the title of duke of York."
+   },
+   {
+    "anio": 1415,
+    "texto": "Eduardo de Norwich muere en la batalla de Azincourt, en Francia.",
+    "text": "Edward of Norwich dies at the Battle of Agincourt, in France."
+   },
+   {
+    "anio": 1455,
+    "texto": "Ricardo de York vence en Saint Albans, y empieza la guerra de las Dos Rosas.",
+    "text": "Richard of York wins at St Albans, and the Wars of the Roses begin."
+   },
+   {
+    "anio": 1460,
+    "texto": "Ricardo de York muere en combate poco después de ser nombrado heredero.",
+    "text": "Richard of York dies in battle soon after being named heir."
+   },
+   {
+    "anio": 1461,
+    "texto": "Su hijo Eduardo sube al trono, y el ducado queda unido a la corona.",
+    "text": "His son Edward comes to the throne, and the duchy is joined to the crown."
+   },
+   {
+    "anio": 1485,
+    "texto": "El último rey de la casa de York muere en la batalla de Bosworth.",
+    "text": "The last king of the House of York dies at the Battle of Bosworth."
+   }
+  ]
+ },
+ "Zeta": {
+  "resumen": "Señorío medieval de la costa sur del Adriático, en el actual Montenegro. Fue una provincia de los reyes serbios, que la entregaban a sus hijos. La familia Balšić la gobernó de forma independiente desde 1360 hasta 1421. Venecia y los otomanos se la disputaron después, y de su parte montañosa nació Montenegro.",
+  "summary": "A medieval lordship on the southern Adriatic coast, in present-day Montenegro. It was a province of the Serbian kings, who gave it to their sons. The Balšić family ruled it independently from 1360 to 1421. Venice and the Ottomans later fought over it, and Montenegro was born from its mountainous part.",
+  "historia": {
+   "origen": "Esta tierra se llamaba antes Doclea y tenía su centro en Scutari, junto al lago del mismo nombre. Era un país de cultura latina, unido al comercio del Adriático. Los soberanos serbios la dominaron a finales del siglo XII. Vukan Nemanjić, hijo del gran príncipe de Serbia, la gobernó desde 1190.",
+   "gobierno": "Đorđe de Zeta, hijo de Vukan, aceptó la protección de Venecia en 1208. La influencia de Serbia volvió a crecer después. El imperio serbio se deshizo a mediados del siglo XIV, y los Balšić se hicieron independientes. Đurađ I Balšić y Balša II Balšić extendieron su poder por la costa de Albania.",
+   "desenlace": "El avance de los turcos puso en peligro el señorío. Đurađ II Balšić y Balša III Balšić gobernaron entre la presión otomana y la veneciana. La familia se extinguió en 1421. Venecia nombró en 1452 a Stefan Crnojević capitán de la parte alta. Sus tierras fueron el origen de Montenegro."
+  },
+  "history": {
+   "origen": "This land was formerly called Doclea and had its centre at Scutari, beside the lake of the same name. It was a country of Latin culture, linked to the trade of the Adriatic. The Serbian sovereigns controlled it at the end of the 12th century. Vukan Nemanjić, son of the grand prince of Serbia, ruled it from 1190.",
+   "gobierno": "Đorđe of Zeta, son of Vukan, accepted the protection of Venice in 1208. The influence of Serbia later grew again. The Serbian empire fell apart in the middle of the 14th century, and the Balšić became independent. Đurađ I Balšić and Balša II Balšić extended their power along the coast of Albania.",
+   "desenlace": "The advance of the Turks endangered the lordship. Đurađ II Balšić and Balša III Balšić ruled between Ottoman and Venetian pressure. The family died out in 1421. In 1452 Venice appointed Stefan Crnojević captain of the upper part. His lands were the origin of Montenegro."
+  },
+  "evolucion": [
+   {
+    "anio": 1190,
+    "texto": "Vukan Nemanjić, hijo del príncipe de Serbia, gobierna la región.",
+    "text": "Vukan Nemanjić, son of the prince of Serbia, rules the region."
+   },
+   {
+    "anio": 1208,
+    "texto": "Đorđe de Zeta acepta la protección de la república de Venecia.",
+    "text": "Đorđe of Zeta accepts the protection of the republic of Venice."
+   },
+   {
+    "anio": 1360,
+    "texto": "Los Balšić se hacen con el señorío cuando se debilita el poder serbio.",
+    "text": "The Balšić take the lordship when Serbian power weakens."
+   },
+   {
+    "anio": 1385,
+    "texto": "Muere Balša II Balšić, y su sobrino Đurađ II Balšić hereda la región.",
+    "text": "Balša II Balšić dies, and his nephew Đurađ II Balšić inherits the region."
+   },
+   {
+    "anio": 1421,
+    "texto": "Muere Balša III Balšić y se extingue la familia.",
+    "text": "Balša III Balšić dies and the family dies out."
+   },
+   {
+    "anio": 1452,
+    "texto": "Venecia nombra a Stefan Crnojević capitán de la parte alta de Zeta.",
+    "text": "Venice appoints Stefan Crnojević captain of the upper part of Zeta."
+   }
+  ]
+ }
+}
