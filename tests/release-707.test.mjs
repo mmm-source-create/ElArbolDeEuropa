@@ -26,7 +26,7 @@ test('7.0.7: four transfers known only to their year now carry the day of their 
   assert.equal(owner('Ulm', '1810-05-18'), 'reino-wurttemberg');
   assert.notEqual(owner('Ulm', '1810-05-17'), 'reino-wurttemberg');
   const undated = NAPOLEONIC_TRANSFERS.filter(t => !TRANSFER_DATES[t.id]);
-  assert.equal(undated.length, 19); // V12: the Bukey Horde (1801), Wismar (1803) and Imereti (1810) are known to the year.
+  assert.equal(undated.length, 23); // V12: the Bukey Horde (1801), Wismar (1803), Imereti (1810), Abkhazia, Poti and Kokand are known to the year.
 });
 
 test('7.0.7: fourteen more battles of 1792–1813, each dated by its source', () => {
