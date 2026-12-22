@@ -1,0 +1,59 @@
+{
+"Mazovia":{
+"resumen":"Principado polaco del Vístula medio, con centros en Płock, Czersk y Varsovia. Una rama de los Piast lo gobernó desde el siglo XII, lo dividió varias veces y lo mantuvo separado del reino hasta 1526. Conrado I de Mazovia llamó a la Orden Teutónica al Báltico, decisión que cambió la historia de la región.",
+"summary":"A Polish principality on the middle Vistula, with centres at Płock, Czersk and Warsaw. A branch of the Piasts ruled it from the 12th century, divided it several times and kept it separate from the kingdom until 1526. Konrad I of Masovia called the Teutonic Order to the Baltic, a decision that changed the history of the region.",
+"historia":{
+"origen":"Mazovia se separó de las demás tierras polacas en el reparto del siglo XII. Lindaba con los prusianos, todavía paganos, y sus duques vivieron en guerra con ellos. Para defenderse, Conrado pidió ayuda entre 1226 y 1230 a la Orden Teutónica y le entregó tierras junto al Vístula.",
+"gobierno":"Los descendientes de Conrado se repartieron el país en ducados como Płock, Czersk y Varsovia, que volvían a reunirse cuando faltaban herederos. La relación con los reyes de Polonia fue desconfiada; desde 1351 los príncipes fueron sus vasallos. Situada en el cruce de las vías fluviales del Vístula y el Bug, la región prosperó con el comercio en los siglos XIV y XV.",
+"desenlace":"Estanislao de Mazovia y su hermano Janusz III murieron sin hijos en 1524 y 1526. Un acta del 13 de septiembre de 1526 incorporó el principado a la corona de Segismundo I, aunque conservó sus leyes hasta 1576. En 1596 Segismundo III Vasa trasladó la corte a Varsovia, y la antigua capital mazoviana pasó a serlo de Polonia."},
+"history":{
+"origen":"Mazovia was separated from the other Polish lands in the division of the 12th century. It bordered the Prussians, who were still pagan, and its dukes lived at war with them. For his defence Konrad asked the Teutonic Order for help between 1226 and 1230 and gave it lands by the Vistula.",
+"gobierno":"Konrad's descendants shared out the country in duchies such as Płock, Czersk and Warsaw, which came together again when heirs were lacking. Relations with the kings of Poland were distrustful; from 1351 the princes were their vassals. Set at the crossing of the Vistula and Bug waterways, the region prospered from trade in the 14th and 15th centuries.",
+"desenlace":"Stanisław and his brother Janusz III died childless in 1524 and 1526. An act of 13 September 1526 incorporated the principality into the crown of Sigismund I, although it kept its laws until 1576. In 1596 Sigismund III Vasa moved the court to Warsaw, and the old Mazovian capital became that of Poland."},
+"evolucion":[
+{"anio":1138,"texto":"El reparto de Polonia entre los Piast da a Mazovia un duque propio.","text":"The division of Poland among the Piasts gives Mazovia a duke of its own."},
+{"anio":1226,"texto":"Conrado I de Mazovia pide ayuda a la Orden Teutónica contra los prusianos.","text":"Konrad asks the Teutonic Order for help against the Prussians."},
+{"anio":1351,"texto":"Los príncipes de Mazovia se reconocen vasallos del rey de Polonia.","text":"The princes of Mazovia acknowledge themselves vassals of the king of Poland."},
+{"anio":1526,"texto":"Muere Janusz III y el principado se incorpora a la corona polaca.","text":"Janusz III dies and the principality is incorporated into the Polish crown."},
+{"anio":1576,"texto":"Mazovia deja de regirse por su antigua constitución particular.","text":"Mazovia ceases to be governed by its old separate constitution."},
+{"anio":1596,"texto":"Segismundo III Vasa traslada la corte de Cracovia a Varsovia.","text":"Sigismund III Vasa moves the court from Kraków to Warsaw."}]},
+"Luxemburgo":{
+"resumen":"Condado, desde 1354 ducado, nacido en torno a un castillo sobre el Alzette. Su dinastía dio cuatro soberanos al Sacro Imperio y reinó en Bohemia. Borgoña lo adquirió en el siglo XV y siguió después la suerte de los Países Bajos españoles y austriacos. En 1815 se convirtió en gran ducado.",
+"summary":"A county, and from 1354 a duchy, that grew up around a castle above the Alzette. Its dynasty gave four sovereigns to the Holy Roman Empire and reigned in Bohemia. Burgundy acquired it in the 15th century, and it then shared the fate of the Spanish and Austrian Netherlands. In 1815 it became a grand duchy.",
+"historia":{
+"origen":"El conde Sigfrido adquirió en 963 la roca donde se levantó el castillo de Luxemburgo. Ermesinda de Luxemburgo gobernó en el siglo XIII el condado y lo transmitió a su hijo Enrique V, fundador de la línea que llegaría al trono imperial.",
+"gobierno":"Enrique VII fue elegido rey de romanos en 1308, y en 1310 casó a su hijo Juan con la heredera de Bohemia. Carlos IV elevó el condado a ducado en 1354 para su hermano Venceslao I. La familia, ocupada en Bohemia y Hungría, lo dio en prenda, y así llegó a Isabel de Görlitz. Felipe III de Borgoña lo compró y lo ocupó en 1443, y en 1451 los estados le prestaron juramento.",
+"desenlace":"Con María de Borgoña pasó a los Habsburgo, y desde Felipe II perteneció a la rama española. Francia lo ocupó entre 1684 y 1697; en 1714 pasó a Austria. Los revolucionarios franceses se lo anexionaron en 1795. El Congreso de Viena hizo de él un gran ducado para Guillermo I de los Países Bajos. En 1839 perdió la parte occidental, entregada a Bélgica, y en 1890 dejó de compartir soberano con los Países Bajos."},
+"history":{
+"origen":"In 963 Count Siegfried acquired the rock on which the castle of Luxembourg was built. Ermesinde of Luxembourg ruled the county in the 13th century and passed it to her son Henry V, founder of the line that would reach the imperial throne.",
+"gobierno":"Henry VII was elected king of the Romans in 1308, and in 1310 he married his son John to the heiress of Bohemia. Charles IV raised the county to a duchy in 1354 for his brother Wenceslaus I. The family, busy in Bohemia and Hungary, pledged it, and so it came to Elisabeth of Görlitz. Philip the Good of Burgundy bought it and occupied it in 1443, and in 1451 the estates swore allegiance to him.",
+"desenlace":"With Mary of Burgundy it passed to the Habsburgs, and from Philip II onwards it belonged to the Spanish branch. France occupied it between 1684 and 1697; in 1714 it passed to Austria. The French revolutionaries annexed it in 1795. The Congress of Vienna made it a grand duchy for William I of the Netherlands. In 1839 it lost its western part, handed to Belgium, and in 1890 it ceased to share a sovereign with the Netherlands."},
+"evolucion":[
+{"anio":963,"texto":"El conde Sigfrido adquiere la fortaleza que dará nombre al país.","text":"Count Siegfried acquires the fortress that gives the country its name."},
+{"anio":1308,"texto":"Enrique VII es elegido rey de romanos y la familia entra en la gran política.","text":"Henry VII is elected king of the Romans and the family enters high politics."},
+{"anio":1354,"texto":"Carlos IV eleva el condado a ducado en favor de Venceslao I de Luxemburgo.","text":"Charles IV raises the county to a duchy in favour of Wenceslaus I of Luxembourg."},
+{"anio":1443,"texto":"Felipe III de Borgoña ocupa la capital y se queda con el ducado.","text":"Philip the Good of Burgundy occupies the capital and keeps the duchy."},
+{"anio":1555,"texto":"Felipe II recibe el ducado con el resto de los Países Bajos.","text":"Philip II receives the duchy with the rest of the Netherlands."},
+{"anio":1714,"texto":"La paz que cierra la guerra de Sucesión española lo entrega a Austria.","text":"The peace that ends the War of the Spanish Succession hands it to Austria."},
+{"anio":1815,"texto":"El Congreso de Viena lo convierte en gran ducado de Guillermo I de los Países Bajos.","text":"The Congress of Vienna makes it a grand duchy under William I of the Netherlands."},
+{"anio":1839,"texto":"La parte occidental del país pasa a Bélgica.","text":"The western part of the country passes to Belgium."},
+{"anio":1890,"texto":"Termina la unión personal con los Países Bajos.","text":"The personal union with the Netherlands ends."}]},
+"Turingia":{
+"resumen":"Landgraviato del centro de Alemania, entre el Werra y el Saale. Los Ludovingos lo gobernaron desde el castillo de Wartburg hasta 1247 y los Wettin, margraves de Meißen, lo heredaron después de una guerra. En la partición de 1485 correspondió a la rama ernestina, que lo dividió en numerosos ducados.",
+"summary":"A landgraviate in central Germany, between the Werra and the Saale. The Ludovingians ruled it from Wartburg castle until 1247, and the Wettins, margraves of Meissen, inherited it after a war. In the partition of 1485 it fell to the Ernestine branch, which divided it into many duchies.",
+"historia":{
+"origen":"Los turingios tuvieron un reino en el siglo V, sometido después por los francos. En el siglo XI se impuso en la región la familia de los Ludovingos, que recibió la dignidad de landgrave y en 1180 añadió el condado palatino de Sajonia.",
+"gobierno":"Hermann I de Turingia reunió en su corte a los mejores poetas alemanes de su tiempo. Luis IV de Turingia casó con Isabel de Hungría, canonizada pocos años después de su muerte. Su hermano Enrique Raspe fue elegido rey frente a Federico II y murió en 1247 sin hijos. Enrique III de Meißen ganó la mayor parte de la herencia, mientras que Hesse se separó para otro linaje.",
+"desenlace":"Los Wettin gobernaron Turingia junto con Meißen y, desde el siglo XV, con el electorado de Sajonia. Ernesto y Alberto se repartieron las tierras en 1485, y casi toda Turingia fue para Ernesto. Juan Federico I de Sajonia perdió el electorado en 1547, tras la derrota de Mühlberg, pero su familia conservó las tierras turingias. Sus descendientes las dividieron en pequeños ducados que duraron hasta el siglo XX."},
+"history":{
+"origen":"The Thuringians had a kingdom in the 5th century, later subdued by the Franks. In the 11th century the Ludovingian family prevailed in the region; it received the dignity of landgrave and in 1180 added the county palatine of Saxony.",
+"gobierno":"Hermann I of Thuringia gathered the best German poets of his time at his court. Louis IV of Thuringia married Elizabeth of Hungary, who was canonised a few years after her death. His brother Henry Raspe was elected king against Frederick II and died childless in 1247. Henry III of Meissen won most of the inheritance, while Hesse was separated for another line.",
+"desenlace":"The Wettins ruled Thuringia together with Meissen and, from the 15th century, with the electorate of Saxony. Ernest and Albert divided the lands in 1485, and almost all of Thuringia went to Ernest. John Frederick I of Saxony lost the electorate in 1547, after the defeat at Mühlberg, but his family kept the Thuringian lands. His descendants divided them into small duchies that lasted until the 20th century."},
+"evolucion":[
+{"anio":1180,"texto":"Los landgraves de Turingia reciben el condado palatino de Sajonia.","text":"The landgraves of Thuringia receive the county palatine of Saxony."},
+{"anio":1247,"texto":"Enrique Raspe muere sin hijos y se abre la guerra por su herencia.","text":"Henry Raspe dies childless and war breaks out over his inheritance."},
+{"anio":1265,"texto":"Alberto II de Meißen gobierna el landgraviato dentro del patrimonio de los Wettin.","text":"Albert II of Meissen governs the landgraviate within the Wettin inheritance."},
+{"anio":1485,"texto":"La partición de Leipzig asigna la mayor parte de Turingia a la rama ernestina.","text":"The Partition of Leipzig assigns most of Thuringia to the Ernestine branch."},
+{"anio":1547,"texto":"La rama ernestina pierde el electorado y conserva sus tierras de Turingia.","text":"The Ernestine branch loses the electorate and keeps its Thuringian lands."},
+{"anio":1920,"texto":"Los antiguos ducados se unen en el estado alemán de Turingia.","text":"The former duchies unite in the German state of Thuringia."}]}
+}

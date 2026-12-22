@@ -1,0 +1,37 @@
+/* V12 · Territory page: hero with its location map, key facts, history and people. */
+.territory-page .territory-hero.has-map { display:grid; grid-template-columns:minmax(0,1fr) minmax(300px,400px); gap:clamp(24px,4vw,48px); align-items:center; max-width:none; text-align:left; }
+.territory-page .territory-hero.has-map .public-page-icon { margin-inline:0; }
+.territory-page .territory-hero.has-map .territory-actions { justify-content:flex-start; }
+.territory-page .territory-hero-copy > p { color:var(--eade-muted); }
+.territory-hero-copy { min-width:0; }
+.territory-map { margin:0; }
+.territory-map > svg { display:block; width:100%; height:auto; aspect-ratio:4/3; border:1px solid var(--eade-border); border-radius:var(--r-md,10px); background:color-mix(in srgb,var(--eade-paper) 72%,#7fa3ad); }
+.territory-map-land { fill:var(--eade-paper-bright); }
+.territory-map-area { fill:var(--eade-wine); fill-opacity:.82; stroke:var(--eade-wine); stroke-linejoin:round; }
+.territory-map figcaption { margin-top:8px; color:var(--eade-muted); font-size:var(--fs-sm,12px); }
+.territory-map figcaption a { display:inline-flex; align-items:center; gap:4px; }
+.territory-facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr)); gap:16px 28px; margin:0 0 26px; }
+.territory-facts dt { color:var(--eade-muted); font:650 var(--fs-xs,11px)/1.4 var(--eade-sans); letter-spacing:.05em; text-transform:uppercase; }
+.territory-facts dd { margin:4px 0 0; font-size:var(--fs-md,13px); line-height:1.55; }
+.territory-facts dd span { font-variant-numeric:tabular-nums; }
+.territory-facts .territory-fact-years { display:block; color:var(--eade-muted); }
+.territory-ranks { list-style:none; margin:0; padding:0; }
+.territory-ranks span { color:var(--eade-muted); }
+.territory-nav { display:flex; flex-wrap:wrap; gap:12px 24px; margin:0 0 28px; padding:16px 0; border-block:1px solid var(--eade-border); font-size:var(--fs-sm,12px); }
+.territory-nav a { text-underline-offset:4px; }
+.territory-page section.territory-history { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:14px; margin-top:0; padding-top:0; border-top:0; }
+.territory-history .public-content-card { margin:0; }
+.territory-history .public-content-card p { font-size:var(--fs-md,13px); line-height:1.7; }
+.territory-page section[id],.territory-page details[id] { scroll-margin-top:110px; }
+.territory-page #cronologia,.territory-page #timeline { margin-bottom:26px; }
+.territory-page .territory-succession-list > li { padding-bottom:.6rem; }
+.territory-page .territory-succession-card { padding:.7rem 1rem; }
+.territory-page .territory-succession-date { padding-top:.75rem; }
+.territory-page .territory-succession-card h4 { margin:0; }
+.territory-page .territory-succession-card p { margin-top:.15rem; font-size:var(--fs-md,13px); }
+.territory-page .territory-succession-list > li:not(:last-child) .territory-succession-card::after { height:calc(.6rem + 1px); }
+.territory-more { margin-top:18px; }
+@media (max-width:820px) {
+  .territory-page .territory-hero.has-map { grid-template-columns:minmax(0,1fr); }
+  .territory-map { max-width:460px; }
+}
