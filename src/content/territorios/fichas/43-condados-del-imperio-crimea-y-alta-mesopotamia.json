@@ -1,0 +1,703 @@
+{
+ "Fürstenberg": {
+  "sinEnlace": [
+   "Enrique I",
+   "Henry I"
+  ],
+  "resumen": "Fürstenberg fue un condado y después un principado de la Alemania meridional. Lo formaron los descendientes de los antiguos condes de Urach en torno a un castillo levantado en la Selva Negra a mediados del siglo XIII, y duró hasta 1806.",
+  "summary": "Fürstenberg was a county and later a principality in southern Germany. It was formed by the descendants of the old counts of Urach around a castle built in the Black Forest in the middle of the thirteenth century, and it lasted until 1806.",
+  "historia": {
+   "origen": "Los condes de Urach, que descendían de los antiguos condes de Brisgovia, construyeron una fortaleza en Fürstenberg a mediados del siglo XIII. De Enrique I, muerto en 1284, proceden los condes que tomaron el nombre de ese castillo.",
+   "gobierno": "La familia se repartió sus tierras entre varias líneas. La de Heiligenberg alcanzó en 1667 el rango de príncipe inmediato del Imperio, y en el siglo XVIII convivieron una rama principesca y otra con el título de landgrave y tierras en Austria y Moravia.",
+   "desenlace": "La rama principesca se extinguió en 1804 y su herencia pasó a la línea austriaca. Dos años después el principado perdió su soberanía y se repartió entre los Estados vecinos, aunque la familia conservó sus propiedades como bienes privados."
+  },
+  "history": {
+   "origen": "The counts of Urach, who descended from the old counts of the Breisgau, built a stronghold at Fürstenberg in the middle of the thirteenth century. The counts who took their name from that castle descend from Henry I, who died in 1284.",
+   "gobierno": "The family shared its lands among several lines. The Heiligenberg line reached the rank of immediate prince of the Empire in 1667, and in the eighteenth century a princely branch lived alongside another with the title of landgrave and lands in Austria and Moravia.",
+   "desenlace": "The princely branch died out in 1804 and its inheritance passed to the Austrian line. Two years later the principality lost its sovereignty and was divided among the neighbouring states, although the family kept its estates as private property."
+  },
+  "evolucion": [
+   {
+    "anio": 1284,
+    "texto": "Muere Enrique I, antepasado de todos los condes de Fürstenberg.",
+    "text": "Henry I, ancestor of all the counts of Fürstenberg, dies."
+   },
+   {
+    "anio": 1667,
+    "texto": "Hermann Egon, de la línea de Heiligenberg, recibe la dignidad de príncipe inmediato del Imperio.",
+    "text": "Hermann Egon, of the Heiligenberg line, receives the dignity of immediate prince of the Empire."
+   },
+   {
+    "anio": 1804,
+    "texto": "Se extingue la rama principesca, y su título y sus tierras pasan a la línea austriaca.",
+    "text": "The princely branch dies out, and its title and lands pass to the Austrian line."
+   },
+   {
+    "anio": 1806,
+    "texto": "El principado pierde su soberanía y se reparte entre Austria, Baden, Wurtemberg y Sigmaringen.",
+    "text": "The principality loses its sovereignty and is divided among Austria, Baden, Württemberg and Sigmaringen."
+   }
+  ]
+ },
+ "Schwarzburg y Käfernburg": {
+  "conEnlace": [
+   "CARLOS4"
+  ],
+  "resumen": "Los condes de Schwarzburg y los de Käfernburg eran dos ramas de una misma familia de Turingia. La primera amplió sus dominios por los valles del Ilm, el Schwarza y el Saale y llegó a dar un rey de Alemania; la segunda se extinguió en 1385.",
+  "summary": "The counts of Schwarzburg and those of Käfernburg were two branches of the same Thuringian family. The first extended its lands along the valleys of the Ilm, the Schwarza and the Saale and even provided a king of Germany; the second died out in 1385.",
+  "historia": {
+   "origen": "La familia se llamó primero de Käfernburg, por el castillo cercano a Arnstadt que fue su cuna. En el siglo XII ya poseía Schwarzburg, y en 1184 se dividió en dos líneas que tomaron el nombre de cada una de las fortalezas.",
+   "gobierno": "Los de Käfernburg fueron vasallos de los landgraves de Turingia. Los de Schwarzburg crecieron en los siglos XIII y XIV alrededor de Rudolstadt y Schwarzburg, y además adquirieron tierras en el valle del Wipper, con Frankenhausen y Sondershausen.",
+   "desenlace": "La línea de Käfernburg terminó en 1385 y la de Schwarzburg siguió adelante. En la Edad Moderna un solo conde volvió a reunir todos los dominios e introdujo la Reforma, pero sus hijos los repartieron de nuevo entre ellos."
+  },
+  "history": {
+   "origen": "The family was first called after Käfernburg, the castle near Arnstadt that was its cradle. In the twelfth century it already owned Schwarzburg, and in 1184 it divided into two lines, each named after one of the strongholds.",
+   "gobierno": "The Käfernburg line were vassals of the landgraves of Thuringia. The Schwarzburg line grew in the thirteenth and fourteenth centuries around Rudolstadt and Schwarzburg, and also acquired lands in the Wipper valley, with Frankenhausen and Sondershausen.",
+   "desenlace": "The Käfernburg line ended in 1385 and that of Schwarzburg carried on. In the early modern period a single count reunited all the lands and introduced the Reformation, but his sons divided them among themselves again."
+  },
+  "evolucion": [
+   {
+    "anio": 1184,
+    "texto": "La familia se divide en dos líneas, la de Käfernburg y la de Schwarzburg.",
+    "text": "The family divides into two lines, Käfernburg and Schwarzburg."
+   },
+   {
+    "anio": 1340,
+    "texto": "Los condes de Schwarzburg adquieren Frankenhausen, en el valle del Wipper.",
+    "text": "The counts of Schwarzburg acquire Frankenhausen, in the Wipper valley."
+   },
+   {
+    "anio": 1349,
+    "texto": "El conde Günther XXI es elegido rey de Alemania contra Carlos IV, pacta con él y muere poco después.",
+    "text": "Count Günther XXI is elected king of Germany against Charles IV, comes to terms with him and dies soon afterwards."
+   },
+   {
+    "anio": 1356,
+    "texto": "Sondershausen pasa a formar parte de los dominios de los condes de Schwarzburg.",
+    "text": "Sondershausen becomes part of the lands of the counts of Schwarzburg."
+   },
+   {
+    "anio": 1385,
+    "texto": "Se extingue la línea de Käfernburg, que dependía de los landgraves de Turingia.",
+    "text": "The Käfernburg line, which depended on the landgraves of Thuringia, dies out."
+   }
+  ]
+ },
+ "Sedán y Bouillon": {
+  "sinEnlace": [
+   "Auvergne",
+   "Auvernia"
+  ],
+  "conEnlace": [
+   "CARLOS5",
+   "LUIS14FRA"
+  ],
+  "resumen": "Sedán y Bouillon eran dos señoríos vecinos de las Ardenas, junto a la frontera francesa. Bouillon fue la tierra de Godofredo de Bouillon y perteneció durante siglos al obispado de Lieja; los La Marck y los La Tour d’Auvergne unieron su historia a la de Sedán.",
+  "summary": "Sedan and Bouillon were two neighbouring lordships in the Ardennes, next to the French border. Bouillon was the land of Godfrey of Bouillon and belonged for centuries to the bishopric of Liège; the La Marck and La Tour d’Auvergne families joined its history to that of Sedan.",
+  "historia": {
+   "origen": "El castillo de Bouillon domina el río Semois, y desde el siglo VIII hubo condes instalados en él. Godofredo de Bouillon recibió la tierra del emperador en 1093 y la vendió al obispado de Lieja cuando partió hacia la cruzada.",
+   "gobierno": "Lieja conservó el ducado unos cuatro siglos, pero tuvo que disputarlo con la familia La Marck. En 1594 una heredera de esa casa se casó con Enrique de La Tour d’Auvergne, vizconde de Turena, y desde entonces los señores de Sedán reclamaron también Bouillon.",
+   "desenlace": "Las tropas francesas ocuparon el ducado en 1676, y Luis XIV lo entregó a los La Tour d’Auvergne. Sus descendientes lo tuvieron hasta la Revolución, cuando Francia lo incorporó a su territorio hasta 1815."
+  },
+  "history": {
+   "origen": "The castle of Bouillon commands the river Semois, and there were counts settled in it from the eighth century. Godfrey of Bouillon received the land from the emperor in 1093 and sold it to the bishopric of Liège when he left for the crusade.",
+   "gobierno": "Liège kept the duchy for some four centuries, but had to dispute it with the La Marck family. In 1594 an heiress of that house married Henry of La Tour d’Auvergne, viscount of Turenne, and from then on the lords of Sedan also claimed Bouillon.",
+   "desenlace": "French troops occupied the duchy in 1676, and Louis XIV gave it to the La Tour d’Auvergne family. Their descendants held it until the Revolution, when France absorbed it until 1815."
+  },
+  "evolucion": [
+   {
+    "anio": 1095,
+    "texto": "Godofredo de Bouillon vende el ducado al obispado de Lieja al partir hacia la cruzada.",
+    "text": "Godfrey of Bouillon sells the duchy to the bishopric of Liège as he leaves for the crusade."
+   },
+   {
+    "anio": 1521,
+    "texto": "Everardo de La Marck, obispo de Lieja, recupera Bouillon con el apoyo de Carlos V.",
+    "text": "Everard of La Marck, bishop of Liège, recovers Bouillon with the support of Charles V."
+   },
+   {
+    "anio": 1552,
+    "texto": "Enrique II de Francia toma Bouillon y se lo entrega a Roberto IV de La Marck.",
+    "text": "Henry II of France takes Bouillon and gives it to Robert IV of La Marck."
+   },
+   {
+    "anio": 1559,
+    "texto": "La paz de Cateau-Cambrésis devuelve el ducado a la Iglesia de Lieja.",
+    "text": "The Peace of Cateau-Cambrésis returns the duchy to the Church of Liège."
+   },
+   {
+    "anio": 1594,
+    "texto": "Carlota de La Marck se casa con Enrique de La Tour d’Auvergne, vizconde de Turena.",
+    "text": "Charlotte of La Marck marries Henry of La Tour d’Auvergne, viscount of Turenne."
+   },
+   {
+    "anio": 1676,
+    "texto": "Las tropas francesas ocupan Bouillon, que Luis XIV cede a los La Tour d’Auvergne.",
+    "text": "French troops occupy Bouillon, which Louis XIV grants to the La Tour d’Auvergne family."
+   },
+   {
+    "anio": 1791,
+    "texto": "Muere el último duque de los La Tour d’Auvergne y Francia incorpora el ducado.",
+    "text": "The last La Tour d’Auvergne duke dies and France absorbs the duchy."
+   }
+  ]
+ },
+ "Señoríos de Belfort": {
+  "resumen": "Belfort nació al pie de un castillo que los condes de Montbéliard levantaron en el siglo XI. Perteneció a esa familia, pasó por matrimonio a los archiduques de Austria y fue francesa desde 1648, cuando se convirtió en una de las grandes plazas fuertes de Europa.",
+  "summary": "Belfort grew up at the foot of a castle that the counts of Montbéliard built in the eleventh century. It belonged to that family, passed by marriage to the archdukes of Austria and was French from 1648, when it became one of the great fortresses of Europe.",
+  "historia": {
+   "origen": "El conde Luis de Mousson, señor de Montbéliard, construyó en el siglo XI un castillo junto a una antigua aldea galorromana. La población que creció a su lado quedó en manos de su familia, que en 1307 le concedió una carta de franquicias.",
+   "gobierno": "A mediados del siglo XIV la ciudad pasó por matrimonio a los archiduques de Austria, que confirmaron sus libertades. Durante los tres siglos de dominio de los Habsburgo el comercio aumentó la importancia y la riqueza de Belfort.",
+   "desenlace": "La paz de Westfalia entregó la ciudad a Francia en 1648. Vauban diseñó sus fortificaciones, y Belfort resistió tres asedios, en 1814, en 1815 y en la guerra franco-prusiana de 1870 y 1871."
+  },
+  "history": {
+   "origen": "Count Louis of Mousson, lord of Montbéliard, built a castle next to an old Gallo-Roman village in the eleventh century. The town that grew beside it stayed in the hands of his family, which granted it a charter of liberties in 1307.",
+   "gobierno": "In the middle of the fourteenth century the town passed by marriage to the archdukes of Austria, who confirmed its liberties. During the three centuries of Habsburg rule trade increased the importance and wealth of Belfort.",
+   "desenlace": "The Peace of Westphalia gave the town to France in 1648. Vauban designed its fortifications, and Belfort withstood three sieges, in 1814, in 1815 and in the Franco-Prussian War of 1870 and 1871."
+  },
+  "evolucion": [
+   {
+    "anio": 1307,
+    "texto": "La familia de los condes de Montbéliard concede a la ciudad una carta de franquicias.",
+    "text": "The family of the counts of Montbéliard grants the town a charter of liberties."
+   },
+   {
+    "anio": 1648,
+    "texto": "La paz de Westfalia pone fin al dominio austriaco y entrega Belfort a Francia.",
+    "text": "The Peace of Westphalia ends Austrian rule and gives Belfort to France."
+   },
+   {
+    "anio": 1686,
+    "texto": "Empiezan las obras de fortificación según los planos de Vauban.",
+    "text": "Work begins on the fortifications to Vauban’s plans."
+   },
+   {
+    "anio": 1814,
+    "texto": "La plaza se rinde a los austriacos después de un asedio de casi cuatro meses.",
+    "text": "The fortress surrenders to the Austrians after a siege of almost four months."
+   },
+   {
+    "anio": 1871,
+    "texto": "El coronel Denfert-Rochereau entrega la plaza tras defenderla desde noviembre de 1870.",
+    "text": "Colonel Denfert-Rochereau hands over the fortress after defending it since November 1870."
+   }
+  ]
+ },
+ "Bisceglie": {
+  "sinEnlace": [
+   "Alfonso de Aragón",
+   "Alfonso of Aragon",
+   "Rodrigo"
+  ],
+  "resumen": "Bisceglie es un puerto de Apulia que fue señorío de los Del Balzo y, desde finales del siglo XV, un ducado creado para Alfonso de Aragón y su esposa Lucrecia Borgia. El hijo de ambos fue el último duque de aquella familia.",
+  "summary": "Bisceglie is a port in Apulia that was a lordship of the Del Balzo family and, from the end of the fifteenth century, a duchy created for Alfonso of Aragon and his wife Lucrezia Borgia. Their son was the last duke of that family.",
+  "historia": {
+   "origen": "Roberto Guiscardo conquistó la ciudad en el siglo XI, y los normandos la rodearon de murallas. Los Hohenstaufen construyeron el castillo, y los Anjou lo ampliaron y dieron la ciudad como feudo a los Del Balzo.",
+   "gobierno": "Pirro del Balzo perdió la ciudad y la vida por participar en la conjura de los barones contra Fernando I de Nápoles. La corona vendió el feudo por 40.000 ducados, que pagó el papa Alejandro VI, y lo unió al de Corato para formar el ducado de su familia.",
+   "desenlace": "Tras la guerra entre franceses y españoles la ciudad volvió al joven duque Rodrigo. Cuando murió en 1512 el feudo regresó a la corona, y los vecinos pagaron después una gran suma para recuperar parte de su autonomía."
+  },
+  "history": {
+   "origen": "Robert Guiscard conquered the town in the eleventh century, and the Normans surrounded it with walls. The Hohenstaufen built the castle, and the Angevins enlarged it and gave the town as a fief to the Del Balzo family.",
+   "gobierno": "Pirro del Balzo lost the town and his life for taking part in the barons’ conspiracy against Ferdinand I of Naples. The crown sold the fief for 40,000 ducats, which Pope Alexander VI paid, and joined it to that of Corato to form the duchy of his family.",
+   "desenlace": "After the war between the French and the Spanish the town returned to the young duke Rodrigo. When he died in 1512 the fief went back to the crown, and the townspeople later paid a large sum to recover part of their autonomy."
+  },
+  "evolucion": [
+   {
+    "anio": 1500,
+    "texto": "Alfonso de Aragón muere asesinado y el ducado pasa a su hijo Rodrigo, todavía niño.",
+    "text": "Alfonso of Aragon is murdered and the duchy passes to his son Rodrigo, still a child."
+   },
+   {
+    "anio": 1501,
+    "texto": "Los franceses ocupan Bisceglie, que según el reparto del reino correspondía a los españoles.",
+    "text": "The French occupy Bisceglie, which under the partition of the kingdom belonged to the Spanish."
+   },
+   {
+    "anio": 1512,
+    "texto": "Muere el duque Rodrigo sin sucesor y el feudo vuelve a la corona.",
+    "text": "Duke Rodrigo dies without a successor and the fief returns to the crown."
+   },
+   {
+    "anio": 1799,
+    "texto": "Tras este año la ciudad se beneficia de las reformas del gobierno francés en Nápoles.",
+    "text": "After this year the town benefits from the reforms of French rule in Naples."
+   }
+  ]
+ },
+ "Señoríos costeros de Crimea": {
+  "resumen": "La costa meridional de Crimea fue un refugio de pueblos y un mercado entre las estepas y el mar Negro. En ella convivieron ciudades griegas, godos, bizantinos y mercaderes genoveses, mientras los jázaros, los cumanos y los mongoles dominaban el interior.",
+  "summary": "The southern coast of Crimea was a refuge for peoples and a market between the steppes and the Black Sea. Greek towns, Goths, Byzantines and Genoese merchants lived together there, while the Khazars, the Cumans and the Mongols ruled the interior.",
+  "historia": {
+   "origen": "Los godos entraron en la península en el siglo III, y una parte de ellos se mantuvo en ella durante toda la Edad Media. Desde los siglos VII y VIII los jázaros dominaron Crimea, mientras las ciudades griegas de la costa seguían unidas a Constantinopla.",
+   "gobierno": "Bizancio recuperó terreno a comienzos del siglo XI, pero los cumanos sometieron el interior poco después. Con los mongoles, desde el siglo XIII, los genoveses y en menor medida los venecianos hicieron de sus colonias el puente comercial entre Oriente y Occidente.",
+   "desenlace": "El kanato de Crimea se separó de la Horda de Oro en el siglo XV y acabó como vasallo del sultán. La costa meridional se convirtió directamente en una provincia otomana, y toda la península pasó a Rusia en 1783."
+  },
+  "history": {
+   "origen": "The Goths entered the peninsula in the third century, and part of them stayed there throughout the Middle Ages. From the seventh and eighth centuries the Khazars ruled Crimea, while the Greek towns of the coast remained linked to Constantinople.",
+   "gobierno": "Byzantium recovered ground at the beginning of the eleventh century, but the Cumans subdued the interior soon afterwards. Under the Mongols, from the thirteenth century, the Genoese and to a lesser extent the Venetians made their colonies the trading bridge between East and West.",
+   "desenlace": "The Crimean khanate broke away from the Golden Horde in the fifteenth century and ended as a vassal of the sultan. The southern coast became an Ottoman province outright, and the whole peninsula passed to Russia in 1783."
+  },
+  "evolucion": [
+   {
+    "anio": 988,
+    "texto": "Vladimiro de Kiev toma la ciudad griega de Quersoneso y la devuelve enseguida a Bizancio.",
+    "text": "Vladimir of Kiev takes the Greek town of Chersonesus and soon returns it to Byzantium."
+   },
+   {
+    "anio": 1016,
+    "texto": "Una expedición de Basilio II contra los jázaros termina en victoria bizantina.",
+    "text": "An expedition of Basil II against the Khazars ends in a Byzantine victory."
+   },
+   {
+    "anio": 1204,
+    "texto": "La toma de Constantinopla por los cruzados cambia el equilibrio de poder en el mar Negro.",
+    "text": "The crusaders’ capture of Constantinople changes the balance of power on the Black Sea."
+   },
+   {
+    "anio": 1313,
+    "texto": "Empieza el reinado de Uzbek en la Horda de Oro, época de gran comercio en Crimea.",
+    "text": "The reign of Uzbek in the Golden Horde begins, a time of great trade in Crimea."
+   },
+   {
+    "anio": 1783,
+    "texto": "Rusia se anexiona Crimea, separada de los otomanos nueve años antes.",
+    "text": "Russia annexes Crimea, separated from the Ottomans nine years earlier."
+   }
+  ]
+ },
+ "Principado de Torópets": {
+  "resumen": "Torópets fue un pequeño principado de la Rus en la frontera occidental, gobernado por una rama de los príncipes de Smolensk. De él salió Mstislav el Audaz, que llegó a gobernar Nóvgorod y Hálych, y en la ciudad se casó Alejandro Nevski.",
+  "summary": "Toropets was a small principality of Rus on the western border, ruled by a branch of the princes of Smolensk. Mstislav the Bold, who went on to rule Novgorod and Halych, came from it, and Alexander Nevsky was married in the town.",
+  "historia": {
+   "origen": "Los príncipes de Torópets descendían de Mstislav el Valiente, que gobernó Smolensk y murió como príncipe de Nóvgorod en 1180. Su hijo Mstislav el Audaz, recibió Torópets antes de hacerse con principados más importantes.",
+   "gobierno": "La familia conservó Torópets mientras sus miembros intervenían en Nóvgorod y en Pskov. David, hermano de Mstislav el Audaz, fue también príncipe de Torópets y murió en combate cerca de Usviat en 1226.",
+   "desenlace": "La última noticia segura de la época es de 1239, cuando Alejandro Nevski celebró en la ciudad su boda con una princesa de Pólotsk. La fuente consultada no cita después príncipes propios de Torópets."
+  },
+  "history": {
+   "origen": "The princes of Toropets descended from Mstislav the Brave, who ruled Smolensk and died as prince of Novgorod in 1180. His son Mstislav the Bold received Toropets before winning more important principalities.",
+   "gobierno": "The family kept Toropets while its members took part in the affairs of Novgorod and Pskov. David, brother of Mstislav the Bold, was also prince of Toropets and died in battle near Usvyat in 1226.",
+   "desenlace": "The last firm report from the period is from 1239, when Alexander Nevsky celebrated his wedding to a princess of Polotsk in the town. The source consulted names no princes of Toropets after that."
+  },
+  "evolucion": [
+   {
+    "anio": 1180,
+    "texto": "Muere en Nóvgorod Mstislav el Valiente, padre de los príncipes de Torópets.",
+    "text": "Mstislav the Brave, father of the princes of Toropets, dies in Novgorod."
+   },
+   {
+    "anio": 1226,
+    "texto": "David, príncipe de Torópets, muere en combate cerca de Usviat.",
+    "text": "David, prince of Toropets, dies in battle near Usvyat."
+   },
+   {
+    "anio": 1228,
+    "texto": "Muere Mstislav el Audaz, que había gobernado Torópets, Nóvgorod y Hálych.",
+    "text": "Mstislav the Bold, who had ruled Toropets, Novgorod and Halych, dies."
+   },
+   {
+    "anio": 1239,
+    "texto": "Alejandro Nevski se casa en Torópets con la hija del príncipe Briachislav de Pólotsk.",
+    "text": "Alexander Nevsky marries the daughter of Prince Bryachislav of Polotsk in Toropets."
+   }
+  ]
+ },
+ "Principado de Arbanon": {
+  "resumen": "Arbanon, con capital en Krujë, es el primer Estado feudal albanés conocido. Lo fundó el arconte Progon hacia 1190, lo gobernaron sus hijos y perdió su independencia a mediados del siglo XIII, cuando el país volvió a dividirse.",
+  "summary": "Arbanon, with its capital at Krujë, is the first known Albanian feudal state. The archon Progon founded it around 1190, his sons ruled it, and it lost its independence in the middle of the thirteenth century, when the country became divided again.",
+  "historia": {
+   "origen": "El arconte Progon se hizo con el castillo de Krujë y las tierras que lo rodeaban hacia 1190. Desde allí su familia extendió su autoridad hasta Elbasan, en una región que hasta entonces había dependido de Bizancio.",
+   "gobierno": "A Progon le sucedieron sus hijos Gjin y Dimitrije. El segundo se casó con Kominia, hija del gran župan Esteban de Serbia, y gobernaba Krujë en 1208, pero el señor de Epiro conquistó su territorio pocos años después.",
+   "desenlace": "Kominia se casó de nuevo con Grgur Kamonas, que fue arconte de Krujë y Elbasan. El Estado fundado por Progon duró hasta mediados del siglo XIII, y después el poder se repartió entre las familias de la nobleza albanesa."
+  },
+  "history": {
+   "origen": "The archon Progon took the castle of Krujë and the lands around it around 1190. From there his family extended its authority as far as Elbasan, in a region that until then had depended on Byzantium.",
+   "gobierno": "Progon was succeeded by his sons Gjin and Dimitrije. The latter married Kominia, daughter of the grand župan Stefan of Serbia, and ruled Krujë in 1208, but the lord of Epirus conquered his territory a few years later.",
+   "desenlace": "Kominia married again, to Grgur Kamonas, who was archon of Krujë and Elbasan. The state founded by Progon lasted until the middle of the thirteenth century, and power was then shared among the families of the Albanian nobility."
+  },
+  "evolucion": [
+   {
+    "anio": 1190,
+    "texto": "Hacia este año el arconte Progon domina Krujë y funda el principado.",
+    "text": "Around this year the archon Progon holds Krujë and founds the principality."
+   },
+   {
+    "anio": 1208,
+    "texto": "Dimitrije, hijo menor de Progon, aparece ya como señor de Krujë.",
+    "text": "Dimitrije, Progon’s younger son, already appears as lord of Krujë."
+   },
+   {
+    "anio": 1214,
+    "texto": "Entre este año y el siguiente Miguel de Epiro conquista las tierras de Dimitrije.",
+    "text": "Between this year and the next Michael of Epirus conquers Dimitrije’s lands."
+   },
+   {
+    "anio": 1215,
+    "texto": "Muere Dimitrije, y su viuda Kominia se casa después con Grgur Kamonas.",
+    "text": "Dimitrije dies, and his widow Kominia later marries Grgur Kamonas."
+   }
+  ]
+ },
+ "Emirato artúquida de Hasankeyf": {
+  "sinEnlace": [
+   "Jerusalén",
+   "Jerusalem"
+  ],
+  "conEnlace": [
+   "SALADIN"
+  ],
+  "resumen": "Hasankeyf, a orillas del Tigris, fue la capital de una rama de los artúquidas, familia turcomana que se repartió la Alta Mesopotamia hacia 1100. Saladino le entregó también Amida en 1183, y los ayubíes se la quitaron medio siglo después.",
+  "summary": "Hasankeyf, on the banks of the Tigris, was the capital of a branch of the Artuqids, a Turkoman family that shared out Upper Mesopotamia around 1100. Saladin also gave it Amida in 1183, and the Ayyubids took it away half a century later.",
+  "historia": {
+   "origen": "Artuq, el antepasado de la familia, recibió un encargo del sultán selyúcida Malik Shah en Hasankeyf y murió en 1091. Su hijo Sokman perdió Jerusalén ante los egipcios en 1096 y gobernó después Hasankeyf y Mardin.",
+   "gobierno": "A la muerte de Sokman, Mardin pasó a su hermano Ilghazi y Hasankeyf quedó para sus descendientes. Su nieto Kara Arslan llegó a dominar la mayor parte de las ciudades de la región, y Nur al-Din Muhammad recibió Amida de manos de Saladino.",
+   "desenlace": "Los descendientes de Kara Arslan gobernaron Hasankeyf y Amida a comienzos del siglo XIII. El sultán ayubí al-Kamil tomó Amida hacia 1232 y puso allí a su hijo as-Salih Ayyub, y la rama perdió así su ciudad principal."
+  },
+  "history": {
+   "origen": "Artuq, the ancestor of the family, was sent to Hasankeyf by the Seljuk sultan Malik Shah and died in 1091. His son Sokman lost Jerusalem to the Egyptians in 1096 and later ruled Hasankeyf and Mardin.",
+   "gobierno": "On Sokman’s death Mardin passed to his brother Ilghazi and Hasankeyf stayed with his descendants. His grandson Kara Arslan came to hold most of the towns of the region, and Nur al-Din Muhammad received Amida from the hands of Saladin.",
+   "desenlace": "The descendants of Kara Arslan ruled Hasankeyf and Amida at the beginning of the thirteenth century. The Ayyubid sultan al-Kamil took Amida around 1232 and placed his son as-Salih Ayyub there, and so the branch lost its chief city."
+  },
+  "evolucion": [
+   {
+    "anio": 1104,
+    "texto": "Hacia este año muere Sokman, señor de Hasankeyf, y Mardin pasa a su hermano Ilghazi.",
+    "text": "Around this year Sokman, lord of Hasankeyf, dies, and Mardin passes to his brother Ilghazi."
+   },
+   {
+    "anio": 1167,
+    "texto": "Hacia este año muere Kara Arslan y le sucede su hijo Nur al-Din Muhammad.",
+    "text": "Around this year Kara Arslan dies and is succeeded by his son Nur al-Din Muhammad."
+   },
+   {
+    "anio": 1183,
+    "texto": "Saladino toma Amida y se la entrega a Nur al-Din Muhammad de Hasankeyf.",
+    "text": "Saladin takes Amida and gives it to Nur al-Din Muhammad of Hasankeyf."
+   },
+   {
+    "anio": 1185,
+    "texto": "Muere Nur al-Din Muhammad y le sucede su hijo Sokman, todavía menor de edad.",
+    "text": "Nur al-Din Muhammad dies and is succeeded by his son Sokman, still a minor."
+   },
+   {
+    "anio": 1201,
+    "texto": "Hacia este año muere Sokman y su hermano Mahmud toma el poder en Amida y Hasankeyf.",
+    "text": "Around this year Sokman dies and his brother Mahmud takes power in Amida and Hasankeyf."
+   },
+   {
+    "anio": 1232,
+    "texto": "Hacia este año al-Kamil arrebata Amida al último emir, al-Masud.",
+    "text": "Around this year al-Kamil takes Amida from the last emir, al-Masud."
+   }
+  ]
+ },
+ "Condado de Katzenelnbogen": {
+  "sinEnlace": [
+   "Enrique de Hesse",
+   "Henry of Hesse"
+  ],
+  "resumen": "Los condes de Katzenelnbogen gobernaron tierras junto al Rin medio, con castillos como los de Rheinfels y Reichenberg. La familia se dividió en dos líneas en 1250, volvió a unirse por un matrimonio y dejó su herencia a los landgraves de Hesse en 1479.",
+  "summary": "The counts of Katzenelnbogen ruled lands along the Middle Rhine, with castles such as Rheinfels and Reichenberg. The family divided into two lines in 1250, was reunited by a marriage and left its inheritance to the landgraves of Hesse in 1479.",
+  "historia": {
+   "origen": "Los condes aparecen en la documentación desde el siglo XII. Los hermanos Diether y Eberardo se repartieron sus tierras en 1250, y de ellos nacieron las dos líneas que gobernaron el condado durante siglo y medio.",
+   "gobierno": "Los condes cobraban derechos sobre el tráfico del Rin en Sankt Goar y en Rheinfels, y eximieron de ellos a monasterios y ciudades. Su familia estuvo unida a los Nassau, porque el rey Adolfo de Alemania era sobrino suyo, y uno de los condes fue capitán general de Luxemburgo.",
+   "desenlace": "El matrimonio de Juan con Ana, heredera de la otra línea, reunió el condado. Su hijo Felipe fue el último conde: sus hijos varones murieron antes que él, y su yerno Enrique, landgrave de Hesse, recibió toda la herencia en 1479."
+  },
+  "history": {
+   "origen": "The counts appear in documents from the twelfth century. The brothers Diether and Eberhard shared their lands in 1250, and from them came the two lines that ruled the county for a century and a half.",
+   "gobierno": "The counts collected dues on Rhine traffic at Sankt Goar and Rheinfels, and exempted monasteries and towns from them. Their family was tied to the Nassaus, since King Adolf of Germany was their nephew, and one of the counts was captain general of Luxembourg.",
+   "desenlace": "The marriage of John to Anna, heiress of the other line, reunited the county. Their son Philip was the last count: his sons died before him, and his son-in-law Henry, landgrave of Hesse, received the whole inheritance in 1479."
+  },
+  "evolucion": [
+   {
+    "anio": 1250,
+    "texto": "Los hermanos Diether y Eberardo se reparten las tierras del condado.",
+    "text": "The brothers Diether and Eberhard share out the lands of the county."
+   },
+   {
+    "anio": 1252,
+    "texto": "Los dos condes conceden exenciones de peaje en Rheinfels al monasterio de Eberbach.",
+    "text": "The two counts grant toll exemptions at Rheinfels to the monastery of Eberbach."
+   },
+   {
+    "anio": 1383,
+    "texto": "Se acuerda el matrimonio de Juan con su pariente Ana, heredera de la línea antigua.",
+    "text": "The marriage of John to his kinswoman Anna, heiress of the old line, is agreed."
+   },
+   {
+    "anio": 1394,
+    "texto": "El margrave Jobst de Moravia nombra al conde Diether capitán general de Luxemburgo.",
+    "text": "Margrave Jobst of Moravia appoints Count Diether captain general of Luxembourg."
+   },
+   {
+    "anio": 1444,
+    "texto": "Muere el conde Juan y le sucede su hijo Felipe, último de la familia.",
+    "text": "Count John dies and is succeeded by his son Philip, the last of the family."
+   },
+   {
+    "anio": 1479,
+    "texto": "Muere Felipe en Rheinfels y el condado pasa a Enrique de Hesse, marido de su hija Ana.",
+    "text": "Philip dies at Rheinfels and the county passes to Henry of Hesse, husband of his daughter Anna."
+   }
+  ]
+ },
+ "Condado de Ziegenhain": {
+  "sinEnlace": [
+   "Enrique I",
+   "Henry I",
+   "Luis II",
+   "Louis II"
+  ],
+  "resumen": "Ziegenhain fue un condado del actual Hesse, unido desde antiguo al de Nidda. Sus condes fueron vecinos, aliados y parientes de los landgraves de Hesse, que acabaron por heredar todas sus tierras a mediados del siglo XV.",
+  "summary": "Ziegenhain was a county in present-day Hesse, joined from early on to that of Nidda. Its counts were neighbours, allies and kinsmen of the landgraves of Hesse, who finally inherited all their lands in the middle of the fifteenth century.",
+  "historia": {
+   "origen": "Los condes de Ziegenhain aparecen a finales del siglo XII junto a los landgraves de Turingia, y uno de ellos se titulaba conde de Nidda. Una heredera de la familia se casó con Federico, hijo del landgrave Luis II.",
+   "gobierno": "Los condes repartieron donaciones entre la orden Teutónica, los hospitalarios de Nidda y varios monasterios. En 1283 Godofredo se alió con Enrique I de Hesse, que era además su suegro, después de que su padre hubiera luchado contra él.",
+   "desenlace": "Una sucesión de condes llamados casi todos Godofredo gobernó hasta 1425. El último murió sin herederos varones, y los landgraves de Hesse añadieron a sus títulos los de condes de Ziegenhain y Nidda en 1450."
+  },
+  "history": {
+   "origen": "The counts of Ziegenhain appear at the end of the twelfth century alongside the landgraves of Thuringia, and one of them was styled count of Nidda. An heiress of the family married Frederick, son of Landgrave Louis II.",
+   "gobierno": "The counts shared their gifts among the Teutonic Order, the Hospitallers of Nidda and several monasteries. In 1283 Gottfried allied with Henry I of Hesse, who was also his father-in-law, after his father had joined a league against him.",
+   "desenlace": "A succession of counts, almost all called Gottfried, ruled until 1425. The last died without male heirs, and the landgraves of Hesse added those of count of Ziegenhain and Nidda to their titles in 1450."
+  },
+  "evolucion": [
+   {
+    "anio": 1207,
+    "texto": "Los condes Federico y Luis donan a la orden Teutónica la iglesia de Reichenbach.",
+    "text": "Counts Frederick and Louis give the church of Reichenbach to the Teutonic Order."
+   },
+   {
+    "anio": 1265,
+    "texto": "El conde Godofredo se alía con Alberto de Turingia contra el señor de Hesse.",
+    "text": "Count Gottfried allies with Albert of Thuringia against the lord of Hesse."
+   },
+   {
+    "anio": 1283,
+    "texto": "Otro Godofredo, casado con Matilde de Hesse, se alía con su suegro Enrique I.",
+    "text": "Another Gottfried, married to Matilda of Hesse, allies with his father-in-law Henry I."
+   },
+   {
+    "anio": 1294,
+    "texto": "El conde Engelberto vende la ciudad de Neustadt al arzobispo de Maguncia.",
+    "text": "Count Engelbert sells the town of Neustadt to the archbishop of Mainz."
+   },
+   {
+    "anio": 1425,
+    "texto": "Muere Godofredo IX, último conde varón de la familia.",
+    "text": "Gottfried IX, the last male count of the family, dies."
+   },
+   {
+    "anio": 1450,
+    "texto": "Luis III de Hesse toma el título de conde de Ziegenhain y Nidda.",
+    "text": "Louis III of Hesse takes the title of count of Ziegenhain and Nidda."
+   }
+  ]
+ },
+ "Moers": {
+  "resumen": "Moers fue un señorío y después un condado de la orilla izquierda del Rin, frente a Duisburgo. Sus señores eran vasallos de los condes de Cléveris, y la familia dio en el siglo XV un arzobispo de Colonia y varios condes de Sarrewerden.",
+  "summary": "Moers was a lordship and later a county on the left bank of the Rhine, opposite Duisburg. Its lords were vassals of the counts of Cleves, and in the fifteenth century the family provided an archbishop of Cologne and counts of Sarrewerden.",
+  "historia": {
+   "origen": "Dietrich I aparece como conde de Moers en 1226 y como simple señor en 1259, sin que se sepa por qué cambió de título. Hacía donaciones a los monasterios de Camp y de Meer, cercanos a sus tierras.",
+   "gobierno": "Los señores prestaron homenaje a los condes de Cléveris por el castillo de Moers y sus aldeas, entre ellas Krefeld. A finales del siglo XIV Federico se casó con una hija del conde de Cléveris, y su familia se situó entre las principales de la región.",
+   "desenlace": "La herencia de Sarrewerden creó una segunda rama. En Moers, el conde Vicente murió en 1499 y su nieto Bernardo en 1501, y el condado pasó por Margarita, hermana de Bernardo, a Guillermo de Wied y después a la hija de ambos."
+  },
+  "history": {
+   "origen": "Dietrich I appears as count of Moers in 1226 and as a simple lord in 1259, and it is not known why he changed his title. He made gifts to the monasteries of Camp and Meer, close to his lands.",
+   "gobierno": "The lords did homage to the counts of Cleves for the castle of Moers and its villages, among them Krefeld. At the end of the fourteenth century Frederick married a daughter of the count of Cleves, and his family took its place among the leading ones of the region.",
+   "desenlace": "The inheritance of Sarrewerden created a second branch. In Moers, Count Vincent died in 1499 and his grandson Bernard in 1501, and the county passed through Margaret, Bernard’s sister, to William of Wied and then to their daughter."
+  },
+  "evolucion": [
+   {
+    "anio": 1226,
+    "texto": "Dietrich I confirma como conde de Moers una donación al monasterio de Camp.",
+    "text": "Dietrich I, as count of Moers, confirms a gift to the monastery of Camp."
+   },
+   {
+    "anio": 1294,
+    "texto": "Dietrich II presta homenaje al conde de Cléveris por el castillo de Moers y por Krefeld.",
+    "text": "Dietrich II does homage to the count of Cleves for the castle of Moers and for Krefeld."
+   },
+   {
+    "anio": 1346,
+    "texto": "Federico acuerda con sus hermanos la sucesión de su padre Dietrich.",
+    "text": "Frederick agrees with his brothers on the succession to their father Dietrich."
+   },
+   {
+    "anio": 1393,
+    "texto": "Se acuerda el matrimonio de Federico de Moers con Engelberta de Cléveris.",
+    "text": "The marriage of Frederick of Moers to Engelberta of Cleves is agreed."
+   },
+   {
+    "anio": 1448,
+    "texto": "Muere el conde Federico en Colonia y le sucede su hijo Vicente.",
+    "text": "Count Frederick dies in Cologne and is succeeded by his son Vincent."
+   },
+   {
+    "anio": 1501,
+    "texto": "Muere el conde Bernardo, y Moers pasa a su hermana Margarita y a Guillermo de Wied.",
+    "text": "Count Bernard dies, and Moers passes to his sister Margaret and William of Wied."
+   }
+  ]
+ },
+ "Sarrewerden": {
+  "sinEnlace": [
+   "Enrique II",
+   "Henry II",
+   "Luis",
+   "Louis"
+  ],
+  "resumen": "Sarrewerden fue un condado del valle alto del Sarre, entre Lorena y Alsacia. Lo gobernó una familia propia hasta finales del siglo XIV; después pasó a los condes de Moers y, por la última heredera de estos, a los Nassau-Sarrebruck.",
+  "summary": "Sarrewerden was a county in the upper Saar valley, between Lorraine and Alsace. A family of its own ruled it until the end of the fourteenth century; it then passed to the counts of Moers and, through their last heiress, to the Nassau-Saarbrückens.",
+  "historia": {
+   "origen": "Los condes de Sarrewerden aparecen a comienzos del siglo XII con Federico, que quizá procedía de los condes de Blieskastel. Su hijo Folmar participó en la segunda cruzada y se casó con una hija del conde de Montbéliard.",
+   "gobierno": "La familia favoreció a los monasterios de Wörschweiler y Haute-Seille y se unió por matrimonio a los linajes de Lorena y Alsacia. Su miembro más conocido fue Federico, que gobernó como arzobispo de Colonia desde 1370 hasta 1414.",
+   "desenlace": "El conde Enrique II murió en 1397, y la herencia pasó a los hijos de su hermana Walburga, casada con Federico de Moers. Catalina de Moers, última heredera de esa rama, la llevó a los Nassau-Sarrebruck."
+  },
+  "history": {
+   "origen": "The counts of Sarrewerden appear at the beginning of the twelfth century with Frederick, who perhaps came from the counts of Blieskastel. His son Folmar took part in the Second Crusade and married a daughter of the count of Montbéliard.",
+   "gobierno": "The family favoured the monasteries of Wörschweiler and Haute-Seille and was joined by marriage to the lineages of Lorraine and Alsace. Its best-known member was Frederick, who was archbishop of Cologne from 1370 to 1414.",
+   "desenlace": "Count Henry II died in 1397, and the inheritance passed to the children of his sister Walburga, married to Frederick of Moers. Catherine of Moers, last heiress of that branch, took it to the Nassau-Saarbrückens."
+  },
+  "evolucion": [
+   {
+    "anio": 1149,
+    "texto": "El conde Folmar está ya de vuelta de la segunda cruzada.",
+    "text": "Count Folmar is already back from the Second Crusade."
+   },
+   {
+    "anio": 1172,
+    "texto": "El conde Luis confirma las donaciones de su familia al monasterio de Wörschweiler.",
+    "text": "Count Louis confirms his family’s gifts to the monastery of Wörschweiler."
+   },
+   {
+    "anio": 1370,
+    "texto": "Federico, de la familia condal, se convierte en arzobispo de Colonia.",
+    "text": "Frederick, of the comital family, becomes archbishop of Cologne."
+   },
+   {
+    "anio": 1397,
+    "texto": "Muere el conde Enrique II, y la herencia recae en los hijos de su hermana Walburga de Moers.",
+    "text": "Count Henry II dies, and the inheritance falls to the children of his sister Walburga of Moers."
+   },
+   {
+    "anio": 1507,
+    "texto": "Catalina de Moers, heredera del condado, se casa con Juan Luis de Nassau-Sarrebruck.",
+    "text": "Catherine of Moers, heiress of the county, marries John Louis of Nassau-Saarbrücken."
+   }
+  ]
+ },
+ "Lichtenberg": {
+  "sinEnlace": [
+   "Luis V",
+   "Louis V",
+   "Enrique",
+   "Henry",
+   "Luis",
+   "Louis",
+   "Conrado",
+   "Conrad",
+   "Juan I",
+   "John I"
+  ],
+  "resumen": "Los señores de Lichtenberg fueron una de las grandes familias de la Baja Alsacia. Tuvieron durante generaciones la abogacía de Estrasburgo, dieron obispos a la ciudad y se extinguieron en 1480, cuando su herencia se repartió entre dos yernos.",
+  "summary": "The lords of Lichtenberg were one of the great families of Lower Alsace. For generations they held the advocacy of Strasbourg, gave bishops to the city and died out in 1480, when their inheritance was shared between two sons-in-law.",
+  "historia": {
+   "origen": "El primer Lichtenberg conocido es Alberto, testigo de un documento de los margraves de Baden en 1197. A comienzos del siglo XIII los hermanos Enrique y Luis ya figuraban entre los nobles cercanos al obispo de Estrasburgo.",
+   "gobierno": "La familia tuvo el cargo de abogado de Estrasburgo y colocó a dos de los suyos, Conrado y Federico, al frente del obispado. Juan I fue además gobernador real de Alsacia, y sus descendientes se repartieron las tierras entre varias ramas.",
+   "desenlace": "Los hermanos Jacobo y Luis V fueron los últimos señores. Luis dejó solo dos hijas, casadas con los condes de Hanau y de Zweibrücken-Bitsch, y Jacobo murió en 1480 con el título de conde y sin hijos que lo heredaran."
+  },
+  "history": {
+   "origen": "The first known Lichtenberg is Albert, witness to a document of the margraves of Baden in 1197. At the beginning of the thirteenth century the brothers Henry and Louis were already among the nobles close to the bishop of Strasbourg.",
+   "gobierno": "The family held the office of advocate of Strasbourg and placed two of its own, Conrad and Frederick, at the head of the bishopric. John I was also royal governor of Alsace, and his descendants shared the lands among several branches.",
+   "desenlace": "The brothers James and Louis V were the last lords. Louis left only two daughters, married to the counts of Hanau and of Zweibrücken-Bitsch, and James died in 1480 with the title of count and no children to inherit from him."
+  },
+  "evolucion": [
+   {
+    "anio": 1197,
+    "texto": "Alberto de Lichtenberg figura como testigo en un documento de los margraves de Baden.",
+    "text": "Albert of Lichtenberg appears as a witness in a document of the margraves of Baden."
+   },
+   {
+    "anio": 1249,
+    "texto": "Luis de Lichtenberg actúa como abogado de Estrasburgo junto a sus hijos Enrique y Luis.",
+    "text": "Louis of Lichtenberg acts as advocate of Strasbourg with his sons Henry and Louis."
+   },
+   {
+    "anio": 1299,
+    "texto": "Muere Conrado de Lichtenberg, enterrado en la catedral de Estrasburgo.",
+    "text": "Conrad of Lichtenberg dies and is buried in Strasbourg Cathedral."
+   },
+   {
+    "anio": 1458,
+    "texto": "Ana de Lichtenberg, hija de Luis V, se casa con el conde Felipe de Hanau.",
+    "text": "Anna of Lichtenberg, daughter of Louis V, marries Count Philip of Hanau."
+   },
+   {
+    "anio": 1464,
+    "texto": "Su hermana Isabel se casa con Simón Wecker, conde de Zweibrücken-Bitsch.",
+    "text": "Her sister Elizabeth marries Simon Wecker, count of Zweibrücken-Bitsch."
+   },
+   {
+    "anio": 1480,
+    "texto": "Muere el conde Jacobo, último varón de la familia de Lichtenberg.",
+    "text": "Count James, the last male of the Lichtenberg family, dies."
+   }
+  ]
+ },
+ "Condado de Tecklenburg": {
+  "sinEnlace": [
+   "Otón I",
+   "Otto I",
+   "Enrique",
+   "Henry",
+   "Luis",
+   "Louis",
+   "Otón II",
+   "Otón III",
+   "Otón IV",
+   "Otón V",
+   "Otto II",
+   "Otto III",
+   "Otto IV",
+   "Otto V"
+  ],
+  "resumen": "Tecklenburg fue un condado de Westfalia, unos kilómetros al oeste de Osnabrück. Pasó dos veces a otra familia por la vía femenina: primero a los condes de Bentheim en el siglo XIII y después a los condes de Schwerin en el XIV.",
+  "summary": "Tecklenburg was a county in Westphalia, a few kilometres west of Osnabrück. It passed twice to another family through the female line: first to the counts of Bentheim in the thirteenth century and then to the counts of Schwerin in the fourteenth.",
+  "historia": {
+   "origen": "El conde Simón fue uno de los jefes de la revuelta de los nobles de Westfalia contra el duque de Sajonia, que lo hizo prisionero. Murió en combate en 1202, y su hijo Otón le sucedió al frente del condado.",
+   "gobierno": "El conde Otón I hizo la paz con su vecino de Ravensberg en 1246 y murió en 1263 sin hijos varones que le sobrevivieran. Heredaron sus dos hijas, y la casada con Otón II de Bentheim transmitió el condado a su hijo Otón III, conde desde 1277.",
+   "desenlace": "Otón V murió en 1328 sin que le siguiera otro conde de su línea. Su hermana Ricarda, casada con Günzel VI de Schwerin, era la heredera, y el condado quedó en manos de los condes de Schwerin."
+  },
+  "history": {
+   "origen": "Count Simon was one of the leaders of the revolt of the Westphalian nobles against the duke of Saxony, who took him prisoner. He died in battle in 1202, and his son Otto later ruled the county.",
+   "gobierno": "Count Otto I made peace with his neighbour of Ravensberg in 1246 and died in 1263 with no surviving sons. His two daughters inherited, and the one married to Otto II of Bentheim passed the county to her son Otto III, count from 1277.",
+   "desenlace": "Otto V died in 1328 and no other count of his line followed him. His sister Richardis, married to Günzel VI of Schwerin, was the heiress, and the county was left in the hands of the counts of Schwerin."
+  },
+  "evolucion": [
+   {
+    "anio": 1202,
+    "texto": "El conde Simón de Tecklenburg muere en combate en el mes de agosto.",
+    "text": "Count Simon of Tecklenburg dies in battle in August."
+   },
+   {
+    "anio": 1246,
+    "texto": "El conde Otón y su hijo Enrique acuerdan la paz con el conde Luis de Ravensberg.",
+    "text": "Count Otto and his son Henry agree peace with Count Louis of Ravensberg."
+   },
+   {
+    "anio": 1277,
+    "texto": "Otón III, de la casa de Bentheim, aparece como conde de Tecklenburg.",
+    "text": "Otto III, of the house of Bentheim, appears as count of Tecklenburg."
+   },
+   {
+    "anio": 1307,
+    "texto": "Muere el conde Otón IV y le sucede su hijo Otón V, que tenía seis años.",
+    "text": "Count Otto IV dies and is succeeded by his son Otto V, who was six years old."
+   },
+   {
+    "anio": 1328,
+    "texto": "Muere Otón V, y la herencia pasa a la familia de su hermana Ricarda de Schwerin.",
+    "text": "Otto V dies, and the inheritance passes to the family of his sister Richardis of Schwerin."
+   }
+  ]
+ }
+}

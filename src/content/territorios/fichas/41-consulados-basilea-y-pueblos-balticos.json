@@ -1,0 +1,716 @@
+{
+ "Consulado de Aviñón": {
+  "conEnlace": [
+   "LUIS8FRA"
+  ],
+  "resumen": "Aviñón se gobernó como una pequeña república durante un siglo, antes de ser la ciudad de los papas. La dirigían unos cónsules junto con el obispo. Se puso del lado de los condes de Tolosa en la guerra contra los cátaros, y el rey de Francia la castigó en 1226.",
+  "summary": "Avignon governed itself as a small republic for a century, before being the city of the popes. It was led by consuls together with the bishop. It sided with the counts of Toulouse in the war against the Cathars, and the king of France punished it in 1226.",
+  "historia": {
+   "origen": "Los condes de Provenza y de Tolosa se repartieron la región en 1125. Aviñón quedó como propiedad de los dos, y ninguno mandaba del todo en ella. Los comerciantes y los nobles de la ciudad aprovecharon esa situación para gobernarse.",
+   "gobierno": "Los cónsules tenían moneda, soldados y tratados propios. Compartían el poder con el obispo, que había recibido derechos del conde de Forcalquier en 1135. La carta de la ciudad fijó las leyes en 1154. Aviñón se consideraba dependiente solo del emperador.",
+   "desenlace": "La ciudad apoyó a Raimundo VI de Tolosa y se dividió en bandos. En 1225 nombró a un podestá para poner orden. Al año siguiente, Luis VIII de Francia la sitió durante tres meses. Tuvo que derribar sus murallas y trescientas casas con torre."
+  },
+  "history": {
+   "origen": "The counts of Provence and Toulouse divided the region in 1125. Avignon remained the property of both, and neither ruled it entirely. The merchants and nobles of the city took advantage of that situation to govern themselves.",
+   "gobierno": "The consuls had their own coinage, soldiers and treaties. They shared power with the bishop, who had received rights from the count of Forcalquier in 1135. The city's charter fixed the laws in 1154. Avignon considered itself dependent only on the emperor.",
+   "desenlace": "The city supported Raymond VI of Toulouse and split into factions. In 1225 it appointed a podestà to restore order. The following year, Louis VIII of France besieged it for three months. It had to pull down its walls and three hundred houses with towers."
+  },
+  "evolucion": [
+   {
+    "anio": 1125,
+    "texto": "Los condes de Provenza y de Tolosa acuerdan compartir Aviñón.",
+    "text": "The counts of Provence and Toulouse agree to share Avignon."
+   },
+   {
+    "anio": 1135,
+    "texto": "El conde de Forcalquier cede al obispo sus derechos en la ciudad.",
+    "text": "The count of Forcalquier gives the bishop his rights in the city."
+   },
+   {
+    "anio": 1154,
+    "texto": "El obispo y los cónsules ponen por escrito las leyes de la ciudad.",
+    "text": "The bishop and the consuls set down the city's laws in writing."
+   },
+   {
+    "anio": 1225,
+    "texto": "Aviñón elige a su primer podestá para acabar con las luchas internas.",
+    "text": "Avignon chooses its first podestà to put an end to internal fighting."
+   },
+   {
+    "anio": 1226,
+    "texto": "Luis VIII toma la ciudad tras un asedio de tres meses.",
+    "text": "Louis VIII takes the city after a siege of three months."
+   }
+  ]
+ },
+ "Ciudad y temporal de Basilea": {
+  "sinEnlace": [
+   "Enrique II",
+   "Henry II"
+  ],
+  "conEnlace": [
+   "ROD1HAB"
+  ],
+  "resumen": "Basilea, en la gran curva del Rin, fue durante siglos la ciudad de un obispo que era también su señor. Los comerciantes y los artesanos le fueron quitando el gobierno. En 1501 entraron en la Confederación Suiza, y el obispo conservó sus tierras del Jura.",
+  "summary": "Basel, on the great bend of the Rhine, was for centuries the city of a bishop who was also its lord. The merchants and craftsmen gradually took the government from him. In 1501 they joined the Swiss Confederation, and the bishop kept his lands in the Jura.",
+  "historia": {
+   "origen": "Los húngaros saquearon la ciudad en 917. El emperador Enrique II reconstruyó su iglesia a principios del siglo XI, y desde entonces el obispo nombró a los funcionarios y gobernó Basilea. Los barrios de comerciantes crecieron alrededor de los monasterios.",
+   "gobierno": "Los vecinos tuvieron por unos años un consejo independiente a principios del siglo XIII y llegaron a destruir el palacio del obispo en 1247. Rodolfo de Habsburgo sitió la ciudad en 1273. Los gremios entraron en el consejo en 1332, y un terremoto arrasó Basilea en 1356.",
+   "desenlace": "Los obispos, llenos de deudas, empeñaron a la ciudad la moneda, los impuestos y la justicia entre 1375 y 1385. En 1501, Basilea entró en la Confederación Suiza. Con la Reforma, el obispo se marchó y vivió desde 1528 en Porrentruy."
+  },
+  "history": {
+   "origen": "The Hungarians sacked the city in 917. The emperor Henry II rebuilt its church at the beginning of the 11th century, and from then on the bishop appointed the officials and ruled Basel. The merchants' quarters grew around the monasteries.",
+   "gobierno": "For some years the townspeople had an independent council at the beginning of the 13th century and went so far as to destroy the bishop's palace in 1247. Rudolf of Habsburg besieged the city in 1273. The guilds entered the council in 1332, and an earthquake levelled Basel in 1356.",
+   "desenlace": "The bishops, deep in debt, pledged the coinage, the taxes and the justice to the city between 1375 and 1385. In 1501, Basel joined the Swiss Confederation. With the Reformation, the bishop left and lived in Porrentruy from 1528."
+  },
+  "evolucion": [
+   {
+    "anio": 917,
+    "texto": "Los húngaros saquean Basilea, que ya era sede de un obispo.",
+    "text": "The Hungarians sack Basel, which was already the seat of a bishop."
+   },
+   {
+    "anio": 1247,
+    "texto": "Los vecinos se rebelan contra el obispo y destruyen su palacio.",
+    "text": "The townspeople rebel and destroy the bishop's palace."
+   },
+   {
+    "anio": 1273,
+    "texto": "Rodolfo de Habsburgo asedia la ciudad, poco antes de ser elegido rey.",
+    "text": "Rudolf of Habsburg besieges the city, shortly before being elected king."
+   },
+   {
+    "anio": 1332,
+    "texto": "Los gremios consiguen puestos permanentes en el consejo de la ciudad.",
+    "text": "The guilds obtain permanent seats on the council."
+   },
+   {
+    "anio": 1356,
+    "texto": "Un gran terremoto destruye buena parte de la ciudad.",
+    "text": "A great earthquake destroys a good part of the city."
+   },
+   {
+    "anio": 1528,
+    "texto": "El obispo se instala en Porrentruy, lejos de la ciudad reformada.",
+    "text": "The bishop settles in Porrentruy, far from the reformed city."
+   }
+  ]
+ },
+ "Señoríos del Argovia": {
+  "resumen": "El Argovia, a orillas del río Aar, es la tierra de origen de los Habsburgo: allí está el castillo que les dio nombre. Los condes de Lenzburg y los de Kyburg la gobernaron antes que ellos. Los suizos la conquistaron en pocas semanas en 1415.",
+  "summary": "The Aargau, on the banks of the river Aare, is the homeland of the Habsburgs: the castle that gave them their name stands there. The counts of Lenzburg and those of Kyburg ruled it before them. The Swiss conquered it in a few weeks in 1415.",
+  "historia": {
+   "origen": "El condado de Argovia aparece ya en el año 763. Se dividió en dos en el siglo IX, y la parte baja se unió al ducado de Suabia en el X. Los señores más fuertes eran los condes de Lenzburg, cuya familia se extinguió hacia 1173.",
+   "gobierno": "Los Kyburg y los Habsburgo se repartieron la herencia. Los Habsburgo consiguieron además el cargo de landgraves y, en 1264, casi todas las tierras de los Kyburg. Desde el Argovia empezó su ascenso al trono de Alemania.",
+   "desenlace": "El avance de los cantones suizos les fue quitando lugares durante el siglo XIV. En 1415, el duque Federico de Austria fue castigado por el emperador, y los suizos ocuparon el Argovia. Berna se quedó con la parte occidental, y el resto se gobernó en común."
+  },
+  "history": {
+   "origen": "The county of Aargau already appears in the year 763. It was divided in two in the 9th century, and the lower part was joined to the duchy of Swabia in the 10th. The strongest lords were the counts of Lenzburg, whose family died out around 1173.",
+   "gobierno": "The Kyburgs and the Habsburgs divided the inheritance. The Habsburgs also obtained the office of landgraves and, in 1264, almost all the lands of the Kyburgs. From the Aargau began their rise to the throne of Germany.",
+   "desenlace": "The advance of the Swiss cantons took places from them during the 14th century. In 1415, Duke Frederick of Austria was punished by the emperor, and the Swiss occupied the Aargau. Bern kept the western part, and the rest was governed in common."
+  },
+  "evolucion": [
+   {
+    "anio": 763,
+    "texto": "El condado de Argovia aparece por primera vez en un documento.",
+    "text": "The county of Aargau appears for the first time in a document."
+   },
+   {
+    "anio": 1173,
+    "texto": "Se extinguen los condes de Lenzburg, los señores principales de la región.",
+    "text": "The counts of Lenzburg, the leading lords of the region, die out."
+   },
+   {
+    "anio": 1264,
+    "texto": "Los Habsburgo heredan casi todas las tierras de los Kyburg.",
+    "text": "The Habsburgs inherit almost all the lands of the Kyburgs."
+   },
+   {
+    "anio": 1415,
+    "texto": "Los cantones suizos conquistan el Argovia a los Habsburgo.",
+    "text": "The Swiss cantons conquer the Aargau from the Habsburgs."
+   }
+  ]
+ },
+ "Temporal del obispado de Albi": {
+  "resumen": "En Albi, junto al río Tarn, el señor de la ciudad era el obispo. Había compartido el poder con unos vizcondes, hasta que la guerra contra los cátaros los apartó. La enorme catedral de ladrillo, parecida a una fortaleza, recuerda su autoridad.",
+  "summary": "In Albi, beside the river Tarn, the lord of the city was the bishop. He had shared power with viscounts, until the war against the Cathars removed them. The enormous brick cathedral, like a fortress, recalls his authority.",
+  "historia": {
+   "origen": "Albi tuvo obispo desde el siglo V y fue la capital de un condado en tiempos de los carolingios. Después mandaron unos vizcondes, vasallos de los condes de Tolosa. La ciudad del obispo y el burgo del vizconde estaban una al lado del otro.",
+   "gobierno": "Los dos poderes se fueron uniendo en un gobierno común, en el que el obispo estaba por encima. Tras la guerra contra los cátaros, los derechos del vizconde pasaron al rey de Francia, que aceptó la situación. Un acuerdo de 1264 dejó al obispo la justicia mayor.",
+   "desenlace": "El obispo Bernardo de Castanet empezó la catedral de Santa Cecilia en 1282. Los reyes intervinieron cada vez más desde el siglo XIV. El obispo Luis de Amboise dejó una gran suma para el templo, y con ella se levantaron hacia 1500 el recinto del coro y los pisos altos de la torre."
+  },
+  "history": {
+   "origen": "Albi had a bishop from the 5th century and was the capital of a county in Carolingian times. Later there were viscounts, vassals of the counts of Toulouse. The bishop's city and the viscount's borough stood side by side.",
+   "gobierno": "The two powers gradually merged into a common government, in which the bishop stood above. After the war against the Cathars, the viscount's rights passed to the king of France, who accepted the situation. An agreement of 1264 left high justice to the bishop.",
+   "desenlace": "Bishop Bernard of Castanet began the cathedral of Saint Cecilia in 1282. The kings intervened more and more from the 14th century. Bishop Louis of Amboise left a large sum for the church, and with it the choir enclosure and the upper floors of the tower were built around 1500."
+  },
+  "evolucion": [
+   {
+    "anio": 1264,
+    "texto": "El rey reconoce al obispo de Albi la justicia mayor de la ciudad.",
+    "text": "The king recognises the bishop of Albi's high justice over the city."
+   },
+   {
+    "anio": 1282,
+    "texto": "El obispo Bernardo de Castanet empieza la catedral de Santa Cecilia.",
+    "text": "Bishop Bernard of Castanet begins the cathedral of Saint Cecilia."
+   },
+   {
+    "anio": 1390,
+    "texto": "Se terminan por estos años las partes principales de la catedral de Albi.",
+    "text": "The main parts of the cathedral of Albi are completed around this time."
+   },
+   {
+    "anio": 1500,
+    "texto": "Las obras pagadas con la herencia de Luis de Amboise dan al templo su coro y su torre.",
+    "text": "The works paid for with the legacy of Louis of Amboise give the church its choir and tower."
+   }
+  ]
+ },
+ "Castres y Lautrec": {
+  "resumen": "Castres y Lautrec son dos señoríos del sur de Francia, entre Albi y Tolosa. Castres nació alrededor de un monasterio y fue condado en el siglo XIV. Pasó por varias familias nobles hasta que Francisco I lo unió a la corona. Más tarde fue una plaza fuerte de los protestantes.",
+  "summary": "Castres and Lautrec are two lordships in the south of France, between Albi and Toulouse. Castres was born around a monastery and was a county in the 14th century. It passed through several noble families until Francis I joined it to the crown. Later it was a stronghold of the Protestants.",
+  "historia": {
+   "origen": "La ciudad creció junto al monasterio de San Benito, fundado en 647 a orillas del Agout. Sufrió daños en la cruzada contra los cátaros. En 1225 pasó a depender directamente del rey de Francia, y después se recuperó como centro de comercio.",
+   "gobierno": "A mediados del siglo XIV, el rey la convirtió en condado y la dio a los condes de Vendôme. Fue después de los Armagnac y, por último, de Pedro de Beaujeu. La ciudad se gobernaba con sus cónsules y su consejo.",
+   "desenlace": "Francisco I reunió el condado con la corona en 1514 o poco después. Castres se hizo protestante y tomó parte en la rebelión del duque de Rohan. Rechazó a las tropas del rey en 1625 y se rindió en 1629, en tiempos de Richelieu."
+  },
+  "history": {
+   "origen": "The town grew beside the monastery of Saint Benedict, founded in 647 on the banks of the Agout. It suffered damage in the crusade against the Cathars. In 1225 it came to depend directly on the king of France, and then recovered as a centre of trade.",
+   "gobierno": "In the middle of the 14th century, the king turned it into a county and gave it to the counts of Vendôme. It later belonged to the Armagnacs and, finally, to Peter of Beaujeu. The town governed itself with its consuls and its council.",
+   "desenlace": "Francis I reunited the county with the crown in 1514 or shortly after. Castres became Protestant and took part in the rebellion of the duke of Rohan. It repelled the king's troops in 1625 and surrendered in 1629, in the time of Richelieu."
+  },
+  "evolucion": [
+   {
+    "anio": 647,
+    "texto": "Se funda el monasterio alrededor del cual crecerá la ciudad.",
+    "text": "The monastery around which the town will grow is founded."
+   },
+   {
+    "anio": 1225,
+    "texto": "La ciudad de Castres pasa a depender directamente del rey de Francia.",
+    "text": "Castres comes to depend directly on the king of France."
+   },
+   {
+    "anio": 1625,
+    "texto": "La ciudad se une a la rebelión protestante del duque de Rohan.",
+    "text": "The town joins the Protestant rebellion of the duke of Rohan."
+   },
+   {
+    "anio": 1629,
+    "texto": "Castres se rinde a las tropas reales y pierde su antigua fuerza.",
+    "text": "Castres surrenders to the royal troops and loses its strength."
+   }
+  ]
+ },
+ "Temporales de Valence y Die": {
+  "resumen": "Los obispos de Valence y de Die eran señores de sus ciudades y de muchas tierras a orillas del Ródano y del Drôme. Una sola persona ocupó los dos obispados durante cuatro siglos. Tuvieron que defenderse de los condes vecinos y de sus propios vecinos.",
+  "summary": "The bishops of Valence and Die were lords of their cities and of many lands beside the Rhône and the Drôme. A single person held the two bishoprics for four centuries. They had to defend themselves from the neighbouring counts and from their own townspeople.",
+  "historia": {
+   "origen": "Die había sido una ciudad romana y tuvo obispo desde los primeros tiempos del cristianismo. En el siglo X fue también la capital de un condado. Los obispos y los condes se disputaron durante generaciones el gobierno de la ciudad.",
+   "gobierno": "Los vecinos aprovecharon esas luchas. En 1212 mataron al obispo Humberto delante de su catedral, y cinco años más tarde lograron una carta de libertades. En 1276 se unieron los obispados de Valence y de Die para hacerse más fuertes.",
+   "desenlace": "La Reforma llegó en 1561, y los protestantes dominaron Die durante décadas. La ciudad tuvo una academia protestante entre 1601 y 1684. Los dos obispados se separaron en 1687, y el de Die desapareció con la Revolución, en 1790."
+  },
+  "history": {
+   "origen": "Die had been a Roman town and had a bishop from the early days of Christianity. In the 10th century it was also the capital of a county. The bishops and the counts disputed the government of the town for generations.",
+   "gobierno": "The townspeople took advantage of those struggles. In 1212 they killed Bishop Humbert in front of his cathedral, and five years later they obtained a charter of liberties. In 1276 the bishoprics of Valence and Die were united to become stronger.",
+   "desenlace": "The Reformation arrived in 1561, and the Protestants dominated Die for decades. The town had a Protestant academy between 1601 and 1684. The two bishoprics separated in 1687, and that of Die disappeared with the Revolution, in 1790."
+  },
+  "evolucion": [
+   {
+    "anio": 1212,
+    "texto": "Los vecinos de Die matan al obispo Humberto ante la catedral.",
+    "text": "The townspeople of Die kill Bishop Humbert in front of the cathedral."
+   },
+   {
+    "anio": 1217,
+    "texto": "El obispo concede a la ciudad su primera carta de libertades.",
+    "text": "The bishop grants the town its first charter of liberties."
+   },
+   {
+    "anio": 1276,
+    "texto": "Los obispados de Valence y de Die pasan a tener un mismo obispo.",
+    "text": "The bishoprics of Valence and Die come to have the same bishop."
+   },
+   {
+    "anio": 1601,
+    "texto": "Se funda en Die una academia para los estudiantes protestantes.",
+    "text": "An academy for Protestant students is founded in Die."
+   },
+   {
+    "anio": 1687,
+    "texto": "Los dos obispados vuelven a separarse después de cuatro siglos.",
+    "text": "The two bishoprics separate again after four centuries."
+   }
+  ]
+ },
+ "República Raurácica": {
+  "resumen": "La República Raurácica duró unos meses, entre finales de 1792 y marzo de 1793. La proclamaron los revolucionarios en las tierras del obispo de Basilea, en el Jura, después de la llegada del ejército francés. Francia la convirtió enseguida en un departamento.",
+  "summary": "The Rauracian Republic lasted a few months, between the end of 1792 and March 1793. It was proclaimed by the revolutionaries in the lands of the bishop of Basel, in the Jura, after the arrival of the French army. France soon turned it into a department.",
+  "historia": {
+   "origen": "El obispo de Basilea había perdido su ciudad con la Reforma y vivía en Porrentruy desde 1528. Gobernaba desde allí un principado del Imperio con habitantes que hablaban sobre todo francés. La Revolución de París tuvo pronto partidarios en él.",
+   "gobierno": "Los franceses ocuparon Porrentruy en 1792, y el obispo huyó. Los revolucionarios proclamaron una república y tomaron el nombre de los ráuracos, el pueblo que vivía en la comarca en tiempos de los romanos.",
+   "desenlace": "El nuevo Estado no podía sostenerse solo. En 1793, Francia lo anexionó con el nombre de departamento del Mont-Terrible. Formó parte después del Alto Rin. El congreso de Viena entregó estas tierras a Suiza, casi todas al cantón de Berna."
+  },
+  "history": {
+   "origen": "The bishop of Basel had lost his city with the Reformation and had lived in Porrentruy since 1528. From there he governed a principality of the Empire whose inhabitants spoke mostly French. The Revolution in Paris soon had supporters in it.",
+   "gobierno": "The French occupied Porrentruy in 1792, and the bishop fled. The revolutionaries proclaimed a republic and took the name of the Rauraci, the people who lived in the district in Roman times.",
+   "desenlace": "The new state could not sustain itself alone. In 1793, France annexed it with the name of the department of Mont-Terrible. It was later part of the Haut-Rhin. The Congress of Vienna gave these lands to Switzerland, almost all of them to the canton of Bern."
+  },
+  "evolucion": [
+   {
+    "anio": 1528,
+    "texto": "El obispo de Basilea fija su residencia en la ciudad de Porrentruy.",
+    "text": "The bishop of Basel takes up residence in Porrentruy."
+   },
+   {
+    "anio": 1792,
+    "texto": "Los franceses ocupan Porrentruy, y se proclama la república.",
+    "text": "The French occupy Porrentruy, and the republic is proclaimed."
+   },
+   {
+    "anio": 1793,
+    "texto": "Francia anexiona el país como departamento del Mont-Terrible.",
+    "text": "France annexes the country as the department of Mont-Terrible."
+   },
+   {
+    "anio": 1815,
+    "texto": "El congreso de Viena entrega las tierras del obispo a Suiza.",
+    "text": "The Congress of Vienna gives the bishop's lands to Switzerland."
+   }
+  ]
+ },
+ "Moravia y ducados de Opava": {
+  "sinEnlace": [
+   "Wenceslao I",
+   "Wenceslaus I",
+   "Carlos IV",
+   "Charles IV"
+  ],
+  "conEnlace": [
+   "MATIAS1HUN"
+  ],
+  "resumen": "Opava, en el norte de Moravia, se convirtió en un ducado propio en 1318, entre las tierras checas y Silesia. Dependía directamente de los reyes de Bohemia. En 1613 lo recibieron los Liechtenstein, y desde la guerra de 1742 fue la capital de la Silesia austriaca.",
+  "summary": "Opava, in the north of Moravia, became a duchy of its own in 1318, between the Czech lands and Silesia. It depended directly on the kings of Bohemia. In 1613 the Liechtensteins received it, and from the war of 1742 it was the capital of Austrian Silesia.",
+  "historia": {
+   "origen": "La ciudad aparece a finales del siglo XII. Recibió derechos municipales en la primera mitad del XIII, en tiempos del rey Wenceslao I, y se convirtió en el centro de la comarca. Hasta entonces, esas tierras eran una parte más de Moravia.",
+   "gobierno": "Juan de Luxemburgo separó Opava de Moravia en 1318 y creó con ella un ducado. Lo gobernó una rama ilegítima de los Přemyslidas. En 1348, Carlos IV lo declaró feudo directo de la corona de Bohemia.",
+   "desenlace": "Matías Corvino, rey de Hungría, se hizo con el ducado en 1485, y los reyes de Bohemia lo recuperaron en 1511. La Reforma provocó rebeliones contra el obispo de Olomouc. El emperador Matías lo dio en 1613 a Carlos de Liechtenstein."
+  },
+  "history": {
+   "origen": "The town appears at the end of the 12th century. It received municipal rights in the first half of the 13th, in the time of King Wenceslaus I, and became the centre of the district. Until then, those lands were one more part of Moravia.",
+   "gobierno": "John of Luxembourg separated Opava from Moravia in 1318 and created a duchy with it. It was ruled by an illegitimate branch of the Přemyslids. In 1348, Charles IV declared it a direct fief of the crown of Bohemia.",
+   "desenlace": "Matthias Corvinus, king of Hungary, took over the duchy in 1485, and the kings of Bohemia recovered it in 1511. The Reformation led to rebellions against the bishop of Olomouc. The emperor Matthias gave it to Charles of Liechtenstein in 1613."
+  },
+  "evolucion": [
+   {
+    "anio": 1318,
+    "texto": "Juan de Luxemburgo separa Opava de Moravia y la hace ducado.",
+    "text": "John of Luxembourg separates Opava from Moravia and makes it a duchy."
+   },
+   {
+    "anio": 1348,
+    "texto": "Carlos IV declara el ducado feudo directo de la corona de Bohemia.",
+    "text": "Charles IV declares the duchy a direct fief of the crown of Bohemia."
+   },
+   {
+    "anio": 1485,
+    "texto": "El ducado de Opava pasa a manos de Matías Corvino, rey de Hungría.",
+    "text": "The duchy of Opava passes into the hands of Matthias Corvinus, king of Hungary."
+   },
+   {
+    "anio": 1613,
+    "texto": "Carlos de Liechtenstein recibe Opava del emperador Matías.",
+    "text": "Charles of Liechtenstein receives Opava from the emperor Matthias."
+   },
+   {
+    "anio": 1742,
+    "texto": "Prusia conquista casi toda Silesia, y Opava queda en manos de Austria.",
+    "text": "Prussia conquers almost all of Silesia, and Opava remains in the hands of Austria."
+   }
+  ]
+ },
+ "Comunidades finesas": {
+  "resumen": "Antes de formar parte de Suecia, Finlandia era una tierra de tribus sin un Estado común. Los suecos las sometieron por medio de varias cruzadas, desde mediados del siglo XII, y las disputaron a la ciudad rusa de Nóvgorod.",
+  "summary": "Before being part of Sweden, Finland was a land of tribes without a common state. The Swedes subdued them through several crusades, from the middle of the 12th century, and disputed them with the Russian city of Novgorod.",
+  "historia": {
+   "origen": "Los fineses habían ocupado las tierras junto al golfo de Finlandia y el lago Ládoga, donde antes vivían los lapones. Estaban divididos en varias tribus, que no habían llegado a formar un solo Estado.",
+   "gobierno": "Según la tradición, el rey Erik el Santo desembarcó hacia 1157 con el obispo Enrique, que bautizó a los habitantes. Los fineses lucharon después al lado de los suecos y fueron vencidos por Alejandro Nevski en 1240, junto al Neva.",
+   "desenlace": "Los suecos avanzaron luego hacia el este y levantaron la fortaleza de Víborg, en Carelia. La paz con Nóvgorod llegó en 1323. En 1362, los fineses consiguieron participar en la elección del rey, igual que los suecos."
+  },
+  "history": {
+   "origen": "The Finns had occupied the lands beside the Gulf of Finland and Lake Ladoga, where the Sami had lived before. They were divided into several tribes, which had not come to form a single state.",
+   "gobierno": "According to tradition, King Eric the Saint landed around 1157 with Bishop Henry, who baptised the inhabitants. The Finns later fought alongside the Swedes and were defeated by Alexander Nevsky in 1240, beside the Neva.",
+   "desenlace": "The Swedes then advanced to the east and built the fortress of Vyborg, in Karelia. Peace with Novgorod came in 1323. In 1362, the Finns obtained the right to take part in the election of the king, like the Swedes."
+  },
+  "evolucion": [
+   {
+    "anio": 1157,
+    "texto": "El rey Erik el Santo dirige una cruzada a Finlandia, según la tradición.",
+    "text": "King Eric the Saint leads a crusade to Finland, according to tradition."
+   },
+   {
+    "anio": 1240,
+    "texto": "Alejandro Nevski derrota junto al Neva a los suecos y a los fineses.",
+    "text": "Alexander Nevsky defeats the Swedes and the Finns beside the Neva."
+   },
+   {
+    "anio": 1323,
+    "texto": "Suecia y Nóvgorod firman la paz después de una larga guerra.",
+    "text": "Sweden and Novgorod sign peace after a long war."
+   },
+   {
+    "anio": 1362,
+    "texto": "Los fineses participan por primera vez en la elección del rey de Suecia.",
+    "text": "The Finns take part for the first time in the election of the king of Sweden."
+   }
+  ]
+ },
+ "Comuna de Mljet": {
+  "resumen": "Mljet, llamada Meleda por los italianos, es una isla larga y boscosa del sur de Dalmacia. Perteneció durante siglos a un monasterio benedictino y tuvo su propia comunidad de vecinos. La república de Ragusa la incorporó en el siglo XV y la gobernó hasta la época de Napoleón.",
+  "summary": "Mljet, called Meleda by the Italians, is a long and wooded island in the south of Dalmatia. For centuries it belonged to a Benedictine monastery and had its own community of inhabitants. The republic of Ragusa incorporated it in the 15th century and governed it until the time of Napoleon.",
+  "historia": {
+   "origen": "Los eslavos se establecieron en la isla en la Alta Edad Media. A mediados del siglo XII, el príncipe Desa de Zahumlje la entregó a unos monjes benedictinos venidos de Italia, que levantaron su monasterio en un islote dentro de un lago.",
+   "gobierno": "Los monjes eran los señores de la isla, y los vecinos formaban una comunidad que se ocupaba de los asuntos comunes. En 1345, la comunidad recibió un estatuto con sus leyes. Los vecinos dejaron de servir a los monjes a cambio de un pago anual.",
+   "desenlace": "Ragusa, muy cercana, fue extendiendo su influencia y se quedó con Mljet en 1410. Muchos de los monjes y abades eran ya nobles ragusanos. La isla sufrió un saqueo turco en la guerra de Chipre. Siguió unida a la república hasta que los franceses la suprimieron en 1808."
+  },
+  "history": {
+   "origen": "The Slavs settled on the island in the early Middle Ages. In the middle of the 12th century, Prince Desa of Zahumlje gave it to some Benedictine monks who had come from Italy, who built their monastery on an islet inside a lake.",
+   "gobierno": "The monks were the lords of the island, and the inhabitants formed a community that dealt with common matters. In 1345, the community received a statute with its laws. The inhabitants stopped serving the monks in exchange for an annual payment.",
+   "desenlace": "Ragusa, very close by, extended its influence and took over Mljet in 1410. Many of the monks and abbots were already Ragusan nobles. The island suffered an Ottoman raid in the war of Cyprus. It remained part of the republic until the French suppressed it in 1808."
+  },
+  "evolucion": [
+   {
+    "anio": 1151,
+    "texto": "El príncipe Desa de Zahumlje entrega la isla a los benedictinos.",
+    "text": "Prince Desa of Zahumlje gives the island to the Benedictines."
+   },
+   {
+    "anio": 1345,
+    "texto": "La comunidad de Mljet recibe un estatuto con sus propias leyes.",
+    "text": "The community of Mljet receives a statute with its own laws."
+   },
+   {
+    "anio": 1410,
+    "texto": "La república de Ragusa incorpora la isla a su territorio.",
+    "text": "The republic of Ragusa incorporates the island into its territory."
+   },
+   {
+    "anio": 1808,
+    "texto": "Los franceses suprimen la república de Ragusa, dueña de Mljet.",
+    "text": "The French suppress the republic of Ragusa, owner of Mljet."
+   }
+  ]
+ },
+ "Tierras de los curonios": {
+  "resumen": "Los curonios vivían en la costa occidental de la actual Letonia, en la región que todavía lleva su nombre, Curlandia. Eran un pueblo báltico de campesinos y comerciantes. Fueron de los últimos en someterse a los caballeros alemanes, en el siglo XIII.",
+  "summary": "The Curonians lived on the western coast of present-day Latvia, in the region that still bears their name, Courland. They were a Baltic people of farmers and traders. They were among the last to submit to the German knights, in the 13th century.",
+  "historia": {
+   "origen": "Los curonios ocupaban la costa del Báltico desde muchos siglos antes. Quemaban a sus muertos, a diferencia de sus vecinos letones. En su ciudad de Seeburg vivieron comerciantes de Gotland y de Suecia entre los años 650 y 800.",
+   "gobierno": "No llegaron a formar un reino. Hacia el año 800 empujaron a los livonios hacia el golfo de Riga. Los daneses y los suecos lucharon por dominar la costa. En el siglo XII llegaron los comerciantes alemanes y, tras ellos, los misioneros.",
+   "desenlace": "El obispo Alberto de Riga fundó en 1202 la orden de los Portaespadas. Curlandia quedó sometida en 1230 y se convirtió al cristianismo al año siguiente. Los curonios resistieron mucho y lograron conservar sus tierras y sus tribunales. La orden gobernó el país hasta 1562."
+  },
+  "history": {
+   "origen": "The Curonians had occupied the Baltic coast for many centuries. They burned their dead, unlike their Latvian neighbours. Merchants from Gotland and Sweden lived in their town of Seeburg between the years 650 and 800.",
+   "gobierno": "They did not come to form a kingdom. Around the year 800 they pushed the Livonians towards the Gulf of Riga. The Danes and the Swedes fought to dominate the coast. In the 12th century the German merchants arrived and, after them, the missionaries.",
+   "desenlace": "Bishop Albert of Riga founded the order of the Sword Brothers in 1202. Courland was subdued in 1230 and converted to Christianity the following year. The Curonians resisted strongly and managed to keep their lands and their courts. The order governed the country until 1562."
+  },
+  "evolucion": [
+   {
+    "anio": 800,
+    "texto": "Los curonios empujan por estos años a los livonios hacia el golfo de Riga.",
+    "text": "The Curonians push the Livonians towards the Gulf of Riga around this time."
+   },
+   {
+    "anio": 1202,
+    "texto": "El obispo Alberto de Riga funda la orden de los Portaespadas.",
+    "text": "Bishop Albert of Riga founds the order of the Sword Brothers."
+   },
+   {
+    "anio": 1230,
+    "texto": "Curlandia queda sometida a los caballeros de la orden de Livonia.",
+    "text": "Courland is subdued by the knights of the Livonian Order."
+   },
+   {
+    "anio": 1231,
+    "texto": "Los habitantes de Curlandia aceptan el cristianismo.",
+    "text": "The inhabitants of Courland accept Christianity."
+   },
+   {
+    "anio": 1562,
+    "texto": "Termina el gobierno de la orden, y Curlandia se convierte en ducado.",
+    "text": "The rule of the order ends, and Courland becomes a duchy."
+   }
+  ]
+ },
+ "Tierras de los semigalianos": {
+  "resumen": "Los semigalianos eran un pueblo báltico que vivía al sur del río Dvina, en el centro de la actual Letonia. Lucharon contra los caballeros alemanes durante buena parte del siglo XIII y llegaron a destruir su ejército. Fueron, con los curonios, los últimos en ser vencidos.",
+  "summary": "The Semigallians were a Baltic people who lived south of the river Dvina, in the centre of present-day Latvia. They fought the German knights for much of the 13th century and even destroyed their army. They were, with the Curonians, the last to be defeated.",
+  "historia": {
+   "origen": "Vivían en una llanura fértil, a orillas del río Lielupe. La tribu se había formado allí muchos siglos antes, entre los letones del este y los curonios de la costa. Los anales daneses la nombran ya en el siglo IX, y su puerto era famoso en el XI.",
+   "gobierno": "Eran buenos agricultores y comerciaban con todo el Báltico. Los obispos de Riga y sus caballeros quisieron someterlos a principios del siglo XIII. Los semigalianos se defendieron con dureza, y en 1236 vencieron a los Portaespadas.",
+   "desenlace": "Los caballeros que quedaban se unieron en 1237 a la Orden Teutónica y siguieron la guerra. Solo ocuparon el país después de matar o expulsar a muchos habitantes. Los demás conservaron sus tierras y sus antiguos tribunales gracias a unos acuerdos."
+  },
+  "history": {
+   "origen": "They lived on a fertile plain, on the banks of the river Lielupe. The tribe had formed there many centuries before, between the Latvians of the east and the Curonians of the coast. The Danish annals already name it in the 9th century, and its port was famous in the 11th.",
+   "gobierno": "They were good farmers and traded with the whole Baltic. The bishops of Riga and their knights wanted to subdue them at the beginning of the 13th century. The Semigallians defended themselves fiercely, and in 1236 they defeated the Sword Brothers.",
+   "desenlace": "The remaining knights joined the Teutonic Order in 1237 and continued the war. They only occupied the country after killing or driving out many inhabitants. The others kept their lands and their old courts thanks to some agreements."
+  },
+  "evolucion": [
+   {
+    "anio": 870,
+    "texto": "Los anales daneses nombran la tierra de los semigalianos por estos años.",
+    "text": "The Danish annals name the land of the Semigallians around this time."
+   },
+   {
+    "anio": 1040,
+    "texto": "El puerto de los semigalianos es conocido en Escandinavia como lugar de comercio.",
+    "text": "The port of the Semigallians is known in Scandinavia as a place of trade."
+   },
+   {
+    "anio": 1236,
+    "texto": "Los semigalianos y sus aliados destruyen el ejército de los Portaespadas.",
+    "text": "The Semigallians and their allies destroy the army of the Sword Brothers."
+   },
+   {
+    "anio": 1237,
+    "texto": "Los Portaespadas que quedan se unen a la Orden Teutónica.",
+    "text": "The remaining Sword Brothers join the Teutonic Order."
+   }
+  ]
+ },
+ "Tierras de los livonios": {
+  "resumen": "Los livonios eran un pueblo de lengua parecida al estonio que vivía alrededor del golfo de Riga. Dieron su nombre a Livonia. Fueron los primeros en recibir a los misioneros y a los cruzados alemanes. Con el tiempo adoptaron la lengua de los letones.",
+  "summary": "The Livonians were a people with a language similar to Estonian who lived around the Gulf of Riga. They gave their name to Livonia. They were the first to receive the missionaries and the German crusaders. In time they adopted the language of the Latvians.",
+  "historia": {
+   "origen": "Los livonios llegaron a la orilla oriental del golfo de Riga hacia el año 800, empujados por los curonios. Vivían de la pesca, la navegación y el campo. Los vikingos y los rusos les cobraron tributos en distintas épocas.",
+   "gobierno": "El sacerdote Meinhard obtuvo del príncipe de Pólotsk permiso para predicar a orillas del Dvina, después de 1180. Fue su primer obispo. El siguiente, Bertoldo, trajo a los primeros cruzados y murió en combate en 1198.",
+   "desenlace": "El obispo Alberto fundó Riga en 1201 y sometió a los livonios antes que a los demás pueblos. Uno de sus príncipes, Kaupo, se bautizó y ayudó a los alemanes. En el siglo XX, solo quedaban unas mil personas en doce aldeas de Curlandia."
+  },
+  "history": {
+   "origen": "The Livonians reached the eastern shore of the Gulf of Riga around the year 800, pushed by the Curonians. They lived on fishing, sailing and farming. The Vikings and the Russians took tribute from them at different times.",
+   "gobierno": "The priest Meinhard obtained permission from the prince of Polotsk to preach on the banks of the Dvina, after 1180. He was their first bishop. The next, Berthold, brought the first crusaders and died in battle in 1198.",
+   "desenlace": "Bishop Albert founded Riga in 1201 and subdued the Livonians before the other peoples. One of their princes, Kaupo, was baptised and helped the Germans. In the 20th century, only about a thousand people remained in twelve villages of Courland."
+  },
+  "evolucion": [
+   {
+    "anio": 800,
+    "texto": "Los livonios se instalan por estos años al este del golfo de Riga.",
+    "text": "The Livonians settle to the east of the Gulf of Riga around this time."
+   },
+   {
+    "anio": 1180,
+    "texto": "El sacerdote Meinhard empieza a predicar a orillas del Dvina por estos años.",
+    "text": "The priest Meinhard begins to preach on the banks of the Dvina around this time."
+   },
+   {
+    "anio": 1198,
+    "texto": "El obispo Bertoldo muere en un combate contra los livonios.",
+    "text": "Bishop Berthold dies in a fight against the Livonians."
+   },
+   {
+    "anio": 1201,
+    "texto": "El obispo Alberto funda la ciudad de Riga cerca de la desembocadura del Dvina.",
+    "text": "Bishop Albert founds the city of Riga near the mouth of the Dvina."
+   },
+   {
+    "anio": 1202,
+    "texto": "Alberto crea la orden de los Portaespadas para dominar el país.",
+    "text": "Albert creates the order of the Sword Brothers to dominate the country."
+   }
+  ]
+ },
+ "Señoríos benahoaritas de La Palma": {
+  "resumen": "Los habitantes antiguos de La Palma estaban repartidos en varios señoríos, cada uno con su jefe. No tenían un rey común. Alonso Fernández de Lugo desembarcó en 1492 con permiso de los Reyes Católicos. Tanausú, el último jefe que resistió, cayó prisionero al año siguiente.",
+  "summary": "The ancient inhabitants of La Palma were divided into several lordships, each with its own chief. They had no common king. Alonso Fernández de Lugo landed in 1492 with permission from the Catholic Monarchs. Tanausú, the last chief to resist, was taken prisoner the following year.",
+  "historia": {
+   "origen": "Los antiguos canarios descendían en buena parte de pueblos bereberes del norte de África. Criaban cabras, cultivaban cebada y fabricaban vasijas de barro. No conocían los metales. Vivían en cuevas o en cabañas redondas hechas con ramas.",
+   "gobierno": "Cada comarca de la isla obedecía a su propio jefe. Los más conocidos en la época de la conquista fueron Mayantigo, cerca de la costa, y Tanausú, en las montañas del interior. Los derechos sobre la isla pasaron a los Reyes Católicos en 1477.",
+   "desenlace": "Los reyes firmaron en 1492 un acuerdo con Alonso Fernández de Lugo para conquistar La Palma. Mayantigo colaboró con él, y apenas hubo combates. Tanausú resistió hasta mayo de 1493. Lo llevaban preso a la Península, y se dejó morir de hambre en el viaje."
+  },
+  "history": {
+   "origen": "The ancient Canarians descended in good part from Berber peoples of North Africa. They raised goats, grew barley and made clay pots. They did not know metals. They lived in caves or in round huts made of branches.",
+   "gobierno": "Each district of the island obeyed its own chief. The best known at the time of the conquest were Mayantigo, near the coast, and Tanausú, in the mountains of the interior. The rights over the island passed to the Catholic Monarchs in 1477.",
+   "desenlace": "The monarchs signed an agreement in 1492 with Alonso Fernández de Lugo to conquer La Palma. Mayantigo cooperated with him, and there was hardly any fighting. Tanausú resisted until May 1493. He was being taken as a prisoner to the Peninsula, and he starved himself to death on the voyage."
+  },
+  "evolucion": [
+   {
+    "anio": 1477,
+    "texto": "Los Reyes Católicos compran los derechos de conquista sobre La Palma.",
+    "text": "The Catholic Monarchs buy the rights of conquest over La Palma."
+   },
+   {
+    "anio": 1492,
+    "texto": "Alonso Fernández de Lugo desembarca en Tazacorte el 29 de septiembre.",
+    "text": "Alonso Fernández de Lugo lands at Tazacorte on 29 September."
+   },
+   {
+    "anio": 1493,
+    "texto": "El jefe Tanausú cae prisionero en mayo, y termina la resistencia.",
+    "text": "The chief Tanausú is taken prisoner in May, and the resistance ends."
+   },
+   {
+    "anio": 1496,
+    "texto": "Acaba la conquista de Tenerife, la última de las islas Canarias.",
+    "text": "The conquest of Tenerife, the last of the Canary Islands, is completed."
+   }
+  ]
+ },
+ "Territorios bimbaches de El Hierro": {
+  "conEnlace": [
+   "COLON"
+  ],
+  "resumen": "Los bimbaches eran los habitantes antiguos de El Hierro, una isla pequeña en el extremo occidental de las Canarias. Los caballeros normandos la ocuparon a principios del siglo XV. Más tarde perteneció, junto con La Gomera, a la familia Peraza.",
+  "summary": "The Bimbaches were the ancient inhabitants of El Hierro, a small island at the western end of the Canaries. The Norman knights occupied it at the beginning of the 15th century. Later it belonged, together with La Gomera, to the Peraza family.",
+  "historia": {
+   "origen": "Los antiguos habitantes de las islas eran pastores y agricultores que usaban herramientas de piedra, madera y hueso. Muchas palabras de su lengua se parecen a las de los bereberes. En El Hierro dejaron signos grabados en las rocas.",
+   "gobierno": "Los normandos Jean de Béthencourt y Gadifer de La Salle conquistaron la isla en los primeros años del siglo XV, después de Lanzarote y Fuerteventura. Contaban con el permiso y la ayuda del rey de Castilla, al que Béthencourt rindió homenaje.",
+   "desenlace": "La isla cambió de dueño varias veces hasta que la recibió Inés Peraza en 1455. A finales de siglo formó con La Gomera un señorío aparte. Siguió en manos de señores particulares hasta que se suprimieron los señoríos españoles, en el siglo XIX."
+  },
+  "history": {
+   "origen": "The ancient inhabitants of the islands were herders and farmers who used tools of stone, wood and bone. Many words of their language resemble those of the Berbers. On El Hierro they left signs carved in the rocks.",
+   "gobierno": "The Normans Jean de Béthencourt and Gadifer de La Salle conquered the island in the first years of the 15th century, after Lanzarote and Fuerteventura. They had the permission and help of the king of Castile, to whom Béthencourt paid homage.",
+   "desenlace": "The island changed owners several times until Inés Peraza received it in 1455. At the end of the century it formed a separate lordship with La Gomera. It remained in the hands of private lords until the Spanish lordships were abolished, in the 19th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1402,
+    "texto": "Los normandos empiezan la conquista de las Canarias por Lanzarote.",
+    "text": "The Normans begin the conquest of the Canaries with Lanzarote."
+   },
+   {
+    "anio": 1404,
+    "texto": "Los normandos ya dominan El Hierro por estos años.",
+    "text": "The Normans already control El Hierro around this time."
+   },
+   {
+    "anio": 1455,
+    "texto": "Inés Peraza toma posesión del señorío de las islas conquistadas.",
+    "text": "Inés Peraza takes possession of the lordship of the conquered islands."
+   },
+   {
+    "anio": 1493,
+    "texto": "Cristóbal Colón hace escala en El Hierro al empezar su segundo viaje.",
+    "text": "Christopher Columbus calls at El Hierro at the start of his second voyage."
+   }
+  ]
+ },
+ "Territorios gomeros": {
+  "resumen": "Los gomeros estaban divididos en cuatro bandos, cada uno con su jefe y su parte de la isla. La Gomera no fue conquistada en una sola guerra: sus señores castellanos se impusieron poco a poco. Los abusos de uno de ellos, Hernán Peraza, provocaron una rebelión en 1488.",
+  "summary": "The Gomerans were divided into four factions, each with its chief and its part of the island. La Gomera was not conquered in a single war: its Castilian lords imposed themselves little by little. The abuses of one of them, Hernán Peraza, led to a rebellion in 1488.",
+  "historia": {
+   "origen": "Los cronistas cuentan que la isla tuvo antes un solo rey, llamado Amaluige. A su muerte se repartió en cuatro bandos: Mulagua, Agana, Hipalán y Orone. Algunos gomeros se bautizaron muy pronto, tras la visita de un caballero llegado por mar.",
+   "gobierno": "Inés Peraza consiguió el dominio de La Gomera hacia 1455. Su hijo Hernán fue el señor desde 1484. Los bandos de Orone y Agana se levantaron contra él. En 1487 reprimió con dureza un levantamiento.",
+   "desenlace": "Los gomeros mataron a Hernán Peraza en noviembre de 1488 y sitiaron la torre en la que estaba su mujer, Beatriz de Bobadilla. Pedro de Vera, gobernador de Gran Canaria, castigó a los rebeldes y vendió a muchos como esclavos. Los reyes ordenaron liberarlos en 1490."
+  },
+  "history": {
+   "origen": "The chroniclers tell that the island had earlier had a single king, called Amaluige. At his death it was divided into four factions: Mulagua, Agana, Hipalán and Orone. Some Gomerans were baptised very early, after the visit of a knight who came by sea.",
+   "gobierno": "Inés Peraza obtained control of La Gomera around 1455. Her son Hernán was the lord from 1484. The factions of Orone and Agana rose against him. In 1487 he harshly put down an uprising.",
+   "desenlace": "The Gomerans killed Hernán Peraza in November 1488 and besieged the tower where his wife, Beatriz de Bobadilla, was. Pedro de Vera, governor of Gran Canaria, punished the rebels and sold many as slaves. The monarchs ordered them to be freed in 1490."
+  },
+  "evolucion": [
+   {
+    "anio": 1455,
+    "texto": "Inés Peraza consigue el dominio de La Gomera por estos años.",
+    "text": "Inés Peraza obtains control of La Gomera around this time."
+   },
+   {
+    "anio": 1484,
+    "texto": "Hernán Peraza recibe de su madre el señorío de La Gomera.",
+    "text": "Hernán Peraza receives the lordship of La Gomera from his mother."
+   },
+   {
+    "anio": 1488,
+    "texto": "Los gomeros se rebelan contra los abusos de su señor y lo matan.",
+    "text": "The Gomerans rebel against the abuses of their lord and kill him."
+   },
+   {
+    "anio": 1490,
+    "texto": "Los Reyes Católicos ordenan liberar a los gomeros vendidos como esclavos.",
+    "text": "The Catholic Monarchs order the release of the Gomerans sold as slaves."
+   }
+  ]
+ },
+ "Territorios mahos de Lanzarote": {
+  "resumen": "Los mahos eran los habitantes antiguos de Lanzarote. Fue la primera isla de las Canarias que ocuparon los europeos: en 1402 llegaron allí dos caballeros normandos y levantaron el fuerte de Rubicón. Desde entonces tuvo señores que dependían del rey de Castilla.",
+  "summary": "The Mahos were the ancient inhabitants of Lanzarote. It was the first of the Canary Islands to be occupied by Europeans: in 1402 two Norman knights arrived there and built the fort of Rubicón. From then on it had lords who depended on the king of Castile.",
+  "historia": {
+   "origen": "Los mahos vivían de sus cabras y de la cebada, que tostaban para hacer gofio. Sus herramientas eran de piedra, madera y hueso. La isla es seca y llueve muy poco, así que la ganadería contaba más que los cultivos.",
+   "gobierno": "Jean de Béthencourt y Gadifer de La Salle desembarcaron en julio de 1402. Enrique III de Castilla les había concedido derechos sobre las tierras que ocuparan. Dominaron Lanzarote sin grandes combates y siguieron después por Fuerteventura y El Hierro.",
+   "desenlace": "Béthencourt dejó las islas a su pariente Maciot. Pasaron luego por varias manos, y también las quiso el infante Enrique de Portugal, llamado el Navegante. Inés Peraza tomó posesión de ellas en 1455. En 1475, los vecinos ya se reunían en un concejo."
+  },
+  "history": {
+   "origen": "The Mahos lived on their goats and on barley, which they roasted to make gofio. Their tools were of stone, wood and bone. The island is dry and it rains very little, so livestock counted for more than crops.",
+   "gobierno": "Jean de Béthencourt and Gadifer de La Salle landed in July 1402. Henry III of Castile had granted them rights over the lands they occupied. They took control of Lanzarote without great fighting and then went on to Fuerteventura and El Hierro.",
+   "desenlace": "Béthencourt left the islands to his relative Maciot. They then passed through several hands, and the infante Henry of Portugal, called the Navigator, also wanted them. Inés Peraza took possession of them in 1455. In 1475, the inhabitants already met in a council."
+  },
+  "evolucion": [
+   {
+    "anio": 1402,
+    "texto": "Los normandos desembarcan en Lanzarote y levantan el fuerte de Rubicón.",
+    "text": "The Normans land on Lanzarote and build the fort of Rubicón."
+   },
+   {
+    "anio": 1455,
+    "texto": "Inés Peraza toma posesión del señorío de Lanzarote.",
+    "text": "Inés Peraza takes possession of the lordship of Lanzarote."
+   },
+   {
+    "anio": 1475,
+    "texto": "Los vecinos de Lanzarote se reúnen en un concejo abierto.",
+    "text": "The inhabitants of Lanzarote meet in an open council."
+   },
+   {
+    "anio": 1477,
+    "texto": "La corona compra a los señores el derecho a conquistar las tres islas mayores.",
+    "text": "The crown buys from the lords the right to conquer the three largest islands."
+   }
+  ]
+ },
+ "Ciudad de Brunswick": {
+  "sinEnlace": [
+   "Enrique el León",
+   "León"
+  ],
+  "resumen": "Brunswick fue la ciudad preferida de Enrique el León, que la hizo capital de sus tierras. Sus descendientes perdieron el control sobre ella, y los vecinos se gobernaron solos durante más de tres siglos. Fue una de las grandes ciudades de la Hansa en Sajonia.",
+  "summary": "Brunswick was the favourite city of Henry the Lion, who made it the capital of his lands. His descendants lost control over it, and the townspeople governed themselves for more than three centuries. It was one of the great cities of the Hanse in Saxony.",
+  "historia": {
+   "origen": "Al principio había dos aldeas, una a cada lado del río Oker. Estaban en un cruce de caminos importantes. Enrique el León añadió un barrio nuevo en el siglo XII, rodeó la ciudad de murallas y llevó allí el oficio de los paños. El león de bronce de la plaza es de 1166.",
+   "gobierno": "Los duques se repartieron sus tierras en 1269, pero dejaron la ciudad como propiedad común de todos. Los vecinos aprovecharon para quedarse con los derechos de sus señores. Hacia 1345 eran casi independientes, aunque nunca lograron el título de ciudad imperial.",
+   "desenlace": "La ciudad vivió su mejor época en el siglo XV. Aceptó la Reforma en 1528 y se enfrentó a los duques, que vivían en la vecina Wolfenbüttel. El duque Rodolfo Augusto la conquistó en 1671 y puso fin a su gobierno propio."
+  },
+  "history": {
+   "origen": "At first there were two villages, one on each side of the river Oker. They stood at a crossing of important roads. Henry the Lion added a new quarter in the 12th century, surrounded the city with walls and brought cloth-making there. The bronze lion in the square dates from 1166.",
+   "gobierno": "The dukes divided their lands in 1269, but left the city as the common property of all. The townspeople took advantage of this to acquire the rights of their lords. Around 1345 they were almost independent, although they never obtained the title of imperial city.",
+   "desenlace": "The city had its best period in the 15th century. It accepted the Reformation in 1528 and clashed with the dukes, who lived in neighbouring Wolfenbüttel. Duke Rudolph Augustus conquered it in 1671 and put an end to its self-government."
+  },
+  "evolucion": [
+   {
+    "anio": 1166,
+    "texto": "Enrique el León levanta el león de bronce, símbolo de la ciudad.",
+    "text": "Henry the Lion sets up the bronze lion, symbol of the city."
+   },
+   {
+    "anio": 1269,
+    "texto": "Los duques se reparten sus tierras y conservan en común la ciudad.",
+    "text": "The dukes divide their lands and keep the city in common."
+   },
+   {
+    "anio": 1345,
+    "texto": "Los vecinos se gobiernan casi por completo por estos años.",
+    "text": "The townspeople govern themselves almost completely around this time."
+   },
+   {
+    "anio": 1528,
+    "texto": "Brunswick acepta la Reforma y se aleja aún más de los duques.",
+    "text": "Brunswick accepts the Reformation and moves even further from the dukes."
+   },
+   {
+    "anio": 1671,
+    "texto": "El duque Rodolfo Augusto toma la ciudad y suprime su autonomía.",
+    "text": "Duke Rudolph Augustus takes the city and abolishes its autonomy."
+   }
+  ]
+ }
+}

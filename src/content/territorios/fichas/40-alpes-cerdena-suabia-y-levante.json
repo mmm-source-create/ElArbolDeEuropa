@@ -1,0 +1,1069 @@
+{
+ "Salzburg": {
+  "sinEnlace": [
+   "Enrique IV",
+   "Henry IV"
+  ],
+  "resumen": "Salzburgo fue el principado de los arzobispos más poderosos del este de los Alpes. Vivió de la sal de Hallein y del oro de los montes Tauern. Tuvo gobierno propio hasta las guerras napoleónicas, y en 1816 quedó unido definitivamente a Austria.",
+  "summary": "Salzburg was the principality of the most powerful archbishops of the eastern Alps. It lived on the salt of Hallein and the gold of the Tauern mountains. It had its own government until the Napoleonic Wars, and in 1816 it was finally joined to Austria.",
+  "historia": {
+   "origen": "San Ruperto fundó hacia el año 700 el monasterio de San Pedro sobre las ruinas de una ciudad romana. San Bonifacio creó el obispado en 739, y en 798, con el obispo Arno, pasó a ser arzobispado. Desde allí se extendió la colonización alemana de Austria.",
+   "gobierno": "Los arzobispos gobernaron como príncipes del Imperio y se opusieron a Enrique IV en la querella de las investiduras. En los siglos XVI y XVII, los campesinos y los vecinos se rebelaron contra ellos. Wolf Dietrich de Raitenau y París Lodron dieron a la ciudad su aspecto italiano.",
+   "desenlace": "El arzobispo Firmian expulsó a los protestantes en 1731 y 1732, y unos veinte mil se marcharon, casi todos a Prusia Oriental. El principado perdió su carácter eclesiástico a principios del siglo XIX. Pasó por varias manos en pocos años, hasta quedar en Austria en 1816."
+  },
+  "history": {
+   "origen": "Saint Rupert founded the monastery of Saint Peter around the year 700 on the ruins of a Roman town. Saint Boniface created the bishopric in 739, and in 798, under Bishop Arno, it became an archbishopric. The German colonisation of Austria spread from there.",
+   "gobierno": "The archbishops ruled as princes of the Empire and opposed Henry IV in the Investiture Controversy. In the 16th and 17th centuries, the peasants and townspeople rebelled against them. Wolf Dietrich of Raitenau and Paris Lodron gave the city its Italian appearance.",
+   "desenlace": "Archbishop Firmian expelled the Protestants in 1731 and 1732, and some twenty thousand left, almost all of them for East Prussia. The principality lost its ecclesiastical character at the beginning of the 19th century. It passed through several hands in a few years, until it remained with Austria in 1816."
+  },
+  "evolucion": [
+   {
+    "anio": 739,
+    "texto": "San Bonifacio crea el obispado de Salzburgo junto al monasterio de San Pedro.",
+    "text": "Saint Boniface creates the bishopric of Salzburg beside the monastery of Saint Peter."
+   },
+   {
+    "anio": 798,
+    "texto": "Salzburgo se convierte en arzobispado bajo el obispo Arno.",
+    "text": "Salzburg becomes an archbishopric under Bishop Arno."
+   },
+   {
+    "anio": 1587,
+    "texto": "Wolf Dietrich de Raitenau es elegido arzobispo y empieza a renovar la ciudad.",
+    "text": "Wolf Dietrich of Raitenau is elected archbishop and begins to renew the city."
+   },
+   {
+    "anio": 1731,
+    "texto": "El arzobispo Firmian ordena la expulsión de los protestantes.",
+    "text": "Archbishop Firmian orders the expulsion of the Protestants."
+   },
+   {
+    "anio": 1805,
+    "texto": "El territorio pasa a Austria, y cuatro años después a Baviera.",
+    "text": "The territory passes to Austria, and four years later to Bavaria."
+   },
+   {
+    "anio": 1816,
+    "texto": "Salzburgo vuelve a Austria, salvo algunas tierras que conserva Baviera.",
+    "text": "Salzburg returns to Austria, except for some lands that Bavaria keeps."
+   }
+  ]
+ },
+ "Friburgo": {
+  "resumen": "Friburgo, junto al río Sarine, nació como ciudad de los Zähringen y pasó después por las manos de los Kyburg, los Habsburgo y los Saboya. Fue rival y vecina de Berna. Entró en la Confederación Suiza en 1481 y siguió siendo católica tras la Reforma.",
+  "summary": "Fribourg, beside the river Sarine, was born as a town of the Zähringens and later passed through the hands of the Kyburgs, the Habsburgs and the Savoys. It was a rival and neighbour of Bern. It joined the Swiss Confederation in 1481 and remained Catholic after the Reformation.",
+  "historia": {
+   "origen": "Bertoldo IV de Zähringen fundó la ciudad en 1157, en un punto que dominaba el camino entre Vaud y la región de Berna. Al extinguirse su familia en 1218, la heredaron los Kyburg. En 1277 pasó a los Habsburgo.",
+   "gobierno": "La ciudad hacía su propia política, a menudo contra Berna. Fue derrotada en Laupen en 1339 y perdió tierras por la paz de 1389. Tras otra derrota en 1448, dejó a los Habsburgo y juró fidelidad al duque Luis de Saboya en 1452.",
+   "desenlace": "Durante las guerras de Borgoña luchó al lado de Berna. La duquesa Yolanda de Saboya renunció a sus derechos en 1477, y cuatro años después Friburgo se unió a los cantones suizos. En 1536 ocupó varias tierras de Saboya sin abandonar el catolicismo."
+  },
+  "history": {
+   "origen": "Berthold IV of Zähringen founded the town in 1157, at a point that dominated the road between Vaud and the region of Bern. When his family died out in 1218, the Kyburgs inherited it. In 1277 it passed to the Habsburgs.",
+   "gobierno": "The town pursued its own policy, often against Bern. It was defeated at Laupen in 1339 and lost lands by the peace of 1389. After another defeat in 1448, it left the Habsburgs and swore loyalty to Duke Louis of Savoy in 1452.",
+   "desenlace": "During the Burgundian Wars it fought alongside Bern. The duchess Yolande of Savoy gave up her rights in 1477, and four years later Fribourg joined the Swiss cantons. In 1536 it occupied several lands of Savoy without abandoning Catholicism."
+  },
+  "evolucion": [
+   {
+    "anio": 1157,
+    "texto": "Bertoldo IV de Zähringen funda la ciudad junto al río Sarine.",
+    "text": "Berthold IV of Zähringen founds the town beside the river Sarine."
+   },
+   {
+    "anio": 1277,
+    "texto": "Friburgo pasa de los Kyburg a los Habsburgo.",
+    "text": "Fribourg passes from the Kyburgs to the Habsburgs."
+   },
+   {
+    "anio": 1339,
+    "texto": "Berna derrota a Friburgo y a sus aliados en la batalla de Laupen.",
+    "text": "Bern defeats Fribourg and its allies at the battle of Laupen."
+   },
+   {
+    "anio": 1452,
+    "texto": "La ciudad deja a los Habsburgo y jura fidelidad al duque de Saboya.",
+    "text": "The town leaves the Habsburgs and swears loyalty to the duke of Savoy."
+   },
+   {
+    "anio": 1477,
+    "texto": "La duquesa de Saboya libera a Friburgo, que pasa a depender del Imperio.",
+    "text": "The duchess of Savoy frees Fribourg, which comes to depend on the Empire."
+   },
+   {
+    "anio": 1481,
+    "texto": "Friburgo entra en la Confederación de los cantones suizos.",
+    "text": "Fribourg joins the Confederation of the Swiss cantons."
+   }
+  ]
+ },
+ "Ciudad imperial de Schaffhausen": {
+  "conEnlace": [
+   "FED2HOH"
+  ],
+  "resumen": "Schaffhausen creció junto a las cataratas del Rin, donde las mercancías debían cambiar de barco. Fue ciudad imperial en el siglo XIII, dependió de los Habsburgo entre 1330 y 1415 y recuperó después su libertad. Desde 1454 fue aliada de los cantones suizos.",
+  "summary": "Schaffhausen grew beside the falls of the Rhine, where goods had to change boats. It was an imperial city in the 13th century, depended on the Habsburgs between 1330 and 1415 and then recovered its freedom. From 1454 it was an ally of the Swiss cantons.",
+  "historia": {
+   "origen": "La ciudad perteneció al monasterio de Todos los Santos y después a los Zähringen. Cuando estos se extinguieron en 1218, el emperador Federico II reclamó la protección del monasterio y el dominio de la ciudad.",
+   "gobierno": "El siglo XIII fue su mejor época. Los Habsburgo la recibieron en prenda en 1330 y la gobernaron durante 85 años. Dentro de sus muros, los artesanos se enfrentaron a los nobles y lograron en 1411 un gobierno de gremios.",
+   "desenlace": "El emperador Segismundo le devolvió la libertad en 1415, a cambio de dinero. Para defenderse de Austria, la ciudad se alió en 1454 con varios cantones suizos. Se hizo protestante en la década de 1520, y su fortaleza circular, el Munot, se levantó en ese mismo siglo."
+  },
+  "history": {
+   "origen": "The city belonged to the monastery of All Saints and later to the Zähringens. When they died out in 1218, the emperor Frederick II claimed the protection of the monastery and the rule of the city.",
+   "gobierno": "The 13th century was its best period. The Habsburgs received it as a pledge in 1330 and ruled it for 85 years. Within its walls, the craftsmen confronted the nobles and achieved a guild government in 1411.",
+   "desenlace": "The emperor Sigismund gave it back its freedom in 1415, in exchange for money. To defend itself from Austria, the city allied itself with several Swiss cantons in 1454. It became Protestant in the 1520s, and its circular fortress, the Munot, was built in that same century."
+  },
+  "evolucion": [
+   {
+    "anio": 1218,
+    "texto": "Se extinguen los Zähringen, y Federico II reclama la ciudad para el Imperio.",
+    "text": "The Zähringens die out, and Frederick II claims the city for the Empire."
+   },
+   {
+    "anio": 1330,
+    "texto": "Schaffhausen pasa a depender de los duques de Austria.",
+    "text": "Schaffhausen comes to depend on the dukes of Austria."
+   },
+   {
+    "anio": 1411,
+    "texto": "Los artesanos consiguen que los gremios gobiernen la ciudad.",
+    "text": "The craftsmen succeed in having the guilds govern the city."
+   },
+   {
+    "anio": 1415,
+    "texto": "Segismundo la reconoce de nuevo como ciudad imperial.",
+    "text": "Sigismund recognises it again as an imperial city."
+   },
+   {
+    "anio": 1454,
+    "texto": "La ciudad se alía con seis cantones suizos frente a Austria.",
+    "text": "The city allies itself with six Swiss cantons against Austria."
+   }
+  ]
+ },
+ "Schaffhausen · ciudad y abadía": {
+  "conEnlace": [
+   "FED2HOH"
+  ],
+  "resumen": "Antes de ser ciudad imperial, Schaffhausen fue un mercado que pertenecía a una abadía. El conde Eberardo de Nellenburg fundó el monasterio de Todos los Santos junto al Rin hacia 1050. Los monjes gobernaron el lugar hasta finales del siglo XII.",
+  "summary": "Before being an imperial city, Schaffhausen was a market that belonged to an abbey. Count Eberhard of Nellenburg founded the monastery of All Saints beside the Rhine around 1050. The monks ruled the place until the end of the 12th century.",
+  "historia": {
+   "origen": "El lugar aparece por primera vez en un documento de 1045. Estaba en un cruce de caminos, un poco por encima de las cataratas. El conde Eberardo fundó cerca del mercado un monasterio, que fue consagrado en 1064.",
+   "gobierno": "Hacia 1080, los condes de Nellenburg cedieron el mercado a los monjes. El monasterio se unió a la reforma de Hirsau, y su gran iglesia fue consagrada a principios del siglo XII. Todavía se conserva, con sus columnas y su claustro.",
+   "desenlace": "Los Zähringen recibieron la ciudad en feudo en 1197. Al extinguirse la familia en 1218, el emperador Federico II la reclamó. Los vecinos fueron ganando poder frente al abad, y Schaffhausen empezó a gobernarse como ciudad del Imperio."
+  },
+  "history": {
+   "origen": "The place appears for the first time in a document of 1045. It stood at a crossroads, a little above the falls. Count Eberhard founded a monastery near the market, which was consecrated in 1064.",
+   "gobierno": "Around 1080, the counts of Nellenburg gave the market to the monks. The monastery joined the reform of Hirsau, and its great church was consecrated at the beginning of the 12th century. It still survives, with its columns and its cloister.",
+   "desenlace": "The Zähringens received the town in fief in 1197. When the family died out in 1218, the emperor Frederick II claimed it. The townspeople gained power against the abbot, and Schaffhausen began to govern itself as a city of the Empire."
+  },
+  "evolucion": [
+   {
+    "anio": 1045,
+    "texto": "Schaffhausen aparece por primera vez en un documento, como mercado.",
+    "text": "Schaffhausen appears for the first time in a document, as a market."
+   },
+   {
+    "anio": 1064,
+    "texto": "Se consagra el monasterio de Todos los Santos, fundado por Eberardo de Nellenburg.",
+    "text": "The monastery of All Saints, founded by Eberhard of Nellenburg, is consecrated."
+   },
+   {
+    "anio": 1080,
+    "texto": "Los condes de Nellenburg ceden el mercado a los monjes.",
+    "text": "The counts of Nellenburg give the market to the monks."
+   },
+   {
+    "anio": 1197,
+    "texto": "Los duques de Zähringen reciben la ciudad como feudo.",
+    "text": "The dukes of Zähringen receive the town as a fief."
+   },
+   {
+    "anio": 1218,
+    "texto": "Federico II reclama la ciudad y la protección del monasterio.",
+    "text": "Frederick II claims the town and the protection of the monastery."
+   }
+  ]
+ },
+ "Landgraviato de Nellenburg": {
+  "sinEnlace": [
+   "Enrique IV",
+   "Henry IV"
+  ],
+  "resumen": "Los condes de Nellenburg tenían su castillo cerca de Stockach, al noroeste del lago de Constanza. En el siglo XI gobernaron también la comarca de Zúrich y fundaron Schaffhausen. El señorío pasó después a otros linajes.",
+  "summary": "The counts of Nellenburg had their castle near Stockach, north-west of Lake Constance. In the 11th century they also ruled the district of Zurich and founded Schaffhausen. The lordship later passed to other lineages.",
+  "historia": {
+   "origen": "La familia descendía de los condes de la comarca de Zúrich. Eberardo levantó el castillo de Nellenburg antes de 1050 y tomó de él su nombre. En ese tiempo fundó también el monasterio de Todos los Santos, en Schaffhausen.",
+   "gobierno": "Los hijos de Eberardo se vieron envueltos en las guerras del emperador Enrique IV. Uno murió en 1075 en la batalla del Unstrut. Otro, Udo, fue arzobispo de Tréveris y cayó en 1078 ante el castillo de Tubinga.",
+   "desenlace": "Burcardo fue el último hijo superviviente y cedió muchas tierras a los monjes de Schaffhausen. A comienzos del siglo XII, el nombre y el castillo pasaron a los condes de Veringen, que formaron una nueva familia de condes de Nellenburg."
+  },
+  "history": {
+   "origen": "The family descended from the counts of the district of Zurich. Eberhard built the castle of Nellenburg before 1050 and took his name from it. At that time he also founded the monastery of All Saints, in Schaffhausen.",
+   "gobierno": "Eberhard's sons were caught up in the wars of the emperor Henry IV. One died in 1075 at the battle of the Unstrut. Another, Udo, was archbishop of Trier and fell in 1078 before the castle of Tübingen.",
+   "desenlace": "Burkhard was the last surviving son and gave many lands to the monks of Schaffhausen. At the beginning of the 12th century, the name and the castle passed to the counts of Veringen, who formed a new family of counts of Nellenburg."
+  },
+  "evolucion": [
+   {
+    "anio": 1050,
+    "texto": "Eberardo de Nellenburg cambia unas tierras con Bertoldo de Zähringen.",
+    "text": "Eberhard of Nellenburg exchanges some lands with Berthold of Zähringen."
+   },
+   {
+    "anio": 1052,
+    "texto": "Los anales fechan en este año la fundación del monasterio de Schaffhausen.",
+    "text": "The annals date the foundation of the monastery of Schaffhausen to this year."
+   },
+   {
+    "anio": 1075,
+    "texto": "Un hijo del conde muere en la batalla del Unstrut, contra los sajones.",
+    "text": "A son of the count dies at the battle of the Unstrut, against the Saxons."
+   },
+   {
+    "anio": 1078,
+    "texto": "Udo de Nellenburg, arzobispo de Tréveris, muere ante el castillo de Tubinga.",
+    "text": "Udo of Nellenburg, archbishop of Trier, dies before the castle of Tübingen."
+   }
+  ]
+ },
+ "San Galo · ciudad y abadía": {
+  "resumen": "En San Galo convivieron dos gobiernos dentro de las mismas murallas: una abadía muy antigua, cuyo abad era príncipe del Imperio, y una ciudad de comerciantes que se había librado de ella. Los dos tuvieron alianzas distintas con los cantones suizos.",
+  "summary": "In Saint Gall two governments lived together within the same walls: a very old abbey, whose abbot was a prince of the Empire, and a city of merchants that had freed itself from it. The two had different alliances with the Swiss cantons.",
+  "historia": {
+   "origen": "La abadía dependió del obispo de Constanza hasta el siglo IX. Luis el Piadoso la tomó bajo su protección en 818, y en 854 quedó libre del todo. Alrededor creció un mercado, protegido por una muralla en el siglo X.",
+   "gobierno": "La ciudad aprovechó las guerras del abad Guillermo de Montfort con los Habsburgo para conseguir su primera carta de libertades, en 1291. En 1401 se unió a los campesinos de Appenzell contra la abadía, que fue derrotada dos veces.",
+   "desenlace": "El abad se puso después bajo la protección de cuatro cantones, y en 1468 compró el Toggenburgo. La ciudad se hizo protestante, y la abadía siguió católica. Los franceses acabaron con el principado en 1798, y el monasterio fue suprimido en 1805."
+  },
+  "history": {
+   "origen": "The abbey depended on the bishop of Constance until the 9th century. Louis the Pious took it under his protection in 818, and in 854 it became entirely free. A market grew around it, protected by a wall in the 10th century.",
+   "gobierno": "The city took advantage of the wars of Abbot William of Montfort with the Habsburgs to obtain its first charter of liberties, in 1291. In 1401 it joined the peasants of Appenzell against the abbey, which was defeated twice.",
+   "desenlace": "The abbot then placed himself under the protection of four cantons, and in 1468 he bought the Toggenburg. The city became Protestant, and the abbey remained Catholic. The French put an end to the principality in 1798, and the monastery was suppressed in 1805."
+  },
+  "evolucion": [
+   {
+    "anio": 818,
+    "texto": "Luis el Piadoso toma la abadía de San Galo bajo su protección.",
+    "text": "Louis the Pious takes the abbey of Saint Gall under his protection."
+   },
+   {
+    "anio": 1291,
+    "texto": "La ciudad consigue del abad su primera carta de libertades.",
+    "text": "The city obtains its first charter of liberties from the abbot."
+   },
+   {
+    "anio": 1403,
+    "texto": "Los campesinos de Appenzell derrotan al abad en Vögelinsegg.",
+    "text": "The peasants of Appenzell defeat the abbot at Vögelinsegg."
+   },
+   {
+    "anio": 1468,
+    "texto": "El príncipe abad compra el condado de Toggenburgo.",
+    "text": "The prince-abbot buys the county of Toggenburg."
+   },
+   {
+    "anio": 1489,
+    "texto": "Los vecinos atacan al abad, que quería llevar el monasterio a Rorschach.",
+    "text": "The townspeople attack the abbot, who wanted to move the monastery to Rorschach."
+   },
+   {
+    "anio": 1805,
+    "texto": "El gobierno del nuevo cantón suprime definitivamente la abadía.",
+    "text": "The government of the new canton suppresses the abbey for good."
+   }
+  ]
+ },
+ "Abadía de Disentis y señoríos del Alto Rin": {
+  "sinEnlace": [
+   "Enrique III",
+   "Henry III"
+  ],
+  "resumen": "Disentis es una abadía benedictina de los Grisones, donde nace el Rin y se juntan los caminos del Lucomagno y del Oberalp. Su abad fue príncipe del Imperio y uno de los fundadores de la Liga Gris. A su alrededor gobernaban pequeños señores y comunidades.",
+  "summary": "Disentis is a Benedictine abbey in the Grisons, where the Rhine rises and the roads of the Lukmanier and the Oberalp meet. Its abbot was a prince of the Empire and one of the founders of the Grey League. Small lords and communities ruled around it.",
+  "historia": {
+   "origen": "El primer documento seguro es el testamento del obispo Tello de Coira, de mediados del siglo VIII, que dejó muchas tierras al monasterio. De esa donación nació su dominio sobre el valle alto del Rin, llamado la Cadi, la casa de Dios.",
+   "gobierno": "Los emperadores querían tener abiertos los pasos hacia Italia y favorecieron a los monjes. Enrique III los hizo depender solo del Imperio en 1048. El abad tuvo rango de príncipe y acuñó moneda hasta el siglo XVIII.",
+   "desenlace": "En 1424, el abad Pedro de Pontaningen fundó la Liga Gris con los señores y las comunidades del valle. La abadía conservó así un puesto principal. Las tropas francesas la incendiaron en mayo de 1799, y ardieron la biblioteca y el archivo."
+  },
+  "history": {
+   "origen": "The first certain document is the will of Bishop Tello of Chur, from the middle of the 8th century, who left many lands to the monastery. From that gift came its rule over the upper Rhine valley, called the Cadi, the house of God.",
+   "gobierno": "The emperors wanted to keep the passes to Italy open and favoured the monks. Henry III made them depend only on the Empire in 1048. The abbot had the rank of prince and struck coins until the 18th century.",
+   "desenlace": "In 1424, Abbot Peter of Pontaningen founded the Grey League with the lords and communities of the valley. The abbey thus kept a leading position. French troops burned it down in May 1799, and the library and the archive were lost."
+  },
+  "evolucion": [
+   {
+    "anio": 1048,
+    "texto": "El emperador Enrique III concede a la abadía depender solo del Imperio.",
+    "text": "The emperor Henry III grants the abbey dependence on the Empire alone."
+   },
+   {
+    "anio": 1126,
+    "texto": "Lotario III confirma los privilegios de los monjes de Disentis.",
+    "text": "Lothair III confirms the privileges of the monks of Disentis."
+   },
+   {
+    "anio": 1424,
+    "texto": "El abad Pedro de Pontaningen participa en la fundación de la Liga Gris.",
+    "text": "The abbot takes part in the foundation of the Grey League."
+   },
+   {
+    "anio": 1712,
+    "texto": "Se termina la nueva iglesia barroca del monasterio.",
+    "text": "The new baroque church of the monastery is completed."
+   },
+   {
+    "anio": 1799,
+    "texto": "Los soldados franceses incendian el monasterio y el pueblo.",
+    "text": "French soldiers burn down the monastery and the village."
+   }
+  ]
+ },
+ "Señoríos del Pays de Vaud": {
+  "sinEnlace": [
+   "Rodolfo III",
+   "Rudolf III"
+  ],
+  "resumen": "Vaud es la tierra que se extiende entre el lago Lemán y el Jura. Durante la Edad Media se repartió entre el obispo de Lausana y muchos señores que se consideraban independientes. La casa de Saboya la fue reuniendo desde el siglo XIII, y Berna la conquistó en 1536.",
+  "summary": "Vaud is the land that lies between Lake Geneva and the Jura. During the Middle Ages it was divided between the bishop of Lausanne and many lords who considered themselves independent. The house of Savoy gathered it together from the 13th century, and Bern conquered it in 1536.",
+  "historia": {
+   "origen": "La región formó parte del reino de Borgoña. En 1011, el rey Rodolfo III cedió sus derechos de conde al obispo de Lausana. Desde 1032 perteneció al Imperio, pero los emperadores apenas intervenían en ella.",
+   "gobierno": "El obispo era el personaje principal, aunque con derechos limitados. Había señoríos en manos de nobles y de monasterios. Pedro II de Saboya, llamado el Pequeño Carlomagno, fue sometiendo a casi todos durante el siglo XIII.",
+   "desenlace": "Los berneses ocuparon Vaud durante las guerras de Borgoña y tuvieron que devolverlo. En enero de 1536 declararon la guerra al duque Carlos de Saboya y lo tomaron casi sin luchar. Vaud fue protestante y dependió de Berna hasta 1798."
+  },
+  "history": {
+   "origen": "The region was part of the kingdom of Burgundy. In 1011, King Rudolf III gave his rights as count to the bishop of Lausanne. From 1032 it belonged to the Empire, but the emperors hardly intervened in it.",
+   "gobierno": "The bishop was the leading figure, although with limited rights. There were lordships in the hands of nobles and monasteries. Peter II of Savoy, called the Little Charlemagne, gradually subdued almost all of them during the 13th century.",
+   "desenlace": "The Bernese occupied Vaud during the Burgundian Wars and had to give it back. In January 1536 they declared war on Duke Charles of Savoy and took it almost without fighting. Vaud was Protestant and depended on Bern until 1798."
+  },
+  "evolucion": [
+   {
+    "anio": 1011,
+    "texto": "El rey Rodolfo III cede el condado de Vaud al obispo de Lausana.",
+    "text": "King Rudolf III gives the county of Vaud to the bishop of Lausanne."
+   },
+   {
+    "anio": 1032,
+    "texto": "El reino de Borgoña, con Vaud, pasa a los emperadores alemanes.",
+    "text": "The kingdom of Burgundy, with Vaud, passes to the German emperors."
+   },
+   {
+    "anio": 1475,
+    "texto": "Los berneses ocupan Vaud durante la guerra contra Carlos el Temerario.",
+    "text": "The Bernese occupy Vaud during the war against Charles the Bold."
+   },
+   {
+    "anio": 1536,
+    "texto": "Berna conquista Vaud y las tierras del obispo de Lausana.",
+    "text": "Bern conquers Vaud and the lands of the bishop of Lausanne."
+   },
+   {
+    "anio": 1798,
+    "texto": "Vaud se declara independiente de Berna con apoyo de Francia.",
+    "text": "Vaud declares itself independent of Bern with the support of France."
+   }
+  ]
+ },
+ "Señorío de Säckingen en Glaris": {
+  "resumen": "El valle de Glaris, en los Alpes suizos, perteneció durante siglos a la abadía de monjas de Säckingen, a orillas del Rin. Los Habsburgo administraban el valle en su nombre. Los habitantes se unieron a los suizos en 1352 y compraron su libertad en 1395.",
+  "summary": "The valley of Glarus, in the Swiss Alps, belonged for centuries to the abbey of nuns of Säckingen, on the banks of the Rhine. The Habsburgs administered the valley in its name. The inhabitants joined the Swiss in 1352 and bought their freedom in 1395.",
+  "historia": {
+   "origen": "Las monjas de Säckingen eran dueñas de las tierras y cobraban un censo cada año. En el valle vivían pastores y campesinos que resolvían juntos muchos de sus asuntos. Un administrador representaba a la abadesa.",
+   "gobierno": "Los Habsburgo tenían ya la protección del valle en nombre del Imperio. En 1288 consiguieron también el puesto de administradores de la abadía, y con los dos cargos se hicieron señores de Glaris. Los vecinos temieron perder sus costumbres.",
+   "desenlace": "Glaris entró en la Confederación en junio de 1352, en condiciones peores que los demás. Los Habsburgo intentaron recuperarlo y fueron vencidos en Näfels en abril de 1388. Siete años después, los vecinos dejaron de pagar a las monjas a cambio de una suma."
+  },
+  "history": {
+   "origen": "The nuns of Säckingen owned the land and collected a rent each year. In the valley lived shepherds and peasants who settled many of their affairs together. An administrator represented the abbess.",
+   "gobierno": "The Habsburgs already held the protection of the valley in the name of the Empire. In 1288 they also obtained the post of administrators of the abbey, and with the two offices they became lords of Glarus. The inhabitants feared losing their customs.",
+   "desenlace": "Glarus joined the Confederation in June 1352, on worse terms than the others. The Habsburgs tried to recover it and were defeated at Näfels in April 1388. Seven years later, the inhabitants stopped paying the nuns in exchange for a sum of money."
+  },
+  "evolucion": [
+   {
+    "anio": 1288,
+    "texto": "Los Habsburgo se hacen administradores de la abadía en el valle.",
+    "text": "The Habsburgs become administrators of the abbey in the valley."
+   },
+   {
+    "anio": 1352,
+    "texto": "Glaris se alía con Zúrich y con los cantones de los bosques.",
+    "text": "Glarus allies itself with Zurich and with the forest cantons."
+   },
+   {
+    "anio": 1388,
+    "texto": "Los hombres de Glaris derrotan al ejército de los Habsburgo en Näfels.",
+    "text": "The men of Glarus defeat the army of the Habsburgs at Näfels."
+   },
+   {
+    "anio": 1395,
+    "texto": "Los vecinos se libran de los censos que pagaban a la abadía.",
+    "text": "The inhabitants free themselves from the rents they paid to the abbey."
+   }
+  ]
+ },
+ "Jurisdicciones de Mulhouse": {
+  "conEnlace": [
+   "ROD1HAB"
+  ],
+  "resumen": "Mulhouse, en el sur de Alsacia, fue una ciudad libre rodeada de tierras de los Habsburgo. Se alió con los suizos para protegerse y fue protestante desde el siglo XVI. Se unió a Francia por decisión propia en 1798, cuando ya vivía de sus telas de algodón.",
+  "summary": "Mulhouse, in the south of Alsace, was a free city surrounded by lands of the Habsburgs. It allied itself with the Swiss for protection and was Protestant from the 16th century. It joined France by its own decision in 1798, when it was already living on its cotton cloth.",
+  "historia": {
+   "origen": "El lugar aparece en el siglo VIII como propiedad de una abadía de Estrasburgo. Más tarde fue del obispo de esa ciudad. En 1261 lo conquistó Rodolfo de Habsburgo, que lo declaró ciudad imperial cuando llegó a ser rey, en 1273.",
+   "gobierno": "El rey Adolfo de Nassau dio a Mulhouse en 1293 la carta que fijaba sus libertades. La ciudad se gobernó desde entonces sola. Para resistir a los nobles vecinos, se alió con Berna y Soleura en 1466, y con los trece cantones en 1515.",
+   "desenlace": "La alianza con los suizos la dejó fuera de Francia cuando esta ocupó Alsacia en el siglo XVII. En 1746 se instaló allí la primera industria del algodón. Rodeada por las aduanas francesas, la ciudad pidió entrar en la República en 1798."
+  },
+  "history": {
+   "origen": "The place appears in the 8th century as the property of an abbey in Strasbourg. Later it belonged to the bishop of that city. In 1261 it was conquered by Rudolf of Habsburg, who declared it an imperial city when he became king, in 1273.",
+   "gobierno": "King Adolf of Nassau gave Mulhouse the charter that fixed its liberties in 1293. From then on the city governed itself. To resist the neighbouring nobles, it allied itself with Bern and Solothurn in 1466, and with the thirteen cantons in 1515.",
+   "desenlace": "The alliance with the Swiss left it outside France when the latter occupied Alsace in the 17th century. In 1746 the first cotton industry was set up there. Surrounded by the French customs, the city asked to join the Republic in 1798."
+  },
+  "evolucion": [
+   {
+    "anio": 1261,
+    "texto": "Rodolfo de Habsburgo conquista Mulhouse al obispo de Estrasburgo.",
+    "text": "Rudolf of Habsburg conquers Mulhouse from the bishop of Strasbourg."
+   },
+   {
+    "anio": 1293,
+    "texto": "Adolfo de Nassau concede a la ciudad su carta de libertades.",
+    "text": "Adolf of Nassau grants the city its charter of liberties."
+   },
+   {
+    "anio": 1466,
+    "texto": "Mulhouse firma una alianza con las ciudades suizas de Berna y Soleura.",
+    "text": "Mulhouse signs an alliance with Bern and Solothurn."
+   },
+   {
+    "anio": 1515,
+    "texto": "La ciudad se alía con los trece cantones de la Confederación.",
+    "text": "The city allies itself with the thirteen cantons of the Confederation."
+   },
+   {
+    "anio": 1528,
+    "texto": "Mulhouse adopta oficialmente la Reforma protestante.",
+    "text": "Mulhouse officially adopts the Protestant Reformation."
+   },
+   {
+    "anio": 1798,
+    "texto": "La ciudad se incorpora voluntariamente a la República francesa.",
+    "text": "The city voluntarily joins the French Republic."
+   }
+  ]
+ },
+ "Sarrebruck": {
+  "sinEnlace": [
+   "Juan I",
+   "John I",
+   "Juan II",
+   "John II",
+   "Enrique IV",
+   "Henry IV"
+  ],
+  "resumen": "Sarrebruck, a orillas del Sarre, fue un condado que dependía de los obispos de Metz. Lo gobernaron condes propios desde 1080, después los señores de Commercy y, desde 1381, una rama de los Nassau. La Revolución francesa acabó con él.",
+  "summary": "Saarbrücken, on the banks of the Saar, was a county that depended on the bishops of Metz. It was ruled by its own counts from 1080, then by the lords of Commercy and, from 1381, by a branch of the Nassaus. The French Revolution put an end to it.",
+  "historia": {
+   "origen": "El castillo aparece en 999 como propiedad del obispo de Metz. En 1080, el rey Enrique IV favoreció al conde Sigeberto, y su familia recibió el lugar en feudo. De ella salieron también los condes de Zweibrücken y los de Leiningen.",
+   "gobierno": "El conde Simón III solo dejó hijas. La menor, Matilde, llevó el condado a la familia de Commercy en la segunda mitad del siglo XIII. Juan I dio derechos de ciudad a Sarrebruck y a su vecina Sankt Johann en 1321.",
+   "desenlace": "Juan II murió hacia 1381, y su nieto de la casa de Nassau heredó el condado. Los Nassau introdujeron la Reforma en 1574. La ciudad fue ocupada en 1635, durante la guerra de los Treinta Años, y saqueada por los franceses en 1793."
+  },
+  "history": {
+   "origen": "The castle appears in 999 as the property of the bishop of Metz. In 1080, King Henry IV favoured Count Sigebert, and his family received the place in fief. The counts of Zweibrücken and those of Leiningen also came from it.",
+   "gobierno": "Count Simon III left only daughters. The youngest, Matilda, brought the county to the family of Commercy in the second half of the 13th century. John I gave town rights to Saarbrücken and to its neighbour Sankt Johann in 1321.",
+   "desenlace": "John II died around 1381, and his grandson of the house of Nassau inherited the county. The Nassaus introduced the Reformation in 1574. The town was occupied in 1635, during the Thirty Years' War, and sacked by the French in 1793."
+  },
+  "evolucion": [
+   {
+    "anio": 999,
+    "texto": "El castillo de Sarrebruck pasa a manos del obispo de Metz.",
+    "text": "The castle of Saarbrücken passes into the hands of the bishop of Metz."
+   },
+   {
+    "anio": 1080,
+    "texto": "El conde Sigeberto recibe tierras del rey Enrique IV en la región.",
+    "text": "Count Sigebert receives lands in the region from King Henry IV."
+   },
+   {
+    "anio": 1321,
+    "texto": "Juan I concede derechos de ciudad a Sarrebruck y a Sankt Johann.",
+    "text": "John I grants town rights to Saarbrücken and to Sankt Johann."
+   },
+   {
+    "anio": 1381,
+    "texto": "Los condes de Nassau heredan el condado de Sarrebruck.",
+    "text": "The counts of Nassau inherit the county of Saarbrücken."
+   },
+   {
+    "anio": 1574,
+    "texto": "Los condes de Nassau introducen la Reforma protestante en el condado.",
+    "text": "The Protestant Reformation is introduced in the county."
+   },
+   {
+    "anio": 1793,
+    "texto": "El ejército revolucionario francés saquea la ciudad de Sarrebruck.",
+    "text": "The French revolutionary army sacks the town."
+   }
+  ]
+ },
+ "Señorío de Chambéry": {
+  "resumen": "Chambéry, entre dos macizos de los Alpes, perteneció a una familia de vizcondes hasta que los condes de Saboya la compraron en 1232. Fue la capital de sus Estados durante más de tres siglos, hasta que la corte se marchó a Turín.",
+  "summary": "Chambéry, between two massifs of the Alps, belonged to a family of viscounts until the counts of Savoy bought it in 1232. It was the capital of their states for more than three centuries, until the court left for Turin.",
+  "historia": {
+   "origen": "En 1015, Rodolfo III, el último rey de Borgoña, regaló estas tierras a su mujer, Ermengarda. Pasaron después a los vizcondes de Saboya, que tomaron el nombre de Chambéry. Hacia 1120, Berlión I se reconoció vasallo del conde Amadeo III.",
+   "gobierno": "Berlión II fundó en 1160 un pueblo nuevo al pie del castillo. Los condes de Saboya necesitaban una residencia en el camino hacia Italia. En 1232, Berlión III vendió la villa nueva al conde Tomás, y Amadeo V compró el resto en 1288.",
+   "desenlace": "Los condes, y después duques, reunieron las dos partes y pusieron allí su capital. Francisco I de Francia la ocupó en 1536. Manuel Filiberto la recuperó en 1559 y se llevó la corte a Turín poco después. Chambéry es francesa desde 1860."
+  },
+  "history": {
+   "origen": "In 1015, Rudolf III, the last king of Burgundy, gave these lands to his wife, Ermengarde. They later passed to the viscounts of Savoy, who took the name of Chambéry. Around 1120, Berlion I acknowledged himself a vassal of Count Amadeus III.",
+   "gobierno": "Berlion II founded a new town at the foot of the castle in 1160. The counts of Savoy needed a residence on the road to Italy. In 1232, Berlion III sold the new town to Count Thomas, and Amadeus V bought the rest in 1288.",
+   "desenlace": "The counts, and later dukes, brought the two parts together and set up their capital there. Francis I of France occupied it in 1536. Emmanuel Philibert recovered it in 1559 and took the court to Turin soon after. Chambéry has been French since 1860."
+  },
+  "evolucion": [
+   {
+    "anio": 1015,
+    "texto": "El rey Rodolfo III de Borgoña da Chambéry a su mujer, Ermengarda.",
+    "text": "King Rudolf III of Burgundy gives Chambéry to his wife, Ermengarde."
+   },
+   {
+    "anio": 1160,
+    "texto": "El señor Berlión II funda la villa nueva de Chambéry al pie del castillo.",
+    "text": "The lord Berlion II founds the new town of Chambéry."
+   },
+   {
+    "anio": 1232,
+    "texto": "Berlión III vende la villa nueva al conde Tomás de Saboya.",
+    "text": "Berlion III gives up the town to Count Thomas of Savoy."
+   },
+   {
+    "anio": 1288,
+    "texto": "Amadeo V de Saboya compra la parte antigua de Chambéry.",
+    "text": "Amadeus V of Savoy buys the old part of Chambéry."
+   },
+   {
+    "anio": 1560,
+    "texto": "Manuel Filiberto traslada la capital de Chambéry a Turín.",
+    "text": "Emmanuel Philibert moves the capital from Chambéry to Turin."
+   }
+  ]
+ },
+ "Señorío de Iglesias": {
+  "resumen": "Iglesias, en el suroeste de Cerdeña, creció gracias a sus minas de plata. La gobernaron los condes de Donoratico, de la familia pisana Della Gherardesca, y después la ciudad de Pisa. En 1324 fue la primera gran conquista de los aragoneses en la isla.",
+  "summary": "Iglesias, in the south-west of Sardinia, grew thanks to its silver mines. It was ruled by the counts of Donoratico, of the Pisan family Della Gherardesca, and later by the city of Pisa. In 1324 it was the first great conquest of the Aragonese on the island.",
+  "historia": {
+   "origen": "Cuando se deshizo el juzgado de Cagliari, a mediados del siglo XIII, los nobles pisanos se repartieron sus tierras. Los Della Gherardesca recibieron el suroeste. Dejaron que Iglesias se organizara como las ciudades de Toscana, con estatutos propios.",
+   "gobierno": "El conde Ugolino, señor de la ciudad, murió preso en Pisa. Sus hijos Güelfo y Lotto hicieron de Iglesias el centro de su resistencia contra los pisanos. Fueron vencidos en 1302, y la ciudad pasó a depender directamente de Pisa.",
+   "desenlace": "El infante Alfonso de Aragón la sitió durante más de seis meses y la tomó en febrero de 1324. Los jueces de Arborea se la disputaron después a la corona durante décadas. A principios del siglo XV quedó en manos de los aragoneses."
+  },
+  "history": {
+   "origen": "When the judicate of Cagliari broke up, in the middle of the 13th century, the Pisan nobles divided its lands. The Della Gherardesca received the south-west. They let Iglesias organise itself like the cities of Tuscany, with its own statutes.",
+   "gobierno": "Count Ugolino, lord of the city, died a prisoner in Pisa. His sons Guelfo and Lotto made Iglesias the centre of their resistance against the Pisans. They were defeated in 1302, and the city came to depend directly on Pisa.",
+   "desenlace": "The infante Alfonso of Aragon besieged it for more than six months and took it in February 1324. The judges of Arborea later disputed it with the crown for decades. At the beginning of the 15th century it remained in the hands of the Aragonese."
+  },
+  "evolucion": [
+   {
+    "anio": 1258,
+    "texto": "Pisa y sus aliados se reparten las tierras del juzgado de Cagliari.",
+    "text": "Pisa and its allies divide the lands of the judicate of Cagliari."
+   },
+   {
+    "anio": 1285,
+    "texto": "Empiezan las obras de la catedral, bajo el gobierno del conde Ugolino.",
+    "text": "Work begins on the cathedral, under the rule of Count Ugolino."
+   },
+   {
+    "anio": 1302,
+    "texto": "Los hijos de Ugolino son vencidos, y la ciudad pasa a Pisa.",
+    "text": "Ugolino's sons are defeated, and the city passes to Pisa."
+   },
+   {
+    "anio": 1324,
+    "texto": "Alfonso de Aragón conquista Iglesias tras un largo asedio.",
+    "text": "Alfonso of Aragon conquers Iglesias after a long siege."
+   },
+   {
+    "anio": 1355,
+    "texto": "Mariano IV de Arborea ocupa la ciudad por primera vez.",
+    "text": "Mariano IV of Arborea occupies the city for the first time."
+   }
+  ]
+ },
+ "Señorío de Bosa y Osilo": {
+  "sinEnlace": [
+   "Torres"
+  ],
+  "resumen": "Bosa, junto al río Temo, y Osilo, cerca de Sácer, eran dos castillos del noroeste de Cerdeña. Pertenecieron a los Malaspina, unos marqueses del norte de Italia. Bosa pasó a los jueces de Arborea en 1308, y ambos castillos acabaron en manos de la corona de Aragón.",
+  "summary": "Bosa, beside the river Temo, and Osilo, near Sassari, were two castles in the north-west of Sardinia. They belonged to the Malaspinas, marquises from northern Italy. Bosa passed to the judges of Arborea in 1308, and both castles ended up in the hands of the crown of Aragon.",
+  "historia": {
+   "origen": "Los Malaspina llegaron a la isla desde la Lunigiana, junto con otras familias de Génova y de Pisa. Entraron en tierras del juzgado de Torres. En Bosa, los vecinos tenían ya en 1230 un gobierno propio, y la ciudad era sede de un obispo.",
+   "gobierno": "Al desaparecer el juzgado de Torres, los Malaspina gobernaron sus castillos sin depender de nadie. Desde el de Bosa dominaban el río y el puerto. En 1308 perdieron la ciudad, que pasó a los jueces de Arborea.",
+   "desenlace": "Los aragoneses desembarcaron en 1323, y los de Arborea conservaron Bosa como aliados suyos. En 1354, Mariano IV usó el castillo en su guerra contra el rey. La corona recuperó la ciudad más tarde, y en 1559 la libró de sus señores feudales."
+  },
+  "history": {
+   "origen": "The Malaspinas came to the island from the Lunigiana, together with other families from Genoa and Pisa. They entered lands of the judicate of Torres. In Bosa, the townspeople already had their own government in 1230, and the town was the seat of a bishop.",
+   "gobierno": "When the judicate of Torres disappeared, the Malaspinas ruled their castles without depending on anyone. From that of Bosa they dominated the river and the harbour. In 1308 they lost the town, which passed to the judges of Arborea.",
+   "desenlace": "The Aragonese landed in 1323, and those of Arborea kept Bosa as their allies. In 1354, Mariano IV used the castle in his war against the king. The crown later recovered the town, and in 1559 it freed it from its feudal lords."
+  },
+  "evolucion": [
+   {
+    "anio": 1230,
+    "texto": "Bosa aparece ya organizada como ciudad con gobierno propio.",
+    "text": "Bosa already appears organised as a town with its own government."
+   },
+   {
+    "anio": 1308,
+    "texto": "Los jueces de Arborea se hacen señores de la ciudad de Bosa.",
+    "text": "The judges of Arborea become lords of the town of Bosa."
+   },
+   {
+    "anio": 1354,
+    "texto": "Mariano IV de Arborea se hace fuerte en Bosa contra el rey de Aragón.",
+    "text": "Mariano IV of Arborea makes a stand at Bosa against the king of Aragon."
+   },
+   {
+    "anio": 1559,
+    "texto": "La corona rescata Bosa, que estaba en manos de señores feudales.",
+    "text": "The crown redeems Bosa, which was in the hands of feudal lords."
+   },
+   {
+    "anio": 1629,
+    "texto": "La comarca de la Planargia se separa de Bosa como feudo.",
+    "text": "The district of the Planargia is separated from Bosa as a fief."
+   }
+  ]
+ },
+ "Emirato de Amasya": {
+  "sinEnlace": [
+   "Masud",
+   "Mustafá",
+   "Mustafa"
+  ],
+  "resumen": "Amasya es una ciudad del norte de Anatolia, encajada entre montañas junto a un río. La gobernaron los Danishméndidas, los selyúcidas y, desde mediados del siglo XIII, varios príncipes turcos independientes. Los otomanos la ocuparon a finales del XIV.",
+  "summary": "Amasya is a city in northern Anatolia, wedged between mountains beside a river. It was ruled by the Danishmendids, the Seljuks and, from the middle of the 13th century, by several independent Turkish princes. The Ottomans occupied it at the end of the 14th.",
+  "historia": {
+   "origen": "Ahmed Danishmend, señor de Sivas y de Malatya, conquistó la ciudad a los bizantinos en el siglo XI. Su familia la gobernó durante más de medio siglo. Hacia 1143, el sultán selyúcida Masud se apoderó de todas sus tierras.",
+   "gobierno": "Los mongoles vencieron a los selyúcidas en 1243, y el poder de los sultanes se deshizo. Desde entonces, Amasya tuvo a ratos señores propios. A ellos y a los selyúcidas se deben varias mezquitas que aún se conservan.",
+   "desenlace": "Los otomanos tomaron la ciudad en 1397, según la fecha más citada. Fue después una capital de provincia gobernada por príncipes herederos. En 1472, el príncipe Mustafá, hijo de Mehmed II, la defendió frente a Uzun Hasán."
+  },
+  "history": {
+   "origen": "Ahmed Danishmend, lord of Sivas and Malatya, conquered the city from the Byzantines in the 11th century. His family ruled it for more than half a century. Around 1143, the Seljuk sultan Masud seized all their lands.",
+   "gobierno": "The Mongols defeated the Seljuks in 1243, and the power of the sultans broke up. From then on, Amasya at times had lords of its own. Several mosques that still survive are due to them and to the Seljuks.",
+   "desenlace": "The Ottomans took the city in 1397, according to the most quoted date. It was later a provincial capital governed by princes of the dynasty. In 1472, Prince Mustafa, a son of Mehmed II, defended it against Uzun Hasan."
+  },
+  "evolucion": [
+   {
+    "anio": 1075,
+    "texto": "Ahmed Danishmend conquista Amasya, según la tradición.",
+    "text": "Ahmed Danishmend conquers Amasya, according to tradition."
+   },
+   {
+    "anio": 1143,
+    "texto": "El sultán Masud ocupa las tierras de los Danishméndidas por estos años.",
+    "text": "Sultan Masud occupies the lands of the Danishmendids around this time."
+   },
+   {
+    "anio": 1245,
+    "texto": "Empieza una época de príncipes turcos independientes en la ciudad.",
+    "text": "A period of independent Turkish princes begins in the city."
+   },
+   {
+    "anio": 1397,
+    "texto": "Los otomanos se apoderan de Amasya y de su comarca.",
+    "text": "The Ottomans seize Amasya and its district."
+   },
+   {
+    "anio": 1472,
+    "texto": "El príncipe Mustafá defiende la ciudad frente a Uzun Hasán.",
+    "text": "Prince Mustafa defends the city against Uzun Hasan."
+   }
+  ]
+ },
+ "Beylicato de Ramazan": {
+  "sinEnlace": [
+   "León",
+   "Leo"
+  ],
+  "resumen": "Los Ramazan fueron una familia turcomana que gobernó Adana y la llanura de Cilicia, junto al Mediterráneo. Ocuparon en el siglo XIV las tierras del reino armenio. Los otomanos las conquistaron en 1516, pero dejaron allí a la familia como gobernadora.",
+  "summary": "The Ramazans were a Turkoman family that ruled Adana and the plain of Cilicia, beside the Mediterranean. In the 14th century they occupied the lands of the Armenian kingdom. The Ottomans conquered them in 1516 but left the family there as governors.",
+  "historia": {
+   "origen": "Adana había sido una de las ciudades principales del reino armenio de Cilicia, fundado por León a finales del siglo XII. Los mamelucos de Egipto lo atacaron una y otra vez. Con ellos llegaron tribus turcomanas, que se instalaron en la llanura.",
+   "gobierno": "La familia de Ramazan se afirmó en Adana durante el siglo XIV. Gobernaba entre dos potencias mayores: los mamelucos, que dominaban Siria, y los otomanos, que avanzaban desde el oeste. Sus tierras guardaban el paso entre Anatolia y Siria.",
+   "desenlace": "El sultán Selim I pasó por Cilicia en 1516, camino de la guerra contra los mamelucos, y se quedó con la región. Los Ramazan conservaron durante mucho tiempo autoridad y riqueza en Adana, ya al servicio de los otomanos."
+  },
+  "history": {
+   "origen": "Adana had been one of the main cities of the Armenian kingdom of Cilicia, founded by Leo at the end of the 12th century. The Mamluks of Egypt attacked it again and again. With them came Turkoman tribes, which settled in the plain.",
+   "gobierno": "The Ramazan family established itself in Adana during the 14th century. It ruled between two greater powers: the Mamluks, who dominated Syria, and the Ottomans, who were advancing from the west. Its lands guarded the passage between Anatolia and Syria.",
+   "desenlace": "Sultan Selim I passed through Cilicia in 1516, on his way to the war against the Mamluks, and took over the region. The Ramazans kept authority and wealth in Adana for a long time, now in the service of the Ottomans."
+  },
+  "evolucion": [
+   {
+    "anio": 1187,
+    "texto": "León gobierna Cilicia y prepara el reino armenio, con Adana y Mamistra.",
+    "text": "Leo rules Cilicia and prepares the Armenian kingdom, with Adana and Mamistra."
+   },
+   {
+    "anio": 1375,
+    "texto": "Los mamelucos acaban con el reino armenio de Cilicia.",
+    "text": "The Mamluks put an end to the Armenian kingdom of Cilicia."
+   },
+   {
+    "anio": 1380,
+    "texto": "La familia de Ramazan gobierna ya Adana y su llanura por estos años.",
+    "text": "The Ramazan family already rules Adana and its plain around this time."
+   },
+   {
+    "anio": 1516,
+    "texto": "Los otomanos conquistan Adana durante la campaña contra los mamelucos.",
+    "text": "The Ottomans conquer Adana during the campaign against the Mamluks."
+   }
+  ]
+ },
+ "Torón": {
+  "sinEnlace": [
+   "Isabel",
+   "Isabella"
+  ],
+  "conEnlace": [
+   "SALADIN",
+   "HUMPHREY4TORON"
+  ],
+  "resumen": "Torón, hoy Tibnin, en el sur del Líbano, fue un castillo de los cruzados que vigilaba el camino entre Tiro y Damasco. Cuatro señores llamados Hunfredo lo gobernaron seguidos. El segundo mandó los ejércitos del reino de Jerusalén como condestable.",
+  "summary": "Toron, today Tibnin, in the south of Lebanon, was a crusader castle that watched over the road between Tyre and Damascus. Four lords called Humphrey ruled it in succession. The second commanded the armies of the kingdom of Jerusalem as constable.",
+  "historia": {
+   "origen": "El castillo se levantó en 1105, cuando Tiro era todavía musulmana, para cercar la ciudad por tierra. Poco después lo recibió Hunfredo I, que aparece entre los barones del reino de Jerusalén hasta 1128.",
+   "gobierno": "Su hijo Hunfredo II fue nombrado condestable por Balduino III en 1152. Fue uno de los hombres más respetados del reino. En abril de 1179 murió en el castillo de Hunin, herido en un combate en el que protegió al joven rey.",
+   "desenlace": "Hunfredo IV, su nieto, se casó con Isabel, hija del rey Amalrico. En 1186, los barones quisieron hacerlo rey, pero él se sometió a Sibila. Saladino tomó Torón al año siguiente. Isabel de Torón, la hermana de Hunfredo, llevó los derechos a los príncipes de Armenia."
+  },
+  "history": {
+   "origen": "The castle was built in 1105, when Tyre was still Muslim, to hem in the city by land. Shortly afterwards it was received by Humphrey I, who appears among the barons of the kingdom of Jerusalem until 1128.",
+   "gobierno": "His son Humphrey II was made constable by Baldwin III in 1152. He was one of the most respected men in the kingdom. In April 1179 he died in the castle of Hunin, wounded in a fight in which he protected the young king.",
+   "desenlace": "Humphrey IV, his grandson, married Isabella, a daughter of King Amalric. In 1186, the barons wanted to make him king, but he submitted to Sibylla. Saladin took Toron the following year. Isabella of Toron, Humphrey's sister, brought the rights to the princes of Armenia."
+  },
+  "evolucion": [
+   {
+    "anio": 1105,
+    "texto": "Los cruzados construyen el castillo de Torón para cercar Tiro por tierra.",
+    "text": "The crusaders build the castle of Toron facing Tyre."
+   },
+   {
+    "anio": 1152,
+    "texto": "Balduino III nombra condestable a Hunfredo II de Torón.",
+    "text": "Baldwin III makes Humphrey II of Toron constable."
+   },
+   {
+    "anio": 1179,
+    "texto": "Hunfredo II muere de sus heridas en el castillo de Hunin.",
+    "text": "Humphrey II dies of his wounds in the castle of Hunin."
+   },
+   {
+    "anio": 1186,
+    "texto": "Hunfredo IV rechaza la corona que le ofrecen los barones.",
+    "text": "Humphrey IV refuses the crown that the barons offer him."
+   },
+   {
+    "anio": 1187,
+    "texto": "Saladino conquista Torón pocas semanas después de su victoria en Hattin.",
+    "text": "Saladin conquers Toron after his victory at Hattin."
+   }
+  ]
+ },
+ "Señorío genovés de Lesbos": {
+  "sinEnlace": [
+   "Francisco I",
+   "Francesco I",
+   "Francisco II",
+   "Francesco II"
+  ],
+  "resumen": "Lesbos perteneció durante un siglo a los Gattilusio, una familia de Génova. Francisco la recibió en 1355 por ayudar al emperador Juan V a recuperar Constantinopla. Sus descendientes se casaron con príncipes griegos y serbios, hasta la conquista otomana de 1462.",
+  "summary": "Lesbos belonged for a century to the Gattilusio, a family from Genoa. Francesco received it in 1355 for helping the emperor John V to recover Constantinople. His descendants married Greek and Serbian princes, until the Ottoman conquest of 1462.",
+  "historia": {
+   "origen": "Francisco Gattilusio era un aventurero genovés. Encontró en la isla de Ténedos al emperador Juan V, expulsado por Juan Cantacuzeno, y lo ayudó a volver al trono. Recibió a cambio la mano de María, hermana del emperador, y la isla como dote.",
+   "gobierno": "Francisco I murió con dos de sus hijos en el terremoto de agosto de 1384. Heredó otro hijo, Giacopo, que tomó el nombre de Francisco II. Sus hijas se casaron con el emperador Juan VII y con Esteban Lazarević, déspota de Serbia.",
+   "desenlace": "Dorino pagaba ya tributo al sultán cuando murió en 1455. Su hijo Nicolás mató a su hermano Domenico en 1458 y ocupó su lugar. Cuatro años después, Mehmed II desembarcó en la isla, la conquistó e hizo morir a Nicolás."
+  },
+  "history": {
+   "origen": "Francesco Gattilusio was a Genoese adventurer. On the island of Tenedos he found the emperor John V, expelled by John Kantakouzenos, and helped him to return to the throne. In exchange he received the hand of Maria, the emperor's sister, and the island as her dowry.",
+   "gobierno": "Francesco I died with two of his sons in the earthquake of August 1384. Another son, Giacopo, inherited and took the name of Francesco II. His daughters married the emperor John VII and Stefan Lazarević, despot of Serbia.",
+   "desenlace": "Dorino was already paying tribute to the sultan when he died in 1455. His son Niccolò killed his brother Domenico in 1458 and took his place. Four years later, Mehmed II landed on the island, conquered it and had Niccolò put to death."
+  },
+  "evolucion": [
+   {
+    "anio": 1355,
+    "texto": "Francisco Gattilusio recibe Lesbos del emperador Juan V.",
+    "text": "Francesco Gattilusio receives Lesbos from the emperor John V."
+   },
+   {
+    "anio": 1384,
+    "texto": "Un terremoto mata a Francisco I y a dos de sus hijos.",
+    "text": "An earthquake kills Francesco I and two of his sons."
+   },
+   {
+    "anio": 1404,
+    "texto": "Muere Francisco II en un accidente, y le sucede su hijo Giacopo.",
+    "text": "Francesco II dies, and his son Giacopo succeeds him."
+   },
+   {
+    "anio": 1455,
+    "texto": "Muere Dorino, y su hijo Domenico hereda la isla y el tributo al sultán.",
+    "text": "Dorino dies, and his son Domenico inherits the island."
+   },
+   {
+    "anio": 1462,
+    "texto": "Mehmed II conquista Lesbos y acaba con el gobierno de los Gattilusio.",
+    "text": "Mehmed II conquers Lesbos and puts an end to the rule of the Gattilusio."
+   }
+  ]
+ },
+ "Señorío de Enez": {
+  "sinEnlace": [
+   "Niccolò Gattilusio"
+  ],
+  "resumen": "Enez, la antigua Eno, está en la desembocadura del río Maritsa, en Tracia. Desde finales del siglo XIV la gobernó una rama de los Gattilusio, los genoveses que tenían también Lesbos. Los otomanos la tomaron en 1456, seis años antes que la isla.",
+  "summary": "Enez, ancient Aenus, stands at the mouth of the river Maritsa, in Thrace. From the end of the 14th century it was ruled by a branch of the Gattilusio, the Genoese who also held Lesbos. The Ottomans took it in 1456, six years before the island.",
+  "historia": {
+   "origen": "Niccolò Gattilusio era hermano de Francisco, el primer señor genovés de Lesbos. Recibió Enez, la plaza que cerraba la salida del Maritsa al mar Egeo. Desde 1384 gobernó también Lesbos en nombre de su sobrino, que era menor de edad.",
+   "gobierno": "Niccolò murió en 1409 y dejó la ciudad a su sobrino nieto Palamede, que la gobernó durante más de cuarenta años. Los otomanos rodeaban ya la ciudad por tierra. Los Gattilusio mantuvieron su gobierno pagándoles tributo.",
+   "desenlace": "Palamede murió en 1455. Su hijo Dorino II ocupó el poder y dejó fuera a los hijos de su hermano Giorgio. En enero de 1456, los otomanos tomaron Enez mientras Dorino estaba ausente. Este se retiró a Naxos."
+  },
+  "history": {
+   "origen": "Niccolò Gattilusio was the brother of Francesco, the first Genoese lord of Lesbos. He received Enez, the stronghold that closed the outlet of the Maritsa to the Aegean Sea. From 1384 he also ruled Lesbos in the name of his nephew, who was a minor.",
+   "gobierno": "Niccolò died in 1409 and left the city to his great-nephew Palamede, who ruled it for more than forty years. The Ottomans already surrounded the city by land. The Gattilusio kept their rule by paying them tribute.",
+   "desenlace": "Palamede died in 1455. His son Dorino II seized power and left out the sons of his brother Giorgio. In January 1456, the Ottomans took Enez while Dorino was absent. He withdrew to Naxos."
+  },
+  "evolucion": [
+   {
+    "anio": 1384,
+    "texto": "Niccolò Gattilusio, señor de Enez, gobierna también Lesbos como regente.",
+    "text": "Niccolò Gattilusio, lord of Enez, also rules Lesbos as regent."
+   },
+   {
+    "anio": 1409,
+    "texto": "Muere Niccolò, y su sobrino nieto Palamede hereda la ciudad.",
+    "text": "Niccolò dies, and Palamede inherits the city."
+   },
+   {
+    "anio": 1455,
+    "texto": "Muere Palamede, y Dorino II se queda con todo el señorío.",
+    "text": "Palamede dies, and Dorino II keeps the whole lordship."
+   },
+   {
+    "anio": 1456,
+    "texto": "Los otomanos ocupan Enez durante una ausencia de Dorino.",
+    "text": "The Ottomans occupy Enez during an absence of Dorino."
+   }
+  ]
+ },
+ "Condado de Calw": {
+  "sinEnlace": [
+   "Godofredo II",
+   "Godfrey II",
+   "Enrique V",
+   "Henry V",
+   "Berg"
+  ],
+  "resumen": "Los condes de Calw fueron una de las grandes familias del norte de la Selva Negra en los siglos XI y XII. Refundaron el monasterio de Hirsau, que cambió la vida religiosa de Alemania. Sus tierras acabaron en poder de los condes de Wurtemberg.",
+  "summary": "The counts of Calw were one of the great families of the northern Black Forest in the 11th and 12th centuries. They refounded the monastery of Hirsau, which changed the religious life of Germany. Their lands ended up in the hands of the counts of Württemberg.",
+  "historia": {
+   "origen": "El conde Adalberto II devolvió la vida al antiguo monasterio de Hirsau, cerca de su castillo, y lo dejó libre en 1075. De él salió una reforma que siguieron muchos monasterios alemanes. Adalberto acabó sus días allí como monje, en 1099.",
+   "gobierno": "Su hijo Godofredo sirvió al emperador Enrique V y fue el miembro más poderoso de la familia. Murió en 1131 y solo dejó una hija, Uta, casada con Welf VI. El sobrino de Godofredo no aceptó perder la herencia, y los dos la disputaron.",
+   "desenlace": "La familia se dividió en varias ramas, como las de Vaihingen y Löwenstein. Godofredo II, el último conde de Calw, murió hacia 1262. Los condes de Berg y los de Tubinga heredaron el castillo. Los Berg vendieron su parte a Wurtemberg en 1308."
+  },
+  "history": {
+   "origen": "Count Adalbert II revived the old monastery of Hirsau, near his castle, and set it free in 1075. From it came a reform that many German monasteries followed. Adalbert ended his days there as a monk, in 1099.",
+   "gobierno": "His son Godfrey served the emperor Henry V and was the most powerful member of the family. He died in 1131 and left only a daughter, Uta, married to Welf VI. Godfrey's nephew did not accept losing the inheritance, and the two disputed it.",
+   "desenlace": "The family divided into several branches, such as those of Vaihingen and Löwenstein. Godfrey II, the last count of Calw, died around 1262. The counts of Berg and those of Tübingen inherited the castle. The Bergs sold their share to Württemberg in 1308."
+  },
+  "evolucion": [
+   {
+    "anio": 1075,
+    "texto": "Adalberto II devuelve sus bienes y su libertad al monasterio de Hirsau.",
+    "text": "Adalbert II gives back its property and its freedom to the monastery of Hirsau."
+   },
+   {
+    "anio": 1099,
+    "texto": "Adalberto II muere como monje en Hirsau y es enterrado allí.",
+    "text": "Adalbert II dies as a monk at Hirsau and is buried there."
+   },
+   {
+    "anio": 1131,
+    "texto": "Muere Godofredo de Calw, y su yerno Welf reclama la herencia.",
+    "text": "Godfrey of Calw dies, and his son-in-law Welf claims the inheritance."
+   },
+   {
+    "anio": 1262,
+    "texto": "Muere por estos años Godofredo II, el último conde de Calw.",
+    "text": "Godfrey II, the last count of Calw, dies around this time."
+   },
+   {
+    "anio": 1308,
+    "texto": "Los condes de Berg venden su parte de Calw a los de Wurtemberg.",
+    "text": "The counts of Berg sell their share of Calw to those of Württemberg."
+   }
+  ]
+ },
+ "Hohenberg": {
+  "sinEnlace": [
+   "Alberto II",
+   "Albert II",
+   "Rodolfo III",
+   "Rudolf III"
+  ],
+  "conEnlace": [
+   "ROD1HAB",
+   "BURC5HOH"
+  ],
+  "resumen": "Hohenberg fue un condado del alto Neckar, en Suabia, gobernado por una rama de los Zollern. Una de sus hijas, Gertrudis, fue la primera mujer de Rodolfo de Habsburgo. El último conde importante vendió sus tierras a Austria en 1381.",
+  "summary": "Hohenberg was a county of the upper Neckar, in Swabia, ruled by a branch of the Zollerns. One of its daughters, Gertrude, was the first wife of Rudolf of Habsburg. The last important count sold his lands to Austria in 1381.",
+  "historia": {
+   "origen": "Los condes salieron de la familia de los Zollern a finales del siglo XII y tomaron el nombre de un castillo de la Jura de Suabia. Gobernaron también Haigerloch y Rottenburg. El conde Burcardo V murió en 1253, alcanzado por un rayo.",
+   "gobierno": "Gertrudis, hija de Burcardo, se casó con Rodolfo de Habsburgo hacia 1245 y fue reina de Alemania. Su hermano Alberto II sirvió al rey y escribió canciones de amor. Murió en 1298 en un combate cerca de Oberndorf.",
+   "desenlace": "La familia se dividió en varias ramas, con centros en Rottenburg, Nagold y Wildberg. El conde Rodolfo III acumuló deudas y no tuvo hijos varones. En 1381 vendió el condado al duque Leopoldo de Austria por 66.000 florines."
+  },
+  "history": {
+   "origen": "The counts came from the Zollern family at the end of the 12th century and took the name of a castle in the Swabian Jura. They also ruled Haigerloch and Rottenburg. Count Burkhard V died in 1253, struck by lightning.",
+   "gobierno": "Gertrude, a daughter of Burkhard, married Rudolf of Habsburg around 1245 and was queen of Germany. Her brother Albert II served the king and wrote love songs. He died in 1298 in a fight near Oberndorf.",
+   "desenlace": "The family divided into several branches, with centres at Rottenburg, Nagold and Wildberg. Count Rudolf III ran up debts and had no sons. In 1381 he sold the county to Duke Leopold of Austria for 66,000 florins."
+  },
+  "evolucion": [
+   {
+    "anio": 1253,
+    "texto": "Un rayo mata al conde Burcardo V de Hohenberg, el padre de Gertrudis.",
+    "text": "Lightning kills Count Burkhard V of Hohenberg."
+   },
+   {
+    "anio": 1273,
+    "texto": "Gertrudis de Hohenberg se convierte en reina junto a Rodolfo de Habsburgo.",
+    "text": "Gertrude of Hohenberg becomes queen beside Rudolf of Habsburg."
+   },
+   {
+    "anio": 1298,
+    "texto": "Alberto II muere en combate cerca de Oberndorf.",
+    "text": "Albert II dies in combat near Oberndorf."
+   },
+   {
+    "anio": 1381,
+    "texto": "Rodolfo III vende el condado al duque Leopoldo de Austria.",
+    "text": "Rudolf III sells the county to Duke Leopold of Austria."
+   }
+  ]
+ },
+ "Margraviato de Burgau": {
+  "sinEnlace": [
+   "Enrique III",
+   "Henry III",
+   "Enrique IV",
+   "Henry IV",
+   "Enrique VI",
+   "Henry VI",
+   "Berg"
+  ],
+  "resumen": "Burgau, al este de Ulm, dio nombre a un margraviato de los condes de Berg. La familia había casado a sus hijas con duques de Polonia y de Bohemia. A principios del siglo XIV se extinguió la rama de Burgau, y las tierras pasaron a los Habsburgo.",
+  "summary": "Burgau, east of Ulm, gave its name to a margraviate of the counts of Berg. The family had married its daughters to dukes of Poland and Bohemia. At the beginning of the 14th century the Burgau branch died out, and the lands passed to the Habsburgs.",
+  "historia": {
+   "origen": "Los condes de Berg vivían cerca de Ehingen, a orillas del Danubio. A principios del siglo XIII consiguieron las tierras de Burgau. Enrique III fue el primero que usó el título de margrave, aunque no se conserva el permiso del emperador.",
+   "gobierno": "Sus hijos se repartieron la herencia en la década de 1240. Ulrico se quedó con Berg y Schelklingen, y Enrique IV, que parece el menor, recibió Burgau con el título. Gobernó durante casi medio siglo y sobrevivió a su propio hijo.",
+   "desenlace": "Enrique IV murió en 1293, y le sucedió su nieto Enrique VI. El joven vivió pocos años más: en octubre de 1301 ya había muerto sin hijos. Los Habsburgo, que tenían entonces la corona alemana, se quedaron con Burgau."
+  },
+  "history": {
+   "origen": "The counts of Berg lived near Ehingen, on the banks of the Danube. At the beginning of the 13th century they obtained the lands of Burgau. Henry III was the first to use the title of margrave, although the emperor's permission does not survive.",
+   "gobierno": "His sons divided the inheritance in the 1240s. Ulrich kept Berg and Schelklingen, and Henry IV, who seems to have been the younger, received Burgau with the title. He ruled for almost half a century and outlived his own son.",
+   "desenlace": "Henry IV died in 1293, and his grandson Henry VI succeeded him. The young man lived only a few years more: by October 1301 he had already died without children. The Habsburgs, who then held the German crown, took over Burgau."
+  },
+  "evolucion": [
+   {
+    "anio": 1241,
+    "texto": "Enrique III, conde de Berg y margrave, aparece por última vez con vida.",
+    "text": "Henry III, count of Berg and margrave, appears alive for the last time."
+   },
+   {
+    "anio": 1251,
+    "texto": "Enrique IV aparece en un documento como margrave de Burgau.",
+    "text": "Henry IV appears in a document as margrave of Burgau."
+   },
+   {
+    "anio": 1293,
+    "texto": "Muere Enrique IV, y hereda el título su nieto Enrique VI.",
+    "text": "Henry IV dies, and his grandson Henry VI inherits the title."
+   },
+   {
+    "anio": 1301,
+    "texto": "Muere el último margrave, y los Habsburgo se quedan con Burgau.",
+    "text": "The last margrave dies, and the Habsburgs take over Burgau."
+   }
+  ]
+ },
+ "Braine y Roucy": {
+  "sinEnlace": [
+   "Juan IV",
+   "John IV",
+   "Juan V",
+   "John V",
+   "Juan VI",
+   "John VI",
+   "Juana",
+   "Joan"
+  ],
+  "resumen": "Roucy y Braine eran dos señoríos vecinos, entre Reims y Soissons. Roucy tuvo condes desde el siglo X, y Braine pasó a los condes de Dreux, de la familia real. Una misma familia los reunió en el siglo XIV, y dos de sus condes murieron en Crécy y en Azincourt.",
+  "summary": "Roucy and Braine were two neighbouring lordships, between Reims and Soissons. Roucy had counts from the 10th century, and Braine passed to the counts of Dreux, of the royal family. One family brought them together in the 14th century, and two of its counts died at Crécy and Agincourt.",
+  "historia": {
+   "origen": "Los condes de Roucy tenían su castillo junto al río Aisne. En el siglo XI, el condado pasó por matrimonio a los señores de Montdidier. El conde Ebles saqueó las tierras de la iglesia de Reims, según un cronista de la época, y murió en 1103.",
+   "gobierno": "La herencia pasó después a la familia de Pierrepont. En Braine, Inés de Baudement se casó con Roberto de Dreux, hermano del rey Luis VII. La abadía de San Ivo fue el panteón de sus descendientes. El conde Juan IV de Roucy reclamó parte de esa herencia.",
+   "desenlace": "Juan V, conde de Roucy, murió en Crécy en 1346. Su descendiente Juan VI cayó en Azincourt en 1415 y fue enterrado en Braine. Solo dejó una hija, Juana, que se había casado el año anterior con Roberto, señor de Commercy."
+  },
+  "history": {
+   "origen": "The counts of Roucy had their castle beside the river Aisne. In the 11th century, the county passed by marriage to the lords of Montdidier. Count Ebles plundered the lands of the church of Reims, according to a chronicler of the time, and died in 1103.",
+   "gobierno": "The inheritance later passed to the family of Pierrepont. In Braine, Agnes of Baudement married Robert of Dreux, the brother of King Louis VII. The abbey of Saint Yved was the burial place of their descendants. Count John IV of Roucy claimed part of that inheritance.",
+   "desenlace": "John V, count of Roucy, died at Crécy in 1346. His descendant John VI fell at Agincourt in 1415 and was buried in Braine. He left only a daughter, Joan, who had married Robert, lord of Commercy, the year before."
+  },
+  "evolucion": [
+   {
+    "anio": 1033,
+    "texto": "Muere Ebles de Roucy, que había sido arzobispo de Reims.",
+    "text": "Ebles of Roucy, who had been archbishop of Reims, dies."
+   },
+   {
+    "anio": 1103,
+    "texto": "Muere el conde Ebles, conocido por sus guerras contra la iglesia de Reims.",
+    "text": "Count Ebles, known for his wars against the church of Reims, dies."
+   },
+   {
+    "anio": 1346,
+    "texto": "El conde Juan V de Roucy muere en la batalla de Crécy.",
+    "text": "Count John V of Roucy dies at the battle of Crécy."
+   },
+   {
+    "anio": 1415,
+    "texto": "Juan VI muere en Azincourt, y hereda los condados su hija Juana.",
+    "text": "John VI dies at Agincourt, and his daughter Joan inherits."
+   }
+  ]
+ },
+ "Señorío de Mirepoix": {
+  "resumen": "Mirepoix, al este de Foix, estuvo en manos de un grupo de familiares que compartían el castillo. Tras la cruzada contra los cátaros, la corona de Francia entregó el señorío a Guido de Lévis, uno de los jefes del ejército vencedor.",
+  "summary": "Mirepoix, east of Foix, was in the hands of a group of relatives who shared the castle. After the crusade against the Cathars, the crown of France gave the lordship to Guy of Lévis, one of the leaders of the victorious army.",
+  "historia": {
+   "origen": "El castillo aparece en el siglo XI. Sus señores no eran uno, sino muchos: hermanos, primos y cuñados que juraban juntos fidelidad al conde de Foix. En julio de 1159, un solo documento reúne a una larga lista de ellos.",
+   "gobierno": "La doctrina de los cátaros se extendió por estas tierras. En 1209 llegó una cruzada del norte de Francia, mandada por Simón de Montfort. Guido de Lévis fue su principal lugarteniente, y los antiguos señores perdieron el castillo.",
+   "desenlace": "El tratado de París de 1229 confirmó a Guido como señor. Su hijo y sus nietos conservaron Mirepoix y siguieron unidos a la nobleza de París, de donde venían. Juana de Lévis, nieta de Guido, se casó en 1278 con Mateo, señor de Montmorency."
+  },
+  "history": {
+   "origen": "The castle appears in the 11th century. Its lords were not one but many: brothers, cousins and brothers-in-law who swore loyalty together to the count of Foix. In July 1159, a single document brings together a long list of them.",
+   "gobierno": "The doctrine of the Cathars spread through these lands. In 1209 came a crusade from northern France, commanded by Simon de Montfort. Guy of Lévis was his principal lieutenant, and the former lords lost the castle.",
+   "desenlace": "The Treaty of Paris of 1229 confirmed Guy as lord. His son and grandchildren kept Mirepoix and remained linked to the nobility of Paris, from where they came. Joan of Lévis, a granddaughter of Guy, married Matthew, lord of Montmorency, in 1278."
+  },
+  "evolucion": [
+   {
+    "anio": 1063,
+    "texto": "Un documento menciona a varios señores que comparten Mirepoix.",
+    "text": "A document mentions several lords who share Mirepoix."
+   },
+   {
+    "anio": 1159,
+    "texto": "Un gran grupo de familiares jura fidelidad por el castillo de Mirepoix.",
+    "text": "A large group of relatives swears loyalty for the castle of Mirepoix."
+   },
+   {
+    "anio": 1229,
+    "texto": "Tras el tratado de París, Guido de Lévis recibe el señorío de Mirepoix.",
+    "text": "After the Treaty of Paris, Guy of Lévis receives the lordship of Mirepoix."
+   },
+   {
+    "anio": 1278,
+    "texto": "Juana de Lévis, hija del señor de Mirepoix, se casa con Mateo de Montmorency.",
+    "text": "Joan of Lévis, a daughter of the lord of Mirepoix, marries Matthew of Montmorency."
+   }
+  ]
+ }
+}
