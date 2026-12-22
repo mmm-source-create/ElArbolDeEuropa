@@ -68598,7 +68598,6 @@
             "Eisenach",
             "Eisenberg",
             "Gotha",
-            "Langensalza",
             "Ohrdruf",
             "Saalfeld",
             "Weimar"
@@ -68615,7 +68614,6 @@
             "Eisenach",
             "Eisenberg",
             "Gotha",
-            "Langensalza",
             "Ohrdruf",
             "Saalfeld",
             "Weimar"
@@ -68660,7 +68658,6 @@
             "Altenburg",
             "Apolda",
             "Eisenberg",
-            "Langensalza",
             "Saalfeld",
             "Weimar"
           ],
@@ -68672,7 +68669,6 @@
           "from": 1603,
           "ids": [
             "Apolda",
-            "Langensalza",
             "Weimar"
           ],
           "oldIds": [],
@@ -68685,7 +68681,6 @@
             "Apolda",
             "Eisenach",
             "Gotha",
-            "Langensalza",
             "Ohrdruf",
             "Weimar"
           ],
@@ -68697,7 +68692,6 @@
           "from": 1640,
           "ids": [
             "Apolda",
-            "Langensalza",
             "Weimar"
           ],
           "oldIds": [],
@@ -68709,7 +68703,6 @@
           "ids": [
             "Apolda",
             "Eisenach",
-            "Langensalza",
             "Weimar"
           ],
           "oldIds": [],
@@ -68720,7 +68713,6 @@
           "from": 1662,
           "ids": [
             "Apolda",
-            "Langensalza",
             "Weimar"
           ],
           "oldIds": [],
@@ -68732,7 +68724,6 @@
           "ids": [
             "Apolda",
             "Eisenach",
-            "Langensalza",
             "Weimar"
           ],
           "oldIds": [],
@@ -70176,6 +70167,130 @@
           "title": "Treccani · Repubblica napoletana",
           "url": "https://www.treccani.it/enciclopedia/repubblica-napoletana-del-1799_(Dizionario-di-Storia)/",
           "locator": "República de enero a junio de 1799 y restauración borbónica."
+        }
+      ]
+    },
+    {
+      "name": "Sajonia albertina · Langensalza",
+      "corridor": "Revisión de huecos por contraste cartográfico",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1485,
+        "through": 1546
+      },
+      "versions": [
+        {
+          "from": 1485,
+          "ids": [
+            "Langensalza"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Partición de Leipzig: el Amt de Langensalza quedó en la línea albertina."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Langensalza · 1485–1546",
+      "note": "Partición de Leipzig: el Amt de Langensalza quedó en la línea albertina.",
+      "sources": [
+        {
+          "title": "Landesarchiv Sachsen-Anhalt · D 21, Amt Langensalza (instrumento de descripción)",
+          "url": "https://sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MI/LHA/FB/D_21_00_Findbuch.pdf",
+          "locator": "Historia del Amt: en 1485 al ducado albertino, desde 1547 al electorado de Sajonia, de 1657 a 1746 a Sajonia-Weissenfels y en 1815 a Prusia."
+        }
+      ]
+    },
+    {
+      "name": "Sajonia · Langensalza hasta 1656",
+      "corridor": "Revisión de huecos por contraste cartográfico",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1547,
+        "through": 1656
+      },
+      "versions": [
+        {
+          "from": 1547,
+          "ids": [
+            "Langensalza"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "El electorado pasó a la línea albertina."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Langensalza · 1547–1656",
+      "note": "El electorado pasó a la línea albertina.",
+      "sources": [
+        {
+          "title": "Landesarchiv Sachsen-Anhalt · D 21, Amt Langensalza (instrumento de descripción)",
+          "url": "https://sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MI/LHA/FB/D_21_00_Findbuch.pdf",
+          "locator": "Historia del Amt: en 1485 al ducado albertino, desde 1547 al electorado de Sajonia, de 1657 a 1746 a Sajonia-Weissenfels y en 1815 a Prusia."
+        }
+      ]
+    },
+    {
+      "name": "Sajonia-Weissenfels · Langensalza",
+      "corridor": "Revisión de huecos por contraste cartográfico",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1657,
+        "through": 1745
+      },
+      "versions": [
+        {
+          "from": 1657,
+          "ids": [
+            "Langensalza"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Apanage de la rama de Weissenfels."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Langensalza · 1657–1745",
+      "note": "Apanage de la rama de Weissenfels.",
+      "sources": [
+        {
+          "title": "Landesarchiv Sachsen-Anhalt · D 21, Amt Langensalza (instrumento de descripción)",
+          "url": "https://sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MI/LHA/FB/D_21_00_Findbuch.pdf",
+          "locator": "Historia del Amt: en 1485 al ducado albertino, desde 1547 al electorado de Sajonia, de 1657 a 1746 a Sajonia-Weissenfels y en 1815 a Prusia."
+        }
+      ]
+    },
+    {
+      "name": "Sajonia · Langensalza desde 1746",
+      "corridor": "Revisión de huecos por contraste cartográfico",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1746,
+        "through": 1800
+      },
+      "versions": [
+        {
+          "from": 1746,
+          "ids": [
+            "Langensalza"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Reversión al electorado al extinguirse la rama de Weissenfels."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "Langensalza · 1746–1800",
+      "note": "Reversión al electorado al extinguirse la rama de Weissenfels.",
+      "sources": [
+        {
+          "title": "Landesarchiv Sachsen-Anhalt · D 21, Amt Langensalza (instrumento de descripción)",
+          "url": "https://sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MI/LHA/FB/D_21_00_Findbuch.pdf",
+          "locator": "Historia del Amt: en 1485 al ducado albertino, desde 1547 al electorado de Sajonia, de 1657 a 1746 a Sajonia-Weissenfels y en 1815 a Prusia."
         }
       ]
     },
@@ -314763,7 +314878,6 @@
             "Lentekhi",
             "Lesser_Caucasus_Mountains1",
             "Ozurgeti",
-            "Poti_Caucasus",
             "Shorapani",
             "Skande",
             "Tsageri",
@@ -325959,6 +326073,73 @@
       "precision": "regional_approximation",
       "limitedCore": false,
       "scopeLabel": "batumi · 1564–1800"
+    },
+    {
+      "name": "Reino de Imericia · 1490–1577 · revisión Oriente Medio 264",
+      "corridor": "Oriente Medio y Asia central",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1490,
+        "through": 1577
+      },
+      "versions": [
+        {
+          "from": 1490,
+          "ids": [
+            "Poti_Caucasus"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Poti, en la desembocadura del Rioni, antes de la fortaleza otomana."
+        }
+      ],
+      "note": "Poti, en la desembocadura del Rioni, antes de la fortaleza otomana.",
+      "sources": [
+        {
+          "title": "Treccani · Georgia",
+          "url": "https://www.treccani.it/enciclopedia/georgia/",
+          "locator": "Reino de Georgia; división hacia 1490 en Kartli, Kajetia e Imericia y los principados de Mingrelia, Guria y Abjasia; unión de Kartli y Kajetia (1762)."
+        },
+        {
+          "title": "Treccani · Poti",
+          "url": "https://www.treccani.it/enciclopedia/poti_(Enciclopedia-Italiana)/",
+          "locator": "Fortaleza levantada por el sultán Murad III en 1578."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "poti · 1490–1577"
+    },
+    {
+      "name": "Imperio otomano · 1578–1800 · revisión Oriente Medio 265",
+      "corridor": "Oriente Medio y Asia central",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1578,
+        "through": 1800
+      },
+      "versions": [
+        {
+          "from": 1578,
+          "ids": [
+            "Poti_Caucasus"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "Poti, fortaleza otomana desde 1578."
+        }
+      ],
+      "note": "Poti, fortaleza otomana desde 1578.",
+      "sources": [
+        {
+          "title": "Treccani · Poti",
+          "url": "https://www.treccani.it/enciclopedia/poti_(Enciclopedia-Italiana)/",
+          "locator": "Fortaleza levantada por el sultán Murad III en 1578."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "scopeLabel": "poti · 1578–1800"
     },
     {
       "name": "Schleswig · partes reales y ducales · 1651–1712 · ampliación germano-suiza",
@@ -367448,7 +367629,11 @@
       "Moldavia · comarcas meridionales",
       "Istria bajo administración austríaca",
       "Nápoles · Salento en 1799",
-      "República Partenopea · Salento en 1799"
+      "República Partenopea · Salento en 1799",
+      "Sajonia albertina · Langensalza",
+      "Sajonia · Langensalza hasta 1656",
+      "Sajonia-Weissenfels · Langensalza",
+      "Sajonia · Langensalza desde 1746"
     ],
     "limitations": [
       "El HTML de referencia sirve para detectar huecos, no como prueba de soberanía ni de fronteras. No se ejecuta su código ni se importan automáticamente sus máscaras.",
@@ -395924,7 +396109,9 @@
       "Ocupación francesa de Egipto · 1798–1800 · revisión Oriente Medio 262",
       "Kanato de Bujará · 1598–1800 · revisión Oriente Medio 263",
       "Reino de Imericia · 1490–1563 · revisión Oriente Medio 264",
-      "Imperio otomano · 1564–1800 · revisión Oriente Medio 265"
+      "Imperio otomano · 1564–1800 · revisión Oriente Medio 265",
+      "Reino de Imericia · 1490–1577 · revisión Oriente Medio 264",
+      "Imperio otomano · 1578–1800 · revisión Oriente Medio 265"
     ],
     "limitations": [
       "Solo se colorean los años en que ninguna otra capa del Atlas cubre la celda: la revisión no sustituye a las anteriores.",

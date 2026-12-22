@@ -2572,5 +2572,85 @@
     "reviewedAt": "2026-12-21",
     "reason": "Revisión de los ducados polacos (2026-12-21), fuera del inventario alemán: la tierra de Dobrzyń pasa de Mazovia a Casimiro I de Cuyavia en 1248, al reino en 1320, a la Orden Teutónica en 1329 y vuelve a Polonia por el tratado de Kalisz (1343). Se conserva la huella de referencia original.",
     "source": "https://en.wikipedia.org/wiki/Dobrzy%C5%84_Land"
+  },
+  {
+    "id": "langensalza-1485",
+    "locationId": "Langensalza",
+    "scope": "retained",
+    "from": 1485,
+    "through": 1546,
+    "previous": [
+      "Turingia ernestina"
+    ],
+    "expected": [
+      "Sajonia albertina"
+    ],
+    "reviewedAt": "2026-12-22",
+    "reason": "El Amt de Langensalza fue albertino desde la partición de Leipzig, no de los ducados ernestinos.",
+    "source": "https://sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MI/LHA/FB/D_21_00_Findbuch.pdf"
+  },
+  {
+    "id": "langensalza-1547",
+    "locationId": "Langensalza",
+    "scope": "retained",
+    "from": 1547,
+    "through": 1571,
+    "previous": [
+      "Turingia ernestina"
+    ],
+    "expected": [
+      "Sajonia"
+    ],
+    "reviewedAt": "2026-12-22",
+    "reason": "El Amt de Langensalza fue albertino desde la partición de Leipzig, no de los ducados ernestinos.",
+    "source": "https://sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MI/LHA/FB/D_21_00_Findbuch.pdf"
+  },
+  {
+    "id": "langensalza-1572",
+    "locationId": "Langensalza",
+    "scope": "retained",
+    "from": 1572,
+    "through": 1656,
+    "previous": [
+      "Ducado de Sajonia-Weimar"
+    ],
+    "expected": [
+      "Sajonia"
+    ],
+    "reviewedAt": "2026-12-22",
+    "reason": "El Amt de Langensalza fue albertino desde la partición de Leipzig, no de los ducados ernestinos.",
+    "source": "https://sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MI/LHA/FB/D_21_00_Findbuch.pdf"
+  },
+  {
+    "id": "langensalza-1657",
+    "locationId": "Langensalza",
+    "scope": "retained",
+    "from": 1657,
+    "through": 1745,
+    "previous": [
+      "Ducado de Sajonia-Weimar"
+    ],
+    "expected": [
+      "Sajonia-Weissenfels"
+    ],
+    "reviewedAt": "2026-12-22",
+    "reason": "El Amt de Langensalza fue albertino desde la partición de Leipzig, no de los ducados ernestinos.",
+    "source": "https://sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MI/LHA/FB/D_21_00_Findbuch.pdf"
+  },
+  {
+    "id": "langensalza-1746",
+    "locationId": "Langensalza",
+    "scope": "retained",
+    "from": 1746,
+    "through": 1800,
+    "previous": [
+      "Ducado de Sajonia-Weimar"
+    ],
+    "expected": [
+      "Sajonia"
+    ],
+    "reviewedAt": "2026-12-22",
+    "reason": "El Amt de Langensalza fue albertino desde la partición de Leipzig, no de los ducados ernestinos.",
+    "source": "https://sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MI/LHA/FB/D_21_00_Findbuch.pdf"
   }
 ]

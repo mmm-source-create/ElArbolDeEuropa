@@ -4744,7 +4744,6 @@
         "Lentekhi",
         "Lesser_Caucasus_Mountains1",
         "Ozurgeti",
-        "Poti_Caucasus",
         "Shorapani",
         "Skande",
         "Tsageri",
@@ -13322,6 +13321,41 @@
       ],
       "note": "Batumi otomana desde 1564.",
       "scopeLabel": "batumi · 1564–1800"
+    },
+    {
+      "name": "Reino de Imericia · 1490–1577 · revisión Oriente Medio 264",
+      "identity": "Reino de Imericia",
+      "from": 1490,
+      "through": 1577,
+      "ids": [
+        "Poti_Caucasus"
+      ],
+      "governmentTerritories": [],
+      "sourceKeys": [
+        "georgia",
+        "poti"
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "note": "Poti, en la desembocadura del Rioni, antes de la fortaleza otomana.",
+      "scopeLabel": "poti · 1490–1577"
+    },
+    {
+      "name": "Imperio otomano · 1578–1800 · revisión Oriente Medio 265",
+      "identity": "Imperio otomano",
+      "from": 1578,
+      "through": 1800,
+      "ids": [
+        "Poti_Caucasus"
+      ],
+      "governmentTerritories": [],
+      "sourceKeys": [
+        "poti"
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "note": "Poti, fortaleza otomana desde 1578.",
+      "scopeLabel": "poti · 1578–1800"
     }
   ],
   "sources": {
@@ -13524,6 +13558,11 @@
       "title": "Treccani · Batumi",
       "url": "https://www.treccani.it/enciclopedia/batumi/",
       "locator": "Ocupada por los turcos en 1564 y rusa desde el congreso de Berlín de 1878."
+    },
+    "poti": {
+      "title": "Treccani · Poti",
+      "url": "https://www.treccani.it/enciclopedia/poti_(Enciclopedia-Italiana)/",
+      "locator": "Fortaleza levantada por el sultán Murad III en 1578."
     }
   },
   "limitations": [

@@ -65,6 +65,7 @@ const sources = {
   sind: T('sind', 'Sind', 'Dinastías del Sind: Soomra, Samma, Arghun y Tarján, provincia mogola, Kalhora y Talpur.'),
   georgia: T('georgia', 'Georgia', 'Reino de Georgia; división hacia 1490 en Kartli, Kajetia e Imericia y los principados de Mingrelia, Guria y Abjasia; unión de Kartli y Kajetia (1762).'),
   batumi: T('batumi', 'Batumi', 'Ocupada por los turcos en 1564 y rusa desde el congreso de Berlín de 1878.'),
+  poti: T('poti_(Enciclopedia-Italiana)', 'Poti', 'Fortaleza levantada por el sultán Murad III en 1578.'),
   mingrelia: T('mingrelia', 'Mingrelia', 'Principado de Georgia occidental, entre Imericia y Abjasia.'),
   azerbaigian: T('azerbaigian', 'Azerbaigian', 'Shirván y Arrán: shirvanshahs, safávidas, ocupaciones otomana y rusa (1722–1735) y janatos de la segunda mitad del siglo XVIII.'),
   derbent: T('derbent', 'Derbent', 'Ciudad caspia en el paso del Cáucaso oriental, de los emires locales, los mongoles, los shirvanshahs y Persia.'),
@@ -384,6 +385,11 @@ const CHRONOLOGY = {
     P(FROM, 1489, 'Georgia', ['georgia'], 'Reino de Georgia.'),
     P(1490, THROUGH, 'Reino de Imericia', ['georgia', 'mingrelia'], 'Imericia, con los principados de Mingrelia y Guria; tributaria de los otomanos desde 1555.'),
   ],
+  poti: [
+    P(FROM, 1489, 'Georgia', ['georgia'], 'Reino de Georgia.'),
+    P(1490, 1577, 'Reino de Imericia', ['georgia', 'poti'], 'Poti, en la desembocadura del Rioni, antes de la fortaleza otomana.'),
+    P(1578, THROUGH, 'Imperio otomano', ['poti'], 'Poti, fortaleza otomana desde 1578.'),
+  ],
   batumi: [
     P(FROM, 1489, 'Georgia', ['georgia'], 'Reino de Georgia.'),
     P(1490, 1563, 'Reino de Imericia', ['georgia', 'batumi'], 'Batumi, en la costa de Guria, antes de la ocupación otomana.'),
@@ -445,7 +451,7 @@ const LL = ([x, y]) => ({lon: (x - 563) / 3.3, lat: (359 - y) / 4.3});
 const OVERRIDES = {
   Sukhumi: 'abjasia', Anacopia: 'abjasia', Pitsunda: 'abjasia', Bedia: 'abjasia',
   Ushguli: 'georgia-oeste', Lentekhi: 'georgia-oeste', Lata_Georgia: 'georgia-oeste', Shamkir: 'arran',
-  Batumi: 'batumi', Aiwanj: 'hisar', Denov: 'hisar', Hissar: 'hisar', Hissar_Mountains3: 'hisar', Qubodijon: 'hisar',
+  Batumi: 'batumi', Poti_Caucasus: 'poti', Aiwanj: 'hisar', Denov: 'hisar', Hissar: 'hisar', Hissar_Mountains3: 'hisar', Qubodijon: 'hisar',
   Merv: 'merv', Hazarasp: 'jorezm', Pulzhai: 'jorezm', Qonirat: 'jorezm', Shimbay: 'jorezm', Khurgancha: 'jorezm',
   Gamrun: 'ormuz', Julfar: 'oman-norte', Khor_Fakkan: 'oman-norte', Shikarpur: 'sind', Kalmat: 'kalat', Qasr_e_Qand: 'makran',
   Badra: 'iraq-sur', Bakusaya: 'iraq-sur', Al_Madar: 'iraq-sur', Ash_Shuaybah: 'hasa',

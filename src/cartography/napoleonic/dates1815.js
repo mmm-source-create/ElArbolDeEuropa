@@ -6,6 +6,10 @@
 // 31 December, as the annual map does, and reports the months before as imprecise.
 const NAPOLEON_ORG = 'https://www.napoleon.org/histoire-des-2-empires';
 const S = {
+  hertslet: {title: 'Edward Hertslet · The Map of Europe by Treaty, vol. I: 1814–1827 (Londres, 1875)',
+    url: 'https://archive.org/details/mapeuropebytrea00unkngoog'},
+  baddeley: {title: 'John F. Baddeley · The Russian Conquest of the Caucasus (Londres, 1908)',
+    url: 'https://archive.org/details/russianconquest00baddgoog'},
   amiens: {title: 'Fondation Napoléon · La paix d’Amiens (de janvier 1801 à juin 1802)',
     url: `${NAPOLEON_ORG}/chronologies/la-paix-damiens-de-janvier-1801-a-juin-1802/`},
   departements: {title: 'Thierry Lentz · Les départements réunis et les gouverneurs généraux sous le Consulat et l’Empire (Fondation Napoléon)',
@@ -185,14 +189,14 @@ export const TRANSFER_DATES = Object.freeze({
   'valais-1810': d('1810-11-12', 'anexion', S.departements, 'décret de Fontainebleau du 12 novembre 1810'),
   'hanseaticos-1810': d('1810-12-13', 'senadoconsulto', S.departements, 'sénatus-consulte du 13 décembre 1810'),
   'cataluna-1812': d('1812-01-26', 'anexion', S.departements, 'décret du 26 janvier 1812'),
-  ...Object.fromEntries(['golestan', 'golestan-abjasia', 'golestan-daguestan'].map(name => [`${name}-1813`, GOLESTAN])),
+  ...Object.fromEntries(['golestan', 'golestan-daguestan'].map(name => [`${name}-1813`, GOLESTAN])),
   'noruega-1814': d('1814-01-14', 'firma', S.kiel, 'paz de Kiel, 14 de enero de 1814', 'Peace of Kiel, 14 January 1814'),
   'islandia-1814': d('1814-01-14', 'firma', S.kiel, 'paz de Kiel, 14 de enero de 1814', 'Peace of Kiel, 14 January 1814'),
   ...Object.fromEntries(['union-noruega', 'union-suecia'].map(name => [`${name}-1814`, d('1814-11-04', 'eleccion', S.norwaySweden,
     'Carlos XIII, elegido rey de Noruega por el Storting el 4 de noviembre de 1814', 'Charles XIII, elected King of Norway by the Storting on 4 November 1814')])),
   ...Object.fromEntries(['francia', 'belgica', 'rin', 'rin-sur', 'cerdena', 'malta'].map(name => [`${name}-1814`, PARIS])),
   ...Object.fromEntries(['polonia', 'posen', 'cracovia', 'tarnopol', 'sajonia', 'sajonia-prusia', 'rin-prusia', 'hannover', 'nassau',
-    'fulda', 'paises-bajos', 'st-vith', 'suiza', 'valtellina', 'wernigerode', 'bentheim', 'isenburg', 'genova', 'napoles', 'benevento', 'elba'].map(name => [`${name}-1815`, VIENNA])),
+    'fulda', 'bruckenau', 'paises-bajos', 'st-vith', 'suiza', 'valtellina', 'wernigerode', 'bentheim', 'isenburg', 'genova', 'napoles', 'benevento', 'elba'].map(name => [`${name}-1815`, VIENNA])),
   // 7.0.2 · Transfers that had only a year, dated from the governments' own sources.
   'etruria-1801': d('1801-08-02', 'gobierno', S.etruria, 'traspaso del poder al ministro del rey en Florencia, 2 ago. 1801',
     'transfer of authority to the king’s minister in Florence, 2 Aug 1801'),
@@ -287,6 +291,14 @@ export const TRANSFER_DATES = Object.freeze({
   'modena-1814': d('1814-07-15', 'regreso', S.modena, 'tras la regencia de Nugent desde el 7 de febrero, el duque «entrava finalmente in città il 15 luglio»',
     'after Nugent’s regency from 7 February, the duke “entrava finalmente in città il 15 luglio”'),
   'saboya-1815': d('1815-11-20', 'firma', S.departements, 'second traité de Paris (20 novembre 1815)', 'second Treaty of Paris (20 November 1815)'),
+  ...Object.fromEntries(['sarre-prusia', 'landau', 'belgica-francesa'].map(name => [`${name}-1815`, d('1815-11-20', 'firma', S.hertslet,
+    'segundo tratado de París, 20 de noviembre de 1815 (n.º 40)', 'second Treaty of Paris, 20 November 1815 (no. 40)')])),
+  'duderstadt-1815': d('1815-09-23', 'firma', S.hertslet, 'tratado de Hannover y Prusia, 23 de septiembre de 1815 (n.º 35)',
+    'treaty between Hanover and Prussia, 23 September 1815 (no. 35)'),
+  'ajalkalaki-1811': d('1811-12', 'conquista', S.baddeley, 'noche del 9 de diciembre de 1811 (juliano), 21 de diciembre gregoriano, p. 82',
+    'night of 9 December 1811 (Julian), 21 December Gregorian, p. 82'),
+  'poti-1812': d('1812-05-28', 'firma', S.bucharest, 'tratado de Bucarest «semnat la 16 (28) mai 1812», 16 de mayo juliano, 28 gregoriano',
+    'Treaty of Bucharest “semnat la 16 (28) mai 1812”, 16 May Julian, 28 Gregorian'),
   // 7.0.4
   ...Object.fromEntries(['arenberg', 'salm', 'croy', 'looz', 'orange'].map(name => [`rdh-${name}-1803`, RDH])),
   'piombino-1801': d('1801-03-28', 'firma', S.florence1801, 'paz de Florencia: «Fatto, e firmato in Firenze il ventotto marzo 1801»',
