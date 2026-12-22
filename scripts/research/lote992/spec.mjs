@@ -384,6 +384,7 @@ export const LINKS = [
       mother: [j2('Figlia di Carlo III d\'Angiò Durazzo e Margherita di Durazzo'), sic('King Charles III & his wife had three children', '2. JEANNE di Durazzo')],
       'spouse:GUILLERMOAUST': [j2('Appena tre anni più tardi, il 15 luglio 1406, Guglielmo morì'), sic('m firstly (Vienna [13 Oct/13 Nov] 1401) WILHELM Duke of Styria and Inner Austria, son of LEOPOLD III Duke of Austria')],
       'spouse:JAIME2MARCHE': [sic('m secondly (10 Aug 1415) as his second wife, JACQUES II de Bourbon Comte de la Marche'), j2('disporre che il matrimonio fosse celebrato immediatamente dall’arcivescovo')],
+      birth: [j2('nacque in Ungheria nel 1371')],
       death: j2muerte,
       'government:Nápoles:1414:1435:Reina': [sic('She succeeded her brother in 1414 as JEANNE II Queen of Sicily and Jerusalem'), j2('la prematura scomparsa di Ladislao, il 6 ag. 1414', 'G. morì a Napoli il 2 febbr. 1435')],
     },

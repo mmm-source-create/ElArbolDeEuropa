@@ -787,6 +787,19 @@
    }
   ]
  },
+ "person:JUANA2NAP:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Dizionario Biografico degli Italiani · Giovanna II d’Angiò, regina di Sicilia (Alan Ryder)",
+    "url": "https://www.treccani.it/enciclopedia/giovanna-ii-d-angio-regina-di-sicilia_(Dizionario-Biografico)/",
+    "locator": "DBI: «nacque in Ungheria nel 1371»",
+    "locatorEn": "DBI: “nacque in Ungheria nel 1371”"
+   }
+  ]
+ },
  "person:JUANA2NAP:death": {
   "reviewedAt": "2026-12-22",
   "editor": "El Árbol de Europa",

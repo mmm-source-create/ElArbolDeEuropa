@@ -58,7 +58,7 @@ for (const l of LINKS) {
   if (!l.ficha) continue;
   const f = l.ficha, refs = [...(f.refs || [])];
   for (const s of Object.values(l.reviews || {}).flat()) if (!refs.some(x => x.url === s.url)) refs.push({titulo: s.title, url: s.url});
-  people[l.id] = {name: f.en.name, role: f.en.role, aliases: f.aliases || l.set?.aliases || byId.get(l.id).aliases || [], resumen: f.resumen, summary: f.summary, refs, parts: f.parts};
+  people[l.id] = {name: f.en.name, role: f.en.role, ...(f.en.nickname ? {nickname: f.en.nickname} : {}), aliases: f.aliases || l.set?.aliases || byId.get(l.id).aliases || [], resumen: f.resumen, summary: f.summary, refs, parts: f.parts};
 }
 write('fichas.json', people);
 write('notas-fechas.json', notes);
