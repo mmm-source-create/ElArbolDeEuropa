@@ -1,0 +1,206 @@
+{
+ "ENRIQUE4ZAGAN": {
+  "gobiernos": [
+   {
+    "territorio": "Ducado de Żagań",
+    "desde": 1309,
+    "hasta": 1342,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Ducado de Gran Polonia",
+    "desde": 1309,
+    "hasta": 1314,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "A la muerte de su padre, Enrique III de Głogów (diciembre de 1309), hereda Gran Polonia con sus cuatro hermanos; él, Juan y Premislao se titulan «señores de Poznań». La nobleza se pasa a Ladislao el Breve, que ocupa el ducado en 1314."
+   }
+  ],
+  "reinos": [
+   "Silesia",
+   "Ducado de Żagań",
+   "Ducado de Gran Polonia"
+  ]
+ },
+ "JUANSCINAWA": {
+  "gobiernos": [
+   {
+    "territorio": "Ducado de Ścinawa",
+    "desde": 1317,
+    "hasta": 1365,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Ducado de Gran Polonia",
+    "desde": 1309,
+    "hasta": 1314,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "corregente",
+    "nota": "Comparte con sus hermanos la herencia de Gran Polonia (1309–1314); en el reparto de 1312 figura entre los «señores de Poznań»."
+   }
+  ],
+  "reinos": [
+   "Silesia",
+   "Ducado de Ścinawa",
+   "Ducado de Gran Polonia"
+  ]
+ },
+ "PREMISLAOGLOGOW": {
+  "gobiernos": [
+   {
+    "territorio": "Ducado de Głogów",
+    "desde": 1309,
+    "hasta": 1331,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Sucede a su padre en 1309; en el reparto de los hermanos se queda con Głogów. Muere sin hijos en 1331."
+   },
+   {
+    "territorio": "Ducado de Gran Polonia",
+    "desde": 1309,
+    "hasta": 1314,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "corregente",
+    "nota": "Comparte con sus hermanos la herencia de Gran Polonia (1309–1314); en el reparto de 1312 figura entre los «señores de Poznań»."
+   }
+  ],
+  "reinos": [
+   "Silesia",
+   "Ducado de Głogów",
+   "Ducado de Gran Polonia"
+  ]
+ },
+ "CONRADO1OLESNICA": {
+  "gobiernos": [
+   {
+    "territorio": "Ducado de Oleśnica",
+    "desde": 1321,
+    "hasta": 1366,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Ducado de Gran Polonia",
+    "desde": 1309,
+    "hasta": 1314,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "corregente",
+    "nota": "Comparte con sus hermanos la herencia de Gran Polonia (1309–1314); en el reparto de 1312 recibe con Boleslao Gniezno y Kalisz, además de Oleśnica."
+   }
+  ],
+  "reinos": [
+   "Silesia",
+   "Ducado de Oleśnica",
+   "Ducado de Gran Polonia"
+  ]
+ },
+ "BOLKOOLESNICA": {
+  "gobiernos": [
+   {
+    "territorio": "Ducado de Oleśnica",
+    "desde": 1312,
+    "hasta": 1321,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Recibe Oleśnica en el reparto de 1312; en 1315 se titula señor de Oleśnica. Muere antes de abril de 1321 y le sucede su hermano Conrado."
+   },
+   {
+    "territorio": "Ducado de Gran Polonia",
+    "desde": 1309,
+    "hasta": 1314,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "corregente",
+    "nota": "Comparte con sus hermanos la herencia de Gran Polonia (1309–1314); en el reparto de 1312 recibe con Conrado Gniezno y Kalisz, además de Oleśnica."
+   }
+  ],
+  "reinos": [
+   "Silesia",
+   "Ducado de Oleśnica",
+   "Ducado de Gran Polonia"
+  ]
+ },
+ "MESTWIN2POM": {
+  "gobiernos": [
+   {
+    "territorio": "Pomerelia",
+    "desde": 1271,
+    "hasta": 1294,
+    "titulo": "Duque",
+    "clase": "gobierno",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Pomerelia",
+    "desde": 1266,
+    "hasta": 1270,
+    "titulo": "Duque",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Duque de Świecie en vida de su padre, le sucede en 1266 y se titula «duque de toda Pomerania», aunque disputa el país con su hermano Wartislao y con la Orden Teutónica hasta 1271."
+   }
+  ]
+ },
+ "ENRIQCAR": {
+  "gobiernos": [
+   {
+    "territorio": "Carintia",
+    "desde": 1295,
+    "hasta": 1335,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Tirol",
+    "desde": 1295,
+    "hasta": 1335,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Bohemia",
+    "desde": 1306,
+    "hasta": 1306,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Bohemia",
+    "desde": 1307,
+    "hasta": 1310,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Moravia",
+    "desde": 1307,
+    "hasta": 1310,
+    "titulo": "Margrave",
+    "clase": "margraviato",
+    "condicion": "efectivo",
+    "nota": "Rey de Bohemia y Polonia y margrave de Moravia desde su elección en agosto de 1307 hasta que Juan de Luxemburgo lo expulsa de Praga en diciembre de 1310."
+   }
+  ],
+  "reinos": [
+   "Bohemia",
+   "Carintia",
+   "Tirol",
+   "Moravia"
+  ]
+ }
+}
