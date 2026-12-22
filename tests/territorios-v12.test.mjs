@@ -51,6 +51,12 @@ test('the page data carry the history, its links and the map', () => {
   assert.equal(english.evolucion.length, poland.evolucion.length);
 });
 
+test('every reviewed card reaches its English page', () => {
+  const pages = new Map(fs.readdirSync('public/english-meta').filter(file => file.startsWith('territory-'))
+    .map(file => JSON.parse(fs.readFileSync(`public/english-meta/${file}`, 'utf8'))).map(page => [page.key, page]));
+  for (const name of Object.keys(FICHAS_TERRITORIOS)) assert.ok(pages.get(name)?.historia?.origen, name);
+});
+
 test('events of a territory fall in the years its people ruled there', () => {
   assert.ok(!meta('Polonia').eventos.some(event => event.titulo.startsWith('Jarnac')));
 });

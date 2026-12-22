@@ -71,7 +71,7 @@ export async function englishEntityPages(people){
  }
  for(const t of ENGLISH_TERRITORIES){
   const source=JSON.parse(await fs.readFile(`public/territorios-meta/${t.es}.json`));
-  const ficha=FICHAS_TERRITORIOS[t.key];
+  const ficha=FICHAS_TERRITORIOS[source.nombre];
   // V12: a reviewed card (src/content/territorios/fichas) carries both languages.
   const translatedSource={...t.translatedSource,...(ficha?{evolucion:ficha.evolucion}:{})};
   for(const field of ['evolucion','uniones','eventos'])if(source[field]?.length&&!translatedSource[field]?.length&&!(field==='eventos'&&source.eventos.every(e=>SUCC[e.titulo||e.nombre])))throw Error(`Translate new territory section: ${t.key}/${field}`);

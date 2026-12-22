@@ -15,6 +15,8 @@ Las fichas de territorios tienen un diseño nuevo, igual en español y en inglé
 
 El primer lote añade historia, cronología y fuentes propias a 22 territorios grandes que no tenían ningún texto: Polonia, Estados Pontificios, Imperio otomano, Lituania, Brandeburgo, Silesia, Moravia, Lorena, Jerusalén, Nassau, Eslavonia, Toscana, Parma, Módena, Sicilia, Cerdeña, Condado de Barcelona, Valencia, Mallorca, Mazovia, Luxemburgo y Turingia. Las fuentes son Treccani, la Gran Enciclopèdia Catalana y la Hrvatska enciklopedija.
 
+El segundo lote sustituye las líneas sueltas de 11 fichas por una historia completa: Inglaterra, Francia, Castilla, León, Aragón, Portugal, Escocia, Bohemia, Hungría, Sacro Imperio y España. Añade como fuentes las mismas enciclopedias y la Fondation Napoléon.
+
 Cada lote es un archivo de `src/content/territorios/fichas/`, con sus fuentes al lado.
 
 ## English
@@ -28,5 +30,7 @@ Territory pages have a new design, the same in Spanish and English:
 - events are limited to the years when their protagonists ruled there.
 
 The first batch adds a history, a timeline and its own sources to 22 large territories that had no text at all: Poland, the Papal States, the Ottoman Empire, Lithuania, Brandenburg, Silesia, Moravia, Lorraine, Jerusalem, Nassau, Slavonia, Tuscany, Parma, Modena, Sicily, Sardinia, the County of Barcelona, Valencia, Majorca, Mazovia, Luxembourg and Thuringia. The sources are Treccani, the Gran Enciclopèdia Catalana and the Hrvatska enciklopedija.
+
+The second batch replaces the short notes of 11 pages with a full history: England, France, Castile, León, Aragon, Portugal, Scotland, Bohemia, Hungary, the Holy Roman Empire and Spain. It adds the same encyclopaedias and the Fondation Napoléon as sources.
 
 Each batch is a file in `src/content/territorios/fichas/`, with its sources beside it.
