@@ -1959,6 +1959,25 @@
       "limitedCore": false,
       "note": "Reino de Irlanda: desde Jacobo I (1603), la administración de la Corona se extiende a los antiguos señoríos gaélicos.",
       "scopeLabel": "ulster-este · 1603–1650"
+    },
+    {
+      "name": "Irlanda · 1539–1540 · revisión Atlántico norte 71",
+      "identity": "Irlanda",
+      "from": 1539,
+      "through": 1540,
+      "ids": [
+        "Carrickbeg"
+      ],
+      "governmentTerritories": [
+        "Irlanda"
+      ],
+      "sourceKeys": [
+        "irlanda"
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "note": "Señorío de Irlanda de los reyes de Inglaterra.",
+      "scopeLabel": "ormond · 1539–1540"
     }
   ],
   "sources": {

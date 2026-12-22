@@ -184,6 +184,82 @@
         }
       ],
       "color": "#cb6525"
+    },
+    {
+      "name": "Nápoles · Salento en 1799",
+      "corridor": "Revisión de huecos por contraste cartográfico",
+      "color": "#56298E",
+      "coverage": {
+        "from": 1799,
+        "through": 1799
+      },
+      "versions": [
+        {
+          "from": 1799,
+          "ids": [
+            "Gallipoliita",
+            "Lecce"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "República y restauración borbónica dentro del mismo año."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "authorityCondition": "control disputado",
+      "scopeLabel": "Nápoles · 1799–1799",
+      "note": "Lecce y Gallipoli en 1799: gobierno republicano, reacción realista y restauración borbónica dentro del año. La doble atribución representa la sucesión y el control disputado, no una frontera entre dos mitades fijas.",
+      "sources": [
+        {
+          "title": "Treccani · Lecce",
+          "url": "https://www.treccani.it/enciclopedia/lecce_(Enciclopedia-Italiana)/",
+          "locator": "Lecce, democratizada el 9 de febrero de 1799; la reacción empezó antes de que llegaran las tropas del cardenal Ruffo."
+        },
+        {
+          "title": "Treccani · Repubblica napoletana",
+          "url": "https://www.treccani.it/enciclopedia/repubblica-napoletana-del-1799_(Dizionario-di-Storia)/",
+          "locator": "República de enero a junio de 1799 y restauración borbónica."
+        }
+      ]
+    },
+    {
+      "name": "República Partenopea · Salento en 1799",
+      "corridor": "Revisión de huecos por contraste cartográfico",
+      "color": "#86715d",
+      "coverage": {
+        "from": 1799,
+        "through": 1799
+      },
+      "versions": [
+        {
+          "from": 1799,
+          "ids": [
+            "Gallipoliita",
+            "Lecce"
+          ],
+          "oldIds": [],
+          "borderline": [],
+          "event": "República y restauración borbónica dentro del mismo año."
+        }
+      ],
+      "precision": "regional_approximation",
+      "limitedCore": false,
+      "authorityCondition": "control disputado",
+      "scopeLabel": "República Partenopea · 1799–1799",
+      "note": "Lecce y Gallipoli en 1799: gobierno republicano, reacción realista y restauración borbónica dentro del año. La doble atribución representa la sucesión y el control disputado, no una frontera entre dos mitades fijas.",
+      "sources": [
+        {
+          "title": "Treccani · Lecce",
+          "url": "https://www.treccani.it/enciclopedia/lecce_(Enciclopedia-Italiana)/",
+          "locator": "Lecce, democratizada el 9 de febrero de 1799; la reacción empezó antes de que llegaran las tropas del cardenal Ruffo."
+        },
+        {
+          "title": "Treccani · Repubblica napoletana",
+          "url": "https://www.treccani.it/enciclopedia/repubblica-napoletana-del-1799_(Dizionario-di-Storia)/",
+          "locator": "República de enero a junio de 1799 y restauración borbónica."
+        }
+      ]
     }
   ],
   "overrides": [],

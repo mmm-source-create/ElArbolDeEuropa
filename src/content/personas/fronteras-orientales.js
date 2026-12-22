@@ -72,9 +72,6 @@ export const FRONTERAS_ORIENTALES = Object.freeze({
   MUHAMMAD13ZAGAL: {
     resumen: "Emir nazarí conocido como el Zagal y rival de Boabdil durante la guerra de Granada. Su resistencia muestra hasta qué punto la conquista castellana-aragonesa coincidió con una profunda guerra civil dinástica."
   },
-  CONSTANTINE11PALA: {
-    resumen: "Último emperador bizantino. Murió defendiendo Constantinopla durante el asedio de 1453, y su muerte quedó asociada al final del Imperio romano de Oriente."
-  },
   MURAD2OSM: {
     resumen: "Sultán otomano que consolidó el dominio de su dinastía en los Balcanes antes de la conquista de Constantinopla. Sus victorias sobre cruzados y rivales regionales prepararon el escenario para el reinado de su hijo Mehmed II."
   },

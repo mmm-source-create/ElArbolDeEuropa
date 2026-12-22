@@ -463,6 +463,8 @@ function zoneOf({id, centroid}) {
   if (id === 'Manama') return 'bahrein';
   if (OVERRIDES[id]) return OVERRIDES[id];
   const {lon, lat} = LL(centroid);
+  // West of the Bosporus the gaps belong to other reviews.
+  if (lon < 28) return 'fuera';
   // Arabia.
   const arabian = (lon < 48.3 && lat < 29.6) || (lon >= 48.3 && lon < 51.5 && lat < 28.4) || (lon >= 51.5 && lat < 26.4 && (lon < 56.6 || lat < 25));
   if (arabian && lon >= 34.6 && lon < 60) {
