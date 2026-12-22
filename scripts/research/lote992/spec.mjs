@@ -281,7 +281,7 @@ export const PEOPLE = [
   {
     id: 'GUILLERMOMONTAGU2',
     persona: {nombre: 'Guillermo de Montagu, II conde de Salisbury', dinastia: 'Montagu', reinos: ['Inglaterra'], titulo: 'Conde',
-      aliases: ['William Montagu, 2nd Earl of Salisbury', 'William de Montacute'], nac: 1328, nacFecha: '1328-06-20', muer: 1397, muerFecha: '1397-06-03', conyuges: ['JUANAKENT'],
+      aliases: ['William Montagu, 2nd Earl of Salisbury', 'William de Montacute'], nac: 1328, nacFecha: '1328-06-20', muer: 1397, muerFecha: '1397-06-03', conyuges: ['JUANAKENT', 'ISABELMOHUN'],
       documentacion: {notas: [nota('Matrimonio', 'aclaracion', N.salisbury[0])]}},
     en: {name: 'William Montagu, 2nd Earl of Salisbury', role: 'Earl'}, notesEn: n('salisbury'),
     resumen: 'Conde de Salisbury desde 1344 y caballero fundador de la Orden de la Jarretera. Su matrimonio con Juana de Kent fue anulado en 1349, porque ella ya era esposa de Tomás de Holland.',
@@ -293,6 +293,7 @@ export const PEOPLE = [
       'Se casó después con Isabel Mohun, hija de otro caballero fundador, Juan de Mohun. Su único hijo, Guillermo, murió en 1382 en un torneo en Windsor, según se dijo, a manos del propio padre. El conde fue señor de la isla de Man, que vendió a William Scrope en 1393. En su testamento, del 20 de abril de 1397, se titula conde de Sarum y señor de Man y de Wight. Murió el 3 de junio y fue enterrado en Bisham.',
       'He later married Elizabeth Mohun, daughter of another founder knight, John de Mohun. Their only son, William, died in 1382 in a tilting match at Windsor, it was said at his own father’s hand. The earl was lord of the Isle of Man, which he sold to William Scrope in 1393. In his will of 20 April 1397 he is styled Earl of Sarum and Lord of Man and of the Isle of Wight. He died on 3 June and was buried at Bisham.']],
     reviews: {birth: [en1('1. WILLIAM de Montagu (Donyatt, Somerset 20 Jun 1328-3 Jun 1397, bur Bisham)')], death: [en1('1. WILLIAM de Montagu (Donyatt, Somerset 20 Jun 1328-3 Jun 1397, bur Bisham)')],
+      'spouse:ISABELMOHUN': [en1('m secondly ELIZABETH Mohun, daughter of JOHN [V] Mohun Lord Mohun of Dunster & his wife Joan Burghersh')],
       'spouse:JUANAKENT': [en1('m firstly (bigamously, before 10 Feb 1341, annulled by Papal Bull 17 Nov 1349) JOAN of Kent')]},
   },
   {
