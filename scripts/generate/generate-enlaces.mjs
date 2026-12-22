@@ -113,7 +113,8 @@ for (const locale of ['es', 'en']) for (const page of pages[locale]) {
   const data = page.data;
   if (!data?.nombre) continue;
   const texts = entityTexts(data, page.kind), old = stripped(data.enlaces, ENTITY_PATH);
-  const links = place(texts, old, entityMentions(texts, entityIndex[locale], {life: page.span, skip: [page.path]}));
+  // V12: `sinEnlace` also covers places (the «León» in «Enrique el León» is not the kingdom).
+  const links = place(texts, old, entityMentions(texts, entityIndex[locale], {life: page.span, skip: [page.path]})).filter(({t}) => !data.sinEnlace?.includes(t));
   tally(`${page.kind === 'dinastia' ? 'casas' : 'territorios'} ${locale}`, old, links);
   const before = JSON.stringify(data.enlaces || []);
   if (links.length) data.enlaces = links; else delete data.enlaces;
