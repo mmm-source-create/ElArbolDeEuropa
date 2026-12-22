@@ -9,7 +9,7 @@ import {TERRITORIOS} from '../src/data/territorios.js';
 import regions from '../src/content/territoryRegions.json' with {type:'json'};
 import {repairEnglishPresentation} from '../src/features/english/nameCorrections.js';
 import {territoryCatalogMetadata} from '../scripts/generate/territory-catalog.mjs';
-import {TERRITORY_CLASSES,TERRITORY_NATURES,TERRITORY_REGIONS,filterTerritories,territoryDirectory,territoryExcerpt,territoryFeaturedOrder} from '../src/features/public/territoryCatalog.js';
+import {TERRITORY_CLASSES,TERRITORY_NATURES,TERRITORY_REGIONS,filterTerritories,territoryDirectory,territoryExcerpt,territoryFacets,territoryFeaturedOrder,territoryMatchOrder,territoryCenturies} from '../src/features/public/territoryCatalog.js';
 import {catalogPreview,CATALOG_PREVIEW} from '../src/features/public/catalogPreview.js';
 import {build} from 'vite';
 import {pathToFileURL} from 'node:url';
@@ -94,6 +94,21 @@ test('both editions retain the same identities, filters and native HTML director
   }
 });
 
+test('searches put the territory itself before those that only share a person, and centuries follow the mandates',()=>{
+  const order=(query,items=es.items)=>territoryMatchOrder(filterTerritories(items,{query}),query).map(t=>t.nombre);
+  assert.equal(order('navarra')[0],'Navarra');assert.equal(order('Franche-Comté')[0],'Condado de Borgoña');
+  const holes={nombre:'X',regiones:[],intervalos:[[1201,1250],[1501,1600]]};
+  assert.deepEqual([...territoryCenturies(holes)],[13,16]);
+  assert.equal(filterTerritories([holes],{century:'16'}).length,1);assert.equal(filterTerritories([holes],{century:'14'}).length,0);
+  assert.equal(territoryFacets([holes]).siglos[13],1);
+});
+
+test('the cards have a small location map for every territory with a situation map',()=>{
+  const maps=read('public/catalogos/territorios-mapas.json'),keys=new Set(es.items.map(t=>t.key));
+  assert.ok(Object.keys(maps).length>500);
+  for(const [key,[box,path]] of Object.entries(maps)){assert.ok(keys.has(key),key);assert.equal(box.length,3);assert.match(path,/^M[\d.-]+ [\d.-]+[lh][\d. vhzMl-]+z$/,key);}
+});
+
 test('card summaries stay brief and retain the detailed record as their destination',()=>{
   const long='Una primera explicación bastante extensa del territorio y de sus principales características históricas. '+ 'Segunda frase. '.repeat(30);
   assert.ok(territoryExcerpt(long).startsWith('Una primera explicación'));
@@ -110,7 +125,7 @@ test('a failed extended list remains recoverable and filters use the loaded full
   globalThis.IS_REACT_ACT_ENVIRONMENT=true;
   const source=es.items.find(t=>t.key==='Condado de Borgoña');
   const partial={items:[es.items[0]],partial:{total:2,full:'/v611-retry-test.json'},directory:territoryDirectory([es.items[0],source])};
-  let calls=0;globalThis.fetch=async()=>{calls++;if(calls===1)throw Error('offline');return {ok:true,text:async()=>JSON.stringify({items:[es.items[0],source]})};};
+  let calls=0;globalThis.fetch=async url=>{if(String(url).includes('territorios-mapas'))return {ok:true,text:async()=>'{}'};calls++;if(calls===1)throw Error('offline');return {ok:true,text:async()=>JSON.stringify({items:[es.items[0],source]})};};
   const app=createRoot(document.getElementById('root'));
   try{
     await act(async()=>app.render(React.createElement(TerritoryCatalog,{initialData:partial,embedded:true})));
