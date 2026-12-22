@@ -63,7 +63,8 @@ test('personal maps distinguish the administrations within composite monarchies'
  assert(philip.has(BURGUNDIAN_COLOR));
  assert(personalColors('LEOP1HRE',1690).size>1);
  assert.equal(personalColors('FREDWIL2PRU',1789).size,1);
- assert.deepEqual(personalColors('CHRISTIAN7DEN',1772),new Set([REINO_COLOR.Dinamarca,colorTerritorioEnMapa(by.get('CHRISTIAN7DEN'),'Schleswig',1772)]));
+ // Until the exchange of 1773 the county of Oldenburg is his as well.
+ assert.deepEqual(personalColors('CHRISTIAN7DEN',1772),new Set([REINO_COLOR.Dinamarca,...['Schleswig','Oldemburgo'].map(t=>colorTerritorioEnMapa(by.get('CHRISTIAN7DEN'),t,1772))]));
  // From 1773 Holstein is his as an imperial duchy outside the Denmark-Norway rule.
  assert.deepEqual(personalColors('CHRISTIAN7DEN',1789),new Set([REINO_COLOR.Dinamarca,...['Schleswig','Holstein'].map(t=>colorTerritorioEnMapa(by.get('CHRISTIAN7DEN'),t,1789))]));
  assert.notEqual(colorTerritorioEnMapa(by.get('CHRISTIAN7DEN'),'Holstein',1789),REINO_COLOR.Dinamarca);

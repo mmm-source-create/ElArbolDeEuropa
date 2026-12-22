@@ -565,8 +565,8 @@ const SCH = 'Gobierno de la Corona sobre el ducado reunido jurídicamente en 172
 const ducado = (territorio, desde, hasta, nota, extra = {}) => ({territorio, desde, hasta, titulo: 'Duque', clase: 'ducado', condicion: 'efectivo', nota, ...extra});
 const danes = (desde, hasta) => conde(desde, hasta, ...(desde === 1667 ? ['Heredó el condado con el acuerdo de Antonio Günther; lo compartía en derecho con Holstein-Gottorp.', 'He inherited the county under Anton Günther’s settlement; in law he shared it with Holstein-Gottorp.']
   : hasta === 1773 ? ['Entregó el condado en diciembre de 1773 a cambio de la parte de Holstein de los Gottorp.', 'He handed over the county in December 1773 in exchange for the Gottorp share of Holstein.'] : ['El condado, heredado en 1667, se gobernaba desde Copenhague.', 'The county, inherited in 1667, was governed from Copenhagen.']));
-const danish = (id, desde, hasta, gobiernos, keys = 'DK DKA') => change(id, {gobiernos: [...gobiernos, danes(desde, hasta)]}, {[`gov:${gobiernos.length}`]: keys});
-change('CRISTIAN1NORD', {gobiernos: [reino('Dinamarca', 1448, 1481), reino('Noruega', 1450, 1481), reino('Suecia', 1457, 1464),
+const danish = (id, desde, hasta, gobiernos, keys = 'DK DKA') => change(id, {reinos: [...new Set(gobiernos.map(g => g.territorio)), 'Oldemburgo'], gobiernos: [...gobiernos, danes(desde, hasta)]}, {[`gov:${gobiernos.length}`]: keys});
+change('CRISTIAN1NORD', {reinos: ['Dinamarca', 'Noruega', 'Suecia', 'Oldemburgo'], gobiernos: [reino('Dinamarca', 1448, 1481), reino('Noruega', 1450, 1481), reino('Suecia', 1457, 1464),
   conde(1440, 1450, 'Con sus hermanos; al ser elegido rey les fue cediendo su parte.', 'With his brothers; once elected king he gave up his share to them.')]}, {'gov:3': 'CR CRN'});
 danish('FRED3DEN', 1667, 1670, [reino('Dinamarca', 1648, 1670), reino('Noruega', 1648, 1670)]);
 danish('CHRISTIAN5DEN', 1670, 1699, [reino('Dinamarca', 1670, 1699), reino('Noruega', 1670, 1699)]);

@@ -24,6 +24,12 @@
   ]
  },
  "CRISTIAN1NORD": {
+  "reinos": [
+   "Dinamarca",
+   "Noruega",
+   "Suecia",
+   "Oldemburgo"
+  ],
   "gobiernos": [
    {
     "territorio": "Dinamarca",
@@ -61,6 +67,11 @@
   ]
  },
  "FRED3DEN": {
+  "reinos": [
+   "Dinamarca",
+   "Noruega",
+   "Oldemburgo"
+  ],
   "gobiernos": [
    {
     "territorio": "Dinamarca",
@@ -90,6 +101,11 @@
   ]
  },
  "CHRISTIAN5DEN": {
+  "reinos": [
+   "Dinamarca",
+   "Noruega",
+   "Oldemburgo"
+  ],
   "gobiernos": [
    {
     "territorio": "Dinamarca",
@@ -119,6 +135,12 @@
   ]
  },
  "FRED4DEN": {
+  "reinos": [
+   "Dinamarca",
+   "Noruega",
+   "Schleswig",
+   "Oldemburgo"
+  ],
   "gobiernos": [
    {
     "territorio": "Dinamarca",
@@ -157,6 +179,12 @@
   ]
  },
  "CHRISTIAN6DEN": {
+  "reinos": [
+   "Dinamarca",
+   "Noruega",
+   "Schleswig",
+   "Oldemburgo"
+  ],
   "gobiernos": [
    {
     "territorio": "Dinamarca",
@@ -195,6 +223,12 @@
   ]
  },
  "FRED5DEN": {
+  "reinos": [
+   "Dinamarca",
+   "Noruega",
+   "Schleswig",
+   "Oldemburgo"
+  ],
   "gobiernos": [
    {
     "territorio": "Dinamarca",
@@ -233,6 +267,13 @@
   ]
  },
  "CHRISTIAN7DEN": {
+  "reinos": [
+   "Dinamarca",
+   "Noruega",
+   "Holstein",
+   "Schleswig",
+   "Oldemburgo"
+  ],
   "gobiernos": [
    {
     "territorio": "Dinamarca",
