@@ -9,6 +9,7 @@ import {EVENT_ARTWORKS_831} from '../../src/content/eventos/artworks831.js';
 import {EVENT_ARTWORKS_841} from '../../src/content/eventos/artworks841.js';
 import {EVENT_ARTWORKS_V11} from '../../src/content/eventos/artworksV11.js';
 const EVENT_ARTWORKS = {...EVENT_ARTWORKS_831, ...EVENT_ARTWORKS_841, ...EVENT_ARTWORKS_V11};
+import {FICHAS_TERRITORIOS} from '../../src/content/territorios/fichas.js';
 import {EVENTOS} from '../../src/content/eventos/index.js';
 import {EVENT_ROUTES, EVENT_BASE, eventRouteById, eventPath, eventCatalogSlug, EVENT_INDEX, EVENT_INDEX_SLUG} from '../../src/content/eventos/rutas.js';
 import {HISTORICAL_EVENTS} from '../../src/data/historicalEvents.js';
@@ -233,6 +234,13 @@ function entitySubject(data, kind, key) {
   const years = [...(data.gobiernos || []).flatMap(g => [g.desde, g.hasta]), ...(data.miembros || []).flatMap(p => [p.nac, p.muer])].filter(Number.isFinite);
   return {id: `${kind}:${key}`, nac: years.length ? Math.min(...years) : undefined, muer: years.length ? Math.max(...years) : undefined};
 }
+// V12: `conEnlace` in a territory card says who a name shared by several people means there («Carlos V» in the
+// Low Countries, where two called Alejandro Farnesio governed): nobody else competes for the names of those people.
+function settledIndex(index, chosen) {
+  if (!chosen?.length) return index;
+  const own = item => chosen.includes(item.entry.id) && item.principal && item.kind !== 'weak';
+  return {...index, byForm: new Map([...index.byForm].map(([form, items]) => [form, items.some(own) ? items.filter(own) : items]))};
+}
 let entityLinks = 0, entityPages = 0;
 const entityFiles = [
   ...(await fs.readdir('public/dinastias-meta')).filter(f => f.endsWith('.json') && f !== 'index.json').map(f => ({file: `public/dinastias-meta/${f}`, kind: 'dinastia', locale: 'es'})),
@@ -246,7 +254,8 @@ for (const {file, kind, locale} of entityFiles) {
   const related = inventory.reverse[kind==='dinastia'?'houses':'territories'][data.key||data.nombre] || [];
   if(related.length) data.eventEvidence=related.map(id=>eventEvidence[locale].get(id));
   else delete data.eventEvidence;
-  const people = biographyLinks(entitySubject(data, kind, data.key || data.nombre), texts, linkIndex[locale], entityPeople(data, kind)).filter(({t}) => !data.sinEnlace?.includes(t)).map(({t, p}) => ({t, p}));
+  const settled = kind === 'territorio' ? FICHAS_TERRITORIOS[data.key || data.nombre]?.conEnlace || [] : [];
+  const people = biographyLinks(entitySubject(data, kind, data.key || data.nombre), texts, settledIndex(linkIndex[locale], settled), [...settled, ...entityPeople(data, kind)]).filter(({t}) => !data.sinEnlace?.includes(t)).map(({t, p}) => ({t, p}));
   const events = eventMentions(texts, MENTION_TARGETS[locale]).map(({t, p}) => ({t, p}));
   const found = [...people, ...events.filter(event => !people.some(person => person.t === event.t))];
   if (found.length) { data.enlaces = found; entityPages++; entityLinks += found.length; } else delete data.enlaces;

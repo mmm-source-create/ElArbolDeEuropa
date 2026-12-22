@@ -2,7 +2,9 @@
 // a batch: {"Polonia": {resumen, summary, historia: {origen, gobierno,
 // desenlace}, history: {…}, evolucion: [{anio, texto, text}]}}. `sinEnlace`
 // lists names that must stay plain text: a person the database lacks but whose
-// name another one carries (Ramón Berenguer IV of Barcelona). Only the
+// name another one carries (Ramón Berenguer IV of Barcelona). `conEnlace` lists
+// the ids of people whose name several share and that the card means (Carlos V
+// in the Low Countries). Only the
 // generators and tests read them; the pages receive them in their own data.
 // The sources of each batch live in <batch>.fuentes.json (./fichasFuentes.js).
 const FILES = import.meta.env
