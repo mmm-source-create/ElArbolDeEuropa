@@ -1,0 +1,878 @@
+{
+ "Artois": {
+  "conEnlace": [
+   "CARLOS5"
+  ],
+  "resumen": "Condado del norte de Francia, con capital en Arras. Formó parte de Flandes hasta 1180 y en 1237 fue entregado a un hermano de Luis IX. Pasó por matrimonio a los duques de Borgoña y después a los Habsburgo de los Países Bajos. Francia lo recuperó en el siglo XVII, tras una larga disputa con España.",
+  "summary": "A county in northern France, with its capital at Arras. It was part of Flanders until 1180 and was given in 1237 to a brother of Louis IX. It passed by marriage to the dukes of Burgundy and then to the Habsburgs of the Low Countries. France recovered it in the 17th century, after a long dispute with Spain.",
+  "historia": {
+   "origen": "Las tierras de Arras pertenecieron al condado de Flandes y pasaron en 1180 a los reyes de Francia. Luis IX de Francia creó con ellas un condado propio en 1237 y se lo entregó a su hermano Roberto I de Artois, que murió en la cruzada de Egipto.",
+   "gobierno": "Roberto II de Artois gobernó durante medio siglo y murió en Courtrai, en 1302, luchando contra los flamencos. Heredó su hija, Matilde de Artois, frente a las reclamaciones de un sobrino. El condado pasó por línea femenina a los condes de Flandes. En 1384 lo recibió Margarita III de Flandes, esposa de Felipe II de Borgoña, y quedó unido a los dominios borgoñones.",
+   "desenlace": "Luis XI de Francia ocupó una parte en 1477, al morir Carlos I de Borgoña. El tratado de Senlis lo devolvió en 1493 a los Habsburgo. Carlos V creó en 1530 un consejo de justicia propio. Los franceses tomaron Arras en 1640, durante el reinado de Felipe IV de España, y la paz de los Pirineos les dio casi todo el condado. La provincia conservó su asamblea de estamentos."
+  },
+  "history": {
+   "origen": "The lands of Arras belonged to the county of Flanders and passed in 1180 to the kings of France. Louis IX of France made a separate county of them in 1237 and gave it to his brother Robert I of Artois, who died on the crusade in Egypt.",
+   "gobierno": "Robert II of Artois ruled for half a century and died at Courtrai in 1302, fighting the Flemish. His daughter, Mahaut of Artois, inherited in spite of the claims of a nephew. The county passed through the female line to the counts of Flanders. In 1384 it came to Margaret III of Flanders, wife of Philip II of Burgundy, and was joined to the Burgundian dominions.",
+   "desenlace": "Louis XI of France occupied part of it in 1477, on the death of Charles I of Burgundy. The treaty of Senlis returned it to the Habsburgs in 1493. Charles V created its own council of justice in 1530. The French took Arras in 1640, in the reign of Philip IV of Spain, and the Peace of the Pyrenees gave them almost all the county. The province kept its assembly of estates."
+  },
+  "evolucion": [
+   {
+    "anio": 1180,
+    "texto": "Las tierras de Arras dejan Flandes y pasan al rey de Francia.",
+    "text": "The lands of Arras leave Flanders and pass to the king of France."
+   },
+   {
+    "anio": 1237,
+    "texto": "Luis IX de Francia crea el condado para su hermano.",
+    "text": "Louis IX of France creates the county for his brother."
+   },
+   {
+    "anio": 1302,
+    "texto": "Roberto II de Artois muere en la batalla de Courtrai y hereda su hija.",
+    "text": "Robert II of Artois dies at the battle of Courtrai and his daughter inherits."
+   },
+   {
+    "anio": 1384,
+    "texto": "El condado se une a los dominios de los duques de Borgoña.",
+    "text": "The county is joined to the dominions of the dukes of Burgundy."
+   },
+   {
+    "anio": 1477,
+    "texto": "El rey de Francia ocupa parte del territorio al morir Carlos I de Borgoña.",
+    "text": "The king of France occupies part of the territory on the death of Charles I of Burgundy."
+   },
+   {
+    "anio": 1493,
+    "texto": "El tratado de Senlis devuelve el condado a los Habsburgo.",
+    "text": "The treaty of Senlis returns the county to the Habsburgs."
+   },
+   {
+    "anio": 1530,
+    "texto": "El emperador crea el Consejo de Artois, un tribunal propio con sede en Arras.",
+    "text": "The emperor creates the Council of Artois, the county's own court, seated at Arras."
+   },
+   {
+    "anio": 1640,
+    "texto": "El ejército francés toma Arras durante la guerra entre Luis XIII y España.",
+    "text": "The French army takes Arras during the war between Louis XIII and Spain."
+   },
+   {
+    "anio": 1659,
+    "texto": "España cede a Francia casi todo el condado.",
+    "text": "Spain cedes almost all the county to France."
+   },
+   {
+    "anio": 1713,
+    "texto": "La paz de Utrecht confirma la posesión francesa.",
+    "text": "The Peace of Utrecht confirms French possession."
+   }
+  ]
+ },
+ "Namur": {
+  "resumen": "Condado de los Países Bajos situado donde se unen el Mosa y el Sambre. Nació de un distrito carolingio y pasó por las casas de Henao, Courtenay y Flandes. Felipe III de Borgoña lo compró en 1421. Su castillo hizo de la capital una de las fortalezas más disputadas en las guerras de Luis XIV.",
+  "summary": "A county of the Low Countries where the Meuse and the Sambre meet. It grew out of a Carolingian district and passed through the houses of Hainaut, Courtenay and Flanders. Philip III of Burgundy bought it in 1421. Its castle made the capital one of the most disputed fortresses in the wars of Louis XIV.",
+  "historia": {
+   "origen": "Los condes de Lomme poseían en el siglo X el castillo de Namur, y la fortaleza acabó dando su nombre a todo el condado. Alcanzó su mayor importancia con Alberto III, que murió en 1102. El obispo de Lieja y Henao se quedaron con parte de sus tierras.",
+   "gobierno": "La capital prosperó con la navegación por el Mosa y la fabricación de objetos de latón, hasta que el comercio se desplazó hacia Brujas y Colonia. En 1192 heredaron los condes de Henao. Namur fue después marquesado, gobernado por los Courtenay desde 1212 y más tarde por la casa de Flandes. Los condes nombraban a los magistrados de la ciudad y sofocaron varias revueltas.",
+   "desenlace": "Juan III de Namur vendió el condado a Felipe III de Borgoña en 1421 y lo conservó hasta su muerte. Con los demás Países Bajos pasó a los Habsburgo. Luis XIV de Francia tomó la ciudad en 1692, y Guillermo de Orange la recuperó tres años después. Desde 1714 gobernó la rama austríaca, y los ejércitos de la Francia revolucionaria pusieron fin a su dominio en 1794."
+  },
+  "history": {
+   "origen": "In the 10th century the counts of Lomme held the castle of Namur, and the fortress ended up giving its name to the whole county. It reached its greatest importance under Albert III, who died in 1102. The bishop of Liège and Hainaut took part of its lands.",
+   "gobierno": "The capital prospered from navigation on the Meuse and the making of brassware, until trade moved towards Bruges and Cologne. In 1192 the counts of Hainaut inherited it. Namur was then a marquisate, ruled by the Courtenay from 1212 and later by the house of Flanders. The counts appointed the magistrates of the city and put down several revolts.",
+   "desenlace": "John III of Namur sold the county to Philip III of Burgundy in 1421 and kept it until his death. With the rest of the Low Countries it passed to the Habsburgs. Louis XIV of France took the city in 1692, and William of Orange recovered it three years later. The Austrian branch ruled from 1714, and the armies of revolutionary France ended its rule in 1794."
+  },
+  "evolucion": [
+   {
+    "anio": 1102,
+    "texto": "Muere el conde Alberto III, que había llevado Namur a su mayor importancia.",
+    "text": "Count Albert III, who had brought Namur to its greatest importance, dies."
+   },
+   {
+    "anio": 1192,
+    "texto": "El condado pasa a los condes de Henao, emparentados con la familia anterior.",
+    "text": "The county passes to the counts of Hainaut, relatives of the previous family."
+   },
+   {
+    "anio": 1212,
+    "texto": "Los Courtenay reciben el marquesado de Namur.",
+    "text": "The Courtenay receive the marquisate of Namur."
+   },
+   {
+    "anio": 1421,
+    "texto": "Juan III de Namur vende el condado al duque de Borgoña.",
+    "text": "John III of Namur sells the county to the duke of Burgundy."
+   },
+   {
+    "anio": 1692,
+    "texto": "Luis XIV de Francia conquista la fortaleza.",
+    "text": "Louis XIV of France conquers the fortress."
+   },
+   {
+    "anio": 1695,
+    "texto": "Los aliados recuperan Namur tras un nuevo asedio.",
+    "text": "The allies recover Namur after a new siege."
+   },
+   {
+    "anio": 1714,
+    "texto": "Los Habsburgo de Austria comienzan a gobernar el condado.",
+    "text": "The Habsburgs of Austria begin to rule the county."
+   },
+   {
+    "anio": 1746,
+    "texto": "El ejército francés ocupa la ciudad durante la guerra de sucesión austríaca.",
+    "text": "The French army occupies the city during the War of the Austrian Succession."
+   },
+   {
+    "anio": 1794,
+    "texto": "Termina el gobierno de los Habsburgo cuando los ejércitos de la Francia revolucionaria ocupan el país.",
+    "text": "Habsburg rule ends when the armies of revolutionary France occupy the country."
+   }
+  ]
+ },
+ "Bar": {
+  "resumen": "Territorio de Lorena entre el Mosa y el Ornain, con capital en Bar-le-Duc. Fue condado hasta 1354 y después ducado. Una parte dependía del rey de Francia y la otra del emperador. Desde 1431 tuvo el mismo soberano que el ducado de Lorena, y los dos pasaron a Francia en 1766.",
+  "summary": "A territory in Lorraine between the Meuse and the Ornain, with its capital at Bar-le-Duc. It was a county until 1354 and then a duchy. One part depended on the king of France and the other on the emperor. From 1431 it had the same sovereign as the duchy of Lorraine, and both passed to France in 1766.",
+  "historia": {
+   "origen": "Carlomagno creó aquí un condado que se disputaron después los reinos francos del este y del oeste. Hacia 950 se convirtió en señorío hereditario de Federico, conde de las Ardenas, que también gobernó la Alta Lorena. Su línea masculina se extinguió en 1034, y heredó una rama de los condes de Montbéliard.",
+   "gobierno": "El conde Enrique III se casó con una hija del rey de Inglaterra y se vio envuelto en la guerra contra Francia. Tuvo que reconocer la soberanía del rey francés sobre una parte de sus tierras. En 1354 el condado fue elevado a ducado para Roberto, al parecer con el acuerdo del rey de Francia y del emperador.",
+   "desenlace": "El duque Eduardo III murió en 1415, y su hermano, el cardenal Luis, dejó el ducado a Renato I de Anjou. Renato recibió también Lorena en 1431, y los dos ducados compartieron su historia desde entonces. Estanislao I Leszczyński, antiguo rey de Polonia, los gobernó hasta su muerte en 1766. Ese año se incorporaron a Francia."
+  },
+  "history": {
+   "origen": "Charlemagne created a county here that was later disputed by the eastern and western Frankish kingdoms. Around 950 it became the hereditary lordship of Frederick, count of the Ardennes, who also ruled Upper Lorraine. His male line died out in 1034, and a branch of the counts of Montbéliard inherited.",
+   "gobierno": "Count Henry III married a daughter of the king of England and was drawn into the war against France. He had to recognise the sovereignty of the French king over part of his lands. In 1354 the county was raised to a duchy for Robert, apparently with the agreement of the king of France and the emperor.",
+   "desenlace": "Duke Edward III died in 1415, and his brother, Cardinal Louis, left the duchy to René I of Anjou. René also received Lorraine in 1431, and the two duchies shared their history from then on. Stanisław I Leszczyński, former king of Poland, ruled them until his death in 1766. That year they were incorporated into France."
+  },
+  "evolucion": [
+   {
+    "anio": 950,
+    "texto": "El condado se convierte en un señorío hereditario.",
+    "text": "The county becomes a hereditary lordship."
+   },
+   {
+    "anio": 1034,
+    "texto": "Se extingue la primera familia de condes y heredan los de Montbéliard.",
+    "text": "The first family of counts dies out and those of Montbéliard inherit."
+   },
+   {
+    "anio": 1354,
+    "texto": "Bar pasa de condado a ducado en favor de Roberto, todavía menor de edad.",
+    "text": "Bar is raised from a county to a duchy in favour of Robert, still a minor."
+   },
+   {
+    "anio": 1415,
+    "texto": "Muere el duque Eduardo III y hereda su hermano, que era cardenal.",
+    "text": "Duke Edward III dies and his brother, a cardinal, inherits."
+   },
+   {
+    "anio": 1431,
+    "texto": "Renato I de Anjou recibe Lorena y une los dos ducados.",
+    "text": "René I of Anjou receives Lorraine and unites the two duchies."
+   },
+   {
+    "anio": 1480,
+    "texto": "Muere Renato I de Anjou y la herencia pasa a su hija y a su nieto.",
+    "text": "René I of Anjou dies and the inheritance passes to his daughter and grandson."
+   },
+   {
+    "anio": 1737,
+    "texto": "Estanislao I Leszczyński recibe Bar y Lorena.",
+    "text": "Stanisław I Leszczyński receives Bar and Lorraine."
+   },
+   {
+    "anio": 1766,
+    "texto": "Los dos ducados pasan a Francia a la muerte de Estanislao I Leszczyński.",
+    "text": "Both duchies pass to France on the death of Stanisław I Leszczyński."
+   }
+  ]
+ },
+ "Cléveris": {
+  "resumen": "Principado del bajo Rin, junto a la actual frontera entre Alemania y los Países Bajos. Fue condado desde el siglo XI y ducado desde 1417. En el siglo XVI sus duques gobernaron también Jülich, Berg y Mark. La extinción de la familia en 1609 desató una disputa europea, y Cléveris pasó a Brandeburgo.",
+  "summary": "A principality on the lower Rhine, by the present border between Germany and the Netherlands. It was a county from the 11th century and a duchy from 1417. In the 16th century its dukes also ruled Jülich, Berg and Mark. The extinction of the family in 1609 unleashed a European dispute, and Cleves passed to Brandenburg.",
+  "historia": {
+   "origen": "El nombre viene de la roca sobre la que se levantó el castillo. Desde el siglo XI fue la residencia de unos condes del Imperio, y la ciudad creció a sus pies y recibió sus derechos en 1242. La primera familia se extinguió en el siglo XIV, y en 1368 heredaron los condes de Mark.",
+   "gobierno": "Adolfo I de Cléveris recibió el título de duque en 1417. La capital se unió al Rin por un canal y se convirtió en un centro comercial. Juan III de Cléveris se casó con la heredera de Jülich y Berg y formó uno de los Estados más extensos del oeste de Alemania. Le sucedió su hijo, Guillermo V de Cléveris, hermano de Ana, que fue reina de Inglaterra.",
+   "desenlace": "Juan Guillermo de Jülich-Cléveris-Berg murió sin hijos en 1609. Brandeburgo, Neoburgo y Sajonia reclamaron la herencia, y en 1614 Juan Segismundo de Brandeburgo se quedó con Cléveris y Mark. Fue una de las primeras posesiones de los Hohenzollern en el Rin. Francia lo ocupó en las guerras de la época napoleónica, y en 1815 volvió a Prusia."
+  },
+  "history": {
+   "origen": "The name comes from the rock on which the castle was built. From the 11th century it was the residence of counts of the Empire, and the town grew at its foot and received its rights in 1242. The first family died out in the 14th century, and in 1368 the counts of Mark inherited.",
+   "gobierno": "Adolf I of Cleves received the title of duke in 1417. The capital was linked to the Rhine by a canal and became a trading centre. John III of Cleves married the heiress of Jülich and Berg and formed one of the largest states in western Germany. He was succeeded by his son, William V of Cleves, brother of Anne, who was queen of England.",
+   "desenlace": "John William of Jülich-Cleves-Berg died childless in 1609. Brandenburg, Neuburg and Saxony claimed the inheritance, and in 1614 John Sigismund of Brandenburg kept Cleves and Mark. It was one of the first Hohenzollern possessions on the Rhine. France occupied it in the wars of the Napoleonic age, and in 1815 it returned to Prussia."
+  },
+  "evolucion": [
+   {
+    "anio": 1242,
+    "texto": "La ciudad de Cléveris recibe sus derechos municipales.",
+    "text": "The town of Cleves receives its municipal rights."
+   },
+   {
+    "anio": 1368,
+    "texto": "Los condes de Mark heredan el territorio.",
+    "text": "The counts of Mark inherit the territory."
+   },
+   {
+    "anio": 1417,
+    "texto": "Adolfo I de Cléveris recibe el título de duque de manos de Segismundo de Luxemburgo.",
+    "text": "Adolf I of Cleves receives the title of duke from Sigismund of Luxembourg."
+   },
+   {
+    "anio": 1521,
+    "texto": "Juan III de Cléveris reúne Cléveris, Mark, Jülich y Berg.",
+    "text": "John III of Cleves unites Cleves, Mark, Jülich and Berg."
+   },
+   {
+    "anio": 1609,
+    "texto": "Se extingue la familia ducal y comienza la disputa por la herencia.",
+    "text": "The ducal family dies out and the dispute over the inheritance begins."
+   },
+   {
+    "anio": 1614,
+    "texto": "Brandeburgo recibe Cléveris y el condado de Mark en el reparto de la herencia.",
+    "text": "Brandenburg receives Cleves and the county of Mark in the division of the inheritance."
+   },
+   {
+    "anio": 1815,
+    "texto": "Prusia recupera el territorio tras la ocupación francesa.",
+    "text": "Prussia recovers the territory after the French occupation."
+   }
+  ]
+ },
+ "Berg": {
+  "resumen": "Territorio de la orilla derecha del Rin, frente a Colonia, con capital en Düsseldorf en la Edad Moderna. Fue condado desde comienzos del siglo XII y ducado desde 1380. Compartió duque con Jülich y con Cléveris, y después con el Palatinado. Napoleón lo convirtió en gran ducado, y Prusia lo recibió en 1815.",
+  "summary": "A territory on the right bank of the Rhine, opposite Cologne, with its capital at Düsseldorf in the early modern period. It was a county from the beginning of the 12th century and a duchy from 1380. It shared its duke with Jülich and Cleves, and later with the Palatinate. Napoleon made it a grand duchy, and Prussia received it in 1815.",
+  "historia": {
+   "origen": "Los condes de Berg aparecen en los documentos desde 1101. La primera familia se extinguió en 1225 y sus tierras pasaron a otros linajes de la región, hasta que se unieron con las de los señores de Jülich. El condado fue elevado a ducado en 1380.",
+   "gobierno": "Guillermo IV de Jülich-Berg murió en 1511 y dejó solo una hija. El marido de esta, Juan III de Cléveris, reunió todas las herencias del bajo Rin. Los tres ducados tuvieron el mismo soberano durante un siglo, hasta la muerte de Juan Guillermo de Jülich-Cléveris-Berg. El emperador intentó quedarse con el territorio, pero en 1614 lo obtuvo Wolfgang Guillermo del Palatinado-Neuburg.",
+   "desenlace": "Los duques heredaron el Palatinado en 1685, y Carlos Teodoro del Palatinado-Neoburgo añadió Baviera. Maximiliano IV José de Baviera entregó Berg a Napoleón en 1806. El emperador lo hizo gran ducado para Joaquín Murat, y cuando este pasó a Nápoles lo dio a un sobrino, Napoleón Luis Bonaparte. El Estado desapareció en 1813, y el Congreso de Viena lo asignó a Prusia."
+  },
+  "history": {
+   "origen": "The counts of Berg appear in documents from 1101. The first family died out in 1225 and its lands passed to other lineages of the region, until they were joined to those of the lords of Jülich. The county was raised to a duchy in 1380.",
+   "gobierno": "William IV of Jülich-Berg died in 1511 and left only a daughter. Her husband, John III of Cleves, united all the inheritances of the lower Rhine. The three duchies had the same sovereign for a century, until the death of John William of Jülich-Cleves-Berg. The emperor tried to keep the territory, but in 1614 it went to Wolfgang William of Palatinate-Neuburg.",
+   "desenlace": "The dukes inherited the Palatinate in 1685, and Charles Theodore of the Palatinate-Neuburg added Bavaria. Maximilian IV Joseph of Bavaria handed Berg to Napoleon in 1806. The emperor made it a grand duchy for Joachim Murat, and when Murat moved to Naples he gave it to a nephew, Napoléon Louis Bonaparte. The state disappeared in 1813, and the Congress of Vienna assigned it to Prussia."
+  },
+  "evolucion": [
+   {
+    "anio": 1101,
+    "texto": "Los condes de Berg aparecen por primera vez en los documentos.",
+    "text": "The counts of Berg appear in documents for the first time."
+   },
+   {
+    "anio": 1225,
+    "texto": "Se extingue la primera familia de condes y sus tierras pasan a otros linajes.",
+    "text": "The first family of counts dies out and its lands pass to other lineages."
+   },
+   {
+    "anio": 1380,
+    "texto": "El condado de Berg se convierte en ducado del Imperio.",
+    "text": "The county of Berg becomes a duchy of the Empire."
+   },
+   {
+    "anio": 1511,
+    "texto": "Juan III de Cléveris hereda Berg y Jülich por su matrimonio.",
+    "text": "John III of Cleves inherits Berg and Jülich through his marriage."
+   },
+   {
+    "anio": 1614,
+    "texto": "El territorio pasa a los príncipes de Neoburgo tras la disputa por la herencia de Cléveris.",
+    "text": "The territory passes to the princes of Neuburg after the dispute over the Cleves inheritance."
+   },
+   {
+    "anio": 1777,
+    "texto": "El duque de Berg hereda también Baviera.",
+    "text": "The duke of Berg also inherits Bavaria."
+   },
+   {
+    "anio": 1806,
+    "texto": "Napoleón crea el gran ducado para Joaquín Murat.",
+    "text": "Napoleon creates the grand duchy for Joachim Murat."
+   },
+   {
+    "anio": 1815,
+    "texto": "El Congreso de Viena entrega Berg a Prusia, que lo une a su provincia del Rin.",
+    "text": "The Congress of Vienna gives Berg to Prussia, which joins it to its Rhine province."
+   }
+  ]
+ },
+ "Mecklemburgo": {
+  "sinEnlace": [
+   "León"
+  ],
+  "resumen": "Ducado de la costa alemana del Báltico, entre Lübeck y Pomerania. Sus señores descendían de un príncipe eslavo que se hizo cristiano y vasallo de Enrique el León en 1167. La familia gobernó hasta 1918, casi siempre dividida en varias ramas. La nobleza y las ciudades conservaron una asamblea común a todo el país.",
+  "summary": "A duchy on the German coast of the Baltic, between Lübeck and Pomerania. Its lords descended from a Slavic prince who became a Christian and a vassal of Henry the Lion in 1167. The family ruled until 1918, almost always divided into several branches. The nobility and the towns kept an assembly common to the whole country.",
+  "historia": {
+   "origen": "El país estaba habitado por los obodritas, un pueblo eslavo. Enrique el León, duque de Sajonia, venció en 1160 a su príncipe Niklot. Pribislav, hijo de este, aceptó el bautismo y recibió la mayor parte de las tierras como vasallo. En el siglo XIII llegaron colonos alemanes y se fundaron decenas de ciudades.",
+   "gobierno": "Alberto II de Mecklemburgo recibió el título de duque en 1348 y añadió el condado de Schwerin diez años después. Su hijo, Alberto de Suecia, llegó a ser rey de ese país. Rostock y Wismar prosperaron con el comercio del Báltico, y Rostock tuvo universidad desde 1419. Juan Alberto I de Mecklemburgo gobernó cuando se estableció la Reforma.",
+   "desenlace": "El general imperial Wallenstein expulsó a los duques en la guerra de los Treinta Años, y Suecia los repuso en 1631. El reparto de 1701 creó los ducados de Schwerin y Strelitz. Carlos Leopoldo de Mecklemburgo-Schwerin se enfrentó con la nobleza, y el acuerdo de 1755 fijó los derechos de los estamentos. Los dos Estados fueron grandes ducados desde 1815 y desaparecieron como monarquías en 1918."
+  },
+  "history": {
+   "origen": "The country was inhabited by the Obotrites, a Slavic people. Henry the Lion, duke of Saxony, defeated their prince Niklot in 1160. Pribislav, his son, accepted baptism and received most of the lands as a vassal. German settlers arrived in the 13th century and dozens of towns were founded.",
+   "gobierno": "Albert II of Mecklenburg received the title of duke in 1348 and added the county of Schwerin ten years later. His son, Albert of Sweden, became king of that country. Rostock and Wismar prospered from Baltic trade, and Rostock had a university from 1419. John Albert I of Mecklenburg ruled when the Reformation was established.",
+   "desenlace": "The imperial general Wallenstein drove out the dukes in the Thirty Years' War, and Sweden restored them in 1631. The partition of 1701 created the duchies of Schwerin and Strelitz. Charles Leopold of Mecklenburg-Schwerin clashed with the nobility, and the agreement of 1755 settled the rights of the estates. The two states were grand duchies from 1815 and disappeared as monarchies in 1918."
+  },
+  "evolucion": [
+   {
+    "anio": 1160,
+    "texto": "El príncipe obodrita Niklot muere en la guerra contra Sajonia.",
+    "text": "The Obotrite prince Niklot dies in the war against Saxony."
+   },
+   {
+    "anio": 1167,
+    "texto": "Su hijo Pribislav recupera las tierras como vasallo de Enrique el León.",
+    "text": "His son Pribislav recovers the lands as a vassal of Henry the Lion."
+   },
+   {
+    "anio": 1348,
+    "texto": "Alberto II de Mecklemburgo recibe el título de duque.",
+    "text": "Albert II of Mecklenburg receives the title of duke."
+   },
+   {
+    "anio": 1358,
+    "texto": "El condado de Schwerin se une al ducado por compra.",
+    "text": "The county of Schwerin is joined to the duchy by purchase."
+   },
+   {
+    "anio": 1419,
+    "texto": "Se funda la universidad de Rostock, una de las primeras del norte de Europa.",
+    "text": "The university of Rostock is founded, one of the first in northern Europe."
+   },
+   {
+    "anio": 1549,
+    "texto": "El ducado adopta la Reforma luterana en una asamblea.",
+    "text": "The duchy adopts the Lutheran Reformation in an assembly."
+   },
+   {
+    "anio": 1627,
+    "texto": "Las tropas de Wallenstein expulsan a los duques, que regresan con ayuda sueca.",
+    "text": "Wallenstein's troops drive out the dukes, who return with Swedish help."
+   },
+   {
+    "anio": 1701,
+    "texto": "El país se divide entre las ramas de Schwerin y Strelitz.",
+    "text": "The country is divided between the branches of Schwerin and Strelitz."
+   },
+   {
+    "anio": 1755,
+    "texto": "El duque y la nobleza firman el acuerdo que regula sus derechos.",
+    "text": "The duke and the nobility sign the agreement that regulates their rights."
+   },
+   {
+    "anio": 1815,
+    "texto": "El Congreso de Viena reconoce dos grandes ducados.",
+    "text": "The Congress of Vienna recognises two grand duchies."
+   }
+  ]
+ },
+ "Baden": {
+  "resumen": "Estado del suroeste de Alemania, a lo largo de la orilla derecha del Rin y de la Selva Negra. Lo gobernó desde 1112 una familia que descendía de los Zähringen. Estuvo dividido en dos margraviatos durante más de dos siglos. Napoleón lo amplió y lo convirtió en gran ducado en 1806.",
+  "summary": "A state in south-west Germany, along the right bank of the Rhine and the Black Forest. It was ruled from 1112 by a family descended from the Zähringen. It was divided into two margraviates for more than two centuries. Napoleon enlarged it and made it a grand duchy in 1806.",
+  "historia": {
+   "origen": "Germán, de la casa de Zähringen, tuvo en el siglo XI los castillos de Hochberg y de Baden. Su hijo usó el título de margrave de Baden desde 1112. Los descendientes añadieron tierras durante siglos, pero las repartían con frecuencia entre los hermanos.",
+   "gobierno": "Bernardo I limitó las divisiones a comienzos del siglo XV. Cristóbal I de Baden volvió a reunir todas las tierras, pero en 1515 dejó el gobierno y sus hijos se las repartieron. Bernardo III de Baden-Baden y Ernesto de Baden-Durlach fundaron las dos ramas que gobernaron por separado hasta el siglo XVIII.",
+   "desenlace": "La rama de Baden-Baden se extinguió en 1771. Heredó Carlos Federico de Baden, que reunió el país y mantuvo la capital en Karlsruhe. Aliado de Francia, multiplicó su territorio y fue elector en 1803 y gran duque en 1806. Carlos de Baden concedió una constitución en 1818. La revolución de 1849 proclamó la república durante unas semanas. Baden entró en el Imperio alemán y su monarquía terminó en 1918."
+  },
+  "history": {
+   "origen": "Hermann, of the house of Zähringen, held the castles of Hochberg and Baden in the 11th century. His son used the title of margrave of Baden from 1112. Their descendants added lands for centuries, but often divided them among brothers.",
+   "gobierno": "Bernard I limited the divisions at the beginning of the 15th century. Christopher I of Baden brought all the lands together again, but in 1515 he left the government and his sons divided them. Bernard III of Baden-Baden and Ernest of Baden-Durlach founded the two branches that ruled separately until the 18th century.",
+   "desenlace": "The Baden-Baden branch died out in 1771. Charles Frederick of Baden inherited, reunited the country and kept the capital at Karlsruhe. As an ally of France he multiplied his territory and became elector in 1803 and grand duke in 1806. Charles, Grand Duke of Baden granted a constitution in 1818. The revolution of 1849 proclaimed a republic for a few weeks. Baden entered the German Empire and its monarchy ended in 1918."
+  },
+  "evolucion": [
+   {
+    "anio": 1112,
+    "texto": "Un señor de la casa de Zähringen usa por primera vez el título de margrave de Baden.",
+    "text": "A lord of the house of Zähringen uses the title of margrave of Baden for the first time."
+   },
+   {
+    "anio": 1515,
+    "texto": "Los hijos de Cristóbal I de Baden dividen el margraviato.",
+    "text": "The sons of Christopher I of Baden divide the margraviate."
+   },
+   {
+    "anio": 1771,
+    "texto": "Carlos Federico de Baden reúne las dos partes al extinguirse la otra rama.",
+    "text": "Charles Frederick of Baden reunites the two parts when the other branch dies out."
+   },
+   {
+    "anio": 1803,
+    "texto": "El margrave recibe la dignidad de elector y amplía mucho su territorio.",
+    "text": "The margrave receives the dignity of elector and greatly enlarges his territory."
+   },
+   {
+    "anio": 1806,
+    "texto": "Baden se convierte en gran ducado y entra en la Confederación del Rin.",
+    "text": "Baden becomes a grand duchy and joins the Confederation of the Rhine."
+   },
+   {
+    "anio": 1818,
+    "texto": "El gran duque concede una constitución.",
+    "text": "The grand duke grants a constitution."
+   },
+   {
+    "anio": 1849,
+    "texto": "Las tropas prusianas ponen fin a la revolución republicana.",
+    "text": "Prussian troops put an end to the republican revolution."
+   },
+   {
+    "anio": 1918,
+    "texto": "El gran ducado se convierte en república.",
+    "text": "The grand duchy becomes a republic."
+   }
+  ]
+ },
+ "Hesse": {
+  "resumen": "Landgraviato del centro de Alemania, con sedes en Marburgo y Kassel. Se separó de Turingia en el siglo XIII, cuando una hija de santa Isabel defendió los derechos de su hijo. Felipe I de Hesse lo convirtió en una de las potencias de la Reforma. A su muerte, en 1567, se dividió entre sus hijos.",
+  "summary": "A landgraviate in central Germany, with seats at Marburg and Kassel. It separated from Thuringia in the 13th century, when a daughter of Saint Elizabeth defended the rights of her son. Philip I of Hesse made it one of the powers of the Reformation. On his death in 1567 it was divided among his sons.",
+  "historia": {
+   "origen": "Hesse perteneció a los landgraves de Turingia desde el siglo XII. La línea masculina de estos se extinguió en 1247 y estalló una guerra por la herencia. Sofía de Brabante consiguió Hesse para su hijo, Enrique I de Hesse, que renunció a cambio a Turingia.",
+   "gobierno": "El rey de Romanos hizo a Enrique príncipe del Imperio en 1292. Sus descendientes dividieron el país varias veces entre Kassel y Marburgo. Luis I de Hesse añadió el condado de Ziegenhain. La herencia de Katzenelnbogen llevó el territorio hasta el Rin en 1479, y Guillermo II de Hesse volvió a reunir todas las tierras.",
+   "desenlace": "Felipe I de Hesse adoptó la Reforma y en 1526 formó con Sajonia la primera alianza de príncipes luteranos. Fundó en Marburgo una universidad protestante. Al morir repartió el landgraviato entre sus cuatro hijos. Dos de las partes duraron poco, y quedaron los Estados de Hesse-Kassel y Hesse-Darmstadt."
+  },
+  "history": {
+   "origen": "Hesse belonged to the landgraves of Thuringia from the 12th century. Their male line died out in 1247 and a war broke out over the inheritance. Sophia of Brabant won Hesse for her son, Henry I, Landgrave of Hesse, who gave up Thuringia in exchange.",
+   "gobierno": "The king of the Romans made Henry a prince of the Empire in 1292. His descendants divided the country several times between Kassel and Marburg. Louis I, Landgrave of Hesse added the county of Ziegenhain. The inheritance of Katzenelnbogen carried the territory to the Rhine in 1479, and William II, Landgrave of Hesse brought all the lands together again.",
+   "desenlace": "Philip I of Hesse adopted the Reformation and in 1526 formed with Saxony the first alliance of Lutheran princes. He founded a Protestant university at Marburg. On his death he divided the landgraviate among his four sons. Two of the parts did not last long, and the states of Hesse-Kassel and Hesse-Darmstadt remained."
+  },
+  "evolucion": [
+   {
+    "anio": 1247,
+    "texto": "Muere el último landgrave de Turingia y empieza la guerra por su herencia.",
+    "text": "The last landgrave of Thuringia dies and the war over his inheritance begins."
+   },
+   {
+    "anio": 1267,
+    "texto": "Enrique I de Hesse es reconocido como señor del país.",
+    "text": "Henry I, Landgrave of Hesse is recognised as lord of the country."
+   },
+   {
+    "anio": 1292,
+    "texto": "El landgrave recibe la dignidad de príncipe del Imperio.",
+    "text": "The landgrave receives the dignity of prince of the Empire."
+   },
+   {
+    "anio": 1373,
+    "texto": "El emperador declara indivisible el landgraviato.",
+    "text": "The emperor declares the landgraviate indivisible."
+   },
+   {
+    "anio": 1479,
+    "texto": "La herencia de Katzenelnbogen extiende Hesse hasta el Rin.",
+    "text": "The inheritance of Katzenelnbogen extends Hesse to the Rhine."
+   },
+   {
+    "anio": 1526,
+    "texto": "Felipe I de Hesse se alía con el elector de Sajonia para defender la Reforma.",
+    "text": "Philip I of Hesse allies with the elector of Saxony to defend the Reformation."
+   },
+   {
+    "anio": 1567,
+    "texto": "Los cuatro hijos de Felipe I de Hesse se reparten el territorio.",
+    "text": "The four sons of Philip I of Hesse divide the territory among themselves."
+   }
+  ]
+ },
+ "Hesse-Kassel": {
+  "resumen": "Estado del norte de Hesse, con capital en Kassel, creado en el reparto de 1567. Su príncipe fue también rey de Suecia entre 1730 y 1751. En 1803 obtuvo la dignidad de elector. Napoleón lo incorporó al reino de Westfalia, y Prusia se lo anexionó en 1866 por haber apoyado a Austria.",
+  "summary": "A state in northern Hesse, with its capital at Kassel, created in the partition of 1567. Its prince was also king of Sweden between 1730 and 1751. In 1803 he obtained the dignity of elector. Napoleon incorporated it into the kingdom of Westphalia, and Prussia annexed it in 1866 for having supported Austria.",
+  "historia": {
+   "origen": "Felipe I de Hesse repartió sus tierras, y el hijo mayor, Guillermo IV de Hesse-Kassel, recibió la mitad del territorio con la ciudad de Kassel. Su rama se quedó después con otras partes de la herencia. La división con Hesse-Darmstadt se reconoció formalmente en la paz de Westfalia.",
+   "gobierno": "Mauricio de Hesse-Kassel eligió el calvinismo. Guillermo V de Hesse-Kassel luchó del lado de Suecia en la guerra de los Treinta Años. Carlos I de Hesse-Kassel acogió a protestantes franceses expulsados de su país. Su hijo se casó con la reina de Suecia y fue rey con el nombre de Federico I de Suecia, mientras su hermano administraba el landgraviato.",
+   "desenlace": "Guillermo IX de Hesse-Kassel fue nombrado elector en 1803. Napoleón ocupó sus tierras tres años después y las unió en 1807 al reino de Westfalia, gobernado por su hermano Jerónimo. El elector regresó en 1813. Una constitución liberal, aprobada en 1831, provocó largos conflictos con los príncipes. En la guerra de 1866 el país se alineó con Austria, y Prusia lo convirtió en provincia."
+  },
+  "history": {
+   "origen": "Philip I of Hesse divided his lands, and his eldest son, William IV of Hesse-Kassel, received half the territory with the city of Kassel. His branch later kept other parts of the inheritance. The division from Hesse-Darmstadt was formally recognised in the Peace of Westphalia.",
+   "gobierno": "Maurice of Hesse-Kassel chose Calvinism. William V of Hesse-Kassel fought on the side of Sweden in the Thirty Years' War. Charles I of Hesse-Kassel took in French Protestants expelled from their country. His son married the queen of Sweden and became king as Frederick I of Sweden, while his brother administered the landgraviate.",
+   "desenlace": "William IX of Hesse-Kassel was made elector in 1803. Napoleon occupied his lands three years later and in 1807 joined them to the kingdom of Westphalia, ruled by his brother Jérôme. The elector returned in 1813. A liberal constitution, approved in 1831, caused long conflicts with the princes. In the war of 1866 the country sided with Austria, and Prussia made it a province."
+  },
+  "evolucion": [
+   {
+    "anio": 1567,
+    "texto": "Guillermo IV de Hesse-Kassel recibe su parte de la herencia.",
+    "text": "William IV of Hesse-Kassel receives his share of the inheritance."
+   },
+   {
+    "anio": 1648,
+    "texto": "La paz de Westfalia reconoce la división de Hesse.",
+    "text": "The Peace of Westphalia recognises the division of Hesse."
+   },
+   {
+    "anio": 1730,
+    "texto": "El rey de Suecia hereda también Hesse-Kassel.",
+    "text": "The king of Sweden also inherits Hesse-Kassel."
+   },
+   {
+    "anio": 1751,
+    "texto": "Guillermo VIII de Hesse-Kassel sucede a su hermano y termina la unión con Suecia.",
+    "text": "William VIII of Hesse-Kassel succeeds his brother and the union with Sweden ends."
+   },
+   {
+    "anio": 1803,
+    "texto": "El landgrave recibe la dignidad de elector pocos años antes del fin del Imperio.",
+    "text": "The landgrave receives the dignity of elector a few years before the end of the Empire."
+   },
+   {
+    "anio": 1807,
+    "texto": "El territorio se une al reino de Westfalia, creado por Napoleón para su hermano.",
+    "text": "The territory is joined to the kingdom of Westphalia, created by Napoleon for his brother."
+   },
+   {
+    "anio": 1831,
+    "texto": "El electorado recibe una constitución liberal.",
+    "text": "The electorate receives a liberal constitution."
+   },
+   {
+    "anio": 1866,
+    "texto": "Prusia se anexiona Hesse-Kassel, que había apoyado a Austria en la guerra.",
+    "text": "Prussia annexes Hesse-Kassel, which had supported Austria in the war."
+   }
+  ]
+ },
+ "Hesse-Darmstadt": {
+  "resumen": "Estado del sur de Hesse, con capital en Darmstadt, nacido del reparto de 1567. Sus príncipes eran luteranos, pero apoyaron casi siempre al emperador. Fue gran ducado desde 1806 y ganó Maguncia tras la caída de Napoleón. Conservó su independencia en 1866 y formó parte del Imperio alemán hasta 1918.",
+  "summary": "A state in southern Hesse, with its capital at Darmstadt, born of the partition of 1567. Its princes were Lutheran, but almost always supported the emperor. It was a grand duchy from 1806 and gained Mainz after the fall of Napoleon. It kept its independence in 1866 and was part of the German Empire until 1918.",
+  "historia": {
+   "origen": "Jorge I de Hesse-Darmstadt era el hijo menor de Felipe I de Hesse y recibió la parte más pequeña de la herencia, al sur del Meno. Su Estado creció con las tierras de un hermano que murió sin descendencia. La separación de Kassel fue definitiva desde la paz de Westfalia.",
+   "gobierno": "Luis V de Hesse-Darmstadt disputó a sus parientes de Kassel la herencia de Marburgo. En la guerra de los Treinta Años, él y Jorge II de Hesse-Darmstadt se pusieron del lado del emperador, aunque eran luteranos. Durante los siglos XVII y XVIII los landgraves buscaron el apoyo de Austria y participaron en las guerras contra Francia.",
+   "desenlace": "Luis X de Hesse-Darmstadt entró en la Confederación del Rin en 1806 y tomó el título de gran duque. El Congreso de Viena le dio Worms y otras tierras del Rin, y en 1816 recibió Maguncia. Concedió una constitución en 1820. El gran ducado apoyó a Austria en 1866 y perdió algunos territorios ante Prusia. Entró en el Imperio alemán en 1871, y el último gran duque fue depuesto en 1918."
+  },
+  "history": {
+   "origen": "George I of Hesse-Darmstadt was the youngest son of Philip I of Hesse and received the smallest part of the inheritance, south of the Main. His state grew with the lands of a brother who died without descendants. The separation from Kassel was final from the Peace of Westphalia.",
+   "gobierno": "Louis V of Hesse-Darmstadt disputed the inheritance of Marburg with his relatives of Kassel. In the Thirty Years' War he and George II of Hesse-Darmstadt took the side of the emperor, although they were Lutherans. During the 17th and 18th centuries the landgraves sought the support of Austria and took part in the wars against France.",
+   "desenlace": "Louis X of Hesse-Darmstadt entered the Confederation of the Rhine in 1806 and took the title of grand duke. The Congress of Vienna gave him Worms and other lands on the Rhine, and in 1816 he received Mainz. He granted a constitution in 1820. The grand duchy supported Austria in 1866 and lost some territories to Prussia. It entered the German Empire in 1871, and the last grand duke was deposed in 1918."
+  },
+  "evolucion": [
+   {
+    "anio": 1567,
+    "texto": "Jorge I de Hesse-Darmstadt recibe la parte del sur al dividirse la herencia de su padre.",
+    "text": "George I of Hesse-Darmstadt receives the southern part when his father's inheritance is divided."
+   },
+   {
+    "anio": 1648,
+    "texto": "La paz de Westfalia confirma la separación de Hesse-Kassel.",
+    "text": "The Peace of Westphalia confirms the separation from Hesse-Kassel."
+   },
+   {
+    "anio": 1806,
+    "texto": "El landgrave se convierte en gran duque al entrar en la Confederación del Rin.",
+    "text": "The landgrave becomes a grand duke on joining the Confederation of the Rhine."
+   },
+   {
+    "anio": 1816,
+    "texto": "El gran ducado recibe la fortaleza de Maguncia.",
+    "text": "The grand duchy receives the fortress of Mainz."
+   },
+   {
+    "anio": 1820,
+    "texto": "Se aprueba la constitución del gran ducado.",
+    "text": "The constitution of the grand duchy is approved."
+   },
+   {
+    "anio": 1866,
+    "texto": "Prusia se queda con parte de la Alta Hesse.",
+    "text": "Prussia takes part of Upper Hesse."
+   },
+   {
+    "anio": 1918,
+    "texto": "La revolución alemana pone fin a la monarquía y depone al último gran duque.",
+    "text": "The German revolution puts an end to the monarchy and deposes the last grand duke."
+   }
+  ]
+ },
+ "Urbino": {
+  "resumen": "Ducado del centro de Italia, en los montes de las Marcas, que dependía del papa. Los Montefeltro lo gobernaron desde el siglo XIII, y el papa los hizo duques en 1443. La corte de Federico da Montefeltro fue una de las más admiradas del Renacimiento. Los Della Rovere lo tuvieron hasta 1631, cuando volvió a la Iglesia.",
+  "summary": "A duchy in central Italy, in the hills of the Marche, that depended on the pope. The Montefeltro ruled it from the 13th century, and the pope made them dukes in 1443. The court of Federico da Montefeltro was one of the most admired of the Renaissance. The Della Rovere held it until 1631, when it returned to the Church.",
+  "historia": {
+   "origen": "Urbino estaba incluida en las donaciones de los reyes francos a la Iglesia. Los emperadores de la casa de Hohenstaufen la dieron como feudo a los Montefeltro en 1213. Guido el Viejo y sus sucesores formaron alrededor de la ciudad un Estado que llegaba hasta Cagli y Gubbio.",
+   "gobierno": "Guidantonio da Montefeltro gobernó hasta 1443, y ese año el papa concedió a la familia el título de duque. Federico da Montefeltro, capitán de fama, reunió en su palacio a artistas y formó una gran biblioteca. Guidobaldo da Montefeltro perdió el ducado entre 1502 y 1503. No tuvo hijos y dejó la herencia a Francesco Maria I della Rovere.",
+   "desenlace": "El papa León X entregó el ducado en 1516 a su sobrino, Lorenzo II de’ Medici, pero los Della Rovere lo recuperaron en 1521. Guidobaldo II della Rovere y Francesco Maria II della Rovere conservaron un Estado pequeño y ordenado. Este último sobrevivió a su único hijo, y al morir en 1631 el ducado pasó a la Iglesia. La ciudad decayó con rapidez."
+  },
+  "history": {
+   "origen": "Urbino was included in the donations of the Frankish kings to the Church. The emperors of the house of Hohenstaufen gave it as a fief to the Montefeltro in 1213. Guido the Elder and his successors formed around the city a state that reached as far as Cagli and Gubbio.",
+   "gobierno": "Guidantonio da Montefeltro ruled until 1443, and that year the pope granted the family the title of duke. Federico da Montefeltro, a famous captain, gathered artists in his palace and formed a great library. Guidobaldo da Montefeltro lost the duchy between 1502 and 1503. He had no children and left the inheritance to Francesco Maria I della Rovere.",
+   "desenlace": "In 1516 Pope Leo X gave the duchy to his nephew, Lorenzo II de’ Medici, but the Della Rovere recovered it in 1521. Guidobaldo II della Rovere and Francesco Maria II della Rovere kept a small and orderly state. The latter outlived his only son, and on his death in 1631 the duchy passed to the Church. The city declined rapidly."
+  },
+  "evolucion": [
+   {
+    "anio": 1213,
+    "texto": "Los Montefeltro reciben Urbino como feudo de los emperadores.",
+    "text": "The Montefeltro receive Urbino as a fief from the emperors."
+   },
+   {
+    "anio": 1443,
+    "texto": "El papa Eugenio IV convierte el condado en ducado.",
+    "text": "Pope Eugene IV makes the county a duchy."
+   },
+   {
+    "anio": 1444,
+    "texto": "Federico da Montefeltro comienza un gobierno de casi cuarenta años.",
+    "text": "Federico da Montefeltro begins a rule of almost forty years."
+   },
+   {
+    "anio": 1502,
+    "texto": "Guidobaldo da Montefeltro pierde el ducado durante unos meses.",
+    "text": "Guidobaldo da Montefeltro loses the duchy for some months."
+   },
+   {
+    "anio": 1508,
+    "texto": "Los Della Rovere heredan Urbino al morir sin hijos Guidobaldo da Montefeltro.",
+    "text": "The Della Rovere inherit Urbino when Guidobaldo da Montefeltro dies without children."
+   },
+   {
+    "anio": 1516,
+    "texto": "El papa León X quita el ducado a los Della Rovere y se lo da a un Medici.",
+    "text": "Pope Leo X takes the duchy from the Della Rovere and gives it to a Medici."
+   },
+   {
+    "anio": 1521,
+    "texto": "Francesco Maria I della Rovere recupera sus tierras.",
+    "text": "Francesco Maria I della Rovere recovers his lands."
+   },
+   {
+    "anio": 1631,
+    "texto": "Muere el último duque y el papa toma posesión del territorio.",
+    "text": "The last duke dies and the pope takes possession of the territory."
+   }
+  ]
+ },
+ "Provenza": {
+  "resumen": "Condado del sureste de Francia, entre el Ródano, los Alpes y el Mediterráneo. Perteneció al Imperio y tuvo gobernantes propios hasta 1481. Lo rigieron primero los condes de Barcelona y después los Anjou, que eran también reyes de Nápoles. El último conde lo dejó en herencia al rey de Francia.",
+  "summary": "A county in south-east France, between the Rhône, the Alps and the Mediterranean. It belonged to the Empire and had its own rulers until 1481. It was governed first by the counts of Barcelona and then by the Anjou, who were also kings of Naples. The last count left it as an inheritance to the king of France.",
+  "historia": {
+   "origen": "Provenza fue un reino breve en el siglo IX y se unió después al de Borgoña, que pasó a depender del emperador. La última heredera de los condes locales, Dulce, se casó en 1112 con el conde de Barcelona y le cedió sus derechos al año siguiente.",
+   "gobierno": "Los condes de la casa de Barcelona defendieron el país de los de Tolosa, y las ciudades vivieron un siglo de prosperidad. Alfonso II de Provenza y Ramón Berenguer IV de Provenza fueron los últimos de esa rama. Beatriz de Provenza heredó en 1245 y se casó con Carlos I de Anjou, que conquistó Nápoles. Los papas residieron en Aviñón desde 1309, y Juana I de Nápoles les cedió la ciudad.",
+   "desenlace": "Juana I de Nápoles adoptó a Luis I de Anjou, que se quedó con Provenza pero no pudo conquistar Nápoles. Luis II de Anjou, Luis III de Anjou y Renato I de Anjou siguieron intentándolo. El sobrino de Renato murió en 1481 y dejó el condado a Luis XI de Francia. La unión se proclamó en 1486, con la promesa de respetar las instituciones del país. Desde 1501 tuvo un tribunal supremo propio en Aix."
+  },
+  "history": {
+   "origen": "Provence was a short-lived kingdom in the 9th century and was later united with that of Burgundy, which came to depend on the emperor. The last heiress of the local counts, Douce, married the count of Barcelona in 1112 and ceded her rights to him the following year.",
+   "gobierno": "The counts of the house of Barcelona defended the country against those of Toulouse, and the cities enjoyed a century of prosperity. Alfonso II of Provence and Ramon Berenguer IV of Provence were the last of that branch. Beatrice of Provence inherited in 1245 and married Charles I of Anjou, who conquered Naples. The popes lived at Avignon from 1309, and Joanna I of Naples ceded the city to them.",
+   "desenlace": "Joanna I of Naples adopted Louis I of Anjou, who kept Provence but could not conquer Naples. Louis II of Anjou, Louis III of Anjou and René I of Anjou went on trying. René's nephew died in 1481 and left the county to Louis XI of France. The union was proclaimed in 1486, with the promise to respect the institutions of the country. From 1501 it had its own supreme court at Aix."
+  },
+  "evolucion": [
+   {
+    "anio": 1112,
+    "texto": "La heredera de Provenza se casa con el conde de Barcelona.",
+    "text": "The heiress of Provence marries the count of Barcelona."
+   },
+   {
+    "anio": 1209,
+    "texto": "Ramón Berenguer IV de Provenza hereda el condado.",
+    "text": "Ramon Berenguer IV of Provence inherits the county."
+   },
+   {
+    "anio": 1246,
+    "texto": "Carlos I de Anjou se casa con Beatriz de Provenza y recibe el gobierno del condado.",
+    "text": "Charles I of Anjou marries Beatrice of Provence and receives the government of the county."
+   },
+   {
+    "anio": 1309,
+    "texto": "El papa establece su residencia en Aviñón, donde la corte pontificia seguirá durante décadas.",
+    "text": "The pope takes up residence in Avignon, where the papal court will remain for decades."
+   },
+   {
+    "anio": 1382,
+    "texto": "Luis I de Anjou hereda Provenza por adopción.",
+    "text": "Louis I of Anjou inherits Provence by adoption."
+   },
+   {
+    "anio": 1434,
+    "texto": "Renato I de Anjou sucede a su hermano.",
+    "text": "René I of Anjou succeeds his brother."
+   },
+   {
+    "anio": 1481,
+    "texto": "El último conde deja Provenza al rey de Francia.",
+    "text": "The last count leaves Provence to the king of France."
+   },
+   {
+    "anio": 1486,
+    "texto": "Se proclama la unión con Francia, que promete respetar las leyes del país.",
+    "text": "Union with France is proclaimed, with a promise to respect the laws of the country."
+   },
+   {
+    "anio": 1501,
+    "texto": "Se crea en Aix el Parlamento de Provenza, el tribunal supremo del país.",
+    "text": "The Parlement of Provence, the supreme court of the country, is created at Aix."
+   }
+  ]
+ },
+ "Ferrara": {
+  "resumen": "Ciudad del delta del Po que gobernó la casa de Este durante casi tres siglos. Era un feudo del papa, y sus señores fueron duques desde 1471. La corte protegió a músicos, pintores y poetas. Cuando se extinguió la línea principal, en 1597, el papa reclamó el ducado, y los Este se trasladaron a Módena.",
+  "summary": "A city of the Po delta that the house of Este ruled for almost three centuries. It was a fief of the pope, and its lords were dukes from 1471. The court protected musicians, painters and poets. When the main line died out in 1597, the pope claimed the duchy, and the Este moved to Modena.",
+  "historia": {
+   "origen": "Ferrara aparece en el siglo VIII como sede de un ducado lombardo y pasó a los papas, que la dieron en feudo a los marqueses de Canossa en 988. Las facciones de la ciudad lucharon por el poder en los siglos XII y XIII. Vencieron los Este, y el papa reconoció su gobierno en 1332.",
+   "gobierno": "El marqués Alberto fundó la universidad en 1391. Nicolás III de Este y su hijo Leonello de Este atrajeron a humanistas y pintores. Borso de Este recibió del papa el título de duque en 1471. Hércules I de Este amplió la ciudad y mantuvo una corte famosa por su teatro y su música. Alfonso I de Este resistió los ataques de los papas durante las guerras de Italia.",
+   "desenlace": "Hércules II de Este se casó con la francesa Renata, que protegió a los calvinistas. Alfonso II de Este murió en 1597 sin hijos. El papa Clemente VIII no reconoció a su heredero y ocupó Ferrara al año siguiente. La corte se fue a Módena, y la ciudad perdió riqueza y población. Los franceses la tomaron en 1796, volvió al papa en 1815 y se unió al reino de Italia en 1860."
+  },
+  "history": {
+   "origen": "Ferrara appears in the 8th century as the seat of a Lombard duchy and passed to the popes, who gave it as a fief to the marquises of Canossa in 988. The factions of the city fought for power in the 12th and 13th centuries. The Este won, and the pope recognised their rule in 1332.",
+   "gobierno": "Marquis Alberto founded the university in 1391. Niccolò III d’Este and his son Leonello d’Este attracted humanists and painters. Borso d’Este received the title of duke from the pope in 1471. Ercole I d’Este enlarged the city and kept a court famous for its theatre and music. Alfonso I d’Este withstood the attacks of the popes during the Italian Wars.",
+   "desenlace": "Ercole II d’Este married the French princess Renée, who protected the Calvinists. Alfonso II d’Este died in 1597 without children. Pope Clement VIII did not recognise his heir and occupied Ferrara the following year. The court left for Modena, and the city lost wealth and population. The French took it in 1796, it returned to the pope in 1815 and joined the kingdom of Italy in 1860."
+  },
+  "evolucion": [
+   {
+    "anio": 988,
+    "texto": "El papa entrega Ferrara a los marqueses de Canossa.",
+    "text": "The pope gives Ferrara to the marquises of Canossa."
+   },
+   {
+    "anio": 1332,
+    "texto": "La Santa Sede reconoce el gobierno de los Este.",
+    "text": "The Holy See recognises the rule of the Este."
+   },
+   {
+    "anio": 1391,
+    "texto": "El marqués Alberto de Este funda la universidad de Ferrara.",
+    "text": "The marquis Alberto d'Este founds the university of Ferrara."
+   },
+   {
+    "anio": 1471,
+    "texto": "Borso de Este recibe el título de duque de Ferrara.",
+    "text": "Borso d’Este receives the title of duke of Ferrara."
+   },
+   {
+    "anio": 1505,
+    "texto": "Alfonso I de Este sucede a su padre y defiende el ducado en las guerras de Italia.",
+    "text": "Alfonso I d'Este succeeds his father and defends the duchy in the Italian Wars."
+   },
+   {
+    "anio": 1597,
+    "texto": "Muere sin hijos Alfonso II de Este, y el papa no acepta a su heredero.",
+    "text": "Alfonso II d'Este dies without children, and the pope does not accept his heir."
+   },
+   {
+    "anio": 1598,
+    "texto": "El papa Clemente VIII incorpora Ferrara a sus Estados y la corte se traslada a Módena.",
+    "text": "Pope Clement VIII incorporates Ferrara into his States and the court moves to Modena."
+   },
+   {
+    "anio": 1796,
+    "texto": "El ejército francés ocupa la ciudad y termina el primer periodo de gobierno papal.",
+    "text": "The French army occupies the city and the first period of papal government ends."
+   }
+  ]
+ },
+ "Prusia": {
+  "resumen": "Territorio del Báltico que dio nombre a uno de los grandes Estados de Europa. Lo conquistó la Orden Teutónica en el siglo XIII, fue ducado en 1525 y reino desde 1701. Los Hohenzollern lo unieron a Brandeburgo y lo ampliaron con Silesia, Polonia occidental y Renania. Prusia dirigió la unificación de Alemania.",
+  "summary": "A Baltic territory that gave its name to one of the great states of Europe. It was conquered by the Teutonic Order in the 13th century, became a duchy in 1525 and a kingdom in 1701. The Hohenzollerns joined it to Brandenburg and enlarged it with Silesia, western Poland and the Rhineland. Prussia led the unification of Germany.",
+  "historia": {
+   "origen": "Los prusianos eran un pueblo báltico pagano. La Orden Teutónica recibió el país del emperador en 1226 y lo conquistó en el resto del siglo. Los caballeros fueron derrotados por Polonia en Tannenberg, y desde 1466 solo conservaron la parte oriental, como vasallos del rey polaco. Alberto de Prusia, gran maestre, se hizo luterano y convirtió esa parte en un ducado hereditario.",
+   "gobierno": "Alberto Federico de Prusia murió en 1618, y heredó su yerno, el elector de Brandeburgo. Federico Guillermo de Brandeburgo formó un ejército permanente y logró que Polonia renunciara a su soberanía en 1660. Federico I de Prusia se coronó rey en 1701. Federico Guillermo I de Prusia organizó la administración, y Federico II de Prusia conquistó Silesia y tomó parte en el primer reparto de Polonia.",
+   "desenlace": "Federico Guillermo III de Prusia fue vencido por Napoleón y perdió la mitad del reino en 1807. Las reformas de Stein y Hardenberg prepararon la recuperación. En 1815 Prusia recibió Renania, Westfalia y parte de Sajonia, y después formó una unión aduanera con casi todos los Estados alemanes. Guillermo I de Prusia y su ministro Bismarck vencieron a Austria en 1866 y a Francia en 1870. El rey fue proclamado emperador alemán en 1871, y la monarquía terminó en 1918."
+  },
+  "history": {
+   "origen": "The Prussians were a pagan Baltic people. The Teutonic Order received the country from the emperor in 1226 and conquered it over the rest of the century. The knights were defeated by Poland at Tannenberg, and from 1466 they kept only the eastern part, as vassals of the Polish king. Albert of Prussia, the grand master, became a Lutheran and turned that part into a hereditary duchy.",
+   "gobierno": "Albert Frederick of Prussia died in 1618, and his son-in-law, the elector of Brandenburg, inherited. Frederick William of Brandenburg formed a standing army and got Poland to give up its sovereignty in 1660. Frederick I of Prussia crowned himself king in 1701. Frederick William I of Prussia organised the administration, and Frederick II of Prussia conquered Silesia and took part in the first partition of Poland.",
+   "desenlace": "Frederick William III of Prussia was defeated by Napoleon and lost half the kingdom in 1807. The reforms of Stein and Hardenberg prepared the recovery. In 1815 Prussia received the Rhineland, Westphalia and part of Saxony, and it later formed a customs union with almost all the German states. William I of Prussia and his minister Bismarck defeated Austria in 1866 and France in 1870. The king was proclaimed German emperor in 1871, and the monarchy ended in 1918."
+  },
+  "evolucion": [
+   {
+    "anio": 1226,
+    "texto": "El emperador concede Prusia a la Orden Teutónica.",
+    "text": "The emperor grants Prussia to the Teutonic Order."
+   },
+   {
+    "anio": 1466,
+    "texto": "La Orden cede la parte occidental a Polonia y reconoce a su rey como señor.",
+    "text": "The Order cedes the western part to Poland and recognises its king as lord."
+   },
+   {
+    "anio": 1525,
+    "texto": "Alberto de Prusia transforma las tierras de la Orden en un ducado.",
+    "text": "Albert of Prussia turns the lands of the Order into a duchy."
+   },
+   {
+    "anio": 1618,
+    "texto": "El elector de Brandeburgo hereda el ducado de su suegro, Alberto Federico de Prusia.",
+    "text": "The elector of Brandenburg inherits the duchy from his father-in-law, Albert Frederick of Prussia."
+   },
+   {
+    "anio": 1660,
+    "texto": "La paz de Oliva libera a Prusia de la soberanía polaca.",
+    "text": "The Peace of Oliva frees Prussia from Polish sovereignty."
+   },
+   {
+    "anio": 1701,
+    "texto": "Federico I de Prusia toma el título de rey y se corona en Königsberg.",
+    "text": "Frederick I of Prussia takes the title of king and crowns himself at Königsberg."
+   },
+   {
+    "anio": 1740,
+    "texto": "Federico II de Prusia llega al trono e invade Silesia.",
+    "text": "Frederick II of Prussia comes to the throne and invades Silesia."
+   },
+   {
+    "anio": 1807,
+    "texto": "La paz de Tilsit quita a Prusia la mitad de su territorio.",
+    "text": "The Peace of Tilsit takes half its territory from Prussia."
+   },
+   {
+    "anio": 1815,
+    "texto": "El Congreso de Viena entrega Renania y Westfalia a Prusia.",
+    "text": "The Congress of Vienna gives the Rhineland and Westphalia to Prussia."
+   },
+   {
+    "anio": 1850,
+    "texto": "El reino recibe la constitución que estará en vigor hasta 1918.",
+    "text": "The kingdom receives the constitution that will remain in force until 1918."
+   },
+   {
+    "anio": 1871,
+    "texto": "Guillermo I de Prusia es proclamado emperador alemán.",
+    "text": "William I of Prussia is proclaimed German emperor."
+   }
+  ]
+ },
+ "Anjou": {
+  "resumen": "Territorio del oeste de Francia, alrededor de Angers. Sus condes fundaron la dinastía Plantagenet y llegaron al trono de Inglaterra en 1154. Los reyes de Francia lo conquistaron y lo dieron después a miembros de su familia, que reinaron en Nápoles. Fue ducado desde 1360 y volvió a la Corona en 1480.",
+  "summary": "A territory in western France, around Angers. Its counts founded the Plantagenet dynasty and came to the throne of England in 1154. The kings of France conquered it and later gave it to members of their family, who reigned in Naples. It was a duchy from 1360 and returned to the Crown in 1480.",
+  "historia": {
+   "origen": "La primera dinastía de condes comenzó con Fulco el Rojo a finales del siglo IX. Sus sucesores fueron señores casi independientes. Fulco V de Anjou casó a su hijo, Godofredo V de Anjou, con Matilde, hija del rey de Inglaterra. De ese matrimonio nació Enrique II de Inglaterra.",
+   "gobierno": "Enrique II de Inglaterra unió Anjou, Normandía y la corona inglesa. Los ingleses adoptaron algunas de las instituciones angevinas. Juan I de Inglaterra perdió el condado frente al rey de Francia. Luis IX de Francia lo entregó en 1246 a su hermano Carlos I de Anjou, que conquistó Nápoles y fundó allí una nueva dinastía.",
+   "desenlace": "El condado volvió al rey en 1350. Luis I de Anjou, hijo de Juan II de Francia, lo recibió pocos años después y fue duque desde 1360. En 1382 intentó hacerse con Nápoles, y su nieto Renato I de Anjou llegó a reinar allí. A la muerte de Renato, en 1480, Luis XI de Francia incorporó el ducado a la Corona. Desde entonces fue sobre todo un título para príncipes, como el que llevó Felipe V de España antes de reinar."
+  },
+  "history": {
+   "origen": "The first dynasty of counts began with Fulk the Red at the end of the 9th century. His successors were almost independent lords. Fulk V of Anjou married his son, Geoffrey V of Anjou, to Matilda, daughter of the king of England. Henry II of England was born of that marriage.",
+   "gobierno": "Henry II of England united Anjou, Normandy and the English crown. The English adopted some of the Angevin institutions. John of England lost the county to the king of France. Louis IX of France gave it in 1246 to his brother Charles I of Anjou, who conquered Naples and founded a new dynasty there.",
+   "desenlace": "The county returned to the king in 1350. Louis I of Anjou, son of John II of France, received it a few years later and was duke from 1360. In 1382 he tried to win Naples, and his grandson René I of Anjou came to reign there. On René's death in 1480, Louis XI of France incorporated the duchy into the Crown. From then on it was above all a title for princes, like the one Philip V of Spain bore before he reigned."
+  },
+  "evolucion": [
+   {
+    "anio": 1127,
+    "texto": "Godofredo V de Anjou se casa con la heredera de Inglaterra.",
+    "text": "Geoffrey V of Anjou marries the heiress of England."
+   },
+   {
+    "anio": 1154,
+    "texto": "El conde de Anjou llega a ser rey de Inglaterra con el nombre de Enrique II.",
+    "text": "The count of Anjou becomes king of England as Henry II."
+   },
+   {
+    "anio": 1203,
+    "texto": "Juan I de Inglaterra pierde Anjou frente a Francia.",
+    "text": "John of England loses Anjou to France."
+   },
+   {
+    "anio": 1246,
+    "texto": "Carlos I de Anjou recibe el condado de su hermano, Luis IX de Francia.",
+    "text": "Charles I of Anjou receives the county from his brother, Louis IX of France."
+   },
+   {
+    "anio": 1360,
+    "texto": "Anjou se convierte en ducado para Luis I de Anjou.",
+    "text": "Anjou becomes a duchy for Louis I of Anjou."
+   },
+   {
+    "anio": 1382,
+    "texto": "Luis I de Anjou marcha a la conquista de Nápoles.",
+    "text": "Louis I of Anjou sets out to conquer Naples."
+   },
+   {
+    "anio": 1480,
+    "texto": "Muere Renato I de Anjou y Luis XI de Francia incorpora el ducado a la Corona.",
+    "text": "René I of Anjou dies and Louis XI of France incorporates the duchy into the Crown."
+   },
+   {
+    "anio": 1481,
+    "texto": "Se extingue la segunda casa de Anjou con el sobrino de Renato.",
+    "text": "The second house of Anjou dies out with René's nephew."
+   }
+  ]
+ }
+}

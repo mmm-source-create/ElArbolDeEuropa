@@ -89,7 +89,7 @@
 {"anio":939,"texto":"Ramiro II de León derrota en Simancas al califa Abderramán III.","text":"Ramiro II of León defeats Caliph Abd al-Rahman III at Simancas."},
 {"anio":1037,"texto":"Fernando I vence a Bermudo III y une León con Castilla.","text":"Ferdinand I defeats Bermudo III and unites León with Castile."},
 {"anio":1157,"texto":"Fernando II de León recibe el reino al dividirse la herencia de Alfonso VII.","text":"Ferdinand II of León receives the kingdom when the inheritance of Alfonso VII is divided."},
-{"anio":1188,"texto":"Los magnates proclaman rey a Alfonso IX de León.","text":"The magnates proclaim Alfonso IX of León king."},
+{"anio":1188,"texto":"Los magnates proclaman rey a Alfonso IX de León, que reúne una curia en la capital.","text":"The magnates proclaim Alfonso IX of León king, and he summons an assembly in the capital."},
 {"anio":1230,"texto":"Fernando III hereda el reino y lo une para siempre a Castilla.","text":"Ferdinand III inherits the kingdom and joins it to Castile for good."}]},
 "Aragón":{
 "sinEnlace":["Alfonso I"],
@@ -149,10 +149,10 @@
 "gobierno":"After the deaths of Alexander III and his granddaughter Margaret, Edward I of England arbitrated between the claimants and in 1292 gave the throne to John Balliol, whom he later removed. Robert I was crowned in 1306 and secured the kingdom with the victory at Bannockburn. The Stewarts began with Robert II in 1371. The alliance with France led to the defeat at Flodden, where James IV died in 1513.",
 "desenlace":"Parliament adopted the reformed faith in 1560, and Mary, Queen of Scots, had to abdicate in 1567. Her son, James VI, inherited England in 1603 and ruled Scotland from London. The attempts of Charles I to impose the Anglican liturgy provoked the National Covenant of 1638 and war. In 1707 the parliaments approved the union; supporters of the Stuarts later rose without success in 1715 and 1745."},
 "evolucion":[
-{"anio":1040,"texto":"Macbeth mata a Duncan I y ocupa el trono.","text":"Macbeth kills Duncan I and takes the throne."},
+{"anio":1040,"texto":"Macbeth mata a Duncan I, ocupa el trono y reina durante diecisiete años.","text":"Macbeth kills Duncan I, takes the throne and reigns for seventeen years."},
 {"anio":1124,"texto":"David I empieza un reinado que introduce el feudalismo normando.","text":"David I begins a reign that introduces Norman feudalism."},
 {"anio":1296,"texto":"Eduardo I de Inglaterra invade el reino y destituye a Juan de Balliol.","text":"Edward I of England invades the kingdom and removes John Balliol."},
-{"anio":1314,"texto":"Roberto I derrota a los ingleses en Bannockburn.","text":"Robert I defeats the English at Bannockburn."},
+{"anio":1314,"texto":"Roberto I derrota a los ingleses en Bannockburn y asegura la independencia.","text":"Robert I defeats the English at Bannockburn and secures independence."},
 {"anio":1371,"texto":"Roberto II, nieto de Roberto I, inaugura la dinastía Estuardo.","text":"Robert II, grandson of Robert I, begins the Stewart dynasty."},
 {"anio":1513,"texto":"Jacobo IV muere en Flodden luchando contra los ingleses.","text":"James IV dies at Flodden fighting the English."},
 {"anio":1560,"texto":"El parlamento rompe con Roma y adopta la confesión reformada.","text":"Parliament breaks with Rome and adopts the reformed confession."},
