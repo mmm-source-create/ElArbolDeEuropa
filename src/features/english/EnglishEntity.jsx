@@ -1,3 +1,4 @@
+import Breadcrumbs from '../../components/Breadcrumbs.jsx';
 import EntityEvidence from '../../components/ClaimLink.jsx';
 import '../public/thumbnailLookup.js';
 import {escudoDe,nombreEmblema} from '../../content/dinastias/escudos.js';
@@ -34,7 +35,7 @@ function EnglishDynasty({data:d}){
  const [resumenParts,...restParts]=linkedParts([d.resumen||'',d.origen,d.trayectoria,d.legado],d.enlaces);
  const historyParts={Origin:restParts[0],Development:restParts[1],Legacy:restParts[2]};
  return <main className="public-main dynasty-page">
-  <nav className="public-breadcrumbs" aria-label="Breadcrumb"><a href="/en">Home</a><span>›</span><a href="/en/dynasties">Dynasties</a><span>›</span><span aria-current="page">{d.nombre}</span></nav>
+  <Breadcrumbs locale="en" items={[{label:'Home',href:'/en'},{label:'Dynasties',href:'/en/dynasties'},{label:d.nombre}]}/>
   <header className="public-page-title dynasty-hero">
    {d.arms?<figure className="dynasty-hero-figure"><DynastyArms dinastia={d.key} size={76} locale="en"/></figure>:<div className="public-page-icon"><Shield size={22}/></div>}
    <span>{`Houses and lineages · ${historySections.length?'History of the house':'People in the Atlas'}`}</span><h1>{d.nombre}</h1>{d.resumen?.trim()&&<p><LinkedText parts={resumenParts}/></p>}

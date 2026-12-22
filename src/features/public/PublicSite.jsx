@@ -34,6 +34,7 @@ const INFO_PAGES = {
       // 7.19.0: a plain summary first, in the words people search with.
       { title: "En pocas palabras", paragraphs: [
         `El Árbol de Europa es un árbol genealógico interactivo y gratuito de la realeza y la nobleza europeas, unido a un mapa histórico de Europa. Reúne ${n(SITE_META.personCount)} personas, ${n(SITE_META.dynastyCount)} dinastías y casas nobles, ${n(SITE_META.territoryCount)} territorios y ${n(SITE_META.storyCount)} historias guiadas, sobre todo entre 1200 y 1800.`,
+        "Se puede entrar por cinco índices: personas, dinastías, territorios, acontecimientos e historias. A ellos se suman el atlas interactivo y el mapa de Europa por años.",
         "Cada persona tiene su ficha con fechas, padres, cónyuges, hijos, títulos, reinados y las fuentes que los documentan. El atlas está en español y en inglés y no exige registrarse."
       ]},
       { title: "Para qué sirve", paragraphs: [

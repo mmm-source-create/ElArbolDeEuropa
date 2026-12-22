@@ -61,18 +61,7 @@ export function PublicLayout({ children, pathname, prerendered = false }) {
   return <div className="public-site"><SiteHeader pathname={pathname} prerendered={prerendered}/>{children}<SiteFooter /></div>;
 }
 
-export function Breadcrumbs({ items, locale = 'es' }) {
-  return (
-    <nav className="public-breadcrumbs" aria-label={locale === 'en' ? 'Breadcrumb' : 'Migas de pan'}>
-      {items.map((item, index) => (
-        <React.Fragment key={`${item.label}-${index}`}>
-          {index > 0 && <span aria-hidden="true">›</span>}
-          {item.href ? <a href={item.href}>{item.label}</a> : <span aria-current="page">{item.label}</span>}
-        </React.Fragment>
-      ))}
-    </nav>
-  );
-}
+export {default as Breadcrumbs} from '../../components/Breadcrumbs.jsx';
 
 // 6.3.2: a record brings the thumbnails of the people it links (`thumb`).
 // Catalogue and dynasty pages register a lookup over the portrait table, so a

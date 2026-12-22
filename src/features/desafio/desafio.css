@@ -10,20 +10,9 @@
 .desafio-page-main {
   width: min(1180px, calc(100% - 32px));
   margin: 0 auto;
-  padding: 26px 0 62px;
+  padding: 34px 0 62px;
   box-sizing: border-box;
 }
-
-.desafio-breadcrumbs {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  margin: 0 0 18px;
-  color: var(--eade-muted-soft, #8A7F65);
-  font: 650 var(--fs-2xs, 10px)/1.4 var(--eade-sans, sans-serif);
-}
-.desafio-breadcrumbs a { color: var(--eade-muted, #6B6350); text-decoration: none; }
-.desafio-breadcrumbs a:hover { color: var(--eade-wine, #7A2E2E); }
 
 .desafio-shell {
   width: min(980px, 100%);
@@ -759,7 +748,7 @@
 }
 
 @media (max-width: 620px) {
-  .desafio-page-main { width: min(100% - 20px, 1180px); padding-top: 18px; }
+  .desafio-page-main { width: min(100% - 32px, 1180px); padding-top: 22px; }
   .desafio-hub { padding-top: 18px; }
   .desafio-level-card { grid-template-columns: auto 1fr; }
   .desafio-level-card > span { grid-column: 1 / -1; }
