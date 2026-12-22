@@ -1,0 +1,301 @@
+{
+ "person:JAKOB1BADEN:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Baden",
+    "url": "https://fmg.ac/Projects/MedLands/BADEN.htm",
+    "locator": "MedLands: «JAKOB von Baden , son of BERNHARD I Markgraf von Baden & his second wife Anna von Oettingen (15 Mar 1407-Mühlburg 13 Oct 1453, bur Baden-Baden Stiftskirche)» … «He succeeded in 1431 as JAKOB I Markgraf von Baden .» … «He founded the Kollegiatkirche at Baden-Baden 1453.»",
+    "locatorEn": "MedLands: “JAKOB von Baden , son of BERNHARD I Markgraf von Baden & his second wife Anna von Oettingen (15 Mar 1407-Mühlburg 13 Oct 1453, bur Baden-Baden Stiftskirche)” … “He succeeded in 1431 as JAKOB I Markgraf von Baden .” … “He founded the Kollegiatkirche at Baden-Baden 1453.”"
+   }
+  ]
+ },
+ "person:JAKOB1BADEN:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Baden",
+    "url": "https://fmg.ac/Projects/MedLands/BADEN.htm",
+    "locator": "MedLands: «JAKOB von Baden , son of BERNHARD I Markgraf von Baden & his second wife Anna von Oettingen (15 Mar 1407-Mühlburg 13 Oct 1453, bur Baden-Baden Stiftskirche)» … «He succeeded in 1431 as JAKOB I Markgraf von Baden .» … «He founded the Kollegiatkirche at Baden-Baden 1453.»",
+    "locatorEn": "MedLands: “JAKOB von Baden , son of BERNHARD I Markgraf von Baden & his second wife Anna von Oettingen (15 Mar 1407-Mühlburg 13 Oct 1453, bur Baden-Baden Stiftskirche)” … “He succeeded in 1431 as JAKOB I Markgraf von Baden .” … “He founded the Kollegiatkirche at Baden-Baden 1453.”"
+   }
+  ]
+ },
+ "person:JAKOB1BADEN:government:Baden:1431:1453:Margrave": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Baden",
+    "url": "https://fmg.ac/Projects/MedLands/BADEN.htm",
+    "locator": "MedLands: «JAKOB von Baden , son of BERNHARD I Markgraf von Baden & his second wife Anna von Oettingen (15 Mar 1407-Mühlburg 13 Oct 1453, bur Baden-Baden Stiftskirche)» … «He succeeded in 1431 as JAKOB I Markgraf von Baden .» … «He founded the Kollegiatkirche at Baden-Baden 1453.»",
+    "locatorEn": "MedLands: “JAKOB von Baden , son of BERNHARD I Markgraf von Baden & his second wife Anna von Oettingen (15 Mar 1407-Mühlburg 13 Oct 1453, bur Baden-Baden Stiftskirche)” … “He succeeded in 1431 as JAKOB I Markgraf von Baden .” … “He founded the Kollegiatkirche at Baden-Baden 1453.”"
+   }
+  ]
+ },
+ "person:JAKOB1BADEN:spouse:CATALINALORENABADEN": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Baden",
+    "url": "https://fmg.ac/Projects/MedLands/BADEN.htm",
+    "locator": "MedLands: «m (before 25 Jul 1422) CATHERINE de Lorraine , daughter of CHARLES II Duke of Lorraine & his wife Pfalzgräfin Margareta (1407-Baden-Baden 1 Mar 1439, bur Baden-Baden Stiftskirche).» … «Jakob I & his wife had seven children: 1. KARL (-Pforzheim 24 Feb 1475, bur Baden-Baden Stiftskirche)»",
+    "locatorEn": "MedLands: “m (before 25 Jul 1422) CATHERINE de Lorraine , daughter of CHARLES II Duke of Lorraine & his wife Pfalzgräfin Margareta (1407-Baden-Baden 1 Mar 1439, bur Baden-Baden Stiftskirche).” … “Jakob I & his wife had seven children: 1. KARL (-Pforzheim 24 Feb 1475, bur Baden-Baden Stiftskirche)”"
+   }
+  ]
+ },
+ "person:CATALINALORENABADEN:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Baden",
+    "url": "https://fmg.ac/Projects/MedLands/BADEN.htm",
+    "locator": "MedLands: «m (before 25 Jul 1422) CATHERINE de Lorraine , daughter of CHARLES II Duke of Lorraine & his wife Pfalzgräfin Margareta (1407-Baden-Baden 1 Mar 1439, bur Baden-Baden Stiftskirche).» … «Jakob I & his wife had seven children: 1. KARL (-Pforzheim 24 Feb 1475, bur Baden-Baden Stiftskirche)»",
+    "locatorEn": "MedLands: “m (before 25 Jul 1422) CATHERINE de Lorraine , daughter of CHARLES II Duke of Lorraine & his wife Pfalzgräfin Margareta (1407-Baden-Baden 1 Mar 1439, bur Baden-Baden Stiftskirche).” … “Jakob I & his wife had seven children: 1. KARL (-Pforzheim 24 Feb 1475, bur Baden-Baden Stiftskirche)”"
+   }
+  ]
+ },
+ "person:CATALINALORENABADEN:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Baden",
+    "url": "https://fmg.ac/Projects/MedLands/BADEN.htm",
+    "locator": "MedLands: «m (before 25 Jul 1422) CATHERINE de Lorraine , daughter of CHARLES II Duke of Lorraine & his wife Pfalzgräfin Margareta (1407-Baden-Baden 1 Mar 1439, bur Baden-Baden Stiftskirche).» … «Jakob I & his wife had seven children: 1. KARL (-Pforzheim 24 Feb 1475, bur Baden-Baden Stiftskirche)»",
+    "locatorEn": "MedLands: “m (before 25 Jul 1422) CATHERINE de Lorraine , daughter of CHARLES II Duke of Lorraine & his wife Pfalzgräfin Margareta (1407-Baden-Baden 1 Mar 1439, bur Baden-Baden Stiftskirche).” … “Jakob I & his wife had seven children: 1. KARL (-Pforzheim 24 Feb 1475, bur Baden-Baden Stiftskirche)”"
+   }
+  ]
+ },
+ "person:CATALINALORENABADEN:spouse:JAKOB1BADEN": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Baden",
+    "url": "https://fmg.ac/Projects/MedLands/BADEN.htm",
+    "locator": "MedLands: «m (before 25 Jul 1422) CATHERINE de Lorraine , daughter of CHARLES II Duke of Lorraine & his wife Pfalzgräfin Margareta (1407-Baden-Baden 1 Mar 1439, bur Baden-Baden Stiftskirche).» … «Jakob I & his wife had seven children: 1. KARL (-Pforzheim 24 Feb 1475, bur Baden-Baden Stiftskirche)»",
+    "locatorEn": "MedLands: “m (before 25 Jul 1422) CATHERINE de Lorraine , daughter of CHARLES II Duke of Lorraine & his wife Pfalzgräfin Margareta (1407-Baden-Baden 1 Mar 1439, bur Baden-Baden Stiftskirche).” … “Jakob I & his wife had seven children: 1. KARL (-Pforzheim 24 Feb 1475, bur Baden-Baden Stiftskirche)”"
+   }
+  ]
+ },
+ "person:JUANCRISTIANSULZBACH:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Palatinate",
+    "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+    "locator": "MedLands: «6. JOHANN CHRISTIAN JOSEPH Pfalzgraf zu Sulzbach (Sulzbach 23 Jan 1700-Sulzbach 20 Jul 1733, bur Sulzbach Mariä Himmelfahrtskirche) . Markies van Bergen op Zoom 1722, by right of his first wife. He succeeded his father in 1733 as Pfalzgraf und Herzog von Sulzbach .»",
+    "locatorEn": "MedLands: “6. JOHANN CHRISTIAN JOSEPH Pfalzgraf zu Sulzbach (Sulzbach 23 Jan 1700-Sulzbach 20 Jul 1733, bur Sulzbach Mariä Himmelfahrtskirche) . Markies van Bergen op Zoom 1722, by right of his first wife. He succeeded his father in 1733 as Pfalzgraf und Herzog von Sulzbach .”"
+   }
+  ]
+ },
+ "person:JUANCRISTIANSULZBACH:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Palatinate",
+    "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+    "locator": "MedLands: «6. JOHANN CHRISTIAN JOSEPH Pfalzgraf zu Sulzbach (Sulzbach 23 Jan 1700-Sulzbach 20 Jul 1733, bur Sulzbach Mariä Himmelfahrtskirche) . Markies van Bergen op Zoom 1722, by right of his first wife. He succeeded his father in 1733 as Pfalzgraf und Herzog von Sulzbach .»",
+    "locatorEn": "MedLands: “6. JOHANN CHRISTIAN JOSEPH Pfalzgraf zu Sulzbach (Sulzbach 23 Jan 1700-Sulzbach 20 Jul 1733, bur Sulzbach Mariä Himmelfahrtskirche) . Markies van Bergen op Zoom 1722, by right of his first wife. He succeeded his father in 1733 as Pfalzgraf und Herzog von Sulzbach .”"
+   }
+  ]
+ },
+ "person:JUANCRISTIANSULZBACH:spouse:MARIEHENRIETTELATOUR": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Palatinate",
+    "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+    "locator": "MedLands: «m firstly (Bergen op Zoom 15 Feb 1722) MARIE HENRIETTE LEOPOLDINE de La Tour , Markiezin van Bergen op Zoom , daughter of FRANÇOIS EGON Comte d’Auvergne, dit le Prince d'Auvergne, Markies van Bergen op Zoom & his wife Marie Anne de Croÿ de Ligne d’Arenberg (Bergen op Zoom 24 Oct 1708-Hilpoltstein 28 Jul 1728, bur Sulzbach Mariä Himmelfahrtskirche).»",
+    "locatorEn": "MedLands: “m firstly (Bergen op Zoom 15 Feb 1722) MARIE HENRIETTE LEOPOLDINE de La Tour , Markiezin van Bergen op Zoom , daughter of FRANÇOIS EGON Comte d’Auvergne, dit le Prince d'Auvergne, Markies van Bergen op Zoom & his wife Marie Anne de Croÿ de Ligne d’Arenberg (Bergen op Zoom 24 Oct 1708-Hilpoltstein 28 Jul 1728, bur Sulzbach Mariä Himmelfahrtskirche).”"
+   }
+  ]
+ },
+ "person:MARIEHENRIETTELATOUR:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Palatinate",
+    "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+    "locator": "MedLands: «m firstly (Bergen op Zoom 15 Feb 1722) MARIE HENRIETTE LEOPOLDINE de La Tour , Markiezin van Bergen op Zoom , daughter of FRANÇOIS EGON Comte d’Auvergne, dit le Prince d'Auvergne, Markies van Bergen op Zoom & his wife Marie Anne de Croÿ de Ligne d’Arenberg (Bergen op Zoom 24 Oct 1708-Hilpoltstein 28 Jul 1728, bur Sulzbach Mariä Himmelfahrtskirche).»",
+    "locatorEn": "MedLands: “m firstly (Bergen op Zoom 15 Feb 1722) MARIE HENRIETTE LEOPOLDINE de La Tour , Markiezin van Bergen op Zoom , daughter of FRANÇOIS EGON Comte d’Auvergne, dit le Prince d'Auvergne, Markies van Bergen op Zoom & his wife Marie Anne de Croÿ de Ligne d’Arenberg (Bergen op Zoom 24 Oct 1708-Hilpoltstein 28 Jul 1728, bur Sulzbach Mariä Himmelfahrtskirche).”"
+   }
+  ]
+ },
+ "person:MARIEHENRIETTELATOUR:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Palatinate",
+    "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+    "locator": "MedLands: «m firstly (Bergen op Zoom 15 Feb 1722) MARIE HENRIETTE LEOPOLDINE de La Tour , Markiezin van Bergen op Zoom , daughter of FRANÇOIS EGON Comte d’Auvergne, dit le Prince d'Auvergne, Markies van Bergen op Zoom & his wife Marie Anne de Croÿ de Ligne d’Arenberg (Bergen op Zoom 24 Oct 1708-Hilpoltstein 28 Jul 1728, bur Sulzbach Mariä Himmelfahrtskirche).»",
+    "locatorEn": "MedLands: “m firstly (Bergen op Zoom 15 Feb 1722) MARIE HENRIETTE LEOPOLDINE de La Tour , Markiezin van Bergen op Zoom , daughter of FRANÇOIS EGON Comte d’Auvergne, dit le Prince d'Auvergne, Markies van Bergen op Zoom & his wife Marie Anne de Croÿ de Ligne d’Arenberg (Bergen op Zoom 24 Oct 1708-Hilpoltstein 28 Jul 1728, bur Sulzbach Mariä Himmelfahrtskirche).”"
+   }
+  ]
+ },
+ "person:MARIEHENRIETTELATOUR:spouse:JUANCRISTIANSULZBACH": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Palatinate",
+    "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+    "locator": "MedLands: «m firstly (Bergen op Zoom 15 Feb 1722) MARIE HENRIETTE LEOPOLDINE de La Tour , Markiezin van Bergen op Zoom , daughter of FRANÇOIS EGON Comte d’Auvergne, dit le Prince d'Auvergne, Markies van Bergen op Zoom & his wife Marie Anne de Croÿ de Ligne d’Arenberg (Bergen op Zoom 24 Oct 1708-Hilpoltstein 28 Jul 1728, bur Sulzbach Mariä Himmelfahrtskirche).»",
+    "locatorEn": "MedLands: “m firstly (Bergen op Zoom 15 Feb 1722) MARIE HENRIETTE LEOPOLDINE de La Tour , Markiezin van Bergen op Zoom , daughter of FRANÇOIS EGON Comte d’Auvergne, dit le Prince d'Auvergne, Markies van Bergen op Zoom & his wife Marie Anne de Croÿ de Ligne d’Arenberg (Bergen op Zoom 24 Oct 1708-Hilpoltstein 28 Jul 1728, bur Sulzbach Mariä Himmelfahrtskirche).”"
+   }
+  ]
+ },
+ "person:EZZELINO2ROMANO:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Northern Italy 1100-1400",
+    "url": "https://fmg.ac/Projects/MedLands/NORTHERN%20ITALY%201100-1400.htm",
+    "locator": "MedLands: «EZZELINO [IV] \"il Monaco\" da Romano ([1150]-1235) . The Cronica Alberti de Bezanis names \" fillius primi Ezelini…primo filliam unicam Cunizam \" and \" secundo fillium Ezzelinum \" as the children of \" dominus Ezelinus de Romano qui dictus est Balbus \"» … «Podestà di Treviso.» … «\" Dñus Ecelinus de Romano \" divided his property between \" Ecelini et Alberici filiorum eius \" by charter dated 5 Jul 1223»",
+    "locatorEn": "MedLands: “EZZELINO [IV] \"il Monaco\" da Romano ([1150]-1235) . The Cronica Alberti de Bezanis names \" fillius primi Ezelini…primo filliam unicam Cunizam \" and \" secundo fillium Ezzelinum \" as the children of \" dominus Ezelinus de Romano qui dictus est Balbus \"” … “Podestà di Treviso.” … “\" Dñus Ecelinus de Romano \" divided his property between \" Ecelini et Alberici filiorum eius \" by charter dated 5 Jul 1223”"
+   }
+  ]
+ },
+ "person:EZZELINO2ROMANO:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Northern Italy 1100-1400",
+    "url": "https://fmg.ac/Projects/MedLands/NORTHERN%20ITALY%201100-1400.htm",
+    "locator": "MedLands: «EZZELINO [IV] \"il Monaco\" da Romano ([1150]-1235) . The Cronica Alberti de Bezanis names \" fillius primi Ezelini…primo filliam unicam Cunizam \" and \" secundo fillium Ezzelinum \" as the children of \" dominus Ezelinus de Romano qui dictus est Balbus \"» … «Podestà di Treviso.» … «\" Dñus Ecelinus de Romano \" divided his property between \" Ecelini et Alberici filiorum eius \" by charter dated 5 Jul 1223»",
+    "locatorEn": "MedLands: “EZZELINO [IV] \"il Monaco\" da Romano ([1150]-1235) . The Cronica Alberti de Bezanis names \" fillius primi Ezelini…primo filliam unicam Cunizam \" and \" secundo fillium Ezzelinum \" as the children of \" dominus Ezelinus de Romano qui dictus est Balbus \"” … “Podestà di Treviso.” … “\" Dñus Ecelinus de Romano \" divided his property between \" Ecelini et Alberici filiorum eius \" by charter dated 5 Jul 1223”"
+   }
+  ]
+ },
+ "person:EZZELINO2ROMANO:spouse:ALEIDAMANGONA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Northern Italy 1100-1400",
+    "url": "https://fmg.ac/Projects/MedLands/NORTHERN%20ITALY%201100-1400.htm",
+    "locator": "MedLands: «m secondly ALEIDA di Mangono , daughter of ---. The Cronica Alberti de Bezanis states that \" Ezelino secundo \" had two wives in his boyhood, the second of whom was \" Aledeytam sororem comitum de Mangono qui etiam comites Rabiosi nominantur \"»",
+    "locatorEn": "MedLands: “m secondly ALEIDA di Mangono , daughter of ---. The Cronica Alberti de Bezanis states that \" Ezelino secundo \" had two wives in his boyhood, the second of whom was \" Aledeytam sororem comitum de Mangono qui etiam comites Rabiosi nominantur \"”"
+   }
+  ]
+ },
+ "person:ALEIDAMANGONA:spouse:EZZELINO2ROMANO": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Northern Italy 1100-1400",
+    "url": "https://fmg.ac/Projects/MedLands/NORTHERN%20ITALY%201100-1400.htm",
+    "locator": "MedLands: «m secondly ALEIDA di Mangono , daughter of ---. The Cronica Alberti de Bezanis states that \" Ezelino secundo \" had two wives in his boyhood, the second of whom was \" Aledeytam sororem comitum de Mangono qui etiam comites Rabiosi nominantur \"»",
+    "locatorEn": "MedLands: “m secondly ALEIDA di Mangono , daughter of ---. The Cronica Alberti de Bezanis states that \" Ezelino secundo \" had two wives in his boyhood, the second of whom was \" Aledeytam sororem comitum de Mangono qui etiam comites Rabiosi nominantur \"”"
+   }
+  ]
+ },
+ "person:KARL1BADEN:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Baden",
+    "url": "https://fmg.ac/Projects/MedLands/BADEN.htm",
+    "locator": "MedLands: «KARL von Baden , son of JAKOB I Markgraf von Baden & his wife Catherine de Lorraine (-Pforzheim 24 Feb 1475, bur Baden-Baden Stiftskirche)» … «m (before 25 Jul 1422) CATHERINE de Lorraine , daughter of CHARLES II Duke of Lorraine & his wife Pfalzgräfin Margareta (1407-Baden-Baden 1 Mar 1439, bur Baden-Baden Stiftskirche).» … «Jakob I & his wife had seven children: 1. KARL (-Pforzheim 24 Feb 1475, bur Baden-Baden Stiftskirche)»",
+    "locatorEn": "MedLands: “KARL von Baden , son of JAKOB I Markgraf von Baden & his wife Catherine de Lorraine (-Pforzheim 24 Feb 1475, bur Baden-Baden Stiftskirche)” … “m (before 25 Jul 1422) CATHERINE de Lorraine , daughter of CHARLES II Duke of Lorraine & his wife Pfalzgräfin Margareta (1407-Baden-Baden 1 Mar 1439, bur Baden-Baden Stiftskirche).” … “Jakob I & his wife had seven children: 1. KARL (-Pforzheim 24 Feb 1475, bur Baden-Baden Stiftskirche)”"
+   }
+  ]
+ },
+ "person:KARL1BADEN:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Baden",
+    "url": "https://fmg.ac/Projects/MedLands/BADEN.htm",
+    "locator": "MedLands: «KARL von Baden , son of JAKOB I Markgraf von Baden & his wife Catherine de Lorraine (-Pforzheim 24 Feb 1475, bur Baden-Baden Stiftskirche)» … «m (before 25 Jul 1422) CATHERINE de Lorraine , daughter of CHARLES II Duke of Lorraine & his wife Pfalzgräfin Margareta (1407-Baden-Baden 1 Mar 1439, bur Baden-Baden Stiftskirche).» … «Jakob I & his wife had seven children: 1. KARL (-Pforzheim 24 Feb 1475, bur Baden-Baden Stiftskirche)»",
+    "locatorEn": "MedLands: “KARL von Baden , son of JAKOB I Markgraf von Baden & his wife Catherine de Lorraine (-Pforzheim 24 Feb 1475, bur Baden-Baden Stiftskirche)” … “m (before 25 Jul 1422) CATHERINE de Lorraine , daughter of CHARLES II Duke of Lorraine & his wife Pfalzgräfin Margareta (1407-Baden-Baden 1 Mar 1439, bur Baden-Baden Stiftskirche).” … “Jakob I & his wife had seven children: 1. KARL (-Pforzheim 24 Feb 1475, bur Baden-Baden Stiftskirche)”"
+   }
+  ]
+ },
+ "person:CARLOSTEODOROPAL:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Palatinate",
+    "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+    "locator": "MedLands: «KARL THEODOR Pfalzgraf zu Sulzbach , son of JOHANN CHRISTIAN JOSEPH Pfalzgraf und Herzog von Sulzbach & his first wife Marie Henriette Léopoldine de La Tour d'Auvergne Marquise de Bergen op Zoom (Drogenbosch near Uccle, Brussels 10 Dec 1724-Munich 16 Feb 1799, bur Munich St Kajetan)»",
+    "locatorEn": "MedLands: “KARL THEODOR Pfalzgraf zu Sulzbach , son of JOHANN CHRISTIAN JOSEPH Pfalzgraf und Herzog von Sulzbach & his first wife Marie Henriette Léopoldine de La Tour d'Auvergne Marquise de Bergen op Zoom (Drogenbosch near Uccle, Brussels 10 Dec 1724-Munich 16 Feb 1799, bur Munich St Kajetan)”"
+   }
+  ]
+ },
+ "person:CARLOSTEODOROPAL:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Palatinate",
+    "url": "https://fmg.ac/Projects/MedLands/PALATINATE.htm",
+    "locator": "MedLands: «KARL THEODOR Pfalzgraf zu Sulzbach , son of JOHANN CHRISTIAN JOSEPH Pfalzgraf und Herzog von Sulzbach & his first wife Marie Henriette Léopoldine de La Tour d'Auvergne Marquise de Bergen op Zoom (Drogenbosch near Uccle, Brussels 10 Dec 1724-Munich 16 Feb 1799, bur Munich St Kajetan)»",
+    "locatorEn": "MedLands: “KARL THEODOR Pfalzgraf zu Sulzbach , son of JOHANN CHRISTIAN JOSEPH Pfalzgraf und Herzog von Sulzbach & his first wife Marie Henriette Léopoldine de La Tour d'Auvergne Marquise de Bergen op Zoom (Drogenbosch near Uccle, Brussels 10 Dec 1724-Munich 16 Feb 1799, bur Munich St Kajetan)”"
+   }
+  ]
+ },
+ "person:EZZELINO3ROMANO:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Northern Italy 1100-1400",
+    "url": "https://fmg.ac/Projects/MedLands/NORTHERN%20ITALY%201100-1400.htm",
+    "locator": "MedLands: «EZZELINO [V] da Romano (6 Apr 1194-in jail Sarcino 27 Sep 1259, bur Castro Sulcini) . The Cronica Alberti de Bezanis names \" Ezelinum tertium \" as fourth child of \" Ezelino secundo \" & his second wife, specifying that he was born \" 1194 VI Apr \"»",
+    "locatorEn": "MedLands: “EZZELINO [V] da Romano (6 Apr 1194-in jail Sarcino 27 Sep 1259, bur Castro Sulcini) . The Cronica Alberti de Bezanis names \" Ezelinum tertium \" as fourth child of \" Ezelino secundo \" & his second wife, specifying that he was born \" 1194 VI Apr \"”"
+   }
+  ]
+ },
+ "person:EZZELINO3ROMANO:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Northern Italy 1100-1400",
+    "url": "https://fmg.ac/Projects/MedLands/NORTHERN%20ITALY%201100-1400.htm",
+    "locator": "MedLands: «EZZELINO [V] da Romano (6 Apr 1194-in jail Sarcino 27 Sep 1259, bur Castro Sulcini) . The Cronica Alberti de Bezanis names \" Ezelinum tertium \" as fourth child of \" Ezelino secundo \" & his second wife, specifying that he was born \" 1194 VI Apr \"»",
+    "locatorEn": "MedLands: “EZZELINO [V] da Romano (6 Apr 1194-in jail Sarcino 27 Sep 1259, bur Castro Sulcini) . The Cronica Alberti de Bezanis names \" Ezelinum tertium \" as fourth child of \" Ezelino secundo \" & his second wife, specifying that he was born \" 1194 VI Apr \"”"
+   }
+  ]
+ }
+}
