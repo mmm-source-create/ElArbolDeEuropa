@@ -1,0 +1,80 @@
+{
+ "ALB2BRAND": {
+  "padre": "OTTO1BRAND",
+  "madre": "ADELAIDABRAND",
+  "conyuges": [
+   "MATILDELANDSBERG"
+  ]
+ },
+ "JUAN1BRAND": {
+  "madre": "MATILDELANDSBERG",
+  "conyuges": [
+   "JUTTASAJBRAND",
+   "SOFIADENBRAND"
+  ]
+ },
+ "OTTO3BRAND": {
+  "madre": "MATILDELANDSBERG",
+  "conyuges": [
+   "BEATRIZBOHBRAND"
+  ]
+ },
+ "MATILDEBRANDLUN": {
+  "madre": "MATILDELANDSBERG"
+ },
+ "CONRADO1BRAND": {
+  "madre": "SOFIADENBRAND"
+ },
+ "ENRIQUE1BRAND": {
+  "madre": "JUTTASAJBRAND"
+ },
+ "OTTO5BRAND": {
+  "madre": "BEATRIZBOHBRAND"
+ },
+ "WALDEMARBRAND": {
+  "madre": "KONSTANCJAPREM"
+ },
+ "LUDOVICO3GONZAGA": {
+  "conyuges": [
+   "BARBARABRANDMANT"
+  ]
+ },
+ "FEDERICO1GONZAGA": {
+  "madre": "BARBARABRANDMANT",
+  "conyuges": [
+   "MARGARITABAVMANT"
+  ]
+ },
+ "FRAN2GONZAGA": {
+  "madre": "MARGARITABAVMANT"
+ },
+ "YOLANDAANJOUBAR": {
+  "conyuges": [
+   "FERRYVAUDEMONT"
+  ]
+ },
+ "RENATO2LORENA": {
+  "padre": "FERRYVAUDEMONT"
+ },
+ "BOLESLAOJANUSZ": {
+  "conyuges": [
+   "ANNAHOLSZANSKA"
+  ]
+ },
+ "BOLESLAO4MAZ": {
+  "madre": "ANNAHOLSZANSKA"
+ },
+ "NICCOLO3ESTE": {
+  "padre": "ALBERTO5ESTE",
+  "madre": "ISOTTAALBARESANI",
+  "amantes": [
+   "STELLATOLOMEI"
+  ]
+ },
+ "LEONELLOESTE": {
+  "madre": "STELLATOLOMEI"
+ },
+ "BORSOESTE": {
+  "madre": "STELLATOLOMEI"
+ }
+}

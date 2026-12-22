@@ -1,0 +1,652 @@
+{
+ "person:OTTO1BRAND:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «OTTO von Brandenburg , son of ALBRECHT \"der Bär\" Markgraf von Brandenburg [Ballenstedt] & his wife Sophie von Winzenburg ([1126/28]-7 Mar 1184, bur Kloster Lehnin)» … «He succeeded his father in 1170 as OTTO I Markgraf von Brandenburg .»",
+    "locatorEn": "MedLands: “OTTO von Brandenburg , son of ALBRECHT \"der Bär\" Markgraf von Brandenburg [Ballenstedt] & his wife Sophie von Winzenburg ([1126/28]-7 Mar 1184, bur Kloster Lehnin)” … “He succeeded his father in 1170 as OTTO I Markgraf von Brandenburg .”"
+   }
+  ]
+ },
+ "person:OTTO1BRAND:spouse:ADELAIDABRAND": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «m secondly ([1171/75]) ADELHEID , daughter of ---. A charter of Markgraf Otto I dated 1 Jan 1177 names \" Adelheida conjugis mea et…heredibus meis Ottone et Heinrico et Adelberto \"» … «According to Europäische Stammtafeln [145] , she was Ada of Holland , daughter of Floris III Count of Holland & his wife Ada of Scotland.»",
+    "locatorEn": "MedLands: “m secondly ([1171/75]) ADELHEID , daughter of ---. A charter of Markgraf Otto I dated 1 Jan 1177 names \" Adelheida conjugis mea et…heredibus meis Ottone et Heinrico et Adelberto \"” … “According to Europäische Stammtafeln [145] , she was Ada of Holland , daughter of Floris III Count of Holland & his wife Ada of Scotland.”"
+   }
+  ]
+ },
+ "person:ADELAIDABRAND:spouse:OTTO1BRAND": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «m secondly ([1171/75]) ADELHEID , daughter of ---. A charter of Markgraf Otto I dated 1 Jan 1177 names \" Adelheida conjugis mea et…heredibus meis Ottone et Heinrico et Adelberto \"» … «According to Europäische Stammtafeln [145] , she was Ada of Holland , daughter of Floris III Count of Holland & his wife Ada of Scotland.»",
+    "locatorEn": "MedLands: “m secondly ([1171/75]) ADELHEID , daughter of ---. A charter of Markgraf Otto I dated 1 Jan 1177 names \" Adelheida conjugis mea et…heredibus meis Ottone et Heinrico et Adelberto \"” … “According to Europäische Stammtafeln [145] , she was Ada of Holland , daughter of Floris III Count of Holland & his wife Ada of Scotland.”"
+   }
+  ]
+ },
+ "person:MATILDELANDSBERG:spouse:ALB2BRAND": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «m (Aug 1205) MATHILDE von Landsberg , daughter of KONRAD von Landsberg Graf von Groitzsch und Sommerschenburg [Wettin] & his wife Elźbieta of Poland (-Salzwedel 1255, bur Kloster Lehnin).» … «\" Mechtildis…marchionissa Brandenburgensis, Johannes et Otto filii eius \" purchased territories from the archbishop of Magdeburg»",
+    "locatorEn": "MedLands: “m (Aug 1205) MATHILDE von Landsberg , daughter of KONRAD von Landsberg Graf von Groitzsch und Sommerschenburg [Wettin] & his wife Elźbieta of Poland (-Salzwedel 1255, bur Kloster Lehnin).” … “\" Mechtildis…marchionissa Brandenburgensis, Johannes et Otto filii eius \" purchased territories from the archbishop of Magdeburg”"
+   }
+  ]
+ },
+ "person:SOFIADENBRAND:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «m firstly ([1233/35]) SOPHIE of Denmark , daughter of VALDEMAR II \"Sejr/the Conqueror\" King of Denmark & his second wife Infanta dona Berengaria de Portugal (1217-Flensburg 2 Nov 1247, bur Ribe, Franciscan Abbey )»",
+    "locatorEn": "MedLands: “m firstly ([1233/35]) SOPHIE of Denmark , daughter of VALDEMAR II \"Sejr/the Conqueror\" King of Denmark & his second wife Infanta dona Berengaria de Portugal (1217-Flensburg 2 Nov 1247, bur Ribe, Franciscan Abbey )”"
+   }
+  ]
+ },
+ "person:SOFIADENBRAND:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «m firstly ([1233/35]) SOPHIE of Denmark , daughter of VALDEMAR II \"Sejr/the Conqueror\" King of Denmark & his second wife Infanta dona Berengaria de Portugal (1217-Flensburg 2 Nov 1247, bur Ribe, Franciscan Abbey )»",
+    "locatorEn": "MedLands: “m firstly ([1233/35]) SOPHIE of Denmark , daughter of VALDEMAR II \"Sejr/the Conqueror\" King of Denmark & his second wife Infanta dona Berengaria de Portugal (1217-Flensburg 2 Nov 1247, bur Ribe, Franciscan Abbey )”"
+   }
+  ]
+ },
+ "person:SOFIADENBRAND:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «m firstly ([1233/35]) SOPHIE of Denmark , daughter of VALDEMAR II \"Sejr/the Conqueror\" King of Denmark & his second wife Infanta dona Berengaria de Portugal (1217-Flensburg 2 Nov 1247, bur Ribe, Franciscan Abbey )»",
+    "locatorEn": "MedLands: “m firstly ([1233/35]) SOPHIE of Denmark , daughter of VALDEMAR II \"Sejr/the Conqueror\" King of Denmark & his second wife Infanta dona Berengaria de Portugal (1217-Flensburg 2 Nov 1247, bur Ribe, Franciscan Abbey )”"
+   }
+  ]
+ },
+ "person:SOFIADENBRAND:spouse:JUAN1BRAND": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «m firstly ([1233/35]) SOPHIE of Denmark , daughter of VALDEMAR II \"Sejr/the Conqueror\" King of Denmark & his second wife Infanta dona Berengaria de Portugal (1217-Flensburg 2 Nov 1247, bur Ribe, Franciscan Abbey )»",
+    "locatorEn": "MedLands: “m firstly ([1233/35]) SOPHIE of Denmark , daughter of VALDEMAR II \"Sejr/the Conqueror\" King of Denmark & his second wife Infanta dona Berengaria de Portugal (1217-Flensburg 2 Nov 1247, bur Ribe, Franciscan Abbey )”"
+   }
+  ]
+ },
+ "person:JUTTASAJBRAND:spouse:JUAN1BRAND": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «m secondly (Papal dispensation 7 May 1255) JUTTA von Sachsen , daughter of ALBRECHT I Duke of Saxony [Askanier] & his second wife Agnes of Thuringia (-before 23 Dec 1287, bur Stendal Franciscan Monastery).»",
+    "locatorEn": "MedLands: “m secondly (Papal dispensation 7 May 1255) JUTTA von Sachsen , daughter of ALBRECHT I Duke of Saxony [Askanier] & his second wife Agnes of Thuringia (-before 23 Dec 1287, bur Stendal Franciscan Monastery).”"
+   }
+  ]
+ },
+ "person:BEATRIZBOHBRAND:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «m (before Jun 1243) BEATRIX [Božena] of Bohemia , daughter of WENZEL I King of Bohemia & his wife Kunigunde von Hohenstaufen ([1230/31]-Breslau 27 May 1290, bur Breslau Klarissenkloster).» … «The Cronica Principum Saxonie names \" Beatricem filiam regis Boemie \" as wife of \" Otto III \"»",
+    "locatorEn": "MedLands: “m (before Jun 1243) BEATRIX [Božena] of Bohemia , daughter of WENZEL I King of Bohemia & his wife Kunigunde von Hohenstaufen ([1230/31]-Breslau 27 May 1290, bur Breslau Klarissenkloster).” … “The Cronica Principum Saxonie names \" Beatricem filiam regis Boemie \" as wife of \" Otto III \"”"
+   }
+  ]
+ },
+ "person:BEATRIZBOHBRAND:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «m (before Jun 1243) BEATRIX [Božena] of Bohemia , daughter of WENZEL I King of Bohemia & his wife Kunigunde von Hohenstaufen ([1230/31]-Breslau 27 May 1290, bur Breslau Klarissenkloster).» … «The Cronica Principum Saxonie names \" Beatricem filiam regis Boemie \" as wife of \" Otto III \"»",
+    "locatorEn": "MedLands: “m (before Jun 1243) BEATRIX [Božena] of Bohemia , daughter of WENZEL I King of Bohemia & his wife Kunigunde von Hohenstaufen ([1230/31]-Breslau 27 May 1290, bur Breslau Klarissenkloster).” … “The Cronica Principum Saxonie names \" Beatricem filiam regis Boemie \" as wife of \" Otto III \"”"
+   }
+  ]
+ },
+ "person:BEATRIZBOHBRAND:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «m (before Jun 1243) BEATRIX [Božena] of Bohemia , daughter of WENZEL I King of Bohemia & his wife Kunigunde von Hohenstaufen ([1230/31]-Breslau 27 May 1290, bur Breslau Klarissenkloster).» … «The Cronica Principum Saxonie names \" Beatricem filiam regis Boemie \" as wife of \" Otto III \"»",
+    "locatorEn": "MedLands: “m (before Jun 1243) BEATRIX [Božena] of Bohemia , daughter of WENZEL I King of Bohemia & his wife Kunigunde von Hohenstaufen ([1230/31]-Breslau 27 May 1290, bur Breslau Klarissenkloster).” … “The Cronica Principum Saxonie names \" Beatricem filiam regis Boemie \" as wife of \" Otto III \"”"
+   }
+  ]
+ },
+ "person:BEATRIZBOHBRAND:spouse:OTTO3BRAND": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «m (before Jun 1243) BEATRIX [Božena] of Bohemia , daughter of WENZEL I King of Bohemia & his wife Kunigunde von Hohenstaufen ([1230/31]-Breslau 27 May 1290, bur Breslau Klarissenkloster).» … «The Cronica Principum Saxonie names \" Beatricem filiam regis Boemie \" as wife of \" Otto III \"»",
+    "locatorEn": "MedLands: “m (before Jun 1243) BEATRIX [Božena] of Bohemia , daughter of WENZEL I King of Bohemia & his wife Kunigunde von Hohenstaufen ([1230/31]-Breslau 27 May 1290, bur Breslau Klarissenkloster).” … “The Cronica Principum Saxonie names \" Beatricem filiam regis Boemie \" as wife of \" Otto III \"”"
+   }
+  ]
+ },
+ "person:BARBARABRANDMANT:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Northern Italy after 1400",
+    "url": "https://fmg.ac/Projects/MedLands/NORTHERN%20ITALY%20after%201400.htm",
+    "locator": "MedLands: «m (Mantua 12 Nov 1433 ) BARBARA von Brandenburg , daughter of JOHANN \"der Alchymist\" Markgraf von Brandenburg & his wife Barbara von Sachsen (1423-Mantua 7 Nov 1481, bur Mantua San Francesco ).»",
+    "locatorEn": "MedLands: “m (Mantua 12 Nov 1433 ) BARBARA von Brandenburg , daughter of JOHANN \"der Alchymist\" Markgraf von Brandenburg & his wife Barbara von Sachsen (1423-Mantua 7 Nov 1481, bur Mantua San Francesco ).”"
+   }
+  ]
+ },
+ "person:BARBARABRANDMANT:spouse:LUDOVICO3GONZAGA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Northern Italy after 1400",
+    "url": "https://fmg.ac/Projects/MedLands/NORTHERN%20ITALY%20after%201400.htm",
+    "locator": "MedLands: «m (Mantua 12 Nov 1433 ) BARBARA von Brandenburg , daughter of JOHANN \"der Alchymist\" Markgraf von Brandenburg & his wife Barbara von Sachsen (1423-Mantua 7 Nov 1481, bur Mantua San Francesco ).»",
+    "locatorEn": "MedLands: “m (Mantua 12 Nov 1433 ) BARBARA von Brandenburg , daughter of JOHANN \"der Alchymist\" Markgraf von Brandenburg & his wife Barbara von Sachsen (1423-Mantua 7 Nov 1481, bur Mantua San Francesco ).”"
+   }
+  ]
+ },
+ "person:MARGARITABAVMANT:birth": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Northern Italy after 1400",
+    "url": "https://fmg.ac/Projects/MedLands/NORTHERN%20ITALY%20after%201400.htm",
+    "locator": "MedLands: «m (Mantua 10 May 1463) MARGARETA von Bayern , daughter of ALBRECHT III Duke of Bavaria & his wife Anna von Braunschweig-Grubenhagen (1 Jan 1442-Mantua 14 Oct 1479, bur Mantua San Andrea ).» … «adding that Margareta married “ dem marggrafen von Montaw ”»",
+    "locatorEn": "MedLands: “m (Mantua 10 May 1463) MARGARETA von Bayern , daughter of ALBRECHT III Duke of Bavaria & his wife Anna von Braunschweig-Grubenhagen (1 Jan 1442-Mantua 14 Oct 1479, bur Mantua San Andrea ).” … “adding that Margareta married “ dem marggrafen von Montaw ””"
+   }
+  ]
+ },
+ "person:MARGARITABAVMANT:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Northern Italy after 1400",
+    "url": "https://fmg.ac/Projects/MedLands/NORTHERN%20ITALY%20after%201400.htm",
+    "locator": "MedLands: «m (Mantua 10 May 1463) MARGARETA von Bayern , daughter of ALBRECHT III Duke of Bavaria & his wife Anna von Braunschweig-Grubenhagen (1 Jan 1442-Mantua 14 Oct 1479, bur Mantua San Andrea ).» … «adding that Margareta married “ dem marggrafen von Montaw ”»",
+    "locatorEn": "MedLands: “m (Mantua 10 May 1463) MARGARETA von Bayern , daughter of ALBRECHT III Duke of Bavaria & his wife Anna von Braunschweig-Grubenhagen (1 Jan 1442-Mantua 14 Oct 1479, bur Mantua San Andrea ).” … “adding that Margareta married “ dem marggrafen von Montaw ””"
+   }
+  ]
+ },
+ "person:MARGARITABAVMANT:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Northern Italy after 1400",
+    "url": "https://fmg.ac/Projects/MedLands/NORTHERN%20ITALY%20after%201400.htm",
+    "locator": "MedLands: «m (Mantua 10 May 1463) MARGARETA von Bayern , daughter of ALBRECHT III Duke of Bavaria & his wife Anna von Braunschweig-Grubenhagen (1 Jan 1442-Mantua 14 Oct 1479, bur Mantua San Andrea ).» … «adding that Margareta married “ dem marggrafen von Montaw ”»",
+    "locatorEn": "MedLands: “m (Mantua 10 May 1463) MARGARETA von Bayern , daughter of ALBRECHT III Duke of Bavaria & his wife Anna von Braunschweig-Grubenhagen (1 Jan 1442-Mantua 14 Oct 1479, bur Mantua San Andrea ).” … “adding that Margareta married “ dem marggrafen von Montaw ””"
+   }
+  ]
+ },
+ "person:MARGARITABAVMANT:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Northern Italy after 1400",
+    "url": "https://fmg.ac/Projects/MedLands/NORTHERN%20ITALY%20after%201400.htm",
+    "locator": "MedLands: «m (Mantua 10 May 1463) MARGARETA von Bayern , daughter of ALBRECHT III Duke of Bavaria & his wife Anna von Braunschweig-Grubenhagen (1 Jan 1442-Mantua 14 Oct 1479, bur Mantua San Andrea ).» … «adding that Margareta married “ dem marggrafen von Montaw ”»",
+    "locatorEn": "MedLands: “m (Mantua 10 May 1463) MARGARETA von Bayern , daughter of ALBRECHT III Duke of Bavaria & his wife Anna von Braunschweig-Grubenhagen (1 Jan 1442-Mantua 14 Oct 1479, bur Mantua San Andrea ).” … “adding that Margareta married “ dem marggrafen von Montaw ””"
+   }
+  ]
+ },
+ "person:MARGARITABAVMANT:spouse:FEDERICO1GONZAGA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Northern Italy after 1400",
+    "url": "https://fmg.ac/Projects/MedLands/NORTHERN%20ITALY%20after%201400.htm",
+    "locator": "MedLands: «m (Mantua 10 May 1463) MARGARETA von Bayern , daughter of ALBRECHT III Duke of Bavaria & his wife Anna von Braunschweig-Grubenhagen (1 Jan 1442-Mantua 14 Oct 1479, bur Mantua San Andrea ).» … «adding that Margareta married “ dem marggrafen von Montaw ”»",
+    "locatorEn": "MedLands: “m (Mantua 10 May 1463) MARGARETA von Bayern , daughter of ALBRECHT III Duke of Bavaria & his wife Anna von Braunschweig-Grubenhagen (1 Jan 1442-Mantua 14 Oct 1479, bur Mantua San Andrea ).” … “adding that Margareta married “ dem marggrafen von Montaw ””"
+   }
+  ]
+ },
+ "person:FERRYVAUDEMONT:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «Comte Antoine & his wife had five children: a) FERRY de Vaudémont (1417-Joinville 31 Aug 1470, bur Joinville Saint-Laurent). Seigneur de Lambesc, de Suse et de Verbenne 1453. Governor of Bar 1456. Lieutenant General in the Sicilian army. Comte de Vaudémont. m (promise of marriage 13 Feb 1433, contract Bar-le-Duc 1 Jul 1433, Nancy 1445) YOLANDE d'Anjou»",
+    "locatorEn": "MedLands: “Comte Antoine & his wife had five children: a) FERRY de Vaudémont (1417-Joinville 31 Aug 1470, bur Joinville Saint-Laurent). Seigneur de Lambesc, de Suse et de Verbenne 1453. Governor of Bar 1456. Lieutenant General in the Sicilian army. Comte de Vaudémont. m (promise of marriage 13 Feb 1433, contract Bar-le-Duc 1 Jul 1433, Nancy 1445) YOLANDE d'Anjou”"
+   }
+  ]
+ },
+ "person:FERRYVAUDEMONT:spouse:YOLANDAANJOUBAR": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «Comte Antoine & his wife had five children: a) FERRY de Vaudémont (1417-Joinville 31 Aug 1470, bur Joinville Saint-Laurent). Seigneur de Lambesc, de Suse et de Verbenne 1453. Governor of Bar 1456. Lieutenant General in the Sicilian army. Comte de Vaudémont. m (promise of marriage 13 Feb 1433, contract Bar-le-Duc 1 Jul 1433, Nancy 1445) YOLANDE d'Anjou»",
+    "locatorEn": "MedLands: “Comte Antoine & his wife had five children: a) FERRY de Vaudémont (1417-Joinville 31 Aug 1470, bur Joinville Saint-Laurent). Seigneur de Lambesc, de Suse et de Verbenne 1453. Governor of Bar 1456. Lieutenant General in the Sicilian army. Comte de Vaudémont. m (promise of marriage 13 Feb 1433, contract Bar-le-Duc 1 Jul 1433, Nancy 1445) YOLANDE d'Anjou”"
+   }
+  ]
+ },
+ "person:ANNAHOLSZANSKA:spouse:BOLESLAOJANUSZ": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m (before 1413) ANNA Ivanovna Holczánska, daughter of IVAN Olgimontovich Holczánski & his wife --- (-[3 May/1 Aug] 1458).»",
+    "locatorEn": "MedLands: “m (before 1413) ANNA Ivanovna Holczánska, daughter of IVAN Olgimontovich Holczánski & his wife --- (-[3 May/1 Aug] 1458).”"
+   }
+  ]
+ },
+ "person:ALBERTO5ESTE:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Antonio Menniti Ippolito · ESTE, Niccolò d' · Dizionario Biografico degli Italiani 43 (1993)",
+    "url": "https://www.treccani.it/enciclopedia/niccolo-d-este_%28Dizionario-Biografico%29/",
+    "locator": "«nacque in Ferrara il 9 nov. 1383 dal marchese Alberto (V), signore di Ferrara, e da Isotta Albaresani» … «Alberto, in prossimità della morte, avvenuta il 30 luglio 1393, regolarizzasse la sua unione con l'Albaresani per legittimare il giovanissimo successore. Il fatto è da escludere, dato che l'E. era già stato ufficialmente legittimato da papa Bonifacio IX nel 1391»",
+    "locatorEn": "“nacque in Ferrara il 9 nov. 1383 dal marchese Alberto (V), signore di Ferrara, e da Isotta Albaresani” … “Alberto, in prossimità della morte, avvenuta il 30 luglio 1393, regolarizzasse la sua unione con l'Albaresani per legittimare il giovanissimo successore. Il fatto è da escludere, dato che l'E. era già stato ufficialmente legittimato da papa Bonifacio IX nel 1391”"
+   }
+  ]
+ },
+ "person:STELLATOLOMEI:death": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Enrica Guerra · TOLOMEI, Stella · Dizionario Biografico degli Italiani 96 (2019)",
+    "url": "https://www.treccani.it/enciclopedia/stella-tolomei_%28Dizionario-Biografico%29/",
+    "locator": "«Dalla relazione nacque Ugo (17 novembre 1405), primo erede maschio, per quanto illegittimo, di Niccolò III. Nel 1407 e nel 1413 Stella diede alla luce altri due figli di Niccolò, futuri signori dei domini estensi: Leonello e Borso.» … «Stella morì l’11 luglio 1419.»",
+    "locatorEn": "“Dalla relazione nacque Ugo (17 novembre 1405), primo erede maschio, per quanto illegittimo, di Niccolò III. Nel 1407 e nel 1413 Stella diede alla luce altri due figli di Niccolò, futuri signori dei domini estensi: Leonello e Borso.” … “Stella morì l’11 luglio 1419.”"
+   }
+  ]
+ },
+ "person:ALB2BRAND:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «ALBRECHT von Brandenburg , son of OTTO I Markgraf von Brandenburg & his second wife Adelheid [Ada of Holland?] ([1172/76]-25 Feb 1220, bur Kloster Lehnin)»",
+    "locatorEn": "MedLands: “ALBRECHT von Brandenburg , son of OTTO I Markgraf von Brandenburg & his second wife Adelheid [Ada of Holland?] ([1172/76]-25 Feb 1220, bur Kloster Lehnin)”"
+   }
+  ]
+ },
+ "person:ALB2BRAND:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «ALBRECHT von Brandenburg , son of OTTO I Markgraf von Brandenburg & his second wife Adelheid [Ada of Holland?] ([1172/76]-25 Feb 1220, bur Kloster Lehnin)»",
+    "locatorEn": "MedLands: “ALBRECHT von Brandenburg , son of OTTO I Markgraf von Brandenburg & his second wife Adelheid [Ada of Holland?] ([1172/76]-25 Feb 1220, bur Kloster Lehnin)”"
+   }
+  ]
+ },
+ "person:ALB2BRAND:spouse:MATILDELANDSBERG": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «m (Aug 1205) MATHILDE von Landsberg , daughter of KONRAD von Landsberg Graf von Groitzsch und Sommerschenburg [Wettin] & his wife Elźbieta of Poland (-Salzwedel 1255, bur Kloster Lehnin).» … «\" Mechtildis…marchionissa Brandenburgensis, Johannes et Otto filii eius \" purchased territories from the archbishop of Magdeburg»",
+    "locatorEn": "MedLands: “m (Aug 1205) MATHILDE von Landsberg , daughter of KONRAD von Landsberg Graf von Groitzsch und Sommerschenburg [Wettin] & his wife Elźbieta of Poland (-Salzwedel 1255, bur Kloster Lehnin).” … “\" Mechtildis…marchionissa Brandenburgensis, Johannes et Otto filii eius \" purchased territories from the archbishop of Magdeburg”"
+   }
+  ]
+ },
+ "person:JUAN1BRAND:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «JOHANN von Brandenburg , son of ALBRECHT II Markgraf von Brandenburg [Ballenstedt] & his wife Mathilde von Landsberg [Wettin] ([1208/13]-[3 Jun 1266/2 Feb 1267], bur Kloster Chorin )» … «m (Aug 1205) MATHILDE von Landsberg , daughter of KONRAD von Landsberg Graf von Groitzsch und Sommerschenburg [Wettin] & his wife Elźbieta of Poland (-Salzwedel 1255, bur Kloster Lehnin).» … «\" Mechtildis…marchionissa Brandenburgensis, Johannes et Otto filii eius \" purchased territories from the archbishop of Magdeburg»",
+    "locatorEn": "MedLands: “JOHANN von Brandenburg , son of ALBRECHT II Markgraf von Brandenburg [Ballenstedt] & his wife Mathilde von Landsberg [Wettin] ([1208/13]-[3 Jun 1266/2 Feb 1267], bur Kloster Chorin )” … “m (Aug 1205) MATHILDE von Landsberg , daughter of KONRAD von Landsberg Graf von Groitzsch und Sommerschenburg [Wettin] & his wife Elźbieta of Poland (-Salzwedel 1255, bur Kloster Lehnin).” … “\" Mechtildis…marchionissa Brandenburgensis, Johannes et Otto filii eius \" purchased territories from the archbishop of Magdeburg”"
+   }
+  ]
+ },
+ "person:JUAN1BRAND:spouse:SOFIADENBRAND": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «m firstly ([1233/35]) SOPHIE of Denmark , daughter of VALDEMAR II \"Sejr/the Conqueror\" King of Denmark & his second wife Infanta dona Berengaria de Portugal (1217-Flensburg 2 Nov 1247, bur Ribe, Franciscan Abbey )»",
+    "locatorEn": "MedLands: “m firstly ([1233/35]) SOPHIE of Denmark , daughter of VALDEMAR II \"Sejr/the Conqueror\" King of Denmark & his second wife Infanta dona Berengaria de Portugal (1217-Flensburg 2 Nov 1247, bur Ribe, Franciscan Abbey )”"
+   }
+  ]
+ },
+ "person:JUAN1BRAND:spouse:JUTTASAJBRAND": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «m secondly (Papal dispensation 7 May 1255) JUTTA von Sachsen , daughter of ALBRECHT I Duke of Saxony [Askanier] & his second wife Agnes of Thuringia (-before 23 Dec 1287, bur Stendal Franciscan Monastery).»",
+    "locatorEn": "MedLands: “m secondly (Papal dispensation 7 May 1255) JUTTA von Sachsen , daughter of ALBRECHT I Duke of Saxony [Askanier] & his second wife Agnes of Thuringia (-before 23 Dec 1287, bur Stendal Franciscan Monastery).”"
+   }
+  ]
+ },
+ "person:OTTO3BRAND:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «m (Aug 1205) MATHILDE von Landsberg , daughter of KONRAD von Landsberg Graf von Groitzsch und Sommerschenburg [Wettin] & his wife Elźbieta of Poland (-Salzwedel 1255, bur Kloster Lehnin).» … «\" Mechtildis…marchionissa Brandenburgensis, Johannes et Otto filii eius \" purchased territories from the archbishop of Magdeburg»",
+    "locatorEn": "MedLands: “m (Aug 1205) MATHILDE von Landsberg , daughter of KONRAD von Landsberg Graf von Groitzsch und Sommerschenburg [Wettin] & his wife Elźbieta of Poland (-Salzwedel 1255, bur Kloster Lehnin).” … “\" Mechtildis…marchionissa Brandenburgensis, Johannes et Otto filii eius \" purchased territories from the archbishop of Magdeburg”"
+   }
+  ]
+ },
+ "person:OTTO3BRAND:spouse:BEATRIZBOHBRAND": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «m (before Jun 1243) BEATRIX [Božena] of Bohemia , daughter of WENZEL I King of Bohemia & his wife Kunigunde von Hohenstaufen ([1230/31]-Breslau 27 May 1290, bur Breslau Klarissenkloster).» … «The Cronica Principum Saxonie names \" Beatricem filiam regis Boemie \" as wife of \" Otto III \"»",
+    "locatorEn": "MedLands: “m (before Jun 1243) BEATRIX [Božena] of Bohemia , daughter of WENZEL I King of Bohemia & his wife Kunigunde von Hohenstaufen ([1230/31]-Breslau 27 May 1290, bur Breslau Klarissenkloster).” … “The Cronica Principum Saxonie names \" Beatricem filiam regis Boemie \" as wife of \" Otto III \"”"
+   }
+  ]
+ },
+ "person:MATILDEBRANDLUN:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «Albrecht II & his wife had four children: 1. MATHILDE ([1206/15]-10 Jun 1261)»",
+    "locatorEn": "MedLands: “Albrecht II & his wife had four children: 1. MATHILDE ([1206/15]-10 Jun 1261)”"
+   }
+  ]
+ },
+ "person:CONRADO1BRAND:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «The Cronica Principum Saxonie names (in order) \" Iohannem…Ottonem…Conradum…Ericum \" as sons of \" Iohannes \" and his wife Sophia»",
+    "locatorEn": "MedLands: “The Cronica Principum Saxonie names (in order) \" Iohannem…Ottonem…Conradum…Ericum \" as sons of \" Iohannes \" and his wife Sophia”"
+   }
+  ]
+ },
+ "person:ENRIQUE1BRAND:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «The Cronica Principum Saxonie names (in order) \" Albertum, Hermannum et Henricum \" as sons of \" Iohannes \" and his second wife Jutta [338]» … «HEINRICH [I] von Brandenburg \"ohne Land\" (1260-14 Feb 1318 )»",
+    "locatorEn": "MedLands: “The Cronica Principum Saxonie names (in order) \" Albertum, Hermannum et Henricum \" as sons of \" Iohannes \" and his second wife Jutta [338]” … “HEINRICH [I] von Brandenburg \"ohne Land\" (1260-14 Feb 1318 )”"
+   }
+  ]
+ },
+ "person:OTTO5BRAND:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «b) OTTO [V] \"der Lange\" von Brandenburg ([1245/53]-[23/24] Aug 1298, bur Kloster Lehnin) . The Cronica Principum Saxonie names (in order) \" Iohannem de Praga , Ottonem Magnum, Albertum, Ottonem, Conegundim, Mechtildim \" as children of \" Otto III \" & his wife»",
+    "locatorEn": "MedLands: “b) OTTO [V] \"der Lange\" von Brandenburg ([1245/53]-[23/24] Aug 1298, bur Kloster Lehnin) . The Cronica Principum Saxonie names (in order) \" Iohannem de Praga , Ottonem Magnum, Albertum, Ottonem, Conegundim, Mechtildim \" as children of \" Otto III \" & his wife”"
+   }
+  ]
+ },
+ "person:WALDEMARBRAND:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Brandenburg, Prussia",
+    "url": "https://fmg.ac/Projects/MedLands/BRANDENBURG,%20PRUSSIA.htm",
+    "locator": "MedLands: «WALDEMAR Markgraf von Brandenburg , son of KONRAD I Markgraf von Brandenburg [Askanier] & his wife Konstancja of Poland [Piast]»",
+    "locatorEn": "MedLands: “WALDEMAR Markgraf von Brandenburg , son of KONRAD I Markgraf von Brandenburg [Askanier] & his wife Konstancja of Poland [Piast]”"
+   }
+  ]
+ },
+ "person:LUDOVICO3GONZAGA:spouse:BARBARABRANDMANT": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Northern Italy after 1400",
+    "url": "https://fmg.ac/Projects/MedLands/NORTHERN%20ITALY%20after%201400.htm",
+    "locator": "MedLands: «m (Mantua 12 Nov 1433 ) BARBARA von Brandenburg , daughter of JOHANN \"der Alchymist\" Markgraf von Brandenburg & his wife Barbara von Sachsen (1423-Mantua 7 Nov 1481, bur Mantua San Francesco ).»",
+    "locatorEn": "MedLands: “m (Mantua 12 Nov 1433 ) BARBARA von Brandenburg , daughter of JOHANN \"der Alchymist\" Markgraf von Brandenburg & his wife Barbara von Sachsen (1423-Mantua 7 Nov 1481, bur Mantua San Francesco ).”"
+   }
+  ]
+ },
+ "person:FEDERICO1GONZAGA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Northern Italy after 1400",
+    "url": "https://fmg.ac/Projects/MedLands/NORTHERN%20ITALY%20after%201400.htm",
+    "locator": "MedLands: «FEDERICO Gonzaga , son of LODOVICO Gonzaga di Mantua [later LODOVICO III Marchese di Mantua] & his wife Barbara von Brandenburg ( 25 Jun 1441-Mantua 14 Jul 1484, bur Mantua San Andrea )»",
+    "locatorEn": "MedLands: “FEDERICO Gonzaga , son of LODOVICO Gonzaga di Mantua [later LODOVICO III Marchese di Mantua] & his wife Barbara von Brandenburg ( 25 Jun 1441-Mantua 14 Jul 1484, bur Mantua San Andrea )”"
+   }
+  ]
+ },
+ "person:FEDERICO1GONZAGA:spouse:MARGARITABAVMANT": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Northern Italy after 1400",
+    "url": "https://fmg.ac/Projects/MedLands/NORTHERN%20ITALY%20after%201400.htm",
+    "locator": "MedLands: «m (Mantua 10 May 1463) MARGARETA von Bayern , daughter of ALBRECHT III Duke of Bavaria & his wife Anna von Braunschweig-Grubenhagen (1 Jan 1442-Mantua 14 Oct 1479, bur Mantua San Andrea ).» … «adding that Margareta married “ dem marggrafen von Montaw ”»",
+    "locatorEn": "MedLands: “m (Mantua 10 May 1463) MARGARETA von Bayern , daughter of ALBRECHT III Duke of Bavaria & his wife Anna von Braunschweig-Grubenhagen (1 Jan 1442-Mantua 14 Oct 1479, bur Mantua San Andrea ).” … “adding that Margareta married “ dem marggrafen von Montaw ””"
+   }
+  ]
+ },
+ "person:FRAN2GONZAGA:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Northern Italy after 1400",
+    "url": "https://fmg.ac/Projects/MedLands/NORTHERN%20ITALY%20after%201400.htm",
+    "locator": "MedLands: «Federico & his wife had six children» … «2. GIAN FRANCESCO Gonzaga (10 Aug 1466-29 Mar 1519)»",
+    "locatorEn": "MedLands: “Federico & his wife had six children” … “2. GIAN FRANCESCO Gonzaga (10 Aug 1466-29 Mar 1519)”"
+   }
+  ]
+ },
+ "person:YOLANDAANJOUBAR:spouse:FERRYVAUDEMONT": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «Comte Antoine & his wife had five children: a) FERRY de Vaudémont (1417-Joinville 31 Aug 1470, bur Joinville Saint-Laurent). Seigneur de Lambesc, de Suse et de Verbenne 1453. Governor of Bar 1456. Lieutenant General in the Sicilian army. Comte de Vaudémont. m (promise of marriage 13 Feb 1433, contract Bar-le-Duc 1 Jul 1433, Nancy 1445) YOLANDE d'Anjou»",
+    "locatorEn": "MedLands: “Comte Antoine & his wife had five children: a) FERRY de Vaudémont (1417-Joinville 31 Aug 1470, bur Joinville Saint-Laurent). Seigneur de Lambesc, de Suse et de Verbenne 1453. Governor of Bar 1456. Lieutenant General in the Sicilian army. Comte de Vaudémont. m (promise of marriage 13 Feb 1433, contract Bar-le-Duc 1 Jul 1433, Nancy 1445) YOLANDE d'Anjou”"
+   }
+  ]
+ },
+ "person:RENATO2LORENA:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Lorraine",
+    "url": "https://fmg.ac/Projects/MedLands/LORRAINE.htm",
+    "locator": "MedLands: «RENE de Vaudémont, son of FERRY de Vaudémont & his wife Yolande d’Anjou (Angers 2 May 1451-10 Dec 1508»",
+    "locatorEn": "MedLands: “RENE de Vaudémont, son of FERRY de Vaudémont & his wife Yolande d’Anjou (Angers 2 May 1451-10 Dec 1508”"
+   }
+  ]
+ },
+ "person:BOLESLAOJANUSZ:spouse:ANNAHOLSZANSKA": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «m (before 1413) ANNA Ivanovna Holczánska, daughter of IVAN Olgimontovich Holczánski & his wife --- (-[3 May/1 Aug] 1458).»",
+    "locatorEn": "MedLands: “m (before 1413) ANNA Ivanovna Holczánska, daughter of IVAN Olgimontovich Holczánski & his wife --- (-[3 May/1 Aug] 1458).”"
+   }
+  ]
+ },
+ "person:BOLESLAO4MAZ:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Poland",
+    "url": "https://fmg.ac/Projects/MedLands/POLAND.htm",
+    "locator": "MedLands: «BOLESŁAW of Mazovia, son of BOLESŁAW [III] Prince of Ciechanów and Warsaw & his wife Anna Ivanovna Holczánska (before 1421-10 Sep 1454)»",
+    "locatorEn": "MedLands: “BOLESŁAW of Mazovia, son of BOLESŁAW [III] Prince of Ciechanów and Warsaw & his wife Anna Ivanovna Holczánska (before 1421-10 Sep 1454)”"
+   }
+  ]
+ },
+ "person:NICCOLO3ESTE:father": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Antonio Menniti Ippolito · ESTE, Niccolò d' · Dizionario Biografico degli Italiani 43 (1993)",
+    "url": "https://www.treccani.it/enciclopedia/niccolo-d-este_%28Dizionario-Biografico%29/",
+    "locator": "«nacque in Ferrara il 9 nov. 1383 dal marchese Alberto (V), signore di Ferrara, e da Isotta Albaresani» … «Alberto, in prossimità della morte, avvenuta il 30 luglio 1393, regolarizzasse la sua unione con l'Albaresani per legittimare il giovanissimo successore. Il fatto è da escludere, dato che l'E. era già stato ufficialmente legittimato da papa Bonifacio IX nel 1391»",
+    "locatorEn": "“nacque in Ferrara il 9 nov. 1383 dal marchese Alberto (V), signore di Ferrara, e da Isotta Albaresani” … “Alberto, in prossimità della morte, avvenuta il 30 luglio 1393, regolarizzasse la sua unione con l'Albaresani per legittimare il giovanissimo successore. Il fatto è da escludere, dato che l'E. era già stato ufficialmente legittimato da papa Bonifacio IX nel 1391”"
+   }
+  ]
+ },
+ "person:NICCOLO3ESTE:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Antonio Menniti Ippolito · ESTE, Niccolò d' · Dizionario Biografico degli Italiani 43 (1993)",
+    "url": "https://www.treccani.it/enciclopedia/niccolo-d-este_%28Dizionario-Biografico%29/",
+    "locator": "«nacque in Ferrara il 9 nov. 1383 dal marchese Alberto (V), signore di Ferrara, e da Isotta Albaresani» … «Alberto, in prossimità della morte, avvenuta il 30 luglio 1393, regolarizzasse la sua unione con l'Albaresani per legittimare il giovanissimo successore. Il fatto è da escludere, dato che l'E. era già stato ufficialmente legittimato da papa Bonifacio IX nel 1391»",
+    "locatorEn": "“nacque in Ferrara il 9 nov. 1383 dal marchese Alberto (V), signore di Ferrara, e da Isotta Albaresani” … “Alberto, in prossimità della morte, avvenuta il 30 luglio 1393, regolarizzasse la sua unione con l'Albaresani per legittimare il giovanissimo successore. Il fatto è da escludere, dato che l'E. era già stato ufficialmente legittimato da papa Bonifacio IX nel 1391”"
+   }
+  ]
+ },
+ "person:LEONELLOESTE:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Giampiero Brunelli · ESTE, Leonello d' · Dizionario Biografico degli Italiani 43 (1993)",
+    "url": "https://www.treccani.it/enciclopedia/leonello-d-este_%28Dizionario-Biografico%29/",
+    "locator": "«Nacque a Ferrara il 21 sett. 1407 dal marchese Niccolò (III) e da Stella dei Tolomei dell'Assassino»",
+    "locatorEn": "“Nacque a Ferrara il 21 sett. 1407 dal marchese Niccolò (III) e da Stella dei Tolomei dell'Assassino”"
+   }
+  ]
+ },
+ "person:BORSOESTE:mother": {
+  "reviewedAt": "2026-12-22",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Luciano Chiappini · BORSO d'Este, duca di Modena, Reggio e Ferrara · Dizionario Biografico degli Italiani 13 (1971)",
+    "url": "https://www.treccani.it/enciclopedia/borso-d-este-duca-di-modena-reggio-e-ferrara_%28Dizionario-Biografico%29/",
+    "locator": "«Nacque a Ferrara il 24 ag. 1413 dal marchese Niccolò III d'Este e da Stella dei Tolomei dell'Assassino, madre, oltre che di B., di Lionello e di Ugo.»",
+    "locatorEn": "“Nacque a Ferrara il 24 ag. 1413 dal marchese Niccolò III d'Este e da Stella dei Tolomei dell'Assassino, madre, oltre che di B., di Lionello e di Ugo.”"
+   }
+  ]
+ }
+}
