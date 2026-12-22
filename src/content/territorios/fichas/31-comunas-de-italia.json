@@ -1,0 +1,1521 @@
+{
+ "Comuna de Alba": {
+  "resumen": "Ciudad del sur del Piamonte que se gobernó sola en la Edad Media, entre vecinos más poderosos. Asti, los Anjou, los Visconti y los marqueses de Monferrato quisieron dominarla. Perteneció a Monferrato durante más de dos siglos y medio. Pasó a los Saboya en 1631, por el tratado de Cherasco.",
+  "summary": "A city in southern Piedmont that governed itself in the Middle Ages, among stronger neighbours. Asti, the Angevins, the Visconti and the marquises of Montferrat wanted to dominate it. It belonged to Montferrat for more than two and a half centuries. It passed to the Savoys in 1631, by the Treaty of Cherasco.",
+  "historia": {
+   "origen": "Alba era una antigua ciudad romana. Sus vecinos formaron una comuna en la Edad Media y buscaron la protección de los más fuertes. Carlos de Anjou la dominó en el siglo XIII, y Asti llevó su ejército hasta las murallas en 1275.",
+   "gobierno": "El marqués Guillermo VII de Monferrato fue aclamado señor en 1283. Los Anjou volvieron en 1303 y se quedaron medio siglo. Los Visconti de Milán ocuparon la ciudad después, hasta que los vecinos los echaron en 1356.",
+   "desenlace": "Los marqueses de Monferrato la conservaron desde 1369, y los Gonzaga de Mantua la heredaron con el marquesado. Los franceses, las tropas del emperador y los saboyanos lucharon por ella muchas veces. Los Saboya la consiguieron en 1631."
+  },
+  "history": {
+   "origen": "Alba was an ancient Roman city. Its citizens formed a commune in the Middle Ages and sought the protection of the strongest. Charles of Anjou dominated it in the 13th century, and Asti took its army up to the walls in 1275.",
+   "gobierno": "Marquis William VII of Montferrat was acclaimed lord in 1283. The Angevins returned in 1303 and stayed for half a century. The Visconti of Milan then occupied the city, until the citizens drove them out in 1356.",
+   "desenlace": "The marquises of Montferrat kept it from 1369, and the Gonzagas of Mantua inherited it with the marquisate. The French, the imperial troops and the Savoyards fought over it many times. The Savoys obtained it in 1631."
+  },
+  "evolucion": [
+   {
+    "anio": 1283,
+    "texto": "Los vecinos aclaman como señor al marqués Guillermo VII de Monferrato.",
+    "text": "The citizens acclaim Marquis William VII of Montferrat as lord."
+   },
+   {
+    "anio": 1303,
+    "texto": "Alba vuelve a obedecer a los Anjou, reyes de Nápoles y condes de Provenza.",
+    "text": "Alba again obeys the Angevins, kings of Naples and counts of Provence."
+   },
+   {
+    "anio": 1356,
+    "texto": "Los vecinos expulsan a los milaneses y se entregan a Monferrato.",
+    "text": "The citizens expel the Milanese and give themselves to Montferrat."
+   },
+   {
+    "anio": 1631,
+    "texto": "El tratado de Cherasco entrega la ciudad de Alba a los Saboya.",
+    "text": "The Treaty of Cherasco hands the city of Alba to the Savoys."
+   }
+  ]
+ },
+ "Comuna de Albenga": {
+  "conEnlace": [
+   "FED1BARBARROJA",
+   "FED2HOH"
+  ],
+  "resumen": "Ciudad de la costa oeste de Liguria. Sus barcos participaron en la primera cruzada y consiguieron ventajas comerciales en Oriente. Se gobernó como comuna, pero vivía al lado de una vecina mucho más fuerte. Génova la sometió en 1227, y Albenga compartió después la suerte de su república.",
+  "summary": "A city on the western coast of Liguria. Its ships took part in the First Crusade and obtained trading advantages in the East. It governed itself as a commune, but lived beside a much stronger neighbour. Genoa subdued it in 1227, and Albenga then shared in the fortunes of its republic.",
+  "historia": {
+   "origen": "Albenga tenía puerto y marineros desde la Antigüedad. Ayudó a los cruzados, y el rey de Jerusalén la libró de los impuestos en 1104. El emperador Federico I Barbarroja confirmó sus libertades y sus tierras en 1159.",
+   "gobierno": "La ciudad estaba gobernada por cónsules y peleaba con sus obispos. Se alió con Savona y Ventimiglia para resistir a Génova. Los genoveses vencieron a todos los aliados en 1227. Albenga buscó después la ayuda del emperador Federico II.",
+   "desenlace": "Federico murió, y Génova impuso en 1251 condiciones más duras. Se quedó con el castillo y con el impuesto de la sal. Las dos ciudades estuvieron bajo los duques de Milán desde 1421 y se rebelaron juntas en 1436."
+  },
+  "history": {
+   "origen": "Albenga had had a harbour and sailors since Antiquity. It helped the Crusaders, and the king of Jerusalem freed it from taxes in 1104. Emperor Frederick I Barbarossa confirmed its freedoms and its lands in 1159.",
+   "gobierno": "The city was governed by consuls and quarrelled with its bishops. It allied itself with Savona and Ventimiglia to resist Genoa. The Genoese defeated all the allies in 1227. Albenga then sought the help of Emperor Frederick II.",
+   "desenlace": "Frederick died, and Genoa imposed harsher conditions in 1251. It kept the castle and the salt tax. The two cities were under the dukes of Milan from 1421 and rebelled together in 1436."
+  },
+  "evolucion": [
+   {
+    "anio": 1104,
+    "texto": "El rey Balduino de Jerusalén libra de impuestos a los barcos de Albenga.",
+    "text": "King Baldwin of Jerusalem frees the ships of Albenga from taxes."
+   },
+   {
+    "anio": 1159,
+    "texto": "El emperador reconoce los privilegios y las tierras de la ciudad.",
+    "text": "The emperor recognises the privileges and the lands of the city."
+   },
+   {
+    "anio": 1227,
+    "texto": "Génova vence a Albenga y a sus aliados y los somete a su poder.",
+    "text": "Genoa defeats Albenga and its allies and subjects them to its power."
+   },
+   {
+    "anio": 1251,
+    "texto": "Génova impone nuevas condiciones y se queda con el castillo.",
+    "text": "Genoa imposes new conditions and keeps the castle for itself."
+   },
+   {
+    "anio": 1436,
+    "texto": "Albenga y Génova se rebelan contra el duque de Milán.",
+    "text": "Albenga and Genoa rebel against the duke of Milan."
+   }
+  ]
+ },
+ "Comuna de Alessandria": {
+  "conEnlace": [
+   "FED1BARBARROJA"
+  ],
+  "resumen": "Ciudad del Piamonte fundada por los enemigos del emperador Federico I Barbarroja. Lleva el nombre del papa Alejandro III, que los apoyaba. Resistió medio año de asedio y se hizo famosa. Vivió como comuna libre un siglo y medio, dividida entre güelfos y gibelinos. Milán la dominó desde 1348.",
+  "summary": "A city in Piedmont founded by the enemies of Emperor Frederick I Barbarossa. It bears the name of Pope Alexander III, who supported them. It withstood a siege of half a year and became famous. It lived as a free commune for a century and a half, divided between Guelphs and Ghibellines. Milan dominated it from 1348.",
+  "historia": {
+   "origen": "Los vecinos de varios pueblos se unieron en una ciudad nueva en 1168, con ayuda de la Liga Lombarda. Querían frenar al emperador y al marqués de Monferrato. Federico I Barbarroja la asedió durante el invierno de 1174 y no pudo tomarla.",
+   "gobierno": "La ciudad hizo las paces con el emperador en 1183 y se llamó Cesarea durante quince años. Recuperó después su nombre. Las familias güelfas y gibelinas pelearon dentro de sus murallas. Los vecinos capturaron en 1290 al marqués Guillermo VII, que murió en su prisión.",
+   "desenlace": "Los Anjou y los Visconti se disputaron Alessandria en el siglo XIV. Los Visconti se quedaron con ella en 1348. Perteneció al ducado de Milán con los Sforza y con los reyes de España. Pasó a los Saboya a comienzos del siglo XVIII."
+  },
+  "history": {
+   "origen": "The people of several villages joined together in a new city in 1168, with the help of the Lombard League. They wanted to check the emperor and the marquis of Montferrat. Frederick I Barbarossa besieged it during the winter of 1174 and could not take it.",
+   "gobierno": "The city made peace with the emperor in 1183 and was called Caesarea for fifteen years. It later recovered its name. Guelph and Ghibelline families fought within its walls. In 1290 the citizens captured Marquis William VII, who died in their prison.",
+   "desenlace": "The Angevins and the Visconti disputed Alessandria in the 14th century. The Visconti kept it in 1348. It belonged to the duchy of Milan under the Sforzas and under the kings of Spain. It passed to the Savoys at the beginning of the 18th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1168,
+    "texto": "Nace la ciudad con el apoyo de la Liga Lombarda y del papa.",
+    "text": "The city is born with the support of the Lombard League and the pope."
+   },
+   {
+    "anio": 1175,
+    "texto": "Federico I Barbarroja abandona el asedio después de seis meses.",
+    "text": "Frederick I Barbarossa abandons the siege after six months."
+   },
+   {
+    "anio": 1183,
+    "texto": "La ciudad hace las paces y toma durante un tiempo el nombre de Cesarea.",
+    "text": "The city makes peace and for a time takes the name of Caesarea."
+   },
+   {
+    "anio": 1290,
+    "texto": "Los vecinos capturan a Guillermo VII, marqués de Monferrato.",
+    "text": "The citizens capture William VII, marquis of Montferrat."
+   },
+   {
+    "anio": 1348,
+    "texto": "Los Visconti, señores de Milán, se quedan con Alessandria.",
+    "text": "The Visconti, lords of Milan, keep Alessandria for themselves."
+   }
+  ]
+ },
+ "Comuna de Bergamo": {
+  "conEnlace": [
+   "NAPOLEON1"
+  ],
+  "resumen": "Ciudad de Lombardía, al pie de los Alpes. Sus vecinos se libraron del gobierno del obispo y crearon una comuna. Las familias nobles y el pueblo lucharon por el poder. Milán la dominó en el siglo XIV, y Venecia la conquistó en 1427. Fue veneciana hasta que llegó Napoleón, en 1797.",
+  "summary": "A city in Lombardy, at the foot of the Alps. Its citizens freed themselves from the rule of the bishop and created a commune. The noble families and the people fought for power. Milan dominated it in the 14th century, and Venice conquered it in 1427. It was Venetian until Napoleon arrived, in 1797.",
+  "historia": {
+   "origen": "Los obispos mandaban en Bérgamo en los siglos X y XI. Los vecinos formaron después un gobierno propio. La ciudad vieja está en lo alto de una colina, donde los romanos habían tenido la suya. Allí se levantó en el siglo XII el palacio de la comuna.",
+   "gobierno": "Las grandes familias dirigían la ciudad y se peleaban entre ellas y con el pueblo. Los Visconti de Milán aprovecharon aquellas luchas y la sometieron en 1329. Construyeron una fortaleza que dominaba la ciudad.",
+   "desenlace": "El capitán Carmagnola conquistó Bérgamo para los venecianos en 1427. Venecia rodeó la ciudad alta de nuevas murallas en 1561. Napoleón la unió a la República Cisalpina en 1797. Austria la gobernó después con el resto de Lombardía."
+  },
+  "history": {
+   "origen": "The bishops ruled in Bergamo in the 10th and 11th centuries. The citizens later formed a government of their own. The old city is on top of a hill, where the Romans had had theirs. There the palace of the commune was built in the 12th century.",
+   "gobierno": "The great families led the city and quarrelled among themselves and with the people. The Visconti of Milan took advantage of those struggles and subdued it in 1329. They built a fortress that dominated the city.",
+   "desenlace": "The captain Carmagnola conquered Bergamo for the Venetians in 1427. Venice surrounded the upper city with new walls in 1561. Napoleon joined it to the Cisalpine Republic in 1797. Austria later ruled it with the rest of Lombardy."
+  },
+  "evolucion": [
+   {
+    "anio": 1329,
+    "texto": "Los Visconti, señores de Milán, ponen Bérgamo bajo su autoridad.",
+    "text": "The Visconti of Milan place Bergamo under their authority."
+   },
+   {
+    "anio": 1427,
+    "texto": "El capitán Carmagnola conquista la ciudad para la República de Venecia.",
+    "text": "The captain Carmagnola conquers the city for Venice."
+   },
+   {
+    "anio": 1561,
+    "texto": "Venecia empieza las grandes murallas que rodean la ciudad alta.",
+    "text": "Venice begins the great walls that surround the upper city."
+   },
+   {
+    "anio": 1797,
+    "texto": "Napoleón une Bérgamo a la nueva República Cisalpina, en Milán.",
+    "text": "Napoleon joins Bergamo to the new Cisalpine Republic, in Milan."
+   }
+  ]
+ },
+ "Comuna de Brescia": {
+  "conEnlace": [
+   "FED1BARBARROJA"
+  ],
+  "resumen": "Ciudad rica de Lombardía que defendió su libertad contra los emperadores. Formó parte de las dos ligas de ciudades lombardas. Las luchas internas la entregaron a varios señores en los siglos XIII y XIV. Venecia la gobernó desde 1428 hasta 1797 y respetó su gobierno local.",
+  "summary": "A rich city in Lombardy that defended its freedom against the emperors. It belonged to both leagues of Lombard cities. Internal struggles handed it to several lords in the 13th and 14th centuries. Venice ruled it from 1428 to 1797, and respected its local government.",
+  "historia": {
+   "origen": "Los obispos de Brescia tuvieron el poder de los condes desde el siglo X. Los vecinos se organizaron en el siglo siguiente y crearon la comuna. El monje Arnaldo de Brescia predicó más tarde contra las riquezas de la Iglesia.",
+   "gobierno": "La ciudad luchó contra los emperadores en las dos ligas lombardas. También peleaba con Cremona y con Bérgamo. Cansada de tantas guerras, cayó en manos de Ezzelino da Romano y de otros señores. Resistió un duro asedio del emperador Enrique VII en 1311.",
+   "desenlace": "Los Della Scala de Verona, los Visconti y Pandolfo Malatesta la gobernaron después. Brescia se unió a Venecia en 1428 y conservó mucha autonomía. Fue una república independiente durante unos meses de 1797, antes de entrar en la República Cisalpina."
+  },
+  "history": {
+   "origen": "The bishops of Brescia held the power of counts from the 10th century. The citizens organised themselves in the following century and created the commune. The monk Arnold of Brescia later preached against the riches of the Church.",
+   "gobierno": "The city fought the emperors in both Lombard leagues. It also fought Cremona and Bergamo. Weakened by so many wars, it fell into the hands of Ezzelino da Romano and other lords. It withstood a hard siege by Emperor Henry VII in 1311.",
+   "desenlace": "The Della Scalas of Verona, the Visconti and Pandolfo Malatesta ruled it afterwards. Brescia joined Venice in 1428 and kept much autonomy. It was an independent republic for a few months in 1797, before entering the Cisalpine Republic."
+  },
+  "evolucion": [
+   {
+    "anio": 1167,
+    "texto": "Brescia entra en la Liga Lombarda contra Federico I Barbarroja.",
+    "text": "Brescia joins the Lombard League against Frederick I Barbarossa."
+   },
+   {
+    "anio": 1269,
+    "texto": "La ciudad acepta la protección de Carlos de Anjou, rey de Sicilia.",
+    "text": "The city accepts the protection of Charles of Anjou, king of Sicily."
+   },
+   {
+    "anio": 1311,
+    "texto": "El emperador Enrique VII toma Brescia después de un largo asedio.",
+    "text": "Emperor Henry VII takes Brescia after a long siege."
+   },
+   {
+    "anio": 1428,
+    "texto": "Venecia se queda con la ciudad y la gobierna durante casi cuatro siglos.",
+    "text": "Venice keeps the city and rules it for almost four centuries."
+   },
+   {
+    "anio": 1797,
+    "texto": "Brescia se separa de Venecia y es una república durante ocho meses.",
+    "text": "Brescia separates from Venice and is a republic for eight months."
+   }
+  ]
+ },
+ "Comuna de Como": {
+  "conEnlace": [
+   "FED1BARBARROJA"
+  ],
+  "resumen": "Ciudad del lago de Como, en el camino de Italia a Alemania. Fue enemiga de Milán y amiga de los emperadores en la Edad Media. Dos familias, los Vitani y los Rusca, lucharon por gobernarla. Se unió al Estado de Milán en 1451. Sus talleres de lana y de seda la hicieron rica.",
+  "summary": "A city on Lake Como, on the road from Italy to Germany. It was an enemy of Milan and a friend of the emperors in the Middle Ages. Two families, the Vitani and the Rusca, fought to govern it. It joined the state of Milan in 1451. Its wool and silk workshops made it rich.",
+  "historia": {
+   "origen": "Los obispos gobernaban Como hasta que los vecinos crearon una comuna en el siglo XI. La ciudad peleó con Milán por las tierras de alrededor. Las dos ciudades estuvieron en guerra de 1118 a 1127.",
+   "gobierno": "Como apoyó a Federico I Barbarroja contra las ciudades lombardas. Las familias Vitani, güelfa, y Rusca, gibelina, se enfrentaron desde el siglo XIII. Los güelfos dominaron el gobierno desde 1303.",
+   "desenlace": "Los Visconti de Milán tuvieron la ciudad entre 1335 y 1402. Los Rusca la recuperaron como señores en 1408. Como pasó definitivamente a Milán en 1451. La fabricación de seda empezó en 1510."
+  },
+  "history": {
+   "origen": "The bishops ruled Como until the citizens created a commune in the 11th century. The city fought Milan over the surrounding lands. The Milanese made war on it from 1118 to 1127.",
+   "gobierno": "Como supported Frederick I Barbarossa against the Lombard cities. The families of the Vitani, Guelphs, and the Rusca, Ghibellines, fought each other from the 13th century. The Guelphs dominated the government from 1303.",
+   "desenlace": "The Visconti of Milan held the city between 1335 and 1402. The Rusca recovered it as lords in 1408. Como passed to Milan for good in 1451. The making of silk began in 1510."
+  },
+  "evolucion": [
+   {
+    "anio": 1127,
+    "texto": "Termina una guerra de casi diez años entre Como y Milán.",
+    "text": "A war of almost ten years between Como and Milan comes to an end."
+   },
+   {
+    "anio": 1303,
+    "texto": "La familia Vitani y los güelfos se hacen con el gobierno de la ciudad.",
+    "text": "The Vitani family and the Guelphs take over the government of the city."
+   },
+   {
+    "anio": 1335,
+    "texto": "Los Visconti de Milán empiezan a gobernar la ciudad de Como.",
+    "text": "The Visconti of Milan begin to rule the city of Como."
+   },
+   {
+    "anio": 1451,
+    "texto": "Como se une para siempre al Estado de Milán, con los Sforza.",
+    "text": "Como joins the state of Milan for ever, under the Sforzas."
+   }
+  ]
+ },
+ "Comuna de Cortona": {
+  "resumen": "Pequeña ciudad del este de Toscana, de origen etrusco. Peleó por su libertad contra el obispo de Arezzo. Tuvo comuna propia durante un siglo y después la gobernó la familia Casali. Florencia la compró en 1411 y la convirtió en una ciudad de su frontera.",
+  "summary": "A small city in eastern Tuscany, of Etruscan origin. It fought for its freedom against the bishop of Arezzo. It had its own commune for a century and was then governed by the Casali family. Florence bought it in 1411 and turned it into a border town of its state.",
+  "historia": {
+   "origen": "Cortona fue una de las grandes ciudades etruscas. Los obispos de Arezzo querían dominarla en la Edad Media. Los vecinos se aliaron con Perugia para impedirlo. Los pueblos de alrededor se unieron en 1219 a la comuna.",
+   "gobierno": "Los vecinos de la ciudad dirigieron el gobierno desde 1250. La ciudad consiguió en 1325 tener su propio obispo. Aquel mismo año nombró señor de por vida a Ranieri Casali, y terminó la época de la comuna libre.",
+   "desenlace": "Los Casali gobernaron casi un siglo, entre violentas peleas de familia. Buscaron la protección de Siena y de Florencia. El rey Ladislao de Nápoles ocupó la ciudad en 1409, y los florentinos la consiguieron dos años después."
+  },
+  "history": {
+   "origen": "Cortona was one of the great Etruscan cities. The bishops of Arezzo wanted to dominate it in the Middle Ages. The citizens allied themselves with Perugia to prevent it. The surrounding villages joined the commune in 1219.",
+   "gobierno": "The townspeople led the government from 1250. In 1325 the city obtained its own bishop. That same year it named Ranieri Casali lord for life, and the period of the free commune ended.",
+   "desenlace": "The Casali ruled for almost a century, amid bitter family quarrels. They sought the protection of Siena and of Florence. King Ladislaus of Naples occupied the city in 1409, and the Florentines acquired it two years later."
+  },
+  "evolucion": [
+   {
+    "anio": 1219,
+    "texto": "Los pueblos de alrededor se unen a la ciudad y nace la comuna.",
+    "text": "The surrounding villages join the city and the commune is born."
+   },
+   {
+    "anio": 1325,
+    "texto": "Ranieri Casali recibe el gobierno de la ciudad para toda la vida.",
+    "text": "Ranieri Casali receives the government of the city for life."
+   },
+   {
+    "anio": 1409,
+    "texto": "El rey Ladislao de Nápoles ocupa Cortona y acaba con los Casali.",
+    "text": "King Ladislaus of Naples occupies Cortona and ends Casali rule."
+   },
+   {
+    "anio": 1411,
+    "texto": "Florencia compra la ciudad y la une a su territorio.",
+    "text": "Florence buys the city and joins it to its territory."
+   }
+  ]
+ },
+ "Comuna de Cremona": {
+  "resumen": "Ciudad de Lombardía a orillas del Po. Fue durante mucho tiempo rival de Milán y amiga de los emperadores. Un señor gibelino la hizo capital de sus dominios a mediados del siglo XIII. Pasó a los Sforza de Milán en 1441, y perteneció después a España y a Austria.",
+  "summary": "A city in Lombardy on the banks of the Po. For a long time it was a rival of Milan and a friend of the emperors. A Ghibelline lord made it the capital of his dominions in the middle of the 13th century. It passed to the Sforzas of Milan in 1441, and later belonged to Spain and to Austria.",
+  "historia": {
+   "origen": "El obispo gobernaba Cremona desde el siglo IX. Los vecinos formaron una comuna en 1098. La ciudad se unió a la Liga Lombarda en 1167, aunque muchas veces estuvo al lado de los emperadores contra Milán.",
+   "gobierno": "Uberto Pallavicino la convirtió en 1249 en el centro de un gran dominio gibelino. Su poder cayó en 1266, cuando los güelfos vencieron en Italia. La familia Cavalcabò gobernó con mano dura. El emperador Enrique VII castigó y saqueó la ciudad.",
+   "desenlace": "Francesco Sforza recibió Cremona en 1441, al casarse con Bianca Maria Visconti. Venecia la tuvo entre 1499 y 1509. España y Austria la dominaron después con el resto de Lombardía. Un asedio francés fracasó en 1648."
+  },
+  "history": {
+   "origen": "The bishop ruled Cremona from the 9th century. The citizens formed a commune in 1098. The city joined the Lombard League in 1167, although it was often on the side of the emperors against Milan.",
+   "gobierno": "Uberto Pallavicino turned it in 1249 into the centre of a great Ghibelline dominion. His power fell in 1266, when the Guelphs triumphed in Italy. The Cavalcabò family ruled with a heavy hand. Emperor Henry VII punished and sacked the city.",
+   "desenlace": "Francesco Sforza received Cremona in 1441, on marrying Bianca Maria Visconti. Venice held it between 1499 and 1509. Spain and Austria later dominated it with the rest of Lombardy. A French siege failed in 1648."
+  },
+  "evolucion": [
+   {
+    "anio": 1098,
+    "texto": "Los vecinos de Cremona crean una comuna para gobernar la ciudad.",
+    "text": "The citizens of Cremona create a commune to govern the city."
+   },
+   {
+    "anio": 1167,
+    "texto": "Cremona se une a otras ciudades en la Liga Lombarda.",
+    "text": "Cremona joins other cities in the Lombard League against the emperor."
+   },
+   {
+    "anio": 1249,
+    "texto": "La ciudad es el centro de un gran dominio de los gibelinos.",
+    "text": "The city is the centre of a great dominion of the Ghibellines."
+   },
+   {
+    "anio": 1441,
+    "texto": "Francesco Sforza recibe Cremona cuando se casa con Bianca Maria Visconti.",
+    "text": "Francesco Sforza receives Cremona when he marries Bianca Maria Visconti."
+   },
+   {
+    "anio": 1499,
+    "texto": "Los franceses entregan la ciudad a Venecia durante diez años.",
+    "text": "The French hand the city over to Venice for ten years."
+   }
+  ]
+ },
+ "Comuna de Cuneo": {
+  "conEnlace": [
+   "CARLOS1ANJ"
+  ],
+  "resumen": "Ciudad del suroeste del Piamonte, entre dos ríos y al pie de los Alpes. La fundaron campesinos que se rebelaron contra sus señores en 1198. Fue libre durante medio siglo. Los Saboya la gobernaron desde 1382. Es famosa por los asedios que resistió contra los franceses.",
+  "summary": "A city in south-western Piedmont, between two rivers and at the foot of the Alps. It was founded by country people who rebelled against their lords in 1198. It was free for half a century. The Savoys ruled it from 1382. It is famous for the sieges it withstood against the French.",
+  "historia": {
+   "origen": "La gente de los pueblos vecinos se reunió a finales del siglo XII en una lengua de tierra en forma de cuña. De ahí viene el nombre de la ciudad. Tenía ya cónsules en 1198. Asti la ayudó a rebelarse contra los marqueses de Saluzzo.",
+   "gobierno": "La comuna se gobernó sola hasta 1259, salvo unos años de dominio de los marqueses. Carlos de Anjou empezó allí la conquista del Piamonte. La ciudad prosperó con los Anjou, porque terminaron las peleas entre vecinos.",
+   "desenlace": "Los marqueses de Saluzzo y los Visconti se la disputaron después. Amadeo VI de Saboya la consiguió en 1382. Los franceses la asediaron en 1542 y otra vez unos años después, sin éxito. El duque Manuel Filiberto le dio el título de ciudad como premio."
+  },
+  "history": {
+   "origen": "People from the neighbouring villages gathered at the end of the 12th century on a wedge-shaped tongue of land. That is where the name of the city comes from. It already had consuls in 1198. Asti helped it to rebel against the marquises of Saluzzo.",
+   "gobierno": "The commune governed itself until 1259, apart from a few years under the marquises. Charles of Anjou began his conquest of Piedmont there. The city prospered under the Angevins, because the political quarrels ended.",
+   "desenlace": "The marquises of Saluzzo and the Visconti disputed it afterwards. Amadeus VI of Savoy obtained it in 1382. The French besieged it in 1542 and again some years later without success. Duke Emmanuel Philibert gave it the title of city as a reward."
+  },
+  "evolucion": [
+   {
+    "anio": 1198,
+    "texto": "Nace la comuna de Cuneo, rebelde contra los marqueses de Saluzzo.",
+    "text": "The commune of Cuneo is born, in revolt against the marquises of Saluzzo."
+   },
+   {
+    "anio": 1259,
+    "texto": "Cuneo se somete a Carlos de Anjou, que empieza a dominar el Piamonte.",
+    "text": "Cuneo submits to Charles of Anjou, who begins to dominate Piedmont."
+   },
+   {
+    "anio": 1382,
+    "texto": "Amadeo VI de Saboya se queda con la ciudad de Cuneo.",
+    "text": "Amadeus VI of Savoy takes the city of Cuneo for himself."
+   },
+   {
+    "anio": 1542,
+    "texto": "La ciudad resiste el primero de sus grandes asedios contra Francia.",
+    "text": "The city withstands the first of its great sieges against France."
+   }
+  ]
+ },
+ "Comuna de Gubbio": {
+  "resumen": "Ciudad de montaña de Umbría, antigua aliada de los romanos. Fue en la Edad Media una comuna poblada y rica, que dominaba muchos pueblos de alrededor. Sus palacios y sus iglesias son de aquella época. Se entregó a los Montefeltro de Urbino en 1384 y formó parte de su ducado.",
+  "summary": "A mountain city in Umbria, an ancient ally of the Romans. In the Middle Ages it was a populous and rich commune, which dominated many surrounding villages. Its palaces and churches are from that time. It gave itself to the Montefeltros of Urbino in 1384 and formed part of their duchy.",
+  "historia": {
+   "origen": "Gubbio conserva unas tablas de bronce con textos en la lengua de los antiguos umbros. Fue municipio romano. Los ostrogodos la destruyeron en 552, durante la guerra contra los bizantinos. La ciudad volvió a levantarse en la ladera del monte.",
+   "gobierno": "La comuna participó en las guerras entre los papas y los emperadores. Tuvo también luchas dentro de la ciudad, pero consiguió dominar un territorio extenso. Construyó en el siglo XIV grandes palacios para sus magistrados y su asamblea.",
+   "desenlace": "El cardenal Albornoz quitó la ciudad a su señor hacia 1360 y la devolvió a los papas. Los vecinos se rebelaron en 1376 y fueron libres tres años más. Aceptaron en 1384 a los condes de Montefeltro, señores de Urbino. Gubbio siguió unida a su ducado."
+  },
+  "history": {
+   "origen": "Gubbio keeps some bronze tablets with texts in the language of the ancient Umbrians. It was a Roman municipality. The Ostrogoths destroyed it in 552, during the war against the Byzantines. The city rose again on the mountainside.",
+   "gobierno": "The commune took part in the wars between the popes and the emperors. It also had struggles within the city, but managed to dominate a large territory. In the 14th century it built great palaces for its magistrates and its assembly.",
+   "desenlace": "Cardinal Albornoz took the city from its lord around 1360 and gave it back to the popes. The citizens rebelled in 1376 and were free for three more years. In 1384 they accepted the counts of Montefeltro, lords of Urbino. Gubbio remained joined to their duchy."
+  },
+  "evolucion": [
+   {
+    "anio": 552,
+    "texto": "El rey ostrogodo Totila destruye la antigua ciudad romana.",
+    "text": "The Ostrogoth king Totila destroys the ancient Roman city of Gubbio."
+   },
+   {
+    "anio": 1332,
+    "texto": "La comuna empieza a construir el gran palacio de los Cónsules.",
+    "text": "The commune begins to build the great Palace of the Consuls."
+   },
+   {
+    "anio": 1360,
+    "texto": "El cardenal Albornoz conquista hacia este año Gubbio para el papa.",
+    "text": "Cardinal Albornoz conquers Gubbio for the pope around this year."
+   },
+   {
+    "anio": 1376,
+    "texto": "Los vecinos se rebelan y recuperan su comuna durante tres años.",
+    "text": "The citizens rebel and recover their commune for three years."
+   },
+   {
+    "anio": 1384,
+    "texto": "Gubbio se entrega a los Montefeltro, señores de Urbino.",
+    "text": "Gubbio gives itself to the Montefeltros, lords of Urbino."
+   }
+  ]
+ },
+ "Comuna de Ivrea": {
+  "conEnlace": [
+   "FED2HOH"
+  ],
+  "resumen": "Ciudad del Piamonte, a la entrada del valle de Aosta. Fue la capital de una marca muy poderosa, y su marqués Arduino llegó a ser rey de Italia. Los obispos y los vecinos se disputaron después el gobierno. La comuna perdió la libertad en el siglo XIII. Los Saboya la gobernaron desde 1313.",
+  "summary": "A city in Piedmont, at the entrance to the Aosta valley. It was the capital of a very powerful march, and its marquis Arduin became king of Italy. The bishops and the citizens later disputed the government. The commune lost its freedom in the 13th century. The Savoys ruled it from 1313.",
+  "historia": {
+   "origen": "Ivrea fue ducado de los lombardos y condado de los francos. Una gran marca del Reino de Italia tuvo allí su capital desde el año 888. El marqués Arduino se enfrentó al obispo y fue proclamado rey de Italia. Murió en 1015.",
+   "gobierno": "Los obispos dominaron la ciudad cuando murió Arduino. La comuna creció en los siglos XII y XIII, en lucha con ellos y con Vercelli. El emperador Federico II se quedó con Ivrea en 1238 y nombró un gobernador.",
+   "desenlace": "El marqués de Monferrato, los Anjou y los señores de Milán la ocuparon uno tras otro. Los Saboya la recibieron en 1313. Fue una plaza fuerte importante. Los franceses la asediaron en 1554, en 1641 y en 1704."
+  },
+  "history": {
+   "origen": "Ivrea was a duchy of the Lombards and a county of the Franks. A great march of the Kingdom of Italy had its capital there from the year 888. Marquis Arduin clashed with the bishop and was proclaimed king of Italy. He died in 1015.",
+   "gobierno": "The bishops dominated the city after Arduin’s death. The commune grew in the 12th and 13th centuries, in conflict with them and with Vercelli. Emperor Frederick II seized Ivrea in 1238 and appointed a governor.",
+   "desenlace": "The marquis of Montferrat, the Angevins and the lords of Milan occupied it one after another. The Savoys received it in 1313. It was an important stronghold. The French besieged it in 1554, in 1641 and in 1704."
+  },
+  "evolucion": [
+   {
+    "anio": 888,
+    "texto": "Ivrea se convierte en la capital de una gran marca de Italia.",
+    "text": "Ivrea becomes the capital of a great march of Italy."
+   },
+   {
+    "anio": 1015,
+    "texto": "Muere Arduino, marqués de Ivrea y rey de Italia, y mandan los obispos.",
+    "text": "Arduin dies, marquis of Ivrea and king of Italy, and the bishops rule."
+   },
+   {
+    "anio": 1238,
+    "texto": "El emperador Federico II ocupa la ciudad y nombra a su gobernador.",
+    "text": "Emperor Frederick II occupies the city and appoints its governor."
+   },
+   {
+    "anio": 1313,
+    "texto": "Los Saboya reciben Ivrea a la muerte del emperador Enrique VII.",
+    "text": "The Savoys receive Ivrea on the death of Emperor Henry VII."
+   }
+  ]
+ },
+ "Comuna de Lodi": {
+  "conEnlace": [
+   "FED1BARBARROJA"
+  ],
+  "resumen": "Ciudad de Lombardía, al sureste de Milán. Los milaneses la destruyeron en 1111, y el emperador Federico I Barbarroja la fundó de nuevo en otro lugar. Varias familias lucharon por gobernarla. Los Visconti la unieron a sus dominios en 1335. Allí se firmó la paz de 1454 entre los Estados italianos.",
+  "summary": "A city in Lombardy, south-east of Milan. The Milanese destroyed it in 1111, and Emperor Frederick I Barbarossa founded it again in another place. Several families fought to govern it. The Visconti joined it to their dominions in 1335. The peace of 1454 between the Italian states was signed there.",
+  "historia": {
+   "origen": "Lodi estaba cerca de Milán y vivía del comercio de la llanura. Los milaneses la arrasaron en 1111 para acabar con su competencia. El emperador Federico I Barbarroja escuchó las quejas de los vecinos y fundó la nueva ciudad en 1158.",
+   "gobierno": "Los Vistarini y los Fissiraga dirigieron los dos partidos de la ciudad. Antonio Fissiraga apoyó a los güelfos contra los Visconti. Cayó preso en 1311 y murió en una cárcel de los Visconti en 1327. El pueblo se rebeló en 1325 y eligió señor a Pietro Temacoldo, que gobernó durante unos años.",
+   "desenlace": "Azzone Visconti se quedó con Lodi en 1335. Giovanni Vignati fue señor a comienzos del siglo XV, hasta que Milán la recuperó. Venecia la tuvo en 1447. Francesco Sforza la gobernó después. España dominó la ciudad desde el siglo XVI."
+  },
+  "history": {
+   "origen": "Lodi was near Milan and lived from the trade of the plain. The Milanese razed it in 1111 to end its competition. Emperor Frederick I Barbarossa listened to the citizens’ complaints and founded the new city in 1158.",
+   "gobierno": "The Vistarini and the Fissiraga led the two parties of the city. Antonio Fissiraga supported the Guelphs against the Visconti. He was captured in 1311, and died a prisoner of the Visconti in 1327. Pietro Temacoldo was made lord by a popular rising in 1325 and ruled for some years.",
+   "desenlace": "Azzone Visconti kept Lodi in 1335. Giovanni Vignati was lord at the beginning of the 15th century, until Milan recovered it. Venice held it in 1447. Francesco Sforza ruled it afterwards. Spain dominated the city from the 16th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1111,
+    "texto": "Los milaneses destruyen la antigua ciudad de Lodi.",
+    "text": "The Milanese destroy the old city of Lodi, their rival in trade."
+   },
+   {
+    "anio": 1158,
+    "texto": "El emperador Federico I Barbarroja funda la nueva Lodi en otro lugar.",
+    "text": "Emperor Frederick I Barbarossa founds the new Lodi in another place."
+   },
+   {
+    "anio": 1335,
+    "texto": "Azzone Visconti, señor de Milán, se queda con la ciudad.",
+    "text": "Azzone Visconti, lord of Milan, takes the city for himself."
+   },
+   {
+    "anio": 1454,
+    "texto": "Venecia y Milán firman en Lodi una paz que incluye a toda Italia.",
+    "text": "Venice and Milan sign at Lodi a peace that includes all Italy."
+   }
+  ]
+ },
+ "Comuna de Módena": {
+  "resumen": "Ciudad de Emilia, entre Bolonia y Parma. Fue una comuna libre en los siglos XII y XIII, y levantó entonces su famosa catedral. Peleó muchas veces con Bolonia. Los Este, señores de Ferrara, la gobernaron desde 1288. Módena fue la capital de su ducado desde 1598.",
+  "summary": "A city in Emilia, between Bologna and Parma. It was a free commune in the 12th and 13th centuries, and then built its famous cathedral. It often fought Bologna. The Este family, lords of Ferrara, ruled it from 1288. Modena was the capital of their duchy from 1598.",
+  "historia": {
+   "origen": "Módena fue una colonia romana de la vía Emilia. Las inundaciones y las guerras la dejaron casi vacía. El obispo siguió en la ciudad vieja, que se rodeó de murallas en el siglo X. La ciudad renació a su alrededor.",
+   "gobierno": "Los vecinos empezaron la catedral en 1099 y crearon una comuna. El obispo renunció a gobernar en 1227. Bolonia era una vecina muy fuerte, y la comuna intentó frenarla. Las luchas internas llevaron a la ciudad a buscar un señor.",
+   "desenlace": "Los modeneses eligieron en 1288 a Obizzo II de Este, señor de Ferrara. El emperador Federico III hizo duque a Borso de Este en 1452. Los papas quitaron Ferrara a la familia en 1598, y Módena pasó a ser la capital de su Estado."
+  },
+  "history": {
+   "origen": "Modena was a Roman colony on the Via Emilia. Floods and wars left it almost empty. The bishop’s seat remained in the old town, which was surrounded by walls in the 10th century. The city was reborn around it.",
+   "gobierno": "The citizens began the cathedral in 1099 and created a commune. The bishop gave up ruling in 1227. Bologna was a very strong neighbour, and the commune tried to check it. Internal struggles led the city to seek a lord.",
+   "desenlace": "The people of Modena chose in 1288 Obizzo II d’Este, lord of Ferrara. Emperor Frederick III made Borso d’Este a duke in 1452. The popes took Ferrara from the family in 1598, and Modena became the capital of their state."
+  },
+  "evolucion": [
+   {
+    "anio": 1099,
+    "texto": "El arquitecto Lanfranco empieza la catedral de Módena, que sigue en pie.",
+    "text": "The architect Lanfranco begins the cathedral of Modena, still standing."
+   },
+   {
+    "anio": 1227,
+    "texto": "El obispo renuncia a sus derechos de gobierno a favor de la comuna.",
+    "text": "The bishop gives up his rights of government in favour of the commune."
+   },
+   {
+    "anio": 1288,
+    "texto": "Módena acepta como señor a Obizzo II de Este, de Ferrara.",
+    "text": "Modena accepts Obizzo II d’Este, of Ferrara, as its lord."
+   },
+   {
+    "anio": 1452,
+    "texto": "El emperador convierte Módena en un ducado para Borso de Este.",
+    "text": "The emperor turns Modena into a duchy for Borso d’Este."
+   },
+   {
+    "anio": 1598,
+    "texto": "Los Este pierden Ferrara y trasladan la capital a Módena.",
+    "text": "The Este family loses Ferrara and moves its capital to Modena."
+   }
+  ]
+ },
+ "Comuna de Mondovì": {
+  "conEnlace": [
+   "CARLOS1ANJ",
+   "NAPOLEON1"
+  ],
+  "resumen": "Ciudad del sur del Piamonte, fundada en 1198 por campesinos que huyeron de su señor, el obispo de Asti. El obispo dispersó a los vecinos, que la reconstruyeron veinte años después. Carlos de Anjou la sometió en 1260. Los Saboya la gobernaron desde 1396, después de los Visconti.",
+  "summary": "A city in southern Piedmont, founded in 1198 by country people who fled from their lord, the bishop of Asti. The bishop dispersed its people, and they rebuilt it twenty years later. Charles of Anjou subdued it in 1260. The Savoys ruled it from 1396, after the Visconti.",
+  "historia": {
+   "origen": "Los habitantes de Vico, Vasco y Carassone se rebelaron contra el obispo de Asti. Se refugiaron en un monte y fundaron allí una ciudad en 1198. El obispo les hizo la guerra con ayuda del marqués de Ceva y les impuso un gobernador.",
+   "gobierno": "Los vecinos fueron expulsados hacia 1213. Volvieron en 1232 con ayuda de Milán y levantaron otra vez la ciudad. Se aliaron con Cuneo y Savigliano. Los Anjou los dominaron desde 1260 hasta 1274, y de nuevo desde 1305.",
+   "desenlace": "Los Visconti recibieron Mondovì en el siglo XIV. Los príncipes de Acaya, de la familia Saboya, la ocuparon en 1396. Manuel Filiberto fundó allí una universidad, que se trasladó a Turín en 1566. Napoleón venció cerca de la ciudad en 1796."
+  },
+  "history": {
+   "origen": "The people of Vico, Vasco and Carassone rebelled against the bishop of Asti. They took refuge on a hill and founded a city there in 1198. The bishop made war on them with the help of the marquis of Ceva and imposed a governor on them.",
+   "gobierno": "The citizens were expelled around 1213. They returned in 1232 with the help of Milan and raised the city again. They allied themselves with Cuneo and Savigliano. The Angevins dominated them from 1260 to 1274, and again from 1305.",
+   "desenlace": "The Visconti received Mondovì in the 14th century. The princes of Achaea, of the Savoy family, took it in 1396. Emmanuel Philibert founded a university there, which moved to Turin in 1566. Napoleon won near the city in 1796."
+  },
+  "evolucion": [
+   {
+    "anio": 1198,
+    "texto": "Los campesinos rebeldes fundan una ciudad en lo alto de un monte.",
+    "text": "Rebel country people found a city on top of a hill."
+   },
+   {
+    "anio": 1232,
+    "texto": "Los vecinos vuelven con ayuda de Milán y reconstruyen la ciudad.",
+    "text": "The citizens return with the help of Milan and rebuild the city."
+   },
+   {
+    "anio": 1260,
+    "texto": "Carlos de Anjou somete Mondovì un año después que Cuneo.",
+    "text": "Charles of Anjou subdues Mondovì a year after Cuneo."
+   },
+   {
+    "anio": 1396,
+    "texto": "Mondovì pasa a los príncipes de Acaya, de la familia Saboya.",
+    "text": "Mondovì passes to the princes of Achaea, of the Savoy family."
+   },
+   {
+    "anio": 1796,
+    "texto": "Napoleón vence a los ejércitos del Piamonte en Mondovì.",
+    "text": "Napoleon defeats the armies of Piedmont at Mondovì."
+   }
+  ]
+ },
+ "Comuna de Novara": {
+  "conEnlace": [
+   "FED1BARBARROJA",
+   "CARLOS5"
+  ],
+  "resumen": "Ciudad del este del Piamonte, entre Milán y Vercelli. El emperador Enrique V la quemó en 1110, y la comuna la reconstruyó. Luchó con Vercelli por los valles de los Alpes. Los Visconti de Milán la dominaron desde el siglo XIV. Pasó a los Saboya en 1738.",
+  "summary": "A city in eastern Piedmont, between Milan and Vercelli. Emperor Henry V destroyed it in 1110, and the commune rebuilt it. It fought Vercelli over the Alpine valleys. The Visconti of Milan dominated it from the 14th century. It passed to the Savoys in 1738.",
+  "historia": {
+   "origen": "Los obispos gobernaban Novara y sus tierras en el siglo X. Los vecinos crearon una comuna a comienzos del siglo siguiente. Las tropas del emperador Enrique V destruyeron la ciudad en 1110. La comuna volvió a levantarla.",
+   "gobierno": "Novara estuvo al principio con Federico I Barbarroja. Cambió de bando en 1167 y entró en la Liga Lombarda. Vercelli era su gran enemiga, porque las dos querían dominar el valle del Sesia.",
+   "desenlace": "Los Visconti sometieron la ciudad en la primera mitad del siglo XIV. Novara siguió la suerte del ducado de Milán con franceses y españoles. Carlos V la dio como marquesado a Pedro Luis Farnesio en 1538. Los Saboya la recibieron dos siglos después."
+  },
+  "history": {
+   "origen": "The bishops ruled Novara and its lands in the 10th century. The citizens created a commune at the beginning of the following century. The troops of Emperor Henry V destroyed the city in 1110. The commune raised it again.",
+   "gobierno": "Novara was at first on the side of Frederick I Barbarossa. It changed sides in 1167 and joined the Lombard League. Vercelli was its great enemy, because both wanted to dominate the Sesia valley.",
+   "desenlace": "The Visconti subdued the city in the first half of the 14th century. Novara shared the fortunes of the duchy of Milan under the French and the Spanish. Charles V gave it as a marquisate to Pier Luigi Farnese in 1538. The Savoys received it two centuries later."
+  },
+  "evolucion": [
+   {
+    "anio": 1110,
+    "texto": "Las tropas del emperador Enrique V destruyen la ciudad, y la comuna la reconstruye.",
+    "text": "The troops of Emperor Henry V destroy the city, and the commune rebuilds it."
+   },
+   {
+    "anio": 1167,
+    "texto": "Novara abandona al emperador y se une a la Liga Lombarda.",
+    "text": "Novara abandons the emperor and joins the Lombard League."
+   },
+   {
+    "anio": 1538,
+    "texto": "Carlos V hace de Novara un marquesado para Pedro Luis Farnesio.",
+    "text": "Charles V makes Novara a marquisate for Pier Luigi Farnese."
+   },
+   {
+    "anio": 1738,
+    "texto": "La paz de Viena entrega la ciudad de Novara a los Saboya.",
+    "text": "The Peace of Vienna hands the city of Novara to the Savoys."
+   }
+  ]
+ },
+ "Comuna de Parma": {
+  "conEnlace": [
+   "FED2HOH"
+  ],
+  "resumen": "Ciudad de Emilia, en el camino de Milán a Bolonia. Fue una comuna libre y peleó con sus vecinas. Derrotó al emperador Federico II en 1248. Los señores de Milán la gobernaron desde 1346, y después los franceses y los papas. Pablo III la convirtió en ducado para su hijo en 1545.",
+  "summary": "A city in Emilia, on the road from Milan to Bologna. It was a free commune and fought its neighbours. It defeated Emperor Frederick II in 1248. The lords of Milan ruled it from 1346, and later the French and the popes. Paul III turned it into a duchy for his son in 1545.",
+  "historia": {
+   "origen": "Los obispos de Parma tenían los derechos del emperador en la ciudad. La comuna se los fue quitando en los siglos XII y XIII. Los comerciantes y los artesanos formaron asociaciones y pidieron su parte del gobierno.",
+   "gobierno": "El emperador Federico II asedió Parma, y los vecinos asaltaron su campamento en 1248. El pueblo y los nobles se disputaron después la ciudad. Giberto da Correggio se hizo señor en 1303. Los Visconti ayudaron a echarlo en 1316.",
+   "desenlace": "Varias familias la gobernaron hasta que Luchino Visconti la unió a Milán en 1346. Los Sforza la tuvieron entre 1449 y 1500. Los franceses y los papas se la disputaron. El papa Pablo III, de la familia Farnesio, creó el ducado de Parma y Piacenza en 1545."
+  },
+  "history": {
+   "origen": "The bishops of Parma held the emperor’s rights in the city. The commune gradually took them away in the 12th and 13th centuries. Merchants and craftsmen formed associations and asked for their share of government.",
+   "gobierno": "Emperor Frederick II besieged Parma, and the citizens stormed his camp in 1248. The people and the nobles later disputed the city. Giberto da Correggio became lord in 1303. The Visconti helped to drive him out in 1316.",
+   "desenlace": "Several families ruled it until Luchino Visconti joined it to Milan in 1346. The Sforzas held it between 1449 and 1500. The French and the popes disputed it. Pope Paul III, of the Farnese family, created the duchy of Parma and Piacenza in 1545."
+  },
+  "evolucion": [
+   {
+    "anio": 1248,
+    "texto": "Los vecinos de Parma asaltan el campamento del emperador Federico II.",
+    "text": "The citizens of Parma storm the camp of Emperor Frederick II."
+   },
+   {
+    "anio": 1303,
+    "texto": "Giberto da Correggio se convierte en señor de la ciudad, aclamado por el pueblo.",
+    "text": "Giberto da Correggio becomes lord of the city by popular acclaim."
+   },
+   {
+    "anio": 1346,
+    "texto": "Luchino Visconti une Parma a las tierras de Milán.",
+    "text": "Luchino Visconti joins Parma to the lands of Milan."
+   },
+   {
+    "anio": 1521,
+    "texto": "Los papas recuperan la ciudad, que habían ocupado los franceses.",
+    "text": "The popes recover the city, which the French had occupied."
+   },
+   {
+    "anio": 1545,
+    "texto": "El papa Pablo III crea el ducado de Parma para su hijo.",
+    "text": "Pope Paul III creates the duchy of Parma for his son."
+   }
+  ]
+ },
+ "Comuna de Pavia": {
+  "conEnlace": [
+   "FED1BARBARROJA",
+   "CARLOS5",
+   "FRAN1FRA"
+  ],
+  "resumen": "Ciudad de Lombardía que fue la capital de los reyes lombardos. Se gobernó como comuna y fue la gran rival de Milán. Apoyó siempre a los emperadores. Los Visconti la conquistaron en 1359 y fundaron allí una universidad. Los españoles capturaron al rey de Francia junto a sus murallas en 1525.",
+  "summary": "A city in Lombardy that was the capital of the Lombard kings. It governed itself as a commune and was the great rival of Milan. It always supported the emperors. The Visconti conquered it in 1359 and founded a university there. The king of France was captured beside its walls in 1525.",
+  "historia": {
+   "origen": "Los lombardos hicieron de Pavía la capital de su reino. Los reyes de Italia se coronaron allí durante siglos. Los vecinos formaron una comuna a comienzos del siglo XII. Milán y Pavía competían por el comercio y por las rutas de los Alpes.",
+   "gobierno": "Pavía se puso al lado de Federico I Barbarroja y obtuvo en 1164 grandes libertades. Fue el centro de los gibelinos de Lombardía en el siglo XIII. Los nobles mandaban casi siempre sobre el pueblo.",
+   "desenlace": "Los gibelinos perdieron su fuerza en Italia, y Pavía se debilitó. Milán la sometió en 1359. Galeazzo II Visconti la convirtió en un centro de cultura. Las tropas de Carlos V vencieron allí a Francisco I de Francia en 1525. La ciudad perteneció después a España y a Austria."
+  },
+  "history": {
+   "origen": "The Lombards made Pavia the capital of their kingdom. The kings of Italy were crowned there for centuries. The citizens formed a commune at the beginning of the 12th century. Milan and Pavia competed for trade and for the routes over the Alps.",
+   "gobierno": "Pavia sided with Frederick I Barbarossa and obtained great freedoms in 1164. It was the centre of the Ghibellines of Lombardy in the 13th century. The nobles almost always ruled over the people.",
+   "desenlace": "The Ghibellines lost their strength in Italy, and Pavia weakened. Milan subdued it in 1359. Galeazzo II Visconti turned it into a centre of culture. The troops of Charles V defeated Francis I of France there in 1525. The city later belonged to Spain and to Austria."
+  },
+  "evolucion": [
+   {
+    "anio": 1164,
+    "texto": "Federico I Barbarroja reconoce amplias libertades a la comuna.",
+    "text": "Frederick I Barbarossa recognises broad freedoms for the commune."
+   },
+   {
+    "anio": 1359,
+    "texto": "Galeazzo II Visconti conquista Pavía y la une a Milán.",
+    "text": "Galeazzo II Visconti conquers Pavia and joins it to Milan."
+   },
+   {
+    "anio": 1525,
+    "texto": "Las tropas de Carlos V capturan en Pavía a Francisco I de Francia.",
+    "text": "The troops of Charles V capture Francis I of France at Pavia."
+   },
+   {
+    "anio": 1859,
+    "texto": "Pavía deja de ser austriaca y se une al Reino de Cerdeña, futuro Reino de Italia.",
+    "text": "Pavia ceases to be Austrian and joins the Kingdom of Sardinia, the future Kingdom of Italy."
+   }
+  ]
+ },
+ "Comuna de Piacenza": {
+  "conEnlace": [
+   "FED1BARBARROJA"
+  ],
+  "resumen": "Ciudad de Emilia, donde la vía Emilia cruza el Po. Sus comerciantes la hicieron rica en la Edad Media. Fue una comuna libre desde 1090 y luchó en la Liga Lombarda. Los Visconti de Milán la dominaron desde 1335. Formó con Parma el ducado de los Farnesio en 1545.",
+  "summary": "A city in Emilia, where the Via Emilia crosses the Po. Its merchants made it rich in the Middle Ages. It was a free commune from 1090 and fought in the Lombard League. The Visconti of Milan dominated it from 1335. With Parma it formed the duchy of the Farneses in 1545.",
+  "historia": {
+   "origen": "Los nobles y el pueblo de Piacenza hicieron las paces en 1090 y crearon una comuna. La ciudad apoyó a los papas contra los emperadores. El papa Urbano II reunió allí en 1095 un gran concilio, antes de llamar a la cruzada.",
+   "gobierno": "Federico I Barbarroja obligó a la ciudad a derribar sus murallas en 1161. Piacenza se unió después a la Liga Lombarda. Peleó también con Pavía, Cremona y Parma. El pueblo eligió su propio capitán en 1250.",
+   "desenlace": "Los Landi y los Scotti lucharon por el poder, y los Visconti lo aprovecharon en 1335. La ciudad fue una república en 1447, durante unos meses, hasta que pasó a Francesco Sforza. El papa Pablo III la entregó con Parma a su hijo en 1545."
+  },
+  "history": {
+   "origen": "The nobles and the people of Piacenza made peace in 1090 and created a commune. The city supported the popes against the emperors. Pope Urban II held a great council there in 1095, before calling the Crusade.",
+   "gobierno": "Frederick I Barbarossa forced the city to pull down its walls in 1161. Piacenza later joined the Lombard League. It also fought Pavia, Cremona and Parma. The people chose their own captain in 1250.",
+   "desenlace": "The Landi and the Scotti fought for power, and the Visconti took advantage of it in 1335. The city was a republic for some months in 1447, until it passed to Francesco Sforza. Pope Paul III gave it with Parma to his son in 1545."
+  },
+  "evolucion": [
+   {
+    "anio": 1090,
+    "texto": "Los nobles y el pueblo se ponen de acuerdo y fundan la comuna.",
+    "text": "The nobles and the people reach an agreement and found the commune."
+   },
+   {
+    "anio": 1161,
+    "texto": "Federico I Barbarroja obliga a los vecinos a derribar las murallas.",
+    "text": "Frederick I Barbarossa forces the citizens to pull down the walls."
+   },
+   {
+    "anio": 1250,
+    "texto": "Un capitán del pueblo dirige el primer gobierno popular de la ciudad.",
+    "text": "A captain of the people leads the city’s first popular government."
+   },
+   {
+    "anio": 1335,
+    "texto": "Azzone Visconti pone Piacenza bajo el dominio de Milán.",
+    "text": "Azzone Visconti places Piacenza under the rule of Milan."
+   },
+   {
+    "anio": 1545,
+    "texto": "Piacenza y Parma forman un ducado para Pedro Luis Farnesio.",
+    "text": "Piacenza and Parma form a duchy for Pier Luigi Farnese."
+   }
+  ]
+ },
+ "Comuna de Pistoia": {
+  "resumen": "Ciudad de Toscana, al pie de los Apeninos, entre Lucca y Florencia. Fue una comuna próspera con bancos famosos. Sus familias se dividieron en blancos y negros, y aquella pelea pasó también a Florencia. Los florentinos la dominaron desde 1329 y acabaron con su autonomía.",
+  "summary": "A city in Tuscany, at the foot of the Apennines, between Lucca and Florence. It was a prosperous commune with famous banks. Its families were divided into Whites and Blacks, and that quarrel also passed to Florence. The Florentines dominated it from 1329 and ended its autonomy.",
+  "historia": {
+   "origen": "Pistoia fue una plaza militar de los lombardos y después un condado. Los vecinos crearon su comuna a finales del siglo XI. Estaba en el camino que cruza los Apeninos. La ciudad quitó a Bolonia los pasos de la montaña en 1219.",
+   "gobierno": "La familia Cancellieri dirigía a los blancos, y los Panciatichi a los negros. Florencia y Lucca aprovecharon aquella división. Tomaron la ciudad en 1306 y destruyeron sus murallas. Castruccio Castracani, señor de Lucca, la ocupó en 1328.",
+   "desenlace": "Pistoia se entregó a Florencia en 1329. Sus bancos quebraron durante aquel siglo, y la comuna perdió su autonomía poco a poco. Un plan para entregarla a Milán fracasó en 1401. La ciudad creció otra vez con los grandes duques de Toscana."
+  },
+  "history": {
+   "origen": "Pistoia was a military stronghold of the Lombards and later a county. The citizens created their commune at the end of the 11th century. It lay on the road that crosses the Apennines. The city took the mountain passes from Bologna in 1219.",
+   "gobierno": "The Cancellieri family led the Whites, and the Panciatichi the Blacks. Florence and Lucca took advantage of that division. They took the city in 1306 and destroyed its walls. Castruccio Castracani, lord of Lucca, occupied it in 1328.",
+   "desenlace": "Pistoia gave itself to Florence in 1329. Its banks failed during that century, and the commune gradually lost its autonomy. A plan to hand the city to Milan failed in 1401. The city grew again under the grand dukes of Tuscany."
+  },
+  "evolucion": [
+   {
+    "anio": 1219,
+    "texto": "Pistoia quita a Bolonia los pasos de montaña de los Apeninos.",
+    "text": "Pistoia takes the mountain passes of the Apennines from Bologna."
+   },
+   {
+    "anio": 1306,
+    "texto": "Florencia y Lucca toman la ciudad y derriban sus murallas.",
+    "text": "Florence and Lucca take the city and pull down its walls."
+   },
+   {
+    "anio": 1329,
+    "texto": "Pistoia acepta el dominio de Florencia después de años de guerra.",
+    "text": "Pistoia accepts the rule of Florence after years of war."
+   },
+   {
+    "anio": 1401,
+    "texto": "Fracasa un plan de los Cancellieri para entregar la ciudad a Milán.",
+    "text": "A plan of the Cancellieri to hand the city over to Milan fails."
+   }
+  ]
+ },
+ "Comuna de Prato": {
+  "conEnlace": [
+   "JUANA1NAP"
+  ],
+  "resumen": "Ciudad de Toscana, a pocos kilómetros de Florencia. Sus telares de lana la hicieron rica desde el siglo XIII. Fue una comuna aliada de Florencia y buscó después la protección de los reyes de Nápoles. La reina Juana I renunció a sus derechos en 1351, y los florentinos se quedaron con la ciudad.",
+  "summary": "A city in Tuscany, a few kilometres from Florence. Its wool looms made it rich from the 13th century. It was a commune allied to Florence and later sought the protection of the kings of Naples. Queen Joanna I gave up her rights in 1351, and the Florentines kept the city.",
+  "historia": {
+   "origen": "Prato era ya una comuna en el siglo XII. Se alió con Florencia contra Pisa. La fabricación de tejidos, sobre todo de lana, la hizo rica en el siglo XIII. La ciudad conserva todavía buena parte de su centro antiguo.",
+   "gobierno": "Florencia era cada vez más poderosa y sometió la vecina Pistoia en 1306. Prato temía correr la misma suerte. Los Anjou de Nápoles la protegieron en 1326. La ciudad levantó nuevas murallas hacia 1330.",
+   "desenlace": "Los Anjou abandonaron Prato en 1351, y Florencia la ocupó. Un intento de rebelión fracasó en 1470. Los soldados españoles saquearon la ciudad en 1512, porque apoyaba a la República de Florencia. Recibió el título de ciudad en 1653."
+  },
+  "history": {
+   "origen": "Prato was a commune in the 12th century. It allied itself with Florence against Pisa. The making of textiles, above all of wool, made it rich in the 13th century. The city still keeps much of its old centre.",
+   "gobierno": "Florence was more and more powerful and subdued neighbouring Pistoia in 1306. Prato feared the same fate. The Angevins of Naples protected it in 1326. The city raised new walls around 1330.",
+   "desenlace": "The Angevins abandoned Prato in 1351, and Florence occupied it. An attempted rebellion failed in 1470. Spanish soldiers sacked the city in 1512, because it supported the Republic of Florence. It received the title of city in 1653."
+  },
+  "evolucion": [
+   {
+    "anio": 1326,
+    "texto": "Los Anjou de Nápoles protegen Prato y frenan a los florentinos.",
+    "text": "The Angevins of Naples protect Prato and check the Florentines."
+   },
+   {
+    "anio": 1351,
+    "texto": "La reina Juana I de Nápoles renuncia a la ciudad, y Florencia la ocupa.",
+    "text": "Queen Joanna I of Naples gives up the city, and Florence occupies it."
+   },
+   {
+    "anio": 1512,
+    "texto": "El ejército español saquea Prato durante la guerra contra Florencia.",
+    "text": "The Spanish army sacks Prato during the war against Florence."
+   },
+   {
+    "anio": 1653,
+    "texto": "Prato recibe el título de ciudad y un obispo, el mismo de Pistoia.",
+    "text": "Prato receives the title of city and a bishop, the same as Pistoia."
+   }
+  ]
+ },
+ "Comuna de Reggio": {
+  "conEnlace": [
+   "FED1BARBARROJA",
+   "FED2HOH"
+  ],
+  "resumen": "Ciudad de Emilia, entre Parma y Módena. Fue una comuna libre en los siglos XII y XIII. Los oficios de la ciudad vencieron a los nobles y dirigieron el gobierno. Pasó después por las manos de los Este, los Gonzaga y los Visconti. Acabó unida al ducado de Módena.",
+  "summary": "A city in Emilia, between Parma and Modena. It was a free commune in the 12th and 13th centuries. The guilds of the city defeated the nobles and led the government. It then passed through the hands of the Este, Gonzaga and Visconti families. It ended up joined to the duchy of Modena.",
+  "historia": {
+   "origen": "Los obispos de Reggio gobernaban la ciudad, y recibieron en 1027 también el poder de juzgar. La familia Canossa dominaba el campo de alrededor. Los vecinos formaron su comuna y pelearon con Parma en el siglo XII.",
+   "gobierno": "La ciudad luchó en la Liga Lombarda contra Federico I Barbarroja, pero estuvo con Federico II hasta 1237. Los partidos se enfrentaron después con mucha violencia. Los oficios ganaron el gobierno en 1278.",
+   "desenlace": "Los Este de Ferrara fueron señores desde 1290 hasta 1306. Los Gonzaga de Mantua gobernaron más tarde. Bernabò Visconti se quedó con Reggio en 1371. La ciudad volvió después a los Este, y vivió con ellos una época de esplendor."
+  },
+  "history": {
+   "origen": "The bishops of Reggio ruled the city, and in 1027 they also received the power to judge. The Canossa family dominated the surrounding countryside. The citizens formed their commune and fought Parma in the 12th century.",
+   "gobierno": "The city fought in the Lombard League against Frederick I Barbarossa, but was with Frederick II until 1237. The parties then clashed with great violence. The guilds won the government in 1278.",
+   "desenlace": "The Este family of Ferrara were lords from 1290 to 1306. The Gonzagas of Mantua ruled later. Bernabò Visconti kept Reggio in 1371. The city later returned to the Este family, and enjoyed a brilliant period under them."
+  },
+  "evolucion": [
+   {
+    "anio": 1278,
+    "texto": "Los oficios de la ciudad vencen a los nobles y dirigen el gobierno.",
+    "text": "The guilds of the city defeat the nobles and lead the government."
+   },
+   {
+    "anio": 1290,
+    "texto": "Obizzo II de Este, señor de Ferrara y Módena, gobierna también Reggio.",
+    "text": "Obizzo II d’Este, lord of Ferrara and Modena, also rules Reggio."
+   },
+   {
+    "anio": 1306,
+    "texto": "Los vecinos echan a los Este y recuperan durante un tiempo la comuna.",
+    "text": "The citizens drive out the Este family and recover the commune for a time."
+   },
+   {
+    "anio": 1371,
+    "texto": "Bernabò Visconti se queda con Reggio después de una dura guerra.",
+    "text": "Bernabò Visconti takes Reggio after a hard war."
+   },
+   {
+    "anio": 1796,
+    "texto": "Los vecinos crean una república, que se une pronto a la Cispadana.",
+    "text": "The citizens create a republic, which soon joins the Cispadane Republic."
+   }
+  ]
+ },
+ "Comuna de Sansepolcro": {
+  "resumen": "Pequeña ciudad del valle alto del Tíber, en Toscana. Su nombre viene de unas reliquias del Santo Sepulcro de Jerusalén. Los vecinos se rebelaron contra los abades y formaron una comuna en el siglo XIII. El papa la vendió a Florencia en 1441. Es la patria del pintor Piero della Francesca.",
+  "summary": "A small city in the upper valley of the Tiber, in Tuscany. Its name comes from relics of the Holy Sepulchre in Jerusalem. The citizens rebelled against the abbots and formed a commune in the 13th century. The pope sold it to Florence in 1441. It is the birthplace of the painter Piero della Francesca.",
+  "historia": {
+   "origen": "Dos peregrinos, Arcano y Egidio, trajeron de Jerusalén unas reliquias y levantaron una capilla en 934. Un monasterio creció a su lado, y las casas se fueron juntando alrededor. El abad era el señor del pueblo en el siglo XII.",
+   "gobierno": "Los vecinos se rebelaron contra el abad a comienzos del siglo XIII. El papa Gregorio IX mandó castigarlos en 1229, pero ellos crearon una comuna y buscaron aliados. Se acercaron a Arezzo a finales de aquel siglo.",
+   "desenlace": "Varios señores dominaron la ciudad durante los siglos XIV y XV, entre ellos los Malatesta de Rímini. Los papas la recuperaron y se la entregaron a Florencia en 1441. Los talleres de lana y de seda le dieron fama."
+  },
+  "history": {
+   "origen": "Two pilgrims, Arcano and Egidio, brought relics from Jerusalem and built a chapel in 934. A monastery grew beside it, and the houses gradually gathered around. The abbot was the lord of the town in the 12th century.",
+   "gobierno": "The citizens rebelled against the abbot at the beginning of the 13th century. Pope Gregory IX ordered them to be punished in 1229, but they created a commune and sought allies. They drew closer to Arezzo at the end of that century.",
+   "desenlace": "Several lords dominated the city during the 14th and 15th centuries, among them the Malatestas of Rimini. The popes recovered it and handed it over to Florence in 1441. Its wool and silk workshops made it known."
+  },
+  "evolucion": [
+   {
+    "anio": 934,
+    "texto": "Dos peregrinos levantan una capilla para las reliquias de Jerusalén.",
+    "text": "Two pilgrims build a chapel for the relics from Jerusalem."
+   },
+   {
+    "anio": 1163,
+    "texto": "Los abades del monasterio son ya los señores del pueblo y de sus vecinos.",
+    "text": "The abbots of the monastery are already the lords of the town."
+   },
+   {
+    "anio": 1229,
+    "texto": "Los vecinos desobedecen al papa y forman su propia comuna.",
+    "text": "The citizens disobey the pope and form their own commune."
+   },
+   {
+    "anio": 1441,
+    "texto": "El papa vende Sansepolcro a la República de Florencia.",
+    "text": "The pope sells Sansepolcro to the Republic of Florence."
+   }
+  ]
+ },
+ "Comuna de Sassari": {
+  "conEnlace": [
+   "ALF5ARAG"
+  ],
+  "resumen": "Ciudad del noroeste de Cerdeña. Nació con la gente que huía de la costa y llegó a ser la mayor del juzgado de Torres. Tuvo comuna propia desde 1236, bajo la protección de Pisa y después de Génova. Se entregó a la Corona de Aragón en 1323 y se rebeló contra ella varias veces.",
+  "summary": "A city in north-western Sardinia. It was born with people fleeing from the coast and became the largest in the judicate of Torres. It had its own commune from 1236, under the protection of Pisa and later of Genoa. It gave itself to the Crown of Aragon in 1323 and rebelled against it several times.",
+  "historia": {
+   "origen": "Los piratas atacaban la costa del norte de Cerdeña. Los habitantes de Torres se marcharon hacia el interior y se instalaron en Sassari. El pueblo creció hasta ser la capital del juzgado de Torres, uno de los cuatro reinos de la isla.",
+   "gobierno": "Los vecinos formaron una comuna en 1236. Sus acuerdos con Pisa limitaban su libertad. Sassari pasó en 1294 a depender de Génova. Pisanos y genoveses se habían disputado su costa durante mucho tiempo.",
+   "desenlace": "La ciudad se entregó a los aragoneses en 1323, pero los impuestos la llevaron a rebelarse tres veces en seis años. Acabó aceptando a Alfonso V de Aragón. Perteneció a España hasta el siglo XVIII y después a los Saboya."
+  },
+  "history": {
+   "origen": "Pirates attacked the coast of northern Sardinia. The people of Torres left for the interior and settled in Sassari. The town grew until it was the capital of the judicate of Torres, one of the four kingdoms of the island.",
+   "gobierno": "The citizens formed a commune in 1236. Its agreements with Pisa limited its freedom. In 1294 Sassari came to depend on Genoa. Pisans and Genoese had disputed its coast for a long time.",
+   "desenlace": "The city gave itself to the Aragonese in 1323, but taxes led it to rebel three times in six years. It ended up accepting Alfonso V of Aragon. It belonged to Spain until the 18th century and then to the Savoys."
+  },
+  "evolucion": [
+   {
+    "anio": 1236,
+    "texto": "Los vecinos de Sassari forman una comuna bajo la protección de Pisa.",
+    "text": "The citizens of Sassari form a commune under the protection of Pisa."
+   },
+   {
+    "anio": 1294,
+    "texto": "Sassari deja de depender de Pisa y se pone en manos de Génova.",
+    "text": "Sassari ceases to depend on Pisa and places itself in the hands of Genoa."
+   },
+   {
+    "anio": 1323,
+    "texto": "La ciudad se entrega a Alfonso, heredero de la Corona de Aragón.",
+    "text": "The city gives itself to Alfonso, heir to the Crown of Aragon."
+   },
+   {
+    "anio": 1329,
+    "texto": "Fracasa la tercera rebelión de la ciudad contra los aragoneses.",
+    "text": "The city’s third rebellion against the Aragonese fails."
+   },
+   {
+    "anio": 1527,
+    "texto": "Las tropas francesas ocupan Sassari en su guerra contra España.",
+    "text": "French troops occupy Sassari for a time in their war with Spain."
+   }
+  ]
+ },
+ "Comuna de Savona": {
+  "resumen": "Ciudad y puerto de Liguria, rival de Génova durante tres siglos. Fue comuna libre desde 1191. Su mejor época fue el siglo XIV. Los genoveses la sometieron varias veces y cegaron su puerto en 1528 para acabar con su competencia. El papa Julio II construyó allí un palacio.",
+  "summary": "A city and port in Liguria, a rival of Genoa for three centuries. It was a free commune from 1191. Its finest period was the 14th century. The Genoese subdued it several times and filled in its harbour in 1528 to end its competition. Pope Julius II built a palace there.",
+  "historia": {
+   "origen": "Los romanos conquistaron el antiguo pueblo de Savona hacia el año 180 antes de Cristo. El rey lombardo Rotario lo destruyó en el siglo VII. La ciudad se levantó de nuevo, y tuvo obispo desde el siglo IX.",
+   "gobierno": "Los vecinos tenían una comuna libre en 1191. Génova la tomó en 1227 y puso allí una guarnición. Savona cambió muchas veces de protector para librarse de su vecina. Los Visconti de Milán la tuvieron unos años en el siglo XIV.",
+   "desenlace": "El rey de Francia recibió la ciudad en 1459 y la cedió a Francesco Sforza cinco años después. Andrea Doria la conquistó para Génova en 1528. Los genoveses cegaron el puerto. Savona formó parte del Reino de Cerdeña desde 1815."
+  },
+  "history": {
+   "origen": "The Romans subdued the ancient town of Savona around 180 BC. The Lombard king Rothari destroyed it in the 7th century. The city rose again, and had a bishop from the 9th century.",
+   "gobierno": "The citizens had a free commune in 1191. Genoa took it in 1227 and placed a garrison there. Savona changed protector many times to free itself from its neighbour. The Visconti of Milan held it for some years in the 14th century.",
+   "desenlace": "The king of France received the city in 1459 and handed it to Francesco Sforza five years later. Andrea Doria conquered it for Genoa in 1528. The Genoese filled in the harbour. Savona formed part of the Kingdom of Sardinia from 1815."
+  },
+  "evolucion": [
+   {
+    "anio": 1191,
+    "texto": "Savona se convierte en una comuna libre con gobierno propio.",
+    "text": "Savona becomes a free commune with its own government."
+   },
+   {
+    "anio": 1227,
+    "texto": "Génova se apodera de la ciudad y deja allí una guarnición.",
+    "text": "Genoa seizes the city and leaves a garrison there."
+   },
+   {
+    "anio": 1459,
+    "texto": "Los vecinos se entregan al rey de Francia para escapar de Génova.",
+    "text": "The citizens give themselves to the king of France to escape Genoa."
+   },
+   {
+    "anio": 1528,
+    "texto": "Andrea Doria conquista la ciudad, y los genoveses ciegan su puerto.",
+    "text": "Andrea Doria conquers the city, and Genoa fills in its harbour."
+   },
+   {
+    "anio": 1815,
+    "texto": "Savona entra en el Reino de Cerdeña con toda la Liguria.",
+    "text": "Savona enters the Kingdom of Sardinia with all Liguria."
+   }
+  ]
+ },
+ "Comuna de Trieste": {
+  "resumen": "Ciudad y puerto del norte del Adriático. Los obispos la gobernaron primero, y los vecinos formaron después una comuna. Venecia quiso dominarla durante dos siglos. Trieste se puso en 1382 bajo la protección de los Habsburgo y fue austriaca hasta 1918. Era el gran puerto de su imperio.",
+  "summary": "A city and port on the northern Adriatic. The bishops ruled it first, and the citizens later formed a commune. Venice wanted to dominate it for two centuries. In 1382 Trieste placed itself under the protection of the Habsburgs and was Austrian until 1918. It was the great port of their empire.",
+  "historia": {
+   "origen": "Trieste era una ciudad romana. Carlomagno la conquistó a finales del siglo VIII. Los obispos la dominaron desde el siglo X. Los vecinos formaron una comuna y tuvieron que aceptar en 1202 la autoridad de Venecia.",
+   "gobierno": "La ciudad se alió con el patriarca de Aquilea contra los venecianos en el siglo XIII. Venecia la ocupó de nuevo en 1369. El patriarca la recuperó diez años después. Los vecinos buscaron un protector más lejano, el duque de Austria.",
+   "desenlace": "El duque Leopoldo III recibió la ciudad en 1382. Trieste luchó durante siglos por conservar sus libertades. El emperador Carlos VI la hizo puerto libre en 1719, y fue la salida al mar de Austria. Los franceses la ocuparon tres veces. Pasó a Italia en 1918."
+  },
+  "history": {
+   "origen": "Trieste was a Roman city. Charlemagne conquered it at the end of the 8th century. The bishops dominated it from the 10th century. The citizens formed a commune and had to accept the authority of Venice in 1202.",
+   "gobierno": "The city allied itself with the patriarch of Aquileia against the Venetians in the 13th century. Venice occupied it again in 1369. The patriarch recovered it ten years later. The citizens sought a more distant protector, the duke of Austria.",
+   "desenlace": "Duke Leopold III received the city in 1382. Trieste fought for centuries to preserve its municipal freedoms. Emperor Charles VI made it a free port in 1719, and it became the outlet to the sea of Austria. The French occupied it three times. It passed to Italy in 1918."
+  },
+  "evolucion": [
+   {
+    "anio": 1202,
+    "texto": "La comuna de Trieste tiene que aceptar la autoridad de la República de Venecia.",
+    "text": "The commune of Trieste has to accept the authority of the Republic of Venice."
+   },
+   {
+    "anio": 1369,
+    "texto": "Venecia conquista la ciudad, que se resistía a su poder.",
+    "text": "Venice conquers the city, which had resisted its power."
+   },
+   {
+    "anio": 1382,
+    "texto": "Los vecinos se ponen bajo la protección de los Habsburgo.",
+    "text": "The citizens place themselves under the protection of the Habsburgs."
+   },
+   {
+    "anio": 1719,
+    "texto": "Trieste recibe el privilegio de puerto libre y empieza a crecer.",
+    "text": "Trieste receives the privilege of a free port and begins to grow."
+   },
+   {
+    "anio": 1918,
+    "texto": "Italia ocupa la ciudad al final de la Primera Guerra Mundial.",
+    "text": "Italy occupies the city at the end of the First World War."
+   }
+  ]
+ },
+ "Comuna de Turín": {
+  "conEnlace": [
+   "FED2HOH",
+   "CARLOS1ANJ"
+  ],
+  "resumen": "Ciudad del Piamonte que fue la capital de los Saboya. Tuvo una comuna reconocida por el emperador en 1136. Los condes de Saboya tardaron siglo y medio en dominarla, porque Asti, los Anjou y Monferrato la querían también. La consiguieron en 1280, y la hicieron capital en el siglo XVI.",
+  "summary": "A city in Piedmont that was the capital of the Savoys. It had a commune recognised by the emperor in 1136. The counts of Savoy took a century and a half to dominate it, because Asti, the Angevins and Montferrat also wanted it. They obtained it in 1280, and made it their capital in the 16th century.",
+  "historia": {
+   "origen": "Turín era la capital de una gran marca, que heredó la condesa Adelaida. Los Saboya reclamaron la ciudad por su matrimonio con ella. El emperador Lotario III reconoció en 1136 las libertades de los vecinos. El obispo tenía también mucho poder.",
+   "gobierno": "El emperador Federico II entregó la ciudad en 1248 a Tomás de Saboya. Tomás fue derrotado en 1255, y Turín volvió a ser una comuna, bajo la influencia de Asti. Obedeció después a Carlos de Anjou y al marqués de Monferrato.",
+   "desenlace": "Tomás III de Saboya obligó al marqués a cederle Turín en 1280. Una rama de la familia, los príncipes de Acaya, la gobernó desde 1295. La ciudad volvió a la rama principal en 1418. Manuel Filiberto trasladó allí la capital en 1563."
+  },
+  "history": {
+   "origen": "Turin was the capital of a great march, inherited by Countess Adelaide. The Savoys claimed the city through their marriage with her. Emperor Lothair III recognised the freedoms of the citizens in 1136. The bishop also had a great deal of power.",
+   "gobierno": "Emperor Frederick II gave the city in 1248 to Thomas of Savoy. He was defeated in 1255, and Turin became a commune again, under the influence of Asti. It then obeyed Charles of Anjou and the marquis of Montferrat.",
+   "desenlace": "Thomas III of Savoy forced the marquis to hand Turin over to him in 1280. A branch of the family, the princes of Achaea, ruled it from 1295. The city returned to the main line in 1418. Emmanuel Philibert moved the capital there in 1563."
+  },
+  "evolucion": [
+   {
+    "anio": 1136,
+    "texto": "El emperador Lotario III reconoce las libertades de la ciudad.",
+    "text": "Emperor Lothair III recognises the freedoms of the city."
+   },
+   {
+    "anio": 1255,
+    "texto": "Tomás de Saboya es derrotado, y Turín vuelve a ser una comuna.",
+    "text": "Thomas of Savoy is defeated, and Turin becomes a commune again."
+   },
+   {
+    "anio": 1270,
+    "texto": "Turín reconoce como señor a Carlos de Anjou, rey de Sicilia.",
+    "text": "Turin recognises Charles of Anjou, king of Sicily, as its lord."
+   },
+   {
+    "anio": 1280,
+    "texto": "El marqués de Monferrato entrega Turín a Tomás III de Saboya.",
+    "text": "The marquis of Montferrat hands Turin over to Thomas III of Savoy."
+   },
+   {
+    "anio": 1418,
+    "texto": "Turín pasa a la rama principal de la familia Saboya, los duques.",
+    "text": "Turin passes to the main branch of the Savoy family, the dukes."
+   }
+  ]
+ },
+ "Comuna de Vercelli": {
+  "conEnlace": [
+   "FED1BARBARROJA"
+  ],
+  "resumen": "Ciudad del este del Piamonte, junto al río Sesia. Fue una comuna fuerte, que dominó a los nobles de alrededor. Luchó en la Liga Lombarda contra Federico I Barbarroja. Los Visconti de Milán la gobernaron desde 1335, y la cedieron a los Saboya en 1427.",
+  "summary": "A city in eastern Piedmont, beside the river Sesia. It was a strong commune, which dominated the surrounding nobles. It fought in the Lombard League against Frederick I Barbarossa. The Visconti of Milan ruled it from 1335, and handed it over to the Savoys in 1427.",
+  "historia": {
+   "origen": "Vercelli tuvo uno de los obispos más antiguos del norte de Italia. Los vecinos formaron una comuna y ampliaron su territorio. Dominaron a poderosos señores del campo y pelearon con Novara y con Ivrea.",
+   "gobierno": "Las familias Avogadro, güelfa, y Tizzoni, gibelina, dividieron la ciudad en dos partidos. El emperador Enrique VII intentó que hicieran las paces en 1310 y no lo consiguió. Varios señores gobernaron durante poco tiempo.",
+   "desenlace": "Azzone Visconti acabó con la comuna en 1335. El duque Filippo Maria entregó la ciudad en 1427 a Amadeo VIII de Saboya. El duque Carlos II vivió allí cuando los franceses ocuparon sus tierras. Los españoles la ocuparon de 1638 a 1659."
+  },
+  "history": {
+   "origen": "Vercelli had one of the oldest bishops in northern Italy. The citizens formed a commune and extended its territory. They dominated powerful lords of the countryside and fought Novara and Ivrea.",
+   "gobierno": "The families of the Avogadro, Guelphs, and the Tizzoni, Ghibellines, divided the city into two parties. Emperor Henry VII tried to make them reach peace in 1310 and did not succeed. Several lords ruled for a short time.",
+   "desenlace": "Azzone Visconti ended the commune in 1335. Duke Filippo Maria handed the city over in 1427 to Amadeus VIII of Savoy. Duke Charles II lived there when the French had taken his lands. The Spanish occupied it from 1638 to 1659."
+  },
+  "evolucion": [
+   {
+    "anio": 1310,
+    "texto": "El emperador Enrique VII intenta sin éxito reconciliar a los partidos.",
+    "text": "Emperor Henry VII tries without success to reconcile the parties."
+   },
+   {
+    "anio": 1335,
+    "texto": "Azzone Visconti, señor de Milán, pone fin a la comuna libre.",
+    "text": "Azzone Visconti, lord of Milan, puts an end to the free commune."
+   },
+   {
+    "anio": 1427,
+    "texto": "Filippo Maria Visconti entrega Vercelli a Amadeo VIII de Saboya.",
+    "text": "Filippo Maria Visconti hands Vercelli over to Amadeus VIII of Savoy."
+   },
+   {
+    "anio": 1638,
+    "texto": "Los españoles toman la ciudad y se quedan veintiún años.",
+    "text": "The Spanish take the city and stay for twenty-one years."
+   }
+  ]
+ },
+ "Comuna de Volterra": {
+  "resumen": "Antigua ciudad etrusca de Toscana, en lo alto de un monte. Los obispos la gobernaron hasta que la comuna les quitó el poder en el siglo XIII. Florencia, Siena y Pisa quisieron dominarla. Los florentinos ocuparon su fortaleza en 1361 y saquearon la ciudad en 1472.",
+  "summary": "An ancient Etruscan city in Tuscany, on top of a hill. The bishops ruled it until the commune took power from them in the 13th century. Florence, Siena and Pisa wanted to dominate it. The Florentines occupied its fortress in 1361 and sacked the city in 1472.",
+  "historia": {
+   "origen": "Volterra fue una de las ciudades importantes de los etruscos y conserva parte de sus murallas. Los obispos de la familia Pannocchieschi fueron señores de la ciudad entre 1150 y 1239. Tenían más poder que el conde.",
+   "gobierno": "La comuna venció al obispo durante el siglo XIII. Levantó el palacio de los Priores entre 1208 y 1254. Las ciudades vecinas aprovecharon las luchas internas. Ottaviano Belforti se hizo señor en 1340.",
+   "desenlace": "Florencia ocupó la fortaleza en 1361. Las dos ciudades fueron a la guerra en 1472, en tiempos de Lorenzo de Médici. Los soldados saquearon Volterra. La ciudad perdió lo que le quedaba de libertad, y recuperó una parte en 1513."
+  },
+  "history": {
+   "origen": "Volterra was one of the important cities of the Etruscans and keeps part of their walls. The bishops of the Pannocchieschi family were lords of the city between 1150 and 1239. They had more power than the count.",
+   "gobierno": "The commune defeated the bishop during the 13th century. It built the Palace of the Priors between 1208 and 1254. The neighbouring cities took advantage of internal struggles. Ottaviano Belforti became lord in 1340.",
+   "desenlace": "Florence occupied the fortress in 1361. The two cities went to war in 1472, in the time of Lorenzo de’ Medici. The soldiers sacked Volterra. The city lost what it had left of its freedom, and recovered a part of it in 1513."
+  },
+  "evolucion": [
+   {
+    "anio": 1208,
+    "texto": "La comuna empieza a construir el palacio de los Priores.",
+    "text": "The commune begins to build the Palace of the Priors."
+   },
+   {
+    "anio": 1340,
+    "texto": "Ottaviano Belforti se hace con el gobierno de la ciudad.",
+    "text": "Ottaviano Belforti takes over the government of the city."
+   },
+   {
+    "anio": 1361,
+    "texto": "Los florentinos ocupan la fortaleza y empiezan a dominar Volterra.",
+    "text": "The Florentines occupy the fortress and begin to dominate Volterra."
+   },
+   {
+    "anio": 1472,
+    "texto": "El ejército de Florencia saquea la ciudad después de una guerra.",
+    "text": "The army of Florence sacks the city after a war."
+   },
+   {
+    "anio": 1530,
+    "texto": "El capitán Francesco Ferrucci recupera la ciudad para Florencia.",
+    "text": "The captain Francesco Ferrucci takes the city back for Florence."
+   }
+  ]
+ },
+ "Comuna y República de Florencia": {
+  "conEnlace": [
+   "CARLOS5"
+  ],
+  "resumen": "Ciudad de Toscana que fue una de las grandes repúblicas de Italia. Sus comerciantes y banqueros la dirigieron desde el siglo XII. Los Médici la dominaron desde 1434 sin tener ningún título. Fue el centro del Renacimiento. La república terminó en 1530, y Florencia pasó a ser un ducado.",
+  "summary": "A city in Tuscany that was one of the great republics of Italy. Its merchants and bankers led it from the 12th century. The Medici dominated it from 1434 without holding any title. It was the centre of the Renaissance. The republic ended in 1530, and Florence became a duchy.",
+  "historia": {
+   "origen": "La condesa Matilde de Canossa, señora de Toscana, murió en 1115. Los vecinos de Florencia empezaron entonces a gobernarse solos. Tenían cónsules en 1138. Vencieron a los nobles del campo y ampliaron su territorio.",
+   "gobierno": "Los oficios más ricos, como los banqueros y los comerciantes de lana, dirigían la república. Güelfos y gibelinos se expulsaron varias veces. Los güelfos se dividieron después, y Dante murió desterrado. Florencia dominó casi toda Toscana y conquistó Pisa en 1406.",
+   "desenlace": "Cosme de Médici gobernó desde 1434 sin cambiar las leyes. Su nieto Lorenzo protegió a los artistas. Los Médici fueron expulsados en 1494 y otra vez en 1527. El ejército de Carlos V tomó la ciudad en 1530, y Alejandro de Médici fue su primer duque."
+  },
+  "history": {
+   "origen": "Countess Matilda of Canossa, lady of Tuscany, died in 1115. The citizens of Florence then began to govern themselves. They had consuls in 1138. They defeated the nobles of the countryside and extended their territory.",
+   "gobierno": "The richest guilds, such as the bankers and the wool merchants, led the republic. Guelphs and Ghibellines expelled one another several times. The Guelphs later split, and Dante died in exile. Florence dominated almost all Tuscany and conquered Pisa in 1406.",
+   "desenlace": "Cosimo de’ Medici governed from 1434 without changing the laws. His grandson Lorenzo protected artists. The Medici were expelled in 1494 and again in 1527. The army of Charles V took the city in 1530, and Alessandro de’ Medici was its first duke."
+  },
+  "evolucion": [
+   {
+    "anio": 1138,
+    "texto": "Los documentos mencionan por primera vez a los cónsules de la ciudad.",
+    "text": "Documents mention the consuls of the city for the first time."
+   },
+   {
+    "anio": 1293,
+    "texto": "Unas leyes nuevas apartan del gobierno a las grandes familias nobles.",
+    "text": "New laws remove the great noble families from government."
+   },
+   {
+    "anio": 1406,
+    "texto": "Florencia conquista Pisa y consigue una salida al mar.",
+    "text": "Florence conquers Pisa and obtains an outlet to the sea."
+   },
+   {
+    "anio": 1434,
+    "texto": "Cosme de Médici vuelve del destierro y dirige la república.",
+    "text": "Cosimo de’ Medici returns from exile and leads the republic."
+   },
+   {
+    "anio": 1494,
+    "texto": "Los florentinos expulsan a los Médici, y Savonarola inspira el gobierno.",
+    "text": "The Florentines expel the Medici, and Savonarola inspires the government."
+   },
+   {
+    "anio": 1530,
+    "texto": "El ejército de Carlos V toma la ciudad y acaba con la república.",
+    "text": "The army of Charles V takes the city and ends the republic."
+   }
+  ]
+ },
+ "Comuna de Kotor": {
+  "resumen": "Ciudad y puerto de la costa de Montenegro, al fondo de una bahía profunda. Los serbios, los húngaros y los bosnios fueron sus señores, pero conservó siempre sus propias leyes. Fue independiente casi treinta años. Se entregó a Venecia en 1420 y fue veneciana hasta 1797.",
+  "summary": "A city and port on the coast of Montenegro, at the end of a deep bay. The Serbs, the Hungarians and the Bosnians were its overlords, but it always kept its own laws. It was independent for almost thirty years. It gave itself to Venice in 1420 and was Venetian until 1797.",
+  "historia": {
+   "origen": "Kotor, que los italianos llaman Cattaro, dependía de los bizantinos y de los príncipes serbios de la costa. La familia Nemanjić la tuvo desde 1186. La ciudad se gobernaba sola y comerciaba entre los Balcanes y el Mediterráneo.",
+   "gobierno": "El rey de Hungría fue su señor desde 1371, y el de Bosnia desde 1384. Kotor quedó libre en 1391. Los nobles de las montañas la amenazaban. La ciudad pidió ayuda a Venecia varias veces, hasta que la república aceptó en 1420.",
+   "desenlace": "Venecia respetó sus leyes y levantó grandes murallas. Los otomanos la asediaron en 1537 y en 1657 y no la tomaron. Dos terremotos la dañaron mucho. Austria la recibió cuando cayó Venecia, en 1797. Pertenece hoy a Montenegro."
+  },
+  "history": {
+   "origen": "Kotor, which Italians call Cattaro, depended on the Byzantines and on the Serbian princes of the coast. The Nemanjić family held it from 1186. The city governed itself and traded between the Balkans and the Mediterranean.",
+   "gobierno": "The king of Hungary was its overlord from 1371, and that of Bosnia from 1384. Kotor was left free in 1391. The nobles of the mountains threatened it. The city asked Venice for help several times, until the republic accepted in 1420.",
+   "desenlace": "Venice respected its laws and raised great walls. The Ottomans besieged it in 1537 and in 1657 and did not take it. Two earthquakes damaged it greatly. Austria received it when Venice fell, in 1797. It now belongs to Montenegro."
+  },
+  "evolucion": [
+   {
+    "anio": 1186,
+    "texto": "Los Nemanjić de Serbia dominan Kotor y respetan su autonomía.",
+    "text": "The Nemanjić family of Serbia dominate Kotor and respect its autonomy."
+   },
+   {
+    "anio": 1391,
+    "texto": "Kotor queda libre y se gobierna como una pequeña república.",
+    "text": "Kotor is left free and governs itself as a small republic."
+   },
+   {
+    "anio": 1420,
+    "texto": "La ciudad se entrega a Venecia para defenderse de sus vecinos.",
+    "text": "The city gives itself to Venice to defend itself from its neighbours."
+   },
+   {
+    "anio": 1657,
+    "texto": "Los otomanos asedian la ciudad y se retiran sin tomarla.",
+    "text": "The Ottomans besiege the city and withdraw without taking it."
+   },
+   {
+    "anio": 1797,
+    "texto": "Cae la República de Venecia, y Kotor pasa a los emperadores de Austria.",
+    "text": "The Republic of Venice falls, and Kotor passes to the emperors of Austria."
+   }
+  ]
+ },
+ "Anagni": {
+  "conEnlace": [
+   "FED1BARBARROJA",
+   "FEL4FRA"
+  ],
+  "resumen": "Ciudad del Lacio, al sureste de Roma. Fue una de las ciudades de los papas en los siglos XII y XIII, y conserva sus palacios. La familia Caetani la dominó. El papa Bonifacio VIII fue apresado allí en 1303 por enviados del rey de Francia. Anagni perdió después su importancia.",
+  "summary": "A city in Lazio, south-east of Rome. It was one of the cities of the popes in the 12th and 13th centuries, and keeps their palaces. The Caetani family dominated it. Pope Boniface VIII was seized there in 1303 by envoys of the king of France. Anagni later lost its importance.",
+  "historia": {
+   "origen": "Anagni era la capital de los hérnicos, un pueblo antiguo del Lacio. Los romanos la conquistaron en el año 306 antes de Cristo. Los vecinos formaron una comuna en el siglo XII. La ciudad conserva la catedral y el palacio de los papas.",
+   "gobierno": "El papa Alejandro III y los enviados de Federico I Barbarroja prepararon allí la paz de 1177. Los Caetani fueron señores de la ciudad durante mucho tiempo. Bonifacio VIII, miembro de la familia, tenía allí un palacio.",
+   "desenlace": "Bonifacio VIII excomulgó al rey Felipe IV de Francia. Los hombres del rey y la familia Colonna entraron en Anagni y lo apresaron en 1303. Los cardenales se reunieron allí en 1378 contra el papa Urbano VI, y empezó el gran cisma de la Iglesia."
+  },
+  "history": {
+   "origen": "Anagni was the capital of the Hernici, an ancient people of Lazio. The Romans conquered it in 306 BC. The citizens formed a commune in the 12th century. The city keeps the cathedral and the palaces of the popes.",
+   "gobierno": "Pope Alexander III and the envoys of Frederick I Barbarossa prepared the peace of 1177 there. The Caetani were lords of the city for a long time. Boniface VIII, a member of the family, had a palace there.",
+   "desenlace": "Boniface VIII excommunicated King Philip IV of France. The king’s men and the Colonna family entered Anagni and seized him in 1303. The cardinals met there in 1378 against Pope Urban VI, and the great schism of the Church began."
+  },
+  "evolucion": [
+   {
+    "anio": 1177,
+    "texto": "El papa y los enviados del emperador preparan la paz en Anagni.",
+    "text": "The pope and the emperor’s envoys prepare peace at Anagni."
+   },
+   {
+    "anio": 1231,
+    "texto": "El maestro Cosme decora con mármoles la cripta de la catedral.",
+    "text": "Master Cosmas decorates the crypt of the cathedral with marble."
+   },
+   {
+    "anio": 1303,
+    "texto": "Los hombres del rey de Francia apresan al papa Bonifacio VIII.",
+    "text": "The king of France’s men seize Pope Boniface VIII."
+   },
+   {
+    "anio": 1378,
+    "texto": "Los cardenales rebeldes declaran en Anagni que Urbano VI no es papa.",
+    "text": "The rebel cardinals declare in Anagni that Urban VI is not pope."
+   }
+  ]
+ },
+ "Cervia": {
+  "resumen": "Pequeña ciudad de la costa de Romaña, famosa por sus salinas. La sal era entonces una gran riqueza, y todos los vecinos querían dominarla. La gobernaron Rávena, Venecia, los Polenta y los Malatesta. Los papas se quedaron con ella en 1509, cuando derrotaron a los venecianos.",
+  "summary": "A small city on the coast of Romagna, famous for its salt pans. Salt was then a great source of wealth, and all the neighbours wanted to control it. Ravenna, Venice, the Polenta family and the Malatestas ruled it. The popes took it in 1509, after the defeat of the Venetians.",
+  "historia": {
+   "origen": "Cervia tenía obispo desde antiguo y vivía de la sal. La ciudad apoyó a los emperadores en su lucha con la Iglesia. Participó en las guerras de las comunas de Romaña durante el siglo XIII, unas veces con Rávena y otras contra ella.",
+   "gobierno": "Los venecianos la ocuparon de 1243 a 1253, y Forlì de 1270 a 1290. La familia Da Polenta, señora de Rávena, la gobernó después en nombre de los papas. Los Malatesta de Rímini la recibieron en 1384.",
+   "desenlace": "Los Malatesta cedieron Cervia a Venecia en 1463. Los venecianos y los papas se disputaron las salinas durante años. Venecia perdió la batalla de Agnadello en 1509 y tuvo que entregar la ciudad. La sal dio mucho dinero a los papas."
+  },
+  "history": {
+   "origen": "Cervia had long had a bishop and lived from salt. The city supported the emperors in their struggle with the Church. It took part in the wars of the communes of Romagna during the 13th century, sometimes with Ravenna and sometimes against it.",
+   "gobierno": "The Venetians occupied it from 1243 to 1253, and Forlì from 1270 to 1290. The Da Polenta family then ruled it in the name of the popes. The Malatestas of Rimini received it in 1384.",
+   "desenlace": "The Malatestas handed Cervia over to Venice in 1463. The Venetians and the popes disputed the salt pans for years. Venice lost the battle of Agnadello in 1509 and had to hand over the city. Salt brought the popes a great deal of money."
+  },
+  "evolucion": [
+   {
+    "anio": 1243,
+    "texto": "La República de Venecia ocupa Cervia y sus salinas durante diez años.",
+    "text": "The Republic of Venice occupies Cervia and its salt pans for ten years."
+   },
+   {
+    "anio": 1290,
+    "texto": "La familia Da Polenta empieza a gobernar la ciudad para los papas.",
+    "text": "The Da Polenta family begins to rule the city for the popes."
+   },
+   {
+    "anio": 1384,
+    "texto": "Los Malatesta, señores de Rímini, se quedan con Cervia.",
+    "text": "The Malatestas, lords of Rimini, take Cervia for themselves."
+   },
+   {
+    "anio": 1463,
+    "texto": "Los Malatesta entregan la ciudad y las salinas a Venecia.",
+    "text": "The Malatestas hand the city and the salt pans over to Venice."
+   },
+   {
+    "anio": 1509,
+    "texto": "Venecia pierde una gran batalla y entrega Cervia al papa.",
+    "text": "Venice loses a great battle and hands Cervia over to the pope."
+   }
+  ]
+ },
+ "Perugia": {
+  "resumen": "Ciudad de Umbría, en lo alto de un monte. Fue una de las comunas más fuertes del centro de Italia y dominó a sus vecinas. Estaba dentro de los dominios del papa, pero se gobernaba casi sola. La familia Baglioni la tuvo durante un siglo. Pablo III la sometió del todo en 1540.",
+  "summary": "A city in Umbria, on top of a hill. It was one of the strongest communes in central Italy and dominated its neighbours. It lay within the pope’s dominions, but governed itself almost alone. The Baglioni family held it for a century. Paul III subdued it completely in 1540.",
+  "historia": {
+   "origen": "Perugia fue una ciudad etrusca y después romana. Estuvo bajo la influencia de los papas desde el siglo VIII. El emperador Enrique VI reconoció su comuna en 1186. La ciudad dominó Asís y otras tierras de alrededor.",
+   "gobierno": "Dos partidos se pelearon por el gobierno hasta finales del siglo XIV. Biordo Michelotti se hizo señor en 1393. El duque de Milán, el rey Ladislao de Nápoles y el capitán Braccio da Montone la gobernaron uno tras otro.",
+   "desenlace": "La familia Baglioni dirigió la ciudad en el siglo XV y luchó con los Oddi. César Borja la echó durante un tiempo. El papa Pablo III acabó con su poder en 1540 y construyó una gran fortaleza. Perugia se unió a Italia en 1860."
+  },
+  "history": {
+   "origen": "Perugia was an Etruscan and later a Roman city. It was under the influence of the popes from the 8th century. Emperor Henry VI recognised its commune in 1186. The city dominated Assisi and other surrounding lands.",
+   "gobierno": "Two parties fought over the government until the end of the 14th century. Biordo Michelotti became lord in 1393. The duke of Milan, King Ladislaus of Naples and the captain Braccio da Montone ruled it one after another.",
+   "desenlace": "The Baglioni family led the city in the 15th century and fought the Oddi. Cesare Borgia drove it out for a time. Pope Paul III ended its power in 1540 and built a great fortress. Perugia joined Italy in 1860."
+  },
+  "evolucion": [
+   {
+    "anio": 1186,
+    "texto": "El emperador Enrique VI reconoce la comuna y su territorio.",
+    "text": "Emperor Henry VI recognises the commune and its territory."
+   },
+   {
+    "anio": 1393,
+    "texto": "Biordo Michelotti toma el poder y se convierte en señor.",
+    "text": "Biordo Michelotti takes power and becomes lord of the city."
+   },
+   {
+    "anio": 1416,
+    "texto": "El capitán Braccio da Montone conquista Perugia y la gobierna.",
+    "text": "The captain Braccio da Montone conquers Perugia and rules it."
+   },
+   {
+    "anio": 1540,
+    "texto": "El papa Pablo III somete la ciudad y levanta una gran fortaleza.",
+    "text": "Pope Paul III subdues the city and builds a great fortress."
+   },
+   {
+    "anio": 1860,
+    "texto": "Las tropas del Piamonte entran en Perugia, que se une a Italia.",
+    "text": "The troops of Piedmont enter Perugia, which joins Italy."
+   }
+  ]
+ },
+ "Asti": {
+  "conEnlace": [
+   "FED1BARBARROJA"
+  ],
+  "resumen": "Ciudad del Piamonte que fue una de las comunas más fuertes de la región. Dominó a sus vecinos en el siglo XIII. Los Orleans la recibieron de los Visconti, y los reyes de Francia la usaron como base en Italia. Pasó a los Saboya en 1538.",
+  "summary": "A city in Piedmont that was one of the strongest communes in the region. It dominated its neighbours in the 13th century. The Orléans family received it from the Visconti, and the kings of France used it as their base in Italy. It passed to the Savoys in 1538.",
+  "historia": {
+   "origen": "Asti fue una ciudad romana y un ducado de los lombardos. Su obispo recibió del emperador Enrique IV en 1094 el poder de los condes. Los vecinos formaron la comuna, y Federico I Barbarroja la reconoció en 1159.",
+   "gobierno": "La ciudad venció a los Saboya y a los señores de alrededor. Sus familias güelfas y gibelinas se enfrentaron en el siglo XIV. Los marqueses de Monferrato y los Visconti aprovecharon aquellas luchas para gobernarla.",
+   "desenlace": "Valentina Visconti se casó con Luis de Orleans y le llevó Asti como dote en 1387. Su nieto Luis XII de Francia la usó para conquistar Milán. Los franceses la perdieron en 1536. Los Saboya la gobernaron desde 1538."
+  },
+  "history": {
+   "origen": "Asti was a Roman city and a duchy of the Lombards. In 1094 its bishop received the power of the counts from Emperor Henry IV. The citizens formed the commune, and Frederick I Barbarossa recognised it in 1159.",
+   "gobierno": "The city defeated the Savoys and the surrounding lords. Its Guelph and Ghibelline families clashed in the 14th century. The marquises of Montferrat and the Visconti took advantage of those struggles to rule it.",
+   "desenlace": "Valentina Visconti married Louis of Orléans and brought him Asti as her dowry in 1387. Her grandson Louis XII of France used it in his conquest of Milan. The French lost it in 1536. The Savoys ruled it from 1538."
+  },
+  "evolucion": [
+   {
+    "anio": 1094,
+    "texto": "El obispo de Asti recibe del emperador el poder de los condes.",
+    "text": "The bishop of Asti receives the power of the counts from the emperor."
+   },
+   {
+    "anio": 1159,
+    "texto": "Federico I Barbarroja reconoce el gobierno propio de la comuna.",
+    "text": "Frederick I Barbarossa recognises the commune’s own government."
+   },
+   {
+    "anio": 1387,
+    "texto": "Asti pasa a los Orleans como dote de Valentina Visconti.",
+    "text": "Asti passes to the Orléans family as Valentina Visconti’s dowry."
+   },
+   {
+    "anio": 1494,
+    "texto": "Los reyes de Francia usan Asti como base de sus guerras en Italia.",
+    "text": "The kings of France use Asti as the base for their wars in Italy."
+   },
+   {
+    "anio": 1538,
+    "texto": "Los Saboya se quedan con la ciudad después de las guerras.",
+    "text": "The Savoys keep the city after the wars between France and Spain."
+   }
+  ]
+ },
+ "Treviso": {
+  "conEnlace": [
+   "FED1BARBARROJA"
+  ],
+  "resumen": "Ciudad del noreste de Italia, cerca de Venecia. Fue una comuna importante en el siglo XII y dio nombre a toda una región. La familia Da Camino la gobernó en una época de paz. Los Della Scala, los duques de Austria y los Carrara la dominaron después. Fue veneciana desde 1388.",
+  "summary": "A city in north-eastern Italy, near Venice. It was an important commune in the 12th century and gave its name to a whole region. The Da Camino family ruled it in a time of peace. The Della Scalas, the dukes of Austria and the Carraras later dominated it. It was Venetian from 1388.",
+  "historia": {
+   "origen": "Treviso fue ducado de los lombardos y condado de los francos. Los húngaros la saquearon en 898. La comuna nació a finales del siglo XI. Federico I Barbarroja le dio privilegios en 1164, y la ciudad amplió mucho su territorio.",
+   "gobierno": "La familia Da Romano la dominó entre 1227 y 1260. Gherardo da Camino gobernó desde 1283, y la ciudad vivió en paz y con esplendor. Cangrande della Scala, señor de Verona, la conquistó en 1329, el año de su muerte.",
+   "desenlace": "Venecia la ocupó en 1339. La cedió al duque de Austria en 1381. Los Carrara de Padua la tuvieron de 1384 a 1388. Volvió entonces a Venecia, que la conservó hasta finales del siglo XVIII."
+  },
+  "history": {
+   "origen": "Treviso was a duchy of the Lombards and a county of the Franks. The Hungarians sacked it in 898. The commune was born at the end of the 11th century. Frederick I Barbarossa gave it privileges in 1164, and the city greatly extended its territory.",
+   "gobierno": "The Da Romano family dominated it between 1227 and 1260. Gherardo da Camino ruled from 1283, and the city enjoyed peace and splendour. Cangrande della Scala, lord of Verona, conquered it in 1329, the year of his death.",
+   "desenlace": "Venice occupied it in 1339. It handed it over to the duke of Austria in 1381. The Carraras of Padua held it from 1384 to 1388. It then returned to Venice, which kept it until the end of the 18th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1164,
+    "texto": "Federico I Barbarroja concede privilegios a la comuna.",
+    "text": "Frederick I Barbarossa grants privileges to the commune."
+   },
+   {
+    "anio": 1283,
+    "texto": "Gherardo da Camino se convierte en señor de Treviso y trae una época de paz.",
+    "text": "Gherardo da Camino becomes lord of Treviso and brings peace."
+   },
+   {
+    "anio": 1329,
+    "texto": "Cangrande della Scala, señor de Verona, conquista la ciudad.",
+    "text": "Cangrande della Scala, lord of Verona, conquers the city."
+   },
+   {
+    "anio": 1339,
+    "texto": "Treviso pasa a Venecia, que empieza a crecer en tierra firme.",
+    "text": "Treviso passes to Venice, which begins to grow on the mainland."
+   },
+   {
+    "anio": 1388,
+    "texto": "Venecia recupera la ciudad, después de los Carrara de Padua.",
+    "text": "Venice recovers the city, after the Carraras of Padua."
+   }
+  ]
+ },
+ "Comunidades del Cadore": {
+  "conEnlace": [
+   "MAXIM1"
+  ],
+  "resumen": "Valles de los Dolomitas, al norte de Venecia, que se gobernaban con asambleas de vecinos. Conservaron sus antiguas costumbres de tierras comunes. Dependieron de los patriarcas de Aquilea y, desde 1420, de Venecia. Los vecinos resistieron a las tropas del emperador Maximiliano I. El pintor Tiziano nació allí.",
+  "summary": "Valleys in the Dolomites, north of Venice, that governed themselves with assemblies of neighbours. They kept their old customs of common land. They depended on the patriarchs of Aquileia and, from 1420, on Venice. The people resisted the troops of Emperor Maximilian I. The painter Titian was born there.",
+  "historia": {
+   "origen": "Los habitantes del Cadore se organizaban en «reglas», grupos de familias que cuidaban juntas la tierra. Los patriarcas de Aquilea fueron los señores en la Edad Media. El centro de todo era Pieve, el pueblo principal de los valles.",
+   "gobierno": "El emperador Luis IV dio la región a su hijo en 1342, pero el patriarca Bertrando la recuperó con ayuda de los vecinos en 1347. Los patriarcas respetaron sus costumbres. También lo hizo Venecia, que heredó el Cadore en 1420.",
+   "desenlace": "Maximiliano I invadió los valles en 1508, y los venecianos lo derrotaron en Rusecco. Los vecinos rechazaron otra invasión al año siguiente. El Cadore siguió siendo veneciano hasta la caída de la república, a finales del siglo XVIII."
+  },
+  "history": {
+   "origen": "The people of the Cadore were organised in “rules”, groups of families that looked after the land together. The patriarchs of Aquileia were the lords in the Middle Ages. The system was centred on Pieve, the main town of the valleys.",
+   "gobierno": "Emperor Louis IV gave the region to his son in 1342, but Patriarch Bertrand recovered it with the help of the people in 1347. The patriarchs respected their customs. So did Venice, which inherited the Cadore in 1420.",
+   "desenlace": "Maximilian I invaded the valleys in 1508, and the Venetians defeated him at Rusecco. The people drove back another invasion the following year. The Cadore remained Venetian until the fall of the republic, at the end of the 18th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1342,
+    "texto": "El emperador Luis IV entrega el Cadore a su hijo, conde del Tirol.",
+    "text": "Emperor Louis IV hands the Cadore over to his son, count of Tyrol."
+   },
+   {
+    "anio": 1347,
+    "texto": "El patriarca de Aquilea recupera los valles con ayuda de los vecinos.",
+    "text": "The patriarch of Aquileia recovers the valleys with the people’s help."
+   },
+   {
+    "anio": 1420,
+    "texto": "Venecia recibe el Cadore y respeta sus leyes y sus asambleas.",
+    "text": "Venice receives the Cadore and respects its laws and assemblies."
+   },
+   {
+    "anio": 1508,
+    "texto": "Los venecianos vencen en Rusecco al ejército del emperador.",
+    "text": "The Venetians defeat the emperor’s army at Rusecco."
+   }
+  ]
+ },
+ "Comunidad de Lugano y valle": {
+  "resumen": "Ciudad y valle del sur de Suiza, a orillas de un lago. Dependió de los obispos y de la ciudad de Como en la Edad Media. Pasó después a los duques de Milán. Los suizos la conquistaron en 1512 y la gobernaron como tierra de todos los cantones. Forma parte del cantón del Tesino desde 1803.",
+  "summary": "A city and valley in southern Switzerland, on the shores of a lake. It depended on the bishops and the city of Como in the Middle Ages. It then passed to the dukes of Milan. The Swiss conquered it in 1512 and governed it as land of the cantons in common. It has been part of the canton of Ticino since 1803.",
+  "historia": {
+   "origen": "Los obispos de Como cobraban los derechos del mercado de Lugano. La ciudad de Como dominó el valle desde el siglo XII. Los vecinos se rebelaron durante la guerra entre Como y Milán, que duró de 1118 a 1127, y fueron sometidos otra vez.",
+   "gobierno": "Como nombraba al gobernador del valle. Los milaneses mandaron allí entre 1242 y 1249. La ciudad tuvo castillo y murallas a finales de aquel siglo. Los Visconti, los Rusca y los Sanseverino fueron después sus señores.",
+   "desenlace": "Los franceses ocuparon Lugano en 1499. Los suizos la conquistaron en 1512, durante las guerras de Italia, y mandaron allí a un gobernador durante casi tres siglos. Los vecinos eligieron ser suizos y libres en 1798."
+  },
+  "history": {
+   "origen": "The bishops of Como collected the dues of the market of Lugano. The city of Como dominated the valley from the 12th century. The people rebelled during the war between Como and Milan, which lasted from 1118 to 1127, and were subdued again.",
+   "gobierno": "Como appointed the governor of the valley. The Milanese ruled there between 1242 and 1249. The city had a castle and walls at the end of that century. The Visconti, the Rusca and the Sanseverino were later its lords.",
+   "desenlace": "The French occupied Lugano in 1499. The Swiss conquered it in 1512, during the Italian Wars, and sent a governor there for almost three centuries. The people chose to be Swiss and free in 1798."
+  },
+  "evolucion": [
+   {
+    "anio": 1242,
+    "texto": "Los milaneses gobiernan la ciudad y el valle de Lugano durante siete años.",
+    "text": "The Milanese govern the valley of Lugano for seven years."
+   },
+   {
+    "anio": 1433,
+    "texto": "El duque de Milán entrega el valle a Luigi Sanseverino.",
+    "text": "The duke of Milan hands the valley over to Luigi Sanseverino."
+   },
+   {
+    "anio": 1499,
+    "texto": "El ejército del rey de Francia ocupa Lugano y el Estado de Milán.",
+    "text": "The army of the king of France occupies Lugano and the state of Milan."
+   },
+   {
+    "anio": 1512,
+    "texto": "Los cantones suizos conquistan la ciudad y todo el valle.",
+    "text": "The Swiss cantons conquer the city and the whole valley."
+   }
+  ]
+ }
+}

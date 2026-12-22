@@ -1,0 +1,2107 @@
+{
+ "Ciudad imperial de Augsburgo": {
+  "resumen": "Ciudad del sur de Alemania, entre Suabia y Baviera, que obedecía solo al emperador. Rodolfo de Habsburgo la declaró ciudad del Imperio en 1276. Sus gremios entraron en el gobierno en 1368. En el siglo XVI fue una capital del dinero y del arte, y allí se firmó en 1555 la paz entre católicos y luteranos.",
+  "summary": "A city in southern Germany, between Swabia and Bavaria, which obeyed only the emperor. Rudolf of Habsburg declared it a city of the Empire in 1276. Its guilds entered the government in 1368. In the 16th century it was a capital of money and art, and the peace between Catholics and Lutherans was signed there in 1555.",
+  "historia": {
+   "origen": "Augsburgo dependía de su obispo. Los vecinos se organizaron desde el siglo XII, y en 1257 ya tenían un consejo propio. Los emperadores apoyaron a la ciudad frente al obispo y le dieron en 1276 un segundo estatuto, más completo que el primero.",
+   "gobierno": "Las familias ricas gobernaron solas hasta la revuelta de 1368. Desde entonces, los gremios formaron parte del poder. La ciudad entró en 1379 en la liga de las ciudades de Suabia y vivió en el siglo XV una gran época de comercio.",
+   "desenlace": "El emperador Maximiliano visitaba Augsburgo casi todos los años. Lutero discutió allí con el cardenal Cayetano en 1518. Los protestantes presentaron en 1530 su confesión de fe, y la dieta de 1555 aceptó que hubiera dos religiones en Alemania."
+  },
+  "history": {
+   "origen": "Augsburg depended on its bishop. The citizens organised themselves from the 12th century, and by 1257 they had a council of their own. The emperors supported the city against the bishop and gave it in 1276 a second statute, fuller than the first.",
+   "gobierno": "The rich families governed alone until the revolt of 1368. From then on, the guilds were part of the government. The city joined the league of Swabian cities in 1379 and enjoyed a great age of trade in the 15th century.",
+   "desenlace": "Emperor Maximilian visited Augsburg almost every year. Luther debated there with Cardinal Cajetan in 1518. The Protestants presented their confession of faith in 1530, and the diet of 1555 accepted that there should be two religions in Germany."
+  },
+  "evolucion": [
+   {
+    "anio": 1156,
+    "texto": "La ciudad recibe su primer estatuto escrito, todavía bajo el poder del obispo.",
+    "text": "The city receives its first written statute, still under the power of the bishop."
+   },
+   {
+    "anio": 1276,
+    "texto": "El rey Rodolfo de Habsburgo declara a Augsburgo ciudad del Imperio.",
+    "text": "King Rudolf of Habsburg declares Augsburg a city of the Empire."
+   },
+   {
+    "anio": 1368,
+    "texto": "Una revuelta obliga a las familias ricas a compartir el gobierno con los gremios.",
+    "text": "A revolt forces the rich families to share the government with the guilds."
+   },
+   {
+    "anio": 1530,
+    "texto": "Los príncipes protestantes presentan ante la dieta la Confesión de Augsburgo.",
+    "text": "The Protestant princes present the Augsburg Confession to the diet."
+   },
+   {
+    "anio": 1555,
+    "texto": "La paz de Augsburgo reconoce a los luteranos dentro del Imperio.",
+    "text": "The Peace of Augsburg recognises the Lutherans within the Empire."
+   }
+  ]
+ },
+ "Ciudad imperial de Núremberg": {
+  "resumen": "Ciudad de Franconia que creció junto a un castillo de los emperadores. Fue ciudad libre desde 1219. El comercio y la artesanía la hicieron una de las más ricas de Alemania en los siglos XV y XVI. La guerra de los Treinta Años la arruinó, y Baviera la incorporó en 1806.",
+  "summary": "A city in Franconia that grew beside a castle of the emperors. It was a free city from 1219. Trade and crafts made it one of the richest in Germany in the 15th and 16th centuries. The Thirty Years' War ruined it, and Bavaria annexed it in 1806.",
+  "historia": {
+   "origen": "Los documentos mencionan Núremberg por primera vez en 1050. Un burgrave la gobernaba en nombre del emperador, y el cargo pasó a la familia Hohenzollern a finales del siglo XII. La ciudad obtuvo su libertad en 1219.",
+   "gobierno": "El consejo hizo acuerdos de aduanas con otras plazas mercantiles y entró en 1384 en la liga de las ciudades de Suabia y del Rin. Sus milicias combatieron en Mühldorf, en 1322, al lado del emperador Luis de Baviera.",
+   "desenlace": "Las dietas de Núremberg tomaron decisiones para todo el Imperio, como la Bula de Oro. En 1632 el ejército de Wallenstein cercó allí a los suecos. La ciudad salió de la guerra muy empobrecida y conservó su libertad hasta 1806."
+  },
+  "history": {
+   "origen": "Documents mention Nuremberg for the first time in 1050. A burgrave governed it in the name of the emperor, and the office passed to the Hohenzollern family at the end of the 12th century. The city obtained its freedom in 1219.",
+   "gobierno": "The council made customs agreements with other trading towns and joined in 1384 the league of the cities of Swabia and the Rhine. Its militia fought at Mühldorf in 1322 on the side of the emperor Louis of Bavaria.",
+   "desenlace": "The diets of Nuremberg took decisions for the whole Empire, such as the Golden Bull. In 1632 the army of Wallenstein besieged the Swedes there. The city came out of the war much impoverished and kept its freedom until 1806."
+  },
+  "evolucion": [
+   {
+    "anio": 1050,
+    "texto": "Los documentos mencionan por primera vez el nombre de Núremberg.",
+    "text": "Documents mention the name of Nuremberg for the first time."
+   },
+   {
+    "anio": 1219,
+    "texto": "La ciudad queda libre y depende directamente del emperador.",
+    "text": "The city becomes free and depends directly on the emperor."
+   },
+   {
+    "anio": 1356,
+    "texto": "El emperador Carlos IV promulga la Bula de Oro, preparada en la dieta de Núremberg.",
+    "text": "Emperor Charles IV issues the Golden Bull, prepared at the diet of Nuremberg."
+   },
+   {
+    "anio": 1532,
+    "texto": "Carlos V y los príncipes protestantes acuerdan en la ciudad una tregua religiosa.",
+    "text": "Charles V and the Protestant princes agree on a religious truce in the city."
+   },
+   {
+    "anio": 1632,
+    "texto": "Wallenstein cerca en Núremberg al rey de Suecia, Gustavo II Adolfo.",
+    "text": "Wallenstein besieges the king of Sweden, Gustavus II Adolphus, in Nuremberg."
+   },
+   {
+    "anio": 1806,
+    "texto": "Baviera incorpora la ciudad y pone fin a sus casi seis siglos de libertad.",
+    "text": "Bavaria annexes the city and ends its nearly six centuries of freedom."
+   }
+  ]
+ },
+ "Ciudad imperial de Ulm": {
+  "conEnlace": [
+   "NAPOLEON1"
+  ],
+  "resumen": "Ciudad de Suabia a orillas del Danubio, en el camino entre Venecia y Flandes. Vivió del lino y del comercio. Encabezó la liga de las ciudades de Suabia en el siglo XIV. Perdió su libertad a comienzos del XIX, y ante sus murallas venció Napoleón a los austríacos en 1805.",
+  "summary": "A city in Swabia on the banks of the Danube, on the road between Venice and Flanders. It lived on linen and trade. It led the league of Swabian cities in the 14th century. It lost its freedom at the beginning of the 19th century, and before its walls Napoleon defeated the Austrians in 1805.",
+  "historia": {
+   "origen": "Ulm fue primero una residencia de los reyes y era el centro principal del ducado de Suabia. El duque de Baviera la destruyó en 1134. Se reconstruyó pronto y fue ciudad libre desde mediados del siglo XII.",
+   "gobierno": "El comercio de telas de lino la enriqueció desde el siglo XIII. Las ciudades de Suabia se unieron para defenderse de los príncipes, y Ulm fue su capital. Los nuevos caminos del océano redujeron después su actividad.",
+   "desenlace": "Ulm aceptó la Reforma en 1530 y entró en las alianzas protestantes. Las tropas del emperador la ocuparon en 1634. En 1805 el general austríaco Mack se rindió allí con su ejército ante los franceses."
+  },
+  "history": {
+   "origen": "Ulm was first a residence of the kings and was the main centre of the duchy of Swabia. The duke of Bavaria destroyed it in 1134. It was soon rebuilt and was a free city from the middle of the 12th century.",
+   "gobierno": "The trade in linen cloth enriched it from the 13th century. The cities of Swabia united to defend themselves against the princes, and Ulm was their capital. The new ocean routes later reduced its activity.",
+   "desenlace": "Ulm accepted the Reformation in 1530 and joined the Protestant alliances. The emperor's troops occupied it in 1634. In 1805 the Austrian general Mack surrendered there with his army to the French."
+  },
+  "evolucion": [
+   {
+    "anio": 854,
+    "texto": "Un documento menciona Ulm como residencia de los reyes francos.",
+    "text": "A document mentions Ulm as a residence of the Frankish kings."
+   },
+   {
+    "anio": 1134,
+    "texto": "El duque de Baviera destruye la ciudad durante la guerra contra los Staufer.",
+    "text": "The duke of Bavaria destroys the city during the war against the Staufer."
+   },
+   {
+    "anio": 1274,
+    "texto": "El rey Rodolfo de Habsburgo amplía las libertades de los vecinos.",
+    "text": "King Rudolf of Habsburg extends the liberties of the citizens."
+   },
+   {
+    "anio": 1530,
+    "texto": "La ciudad acepta la Reforma y entra después en la Liga de Esmalcalda.",
+    "text": "The city accepts the Reformation and later joins the League of Schmalkalden."
+   },
+   {
+    "anio": 1805,
+    "texto": "El ejército austríaco del general Mack se rinde en Ulm ante Napoleón.",
+    "text": "The Austrian army of General Mack surrenders to Napoleon at Ulm."
+   }
+  ]
+ },
+ "Ciudad imperial de Fráncfort": {
+  "resumen": "Ciudad del Meno, famosa por sus ferias. Los príncipes elegían allí al rey de Alemania desde el siglo XII, y la costumbre se hizo norma en 1356. Fue libre desde comienzos del siglo XIII. Volvió a serlo en 1815, cuando fue sede de la Confederación Germánica, y Prusia la incorporó en 1866.",
+  "summary": "A city on the Main, famous for its fairs. The princes chose the king of Germany there from the 12th century, and the custom became the rule in 1356. It was free from the early 13th century. It was free again in 1815, when it was the seat of the German Confederation, and Prussia annexed it in 1866.",
+  "historia": {
+   "origen": "Los francos levantaron aquí una corte real, y Carlomagno reunió en ella una gran asamblea en 794. El lugar dominaba un paso del río Meno. Los príncipes eligieron en Fráncfort a la mayor parte de los reyes alemanes desde 1152.",
+   "gobierno": "La ciudad fue libre desde 1222. Entró en 1256 en la liga de las ciudades del Rin, que protegía los caminos de los mercaderes. Las ferias la convirtieron en uno de los grandes mercados de Europa.",
+   "desenlace": "Fráncfort se unió a la causa protestante y sufrió la ocupación de los suecos en la guerra de los Treinta Años. Napoleón acabó con su independencia en 1806. La recuperó en 1815, y las tropas prusianas entraron en 1866."
+  },
+  "history": {
+   "origen": "The Franks built a royal court here, and Charlemagne gathered a great assembly in it in 794. The place controlled a crossing of the river Main. The princes chose most of the German kings in Frankfurt from 1152.",
+   "gobierno": "The city was free from 1222. It joined in 1256 the league of the Rhine cities, which protected the merchants' roads. The fairs made it one of the great markets of Europe.",
+   "desenlace": "Frankfurt joined the Protestant cause and suffered Swedish occupation in the Thirty Years' War. Napoleon ended its independence in 1806. It recovered it in 1815, and Prussian troops entered in 1866."
+  },
+  "evolucion": [
+   {
+    "anio": 794,
+    "texto": "Carlomagno reúne en Fráncfort una gran asamblea del reino.",
+    "text": "Charlemagne gathers a great assembly of the kingdom in Frankfurt."
+   },
+   {
+    "anio": 1152,
+    "texto": "Fráncfort empieza a ser el lugar habitual para elegir al rey.",
+    "text": "Frankfurt begins to be the usual place for electing the king."
+   },
+   {
+    "anio": 1222,
+    "texto": "La ciudad queda libre y solo reconoce la autoridad del emperador.",
+    "text": "The city becomes free and recognises only the authority of the emperor."
+   },
+   {
+    "anio": 1356,
+    "texto": "La Bula de Oro fija Fráncfort como sede de las elecciones imperiales.",
+    "text": "The Golden Bull establishes Frankfurt as the seat of imperial elections."
+   },
+   {
+    "anio": 1815,
+    "texto": "Fráncfort vuelve a ser libre y acoge la asamblea de la Confederación Germánica.",
+    "text": "Frankfurt is free again and hosts the assembly of the German Confederation."
+   },
+   {
+    "anio": 1866,
+    "texto": "Prusia ocupa la ciudad y la incorpora a su reino.",
+    "text": "Prussia occupies the city and incorporates it into its kingdom."
+   }
+  ]
+ },
+ "Ciudad imperial de Lübeck": {
+  "conEnlace": [
+   "NAPOLEON1"
+  ],
+  "resumen": "Puerto del Báltico que dirigió la Liga Hanseática. Los mercaderes descargaban allí sus barcos y seguían por tierra hasta Hamburgo. En el siglo XIV su red llegaba de Nóvgorod a Brujas. Los holandeses y los escandinavos le quitaron después el dominio del mar.",
+  "summary": "A Baltic port that led the Hanseatic League. Merchants unloaded their ships there and went on by land to Hamburg. In the 14th century its network stretched from Novgorod to Bruges. The Dutch and the Scandinavians later took the mastery of the sea from it.",
+  "historia": {
+   "origen": "El conde Adolfo de Holstein fundó la ciudad en 1143. El duque Enrique el León le dio un gran impulso desde 1158 y atrajo a mercaderes del Rin y de Westfalia. Lübeck fue el primer centro del comercio alemán en el Báltico.",
+   "gobierno": "Lübeck y Hamburgo se unieron en el siglo XIII, y de esa alianza nació la Hansa. Las asambleas de la liga se reunían normalmente en Lübeck. Sus mercaderes controlaron durante el siglo XIV el comercio exterior de Noruega.",
+   "desenlace": "La derrota ante Suecia en 1535 acabó con su antigua fuerza. Los franceses saquearon la ciudad en 1806, y Napoleón la incorporó a su imperio en 1810. Recuperó la libertad en 1813, con la retirada francesa."
+  },
+  "history": {
+   "origen": "Count Adolf of Holstein founded the city in 1143. Duke Henry the Lion gave it great impetus from 1158 and attracted merchants from the Rhine and Westphalia. Lübeck was the first centre of German trade in the Baltic.",
+   "gobierno": "Lübeck and Hamburg united in the 13th century, and the Hanse was born of that alliance. The assemblies of the league normally met in Lübeck. Its merchants controlled the foreign trade of Norway during the 14th century.",
+   "desenlace": "The defeat by Sweden in 1535 ended its former strength. The French sacked the city in 1806, and Napoleon incorporated it into his empire in 1810. It recovered its freedom in 1813, with the French withdrawal."
+  },
+  "evolucion": [
+   {
+    "anio": 1143,
+    "texto": "El conde Adolfo II de Holstein funda de nuevo la ciudad de Lübeck.",
+    "text": "Count Adolf II of Holstein founds the city of Lübeck anew."
+   },
+   {
+    "anio": 1158,
+    "texto": "Enrique el León toma la ciudad bajo su protección y favorece a los mercaderes.",
+    "text": "Henry the Lion takes the city under his protection and favours the merchants."
+   },
+   {
+    "anio": 1535,
+    "texto": "Suecia vence a Lübeck, y la Hansa pierde el dominio del Báltico.",
+    "text": "Sweden defeats Lübeck, and the Hanse loses the mastery of the Baltic."
+   },
+   {
+    "anio": 1806,
+    "texto": "Las tropas francesas toman la ciudad al asalto y la saquean.",
+    "text": "French troops storm the city and sack it."
+   },
+   {
+    "anio": 1810,
+    "texto": "Napoleón incorpora Lübeck al Imperio francés durante tres años.",
+    "text": "Napoleon incorporates Lübeck into the French Empire for three years."
+   }
+  ],
+  "sinEnlace": [
+   "León"
+  ]
+ },
+ "Ciudad de Bremen": {
+  "resumen": "Puerto del río Weser, en el noroeste de Alemania. Los vecinos se hicieron con el gobierno en los siglos XIII y XIV, frente a sus arzobispos. La ciudad entró varias veces en la Hansa. La arena que cerraba el río y las guerras la hicieron decaer, hasta que el comercio con América la levantó.",
+  "summary": "A port on the river Weser, in north-west Germany. The citizens took over the government in the 13th and 14th centuries, against their archbishops. The city joined the Hanse several times. The sand that closed the river and the wars made it decline, until trade with America raised it again.",
+  "historia": {
+   "origen": "Carlomagno hizo de Bremen un punto de apoyo para cristianizar el norte. La ciudad creció en un paso del Weser y fue sede de un arzobispo. En los siglos XIII y XIV consiguió gobernarse con su propio consejo.",
+   "gobierno": "Bremen formó parte de la Hansa en dos periodos, y la liga la admitió de forma definitiva en 1433. Aceptó la Reforma en la década de 1520. Su puerto perdió importancia en el siglo XVII, cuando el río se llenó de arena.",
+   "desenlace": "La ciudad revivió en el siglo XVIII, después de que Suecia perdiera sus tierras vecinas. Desde entonces, su riqueza dependió de los barcos que iban a los Estados Unidos. Entró en la unión aduanera alemana entre 1885 y 1888."
+  },
+  "history": {
+   "origen": "Charlemagne made Bremen a base for converting the north to Christianity. The city grew at a crossing of the Weser and was the seat of an archbishop. In the 13th and 14th centuries it managed to govern itself with its own council.",
+   "gobierno": "Bremen was part of the Hanse in two periods, and the league admitted it definitively in 1433. It accepted the Reformation in the 1520s. Its port lost importance in the 17th century, when the river filled with sand.",
+   "desenlace": "The city revived in the 18th century, after Sweden lost its neighbouring lands. From then on, its wealth depended on the ships that went to the United States. It entered the German customs union between 1885 and 1888."
+  },
+  "evolucion": [
+   {
+    "anio": 1186,
+    "texto": "El emperador Federico Barbarroja concede un privilegio a los vecinos.",
+    "text": "Emperor Frederick Barbarossa grants a privilege to the citizens."
+   },
+   {
+    "anio": 1283,
+    "texto": "Bremen entra por primera vez en la Hansa, aunque solo por dos años.",
+    "text": "Bremen joins the Hanse for the first time, although only for two years."
+   },
+   {
+    "anio": 1433,
+    "texto": "La Hansa admite a la ciudad de forma definitiva entre sus miembros.",
+    "text": "The Hanse admits the city definitively among its members."
+   },
+   {
+    "anio": 1646,
+    "texto": "El emperador reconoce que Bremen es una ciudad libre del Imperio.",
+    "text": "The emperor recognises that Bremen is a free city of the Empire."
+   },
+   {
+    "anio": 1885,
+    "texto": "La ciudad comienza a incorporarse a la unión aduanera de Alemania.",
+    "text": "The city begins to join the customs union of Germany."
+   }
+  ]
+ },
+ "Ciudad imperial de Ratisbona": {
+  "conEnlace": [
+   "NAPOLEON1"
+  ],
+  "resumen": "Ciudad de Baviera a orillas del Danubio, llamada Regensburg en alemán. Fue residencia de reyes y capital del primer ducado bávaro. Logró su autonomía en el siglo XIII. La asamblea de todos los Estados del Imperio se reunió allí de manera permanente desde 1663.",
+  "summary": "A city in Bavaria on the banks of the Danube, called Regensburg in German. It was a residence of kings and the capital of the first Bavarian duchy. It achieved its autonomy in the 13th century. The assembly of all the states of the Empire met there permanently from 1663.",
+  "historia": {
+   "origen": "Ratisbona nació de un campamento romano. Reyes y emperadores tuvieron allí su sede, y desde el siglo X fue el centro del ducado de Baviera. El puente de piedra sobre el Danubio, acabado en 1146, atrajo a los mercaderes.",
+   "gobierno": "Los vecinos lograron gobernarse solos en el siglo XIII, separados de los duques y del obispo. La ciudad adoptó oficialmente la Reforma en 1542, mientras el obispo y los monasterios seguían siendo católicos.",
+   "desenlace": "La dieta del Imperio se quedó en Ratisbona desde 1663. Napoleón entregó la ciudad a Karl von Dalberg, que la gobernó como príncipe. Los franceses la ocuparon en 1809, y al año siguiente pasó a Baviera."
+  },
+  "history": {
+   "origen": "Regensburg grew out of a Roman camp. Kings and emperors had their seat there, and from the 10th century it was the centre of the duchy of Bavaria. The stone bridge over the Danube, finished in 1146, attracted merchants.",
+   "gobierno": "The citizens managed to govern themselves in the 13th century, separate from the dukes and the bishop. The city officially adopted the Reformation in 1542, while the bishop and the monasteries remained Catholic.",
+   "desenlace": "The diet of the Empire stayed in Regensburg from 1663. Napoleon gave the city to Karl von Dalberg, who ruled it as a prince. The French occupied it in 1809, and the following year it passed to Bavaria."
+  },
+  "evolucion": [
+   {
+    "anio": 1146,
+    "texto": "La ciudad termina su gran puente de piedra sobre el Danubio.",
+    "text": "The city completes its great stone bridge over the Danube."
+   },
+   {
+    "anio": 1542,
+    "texto": "El gobierno de Ratisbona adopta oficialmente la Reforma protestante.",
+    "text": "The government of Regensburg officially adopts the Protestant Reformation."
+   },
+   {
+    "anio": 1663,
+    "texto": "La dieta del Imperio empieza a reunirse de forma permanente en la ciudad.",
+    "text": "The diet of the Empire begins to meet permanently in the city."
+   },
+   {
+    "anio": 1809,
+    "texto": "Los franceses toman Ratisbona durante la guerra contra Austria.",
+    "text": "The French take Regensburg during the war against Austria."
+   },
+   {
+    "anio": 1810,
+    "texto": "La ciudad pasa a formar parte del reino de Baviera.",
+    "text": "The city becomes part of the kingdom of Bavaria."
+   }
+  ]
+ },
+ "Ciudad libre de Colonia": {
+  "resumen": "Gran ciudad del Rin que se liberó de sus propios arzobispos. Después de un siglo de luchas, quedó como ciudad libre en 1297. Los gremios tomaron el poder en 1396. Siguió siendo católica cuando dos arzobispos quisieron hacerse protestantes. Francia la ocupó en 1794 y pasó a Prusia en 1814.",
+  "summary": "A great city on the Rhine that freed itself from its own archbishops. After a century of struggle, it became a free city in 1297. The guilds took power in 1396. It remained Catholic when two archbishops wanted to become Protestants. France occupied it in 1794 and it passed to Prussia in 1814.",
+  "historia": {
+   "origen": "Colonia fue una colonia romana, y de ahí viene su nombre. Los arzobispos la gobernaron como señores. Los vecinos lucharon contra ellos durante el siglo XIII y ganaron en 1297. Desde entonces, los prelados tuvieron que residir fuera.",
+   "gobierno": "El comercio internacional la hizo rica en los siglos XIV y XV. Los gremios quitaron el poder a las viejas familias y cambiaron la constitución en 1396. La guerra contra Borgoña, entre 1474 y 1477, dañó mucho sus negocios.",
+   "desenlace": "La población defendió la fe católica frente a los arzobispos Hermann von Wied y Gebhard Truchsess. Los Wittelsbach de Baviera ocuparon la sede arzobispal hasta 1761. Las tropas francesas pusieron fin a la ciudad libre."
+  },
+  "history": {
+   "origen": "Cologne was a Roman colony, and its name comes from that. The archbishops ruled it as lords. The citizens fought against them during the 13th century and won in 1297. From then on, the prelates had to live elsewhere.",
+   "gobierno": "International trade made it rich in the 14th and 15th centuries. The guilds took power from the old families and changed the constitution in 1396. The war against Burgundy, between 1474 and 1477, did great harm to its business.",
+   "desenlace": "The people defended the Catholic faith against the archbishops Hermann von Wied and Gebhard Truchsess. The Wittelsbachs of Bavaria held the archiepiscopal see until 1761. French troops put an end to the free city."
+  },
+  "evolucion": [
+   {
+    "anio": 1297,
+    "texto": "Los vecinos vencen al arzobispo, y Colonia queda como ciudad libre.",
+    "text": "The citizens defeat the archbishop, and Cologne becomes a free city."
+   },
+   {
+    "anio": 1396,
+    "texto": "Los gremios toman el gobierno y aprueban una nueva constitución.",
+    "text": "The guilds take over the government and approve a new constitution."
+   },
+   {
+    "anio": 1474,
+    "texto": "La guerra contra el duque de Borgoña perjudica el comercio de la ciudad.",
+    "text": "The war against the duke of Burgundy harms the trade of the city."
+   },
+   {
+    "anio": 1794,
+    "texto": "El ejército de la Francia revolucionaria ocupa Colonia.",
+    "text": "The army of revolutionary France occupies Cologne."
+   },
+   {
+    "anio": 1814,
+    "texto": "La ciudad pasa a Prusia tras la retirada de los franceses.",
+    "text": "The city passes to Prussia after the withdrawal of the French."
+   }
+  ]
+ },
+ "Ciudad libre de Aquisgrán": {
+  "resumen": "Ciudad de aguas termales, llamada Aachen en alemán y Aix en francés. Carlomagno vivió y fue enterrado en ella. Los reyes de Alemania se coronaron en su capilla hasta 1531. Fue ciudad libre del Imperio, conoció duras luchas de religión y dio nombre a dos tratados de paz.",
+  "summary": "A city of hot springs, called Aachen in German and Aix in French. Charlemagne lived and was buried in it. The kings of Germany were crowned in its chapel until 1531. It was a free city of the Empire, saw harsh religious struggles and gave its name to two peace treaties.",
+  "historia": {
+   "origen": "Los romanos usaron las aguas de Aquisgrán, pero la ciudad debe su fama a los carolingios. Carlomagno construyó allí su palacio y su capilla. Otón III abrió su tumba en el año 1000, y Federico Barbarroja logró que se le venerase como santo.",
+   "gobierno": "El emperador Federico Barbarroja concedió en 1166 los privilegios que hicieron crecer la ciudad. Los reyes se coronaban en ella después de su elección. El último fue Fernando I, hermano de Carlos V, en 1531.",
+   "desenlace": "Los protestantes expulsaron a los magistrados católicos en 1580. Las tropas españolas los repusieron en 1614. Los franceses ocuparon la ciudad en 1792 y de nuevo desde 1794. Prusia la recibió en 1815."
+  },
+  "history": {
+   "origen": "The Romans used the waters of Aachen, but the city owes its fame to the Carolingians. Charlemagne built his palace and his chapel there. Otto III opened his tomb in the year 1000, and Frederick Barbarossa had him venerated as a saint.",
+   "gobierno": "Emperor Frederick Barbarossa granted in 1166 the privileges that made the city grow. The kings were crowned in it after their election. The last was Ferdinand I, brother of Charles V, in 1531.",
+   "desenlace": "The Protestants expelled the Catholic magistrates in 1580. Spanish troops restored them in 1614. The French occupied the city in 1792 and again from 1794. Prussia received it in 1815."
+  },
+  "evolucion": [
+   {
+    "anio": 1166,
+    "texto": "Federico Barbarroja concede los primeros grandes privilegios a la ciudad.",
+    "text": "Frederick Barbarossa grants the first great privileges to the city."
+   },
+   {
+    "anio": 1531,
+    "texto": "Fernando I es el último rey que recibe la corona en Aquisgrán.",
+    "text": "Ferdinand I is the last king to receive the crown in Aachen."
+   },
+   {
+    "anio": 1614,
+    "texto": "Las tropas españolas de Spinola devuelven el gobierno a los católicos.",
+    "text": "The Spanish troops of Spinola return the government to the Catholics."
+   },
+   {
+    "anio": 1668,
+    "texto": "Francia y España firman en Aquisgrán la paz que cierra la guerra de Devolución.",
+    "text": "France and Spain sign at Aachen the peace that ends the War of Devolution."
+   },
+   {
+    "anio": 1748,
+    "texto": "La paz de Aquisgrán termina la guerra de sucesión de Austria.",
+    "text": "The Peace of Aix-la-Chapelle ends the War of the Austrian Succession."
+   },
+   {
+    "anio": 1815,
+    "texto": "La ciudad pasa a Prusia después de veinte años de gobierno francés.",
+    "text": "The city passes to Prussia after twenty years of French rule."
+   }
+  ]
+ },
+ "Ciudad libre de Maguncia": {
+  "resumen": "Ciudad del Rin que compartía murallas con el arzobispo más importante de Alemania. Los vecinos consiguieron gobernarse solos en 1244. Encabezaron la liga de las ciudades del Rin en 1254. Las luchas internas la debilitaron, y el arzobispo volvió a dominarla por la fuerza en 1462.",
+  "summary": "A city on the Rhine that shared its walls with the most important archbishop in Germany. The citizens obtained self-government in 1244. They led the league of the Rhine cities in 1254. Internal struggles weakened it, and the archbishop again brought it under his rule by force in 1462.",
+  "historia": {
+   "origen": "Maguncia era la sede de un arzobispo desde el siglo VIII. Los mercaderes la hicieron próspera, y los prelados tuvieron que conceder libertades. La primera fue de comienzos del siglo XII, y la autonomía completa llegó en 1244.",
+   "gobierno": "La ciudad vivió su mejor momento en el siglo XIII, al frente de la liga del Rin. Las familias ricas y los gremios se enfrentaron después durante mucho tiempo. Las disputas por el gobierno acabaron por arruinarla.",
+   "desenlace": "Dos arzobispos rivales se disputaron la sede, y uno de ellos tomó la ciudad en 1462. Maguncia perdió sus libertades y fue la capital de un principado eclesiástico hasta la llegada de los franceses, en 1792."
+  },
+  "history": {
+   "origen": "Mainz was the seat of an archbishop from the 8th century. Merchants made it prosperous, and the prelates had to grant liberties. The first dated from the early 12th century, and full autonomy came in 1244.",
+   "gobierno": "The city enjoyed its best period in the 13th century, at the head of the Rhine league. The rich families and the guilds then clashed for a long time. The disputes over the government ended up ruining it.",
+   "desenlace": "Two rival archbishops disputed the see, and one of them took the city in 1462. Mainz lost its liberties and was the capital of an ecclesiastical principality until the arrival of the French in 1792."
+  },
+  "evolucion": [
+   {
+    "anio": 1118,
+    "texto": "El arzobispo concede los primeros derechos a los vecinos de Maguncia.",
+    "text": "The archbishop grants the first rights to the citizens of Mainz."
+   },
+   {
+    "anio": 1244,
+    "texto": "La ciudad consigue gobernarse con su propio consejo.",
+    "text": "The city obtains the right to govern itself with its own council."
+   },
+   {
+    "anio": 1254,
+    "texto": "Maguncia encabeza la liga de las ciudades del Rin, que protege el comercio.",
+    "text": "Mainz heads the league of the Rhine cities, which protects trade."
+   },
+   {
+    "anio": 1462,
+    "texto": "El arzobispo conquista Maguncia y suprime su autonomía.",
+    "text": "The archbishop conquers Mainz and abolishes its autonomy."
+   }
+  ]
+ },
+ "Ciudades libres de Espira y Worms": {
+  "conEnlace": [
+   "LUIS14FRA",
+   "CARLOS5"
+  ],
+  "resumen": "Dos ciudades vecinas del Rin, con catedrales románicas y una historia parecida. Las dos se enfrentaron a sus obispos para gobernarse solas. En ellas se celebraron dietas famosas: Lutero compareció en la de Worms de 1521. Las tropas de Luis XIV incendiaron las dos ciudades en 1689.",
+  "summary": "Two neighbouring cities on the Rhine, with Romanesque cathedrals and a similar history. Both stood up to their bishops to govern themselves. Famous diets were held in them: Luther appeared before that of Worms in 1521. The troops of Louis XIV burned both cities in 1689.",
+  "historia": {
+   "origen": "Los vecinos de Worms ayudaron al emperador Enrique IV contra los príncipes, y él les perdonó los impuestos de paso. Espira creció alrededor de la catedral donde están enterrados varios emperadores.",
+   "gobierno": "Worms tuvo un consejo desde finales del siglo XII. Espira fue ciudad libre en 1294, y los gremios se hicieron con su gobierno en 1350. El obispo de Worms solo reconoció la libertad de los vecinos en 1519.",
+   "desenlace": "El tribunal supremo del Imperio trabajó en Espira desde 1527 hasta 1689. Los franceses destruyeron entonces las dos ciudades. Volvieron con la Revolución y dominaron la orilla del Rin hasta la caída de Napoleón."
+  },
+  "history": {
+   "origen": "The citizens of Worms helped the emperor Henry IV against the princes, and he freed them from tolls. Speyer grew around the cathedral where several emperors are buried.",
+   "gobierno": "Worms had a council from the end of the 12th century. Speyer was a free city in 1294, and the guilds took over its government in 1350. The bishop of Worms recognised the freedom of the citizens only in 1519.",
+   "desenlace": "The supreme court of the Empire worked in Speyer from 1527 to 1689. The French then destroyed both cities. They returned with the Revolution and controlled the bank of the Rhine until the fall of Napoleon."
+  },
+  "evolucion": [
+   {
+    "anio": 1294,
+    "texto": "Espira vence a su obispo y queda como ciudad libre del Imperio.",
+    "text": "Speyer prevails over its bishop and becomes a free city of the Empire."
+   },
+   {
+    "anio": 1350,
+    "texto": "Los gremios se hacen cargo del gobierno de la ciudad de Espira.",
+    "text": "The guilds take charge of the government of the city of Speyer."
+   },
+   {
+    "anio": 1521,
+    "texto": "Lutero defiende sus ideas ante Carlos V en la dieta de Worms.",
+    "text": "Luther defends his ideas before Charles V at the diet of Worms."
+   },
+   {
+    "anio": 1527,
+    "texto": "El tribunal supremo del Imperio se instala en la ciudad de Espira.",
+    "text": "The supreme court of the Empire is installed in the city of Speyer."
+   },
+   {
+    "anio": 1689,
+    "texto": "Las tropas francesas incendian Espira y Worms durante la guerra del Palatinado.",
+    "text": "French troops burn Speyer and Worms during the war of the Palatinate."
+   }
+  ]
+ },
+ "Ciudad libre de Estrasburgo": {
+  "conEnlace": [
+   "LUIS14FRA"
+  ],
+  "resumen": "Ciudad de Alsacia, junto al Rin, que se liberó de su obispo en 1262. Se gobernó como una pequeña república dentro del Imperio. Aceptó la Reforma y acogió a muchos perseguidos. Luis XIV la ocupó en 1681, pero sus instituciones locales duraron hasta la Revolución francesa.",
+  "summary": "A city in Alsace, beside the Rhine, which freed itself from its bishop in 1262. It governed itself as a small republic within the Empire. It accepted the Reformation and welcomed many persecuted people. Louis XIV occupied it in 1681, but its local institutions lasted until the French Revolution.",
+  "historia": {
+   "origen": "El emperador Otón II entregó el gobierno de la ciudad al obispo en 982. Los vecinos recibieron sus primeras leyes en el siglo XII. Felipe de Suabia los puso en 1205 bajo la protección directa del Imperio.",
+   "gobierno": "La guerra de 1262 acabó con el poder del obispo. Los gremios se rebelaron y consiguieron un lugar en el gobierno con la reforma de 1334. La constitución tomó su forma definitiva en 1482 y duró tres siglos.",
+   "desenlace": "Estrasburgo fue refugio de protestantes franceses en el siglo XVI. Perdió fuerza durante la guerra de los Treinta Años. Francia la incorporó en 1681, y Alemania la tuvo entre 1871 y el final de la Primera Guerra Mundial."
+  },
+  "history": {
+   "origen": "Emperor Otto II handed the government of the city to the bishop in 982. The citizens received their first laws in the 12th century. Philip of Swabia placed them in 1205 under the direct protection of the Empire.",
+   "gobierno": "The war of 1262 ended the power of the bishop. The guilds rebelled and obtained a place in the government with the reform of 1334. The constitution took its final form in 1482 and lasted three centuries.",
+   "desenlace": "Strasbourg was a refuge for French Protestants in the 16th century. It lost strength during the Thirty Years' War. France annexed it in 1681, and Germany held it between 1871 and the end of the First World War."
+  },
+  "evolucion": [
+   {
+    "anio": 982,
+    "texto": "El emperador Otón II da al obispo el gobierno de la ciudad.",
+    "text": "Emperor Otto II gives the bishop the government of the city."
+   },
+   {
+    "anio": 1262,
+    "texto": "Los vecinos vencen al obispo y empiezan a gobernarse solos.",
+    "text": "The citizens defeat the bishop and begin to govern themselves."
+   },
+   {
+    "anio": 1334,
+    "texto": "Los gremios consiguen participar en el gobierno de Estrasburgo.",
+    "text": "The guilds obtain a share in the government of Strasbourg."
+   },
+   {
+    "anio": 1537,
+    "texto": "La ciudad funda la escuela que se convertirá en universidad en 1621.",
+    "text": "The city founds the school that will become a university in 1621."
+   },
+   {
+    "anio": 1681,
+    "texto": "Las tropas de Luis XIV ocupan Estrasburgo en tiempo de paz.",
+    "text": "The troops of Louis XIV occupy Strasbourg in peacetime."
+   }
+  ]
+ },
+ "Ciudad libre de Metz": {
+  "conEnlace": [
+   "ENRIQ2FRA"
+  ],
+  "resumen": "Ciudad de Lorena, a orillas del Mosela, que había sido capital de los reyes francos del este. Se liberó de sus obispos en el siglo XII y resistió a los duques de Lorena. Enrique II de Francia la ocupó por sorpresa en 1552, y la monarquía francesa hizo de ella una gran fortaleza.",
+  "summary": "A city in Lorraine, on the banks of the Moselle, which had been the capital of the eastern Frankish kings. It freed itself from its bishops in the 12th century and resisted the dukes of Lorraine. Henry II of France occupied it by surprise in 1552, and the French monarchy made it a great fortress.",
+  "historia": {
+   "origen": "Metz fue la capital de Austrasia. Sus obispos tuvieron después el poder de los condes. Los vecinos lograron hacia 1130 que se reconociera su comuna, y desde entonces la dirigieron unas pocas familias.",
+   "gobierno": "La ciudad hablaba francés y pertenecía al Imperio. Defendió su independencia en varias guerras contra los duques de Lorena durante los siglos XIV y XV. Una parte de los vecinos aceptó la Reforma en 1542.",
+   "desenlace": "El rey de Francia la ocupó en 1552 y la conservó en la paz de 1559. Tuvo un tribunal supremo desde 1633, y Vauban mejoró sus murallas. Alemania la ganó en 1871 y la devolvió después de la Primera Guerra Mundial."
+  },
+  "history": {
+   "origen": "Metz was the capital of Austrasia. Its bishops later held the power of the counts. Around 1130 the citizens had their commune recognised, and from then on a few families directed it.",
+   "gobierno": "The city spoke French and belonged to the Empire. It defended its independence in several wars against the dukes of Lorraine during the 14th and 15th centuries. Part of the citizens accepted the Reformation in 1542.",
+   "desenlace": "The king of France occupied it in 1552 and kept it in the peace of 1559. It had a supreme court from 1633, and Vauban improved its walls. Germany won it in 1871 and returned it after the First World War."
+  },
+  "evolucion": [
+   {
+    "anio": 1130,
+    "texto": "Los vecinos de Metz consiguen, hacia esa fecha, que se reconozca su comuna.",
+    "text": "Around this date, the citizens of Metz have their commune recognised."
+   },
+   {
+    "anio": 1552,
+    "texto": "Enrique II de Francia ocupa la ciudad por sorpresa.",
+    "text": "Henry II of France occupies the city by surprise."
+   },
+   {
+    "anio": 1559,
+    "texto": "El tratado de Cateau-Cambrésis deja Metz en manos de Francia.",
+    "text": "The Treaty of Cateau-Cambrésis leaves Metz in French hands."
+   },
+   {
+    "anio": 1633,
+    "texto": "El rey de Francia crea en la ciudad un tribunal supremo, el Parlamento de Metz.",
+    "text": "The king of France creates a supreme court in the city, the Parlement of Metz."
+   }
+  ]
+ },
+ "Ciudad libre de Besanzón": {
+  "conEnlace": [
+   "LUIS14FRA",
+   "FEL2ESP"
+  ],
+  "resumen": "Ciudad encerrada en una curva del río Doubs, en medio del condado de Borgoña. Se gobernó como una pequeña república del Imperio desde el siglo XIII. Los Habsburgo la protegieron, y pasó a la rama española. Luis XIV la conquistó, y Vauban la fortificó.",
+  "summary": "A city enclosed in a bend of the river Doubs, in the middle of the county of Burgundy. It governed itself as a small republic of the Empire from the 13th century. The Habsburgs protected it, and it passed to the Spanish branch. Louis XIV conquered it, and Vauban fortified it.",
+  "historia": {
+   "origen": "César ya destacó la fuerza natural del lugar cuando lo conquistó. Besanzón formó parte de los reinos de Borgoña y dependía de su arzobispo. En 1282 fue reconocida como una república sometida solo al emperador.",
+   "gobierno": "La ciudad estaba rodeada por el Franco Condado, pero no obedecía a sus condes. Los duques de Borgoña influyeron mucho en ella. Los Habsburgo ocuparon su lugar en 1493, y Felipe II de España los sucedió.",
+   "desenlace": "Francia la incorporó definitivamente con el tratado de Nimega, en 1678. Las obras de Vauban la convirtieron en una plaza fuerte de la frontera. Resistió a los ejércitos aliados en 1814 y a los prusianos en 1870."
+  },
+  "history": {
+   "origen": "Caesar already noted the natural strength of the place when he conquered it. Besançon was part of the kingdoms of Burgundy and depended on its archbishop. In 1282 it was recognised as a republic subject only to the emperor.",
+   "gobierno": "The city was surrounded by the Franche-Comté, but did not obey its counts. The dukes of Burgundy had much influence in it. The Habsburgs took their place in 1493, and Philip II of Spain succeeded them.",
+   "desenlace": "France annexed it for good with the Treaty of Nijmegen in 1678. The works of Vauban turned it into a stronghold of the frontier. It resisted the allied armies in 1814 and the Prussians in 1870."
+  },
+  "evolucion": [
+   {
+    "anio": 1282,
+    "texto": "Besanzón es reconocida como república dependiente del emperador.",
+    "text": "Besançon is recognised as a republic dependent on the emperor."
+   },
+   {
+    "anio": 1493,
+    "texto": "Los Habsburgo heredan la influencia de los duques de Borgoña en la ciudad.",
+    "text": "The Habsburgs inherit the influence of the dukes of Burgundy in the city."
+   },
+   {
+    "anio": 1554,
+    "texto": "Felipe II de España recibe de su padre la protección de la ciudad.",
+    "text": "Philip II of Spain receives the protection of the city from his father."
+   },
+   {
+    "anio": 1678,
+    "texto": "El tratado de Nimega entrega Besanzón a Francia.",
+    "text": "The Treaty of Nijmegen hands Besançon to France."
+   }
+  ]
+ },
+ "Ciudad imperial de Constanza": {
+  "conEnlace": [
+   "CARLOS5"
+  ],
+  "resumen": "Ciudad junto al lago del mismo nombre, sede del obispado más extenso de Alemania. Vivió del comercio de telas y fue ciudad imperial desde 1192. El concilio que acabó con el Cisma de Occidente se reunió en ella entre 1414 y 1418. Carlos V la castigó en 1548 y la entregó a Austria.",
+  "summary": "A city beside the lake of the same name, seat of the largest bishopric in Germany. It lived on the cloth trade and was an imperial city from 1192. The council that ended the Western Schism met in it between 1414 and 1418. Charles V punished it in 1548 and handed it to Austria.",
+  "historia": {
+   "origen": "Constanza nació de una fortaleza romana y tuvo obispo desde el siglo VI. El mercado de telas, abierto en el siglo X, la hizo crecer. Los emperadores la separaron del obispo y la tomaron bajo su protección.",
+   "gobierno": "El emperador Segismundo reunió allí un concilio para acabar con la división de la Iglesia. La asamblea depuso a un papa, aceptó la renuncia de otro y eligió a Martín V. También condenó a la hoguera a Juan Hus.",
+   "desenlace": "La ciudad echó a su obispo en 1527 y se unió a los protestantes. Tras la derrota de estos, quedó en manos de los Habsburgo y volvió a ser católica. En 1805 pasó a Baden."
+  },
+  "history": {
+   "origen": "Constance grew out of a Roman fortress and had a bishop from the 6th century. The cloth market, opened in the 10th century, made it grow. The emperors separated it from the bishop and took it under their protection.",
+   "gobierno": "Emperor Sigismund gathered a council there to end the division of the Church. The assembly deposed one pope, accepted the resignation of another and elected Martin V. It also condemned Jan Hus to the stake.",
+   "desenlace": "The city drove out its bishop in 1527 and joined the Protestants. After their defeat, it remained in the hands of the Habsburgs and became Catholic again. In 1805 it passed to Baden."
+  },
+  "evolucion": [
+   {
+    "anio": 1183,
+    "texto": "Federico Barbarroja firma en Constanza la paz con las ciudades de Lombardía.",
+    "text": "Frederick Barbarossa signs the peace with the cities of Lombardy in Constance."
+   },
+   {
+    "anio": 1192,
+    "texto": "Constanza se convierte en ciudad imperial, separada del obispo.",
+    "text": "Constance becomes an imperial city, separate from the bishop."
+   },
+   {
+    "anio": 1415,
+    "texto": "El concilio condena a Juan Hus, que muere en la hoguera.",
+    "text": "The council condemns Jan Hus, who dies at the stake."
+   },
+   {
+    "anio": 1417,
+    "texto": "El concilio elige a Martín V y termina el Cisma de Occidente.",
+    "text": "The council elects Martin V and ends the Western Schism."
+   },
+   {
+    "anio": 1548,
+    "texto": "Carlos V entrega la ciudad a su hermano Fernando.",
+    "text": "Charles V hands the city to his brother Ferdinand."
+   },
+   {
+    "anio": 1805,
+    "texto": "La paz de Presburgo asigna Constanza al Estado de Baden.",
+    "text": "The Peace of Pressburg assigns Constance to the state of Baden."
+   }
+  ]
+ },
+ "Ciudad imperial de Dortmund": {
+  "conEnlace": [
+   "FED2HOH"
+  ],
+  "resumen": "Ciudad de Westfalia en el camino que unía el Rin con Paderborn. Nació de una finca de los reyes y se enriqueció con el comercio desde el siglo XII. Sus leyes sirvieron de modelo a otras ciudades de la región. Fue ciudad imperial y decayó tras la guerra de los Treinta Años.",
+  "summary": "A city in Westphalia on the road that linked the Rhine with Paderborn. It grew out of a royal estate and became rich through trade from the 12th century. Its laws served as a model for other towns in the region. It was an imperial city and declined after the Thirty Years' War.",
+  "historia": {
+   "origen": "Los francos tenían aquí una finca real cuando Carlomagno conquistó Sajonia. Un documento de 899 da por primera vez el nombre del lugar. Los mercaderes se instalaron junto a la gran ruta que iba hacia el este.",
+   "gobierno": "El emperador Federico II concedió a los vecinos sus primeros privilegios en 1220. Los jueces de Dortmund resolvían pleitos de otras ciudades de Westfalia. La ciudad entró en la Hansa a finales del siglo XIII.",
+   "desenlace": "Dortmund completó sus derechos de ciudad imperial en 1504. La guerra de los Treinta Años la arruinó. Perdió su libertad en 1803, cuando pasó a la casa de Nassau, y en 1808 formó parte del gran ducado de Berg."
+  },
+  "history": {
+   "origen": "The Franks had a royal estate here when Charlemagne conquered Saxony. A document of 899 gives the name of the place for the first time. Merchants settled beside the great route that led to the east.",
+   "gobierno": "Emperor Frederick II granted the citizens their first privileges in 1220. The judges of Dortmund settled lawsuits from other towns of Westphalia. The city joined the Hanse at the end of the 13th century.",
+   "desenlace": "Dortmund completed its rights as an imperial city in 1504. The Thirty Years' War ruined it. It lost its freedom in 1803, when it passed to the house of Nassau, and in 1808 it became part of the grand duchy of Berg."
+  },
+  "evolucion": [
+   {
+    "anio": 899,
+    "texto": "Un documento menciona por primera vez el nombre de Dortmund.",
+    "text": "A document mentions the name of Dortmund for the first time."
+   },
+   {
+    "anio": 1220,
+    "texto": "El emperador Federico II concede privilegios a los vecinos.",
+    "text": "Emperor Frederick II grants privileges to the citizens."
+   },
+   {
+    "anio": 1298,
+    "texto": "La ciudad se une a la Hansa, la liga de las ciudades mercantiles.",
+    "text": "The city joins the Hanse, the league of trading cities."
+   },
+   {
+    "anio": 1504,
+    "texto": "Dortmund obtiene todos los derechos de una ciudad imperial.",
+    "text": "Dortmund obtains all the rights of an imperial city."
+   },
+   {
+    "anio": 1803,
+    "texto": "La casa de Nassau recibe la ciudad, que deja de ser libre.",
+    "text": "The house of Nassau receives the city, which ceases to be free."
+   }
+  ]
+ },
+ "Ciudad imperial de Heilbronn": {
+  "conEnlace": [
+   "CARLOS5"
+  ],
+  "resumen": "Ciudad del río Neckar, al norte de Suabia. Fue castillo real, propiedad del obispo de Würzburg y posesión de los Staufer antes de quedar libre. Entró en 1331 en la liga de las ciudades de Suabia. Los campesinos rebeldes se reunieron en ella en 1525, y los aliados de Suecia, en 1633.",
+  "summary": "A city on the river Neckar, in northern Swabia. It was a royal castle, property of the bishop of Würzburg and a possession of the Staufer before it became free. It joined the league of Swabian cities in 1331. The rebel peasants met in it in 1525, and the allies of Sweden in 1633.",
+  "historia": {
+   "origen": "Los francos tenían un castillo en Heilbronn en 741. Los obispos de Würzburg recibieron después el lugar, y los Staufer lo obtuvieron en 1225. Sus vecinos se gobernaron con la protección del emperador.",
+   "gobierno": "La ciudad se alió en 1331 con las demás de Suabia para defender sus libertades. En 1525 aceptó la Reforma y vio entrar a los campesinos sublevados, que discutieron allí un plan para reformar el Imperio.",
+   "desenlace": "Heilbronn luchó contra Carlos V al lado de los protestantes, y el emperador le impuso un fuerte pago. En 1633 el canciller sueco Oxenstierna reunió en ella a sus aliados alemanes para continuar la guerra."
+  },
+  "history": {
+   "origen": "The Franks had a castle at Heilbronn in 741. The bishops of Würzburg later received the place, and the Staufer obtained it in 1225. Its citizens governed themselves under the protection of the emperor.",
+   "gobierno": "The city allied itself in 1331 with the others of Swabia to defend its liberties. In 1525 it accepted the Reformation and saw the entry of the rebel peasants, who discussed there a plan to reform the Empire.",
+   "desenlace": "Heilbronn fought against Charles V on the Protestant side, and the emperor imposed a heavy payment on it. In 1633 the Swedish chancellor Oxenstierna gathered his German allies there to continue the war."
+  },
+  "evolucion": [
+   {
+    "anio": 741,
+    "texto": "Un documento menciona Heilbronn como castillo de los reyes francos.",
+    "text": "A document mentions Heilbronn as a castle of the Frankish kings."
+   },
+   {
+    "anio": 1225,
+    "texto": "El obispo de Würzburg cede el lugar a la familia de los Staufer.",
+    "text": "The bishop of Würzburg cedes the place to the Staufer family."
+   },
+   {
+    "anio": 1331,
+    "texto": "Heilbronn entra en la liga de las ciudades de Suabia.",
+    "text": "Heilbronn joins the league of the cities of Swabia."
+   },
+   {
+    "anio": 1525,
+    "texto": "Los campesinos rebeldes ocupan la ciudad y debaten la reforma del Imperio.",
+    "text": "The rebel peasants occupy the city and debate the reform of the Empire."
+   },
+   {
+    "anio": 1633,
+    "texto": "Suecia y sus aliados alemanes firman la liga de Heilbronn.",
+    "text": "Sweden and its German allies sign the League of Heilbronn."
+   }
+  ]
+ },
+ "Ciudad imperial de Colmar": {
+  "conEnlace": [
+   "LUIS14FRA",
+   "FED2HOH"
+  ],
+  "resumen": "Ciudad vinícola de Alsacia, entre los Vosgos y el Rin. Fue ciudad imperial desde 1226, y sus libertades sirvieron de modelo a otras de la región. En 1575 dio los mismos derechos a los protestantes que a los católicos. Luis XIV la ocupó un siglo después.",
+  "summary": "A wine city in Alsace, between the Vosges and the Rhine. It was an imperial city from 1226, and its liberties served as a model for others in the region. In 1575 it gave Protestants the same rights as Catholics. Louis XIV occupied it a century later.",
+  "historia": {
+   "origen": "Colmar creció junto a una antigua finca de los reyes francos. Se fortificó en 1220 y fue declarada ciudad imperial seis años después. Los Staufer y los Habsburgo se apoyaron en ella para dominar Alsacia.",
+   "gobierno": "Rodolfo de Habsburgo le concedió en 1278 una carta de derechos que imitaron las demás ciudades imperiales alsacianas. El consejo admitió el culto protestante en el siglo XVI sin expulsar a los católicos.",
+   "desenlace": "Las tropas de Francia la tomaron en 1673, durante la guerra contra Holanda. Alemania la recibió en 1871 con el resto de Alsacia, y volvió a Francia en noviembre de 1918."
+  },
+  "history": {
+   "origen": "Colmar grew beside an old estate of the Frankish kings. It was fortified in 1220 and declared an imperial city six years later. The Staufer and the Habsburgs relied on it to control Alsace.",
+   "gobierno": "Rudolf of Habsburg granted it in 1278 a charter of rights that the other imperial cities of Alsace imitated. The council admitted Protestant worship in the 16th century without expelling the Catholics.",
+   "desenlace": "The troops of France took it in 1673, during the war against Holland. Germany received it in 1871 with the rest of Alsace, and it returned to France in November 1918."
+  },
+  "evolucion": [
+   {
+    "anio": 1226,
+    "texto": "El emperador Federico II declara a Colmar ciudad imperial.",
+    "text": "Emperor Frederick II declares Colmar an imperial city."
+   },
+   {
+    "anio": 1278,
+    "texto": "El rey Rodolfo de Habsburgo concede a los vecinos una carta de derechos.",
+    "text": "King Rudolf of Habsburg grants the citizens a charter of rights."
+   },
+   {
+    "anio": 1575,
+    "texto": "La ciudad reconoce a los protestantes los mismos derechos que a los católicos.",
+    "text": "The city grants Protestants the same rights as Catholics."
+   },
+   {
+    "anio": 1673,
+    "texto": "El ejército de Luis XIV ocupa Colmar, que queda unida a Francia.",
+    "text": "The army of Louis XIV occupies Colmar, which is joined to France."
+   }
+  ]
+ },
+ "Ciudad imperial de Landau": {
+  "conEnlace": [
+   "LUIS14FRA"
+  ],
+  "resumen": "Ciudad pequeña del sur del Palatinado que tuvo una gran importancia militar. Perteneció a los condes de Leiningen y fue ciudad imperial desde 1290. Francia la recibió tras la paz de Westfalia, y Vauban la fortificó. Cambió de manos cuatro veces en la guerra de sucesión española.",
+  "summary": "A small city in the south of the Palatinate that had great military importance. It belonged to the counts of Leiningen and was an imperial city from 1290. France received it after the Peace of Westphalia, and Vauban fortified it. It changed hands four times in the War of the Spanish Succession.",
+  "historia": {
+   "origen": "Landau aparece en los documentos a mediados del siglo XIII. Los condes de Leiningen eran entonces sus señores. En 1290 quedó libre de ellos y empezó a depender directamente del Imperio.",
+   "gobierno": "Quedó unida a las ciudades de la Baja Alsacia en 1521, y al año siguiente aceptó la Reforma. Los ejércitos de la guerra de los Treinta Años la tomaron y la saquearon varias veces.",
+   "desenlace": "Luis XIV la convirtió en una fortaleza moderna. Los imperiales la conquistaron en 1702 y en 1704, y los franceses la recuperaron en 1703 y en 1713. Francia la conservó hasta 1815, cuando pasó a Baviera."
+  },
+  "history": {
+   "origen": "Landau appears in documents in the middle of the 13th century. The counts of Leiningen were then its lords. In 1290 it was freed from them and began to depend directly on the Empire.",
+   "gobierno": "It was joined to the cities of Lower Alsace in 1521, and the following year it accepted the Reformation. The armies of the Thirty Years' War took and sacked it several times.",
+   "desenlace": "Louis XIV turned it into a modern fortress. The imperial army conquered it in 1702 and in 1704, and the French recovered it in 1703 and in 1713. France kept it until 1815, when it passed to Bavaria."
+  },
+  "evolucion": [
+   {
+    "anio": 1274,
+    "texto": "Los condes de Leiningen aparecen como señores de Landau.",
+    "text": "The counts of Leiningen appear as lords of Landau."
+   },
+   {
+    "anio": 1290,
+    "texto": "Landau deja de tener señor y se convierte en ciudad del Imperio.",
+    "text": "Landau no longer has a lord and becomes a city of the Empire."
+   },
+   {
+    "anio": 1522,
+    "texto": "Los vecinos de la ciudad aceptan la Reforma protestante.",
+    "text": "The citizens of the city accept the Protestant Reformation."
+   },
+   {
+    "anio": 1702,
+    "texto": "El ejército imperial toma la fortaleza en la guerra de sucesión española.",
+    "text": "The imperial army takes the fortress in the War of the Spanish Succession."
+   },
+   {
+    "anio": 1713,
+    "texto": "Los franceses recuperan Landau y la conservan un siglo.",
+    "text": "The French recover Landau and keep it for a century."
+   }
+  ]
+ },
+ "Ciudad libre de Riga": {
+  "resumen": "Puerto alemán en la desembocadura del Dvina, en la actual Letonia. Fue la gran ciudad de Livonia y miembro de la Hansa. Quedó sola cuando desapareció la Livonia de los caballeros, en 1561, y conservó su libertad durante veinte años. Después pasó a Polonia, a Suecia y a Rusia.",
+  "summary": "A German port at the mouth of the Dvina, in present-day Latvia. It was the great city of Livonia and a member of the Hanse. It was left alone when the Livonia of the knights disappeared in 1561, and kept its freedom for twenty years. It then passed to Poland, Sweden and Russia.",
+  "historia": {
+   "origen": "Riga se fundó a comienzos del siglo XIII, durante la conquista cristiana de Livonia. Los mercaderes alemanes la hicieron próspera, y entró en la Hansa en 1282. El arzobispo y los caballeros se disputaron su dominio.",
+   "gobierno": "La Orden Teutónica sometió a los vecinos en 1330. La ciudad aceptó la Reforma en 1522. El Estado de los caballeros de Livonia se deshizo en 1561, pero Riga tardó en aceptar un nuevo soberano.",
+   "desenlace": "Los reyes de Polonia la gobernaron hasta que el rey de Suecia la conquistó en 1621. El ejército ruso la tomó en 1710. Fue uno de los grandes puertos del imperio de los zares y, desde 1918, la capital de Letonia."
+  },
+  "history": {
+   "origen": "Riga was founded in the early 13th century, during the Christian conquest of Livonia. German merchants made it prosperous, and it joined the Hanse in 1282. The archbishop and the knights disputed control of it.",
+   "gobierno": "The Teutonic Order subdued the citizens in 1330. The city accepted the Reformation in 1522. The state of the knights of Livonia dissolved in 1561, but Riga was slow to accept a new sovereign.",
+   "desenlace": "The kings of Poland ruled it until the king of Sweden conquered it in 1621. The Russian army took it in 1710. It was one of the great ports of the empire of the tsars and, from 1918, the capital of Latvia."
+  },
+  "evolucion": [
+   {
+    "anio": 1282,
+    "texto": "Riga entra en la Hansa, la liga de las ciudades mercantiles alemanas.",
+    "text": "Riga joins the Hanse, the league of German trading cities."
+   },
+   {
+    "anio": 1330,
+    "texto": "Los vecinos se rinden a la Orden Teutónica después de una larga guerra.",
+    "text": "The citizens surrender to the Teutonic Order after a long war."
+   },
+   {
+    "anio": 1522,
+    "texto": "La ciudad acepta las ideas de la Reforma protestante.",
+    "text": "The city accepts the ideas of the Protestant Reformation."
+   },
+   {
+    "anio": 1561,
+    "texto": "Desaparece la Livonia de los caballeros, y Riga queda sin señor.",
+    "text": "The Livonia of the knights disappears, and Riga is left without a lord."
+   },
+   {
+    "anio": 1621,
+    "texto": "El rey de Suecia, Gustavo II Adolfo, conquista la ciudad.",
+    "text": "The king of Sweden, Gustavus II Adolphus, conquers the city."
+   },
+   {
+    "anio": 1710,
+    "texto": "El ejército de Pedro I de Rusia toma Riga a los suecos.",
+    "text": "The army of Peter I of Russia takes Riga from the Swedes."
+   }
+  ]
+ },
+ "Basilea": {
+  "resumen": "Ciudad del Rin, en la esquina donde se juntan Suiza, Alsacia y Alemania. Los vecinos compraron poco a poco los derechos de su obispo. Un gran concilio la hizo famosa en el siglo XV, y desde 1460 tuvo universidad. Entró en la Confederación Suiza en 1501 y aceptó la Reforma en 1529.",
+  "summary": "A city on the Rhine, in the corner where Switzerland, Alsace and Germany meet. The citizens gradually bought the rights of their bishop. A great council made it famous in the 15th century, and it had a university from 1460. It joined the Swiss Confederation in 1501 and accepted the Reformation in 1529.",
+  "historia": {
+   "origen": "El obispo era el señor de la ciudad. Los gremios nacieron en el siglo XII y lograron en 1332 un lugar fijo en el consejo. La peste de 1349 y el terremoto de 1356 golpearon a Basilea, pero no frenaron a los vecinos.",
+   "gobierno": "El obispo, lleno de deudas, empeñó a la ciudad la aduana y la moneda, y después varios castillos. Los Habsburgo intentaron dominarla. Los gremios quedaron al frente del gobierno desde mediados del siglo XV.",
+   "desenlace": "El concilio reunido en 1431 atrajo a sabios de toda Europa. Los impresores hicieron de Basilea una capital del libro, y Erasmo de Róterdam vivió en ella. La ciudad fue el undécimo cantón de la Confederación."
+  },
+  "history": {
+   "origen": "The bishop was the lord of the city. The guilds arose in the 12th century and obtained a permanent place on the council in 1332. The plague of 1349 and the earthquake of 1356 struck Basel, but did not hold back the citizens.",
+   "gobierno": "The bishop, deep in debt, pawned the customs and the mint to the city, and later several castles. The Habsburgs tried to dominate it. The guilds were at the head of the government from the middle of the 15th century.",
+   "desenlace": "The council that met in 1431 attracted scholars from all over Europe. The printers made Basel a capital of the book, and Erasmus of Rotterdam lived in it. The city was the eleventh canton of the Confederation."
+  },
+  "evolucion": [
+   {
+    "anio": 1332,
+    "texto": "Los gremios obtienen una representación permanente en el consejo de la ciudad.",
+    "text": "The guilds obtain permanent representation on the city council."
+   },
+   {
+    "anio": 1356,
+    "texto": "Un gran terremoto destruye buena parte de la ciudad el 18 de noviembre.",
+    "text": "A great earthquake destroys much of the city on 18 November."
+   },
+   {
+    "anio": 1431,
+    "texto": "Comienza en Basilea un concilio que durará más de quince años.",
+    "text": "A council that will last more than fifteen years begins in Basel."
+   },
+   {
+    "anio": 1460,
+    "texto": "El papa Pío II autoriza la creación de la universidad.",
+    "text": "Pope Pius II authorises the creation of the university."
+   },
+   {
+    "anio": 1501,
+    "texto": "Basilea entra en la Confederación Suiza como undécimo cantón.",
+    "text": "Basel joins the Swiss Confederation as its eleventh canton."
+   },
+   {
+    "anio": 1529,
+    "texto": "El consejo de la ciudad adopta oficialmente la Reforma protestante.",
+    "text": "The city council officially adopts the Protestant Reformation."
+   }
+  ]
+ },
+ "Berna": {
+  "resumen": "Ciudad fundada en 1191 por el duque de Zähringen en una curva del río Aar. Fue la potencia militar de la Confederación Suiza. Conquistó Argovia a los Habsburgo y Vaud a los Saboya. Un pequeño grupo de familias la gobernó hasta que los franceses entraron en 1798.",
+  "summary": "A city founded in 1191 by the duke of Zähringen in a bend of the river Aare. It was the military power of the Swiss Confederation. It conquered Aargau from the Habsburgs and Vaud from the Savoys. A small group of families governed it until the French entered in 1798.",
+  "historia": {
+   "origen": "Berna quedó libre en 1218, cuando se extinguió la familia de su fundador. Los condes de Saboya la protegieron frente a los Habsburgo en el siglo XIII. A finales de ese siglo ya se gobernaba con plena autonomía.",
+   "gobierno": "La ciudad compró y conquistó tierras durante dos siglos. Se alió en 1353 con los cantones del bosque y ocupó Argovia en 1415. Dirigió la guerra contra Carlos el Temerario, duque de Borgoña.",
+   "desenlace": "Aceptó la Reforma en 1528 y arrebató Vaud a los Saboya en 1536. Reprimió la revuelta campesina de 1653. Perdió Vaud y Argovia con la invasión francesa. Desde 1848 es la sede del gobierno suizo."
+  },
+  "history": {
+   "origen": "Bern became free in 1218, when the family of its founder died out. The counts of Savoy protected it against the Habsburgs in the 13th century. By the end of that century it governed itself with full autonomy.",
+   "gobierno": "The city bought and conquered lands for two centuries. It allied itself in 1353 with the forest cantons and occupied Aargau in 1415. It led the war against Charles the Bold, duke of Burgundy.",
+   "desenlace": "It accepted the Reformation in 1528 and seized Vaud from the Savoys in 1536. It put down the peasant revolt of 1653. It lost Vaud and Aargau with the French invasion. Since 1848 it has been the seat of the Swiss government."
+  },
+  "evolucion": [
+   {
+    "anio": 1191,
+    "texto": "El duque Bertoldo V de Zähringen funda la ciudad de Berna.",
+    "text": "Duke Berthold V of Zähringen founds the city of Bern."
+   },
+   {
+    "anio": 1353,
+    "texto": "Berna se une a la alianza de los cantones confederados.",
+    "text": "Bern joins the alliance of the confederate cantons."
+   },
+   {
+    "anio": 1415,
+    "texto": "El ejército de Berna conquista Argovia a los Habsburgo.",
+    "text": "The army of Bern conquers Aargau from the Habsburgs."
+   },
+   {
+    "anio": 1528,
+    "texto": "El consejo de la ciudad adopta la Reforma protestante.",
+    "text": "The council of the city adopts the Protestant Reformation."
+   },
+   {
+    "anio": 1536,
+    "texto": "Berna toma a los Saboya el país de Vaud y la ciudad de Lausana.",
+    "text": "Bern takes the country of Vaud and the city of Lausanne from the Savoys."
+   },
+   {
+    "anio": 1798,
+    "texto": "Las tropas francesas ocupan Berna y acaban con el gobierno de las familias.",
+    "text": "French troops occupy Bern and end the government of the families."
+   }
+  ]
+ },
+ "Zúrich": {
+  "resumen": "Ciudad suiza de mercaderes y artesanos, a la salida de su lago. Entró en la Confederación en 1351. Los gremios compartieron el gobierno desde la revolución de 1336. La predicación de Zuinglio la convirtió en la primera ciudad reformada de Suiza, en 1525.",
+  "summary": "A Swiss city of merchants and craftsmen, at the outlet of its lake. It joined the Confederation in 1351. The guilds shared the government from the revolution of 1336. The preaching of Zwingli made it the first reformed city of Switzerland in 1525.",
+  "historia": {
+   "origen": "Zúrich creció entre dos grandes iglesias, el Grossmünster y la abadía del Fraumünster. Los duques de Zähringen la gobernaron en nombre del Imperio. En el siglo XIII los mercaderes ganaron terreno a la abadesa.",
+   "gobierno": "El caballero Rudolf Brun dirigió la revuelta de 1336 y gobernó como burgomaestre vitalicio. Los artesanos entraron en el consejo. Zúrich se alió con los cantones del bosque y compró después muchas tierras.",
+   "desenlace": "La disputa por la herencia de Toggenburgo la enfrentó con Schwyz entre 1443 y 1450, y tuvo que renunciar a su alianza con Austria. Zuinglio murió en 1531 en la batalla de Kappel, contra los cantones católicos."
+  },
+  "history": {
+   "origen": "Zurich grew between two great churches, the Grossmünster and the abbey of Fraumünster. The dukes of Zähringen governed it in the name of the Empire. In the 13th century the merchants gained ground from the abbess.",
+   "gobierno": "The knight Rudolf Brun led the revolt of 1336 and governed as burgomaster for life. The craftsmen entered the council. Zurich allied itself with the forest cantons and later bought many lands.",
+   "desenlace": "The dispute over the inheritance of Toggenburg set it against Schwyz between 1443 and 1450, and it had to give up its alliance with Austria. Zwingli died in 1531 at the battle of Kappel, against the Catholic cantons."
+  },
+  "evolucion": [
+   {
+    "anio": 1336,
+    "texto": "Rudolf Brun dirige una revuelta que abre el gobierno a los gremios.",
+    "text": "Rudolf Brun leads a revolt that opens the government to the guilds."
+   },
+   {
+    "anio": 1351,
+    "texto": "Zúrich firma una alianza perpetua con los cantones del bosque.",
+    "text": "Zurich signs a perpetual alliance with the forest cantons."
+   },
+   {
+    "anio": 1450,
+    "texto": "La paz de Einsiedeln devuelve a Zúrich sus tierras tras la guerra con Schwyz.",
+    "text": "The peace of Einsiedeln returns to Zurich its lands after the war with Schwyz."
+   },
+   {
+    "anio": 1525,
+    "texto": "La ciudad adopta la Reforma que predica Ulrico Zuinglio.",
+    "text": "The city adopts the Reformation preached by Ulrich Zwingli."
+   },
+   {
+    "anio": 1531,
+    "texto": "Los cantones católicos vencen a Zúrich en Kappel, donde muere Zuinglio.",
+    "text": "The Catholic cantons defeat Zurich at Kappel, where Zwingli dies."
+   }
+  ]
+ },
+ "Lucerna": {
+  "resumen": "Ciudad suiza en la salida de su lago, sobre el camino del San Gotardo. Nació junto a un monasterio y perteneció a los Habsburgo desde 1291. Se alió con los cantones del bosque en 1332 y ganó su libertad en la guerra de Sempach. Fue la capital de los cantones católicos.",
+  "summary": "A Swiss city at the outlet of its lake, on the road to the St Gotthard. It grew beside a monastery and belonged to the Habsburgs from 1291. It allied itself with the forest cantons in 1332 and won its freedom in the war of Sempach. It was the capital of the Catholic cantons.",
+  "historia": {
+   "origen": "El monasterio de San Leodegario dependía de la abadía alsaciana de Murbach y era el señor de Lucerna. El paso del San Gotardo se abrió al comercio en el siglo XIII, y los mercaderes hicieron crecer la ciudad.",
+   "gobierno": "Los monjes vendieron sus derechos a los Habsburgo en 1291. Los vecinos temieron perder sus libertades y buscaron la ayuda de Uri, Schwyz y Unterwalden. La alianza de 1332 fue el primer paso hacia la independencia.",
+   "desenlace": "La victoria de los confederados en Sempach, en 1386, dejó sin poder a los Habsburgo. Lucerna siguió siendo católica en el siglo XVI. Formó parte de la Liga Borromea y de la oposición a Zúrich y Berna."
+  },
+  "history": {
+   "origen": "The monastery of St Leodegar depended on the Alsatian abbey of Murbach and was the lord of Lucerne. The St Gotthard pass was opened to trade in the 13th century, and the merchants made the city grow.",
+   "gobierno": "The monks sold their rights to the Habsburgs in 1291. The citizens feared for their liberties and sought the help of Uri, Schwyz and Unterwalden. The alliance of 1332 was the first step towards independence.",
+   "desenlace": "The victory of the confederates at Sempach in 1386 left the Habsburgs without power. Lucerne remained Catholic in the 16th century. It was part of the Borromean League and of the opposition to Zurich and Bern."
+  },
+  "evolucion": [
+   {
+    "anio": 1277,
+    "texto": "El rey Rodolfo de Habsburgo reconoce derechos a los vecinos de Lucerna.",
+    "text": "King Rudolf of Habsburg recognises rights of the citizens of Lucerne."
+   },
+   {
+    "anio": 1291,
+    "texto": "El monasterio de Murbach vende la ciudad a los Habsburgo.",
+    "text": "The monastery of Murbach sells the city to the Habsburgs."
+   },
+   {
+    "anio": 1332,
+    "texto": "Lucerna firma una alianza de defensa con Uri, Schwyz y Unterwalden.",
+    "text": "Lucerne signs a defensive alliance with Uri, Schwyz and Unterwalden."
+   },
+   {
+    "anio": 1386,
+    "texto": "Los confederados vencen a los Habsburgo en la batalla de Sempach.",
+    "text": "The confederates defeat the Habsburgs at the battle of Sempach."
+   },
+   {
+    "anio": 1586,
+    "texto": "Lucerna y otros cantones católicos forman la Liga Borromea.",
+    "text": "Lucerne and other Catholic cantons form the Borromean League."
+   }
+  ]
+ },
+ "Comunidad de Uri": {
+  "resumen": "Valle alpino al norte del San Gotardo, en el corazón de Suiza. Los campesinos administraban juntos los bosques y los pastos. La apertura del paso dio al valle un gran valor. Uri fue uno de los tres cantones que fundaron la Confederación en 1291.",
+  "summary": "An Alpine valley north of the St Gotthard, in the heart of Switzerland. The peasants managed the forests and pastures together. The opening of the pass gave the valley great value. Uri was one of the three cantons that founded the Confederation in 1291.",
+  "historia": {
+   "origen": "El rey Luis el Germánico dio el valle en 853 a la abadía del Fraumünster de Zúrich. La abadesa tenía allí administradores, y los campesinos nombraban a su propio jefe. Un juez del Imperio visitaba Altdorf dos veces al año.",
+   "gobierno": "Campesinos libres, siervos de la abadía y nobles pertenecían a la misma comunidad agrícola. Esa costumbre de decidir juntos preparó el gobierno del cantón. Los emperadores se interesaron por Uri cuando se abrió el San Gotardo.",
+   "desenlace": "Uri se alió con Schwyz y Unterwalden en 1291 y renovó el pacto en 1316. Luchó con ellos contra los Habsburgo. Los habitantes siguieron siendo católicos después de la Reforma, y Altdorf fue siempre la capital."
+  },
+  "history": {
+   "origen": "King Louis the German gave the valley in 853 to the abbey of Fraumünster in Zurich. The abbess had stewards there, and the peasants appointed their own head. A judge of the Empire visited Altdorf twice a year.",
+   "gobierno": "Free peasants, serfs of the abbey and nobles belonged to the same farming community. That habit of deciding together prepared the government of the canton. The emperors took an interest in Uri when the St Gotthard was opened.",
+   "desenlace": "Uri allied itself with Schwyz and Unterwalden in 1291 and renewed the pact in 1316. It fought with them against the Habsburgs. The inhabitants remained Catholic after the Reformation, and Altdorf was always the capital."
+  },
+  "evolucion": [
+   {
+    "anio": 732,
+    "texto": "Una crónica menciona por primera vez el nombre del valle de Uri.",
+    "text": "A chronicle mentions the name of the valley of Uri for the first time."
+   },
+   {
+    "anio": 853,
+    "texto": "El rey Luis el Germánico entrega Uri al Fraumünster de Zúrich.",
+    "text": "King Louis the German gives Uri to the Fraumünster of Zurich."
+   },
+   {
+    "anio": 1291,
+    "texto": "Uri, Schwyz y Unterwalden juran una alianza perpetua.",
+    "text": "Uri, Schwyz and Unterwalden swear a perpetual alliance."
+   },
+   {
+    "anio": 1316,
+    "texto": "Los tres valles renuevan su pacto en la localidad de Brunnen.",
+    "text": "The three valleys renew their pact in the town of Brunnen."
+   },
+   {
+    "anio": 1441,
+    "texto": "El duque de Milán entrega a Uri en prenda el valle de la Leventina.",
+    "text": "The duke of Milan hands Uri the Leventina valley in pledge."
+   }
+  ]
+ },
+ "Comunidad de Schwyz": {
+  "resumen": "Valle del centro de Suiza que dio nombre y bandera a todo el país. Sus habitantes defendieron sus derechos contra los Habsburgo. Schwyz fundó la Confederación con Uri y Unterwalden en 1291. Venció a Zúrich en la guerra del siglo XV y encabezó después a los cantones católicos.",
+  "summary": "A valley in central Switzerland that gave its name and flag to the whole country. Its inhabitants defended their rights against the Habsburgs. Schwyz founded the Confederation with Uri and Unterwalden in 1291. It defeated Zurich in the war of the 15th century and later led the Catholic cantons.",
+  "historia": {
+   "origen": "Los campesinos de Schwyz tuvieron que defender sus tierras desde el siglo X. Los Habsburgo eran sus protectores, y en el siglo XIII quisieron ser sus señores. El valle consiguió administrarse solo en 1273.",
+   "gobierno": "El pacto de 1291 unió a Schwyz con Uri y Unterwalden. Lucerna, Zúrich y Berna se sumaron en las décadas siguientes. Tras la victoria de Sempach, Schwyz extendió su influencia sobre los valles vecinos y sobre Einsiedeln.",
+   "desenlace": "La herencia de los condes de Toggenburgo provocó una guerra civil, y Schwyz venció a Zúrich en 1443. El cantón rechazó la Reforma y combatió en Kappel, donde murió Zuinglio. En 1586 entró en la Liga Borromea."
+  },
+  "history": {
+   "origen": "The peasants of Schwyz had to defend their lands from the 10th century. The Habsburgs were their protectors, and in the 13th century they wanted to be their lords. The valley obtained its own administration in 1273.",
+   "gobierno": "The pact of 1291 united Schwyz with Uri and Unterwalden. Lucerne, Zurich and Bern joined in the following decades. After the victory of Sempach, Schwyz extended its influence over the neighbouring valleys and over Einsiedeln.",
+   "desenlace": "The inheritance of the counts of Toggenburg caused a civil war, and Schwyz defeated Zurich in 1443. The canton rejected the Reformation and fought at Kappel, where Zwingli died. In 1586 it joined the Borromean League."
+  },
+  "evolucion": [
+   {
+    "anio": 1273,
+    "texto": "El valle de Schwyz consigue administrarse por sí mismo.",
+    "text": "The valley of Schwyz obtains the right to administer itself."
+   },
+   {
+    "anio": 1291,
+    "texto": "Schwyz firma con Uri y Unterwalden el pacto que funda la Confederación.",
+    "text": "Schwyz signs with Uri and Unterwalden the pact that founds the Confederation."
+   },
+   {
+    "anio": 1443,
+    "texto": "El ejército de Schwyz vence a los de Zúrich en la guerra de Toggenburgo.",
+    "text": "The army of Schwyz defeats that of Zurich in the war of Toggenburg."
+   },
+   {
+    "anio": 1531,
+    "texto": "Schwyz y los demás cantones católicos ganan la batalla de Kappel.",
+    "text": "Schwyz and the other Catholic cantons win the battle of Kappel."
+   },
+   {
+    "anio": 1586,
+    "texto": "El cantón se une a la Liga Borromea en defensa del catolicismo.",
+    "text": "The canton joins the Borromean League in defence of Catholicism."
+   }
+  ]
+ },
+ "Comunidad de Obwalden": {
+  "conEnlace": [
+   "FED2HOH"
+  ],
+  "resumen": "Uno de los dos valles de Unterwalden, en el centro de Suiza. El otro es Nidwalden. Los dos aparecían unidos ante los demás cantones, pero cada uno se gobernaba por su lado. Obwalden entró en la alianza de 1291 unos meses después que sus vecinos.",
+  "summary": "One of the two valleys of Unterwalden, in central Switzerland. The other is Nidwalden. The two appeared united before the other cantons, but each governed itself separately. Obwalden joined the alliance of 1291 a few months after its neighbours.",
+  "historia": {
+   "origen": "Señores y monasterios poseían la mayor parte de Unterwalden, aunque también había campesinos libres. Los condes de Lenzburgo tenían la autoridad, y los Habsburgo la heredaron en 1173. Los campesinos se resistieron a ellos.",
+   "gobierno": "El valle se levantó contra los Habsburgo entre 1239 y 1244, al lado del emperador Federico II. La muerte del rey Rodolfo, en 1291, permitió renovar la alianza con Uri y Schwyz. Nidwalden la firmó en agosto y Obwalden a finales de año.",
+   "desenlace": "Obwalden quería mandar más que Nidwalden, y los dos valles vivieron separados desde mediados del siglo XIV. El reparto de poderes de 1803 los puso en igualdad. Desde entonces son dos medios cantones."
+  },
+  "history": {
+   "origen": "Lords and monasteries owned most of Unterwalden, although there were also free peasants. The counts of Lenzburg held authority, and the Habsburgs inherited it in 1173. The peasants resisted them.",
+   "gobierno": "The valley rose against the Habsburgs between 1239 and 1244, on the side of the emperor Frederick II. The death of King Rudolf in 1291 allowed the alliance with Uri and Schwyz to be renewed. Nidwalden signed it in August and Obwalden at the end of the year.",
+   "desenlace": "Obwalden wanted more power than Nidwalden, and the two valleys lived separately from the middle of the 14th century. The settlement of 1803 made them equal. Since then they have been two half-cantons."
+  },
+  "evolucion": [
+   {
+    "anio": 1173,
+    "texto": "Los Habsburgo heredan los derechos de los condes de Lenzburgo en el valle.",
+    "text": "The Habsburgs inherit the rights of the counts of Lenzburg in the valley."
+   },
+   {
+    "anio": 1239,
+    "texto": "Los campesinos se levantan contra el conde de Habsburgo.",
+    "text": "The peasants rise against the count of Habsburg."
+   },
+   {
+    "anio": 1291,
+    "texto": "Obwalden entra a finales de año en la alianza de Uri, Schwyz y Nidwalden.",
+    "text": "At the end of the year Obwalden joins the alliance of Uri, Schwyz and Nidwalden."
+   },
+   {
+    "anio": 1803,
+    "texto": "El Acta de Mediación iguala los derechos de Obwalden y Nidwalden.",
+    "text": "The Act of Mediation gives Obwalden and Nidwalden equal rights."
+   }
+  ]
+ },
+ "Glaris": {
+  "resumen": "Valle alpino del este de Suiza, llamado Glarus en alemán. Pertenecía al monasterio de Säckingen, a orillas del Rin. Los Habsburgo quisieron dominarlo, y sus habitantes los derrotaron en Näfels en 1388. Católicos y protestantes compartieron el cantón desde el siglo XVI.",
+  "summary": "An Alpine valley in eastern Switzerland, called Glarus in German. It belonged to the monastery of Säckingen, on the banks of the Rhine. The Habsburgs wanted to dominate it, and its inhabitants defeated them at Näfels in 1388. Catholics and Protestants shared the canton from the 16th century.",
+  "historia": {
+   "origen": "Las monjas de Säckingen eran señoras del valle desde el siglo IX. Los Habsburgo protegían el monasterio y obtuvieron en 1288 el cargo de administradores. Desde entonces trataron de unir Glaris a sus dominios.",
+   "gobierno": "El valle buscó la ayuda de Schwyz y entró en la Confederación en 1352, aunque con menos derechos que los demás. La victoria de 1388 lo hizo libre. En 1395 compró al monasterio las rentas que aún le pagaba.",
+   "desenlace": "Los soldados de Glaris lucharon en las guerras de Milán. Zuinglio fue párroco allí entre 1506 y 1516. Muchos vecinos aceptaron sus ideas, y desde 1531 cada parte pudo conservar su religión."
+  },
+  "history": {
+   "origen": "The nuns of Säckingen were ladies of the valley from the 9th century. The Habsburgs protected the monastery and obtained in 1288 the office of stewards. From then on they tried to join Glarus to their dominions.",
+   "gobierno": "The valley sought the help of Schwyz and joined the Confederation in 1352, although with fewer rights than the others. The victory of 1388 made it free. In 1395 it bought from the monastery the rents it still paid.",
+   "desenlace": "The soldiers of Glarus fought in the wars of Milan. Zwingli was parish priest there between 1506 and 1516. Many people accepted his ideas, and from 1531 each side was able to keep its religion."
+  },
+  "evolucion": [
+   {
+    "anio": 1288,
+    "texto": "Los Habsburgo reciben la administración del valle de Glaris.",
+    "text": "The Habsburgs receive the administration of the valley of Glarus."
+   },
+   {
+    "anio": 1352,
+    "texto": "Glaris entra en la Confederación con menos derechos que los otros cantones.",
+    "text": "Glarus joins the Confederation with fewer rights than the other cantons."
+   },
+   {
+    "anio": 1388,
+    "texto": "Los hombres del valle vencen al ejército de los Habsburgo en Näfels.",
+    "text": "The men of the valley defeat the army of the Habsburgs at Näfels."
+   },
+   {
+    "anio": 1395,
+    "texto": "Los vecinos compran las rentas que debían al monasterio de Säckingen.",
+    "text": "The people buy out the rents they owed to the monastery of Säckingen."
+   },
+   {
+    "anio": 1506,
+    "texto": "Ulrico Zuinglio empieza a predicar como párroco de Glaris.",
+    "text": "Ulrich Zwingli begins to preach as parish priest of Glarus."
+   }
+  ]
+ },
+ "Friburgo suizo": {
+  "resumen": "Ciudad suiza entre las tierras de lengua alemana y las de lengua francesa. La fundó hacia 1160 un duque de Zähringen. Perteneció a los condes de Kyburg, a los Habsburgo y a los Saboya. Entró en la Confederación en 1481 y fue un bastión católico rodeado de protestantes.",
+  "summary": "A Swiss city between the German-speaking and the French-speaking lands. A duke of Zähringen founded it around 1160. It belonged to the counts of Kyburg, to the Habsburgs and to the Savoys. It joined the Confederation in 1481 and was a Catholic stronghold surrounded by Protestants.",
+  "historia": {
+   "origen": "El duque Bertoldo IV de Zähringen fundó la ciudad y le dio su primera carta. Su lugar entre Vaud y las tierras de Berna favoreció el comercio. En 1243 ya firmó una alianza con Berna.",
+   "gobierno": "Los condes de Kyburg la gobernaron desde 1218, y los Habsburgo desde 1277. En 1452 pasó a los Saboya. La guerra contra Carlos el Temerario, duque de Borgoña, le permitió librarse de ellos en 1477.",
+   "desenlace": "Friburgo entró en la Confederación al mismo tiempo que Soleura. No aceptó la Reforma, y eso la enfrentó con Berna. Se acercó después a la política de Francia. En 1847 luchó con los demás cantones católicos y fue derrotada."
+  },
+  "history": {
+   "origen": "Duke Berthold IV of Zähringen founded the city and gave it its first charter. Its position between Vaud and the lands of Bern favoured trade. In 1243 it already signed an alliance with Bern.",
+   "gobierno": "The counts of Kyburg ruled it from 1218, and the Habsburgs from 1277. In 1452 it passed to the Savoys. The war against Charles the Bold, duke of Burgundy, allowed it to free itself from them in 1477.",
+   "desenlace": "Fribourg joined the Confederation together with Solothurn. It did not accept the Reformation, and that set it against Bern. It later drew closer to the policy of France. In 1847 it fought with the other Catholic cantons and was defeated."
+  },
+  "evolucion": [
+   {
+    "anio": 1160,
+    "texto": "El duque Bertoldo IV de Zähringen funda la ciudad hacia esta fecha.",
+    "text": "Duke Berthold IV of Zähringen founds the city around this date."
+   },
+   {
+    "anio": 1277,
+    "texto": "Los Habsburgo adquieren Friburgo tras la extinción de los Kyburg.",
+    "text": "The Habsburgs acquire Fribourg after the extinction of the Kyburgs."
+   },
+   {
+    "anio": 1452,
+    "texto": "La ciudad deja a los Habsburgo y reconoce a los duques de Saboya.",
+    "text": "The city leaves the Habsburgs and recognises the dukes of Savoy."
+   },
+   {
+    "anio": 1477,
+    "texto": "Friburgo se libera de los Saboya tras la guerra contra Borgoña.",
+    "text": "Fribourg frees itself from the Savoys after the war against Burgundy."
+   },
+   {
+    "anio": 1481,
+    "texto": "La ciudad entra en la Confederación Suiza.",
+    "text": "The city joins the Swiss Confederation."
+   }
+  ]
+ },
+ "Friburgo de Brisgovia": {
+  "resumen": "Ciudad alemana al pie de la Selva Negra, fundada por los duques de Zähringen en 1120. Los condes de Friburgo la gobernaron hasta que los vecinos eligieron en 1368 la protección de Austria. Fue la capital de las tierras austríacas del Rin. Francia la tuvo desde 1679, y Baden desde 1806.",
+  "summary": "A German city at the foot of the Black Forest, founded by the dukes of Zähringen in 1120. The counts of Freiburg ruled it until the citizens chose the protection of Austria in 1368. It was the capital of the Austrian lands on the Rhine. France held it from 1679, and Baden from 1806.",
+  "historia": {
+   "origen": "Los duques de Zähringen le dieron unas leyes parecidas a las de Colonia. Los condes de Urach heredaron la ciudad en 1218, y una rama tomó el nombre de Friburgo. Los vecinos disfrutaron con ellos de una gran libertad.",
+   "gobierno": "La ciudad se puso en 1368 bajo el dominio de los Habsburgo. Prosperó como centro de la Austria Anterior, el conjunto de sus tierras occidentales. El duque Alberto VI de Austria fundó la universidad en 1457.",
+   "desenlace": "Las guerras del siglo XVII le hicieron mucho daño. Los franceses la ocuparon entre 1679 y 1713, casi sin interrupción. La perdió Austria en 1803, la recuperó poco después y la cedió a Baden en 1806."
+  },
+  "history": {
+   "origen": "The dukes of Zähringen gave it laws similar to those of Cologne. The counts of Urach inherited the city in 1218, and one branch took the name of Freiburg. The citizens enjoyed great freedom under them.",
+   "gobierno": "The city placed itself in 1368 under the rule of the Habsburgs. It prospered as the centre of Further Austria, the group of their western lands. Duke Albert VI of Austria founded the university in 1457.",
+   "desenlace": "The wars of the 17th century did it great harm. The French occupied it between 1679 and 1713, almost without interruption. Austria lost it in 1803, recovered it soon afterwards and ceded it to Baden in 1806."
+  },
+  "evolucion": [
+   {
+    "anio": 1120,
+    "texto": "Los duques de Zähringen fundan la ciudad y le dan sus leyes.",
+    "text": "The dukes of Zähringen found the city and give it its laws."
+   },
+   {
+    "anio": 1218,
+    "texto": "Los condes de Urach heredan la ciudad al extinguirse los Zähringen.",
+    "text": "The counts of Urach inherit the city when the Zähringen die out."
+   },
+   {
+    "anio": 1368,
+    "texto": "Los vecinos dejan a sus condes y se someten a los duques de Austria.",
+    "text": "The citizens leave their counts and submit to the dukes of Austria."
+   },
+   {
+    "anio": 1457,
+    "texto": "El duque Alberto VI de Austria funda la universidad de Friburgo.",
+    "text": "Duke Albert VI of Austria founds the University of Freiburg."
+   },
+   {
+    "anio": 1679,
+    "texto": "Friburgo pasa a manos de Francia durante más de treinta años.",
+    "text": "Freiburg passes into the hands of France for more than thirty years."
+   },
+   {
+    "anio": 1806,
+    "texto": "Austria pierde la ciudad, que se incorpora al gran ducado de Baden.",
+    "text": "Austria loses the city, which is incorporated into the grand duchy of Baden."
+   }
+  ]
+ },
+ "Soleura": {
+  "resumen": "Ciudad suiza a orillas del Aar, llamada Solothurn en alemán. Fue ciudad imperial después de los duques de Zähringen y siempre estuvo cerca de Berna. Resistió dos veces a los ejércitos de sus vecinos. Entró en la Confederación en 1481, siguió siendo católica y fue aliada de Francia.",
+  "summary": "A Swiss city on the banks of the Aare, called Solothurn in German. It was an imperial city after the dukes of Zähringen and was always close to Bern. It twice resisted the armies of its neighbours. It joined the Confederation in 1481, remained Catholic and was an ally of France.",
+  "historia": {
+   "origen": "Soleura tuvo un monasterio dedicado a san Urso y un palacio de los reyes de Borgoña. Entró en el Imperio en 1033. Los duques de Zähringen la dominaron hasta 1218, cuando se extinguió su familia.",
+   "gobierno": "La ciudad se alió entonces con Berna. Rechazó al duque de Austria en 1318 y al conde de Kyburg en 1382. Compró y conquistó tierras hasta formar un territorio parecido al del cantón actual.",
+   "desenlace": "Los soldados de Soleura ayudaron al papa Julio II a echar a los franceses de Milán. La mayoría siguió siendo católica. Un grupo de familias tuvo todo el poder hasta la llegada de los franceses, en 1798."
+  },
+  "history": {
+   "origen": "Solothurn had a monastery dedicated to St Ursus and a palace of the kings of Burgundy. It entered the Empire in 1033. The dukes of Zähringen controlled it until 1218, when their family died out.",
+   "gobierno": "The city then allied itself with Bern. It drove back the duke of Austria in 1318 and the count of Kyburg in 1382. It bought and conquered lands until it formed a territory similar to that of the present canton.",
+   "desenlace": "The soldiers of Solothurn helped Pope Julius II to drive the French out of Milan. The majority remained Catholic. A group of families held all the power until the arrival of the French in 1798."
+  },
+  "evolucion": [
+   {
+    "anio": 1033,
+    "texto": "Soleura entra en el Imperio con el resto del antiguo reino de Borgoña.",
+    "text": "Solothurn enters the Empire with the rest of the old kingdom of Burgundy."
+   },
+   {
+    "anio": 1318,
+    "texto": "La ciudad resiste el ataque del duque de Austria y conserva su libertad.",
+    "text": "The city withstands the attack of the duke of Austria and keeps its freedom."
+   },
+   {
+    "anio": 1382,
+    "texto": "Los vecinos rechazan el ataque del conde de Kyburg contra la ciudad.",
+    "text": "The citizens drive back the count of Kyburg's attack on the city."
+   },
+   {
+    "anio": 1481,
+    "texto": "Soleura entra en la Confederación Suiza al mismo tiempo que Friburgo.",
+    "text": "Solothurn joins the Swiss Confederation at the same time as Fribourg."
+   },
+   {
+    "anio": 1586,
+    "texto": "La ciudad se une a la Liga Borromea, pero mantiene la amistad con Francia.",
+    "text": "The city joins the Borromean League, but keeps its friendship with France."
+   }
+  ]
+ },
+ "Schaffhausen": {
+  "resumen": "Ciudad suiza en la orilla norte del Rin, junto a las grandes cataratas. Creció al lado de un monasterio fundado en 1049. Los Habsburgo la tuvieron empeñada casi un siglo. Volvió a ser libre en 1415 y entró en la Confederación en 1501. Aceptó la Reforma de Zuinglio en 1527.",
+  "summary": "A Swiss city on the north bank of the Rhine, beside the great falls. It grew next to a monastery founded in 1049. The Habsburgs held it in pledge for almost a century. It became free again in 1415 and joined the Confederation in 1501, and it accepted the Reformation of Zwingli in 1527.",
+  "historia": {
+   "origen": "La ciudad nació como mercado en el siglo XI. Pertenecía a los condes de Nellenburg. En 1049 se fundó el monasterio de Allerheiligen, y la ciudad pasó a sus monjes en 1080.",
+   "gobierno": "Schaffhausen volvió a depender del Imperio en el siglo XII. Los Habsburgo la dominaron desde 1330 hasta 1415. Los artesanos lucharon contra los nobles y lograron en 1411 una constitución basada en los gremios.",
+   "desenlace": "El peligro de que volvieran los Habsburgo la llevó a aliarse con los cantones suizos en 1454. Fue miembro pleno de la Confederación en 1501. La constitución de los gremios duró hasta 1798."
+  },
+  "history": {
+   "origen": "The city began as a market in the 11th century. It belonged to the counts of Nellenburg. The monastery of Allerheiligen was founded in 1049, and the city passed to its monks in 1080.",
+   "gobierno": "Schaffhausen again depended on the Empire in the 12th century. The Habsburgs controlled it from 1330 to 1415. The craftsmen fought against the nobles and obtained in 1411 a constitution based on the guilds.",
+   "desenlace": "The danger that the Habsburgs might return led it to ally itself with the Swiss cantons in 1454. It was a full member of the Confederation in 1501. The guild constitution lasted until 1798."
+  },
+  "evolucion": [
+   {
+    "anio": 1049,
+    "texto": "Se funda el monasterio de Allerheiligen junto al mercado de la ciudad.",
+    "text": "The monastery of Allerheiligen is founded beside the market of the city."
+   },
+   {
+    "anio": 1330,
+    "texto": "Schaffhausen pasa al dominio de los Habsburgo.",
+    "text": "Schaffhausen passes under the rule of the Habsburgs."
+   },
+   {
+    "anio": 1411,
+    "texto": "Los gremios consiguen una constitución que les da el gobierno.",
+    "text": "The guilds obtain a constitution that gives them the government."
+   },
+   {
+    "anio": 1415,
+    "texto": "La ciudad se libera de los Habsburgo y vuelve a depender del Imperio.",
+    "text": "The city frees itself from the Habsburgs and depends on the Empire again."
+   },
+   {
+    "anio": 1501,
+    "texto": "Schaffhausen entra como miembro pleno en la Confederación.",
+    "text": "Schaffhausen joins the Confederation as a full member."
+   }
+  ]
+ },
+ "Ciudad de San Galo": {
+  "resumen": "Ciudad del este de Suiza que creció alrededor de una abadía muy antigua. Los vecinos lucharon durante siglos para no obedecer al abad. Compraron su independencia en 1457. La ciudad aceptó la Reforma, mientras la abadía de dentro de sus murallas seguía siendo católica.",
+  "summary": "A city in eastern Switzerland that grew around a very old abbey. The citizens fought for centuries so as not to obey the abbot. They secured their independence in 1457. The city accepted the Reformation, while the abbey within its walls remained Catholic.",
+  "historia": {
+   "origen": "El lugar nació junto al monasterio de San Galo. Fue reconocido como ciudad en 1228 y recibió en 1291 su primera carta de libertades. El abad seguía siendo el señor de los vecinos.",
+   "gobierno": "Los dos bandos se enfrentaron abiertamente en los siglos XIV y XV. La paz de 1457 separó a la ciudad de la abadía. Tres años antes, los vecinos se habían aliado con varios cantones suizos.",
+   "desenlace": "El abad quiso trasladar el monasterio a Rorschach, y la ciudad lo impidió por la fuerza en 1489. Los cantones ayudaron al abad. San Galo fue la capital de un cantón nuevo desde 1803."
+  },
+  "history": {
+   "origen": "The place grew up beside the monastery of St Gall. It was recognised as a city in 1228 and received its first charter of liberties in 1291. The abbot was still the lord of the citizens.",
+   "gobierno": "The two sides clashed openly in the 14th and 15th centuries. The peace of 1457 separated the city from the abbey. Three years earlier, the citizens had allied themselves with several Swiss cantons.",
+   "desenlace": "The abbot wanted to move the monastery to Rorschach, and the city prevented it by force in 1489. The cantons helped the abbot. St Gallen was the capital of a new canton from 1803."
+  },
+  "evolucion": [
+   {
+    "anio": 1228,
+    "texto": "San Galo es reconocida como ciudad, distinta del monasterio.",
+    "text": "St Gallen is recognised as a city, distinct from the monastery."
+   },
+   {
+    "anio": 1291,
+    "texto": "Los vecinos obtienen su primera carta de libertades.",
+    "text": "The citizens obtain their first charter of liberties."
+   },
+   {
+    "anio": 1454,
+    "texto": "La ciudad se alía con varios cantones de la Confederación.",
+    "text": "The city allies itself with several cantons of the Confederation."
+   },
+   {
+    "anio": 1457,
+    "texto": "Un acuerdo de paz separa a la ciudad del dominio del abad.",
+    "text": "A peace agreement separates the city from the rule of the abbot."
+   },
+   {
+    "anio": 1489,
+    "texto": "Los vecinos impiden por la fuerza el traslado del monasterio a Rorschach.",
+    "text": "The citizens prevent by force the moving of the monastery to Rorschach."
+   },
+   {
+    "anio": 1803,
+    "texto": "San Galo se convierte en la capital de un nuevo cantón suizo.",
+    "text": "St Gallen becomes the capital of a new Swiss canton."
+   }
+  ]
+ },
+ "Abadía principesca de San Galo": {
+  "resumen": "Monasterio del este de Suiza, famoso por su biblioteca. Nació en el siglo VII en el lugar donde vivió el monje irlandés Galo. Sus abades fueron príncipes del Imperio desde comienzos del siglo XIII y aliados de los cantones suizos. El principado desapareció entre 1798 y 1805.",
+  "summary": "A monastery in eastern Switzerland, famous for its library. It arose in the 7th century on the spot where the Irish monk Gallus had lived. Its abbots were princes of the Empire from the early 13th century and allies of the Swiss cantons. The principality disappeared between 1798 and 1805.",
+  "historia": {
+   "origen": "San Otmar reconstruyó el monasterio hacia 720. La abadía dependió del obispo de Constanza hasta que los reyes francos la tomaron bajo su protección en 818. Desde entonces, los monjes administraron muchas tierras.",
+   "gobierno": "El abad recibió el rango de príncipe después de 1206. Se alió con cuatro cantones suizos en 1451 y compró el condado de Toggenburgo en 1468. Los vecinos de San Galo consiguieron mientras tanto separarse de él.",
+   "desenlace": "La abadía siguió siendo católica junto a una ciudad protestante. Los franceses suprimieron el principado en 1798. Volvió por poco tiempo, y el nuevo cantón de San Galo cerró el monasterio en 1805."
+  },
+  "history": {
+   "origen": "St Otmar rebuilt the monastery around 720. The abbey depended on the bishop of Constance until the Frankish kings took it under their protection in 818. From then on, the monks administered many lands.",
+   "gobierno": "The abbot received the rank of prince after 1206. He allied himself with four Swiss cantons in 1451 and bought the county of Toggenburg in 1468. Meanwhile the citizens of St Gallen managed to separate from him.",
+   "desenlace": "The abbey remained Catholic beside a Protestant city. The French abolished the principality in 1798. It returned for a short time, and the new canton of St Gallen closed the monastery in 1805."
+  },
+  "evolucion": [
+   {
+    "anio": 818,
+    "texto": "El monasterio pasa a la protección directa de los reyes francos.",
+    "text": "The monastery passes to the direct protection of the Frankish kings."
+   },
+   {
+    "anio": 1206,
+    "texto": "El abad de San Galo recibe por estos años el rango de príncipe del Imperio.",
+    "text": "Around these years the abbot of St Gall receives the rank of prince of the Empire."
+   },
+   {
+    "anio": 1451,
+    "texto": "La abadía se alía con los cantones de la Confederación Suiza.",
+    "text": "The abbey allies itself with the cantons of the Swiss Confederation."
+   },
+   {
+    "anio": 1468,
+    "texto": "El abad compra el condado de Toggenburgo y extiende sus dominios.",
+    "text": "The abbot buys the county of Toggenburg and extends his dominions."
+   },
+   {
+    "anio": 1798,
+    "texto": "La invasión francesa suprime el principado y el monasterio.",
+    "text": "The French invasion abolishes the principality and the monastery."
+   },
+   {
+    "anio": 1805,
+    "texto": "El cantón de San Galo decide cerrar la abadía para siempre.",
+    "text": "The canton of St Gallen decides to close the abbey for ever."
+   }
+  ]
+ },
+ "República de Mulhouse": {
+  "resumen": "Pequeña república del sur de Alsacia, aliada de los suizos. Fue ciudad imperial desde 1273. Se unió a los cantones en 1515 para defenderse de los Habsburgo. Las fábricas de algodón la hicieron rica en el siglo XVIII. Sus vecinos decidieron unirse a Francia después de la Revolución.",
+  "summary": "A small republic in southern Alsace, allied with the Swiss. It was an imperial city from 1273. It joined the cantons in 1515 for protection against the Habsburgs. Cotton factories made it rich in the 18th century. After the Revolution, its citizens decided of their own accord to join France.",
+  "historia": {
+   "origen": "Mulhouse perteneció a un monasterio de Estrasburgo y al obispo de esa ciudad. Rodolfo de Habsburgo la conquistó en 1261 y, cuando fue rey, la declaró ciudad imperial. Sus libertades se escribieron en 1293.",
+   "gobierno": "Los nobles y los artesanos se disputaron el gobierno durante mucho tiempo. La ciudad se alió en 1466 con Berna y Soleura, y en 1515 con todos los cantones suizos. Adoptó la Reforma en 1528.",
+   "desenlace": "La paz de Westfalia la reconoció como parte de la Confederación en 1648. La primera fábrica de telas de algodón abrió en 1746. Mulhouse se unió por su propia voluntad a la Francia revolucionaria."
+  },
+  "history": {
+   "origen": "Mulhouse belonged to a monastery of Strasbourg and to the bishop of that city. Rudolf of Habsburg conquered it in 1261 and, when he was king, declared it an imperial city. Its liberties were written down in 1293.",
+   "gobierno": "The nobles and the craftsmen disputed the government for a long time. The city allied itself in 1466 with Bern and Solothurn, and in 1515 with all the Swiss cantons. It adopted the Reformation in 1528.",
+   "desenlace": "The Peace of Westphalia recognised it as part of the Confederation in 1648. The first cotton cloth factory opened in 1746. Mulhouse joined revolutionary France of its own free will."
+  },
+  "evolucion": [
+   {
+    "anio": 1273,
+    "texto": "Rodolfo de Habsburgo declara a Mulhouse ciudad imperial.",
+    "text": "Rudolf of Habsburg declares Mulhouse an imperial city."
+   },
+   {
+    "anio": 1293,
+    "texto": "El rey Adolfo de Nassau concede a los vecinos una carta de libertades.",
+    "text": "King Adolf of Nassau grants the citizens a charter of liberties."
+   },
+   {
+    "anio": 1466,
+    "texto": "La ciudad firma una alianza con Berna y Soleura para defenderse.",
+    "text": "The city signs an alliance with Bern and Solothurn for its defence."
+   },
+   {
+    "anio": 1515,
+    "texto": "Mulhouse se alía con los trece cantones de la Confederación.",
+    "text": "Mulhouse allies itself with the thirteen cantons of the Confederation."
+   },
+   {
+    "anio": 1528,
+    "texto": "Los vecinos adoptan oficialmente la Reforma protestante.",
+    "text": "The citizens officially adopt the Protestant Reformation."
+   },
+   {
+    "anio": 1746,
+    "texto": "Se abre en la ciudad la primera fábrica de tejidos de algodón.",
+    "text": "The first cotton cloth factory opens in the city."
+   }
+  ]
+ },
+ "Principado episcopal de Coira": {
+  "resumen": "Principado de los obispos de Coira, en los Alpes del este de Suiza. Los obispos dominaron durante siglos los pasos hacia Italia. Fueron príncipes del Imperio desde 1170. Sus propios súbditos se unieron en 1367 para vigilarlos, y la Reforma les quitó casi todo el poder en 1526.",
+  "summary": "The principality of the bishops of Chur, in the Alps of eastern Switzerland. The bishops controlled the passes to Italy for centuries. They were princes of the Empire from 1170. Their own subjects united in 1367 to keep watch on them, and the Reformation took almost all their power in 1526.",
+  "historia": {
+   "origen": "Coira tenía obispo en el año 450. Una misma familia dio durante mucho tiempo los obispos y los gobernadores del país. Los emperadores Otones, en el siglo X, le regalaron tierras, castillos y la propia ciudad.",
+   "gobierno": "Los vecinos de Coira disputaron los derechos del obispo desde 1299. El emperador les permitió en 1464 tener burgomaestre y consejo. Los súbditos formaron la Liga de la Casa de Dios para que el obispo no decidiera sin su consentimiento.",
+   "desenlace": "Los artículos de Ilanz, aprobados en 1524 y 1526, acabaron con el poder del obispo sobre los municipios. Conservó el título de príncipe y el derecho a acuñar moneda. Los franceses pusieron fin a lo que quedaba en 1798."
+  },
+  "history": {
+   "origen": "Chur had a bishop in the year 450. For a long time a single family provided the bishops and the governors of the country. The Ottonian emperors, in the 10th century, gave it lands, castles and the city itself.",
+   "gobierno": "The citizens of Chur contested the rights of the bishop from 1299. The emperor allowed them in 1464 to have a burgomaster and a council. The subjects formed the League of God's House so that the bishop would not decide without their consent.",
+   "desenlace": "The Articles of Ilanz, approved in 1524 and 1526, ended the bishop's power over the municipalities. He kept the title of prince and the right to mint coins. The French put an end to what remained in 1798."
+  },
+  "evolucion": [
+   {
+    "anio": 1170,
+    "texto": "El obispo de Coira recibe el rango de príncipe del Imperio.",
+    "text": "The bishop of Chur receives the rank of prince of the Empire."
+   },
+   {
+    "anio": 1367,
+    "texto": "Los súbditos del obispo se unen en la Liga de la Casa de Dios.",
+    "text": "The bishop's subjects unite in the League of God's House."
+   },
+   {
+    "anio": 1464,
+    "texto": "El emperador permite a la ciudad elegir burgomaestre y consejo.",
+    "text": "The emperor allows the city to choose a burgomaster and a council."
+   },
+   {
+    "anio": 1526,
+    "texto": "Los artículos de Ilanz quitan al obispo su poder sobre los municipios.",
+    "text": "The Articles of Ilanz take away the bishop's power over the municipalities."
+   },
+   {
+    "anio": 1798,
+    "texto": "El obispo pierde los últimos derechos de su antiguo principado.",
+    "text": "The bishop loses the last rights of his former principality."
+   }
+  ]
+ },
+ "Liga de la Casa de Dios": {
+  "conEnlace": [
+   "MAXIM1"
+  ],
+  "resumen": "Alianza de los valles y pueblos que dependían del obispo de Coira, en los actuales Grisones. Nació en 1367 para que el obispo no decidiera solo. Su nombre alude a la catedral. Fue una de las Tres Ligas que formaron un Estado propio en los Alpes, aliado de los suizos.",
+  "summary": "An alliance of the valleys and towns that depended on the bishop of Chur, in what is now Graubünden. It was born in 1367 so that the bishop would not decide alone. Its name alludes to the cathedral. It was one of the Three Leagues that formed a state of their own in the Alps, allied with the Swiss.",
+  "historia": {
+   "origen": "Los representantes de todas las comunidades del obispado se reunieron en 1367. Acordaron que ningún administrador del obispo tratara asuntos de gobierno sin su permiso. El burgomaestre de Coira fue el jefe de la liga.",
+   "gobierno": "La Liga de la Casa de Dios se acercó a sus dos vecinas durante el siglo XV. Las tres actuaron juntas en la guerra de 1499 contra el emperador Maximiliano. La victoria de Calven aseguró su independencia.",
+   "desenlace": "Los artículos de 1526 quitaron al obispo los derechos que le quedaban sobre los pueblos. La liga participó en el gobierno de la Valtelina. Se integró en el cantón de los Grisones a comienzos del siglo XIX."
+  },
+  "history": {
+   "origen": "The representatives of all the communities of the bishopric met in 1367. They agreed that no administrator of the bishop should deal with matters of government without their permission. The burgomaster of Chur was the head of the league.",
+   "gobierno": "The League of God's House drew closer to its two neighbours during the 15th century. The three acted together in the war of 1499 against the emperor Maximilian. The victory of Calven secured their independence.",
+   "desenlace": "The articles of 1526 took from the bishop the rights he still had over the villages. The league shared in the government of the Valtellina. It became part of the canton of Graubünden at the beginning of the 19th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1367,
+    "texto": "Los súbditos del obispo de Coira forman la liga para controlar su gobierno.",
+    "text": "The subjects of the bishop of Chur form the league to control his government."
+   },
+   {
+    "anio": 1499,
+    "texto": "La liga y sus aliados vencen al ejército imperial en la batalla de Calven.",
+    "text": "The league and its allies defeat the imperial army at the battle of Calven."
+   },
+   {
+    "anio": 1512,
+    "texto": "Las Tres Ligas conquistan la Valtelina, Bormio y Chiavenna.",
+    "text": "The Three Leagues conquer the Valtellina, Bormio and Chiavenna."
+   },
+   {
+    "anio": 1526,
+    "texto": "Los artículos de Ilanz ponen fin al señorío del obispo.",
+    "text": "The Articles of Ilanz put an end to the lordship of the bishop."
+   }
+  ]
+ },
+ "Liga Gris": {
+  "resumen": "Alianza de los valles del alto Rin alrededor de la abadía de Disentis. Se formó hacia 1370 y se confirmó en Truns en 1424. De su nombre viene el del cantón suizo de los Grisones. Se unió en el siglo XV con otras dos ligas vecinas para defenderse de los Habsburgo.",
+  "summary": "An alliance of the valleys of the upper Rhine around the abbey of Disentis. It was formed around 1370 and confirmed at Trun in 1424. The Swiss canton of Graubünden, or Grisons, takes its name from it. In the 15th century it united with two other neighbouring leagues for defence against the Habsburgs.",
+  "historia": {
+   "origen": "Los pueblos de lengua romanche que rodeaban la abadía de Disentis tenían muchas libertades. Hacia 1370 empezaron a unirse para mantener la paz. La alianza se juró de nuevo, y de forma perpetua, en 1424.",
+   "gobierno": "El conde de Sax-Misox entró también en la liga. Su valle, la Mesolcina, se incorporó en 1480, y otra vez en 1496 con Gian Giacomo Trivulzio. Era una tierra de lengua italiana y tuvo los mismos derechos que las demás.",
+   "desenlace": "La Liga Gris actuó con las otras dos como un solo Estado. Juntas derrotaron al emperador en 1499 y conquistaron la Valtelina en 1512. Todas entraron en Suiza como un único cantón a comienzos del siglo XIX."
+  },
+  "history": {
+   "origen": "The Romansh-speaking villages around the abbey of Disentis had many liberties. Around 1370 they began to unite to keep the peace. The alliance was sworn again, this time for ever, in 1424.",
+   "gobierno": "The count of Sax-Misox also entered the league. His valley, the Mesolcina, joined in 1480, and again in 1496 with Gian Giacomo Trivulzio. It was an Italian-speaking land and had the same rights as the others.",
+   "desenlace": "The Grey League acted with the other two as a single state. Together they defeated the emperor in 1499 and conquered the Valtellina in 1512. They all entered Switzerland as a single canton at the beginning of the 19th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1370,
+    "texto": "Los valles del alto Rin empiezan a formar la liga hacia esta fecha.",
+    "text": "The valleys of the upper Rhine begin to form the league around this date."
+   },
+   {
+    "anio": 1424,
+    "texto": "Los valles juran en Truns la alianza definitiva de la Liga Gris.",
+    "text": "The valleys swear at Trun the definitive alliance of the Grey League."
+   },
+   {
+    "anio": 1480,
+    "texto": "El valle italiano de la Mesolcina entra en la liga.",
+    "text": "The Italian valley of Mesolcina joins the league."
+   },
+   {
+    "anio": 1499,
+    "texto": "Las tres ligas de los Alpes vencen a las tropas de los Habsburgo en Calven.",
+    "text": "The three leagues of the Alps defeat the Habsburg troops at Calven."
+   }
+  ]
+ },
+ "Liga de las Diez Jurisdicciones": {
+  "resumen": "Alianza de diez comunidades del norte de los actuales Grisones, en los Alpes suizos. Habían pertenecido a los condes de Toggenburgo. Se unieron en 1436, cuando murió el último conde, para que nadie las separase. Fue la tercera y la más joven de las Tres Ligas.",
+  "summary": "An alliance of ten communities in the north of present-day Graubünden, in the Swiss Alps. They had belonged to the counts of Toggenburg. They united in 1436, when the last count died, so that no one should separate them. It was the third and the youngest of the Three Leagues.",
+  "historia": {
+   "origen": "El conde de Toggenburgo murió sin hijos en 1436. Sus herederos podían repartirse las tierras, y las comunidades decidieron jurar una alianza. Prometieron ayudarse y no aceptar que las dividieran.",
+   "gobierno": "La liga se acercó a la Liga Gris y a la de la Casa de Dios. Las tres tenían valles vecinos y los mismos enemigos. En la guerra de 1499 defendieron juntas sus montañas contra el emperador.",
+   "desenlace": "La victoria de Calven dejó a los Habsburgo casi sin poder en la región. La alianza de las tres ligas conquistó tierras en el lado italiano de los Alpes y duró hasta la época de Napoleón."
+  },
+  "history": {
+   "origen": "The count of Toggenburg died childless in 1436. His heirs might divide the lands, and the communities decided to swear an alliance. They promised to help one another and not to accept being divided.",
+   "gobierno": "The league drew closer to the Grey League and to the League of God's House. The three had neighbouring valleys and the same enemies. In the war of 1499 they defended their mountains together against the emperor.",
+   "desenlace": "The victory of Calven left the Habsburgs with almost no power in the region. The alliance of the three leagues conquered lands on the Italian side of the Alps and lasted until the time of Napoleon."
+  },
+  "evolucion": [
+   {
+    "anio": 1436,
+    "texto": "Las comunidades se unen tras la muerte del último conde de Toggenburgo.",
+    "text": "The communities unite after the death of the last count of Toggenburg."
+   },
+   {
+    "anio": 1499,
+    "texto": "La liga combate junto a sus vecinas en la guerra contra el emperador.",
+    "text": "The league fights beside its neighbours in the war against the emperor."
+   },
+   {
+    "anio": 1512,
+    "texto": "Las tres ligas ocupan la Valtelina y otros valles de Italia.",
+    "text": "The three leagues occupy the Valtellina and other valleys of Italy."
+   },
+   {
+    "anio": 1526,
+    "texto": "Los artículos de Ilanz fijan las reglas comunes de las tres ligas.",
+    "text": "The Articles of Ilanz set the common rules of the three leagues."
+   }
+  ]
+ },
+ "Tres Ligas": {
+  "conEnlace": [
+   "MAXIM1"
+  ],
+  "resumen": "Estado de los Alpes formado por la Liga Gris, la de la Casa de Dios y la de las Diez Jurisdicciones. Era una república de pueblos campesinos, aliada de los suizos. Conquistó la Valtelina en 1512 y la gobernó como tierra sometida. Hoy es el cantón suizo de los Grisones.",
+  "summary": "A state in the Alps formed by the Grey League, the League of God's House and the League of the Ten Jurisdictions. It was a republic of peasant villages, allied with the Swiss. It conquered the Valtellina in 1512 and ruled it as a subject land. Today it is the Swiss canton of Graubünden.",
+  "historia": {
+   "origen": "Las tres ligas nacieron entre 1367 y 1436. Se aliaron entre ellas y aparecieron ya en el siglo XV como un solo Estado. Controlaban varios pasos entre Alemania e Italia, y eso interesaba a todas las potencias.",
+   "gobierno": "El emperador Maximiliano quiso someterlas a las nuevas leyes del Imperio. Las ligas lo derrotaron en Calven, en 1499. La paz de Westfalia reconoció en 1648 la independencia que ya tenían de hecho.",
+   "desenlace": "La Valtelina, Bormio y Chiavenna no tuvieron los mismos derechos que sus conquistadores. Gian Giacomo Medici atacó a las ligas entre 1525 y 1531. La Reforma dividió después a los pueblos en dos religiones."
+  },
+  "history": {
+   "origen": "The three leagues were born between 1367 and 1436. They allied themselves with one another and appeared as a single state already in the 15th century. They controlled several passes between Germany and Italy, and that interested all the powers.",
+   "gobierno": "Emperor Maximilian wanted to subject them to the new laws of the Empire. The leagues defeated him at Calven in 1499. The Peace of Westphalia recognised in 1648 the independence they already had in practice.",
+   "desenlace": "The Valtellina, Bormio and Chiavenna did not have the same rights as their conquerors. Gian Giacomo Medici attacked the leagues between 1525 and 1531. The Reformation then divided the villages between two religions."
+  },
+  "evolucion": [
+   {
+    "anio": 1499,
+    "texto": "Las ligas vencen al ejército del emperador en la batalla de Calven.",
+    "text": "The leagues defeat the emperor's army at the battle of Calven."
+   },
+   {
+    "anio": 1512,
+    "texto": "Las Tres Ligas conquistan la Valtelina, Bormio y Chiavenna.",
+    "text": "The Three Leagues conquer the Valtellina, Bormio and Chiavenna."
+   },
+   {
+    "anio": 1516,
+    "texto": "Una paz perpetua con Francia confirma las conquistas en Italia.",
+    "text": "A perpetual peace with France confirms the conquests in Italy."
+   },
+   {
+    "anio": 1531,
+    "texto": "Termina la guerra contra Gian Giacomo Medici, señor del castillo de Musso.",
+    "text": "The war against Gian Giacomo Medici, lord of the castle of Musso, ends."
+   },
+   {
+    "anio": 1648,
+    "texto": "La paz de Westfalia reconoce que las ligas no dependen del Imperio.",
+    "text": "The Peace of Westphalia recognises that the leagues do not depend on the Empire."
+   }
+  ]
+ },
+ "Principado episcopal de Ginebra": {
+  "resumen": "Principado de los obispos de Ginebra, a la salida del lago Lemán. El obispo compartía el poder con unos vecinos cada vez más organizados. Los duques de Saboya quisieron dominar la ciudad y pusieron a sus parientes como obispos. Ginebra se liberó de todos en 1533 y se hizo protestante.",
+  "summary": "The principality of the bishops of Geneva, at the outlet of Lake Geneva. The bishop shared power with citizens who were more and more organised. The dukes of Savoy wanted to dominate the city and placed their relatives as bishops. Geneva freed itself from all of them in 1533 and became Protestant.",
+  "historia": {
+   "origen": "Los obispos obtuvieron de los emperadores el gobierno de la ciudad y lo defendieron de los condes de Ginebra. Los vecinos lograron que se reconociera su derecho a administrarse. Las ferias atraían a mercaderes de toda Europa.",
+   "gobierno": "El condado vecino pasó a Amadeo VIII de Saboya a comienzos del siglo XV. Los Saboya se apoderaron también del obispado y controlaron la ciudad desde 1470. Los vecinos buscaron entonces el apoyo de los suizos.",
+   "desenlace": "La alianza con Friburgo y Berna permitió suprimir el principado en 1533. Guillaume Farel predicó la Reforma, y Calvino organizó la nueva Iglesia desde 1541. Los obispos ya no pudieron volver."
+  },
+  "history": {
+   "origen": "The bishops obtained the government of the city from the emperors and defended it against the counts of Geneva. The citizens had their right to administer themselves recognised. The fairs attracted merchants from all over Europe.",
+   "gobierno": "The neighbouring county passed to Amadeus VIII of Savoy at the beginning of the 15th century. The Savoys also took over the bishopric and controlled the city from 1470. The citizens then sought the support of the Swiss.",
+   "desenlace": "The alliance with Fribourg and Bern made it possible to abolish the principality in 1533. Guillaume Farel preached the Reformation, and Calvin organised the new Church from 1541. The bishops were never able to return."
+  },
+  "evolucion": [
+   {
+    "anio": 1387,
+    "texto": "El obispo reconoce a los vecinos el derecho a gobernar la ciudad.",
+    "text": "The bishop recognises the citizens' right to govern the city."
+   },
+   {
+    "anio": 1401,
+    "texto": "Amadeo VIII de Saboya adquiere el condado que rodea la ciudad.",
+    "text": "Amadeus VIII of Savoy acquires the county that surrounds the city."
+   },
+   {
+    "anio": 1470,
+    "texto": "Los duques de Saboya controlan el gobierno de Ginebra a través de los obispos.",
+    "text": "The dukes of Savoy control the government of Geneva through the bishops."
+   },
+   {
+    "anio": 1533,
+    "texto": "Los vecinos suprimen el principado con la ayuda de Friburgo y de Berna.",
+    "text": "The citizens abolish the principality with the help of Fribourg and Bern."
+   },
+   {
+    "anio": 1536,
+    "texto": "Ginebra adopta oficialmente la Reforma protestante.",
+    "text": "Geneva officially adopts the Protestant Reformation."
+   }
+  ]
+ },
+ "Principado episcopal de Lausana": {
+  "resumen": "Principado de los obispos de Lausana, en el actual cantón suizo de Vaud. Los obispos levantaron una de las catedrales góticas más bellas del país. Los Saboya y los Habsburgo se disputaron la ciudad. Berna la conquistó en 1536, expulsó al obispo e impuso la Reforma.",
+  "summary": "The principality of the bishops of Lausanne, in the present Swiss canton of Vaud. The bishops built one of the finest Gothic cathedrals in the country. The Savoys and the Habsburgs disputed the city. Bern conquered it in 1536, drove out the bishop and imposed the Reformation.",
+  "historia": {
+   "origen": "Los habitantes de la Lousonna romana se refugiaron en las colinas y fundaron allí una ciudad nueva. Fue sede de un obispo en el siglo VI. El papa Gregorio X consagró la catedral en 1275, delante de Rodolfo de Habsburgo.",
+   "gobierno": "Los artesanos, apoyados por una parte de los nobles y del clero, lucharon contra el obispo. En 1368 obtuvieron unas leyes que reconocían sus libertades. El emperador Segismundo declaró libre a Lausana en 1434.",
+   "desenlace": "Berna acabó en 1536 con el poder del obispo y del duque de Saboya. Prohibió el culto católico y fundó una academia en 1537. Gobernó Lausana hasta finales del siglo XVIII."
+  },
+  "history": {
+   "origen": "The inhabitants of Roman Lousonna took refuge in the hills and founded a new city there. It was the seat of a bishop in the 6th century. Pope Gregory X consecrated the cathedral in 1275, before Rudolf of Habsburg.",
+   "gobierno": "The craftsmen, supported by part of the nobles and the clergy, fought against the bishop. In 1368 they obtained laws that recognised their liberties. Emperor Sigismund declared Lausanne free in 1434.",
+   "desenlace": "In 1536 Bern ended the power of the bishop and of the duke of Savoy. It banned Catholic worship and founded an academy. It ruled Lausanne until the end of the 18th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1275,
+    "texto": "El papa Gregorio X consagra la catedral en presencia del rey Rodolfo.",
+    "text": "Pope Gregory X consecrates the cathedral in the presence of King Rudolf."
+   },
+   {
+    "anio": 1368,
+    "texto": "El obispo reconoce las libertades de los vecinos en el Plaid général.",
+    "text": "The bishop recognises the liberties of the citizens in the Plaid général."
+   },
+   {
+    "anio": 1434,
+    "texto": "El emperador Segismundo declara a Lausana ciudad libre del Imperio.",
+    "text": "Emperor Sigismund declares Lausanne a free city of the Empire."
+   },
+   {
+    "anio": 1449,
+    "texto": "Se cierran en Lausana los últimos trabajos del concilio de Basilea.",
+    "text": "The last work of the Council of Basel is concluded in Lausanne."
+   },
+   {
+    "anio": 1536,
+    "texto": "Berna conquista la ciudad y pone fin al poder del obispo.",
+    "text": "Bern conquers the city and puts an end to the power of the bishop."
+   }
+  ]
+ },
+ "Principado episcopal de Sion": {
+  "resumen": "Principado de los obispos de Sion, en el valle suizo del Ródano. El último rey de Borgoña les dio en el siglo XI el gobierno del Valais. Resistieron a los Saboya durante dos siglos. Sus propios súbditos les quitaron el poder en 1634, aunque conservaron el título hasta 1798.",
+  "summary": "The principality of the bishops of Sion, in the Swiss valley of the Rhône. The last king of Burgundy gave them the government of the Valais in the 11th century. They resisted the Savoys for two centuries. Their own subjects took power from them in 1634, although they kept the title until 1798.",
+  "historia": {
+   "origen": "El valle tuvo obispo desde el siglo IV y perteneció al reino de Borgoña. El rey Rodolfo III dio al obispo los derechos de conde. El dominio de los Saboya quedó limitado a la parte baja del valle.",
+   "gobierno": "Sion recibió su primera carta de libertades en 1217 y unos estatutos en 1263. El camino del Simplón le dio comercio en el siglo XV. Los vecinos ayudaron al obispo contra los nobles y contra los Saboya.",
+   "desenlace": "Las tropas del obispo vencieron a Saboya en 1475 y ocuparon el Bajo Valais. Los distritos campesinos se hicieron cada vez más fuertes. El obispo Hildebrand Jost renunció al gobierno en 1634."
+  },
+  "history": {
+   "origen": "The valley had a bishop from the 4th century and belonged to the kingdom of Burgundy. King Rudolph III gave the bishop the rights of a count. The rule of the Savoys was limited to the lower part of the valley.",
+   "gobierno": "Sion received its first charter of liberties in 1217 and statutes in 1263. The Simplon road brought it trade in the 15th century. The citizens helped the bishop against the nobles and against the Savoys.",
+   "desenlace": "The bishop's troops defeated Savoy in 1475 and occupied the Lower Valais. The peasant districts became stronger and stronger. Bishop Hildebrand Jost gave up the government in 1634."
+  },
+  "evolucion": [
+   {
+    "anio": 1217,
+    "texto": "El obispo concede a la ciudad de Sion su primera carta de libertades.",
+    "text": "The bishop grants the city of Sion its first charter of liberties."
+   },
+   {
+    "anio": 1263,
+    "texto": "Los estatutos de Sion organizan el gobierno de los vecinos.",
+    "text": "The statutes of Sion organise the government of the citizens."
+   },
+   {
+    "anio": 1475,
+    "texto": "El obispo y los campesinos del Alto Valais derrotan al duque de Saboya.",
+    "text": "The bishop and the peasants of the Upper Valais defeat the duke of Savoy."
+   },
+   {
+    "anio": 1634,
+    "texto": "El obispo Hildebrand Jost renuncia a su poder sobre el Valais.",
+    "text": "Bishop Hildebrand Jost gives up his power over the Valais."
+   },
+   {
+    "anio": 1798,
+    "texto": "Las tropas francesas ocupan Sion y suprimen el antiguo gobierno.",
+    "text": "French troops occupy Sion and abolish the old government."
+   }
+  ]
+ },
+ "Valais": {
+  "conEnlace": [
+   "NAPOLEON1"
+  ],
+  "resumen": "Valle suizo del alto Ródano, entre las cumbres más altas de los Alpes. Sus distritos campesinos formaron una república bajo la autoridad cada vez menor del obispo de Sion. Conquistaron el Bajo Valais a los Saboya en 1475. Fueron aliados de los suizos y se mantuvieron católicos.",
+  "summary": "A Swiss valley of the upper Rhône, among the highest peaks of the Alps. Its peasant districts formed a republic under the ever smaller authority of the bishop of Sion. They conquered the Lower Valais from the Savoys in 1475. They were allies of the Swiss and remained Catholic.",
+  "historia": {
+   "origen": "El obispo de Sion gobernaba el valle desde el siglo XI. Los condes de Saboya se quedaron con la parte baja, de lengua francesa. En la alta, de lengua alemana, los pueblos fueron ganando libertades.",
+   "gobierno": "Los distritos, llamados dizains, funcionaban como pequeños Estados y votaban juntos las decisiones importantes. Aprovecharon la guerra de los suizos contra Borgoña para vencer al duque de Saboya. El Bajo Valais fue desde entonces tierra sometida.",
+   "desenlace": "El partido de los patriotas obligó al obispo a dejar el gobierno en 1634. Los franceses dieron en 1798 los mismos derechos al Bajo Valais. Napoleón unió el valle a Francia, y en 1815 entró en Suiza como cantón."
+  },
+  "history": {
+   "origen": "The bishop of Sion ruled the valley from the 11th century. The counts of Savoy kept the lower, French-speaking part. In the upper, German-speaking part, the villages gradually gained liberties.",
+   "gobierno": "The districts, called dizains, worked like small states and voted together on important decisions. They took advantage of the war of the Swiss against Burgundy to defeat the duke of Savoy. From then on the Lower Valais was a subject land.",
+   "desenlace": "The party of the patriots forced the bishop to leave the government in 1634. In 1798 the French gave the same rights to the Lower Valais. Napoleon joined the valley to France, and in 1815 it entered Switzerland as a canton."
+  },
+  "evolucion": [
+   {
+    "anio": 1475,
+    "texto": "Los habitantes del Alto Valais conquistan el Bajo Valais al duque de Saboya.",
+    "text": "The inhabitants of the Upper Valais conquer the Lower Valais from the duke of Savoy."
+   },
+   {
+    "anio": 1536,
+    "texto": "Berna ocupa tierras vecinas de Saboya, pero el Valais sigue siendo católico.",
+    "text": "Bern occupies neighbouring lands of Savoy, but the Valais remains Catholic."
+   },
+   {
+    "anio": 1634,
+    "texto": "Los distritos logran que el obispo renuncie al gobierno del país.",
+    "text": "The districts obtain the bishop's renunciation of the government of the country."
+   },
+   {
+    "anio": 1798,
+    "texto": "La invasión francesa libera al Bajo Valais de su condición de tierra sometida.",
+    "text": "The French invasion frees the Lower Valais from its condition as a subject land."
+   },
+   {
+    "anio": 1815,
+    "texto": "El Valais entra en la Confederación Suiza como cantón.",
+    "text": "The Valais joins the Swiss Confederation as a canton."
+   }
+  ]
+ },
+ "Calais": {
+  "resumen": "Puerto francés en el punto más estrecho del canal de la Mancha. Eduardo III de Inglaterra lo tomó en 1347, tras once meses de asedio. Fue inglés durante más de dos siglos y se enriqueció con el comercio de la lana. Era la última posesión inglesa en Francia cuando el duque de Guisa la recuperó en 1558.",
+  "summary": "A French port at the narrowest point of the English Channel. Edward III of England took it in 1347, after eleven months of siege. It was English for more than two centuries and grew rich on the wool trade. It was the last English possession in France when the duke of Guise recovered it in 1558.",
+  "historia": {
+   "origen": "Calais aparece con su nombre a finales del siglo XII. El conde de Boulogne le dio una carta comunal y dos ferias al año. Era el paso natural hacia Inglaterra y comerciaba con las ciudades de la Hansa.",
+   "gobierno": "Los ingleses pusieron cerco a la ciudad en 1346, tras la batalla de Crécy. Seis vecinos entregaron las llaves, descalzos y en camisa. Los reyes de Inglaterra protegieron el puerto y centraron en él la venta de su lana.",
+   "desenlace": "Inglaterra perdió casi todas sus tierras francesas en 1453, pero conservó Calais. Era una puerta abierta a Francia. El duque Francisco de Guisa la tomó por sorpresa en enero de 1558, en el reinado de María I de Inglaterra."
+  },
+  "history": {
+   "origen": "Calais appears under its name at the end of the 12th century. The count of Boulogne gave it a communal charter and two fairs a year. It was the natural crossing to England and traded with the cities of the Hanse.",
+   "gobierno": "The English laid siege to the city in 1346, after the battle of Crécy. Six citizens handed over the keys, barefoot and in their shirts. The kings of England protected the port and concentrated the sale of their wool in it.",
+   "desenlace": "England lost almost all its French lands in 1453, but kept Calais. It was an open door into France. Duke Francis of Guise took it by surprise in January 1558, in the reign of Mary I of England."
+  },
+  "evolucion": [
+   {
+    "anio": 1180,
+    "texto": "El conde de Boulogne concede a Calais una carta comunal y dos ferias.",
+    "text": "The count of Boulogne grants Calais a communal charter and two fairs."
+   },
+   {
+    "anio": 1259,
+    "texto": "La ciudad pasa a los condes de Artois y pierde parte de sus privilegios.",
+    "text": "The city passes to the counts of Artois and loses part of its privileges."
+   },
+   {
+    "anio": 1346,
+    "texto": "Eduardo III de Inglaterra pone cerco a la ciudad después de Crécy.",
+    "text": "Edward III of England lays siege to the city after Crécy."
+   },
+   {
+    "anio": 1347,
+    "texto": "Calais se rinde a los ingleses después de once meses de asedio.",
+    "text": "Calais surrenders to the English after eleven months of siege."
+   },
+   {
+    "anio": 1558,
+    "texto": "Francisco de Guisa recupera la ciudad para el rey de Francia.",
+    "text": "Francis of Guise recovers the city for the king of France."
+   }
+  ]
+ },
+ "Maastricht": {
+  "conEnlace": [
+   "LUIS14FRA"
+  ],
+  "resumen": "Ciudad del Mosa, hoy en los Países Bajos, que tuvo dos señores a la vez. La mitad obedecía al duque de Brabante y la otra al obispo de Lieja. Sus murallas guardaban un paso del río, y por eso sufrió muchos asedios. Alejandro Farnesio la saqueó en 1579 y Luis XIV la tomó en 1673.",
+  "summary": "A city on the Meuse, now in the Netherlands, which had two lords at once. Half obeyed the duke of Brabant and the other half the bishop of Liège. Its walls guarded a river crossing, and for that reason it suffered many sieges. Alexander Farnese sacked it in 1579 and Louis XIV took it in 1673.",
+  "historia": {
+   "origen": "Maastricht nació junto a un puente romano. San Servacio llevó allí la sede del obispado en 382, y los obispos se quedaron hasta que se trasladaron a Lieja. Los normandos destruyeron la ciudad en 881.",
+   "gobierno": "El duque de Brabante recibió su parte en 1204 como vasallo del Imperio. Un acuerdo de 1284 creó un consejo común, con representantes de los dos señores. Ese gobierno compartido duró hasta la llegada de los franceses.",
+   "desenlace": "Los holandeses la conquistaron en 1632, dirigidos por Federico Enrique de Orange. Desde entonces compartieron la ciudad con el obispo de Lieja. Los franceses la ocuparon en 1673, en 1748 y en 1794."
+  },
+  "history": {
+   "origen": "Maastricht grew beside a Roman bridge. Saint Servatius took the seat of the bishopric there in 382, and the bishops stayed until they moved to Liège. The Normans destroyed the city in 881.",
+   "gobierno": "The duke of Brabant received his part in 1204 as a vassal of the Empire. An agreement of 1284 created a common council, with representatives of the two lords. That shared government lasted until the arrival of the French.",
+   "desenlace": "The Dutch conquered it in 1632, led by Frederick Henry of Orange. From then on they shared the city with the bishop of Liège. The French occupied it in 1673, in 1748 and in 1794."
+  },
+  "evolucion": [
+   {
+    "anio": 1204,
+    "texto": "El duque de Brabante recibe del Imperio una parte de la ciudad.",
+    "text": "The duke of Brabant receives part of the city from the Empire."
+   },
+   {
+    "anio": 1284,
+    "texto": "Brabante y Lieja acuerdan cómo gobernar juntos Maastricht.",
+    "text": "Brabant and Liège agree on how to govern Maastricht together."
+   },
+   {
+    "anio": 1579,
+    "texto": "El ejército de Alejandro Farnesio toma la ciudad y la saquea durante cuatro días.",
+    "text": "The army of Alexander Farnese takes the city and sacks it for four days."
+   },
+   {
+    "anio": 1632,
+    "texto": "Federico Enrique de Orange conquista Maastricht para los holandeses.",
+    "text": "Frederick Henry of Orange conquers Maastricht for the Dutch."
+   },
+   {
+    "anio": 1673,
+    "texto": "Luis XIV de Francia dirige en persona el asedio y toma la fortaleza.",
+    "text": "Louis XIV of France leads the siege in person and takes the fortress."
+   },
+   {
+    "anio": 1794,
+    "texto": "Las tropas de la Revolución francesa ocupan la ciudad.",
+    "text": "The troops of the French Revolution occupy the city."
+   }
+  ]
+ },
+ "Gibraltar": {
+  "conEnlace": [
+   "CARLOS5"
+  ],
+  "resumen": "Roca y fortaleza que domina el estrecho entre Europa y África. Su nombre recuerda a Táriq, el general que inició desde allí la conquista musulmana de la península. Castilla la ganó definitivamente en 1462. Los ingleses la tomaron en 1704 y la conservan desde el tratado de Utrecht.",
+  "summary": "A rock and fortress that dominates the strait between Europe and Africa. Its name recalls Tariq, the general who began the Muslim conquest of the peninsula from there. Castile won it for good in 1462. The English took it in 1704 and have kept it since the Treaty of Utrecht.",
+  "historia": {
+   "origen": "Táriq desembarcó en la roca en 711. Los castellanos la conquistaron por primera vez en 1309, y Guzmán el Bueno dirigió el asalto. Los benimerines de Marruecos la recuperaron en 1333, y después pasó a los reyes de Granada.",
+   "gobierno": "El conde de Niebla fracasó ante sus murallas en el siglo XV. La fortaleza cayó en manos cristianas en 1462. Los corsarios de Barbarroja la saquearon en 1540, y Carlos V mandó reforzar sus defensas.",
+   "desenlace": "Una flota inglesa y holandesa la ocupó en la guerra de sucesión española. España la cedió a Gran Bretaña en 1713 e intentó recuperarla varias veces. El asedio más largo comenzó en 1779 y duró más de tres años."
+  },
+  "history": {
+   "origen": "Tariq landed on the rock in 711. The Castilians conquered it for the first time in 1309, and Guzmán el Bueno led the assault. The Marinids of Morocco recovered it in 1333, and it later passed to the kings of Granada.",
+   "gobierno": "The count of Niebla failed before its walls in the 15th century. The fortress fell into Christian hands in 1462. Barbarossa's corsairs sacked it in 1540, and Charles V ordered its defences to be strengthened.",
+   "desenlace": "An English and Dutch fleet occupied it in the War of the Spanish Succession. Spain ceded it to Great Britain in 1713 and tried several times to recover it. The longest siege began in 1779 and lasted more than three years."
+  },
+  "evolucion": [
+   {
+    "anio": 711,
+    "texto": "El general Táriq desembarca en la roca, que desde entonces lleva su nombre.",
+    "text": "General Tariq lands on the rock, which has borne his name ever since."
+   },
+   {
+    "anio": 1309,
+    "texto": "Los castellanos toman Gibraltar por primera vez, con Guzmán el Bueno.",
+    "text": "The Castilians take Gibraltar for the first time, with Guzmán el Bueno."
+   },
+   {
+    "anio": 1333,
+    "texto": "Los benimerines de Marruecos recuperan la fortaleza.",
+    "text": "The Marinids of Morocco recover the fortress."
+   },
+   {
+    "anio": 1462,
+    "texto": "Castilla conquista Gibraltar de forma definitiva.",
+    "text": "Castile conquers Gibraltar for good."
+   },
+   {
+    "anio": 1540,
+    "texto": "Los corsarios de Barbarroja desembarcan y saquean la ciudad.",
+    "text": "Barbarossa's corsairs land and sack the city."
+   },
+   {
+    "anio": 1704,
+    "texto": "Una flota inglesa y holandesa ocupa la plaza durante la guerra de sucesión.",
+    "text": "An English and Dutch fleet occupies the place during the War of Succession."
+   },
+   {
+    "anio": 1713,
+    "texto": "El tratado de Utrecht cede Gibraltar a Gran Bretaña.",
+    "text": "The Treaty of Utrecht cedes Gibraltar to Great Britain."
+   }
+  ],
+  "sinEnlace": [
+   "Utrecht"
+  ]
+ },
+ "Principado episcopal de Trento": {
+  "conEnlace": [
+   "NAPOLEON1"
+  ],
+  "resumen": "Principado de los obispos de Trento, en el camino del Brennero. Los emperadores lo crearon para tener abierto el paso hacia Italia. Los condes del Tirol redujeron poco a poco su independencia. La ciudad se hizo célebre por el concilio que renovó la Iglesia católica entre 1545 y 1563.",
+  "summary": "The principality of the bishops of Trent, on the road to the Brenner. The emperors created it to keep the way to Italy open. The counts of Tyrol gradually reduced its independence. The city became famous for the council that renewed the Catholic Church between 1545 and 1563.",
+  "historia": {
+   "origen": "El emperador Conrado II dio al obispo en 1027 los poderes de un conde. Federico Vanga, a comienzos del siglo XIII, acuñó moneda y explotó las minas de plata. Trento prosperó con la navegación por el Adigio.",
+   "gobierno": "Los condes del Tirol eran los protectores del obispado y acabaron por mandar en él. Un acuerdo de 1363 lo dejó sometido a los Habsburgo. Los vecinos se levantaron en 1407, dirigidos por Rodolfo Belenzani, y fueron vencidos.",
+   "desenlace": "El obispo Bernardo Cles construyó un nuevo castillo y resistió la revuelta campesina de 1525. La familia Madruzzo gobernó durante más de un siglo. Napoleón ocupó Trento en 1796, y el principado desapareció en 1803."
+  },
+  "history": {
+   "origen": "Emperor Conrad II gave the bishop the powers of a count in 1027. Federico Vanga, at the beginning of the 13th century, minted coins and worked the silver mines. Trent prospered from navigation on the Adige.",
+   "gobierno": "The counts of Tyrol were the protectors of the bishopric and ended up in command of it. An agreement of 1363 left it subject to the Habsburgs. The citizens rose in 1407, led by Rodolfo Belenzani, and were defeated.",
+   "desenlace": "Bishop Bernardo Cles built a new castle and withstood the peasant revolt of 1525. The Madruzzo family ruled for more than a century. Napoleon occupied Trent in 1796, and the principality disappeared in 1803."
+  },
+  "evolucion": [
+   {
+    "anio": 1027,
+    "texto": "El emperador Conrado II concede al obispo el gobierno del territorio.",
+    "text": "Emperor Conrad II grants the bishop the government of the territory."
+   },
+   {
+    "anio": 1363,
+    "texto": "Un acuerdo deja a los obispos bajo la autoridad de los Habsburgo.",
+    "text": "An agreement leaves the bishops under the authority of the Habsburgs."
+   },
+   {
+    "anio": 1407,
+    "texto": "Rodolfo Belenzani dirige una revuelta de los vecinos de Trento.",
+    "text": "Rodolfo Belenzani leads a revolt of the citizens of Trent."
+   },
+   {
+    "anio": 1545,
+    "texto": "Comienza en la ciudad el concilio que define la doctrina católica.",
+    "text": "The council that defines Catholic doctrine begins in the city."
+   },
+   {
+    "anio": 1703,
+    "texto": "Las tropas francesas bombardean Trento sin lograr tomarla.",
+    "text": "French troops bombard Trent but fail to take it."
+   },
+   {
+    "anio": 1796,
+    "texto": "Napoleón Bonaparte entra en la ciudad durante la campaña de Italia.",
+    "text": "Napoleon Bonaparte enters the city during the Italian campaign."
+   }
+  ]
+ },
+ "Principado episcopal de Brixen": {
+  "resumen": "Principado de los obispos de Brixen, o Bressanone en italiano, en el sur del Tirol. Los emperadores les dieron en el siglo XI los valles que llevan al Brennero. Los obispos entregaron las tierras a unos condes que terminaron siendo más poderosos que ellos. Duró hasta 1803.",
+  "summary": "The principality of the bishops of Brixen, or Bressanone in Italian, in South Tyrol. In the 11th century the emperors gave them the valleys that lead to the Brenner. The bishops handed the lands to counts who ended up more powerful than they were. It lasted until 1803.",
+  "historia": {
+   "origen": "Conrado II dio al obispo en 1027 el condado de los valles del Isarco y del Inn. Enrique IV añadió en 1091 el valle de Pusteria. Así, los emperadores aseguraban el paso de sus ejércitos hacia Italia.",
+   "gobierno": "Los obispos prefirieron no gobernar directamente. Entregaron tierras a los condes del Tirol y a los de Andechs, que se extinguieron en 1248. Los condes del Tirol lo heredaron casi todo y trataron al obispo como a un vasallo.",
+   "desenlace": "Los Habsburgo recibieron el Tirol en 1363 y heredaron Pusteria en 1500. El obispo conservó solo la ciudad y unos pocos distritos. Austria incorporó el principado en 1803."
+  },
+  "history": {
+   "origen": "Conrad II gave the bishop in 1027 the county of the valleys of the Isarco and the Inn. Henry IV added the valley of Pusteria in 1091. In this way the emperors secured the passage of their armies to Italy.",
+   "gobierno": "The bishops preferred not to rule directly. They handed lands to the counts of Tyrol and to those of Andechs, who died out in 1248. The counts of Tyrol inherited almost everything and treated the bishop as a vassal.",
+   "desenlace": "The Habsburgs received Tyrol in 1363 and inherited Pusteria in 1500. The bishop kept only the city and a few districts. Austria annexed the principality in 1803."
+  },
+  "evolucion": [
+   {
+    "anio": 1027,
+    "texto": "El emperador Conrado II entrega al obispo los valles del Isarco y del Inn.",
+    "text": "Emperor Conrad II hands the bishop the valleys of the Isarco and the Inn."
+   },
+   {
+    "anio": 1091,
+    "texto": "El emperador Enrique IV añade el valle de Pusteria al principado.",
+    "text": "Emperor Henry IV adds the valley of Pusteria to the principality."
+   },
+   {
+    "anio": 1248,
+    "texto": "Se extinguen los condes de Andechs, y el Tirol recibe sus tierras.",
+    "text": "The counts of Andechs die out, and Tyrol receives their lands."
+   },
+   {
+    "anio": 1363,
+    "texto": "Los Habsburgo heredan el Tirol y la protección del obispado.",
+    "text": "The Habsburgs inherit Tyrol and the protection of the bishopric."
+   }
+  ]
+ }
+}

@@ -1,0 +1,2015 @@
+{
+ "Boulogne": {
+  "conEnlace": [
+   "LUIS11FRA",
+   "ENRIQ8ING"
+  ],
+  "resumen": "Condado de la costa del canal de la Mancha, frente a Inglaterra. Lo gobernaron varias familias y lo disputaron Flandes, Borgoña, Francia e Inglaterra. Luis XI de Francia lo incorporó en 1478. Enrique VIII de Inglaterra tomó la ciudad en 1544, y Francia tuvo que pagar para recuperarla.",
+  "summary": "A county on the coast of the English Channel, opposite England. Several families ruled it, and Flanders, Burgundy, France and England disputed it. Louis XI of France annexed it in 1478. Henry VIII of England took the city in 1544, and France had to pay to recover it.",
+  "historia": {
+   "origen": "Los romanos embarcaban en Boulogne hacia Britania. Los normandos la tomaron en 882. Poco después fue el centro de un condado, que Flandes y los señores de Ponthieu se disputaron.",
+   "gobierno": "El condado pasó a la casa de Blois en el siglo XII, después a la de Dammartin y por último a los condes de Auvernia. Los duques de Borgoña lo tuvieron entre 1419 y 1477. Los hombres del país se defendían solos, a cambio de no pagar impuestos.",
+   "desenlace": "Luis XI lo ocupó en 1477 y dio otras tierras al heredero. Los ingleses lo atacaron varias veces y se quedaron en la ciudad desde 1544 hasta 1550. El país conservó su propia asamblea hasta la Revolución."
+  },
+  "history": {
+   "origen": "The Romans embarked at Boulogne for Britain. The Normans took it in 882. Soon afterwards it was the centre of a county, which Flanders and the lords of Ponthieu disputed.",
+   "gobierno": "The county passed to the house of Blois in the 12th century, then to that of Dammartin and finally to the counts of Auvergne. The dukes of Burgundy held it between 1419 and 1477. The men of the country defended themselves in return for paying no taxes.",
+   "desenlace": "Louis XI occupied it in 1477 and gave other lands to the heir. The English attacked it several times and stayed in the city from 1544 to 1550. The country kept its own assembly until the Revolution."
+  },
+  "evolucion": [
+   {
+    "anio": 882,
+    "texto": "Los normandos toman y saquean la ciudad fortificada de Boulogne.",
+    "text": "The Normans take and sack the fortified city of Boulogne."
+   },
+   {
+    "anio": 1419,
+    "texto": "El duque de Borgoña se queda con el condado durante más de medio siglo.",
+    "text": "The duke of Burgundy keeps the county for more than half a century."
+   },
+   {
+    "anio": 1478,
+    "texto": "Luis XI de Francia adquiere Boulogne a cambio de otras tierras.",
+    "text": "Louis XI of France acquires Boulogne in exchange for other lands."
+   },
+   {
+    "anio": 1544,
+    "texto": "Enrique VIII de Inglaterra conquista la ciudad y sus alrededores.",
+    "text": "Henry VIII of England conquers the city and its surroundings."
+   },
+   {
+    "anio": 1550,
+    "texto": "El rey de Francia recupera Boulogne después de pagar un rescate.",
+    "text": "The king of France recovers Boulogne after paying a ransom."
+   }
+  ]
+ },
+ "Mâcon": {
+  "conEnlace": [
+   "FEL2FRA",
+   "ENRIQ4FRA"
+  ],
+  "resumen": "Condado del sur de Borgoña, junto al río Saona. Tuvo obispo desde el siglo V y condes propios en la Edad Media. Su posición en la frontera entre Francia y el Imperio hizo que muchos ejércitos lo atacaran. Los reyes de Francia y los duques de Borgoña se sucedieron en su gobierno.",
+  "summary": "A county in southern Burgundy, on the river Saône. It had a bishop from the 5th century and its own counts in the Middle Ages. Its position on the frontier between France and the Empire led many armies to attack it. The kings of France and the dukes of Burgundy succeeded each other in its government.",
+  "historia": {
+   "origen": "Mâcon era una ciudad de los galos y una base militar de los romanos. Los hunos la saquearon en 451. El rey Gontrán reunió en ella a los obispos de su reino en 585.",
+   "gobierno": "Una familia de los vizcondes de Narbona gobernó el condado en el siglo X. La ciudad sufrió los ataques de los húngaros y más tarde los de los reyes de Francia. Uno de los condes le concedió libertades en el siglo XIII.",
+   "desenlace": "Los partidarios de Borgoña y los del rey se disputaron la ciudad en la guerra de los Cien Años. Los hugonotes la tomaron y la perdieron varias veces a partir de 1562. Se sometió a Enrique IV de Francia en 1594."
+  },
+  "history": {
+   "origen": "Mâcon was a city of the Gauls and a military base of the Romans. The Huns sacked it in 451. King Guntram gathered the bishops of his kingdom there in 585.",
+   "gobierno": "A family of the viscounts of Narbonne ruled the county in the 10th century. The city suffered the attacks of the Hungarians and later those of the kings of France. One of the counts granted it liberties in the 13th century.",
+   "desenlace": "The supporters of Burgundy and those of the king disputed the city in the Hundred Years' War. The Huguenots took it and lost it several times from 1562. It submitted to Henry IV of France in 1594."
+  },
+  "evolucion": [
+   {
+    "anio": 585,
+    "texto": "El rey Gontrán reúne en Mâcon un importante concilio de obispos.",
+    "text": "King Guntram gathers an important council of bishops at Mâcon."
+   },
+   {
+    "anio": 937,
+    "texto": "Los húngaros saquean la ciudad durante una de sus incursiones.",
+    "text": "The Hungarians sack the city during one of their raids."
+   },
+   {
+    "anio": 1182,
+    "texto": "Felipe II de Francia toma Mâcon en sus luchas contra los señores vecinos.",
+    "text": "Philip II of France takes Mâcon in his struggles against the neighbouring lords."
+   },
+   {
+    "anio": 1562,
+    "texto": "Empieza la guerra de religión, y los hugonotes ocupan la ciudad.",
+    "text": "The war of religion begins, and the Huguenots occupy the city."
+   },
+   {
+    "anio": 1594,
+    "texto": "Mâcon reconoce como rey a Enrique IV de Francia.",
+    "text": "Mâcon recognises Henry IV of France as king."
+   }
+  ]
+ },
+ "Périgord": {
+  "conEnlace": [
+   "ENRIQ4FRA"
+  ],
+  "resumen": "Condado del suroeste de Francia, en el valle del Dordoña. Existió ya en tiempos de los reyes merovingios, desapareció y volvió a formarse en el siglo XI. Sus condes lo gobernaron hasta 1470. Una boda lo llevó entonces a la casa de Foix-Albret, de la que saldrían los reyes de Navarra.",
+  "summary": "A county in south-western France, in the valley of the Dordogne. It already existed in the time of the Merovingian kings, disappeared and was formed again in the 11th century. Its counts ruled it until 1470. A marriage then took it to the house of Foix-Albret, from which the kings of Navarre would come.",
+  "historia": {
+   "origen": "El país toma su nombre de los petrocorios, un pueblo de los galos. Se hizo cristiano en el siglo IV. Los reyes merovingios pusieron en él a un conde.",
+   "gobierno": "El condado perdió su independencia en los siglos IX y X. Estuvo unido primero a Angulema y después a la Marca. Recuperó su propia familia de condes en los primeros decenios del siglo XI.",
+   "desenlace": "Los condes de Périgord gobernaron durante más de cuatrocientos años. El condado pasó en 1470 a la casa de Foix-Albret por un matrimonio. Siguió después la suerte de esa familia y de la corona de Francia."
+  },
+  "history": {
+   "origen": "The country takes its name from the Petrocorii, a people of the Gauls. It became Christian in the 4th century. The Merovingian kings placed a count in it.",
+   "gobierno": "The county lost its independence in the 9th and 10th centuries. It was united first with Angoulême and then with La Marche. It recovered its own family of counts in the first decades of the 11th century.",
+   "desenlace": "The counts of Périgord ruled for more than four hundred years. The county passed in 1470 to the house of Foix-Albret through a marriage. It then followed the fate of that family and of the crown of France."
+  },
+  "evolucion": [
+   {
+    "anio": 866,
+    "texto": "El Périgord queda unido al condado de Angulema en esta época.",
+    "text": "Périgord is united with the county of Angoulême in this period."
+   },
+   {
+    "anio": 1030,
+    "texto": "El condado del Périgord vuelve a tener condes propios por estos años.",
+    "text": "The county of Périgord has counts of its own again around these years."
+   },
+   {
+    "anio": 1470,
+    "texto": "Un matrimonio lleva el Périgord a la casa de Foix-Albret.",
+    "text": "A marriage takes Périgord to the house of Foix-Albret."
+   },
+   {
+    "anio": 1589,
+    "texto": "El heredero de los Albret, Enrique IV, llega al trono de Francia.",
+    "text": "The heir of the Albrets, Henry IV, comes to the throne of France."
+   }
+  ]
+ },
+ "Aumale": {
+  "conEnlace": [
+   "FEL2FRA",
+   "LUIS14FRA"
+  ],
+  "resumen": "Condado de Normandía, y después ducado, que cambió muchas veces de familia. Felipe II de Francia lo conquistó junto con Normandía. Perteneció a los reyes de Castilla, a los Harcourt y a la casa de Lorena. Luis XIV lo compró en 1686 para uno de sus hijos.",
+  "summary": "A county in Normandy, and later a duchy, that changed family many times. Philip II of France conquered it together with Normandy. It belonged to the kings of Castile, to the Harcourts and to the house of Lorraine. Louis XIV bought it in 1686 for one of his sons.",
+  "historia": {
+   "origen": "Aumale tuvo primero señores normandos. Una rama inglesa llevó su nombre bajo la forma de Albemarle. Felipe II de Francia lo unió a sus dominios y lo entregó en 1200 a Renaud de Boulogne.",
+   "gobierno": "El condado llegó por herencia a Juana de Dammartin, la segunda esposa de Fernando III de Castilla. Otras bodas lo dieron a los Harcourt en 1343 y a los Lorena en 1452. El rey lo convirtió en ducado en 1547.",
+   "desenlace": "El ducado pasó a los Saboya-Nemours en 1631. Luis XIV lo compró para el duque de Maine. La Revolución acabó con el feudo, pero un hijo del rey Luis Felipe llevó el título en el siglo XIX."
+  },
+  "history": {
+   "origen": "Aumale first had Norman lords. An English branch bore its name in the form of Albemarle. Philip II of France joined it to his dominions and gave it in 1200 to Renaud of Boulogne.",
+   "gobierno": "The county came by inheritance to Joan of Dammartin, the second wife of Ferdinand III of Castile. Other marriages gave it to the Harcourts in 1343 and to the Lorraines in 1452. The king made it a duchy in 1547.",
+   "desenlace": "The duchy passed to the Savoy-Nemours in 1631. Louis XIV bought it for the duke of Maine. The Revolution put an end to the fief, but a son of King Louis Philippe bore the title in the 19th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1200,
+    "texto": "Felipe II de Francia entrega el condado a Renaud de Boulogne.",
+    "text": "Philip II of France gives the county to Renaud of Boulogne."
+   },
+   {
+    "anio": 1238,
+    "texto": "Aumale pasa a la casa de Castilla por el matrimonio de Juana de Dammartin.",
+    "text": "Aumale passes to the house of Castile through the marriage of Joan of Dammartin."
+   },
+   {
+    "anio": 1343,
+    "texto": "El condado llega por matrimonio a la familia de Harcourt.",
+    "text": "The county comes by marriage to the Harcourt family."
+   },
+   {
+    "anio": 1547,
+    "texto": "El rey convierte Aumale en un ducado para un miembro de la casa de Lorena.",
+    "text": "The king makes Aumale a duchy for a member of the house of Lorraine."
+   },
+   {
+    "anio": 1686,
+    "texto": "Luis XIV compra el ducado para su hijo, el duque de Maine.",
+    "text": "Louis XIV buys the duchy for his son, the duke of Maine."
+   }
+  ]
+ },
+ "Longueville": {
+  "conEnlace": [
+   "CARLOS7FRA",
+   "CARLOS8FRA"
+  ],
+  "resumen": "Condado y ducado de Normandía. Carlos VII de Francia lo dio en 1443 a Juan de Dunois, el compañero de Juana de Arco. Sus descendientes formaron una de las familias más poderosas del reino y fueron también príncipes de Neuchâtel. Eran una rama ilegítima de los Orleans.",
+  "summary": "A county and duchy in Normandy. Charles VII of France gave it in 1443 to John of Dunois, the companion of Joan of Arc. His descendants formed one of the most powerful families of the kingdom and were also princes of Neuchâtel. They were an illegitimate branch of the house of Orléans.",
+  "historia": {
+   "origen": "Los señores de Longueville tenían un castillo cerca de Dieppe desde el siglo XI. El lugar perteneció en 1364 al célebre capitán Bertrand du Guesclin. El rey lo entregó después a Dunois, hijo natural de Luis de Orleans.",
+   "gobierno": "Los condes acompañaron a Carlos VIII y a Luis XII a las guerras de Italia. El condado fue ducado desde 1505. Un matrimonio trajo a la familia el condado de Neuchâtel, en Suiza.",
+   "desenlace": "Carlos IX dio a los duques el rango de príncipes de la sangre. Enrique de Orleans defendió a Enrique IV contra la Liga. La familia se extinguió a finales del siglo XVII, y el ducado volvió a la corona."
+  },
+  "history": {
+   "origen": "The lords of Longueville had a castle near Dieppe from the 11th century. In 1364 the place belonged to the famous captain Bertrand du Guesclin. The king later gave it to Dunois, a natural son of Louis of Orléans.",
+   "gobierno": "The counts accompanied Charles VIII and Louis XII to the wars of Italy. The county was a duchy from 1505. A marriage brought the family the county of Neuchâtel, in Switzerland.",
+   "desenlace": "Charles IX gave the dukes the rank of princes of the blood. Henry of Orléans defended Henry IV against the League. The family died out at the end of the 17th century, and the duchy returned to the crown."
+  },
+  "evolucion": [
+   {
+    "anio": 1364,
+    "texto": "Bertrand du Guesclin recibe el señorío de Longueville.",
+    "text": "Bertrand du Guesclin receives the lordship of Longueville."
+   },
+   {
+    "anio": 1443,
+    "texto": "Carlos VII de Francia da el condado a Juan de Dunois, hijo natural de Luis de Orleans.",
+    "text": "Charles VII of France gives the county to John of Dunois, natural son of Louis of Orléans."
+   },
+   {
+    "anio": 1505,
+    "texto": "El condado de Longueville se convierte en ducado.",
+    "text": "The county of Longueville becomes a duchy."
+   },
+   {
+    "anio": 1513,
+    "texto": "El duque Luis cae prisionero de los ingleses en la batalla de Guinegate.",
+    "text": "Duke Louis is taken prisoner by the English at the battle of Guinegate."
+   },
+   {
+    "anio": 1595,
+    "texto": "Enrique de Orleans muere cuando defendía la plaza de Doullens.",
+    "text": "Henry of Orléans dies while defending the fortress of Doullens."
+   }
+  ]
+ },
+ "Bouillon": {
+  "conEnlace": [
+   "CARLOS5",
+   "ENRIQ2FRA",
+   "LUIS14FRA"
+  ],
+  "resumen": "Ducado de las Ardenas, alrededor de un castillo sobre el río Semois. Godofredo de Bouillon lo vendió para ir a la primera cruzada. Fue durante siglos de los obispos de Lieja, que lo disputaron con la familia de La Marck. Luis XIV lo entregó a los La Tour d'Auvergne en 1676.",
+  "summary": "A duchy in the Ardennes, around a castle above the river Semois. Godfrey of Bouillon sold it to go on the First Crusade. For centuries it belonged to the bishops of Liège, who disputed it with the La Marck family. Louis XIV handed it to the La Tour d'Auvergne family in 1676.",
+  "historia": {
+   "origen": "Los señores de Bouillon llevaron el título de duques desde el siglo XI, porque lo eran de la Baja Lorena. El emperador Enrique IV dio esas tierras a Godofredo. Este las vendió al obispo de Lieja en 1095.",
+   "gobierno": "Los obispos lo poseyeron durante cuatrocientos años. La familia de La Marck se lo quitó en el siglo XV. Carlos V ayudó al obispo a recuperarlo en 1521, y Enrique II de Francia lo tomó en 1552.",
+   "desenlace": "La paz de 1559 devolvió el ducado a Lieja. La herencia de los La Marck pasó a los La Tour d'Auvergne, que lo recibieron de Luis XIV. La Revolución acabó con el pequeño Estado."
+  },
+  "history": {
+   "origen": "The lords of Bouillon bore the title of dukes from the 11th century, because they were dukes of Lower Lorraine. Emperor Henry IV gave those lands to Godfrey. He sold them to the bishop of Liège in 1095.",
+   "gobierno": "The bishops owned it for four hundred years. The La Marck family took it from them in the 15th century. Charles V helped the bishop to recover it in 1521, and Henry II of France took it in 1552.",
+   "desenlace": "The peace of 1559 returned the duchy to Liège. The inheritance of the La Marcks passed to the La Tour d'Auvergne family, who received it from Louis XIV. The Revolution put an end to the small state."
+  },
+  "evolucion": [
+   {
+    "anio": 1095,
+    "texto": "Godofredo de Bouillon vende sus tierras al obispo de Lieja antes de la cruzada.",
+    "text": "Godfrey of Bouillon sells his lands to the bishop of Liège before the crusade."
+   },
+   {
+    "anio": 1521,
+    "texto": "El obispo recupera el ducado con la ayuda de Carlos V.",
+    "text": "The bishop recovers the duchy with the help of Charles V."
+   },
+   {
+    "anio": 1552,
+    "texto": "Enrique II de Francia conquista Bouillon y lo entrega a los La Marck.",
+    "text": "Henry II of France conquers Bouillon and gives it to the La Marcks."
+   },
+   {
+    "anio": 1559,
+    "texto": "El tratado de Cateau-Cambrésis devuelve el ducado a Lieja.",
+    "text": "The Treaty of Cateau-Cambrésis returns the duchy to Liège."
+   },
+   {
+    "anio": 1676,
+    "texto": "El ejército francés ocupa Bouillon, y Luis XIV lo da a los La Tour d'Auvergne.",
+    "text": "The French army occupies Bouillon, and Louis XIV gives it to the La Tour d'Auvergne family."
+   }
+  ],
+  "sinEnlace": [
+   "Auvergne"
+  ]
+ },
+ "Nemours": {
+  "conEnlace": [
+   "LUIS7FRA",
+   "LUIS11FRA",
+   "ENRIQ3FRA"
+  ],
+  "resumen": "Señorío y ducado al sur de París. Los reyes de Francia lo compraron y lo dieron después a parientes y aliados. Tuvieron el título los reyes de Navarra, los Armagnac, Gastón de Foix y una rama de los Saboya. Luis XI hizo decapitar a uno de sus duques en 1477.",
+  "summary": "A lordship and duchy south of Paris. The kings of France bought it and later gave it to relatives and allies. The kings of Navarre, the Armagnacs, Gaston of Foix and a branch of the Savoys held the title. Louis XI had one of its dukes beheaded in 1477.",
+  "historia": {
+   "origen": "Los primeros señores de Nemours fueron chambelanes de los reyes. Gauthier acompañó a Luis VII de Francia en la segunda cruzada. Sus herederos vendieron el señorío a la corona en el siglo XIII.",
+   "gobierno": "Carlos VI lo hizo ducado en 1404 y lo dio a Carlos III de Navarra. Luis XI lo entregó en 1462 a Jacques de Armagnac, que se rebeló dos veces contra él. El duque murió decapitado en París.",
+   "desenlace": "Su hijo Luis mandó los ejércitos franceses en Nápoles. Gastón de Foix recibió el ducado en 1507 a cambio de Narbona. Después lo tuvo una rama de la casa de Saboya. En la ciudad se firmó en 1585 un tratado contra los protestantes."
+  },
+  "history": {
+   "origen": "The first lords of Nemours were chamberlains of the kings. Walter accompanied Louis VII of France on the Second Crusade. His heirs sold the lordship to the crown in the 13th century.",
+   "gobierno": "Charles VI made it a duchy in 1404 and gave it to Charles III of Navarre. Louis XI granted it in 1462 to James of Armagnac, who rebelled against him twice. The duke was beheaded in Paris.",
+   "desenlace": "His son Louis commanded the French armies in Naples. Gaston of Foix received the duchy in 1507 in exchange for Narbonne. A branch of the house of Savoy held it later. A treaty against the Protestants was signed in the city in 1585."
+  },
+  "evolucion": [
+   {
+    "anio": 1404,
+    "texto": "Carlos VI de Francia crea el ducado de Nemours para el rey de Navarra.",
+    "text": "Charles VI of France creates the duchy of Nemours for the king of Navarre."
+   },
+   {
+    "anio": 1462,
+    "texto": "Luis XI concede el ducado a Jacques de Armagnac.",
+    "text": "Louis XI grants the duchy to James of Armagnac."
+   },
+   {
+    "anio": 1477,
+    "texto": "El duque Jacques es decapitado en París por traición al rey.",
+    "text": "Duke James is beheaded in Paris for treason against the king."
+   },
+   {
+    "anio": 1507,
+    "texto": "Gastón de Foix cambia el vizcondado de Narbona por el ducado de Nemours.",
+    "text": "Gaston of Foix exchanges the viscounty of Narbonne for the duchy of Nemours."
+   },
+   {
+    "anio": 1585,
+    "texto": "Enrique III de Francia pacta con la Liga Católica en el tratado de Nemours.",
+    "text": "Henry III of France makes a pact with the Catholic League in the Treaty of Nemours."
+   }
+  ]
+ },
+ "Dombes": {
+  "conEnlace": [
+   "FRAN1FRA",
+   "CARLOS5"
+  ],
+  "resumen": "Pequeño principado independiente al norte de Lyon, con capital en Trévoux. Perteneció a los señores de Beaujeu y luego a los Borbones. Francisco I de Francia lo confiscó en 1523, y la familia lo recuperó más tarde. Siguió fuera del reino de Francia hasta 1762, cuando la corona lo incorporó.",
+  "summary": "A small independent principality north of Lyon, with its capital at Trévoux. It belonged to the lords of Beaujeu and then to the Bourbons. Francis I of France confiscated it in 1523 and it was later returned. It remained outside the kingdom until 1762, when it was finally annexed.",
+  "historia": {
+   "origen": "Los señores de Beaujeu dominaban las tierras del otro lado del Saona. Reunieron allí los señoríos de Trévoux, Châtelard y Ambérieu. Esas tierras no pertenecían al rey de Francia, y por eso fueron un principado.",
+   "gobierno": "Los duques de Borbón heredaron la Dombes con el Beaujolais. Carlos de Borbón, condestable de Francia, se pasó al servicio del emperador Carlos V. El rey Francisco I le quitó en 1523 todas sus tierras.",
+   "desenlace": "La Dombes volvió en 1561 a los Borbón-Montpensier. El principado conservó sus propias leyes hasta que la corona francesa lo incorporó definitivamente en 1762."
+  },
+  "history": {
+   "origen": "The lords of Beaujeu controlled the lands on the other side of the Saône. There they brought together the lordships of Trévoux, Châtelard and Ambérieu. Those lands did not belong to the king of France, and for that reason they were a principality.",
+   "gobierno": "The dukes of Bourbon inherited the Dombes with the Beaujolais. Charles of Bourbon, constable of France, went over to the service of the emperor Charles V. King Francis I took all his lands from him in 1523.",
+   "desenlace": "The Dombes returned in 1561 to the Bourbon-Montpensiers. The principality kept its own laws until the French crown finally annexed it in 1762."
+  },
+  "evolucion": [
+   {
+    "anio": 1400,
+    "texto": "Los duques de Borbón heredan el Beaujolais y la Dombes por estos años.",
+    "text": "The dukes of Bourbon inherit the Beaujolais and the Dombes around these years."
+   },
+   {
+    "anio": 1523,
+    "texto": "Francisco I de Francia confisca el principado por la traición del condestable.",
+    "text": "Francis I of France confiscates the principality for the treason of the constable."
+   },
+   {
+    "anio": 1561,
+    "texto": "La Dombes vuelve a la rama de los Borbón-Montpensier.",
+    "text": "The Dombes returns to the branch of the Bourbon-Montpensiers."
+   },
+   {
+    "anio": 1762,
+    "texto": "La corona de Francia incorpora definitivamente el principado.",
+    "text": "The crown of France finally annexes the principality."
+   }
+  ]
+ },
+ "Delfinado": {
+  "conEnlace": [
+   "FED2HOH",
+   "LUIS11FRA",
+   "CARLOS7FRA"
+  ],
+  "resumen": "Estado de los Alpes, entre el Ródano y la frontera italiana, con capital en Grenoble. Sus condes llevaban el nombre de «delfines». El último lo cedió en 1349 a Francia, con la condición de que lo tuviera el heredero del trono. Por eso los príncipes herederos franceses se llamaron delfines.",
+  "summary": "A state in the Alps, between the Rhône and the Italian border, with its capital at Grenoble. Its counts bore the name of “dauphins”. The last of them ceded it to France in 1349, on condition that the heir to the throne should hold it. For that reason the French crown princes were called dauphins.",
+  "historia": {
+   "origen": "Los condes de Albon crearon el Estado en el siglo XI. Lucharon contra el obispo de Grenoble y contra los Saboya. El emperador Federico Barbarroja concedió a Guigues el derecho de acuñar moneda.",
+   "gobierno": "Tres familias se sucedieron: los Albon, una rama de los duques de Borgoña y los La Tour-du-Pin, desde 1282. Las guerras con los Saboya duraron generaciones. Los delfines buscaron la ayuda de los reyes de Francia.",
+   "desenlace": "Humberto II, arruinado y sin hijos, cedió el país en 1349. Siguió siendo un Estado aparte, con su gobernador y su consejo. El futuro Luis XI lo gobernó en persona desde 1447. Carlos VII lo ocupó nueve años después y lo unió al reino."
+  },
+  "history": {
+   "origen": "The counts of Albon created the state in the 11th century. They fought against the bishop of Grenoble and against the Savoys. Emperor Frederick Barbarossa granted Guigues the right to mint coins.",
+   "gobierno": "Three families succeeded one another: the Albons, a branch of the dukes of Burgundy and the La Tour-du-Pins, from 1282. The wars with the Savoys lasted for generations. The dauphins sought the help of the kings of France.",
+   "desenlace": "Humbert II, ruined and childless, ceded the country in 1349. It remained a separate state, with its governor and its council. The future Louis XI governed it in person from 1447. Charles VII occupied it nine years later and joined it to the kingdom."
+  },
+  "evolucion": [
+   {
+    "anio": 1162,
+    "texto": "Se extingue la primera familia, la de los condes de Albon.",
+    "text": "The first family, that of the counts of Albon, dies out."
+   },
+   {
+    "anio": 1238,
+    "texto": "El delfín se declara vasallo del emperador Federico II.",
+    "text": "The dauphin declares himself a vassal of the emperor Frederick II."
+   },
+   {
+    "anio": 1282,
+    "texto": "La familia de La Tour-du-Pin hereda el Delfinado.",
+    "text": "The La Tour-du-Pin family inherits the Dauphiné."
+   },
+   {
+    "anio": 1349,
+    "texto": "Humberto II cede el país al heredero de la corona de Francia.",
+    "text": "Humbert II cedes the country to the heir to the crown of France."
+   },
+   {
+    "anio": 1447,
+    "texto": "El delfín Luis, futuro Luis XI, se instala en Grenoble y gobierna en persona.",
+    "text": "The dauphin Louis, the future Louis XI, settles in Grenoble and governs in person."
+   },
+   {
+    "anio": 1456,
+    "texto": "Carlos VII de Francia invade el Delfinado, y su hijo huye a Borgoña.",
+    "text": "Charles VII of France invades the Dauphiné, and his son flees to Burgundy."
+   }
+  ]
+ },
+ "Chartres": {
+  "conEnlace": [
+   "FRAN1FRA",
+   "LUIS14FRA"
+  ],
+  "resumen": "Condado al suroeste de París, famoso por su catedral gótica. Perteneció a los condes de Blois y de Champaña desde el siglo X. Una heredera lo cedió a la corona a finales del siglo XIII. Francisco I lo convirtió en ducado, y los primogénitos de los Orleans llevaron después el título.",
+  "summary": "A county south-west of Paris, famous for its Gothic cathedral. It belonged to the counts of Blois and Champagne from the 10th century. An heiress ceded it to the crown at the end of the 13th century. Francis I made it a duchy, and the eldest sons of the house of Orléans later bore the title.",
+  "historia": {
+   "origen": "Chartres era la ciudad de los carnutes, un pueblo de los galos. Los condes de Blois la gobernaron desde el siglo X. Sus tierras, unidas a las de Champaña, rodeaban los dominios del rey de Francia.",
+   "gobierno": "El incendio de 1194 destruyó la catedral anterior. La nueva, consagrada en 1260, es una de las obras mayores del gótico. Miles de peregrinos acudían a ella para rezar a la Virgen.",
+   "desenlace": "Juana de Châtillon cedió el condado a la corona a finales del siglo XIII. Fue ducado desde 1528. Luis XIV lo entregó a la casa de Orleans, que lo conservó hasta la Revolución."
+  },
+  "history": {
+   "origen": "Chartres was the city of the Carnutes, a people of the Gauls. The counts of Blois ruled it from the 10th century. Their lands, joined to those of Champagne, surrounded the domains of the king of France.",
+   "gobierno": "The fire of 1194 destroyed the earlier cathedral. The new one, consecrated in 1260, is one of the greatest works of Gothic art. Thousands of pilgrims came to it to pray to the Virgin.",
+   "desenlace": "Joan of Châtillon ceded the county to the crown at the end of the 13th century. It was a duchy from 1528. Louis XIV gave it to the house of Orléans, which kept it until the Revolution."
+  },
+  "evolucion": [
+   {
+    "anio": 1194,
+    "texto": "Un incendio destruye la catedral, y empieza la construcción de la actual.",
+    "text": "A fire destroys the cathedral, and the building of the present one begins."
+   },
+   {
+    "anio": 1260,
+    "texto": "Se consagra la catedral gótica de Chartres, terminada en pocas décadas.",
+    "text": "The Gothic cathedral of Chartres, finished in a few decades, is consecrated."
+   },
+   {
+    "anio": 1280,
+    "texto": "Juana de Châtillon cede sus derechos sobre el condado a la corona.",
+    "text": "Joan of Châtillon cedes her rights over the county to the crown."
+   },
+   {
+    "anio": 1528,
+    "texto": "Francisco I de Francia convierte Chartres en un ducado.",
+    "text": "Francis I of France makes Chartres a duchy."
+   }
+  ]
+ },
+ "Urgell": {
+  "resumen": "Condado catalán de los Pirineos y de las tierras de Lérida. Nació en tiempos de Carlomagno. Sus condes, casi siempre llamados Armengol, lo extendieron hacia el sur y trasladaron la capital a Balaguer. El último, Jaime II, quiso ser rey de Aragón. Fernando I lo venció en 1413 y se quedó con sus tierras.",
+  "summary": "A Catalan county in the Pyrenees and in the lands of Lleida. It arose in the time of Charlemagne. Its counts, almost always called Ermengol, extended it southwards and moved the capital to Balaguer. The last, James II, wanted to be king of Aragon. Ferdinand I defeated him in 1413 and kept his lands.",
+  "historia": {
+   "origen": "Los carolingios incorporaron el país entre 785 y 790. Wifredo el Velloso lo unió a sus otros condados y lo dejó en 897 a su hijo Sunifredo. Borrell II de Barcelona lo dio después a su hijo Armengol I.",
+   "gobierno": "Los condes conquistaron tierras a los musulmanes. La primera familia terminó en 1231 con la condesa Aurembiaix. Los vizcondes de Cabrera heredaron el condado y lo tuvieron durante casi un siglo.",
+   "desenlace": "Teresa de Entenza llevó Urgell en 1314 a la casa de Barcelona. Su hijo Jaime comenzó la última dinastía. Jaime II el Desdichado perdió la corona de Aragón en el Compromiso de Caspe, se rebeló y fue desposeído."
+  },
+  "history": {
+   "origen": "The Carolingians annexed the country between 785 and 790. Wilfred the Hairy joined it to his other counties and left it in 897 to his son Sunifred. Borrell II of Barcelona later gave it to his son Ermengol I.",
+   "gobierno": "The counts conquered lands from the Muslims. The first family ended in 1231 with Countess Aurembiaix. The viscounts of Cabrera inherited the county and held it for almost a century.",
+   "desenlace": "Teresa of Entenza brought Urgell to the house of Barcelona in 1314. Her son James began the last dynasty. James II the Unfortunate lost the crown of Aragon in the Compromise of Caspe, rebelled and was dispossessed."
+  },
+  "evolucion": [
+   {
+    "anio": 897,
+    "texto": "Wifredo el Velloso deja el condado de Urgell a su hijo Sunifredo.",
+    "text": "Wilfred the Hairy leaves the county of Urgell to his son Sunifred."
+   },
+   {
+    "anio": 992,
+    "texto": "Armengol I, hijo de Borrell II de Barcelona, inicia la primera dinastía propia.",
+    "text": "Ermengol I, son of Borrell II of Barcelona, begins the first dynasty of its own."
+   },
+   {
+    "anio": 1106,
+    "texto": "La capital del condado se traslada a la ciudad de Balaguer.",
+    "text": "The capital of the county is moved to the city of Balaguer."
+   },
+   {
+    "anio": 1231,
+    "texto": "Muere la condesa Aurembiaix, y heredan los vizcondes de Cabrera.",
+    "text": "Countess Aurembiaix dies, and the viscounts of Cabrera inherit."
+   },
+   {
+    "anio": 1314,
+    "texto": "Teresa de Entenza y el futuro Alfonso IV de Aragón reciben el condado.",
+    "text": "Teresa of Entenza and the future Alfonso IV of Aragon receive the county."
+   },
+   {
+    "anio": 1413,
+    "texto": "Fernando I de Aragón vence al conde Jaime II y le quita sus tierras.",
+    "text": "Ferdinand I of Aragon defeats Count James II and takes his lands."
+   }
+  ]
+ },
+ "Vizcondado de Narbona": {
+  "resumen": "Señorío de la costa del Languedoc, alrededor de la ciudad de Narbona. Los vizcondes gobernaron una de las ciudades más antiguas y ricas del sur de Francia. La vizcondesa Ermengarda protegió a los trovadores en el siglo XII. El vizcondado pasó a los condes de Foix y, en 1507, al rey de Francia.",
+  "summary": "A lordship on the coast of Languedoc, around the city of Narbonne. The viscounts ruled one of the oldest and richest cities of southern France. Viscountess Ermengarde protected the troubadours in the 12th century. The viscounty passed to the counts of Foix and, in 1507, to the king of France.",
+  "historia": {
+   "origen": "Narbona fue la capital de una gran provincia romana. Los carolingios pusieron en ella a unos condes. Los vizcondes, que eran sus delegados, se hicieron hereditarios en la segunda mitad del siglo IX.",
+   "gobierno": "El puerto y el arzobispado daban a la ciudad mucha riqueza. Los vizcondes colocaban en la sede a sus hijos menores, y eso causó graves conflictos. Los condes de Tolosa ocuparon el vizcondado entre 1134 y 1143.",
+   "desenlace": "Ermengarda abdicó en 1192 en favor de su sobrino Pedro, de la casa castellana de Lara. Sus descendientes gobernaron hasta que el último vendió Narbona a Gastón IV de Foix en 1447. Gastón de Foix la cambió por Nemours."
+  },
+  "history": {
+   "origen": "Narbonne was the capital of a great Roman province. The Carolingians placed counts in it. The viscounts, who were their delegates, became hereditary in the second half of the 9th century.",
+   "gobierno": "The port and the archbishopric gave the city great wealth. The viscounts placed their younger sons in the see, and that caused serious conflicts. The counts of Toulouse occupied the viscounty between 1134 and 1143.",
+   "desenlace": "Ermengarde abdicated in 1192 in favour of her nephew Peter, of the Castilian house of Lara. Their descendants ruled until the last of them sold Narbonne to Gaston IV of Foix in 1447. Gaston of Foix exchanged it for Nemours."
+  },
+  "evolucion": [
+   {
+    "anio": 1134,
+    "texto": "El conde Alfonso Jordán de Tolosa ocupa el vizcondado.",
+    "text": "Count Alfonso Jordan of Toulouse occupies the viscounty."
+   },
+   {
+    "anio": 1143,
+    "texto": "La vizcondesa Ermengarda recupera el gobierno de Narbona.",
+    "text": "Viscountess Ermengarde recovers the government of Narbonne."
+   },
+   {
+    "anio": 1192,
+    "texto": "Ermengarda abdica, y empieza a gobernar la familia de los Lara.",
+    "text": "Ermengarde abdicates, and the Lara family begins to rule."
+   },
+   {
+    "anio": 1447,
+    "texto": "El último vizconde de la familia vende Narbona a Gastón IV de Foix.",
+    "text": "The last viscount of the family sells Narbonne to Gaston IV of Foix."
+   },
+   {
+    "anio": 1507,
+    "texto": "Gastón de Foix entrega Narbona al rey a cambio del ducado de Nemours.",
+    "text": "Gaston of Foix hands Narbonne to the king in exchange for the duchy of Nemours."
+   }
+  ]
+ },
+ "Condado de Melgueil": {
+  "resumen": "Condado de la costa del Languedoc, al lado de Montpellier. Era pequeño, pero su moneda circulaba por todo el sur de Francia. Uno de los condes lo ofreció al papa en 1085. Lo quisieron los señores de Montpellier, los condes de Barcelona y los de Tolosa. Acabó en manos de los obispos de Maguelone.",
+  "summary": "A county on the coast of Languedoc, next to Montpellier. It was small, but its coinage circulated throughout southern France. One of the counts offered it to the pope in 1085. The lords of Montpellier, the counts of Barcelona and those of Toulouse all wanted it. It ended in the hands of the bishops of Maguelone.",
+  "historia": {
+   "origen": "La ciudad de Maguelone fue destruida por Carlos Martel, y el obispo se refugió tierra adentro. Los condes de la zona tomaron más tarde el nombre de Melgueil. San Benito de Aniane era hijo de uno de ellos.",
+   "gobierno": "El conde Pedro puso el condado bajo la protección de Gregorio VII. Los condes chocaron en el siglo XII con los señores de Montpellier. Beatriz, la heredera, se casó en 1135 con el conde de Provenza.",
+   "desenlace": "La hija de Beatriz se casó con el futuro Raimundo VI de Tolosa, y el condado quedó unido a esa casa. Los reyes de Francia se lo quitaron en el siglo XIII. Los obispos de Maguelone fueron desde entonces sus señores."
+  },
+  "history": {
+   "origen": "The city of Maguelone was destroyed by Charles Martel, and the bishop took refuge inland. The counts of the area later took the name of Melgueil. Saint Benedict of Aniane was the son of one of them.",
+   "gobierno": "Count Peter placed the county under the protection of Gregory VII. In the 12th century the counts clashed with the lords of Montpellier. Beatrice, the heiress, married the count of Provence in 1135.",
+   "desenlace": "Beatrice's daughter married the future Raymond VI of Toulouse, and the county was joined to that house. The kings of France took it from them in the 13th century. The bishops of Maguelone were its lords from then on."
+  },
+  "evolucion": [
+   {
+    "anio": 1085,
+    "texto": "El conde Pedro entrega el condado al papa Gregorio VII y lo recibe como feudo.",
+    "text": "Count Peter hands the county to Pope Gregory VII and receives it as a fief."
+   },
+   {
+    "anio": 1135,
+    "texto": "La condesa Beatriz se casa con el conde de Provenza.",
+    "text": "Countess Beatrice marries the count of Provence."
+   },
+   {
+    "anio": 1172,
+    "texto": "Beatriz deshereda a su hijo y reparte el condado entre su hija y su nieta.",
+    "text": "Beatrice disinherits her son and divides the county between her daughter and her granddaughter."
+   },
+   {
+    "anio": 1173,
+    "texto": "Ermesenda se casa con el heredero de Tolosa y une a su casa el condado.",
+    "text": "Ermessende marries the heir of Toulouse and joins the county to his house."
+   }
+  ]
+ },
+ "Vizcondados Trencavel": {
+  "conEnlace": [
+   "LUIS9"
+  ],
+  "resumen": "Tierras de la familia Trencavel en el Languedoc: Carcasona, Béziers, Albi y otras ciudades. Sus vizcondes vivían entre los condes de Tolosa y los de Barcelona. Toleraron a los cátaros y fueron el primer blanco de la cruzada de 1209. El rey de Francia recibió sus derechos en 1247.",
+  "summary": "The lands of the Trencavel family in Languedoc: Carcassonne, Béziers, Albi and other towns. Their viscounts lived between the counts of Toulouse and those of Barcelona. They tolerated the Cathars and were the first target of the crusade of 1209. The king of France received their rights in 1247.",
+  "historia": {
+   "origen": "Raimundo Bernardo Trencavel, vizconde de Albi y de Nimes, se casó con Ermengarda, la heredera de Béziers. Ella recibió también la mitad de Carcasona hacia 1066. Así se reunió un gran conjunto de tierras.",
+   "gobierno": "Los esposos temían perder la herencia y vendieron sus derechos a los condes de Barcelona, que se los devolvieron como feudo. Los vizcondes renovaron ese pacto en 1150. Buscaban con él un apoyo contra los condes de Tolosa.",
+   "desenlace": "Los cruzados arrasaron Béziers en 1209 y mataron a sus habitantes. Simón de Montfort ocupó todas las tierras. El último vizconde las recuperó en 1224, las perdió de nuevo y cedió sus derechos a Luis IX de Francia."
+  },
+  "history": {
+   "origen": "Raymond Bernard Trencavel, viscount of Albi and Nîmes, married Ermengarde, the heiress of Béziers. She also received half of Carcassonne around 1066. A great group of lands was thus brought together.",
+   "gobierno": "The couple feared losing the inheritance and sold their rights to the counts of Barcelona, who returned them as a fief. The viscounts renewed that pact in 1150. They sought in it a support against the counts of Toulouse.",
+   "desenlace": "The crusaders razed Béziers in 1209 and killed its inhabitants. Simon of Montfort occupied all the lands. The last viscount recovered them in 1224, lost them again and ceded his rights to Louis IX of France."
+  },
+  "evolucion": [
+   {
+    "anio": 1066,
+    "texto": "Ermengarda, esposa de un Trencavel, hereda Béziers y parte de Carcasona.",
+    "text": "Ermengarde, wife of a Trencavel, inherits Béziers and part of Carcassonne."
+   },
+   {
+    "anio": 1150,
+    "texto": "El vizconde renueva el vasallaje al conde de Barcelona.",
+    "text": "The viscount renews his vassalage to the count of Barcelona."
+   },
+   {
+    "anio": 1209,
+    "texto": "Los cruzados destruyen Béziers en la guerra contra los cátaros.",
+    "text": "The crusaders destroy Béziers in the war against the Cathars."
+   },
+   {
+    "anio": 1224,
+    "texto": "Raimundo Trencavel recupera por poco tiempo las tierras de su padre.",
+    "text": "Raymond Trencavel recovers his father's lands for a short time."
+   },
+   {
+    "anio": 1247,
+    "texto": "El último vizconde cede sus derechos a Luis IX de Francia.",
+    "text": "The last viscount cedes his rights to Louis IX of France."
+   }
+  ]
+ },
+ "Condado de Forcalquier": {
+  "resumen": "Condado de la Alta Provenza, en los valles que suben hacia los Alpes. Se separó de Provenza a mediados del siglo XI. Una rama de los condes catalanes de Urgell lo gobernó durante un siglo. Volvió a unirse a Provenza en 1209, y los condes llevaron desde entonces los dos títulos.",
+  "summary": "A county in Upper Provence, in the valleys that rise towards the Alps. It separated from Provence in the middle of the 11th century. A branch of the Catalan counts of Urgell ruled it for a century. It was reunited with Provence in 1209, and the counts bore both titles from then on.",
+  "historia": {
+   "origen": "El condado incluía las tierras de Gap y de Embrun. Tuvo gobierno propio desde 1054. Adelaida, la heredera, se casó con el conde Armengol IV de Urgell y regresó a su tierra en 1096.",
+   "gobierno": "Su hijo Guillermo empezó una dinastía de origen catalán. Los condes defendieron su independencia frente a los de Provenza, que eran de la casa de Barcelona. La guerra entre las dos familias terminó con una boda.",
+   "desenlace": "Garsenda, nieta del último conde, se casó en 1193 con el futuro Alfonso II de Provenza. Su hijo Ramón Berenguer heredó los dos condados. El abuelo quiso romper el pacto, pero lo obligaron a cumplirlo."
+  },
+  "history": {
+   "origen": "The county included the lands of Gap and Embrun. It had its own government from 1054. Adelaide, the heiress, married Count Ermengol IV of Urgell and returned to her land in 1096.",
+   "gobierno": "Her son William began a dynasty of Catalan origin. The counts defended their independence against those of Provence, who were of the house of Barcelona. The struggle between the two families ended with a wedding.",
+   "desenlace": "Garsenda, granddaughter of the last count, married the future Alfonso II of Provence in 1193. Their son Raymond Berengar inherited both counties. The grandfather wanted to break the pact, but was forced to keep it."
+  },
+  "evolucion": [
+   {
+    "anio": 1054,
+    "texto": "El condado de Forcalquier se gobierna separado de Provenza.",
+    "text": "The county of Forcalquier is ruled separately from Provence."
+   },
+   {
+    "anio": 1096,
+    "texto": "Adelaida regresa de Urgell con su hijo Guillermo y hereda el condado.",
+    "text": "Adelaide returns from Urgell with her son William and inherits the county."
+   },
+   {
+    "anio": 1193,
+    "texto": "Garsenda de Sabran se casa con el heredero del conde de Provenza.",
+    "text": "Garsenda of Sabran marries the heir of the count of Provence."
+   },
+   {
+    "anio": 1209,
+    "texto": "Mueren los dos condes, y Ramón Berenguer reúne Provenza y Forcalquier.",
+    "text": "Both counts die, and Raymond Berengar unites Provence and Forcalquier."
+   }
+  ]
+ },
+ "Rouergue": {
+  "conEnlace": [
+   "ENRIQ4FRA"
+  ],
+  "resumen": "Condado del sur de Francia, con capital en Rodez, entre el Macizo Central y el Languedoc. Lo tuvieron los condes de Tolosa y después una familia propia, que prefirió llamarse condes de Rodez. Pasó más tarde a los Armagnac y a los Albret. Enrique IV lo unió a la corona en 1589.",
+  "summary": "A county in southern France, with its capital at Rodez, between the Massif Central and Languedoc. The counts of Toulouse held it and later a family of its own, who preferred to call themselves counts of Rodez. It passed later to the Armagnacs and the Albrets. Henry IV joined it to the crown in 1589.",
+  "historia": {
+   "origen": "Los francos crearon el condado en la época carolingia. La misma familia gobernaba Rouergue y Tolosa. Las dos ramas se separaron a comienzos del siglo X. La condesa Berta, la última, murió hacia 1064.",
+   "gobierno": "El condado volvió entonces a los condes de Tolosa. Alfonso Jordán lo dio en feudo a Ricardo, vizconde de Rodez, en 1119. Sus descendientes gobernaron hasta 1303 y usaron el nombre de Rodez.",
+   "desenlace": "Bernardo VI de Armagnac recibió la herencia. El rey confiscó las tierras de los Armagnac en 1475. El condado acabó en la casa de Albret, que reinaba en Navarra, y entró en la corona con Enrique IV."
+  },
+  "history": {
+   "origen": "The Franks created the county in the Carolingian age. The same family ruled Rouergue and Toulouse. The two branches separated at the beginning of the 10th century. Countess Bertha, the last, died around 1064.",
+   "gobierno": "The county then returned to the counts of Toulouse. Alfonso Jordan granted it as a fief to Richard, viscount of Rodez, in 1119. His descendants ruled until 1303 and used the name of Rodez.",
+   "desenlace": "Bernard VI of Armagnac received the inheritance. The king confiscated the lands of the Armagnacs in 1475. The county ended in the house of Albret, which reigned in Navarre, and entered the crown with Henry IV."
+  },
+  "evolucion": [
+   {
+    "anio": 918,
+    "texto": "Ermengol recibe Rouergue, separado del condado de Tolosa.",
+    "text": "Ermengol receives Rouergue, separated from the county of Toulouse."
+   },
+   {
+    "anio": 1064,
+    "texto": "Muere la condesa Berta, y el condado vuelve a la casa de Tolosa.",
+    "text": "Countess Bertha dies, and the county returns to the house of Toulouse."
+   },
+   {
+    "anio": 1119,
+    "texto": "El conde de Tolosa entrega el país a los vizcondes de Rodez.",
+    "text": "The count of Toulouse grants the country to the viscounts of Rodez."
+   },
+   {
+    "anio": 1303,
+    "texto": "Se extingue la familia de Rodez, y heredan los condes de Armagnac.",
+    "text": "The family of Rodez dies out, and the counts of Armagnac inherit."
+   },
+   {
+    "anio": 1589,
+    "texto": "Enrique IV llega al trono y une el condado a la corona de Francia.",
+    "text": "Henry IV comes to the throne and joins the county to the crown of France."
+   }
+  ]
+ },
+ "Albarracín": {
+  "conEnlace": [
+   "JAIME1AR"
+  ],
+  "resumen": "Señorío independiente en las sierras de Teruel, entre Aragón y Castilla. Había sido un pequeño reino musulmán. Un caballero navarro, Pedro Ruiz de Azagra, lo recibió hacia 1167 de manos del rey Lobo de Murcia. Su familia lo mantuvo durante seis generaciones. Pedro III de Aragón lo conquistó en 1284.",
+  "summary": "An independent lordship in the mountains of Teruel, between Aragon and Castile. It had been a small Muslim kingdom. A Navarrese knight, Pedro Ruiz de Azagra, received it around 1167 from the hands of King Lobo of Murcia. His family held it for six generations. Peter III of Aragon conquered it in 1284.",
+  "historia": {
+   "origen": "La familia bereber de los Banu Razin gobernó aquí un reino independiente desde comienzos del siglo XI. Construyó las murallas y dio nombre a la ciudad. Los almorávides depusieron al último en 1104.",
+   "gobierno": "Los Azagra se declararon vasallos solo de santa María, para no depender de ningún rey. Consiguieron un obispado en 1172. Jaime I de Aragón sitió la ciudad en 1220 y fracasó. La ayuda de Navarra los protegía.",
+   "desenlace": "Juan Núñez de Lara, el último señor independiente, se alió con los franceses contra Aragón. Pedro III logró por fin tomar la ciudad. Jaime II la unió a la corona en 1300 y le dio el título de ciudad."
+  },
+  "history": {
+   "origen": "The Berber family of the Banu Razin ruled an independent kingdom here from the beginning of the 11th century. It built the walls and gave the city its name. The Almoravids deposed the last of them in 1104.",
+   "gobierno": "The Azagras declared themselves vassals of Saint Mary alone, so as not to depend on any king. They obtained a bishopric in 1172. James I of Aragon besieged the city in 1220 and failed. The help of Navarre protected them.",
+   "desenlace": "Juan Núñez de Lara was the last independent lord and allied himself with the French against Aragon. Peter III took the city. James II joined it to the crown in 1300 and gave it the title of city."
+  },
+  "evolucion": [
+   {
+    "anio": 1104,
+    "texto": "Los almorávides deponen al último rey musulmán de Albarracín.",
+    "text": "The Almoravids depose the last Muslim king of Albarracín."
+   },
+   {
+    "anio": 1167,
+    "texto": "Pedro Ruiz de Azagra recibe el señorío del rey Lobo de Murcia.",
+    "text": "Pedro Ruiz de Azagra receives the lordship from King Lobo of Murcia."
+   },
+   {
+    "anio": 1172,
+    "texto": "Albarracín se convierte en sede de un obispo, gracias a los Azagra.",
+    "text": "Albarracín becomes the seat of a bishop, thanks to the Azagras."
+   },
+   {
+    "anio": 1220,
+    "texto": "Jaime I de Aragón asedia la ciudad y tiene que retirarse.",
+    "text": "James I of Aragon besieges the city and has to withdraw."
+   },
+   {
+    "anio": 1284,
+    "texto": "Pedro III de Aragón conquista el señorío a Juan Núñez de Lara.",
+    "text": "Peter III of Aragon conquers the lordship from Juan Núñez de Lara."
+   }
+  ]
+ },
+ "Andorra": {
+  "conEnlace": [
+   "ENRIQ4FRA"
+  ],
+  "resumen": "Pequeño Estado de los Pirineos, entre Cataluña y Francia. Lo gobiernan dos copríncipes: el obispo de Urgell y el jefe del Estado francés, heredero de los condes de Foix. Ese reparto nació de dos acuerdos firmados en 1278 y 1288. Es uno de los Estados más antiguos de Europa.",
+  "summary": "A small state in the Pyrenees, between Catalonia and France. It is governed by two co-princes: the bishop of Urgell and the French head of state, heir of the counts of Foix. That division arose from two agreements signed in 1278 and 1288. It is one of the oldest states in Europe.",
+  "historia": {
+   "origen": "Los valles pertenecían a los condes de Urgell. El conde Borrell II cambió en 988 sus propiedades andorranas por otras de la Iglesia. Armengol VI dio en 1133 al obispo todos los derechos que le quedaban.",
+   "gobierno": "El obispo entregó los valles en feudo a otros señores, y los condes de Foix acabaron por heredarlos. El obispo y el conde lucharon hasta que decidieron compartir el poder. Cada uno nombraba a su veguer y a su juez.",
+   "desenlace": "Los derechos de los Foix pasaron a los reyes de Francia con Enrique IV, y después a los presidentes de la república. Los andorranos se reunían en su propio Consejo. Aprobaron su primera constitución en 1993."
+  },
+  "history": {
+   "origen": "The valleys belonged to the counts of Urgell. Count Borrell II exchanged his Andorran properties in 988 for others of the Church. Ermengol VI gave the bishop in 1133 all the rights he had left.",
+   "gobierno": "The bishop granted the valleys as a fief to other lords, and the counts of Foix finally inherited them. The bishop and the count fought until they decided to share power. Each appointed his own magistrate and his own judge.",
+   "desenlace": "The rights of the Foix passed to the kings of France with Henry IV, and later to the presidents of the republic. The Andorrans met in their own Council. They approved their first constitution in 1993."
+  },
+  "evolucion": [
+   {
+    "anio": 988,
+    "texto": "El conde Borrell II cede al obispo de Urgell sus tierras de Andorra.",
+    "text": "Count Borrell II cedes his lands in Andorra to the bishop of Urgell."
+   },
+   {
+    "anio": 1133,
+    "texto": "Armengol VI de Urgell entrega a la Iglesia todos sus derechos en los valles.",
+    "text": "Ermengol VI of Urgell gives the Church all his rights in the valleys."
+   },
+   {
+    "anio": 1278,
+    "texto": "El obispo y el conde de Foix acuerdan compartir el gobierno de Andorra.",
+    "text": "The bishop and the count of Foix agree to share the government of Andorra."
+   },
+   {
+    "anio": 1288,
+    "texto": "Un segundo acuerdo completa el reparto entre los dos señores.",
+    "text": "A second agreement completes the division between the two lords."
+   },
+   {
+    "anio": 1993,
+    "texto": "Los andorranos aprueban su constitución, que conserva a los dos copríncipes.",
+    "text": "The Andorrans approve their constitution, which keeps the two co-princes."
+   }
+  ]
+ },
+ "Emirato de Mallorca": {
+  "resumen": "Reino musulmán de las islas Baleares, con capital en la actual Palma. Se separó del reino de Denia en 1076. Una flota de pisanos y catalanes saqueó la ciudad en 1115. La familia de los Banu Ganiya hizo de la isla el último refugio de los almorávides, hasta 1203.",
+  "summary": "A Muslim kingdom of the Balearic Islands, with its capital at what is now Palma. It separated from the kingdom of Denia in 1076. A fleet of Pisans and Catalans sacked the city in 1115. The family of the Banu Ghaniya made the island the last refuge of the Almoravids, until 1203.",
+  "historia": {
+   "origen": "Los musulmanes de Córdoba ocuparon las islas en 903. Al deshacerse el califato, dependieron del rey de Denia. El rey de Zaragoza conquistó Denia en 1076, y el gobernador de Mallorca se proclamó emir.",
+   "gobierno": "Los barcos mallorquines atacaban las costas cristianas. Pisa y el conde Ramón Berenguer III de Barcelona organizaron una expedición y tomaron la ciudad. Los almorávides llegaron poco después y se quedaron con las islas.",
+   "desenlace": "Los almohades vencieron a los almorávides en la península, pero no en Mallorca. Los Banu Ganiya gobernaron desde ella con independencia y lucharon en África. El califa almohade conquistó la isla en 1203."
+  },
+  "history": {
+   "origen": "The Muslims of Córdoba occupied the islands in 903. When the caliphate broke up, they depended on the king of Denia. The king of Zaragoza conquered Denia in 1076, and the governor of Mallorca proclaimed himself emir.",
+   "gobierno": "The Mallorcan ships attacked the Christian coasts. Pisa and Count Ramon Berenguer III of Barcelona organised an expedition and took the city. The Almoravids arrived soon afterwards and kept the islands.",
+   "desenlace": "The Almohads defeated the Almoravids in the peninsula, but not in Mallorca. The Banu Ghaniya ruled from it independently and fought in Africa. The Almohad caliph conquered the island in 1203."
+  },
+  "evolucion": [
+   {
+    "anio": 903,
+    "texto": "Las islas Baleares entran en el emirato de Córdoba.",
+    "text": "The Balearic Islands enter the emirate of Córdoba."
+   },
+   {
+    "anio": 1076,
+    "texto": "El gobernador de Mallorca se proclama emir tras la caída de Denia.",
+    "text": "The governor of Mallorca proclaims himself emir after the fall of Denia."
+   },
+   {
+    "anio": 1115,
+    "texto": "Pisanos y catalanes toman la ciudad, y los almorávides la ocupan después.",
+    "text": "Pisans and Catalans take the city, and the Almoravids occupy it afterwards."
+   },
+   {
+    "anio": 1158,
+    "texto": "Los Banu Ganiya mantienen en la isla el último Estado almorávide.",
+    "text": "The Banu Ghaniya maintain the last Almoravid state on the island."
+   },
+   {
+    "anio": 1203,
+    "texto": "El califa almohade conquista Mallorca y acaba con los Banu Ganiya.",
+    "text": "The Almohad caliph conquers Mallorca and puts an end to the Banu Ghaniya."
+   }
+  ]
+ },
+ "Emirato de Valencia": {
+  "resumen": "Reino musulmán que nació al deshacerse el califato de Córdoba. Lo gobernaron descendientes de Almanzor, y vivió una época de prosperidad. Los reyes de Toledo lo dominaron varias veces. El Cid lo sometió a tributo y conquistó la ciudad de Valencia en 1094.",
+  "summary": "A Muslim kingdom that arose when the caliphate of Córdoba broke up. Descendants of Almanzor ruled it, and it enjoyed a time of prosperity. The kings of Toledo dominated it several times. El Cid made it pay tribute and conquered the city of Valencia in 1094.",
+  "historia": {
+   "origen": "Dos servidores de la familia de Almanzor, Mubarak y Muzaffar, tomaron el poder en Valencia hacia 1010. El segundo murió en un accidente, y el pueblo echó al primero. El señor de Tortosa ocupó su lugar en 1017.",
+   "gobierno": "Un nieto de Almanzor gobernó desde 1021 y se apoderó de Murcia y Almería. El rey de Toledo ocupó Valencia en 1065 y la conservó hasta su muerte, diez años después. La familia de Almanzor volvió entonces al poder.",
+   "desenlace": "Alfonso VI de León y Castilla puso en Valencia a al-Qadir, el rey que le había entregado Toledo. El Cid lo protegió a cambio de dinero. Los valencianos lo mataron, y el Cid sitió y tomó la ciudad."
+  },
+  "history": {
+   "origen": "Two servants of the family of Almanzor, Mubarak and Muzaffar, took power in Valencia around 1010. The second died in an accident, and the people drove out the first. The lord of Tortosa took his place in 1017.",
+   "gobierno": "A grandson of Almanzor ruled from 1021 and seized Murcia and Almería. The king of Toledo occupied Valencia in 1065 and kept it until his death, ten years later. The family of Almanzor then returned to power.",
+   "desenlace": "Alfonso VI of León and Castile placed al-Qadir, the king who had handed him Toledo, in Valencia. El Cid protected him in return for money. The Valencians killed him, and El Cid besieged and took the city."
+  },
+  "evolucion": [
+   {
+    "anio": 1010,
+    "texto": "Dos servidores de la familia de Almanzor toman el poder en Valencia.",
+    "text": "Two servants of the family of Almanzor take power in Valencia."
+   },
+   {
+    "anio": 1021,
+    "texto": "Un nieto de Almanzor empieza un gobierno largo y próspero.",
+    "text": "A grandson of Almanzor begins a long and prosperous rule."
+   },
+   {
+    "anio": 1065,
+    "texto": "El rey al-Mamún de Toledo ocupa el reino de Valencia.",
+    "text": "King al-Mamun of Toledo occupies the kingdom of Valencia."
+   },
+   {
+    "anio": 1085,
+    "texto": "Alfonso VI entrega Valencia a al-Qadir a cambio de Toledo.",
+    "text": "Alfonso VI gives Valencia to al-Qadir in exchange for Toledo."
+   },
+   {
+    "anio": 1094,
+    "texto": "El Cid conquista la ciudad de Valencia después de un largo asedio.",
+    "text": "El Cid conquers the city of Valencia after a long siege."
+   }
+  ]
+ },
+ "Emirato de Sevilla": {
+  "resumen": "El reino musulmán más poderoso del siglo XI en la península ibérica. La familia de los abadíes lo fundó en 1023 y conquistó casi todo el suroeste. Al-Mutamid, su último rey, fue también un gran poeta. Pidió ayuda a los almorávides, y ellos le quitaron el reino.",
+  "summary": "The most powerful Muslim kingdom of the 11th century in the Iberian Peninsula. The Abbadid family founded it in 1023 and conquered almost the whole south-west. Al-Mutamid, its last king, was also a great poet. He asked the Almoravids for help, and they took the kingdom from him.",
+  "historia": {
+   "origen": "Sevilla se separó de Córdoba cuando el califato se hundía. El juez de la ciudad, de la familia de los abadíes, tomó el gobierno en 1023. Su victoria representó el triunfo de los árabes nacidos en la península.",
+   "gobierno": "Al-Mutadid conquistó uno a uno los pequeños reinos vecinos, hasta el Algarve. Su hijo al-Mutamid se apoderó de Córdoba y de otras tierras. La corte de Sevilla fue la más brillante de su tiempo.",
+   "desenlace": "Los reyes cristianos avanzaban y exigían tributos. Los almorávides cruzaron el estrecho y vencieron a los cristianos en 1086. Después se volvieron contra los reyes musulmanes y ocuparon Sevilla. Fernando III la conquistó en 1248."
+  },
+  "history": {
+   "origen": "Seville separated from Córdoba when the caliphate was collapsing. The judge of the city, of the Abbadid family, took power in 1023. His victory represented the triumph of the Arabs born in the peninsula.",
+   "gobierno": "Al-Mutadid conquered the small neighbouring kingdoms one by one, as far as the Algarve. His son al-Mutamid seized Córdoba and other lands. The court of Seville was the most brilliant of its time.",
+   "desenlace": "The Christian kings were advancing and demanding tribute. The Almoravids crossed the strait and defeated the Christians in 1086. They then turned against the Muslim kings and occupied Seville. Ferdinand III conquered it in 1248."
+  },
+  "evolucion": [
+   {
+    "anio": 1023,
+    "texto": "La familia de los abadíes toma el poder y se separa de Córdoba.",
+    "text": "The Abbadid family takes power and separates from Córdoba."
+   },
+   {
+    "anio": 1051,
+    "texto": "El rey de Sevilla incorpora el pequeño reino de Niebla, su vecino.",
+    "text": "The king of Seville annexes the small kingdom of Niebla, his neighbour."
+   },
+   {
+    "anio": 1078,
+    "texto": "Al-Mutamid extiende su poder hasta las ciudades de Córdoba y Murcia.",
+    "text": "Al-Mutamid extends his power to the cities of Córdoba and Murcia."
+   },
+   {
+    "anio": 1090,
+    "texto": "Los almorávides empiezan la conquista del reino de Sevilla.",
+    "text": "The Almoravids begin the conquest of the kingdom of Seville."
+   },
+   {
+    "anio": 1248,
+    "texto": "Fernando III de Castilla conquista la ciudad de Sevilla.",
+    "text": "Ferdinand III of Castile conquers the city of Seville."
+   }
+  ]
+ },
+ "Emirato de Murcia": {
+  "resumen": "Reino musulmán del sureste de la península ibérica. Su momento de mayor fuerza llegó con Ibn Mardanis, al que los cristianos llamaban el rey Lobo. Resistió a los almohades durante veinticinco años. Ibn Hud lo levantó de nuevo contra ellos en 1228. Castilla lo sometió en 1243.",
+  "summary": "A Muslim kingdom in the south-east of the Iberian Peninsula. Its moment of greatest strength came with Ibn Mardanish, whom the Christians called King Lobo. He resisted the Almohads for twenty-five years. Ibn Hud raised it again against them in 1228. Castile subdued it in 1243.",
+  "historia": {
+   "origen": "Murcia se fundó hacia 825 y fue capital de su región. Tuvo reyes propios en el siglo XI y también dependió de Almería y de Valencia. El rey de Sevilla la conquistó en 1078, y los almorávides, poco después.",
+   "gobierno": "Ibn Mardanis se hizo rey en 1147, cuando cayeron los almorávides. Dominó Valencia y buscó la alianza de Alfonso VII de León y Castilla. Los almohades solo tomaron Murcia después de su muerte, en 1172.",
+   "desenlace": "Ibn Hud se rebeló en 1228 y reunió gran parte del país musulmán. Murió diez años después, y sus herederos se disputaron el poder. Los murcianos aceptaron la protección de Castilla en 1243."
+  },
+  "history": {
+   "origen": "Murcia was founded around 825 and was the capital of its region. It had its own kings in the 11th century and also depended on Almería and Valencia. The king of Seville conquered it in 1078, and the Almoravids soon afterwards.",
+   "gobierno": "Ibn Mardanish became king in 1147, when the Almoravids fell. He ruled Valencia and sought the alliance of Alfonso VII of León and Castile. The Almohads took Murcia only after his death, in 1172.",
+   "desenlace": "Ibn Hud rebelled in 1228 and brought together much of the Muslim country. He died ten years later, and his heirs disputed power. The Murcians accepted the protection of Castile in 1243."
+  },
+  "evolucion": [
+   {
+    "anio": 1078,
+    "texto": "El rey de Sevilla conquista Murcia y acaba con su primera dinastía.",
+    "text": "The king of Seville conquers Murcia and puts an end to its first dynasty."
+   },
+   {
+    "anio": 1147,
+    "texto": "Ibn Mardanis, el rey Lobo, toma el poder en Murcia y en Valencia.",
+    "text": "Ibn Mardanish, King Lobo, takes power in Murcia and Valencia."
+   },
+   {
+    "anio": 1172,
+    "texto": "Muere el rey Lobo, y los almohades ocupan sus tierras.",
+    "text": "King Lobo dies, and the Almohads occupy his lands."
+   },
+   {
+    "anio": 1228,
+    "texto": "Ibn Hud se rebela contra los almohades y gobierna desde Murcia.",
+    "text": "Ibn Hud rebels against the Almohads and rules from Murcia."
+   },
+   {
+    "anio": 1244,
+    "texto": "El tratado de Almizra reconoce Murcia como tierra de Castilla.",
+    "text": "The Treaty of Almizra recognises Murcia as land of Castile."
+   },
+   {
+    "anio": 1266,
+    "texto": "Jaime I de Aragón toma Murcia, que se había rebelado, y la entrega a Castilla.",
+    "text": "James I of Aragon takes Murcia, which had rebelled, and hands it to Castile."
+   }
+  ],
+  "conEnlace": [
+   "JAIME1AR"
+  ]
+ },
+ "Emirato de Niebla": {
+  "resumen": "Pequeño reino musulmán del suroeste de la península ibérica, en la actual provincia de Huelva. Tuvo dos épocas de independencia, una en el siglo XI y otra en el XIII. Sevilla acabó con la primera. Alfonso X de Castilla lo conquistó después de un asedio de nueve meses, que empezó en 1261.",
+  "summary": "A small Muslim kingdom in the south-west of the Iberian Peninsula, in the present province of Huelva. It had two periods of independence, one in the 11th century and another in the 13th. Seville put an end to the first. Alfonso X of Castile conquered it after a siege of nine months, which began in 1261.",
+  "historia": {
+   "origen": "Niebla fue ciudad romana y sede de un obispo en tiempos de los visigodos. Los musulmanes la tomaron en 713. Cuando cayó el califato de Córdoba, una familia local formó en ella un reino, en 1023.",
+   "gobierno": "El rey de Sevilla lo incorporó en 1051. Los almohades conquistaron la ciudad un siglo después. La crisis de su imperio, en el siglo XIII, permitió a Niebla tener otra vez un rey propio.",
+   "desenlace": "Alfonso X sitió la ciudad durante nueve meses y la tomó. El reino musulmán desapareció. Niebla fue más tarde un condado de la familia Guzmán, los señores de Sanlúcar."
+  },
+  "history": {
+   "origen": "Niebla was a Roman city and the seat of a bishop in the time of the Visigoths. The Muslims took it in 713. When the caliphate of Córdoba fell, a local family formed a kingdom in it, in 1023.",
+   "gobierno": "The king of Seville annexed it in 1051. The Almohads conquered the city a century later. The crisis of their empire, in the 13th century, allowed Niebla to have its own king again.",
+   "desenlace": "Alfonso X besieged the city for nine months and took it. The Muslim kingdom disappeared. Niebla was later a county of the Guzmán family, the lords of Sanlúcar."
+  },
+  "evolucion": [
+   {
+    "anio": 713,
+    "texto": "Los musulmanes conquistan la antigua ciudad visigoda de Niebla.",
+    "text": "The Muslims conquer the old Visigothic city of Niebla."
+   },
+   {
+    "anio": 1023,
+    "texto": "Niebla se convierte en un reino independiente tras la caída del califato.",
+    "text": "Niebla becomes an independent kingdom after the fall of the caliphate."
+   },
+   {
+    "anio": 1051,
+    "texto": "El rey de Sevilla obliga a su rey a entregar la ciudad.",
+    "text": "The king of Seville forces its king to hand over the city."
+   },
+   {
+    "anio": 1150,
+    "texto": "Los almohades ocupan Niebla y la unen a su imperio.",
+    "text": "The Almohads occupy Niebla and join it to their empire."
+   },
+   {
+    "anio": 1261,
+    "texto": "Alfonso X de Castilla empieza el asedio de Niebla, que se rinde nueve meses después.",
+    "text": "Alfonso X of Castile begins the siege of Niebla, which surrenders nine months later."
+   }
+  ]
+ },
+ "Marquesado de Ceva": {
+  "resumen": "Marquesado del sur del Piamonte, en el camino entre Turín y el mar. Una rama de los descendientes de Aleramo lo formó en el siglo XII. Los señores se repartieron tantas veces la herencia que perdieron fuerza. Pasó por manos de Milán, Francia y España antes de llegar a Saboya en 1559.",
+  "summary": "A marquisate in southern Piedmont, on the road between Turin and the sea. A branch of the descendants of Aleramo formed it in the 12th century. The lords divided the inheritance so many times that they lost strength. It passed through the hands of Milan, France and Spain before reaching Savoy in 1559.",
+  "historia": {
+   "origen": "Ceva formó parte de la marca que el rey Berengario II dio a Aleramo en el siglo X. Anselmo, uno de los hijos de Bonifacio del Vasto, la recibió en un reparto. Sus herederos se llamaron marqueses de Ceva.",
+   "gobierno": "Jorge II, llamado el Enano, intervino en todas las guerras del sur del Piamonte. Los marqueses y los demás señores formaban juntos una especie de comuna. Concedieron libertades a los vecinos en 1357.",
+   "desenlace": "Los Visconti y los Orleans fueron sus señores en el siglo XIV. El ducado de Saboya se quedó con Ceva en 1559. La fortaleza resistió a los soldados de Bonaparte en 1796 y se entregó solo después del armisticio."
+  },
+  "history": {
+   "origen": "Ceva was part of the march that King Berengar II gave to Aleramo in the 10th century. Anselm, one of the sons of Boniface del Vasto, received it in a division. His heirs were called marquises of Ceva.",
+   "gobierno": "George II, called the Dwarf, took part in all the wars of southern Piedmont. The marquises and the other lords together formed a kind of commune. They granted liberties to the inhabitants in 1357.",
+   "desenlace": "The Visconti and the Orléans were its lords in the 14th century. The duchy of Savoy took Ceva in 1559. The fortress held out against the soldiers of Bonaparte in 1796 and surrendered only after the armistice."
+  },
+  "evolucion": [
+   {
+    "anio": 1174,
+    "texto": "Los herederos de Anselmo del Vasto toman el nombre de marqueses de Ceva.",
+    "text": "The heirs of Anselm del Vasto take the name of marquises of Ceva."
+   },
+   {
+    "anio": 1351,
+    "texto": "El marquesado reconoce la autoridad de los Visconti de Milán.",
+    "text": "The marquisate recognises the authority of the Visconti of Milan."
+   },
+   {
+    "anio": 1387,
+    "texto": "Ceva pasa a los duques de Orleans con la herencia de los Visconti.",
+    "text": "Ceva passes to the dukes of Orléans with the inheritance of the Visconti."
+   },
+   {
+    "anio": 1408,
+    "texto": "El marquesado se divide en dos partes, con dos capitanes elegidos cada año.",
+    "text": "The marquisate is divided into two parts, with two captains chosen every year."
+   },
+   {
+    "anio": 1559,
+    "texto": "La casa de Saboya toma posesión del territorio de Ceva.",
+    "text": "The house of Savoy takes possession of the territory of Ceva."
+   }
+  ]
+ },
+ "Condado de Pitigliano": {
+  "resumen": "Condado del sur de Toscana, en una ciudad construida sobre una roca. Fue de los Aldobrandeschi y pasó por matrimonio a los Orsini de Roma. Niccolò Orsini, el conde más famoso, mandó los ejércitos de Venecia. Los grandes duques de Toscana se quedaron con el condado en 1604.",
+  "summary": "A county in southern Tuscany, in a town built on a rock. It belonged to the Aldobrandeschi and passed by marriage to the Orsini of Rome. Niccolò Orsini, the most famous count, commanded the armies of Venice. The grand dukes of Tuscany took over the county in 1604.",
+  "historia": {
+   "origen": "La familia Aldobrandeschi dominaba la Maremma, la región entre el Fiora y el mar. Anastasia de Montfort, su heredera, se casó con Gentile Orsini. Le llevó Sovana, Sorano y Pitigliano.",
+   "gobierno": "Los Orsini lucharon sin descanso contra la república de Siena, que les quitó Sovana. Pitigliano fue desde entonces la capital y dio nombre al condado. Los condes construyeron el castillo y el acueducto.",
+   "desenlace": "Las peleas dentro de la familia arruinaron el condado en el siglo XVI. Los Médici aprovecharon la ocasión para intervenir. La ciudad tuvo una importante comunidad de judíos, que después emigró a Livorno y a Florencia."
+  },
+  "history": {
+   "origen": "The Aldobrandeschi family controlled the Maremma, the region between the Fiora and the sea. Anastasia de Montfort, its heiress, married Gentile Orsini. She brought him Sovana, Sorano and Pitigliano.",
+   "gobierno": "The Orsini fought without rest against the republic of Siena, which took Sovana from them. From then on Pitigliano was the capital and gave its name to the county. The counts built the castle and the aqueduct.",
+   "desenlace": "Quarrels within the family ruined the county in the 16th century. The Medici took the opportunity to intervene. The town had an important Jewish community, which later moved to Livorno and Florence."
+  },
+  "evolucion": [
+   {
+    "anio": 1293,
+    "texto": "Anastasia de Montfort lleva la herencia de la Maremma a los Orsini por esta época.",
+    "text": "Anastasia de Montfort brings the inheritance of the Maremma to the Orsini around this time."
+   },
+   {
+    "anio": 1410,
+    "texto": "Los Orsini empiezan a usar el título de condes de Pitigliano.",
+    "text": "The Orsini begin to use the title of counts of Pitigliano."
+   },
+   {
+    "anio": 1416,
+    "texto": "Siena quita a los condes sus tierras de Orbetello y del monte Argentario.",
+    "text": "Siena takes from the counts their lands of Orbetello and Monte Argentario."
+   },
+   {
+    "anio": 1545,
+    "texto": "Gian Francesco Orsini manda construir el acueducto de la ciudad.",
+    "text": "Gian Francesco Orsini has the aqueduct of the town built."
+   },
+   {
+    "anio": 1604,
+    "texto": "El condado pasa al gran ducado de Toscana de los Médici.",
+    "text": "The county passes to the grand duchy of Tuscany of the Medici."
+   }
+  ]
+ },
+ "Obispado de Belluno y Feltre": {
+  "resumen": "Dos pequeños obispados de los Alpes venecianos, gobernados casi siempre por la misma persona. Los obispos tenían poderes de conde. Las familias da Romano y da Camino les quitaron el poder real en el siglo XIII. Venecia se quedó con las dos ciudades en 1404.",
+  "summary": "Two small bishoprics in the Venetian Alps, almost always governed by the same person. The bishops had the powers of a count. The da Romano and da Camino families took real power from them in the 13th century. Venice took over the two cities in 1404.",
+  "historia": {
+   "origen": "Los emperadores dieron a los obispos el gobierno de sus ciudades. Feltre se unió a la liga de las ciudades contra Federico Barbarroja, pero reconoció al emperador después de la tregua de Venecia de 1177.",
+   "gobierno": "La comuna de Treviso amenazaba a las dos ciudades, y estas se unieron a finales del siglo XII. Ezzelino da Romano las conquistó. El obispo Adalgerio nombró capitán a Gherardo da Camino en 1265.",
+   "desenlace": "Los obispos conservaron solo el título de señores. Las dos ciudades aceptaron el gobierno de Venecia en 1404. Las tropas imperiales quemaron Feltre dos veces, en 1509 y 1510, y los venecianos la reconstruyeron."
+  },
+  "history": {
+   "origen": "The emperors gave the bishops the government of their cities. Feltre joined the league of the cities against Frederick Barbarossa, but recognised the emperor after the truce of Venice of 1177.",
+   "gobierno": "The commune of Treviso threatened both cities, and they united at the end of the 12th century. Ezzelino da Romano conquered them. Bishop Adalgerio appointed Gherardo da Camino captain in 1265.",
+   "desenlace": "The bishops kept only the title of lords. Both cities accepted the government of Venice in 1404. The imperial troops burned Feltre twice, in 1509 and 1510, and the Venetians rebuilt it."
+  },
+  "evolucion": [
+   {
+    "anio": 1177,
+    "texto": "Feltre reconoce al emperador y le pide que confirme sus privilegios.",
+    "text": "Feltre recognises the emperor and asks him to confirm its privileges."
+   },
+   {
+    "anio": 1247,
+    "texto": "Feltre y Belluno se ponen bajo la protección de la familia da Camino.",
+    "text": "Feltre and Belluno place themselves under the protection of the da Camino family."
+   },
+   {
+    "anio": 1265,
+    "texto": "El obispo nombra a Gherardo da Camino capitán de las dos ciudades.",
+    "text": "The bishop appoints Gherardo da Camino captain of the two cities."
+   },
+   {
+    "anio": 1404,
+    "texto": "Venecia ocupa Belluno y Feltre y las gobierna hasta 1797.",
+    "text": "Venice occupies Belluno and Feltre and governs them until 1797."
+   },
+   {
+    "anio": 1510,
+    "texto": "El ejército imperial destruye Feltre por segunda vez en dos años.",
+    "text": "The imperial army destroys Feltre for the second time in two years."
+   }
+  ]
+ },
+ "Obispado de Ceneda": {
+  "resumen": "Pequeño Estado de los obispos de Ceneda, al norte de Treviso, en la actual Vittorio Veneto. Los obispos tenían en su ciudad los poderes de un conde. Venecia respetó al principio ese gobierno y lo recortó poco a poco. El Senado veneciano lo suprimió en 1768.",
+  "summary": "A small state of the bishops of Ceneda, north of Treviso, in what is now Vittorio Veneto. The bishops had the powers of a count in their city. Venice at first respected that government and cut it back little by little. The Venetian Senate abolished it in 1768.",
+  "historia": {
+   "origen": "El obispado heredó la sede de la antigua ciudad de Oderzo. Ceneda ya era importante en tiempos de los reyes carolingios. Los obispos recibieron más tarde el poder sobre la ciudad y lo mantuvieron frente a la comuna.",
+   "gobierno": "Treviso quiso dominar Ceneda desde 1147. También la amenazaron las familias da Camino y da Romano y los patriarcas de Aquilea. Los señores de Verona la ocuparon en 1328.",
+   "desenlace": "La ciudad hizo un pacto con Venecia en 1337. La república discutió con el papa sobre los derechos del obispo a comienzos del siglo XVII. Un decreto del Senado acabó con el gobierno episcopal."
+  },
+  "history": {
+   "origen": "The bishopric inherited the see of the ancient city of Oderzo. Ceneda was already important in the time of the Carolingian kings. The bishops later received power over the city and maintained it against the commune.",
+   "gobierno": "Treviso wanted to control Ceneda from 1147. The da Camino and da Romano families and the patriarchs of Aquileia also threatened it. The lords of Verona occupied it in 1328.",
+   "desenlace": "The city made a pact with Venice in 1337. The republic argued with the pope over the rights of the bishop at the beginning of the 17th century. A decree of the Senate put an end to episcopal government."
+  },
+  "evolucion": [
+   {
+    "anio": 1147,
+    "texto": "Treviso impone por primera vez su autoridad sobre Ceneda.",
+    "text": "Treviso imposes its authority on Ceneda for the first time."
+   },
+   {
+    "anio": 1328,
+    "texto": "Los Della Scala, señores de Verona, ocupan la ciudad y sus tierras.",
+    "text": "The Della Scala, lords of Verona, occupy the city and its lands."
+   },
+   {
+    "anio": 1337,
+    "texto": "Ceneda se pone de acuerdo con Venecia, que respeta al obispo.",
+    "text": "Ceneda comes to an agreement with Venice, which respects the bishop."
+   },
+   {
+    "anio": 1388,
+    "texto": "El dominio de Venecia sobre la ciudad pasa a ser definitivo.",
+    "text": "The rule of Venice over the city becomes definitive."
+   },
+   {
+    "anio": 1768,
+    "texto": "El Senado de Venecia suprime el poder político de los obispos.",
+    "text": "The Senate of Venice abolishes the political power of the bishops."
+   }
+  ]
+ },
+ "Obispado de Luni": {
+  "resumen": "Estado de los obispos de Luni, en la frontera entre Liguria y Toscana. La antigua ciudad romana vivía de su puerto y del mármol. Los ataques de los piratas la arruinaron. Los obispos se trasladaron a Sarzana en 1204 y gobernaron las tierras vecinas como condes.",
+  "summary": "The state of the bishops of Luni, on the border between Liguria and Tuscany. The ancient Roman city lived from its port and from marble. The attacks of pirates ruined it. The bishops moved to Sarzana in 1204 and governed the neighbouring lands as counts.",
+  "historia": {
+   "origen": "Luni tuvo obispos importantes en tiempos del Imperio bizantino. El rey lombardo Rotario la conquistó hacia 643. La ciudad dependía del mar, y cuando los barcos dejaron de protegerla quedó indefensa.",
+   "gobierno": "Los sarracenos la saquearon en 849 y los normandos hacia 860. El último gran ataque llegó en 1016. Los habitantes se fueron poco a poco a otros pueblos del valle, sobre todo a Sarzana.",
+   "desenlace": "Sarzana se convirtió en comuna en el siglo XII. El obispo pactó con los vecinos y se instaló allí. El papa Inocencio III aprobó el traslado en 1204, y Luni quedó abandonada."
+  },
+  "history": {
+   "origen": "Luni had important bishops in the time of the Byzantine Empire. The Lombard king Rothari conquered it around 643. The city depended on the sea, and when ships no longer protected it, it was left defenceless.",
+   "gobierno": "The Saracens sacked it in 849 and the Normans around 860. The last great attack came in 1016. The inhabitants gradually moved to other places in the valley, above all to Sarzana.",
+   "desenlace": "Sarzana became a commune in the 12th century. The bishop made an agreement with its citizens and settled there. Pope Innocent III approved the move in 1204, and Luni was abandoned."
+  },
+  "evolucion": [
+   {
+    "anio": 643,
+    "texto": "El rey lombardo Rotario conquista la ciudad a los bizantinos.",
+    "text": "The Lombard king Rothari conquers the city from the Byzantines."
+   },
+   {
+    "anio": 849,
+    "texto": "Los piratas sarracenos saquean Luni y destruyen parte de la ciudad.",
+    "text": "Saracen pirates sack Luni and destroy part of the city."
+   },
+   {
+    "anio": 860,
+    "texto": "Los normandos atacan la ciudad durante una expedición por el Mediterráneo.",
+    "text": "The Normans attack the city during an expedition through the Mediterranean."
+   },
+   {
+    "anio": 1016,
+    "texto": "Los sarracenos devastan Luni por última vez.",
+    "text": "The Saracens devastate Luni for the last time."
+   },
+   {
+    "anio": 1204,
+    "texto": "El papa autoriza el traslado del obispo a la ciudad de Sarzana.",
+    "text": "The pope authorises the bishop's move to the city of Sarzana."
+   }
+  ]
+ },
+ "Condado de Mansfeld": {
+  "conEnlace": [
+   "CARLOS5"
+  ],
+  "resumen": "Condado de Sajonia, al este del Harz, famoso por sus minas de cobre. Martín Lutero nació en él, y sus condes fueron de los primeros en apoyarlo. La familia se dividió en muchas ramas y se llenó de deudas. Los vecinos poderosos administraron el condado desde 1570.",
+  "summary": "A county in Saxony, east of the Harz, famous for its copper mines. Martin Luther was born in it, and its counts were among the first to support him. The family divided into many branches and ran up debts. Its powerful neighbours administered the county from 1570.",
+  "historia": {
+   "origen": "Los condes tomaron el nombre de su castillo. Hoyer de Mansfeld fue general del emperador Enrique V y luchó contra los sajones en 1113. La herencia pasó en el siglo XIII a la familia de Querfurt por un matrimonio.",
+   "gobierno": "Los condes se repartieron el castillo y las tierras en 1475. Alberto VII introdujo la Reforma y mantuvo una estrecha amistad con Lutero, que intervino varias veces en las peleas de la familia.",
+   "desenlace": "Alberto luchó contra Carlos V y perdió sus tierras, que recuperó en 1552. Sajonia, Magdeburgo y Halberstadt embargaron el condado por las deudas. La última rama se extinguió en 1780."
+  },
+  "history": {
+   "origen": "The counts took the name of their castle. Hoyer of Mansfeld was a general of the emperor Henry V and fought against the Saxons in 1113. The inheritance passed in the 13th century to the Querfurt family through a marriage.",
+   "gobierno": "The counts divided the castle and the lands in 1475. Albert VII introduced the Reformation and kept a close friendship with Luther, who intervened several times in the quarrels of the family.",
+   "desenlace": "Albert fought against Charles V and lost his lands, which he recovered in 1552. Saxony, Magdeburg and Halberstadt seized the county for its debts. The last branch died out in 1780."
+  },
+  "evolucion": [
+   {
+    "anio": 1113,
+    "texto": "El conde Hoyer combate a los sajones rebeldes en nombre de Enrique V.",
+    "text": "Count Hoyer fights the rebel Saxons in the name of Henry V."
+   },
+   {
+    "anio": 1475,
+    "texto": "La familia se divide en dos ramas, que comparten el mismo castillo.",
+    "text": "The family divides into two branches, which share the same castle."
+   },
+   {
+    "anio": 1552,
+    "texto": "El tratado de Passau devuelve al conde Alberto sus tierras.",
+    "text": "The Treaty of Passau returns his lands to Count Albert."
+   },
+   {
+    "anio": 1570,
+    "texto": "Los vecinos embargan el condado a causa de las deudas de los condes.",
+    "text": "The neighbours seize the county because of the debts of the counts."
+   },
+   {
+    "anio": 1780,
+    "texto": "Muere el último Mansfeld, y el condado desaparece.",
+    "text": "The last Mansfeld dies, and the county disappears."
+   }
+  ]
+ },
+ "Hohenlohe": {
+  "conEnlace": [
+   "FED2HOH"
+  ],
+  "resumen": "Condado y después principado de la familia Hohenlohe, en Franconia. Los hermanos Godofredo y Conrado sirvieron en Italia al emperador Federico II. La familia se dividió en muchas ramas, y varias recibieron el título de príncipe en el siglo XVIII. Perdieron su independencia en 1806.",
+  "summary": "A county and later principality of the Hohenlohe family, in Franconia. The brothers Gottfried and Conrad served the emperor Frederick II in Italy. The family divided into many branches, and several received the title of prince in the 18th century. They lost their independence in 1806.",
+  "historia": {
+   "origen": "La familia venía de los señores de Weikersheim. Tomó el nombre de su castillo, cerca de Uffenheim. Sus tierras estaban en Franconia, repartidas entre pequeñas ciudades y pueblos.",
+   "gobierno": "Godofredo y Conrado gobernaron la Romaña en nombre de Federico II. Conrado lo acompañó a la cruzada de 1228. Los herederos dividieron el condado una y otra vez, y cada rama tuvo su propia residencia.",
+   "desenlace": "Las ramas de Waldenburg y de Neuenstein tuvieron rango de príncipes desde 1744 y 1764. La Confederación del Rin puso fin a su gobierno. Wurtemberg recibió la mayor parte de las tierras, y Baviera, el resto."
+  },
+  "history": {
+   "origen": "The family came from the lords of Weikersheim. It took the name of its castle, near Uffenheim. Its lands were in Franconia, spread among small towns and villages.",
+   "gobierno": "Gottfried and Conrad governed Romagna in the name of Frederick II. Conrad accompanied him on the crusade of 1228. The heirs divided the county again and again, and each branch had its own residence.",
+   "desenlace": "The Waldenburg and Neuenstein branches had the rank of princes from 1744 and 1764. The Confederation of the Rhine put an end to their rule. Württemberg received most of the lands, and Bavaria the rest."
+  },
+  "evolucion": [
+   {
+    "anio": 1228,
+    "texto": "Conrado de Hohenlohe acompaña a Federico II en la cruzada.",
+    "text": "Conrad of Hohenlohe accompanies Frederick II on the crusade."
+   },
+   {
+    "anio": 1744,
+    "texto": "La rama de Waldenburg recibe el rango de príncipes del Imperio.",
+    "text": "The Waldenburg branch receives the rank of princes of the Empire."
+   },
+   {
+    "anio": 1764,
+    "texto": "La rama de Neuenstein obtiene también el título de príncipe.",
+    "text": "The Neuenstein branch also obtains the title of prince."
+   },
+   {
+    "anio": 1806,
+    "texto": "Wurtemberg y Baviera se reparten las tierras de los Hohenlohe.",
+    "text": "Württemberg and Bavaria divide the lands of the Hohenlohes."
+   }
+  ]
+ },
+ "Ciudad de Hamburgo": {
+  "resumen": "Ciudad libre del norte de Alemania y uno de los grandes puertos de Europa. Fue sede del primer arzobispo de los países nórdicos. Formó con Lübeck el centro de la Hansa. Conservó su independencia dentro del Imperio y la recuperó después de Napoleón, como Estado de la Confederación Germánica.",
+  "summary": "A free city in northern Germany and one of the great ports of Europe. It was the seat of the first archbishop of the Nordic countries. With Lübeck it formed the centre of the Hanse. It kept its independence within the Empire and recovered it after Napoleon, as a state of the German Confederation.",
+  "historia": {
+   "origen": "San Óscar fue el primer arzobispo de Hamburgo. Los normandos quemaron la ciudad en 845, y la sede pasó a Bremen. Los condes de Schauenburg recibieron el lugar en 1110 y fundaron junto al castillo una ciudad nueva.",
+   "gobierno": "El puerto unía el mar del Norte con el Báltico. Los mercaderes consiguieron el gobierno de la ciudad a finales del siglo XIII. La cerveza y el comercio con Rusia y Flandes los hicieron ricos.",
+   "desenlace": "La ciudad siguió creciendo cuando la Hansa entró en decadencia. Fundó en 1619 el primer banco de Alemania. Los franceses la ocuparon en 1806 y la perdieron en 1814. Volvió a ser un Estado libre y fue el mayor puerto alemán."
+  },
+  "history": {
+   "origen": "Saint Ansgar was the first archbishop of Hamburg. The Normans burned the city in 845, and the see passed to Bremen. The counts of Schauenburg received the place in 1110 and founded a new town beside the castle.",
+   "gobierno": "The port linked the North Sea with the Baltic. The merchants obtained the government of the city at the end of the 13th century. Beer and trade with Russia and Flanders made them rich.",
+   "desenlace": "The city went on growing when the Hanse declined. In 1619 it founded the first bank in Germany. The French occupied it in 1806 and lost it in 1814. It was a free state again and became the largest German port."
+  },
+  "evolucion": [
+   {
+    "anio": 845,
+    "texto": "Los normandos incendian Hamburgo, y el arzobispo se traslada a Bremen.",
+    "text": "The Normans burn Hamburg, and the archbishop moves to Bremen."
+   },
+   {
+    "anio": 1110,
+    "texto": "Los condes de Schauenburg reciben la ciudad y su territorio.",
+    "text": "The counts of Schauenburg receive the city and its territory."
+   },
+   {
+    "anio": 1292,
+    "texto": "La ciudad consigue gobernarse por sí misma, sin los condes.",
+    "text": "The city obtains the right to govern itself, without the counts."
+   },
+   {
+    "anio": 1619,
+    "texto": "Los mercaderes fundan en Hamburgo el primer banco de Alemania.",
+    "text": "The merchants found the first bank in Germany in Hamburg."
+   },
+   {
+    "anio": 1806,
+    "texto": "Las tropas francesas ocupan la ciudad y arruinan su comercio.",
+    "text": "French troops occupy the city and ruin its trade."
+   },
+   {
+    "anio": 1815,
+    "texto": "El Congreso de Viena reconoce a Hamburgo como Estado libre.",
+    "text": "The Congress of Vienna recognises Hamburg as a free state."
+   }
+  ]
+ },
+ "Principado episcopal de Espira": {
+  "conEnlace": [
+   "CARLOS5",
+   "LUIS14FRA"
+  ],
+  "resumen": "Principado de los obispos de Espira, a los dos lados del Rin. La catedral guarda las tumbas de varios emperadores. Los obispos perdieron la ciudad, que se hizo libre en 1294, y gobernaron las tierras de alrededor. Francia y Baden se repartieron el principado a comienzos del siglo XIX.",
+  "summary": "The principality of the bishops of Speyer, on both sides of the Rhine. The cathedral holds the tombs of several emperors. The bishops lost the city, which became free in 1294, and governed the lands around it. France and Baden divided the principality at the beginning of the 19th century.",
+  "historia": {
+   "origen": "Los reyes dieron al obispo la justicia y otros derechos sobre la ciudad. Un burgrave real compartió su poder hasta 1146. El obispo se quedó entonces con todas sus funciones.",
+   "gobierno": "Los vecinos quitaron la justicia al obispo a comienzos del siglo XIII. La lucha terminó en 1294, cuando Espira fue ciudad libre. El principado quedó formado por los pueblos y castillos de las dos orillas.",
+   "desenlace": "Los ejércitos de Suecia, del emperador y de Francia pasaron por el país en la guerra de los Treinta Años. Los franceses quemaron la ciudad en 1689. Francia incorporó la orilla izquierda en 1801, y la otra dejó de ser de los obispos."
+  },
+  "history": {
+   "origen": "The kings gave the bishop justice and other rights over the city. A royal burgrave shared his power until 1146. The bishop then took over all his functions.",
+   "gobierno": "The citizens took justice from the bishop at the beginning of the 13th century. The struggle ended in 1294, when Speyer was a free city. The principality was made up of the villages and castles of both banks.",
+   "desenlace": "The armies of Sweden, of the emperor and of France passed through the country in the Thirty Years' War. The French burned the city in 1689. France annexed the left bank in 1801, and the other bank ceased to belong to the bishops."
+  },
+  "evolucion": [
+   {
+    "anio": 1146,
+    "texto": "El obispo recibe los poderes que tenía el burgrave del rey.",
+    "text": "The bishop receives the powers held by the king's burgrave."
+   },
+   {
+    "anio": 1294,
+    "texto": "La ciudad de Espira se libera de los obispos y pasa a ser ciudad libre.",
+    "text": "The city of Speyer frees itself from the bishops and becomes a free city."
+   },
+   {
+    "anio": 1544,
+    "texto": "Se firma en Espira la paz entre Carlos V y el rey de Dinamarca.",
+    "text": "The peace between Charles V and the king of Denmark is signed at Speyer."
+   },
+   {
+    "anio": 1689,
+    "texto": "Las tropas de Luis XIV incendian la ciudad y su catedral.",
+    "text": "The troops of Louis XIV burn the city and its cathedral."
+   },
+   {
+    "anio": 1801,
+    "texto": "Francia incorpora las tierras de la orilla izquierda del Rin.",
+    "text": "France annexes the lands of the left bank of the Rhine."
+   }
+  ]
+ },
+ "Frisia Oriental": {
+  "conEnlace": [
+   "FRED2PRUSSIA"
+  ],
+  "resumen": "Condado de la costa del mar del Norte, en el actual noroeste de Alemania. Los frisones vivieron mucho tiempo sin señores. Los Cirksena se impusieron a los demás jefes y fueron condes desde 1454. La familia se extinguió en 1744, y Federico II de Prusia ocupó el país.",
+  "summary": "A county on the North Sea coast, in what is now north-western Germany. The Frisians lived for a long time without lords. The Cirksena family prevailed over the other chiefs and were counts from 1454. The family died out in 1744, and Frederick II of Prussia occupied the country.",
+  "historia": {
+   "origen": "Los francos conquistaron Frisia en 785 y dividieron el país en tres partes. La del oeste acabó en manos de los condes de Holanda. En las otras dos, el emperador mandaba solo de nombre.",
+   "gobierno": "Las comunidades de campesinos se gobernaban solas, y los jefes locales luchaban entre sí. El emperador Federico III hizo conde a Ulrich Cirksena en 1454. Su familia dio al país un gobierno estable.",
+   "desenlace": "El condado resistió entre los Países Bajos y los príncipes alemanes. Los Cirksena se extinguieron en 1744. Prusia tenía derecho a la herencia y tomó posesión del territorio, con el puerto de Emden."
+  },
+  "history": {
+   "origen": "The Franks conquered Frisia in 785 and divided the country into three parts. The western part ended in the hands of the counts of Holland. In the other two, the emperor ruled only in name.",
+   "gobierno": "The communities of peasants governed themselves, and the local chiefs fought among themselves. Emperor Frederick III made Ulrich Cirksena a count in 1454. His family gave the country a stable government.",
+   "desenlace": "The county held out between the Netherlands and the German princes. The Cirksenas died out in 1744. Prussia had a right to the inheritance and took possession of the territory, with the port of Emden."
+  },
+  "evolucion": [
+   {
+    "anio": 785,
+    "texto": "Los francos de Carlomagno conquistan el país de los frisones.",
+    "text": "The Franks of Charlemagne conquer the country of the Frisians."
+   },
+   {
+    "anio": 802,
+    "texto": "La dieta de Aquisgrán completa la ley escrita de los frisones.",
+    "text": "The diet of Aachen completes the written law of the Frisians."
+   },
+   {
+    "anio": 1454,
+    "texto": "El emperador Federico III nombra conde a Ulrich Cirksena.",
+    "text": "Emperor Frederick III appoints Ulrich Cirksena count."
+   },
+   {
+    "anio": 1744,
+    "texto": "Muere el último Cirksena, y Prusia incorpora Frisia Oriental.",
+    "text": "The last Cirksena dies, and Prussia annexes East Frisia."
+   }
+  ]
+ },
+ "Obispado de Metz": {
+  "conEnlace": [
+   "ENRIQ2FRA",
+   "CARLOS5"
+  ],
+  "resumen": "Principado de los obispos de Metz, en Lorena, a orillas del Mosela. Formaba con Toul y Verdún los llamados Tres Obispados. La ciudad se liberó de los obispos en el siglo XII y luchó durante doscientos años contra los duques de Lorena. Francia la ocupó en 1552.",
+  "summary": "The principality of the bishops of Metz, in Lorraine, on the banks of the Moselle. With Toul and Verdun it formed the so-called Three Bishoprics. The city freed itself from the bishops in the 12th century and fought for two hundred years against the dukes of Lorraine. France occupied it in 1552.",
+  "historia": {
+   "origen": "El obispado se fundó en el siglo III. Metz fue una de las grandes ciudades de los reyes francos. Sus obispos pesaron mucho en la vida de la Iglesia, sobre todo en época carolingia.",
+   "gobierno": "Los obispos gobernaron como condes desde el siglo IX. Los vecinos formaron una comuna hacia 1130 y convirtieron la ciudad en una república. El obispo conservó un territorio amplio alrededor de ella.",
+   "desenlace": "Enrique II de Francia entró en Metz por sorpresa. El tratado de 1559 dejó la ciudad en sus manos. El rey instaló en ella un parlamento para los tres obispados en 1633, y Vauban reforzó sus defensas."
+  },
+  "history": {
+   "origen": "The bishopric was founded in the 3rd century. Metz was one of the great cities of the Frankish kings. Its bishops carried great weight in the life of the Church, above all in Carolingian times.",
+   "gobierno": "The bishops governed as counts from the 9th century. The citizens formed a commune around 1130 and turned the city into a republic. The bishop kept a broad territory around it.",
+   "desenlace": "Henry II of France entered Metz by surprise. The treaty of 1559 left the city in his hands. The king set up a parliament there for the three bishoprics in 1633, and Vauban strengthened its defences."
+  },
+  "evolucion": [
+   {
+    "anio": 1130,
+    "texto": "Los vecinos de Metz consiguen el reconocimiento de su comuna.",
+    "text": "The citizens of Metz obtain the recognition of their commune."
+   },
+   {
+    "anio": 1542,
+    "texto": "Una parte de la ciudad acepta la Reforma protestante.",
+    "text": "Part of the city accepts the Protestant Reformation."
+   },
+   {
+    "anio": 1552,
+    "texto": "Enrique II de Francia ocupa Metz, Toul y Verdún durante su guerra con Carlos V.",
+    "text": "Henry II of France occupies Metz, Toul and Verdun during his war with Charles V."
+   },
+   {
+    "anio": 1559,
+    "texto": "El tratado de Cateau-Cambrésis deja Metz en manos de Francia.",
+    "text": "The Treaty of Cateau-Cambrésis leaves Metz in the hands of France."
+   },
+   {
+    "anio": 1633,
+    "texto": "El rey crea en Metz un parlamento para los Tres Obispados.",
+    "text": "The king creates a parliament in Metz for the Three Bishoprics."
+   }
+  ]
+ },
+ "Obispado de Verdún": {
+  "conEnlace": [
+   "ENRIQ2FRA"
+  ],
+  "resumen": "Principado de los obispos de Verdún, junto al río Mosa. En la ciudad se firmó en 843 el tratado que dividió el imperio de Carlomagno. Los obispos recibieron el título de condes en el siglo XI. Francia ocupó el obispado en 1552 y lo incorporó del todo en 1648.",
+  "summary": "The principality of the bishops of Verdun, on the river Meuse. The treaty that divided the empire of Charlemagne was signed in the city in 843. The bishops received the title of counts in the 11th century. France occupied the bishopric in 1552 and annexed it completely in 1648.",
+  "historia": {
+   "origen": "Los nietos de Carlomagno se repartieron el imperio en Verdún. La ciudad quedó en la parte de Lotario, entre Francia y Alemania. Los dos reinos la disputaron en el siglo X, y una familia de condes la gobernó.",
+   "gobierno": "El título de conde pasó a los obispos en 1028. Los vecinos empezaron a organizar su propia comuna en el siglo XII. El obispado formó parte del Imperio hasta mediados del siglo XVI.",
+   "desenlace": "Enrique II de Francia lo ocupó junto con Metz y Toul. La paz de Westfalia reconoció la unión de los tres con Francia. La ciudad se convirtió en una de las grandes fortalezas de la frontera."
+  },
+  "history": {
+   "origen": "The grandsons of Charlemagne divided the empire at Verdun. The city was in the share of Lothair, between France and Germany. The two kingdoms disputed it in the 10th century, and a family of counts ruled it.",
+   "gobierno": "The title of count passed to the bishops in 1028. The citizens began to organise their own commune in the 12th century. The bishopric was part of the Empire until the middle of the 16th century.",
+   "desenlace": "Henry II of France occupied it together with Metz and Toul. The Peace of Westphalia recognised the union of the three with France. The city became one of the great fortresses of the border."
+  },
+  "evolucion": [
+   {
+    "anio": 843,
+    "texto": "Los nietos de Carlomagno se reparten el imperio en el tratado de Verdún.",
+    "text": "The grandsons of Charlemagne divide the empire in the Treaty of Verdun."
+   },
+   {
+    "anio": 1028,
+    "texto": "Los obispos reciben el título y los poderes de los condes.",
+    "text": "The bishops receive the title and powers of the counts."
+   },
+   {
+    "anio": 1552,
+    "texto": "Enrique II de Francia ocupa la ciudad y el obispado.",
+    "text": "Henry II of France occupies the city and the bishopric."
+   },
+   {
+    "anio": 1648,
+    "texto": "La paz de Westfalia reconoce el dominio de Francia sobre Verdún.",
+    "text": "The Peace of Westphalia recognises the rule of France over Verdun."
+   }
+  ]
+ },
+ "Edesa": {
+  "resumen": "El primer Estado de los cruzados en Oriente, al otro lado del Éufrates. Balduino de Boulogne lo fundó en 1098 en una ciudad habitada por cristianos armenios y sirios. Protegía al resto de los cruzados por el norte. Zengi, señor de Mosul, la conquistó en 1144, y su caída provocó la segunda cruzada.",
+  "summary": "The first state of the crusaders in the East, on the other side of the Euphrates. Baldwin of Boulogne founded it in 1098 in a city inhabited by Armenian and Syrian Christians. It protected the rest of the crusaders on the north. Zengi, lord of Mosul, conquered it in 1144, and its fall led to the Second Crusade.",
+  "historia": {
+   "origen": "Edesa fue la capital de un antiguo reino que se hizo cristiano muy pronto. Árabes y bizantinos se la disputaron durante siglos. Los bizantinos la recuperaron en 1031, pero los turcos amenazaban la región.",
+   "gobierno": "Balduino dejó el ejército de la primera cruzada y se hizo dueño de la ciudad. Fue llamado dos años después a reinar en Jerusalén. Sus sucesores gobernaron un país amplio, difícil de defender y con pocos caballeros.",
+   "desenlace": "Zengi tomó Edesa a finales de 1144. Los reyes de Francia y de Alemania respondieron con la segunda cruzada, que fracasó. La ciudad quedó en manos musulmanas y fue más tarde de los otomanos."
+  },
+  "history": {
+   "origen": "Edessa was the capital of an ancient kingdom that became Christian very early. Arabs and Byzantines disputed it for centuries. The Byzantines recovered it in 1031, but the Turks threatened the region.",
+   "gobierno": "Baldwin left the army of the First Crusade and made himself master of the city. Two years later he was called to reign in Jerusalem. His successors ruled a broad country, hard to defend and with few knights.",
+   "desenlace": "Zengi took Edessa at the end of 1144. The kings of France and Germany responded with the Second Crusade, which failed. The city remained in Muslim hands and later belonged to the Ottomans."
+  },
+  "evolucion": [
+   {
+    "anio": 1031,
+    "texto": "Los bizantinos recuperan la ciudad de manos de los musulmanes.",
+    "text": "The Byzantines recover the city from the hands of the Muslims."
+   },
+   {
+    "anio": 1098,
+    "texto": "Balduino de Boulogne funda el condado durante la primera cruzada.",
+    "text": "Baldwin of Boulogne founds the county during the First Crusade."
+   },
+   {
+    "anio": 1100,
+    "texto": "Balduino se convierte en rey de Jerusalén y deja Edesa a un pariente.",
+    "text": "Baldwin becomes king of Jerusalem and leaves Edessa to a kinsman."
+   },
+   {
+    "anio": 1144,
+    "texto": "Zengi, señor de Mosul, conquista la ciudad a los cruzados.",
+    "text": "Zengi, lord of Mosul, conquers the city from the crusaders."
+   }
+  ]
+ },
+ "Señorío de Andros": {
+  "conEnlace": [
+   "SULEIMAN1OSM"
+  ],
+  "resumen": "Señorío veneciano en la más septentrional de las islas Cícladas. Marino Dandolo la ocupó en 1207, después de que los cruzados tomaran Constantinopla. Dependía del ducado del Archipiélago. La gobernaron las familias Dandolo, Sanudo, Zeno y Sommaripa, hasta que los turcos la conquistaron en el siglo XVI.",
+  "summary": "A Venetian lordship on the northernmost of the Cyclades islands. Marino Dandolo occupied it in 1207, after the crusaders took Constantinople. It depended on the duchy of the Archipelago. The Dandolo, Sanudo, Zeno and Sommaripa families ruled it, until the Turks conquered it in the 16th century.",
+  "historia": {
+   "origen": "Los cruzados y Venecia se repartieron el Imperio bizantino en 1204. Marco Sanudo conquistó Naxos y las islas vecinas. Dandolo recibió Andros bajo su autoridad, pero los Sanudo acabaron por quitársela.",
+   "gobierno": "La isla pasó por herencia a la familia Dalle Carceri. Pietro Zeno la recibió en 1384, y sus descendientes la gobernaron durante más de un siglo. Fue la época más brillante de la isla bajo los venecianos.",
+   "desenlace": "Venecia administró Andros a partir de 1497. La familia Sommaripa, heredera de los Sanudo, fue la última en gobernarla. Se sometió en 1539 al sultán Solimán, y los turcos la expulsaron unos treinta años después."
+  },
+  "history": {
+   "origen": "The crusaders and Venice divided the Byzantine Empire in 1204. Marco Sanudo conquered Naxos and the neighbouring islands. Dandolo received Andros under his authority, but the Sanudos eventually took it from him.",
+   "gobierno": "The island passed by inheritance to the Dalle Carceri family. Pietro Zeno received it in 1384, and his descendants ruled it for more than a century. It was the most brilliant period of the island under the Venetians.",
+   "desenlace": "Venice administered Andros from 1497. The Sommaripa family, heirs of the Sanudos, were the last to rule it. They submitted in 1539 to Sultan Suleiman, and the Turks expelled them some thirty years later."
+  },
+  "evolucion": [
+   {
+    "anio": 1207,
+    "texto": "Marino Dandolo ocupa la isla y la gobierna bajo la autoridad de Naxos.",
+    "text": "Marino Dandolo occupies the island and rules it under the authority of Naxos."
+   },
+   {
+    "anio": 1384,
+    "texto": "El señorío pasa a Pietro Zeno, un noble veneciano.",
+    "text": "The lordship passes to Pietro Zeno, a Venetian nobleman."
+   },
+   {
+    "anio": 1497,
+    "texto": "Muere Andrea Zeno, y Venecia toma la administración de Andros.",
+    "text": "Andrea Zeno dies, and Venice takes over the administration of Andros."
+   },
+   {
+    "anio": 1539,
+    "texto": "Los Sommaripa se someten al sultán Solimán para conservar la isla.",
+    "text": "The Sommaripas submit to Sultan Suleiman in order to keep the island."
+   },
+   {
+    "anio": 1566,
+    "texto": "Los otomanos acaban con los señoríos latinos de las Cícladas.",
+    "text": "The Ottomans put an end to the Latin lordships of the Cyclades."
+   }
+  ]
+ },
+ "Reino de Tesalónica": {
+  "resumen": "Reino de los cruzados en el norte de Grecia. Nació en 1204, en el reparto del Imperio bizantino. Bonifacio de Montferrato, jefe de la cuarta cruzada, recibió la ciudad de Tesalónica y gran parte de Macedonia. Los griegos de Epiro lo conquistaron veinte años después.",
+  "summary": "A kingdom of the crusaders in northern Greece. It was born in 1204, in the division of the Byzantine Empire. Boniface of Montferrat, leader of the Fourth Crusade, received the city of Thessalonica and much of Macedonia. The Greeks of Epirus conquered it twenty years later.",
+  "historia": {
+   "origen": "Los caballeros de la cuarta cruzada tomaron Constantinopla en abril de 1204. Bonifacio esperaba ser emperador, pero los cruzados eligieron a Balduino de Flandes. Recibió como compensación Tesalónica, con el título de rey.",
+   "gobierno": "El reino comprendía Macedonia y parte de Tesalia. Bonifacio murió en 1207 en una emboscada de los búlgaros. Lo heredó su hijo Demetrio, que era un niño, y los nobles italianos se enfrentaron por el poder.",
+   "desenlace": "Teodoro, señor de Epiro, tomó la ciudad y se hizo coronar emperador. Los búlgaros lo derrotaron en 1230. El emperador griego de Nicea recuperó Tesalónica en 1246 y la devolvió al Imperio bizantino."
+  },
+  "history": {
+   "origen": "The knights of the Fourth Crusade took Constantinople in April 1204. Boniface hoped to be emperor, but the crusaders chose Baldwin of Flanders. As compensation he received Thessalonica, with the title of king.",
+   "gobierno": "The kingdom comprised Macedonia and part of Thessaly. Boniface died in 1207 in an ambush by the Bulgarians. His son Demetrius, a child, inherited it, and the Italian nobles fought for power.",
+   "desenlace": "Theodore, lord of Epirus, took the city and had himself crowned emperor. The Bulgarians defeated him in 1230. The Greek emperor of Nicaea recovered Thessalonica in 1246 and returned it to the Byzantine Empire."
+  },
+  "evolucion": [
+   {
+    "anio": 1204,
+    "texto": "Bonifacio de Montferrato recibe Tesalónica con el título de rey.",
+    "text": "Boniface of Montferrat receives Thessalonica with the title of king."
+   },
+   {
+    "anio": 1207,
+    "texto": "Bonifacio muere en una emboscada, y hereda su hijo Demetrio.",
+    "text": "Boniface dies in an ambush, and his son Demetrius inherits."
+   },
+   {
+    "anio": 1224,
+    "texto": "Teodoro de Epiro conquista la ciudad y acaba con el reino.",
+    "text": "Theodore of Epirus conquers the city and puts an end to the kingdom."
+   },
+   {
+    "anio": 1246,
+    "texto": "El emperador griego de Nicea incorpora Tesalónica a sus dominios.",
+    "text": "The Greek emperor of Nicaea annexes Thessalonica to his dominions."
+   }
+  ]
+ },
+ "Epiro": {
+  "conEnlace": [
+   "STEFANDUSAN",
+   "SKANDERBEG"
+  ],
+  "resumen": "Estado griego que nació en el oeste de Grecia cuando los cruzados tomaron Constantinopla en 1204. Lo fundó Miguel Ángel Comneno, con capital en Arta. Teodoro, su hermano, llegó a coronarse emperador. Pasó después por manos de italianos, serbios y albaneses, hasta la conquista otomana.",
+  "summary": "A Greek state that arose in western Greece when the crusaders took Constantinople in 1204. Michael Angelos Komnenos founded it, with its capital at Arta. Theodore, his brother, went so far as to be crowned emperor. It later passed through the hands of Italians, Serbs and Albanians, until the Ottoman conquest.",
+  "historia": {
+   "origen": "Los cruzados se repartieron el Imperio bizantino, pero no pudieron ocuparlo entero. Miguel, pariente de los emperadores, reunió a los griegos del oeste entre el Adriático y los montes Pindo. Venecia se quedó con el puerto de Durazzo.",
+   "gobierno": "Teodoro tomó Tesalónica y se hizo coronar emperador. Los búlgaros lo hicieron prisionero en 1230, y su Estado perdió fuerza. Los emperadores de Nicea fueron sus grandes rivales y recuperaron Constantinopla.",
+   "desenlace": "La familia Ángel se extinguió en 1318. Stefan Dušan de Serbia conquistó el país a mediados del siglo XIV. Después lo gobernaron señores albaneses. Los otomanos lo ocuparon en el siglo XV."
+  },
+  "history": {
+   "origen": "The crusaders divided the Byzantine Empire, but could not occupy all of it. Michael, a relative of the emperors, gathered the Greeks of the west between the Adriatic and the Pindus mountains. Venice kept the port of Durazzo.",
+   "gobierno": "Theodore took Thessalonica and had himself crowned emperor. The Bulgarians took him prisoner in 1230, and his state lost strength. The emperors of Nicaea were his great rivals and recovered Constantinople.",
+   "desenlace": "The Angelos family died out in 1318. Stefan Dušan of Serbia conquered the country in the middle of the 14th century. Albanian lords ruled it afterwards. The Ottomans occupied it in the 15th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1205,
+    "texto": "Miguel Ángel Comneno funda en Arta un Estado independiente.",
+    "text": "Michael Angelos Komnenos founds an independent state at Arta."
+   },
+   {
+    "anio": 1230,
+    "texto": "Los búlgaros derrotan y capturan a Teodoro de Epiro.",
+    "text": "The Bulgarians defeat and capture Theodore of Epirus."
+   },
+   {
+    "anio": 1279,
+    "texto": "Nicéforo I reconoce la autoridad de los reyes angevinos de Nápoles.",
+    "text": "Nikephoros I recognises the authority of the Angevin kings of Naples."
+   },
+   {
+    "anio": 1318,
+    "texto": "Se extingue la familia Ángel, y el Estado se acerca a Bizancio.",
+    "text": "The Angelos family dies out, and the state draws closer to Byzantium."
+   },
+   {
+    "anio": 1468,
+    "texto": "Los otomanos ocupan las tierras de los señores albaneses tras la muerte de Skanderbeg.",
+    "text": "The Ottomans occupy the lands of the Albanian lords after the death of Skanderbeg."
+   }
+  ]
+ },
+ "Zarato de Vidin": {
+  "resumen": "Estado búlgaro del noroeste, junto al Danubio, con capital en la fortaleza de Vidin. Los reyes de Hungría y de Serbia y los zares de Tarnovo se lo disputaron. Iván Sracimir fue su último soberano. Los otomanos lo ocuparon en 1396, y con él desapareció la Bulgaria independiente.",
+  "summary": "A Bulgarian state in the north-west, on the Danube, with its capital at the fortress of Vidin. The kings of Hungary and Serbia and the tsars of Tarnovo disputed it. Ivan Sratsimir was its last sovereign. The Ottomans occupied it in 1396, and independent Bulgaria disappeared with it.",
+  "historia": {
+   "origen": "Vidin se levantó sobre una fortaleza romana. El emperador Basilio II la conquistó en 1002, tras ocho meses de asedio. Los húngaros pusieron allí en el siglo XIII a unos vasallos rusos, que se titulaban emperadores de los búlgaros.",
+   "gobierno": "El cumano Shishmán gobernó el principado desde finales del siglo XIII. Extendió su poder más allá de las Puertas de Hierro y luchó contra Serbia. El zar Iván Alejandro dio Vidin a su hijo mayor, Iván Sracimir, y dejó Tarnovo al menor.",
+   "desenlace": "Luis I de Hungría ocupó la ciudad en 1365 y obligó a la población a bautizarse como católica. Iván Sracimir regresó como vasallo suyo. Apoyó a los cruzados de Nicópolis en 1396, y los otomanos lo destronaron."
+  },
+  "history": {
+   "origen": "Vidin was built on a Roman fortress. Emperor Basil II conquered it in 1002, after a siege of eight months. In the 13th century the Hungarians placed Russian vassals there, who styled themselves emperors of the Bulgarians.",
+   "gobierno": "The Cuman Shishman ruled the principality from the end of the 13th century. He extended his power beyond the Iron Gates and fought against Serbia. Tsar Ivan Alexander gave Vidin to his eldest son, Ivan Sratsimir, and left Tarnovo to the younger.",
+   "desenlace": "Louis I of Hungary occupied the city in 1365 and forced the population to be baptised as Catholics. Ivan Sratsimir returned as his vassal. He supported the crusaders of Nicopolis in 1396, and the Ottomans dethroned him."
+  },
+  "evolucion": [
+   {
+    "anio": 1002,
+    "texto": "El emperador bizantino Basilio II toma la fortaleza de Vidin.",
+    "text": "The Byzantine emperor Basil II takes the fortress of Vidin."
+   },
+   {
+    "anio": 1277,
+    "texto": "El cumano Shishmán se convierte en señor de Vidin y de sus tierras.",
+    "text": "The Cuman Shishman becomes lord of Vidin and its lands."
+   },
+   {
+    "anio": 1292,
+    "texto": "Shishmán recupera sus tierras, que habían ocupado los serbios.",
+    "text": "Shishman recovers his lands, which the Serbs had occupied."
+   },
+   {
+    "anio": 1365,
+    "texto": "Luis I de Hungría conquista la ciudad e impone el catolicismo.",
+    "text": "Louis I of Hungary conquers the city and imposes Catholicism."
+   },
+   {
+    "anio": 1396,
+    "texto": "Los otomanos ocupan Vidin después de la batalla de Nicópolis.",
+    "text": "The Ottomans occupy Vidin after the battle of Nicopolis."
+   }
+  ]
+ },
+ "Zarato de Tarnovo": {
+  "resumen": "El principal Estado búlgaro del final de la Edad Media, con capital en Tarnovo. En esa ciudad renació el imperio en 1186, con los hermanos Pedro y Asen. Fue un gran centro de arte y de libros en el siglo XIV. Los otomanos la tomaron en 1393, tras tres meses de asedio.",
+  "summary": "The main Bulgarian state of the end of the Middle Ages, with its capital at Tarnovo. The empire was reborn in that city in 1186, with the brothers Peter and Asen. It was a great centre of art and books in the 14th century. The Ottomans took it in 1393, after a siege of three months.",
+  "historia": {
+   "origen": "Bulgaria estuvo bajo el poder de Bizancio desde comienzos del siglo XI. Pedro e Iván Asen proclamaron la vuelta del imperio en la iglesia de San Demetrio de Tarnovo. La ciudad, sobre las curvas del río Yantra, era fácil de defender.",
+   "gobierno": "El papa Inocencio III concedió a Tarnovo un arzobispo. El patriarca griego reconoció en 1235 a un patriarca búlgaro. Las iglesias pintadas y la escuela literaria dieron fama a la capital en el siglo XIV.",
+   "desenlace": "El Estado se dividió cuando murió Iván Alejandro. Su hijo Iván Shishmán tuvo que someterse al sultán. La caída de la capital, el 17 de julio de 1393, puso fin al imperio, y Bulgaria pasó cinco siglos bajo los otomanos."
+  },
+  "history": {
+   "origen": "Bulgaria was under the power of Byzantium from the beginning of the 11th century. Peter and Ivan Asen proclaimed the return of the empire in the church of Saint Demetrius in Tarnovo. The city, above the bends of the river Yantra, was easy to defend.",
+   "gobierno": "Pope Innocent III granted Tarnovo an archbishop. The Greek patriarch recognised a Bulgarian patriarch in 1235. The painted churches and the literary school made the capital famous in the 14th century.",
+   "desenlace": "The state divided when Ivan Alexander died. His son Ivan Shishman had to submit to the sultan. The fall of the capital, on 17 July 1393, put an end to the empire, and Bulgaria spent five centuries under the Ottomans."
+  },
+  "evolucion": [
+   {
+    "anio": 1186,
+    "texto": "Pedro e Iván Asen proclaman en Tarnovo la vuelta del imperio búlgaro.",
+    "text": "Peter and Ivan Asen proclaim in Tarnovo the return of the Bulgarian empire."
+   },
+   {
+    "anio": 1235,
+    "texto": "La Iglesia búlgara tiene otra vez un patriarca propio, en Tarnovo.",
+    "text": "The Bulgarian Church again has a patriarch of its own, in Tarnovo."
+   },
+   {
+    "anio": 1371,
+    "texto": "Muere Iván Alejandro, y sus hijos se reparten Bulgaria.",
+    "text": "Ivan Alexander dies, and his sons divide Bulgaria."
+   },
+   {
+    "anio": 1393,
+    "texto": "Los otomanos toman Tarnovo después de tres meses de asedio.",
+    "text": "The Ottomans take Tarnovo after a siege of three months."
+   }
+  ]
+ },
+ "Condado de Pazin": {
+  "resumen": "Tierras de los Habsburgo en el interior de Istria, alrededor del castillo de Pazin, en la actual Croacia. Los condes de Gorizia las formaron en el siglo XII. El resto de la península era de Venecia. Los dos vecinos chocaron muchas veces, y los campesinos sufrieron las guerras.",
+  "summary": "Lands of the Habsburgs in the interior of Istria, around the castle of Pazin, in what is now Croatia. The counts of Gorizia formed them in the 12th century. The rest of the peninsula belonged to Venice. The two neighbours clashed many times, and the peasants suffered the wars.",
+  "historia": {
+   "origen": "El conde Meinhard administraba las tierras del obispo de Poreč. Se convirtió en señor del centro de Istria en la segunda mitad del siglo XII. Los condes de Gorizia fueron sus herederos.",
+   "gobierno": "Alberto IV de Gorizia firmó en 1365 un pacto de herencia con Rodolfo IV de Austria. Los Habsburgo recibieron el condado en 1374, cuando se extinguió la rama de Istria. Un capitán gobernaba en su nombre desde el castillo.",
+   "desenlace": "Las fronteras quedaron fijadas en el siglo XVI, después de las guerras con Venecia. Los Habsburgo empeñaron el condado muchas veces para conseguir dinero. La guerra de los uscoques, entre 1615 y 1618, lo dejó arruinado."
+  },
+  "history": {
+   "origen": "Count Meinhard administered the lands of the bishop of Poreč. He became lord of central Istria in the second half of the 12th century. The counts of Gorizia were his heirs.",
+   "gobierno": "Albert IV of Gorizia signed an inheritance pact with Rudolf IV of Austria in 1365. The Habsburgs received the county in 1374, when the Istrian branch died out. A captain governed in their name from the castle.",
+   "desenlace": "The borders were fixed in the 16th century, after the wars with Venice. The Habsburgs pawned the county many times to obtain money. The Uskok War, between 1615 and 1618, left it ruined."
+  },
+  "evolucion": [
+   {
+    "anio": 1209,
+    "texto": "El patriarca de Aquilea recibe Istria, pero no manda en Pazin.",
+    "text": "The patriarch of Aquileia receives Istria, but does not rule in Pazin."
+   },
+   {
+    "anio": 1365,
+    "texto": "El conde Alberto IV de Gorizia pacta la herencia con los Habsburgo.",
+    "text": "Count Albert IV of Gorizia agrees the inheritance with the Habsburgs."
+   },
+   {
+    "anio": 1374,
+    "texto": "Los Habsburgo se convierten en señores del condado de Pazin.",
+    "text": "The Habsburgs become lords of the county of Pazin."
+   },
+   {
+    "anio": 1420,
+    "texto": "Venecia ocupa las tierras del patriarca y es la nueva vecina del condado.",
+    "text": "Venice occupies the lands of the patriarch and is the new neighbour of the county."
+   },
+   {
+    "anio": 1615,
+    "texto": "La guerra de los uscoques entre Austria y Venecia arrasa la región.",
+    "text": "The Uskok War between Austria and Venice lays the region waste."
+   }
+  ]
+ },
+ "Srebrenik": {
+  "resumen": "Fortaleza y provincia militar húngara en el nordeste de Bosnia. El castillo se levanta sobre una roca casi inaccesible. Los reyes de Bosnia y de Hungría se lo disputaron durante más de un siglo. Matías Corvino hizo de él la capital de un banato contra los otomanos, que lo tomaron en 1512.",
+  "summary": "A Hungarian fortress and military province in north-eastern Bosnia. The castle stands on an almost inaccessible rock. The kings of Bosnia and Hungary disputed it for more than a century. Matthias Corvinus made it the capital of a banate against the Ottomans, who took it in 1512.",
+  "historia": {
+   "origen": "El castillo aparece por primera vez en un documento de 1333, del ban Esteban II de Bosnia. Dominaba el valle del Tinja y el camino hacia el río Sava. Los soberanos de Bosnia lo conservaron hasta 1393.",
+   "gobierno": "Segismundo de Hungría lo conquistó, y los dos reinos lucharon por él a comienzos del siglo XV. El duque Hrvoje Vukčić lo ganó en 1409 y lo entregó a Segismundo. Bosnia lo recuperó en 1433.",
+   "desenlace": "Los otomanos ocuparon Srebrenik en 1462, poco antes de conquistar toda Bosnia. Matías Corvino lo reconquistó al año siguiente y creó allí una provincia fronteriza. Resistió medio siglo rodeada de tierras del sultán."
+  },
+  "history": {
+   "origen": "The castle appears for the first time in a document of 1333, of Ban Stephen II of Bosnia. It controlled the valley of the Tinja and the road to the river Sava. The rulers of Bosnia kept it until 1393.",
+   "gobierno": "Sigismund of Hungary conquered it, and the two kingdoms fought over it at the beginning of the 15th century. Duke Hrvoje Vukčić won it in 1409 and handed it to Sigismund. Bosnia recovered it in 1433.",
+   "desenlace": "The Ottomans occupied Srebrenik in 1462, shortly before conquering all Bosnia. Matthias Corvinus reconquered it the following year and created a border province there. It held out for half a century surrounded by the lands of the sultan."
+  },
+  "evolucion": [
+   {
+    "anio": 1333,
+    "texto": "Un documento del ban de Bosnia menciona por primera vez el castillo.",
+    "text": "A document of the ban of Bosnia mentions the castle for the first time."
+   },
+   {
+    "anio": 1393,
+    "texto": "Segismundo de Hungría conquista Srebrenik a los bosnios.",
+    "text": "Sigismund of Hungary conquers Srebrenik from the Bosnians."
+   },
+   {
+    "anio": 1433,
+    "texto": "La fortaleza vuelve a estar en manos de los reyes de Bosnia.",
+    "text": "The fortress is again in the hands of the kings of Bosnia."
+   },
+   {
+    "anio": 1463,
+    "texto": "Matías Corvino toma el castillo a los otomanos y crea el banato.",
+    "text": "Matthias Corvinus takes the castle from the Ottomans and creates the banate."
+   },
+   {
+    "anio": 1512,
+    "texto": "Los otomanos conquistan definitivamente la fortaleza de Srebrenik.",
+    "text": "The Ottomans definitively conquer the fortress of Srebrenik."
+   }
+  ]
+ },
+ "República Septinsular": {
+  "conEnlace": [
+   "NAPOLEON1"
+  ],
+  "resumen": "Estado de las siete islas Jónicas, en la costa oeste de Grecia, con capital en Corfú. Rusia y el Imperio otomano lo crearon en 1800, después de expulsar a los franceses. Fue el primer gobierno griego con autonomía desde la Edad Media. Francia recuperó las islas en 1807.",
+  "summary": "The state of the seven Ionian Islands, off the west coast of Greece, with its capital at Corfu. Russia and the Ottoman Empire created it in 1800, after driving out the French. It was the first Greek government with autonomy since the Middle Ages. France recovered the islands in 1807.",
+  "historia": {
+   "origen": "Las islas pertenecieron a Venecia hasta 1797. Francia las ocupó cuando desapareció la república veneciana. Una flota de rusos y turcos las conquistó dos años después, en la guerra contra Bonaparte.",
+   "gobierno": "El nuevo Estado pagaba un tributo al sultán y tenía la protección de Rusia. Los nobles de las islas ocuparon los cargos. Los demás vecinos se rebelaron varias veces para participar en el gobierno.",
+   "desenlace": "El zar cedió las islas a Napoleón en la paz de Tilsit. Los británicos las tomaron casi todas y las recibieron en 1815 como protectorado. Gran Bretaña las entregó a Grecia en 1863."
+  },
+  "history": {
+   "origen": "The islands belonged to Venice until 1797. France occupied them when the Venetian republic disappeared. A fleet of Russians and Turks conquered them two years later, in the war against Bonaparte.",
+   "gobierno": "The new state paid tribute to the sultan and had the protection of Russia. The nobles of the islands held the offices. The other inhabitants rebelled several times in order to take part in the government.",
+   "desenlace": "The tsar ceded the islands to Napoleon in the Peace of Tilsit. The British took almost all of them and received them in 1815 as a protectorate. Great Britain handed them to Greece in 1863."
+  },
+  "evolucion": [
+   {
+    "anio": 1797,
+    "texto": "Francia ocupa las islas Jónicas al desaparecer la república de Venecia.",
+    "text": "France occupies the Ionian Islands when the republic of Venice disappears."
+   },
+   {
+    "anio": 1799,
+    "texto": "Rusos y turcos expulsan a los franceses de la isla de Corfú.",
+    "text": "Russians and Turks drive the French out of the island of Corfu."
+   },
+   {
+    "anio": 1800,
+    "texto": "Rusia y el sultán crean la república de las siete islas.",
+    "text": "Russia and the sultan create the republic of the seven islands."
+   },
+   {
+    "anio": 1807,
+    "texto": "El tratado de Tilsit devuelve las islas a la Francia de Napoleón.",
+    "text": "The Treaty of Tilsit returns the islands to the France of Napoleon."
+   },
+   {
+    "anio": 1815,
+    "texto": "Las islas se convierten en un protectorado del Reino Unido.",
+    "text": "The islands become a protectorate of the United Kingdom."
+   }
+  ]
+ },
+ "Pólotsk": {
+  "resumen": "Uno de los principados más antiguos de los rusos, en el norte de la actual Bielorrusia. Controlaba el camino del río Daugava hacia el Báltico. Defendió su independencia frente a los príncipes de Kiev. Lituania lo incorporó a comienzos del siglo XIV, y Rusia lo recibió en 1772.",
+  "summary": "One of the oldest principalities of the Rus, in the north of what is now Belarus. It controlled the route of the river Daugava to the Baltic. It defended its independence against the princes of Kiev. Lithuania annexed it at the beginning of the 14th century, and Russia received it in 1772.",
+  "historia": {
+   "origen": "Pólotsk aparece ya en el siglo IX como una de las grandes fortalezas de los rusos. Fue la capital de un principado independiente. En el siglo XI se construyó su catedral, dedicada a santa Sofía, como la de Kiev.",
+   "gobierno": "Los lituanos empezaron a dominar el país en el siglo XIII. Pólotsk entró en el gran ducado de Lituania a comienzos del siglo siguiente. Compartió desde entonces la historia de Polonia y Lituania.",
+   "desenlace": "Iván IV de Rusia tomó la ciudad en 1563, y el rey Esteban Báthory la recuperó en 1579. Los jesuitas fundaron en ella un colegio famoso. Pasó a Rusia en el primer reparto de Polonia."
+  },
+  "history": {
+   "origen": "Polotsk already appears in the 9th century as one of the great fortresses of the Rus. It was the capital of an independent principality. In the 11th century its cathedral was built, dedicated to Saint Sophia, like that of Kiev.",
+   "gobierno": "The Lithuanians began to dominate the country in the 13th century. Polotsk entered the grand duchy of Lithuania at the beginning of the following century. From then on it shared the history of Poland and Lithuania.",
+   "desenlace": "Ivan IV of Russia took the city in 1563, and King Stephen Báthory recovered it in 1579. The Jesuits founded a famous college in it. It passed to Russia in the first partition of Poland."
+  },
+  "evolucion": [
+   {
+    "anio": 1307,
+    "texto": "Pólotsk se incorpora al gran ducado de Lituania por estos años.",
+    "text": "Polotsk joins the grand duchy of Lithuania around these years."
+   },
+   {
+    "anio": 1563,
+    "texto": "Iván IV de Rusia conquista la ciudad en la guerra de Livonia.",
+    "text": "Ivan IV of Russia conquers the city in the Livonian War."
+   },
+   {
+    "anio": 1579,
+    "texto": "El rey Esteban Báthory recupera Pólotsk para Polonia y Lituania.",
+    "text": "King Stephen Báthory recovers Polotsk for Poland and Lithuania."
+   },
+   {
+    "anio": 1580,
+    "texto": "Los jesuitas abren un colegio, que será muy famoso, en la ciudad de Pólotsk.",
+    "text": "The Jesuits open a college, which will be very famous, in the city of Polotsk."
+   },
+   {
+    "anio": 1772,
+    "texto": "Rusia recibe la región en el primer reparto de Polonia.",
+    "text": "Russia receives the region in the first partition of Poland."
+   }
+  ]
+ },
+ "Vladímir": {
+  "resumen": "Gran principado del nordeste de Rusia, que ocupó el lugar de Kiev en la segunda mitad del siglo XII. Andréi Bogoliubski hizo de la ciudad su capital y la llenó de iglesias de piedra blanca. Pagó tributo a los tártaros desde 1242. Moscú heredó su poder en el siglo XIV.",
+  "summary": "A grand principality in north-eastern Russia, which took the place of Kiev in the second half of the 12th century. Andrei Bogolyubsky made the city his capital and filled it with churches of white stone. It paid tribute to the Tatars from 1242. Moscow inherited its power in the 14th century.",
+  "historia": {
+   "origen": "La ciudad se fundó en el siglo XII, en los bosques del río Kliazma. Andréi Bogoliubski gobernó desde 1157 Vladímir, Súzdal y Rostov. Mandó construir la catedral de la Dormición y la iglesia del Nerl.",
+   "gobierno": "El principado fue el más fuerte de la cuenca del Oká. Los mongoles lo sometieron en el siglo XIII, y los príncipes tuvieron que viajar a pedir su título al kan. El jefe de la Iglesia rusa dejó Kiev en 1299 y se instaló en Vladímir.",
+   "desenlace": "Los príncipes de Moscú, de Tver y de otras ciudades lucharon por el título de gran príncipe. Moscú lo ganó en 1328 y ya casi no lo perdió. Vladímir quedó como una ciudad secundaria."
+  },
+  "history": {
+   "origen": "The city was founded in the 12th century, in the forests of the river Klyazma. Andrei Bogolyubsky ruled Vladimir, Suzdal and Rostov from 1157. He had the cathedral of the Dormition and the church on the Nerl built.",
+   "gobierno": "The principality was the strongest in the basin of the Oka. The Mongols subdued it in the 13th century, and the princes had to travel to ask the khan for their title. The head of the Russian Church left Kiev in 1299 and settled in Vladimir.",
+   "desenlace": "The princes of Moscow, Tver and other cities fought for the title of grand prince. Moscow won it in 1328 and hardly lost it again. Vladimir was left as a secondary city."
+  },
+  "evolucion": [
+   {
+    "anio": 1157,
+    "texto": "Andréi Bogoliubski gobierna Vladímir, Súzdal y Rostov.",
+    "text": "Andrei Bogolyubsky rules Vladimir, Suzdal and Rostov."
+   },
+   {
+    "anio": 1165,
+    "texto": "Se construye cerca de la ciudad la iglesia de la Intercesión del Nerl.",
+    "text": "The church of the Intercession on the Nerl is built near the city."
+   },
+   {
+    "anio": 1242,
+    "texto": "El gran principado paga tributo a los tártaros de la Horda de Oro.",
+    "text": "The grand principality pays tribute to the Tatars of the Golden Horde."
+   },
+   {
+    "anio": 1299,
+    "texto": "El metropolita de Kiev, jefe de la Iglesia rusa, se traslada a Vladímir.",
+    "text": "The metropolitan of Kiev, head of the Russian Church, moves to Vladimir."
+   },
+   {
+    "anio": 1328,
+    "texto": "Moscú gana el título de gran príncipe, y Vladímir empieza a decaer.",
+    "text": "Moscow wins the title of grand prince, and Vladimir begins to decline."
+   }
+  ]
+ },
+ "Tierra de Viatka": {
+  "resumen": "País de bosques en el nordeste de Rusia, alrededor de la actual ciudad de Kírov. Lo colonizaron comerciantes de Nóvgorod en el siglo XII. Sus habitantes se gobernaron sin príncipes durante trescientos años. Moscú lo conquistó en 1489 y acabó con su independencia.",
+  "summary": "A land of forests in north-eastern Russia, around the present city of Kirov. Merchants from Novgorod colonised it in the 12th century. Its inhabitants governed themselves without princes for three hundred years. Moscow conquered it in 1489 and put an end to its independence.",
+  "historia": {
+   "origen": "Los primeros habitantes eran pueblos de lengua finesa, como los maris y los udmurtos. Los colonos de Nóvgorod fundaron en 1174 la ciudad de Jlýnov, sobre la orilla izquierda del río Viatka.",
+   "gobierno": "La ciudad era sobre todo una fortaleza. Sus vecinos se defendieron de los maris, de los udmurtos y de los príncipes de Moscú. La distancia y los bosques protegieron durante mucho tiempo su libertad.",
+   "desenlace": "El ejército de Moscú ocupó el país en 1489. Los nuevos señores reforzaron las murallas. Viatka fue mucho más tarde, en el siglo XIX, un lugar de destierro para los enemigos del zar."
+  },
+  "history": {
+   "origen": "The first inhabitants were peoples of Finnic language, such as the Mari and the Udmurts. The settlers from Novgorod founded in 1174 the town of Khlynov, on the left bank of the river Vyatka.",
+   "gobierno": "The town was above all a fortress. Its people defended themselves against the Mari, the Udmurts and the princes of Moscow. Distance and the forests protected their freedom for a long time.",
+   "desenlace": "The army of Moscow occupied the country in 1489. The new lords strengthened the walls. Much later, in the 19th century, Vyatka was a place of exile for the enemies of the tsar."
+  },
+  "evolucion": [
+   {
+    "anio": 1174,
+    "texto": "Colonos de Nóvgorod fundan la ciudad de Jlýnov junto al río Viatka.",
+    "text": "Settlers from Novgorod found the town of Khlynov by the river Vyatka."
+   },
+   {
+    "anio": 1489,
+    "texto": "El ejército de Moscú conquista Viatka y acaba con su independencia.",
+    "text": "The army of Moscow conquers Vyatka and puts an end to its independence."
+   },
+   {
+    "anio": 1666,
+    "texto": "Se levantan nuevas defensas en la ciudad fortificada de Jlýnov.",
+    "text": "New defences are built in the fortified town of Khlynov."
+   },
+   {
+    "anio": 1855,
+    "texto": "Muere en la ciudad el arquitecto Vitberg, desterrado por el zar.",
+    "text": "The architect Vitberg, exiled by the tsar, dies in the town."
+   }
+  ]
+ },
+ "Principados circasianos": {
+  "resumen": "Tierras de los circasianos, en el noroeste del Cáucaso, entre el mar Negro y las montañas. No formaron un solo Estado. Cada tribu tenía sus príncipes, sus nobles y sus siervos. Se hicieron musulmanes bajo la influencia turca. Rusia los conquistó en 1864, y la mayoría tuvo que emigrar.",
+  "summary": "The lands of the Circassians, in the north-western Caucasus, between the Black Sea and the mountains. They did not form a single state. Each tribe had its princes, its nobles and its serfs. They became Muslims under Turkish influence. Russia conquered them in 1864, and most had to emigrate.",
+  "historia": {
+   "origen": "Los circasianos se llaman a sí mismos adigués. Tuvieron desde antiguo relaciones con los griegos y los bizantinos. La sociedad se dividía en príncipes, nobles, siervos y esclavos, y el comercio de esclavos fue importante.",
+   "gobierno": "Los hombres libres vivían para la guerra y la caza. El islam se extendió desde Turquía, y a mediados del siglo XVIII casi todos eran musulmanes. El avance de Rusia trajo las primeras luchas en la frontera.",
+   "desenlace": "Turquía renunció en el siglo XIX a sus derechos en la región. Los circasianos resistieron durante décadas y buscaron el apoyo británico. Los rusos los vencieron, y cientos de miles se marcharon al Imperio otomano."
+  },
+  "history": {
+   "origen": "The Circassians call themselves Adyghe. From ancient times they had relations with the Greeks and the Byzantines. Society was divided into princes, nobles, serfs and slaves, and the slave trade was important.",
+   "gobierno": "The free men lived for war and hunting. Islam spread from Turkey, and by the middle of the 18th century almost all were Muslims. The advance of Russia brought the first struggles on the border.",
+   "desenlace": "Turkey gave up its rights in the region in the 19th century. The Circassians resisted for decades and sought British support. The Russians defeated them, and hundreds of thousands left for the Ottoman Empire."
+  },
+  "evolucion": [
+   {
+    "anio": 1750,
+    "texto": "Por estos años, casi todos los circasianos son ya musulmanes.",
+    "text": "By about this time, almost all the Circassians are Muslims."
+   },
+   {
+    "anio": 1829,
+    "texto": "El Imperio otomano cede a Rusia la costa circasiana del mar Negro.",
+    "text": "The Ottoman Empire cedes the Circassian coast of the Black Sea to Russia."
+   },
+   {
+    "anio": 1859,
+    "texto": "Se rinde Shamil, el jefe de los montañeses del Cáucaso oriental.",
+    "text": "Shamil, the leader of the mountain peoples of the eastern Caucasus, surrenders."
+   },
+   {
+    "anio": 1864,
+    "texto": "Rusia termina la conquista, y muchos circasianos emigran a Turquía.",
+    "text": "Russia completes the conquest, and many Circassians emigrate to Turkey."
+   }
+  ]
+ }
+}
