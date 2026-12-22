@@ -152,7 +152,7 @@ export function buildPoliticalMapIndex(personas, year, mapData = null, options =
   // transfer or the continuity of 1800.
   if (mapData && isNapoleonicYear(year)) {
     for (const entry of napoleonicRegionalEntries(mapData, year, options.day)) {
-      if ((regions.get(entry.id) || []).some(other => other.paint)) continue;
+      if ((regions.get(entry.id) || []).some(other => other.paint && !other.satellite)) continue;
       push(entry.id, {person:null,government:null,claim:null,territory:entry.territory,kind:entry.kind,
         paint:true,ids:[entry.id],mapNote:entry.mapNote,mapSources:entry.mapSources,regionalEvidence:true});
     }
