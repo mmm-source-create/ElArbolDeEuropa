@@ -1,0 +1,555 @@
+{
+ "Estados Italianos": {
+  "conEnlace": [
+   "CARLOS8FRA"
+  ],
+  "resumen": "Conjunto de los reinos, repúblicas y principados que compartieron Italia desde la Edad Media. Nunca formaron un solo estado ni tuvieron un soberano común. Venecia, Milán, Florencia, los papas y Nápoles fueron los más fuertes en el siglo XV. Francia y España lucharon después por dominarlos, y venció España en 1559.",
+  "summary": "The group of kingdoms, republics and principalities that shared Italy from the Middle Ages. They never formed a single state or had a common sovereign. Venice, Milan, Florence, the popes and Naples were the strongest in the 15th century. France and Spain later fought to control them, and Spain won in 1559.",
+  "historia": {
+   "origen": "El norte de Italia pertenecía al Imperio, pero sus ciudades empezaron a gobernarse solas en los siglos XI y XII. En el centro mandaban los papas, y en el sur los normandos formaron un reino. Muchas ciudades cayeron más tarde en manos de una familia. Así nacieron los estados de los Visconti en Milán, los Este en Ferrara o los Gonzaga en Mantua.",
+   "gobierno": "Los estados mayores absorbieron a los pequeños entre los siglos XIV y XV. Lucharon entre ellos hasta que la paz de Lodi, en 1454, creó un equilibrio que duró casi medio siglo. Fue la época de las grandes cortes del Renacimiento. Alfonso V de Aragón había conquistado Nápoles en 1442, y los Médici dirigían Florencia sin tener un título.",
+   "desenlace": "Carlos VIII de Francia invadió Italia en 1494, y empezaron las guerras entre Francia y los Habsburgo. La paz de Cateau-Cambrésis dejó en 1559 a España como la potencia principal, dueña de Milán, Nápoles, Sicilia y Cerdeña. Los demás estados siguieron existiendo a su sombra. Austria ocupó el lugar de España en el siglo XVIII, y la unidad llegó en 1861."
+  },
+  "history": {
+   "origen": "Northern Italy belonged to the Empire, but its cities began to govern themselves in the 11th and 12th centuries. The popes ruled in the centre, and in the south the Normans formed a kingdom. Many cities later fell into the hands of one family. This is how the states of the Visconti in Milan, the Este in Ferrara or the Gonzagas in Mantua were born.",
+   "gobierno": "The larger states absorbed the small ones between the 14th and 15th centuries. They fought one another until the Peace of Lodi, in 1454, created a balance that lasted almost half a century. It was the age of the great Renaissance courts. Alfonso V of Aragon had conquered Naples in 1442, and the Medici led Florence without holding a title.",
+   "desenlace": "Charles VIII of France invaded Italy in 1494, and the wars between France and the Habsburgs began. In 1559 the Peace of Cateau-Cambrésis left Spain as the leading power, master of Milan, Naples, Sicily and Sardinia. The other states went on existing in its shadow. Austria took the place of Spain in the 18th century, and unity came in 1861."
+  },
+  "evolucion": [
+   {
+    "anio": 1442,
+    "texto": "Alfonso V de Aragón conquista Nápoles y une a su corona el sur de Italia.",
+    "text": "Alfonso V of Aragon conquers Naples and joins southern Italy to his crown."
+   },
+   {
+    "anio": 1454,
+    "texto": "La paz de Lodi crea un equilibrio entre los cinco estados principales.",
+    "text": "The Peace of Lodi creates a balance between the five main states."
+   },
+   {
+    "anio": 1494,
+    "texto": "Carlos VIII de Francia invade Italia y empieza una larga serie de guerras.",
+    "text": "Charles VIII of France invades Italy and a long series of wars begins."
+   },
+   {
+    "anio": 1559,
+    "texto": "La paz de Cateau-Cambrésis confirma el dominio de España en Italia.",
+    "text": "The Peace of Cateau-Cambrésis confirms Spanish dominance in Italy."
+   },
+   {
+    "anio": 1796,
+    "texto": "Los ejércitos de la Francia revolucionaria entran en Italia y cambian su mapa.",
+    "text": "The armies of revolutionary France enter Italy and change its map."
+   },
+   {
+    "anio": 1861,
+    "texto": "La mayor parte de los antiguos estados forma el reino de Italia.",
+    "text": "Most of the old states form the kingdom of Italy."
+   }
+  ]
+ },
+ "Países Bajos y Flandes": {
+  "resumen": "Conjunto de ducados, condados y señoríos en la desembocadura del Rin, el Mosa y el Escalda. Cada uno tuvo sus propios señores hasta el siglo XV. Los duques de Borgoña los reunieron, y Carlos V completó la unión en 1543. La rebelión contra Felipe II de España los dividió en dos partes.",
+  "summary": "A group of duchies, counties and lordships at the mouths of the Rhine, the Meuse and the Scheldt. Each had its own lords until the 15th century. The dukes of Burgundy brought them together, and Charles V completed the union in 1543. The rebellion against Philip II of Spain divided them into two parts.",
+  "historia": {
+   "origen": "Estas tierras quedaron entre Francia y Alemania cuando se dividió el imperio de Carlomagno. Los condes de Flandes eran vasallos del rey de Francia, y los demás señores dependían del emperador. Los habitantes ganaron campos al mar con diques. Las ciudades flamencas se hicieron ricas con sus paños de lana y obtuvieron privilegios desde el siglo XII.",
+   "gobierno": "La heredera de Flandes se casó en 1369 con el duque de Borgoña. Sus descendientes consiguieron después Brabante, Holanda, Zelanda, Henao y Luxemburgo, por herencias, compras y presiones. María de Borgoña llevó esa herencia a los Habsburgo en 1477. Carlos V añadió Frisia, Utrecht, Groninga y Güeldres entre 1524 y 1543.",
+   "desenlace": "El protestantismo y los impuestos provocaron una rebelión contra Felipe II de España. En 1579 las provincias católicas del sur firmaron la Unión de Arrás, y las rebeldes del norte la Unión de Utrecht. El norte rechazó al rey en 1581 y formó las Provincias Unidas. El sur siguió con España hasta 1714, y después pasó a Austria. De esa división vienen los Países Bajos y Bélgica."
+  },
+  "history": {
+   "origen": "These lands were left between France and Germany when the empire of Charlemagne was divided. The counts of Flanders were vassals of the king of France, and the other lords depended on the emperor. The inhabitants won fields from the sea with dykes. The Flemish cities grew rich from their woollen cloth and obtained privileges from the 12th century.",
+   "gobierno": "The heiress of Flanders married the duke of Burgundy in 1369. Their descendants later gained Brabant, Holland, Zeeland, Hainaut and Luxembourg, through inheritance, purchase and pressure. Mary of Burgundy brought that inheritance to the Habsburgs in 1477. Charles V added Frisia, Utrecht, Groningen and Guelders between 1524 and 1543.",
+   "desenlace": "Protestantism and taxes provoked a rebellion against Philip II of Spain. In 1579 the Catholic provinces of the south signed the Union of Arras, and the rebels of the north the Union of Utrecht. The north rejected the king in 1581 and formed the United Provinces. The south remained with Spain until 1714 and then passed to Austria. The Netherlands and Belgium come from that division."
+  },
+  "evolucion": [
+   {
+    "anio": 1369,
+    "texto": "La heredera de Flandes se casa con el duque Felipe II de Borgoña.",
+    "text": "The heiress of Flanders marries Duke Philip II of Burgundy."
+   },
+   {
+    "anio": 1433,
+    "texto": "Felipe III de Borgoña obtiene Holanda, Zelanda y Henao.",
+    "text": "Philip III of Burgundy obtains Holland, Zeeland and Hainaut."
+   },
+   {
+    "anio": 1477,
+    "texto": "María de Borgoña hereda estas tierras, que pasan a los Habsburgo por su matrimonio.",
+    "text": "Mary of Burgundy inherits these lands, which pass to the Habsburgs through her marriage."
+   },
+   {
+    "anio": 1543,
+    "texto": "Carlos V consigue Güeldres y reúne todos los territorios bajo su gobierno.",
+    "text": "Charles V gains Guelders and brings all the territories under his rule."
+   },
+   {
+    "anio": 1579,
+    "texto": "Las provincias se separan en dos alianzas, la de Arrás y la de Utrecht.",
+    "text": "The provinces split into two alliances, that of Arras and that of Utrecht."
+   },
+   {
+    "anio": 1581,
+    "texto": "Las provincias del norte dejan de reconocer a Felipe II de España.",
+    "text": "The northern provinces cease to recognise Philip II of Spain."
+   },
+   {
+    "anio": 1714,
+    "texto": "Los Países Bajos del sur pasan de España a la casa de Austria.",
+    "text": "The southern Netherlands pass from Spain to the house of Austria."
+   }
+  ]
+ },
+ "Balcanes": {
+  "resumen": "Península del sudeste de Europa donde convivieron imperios y reinos muy distintos. Bulgaria, Serbia, Bosnia, Croacia, Valaquia y Moldavia tuvieron sus propios soberanos en la Edad Media. Los otomanos ocuparon la mayor parte desde el siglo XIV. Los estados modernos aparecieron en el siglo XIX.",
+  "summary": "A peninsula in south-eastern Europe where very different empires and kingdoms lived side by side. Bulgaria, Serbia, Bosnia, Croatia, Wallachia and Moldavia had their own sovereigns in the Middle Ages. The Ottomans occupied most of it from the 14th century. The modern states appeared in the 19th century.",
+  "historia": {
+   "origen": "El Imperio bizantino dominó la península durante siglos. Los eslavos se instalaron en ella, y los búlgaros formaron un estado fuerte. Croacia se unió a Hungría a comienzos del siglo XII. Cuando los cruzados tomaron Constantinopla en 1204, el poder bizantino se rompió. Búlgaros, serbios y griegos aprovecharon la ocasión para crecer.",
+   "gobierno": "Stefan Dušan reunió en el siglo XIV gran parte de los Balcanes y se proclamó emperador en 1346. Sus tierras se dividieron después de su muerte. Los otomanos cruzaron a Europa y avanzaron con rapidez. La batalla de Kosovo, en 1389, debilitó mucho a los serbios. Constantinopla cayó en 1453, y Bosnia diez años después.",
+   "desenlace": "Valaquia y Moldavia conservaron príncipes propios, pero pagaban tributo al sultán. Croacia quedó en manos de los Habsburgo, que defendían allí su frontera. En el siglo XIX los pueblos de la península se rebelaron contra los otomanos. El congreso de Berlín reconoció en 1878 la independencia de Rumanía, Serbia y Montenegro."
+  },
+  "history": {
+   "origen": "The Byzantine Empire dominated the peninsula for centuries. The Slavs settled in it, and the Bulgarians formed a strong state. Croatia was united with Hungary in the early 12th century. When the crusaders took Constantinople in 1204, Byzantine power broke up. Bulgarians, Serbs and Greeks took the chance to grow.",
+   "gobierno": "Stefan Dušan brought together much of the Balkans in the 14th century and proclaimed himself emperor in 1346. His lands were divided after his death. The Ottomans crossed into Europe and advanced quickly. The Battle of Kosovo, in 1389, greatly weakened the Serbs. Constantinople fell in 1453, and Bosnia ten years later.",
+   "desenlace": "Wallachia and Moldavia kept their own princes, but paid tribute to the sultan. Croatia was in the hands of the Habsburgs, who defended their border there. In the 19th century the peoples of the peninsula rose against the Ottomans. In 1878 the Congress of Berlin recognised the independence of Romania, Serbia and Montenegro."
+  },
+  "evolucion": [
+   {
+    "anio": 1204,
+    "texto": "Los cruzados toman Constantinopla y el poder bizantino se divide.",
+    "text": "The crusaders take Constantinople and Byzantine power is divided."
+   },
+   {
+    "anio": 1346,
+    "texto": "Stefan Dušan se proclama emperador y domina gran parte de la península.",
+    "text": "Stefan Dušan proclaims himself emperor and controls much of the peninsula."
+   },
+   {
+    "anio": 1389,
+    "texto": "Los serbios y los otomanos se enfrentan en la batalla de Kosovo.",
+    "text": "The Serbs and the Ottomans face each other at the Battle of Kosovo."
+   },
+   {
+    "anio": 1453,
+    "texto": "Los otomanos conquistan Constantinopla y acaban con el Imperio bizantino.",
+    "text": "The Ottomans conquer Constantinople and end the Byzantine Empire."
+   },
+   {
+    "anio": 1463,
+    "texto": "Los otomanos ocupan el reino de Bosnia.",
+    "text": "The Ottomans occupy the kingdom of Bosnia."
+   },
+   {
+    "anio": 1878,
+    "texto": "El congreso de Berlín reconoce la independencia de Rumanía, Serbia y Montenegro.",
+    "text": "The Congress of Berlin recognises the independence of Romania, Serbia and Montenegro."
+   }
+  ]
+ },
+ "Corona de Aragón": {
+  "resumen": "Unión de reinos y condados que compartían rey, pero conservaban sus leyes y sus Cortes. Nació en 1137 con el acuerdo entre Aragón y el conde de Barcelona. Se extendió a Valencia, Mallorca, Sicilia, Cerdeña y Nápoles. Fernando II de Aragón la unió a Castilla por su matrimonio con Isabel I de Castilla.",
+  "summary": "A union of kingdoms and counties that shared a king but kept their own laws and assemblies. It was born in 1137 from the agreement between Aragon and the count of Barcelona. It extended to Valencia, Majorca, Sicily, Sardinia and Naples. Ferdinand II of Aragon united it with Castile through his marriage to Isabella I of Castile.",
+  "historia": {
+   "origen": "Aragón fue primero un condado y después un reino de los Pirineos. Ramiro II de Aragón prometió a su hija Petronila con Ramón Berenguer IV de Barcelona en 1137. El hijo de ambos, Alfonso II de Aragón, fue el primero que reinó en Aragón y gobernó en Barcelona a la vez. Los dos países mantuvieron sus propias costumbres y su propia lengua.",
+   "gobierno": "Jaime I de Aragón conquistó Mallorca en 1229 y Valencia en 1238, y las convirtió en reinos nuevos. Pedro III de Aragón ganó Sicilia en 1282. Cerdeña se añadió en el siglo XIV. Cada territorio tenía Cortes, y el rey debía negociar con ellas las leyes y los impuestos. Los mercaderes de Barcelona comerciaban por todo el Mediterráneo.",
+   "desenlace": "La familia de Barcelona se extinguió en 1410 con Martín I de Aragón. Los representantes de Aragón, Cataluña y Valencia eligieron rey a Fernando I de Aragón, un príncipe castellano, en 1412. Alfonso V de Aragón conquistó Nápoles en 1442. Con Fernando II de Aragón empezó la unión con Castilla. Felipe V de España suprimió las leyes propias de estos reinos entre 1707 y 1716."
+  },
+  "history": {
+   "origen": "Aragon was first a county and then a kingdom in the Pyrenees. Ramiro II of Aragon promised his daughter Petronilla to Ramon Berenguer IV of Barcelona in 1137. Their son, Alfonso II of Aragon, was the first to reign in Aragon and rule in Barcelona at the same time. The two countries kept their own customs and their own language.",
+   "gobierno": "James I of Aragon conquered Majorca in 1229 and Valencia in 1238, and made them new kingdoms. Peter III of Aragon won Sicily in 1282. Sardinia was added in the 14th century. Each territory had an assembly, and the king had to negotiate laws and taxes with it. The merchants of Barcelona traded all over the Mediterranean.",
+   "desenlace": "The family of Barcelona died out in 1410 with Martin I of Aragon. The representatives of Aragon, Catalonia and Valencia chose Ferdinand I of Aragon, a Castilian prince, as king in 1412. Alfonso V of Aragon conquered Naples in 1442. The union with Castile began with Ferdinand II of Aragon. Philip V of Spain abolished the separate laws of these kingdoms between 1707 and 1716."
+  },
+  "evolucion": [
+   {
+    "anio": 1137,
+    "texto": "Petronila de Aragón es prometida al conde de Barcelona y los dos países se unen.",
+    "text": "Petronilla of Aragon is promised to the count of Barcelona and the two countries unite."
+   },
+   {
+    "anio": 1229,
+    "texto": "Jaime I de Aragón conquista Mallorca y extiende su poder por el mar.",
+    "text": "James I of Aragon conquers Majorca and extends his power over the sea."
+   },
+   {
+    "anio": 1238,
+    "texto": "Jaime I de Aragón toma Valencia, que será un reino con leyes propias.",
+    "text": "James I of Aragon takes Valencia, which will be a kingdom with its own laws."
+   },
+   {
+    "anio": 1282,
+    "texto": "Pedro III de Aragón es reconocido como rey de Sicilia.",
+    "text": "Peter III of Aragon is recognised as king of Sicily."
+   },
+   {
+    "anio": 1412,
+    "texto": "El compromiso de Caspe da la corona a Fernando I de Aragón.",
+    "text": "The Compromise of Caspe gives the crown to Ferdinand I of Aragon."
+   },
+   {
+    "anio": 1442,
+    "texto": "Alfonso V de Aragón conquista el reino de Nápoles.",
+    "text": "Alfonso V of Aragon conquers the kingdom of Naples."
+   },
+   {
+    "anio": 1479,
+    "texto": "Fernando II de Aragón hereda la corona cuando su esposa ya reina en Castilla.",
+    "text": "Ferdinand II of Aragon inherits the crown when his wife already reigns in Castile."
+   }
+  ]
+ },
+ "Escandinavia": {
+  "resumen": "Conjunto de los reinos de Dinamarca, Noruega y Suecia, en el norte de Europa. La Unión de Kalmar les dio un mismo rey entre 1397 y 1523. Después, Dinamarca y Noruega siguieron juntas hasta 1814. Suecia fue una gran potencia en el siglo XVII y tuvo también Finlandia hasta 1809.",
+  "summary": "The group of the kingdoms of Denmark, Norway and Sweden, in northern Europe. The Kalmar Union gave them a single king between 1397 and 1523. Denmark and Norway then stayed together until 1814. Sweden was a great power in the 17th century and also held Finland until 1809.",
+  "historia": {
+   "origen": "Los tres reinos se formaron en la época de los vikingos, entre los siglos IX y XI. Sus habitantes hablaban lenguas parecidas y aceptaron el cristianismo por esos años. Dinamarca era el más poblado y dominaba la entrada del Báltico. Noruega gobernaba islas lejanas como Islandia. Suecia se extendió hacia Finlandia durante la Edad Media.",
+   "gobierno": "Margarita I de Dinamarca reunió los tres reinos a fines del siglo XIV. Hizo coronar a su sobrino nieto, Erico de Pomerania, en la ciudad de Kalmar en 1397. Cada país conservó sus leyes. Los suecos se rebelaron muchas veces contra unos reyes que vivían en Dinamarca. Gustavo I Vasa fue elegido rey en 1523, y la unión terminó.",
+   "desenlace": "Los tres reinos adoptaron el luteranismo en el siglo XVI. Dinamarca y Suecia lucharon después por el dominio del Báltico. Suecia quitó a los daneses las provincias del sur en 1658. Perdió Finlandia ante Rusia en 1809. Dinamarca tuvo que ceder Noruega en 1814, y Noruega compartió rey con Suecia hasta 1905."
+  },
+  "history": {
+   "origen": "The three kingdoms were formed in the age of the Vikings, between the 9th and 11th centuries. Their people spoke similar languages and accepted Christianity around that time. Denmark was the most populated and controlled the entrance to the Baltic. Norway ruled distant islands such as Iceland. Sweden expanded towards Finland during the Middle Ages.",
+   "gobierno": "Margaret I of Denmark brought the three kingdoms together at the end of the 14th century. She had her great-nephew, Eric of Pomerania, crowned in the city of Kalmar in 1397. Each country kept its laws. The Swedes often rebelled against kings who lived in Denmark. Gustav I Vasa was elected king in 1523, and the union ended.",
+   "desenlace": "The three kingdoms adopted Lutheranism in the 16th century. Denmark and Sweden then fought for control of the Baltic. Sweden took the southern provinces from the Danes in 1658. It lost Finland to Russia in 1809. Denmark had to give up Norway in 1814, and Norway shared a king with Sweden until 1905."
+  },
+  "evolucion": [
+   {
+    "anio": 1397,
+    "texto": "La Unión de Kalmar junta Dinamarca, Noruega y Suecia bajo un solo rey.",
+    "text": "The Kalmar Union joins Denmark, Norway and Sweden under a single king."
+   },
+   {
+    "anio": 1523,
+    "texto": "Gustavo I Vasa es elegido rey y termina la unión de los tres reinos.",
+    "text": "Gustav I Vasa is elected king and the union of the three kingdoms ends."
+   },
+   {
+    "anio": 1658,
+    "texto": "Dinamarca cede a Suecia las provincias del sur de la península.",
+    "text": "Denmark cedes the southern provinces of the peninsula to Sweden."
+   },
+   {
+    "anio": 1809,
+    "texto": "Suecia pierde Finlandia, que pasa al Imperio ruso.",
+    "text": "Sweden loses Finland, which passes to the Russian Empire."
+   },
+   {
+    "anio": 1814,
+    "texto": "Noruega se separa de Dinamarca y se une a Suecia bajo el mismo rey.",
+    "text": "Norway separates from Denmark and is joined to Sweden under the same king."
+   },
+   {
+    "anio": 1905,
+    "texto": "Noruega se separa de Suecia y elige un rey propio.",
+    "text": "Norway separates from Sweden and chooses a king of its own."
+   }
+  ]
+ },
+ "Corona de Castilla": {
+  "resumen": "Conjunto de reinos del centro y el oeste de España, unido de forma definitiva en 1230. Reunió Castilla y León, y se amplió con Toledo, Córdoba, Sevilla, Murcia y Granada. Desde el siglo XVI incluyó también las tierras de América. A diferencia de Aragón, tuvo unas leyes y unas Cortes comunes.",
+  "summary": "A group of kingdoms in central and western Spain, finally united in 1230. It brought together Castile and León, and grew with Toledo, Córdoba, Seville, Murcia and Granada. From the 16th century it also included the lands of the Americas. Unlike Aragon, it had common laws and a common assembly.",
+  "historia": {
+   "origen": "Castilla fue un condado del reino de León que debía su nombre a sus muchos castillos. Tuvo rey propio desde el siglo XI. Los dos reinos se unieron y se separaron varias veces según los repartos entre hermanos. Alfonso VI de León y Castilla tomó Toledo en 1085. Alfonso VII de León volvió a dividir sus tierras cuando murió, en 1157.",
+   "gobierno": "Fernando III de Castilla heredó León en 1230 y unió para siempre las dos coronas. Conquistó Córdoba en 1236 y Sevilla en 1248. Su hijo, Alfonso X de Castilla, mandó escribir leyes en castellano. Las grandes familias nobles y las órdenes militares tenían mucho poder. Una guerra civil llevó al trono a Enrique II de Castilla y a la casa de Trastámara en 1369.",
+   "desenlace": "Isabel I de Castilla ganó la guerra por la herencia de su hermano, Enrique IV de Castilla. Se había casado con el heredero de Aragón, y juntos conquistaron Granada en 1492. Ese mismo año pagaron el viaje de Cristóbal Colón. Su nieto, Carlos V, recibió las dos coronas en 1516. Los reinos de Castilla fueron la base de la monarquía española."
+  },
+  "history": {
+   "origen": "Castile was a county of the kingdom of León that owed its name to its many castles. It had a king of its own from the 11th century. The two kingdoms united and separated several times through divisions among brothers. Alfonso VI of León and Castile took Toledo in 1085. Alfonso VII of León divided his lands again when he died, in 1157.",
+   "gobierno": "Ferdinand III of Castile inherited León in 1230 and united the two crowns for ever. He conquered Córdoba in 1236 and Seville in 1248. His son, Alfonso X of Castile, ordered laws to be written in Castilian. The great noble families and the military orders had much power. A civil war brought Henry II of Castile and the house of Trastámara to the throne in 1369.",
+   "desenlace": "Isabella I of Castile won the war over the inheritance of her brother, Henry IV of Castile. She had married the heir of Aragon, and together they conquered Granada in 1492. That same year they paid for the voyage of Christopher Columbus. Their grandson, Charles V, received both crowns in 1516. The kingdoms of Castile were the basis of the Spanish monarchy."
+  },
+  "evolucion": [
+   {
+    "anio": 1230,
+    "texto": "Fernando III de Castilla hereda León y une los dos reinos.",
+    "text": "Ferdinand III of Castile inherits León and unites the two kingdoms."
+   },
+   {
+    "anio": 1248,
+    "texto": "Fernando III de Castilla conquista Sevilla, la ciudad más importante del sur.",
+    "text": "Ferdinand III of Castile conquers Seville, the most important city in the south."
+   },
+   {
+    "anio": 1369,
+    "texto": "Enrique II de Castilla gana la guerra civil y empieza la dinastía Trastámara.",
+    "text": "Henry II of Castile wins the civil war and the Trastámara dynasty begins."
+   },
+   {
+    "anio": 1474,
+    "texto": "Isabel I de Castilla sube al trono tras la muerte de su hermano.",
+    "text": "Isabella I of Castile comes to the throne after the death of her brother."
+   },
+   {
+    "anio": 1492,
+    "texto": "Los Reyes Católicos conquistan Granada y apoyan el viaje de Colón a América.",
+    "text": "The Catholic Monarchs conquer Granada and support Columbus’s voyage to America."
+   },
+   {
+    "anio": 1516,
+    "texto": "Carlos V hereda Castilla y Aragón y las gobierna juntas.",
+    "text": "Charles V inherits Castile and Aragon and rules them together."
+   }
+  ]
+ },
+ "Georgia y Cáucaso": {
+  "resumen": "Conjunto de los reinos y principados georgianos al sur del Cáucaso. Formaron un solo reino entre los siglos XI y XV, con su mejor época bajo la reina Tamar. Se dividió después en Kartli, Kajetia, Imericia y Samtsje. Otomanos, persas y rusos se los disputaron hasta la anexión rusa de 1801.",
+  "summary": "The group of Georgian kingdoms and principalities south of the Caucasus. They formed a single kingdom between the 11th and 15th centuries, with their best age under Queen Tamar. It later divided into Kartli, Kakheti, Imereti and Samtskhe. Ottomans, Persians and Russians disputed them until the Russian annexation of 1801.",
+  "historia": {
+   "origen": "Los georgianos aceptaron el cristianismo en el siglo IV y crearon un alfabeto propio. Los árabes ocuparon el país a mediados del siglo VII, pero dejaron el gobierno diario a los nobles locales. Cuando los califas se debilitaron, la familia Bagrationi reunió poco a poco los territorios. Hacia el año 1000 hubo ya un rey de toda Georgia.",
+   "gobierno": "El reino alcanzó su mayor fuerza con David IV de Georgia, que reinó desde 1089, y con la reina Tamar de Georgia, desde 1184. Sus tropas dominaron buena parte del Cáucaso. Los mongoles conquistaron el país en el siglo XIII, y Tamerlán lo destruyó en varias campañas. Alejandro I de Georgia intentó reconstruirlo en el siglo XV.",
+   "desenlace": "El reino se rompió a fines del siglo XV. Los reyes de Kartli y Kajetia dependieron casi siempre de Persia, y los de Imericia de los otomanos. Muchos buscaron la protección de los zares. Heraclio II de Georgia unió Kartli y Kajetia y firmó un tratado con Rusia en 1783. El zar anexionó ese reino en 1801, e Imericia pocos años después."
+  },
+  "history": {
+   "origen": "The Georgians accepted Christianity in the 4th century and created their own alphabet. The Arabs occupied the country in the middle of the 7th century, but left daily government to the local nobles. When the caliphs weakened, the Bagrationi family gradually brought the territories together. Around the year 1000 there was already a king of all Georgia.",
+   "gobierno": "The kingdom reached its greatest strength under David IV of Georgia, who reigned from 1089, and under Tamar of Georgia, from 1184. Its troops controlled a good part of the Caucasus. The Mongols conquered the country in the 13th century, and Timur destroyed it in several campaigns. Alexander I of Georgia tried to rebuild it in the 15th century.",
+   "desenlace": "The kingdom broke up at the end of the 15th century. The kings of Kartli and Kakheti almost always depended on Persia, and those of Imereti on the Ottomans. Many sought the protection of the tsars. Heraclius II of Georgia united Kartli and Kakheti and signed a treaty with Russia in 1783. The tsar annexed that kingdom in 1801, and Imereti a few years later."
+  },
+  "evolucion": [
+   {
+    "anio": 1089,
+    "texto": "David IV de Georgia empieza el reinado que hará fuerte al país.",
+    "text": "David IV of Georgia begins the reign that will make the country strong."
+   },
+   {
+    "anio": 1184,
+    "texto": "Tamar de Georgia sube al trono en el mejor momento del reino.",
+    "text": "Tamar of Georgia comes to the throne at the kingdom’s finest moment."
+   },
+   {
+    "anio": 1412,
+    "texto": "Alejandro I de Georgia empieza a reconstruir el reino después de las guerras de Tamerlán.",
+    "text": "Alexander I of Georgia begins to rebuild the kingdom after the wars of Timur."
+   },
+   {
+    "anio": 1490,
+    "texto": "Los nobles y los príncipes aceptan la división de Georgia en varios reinos.",
+    "text": "The nobles and princes accept the division of Georgia into several kingdoms."
+   },
+   {
+    "anio": 1783,
+    "texto": "Heraclio II de Georgia acepta la protección de Rusia en el tratado de Gueórguiyevsk.",
+    "text": "Heraclius II of Georgia accepts Russian protection in the Treaty of Georgievsk."
+   },
+   {
+    "anio": 1801,
+    "texto": "Rusia se anexiona Kartli y Kajetia y empieza a gobernar el país.",
+    "text": "Russia annexes Kartli and Kakheti and begins to govern the country."
+   }
+  ]
+ },
+ "Bizancio y Oriente latino": {
+  "conEnlace": [
+   "RICARDO1ING",
+   "SALADIN",
+   "CONSTANTINE11PALA",
+   "MICHAEL8PALA"
+  ],
+  "resumen": "Conjunto de los estados cristianos del Mediterráneo oriental. Reúne el Imperio bizantino y los países que los cruzados fundaron en Siria, Palestina, Chipre y Grecia. Fueron vecinos, aliados y a veces enemigos. Los musulmanes acabaron con Jerusalén en 1291, y los otomanos tomaron Constantinopla en 1453.",
+  "summary": "The group of Christian states in the eastern Mediterranean. It brings together the Byzantine Empire and the countries that the crusaders founded in Syria, Palestine, Cyprus and Greece. They were neighbours, allies and sometimes enemies. The Muslims put an end to Jerusalem in 1291, and the Ottomans took Constantinople in 1453.",
+  "historia": {
+   "origen": "El Imperio bizantino era la continuación del Imperio romano en Oriente. Los turcos le quitaron gran parte de Asia Menor desde 1071, y el emperador pidió ayuda a Occidente. Los soldados de la primera cruzada tomaron Jerusalén en 1099. No devolvieron las tierras al emperador, sino que crearon un reino y varios principados.",
+   "gobierno": "Los estados cruzados vivían de los puertos y de la ayuda europea. Saladino recuperó Jerusalén en 1187. Ricardo I de Inglaterra conquistó Chipre en 1191, y la isla fue un reino de la familia Lusignan. La cuarta cruzada atacó Constantinopla en 1204. Sus jefes fundaron un Imperio latino y repartieron Grecia entre señores franceses e italianos.",
+   "desenlace": "Los griegos mantuvieron estados propios en Nicea, Epiro y Trebisonda. Miguel VIII Paleólogo recuperó Constantinopla en 1261, pero el imperio ya no volvió a ser fuerte. El último puerto cruzado de Tierra Santa cayó en 1291. Chipre pasó a Venecia en 1489. Constantino XI Paleólogo murió defendiendo Constantinopla el 29 de mayo de 1453."
+  },
+  "history": {
+   "origen": "The Byzantine Empire was the continuation of the Roman Empire in the East. The Turks took much of Asia Minor from it from 1071, and the emperor asked the West for help. The soldiers of the First Crusade took Jerusalem in 1099. They did not return the lands to the emperor, but created a kingdom and several principalities.",
+   "gobierno": "The crusader states lived from their ports and from European help. Saladin recovered Jerusalem in 1187. Richard I of England conquered Cyprus in 1191, and the island became a kingdom of the Lusignan family. The Fourth Crusade attacked Constantinople in 1204. Its leaders founded a Latin Empire and divided Greece among French and Italian lords.",
+   "desenlace": "The Greeks kept states of their own at Nicaea, Epirus and Trebizond. Michael VIII Palaiologos recovered Constantinople in 1261, but the empire was never strong again. The last crusader port in the Holy Land fell in 1291. Cyprus passed to Venice in 1489. Constantine XI Palaiologos died defending Constantinople on 29 May 1453."
+  },
+  "evolucion": [
+   {
+    "anio": 1099,
+    "texto": "Los cruzados conquistan Jerusalén y fundan un reino.",
+    "text": "The crusaders conquer Jerusalem and found a kingdom."
+   },
+   {
+    "anio": 1187,
+    "texto": "Saladino vence a los cruzados y recupera Jerusalén.",
+    "text": "Saladin defeats the crusaders and recovers Jerusalem."
+   },
+   {
+    "anio": 1204,
+    "texto": "La cuarta cruzada toma Constantinopla y crea el Imperio latino.",
+    "text": "The Fourth Crusade takes Constantinople and creates the Latin Empire."
+   },
+   {
+    "anio": 1261,
+    "texto": "Miguel VIII Paleólogo recupera Constantinopla para los griegos.",
+    "text": "Michael VIII Palaiologos recovers Constantinople for the Greeks."
+   },
+   {
+    "anio": 1291,
+    "texto": "Cae San Juan de Acre, el último gran puerto de los cruzados en Tierra Santa.",
+    "text": "Acre falls, the last great port of the crusaders in the Holy Land."
+   },
+   {
+    "anio": 1453,
+    "texto": "Los otomanos conquistan Constantinopla y muere el último emperador.",
+    "text": "The Ottomans conquer Constantinople and the last emperor dies."
+   },
+   {
+    "anio": 1489,
+    "texto": "La reina de Chipre cede la isla a la república de Venecia.",
+    "text": "The queen of Cyprus cedes the island to the republic of Venice."
+   }
+  ]
+ },
+ "Polonia-Lituania": {
+  "resumen": "Unión de dos países que formó uno de los estados más grandes de Europa. Empezó en 1386 con el matrimonio de una reina polaca y un gran duque lituano. El tratado de Lublin la convirtió en 1569 en una república de nobles con rey elegido. Rusia, Prusia y Austria se la repartieron entre 1772 y 1795.",
+  "summary": "A union of two countries that formed one of the largest states in Europe. It began in 1386 with the marriage of a Polish queen and a Lithuanian grand duke. In 1569 the Treaty of Lublin turned it into a republic of nobles with an elected king. Russia, Prussia and Austria divided it between 1772 and 1795.",
+  "historia": {
+   "origen": "Lituania era en el siglo XIV un país pagano que dominaba tierras rusas y ucranianas. El gran duque Jogaila aceptó en 1385 unir su país a Polonia y hacerse cristiano. Al año siguiente se casó con Eduviges de Polonia y reinó con el nombre de Ladislao II de Polonia. Los dos países juntos vencieron a la Orden Teutónica en 1410.",
+   "gobierno": "La familia Jagellón gobernó ambos estados durante casi dos siglos. Segismundo II Augusto no tenía hijos, y quiso asegurar la unión antes de morir. En Lublin se acordó en 1569 tener un solo rey y un solo Parlamento, con leyes y ejércitos separados. Desde 1573 los nobles eligieron a los reyes. Hubo soberanos franceses, húngaros, suecos y sajones.",
+   "desenlace": "Los nobles defendían tanto sus derechos que un solo diputado podía parar una ley. Juan III Sobieski venció a los otomanos ante Viena en 1683, pero el estado perdía fuerza. Los países vecinos intervinieron en las elecciones. Rusia, Prusia y Austria tomaron grandes partes en 1772 y 1793, y el resto en 1795. Estanislao II Augusto Poniatowski fue el último rey."
+  },
+  "history": {
+   "origen": "In the 14th century Lithuania was a pagan country that controlled Russian and Ukrainian lands. In 1385 Grand Duke Jogaila agreed to unite his country with Poland and become a Christian. The following year he married Jadwiga of Poland and reigned as Władysław II Jagiełło. The two countries together defeated the Teutonic Order in 1410.",
+   "gobierno": "The Jagiellon family ruled both states for almost two centuries. Sigismund II Augustus had no children, and wanted to secure the union before his death. At Lublin it was agreed in 1569 to have a single king and a single Parliament, with separate laws and armies. From 1573 the nobles elected the kings. There were French, Hungarian, Swedish and Saxon sovereigns.",
+   "desenlace": "The nobles defended their rights so strongly that a single deputy could stop a law. John III Sobieski defeated the Ottomans outside Vienna in 1683, but the state was losing strength. The neighbouring countries interfered in the elections. Russia, Prussia and Austria took large parts in 1772 and 1793, and the rest in 1795. Stanisław II August Poniatowski was the last king."
+  },
+  "evolucion": [
+   {
+    "anio": 1386,
+    "texto": "El gran duque de Lituania se casa con la reina de Polonia y empieza la unión.",
+    "text": "The grand duke of Lithuania marries the queen of Poland and the union begins."
+   },
+   {
+    "anio": 1410,
+    "texto": "Polacos y lituanos derrotan juntos a la Orden Teutónica en Grunwald.",
+    "text": "Poles and Lithuanians together defeat the Teutonic Order at Grunwald."
+   },
+   {
+    "anio": 1569,
+    "texto": "La Unión de Lublin crea un estado común con un solo rey y un solo Parlamento.",
+    "text": "The Union of Lublin creates a common state with a single king and a single Parliament."
+   },
+   {
+    "anio": 1573,
+    "texto": "Los nobles eligen por primera vez al rey tras el fin de los Jagellones.",
+    "text": "The nobles elect the king for the first time after the end of the Jagiellons."
+   },
+   {
+    "anio": 1683,
+    "texto": "El rey Juan III Sobieski derrota a los otomanos ante Viena.",
+    "text": "King John III Sobieski defeats the Ottomans outside Vienna."
+   },
+   {
+    "anio": 1772,
+    "texto": "Rusia, Prusia y Austria se quedan con una parte del país.",
+    "text": "Russia, Prussia and Austria take a part of the country."
+   },
+   {
+    "anio": 1795,
+    "texto": "El tercer reparto entre los vecinos hace desaparecer el estado.",
+    "text": "The third division among the neighbours makes the state disappear."
+   }
+  ],
+  "conEnlace": [
+   "EDUV1",
+   "LADI2"
+  ]
+ },
+ "Armenia": {
+  "resumen": "País histórico situado entre Asia Menor, el Cáucaso y Persia. Tuvo reyes propios en la Antigüedad y otra vez entre los siglos IX y XI. Muchos armenios se marcharon a Cilicia, junto al Mediterráneo, y fundaron allí un nuevo reino. Los mamelucos lo conquistaron en 1375, y el país quedó repartido entre otomanos y persas.",
+  "summary": "A historic country between Asia Minor, the Caucasus and Persia. It had its own kings in antiquity and again between the 9th and 11th centuries. Many Armenians left for Cilicia, by the Mediterranean, and founded a new kingdom there. The Mamluks conquered it in 1375, and the country was divided between Ottomans and Persians.",
+  "historia": {
+   "origen": "Armenia tuvo un gran rey, Tigranes, en el siglo I antes de Cristo, y después dependió de Roma. Bizancio y Persia se la repartieron en 387. Los árabes la ocuparon en el siglo VII. La familia de los Bagrátidas logró formar de nuevo un reino, que duró dos siglos. Los bizantinos se lo anexionaron en 1045, y los turcos llegaron veinte años más tarde.",
+   "gobierno": "Los armenios que huyeron hacia el sur formaron un principado en Cilicia. León I de Armenia cilicia recibió en 1198 la corona de rey, con el apoyo del papa y del emperador. El nuevo reino fue aliado de los cruzados y también de los mongoles. Sus puertos comerciaban con Génova y Venecia. La casa francesa de Lusignan heredó el trono en 1342.",
+   "desenlace": "Las luchas religiosas debilitaron el reino, y los mamelucos de Egipto tomaron su capital, Sis, en 1375. Desde entonces no hubo un estado armenio independiente hasta el siglo XX. Otomanos y persas se disputaron las antiguas tierras del este. Rusia ocupó la parte persa durante el siglo XIX. La actual república de Armenia es independiente desde 1991."
+  },
+  "history": {
+   "origen": "Armenia had a great king, Tigranes, in the 1st century BC, and later depended on Rome. Byzantium and Persia divided it in 387. The Arabs occupied it in the 7th century. The Bagratid family managed to form a kingdom again, which lasted two centuries. The Byzantines annexed it in 1045, and the Turks arrived twenty years later.",
+   "gobierno": "The Armenians who fled south formed a principality in Cilicia. Leo I of Cilician Armenia received a royal crown in 1198, with the support of the pope and the emperor. The new kingdom was an ally of the crusaders and also of the Mongols. Its ports traded with Genoa and Venice. The French house of Lusignan inherited the throne in 1342.",
+   "desenlace": "Religious struggles weakened the kingdom, and the Mamluks of Egypt took its capital, Sis, in 1375. From then on there was no independent Armenian state until the 20th century. Ottomans and Persians disputed the old lands of the east. Russia occupied the Persian part during the 19th century. The present republic of Armenia has been independent since 1991."
+  },
+  "evolucion": [
+   {
+    "anio": 1045,
+    "texto": "El Imperio bizantino se anexiona el reino armenio de los Bagrátidas.",
+    "text": "The Byzantine Empire annexes the Armenian kingdom of the Bagratids."
+   },
+   {
+    "anio": 1064,
+    "texto": "Los turcos selyúcidas conquistan la mayor parte de la antigua Armenia.",
+    "text": "The Seljuk Turks conquer most of old Armenia."
+   },
+   {
+    "anio": 1198,
+    "texto": "León I de Armenia cilicia es coronado y nace el reino armenio de Cilicia.",
+    "text": "Leo I of Cilician Armenia is crowned and the Armenian kingdom of Cilicia is born."
+   },
+   {
+    "anio": 1342,
+    "texto": "La casa de Lusignan, que reinaba en Chipre, llega al trono armenio.",
+    "text": "The house of Lusignan, which reigned in Cyprus, comes to the Armenian throne."
+   },
+   {
+    "anio": 1375,
+    "texto": "Los mamelucos toman Sis y termina el reino de Cilicia.",
+    "text": "The Mamluks take Sis and the kingdom of Cilicia ends."
+   },
+   {
+    "anio": 1991,
+    "texto": "Armenia proclama su independencia al deshacerse la Unión Soviética.",
+    "text": "Armenia proclaims its independence as the Soviet Union breaks up."
+   }
+  ]
+ },
+ "Florencia": {
+  "resumen": "Ciudad y república de la Toscana, una de las más ricas de la Europa medieval. Sus gremios de mercaderes y banqueros la gobernaron desde el siglo XIII. La familia Médici la dirigió desde 1434 sin suprimir sus instituciones. Se convirtió en ducado después de 1530 y en la capital de Toscana.",
+  "summary": "A city and republic in Tuscany, one of the richest in medieval Europe. Its guilds of merchants and bankers governed it from the 13th century. The Medici family led it from 1434 without abolishing its institutions. It became a duchy after 1530 and the capital of Tuscany.",
+  "historia": {
+   "origen": "La ciudad empezó a gobernarse sola después de 1115, y tuvo cónsules desde 1138. Venció a los señores de los alrededores y luchó con Pisa y Siena. Los güelfos, partidarios del papa, y los gibelinos, partidarios del emperador, se enfrentaron durante todo el siglo XIII. Los gremios tomaron el gobierno en 1282. El florín de oro circuló por toda Europa.",
+   "gobierno": "Las familias de banqueros dominaron la república en el siglo XIV. Los trabajadores de la lana, llamados ciompi, se rebelaron en 1378. Florencia conquistó Arezzo y Pisa y formó un estado regional. Cosme de’ Medici volvió del destierro en 1434 y dirigió la política desde su casa. Su nieto, Lorenzo de’ Medici, mantuvo la paz en Italia y protegió a los artistas.",
+   "desenlace": "Los florentinos expulsaron a los Médici en 1494, cuando los franceses invadieron Italia. La familia volvió en 1512 y fue expulsada otra vez en 1527. Carlos V y el papa Clemente VII, que era un Médici, asediaron la ciudad y la vencieron en 1530. Alejandro de Médici fue el primer duque. Cosme I de Toscana recibió en 1569 el título de gran duque de Toscana."
+  },
+  "history": {
+   "origen": "The city began to govern itself after 1115, and had consuls from 1138. It defeated the lords of the surrounding area and fought Pisa and Siena. The Guelphs, supporters of the pope, and the Ghibellines, supporters of the emperor, clashed throughout the 13th century. The guilds took over the government in 1282. The gold florin circulated all over Europe.",
+   "gobierno": "The banking families dominated the republic in the 14th century. The wool workers, called ciompi, rebelled in 1378. Florence conquered Arezzo and Pisa and formed a regional state. Cosimo de’ Medici returned from exile in 1434 and directed politics from his house. His grandson, Lorenzo de’ Medici, kept the peace in Italy and protected artists.",
+   "desenlace": "The Florentines expelled the Medici in 1494, when the French invaded Italy. The family returned in 1512 and was expelled again in 1527. Charles V and Pope Clement VII, who was a Medici, besieged the city and defeated it in 1530. Alessandro de’ Medici was the first duke. In 1569 Cosimo I de’ Medici received the title of grand duke of Tuscany."
+  },
+  "evolucion": [
+   {
+    "anio": 1138,
+    "texto": "Aparecen los primeros cónsules, que gobiernan la ciudad en nombre de los vecinos.",
+    "text": "The first consuls appear, governing the city in the name of the townspeople."
+   },
+   {
+    "anio": 1282,
+    "texto": "Los gremios de mercaderes y artesanos se hacen con el gobierno.",
+    "text": "The guilds of merchants and craftsmen take over the government."
+   },
+   {
+    "anio": 1378,
+    "texto": "Los trabajadores de la lana se rebelan en la revuelta de los ciompi.",
+    "text": "The wool workers rebel in the revolt of the Ciompi."
+   },
+   {
+    "anio": 1406,
+    "texto": "Florencia conquista Pisa y consigue una salida al mar.",
+    "text": "Florence conquers Pisa and gains access to the sea."
+   },
+   {
+    "anio": 1434,
+    "texto": "Cosme de’ Medici vuelve del destierro y empieza el dominio de su familia.",
+    "text": "Cosimo de’ Medici returns from exile and the dominance of his family begins."
+   },
+   {
+    "anio": 1494,
+    "texto": "Los Médici son expulsados y la república recupera su libertad.",
+    "text": "The Medici are expelled and the republic regains its freedom."
+   },
+   {
+    "anio": 1530,
+    "texto": "La ciudad se rinde a Carlos V y los Médici vuelven al poder.",
+    "text": "The city surrenders to Charles V and the Medici return to power."
+   },
+   {
+    "anio": 1569,
+    "texto": "El duque Cosme I de Toscana recibe el título de gran duque de Toscana.",
+    "text": "Duke Cosimo I de’ Medici receives the title of grand duke of Tuscany."
+   }
+  ],
+  "conEnlace": [
+   "COSIMOILVECCHIO",
+   "LORENZOMEDICI"
+  ]
+ }
+}

@@ -1,0 +1,639 @@
+{
+ "Imperio Latino": {
+  "resumen": "Estado que los cruzados crearon en Constantinopla después de tomar la ciudad en 1204. Sus emperadores eran nobles de Flandes y de Francia. Controlaron la capital y una parte de Tracia y Macedonia. Los griegos de Nicea recuperaron Constantinopla en 1261, pero varios príncipes occidentales siguieron usando el título.",
+  "summary": "A state that the crusaders created in Constantinople after taking the city in 1204. Its emperors were nobles from Flanders and France. They controlled the capital and part of Thrace and Macedonia. The Greeks of Nicaea recovered Constantinople in 1261, but several western princes went on using the title.",
+  "historia": {
+   "origen": "La cuarta cruzada debía ir a Oriente, pero acabó atacando Constantinopla. Los cruzados y los venecianos tomaron la ciudad en 1204. En lugar de devolver el trono al emperador griego, crearon un imperio propio. Eligieron emperador al conde de Flandes, y un veneciano fue el patriarca de la Iglesia.",
+   "gobierno": "Los conquistadores se repartieron las tierras bizantinas. Venecia se quedó con los puertos y las islas. Los demás jefes formaron varios estados en Grecia, como el principado de Acaya y el señorío de Atenas. Los griegos resistieron en Nicea, en Epiro y en Trebisonda. El imperio dependió siempre de la ayuda de Occidente.",
+   "desenlace": "Los griegos de Nicea avanzaron poco a poco hacia la capital. Vencieron en 1259 a los señores franceses de Grecia en la batalla de Pelagonia. Dos años después entraron en Constantinopla, y Miguel VIII Paleólogo restauró el Imperio bizantino. Balduino II cedió sus derechos a Carlos I de Anjou. Sus herederos llevaron el título de emperador sin gobernar nada."
+  },
+  "history": {
+   "origen": "The Fourth Crusade was meant to go to the East, but it ended up attacking Constantinople. The crusaders and the Venetians took the city in 1204. Instead of giving the throne back to the Greek emperor, they created an empire of their own. They elected the count of Flanders as emperor, and a Venetian was the patriarch of the Church.",
+   "gobierno": "The conquerors shared out the Byzantine lands. Venice kept the ports and the islands. The other leaders formed several states in Greece, such as the principality of Achaea and the lordship of Athens. The Greeks held out in Nicaea, Epirus and Trebizond. The empire always depended on help from the West.",
+   "desenlace": "The Greeks of Nicaea advanced little by little towards the capital. In 1259 they defeated the French lords of Greece at the Battle of Pelagonia. Two years later they entered Constantinople, and Michael VIII Palaiologos restored the Byzantine Empire. Baldwin II ceded his rights to Charles I of Anjou. His heirs bore the title of emperor without ruling anything."
+  },
+  "evolucion": [
+   {
+    "anio": 1204,
+    "texto": "Los cruzados y los venecianos toman Constantinopla y eligen un emperador.",
+    "text": "The crusaders and the Venetians take Constantinople and elect an emperor."
+   },
+   {
+    "anio": 1209,
+    "texto": "Los señores franceses de Grecia reconocen la autoridad del emperador en Ravenika.",
+    "text": "The French lords of Greece recognise the authority of the emperor at Ravenika."
+   },
+   {
+    "anio": 1259,
+    "texto": "Los griegos de Nicea vencen en Pelagonia a los señores franceses de Grecia.",
+    "text": "The Greeks of Nicaea defeat the French lords of Greece at Pelagonia."
+   },
+   {
+    "anio": 1261,
+    "texto": "Los griegos recuperan Constantinopla y termina el Imperio Latino.",
+    "text": "The Greeks recover Constantinople and the Latin Empire ends."
+   },
+   {
+    "anio": 1308,
+    "texto": "Catalina II de Valois-Courtenay hereda el título de emperatriz, ya sin tierras.",
+    "text": "Catherine of Valois-Courtenay inherits the title of empress, by then without lands."
+   }
+  ]
+ },
+ "Oldemburgo": {
+  "resumen": "Condado del noroeste de Alemania, cerca del mar del Norte. Su familia dio reyes a Dinamarca desde 1448 y se convirtió en una de las más importantes de Europa. Los reyes daneses heredaron el condado en 1667 y lo cedieron en 1773. Fue después ducado y gran ducado, hasta la caída de las monarquías alemanas en 1918.",
+  "summary": "A county in north-western Germany, near the North Sea. Its family gave kings to Denmark from 1448 and became one of the most important in Europe. The Danish kings inherited the county in 1667 and ceded it in 1773. It was later a duchy and a grand duchy, until the fall of the German monarchies in 1918.",
+  "historia": {
+   "origen": "Los condes de Oldemburgo aparecen en los documentos del siglo XII. Tomaron su nombre de la ciudad donde vivían. En el siglo XIII conquistaron la comarca de Stedingen y construyeron allí la fortaleza de Delmenhorst. El conde Dietrich de Oldemburgo se casó con la heredera de Schleswig y Holstein.",
+   "gobierno": "Dietrich murió en 1440, y su hijo mayor fue elegido rey con el nombre de Cristián I de Dinamarca. El nuevo rey cedió el condado a su hermano Gerardo en 1454. Los descendientes de Gerardo gobernaron hasta 1667. El último, Antonio Günther, murió sin hijos legítimos, y los reyes daneses recuperaron la tierra de sus antepasados.",
+   "desenlace": "Dinamarca entregó el condado en 1773 al futuro zar Pablo de Rusia, y este lo dio a un pariente de la familia Holstein-Gottorp. Fue ducado desde 1777. Los duques perdieron sus tierras en la época de Napoleón y las recuperaron con el título de gran duque en 1815. El último gran duque, Federico Augusto, abdicó en 1918."
+  },
+  "history": {
+   "origen": "The counts of Oldenburg appear in documents of the 12th century. They took their name from the city where they lived. In the 13th century they conquered the district of Stedingen and built the fortress of Delmenhorst there. Count Dietrich of Oldenburg married the heiress of Schleswig and Holstein.",
+   "gobierno": "Dietrich died in 1440, and his eldest son was elected king and reigned as Christian I of Denmark. The new king ceded the county to his brother Gerhard in 1454. Gerhard’s descendants ruled until 1667. The last, Anton Günther, died without legitimate children, and the Danish kings recovered the land of their ancestors.",
+   "desenlace": "In 1773 Denmark handed the county to the future Tsar Paul of Russia, who gave it to a relative from the Holstein-Gottorp family. It was a duchy from 1777. The dukes lost their lands in the age of Napoleon and recovered them with the title of grand duke in 1815. The last grand duke, Frederick Augustus, abdicated in 1918."
+  },
+  "evolucion": [
+   {
+    "anio": 1345,
+    "texto": "La ciudad de Oldemburgo obtiene su propio derecho municipal.",
+    "text": "The city of Oldenburg obtains its own town law."
+   },
+   {
+    "anio": 1448,
+    "texto": "El hijo mayor del conde Dietrich se convierte en rey de Dinamarca.",
+    "text": "The eldest son of Count Dietrich becomes king of Denmark."
+   },
+   {
+    "anio": 1454,
+    "texto": "El rey cede el condado a su hermano Gerardo, que continúa la línea alemana.",
+    "text": "The king cedes the county to his brother Gerhard, who continues the German line."
+   },
+   {
+    "anio": 1667,
+    "texto": "Muere el conde Antonio Günther, y los reyes de Dinamarca heredan el condado.",
+    "text": "Count Anton Günther dies, and the kings of Denmark inherit the county."
+   },
+   {
+    "anio": 1773,
+    "texto": "Dinamarca cede el condado, que pasa a la familia Holstein-Gottorp.",
+    "text": "Denmark cedes the county, which passes to the Holstein-Gottorp family."
+   },
+   {
+    "anio": 1777,
+    "texto": "El emperador convierte Oldemburgo en ducado para la nueva familia.",
+    "text": "The emperor turns Oldenburg into a duchy for the new family."
+   },
+   {
+    "anio": 1815,
+    "texto": "Los duques recuperan sus tierras y reciben el título de gran duque.",
+    "text": "The dukes recover their lands and receive the title of grand duke."
+   },
+   {
+    "anio": 1918,
+    "texto": "El gran duque Federico Augusto abdica y termina la monarquía.",
+    "text": "Grand Duke Frederick Augustus abdicates and the monarchy ends."
+   }
+  ],
+  "conEnlace": [
+   "CRISTIAN1NORD"
+  ]
+ },
+ "Rímini": {
+  "resumen": "Ciudad de la costa adriática, en Romaña, gobernada por los Malatesta durante dos siglos. Estos señores fueron famosos como jefes de tropas mercenarias. Sigismondo Pandolfo Malatesta fue el más conocido. César Borja tomó la ciudad en 1500, y los papas la gobernaron directamente desde 1509.",
+  "summary": "A city on the Adriatic coast, in Romagna, ruled by the Malatesta for two centuries. These lords were famous as leaders of mercenary troops. Sigismondo Pandolfo Malatesta was the best known. Cesare Borgia took the city in 1500, and the popes governed it directly from 1509.",
+  "historia": {
+   "origen": "Los romanos ocuparon la antigua Ariminum en el año 268 a. C. Los bizantinos la conquistaron en 538, y después llegaron los lombardos y los francos. El rey Pipino la entregó a la Iglesia. Los vecinos empezaron a gobernarse con sus propios magistrados en el siglo XI.",
+   "gobierno": "Las luchas entre las familias de la ciudad favorecieron a los Malatesta, que se hicieron con el poder a finales del siglo XIII. Desde entonces, la historia de Rímini fue la de esta familia. Galeotto Roberto Malatesta murió muy joven, en 1432. Su hermano, Sigismondo Pandolfo Malatesta, gobernó hasta 1468.",
+   "desenlace": "César Borja ocupó la ciudad en 1500. Venecia la tuvo entre 1503 y 1509, y después los papas la gobernaron sin señores. Los austriacos la ocuparon en 1814, y Joaquín Murat durante poco tiempo en 1815. Volvió a los Estados Pontificios en 1816 y se unió al reino de Italia en 1860."
+  },
+  "history": {
+   "origen": "The Romans occupied ancient Ariminum in 268 BC. The Byzantines conquered it in 538, and then came the Lombards and the Franks. King Pepin gave it to the Church. The townspeople began to govern themselves with their own magistrates in the 11th century.",
+   "gobierno": "The struggles between the families of the city favoured the Malatesta, who took power at the end of the 13th century. From then on, the history of Rimini was that of this family. Galeotto Roberto Malatesta died very young, in 1432. His brother, Sigismondo Pandolfo Malatesta, ruled until 1468.",
+   "desenlace": "Cesare Borgia occupied the city in 1500. Venice held it between 1503 and 1509, and then the popes governed it without lords. The Austrians occupied it in 1814, and Joachim Murat for a short time in 1815. It returned to the Papal States in 1816 and joined the kingdom of Italy in 1860."
+  },
+  "evolucion": [
+   {
+    "anio": 538,
+    "texto": "Los bizantinos conquistan la ciudad, que pertenecía a los godos.",
+    "text": "The Byzantines conquer the city, which belonged to the Goths."
+   },
+   {
+    "anio": 1432,
+    "texto": "Sigismondo Pandolfo Malatesta sucede a su hermano como señor de Rímini.",
+    "text": "Sigismondo Pandolfo Malatesta succeeds his brother as lord of Rimini."
+   },
+   {
+    "anio": 1500,
+    "texto": "César Borja toma la ciudad y termina el largo dominio de los Malatesta.",
+    "text": "Cesare Borgia takes the city and the long rule of the Malatesta ends."
+   },
+   {
+    "anio": 1503,
+    "texto": "Venecia se hace con Rímini cuando se hunde el poder de César Borja.",
+    "text": "Venice takes Rimini when the power of Cesare Borgia collapses."
+   },
+   {
+    "anio": 1509,
+    "texto": "Los papas recuperan la ciudad y la gobiernan directamente.",
+    "text": "The popes recover the city and govern it directly."
+   },
+   {
+    "anio": 1860,
+    "texto": "Rímini deja los Estados Pontificios y se une al reino de Italia.",
+    "text": "Rimini leaves the Papal States and joins the kingdom of Italy."
+   }
+  ],
+  "conEnlace": [
+   "CESARBORJA"
+  ]
+ },
+ "Pesaro": {
+  "resumen": "Señorío de una ciudad de las Marcas, en la costa del Adriático. Los Malatesta la gobernaron hasta 1445, cuando la compró Alessandro Sforza. César Borja expulsó a los Sforza en 1500. La familia Della Rovere hizo después de Pesaro la residencia de los duques de Urbino, y los papas la heredaron en 1631.",
+  "summary": "The lordship of a city in the Marches, on the Adriatic coast. The Malatesta ruled it until 1445, when Alessandro Sforza bought it. Cesare Borgia expelled the Sforza in 1500. The Della Rovere family later made Pesaro the residence of the dukes of Urbino, and the popes inherited it in 1631.",
+  "historia": {
+   "origen": "Pesaro fue una colonia romana desde el año 184 a. C. Pasó por las manos de los godos, los bizantinos y los lombardos. El rey Pipino la entregó a la Iglesia, aunque durante siglos mandaron en ella los enviados del emperador. La ciudad apoyó a Federico I Barbarroja en el siglo XII. Volvió a la obediencia de los papas en 1266.",
+   "gobierno": "Los Malatesta dominaron la ciudad hasta 1445. Alessandro Sforza la compró aquel año y fundó una rama de su familia. César Borja la ocupó en 1500, y Giovanni Sforza la recuperó tres años después. El papa Julio II entregó más tarde Pesaro a su sobrino, Francesco Maria della Rovere.",
+   "desenlace": "Lorenzo II de’ Medici, sobrino del papa León X, tuvo la ciudad entre 1516 y 1519. Los Della Rovere volvieron en 1521 y se instalaron en ella. La ciudad creció gracias a la corte. El último duque murió en 1631, y el ducado pasó a los papas. Los piamonteses conquistaron Pesaro en 1860."
+  },
+  "history": {
+   "origen": "Pesaro was a Roman colony from 184 BC. It passed through the hands of the Goths, the Byzantines and the Lombards. King Pepin gave it to the Church, although for centuries the emperor’s envoys commanded there. The city supported Frederick I Barbarossa in the 12th century. It returned to the obedience of the popes in 1266.",
+   "gobierno": "The Malatesta dominated the city until 1445. Alessandro Sforza bought it that year and founded a branch of his family. Cesare Borgia occupied it in 1500, and Giovanni Sforza recovered it three years later. Pope Julius II later gave Pesaro to his nephew, Francesco Maria della Rovere.",
+   "desenlace": "Lorenzo II de’ Medici, nephew of Pope Leo X, held the city between 1516 and 1519. The Della Rovere returned in 1521 and settled there. The city grew thanks to the court. The last duke died in 1631, and the duchy passed to the popes. The Piedmontese conquered Pesaro in 1860."
+  },
+  "evolucion": [
+   {
+    "anio": 1266,
+    "texto": "La ciudad vuelve a la obediencia de los papas después de años de guerra.",
+    "text": "The city returns to the obedience of the popes after years of war."
+   },
+   {
+    "anio": 1445,
+    "texto": "Alessandro Sforza compra Pesaro y funda una rama de su familia.",
+    "text": "Alessandro Sforza buys Pesaro and founds a branch of his family."
+   },
+   {
+    "anio": 1500,
+    "texto": "César Borja expulsa a Giovanni Sforza, que volverá tres años después.",
+    "text": "Cesare Borgia expels Giovanni Sforza, who will return three years later."
+   },
+   {
+    "anio": 1521,
+    "texto": "Los Della Rovere recuperan la ciudad y la eligen como residencia.",
+    "text": "The Della Rovere recover the city and choose it as their residence."
+   },
+   {
+    "anio": 1631,
+    "texto": "Muere el último duque, y los papas incorporan Pesaro a sus estados.",
+    "text": "The last duke dies, and the popes incorporate Pesaro into their states."
+   },
+   {
+    "anio": 1860,
+    "texto": "Las tropas piamontesas conquistan la ciudad a los soldados del papa.",
+    "text": "Piedmontese troops conquer the city from the pope’s soldiers."
+   }
+  ],
+  "conEnlace": [
+   "LORENZO2MEDICI",
+   "CESARBORJA"
+  ]
+ },
+ "Camerino": {
+  "conEnlace": [
+   "MANFSIC"
+  ],
+  "resumen": "Ciudad de las Marcas, en los Apeninos, gobernada por la familia Varano durante casi tres siglos. Había sido la capital de un ducado lombardo y de una marca del Imperio carolingio. Los Varano la reconstruyeron en el siglo XIII. Los papas les quitaron el gobierno en 1545.",
+  "summary": "A city in the Marches, in the Apennines, ruled by the Varano family for almost three centuries. It had been the capital of a Lombard duchy and of a march of the Carolingian Empire. The Varano rebuilt it in the 13th century. The popes took the government from them in 1545.",
+  "historia": {
+   "origen": "Camerino fue aliada de Roma desde el año 310 a. C. y conservó durante siglos su fama de lealtad. Los bizantinos la dominaron después de vencer a los godos. Los lombardos la conquistaron en 592 y crearon aquí un ducado. Carlomagno la convirtió en la capital de una marca que llegaba hasta el Adriático.",
+   "gobierno": "La ciudad pasó a los papas después de 1198, pero conservó su autonomía. Defendió a los güelfos, los partidarios del papa. Las tropas de Manfredo de Sicilia la destruyeron en 1259. Gentile da Varano la reconstruyó y fundó el señorío de su familia.",
+   "desenlace": "Los vecinos gobernaron sin señores entre 1434 y 1444. Los Varano volvieron después, y Giulio Cesare Varano dirigió la ciudad durante medio siglo. El papa Alejandro VI la conquistó en 1502 y la convirtió en ducado para un niño de su familia. Los Varano la recuperaron al año siguiente. Camerino pasó al gobierno directo de los papas en 1545."
+  },
+  "history": {
+   "origen": "Camerino was an ally of Rome from 310 BC and kept its reputation for loyalty for centuries. The Byzantines controlled it after defeating the Goths. The Lombards conquered it in 592 and created a duchy here. Charlemagne made it the capital of a march that reached the Adriatic.",
+   "gobierno": "The city passed to the popes after 1198, but it kept its autonomy. It defended the Guelphs, the supporters of the pope. The troops of Manfred of Sicily destroyed it in 1259. Gentile da Varano rebuilt it and founded the lordship of his family.",
+   "desenlace": "The townspeople governed without lords between 1434 and 1444. The Varano then returned, and Giulio Cesare Varano led the city for half a century. Pope Alexander VI conquered it in 1502 and turned it into a duchy for a child of his family. The Varano recovered it the following year. Camerino passed to the direct government of the popes in 1545."
+  },
+  "evolucion": [
+   {
+    "anio": 592,
+    "texto": "Los lombardos conquistan la ciudad y la hacen capital de un ducado.",
+    "text": "The Lombards conquer the city and make it the capital of a duchy."
+   },
+   {
+    "anio": 1259,
+    "texto": "Las tropas de Manfredo de Sicilia destruyen Camerino, fiel al papa.",
+    "text": "The troops of Manfred of Sicily destroy Camerino, loyal to the pope."
+   },
+   {
+    "anio": 1434,
+    "texto": "Los vecinos expulsan a los Varano y se gobiernan solos durante diez años.",
+    "text": "The townspeople expel the Varano and govern themselves for ten years."
+   },
+   {
+    "anio": 1444,
+    "texto": "Los Varano recuperan la ciudad y restauran su señorío.",
+    "text": "The Varano recover the city and restore their lordship."
+   },
+   {
+    "anio": 1502,
+    "texto": "Alejandro VI conquista Camerino y la convierte en ducado para los Borja.",
+    "text": "Alexander VI conquers Camerino and turns it into a duchy for the Borgias."
+   },
+   {
+    "anio": 1545,
+    "texto": "Los papas toman el gobierno directo y termina el señorío de los Varano.",
+    "text": "The popes take over the direct government and the lordship of the Varano ends."
+   }
+  ]
+ },
+ "Lucca": {
+  "resumen": "Ciudad de Toscana que fue república durante más de cuatro siglos. Vivió de la seda y de la banca. Compró su libertad al emperador en 1369 y consiguió no caer en manos de Florencia. Napoleón la dio a su hermana Elisa Bonaparte en 1805. Fue después un ducado de los Borbones, hasta su unión con Toscana en 1847.",
+  "summary": "A city in Tuscany that was a republic for more than four centuries. It lived from silk and banking. It bought its freedom from the emperor in 1369 and managed not to fall into the hands of Florence. Napoleon gave it to his sister Elisa Bonaparte in 1805. It was then a duchy of the Bourbons, until its union with Tuscany in 1847.",
+  "historia": {
+   "origen": "Lucca nació junto al río Serchio y fue colonia romana desde el año 180 a. C. Los lombardos la hicieron capital de Tuscia hacia 570. La ciudad apoyó a los emperadores contra los papas. Se alió con Génova en 1126 para luchar contra Pisa.",
+   "gobierno": "Uguccione della Faggiola, señor de Pisa, conquistó Lucca en 1314. Los vecinos se rebelaron y dieron el poder a Castruccio Castracani, que luchó contra Florencia hasta su muerte, en 1328. La ciudad pasó después por varios señores. Compró su libertad al emperador Carlos IV en 1369, y desde entonces la gobernaron sus familias más ricas.",
+   "desenlace": "Los franceses acabaron con la república en 1799. Napoleón creó en 1805 un principado para Elisa Bonaparte y su marido, Felice Baciocchi, que mejoraron la administración y las obras públicas. El Congreso de Viena entregó la ciudad a María Luisa de Borbón. Su hijo la cedió a Toscana en 1847."
+  },
+  "history": {
+   "origen": "Lucca was born beside the river Serchio and was a Roman colony from 180 BC. The Lombards made it the capital of Tuscia around 570. The city supported the emperors against the popes. It allied with Genoa in 1126 to fight Pisa.",
+   "gobierno": "Uguccione della Faggiola, lord of Pisa, conquered Lucca in 1314. The townspeople rebelled and gave power to Castruccio Castracani, who fought Florence until his death, in 1328. The city then passed through several lords. It bought its freedom from Emperor Charles IV in 1369, and from then on its richest families governed it.",
+   "desenlace": "The French put an end to the republic in 1799. In 1805 Napoleon created a principality for Elisa Bonaparte and her husband, Felice Baciocchi, who improved the administration and public works. The Congress of Vienna gave the city to Maria Luisa of Spain. Her son ceded it to Tuscany in 1847."
+  },
+  "evolucion": [
+   {
+    "anio": 1126,
+    "texto": "Lucca se alía con Génova para luchar contra la ciudad de Pisa.",
+    "text": "Lucca allies with Genoa to fight the city of Pisa."
+   },
+   {
+    "anio": 1314,
+    "texto": "Uguccione della Faggiola, señor de Pisa, conquista la ciudad.",
+    "text": "Uguccione della Faggiola, lord of Pisa, conquers the city."
+   },
+   {
+    "anio": 1328,
+    "texto": "Muere Castruccio Castracani, que había convertido Lucca en una potencia.",
+    "text": "Castruccio Castracani, who had made Lucca a power, dies."
+   },
+   {
+    "anio": 1369,
+    "texto": "La ciudad compra su libertad al emperador y vuelve a ser república.",
+    "text": "The city buys its freedom from the emperor and becomes a republic again."
+   },
+   {
+    "anio": 1645,
+    "texto": "Terminan las obras de la gran muralla que aún rodea la ciudad.",
+    "text": "Work ends on the great wall that still surrounds the city."
+   },
+   {
+    "anio": 1805,
+    "texto": "Napoleón entrega Lucca a su hermana Elisa Bonaparte con título de principado.",
+    "text": "Napoleon gives Lucca to his sister Elisa Bonaparte with the title of principality."
+   },
+   {
+    "anio": 1817,
+    "texto": "María Luisa de Borbón, antigua reina de Etruria, recibe el ducado de Lucca.",
+    "text": "Maria Luisa of Spain, former queen of Etruria, receives the duchy of Lucca."
+   },
+   {
+    "anio": 1847,
+    "texto": "El último duque cede Lucca al gran ducado de Toscana.",
+    "text": "The last duke cedes Lucca to the grand duchy of Tuscany."
+   }
+  ]
+ },
+ "Toulouse": {
+  "conEnlace": [
+   "BLANCACAST"
+  ],
+  "resumen": "Condado del sur de Francia, uno de los más ricos de la Edad Media. Una misma familia lo gobernó desde el siglo IX hasta 1249. Los cátaros, un movimiento cristiano que la Iglesia consideraba herético, encontraron aquí muchos seguidores. La cruzada contra ellos arruinó a los condes, y la corona francesa se quedó con el territorio en 1271.",
+  "summary": "A county in southern France, one of the richest of the Middle Ages. A single family ruled it from the 9th century until 1249. The Cathars, a Christian movement that the Church considered heretical, found many followers here. The crusade against them ruined the counts, and the French crown took the territory in 1271.",
+  "historia": {
+   "origen": "Toulouse fue una de las ciudades más ricas de la Galia romana. Los visigodos la hicieron capital de su reino en el siglo V. Los francos la convirtieron después en el centro de Aquitania. El conde Raimundo, en el siglo IX, fundó la familia que la gobernó durante casi cuatrocientos años.",
+   "gobierno": "Raimundo IV de Saint-Gilles fue uno de los jefes de la primera cruzada y murió en Oriente en 1105. Raimundo V de Tolosa dio libertades a los vecinos en 1152 y luchó contra los ingleses. En su época se extendieron los cátaros, también llamados albigenses. El papa ordenó después una cruzada contra ellos.",
+   "desenlace": "El papa quitó el condado a Raimundo VI de Tolosa y lo entregó a los jefes de la cruzada. El conde y su hijo recuperaron casi todas sus tierras. Raimundo VII de Tolosa tuvo que aceptar en 1229 la paz que le impuso Blanca de Castilla. Entregó una parte del condado y casó a su hija con Alfonso de Poitiers. El matrimonio murió sin hijos en 1271, y la corona lo heredó todo."
+  },
+  "history": {
+   "origen": "Toulouse was one of the richest cities of Roman Gaul. The Visigoths made it the capital of their kingdom in the 5th century. The Franks later turned it into the centre of Aquitaine. Count Raymond, in the 9th century, founded the family that ruled it for almost four hundred years.",
+   "gobierno": "Raymond IV of Saint-Gilles was one of the leaders of the First Crusade and died in the East in 1105. Raymond V, Count of Toulouse, gave liberties to the townspeople in 1152 and fought the English. In his time the Cathars, also called Albigensians, spread. The pope later ordered a crusade against them.",
+   "desenlace": "The pope took the county from Raymond VI of Toulouse and gave it to the leaders of the crusade. The count and his son recovered almost all their lands. In 1229 Raymond VII of Toulouse had to accept the peace imposed on him by Blanche of Castile. He handed over part of the county and married his daughter to Alphonse of Poitiers. The couple died without children in 1271, and the crown inherited everything."
+  },
+  "evolucion": [
+   {
+    "anio": 1105,
+    "texto": "El conde Raimundo IV muere en Oriente, donde había ido con la primera cruzada.",
+    "text": "Count Raymond IV dies in the East, where he had gone with the First Crusade."
+   },
+   {
+    "anio": 1152,
+    "texto": "Raimundo V de Tolosa reconoce las libertades de los vecinos de la ciudad.",
+    "text": "Raymond V recognises the liberties of the townspeople."
+   },
+   {
+    "anio": 1216,
+    "texto": "La Iglesia quita el condado a Raimundo VI de Tolosa por proteger a los cátaros.",
+    "text": "The Church takes the county from Raymond VI of Toulouse for protecting the Cathars."
+   },
+   {
+    "anio": 1229,
+    "texto": "Raimundo VII de Tolosa entrega a la corona una parte de sus tierras.",
+    "text": "Raymond VII of Toulouse hands over part of his lands to the crown."
+   },
+   {
+    "anio": 1249,
+    "texto": "Muere Raimundo VII de Tolosa, y su yerno Alfonso de Poitiers recibe el condado.",
+    "text": "Raymond VII of Toulouse dies, and his son-in-law Alphonse of Poitiers receives the county."
+   },
+   {
+    "anio": 1271,
+    "texto": "Alfonso de Poitiers muere sin hijos, y la corona francesa hereda el condado.",
+    "text": "Alphonse of Poitiers dies without children, and the French crown inherits the county."
+   }
+  ]
+ },
+ "Vizcondado de Carcasona": {
+  "resumen": "Vizcondado del sur de Francia, junto al río Aude, famoso por su gran ciudad amurallada. La familia Trencavel la gobernó en su época más próspera. Los cruzados que perseguían a los cátaros la conquistaron en 1209. El rey de Francia la unió a sus dominios en 1240.",
+  "summary": "A viscounty in southern France, beside the river Aude, famous for its great walled city. The Trencavel family ruled it in its most prosperous age. The crusaders who persecuted the Cathars conquered it in 1209. The king of France joined it to his domains in 1240.",
+  "historia": {
+   "origen": "Carcasona fue una ciudad de los galos y después una colonia romana. Los visigodos levantaron las primeras murallas que se conservan. Los musulmanes la ocuparon entre 725 y 760, aproximadamente. Los francos la hicieron después capital de un condado.",
+   "gobierno": "La primera familia de condes se extinguió en el siglo X. La sustituyeron los condes de Comminges y más tarde los Trencavel, que construyeron el castillo en el siglo XII. La ciudad vivió entonces una época de riqueza, gracias a su posición entre los Pirineos y el centro de Francia.",
+   "desenlace": "Los cruzados de Simón de Montfort tomaron la ciudad en 1209. Montfort la usó como capital hasta su muerte, en 1218. Luis IX de Francia la unió directamente a su reino en 1240. También fundó una ciudad nueva en la llanura, con calles rectas, y las murallas recibieron un segundo recinto."
+  },
+  "history": {
+   "origen": "Carcassonne was a city of the Gauls and then a Roman colony. The Visigoths raised the oldest walls that survive. The Muslims occupied it between about 725 and 760. The Franks later made it the capital of a county.",
+   "gobierno": "The first family of counts died out in the 10th century. They were replaced by the counts of Comminges and later by the Trencavel family, who built the castle in the 12th century. The city then lived through an age of wealth, thanks to its position between the Pyrenees and the centre of France.",
+   "desenlace": "The crusaders of Simon de Montfort took the city in 1209. Montfort used it as his capital until his death, in 1218. Louis IX of France joined it directly to his kingdom in 1240. He also founded a new town on the plain, with straight streets, and the walls received a second ring."
+  },
+  "evolucion": [
+   {
+    "anio": 725,
+    "texto": "Los musulmanes ocupan la ciudad y la conservan durante unos 35 años.",
+    "text": "The Muslims occupy the city and keep it for about 35 years."
+   },
+   {
+    "anio": 1209,
+    "texto": "Los cruzados de Simón de Montfort conquistan la ciudad a los Trencavel.",
+    "text": "The crusaders of Simon de Montfort conquer the city from the Trencavel family."
+   },
+   {
+    "anio": 1218,
+    "texto": "Muere Simón de Montfort, que gobernaba sus conquistas desde Carcasona.",
+    "text": "Simon de Montfort, who governed his conquests from Carcassonne, dies."
+   },
+   {
+    "anio": 1240,
+    "texto": "Luis IX de Francia une la ciudad y su comarca al reino.",
+    "text": "Louis IX of France joins the city and its district to the kingdom."
+   }
+  ]
+ },
+ "Vendôme": {
+  "conEnlace": [
+   "FRAN1FRA",
+   "ENRIQ4FRA"
+  ],
+  "resumen": "Condado del centro de Francia, a orillas del Loir, que perteneció a una rama de los Borbones. De ella descienden los reyes de Francia desde Enrique IV. Francisco I convirtió el condado en ducado en 1515. La ciudad fue un refugio de los protestantes, y la corona recuperó el ducado en el siglo XVIII.",
+  "summary": "A county in central France, on the banks of the Loir, that belonged to a branch of the Bourbons. The kings of France from Henry IV onwards descend from it. Francis I turned the county into a duchy in 1515. The city was a refuge for Protestants, and the crown recovered the duchy in the 18th century.",
+  "historia": {
+   "origen": "La ciudad creció en el siglo XI alrededor de la abadía de la Trinidad, fundada por el conde Godofredo Martel. El condado perteneció primero a la familia de Nevers. Lo tuvieron después las familias de Preuilly, en el siglo XII, y de Montoire, en el siglo XIII.",
+   "gobierno": "Catalina de Vendôme heredó el condado a finales del siglo XIV y lo llevó a su marido, Juan I de Borbón-La Marche. Sus descendientes formaron una rama de los Borbones. Francisco de Borbón-Vendôme embelleció la ciudad. Francisco I de Francia dio en 1515 el título de duque a Carlos de Borbón-Vendôme.",
+   "desenlace": "Antonio de Borbón, el segundo duque, se casó con Juana III de Navarra, que hizo de la ciudad una plaza protestante. Su hijo fue Enrique IV de Francia. Vendôme se negó a recibirlo, y sus tropas la saquearon. El rey dio el ducado en 1598 a su hijo natural, César de Borbón-Vendôme. Los nietos de César fueron generales de Luis XIV."
+  },
+  "history": {
+   "origen": "The city grew in the 11th century around the abbey of the Trinity, founded by Count Geoffrey Martel. The county first belonged to the family of Nevers. It was later held by the families of Preuilly, in the 12th century, and Montoire, in the 13th century.",
+   "gobierno": "Catherine of Vendôme inherited the county at the end of the 14th century and brought it to her husband, John I of Bourbon-La Marche. Their descendants formed a branch of the Bourbons. Francis of Bourbon-Vendôme beautified the city. In 1515 Francis I of France gave the title of duke to Charles of Bourbon-Vendôme.",
+   "desenlace": "Antoine of Bourbon, the second duke, married Joan III of Navarre, who made the city a Protestant stronghold. Their son was Henry IV of France. Vendôme refused to receive him, and his troops sacked it. In 1598 the king gave the duchy to his natural son, César, Duke of Vendôme. César’s grandsons were generals of Louis XIV."
+  },
+  "evolucion": [
+   {
+    "anio": 1372,
+    "texto": "Catalina de Vendôme y su marido, un Borbón, reciben el condado.",
+    "text": "Catherine of Vendôme and her husband, a Bourbon, receive the county."
+   },
+   {
+    "anio": 1477,
+    "texto": "Francisco de Borbón-Vendôme empieza un gobierno próspero para la ciudad.",
+    "text": "Francis of Bourbon-Vendôme begins a prosperous rule for the city."
+   },
+   {
+    "anio": 1515,
+    "texto": "El rey convierte el condado en ducado para Carlos de Borbón-Vendôme.",
+    "text": "The king turns the county into a duchy for Charles of Bourbon-Vendôme."
+   },
+   {
+    "anio": 1537,
+    "texto": "Antonio de Borbón, padre del futuro Enrique IV de Francia, hereda el ducado.",
+    "text": "Antoine of Bourbon, father of the future Henry IV of France, inherits the duchy."
+   },
+   {
+    "anio": 1598,
+    "texto": "Enrique IV de Francia entrega el ducado a su hijo César de Borbón-Vendôme.",
+    "text": "Henry IV of France gives the duchy to his son César, Duke of Vendôme."
+   },
+   {
+    "anio": 1725,
+    "texto": "El ducado vuelve definitivamente a los bienes de la corona.",
+    "text": "The duchy returns for good to the property of the crown."
+   }
+  ]
+ },
+ "Palatinado-Zweibrücken": {
+  "conEnlace": [
+   "CARLOS10GUSTAVO"
+  ],
+  "resumen": "Ducado del oeste de Alemania gobernado por una rama de los Wittelsbach. Su nombre significa «dos puentes». De esta familia salieron varios reyes de Suecia en el siglo XVII. Sus últimos herederos reunieron todas las tierras de los Wittelsbach en 1799 y fueron reyes de Baviera desde 1806.",
+  "summary": "A duchy in western Germany ruled by a branch of the Wittelsbachs. Its name means “two bridges”. Several kings of Sweden came from this family in the 17th century. Its last heirs brought together all the lands of the Wittelsbachs in 1799 and were kings of Bavaria from 1806.",
+  "historia": {
+   "origen": "Zweibrücken era un condado de la familia de Saarbrücken. El último conde lo vendió en 1385 a Roberto I del Palatinado, de los Wittelsbach. El territorio quedó en 1410 para Esteban del Palatinado-Simmern-Zweibrücken. Sus hijos se repartieron la herencia, y Luis I del Palatinado-Zweibrücken fundó la rama de los duques.",
+   "gobierno": "Wolfgang del Palatinado-Zweibrücken introdujo la Reforma protestante y heredó Neoburgo y Sulzbach. Sus hijos volvieron a dividir las tierras. Una de las ramas menores se unió por matrimonio con la familia real sueca. Carlos X Gustavo, de esta rama, recibió la corona de Suecia en 1654.",
+   "desenlace": "La línea sueca se extinguió en 1731, y el ducado pasó a la rama de Birkenfeld. Las demás ramas de los Wittelsbach desaparecieron también. Maximiliano, hermano y heredero del último duque, reunió en 1799 el Palatinado y Baviera. Napoleón le permitió llevar el título de rey de Baviera desde 1806."
+  },
+  "history": {
+   "origen": "Zweibrücken was a county of the Saarbrücken family. The last count sold it in 1385 to Rupert I of the Palatinate, of the Wittelsbachs. In 1410 the territory went to Stephen of Palatinate-Simmern-Zweibrücken. His sons divided the inheritance, and Louis I of Palatinate-Zweibrücken founded the branch of the dukes.",
+   "gobierno": "Wolfgang of Palatinate-Zweibrücken introduced the Protestant Reformation and inherited Neuburg and Sulzbach. His sons divided the lands again. One of the younger branches was joined by marriage to the Swedish royal family. Charles X Gustav, of this branch, received the crown of Sweden in 1654.",
+   "desenlace": "The Swedish line died out in 1731, and the duchy passed to the Birkenfeld branch. The other branches of the Wittelsbachs also disappeared. Maximilian, brother and heir of the last duke, brought together the Palatinate and Bavaria in 1799. Napoleon allowed him to bear the title of king of Bavaria from 1806."
+  },
+  "evolucion": [
+   {
+    "anio": 1385,
+    "texto": "El último conde de Zweibrücken vende sus tierras a los Wittelsbach.",
+    "text": "The last count of Zweibrücken sells his lands to the Wittelsbachs."
+   },
+   {
+    "anio": 1410,
+    "texto": "Esteban del Palatinado-Simmern-Zweibrücken recibe el territorio en un reparto.",
+    "text": "Stephen of Palatinate-Simmern-Zweibrücken receives the territory in a division."
+   },
+   {
+    "anio": 1532,
+    "texto": "Wolfgang del Palatinado-Zweibrücken hereda el ducado y lo hará protestante.",
+    "text": "Wolfgang of Palatinate-Zweibrücken inherits the duchy and will make it Protestant."
+   },
+   {
+    "anio": 1654,
+    "texto": "Un príncipe de la familia se convierte en rey de Suecia.",
+    "text": "A prince of the family becomes king of Sweden."
+   },
+   {
+    "anio": 1731,
+    "texto": "Se extingue la línea sueca, y el ducado pasa a la rama de Birkenfeld.",
+    "text": "The Swedish line dies out, and the duchy passes to the Birkenfeld branch."
+   },
+   {
+    "anio": 1799,
+    "texto": "El heredero de los duques reúne todas las tierras de los Wittelsbach.",
+    "text": "The heir of the dukes brings together all the lands of the Wittelsbachs."
+   },
+   {
+    "anio": 1806,
+    "texto": "La familia recibe el título de reyes de Baviera, que conservará hasta 1918.",
+    "text": "The family receives the title of kings of Bavaria, which it will keep until 1918."
+   }
+  ]
+ },
+ "Brunswick": {
+  "resumen": "Estado de los güelfos en el norte de Alemania, dividido muchas veces entre los miembros de la familia. Una de sus ramas gobernó Hannover y llegó al trono británico. La otra conservó Brunswick, que fue ducado independiente desde el Congreso de Viena. El último duque se marchó en 1918.",
+  "summary": "The state of the Welfs in northern Germany, divided many times between the members of the family. One of its branches ruled Hanover and reached the British throne. The other kept Brunswick, which was an independent duchy from the Congress of Vienna. The last duke left in 1918.",
+  "historia": {
+   "origen": "Estas tierras formaban parte de Sajonia. El emperador Lotario las reunió en el siglo XII, y pasaron a los güelfos por el matrimonio de su hija. La familia hizo de la ciudad de Brunswick su residencia. Los hermanos repartieron la herencia por primera vez en 1267.",
+   "gobierno": "Los repartos continuaron durante siglos y debilitaron a la familia. Unas ramas desaparecían y otras nuevas ocupaban su lugar. Ernesto Augusto de Hannover, que gobernó desde 1679, dejó de dividir su parte y consiguió el rango de elector. Su hijo fue rey de Gran Bretaña en 1714.",
+   "desenlace": "Las tropas francesas ocuparon el ducado, y Federico Guillermo de Brunswick luchó contra ellas. Murió en 1815, pocos días antes de Waterloo. El Congreso de Viena confirmó la independencia del ducado. Brunswick entró en la unión aduanera alemana en 1844 y después en la Confederación de Alemania del Norte. El duque Ernesto Augusto abandonó el país en la revolución de 1918."
+  },
+  "history": {
+   "origen": "These lands were part of Saxony. Emperor Lothair brought them together in the 12th century, and they passed to the Welfs through his daughter’s marriage. The family made the city of Brunswick its residence. The brothers divided the inheritance for the first time in 1267.",
+   "gobierno": "The divisions continued for centuries and weakened the family. Some branches disappeared and new ones took their place. Ernest Augustus of Hanover, who ruled from 1679, stopped dividing his share and obtained the rank of elector. His son was king of Great Britain in 1714.",
+   "desenlace": "French troops occupied the duchy, and Frederick William, Duke of Brunswick, fought them. He died in 1815, a few days before Waterloo. The Congress of Vienna confirmed the independence of the duchy. Brunswick joined the German customs union in 1844 and later the North German Confederation. Duke Ernest Augustus left the country in the revolution of 1918."
+  },
+  "evolucion": [
+   {
+    "anio": 1267,
+    "texto": "Los güelfos se reparten sus tierras por primera vez entre dos hermanos.",
+    "text": "The Welfs divide their lands for the first time between two brothers."
+   },
+   {
+    "anio": 1679,
+    "texto": "Ernesto Augusto de Hannover empieza a reunir las tierras de su rama.",
+    "text": "Ernest Augustus of Hanover begins to bring together the lands of his branch."
+   },
+   {
+    "anio": 1815,
+    "texto": "El Congreso de Viena reconoce Brunswick como ducado independiente.",
+    "text": "The Congress of Vienna recognises Brunswick as an independent duchy."
+   },
+   {
+    "anio": 1844,
+    "texto": "El ducado entra en la unión aduanera de los estados alemanes.",
+    "text": "The duchy joins the customs union of the German states."
+   },
+   {
+    "anio": 1918,
+    "texto": "La revolución obliga al último duque a abandonar el país.",
+    "text": "The revolution forces the last duke to leave the country."
+   },
+   {
+    "anio": 1946,
+    "texto": "Brunswick queda dentro del nuevo estado federado de Baja Sajonia.",
+    "text": "Brunswick becomes part of the new federal state of Lower Saxony."
+   }
+  ]
+ },
+ "Valois": {
+  "conEnlace": [
+   "FEL3FRA",
+   "FEL4FRA",
+   "CARLOS8FRA",
+   "LUIS12FRA",
+   "FRAN1FRA",
+   "ENRIQ3FRA"
+  ],
+  "resumen": "Pequeño condado al noreste de París, con capital en Crépy-en-Valois. Dio su nombre a la familia que reinó en Francia entre 1328 y 1589. Carlos de Valois, hijo del rey Felipe III, recibió el condado en 1285. Su hijo subió al trono cuando murió el último de los Capetos directos.",
+  "summary": "A small county north-east of Paris, with its capital at Crépy-en-Valois. It gave its name to the family that reigned in France between 1328 and 1589. Charles of Valois, son of King Philip III, received the county in 1285. His son came to the throne when the last of the direct Capetians died.",
+  "historia": {
+   "origen": "El condado ocupaba un territorio pequeño, en los actuales departamentos de Aisne y Oise. Los reyes de Francia daban tierras a sus hijos menores para que pudieran vivir según su rango. Felipe III de Francia entregó Valois a su tercer hijo, Carlos, en 1285.",
+   "gobierno": "Carlos de Valois fue uno de los príncipes más ambiciosos de su tiempo, pero nunca llegó a ser rey. Murió en 1325. Los tres hijos de su hermano Felipe IV de Francia reinaron uno detrás de otro y no dejaron herederos varones. El hijo de Carlos fue proclamado rey en 1328 con el nombre de Felipe VI.",
+   "desenlace": "La familia reinó en tres ramas. La principal se extinguió en 1498 con Carlos VIII de Francia. La siguieron la rama de Orleans, con Luis XII de Francia, y la de Angulema, desde Francisco I de Francia. Enrique III de Francia murió asesinado en 1589, y la corona pasó a los Borbones."
+  },
+  "history": {
+   "origen": "The county occupied a small territory, in the present-day departments of Aisne and Oise. The kings of France gave lands to their younger sons so that they could live according to their rank. Philip III of France gave Valois to his third son, Charles, in 1285.",
+   "gobierno": "Charles of Valois was one of the most ambitious princes of his time, but he never became king. He died in 1325. The three sons of his brother Philip IV of France reigned one after another and left no male heirs. Charles’s son was proclaimed king in 1328 with the name Philip VI.",
+   "desenlace": "The family reigned in three branches. The main one died out in 1498 with Charles VIII of France. It was followed by the Orléans branch, with Louis XII of France, and that of Angoulême, from Francis I of France. Henry III of France was murdered in 1589, and the crown passed to the Bourbons."
+  },
+  "evolucion": [
+   {
+    "anio": 1285,
+    "texto": "Felipe III de Francia entrega el condado a su hijo Carlos de Valois.",
+    "text": "Philip III of France gives the county to his son Charles of Valois."
+   },
+   {
+    "anio": 1325,
+    "texto": "Muere Carlos de Valois, que buscó sin éxito varias coronas.",
+    "text": "Charles of Valois, who sought several crowns without success, dies."
+   },
+   {
+    "anio": 1328,
+    "texto": "Su hijo sube al trono de Francia y empieza la dinastía de los Valois.",
+    "text": "His son comes to the throne of France and the Valois dynasty begins."
+   },
+   {
+    "anio": 1498,
+    "texto": "La corona pasa de la rama principal de la familia a la de Orleans.",
+    "text": "The crown passes from the main branch of the family to that of Orléans."
+   },
+   {
+    "anio": 1589,
+    "texto": "Muere asesinado el último rey de la familia, y reinan los Borbones.",
+    "text": "The last king of the family is murdered, and the Bourbons reign."
+   }
+  ]
+ },
+ "Ducado de Opole": {
+  "conEnlace": [
+   "JUAN1B"
+  ],
+  "resumen": "Ducado de la Alta Silesia, a orillas del Óder, gobernado por una rama de los Piast. Nació de los repartos de Silesia entre los herederos de la familia. Sus duques se hicieron vasallos de Bohemia en 1327. La rama se extinguió en 1532, y el ducado pasó a los Habsburgo, reyes de Bohemia.",
+  "summary": "A duchy in Upper Silesia, on the banks of the Oder, ruled by a branch of the Piasts. It was born of the divisions of Silesia between the heirs of the family. Its dukes became vassals of Bohemia in 1327. The branch died out in 1532, and the duchy passed to the Habsburgs, kings of Bohemia.",
+  "historia": {
+   "origen": "Opole era una población eslava muy antigua, cuyos restos han encontrado los arqueólogos. Los Piast dividieron Silesia en 1163, y la ciudad quedó en la parte alta de la región. Miecislao IV de Polonia la conquistó en 1202 y la unió a Racibórz. Su hijo, Casimiro I de Opole, gobernó las dos tierras.",
+   "gobierno": "Ladislao de Opole repartió sus dominios entre sus hijos, y Bolko I de Opole recibió la ciudad en 1282. Desde entonces fue una residencia de duques. Los vecinos se regían por leyes de tipo alemán. Los duques reconocieron en 1327 al rey de Bohemia como su señor.",
+   "desenlace": "La rama de Opole se extinguió en 1532. Los Habsburgo, que ya eran reyes de Bohemia, se quedaron con el ducado. Federico II de Prusia conquistó Silesia en 1741. La ciudad fue desde 1816 la capital de un distrito prusiano. Hoy pertenece a Polonia."
+  },
+  "history": {
+   "origen": "Opole was a very old Slavic settlement, with remains that archaeologists have found. The Piasts divided Silesia in 1163, and the city was left in the upper part of the region. Mieszko IV of Poland conquered it in 1202 and joined it to Racibórz. His son, Casimir I of Opole, ruled the two lands.",
+   "gobierno": "Władysław of Opole shared out his domains among his sons, and Bolko I of Opole received the city in 1282. From then on it was a residence of dukes. The townspeople lived under laws of the German type. In 1327 the dukes recognised the king of Bohemia as their lord.",
+   "desenlace": "The Opole branch died out in 1532. The Habsburgs, who were already kings of Bohemia, took the duchy. Frederick II of Prussia conquered Silesia in 1741. From 1816 the city was the capital of a Prussian district. Today it belongs to Poland."
+  },
+  "evolucion": [
+   {
+    "anio": 1163,
+    "texto": "Los Piast se reparten Silesia, y Opole queda en la parte alta de la región.",
+    "text": "The Piasts divide Silesia, and Opole is left in the upper part of the region."
+   },
+   {
+    "anio": 1202,
+    "texto": "Miecislao IV de Polonia une Opole con sus tierras de Racibórz.",
+    "text": "Mieszko IV of Poland joins Opole to his lands of Racibórz."
+   },
+   {
+    "anio": 1282,
+    "texto": "Bolko I de Opole recibe la ciudad y su comarca en el reparto con sus hermanos.",
+    "text": "Bolko I of Opole receives the city and its district in the division with his brothers."
+   },
+   {
+    "anio": 1327,
+    "texto": "El duque se hace vasallo de Juan I de Bohemia, como otros príncipes silesios.",
+    "text": "The duke becomes a vassal of John I of Bohemia, like other Silesian princes."
+   },
+   {
+    "anio": 1532,
+    "texto": "Se extingue la rama de Opole, y el ducado pasa a los Habsburgo.",
+    "text": "The Opole branch dies out, and the duchy passes to the Habsburgs."
+   },
+   {
+    "anio": 1741,
+    "texto": "Federico II de Prusia conquista la ciudad con casi toda Silesia.",
+    "text": "Frederick II of Prussia conquers the city with almost all of Silesia."
+   }
+  ]
+ }
+}

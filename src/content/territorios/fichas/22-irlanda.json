@@ -1,0 +1,619 @@
+{
+ "Desmond": {
+  "resumen": "Reino gaélico del suroeste de Irlanda, gobernado por la familia MacCarthy. Resistió a los ingleses en las montañas de Kerry y Cork durante cuatro siglos. No debe confundirse con el condado de Desmond, que fue de los Fitzgerald. Su último gran señor, Donal MacCarthy Mór, aceptó un título de la reina Isabel I.",
+  "summary": "A Gaelic kingdom in the south-west of Ireland, ruled by the MacCarthy family. It resisted the English in the mountains of Kerry and Cork for four centuries. It should not be confused with the earldom of Desmond, which belonged to the Fitzgeralds. Its last great lord, Donal MacCarthy Mór, accepted a title from Queen Elizabeth I.",
+  "historia": {
+   "origen": "Los MacCarthy descendían de los antiguos reyes de Cashel. Se separaron de los O’Brien a comienzos del siglo XII y formaron un reino propio en el sur de Munster. Cormac Mac Carthaig gobernó desde 1123. Mandó construir en Cashel una iglesia de estilo románico que todavía se conserva.",
+   "gobierno": "Diarmait Mac Carthaig se sometió en 1171 al rey de Inglaterra, que había desembarcado en Irlanda. Los ingleses rompieron después el acuerdo y repartieron sus tierras. Diarmait murió asesinado en 1185. Su hijo, Domnall Mór MacCarthy, defendió el reino. Fíngen MacCarthy venció a los ingleses en Callan en 1261, y los MacCarthy conservaron el suroeste.",
+   "desenlace": "Los reyes de Desmond convivieron con los condes Fitzgerald durante el resto de la Edad Media. Donal MacCarthy Mór recibió en 1565 el título de conde de Clancare. Murió en 1596 y dejó solo una hija, Ellen. Sus parientes y los ingleses se disputaron la herencia, y el antiguo reino desapareció."
+  },
+  "history": {
+   "origen": "The MacCarthys descended from the ancient kings of Cashel. They separated from the O’Briens at the beginning of the 12th century and formed a kingdom of their own in the south of Munster. Cormac Mac Carthaig ruled from 1123. He had a Romanesque church built at Cashel that still survives.",
+   "gobierno": "Diarmait Mac Carthaig submitted in 1171 to the king of England, who had landed in Ireland. The English later broke the agreement and shared out his lands. Diarmait was murdered in 1185. His son, Domnall Mór MacCarthy, defended the kingdom. Fíngen MacCarthy defeated the English at Callan in 1261, and the MacCarthys kept the south-west.",
+   "desenlace": "The kings of Desmond lived alongside the Fitzgerald earls for the rest of the Middle Ages. Donal MacCarthy Mór received the title of earl of Clancare in 1565. He died in 1596 and left only a daughter, Ellen. His relatives and the English fought over the inheritance, and the old kingdom disappeared."
+  },
+  "evolucion": [
+   {
+    "anio": 1123,
+    "texto": "Cormac Mac Carthaig sustituye a su hermano y empieza su reinado.",
+    "text": "Cormac Mac Carthaig replaces his brother and begins his reign."
+   },
+   {
+    "anio": 1171,
+    "texto": "Diarmait Mac Carthaig se somete al rey de Inglaterra, recién llegado a Irlanda.",
+    "text": "Diarmait Mac Carthaig submits to the king of England, newly arrived in Ireland."
+   },
+   {
+    "anio": 1185,
+    "texto": "Diarmait muere asesinado, y lo sucede su hijo, Domnall Mór MacCarthy.",
+    "text": "Diarmait is murdered, and his son, Domnall Mór MacCarthy, succeeds him."
+   },
+   {
+    "anio": 1261,
+    "texto": "Fíngen MacCarthy vence a los ingleses en la batalla de Callan.",
+    "text": "Fíngen MacCarthy defeats the English at the Battle of Callan."
+   },
+   {
+    "anio": 1565,
+    "texto": "Donal MacCarthy Mór recibe de la reina el título de conde de Clancare.",
+    "text": "Donal MacCarthy Mór receives the title of earl of Clancare from the queen."
+   },
+   {
+    "anio": 1596,
+    "texto": "Muere Donal MacCarthy Mór sin hijos varones, y empieza la disputa por sus tierras.",
+    "text": "Donal MacCarthy Mór dies without sons, and the dispute over his lands begins."
+   }
+  ]
+ },
+ "Connacht": {
+  "resumen": "Reino gaélico del oeste de Irlanda, gobernado por la familia O’Connor. Dos de sus reyes, Tairdelbach Ua Conchobair y Ruaidrí Ua Conchobair, dominaron toda la isla en el siglo XII. La llegada de los ingleses redujo su poder. La familia de Burgh se quedó con una gran parte de sus tierras en el siglo XIII.",
+  "summary": "A Gaelic kingdom in the west of Ireland, ruled by the O’Connor family. Two of its kings, Tairdelbach Ua Conchobair and Ruaidrí Ua Conchobair, dominated the whole island in the 12th century. The arrival of the English reduced their power. The de Burgh family took a large part of their lands in the 13th century.",
+  "historia": {
+   "origen": "Tairdelbach Ua Conchobair llegó al poder en 1106, cuando tenía dieciocho años. Hizo de Connacht uno de los reinos más fuertes de Irlanda. Construyó castillos y puentes sobre el río Shannon y usó barcos en sus campañas. Protegió también la iglesia de Tuam y le regaló la cruz de Cong.",
+   "gobierno": "Su hijo, Ruaidrí Ua Conchobair, fue rey supremo de Irlanda desde 1166. Expulsó al rey de Leinster, y este pidió ayuda en Inglaterra. Los ingleses llegaron poco después. Ruaidrí firmó en 1175 un tratado que lo dejaba como señor de una parte de la isla. Sus propios hijos se rebelaron, y dejó el trono en 1183.",
+   "desenlace": "Cathal Crobderg Ua Conchobair venció a sus rivales en 1202 y fundó monasterios. Reconoció al rey de Inglaterra para conservar su reino. Sus hijos lucharon entre ellos después de su muerte. Fedlimid Ua Conchobair tuvo que compartir el territorio con la familia de Burgh, que ocupó las mejores tierras. Los O’Connor se dividieron en varias ramas."
+  },
+  "history": {
+   "origen": "Tairdelbach Ua Conchobair came to power in 1106, when he was eighteen. He made Connacht one of the strongest kingdoms in Ireland. He built castles and bridges over the river Shannon and used ships in his campaigns. He also protected the church of Tuam and gave it the Cross of Cong.",
+   "gobierno": "His son, Ruaidrí Ua Conchobair, was high king of Ireland from 1166. He expelled the king of Leinster, who asked for help in England. The English arrived soon afterwards. In 1175 Ruaidrí signed a treaty that left him as lord of part of the island. His own sons rebelled, and he left the throne in 1183.",
+   "desenlace": "Cathal Crobderg Ua Conchobair defeated his rivals in 1202 and founded monasteries. He recognised the king of England in order to keep his kingdom. His sons fought each other after his death. Fedlimid Ua Conchobair had to share the territory with the de Burgh family, which occupied the best lands. The O’Connors divided into several branches."
+  },
+  "evolucion": [
+   {
+    "anio": 1106,
+    "texto": "Tairdelbach Ua Conchobair llega al trono, que ocupará durante medio siglo.",
+    "text": "Tairdelbach Ua Conchobair comes to the throne, which he will hold for half a century."
+   },
+   {
+    "anio": 1166,
+    "texto": "Ruaidrí Ua Conchobair es reconocido en Dublín como rey supremo de Irlanda.",
+    "text": "Ruaidrí Ua Conchobair is recognised in Dublin as high king of Ireland."
+   },
+   {
+    "anio": 1175,
+    "texto": "Ruaidrí Ua Conchobair firma el tratado de Windsor con el rey de Inglaterra.",
+    "text": "Ruaidrí Ua Conchobair signs the Treaty of Windsor with the king of England."
+   },
+   {
+    "anio": 1202,
+    "texto": "Cathal Crobderg Ua Conchobair vence a su rival y es proclamado rey.",
+    "text": "Cathal Crobderg Ua Conchobair defeats his rival and is proclaimed king."
+   },
+   {
+    "anio": 1224,
+    "texto": "Muere Cathal Crobderg, y empieza una guerra entre sus herederos.",
+    "text": "Cathal Crobderg dies, and a war begins among his heirs."
+   },
+   {
+    "anio": 1265,
+    "texto": "Muere Fedlimid Ua Conchobair, que había conservado una parte del reino.",
+    "text": "Fedlimid Ua Conchobair dies, having kept part of the kingdom."
+   }
+  ]
+ },
+ "Ormond": {
+  "conEnlace": [
+   "CARLOS1ING",
+   "CARLOS2ING"
+  ],
+  "resumen": "Condado del sureste de Irlanda que perteneció a la familia Butler desde 1328. Tuvo su centro en el castillo de Kilkenny. Los Butler fueron fieles a los reyes ingleses y rivales de los Fitzgerald. James Butler fue el primer duque de Ormond y gobernó Irlanda en nombre del rey en el siglo XVII.",
+  "summary": "An earldom in the south-east of Ireland that belonged to the Butler family from 1328. Its centre was Kilkenny Castle. The Butlers were loyal to the English kings and rivals of the Fitzgeralds. James Butler was the first duke of Ormond and governed Ireland in the king’s name in the 17th century.",
+  "historia": {
+   "origen": "Los Butler llegaron a Irlanda con los conquistadores ingleses. Su apellido viene de su cargo, el de copero del rey. El primer conde, James, se casó con una prima de Eduardo III y recibió en 1328 el título de conde y la región de Tipperary. Sus descendientes extendieron su poder hacia Kilkenny.",
+   "gobierno": "El conde Thomas murió en 1515 sin hijos varones. Un pariente, Piers Butler, tuvo que disputar la herencia a la familia Bolena. Recuperó el título en 1538, después de la caída de Ana Bolena. James Butler, IX conde de Ormond, y Thomas Butler, X conde de Ormond, siguieron al servicio de los Tudor.",
+   "desenlace": "Walter Butler, XI conde de Ormond, perdió una gran parte de sus bienes y fue encarcelado. Su nieto, James Butler, se casó en 1629 con Elizabeth Preston, la otra heredera, y reunió las tierras. Defendió a Carlos I en la guerra civil y pasó años en el exilio. Carlos II lo hizo duque en 1661. Murió en 1688."
+  },
+  "history": {
+   "origen": "The Butlers arrived in Ireland with the English conquerors. Their surname comes from their office, that of the king’s butler. The first earl, James, married a cousin of Edward III and in 1328 received the title and the region of Tipperary. His descendants extended their power towards Kilkenny.",
+   "gobierno": "Earl Thomas died in 1515 without sons. A relative, Piers Butler, had to dispute the inheritance with the Boleyn family. He recovered the title in 1538, after the fall of Anne Boleyn. James Butler, 9th Earl of Ormond, and Thomas Butler, 10th Earl of Ormond, remained in the service of the Tudors.",
+   "desenlace": "Walter Butler, 11th Earl of Ormond, lost a large part of his property and was imprisoned. His grandson, James Butler, married the other heiress, Elizabeth Preston, in 1629 and reunited the lands. He defended Charles I in the civil war and spent years in exile. Charles II made him a duke in 1661. He died in 1688."
+  },
+  "evolucion": [
+   {
+    "anio": 1328,
+    "texto": "El rey de Inglaterra crea el condado para la familia Butler.",
+    "text": "The king of England creates the earldom for the Butler family."
+   },
+   {
+    "anio": 1538,
+    "texto": "Piers Butler recupera el título, que había pasado a la familia Bolena.",
+    "text": "Piers Butler recovers the title, which had passed to the Boleyn family."
+   },
+   {
+    "anio": 1546,
+    "texto": "Thomas Butler, X conde de Ormond, hereda el condado siendo un niño.",
+    "text": "Thomas Butler, 10th Earl of Ormond, inherits the earldom as a child."
+   },
+   {
+    "anio": 1618,
+    "texto": "Jacobo I divide la herencia de los Butler y favorece a los Preston.",
+    "text": "James I divides the Butler inheritance and favours the Prestons."
+   },
+   {
+    "anio": 1629,
+    "texto": "El matrimonio de James Butler y Elizabeth Preston reúne las tierras.",
+    "text": "The marriage of James Butler and Elizabeth Preston reunites the lands."
+   },
+   {
+    "anio": 1642,
+    "texto": "El conde asciende a marqués durante la guerra en Irlanda.",
+    "text": "The earl is raised to marquess during the war in Ireland."
+   },
+   {
+    "anio": 1661,
+    "texto": "Carlos II hace duque a James Butler por su lealtad en el exilio.",
+    "text": "Charles II makes James Butler a duke for his loyalty in exile."
+   }
+  ]
+ },
+ "Kildare": {
+  "conEnlace": [
+   "ENRIQ8ING"
+  ],
+  "resumen": "Condado del este de Irlanda, cerca de Dublín, que perteneció a los Fitzgerald desde 1316. Sus condes gobernaron la isla en nombre de los reyes ingleses entre 1478 y 1534. Una rebelión acabó con su poder en tiempos de Enrique VIII. La familia recuperó el título veinte años después.",
+  "summary": "An earldom in the east of Ireland, near Dublin, that belonged to the Fitzgeralds from 1316. Its earls governed the island in the name of the English kings between 1478 and 1534. A rebellion put an end to their power in the time of Henry VIII. The family recovered the title twenty years later.",
+  "historia": {
+   "origen": "Los Fitzgerald participaron en la conquista inglesa de Irlanda. John fitz Thomas reunió muchas tierras de sus parientes a finales del siglo XIII. El rey le dio el título de conde en 1316, unos meses antes de su muerte. Sus descendientes defendieron la región de Dublín, donde vivían los colonos ingleses.",
+   "gobierno": "Gerald FitzGerald, VIII conde de Kildare, fue el hombre más poderoso de Irlanda. Apoyó en 1487 a un falso rey contra Enrique VII, pero obtuvo su perdón. Venció a los Burke y a los O’Brien en Knockdoe en 1504. Murió en 1513 de una herida de bala. Le sucedió su hijo, Gerald FitzGerald, IX conde de Kildare.",
+   "desenlace": "Enrique VIII llamó al noveno conde a Londres en 1534 y lo encerró en la Torre. Su hijo Thomas se rebeló al recibir la noticia. Fue vencido y ejecutado en 1537 con cinco de sus tíos. Un hermano pequeño, Gerald, escapó a Italia. María I le devolvió el título en 1554, pero los condes ya no volvieron a gobernar Irlanda."
+  },
+  "history": {
+   "origen": "The Fitzgeralds took part in the English conquest of Ireland. John fitz Thomas gathered many lands from his relatives at the end of the 13th century. The king gave him the title of earl in 1316, a few months before his death. His descendants defended the region of Dublin, where the English settlers lived.",
+   "gobierno": "Gerald FitzGerald, 8th Earl of Kildare, was the most powerful man in Ireland. In 1487 he supported a false king against Henry VII, but obtained his pardon. He defeated the Burkes and the O’Briens at Knockdoe in 1504. He died in 1513 of a gunshot wound. He was succeeded by his son, Gerald FitzGerald, 9th Earl of Kildare.",
+   "desenlace": "Henry VIII called the ninth earl to London in 1534 and shut him in the Tower. His son Thomas rebelled when he received the news. He was defeated and executed in 1537 with five of his uncles. A younger brother, Gerald, escaped to Italy. Mary I returned the title to him in 1554, but the earls never governed Ireland again."
+  },
+  "evolucion": [
+   {
+    "anio": 1316,
+    "texto": "El rey de Inglaterra crea el condado para John fitz Thomas.",
+    "text": "The king of England creates the earldom for John fitz Thomas."
+   },
+   {
+    "anio": 1478,
+    "texto": "Gerald FitzGerald, VIII conde de Kildare, hereda el título de su padre.",
+    "text": "Gerald FitzGerald, 8th Earl of Kildare, inherits his father’s title."
+   },
+   {
+    "anio": 1504,
+    "texto": "El conde vence a los señores del oeste en la batalla de Knockdoe.",
+    "text": "The earl defeats the lords of the west at the Battle of Knockdoe."
+   },
+   {
+    "anio": 1534,
+    "texto": "Thomas FitzGerald, X conde de Kildare, se rebela en Dublín contra Enrique VIII.",
+    "text": "Thomas FitzGerald, 10th Earl of Kildare, rebels in Dublin against Henry VIII."
+   },
+   {
+    "anio": 1537,
+    "texto": "El joven conde y cinco de sus tíos son ejecutados en Londres.",
+    "text": "The young earl and five of his uncles are executed in London."
+   },
+   {
+    "anio": 1554,
+    "texto": "María I de Inglaterra devuelve el título a Gerald, hermano del ejecutado.",
+    "text": "Mary I of England returns the title to Gerald, brother of the executed earl."
+   }
+  ]
+ },
+ "Leinster": {
+  "resumen": "Reino gaélico del sureste de Irlanda. Su rey, Diarmait Mac Murchada, fue expulsado en 1166 y pidió ayuda a los normandos de Inglaterra y de Gales. Así empezó la conquista inglesa de la isla. Los descendientes de su familia siguieron llamándose reyes en las montañas hasta el final de la Edad Media.",
+  "summary": "A Gaelic kingdom in the south-east of Ireland. Its king, Diarmait Mac Murchada, was expelled in 1166 and asked the Normans of England and Wales for help. This is how the English conquest of the island began. The descendants of his family went on calling themselves kings in the mountains until the end of the Middle Ages.",
+  "historia": {
+   "origen": "El reino ocupaba las tierras fértiles situadas al sur de Dublín. La familia de Diarmait Mac Murchada tenía su centro en Ferns. Diarmait luchó durante cuarenta años contra sus vecinos. Raptó en 1152 a la mujer de Tigernán Ua Ruairc, rey de Bréifne, que se convirtió en su gran enemigo.",
+   "gobierno": "Sus rivales lo expulsaron en 1166. Diarmait buscó la ayuda de Richard de Clare, Strongbow, y le prometió la mano de su hija Aífe. Strongbow tomó Waterford en agosto de 1170 y se casó con ella. Diarmait murió en mayo de 1171, y su yerno se quedó con Leinster. El rey de Inglaterra viajó a la isla para someterlo.",
+   "desenlace": "La hija de Strongbow, Isabel, se casó en 1189 con el caballero Guillermo el Mariscal, que fundó ciudades como New Ross. Sus cinco hijos murieron sin descendencia, y la herencia se repartió en 1247. Los Mac Murchada resistieron en las montañas. Art Óg Mac Murchada Caomhánach se enfrentó a Ricardo II en 1394."
+  },
+  "history": {
+   "origen": "The kingdom occupied the fertile lands south of Dublin. The family of Diarmait Mac Murchada had its centre at Ferns. Diarmait fought his neighbours for forty years. In 1152 he abducted the wife of Tigernán Ua Ruairc, king of Bréifne, who became his great enemy.",
+   "gobierno": "His rivals expelled him in 1166. Diarmait sought the help of Richard de Clare, Strongbow, and promised him the hand of his daughter Aífe. Strongbow took Waterford in August 1170 and married her. Diarmait died in May 1171, and his son-in-law kept Leinster. The king of England travelled to the island to bring him to heel.",
+   "desenlace": "Strongbow’s daughter, Isabel, married the knight William Marshal in 1189, and he founded towns such as New Ross. Their five sons died without descendants, and the inheritance was divided in 1247. The Mac Murchadas resisted in the mountains. Art Óg Mac Murchada Caomhánach confronted Richard II in 1394."
+  },
+  "evolucion": [
+   {
+    "anio": 1166,
+    "texto": "Sus enemigos expulsan a Diarmait Mac Murchada, que busca ayuda en Inglaterra.",
+    "text": "His enemies expel Diarmait Mac Murchada, who seeks help in England."
+   },
+   {
+    "anio": 1170,
+    "texto": "Strongbow toma Waterford y se casa con Aífe, la hija del rey.",
+    "text": "Strongbow takes Waterford and marries Aífe, the king’s daughter."
+   },
+   {
+    "anio": 1171,
+    "texto": "Muere Diarmait Mac Murchada, y su yerno Strongbow se queda con Leinster.",
+    "text": "Diarmait Mac Murchada dies, and his son-in-law Strongbow keeps Leinster."
+   },
+   {
+    "anio": 1189,
+    "texto": "Isabel, hija de Strongbow, se casa con Guillermo el Mariscal.",
+    "text": "Isabel, daughter of Strongbow, marries William Marshal."
+   },
+   {
+    "anio": 1247,
+    "texto": "La herencia de Guillermo el Mariscal se reparte entre sus hijas.",
+    "text": "The inheritance of William Marshal is divided among his daughters."
+   },
+   {
+    "anio": 1394,
+    "texto": "Art Óg Mac Murchada Caomhánach se somete a Ricardo II de Inglaterra.",
+    "text": "Art Óg Mac Murchada Caomhánach submits to Richard II of England."
+   }
+  ]
+ },
+ "Tír Chonaill": {
+  "conEnlace": [
+   "FEL2ESP"
+  ],
+  "resumen": "Señorío gaélico del noroeste de Irlanda, en el actual condado de Donegal, gobernado por los O’Donnell. Red Hugh O’Donnell luchó contra Isabel I con el apoyo de España. Fue derrotado en Kinsale en 1601. Su hermano Rory abandonó Irlanda en 1607, y los ingleses repartieron sus tierras entre colonos.",
+  "summary": "A Gaelic lordship in the north-west of Ireland, in the present county of Donegal, ruled by the O’Donnells. Red Hugh O'Donnell fought Elizabeth I with the support of Spain. He was defeated at Kinsale in 1601. His brother Rory left Ireland in 1607, and the English divided his lands among settlers.",
+  "historia": {
+   "origen": "Los O’Donnell elegían a su señor entre los miembros de la familia y lo proclamaban en Kilmacrenan. Lucharon durante siglos contra sus vecinos, los O’Neill. Hugh Mac Manus O’Donnell llegó al poder en 1566 y venció poco después a los O’Neill junto a una bahía, donde muchos murieron ahogados por la marea.",
+   "gobierno": "Su esposa, la escocesa Iníon Dubh, le trajo soldados de las islas y defendió los derechos de su hijo. Los ingleses secuestraron a Red Hugh O’Donnell en 1587 y lo encerraron en Dublín. Escapó en pleno invierno. Fue proclamado señor en 1592 y se alió con su suegro, Hugh O’Neill.",
+   "desenlace": "Los dos aliados pidieron ayuda a Felipe II y dominaron el norte durante años. Los españoles desembarcaron en Kinsale en 1601, pero la batalla fue un desastre para los irlandeses. Red Hugh murió en Simancas en 1602. Rory O’Donnell hizo la paz y recibió un título de conde. Huyó de la isla con Hugh O’Neill en 1607."
+  },
+  "history": {
+   "origen": "The O’Donnells chose their lord from among the members of the family and proclaimed him at Kilmacrenan. They fought their neighbours, the O’Neills, for centuries. Hugh Mac Manus O'Donnell came to power in 1566 and soon afterwards defeated the O’Neills beside a bay, where many were drowned by the tide.",
+   "gobierno": "His wife, the Scotswoman Iníon Dubh, brought him soldiers from the islands and defended the rights of her son. The English kidnapped Red Hugh O'Donnell in 1587 and locked him up in Dublin. He escaped in the middle of winter. He was proclaimed lord in 1592 and allied himself with his father-in-law, Hugh O’Neill.",
+   "desenlace": "The two allies asked Philip II for help and controlled the north for years. The Spanish landed at Kinsale in 1601, but the battle was a disaster for the Irish. Red Hugh died at Simancas in 1602. Rory O'Donnell made peace and received the title of earl. He fled the island with Hugh O’Neill in 1607."
+  },
+  "evolucion": [
+   {
+    "anio": 1566,
+    "texto": "Hugh Mac Manus O’Donnell sucede a su hermano al frente del señorío.",
+    "text": "Hugh Mac Manus O'Donnell succeeds his brother at the head of the lordship."
+   },
+   {
+    "anio": 1587,
+    "texto": "Los ingleses secuestran a Red Hugh O’Donnell y lo encierran en Dublín.",
+    "text": "The English kidnap Red Hugh O'Donnell and lock him up in Dublin."
+   },
+   {
+    "anio": 1592,
+    "texto": "Red Hugh O’Donnell escapa y es proclamado señor de Tír Chonaill.",
+    "text": "Red Hugh O'Donnell escapes and is proclaimed lord of Tír Chonaill."
+   },
+   {
+    "anio": 1601,
+    "texto": "Los irlandeses y los españoles son derrotados en la batalla de Kinsale.",
+    "text": "The Irish and the Spanish are defeated at the Battle of Kinsale."
+   },
+   {
+    "anio": 1602,
+    "texto": "Red Hugh O’Donnell muere en Simancas, y lo sucede su hermano Rory.",
+    "text": "Red Hugh O'Donnell dies at Simancas, and his brother Rory succeeds him."
+   },
+   {
+    "anio": 1607,
+    "texto": "Rory O’Donnell abandona Irlanda con Hugh O’Neill y no regresará.",
+    "text": "Rory O'Donnell leaves Ireland with Hugh O’Neill and will not return."
+   }
+  ]
+ },
+ "Tír Eoghain": {
+  "resumen": "Señorío gaélico del centro del Ulster, gobernado por los O’Neill. Fue el más fuerte del norte de Irlanda en el siglo XVI. Shane O’Neill y Hugh O’Neill se enfrentaron a Isabel I. La marcha de Hugh en 1607 puso fin al señorío y abrió la región a los colonos ingleses y escoceses.",
+  "summary": "A Gaelic lordship in central Ulster, ruled by the O’Neills. It was the strongest in the north of Ireland in the 16th century. Shane O'Neill and Hugh O’Neill confronted Elizabeth I. Hugh’s departure in 1607 put an end to the lordship and opened the region to English and Scottish settlers.",
+  "historia": {
+   "origen": "El nombre significa «tierra de Eoghan», antepasado legendario de sus señores. Los O’Neill proclamaban a su jefe en la colina de Tullaghogue y tenían su castillo en Dungannon. Cada nuevo jefe tomaba el título de «el O’Neill». Conn Bacach O’Neill llegó al poder en 1519, después de años de luchas en la familia.",
+   "gobierno": "Conn aceptó en 1542 un título inglés y nombró heredero a Matthew, uno de sus hijos. Su otro hijo, Shane O’Neill, no lo reconoció y lo mandó matar. Shane viajó en 1562 a la corte de Isabel I para defender sus derechos. Los MacDonnell, que habían sido sus aliados, lo mataron en 1567.",
+   "desenlace": "Hugh O’Neill, hijo de Matthew, se crió bajo la protección de los ingleses. Tomó en 1595 el título tradicional de su familia y dirigió una gran rebelión. Fue derrotado en Kinsale en 1601 y se sometió dos años después. Huyó al continente en 1607 y murió en Roma en 1616."
+  },
+  "history": {
+   "origen": "The name means “land of Eoghan”, the legendary ancestor of its lords. The O’Neills proclaimed their chief on the hill of Tullaghogue and had their castle at Dungannon. Each new chief took the title of “the O’Neill”. Conn Bacach O’Neill came to power in 1519, after years of family feuds.",
+   "gobierno": "Conn accepted an English title in 1542 and named Matthew, one of his sons, as his heir. His other son, Shane O'Neill, did not recognise him and had him killed. Shane travelled to the court of Elizabeth I in 1562 to defend his rights. The MacDonnells, who had been his allies, killed him in 1567.",
+   "desenlace": "Hugh O’Neill, son of Matthew, grew up under the protection of the English. In 1595 he took his family’s traditional title and led a great rebellion. He was defeated at Kinsale in 1601 and submitted two years later. He fled to the Continent in 1607 and died in Rome in 1616."
+  },
+  "evolucion": [
+   {
+    "anio": 1519,
+    "texto": "Conn Bacach O’Neill sucede a su medio hermano al frente de la familia.",
+    "text": "Conn Bacach O’Neill succeeds his half-brother at the head of the family."
+   },
+   {
+    "anio": 1542,
+    "texto": "Conn Bacach O’Neill se somete y recibe un título inglés de conde.",
+    "text": "Conn Bacach O’Neill submits and receives an English title of earl."
+   },
+   {
+    "anio": 1559,
+    "texto": "Muere Conn, y su hijo Shane O’Neill es proclamado jefe de la familia.",
+    "text": "Conn dies, and his son Shane O'Neill is proclaimed head of the family."
+   },
+   {
+    "anio": 1567,
+    "texto": "Los MacDonnell matan a Shane O’Neill después de su derrota.",
+    "text": "The MacDonnells kill Shane O'Neill after his defeat."
+   },
+   {
+    "anio": 1595,
+    "texto": "Hugh O’Neill toma el título tradicional y se rebela contra Isabel I.",
+    "text": "Hugh O’Neill takes the traditional title and rebels against Elizabeth I."
+   },
+   {
+    "anio": 1607,
+    "texto": "Hugh O’Neill abandona Irlanda, y sus tierras se reparten entre colonos.",
+    "text": "Hugh O’Neill leaves Ireland, and his lands are divided among settlers."
+   }
+  ]
+ },
+ "Condado de Desmond": {
+  "conEnlace": [
+   "CARLOS5",
+   "ENRIQ8ING"
+  ],
+  "resumen": "Condado del sur de Irlanda creado en 1329 para los Fitzgerald. Sus condes hablaban gaélico y vivían como los señores irlandeses, aunque descendían de los conquistadores. Rivalizaron con los Butler de Ormond. La rebelión del conde Gerald terminó con su muerte en 1583, y sus tierras pasaron a colonos ingleses.",
+  "summary": "An earldom in the south of Ireland created in 1329 for the Fitzgeralds. Its earls spoke Gaelic and lived like the Irish lords, although they descended from the conquerors. They were rivals of the Butlers of Ormond. The rebellion of Earl Gerald ended with his death in 1583, and his lands passed to English settlers.",
+  "historia": {
+   "origen": "Los Fitzgerald dominaron grandes territorios en Limerick, Kerry y Cork. El rey de Inglaterra dio el título de conde a Maurice fitz Thomas en 1329. Su hijo Gerald gobernó Irlanda en nombre del rey entre 1367 y 1369, y fue también un poeta conocido en lengua gaélica.",
+   "gobierno": "Los condes actuaron casi como reyes en el suroeste. James FitzGerald, XI conde de Desmond, negoció en secreto con Francia y con Carlos V contra Enrique VIII. El decimocuarto conde hizo las paces con los Tudor. Su hijo, Gerald FitzGerald, luchó contra los Butler y cayó prisionero en Affane en 1565.",
+   "desenlace": "Un primo del conde se rebeló en 1569 y volvió a hacerlo diez años después con el apoyo del papa. Gerald se unió al final a la rebelión. Los soldados ingleses lo persiguieron durante años y lo mataron en un bosque de Kerry en 1583. La corona se quedó con sus tierras y las entregó a colonos."
+  },
+  "history": {
+   "origen": "The Fitzgeralds controlled large territories in Limerick, Kerry and Cork. The king of England gave the title of earl to Maurice fitz Thomas in 1329. His son Gerald governed Ireland in the king’s name between 1367 and 1369, and was also a well-known poet in the Gaelic language.",
+   "gobierno": "The earls acted almost like kings in the south-west. James FitzGerald, 11th Earl of Desmond, negotiated in secret with France and with Charles V against Henry VIII. The fourteenth earl made peace with the Tudors. His son, Gerald FitzGerald, fought the Butlers and was taken prisoner at Affane in 1565.",
+   "desenlace": "A cousin of the earl rebelled in 1569 and did so again ten years later with the pope’s support. Gerald finally joined the rebellion. English soldiers pursued him for years and killed him in a wood in Kerry in 1583. The crown took his lands and gave them to settlers."
+  },
+  "evolucion": [
+   {
+    "anio": 1329,
+    "texto": "El rey de Inglaterra crea el condado para Maurice fitz Thomas.",
+    "text": "The king of England creates the earldom for Maurice fitz Thomas."
+   },
+   {
+    "anio": 1367,
+    "texto": "El conde Gerald, poeta en gaélico, empieza a gobernar Irlanda por el rey.",
+    "text": "Earl Gerald, a poet in Gaelic, begins to govern Ireland for the king."
+   },
+   {
+    "anio": 1558,
+    "texto": "Gerald FitzGerald hereda el condado, y crece la rivalidad con los Butler.",
+    "text": "Gerald FitzGerald inherits the earldom, and the rivalry with the Butlers grows."
+   },
+   {
+    "anio": 1565,
+    "texto": "Los Butler derrotan y capturan al conde en la batalla de Affane.",
+    "text": "The Butlers defeat and capture the earl at the Battle of Affane."
+   },
+   {
+    "anio": 1579,
+    "texto": "Empieza la segunda rebelión, y el conde termina por unirse a ella.",
+    "text": "The second rebellion begins, and the earl ends up joining it."
+   },
+   {
+    "anio": 1583,
+    "texto": "Muere el conde rebelde, y la corona se queda con sus tierras.",
+    "text": "The rebel earl dies, and the crown takes his lands."
+   }
+  ]
+ },
+ "Condado de Tyrconnell": {
+  "conEnlace": [
+   "WILLIAM3ORANGE"
+  ],
+  "resumen": "Título inglés que tomó su nombre de Tír Chonaill, la tierra de los O’Donnell. Jacobo I lo concedió en 1603 a Rory O’Donnell. Lo perdió su familia después de su huida. Jacobo II lo creó de nuevo en 1685 para Richard Talbot, que gobernó Irlanda y defendió la causa católica.",
+  "summary": "An English title that took its name from Tír Chonaill, the land of the O’Donnells. James I granted it to Rory O'Donnell in 1603. His family lost it after his flight. James II created it again in 1685 for Richard Talbot, who governed Ireland and defended the Catholic cause.",
+  "historia": {
+   "origen": "Los O’Donnell habían luchado contra Isabel I hasta 1602. Rory O’Donnell se sometió después de la muerte de su hermano, Red Hugh. El nuevo rey, Jacobo I, quiso convertir a los señores gaélicos en nobles al estilo inglés. Le dio el título de conde y le dejó una parte de sus tierras.",
+   "gobierno": "El acuerdo duró poco. Los funcionarios ingleses querían reducir el poder de los condes, y Rory temía ser detenido. Embarcó en Rathmullan en septiembre de 1607 con Hugh O’Neill y sus familias. El viaje se conoce como la fuga de los condes. La corona confiscó sus tierras y las repartió entre colonos.",
+   "desenlace": "Richard Talbot era un católico de una familia inglesa de Irlanda. Fue amigo de Jacobo II, que lo hizo conde en 1685. Dirigió el ejército y el gobierno de la isla, y dio cargos a los católicos. Defendió al rey contra Guillermo III. Murió en Limerick en agosto de 1691, cuando la guerra ya estaba perdida."
+  },
+  "history": {
+   "origen": "The O’Donnells had fought Elizabeth I until 1602. Rory O'Donnell submitted after the death of his brother, Red Hugh. The new king, James I, wanted to turn the Gaelic lords into nobles in the English style. He gave him the title of earl and left him part of his lands.",
+   "gobierno": "The agreement did not last long. The English officials wanted to reduce the power of the earls, and Rory feared being arrested. He set sail from Rathmullan in September 1607 with Hugh O’Neill and their families. The voyage is known as the Flight of the Earls. The crown confiscated their lands and divided them among settlers.",
+   "desenlace": "Richard Talbot was a Catholic from an English family in Ireland. He was a friend of James II, who made him an earl in 1685. He directed the army and the government of the island, and gave offices to Catholics. He defended the king against William III. He died in Limerick in August 1691, when the war was already lost."
+  },
+  "evolucion": [
+   {
+    "anio": 1603,
+    "texto": "Jacobo I concede el condado a Rory O’Donnell después de la guerra.",
+    "text": "James I grants the earldom to Rory O'Donnell after the war."
+   },
+   {
+    "anio": 1607,
+    "texto": "Rory O’Donnell huye de Irlanda, y la corona confisca sus tierras.",
+    "text": "Rory O'Donnell flees Ireland, and the crown confiscates his lands."
+   },
+   {
+    "anio": 1685,
+    "texto": "Jacobo II crea de nuevo el condado para su amigo Richard Talbot.",
+    "text": "James II creates the earldom again for his friend Richard Talbot."
+   },
+   {
+    "anio": 1687,
+    "texto": "Richard Talbot gobierna Irlanda y nombra a católicos para los cargos.",
+    "text": "Richard Talbot governs Ireland and appoints Catholics to office."
+   },
+   {
+    "anio": 1691,
+    "texto": "Richard Talbot muere en Limerick durante la guerra contra Guillermo III.",
+    "text": "Richard Talbot dies in Limerick during the war against William III."
+   }
+  ]
+ },
+ "Condado de Tyrone": {
+  "conEnlace": [
+   "ENRIQ8ING"
+  ],
+  "resumen": "Título inglés creado en 1542 para el jefe de los O’Neill, los señores de Tír Eoghain. Enrique VIII quería que el poder pasara de padres a hijos según la ley inglesa. La medida provocó una guerra dentro de la familia. Hugh O’Neill fue el último conde que gobernó estas tierras, hasta 1607.",
+  "summary": "An English title created in 1542 for the head of the O’Neills, the lords of Tír Eoghain. Henry VIII wanted power to pass from father to son according to English law. The measure caused a war within the family. Hugh O’Neill was the last earl to rule these lands, until 1607.",
+  "historia": {
+   "origen": "Enrique VIII se proclamó rey de Irlanda y propuso un trato a los señores gaélicos. Debían entregarle sus tierras, y él se las devolvía con un título inglés. Conn Bacach O’Neill aceptó en 1542, después de varias campañas del ejército inglés. Renunció al papa y viajó a la corte del rey.",
+   "gobierno": "Conn nombró heredero a Matthew, que recibió el título de barón. Su hijo menor, Shane O’Neill, dijo que Matthew no era de la familia. Los hombres de Shane mataron a Matthew en 1558, y el viejo conde murió al año siguiente. Shane gobernó sin título inglés hasta que lo mataron en 1567.",
+   "desenlace": "Hugh O’Neill, hijo de Matthew, fue reconocido como conde por el parlamento de Irlanda y por la reina en 1587. Dirigió después la mayor rebelión contra los ingleses de su siglo. Jacobo I lo perdonó y le dejó sus tierras. El conde huyó en 1607, y la corona se las quedó."
+  },
+  "history": {
+   "origen": "Henry VIII proclaimed himself king of Ireland and offered a deal to the Gaelic lords. They had to hand him their lands, and he returned them with an English title. Conn Bacach O’Neill accepted in 1542, after several campaigns by the English army. He renounced the pope and travelled to the king’s court.",
+   "gobierno": "Conn named Matthew as his heir, and he received the title of baron. His younger son, Shane O'Neill, said that Matthew was not of the family. Shane’s men killed Matthew in 1558, and the old earl died the following year. Shane ruled without an English title until he was killed in 1567.",
+   "desenlace": "Hugh O’Neill, son of Matthew, was recognised as earl by the parliament of Ireland and by the queen in 1587. He later led the greatest rebellion against the English of his century. James I pardoned him and left him his lands. The earl fled in 1607, and the crown took them."
+  },
+  "evolucion": [
+   {
+    "anio": 1542,
+    "texto": "Enrique VIII da el título de conde a Conn Bacach O’Neill.",
+    "text": "Henry VIII gives the title of earl to Conn Bacach O’Neill."
+   },
+   {
+    "anio": 1558,
+    "texto": "Los hombres de Shane O’Neill matan a Matthew, el heredero del conde.",
+    "text": "Shane O'Neill’s men kill Matthew, the earl’s heir."
+   },
+   {
+    "anio": 1587,
+    "texto": "La reina Isabel I reconoce a Hugh O’Neill como conde y señor de Tyrone.",
+    "text": "Queen Elizabeth I recognises Hugh O’Neill as earl and lord of Tyrone."
+   },
+   {
+    "anio": 1603,
+    "texto": "Hugh O’Neill se somete en Mellifont, y el rey le devuelve sus tierras.",
+    "text": "Hugh O’Neill submits at Mellifont, and the king returns his lands to him."
+   },
+   {
+    "anio": 1607,
+    "texto": "Hugh O’Neill huye al continente, y la corona se queda con el condado.",
+    "text": "Hugh O’Neill flees to the Continent, and the crown takes the earldom."
+   }
+  ]
+ },
+ "Thomond": {
+  "conEnlace": [
+   "ENRIQ8ING"
+  ],
+  "resumen": "Reino gaélico del oeste de Irlanda, en el actual condado de Clare, gobernado por los O’Brien. Descendían de Brian Boru, el rey más famoso de la isla. Conservaron su independencia durante la Edad Media. Murrough O’Brien entregó sus derechos a Enrique VIII en 1543 y recibió a cambio un título de conde.",
+  "summary": "A Gaelic kingdom in the west of Ireland, in the present county of Clare, ruled by the O’Briens. They descended from Brian Boru, the most famous king of the island. They kept their independence during the Middle Ages. Murrough O’Brien handed his rights to Henry VIII in 1543 and received the title of earl in return.",
+  "historia": {
+   "origen": "Los O’Brien fueron reyes de toda la región de Munster. Los MacCarthy se separaron de ellos a comienzos del siglo XII, y a los O’Brien les quedó el norte, es decir, Thomond. Domnall Mór Ua Briain se sometió al rey de Inglaterra en 1171, pero tres años después venció a los ingleses en Thurles.",
+   "gobierno": "Los reyes se retiraron al otro lado del río Shannon y resistieron allí. Los O’Brien volvieron a crecer en el siglo XV. Tairdelbach Donn O’Brien fue proclamado rey en 1498. Luchó contra los Butler y contra el conde de Kildare, que lo venció en la batalla de Knockdoe en 1504.",
+   "desenlace": "Conor O’Brien protegió a los rebeldes de la familia Fitzgerald, y los ingleses atacaron sus castillos. Quiso dejar el poder a su hijo, pero lo sucedió en 1539 su hermano, Murrough O’Brien. Este negoció con Enrique VIII. Viajó a Greenwich en 1543 y renunció a la antigua dignidad de rey."
+  },
+  "history": {
+   "origen": "The O’Briens were kings of the whole region of Munster. The MacCarthys separated from them at the beginning of the 12th century, and the O’Briens were left with the north, that is, Thomond. Domnall Mór Ua Briain submitted to the king of England in 1171, but three years later he defeated the English at Thurles.",
+   "gobierno": "The kings withdrew to the other side of the river Shannon and resisted there. The O’Briens grew strong again in the 15th century. Tairdelbach Donn O’Brien was proclaimed king in 1498. He fought the Butlers and the earl of Kildare, who defeated him at the Battle of Knockdoe in 1504.",
+   "desenlace": "Conor O’Brien protected the rebels of the Fitzgerald family, and the English attacked his castles. He wanted to leave power to his son, but his brother, Murrough O’Brien, succeeded him in 1539. He negotiated with Henry VIII. He travelled to Greenwich in 1543 and gave up the old dignity of king."
+  },
+  "evolucion": [
+   {
+    "anio": 1168,
+    "texto": "Domnall Mór Ua Briain se hace con el reino después de una guerra familiar.",
+    "text": "Domnall Mór Ua Briain takes the kingdom after a family war."
+   },
+   {
+    "anio": 1174,
+    "texto": "Los irlandeses vencen a los ingleses en la batalla de Thurles.",
+    "text": "The Irish defeat the English at the Battle of Thurles."
+   },
+   {
+    "anio": 1498,
+    "texto": "Tairdelbach Donn O’Brien es proclamado rey por su familia.",
+    "text": "Tairdelbach Donn O’Brien is proclaimed king by his family."
+   },
+   {
+    "anio": 1504,
+    "texto": "El conde de Kildare vence a los O’Brien y a sus aliados en Knockdoe.",
+    "text": "The earl of Kildare defeats the O’Briens and their allies at Knockdoe."
+   },
+   {
+    "anio": 1539,
+    "texto": "Murrough O’Brien sucede a su hermano, Conor O’Brien, contra su voluntad.",
+    "text": "Murrough O’Brien succeeds his brother, Conor O’Brien, against his will."
+   },
+   {
+    "anio": 1543,
+    "texto": "Murrough O’Brien renuncia al reino y recibe el título de conde.",
+    "text": "Murrough O’Brien gives up the kingdom and receives the title of earl."
+   }
+  ]
+ },
+ "Condado de Ulster": {
+  "conEnlace": [
+   "ROBERT1BRUCE"
+  ],
+  "resumen": "Condado inglés del noreste de Irlanda, el primero que se creó en la isla. La familia de Burgh lo recibió en el siglo XIII y dominó también Connacht. Isabel, hija del conde Richard, se casó con Roberto I de Escocia. El asesinato del último conde en 1333 hundió el poder inglés en la región.",
+  "summary": "An English earldom in the north-east of Ireland, the first to be created on the island. The de Burgh family received it in the 13th century and also dominated Connacht. Elizabeth, daughter of Earl Richard, married Robert I of Scotland. The murder of the last earl in 1333 brought down English power in the region.",
+  "historia": {
+   "origen": "Los caballeros normandos ocuparon la costa del Ulster a finales del siglo XII. El condado se creó para Hugh de Lacy en 1205. Volvió a la corona después de su muerte. Walter de Burgh, que ya era señor de Connacht, lo recibió en 1263. Su familia fue desde entonces la más poderosa de los ingleses de Irlanda.",
+   "gobierno": "Richard de Burgh heredó de niño en 1271 y gobernó durante más de cuarenta años. Fue el hombre más rico y poderoso de la isla. Luchó en Escocia al servicio de Eduardo I. Casó a su hija Isabel con Roberto Bruce en 1302. Este se rebeló y fue rey, y su hermano invadió el Ulster en 1315.",
+   "desenlace": "William de Burgh heredó de su abuelo en 1326, cuando era todavía menor de edad. Se enfrentó a sus parientes de Connacht, y uno de ellos murió en su prisión. Unos vasallos lo asesinaron cerca de Carrickfergus en 1333. Dejó una niña, Isabel, que se casó con un hijo de Eduardo III. Los señores gaélicos recuperaron casi todo el territorio."
+  },
+  "history": {
+   "origen": "Norman knights occupied the coast of Ulster at the end of the 12th century. The earldom was created for Hugh de Lacy in 1205. It returned to the crown after his death. Walter de Burgh, who was already lord of Connacht, received it in 1263. From then on his family was the most powerful of the English in Ireland.",
+   "gobierno": "Richard de Burgh inherited as a child in 1271 and ruled for more than forty years. He was the richest and most powerful man on the island. He fought in Scotland in the service of Edward I. He married his daughter Elizabeth to Robert Bruce in 1302. Bruce rebelled and became king, and his brother invaded Ulster in 1315.",
+   "desenlace": "William de Burgh inherited from his grandfather in 1326, when he was still a minor. He confronted his relatives in Connacht, and one of them died in his prison. Some vassals murdered him near Carrickfergus in 1333. He left a small daughter, Elizabeth, who married a son of Edward III. The Gaelic lords recovered almost all the territory."
+  },
+  "evolucion": [
+   {
+    "anio": 1205,
+    "texto": "El rey Juan crea el condado para el caballero Hugh de Lacy.",
+    "text": "King John creates the earldom for the knight Hugh de Lacy."
+   },
+   {
+    "anio": 1263,
+    "texto": "Walter de Burgh, señor de Connacht, recibe también el Ulster.",
+    "text": "Walter de Burgh, lord of Connacht, also receives Ulster."
+   },
+   {
+    "anio": 1271,
+    "texto": "Richard de Burgh hereda el condado, que gobernará más de cuarenta años.",
+    "text": "Richard de Burgh inherits the earldom, which he will rule for more than forty years."
+   },
+   {
+    "anio": 1302,
+    "texto": "Isabel, hija del conde, se casa con Roberto Bruce, futuro rey de Escocia.",
+    "text": "Elizabeth, daughter of the earl, marries Robert Bruce, the future king of Scots."
+   },
+   {
+    "anio": 1315,
+    "texto": "Los escoceses invaden el Ulster y causan una guerra de tres años.",
+    "text": "The Scots invade Ulster and cause a three-year war."
+   },
+   {
+    "anio": 1333,
+    "texto": "El último conde de la familia de Burgh muere asesinado por sus vasallos.",
+    "text": "The last earl of the de Burgh family is murdered by his vassals."
+   }
+  ]
+ },
+ "Condado de Thomond": {
+  "conEnlace": [
+   "ENRIQ8ING"
+  ],
+  "resumen": "Título inglés creado en 1543 para los O’Brien, los antiguos reyes de Thomond. La corona quería someter a los señores gaélicos sin una guerra. La sucesión provocó disputas en la familia, porque chocaban las leyes irlandesas y las inglesas. El cuarto conde fue protestante y leal a Isabel I.",
+  "summary": "An English title created in 1543 for the O’Briens, the former kings of Thomond. The crown wanted to bring the Gaelic lords to obedience without a war. The succession caused disputes in the family, because Irish and English laws clashed. The fourth earl was a Protestant and loyal to Elizabeth I.",
+  "historia": {
+   "origen": "Enrique VIII ofreció títulos y tierras a los jefes gaélicos que reconocieran su autoridad. Murrough O’Brien aceptó el trato en 1542. El propio rey le entregó el condado en Greenwich, el 1 de julio de 1543. El título debía pasar después a su sobrino, Donogh O’Brien, y no a sus hijos.",
+   "gobierno": "Donogh O’Brien fue conde en 1551 y murió dos años después. Su hijo Conor tenía diecisiete años. Un tío, Donal, ocupó el poder con el apoyo de la familia y según la costumbre irlandesa. Los ingleses lo declararon traidor en 1558 y dieron el condado a Conor en la catedral de Limerick.",
+   "desenlace": "El conde Conor tuvo enemigos en su propia familia durante todo su gobierno. Su hijo Donough se educó en la corte de Isabel I y se hizo protestante. Luchó con los ingleses contra Hugh O’Neill, mientras uno de sus hermanos apoyaba a los rebeldes. Fue presidente de Munster y murió en 1624."
+  },
+  "history": {
+   "origen": "Henry VIII offered titles and lands to the Gaelic chiefs who recognised his authority. Murrough O’Brien accepted the deal in 1542. The king himself gave him the earldom at Greenwich, on 1 July 1543. The title was then to pass to his nephew, Donogh O’Brien, and not to his sons.",
+   "gobierno": "Donogh O’Brien became earl in 1551 and died two years later. His son Conor was seventeen. An uncle, Donal, took power with the support of the family and according to Irish custom. The English declared him a traitor in 1558 and gave the earldom to Conor in Limerick Cathedral.",
+   "desenlace": "Earl Conor had enemies in his own family throughout his rule. His son Donough was educated at the court of Elizabeth I and became a Protestant. He fought with the English against Hugh O’Neill, while one of his brothers supported the rebels. He was president of Munster and died in 1624."
+  },
+  "evolucion": [
+   {
+    "anio": 1543,
+    "texto": "Enrique VIII entrega en Greenwich el título de conde a Murrough O’Brien.",
+    "text": "Henry VIII gives the title of earl to Murrough O’Brien at Greenwich."
+   },
+   {
+    "anio": 1551,
+    "texto": "Muere Murrough O’Brien, y lo sucede su sobrino, Donogh O’Brien.",
+    "text": "Murrough O’Brien dies, and his nephew, Donogh O’Brien, succeeds him."
+   },
+   {
+    "anio": 1553,
+    "texto": "Muere Donogh O’Brien, y su hermano Donal se hace con el poder.",
+    "text": "Donogh O’Brien dies, and his brother Donal takes power."
+   },
+   {
+    "anio": 1558,
+    "texto": "Los ingleses expulsan a Donal y dan el condado al joven Conor.",
+    "text": "The English expel Donal and give the earldom to young Conor."
+   },
+   {
+    "anio": 1624,
+    "texto": "Muere el cuarto conde, Donough, que había gobernado Munster.",
+    "text": "The fourth earl, Donough, who had governed Munster, dies."
+   }
+  ]
+ }
+}
