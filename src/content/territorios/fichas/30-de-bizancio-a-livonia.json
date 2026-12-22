@@ -1,0 +1,1299 @@
+{
+ "Imperio bizantino": {
+  "resumen": "Continuación del Imperio romano en Oriente, con capital en Constantinopla. Duró más de mil años. Sus habitantes hablaban griego y eran cristianos ortodoxos. Fue durante siglos el Estado más rico de Europa. Los cruzados lo rompieron en 1204, y los otomanos tomaron Constantinopla en 1453.",
+  "summary": "The continuation of the Roman Empire in the East, with its capital in Constantinople. It lasted more than a thousand years. Its people spoke Greek and were Orthodox Christians. For centuries it was the richest state in Europe. The Crusaders broke it up in 1204, and the Ottomans took Constantinople in 1453.",
+  "historia": {
+   "origen": "El emperador Constantino trasladó la capital de Roma a la antigua Bizancio en el año 330. El Imperio romano se dividió en dos en 395. La parte de Occidente cayó en 476, pero la de Oriente siguió adelante. Justiniano recuperó Italia, África y una parte de España en el siglo VI. Los árabes le quitaron Egipto y Siria cien años después.",
+   "gobierno": "El emperador mandaba sobre el ejército, las provincias y también la Iglesia. Basilio II venció a los búlgaros y llevó la frontera hasta el Danubio hacia el año 1000. Los turcos selyúcidas ocuparon después gran parte de Anatolia. La Iglesia ortodoxa se separó de Roma en 1054. La desconfianza entre griegos y latinos creció durante las cruzadas.",
+   "desenlace": "Los cruzados y los venecianos conquistaron Constantinopla en 1204 y crearon el Imperio latino. Los bizantinos se refugiaron en Nicea, Trebisonda y Epiro. Miguel VIII Paleólogo recuperó la capital en 1261. El imperio era ya muy pequeño. Constantino XI murió en 1453 defendiendo la ciudad contra los otomanos."
+  },
+  "history": {
+   "origen": "Emperor Constantine moved the capital from Rome to ancient Byzantium in the year 330. The Roman Empire was divided in two in 395. The western part fell in 476, but the eastern part carried on. Justinian recovered Italy, Africa and a part of Spain in the 6th century. The Arabs took Egypt and Syria from it a hundred years later.",
+   "gobierno": "The emperor commanded the army, the provinces and also the Church. Basil II defeated the Bulgarians and took the border to the Danube around the year 1000. The Seljuk Turks later occupied much of Anatolia. The Orthodox Church separated from Rome in 1054. Distrust between Greeks and Latins grew during the Crusades.",
+   "desenlace": "The Crusaders and the Venetians conquered Constantinople in 1204 and created the Latin Empire. The Byzantines took refuge in Nicaea, Trebizond and Epirus. Michael VIII Palaiologos recovered the capital in 1261. The empire was by then very small. Constantine XI died in 1453 defending the city against the Ottomans."
+  },
+  "evolucion": [
+   {
+    "anio": 330,
+    "texto": "Constantino hace de Bizancio la nueva capital del Imperio romano.",
+    "text": "Constantine makes Byzantium the new capital of the Roman Empire."
+   },
+   {
+    "anio": 395,
+    "texto": "El Imperio romano se divide entre Oriente y Occidente para siempre.",
+    "text": "The Roman Empire is divided for ever between East and West."
+   },
+   {
+    "anio": 1054,
+    "texto": "La Iglesia ortodoxa y la Iglesia de Roma se separan.",
+    "text": "The Orthodox Church and the Church of Rome separate."
+   },
+   {
+    "anio": 1204,
+    "texto": "Los cruzados conquistan Constantinopla y crean un imperio propio.",
+    "text": "The Crusaders conquer Constantinople and create an empire of their own."
+   },
+   {
+    "anio": 1261,
+    "texto": "Miguel VIII Paleólogo recupera Constantinopla y restaura el imperio.",
+    "text": "Michael VIII Palaiologos recovers Constantinople and restores the empire."
+   },
+   {
+    "anio": 1453,
+    "texto": "Los otomanos toman la capital, y muere el último emperador.",
+    "text": "The Ottomans take the capital, and the last emperor dies."
+   }
+  ]
+ },
+ "Rus de Kiev": {
+  "resumen": "Primer gran Estado de los eslavos orientales, con capital en Kiev, a orillas del Dniéper. De él descienden las historias de Rusia, Ucrania y Bielorrusia. Adoptó el cristianismo de Bizancio a finales del siglo X. Se rompió en muchos principados en el siglo XII, y los mongoles destruyeron Kiev en 1240.",
+  "summary": "The first great state of the East Slavs, with its capital in Kyiv, on the banks of the Dnieper. The histories of Russia, Ukraine and Belarus descend from it. It adopted Christianity from Byzantium at the end of the 10th century. It broke into many principalities in the 12th century, and the Mongols destroyed Kyiv in 1240.",
+  "historia": {
+   "origen": "Varios pueblos eslavos vivían junto a los ríos que unen el Báltico con el mar Negro. Los varegos, llegados de Escandinavia, usaban aquel camino para comerciar con Bizancio. Rúrik se instaló en el norte a mediados del siglo IX. Su sucesor Oleg conquistó Kiev en 882 y trasladó allí la capital.",
+   "gobierno": "Vladímir el Grande unió casi todas las tierras de los eslavos orientales. Se bautizó en 988 y se casó con Ana, la hermana del emperador bizantino. Su hijo Yaroslav el Sabio gobernó hasta 1054. Mandó escribir las leyes, protegió la cultura y aseguró la independencia de la Iglesia. Fue la mejor época de Kiev.",
+   "desenlace": "Yaroslav repartió las tierras entre sus hijos, y las guerras entre parientes no terminaron nunca. El Estado se dividió en una decena de principados a mediados del siglo XII. Kiev perdió su poder frente a Vladímir. Los mongoles de Batu la destruyeron en 1240. Lituania y Polonia la dominaron después, y Rusia desde el siglo XVII."
+  },
+  "history": {
+   "origen": "Several Slavic peoples lived beside the rivers that join the Baltic to the Black Sea. The Varangians, who came from Scandinavia, used that route to trade with Byzantium. Rurik settled in the north in the middle of the 9th century. His successor Oleg conquered Kyiv in 882 and moved the capital there.",
+   "gobierno": "Vladimir the Great united almost all the lands of the East Slavs. He was baptised in 988 and married Anna, the sister of the Byzantine emperor. His son Yaroslav the Wise ruled until 1054. He had the laws written down, protected culture and secured the independence of the Church. It was Kyiv’s finest period.",
+   "desenlace": "Yaroslav divided the lands among his sons, and the wars between relatives never ended. The state split into some ten principalities in the middle of the 12th century. Kyiv lost its power to Vladimir. Batu’s Mongols destroyed it in 1240. Lithuania and Poland later dominated it, and Russia from the 17th century."
+  },
+  "evolucion": [
+   {
+    "anio": 882,
+    "texto": "Oleg conquista Kiev y une el norte y el sur del país.",
+    "text": "Oleg conquers Kyiv and unites the north and the south of the country."
+   },
+   {
+    "anio": 988,
+    "texto": "El príncipe Vladímir se bautiza y lleva el cristianismo a la Rus.",
+    "text": "Prince Vladimir is baptised and brings Christianity to the Rus."
+   },
+   {
+    "anio": 1054,
+    "texto": "Muere Yaroslav el Sabio, y sus hijos se reparten las tierras.",
+    "text": "Yaroslav the Wise dies, and his sons share out the lands."
+   },
+   {
+    "anio": 1169,
+    "texto": "El príncipe de Vladímir conquista Kiev, que deja de ser la capital.",
+    "text": "The prince of Vladimir conquers Kyiv, which is no longer the capital."
+   },
+   {
+    "anio": 1240,
+    "texto": "Los mongoles de Batu toman la ciudad de Kiev y la destruyen.",
+    "text": "Batu’s Mongols take the city of Kyiv and destroy it."
+   }
+  ],
+  "sinEnlace": [
+   "Vladímir",
+   "Vladimir"
+  ]
+ },
+ "República de Nóvgorod": {
+  "resumen": "Ciudad comercial del norte de Rusia que gobernó un territorio enorme, desde el Báltico hasta los Urales. Sus vecinos elegían a los magistrados y escogían a los príncipes. Fue una de las grandes socias de los comerciantes alemanes de la Hansa. Moscú acabó con su independencia en 1478.",
+  "summary": "A trading city in northern Russia that ruled an enormous territory, from the Baltic to the Urals. Its citizens elected the magistrates and chose the princes. It was one of the great trading partners of the German merchants of the Hanseatic League. Moscow ended its independence in 1478.",
+  "historia": {
+   "origen": "Nóvgorod aparece ya en el siglo IX, junto al río Vóljov. El varego Rúrik se instaló allí, y su sucesor Oleg salió de la ciudad para conquistar Kiev en 882. Yaroslav el Sabio fue príncipe de Nóvgorod antes de gobernar toda la Rus. Dio a los vecinos privilegios para dirigir sus propios asuntos.",
+   "gobierno": "La ciudad se separó de Kiev en 1136. Una asamblea elegía a los magistrados y también al príncipe, que mandaba el ejército y hacía justicia. El príncipe Alejandro Nevski venció a los suecos en 1240 y a los caballeros alemanes en 1242. Nóvgorod aceptó reconocer a los mongoles y no fue destruida.",
+   "desenlace": "Moscú y Lituania se disputaron la ciudad en los siglos XIV y XV. Iván III de Moscú la venció en 1471 y suprimió la república en 1478. Deportó a muchas familias. Iván el Terrible castigó a los vecinos en 1570 con una matanza. Nóvgorod siguió siendo un centro de comercio hasta que se fundó San Petersburgo."
+  },
+  "history": {
+   "origen": "Novgorod already appears in the 9th century, beside the river Volkhov. The Varangian Rurik settled there, and his successor Oleg left the city to conquer Kyiv in 882. Yaroslav the Wise was prince of Novgorod before ruling the whole Rus. He gave the citizens privileges to run their own affairs.",
+   "gobierno": "The city separated from Kyiv in 1136. An assembly elected the magistrates and also the prince, who commanded the army and gave justice. Prince Alexander Nevsky defeated the Swedes in 1240 and the German knights in 1242. Novgorod agreed to recognise the Mongols and was not destroyed.",
+   "desenlace": "Moscow and Lithuania disputed the city in the 14th and 15th centuries. Ivan III of Moscow defeated it in 1471 and abolished the republic in 1478. He deported many families. Ivan the Terrible punished the citizens in 1570 with a massacre. Novgorod remained a trading centre until Saint Petersburg was founded."
+  },
+  "evolucion": [
+   {
+    "anio": 882,
+    "texto": "El príncipe Oleg sale de Nóvgorod y conquista la ciudad de Kiev.",
+    "text": "Prince Oleg leaves Novgorod and conquers the city of Kyiv."
+   },
+   {
+    "anio": 1136,
+    "texto": "Nóvgorod se separa de Kiev y se gobierna con una asamblea.",
+    "text": "Novgorod separates from Kyiv and governs itself with an assembly."
+   },
+   {
+    "anio": 1242,
+    "texto": "Alejandro Nevski vence a los caballeros alemanes en el lago Peipus.",
+    "text": "Alexander Nevsky defeats the German knights at Lake Peipus."
+   },
+   {
+    "anio": 1471,
+    "texto": "Iván III de Moscú derrota a los ejércitos de Nóvgorod.",
+    "text": "Ivan III of Moscow defeats the armies of Novgorod."
+   },
+   {
+    "anio": 1478,
+    "texto": "Moscú suprime la república y une todas sus tierras a Rusia.",
+    "text": "Moscow abolishes the republic and joins all its lands to Russia."
+   },
+   {
+    "anio": 1570,
+    "texto": "Iván el Terrible castiga la ciudad con seis semanas de matanzas.",
+    "text": "Ivan the Terrible punishes the city with six weeks of killing."
+   }
+  ]
+ },
+ "Moscú": {
+  "resumen": "Principado del centro de Rusia que nació en el siglo XIII y acabó reuniendo todas las tierras rusas. Sus príncipes cobraban los impuestos en nombre de los mongoles y se hicieron ricos. Iván III se libró de aquel dominio en 1480. Su nieto Iván el Terrible fue el primer zar de Rusia, en 1547.",
+  "summary": "A principality in central Russia that was born in the 13th century and ended up gathering all the Russian lands. Its princes collected taxes in the name of the Mongols and grew rich. Ivan III freed himself from that rule in 1480. His grandson Ivan the Terrible was the first tsar of Russia, in 1547.",
+  "historia": {
+   "origen": "Moscú era un pueblo fortificado a orillas del río Moscova en el siglo XII. Los mongoles conquistaron las tierras rusas entre 1237 y 1240. Daniel, hijo de Alejandro Nevski, creó allí un pequeño principado en 1276. La ciudad estaba en el centro de una red de ríos y atraía el comercio.",
+   "gobierno": "Los príncipes de Moscú pelearon contra los de Tver por el favor de los mongoles. Iván I hizo de Moscú el primer centro político y religioso de Rusia desde 1328. El jefe de la Iglesia se instaló también en Moscú. Demetrio Donskói se atrevió a luchar contra los mongoles y los venció en 1380.",
+   "desenlace": "Iván III conquistó Nóvgorod y Tver, y se libró de los mongoles en 1480. Se casó con Sofía Paleóloga, sobrina del último emperador bizantino. Su hijo Basilio III añadió Pskov, Smolensk y Riazán. Iván IV se coronó zar en 1547. Moscú fue la capital de Rusia hasta comienzos del siglo XVIII."
+  },
+  "history": {
+   "origen": "Moscow was a fortified settlement on the banks of the river Moskva in the 12th century. The Mongols conquered the Russian lands between 1237 and 1240. Daniel, son of Alexander Nevsky, created a small principality there in 1276. The city was at the centre of a network of rivers and attracted trade.",
+   "gobierno": "The princes of Moscow fought those of Tver for the favour of the Mongols. Ivan I made Moscow the leading political and religious centre of Russia from 1328. The head of the Church also settled in Moscow. Dmitry Donskoy dared to fight the Mongols and defeated them in 1380.",
+   "desenlace": "Ivan III conquered Novgorod and Tver, and threw off Mongol rule in 1480. He married Sophia Palaiologina, niece of the last Byzantine emperor. His son Vasily III added Pskov, Smolensk and Ryazan. Ivan IV was crowned tsar in 1547. Moscow was the capital of Russia until the beginning of the 18th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1276,
+    "texto": "Daniel, hijo de Alejandro Nevski, funda el principado de Moscú.",
+    "text": "Daniel, son of Alexander Nevsky, founds the principality of Moscow."
+   },
+   {
+    "anio": 1328,
+    "texto": "Iván I convierte Moscú en el primer principado de las tierras rusas.",
+    "text": "Ivan I turns Moscow into the leading principality of the Russian lands."
+   },
+   {
+    "anio": 1380,
+    "texto": "Demetrio Donskói vence a los mongoles de la Horda de Oro.",
+    "text": "Dmitry Donskoy defeats the Mongols of the Golden Horde."
+   },
+   {
+    "anio": 1480,
+    "texto": "Iván III se libra del dominio mongol después de más de dos siglos.",
+    "text": "Ivan III frees himself from Mongol rule after more than two centuries."
+   },
+   {
+    "anio": 1547,
+    "texto": "Iván IV, llamado el Terrible, se corona primer zar de Rusia.",
+    "text": "Ivan IV, called the Terrible, is crowned first tsar of Russia."
+   }
+  ]
+ },
+ "Principado de Vladímir-Súzdal": {
+  "resumen": "Estado del noreste de Rusia, entre los ríos Volga y Oká. Fue el más poderoso de los principados que nacieron cuando se rompió la Rus de Kiev. El príncipe Andréi Bogoliubski trasladó allí la capital de los rusos en el siglo XII. Los mongoles lo arrasaron, y Moscú nació dentro de sus tierras.",
+  "summary": "A state in north-eastern Russia, between the rivers Volga and Oka. It was the most powerful of the principalities born when Kievan Rus broke up. Prince Andrey Bogolyubsky moved the capital of the Russians there in the 12th century. The Mongols laid it waste, and Moscow was born within its lands.",
+  "historia": {
+   "origen": "El gran príncipe Vladímir Monómaco fundó la ciudad de Vladímir hacia 1108 para proteger la frontera oriental. Las ciudades más antiguas de la región eran Rostov y Súzdal. Aquellas tierras quedaron para la familia de su hijo Yuri Dolgoruki, que fue también gran príncipe de Kiev.",
+   "gobierno": "Andréi Bogoliubski gobernó desde 1157 y eligió Vladímir como capital. Sus tropas conquistaron Kiev en 1169, pero él no quiso vivir allí. La catedral de la ciudad, del siglo XII, todavía existe. El príncipe mandaba con más autoridad que los demás príncipes rusos. Se apoyó en los vecinos de las ciudades y en los pequeños nobles.",
+   "desenlace": "Los mongoles quemaron Vladímir en 1238. Los príncipes tuvieron que pedir permiso al kan para gobernar. Alejandro Nevski fue gran príncipe desde 1252. Las ramas de Moscú y de Tver se disputaron después el título. El jefe de la Iglesia se marchó a Moscú, y la antigua capital perdió su importancia."
+  },
+  "history": {
+   "origen": "Grand Prince Vladimir Monomakh founded the city of Vladimir around 1108 to protect the eastern border. The older cities of the region were Rostov and Suzdal. Those lands went to the family of his son Yuri Dolgoruky, who was also grand prince of Kyiv.",
+   "gobierno": "Andrey Bogolyubsky ruled from 1157 and chose Vladimir as his capital. His troops conquered Kyiv in 1169, but he did not want to live there. The city’s cathedral, from the 12th century, still stands. The prince commanded with more authority than the other Russian princes. He relied on the townspeople and on the lesser nobles.",
+   "desenlace": "The Mongols burned Vladimir in 1238. The princes had to ask the khan for permission to rule. Alexander Nevsky was grand prince from 1252. The branches of Moscow and Tver later disputed the title. The head of the Church left for Moscow, and the old capital lost its importance."
+  },
+  "evolucion": [
+   {
+    "anio": 1108,
+    "texto": "Vladímir Monómaco funda la fortaleza que lleva su nombre.",
+    "text": "Vladimir Monomakh founds the fortress that bears his name."
+   },
+   {
+    "anio": 1157,
+    "texto": "Andréi Bogoliubski convierte Vladímir en la capital de su Estado.",
+    "text": "Andrey Bogolyubsky turns Vladimir into the capital of his state."
+   },
+   {
+    "anio": 1169,
+    "texto": "Los soldados de Andréi Bogoliubski conquistan la ciudad de Kiev.",
+    "text": "Andrey Bogolyubsky’s soldiers conquer the city of Kyiv."
+   },
+   {
+    "anio": 1238,
+    "texto": "Los mongoles toman la ciudad de Vladímir y la queman.",
+    "text": "The Mongols take the city of Vladimir and burn it."
+   },
+   {
+    "anio": 1252,
+    "texto": "Alejandro Nevski gobierna como gran príncipe con ayuda de los mongoles.",
+    "text": "Alexander Nevsky rules as grand prince with the help of the Mongols."
+   }
+  ],
+  "sinEnlace": [
+   "Vladímir",
+   "Vladimir"
+  ]
+ },
+ "Principado de Tver": {
+  "resumen": "Principado ruso a orillas del Volga, al noroeste de Moscú. Fue su gran rival en el siglo XIV. Los príncipes de las dos ciudades pelearon por el título de gran príncipe, que daban los mongoles. Tver perdió aquella lucha, pero siguió siendo una ciudad rica y culta. Iván III la conquistó en 1485.",
+  "summary": "A Russian principality on the banks of the Volga, north-west of Moscow. It was its great rival in the 14th century. The princes of the two cities fought for the title of grand prince, which the Mongols granted. Tver lost that struggle, but remained a rich and cultured city. Ivan III conquered it in 1485.",
+  "historia": {
+   "origen": "Tver aparece por primera vez en 1164, donde el río Tvertsá se une al Volga. Los mongoles arrasaron el noreste de Rusia en 1237 y 1238. La ciudad fue la capital de un principado propio desde la década de 1240. Lo gobernó una rama de los príncipes de Vladímir, parientes de Alejandro Nevski.",
+   "gobierno": "Las ramas de Moscú y de Tver se enfrentaron por el título de gran príncipe de Vladímir. El que lo tenía cobraba el tributo de los mongoles en todas las tierras rusas. Iván I de Moscú ganó aquella guerra hacia 1328. Tver se alió después con Lituania y atacó Moscú sin éxito.",
+   "desenlace": "Moscú creció durante el siglo XV y rodeó las tierras de Tver. Iván III la conquistó en 1485, pocos años después de haber sometido Nóvgorod. El principado desapareció. La ciudad, que había sido un centro de comercio, de artesanos y de cultura, quedó unida desde entonces al Estado ruso."
+  },
+  "history": {
+   "origen": "Tver appears for the first time in 1164, where the river Tvertsa joins the Volga. The Mongols laid waste to north-eastern Russia in 1237 and 1238. The city was the capital of a principality of its own from the 1240s. A branch of the princes of Vladimir, relatives of Alexander Nevsky, ruled it.",
+   "gobierno": "The branches of Moscow and Tver fought over the title of grand prince of Vladimir. Whoever held it collected the Mongols’ tribute in all the Russian lands. Ivan I of Moscow won that war around 1328. Tver later allied itself with Lithuania and attacked Moscow without success.",
+   "desenlace": "Moscow grew during the 15th century and surrounded the lands of Tver. Ivan III conquered it in 1485, a few years after subduing Novgorod. The principality disappeared. The city, which had been a centre of trade, crafts and culture, was joined from then on to the Russian state."
+  },
+  "evolucion": [
+   {
+    "anio": 1164,
+    "texto": "Los documentos mencionan por primera vez la ciudad de Tver.",
+    "text": "Documents mention the city of Tver for the first time."
+   },
+   {
+    "anio": 1240,
+    "texto": "Tver se convierte hacia este año en capital de un principado propio.",
+    "text": "Tver becomes around this year the capital of a principality of its own."
+   },
+   {
+    "anio": 1328,
+    "texto": "Moscú gana a Tver la lucha por dirigir las tierras rusas.",
+    "text": "Moscow beats Tver in the struggle to lead the Russian lands."
+   },
+   {
+    "anio": 1370,
+    "texto": "Tver y Lituania atacan Moscú y no consiguen conquistarla.",
+    "text": "Tver and Lithuania attack Moscow and do not manage to conquer it."
+   },
+   {
+    "anio": 1485,
+    "texto": "Iván III de Moscú conquista Tver y acaba con el principado.",
+    "text": "Ivan III of Moscow conquers Tver and ends the principality."
+   }
+  ]
+ },
+ "Galicia-Volinia": {
+  "resumen": "Estado medieval del oeste de Ucrania, entre los Cárpatos y el río Prípiat. Nació en 1199, cuando el príncipe Román unió Hálych y Volinia. Su hijo Daniel reconoció a los mongoles como señores y recibió después una corona real. Polonia y Lituania se repartieron sus tierras en el siglo XIV.",
+  "summary": "A medieval state in western Ukraine, between the Carpathians and the river Pripyat. It was born in 1199, when Prince Roman united Halych and Volhynia. His son Daniel recognised the Mongols as overlords and later received a royal crown. Poland and Lithuania shared out its lands in the 14th century.",
+  "historia": {
+   "origen": "Hálych y Volinia eran dos principados de la antigua Rus de Kiev. El primero estaba junto al río Dniéster, y el segundo más al norte. Polacos y húngaros querían dominarlos. Román Mstislávich, príncipe de Volinia, los unió en 1199. Su Estado fue uno de los más fuertes de la región.",
+   "gobierno": "La muerte de Román abrió una larga lucha por la herencia. Su hijo Daniel consiguió reunir otra vez las dos partes en 1238. Los mongoles invadieron el país poco después. Daniel tuvo que reconocer a Batu como señor en 1246. Buscó ayuda en Occidente y fue coronado rey en 1253. Murió en 1264.",
+   "desenlace": "Los sucesores de Daniel no pudieron resistir a sus vecinos. Polonia ocupó Hálych en 1349, y Lituania se quedó con la mayor parte de Volinia. Austria recibió la región en 1772 y la llamó Galicia y Lodomeria. Las dos tierras forman hoy parte de Ucrania y de Polonia."
+  },
+  "history": {
+   "origen": "Halych and Volhynia were two principalities of the old Kievan Rus. The first was near the river Dniester, and the second further north. Poles and Hungarians wanted to dominate them. Roman Mstislavich, prince of Volhynia, united them in 1199. His state was one of the strongest in the region.",
+   "gobierno": "Roman’s death opened a long struggle over the inheritance. His son Daniel managed to bring the two parts together again in 1238. The Mongols invaded the country shortly afterwards. Daniel had to recognise Batu as overlord in 1246. He sought help in the West and was crowned king in 1253. He died in 1264.",
+   "desenlace": "Daniel’s successors could not resist their neighbours. Poland occupied Halych in 1349, and Lithuania kept most of Volhynia. Austria received the region in 1772 and called it Galicia and Lodomeria. The two lands are now part of Ukraine and Poland."
+  },
+  "evolucion": [
+   {
+    "anio": 1199,
+    "texto": "El príncipe Román Mstislávich une los principados de Hálych y Volinia.",
+    "text": "Prince Roman Mstislavich unites the principalities of Halych and Volhynia."
+   },
+   {
+    "anio": 1238,
+    "texto": "Daniel, hijo de Román, vuelve a reunir las tierras de su padre.",
+    "text": "Daniel, Roman’s son, brings his father’s lands together again."
+   },
+   {
+    "anio": 1246,
+    "texto": "Daniel visita a Batu y reconoce el dominio de los mongoles.",
+    "text": "Daniel visits Batu and recognises the rule of the Mongols."
+   },
+   {
+    "anio": 1253,
+    "texto": "Daniel recibe la corona de rey con el apoyo del papa.",
+    "text": "Daniel receives a king’s crown with the support of the pope."
+   },
+   {
+    "anio": 1349,
+    "texto": "Polonia conquista Hálych, y Lituania domina casi toda Volinia.",
+    "text": "Poland conquers Halych, and Lithuania dominates almost all Volhynia."
+   }
+  ],
+  "sinEnlace": [
+   "Galicia"
+  ]
+ },
+ "Principado de Riazán": {
+  "resumen": "Principado ruso del valle del Oká, al sureste de Moscú, en el borde de la estepa. Fue la primera tierra rusa que atacaron los mongoles, en 1237. Su capital quedó en ruinas, y los príncipes se instalaron en otra ciudad. Moscú lo unió a sus dominios en 1521.",
+  "summary": "A Russian principality in the valley of the Oka, south-east of Moscow, on the edge of the steppe. It was the first Russian land attacked by the Mongols, in 1237. Its capital was left in ruins, and the princes settled in another town. Moscow joined it to its dominions in 1521.",
+  "historia": {
+   "origen": "La antigua Riazán nació en el siglo X junto al río Oká. Era una de las ciudades de la frontera de la Rus de Kiev. Los pueblos nómadas de la estepa la atacaban con frecuencia. Fue la capital de un principado independiente desde mediados del siglo XII, cuando se rompió el Estado de Kiev.",
+   "gobierno": "Los mongoles de Batu cruzaron el Volga en 1237. Riazán fue la primera ciudad rusa que destruyeron. Los príncipes dejaron las ruinas y se marcharon a Pereyáslavl, unos cincuenta kilómetros más lejos. Tuvieron que pagar tributo a los mongoles, como los demás príncipes rusos.",
+   "desenlace": "El principado quedó entre Moscú y las tierras de los tártaros. Los grandes príncipes de Moscú conquistaron uno tras otro los Estados vecinos. Basilio III se quedó con Riazán en 1521. Fue uno de los últimos principados rusos que perdieron la independencia. Pereyáslavl tomó el nombre de Riazán en 1778."
+  },
+  "history": {
+   "origen": "Old Ryazan was born in the 10th century beside the river Oka. It was one of the border towns of Kievan Rus. The nomadic peoples of the steppe often attacked it. It was the capital of an independent principality from the middle of the 12th century, when the state of Kyiv broke up.",
+   "gobierno": "Batu’s Mongols crossed the Volga in 1237. Ryazan was the first Russian city they destroyed. The princes left the ruins and went to Pereyaslavl, some fifty kilometres away. They had to pay tribute to the Mongols, like the other Russian princes.",
+   "desenlace": "The principality lay between Moscow and the lands of the Tatars. The grand princes of Moscow conquered the neighbouring states one after another. Vasily III kept Ryazan in 1521. It was one of the last Russian principalities to lose its independence. Pereyaslavl took the name of Ryazan in 1778."
+  },
+  "evolucion": [
+   {
+    "anio": 1150,
+    "texto": "Riazán es hacia este año la capital de un principado independiente.",
+    "text": "Ryazan is around this year the capital of an independent principality."
+   },
+   {
+    "anio": 1237,
+    "texto": "Los mongoles destruyen Riazán, la primera ciudad rusa que conquistan.",
+    "text": "The Mongols destroy Ryazan, the first Russian city they conquer."
+   },
+   {
+    "anio": 1521,
+    "texto": "Basilio III de Moscú une el principado de Riazán a su Estado.",
+    "text": "Vasily III of Moscow joins the principality of Ryazan to his state."
+   },
+   {
+    "anio": 1778,
+    "texto": "La nueva capital, Pereyáslavl, recibe el nombre de Riazán.",
+    "text": "The new capital, Pereyaslavl, receives the name of Ryazan."
+   }
+  ]
+ },
+ "Principado de Smolensk": {
+  "conEnlace": [
+   "VYTAUTASLIT",
+   "NAPOLEON1"
+  ],
+  "resumen": "Principado del alto Dniéper, en el oeste de Rusia. Estaba en el camino que unía el mar Báltico con Constantinopla. Vivió su mejor momento en el siglo XII, con el príncipe Rostislav. Lituania, Rusia y Polonia lucharon después por la ciudad durante dos siglos y medio. Es rusa desde 1654.",
+  "summary": "A principality on the upper Dnieper, in western Russia. It lay on the route that joined the Baltic Sea to Constantinople. It enjoyed its finest moment in the 12th century, under Prince Rostislav. Lithuania, Russia and Poland later fought over the city for two and a half centuries. It has been Russian since 1654.",
+  "historia": {
+   "origen": "Smolensk era la ciudad de los krivichí, un pueblo eslavo, en el siglo IX. El príncipe Oleg de Kiev la ocupó en 882. Los comerciantes llevaban allí sus mercancías por tierra desde los ríos del Báltico hasta el Dniéper. Los príncipes de Kiev querían controlar aquel paso, porque era una llave del comercio.",
+   "gobierno": "Rostislav gobernó desde 1127 y convirtió Smolensk en una de las grandes ciudades rusas. La ciudad consiguió un obispo propio en 1137. El comercio con Occidente creció en el siglo XIII. Los mongoles obligaron a su príncipe a obedecerles.",
+   "desenlace": "Vitautas el Grande de Lituania se apoderó de Smolensk en 1395, y la ciudad fue lituana durante más de un siglo. Basilio III de Moscú la conquistó en 1514. Los polacos la ocuparon en 1611. El zar Alejo la recuperó en 1654. Napoleón venció cerca de sus murallas en agosto de 1812, y la ciudad ardió."
+  },
+  "history": {
+   "origen": "Smolensk was the city of the Krivichi, a Slavic people, in the 9th century. Prince Oleg of Kyiv occupied it in 882. Merchants carried their goods there overland from the Baltic rivers to the Dnieper. The princes of Kyiv wanted to control that passage, because it was a key to trade.",
+   "gobierno": "Rostislav ruled from 1127 and turned Smolensk into one of the great Russian cities. It obtained a bishop of its own in 1137. Trade with the West grew in the 13th century. The Mongols forced its prince to obey them.",
+   "desenlace": "Vytautas the Great of Lithuania seized Smolensk in 1395, and the city was Lithuanian for more than a century. Vasily III of Moscow conquered it in 1514. The Poles occupied it in 1611. Tsar Alexis recovered it in 1654. Napoleon won near its walls in August 1812, and the city burned."
+  },
+  "evolucion": [
+   {
+    "anio": 882,
+    "texto": "El príncipe Oleg ocupa Smolensk cuando avanza hacia Kiev.",
+    "text": "Prince Oleg occupies Smolensk as he advances towards Kyiv."
+   },
+   {
+    "anio": 1137,
+    "texto": "Smolensk recibe un obispo propio durante el gobierno de Rostislav.",
+    "text": "Smolensk receives a bishop of its own during the rule of Rostislav."
+   },
+   {
+    "anio": 1395,
+    "texto": "El gran duque Vitautas une Smolensk a las tierras de Lituania.",
+    "text": "Grand Duke Vytautas joins Smolensk to the lands of Lithuania."
+   },
+   {
+    "anio": 1514,
+    "texto": "Basilio III de Moscú conquista la ciudad a los lituanos.",
+    "text": "Vasily III of Moscow conquers the city from the Lithuanians."
+   },
+   {
+    "anio": 1611,
+    "texto": "Los polacos toman Smolensk durante las guerras civiles de Rusia.",
+    "text": "The Poles take Smolensk during Russia’s civil wars."
+   },
+   {
+    "anio": 1654,
+    "texto": "El zar Alejo de Rusia recupera Smolensk de forma definitiva.",
+    "text": "Tsar Alexis of Russia recovers Smolensk for good."
+   }
+  ]
+ },
+ "Principado de Chernígov": {
+  "resumen": "Principado del norte de Ucrania, a orillas del río Desná. Fue uno de los más importantes de la antigua Rus de Kiev en los siglos XI y XII. Los mongoles lo destruyeron en 1239. Lituania, Polonia y Rusia dominaron después la región, que forma hoy parte de Ucrania.",
+  "summary": "A principality in northern Ukraine, on the banks of the river Desna. It was one of the most important of the old Kievan Rus in the 11th and 12th centuries. The Mongols destroyed it in 1239. Lithuania, Poland and Russia later dominated the region, which is now part of Ukraine.",
+  "historia": {
+   "origen": "Chernígov es una de las ciudades más antiguas de los eslavos orientales. Aparece en los documentos en el año 907. Fue la capital de un gran principado desde el siglo XI. Tuvo príncipes propios cuando los hijos de Yaroslav el Sabio se repartieron el país.",
+   "gobierno": "Los príncipes de Chernígov pertenecían a la misma familia que los de Kiev. Allí se construyeron varias iglesias de piedra que todavía existen, como la catedral del Salvador, del siglo XI. El principado se dividió después en partes más pequeñas, y una de ellas fue Nóvgorod-Síverski.",
+   "desenlace": "Los mongoles tomaron la ciudad en 1239, un año antes que Kiev. Lituania ocupó la región en el siglo XIV. Iván III de Moscú se la quitó en 1503. Polonia la recibió en 1618, y volvió a Rusia en 1654 con el este de Ucrania. La ciudad levantó nuevas iglesias en el siglo XVII."
+  },
+  "history": {
+   "origen": "Chernihiv is one of the oldest cities of the East Slavs. It appears in documents in the year 907. It was the capital of a large principality from the 11th century. It had princes of its own when the sons of Yaroslav the Wise shared out the country.",
+   "gobierno": "The princes of Chernihiv belonged to the same family as those of Kyiv. Several stone churches that still exist were built there, such as the cathedral of the Saviour, from the 11th century. The principality was later divided into smaller parts, and one of them was Novhorod-Siverskyi.",
+   "desenlace": "The Mongols took the city in 1239, a year before Kyiv. Lithuania occupied the region in the 14th century. Ivan III of Moscow took it in 1503. Poland received it in 1618, and it returned to Russia in 1654 with the east of Ukraine. New churches were built in the city in the 17th century."
+  },
+  "evolucion": [
+   {
+    "anio": 907,
+    "texto": "Los documentos mencionan por primera vez la ciudad de Chernígov.",
+    "text": "Documents mention the city of Chernihiv for the first time."
+   },
+   {
+    "anio": 1239,
+    "texto": "Los mongoles conquistan Chernígov y destruyen gran parte de la ciudad.",
+    "text": "The Mongols conquer Chernihiv and destroy much of the city."
+   },
+   {
+    "anio": 1503,
+    "texto": "Iván III de Moscú quita la región de Chernígov a Lituania.",
+    "text": "Ivan III of Moscow takes the region of Chernihiv from Lithuania."
+   },
+   {
+    "anio": 1618,
+    "texto": "Rusia entrega Chernígov a Polonia después de perder una guerra.",
+    "text": "Russia hands Chernihiv to Poland after losing a war."
+   },
+   {
+    "anio": 1654,
+    "texto": "El zar recupera Chernígov cuando Ucrania se rebela contra Polonia.",
+    "text": "The tsar recovers Chernihiv when Ukraine rebels against Poland."
+   }
+  ]
+ },
+ "Imperio ruso": {
+  "conEnlace": [
+   "NAPOLEON1"
+  ],
+  "resumen": "Estado que Pedro el Grande creó a comienzos del siglo XVIII a partir del antiguo reino de Moscú. Fue uno de los países más grandes de la historia, desde Polonia hasta el océano Pacífico. Los zares gobernaron sin parlamento hasta 1905. La revolución de 1917 acabó con el imperio y con la familia Románov.",
+  "summary": "A state that Peter the Great created in the early 18th century out of the old kingdom of Moscow. It became one of the largest countries in history, from Poland to the Pacific Ocean. The tsars ruled without a parliament until 1905. The revolution of 1917 ended the empire and the Romanov family.",
+  "historia": {
+   "origen": "Los zares de Moscú habían conquistado el valle del Volga y casi toda Siberia. Los Románov reinaban desde 1613. Pedro I quiso convertir el país en una potencia europea. Fundó San Petersburgo en 1703 y venció a Suecia después de una guerra de veinte años. Rusia consiguió así las costas del Báltico en 1721.",
+   "gobierno": "Pedro creó un ejército moderno, un senado y las primeras escuelas laicas. Catalina II continuó su política desde 1762. Se repartió Polonia con Prusia y Austria, y conquistó Crimea y la costa del mar Negro. La vida de los campesinos empeoró, porque eran siervos y dependían de los nobles.",
+   "desenlace": "Alejandro I venció a Napoleón, que había invadido Rusia en 1812. El imperio ocupó después el Cáucaso y Asia Central. Alejandro II liberó a los siervos en 1861. Nicolás II, el último zar, tuvo que aceptar un parlamento después de la revuelta de 1905. La revolución de 1917 acabó con la monarquía."
+  },
+  "history": {
+   "origen": "The tsars of Moscow had conquered the Volga valley and almost all Siberia. The Romanovs had reigned since 1613. Peter I wanted to turn the country into a European power. He founded Saint Petersburg in 1703 and defeated Sweden after a war of twenty years. Russia thus obtained the shores of the Baltic in 1721.",
+   "gobierno": "Peter created a modern army, a senate and the first secular schools. Catherine II continued his policy from 1762. She shared out Poland with Prussia and Austria, and conquered Crimea and the Black Sea coast. Life grew worse for the peasants, who were serfs and depended on the nobles.",
+   "desenlace": "Alexander I defeated Napoleon, who had invaded Russia in 1812. The empire later occupied the Caucasus and Central Asia. Alexander II freed the serfs in 1861. Nicholas II, the last tsar, had to accept a parliament after the revolt of 1905. The revolution of 1917 ended the monarchy."
+  },
+  "evolucion": [
+   {
+    "anio": 1703,
+    "texto": "Pedro el Grande funda San Petersburgo, la nueva capital de Rusia.",
+    "text": "Peter the Great founds Saint Petersburg, the new capital of Russia."
+   },
+   {
+    "anio": 1721,
+    "texto": "Suecia reconoce su derrota y entrega a Rusia las costas del Báltico.",
+    "text": "Sweden acknowledges its defeat and hands Russia the shores of the Baltic."
+   },
+   {
+    "anio": 1783,
+    "texto": "Catalina II une al imperio la península de Crimea.",
+    "text": "Catherine II joins the peninsula of Crimea to the empire."
+   },
+   {
+    "anio": 1812,
+    "texto": "Napoleón entra en Moscú y pierde su ejército durante la retirada.",
+    "text": "Napoleon enters Moscow and loses his army during the retreat."
+   },
+   {
+    "anio": 1861,
+    "texto": "Alejandro II libera a los siervos, los campesinos sin libertad.",
+    "text": "Alexander II frees the serfs, the peasants without freedom."
+   },
+   {
+    "anio": 1917,
+    "texto": "La revolución acaba con el zar Nicolás II y con el imperio.",
+    "text": "The revolution ends Tsar Nicholas II and the empire."
+   }
+  ]
+ },
+ "Horda de Oro": {
+  "resumen": "Estado mongol que dominó las estepas de Rusia y de Asia Central desde el siglo XIII. Lo fundó Batu, nieto de Gengis Kan. Su capital, Sarái, estaba junto al bajo Volga. Los príncipes rusos le pagaron tributo durante más de dos siglos. Se rompió en varios kanatos en el siglo XV.",
+  "summary": "A Mongol state that dominated the steppes of Russia and Central Asia from the 13th century. It was founded by Batu, grandson of Genghis Khan. Its capital, Sarai, was beside the lower Volga. The Russian princes paid it tribute for more than two centuries. It broke up into several khanates in the 15th century.",
+  "historia": {
+   "origen": "Gengis Kan repartió su imperio entre los hijos. Batu, hijo de Jochi, recibió las tierras del oeste. Conquistó los principados rusos entre 1237 y 1240 y llevó sus ejércitos hasta Polonia y Hungría. Volvió después a las estepas del Volga y se quedó allí. Su Estado iba desde el Dniéper hasta el río Obi, en Siberia.",
+   "gobierno": "Los mongoles eran pocos, y la mayoría de los habitantes hablaban lenguas turcas. Los kanes adoptaron sus costumbres y se hicieron musulmanes. No ocuparon las ciudades rusas. Nombraban a los príncipes y les cobraban un tributo.",
+   "desenlace": "Las guerras entre los herederos debilitaron la Horda desde 1357. Demetrio Donskói de Moscú la venció en 1380. El kan Toktamish quemó Moscú dos años después, pero Tamerlán lo aplastó en 1395. Kazán y Crimea se separaron en el siglo XV. Iván III dejó de obedecer a la Horda en 1480."
+  },
+  "history": {
+   "origen": "Genghis Khan divided his empire among his sons. Batu, son of Jochi, received the lands of the west. He conquered the Russian principalities between 1237 and 1240 and led his armies into Poland and Hungary. He later returned to the steppes of the Volga and stayed there. His state went from the Dnieper to the river Ob, in Siberia.",
+   "gobierno": "The Mongols were few, and most of the inhabitants spoke Turkic languages. The khans ended up turning Turkic and became Muslims. They did not occupy the Russian cities. They appointed the princes and collected tribute from them.",
+   "desenlace": "Wars between the heirs weakened the Horde from 1357. Dmitry Donskoy of Moscow defeated it in 1380. Khan Tokhtamysh burned Moscow two years later, but Timur crushed him in 1395. Kazan and Crimea separated in the 15th century. Ivan III stopped obeying the Horde in 1480."
+  },
+  "evolucion": [
+   {
+    "anio": 1240,
+    "texto": "Batu, nieto de Gengis Kan, completa la conquista de la Rus.",
+    "text": "Batu, grandson of Genghis Khan, completes the conquest of the Rus."
+   },
+   {
+    "anio": 1380,
+    "texto": "Demetrio Donskói, príncipe de Moscú, vence a un ejército de la Horda.",
+    "text": "Dmitry Donskoy, prince of Moscow, defeats an army of the Horde."
+   },
+   {
+    "anio": 1382,
+    "texto": "El kan Toktamish toma la ciudad de Moscú y la quema.",
+    "text": "Khan Tokhtamysh takes the city of Moscow and burns it."
+   },
+   {
+    "anio": 1395,
+    "texto": "Tamerlán derrota a Toktamish, y la Horda no se recupera nunca.",
+    "text": "Timur defeats Tokhtamysh, and the Horde never recovers."
+   },
+   {
+    "anio": 1449,
+    "texto": "Crimea se separa de la Horda y forma un kanato independiente.",
+    "text": "Crimea separates from the Horde and forms an independent khanate."
+   },
+   {
+    "anio": 1480,
+    "texto": "Iván III de Moscú deja de reconocer el dominio de la Horda.",
+    "text": "Ivan III of Moscow stops recognising the rule of the Horde."
+   }
+  ]
+ },
+ "Ilkanato": {
+  "resumen": "Estado mongol de Persia y Mesopotamia, fundado por Hulagu, nieto de Gengis Kan. Los mongoles tomaron Bagdad en 1258 y acabaron con el califato. Los ilkanes se hicieron musulmanes, y la cultura persa floreció. Su rama principal se extinguió en 1335, y el país se dividió entre varios jefes.",
+  "summary": "A Mongol state in Persia and Mesopotamia, founded by Hulagu, grandson of Genghis Khan. The Mongols took Baghdad in 1258 and ended the caliphate. The Ilkhans became Muslims, and Persian culture flourished. Their main line died out in 1335, and the country was divided among several chiefs.",
+  "historia": {
+   "origen": "El gran kan Möngke envió a su hermano Hulagu a conquistar Oriente Próximo. Hulagu entró en Persia en 1256. Tomó Bagdad en 1258 y acabó con el califato de los abasíes, que tenía cinco siglos. Los mamelucos de Egipto detuvieron a los mongoles en Siria en 1260. Recibió el título de ilkán, que significa kan de una provincia.",
+   "gobierno": "Los ilkanes gobernaron Persia, Mesopotamia, una parte de Anatolia y el Cáucaso. Reconocían como superior al gran kan, que vivía en Mongolia y después en China. Mahmud Gazán gobernó desde 1295. Dejó el budismo y se hizo musulmán. Hizo muchas reformas, y el país vivió su mejor época.",
+   "desenlace": "El último gran ilkán, Abu Said, murió sin heredero en 1335. Varios parientes se disputaron el poder. Los gobernantes de otras ramas conservaron el título hasta 1353. Persia quedó dividida hasta que Tamerlán la conquistó a finales del mismo siglo."
+  },
+  "history": {
+   "origen": "Great Khan Möngke sent his brother Hulagu to conquer the Near East. Hulagu entered Persia in 1256. He took Baghdad in 1258 and ended the Abbasid caliphate, which was five centuries old. The Mamluks of Egypt stopped the Mongols in Syria in 1260. He received the title of Ilkhan, which means khan of a province.",
+   "gobierno": "The Ilkhans ruled Persia, Mesopotamia, a part of Anatolia and the Caucasus. They recognised as their superior the great khan, who lived in Mongolia and later in China. Mahmud Ghazan ruled from 1295. He left Buddhism and became a Muslim. He carried out many reforms, and the country enjoyed its finest period.",
+   "desenlace": "The last great Ilkhan, Abu Said, died without an heir in 1335. Several relatives disputed power. Rulers from side branches kept the title until about 1353. Persia was divided until Timur conquered it at the end of the same century."
+  },
+  "evolucion": [
+   {
+    "anio": 1256,
+    "texto": "Hulagu, nieto de Gengis Kan, entra en Persia y funda allí su Estado.",
+    "text": "Hulagu, grandson of Genghis Khan, enters Persia and founds his state there."
+   },
+   {
+    "anio": 1258,
+    "texto": "Los mongoles conquistan Bagdad y acaban con el califato abasí.",
+    "text": "The Mongols conquer Baghdad and end the Abbasid caliphate."
+   },
+   {
+    "anio": 1260,
+    "texto": "Los mamelucos de Egipto detienen a los mongoles en Siria.",
+    "text": "The Mamluks of Egypt stop the Mongols in Syria."
+   },
+   {
+    "anio": 1295,
+    "texto": "Mahmud Gazán llega al poder, se hace musulmán y reforma el país.",
+    "text": "Mahmud Ghazan comes to power, becomes a Muslim and reforms the country."
+   },
+   {
+    "anio": 1335,
+    "texto": "Muere sin heredero Abu Said, y el Ilkanato se deshace.",
+    "text": "Abu Said dies without an heir, and the Ilkhanate falls apart."
+   }
+  ]
+ },
+ "Imperio mongol": {
+  "resumen": "Uno de los imperios más grandes de la historia. Gengis Kan lo fundó en 1206 con las tribus nómadas de Mongolia. Sus nietos gobernaron desde China hasta Persia y Rusia, y sus ejércitos llegaron a Polonia y Hungría. El imperio se dividió en cuatro grandes Estados a finales del siglo XIII.",
+  "summary": "One of the largest empires in history. Genghis Khan founded it in 1206 with the nomadic tribes of Mongolia. His grandsons ruled from China to Persia and Russia, and his armies reached Poland and Hungary. The empire was divided into four great states at the end of the 13th century.",
+  "historia": {
+   "origen": "Los mongoles eran pastores nómadas que peleaban entre ellos. Gengis Kan venció a las tribus rivales, y una gran asamblea lo reconoció como jefe en 1206. Conquistó el norte de China y después los países musulmanes de Asia Central. Murió en 1227, cuando su imperio llegaba ya hasta Persia.",
+   "gobierno": "Su hijo Ögodei terminó la conquista del norte de China. Batu, otro miembro de la familia, sometió las tierras rusas y derrotó a polacos y húngaros en 1241. Los mongoles se retiraron al saber que Ögodei había muerto. Möngke y Kublai, nietos de Gengis, llevaron el imperio a su mayor poder.",
+   "desenlace": "Kublai conquistó toda China y se instaló en Pekín, donde el veneciano Marco Polo conoció su corte. Los parientes de Persia, Rusia y Asia Central gobernaban ya por su cuenta. Los chinos expulsaron a los mongoles en 1368. Los otros Estados se deshicieron también durante los siglos XIV y XV."
+  },
+  "history": {
+   "origen": "The Mongols were nomadic herders who fought among themselves. Genghis Khan defeated the rival tribes, and a great assembly recognised him as leader in 1206. He conquered the north of China and later the Muslim countries of Central Asia. He died in 1227, when his empire already reached Persia.",
+   "gobierno": "His son Ögedei completed the conquest of northern China. Batu, another member of the family, subdued the Russian lands and defeated the Poles and Hungarians in 1241. The Mongols withdrew on learning that Ögedei had died. Möngke and Kublai, grandsons of Genghis, took the empire to its greatest power.",
+   "desenlace": "Kublai conquered all China and settled in Beijing, where the Venetian Marco Polo came to know his court. His relatives in Persia, Russia and Central Asia already ruled on their own. The Chinese expelled the Mongols in 1368. The other states also fell apart during the 14th and 15th centuries."
+  },
+  "evolucion": [
+   {
+    "anio": 1206,
+    "texto": "Las tribus de Mongolia eligen a Gengis Kan como jefe de todas.",
+    "text": "The tribes of Mongolia choose Genghis Khan as leader of them all."
+   },
+   {
+    "anio": 1227,
+    "texto": "Muere Gengis Kan, dueño de un imperio que va de China a Persia.",
+    "text": "Genghis Khan dies, master of an empire that goes from China to Persia."
+   },
+   {
+    "anio": 1241,
+    "texto": "Los mongoles vencen a los polacos en Legnica y a los húngaros en Mohi.",
+    "text": "The Mongols defeat the Poles at Legnica and the Hungarians at Mohi."
+   },
+   {
+    "anio": 1258,
+    "texto": "Hulagu conquista Bagdad y destruye el califato de los abasíes.",
+    "text": "Hulagu conquers Baghdad and destroys the Abbasid caliphate."
+   },
+   {
+    "anio": 1279,
+    "texto": "Kublai Kan termina la conquista del sur de China.",
+    "text": "Kublai Khan completes the conquest of southern China."
+   },
+   {
+    "anio": 1368,
+    "texto": "Los chinos expulsan a los mongoles y recuperan su país.",
+    "text": "The Chinese expel the Mongols and recover their country."
+   }
+  ]
+ },
+ "Imperio timúrida": {
+  "resumen": "Imperio de Asia Central y Persia, creado por el conquistador Tamerlán en el siglo XIV. Su capital era Samarcanda. Tamerlán venció a la Horda de Oro y a los otomanos, y arrasó muchas tierras. Las cortes de sus descendientes brillaron por el arte y la cultura. Uno de ellos, Babur, fundó un nuevo imperio en la India.",
+  "summary": "An empire in Central Asia and Persia, created by the conqueror Timur in the 14th century. Its capital was Samarkand. Timur defeated the Golden Horde and the Ottomans, and laid waste to many lands. His descendants’ courts shone in art and culture. One of them, Babur, founded a new empire in India.",
+  "historia": {
+   "origen": "Tamerlán nació en 1336 cerca de Samarcanda, en una tribu mongola que hablaba turco. Era cojo, y de ahí viene su nombre, «Timur el Cojo». Se apoderó de Samarcanda en 1370. Decía descender de Gengis Kan y quería rehacer el Imperio mongol.",
+   "gobierno": "Sus ejércitos conquistaron Persia, Mesopotamia y el Cáucaso. Arruinaron la Horda de Oro en 1395. Tamerlán venció al sultán otomano Bayaceto I en Ankara en 1402 y lo hizo prisionero. Aquella derrota dio a Constantinopla cincuenta años más de vida. Murió en 1405, durante su última campaña.",
+   "desenlace": "Su hijo Shah Rukh gobernó casi todo el imperio hasta 1447, en su época de mayor esplendor. Los herederos pelearon después entre ellos. Los uzbekos conquistaron Asia Central hacia 1500, y los safávidas Persia. El príncipe Babur huyó a la India y fundó allí el imperio de los mogoles."
+  },
+  "history": {
+   "origen": "Timur was born in 1336 near Samarkand, in a Mongol tribe that spoke Turkic. He was lame, and that is where his name comes from, “Timur the Lame”. He seized Samarkand in 1370. He claimed to descend from Genghis Khan and wanted to rebuild the Mongol Empire.",
+   "gobierno": "His armies conquered Persia, Mesopotamia and the Caucasus. They ruined the Golden Horde in 1395. Timur defeated the Ottoman Sultan Bayezid I at Ankara in 1402 and took him prisoner. That defeat gave Constantinople fifty more years of life. He died in 1405, during his last campaign.",
+   "desenlace": "His son Shah Rukh ruled almost the whole empire until 1447, in its period of greatest brilliance. The heirs then fought among themselves. The Uzbeks conquered Central Asia around 1500, and the Safavids Persia. Prince Babur fled to India and founded the Mughal empire there."
+  },
+  "evolucion": [
+   {
+    "anio": 1370,
+    "texto": "Tamerlán se apodera de Samarcanda y la convierte en su capital.",
+    "text": "Timur seizes Samarkand and turns it into his capital."
+   },
+   {
+    "anio": 1395,
+    "texto": "Tamerlán destruye el poder de la Horda de Oro en las estepas.",
+    "text": "Timur destroys the power of the Golden Horde on the steppes."
+   },
+   {
+    "anio": 1402,
+    "texto": "Tamerlán vence al sultán otomano Bayaceto I en Ankara.",
+    "text": "Timur defeats the Ottoman Sultan Bayezid I at Ankara."
+   },
+   {
+    "anio": 1405,
+    "texto": "Muere Tamerlán, y sus familiares se reparten las tierras del imperio.",
+    "text": "Timur dies, and his family shares out the lands."
+   },
+   {
+    "anio": 1447,
+    "texto": "Muere Shah Rukh, y empiezan las guerras entre los herederos.",
+    "text": "Shah Rukh dies, and the wars between the heirs begin."
+   }
+  ]
+ },
+ "Kanato de Crimea": {
+  "resumen": "Estado de los tártaros en la península de Crimea y las estepas del norte del mar Negro. Nació en el siglo XV, cuando se rompió la Horda de Oro. Lo gobernó la familia Giray, bajo la protección del sultán otomano. Sus jinetes saqueaban los países vecinos. Rusia lo conquistó en 1783.",
+  "summary": "A Tatar state in the Crimean peninsula and the steppes north of the Black Sea. It was born in the 15th century, when the Golden Horde broke up. The Giray family ruled it, under the protection of the Ottoman sultan. Its horsemen raided the neighbouring countries. Russia conquered it in 1783.",
+  "historia": {
+   "origen": "Los mongoles conquistaron Crimea en 1239 y la unieron a la Horda de Oro. Venecia y Génova tenían colonias comerciales en la costa. La Horda se debilitó en el siglo XV, y los tártaros de la península formaron un Estado independiente en 1449. Su capital fue Bajchisarái, en el interior.",
+   "gobierno": "Los otomanos ocuparon en 1475 las ciudades de la costa sur. El kan reconoció al sultán como señor, pero siguió gobernando el interior. Los tártaros de Crimea se unieron a los de Kazán y asediaron Moscú en 1521, sin conquistarla. También hacían expediciones de saqueo en los países vecinos.",
+   "desenlace": "Rusia quería llegar al mar Negro y miraba hacia Crimea desde comienzos del siglo XVIII. La guerra de 1768 a 1774 terminó con la derrota de los otomanos. El kanato dejó de depender del sultán. Aquella independencia duró muy poco, porque Catalina II unió la península a Rusia en 1783."
+  },
+  "history": {
+   "origen": "The Mongols conquered Crimea in 1239 and joined it to the Golden Horde. Venice and Genoa had trading colonies on the coast. The Horde weakened in the 15th century, and the Tatars of the peninsula formed an independent state in 1449. Its capital was Bakhchysarai, in the interior.",
+   "gobierno": "The Ottomans occupied the towns of the south coast in 1475. The khan recognised the sultan as overlord, but went on ruling the interior. The Tatars of Crimea joined those of Kazan and besieged Moscow in 1521, without conquering it. They also made plundering expeditions into the neighbouring countries.",
+   "desenlace": "Russia wanted to reach the Black Sea and looked towards Crimea from the beginning of the 18th century. The war of 1768 to 1774 ended with the defeat of the Ottomans. The khanate no longer depended on the sultan. That independence lasted very little, because Catherine II joined the peninsula to Russia in 1783."
+  },
+  "evolucion": [
+   {
+    "anio": 1239,
+    "texto": "Los mongoles conquistan Crimea y la unen a la Horda de Oro.",
+    "text": "The Mongols conquer Crimea and join it to the Golden Horde."
+   },
+   {
+    "anio": 1449,
+    "texto": "Los tártaros de Crimea se separan de la Horda y crean su kanato.",
+    "text": "The Tatars of Crimea separate from the Horde and create their khanate."
+   },
+   {
+    "anio": 1475,
+    "texto": "Los otomanos ocupan la costa sur, y el kan reconoce al sultán.",
+    "text": "The Ottomans occupy the south coast, and the khan recognises the sultan."
+   },
+   {
+    "anio": 1521,
+    "texto": "Los tártaros de Crimea y de Kazán asedian Moscú sin conquistarla.",
+    "text": "The Tatars of Crimea and Kazan besiege Moscow without conquering it."
+   },
+   {
+    "anio": 1774,
+    "texto": "Los otomanos pierden la guerra con Rusia y renuncian a Crimea.",
+    "text": "The Ottomans lose the war with Russia and give up Crimea."
+   },
+   {
+    "anio": 1783,
+    "texto": "Catalina II une Crimea a Rusia y acaba con el kanato.",
+    "text": "Catherine II joins Crimea to Russia and ends the khanate."
+   }
+  ]
+ },
+ "Kanato de Kazán": {
+  "resumen": "Estado tártaro del Volga medio, con capital en Kazán. Nació en la primera mitad del siglo XV, cuando se rompió la Horda de Oro. Estaba en el cruce de los caminos que unían Rusia con Siberia, Persia y Asia Central. Peleó durante un siglo con Moscú, hasta que Iván el Terrible lo conquistó en 1552.",
+  "summary": "A Tatar state on the middle Volga, with its capital in Kazan. It was born in the first half of the 15th century, when the Golden Horde broke up. It lay at the crossing of the routes that joined Russia to Siberia, Persia and Central Asia. It fought Moscow for a century, until Ivan the Terrible conquered it in 1552.",
+  "historia": {
+   "origen": "La Horda de Oro perdió su fuerza después de las guerras del siglo XIV. Los tártaros del Volga medio formaron un Estado propio en 1437. Kazán controlaba el gran río y los caminos del comercio. Una parte de su riqueza venía de la venta de esclavos, capturados en las tierras vecinas.",
+   "gobierno": "Los kanes atacaban con frecuencia las tierras rusas. Iván III de Moscú respondió y tomó la ciudad en 1487. Los kanes tuvieron que obedecerle. Kazán buscó entonces la ayuda de los tártaros de Crimea. Sahib Giray, de la familia de Crimea, ocupó el trono en 1521 y asedió Moscú sin éxito.",
+   "desenlace": "El kanato se puso bajo la protección del sultán otomano en 1524. Iván IV el Terrible decidió acabar con aquella amenaza. Dirigió varias campañas desde 1545 y conquistó Kazán en 1552. El valle del Volga quedó abierto a los rusos, que llegaron a Astracán cuatro años después."
+  },
+  "history": {
+   "origen": "The Golden Horde lost its strength after the wars of the 14th century. The Tatars of the middle Volga formed a state of their own in 1437. Kazan controlled the great river and the trade routes. A part of its wealth came from the sale of slaves, captured in the neighbouring lands.",
+   "gobierno": "The khans often attacked the Russian lands. Ivan III of Moscow responded and took the city in 1487. The khans had to obey him. Kazan then sought the help of the Tatars of Crimea. Sahib Giray, of the Crimean family, took the throne in 1521 and besieged Moscow without success.",
+   "desenlace": "The khanate placed itself under the protection of the Ottoman sultan in 1524. Ivan IV the Terrible decided to end that threat. He led several campaigns from 1545 and conquered Kazan in 1552. The Volga valley lay open to the Russians, who reached Astrakhan four years later."
+  },
+  "evolucion": [
+   {
+    "anio": 1437,
+    "texto": "Los tártaros del Volga medio se separan de la Horda de Oro y crean su Estado.",
+    "text": "The Tatars of the middle Volga separate from the Golden Horde and create their state."
+   },
+   {
+    "anio": 1487,
+    "texto": "Iván III de Moscú toma Kazán, y los kanes tienen que obedecerle.",
+    "text": "Ivan III of Moscow takes Kazan, and the khans have to obey him."
+   },
+   {
+    "anio": 1521,
+    "texto": "Sahib Giray, de la familia de Crimea, sube al trono de Kazán.",
+    "text": "Sahib Giray, of the Crimean family, takes the throne of Kazan."
+   },
+   {
+    "anio": 1524,
+    "texto": "Kazán se pone bajo la protección del Imperio otomano.",
+    "text": "Kazan places itself under the protection of the Ottoman Empire."
+   },
+   {
+    "anio": 1552,
+    "texto": "Iván el Terrible conquista Kazán y une el kanato a Rusia.",
+    "text": "Ivan the Terrible conquers Kazan and joins the khanate to Russia."
+   }
+  ]
+ },
+ "Kanato de Astracán": {
+  "resumen": "Pequeño Estado tártaro en la desembocadura del Volga, junto al mar Caspio. Fue uno de los herederos de la Horda de Oro. Su posición en el gran río favorecía el comercio con Asia Central. Los kanes de Crimea lo dominaron varias veces. Rusia lo conquistó en 1556 y llegó así al Caspio.",
+  "summary": "A small Tatar state at the mouth of the Volga, beside the Caspian Sea. It was one of the heirs of the Golden Horde. Its position on the great river favoured trade with Central Asia. The khans of Crimea dominated it several times. Russia conquered it in 1556 and so reached the Caspian.",
+  "historia": {
+   "origen": "Astracán nació como una fortaleza en el delta del Volga. La Horda de Oro se rompió en varios Estados durante el siglo XV. La ciudad fue la capital de uno de ellos desde 1459. Estaba entonces en la orilla derecha del río, unos diez kilómetros al norte de la ciudad actual.",
+   "gobierno": "El kanato era pequeño y estaba rodeado de vecinos más fuertes. Fue uno de los cuatro Estados tártaros que se repartieron la herencia de la Horda, con Kazán, Crimea y Siberia. Tuvo el mismo kan que Crimea en 1523 y entre 1533 y 1547. La ciudad controlaba la salida del Volga al mar Caspio.",
+   "desenlace": "Iván el Terrible conquistó Kazán en 1552 y siguió bajando por el Volga. Astracán pasó a Rusia en 1556. El río entero quedó en manos del zar. La ciudad se trasladó a su lugar actual, y se construyó allí una fortaleza. Creció mucho gracias al comercio con Asia Central."
+  },
+  "history": {
+   "origen": "Astrakhan was born as a fortress in the Volga delta. The Golden Horde broke up into several states during the 15th century. The city was the capital of one of them from 1459. It was then on the right bank of the river, about ten kilometres north of the present city.",
+   "gobierno": "The khanate was small and surrounded by stronger neighbours. It was one of the four Tatar states that shared the inheritance of the Horde, with Kazan, Crimea and Siberia. It had the same khan as Crimea in 1523 and between 1533 and 1547. The city controlled the way from the Volga to the Caspian Sea.",
+   "desenlace": "Ivan the Terrible conquered Kazan in 1552 and went on down the Volga. Astrakhan passed to Russia in 1556. The whole river was in the hands of the tsar. The city moved to its present site, and a fortress was built there. It grew a great deal thanks to trade with Central Asia."
+  },
+  "evolucion": [
+   {
+    "anio": 1459,
+    "texto": "Astracán es la capital de un kanato separado de la Horda de Oro.",
+    "text": "Astrakhan is the capital of a khanate separate from the Golden Horde."
+   },
+   {
+    "anio": 1523,
+    "texto": "El kan de Crimea gobierna también el kanato de Astracán.",
+    "text": "The khan of Crimea also rules the khanate of Astrakhan."
+   },
+   {
+    "anio": 1533,
+    "texto": "Astracán vuelve a tener el mismo kan que Crimea, hasta 1547.",
+    "text": "Astrakhan again has the same khan as Crimea, until 1547."
+   },
+   {
+    "anio": 1556,
+    "texto": "Iván el Terrible conquista Astracán, y Rusia llega al mar Caspio.",
+    "text": "Ivan the Terrible conquers Astrakhan, and Russia reaches the Caspian Sea."
+   }
+  ]
+ },
+ "Provincias Unidas": {
+  "conEnlace": [
+   "FEL2ESP",
+   "LUIS14FRA",
+   "WILLIAM3ORANGE"
+  ],
+  "resumen": "República formada por las siete provincias del norte de los Países Bajos que se rebelaron contra España. Fue en el siglo XVII una gran potencia del mar y del comercio, con su centro en Holanda. Resistió a Felipe II, a Inglaterra y a Luis XIV. Los franceses acabaron con ella en 1795.",
+  "summary": "A republic formed by the seven northern provinces of the Low Countries that rebelled against Spain. In the 17th century it was a great power of the sea and of trade, with its centre in Holland. It resisted Philip II, England and Louis XIV. The French ended it in 1795.",
+  "historia": {
+   "origen": "Los Países Bajos se rebelaron contra Felipe II de España por los impuestos y por la persecución de los protestantes. Las provincias del norte firmaron la Unión de Utrecht en 1579 y rechazaron al rey en 1581. Guillermo de Orange, su jefe, murió asesinado en 1584. Las provincias siguieron luchando y se gobernaron como una república.",
+   "gobierno": "Cada provincia tenía su asamblea, y sus delegados se reunían en los Estados Generales. Los príncipes de Orange mandaban el ejército con el título de estatúder. Mauricio de Nassau echó a los españoles del norte. España firmó una tregua en 1609 y reconoció la independencia en 1648, en la paz de Münster.",
+   "desenlace": "Juan de Witt dirigió la república desde 1653 y dejó a los Orange fuera del gobierno. Luis XIV invadió el país en 1672. Guillermo III de Orange lo salvó, y fue también rey de Inglaterra desde 1689. La república perdió poder en el siglo XVIII. Las tropas francesas la convirtieron en la República Bátava en 1795."
+  },
+  "history": {
+   "origen": "The Low Countries rebelled against Philip II of Spain over taxes and over the persecution of the Protestants. The northern provinces signed the Union of Utrecht in 1579 and rejected the king in 1581. William of Orange, their leader, was murdered in 1584. The provinces fought on and governed themselves as a republic.",
+   "gobierno": "Each province had its own assembly, and its delegates met in the States General. The princes of Orange commanded the army with the title of stadtholder. Maurice of Nassau drove the Spanish from the north. Spain signed a truce in 1609 and recognised independence in 1648, in the peace of Münster.",
+   "desenlace": "Johan de Witt led the republic from 1653 and kept the Oranges out of government. Louis XIV invaded the country in 1672. William III of Orange saved it, and was also king of England from 1689. The republic lost power in the 18th century. French troops turned it into the Batavian Republic in 1795."
+  },
+  "evolucion": [
+   {
+    "anio": 1579,
+    "texto": "Las provincias del norte forman una alianza, la Unión de Utrecht.",
+    "text": "The northern provinces form an alliance, the Union of Utrecht."
+   },
+   {
+    "anio": 1581,
+    "texto": "Los Estados Generales dejan de reconocer a Felipe II como señor.",
+    "text": "The States General stop recognising Philip II as their lord."
+   },
+   {
+    "anio": 1609,
+    "texto": "España y la república firman una tregua que dura doce años.",
+    "text": "Spain and the republic sign a truce that lasts twelve years."
+   },
+   {
+    "anio": 1648,
+    "texto": "España reconoce la independencia de las provincias en Münster.",
+    "text": "Spain recognises the independence of the provinces at Münster."
+   },
+   {
+    "anio": 1672,
+    "texto": "Luis XIV invade el país, y Guillermo III de Orange lo defiende.",
+    "text": "Louis XIV invades the country, and William III of Orange defends it."
+   },
+   {
+    "anio": 1795,
+    "texto": "Las tropas francesas ocupan el país y nace la República Bátava.",
+    "text": "French troops occupy the country and the Batavian Republic is born."
+   }
+  ],
+  "sinEnlace": [
+   "Orange"
+  ]
+ },
+ "Confederación Suiza": {
+  "conEnlace": [
+   "ROD1HAB",
+   "CAR1BORG",
+   "NAPOLEON1"
+  ],
+  "resumen": "Alianza de cantones de los Alpes que nació en 1291 y dio origen a la Suiza actual. Los campesinos y las ciudades se unieron contra los Habsburgo. Sus soldados tuvieron fama en toda Europa a finales del siglo XV. Reunió trece cantones hasta 1798. Es neutral por acuerdo de las potencias desde 1815.",
+  "summary": "An alliance of Alpine cantons that was born in 1291 and gave rise to present-day Switzerland. Its peasants and towns united against the Habsburgs. Its soldiers were famous throughout Europe at the end of the 15th century. It brought together thirteen cantons until 1798. It has been neutral by agreement of the powers since 1815.",
+  "historia": {
+   "origen": "Tres valles de los Alpes, Uri, Schwyz y Unterwalden, renovaron una alianza en 1291, al morir Rodolfo I de Habsburgo. Vencieron a los Habsburgo en Morgarten en 1315. Lucerna, Zúrich, Glaris, Zug y Berna se unieron a ellos antes de 1353. Las victorias de Sempach y Näfels aseguraron la alianza.",
+   "gobierno": "Cada cantón se gobernaba por su cuenta, y una asamblea común trataba los asuntos de defensa. Los suizos derrotaron a Carlos el Temerario de Borgoña y quedaron libres del Imperio en la práctica después de la guerra de 1499. Trece cantones formaban la alianza en 1513. Muchos suizos servían como soldados a sueldo en otros países.",
+   "desenlace": "La Reforma de Zwinglio dividió a los cantones en católicos y protestantes, que lucharon en Kappel en 1531. Europa reconoció la independencia suiza en 1648. Los franceses invadieron el país en 1798 y crearon la República Helvética. Napoleón devolvió la autonomía a los cantones en 1803. Una breve guerra civil llevó a la constitución de 1848."
+  },
+  "history": {
+   "origen": "Three Alpine valleys, Uri, Schwyz and Unterwalden, renewed an alliance in 1291, on the death of Rudolf I of Habsburg. They defeated the Habsburgs at Morgarten in 1315. Lucerne, Zurich, Glarus, Zug and Bern had joined them by 1353. The victories of Sempach and Näfels secured the alliance.",
+   "gobierno": "Each canton governed itself, and a common assembly dealt with matters of defence. The Swiss defeated Charles the Bold of Burgundy and were free of the Empire in practice after the war of 1499. Thirteen cantons formed the alliance in 1513. Many Swiss served as paid soldiers in other countries.",
+   "desenlace": "Zwingli’s Reformation divided the cantons into Catholics and Protestants, who fought at Kappel in 1531. Europe recognised Swiss independence in 1648. The French invaded the country in 1798 and created the Helvetic Republic. Napoleon gave the cantons back their autonomy in 1803. A brief civil war led to the constitution of 1848."
+  },
+  "evolucion": [
+   {
+    "anio": 1291,
+    "texto": "Los valles de Uri, Schwyz y Unterwalden renuevan su alianza para siempre.",
+    "text": "The valleys of Uri, Schwyz and Unterwalden renew their alliance for ever."
+   },
+   {
+    "anio": 1315,
+    "texto": "Los campesinos suizos vencen a los Habsburgo en Morgarten.",
+    "text": "The Swiss peasants defeat the Habsburgs at Morgarten."
+   },
+   {
+    "anio": 1386,
+    "texto": "Los suizos vencen en Sempach a un ejército de los Habsburgo.",
+    "text": "The Swiss defeat a Habsburg army at Sempach."
+   },
+   {
+    "anio": 1499,
+    "texto": "La paz de Basilea libera a los suizos del dominio del Imperio.",
+    "text": "The Peace of Basel frees the Swiss from the rule of the Empire."
+   },
+   {
+    "anio": 1648,
+    "texto": "La paz de Westfalia reconoce la independencia de Suiza.",
+    "text": "The Peace of Westphalia recognises the independence of Switzerland."
+   },
+   {
+    "anio": 1798,
+    "texto": "Los franceses invaden el país y crean la República Helvética.",
+    "text": "The French invade the country and create the Helvetic Republic."
+   },
+   {
+    "anio": 1815,
+    "texto": "El Congreso de Viena reconoce una Suiza neutral de 22 cantones.",
+    "text": "The Congress of Vienna recognises a neutral Switzerland of 22 cantons."
+   }
+  ]
+ },
+ "Sultanato ayubí": {
+  "conEnlace": [
+   "SALADIN"
+  ],
+  "resumen": "Estado musulmán que fundó Saladino en Egipto y Siria en el siglo XII. Su familia era de origen kurdo. Saladino recuperó Jerusalén, que estaba en manos de los cruzados. Sus herederos se repartieron las tierras y gobernaron hasta 1250, cuando los mamelucos, soldados esclavos, tomaron el poder en Egipto.",
+  "summary": "A Muslim state that Saladin founded in Egypt and Syria in the 12th century. His family was of Kurdish origin. Saladin recovered Jerusalem, which was in the hands of the Crusaders. His heirs shared out the lands and ruled until 1250, when the Mamluks, slave soldiers, took power in Egypt.",
+  "historia": {
+   "origen": "Los califas fatimíes gobernaban Egipto en el siglo XII, pero habían perdido casi todo su poder. Saladino era un jefe militar kurdo. Apartó del trono al último califa fatimí en 1171 y se quedó con el país. Se apoderó después de Siria y del norte de Mesopotamia.",
+   "gobierno": "Saladino venció a los cruzados en Hattin en 1187 y entró en Jerusalén. Su Estado se dividió cuando murió, en 1193. Su hermano Al-Adil volvió a unirlo unos años más tarde. Cada miembro de la familia gobernaba una provincia, y el sultán de Egipto era el más poderoso.",
+   "desenlace": "Al-Kamil, hijo de Al-Adil, fue el último sultán fuerte. El Estado entró en crisis cuando murió, en 1238. Los soldados mamelucos mataron al sultán Turan Shah en 1250 y se quedaron con Egipto. Los mamelucos y los mongoles se repartieron las ciudades de Siria en 1260. Una rama de la familia gobernó Hama hasta el siglo XIV."
+  },
+  "history": {
+   "origen": "The Fatimid caliphs ruled Egypt in the 12th century, but they had lost almost all their power. Saladin was a Kurdish military leader. He removed the last Fatimid caliph from the throne in 1171 and kept the country. He later seized Syria and the north of Mesopotamia.",
+   "gobierno": "Saladin defeated the Crusaders at Hattin in 1187 and entered Jerusalem. His state was divided when he died, in 1193. His brother Al-Adil united it again a few years later. Each member of the family ruled a province, and the sultan of Egypt was the most powerful.",
+   "desenlace": "Al-Kamil, son of Al-Adil, was the last strong sultan. The state entered a crisis when he died, in 1238. The Mamluk soldiers killed Sultan Turan Shah in 1250 and kept Egypt. The Mamluks and the Mongols shared out the cities of Syria in 1260. A branch of the family ruled Hama until the 14th century."
+  },
+  "evolucion": [
+   {
+    "anio": 1171,
+    "texto": "Saladino aparta del trono al último califa fatimí y se queda con Egipto.",
+    "text": "Saladin removes the last Fatimid caliph from the throne and keeps Egypt."
+   },
+   {
+    "anio": 1187,
+    "texto": "Saladino vence a los cruzados en Hattin y recupera Jerusalén.",
+    "text": "Saladin defeats the Crusaders at Hattin and recovers Jerusalem."
+   },
+   {
+    "anio": 1193,
+    "texto": "Muere Saladino, y su familia se reparte las provincias.",
+    "text": "Saladin dies, and his family shares out the provinces."
+   },
+   {
+    "anio": 1238,
+    "texto": "Muere el sultán Al-Kamil, y el Estado ayubí entra en crisis.",
+    "text": "Sultan Al-Kamil dies, and the Ayyubid state enters a crisis."
+   },
+   {
+    "anio": 1250,
+    "texto": "Los mamelucos matan al último sultán y gobiernan Egipto.",
+    "text": "The Mamluks kill the last sultan and rule Egypt."
+   }
+  ]
+ },
+ "Sultanato de Rum": {
+  "resumen": "Estado de los turcos selyúcidas en Anatolia, con capital en Konya. «Rum» quiere decir Roma, porque aquellas tierras habían sido del Imperio bizantino. Llevó a los turcos y el islam al centro de la península. Quedó sometido a los mongoles en el siglo XIII y desapareció hacia 1307.",
+  "summary": "A state of the Seljuk Turks in Anatolia, with its capital in Konya. “Rum” means Rome, because those lands had belonged to the Byzantine Empire. It brought the Turkic peoples and Islam to the centre of the peninsula. It fell under the Mongols in the 13th century and disappeared around 1307.",
+  "historia": {
+   "origen": "Los selyúcidas eran turcos de Asia Central convertidos al islam. Su sultán Alp Arslan venció al emperador bizantino en Manzikert en 1071. Aquella batalla abrió Anatolia a los turcos. Solimán, de la misma familia, fundó allí un Estado hacia 1076 y puso su capital en Nicea.",
+   "gobierno": "La capital se trasladó a Konya en 1097, durante la primera cruzada. Kilij Arslan I, hijo de Solimán, gobernaba entonces. El sultanato se mantuvo cuando desaparecieron los otros Estados selyúcidas. Los sultanes levantaron muchos monumentos. La cultura persa y la árabe brillaron en la corte.",
+   "desenlace": "Los mongoles dominaron Anatolia desde mediados del siglo XIII. Los sultanes conservaron el título, pero obedecían a los ilkanes de Persia. El Estado se acabó hacia 1307. El país se dividió en muchos principados turcos. Uno de ellos, el de los otomanos, acabó dominando toda la región."
+  },
+  "history": {
+   "origen": "The Seljuks were Turks from Central Asia converted to Islam. Their sultan Alp Arslan defeated the Byzantine emperor at Manzikert in 1071. That battle opened Anatolia to the Turks. Suleiman, of the same family, founded a state there around 1076 and placed his capital in Nicaea.",
+   "gobierno": "The capital moved to Konya in 1097, during the First Crusade. Kilij Arslan I, son of Suleiman, ruled at the time. The sultanate lasted after the other Seljuk states had disappeared. The sultans put up many monuments. Persian and Arabic culture shone at court.",
+   "desenlace": "The Mongols dominated Anatolia from the middle of the 13th century. The sultans kept the title, but obeyed the Ilkhans of Persia. The state came to an end around 1307. The country was divided into many Turkish principalities. One of them, that of the Ottomans, ended up dominating the whole region."
+  },
+  "evolucion": [
+   {
+    "anio": 1071,
+    "texto": "Los selyúcidas derrotan al emperador bizantino en Manzikert.",
+    "text": "The Seljuks defeat the Byzantine emperor at Manzikert."
+   },
+   {
+    "anio": 1076,
+    "texto": "Solimán funda hacia este año un Estado selyúcida en Anatolia.",
+    "text": "Suleiman founds around this year a Seljuk state in Anatolia."
+   },
+   {
+    "anio": 1097,
+    "texto": "Los sultanes trasladan la capital a Konya durante la cruzada.",
+    "text": "The sultans move the capital to Konya during the Crusade."
+   },
+   {
+    "anio": 1307,
+    "texto": "Desaparece el sultanato, y Anatolia se divide en principados turcos.",
+    "text": "The sultanate disappears, and Anatolia is divided into Turkish principalities."
+   }
+  ],
+  "sinEnlace": [
+   "Solimán",
+   "Suleiman"
+  ]
+ },
+ "Sultanato mameluco": {
+  "resumen": "Estado que gobernó Egipto y Siria entre 1250 y 1517, con capital en El Cairo. Los mamelucos eran esclavos preparados como soldados y educados en el islam. Detuvieron a los mongoles y expulsaron a los cruzados de Siria. Fueron la primera potencia del Mediterráneo oriental hasta que los vencieron los otomanos.",
+  "summary": "A state that ruled Egypt and Syria between 1250 and 1517, with its capital in Cairo. The Mamluks were slaves trained as soldiers and educated in Islam. They stopped the Mongols and drove the Crusaders from Syria. They were the leading power of the eastern Mediterranean until the Ottomans defeated them.",
+  "historia": {
+   "origen": "Los sultanes ayubíes de Egipto usaban esclavos turcos para su guardia. Aquellos soldados, llamados mamelucos, mataron al sultán en 1250 y pusieron a uno de los suyos en el trono. Detuvieron en Siria a los mongoles en 1260. También fueron dueños de Siria desde aquel año.",
+   "gobierno": "Baibars y Qalawun fueron los grandes sultanes de la primera época. Los mamelucos expulsaron a los cruzados de Siria. Solo podía ser sultán quien había sido esclavo. Los primeros sultanes eran sobre todo turcos, y los de origen caucásico gobernaron desde 1382. Protegieron la ciencia, el arte y la literatura.",
+   "desenlace": "El sultán Barsbay conquistó Chipre en 1426. La peste, los impuestos y la caída del comercio debilitaron después el país. El sultán otomano Selim I conquistó Siria en 1516 y Egipto en 1517. Los jefes mamelucos conservaron mucho poder en Egipto. Mehmet Alí los hizo matar en El Cairo en 1811."
+  },
+  "history": {
+   "origen": "The Ayyubid sultans of Egypt used Turkic slaves for their guard. Those soldiers, called Mamluks, killed the sultan in 1250 and put one of their own on the throne. They stopped the Mongols in Syria in 1260. They also became masters of Syria from that year.",
+   "gobierno": "Baybars and Qalawun were the great sultans of the first period. The Mamluks expelled the Crusaders from Syria. The rule was that only a man who had been a slave could be sultan. The first sultans were mostly Turks, and those of Caucasian origin ruled from 1382. They protected science, art and literature.",
+   "desenlace": "Sultan Barsbay conquered Cyprus in 1426. Plague, taxes and the fall of trade later weakened the country. The Ottoman Sultan Selim I conquered Syria in 1516 and Egypt in 1517. The Mamluk chiefs kept a great deal of power in Egypt. Muhammad Ali had them killed in Cairo in 1811."
+  },
+  "evolucion": [
+   {
+    "anio": 1250,
+    "texto": "Los soldados mamelucos derriban a los ayubíes y gobiernan Egipto.",
+    "text": "The Mamluk soldiers overthrow the Ayyubids and rule Egypt."
+   },
+   {
+    "anio": 1260,
+    "texto": "Los mamelucos detienen a los mongoles y dominan también Siria.",
+    "text": "The Mamluks stop the Mongols and also dominate Syria."
+   },
+   {
+    "anio": 1382,
+    "texto": "Los mamelucos de origen caucásico se quedan con el trono.",
+    "text": "The Mamluks of Caucasian origin take the throne."
+   },
+   {
+    "anio": 1426,
+    "texto": "El sultán Barsbay conquista Chipre, que era un reino de los cruzados.",
+    "text": "Sultan Barsbay conquers Cyprus, which was a kingdom of the Crusaders."
+   },
+   {
+    "anio": 1517,
+    "texto": "Selim I conquista Egipto y acaba con el sultanato mameluco.",
+    "text": "Selim I conquers Egypt and ends the Mamluk sultanate."
+   },
+   {
+    "anio": 1811,
+    "texto": "Mehmet Alí manda matar a los últimos jefes mamelucos en El Cairo.",
+    "text": "Muhammad Ali has the last Mamluk chiefs killed in Cairo."
+   }
+  ]
+ },
+ "Sultanato hafsí": {
+  "resumen": "Estado bereber del norte de África, con capital en Túnez. Gobernó durante más de tres siglos Ifriqiya, la región del actual Túnez. Tuvo buenas relaciones diplomáticas y comerciales con los Estados de Europa. Los países europeos y los otomanos se lo disputaron en el siglo XVI, y acabó siendo otomano en 1574.",
+  "summary": "A Berber state in North Africa, with its capital in Tunis. For more than three centuries it ruled Ifriqiya, the region of present-day Tunisia. It had good diplomatic and trading relations with the states of Europe. European countries and the Ottomans fought over it in the 16th century, and it ended up Ottoman in 1574.",
+  "historia": {
+   "origen": "El Imperio almohade dominaba el norte de África y una parte de España. Los hafsíes gobernaban en su nombre la región de Túnez. Los almohades perdieron su poder en el siglo XIII. Los hafsíes formaron un Estado propio en 1229 y fueron después totalmente independientes.",
+   "gobierno": "Al-Mustansir gobernó desde 1249 hasta 1277 y tomó el título de califa. Hizo acuerdos diplomáticos y comerciales con los Estados europeos, y su reino vivió una buena época. La decadencia llegó después de su muerte. Abul Abbas y Abu Faris devolvieron la fuerza al sultanato entre 1370 y 1434.",
+   "desenlace": "La decadencia empezó de nuevo a mediados del siglo XV. Los países europeos y los otomanos atacaron a la vez las costas de Túnez en el siglo siguiente. El sultanato se rompió en pedazos. El gobierno de los hafsíes terminó en 1574, y la mayor parte del país pasó a ser una provincia del Imperio otomano."
+  },
+  "history": {
+   "origen": "The Almohad Empire dominated North Africa and a part of Spain. The Hafsids ruled the region of Tunis in its name. The Almohads lost their power in the 13th century. The Hafsids formed a state of their own in 1229 and later became fully independent.",
+   "gobierno": "Al-Mustansir ruled from 1249 to 1277 and took the title of caliph. He made diplomatic and trade agreements with the European states, and his kingdom enjoyed a good period. Decline came after his death. Abu al-Abbas and Abu Faris gave the sultanate back its strength between 1370 and 1434.",
+   "desenlace": "Decline began again in the middle of the 15th century. European countries and the Ottomans attacked the coasts of Tunis at the same time in the following century. The sultanate broke into pieces. The rule of the Hafsids ended in 1574, and most of the country became a province of the Ottoman Empire."
+  },
+  "evolucion": [
+   {
+    "anio": 1229,
+    "texto": "Los hafsíes crean su propio Estado en Túnez cuando caen los almohades.",
+    "text": "The Hafsids create their own state in Tunis as the Almohads fall."
+   },
+   {
+    "anio": 1249,
+    "texto": "Al-Mustansir empieza a gobernar y toma el título de califa.",
+    "text": "Al-Mustansir begins to rule and takes the title of caliph."
+   },
+   {
+    "anio": 1370,
+    "texto": "El sultanato se recupera hacia este año, después de un siglo de crisis.",
+    "text": "The sultanate recovers around this year, after a century of crisis."
+   },
+   {
+    "anio": 1434,
+    "texto": "Muere Abu Faris, el último de los grandes sultanes hafsíes.",
+    "text": "Abu Faris dies, the last of the great Hafsid sultans."
+   },
+   {
+    "anio": 1574,
+    "texto": "Los otomanos se quedan con Túnez y acaban con el sultanato.",
+    "text": "The Ottomans keep Tunis and end the sultanate."
+   }
+  ]
+ },
+ "Persia": {
+  "resumen": "Nombre que los europeos daban a Irán. Los safávidas reunieron el país a comienzos del siglo XVI e hicieron del islam chií la religión oficial, que lo es todavía. Fueron los grandes rivales de los otomanos. El sah Abás I llevó Persia a su mayor poder. La capital de los safávidas era Isfahán.",
+  "summary": "The name Europeans gave to Iran. The Safavids brought the country together at the beginning of the 16th century and made Shia Islam the official religion, as it still is. They were the great rivals of the Ottomans. Shah Abbas I took Persia to its greatest power. The capital of the Safavids was Isfahan.",
+  "historia": {
+   "origen": "Persia había sido uno de los grandes imperios de la Antigüedad. Los árabes la conquistaron en el siglo VII, y sus habitantes se hicieron musulmanes. Los mongoles y Tamerlán la dominaron después. Ismail I, jefe de la familia safávida, reunió el país a comienzos del siglo XVI y se hizo sah.",
+   "gobierno": "Ismail impuso el islam chií, que separó a los persas de sus vecinos turcos. Abás I gobernó desde 1587. Venció a los otomanos en 1603 y conquistó el Cáucaso y Bagdad. Expulsó también a los portugueses de la isla de Ormuz. La decadencia empezó después de su muerte, en 1629.",
+   "desenlace": "Los afganos invadieron el país en 1722 y ocuparon Isfahán. Nadir, un antiguo oficial de los safávidas, se hizo sah en 1736 y gobernó hasta 1747. La familia Kayar reinó más tarde. Los otomanos y los persas habían peleado por Mesopotamia durante un siglo. El país se llama hoy Irán."
+  },
+  "history": {
+   "origen": "Persia had been one of the great empires of Antiquity. The Arabs conquered it in the 7th century, and its people became Muslims. The Mongols and Timur later dominated it. Ismail I, head of the Safavid family, brought the country together at the beginning of the 16th century and became shah.",
+   "gobierno": "Ismail imposed Shia Islam, which set the Persians apart from their Turkish neighbours. Abbas I ruled from 1587. He defeated the Ottomans in 1603 and conquered the Caucasus and Baghdad. He also expelled the Portuguese from the island of Hormuz. Decline began after his death, in 1629.",
+   "desenlace": "The Afghans invaded the country in 1722 and occupied Isfahan. Nader, a former officer of the Safavids, became shah in 1736 and ruled until 1747. The Qajar family reigned later. The Ottomans and the Persians had fought over Mesopotamia for a century. The country is now called Iran."
+  },
+  "evolucion": [
+   {
+    "anio": 1524,
+    "texto": "Muere Ismail I, el sah que reunió Persia e impuso el islam chií.",
+    "text": "Ismail I dies, the shah who united Persia and imposed Shia Islam."
+   },
+   {
+    "anio": 1587,
+    "texto": "Abás I empieza a gobernar y lleva Persia a su mayor poder.",
+    "text": "Abbas I begins to rule and takes Persia to its greatest power."
+   },
+   {
+    "anio": 1603,
+    "texto": "Abás I vence a los otomanos en la primera de sus grandes campañas.",
+    "text": "Abbas I defeats the Ottomans in the first of his great campaigns."
+   },
+   {
+    "anio": 1624,
+    "texto": "Los persas conquistan a los otomanos la ciudad de Bagdad.",
+    "text": "The Persians conquer the city of Baghdad from the Ottomans."
+   },
+   {
+    "anio": 1722,
+    "texto": "Los afganos invaden Persia y toman Isfahán, la capital.",
+    "text": "The Afghans invade Persia and take Isfahan, the capital."
+   },
+   {
+    "anio": 1736,
+    "texto": "El general Nadir se hace sah y pone fin a la familia safávida.",
+    "text": "General Nader becomes shah and ends the Safavid family."
+   }
+  ]
+ },
+ "Montenegro": {
+  "resumen": "Pequeño país de montaña de los Balcanes, junto al mar Adriático. Conservó mucha autonomía cuando los otomanos dominaban la región. Lo gobernaron durante siglo y medio los obispos de Cetiña, de la familia Petrović. Fue independiente desde 1878 hasta 1918, y lo es otra vez desde 2006.",
+  "summary": "A small mountain country in the Balkans, beside the Adriatic Sea. It kept a great deal of autonomy when the Ottomans dominated the region. The bishops of Cetinje, of the Petrović family, ruled it for a century and a half. It was independent from 1878 to 1918, and has been so again since 2006.",
+  "historia": {
+   "origen": "La familia Crnojević gobernaba aquellas montañas en el siglo XV y puso su capital en Cetiña. Los otomanos ocuparon el país a finales del siglo. Las tribus de las montañas siguieron gobernándose casi solas. Los obispos ortodoxos de Cetiña se convirtieron en la autoridad común.",
+   "gobierno": "Danilo Petrović fue elegido obispo en 1697. Su familia conservó el cargo, que pasaba de tíos a sobrinos porque los obispos no se casaban. Montenegro se alió con Rusia en el siglo XVIII. Pedro I gobernó desde 1781 hasta 1830. Otro Danilo dejó de ser obispo y tomó el título de príncipe en 1852.",
+   "desenlace": "Las potencias reconocieron la independencia de Montenegro en 1878. Nicolás I casó a sus hijas con príncipes de Europa, y una de ellas, Elena, fue reina de Italia. El país perdió la independencia en 1918 y formó parte de Yugoslavia. Los montenegrinos votaron por la independencia en 2006."
+  },
+  "history": {
+   "origen": "The Crnojević family ruled those mountains in the 15th century and placed its capital in Cetinje. The Ottomans occupied the country at the end of the century. The mountain tribes went on governing themselves almost alone. The Orthodox bishops of Cetinje became the common authority.",
+   "gobierno": "Danilo Petrović was elected bishop in 1697. His family kept the office, which passed from uncle to nephew because the bishops did not marry. Montenegro allied itself with Russia in the 18th century. Peter I ruled from 1781 to 1830. Another Danilo stopped being bishop and took the title of prince in 1852.",
+   "desenlace": "The powers recognised the independence of Montenegro in 1878. Nicholas I married his daughters to princes of Europe, and one of them, Elena, was queen of Italy. The country lost its independence in 1918 and formed part of Yugoslavia. The Montenegrins voted for independence in 2006."
+  },
+  "evolucion": [
+   {
+    "anio": 1697,
+    "texto": "Danilo Petrović es elegido obispo de Cetiña y gobierna el país.",
+    "text": "Danilo Petrović is elected bishop of Cetinje and rules the country."
+   },
+   {
+    "anio": 1852,
+    "texto": "El obispo Danilo toma el título de príncipe de Montenegro.",
+    "text": "Bishop Danilo takes the title of prince of Montenegro."
+   },
+   {
+    "anio": 1878,
+    "texto": "Las potencias europeas reconocen la independencia de Montenegro.",
+    "text": "The European powers recognise the independence of Montenegro."
+   },
+   {
+    "anio": 1918,
+    "texto": "Montenegro pierde la independencia y entra en la nueva Yugoslavia.",
+    "text": "Montenegro loses its independence and enters the new Yugoslavia."
+   },
+   {
+    "anio": 2006,
+    "texto": "Los montenegrinos votan separarse de Serbia y son independientes.",
+    "text": "The Montenegrins vote to separate from Serbia and are independent."
+   }
+  ],
+  "sinEnlace": [
+   "Pedro I",
+   "Peter I",
+   "Nicolás I",
+   "Nicholas I"
+  ]
+ },
+ "Orden de San Juan": {
+  "conEnlace": [
+   "SALADIN",
+   "SULEIMAN1OSM",
+   "CARLOS5",
+   "NAPOLEON1"
+  ],
+  "resumen": "Orden religiosa y militar que nació en Jerusalén para cuidar a los enfermos. Sus caballeros defendieron después a los cruzados. Gobernaron la isla de Rodas durante dos siglos y la de Malta desde 1530. Resistieron allí el gran asedio otomano de 1565. Napoleón los expulsó en 1798. La orden existe todavía en Roma.",
+  "summary": "A religious and military order that was born in Jerusalem to look after the sick. Its knights later defended the Crusaders. They ruled the island of Rhodes for two centuries and that of Malta from 1530. There they withstood the great Ottoman siege of 1565. Napoleon expelled them in 1798. The order still exists in Rome.",
+  "historia": {
+   "origen": "Un hospital de Jerusalén atendía a los peregrinos a finales del siglo XI. Estaba junto a la iglesia de San Juan Bautista. Los hermanos que lo llevaban formaron una orden con sacerdotes, enfermeros y caballeros armados. Tuvieron que irse a Acre cuando Saladino tomó Jerusalén en 1187.",
+   "gobierno": "Los musulmanes conquistaron Acre en 1291. Los caballeros pasaron unos años en Chipre y ocuparon la isla de Rodas en 1310. Gobernaron allí un Estado propio, dirigido por un gran maestre. Solimán el Magnífico los echó de Rodas en 1522. Carlos V les entregó la isla de Malta en 1530.",
+   "desenlace": "Los caballeros resistieron en Malta el asedio otomano de 1565. La capital, La Valeta, lleva el nombre del gran maestre que dirigió la defensa. Napoleón ocupó la isla en 1798, cuando iba a Egipto. La orden se instaló en Roma en 1834 y volvió a dedicarse a los enfermos."
+  },
+  "history": {
+   "origen": "A hospital in Jerusalem looked after pilgrims at the end of the 11th century. It was beside the church of Saint John the Baptist. The brothers who ran it formed an order with priests, nurses and armed knights. They had to go to Acre when Saladin took Jerusalem in 1187.",
+   "gobierno": "The Muslims conquered Acre in 1291. The knights spent some years in Cyprus and occupied the island of Rhodes in 1310. They ruled a state of their own there, led by a grand master. Suleiman the Magnificent drove them from Rhodes in 1522. Charles V gave them the island of Malta in 1530.",
+   "desenlace": "The knights withstood the Ottoman siege of 1565 in Malta. The capital, Valletta, bears the name of the grand master who led the defence. Napoleon occupied the island in 1798, on his way to Egypt. The order settled in Rome in 1834 and devoted itself again to the sick."
+  },
+  "evolucion": [
+   {
+    "anio": 1187,
+    "texto": "Saladino toma Jerusalén, y los caballeros se marchan a Acre.",
+    "text": "Saladin takes Jerusalem, and the knights leave for Acre."
+   },
+   {
+    "anio": 1310,
+    "texto": "Los caballeros se instalan en la isla de Rodas y la gobiernan.",
+    "text": "The knights settle on the island of Rhodes and rule it."
+   },
+   {
+    "anio": 1522,
+    "texto": "Solimán el Magnífico conquista Rodas y expulsa a los caballeros.",
+    "text": "Suleiman the Magnificent conquers Rhodes and expels the knights."
+   },
+   {
+    "anio": 1530,
+    "texto": "Carlos V entrega a la orden la isla de Malta, al sur de Sicilia.",
+    "text": "Charles V gives the order the island of Malta, south of Sicily."
+   },
+   {
+    "anio": 1565,
+    "texto": "Los caballeros resisten en Malta el gran asedio de los otomanos.",
+    "text": "The knights withstand the great Ottoman siege in Malta."
+   },
+   {
+    "anio": 1798,
+    "texto": "Napoleón ocupa Malta y los caballeros pierden su Estado.",
+    "text": "Napoleon occupies Malta and the knights lose their state."
+   }
+  ]
+ },
+ "Prusia de la Orden": {
+  "conEnlace": [
+   "FED2HOH"
+  ],
+  "resumen": "Estado que los caballeros teutónicos crearon en la costa sureste del Báltico. Conquistaron a los prusos, un pueblo pagano, en el siglo XIII, y llevaron allí colonos alemanes. Su capital era el castillo de Marienburg. Polonia y Lituania los vencieron en Grunwald en 1410. El Estado se convirtió en ducado en 1525.",
+  "summary": "A state that the Teutonic Knights created on the south-eastern coast of the Baltic. They conquered the Prussians, a pagan people, in the 13th century, and took German settlers there. Their capital was the castle of Marienburg. Poland and Lithuania defeated them at Grunwald in 1410. The state became a duchy in 1525.",
+  "historia": {
+   "origen": "La Orden Teutónica nació en un hospital de campaña durante el asedio de Acre, en la tercera cruzada. El duque Conrado I de Mazovia pidió ayuda a los caballeros en 1226 contra los prusos paganos. El emperador Federico II les prometió las tierras que conquistaran. Tardaron medio siglo en dominar el país.",
+   "gobierno": "Los caballeros de Livonia se unieron a la Orden Teutónica en 1237. La orden colonizó el país con campesinos alemanes. El gran maestre se instaló en Marienburg en 1309. La guerra con Lituania y Polonia decidió su suerte. Los dos países se unieron y vencieron a la orden en Grunwald en 1410.",
+   "desenlace": "La orden no se recuperó nunca de aquella derrota. Perdió en 1466 la parte occidental y reconoció al rey polaco como señor. El gran maestre Alberto de Brandeburgo se hizo luterano en 1525. Convirtió el Estado en el ducado de Prusia, para él y para sus herederos."
+  },
+  "history": {
+   "origen": "The Teutonic Order was born in a field hospital during the siege of Acre, in the Third Crusade. Duke Konrad I of Masovia asked the knights for help in 1226 against the pagan Prussians. Emperor Frederick II promised them the lands they might conquer. They took half a century to master the country.",
+   "gobierno": "The knights of Livonia joined the Teutonic Order in 1237. The order colonised the country with German settlers. The grand master settled in Marienburg in 1309. War with Lithuania and Poland decided its fate. The two countries united and defeated the order at Grunwald in 1410.",
+   "desenlace": "The order never recovered from that defeat. In 1466 it lost the western part and recognised the Polish king as overlord. Grand Master Albert of Brandenburg became a Lutheran in 1525. He turned the state into the duchy of Prussia, for himself and his heirs."
+  },
+  "evolucion": [
+   {
+    "anio": 1226,
+    "texto": "Conrado I de Mazovia llama a los caballeros contra los prusos.",
+    "text": "Konrad I of Masovia calls in the knights against the Prussians."
+   },
+   {
+    "anio": 1237,
+    "texto": "Los caballeros de Livonia se unen a la Orden Teutónica.",
+    "text": "The knights of Livonia join the Teutonic Order."
+   },
+   {
+    "anio": 1309,
+    "texto": "El gran maestre se instala en el castillo de Marienburg.",
+    "text": "The grand master settles in the castle of Marienburg."
+   },
+   {
+    "anio": 1410,
+    "texto": "Polonia y Lituania vencen a los caballeros en la batalla de Grunwald.",
+    "text": "Poland and Lithuania defeat the knights at the battle of Grunwald."
+   },
+   {
+    "anio": 1466,
+    "texto": "La orden entrega a Polonia la parte occidental de sus tierras.",
+    "text": "The order hands the western part of its lands to Poland."
+   },
+   {
+    "anio": 1525,
+    "texto": "El último gran maestre convierte el Estado en un ducado luterano.",
+    "text": "The last grand master turns the state into a Lutheran duchy."
+   }
+  ]
+ },
+ "Orden de Livonia": {
+  "resumen": "Rama de los caballeros teutónicos que gobernó gran parte de las actuales Letonia y Estonia. Nació en 1237, cuando los teutónicos absorbieron a los caballeros de la Espada. Compartía el país con el arzobispo de Riga y otros obispos. Iván el Terrible la atacó en 1558, y se disolvió en 1561.",
+  "summary": "A branch of the Teutonic Knights that ruled much of present-day Latvia and Estonia. It was born in 1237, when the Teutonic Order absorbed the Brothers of the Sword. It shared the country with the archbishop of Riga and other bishops. Ivan the Terrible attacked it in 1558, and it was dissolved in 1561.",
+  "historia": {
+   "origen": "El obispo Alberto de Riga fundó en 1202 la orden de los caballeros de la Espada para convertir a los livonios. Los caballeros conquistaron el país en pocos años. Se unieron en 1237 a la Orden Teutónica, que estaba conquistando Prusia. Siguieron siendo una rama independiente y tomaron el nombre de Orden de Livonia.",
+   "gobierno": "La orden no gobernaba sola. El arzobispo de Riga y los obispos de Tartu y de Curlandia tenían también sus tierras. Todos juntos formaban la Confederación de Livonia. El país se hizo cristiano, y la influencia alemana fue cada vez mayor.",
+   "desenlace": "Rusia, Polonia y Suecia se disputaron Livonia desde 1558. La orden no pudo resistir y se disolvió en 1561. Polonia se quedó con la mayor parte del país. Suecia lo conquistó en el siglo XVII, y Rusia en 1710. Aquellas tierras pertenecen hoy a Letonia y a Estonia."
+  },
+  "history": {
+   "origen": "Bishop Albert of Riga founded the order of the Brothers of the Sword in 1202 to convert the Livonians. The knights conquered the country in a few years. In 1237 they joined the Teutonic Order, which was conquering Prussia. They remained an independent branch and took the name of Livonian Order.",
+   "gobierno": "The order did not rule alone. The archbishop of Riga and the bishops of Tartu and Courland also had their lands. All of them together formed the Livonian Confederation. The country became Christian, and German influence grew stronger and stronger.",
+   "desenlace": "Russia, Poland and Sweden fought over Livonia from 1558. The order could not resist and was dissolved in 1561. Poland kept most of the country. Sweden conquered it in the 17th century, and Russia in 1710. Those lands now belong to Latvia and Estonia."
+  },
+  "evolucion": [
+   {
+    "anio": 1202,
+    "texto": "El obispo de Riga funda la orden de los caballeros de la Espada.",
+    "text": "The bishop of Riga founds the order of the Brothers of the Sword."
+   },
+   {
+    "anio": 1237,
+    "texto": "Los caballeros de Livonia se unen a los caballeros teutónicos.",
+    "text": "The knights of Livonia join the Teutonic Knights."
+   },
+   {
+    "anio": 1558,
+    "texto": "Rusia invade Livonia, y empieza una guerra de veinticinco años.",
+    "text": "Russia invades Livonia, and a war of twenty-five years begins."
+   },
+   {
+    "anio": 1561,
+    "texto": "La orden se disuelve, y Polonia se queda con casi todo el país.",
+    "text": "The order is dissolved, and Poland keeps almost all the country."
+   },
+   {
+    "anio": 1710,
+    "texto": "Rusia conquista Livonia, que pertenecía entonces a Suecia.",
+    "text": "Russia conquers Livonia, which belonged to Sweden at the time."
+   }
+  ]
+ }
+}
