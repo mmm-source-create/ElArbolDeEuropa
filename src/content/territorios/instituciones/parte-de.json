@@ -1,0 +1,353 @@
+{
+ "Brabante de los Estados": [
+  {
+   "territorio": "Provincias Unidas",
+   "desde": 1629,
+   "hasta": 1795,
+   "nota": "Los Estados Generales lo gobernaban directamente. No tenía voto propio.",
+   "note": "The States General governed it directly. It had no vote of its own."
+  }
+ ],
+ "Flandes de los Estados": [
+  {
+   "territorio": "Provincias Unidas",
+   "desde": 1604,
+   "hasta": 1795,
+   "nota": "Era una tierra de la Generalidad, sin gobierno propio.",
+   "note": "It was a Generality land, without a government of its own."
+  }
+ ],
+ "Frisia": [
+  {
+   "territorio": "Provincias Unidas",
+   "desde": 1579,
+   "hasta": 1795,
+   "nota": "Una de las provincias de la República.",
+   "note": "One of the provinces of the Republic."
+  }
+ ],
+ "Overijssel": [
+  {
+   "territorio": "Provincias Unidas",
+   "desde": 1579,
+   "hasta": 1795,
+   "nota": "Una de las provincias de la República.",
+   "note": "One of the provinces of the Republic."
+  }
+ ],
+ "Groninga": [
+  {
+   "territorio": "Provincias Unidas",
+   "desde": 1594,
+   "hasta": 1795,
+   "nota": "Una de las provincias de la República.",
+   "note": "One of the provinces of the Republic."
+  }
+ ],
+ "Utrecht": [
+  {
+   "territorio": "Provincias Unidas",
+   "desde": 1579,
+   "hasta": 1795,
+   "nota": "Una de las provincias de la República.",
+   "note": "One of the provinces of the Republic."
+  }
+ ],
+ "Drente": [
+  {
+   "territorio": "Provincias Unidas",
+   "desde": 1600,
+   "hasta": 1795,
+   "nota": "Comarca de la República, sin voto en los Estados Generales.",
+   "note": "A region of the Republic, without a vote in the States General."
+  }
+ ],
+ "Güeldres de los Estados": [
+  {
+   "territorio": "Provincias Unidas",
+   "desde": 1579,
+   "hasta": 1795,
+   "nota": "Una de las provincias de la República.",
+   "note": "One of the provinces of the Republic."
+  }
+ ],
+ "Dalmacia veneciana": [
+  {
+   "territorio": "Venecia",
+   "desde": 1420,
+   "hasta": 1797,
+   "nota": "Venecia enviaba a cada ciudad un conde o un capitán.",
+   "note": "Venice sent a count or a captain to each city."
+  }
+ ],
+ "Dalmacia austríaca": [
+  {
+   "territorio": "Austria",
+   "desde": 1797,
+   "hasta": 1805,
+   "nota": "Austria recibió el país cuando desapareció la República de Venecia.",
+   "note": "Austria received the country when the Republic of Venice disappeared."
+  }
+ ],
+ "Dalmacia bajo la Corona croata": [
+  {
+   "territorio": "Croacia",
+   "desde": 1276,
+   "hasta": 1322,
+   "nota": "Los reyes de Hungría la tenían como reyes de Croacia.",
+   "note": "The kings of Hungary held it as kings of Croatia."
+  }
+ ],
+ "Estonia danesa": [
+  {
+   "territorio": "Dinamarca",
+   "desde": 1219,
+   "hasta": 1346,
+   "nota": "El rey de Dinamarca era también duque de Estonia. La vendió en 1346.",
+   "note": "The king of Denmark was also duke of Estonia. He sold it in 1346."
+  }
+ ],
+ "Calais": [
+  {
+   "territorio": "Inglaterra",
+   "desde": 1347,
+   "hasta": 1558,
+   "nota": "La ciudad perteneció al rey de Inglaterra desde 1347 hasta 1558.",
+   "note": "The town belonged to the king of England from 1347 to 1558."
+  }
+ ],
+ "Prusia Real": [
+  {
+   "territorio": "Polonia",
+   "desde": 1466,
+   "hasta": 1772,
+   "nota": "La mitad occidental de Prusia pasó al rey de Polonia en 1466.",
+   "note": "The western half of Prussia passed to the king of Poland in 1466."
+  }
+ ],
+ "Nueva Marca de la Orden Teutónica": [
+  {
+   "territorio": "Prusia de la Orden",
+   "desde": 1402,
+   "hasta": 1453,
+   "nota": "La orden la compró en 1402 y la devolvió a Brandeburgo a mediados del siglo.",
+   "note": "The order bought it in 1402 and returned it to Brandenburg in the middle of the century."
+  }
+ ],
+ "Alta Lusacia bajo Brandeburgo": [
+  {
+   "territorio": "Brandeburgo",
+   "desde": 1253,
+   "hasta": 1319,
+   "nota": "Los margraves de Brandeburgo gobernaban la región.",
+   "note": "The margraves of Brandenburg governed the region."
+  }
+ ],
+ "Alta Lusacia bajo Sajonia": [
+  {
+   "territorio": "Sajonia",
+   "desde": 1635,
+   "hasta": 1815,
+   "nota": "Sajonia recibió la región en la paz de Praga de 1635.",
+   "note": "Saxony received the region in the Peace of Prague of 1635."
+  }
+ ],
+ "Baja Lusacia bajo Brandeburgo": [
+  {
+   "territorio": "Brandeburgo",
+   "desde": 1303,
+   "hasta": 1353,
+   "nota": "Los margraves de Brandeburgo gobernaban la región.",
+   "note": "The margraves of Brandenburg governed the region."
+  }
+ ],
+ "Baja Lusacia bajo Sajonia": [
+  {
+   "territorio": "Sajonia",
+   "desde": 1635,
+   "hasta": 1815,
+   "nota": "Sajonia recibió la región en la paz de Praga de 1635.",
+   "note": "Saxony received the region in the Peace of Prague of 1635."
+  }
+ ],
+ "Imperio ruso": [
+  {
+   "territorio": "Rusia",
+   "desde": 1721,
+   "hasta": 1815,
+   "nota": "Es el nombre que tomó Rusia desde 1721. Sus zares están en la ficha de Rusia.",
+   "note": "It is the name taken by Russia from 1721. Its tsars are on the page for Russia."
+  }
+ ],
+ "República francesa": [
+  {
+   "territorio": "Francia",
+   "desde": 1792,
+   "hasta": 1804,
+   "nota": "Es la etapa republicana de Francia, entre la monarquía y el Imperio.",
+   "note": "It is the republican stage of France, between the monarchy and the Empire."
+  }
+ ],
+ "Imperio bizantino": [
+  {
+   "territorio": "Bizancio",
+   "desde": 1200,
+   "hasta": 1238,
+   "nota": "Es el mismo Estado que la ficha de Bizancio, donde están sus emperadores.",
+   "note": "It is the same state as the page for Byzantium, which lists its emperors."
+  }
+ ],
+ "Pomerania bajo ocupación sueca": [
+  {
+   "territorio": "Suecia",
+   "desde": 1637,
+   "hasta": 1637,
+   "nota": "Las tropas suecas ocuparon el ducado durante la guerra de los Treinta Años.",
+   "note": "Swedish troops occupied the duchy during the Thirty Years’ War."
+  }
+ ],
+ "Banato de Severin": [
+  {
+   "territorio": "Hungría",
+   "desde": 1233,
+   "hasta": 1329,
+   "nota": "El rey de Hungría nombraba al ban que defendía esta frontera.",
+   "note": "The king of Hungary appointed the ban who defended this frontier."
+  }
+ ],
+ "Dominios ascanios de Anhalt": [
+  {
+   "territorio": "Anhalt",
+   "desde": 1200,
+   "hasta": 1211,
+   "nota": "Son las tierras familiares de las que nació Anhalt.",
+   "note": "They are the family lands from which Anhalt was born."
+  }
+ ],
+ "Dominio imperial de Eger": [
+  {
+   "territorio": "Sacro Imperio",
+   "desde": 1200,
+   "hasta": 1322,
+   "nota": "Era tierra del emperador, que la entregó en prenda a Bohemia en 1322.",
+   "note": "It was land of the emperor, who pledged it to Bohemia in 1322."
+  }
+ ],
+ "Dominio imperial de Cochem": [
+  {
+   "territorio": "Sacro Imperio",
+   "desde": 1200,
+   "hasta": 1293,
+   "nota": "Era un castillo del emperador con derecho a cobrar peaje.",
+   "note": "It was a castle of the emperor with the right to charge a toll."
+  }
+ ],
+ "Dominios imperiales de Franconia": [
+  {
+   "territorio": "Sacro Imperio",
+   "desde": 1200,
+   "hasta": 1374,
+   "nota": "Eran tierras del emperador, administradas en su nombre.",
+   "note": "They were lands of the emperor, administered in his name."
+  }
+ ],
+ "Córcega": [
+  {
+   "territorio": "Génova",
+   "desde": 1284,
+   "hasta": 1768,
+   "nota": "Génova dominó la isla desde 1284, primero de forma directa y después a través de su Banco de San Jorge.",
+   "note": "Genoa dominated the island from 1284, first directly and later through its Bank of Saint George."
+  }
+ ],
+ "Distrito de Piltene": [
+  {
+   "territorio": "Polonia",
+   "desde": 1585,
+   "hasta": 1794,
+   "nota": "El distrito dependía del rey de Polonia, aparte de Curlandia.",
+   "note": "The district depended on the king of Poland, separately from Courland."
+  }
+ ],
+ "Regimientos de Ucrania Slobidska": [
+  {
+   "territorio": "Rusia",
+   "desde": 1650,
+   "hasta": 1764,
+   "nota": "Cosacos y campesinos poblaron esta frontera bajo la autoridad del zar.",
+   "note": "Cossacks and peasants settled this frontier under the authority of the tsar."
+  }
+ ],
+ "Gran Ducado de Finlandia": [
+  {
+   "territorio": "Rusia",
+   "desde": 1809,
+   "hasta": 1815,
+   "nota": "El zar era gran duque de Finlandia, que conservó sus leyes.",
+   "note": "The tsar was grand duke of Finland, which kept its laws."
+  }
+ ],
+ "Zúrich bajo los Zähringer": [
+  {
+   "territorio": "Zúrich",
+   "desde": 1200,
+   "hasta": 1217,
+   "nota": "Es la primera etapa de la ciudad.",
+   "note": "It is the first stage of the city."
+  }
+ ],
+ "Güeldres prusiano": [
+  {
+   "territorio": "Prusia",
+   "desde": 1713,
+   "hasta": 1795,
+   "nota": "Prusia recibió esta parte de Güeldres en la paz de Utrecht de 1713.",
+   "note": "Prussia received this part of Guelders in the Peace of Utrecht of 1713."
+  }
+ ],
+ "Estados de Holanda": [
+  {
+   "territorio": "Provincias Unidas",
+   "desde": 1651,
+   "hasta": 1794,
+   "nota": "La provincia más rica de la República.",
+   "note": "The richest province of the Republic."
+  }
+ ],
+ "Transilvania habsbúrgica": [
+  {
+   "territorio": "Austria",
+   "desde": 1699,
+   "hasta": 1800,
+   "nota": "Los Habsburgo la gobernaron como un país aparte dentro de sus dominios.",
+   "note": "The Habsburgs governed it as a separate country within their lands."
+  }
+ ],
+ "Norte de Serbia habsbúrgico": [
+  {
+   "territorio": "Austria",
+   "desde": 1718,
+   "hasta": 1739,
+   "nota": "Austria tuvo la región entre la paz de Passarowitz y la de Belgrado.",
+   "note": "Austria held the region between the Peace of Passarowitz and that of Belgrade."
+  }
+ ],
+ "Oltenia habsbúrgica": [
+  {
+   "territorio": "Austria",
+   "desde": 1718,
+   "hasta": 1739,
+   "nota": "Austria tuvo la región entre la paz de Passarowitz y la de Belgrado.",
+   "note": "Austria held the region between the Peace of Passarowitz and that of Belgrade."
+  }
+ ],
+ "Morea veneciana · núcleos": [
+  {
+   "territorio": "Venecia",
+   "desde": 1699,
+   "hasta": 1714,
+   "nota": "Venecia gobernaba estos puertos por medio de sus enviados.",
+   "note": "Venice governed these ports through its envoys."
+  }
+ ]
+}

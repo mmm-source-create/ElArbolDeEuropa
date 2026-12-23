@@ -10,7 +10,7 @@ import LinkedText,{linkedParts} from './LinkedText.jsx';
 import Sucesion from '../atlas/Sucesion.jsx';
 import {useJson,usePublicMeta} from './publicShared.jsx';
 import {SourcesCard} from './ProfileLists.jsx';
-import {SituationMap,TerritoryEvolution,TerritoryFacts,TerritoryHistory,TerritoryIcon,TerritoryNav,TerritoryPeople,territoryTexts} from './TerritoryProfile.jsx';
+import {SituationMap,TerritoryBelonging,TerritoryEvolution,TerritoryGovernance,TerritoryFacts,TerritoryHistory,TerritoryIcon,TerritoryNav,TerritoryPeople,territoryTexts} from './TerritoryProfile.jsx';
 import ReadingSkeleton from '../stories/ReadingSkeleton.jsx';
 import SiteHeader from '../../components/SiteHeader.jsx';
 import SiteFooter from '../../components/SiteFooter.jsx';
@@ -39,6 +39,7 @@ export function TerritoryPage({slug,initialData=null}) {
  const [resumenParts,origenParts,gobiernoParts,desenlaceParts,...evolucionParts]=linkedParts(territoryTexts(t),t?.enlaces);
  const casas=(t?.dinastias||[]).filter(isNamedDynasty).map(n=>({nombre:n,href:`/es/dinastia/${slugPublico(n)}`}));
  const partes=(t?.relacionados||[]).filter(n=>!t.componentes.includes(n.nombre)).map(n=>({nombre:n.nombre,href:`/es/territorio/${n.slug}`}));
+ const enlazar=lista=>lista?.map(n=>({...n,href:`/es/territorio/${n.slug}`}));
  return <div className="public-site"><SiteHeader locale="es" pathname={`/es/territorio/${slug}`} prerendered={Boolean(initialData)}/><main className="public-main territory-page">
  <Breadcrumbs items={[{label:'Inicio',href:'/es'},{label:'Territorios',href:'/es/territorios'},{label:t?.nombre||'Ficha'}]}/>
  {loading&&<ReadingSkeleton kind="entity-body"/>}{error&&<p role="alert">No se ha podido cargar esta ficha. <a href="/es/territorios">Consultar el catálogo</a></p>}
@@ -47,11 +48,13 @@ export function TerritoryPage({slug,initialData=null}) {
  <div className="territory-actions"><a className="public-primary" href={atlas}>Abrir en el Atlas <ArrowRight size={15}/></a>{!!t.gobiernos.length&&<a className="public-secondary" href="#sucesion">Explorar sucesión <ArrowRight size={15}/></a>}</div></div>
  <SituationMap situacion={t.situacion} nombre={t.nombre}/></header>
  <TerritoryFacts rango={rangoTexto(t.clase)} etapas={(t.etapas||[]).map(e=>({...e,rango:claseTexto(e.clase)}))} gobiernos={t.gobiernos} casas={casas} partes={partes}/>
- <TerritoryNav items={[['#historia','Historia',t.historia],['#cronologia','Evolución política',t.evolucion?.length],['#sucesion','Sucesión',t.gobiernos.length],['#personas','Personas',t.personas.length],['#fuentes','Fuentes',t.fuentes?.length]]}/>
+ <TerritoryNav items={[['#historia','Historia',t.historia],['#quien-gobernaba','Quién gobernaba',t.instituciones?.length],['#cronologia','Evolución política',t.evolucion?.length],['#sucesion','Sucesión',t.gobiernos.length],['#personas','Personas',t.personas.length],['#fuentes','Fuentes',t.fuentes?.length]]}/>
  {t.nota&&t.resumen&&t.nota!==t.resumen&&<p>{t.nota}</p>}
  {!!t.pertenencias?.length&&<p>Vinculado a {t.pertenencias.map((v,i)=><React.Fragment key={i}><a href={`/es/territorio/${slugPublico(v.territorio)}`}>{v.territorio}</a> desde {v.desde}. </React.Fragment>)}</p>}
  {t.naturaleza!=='entidad'&&<section><h2>Territorios del conjunto</h2><p>Cada componente conserva sus títulos y cronología. Esta agrupación no establece una soberanía continua sobre todos ellos.</p><div className="territory-links">{t.componentes.map(n=><a key={n} href={`/es/territorio/${slugPublico(n)}`}>{n}</a>)}</div></section>}
  <TerritoryHistory historia={t.historia} parts={[origenParts,gobiernoParts,desenlaceParts]}/>
+ <TerritoryGovernance instituciones={t.instituciones} parts={evolucionParts.slice(t.evolucion?.length||0)}/>
+ <TerritoryBelonging nombre={t.nombre} parteDe={enlazar(t.parteDe)} incluye={enlazar(t.incluye)}/>
  <TerritoryEvolution evolucion={t.evolucion} parts={evolucionParts}/>
  <HistoricalUnions uniones={t.uniones}/>
  <Institutions place={t.nombre}/>

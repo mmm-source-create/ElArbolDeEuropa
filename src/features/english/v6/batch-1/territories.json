@@ -44883,53 +44883,6 @@
     "people": []
   },
   {
-    "key": "Pfirt",
-    "es": "pfirt",
-    "en": "pfirt",
-    "name": "Pfirt",
-    "summary": "",
-    "notes": "",
-    "editorial": false,
-    "translatedSource": {
-      "sourceFile": "pfirt.json",
-      "uniones": [],
-      "sucesiones": {
-        "relevos": [],
-        "crisis": []
-      },
-      "nombre": "Pfirt",
-      "slug": "pfirt",
-      "clase": "county",
-      "naturaleza": "entity",
-      "componentes": [],
-      "editorial": false,
-      "fuentes": [],
-      "gobiernos": [],
-      "dinastias": [],
-      "relacionados": [],
-      "personas": [
-        {
-          "id": "JOHANNAPFIRT",
-          "nombre": "Joanna of Pfirt",
-          "slug": "juana-de-pfirt",
-          "dinastia": "Pfirt",
-          "resumen": "Consort of the Pfirt dynasty. Associated with Pfirt, Austria."
-        }
-      ],
-      "eventos": [],
-      "historias": []
-    },
-    "people": [
-      {
-        "id": "JOHANNAPFIRT",
-        "nombre": "Joanna of Pfirt",
-        "slug": "juana-de-pfirt",
-        "dinastia": "Pfirt",
-        "resumen": "Consort of the Pfirt dynasty. Associated with Pfirt, Austria."
-      }
-    ]
-  },
-  {
     "key": "Señorío de Cuijk",
     "es": "senorio-de-cuijk",
     "en": "lordship-of-cuijk",

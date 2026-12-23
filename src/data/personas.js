@@ -1735,7 +1735,7 @@ export const PERSONAS = [
   {"id":"MARIAVALOISCAL","nombre":"María de Valois","dinastia":"Valois","reinos":["Francia","Nápoles"],"titulo":"Consorte","nac":1309,"muer":1331,"padre":"CARLOSVAL","madre":"MATICHAT","conyuges":["CARLOSCAL"]},
   {"id":"CARLODURAZZO","nombre":"Carlos de Durazzo","dinastia":"Anjou-Durazzo","reinos":["Nápoles","Durazzo"],"titulo":"Duque","nac":1323,"muer":1348,"conyuges":["MARIACALABRIA"],"padre":"JUANDURAZZO","madre":"INESPERIGORD","gobiernos":[{"territorio":"Durazzo","desde":1336,"hasta":1348,"titulo":"Duque","clase":"ducado","condicion":"efectivo"}]},
   {"id":"ROBERTODELBAUX","nombre":"Roberto del Balzo","dinastia":"Baux","reinos":["Nápoles","Provenza"],"titulo":"Noble / Conde","conyuges":["MARIACALABRIA"]},
-  {"id":"JOHANNAPFIRT","nombre":"Juana de Pfirt","dinastia":"Pfirt","reinos":["Pfirt","Austria"],"titulo":"Consorte","nac":1300,"muer":1351,"conyuges":["ALB2AUS"]},
+  {"id":"JOHANNAPFIRT","nombre":"Juana de Pfirt","dinastia":"Pfirt","reinos":["Ferrette","Austria"],"titulo":"Consorte","nac":1300,"muer":1351,"conyuges":["ALB2AUS"]},
   {"id":"FRED5NUREMBERG","nombre":"Federico V de Núremberg","dinastia":"Hohenzollern","reinos":["Núremberg"],"titulo":"Burgrave","nac":1332,"muer":1398,"conyuges":["ELISABMEISSEN"]},
   {"id":"ELISABMEISSEN","nombre":"Isabel de Meißen","dinastia":"Wettin","reinos":["Meißen","Núremberg"],"titulo":"Consorte","padre":"FRED2MEISSEN","madre":"MATILDEBAVMEISSEN","conyuges":["FRED5NUREMBERG"]},
   {"id":"BEATRIXNUREMBERG","nombre":"Beatriz de Núremberg","dinastia":"Hohenzollern","reinos":["Núremberg","Austria"],"titulo":"Consorte","padre":"FRED5NUREMBERG","madre":"ELISABMEISSEN","conyuges":["ALB3AUST"]},

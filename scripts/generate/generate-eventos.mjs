@@ -230,7 +230,7 @@ console.log(`Acontecimientos en historias: ${inStories} menciones enlazadas en c
 // and the years they cover stand for the subject's lifetime. Recomputed on every run.
 const entityTexts = (data, kind) => kind === 'dinastia'
   ? dynastyTexts(data)
-  : [data.resumen, data.historia?.origen, data.historia?.gobierno, data.historia?.desenlace, ...(data.evolucion || []).map(item => item.texto)];
+  : [data.resumen, data.historia?.origen, data.historia?.gobierno, data.historia?.desenlace, ...(data.evolucion || []).map(item => item.texto), ...(data.instituciones || []).map(item => item.texto)];
 const entityPeople = (data, kind) => kind === 'dinastia' ? (data.miembros || []).map(p => p.id) : (data.gobiernos || []).map(g => g.persona?.id);
 function entitySubject(data, kind, key) {
   const years = [...(data.gobiernos || []).flatMap(g => [g.desde, g.hasta]), ...(data.miembros || []).flatMap(p => [p.nac, p.muer])].filter(Number.isFinite);

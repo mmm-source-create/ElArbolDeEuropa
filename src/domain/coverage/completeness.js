@@ -51,7 +51,7 @@ export const TERRITORY_CRITERIA = Object.freeze({
   historia: 'Origen, gobierno y desenlace',
   evolucion: 'Cronología explicada (cuatro hitos o más, en frases completas)',
   fuentes: 'Fuentes',
-  gobernantes: 'Gobernantes registrados',
+  gobernantes: 'Gobernantes registrados, o quién gobernaba en su lugar',
   dinastias: 'Casas reinantes enlazadas',
   ingles: 'Edición inglesa traducida',
   enlaces: 'Enlaces en el texto',
@@ -131,7 +131,8 @@ export function territoryChecks(territory, {english = null} = {}) {
     historia: Boolean(territory.historia?.origen && territory.historia.gobierno && territory.historia.desenlace),
     evolucion: explainedTimeline(territory.evolucion),
     fuentes: (territory.fuentes || []).length > 0,
-    gobernantes: governed,
+    // V13: a council, a league or a larger state can be the whole answer.
+    gobernantes: governed || Boolean(territory.sinPersona),
     ...(governed ? {dinastias: (territory.dinastias || []).length > 0} : {}),
     ingles: Boolean(english?.resumen && english.resumen !== territory.resumen),
     enlaces: (territory.enlaces || []).length > 0,

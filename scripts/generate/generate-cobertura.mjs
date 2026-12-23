@@ -11,6 +11,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import {PERSONAS} from '../../src/data/personas.js';
 import {TERRITORIOS, componentesDe} from '../../src/data/territorios.js';
+import {gobiernoSinPersona} from '../../src/content/territorios/instituciones/index.js';
 import {regionResolver} from '../../src/domain/filters/filterRegions.js';
 import {IMAGENES_PERSONAS} from '../../src/data/imagenesPersonas.js';
 import {gobiernosDe} from '../../src/domain/genealogy/personAccessors.js';
@@ -77,6 +78,8 @@ export function territoriosPocoPoblados(timeline, people, territories) {
     .map(([nombre, anos]) => ({nombre, region: regionOf(nombre) || 'Otros', anosCelda: anos, desde: primero.get(nombre), hasta: ultimo.get(nombre),
       gobernantes: gobernantes.get(nombre)?.size || 0}))
     .filter(t => t.gobernantes <= 2)
+    // V13: sin gobernantes personales que buscar (consejo, liga, parte de otro Estado o serie ya completa).
+    .map(t => ({...t, sinPersona: gobiernoSinPersona(t.nombre, t.desde, t.hasta)}))
     .sort((a, b) => b.anosCelda - a.anosCelda || a.nombre.localeCompare(b.nombre, 'es'));
 }
 
@@ -190,10 +193,12 @@ th,td{border-bottom:1px solid #ddd3c2;padding:.3rem .5rem;text-align:left}td.n{t
 <div class="kpi"><b>${g.pctFecha} %</b>con nacimiento o muerte revisados con fuente</div>
 <div class="kpi"><b>${g.pctPrecisa} %</b>con fecha al día y pasaje</div>
 <div class="kpi"><b>${r.territorios.vacios}</b>territorios vacíos (de ${r.territorios.total})</div>
-<div class="kpi"><b>${r.territoriosPocoPoblados.length}</b>territorios pintados con 0–2 gobernantes</div></div>
+<div class="kpi"><b>${r.territoriosPocoPoblados.length}</b>territorios pintados con 0–2 gobernantes</div><div class="kpi"><b>${(r.territoriosSinPersona || []).length}</b>más sin gobernante personal que buscar</div></div>
 ${r.completitud ? seccionCompletitud(r.completitud) : ''}
-<h2>Territorios pintados con 0–2 gobernantes</h2><p>Años·celda: celdas del mapa común multiplicadas por los años en que el mapa las pinta con ese territorio (1200–1815). Arriba, los candidatos a lote. Solo territorios simples; las uniones toman sus gobernantes de sus partes.</p>
+<h2>Territorios pintados con 0–2 gobernantes</h2><p>Años·celda: celdas del mapa común multiplicadas por los años en que el mapa las pinta con ese territorio (1200–1815). Arriba, los candidatos a lote. Solo territorios simples; las uniones toman sus gobernantes de sus partes. No cuentan los que gobernó un consejo o una liga, los que solo fueron parte de otro Estado ni los que ya tienen su serie completa (tabla siguiente).</p>
 ${tabla(['Territorio', 'Región', 'Años·celda', 'Desde', 'Hasta', 'Gobernantes'], r.territoriosPocoPoblados.slice(0, 100).map(t => [t.nombre, t.region, t.anosCelda, t.desde, t.hasta, t.gobernantes]))}
+<h2>Sin gobernante personal que buscar</h2>
+${tabla(['Territorio', 'Motivo', 'Años·celda', 'Desde', 'Hasta', 'Gobernantes'], (r.territoriosSinPersona || []).map(t => [t.nombre, t.sinPersona, t.anosCelda, t.desde, t.hasta, t.gobernantes]))}
 <h2>Por siglo de nacimiento</h2>
 ${tabla(['Siglo', 'Personas', '% padres', '% retrato', '% fecha con fuente', '% fecha al día'], r.porSiglo.map(s => [s.clave ?? 'Sin año', s.personas, s.pctPadres, s.pctRetrato, s.pctFecha, s.pctPrecisa]))}
 <h2>Por casa (las 80 con más personas)</h2>
@@ -207,11 +212,13 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const timeline = JSON.parse(await fs.readFile(path.join(root, 'src/generated/commonMapTimeline.json'), 'utf8'));
   const {vacios, leidos} = await territoriosVacios();
   const [global] = agrupar(filas, () => 'todas');
+  const pocos = territoriosPocoPoblados(timeline, PERSONAS, TERRITORIOS);
   const informe = {
     generado: new Date().toISOString().slice(0, 10),
     global,
     territorios: {total: Object.keys(TERRITORIOS).length, conDatos: leidos, vacios},
-    territoriosPocoPoblados: territoriosPocoPoblados(timeline, PERSONAS, TERRITORIOS),
+    territoriosPocoPoblados: pocos.filter(t => !t.sinPersona),
+    territoriosSinPersona: pocos.filter(t => t.sinPersona),
     porSiglo: agrupar(filas, f => f.siglo).sort((a, b) => (a.clave ?? 99) - (b.clave ?? 99)),
     porCasa: agrupar(filas, f => f.dinastia).sort((a, b) => b.personas - a.personas || a.clave.localeCompare(b.clave, 'es')),
     completitud: await medirCompletitud(),
@@ -221,7 +228,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   await fs.writeFile(path.join(OUT, 'completitud.json'), JSON.stringify(informe.completitud));
   await fs.mkdir(path.join(OUT, 'cobertura'), {recursive: true});
   await fs.writeFile(path.join(OUT, 'cobertura/index.html'), paginaCobertura(informe));
-  console.log(`Cobertura: ${global.personas} personas · padres ${global.pctPadres} % · retrato ${global.pctRetrato} % · fecha con fuente ${global.pctFecha} % · al día ${global.pctPrecisa} % · ${vacios} territorios vacíos · ${informe.territoriosPocoPoblados.length} pintados con 0–2 gobernantes`);
+  console.log(`Cobertura: ${global.personas} personas · padres ${global.pctPadres} % · retrato ${global.pctRetrato} % · fecha con fuente ${global.pctFecha} % · al día ${global.pctPrecisa} % · ${vacios} territorios vacíos · ${informe.territoriosPocoPoblados.length} pintados con 0–2 gobernantes · ${informe.territoriosSinPersona.length} sin gobernante personal que buscar`);
   const cp = informe.completitud.resumen;
   console.log(`Completitud: ${Object.entries(cp).map(([tipo, x]) => `${tipo} ${x.niveles.completa}/${x.total} completas, ${x.niveles.casi} casi`).join(' · ')}`);
 }
