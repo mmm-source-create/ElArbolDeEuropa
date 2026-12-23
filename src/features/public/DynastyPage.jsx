@@ -18,6 +18,8 @@ import './dynasty.css';
 import {condicionTexto} from './governmentLabels.js';
 import DynastyCard from './DynastyCard.jsx';
 import {HouseGovernments,SourcesCard} from './ProfileLists.jsx';
+import DynastyProfile,{BranchFilter,PROFILE_NAV} from './DynastyProfile.jsx';
+import {dynastyTexts,splitProfileParts} from '../../domain/genealogy/dynastyTexts.js';
 import '../../styles/theme.css';
 
 function DynastyConnection({branch:r,internal=false}) {
@@ -44,14 +46,18 @@ export default function DynastyPage({slug,initialData=null}) {
   const {data:d,loading,error}=useJson(`/dinastias-meta/${encodeURIComponent(slug)}.json`,initialData);
   const [query,setQuery]=useState('');
   const [limit,setLimit]=useState(36);
-  const members=useMemo(()=>{const q=normalizarBusquedaPublica(query);return (d?.miembros||[]).filter(p=>normalizarBusquedaPublica([p.nombre,p.titulo,...(p.aliases||[])].join(' ')).includes(q));},[d,query]);
+  const [branch,setBranch]=useState('');
+  const showBranch=id=>{setBranch(id);setQuery('');setLimit(36);};
+  const members=useMemo(()=>{const q=normalizarBusquedaPublica(query);return (d?.miembros||[]).filter(p=>!branch||p.rama===branch).filter(p=>normalizarBusquedaPublica([p.nombre,p.titulo,...(p.aliases||[])].join(' ')).includes(q));},[d,query,branch]);
   usePublicMeta(entityMeta('dinastia',d,slug));
   const atlas=`/es/dinastia/${d?.slug||slug}?atlas=1`;
   const escudo=escudoDe(d?.nombre);
   const branches=d?.ramas||[];
   const internalBranches=branches.filter(r=>r.origen===d.nombre&&r.destino===d.nombre);
   // 8.4.0: first mentions of people and events in the house's texts link to their pages.
-  const [resumenParts,origenParts,trayectoriaParts,legadoParts]=linkedParts([d?.resumen||'',d?.origen,d?.trayectoria,d?.legado],d?.enlaces);
+  const parts=linkedParts(dynastyTexts(d),d?.enlaces);
+  const [resumenParts,origenParts,trayectoriaParts,legadoParts]=parts;
+  const ficha=d?.ficha;
   const relationCount=(d?.casasOrigen?.length||0)+(d?.casasDerivadas?.length||0)+(d?.casasConectadas?.length||0)+internalBranches.length;
   const hasConnections=relationCount>0||branches.length>0;
   return <div className="public-site"><SiteHeader pathname={`/es/dinastia/${slug}`} prerendered={Boolean(initialData)}/><main className="public-main dynasty-page">
@@ -61,23 +67,25 @@ export default function DynastyPage({slug,initialData=null}) {
         {escudo?<figure className="dynasty-hero-figure"><DynastyArms dinastia={d.nombre} size={76} className="dynasty-hero-arms"/></figure>:<div className="public-page-icon"><Shield size={22}/></div>}<span>Casas y linajes · {d.editorial?'Historia de la dinastía':'Personas del Atlas'}</span>
         <h1>{d.nombre}</h1><p>{d.resumen?<LinkedText parts={resumenParts}/>:'Explora los miembros de esta casa y los territorios vinculados a sus gobiernos registrados.'}</p>
         {escudo&&<p className="dynasty-blazon"><b>{esEmblemaNoHeraldico(escudo) ? nombreEmblema(escudo)+'.' : 'Armas.'}</b> {escudo.blason}{escudo.nota&&<small> {escudo.nota}</small>}{escudo.fuentes?.map(f => <small key={f.url}> <a href={f.url} target="_blank" rel="noreferrer">{f.titulo}</a></small>)}</p>}
-        <div className="dynasty-counts"><span><b>{d.total}</b> {d.total===1?'persona registrada':'personas registradas'}</span><span><b>{relationCount}</b> {relationCount===1?'rama o conexión':'ramas y conexiones'}</span></div>
+        <div className="dynasty-counts"><span><b>{d.total}</b> {d.total===1?'persona registrada':'personas registradas'}</span><span><b>{relationCount}</b> {ficha?relationCount===1?'vínculo con otra casa':'vínculos con otras casas':relationCount===1?'rama o conexión':'ramas y conexiones'}</span></div>
         <a className="public-primary" href={atlas}>Explorar esta casa en el Atlas <ArrowRight size={15}/></a>
       </header>
       <nav className="dynasty-nav" aria-label="Secciones de la dinastía">
-        {hasConnections&&<a href="#casas">Casas de origen y ramas</a>}
-        {d.editorial&&<a href="#historia">Historia de la casa</a>}<a href="#miembros">Personas</a>{!!d.fuentes.length&&<a href="#fuentes">Bibliografía</a>}
+        {ficha&&PROFILE_NAV.es.map(([href,label])=><a key={href} href={href}>{label}</a>)}
+        {hasConnections&&<a href="#casas">{ficha?'Otras casas':'Casas de origen y ramas'}</a>}
+        {d.editorial&&!ficha&&<a href="#historia">Historia de la casa</a>}<a href="#miembros">Personas</a>{!!d.fuentes.length&&<a href="#fuentes">Bibliografía</a>}
       </nav>
+      {ficha&&<DynastyProfile ficha={ficha} parts={splitProfileParts(parts,ficha)} onPeople={showBranch}/>}
       {hasConnections&&<section id="casas" className="public-section">
         <span id="ramas" className="dynasty-anchor" aria-hidden="true"/>
-        <div className="public-section-heading"><div><span>Genealogía, herencias y alianzas</span><h2>Casas de origen y ramas</h2></div></div>
+        <div className="public-section-heading"><div><span>Genealogía, herencias y alianzas</span><h2>{ficha?'Vínculos con otras casas':'Casas de origen y ramas'}</h2></div></div>
         <p className="dynasty-intro">El parentesco entre casas y las conexiones por matrimonio o herencia se reúnen aquí. Cada vínculo documentado explica su origen y permite seguir a sus protagonistas en el árbol.</p>
         <DynastyHouseGroup title="Casa de origen" items={d.casasOrigen} relationship="Casa de origen" branches={branches}/>
         <DynastyHouseGroup title="Ramas de esta casa" items={d.casasDerivadas} relationship="Rama de esta casa" branches={branches}/>
         <DynastyHouseGroup title="Alianzas y transmisiones" items={d.casasConectadas} relationship="Casa conectada" branches={branches}/>
         {!!internalBranches.length&&<div className="dynasty-house-group"><h3>Ramas y conexiones internas</h3><div className="dynasty-branches">{internalBranches.map(r=><article key={r.id} className="public-content-card dynasty-branch"><DynastyConnection branch={r} internal/></article>)}</div></div>}
       </section>}
-      {d.editorial?<section id="historia" className="dynasty-history">
+      {ficha?null:d.editorial?<section id="historia" className="dynasty-history">
         <article className="public-content-card"><span>La formación de una casa</span><h2>Origen</h2><p><LinkedText parts={origenParts}/></p></article>
         <article className="public-content-card"><span>Herencias y alianzas</span><h2>Trayectoria</h2><p><LinkedText parts={trayectoriaParts}/></p></article>
         <article className="public-content-card"><span>Continuidades y cambios</span><h2>Legado</h2><p><LinkedText parts={legadoParts}/></p></article>
@@ -87,6 +95,7 @@ export default function DynastyPage({slug,initialData=null}) {
       {!!d.territorios.length&&<section className="public-section"><div className="public-section-heading"><div><span>El contexto territorial</span><h2>Territorios vinculados</h2></div></div><div className="public-entity-members">{d.territorios.map(t=><a key={t} href={`/es/territorio/${slugPublico(t)}`}>{t}</a>)}</div></section>}
       <section id="miembros" className="public-section"><div className="public-section-heading"><div><span>Miembros registrados en esta casa</span><h2>Personas</h2></div></div>
         <label className="public-search"><Search size={16}/><input aria-label="Buscar personas de esta casa" placeholder="Buscar nombre, título o nombre alternativo…" value={query} onChange={e=>{setQuery(e.target.value);setLimit(36);}}/><span role="status">{members.length}</span></label>
+        {ficha&&<BranchFilter ramas={ficha.ramas.filter(r=>!r.otra)} value={branch} onChange={showBranch}/>}
         <div className="public-person-grid">{members.slice(0,limit).map(p=><PersonaMiniCard key={p.id} persona={p} compact/>)}</div>
         {!members.length&&<p>No hay personas que coincidan con esta búsqueda.</p>}
         {members.length>limit&&<button className="public-secondary dynasty-more" onClick={()=>setLimit(n=>n+36)}>Mostrar más personas ({limit} de {members.length})</button>}

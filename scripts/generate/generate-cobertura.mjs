@@ -101,6 +101,12 @@ async function readDir(dir, filter = () => true) {
   return out;
 }
 
+// An alias repeats the data of its house in another file: each house counts once.
+function contarFichas(metas) {
+  const casas = [...new Map(metas.filter(d => d.slug).map(d => [d.nombre, d])).values()];
+  return {mayores: casas.filter(d => d.ficha).length, breves: casas.filter(d => d.editorial && !d.ficha).length, total: casas.length};
+}
+
 export async function medirCompletitud() {
   const english = await readDir('public/english-meta', f => /^(person|dynasty|territory|story|event)-/.test(f));
   const enByEsPath = new Map(english.filter(e => e.esPath).map(e => [e.esPath, e]));
@@ -140,6 +146,8 @@ export async function medirCompletitud() {
   });
   const grupos = {persona: personas, dinastia: dinastias, territorio: territorios, evento: eventos, historia: historias};
   return {
+    // V13: houses with a full profile, among those with a text of their own and all of them.
+    casas: contarFichas(dinastiasMeta),
     resumen: Object.fromEntries(Object.entries(grupos).map(([tipo, rows]) => [tipo, summarize(rows, LABELS[tipo])])),
     criterios: LABELS,
     cola: Object.fromEntries(Object.entries(grupos).map(([tipo, rows]) => [tipo, workQueue(rows).map(r => ({id: r.id, nombre: r.nombre, ruta: r.ruta,
@@ -162,7 +170,7 @@ export function seccionCompletitud(c) {
   const colas = TIPOS.map(([tipo, label]) => `<h3>${esc(label)}: siguientes en la cola</h3>${tabla(['Ficha', 'Importancia', 'Nivel', '%', 'Falta'],
     c.cola[tipo].slice(0, 60).map(r => [r.nombre, r.importancia, r.nivel, r.pct, r.faltan.map(k => c.criterios[tipo][k] || k).join(' · ')]))}`).join('');
   return `<h2>Completitud de las fichas</h2><p>Cada ficha se mide con lo que le corresponde según su tipo y su caso (el cónyuge solo cuenta si tuvo hijos; la fuente de gobierno, si gobernó; la biografía extensa, en las figuras capitales). La cola ordena primero las casi completas y, dentro de cada escalón, las más importantes.</p>
-${resumen}${faltas}${colas}`;
+${resumen}${c.casas ? `<p>Casas: ${c.casas.mayores} con ficha mayor (capítulos, ramas, tierras y matrimonios), ${c.casas.breves} con ficha breve y ${c.casas.total - c.casas.mayores - c.casas.breves} sin texto propio.</p>` : ''}${faltas}${colas}`;
 }
 
 export function paginaCobertura(r) {

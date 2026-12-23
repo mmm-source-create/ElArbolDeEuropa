@@ -5,6 +5,9 @@ import {HISTORIA_DINASTIAS,DINASTIA_ALIASES,RAMAS_DINASTICAS,TIPOS_RAMAS} from '
 import {SOURCES} from '../../content/sources.js';
 import {slugPublico,slugBasePersona} from '../people/personLabels.js';
 import {canonicalDynasty,dynastyAliasesFor} from '../../data/dynastyAliases.js';
+import {FICHAS_DINASTIAS} from '../../content/dinastias/fichas.js';
+import {FUENTES_FICHAS_DINASTIAS} from '../../content/dinastias/fichasFuentes.js';
+import {auditDynastyProfile,branchByPerson,buildDynastyProfile} from './dynastyBranches.js';
 import {HOUSE_PARENTS} from '../../content/dinastias/houseRelations.js';
 
 export function auditDynasties(personas) {
@@ -33,6 +36,7 @@ export function auditDynasties(personas) {
   const visit=(name,path=[])=>{if(path.includes(name)){add(name,'Ciclo entre casas cadetes');return;}for(const r of edges.filter(r=>r.origen===name))visit(r.destino,[...path,name]);};
   for(const name of names)visit(name);
   for(const [alias,target] of Object.entries(DINASTIA_ALIASES))if(!names.has(target)||alias===target)add(alias,'Alias dinástico inválido');
+  for(const profile of Object.values(FICHAS_DINASTIAS))for(const message of auditDynastyProfile(profile,personas))add(profile.casa,message);
   return issues;
 }
 
@@ -62,7 +66,12 @@ export function buildDynastyPages(personas) {
       .filter(name=>name!==nombre&&!origins.includes(name)&&!children.includes(name))
       .sort((a,b)=>a.localeCompare(b,'es'));
     const connectedHouse=name=>({...houseRef(name),conexiones:branches.filter(r=>r.origen===name||r.destino===name).map(r=>r.id)});
-    return {nombre,slug:slugPublico(nombre),aliases:dynastyAliasesFor(nombre),editorial:Boolean(h),resumen:h?.resumen||'',origen:h?.origen||'',trayectoria:h?.trayectoria||'',legado:h?.legado||'',territorios:[...new Set([...(h?.territorios||[]),...governments.map(g=>g.territorio)])],protagonistas:(h?.protagonistas||members.slice(0,6).map(p=>p.id)).map(ref),miembros:members.map(p=>ref(p.id)),total:members.length,gobiernos:governments,ramas:branches,fuentes:(h?.fuentes||[]).map(source),
+    // V13: the full profile, when the house has one, and the branch of each member.
+    const profile=FICHAS_DINASTIAS[nombre];
+    const branchOf=profile?branchByPerson(profile,personas):new Map();
+    const sources=[...new Set([...FUENTES_FICHAS_DINASTIAS.filter(f=>f.casas.includes(nombre)).map(f=>f.url),...(h?.fuentes||[])])];
+    return {nombre,slug:slugPublico(nombre),aliases:dynastyAliasesFor(nombre),editorial:Boolean(h),resumen:h?.resumen||'',origen:h?.origen||'',trayectoria:h?.trayectoria||'',legado:h?.legado||'',territorios:[...new Set([...(h?.territorios||[]),...governments.map(g=>g.territorio)])],protagonistas:(h?.protagonistas||members.slice(0,6).map(p=>p.id)).map(ref),miembros:members.map(p=>branchOf.has(p.id)?{...ref(p.id),rama:branchOf.get(p.id)}:ref(p.id)),total:members.length,gobiernos:governments,ramas:branches,fuentes:sources.map(source),
+      ...(profile?{ficha:buildDynastyProfile(profile,personas,ref),...(profile.sinEnlace?{sinEnlace:profile.sinEnlace}:{})}:{}),
       casasOrigen:origins.map(connectedHouse),
       casasDerivadas:children.map(connectedHouse),
       casasConectadas:connected.map(connectedHouse)};
