@@ -43,6 +43,21 @@ export function resolveHostingRoute(url) {
   return {asset: url.pathname};
 }
 
+// The root opens the edition of the visitor's first language: Spanish and the other
+// languages of Spain go to /es, everyone else to /en. Without Accept-Language
+// (search engines) it keeps the permanent redirect to /es, and so do old links
+// that carry a panel or a person, which belong to the Spanish application.
+const SPANISH_EDITION=new Set(['es','ca','gl','eu','ast','an']);
+export function rootLanguageRedirect(url,acceptLanguage){
+  if(url.pathname!=='/'||!acceptLanguage||['persona','panel','atlas'].some(key=>url.searchParams.has(key)))return null;
+  const first=acceptLanguage.split(',').map((entry,order)=>{
+    const [tag,...parameters]=entry.trim().toLowerCase().split(';');
+    const quality=Number(parameters.map(p=>p.trim()).find(p=>p.startsWith('q='))?.slice(2)??1);
+    return {language:tag.split('-')[0],quality:Number.isFinite(quality)?quality:0,order};
+  }).filter(({language,quality})=>/^[a-z]{2,3}$/.test(language)&&quality>0).sort((a,b)=>b.quality-a.quality||a.order-b.order)[0];
+  return first?(SPANISH_EDITION.has(first.language)?'/es':'/en'):null;
+}
+
 // La CSP de routes.json ya es la de Cloudflare; se conserva el punto de extensión.
 export function cloudflareCsp(value) {
   return value;
