@@ -70,7 +70,7 @@ export async function prepareCloudflare(source='dist', target='.cloudflare/asset
   async function copy(dir=''){
     for(const entry of await fs.readdir(path.join(source,dir),{withFileTypes:true})){
       const relative=path.join(dir,entry.name);
-      if(/ \d+(?:\.|$)/.test(entry.name)||['.vite','english-meta','ssg-report.json','ssg-audit.json','map-audit'].includes(relative)){excluded.push(relative);continue;}
+      if(/ \d+(?:\.|$)/.test(entry.name)||['.vite',PORTRAITS_DIR,'english-meta','ssg-report.json','ssg-audit.json','map-audit'].includes(relative)){excluded.push(relative);continue;}
       // 7.5.0: the data of each day page is already in its HTML.
       if(/^catalogos\/(dia|day)-\d\d-\d\d\.json$/.test(relative.split(path.sep).join('/')))continue;
       // 8.1.0: nor is the data of each event page.
@@ -83,7 +83,6 @@ export async function prepareCloudflare(source='dist', target='.cloudflare/asset
   }
   await copy();
   // V13 · The portraits are published by their own Worker (wrangler.retratos.jsonc).
-  // They stay in the main package too until production has served them from there.
   await fs.rm(portraitsTarget,{recursive:true,force:true});
   await fs.cp(path.join(source,PORTRAITS_DIR),path.join(portraitsTarget,PORTRAITS_DIR),{recursive:true,filter:file=>!/ \d+(?:\.|$)/.test(path.basename(file))});
   await fs.writeFile(path.join(portraitsTarget,'_headers'),staticHeadersFile());

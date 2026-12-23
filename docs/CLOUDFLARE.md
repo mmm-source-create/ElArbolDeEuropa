@@ -86,4 +86,4 @@ Una versión de un Worker gratuito admite 20.000 archivos y los retratos con sus
 - **Orden.** El empaquetado escribe `.cloudflare/assets` y `.cloudflare/retratos`. GitHub publica primero los retratos, los comprueba con `scripts/check-retratos.mjs` y después publica la web.
 - **Vistas previas y `wrangler dev`.** No usan el dominio, así que el Worker principal redirige `/personas-img/` a los retratos publicados. Un retrato nuevo no se ve ahí hasta que se fusiona; en local se ve con `npm run dev`.
 - **Margen.** El límite se comprueba en los dos paquetes y el despliegue avisa cuando a cualquiera le quedan menos de 2.000 archivos.
-- **Vuelta atrás.** Con los retratos en el paquete principal, basta con borrar la ruta.
+- **Vuelta atrás.** El paquete principal ya no lleva los retratos: antes de borrar la ruta hay que volver a incluirlos (quitar `PORTRAITS_DIR` de los excluidos en `scripts/prepare-cloudflare.mjs`) y desplegar.

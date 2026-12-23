@@ -45,7 +45,7 @@ export default {
     }
     // V13: on the domain, /personas-img/ belongs to the portraits Worker and never
     // gets here. Hosts without that route (previews, wrangler dev) use the published ones.
-    if (url.pathname.startsWith('/personas-img/') && !/(?:^|\.)treeofeurope\.eu$/.test(url.hostname)) {
+    if (url.pathname.startsWith('/personas-img/') && (env.DEPLOYMENT_ENV !== 'production' || url.hostname.endsWith('.workers.dev'))) {
       return secure(new Response(null, {status: 302, headers: {Location: `https://www.treeofeurope.eu${url.pathname}`}}), request, env);
     }
     const route = resolveHostingRoute(url);
