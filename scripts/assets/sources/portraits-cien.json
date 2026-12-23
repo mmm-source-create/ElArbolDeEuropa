@@ -1,0 +1,218 @@
+{
+  "JUANGEORGEBRAND": {
+    "cache": ".cache/portraits-cien/JUANGEORGEBRAND.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/JohannGeorg1564.JPG/960px-JohannGeorg1564.JPG",
+    "metadata": "https://commons.wikimedia.org/wiki/File:JohannGeorg1564.JPG",
+    "reviewedAt": "2026-12-23"
+  },
+  "FREDCHRISTIANSAX": {
+    "cache": ".cache/portraits-cien/FREDCHRISTIANSAX.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Anton_Raphael_Mengs_006.jpg/960px-Anton_Raphael_Mengs_006.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Anton_Raphael_Mengs_006.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "FREDANSBACH": {
+    "cache": ".cache/portraits-cien/FREDANSBACH.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Sebald_Friedrich2.JPG",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Sebald_Friedrich2.JPG",
+    "reviewedAt": "2026-12-23"
+  },
+  "FELIPLANC": {
+    "cache": ".cache/portraits-cien/FELIPLANC.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Filipa_de_Lencastre%2C_Rainha_de_Portugal_-_The_Portuguese_Genealogy_%28Genealogia_dos_Reis_de_Portugal%29.png/960px-Filipa_de_Lencastre%2C_Rainha_de_Portugal_-_The_Portuguese_Genealogy_%28Genealogia_dos_Reis_de_Portugal%29.png",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Filipa_de_Lencastre,_Rainha_de_Portugal_-_The_Portuguese_Genealogy_(Genealogia_dos_Reis_de_Portugal).png",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.3,
+      0.95,
+      0.0,
+      1
+    ]
+  },
+  "FERDMARIABAV": {
+    "cache": ".cache/portraits-cien/FERDMARIABAV.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/8/89/Ferdinand_Maria_of_Bavaria.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Ferdinand_Maria_of_Bavaria.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "WILLIAMFREDNASSAU": {
+    "cache": ".cache/portraits-cien/WILLIAMFREDNASSAU.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Willem_Frederik_van_Nassau.jpg/960px-Willem_Frederik_van_Nassau.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Willem_Frederik_van_Nassau.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "MARIAJOSEPHAAUSTRIASAX": {
+    "cache": ".cache/portraits-cien/MARIAJOSEPHAAUSTRIASAX.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Maria_Josepha_von_Sachsen-Litauen-Polen-%C3%96sterreich.jpg/960px-Maria_Josepha_von_Sachsen-Litauen-Polen-%C3%96sterreich.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Maria_Josepha_von_Sachsen-Litauen-Polen-%C3%96sterreich.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "ROBERT2SCOT": {
+    "cache": ".cache/portraits-cien/ROBERT2SCOT.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/7/73/Robert_II_%28Alba%29_i.JPG",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Robert_II_(Alba)_i.JPG",
+    "reviewedAt": "2026-12-23"
+  },
+  "ANNAPRUSSIA": {
+    "cache": ".cache/portraits-cien/ANNAPRUSSIA.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/4/4d/AnnaPreu%C3%9FenBrand.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:AnnaPreu%C3%9FenBrand.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "DONJUANMAN": {
+    "cache": ".cache/portraits-cien/DONJUANMAN.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/0/06/Don_Juan_Manuel.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Don_Juan_Manuel.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "ENRIQUE13": {
+    "cache": ".cache/portraits-cien/ENRIQUE13.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/6/60/Heinrich_XIII._%28Bayern%29.png",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Heinrich_XIII._(Bayern).png",
+    "reviewedAt": "2026-12-23"
+  },
+  "ERNSTCASIMIRNASSAU": {
+    "cache": ".cache/portraits-cien/ERNSTCASIMIRNASSAU.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Ernst_Casimir_van_Nassau.jpg/960px-Ernst_Casimir_van_Nassau.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Ernst_Casimir_van_Nassau.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "GEORGEBRUNSCAL": {
+    "cache": ".cache/portraits-cien/GEORGEBRUNSCAL.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/d/df/GeorgCalenberg-1-.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:GeorgCalenberg-1-.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "MARIAAMALIAHAB1701": {
+    "cache": ".cache/portraits-cien/MARIAAMALIAHAB1701.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Maria_Amalia_of_Austriakaiserin.jpg/960px-Maria_Amalia_of_Austriakaiserin.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Maria_Amalia_of_Austriakaiserin.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "MARIAANABAVIERA": {
+    "cache": ".cache/portraits-cien/MARIAANABAVIERA.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/8/82/Jan_Cornelisz._Vermeyen_005.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Jan_Cornelisz._Vermeyen_005.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.05,
+      0.98,
+      0,
+      0.72
+    ]
+  },
+  "PIEROLORENZOMEDICI": {
+    "cache": ".cache/portraits-cien/PIEROLORENZOMEDICI.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Agnolo_Bronzino_-_Piero_il_Fatuo.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Agnolo_Bronzino_-_Piero_il_Fatuo.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "SOPHIADOROTHEAHAN": {
+    "cache": ".cache/portraits-cien/SOPHIADOROTHEAHAN.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Queen_Sophie_Dorothea_of_Prussia.jpg/960px-Queen_Sophie_Dorothea_of_Prussia.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Queen_Sophie_Dorothea_of_Prussia.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "ANABOHSIL": {
+    "cache": ".cache/portraits-cien/ANABOHSIL.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Jadwiga_%C5%9Al%C4%85ska.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Jadwiga_%C5%9Al%C4%85ska.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0,
+      1,
+      0,
+      0.7
+    ]
+  },
+  "CHRISTIANALBERTHG": {
+    "cache": ".cache/portraits-cien/CHRISTIANALBERTHG.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Christian_Albrecht_von_Holstein-Gottorf.jpg/960px-Christian_Albrecht_von_Holstein-Gottorf.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Christian_Albrecht_von_Holstein-Gottorf.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.05,
+      0.95,
+      0.05,
+      0.75
+    ]
+  },
+  "FRED3HOLGOTT": {
+    "cache": ".cache/portraits-cien/FRED3HOLGOTT.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Frederick_III%2C_Duke_of_Holstein-Gottorp_by_David_Kl%C3%B6cker_Ehrenstrahl_%28crop%29.jpg/960px-Frederick_III%2C_Duke_of_Holstein-Gottorp_by_David_Kl%C3%B6cker_Ehrenstrahl_%28crop%29.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Frederick_III,_Duke_of_Holstein-Gottorp_by_David_Kl%C3%B6cker_Ehrenstrahl_(crop).jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "JOACHIM2BRAND": {
+    "cache": ".cache/portraits-cien/JOACHIM2BRAND.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Joachim_II_of_Brandenburg_by_Lucas_Cranach_the_Younger.jpg/960px-Joachim_II_of_Brandenburg_by_Lucas_Cranach_the_Younger.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Joachim_II_of_Brandenburg_by_Lucas_Cranach_the_Younger.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "JOHN4NASSAU": {
+    "cache": ".cache/portraits-cien/JOHN4NASSAU.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Bernaert_van_Orley_%28Netherlandish_-_Johan_IV_van_Nassau_and_His_Wife_Maria_van_Loon-Heinsberg_-_Google_Art_Project.jpg/960px-Bernaert_van_Orley_%28Netherlandish_-_Johan_IV_van_Nassau_and_His_Wife_Maria_van_Loon-Heinsberg_-_Google_Art_Project.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Bernaert_van_Orley_(Netherlandish_-_Johan_IV_van_Nassau_and_His_Wife_Maria_van_Loon-Heinsberg_-_Google_Art_Project.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.01,
+      0.45,
+      0.24,
+      0.95
+    ]
+  },
+  "JOHANNGEORG2SAX": {
+    "cache": ".cache/portraits-cien/JOHANNGEORG2SAX.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Johan_Georg_II_Johann_Fink%2C_vor_1675.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Johan_Georg_II_Johann_Fink,_vor_1675.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "LUISASAB": {
+    "cache": ".cache/portraits-cien/LUISASAB.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Bemberg_fondation_Toulouse_-_Portrait_de_Louise_de_Savoie%2C_m%C3%A8re_de_Fran%C3%A7ois_Ier_-_%C3%89cole_De_Jean_Clouet_%281475%3B1485-1540%29_22x17_Inv.1013.jpg/960px-Bemberg_fondation_Toulouse_-_Portrait_de_Louise_de_Savoie%2C_m%C3%A8re_de_Fran%C3%A7ois_Ier_-_%C3%89cole_De_Jean_Clouet_%281475%3B1485-1540%29_22x17_Inv.1013.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Bemberg_fondation_Toulouse_-_Portrait_de_Louise_de_Savoie,_m%C3%A8re_de_Fran%C3%A7ois_Ier_-_%C3%89cole_De_Jean_Clouet_(1475;1485-1540)_22x17_Inv.1013.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "OTTORICOMEISSEN": {
+    "cache": ".cache/portraits-cien/OTTORICOMEISSEN.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Freiberg_Otto_der_Reiche_Brunnendenkmal.jpg/960px-Freiberg_Otto_der_Reiche_Brunnendenkmal.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Freiberg_Otto_der_Reiche_Brunnendenkmal.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.12,
+      0.88,
+      0.03,
+      0.64
+    ]
+  },
+  "SOPHIAPALHAN": {
+    "cache": ".cache/portraits-cien/SOPHIAPALHAN.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Sophie_von_der_Pfalz_von_Peter_Lely.jpg/960px-Sophie_von_der_Pfalz_von_Peter_Lely.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Sophie_von_der_Pfalz_von_Peter_Lely.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "FRED4HOLGOTT": {
+    "cache": ".cache/portraits-cien/FRED4HOLGOTT.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Frederik_IV_af_Slesvig-Holsten-Gottorp.jpg/960px-Frederik_IV_af_Slesvig-Holsten-Gottorp.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Frederik_IV_af_Slesvig-Holsten-Gottorp.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "JOHNADOLFGOTT": {
+    "cache": ".cache/portraits-cien/JOHNADOLFGOTT.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Johann_Adolf_von_Holstein_Gottorp.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Johann_Adolf_von_Holstein_Gottorp.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "JOHANNGEORG4SAX": {
+    "cache": ".cache/portraits-cien/JOHANNGEORG4SAX.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Jan_Jerzy_IV_4.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Jan_Jerzy_IV_4.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "JOHN6NASSAU": {
+    "cache": ".cache/portraits-cien/JOHN6NASSAU.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Portret_van_Jan_de_Oude_%281535-1606%29._Graaf_van_Nassau_Rijksmuseum_SK-A-538.jpeg/960px-Portret_van_Jan_de_Oude_%281535-1606%29._Graaf_van_Nassau_Rijksmuseum_SK-A-538.jpeg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Portret_van_Jan_de_Oude_(1535-1606)._Graaf_van_Nassau_Rijksmuseum_SK-A-538.jpeg",
+    "reviewedAt": "2026-12-23"
+  }
+}
