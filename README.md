@@ -8,7 +8,7 @@ Atlas histórico y genealógico para explorar personas, dinastías, territorios 
 
 ## Qué hay dentro
 
-Unas 3.570 personas, 590 casas, 1.070 territorios, 69 historias guiadas y 60 acontecimientos, con sus fichas públicas en los dos idiomas. Además de Europa, el árbol recoge a sus vecinos con los que se cruzan las familias reinantes, del Imperio otomano y Georgia al kanato kazajo:
+Unas 4.170 personas, 610 casas, 1.070 territorios, 69 historias guiadas y 90 acontecimientos, con sus fichas públicas en los dos idiomas. Además de Europa, el árbol recoge a sus vecinos con los que se cruzan las familias reinantes, del Imperio otomano y Georgia al kanato kazajo:
 
 - **El Atlas:** busca una persona para ver su árbol, su biografía, su cronología y los territorios que gobernó. El año global limita el mapa a los gobiernos registrados entonces; de 1789 a 1815, el mapa y los gobiernos avanzan mes a mes.
 - **Fichas** de [personas](https://www.treeofeurope.eu/es/), [dinastías](https://www.treeofeurope.eu/es/dinastias), [territorios](https://www.treeofeurope.eu/es/territorios) y [acontecimientos](https://www.treeofeurope.eu/es/eventos), con biografías enlazadas, retratos acreditados, escudos y fuentes.
@@ -25,7 +25,7 @@ Los criterios editoriales (fuentes preferentes, fechas, nombres, retratos, edici
 
 El panel interno de cobertura (`/interno/cobertura/`, se genera con `npm run generate`) mide lo que le falta a la base: lo completa que está cada ficha según lo que le corresponde, los territorios que el mapa pinta sin gobernantes y la cobertura por casa y por siglo. El [plan V11](docs/v11/plan-v11.md) explica los criterios y el orden de trabajo.
 
-Tras la V11 (21 de diciembre de 2026), 282 de las 3.565 fichas de personas tienen todo lo que les corresponde y 960 están a una o dos cosas de tenerlo; los 60 acontecimientos y las 69 historias están completos. Lo que más falta en las personas es el retrato, la filiación con fuente y la fecha con fuente.
+Tras la V13 (23 de diciembre de 2026), 674 de las 4.171 fichas de personas tienen todo lo que les corresponde y 728 están a una o dos cosas de tenerlo; los 90 acontecimientos y las 69 historias están completos. Lo que más falta en las personas es el retrato, la filiación con fuente y la fecha con fuente. La [comparación al cierre de la V13](docs/v13/cierre-v13.md) recoge el resto de las cifras.
 
 ## Instalación y validación
 

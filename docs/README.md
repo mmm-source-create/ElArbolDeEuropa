@@ -35,6 +35,7 @@ compilar, empieza por el [README del proyecto](../README.md).
 
 ## Resultados de revisión
 
+- [V13: comparación al cierre](v13/cierre-v13.md).
 - [6.8.0: tercera entrega de la V7, gobiernos de 1801–1815](releases/6.8.0.md).
 - [7.2.0: pensadores de Gnonai en el árbol y enlace a sus perfiles](releases/7.2.0.md).
 - [7.1.0: «Hoy en la Historia» en la portada](releases/7.1.0.md).
