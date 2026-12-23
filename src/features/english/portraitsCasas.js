@@ -226,5 +226,148 @@ export const PORTRAITS_CASAS_EN={
     "alt": "Vilhelmine of Denmark with a wreath of roses and a white gown",
     "nota": "Painted when she was seventeen, before her first marriage.",
     "derechos": "Public domain"
+  },
+  "ANTONIO1SAJ": {
+    "tipo": "Portrait",
+    "obra": "Anthony, King of Saxony",
+    "autor": "Carl Christian Vogel von Vogelstein",
+    "fecha": "First half of the 19th century",
+    "alt": "Anthony of Saxony in a red uniform with a green sash",
+    "derechos": "Public domain"
+  },
+  "FEDAUG2SAJ": {
+    "tipo": "Portrait",
+    "obra": "Frederick Augustus II of Saxony",
+    "autor": "Carl Christian Vogel von Vogelstein",
+    "fecha": "First half of the 19th century",
+    "alt": "Frederick Augustus II of Saxony in a dark coat with orders before a red curtain",
+    "derechos": "Public domain"
+  },
+  "JUAN1SAJ": {
+    "tipo": "Photograph",
+    "obra": "King John of Saxony",
+    "autor": "Josef Albert",
+    "fecha": "About 1860",
+    "alt": "John of Saxony seated in a dark coat with a cane",
+    "derechos": "Public domain"
+  },
+  "ALBERTO1SAJ": {
+    "tipo": "Photograph",
+    "obra": "King Albert of Saxony",
+    "autor": "Nicola Perscheid",
+    "fecha": "Before 1902",
+    "alt": "Albert of Saxony in a military greatcoat with crosses at his neck and chest",
+    "derechos": "Public domain"
+  },
+  "CAROLAVASA": {
+    "tipo": "Photograph",
+    "obra": "Queen Carola of Saxony",
+    "autor": "Paul Belkner",
+    "fecha": "1887",
+    "alt": "Carola of Vasa in profile with a lace cap and strings of pearls",
+    "derechos": "Public domain"
+  },
+  "MARIAJOSEFASAJESP": {
+    "tipo": "Portrait",
+    "obra": "Maria Josepha Amalia of Saxony, Queen of Spain",
+    "autor": "Attributed on Commons to Francisco Lacoma",
+    "fecha": "Between 1819 and 1829",
+    "alt": "Maria Josepha Amalia of Saxony with a white-feathered diadem and a pale gown",
+    "derechos": "Public domain"
+  },
+  "CARFEDWEIM": {
+    "tipo": "Portrait",
+    "obra": "Charles Frederick of Saxe-Weimar-Eisenach",
+    "autor": "Johann Friedrich August Tischbein",
+    "fecha": "Before 1812",
+    "alt": "The young Charles Frederick in a dark coat and white cravat, in an oval",
+    "derechos": "Public domain"
+  },
+  "CARALEXWEIM": {
+    "tipo": "Photograph",
+    "obra": "Grand Duke Charles Alexander",
+    "autor": "Ludwig Held",
+    "fecha": "Second half of the 19th century",
+    "institucion": "Museo del palacio, Weimar",
+    "alt": "Charles Alexander of Saxe-Weimar-Eisenach in cuirassier uniform",
+    "derechos": "Public domain"
+  },
+  "ERNESTO2SCG": {
+    "tipo": "Photograph",
+    "obra": "Ernest II, Duke of Saxe-Coburg and Gotha",
+    "autor": "Eduard Uhlenhuth",
+    "fecha": "About 1880",
+    "institucion": "Royal Collection",
+    "alt": "Ernest II with a goatee and moustache and a flower in his buttonhole",
+    "derechos": "Public domain"
+  },
+  "AURORAKONIG": {
+    "tipo": "Portrait",
+    "obra": "Maria Aurora von Königsmarck",
+    "autor": "Unknown painter",
+    "fecha": "About 1700",
+    "alt": "Aurora von Königsmarck with pearls in her hair and a grey mantle",
+    "derechos": "Public domain"
+  },
+  "FED1GOTHA": {
+    "tipo": "Portrait",
+    "obra": "Frederick I of Saxe-Gotha-Altenburg",
+    "autor": "Attributed to Christian Schilbach",
+    "fecha": "Late 17th century",
+    "alt": "Frederick I of Saxe-Gotha in a long wig, armour and a red bow",
+    "derechos": "Public domain"
+  },
+  "FED2GOTHA": {
+    "tipo": "Portrait",
+    "obra": "Frederick II of Saxe-Gotha-Altenburg",
+    "autor": "Christian Schilbach",
+    "fecha": "First third of the 18th century",
+    "institucion": "Castillo de Friedenstein, Gotha",
+    "alt": "Frederick II of Saxe-Gotha in a white wig and gold-embroidered coat",
+    "derechos": "Public domain"
+  },
+  "GUIERNWEIM": {
+    "tipo": "Portrait",
+    "obra": "William Ernest, Duke of Saxe-Weimar",
+    "autor": "Unknown painter",
+    "fecha": "About 1700",
+    "alt": "William Ernest of Saxe-Weimar in a white wig and armour",
+    "derechos": "Public domain"
+  },
+  "ERNAUG1WEIM": {
+    "tipo": "Portrait",
+    "obra": "Ernest Augustus I of Saxe-Weimar-Eisenach",
+    "autor": "Unknown painter",
+    "fecha": "Between 1700 and 1740",
+    "institucion": "Neues Museum, Weimar",
+    "alt": "Ernest Augustus I of Saxe-Weimar in armour and a red ermine-lined mantle",
+    "derechos": "Public domain"
+  },
+  "ANAAMALIAWEIM": {
+    "tipo": "Portrait",
+    "obra": "Anna Amalia, Duchess of Saxe-Weimar",
+    "autor": "Johann Ernst Heinsius",
+    "fecha": "Second half of the 18th century",
+    "institucion": "Museo Goethe, Fráncfort",
+    "alt": "Anna Amalia of Brunswick with a high hairstyle and golden gown, holding rolled sheets",
+    "derechos": "Public domain"
+  },
+  "ALBERTOCONSORTE": {
+    "tipo": "Photograph",
+    "obra": "Prince Albert",
+    "autor": "Roger Fenton",
+    "fecha": "May 1854",
+    "institucion": "Royal Collection",
+    "alt": "Prince Albert with a moustache, in a black coat and tie",
+    "derechos": "Public domain"
+  },
+  "JORGE2MEI": {
+    "tipo": "Photograph",
+    "obra": "George II, Duke of Saxe-Meiningen",
+    "autor": "Unknown photographer",
+    "fecha": "1871",
+    "institucion": "Royal Collection",
+    "alt": "George II of Saxe-Meiningen in uniform, with a long beard and folded arms",
+    "derechos": "Public domain"
   }
 };
