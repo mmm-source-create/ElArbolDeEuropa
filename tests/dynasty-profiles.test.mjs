@@ -7,6 +7,12 @@ import {FICHAS_DINASTIAS} from '../src/content/dinastias/fichas.js';
 import {FUENTES_FICHAS_DINASTIAS} from '../src/content/dinastias/fichasFuentes.js';
 import {auditDynastyProfile, branchByPerson, branchSummaries, buildDynastyProfile, landsIn, mapYears} from '../src/domain/genealogy/dynastyBranches.js';
 import {dynastyTexts, splitProfileParts} from '../src/domain/genealogy/dynastyTexts.js';
+import DynastyArms from '../src/components/DynastyArms.jsx';
+import {CHARGES} from '../src/components/armsCharges.js';
+import {escudoDe} from '../src/content/dinastias/escudos.js';
+import {ARMS_V13} from '../src/content/dinastias/escudosV13.js';
+import {createElement} from 'react';
+import {renderToStaticMarkup} from 'react-dom/server';
 import {PERSONAS} from '../src/data/personas.js';
 import {slugPublico} from '../src/domain/people/personLabels.js';
 
@@ -32,7 +38,7 @@ test('each profile has its own reliable sources', () => {
   for (const {url, casas} of FUENTES_FICHAS_DINASTIAS) {
     assert.match(url, /^https:\/\//);
     assert.doesNotMatch(url, /wikipedia|wikimedia/i);
-    for (const casa of casas) assert.ok(FICHAS_DINASTIAS[casa] || CASAS_BREVES[casa], casa);
+    for (const casa of casas) assert.ok(FICHAS_DINASTIAS[casa] || CASAS_BREVES[casa] || escudoDe(casa), casa);
   }
 });
 
@@ -111,4 +117,36 @@ test('the short texts of the houses are complete in both languages and have a so
     }
     assert.ok(FUENTES_FICHAS_DINASTIAS.some(f => f.casas.includes(casa)), casa);
   }
+});
+
+test('ten houses show how their arms changed, with date, blazon, source and credit', () => {
+  const galleries = profiles.filter(profile => profile.armas);
+  assert.deepEqual(galleries.map(profile => profile.casa).sort((a, b) => a.localeCompare(b, 'es')),
+    ['Anjou', 'Borbón', 'Estuardo', 'Habsburgo', 'Jagellón', 'Luxemburgo', 'Piast', 'Plantagenet', 'Valois', 'Wittelsbach']);
+  for (const {casa, armas} of galleries) {
+    assert.ok(armas.length >= 4, casa);
+    const years = armas.map(item => item.periodo);
+    assert.equal(armas.filter(item => /\d{4}|siglo/i.test(item.periodo)).length, years.length, casa);
+    for (const item of armas) {
+      for (const key of ['titulo', 'title', 'period', 'blason', 'blazon', 'texto', 'text']) assert.ok(item[key]?.length > 3, `${casa} ${item.periodo} ${key}`);
+      assert.match(item.fuente.url, /^https:/);
+      assert.ok(item.fuente.titulo && item.fuente.localizador, casa);
+      // A reviewed image with its author and licence, or a drawing of the Atlas from the blazon.
+      const image = item.escudo && escudoDe(item.escudo).imagen;
+      assert.ok(item.dibujo ? !item.escudo : image?.autor && image.licencia && image.fuente, `${casa} ${item.periodo}`);
+    }
+  }
+});
+
+// Every layer must draw something: an unknown figure or field would leave a silent gap in the shield.
+const layersOf = capas => capas.flatMap(capa => [capa, ...(Array.isArray(capa[1]) ? (Array.isArray(capa[1][0]?.[0]) ? capa[1].flatMap(layersOf) : layersOf(capa[1])) : [])]);
+test('the shields drawn by the Atlas use only known figures and cite their blazon', () => {
+  const drawn = [...Object.entries(ARMS_V13), ...profiles.flatMap(profile => (profile.armas || []).filter(item => item.dibujo).map(item => [`${profile.casa} ${item.periodo}`, {blason: item.blason, capas: item.dibujo}]))];
+  for (const [name, arms] of drawn) {
+    for (const capa of layersOf(arms.capas)) {
+      if (['figura', 'pieza', 'sembrado', 'trocado', 'figura-jaquelada'].includes(capa[0])) assert.ok(CHARGES[capa[1]], `${name}: ${capa[1]}`);
+      assert.notEqual(renderToStaticMarkup(createElement(DynastyArms, {arms: {blason: 'x', capas: [capa]}})), renderToStaticMarkup(createElement(DynastyArms, {arms: {blason: 'x', capas: []}})), `${name}: ${capa[0]}`);
+    }
+  }
+  for (const [house, arms] of Object.entries(ARMS_V13)) assert.ok(arms.en.blazon && arms.en.note && arms.fuentes.every(source => source.voz && source.url), house);
 });

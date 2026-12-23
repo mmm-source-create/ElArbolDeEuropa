@@ -2,7 +2,7 @@ import Breadcrumbs from '../../components/Breadcrumbs.jsx';
 import EntityEvidence from '../../components/ClaimLink.jsx';
 import '../public/thumbnailLookup.js';
 import {escudoDe,nombreEmblema} from '../../content/dinastias/escudos.js';
-import DynastyArms from '../../components/DynastyArms.jsx';
+import DynastyArms, {ArmsCredit, ArmsSources} from '../../components/DynastyArms.jsx';
 import {useState} from 'react';
 import {ArrowRight,Search,Shield} from 'lucide-react';
 import LinkedText,{linkedParts} from '../public/LinkedText.jsx';
@@ -46,7 +46,7 @@ function EnglishDynasty({data:d}){
   <header className="public-page-title dynasty-hero">
    {d.arms?<figure className="dynasty-hero-figure"><DynastyArms dinastia={d.key} size={76} locale="en"/></figure>:<div className="public-page-icon"><Shield size={22}/></div>}
    <span>{`Houses and lineages · ${historySections.length?'History of the house':'People in the Atlas'}`}</span><h1>{d.nombre}</h1>{d.resumen?.trim()&&<p><LinkedText parts={resumenParts}/></p>}
-   {d.arms?.blazon&&<p className="dynasty-blazon"><b>{nombreEmblema(escudoDe(d.key),'en')}.</b> {d.arms.blazon}{d.arms.note&&<small> {d.arms.note}</small>}</p>}
+   {d.arms?.blazon&&<p className="dynasty-blazon"><b>{nombreEmblema(escudoDe(d.key),'en')}.</b> {d.arms.blazon}{d.arms.note&&<small> {d.arms.note}</small>}{d.arms.fuentes&&<ArmsSources fuentes={d.arms.fuentes}/>}</p>}
    <div className="dynasty-counts"><span><b>{d.total}</b> {d.total===1?'recorded person':'recorded people'}</span><span><b>{relationCount}</b> {ficha?relationCount===1?'link with another house':'links with other houses':relationCount===1?'branch or connection':'branches and connections'}</span></div>
    <a className="public-primary" href={d.path?`${d.path}?atlas=1`:`/en?atlas=1&dinastia=${encodeURIComponent(d.key)}`}>Explore this house in the Atlas <ArrowRight size={15}/></a>
   </header>
@@ -65,6 +65,7 @@ function EnglishDynasty({data:d}){
   <HouseGovernments en gobiernos={d.gobiernos} personLink={g=><a href={g.persona.path}>{g.persona.nombre}{g.persona.path.startsWith('/es/')?' · ES':''}</a>} territoryLink={g=><EntityLink kind="territorio" name={g.territorio} label={g.englishTerritory}/>} titleOf={g=>g.englishTitle} conditionOf={g=>g.englishCondition} noteOf={g=>g.englishNote}/>
   {!!d.historias?.length&&<section><h2>Related stories</h2><div className="territory-links">{d.historias.map(h=><a key={h.slug} href={h.path}>{h.titulo}{h.revisionPendiente?' · Needs review':''}{h.path.startsWith('/es/')?' · Spanish original':''}</a>)}</div></section>}
   <SourcesCard fuentes={d.fuentes} id="sources" eyebrow="Documentation" title="Contextual bibliography" note="General references do not by themselves verify every relationship or date. Bibliographic titles retain their original language." linkHref="/en/methodology" linkLabel="Sources and methodology"/>
-  {d.arms&&<small className="dynasty-arms-credit dynasty-page-credit">{nombreEmblema(escudoDe(d.key),'en')}: <a href={d.arms.fuente} target="_blank" rel="noreferrer">{d.arms.autor}</a> · {d.arms.licenciaUrl?<a href={d.arms.licenciaUrl} target="_blank" rel="noreferrer license">{d.arms.licencia}</a>:d.arms.licencia} · {d.arms.procedencia==='Aportación del autor'?'Supplied by the author':d.arms.procedencia||'Wikimedia Commons'}. {d.arms.modifications}</small>}
+  {d.arms?.drawn&&<ArmsCredit dinastia={d.key} locale="en" className="dynasty-page-credit"/>}
+  {d.arms&&!d.arms.drawn&&<small className="dynasty-arms-credit dynasty-page-credit">{nombreEmblema(escudoDe(d.key),'en')}: <a href={d.arms.fuente} target="_blank" rel="noreferrer">{d.arms.autor}</a> · {d.arms.licenciaUrl?<a href={d.arms.licenciaUrl} target="_blank" rel="noreferrer license">{d.arms.licencia}</a>:d.arms.licencia} · {d.arms.procedencia==='Aportación del autor'?'Supplied by the author':d.arms.procedencia||'Wikimedia Commons'}. {d.arms.modifications}</small>}
  </main>;
 }

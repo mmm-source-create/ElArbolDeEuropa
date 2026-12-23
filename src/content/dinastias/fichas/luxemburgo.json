@@ -40,5 +40,125 @@
   {"anio": 1437, "texto": "Segismundo muere sin hijos varones.", "text": "Sigismund dies without sons."},
   {"anio": 1443, "texto": "Las tropas de Borgoña ocupan Luxemburgo.", "text": "Burgundian troops occupy Luxembourg."}
  ],
+ "armas": [
+  {
+   "periodo": "Desde el siglo XIII",
+   "period": "From the 13th century",
+   "titulo": "Condes de Luxemburgo",
+   "title": "Counts of Luxembourg",
+   "blason": "Burelado de plata y azur, un león de gules coronado de oro.",
+   "blazon": "Barry of ten argent and azure, a lion rampant gules crowned or.",
+   "texto": "Las burelas y el león rojo siguen siendo las armas del Gran Ducado de Luxemburgo.",
+   "text": "The bars and the red lion are still the arms of the Grand Duchy of Luxembourg.",
+   "escudo": "Luxemburgo",
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
+    "url": "https://archive.org/details/treatiseonherald02wooduoft",
+    "localizador": "p. 667"
+   }
+  },
+  {
+   "periodo": "1310–1437",
+   "period": "1310–1437",
+   "titulo": "Reyes de Bohemia",
+   "title": "Kings of Bohemia",
+   "blason": "De gules, un león de plata de cola doble, coronado de oro.",
+   "blazon": "Gules, a lion rampant double-queued argent, crowned or.",
+   "texto": "Juan I de Luxemburgo ganó Bohemia por matrimonio. Su hijo Carlos IV de Luxemburgo aparece en el gran sello sentado entre dos escudos: el águila de rey de romanos y el león checo.",
+   "text": "John of Luxembourg won Bohemia by marriage. On his great seal his son Charles IV sits between two shields: the eagle of the king of the Romans and the Bohemian lion.",
+   "dibujo": [
+    [
+     "campo",
+     "gules"
+    ],
+    [
+     "figura",
+     "segunda-cola",
+     "plata"
+    ],
+    [
+     "figura",
+     "leon",
+     "plata"
+    ]
+   ],
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, I",
+    "url": "https://archive.org/details/treatiseonherald00wooduoft",
+    "localizador": "pp. 217 y 247–248"
+   }
+  },
+  {
+   "periodo": "Siglo XV",
+   "period": "15th century",
+   "titulo": "Ligny y Saint-Pol",
+   "title": "Ligny and Saint-Pol",
+   "blason": "De plata, un león de gules de cola doble, coronado de oro; un lambel de azur.",
+   "blazon": "Argent, a lion rampant double-queued gules, crowned or; a label azure.",
+   "texto": "La rama francesa dejó las burelas y conservó el león. Juan de Luxemburgo, conde de Ligny y caballero del Toisón de Oro, añadió un lambel azul porque era el hermano menor del conde de Saint-Pol.",
+   "text": "The French branch dropped the bars and kept the lion. John of Luxembourg, count of Ligny and knight of the Golden Fleece, added a blue label because he was the younger brother of the count of Saint-Pol.",
+   "dibujo": [
+    [
+     "campo",
+     "plata"
+    ],
+    [
+     "figura",
+     "segunda-cola",
+     "gules"
+    ],
+    [
+     "pieza",
+     "leon",
+     "gules",
+     [
+      50,
+      62,
+      0.7
+     ]
+    ],
+    [
+     "lambel",
+     "azur"
+    ]
+   ],
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
+    "url": "https://archive.org/details/treatiseonherald02wooduoft",
+    "localizador": "p. 415"
+   }
+  },
+  {
+   "periodo": "1433–1437",
+   "period": "1433–1437",
+   "titulo": "El águila de dos cabezas",
+   "title": "The double-headed eagle",
+   "blason": "De oro, un águila bicéfala de sable.",
+   "blazon": "Or, a double-headed eagle displayed sable.",
+   "texto": "Segismundo de Luxemburgo fue el primero en llevar el águila bicéfala en el escudo de su sello imperial. Las dos cabezas van rodeadas de un nimbo. Sus sucesores la mantuvieron hasta el final del Sacro Imperio.",
+   "text": "Sigismund of Luxembourg was the first to bear the double-headed eagle on the shield of his imperial seal. Each head has a halo. His successors kept it until the end of the Holy Roman Empire.",
+   "dibujo": [
+    [
+     "campo",
+     "oro"
+    ],
+    [
+     "pieza",
+     "aguila-bicefala",
+     "sable",
+     [
+      50,
+      56,
+      0.92
+     ]
+    ]
+   ],
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, I",
+    "url": "https://archive.org/details/treatiseonherald00wooduoft",
+    "localizador": "pp. 252–253"
+   }
+  }
+ ],
  "conEnlace": ["CARLOS4", "WEN4LUX", "SEGIS1", "JUAN1B", "ENRIQ7", "ENRIQ5LUX", "ALB2HABS", "ISABLUX", "ISABELGORLITZ"]
 }

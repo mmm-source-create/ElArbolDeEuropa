@@ -1,6 +1,6 @@
 import {CONNECTIONS_830_EN} from '../../src/content/dinastias/houses830.js';
 import {CONNECTIONS_860_EN} from '../../src/content/dinastias/houses860.js';
-import {englishCredit} from '../../src/features/english/imageCredits.js';
+import {englishCredit,englishReference} from '../../src/features/english/imageCredits.js';
 import {ROSES_CONNECTIONS,ROSES_RELATED_HOUSES} from '../../src/features/english/rosesHouseTranslations.js';
 import {englishSourceTitle} from '../../src/features/english/v535Vocabulary.js';
 import {HISTORIAS} from '../../src/data/historias.js';
@@ -75,7 +75,7 @@ export async function englishEntityPages(people){
   pages.push({...source,...translatedSource,type:'dynasty',path:`/en/dynasty/${t.en}`,esPath:`/es/dinastia/${t.es}`,key:source.nombre,fuentes:sources(source.fuentes),nombre:entityDisplayName('dynasty',t.en,entityName(t)),description:entitySummary('dynasty',t.en,t.summary),resumen:entitySummary('dynasty',t.en,t.summary),origen:t.origin,trayectoria:t.history,legado:t.legacy,editorial:true,
    ...(source.ficha?{ficha:englishDynastyProfile(source.ficha,FICHAS_DINASTIAS[source.nombre],p=>card(p,people),term,name=>translatedEquivalent(`/es/dinastia/${slugPublico(name)}`,'en')||`/es/dinastia/${slugPublico(name)}`)}:{}),
    miembros:source.miembros.map(p=>card(p,people)),protagonistas:source.protagonistas.map(p=>card(p,people)),gobiernos:source.gobiernos.map(g=>government(g,people)),territorios:source.territorios.map(key=>({key,name:term(key)})),ramas:source.ramas.map(branch),casasOrigen:source.casasOrigen.map(h=>house(h,'casasOrigen')),casasDerivadas:source.casasDerivadas.map(h=>house(h,'casasDerivadas')),casasConectadas:source.casasConectadas.map(h=>house(h,'casasConectadas')),
-   arms:arms?.imagen?{tipo:arms.tipo,...arms.imagen,licencia:englishCredit(arms.imagen.licencia),autor:arms.imagen.en?.autor||englishArmsAuthor(arms.imagen.autor)||t.armsAuthor,blazon:arms.en?.blazon||t.blazon||ARMS_EN_612[source.nombre]?.[0],note:arms.en?.note||t.armsNote||ARMS_EN_612[source.nombre]?.[1]||undefined,modifications:arms.imagen.en?.modifications||t.armsModifications||'A viewBox was added for responsive scaling; the drawing is unchanged.'}:null,
+   arms:arms?.imagen?{tipo:arms.tipo,...arms.imagen,licencia:englishCredit(arms.imagen.licencia),autor:arms.imagen.en?.autor||englishArmsAuthor(arms.imagen.autor)||t.armsAuthor,blazon:arms.en?.blazon||t.blazon||ARMS_EN_612[source.nombre]?.[0],note:arms.en?.note||t.armsNote||ARMS_EN_612[source.nombre]?.[1]||undefined,modifications:arms.imagen.en?.modifications||t.armsModifications||'A viewBox was added for responsive scaling; the drawing is unchanged.'}:arms?.fuentes&&arms.en?{drawn:true,...arms.en,fuentes:arms.fuentes.map(f=>({...f,titulo:englishReference(f.titulo),voz:englishReference(f.voz)}))}:null,
   });
  }
  for(const t of ENGLISH_TERRITORIES){

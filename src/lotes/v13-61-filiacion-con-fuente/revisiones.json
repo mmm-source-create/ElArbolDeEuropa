@@ -1,0 +1,691 @@
+{
+ "person:NAPOLEON1:father": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Enciclopedia Italiana · Napoleone I",
+    "url": "https://www.treccani.it/enciclopedia/napoleone-i-imperatore_(Enciclopedia-Italiana)/",
+    "locator": "Treccani: «Nacque ad Aiaccio il 15 agosto 1769, da Carlo Buonaparte e da Letizia Ramolino»",
+    "locatorEn": "Treccani: “Nacque ad Aiaccio il 15 agosto 1769, da Carlo Buonaparte e da Letizia Ramolino”"
+   }
+  ]
+ },
+ "person:NAPOLEON1:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Enciclopedia Italiana · Napoleone I",
+    "url": "https://www.treccani.it/enciclopedia/napoleone-i-imperatore_(Enciclopedia-Italiana)/",
+    "locator": "Treccani: «Nacque ad Aiaccio il 15 agosto 1769, da Carlo Buonaparte e da Letizia Ramolino»",
+    "locatorEn": "Treccani: “Nacque ad Aiaccio il 15 agosto 1769, da Carlo Buonaparte e da Letizia Ramolino”"
+   }
+  ]
+ },
+ "person:ANNEQUEEN:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "The Royal Household · Anne (r. 1702-1714)",
+    "url": "https://www.royal.uk/anne-r1702-1714",
+    "locator": "Royal Household: «Born in 1665, the younger daughter of James VII and II by his first wife, Anne Hyde»",
+    "locatorEn": "Royal Household: “Born in 1665, the younger daughter of James VII and II by his first wife, Anne Hyde”"
+   }
+  ]
+ },
+ "person:GUILLERMOHOLANDA:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Holland",
+    "url": "https://fmg.ac/Projects/MedLands/HOLLAND.htm",
+    "locator": "MedLands: «MATHILDE de Brabant, widow of HEINRICH II Pfalzgraf bei Rhein, daughter of HENRI I Duke of Brabant» … «Count Floris IV & his wife had [five] children: a) WILLEM (1227-killed in battle near Hoogwoude 28 Jan 1256»",
+    "locatorEn": "MedLands: “MATHILDE de Brabant, widow of HEINRICH II Pfalzgraf bei Rhein, daughter of HENRI I Duke of Brabant” … “Count Floris IV & his wife had [five] children: a) WILLEM (1227-killed in battle near Hoogwoude 28 Jan 1256”"
+   }
+  ]
+ },
+ "person:JOSEFERNANDOBAV:father": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie (NDB/ADB) · Maximilian II. Emanuel",
+    "url": "https://www.deutsche-biographie.de/pnd11857941X.html",
+    "locator": "Deutsche Biographie: «⚭ 1) Wien 1685 Maria Antonia» … «3 S aus 1) (früh †), u. a. Joseph Ferdinand (1692–99) , Thronfolger v. Spanien (1698)»",
+    "locatorEn": "Deutsche Biographie: “⚭ 1) Wien 1685 Maria Antonia” … “3 S aus 1) (früh †), u. a. Joseph Ferdinand (1692–99) , Thronfolger v. Spanien (1698)”"
+   }
+  ]
+ },
+ "person:CRISTOBALSANDOVALUCEDA:father": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica · Francisco Gómez de Sandoval y Rojas",
+    "url": "https://historia-hispanica.rah.es/biografias/19721-francisco-gomez-de-sandoval-y-rojas",
+    "locator": "RAH: «el hijo del propio Lerma, Cristóbal de Sandoval y Rojas, duque de Uceda»",
+    "locatorEn": "RAH: “el hijo del propio Lerma, Cristóbal de Sandoval y Rojas, duque de Uceda”"
+   }
+  ]
+ },
+ "person:EDUARDO2ING:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, England, Kings 1066-1603",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLAND,%20Kings%201066-1603.htm",
+    "locator": "MedLands: «EDWARD \"of Caernarvon\", son of EDWARD I King of England & his first wife Infanta doña Leonor de Castilla»",
+    "locatorEn": "MedLands: “EDWARD \"of Caernarvon\", son of EDWARD I King of England & his first wife Infanta doña Leonor de Castilla”"
+   }
+  ]
+ },
+ "person:WEN1:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bohemia",
+    "url": "https://fmg.ac/Projects/MedLands/BOHEMIA.htm",
+    "locator": "MedLands: «son of PŘEMYSL OTAKAR I King of Bohemia & his second wife Konstancia of Hungary (1205-Počáply 23 Sep 1253»",
+    "locatorEn": "MedLands: “son of PŘEMYSL OTAKAR I King of Bohemia & his second wife Konstancia of Hungary (1205-Počáply 23 Sep 1253”"
+   }
+  ]
+ },
+ "person:CARLOSEMANUEL3SAB:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Carlo Emanuele III",
+    "url": "https://www.treccani.it/enciclopedia/carlo-emanuele-iii-di-savoia-re-di-sardegna_(Dizionario-Biografico)/",
+    "locator": "Treccani: «Nacque a Torino il 27 apr. 1701, figlio minore di Vittorio Amedeo II e di Anna di Francia» (Ana María de Orleans, sobrina de Luis XIV)",
+    "locatorEn": "Treccani: “Nacque a Torino il 27 apr. 1701, figlio minore di Vittorio Amedeo II e di Anna di Francia” (Anne Marie of Orléans, a niece of Louis XIV)"
+   }
+  ]
+ },
+ "person:ERNESTOAUST:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Austria",
+    "url": "https://fmg.ac/Projects/MedLands/AUSTRIA.htm",
+    "locator": "MedLands: «Maximilian II & his wife had sixteen children» … «4. ERNST Archduke of Austria (Vienna 15 Jun 1553-Brussels 20 Feb 1595» (la esposa es la infanta María)",
+    "locatorEn": "MedLands: “Maximilian II & his wife had sixteen children” … “4. ERNST Archduke of Austria (Vienna 15 Jun 1553-Brussels 20 Feb 1595” (the wife is the Infanta Maria)"
+   }
+  ]
+ },
+ "person:LEOPGUILLERMO:father": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie (NDB/ADB) · Leopold Wilhelm",
+    "url": "https://www.deutsche-biographie.de/pnd118727664.html",
+    "locator": "Deutsche Biographie: «V Kaiser Ferdinand II. ( † 1637 , s. NDB V); M Maria Anna (1574–1616), T d. Hzg. Wilhelm V. v. Bayern»",
+    "locatorEn": "Deutsche Biographie: “V Kaiser Ferdinand II. ( † 1637 , s. NDB V); M Maria Anna (1574–1616), T d. Hzg. Wilhelm V. v. Bayern”"
+   }
+  ]
+ },
+ "person:VICTORAMADEO1SAB:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Vittorio Amedeo I",
+    "url": "https://www.treccani.it/enciclopedia/vittorio-amedeo-i-di-savoia_(Dizionario-Biografico)/",
+    "locator": "Treccani: «Secondogenito del duca Carlo Emanuele I e di Caterina d’Asburgo»",
+    "locatorEn": "Treccani: “Secondogenito del duca Carlo Emanuele I e di Caterina d’Asburgo”"
+   }
+  ]
+ },
+ "person:ANDRO3PALA:father": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Byzantium 1261-1453",
+    "url": "https://fmg.ac/Projects/MedLands/BYZANTIUM%2012611453.htm",
+    "locator": "MedLands: «ANDRONIKOS Palaiologos, son of co-Emperor MIKHAEL IX & his wife Rita [Maria] of Armenia»",
+    "locatorEn": "MedLands: “ANDRONIKOS Palaiologos, son of co-Emperor MIKHAEL IX & his wife Rita [Maria] of Armenia”"
+   }
+  ]
+ },
+ "person:LEONORGONZAGAURBINO:father": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Eleonora Gonzaga",
+    "url": "https://www.treccani.it/enciclopedia/eleonora-gonzaga-duchessa-di-urbino_(Dizionario-Biografico)/",
+    "locator": "Treccani: «Nacque a Mantova il 31 dic. 1493, primogenita del marchese Francesco e di Isabella d'Este»",
+    "locatorEn": "Treccani: “Nacque a Mantova il 31 dic. 1493, primogenita del marchese Francesco e di Isabella d'Este”"
+   }
+  ]
+ },
+ "person:PAPA_INOCENCIO11:father": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Innocenzo XI",
+    "url": "https://www.treccani.it/enciclopedia/papa-innocenzo-xi_(Dizionario-Biografico)/",
+    "locator": "Treccani: «nacque in Como il 19 maggio 1611 da Livio e da Livia Castelli di Gandino»",
+    "locatorEn": "Treccani: “nacque in Como il 19 maggio 1611 da Livio e da Livia Castelli di Gandino”"
+   }
+  ]
+ },
+ "person:PAPA_PAULO5:father": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Paolo V",
+    "url": "https://www.treccani.it/enciclopedia/papa-paolo-v_(Dizionario-Biografico)/",
+    "locator": "Treccani: «nacque a Roma il 17 settembre 1552, primo figlio di Marcantonio e di Flaminia Astalli, sua seconda moglie»",
+    "locatorEn": "Treccani: “nacque a Roma il 17 settembre 1552, primo figlio di Marcantonio e di Flaminia Astalli, sua seconda moglie”"
+   }
+  ]
+ },
+ "person:PETER2RUS:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Enciclopedia Italiana · Pietro II Alekseevič",
+    "url": "https://www.treccani.it/enciclopedia/pietro-ii-alekseevic-imperatore-di-russia_(Enciclopedia-Italiana)/",
+    "locator": "Treccani: «figlio dello zarevič Alessio e di Carlotta di Brunswick»",
+    "locatorEn": "Treccani: “figlio dello zarevič Alessio e di Carlotta di Brunswick”"
+   }
+  ]
+ },
+ "person:VICTOREMANUEL1SAB:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Vittorio Emanuele I",
+    "url": "https://www.treccani.it/enciclopedia/vittorio-emanuele-i-di-savoia-re-di-sardegna_(Dizionario-Biografico)/",
+    "locator": "Treccani: «secondogenito di Vittorio Amedeo III e di Maria Antonia Fedinanda di Borbone, figlia di Filippo V re di Spagna»",
+    "locatorEn": "Treccani: “secondogenito di Vittorio Amedeo III e di Maria Antonia Fedinanda di Borbone, figlia di Filippo V re di Spagna”"
+   }
+  ]
+ },
+ "person:PAPA_ALEJANDRO7:father": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Alessandro VII",
+    "url": "https://www.treccani.it/enciclopedia/papa-alessandro-vii_(Dizionario-Biografico)/",
+    "locator": "Treccani: «Nacque Fabio Chigi a Siena il 13 febbr. 1599, da Flavio, discendente del \"magnifico\" Agostino, e da Laura Marsili»",
+    "locatorEn": "Treccani: “Nacque Fabio Chigi a Siena il 13 febbr. 1599, da Flavio, discendente del \"magnifico\" Agostino, e da Laura Marsili”"
+   }
+  ]
+ },
+ "person:BALDWIN4JER:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Jerusalem",
+    "url": "https://fmg.ac/Projects/MedLands/JERUSALEM.htm",
+    "locator": "MedLands: «King Amaury & his first wife had two children» … «2. BAUDOUIN of Jerusalem (1161-Mar 1185» … «as her second husband, AGNES de Courtenay»",
+    "locatorEn": "MedLands: “King Amaury & his first wife had two children” … “2. BAUDOUIN of Jerusalem (1161-Mar 1185” … “as her second husband, AGNES de Courtenay”"
+   }
+  ]
+ },
+ "person:ALFONSOBORJA:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "disputed",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Callisto III",
+    "url": "https://www.treccani.it/enciclopedia/papa-callisto-iii_(Dizionario-Biografico)/",
+    "locator": "Treccani: «Sua madre, Francina Marti, proveniva da una famiglia valenciana stabilitasi a Játiva» (coincide el nombre, no el apellido Cavanilles de esta ficha)",
+    "locatorEn": "Treccani: “Sua madre, Francina Marti, proveniva da una famiglia valenciana stabilitasi a Játiva” (the given name agrees, but not the surname Cavanilles used in this profile)"
+   }
+  ]
+ },
+ "person:CARLOS11SUE:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Svenskt biografiskt lexikon · Karl XI",
+    "url": "https://sok.riksarkivet.se/SBL/Presentation.aspx?id=12356",
+    "locator": "Svenskt biografiskt lexikon: «Föräldrar: konung Karl X Gustav o Hedvig Eleonora av Holstein-Gottorp»",
+    "locatorEn": "Svenskt biografiskt lexikon: “Föräldrar: konung Karl X Gustav o Hedvig Eleonora av Holstein-Gottorp”"
+   }
+  ]
+ },
+ "person:PAPA_CLEMENTE7:father": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Clemente VII",
+    "url": "https://www.treccani.it/enciclopedia/papa-clemente-vii_(Dizionario-Biografico)/",
+    "locator": "Treccani: «Giulio de' Medici, figlio naturale di Giuliano de' Medici e di una certa Fioretta, del cui casato non si ha notizia sicura (di Antonio dei Gorini, oppure dei Cittadini)»",
+    "locatorEn": "Treccani: “Giulio de' Medici, figlio naturale di Giuliano de' Medici e di una certa Fioretta, del cui casato non si ha notizia sicura (di Antonio dei Gorini, oppure dei Cittadini)”"
+   }
+  ]
+ },
+ "person:PAPA_CLEMENTE7:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Clemente VII",
+    "url": "https://www.treccani.it/enciclopedia/papa-clemente-vii_(Dizionario-Biografico)/",
+    "locator": "Treccani: «Giulio de' Medici, figlio naturale di Giuliano de' Medici e di una certa Fioretta, del cui casato non si ha notizia sicura (di Antonio dei Gorini, oppure dei Cittadini)»",
+    "locatorEn": "Treccani: “Giulio de' Medici, figlio naturale di Giuliano de' Medici e di una certa Fioretta, del cui casato non si ha notizia sicura (di Antonio dei Gorini, oppure dei Cittadini)”"
+   }
+  ]
+ },
+ "person:PAPA_CLEMENTE8:father": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Clemente VIII",
+    "url": "https://www.treccani.it/enciclopedia/papa-clemente-viii_(Dizionario-Biografico)/",
+    "locator": "Treccani: «febbraio del 1536 da Silvestro e Lisa Deti»",
+    "locatorEn": "Treccani: “febbraio del 1536 da Silvestro e Lisa Deti”"
+   }
+  ]
+ },
+ "person:ERIK14SUE:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Sweden",
+    "url": "https://fmg.ac/Projects/MedLands/SWEDEN.htm",
+    "locator": "MedLands: «KATHARINA von Sachsen-Lauenburg, daughter of MAGNUS II Herzog von Sachsen-Lauenburg» … «Gustaf I & his first wife had one child: 1. ERIK Prince of Sweden»",
+    "locatorEn": "MedLands: “KATHARINA von Sachsen-Lauenburg, daughter of MAGNUS II Herzog von Sachsen-Lauenburg” … “Gustaf I & his first wife had one child: 1. ERIK Prince of Sweden”"
+   }
+  ]
+ },
+ "person:FRAN1SFOR:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Francesco I Sforza",
+    "url": "https://www.treccani.it/enciclopedia/francesco-i-sforza-duca-di-milano_(Dizionario-Biografico)/",
+    "locator": "Treccani: «dalla relazione tra il condottiero Muzio Attendolo, più noto come Sforza, e Lucia di Torsciano»",
+    "locatorEn": "Treccani: “dalla relazione tra il condottiero Muzio Attendolo, più noto come Sforza, e Lucia di Torsciano”"
+   }
+  ]
+ },
+ "person:PAPA_INOCENCIO10:father": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Innocenzo X",
+    "url": "https://www.treccani.it/enciclopedia/papa-innocenzo-x_(Dizionario-Biografico)/",
+    "locator": "Treccani: «nacque a Roma il 7 maggio 1574 da Camillo e da Flaminia Del Bufalo»",
+    "locatorEn": "Treccani: “nacque a Roma il 7 maggio 1574 da Camillo e da Flaminia Del Bufalo”"
+   }
+  ]
+ },
+ "person:PAPA_INOCENCIO10:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "disputed",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Innocenzo X",
+    "url": "https://www.treccani.it/enciclopedia/papa-innocenzo-x_(Dizionario-Biografico)/",
+    "locator": "Treccani: «nacque a Roma il 7 maggio 1574 da Camillo e da Flaminia Del Bufalo» (coincide el apellido Del Bufalo; la fuente la llama Flaminia, no Maria)",
+    "locatorEn": "Treccani: “nacque a Roma il 7 maggio 1574 da Camillo e da Flaminia Del Bufalo” (the surname Del Bufalo agrees; the source calls her Flaminia, not Maria)"
+   }
+  ]
+ },
+ "person:JUAN1BERRY:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, France, Capetian kings",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm",
+    "locator": "MedLands: «King Jean II & his first wife had eleven children» … «5. JEAN de France (Château du Bois de Vincennes 30 Nov 1340»",
+    "locatorEn": "MedLands: “King Jean II & his first wife had eleven children” … “5. JEAN de France (Château du Bois de Vincennes 30 Nov 1340”"
+   }
+  ]
+ },
+ "person:JOHANNGEORG3SAX:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie (NDB/ADB) · Johann Georg II.",
+    "url": "https://www.deutsche-biographie.de/pnd119100320.html",
+    "locator": "Deutsche Biographie: «⚭ Dresden 1638 Magdalena Sibylla (1612–87), T d. Mgf. Christian Friedrich v. Brandenburg-Bayreuth ( † 1687 ); 1 S , 2 T , u. a. Kf. Johann Georg III. v. S.»",
+    "locatorEn": "Deutsche Biographie: “⚭ Dresden 1638 Magdalena Sibylla (1612–87), T d. Mgf. Christian Friedrich v. Brandenburg-Bayreuth ( † 1687 ); 1 S , 2 T , u. a. Kf. Johann Georg III. v. S.”"
+   }
+  ]
+ },
+ "person:PAPA_JULIO2:father": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Giulio II",
+    "url": "https://www.treccani.it/enciclopedia/papa-giulio-ii_(Dizionario-Biografico)/",
+    "locator": "Treccani: «dalla modesta famiglia di Raffaello e di Teodora di Giovanni Manirola»",
+    "locatorEn": "Treccani: “dalla modesta famiglia di Raffaello e di Teodora di Giovanni Manirola”"
+   }
+  ]
+ },
+ "person:PAPA_JULIO2:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Giulio II",
+    "url": "https://www.treccani.it/enciclopedia/papa-giulio-ii_(Dizionario-Biografico)/",
+    "locator": "Treccani: «dalla modesta famiglia di Raffaello e di Teodora di Giovanni Manirola»",
+    "locatorEn": "Treccani: “dalla modesta famiglia di Raffaello e di Teodora di Giovanni Manirola”"
+   }
+  ]
+ },
+ "person:PAPA_PIO4:father": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Pio IV",
+    "url": "https://www.treccani.it/enciclopedia/papa-pio-iv_(Dizionario-Biografico)/",
+    "locator": "Treccani: «nacque a Milano il 31 marzo 1499, da Bernardino, notaio, e da Cecilia Serbelloni»",
+    "locatorEn": "Treccani: “nacque a Milano il 31 marzo 1499, da Bernardino, notaio, e da Cecilia Serbelloni”"
+   }
+  ]
+ },
+ "person:PAPA_SIXTO4:father": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Sisto IV",
+    "url": "https://www.treccani.it/enciclopedia/papa-sisto-iv_(Dizionario-Biografico)/",
+    "locator": "Treccani: «nacque a Celle in Liguria, in località Richetti, il 21 luglio 1414, da Leonardo «accimator panni»» … «e da Luchina Monleone, appartenente a una famiglia nobile genovese»",
+    "locatorEn": "Treccani: “nacque a Celle in Liguria, in località Richetti, il 21 luglio 1414, da Leonardo «accimator panni»” … “e da Luchina Monleone, appartenente a una famiglia nobile genovese”"
+   }
+  ]
+ },
+ "person:PAPA_SIXTO4:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Sisto IV",
+    "url": "https://www.treccani.it/enciclopedia/papa-sisto-iv_(Dizionario-Biografico)/",
+    "locator": "Treccani: «nacque a Celle in Liguria, in località Richetti, il 21 luglio 1414, da Leonardo «accimator panni»» … «e da Luchina Monleone, appartenente a una famiglia nobile genovese»",
+    "locatorEn": "Treccani: “nacque a Celle in Liguria, in località Richetti, il 21 luglio 1414, da Leonardo «accimator panni»” … “e da Luchina Monleone, appartenente a una famiglia nobile genovese”"
+   }
+  ]
+ },
+ "person:ALEXIOS2TREB:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Trebizond",
+    "url": "https://fmg.ac/Projects/MedLands/TREBIZOND.htm",
+    "locator": "MedLands: «EVDOKIA Palaiologina, daughter of Emperor MIKHAEL VIII» … «Emperor Ioannes II & his wife had two children: 1. ALEXIOS Palaiologos Megas Komnenos»",
+    "locatorEn": "MedLands: “EVDOKIA Palaiologina, daughter of Emperor MIKHAEL VIII” … “Emperor Ioannes II & his wife had two children: 1. ALEXIOS Palaiologos Megas Komnenos”"
+   }
+  ]
+ },
+ "person:BONASFORZA:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Bona Sforza",
+    "url": "https://www.treccani.it/enciclopedia/bona-sforza-regina-di-polonia_(Dizionario-Biografico)/",
+    "locator": "Treccani: «Figlia di Gian Galeazzo Sforza, duca di Milano, e di Isabella d'Aragona, figlia del re di Napoli Alfonso II»",
+    "locatorEn": "Treccani: “Figlia di Gian Galeazzo Sforza, duca di Milano, e di Isabella d'Aragona, figlia del re di Napoli Alfonso II”"
+   }
+  ]
+ },
+ "person:WILLIAM1NETHERLANDS:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie (NDB/ADB) · Wilhelm I. der Niederlande",
+    "url": "https://www.deutsche-biographie.de/pnd119312700.html",
+    "locator": "Deutsche Biographie: «der älteste Sohn des Prinzen Wilhelm V. von Oranien und der Prinzessin Wilhelmine von Preußen»",
+    "locatorEn": "Deutsche Biographie: “der älteste Sohn des Prinzen Wilhelm V. von Oranien und der Prinzessin Wilhelmine von Preußen”"
+   }
+  ]
+ },
+ "person:JUAN4PORT:father": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica · Juan IV de Portugal",
+    "url": "https://historia-hispanica.rah.es/biografias/25035-juan-iv-de-portugal",
+    "locator": "RAH: «Nació hijo de Teodosio de Braganza, VII duque de Braganza, y de la castellana Ana de Velasco, hija del condestable de Castilla»",
+    "locatorEn": "RAH: “Nació hijo de Teodosio de Braganza, VII duque de Braganza, y de la castellana Ana de Velasco, hija del condestable de Castilla”"
+   }
+  ]
+ },
+ "person:JUAN4PORT:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica · Juan IV de Portugal",
+    "url": "https://historia-hispanica.rah.es/biografias/25035-juan-iv-de-portugal",
+    "locator": "RAH: «Nació hijo de Teodosio de Braganza, VII duque de Braganza, y de la castellana Ana de Velasco, hija del condestable de Castilla»",
+    "locatorEn": "RAH: “Nació hijo de Teodosio de Braganza, VII duque de Braganza, y de la castellana Ana de Velasco, hija del condestable de Castilla”"
+   }
+  ]
+ },
+ "person:JACOBO4ESCOCIA:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Scotland",
+    "url": "https://fmg.ac/Projects/MedLands/SCOTLAND.htm",
+    "locator": "MedLands: «son of JAMES III King of Scotland & his wife Margarethe of Denmark (17 Mar 1473-killed in battle Flodden 9 Sep 1513)»",
+    "locatorEn": "MedLands: “son of JAMES III King of Scotland & his wife Margarethe of Denmark (17 Mar 1473-killed in battle Flodden 9 Sep 1513)”"
+   }
+  ]
+ },
+ "person:MAX1BAV:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bavaria",
+    "url": "https://fmg.ac/Projects/MedLands/BAVARIA.htm",
+    "locator": "MedLands: «MAXIMILIAN Herzog von Bayern, son of WILHELM V Duke of Bavaria & his wife Renée de Lorraine»",
+    "locatorEn": "MedLands: “MAXIMILIAN Herzog von Bayern, son of WILHELM V Duke of Bavaria & his wife Renée de Lorraine”"
+   }
+  ]
+ },
+ "person:ALB5BAV:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bavaria",
+    "url": "https://fmg.ac/Projects/MedLands/BAVARIA.htm",
+    "locator": "MedLands: «son of WILHELM IV Duke of Bavaria & his wife Maria Jakobäa von Baden-Sponheim (Munich 29 Feb 1528»",
+    "locatorEn": "MedLands: “son of WILHELM IV Duke of Bavaria & his wife Maria Jakobäa von Baden-Sponheim (Munich 29 Feb 1528”"
+   }
+  ]
+ },
+ "person:BLANMARVISC:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Bianca Maria Visconti",
+    "url": "https://www.treccani.it/enciclopedia/bianca-maria-visconti-duchessa-di-milano_(Dizionario-Biografico)/",
+    "locator": "Treccani: «Figlia naturale di Filippo Maria Visconti e di Agnese Del Maino»",
+    "locatorEn": "Treccani: “Figlia naturale di Filippo Maria Visconti e di Agnese Del Maino”"
+   }
+  ]
+ },
+ "person:ISABELNEVILLE:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, England, Kings 1066-1603",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLAND,%20Kings%201066-1603.htm",
+    "locator": "MedLands: «ISABEL Neville, daughter and co-heiress of RICHARD Neville Earl of Warwick and Salisbury & his wife Anne Beauchamp»",
+    "locatorEn": "MedLands: “ISABEL Neville, daughter and co-heiress of RICHARD Neville Earl of Warwick and Salisbury & his wife Anne Beauchamp”"
+   }
+  ]
+ },
+ "person:GEORGECLARENCE:father": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, England, Kings 1066-1603",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLAND,%20Kings%201066-1603.htm",
+    "locator": "MedLands: «The Annales of William Wyrcester record the birth 21 Oct 1449 “in Hibernia” of “Georgius vi filius Ricardi ducis”» … «names \"Cecily Duchess of York\" as mother of \"George Duke of Clarence\"»",
+    "locatorEn": "MedLands: “The Annales of William Wyrcester record the birth 21 Oct 1449 “in Hibernia” of “Georgius vi filius Ricardi ducis”” … “names \"Cecily Duchess of York\" as mother of \"George Duke of Clarence\"”"
+   }
+  ]
+ },
+ "person:GEORGECLARENCE:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, England, Kings 1066-1603",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLAND,%20Kings%201066-1603.htm",
+    "locator": "MedLands: «The Annales of William Wyrcester record the birth 21 Oct 1449 “in Hibernia” of “Georgius vi filius Ricardi ducis”» … «names \"Cecily Duchess of York\" as mother of \"George Duke of Clarence\"»",
+    "locatorEn": "MedLands: “The Annales of William Wyrcester record the birth 21 Oct 1449 “in Hibernia” of “Georgius vi filius Ricardi ducis”” … “names \"Cecily Duchess of York\" as mother of \"George Duke of Clarence\"”"
+   }
+  ]
+ },
+ "person:RICHARDNEVILLEWARWICK:father": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+    "locator": "MedLands: «son of RICHARD Neville Earl of Salisbury & his wife Alice Ctss of Salisbury (1428-killed in battle Barnet 14 Apr 1471»",
+    "locatorEn": "MedLands: “son of RICHARD Neville Earl of Salisbury & his wife Alice Ctss of Salisbury (1428-killed in battle Barnet 14 Apr 1471”"
+   }
+  ]
+ },
+ "person:RICHARDNEVILLEWARWICK:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+    "locator": "MedLands: «son of RICHARD Neville Earl of Salisbury & his wife Alice Ctss of Salisbury (1428-killed in battle Barnet 14 Apr 1471»",
+    "locatorEn": "MedLands: “son of RICHARD Neville Earl of Salisbury & his wife Alice Ctss of Salisbury (1428-killed in battle Barnet 14 Apr 1471”"
+   }
+  ]
+ },
+ "person:EDWARDWESTMINSTER:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, England, Kings 1066-1603",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLAND,%20Kings%201066-1603.htm",
+    "locator": "MedLands: «“Edwardus princeps filius regis Henrici VI et Margarete regine”»",
+    "locatorEn": "MedLands: ““Edwardus princeps filius regis Henrici VI et Margarete regine””"
+   }
+  ]
+ },
+ "person:RICHARDNEVILLESALISBURY:father": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+    "locator": "MedLands: «A mid-15th century manuscript names \"Johannam minorissam, Ricardum, Katherinam ducissam Norfolchie» … «as the children of \"Radulphus dominus de Neuill et comes Westmorlandie\" and his wife \"Johanna filia Johannis ducis Lancastrie uxor secunda\"»",
+    "locatorEn": "MedLands: “A mid-15th century manuscript names \"Johannam minorissam, Ricardum, Katherinam ducissam Norfolchie” … “as the children of \"Radulphus dominus de Neuill et comes Westmorlandie\" and his wife \"Johanna filia Johannis ducis Lancastrie uxor secunda\"”"
+   }
+  ]
+ },
+ "person:RICHARDNEVILLESALISBURY:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, English nobility",
+    "url": "https://fmg.ac/Projects/MedLands/ENGLISH%20NOBILITY%20MEDIEVAL.htm",
+    "locator": "MedLands: «A mid-15th century manuscript names \"Johannam minorissam, Ricardum, Katherinam ducissam Norfolchie» … «as the children of \"Radulphus dominus de Neuill et comes Westmorlandie\" and his wife \"Johanna filia Johannis ducis Lancastrie uxor secunda\"»",
+    "locatorEn": "MedLands: “A mid-15th century manuscript names \"Johannam minorissam, Ricardum, Katherinam ducissam Norfolchie” … “as the children of \"Radulphus dominus de Neuill et comes Westmorlandie\" and his wife \"Johanna filia Johannis ducis Lancastrie uxor secunda\"”"
+   }
+  ]
+ }
+}

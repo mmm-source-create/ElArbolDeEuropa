@@ -1,4 +1,5 @@
 import test from 'node:test';
+import {ARMS_V13} from '../src/content/dinastias/escudosV13.js';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {PERSONAS} from '../src/data/personas.js';
@@ -101,9 +102,9 @@ test('los escudos propuestos se usan con su crédito y sus archivos', () => {
     'Trastámara': 'Arms of the Catholic Monarchs (1474-1492).svg',
   };
   for (const [house, title] of Object.entries(expected)) assert.equal(escudoDe(house)?.imagen?.titulo, title, house);
-  // V5.33 added more houses; every house keeps one credit.
+  // V5.33 added more houses; every house keeps one credit, except those drawn from a blazon (V13).
   assert.ok(Object.keys(ESCUDOS).length >= 40);
-  assert.equal(CREDITOS_ESCUDOS.length, Object.keys(ESCUDOS).length);
+  assert.equal(CREDITOS_ESCUDOS.length, Object.keys(ESCUDOS).filter(house => !ARMS_V13[house]).length);
   assert.ok(escudoDe('Trastámara').imagen.archivo.endsWith('.png'));
   const files = new Set(fs.readdirSync(new URL('../public/escudos/', import.meta.url)));
   for (const c of CREDITOS_ESCUDOS) {

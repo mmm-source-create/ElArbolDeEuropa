@@ -289,6 +289,413 @@
    "text": "Richard III dies at Bosworth."
   }
  ],
+ "armas": [
+  {
+   "periodo": "1198–1340",
+   "period": "1198–1340",
+   "titulo": "Los tres leones",
+   "title": "The three lions",
+   "blason": "De gules, tres leopardos de oro.",
+   "blazon": "Gules, three lions passant guardant or.",
+   "texto": "Los leones aparecen en los sellos de Ricardo I de Inglaterra. Su hermano Juan llevaba dos cuando era príncipe y tres como rey. Desde Enrique III de Inglaterra se los llamó leopardos durante dos siglos.",
+   "text": "The lions appear on the seals of Richard I of England. His brother John bore two as a prince and three as king. From Henry III of England onwards they were called leopards for two centuries.",
+   "escudo": "Plantagenet",
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, I",
+    "url": "https://archive.org/details/treatiseonherald00wooduoft",
+    "localizador": "pp. 208–209"
+   }
+  },
+  {
+   "periodo": "1340–1405",
+   "period": "1340–1405",
+   "titulo": "La pretensión a Francia",
+   "title": "The claim to France",
+   "blason": "Cuartelado: 1.º y 4.º, de azur, sembrado de flores de lis de oro (Francia); 2.º y 3.º, Inglaterra.",
+   "blazon": "Quarterly: 1 and 4, azure semé-de-lis or (France); 2 and 3, England.",
+   "texto": "Eduardo III de Inglaterra puso las armas de Francia en el lugar de honor de su cuarto gran sello, usado de febrero a junio de 1340. Así reclamaba la corona francesa. El cuartel de Francia no desapareció del escudo inglés hasta 1801.",
+   "text": "Edward III of England set the arms of France in the place of honour on his fourth great seal, used from February to June 1340. In this way he claimed the French crown. The French quarter did not leave the English shield until 1801.",
+   "dibujo": [
+    [
+     "cuartelado",
+     [
+      [
+       [
+        "campo",
+        "azur"
+       ],
+       [
+        "sembrado",
+        "lis",
+        "oro"
+       ]
+      ],
+      [
+       [
+        "campo",
+        "gules"
+       ],
+       [
+        "figura",
+        "leopardo",
+        "oro",
+        "tres-palo"
+       ]
+      ],
+      [
+       [
+        "campo",
+        "gules"
+       ],
+       [
+        "figura",
+        "leopardo",
+        "oro",
+        "tres-palo"
+       ]
+      ],
+      [
+       [
+        "campo",
+        "azur"
+       ],
+       [
+        "sembrado",
+        "lis",
+        "oro"
+       ]
+      ]
+     ]
+    ]
+   ],
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, I",
+    "url": "https://archive.org/details/treatiseonherald00wooduoft",
+    "localizador": "p. 330"
+   }
+  },
+  {
+   "periodo": "1377–1399",
+   "period": "1377–1399",
+   "titulo": "Ricardo II y san Eduardo",
+   "title": "Richard II and Saint Edward",
+   "blason": "Partido: 1.º, de azur, una cruz flordelisada entre cinco aves de oro (Eduardo el Confesor); 2.º, cuartelado de Francia e Inglaterra.",
+   "blazon": "Per pale: 1, azure, a cross flory between five birds or (Edward the Confessor); 2, France and England quarterly.",
+   "texto": "Ricardo II de Inglaterra añadió a su escudo las armas que la heráldica atribuía al rey santo Eduardo el Confesor, muerto un siglo antes de que existieran los escudos hereditarios.",
+   "text": "Richard II of England added to his shield the arms that heralds ascribed to the royal saint Edward the Confessor, who died a century before hereditary arms existed.",
+   "dibujo": [
+    [
+     "partido",
+     [
+      [
+       [
+        "campo",
+        "azur"
+       ],
+       [
+        "pieza",
+        "cruz-flor",
+        "oro",
+        [
+         50,
+         56,
+         0.74
+        ]
+       ],
+       [
+        "pieza",
+        "ave",
+        "oro",
+        [
+         22,
+         24,
+         0.2
+        ]
+       ],
+       [
+        "pieza",
+        "ave",
+        "oro",
+        [
+         78,
+         24,
+         0.2
+        ]
+       ],
+       [
+        "pieza",
+        "ave",
+        "oro",
+        [
+         22,
+         84,
+         0.2
+        ]
+       ],
+       [
+        "pieza",
+        "ave",
+        "oro",
+        [
+         78,
+         84,
+         0.2
+        ]
+       ],
+       [
+        "pieza",
+        "ave",
+        "oro",
+        [
+         50,
+         108,
+         0.2
+        ]
+       ]
+      ],
+      [
+       [
+        "cuartelado",
+        [
+         [
+          [
+           "campo",
+           "azur"
+          ],
+          [
+           "sembrado",
+           "lis",
+           "oro"
+          ]
+         ],
+         [
+          [
+           "campo",
+           "gules"
+          ],
+          [
+           "figura",
+           "leopardo",
+           "oro",
+           "tres-palo"
+          ]
+         ],
+         [
+          [
+           "campo",
+           "gules"
+          ],
+          [
+           "figura",
+           "leopardo",
+           "oro",
+           "tres-palo"
+          ]
+         ],
+         [
+          [
+           "campo",
+           "azur"
+          ],
+          [
+           "sembrado",
+           "lis",
+           "oro"
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ],
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
+    "url": "https://archive.org/details/treatiseonherald02wooduoft",
+    "localizador": "p. 661"
+   }
+  },
+  {
+   "periodo": "Desde 1405",
+   "period": "From 1405",
+   "titulo": "Lancaster y York",
+   "title": "Lancaster and York",
+   "blason": "Cuartelado: 1.º y 4.º, de azur, tres flores de lis de oro; 2.º y 3.º, Inglaterra.",
+   "blazon": "Quarterly: 1 and 4, azure, three fleurs-de-lis or; 2 and 3, England.",
+   "texto": "Enrique IV de Inglaterra siguió el cambio de los reyes franceses y dejó las flores en tres. Lo usaron los reyes de las dos ramas y, después, los Tudor hasta 1603.",
+   "text": "Henry IV of England followed the change made by the French kings and reduced the flowers to three. The kings of both branches used it, and the Tudors after them until 1603.",
+   "escudo": "Plantagenet-Lancaster",
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
+    "url": "https://archive.org/details/treatiseonherald02wooduoft",
+    "localizador": "p. 661"
+   }
+  },
+  {
+   "periodo": "Hasta 1460",
+   "period": "Until 1460",
+   "titulo": "Duques de York",
+   "title": "Dukes of York",
+   "blason": "Cuartelado de Francia e Inglaterra, con un lambel de plata cargado de tres roeles de gules en cada pendiente.",
+   "blazon": "France and England quarterly, a label argent, on each point three torteaux.",
+   "texto": "El lambel con roeles rojos distinguía a los duques de York de los reyes de Lancaster. Lo llevó Edmundo de Langley y lo conservó Ricardo de York, padre de Eduardo IV de Inglaterra.",
+   "text": "The label with red roundels set the dukes of York apart from the Lancastrian kings. Edmund of Langley bore it, and Richard of York, father of Edward IV of England, kept it.",
+   "dibujo": [
+    [
+     "cuartelado",
+     [
+      [
+       [
+        "campo",
+        "azur"
+       ],
+       [
+        "figura",
+        "lis",
+        "oro",
+        "tres"
+       ]
+      ],
+      [
+       [
+        "campo",
+        "gules"
+       ],
+       [
+        "figura",
+        "leopardo",
+        "oro",
+        "tres-palo"
+       ]
+      ],
+      [
+       [
+        "campo",
+        "gules"
+       ],
+       [
+        "figura",
+        "leopardo",
+        "oro",
+        "tres-palo"
+       ]
+      ],
+      [
+       [
+        "campo",
+        "azur"
+       ],
+       [
+        "figura",
+        "lis",
+        "oro",
+        "tres"
+       ]
+      ]
+     ]
+    ],
+    [
+     "lambel",
+     "plata"
+    ],
+    [
+     "pieza",
+     "roel",
+     "gules",
+     [
+      26.5,
+      19,
+      0.036
+     ]
+    ],
+    [
+     "pieza",
+     "roel",
+     "gules",
+     [
+      26.5,
+      23.4,
+      0.036
+     ]
+    ],
+    [
+     "pieza",
+     "roel",
+     "gules",
+     [
+      26.5,
+      27.8,
+      0.036
+     ]
+    ],
+    [
+     "pieza",
+     "roel",
+     "gules",
+     [
+      50,
+      19,
+      0.036
+     ]
+    ],
+    [
+     "pieza",
+     "roel",
+     "gules",
+     [
+      50,
+      23.4,
+      0.036
+     ]
+    ],
+    [
+     "pieza",
+     "roel",
+     "gules",
+     [
+      50,
+      27.8,
+      0.036
+     ]
+    ],
+    [
+     "pieza",
+     "roel",
+     "gules",
+     [
+      73.5,
+      19,
+      0.036
+     ]
+    ],
+    [
+     "pieza",
+     "roel",
+     "gules",
+     [
+      73.5,
+      23.4,
+      0.036
+     ]
+    ],
+    [
+     "pieza",
+     "roel",
+     "gules",
+     [
+      73.5,
+      27.8,
+      0.036
+     ]
+    ]
+   ],
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
+    "url": "https://archive.org/details/treatiseonherald02wooduoft",
+    "localizador": "pp. 420 y 485"
+   }
+  }
+ ],
  "conEnlace": [
   "HENRY2ING",
   "JUANSINTIERRA",

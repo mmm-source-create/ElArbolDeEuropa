@@ -1,0 +1,28 @@
+{
+ "person:ISABTIR:father": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Isabel de Tirol",
+    "url": "https://www.deutsche-biographie.de/pnd119324660.html",
+    "locator": "Genealogía: «V Meinhard II. († 1295), Gf. v. Görz-Tirol … M Elisabeth († 1273), T des Hzg. Otto II. v. Bayern».",
+    "locatorEn": "Genealogy: “V Meinhard II. († 1295), Gf. v. Görz-Tirol … M Elisabeth († 1273), T des Hzg. Otto II. v. Bayern”."
+   }
+  ]
+ },
+ "person:ISABTIR:mother": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Isabel de Tirol",
+    "url": "https://www.deutsche-biographie.de/pnd119324660.html",
+    "locator": "Genealogía: «V Meinhard II. († 1295), Gf. v. Görz-Tirol … M Elisabeth († 1273), T des Hzg. Otto II. v. Bayern».",
+    "locatorEn": "Genealogy: “V Meinhard II. († 1295), Gf. v. Görz-Tirol … M Elisabeth († 1273), T des Hzg. Otto II. v. Bayern”."
+   }
+  ]
+ }
+}

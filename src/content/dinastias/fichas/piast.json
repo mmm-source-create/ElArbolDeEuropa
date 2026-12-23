@@ -43,5 +43,133 @@
   {"anio": 1526, "texto": "Con Janusz III se extingue la rama de Mazovia.", "text": "The Masovian branch ends with Janusz III."},
   {"anio": 1675, "texto": "Muere Jorge Guillermo de Legnica y Brzeg, último duque Piast.", "text": "George William of Legnica and Brzeg, the last Piast duke, dies."}
  ],
+ "armas": [
+  {
+   "periodo": "Siglo XIII",
+   "period": "13th century",
+   "titulo": "El águila en los sellos",
+   "title": "The eagle on the seals",
+   "blason": "De gules, un águila de plata.",
+   "blazon": "Gules, an eagle displayed argent.",
+   "texto": "El águila de un solo cuerpo y una cabeza entra en los sellos de los duques durante el siglo XIII. En uno de 1255, el caballero que representa al príncipe la lleva en el escudo.",
+   "text": "The eagle with one body and one head enters the seals of the dukes during the 13th century. On one of 1255, the knight who stands for the prince carries it on his shield.",
+   "dibujo": [
+    [
+     "campo",
+     "gules"
+    ],
+    [
+     "figura",
+     "aguila",
+     "plata"
+    ]
+   ],
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, I",
+    "url": "https://archive.org/details/treatiseonherald00wooduoft",
+    "localizador": "p. 254"
+   }
+  },
+  {
+   "periodo": "Desde 1295",
+   "period": "From 1295",
+   "titulo": "El águila coronada",
+   "title": "The crowned eagle",
+   "blason": "De gules, un águila de plata coronada de oro.",
+   "blazon": "Gules, an eagle displayed argent, crowned or.",
+   "texto": "Premislao II de Polonia recuperó el título de rey en 1295. Su sello de coronación muestra el águila con corona, que pasó a ser el escudo del reino.",
+   "text": "Przemysł II of Poland recovered the title of king in 1295. His coronation seal shows the eagle with a crown, which became the shield of the kingdom.",
+   "escudo": "Piast",
+   "fuente": {
+    "titulo": "Biuro Bezpieczeństwa Narodowego, Duma i szacunek",
+    "url": "https://www.bbn.gov.pl/download/1/13458/Duma_i_szacunek_tekst__2_maja__PDF.pdf",
+    "localizador": "p. 19"
+   }
+  },
+  {
+   "periodo": "Siglos XIII y XIV",
+   "period": "13th and 14th centuries",
+   "titulo": "Medio águila y medio león",
+   "title": "Half eagle, half lion",
+   "blason": "Un águila y un león unidos por la mitad bajo una sola corona.",
+   "blazon": "An eagle and a lion dimidiated and conjoined under one crown.",
+   "texto": "La figura aparece en los sellos de Leszek II de Cracovia y de Ladislao I de Polonia. Los sellos no muestran los colores: el dibujo usa los que la figura tuvo después en Cuyavia.",
+   "text": "The figure appears on the seals of Leszek II of Kraków and of Władysław I of Poland. Seals show no colours: the drawing uses those the figure later had in Kuyavia.",
+   "dibujo": [
+    [
+     "campo",
+     "oro"
+    ],
+    [
+     "mitades",
+     "aguila",
+     "sable",
+     "leon",
+     "gules",
+     [
+      50,
+      64,
+      0.84
+     ]
+    ],
+    [
+     "pieza",
+     "corona",
+     "oro",
+     [
+      50,
+      17,
+      0.3
+     ]
+    ]
+   ],
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
+    "url": "https://archive.org/details/treatiseonherald02wooduoft",
+    "localizador": "p. 468"
+   }
+  },
+  {
+   "periodo": "Siglos XIII a XVII",
+   "period": "13th to 17th centuries",
+   "titulo": "Duques de Silesia",
+   "title": "Dukes of Silesia",
+   "blason": "De oro, un águila de sable con un creciente de plata sobre el pecho y las alas, sumado de una cruz.",
+   "blazon": "Or, an eagle displayed sable, on its breast and wings a crescent argent, a cross between its horns.",
+   "texto": "La rama silesia cambió los colores: águila negra sobre oro. Los duques de Głogów quitaron la cruz del creciente.",
+   "text": "The Silesian branch changed the colours: a black eagle on gold. The dukes of Głogów left out the cross on the crescent.",
+   "dibujo": [
+    [
+     "campo",
+     "oro"
+    ],
+    [
+     "pieza",
+     "aguila",
+     "sable",
+     [
+      50,
+      56,
+      0.86
+     ]
+    ],
+    [
+     "pieza",
+     "creciente-silesia",
+     "plata",
+     [
+      50,
+      48,
+      0.5
+     ]
+    ]
+   ],
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, I",
+    "url": "https://archive.org/details/treatiseonherald00wooduoft",
+    "localizador": "p. 255"
+   }
+  }
+ ],
  "conEnlace": ["CASI3", "LADI1", "PREM2", "WLADYSLAW2EXILIO", "CARLOS4", "JUAN1B", "BOLESLAO3POL", "ENRIQUE4PROBUS"]
 }

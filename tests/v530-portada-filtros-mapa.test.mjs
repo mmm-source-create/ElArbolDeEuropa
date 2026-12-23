@@ -1,4 +1,5 @@
 import test from 'node:test';
+import {ARMS_V13} from '../src/content/dinastias/escudosV13.js';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {PERSONAS} from '../src/data/personas.js';
@@ -95,6 +96,6 @@ test('los escudos de Wikimedia Commons se muestran con autor y licencia, sin con
     const caption = renderToStaticMarkup(React.createElement(ArmsCredit, {dinastia: credit.dinastia}));
     assert.ok(caption.includes(credit.licencia) && caption.includes(credit.procedencia||'Wikimedia Commons'), credit.dinastia);
   }
-  // Since V5.31 every house shows a Commons file; the drawing is only a fallback.
-  for (const house of Object.keys(ESCUDOS)) assert.ok(escudoDe(house).imagen, house);
+  // Since V5.31 every house shows a Commons file; the drawing is only a fallback, except for the houses drawn from a blazon in V13.
+  for (const house of Object.keys(ESCUDOS)) assert.ok(escudoDe(house).imagen || ARMS_V13[house], house);
 });

@@ -392,6 +392,229 @@
    "text": "Revolution ends the Bavarian monarchy."
   }
  ],
+ "armas": [
+  {
+   "periodo": "Desde el siglo XIII",
+   "period": "From the 13th century",
+   "titulo": "Los fusos de Baviera",
+   "title": "The lozenges of Bavaria",
+   "blason": "Fusado en banda de plata y azur.",
+   "blazon": "Fusilly in bend argent and azure.",
+   "texto": "Las armas de Baviera se describen unas veces como fusos y otras como losanges. Van inclinadas, no en columnas rectas.",
+   "text": "The arms of Bavaria are described sometimes as fusils and sometimes as lozenges. They slant across the shield instead of standing in straight columns.",
+   "escudo": "Wittelsbach",
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, I",
+    "url": "https://archive.org/details/treatiseonherald00wooduoft",
+    "localizador": "p. 100"
+   }
+  },
+  {
+   "periodo": "Desde 1348",
+   "period": "From 1348",
+   "titulo": "Baviera y el Palatinado",
+   "title": "Bavaria and the Palatinate",
+   "blason": "Partido: 1.º, fusado en banda de plata y azur (Baviera); 2.º, de sable, un león de oro coronado de gules (Palatinado).",
+   "blazon": "Per pale: 1, fusilly in bend argent and azure (Bavaria); 2, sable, a lion rampant or crowned gules (Palatinate).",
+   "texto": "En 1348 el sello de un conde palatino y duque de Baviera muestra los dos escudos por separado. En 1353 otro sello de la familia los junta ya en uno partido.",
+   "text": "In 1348 the seal of a count palatine and duke of Bavaria shows the two shields separately. By 1353 another seal of the family joins them in one shield parted per pale.",
+   "dibujo": [
+    [
+     "partido",
+     [
+      [
+       [
+        "fusado",
+        "plata",
+        "azur"
+       ]
+      ],
+      [
+       [
+        "campo",
+        "sable"
+       ],
+       [
+        "figura",
+        "leon",
+        "oro"
+       ]
+      ]
+     ]
+    ]
+   ],
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
+    "url": "https://archive.org/details/treatiseonherald02wooduoft",
+    "localizador": "pp. 456 y 472"
+   }
+  },
+  {
+   "periodo": "Siglo XIV",
+   "period": "14th century",
+   "titulo": "Baviera, Henao y Holanda",
+   "title": "Bavaria, Hainaut and Holland",
+   "blason": "Cuartelado: 1.º y 4.º, Baviera; 2.º y 3.º, contracuartelado de Flandes (de oro, un león de sable) y Holanda (de oro, un león de gules).",
+   "blazon": "Quarterly: 1 and 4, Bavaria; 2 and 3, Flanders (or, a lion sable) and Holland (or, a lion gules) quarterly.",
+   "texto": "Margarita de Henao, esposa de Luis IV de Baviera, llevó a la familia sus condados. Hacia 1350 los sellos de sus hijos, Guillermo y Alberto, reúnen las armas del padre y las de la madre sobre un águila bicéfala.",
+   "text": "Margaret of Hainaut, wife of Louis IV of Bavaria, brought her counties to the family. Around 1350 the seals of her sons, William and Albert, join their father’s arms and their mother’s on a double-headed eagle.",
+   "dibujo": [
+    [
+     "cuartelado",
+     [
+      [
+       [
+        "fusado",
+        "plata",
+        "azur"
+       ]
+      ],
+      [
+       [
+        "cuartelado",
+        [
+         [
+          [
+           "campo",
+           "oro"
+          ],
+          [
+           "figura",
+           "leon",
+           "sable"
+          ]
+         ],
+         [
+          [
+           "campo",
+           "oro"
+          ],
+          [
+           "figura",
+           "leon",
+           "gules"
+          ]
+         ],
+         [
+          [
+           "campo",
+           "oro"
+          ],
+          [
+           "figura",
+           "leon",
+           "gules"
+          ]
+         ],
+         [
+          [
+           "campo",
+           "oro"
+          ],
+          [
+           "figura",
+           "leon",
+           "sable"
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        "cuartelado",
+        [
+         [
+          [
+           "campo",
+           "oro"
+          ],
+          [
+           "figura",
+           "leon",
+           "sable"
+          ]
+         ],
+         [
+          [
+           "campo",
+           "oro"
+          ],
+          [
+           "figura",
+           "leon",
+           "gules"
+          ]
+         ],
+         [
+          [
+           "campo",
+           "oro"
+          ],
+          [
+           "figura",
+           "leon",
+           "gules"
+          ]
+         ],
+         [
+          [
+           "campo",
+           "oro"
+          ],
+          [
+           "figura",
+           "leon",
+           "sable"
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        "fusado",
+        "plata",
+        "azur"
+       ]
+      ]
+     ]
+    ]
+   ],
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, I",
+    "url": "https://archive.org/details/treatiseonherald00wooduoft",
+    "localizador": "p. 251"
+   }
+  },
+  {
+   "periodo": "Siglo XVII",
+   "period": "17th century",
+   "titulo": "Condes de Wartenberg",
+   "title": "Counts of Wartenberg",
+   "blason": "Fusado en banda de plata y azur, un león de oro brochante.",
+   "blazon": "Fusilly in bend argent and azure, over all a lion rampant or.",
+   "texto": "Fernando de Baviera se casó con una mujer de rango menor y sus hijos no podían suceder en el ducado. Llevaron los fusos de Baviera con el león del Palatinado encima.",
+   "text": "Ferdinand of Bavaria married a woman of lower rank, and his children could not succeed to the duchy. They bore the lozenges of Bavaria with the lion of the Palatinate over them.",
+   "dibujo": [
+    [
+     "fusado",
+     "plata",
+     "azur"
+    ],
+    [
+     "figura",
+     "leon",
+     "oro"
+    ]
+   ],
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
+    "url": "https://archive.org/details/treatiseonherald02wooduoft",
+    "localizador": "p. 525"
+   }
+  }
+ ],
  "conEnlace": [
   "FED1BARBARROJA",
   "ENRIQLEON",

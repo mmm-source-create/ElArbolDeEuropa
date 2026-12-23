@@ -193,6 +193,179 @@
    "text": "Sigismund II, the last king in the male line, dies."
   }
  ],
+ "armas": [
+  {
+   "periodo": "Desde 1386",
+   "period": "From 1386",
+   "titulo": "La doble cruz",
+   "title": "The double cross",
+   "blason": "De azur, una cruz patriarcal de oro.",
+   "blazon": "Azure, a patriarchal cross or.",
+   "texto": "Es la señal personal de la dinastía. En las armas de Lituania aparece en el escudo pequeño que sujeta el jinete.",
+   "text": "This is the personal sign of the dynasty. In the arms of Lithuania it appears on the small shield held by the horseman.",
+   "escudo": "Jagellón",
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, I",
+    "url": "https://archive.org/details/treatiseonherald00wooduoft",
+    "localizador": "pp. 199–200 y 254–255"
+   }
+  },
+  {
+   "periodo": "Desde 1386",
+   "period": "From 1386",
+   "titulo": "Polonia y Lituania",
+   "title": "Poland and Lithuania",
+   "blason": "Cuartelado: 1.º y 4.º, de gules, un águila de plata coronada de oro (Polonia); 2.º y 3.º, de gules, un jinete armado de plata, con un escudo de azur (Lituania).",
+   "blazon": "Quarterly: 1 and 4, gules, an eagle displayed argent crowned or (Poland); 2 and 3, gules, an armed horseman argent, with a shield azure (Lithuania).",
+   "texto": "La unión de los dos países puso juntos el águila y el jinete, llamado Pogoń en polaco y Vytis en lituano. El escudo duró tanto como la unión.",
+   "text": "The union of the two countries brought together the eagle and the horseman, called Pogoń in Polish and Vytis in Lithuanian. The shield lasted as long as the union.",
+   "dibujo": [
+    [
+     "cuartelado",
+     [
+      [
+       [
+        "campo",
+        "gules"
+       ],
+       [
+        "figura",
+        "aguila",
+        "plata"
+       ]
+      ],
+      [
+       [
+        "campo",
+        "gules"
+       ],
+       [
+        "pieza",
+        "jinete",
+        "plata",
+        [
+         50,
+         58,
+         0.92
+        ]
+       ]
+      ],
+      [
+       [
+        "campo",
+        "gules"
+       ],
+       [
+        "pieza",
+        "jinete",
+        "plata",
+        [
+         50,
+         58,
+         0.92
+        ]
+       ]
+      ],
+      [
+       [
+        "campo",
+        "gules"
+       ],
+       [
+        "figura",
+        "aguila",
+        "plata"
+       ]
+      ]
+     ]
+    ]
+   ],
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, I",
+    "url": "https://archive.org/details/treatiseonherald00wooduoft",
+    "localizador": "pp. 254–255"
+   }
+  },
+  {
+   "periodo": "Siglos XV y XVI",
+   "period": "15th and 16th centuries",
+   "titulo": "Medio águila y medio león",
+   "title": "Half eagle, half lion",
+   "blason": "Un águila y un león unidos por la mitad bajo una sola corona.",
+   "blazon": "An eagle and a lion dimidiated and conjoined under one crown.",
+   "texto": "Ladislao II de Polonia y Ladislao III de Polonia mantuvieron en sus sellos la figura que habían usado los Piast. Los sellos no muestran los colores: el dibujo usa los que tuvo después.",
+   "text": "Władysław II of Poland and Władysław III of Poland kept on their seals the figure the Piasts had used. Seals show no colours: the drawing uses those it had later.",
+   "dibujo": [
+    [
+     "campo",
+     "oro"
+    ],
+    [
+     "mitades",
+     "aguila",
+     "sable",
+     "leon",
+     "gules",
+     [
+      50,
+      64,
+      0.84
+     ]
+    ],
+    [
+     "pieza",
+     "corona",
+     "oro",
+     [
+      50,
+      17,
+      0.3
+     ]
+    ]
+   ],
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
+    "url": "https://archive.org/details/treatiseonherald02wooduoft",
+    "localizador": "p. 468"
+   }
+  },
+  {
+   "periodo": "1512",
+   "period": "1512",
+   "titulo": "El águila con tréboles",
+   "title": "The eagle with trefoils",
+   "blason": "De gules, un águila de plata, picada y armada de oro, con tallos de trébol de oro en las alas.",
+   "blazon": "Gules, an eagle displayed argent, beaked and armed or, on its wings trefoil stems or.",
+   "texto": "Segismundo I Jagellón concedió en 1512 estas armas del reino a una familia que las cuarteló con las suyas. Los tallos de trébol son un adorno frecuente de las águilas centroeuropeas.",
+   "text": "In 1512 Sigismund I the Old granted these arms of the kingdom to a family that quartered them with its own. Trefoil stems are a common ornament of eagles in central Europe.",
+   "dibujo": [
+    [
+     "campo",
+     "gules"
+    ],
+    [
+     "figura",
+     "aguila",
+     "plata"
+    ],
+    [
+     "pieza",
+     "tallos-trebol",
+     "oro",
+     [
+      50,
+      56,
+      0.7
+     ]
+    ]
+   ],
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
+    "url": "https://archive.org/details/treatiseonherald02wooduoft",
+    "localizador": "p. 540"
+   }
+  }
+ ],
  "conEnlace": [
   "ALGIRDASLIT",
   "GEDIMINASLIT",
