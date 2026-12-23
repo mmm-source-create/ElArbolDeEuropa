@@ -617,11 +617,6 @@ const TERRITORIOS_BASE = Object.freeze({
     "naturaleza": "entidad",
     "componentes": []
   },
-  "Pfirt": {
-    "clase": "condado",
-    "naturaleza": "entidad",
-    "componentes": []
-  },
   "Ponthieu": {
     "clase": "condado",
     "naturaleza": "entidad",

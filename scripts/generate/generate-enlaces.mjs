@@ -108,7 +108,7 @@ for (const locale of ['es', 'en']) for (const [id, person] of locale === 'en' ? 
 }
 
 // 2. Houses and territories.
-const entityTexts = (data, kind) => kind === 'dinastia' ? [data.resumen, data.origen, data.trayectoria, data.legado] : [data.resumen, data.historia?.origen, data.historia?.gobierno, data.historia?.desenlace, ...(data.evolucion || []).map(item => item.texto)];
+const entityTexts = (data, kind) => kind === 'dinastia' ? [data.resumen, data.origen, data.trayectoria, data.legado] : [data.resumen, data.historia?.origen, data.historia?.gobierno, data.historia?.desenlace, ...(data.evolucion || []).map(item => item.texto), ...(data.instituciones || []).map(item => item.texto)];
 for (const locale of ['es', 'en']) for (const page of pages[locale]) {
   const data = page.data;
   if (!data?.nombre) continue;

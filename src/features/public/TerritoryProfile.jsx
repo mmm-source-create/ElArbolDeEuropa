@@ -4,6 +4,7 @@ import {useState} from 'react';
 import {ArrowRight, MapPinned} from 'lucide-react';
 import LinkedText from './LinkedText.jsx';
 import {PersonaMiniCard, SectionHeading} from './publicShared.jsx';
+import {TIPOS_GOBIERNO} from '../../content/territorios/instituciones/tipos.js';
 import './thumbnailLookup.js';
 import './territoryProfile.css';
 
@@ -14,7 +15,7 @@ const HISTORY_TITLES = {
   desenlace: [['Cambios de soberanía y final', 'Desenlace'], ['Changes of sovereignty and end', 'Later history']],
 };
 // Texts of the page in reading order: the generators compute the links with the same list.
-export const territoryTexts = data => [data?.resumen || '', ...HISTORY_PARTS.map(part => data?.historia?.[part] || ''), ...(data?.evolucion || []).map(item => item.texto)];
+export const territoryTexts = data => [data?.resumen || '', ...HISTORY_PARTS.map(part => data?.historia?.[part] || ''), ...(data?.evolucion || []).map(item => item.texto), ...(data?.instituciones || []).map(item => item.texto)];
 
 export function SituationMap({situacion, nombre, en = false}) {
   if (!situacion) return null;
@@ -26,7 +27,7 @@ export function SituationMap({situacion, nombre, en = false}) {
       <use href="/mapas/europa-silueta.svg#tierra" className="territory-map-land"/>
       <path d={d} className="territory-map-area" fillRule="evenodd" strokeWidth={stroke}/>
     </svg>
-    <figcaption>{en ? 'Extent around' : 'Extensión hacia'} {anio} · <a href={`/${en ? 'en' : 'es'}?atlas=1&escena=europa&anio=${anio}`}>{en ? 'See the map of that year' : 'Ver el mapa de ese año'} <ArrowRight size={12} aria-hidden="true"/></a></figcaption>
+    <figcaption>{en ? 'Extent around' : 'Extensión hacia'} {anio}{(en ? situacion.note : situacion.nota) && `, ${en ? situacion.note : situacion.nota}`} · <a href={`/${en ? 'en' : 'es'}?atlas=1&escena=europa&anio=${anio}`}>{en ? 'See the map of that year' : 'Ver el mapa de ese año'} <ArrowRight size={12} aria-hidden="true"/></a></figcaption>
   </figure>;
 }
 
@@ -59,6 +60,28 @@ export function TerritoryEvolution({evolucion, parts, en = false}) {
   if (!evolucion?.length) return null;
   return <section id={en ? 'timeline' : 'cronologia'}><h2>{en ? 'Political evolution' : 'Evolución política'}</h2>
     <ol className="territory-evolution">{evolucion.map((item, i) => <li key={i}><strong>{item.anio}</strong><span><LinkedText parts={parts[i]}/></span></li>)}</ol>
+  </section>;
+}
+
+// V13 · Who governed when there was no line of personal rulers: councils, leagues, elected heads or several lords.
+export function TerritoryGovernance({instituciones, parts, en = false}) {
+  if (!instituciones?.length) return null;
+  return <section id={en ? 'who-governed' : 'quien-gobernaba'}><h2>{en ? 'Who governed' : 'Quién gobernaba'}</h2>
+    <ol className="territory-governance">{instituciones.map((stage, i) => <li key={i}>
+      <p className="territory-governance-kind">{stage.desde != null && <strong>{years(stage, en)}</strong>}<span>{TIPOS_GOBIERNO[stage.tipo][en ? 1 : 0]}</span></p>
+      <div><h3>{stage.quien}</h3><p><LinkedText parts={parts[i]}/></p>
+        <a className="territory-governance-source" href={stage.fuente.url} target="_blank" rel="noreferrer">{en ? 'Source' : 'Fuente'}: {stage.fuente.titulo}</a></div>
+    </li>)}</ol>
+  </section>;
+}
+
+// V13 · Territories that only existed within a larger state, seen from both sides.
+export function TerritoryBelonging({nombre, parteDe, incluye, en = false}) {
+  if (!parteDe?.length && !incluye?.length) return null;
+  const list = items => <ul className="territory-belonging">{items.map(item => <li key={item.href}><a href={item.href}>{item.nombre}</a> <span>{years(item, en)}</span><p>{item.nota}</p></li>)}</ul>;
+  return <section id={en ? 'part-of' : 'parte-de'}>
+    {!!parteDe?.length && <><h2>{en ? 'Part of a larger state' : 'Parte de otro territorio'}</h2>{list(parteDe)}</>}
+    {!!incluye?.length && <><h2>{en ? 'Territories within it' : 'Territorios incluidos'}</h2><p>{en ? `These territories have their own page, but they were part of ${nombre} during the years shown.` : `Estos territorios tienen ficha propia, pero formaron parte de ${nombre} en los años indicados.`}</p>{list(incluye)}</>}
   </section>;
 }
 

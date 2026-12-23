@@ -78,7 +78,7 @@ export const TERRITORIOS_SUB = {
     "Hesse-Kassel", "Hesse-Darmstadt", "Baden", "Brunswick", "Mecklemburgo", "Oldemburgo", "Mark",
     "Ansbach", "Kulmbach", "Anhalt", "Brandeburgo", "Ginebra",
     "Hannover", "Hesse", "Hohenberg", "Holstein", "Kyburg",
-    "Montbéliard", "Núremberg", "Pfirt", "Sajonia-Lauenburgo",
+    "Montbéliard", "Núremberg", "Ferrette", "Sajonia-Lauenburgo",
     // 7.5.3
     "Bar", "Colonia · ciudad y arzobispo", "Electorado de Salzburgo", "Gorizia",
     // 7.17.0

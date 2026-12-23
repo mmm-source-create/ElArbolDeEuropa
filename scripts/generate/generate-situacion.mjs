@@ -10,9 +10,12 @@ import {TERRITORIOS, componentesDe} from '../../src/data/territorios.js';
 import {gobiernosDe} from '../../src/domain/genealogy/personAccessors.js';
 import {europeMosaicAt} from '../../src/cartography/europePanorama.js';
 import {pilotLocationsFor, pilotImperialFrameFor} from '../../src/cartography/locationMapPilot.js';
+import {CASOS_SITUACION} from './situacion-casos.mjs';
 import {maskPath} from '../lib/contours.mjs';
 
 const YEARS = [1205, 1230, 1260, 1290, 1320, 1350, 1380, 1410, 1440, 1470, 1500, 1530, 1560, 1590, 1620, 1650, 1680, 1710, 1740, 1770, 1788, 1800];
+// Years that only the special cases need (situacion-casos.mjs).
+const EXTRA_YEARS = [...new Set(Object.values(CASOS_SITUACION).map(caso => caso.anio))].filter(year => !YEARS.includes(year));
 const WIDTH = 1260, HEIGHT = 960;
 const read = async file => JSON.parse(await fs.readFile(`data/cartography/${file}`, 'utf8'));
 const data = {...await read('corridor-locations.json'), burgundy: await read('burgundian-locations.json')};
@@ -73,7 +76,7 @@ const put = (index, name, year, ids) => {
   if (!index.has(name)) index.set(name, new Map());
   index.get(name).set(year, new Set([...(index.get(name).get(year) || []), ...ids]));
 };
-for (const year of YEARS) {
+for (const year of [...YEARS, ...EXTRA_YEARS]) {
   const byName = new Map();
   for (const [id, layers] of europeMosaicAt(data, year, PERSONAS).byLocation) for (const layer of layers) if (TERRITORIOS[layer.entityId]) {
     if (!byName.has(layer.entityId)) byName.set(layer.entityId, []);
@@ -98,6 +101,15 @@ function frame({x0, y0, x1, y1}) {
   return [clamp((x0 + x1) / 2 - w / 2, WIDTH - w), clamp((y0 + y1) / 2 - h / 2, HEIGHT - h), Math.round(w), Math.round(h)];
 }
 
+// The cells of a special case: its own, plus those of the territories it governed.
+function special(name, {anio, con = [], sin = []}) {
+  const missing = con.filter(part => !TERRITORIOS[part]);
+  if (missing.length) throw Error(`Territorios inexistentes en situacion-casos.mjs: ${missing.join(', ')}`);
+  const ids = new Set([name, ...con].flatMap(part => [...(own(part, anio) || [])]));
+  for (const id of sin) ids.delete(id);
+  return ids;
+}
+
 const out = {};
 for (const [name, entity] of Object.entries(TERRITORIOS)) {
   const parts = entity.naturaleza === 'entidad' || name === 'Sacro Imperio' ? [name] : [name, ...componentesDe(name)];
@@ -106,10 +118,11 @@ for (const [name, entity] of Object.entries(TERRITORIOS)) {
   const spans = parts.map(part => governed.get(part)).filter(Boolean);
   const from = Math.max(entity.desde ?? -Infinity, Math.min(...spans.map(s => s[0]))), to = Math.min(entity.hasta ?? Infinity, Math.max(...spans.map(s => s[1])));
   const dated = years.filter(([year]) => year >= from && year <= to);
-  const [year, ids] = (dated.length ? dated : years).reduce((best, next) => next[1].size > best[1].size ? next : best);
+  const caso = CASOS_SITUACION[name];
+  const [year, ids] = caso ? [caso.anio, special(name, caso)] : (dated.length ? dated : years).reduce((best, next) => next[1].size > best[1].size ? next : best);
   const cut = cutOut(ids);
   if (!cut) continue;
-  out[name] = {anio: year, caja: frame(cut), d: maskPath(cut.mask, cut.width, cut.height, {tolerance: 1, minArea: 12, x: cut.x0, y: cut.y0})};
+  out[name] = {anio: year, ...(caso?.nota ? {nota: caso.nota[0], note: caso.nota[1]} : {}), caja: frame(cut), d: maskPath(cut.mask, cut.width, cut.height, {tolerance: 1, minArea: 12, x: cut.x0, y: cut.y0})};
 }
 await fs.mkdir('src/generated', {recursive: true});
 await fs.writeFile('src/generated/territorySituation.json', JSON.stringify(out));
