@@ -138,8 +138,8 @@
  "cronologia": [
   {
    "anio": 1326,
-   "texto": "Orhan toma Bursa.",
-   "text": "Orhan takes Bursa."
+   "texto": "Orhan toma Bursa y la hace su capital.",
+   "text": "Orhan takes Bursa and makes it his capital."
   },
   {
    "anio": 1354,
@@ -168,8 +168,8 @@
   },
   {
    "anio": 1526,
-   "texto": "Victoria de Mohács.",
-   "text": "Victory at Mohács."
+   "texto": "Solimán derrota a los húngaros en Mohács.",
+   "text": "Suleiman defeats the Hungarians at Mohács."
   },
   {
    "anio": 1571,
@@ -183,8 +183,8 @@
   },
   {
    "anio": 1699,
-   "texto": "Paz de Karlowitz.",
-   "text": "Peace of Karlowitz."
+   "texto": "La paz de Karlowitz entrega Hungría a los Habsburgo.",
+   "text": "The peace of Karlowitz hands Hungary to the Habsburgs."
   },
   {
    "anio": 1774,

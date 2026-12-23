@@ -1,5 +1,5 @@
 ---
-tipo: novedad
+tipo: menor
 titulo: Historia completa de 25 grandes casas
 ---
 ## Español
