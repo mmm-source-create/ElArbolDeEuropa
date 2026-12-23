@@ -1,4 +1,4 @@
-import {useEffect, useState} from 'react';
+import {useEffect, useRef, useState} from 'react';
 import {useSiteTheme} from '../public/useSiteTheme.js';
 import {Map as MapIcon, ExternalLink} from 'lucide-react';
 import SiteHeader from '../../components/SiteHeader.jsx';
@@ -7,11 +7,12 @@ import {PersonContent} from '../public/PersonPage.jsx';
 import {usePublicMeta, BUILD_VERSION} from '../public/publicShared.jsx';
 import ReadingSkeleton from '../stories/ReadingSkeleton.jsx';
 import {loadJsonAsset} from '../../utils/loadAsset.js';
-import {LAB2_PATHS, LAB2_DATA, LAB2_TEXT, LAB2_MOMENTS, LAB2_START_YEAR, habsburgEmbedUrl, habsburgMapUrl} from './charlesVMapLab.js';
+import {LAB2_PATHS, LAB2_DATA, LAB2_TEXT, LAB2_MOMENTS, LAB2_START_YEAR, MP_ORIGIN, habsburgEmbedUrl, habsburgMapUrl} from './charlesVMapLab.js';
 import '../public/public.css';
 import '../../styles/theme.css';
 import './moving-polygons-lab.css';
 import {labByKey} from './labCatalog.js';
+import {embedCommand, parseEmbedMessage} from './movingPolygonsBridge.js';
 import {LabStrip, YearPageLink, useNoIndex} from './labShared.jsx';
 
 // 8.7.0 · Lab 2: the real profile of Charles V, with the Habsburg map under its header.
@@ -19,21 +20,48 @@ export function HabsburgMapSection({lang = 'es', theme = 'light'}) {
   const t = LAB2_TEXT[lang];
   const [loaded, setLoaded] = useState(false);
   const [year, setYear] = useState(LAB2_START_YEAR);
-  const src = habsburgEmbedUrl({lang, theme, year});
+  // The year of the address is the one the map opens on. Later moments are sent to the
+  // open map as messages: reloading the frame would count as another Mapbox map load.
+  const [startYear, setStartYear] = useState(LAB2_START_YEAR);
+  const frame = useRef(null), ready = useRef(false), wanted = useRef(LAB2_START_YEAR);
+  const src = habsburgEmbedUrl({lang, theme, year: startYear});
+  const seek = target => frame.current?.contentWindow?.postMessage(embedCommand('seek', `${target}-12-31`), MP_ORIGIN);
+  useEffect(() => {
+    ready.current = false;
+    if (!loaded) return undefined;
+    // The map takes orders from «ready», but applies the year of its address right after that and
+    // again about a second later, which undoes an earlier order. During the first seconds, a date
+    // that is not the one asked for is answered with the order again.
+    let opening = 0, asked = null;
+    const onMessage = event => {
+      if (event.source !== frame.current?.contentWindow) return;
+      const message = parseEmbedMessage(event);
+      if (message?.type === 'ready') { ready.current = true; opening = Date.now() + 5000; }
+      if (message?.type !== 'state' || message.playing || Date.now() > opening || wanted.current === startYear) return;
+      if (asked !== wanted.current || message.date?.startsWith(`${startYear}-`)) { asked = wanted.current; seek(asked); }
+    };
+    window.addEventListener('message', onMessage);
+    return () => window.removeEventListener('message', onMessage);
+  }, [loaded, src, startYear]);
+  const open = target => {
+    setYear(target); wanted.current = target;
+    if (!loaded) { setStartYear(target); setLoaded(true); }
+    else if (ready.current) seek(target);
+  };
   return <section className="public-content-card mp-lab2-map" aria-labelledby="mp-lab2-title">
     <span>{t.eyebrow}</span>
     <h2 id="mp-lab2-title">{t.title}</h2>
     <p>{t.lead}</p>
     <div className="mp-lab2-moments" role="group" aria-label={t.moments}>
-      {LAB2_MOMENTS.map(m => <button key={m.year} type="button" aria-pressed={m.year === year} onClick={() => { setYear(m.year); setLoaded(true); }}>
+      {LAB2_MOMENTS.map(m => <button key={m.year} type="button" aria-pressed={m.year === year} onClick={() => open(m.year)}>
         <b>{m.year}</b><small>{m[lang]}</small></button>)}
     </div>
     <p className="mp-lab2-year"><YearPageLink year={year} lang={lang}/></p>
     <div className="mp-frame">
       {loaded
-        ? <iframe key={src} src={src} title={`${t.title} — Moving Polygons`} loading="lazy" allow="fullscreen" referrerPolicy="strict-origin-when-cross-origin"/>
+        ? <iframe key={src} ref={frame} src={src} title={`${t.title} — Moving Polygons`} loading="lazy" allow="fullscreen" referrerPolicy="strict-origin-when-cross-origin"/>
         : <div className="mp-poster"><p className="mp-poster-kicker">Moving Polygons · 1273–1918</p><h2>{t.title}</h2>
-          <button type="button" className="mp-load" onClick={() => setLoaded(true)}><MapIcon size={18} aria-hidden="true"/>{t.load}</button>
+          <button type="button" className="mp-load" onClick={() => open(year)}><MapIcon size={18} aria-hidden="true"/>{t.load}</button>
           <p className="mp-poster-kicker">{t.privacy}</p></div>}
     </div>
     <p className="mp-credit">
