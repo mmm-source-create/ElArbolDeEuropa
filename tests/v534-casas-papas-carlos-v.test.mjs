@@ -22,10 +22,10 @@ const layer = (year, id) => {
   return (mosaics.get(year).byLocation.get(id) || [])[0] || null;
 };
 
-test('la cabecera de la dinastía centra título, resumen y blasón', () => {
-  const css = read('src/features/public/dynasty.css');
-  assert.match(css, /\.dynasty-hero > p \{ max-width: 640px; margin-inline: auto;/);
-  assert.match(css, /\.dynasty-hero > \.dynasty-blazon \{ max-width: 640px; margin: 10px auto 0;/);
+test('la cabecera de la dinastía deja el resumen y el blasón a sus propias secciones', () => {
+  const parts = read('src/features/public/DynastyParts.jsx');
+  const hero = parts.slice(parts.indexOf('function HouseHero'), parts.indexOf('function HouseSummary'));
+  assert.doesNotMatch(hero, /blaz|LinkedText|nota/);
 });
 
 test('Gorizia y los Ludovingios tienen escudo, y las casas duplicadas se fusionan', () => {

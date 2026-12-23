@@ -72,7 +72,7 @@ test('English dynasty and territory pages match the Spanish hero: arms, counts, 
   assert.equal(json('public/english-meta/dynasty-montfort-of-brittany.json').arms.blazon, ARMS_EN_612['Montfort-Bretaña'][0]);
   assert.equal(json('public/english-meta/territory-dreux.json').clase, 'condado');
   assert.match(read('src/features/english/englishEntityLinks.jsx'), /condado:'County'/);
-  const page = read('src/features/english/EnglishEntity.jsx') + read('src/features/english/EnglishTerritory.jsx');
+  const page = read('src/features/english/EnglishEntity.jsx') + read('src/features/english/EnglishTerritory.jsx') + read('src/features/public/DynastyParts.jsx');
   for (const text of ['Explore this house in the Atlas', 'Open in the Atlas', 'Explore succession', 'branch or connection', 'History of the house']) assert.ok(page.includes(text), text);
 });
 

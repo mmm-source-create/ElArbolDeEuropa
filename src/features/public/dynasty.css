@@ -1,16 +1,17 @@
 .dynasty-page section[id], .dynasty-page article[id] { scroll-margin-top: 170px; }
-.dynasty-hero-figure { display: grid; justify-items: center; gap: 6px; margin: 0 auto 14px; }
-.dynasty-hero-arms { display: block; margin: 0 auto; filter: drop-shadow(0 3px 6px rgb(42 29 20 / .22)); }
-/* The page-title rule resets paragraph margins; the hero's own selectors keep
-   the summary and the blazon on the same centred measure as the title. */
-.dynasty-page .dynasty-hero > p { max-width: 640px; margin-inline: auto; text-align:center; text-wrap: balance; }
-.dynasty-hero > .dynasty-blazon { max-width: 640px; margin: 10px auto 0; color: var(--eade-muted); font-size: var(--fs-sm, 12px); line-height: 1.6; }
-.dynasty-blazon b { color: var(--eade-ink); }
-.dynasty-blazon small { display: block; margin-top: 2px; font-size: inherit; opacity: .85; }
-.dynasty-hero .public-primary { margin-top: 20px; color: #fff8e8; }
-.dynasty-counts { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px 24px; margin-top: 18px; color: var(--eade-muted); font-size: var(--fs-sm, 12px); }
+/* Opening of a house: the shield beside the name, the figures and the way into the tree. The summary and the arms have their own places below. */
+.dynasty-hero { display: grid; grid-template-columns: auto minmax(0,1fr) auto; gap: 14px 30px; align-items: center; margin: 14px 0 26px; }
+.dynasty-hero-arms { display: block; width: 112px; height: auto; max-height: 140px; object-fit: contain; filter: drop-shadow(0 3px 6px rgb(42 29 20 / .22)); }
+.dynasty-hero .public-page-icon { margin: 0; }
+.dynasty-hero-text > span { color: var(--eade-gold); font: 700 var(--fs-xs, 11px)/1.4 var(--eade-sans); letter-spacing: .1em; text-transform: uppercase; }
+.dynasty-hero h1 { margin: 6px 0 10px; color: var(--eade-ink); font: 500 clamp(36px, 5vw, 58px)/1.02 var(--eade-serif); text-wrap: balance; overflow-wrap: anywhere; }
+.public-site .dynasty-hero .public-primary { margin: 0; color: #fff8e8; white-space: nowrap; }
+.dynasty-counts { display: flex; flex-wrap: wrap; gap: 6px 22px; color: var(--eade-muted); font-size: var(--fs-sm, 12px); }
 .dynasty-counts b { color: var(--eade-wine); font-size: var(--fs-lg, 15px); }
-.dynasty-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 24px; margin: 0 0 28px; padding: 16px 0; border-bottom: 1px solid var(--eade-border); font-size: var(--fs-sm, 12px); }
+.dynasty-summary { margin: 0 0 34px; }
+.dynasty-summary.has-founder { display: grid; grid-template-columns: minmax(0,1.5fr) minmax(280px,1fr); gap: 24px 48px; align-items: start; }
+.public-site .dynasty-lead { max-width: 60ch; margin: 0; color: var(--eade-ink); font: 400 clamp(18px, 1.8vw, 22px)/1.6 var(--eade-serif); text-wrap: pretty; }
+.dynasty-nav { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 0 0 28px; padding: 14px 0; border-block: 1px solid var(--eade-border); font-size: var(--fs-sm, 12px); }
 .dynasty-nav + .public-section { border-top: 0; padding-top: 14px; }
 .dynasty-history + .public-section { margin-top: 32px; }
 .dynasty-nav a { text-underline-offset: 4px; }
@@ -55,3 +56,6 @@ html[data-eade-theme="dark"] .public-site .dynasty-reigns .dynasty-reign-row { b
 
 /* The record link is always the final action, with or without a tree connection. */
 .public-entity-card > .dynasty-card-record { padding-top:18px; }
+
+@media (max-width: 860px) { .dynasty-hero { grid-template-columns: auto minmax(0,1fr); gap: 14px 20px; } .dynasty-hero .public-primary { grid-column: 1 / -1; justify-self: start; } .dynasty-summary.has-founder { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 520px) { .dynasty-hero-arms { width: 78px; } .dynasty-hero h1 { font-size: 32px; } }

@@ -342,28 +342,7 @@
    "blazon": "Or, a lion rampant gules within an orle of eight escallops azure.",
    "texto": "Era el escudo de la primera casa de Borbón, los Archambault. Roberto de Clermont se casó con la heredera, pero sus descendientes llevaron las flores de lis de su padre, Luis IX de Francia.",
    "text": "This was the shield of the first house of Bourbon, the Archambaults. Robert of Clermont married the heiress, but their descendants bore the fleurs-de-lis of his father, Louis IX of France.",
-   "dibujo": [
-    [
-     "campo",
-     "oro"
-    ],
-    [
-     "figura",
-     "concha",
-     "azur",
-     "ocho-orla"
-    ],
-    [
-     "pieza",
-     "leon",
-     "gules",
-     [
-      50,
-      57,
-      0.52
-     ]
-    ]
-   ],
+   "lamina": "borbon-antiguo",
    "fuente": {
     "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, I",
     "url": "https://archive.org/details/treatiseonherald00wooduoft",
@@ -411,18 +390,7 @@
    "blazon": "Azure, three fleurs-de-lis or.",
    "texto": "Enrique IV de Francia heredó el trono y dejó la brisura de su rama: las armas plenas correspondían solo al rey. Los hijos legitimados de Luis XIV de Francia llevaron las mismas flores con un bastón en barra.",
    "text": "Henry IV of France inherited the throne and dropped the difference of his branch: the plain arms belonged to the king alone. The legitimated children of Louis XIV of France bore the same flowers with a baton sinister.",
-   "dibujo": [
-    [
-     "campo",
-     "azur"
-    ],
-    [
-     "figura",
-     "lis",
-     "oro",
-     "tres"
-    ]
-   ],
+   "escudo": "Valois",
    "fuente": {
     "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
     "url": "https://archive.org/details/treatiseonherald02wooduoft",
@@ -438,87 +406,7 @@
    "blazon": "Quarterly Castile and León, enté en point of Granada; over all, azure, three fleurs-de-lis or, a border gules (Anjou).",
    "texto": "Felipe V de España era duque de Anjou antes de reinar. Puso las armas de ese título en el centro del escudo español, donde siguen. Es la forma abreviada; el escudo grande reunía muchos más cuarteles.",
    "text": "Philip V of Spain was duke of Anjou before he reigned. He set the arms of that title at the centre of the Spanish shield, where they remain. This is the short form; the great shield gathered many more quarters.",
-   "dibujo": [
-    [
-     "cuartelado",
-     [
-      [
-       [
-        "campo",
-        "gules"
-       ],
-       [
-        "figura",
-        "castillo",
-        "oro"
-       ]
-      ],
-      [
-       [
-        "campo",
-        "plata"
-       ],
-       [
-        "figura",
-        "leon",
-        "gules"
-       ]
-      ],
-      [
-       [
-        "campo",
-        "plata"
-       ],
-       [
-        "figura",
-        "leon",
-        "gules"
-       ]
-      ],
-      [
-       [
-        "campo",
-        "gules"
-       ],
-       [
-        "figura",
-        "castillo",
-        "oro"
-       ]
-      ]
-     ]
-    ],
-    [
-     "entado",
-     "plata",
-     "granada",
-     "gules"
-    ],
-    [
-     "escuson",
-     [
-      [
-       "campo",
-       "azur"
-      ],
-      [
-       "figura",
-       "lis",
-       "oro",
-       "tres"
-      ],
-      [
-       "bordura",
-       "gules"
-      ]
-     ],
-     [
-      30,
-      35,
-      38
-     ]
-    ]
-   ],
+   "lamina": "borbon-espana",
    "fuente": {
     "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
     "url": "https://archive.org/details/treatiseonherald02wooduoft",

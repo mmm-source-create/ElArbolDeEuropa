@@ -1,6 +1,7 @@
-import {FlaskConical} from 'lucide-react';
 import SiteHeader from '../../components/SiteHeader.jsx';
 import SiteFooter from '../../components/SiteFooter.jsx';
+import Crowny from '../../components/crowny/Crowny.jsx';
+import lupa from '../../components/crowny/poses/lupa.js';
 import {usePublicMeta} from '../public/publicShared.jsx';
 import {LABS, LAB_INDEX_PATHS, LAB_INDEX_TEXT} from './labCatalog.js';
 import {LabBar, LabCard, useNoIndex} from './labShared.jsx';
@@ -15,7 +16,7 @@ export default function LabIndex({locale = 'es'}) {
   return <div className="public-site"><SiteHeader locale={lang} pathname={path}/>
     <main className="public-main public-info-page mp-lab lab-index" lang={lang}>
       <LabBar lang={lang} otherHref={LAB_INDEX_PATHS[lang === 'en' ? 'es' : 'en']}/>
-      <header className="public-page-title"><div className="public-page-icon"><FlaskConical size={22}/></div><span>{t.eyebrow}</span><h1>{t.title}</h1><p>{t.lead}</p></header>
+      <header className="public-page-title"><Crowny pose={lupa} size={150}/><span>{t.eyebrow}</span><h1>{t.title}</h1><p>{t.lead}</p></header>
       <p className="mp-badge" role="note">{t.badge}</p>
       <div className="lab-grid">{LABS.map(lab => <LabCard key={lab.key} lab={lab} lang={lang}/>)}</div>
     </main>
