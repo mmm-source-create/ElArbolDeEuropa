@@ -12,7 +12,7 @@ test('emblemas y estandartes conservan su imagen y etiqueta incluso al solicitar
     const emblem=escudoDe(house);
     assert.equal(emblem.tipo,type);
     for(const locale of ['es','en']){
-      const markup=renderToStaticMarkup(React.createElement(DynastyArms,{dinastia:house,locale,drawn:true}));
+      const markup=renderToStaticMarkup(React.createElement(DynastyArms,{dinastia:house,locale}));
       assert.match(markup,/^<img/);
       assert.ok(markup.includes(emblem.imagen.archivo));
       assert.ok(markup.includes(emblem.alt[locale]));

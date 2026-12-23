@@ -114,7 +114,7 @@ export const TERRITORIOS_SUB = {
     "Cervia", "Cesena", "Como", "Fano", "Imola", "Ischia", "Lacio",
     "Liguria", "Perugia", "Roma", "Rímini", "Siena", "Squillace", "Córcega", "Verona",
     // 7.5.3
-    "Bardi y Compiano", "Bolonia", "Faenza", "Guastalla", "Lucca", "Marquesado de Finale", "Marquesado de Fosdinovo", "Marquesado de Massa", "Massa y Carrara", "Mirandola", "Padua", "Patriarcado de Aquileia", "Piombino", "Rávena", "República de Pisa", "Vicenza", "Principado de Elba", "Reino de Etruria", "Reino de Italia", "República Cisalpina",
+    "Bardi y Compiano", "Bolonia", "Estado de los Presidios", "Faenza", "Guastalla", "Lucca", "Marquesado de Finale", "Marquesado de Fosdinovo", "Marquesado de Massa", "Massa y Carrara", "Mirandola", "Padua", "Patriarcado de Aquileia", "Piombino", "Rávena", "República de Pisa", "Vicenza", "Principado de Elba", "Reino de Etruria", "Reino de Italia", "República Cisalpina",
   ],
 
   Hungría: ["Transilvania", "Transilvania habsbúrgica", "Banato de Temes", "Croacia", "Eslavonia", "Sirmia", "Condado de Temes", "Condado de Bihar"],

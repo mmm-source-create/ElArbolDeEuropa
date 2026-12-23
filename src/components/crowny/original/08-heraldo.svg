@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="-240 -255 480 480" role="img" aria-labelledby="nombre descripcion" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title id="nombre">Crowny · El heraldo</title>
+  <desc id="descripcion">Presenta un escudo cuartelado, con un brazo en jarras.</desc>
+  <g id="piernas"><path d="M-19 35 Q-28 89 -38 133 H-79 M68 20 Q101 81 110 128 H153" stroke="#7A2E2E" stroke-width="18.5" fill="none"/></g>
+  <g id="brazos"><path d="M-97.98 -7.34 Q-201 -28 -166 27 M121.86 -38.23 Q196 -21 183 15 Q179 31 130 23" stroke="#7A2E2E" stroke-width="18" fill="none"/></g>
+  <g id="corona" transform="translate(15 -1) rotate(-8)"><path d="M-142.23 -98.36 C-78 -79.2 -13.6 -118.5 0.43 -183.23 C14.3 -118.5 78.9 -79.2 142.9 -98.34 Q117.3 -55.9 116.53 .05 C54.6 -54.2 -54.15 -54.2 -116.47 .14 Q-116.5 -55.8 -142.23 -98.36Z" fill="#7A2E2E"/><path d="M-116.47 .14 L116.53 .05 116.94 42.42 -116.5 42.47Z" fill="#7A2E2E"/>
+<g id="expresion"><g transform="translate(5 -70)"><path d="M-47 0 Q-33 20 -18 0 M18 0 Q33 20 47 0" stroke="#FFEFD0" stroke-width="7.4" fill="none"/></g></g></g>
+  <g id="primer-plano"><g transform="translate(-118 25) rotate(-13)"><path d="M-65 -65 Q0 -53 65 -65 V-2 Q65 53 0 84 Q-65 53 -65 -2Z" stroke="#FFEFD0" stroke-width="18" fill="none"/><path d="M-65 -65 Q0 -53 65 -65 V-2 Q65 53 0 84 Q-65 53 -65 -2Z" fill="#FFEFD0"/><path d="M-65 -65 Q0 -53 65 -65 V-2 Q65 53 0 84 Q-65 53 -65 -2Z" stroke="#7A2E2E" stroke-width="8" fill="none"/><path d="M0 -58 H-1 Q-34 -58 -65 -65 V1 H0V84 Q65 53 65 1 H0Z" fill="#7A2E2E"/><g transform="translate(-32 -32) scale(0.95)"><path d="M0 -20 Q2 -2 17 0 Q2 2 0 20 Q-2 2 -17 0 Q-2 -2 0 -20Z" fill="#FFEFD0"/></g>
+  <g transform="translate(32 -32) scale(0.95)"><path d="M0 -20 Q2 -2 17 0 Q2 2 0 20 Q-2 2 -17 0 Q-2 -2 0 -20Z" fill="#7A2E2E"/></g></g><path d="M149 24 L125 24 M-174 28 L-156 24" stroke="#FFEFD0" stroke-width="27" fill="none"/><path d="M149 24 L125 24 M-174 28 L-156 24" stroke="#7A2E2E" stroke-width="17" fill="none"/></g>
+  <g id="gesto"><g transform="translate(121 -152) scale(0.8)"><path d="M0 -20 Q2 -2 17 0 Q2 2 0 20 Q-2 2 -17 0 Q-2 -2 0 -20Z" fill="#7A2E2E"/></g>
+  <g transform="translate(149 -135) scale(0.45)"><path d="M0 -20 Q2 -2 17 0 Q2 2 0 20 Q-2 2 -17 0 Q-2 -2 0 -20Z" fill="#7A2E2E"/></g></g>
+</svg>

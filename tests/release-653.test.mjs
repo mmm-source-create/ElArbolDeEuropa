@@ -65,9 +65,3 @@ test('6.5.3: Domnall Mór cites the annal of his death, not the entry of a later
   assert(sources.some(url => url.includes('celt.ucc.ie')));
   assert(!sources.some(url => url.includes('a5007')));
 });
-
-test('6.5.3: the drawn MacCarthy shield carries the stag of its blazon', () => {
-  assert.deepEqual(ESCUDOS.MacCarthy.capas, [['campo', 'plata'], ['figura', 'ciervo', 'gules']]);
-  const arms = fs.readFileSync('src/components/armsCharges.js', 'utf8');
-  assert.match(arms, /\n  ciervo: \{box: \[100, 100\], d: 'M/);
-});

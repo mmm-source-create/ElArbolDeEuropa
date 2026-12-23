@@ -1,0 +1,456 @@
+{
+ "FEL2ESP": {
+  "reinos": [
+   "Castilla",
+   "Aragón",
+   "Portugal",
+   "Navarra",
+   "Nápoles",
+   "Trinacria",
+   "Borgoña",
+   "Milán",
+   "Flandes",
+   "Inglaterra",
+   "España",
+   "León",
+   "Condado de Borgoña",
+   "Brabante",
+   "Limburgo",
+   "Holanda",
+   "Henao",
+   "Zelanda",
+   "Cerdeña",
+   "Artois",
+   "Namur",
+   "Luxemburgo",
+   "Condado de Barcelona",
+   "Valencia",
+   "Mallorca",
+   "Frisia",
+   "Utrecht",
+   "Groninga",
+   "Güeldres",
+   "Overijssel",
+   "Drente",
+   "Señorío de Malinas",
+   "Tournai",
+   "Principado episcopal de Cambrai",
+   "Irlanda",
+   "Siena",
+   "Estado de los Presidios",
+   "Jerusalén"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Milán",
+    "desde": 1556,
+    "hasta": 1598,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Toma de posesión al abdicar Carlos V; antes se había atribuido a Felipe el título ducal, con fuentes que discrepan entre 1540 y 1546 para su investidura."
+   },
+   {
+    "territorio": "Inglaterra",
+    "desde": 1554,
+    "hasta": 1558,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "jure uxoris",
+    "desdeFecha": "1554-07-25",
+    "hastaFecha": "1558-11-17",
+    "calendarioFechas": "juliano",
+    "nota": "Rey junto a María I mientras durase el matrimonio; la soberanía siguió siendo solo de la reina."
+   },
+   {
+    "territorio": "Irlanda",
+    "desde": 1554,
+    "hasta": 1558,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "jure uxoris",
+    "desdeFecha": "1554-07-25",
+    "hastaFecha": "1558-11-17",
+    "calendarioFechas": "juliano",
+    "nota": "Rey junto a María I mientras durase el matrimonio; la soberanía siguió siendo solo de la reina."
+   },
+   {
+    "territorio": "Castilla",
+    "desde": 1556,
+    "hasta": 1598,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo",
+    "desdeFecha": "1556-01-16",
+    "calendarioFechas": "juliano"
+   },
+   {
+    "territorio": "Aragón",
+    "desde": 1556,
+    "hasta": 1598,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo",
+    "desdeFecha": "1556-01-16",
+    "calendarioFechas": "juliano"
+   },
+   {
+    "territorio": "Navarra",
+    "desde": 1556,
+    "hasta": 1598,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "rama",
+    "ambito": "Alta Navarra tras la conquista",
+    "nota": "Desde 1512, las dos líneas no gobernaron de forma efectiva todo el antiguo reino."
+   },
+   {
+    "territorio": "Nápoles",
+    "desde": 1554,
+    "hasta": 1598,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo",
+    "nota": "Su padre le entregó el reino en 1554, antes de la boda con María Tudor."
+   },
+   {
+    "territorio": "Trinacria",
+    "desde": 1556,
+    "hasta": 1598,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Borgoña",
+    "desde": 1556,
+    "hasta": 1598,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "titular",
+    "nota": "Título ducal conservado después de la incorporación del ducado a Francia."
+   },
+   {
+    "territorio": "Flandes",
+    "desde": 1555,
+    "hasta": 1598,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Portugal",
+    "desde": 1580,
+    "hasta": 1598,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "León",
+    "desde": 1556,
+    "hasta": 1598,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Condado de Borgoña",
+    "desde": 1556,
+    "hasta": 1598,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "Franco Condado; entidad distinta del ducado de Borgoña."
+   },
+   {
+    "territorio": "Brabante",
+    "desde": 1555,
+    "hasta": 1598,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Limburgo",
+    "desde": 1555,
+    "hasta": 1598,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Holanda",
+    "desde": 1555,
+    "hasta": 1577,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "El reconocimiento fue disputado durante la revuelta; los Estados abjuraron de Felipe II en 1581."
+   },
+   {
+    "territorio": "Henao",
+    "desde": 1555,
+    "hasta": 1598,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Zelanda",
+    "desde": 1555,
+    "hasta": 1573,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "El reconocimiento fue disputado durante la revuelta; los Estados abjuraron de Felipe II en 1581."
+   },
+   {
+    "territorio": "Holanda",
+    "desde": 1578,
+    "hasta": 1598,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "titular",
+    "nota": "Amsterdam, la última ciudad fiel al rey, pasó a la revuelta en 1578; los Estados Generales lo depusieron en 1581."
+   },
+   {
+    "territorio": "Zelanda",
+    "desde": 1574,
+    "hasta": 1598,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "titular",
+    "nota": "Middelburg, el último bastión real en Zelanda, capituló en 1574; los Estados Generales lo depusieron en 1581."
+   },
+   {
+    "territorio": "Milán",
+    "desde": 1546,
+    "hasta": 1555,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "titular",
+    "nota": "Investidura fechada en 1546 por Lombardia Beni Culturali; su cronología registra 1540. La posesión efectiva se sitúa en 1556; fecha inicial discutida."
+   },
+   {
+    "territorio": "Cerdeña",
+    "desde": 1556,
+    "hasta": 1598,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo",
+    "nota": "Título regio documentado; los límites anuales siguen el relevo general de la monarquía hispánica."
+   },
+   {
+    "territorio": "Artois",
+    "desde": 1555,
+    "hasta": 1598,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "Patrimonio de la herencia borgoñona de los Habsburgo, distinto del ducado bajo la Corona francesa."
+   },
+   {
+    "territorio": "Namur",
+    "desde": 1555,
+    "hasta": 1598,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "Continuidad de la herencia borgoñona en los Países Bajos meridionales."
+   },
+   {
+    "territorio": "Luxemburgo",
+    "desde": 1555,
+    "hasta": 1598,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Continuidad de la herencia borgoñona; distinto del ducado francés de Borgoña."
+   },
+   {
+    "territorio": "Condado de Barcelona",
+    "desde": 1556,
+    "hasta": 1598,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Valencia",
+    "desde": 1556,
+    "hasta": 1598,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Mallorca",
+    "desde": 1556,
+    "hasta": 1598,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Frisia",
+    "desde": 1555,
+    "hasta": 1579,
+    "titulo": "Señor",
+    "clase": "señorío",
+    "condicion": "efectivo",
+    "nota": "Sucesión de Carlos V; la extensión sigue la cronología provincial y las guarniciones documentadas, sin convertir 1581 en una pérdida uniforme de todos los Países Bajos."
+   },
+   {
+    "territorio": "Frisia",
+    "desde": 1580,
+    "hasta": 1598,
+    "titulo": "Señor",
+    "clase": "señorío",
+    "condicion": "titular",
+    "nota": "Título reivindicado después de la pérdida del control efectivo; visible como pretensión, sin relleno territorial."
+   },
+   {
+    "territorio": "Utrecht",
+    "desde": 1555,
+    "hasta": 1576,
+    "titulo": "Señor",
+    "clase": "señorío",
+    "condicion": "efectivo",
+    "nota": "Sucesión de Carlos V; la extensión sigue la cronología provincial y las guarniciones documentadas, sin convertir 1581 en una pérdida uniforme de todos los Países Bajos."
+   },
+   {
+    "territorio": "Utrecht",
+    "desde": 1577,
+    "hasta": 1598,
+    "titulo": "Señor",
+    "clase": "señorío",
+    "condicion": "titular",
+    "nota": "Título reivindicado después de la pérdida del control efectivo; visible como pretensión, sin relleno territorial."
+   },
+   {
+    "territorio": "Groninga",
+    "desde": 1555,
+    "hasta": 1593,
+    "titulo": "Señor",
+    "clase": "señorío",
+    "condicion": "efectivo",
+    "nota": "Sucesión de Carlos V; la extensión sigue la cronología provincial y las guarniciones documentadas, sin convertir 1581 en una pérdida uniforme de todos los Países Bajos."
+   },
+   {
+    "territorio": "Groninga",
+    "desde": 1594,
+    "hasta": 1598,
+    "titulo": "Señor",
+    "clase": "señorío",
+    "condicion": "titular",
+    "nota": "Título reivindicado después de la pérdida del control efectivo; visible como pretensión, sin relleno territorial."
+   },
+   {
+    "territorio": "Güeldres",
+    "desde": 1555,
+    "hasta": 1598,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Sucesión de Carlos V; la extensión sigue la cronología provincial y las guarniciones documentadas, sin convertir 1581 en una pérdida uniforme de todos los Países Bajos."
+   },
+   {
+    "territorio": "Overijssel",
+    "desde": 1555,
+    "hasta": 1596,
+    "titulo": "Señor",
+    "clase": "señorío",
+    "condicion": "efectivo",
+    "nota": "Sucesión de Carlos V; la extensión sigue la cronología provincial y las guarniciones documentadas, sin convertir 1581 en una pérdida uniforme de todos los Países Bajos."
+   },
+   {
+    "territorio": "Overijssel",
+    "desde": 1597,
+    "hasta": 1598,
+    "titulo": "Señor",
+    "clase": "señorío",
+    "condicion": "titular",
+    "nota": "Las campañas de Mauricio de Nassau de 1597 tomaron las últimas plazas reales de la provincia."
+   },
+   {
+    "territorio": "Drente",
+    "desde": 1555,
+    "hasta": 1595,
+    "titulo": "Señor",
+    "clase": "señorío",
+    "condicion": "efectivo",
+    "nota": "Sucesión de Carlos V; la extensión sigue la cronología provincial y las guarniciones documentadas, sin convertir 1581 en una pérdida uniforme de todos los Países Bajos."
+   },
+   {
+    "territorio": "Drente",
+    "desde": 1596,
+    "hasta": 1598,
+    "titulo": "Señor",
+    "clase": "señorío",
+    "condicion": "titular",
+    "nota": "Título reivindicado después de la pérdida del control efectivo; visible como pretensión, sin relleno territorial."
+   },
+   {
+    "territorio": "Señorío de Malinas",
+    "desde": 1555,
+    "hasta": 1598,
+    "titulo": "Señor",
+    "clase": "señorío",
+    "condicion": "efectivo",
+    "nota": "Título provincial propio. La soberanía y la superficie efectivamente controlada se distinguen mediante las conquistas y particiones fechadas del mapa."
+   },
+   {
+    "territorio": "Tournai",
+    "desde": 1555,
+    "hasta": 1598,
+    "titulo": "Señor",
+    "clase": "señorío",
+    "condicion": "efectivo",
+    "nota": "Señorío de Tournai y Tournaisis. El tramo anual de disputa 1577–1581 es aproximado; la reconquista de 1581 está documentada. No reconstruye cada guarnición ni afirma control español continuo durante la revuelta.",
+    "controlDisputado": [
+     {
+      "desde": 1577,
+      "hasta": 1581
+     }
+    ]
+   },
+   {
+    "territorio": "Principado episcopal de Cambrai",
+    "desde": 1595,
+    "hasta": 1598,
+    "titulo": "Soberano",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Control de Cambrai por la Monarquía Hispánica desde la conquista de 1595; la jurisdicción temporal del arzobispo continuó en litigio. La plaza permaneció bajo mando militar español durante el gobierno de los archiduques."
+   },
+   {
+    "territorio": "Siena",
+    "desde": 1555,
+    "hasta": 1557,
+    "titulo": "Soberano",
+    "clase": "gobierno",
+    "condicion": "titular",
+    "nota": "Investido del dominio sienés tras la rendición de la ciudad en 1555, con el territorio aún bajo ocupación imperial; en 1557 lo cedió en feudo a Cosme I de Médici."
+   },
+   {
+    "territorio": "Estado de los Presidios",
+    "desde": 1557,
+    "hasta": 1598,
+    "titulo": "Soberano",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Plazas de la costa toscana que se reservó al ceder Siena en 1557."
+   },
+   {
+    "territorio": "Jerusalén",
+    "desde": 1554,
+    "hasta": 1598,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "titular",
+    "nota": "Título unido al reino de Nápoles, sin dominio en Tierra Santa."
+   }
+  ]
+ }
+}

@@ -72,16 +72,7 @@
    "blazon": "Gules, a fess argent.",
    "texto": "Los hijos de Rodolfo I recibieron Austria y tomaron las armas del ducado, que habían llevado los Babenberg. En 1348 el sello de Alberto II de Austria las pone en primer lugar, delante de Estiria y Carintia.",
    "text": "The sons of Rudolf I received Austria and took the arms of the duchy, which the Babenbergs had borne. On his seal of 1348, Albert II of Austria sets them first, ahead of Styria and Carinthia.",
-   "dibujo": [
-    [
-     "campo",
-     "gules"
-    ],
-    [
-     "faja",
-     "plata"
-    ]
-   ],
+   "escudo": "Babenberg",
    "fuente": {
     "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
     "url": "https://archive.org/details/treatiseonherald02wooduoft",
@@ -97,35 +88,7 @@
    "blazon": "Per pale: 1, gules, a fess argent (Austria); 2, bendy or and azure, a border gules (Burgundy ancient).",
    "texto": "La boda de Maximiliano I con María de Borgoña sumó la herencia borgoñona. Los sellos imperiales unen a menudo las dos armas en un mismo cuartel. También las llevó Margarita de Parma, hija de Carlos V.",
    "text": "The marriage of Maximilian I and Mary of Burgundy added the Burgundian inheritance. Imperial seals often join the two coats in one quarter. Margaret of Parma, daughter of Charles V, bore them as well.",
-   "dibujo": [
-    [
-     "partido",
-     [
-      [
-       [
-        "campo",
-        "gules"
-       ],
-       [
-        "faja",
-        "plata"
-       ]
-      ],
-      [
-       [
-        "bandado",
-        "oro",
-        "azur",
-        6
-       ],
-       [
-        "bordura",
-        "gules"
-       ]
-      ]
-     ]
-    ]
-   ],
+   "lamina": "austria-borgona",
    "fuente": {
     "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
     "url": "https://archive.org/details/treatiseonherald02wooduoft",
@@ -155,70 +118,9 @@
    "title": "Austrian Empire",
    "blason": "De oro, un águila bicéfala de sable, con las armas de Habsburgo, Austria y Lorena en el pecho.",
    "blazon": "Or, a double-headed eagle sable, on its breast the arms of Habsburg, Austria and Lorraine.",
-   "texto": "El águila de dos cabezas del Sacro Imperio pasó al nuevo Imperio austriaco. En las alas y la cola llevaba once escudos más con los reinos y países de la corona, que el dibujo omite.",
-   "text": "The double-headed eagle of the Holy Roman Empire passed to the new Austrian Empire. Its wings and tail carried eleven more shields for the kingdoms and lands of the crown, which the drawing leaves out.",
-   "dibujo": [
-    [
-     "campo",
-     "oro"
-    ],
-    [
-     "pieza",
-     "aguila-bicefala",
-     "sable",
-     [
-      50,
-      54,
-      0.92
-     ]
-    ],
-    [
-     "escuson",
-     [
-      [
-       "partido",
-       [
-        [
-         [
-          "campo",
-          "oro"
-         ],
-         [
-          "figura",
-          "leon",
-          "gules"
-         ]
-        ],
-        [
-         [
-          "campo",
-          "gules"
-         ],
-         [
-          "faja",
-          "plata"
-         ]
-        ],
-        [
-         [
-          "campo",
-          "oro"
-         ],
-         [
-          "banda",
-          "gules"
-         ]
-        ]
-       ]
-      ]
-     ],
-     [
-      26,
-      37,
-      38
-     ]
-    ]
-   ],
+   "texto": "El águila de dos cabezas del Sacro Imperio pasó al nuevo Imperio austriaco. En las alas y la cola llevaba once escudos más con los reinos y países de la corona.",
+   "text": "The double-headed eagle of the Holy Roman Empire passed to the new Austrian Empire. Its wings and tail carried eleven more shields for the kingdoms and lands of the crown.",
+   "lamina": "imperio-austriaco",
    "fuente": {
     "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
     "url": "https://archive.org/details/treatiseonherald02wooduoft",
