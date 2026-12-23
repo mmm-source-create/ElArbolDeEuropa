@@ -2,7 +2,7 @@
 
 Un lote es una entrega de datos con tema propio: los obispos de un principado, una casa, una serie de biografías. Cada lote vive en su carpeta `src/lotes/<nombre>/` y **se descubre solo** (`src/lotes/index.js`): no hay que registrarlo en ningún archivo compartido. Así dos ramas que preparan lotes distintos no chocan al fusionar.
 
-El nombre de la carpeta fija el orden en que se aplican los lotes (alfabético, después de los datos base de `src/data/personas.js`). Empieza por un número de tres cifras y un tema: `880-obispos-utrecht`, `910-electores-colonia`.
+El nombre de la carpeta fija el orden en que se aplican los lotes (alfabético, después de los datos base de `src/data/personas.js`). Empieza por un número de tres cifras y un tema: `880-obispos-utrecht`, `910-electores-colonia`. Desde la V13 los números de tres cifras están casi agotados: los lotes nuevos se llaman `v13-01-…`, `v13-02-…`, que se aplican después de todos los numerados y por eso pueden cambiar cualquier ficha anterior.
 
 ## Archivos (todos opcionales)
 

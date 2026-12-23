@@ -71,6 +71,7 @@ import runtime from '../../generated/englishVocabularyRuntime.json' with {type:'
 import {CLAIM_TEXTS_621} from './claimTexts621.js';
 // Display translations only: canonical dynasty and territory keys stay intact.
 export const PROFILE_LABELS = {
+  "Volinia": "Volhynia",
  'Brabante de los Estados':'States’ Brabant','Administración de Nueva Planta':'Nueva Planta administration','Austria y Corona de San Wenceslao':'Austria and the Bohemian Crown','Gran Principado de Transilvania':'Grand Principality of Transylvania',
  "Margravina consorte":"Margravine consort",
  "Conde / Maestre de campo":"Count / Maestre de campo",

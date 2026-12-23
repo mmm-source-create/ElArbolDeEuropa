@@ -108,7 +108,7 @@ export const TERRITORY_REGION={
  'Sacro Imperio':3,'Austria':3,'Hungría':3,'Prusia':3,'Brzeg':3,'Glaž':3,'Sajonia-Coburgo':3,'Sajonia-Coburgo-Eisenach':3,'Sajonia-Eisenach':3,'Sajonia-Gotha':3,'Sajonia-Weimar':3,
  'Comuna de Arezzo':4,'Estados Italianos':4,'Cerdeña':4,'Sicilia':4,'Nápoles':4,'Trinacria':4,'Verona':4,'Córcega':4,'Judicado de Arborea':4,'Judicado de Cagliari':4,'Judicado de Torres':4,'Marquesado de Oristano':4,
  'Escandinavia':5,
- 'Podolia':6,'Polonia-Lituania':6,'Rusia':6,'Reino de Galicia y Lodomeria':6,
+ 'Podolia':6,'Galicia-Volinia':6,'Pólotsk':6,'Beloózero':6,'Polonia-Lituania':6,'Rusia':6,'Reino de Galicia y Lodomeria':6,
  // 9.4: Masovia gains its Piast dukes (src/lotes/970-duques-mazovia).
  'Mazovia':6,
  // 9.7: the Polish duchies of the fragmentation, painted 1200–1320, gain their Piast and Bohemian rulers.
