@@ -32,6 +32,8 @@ const WITHOUT_EARLY_CARTOGRAPHY=new Set(['OTTO2BRAND|Brandeburgo','MATEO1LORENA|
  'EGILMAR1OLD|Oldemburgo','EGILMAR2OLD|Oldemburgo','CHRISTIAN1OLD|Oldemburgo','MORITZ1OLD|Oldemburgo',
  // Lote 972 · Meissen has no reviewed geometry before 1200.
  'CONRADOMEI|Meißen','ALB1MEISSEN|Meißen',
+ // Lote 973 · Nor has Nuremberg.
+ 'FEDERICO1NUR|Núremberg',
  'DIRKAREUTR|Principado episcopal de Utrecht',
  // 9.x · Ottokar I holds Upper Lusatia from 1198; the Lusatian geometry starts in 1200.
  'OTAK1|Alta Lusacia',

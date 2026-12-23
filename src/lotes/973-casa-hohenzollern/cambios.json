@@ -1,0 +1,129 @@
+{
+ "FRED5NUREMBERG": {
+  "documentacion": {
+   "fechas": {
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1398-01-21",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Bavarian nobility, burgraves of Nürnberg",
+       "url": "https://fmg.ac/Projects/MedLands/BAVARIAN%20NOBILITY.htm",
+       "locator": "«FRIEDRICH von Nürnberg, son of JOHANN II Burggraf von Nürnberg & his wife Elisabeth von Henneberg (before 3 Mar 1333-Plassenburg 21 Jan 1398, bur Heilsbronn)» «He succeeded his father 1357 as FRIEDRICH V joint Burggraf von Nürnberg, ruling jointly with his uncle Albrecht until the latter's death in 1361.»",
+       "locatorEn": "“FRIEDRICH von Nürnberg, son of JOHANN II Burggraf von Nürnberg & his wife Elisabeth von Henneberg (before 3 Mar 1333-Plassenburg 21 Jan 1398, bur Heilsbronn)” “He succeeded his father 1357 as FRIEDRICH V joint Burggraf von Nürnberg, ruling jointly with his uncle Albrecht until the latter's death in 1361.”"
+      }
+     ]
+    }
+   }
+  },
+  "padre": "JUAN2NUR",
+  "madre": "ISABELHENNUR",
+  "muer": 1398,
+  "gobiernos": [
+   {
+    "territorio": "Núremberg",
+    "desde": 1357,
+    "hasta": 1397,
+    "titulo": "Burgrave",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Con su tío Alberto hasta 1361. En 1363 fue reconocido como príncipe del Imperio; abdicó en 1397."
+   }
+  ]
+ },
+ "MARGARITANURTHUR": {
+  "padre": "ALBERTONUR"
+ },
+ "JUANGEORGEBRAND": {
+  "conyuges": [
+   "SOPHIELEGNICA",
+   "SABINAANSB",
+   "ISABELANHBRAND"
+  ]
+ },
+ "SOPHIEBRANDSAX": {
+  "madre": "SABINAANSB"
+ },
+ "KATHBRANDK": {
+  "padre": "JUANKUSTRIN",
+  "madre": "CATALINABRUNKUS"
+ },
+ "MAGDSIBBAYSAX": {
+  "padre": "CRISTIANBAY",
+  "madre": "MARIAPRUBAY"
+ },
+ "CHRISTIANEEBERHARDINE": {
+  "padre": "CRISTIANERNBAY",
+  "madre": "SOFIALUISAWURBAY"
+ },
+ "SOPHIEMAGDKULM": {
+  "padre": "CRISENRIKUL",
+  "madre": "SOFIACRISWOLF"
+ },
+ "SOFIACARLOTABAY": {
+  "padre": "JORGEFEDCARBAY"
+ },
+ "LEONORERDMUTHE": {
+  "conyuges": [
+   "JOHANNGEORG4SAX",
+   "JUANFEDANSB"
+  ]
+ },
+ "CAROLINEANSB": {
+  "padre": "JUANFEDANSB",
+  "madre": "LEONORERDMUTHE"
+ },
+ "KARLALEXANSB": {
+  "padre": "CARGUIFEDANSB",
+  "madre": "FEDLUISAPRUANSB"
+ },
+ "FRED2PRUSSIA": {
+  "conyuges": [
+   "ISABELCRISPRU"
+  ]
+ },
+ "FREDWIL4PRU": {
+  "conyuges": [
+   "ISABELBAVPRU"
+  ]
+ },
+ "WILHELM1PRU": {
+  "gobiernos": [
+   {
+    "territorio": "Prusia",
+    "desde": 1861,
+    "hasta": 1888,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Alemania",
+    "desde": 1871,
+    "hasta": 1888,
+    "titulo": "Emperador",
+    "clase": "imperio",
+    "condicion": "efectivo",
+    "nota": "Proclamado emperador alemán en Versalles el 18 de enero de 1871.",
+    "desdeFecha": "1871-01-18",
+    "hastaFecha": "1888-03-09",
+    "calendarioFechas": "gregoriano"
+   }
+  ],
+  "conyuges": [
+   "AUGUSTAWEIMPRU"
+  ]
+ },
+ "ISABELNUR": {
+  "padre": "FRED5NUREMBERG",
+  "madre": "ELISABMEISSEN"
+ },
+ "FRED1BRAND": {
+  "padre": "FRED5NUREMBERG",
+  "madre": "ELISABMEISSEN"
+ }
+}

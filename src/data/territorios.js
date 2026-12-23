@@ -1727,8 +1727,13 @@ const RANKS_790={Oldemburgo:[{desde:1774,hasta:1829,clase:'ducado'},{desde:1829,
   Lippe:[{desde:1528,hasta:1789,clase:'condado'},{desde:1789,clase:'principado'}],
   'Schaumburg-Lippe':[{desde:1647,hasta:1807,clase:'condado'},{desde:1807,clase:'principado'}],
   // Lote 972: Saxe-Weimar-Eisenach becomes a grand duchy at the Congress of Vienna.
-  'Sajonia-Weimar':[{desde:null,hasta:1815,clase:'ducado'},{desde:1815,clase:'gran_ducado'}]};
-const RANKED_790=Object.fromEntries(Object.entries(RANKS_790).map(([name,etapas])=>[name,Object.freeze({...TERRITORIOS_BASE[name],etapas,...(name==='Oldemburgo'?{titulosDeGobierno:['Administrador']}:{})})]));
+  'Sajonia-Weimar':[{desde:null,hasta:1815,clase:'ducado'},{desde:1815,clase:'gran_ducado'}],
+  // Lote 973: the German Empire of 1871, distinct from the medieval kingdom.
+  Alemania:[{desde:null,hasta:1871,clase:'reino'},{desde:1871,clase:'imperio'}],
+  // Lote 973: an imperial office rather than a lordship, with its own title.
+  'Núremberg':[{desde:null,clase:'gobierno'}]};
+const TITLES_790={Oldemburgo:['Administrador'],'Núremberg':['Burgrave']};
+const RANKED_790=Object.fromEntries(Object.entries(RANKS_790).map(([name,etapas])=>[name,Object.freeze({...TERRITORIOS_BASE[name],etapas,...(TITLES_790[name]?{titulosDeGobierno:TITLES_790[name]}:{})})]));
 export const TERRITORIOS = Object.freeze({...TERRITORIOS_BASE,...RANKED_680,...RANKED_690,...RANKED_790});
 
 export const TITULOS_POR_CLASE = {"califato": ["Califa"], "judicado": ["Juez", "Jueza"], "reinado": ["Rey", "Rey de Romanos", "Alto rey", "Reina"], "imperio": ["Emperatriz", "Emperador"], "ducado": ["Duquesa", "Duque"], "archiducado": ["Archiduque", "Archiduquesa"], "condado": ["Conde", "Conde palatino", "Condesa"], "electorado": ["Elector"], "principado": ["Princesa", "Gran župan", "Príncipe", "Soberano"], "gran_ducado": ["Gran duque", "Gran duquesa", "Gran duque supremo"], "gran_principado": ["Gran príncipe"], "zarato": ["Zarina", "Zar"], "margraviato": ["Margrave"], "marquesado": ["Marqués"], "landgraviato": ["Landgrave"], "señorío": ["Señor", "Señora"], "regencia": ["Regente"], "estatuderato": ["Estatúder"], "emirato": ["Emir"], "sultanato": ["Sultán"], "despotado": ["Déspota"], "banato": ["Ban"], "voivodato": ["Voivoda"], "pontificado": ["Papa", "Antipapa"], "gobierno": ["Gobernante", "Soberano", "Soberana", "Gobernador", "Gobernadora", "Vicario general", "Procurador", "Virrey", "Dogo", "Capitán del pueblo", "Señor y vicario imperial", "Almojarife", "Gran maestre", "Lord Protector", "Primer cónsul", "Presidente", "Jefe supremo"], "vizcondado": ["Vizconde", "Vizcondesa"]};
