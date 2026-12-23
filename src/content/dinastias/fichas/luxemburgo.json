@@ -25,7 +25,8 @@
   {"anio": 1385, "personas": ["SEGIS1", "MARIA1H"], "texto": "Segismundo obtuvo así su derecho al trono de Hungría, donde fue coronado en 1387.", "text": "Through it Sigismund gained his claim to the throne of Hungary, where he was crowned in 1387."},
   {"anio": 1421, "personas": ["ISABLUX", "ALB2HABS"], "texto": "Preparó el paso de Hungría y Bohemia a los Habsburgo.", "text": "It prepared the passage of Hungary and Bohemia to the Habsburgs."}
  ],
- "cortes": [1230, 1260, 1300, 1312, 1320, 1340, 1360, 1380, 1395, 1415, 1425, 1436],
+ "maximo": 1394,
+ "cortes": [1230, 1260, 1300, 1312, 1320, 1340, 1360, 1380, 1394, 1395, 1415, 1425, 1436],
  "cronologia": [
   {"anio": 963, "texto": "El conde Sigfrido adquiere el castillo de Luxemburgo.", "text": "Count Siegfried acquires the castle of Luxembourg."},
   {"anio": 1288, "texto": "Enrique VI muere en la batalla de Worringen.", "text": "Henry VI dies at the battle of Worringen."},

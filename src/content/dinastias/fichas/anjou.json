@@ -65,19 +65,6 @@
    "text": "The line of John of Durazzo, another son of Charles II. Charles III took Naples in 1381 and was crowned in Hungary. It ended with Joanna II."
   }
  ],
- "cortes": [
-  1250,
-  1270,
-  1290,
-  1310,
-  1325,
-  1340,
-  1355,
-  1365,
-  1375,
-  1383,
-  1395,
-  1405,
-  1425
- ]
+ "maximo": 1371,
+ "cortes": [1250, 1270, 1290, 1310, 1325, 1340, 1355, 1365, 1371, 1375, 1383, 1395, 1405, 1425]
 }

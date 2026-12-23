@@ -40,6 +40,13 @@
 .house-map figcaption { display:flex; flex-wrap:wrap; gap:8px 24px; justify-content:space-between; margin-top:10px; font-size:var(--fs-sm,12px); }
 .house-map ul { display:flex; flex-wrap:wrap; gap:6px 18px; margin:0; padding:0; list-style:none; }
 .house-map li i,.house-lands-branch h3 i { display:inline-block; width:12px; height:12px; margin-right:7px; border-radius:3px; vertical-align:-1px; }
+.house-map .house-map-other { stroke:var(--eade-ink); stroke-dasharray:4 3; fill-opacity:.7; }
+.house-map pattern rect { fill:var(--eade-ink); }
+.house-map-layers { display:flex; flex-wrap:wrap; gap:6px 18px; margin:12px 0 0; padding:0; border:0; font-size:var(--fs-sm,12px); }
+.house-map-layers legend { float:left; margin-right:18px; padding:0; color:var(--eade-muted); }
+.house-map-layers label { display:inline-flex; align-items:center; gap:6px; min-height:24px; cursor:pointer; }
+.house-largest { margin:-6px 0 16px; color:var(--eade-muted); font-size:var(--fs-sm,12px); }
+.house-largest button { padding:0; border:0; background:none; color:var(--eade-wine); font:inherit; font-weight:650; text-decoration:underline; text-underline-offset:3px; cursor:pointer; }
 .house-no-map { margin:0 0 18px; }
 .house-lands-branch { padding:14px 0; border-top:1px solid var(--eade-border); }
 .house-lands-branch h3 { margin:0 0 8px; font:500 var(--fs-xl,18px)/1.25 var(--eade-serif); }

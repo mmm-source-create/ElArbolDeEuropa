@@ -145,21 +145,6 @@
    "text": "The peace of Aix-la-Chapelle gave Parma in 1748 to Philip, a younger son of Philip V. His descendants also governed Etruria and Lucca."
   }
  ],
- "cortes": [
-  1335,
-  1355,
-  1380,
-  1420,
-  1470,
-  1515,
-  1560,
-  1600,
-  1650,
-  1690,
-  1720,
-  1750,
-  1780,
-  1804,
-  1815
- ]
+ "maximo": 1700,
+ "cortes": [1335, 1355, 1380, 1420, 1470, 1515, 1560, 1600, 1650, 1690, 1700, 1720, 1750, 1780, 1804, 1815]
 }

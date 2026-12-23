@@ -30,19 +30,6 @@
    "text": "Vladislaus, eldest son of Casimir IV, was king of Bohemia in 1471 and of Hungary in 1490. His son Louis II died at Mohács in 1526."
   }
  ],
- "cortes": [
-  1390,
-  1410,
-  1430,
-  1442,
-  1460,
-  1480,
-  1495,
-  1503,
-  1515,
-  1525,
-  1540,
-  1560,
-  1571
- ]
+ "maximo": 1490,
+ "cortes": [1390, 1410, 1430, 1442, 1460, 1480, 1490, 1495, 1503, 1515, 1525, 1540, 1560, 1571]
 }

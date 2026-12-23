@@ -66,8 +66,12 @@ function Branches({ficha, parts, en, onPeople}) {
 // Each branch keeps its colour in every year.
 const branchColor = i => `var(--branch-${i % 10 + 1})`;
 
+// What the house did not govern in full: hidden until the reader asks for it.
+const OTHER_LAYERS = [['delegado', 'Regencias y gobiernos delegados', 'Regencies and delegated governments'], ['dependencia', 'Dependencias', 'Dependencies'], ['pretension', 'Títulos sin control', 'Titles without control']];
+
 function DynastyMap({ficha, year, en}) {
   const [map, setMap] = useState(null);
+  const [layers, setLayers] = useState({});
   const {archivo} = ficha.mapa;
   useEffect(() => {
     const controller = new AbortController();
@@ -77,13 +81,16 @@ function DynastyMap({ficha, year, en}) {
   }, [archivo]);
   if (map?.error) return <p className="public-muted">{en ? 'The map could not be loaded.' : 'No se ha podido cargar el mapa.'}</p>;
   const shapes = map?.cortes[year] || {}, shown = ficha.ramas.map((r, i) => ({...r, color: branchColor(i), d: shapes[r.id]})).filter(r => r.d);
-  const names = shown.map(r => r.nombre).join(', ');
+  const names = shown.map(r => r.nombre).join(', '), others = OTHER_LAYERS.filter(([id]) => map?.otras[year]?.[id]);
   return <figure className="house-map">
     {map ? <svg viewBox={map.cajas[year].join(' ')} role="img" aria-label={en ? `Lands of the house in ${year}: ${names}` : `Tierras de la casa en ${year}: ${names}`}>
       <use href="/mapas/europa-silueta.svg#tierra" className="house-map-land"/>
+      <defs>{OTHER_LAYERS.map(([id], i) => <pattern key={id} id={`house-map-${id}`} width={map.cajas[year][2] / 130} height={map.cajas[year][2] / 130} patternUnits="userSpaceOnUse" patternTransform={`rotate(${[45, -45, 0][i]})`}><rect width={map.cajas[year][2] / 380} height={map.cajas[year][2] / (i === 2 ? 380 : 130)}/></pattern>)}</defs>
+      {others.filter(([id]) => layers[id]).map(([id, es, english]) => <path key={id} d={map.otras[year][id]} fillRule="evenodd" className="house-map-other" strokeWidth={map.cajas[year][2] / 500} fill={`url(#house-map-${id})`}><title>{en ? english : es}</title></path>)}
       {shown.map(r => <path key={r.id} d={r.d} fillRule="evenodd" strokeWidth={map.cajas[year][2] / 700} style={{fill: r.color, stroke: r.color}}><title>{r.nombre}</title></path>)}
     </svg> : <div className="house-map-wait" role="status">{en ? 'Loading the map…' : 'Cargando el mapa…'}</div>}
     <figcaption><ul>{shown.map(r => <li key={r.id}><i style={{background: r.color}} aria-hidden="true"/>{r.nombre}</li>)}</ul><a href={`/${en ? 'en' : 'es'}?atlas=1&escena=europa&anio=${year}`}>{en ? `See all of Europe in ${year}` : `Ver toda Europa en ${year}`}</a></figcaption>
+    {!!others.length && <fieldset className="house-map-layers"><legend>{en ? 'Also show' : 'Mostrar también'}</legend>{others.map(([id, es, english]) => <label key={id}><input type="checkbox" checked={Boolean(layers[id])} onChange={e => setLayers(current => ({...current, [id]: e.target.checked}))}/> {en ? english : es}</label>)}</fieldset>}
   </figure>;
 }
 
@@ -93,6 +100,7 @@ function Lands({ficha, en}) {
   return <section id={en ? 'lands' : 'tierras'} className="public-section">
     <SectionHeading eyebrow={en ? 'The same house in different years' : 'La misma casa en distintos años'}>{en ? 'Map and lands over time' : 'Mapa y tierras a lo largo del tiempo'}</SectionHeading>
     <div className="house-years" role="group" aria-label={en ? 'Year' : 'Año'}>{ficha.cortes.map(({anio}) => <button key={anio} type="button" aria-pressed={anio === year} onClick={() => setYear(anio)}>{anio}</button>)}</div>
+    <p className="house-largest">{en ? 'Largest extent at one time: ' : 'Mayor extensión simultánea: '}<button type="button" onClick={() => setYear(ficha.mapa.maximo)}>{ficha.mapa.maximo}</button></p>
     {ficha.mapa.anios.includes(year) ? <DynastyMap ficha={ficha} year={year} en={en}/> : <p className="public-muted house-no-map">{en ? 'The map covers the years 1200 to 1815.' : 'El mapa cubre los años 1200 a 1815.'}</p>}
     {ficha.cortes.map(cut => <div key={cut.anio} className="house-lands" hidden={cut.anio !== year}>
       {cut.ramas.map(branch => <div key={branch.rama} className="house-lands-branch"><h3><i style={{background: branches.get(branch.rama).color}} aria-hidden="true"/>{branches.get(branch.rama).nombre}</h3>

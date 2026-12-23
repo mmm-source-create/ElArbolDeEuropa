@@ -86,7 +86,8 @@ test('each house has a map of its branches over the shared silhouette', () => {
     const map = JSON.parse(fs.readFileSync(`public/dinastias-mapa/${slugPublico(profile.casa)}.json`, 'utf8'));
     const years = mapYears(profile), ids = new Set(profile.ramas.map(r => r.id));
     assert.deepEqual(Object.keys(map.cortes).map(Number), years);
-    assert.ok(years.length >= 8, profile.casa);
+    assert.ok(years.length >= 8 && years.includes(profile.maximo), profile.casa);
+    assert.deepEqual(Object.keys(map.otras).map(Number), years);
     for (const [year, shapes] of Object.entries(map.cortes)) {
       assert.ok(Object.keys(shapes).length, `${profile.casa} ${year}`);
       assert.equal(map.cajas[year].length, 4);

@@ -30,7 +30,8 @@
   {"anio": 1521, "personas": ["FERN1EMP", "ANABOHUN"], "texto": "Cuando el hermano de Ana murió en Mohács, en 1526, Fernando fue elegido rey de Bohemia y disputó con éxito la corona de Hungría.", "text": "When Anne's brother died at Mohács in 1526, Ferdinand was elected king of Bohemia and successfully contested the crown of Hungary."},
   {"anio": 1736, "personas": ["MARIATERESAHAB", "FRAN1HRE"], "texto": "La boda aseguró la continuidad de la monarquía y dio nombre a la casa de Habsburgo-Lorena.", "text": "The wedding secured the continuity of the monarchy and gave its name to the house of Habsburg-Lorraine."}
  ],
- "cortes": [1200, 1285, 1300, 1335, 1365, 1385, 1415, 1456, 1495, 1520, 1550, 1600, 1650, 1690, 1725, 1760, 1785, 1802, 1812, 1830],
+ "maximo": 1554,
+ "cortes": [1200, 1285, 1300, 1335, 1365, 1385, 1415, 1456, 1495, 1520, 1550, 1554, 1600, 1650, 1690, 1725, 1760, 1785, 1802, 1812, 1830],
  "cronologia": [
   {"anio": 1273, "texto": "Rodolfo I es elegido rey de romanos.", "text": "Rudolf I is elected king of the Romans."},
   {"anio": 1278, "texto": "Victoria sobre Otakar II de Bohemia: Austria y Estiria quedan en manos de la casa.", "text": "Victory over Ottokar II of Bohemia: Austria and Styria come into the hands of the house."},
