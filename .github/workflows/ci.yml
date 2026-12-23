@@ -37,6 +37,10 @@ jobs:
       - run: npm run audit:security
       - run: npm test
       - run: npm run build
+      - name: Límite de archivos de Cloudflare
+        run: |
+          node scripts/prepare-cloudflare.mjs
+          jq -r '"Web · \(.files) de \(.freeFileLimit) archivos. Retratos · \(.portraits.files) de \(.portraits.freeFileLimit)."' .cloudflare/report.json >> "$GITHUB_STEP_SUMMARY"
       - name: Peso del arranque del Atlas
         run: node scripts/audits/peso-atlas.mjs
       # 9.0.0 · Regresión contra main (scripts/audits/regresion.mjs, docs/cambios/README.md).
