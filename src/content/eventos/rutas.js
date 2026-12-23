@@ -5,6 +5,7 @@
 // that event (src/data/historias.js), as the dated record gives it in eventoBaseId: generate-eventos checks both.
 import {EVENT_ROUTES_831} from './rutas831.js';
 import {EVENT_ROUTES_841} from './rutas841.js';
+import {EVENT_ROUTES_V13} from './rutasV13.js';
 export const EVENT_ROUTES = Object.freeze([
   {id: 'navas-de-tolosa-1212', fecha: 'key643-las-navas-1212', es: 'batalla-de-las-navas-de-tolosa', en: 'battle-of-las-navas-de-tolosa'},
   {id: 'bouvines-1214', fecha: 'key643-bouvines-1214', es: 'batalla-de-bouvines', en: 'battle-of-bouvines'},
@@ -22,6 +23,7 @@ export const EVENT_ROUTES = Object.freeze([
   {id: 'waterloo-1815', fecha: 'key706-waterloo-1815', es: 'batalla-de-waterloo', en: 'battle-of-waterloo'},
   ...EVENT_ROUTES_831,
   ...EVENT_ROUTES_841,
+  ...EVENT_ROUTES_V13,
   {id:'lier-1496', fecha:'lier-1496', es:'juana-de-castilla-y-felipe-el-hermoso', en:'joanna-of-castile-and-philip-the-handsome'},
   {id:'burgos-1497', fecha:'burgos-1497', es:'juan-de-aragon-y-margarita-de-austria', en:'john-of-aragon-and-margaret-of-austria'},
   {id:'san-juan-luz-1660', fecha:'key645-san-juan-luz-1660', es:'luis-xiv-y-maria-teresa-de-austria', en:'louis-xiv-and-maria-theresa-of-spain'},

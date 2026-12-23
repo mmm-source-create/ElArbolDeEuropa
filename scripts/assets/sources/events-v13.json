@@ -1,0 +1,31 @@
+{
+ "valladolid-1469": {
+  "cache": ".cache/v13ev/valladolid-1469.jpg",
+  "commonsTitle": "File:Ferdinand of Aragon, Isabella of Castile.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ferdinand_of_Aragon,_Isabella_of_Castile.jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Ferdinand_of_Aragon%2C_Isabella_of_Castile.jpg",
+  "sourceSha256": "9424124788f5b6d9723146b4ae61e61ce4a33047b665e4f2f9927d3e17943b82",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "artist": "Autor desconocido / Unknown artist",
+  "date": "Siglo XV",
+  "collection": "Convento de Nuestra Señora de Gracia, Madrigal de las Altas Torres",
+  "es": {
+   "date": "Siglo XV",
+   "collection": "Convento de Nuestra Señora de Gracia, Madrigal de las Altas Torres",
+   "title": "Fernando de Aragón e Isabel de Castilla",
+   "caption": "Los Reyes Católicos en una tabla conservada en Madrigal, el pueblo natal de Isabel.",
+   "artist": "Autor desconocido",
+   "alt": "Fernando de Aragón e Isabel de Castilla. Los Reyes Católicos en una tabla conservada en Madrigal, el pueblo natal de Isabel.",
+   "license": "Dominio público"
+  },
+  "en": {
+   "date": "15th century",
+   "collection": "Convento de Nuestra Señora de Gracia, Madrigal de las Altas Torres",
+   "title": "Ferdinand of Aragon and Isabella of Castile",
+   "caption": "The Catholic Monarchs in a panel kept at Madrigal, Isabella’s birthplace.",
+   "artist": "Unknown artist",
+   "alt": "Ferdinand of Aragon and Isabella of Castile. The Catholic Monarchs in a panel kept at Madrigal, Isabella’s birthplace."
+  }
+ }
+}

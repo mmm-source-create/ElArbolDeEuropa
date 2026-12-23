@@ -1,7 +1,7 @@
 import {HISTORICAL_EVENTS} from '../../data/historicalEvents.js';
 import {eventRouteById} from './rutas.js';
 
-const source = (titulo,url,localizador,localizadorEn) => ({titulo,url,localizador,localizadorEn});
+export const source = (titulo,url,localizador,localizadorEn) => ({titulo,url,localizador,localizadorEn});
 const philip = source('PARES · Felipe I','https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46127',
   'Historia, títulos desde 1482, enlace en Lier y descendencia.', 'History, titles from 1482, marriage in Lier and children.');
 const succession = source('Ministerio de Cultura · Juana I de Castilla','https://www.cultura.gob.es/dam/jcr%3Abf3c9279-fdaa-487e-9e84-6b0c7898fe45/folleto-juana-1-de-castilla.pdf#page=2',
@@ -29,7 +29,7 @@ const companion = {'lier-1496':'burgos-1497', 'burgos-1497':'lier-1496'};
 const alliance = asSource(dateRecord('lier-1496').fuentes[0]);
 
 // Sections and dated phases use the same zero-based source list as the rest of the event catalogue.
-function marriage(id, territorios, references, names, places, summaries, sections, phases) {
+export function marriage(id, territorios, references, names, places, summaries, sections, phases) {
   const route=eventRouteById(id), record=dateRecord(id);
   const localize = (locale,k) => ({
     slug:route[locale], nombre:names[k], lugar:places[k], resumen:summaries[k],

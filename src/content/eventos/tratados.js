@@ -1,8 +1,8 @@
 import {eventRouteById} from './rutas.js';
 
-const ref=(titulo,url,localizador,localizadorEn)=>({titulo,url,localizador,localizadorEn});
+export const ref=(titulo,url,localizador,localizadorEn)=>({titulo,url,localizador,localizadorEn});
 const partition=ref('German History in Documents and Images · The Partitions of Poland','https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/the-partitions-of-poland-1772-1795.pdf','Mapa y comentario, pp. 1–2, tres repartos y ocupación de Spiš.','Map and commentary, pp. 1–2, three partitions and occupation of Spiš.');
-function dossier(id,names,places,territorios,roles,fuentes,sections,tipo='tratado'){
+export function dossier(id,names,places,territorios,roles,fuentes,sections,tipo='tratado'){
   const route=eventRouteById(id);
   const local=(lang,k)=>({
     slug:route[lang], nombre:names[k], lugar:places[k], resumen:names[k+2],
