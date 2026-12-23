@@ -2,6 +2,9 @@
 import {useEffect, useRef, useState} from 'react';
 import LinkedText from './LinkedText.jsx';
 import {PersonaMiniCard, SectionHeading} from './publicShared.jsx';
+import DynastyArms from '../../components/DynastyArms.jsx';
+import {escudoDe} from '../../content/dinastias/escudos.js';
+import {englishCredit, englishReference} from '../english/imageCredits.js';
 import {slugPublico} from '../../domain/people/personLabels.js';
 import {EntityLink} from '../english/englishEntityLinks.jsx';
 import './dynastyProfile.css';
@@ -12,8 +15,8 @@ export const branchYears = ({desde, hasta}, en) => desde == null ? (hasta == nul
   : hasta == null ? `${en ? 'from' : 'desde'} ${desde}` : `${desde}–${hasta}`;
 
 const SECTIONS = {
-  es: [['capitulos', '#historia', 'Historia'], ['ramas', '#ramas-casa', 'Ramas'], ['cortes', '#tierras', 'Mapa y tierras'], ['matrimonios', '#matrimonios', 'Matrimonios'], ['cronologia', '#cronologia', 'Cronología']],
-  en: [['capitulos', '#history', 'History'], ['ramas', '#branches', 'Branches'], ['cortes', '#lands', 'Map and lands'], ['matrimonios', '#marriages', 'Marriages'], ['cronologia', '#timeline', 'Timeline']],
+  es: [['capitulos', '#historia', 'Historia'], ['ramas', '#ramas-casa', 'Ramas'], ['cortes', '#tierras', 'Mapa y tierras'], ['matrimonios', '#matrimonios', 'Matrimonios'], ['armas', '#evolucion-armas', 'Armas'], ['cronologia', '#cronologia', 'Cronología']],
+  en: [['capitulos', '#history', 'History'], ['ramas', '#branches', 'Branches'], ['cortes', '#lands', 'Map and lands'], ['matrimonios', '#marriages', 'Marriages'], ['armas', '#arms-over-time', 'Arms'], ['cronologia', '#timeline', 'Timeline']],
 };
 // A profile may have only the branches and the lands of the house.
 export const profileNav = (ficha, locale = 'es') => ficha ? SECTIONS[locale].filter(([part]) => ficha[part]?.length).map(([, href, label]) => [href, label]) : [];
@@ -127,6 +130,24 @@ function Marriages({ficha, parts, en}) {
   </section>;
 }
 
+// Who drew the shield: the author of the reviewed image, or the Atlas from the blazon.
+function ShieldCredit({image, en}) {
+  if (!image) return en ? 'Drawn by the Atlas from the blazon.' : 'Dibujo del Atlas según el blasón.';
+  const say = text => en ? englishCredit(text) : text, author = en && image.en?.autor || say(image.autor);
+  return <>{en ? 'Image: ' : 'Imagen: '}<a href={image.fuente} target="_blank" rel="noreferrer">{author}</a>, {image.licenciaUrl ? <a href={image.licenciaUrl} target="_blank" rel="noreferrer license">{say(image.licencia)}</a> : say(image.licencia)}.</>;
+}
+
+function Arms({ficha, parts, en}) {
+  return <section id={en ? 'arms-over-time' : 'evolucion-armas'} className="public-section">
+    <SectionHeading eyebrow={en ? 'How the shield changed' : 'Cómo cambió el escudo'}>{en ? 'Arms of the house' : 'Armas de la casa'}</SectionHeading>
+    <ol className="house-arms">{ficha.armas.map((item, i) => <li key={item.titulo} className="public-content-card">
+      <DynastyArms dinastia={item.escudo} arms={item.dibujo && {blason: item.blason, capas: item.dibujo}} size={104} label={item.blason}/>
+      <div><span>{item.periodo}</span><h3>{item.titulo}</h3><p className="house-blazon">{item.blason}</p><p><LinkedText parts={parts.armas[i]}/></p>
+        <small>{en ? 'Source: ' : 'Fuente: '}<a href={item.fuente.url} target="_blank" rel="noreferrer">{en ? englishReference(item.fuente.titulo) : item.fuente.titulo}</a>, {en ? englishReference(item.fuente.localizador) : item.fuente.localizador}. <ShieldCredit image={item.escudo && escudoDe(item.escudo).imagen} en={en}/></small></div>
+    </li>)}</ol>
+  </section>;
+}
+
 function Timeline({ficha, parts, en}) {
   return <section id={en ? 'timeline' : 'cronologia'} className="public-section">
     <SectionHeading eyebrow={en ? 'Turning points' : 'Momentos clave'}>{en ? 'Timeline' : 'Cronología'}</SectionHeading>
@@ -140,6 +161,7 @@ export default function DynastyProfile({ficha, parts, en = false, onPeople}) {
     <Branches ficha={ficha} parts={parts} en={en} onPeople={onPeople}/>
     <Lands ficha={ficha} en={en}/>
     {ficha.matrimonios?.length > 0 && <Marriages ficha={ficha} parts={parts} en={en}/>}
+    {ficha.armas && <Arms ficha={ficha} parts={parts} en={en}/>}
     {ficha.cronologia && <Timeline ficha={ficha} parts={parts} en={en}/>}
   </>;
 }

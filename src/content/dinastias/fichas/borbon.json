@@ -332,6 +332,200 @@
    "text": "The reign of the senior branch ends in France."
   }
  ],
+ "armas": [
+  {
+   "periodo": "Siglo XIII",
+   "period": "13th century",
+   "titulo": "Los primeros señores de Borbón",
+   "title": "The first lords of Bourbon",
+   "blason": "De oro, un león de gules acompañado de ocho veneras de azur puestas en orla.",
+   "blazon": "Or, a lion rampant gules within an orle of eight escallops azure.",
+   "texto": "Era el escudo de la primera casa de Borbón, los Archambault. Roberto de Clermont se casó con la heredera, pero sus descendientes llevaron las flores de lis de su padre, Luis IX de Francia.",
+   "text": "This was the shield of the first house of Bourbon, the Archambaults. Robert of Clermont married the heiress, but their descendants bore the fleurs-de-lis of his father, Louis IX of France.",
+   "dibujo": [
+    [
+     "campo",
+     "oro"
+    ],
+    [
+     "figura",
+     "concha",
+     "azur",
+     "ocho-orla"
+    ],
+    [
+     "pieza",
+     "leon",
+     "gules",
+     [
+      50,
+      57,
+      0.52
+     ]
+    ]
+   ],
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, I",
+    "url": "https://archive.org/details/treatiseonherald00wooduoft",
+    "localizador": "p. 57"
+   }
+  },
+  {
+   "periodo": "Siglos XIII y XIV",
+   "period": "13th and 14th centuries",
+   "titulo": "Duques de Borbón",
+   "title": "Dukes of Bourbon",
+   "blason": "De azur, sembrado de flores de lis de oro, una banda de gules.",
+   "blazon": "Azure semé-de-lis or, a bend gules.",
+   "texto": "La banda roja distinguía a esta rama menor de los reyes de Francia. Los Vendôme pusieron sobre ella tres leones de plata.",
+   "text": "The red bend set this younger branch apart from the kings of France. The Vendôme line placed three silver lions on it.",
+   "escudo": "Borbón",
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
+    "url": "https://archive.org/details/treatiseonherald02wooduoft",
+    "localizador": "pp. 428–429 y 570"
+   }
+  },
+  {
+   "periodo": "Siglos XVI a XVIII",
+   "period": "16th to 18th centuries",
+   "titulo": "Príncipes de Condé",
+   "title": "Princes of Condé",
+   "blason": "De azur, tres flores de lis de oro; bastón de gules recortado en banda.",
+   "blazon": "Azure, three fleurs-de-lis or, a baton couped in bend gules.",
+   "texto": "Cuando las armas reales se redujeron a tres flores, la banda de los Borbones se acortó hasta quedar en un bastón. Los príncipes de Conti añadieron a este escudo una bordura roja.",
+   "text": "When the royal arms were reduced to three flowers, the Bourbon bend was cut down to a short baton. The princes of Conti added a red border to this shield.",
+   "escudo": "Borbón-Condé",
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
+    "url": "https://archive.org/details/treatiseonherald02wooduoft",
+    "localizador": "pp. 429 y 571"
+   }
+  },
+  {
+   "periodo": "1589–1792 y 1814–1830",
+   "period": "1589–1792 and 1814–1830",
+   "titulo": "Reyes de Francia",
+   "title": "Kings of France",
+   "blason": "De azur, tres flores de lis de oro.",
+   "blazon": "Azure, three fleurs-de-lis or.",
+   "texto": "Enrique IV de Francia heredó el trono y dejó la brisura de su rama: las armas plenas correspondían solo al rey. Los hijos legitimados de Luis XIV de Francia llevaron las mismas flores con un bastón en barra.",
+   "text": "Henry IV of France inherited the throne and dropped the difference of his branch: the plain arms belonged to the king alone. The legitimated children of Louis XIV of France bore the same flowers with a baton sinister.",
+   "dibujo": [
+    [
+     "campo",
+     "azur"
+    ],
+    [
+     "figura",
+     "lis",
+     "oro",
+     "tres"
+    ]
+   ],
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
+    "url": "https://archive.org/details/treatiseonherald02wooduoft",
+    "localizador": "p. 571"
+   }
+  },
+  {
+   "periodo": "Desde 1700",
+   "period": "From 1700",
+   "titulo": "Reyes de España",
+   "title": "Kings of Spain",
+   "blason": "Cuartelado de Castilla y León, entado en punta de Granada; sobre el todo, de azur, tres flores de lis de oro y bordura de gules (Anjou).",
+   "blazon": "Quarterly Castile and León, enté en point of Granada; over all, azure, three fleurs-de-lis or, a border gules (Anjou).",
+   "texto": "Felipe V de España era duque de Anjou antes de reinar. Puso las armas de ese título en el centro del escudo español, donde siguen. Es la forma abreviada; el escudo grande reunía muchos más cuarteles.",
+   "text": "Philip V of Spain was duke of Anjou before he reigned. He set the arms of that title at the centre of the Spanish shield, where they remain. This is the short form; the great shield gathered many more quarters.",
+   "dibujo": [
+    [
+     "cuartelado",
+     [
+      [
+       [
+        "campo",
+        "gules"
+       ],
+       [
+        "figura",
+        "castillo",
+        "oro"
+       ]
+      ],
+      [
+       [
+        "campo",
+        "plata"
+       ],
+       [
+        "figura",
+        "leon",
+        "gules"
+       ]
+      ],
+      [
+       [
+        "campo",
+        "plata"
+       ],
+       [
+        "figura",
+        "leon",
+        "gules"
+       ]
+      ],
+      [
+       [
+        "campo",
+        "gules"
+       ],
+       [
+        "figura",
+        "castillo",
+        "oro"
+       ]
+      ]
+     ]
+    ],
+    [
+     "entado",
+     "plata",
+     "granada",
+     "gules"
+    ],
+    [
+     "escuson",
+     [
+      [
+       "campo",
+       "azur"
+      ],
+      [
+       "figura",
+       "lis",
+       "oro",
+       "tres"
+      ],
+      [
+       "bordura",
+       "gules"
+      ]
+     ],
+     [
+      30,
+      35,
+      38
+     ]
+    ]
+   ],
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
+    "url": "https://archive.org/details/treatiseonherald02wooduoft",
+    "localizador": "pp. 487–488"
+   }
+  }
+ ],
  "conEnlace": [
   "LUIS9",
   "CARLOS6FRA",

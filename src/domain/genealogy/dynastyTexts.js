@@ -1,7 +1,7 @@
 // V13 · Texts of a house page in reading order. The generators compute the links with this list and the page
 // places them with the same one. A full profile takes the place of the three short texts; a profile with only
 // branches comes after them.
-const PARTS = ['capitulos', 'ramas', 'matrimonios', 'cronologia'];
+const PARTS = ['capitulos', 'ramas', 'matrimonios', 'armas', 'cronologia'];
 const opening = data => data?.ficha?.capitulos ? [data.resumen || '', data.ficha.fundador.texto]
   : [data?.resumen || '', data?.origen, data?.trayectoria, data?.legado];
 

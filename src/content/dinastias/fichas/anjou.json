@@ -236,6 +236,138 @@
    "text": "The dynasty in Naples ends with Joanna II."
   }
  ],
+ "armas": [
+  {
+   "periodo": "Desde 1246",
+   "period": "From 1246",
+   "titulo": "Conde de Anjou",
+   "title": "Count of Anjou",
+   "blason": "De azur, sembrado de flores de lis de oro; bordura de gules cargada de castillos de oro.",
+   "blazon": "Azure semé-de-lis or, a border gules charged with castles or.",
+   "texto": "En su gran sello como conde, Carlos I de Anjou rodeó las flores de lis de su familia con los castillos de su madre, Blanca de Castilla.",
+   "text": "On his great seal as count, Charles I of Anjou surrounded his family’s fleurs-de-lis with the castles of his mother, Blanche of Castile.",
+   "dibujo": [
+    [
+     "campo",
+     "azur"
+    ],
+    [
+     "sembrado",
+     "lis",
+     "oro"
+    ],
+    [
+     "bordura",
+     "gules"
+    ],
+    [
+     "castillos-bordura"
+    ]
+   ],
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, I",
+    "url": "https://archive.org/details/treatiseonherald00wooduoft",
+    "localizador": "p. 329"
+   }
+  },
+  {
+   "periodo": "Desde 1266",
+   "period": "From 1266",
+   "titulo": "Reyes de Sicilia y Nápoles",
+   "title": "Kings of Sicily and Naples",
+   "blason": "De azur, sembrado de flores de lis de oro, un lambel de gules.",
+   "blazon": "Azure semé-de-lis or, a label gules.",
+   "texto": "El lambel, una barra con colgantes, señalaba a la rama menor. El escudo quedó unido al reino: los Habsburgo-Lorena lo conservaban aún en el siglo XIX entre sus cuarteles como armas de Nápoles.",
+   "text": "The label, a bar with pendants, marked the younger branch. The shield became tied to the kingdom: the Habsburg-Lorraines still kept it among their quarters in the 19th century as the arms of Naples.",
+   "escudo": "Anjou",
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
+    "url": "https://archive.org/details/treatiseonherald02wooduoft",
+    "localizador": "pp. 416 y 502"
+   }
+  },
+  {
+   "periodo": "Siglos XIII y XIV",
+   "period": "13th and 14th centuries",
+   "titulo": "El jefe de los güelfos",
+   "title": "The chief of the Guelphs",
+   "blason": "De azur, un lambel de gules de cuatro pendientes y, entre ellos, tres flores de lis de oro.",
+   "blazon": "Azure, a label of four points gules, between them three fleurs-de-lis or.",
+   "texto": "Las familias y ciudades italianas del partido güelfo, aliado de los Anjou, añadieron las armas de la casa en la parte alta de sus escudos. Se ve todavía en Florencia y Bolonia.",
+   "text": "Italian families and cities of the Guelph party, allied with the Angevins, added the arms of the house across the top of their shields. It can still be seen in Florence and Bologna.",
+   "dibujo": [
+    [
+     "campo",
+     "plata"
+    ],
+    [
+     "jefe",
+     [
+      [
+       "campo",
+       "azur"
+      ],
+      [
+       "lambel-cuatro",
+       "gules"
+      ],
+      [
+       "pieza",
+       "lis",
+       "oro",
+       [
+        28,
+        72,
+        0.38
+       ]
+      ],
+      [
+       "pieza",
+       "lis",
+       "oro",
+       [
+        50,
+        72,
+        0.38
+       ]
+      ],
+      [
+       "pieza",
+       "lis",
+       "oro",
+       [
+        72,
+        72,
+        0.38
+       ]
+      ]
+     ],
+     44
+    ]
+   ],
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
+    "url": "https://archive.org/details/treatiseonherald02wooduoft",
+    "localizador": "pp. 538–539"
+   }
+  },
+  {
+   "periodo": "Siglo XIV",
+   "period": "14th century",
+   "titulo": "Reyes de Hungría",
+   "title": "Kings of Hungary",
+   "blason": "Partido: 1.º, fajado de gules y plata (Hungría); 2.º, de azur, sembrado de flores de lis de oro, un lambel de gules (Anjou).",
+   "blazon": "Per pale: 1, barry gules and argent (Hungary); 2, azure semé-de-lis or, a label gules (Anjou).",
+   "texto": "Carlos Roberto de Hungría unió las fajas de los Árpád con las flores de su familia paterna. La combinación mostraba de un vistazo los dos linajes en que se apoyaba su derecho al trono.",
+   "text": "Charles Robert of Hungary joined the bars of the Árpáds with the flowers of his father’s family. The combination showed at a glance the two lineages behind his claim to the throne.",
+   "escudo": "Anjou-Hungría",
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
+    "url": "https://archive.org/details/treatiseonherald02wooduoft",
+    "localizador": "pp. 498–499"
+   }
+  }
+ ],
  "conEnlace": [
   "PEDRO3AR",
   "LUIS8FRA",

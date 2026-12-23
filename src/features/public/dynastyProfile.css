@@ -54,6 +54,15 @@
 .house-lands-branch dl > div { display:grid; grid-template-columns:minmax(160px,240px) minmax(0,1fr); gap:4px 20px; padding:4px 0; font-size:var(--fs-md,13px); line-height:1.65; }
 .house-lands-branch dd { margin:0; }
 .public-site .house-note { margin:18px 0 0; font-size:var(--fs-sm,12px); line-height:1.6; }
+/* Gallery of arms: the shield beside its years, blazon, history and source. */
+.house-arms { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr)); gap:14px; margin:0; padding:0; list-style:none; }
+.house-arms > li { display:grid; grid-template-columns:104px minmax(0,1fr); gap:20px; align-items:start; margin:0; }
+.house-arms li > div > span { color:var(--eade-wine); font-size:var(--fs-sm,12px); font-weight:700; }
+.house-arms h3 { margin:6px 0 8px; color:var(--eade-ink); font:500 var(--fs-xl,18px)/1.25 var(--eade-serif); }
+.house-arms p { margin:0 0 8px; font-size:var(--fs-md,13px); line-height:1.65; }
+.house-arms .house-blazon { color:var(--eade-muted); font-style:italic; }
+.house-arms small { display:block; color:var(--eade-muted); font-size:var(--fs-sm,12px); line-height:1.6; }
+@media (max-width:520px) { .house-arms > li { grid-template-columns:76px minmax(0,1fr); gap:14px; } .house-arms .dynasty-arms { width:76px; height:auto; } }
 .house-timeline { margin:0; padding:0; list-style:none; }
 .house-timeline li { display:grid; grid-template-columns:64px minmax(0,1fr); gap:16px; padding:9px 0; border-top:1px solid var(--eade-border); font-size:var(--fs-md,13px); line-height:1.6; }
 .house-timeline strong { color:var(--eade-wine); font-variant-numeric:tabular-nums; }

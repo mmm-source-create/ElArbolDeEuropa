@@ -46,6 +46,186 @@
   {"anio": 1804, "texto": "Francisco II toma el título de emperador de Austria.", "text": "Francis II takes the title of emperor of Austria."},
   {"anio": 1918, "texto": "La casa pierde el poder en todos sus territorios.", "text": "The house loses power in all its territories."}
  ],
+ "armas": [
+  {
+   "periodo": "Hasta el siglo XIII",
+   "period": "Until the 13th century",
+   "titulo": "Condes de Habsburgo",
+   "title": "Counts of Habsburg",
+   "blason": "De oro, un león rampante de gules, coronado de azur.",
+   "blazon": "Or, a lion rampant gules, crowned azure.",
+   "texto": "Es el escudo de los condes, anterior a Austria. Nunca desapareció del todo: volvió a los grandes escudos de la casa junto a la faja austriaca.",
+   "text": "This is the shield of the counts, older than their rule in Austria. It never vanished altogether: it returned to the great shields of the house beside the Austrian fess.",
+   "escudo": "Habsburgo",
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, I",
+    "url": "https://archive.org/details/treatiseonherald00wooduoft",
+    "localizador": "p. 212"
+   }
+  },
+  {
+   "periodo": "Desde 1282",
+   "period": "From 1282",
+   "titulo": "La faja de Austria",
+   "title": "The fess of Austria",
+   "blason": "De gules, una faja de plata.",
+   "blazon": "Gules, a fess argent.",
+   "texto": "Los hijos de Rodolfo I recibieron Austria y tomaron las armas del ducado, que habían llevado los Babenberg. En 1348 el sello de Alberto II de Austria las pone en primer lugar, delante de Estiria y Carintia.",
+   "text": "The sons of Rudolf I received Austria and took the arms of the duchy, which the Babenbergs had borne. On his seal of 1348, Albert II of Austria sets them first, ahead of Styria and Carinthia.",
+   "dibujo": [
+    [
+     "campo",
+     "gules"
+    ],
+    [
+     "faja",
+     "plata"
+    ]
+   ],
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
+    "url": "https://archive.org/details/treatiseonherald02wooduoft",
+    "localizador": "p. 456"
+   }
+  },
+  {
+   "periodo": "Siglo XVI",
+   "period": "16th century",
+   "titulo": "Austria y Borgoña",
+   "title": "Austria and Burgundy",
+   "blason": "Partido: 1.º, de gules, una faja de plata (Austria); 2.º, bandado de oro y azur, con bordura de gules (Borgoña antigua).",
+   "blazon": "Per pale: 1, gules, a fess argent (Austria); 2, bendy or and azure, a border gules (Burgundy ancient).",
+   "texto": "La boda de Maximiliano I con María de Borgoña sumó la herencia borgoñona. Los sellos imperiales unen a menudo las dos armas en un mismo cuartel. También las llevó Margarita de Parma, hija de Carlos V.",
+   "text": "The marriage of Maximilian I and Mary of Burgundy added the Burgundian inheritance. Imperial seals often join the two coats in one quarter. Margaret of Parma, daughter of Charles V, bore them as well.",
+   "dibujo": [
+    [
+     "partido",
+     [
+      [
+       [
+        "campo",
+        "gules"
+       ],
+       [
+        "faja",
+        "plata"
+       ]
+      ],
+      [
+       [
+        "bandado",
+        "oro",
+        "azur",
+        6
+       ],
+       [
+        "bordura",
+        "gules"
+       ]
+      ]
+     ]
+    ]
+   ],
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
+    "url": "https://archive.org/details/treatiseonherald02wooduoft",
+    "localizador": "pp. 472 y 508–509"
+   }
+  },
+  {
+   "periodo": "Desde el siglo XVIII",
+   "period": "From the 18th century",
+   "titulo": "Habsburgo-Lorena",
+   "title": "Habsburg-Lorraine",
+   "blason": "Terciado en palo: 1.º, Habsburgo; 2.º, Austria; 3.º, de oro, una banda de gules cargada de tres aleriones de plata (Lorena).",
+   "blazon": "Tierced in pale: 1, Habsburg; 2, Austria; 3, or, on a bend gules three alerions argent (Lorraine).",
+   "texto": "El matrimonio de María Teresa de Austria con Francisco I Esteban del Sacro Imperio dio origen a la casa de Habsburgo-Lorena. El escudo cuenta su genealogía: el condado de origen, el ducado y la herencia lorenesa.",
+   "text": "The marriage of Maria Theresa of Austria and Francis I Stephen, Holy Roman Emperor, began the house of Habsburg-Lorraine. The shield tells its genealogy: the county of origin, the duchy and the inheritance of Lorraine.",
+   "escudo": "Habsburgo-Lorena",
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
+    "url": "https://archive.org/details/treatiseonherald02wooduoft",
+    "localizador": "pp. 471 y 501"
+   }
+  },
+  {
+   "periodo": "1804–1918",
+   "period": "1804–1918",
+   "titulo": "Imperio austriaco",
+   "title": "Austrian Empire",
+   "blason": "De oro, un águila bicéfala de sable, con las armas de Habsburgo, Austria y Lorena en el pecho.",
+   "blazon": "Or, a double-headed eagle sable, on its breast the arms of Habsburg, Austria and Lorraine.",
+   "texto": "El águila de dos cabezas del Sacro Imperio pasó al nuevo Imperio austriaco. En las alas y la cola llevaba once escudos más con los reinos y países de la corona, que el dibujo omite.",
+   "text": "The double-headed eagle of the Holy Roman Empire passed to the new Austrian Empire. Its wings and tail carried eleven more shields for the kingdoms and lands of the crown, which the drawing leaves out.",
+   "dibujo": [
+    [
+     "campo",
+     "oro"
+    ],
+    [
+     "pieza",
+     "aguila-bicefala",
+     "sable",
+     [
+      50,
+      54,
+      0.92
+     ]
+    ],
+    [
+     "escuson",
+     [
+      [
+       "partido",
+       [
+        [
+         [
+          "campo",
+          "oro"
+         ],
+         [
+          "figura",
+          "leon",
+          "gules"
+         ]
+        ],
+        [
+         [
+          "campo",
+          "gules"
+         ],
+         [
+          "faja",
+          "plata"
+         ]
+        ],
+        [
+         [
+          "campo",
+          "oro"
+         ],
+         [
+          "banda",
+          "gules"
+         ]
+        ]
+       ]
+      ]
+     ],
+     [
+      26,
+      37,
+      38
+     ]
+    ]
+   ],
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
+    "url": "https://archive.org/details/treatiseonherald02wooduoft",
+    "localizador": "pp. 664–665"
+   }
+  }
+ ],
  "conEnlace": ["MARIABORG", "ALB2AUS", "ALB2HABS", "FED3HAB", "FERN1EMP", "FERN2EMP", "FEL2ESP", "CARLOS5", "MAXIM1", "MARIATERESAHAB", "CARLOS2ESP", "OTAK2"],
  "sinEnlace": ["Rodolfo", "Rudolf"]
 }
