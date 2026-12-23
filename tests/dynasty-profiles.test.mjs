@@ -7,12 +7,9 @@ import {FICHAS_DINASTIAS} from '../src/content/dinastias/fichas.js';
 import {FUENTES_FICHAS_DINASTIAS} from '../src/content/dinastias/fichasFuentes.js';
 import {auditDynastyProfile, branchByPerson, branchSummaries, buildDynastyProfile, landsIn, mapYears} from '../src/domain/genealogy/dynastyBranches.js';
 import {dynastyTexts, splitProfileParts} from '../src/domain/genealogy/dynastyTexts.js';
-import DynastyArms from '../src/components/DynastyArms.jsx';
-import {CHARGES} from '../src/components/armsCharges.js';
 import {escudoDe} from '../src/content/dinastias/escudos.js';
-import {ARMS_V13} from '../src/content/dinastias/escudosV13.js';
-import {createElement} from 'react';
-import {renderToStaticMarkup} from 'react-dom/server';
+import {HISTORIC_ARMS} from '../src/content/dinastias/escudosHistoricos.js';
+import {HOUSE_MAPS, cutAt, houseEmbedUrl} from '../src/features/public/houseMaps.js';
 import {PERSONAS} from '../src/data/personas.js';
 import {slugPublico} from '../src/domain/people/personLabels.js';
 
@@ -124,29 +121,39 @@ test('ten houses show how their arms changed, with date, blazon, source and cred
   assert.deepEqual(galleries.map(profile => profile.casa).sort((a, b) => a.localeCompare(b, 'es')),
     ['Anjou', 'Borbón', 'Estuardo', 'Habsburgo', 'Jagellón', 'Luxemburgo', 'Piast', 'Plantagenet', 'Valois', 'Wittelsbach']);
   for (const {casa, armas} of galleries) {
-    assert.ok(armas.length >= 4, casa);
+    assert.ok(armas.length >= 3, casa);
     const years = armas.map(item => item.periodo);
     assert.equal(armas.filter(item => /\d{4}|siglo/i.test(item.periodo)).length, years.length, casa);
     for (const item of armas) {
       for (const key of ['titulo', 'title', 'period', 'blason', 'blazon', 'texto', 'text']) assert.ok(item[key]?.length > 3, `${casa} ${item.periodo} ${key}`);
       assert.match(item.fuente.url, /^https:/);
       assert.ok(item.fuente.titulo && item.fuente.localizador, casa);
-      // A reviewed image with its author and licence, or a drawing of the Atlas from the blazon.
-      const image = item.escudo && escudoDe(item.escudo).imagen;
-      assert.ok(item.dibujo ? !item.escudo : image?.autor && image.licencia && image.fuente, `${casa} ${item.periodo}`);
+      // The arms the house already shows, or a reviewed image of that moment.
+      const image = item.lamina ? HISTORIC_ARMS[item.lamina] : escudoDe(item.escudo).imagen;
+      assert.ok(image?.autor && image.licencia && image.fuente, `${casa} ${item.periodo}`);
     }
   }
 });
 
-// Every layer must draw something: an unknown figure or field would leave a silent gap in the shield.
-const layersOf = capas => capas.flatMap(capa => [capa, ...(Array.isArray(capa[1]) ? (Array.isArray(capa[1][0]?.[0]) ? capa[1].flatMap(layersOf) : layersOf(capa[1])) : [])]);
-test('the shields drawn by the Atlas use only known figures and cite their blazon', () => {
-  const drawn = [...Object.entries(ARMS_V13), ...profiles.flatMap(profile => (profile.armas || []).filter(item => item.dibujo).map(item => [`${profile.casa} ${item.periodo}`, {blason: item.blason, capas: item.dibujo}]))];
-  for (const [name, arms] of drawn) {
-    for (const capa of layersOf(arms.capas)) {
-      if (['figura', 'pieza', 'sembrado', 'trocado', 'figura-jaquelada'].includes(capa[0])) assert.ok(CHARGES[capa[1]], `${name}: ${capa[1]}`);
-      assert.notEqual(renderToStaticMarkup(createElement(DynastyArms, {arms: {blason: 'x', capas: [capa]}})), renderToStaticMarkup(createElement(DynastyArms, {arms: {blason: 'x', capas: []}})), `${name}: ${capa[0]}`);
-    }
+test('every shield of the site is a published image, never a drawing of the Atlas', () => {
+  assert.doesNotMatch(fs.readFileSync('src/components/DynastyArms.jsx', 'utf8'), /<svg|<path/);
+  for (const [id, image] of Object.entries(HISTORIC_ARMS)) {
+    assert.ok(image.autor && image.licencia && image.titulo, id);
+    assert.match(image.fuente, /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
+    assert.ok(fs.existsSync(`public${image.archivo}`), id);
   }
-  for (const [house, arms] of Object.entries(ARMS_V13)) assert.ok(arms.en.blazon && arms.en.note && arms.fuentes.every(source => source.voz && source.url), house);
+  const used = new Set(profiles.flatMap(profile => (profile.armas || []).map(item => item.lamina).filter(Boolean)));
+  assert.deepEqual([...used].sort(), Object.keys(HISTORIC_ARMS).sort());
+});
+
+test('the animated maps stand on the pages of Habsburg and Nassau, with the years of the page', () => {
+  assert.deepEqual(Object.keys(HOUSE_MAPS), ['Habsburgo', 'Nassau']);
+  for (const [house, map] of Object.entries(HOUSE_MAPS)) {
+    assert.ok(FICHAS_DINASTIAS[house].cortes.includes(map.start), house);
+    const url = new URL(houseEmbedUrl(map, {en: true, theme: 'dark', year: 900}));
+    assert.equal(url.origin, 'https://www.movingpolygons.com');
+    assert.deepEqual(['lang', 'theme', 'year', 'controls'].map(key => url.searchParams.get(key)), ['en', 'dark', String(map.from), '0']);
+  }
+  assert.equal(cutAt([1200, 1550, 1600], '1599-12-31'), 1550);
+  assert.equal(cutAt([1200, 1550, 1600], '1160-01-01'), 1200);
 });

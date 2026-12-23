@@ -86,22 +86,15 @@ test('Polonia-Lituania unida no se confunde con Bohemia ni con sus vecinos viole
   assert.ok(colors(1620, 'Warsaw').has(POLAND_LITHUANIA_COLOR) || colors(1620, 'Krakow').has(POLAND_LITHUANIA_COLOR));
 });
 
-test('los escudos de las grandes casas se dibujan y corresponden a dinastías del Atlas', () => {
+test('los escudos de las grandes casas se muestran y corresponden a dinastías del Atlas', () => {
   const dynasties = new Set(PERSONAS.map(person => person.dinastia));
   assert.ok(Object.keys(ESCUDOS).length >= 35);
   for (const [name, escudo] of Object.entries(ESCUDOS)) {
     assert.ok(dynasties.has(name), name);
     assert.match(escudo.blason, /^[A-ZÁÉÍÓÚ].+\.$/, name);
-    const svg = renderToStaticMarkup(React.createElement(DynastyArms, {dinastia: name, size: 40, drawn: true}));
-    if (escudo.tipo === 'tughra') {assert.match(svg,/^<img[^>]+alt="Tuğra de Orhan/);continue;}
-    if (escudo.tipo === 'signo') {assert.match(svg,/^<img[^>]+alt="Signo principesco de Sviatoslav/);continue;}
-    if (['emblema','estandarte'].includes(escudo.tipo)) {
-      assert.match(svg,/^<img/);
-      assert.ok(svg.includes(escudoDe(name).imagen.archivo),name);
-      continue;
-    }
-    assert.match(svg, /^<svg[^>]+role="img"/, name);
-    assert.ok(svg.includes('<title>'), name);
+    const html = renderToStaticMarkup(React.createElement(DynastyArms, {dinastia: name, size: 40}));
+    assert.match(html, /^<img[^>]+alt="/, name);
+    assert.ok(html.includes(escudoDe(name).imagen.archivo), name);
   }
   assert.equal(renderToStaticMarkup(React.createElement(DynastyArms, {dinastia: 'Familias menores'})), '');
 });
