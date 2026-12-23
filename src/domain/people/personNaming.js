@@ -6,6 +6,7 @@ export const HISTORICAL_NAME_EXCEPTIONS = Object.freeze({
  LLYWELYNGRANDE:'The Great is his established name; the princes of Gwynedd have no fixed regnal numbers.',
  LLYWELYNULTIMO:'The Last is the established name of the last native Prince of Wales.',
  MALATESTASONETOS:'Of the Sonnets distinguishes him from the other lords named Malatesta.',
+ RODOLFO2HAB:'The Old is his established name; Rudolf II of Habsburg is the emperor in this Atlas.',
  HARTMANN4KYBURG:'The Elder distinguishes the uncle from the nephew who ruled Kyburg with him.',
  HARTMANN5KYBURG:'The Younger distinguishes the nephew from the uncle who ruled Kyburg with him.',
  ROMANELGRANDE:'The Great is his established historiographical name; Rus princes have no fixed regnal numbers.',
