@@ -1,0 +1,1944 @@
+{
+ "TIMOWETTIN": {
+  "name": "Thimo of Wettin",
+  "role": "Count of Wettin and Brehna",
+  "aliases": [
+   "Thimo von Wettin",
+   "Dietmar de Wettin"
+  ],
+  "resumen": "Conde de Wettin y de Brehna a finales del siglo XI. Su hijo Conrado llevó a la familia al margraviato de Meißen.",
+  "summary": "Count of Wettin and Brehna in the late eleventh century. His son Conrad brought the family to the margraviate of Meissen.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Meissen",
+    "url": "https://fmg.ac/Projects/MedLands/MEISSEN.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Antes de Meißen",
+    "Before Meissen",
+    "Hijo del conde Dietrich y de Matilde de Meißen. Fue protector de la abadía de Gerbstedt y uno de los fundadores de la catedral de Naumburgo. Se casó con Ida de Northeim y fue padre de Conrado de Meißen. Murió hacia 1100.",
+    "A son of Count Dietrich and Matilda of Meissen. He was protector of Gerbstedt abbey and one of the founders of Naumburg cathedral. He married Ida of Northeim and was the father of Conrad of Meissen. He died about 1100."
+   ]
+  ]
+ },
+ "IDANORTHEIM": {
+  "name": "Ida of Northeim",
+  "role": "Countess of Wettin",
+  "aliases": [
+   "Ida von Northeim"
+  ],
+  "resumen": "Hija de Otón de Northeim, duque de Baviera y jefe de la oposición sajona a Enrique IV. Fue la madre de Conrado de Meißen.",
+  "summary": "A daughter of Otto of Northeim, duke of Bavaria and leader of the Saxon opposition to Henry IV. She was the mother of Conrad of Meissen.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Meissen",
+    "url": "https://fmg.ac/Projects/MedLands/MEISSEN.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La familia de Northeim",
+    "The Northeim family",
+    "Hija de Otón de Northeim y de Riquilda. Se casó hacia 1086 con Timo de Wettin. La esposa del emperador Lotario III era sobrina suya, y ese parentesco acercó a los Wettin al bando que les dio Meißen.",
+    "A daughter of Otto of Northeim and Richenza. About 1086 she married Thimo of Wettin. The wife of Emperor Lothair III was her niece, and the kinship brought the Wettins close to the party that gave them Meissen."
+   ]
+  ]
+ },
+ "CONRADOMEI": {
+  "name": "Conrad of Meissen",
+  "role": "Margrave of Meissen and Lusatia",
+  "nickname": "the Great",
+  "aliases": [
+   "Conrado de Wettin",
+   "Konrad der Große"
+  ],
+  "resumen": "Primer margrave de Meißen que dejó la marca a sus descendientes. Con él empieza el poder de los Wettin entre el Saale y el Elba.",
+  "summary": "The first margrave of Meissen to leave the march to his descendants. The power of the Wettins between the Saale and the Elbe begins with him.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Meissen",
+    "url": "https://fmg.ac/Projects/MedLands/MEISSEN.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Meißen por las armas",
+    "Meissen by force of arms",
+    "Hijo de Timo de Wettin y de Ida de Northeim. En 1123 el duque Lotario de Sajonia lo instaló en Meißen contra la voluntad del emperador Enrique V, que había nombrado a Wiprecht de Groitzsch. Lotario, ya emperador, le añadió en 1136 la marca de Lusacia.",
+    "A son of Thimo of Wettin and Ida of Northeim. In 1123 Duke Lothair of Saxony installed him in Meissen against the will of Emperor Henry V, who had appointed Wiprecht of Groitzsch. Lothair, now emperor, added the march of Lusatia in 1136."
+   ],
+   [
+    "El reparto y el claustro",
+    "The division and the cloister",
+    "Se casó con Luitgarda de Elchingen. En 1156 dejó las armas, repartió sus tierras entre cinco hijos y se retiró al monasterio de Petersberg, cerca de Halle, donde murió el 5 de febrero de 1157. Otón de Meißen recibió la marca principal y Dedo de Groitzsch, Rochlitz.",
+    "He married Luitgard of Elchingen. In 1156 he laid down his arms, divided his lands among five sons and retired to the monastery of Petersberg, near Halle, where he died on 5 February 1157. Otto of Meissen received the main march and Dedo of Groitzsch received Rochlitz."
+   ]
+  ]
+ },
+ "LUITGARDAWET": {
+  "name": "Luitgard of Elchingen",
+  "role": "Margravine of Meissen",
+  "aliases": [
+   "Luitgard von Elchingen"
+  ],
+  "resumen": "Noble suaba y esposa de Conrado de Meißen. De ella descienden todas las ramas posteriores de los Wettin.",
+  "summary": "A Swabian noblewoman and the wife of Conrad of Meissen. All the later branches of the Wettins descend from her.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Meissen",
+    "url": "https://fmg.ac/Projects/MedLands/MEISSEN.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Una suaba en Sajonia",
+    "A Swabian in Saxony",
+    "Hija del conde Adalberto, fundador del monasterio de Elchingen, junto al Danubio, y de Berta. Se casó con Conrado de Meißen y murió el 19 de junio de 1145. Otón de Meißen fue su heredero principal.",
+    "A daughter of Count Adalbert, founder of the monastery of Elchingen on the Danube, and Bertha. She married Conrad of Meissen and died on 19 June 1145. Otto of Meissen was her principal heir."
+   ]
+  ]
+ },
+ "EDUVIGESBRANDMEI": {
+  "name": "Hedwig of Brandenburg",
+  "role": "Margravine of Meissen",
+  "aliases": [
+   "Hedwig von Brandenburg",
+   "Hedwig von Ballenstedt"
+  ],
+  "resumen": "Hija de Alberto el Oso y esposa de Otón de Meißen. La tradición la culpa de la guerra entre su marido y su hijo mayor.",
+  "summary": "A daughter of Albert the Bear and the wife of Otto of Meissen. Tradition blames her for the war between her husband and her eldest son.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Meissen",
+    "url": "https://fmg.ac/Projects/MedLands/MEISSEN.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Una sucesión envenenada",
+    "A poisoned succession",
+    "Hija de Alberto el Oso, primer margrave de Brandeburgo, y de Sofía de Winzenburg. Se casó con Otón de Meißen y quiso que heredara su hijo menor, Dietrich de Meißen. Alberto I de Meißen, el mayor, se rebeló y encarceló a su padre. Eduviges murió en marzo de 1203 y fue enterrada en Altzelle.",
+    "A daughter of Albert the Bear, first margrave of Brandenburg, and Sophia of Winzenburg. She married Otto of Meissen and wanted her younger son, Dietrich of Meissen, to inherit. Albert I of Meissen, the elder, rebelled and imprisoned his father. Hedwig died in March 1203 and was buried at Altzelle."
+   ]
+  ]
+ },
+ "ALB1MEISSEN": {
+  "name": "Albert I of Meissen",
+  "role": "Margrave of Meissen",
+  "nickname": "the Proud",
+  "aliases": [
+   "Albrecht der Stolze"
+  ],
+  "resumen": "Margrave de Meißen que encarceló a su propio padre y combatió a su hermano. Murió sin hijos varones y el emperador se quedó con la marca.",
+  "summary": "A margrave of Meissen who imprisoned his own father and fought his brother. He died without sons and the emperor kept the march.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Meissen",
+    "url": "https://fmg.ac/Projects/MedLands/MEISSEN.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Padre, hermano y emperador",
+    "Father, brother and emperor",
+    "Hijo mayor de Otón de Meißen y de Eduviges de Brandeburgo. Capturó a su padre, que pensaba dejar la marca a su hermano Dietrich de Meißen; el emperador obligó a liberarlo. Heredó en 1190 y siguió la guerra contra Dietrich.",
+    "The eldest son of Otto of Meissen and Hedwig of Brandenburg. He captured his father, who meant to leave the march to his brother Dietrich of Meissen; the emperor forced his release. He inherited in 1190 and continued the war against Dietrich."
+   ],
+   [
+    "Un final repentino",
+    "A sudden end",
+    "Murió el 24 de junio de 1195, un mes después que su esposa, Sofía de Bohemia. Enrique VI se quedó con Meißen y con sus minas de plata hasta 1197.",
+    "He died on 24 June 1195, a month after his wife, Sophia of Bohemia. Henry VI kept Meissen and its silver mines until 1197."
+   ]
+  ]
+ },
+ "SOFIABOHMEI": {
+  "name": "Sophia of Bohemia",
+  "role": "Margravine of Meissen",
+  "aliases": [
+   "Sophie von Böhmen"
+  ],
+  "resumen": "Hija del duque Federico de Bohemia y esposa de Alberto I de Meißen. Los dos murieron con un mes de diferencia.",
+  "summary": "A daughter of Duke Frederick of Bohemia and the wife of Albert I of Meissen. The two died a month apart.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Meissen",
+    "url": "https://fmg.ac/Projects/MedLands/MEISSEN.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Vecinos de montaña",
+    "Neighbours across the mountains",
+    "Hija de Federico de Bohemia. Su boda con Alberto I de Meißen unió a dos dinastías separadas por los montes Metálicos, donde se acababa de encontrar plata. Tuvieron una hija, Cristina, que no podía heredar la marca. Sofía murió en mayo de 1195.",
+    "A daughter of Frederick, Duke of Bohemia. Her marriage to Albert I of Meissen joined two dynasties separated by the Ore Mountains, where silver had just been found. They had a daughter, Christina, who could not inherit the march. Sophia died in May 1195."
+   ]
+  ]
+ },
+ "DEDOGROITZSCH": {
+  "name": "Dedo of Groitzsch",
+  "role": "Count of Groitzsch, margrave of Lusatia",
+  "nickname": "the Fat",
+  "aliases": [
+   "Dedo de Rochlitz",
+   "Dedo der Feiste"
+  ],
+  "resumen": "Hijo menor de Conrado de Meißen. Recibió Rochlitz, heredó Groitzsch y al final fue margrave de Lusacia.",
+  "summary": "A younger son of Conrad of Meissen. He received Rochlitz, inherited Groitzsch and at the end was margrave of Lusatia.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Meissen",
+    "url": "https://fmg.ac/Projects/MedLands/MEISSEN.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La rama de Lusacia",
+    "The Lusatian branch",
+    "Hijo de Conrado de Meißen y de Luitgarda de Elchingen. Fundó el monasterio de Zschillen, hoy Wechselburg. Se casó con Matilde de Heinsberg, hermana del arzobispo Felipe de Colonia. Obtuvo Lusacia a la muerte de su hermano Dietrich, en 1185. Su hijo Conrado II de Lusacia fue el último de la rama.",
+    "A son of Conrad of Meissen and Luitgard of Elchingen. He founded the monastery of Zschillen, now Wechselburg. He married Matilda of Heinsberg, a sister of Archbishop Philip of Cologne. He obtained Lusatia at the death of his brother Dietrich in 1185. His son Conrad II of Lusatia was the last of the branch."
+   ]
+  ]
+ },
+ "CONRADO2LUS": {
+  "name": "Conrad II of Lusatia",
+  "role": "Margrave of Lusatia and count of Groitzsch",
+  "aliases": [
+   "Conrado de Landsberg",
+   "Konrad II. von Landsberg"
+  ],
+  "resumen": "Margrave de Lusacia desde 1190. Murió sin hijos varones y sus tierras volvieron a la línea de Meißen.",
+  "summary": "Margrave of Lusatia from 1190. He died without sons and his lands returned to the Meissen line.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Meissen",
+    "url": "https://fmg.ac/Projects/MedLands/MEISSEN.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El último de su línea",
+    "The last of his line",
+    "Hijo de Dedo de Groitzsch. Se casó con Isabel de Polonia, margravina de Lusacia, viuda del duque Sobeslao II de Bohemia. Dejó dos hijas; la mayor, Matilde de Landsberg, se casó con Alberto II de Brandeburgo. Dietrich de Meißen compró al emperador la investidura de la marca vacante.",
+    "A son of Dedo of Groitzsch. He married Elisabeth of Poland, Margravine of Lusatia, the widow of Duke Soběslav II of Bohemia. He left two daughters; the elder, Matilda of Landsberg, married Albert II of Brandenburg. Dietrich of Meissen bought the investiture of the vacant march from the emperor."
+   ]
+  ]
+ },
+ "ISABELPOLLUS": {
+  "name": "Elisabeth of Poland, Margravine of Lusatia",
+  "role": "Duchess of Bohemia, margravine of Lusatia",
+  "aliases": [
+   "Elżbieta Mieszkówna",
+   "Isabel de Gran Polonia"
+  ],
+  "resumen": "Hija de Miecislao III de Polonia. Fue duquesa de Bohemia y, viuda, margravina de Lusacia.",
+  "summary": "A daughter of Mieszko III of Poland. She was duchess of Bohemia and, once widowed, margravine of Lusatia.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Meissen",
+    "url": "https://fmg.ac/Projects/MedLands/MEISSEN.htm"
+   }
+  ],
+  "parts": [
+   [
+    "De Praga a Lusacia",
+    "From Prague to Lusatia",
+    "Hija de Miecislao III de Polonia. Se casó con Sobeslao II de Bohemia, que perdió el ducado y murió en 1180, y después con Conrado II de Lusacia. Murió el 2 de abril de 1209. Matilde de Landsberg fue su hija mayor.",
+    "A daughter of Mieszko III of Poland. She married Soběslav II of Bohemia, who lost the duchy and died in 1180, and then Conrad II of Lusatia. She died on 2 April 1209. Matilda of Landsberg was her eldest daughter."
+   ]
+  ]
+ },
+ "DIETRICHLANDSBERG": {
+  "name": "Dietrich of Landsberg",
+  "role": "Margrave of Landsberg",
+  "nickname": "the Wise",
+  "aliases": [
+   "Dietrich der Weise",
+   "Teodorico de Landsberg"
+  ],
+  "resumen": "Hijo segundo de Enrique III de Meißen, que creó para él la marca de Landsberg.",
+  "summary": "The second son of Henry III of Meissen, who created the march of Landsberg for him.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Meissen",
+    "url": "https://fmg.ac/Projects/MedLands/MEISSEN.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Una marca nueva",
+    "A new march",
+    "Hijo de Enrique III de Meißen y de Constanza de Austria. Su padre le entregó el Osterland y Landsberg con título de margrave, sin permiso del emperador. Se casó con Elena de Brandeburgo. Murió en febrero de 1285. Federico Tuta de Meißen fue su heredero.",
+    "A son of Henry III of Meissen and Constance of Austria. His father gave him the Osterland and Landsberg with the title of margrave, without the emperor’s leave. He married Helena of Brandenburg. He died in February 1285. Frederick Tuta of Meissen was his heir."
+   ]
+  ]
+ },
+ "HELENABRANDLAN": {
+  "name": "Helena of Brandenburg",
+  "role": "Margravine of Landsberg",
+  "aliases": [
+   "Helene von Brandenburg"
+  ],
+  "resumen": "Hija de Juan I de Brandeburgo y esposa de Dietrich de Landsberg. Sobrevivió veinte años a su marido y catorce a su hijo.",
+  "summary": "A daughter of John I of Brandenburg and the wife of Dietrich of Landsberg. She outlived her husband by twenty years and her son by fourteen.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Meissen",
+    "url": "https://fmg.ac/Projects/MedLands/MEISSEN.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Las clarisas de Weissenfels",
+    "The Poor Clares of Weissenfels",
+    "Hija de Juan I de Brandeburgo y de Sofía de Dinamarca. Se casó con Dietrich de Landsberg. Federico Tuta de Meißen, su hijo, murió en 1291. Ella murió el 7 de junio de 1305 y fue enterrada, como él, en el convento de clarisas de Weissenfels.",
+    "A daughter of John I of Brandenburg and Sophia of Denmark. She married Dietrich of Landsberg. Frederick Tuta of Meissen, her son, died in 1291. She died on 7 June 1305 and was buried, like him, in the convent of Poor Clares at Weissenfels."
+   ]
+  ]
+ },
+ "MARGARITANURTHUR": {
+  "name": "Margaret of Nuremberg",
+  "role": "Landgravine of Thuringia",
+  "aliases": [
+   "Margarete von Nürnberg"
+  ],
+  "resumen": "Hija del burgrave Alberto de Núremberg. Su dote dio a los Wettin varias ciudades del sur de Turingia.",
+  "summary": "A daughter of Burgrave Albert of Nuremberg. Her dowry gave the Wettins several towns in southern Thuringia.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Meissen",
+    "url": "https://fmg.ac/Projects/MedLands/MEISSEN.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Una dote en Franconia",
+    "A dowry in Franconia",
+    "Hija de Alberto el Hermoso, burgrave de Núremberg, y de Sofía de Henneberg. Se casó en 1374 con Baltasar de Turingia. Aportó Hildburghausen, Heldburg y Eisfeld, que la familia conservó hasta el siglo XX. Fue la madre de Federico IV de Turingia.",
+    "A daughter of Albert the Fair, burgrave of Nuremberg, and Sophia of Henneberg. She married Balthasar of Thuringia in 1374. She brought Hildburghausen, Heldburg and Eisfeld, which the family kept until the twentieth century. She was the mother of Frederick IV of Thuringia."
+   ]
+  ]
+ },
+ "ISABELMORMEI": {
+  "name": "Elisabeth of Moravia",
+  "role": "Margravine of Meissen",
+  "aliases": [
+   "Elisabeth von Mähren",
+   "Eliška Lucemburská"
+  ],
+  "resumen": "Hija de Juan Enrique de Moravia, sobrina de Carlos IV y esposa de Guillermo I de Meißen.",
+  "summary": "A daughter of John Henry of Moravia, a niece of Charles IV and the wife of William I of Meissen.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Meissen",
+    "url": "https://fmg.ac/Projects/MedLands/MEISSEN.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La alianza con los Luxemburgo",
+    "The Luxembourg alliance",
+    "Hija de Juan Enrique de Moravia y de Margarita de Opava. Su boda con Guillermo I de Meißen formó parte del acercamiento de Carlos IV a sus vecinos sajones. No tuvieron hijos. Murió el 20 de noviembre de 1400.",
+    "A daughter of John Henry of Moravia and Margaret of Opava. Her marriage to William I of Meissen was part of Charles IV’s approach to his Saxon neighbours. They had no children. She died on 20 November 1400."
+   ]
+  ]
+ },
+ "EDUVIGESDINSAJ": {
+  "name": "Hedwig of Denmark",
+  "role": "Electress of Saxony",
+  "aliases": [
+   "Hedvig af Danmark"
+  ],
+  "resumen": "Hija de Federico II de Dinamarca y electriz de Sajonia. Viuda a los veintinueve años, gobernó durante tres décadas sus tierras de viudedad.",
+  "summary": "A daughter of Frederick II of Denmark and electress of Saxony. Widowed at twenty-nine, she governed her dower lands for three decades.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Saxony, dukes, electors, kings",
+    "url": "https://fmg.ac/Projects/MedLands/SAXONY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La viuda de Lichtenburg",
+    "The widow of Lichtenburg",
+    "Hija de Federico II de Dinamarca y de Sofía de Mecklemburgo-Güstrow; era hermana de Cristián IV y de la reina Ana de Inglaterra. Se casó en 1602 con Cristián II de Sajonia, que murió en 1611 sin hijos. Se retiró al castillo de Lichtenburg y murió el 26 de noviembre de 1641.",
+    "A daughter of Frederick II of Denmark and Sophia of Mecklenburg-Güstrow; she was a sister of Christian IV and of Queen Anne of England. She married Christian II of Saxony in 1602; he died childless in 1611. She retired to Lichtenburg castle and died on 26 November 1641."
+   ]
+  ]
+ },
+ "LEONORERDMUTHE": {
+  "name": "Eleonore Erdmuthe of Saxe-Eisenach",
+  "role": "Margravine of Ansbach, electress of Saxony",
+  "aliases": [
+   "Eleonore Erdmuthe Luise von Sachsen-Eisenach",
+   "Leonor de Sajonia-Eisenach"
+  ],
+  "resumen": "Margravina de Ansbach y electriz de Sajonia, madre de Carolina de Ansbach. Su segundo marido intentó matarla.",
+  "summary": "Margravine of Ansbach and electress of Saxony, the mother of Caroline of Ansbach. Her second husband tried to kill her.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   },
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Saxony, dukes, electors, kings",
+    "url": "https://fmg.ac/Projects/MedLands/SAXONY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Dos matrimonios",
+    "Two marriages",
+    "Hija de Juan Jorge I de Sajonia-Eisenach. Se casó en 1681 con Juan Federico de Brandeburgo-Ansbach y fue madre de Carolina, futura reina de Gran Bretaña. Viuda desde 1686, en 1692 se casó por razones políticas con Juan Jorge IV de Sajonia.",
+    "A daughter of John George I of Saxe-Eisenach. She married John Frederick of Brandenburg-Ansbach in 1681 and was the mother of Caroline, the future queen of Great Britain. A widow from 1686, in 1692 she married John George IV of Saxony for political reasons."
+   ],
+   [
+    "Pretzsch",
+    "Pretzsch",
+    "Juan Jorge IV vivía con Magdalena Sibila de Neitschütz y llegó a atacar a su esposa con una espada; lo detuvo su hermano, el futuro Augusto II de Polonia. Los dos amantes murieron de viruela en 1694. Leonor se retiró a Pretzsch y murió en septiembre de 1696.",
+    "John George IV lived with Magdalena Sibylla of Neitschütz and once attacked his wife with a sword; he was stopped by his brother, the future Augustus II of Poland. The two lovers died of smallpox in 1694. Eleonore retired to Pretzsch and died in September 1696."
+   ]
+  ]
+ },
+ "AURORAKONIG": {
+  "name": "Aurora von Königsmarck",
+  "role": "Noblewoman, provost of Quedlinburg",
+  "aliases": [
+   "Maria Aurora von Königsmarck"
+  ],
+  "resumen": "Condesa sueca que fue amante de Augusto II de Polonia y madre del mariscal Mauricio de Sajonia.",
+  "summary": "A Swedish countess who was the mistress of Augustus II of Poland and the mother of Marshal Maurice of Saxony.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Saxony, dukes, electors, kings",
+    "url": "https://fmg.ac/Projects/MedLands/SAXONY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "En busca de un hermano",
+    "In search of a brother",
+    "Pertenecía a una familia de generales al servicio de Suecia. En 1694 su hermano Felipe Cristóbal desapareció en Hannover, donde era amante de la princesa Sofía Dorotea. Aurora viajó a Dresde a pedir ayuda y allí conoció al elector, futuro Augusto II de Polonia.",
+    "She belonged to a family of generals in Swedish service. In 1694 her brother Philip Christoph vanished in Hanover, where he was the lover of Princess Sophia Dorothea. Aurora travelled to Dresden to ask for help and there met the elector, the future Augustus II of Poland."
+   ],
+   [
+    "La abadía de Quedlinburg",
+    "The abbey of Quedlinburg",
+    "Mauricio de Sajonia nació en octubre de 1696. Terminada la relación, Aurora obtuvo el cargo de prepósita de Quedlinburg. En 1702 Augusto la envió a negociar con Carlos XII de Suecia, que se negó a recibirla.",
+    "Maurice of Saxony was born in October 1696. Once the relationship was over, Aurora obtained the office of provost of Quedlinburg. In 1702 Augustus sent her to negotiate with Charles XII of Sweden, who refused to receive her."
+   ]
+  ]
+ },
+ "AMALIAZWEISAJ": {
+  "name": "Amalie of Zweibrücken-Birkenfeld",
+  "role": "Queen of Saxony",
+  "aliases": [
+   "Maria Amalie Auguste von Pfalz-Zweibrücken-Birkenfeld",
+   "Amalia Augusta de Zweibrücken"
+  ],
+  "resumen": "Primera reina de Sajonia y duquesa de Varsovia. Era hermana de Maximiliano I José, primer rey de Baviera.",
+  "summary": "The first queen of Saxony and duchess of Warsaw. She was a sister of Maximilian I Joseph, first king of Bavaria.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Saxony, dukes, electors, kings",
+    "url": "https://fmg.ac/Projects/MedLands/SAXONY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "De electriz a reina",
+    "From electress to queen",
+    "Hija de Federico Miguel de Zweibrücken-Birkenfeld. Se casó en 1769 con Federico Augusto III de Sajonia. Solo sobrevivió una hija, María Augusta, a quien la constitución polaca de 1791 nombró heredera del trono de Polonia. Fue reina desde 1806.",
+    "A daughter of Frederick Michael of Zweibrücken-Birkenfeld. She married Frederick Augustus III of Saxony in 1769. Only one daughter survived, Maria Augusta, whom the Polish constitution of 1791 named heiress to the throne of Poland. She was queen from 1806."
+   ]
+  ]
+ },
+ "ANTONIO1SAJ": {
+  "name": "Anthony of Saxony",
+  "role": "King of Saxony",
+  "nickname": "the Kind",
+  "aliases": [
+   "Anton von Sachsen",
+   "Antonio I de Sajonia"
+  ],
+  "resumen": "Rey de Sajonia desde los setenta y un años. La revolución de 1830 le obligó a compartir el gobierno y a dar una constitución.",
+  "summary": "King of Saxony from the age of seventy-one. The revolution of 1830 forced him to share the government and grant a constitution.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Saxony, dukes, electors, kings",
+    "url": "https://fmg.ac/Projects/MedLands/SAXONY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Un rey inesperado",
+    "An unexpected king",
+    "Hijo de Federico Cristián de Sajonia y de María Antonia Walpurgis de Baviera. Destinado a la Iglesia y aficionado a la música, vivió apartado de la política. Heredó en 1827 a su hermano Federico Augusto III de Sajonia, que no tenía hijos varones.",
+    "A son of Frederick Christian of Saxony and Maria Antonia Walpurgis of Bavaria. Meant for the Church and fond of music, he lived away from politics. In 1827 he inherited from his brother Frederick Augustus III of Saxony, who had no sons."
+   ],
+   [
+    "La constitución de 1831",
+    "The constitution of 1831",
+    "No cambió nada hasta los disturbios de septiembre de 1830 en Leipzig y Dresde. Entonces despidió a su ministro Einsiedel, tomó como corregente a su sobrino, el futuro Federico Augusto II, rey de Sajonia, y en 1831 aprobó la primera constitución sajona. Murió el 6 de junio de 1836.",
+    "He changed nothing until the riots of September 1830 in Leipzig and Dresden. He then dismissed his minister Einsiedel, took as co-regent his nephew, the future Frederick Augustus II, King of Saxony, and in 1831 approved the first Saxon constitution. He died on 6 June 1836."
+   ]
+  ]
+ },
+ "MARIATERESAAUSSAJ": {
+  "name": "Maria Theresa of Austria, Queen of Saxony",
+  "role": "Queen of Saxony",
+  "aliases": [
+   "Maria Theresia von Österreich-Toskana",
+   "María Teresa de Toscana"
+  ],
+  "resumen": "Hija mayor de Leopoldo II y reina de Sajonia durante seis meses. Mozart pensó Don Giovanni para su viaje de bodas.",
+  "summary": "The eldest daughter of Leopold II and queen of Saxony for six months. Mozart meant Don Giovanni for her wedding journey.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Saxony, dukes, electors, kings",
+    "url": "https://fmg.ac/Projects/MedLands/SAXONY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Mozart para una novia",
+    "Mozart for a bride",
+    "Hija de Leopoldo II del Sacro Imperio y de María Luisa de España. En octubre de 1787 pasó por Praga camino de su boda con Antonio de Sajonia; Don Giovanni no estuvo listo a tiempo y se representó Las bodas de Fígaro. Sus cuatro hijos murieron de niños. Murió el 7 de noviembre de 1827.",
+    "A daughter of Leopold II of the Holy Roman Empire and Maria Luisa of Spain. In October 1787 she passed through Prague on the way to her wedding with Anthony of Saxony; Don Giovanni was not ready in time and The Marriage of Figaro was given. Her four children died in childhood. She died on 7 November 1827."
+   ]
+  ]
+ },
+ "MAXIMILIANOSAJ": {
+  "name": "Maximilian of Saxony",
+  "role": "Prince of Saxony",
+  "aliases": [
+   "Maximilian von Sachsen"
+  ],
+  "resumen": "Príncipe que renunció al trono de Sajonia en favor de su hijo. Fue padre de dos reyes y de una reina de España.",
+  "summary": "A prince who gave up the throne of Saxony in favour of his son. He was the father of two kings and of a queen of Spain.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Saxony, dukes, electors, kings",
+    "url": "https://fmg.ac/Projects/MedLands/SAXONY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Una renuncia",
+    "A renunciation",
+    "Hijo menor de Federico Cristián de Sajonia y de María Antonia Walpurgis de Baviera. Se casó en 1792 con Carolina de Parma. Era el heredero de su hermano Antonio de Sajonia, pero en septiembre de 1830 cedió sus derechos a su hijo, después Federico Augusto II, rey de Sajonia, para calmar la revolución. Juan I de Sajonia y María Josefa Amalia de Sajonia fueron también hijos suyos.",
+    "The youngest son of Frederick Christian of Saxony and Maria Antonia Walpurgis of Bavaria. He married Caroline of Parma in 1792. He was the heir of his brother Anthony of Saxony, but in September 1830 he gave up his rights to his son, later Frederick Augustus II, King of Saxony, to calm the revolution. John I of Saxony and Maria Josepha Amalia of Saxony were also his children."
+   ]
+  ]
+ },
+ "CAROLINAPARMASAJ": {
+  "name": "Caroline of Parma",
+  "role": "Princess of Saxony",
+  "aliases": [
+   "Carolina de Borbón-Parma",
+   "Carolina di Borbone-Parma"
+  ],
+  "resumen": "Hija del duque Fernando de Parma y madre de dos reyes de Sajonia.",
+  "summary": "A daughter of Duke Ferdinand of Parma and the mother of two kings of Saxony.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Saxony, dukes, electors, kings",
+    "url": "https://fmg.ac/Projects/MedLands/SAXONY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "De Parma a Dresde",
+    "From Parma to Dresden",
+    "Hija de Fernando de Borbón, duque de Parma, y de María Amalia de Austria. Se casó en 1792 con Maximiliano de Sajonia y murió a los treinta y tres años. De sus hijos, Federico Augusto II, rey de Sajonia, y Juan I de Sajonia reinaron, y la mayor, Amalia, fue autora de comedias muy representadas.",
+    "A daughter of Ferdinand of Bourbon, Duke of Parma, and Maria Amalia of Austria. She married Maximilian of Saxony in 1792 and died at thirty-three. Of her children, Frederick Augustus II, King of Saxony, and John I of Saxony reigned, and the eldest, Amalie, wrote much-performed comedies."
+   ]
+  ]
+ },
+ "FEDAUG2SAJ": {
+  "name": "Frederick Augustus II, King of Saxony",
+  "role": "King of Saxony",
+  "aliases": [
+   "Friedrich August II., König von Sachsen"
+  ],
+  "resumen": "Rey botánico, popular hasta que la revolución de 1849 lo enfrentó con Dresde. Murió de la coz de un caballo en el Tirol.",
+  "summary": "A botanist king, popular until the revolution of 1849 set him against Dresden. He died from a horse’s kick in the Tyrol.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Saxony, dukes, electors, kings",
+    "url": "https://fmg.ac/Projects/MedLands/SAXONY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Un reformador",
+    "A reformer",
+    "Hijo de Maximiliano de Sajonia y de Carolina de Parma. Entró en el gobierno en 1830 como corregente de su tío Antonio de Sajonia y apoyó la constitución y la libertad de los campesinos. En su tiempo se terminó el ferrocarril de Leipzig a Dresde, primero de larga distancia de Alemania. Estudió las plantas alpinas y viajaba para recogerlas.",
+    "A son of Maximilian of Saxony and Caroline of Parma. He entered government in 1830 as co-regent of his uncle Anthony of Saxony and supported the constitution and the freeing of the peasants. The Leipzig to Dresden railway, Germany’s first long-distance line, was finished in his time. He studied Alpine plants and travelled to collect them."
+   ],
+   [
+    "Las barricadas de mayo",
+    "The May barricades",
+    "En 1849 rechazó la constitución imperial de Fráncfort y disolvió el parlamento. Dresde se levantó, con Richard Wagner y Mijaíl Bakunin entre los rebeldes. El rey huyó a Königstein y volvió con ayuda prusiana. El 9 de agosto de 1854 cayó de su coche en Brennbüchel y un caballo lo golpeó en la cabeza. Sin hijos, le sucedió su hermano Juan I de Sajonia.",
+    "In 1849 he rejected the Frankfurt imperial constitution and dissolved parliament. Dresden rose, with Richard Wagner and Mikhail Bakunin among the rebels. The king fled to Königstein and returned with Prussian help. On 9 August 1854 he fell from his carriage at Brennbüchel and a horse struck him on the head. Childless, he was succeeded by his brother John I of Saxony."
+   ]
+  ]
+ },
+ "MARIANABAVSAJ": {
+  "name": "Maria Anna of Bavaria, Queen of Saxony",
+  "role": "Queen of Saxony",
+  "aliases": [
+   "Maria Anna Leopoldine von Bayern"
+  ],
+  "resumen": "Hija de Maximiliano I José de Baviera y reina de Sajonia, gemela de la madre del emperador Francisco José.",
+  "summary": "A daughter of Maximilian I Joseph of Bavaria and queen of Saxony, the twin of Emperor Francis Joseph’s mother.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Saxony, dukes, electors, kings",
+    "url": "https://fmg.ac/Projects/MedLands/SAXONY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Las hermanas de Baviera",
+    "The Bavarian sisters",
+    "Hija de Maximiliano IV José de Baviera, primer rey de su país, y de Carolina de Baden. Era gemela de Sofía, madre de Francisco José de Austria. Se casó en 1833 con Federico Augusto II, rey de Sajonia, y se dedicó a la beneficencia. Viuda desde 1854, murió el 13 de septiembre de 1877.",
+    "A daughter of Maximilian IV Joseph of Bavaria, the first king of his country, and Caroline of Baden. She was the twin of Sophie, mother of Francis Joseph of Austria. She married Frederick Augustus II, King of Saxony, in 1833 and devoted herself to charity. A widow from 1854, she died on 13 September 1877."
+   ]
+  ]
+ },
+ "JUAN1SAJ": {
+  "name": "John I of Saxony",
+  "role": "King of Saxony and translator of Dante",
+  "aliases": [
+   "Johann von Sachsen",
+   "Filaletes"
+  ],
+  "resumen": "Rey de Sajonia y uno de los grandes especialistas en Dante de su siglo. Salvó el reino después de perder la guerra de 1866.",
+  "summary": "King of Saxony and one of the great Dante scholars of his century. He saved the kingdom after losing the war of 1866.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Saxony, dukes, electors, kings",
+    "url": "https://fmg.ac/Projects/MedLands/SAXONY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Filaletes",
+    "Philalethes",
+    "Hijo de Maximiliano de Sajonia y de Carolina de Parma. Con el seudónimo griego de Filaletes, amigo de la verdad, publicó entre 1828 y 1849 una traducción alemana en verso libre de la Divina comedia, con un comentario erudito. Reunía a los especialistas de Dresde para discutir cada canto.",
+    "A son of Maximilian of Saxony and Caroline of Parma. Under the Greek pen name Philalethes, friend of truth, he published between 1828 and 1849 a German blank-verse translation of the Divine Comedy with a learned commentary. He gathered the specialists of Dresden to discuss each canto."
+   ],
+   [
+    "Entre Austria y Prusia",
+    "Between Austria and Prussia",
+    "Heredó en 1854 a su hermano Federico Augusto II, rey de Sajonia. Con su ministro Beust buscó una tercera Alemania entre Viena y Berlín, y en 1866 luchó junto a Austria. Prusia quiso anexionar el país y Austria lo impidió. Su hijo Alberto I de Sajonia le sucedió en 1873.",
+    "In 1854 he inherited from his brother Frederick Augustus II, King of Saxony. With his minister Beust he sought a third Germany between Vienna and Berlin, and in 1866 he fought beside Austria. Prussia wanted to annex the country and Austria prevented it. His son Albert I of Saxony succeeded him in 1873."
+   ]
+  ]
+ },
+ "AMALIABAVSAJ": {
+  "name": "Amalie Auguste of Bavaria",
+  "role": "Queen of Saxony",
+  "aliases": [
+   "Amalie Auguste von Bayern"
+  ],
+  "resumen": "Reina de Sajonia y madre de los reyes Alberto y Jorge.",
+  "summary": "Queen of Saxony and mother of Kings Albert and George.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Saxony, dukes, electors, kings",
+    "url": "https://fmg.ac/Projects/MedLands/SAXONY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Dos hermanas en Dresde",
+    "Two sisters in Dresden",
+    "Hija de Maximiliano IV José de Baviera y de Carolina de Baden, y gemela de Isabel, reina de Prusia. Se casó en 1822 con Juan I de Sajonia. María Ana de Baviera, reina de Sajonia, era su hermana y su cuñada. Fue madre de Alberto I de Sajonia y murió en noviembre de 1877, dos meses después que María Ana.",
+    "A daughter of Maximilian IV Joseph of Bavaria and Caroline of Baden, and the twin of Elisabeth, queen of Prussia. She married John I of Saxony in 1822. Maria Anna of Bavaria, Queen of Saxony, was her sister and her sister-in-law. She was the mother of Albert I of Saxony and died in November 1877, two months after Maria Anna."
+   ]
+  ]
+ },
+ "ALBERTO1SAJ": {
+  "name": "Albert I of Saxony",
+  "role": "King of Saxony and field marshal",
+  "aliases": [
+   "Albert von Sachsen"
+  ],
+  "resumen": "Rey de Sajonia que antes fue general. Mandó un ejército alemán en Sedán y en el sitio de París.",
+  "summary": "A king of Saxony who had first been a general. He commanded a German army at Sedan and at the siege of Paris.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Saxony, dukes, electors, kings",
+    "url": "https://fmg.ac/Projects/MedLands/SAXONY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El príncipe soldado",
+    "The soldier prince",
+    "Hijo de Juan I de Sajonia y de Amalia Augusta de Baviera. En 1866 mandó a los sajones contra Prusia y combatió en Königgrätz. Cuatro años después dirigió para los prusianos el ejército del Mosa, decisivo en Sedán. Fue nombrado mariscal de campo.",
+    "A son of John I of Saxony and Amalie Auguste of Bavaria. In 1866 he commanded the Saxons against Prussia and fought at Königgrätz. Four years later he led the Army of the Meuse for the Prussians, decisive at Sedan. He was made a field marshal."
+   ],
+   [
+    "Un reinado industrial",
+    "An industrial reign",
+    "Reinó desde 1873 en uno de los estados más industriales de Alemania. En 1896 el parlamento cambió la ley electoral para frenar a los socialistas. Se casó con Carola de Vasa y no tuvo hijos. Murió el 19 de junio de 1902 y le sucedió su hermano Jorge.",
+    "He reigned from 1873 in one of the most industrial states of Germany. In 1896 parliament changed the electoral law to hold back the socialists. He married Carola of Vasa and had no children. He died on 19 June 1902 and was succeeded by his brother George."
+   ]
+  ]
+ },
+ "CAROLAVASA": {
+  "name": "Carola of Vasa",
+  "role": "Queen of Saxony",
+  "aliases": [
+   "Carola von Wasa-Holstein-Gottorp"
+  ],
+  "resumen": "Nieta del destronado Gustavo IV de Suecia y reina de Sajonia. Fundó hospitales y escuelas de enfermeras.",
+  "summary": "A granddaughter of the dethroned Gustav IV of Sweden and queen of Saxony. She founded hospitals and nursing schools.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Saxony, dukes, electors, kings",
+    "url": "https://fmg.ac/Projects/MedLands/SAXONY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Una princesa en el exilio",
+    "A princess in exile",
+    "Hija del príncipe Gustavo, heredero sueco destronado, y de Luisa de Baden. Se casó en 1853 con Alberto I de Sajonia. Fundó la asociación Albertverein, que formó enfermeras y las envió a la guerra de 1870. Murió en diciembre de 1907.",
+    "A daughter of Prince Gustav, the dethroned Swedish heir, and Louise of Baden. She married Albert I of Saxony in 1853. She founded the Albertverein, which trained nurses and sent them to the war of 1870. She died in December 1907."
+   ]
+  ]
+ },
+ "MARIAJOSEFASAJESP": {
+  "name": "Maria Josepha Amalia of Saxony",
+  "role": "Queen of Spain",
+  "aliases": [
+   "Maria Josepha Amalia von Sachsen"
+  ],
+  "resumen": "Tercera esposa de Fernando VII de España. Llegó al trono a los quince años, escribió versos piadosos y murió sin hijos.",
+  "summary": "The third wife of Ferdinand VII of Spain. She came to the throne at fifteen, wrote devout verse and died childless.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Saxony, dukes, electors, kings",
+    "url": "https://fmg.ac/Projects/MedLands/SAXONY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Una reina de quince años",
+    "A queen of fifteen",
+    "Hija de Maximiliano de Sajonia y de Carolina de Parma. Huérfana de madre desde los tres meses, se educó en un convento. En octubre de 1819 se casó en Madrid con Fernando VII de España, diecinueve años mayor y viudo dos veces.",
+    "A daughter of Maximilian of Saxony and Caroline of Parma. Motherless from the age of three months, she was educated in a convent. In October 1819 she married Ferdinand VII of Spain in Madrid; he was nineteen years older and twice a widower."
+   ],
+   [
+    "Sin heredero",
+    "Without an heir",
+    "Vivió con el rey el Trienio Liberal y el traslado forzoso a Cádiz en 1823. La falta de hijos mantenía como heredero al infante don Carlos. Murió en Aranjuez el 17 de mayo de 1829. Fernando se casó antes de terminar el año con María Cristina de las Dos Sicilias, y de esa boda salió la cuestión sucesoria de las guerras carlistas.",
+    "With the king she lived through the Liberal Triennium and the forced move to Cádiz in 1823. The lack of children kept the infante Don Carlos as heir. She died at Aranjuez on 17 May 1829. Before the year was out Ferdinand married Maria Christina of the Two Sicilies, and from that marriage came the succession question behind the Carlist wars."
+   ]
+  ]
+ },
+ "ISABELSIMMERN": {
+  "name": "Elisabeth of the Palatinate-Simmern",
+  "role": "Duchess of Saxony",
+  "aliases": [
+   "Elisabeth von der Pfalz",
+   "Elisabeth von Simmern"
+  ],
+  "resumen": "Duquesa de Sajonia que acompañó a su marido en el cautiverio durante más de veinte años.",
+  "summary": "A duchess of Saxony who shared her husband’s captivity for more than twenty years.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Prisionera por voluntad propia",
+    "A prisoner by choice",
+    "Hija de Federico III del Palatinado. Se casó en 1558 con Juan Federico II de Sajonia. En 1567 Gotha cayó y el emperador encarceló a su marido de por vida; ella pidió compartir la prisión y vivió con él en Wiener Neustadt desde 1572 hasta su muerte. Juan Casimiro de Sajonia-Coburgo y Juan Ernesto de Sajonia-Eisenach fueron sus hijos.",
+    "A daughter of Frederick III of the Palatinate. She married John Frederick II of Saxony in 1558. In 1567 Gotha fell and the emperor imprisoned her husband for life; she asked to share his prison and lived with him at Wiener Neustadt from 1572 until her death. John Casimir of Saxe-Coburg and John Ernest of Saxe-Eisenach were her sons."
+   ]
+  ]
+ },
+ "DOROTEASUSANA": {
+  "name": "Dorothea Susanna of the Palatinate-Simmern",
+  "role": "Duchess of Saxe-Weimar",
+  "aliases": [
+   "Dorothea Susanna von Simmern"
+  ],
+  "resumen": "Duquesa de Sajonia-Weimar. Hija de un príncipe calvinista, defendió el luteranismo estricto de su marido incluso después de enviudar.",
+  "summary": "Duchess of Saxe-Weimar. The daughter of a Calvinist prince, she defended her husband’s strict Lutheranism even after his death.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Una viuda combativa",
+    "A combative widow",
+    "Hija de Federico III del Palatinado. Se casó en 1560 con Juan Guillermo de Sajonia-Weimar. Viuda en 1573, el elector Augusto tomó la tutela de sus hijos y expulsó a sus predicadores, y ella protestó por escrito. Federico Guillermo I de Sajonia-Weimar y Juan II de Sajonia-Weimar fueron sus hijos.",
+    "A daughter of Frederick III of the Palatinate. She married John William of Saxe-Weimar in 1560. When she was widowed in 1573 the elector Augustus took the guardianship of her sons and expelled her preachers, and she protested in writing. Frederick William I of Saxony-Weimar and John II of Saxe-Weimar were her sons."
+   ]
+  ]
+ },
+ "DOROTEAMARIAANH": {
+  "name": "Dorothea Maria of Anhalt",
+  "role": "Duchess of Saxe-Weimar",
+  "aliases": [
+   "Dorothea Maria von Anhalt"
+  ],
+  "resumen": "Madre de una larga serie de hijos y antepasada de todas las casas ducales de Turingia. Apoyó la reforma de la escuela de Ratke.",
+  "summary": "The mother of a long line of sons and the ancestress of all the ducal houses of Thuringia. She supported Ratke’s school reform.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La escuela en alemán",
+    "School in German",
+    "Hija del príncipe Joaquín Ernesto de Anhalt. Se casó en 1593 con Juan II de Sajonia-Weimar. Viuda desde 1605, apoyó al pedagogo Wolfgang Ratke, que enseñaba en alemán antes que en latín. Guillermo IV de Sajonia-Weimar, Ernesto I de Sajonia-Gotha y el general Bernardo fueron hijos suyos. Murió en julio de 1617; con motivo de su entierro se fundó la Sociedad Fructífera, primera academia de la lengua alemana.",
+    "A daughter of Prince Joachim Ernest of Anhalt. She married John II of Saxe-Weimar in 1593. A widow from 1605, she supported the teacher Wolfgang Ratke, who taught in German before Latin. William IV of Saxony-Weimar, Ernest I of Saxe-Gotha and the general Bernard were her sons. She died in July 1617; the Fruitbearing Society, the first academy of the German language, was founded on the occasion of her funeral."
+   ]
+  ]
+ },
+ "LEONORDOROTEAANH": {
+  "name": "Eleonore Dorothea of Anhalt-Dessau",
+  "role": "Duchess of Saxe-Weimar",
+  "aliases": [
+   "Eleonore Dorothea von Anhalt-Dessau"
+  ],
+  "resumen": "Duquesa de Sajonia-Weimar durante la guerra de los Treinta Años y madre de las ramas de Weimar, Eisenach y Jena.",
+  "summary": "Duchess of Saxe-Weimar during the Thirty Years’ War and mother of the Weimar, Eisenach and Jena branches.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Cuatro hijos, cuatro cortes",
+    "Four sons, four courts",
+    "Hija del príncipe Juan Jorge I de Anhalt-Dessau. Se casó en 1625 con Guillermo IV de Sajonia-Weimar. Sus cuatro hijos adultos se repartieron las tierras del padre en 1662: Juan Ernesto II de Sajonia-Weimar, Adolfo Guillermo de Sajonia-Eisenach, Juan Jorge I de Sajonia-Eisenach y Bernardo, que recibió Jena. Murió el 26 de diciembre de 1664.",
+    "A daughter of Prince John George I of Anhalt-Dessau. She married William IV of Saxony-Weimar in 1625. Her four adult sons divided their father’s lands in 1662: John Ernest II of Saxe-Weimar, Adolf William of Saxe-Eisenach, John George I of Saxe-Eisenach and Bernard, who received Jena. She died on 26 December 1664."
+   ]
+  ]
+ },
+ "ISABELSOFIAALT": {
+  "name": "Elisabeth Sophie of Saxe-Altenburg",
+  "role": "Duchess of Saxe-Gotha",
+  "aliases": [
+   "Elisabeth Sophie von Sachsen-Altenburg"
+  ],
+  "resumen": "Heredera de Altenburgo y madre de los siete duques que dividieron Gotha en 1680.",
+  "summary": "The heiress of Altenburg and the mother of the seven dukes who divided Gotha in 1680.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La herencia de Altenburgo",
+    "The Altenburg inheritance",
+    "Hija única del duque Juan Felipe de Sajonia-Altenburgo. Se casó en 1636 con Ernesto I de Sajonia-Gotha. Cuando la rama de Altenburgo se extinguió, en 1672, sus derechos ayudaron a que Gotha recibiera la mayor parte del ducado. Federico I de Sajonia-Gotha, Bernardo I de Sajonia-Meiningen y Ernesto de Sajonia-Hildburghausen fueron tres de sus hijos.",
+    "The only child of Duke John Philip of Saxe-Altenburg. She married Ernest I of Saxe-Gotha in 1636. When the Altenburg branch died out in 1672, her rights helped Gotha receive most of the duchy. Frederick I of Saxe-Gotha, Bernard I of Saxe-Meiningen and Ernest of Saxe-Hildburghausen were three of her sons."
+   ]
+  ]
+ },
+ "JUANERN2WEIM": {
+  "name": "John Ernest II of Saxe-Weimar",
+  "role": "Duke of Saxe-Weimar",
+  "aliases": [
+   "Johann Ernst II. von Sachsen-Weimar"
+  ],
+  "resumen": "Duque de Sajonia-Weimar. Con él y sus hermanos la herencia volvió a dividirse.",
+  "summary": "Duke of Saxe-Weimar. With him and his brothers the inheritance was divided again.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Un reparto más",
+    "One more division",
+    "Hijo de Guillermo IV de Sajonia-Weimar y de Leonor Dorotea de Anhalt-Dessau. Heredó en 1662 y el 25 de julio de 1672 acordó con sus hermanos el reparto entre Weimar, Eisenach y Jena. Sus hijos Guillermo Ernesto de Sajonia-Weimar y Juan Ernesto III de Sajonia-Weimar gobernaron juntos después de él.",
+    "A son of William IV of Saxony-Weimar and Eleonore Dorothea of Anhalt-Dessau. He inherited in 1662 and on 25 July 1672 agreed with his brothers the division between Weimar, Eisenach and Jena. His sons William Ernest of Saxe-Weimar and John Ernest III of Saxe-Weimar ruled together after him."
+   ]
+  ]
+ },
+ "GUIERNWEIM": {
+  "name": "William Ernest of Saxe-Weimar",
+  "role": "Duke of Saxe-Weimar",
+  "aliases": [
+   "Wilhelm Ernst von Sachsen-Weimar"
+  ],
+  "resumen": "Duque piadoso y severo que contrató a Johann Sebastian Bach y lo encarceló cuando quiso marcharse.",
+  "summary": "A devout and stern duke who hired Johann Sebastian Bach and imprisoned him when he wanted to leave.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El patrón de Bach",
+    "Bach’s employer",
+    "Hijo de Juan Ernesto II de Sajonia-Weimar. En 1708 tomó a Bach como organista de la corte, y en Weimar nació buena parte de su obra para órgano. En 1717 Bach pidió irse a Köthen con tanta insistencia que el duque lo tuvo preso cuatro semanas.",
+    "A son of John Ernest II of Saxe-Weimar. In 1708 he took Bach on as court organist, and much of his organ music was written in Weimar. In 1717 Bach asked so insistently to leave for Köthen that the duke kept him in prison for four weeks."
+   ],
+   [
+    "Libros y sermones",
+    "Books and sermons",
+    "Fundó en 1691 la biblioteca ducal y abrió un instituto y un orfanato. No tuvo hijos. Le sucedió su sobrino Ernesto Augusto I de Sajonia-Weimar, con quien llevaba años enfrentado.",
+    "He founded the ducal library in 1691 and opened a grammar school and an orphanage. He had no children. He was succeeded by his nephew Ernest Augustus I of Saxe-Weimar, with whom he had quarrelled for years."
+   ]
+  ]
+ },
+ "JUANERN3WEIM": {
+  "name": "John Ernest III of Saxe-Weimar",
+  "role": "Co-ruling duke of Saxe-Weimar",
+  "aliases": [
+   "Johann Ernst III. von Sachsen-Weimar"
+  ],
+  "resumen": "Corregente de Sajonia-Weimar. En 1703 dio a Bach un primer empleo como músico de su corte.",
+  "summary": "Co-ruler of Saxe-Weimar. In 1703 he gave Bach an early post as a musician at his court.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "A la sombra del hermano",
+    "In his brother’s shadow",
+    "Hijo de Juan Ernesto II de Sajonia-Weimar. Heredó en 1683 con Guillermo Ernesto de Sajonia-Weimar, que apenas le dejó intervenir. Se casó dos veces. De la primera esposa nació Ernesto Augusto I de Sajonia-Weimar; de la segunda, el príncipe Juan Ernesto, compositor muerto a los dieciocho años, de quien Bach transcribió varios conciertos.",
+    "A son of John Ernest II of Saxe-Weimar. In 1683 he inherited with William Ernest of Saxe-Weimar, who hardly let him take part. He married twice. His first wife was the mother of Ernest Augustus I of Saxe-Weimar; his second, of Prince John Ernest, a composer who died at eighteen and several of whose concertos Bach transcribed."
+   ]
+  ]
+ },
+ "ERNAUG1WEIM": {
+  "name": "Ernest Augustus I of Saxe-Weimar",
+  "role": "Duke of Saxe-Weimar and Eisenach",
+  "aliases": [
+   "Ernst August I. von Sachsen-Weimar-Eisenach"
+  ],
+  "resumen": "Duque que reunió Weimar y Eisenach y se arruinó con palacios, cacerías y un ejército demasiado grande.",
+  "summary": "A duke who united Weimar and Eisenach and ruined himself with palaces, hunts and too large an army.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Castillos y soldados",
+    "Castles and soldiers",
+    "Hijo de Juan Ernesto III de Sajonia-Weimar. Heredó en 1707, pero solo mandó desde la muerte de su tío Guillermo Ernesto de Sajonia-Weimar. Construyó el palacio de Belvedere y mantuvo regimientos que el país no podía pagar.",
+    "A son of John Ernest III of Saxe-Weimar. He inherited in 1707 but only ruled in his own right from the death of his uncle William Ernest of Saxe-Weimar. He built the palace of Belvedere and kept regiments that the country could not pay for."
+   ],
+   [
+    "Un solo ducado",
+    "A single duchy",
+    "En 1741 heredó Eisenach de Guillermo Enrique de Sajonia-Eisenach; antes había establecido la primogenitura, que acabó con los repartos. Se casó en segundas nupcias con Sofía Carlota de Brandeburgo-Bayreuth. Le sucedió su hijo Ernesto Augusto II de Sajonia-Weimar-Eisenach, de diez años.",
+    "In 1741 he inherited Eisenach from William Henry of Saxe-Eisenach; he had already established primogeniture, which put an end to the divisions. His second wife was Sophie Charlotte of Brandenburg-Bayreuth. He was succeeded by his son Ernest Augustus II of Saxe-Weimar-Eisenach, aged ten."
+   ]
+  ]
+ },
+ "SOFIACARLOTABAY": {
+  "name": "Sophie Charlotte of Brandenburg-Bayreuth",
+  "role": "Duchess of Saxe-Weimar",
+  "aliases": [
+   "Sophie Charlotte Albertine von Brandenburg-Bayreuth"
+  ],
+  "resumen": "Segunda esposa de Ernesto Augusto I de Sajonia-Weimar y madre del heredero que salvó la dinastía.",
+  "summary": "The second wife of Ernest Augustus I of Saxe-Weimar and the mother of the heir who saved the dynasty.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El heredero que faltaba",
+    "The missing heir",
+    "Hija del margrave Jorge Federico Carlos de Bayreuth y cuñada de Guillermina de Prusia. Se casó en 1734 con Ernesto Augusto I de Sajonia-Weimar, veinticinco años mayor y viudo sin hijos varones vivos. Ernesto Augusto II de Sajonia-Weimar-Eisenach fue el único hijo varón que creció. Murió el 2 de marzo de 1747.",
+    "A daughter of Margrave George Frederick Charles of Bayreuth and a sister-in-law of Wilhelmine of Prussia. In 1734 she married Ernest Augustus I of Saxe-Weimar, twenty-five years her elder and a widower with no living sons. Ernest Augustus II of Saxe-Weimar-Eisenach was the only son who grew up. She died on 2 March 1747."
+   ]
+  ]
+ },
+ "ERNAUG2WEIM": {
+  "name": "Ernest Augustus II of Saxe-Weimar-Eisenach",
+  "role": "Duke of Saxe-Weimar-Eisenach",
+  "aliases": [
+   "Ernst August II. Konstantin",
+   "Ernesto Augusto Constantino"
+  ],
+  "resumen": "Duque enfermizo que murió a los veinte años. Su breve matrimonio con Ana Amalia dejó al futuro protector de Goethe.",
+  "summary": "A sickly duke who died at twenty. His brief marriage to Anna Amalia left the future patron of Goethe.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Tres años de gobierno",
+    "Three years of government",
+    "Hijo de Ernesto Augusto I de Sajonia-Weimar y de Sofía Carlota de Brandeburgo-Bayreuth. Creció en Gotha con sus tutores. En 1756 se casó con Ana Amalia de Brunswick. Carlos Augusto de Sajonia-Weimar-Eisenach tenía ocho meses cuando murió su padre.",
+    "A son of Ernest Augustus I of Saxe-Weimar and Sophie Charlotte of Brandenburg-Bayreuth. He grew up in Gotha with his guardians. In 1756 he married Anna Amalia of Brunswick. Charles Augustus of Saxe-Weimar-Eisenach was eight months old when his father died."
+   ]
+  ]
+ },
+ "ANAAMALIAWEIM": {
+  "name": "Anna Amalia of Brunswick",
+  "role": "Duchess and regent of Saxe-Weimar-Eisenach, composer",
+  "aliases": [
+   "Anna Amalia von Braunschweig-Wolfenbüttel",
+   "Ana Amalia de Sajonia-Weimar"
+  ],
+  "resumen": "Regente de Weimar desde los diecinueve años y compositora. La corte de escritores que reunió preparó el clasicismo alemán.",
+  "summary": "Regent of Weimar from the age of nineteen and a composer. The court of writers she gathered prepared German classicism.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Regente a los diecinueve",
+    "Regent at nineteen",
+    "Hija de Carlos I de Brunswick-Wolfenbüttel y de Filipina Carlota de Prusia; era sobrina de Federico el Grande. Se casó en 1756 con Ernesto Augusto II de Sajonia-Weimar-Eisenach y enviudó dos años después. Gobernó desde la guerra de los Siete Años y saneó la hacienda.",
+    "A daughter of Charles I, Duke of Brunswick-Wolfenbüttel, and Philippine Charlotte of Prussia; she was a niece of Frederick the Great. In 1756 she married Ernest Augustus II of Saxe-Weimar-Eisenach and was widowed two years later. She governed from the Seven Years’ War on and put the finances in order."
+   ],
+   [
+    "La corte de las musas",
+    "The court of the muses",
+    "En 1766 trasladó la biblioteca ducal al Palacio Verde, que hoy lleva su nombre. En 1772 llamó a Wieland para educar a Carlos Augusto de Sajonia-Weimar-Eisenach, que en 1775 trajo a Goethe. Compuso la música de Erwin und Elmire, de Goethe, y viajó dos años por Italia. Murió el 10 de abril de 1807, seis meses después de la batalla de Jena.",
+    "In 1766 she moved the ducal library to the Green Palace, which now bears her name. In 1772 she called Wieland to educate Charles Augustus of Saxe-Weimar-Eisenach, who in 1775 brought Goethe. She composed the music for Goethe’s Erwin und Elmire and travelled in Italy for two years. She died on 10 April 1807, six months after the battle of Jena."
+   ]
+  ]
+ },
+ "LUISAHESSEWEIM": {
+  "name": "Louise of Hesse-Darmstadt",
+  "role": "Grand duchess of Saxe-Weimar-Eisenach",
+  "aliases": [
+   "Luise Auguste von Hessen-Darmstadt"
+  ],
+  "resumen": "Primera gran duquesa de Weimar. En octubre de 1806 se quedó en el palacio y se enfrentó a Napoleón.",
+  "summary": "The first grand duchess of Weimar. In October 1806 she stayed in the palace and faced Napoleon.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Después de Jena",
+    "After Jena",
+    "Hija de Luis IX de Hesse-Darmstadt. Se casó en 1775 con Carlos Augusto de Sajonia-Weimar-Eisenach. Tras la batalla de Jena, con su marido en el ejército prusiano, recibió sola a Napoleón y le pidió que cesara el saqueo de la ciudad. Él la admiró por ello y el ducado se mantuvo. Fue madre de Carlos Federico de Sajonia-Weimar-Eisenach.",
+    "A daughter of Louis IX of Hesse-Darmstadt. She married Charles Augustus of Saxe-Weimar-Eisenach in 1775. After the battle of Jena, with her husband in the Prussian army, she received Napoleon alone and asked him to stop the looting of the town. He admired her for it and the duchy survived. She was the mother of Charles Frederick of Saxe-Weimar-Eisenach."
+   ]
+  ]
+ },
+ "CARFEDWEIM": {
+  "name": "Charles Frederick of Saxe-Weimar-Eisenach",
+  "role": "Grand duke of Saxe-Weimar-Eisenach",
+  "aliases": [
+   "Karl Friedrich von Sachsen-Weimar-Eisenach"
+  ],
+  "resumen": "Gran duque de Weimar tras la muerte de Carlos Augusto. En su tiempo murió Goethe y llegó Franz Liszt.",
+  "summary": "Grand duke of Weimar after the death of Charles Augustus. Goethe died and Franz Liszt arrived in his time.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Después de Goethe",
+    "After Goethe",
+    "Hijo de Carlos Augusto de Sajonia-Weimar-Eisenach y de Luisa de Hesse-Darmstadt. Se casó en 1804 con María Pávlovna de Rusia, cuya fortuna sostuvo la corte. En 1848 aceptó un ministerio liberal. Su hija Augusta se casó con Guillermo I de Prusia y fue la primera emperatriz alemana. Le sucedió su hijo Carlos Alejandro de Sajonia-Weimar-Eisenach.",
+    "A son of Charles Augustus of Saxe-Weimar-Eisenach and Louise of Hesse-Darmstadt. He married Maria Pavlovna of Russia in 1804, and her fortune sustained the court. In 1848 he accepted a liberal ministry. His daughter Augusta married William I of Prussia and was the first German empress. His son Charles Alexander of Saxe-Weimar-Eisenach succeeded him."
+   ]
+  ]
+ },
+ "MARIAPAVLOVNA": {
+  "name": "Maria Pavlovna of Russia",
+  "role": "Grand duchess of Saxe-Weimar-Eisenach",
+  "aliases": [
+   "Maria Pawlowna",
+   "Мария Павловна"
+  ],
+  "resumen": "Hija del zar Pablo I que hizo de Weimar una capital de la música. Schiller escribió una obra para su llegada.",
+  "summary": "A daughter of Tsar Paul I who made Weimar a capital of music. Schiller wrote a play for her arrival.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La gran duquesa de las artes",
+    "The grand duchess of the arts",
+    "Hija de Pablo I de Rusia y de Sofía Dorotea de Wurtemberg. Llegó a Weimar en noviembre de 1804, casada con Carlos Federico de Sajonia-Weimar-Eisenach, y Schiller escribió El homenaje de las artes para recibirla. Fundó escuelas de oficios, cajas de ahorro y una red de ayuda a los pobres. Encargó en el palacio las salas en memoria de los poetas y apoyó la llegada de Franz Liszt. Murió el 23 de junio de 1859.",
+    "A daughter of Paul I of Russia and Sophie Dorothea of Württemberg. She reached Weimar in November 1804, married to Charles Frederick of Saxe-Weimar-Eisenach, and Schiller wrote The Homage of the Arts to welcome her. She founded trade schools, savings banks and a network of poor relief. She commissioned the palace rooms in memory of the poets and supported the arrival of Franz Liszt. She died on 23 June 1859."
+   ]
+  ]
+ },
+ "CARALEXWEIM": {
+  "name": "Charles Alexander of Saxe-Weimar-Eisenach",
+  "role": "Grand duke of Saxe-Weimar-Eisenach",
+  "aliases": [
+   "Karl Alexander von Sachsen-Weimar-Eisenach"
+  ],
+  "resumen": "Gran duque que restauró el Wartburg y cuidó la herencia de Goethe y Schiller.",
+  "summary": "A grand duke who restored the Wartburg and looked after the legacy of Goethe and Schiller.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La edad de plata",
+    "The silver age",
+    "Hijo de Carlos Federico de Sajonia-Weimar-Eisenach y de María Pávlovna de Rusia. Se casó en 1842 con Sofía de los Países Bajos, que fundó el archivo de Goethe. Protegió a Liszt, que en 1850 estrenó en Weimar Lohengrin, de Wagner, y creó en 1860 la escuela de arte de la que saldría la Bauhaus.",
+    "A son of Charles Frederick of Saxe-Weimar-Eisenach and Maria Pavlovna of Russia. In 1842 he married Sophie of the Netherlands, who founded the Goethe archive. He protected Liszt, who gave the first performance of Wagner’s Lohengrin in Weimar in 1850, and in 1860 created the art school from which the Bauhaus would grow."
+   ],
+   [
+    "El Wartburg",
+    "The Wartburg",
+    "Reconstruyó durante décadas el castillo donde Lutero tradujo el Nuevo Testamento. En 1866 entró en la Confederación de Alemania del Norte. Murió el 5 de enero de 1901 y le sucedió su nieto Guillermo Ernesto, último gran duque.",
+    "For decades he rebuilt the castle where Luther translated the New Testament. In 1866 he joined the North German Confederation. He died on 5 January 1901 and was succeeded by his grandson William Ernest, the last grand duke."
+   ]
+  ]
+ },
+ "ADOLFOGUIEIS": {
+  "name": "Adolf William of Saxe-Eisenach",
+  "role": "Duke of Saxe-Eisenach",
+  "aliases": [
+   "Adolf Wilhelm von Sachsen-Eisenach"
+  ],
+  "resumen": "Duque de Sajonia-Eisenach durante seis años. Sus hijos murieron de niños y el ducado pasó a su hermano.",
+  "summary": "Duke of Saxe-Eisenach for six years. His sons died in childhood and the duchy passed to his brother.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Un ducado breve",
+    "A short-lived duchy",
+    "Hijo de Guillermo IV de Sajonia-Weimar y de Leonor Dorotea de Anhalt-Dessau. Recibió Eisenach en 1662 y se casó al año siguiente con María Isabel de Brunswick-Wolfenbüttel, que después se casó con Alberto III de Sajonia-Coburgo. Su hijo Guillermo Augusto nació ocho días después de su muerte, fue duque desde la cuna y murió en 1671. Entonces heredó Juan Jorge I de Sajonia-Eisenach.",
+    "A son of William IV of Saxony-Weimar and Eleonore Dorothea of Anhalt-Dessau. He received Eisenach in 1662 and the following year married Marie Elisabeth of Brunswick-Wolfenbüttel, who later married Albert III of Saxe-Coburg. His son William Augustus was born eight days after his death, was duke from the cradle and died in 1671. John George I of Saxe-Eisenach then inherited."
+   ]
+  ]
+ },
+ "JUANJORGE1EIS": {
+  "name": "John George I of Saxe-Eisenach",
+  "role": "Duke of Saxe-Eisenach",
+  "aliases": [
+   "Johann Georg I. von Sachsen-Eisenach"
+  ],
+  "resumen": "Duque de Sajonia-Eisenach en la época en que nació allí Johann Sebastian Bach. Murió en una cacería.",
+  "summary": "Duke of Saxe-Eisenach at the time when Johann Sebastian Bach was born there. He died while hunting.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Eisenach en 1685",
+    "Eisenach in 1685",
+    "Hijo de Guillermo IV de Sajonia-Weimar y de Leonor Dorotea de Anhalt-Dessau. Vivió en Marksuhl hasta el reparto de 1672, que le dio Eisenach. El padre de Bach era entonces el músico de la ciudad. Leonor Erdmuthe de Sajonia-Eisenach fue su hija. Le sucedieron sus hijos Juan Jorge II de Sajonia-Eisenach y Juan Guillermo de Sajonia-Eisenach.",
+    "A son of William IV of Saxony-Weimar and Eleonore Dorothea of Anhalt-Dessau. He lived at Marksuhl until the division of 1672, which gave him Eisenach. Bach’s father was then the town musician. Eleonore Erdmuthe of Saxe-Eisenach was his daughter. He was succeeded by his sons John George II of Saxe-Eisenach and John William of Saxe-Eisenach."
+   ]
+  ]
+ },
+ "JUANJORGE2EIS": {
+  "name": "John George II of Saxe-Eisenach",
+  "role": "Duke of Saxe-Eisenach",
+  "aliases": [
+   "Johann Georg II. von Sachsen-Eisenach"
+  ],
+  "resumen": "Duque de Sajonia-Eisenach muerto de viruela a los treinta y tres años.",
+  "summary": "A duke of Saxe-Eisenach who died of smallpox at thirty-three.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Sin herederos",
+    "Without heirs",
+    "Hijo de Juan Jorge I de Sajonia-Eisenach. En su tiempo la rama extinguida de Jena se repartió entre Eisenach y Weimar. Murió el 10 de noviembre de 1698, sin hijos, y heredó Juan Guillermo de Sajonia-Eisenach.",
+    "A son of John George I of Saxe-Eisenach. In his time the lands of the extinct Jena branch were divided between Eisenach and Weimar. He died childless on 10 November 1698 and John William of Saxe-Eisenach inherited."
+   ]
+  ]
+ },
+ "JUANGUIEIS": {
+  "name": "John William of Saxe-Eisenach",
+  "role": "Duke of Saxe-Eisenach",
+  "aliases": [
+   "Johann Wilhelm von Sachsen-Eisenach"
+  ],
+  "resumen": "Duque de Sajonia-Eisenach que contrató a Telemann y promovió manufacturas en un ducado pequeño.",
+  "summary": "A duke of Saxe-Eisenach who hired Telemann and promoted manufactures in a small duchy.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Telemann en Eisenach",
+    "Telemann in Eisenach",
+    "Hijo de Juan Jorge I de Sajonia-Eisenach. Heredó a su hermano Juan Jorge II de Sajonia-Eisenach en 1698. En 1708 Georg Philipp Telemann entró a su servicio y formó la orquesta de la corte. Se casó cuatro veces. Le sucedió su hijo Guillermo Enrique de Sajonia-Eisenach.",
+    "A son of John George I of Saxe-Eisenach. He inherited from his brother John George II of Saxe-Eisenach in 1698. In 1708 Georg Philipp Telemann entered his service and built up the court orchestra. The duke married four times. His son William Henry of Saxe-Eisenach succeeded him."
+   ]
+  ]
+ },
+ "GUIENREIS": {
+  "name": "William Henry of Saxe-Eisenach",
+  "role": "Duke of Saxe-Eisenach",
+  "aliases": [
+   "Wilhelm Heinrich von Sachsen-Eisenach"
+  ],
+  "resumen": "Último duque propio de Sajonia-Eisenach. A su muerte el ducado se unió para siempre a Weimar.",
+  "summary": "The last duke of a separate Saxe-Eisenach. At his death the duchy was joined to Weimar for good.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El fin de una rama",
+    "The end of a branch",
+    "Nació en Oranjewoud, en Frisia, hijo de Juan Guillermo de Sajonia-Eisenach y de una princesa de Nassau. Se casó dos veces y no tuvo hijos. Murió el 26 de julio de 1741 y Ernesto Augusto I de Sajonia-Weimar ocupó la herencia.",
+    "He was born at Oranjewoud, in Friesland, a son of John William of Saxe-Eisenach and a princess of Nassau. He married twice and had no children. He died on 26 July 1741 and Ernest Augustus I of Saxe-Weimar took over the inheritance."
+   ]
+  ]
+ },
+ "FED1GOTHA": {
+  "name": "Frederick I of Saxe-Gotha",
+  "role": "Duke of Saxe-Gotha-Altenburg",
+  "aliases": [
+   "Friedrich I. von Sachsen-Gotha-Altenburg"
+  ],
+  "resumen": "Duque de Sajonia-Gotha que dejó diarios personales, un teatro de corte y la ley que acabó con los repartos en su rama.",
+  "summary": "A duke of Saxe-Gotha who left personal diaries, a court theatre and the law that ended divisions in his branch.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Siete herederos",
+    "Seven heirs",
+    "Hijo de Ernesto I de Sajonia-Gotha y de Isabel Sofía de Sajonia-Altenburgo. En 1680 repartió las tierras con sus seis hermanos y conservó Gotha y Altenburgo. En 1685 implantó la primogenitura. El teatro barroco que abrió en el castillo de Friedenstein todavía funciona.",
+    "A son of Ernest I of Saxe-Gotha and Elisabeth Sophie of Saxe-Altenburg. In 1680 he divided the lands with his six brothers and kept Gotha and Altenburg. In 1685 he introduced primogeniture. The baroque theatre he opened in Friedenstein castle still works."
+   ],
+   [
+    "La familia",
+    "The family",
+    "Se casó con Magdalena Sibila de Sajonia-Weissenfels. Le sucedió su hijo Federico II de Sajonia-Gotha; su hija Dorotea María de Sajonia-Gotha fue duquesa de Meiningen. Murió el 2 de agosto de 1691.",
+    "He married Magdalena Sibylla of Saxe-Weissenfels. His son Frederick II of Saxe-Gotha succeeded him; his daughter Dorothea Maria of Saxe-Gotha was duchess of Meiningen. He died on 2 August 1691."
+   ]
+  ]
+ },
+ "MAGDALENASIBWEIS": {
+  "name": "Magdalena Sibylla of Saxe-Weissenfels",
+  "role": "Duchess of Saxe-Gotha",
+  "aliases": [
+   "Magdalena Sibylla von Sachsen-Weißenfels"
+  ],
+  "resumen": "Nieta del elector Juan Jorge I y duquesa de Sajonia-Gotha.",
+  "summary": "A granddaughter of the elector John George I and duchess of Saxe-Gotha.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "De Halle a Gotha",
+    "From Halle to Gotha",
+    "Hija de Augusto de Sajonia-Weissenfels, administrador de Magdeburgo, que era hijo de Juan Jorge I de Sajonia. Se casó en 1669 con Federico I de Sajonia-Gotha. Fue madre de Federico II de Sajonia-Gotha y de Dorotea María de Sajonia-Gotha. Murió el 7 de enero de 1681.",
+    "A daughter of Augustus of Saxe-Weissenfels, administrator of Magdeburg, who was a son of John George I of Saxony. She married Frederick I of Saxe-Gotha in 1669. She was the mother of Frederick II of Saxe-Gotha and Dorothea Maria of Saxe-Gotha. She died on 7 January 1681."
+   ]
+  ]
+ },
+ "FED2GOTHA": {
+  "name": "Frederick II of Saxe-Gotha",
+  "role": "Duke of Saxe-Gotha-Altenburg",
+  "aliases": [
+   "Friedrich II. von Sachsen-Gotha-Altenburg"
+  ],
+  "resumen": "Duque de Sajonia-Gotha y abuelo de Jorge III de Gran Bretaña.",
+  "summary": "Duke of Saxe-Gotha and grandfather of George III of Great Britain.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Un estado mediano",
+    "A middling state",
+    "Hijo de Federico I de Sajonia-Gotha y de Magdalena Sibila de Sajonia-Weissenfels. Amplió la biblioteca y reunió una gran colección de monedas. Mantuvo un ejército que alquilaba a otras potencias.",
+    "A son of Frederick I of Saxe-Gotha and Magdalena Sibylla of Saxe-Weissenfels. He enlarged the library and gathered a great coin collection. He kept an army that he hired out to other powers."
+   ],
+   [
+    "La boda inglesa",
+    "The English marriage",
+    "Se casó en 1696 con su prima Magdalena Augusta de Anhalt-Zerbst. Le sucedió Federico III de Sajonia-Gotha-Altenburgo. Augusta de Sajonia-Gotha, la menor de sus hijas, se casó con el príncipe de Gales y fue madre de Jorge III.",
+    "In 1696 he married his cousin Magdalena Augusta of Anhalt-Zerbst. Frederick III of Saxe-Gotha-Altenburg succeeded him. Augusta of Saxe-Gotha, the youngest of his daughters, married the Prince of Wales and was the mother of George III."
+   ]
+  ]
+ },
+ "MAGDALENAAUGANH": {
+  "name": "Magdalena Augusta of Anhalt-Zerbst",
+  "role": "Duchess of Saxe-Gotha-Altenburg",
+  "aliases": [
+   "Magdalena Augusta von Anhalt-Zerbst"
+  ],
+  "resumen": "Duquesa de Sajonia-Gotha-Altenburgo y abuela de Jorge III de Gran Bretaña.",
+  "summary": "Duchess of Saxe-Gotha-Altenburg and grandmother of George III of Great Britain.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Una familia extensa",
+    "A large family",
+    "Hija del príncipe Carlos Guillermo de Anhalt-Zerbst. Se casó en 1696 con Federico II de Sajonia-Gotha, y tuvieron casi veinte hijos, entre ellos Federico III de Sajonia-Gotha-Altenburgo y Augusta de Sajonia-Gotha, princesa de Gales. Murió el 11 de octubre de 1740.",
+    "A daughter of Prince Charles William of Anhalt-Zerbst. She married Frederick II of Saxe-Gotha in 1696, and they had almost twenty children, among them Frederick III of Saxe-Gotha-Altenburg and Augusta of Saxe-Gotha, Princess of Wales. She died on 11 October 1740."
+   ]
+  ]
+ },
+ "ALBERTO3COB": {
+  "name": "Albert III of Saxe-Coburg",
+  "role": "Duke of Saxe-Coburg",
+  "aliases": [
+   "Albrecht von Sachsen-Coburg",
+   "Alberto de Sajonia-Coburgo"
+  ],
+  "resumen": "Duque de Sajonia-Coburgo que murió endeudado y sin hijos. Su herencia dividió a la familia durante décadas.",
+  "summary": "A duke of Saxe-Coburg who died in debt and childless. His inheritance divided the family for decades.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El palacio de Ehrenburg",
+    "Ehrenburg palace",
+    "Hijo de Ernesto I de Sajonia-Gotha y de Isabel Sofía de Sajonia-Altenburgo. Hizo de Coburgo una residencia barroca y reconstruyó el palacio de Ehrenburg tras el incendio de 1690. Se casó primero con la viuda de Adolfo Guillermo de Sajonia-Eisenach. Su sucesión no se resolvió hasta 1735, en favor de la rama de Saalfeld.",
+    "A son of Ernest I of Saxe-Gotha and Elisabeth Sophie of Saxe-Altenburg. He made Coburg a baroque residence and rebuilt Ehrenburg palace after the fire of 1690. He first married the widow of Adolf William of Saxe-Eisenach. His succession was not settled until 1735, in favour of the Saalfeld branch."
+   ]
+  ]
+ },
+ "JUANERNSAALF": {
+  "name": "John Ernest of Saxe-Saalfeld",
+  "role": "Duke of Saxe-Saalfeld",
+  "aliases": [
+   "Johann Ernst von Sachsen-Saalfeld",
+   "Juan Ernesto IV de Sajonia-Coburgo-Saalfeld"
+  ],
+  "resumen": "El menor de los siete hermanos de Gotha recibió Saalfeld. De él descienden los reyes de Bélgica y del Reino Unido.",
+  "summary": "The youngest of the seven Gotha brothers received Saalfeld. The kings of Belgium and of the United Kingdom descend from him.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La parte menor",
+    "The smallest share",
+    "Hijo menor de Ernesto I de Sajonia-Gotha y de Isabel Sofía de Sajonia-Altenburgo. En el reparto de 1680 le tocó Saalfeld. Se casó dos veces. Cristián Ernesto de Sajonia-Coburgo-Saalfeld nació de la primera esposa y Francisco Josías de Sajonia-Coburgo-Saalfeld, de la segunda. Reclamó Coburgo desde 1699 y murió antes de que sus hijos la obtuvieran.",
+    "The youngest son of Ernest I of Saxe-Gotha and Elisabeth Sophie of Saxe-Altenburg. In the division of 1680 he was given Saalfeld. He married twice. Christian Ernest of Saxe-Coburg-Saalfeld was born of the first wife and Francis Josias, Duke of Saxe-Coburg-Saalfeld, of the second. He claimed Coburg from 1699 and died before his sons obtained it."
+   ]
+  ]
+ },
+ "CRISERNSAALF": {
+  "name": "Christian Ernest of Saxe-Coburg-Saalfeld",
+  "role": "Duke of Saxe-Coburg-Saalfeld",
+  "aliases": [
+   "Christian Ernst von Sachsen-Coburg-Saalfeld"
+  ],
+  "resumen": "Duque de Sajonia-Coburgo-Saalfeld. Su boda con una mujer que no era princesa dejó la herencia a su hermanastro.",
+  "summary": "Duke of Saxe-Coburg-Saalfeld. His marriage to a woman who was not a princess left the inheritance to his half-brother.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Un matrimonio desigual",
+    "An unequal marriage",
+    "Hijo de Juan Ernesto de Sajonia-Saalfeld. Se casó con Cristiana Federica de Koss, noble pero no princesa; por eso Francisco Josías de Sajonia-Coburgo-Saalfeld reclamó la sucesión, y los dos gobernaron juntos desde 1729. En 1735 obtuvieron Coburgo. Murió sin hijos el 4 de septiembre de 1745.",
+    "A son of John Ernest of Saxe-Saalfeld. He married Christiane Friederike of Koss, a noblewoman but not a princess; for that reason Francis Josias, Duke of Saxe-Coburg-Saalfeld, claimed the succession, and the two ruled together from 1729. In 1735 they obtained Coburg. He died childless on 4 September 1745."
+   ]
+  ]
+ },
+ "AUGUSTAREUSS": {
+  "name": "Augusta of Reuss-Ebersdorf",
+  "role": "Duchess of Saxe-Coburg-Saalfeld",
+  "aliases": [
+   "Auguste Reuß zu Ebersdorf"
+  ],
+  "resumen": "Abuela de la reina Victoria y del príncipe Alberto, y madre del primer rey de los belgas.",
+  "summary": "The grandmother of Queen Victoria and Prince Albert, and the mother of the first king of the Belgians.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Tres hijas en San Petersburgo",
+    "Three daughters in St Petersburg",
+    "Hija del conde Enrique XXIV de Reuss-Ebersdorf. Se casó en 1777 con Francisco de Sajonia-Coburgo-Saalfeld. En 1795 llevó a tres hijas a San Petersburgo y Catalina II eligió a Juliana para su nieto Constantino.",
+    "A daughter of Count Henry XXIV of Reuss-Ebersdorf. She married Francis of Saxe-Coburg-Saalfeld in 1777. In 1795 she took three daughters to St Petersburg and Catherine II chose Juliane for her grandson Constantine."
+   ],
+   [
+    "Nietos en los tronos",
+    "Grandchildren on thrones",
+    "Ernesto I de Sajonia-Coburgo y Gotha heredó el ducado, Leopoldo fue rey de los belgas y Victoria se casó con el duque de Kent. Su diario describe la ocupación francesa de Coburgo. Murió el 16 de noviembre de 1831.",
+    "Ernest I of Saxe-Coburg and Gotha inherited the duchy, Leopold was king of the Belgians and Victoria married the Duke of Kent. Her diary describes the French occupation of Coburg. She died on 16 November 1831."
+   ]
+  ]
+ },
+ "LUISAGOTHASCG": {
+  "name": "Louise of Saxe-Gotha-Altenburg",
+  "role": "Duchess of Saxe-Coburg-Saalfeld",
+  "aliases": [
+   "Luise von Sachsen-Gotha-Altenburg"
+  ],
+  "resumen": "Heredera de Gotha y madre del príncipe Alberto. Fue separada de sus hijos cuando el mayor tenía seis años.",
+  "summary": "The heiress of Gotha and the mother of Prince Albert. She was parted from her sons when the elder was six.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Un matrimonio roto",
+    "A broken marriage",
+    "Hija única de Augusto de Sajonia-Gotha-Altenburgo. Se casó en 1817 con Ernesto I de Sajonia-Coburgo y Gotha, dieciséis años mayor e infiel. En 1824 tuvo que dejar Coburgo y no volvió a vivir con sus hijos, Ernesto II de Sajonia-Coburgo y Gotha y Alberto de Sajonia-Coburgo y Gotha. Se divorciaron en 1826 y ella volvió a casarse. Murió en París a los treinta años.",
+    "The only child of Augustus of Saxe-Gotha-Altenburg. In 1817 she married Ernest I of Saxe-Coburg and Gotha, sixteen years her elder and unfaithful. In 1824 she had to leave Coburg and never lived again with her sons, Ernest II of Saxe-Coburg and Gotha and Albert of Saxe-Coburg and Gotha. They divorced in 1826 and she remarried. She died in Paris at thirty."
+   ]
+  ]
+ },
+ "ERNESTO2SCG": {
+  "name": "Ernest II of Saxe-Coburg and Gotha",
+  "role": "Duke of Saxe-Coburg and Gotha",
+  "aliases": [
+   "Ernst II. von Sachsen-Coburg und Gotha"
+  ],
+  "resumen": "Duque liberal y hermano del príncipe Alberto. Dio refugio a los partidarios de la unidad alemana y compuso óperas.",
+  "summary": "A liberal duke and the brother of Prince Albert. He gave refuge to the supporters of German unity and composed operas.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El duque de los liberales",
+    "The liberals’ duke",
+    "Hijo de Ernesto I de Sajonia-Coburgo y Gotha y de Luisa de Sajonia-Gotha-Altenburgo. En 1852 dio una constitución común a los dos ducados. Acogió a la Asociación Nacional Alemana y, en Gotha, la primera fiesta federal de tiradores. En 1866 se puso del lado de Prusia.",
+    "A son of Ernest I of Saxe-Coburg and Gotha and Louise of Saxe-Gotha-Altenburg. In 1852 he gave the two duchies a common constitution. He hosted the German National Association and, in Gotha, the first federal marksmen’s festival. In 1866 he sided with Prussia."
+   ],
+   [
+    "Óperas y herederos",
+    "Operas and heirs",
+    "Compuso varias óperas; Santa Chiara llegó a París en 1855. No tuvo hijos con Alejandrina de Baden y el ducado pasó a Alfredo, hijo de su hermano Alberto de Sajonia-Coburgo y Gotha y de la reina Victoria.",
+    "He composed several operas; Santa Chiara reached Paris in 1855. He had no children with Alexandrine of Baden and the duchy passed to Alfred, the son of his brother Albert of Saxe-Coburg and Gotha and Queen Victoria."
+   ]
+  ]
+ },
+ "ALBERTOCONSORTE": {
+  "name": "Albert of Saxe-Coburg and Gotha",
+  "role": "Prince consort of the United Kingdom",
+  "aliases": [
+   "Alberto, príncipe consorte",
+   "Albert von Sachsen-Coburg und Gotha",
+   "Prince Albert"
+  ],
+  "resumen": "Marido y consejero de la reina Victoria. Organizó la Gran Exposición de 1851 y dio a la monarquía británica un papel por encima de los partidos.",
+  "summary": "The husband and adviser of Queen Victoria. He organised the Great Exhibition of 1851 and gave the British monarchy a role above the parties.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "De Rosenau a Londres",
+    "From Rosenau to London",
+    "Nació en el castillo de Rosenau, junto a Coburgo, hijo de Ernesto I de Sajonia-Coburgo y Gotha y de Luisa de Sajonia-Gotha-Altenburgo. Estudió en Bonn. Se casó el 10 de febrero de 1840 con su prima Victoria, reina desde hacía tres años. El Parlamento le redujo la asignación, y hasta 1857 la reina no lo nombró príncipe consorte.",
+    "He was born at Rosenau castle, near Coburg, a son of Ernest I of Saxe-Coburg and Gotha and Louise of Saxe-Gotha-Altenburg. He studied in Bonn. On 10 February 1840 he married his cousin Victoria, who had been queen for almost three years. Parliament cut his allowance, and the queen did not make him prince consort until 1857."
+   ],
+   [
+    "La Gran Exposición",
+    "The Great Exhibition",
+    "Fue secretario privado de la reina, reformó la casa real y apoyó la abolición de la esclavitud. Presidió la comisión de la Gran Exposición de 1851, cuyas ganancias pagaron los terrenos de los museos de South Kensington. Como canciller de Cambridge amplió los estudios a las ciencias modernas.",
+    "He acted as the queen’s private secretary, reformed the royal household and supported the abolition of slavery. He presided over the commission for the Great Exhibition of 1851, whose profits paid for the land of the South Kensington museums. As chancellor of Cambridge he widened its studies to the modern sciences."
+   ],
+   [
+    "El asunto del Trent",
+    "The Trent affair",
+    "A finales de 1861, ya enfermo, suavizó una nota a los Estados Unidos que pudo haber llevado a la guerra. Murió en Windsor el 14 de diciembre de 1861, a los cuarenta y dos años. Victoria llevó luto por él el resto de su vida. Tuvieron nueve hijos.",
+    "At the end of 1861, already ill, he softened a note to the United States that might have led to war. He died at Windsor on 14 December 1861, aged forty-two. Victoria wore mourning for him for the rest of her life. They had nine children."
+   ]
+  ]
+ },
+ "BERNARDO1MEI": {
+  "name": "Bernard I of Saxe-Meiningen",
+  "role": "Duke of Saxe-Meiningen",
+  "aliases": [
+   "Bernhard I. von Sachsen-Meiningen"
+  ],
+  "resumen": "Fundador de la rama de Sajonia-Meiningen, que gobernó hasta 1918. Construyó el palacio de Elisabethenburg.",
+  "summary": "The founder of the Saxe-Meiningen branch, which ruled until 1918. He built Elisabethenburg palace.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Meiningen, capital",
+    "Meiningen, a capital",
+    "Hijo de Ernesto I de Sajonia-Gotha y de Isabel Sofía de Sajonia-Altenburgo. Recibió Meiningen en el reparto de 1680 y levantó un palacio con el nombre de su segunda esposa, Isabel Leonor de Brunswick-Wolfenbüttel. Dispuso que sus hijos gobernaran juntos, y eso causó cuarenta años de pleitos entre Ernesto Luis I de Sajonia-Meiningen, Federico Guillermo de Sajonia-Meiningen y Antonio Ulrico de Sajonia-Meiningen.",
+    "A son of Ernest I of Saxe-Gotha and Elisabeth Sophie of Saxe-Altenburg. He received Meiningen in the division of 1680 and built a palace named after his second wife, Elisabeth Eleonore of Brunswick-Wolfenbüttel. He ordered his sons to rule together, and that caused forty years of lawsuits between Ernest Louis I of Saxe-Meiningen, Frederick William of Saxe-Meiningen and Anton Ulrich of Saxe-Meiningen."
+   ]
+  ]
+ },
+ "ERNLUIS1MEI": {
+  "name": "Ernest Louis I of Saxe-Meiningen",
+  "role": "Duke of Saxe-Meiningen",
+  "aliases": [
+   "Ernst Ludwig I. von Sachsen-Meiningen"
+  ],
+  "resumen": "Duque de Sajonia-Meiningen, soldado y poeta religioso. Quiso mandar solo pese al testamento de su padre.",
+  "summary": "A duke of Saxe-Meiningen, soldier and religious poet. He wanted to rule alone in spite of his father’s will.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El hermano mayor",
+    "The eldest brother",
+    "Hijo de Bernardo I de Sajonia-Meiningen. Johann Ludwig Bach dirigió su capilla y puso música a textos del duque. Se casó primero con Dorotea María de Sajonia-Gotha. Ernesto Luis II de Sajonia-Meiningen, Carlos Federico de Sajonia-Meiningen y Luisa Dorotea de Sajonia-Meiningen fueron sus hijos.",
+    "A son of Bernard I of Saxe-Meiningen. Johann Ludwig Bach directed his chapel and set the duke’s texts to music. He first married Dorothea Maria of Saxe-Gotha. Ernest Louis II of Saxe-Meiningen, Charles Frederick of Saxe-Meiningen and Luise Dorothea of Saxe-Meiningen were his children."
+   ]
+  ]
+ },
+ "DOROTEAMARIAGOTHA": {
+  "name": "Dorothea Maria of Saxe-Gotha",
+  "role": "Duchess of Saxe-Meiningen",
+  "aliases": [
+   "Dorothea Maria von Sachsen-Gotha-Altenburg"
+  ],
+  "resumen": "Duquesa de Sajonia-Meiningen y madre de Luisa Dorotea, la amiga de Voltaire.",
+  "summary": "Duchess of Saxe-Meiningen and the mother of Luise Dorothea, Voltaire’s friend.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Entre primos",
+    "Between cousins",
+    "Hija de Federico I de Sajonia-Gotha y de Magdalena Sibila de Sajonia-Weissenfels. Se casó en 1704 con su primo Ernesto Luis I de Sajonia-Meiningen. Murió el 18 de abril de 1713, cuando su hija Luisa Dorotea de Sajonia-Meiningen tenía dos años.",
+    "A daughter of Frederick I of Saxe-Gotha and Magdalena Sibylla of Saxe-Weissenfels. She married her cousin Ernest Louis I of Saxe-Meiningen in 1704. She died on 18 April 1713, when her daughter Luise Dorothea of Saxe-Meiningen was two."
+   ]
+  ]
+ },
+ "ERNLUIS2MEI": {
+  "name": "Ernest Louis II of Saxe-Meiningen",
+  "role": "Duke of Saxe-Meiningen",
+  "aliases": [
+   "Ernst Ludwig II. von Sachsen-Meiningen"
+  ],
+  "resumen": "Duque de Sajonia-Meiningen muerto a los diecinueve años, sin haber gobernado por sí mismo.",
+  "summary": "A duke of Saxe-Meiningen who died at nineteen without ruling in his own right.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Un duque tutelado",
+    "A duke under guardianship",
+    "Hijo de Ernesto Luis I de Sajonia-Meiningen y de Dorotea María de Sajonia-Gotha. Heredó a los quince años bajo la tutela de sus tíos Federico Guillermo de Sajonia-Meiningen y Antonio Ulrico de Sajonia-Meiningen. Murió el 24 de febrero de 1729 y le sucedió su hermano Carlos Federico de Sajonia-Meiningen.",
+    "A son of Ernest Louis I of Saxe-Meiningen and Dorothea Maria of Saxe-Gotha. He inherited at fifteen under the guardianship of his uncles Frederick William of Saxe-Meiningen and Anton Ulrich of Saxe-Meiningen. He died on 24 February 1729 and was succeeded by his brother Charles Frederick of Saxe-Meiningen."
+   ]
+  ]
+ },
+ "CARFEDMEI": {
+  "name": "Charles Frederick of Saxe-Meiningen",
+  "role": "Duke of Saxe-Meiningen",
+  "aliases": [
+   "Karl Friedrich von Sachsen-Meiningen"
+  ],
+  "resumen": "Duque de Sajonia-Meiningen, último de la línea del hermano mayor.",
+  "summary": "A duke of Saxe-Meiningen, the last of the eldest brother’s line.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El turno de los tíos",
+    "The uncles’ turn",
+    "Hijo de Ernesto Luis I de Sajonia-Meiningen y de Dorotea María de Sajonia-Gotha. Fue mayor de edad en 1733. Murió el 28 de marzo de 1743 sin hijos. Le sucedieron sus tíos Federico Guillermo de Sajonia-Meiningen y Antonio Ulrico de Sajonia-Meiningen.",
+    "A son of Ernest Louis I of Saxe-Meiningen and Dorothea Maria of Saxe-Gotha. He came of age in 1733. He died childless on 28 March 1743. His uncles Frederick William of Saxe-Meiningen and Anton Ulrich of Saxe-Meiningen succeeded him."
+   ]
+  ]
+ },
+ "FEDGUIMEI": {
+  "name": "Frederick William of Saxe-Meiningen",
+  "role": "Duke of Saxe-Meiningen",
+  "aliases": [
+   "Friedrich Wilhelm von Sachsen-Meiningen"
+  ],
+  "resumen": "Duque de Sajonia-Meiningen ya anciano, tras décadas de tutelas y pleitos.",
+  "summary": "A duke of Saxe-Meiningen in old age, after decades of guardianships and lawsuits.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Tutor y duque",
+    "Guardian and duke",
+    "Hijo de Bernardo I de Sajonia-Meiningen y de su primera esposa. Fue tutor de sus sobrinos y heredó en 1743 junto con Antonio Ulrico de Sajonia-Meiningen, con quien mantuvo pleitos hasta el final. Murió el 10 de marzo de 1746 y su hermanastro quedó solo en el ducado.",
+    "A son of Bernard I of Saxe-Meiningen and his first wife. He was guardian of his nephews and inherited in 1743 with Anton Ulrich of Saxe-Meiningen, whom he fought in the courts to the end. He died on 10 March 1746 and his half-brother was left alone in the duchy."
+   ]
+  ]
+ },
+ "ANTULRMEI": {
+  "name": "Anton Ulrich of Saxe-Meiningen",
+  "role": "Duke of Saxe-Meiningen",
+  "aliases": [
+   "Anton Ulrich von Sachsen-Meiningen"
+  ],
+  "resumen": "Duque de Sajonia-Meiningen que se casó con una mujer sin título y pleiteó media vida por los derechos de sus hijos.",
+  "summary": "A duke of Saxe-Meiningen who married an untitled woman and litigated half his life for his children’s rights.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La hija de un capitán",
+    "A captain’s daughter",
+    "Hijo menor de Bernardo I de Sajonia-Meiningen. En 1711 se casó en secreto con Filipina Isabel Caesar, hija de un oficial. El emperador la hizo princesa en 1727, pero en 1747 se negó la sucesión a los hijos de ambos.",
+    "The youngest son of Bernard I of Saxe-Meiningen. In 1711 he secretly married Philippine Elisabeth Caesar, an officer’s daughter. The emperor made her a princess in 1727, but in 1747 their children were barred from the succession."
+   ],
+   [
+    "Una segunda familia",
+    "A second family",
+    "Viudo, se casó a los sesenta y dos años con Carlota Amalia de Hesse-Philippsthal para que sus parientes no heredaran, y tuvo ocho hijos más. Vivió en Fráncfort. Carlota Amalia de Sajonia-Meiningen, Carlos de Sajonia-Meiningen y Jorge I de Sajonia-Meiningen nacieron de esa boda.",
+    "Widowed, at sixty-two he married Charlotte Amalie of Hesse-Philippsthal so that his relatives would not inherit, and had eight more children. He lived in Frankfurt. Charlotte Amalie of Saxe-Meiningen, Charles of Saxe-Meiningen and George I of Saxe-Meiningen were born of that marriage."
+   ]
+  ]
+ },
+ "CARLOTAAMHESSE": {
+  "name": "Charlotte Amalie of Hesse-Philippsthal",
+  "role": "Duchess and regent of Saxe-Meiningen",
+  "aliases": [
+   "Charlotte Amalie von Hessen-Philippsthal"
+  ],
+  "resumen": "Regente que sacó a Sajonia-Meiningen de la ruina y reformó la justicia y la ayuda a los pobres.",
+  "summary": "A regent who rescued Saxe-Meiningen from ruin and reformed justice and poor relief.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Una viuda con enemigos",
+    "A widow with enemies",
+    "Hija del landgrave Carlos de Hesse-Philippsthal. Se casó en 1750 con Antonio Ulrico de Sajonia-Meiningen, cuarenta y dos años mayor. Al enviudar, los duques vecinos quisieron quitarle la tutela por las armas; el emperador la confirmó.",
+    "A daughter of Landgrave Charles of Hesse-Philippsthal. In 1750 she married Anton Ulrich of Saxe-Meiningen, forty-two years her elder. When she was widowed the neighbouring dukes tried to take the guardianship from her by force; the emperor confirmed her in it."
+   ],
+   [
+    "Ahorro y escuelas",
+    "Thrift and schools",
+    "Redujo la corte, pagó deudas y fundó una escuela de maestros. Carlos de Sajonia-Meiningen y Jorge I de Sajonia-Meiningen continuaron sus reformas. Murió el 7 de septiembre de 1801.",
+    "She cut down the court, paid debts and founded a teachers’ college. Charles of Saxe-Meiningen and George I of Saxe-Meiningen continued her reforms. She died on 7 September 1801."
+   ]
+  ]
+ },
+ "CARLOSMEI": {
+  "name": "Charles of Saxe-Meiningen",
+  "role": "Duke of Saxe-Meiningen",
+  "aliases": [
+   "Karl Wilhelm von Sachsen-Meiningen",
+   "August Friedrich Karl"
+  ],
+  "resumen": "Duque de Sajonia-Meiningen de salud frágil, muerto a los veintisiete años.",
+  "summary": "A duke of Saxe-Meiningen in frail health who died at twenty-seven.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Un príncipe ilustrado",
+    "An enlightened prince",
+    "Hijo de Antonio Ulrico de Sajonia-Meiningen y de Carlota Amalia de Hesse-Philippsthal. Entró en el gobierno en 1775. Murió sin hijos el 21 de julio de 1782 y Jorge I de Sajonia-Meiningen quedó solo en el ducado.",
+    "A son of Anton Ulrich of Saxe-Meiningen and Charlotte Amalie of Hesse-Philippsthal. He entered the government in 1775. He died childless on 21 July 1782 and George I of Saxe-Meiningen was left alone in the duchy."
+   ]
+  ]
+ },
+ "BERNARDO2MEI": {
+  "name": "Bernard II of Saxe-Meiningen",
+  "role": "Duke of Saxe-Meiningen",
+  "aliases": [
+   "Bernhard II. von Sachsen-Meiningen"
+  ],
+  "resumen": "Duque de Sajonia-Meiningen durante más de sesenta años. Eligió el bando austriaco en 1866 y tuvo que abdicar.",
+  "summary": "Duke of Saxe-Meiningen for more than sixty years. He chose the Austrian side in 1866 and had to abdicate.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Un ducado doblado",
+    "A duchy doubled",
+    "Hijo de Jorge I de Sajonia-Meiningen y de Luisa Leonor de Hohenlohe-Langenburg. Heredó a los tres años. En 1826, al extinguirse Gotha, recibió Hildburghausen y Saalfeld. Dio una constitución en 1829. Su hermana Adelaida fue reina de Gran Bretaña.",
+    "A son of George I of Saxe-Meiningen and Louise Eleonore of Hohenlohe-Langenburg. He inherited at the age of three. In 1826, when Gotha died out, he received Hildburghausen and Saalfeld. He granted a constitution in 1829. His sister Adelaide was queen of Great Britain."
+   ],
+   [
+    "La abdicación",
+    "Abdication",
+    "En 1866 votó con Austria. Los prusianos ocuparon el país y tuvo que dejar el gobierno a su hijo Jorge II de Sajonia-Meiningen, amigo de Berlín.",
+    "In 1866 he voted with Austria. The Prussians occupied the country and he had to leave the government to his son George II of Saxe-Meiningen, a friend of Berlin."
+   ]
+  ]
+ },
+ "JORGE2MEI": {
+  "name": "George II of Saxe-Meiningen",
+  "role": "Duke of Saxe-Meiningen and theatre director",
+  "nickname": "the Theatre Duke",
+  "aliases": [
+   "Georg II. von Sachsen-Meiningen"
+  ],
+  "resumen": "Duque de Sajonia-Meiningen y director de escena. Su compañía recorrió Europa y cambió la forma de hacer teatro.",
+  "summary": "A duke of Saxe-Meiningen and a stage director. His company toured Europe and changed the way theatre was made.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Los Meininger",
+    "The Meiningers",
+    "Hijo de Bernardo II de Sajonia-Meiningen. Dibujaba él mismo decorados y trajes, cuidaba la exactitud histórica y ensayaba con detalle las escenas de masas. Entre 1874 y 1890 su compañía actuó de Londres a Moscú. Antoine y Stanislavski aprendieron de ella.",
+    "A son of Bernard II of Saxe-Meiningen. He drew the sets and costumes himself, cared for historical accuracy and rehearsed crowd scenes in detail. Between 1874 and 1890 his company performed from London to Moscow. Antoine and Stanislavski learned from it."
+   ],
+   [
+    "Brahms y una actriz",
+    "Brahms and an actress",
+    "Con Hans von Bülow hizo de la orquesta de Meiningen una de las mejores de Alemania; Brahms estrenó con ella su Cuarta sinfonía en 1885. En 1873 se casó con la actriz Ellen Franz, contra la opinión de su familia.",
+    "With Hans von Bülow he made the Meiningen orchestra one of the best in Germany; Brahms gave the first performance of his Fourth Symphony with it in 1885. In 1873 he married the actress Ellen Franz, against the wishes of his family."
+   ]
+  ]
+ },
+ "ERNESTOHBH": {
+  "name": "Ernest of Saxe-Hildburghausen",
+  "role": "Duke of Saxe-Hildburghausen",
+  "aliases": [
+   "Ernst von Sachsen-Hildburghausen"
+  ],
+  "resumen": "Primer duque de Sajonia-Hildburghausen. Luchó en el socorro de Viena y llenó su capital de hugonotes.",
+  "summary": "The first duke of Saxe-Hildburghausen. He fought at the relief of Vienna and settled Huguenots in his capital.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Una capital pequeña",
+    "A small capital",
+    "Hijo de Ernesto I de Sajonia-Gotha y de Isabel Sofía de Sajonia-Altenburgo. En el reparto de 1680 recibió Heldburg, Eisfeld e Hildburghausen. Combatió en Viena en 1683. Construyó el palacio y un barrio nuevo para refugiados franceses. Le sucedió su hijo Ernesto Federico I de Sajonia-Hildburghausen.",
+    "A son of Ernest I of Saxe-Gotha and Elisabeth Sophie of Saxe-Altenburg. In the division of 1680 he received Heldburg, Eisfeld and Hildburghausen. He fought at Vienna in 1683. He built the palace and a new quarter for French refugees. His son Ernest Frederick I of Saxe-Hildburghausen succeeded him."
+   ]
+  ]
+ },
+ "ERNFED1HBH": {
+  "name": "Ernest Frederick I of Saxe-Hildburghausen",
+  "role": "Duke of Saxe-Hildburghausen",
+  "aliases": [
+   "Ernst Friedrich I. von Sachsen-Hildburghausen"
+  ],
+  "resumen": "Duque de Sajonia-Hildburghausen que vendió tierras para pagar una corte excesiva.",
+  "summary": "A duke of Saxe-Hildburghausen who sold land to pay for an excessive court.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Deudas de familia",
+    "Family debts",
+    "Hijo de Ernesto de Sajonia-Hildburghausen. Heredó en 1715 y quiso imitar a Versalles en un ducado diminuto. Se casó con Sofía Albertina de Erbach, que después tuvo que gobernar un país endeudado en nombre de su hijo Ernesto Federico II de Sajonia-Hildburghausen.",
+    "A son of Ernest of Saxe-Hildburghausen. He inherited in 1715 and wanted to imitate Versailles in a tiny duchy. He married Sophie Albertine of Erbach, who later had to govern an indebted country in the name of her son Ernest Frederick II of Saxe-Hildburghausen."
+   ]
+  ]
+ },
+ "ERNFED2HBH": {
+  "name": "Ernest Frederick II of Saxe-Hildburghausen",
+  "role": "Duke of Saxe-Hildburghausen",
+  "aliases": [
+   "Ernst Friedrich II. von Sachsen-Hildburghausen"
+  ],
+  "resumen": "Duque de Sajonia-Hildburghausen, heredero a los dieciséis años de un país endeudado.",
+  "summary": "Duke of Saxe-Hildburghausen, who at sixteen inherited an indebted country.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Entre dos regencias",
+    "Between two regencies",
+    "Hijo de Ernesto Federico I de Sajonia-Hildburghausen. Su madre redujo los gastos durante la regencia. Se casó con Carolina de Erbach-Fürstenau, que fue a su vez regente en 1745 por el hijo de ambos, Ernesto Federico III de Sajonia-Hildburghausen.",
+    "A son of Ernest Frederick I of Saxe-Hildburghausen. His mother cut spending during the regency. He married Caroline of Erbach-Fürstenau, who was in turn regent in 1745 for their son, Ernest Frederick III of Saxe-Hildburghausen."
+   ]
+  ]
+ },
+ "ERNFED3HBH": {
+  "name": "Ernest Frederick III of Saxe-Hildburghausen",
+  "role": "Duke of Saxe-Hildburghausen",
+  "aliases": [
+   "Ernst Friedrich III. Carl von Sachsen-Hildburghausen"
+  ],
+  "resumen": "Duque culto y manirroto. En 1769 el emperador le quitó la administración de la hacienda.",
+  "summary": "A cultivated and spendthrift duke. In 1769 the emperor took the finances out of his hands.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La comisión de deudas",
+    "The debt commission",
+    "Hijo de Ernesto Federico II de Sajonia-Hildburghausen. Abrió un teatro en 1755 y mantuvo una corte lujosa que el país no podía pagar. Se casó tres veces. De la tercera esposa, Ernestina Augusta de Sajonia-Weimar, nació Federico de Sajonia-Hildburghausen.",
+    "A son of Ernest Frederick II of Saxe-Hildburghausen. He opened a theatre in 1755 and kept a luxurious court that the country could not pay for. He married three times. His third wife, Ernestine Augusta of Saxe-Weimar, was the mother of Frederick of Saxe-Hildburghausen."
+   ]
+  ]
+ },
+ "ERNESTINAAUG": {
+  "name": "Ernestine Augusta of Saxe-Weimar",
+  "role": "Duchess of Saxe-Hildburghausen",
+  "aliases": [
+   "Ernestine Auguste Sophie von Sachsen-Weimar"
+  ],
+  "resumen": "Duquesa de Sajonia-Hildburghausen y madre del último duque.",
+  "summary": "Duchess of Saxe-Hildburghausen and the mother of the last duke.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+    "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Tercera esposa",
+    "A third wife",
+    "Hija de Ernesto Augusto I de Sajonia-Weimar y de Sofía Carlota de Brandeburgo-Bayreuth. Se casó en 1758 con Ernesto Federico III de Sajonia-Hildburghausen, viudo dos veces. Federico de Sajonia-Hildburghausen fue su hijo. Murió el 10 de junio de 1786.",
+    "A daughter of Ernest Augustus I of Saxe-Weimar and Sophie Charlotte of Brandenburg-Bayreuth. She married Ernest Frederick III of Saxe-Hildburghausen, twice a widower, in 1758. Frederick of Saxe-Hildburghausen was her son. She died on 10 June 1786."
+   ]
+  ]
+ }
+}

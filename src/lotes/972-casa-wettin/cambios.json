@@ -1,0 +1,483 @@
+{
+ "OTTORICOMEISSEN": {
+  "padre": "CONRADOMEI",
+  "madre": "LUITGARDAWET",
+  "conyuges": [
+   "EDUVIGESBRANDMEI"
+  ]
+ },
+ "DIETRICHMEISSEN": {
+  "madre": "EDUVIGESBRANDMEI"
+ },
+ "FREDTUTTAMEISSEN": {
+  "padre": "DIETRICHLANDSBERG",
+  "madre": "HELENABRANDLAN"
+ },
+ "BALTHASARTHUR": {
+  "conyuges": [
+   "MARGARITANURTHUR"
+  ]
+ },
+ "FRED4THUR": {
+  "madre": "MARGARITANURTHUR"
+ },
+ "WILHELM1MEISSEN": {
+  "conyuges": [
+   "ISABELMORMEI"
+  ]
+ },
+ "CHRISTIAN2SAX": {
+  "conyuges": [
+   "EDUVIGESDINSAJ"
+  ]
+ },
+ "JOHANNGEORG4SAX": {
+  "conyuges": [
+   "LEONORERDMUTHE"
+  ]
+ },
+ "MAURICESAXMARSHAL": {
+  "madre": "AURORAKONIG"
+ },
+ "FREDAUGUST3SAX": {
+  "conyuges": [
+   "AMALIAZWEISAJ"
+  ]
+ },
+ "FERN7ESP": {
+  "conyuges": [
+   "MARIAJOSEFASAJESP"
+  ]
+ },
+ "JOHNFRED2ERN": {
+  "documentacion": {
+   "fechas": {
+    "nac": {
+     "tipo": "precisa",
+     "valor": "1529-01-08",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+       "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm",
+       "locator": "«1. JOHANN FRIEDRICH von Sachsen (Torgau 8 Jan 1529-in prison Steier 19 May 1595, bur Coburg)»",
+       "locatorEn": "“1. JOHANN FRIEDRICH von Sachsen (Torgau 8 Jan 1529-in prison Steier 19 May 1595, bur Coburg)”"
+      }
+     ]
+    }
+   }
+  },
+  "nac": 1529,
+  "muer": 1595,
+  "madre": "SIBYLLACLEVES",
+  "conyuges": [
+   "ISABELSIMMERN"
+  ]
+ },
+ "JOHNCASCOB": {
+  "documentacion": {
+   "fechas": {
+    "nac": {
+     "tipo": "precisa",
+     "valor": "1564-06-12",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+       "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm",
+       "locator": "«c) JOHANN KASIMIR von Sachsen (Gotha 12 Jun 1564-Coburg 16 Jul 1633, bur Coburg St Moritz)»",
+       "locatorEn": "“c) JOHANN KASIMIR von Sachsen (Gotha 12 Jun 1564-Coburg 16 Jul 1633, bur Coburg St Moritz)”"
+      }
+     ]
+    },
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1633-07-16",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+       "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm",
+       "locator": "«c) JOHANN KASIMIR von Sachsen (Gotha 12 Jun 1564-Coburg 16 Jul 1633, bur Coburg St Moritz)»",
+       "locatorEn": "“c) JOHANN KASIMIR von Sachsen (Gotha 12 Jun 1564-Coburg 16 Jul 1633, bur Coburg St Moritz)”"
+      }
+     ]
+    }
+   }
+  },
+  "madre": "ISABELSIMMERN",
+  "nac": 1564,
+  "muer": 1633
+ },
+ "JOHNERNEISOLD": {
+  "documentacion": {
+   "fechas": {
+    "nac": {
+     "tipo": "precisa",
+     "valor": "1566-07-09",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+       "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm",
+       "locator": "«d) JOHANN ERNST von Sachsen (Gotha 9 Jul 1566-Eisenach 23 Oct 1638, bur Eisenach St Georgenkirche)»",
+       "locatorEn": "“d) JOHANN ERNST von Sachsen (Gotha 9 Jul 1566-Eisenach 23 Oct 1638, bur Eisenach St Georgenkirche)”"
+      }
+     ]
+    },
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1638-10-23",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+       "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm",
+       "locator": "«d) JOHANN ERNST von Sachsen (Gotha 9 Jul 1566-Eisenach 23 Oct 1638, bur Eisenach St Georgenkirche)»",
+       "locatorEn": "“d) JOHANN ERNST von Sachsen (Gotha 9 Jul 1566-Eisenach 23 Oct 1638, bur Eisenach St Georgenkirche)”"
+      }
+     ]
+    }
+   }
+  },
+  "madre": "ISABELSIMMERN",
+  "nac": 1566,
+  "muer": 1638
+ },
+ "JOHNWILWEIM": {
+  "documentacion": {
+   "fechas": {
+    "nac": {
+     "tipo": "precisa",
+     "valor": "1530-03-11",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+       "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm",
+       "locator": "«JOHANN WILHELM von Sachsen, son of JOHANN FRIEDRICH I \"der Grossmütige\" Elector of Saxony & his wife Sibylle von Kleve (Torgau 11 Mar 1530-Weimar 2 Mar 1573, bur Weimar St Peter & Paul)»",
+       "locatorEn": "“JOHANN WILHELM von Sachsen, son of JOHANN FRIEDRICH I \"der Grossmütige\" Elector of Saxony & his wife Sibylle von Kleve (Torgau 11 Mar 1530-Weimar 2 Mar 1573, bur Weimar St Peter & Paul)”"
+      }
+     ]
+    },
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1573-03-02",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+       "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm",
+       "locator": "«JOHANN WILHELM von Sachsen, son of JOHANN FRIEDRICH I \"der Grossmütige\" Elector of Saxony & his wife Sibylle von Kleve (Torgau 11 Mar 1530-Weimar 2 Mar 1573, bur Weimar St Peter & Paul)»",
+       "locatorEn": "“JOHANN WILHELM von Sachsen, son of JOHANN FRIEDRICH I \"der Grossmütige\" Elector of Saxony & his wife Sibylle von Kleve (Torgau 11 Mar 1530-Weimar 2 Mar 1573, bur Weimar St Peter & Paul)”"
+      }
+     ]
+    }
+   }
+  },
+  "nac": 1530,
+  "muer": 1573,
+  "madre": "SIBYLLACLEVES",
+  "conyuges": [
+   "DOROTEASUSANA"
+  ]
+ },
+ "FREDWIL1WEIM": {
+  "documentacion": {
+   "fechas": {
+    "nac": {
+     "tipo": "precisa",
+     "valor": "1562-04-25",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+       "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm",
+       "locator": "«1. FRIEDRICH WILHELM von Sachsen (Weimar 25 Apr 1562-Weimar 7 Jul 1602, bur Weimar St Peter und St Paul/Stadtkirche)»",
+       "locatorEn": "“1. FRIEDRICH WILHELM von Sachsen (Weimar 25 Apr 1562-Weimar 7 Jul 1602, bur Weimar St Peter und St Paul/Stadtkirche)”"
+      }
+     ]
+    },
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1602-07-07",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+       "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm",
+       "locator": "«1. FRIEDRICH WILHELM von Sachsen (Weimar 25 Apr 1562-Weimar 7 Jul 1602, bur Weimar St Peter und St Paul/Stadtkirche)»",
+       "locatorEn": "“1. FRIEDRICH WILHELM von Sachsen (Weimar 25 Apr 1562-Weimar 7 Jul 1602, bur Weimar St Peter und St Paul/Stadtkirche)”"
+      }
+     ]
+    }
+   }
+  },
+  "madre": "DOROTEASUSANA",
+  "nac": 1562,
+  "muer": 1602
+ },
+ "JOHN2WEIM": {
+  "documentacion": {
+   "fechas": {
+    "nac": {
+     "tipo": "precisa",
+     "valor": "1570-05-22",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+       "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm",
+       "locator": "«JOHANN Herzog von Sachsen-Weimar, son of JOHANN WILHELM Duke of Saxony & his wife Dorothea Susanne Pfalzgräfin von Simmern (Weimar 22 May 1570-Weimar 18 Jul 1605, bur Weimar St Peter & Paul)»",
+       "locatorEn": "“JOHANN Herzog von Sachsen-Weimar, son of JOHANN WILHELM Duke of Saxony & his wife Dorothea Susanne Pfalzgräfin von Simmern (Weimar 22 May 1570-Weimar 18 Jul 1605, bur Weimar St Peter & Paul)”"
+      }
+     ]
+    },
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1605-07-18",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+       "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm",
+       "locator": "«JOHANN Herzog von Sachsen-Weimar, son of JOHANN WILHELM Duke of Saxony & his wife Dorothea Susanne Pfalzgräfin von Simmern (Weimar 22 May 1570-Weimar 18 Jul 1605, bur Weimar St Peter & Paul)»",
+       "locatorEn": "“JOHANN Herzog von Sachsen-Weimar, son of JOHANN WILHELM Duke of Saxony & his wife Dorothea Susanne Pfalzgräfin von Simmern (Weimar 22 May 1570-Weimar 18 Jul 1605, bur Weimar St Peter & Paul)”"
+      }
+     ]
+    }
+   }
+  },
+  "madre": "DOROTEASUSANA",
+  "nac": 1570,
+  "muer": 1605,
+  "conyuges": [
+   "DOROTEAMARIAANH"
+  ]
+ },
+ "JOHNER1WEIM": {
+  "documentacion": {
+   "fechas": {
+    "nac": {
+     "tipo": "precisa",
+     "valor": "1594-02-21",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+       "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm",
+       "locator": "«1. JOHANN ERNST Herzog von Sachsen-Weimar (Altenburg 21 Feb 1594-Sankt Martin, Hungary 27 Nov/6 Dec 1626, bur St Peter & Paul)»",
+       "locatorEn": "“1. JOHANN ERNST Herzog von Sachsen-Weimar (Altenburg 21 Feb 1594-Sankt Martin, Hungary 27 Nov/6 Dec 1626, bur St Peter & Paul)”"
+      }
+     ]
+    }
+   }
+  },
+  "madre": "DOROTEAMARIAANH",
+  "nac": 1594,
+  "muer": 1626
+ },
+ "WIL4WEIM": {
+  "documentacion": {
+   "fechas": {
+    "nac": {
+     "tipo": "precisa",
+     "valor": "1598-04-11",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+       "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm",
+       "locator": "«WILHELM Herzog von Sachsen-Weimar, son of JOHANN Herzog von Sachsen-Weimar & his wife Dorothea Maria Pss von Anhalt (Altenburg 11 Apr 1598-Weimar 17 May 1662, bur Weimar Friedhof)»",
+       "locatorEn": "“WILHELM Herzog von Sachsen-Weimar, son of JOHANN Herzog von Sachsen-Weimar & his wife Dorothea Maria Pss von Anhalt (Altenburg 11 Apr 1598-Weimar 17 May 1662, bur Weimar Friedhof)”"
+      }
+     ]
+    },
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1662-05-17",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+       "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm",
+       "locator": "«WILHELM Herzog von Sachsen-Weimar, son of JOHANN Herzog von Sachsen-Weimar & his wife Dorothea Maria Pss von Anhalt (Altenburg 11 Apr 1598-Weimar 17 May 1662, bur Weimar Friedhof)»",
+       "locatorEn": "“WILHELM Herzog von Sachsen-Weimar, son of JOHANN Herzog von Sachsen-Weimar & his wife Dorothea Maria Pss von Anhalt (Altenburg 11 Apr 1598-Weimar 17 May 1662, bur Weimar Friedhof)”"
+      }
+     ]
+    }
+   }
+  },
+  "madre": "DOROTEAMARIAANH",
+  "nac": 1598,
+  "muer": 1662,
+  "conyuges": [
+   "LEONORDOROTEAANH"
+  ]
+ },
+ "ALBRECHTEIS": {
+  "documentacion": {
+   "fechas": {
+    "nac": {
+     "tipo": "precisa",
+     "valor": "1599-07-27",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+       "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm",
+       "locator": "«7. ALBRECHT Herzog von Sachsen-Weimar (Altenburg 27 Jul 1599-Eisenach 20 Dec 1644, bur Eisenach St Georgenkirche)»",
+       "locatorEn": "“7. ALBRECHT Herzog von Sachsen-Weimar (Altenburg 27 Jul 1599-Eisenach 20 Dec 1644, bur Eisenach St Georgenkirche)”"
+      }
+     ]
+    },
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1644-12-20",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+       "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm",
+       "locator": "«7. ALBRECHT Herzog von Sachsen-Weimar (Altenburg 27 Jul 1599-Eisenach 20 Dec 1644, bur Eisenach St Georgenkirche)»",
+       "locatorEn": "“7. ALBRECHT Herzog von Sachsen-Weimar (Altenburg 27 Jul 1599-Eisenach 20 Dec 1644, bur Eisenach St Georgenkirche)”"
+      }
+     ]
+    }
+   }
+  },
+  "madre": "DOROTEAMARIAANH",
+  "nac": 1599,
+  "muer": 1644
+ },
+ "ERNST1GOTHA": {
+  "documentacion": {
+   "fechas": {
+    "nac": {
+     "tipo": "precisa",
+     "valor": "1601-12-25",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+       "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm",
+       "locator": "«ERNST Herzog von Sachsen-Weimar, son of JOHANN Herzog von Sachsen-Weimar & his wife Dorothea Maria Pss von Anhalt (Altenburg 25 Dec 1601-Schloß Friedenstein Gotha 26 Mar 1675, bur Gotha Margarethenkirche)»",
+       "locatorEn": "“ERNST Herzog von Sachsen-Weimar, son of JOHANN Herzog von Sachsen-Weimar & his wife Dorothea Maria Pss von Anhalt (Altenburg 25 Dec 1601-Schloß Friedenstein Gotha 26 Mar 1675, bur Gotha Margarethenkirche)”"
+      }
+     ]
+    },
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1675-03-26",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Thuringia",
+       "url": "https://fmg.ac/Projects/MedLands/THURINGIA.htm",
+       "locator": "«ERNST Herzog von Sachsen-Weimar, son of JOHANN Herzog von Sachsen-Weimar & his wife Dorothea Maria Pss von Anhalt (Altenburg 25 Dec 1601-Schloß Friedenstein Gotha 26 Mar 1675, bur Gotha Margarethenkirche)»",
+       "locatorEn": "“ERNST Herzog von Sachsen-Weimar, son of JOHANN Herzog von Sachsen-Weimar & his wife Dorothea Maria Pss von Anhalt (Altenburg 25 Dec 1601-Schloß Friedenstein Gotha 26 Mar 1675, bur Gotha Margarethenkirche)”"
+      }
+     ]
+    }
+   }
+  },
+  "madre": "DOROTEAMARIAANH",
+  "nac": 1601,
+  "muer": 1675,
+  "conyuges": [
+   "ISABELSOFIAALT"
+  ]
+ },
+ "KARLAUGUSTSW": {
+  "padre": "ERNAUG2WEIM",
+  "madre": "ANAAMALIAWEIM",
+  "conyuges": [
+   "LUISAHESSEWEIM"
+  ]
+ },
+ "AUGUSTASAXGOTHA": {
+  "padre": "FED2GOTHA",
+  "madre": "MAGDALENAAUGANH"
+ },
+ "FRANZSCS": {
+  "conyuges": [
+   "AUGUSTAREUSS"
+  ]
+ },
+ "ERNST1SCG": {
+  "madre": "AUGUSTAREUSS",
+  "conyuges": [
+   "LUISAGOTHASCG"
+  ]
+ },
+ "GEORG1SM": {
+  "padre": "ANTULRMEI",
+  "madre": "CARLOTAAMHESSE"
+ },
+ "FRIED1SHB": {
+  "padre": "ERNFED3HBH",
+  "madre": "ERNESTINAAUG"
+ },
+ "ANNASAXORANGE": {
+  "padre": "MORITZSAX",
+  "madre": "AGNESSHESSE"
+ },
+ "MARGTHURBRAND": {
+  "padre": "WILHELM3THUR",
+  "madre": "ANAAUSTSAX"
+ }
+}
