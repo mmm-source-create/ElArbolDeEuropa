@@ -43,6 +43,11 @@ export default {
       if(!html.ok)return secure(Response.json({error:'not_found'},{status:404}),request,env);
       return secure(Response.json(recordFromHtml(await html.text(),recordRoute)),request,env);
     }
+    // V13: on the domain, /personas-img/ belongs to the portraits Worker and never
+    // gets here. Hosts without that route (previews, wrangler dev) use the published ones.
+    if (url.pathname.startsWith('/personas-img/') && !/(?:^|\.)treeofeurope\.eu$/.test(url.hostname)) {
+      return secure(new Response(null, {status: 302, headers: {Location: `https://www.treeofeurope.eu${url.pathname}`}}), request, env);
+    }
     const route = resolveHostingRoute(url);
     if (route.redirect) {
       const destination = new URL(route.redirect, url);

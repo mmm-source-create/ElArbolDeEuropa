@@ -25,4 +25,5 @@ The same, in English.
 
 - `tipo`: `mayor` (cambia la estructura del proyecto), `menor` (contenido o función nueva) o `parche` (correcciones).
 - `titulo`: una línea, sin número de versión.
+- `version` (opcional): fija el número cuando una entrega salta de serie, por ejemplo `version: 13.0.0`. Solo sirve para avanzar; si el número ya se ha superado, se aplica `tipo`.
 - Las notas se quedan en la carpeta después de publicarse: son el historial. La versión que recibió cada una está en su GitHub Release y en su etiqueta.

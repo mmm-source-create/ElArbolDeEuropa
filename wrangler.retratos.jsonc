@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // V13 · Portraits only. A Worker version holds 20,000 files on the free plan, so
+  // /personas-img/ has its own. It has no code: static asset requests are free.
+  "name": "el-arbol-de-europa-retratos",
+  "compatibility_date": "2026-11-16",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./.cloudflare/retratos",
+    "not_found_handling": "none"
+  },
+  // A route takes precedence over the custom domain of the main Worker, so the
+  // addresses of the portraits do not change.
+  "routes": [
+    {
+      "pattern": "www.treeofeurope.eu/personas-img/*",
+      "zone_name": "treeofeurope.eu"
+    }
+  ]
+}

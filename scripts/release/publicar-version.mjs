@@ -5,7 +5,7 @@
 //   node scripts/release/publicar-version.mjs [--dry-run]
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
-import {readNotes, latestVersion, bump, NOTES_DIR} from './notas.mjs';
+import {readNotes, latestVersion, nextVersion, NOTES_DIR} from './notas.mjs';
 
 const dry = process.argv.includes('--dry-run');
 const sh = (cmd, args, input) => execFileSync(cmd, args, {encoding: 'utf8', input, maxBuffer: 1 << 26}).trim();
@@ -26,7 +26,7 @@ for (const line of log.split('\n').filter(Boolean)) {
 if (!pending.length) { console.log(`Sin notas nuevas desde ${lastTag}.`); process.exit(0); }
 for (const item of pending) {
   const [note] = readNotes(process.cwd(), [item.file]);
-  version = bump(version, note.tipo);
+  version = nextVersion(version, note);
   const name = version.join('.');
   const pr = /Merge pull request #(\d+)/.exec(item.subject)?.[1];
   const body = `${note.body}\n\n---\nNota: \`${note.file}\`${pr ? ` · PR #${pr}` : ''}`;
