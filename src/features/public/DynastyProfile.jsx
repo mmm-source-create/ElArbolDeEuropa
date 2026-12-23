@@ -1,5 +1,5 @@
 // V13 · The full profile of a house, shared by both languages: chapters, branches, lands by year, marriages and timeline.
-import {useEffect, useState} from 'react';
+import {useEffect, useRef, useState} from 'react';
 import LinkedText from './LinkedText.jsx';
 import {PersonaMiniCard, SectionHeading} from './publicShared.jsx';
 import {slugPublico} from '../../domain/people/personLabels.js';
@@ -72,17 +72,27 @@ const OTHER_LAYERS = [['delegado', 'Regencias y gobiernos delegados', 'Regencies
 function DynastyMap({ficha, year, en}) {
   const [map, setMap] = useState(null);
   const [layers, setLayers] = useState({});
+  const [near, setNear] = useState(false);
+  const figure = useRef(null);
   const {archivo} = ficha.mapa;
+  // The map is far down the page: its file is requested only when the reader comes near it.
   useEffect(() => {
+    if (near || !window.IntersectionObserver) return;
+    const observer = new IntersectionObserver(entries => { if (entries.some(e => e.isIntersecting)) setNear(true); }, {rootMargin: '600px'});
+    observer.observe(figure.current);
+    return () => observer.disconnect();
+  }, [near]);
+  useEffect(() => {
+    if (!near) return;
     const controller = new AbortController();
     fetch(archivo, {signal: controller.signal}).then(r => r.ok ? r.json() : Promise.reject(new Error(String(r.status)))).then(setMap)
       .catch(error => { if (error.name !== 'AbortError') setMap({error: true}); });
     return () => controller.abort();
-  }, [archivo]);
+  }, [archivo, near]);
   if (map?.error) return <p className="public-muted">{en ? 'The map could not be loaded.' : 'No se ha podido cargar el mapa.'}</p>;
   const shapes = map?.cortes[year] || {}, shown = ficha.ramas.map((r, i) => ({...r, color: branchColor(i), d: shapes[r.id]})).filter(r => r.d);
   const names = shown.map(r => r.nombre).join(', '), others = OTHER_LAYERS.filter(([id]) => map?.otras[year]?.[id]);
-  return <figure className="house-map">
+  return <figure ref={figure} className="house-map">
     {map ? <svg viewBox={map.cajas[year].join(' ')} role="img" aria-label={en ? `Lands of the house in ${year}: ${names}` : `Tierras de la casa en ${year}: ${names}`}>
       <use href="/mapas/europa-silueta.svg#tierra" className="house-map-land"/>
       <defs>{OTHER_LAYERS.map(([id], i) => <pattern key={id} id={`house-map-${id}`} width={map.cajas[year][2] / 130} height={map.cajas[year][2] / 130} patternUnits="userSpaceOnUse" patternTransform={`rotate(${[45, -45, 0][i]})`}><rect width={map.cajas[year][2] / 380} height={map.cajas[year][2] / (i === 2 ? 380 : 130)}/></pattern>)}</defs>
