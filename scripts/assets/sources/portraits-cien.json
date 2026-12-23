@@ -24,9 +24,9 @@
     "reviewedAt": "2026-12-23",
     "crop": [
       0.3,
-      0.95,
+      0.9,
       0.0,
-      1
+      0.72
     ]
   },
   "FERDMARIABAV": {
@@ -214,5 +214,1061 @@
     "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Portret_van_Jan_de_Oude_%281535-1606%29._Graaf_van_Nassau_Rijksmuseum_SK-A-538.jpeg/960px-Portret_van_Jan_de_Oude_%281535-1606%29._Graaf_van_Nassau_Rijksmuseum_SK-A-538.jpeg",
     "metadata": "https://commons.wikimedia.org/wiki/File:Portret_van_Jan_de_Oude_(1535-1606)._Graaf_van_Nassau_Rijksmuseum_SK-A-538.jpeg",
     "reviewedAt": "2026-12-23"
+  },
+  "MARIALUISAESP1745": {
+    "cache": ".cache/portraits-cien/MARIALUISAESP1745.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Mengs_-_Maria_Luisa_of_Spain%2C_later_Holy_Roman_Empress%2C_Prado.jpg/960px-Mengs_-_Maria_Luisa_of_Spain%2C_later_Holy_Roman_Empress%2C_Prado.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Mengs_-_Maria_Luisa_of_Spain,_later_Holy_Roman_Empress,_Prado.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "MAX3JOSEBAV": {
+    "cache": ".cache/portraits-cien/MAX3JOSEBAV.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/6/61/Desmar%C3%A9es_workshop_2_Max_III_Joseph.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Desmar%C3%A9es_workshop_2_Max_III_Joseph.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "SOPHIEAMALIEBRUN": {
+    "cache": ".cache/portraits-cien/SOPHIEAMALIEBRUN.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Sophie_Amalie_of_Brunswick-L%C3%BCneburg_by_an_unknown_artist.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Sophie_Amalie_of_Brunswick-L%C3%BCneburg_by_an_unknown_artist.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "SOPHCHARLOTTEHAN": {
+    "cache": ".cache/portraits-cien/SOPHCHARLOTTEHAN.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Friedrich_Wilhelm_Weidemann_-_Sophie_Charlotte%2C_K%C3%B6nigin_von_Preu%C3%9Fen.jpg/960px-Friedrich_Wilhelm_Weidemann_-_Sophie_Charlotte%2C_K%C3%B6nigin_von_Preu%C3%9Fen.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Friedrich_Wilhelm_Weidemann_-_Sophie_Charlotte,_K%C3%B6nigin_von_Preu%C3%9Fen.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "ANNAESTEGUISE": {
+    "cache": ".cache/portraits-cien/ANNAESTEGUISE.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Anna_dEste_Versailles.jpg/960px-Anna_dEste_Versailles.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Anna_dEste_Versailles.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "AUGUSTWILPRU": {
+    "cache": ".cache/portraits-cien/AUGUSTWILPRU.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/August_Wilhelm_%281722-58%29%2C_prins_van_Pruisen_Rijksmuseum_SK-A-886.jpeg/960px-August_Wilhelm_%281722-58%29%2C_prins_van_Pruisen_Rijksmuseum_SK-A-886.jpeg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:August_Wilhelm_(1722-58),_prins_van_Pruisen_Rijksmuseum_SK-A-886.jpeg",
+    "reviewedAt": "2026-12-23"
+  },
+  "CARLOTASAB": {
+    "cache": ".cache/portraits-cien/CARLOTASAB.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Charlotte_de_Savoie.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Charlotte_de_Savoie.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0,
+      1,
+      0,
+      0.75
+    ]
+  },
+  "CAROLINEANSB": {
+    "cache": ".cache/portraits-cien/CAROLINEANSB.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Amigoni_-_Caroline_of_Brandenburg-Ansbach_-_NPG_4332.jpg/960px-Amigoni_-_Caroline_of_Brandenburg-Ansbach_-_NPG_4332.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Amigoni_-_Caroline_of_Brandenburg-Ansbach_-_NPG_4332.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.1,
+      0.95,
+      0.2,
+      0.82
+    ]
+  },
+  "HENRIETASAB": {
+    "cache": ".cache/portraits-cien/HENRIETASAB.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Torret%2C_Philibert_-_Henriette_Adelaide_of_Savoy.png/960px-Torret%2C_Philibert_-_Henriette_Adelaide_of_Savoy.png",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Torret,_Philibert_-_Henriette_Adelaide_of_Savoy.png",
+    "reviewedAt": "2026-12-23"
+  },
+  "FREDWALESHAN": {
+    "cache": ".cache/portraits-cien/FREDWALESHAN.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/8/81/Hudson_-_Frederick%2C_Prince_of_Wales.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Hudson_-_Frederick,_Prince_of_Wales.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.05,
+      1,
+      0.12,
+      0.76
+    ]
+  },
+  "FLAVIOCHIGI_CARD": {
+    "cache": ".cache/portraits-cien/FLAVIOCHIGI_CARD.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Portrait_of_Cardinal_Flavio_Chigi_%28by_Jacob_Ferdinand_Voet%29_%E2%80%93_Palazzo_Chigi%2C_Ariccia.jpg/960px-Portrait_of_Cardinal_Flavio_Chigi_%28by_Jacob_Ferdinand_Voet%29_%E2%80%93_Palazzo_Chigi%2C_Ariccia.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Portrait_of_Cardinal_Flavio_Chigi_(by_Jacob_Ferdinand_Voet)_%E2%80%93_Palazzo_Chigi,_Ariccia.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "ISABELFARNESIO": {
+    "cache": ".cache/portraits-cien/ISABELFARNESIO.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Isabel_de_Farnesio.jpg/960px-Isabel_de_Farnesio.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Isabel_de_Farnesio.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.05,
+      0.97,
+      0.12,
+      0.85
+    ]
+  },
+  "LEONORARAGCAST": {
+    "cache": ".cache/portraits-cien/LEONORARAGCAST.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Sepulcro_de_la_reina_Leonor_de_Arag%C3%B3n%2C_esposa_de_Juan_I%2C_rey_de_Castilla_y_Le%C3%B3n%2C_y_madre_de_Enrique_III_de_Castilla_y_Le%C3%B3n%2C_y_de_Fernando_I_el_de_Antequera%2C_rey_de_Arag%C3%B3n._Catedral_de_Toledo.jpg/960px-thumbnail.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Sepulcro_de_la_reina_Leonor_de_Arag%C3%B3n,_esposa_de_Juan_I,_rey_de_Castilla_y_Le%C3%B3n,_y_madre_de_Enrique_III_de_Castilla_y_Le%C3%B3n,_y_de_Fernando_I_el_de_Antequera,_rey_de_Arag%C3%B3n._Catedral_de_Toledo.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.1,
+      1,
+      0.36,
+      0.98
+    ]
+  },
+  "LEONORCASTING": {
+    "cache": ".cache/portraits-cien/LEONORCASTING.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Eleonora_by_Torel.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Eleonora_by_Torel.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "LEONORINGCAST": {
+    "cache": ".cache/portraits-cien/LEONORINGCAST.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/5/54/EleonoraAngl.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:EleonoraAngl.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "LEONORMEDICI": {
+    "cache": ".cache/portraits-cien/LEONORMEDICI.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Portrait_of_Duchess_Eleonora_de%27_Medici.jpg/960px-Portrait_of_Duchess_Eleonora_de%27_Medici.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Portrait_of_Duchess_Eleonora_de%27_Medici.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "LEONORPROVENZA": {
+    "cache": ".cache/portraits-cien/LEONORPROVENZA.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Eleonor_Provence.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Eleonor_Provence.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "LEONORSIC": {
+    "cache": ".cache/portraits-cien/LEONORSIC.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/3/35/Eleanor_of_Sicily_%28crop%29_-_Monastery_of_Poblet_-_Catalonia_2014.JPG",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Eleanor_of_Sicily_(crop)_-_Monastery_of_Poblet_-_Catalonia_2014.JPG",
+    "reviewedAt": "2026-12-23"
+  },
+  "MARIAAMALIASAJ": {
+    "cache": ".cache/portraits-cien/MARIAAMALIASAJ.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Maria_Amalia_of_Saxony.jpg/960px-Maria_Amalia_of_Saxony.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Maria_Amalia_of_Saxony.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.15,
+      0.9,
+      0.24,
+      0.92
+    ]
+  },
+  "MARIAANAESPFERN3": {
+    "cache": ".cache/portraits-cien/MARIAANAESPFERN3.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Diego_Vel%C3%A1zquez_-_Maria_Anna_of_Spain_-_Prado.jpg/960px-Diego_Vel%C3%A1zquez_-_Maria_Anna_of_Spain_-_Prado.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez_-_Maria_Anna_of_Spain_-_Prado.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "MARIAANTONIABAVSAX": {
+    "cache": ".cache/portraits-cien/MARIAANTONIABAVSAX.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Raphael_Mengs_Maria_Antonia_Walpurgis_von_Bayern_1751.jpg/960px-Raphael_Mengs_Maria_Antonia_Walpurgis_von_Bayern_1751.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Raphael_Mengs_Maria_Antonia_Walpurgis_von_Bayern_1751.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "MARIEELEONORECLEVES": {
+    "cache": ".cache/portraits-cien/MARIEELEONORECLEVES.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Marie_Eleonore_von_J%C3%BClich-Kleve-Berg_%281550-1608%29%2C_Herzogin_von_Preu%C3%9Fen_c.1600.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Marie_Eleonore_von_J%C3%BClich-Kleve-Berg_(1550-1608),_Herzogin_von_Preu%C3%9Fen_c.1600.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.09,
+      0.9,
+      0.05,
+      0.68
+    ]
+  },
+  "ULRICALEONORADIN": {
+    "cache": ".cache/portraits-cien/ULRICALEONORADIN.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Ulrika_Eleonora_d.%C3%A4._1656-1693%2C_drottning_av_Sverige_prinsessa_av_Danmark_%28Jacques_D%27_Agar%29_-_Nationalmuseum_-_15106.tif/lossy-page1-960px-Ulrika_Eleonora_d.%C3%A4._1656-1693%2C_drottning_av_Sverige_prinsessa_av_Danmark_%28Jacques_D%27_Agar%29_-_Nationalmuseum_-_15106.tif.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Ulrika_Eleonora_d.%C3%A4._1656-1693,_drottning_av_Sverige_prinsessa_av_Danmark_(Jacques_D%27_Agar)_-_Nationalmuseum_-_15106.tif",
+    "reviewedAt": "2026-12-23"
+  },
+  "ANNASOPHIEDENSAX": {
+    "cache": ".cache/portraits-cien/ANNASOPHIEDENSAX.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Danish_School_-_Anna_Sophie_of_Denmark_-_Royal_Collection.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Danish_School_-_Anna_Sophie_of_Denmark_-_Royal_Collection.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "BEATCAST2": {
+    "cache": ".cache/portraits-cien/BEATCAST2.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/1/11/Rainha_D._Beatriz_de_Castela_II_-_Rei_D._Afonso_IV.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Rainha_D._Beatriz_de_Castela_II_-_Rei_D._Afonso_IV.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.02,
+      0.98,
+      0.05,
+      0.87
+    ]
+  },
+  "CONSTANZAARAGHUN": {
+    "cache": ".cache/portraits-cien/CONSTANZAARAGHUN.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/4/41/KonstancieAragonska_Uhry.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:KonstancieAragonska_Uhry.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "FREDERICAAMALIADEN": {
+    "cache": ".cache/portraits-cien/FREDERICAAMALIADEN.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Danish_School_-_Frederica_Amalia_of_Denmark_-_Royal_Collection.jpg/960px-Danish_School_-_Frederica_Amalia_of_Denmark_-_Royal_Collection.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Danish_School_-_Frederica_Amalia_of_Denmark_-_Royal_Collection.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "FRIEDRICHBADENUTR": {
+    "cache": ".cache/portraits-cien/FRIEDRICHBADENUTR.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Baden-Baden-Stiftskirche-Grabmal_Markgraf_Friedrich_IV-08%2B1517-gje.jpg/960px-Baden-Baden-Stiftskirche-Grabmal_Markgraf_Friedrich_IV-08%2B1517-gje.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Baden-Baden-Stiftskirche-Grabmal_Markgraf_Friedrich_IV-08%2B1517-gje.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.04,
+      0.52,
+      0.1,
+      0.74
+    ]
+  },
+  "PHILIPWILLIAMORANGE": {
+    "cache": ".cache/portraits-cien/PHILIPWILLIAMORANGE.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Portret_van_Philips_Willem_%281554-1618%29%2C_prins_van_Oranje_Rijksmuseum_SK-A-256.jpeg/960px-Portret_van_Philips_Willem_%281554-1618%29%2C_prins_van_Oranje_Rijksmuseum_SK-A-256.jpeg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Portret_van_Philips_Willem_(1554-1618),_prins_van_Oranje_Rijksmuseum_SK-A-256.jpeg",
+    "reviewedAt": "2026-12-23"
+  },
+  "XAVERSAX": {
+    "cache": ".cache/portraits-cien/XAVERSAX.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Franciszek_Ksawery_Wettin.jpeg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Franciszek_Ksawery_Wettin.jpeg",
+    "reviewedAt": "2026-12-23"
+  },
+  "WILHELM1MEISSEN": {
+    "cache": ".cache/portraits-cien/WILHELM1MEISSEN.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Wilhelm_I._%28Mei%C3%9Fen%29.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Wilhelm_I._(Mei%C3%9Fen).jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "ELISADENBRAND": {
+    "cache": ".cache/portraits-cien/ELISADENBRAND.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/a/af/Elizabeth_of_Brandenburg_%281502%29_sculpture_c_1530_crop.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Elizabeth_of_Brandenburg_(1502)_sculpture_c_1530_crop.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "LUCREZIAMEDICISALVIATI": {
+    "cache": ".cache/portraits-cien/LUCREZIAMEDICISALVIATI.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Faucci_after_Zocchi_-_Lucrezia_de%27_Medici.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Faucci_after_Zocchi_-_Lucrezia_de%27_Medici.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.1,
+      0.9,
+      0.03,
+      0.66
+    ]
+  },
+  "LOUISEGBDEN": {
+    "cache": ".cache/portraits-cien/LOUISEGBDEN.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Louise_of_Great_Britain%2C_Queen_of_Denmark_and_Norway.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Louise_of_Great_Britain,_Queen_of_Denmark_and_Norway.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "MARGABR": {
+    "cache": ".cache/portraits-cien/MARGABR.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Margaret_of_Brabant.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Margaret_of_Brabant.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0,
+      1,
+      0,
+      0.7
+    ]
+  },
+  "MARIALUISASABESP": {
+    "cache": ".cache/portraits-cien/MARIALUISASABESP.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/9/99/Queen_Maria_Luisa_of_Spain%2C_Princess_of_Savoy.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Queen_Maria_Luisa_of_Spain,_Princess_of_Savoy.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "MARIAMAGDALENAAUSTMED": {
+    "cache": ".cache/portraits-cien/MARIAMAGDALENAAUSTMED.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Allori%2C_Cristofano_-_Portrait_of_Maria_Magdalena_of_Austria_%28Prado%29.jpg/960px-Allori%2C_Cristofano_-_Portrait_of_Maria_Magdalena_of_Austria_%28Prado%29.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Allori,_Cristofano_-_Portrait_of_Maria_Magdalena_of_Austria_(Prado).jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.05,
+      0.95,
+      0.03,
+      0.72
+    ]
+  },
+  "MATILDAING": {
+    "cache": ".cache/portraits-cien/MATILDAING.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Matylda_England.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Matylda_England.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "SOPHIEBRANDSAX": {
+    "cache": ".cache/portraits-cien/SOPHIEBRANDSAX.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/4/42/Andreas_Riehl_-_Sophia_of_Brandenburg%2C_Electress_of_Saxony_-_R%C3%BCstkammer.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Andreas_Riehl_-_Sophia_of_Brandenburg,_Electress_of_Saxony_-_R%C3%BCstkammer.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "TERESASOBBAV": {
+    "cache": ".cache/portraits-cien/TERESASOBBAV.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/9/93/Therese_Kunigunde_von_Polen.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Therese_Kunigunde_von_Polen.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "YOLANDAVALOISSAB": {
+    "cache": ".cache/portraits-cien/YOLANDAVALOISSAB.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Dedication_by_Guillaume_Fichet_of_his_book_Rhetorica_to_Yolande_of_France%2C_Duchess_of_Savoy.jpg/960px-Dedication_by_Guillaume_Fichet_of_his_book_Rhetorica_to_Yolande_of_France%2C_Duchess_of_Savoy.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Dedication_by_Guillaume_Fichet_of_his_book_Rhetorica_to_Yolande_of_France,_Duchess_of_Savoy.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.05,
+      0.45,
+      0.3,
+      0.88
+    ]
+  },
+  "ANNECATHBRANDDEN": {
+    "cache": ".cache/portraits-cien/ANNECATHBRANDDEN.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/1/10/1575_Anna_Katharina.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:1575_Anna_Katharina.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0,
+      1,
+      0.05,
+      0.75
+    ]
+  },
+  "ANNASAXORANGE": {
+    "cache": ".cache/portraits-cien/ANNASAXORANGE.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/3/38/After_Anthony_Mor_-_Portrait_of_Anna_of_Saxony.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:After_Anthony_Mor_-_Portrait_of_Anna_of_Saxony.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "ASCANIOCOLONNA": {
+    "cache": ".cache/portraits-cien/ASCANIOCOLONNA.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/f/f3/%D0%90%D1%81%D0%BA%D0%B0%D0%BD%D0%B8%D0%BE_%D0%9A%D0%BE%D0%BB%D0%BE%D0%BD%D0%BD%D0%B0.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%81%D0%BA%D0%B0%D0%BD%D0%B8%D0%BE_%D0%9A%D0%BE%D0%BB%D0%BE%D0%BD%D0%BD%D0%B0.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0,
+      1,
+      0,
+      0.86
+    ]
+  },
+  "AUGUSTADENHG": {
+    "cache": ".cache/portraits-cien/AUGUSTADENHG.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/7/71/Augusta_de_Danemark.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Augusta_de_Danemark.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0,
+      1,
+      0,
+      0.85
+    ]
+  },
+  "CARLOS5FRA": {
+    "cache": ".cache/portraits-cien/CARLOS5FRA.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Saint-Denis_%2893%29%2C_basilique%2C_gisant_de_Charles_V_sculpt%C3%A9_lorsqu%27il_avait_27_ans_2.jpg/960px-Saint-Denis_%2893%29%2C_basilique%2C_gisant_de_Charles_V_sculpt%C3%A9_lorsqu%27il_avait_27_ans_2.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Saint-Denis_(93),_basilique,_gisant_de_Charles_V_sculpt%C3%A9_lorsqu%27il_avait_27_ans_2.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "CAROLINEMATILDA": {
+    "cache": ".cache/portraits-cien/CAROLINEMATILDA.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Carolinemathildedenmark.jpg/960px-Carolinemathildedenmark.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Carolinemathildedenmark.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "ISABELINGHOH": {
+    "cache": ".cache/portraits-cien/ISABELINGHOH.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Isabele2.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Isabele2.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "JUANAPORTCAST": {
+    "cache": ".cache/portraits-cien/JUANAPORTCAST.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/b/b2/D._Joana_de_Portugal%2C_Rainha_de_Castela_-_The_Portuguese_Genealogy_%28Genealogia_dos_Reis_de_Portugal%29.png",
+    "metadata": "https://commons.wikimedia.org/wiki/File:D._Joana_de_Portugal,_Rainha_de_Castela_-_The_Portuguese_Genealogy_(Genealogia_dos_Reis_de_Portugal).png",
+    "reviewedAt": "2026-12-23"
+  },
+  "LOUISEHENRIETTEORANGE": {
+    "cache": ".cache/portraits-cien/LOUISEHENRIETTEORANGE.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Louisehenriettevannassau.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Louisehenriettevannassau.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.05,
+      0.95,
+      0.02,
+      0.75
+    ]
+  },
+  "MARGDINESCOCIA": {
+    "cache": ".cache/portraits-cien/MARGDINESCOCIA.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Margaret_of_Scotland_%281469%29_by_Hugo_van_der_Goes.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Margaret_of_Scotland_(1469)_by_Hugo_van_der_Goes.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0,
+      1,
+      0.02,
+      0.75
+    ]
+  },
+  "MARGARITAFRANCIASAB": {
+    "cache": ".cache/portraits-cien/MARGARITAFRANCIASAB.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Margaret_of_France%2C_Duchess_of_Berry_by_Studio_of_Fran%C3%A7ois_Clouet.jpg/960px-Margaret_of_France%2C_Duchess_of_Berry_by_Studio_of_Fran%C3%A7ois_Clouet.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Margaret_of_France,_Duchess_of_Berry_by_Studio_of_Fran%C3%A7ois_Clouet.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "MARGARETENGLANDSCOT": {
+    "cache": ".cache/portraits-cien/MARGARETENGLANDSCOT.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/5/51/Marketa_engl.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Marketa_engl.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "MARGTERESAAUT": {
+    "cache": ".cache/portraits-cien/MARGTERESAAUT.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Margarita_Teresa_of_Spain.jpg/960px-Margarita_Teresa_of_Spain.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Margarita_Teresa_of_Spain.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "MARYSTUARTORANGE": {
+    "cache": ".cache/portraits-cien/MARYSTUARTORANGE.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Maria_Stuart_als_weduwe_van_Willem_II_Rijksmuseum_SK-A-142.jpeg/960px-Maria_Stuart_als_weduwe_van_Willem_II_Rijksmuseum_SK-A-142.jpeg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Maria_Stuart_als_weduwe_van_Willem_II_Rijksmuseum_SK-A-142.jpeg",
+    "reviewedAt": "2026-12-23"
+  },
+  "MARIAJUANANEMOURS": {
+    "cache": ".cache/portraits-cien/MARIAJUANANEMOURS.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Marie_Jeanne_of_Savoy_by_an_unknown_artist_held_at_the_Palazzo_Madama.jpg/960px-Marie_Jeanne_of_Savoy_by_an_unknown_artist_held_at_the_Palazzo_Madama.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Marie_Jeanne_of_Savoy_by_an_unknown_artist_held_at_the_Palazzo_Madama.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "MARIATUDOR": {
+    "cache": ".cache/portraits-cien/MARIATUDOR.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/1/10/MaryTudor111.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:MaryTudor111.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "RENEAFRA": {
+    "cache": ".cache/portraits-cien/RENEAFRA.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Clouet_Renee_Duchess_of_Ferrara.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Clouet_Renee_Duchess_of_Ferrara.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "SOPHIEMAGDKULM": {
+    "cache": ".cache/portraits-cien/SOPHIEMAGDKULM.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/4/4c/SophieMagdalenevonBrandenburg-Kulmbach01.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:SophieMagdalenevonBrandenburg-Kulmbach01.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "SOFIAMAGDALENADIN": {
+    "cache": ".cache/portraits-cien/SOFIAMAGDALENADIN.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Sofia_Magdalena%2C_Queen_of_Sweden_%28Carl_Gustav_Pilo%29_-_Nationalmuseum_-_21938.tif/lossy-page1-960px-Sofia_Magdalena%2C_Queen_of_Sweden_%28Carl_Gustav_Pilo%29_-_Nationalmuseum_-_21938.tif.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Sofia_Magdalena,_Queen_of_Sweden_(Carl_Gustav_Pilo)_-_Nationalmuseum_-_21938.tif",
+    "reviewedAt": "2026-12-23"
+  },
+  "ALBERTSAX": {
+    "cache": ".cache/portraits-cien/ALBERTSAX.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Herzog-Albrecht-der-Beherzt.jpg/960px-Herzog-Albrecht-der-Beherzt.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Herzog-Albrecht-der-Beherzt.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "BARBARAPORTESP": {
+    "cache": ".cache/portraits-cien/BARBARAPORTESP.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Barbaradebragan%C3%A7a.jpg/960px-Barbaradebragan%C3%A7a.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Barbaradebragan%C3%A7a.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "INGEBORGDIN": {
+    "cache": ".cache/portraits-cien/INGEBORGDIN.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Ingeborg_of_Denmark.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Ingeborg_of_Denmark.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "ISABELVALOIS1389": {
+    "cache": ".cache/portraits-cien/ISABELVALOIS1389.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Isabela_Richard2-big.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Isabela_Richard2-big.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0,
+      1,
+      0.05,
+      0.75
+    ]
+  },
+  "JUANAFRABORBON": {
+    "cache": ".cache/portraits-cien/JUANAFRABORBON.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/3/37/Joan_of_France%2C_Duchess_of_Bourbon.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Joan_of_France,_Duchess_of_Bourbon.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "JOANENGLANDSCOT": {
+    "cache": ".cache/portraits-cien/JOANENGLANDSCOT.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/f/f2/JoanEngland.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:JoanEngland.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "JOANTOWERSCOT": {
+    "cache": ".cache/portraits-cien/JOANTOWERSCOT.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Joan_of_the_Tower.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Joan_of_the_Tower.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "MARIALEOPOLDINA": {
+    "cache": ".cache/portraits-cien/MARIALEOPOLDINA.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Maria_Leopoldina_1815.jpg/960px-Maria_Leopoldina_1815.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Maria_Leopoldina_1815.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "MARIATERESARAFAELA": {
+    "cache": ".cache/portraits-cien/MARIATERESARAFAELA.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Mar%C3%ADa_Teresa_de_Espa%C3%B1a.jpg/960px-Mar%C3%ADa_Teresa_de_Espa%C3%B1a.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Mar%C3%ADa_Teresa_de_Espa%C3%B1a.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.05,
+      0.95,
+      0.18,
+      0.82
+    ]
+  },
+  "MAURICESAXMARSHAL": {
+    "cache": ".cache/portraits-cien/MAURICESAXMARSHAL.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/MarechalMauricedeSaxedeLaTour.jpg/960px-MarechalMauricedeSaxedeLaTour.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:MarechalMauricedeSaxedeLaTour.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "SANCHAMALL": {
+    "cache": ".cache/portraits-cien/SANCHAMALL.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/7/73/Sanchamallorka.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Sanchamallorka.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.5,
+      0.96,
+      0.02,
+      0.93
+    ]
+  },
+  "JOHANNGEORG1SAX": {
+    "cache": ".cache/portraits-cien/JOHANNGEORG1SAX.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/6/68/Johann_Georg_I_Saxony.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Johann_Georg_I_Saxony.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "TEOB2NAV": {
+    "cache": ".cache/portraits-cien/TEOB2NAV.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/8/84/Teobaldo_II_de_Navarra.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Teobaldo_II_de_Navarra.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.03,
+      0.97,
+      0.12,
+      0.8
+    ]
+  },
+  "DOROTHEABRAND": {
+    "cache": ".cache/portraits-cien/DOROTHEABRAND.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/7/73/Dorothy_of_Denmark%2C_Norway_%26_Sweden_%281445%29_1440s.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Dorothy_of_Denmark,_Norway_%26_Sweden_(1445)_1440s.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "CRISTINASAJDIN": {
+    "cache": ".cache/portraits-cien/CRISTINASAJDIN.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/1/17/Dronning-Christine.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Dronning-Christine.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "SKIRGAILALIT": {
+    "cache": ".cache/portraits-cien/SKIRGAILALIT.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Skirgaj%C5%82a._%D0%A1%D0%BA%D1%96%D1%80%D0%B3%D0%B0%D0%B9%D0%BB%D0%B0_%28A._Guagnini%2C_1578%29.jpg/960px-Skirgaj%C5%82a._%D0%A1%D0%BA%D1%96%D1%80%D0%B3%D0%B0%D0%B9%D0%BB%D0%B0_%28A._Guagnini%2C_1578%29.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Skirgaj%C5%82a._%D0%A1%D0%BA%D1%96%D1%80%D0%B3%D0%B0%D0%B9%D0%BB%D0%B0_(A._Guagnini,_1578).jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.1,
+      0.88,
+      0.08,
+      0.9
+    ]
+  },
+  "MARIANAVARRA": {
+    "cache": ".cache/portraits-cien/MARIANAVARRA.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Bassa_Llibre_hores_Maria_Navarra_foli045_3157.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Bassa_Llibre_hores_Maria_Navarra_foli045_3157.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.24,
+      0.76,
+      0.18,
+      0.9
+    ]
+  },
+  "BAYEZID1OSM": {
+    "cache": ".cache/portraits-cien/BAYEZID1OSM.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/The_accession_of_Sultan_Bayezid_I_%28enthroned%29._Ahmed%C3%AE%2C_Iskendername%2C_VBNM%2C_circa_1460.%2C_Cod._Or._XC_%2857%29%2C_y._240b.jpg/960px-The_accession_of_Sultan_Bayezid_I_%28enthroned%29._Ahmed%C3%AE%2C_Iskendername%2C_VBNM%2C_circa_1460.%2C_Cod._Or._XC_%2857%29%2C_y._240b.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:The_accession_of_Sultan_Bayezid_I_(enthroned)._Ahmed%C3%AE,_Iskendername,_VBNM,_circa_1460.,_Cod._Or._XC_(57),_y._240b.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "NICOLAS2OPAVA": {
+    "cache": ".cache/portraits-cien/NICOLAS2OPAVA.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Seal_of_Nicholas_II%2C_Duke_of_Opava_%28127856633%29.jpg/960px-Seal_of_Nicholas_II%2C_Duke_of_Opava_%28127856633%29.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Seal_of_Nicholas_II,_Duke_of_Opava_(127856633).jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "YURI1GAL": {
+    "cache": ".cache/portraits-cien/YURI1GAL.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%D0%AE%D1%80%D0%B8%D0%B9_I_%D0%9B%D1%8C%D0%B2%D0%BE%D0%B2%D0%B8%D1%87_%D0%93%D0%B0%D0%BB%D0%B8%D1%86%D0%BA%D0%B8%D0%B9_%D0%B1%D0%B5%D1%81%D0%B5%D0%B4%D1%83%D0%B5%D1%82_%D1%81_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%BC_%D0%BE_%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B2_%D0%BC%D0%B8%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D1%8B.jpg/960px-%D0%AE%D1%80%D0%B8%D0%B9_I_%D0%9B%D1%8C%D0%B2%D0%BE%D0%B2%D0%B8%D1%87_%D0%93%D0%B0%D0%BB%D0%B8%D1%86%D0%BA%D0%B8%D0%B9_%D0%B1%D0%B5%D1%81%D0%B5%D0%B4%D1%83%D0%B5%D1%82_%D1%81_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%BC_%D0%BE_%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B2_%D0%BC%D0%B8%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D1%8B.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:%D0%AE%D1%80%D0%B8%D0%B9_I_%D0%9B%D1%8C%D0%B2%D0%BE%D0%B2%D0%B8%D1%87_%D0%93%D0%B0%D0%BB%D0%B8%D1%86%D0%BA%D0%B8%D0%B9_%D0%B1%D0%B5%D1%81%D0%B5%D0%B4%D1%83%D0%B5%D1%82_%D1%81_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%BC_%D0%BE_%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B2_%D0%BC%D0%B8%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D1%8B.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.05,
+      0.52,
+      0.22,
+      0.95
+    ]
+  },
+  "YOLANDAANJOUBAR": {
+    "cache": ".cache/portraits-cien/YOLANDAANJOUBAR.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Ambito_francese_-_Iolanda_d%27Angi%C3%B2%2C_duchessa_di_Lorena_e_di_Bar%2C_contessa_di_Vaud%C3%A9mont.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Ambito_francese_-_Iolanda_d%27Angi%C3%B2,_duchessa_di_Lorena_e_di_Bar,_contessa_di_Vaud%C3%A9mont.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "BERENGPORTDEN": {
+    "cache": ".cache/portraits-cien/BERENGPORTDEN.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/D._Bereng%C3%A1ria_de_Portugal%2C_Rainha_Consorte_da_Dinamarca_-_The_Portuguese_Genealogy_%28Genealogia_dos_Reis_de_Portugal%29.png/960px-D._Bereng%C3%A1ria_de_Portugal%2C_Rainha_Consorte_da_Dinamarca_-_The_Portuguese_Genealogy_%28Genealogia_dos_Reis_de_Portugal%29.png",
+    "metadata": "https://commons.wikimedia.org/wiki/File:D._Bereng%C3%A1ria_de_Portugal,_Rainha_Consorte_da_Dinamarca_-_The_Portuguese_Genealogy_(Genealogia_dos_Reis_de_Portugal).png",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.6,
+      1,
+      0.04,
+      0.72
+    ]
+  },
+  "KARLALEXANSB": {
+    "cache": ".cache/portraits-cien/KARLALEXANSB.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/2/27/Gotthard_Naumann_-_Markgraf_Karl_Alexander_-_Bayerische_Staatsgem%C3%A4ldesammlungen.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Gotthard_Naumann_-_Markgraf_Karl_Alexander_-_Bayerische_Staatsgem%C3%A4ldesammlungen.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "GEORG1SM": {
+    "cache": ".cache/portraits-cien/GEORG1SM.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/4/44/GeorgIsamei.JPG",
+    "metadata": "https://commons.wikimedia.org/wiki/File:GeorgIsamei.JPG",
+    "reviewedAt": "2026-12-23"
+  },
+  "HEINRICHPFALZUTR": {
+    "cache": ".cache/portraits-cien/HEINRICHPFALZUTR.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Heinrich_von_der_Pfalz_1.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Heinrich_von_der_Pfalz_1.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "PHILIPPBORGUTR": {
+    "cache": ".cache/portraits-cien/PHILIPPBORGUTR.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Le_Boucq_d%27apr%C3%A8s_Gossart_-_Philippe_de_Bourgogne_%28%C3%A9v%C3%AAque_d%27Utrecht%29.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Le_Boucq_d%27apr%C3%A8s_Gossart_-_Philippe_de_Bourgogne_(%C3%A9v%C3%AAque_d%27Utrecht).jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "SOFIAMECKLUN": {
+    "cache": ".cache/portraits-cien/SOFIAMECKLUN.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Sophievonmecklenburglueneburgerbilderchronik1595.jpg/960px-Sophievonmecklenburglueneburgerbilderchronik1595.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Sophievonmecklenburglueneburgerbilderchronik1595.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.02,
+      0.98,
+      0.18,
+      0.98
+    ]
+  },
+  "CARLOSVAL": {
+    "cache": ".cache/portraits-cien/CARLOSVAL.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Karel_Valois.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Karel_Valois.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "FEL2FRA": {
+    "cache": ".cache/portraits-cien/FEL2FRA.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Sceau_de_Philippe_Auguste._-_Archives_Nationales_-_SC-D157.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Sceau_de_Philippe_Auguste._-_Archives_Nationales_-_SC-D157.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "MIGUELKORYBUT": {
+    "cache": ".cache/portraits-cien/MIGUELKORYBUT.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/0/09/King_Michael_Korybut_Wisniowiecki.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:King_Michael_Korybut_Wisniowiecki.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "GUILLERMO2BAV": {
+    "cache": ".cache/portraits-cien/GUILLERMO2BAV.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/6/60/Guillaume_IV_de_Hainaut.png",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Guillaume_IV_de_Hainaut.png",
+    "reviewedAt": "2026-12-23"
+  },
+  "MARIAJOSEFABAVAUST": {
+    "cache": ".cache/portraits-cien/MARIAJOSEFABAVAUST.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Maria_Josepha_of_Bavaria%2C_Holy_Roman_Empress_by_Martin_van_Meytens.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Maria_Josepha_of_Bavaria,_Holy_Roman_Empress_by_Martin_van_Meytens.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "ALBFREDPRUSSIA": {
+    "cache": ".cache/portraits-cien/ALBFREDPRUSSIA.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/AlbrechtFriedrichPreu%C3%9Fen.1612.JPG/960px-AlbrechtFriedrichPreu%C3%9Fen.1612.JPG",
+    "metadata": "https://commons.wikimedia.org/wiki/File:AlbrechtFriedrichPreu%C3%9Fen.1612.JPG",
+    "reviewedAt": "2026-12-23"
+  },
+  "ALGIRDASLIT": {
+    "cache": ".cache/portraits-cien/ALGIRDASLIT.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Algirdas_kunigaik%C5%A1tis.jpg/960px-Algirdas_kunigaik%C5%A1tis.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Algirdas_kunigaik%C5%A1tis.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "AMALRIC1JER": {
+    "cache": ".cache/portraits-cien/AMALRIC1JER.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Amalrich1.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Amalrich1.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "BERENGCAST": {
+    "cache": ".cache/portraits-cien/BERENGCAST.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Berenguela.jpg/960px-Berenguela.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Berenguela.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.02,
+      0.98,
+      0.05,
+      0.66
+    ]
+  },
+  "FELIPE2SAB": {
+    "cache": ".cache/portraits-cien/FELIPE2SAB.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Ritratto_di_Filippo_II_-_Google_Art_Project.jpg/960px-Ritratto_di_Filippo_II_-_Google_Art_Project.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Ritratto_di_Filippo_II_-_Google_Art_Project.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0,
+      1,
+      0,
+      0.62
+    ]
+  },
+  "FRAN1GUISA": {
+    "cache": ".cache/portraits-cien/FRAN1GUISA.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Portrait_of_Francis_de_Lorraine%2C_2nd_Duke_of_Guise_%281519%E2%80%931563%29%2C_by_Workshop_of_Fran%C3%A7ois_Clouet.jpg/960px-Portrait_of_Francis_de_Lorraine%2C_2nd_Duke_of_Guise_%281519%E2%80%931563%29%2C_by_Workshop_of_Fran%C3%A7ois_Clouet.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Portrait_of_Francis_de_Lorraine,_2nd_Duke_of_Guise_(1519%E2%80%931563),_by_Workshop_of_Fran%C3%A7ois_Clouet.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "LORENZO2MEDICI": {
+    "cache": ".cache/portraits-cien/LORENZO2MEDICI.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Portrait_of_Lorenzo_di_Medici.jpg/960px-Portrait_of_Lorenzo_di_Medici.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Portrait_of_Lorenzo_di_Medici.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "MAGNUS3SUE": {
+    "cache": ".cache/portraits-cien/MAGNUS3SUE.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Magnus_III_Barnlock_of_Sweden_as_Duke_bust_2009_Skara_%282%29.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Magnus_III_Barnlock_of_Sweden_as_Duke_bust_2009_Skara_(2).jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "OLAF2NORD": {
+    "cache": ".cache/portraits-cien/OLAF2NORD.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Kong_Oluf_H%C3%A5konsen_af_Agnes_Slott-M%C3%B8ller_ca._1890%27erne_%28cropped%29.jpg/960px-Kong_Oluf_H%C3%A5konsen_af_Agnes_Slott-M%C3%B8ller_ca._1890%27erne_%28cropped%29.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Kong_Oluf_H%C3%A5konsen_af_Agnes_Slott-M%C3%B8ller_ca._1890%27erne_(cropped).jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "AMEDEO9SAB": {
+    "cache": ".cache/portraits-cien/AMEDEO9SAB.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Ritratto_di_Amedeo_IX_il_Beato_-_Google_Art_Project.jpg/960px-Ritratto_di_Amedeo_IX_il_Beato_-_Google_Art_Project.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Ritratto_di_Amedeo_IX_il_Beato_-_Google_Art_Project.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0,
+      1,
+      0.04,
+      0.62
+    ]
+  },
+  "CLAUDIA_MEDICI": {
+    "cache": ".cache/portraits-cien/CLAUDIA_MEDICI.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Claudia_de%27_Medici_wearing_the_coronet_of_an_Archduchess_of_Austria_by_Lorenzo_Lippi.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Claudia_de%27_Medici_wearing_the_coronet_of_an_Archduchess_of_Austria_by_Lorenzo_Lippi.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "ERIK2NORWAY": {
+    "cache": ".cache/portraits-cien/ERIK2NORWAY.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Eirik_Magnusson.JPG/960px-Eirik_Magnusson.JPG",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Eirik_Magnusson.JPG",
+    "reviewedAt": "2026-12-23"
+  },
+  "GODOFREDO5ANJ": {
+    "cache": ".cache/portraits-cien/GODOFREDO5ANJ.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/1/12/Geoffrey_of_Anjou_Monument.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Geoffrey_of_Anjou_Monument.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "GUILLERMO5BAV": {
+    "cache": ".cache/portraits-cien/GUILLERMO5BAV.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/f/fd/William_v.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:William_v.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "JOHN1BALLIOL": {
+    "cache": ".cache/portraits-cien/JOHN1BALLIOL.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/b/b9/John_Balliol.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:John_Balliol.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.08,
+      0.96,
+      0.08,
+      0.8
+    ]
+  },
+  "OCTFARNESIO": {
+    "cache": ".cache/portraits-cien/OCTFARNESIO.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Tommaso_Manzuoli%2C_called_Maso_da_San_Friano_%281531%E2%80%931571%29_-_Ottavio_Farnese_%281525-86%29%2C_2nd_Duke_of_Parma_and_Piacenza_-_CC446_-_Cobbe_Collection.jpg/960px-Tommaso_Manzuoli%2C_called_Maso_da_San_Friano_%281531%E2%80%931571%29_-_Ottavio_Farnese_%281525-86%29%2C_2nd_Duke_of_Parma_and_Piacenza_-_CC446_-_Cobbe_Collection.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Tommaso_Manzuoli,_called_Maso_da_San_Friano_(1531%E2%80%931571)_-_Ottavio_Farnese_(1525-86),_2nd_Duke_of_Parma_and_Piacenza_-_CC446_-_Cobbe_Collection.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "AMEDEO6SAB": {
+    "cache": ".cache/portraits-cien/AMEDEO6SAB.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Amedeo_VI_di_Savoia.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Amedeo_VI_di_Savoia.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.02,
+      0.98,
+      0.05,
+      0.76
+    ]
+  },
+  "CHRISTIAN1SAX": {
+    "cache": ".cache/portraits-cien/CHRISTIAN1SAX.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/9/90/Christian_I_of_Saxony.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Christian_I_of_Saxony.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "HERC2ESTE": {
+    "cache": ".cache/portraits-cien/HERC2ESTE.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Niccol%C3%B2_dell%27Abbate_-_Presumed_portrait_of_Ercole_II_d%27Este%2C_Duke_of_Ferrara.jpg/960px-Niccol%C3%B2_dell%27Abbate_-_Presumed_portrait_of_Ercole_II_d%27Este%2C_Duke_of_Ferrara.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Niccol%C3%B2_dell%27Abbate_-_Presumed_portrait_of_Ercole_II_d%27Este,_Duke_of_Ferrara.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "GEORGEWILLIAMCELLE": {
+    "cache": ".cache/portraits-cien/GEORGEWILLIAMCELLE.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/7/70/Georg-Wilhelm.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Georg-Wilhelm.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "LUDOVICO2SAL": {
+    "cache": ".cache/portraits-cien/LUDOVICO2SAL.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/4/44/Ludovico_II.JPG",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Ludovico_II.JPG",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.02,
+      0.86,
+      0.0,
+      0.76
+    ]
+  },
+  "LOUISSAVOYCYP": {
+    "cache": ".cache/portraits-cien/LOUISSAVOYCYP.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/5/52/Louisdesavoyeroidechypre.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Louisdesavoyeroidechypre.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "MICHAEL9PALA": {
+    "cache": ".cache/portraits-cien/MICHAEL9PALA.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Michael_IX_Palaiologos.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Michael_IX_Palaiologos.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "PEDRO1BOR": {
+    "cache": ".cache/portraits-cien/PEDRO1BOR.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Pierre_Ier.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Pierre_Ier.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "RANU1FARNESIO": {
+    "cache": ".cache/portraits-cien/RANU1FARNESIO.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Ranuccio_I_Farnese%2C_Duke_of_Parma_by_Cesare_Aretusi.jpg/960px-Ranuccio_I_Farnese%2C_Duke_of_Parma_by_Cesare_Aretusi.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Ranuccio_I_Farnese,_Duke_of_Parma_by_Cesare_Aretusi.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "SIGFRANZTIROL": {
+    "cache": ".cache/portraits-cien/SIGFRANZTIROL.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Giovanni_Maria_Morandi_002.jpg/960px-Giovanni_Maria_Morandi_002.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Giovanni_Maria_Morandi_002.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "ARTURO3BRET": {
+    "cache": ".cache/portraits-cien/ARTURO3BRET.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Arthur_III_de_Bretagne.png/960px-Arthur_III_de_Bretagne.png",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Arthur_III_de_Bretagne.png",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0,
+      1,
+      0.03,
+      0.85
+    ]
+  },
+  "AUGUSTSAX": {
+    "cache": ".cache/portraits-cien/AUGUSTSAX.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Lucas_Cranach_d._J._004.jpg/960px-Lucas_Cranach_d._J._004.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d._J._004.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "CLAUDIOGUISA": {
+    "cache": ".cache/portraits-cien/CLAUDIOGUISA.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Claude_of_Lorraine.JPG",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Claude_of_Lorraine.JPG",
+    "reviewedAt": "2026-12-23"
+  },
+  "DOROTHEADENBRUN": {
+    "cache": ".cache/portraits-cien/DOROTHEADENBRUN.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Dorothea_von_Daenemark_-_Ludger_tom_Ring_d._J._-_Detail.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Dorothea_von_Daenemark_-_Ludger_tom_Ring_d._J._-_Detail.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.38,
+      0.9,
+      0,
+      1
+    ]
+  },
+  "ISABBOS": {
+    "cache": ".cache/portraits-cien/ISABBOS.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Elizabeth_of_Bosnia_1383.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Elizabeth_of_Bosnia_1383.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.05,
+      0.93,
+      0.08,
+      0.92
+    ]
+  },
+  "GEORGESAX": {
+    "cache": ".cache/portraits-cien/GEORGESAX.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/5/50/Lucas_Cranach_d.%C3%84._-_Bildnis_des_Herzogs_Georg_von_Sachsen_%28Gem%C3%A4ldegalerie%2C_Berlin%29.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Bildnis_des_Herzogs_Georg_von_Sachsen_(Gem%C3%A4ldegalerie,_Berlin).jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "JUAN2BRET": {
+    "cache": ".cache/portraits-cien/JUAN2BRET.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Jean_II_de_Bretagne.png",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Jean_II_de_Bretagne.png",
+    "reviewedAt": "2026-12-23"
+  },
+  "MARGPROV": {
+    "cache": ".cache/portraits-cien/MARGPROV.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Tomb_of_Margaret_of_Provence.png/960px-Tomb_of_Margaret_of_Provence.png",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Tomb_of_Margaret_of_Provence.png",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.14,
+      0.86,
+      0.2,
+      0.75
+    ]
+  },
+  "MORITZSAX": {
+    "cache": ".cache/portraits-cien/MORITZSAX.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Moritz_Sachsen.JPG",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Moritz_Sachsen.JPG",
+    "reviewedAt": "2026-12-23"
+  },
+  "RICARDOCORNUALLES": {
+    "cache": ".cache/portraits-cien/RICARDOCORNUALLES.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/0/08/RichardusCornwall.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:RichardusCornwall.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "AMEDEO7SAB": {
+    "cache": ".cache/portraits-cien/AMEDEO7SAB.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Ritratto_di_Amedeo_VII_-_Google_Art_Project.jpg/960px-Ritratto_di_Amedeo_VII_-_Google_Art_Project.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Ritratto_di_Amedeo_VII_-_Google_Art_Project.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0,
+      1,
+      0.02,
+      0.6
+    ]
+  },
+  "ARTUROGALES": {
+    "cache": ".cache/portraits-cien/ARTUROGALES.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/6/69/Anglo-Flemish_School%2C_Arthur%2C_Prince_of_Wales_%28Granard_portrait%29_-004.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Anglo-Flemish_School,_Arthur,_Prince_of_Wales_(Granard_portrait)_-004.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "CHRISTIANEEBERHARDINE": {
+    "cache": ".cache/portraits-cien/CHRISTIANEEBERHARDINE.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Christiane_Eberhardine_of_Brandenburg-Bayreuth.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Christiane_Eberhardine_of_Brandenburg-Bayreuth.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "CRISTINAHOLSTEINGOTTORP": {
+    "cache": ".cache/portraits-cien/CRISTINAHOLSTEINGOTTORP.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Christina_of_Sweden_%281573%29_c_1610.jpg/960px-Christina_of_Sweden_%281573%29_c_1610.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Christina_of_Sweden_(1573)_c_1610.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "HENRYCASIMIR1": {
+    "cache": ".cache/portraits-cien/HENRYCASIMIR1.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Hendrik_Casimir_I_van_Nassau.jpg/960px-Hendrik_Casimir_I_van_Nassau.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Hendrik_Casimir_I_van_Nassau.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "FERN1TOSC": {
+    "cache": ".cache/portraits-cien/FERN1TOSC.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Pulzone%2C_Scipione_-_Ferdinando_I_de%27_Medici%2C_granduca_di_Toscana_-_1590.jpg/960px-Pulzone%2C_Scipione_-_Ferdinando_I_de%27_Medici%2C_granduca_di_Toscana_-_1590.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Pulzone,_Scipione_-_Ferdinando_I_de%27_Medici,_granduca_di_Toscana_-_1590.jpg",
+    "reviewedAt": "2026-12-23"
+  },
+  "FLORIS4HOL": {
+    "cache": ".cache/portraits-cien/FLORIS4HOL.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Floris_IV%2C_Count_of_Holland%2C_by_Hendrik_van_Heessel.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Floris_IV,_Count_of_Holland,_by_Hendrik_van_Heessel.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0,
+      1,
+      0.05,
+      0.6
+    ]
+  },
+  "FRANCOIS2BRET": {
+    "cache": ".cache/portraits-cien/FRANCOIS2BRET.raw",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Fran%C3%A7ois_II_de_Bretagne_priant.jpg/960px-Fran%C3%A7ois_II_de_Bretagne_priant.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_II_de_Bretagne_priant.jpg",
+    "reviewedAt": "2026-12-23",
+    "crop": [
+      0.2,
+      0.82,
+      0.2,
+      0.78
+    ]
   }
 }
