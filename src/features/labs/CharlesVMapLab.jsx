@@ -29,14 +29,20 @@ export function HabsburgMapSection({lang = 'es', theme = 'light'}) {
   useEffect(() => {
     ready.current = false;
     if (!loaded) return undefined;
-    let timer;
+    // The map says it is ready, reports its first date and only then applies the year of its
+    // address: the second date means it takes orders. The timer covers a map that sends just one.
+    let timer, dates = 0;
+    const start = () => {
+      clearTimeout(timer);
+      if (ready.current) return;
+      ready.current = true;
+      if (wanted.current !== startYear) seek(wanted.current);
+    };
     const onMessage = event => {
-      if (event.source !== frame.current?.contentWindow || parseEmbedMessage(event)?.type !== 'ready') return;
-      // The map says it is ready just before it applies the year of its address.
-      timer = setTimeout(() => {
-        ready.current = true;
-        if (wanted.current !== startYear) seek(wanted.current);
-      }, 500);
+      if (event.source !== frame.current?.contentWindow) return;
+      const type = parseEmbedMessage(event)?.type;
+      if (type === 'ready') timer = setTimeout(start, 3000);
+      if (type === 'state' && ++dates === 2) start();
     };
     window.addEventListener('message', onMessage);
     return () => { clearTimeout(timer); window.removeEventListener('message', onMessage); };
