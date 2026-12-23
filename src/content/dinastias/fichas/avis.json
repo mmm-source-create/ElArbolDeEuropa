@@ -1,0 +1,272 @@
+{
+ "casa": "Avís",
+ "linaje": [
+  "Avís",
+  "Braganza"
+ ],
+ "fundador": {
+  "id": "JUAN1PORT",
+  "texto": "Maestre de la orden de Avís e hijo ilegítimo de Pedro I. Las Cortes de Coímbra lo eligieron rey en 1385.",
+  "text": "Master of the Order of Aviz and illegitimate son of Peter I. The Cortes of Coimbra elected him king in 1385."
+ },
+ "capitulos": [
+  {
+   "id": "avis",
+   "periodo": "1385–1438",
+   "titulo": "Un maestre elegido rey",
+   "title": "A master elected king",
+   "texto": "A la muerte de Fernando I, el trono de Portugal debía pasar a su hija, casada con el rey de Castilla. Lisboa se rebeló y las Cortes de Coímbra eligieron a Juan I de Portugal, hermano ilegítimo del rey difunto. En agosto de 1385 su ejército venció a los castellanos en Aljubarrota. Se casó con Felipa de Lancaster y selló así la alianza con Inglaterra. En 1415 conquistó Ceuta con sus hijos. Entre ellos estaban Eduardo I de Portugal y el infante Enrique, promotor de los viajes por la costa africana.",
+   "text": "On the death of Ferdinand I the throne of Portugal was due to pass to his daughter, who was married to the king of Castile. Lisbon rebelled and the Cortes of Coimbra elected John I of Portugal, the late king's illegitimate brother. In August 1385 his army defeated the Castilians at Aljubarrota. He married Philippa of Lancaster and so sealed the alliance with England. In 1415 he conquered Ceuta with his sons. Among them were Edward I of Portugal and the infante Henry, promoter of the voyages along the African coast."
+  },
+  {
+   "id": "oceano",
+   "periodo": "1438–1495",
+   "titulo": "África y el poder del rey",
+   "title": "Africa and the king's power",
+   "texto": "Alfonso V de Portugal heredó a los seis años. Su tío Pedro gobernó como regente y murió en 1449 luchando contra él en Alfarrobeira. El rey tomó Arcila en 1471 y ocupó Tánger. Quiso también la corona de Castilla para su sobrina Juana, pero no la consiguió. Su hijo Juan II de Portugal redujo por la fuerza a los grandes nobles. Hizo ejecutar en 1483 al duque Fernando II de Braganza y mató con su mano al duque de Viseo al año siguiente. En 1494 pactó en Tordesillas el reparto del océano con Castilla.",
+   "text": "Afonso V of Portugal inherited at the age of six. His uncle Peter governed as regent and died in 1449 fighting against him at Alfarrobeira. The king took Asilah in 1471 and occupied Tangier. He also wanted the crown of Castile for his niece Joanna, but did not obtain it. His son John II of Portugal subdued the great nobles by force. He had Duke Ferdinand II of Braganza executed in 1483 and killed the duke of Viseu with his own hand the next year. In 1494 he agreed at Tordesillas to divide the ocean with Castile."
+  },
+  {
+   "id": "india",
+   "periodo": "1495–1557",
+   "titulo": "La ruta de la India",
+   "title": "The route to India",
+   "texto": "El único hijo legítimo de Juan II murió antes que él, y el trono pasó a su primo Manuel I de Portugal. Vasco de Gama llegó a la India en 1498 y Pedro Álvares Cabral a Brasil en 1500. Las especias pagaron palacios y monasterios. Manuel obligó a los judíos del reino a bautizarse en 1497. Se casó tres veces, siempre con infantas de la familia de los Reyes Católicos. Su hijo Juan III de Portugal introdujo la Inquisición y organizó el gobierno de Brasil. De sus muchos hijos ninguno lo sobrevivió.",
+   "text": "John II's only legitimate son died before him, and the throne passed to his cousin Manuel I of Portugal. Vasco da Gama reached India in 1498 and Pedro Álvares Cabral reached Brazil in 1500. Spices paid for palaces and monasteries. Manuel forced the Jews of the kingdom to be baptised in 1497. He married three times, always to princesses from the family of the Catholic Monarchs. His son John III of Portugal introduced the Inquisition and organised the government of Brazil. None of his many children outlived him."
+  },
+  {
+   "id": "final",
+   "periodo": "1557–1580",
+   "titulo": "Alcazarquivir y el fin de los Avís",
+   "title": "Alcácer Quibir and the end of the Aviz",
+   "texto": "Sebastián I de Portugal nació días después de la muerte de su padre y fue rey a los tres años. En agosto de 1578 desembarcó en Marruecos con un gran ejército y desapareció en la batalla de Alcazarquivir. No tenía hijos. Le sucedió su tío abuelo Enrique I de Portugal, que era cardenal y anciano, y murió en 1580 sin resolver la herencia. La disputaban la duquesa Catalina de Braganza y Felipe II de España, nieto de Manuel I. Felipe envió un ejército y las Cortes de Tomar lo reconocieron en 1581.",
+   "text": "Sebastian I of Portugal was born days after his father's death and was king at the age of three. In August 1578 he landed in Morocco with a large army and disappeared at the battle of Alcácer Quibir. He had no children. His great-uncle Henry I of Portugal succeeded him, a cardinal and an old man, and died in 1580 without settling the inheritance. It was disputed between Duchess Catherine of Braganza and Philip II of Spain, grandson of Manuel I. Philip sent an army and the Cortes of Tomar recognised him in 1581."
+  },
+  {
+   "id": "restauracion",
+   "periodo": "1640–1750",
+   "titulo": "Los Braganza recuperan la corona",
+   "title": "The Braganzas recover the crown",
+   "texto": "El 1 de diciembre de 1640 un grupo de nobles tomó el palacio de Lisboa y proclamó rey al duque de Braganza, Juan IV de Portugal. España no reconoció la independencia hasta 1668. Para entonces gobernaba como regente Pedro II de Portugal, que había apartado del poder a su hermano Alfonso VI. En 1703 firmó con Inglaterra los tratados que unieron ambos países en la guerra y en el comercio. El oro de Brasil permitió a su hijo Juan V de Portugal levantar el palacio y convento de Mafra.",
+   "text": "On 1 December 1640 a group of nobles took the palace in Lisbon and proclaimed the duke of Braganza king as John IV of Portugal. Spain did not recognise independence until 1668. By then Peter II of Portugal was governing as regent, having removed his brother Afonso VI from power. In 1703 he signed the treaties with England that joined the two countries in war and in trade. Gold from Brazil allowed his son John V of Portugal to build the palace and convent of Mafra."
+  },
+  {
+   "id": "brasil",
+   "periodo": "1750–1831",
+   "titulo": "Del terremoto a la independencia de Brasil",
+   "title": "From the earthquake to Brazilian independence",
+   "texto": "El terremoto de 1755 destruyó gran parte de Lisboa. José I de Portugal dejó el gobierno a su ministro, el futuro marqués de Pombal, que dirigió la reconstrucción y expulsó a los jesuitas. María I de Portugal enfermó y su hijo gobernó por ella. En 1807, ante la invasión francesa, la corte se embarcó hacia Río de Janeiro. Juan VI de Portugal volvió en 1821 y dejó allí a su heredero. Al año siguiente este declaró la independencia de Brasil y fue su emperador como Pedro I.",
+   "text": "The earthquake of 1755 destroyed much of Lisbon. Joseph I of Portugal left the government to his minister, the future marquis of Pombal, who directed the rebuilding and expelled the Jesuits. Maria I of Portugal fell ill and her son governed for her. In 1807, faced with the French invasion, the court sailed for Rio de Janeiro. John VI of Portugal returned in 1821 and left his heir there. The following year the heir declared the independence of Brazil and became its emperor as Pedro I."
+  }
+ ],
+ "ramas": [
+  {
+   "id": "avis",
+   "nombre": "Reyes de Avís",
+   "name": "Kings of the house of Aviz",
+   "desde": 1385,
+   "hasta": 1495,
+   "raices": [
+    "JUAN1PORT"
+   ],
+   "texto": "De Juan I a Juan II, con los infantes de Coímbra y de Viseo.",
+   "text": "From John I to John II, with the infantes of Coimbra and Viseu."
+  },
+  {
+   "id": "beja",
+   "nombre": "Línea de Viseo y Beja",
+   "name": "Line of Viseu and Beja",
+   "desde": 1495,
+   "hasta": 1580,
+   "raices": [
+    "FERNPORTVISEU"
+   ],
+   "de": "avis",
+   "texto": "Descendientes del infante Fernando, hermano de Alfonso V. Su hijo Manuel I heredó el trono en 1495.",
+   "text": "Descendants of the infante Ferdinand, brother of Afonso V. His son Manuel I inherited the throne in 1495."
+  },
+  {
+   "id": "duques",
+   "nombre": "Duques de Braganza",
+   "name": "Dukes of Braganza",
+   "desde": 1442,
+   "hasta": 1640,
+   "raices": [
+    "ALF1BRAG"
+   ],
+   "de": "avis",
+   "texto": "Línea de Alfonso, hijo ilegítimo de Juan I, creado duque en 1442. Fue la casa noble más rica del reino.",
+   "text": "The line of Afonso, illegitimate son of John I, created duke in 1442. It was the richest noble house of the kingdom."
+  },
+  {
+   "id": "reyes",
+   "nombre": "Reyes de Portugal de la casa de Braganza",
+   "name": "Kings of Portugal of the house of Braganza",
+   "desde": 1640,
+   "hasta": 1826,
+   "raices": [
+    "JUAN4PORT"
+   ],
+   "de": "duques",
+   "texto": "De Juan IV a Juan VI. Desde 1815 reinaron también en Brasil.",
+   "text": "From John IV to John VI. From 1815 they were also kings of Brazil."
+  },
+  {
+   "id": "brasil",
+   "nombre": "Emperadores de Brasil",
+   "name": "Emperors of Brazil",
+   "desde": 1822,
+   "hasta": 1889,
+   "raices": [
+    "PEDRO4PORT"
+   ],
+   "de": "reyes",
+   "texto": "Pedro I fue emperador de Brasil y, durante unas semanas de 1826, rey de Portugal. Su hijo Pedro II reinó hasta la república de 1889.",
+   "text": "Pedro I was emperor of Brazil and, for a few weeks in 1826, king of Portugal. His son Pedro II reigned until the republic of 1889."
+  }
+ ],
+ "matrimonios": [
+  {
+   "anio": 1387,
+   "personas": [
+    "JUAN1PORT",
+    "FELIPLANC"
+   ],
+   "texto": "Confirmó la alianza con Inglaterra, firmada en Windsor el año anterior.",
+   "text": "It confirmed the alliance with England, signed at Windsor the year before."
+  },
+  {
+   "anio": 1430,
+   "personas": [
+    "ISABPORTBORG",
+    "FEL3BORG"
+   ],
+   "texto": "Unió a los Avís con los duques de Borgoña. Su hijo fue Carlos el Temerario.",
+   "text": "It joined the Aviz to the dukes of Burgundy. Their son was Charles the Bold."
+  },
+  {
+   "anio": 1526,
+   "personas": [
+    "ISABPORTEMP",
+    "CARLOS5"
+   ],
+   "texto": "De ella recibió Felipe II sus derechos al trono portugués.",
+   "text": "From her Philip II received his rights to the Portuguese throne."
+  },
+  {
+   "anio": 1552,
+   "personas": [
+    "JUANPORTINF",
+    "JUANAAUST"
+   ],
+   "texto": "Su único hijo fue el rey Sebastián.",
+   "text": "Their only child was King Sebastian."
+  },
+  {
+   "anio": 1729,
+   "personas": [
+    "BARBARAPORTESP",
+    "FERN6ESP"
+   ],
+   "texto": "Formó parte de una doble boda con la familia real española.",
+   "text": "It was part of a double wedding with the Spanish royal family."
+  },
+  {
+   "anio": 1817,
+   "personas": [
+    "PEDRO4PORT",
+    "MARIALEOPOLDINA"
+   ],
+   "texto": "La archiduquesa apoyó la independencia de Brasil y fue su primera emperatriz.",
+   "text": "The archduchess supported Brazilian independence and was the country's first empress."
+  }
+ ],
+ "maximo": 1514,
+ "cortes": [
+  1385,
+  1400,
+  1425,
+  1440,
+  1470,
+  1485,
+  1500,
+  1514,
+  1530,
+  1560,
+  1579,
+  1641,
+  1690,
+  1730,
+  1760,
+  1790,
+  1812,
+  1820
+ ],
+ "cronologia": [
+  {
+   "anio": 1385,
+   "texto": "Juan I vence en Aljubarrota.",
+   "text": "John I wins at Aljubarrota."
+  },
+  {
+   "anio": 1415,
+   "texto": "Conquista de Ceuta.",
+   "text": "Conquest of Ceuta."
+  },
+  {
+   "anio": 1494,
+   "texto": "Tratado de Tordesillas.",
+   "text": "Treaty of Tordesillas."
+  },
+  {
+   "anio": 1498,
+   "texto": "Vasco de Gama llega a la India.",
+   "text": "Vasco da Gama reaches India."
+  },
+  {
+   "anio": 1500,
+   "texto": "Cabral llega a Brasil.",
+   "text": "Cabral reaches Brazil."
+  },
+  {
+   "anio": 1578,
+   "texto": "El rey Sebastián desaparece en Alcazarquivir.",
+   "text": "King Sebastian disappears at Alcácer Quibir."
+  },
+  {
+   "anio": 1580,
+   "texto": "Muere Enrique I y se extingue la línea reinante.",
+   "text": "Henry I dies and the reigning line becomes extinct."
+  },
+  {
+   "anio": 1640,
+   "texto": "Juan IV de Braganza es proclamado rey.",
+   "text": "John IV of Braganza is proclaimed king."
+  },
+  {
+   "anio": 1668,
+   "texto": "España reconoce la independencia.",
+   "text": "Spain recognises independence."
+  },
+  {
+   "anio": 1755,
+   "texto": "Terremoto de Lisboa.",
+   "text": "Lisbon earthquake."
+  },
+  {
+   "anio": 1807,
+   "texto": "La corte embarca hacia Brasil.",
+   "text": "The court sails for Brazil."
+  },
+  {
+   "anio": 1822,
+   "texto": "Independencia de Brasil.",
+   "text": "Independence of Brazil."
+  }
+ ],
+ "conEnlace": [
+  "JUAN4PORT",
+  "PEDRO2PORT",
+  "FEL2ESP"
+ ]
+}

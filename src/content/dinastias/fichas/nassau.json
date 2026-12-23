@@ -1,0 +1,338 @@
+{
+ "casa": "Nassau",
+ "linaje": [
+  "Nassau"
+ ],
+ "fundador": {
+  "id": "HENRY2NASSAU",
+  "texto": "Llamado el Rico. Sus dos hijos se repartieron el condado en 1255, y de ellos descienden todas las líneas de la familia.",
+  "text": "Called the Rich. His two sons divided the county in 1255, and all the lines of the family descend from them."
+ },
+ "capitulos": [
+  {
+   "id": "origen",
+   "periodo": "1160–1255",
+   "titulo": "Un castillo sobre el Lahn",
+   "title": "A castle above the Lahn",
+   "texto": "Los condes de Laurenburg levantaron en el siglo XII un castillo en Nassau, a orillas del río Lahn, y desde 1160 usaron ese nombre. Enrique II de Nassau reunió tierras entre el Rin, el Meno y el Sieg, y sirvió al emperador. En 1255 sus hijos Walram y Otón se repartieron el condado, con el río Lahn como frontera aproximada. La división nunca se deshizo. De Walram descienden los duques de Nassau y los grandes duques de Luxemburgo. De Otón, los príncipes de Orange y los primeros reyes de los Países Bajos.",
+   "text": "In the twelfth century the counts of Laurenburg raised a castle at Nassau, on the river Lahn, and from 1160 they used that name. Henry II of Nassau gathered lands between the Rhine, the Main and the Sieg, and served the emperor. In 1255 his sons Walram and Otto divided the county, with the river Lahn as an approximate border. The division was never undone. The dukes of Nassau and the grand dukes of Luxembourg descend from Walram. The princes of Orange and the first kings of the Netherlands descend from Otto."
+  },
+  {
+   "id": "rey",
+   "periodo": "1255–1403",
+   "titulo": "Un rey sin poder",
+   "title": "A king without power",
+   "texto": "Los electores eligieron rey en 1292 a Adolfo de Nassau, hijo de Walram, porque era un conde sin fuerzas para mandarles. Tuvo que hacerles grandes promesas. Cuando intentó quedarse con Turingia y Meissen, lo destituyeron. Murió en julio de 1298 en la batalla de Göllheim, luchando contra Alberto de Austria. Sus descendientes no volvieron a aspirar a la corona y siguieron dividiéndose. En la otra línea, Engelberto I de Nassau se casó en 1403 con Juana de Polanen, heredera de Breda, y trasladó el futuro de la familia a los Países Bajos.",
+   "text": "In 1292 the electors chose Adolf of Nassau, son of Walram, as king because he was a count too weak to command them. He had to make them large promises. When he tried to keep Thuringia and Meissen, they deposed him. He died in July 1298 at the battle of Göllheim, fighting against Albert of Austria. His descendants never aspired to the crown again and went on dividing. In the other line, Engelbert I of Nassau married Johanna of Polanen, heiress of Breda, in 1403, and moved the family's future to the Low Countries."
+  },
+  {
+   "id": "breda",
+   "periodo": "1403–1544",
+   "titulo": "Los señores de Breda",
+   "title": "The lords of Breda",
+   "texto": "Los Nassau de Breda sirvieron a los duques de Borgoña y después a los Habsburgo. Engelberto II de Nassau combatió junto a Carlos el Temerario y gobernó los Países Bajos en nombre de Felipe el Hermoso. No dejó hijos legítimos, y le sucedió su sobrino Enrique III, consejero de Carlos V. Enrique se casó con Claudia de Chalon, hermana del príncipe de Orange. Su único hijo, Renato, heredó ese principado del sur de Francia en 1530 y murió en 1544 en el sitio de Saint-Dizier. Dejó todo a un primo de once años.",
+   "text": "The Nassaus of Breda served the dukes of Burgundy and later the Habsburgs. Engelbert II of Nassau fought beside Charles the Bold and governed the Low Countries in the name of Philip the Handsome. He left no legitimate children, and his nephew Henry III, a councillor of Charles V, succeeded him. Henry married Claude of Chalon, sister of the prince of Orange. Their only son, René, inherited that principality in the south of France in 1530 and died in 1544 at the siege of Saint-Dizier. He left everything to an eleven-year-old cousin."
+  },
+  {
+   "id": "rebelion",
+   "periodo": "1544–1625",
+   "titulo": "Guillermo de Orange",
+   "title": "William of Orange",
+   "texto": "El heredero, Guillermo de Orange, se educó en la corte de Bruselas. Desde 1568 dirigió la rebelión de los Países Bajos contra Felipe II de España y perdió en ella su fortuna y tres hermanos. En 1584 un partidario del rey lo mató a tiros en Delft. Su hijo Mauricio de Orange reformó el ejército holandés con instrucción diaria y asedios bien planeados. Recuperó Breda en 1590 y venció en Nieuwpoort en 1600. Las provincias eran una república. Los Orange no reinaban en ella, sino que mandaban como estatúderes.",
+   "text": "The heir, William of Orange, was brought up at the court in Brussels. From 1568 he led the revolt of the Low Countries against Philip II of Spain and lost his fortune and three brothers in it. In 1584 a supporter of the king shot him dead in Delft. His son Maurice of Orange reformed the Dutch army with daily drill and carefully planned sieges. He recovered Breda in 1590 and won at Nieuwpoort in 1600. The provinces were a republic. The Oranges did not reign in it, but commanded as stadtholders."
+  },
+  {
+   "id": "republica",
+   "periodo": "1625–1702",
+   "titulo": "Estatúderes y rey de Inglaterra",
+   "title": "Stadtholders and king of England",
+   "texto": "Federico Enrique de Orange tomó tantas ciudades fronterizas que lo llamaron el conquistador de plazas. Su hijo Guillermo II de Orange se casó con una hija del rey de Inglaterra y murió de viruela en 1650. Ocho días después nació su único hijo. Durante veintidós años casi todas las provincias prescindieron de estatúder, hasta que la invasión francesa de 1672 devolvió el mando a Guillermo III. En 1689 fue proclamado rey de Inglaterra junto a su esposa María II de Inglaterra. Murió sin hijos en 1702.",
+   "text": "Frederick Henry of Orange took so many frontier towns that he was called the conqueror of strongholds. His son William II of Orange married a daughter of the king of England and died of smallpox in 1650. His only son was born eight days later. For twenty-two years almost all the provinces did without a stadtholder, until the French invasion of 1672 gave the command back to William III. In 1689 he was proclaimed king of England together with his wife Mary II of England. He died without children in 1702."
+  },
+  {
+   "id": "reyes",
+   "periodo": "1702–1890",
+   "titulo": "De Frisia al trono",
+   "title": "From Friesland to the throne",
+   "texto": "El título de Orange pasó a Juan Guillermo Friso de Orange-Nassau, de la línea de Dietz, que gobernaba Frisia. Se ahogó en 1711 al cruzar un río. Su hijo póstumo, Guillermo IV de Orange-Nassau, fue en 1747 el primer estatúder de todas las provincias. Guillermo V huyó a Inglaterra en 1795 ante los franceses. Su hijo volvió en 1813 y fue rey desde 1815 como Guillermo I de los Países Bajos. Bélgica se separó en 1830. En 1890 murió el último varón, y Luxemburgo pasó a la línea de Weilburg.",
+   "text": "The title of Orange passed to John William Friso of Orange-Nassau, of the Dietz line, which governed Friesland. He drowned in 1711 while crossing a river. His posthumous son, William IV of Orange-Nassau, was in 1747 the first stadtholder of all the provinces. William V fled to England in 1795 before the French. His son returned in 1813 and was king from 1815 as William I of the Netherlands. Belgium separated in 1830. In 1890 the last male died, and Luxembourg passed to the Weilburg line."
+  }
+ ],
+ "ramas": [
+  {
+   "id": "primeros",
+   "nombre": "Condes de Nassau",
+   "name": "Counts of Nassau",
+   "desde": 1160,
+   "hasta": 1255,
+   "raices": [
+    "HENRY2NASSAU",
+    "JOHANN1NASSAUUTR"
+   ],
+   "texto": "El conde Enrique II y su hijo Juan, elegido obispo de Utrecht. Con sus otros hijos se dividió la familia.",
+   "text": "Count Henry II and his son John, elected bishop of Utrecht. The family divided with his other sons."
+  },
+  {
+   "id": "walram",
+   "nombre": "Línea de Walram",
+   "name": "Line of Walram",
+   "desde": 1255,
+   "hasta": 1371,
+   "raices": [
+    "WALRAM2"
+   ],
+   "de": "primeros",
+   "texto": "Las tierras al sur del Lahn. Dio al rey Adolfo de Nassau.",
+   "text": "The lands south of the Lahn. It produced King Adolf of Nassau."
+  },
+  {
+   "id": "weilburg",
+   "nombre": "Nassau-Weilburg",
+   "name": "Nassau-Weilburg",
+   "desde": 1355,
+   "hasta": 1816,
+   "raices": [
+    "JOHANN1WEILBURG",
+    "LUDWIG1WEILBURG"
+   ],
+   "de": "walram",
+   "texto": "Descendientes de un nieto del rey Adolfo. Fueron duques de Nassau desde 1816 y grandes duques de Luxemburgo desde 1890.",
+   "text": "Descendants of a grandson of King Adolf. They were dukes of Nassau from 1816 and grand dukes of Luxembourg from 1890."
+  },
+  {
+   "id": "oton",
+   "nombre": "Línea de Otón",
+   "name": "Line of Otto",
+   "desde": 1255,
+   "hasta": 1559,
+   "raices": [
+    "OTTO1NASSAU",
+    "JOHN1DILL"
+   ],
+   "de": "primeros",
+   "texto": "Las tierras al norte del Lahn, con Siegen y Dillenburg, y desde 1403 también Breda.",
+   "text": "The lands north of the Lahn, with Siegen and Dillenburg, and from 1403 also Breda."
+  },
+  {
+   "id": "orange",
+   "nombre": "Orange-Nassau",
+   "name": "Orange-Nassau",
+   "desde": 1544,
+   "hasta": 1702,
+   "raices": [
+    "WILLIAMSILENT"
+   ],
+   "de": "oton",
+   "texto": "Guillermo de Orange, sus hijos y sus nietos, estatúderes de la república neerlandesa.",
+   "text": "William of Orange, his sons and his grandsons, stadtholders of the Dutch Republic."
+  },
+  {
+   "id": "alemanas",
+   "nombre": "Dillenburg, Siegen y Hadamar",
+   "name": "Dillenburg, Siegen and Hadamar",
+   "desde": 1559,
+   "hasta": 1653,
+   "raices": [
+    "JOHN6NASSAU",
+    "JOHN7SIEGEN",
+    "GEORGDILL"
+   ],
+   "de": "oton",
+   "texto": "Descendientes de Juan VI, hermano de Guillermo de Orange, que se repartieron las tierras alemanas en 1607.",
+   "text": "Descendants of John VI, brother of William of Orange, who divided the German lands in 1607."
+  },
+  {
+   "id": "dietz",
+   "nombre": "Nassau-Dietz",
+   "name": "Nassau-Dietz",
+   "desde": 1607,
+   "hasta": 1806,
+   "raices": [
+    "ERNSTCASIMIRNASSAU"
+   ],
+   "de": "alemanas",
+   "texto": "Estatúderes de Frisia. Heredaron el título de Orange en 1702 y gobernaron toda la república desde 1747.",
+   "text": "Stadtholders of Friesland. They inherited the title of Orange in 1702 and governed the whole republic from 1747."
+  },
+  {
+   "id": "reyes",
+   "nombre": "Reyes de los Países Bajos",
+   "name": "Kings of the Netherlands",
+   "desde": 1815,
+   "hasta": 1890,
+   "raices": [
+    "WILLIAM1NETHERLANDS"
+   ],
+   "de": "dietz",
+   "texto": "Guillermo I y sus descendientes. La línea masculina terminó en 1890 y siguió la reina Guillermina.",
+   "text": "William I and his descendants. The male line ended in 1890 and Queen Wilhelmina followed."
+  }
+ ],
+ "matrimonios": [
+  {
+   "anio": 1403,
+   "personas": [
+    "ENGELBERT1NASSAU",
+    "JOHANNAPOLANEN"
+   ],
+   "texto": "Aportó Breda y otras tierras en Brabante y Holanda.",
+   "text": "It brought Breda and other lands in Brabant and Holland."
+  },
+  {
+   "anio": 1561,
+   "personas": [
+    "WILLIAMSILENT",
+    "ANNASAXORANGE"
+   ],
+   "texto": "Boda con la hija del elector Mauricio de Sajonia, jefe de los protestantes alemanes. Fue muy desgraciada.",
+   "text": "Wedding to the daughter of Elector Maurice of Saxony, a leader of the German Protestants. It was very unhappy."
+  },
+  {
+   "anio": 1641,
+   "personas": [
+    "WILLIAM2ORANGE",
+    "MARYSTUARTORANGE"
+   ],
+   "texto": "Unió a los Orange con los Estuardo. Su hijo fue rey de Inglaterra.",
+   "text": "It joined the Oranges to the Stuarts. Their son was king of England."
+  },
+  {
+   "anio": 1652,
+   "personas": [
+    "WILLIAMFREDNASSAU",
+    "ALBERTINEAGNESORANGE"
+   ],
+   "texto": "Dio a la línea de Frisia su parentesco directo con Guillermo de Orange.",
+   "text": "It gave the Friesland line its direct descent from William of Orange."
+  },
+  {
+   "anio": 1677,
+   "personas": [
+    "WILLIAM3ORANGE",
+    "MARY2ING"
+   ],
+   "texto": "Primos hermanos. Reinaron juntos en Inglaterra desde 1689.",
+   "text": "First cousins. They reigned together in England from 1689."
+  },
+  {
+   "anio": 1734,
+   "personas": [
+    "WILLIAM4ORANGE",
+    "ANNEGBORANGE"
+   ],
+   "texto": "La hija de Jorge II gobernó como regente al enviudar.",
+   "text": "The daughter of George II governed as regent when widowed."
+  },
+  {
+   "anio": 1760,
+   "personas": [
+    "KARLCHRISTIANWEILBURG",
+    "CAROLINAORANGENASSAU"
+   ],
+   "texto": "Volvió a unir las dos líneas de la familia, separadas en 1255.",
+   "text": "It joined again the two lines of the family, separated in 1255."
+  }
+ ],
+ "maximo": 1689,
+ "cortes": [
+  1210,
+  1250,
+  1270,
+  1295,
+  1320,
+  1350,
+  1400,
+  1440,
+  1480,
+  1510,
+  1545,
+  1590,
+  1620,
+  1645,
+  1680,
+  1689,
+  1700,
+  1730,
+  1760,
+  1790,
+  1816,
+  1830
+ ],
+ "cronologia": [
+  {
+   "anio": 1160,
+   "texto": "Los condes de Laurenburg adoptan el nombre de Nassau.",
+   "text": "The counts of Laurenburg adopt the name of Nassau."
+  },
+  {
+   "anio": 1255,
+   "texto": "Reparto entre Walram y Otón.",
+   "text": "Division between Walram and Otto."
+  },
+  {
+   "anio": 1292,
+   "texto": "Adolfo es elegido rey de romanos.",
+   "text": "Adolf is elected king of the Romans."
+  },
+  {
+   "anio": 1298,
+   "texto": "Adolfo muere en Göllheim.",
+   "text": "Adolf dies at Göllheim."
+  },
+  {
+   "anio": 1403,
+   "texto": "La familia obtiene Breda.",
+   "text": "The family obtains Breda."
+  },
+  {
+   "anio": 1544,
+   "texto": "Guillermo hereda el principado de Orange.",
+   "text": "William inherits the principality of Orange."
+  },
+  {
+   "anio": 1568,
+   "texto": "Comienza la guerra contra Felipe II.",
+   "text": "The war against Philip II begins."
+  },
+  {
+   "anio": 1584,
+   "texto": "Asesinato de Guillermo de Orange.",
+   "text": "Murder of William of Orange."
+  },
+  {
+   "anio": 1672,
+   "texto": "Guillermo III es nombrado estatúder.",
+   "text": "William III is appointed stadtholder."
+  },
+  {
+   "anio": 1689,
+   "texto": "Guillermo III, rey de Inglaterra.",
+   "text": "William III, king of England."
+  },
+  {
+   "anio": 1747,
+   "texto": "Guillermo IV, estatúder de todas las provincias.",
+   "text": "William IV, stadtholder of all the provinces."
+  },
+  {
+   "anio": 1815,
+   "texto": "Guillermo I, rey de los Países Bajos.",
+   "text": "William I, king of the Netherlands."
+  },
+  {
+   "anio": 1890,
+   "texto": "Luxemburgo pasa a la línea de Weilburg.",
+   "text": "Luxembourg passes to the Weilburg line."
+  }
+ ],
+ "conEnlace": [
+  "WALRAM2",
+  "OTTO1NASSAU",
+  "ALB1HAB",
+  "CARLOS5",
+  "WILLIAM3ORANGE",
+  "FEL2ESP",
+  "WILLIAM5ORANGE",
+  "GEORGE2GB"
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "casa": "Médici",
+ "linaje": [
+  "Médici"
+ ],
+ "fundador": {
+  "id": "GIOVANNIDIBICCI",
+  "texto": "Fundó en 1397 el banco que hizo rica a la familia y tuvo al papa entre sus clientes.",
+  "text": "He founded the bank that made the family rich in 1397, and had the pope among his clients."
+ },
+ "capitulos": [
+  {
+   "id": "banco",
+   "periodo": "1397–1464",
+   "titulo": "El banco",
+   "title": "The bank",
+   "texto": "Los Médici llegaron a Florencia desde el Mugello. Giovanni di Bicci de’ Medici abrió su banco en 1397 y administró las cuentas del papado. Su hijo Cosme de’ Medici fue desterrado en 1433 por una familia rival y volvió al año siguiente. Sin ocupar casi nunca un cargo, controló la ciudad durante treinta años mediante amigos, préstamos y listas de elegibles. Pagó iglesias, bibliotecas y las traducciones de Platón. En su tumba se le llama padre de la patria.",
+   "text": "The Medici came to Florence from the Mugello. Giovanni di Bicci de' Medici opened his bank in 1397 and managed the accounts of the papacy. His son Cosimo de' Medici was exiled in 1433 by a rival family and returned the next year. While hardly ever holding office, he controlled the city for thirty years through friends, loans and lists of eligible citizens. He paid for churches, libraries and the translations of Plato. On his tomb he is called father of his country."
+  },
+  {
+   "id": "magnifico",
+   "periodo": "1464–1494",
+   "titulo": "Lorenzo el Magnífico",
+   "title": "Lorenzo the Magnificent",
+   "texto": "Piero de’ Medici, enfermo de gota, gobernó cinco años. Lorenzo de’ Medici heredó en 1469, con veinte. El 26 de abril de 1478 los Pazzi, banqueros rivales, atacaron a los dos hermanos durante la misa en la catedral, y mataron a Giuliano. Lorenzo escapó herido y castigó con dureza a los culpables. Escribió poesía y protegió a Botticelli y al joven Miguel Ángel, mientras el banco perdía dinero. Murió en 1492. Dos años después su hijo cedió varias fortalezas al rey de Francia, y Florencia expulsó a la familia.",
+   "text": "Piero de' Medici, ill with gout, governed for five years. Lorenzo de' Medici inherited in 1469, at the age of twenty. On 26 April 1478 the Pazzi, rival bankers, attacked the two brothers during mass in the cathedral and killed Giuliano. Lorenzo escaped wounded and punished the culprits harshly. He wrote poetry and protected Botticelli and the young Michelangelo, while the bank was losing money. He died in 1492. Two years later his son handed several fortresses to the king of France, and Florence expelled the family."
+  },
+  {
+   "id": "papas",
+   "periodo": "1512–1537",
+   "titulo": "Dos papas y un duque",
+   "title": "Two popes and a duke",
+   "texto": "Los Médici volvieron en 1512 con el apoyo de un ejército español. Al año siguiente un hijo de Lorenzo fue elegido papa con el nombre de León X. En su tiempo empezó la ruptura con Lutero. Su primo Clemente VII vio cómo las tropas del emperador saqueaban Roma en 1527, y Florencia aprovechó para echar de nuevo a la familia. Papa y emperador hicieron las paces y rindieron la ciudad en 1530. Alessandro de’ Medici fue su primer duque. En enero de 1537 lo asesinó un primo lejano.",
+   "text": "The Medici returned in 1512 with the support of a Spanish army. The next year a son of Lorenzo was elected pope under the name of Leo X. The break with Luther began in his time. His cousin Clement VII watched the emperor's troops sack Rome in 1527, and Florence took the opportunity to throw the family out again. Pope and emperor made peace and forced the city to surrender in 1530. Alessandro de' Medici was its first duke. In January 1537 a distant cousin murdered him."
+  },
+  {
+   "id": "toscana",
+   "periodo": "1537–1621",
+   "titulo": "Grandes duques de Toscana",
+   "title": "Grand dukes of Tuscany",
+   "texto": "La línea principal había terminado, y el poder pasó a un joven de otra rama, Cosme I de Toscana. Venció a los desterrados, incorporó Siena y recibió del papa en 1569 el título de gran duque. Mandó construir el edificio de los Uffizi para sus oficinas. Francisco I de Toscana casó a su hija María con el rey de Francia. Fernando I de Toscana, que había sido cardenal, convirtió Livorno en un gran puerto abierto a judíos y extranjeros. Cosme II de Toscana llamó a su corte a Galileo.",
+   "text": "The main line had ended, and power passed to a young man from another branch, Cosimo I of Tuscany. He defeated the exiles, incorporated Siena and received the title of grand duke from the pope in 1569. He had the Uffizi built for his offices. Francesco I of Tuscany's daughter Maria married the king of France. Ferdinando I of Tuscany, who had been a cardinal, turned Livorno into a great port open to Jews and foreigners. Cosimo II of Tuscany called Galileo to his court."
+  },
+  {
+   "id": "final",
+   "periodo": "1621–1743",
+   "titulo": "Los últimos Médici",
+   "title": "The last Medici",
+   "texto": "Fernando II de Toscana tuvo que ver cómo la Inquisición condenaba a Galileo, aunque lo protegió hasta su muerte. Cosme III de Toscana reinó cincuenta y tres años y dejó un país empobrecido. Ninguno de sus hijos tuvo descendencia. Las potencias europeas decidieron la herencia sin consultar a Gian Gastone de Toscana, que murió en 1737. El ducado pasó a Francisco de Lorena. Su hermana Ana María Luisa consiguió que las colecciones de la familia quedaran para siempre en Florencia. Murió en 1743.",
+   "text": "Ferdinando II of Tuscany had to watch the Inquisition condemn Galileo, although he protected him until his death. Cosimo III of Tuscany reigned for fifty-three years and left an impoverished country. None of his children had descendants. The European powers settled the inheritance without consulting Gian Gastone of Tuscany, who died in 1737. The duchy passed to Francis of Lorraine. His sister Anna Maria Luisa ensured that the family's collections would remain in Florence for ever. She died in 1743."
+  }
+ ],
+ "ramas": [
+  {
+   "id": "cosme",
+   "nombre": "Línea de Cosme el Viejo",
+   "name": "Line of Cosimo the Elder",
+   "desde": 1397,
+   "hasta": 1537,
+   "raices": [
+    "GIOVANNIDIBICCI",
+    "ALESSANDROMEDICI"
+   ],
+   "texto": "Banqueros y dueños del gobierno de Florencia. Dio dos papas, León X y Clemente VII, y una reina de Francia.",
+   "text": "Bankers and masters of the government of Florence. It gave two popes, Leo X and Clement VII, and a queen of France."
+  },
+  {
+   "id": "popolano",
+   "nombre": "Línea de Lorenzo el Viejo",
+   "name": "Line of Lorenzo the Elder",
+   "desde": 1440,
+   "hasta": 1537,
+   "raices": [
+    "LORENZOILVECCHIO"
+   ],
+   "de": "cosme",
+   "texto": "Descendientes del hermano de Cosme. En 1494 tomaron el nombre de Popolano para distinguirse de sus primos.",
+   "text": "Descendants of Cosimo's brother. In 1494 they took the name Popolano to set themselves apart from their cousins."
+  },
+  {
+   "id": "duques",
+   "nombre": "Grandes duques de Toscana",
+   "name": "Grand dukes of Tuscany",
+   "desde": 1537,
+   "hasta": 1743,
+   "raices": [
+    "COSIMO1TOSC",
+    "ANAMEDICITIROL"
+   ],
+   "de": "popolano",
+   "texto": "De Cosme I a Gian Gastone, siete soberanos en dos siglos.",
+   "text": "From Cosimo I to Gian Gastone, seven sovereigns in two centuries."
+  },
+  {
+   "id": "ottajano",
+   "nombre": "Línea de Ottaviano",
+   "name": "Line of Ottaviano",
+   "desde": 1482,
+   "hasta": 1605,
+   "raices": [
+    "OTTAVIANOMEDICI"
+   ],
+   "texto": "Parientes lejanos de los duques. Ottaviano fue padre del papa León XI, que reinó menos de un mes en 1605.",
+   "text": "Distant relatives of the dukes. Ottaviano was the father of Pope Leo XI, who reigned for less than a month in 1605."
+  }
+ ],
+ "matrimonios": [
+  {
+   "anio": 1469,
+   "personas": [
+    "LORENZOMEDICI",
+    "CLARICEORSINI"
+   ],
+   "texto": "Primera boda de un jefe de la familia con la nobleza romana.",
+   "text": "The first wedding of a head of the family into the Roman nobility."
+  },
+  {
+   "anio": 1518,
+   "personas": [
+    "LORENZO2MEDICI",
+    "MADELEINEAUV"
+   ],
+   "texto": "Los dos murieron al año siguiente y dejaron una hija recién nacida, Catalina.",
+   "text": "Both died the following year and left a newborn daughter, Catherine."
+  },
+  {
+   "anio": 1533,
+   "personas": [
+    "CATAMEDICI",
+    "ENRIQ2FRA"
+   ],
+   "texto": "La negoció Clemente VII. Catalina fue reina de Francia y madre de tres reyes.",
+   "text": "It was negotiated by Clement VII. Catherine was queen of France and the mother of three kings."
+  },
+  {
+   "anio": 1539,
+   "personas": [
+    "COSIMO1TOSC",
+    "LEONORTOLEDO"
+   ],
+   "texto": "La hija del virrey de Nápoles acercó el ducado a España.",
+   "text": "The daughter of the viceroy of Naples brought the duchy closer to Spain."
+  },
+  {
+   "anio": 1565,
+   "personas": [
+    "FRANCISCO1TOSC",
+    "JUANAHABS"
+   ],
+   "texto": "Unió a los Médici con la familia imperial.",
+   "text": "It joined the Medici to the imperial family."
+  },
+  {
+   "anio": 1600,
+   "personas": [
+    "MARIADEMEDICI",
+    "ENRIQ4FRA"
+   ],
+   "texto": "María fue reina y después regente de Francia. Su hijo fue Luis XIII.",
+   "text": "Maria was queen and later regent of France. Her son was Louis XIII."
+  }
+ ],
+ "maximo": 1560,
+ "cortes": [
+  1440,
+  1466,
+  1480,
+  1493,
+  1514,
+  1518,
+  1535,
+  1545,
+  1560,
+  1580,
+  1600,
+  1615,
+  1650,
+  1700,
+  1730
+ ],
+ "cronologia": [
+  {
+   "anio": 1397,
+   "texto": "Giovanni di Bicci funda el banco.",
+   "text": "Giovanni di Bicci founds the bank."
+  },
+  {
+   "anio": 1434,
+   "texto": "Cosme vuelve del destierro.",
+   "text": "Cosimo returns from exile."
+  },
+  {
+   "anio": 1478,
+   "texto": "Conjura de los Pazzi.",
+   "text": "Pazzi conspiracy."
+  },
+  {
+   "anio": 1494,
+   "texto": "Florencia expulsa a la familia.",
+   "text": "Florence expels the family."
+  },
+  {
+   "anio": 1512,
+   "texto": "Los Médici recuperan la ciudad.",
+   "text": "The Medici recover the city."
+  },
+  {
+   "anio": 1513,
+   "texto": "León X es elegido papa.",
+   "text": "Leo X is elected pope."
+  },
+  {
+   "anio": 1523,
+   "texto": "Clemente VII es elegido papa.",
+   "text": "Clement VII is elected pope."
+  },
+  {
+   "anio": 1532,
+   "texto": "Alessandro es duque de Florencia.",
+   "text": "Alessandro is duke of Florence."
+  },
+  {
+   "anio": 1569,
+   "texto": "Cosme I recibe el título de gran duque.",
+   "text": "Cosimo I receives the title of grand duke."
+  },
+  {
+   "anio": 1737,
+   "texto": "Muere Gian Gastone, último gran duque de la familia.",
+   "text": "Gian Gastone dies, the last grand duke of the family."
+  },
+  {
+   "anio": 1743,
+   "texto": "Muere Ana María Luisa.",
+   "text": "Anna Maria Luisa dies."
+  }
+ ],
+ "conEnlace": [
+  "COSIMOILVECCHIO",
+  "PIEROILGOTTOSO",
+  "LORENZOMEDICI",
+  "GIULIANOMEDICI1453",
+  "MARIADEMEDICI"
+ ]
+}

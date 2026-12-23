@@ -1,0 +1,327 @@
+{
+ "casa": "Welf",
+ "linaje": [
+  "Welf",
+  "Hannover"
+ ],
+ "fundador": {
+  "id": "ENRIQLEON",
+  "texto": "Duque de Sajonia y de Baviera hasta 1180. La familia es más antigua, pero de él descienden todas sus líneas posteriores.",
+  "text": "Duke of Saxony and Bavaria until 1180. The family is older, but all its later lines descend from him."
+ },
+ "capitulos": [
+  {
+   "id": "origen",
+   "periodo": "1070–1180",
+   "titulo": "Dos ducados en una mano",
+   "title": "Two duchies in one hand",
+   "texto": "Los güelfos eran una familia de Suabia tan antigua que una de sus hijas se casó con el emperador Ludovico Pío. La línea masculina se extinguió en 1055, y la herencia pasó a Welf IV, hijo de una güelfa y de un señor de Este. En 1070 recibió el ducado de Baviera. Su nieto Enrique el Soberbio reunió Baviera y Sajonia. Enrique de Sajonia y Baviera, llamado el León, recuperó los dos ducados, fundó Múnich e impulsó Lübeck. En 1176 negó su ayuda militar al emperador Federico I, y en 1180 perdió ambos títulos.",
+   "text": "The Welfs were a Swabian family so old that one of their daughters married the emperor Louis the Pious. The male line died out in 1055, and the inheritance passed to Welf IV, son of a Welf mother and a lord of Este. In 1070 he received the duchy of Bavaria. His grandson Henry the Proud brought Bavaria and Saxony together. Henry of Saxony and Bavaria, called the Lion, recovered both duchies, founded Munich and promoted Lübeck. In 1176 he refused the emperor Frederick I his military help, and in 1180 he lost both titles."
+  },
+  {
+   "id": "emperador",
+   "periodo": "1180–1235",
+   "titulo": "Del destierro al Imperio",
+   "title": "From exile to the Empire",
+   "texto": "Enrique el León se refugió en la corte de su suegro, el rey de Inglaterra, y solo conservó sus tierras propias de Brunswick y Luneburgo. Su hijo Otón IV del Sacro Imperio fue elegido rey en 1198 frente a un Hohenstaufen. Fue coronado emperador en 1209, rompió enseguida con el papa y perdió la guerra junto a los ingleses en Bouvines en 1214. La rivalidad entre las dos familias dio nombre en Italia a güelfos y gibelinos. En 1235 Federico II hizo las paces con un nieto del León y creó para él un ducado nuevo.",
+   "text": "Henry the Lion took refuge at the court of his father-in-law, the king of England, and kept only his own lands of Brunswick and Lüneburg. His son Otto IV of the Holy Roman Empire was elected king in 1198 against a Hohenstaufen. He was crowned emperor in 1209, broke with the pope at once and lost the war alongside the English at Bouvines in 1214. The rivalry of the two families gave Guelphs and Ghibellines their names in Italy. In 1235 Frederick II made peace with a grandson of the Lion and created a new duchy for him."
+  },
+  {
+   "id": "repartos",
+   "periodo": "1235–1495",
+   "titulo": "El ducado que se dividía",
+   "title": "The duchy that kept dividing",
+   "texto": "Otón I de Brunswick-Luneburgo fue el primer duque. Sus hijos se repartieron el territorio en 1269, uno en Brunswick y otro en Luneburgo. Todas las líneas siguieron llamándose duques de Brunswick y Luneburgo, aunque gobernaran solo una parte. La línea de Luneburgo se extinguió en 1369, y siguió una larga guerra contra los duques de Sajonia por la herencia. Los hijos de Magnus II la ganaron en 1388. Volvieron a dividirse muy pronto, y Bernardo I de Brunswick-Luneburgo acabó quedándose con Luneburgo.",
+   "text": "Otto I of Brunswick-Lüneburg was the first duke. His sons shared out the territory in 1269, one in Brunswick and the other in Lüneburg. All the lines went on calling themselves dukes of Brunswick and Lüneburg, even when they ruled only a part. The Lüneburg line died out in 1369, and a long war against the dukes of Saxony over the inheritance followed. The sons of Magnus II won it in 1388. They soon divided again, and Bernard I of Brunswick-Lüneburg ended up with Lüneburg."
+  },
+  {
+   "id": "reforma",
+   "periodo": "1520–1634",
+   "titulo": "Los hijos de Ernesto el Confesor",
+   "title": "The sons of Ernest the Confessor",
+   "texto": "Ernesto el Confesor introdujo la Reforma en Luneburgo y firmó en 1530 la Confesión de Augsburgo. De sus hijos descienden las dos líneas que llegaron al siglo XIX. Guillermo el Joven de Brunswick-Lüneburg tuvo siete hijos varones. Acordaron no repartir la herencia y que solo uno se casara con una mujer de su rango. Le tocó a Jorge de Brunswick-Lüneburg, que mandó tropas en la guerra de los Treinta Años. En 1634 se extinguió la línea antigua de Wolfenbüttel, y los de Luneburgo heredaron también sus tierras.",
+   "text": "Ernest the Confessor introduced the Reformation in Lüneburg and signed the Augsburg Confession in 1530. The two lines that reached the nineteenth century descend from his sons. William the Younger of Brunswick-Lüneburg had seven sons. They agreed not to divide the inheritance and that only one should marry a woman of his rank. It fell to George of Brunswick-Lüneburg, who commanded troops in the Thirty Years' War. In 1634 the old line of Wolfenbüttel died out, and those of Lüneburg inherited its lands too."
+  },
+  {
+   "id": "hannover",
+   "periodo": "1679–1760",
+   "titulo": "De Hannover a Londres",
+   "title": "From Hanover to London",
+   "texto": "Ernesto Augusto de Hannover obtuvo en 1692 la dignidad de elector. Estaba casado con Sofía del Palatinado, nieta de Jacobo I de Inglaterra. En 1701 el Parlamento inglés la nombró heredera por ser la pariente protestante más próxima. Sofía murió en junio de 1714, dos meses antes que la reina Ana, y el trono pasó a su hijo Jorge I de Gran Bretaña. Jorge II de Gran Bretaña fue el último rey británico que mandó un ejército en batalla, en Dettingen en 1743. Los dos pasaban largas temporadas en Hannover.",
+   "text": "Ernest Augustus of Hanover obtained the rank of elector in 1692. He was married to Sophia of the Palatinate, granddaughter of James I of England. In 1701 the English Parliament named her heiress as the nearest Protestant relative. Sophia died in June 1714, two months before Queen Anne, and the throne passed to her son George I of Great Britain. George II of Great Britain was the last British king to command an army in battle, at Dettingen in 1743. Both spent long periods in Hanover."
+  },
+  {
+   "id": "jorge",
+   "periodo": "1760–1866",
+   "titulo": "Jorge III y la separación",
+   "title": "George III and the separation",
+   "texto": "Jorge III de Gran Bretaña fue el primero de la familia nacido en Inglaterra. Durante su reinado se independizaron los Estados Unidos y Gran Bretaña luchó contra Napoleón. Sus últimos años los pasó enfermo y apartado del gobierno. Hannover se convirtió en reino en 1814. En 1837 las leyes de sucesión separaron las dos coronas, porque en Hannover una mujer no podía heredar mientras quedaran varones. La reina Victoria se quedó con la británica y su tío Ernesto Augusto con la alemana. Prusia se anexionó Hannover en 1866.",
+   "text": "George III of Great Britain was the first of the family born in England. During his reign the United States became independent and Britain fought against Napoleon. He spent his last years ill and removed from government. Hanover became a kingdom in 1814. In 1837 the laws of succession separated the two crowns, because in Hanover a woman could not inherit while males remained. Queen Victoria kept the British one and her uncle Ernest Augustus the German one. Prussia annexed Hanover in 1866."
+  }
+ ],
+ "ramas": [
+  {
+   "id": "ducados",
+   "nombre": "Duques de Sajonia y Baviera",
+   "name": "Dukes of Saxony and Bavaria",
+   "desde": 1070,
+   "hasta": 1235,
+   "raices": [
+    "ENRIQLEON"
+   ],
+   "miembros": [
+    "JUDITBAVSUABIA",
+    "ENRIQUE5PALWELF"
+   ],
+   "texto": "De Welf IV a los hijos de Enrique el León, uno emperador y otro conde palatino del Rin.",
+   "text": "From Welf IV to the sons of Henry the Lion, one an emperor and another count palatine of the Rhine."
+  },
+  {
+   "id": "brunswick",
+   "nombre": "Antigua casa de Brunswick",
+   "name": "Old house of Brunswick",
+   "desde": 1235,
+   "hasta": 1409,
+   "raices": [
+    "OTTO1BRUNLUN",
+    "MAGNUS1BRUN"
+   ],
+   "de": "ducados",
+   "texto": "El primer duque y la línea que quedó en Brunswick tras el reparto de 1269. Heredó también Luneburgo.",
+   "text": "The first duke and the line that kept Brunswick after the division of 1269. It also inherited Lüneburg."
+  },
+  {
+   "id": "luneburgo1",
+   "nombre": "Antigua casa de Luneburgo",
+   "name": "Old house of Lüneburg",
+   "desde": 1269,
+   "hasta": 1369,
+   "raices": [
+    "JUANLUNEBURGO"
+   ],
+   "de": "brunswick",
+   "texto": "Cuatro duques en un siglo. Se extinguió con Guillermo II en 1369.",
+   "text": "Four dukes in a century. It died out with William II in 1369."
+  },
+  {
+   "id": "grubenhagen",
+   "nombre": "Línea de Grubenhagen",
+   "name": "Line of Grubenhagen",
+   "desde": 1291,
+   "hasta": 1596,
+   "raices": [
+    "ADELAIDEBRUN",
+    "ANNABRUNBAV",
+    "HELVISBRUNSCYP",
+    "ISABELGRUBSOND"
+   ],
+   "de": "brunswick",
+   "texto": "Rama menor de Brunswick con pocas tierras y bodas lejanas: una de sus hijas se casó con un emperador bizantino y otra fue reina de Chipre.",
+   "text": "A junior Brunswick branch with little land and distant marriages: one of its daughters married a Byzantine emperor and another was queen of Cyprus."
+  },
+  {
+   "id": "wolfenbuttel1",
+   "nombre": "Línea media de Brunswick",
+   "name": "Middle line of Brunswick",
+   "desde": 1400,
+   "hasta": 1634,
+   "raices": [
+    "ENRIQCLEMBRUN",
+    "CATALINABRUNKUS",
+    "ANNAMARIABRUNSPRUSSIA",
+    "SOPHIAHEDWIGBRUNSWICK",
+    "ANABRUNSWTIROL"
+   ],
+   "de": "brunswick",
+   "texto": "Descendientes de los hijos mayores de Magnus II, divididos entre Wolfenbüttel, Calenberg y Gotinga.",
+   "text": "Descendants of the elder sons of Magnus II, divided between Wolfenbüttel, Calenberg and Göttingen."
+  },
+  {
+   "id": "luneburgo2",
+   "nombre": "Nueva casa de Luneburgo",
+   "name": "New house of Lüneburg",
+   "desde": 1428,
+   "hasta": 1705,
+   "raices": [
+    "BERN1BRUN"
+   ],
+   "de": "brunswick",
+   "texto": "Descendientes de Bernardo I. La Reforma llegó con Ernesto el Confesor, y de ellos salieron las dos líneas finales de la familia.",
+   "text": "Descendants of Bernard I. The Reformation arrived with Ernest the Confessor, and the two last lines of the family came from them."
+  },
+  {
+   "id": "wolfenbuttel2",
+   "nombre": "Nueva casa de Wolfenbüttel",
+   "name": "New house of Wolfenbüttel",
+   "desde": 1635,
+   "hasta": 1884,
+   "raices": [
+    "KARL1BRUN",
+    "ELISABCHRISTINE",
+    "CHARLOTTEBRUNRUS",
+    "ANTHONYULRICHBRUN",
+    "ISABELCRISPRU",
+    "LUISEAMALIEBRUN",
+    "SOPHANTSCS",
+    "JULIANAMARIABRUN"
+   ],
+   "de": "luneburgo2",
+   "texto": "Descendientes de un hijo de Ernesto el Confesor. Casaron a sus hijas con emperadores y reyes, y dieron a Prusia varios generales.",
+   "text": "Descendants of a son of Ernest the Confessor. They married their daughters to emperors and kings, and gave Prussia several generals."
+  },
+  {
+   "id": "hannover",
+   "nombre": "Casa de Hannover",
+   "name": "House of Hanover",
+   "desde": 1636,
+   "hasta": 1866,
+   "raices": [
+    "GEORGEBRUNSCAL",
+    "WILHELMINEAMALIA"
+   ],
+   "de": "luneburgo2",
+   "texto": "Descendientes del duque Jorge de Calenberg. Electores desde 1692 y reyes de Gran Bretaña desde 1714.",
+   "text": "Descendants of Duke George of Calenberg. Electors from 1692 and kings of Great Britain from 1714."
+  }
+ ],
+ "matrimonios": [
+  {
+   "anio": 1168,
+   "personas": [
+    "ENRIQLEON",
+    "MATILDAING"
+   ],
+   "texto": "Lo unió a los Plantagenet, que lo acogieron en el destierro.",
+   "text": "It tied him to the Plantagenets, who took him in during his exile."
+  },
+  {
+   "anio": 1658,
+   "personas": [
+    "ERNSTAUGUSTHAN",
+    "SOPHIAPALHAN"
+   ],
+   "texto": "Por ella llegó el derecho a la corona británica.",
+   "text": "Through her came the right to the British crown."
+  },
+  {
+   "anio": 1682,
+   "personas": [
+    "GEORGE1GB",
+    "SOPHIADOROTHEACELLE"
+   ],
+   "texto": "Reunió las tierras de Celle y Hannover. Acabó en divorcio, y ella pasó más de treinta años confinada en Ahlden.",
+   "text": "It brought the lands of Celle and Hanover together. It ended in divorce, and she spent more than thirty years confined at Ahlden."
+  },
+  {
+   "anio": 1705,
+   "personas": [
+    "GEORGE2GB",
+    "CAROLINEANSB"
+   ],
+   "texto": "Carolina gobernó como regente durante varias ausencias del rey.",
+   "text": "Caroline governed as regent during several of the king's absences."
+  },
+  {
+   "anio": 1708,
+   "personas": [
+    "ELISABCHRISTINE",
+    "CARLOS6HRE"
+   ],
+   "texto": "La princesa de Wolfenbüttel se convirtió al catolicismo. Su hija fue María Teresa.",
+   "text": "The princess of Wolfenbüttel converted to Catholicism. Her daughter was Maria Theresa."
+  }
+ ],
+ "maximo": 1815,
+ "cortes": [
+  1160,
+  1200,
+  1209,
+  1240,
+  1260,
+  1300,
+  1340,
+  1371,
+  1405,
+  1430,
+  1500,
+  1540,
+  1600,
+  1640,
+  1680,
+  1700,
+  1720,
+  1750,
+  1780,
+  1805,
+  1815
+ ],
+ "cronologia": [
+  {
+   "anio": 1070,
+   "texto": "Welf IV recibe el ducado de Baviera.",
+   "text": "Welf IV receives the duchy of Bavaria."
+  },
+  {
+   "anio": 1180,
+   "texto": "Enrique el León pierde sus dos ducados.",
+   "text": "Henry the Lion loses his two duchies."
+  },
+  {
+   "anio": 1209,
+   "texto": "Otón IV es coronado emperador.",
+   "text": "Otto IV is crowned emperor."
+  },
+  {
+   "anio": 1235,
+   "texto": "Nace el ducado de Brunswick-Luneburgo.",
+   "text": "The duchy of Brunswick-Lüneburg is created."
+  },
+  {
+   "anio": 1269,
+   "texto": "Primer reparto entre Brunswick y Luneburgo.",
+   "text": "First division between Brunswick and Lüneburg."
+  },
+  {
+   "anio": 1388,
+   "texto": "Los hijos de Magnus II aseguran Luneburgo.",
+   "text": "The sons of Magnus II secure Lüneburg."
+  },
+  {
+   "anio": 1530,
+   "texto": "Ernesto el Confesor firma la Confesión de Augsburgo.",
+   "text": "Ernest the Confessor signs the Augsburg Confession."
+  },
+  {
+   "anio": 1692,
+   "texto": "Hannover se convierte en electorado.",
+   "text": "Hanover becomes an electorate."
+  },
+  {
+   "anio": 1714,
+   "texto": "Jorge I sube al trono británico.",
+   "text": "George I ascends the British throne."
+  },
+  {
+   "anio": 1814,
+   "texto": "Hannover pasa a ser un reino.",
+   "text": "Hanover becomes a kingdom."
+  },
+  {
+   "anio": 1837,
+   "texto": "Se separan las coronas británica y hannoveriana.",
+   "text": "The British and Hanoverian crowns are separated."
+  },
+  {
+   "anio": 1866,
+   "texto": "Prusia se anexiona Hannover.",
+   "text": "Prussia annexes Hanover."
+  }
+ ],
+ "conEnlace": [
+  "FED1BARBARROJA",
+  "FED2HOH",
+  "MAGNUS2BRUN",
+  "JACOBO1ING",
+  "OTTO1BRUNLUN"
+ ]
+}

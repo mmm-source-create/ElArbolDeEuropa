@@ -3,6 +3,69 @@
  "linaje": [
   "Wittelsbach"
  ],
+ "fundador": {
+  "id": "OTTO1BAV",
+  "texto": "Conde palatino de Baviera y compañero de armas de Federico Barbarroja, que le entregó el ducado en 1180.",
+  "text": "Count palatine of Bavaria and comrade-in-arms of Frederick Barbarossa, who gave him the duchy in 1180."
+ },
+ "capitulos": [
+  {
+   "id": "origen",
+   "periodo": "1180–1255",
+   "titulo": "El ducado de Baviera",
+   "title": "The duchy of Bavaria",
+   "texto": "La familia procedía de los condes de Scheyern y tomó hacia 1115 el nombre de su castillo de Wittelsbach. Otón I de Baviera salvó en 1155 al ejército de Federico I en un desfiladero cercano a Verona. Cuando el emperador quitó sus ducados a Enrique el León, le dio Baviera. Luis I de Baviera y Otón II de Baviera convirtieron un título en un territorio, a medida que se extinguían otras familias condales. En 1214 obtuvieron además el Palatinado del Rin, que daba a su titular un lugar entre los príncipes que elegían al rey.",
+   "text": "The family came from the counts of Scheyern and took the name of its castle of Wittelsbach around 1115. Otto I of Bavaria saved the army of Frederick I in a gorge near Verona in 1155. When the emperor took his duchies from Henry the Lion, he gave him Bavaria. Louis I of Bavaria and Otto II of Bavaria turned a title into a territory as other comital families died out. In 1214 they also obtained the Palatinate of the Rhine, which gave its holder a place among the princes who elected the king."
+  },
+  {
+   "id": "emperador",
+   "periodo": "1255–1347",
+   "titulo": "Un emperador contra el papa",
+   "title": "An emperor against the pope",
+   "texto": "Los hijos de Otón II dividieron el ducado en 1255. De la línea de la Alta Baviera salió Luis IV de Baviera, elegido rey en 1314 en una doble elección. Derrotó y capturó a su rival Habsburgo, Federico el Hermoso, en Mühldorf en 1322. El papa lo excomulgó, y Luis se hizo coronar en Roma en 1328 sin su permiso. En 1329 el tratado de Pavía entregó el Palatinado a los descendientes de su hermano Rodolfo. Para sus hijos reunió Brandeburgo, el Tirol y Holanda, pero todas esas tierras se perdieron después.",
+   "text": "The sons of Otto II divided the duchy in 1255. The Upper Bavarian line produced Louis IV of Bavaria, elected king in 1314 in a double election. He defeated and captured his Habsburg rival, Frederick the Fair, at Mühldorf in 1322. The pope excommunicated him, and Louis had himself crowned in Rome in 1328 without his permission. In 1329 the treaty of Pavia handed the Palatinate to the descendants of his brother Rudolf. For his sons he gathered Brandenburg, Tyrol and Holland, but all those lands were later lost."
+  },
+  {
+   "id": "particiones",
+   "periodo": "1347–1506",
+   "titulo": "De cuatro ducados a uno",
+   "title": "From four duchies to one",
+   "texto": "Los hijos y nietos de Luis IV se repartieron el país una y otra vez. Hubo duques en Múnich, Landshut, Ingolstadt y Straubing, que también gobernaron Holanda. Jacoba de Baviera, la última de esa rama, perdió sus condados ante Felipe el Bueno de Borgoña. Isabel de Baviera-Ingolstadt fue reina de Francia. Al morir sin hijos varones Jorge de Baviera-Landshut en 1503, estalló una guerra por su herencia. Alberto IV de Baviera reunió casi todo el ducado y en 1506 fijó la sucesión del primogénito.",
+   "text": "The sons and grandsons of Louis IV divided the country again and again. There were dukes in Munich, Landshut, Ingolstadt and Straubing, who also governed Holland. Jacqueline of Bavaria, the last of that branch, lost her counties to Philip the Good of Burgundy. Isabeau of Bavaria was queen of France. When George of Bavaria-Landshut died without sons in 1503, a war broke out over his inheritance. Albert IV of Bavaria reunited almost the whole duchy and in 1506 fixed the succession of the firstborn."
+  },
+  {
+   "id": "palatinado",
+   "periodo": "1329–1559",
+   "titulo": "Los electores del Rin",
+   "title": "The electors on the Rhine",
+   "texto": "La Bula de Oro de 1356 confirmó el voto electoral de los condes palatinos y no el de los duques bávaros. Ruperto I fundó en 1386 la Universidad de Heidelberg. Su sobrino nieto Ruperto de Alemania fue rey desde 1400 y no logró llegar a Roma para ser coronado emperador. Sus hijos fundaron las ramas de Simmern, Zweibrücken y Neumarkt; de esta última salió Cristóbal de Baviera, rey de los tres reinos nórdicos. Otón Enrique del Palatinado introdujo la Reforma y con él acabó la línea antigua.",
+   "text": "The Golden Bull of 1356 confirmed the electoral vote of the counts palatine and not that of the Bavarian dukes. Rupert I founded the University of Heidelberg in 1386. His great-nephew Rupert of Germany was king from 1400 and failed to reach Rome to be crowned emperor. His sons founded the branches of Simmern, Zweibrücken and Neumarkt; the last produced Christopher of Bavaria, king of the three Nordic kingdoms. Otto Henry of the Palatinate introduced the Reformation and the old line ended with him."
+  },
+  {
+   "id": "treinta-anos",
+   "periodo": "1559–1648",
+   "titulo": "Primos en bandos opuestos",
+   "title": "Cousins on opposite sides",
+   "texto": "Los duques de Múnich se hicieron campeones del catolicismo y los electores de Heidelberg, del calvinismo. Federico V del Palatinado aceptó en 1619 la corona de Bohemia. Maximiliano I de Baviera ayudó al emperador a derrotarlo en la Montaña Blanca al año siguiente. Recibió como premio el Alto Palatinado y, en 1623, el voto electoral de su primo. La paz de Westfalia creó en 1648 un octavo voto para el hijo del vencido. Los segundones bávaros gobernaron el Electorado de Colonia desde 1583 hasta 1761.",
+   "text": "The dukes in Munich became champions of Catholicism and the electors in Heidelberg of Calvinism. Frederick V of the Palatinate accepted the crown of Bohemia in 1619. Maximilian I of Bavaria helped the emperor defeat him at the White Mountain the following year. As a reward he received the Upper Palatinate and, in 1623, his cousin's electoral vote. The peace of Westphalia created an eighth vote for the loser's son in 1648. Younger sons of Bavaria governed the Electorate of Cologne from 1583 to 1761."
+  },
+  {
+   "id": "suecia",
+   "periodo": "1654–1720",
+   "titulo": "Tres reyes de Suecia",
+   "title": "Three kings of Sweden",
+   "texto": "Un segundón de Zweibrücken, Juan Casimiro, se casó con una hermana de Gustavo Adolfo. Cuando la reina Cristina abdicó en 1654, la corona pasó al hijo de ambos, Carlos X Gustavo de Suecia. Carlos XI de Suecia recuperó para la corona gran parte de las tierras de la nobleza y reorganizó el ejército. Carlos XII de Suecia perdió ante Pedro el Grande en Poltava en 1709 y murió en Noruega en 1718. Su hermana Ulrica Leonor de Suecia cedió el trono a su marido en 1720.",
+   "text": "A younger son of Zweibrücken, John Casimir, married a sister of Gustavus Adolphus. When Queen Christina abdicated in 1654, the crown passed to their son, Charles X Gustav of Sweden. Charles XI of Sweden recovered much of the nobility's land for the crown and reorganised the army. Charles XII of Sweden lost to Peter the Great at Poltava in 1709 and died in Norway in 1718. His sister Ulrika Eleonora of Sweden gave up the throne to her husband in 1720."
+  },
+  {
+   "id": "reino",
+   "periodo": "1648–1918",
+   "titulo": "De electores a reyes",
+   "title": "From electors to kings",
+   "texto": "Maximiliano II Emanuel de Baviera luchó junto a Francia en la guerra de Sucesión española y pasó años en el exilio. Su hijo Carlos VII del Sacro Imperio fue emperador de 1742 a 1745 mientras los austriacos ocupaban Múnich. La línea bávara acabó en 1777 y Carlos Teodoro del Palatinado-Neoburgo reunió las dos herencias. Le sucedió en 1799 un primo de la rama de Birkenfeld, Maximiliano IV José de Baviera. Aliado de Napoleón, fue rey desde 1806 y dio una constitución a Baviera en 1818. Sus descendientes reinaron hasta la revolución de 1918.",
+   "text": "Maximilian II Emanuel of Bavaria fought beside France in the War of the Spanish Succession and spent years in exile. His son Charles VII of the Holy Roman Empire was emperor from 1742 to 1745 while the Austrians occupied Munich. The Bavarian line ended in 1777 and Charles Theodore of the Palatinate-Neuburg joined the two inheritances. A cousin from the Birkenfeld branch, Maximilian IV Joseph of Bavaria, succeeded him in 1799. An ally of Napoleon, he was king from 1806 and gave Bavaria a constitution in 1818. His descendants reigned until the revolution of 1918."
+  }
+ ],
  "ramas": [
   {
    "id": "primeros",
@@ -193,6 +256,152 @@
    "text": "A junior line of Zweibrücken that gathered the whole inheritance in 1799. Maximilian was king of Bavaria from 1806."
   }
  ],
+ "matrimonios": [
+  {
+   "anio": 1324,
+   "personas": [
+    "LUIS4",
+    "MARG2HEN"
+   ],
+   "texto": "Margarita heredó Holanda, Zelanda y Henao en 1345 y las dejó a sus hijos.",
+   "text": "Margaret inherited Holland, Zeeland and Hainaut in 1345 and left them to her sons."
+  },
+  {
+   "anio": 1342,
+   "personas": [
+    "LUIS5BAV",
+    "MARGTYROL"
+   ],
+   "texto": "Dio el Tirol a la familia hasta 1363, cuando pasó a los Habsburgo.",
+   "text": "It gave Tyrol to the family until 1363, when it passed to the Habsburgs."
+  },
+  {
+   "anio": 1385,
+   "personas": [
+    "ISABBAVIERA",
+    "CARLOS6FRA"
+   ],
+   "texto": "Isabel fue reina de Francia y presidió el consejo durante la enfermedad del rey.",
+   "text": "Isabeau was queen of France and presided over the council during the king's illness."
+  },
+  {
+   "anio": 1613,
+   "personas": [
+    "FED5PALBOH",
+    "ISABELSTUARTPAL"
+   ],
+   "texto": "Unió a los protestantes alemanes con los Estuardo. Su nieto Jorge I heredó Gran Bretaña en 1714.",
+   "text": "It joined the German Protestants to the Stuarts. Their grandson George I inherited Great Britain in 1714."
+  },
+  {
+   "anio": 1671,
+   "personas": [
+    "ISABELCARLOTAPAL",
+    "FELIPE1ORLEANS"
+   ],
+   "texto": "Luis XIV reclamó en nombre de su cuñada parte del Palatinado y lo devastó.",
+   "text": "Louis XIV claimed part of the Palatinate in his sister-in-law's name and laid it waste."
+  }
+ ],
  "maximo": 1444,
- "cortes": [1200, 1240, 1270, 1305, 1335, 1355, 1385, 1410, 1430, 1444, 1470, 1520, 1580, 1615, 1660, 1700, 1744, 1785, 1810]
+ "cortes": [
+  1200,
+  1240,
+  1270,
+  1305,
+  1335,
+  1355,
+  1385,
+  1410,
+  1430,
+  1444,
+  1470,
+  1520,
+  1580,
+  1615,
+  1660,
+  1700,
+  1744,
+  1785,
+  1810
+ ],
+ "cronologia": [
+  {
+   "anio": 1180,
+   "texto": "Otón I recibe el ducado de Baviera.",
+   "text": "Otto I receives the duchy of Bavaria."
+  },
+  {
+   "anio": 1214,
+   "texto": "La familia obtiene el Palatinado del Rin.",
+   "text": "The family obtains the Palatinate of the Rhine."
+  },
+  {
+   "anio": 1255,
+   "texto": "Primera división del ducado.",
+   "text": "First division of the duchy."
+  },
+  {
+   "anio": 1328,
+   "texto": "Luis IV es coronado emperador en Roma.",
+   "text": "Louis IV is crowned emperor in Rome."
+  },
+  {
+   "anio": 1329,
+   "texto": "El tratado de Pavía separa Baviera y el Palatinado.",
+   "text": "The treaty of Pavia separates Bavaria and the Palatinate."
+  },
+  {
+   "anio": 1400,
+   "texto": "Ruperto del Palatinado es elegido rey.",
+   "text": "Rupert of the Palatinate is elected king."
+  },
+  {
+   "anio": 1506,
+   "texto": "Baviera adopta la sucesión del primogénito.",
+   "text": "Bavaria adopts the succession of the firstborn."
+  },
+  {
+   "anio": 1620,
+   "texto": "Maximiliano I vence a su primo Federico V en la Montaña Blanca.",
+   "text": "Maximilian I defeats his cousin Frederick V at the White Mountain."
+  },
+  {
+   "anio": 1654,
+   "texto": "Carlos X Gustavo empieza a reinar en Suecia.",
+   "text": "Charles X Gustav begins to reign in Sweden."
+  },
+  {
+   "anio": 1742,
+   "texto": "Carlos VII es elegido emperador.",
+   "text": "Charles VII is elected emperor."
+  },
+  {
+   "anio": 1777,
+   "texto": "Baviera y el Palatinado vuelven a unirse.",
+   "text": "Bavaria and the Palatinate are joined again."
+  },
+  {
+   "anio": 1806,
+   "texto": "Baviera se convierte en reino.",
+   "text": "Bavaria becomes a kingdom."
+  },
+  {
+   "anio": 1918,
+   "texto": "La revolución pone fin a la monarquía bávara.",
+   "text": "Revolution ends the Bavarian monarchy."
+  }
+ ],
+ "conEnlace": [
+  "FED1BARBARROJA",
+  "ENRIQLEON",
+  "LUIS4",
+  "CARLOS7HRE",
+  "CRISTINASUE",
+  "PETER1RUS",
+  "GEORGE1GB",
+  "FEL3BORG",
+  "OTTO2BAV",
+  "LUIS1BAV"
+ ]
 }

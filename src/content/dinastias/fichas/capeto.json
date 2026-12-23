@@ -1,0 +1,250 @@
+{
+ "casa": "Capeto",
+ "linaje": [
+  "Capeto"
+ ],
+ "fundador": {
+  "id": "LUIS6FRA",
+  "texto": "La casa llegó al trono en 987 con Hugo Capeto. Luis VI es el primero de sus reyes que recoge el Atlas.",
+  "text": "The house reached the throne in 987 with Hugh Capet. Louis VI is the first of its kings recorded in the Atlas."
+ },
+ "capitulos": [
+  {
+   "id": "origen",
+   "periodo": "987–1108",
+   "titulo": "Los reyes de París",
+   "title": "The kings of Paris",
+   "texto": "Los antepasados de la casa fueron los Robertinos, condes de París y señores de tierras entre el Sena y el Loira. Dos de ellos ya habían sido reyes en tiempos de los últimos carolingios. En 987 los grandes del reino eligieron a Hugo Capeto. Él y sus primeros sucesores mandaban de verdad en poco más que París, Orleans y sus alrededores. Para asegurar la herencia, cada rey hizo coronar a su hijo en vida. Esa costumbre convirtió una elección en una dinastía.",
+   "text": "The ancestors of the house were the Robertians, counts of Paris and lords of lands between the Seine and the Loire. Two of them had already been kings in the time of the last Carolingians. In 987 the great men of the kingdom elected Hugh Capet. He and his first successors really ruled little more than Paris, Orléans and their surroundings. To secure the inheritance, each king had his son crowned in his own lifetime. That custom turned an election into a dynasty."
+  },
+  {
+   "id": "dominio",
+   "periodo": "1108–1180",
+   "titulo": "Señores en su propia casa",
+   "title": "Masters in their own house",
+   "texto": "Luis VI de Francia pasó gran parte de su reinado derribando los castillos de los señores que asaltaban los caminos cerca de París. Su consejero, el abad Suger de Saint-Denis, siguió al servicio de su hijo. Luis VII de Francia se casó con Leonor de Aquitania, señora del suroeste del reino, y participó en la Segunda Cruzada. El matrimonio se anuló en 1152. Leonor se casó ese mismo año con Enrique II de Inglaterra, que reunió así un dominio en Francia mucho mayor que el del rey.",
+   "text": "Louis VI of France spent much of his reign pulling down the castles of lords who robbed travellers near Paris. His adviser, Abbot Suger of Saint-Denis, continued in the service of his son. Louis VII of France married Eleanor of Aquitaine, lady of the south-west of the kingdom, and took part in the Second Crusade. The marriage was annulled in 1152. That same year Eleanor married Henry II of England, who thus gathered a domain in France much larger than the king's."
+  },
+  {
+   "id": "conquista",
+   "periodo": "1180–1226",
+   "titulo": "La conquista de Normandía",
+   "title": "The conquest of Normandy",
+   "texto": "Felipe II de Francia, llamado Augusto, cambió esa relación de fuerzas. Entre 1202 y 1204 quitó a Juan I de Inglaterra Normandía, Anjou y otras tierras del Loira. En 1214 venció en Bouvines al emperador Otón IV y al conde de Flandes, aliados de los ingleses. Repartió jueces y administradores por el reino y rodeó París con una muralla. Luis VIII de Francia reinó solo tres años. Su campaña de 1226 llevó el poder real hasta el Mediterráneo, en la guerra contra los cátaros.",
+   "text": "Philip II of France, called Augustus, changed that balance of power. Between 1202 and 1204 he took Normandy, Anjou and other lands on the Loire from John of England. In 1214 at Bouvines he defeated the emperor Otto IV and the count of Flanders, allies of the English. He spread judges and administrators through the kingdom and surrounded Paris with a wall. Louis VIII of France reigned for only three years. His campaign of 1226 took royal power to the Mediterranean, in the war against the Cathars."
+  },
+  {
+   "id": "san-luis",
+   "periodo": "1226–1285",
+   "titulo": "El reino de san Luis",
+   "title": "The kingdom of Saint Louis",
+   "texto": "Luis IX de Francia heredó con doce años y su madre, Blanca de Castilla, gobernó en su nombre. Como rey adulto prohibió los duelos judiciales, atendió las quejas contra sus oficiales y mandó construir la Sainte-Chapelle. Fue a dos cruzadas. En la primera cayó prisionero en Egipto y en la segunda murió ante Túnez en 1270. La Iglesia lo declaró santo en 1297. Su hermano Alfonso de Poitiers gobernó Tolosa, que pasó a la corona a su muerte. Felipe III de Francia murió en 1285 al volver de una guerra contra Aragón.",
+   "text": "Louis IX of France inherited at the age of twelve and his mother, Blanche of Castile, governed in his name. As an adult king he banned trial by combat, heard complaints against his officers and had the Sainte-Chapelle built. He went on two crusades. On the first he was captured in Egypt, and on the second he died before Tunis in 1270. The Church declared him a saint in 1297. His brother Alphonse of Poitiers governed Toulouse, which passed to the crown on his death. Philip III of France died in 1285 while returning from a war against Aragon."
+  },
+  {
+   "id": "felipe-hermoso",
+   "periodo": "1285–1314",
+   "titulo": "Felipe el Hermoso",
+   "title": "Philip the Fair",
+   "texto": "Felipe IV de Francia añadió Navarra y Champaña por su boda con Juana I de Navarra. Rodeado de juristas, defendió que el rey no tenía superior en su reino. Chocó por ello con el papa Bonifacio VIII, al que sus hombres detuvieron en Anagni en 1303. El papado se trasladó después a Aviñón. En 1302 reunió por primera vez los Estados Generales. En 1307 ordenó detener a los templarios y consiguió que el papa suprimiera la orden cinco años más tarde.",
+   "text": "Philip IV of France added Navarre and Champagne through his wedding to Joan I of Navarre. Surrounded by lawyers, he held that the king had no superior in his kingdom. For that reason he clashed with Pope Boniface VIII, whom his men seized at Anagni in 1303. The papacy later moved to Avignon. In 1302 he brought together the Estates General for the first time. In 1307 he ordered the arrest of the Templars and got the pope to suppress the order five years later."
+  },
+  {
+   "id": "final",
+   "periodo": "1314–1328",
+   "titulo": "Tres hermanos sin heredero",
+   "title": "Three brothers without an heir",
+   "texto": "Tres hijos de Felipe IV reinaron en catorce años. Al morir Luis X de Francia nació su hijo Juan I de Francia, que vivió unos días. Su tío Felipe V de Francia apartó del trono a la hija de Luis, y desde entonces las mujeres no heredaron la corona francesa. La exclusión alcanzó también a las hijas de Carlos IV de Francia. En 1328 los grandes eligieron a un primo, Felipe de Valois, frente a Eduardo III de Inglaterra, hijo de una hermana de los últimos reyes. Esa disputa alimentó la guerra de los Cien Años.",
+   "text": "Three sons of Philip IV reigned within fourteen years. After the death of Louis X of France his son John I of France was born and lived a few days. His uncle Philip V of France kept Louis's daughter from the throne, and from then on women did not inherit the French crown. The exclusion also reached the daughters of Charles IV of France. In 1328 the great men chose a cousin, Philip of Valois, over Edward III of England, the son of a sister of the last kings. That dispute fed the Hundred Years' War."
+  }
+ ],
+ "ramas": [
+  {
+   "id": "reyes",
+   "nombre": "De Luis VI a Felipe III",
+   "name": "From Louis VI to Philip III",
+   "desde": 1108,
+   "hasta": 1285,
+   "raices": [
+    "LUIS6FRA"
+   ],
+   "texto": "Seis reyes de padre a hijo, sin una sola crisis de sucesión.",
+   "text": "Six kings from father to son, without a single succession crisis."
+  },
+  {
+   "id": "poitiers",
+   "nombre": "Alfonso de Poitiers",
+   "name": "Alphonse of Poitiers",
+   "desde": 1241,
+   "hasta": 1271,
+   "raices": [
+    "ALPHONSEPOITIERS"
+   ],
+   "de": "reyes",
+   "texto": "Hermano de san Luis, conde de Poitiers y, por matrimonio, de Tolosa. Murió sin hijos y sus tierras pasaron a la corona.",
+   "text": "A brother of Saint Louis, count of Poitiers and, by marriage, of Toulouse. He died without children and his lands passed to the crown."
+  },
+  {
+   "id": "ultimos",
+   "nombre": "Felipe IV y sus hijos",
+   "name": "Philip IV and his sons",
+   "desde": 1285,
+   "hasta": 1328,
+   "raices": [
+    "FEL4FRA"
+   ],
+   "de": "reyes",
+   "texto": "Reyes de Francia y de Navarra. Con Carlos IV se extinguió la línea directa.",
+   "text": "Kings of France and Navarre. The direct line ended with Charles IV."
+  },
+  {
+   "id": "navarra",
+   "nombre": "Juana II, reina de Navarra",
+   "name": "Joan II, queen of Navarre",
+   "desde": 1328,
+   "hasta": 1349,
+   "raices": [
+    "JUANA2NAV"
+   ],
+   "de": "ultimos",
+   "texto": "La hija de Luis X, apartada del trono francés, recuperó Navarra en 1328 y la dejó a los Évreux.",
+   "text": "The daughter of Louis X, kept from the French throne, recovered Navarre in 1328 and left it to the house of Évreux."
+  }
+ ],
+ "matrimonios": [
+  {
+   "anio": 1137,
+   "personas": [
+    "LUIS7FRA",
+    "ELEANORAQUIT"
+   ],
+   "texto": "Unió Aquitania a la corona durante quince años. Su anulación la llevó a los Plantagenet.",
+   "text": "It joined Aquitaine to the crown for fifteen years. Its annulment took it to the Plantagenets."
+  },
+  {
+   "anio": 1200,
+   "personas": [
+    "LUIS8FRA",
+    "BLANCACAST"
+   ],
+   "texto": "Selló una tregua con Inglaterra. Blanca fue dos veces regente de Francia.",
+   "text": "It sealed a truce with England. Blanche was twice regent of France."
+  },
+  {
+   "anio": 1234,
+   "personas": [
+    "LUIS9",
+    "MARGPROV"
+   ],
+   "texto": "Acercó Provenza a la órbita francesa.",
+   "text": "It brought Provence into the French orbit."
+  },
+  {
+   "anio": 1284,
+   "personas": [
+    "FEL4FRA",
+    "JUANA1NAV"
+   ],
+   "texto": "Aportó Navarra y Champaña.",
+   "text": "It brought Navarre and Champagne."
+  },
+  {
+   "anio": 1308,
+   "personas": [
+    "ISABFRAING",
+    "EDUARDO2ING"
+   ],
+   "texto": "Su hijo Eduardo III reclamó por ella la corona de Francia.",
+   "text": "Their son Edward III claimed the crown of France through her."
+  }
+ ],
+ "maximo": 1312,
+ "cortes": [
+  1120,
+  1150,
+  1180,
+  1203,
+  1215,
+  1230,
+  1250,
+  1260,
+  1275,
+  1290,
+  1305,
+  1310,
+  1312,
+  1318,
+  1325,
+  1340
+ ],
+ "cronologia": [
+  {
+   "anio": 987,
+   "texto": "Hugo Capeto es elegido rey.",
+   "text": "Hugh Capet is elected king."
+  },
+  {
+   "anio": 1108,
+   "texto": "Luis VI empieza a reinar.",
+   "text": "Louis VI begins to reign."
+  },
+  {
+   "anio": 1152,
+   "texto": "Se anula el matrimonio de Luis VII y Leonor de Aquitania.",
+   "text": "The marriage of Louis VII and Eleanor of Aquitaine is annulled."
+  },
+  {
+   "anio": 1204,
+   "texto": "Felipe II ocupa Normandía.",
+   "text": "Philip II occupies Normandy."
+  },
+  {
+   "anio": 1214,
+   "texto": "Victoria de Bouvines.",
+   "text": "Victory at Bouvines."
+  },
+  {
+   "anio": 1270,
+   "texto": "Luis IX muere ante Túnez.",
+   "text": "Louis IX dies before Tunis."
+  },
+  {
+   "anio": 1297,
+   "texto": "Luis IX es canonizado.",
+   "text": "Louis IX is canonised."
+  },
+  {
+   "anio": 1302,
+   "texto": "Primera reunión de los Estados Generales.",
+   "text": "First meeting of the Estates General."
+  },
+  {
+   "anio": 1312,
+   "texto": "El papa suprime la Orden del Temple.",
+   "text": "The pope suppresses the Order of the Temple."
+  },
+  {
+   "anio": 1316,
+   "texto": "Juan I vive y reina unos días.",
+   "text": "John I lives and reigns for a few days."
+  },
+  {
+   "anio": 1328,
+   "texto": "Muere Carlos IV y la corona pasa a los Valois.",
+   "text": "Charles IV dies and the crown passes to the Valois."
+  }
+ ],
+ "conEnlace": [
+  "LUIS6FRA",
+  "LUIS7FRA",
+  "FEL2FRA",
+  "LUIS9",
+  "FEL4FRA",
+  "CARLOS4FRA",
+  "JUANSINTIERRA",
+  "EDUARDO3ING",
+  "OTTO4HRE",
+  "FEL6FRA",
+  "BLANCACAST"
+ ]
+}

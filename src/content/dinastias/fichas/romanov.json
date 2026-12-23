@@ -1,0 +1,245 @@
+{
+ "casa": "Romanov",
+ "linaje": [
+  "Romanov"
+ ],
+ "fundador": {
+  "id": "MIKHAIL1RUS",
+  "texto": "Elegido zar por una asamblea en 1613, con dieciséis años, después de quince años sin una dinastía estable.",
+  "text": "Elected tsar by an assembly in 1613, at the age of sixteen, after fifteen years without a stable dynasty."
+ },
+ "capitulos": [
+  {
+   "id": "boyardos",
+   "periodo": "1547–1613",
+   "titulo": "La familia de la zarina",
+   "title": "The tsarina's family",
+   "texto": "Los Romanov descienden de Andréi Kobyla, un noble moscovita del siglo XIV. Su suerte cambió en 1547, cuando Iván IV de Rusia eligió como esposa a Anastasia Románovna Zajárina. Su hermano Nikita fue uno de los hombres más influyentes de la corte. Borís Godunov vio en los hijos de Nikita a unos rivales y los desterró hacia 1600. Al mayor, Fiódor Nikítich Románov, lo obligó a hacerse monje. Con el nombre de Filareto fue después patriarca de Moscú.",
+   "text": "The Romanovs descend from Andrei Kobyla, a Muscovite noble of the fourteenth century. Their luck changed in 1547, when Ivan IV of Russia chose Anastasia Romanovna Zakharina as his wife. Her brother Nikita was one of the most influential men at court. Boris Godunov saw rivals in Nikita's sons and exiled them around 1600. He forced the eldest, Feodor Nikitich Romanov, to become a monk. Under the name of Filaret he was later patriarch of Moscow."
+  },
+  {
+   "id": "zares",
+   "periodo": "1613–1682",
+   "titulo": "Los primeros zares",
+   "title": "The first tsars",
+   "texto": "En febrero de 1613 una asamblea del reino eligió a Miguel I de Rusia, resobrino de la zarina Anastasia. Su padre Filareto volvió del cautiverio polaco en 1619 y gobernó a su lado hasta morir en 1633. Alejo I de Rusia promulgó en 1649 un código que ató definitivamente a los campesinos a la tierra. Ganó a Polonia la orilla izquierda del Dniéper y Kiev. Las reformas del patriarca Nikon provocaron un cisma en la Iglesia rusa. Fiódor III de Rusia reinó seis años y murió sin hijos.",
+   "text": "In February 1613 an assembly of the realm elected Michael I of Russia, great-nephew of the tsarina Anastasia. His father Filaret returned from Polish captivity in 1619 and governed at his side until his death in 1633. Alexis I of Russia issued a code in 1649 that bound the peasants to the land for good. He won the left bank of the Dnieper and Kiev from Poland. The reforms of Patriarch Nikon caused a schism in the Russian Church. Feodor III of Russia reigned for six years and died without children."
+  },
+  {
+   "id": "pedro",
+   "periodo": "1682–1725",
+   "titulo": "Pedro el Grande",
+   "title": "Peter the Great",
+   "texto": "En 1682 fueron coronados a la vez dos hermanastros, Iván V de Rusia y Pedro I de Rusia. Gobernó por ellos su hermana Sofía hasta 1689. Pedro viajó por Europa para aprender a construir barcos y fundó San Petersburgo en 1703, en tierras recién quitadas a Suecia. Venció a Carlos XII en Poltava en 1709. La paz de Nystad le dio el Báltico oriental en 1721, y ese año tomó el título de emperador. Su hijo Alexéi Petróvich huyó al extranjero y murió preso en 1718, condenado por traición.",
+   "text": "In 1682 two half-brothers were crowned together, Ivan V of Russia and Peter I of Russia. Their sister Sophia governed for them until 1689. Peter travelled through Europe to learn how to build ships and founded Saint Petersburg in 1703, on land newly taken from Sweden. He defeated Charles XII at Poltava in 1709. The peace of Nystad gave him the eastern Baltic in 1721, and that year he took the title of emperor. His son Alexei Petrovich fled abroad and died in prison in 1718, condemned for treason."
+  },
+  {
+   "id": "palacio",
+   "periodo": "1725–1762",
+   "titulo": "El tiempo de las emperatrices",
+   "title": "The time of the empresses",
+   "texto": "Pedro había decretado que cada soberano eligiera a su heredero, pero murió sin nombrarlo. La guardia puso en el trono a su viuda, Catalina I de Rusia. Después reinó su nieto Pedro II, último varón de la línea, muerto a los catorce años. Ana de Rusia, hija de Iván V, rompió las condiciones que le habían impuesto los nobles y gobernó sin límites. Dejó el trono a un niño de dos meses, Iván VI de Rusia. Isabel I de Rusia lo derrocó en noviembre de 1741 con ayuda de la guardia y lo hizo encerrar de por vida.",
+   "text": "Peter had decreed that each sovereign should choose an heir, but he died without naming one. The guards put his widow on the throne, Catherine I of Russia. His grandson Peter II reigned next, the last male of the line, who died at fourteen. Anna of Russia, daughter of Ivan V, broke the conditions the nobles had imposed on her and ruled without limits. She left the throne to a two-month-old child, Ivan VI of Russia. Elizabeth of Russia overthrew him in November 1741 with the help of the guards and had him locked up for life."
+  },
+  {
+   "id": "herencia",
+   "periodo": "1762–1917",
+   "titulo": "El apellido continúa",
+   "title": "The name goes on",
+   "texto": "Isabel I de Rusia no tuvo hijos y nombró heredero a su sobrino Pedro III de Rusia, hijo de Ana Petrovna y del duque de Holstein-Gottorp. Reinó seis meses en 1762, hasta que su esposa Catalina II de Rusia lo apartó del trono. Los emperadores posteriores descienden de esta pareja. Por línea masculina eran Holstein-Gottorp, una rama de los Oldemburgo, pero conservaron el apellido Romanov. Pablo I de Rusia fijó en 1797 la sucesión por orden de primogenitura masculina. El último, Nicolás II, abdicó en 1917.",
+   "text": "Elizabeth of Russia had no children and named as heir her nephew Peter III of Russia, son of Anna Petrovna and the duke of Holstein-Gottorp. He reigned for six months in 1762, until his wife Catherine II of Russia removed him from the throne. The later emperors descend from this couple. In the male line they were Holstein-Gottorps, a branch of the Oldenburgs, but they kept the Romanov name. In 1797 Paul I of Russia fixed the succession by male primogeniture. The last of them, Nicholas II, abdicated in 1917."
+  }
+ ],
+ "ramas": [
+  {
+   "id": "boyardos",
+   "nombre": "Boyardos de Moscú",
+   "name": "Boyars of Moscow",
+   "desde": 1547,
+   "hasta": 1613,
+   "raices": [
+    "ROMANYURIEVICH"
+   ],
+   "texto": "Familia de la primera esposa de Iván IV, con Filareto, patriarca y padre del primer zar.",
+   "text": "The family of Ivan IV's first wife, with Filaret, patriarch and father of the first tsar."
+  },
+  {
+   "id": "zares",
+   "nombre": "Primeros zares",
+   "name": "First tsars",
+   "desde": 1613,
+   "hasta": 1682,
+   "raices": [
+    "MIKHAIL1RUS"
+   ],
+   "de": "boyardos",
+   "texto": "Miguel I, Alejo I y Fiódor III.",
+   "text": "Michael I, Alexis I and Feodor III."
+  },
+  {
+   "id": "ivan",
+   "nombre": "Línea de Iván V",
+   "name": "Line of Ivan V",
+   "desde": 1682,
+   "hasta": 1741,
+   "raices": [
+    "IVAN5RUS",
+    "IVAN6RUS"
+   ],
+   "de": "zares",
+   "texto": "Descendientes del zar enfermo que reinó junto a Pedro. Dio a la emperatriz Ana y a Iván VI, nieto por línea femenina de una hermana de esta.",
+   "text": "Descendants of the ailing tsar who reigned beside Peter. It produced the empress Anna and Ivan VI, grandson through his mother of Anna's sister."
+  },
+  {
+   "id": "pedro",
+   "nombre": "Línea de Pedro I",
+   "name": "Line of Peter I",
+   "desde": 1682,
+   "hasta": 1762,
+   "raices": [
+    "PETER1RUS"
+   ],
+   "de": "zares",
+   "texto": "Pedro el Grande, su nieto Pedro II y sus hijas Ana e Isabel.",
+   "text": "Peter the Great, his grandson Peter II and his daughters Anna and Elizabeth."
+  },
+  {
+   "id": "holstein",
+   "nombre": "Holstein-Gottorp-Romanov",
+   "name": "Holstein-Gottorp-Romanov",
+   "desde": 1762,
+   "hasta": 1917,
+   "raices": [
+    "MARIAPAVLOVNA"
+   ],
+   "de": "pedro",
+   "texto": "Descendientes de Ana Petrovna y de Pedro III. En el Atlas sus soberanos figuran con la casa de Oldemburgo.",
+   "text": "Descendants of Anna Petrovna and Peter III. In the Atlas their sovereigns appear under the house of Oldenburg."
+  }
+ ],
+ "matrimonios": [
+  {
+   "anio": 1547,
+   "personas": [
+    "ANASTASIAROM",
+    "IVAN4RUS"
+   ],
+   "texto": "Emparentó a los Romanov con la dinastía de Rúrik y fue el origen de su derecho al trono.",
+   "text": "It related the Romanovs to the dynasty of Rurik and was the origin of their claim to the throne."
+  },
+  {
+   "anio": 1671,
+   "personas": [
+    "ALEXIS1RUS",
+    "NATALYANARYSH"
+   ],
+   "texto": "Segundo matrimonio del zar. Su hijo fue Pedro el Grande.",
+   "text": "The tsar's second marriage. Their son was Peter the Great."
+  },
+  {
+   "anio": 1711,
+   "personas": [
+    "ALEXEIPETROVICH",
+    "CHARLOTTEBRUNRUS"
+   ],
+   "texto": "Primera boda de un heredero ruso con una princesa alemana. Su hijo fue Pedro II.",
+   "text": "The first wedding of a Russian heir to a German princess. Their son was Peter II."
+  },
+  {
+   "anio": 1712,
+   "personas": [
+    "PETER1RUS",
+    "CATHERINE1RUS"
+   ],
+   "texto": "El zar se casó en público con su compañera, una antigua sirvienta de Livonia que después reinó.",
+   "text": "The tsar publicly married his companion, a former servant from Livonia who later reigned."
+  },
+  {
+   "anio": 1725,
+   "personas": [
+    "ANNAPETROVNA",
+    "CHARLESFREDHG"
+   ],
+   "texto": "De esta boda desciende la segunda línea de los Romanov.",
+   "text": "The second line of the Romanovs descends from this wedding."
+  }
+ ],
+ "maximo": 1743,
+ "cortes": [
+  1613,
+  1630,
+  1645,
+  1660,
+  1680,
+  1690,
+  1705,
+  1722,
+  1728,
+  1735,
+  1741,
+  1743,
+  1755
+ ],
+ "cronologia": [
+  {
+   "anio": 1547,
+   "texto": "Anastasia Románovna se casa con Iván IV.",
+   "text": "Anastasia Romanovna marries Ivan IV."
+  },
+  {
+   "anio": 1613,
+   "texto": "Miguel I es elegido zar.",
+   "text": "Michael I is elected tsar."
+  },
+  {
+   "anio": 1649,
+   "texto": "Código que fija la servidumbre.",
+   "text": "Code that fixes serfdom."
+  },
+  {
+   "anio": 1682,
+   "texto": "Coronación conjunta de Iván V y Pedro I.",
+   "text": "Joint coronation of Ivan V and Peter I."
+  },
+  {
+   "anio": 1703,
+   "texto": "Fundación de San Petersburgo.",
+   "text": "Foundation of Saint Petersburg."
+  },
+  {
+   "anio": 1709,
+   "texto": "Victoria de Poltava.",
+   "text": "Victory at Poltava."
+  },
+  {
+   "anio": 1721,
+   "texto": "Paz de Nystad y título imperial.",
+   "text": "Peace of Nystad and imperial title."
+  },
+  {
+   "anio": 1730,
+   "texto": "Muere Pedro II, último varón de la línea.",
+   "text": "Peter II dies, the last male of the line."
+  },
+  {
+   "anio": 1741,
+   "texto": "Isabel I toma el poder.",
+   "text": "Elizabeth takes power."
+  },
+  {
+   "anio": 1762,
+   "texto": "El trono pasa a la línea de Holstein-Gottorp.",
+   "text": "The throne passes to the line of Holstein-Gottorp."
+  }
+ ],
+ "conEnlace": [
+  "PETER1RUS",
+  "PETER2RUS",
+  "ANNAIVANOVNA",
+  "ANNAPETROVNA",
+  "CARLOS12SUE",
+  "CATHERINE1RUS",
+  "CATHERINE2RUS",
+  "PAUL1RUS"
+ ]
+}

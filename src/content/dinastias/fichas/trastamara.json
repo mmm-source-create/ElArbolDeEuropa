@@ -1,0 +1,243 @@
+{
+ "casa": "Trastámara",
+ "linaje": [
+  "Trastámara",
+  "Trastámara-Nápoles"
+ ],
+ "fundador": {
+  "id": "ENRIQ2CAST",
+  "texto": "Hijo ilegítimo de Alfonso XI. Mató a su hermanastro, el rey Pedro I, en Montiel en 1369 y fundó la dinastía.",
+  "text": "An illegitimate son of Alfonso XI. He killed his half-brother, King Peter I, at Montiel in 1369 and founded the dynasty."
+ },
+ "capitulos": [
+  {
+   "id": "origen",
+   "periodo": "1366–1390",
+   "titulo": "Una corona ganada por las armas",
+   "title": "A crown won by arms",
+   "texto": "Enrique II de Castilla era uno de los hijos que Alfonso XI tuvo con Leonor de Guzmán. Se rebeló contra Pedro I con ayuda de Aragón, de Francia y de las compañías de mercenarios de Du Guesclin. Para pagar a sus partidarios repartió tantas tierras y títulos que se le llamó el de las Mercedes. Juan I de Castilla quiso reinar también en Portugal en nombre de su mujer y fue derrotado en Aljubarrota en 1385. Una boda cerró después el pleito con los descendientes de Pedro I.",
+   "text": "Henry II of Castile was one of the sons whom Alfonso XI had with Leonor de Guzmán. He rebelled against Peter I with the help of Aragon, France and Du Guesclin's companies of mercenaries. To pay his supporters he gave away so many lands and titles that he was called Henry of the Favours. John I of Castile also wanted to reign in Portugal in his wife's name and was defeated at Aljubarrota in 1385. A wedding later closed the dispute with the descendants of Peter I."
+  },
+  {
+   "id": "castilla",
+   "periodo": "1390–1454",
+   "titulo": "El rey y los infantes de Aragón",
+   "title": "The king and the infantes of Aragon",
+   "texto": "Enrique III de Castilla recuperó parte del poder que los grandes habían ganado y apoyó la conquista de las Canarias. Murió con veintisiete años. Durante la minoría de Juan II de Castilla gobernaron la reina Catalina y el infante Fernando, que en 1410 tomó Antequera. Ya adulto, el rey dejó el gobierno a don Álvaro de Luna. Los hijos de Fernando, los infantes de Aragón, poseían grandes señoríos en Castilla y lucharon contra el privado durante décadas. Luna los venció en Olmedo en 1445 y murió en el cadalso en 1453.",
+   "text": "Henry III of Castile recovered part of the power the great nobles had gained and supported the conquest of the Canary Islands. He died at the age of twenty-seven. During the minority of John II of Castile, Queen Catherine and the infante Ferdinand governed; Ferdinand took Antequera in 1410. As an adult, the king left government to Álvaro de Luna. Ferdinand's sons, the infantes of Aragon, held great lordships in Castile and fought the favourite for decades. Luna defeated them at Olmedo in 1445 and died on the scaffold in 1453."
+  },
+  {
+   "id": "aragon",
+   "periodo": "1412–1479",
+   "titulo": "Aragón, Nápoles y Navarra",
+   "title": "Aragon, Naples and Navarre",
+   "texto": "Martín I de Aragón murió sin heredero y en 1412 los compromisarios reunidos en Caspe eligieron a Fernando I de Aragón, sobrino suyo y regente de Castilla. Su hijo Alfonso V de Aragón conquistó Nápoles en 1442 y se quedó a vivir allí, rodeado de humanistas. Juan II de Aragón fue también rey de Navarra por su primera mujer. Se enfrentó a su hijo Carlos de Viana, y de aquella disputa nació una guerra civil en Cataluña que duró diez años.",
+   "text": "Martin I of Aragon died without an heir, and in 1412 the delegates who met at Caspe elected Ferdinand I of Aragon, his nephew and the regent of Castile. His son Alfonso V of Aragon conquered Naples in 1442 and stayed there, surrounded by humanists. John II of Aragon was also king of Navarre through his first wife. He clashed with his son Charles of Viana, and from that dispute came a civil war in Catalonia that lasted ten years."
+  },
+  {
+   "id": "sucesion",
+   "periodo": "1454–1479",
+   "titulo": "La guerra por Castilla",
+   "title": "The war for Castile",
+   "texto": "Enrique IV de Castilla tuvo que ver cómo los nobles lo destronaban en efigie en Ávila en 1465. Muchos negaron que su hija Juana de Castilla fuera suya, y la llamaron la Beltraneja. En 1468 el rey reconoció como heredera a su hermana Isabel I de Castilla. Ella se casó al año siguiente, sin su permiso, con Fernando II de Aragón. Al morir Enrique en 1474 estalló la guerra. Portugal apoyó a Juana, pero la batalla de Toro y la paz de Alcáçovas de 1479 confirmaron a Isabel.",
+   "text": "Henry IV of Castile had to watch the nobles dethrone him in effigy at Ávila in 1465. Many denied that his daughter Joanna of Castile was his, and called her la Beltraneja. In 1468 the king recognised his sister Isabella I of Castile as his heir. The following year, without his permission, she married Ferdinand II of Aragon. When Henry died in 1474, war broke out. Portugal supported Joanna, but the battle of Toro and the peace of Alcáçovas of 1479 confirmed Isabella."
+  },
+  {
+   "id": "reyes-catolicos",
+   "periodo": "1479–1516",
+   "titulo": "Los Reyes Católicos",
+   "title": "The Catholic Monarchs",
+   "texto": "Isabel y Fernando gobernaron juntos dos coronas que conservaron sus leyes. En 1492 conquistaron Granada, expulsaron a los judíos que no quisieron bautizarse y pagaron el primer viaje de Colón. El papa les concedió el título de Reyes Católicos. Su tropa, mandada por el Gran Capitán, venció a los franceses en Nápoles, y Fernando incorporó Navarra en 1512. Casaron a sus hijos con las familias de Portugal, Austria e Inglaterra para aislar a Francia. Su único hijo varón, Juan, murió en 1497.",
+   "text": "Isabella and Ferdinand governed together two crowns that kept their own laws. In 1492 they conquered Granada, expelled the Jews who refused baptism and paid for Columbus's first voyage. The pope granted them the title of Catholic Monarchs. Their troops, commanded by the Great Captain, defeated the French in Naples, and Ferdinand incorporated Navarre in 1512. They married their children into the families of Portugal, Austria and England in order to isolate France. Their only son, John, died in 1497."
+  },
+  {
+   "id": "final",
+   "periodo": "1458–1555",
+   "titulo": "Nápoles y la última reina",
+   "title": "Naples and the last queen",
+   "texto": "Alfonso V dejó Nápoles a su hijo ilegítimo, Fernando I de Nápoles, que reprimió con dureza dos revueltas de los barones. La invasión francesa de 1494 hizo pasar por el trono a tres reyes en dos años. Federico I de Nápoles perdió el reino en 1501, cuando Francia y Aragón se lo repartieron. En España la heredera fue Juana I de Castilla, casada con Felipe de Habsburgo. Vivió encerrada en Tordesillas desde 1509 hasta su muerte en 1555, reina de nombre mientras gobernaba su hijo Carlos V.",
+   "text": "Alfonso V left Naples to his illegitimate son, Ferdinand I of Naples, who harshly put down two revolts of the barons. The French invasion of 1494 saw three kings pass through the throne in two years. Frederick I of Naples lost the kingdom in 1501, when France and Aragon divided it. In Spain the heiress was Joanna I of Castile, married to Philip of Habsburg. She lived shut away at Tordesillas from 1509 until her death in 1555, queen in name while her son Charles V governed."
+  }
+ ],
+ "ramas": [
+  {
+   "id": "castilla",
+   "nombre": "Castilla y León",
+   "name": "Castile and León",
+   "desde": 1366,
+   "hasta": 1504,
+   "raices": [
+    "ENRIQ2CAST",
+    "FADRIQUEALFCAST"
+   ],
+   "miembros": [
+    "LEONALB"
+   ],
+   "texto": "Los descendientes de Enrique II, hasta Isabel I. Los Enríquez, almirantes de Castilla, vienen de su hermano Fadrique.",
+   "text": "The descendants of Henry II, down to Isabella I. The Enríquez, admirals of Castile, come from his brother Fadrique."
+  },
+  {
+   "id": "aragon",
+   "nombre": "Aragón, Navarra y Sicilia",
+   "name": "Aragon, Navarre and Sicily",
+   "desde": 1412,
+   "hasta": 1555,
+   "raices": [
+    "FERN1ARAG"
+   ],
+   "de": "castilla",
+   "texto": "Línea de Fernando I, elegido en Caspe. Termina con Juana I, también reina de Castilla.",
+   "text": "The line of Ferdinand I, elected at Caspe. It ends with Joanna I, also queen of Castile."
+  },
+  {
+   "id": "napoles",
+   "nombre": "Nápoles",
+   "name": "Naples",
+   "desde": 1458,
+   "hasta": 1501,
+   "raices": [
+    "FERN1NAP"
+   ],
+   "miembros": [
+    "GIOVANNAARAGCOL"
+   ],
+   "de": "aragon",
+   "texto": "Descendientes ilegítimos de Alfonso V, reyes de Nápoles durante cuarenta y tres años.",
+   "text": "Illegitimate descendants of Alfonso V, kings of Naples for forty-three years."
+  }
+ ],
+ "matrimonios": [
+  {
+   "anio": 1388,
+   "personas": [
+    "ENRIQ3CAST",
+    "CATALANC"
+   ],
+   "texto": "Unió a los nietos de los dos hermanastros enemigos y cerró la disputa por la corona.",
+   "text": "It joined the grandchildren of the two warring half-brothers and closed the dispute over the crown."
+  },
+  {
+   "anio": 1420,
+   "personas": [
+    "JUAN2ARAG",
+    "BLANCA1NAV"
+   ],
+   "texto": "Llevó la corona de Navarra a la familia.",
+   "text": "It took the crown of Navarre to the family."
+  },
+  {
+   "anio": 1469,
+   "personas": [
+    "ISAB1CAST",
+    "FERN2ARAG"
+   ],
+   "texto": "Unió en una pareja las coronas de Castilla y Aragón.",
+   "text": "It joined the crowns of Castile and Aragon in one couple."
+  },
+  {
+   "anio": 1496,
+   "personas": [
+    "JUANA1CAST",
+    "FEL1CAST"
+   ],
+   "texto": "Entregó toda la herencia a los Habsburgo.",
+   "text": "It handed the whole inheritance to the Habsburgs."
+  },
+  {
+   "anio": 1509,
+   "personas": [
+    "CATARAG",
+    "ENRIQ8ING"
+   ],
+   "texto": "Su anulación separó a Inglaterra de Roma.",
+   "text": "Its annulment separated England from Rome."
+  }
+ ],
+ "maximo": 1497,
+ "cortes": [
+  1370,
+  1385,
+  1400,
+  1414,
+  1430,
+  1450,
+  1465,
+  1478,
+  1490,
+  1497,
+  1498,
+  1503,
+  1510
+ ],
+ "cronologia": [
+  {
+   "anio": 1369,
+   "texto": "Enrique II mata a Pedro I en Montiel.",
+   "text": "Henry II kills Peter I at Montiel."
+  },
+  {
+   "anio": 1385,
+   "texto": "Derrota de Aljubarrota.",
+   "text": "Defeat at Aljubarrota."
+  },
+  {
+   "anio": 1412,
+   "texto": "El Compromiso de Caspe da Aragón a la familia.",
+   "text": "The Compromise of Caspe gives Aragon to the family."
+  },
+  {
+   "anio": 1442,
+   "texto": "Alfonso V conquista Nápoles.",
+   "text": "Alfonso V conquers Naples."
+  },
+  {
+   "anio": 1469,
+   "texto": "Boda de Isabel y Fernando en Valladolid.",
+   "text": "Wedding of Isabella and Ferdinand at Valladolid."
+  },
+  {
+   "anio": 1474,
+   "texto": "Isabel se proclama reina de Castilla.",
+   "text": "Isabella is proclaimed queen of Castile."
+  },
+  {
+   "anio": 1492,
+   "texto": "Conquista de Granada y primer viaje de Colón.",
+   "text": "Conquest of Granada and Columbus's first voyage."
+  },
+  {
+   "anio": 1501,
+   "texto": "Federico I pierde Nápoles.",
+   "text": "Frederick I loses Naples."
+  },
+  {
+   "anio": 1512,
+   "texto": "Fernando incorpora Navarra.",
+   "text": "Ferdinand incorporates Navarre."
+  },
+  {
+   "anio": 1516,
+   "texto": "Muere Fernando II.",
+   "text": "Ferdinand II dies."
+  },
+  {
+   "anio": 1555,
+   "texto": "Muere Juana I, última reina de la casa.",
+   "text": "Joanna I, the last queen of the house, dies."
+  }
+ ],
+ "conEnlace": [
+  "ALF11",
+  "PEDRO1CAST",
+  "JUAN1CAST",
+  "JUAN2CAST",
+  "ENRIQ4CAST",
+  "JUANABELTRANEJA",
+  "FERN2ARAG",
+  "ISAB1CAST",
+  "CARLOS5",
+  "MARTIN1ARAG",
+  "FERN1NAP",
+  "CATALANC"
+ ]
+}

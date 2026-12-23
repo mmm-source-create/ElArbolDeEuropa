@@ -4,6 +4,61 @@
   "Oldemburgo",
   "Holstein-Gottorp"
  ],
+ "fundador": {
+  "id": "EGILMAR1OLD",
+  "texto": "Conde documentado desde 1091 en la frontera entre Sajonia y Frisia. Es el primer antepasado seguro de la casa.",
+  "text": "A count recorded from 1091 on the border between Saxony and Frisia. He is the first certain ancestor of the house."
+ },
+ "capitulos": [
+  {
+   "id": "condes",
+   "periodo": "1091–1448",
+   "titulo": "Condes entre Sajonia y Frisia",
+   "title": "Counts between Saxony and Frisia",
+   "texto": "Egilmar I de Oldemburgo aparece en un documento de 1091. Sus descendientes levantaron el castillo de Oldemburgo, junto al río Hunte, y gobernaron a la sombra de los duques de Sajonia. La caída de Enrique el León en 1180 los dejó como condes dependientes solo del emperador. Durante dos siglos y medio lucharon contra los campesinos frisones y con el arzobispo de Bremen. Dietrich de Oldemburgo se casó con Eduviges, de la casa de Schauenburg, y esa boda abrió a sus hijos el camino hacia el norte.",
+   "text": "Egilmar I of Oldenburg appears in a document of 1091. His descendants raised the castle of Oldenburg, on the river Hunte, and governed in the shadow of the dukes of Saxony. The fall of Henry the Lion in 1180 left them as counts who depended only on the emperor. For two and a half centuries they fought the Frisian peasants and the archbishop of Bremen. Dietrich of Oldenburg married Hedwig, of the house of Schauenburg, and that wedding opened the way north for his sons."
+  },
+  {
+   "id": "union",
+   "periodo": "1448–1523",
+   "titulo": "La corona de tres reinos",
+   "title": "The crown of three kingdoms",
+   "texto": "En 1448 el consejo danés buscaba un rey y ofreció la corona al joven conde Cristián I de Dinamarca. En 1460 los nobles de Schleswig y Holstein lo eligieron también señor, con la condición de que los dos países siguieran juntos. Sus sucesores intentaron mantener la unión con Noruega y Suecia. Cristián II de Dinamarca conquistó Estocolmo en 1520 e hizo ejecutar a decenas de nobles y ciudadanos. La matanza provocó la rebelión de Gustavo Vasa. Tres años después los propios daneses expulsaron al rey.",
+   "text": "In 1448 the Danish council was looking for a king and offered the crown to the young count Christian I of Denmark. In 1460 the nobles of Schleswig and Holstein also elected him as their lord, on condition that the two lands remained together. His successors tried to maintain the union with Norway and Sweden. Christian II of Denmark took Stockholm in 1520 and had dozens of nobles and townsmen executed. The massacre provoked the rebellion of Gustav Vasa. Three years later the Danes themselves expelled the king."
+  },
+  {
+   "id": "reforma",
+   "periodo": "1523–1660",
+   "titulo": "Reyes luteranos",
+   "title": "Lutheran kings",
+   "texto": "Federico I de Dinamarca sustituyó a su sobrino. Su hijo Cristián III de Dinamarca ganó una guerra civil, implantó el luteranismo en 1536 y sometió Noruega. En 1544 repartió los ducados con sus hermanos, y de Adolfo de Holstein-Gottorp nació una rama que acabaría aliada con Suecia. Cristián IV de Dinamarca fundó ciudades y levantó palacios, pero fracasó en la guerra de los Treinta Años. En 1658 Dinamarca tuvo que ceder a Suecia Escania y las provincias vecinas.",
+   "text": "Frederick I of Denmark replaced his nephew. His son Christian III of Denmark won a civil war, established Lutheranism in 1536 and subdued Norway. In 1544 he shared the duchies with his brothers, and a branch that would end up allied with Sweden descended from Adolf of Holstein-Gottorp. Christian IV of Denmark founded towns and raised palaces, but failed in the Thirty Years' War. In 1658 Denmark had to cede Scania and the neighbouring provinces to Sweden."
+  },
+  {
+   "id": "absolutos",
+   "periodo": "1660–1773",
+   "titulo": "El rey absoluto y el problema de los ducados",
+   "title": "The absolute king and the problem of the duchies",
+   "texto": "Federico III de Dinamarca aprovechó el descontento de los estados para hacer hereditaria la corona en 1660. La Ley Real de 1665 dio al rey un poder sin límites escritos. Dos años después murió Antonio Günther de Oldemburgo, último conde de la rama antigua, y el condado pasó a la corona danesa. El conflicto con los Gottorp siguió hasta que Dinamarca ocupó su parte de Schleswig en la Gran Guerra del Norte. En 1773 un acuerdo con Rusia cambió Holstein por Oldemburgo.",
+   "text": "Frederick III of Denmark used the discontent of the estates to make the crown hereditary in 1660. The Royal Law of 1665 gave the king a power with no written limits. Two years later Anthony Günther of Oldenburg, the last count of the old branch, died, and the county passed to the Danish crown. The conflict with the Gottorps continued until Denmark occupied their share of Schleswig in the Great Northern War. In 1773 an agreement with Russia exchanged Holstein for Oldenburg."
+  },
+  {
+   "id": "rusia-suecia",
+   "periodo": "1751–1818",
+   "titulo": "Los Gottorp en Suecia y en Rusia",
+   "title": "The Gottorps in Sweden and Russia",
+   "texto": "La rama derrotada obtuvo dos tronos. Adolfo Federico de Suecia fue elegido heredero en 1743 por deseo de la zarina Isabel y reinó desde 1751. Gustavo III de Suecia recuperó el poder de la corona con un golpe de Estado y murió en 1792 tras un atentado en un baile de máscaras. En Rusia, Pedro III de Rusia era hijo de un duque de Gottorp y de una hija de Pedro el Grande. Su mujer, Catalina II, lo derrocó a los seis meses. Todos los zares posteriores desde Pablo I de Rusia descienden por vía masculina de los Oldemburgo.",
+   "text": "The defeated branch obtained two thrones. Adolf Frederick of Sweden was elected heir in 1743 at the wish of the empress Elizabeth and reigned from 1751. Gustav III of Sweden restored the power of the crown with a coup and died in 1792 after an attack at a masked ball. In Russia, Peter III of Russia was the son of a duke of Gottorp and a daughter of Peter the Great. His wife, Catherine II, overthrew him after six months. All the later tsars from Paul I of Russia descend in the male line from the Oldenburgs."
+  },
+  {
+   "id": "siglo-xix",
+   "periodo": "1773–1863",
+   "titulo": "Dos Estados y un final danés",
+   "title": "Two states and a Danish ending",
+   "texto": "El condado de Oldemburgo se convirtió en ducado para Federico Augusto I de Oldemburgo y fue gran ducado desde 1815. En Dinamarca, Federico VI de Dinamarca perdió Noruega en 1814 por su alianza con Napoleón. Federico VII de Dinamarca firmó en 1849 la primera constitución y murió en 1863 sin hijos. Con él acabó la línea real antigua. Le sucedió Cristián IX, de la rama de Glücksburg, que también desciende de los Oldemburgo y de la que proceden los reyes actuales de Dinamarca y Noruega.",
+   "text": "The county of Oldenburg became a duchy for Frederick Augustus I of Oldenburg and was a grand duchy from 1815. In Denmark, Frederick VI of Denmark lost Norway in 1814 because of his alliance with Napoleon. Frederick VII of Denmark signed the first constitution in 1849 and died without children in 1863. The old royal line ended with him. He was succeeded by Christian IX, of the Glücksburg branch, which also descends from the Oldenburgs and from which the present kings of Denmark and Norway come."
+  }
+ ],
  "ramas": [
   {
    "id": "condes",
@@ -106,6 +161,144 @@
    "text": "A junior branch of Gottorp that received the county in 1773 and the ducal title in 1777. It governed Oldenburg until 1918."
   }
  ],
+ "matrimonios": [
+  {
+   "anio": 1449,
+   "personas": [
+    "CRISTIAN1NORD",
+    "DOROTHEABRAND"
+   ],
+   "texto": "Dorotea era la viuda del rey anterior. La boda reforzó la posición del rey recién elegido.",
+   "text": "Dorothea was the previous king's widow. The wedding strengthened the position of the newly elected king."
+  },
+  {
+   "anio": 1469,
+   "personas": [
+    "MARGDINESCOCIA",
+    "JAMES3SCOT"
+   ],
+   "texto": "Las Orcadas y las Shetland quedaron en prenda por la dote y ya no volvieron a Noruega.",
+   "text": "Orkney and Shetland were pledged for the dowry and never returned to Norway."
+  },
+  {
+   "anio": 1515,
+   "personas": [
+    "CRISTIAN2DIN",
+    "ISABAUST"
+   ],
+   "texto": "Alió a Dinamarca con los Habsburgo y dio a sus hijas un lugar en la política de Carlos V.",
+   "text": "It allied Denmark with the Habsburgs and gave their daughters a place in the policy of Charles V."
+  },
+  {
+   "anio": 1589,
+   "personas": [
+    "ANADINAMARCA",
+    "JACOBO1ING"
+   ],
+   "texto": "Ana fue reina de Escocia y, desde 1603, también de Inglaterra.",
+   "text": "Anne was queen of Scotland and, from 1603, also of England."
+  },
+  {
+   "anio": 1745,
+   "personas": [
+    "PETER3RUS",
+    "CATHERINE2RUS"
+   ],
+   "texto": "De este matrimonio descienden los zares hasta 1917.",
+   "text": "The tsars until 1917 descend from this marriage."
+  }
+ ],
  "maximo": 1815,
- "cortes": [1220, 1270, 1360, 1430, 1455, 1460, 1499, 1520, 1540, 1590, 1630, 1665, 1690, 1725, 1755, 1780, 1805, 1810, 1815]
+ "cortes": [
+  1220,
+  1270,
+  1360,
+  1430,
+  1455,
+  1460,
+  1499,
+  1520,
+  1540,
+  1590,
+  1630,
+  1665,
+  1690,
+  1725,
+  1755,
+  1780,
+  1805,
+  1810,
+  1815
+ ],
+ "cronologia": [
+  {
+   "anio": 1091,
+   "texto": "Primera noticia de Egilmar I.",
+   "text": "First record of Egilmar I."
+  },
+  {
+   "anio": 1448,
+   "texto": "Cristián I es elegido rey de Dinamarca.",
+   "text": "Christian I is elected king of Denmark."
+  },
+  {
+   "anio": 1460,
+   "texto": "Schleswig y Holstein eligen señor al rey danés.",
+   "text": "Schleswig and Holstein elect the Danish king as their lord."
+  },
+  {
+   "anio": 1520,
+   "texto": "Matanza de Estocolmo.",
+   "text": "The Stockholm Bloodbath."
+  },
+  {
+   "anio": 1536,
+   "texto": "Dinamarca adopta la Reforma.",
+   "text": "Denmark adopts the Reformation."
+  },
+  {
+   "anio": 1660,
+   "texto": "La corona danesa se hace hereditaria.",
+   "text": "The Danish crown becomes hereditary."
+  },
+  {
+   "anio": 1667,
+   "texto": "Se extingue la rama de los condes.",
+   "text": "The branch of the counts dies out."
+  },
+  {
+   "anio": 1751,
+   "texto": "Adolfo Federico empieza a reinar en Suecia.",
+   "text": "Adolf Frederick begins to reign in Sweden."
+  },
+  {
+   "anio": 1762,
+   "texto": "Pedro III llega al trono de Rusia y es derrocado.",
+   "text": "Peter III reaches the Russian throne and is overthrown."
+  },
+  {
+   "anio": 1773,
+   "texto": "Holstein se cambia por Oldemburgo.",
+   "text": "Holstein is exchanged for Oldenburg."
+  },
+  {
+   "anio": 1814,
+   "texto": "La paz de Kiel separa Noruega de Dinamarca.",
+   "text": "The peace of Kiel separates Norway from Denmark."
+  },
+  {
+   "anio": 1863,
+   "texto": "Muere Federico VII, último rey danés de la línea antigua.",
+   "text": "Frederick VII, the last Danish king of the old line, dies."
+  }
+ ],
+ "conEnlace": [
+  "ENRIQLEON",
+  "GUSTAV1VASA",
+  "CATHERINE2RUS",
+  "PETER1RUS",
+  "ELIZABETHPETROVNA",
+  "CRISTIAN1NORD",
+  "FRED7DEN"
+ ]
 }
