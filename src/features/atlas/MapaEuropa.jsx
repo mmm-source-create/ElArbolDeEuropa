@@ -1,6 +1,8 @@
 import {renderImperialOverlay} from '../../cartography/imperialOverlay.js';
 import {IMPERIAL_FRAME_RANGE} from '../../cartography/imperialFrame.js';
 import {MAP_READING_GUIDE} from '../../content/mapReadingGuide.js';
+import CrownyTip from '../../components/crowny/CrownyTip.jsx';
+import lupa from '../../components/crowny/poses/lupa.js';
 import './atlas-skeleton.css';
 import {authorityColor} from '../../cartography/mapColors.js';
 import {locationLabel} from '../../cartography/locationLabels.js';
@@ -635,6 +637,7 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
             {(entry.governments||[entry.government]).filter(Boolean).map((government,i)=><small key={i}>{term(government.titulo)} · {term(government.condicion)} · {government.desde}–{government.hasta}</small>)}
             {mapAuthoritySources(entry).length ? mapAuthoritySources(entry).map(source => <a key={source.url+'|'+source.locator} href={source.url} target="_blank" rel="noreferrer">{term(source.title)}{source.locator ? ` · ${en?(source.locatorEn||englishNote(source.locator)):source.locator}` : ''}</a>) : entry.relationship?.sources.length || entry.crownRelation || entry.regionalEvidence ? null : <small className="mapa-region-unsourced">{tr('Sin fuente específica para esta afirmación.','No specific source for this statement.')}</small>}
           </li>)}</ul>}
+          {inspectedRegion?.claims.length > 0 && <CrownyTip id="pretension" pose={lupa} locale={locale} title={tr('¿Gobernaba o solo tenía el título?','Did they rule, or only hold the title?')}>{tr('El color del mapa muestra quién gobernaba la región ese año. Quien llevaba el título sin controlarla aparece aquí abajo, en «Títulos y pretensiones».','The colour on the map shows who governed the region that year. Anyone who held the title without controlling it is listed below, under “Titles and claims”.')}</CrownyTip>}
           {inspectedRegion?.claims.length > 0 && <details className="mapa-title-claims"><summary>{tr('Títulos y pretensiones · sin color de dominio','Titles and claims · no territorial colour')}</summary><ul>{inspectedRegion.claims.map((entry, i) => <li key={`${entry.person.id}-${entry.territory}-${i}`}>
             <span className="mapa-authority-badge mapa-authority-titular">{entry.relationship?.type==='dependencia'?tr('Dependencia dinástica y militar · gobierno propio','Dynastic and military dependency · own government'):term(AUTHORITY_LABELS[entry.kind])}</span>
             <strong>{term(entry.territory)}</strong><button type="button" className="mapa-region-person" onClick={() => onSelectPersona?.(entry.person.id)}>{entry.person.nombre}</button>
