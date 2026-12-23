@@ -15,6 +15,7 @@ src/generated/
 public/personas-meta/
 public/territorios-meta/
 public/dinastias-meta/
+public/dinastias-mapa/
 public/tree-base.json
 
 # Renderizador temporal y muestra de fichas estáticas.

@@ -1,0 +1,150 @@
+{
+ "casa": "Borbón",
+ "linaje": [
+  "Borbón",
+  "Borbón-Condé",
+  "Borbón-Orleans",
+  "Borbón-Parma"
+ ],
+ "ramas": [
+  {
+   "id": "duques",
+   "nombre": "Duques de Borbón",
+   "name": "Dukes of Bourbon",
+   "desde": 1272,
+   "hasta": 1521,
+   "raices": [
+    "ROB1CLER"
+   ],
+   "miembros": [
+    "MARIABORBON",
+    "BONABORBONSAB"
+   ],
+   "texto": "Descendientes de Roberto de Clermont y de Beatriz, heredera del señorío. Luis I fue el primer duque, en 1327. La línea mayor terminó en 1521 con Susana de Borbón.",
+   "text": "Descendants of Robert of Clermont and Beatrice, heiress of the lordship. Louis I was the first duke, in 1327. The senior line ended in 1521 with Suzanne of Bourbon."
+  },
+  {
+   "id": "vendome",
+   "nombre": "La Marche y Vendôme",
+   "name": "La Marche and Vendôme",
+   "desde": 1342,
+   "hasta": 1589,
+   "raices": [
+    "JAIME1MARCH"
+   ],
+   "miembros": [
+    "ANABORBMARCH",
+    "CHARLOTTEBOURBONORANGE"
+   ],
+   "de": "duques",
+   "texto": "Línea de Jaime I, hijo menor de Luis I. Juan I obtuvo Vendôme por matrimonio y de esa herencia salió Antonio de Borbón, rey consorte de Navarra.",
+   "text": "The line of James I, a younger son of Louis I. John I obtained Vendôme by marriage, and from that inheritance came Antoine of Bourbon, king consort of Navarre."
+  },
+  {
+   "id": "montpensier",
+   "nombre": "Borbón-Montpensier",
+   "name": "Bourbon-Montpensier",
+   "desde": 1426,
+   "hasta": 1527,
+   "raices": [
+    "LUIS1MONTPENSIER"
+   ],
+   "de": "duques",
+   "texto": "Rama de Luis I de Montpensier. Carlos III, casado con Susana, reunió el ducado y lo perdió en 1523 al pasarse al servicio de Carlos V.",
+   "text": "The branch of Louis I of Montpensier. Charles III, married to Suzanne, held the duchy and lost it in 1523 when he entered the service of Charles V."
+  },
+  {
+   "id": "conde",
+   "nombre": "Borbón-Condé",
+   "name": "Bourbon-Condé",
+   "desde": 1546,
+   "hasta": 1830,
+   "raices": [
+    "LUIS1CONDE"
+   ],
+   "miembros": [
+    "MARIABORBONSOISSONS"
+   ],
+   "de": "vendome",
+   "texto": "Príncipes de la sangre que descienden de Luis I de Condé, hermano de Antonio de Borbón. De ellos salió también la línea de Soissons.",
+   "text": "Princes of the blood descended from Louis I of Condé, brother of Antoine of Bourbon. The line of Soissons also came from them."
+  },
+  {
+   "id": "francia",
+   "nombre": "Reyes de Francia",
+   "name": "Kings of France",
+   "desde": 1589,
+   "hasta": 1830,
+   "raices": [
+    "ENRIQ4FRA"
+   ],
+   "de": "vendome",
+   "texto": "Enrique IV heredó la corona francesa en 1589, al extinguirse los Valois. Su línea reinó hasta 1792 y volvió con Luis XVIII.",
+   "text": "Henry IV inherited the French crown in 1589, when the Valois died out. His line reigned until 1792 and returned with Louis XVIII."
+  },
+  {
+   "id": "orleans",
+   "nombre": "Borbón-Orleans",
+   "name": "Bourbon-Orléans",
+   "desde": 1661,
+   "hasta": 1848,
+   "raices": [
+    "FELIPE1ORLEANS"
+   ],
+   "miembros": [
+    "LUISAISABELORL"
+   ],
+   "de": "francia",
+   "texto": "Línea de Felipe I, hermano de Luis XIV. Felipe II fue regente de Francia durante la minoría de Luis XV.",
+   "text": "The line of Philip I, brother of Louis XIV. Philip II was regent of France during the minority of Louis XV."
+  },
+  {
+   "id": "espana",
+   "nombre": "Borbones de España",
+   "name": "Bourbons of Spain",
+   "desde": 1700,
+   "raices": [
+    "FEL5ESP"
+   ],
+   "miembros": [
+    "MARIANAVICT",
+    "CARLOTAJOAQ"
+   ],
+   "de": "francia",
+   "texto": "Felipe V, nieto de Luis XIV, recibió la monarquía hispánica en 1700 y la conservó tras la guerra de Sucesión.",
+   "text": "Philip V, grandson of Louis XIV, received the Spanish monarchy in 1700 and kept it after the War of the Succession."
+  },
+  {
+   "id": "napoles",
+   "nombre": "Borbones de Nápoles y Sicilia",
+   "name": "Bourbons of Naples and Sicily",
+   "desde": 1759,
+   "hasta": 1861,
+   "raices": [
+    "FERN4NAP"
+   ],
+   "de": "espana",
+   "texto": "Carlos, hijo de Felipe V, dejó los reinos del sur a su hijo Fernando IV en 1759, al heredar España.",
+   "text": "Charles, a son of Philip V, left the southern kingdoms to his son Ferdinand IV in 1759, when he inherited Spain."
+  },
+  {
+   "id": "parma",
+   "nombre": "Borbón-Parma",
+   "name": "Bourbon-Parma",
+   "desde": 1748,
+   "hasta": 1859,
+   "raices": [
+    "FERNPARMA"
+   ],
+   "miembros": [
+    "ISABPARMAAUST",
+    "MARIALUISAPARMA"
+   ],
+   "de": "espana",
+   "texto": "La paz de Aquisgrán entregó Parma en 1748 a Felipe, hijo menor de Felipe V. Sus descendientes gobernaron también Etruria y Lucca.",
+   "text": "The peace of Aix-la-Chapelle gave Parma in 1748 to Philip, a younger son of Philip V. His descendants also governed Etruria and Lucca."
+  }
+ ],
+ "maximo": 1700,
+ "cortes": [1335, 1355, 1380, 1420, 1470, 1515, 1560, 1600, 1650, 1690, 1700, 1720, 1750, 1780, 1804, 1815]
+}

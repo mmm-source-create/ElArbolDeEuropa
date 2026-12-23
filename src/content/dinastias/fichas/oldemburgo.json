@@ -1,0 +1,111 @@
+{
+ "casa": "Oldemburgo",
+ "linaje": [
+  "Oldemburgo",
+  "Holstein-Gottorp"
+ ],
+ "ramas": [
+  {
+   "id": "condes",
+   "nombre": "Condes de Oldemburgo",
+   "name": "Counts of Oldenburg",
+   "desde": 1091,
+   "hasta": 1667,
+   "raices": [
+    "EGILMAR1OLD"
+   ],
+   "miembros": [
+    "WILBRANDUTR"
+   ],
+   "texto": "Línea de origen, en la Baja Sajonia. Cristián I cedió el condado a su hermano Gerardo y sus descendientes lo tuvieron hasta la muerte de Antonio Günther en 1667.",
+   "text": "The original line, in Lower Saxony. Christian I ceded the county to his brother Gerard, whose descendants held it until the death of Anthony Günther in 1667."
+  },
+  {
+   "id": "dinamarca",
+   "nombre": "Reyes de Dinamarca y Noruega",
+   "name": "Kings of Denmark and Norway",
+   "desde": 1448,
+   "hasta": 1863,
+   "raices": [
+    "CRISTIAN1NORD"
+   ],
+   "de": "condes",
+   "texto": "Cristián I fue elegido rey de Dinamarca en 1448 y de Noruega en 1450. Su línea reinó en Dinamarca hasta 1863 y perdió Noruega en 1814.",
+   "text": "Christian I was elected king of Denmark in 1448 and of Norway in 1450. His line reigned in Denmark until 1863 and lost Norway in 1814."
+  },
+  {
+   "id": "sonderburg",
+   "nombre": "Sonderburg y Augustenburg",
+   "name": "Sonderburg and Augustenburg",
+   "desde": 1564,
+   "hasta": 1881,
+   "raices": [
+    "JUANSOND"
+   ],
+   "miembros": [
+    "CAROLINAAUGDIN"
+   ],
+   "de": "dinamarca",
+   "texto": "Descendientes de Juan de Sonderburg, hijo de Cristián III, con pequeños dominios en Schleswig y Holstein.",
+   "text": "Descendants of John of Sonderburg, a son of Christian III, with small lands in Schleswig and Holstein."
+  },
+  {
+   "id": "gottorp",
+   "nombre": "Holstein-Gottorp",
+   "name": "Holstein-Gottorp",
+   "desde": 1544,
+   "hasta": 1762,
+   "raices": [
+    "ADOLFHOLGOTT"
+   ],
+   "de": "dinamarca",
+   "texto": "Línea de Adolfo, hijo de Federico I, que recibió parte de los ducados en 1544. Se alió con Suecia y de ella salieron reyes suecos y zares.",
+   "text": "The line of Adolf, a son of Frederick I, who received part of the duchies in 1544. It allied with Sweden, and Swedish kings and Russian emperors came from it."
+  },
+  {
+   "id": "suecia",
+   "nombre": "Reyes de Suecia",
+   "name": "Kings of Sweden",
+   "desde": 1751,
+   "hasta": 1818,
+   "raices": [
+    "ADOLFOFEDERICOSUE"
+   ],
+   "miembros": [
+    "CAROLAVASA"
+   ],
+   "de": "gottorp",
+   "texto": "Adolfo Federico fue elegido heredero sueco en 1743 y reinó desde 1751. La línea terminó en el trono con Carlos XIII en 1818.",
+   "text": "Adolf Frederick was elected heir to Sweden in 1743 and reigned from 1751. The line left the throne with Charles XIII in 1818."
+  },
+  {
+   "id": "rusia",
+   "nombre": "Emperadores de Rusia",
+   "name": "Emperors of Russia",
+   "desde": 1762,
+   "hasta": 1917,
+   "raices": [
+    "PETER3RUS"
+   ],
+   "de": "gottorp",
+   "texto": "Pedro III, hijo de una hija de Pedro el Grande, heredó Rusia en 1762. Pablo I renunció a Holstein en 1773 y sus descendientes reinaron hasta 1917.",
+   "text": "Peter III, son of a daughter of Peter the Great, inherited Russia in 1762. Paul I gave up Holstein in 1773, and his descendants reigned until 1917."
+  },
+  {
+   "id": "duques",
+   "nombre": "Duques de Oldemburgo",
+   "name": "Dukes of Oldenburg",
+   "desde": 1773,
+   "hasta": 1918,
+   "raices": [
+    "FEDERICOAUGOLD",
+    "GEORGLUDWIGHG"
+   ],
+   "de": "gottorp",
+   "texto": "Rama menor de Gottorp que recibió el condado en 1773 y el título ducal en 1777. Gobernó Oldemburgo hasta 1918.",
+   "text": "A junior branch of Gottorp that received the county in 1773 and the ducal title in 1777. It governed Oldenburg until 1918."
+  }
+ ],
+ "maximo": 1815,
+ "cortes": [1220, 1270, 1360, 1430, 1455, 1460, 1499, 1520, 1540, 1590, 1630, 1665, 1690, 1725, 1755, 1780, 1805, 1810, 1815]
+}

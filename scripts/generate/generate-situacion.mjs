@@ -4,7 +4,6 @@
 // silhouette of Europe (public/mapas/europa-silueta.svg, committed). Written to
 // src/generated/territorySituation.json, which generate-territorios.mjs reads.
 import fs from 'node:fs/promises';
-import sharp from 'sharp';
 import {PERSONAS} from '../../src/data/personas.js';
 import {TERRITORIOS, componentesDe} from '../../src/data/territorios.js';
 import {gobiernosDe} from '../../src/domain/genealogy/personAccessors.js';
@@ -12,48 +11,13 @@ import {europeMosaicAt} from '../../src/cartography/europePanorama.js';
 import {pilotLocationsFor, pilotImperialFrameFor} from '../../src/cartography/locationMapPilot.js';
 import {CASOS_SITUACION} from './situacion-casos.mjs';
 import {maskPath} from '../lib/contours.mjs';
+import {WIDTH, HEIGHT, cells, cutOut, frame} from '../lib/cell-raster.mjs';
 
 const YEARS = [1205, 1230, 1260, 1290, 1320, 1350, 1380, 1410, 1440, 1470, 1500, 1530, 1560, 1590, 1620, 1650, 1680, 1710, 1740, 1770, 1788, 1800];
 // Years that only the special cases need (situacion-casos.mjs).
 const EXTRA_YEARS = [...new Set(Object.values(CASOS_SITUACION).map(caso => caso.anio))].filter(year => !YEARS.includes(year));
-const WIDTH = 1260, HEIGHT = 960;
 const read = async file => JSON.parse(await fs.readFile(`data/cartography/${file}`, 'utf8'));
 const data = {...await read('corridor-locations.json'), burgundy: await read('burgundian-locations.json')};
-const svg = await fs.readFile('data/cartography/euv-locations-crop.svg', 'utf8');
-
-// Cell number of every pixel: each cell is painted with its own flat colour.
-const cellNumber = new Map();
-const painted = svg.replace(/<text[\s\S]*?<\/text>/g, '')
-  .replace(/<rect id="svg-background"([^>]*?)fill="[^"]*"/, '<rect id="svg-background"$1fill="#000000"')
-  .replace(/style="background-color:#faf7ef"/, '')
-  .replace(/ style="fill:#d8d6ce;stroke:#d8d6ce;stroke-width:0\.08"/g, '')
-  .replace(/<path id="([^"]+)" fill="#d8d6ce" stroke="#d8d6ce"/g, (_, id) => {
-    cellNumber.set(id, cellNumber.size + 1);
-    const color = `#${cellNumber.size.toString(16).padStart(6, '0')}`;
-    return `<path id="${id}" shape-rendering="crispEdges" fill="${color}" stroke="${color}"`;
-  });
-const {data: pixels, info} = await sharp(Buffer.from(painted)).resize({width: WIDTH, height: HEIGHT, kernel: 'nearest', fit: 'fill'}).removeAlpha().raw().toBuffer({resolveWithObject: true});
-const cells = new Int32Array(WIDTH * HEIGHT);
-for (let i = 0; i < cells.length; i++) {
-  const at = i * info.channels, n = (pixels[at] << 16) | (pixels[at + 1] << 8) | pixels[at + 2];
-  cells[i] = n <= cellNumber.size ? n : 0;
-}
-// Pixels of each cell, so that a territory only visits its own.
-const pixelsOf = Array.from({length: cellNumber.size + 1}, () => []);
-for (let i = 0; i < cells.length; i++) if (cells[i]) pixelsOf[cells[i]].push(i);
-// Mask of a set of cells, cut to its bounding box.
-function cutOut(ids) {
-  let x0 = WIDTH, y0 = HEIGHT, x1 = -1, y1 = -1;
-  const lists = [...ids].map(id => pixelsOf[cellNumber.get(id)]).filter(list => list?.length);
-  for (const list of lists) for (const i of list) {
-    const x = i % WIDTH, y = (i - x) / WIDTH;
-    if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y;
-  }
-  if (x1 < 0) return null;
-  const width = x1 - x0 + 1, height = y1 - y0 + 1, mask = new Uint8Array(width * height);
-  for (const list of lists) for (const i of list) { const x = i % WIDTH; mask[((i - x) / WIDTH - y0) * width + x - x0] = 1; }
-  return {mask, width, height, x0, y0, x1, y1};
-}
 
 if (process.argv.includes('--silueta')) {
   const land = Uint8Array.from(cells, n => n > 0 ? 1 : 0);
@@ -92,14 +56,6 @@ const own = (name, year) => {
   const a = identity.get(name)?.get(year), b = jurisdiction.get(name)?.get(year);
   return (b?.size || 0) > (a?.size || 0) ? b : a;
 };
-
-// A frame of at least a quarter of the map, so that a small county still shows
-// a coast or a familiar outline around it.
-function frame({x0, y0, x1, y1}) {
-  const w = Math.min(WIDTH, Math.max(400, (x1 - x0) * 1.5, (y1 - y0) * 1.5 * 4 / 3)), h = w * 3 / 4;
-  const clamp = (value, max) => Math.round(Math.max(0, Math.min(max, value)));
-  return [clamp((x0 + x1) / 2 - w / 2, WIDTH - w), clamp((y0 + y1) / 2 - h / 2, HEIGHT - h), Math.round(w), Math.round(h)];
-}
 
 // The cells of a special case: its own, plus those of the territories it governed.
 function special(name, {anio, con = [], sin = []}) {
