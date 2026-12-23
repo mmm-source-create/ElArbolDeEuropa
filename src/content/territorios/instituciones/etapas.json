@@ -1,0 +1,2755 @@
+{
+ "Venecia": [
+  {
+   "desde": 1200,
+   "hasta": 1296,
+   "tipo": "organo",
+   "quien": "Dogo, consejos y asamblea",
+   "who": "Doge, councils and assembly",
+   "texto": "El dogo era un cargo electivo y vitalicio. Los consejos limitaban su poder, y la asamblea de los vecinos perdió peso durante el siglo XIII.",
+   "text": "The doge held an elected office for life. The councils limited his power, and the assembly of citizens lost weight during the 13th century.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Venezia»",
+    "url": "https://www.treccani.it/enciclopedia/venezia_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1297,
+   "hasta": 1797,
+   "tipo": "organo",
+   "quien": "Gran Consejo, Senado y dogo",
+   "who": "Great Council, Senate and doge",
+   "texto": "Las leyes de 1297 y 1299 reservaron el Gran Consejo a unas familias, que elegían al dogo entre ellas. El Senado dirigía buena parte de la política. El dogo representaba a la República, pero no era su dueño.",
+   "text": "The laws of 1297 and 1299 kept the Great Council for certain families, who elected the doge from among themselves. The Senate directed much of its policy. The doge represented the Republic but did not own it.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Venezia»",
+    "url": "https://www.treccani.it/enciclopedia/venezia_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Provincias Unidas": [
+  {
+   "desde": 1588,
+   "hasta": 1795,
+   "tipo": "organo",
+   "quien": "Estados Generales, con un estatúder",
+   "who": "States General, with a stadtholder",
+   "texto": "Las provincias enviaban delegados a los Estados Generales, que dirigían la guerra y la política exterior. El estatúder era un cargo de cada provincia, no un rey. Varias lo dejaron sin cubrir desde 1650 y, de nuevo, tras la muerte de Guillermo III.",
+   "text": "The provinces sent delegates to the States General, which directed war and foreign policy. The stadtholder was an office of each province, not a king. Several left it vacant from 1650 and again after the death of William III.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Paesi Bassi»",
+    "url": "https://www.treccani.it/enciclopedia/paesi-bassi_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Comuna y República de Florencia": [
+  {
+   "desde": 1200,
+   "hasta": 1250,
+   "tipo": "persona",
+   "quien": "Podestà",
+   "who": "Podestà",
+   "texto": "Un magistrado llamado podestà sustituyó a los cónsules a partir de 1193. Reunía los poderes de la comuna, pero no era un príncipe ni heredaba el cargo.",
+   "text": "A magistrate called the podestà replaced the consuls from 1193. He held the powers of the commune, but he was not a prince and did not inherit the office.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Firenze»",
+    "url": "https://www.treccani.it/enciclopedia/firenze_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1251,
+   "hasta": 1281,
+   "tipo": "organo",
+   "quien": "Ancianos y capitán del pueblo",
+   "who": "Elders and captain of the people",
+   "texto": "Los oficios se levantaron contra los nobles y pusieron junto al podestà a doce ancianos y a un capitán del pueblo.",
+   "text": "The guilds rose against the nobles and set twelve elders and a captain of the people beside the podestà.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Firenze»",
+    "url": "https://www.treccani.it/enciclopedia/firenze_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1282,
+   "hasta": 1399,
+   "tipo": "organo",
+   "quien": "Priores de los oficios",
+   "who": "Priors of the guilds",
+   "texto": "Los priores, elegidos por los oficios, dirigieron la ciudad desde 1282.",
+   "text": "The priors, chosen by the guilds, ran the city from 1282.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Firenze»",
+    "url": "https://www.treccani.it/enciclopedia/firenze_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Florencia": [
+  {
+   "desde": 1282,
+   "hasta": 1433,
+   "tipo": "organo",
+   "quien": "Priores de los oficios",
+   "who": "Priors of the guilds",
+   "texto": "Los priores dirigían la república en nombre de los oficios. Un grupo de familias ricas controlaba los cargos a comienzos del siglo XV.",
+   "text": "The priors ran the republic in the name of the guilds. A group of rich families controlled the offices in the early 15th century.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Firenze»",
+    "url": "https://www.treccani.it/enciclopedia/firenze_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1434,
+   "hasta": 1493,
+   "tipo": "organo",
+   "quien": "La República, bajo el poder de los Médici",
+   "who": "The Republic, under the power of the Medici",
+   "texto": "Cosme de Médici mandó de hecho desde 1434 sin tocar las leyes ni tomar un título. Su nieto Lorenzo mantuvo el mismo sistema. Los magistrados de la república siguieron en sus puestos.",
+   "text": "Cosimo de’ Medici ruled in practice from 1434 without changing the laws or taking a title. His grandson Lorenzo kept the same system. The magistrates of the republic stayed in office.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Firenze»",
+    "url": "https://www.treccani.it/enciclopedia/firenze_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1494,
+   "hasta": 1511,
+   "tipo": "organo",
+   "quien": "República sin los Médici",
+   "who": "Republic without the Medici",
+   "texto": "La ciudad expulsó a los Médici en 1494 y recuperó el gobierno de sus consejos.",
+   "text": "The city expelled the Medici in 1494 and returned to government by its councils.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Firenze»",
+    "url": "https://www.treccani.it/enciclopedia/firenze_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1512,
+   "hasta": 1526,
+   "tipo": "organo",
+   "quien": "La República, bajo el poder de los Médici",
+   "who": "The Republic, under the power of the Medici",
+   "texto": "La Liga Santa devolvió el poder a los Médici en 1512.",
+   "text": "The Holy League restored the Medici to power in 1512.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Firenze»",
+    "url": "https://www.treccani.it/enciclopedia/firenze_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1527,
+   "hasta": 1530,
+   "tipo": "organo",
+   "quien": "Última república",
+   "who": "Last republic",
+   "texto": "El saqueo de Roma permitió un último gobierno republicano. Las tropas de Carlos V acabaron con él, y los Médici fundaron su principado.",
+   "text": "The sack of Rome allowed a last republican government. The troops of Charles V ended it, and the Medici founded their principality.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Firenze»",
+    "url": "https://www.treccani.it/enciclopedia/firenze_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Estados Pontificios": [
+  {
+   "desde": 1200,
+   "hasta": 1809,
+   "tipo": "persona",
+   "quien": "El papa, elegido por los cardenales",
+   "who": "The pope, elected by the cardinals",
+   "texto": "El papa era también el soberano de estas tierras. Ponía al frente de las provincias a rectores, casi siempre clérigos. Muchas ciudades y señores se gobernaban por su cuenta y solo reconocían su autoridad de palabra. Sixto V creó en el siglo XVI quince comisiones de cardenales para administrar la Iglesia y sus Estados.",
+   "text": "The pope was also the sovereign of these lands. He set rectors, nearly always clerics, over the provinces. Many towns and lords governed themselves and only recognised his authority in words. In the 16th century Sixtus V created fifteen commissions of cardinals to administer the Church and its States.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Stato della Chiesa»",
+    "url": "https://www.treccani.it/enciclopedia/stato-della-chiesa_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Confederación Suiza": [
+  {
+   "desde": 1291,
+   "hasta": 1798,
+   "tipo": "colectiva",
+   "quien": "Los cantones, reunidos en la Dieta",
+   "who": "The cantons, meeting in the Diet",
+   "texto": "Cada cantón era dueño de su gobierno. Unos se regían por la asamblea de los vecinos y otros por el consejo de su ciudad. La Dieta reunía a sus delegados sobre todo para la defensa común. No había un soberano ni un gobierno central.",
+   "text": "Each canton was master of its own government. Some were ruled by the assembly of their people and others by the council of their city. The Diet gathered their delegates mainly for common defence. There was no sovereign and no central government.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Svizzera»",
+    "url": "https://www.treccani.it/enciclopedia/svizzera_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Prusia de la Orden": [
+  {
+   "desde": 1231,
+   "hasta": 1525,
+   "tipo": "persona",
+   "quien": "Gran maestre de la Orden Teutónica",
+   "who": "Grand Master of the Teutonic Order",
+   "texto": "El país pertenecía a la orden, no a una familia. El gran maestre la dirigía y vivió en Marienburg desde 1309. El último, Alberto de Brandeburgo, fue elegido en 1511 y convirtió Prusia en un ducado hereditario en 1525.",
+   "text": "The country belonged to the order, not to a family. The grand master led it and lived at Marienburg from 1309. The last, Albert of Brandenburg, was elected in 1511 and turned Prussia into a hereditary duchy in 1525.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Teutonico, Ordine»",
+    "url": "https://www.treccani.it/enciclopedia/ordine-teutonico_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Orden Teutónica en Mergentheim": [
+  {
+   "desde": 1219,
+   "hasta": 1525,
+   "tipo": "persona",
+   "quien": "Maestre de la Orden en Alemania",
+   "who": "Master of the Order in Germany",
+   "texto": "Los comendadores administraban las casas de la orden en cada región. Ninguno transmitía el cargo a sus hijos.",
+   "text": "Commanders administered the houses of the order in each region. None passed the office to his children.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Teutonico, Ordine»",
+    "url": "https://www.treccani.it/enciclopedia/ordine-teutonico_(Enciclopedia-Italiana)/"
+   }
+  },
+  {
+   "desde": 1526,
+   "hasta": 1809,
+   "tipo": "persona",
+   "quien": "Gran maestre de la Orden Teutónica",
+   "who": "Grand Master of the Teutonic Order",
+   "texto": "La parte católica de la orden tuvo aquí su centro después de perder Prusia. Al cargo de gran maestre iba unida la dignidad de príncipe del Imperio.",
+   "text": "The Catholic part of the order had its centre here after losing Prussia. The office of grand master carried the rank of prince of the Empire.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Teutonico, Ordine»",
+    "url": "https://www.treccani.it/enciclopedia/ordine-teutonico_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Hermanos de la Espada": [
+  {
+   "desde": 1207,
+   "hasta": 1236,
+   "tipo": "persona",
+   "quien": "Maestre de la orden",
+   "who": "Master of the order",
+   "texto": "Un maestre dirigía a los caballeros y vivía casi siempre en Riga. La orden tenía el país por acuerdo con el obispo y con el papa.",
+   "text": "A master led the knights and lived mostly in Riga. The order held the country by agreement with the bishop and the pope.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Portaspada, Ordine dei»",
+    "url": "https://www.treccani.it/enciclopedia/ordine-dei-portaspada_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Orden de San Juan": [
+  {
+   "desde": 1310,
+   "hasta": 1797,
+   "tipo": "persona",
+   "quien": "Gran maestre de la orden",
+   "who": "Grand Master of the order",
+   "texto": "La orden gobernaba las islas como un Estado propio. Al frente estaba un gran maestre, que no podía dejar el cargo en herencia.",
+   "text": "The order governed the islands as a state of its own. At its head stood a grand master, who could not leave the office as an inheritance.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Malta»",
+    "url": "https://www.treccani.it/enciclopedia/malta_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Malta": [
+  {
+   "desde": 1530,
+   "hasta": 1797,
+   "tipo": "persona",
+   "quien": "Gran maestre de la Orden de San Juan",
+   "who": "Grand Master of the Order of Saint John",
+   "texto": "La orden concentró el poder y dejó de reunir al consejo de los malteses a finales del siglo XVIII, lo que provocó protestas.",
+   "text": "The order concentrated power and stopped calling the council of the Maltese in the late 18th century, which caused protests.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Malta»",
+    "url": "https://www.treccani.it/enciclopedia/malta_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1798,
+   "hasta": 1800,
+   "tipo": "persona",
+   "quien": "Gobierno militar francés",
+   "who": "French military government",
+   "texto": "Napoleón expulsó a la orden en 1798. La flota de Nelson bloqueó la isla hasta que los franceses se rindieron.",
+   "text": "Napoleon expelled the order in 1798. Nelson’s fleet blockaded the island until the French surrendered.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Malta»",
+    "url": "https://www.treccani.it/enciclopedia/malta_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "República de Nóvgorod": [
+  {
+   "desde": 1200,
+   "hasta": 1477,
+   "tipo": "organo",
+   "quien": "Asamblea de la ciudad y magistrados elegidos",
+   "who": "City assembly and elected magistrates",
+   "texto": "La asamblea elegía a los magistrados y también al príncipe. El príncipe mandaba el ejército y juzgaba, pero no hacía las leyes ni administraba la república.",
+   "text": "The assembly chose the magistrates and also the prince. The prince commanded the army and judged, but he neither made the laws nor administered the republic.",
+   "fuente": {
+    "titulo": "Hrvatska enciklopedija: «Veliki Novgorod»",
+    "url": "https://www.enciklopedija.hr/clanak/novgorod"
+   }
+  }
+ ],
+ "República de Pskov": [
+  {
+   "desde": 1266,
+   "hasta": 1510,
+   "tipo": "organo",
+   "quien": "Asamblea de los vecinos, con un príncipe elegido",
+   "who": "Assembly of citizens, with an elected prince",
+   "texto": "La asamblea era el poder principal. Compartía la administración y el ejército con un príncipe elegido y con los magistrados de la ciudad. Moscú la suprimió en 1510.",
+   "text": "The assembly was the main power. It shared administration and the army with an elected prince and with the magistrates of the city. Moscow abolished it in 1510.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Pskov»",
+    "url": "https://www.treccani.it/enciclopedia/pskov_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Tierra de Viatka": [
+  {
+   "desde": 1200,
+   "hasta": 1489,
+   "tipo": "colectiva",
+   "quien": "Comunidad de colonos, sin príncipe propio",
+   "who": "Community of settlers, without a prince of its own",
+   "texto": "Los colonos de Nóvgorod se gobernaron por su cuenta alrededor de la fortaleza de Jlýnov hasta la conquista de Moscú.",
+   "text": "The settlers from Novgorod governed themselves around the fortress of Khlynov until the Muscovite conquest.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Vjatka»",
+    "url": "https://www.treccani.it/enciclopedia/vjatka_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Comunidades cosacas del Don": [
+  {
+   "desde": 1503,
+   "hasta": 1569,
+   "tipo": "colectiva",
+   "quien": "Asamblea de los cosacos",
+   "who": "Assembly of the Cossacks",
+   "texto": "La asamblea de los cosacos decidía los asuntos importantes y elegía al jefe, llamado atamán. Solo le daba plenos poderes durante las campañas.",
+   "text": "The assembly of the Cossacks decided the important matters and elected the leader, called the ataman. Only on campaign did it give him full powers.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Cosacchi»",
+    "url": "https://www.treccani.it/enciclopedia/cosacchi_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Ejército cosaco del Don": [
+  {
+   "desde": 1570,
+   "hasta": 1707,
+   "tipo": "colectiva",
+   "quien": "Asamblea de los cosacos y atamán elegido",
+   "who": "Assembly of the Cossacks and elected ataman",
+   "texto": "La asamblea de los cosacos decidía los asuntos importantes y elegía al jefe, llamado atamán. Solo le daba plenos poderes durante las campañas.",
+   "text": "The assembly of the Cossacks decided the important matters and elected the leader, called the ataman. Only on campaign did it give him full powers.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Cosacchi»",
+    "url": "https://www.treccani.it/enciclopedia/cosacchi_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Ejército cosaco del Yaik": [
+  {
+   "desde": 1591,
+   "hasta": 1775,
+   "tipo": "colectiva",
+   "quien": "Asamblea de los cosacos y atamán elegido",
+   "who": "Assembly of the Cossacks and elected ataman",
+   "texto": "Los cosacos del río Yaik se organizaron como los demás: una asamblea elegía al atamán y a los oficiales. Desde 1775 se llamaron cosacos del Ural.",
+   "text": "The Cossacks of the Yaik river were organised like the others: an assembly elected the ataman and the officers. From 1775 they were called the Ural Cossacks.",
+   "fuente": {
+    "titulo": "Hrvatska enciklopedija: «Kozaci»",
+    "url": "https://www.enciklopedija.hr/clanak/kozaci"
+   }
+  }
+ ],
+ "Ejército Zaporogo": [
+  {
+   "desde": 1552,
+   "hasta": 1775,
+   "tipo": "colectiva",
+   "quien": "Asamblea de los cosacos y atamán elegido",
+   "who": "Assembly of the Cossacks and elected ataman",
+   "texto": "La Sich, su campamento en las islas del Dniéper, obedecía a un atamán elegido por la asamblea. Todos los cargos eran electivos. Rusia la destruyó en 1775.",
+   "text": "The Sich, their camp on the islands of the Dnieper, obeyed an ataman elected by the assembly. Every office was elective. Russia destroyed it in 1775.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Cosacchi»",
+    "url": "https://www.treccani.it/enciclopedia/cosacchi_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Hetmanato cosaco": [
+  {
+   "desde": 1648,
+   "hasta": 1764,
+   "tipo": "persona",
+   "quien": "Hetmán, elegido por la asamblea",
+   "who": "Hetman, elected by the assembly",
+   "texto": "La asamblea de los cosacos elegía al hetmán. Rusia redujo poco a poco su autonomía, y Catalina II suprimió el cargo en 1764.",
+   "text": "The assembly of the Cossacks elected the hetman. Russia gradually cut back its autonomy, and Catherine II abolished the office in 1764.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Cosacchi»",
+    "url": "https://www.treccani.it/enciclopedia/cosacchi_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Tierras de los janty y mansi": [
+  {
+   "desde": 1200,
+   "hasta": 1427,
+   "tipo": "repartido",
+   "quien": "Jefes locales, sin gobierno común",
+   "who": "Local chiefs, without a common government",
+   "texto": "Los janty y los mansi vivían en grupos separados entre los Urales y el Obi. El mapa señala su territorio, no un Estado.",
+   "text": "The Khanty and the Mansi lived in separate groups between the Urals and the Ob. The map marks their territory, not a state.",
+   "fuente": {
+    "titulo": "Hrvatska enciklopedija: «Hanti»",
+    "url": "https://www.enciklopedija.hr/clanak/hanti"
+   }
+  }
+ ],
+ "Tierras de los nenets y janty": [
+  {
+   "desde": 1200,
+   "hasta": 1815,
+   "tipo": "repartido",
+   "quien": "Grupos nómadas, sin gobierno común",
+   "who": "Nomadic groups, without a common government",
+   "texto": "Los nenets, llamados antes samoyedos, se movían por la tundra con sus renos. El mapa señala su territorio, no un Estado.",
+   "text": "The Nenets, formerly called Samoyeds, moved across the tundra with their reindeer. The map marks their territory, not a state.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Samoiedi»",
+    "url": "https://www.treccani.it/enciclopedia/samoiedi_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Tierras komi y del Pechora": [
+  {
+   "desde": 1200,
+   "hasta": 1477,
+   "tipo": "repartido",
+   "quien": "Comunidades locales, tributarias de Nóvgorod",
+   "who": "Local communities, tributary to Novgorod",
+   "texto": "Los komi dependían de Nóvgorod desde el siglo XII y le pagaban tributo. El mapa señala su territorio, no un Estado.",
+   "text": "The Komi depended on Novgorod from the 12th century and paid it tribute. The map marks their territory, not a state.",
+   "fuente": {
+    "titulo": "Hrvatska enciklopedija: «Komi»",
+    "url": "https://www.enciklopedija.hr/clanak/komi"
+   }
+  }
+ ],
+ "Tierras de Perm": [
+  {
+   "desde": 1200,
+   "hasta": 1450,
+   "tipo": "repartido",
+   "quien": "Comunidades locales, sin gobierno común",
+   "who": "Local communities, without a common government",
+   "texto": "Los komi del Kama descendían de las mismas tribus que los del Pechora. El mapa señala su territorio, no un Estado.",
+   "text": "The Komi of the Kama descended from the same tribes as those of the Pechora. The map marks their territory, not a state.",
+   "fuente": {
+    "titulo": "Hrvatska enciklopedija: «Komi»",
+    "url": "https://www.enciklopedija.hr/clanak/komi"
+   }
+  }
+ ],
+ "Tierras bashkirias": [
+  {
+   "desde": 1200,
+   "hasta": 1235,
+   "tipo": "colectiva",
+   "quien": "Asamblea de las tribus",
+   "who": "Assembly of the tribes",
+   "texto": "Los príncipes tenían poco poder. Las decisiones importantes correspondían a la asamblea del pueblo.",
+   "text": "The princes had little power. The important decisions belonged to the assembly of the people.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Baschiri»",
+    "url": "https://www.treccani.it/enciclopedia/baschiri_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Tierras mordvinas": [
+  {
+   "desde": 1200,
+   "hasta": 1236,
+   "tipo": "repartido",
+   "quien": "Comunidades locales, sin gobierno común",
+   "who": "Local communities, without a common government",
+   "texto": "Los mordvinos vivían entre el Volga, el Oká y el Surá. El mapa señala su territorio, no un Estado.",
+   "text": "The Mordvins lived between the Volga, the Oka and the Sura. The map marks their territory, not a state.",
+   "fuente": {
+    "titulo": "Hrvatska enciklopedija: «Mordvini»",
+    "url": "https://www.enciklopedija.hr/clanak/mordvini"
+   }
+  }
+ ],
+ "Confederaciones cumanas": [
+  {
+   "desde": 1200,
+   "hasta": 1239,
+   "tipo": "repartido",
+   "quien": "Jefes de las tribus, sin un kan común",
+   "who": "Chiefs of the tribes, without a common khan",
+   "texto": "Cada grupo seguía a su propio jefe. Las alianzas entre ellos cambiaban con la guerra.",
+   "text": "Each group followed its own chief. Alliances among them changed with war.",
+   "fuente": {
+    "titulo": "Hrvatska enciklopedija: «Kipčaki»",
+    "url": "https://www.enciklopedija.hr/clanak/kumani"
+   }
+  }
+ ],
+ "Confederación cumana": [
+  {
+   "desde": 1200,
+   "hasta": 1241,
+   "tipo": "repartido",
+   "quien": "Jefes de las tribus, sin un kan común",
+   "who": "Chiefs of the tribes, without a common khan",
+   "texto": "Cada grupo seguía a su propio jefe. Las alianzas entre ellos cambiaban con la guerra.",
+   "text": "Each group followed its own chief. Alliances among them changed with war.",
+   "fuente": {
+    "titulo": "Hrvatska enciklopedija: «Kipčaki»",
+    "url": "https://www.enciklopedija.hr/clanak/kumani"
+   }
+  }
+ ],
+ "Principados y comunidades circasianas": [
+  {
+   "desde": 1200,
+   "hasta": 1815,
+   "tipo": "repartido",
+   "quien": "Príncipes y asambleas de cada tribu",
+   "who": "Princes and assemblies of each tribe",
+   "texto": "Unas tribus obedecían a príncipes y nobles. Otras se gobernaban por asambleas. Nunca formaron un solo Estado.",
+   "text": "Some tribes obeyed princes and nobles. Others were governed by assemblies. They never formed a single state.",
+   "fuente": {
+    "titulo": "Hrvatska enciklopedija: «Čerkezi»",
+    "url": "https://www.enciklopedija.hr/clanak/cerkezi"
+   }
+  }
+ ],
+ "Principados circasianos": [
+  {
+   "desde": 1200,
+   "hasta": 1418,
+   "tipo": "repartido",
+   "quien": "Príncipes y asambleas de cada tribu",
+   "who": "Princes and assemblies of each tribe",
+   "texto": "Unas tribus obedecían a príncipes y nobles. Otras se gobernaban por asambleas. Nunca formaron un solo Estado.",
+   "text": "Some tribes obeyed princes and nobles. Others were governed by assemblies. They never formed a single state.",
+   "fuente": {
+    "titulo": "Hrvatska enciklopedija: «Čerkezi»",
+    "url": "https://www.enciklopedija.hr/clanak/cerkezi"
+   }
+  }
+ ],
+ "Comunidades finesas": [
+  {
+   "desde": 1200,
+   "hasta": 1322,
+   "tipo": "repartido",
+   "quien": "Comunidades locales, sin gobierno común",
+   "who": "Local communities, without a common government",
+   "texto": "Los fineses no tenían un rey ni un gobierno común cuando los suecos conquistaron el país.",
+   "text": "The Finns had neither a king nor a common government when the Swedes conquered the country.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Finlandia»",
+    "url": "https://www.treccani.it/enciclopedia/finlandia_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Tierras estonias": [
+  {
+   "desde": 1200,
+   "hasta": 1250,
+   "tipo": "repartido",
+   "quien": "Jefes locales, sin gobierno común",
+   "who": "Local chiefs, without a common government",
+   "texto": "Jefes como Lembitu dirigieron la defensa de sus comarcas. Los estonios no tuvieron un gobierno común.",
+   "text": "Chiefs such as Lembitu led the defence of their districts. The Estonians had no common government.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Estonia»",
+    "url": "https://www.treccani.it/enciclopedia/estonia_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Tierras de los curonios": [
+  {
+   "desde": 1200,
+   "hasta": 1266,
+   "tipo": "repartido",
+   "quien": "Jefes locales, sin gobierno común",
+   "who": "Local chiefs, without a common government",
+   "texto": "Los curonios no llegaron a formar un reino.",
+   "text": "The Curonians never formed a kingdom.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Curlandia»",
+    "url": "https://www.treccani.it/enciclopedia/curlandia_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Tierras de los semigalianos": [
+  {
+   "desde": 1200,
+   "hasta": 1289,
+   "tipo": "repartido",
+   "quien": "Jefes locales, sin gobierno común",
+   "who": "Local chiefs, without a common government",
+   "texto": "Los semigalianos defendieron juntos su país contra Riga, pero no formaron un Estado.",
+   "text": "The Semigallians defended their country together against Riga, but they did not form a state.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Semigallia»",
+    "url": "https://www.treccani.it/enciclopedia/semigallia_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Tierras de curonios y semigalianos": [
+  {
+   "desde": 1200,
+   "hasta": 1236,
+   "tipo": "repartido",
+   "quien": "Jefes locales, sin gobierno común",
+   "who": "Local chiefs, without a common government",
+   "texto": "Dos pueblos bálticos vecinos, cada uno con sus propios jefes.",
+   "text": "Two neighbouring Baltic peoples, each with its own chiefs.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Semigallia»",
+    "url": "https://www.treccani.it/enciclopedia/semigallia_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Tierras de livonios y letones": [
+  {
+   "desde": 1200,
+   "hasta": 1206,
+   "tipo": "repartido",
+   "quien": "Jefes locales, sin gobierno común",
+   "who": "Local chiefs, without a common government",
+   "texto": "Livonios y letones vivían en comunidades separadas cuando llegaron los cruzados alemanes.",
+   "text": "Livs and Letts lived in separate communities when the German crusaders arrived.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Livonia»",
+    "url": "https://www.treccani.it/enciclopedia/livonia_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Tierras de los livonios": [
+  {
+   "desde": 1200,
+   "hasta": 1200,
+   "tipo": "repartido",
+   "quien": "Jefes locales, sin gobierno común",
+   "who": "Local chiefs, without a common government",
+   "texto": "Los livonios no tenían un gobierno común. El príncipe de Pólotsk les exigía tributo.",
+   "text": "The Livs had no common government. The prince of Polotsk demanded tribute from them.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Livonia»",
+    "url": "https://www.treccani.it/enciclopedia/livonia_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Nueva Zembla": [
+  {
+   "desde": 1200,
+   "hasta": 1815,
+   "tipo": "repartido",
+   "quien": "Sin población estable ni gobierno",
+   "who": "No settled population or government",
+   "texto": "Cazadores y navegantes llegaban a las islas en verano. El mapa señala las islas, no un Estado.",
+   "text": "Hunters and sailors reached the islands in summer. The map marks the islands, not a state.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Novaja Zemlja»",
+    "url": "https://www.treccani.it/enciclopedia/novaja-zemlja_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Voivodatos de Valaquia": [
+  {
+   "desde": 1247,
+   "hasta": 1309,
+   "tipo": "repartido",
+   "quien": "Varios voivodas y jueces locales",
+   "who": "Several voivodes and local judges",
+   "texto": "Varios jefes gobernaban a la vez las comarcas entre los Cárpatos y el Danubio, antes de que existiera un solo principado.",
+   "text": "Several chiefs governed the districts between the Carpathians and the Danube at the same time, before there was a single principality.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Valacchia»",
+    "url": "https://www.treccani.it/enciclopedia/valacchia_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Señoríos de Eubea": [
+  {
+   "desde": 1205,
+   "hasta": 1389,
+   "tipo": "repartido",
+   "quien": "Tres señores, bajo la soberanía de Venecia",
+   "who": "Three lords, under the sovereignty of Venice",
+   "texto": "Bonifacio de Monferrato repartió la isla entre tres vasallos, llamados terciarios. Venecia consiguió entre 1205 y 1209 que la reconocieran como señora.",
+   "text": "Boniface of Montferrat divided the island among three vassals, called triarchs. Between 1205 and 1209 Venice had them recognise her as their overlord.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Eubea»",
+    "url": "https://www.treccani.it/enciclopedia/eubea_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Señoríos de las Cícladas": [
+  {
+   "desde": 1323,
+   "hasta": 1536,
+   "tipo": "repartido",
+   "quien": "Un señor en cada isla",
+   "who": "A lord on each island",
+   "texto": "Varias familias venecianas y genovesas tenían cada una su isla. El duque de Naxos pretendía mandar sobre ellas.",
+   "text": "Several Venetian and Genoese families each held an island. The duke of Naxos claimed authority over them.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Andro»",
+    "url": "https://www.treccani.it/enciclopedia/andro_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Andorra": [
+  {
+   "desde": 1200,
+   "hasta": 1277,
+   "tipo": "repartido",
+   "quien": "Obispo de Urgell y señores laicos, en disputa",
+   "who": "Bishop of Urgell and lay lords, in dispute",
+   "texto": "El obispo de Urgell cedió los valles en feudo a unos señores, y los condes de Foix heredaron sus derechos.",
+   "text": "The bishop of Urgell granted the valleys as a fief to certain lords, and the counts of Foix inherited their rights.",
+   "fuente": {
+    "titulo": "Gran Enciclopèdia Catalana: «Andorra»",
+    "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/andorra-0"
+   }
+  },
+  {
+   "desde": 1278,
+   "hasta": 1815,
+   "tipo": "repartido",
+   "quien": "Dos señores a la vez: el obispo de Urgell y el conde de Foix",
+   "who": "Two lords at once: the bishop of Urgell and the count of Foix",
+   "texto": "Los acuerdos de 1278 y 1288 repartieron el poder por igual. Los derechos del conde pasaron después a Francia. El Consejo de la Tierra, creado en 1419, representaba a los vecinos.",
+   "text": "The agreements of 1278 and 1288 shared power equally. The rights of the count later passed to France. The Council of the Land, created in 1419, represented the people.",
+   "fuente": {
+    "titulo": "Gran Enciclopèdia Catalana: «Andorra»",
+    "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/andorra-0"
+   }
+  }
+ ],
+ "Comunidad de Uri": [
+  {
+   "desde": 1200,
+   "hasta": 1290,
+   "tipo": "colectiva",
+   "quien": "Asamblea de los vecinos",
+   "who": "Assembly of the people",
+   "texto": "Campesinos libres, siervos y nobles compartían los pastos y los bosques. La asamblea que los administraba acabó dirigiendo el valle entero.",
+   "text": "Free peasants, serfs and nobles shared the pastures and woods. The assembly that ran them ended up governing the whole valley.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Uri»",
+    "url": "https://www.treccani.it/enciclopedia/uri_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Comunidad de Obwalden": [
+  {
+   "desde": 1200,
+   "hasta": 1314,
+   "tipo": "colectiva",
+   "quien": "Asamblea de los vecinos, bajo derechos de los Habsburgo",
+   "who": "Assembly of the people, under Habsburg rights",
+   "texto": "El valle se unió contra los Habsburgo entre 1239 y 1244 y firmó en 1291 la alianza con Uri y Schwyz. Su asamblea elegía a las autoridades.",
+   "text": "The valley united against the Habsburgs between 1239 and 1244 and in 1291 signed the alliance with Uri and Schwyz. Its assembly elected the authorities.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Unterwalden»",
+    "url": "https://www.treccani.it/enciclopedia/unterwalden_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Liga de la Casa de Dios": [
+  {
+   "desde": 1367,
+   "hasta": 1523,
+   "tipo": "colectiva",
+   "quien": "Asamblea de las comunidades de la liga",
+   "who": "Assembly of the communities of the league",
+   "texto": "La ciudad de Coira, los valles y el cabildo se unieron para vigilar el gobierno del obispo. Cada comunidad conservó el suyo.",
+   "text": "The city of Chur, the valleys and the chapter united to watch over the government of the bishop. Each community kept its own.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Grigioni»",
+    "url": "https://www.treccani.it/enciclopedia/grigioni_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Liga Gris": [
+  {
+   "desde": 1424,
+   "hasta": 1523,
+   "tipo": "colectiva",
+   "quien": "Asamblea de la liga",
+   "who": "Assembly of the league",
+   "texto": "Señores y comunidades del valle del Rin juraron una alianza y tomaron decisiones comunes. Cada uno conservó su gobierno.",
+   "text": "Lords and communities of the Rhine valley swore an alliance and took decisions in common. Each kept its own government.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Grigioni»",
+    "url": "https://www.treccani.it/enciclopedia/grigioni_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Liga de las Diez Jurisdicciones": [
+  {
+   "desde": 1436,
+   "hasta": 1523,
+   "tipo": "colectiva",
+   "quien": "Asamblea de las comunidades de la liga",
+   "who": "Assembly of the communities of the league",
+   "texto": "Diez comunidades se aliaron cuando se extinguieron los condes de Toggenburgo, sus señores.",
+   "text": "Ten communities made an alliance when the counts of Toggenburg, their lords, died out.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Grigioni»",
+    "url": "https://www.treccani.it/enciclopedia/grigioni_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Tres Ligas": [
+  {
+   "desde": 1512,
+   "hasta": 1798,
+   "tipo": "colectiva",
+   "quien": "Las tres ligas, reunidas en dieta",
+   "who": "The three leagues, meeting in a diet",
+   "texto": "La Liga de la Casa de Dios, la Liga Gris y la de las Diez Jurisdicciones decidían juntas la guerra y las alianzas. Cada comunidad votaba y conservaba su gobierno.",
+   "text": "The League of God’s House, the Grey League and the League of the Ten Jurisdictions decided war and alliances together. Each community voted and kept its own government.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Grigioni»",
+    "url": "https://www.treccani.it/enciclopedia/grigioni_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Valais": [
+  {
+   "desde": 1475,
+   "hasta": 1797,
+   "tipo": "colectiva",
+   "quien": "Los distritos (dizains), con el obispo de Sion",
+   "who": "The districts (dizains), with the bishop of Sion",
+   "texto": "Cada distrito era casi un pequeño Estado. Votaban juntos los asuntos importantes y fueron quitando poder al obispo.",
+   "text": "Each district was almost a small state. They voted together on important matters and gradually took power from the bishop.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Vallese»",
+    "url": "https://www.treccani.it/enciclopedia/vallese_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Berna": [
+  {
+   "desde": 1218,
+   "hasta": 1352,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "La ciudad quedó libre al extinguirse los duques de Zähringen. A finales del siglo XIII se gobernaba con plena autonomía.",
+   "text": "The city became free when the dukes of Zähringen died out. By the end of the 13th century it governed itself with full autonomy.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Berna»",
+    "url": "https://www.treccani.it/enciclopedia/berna_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Soleura": [
+  {
+   "desde": 1218,
+   "hasta": 1480,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "La ciudad quedó libre al extinguirse los duques de Zähringen. Se alió con Berna y defendió su autonomía frente a Austria y Kyburg.",
+   "text": "The city became free when the dukes of Zähringen died out. It allied with Bern and defended its autonomy against Austria and Kyburg.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Soletta»",
+    "url": "https://www.treccani.it/enciclopedia/soletta_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Friburgo suizo": [
+  {
+   "desde": 1200,
+   "hasta": 1217,
+   "tipo": "persona",
+   "quien": "Duques de Zähringen",
+   "who": "Dukes of Zähringen",
+   "texto": "La ciudad pertenecía a la familia que la fundó.",
+   "text": "The city belonged to the family that founded it.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Friburgo»",
+    "url": "https://www.treccani.it/enciclopedia/friburgo/"
+   }
+  },
+  {
+   "desde": 1218,
+   "hasta": 1476,
+   "tipo": "persona",
+   "quien": "Condes de Kyburg, Habsburgo y duques de Saboya",
+   "who": "Counts of Kyburg, Habsburgs and dukes of Savoy",
+   "texto": "La ciudad tenía su propia carta, pero reconoció a tres señores seguidos: los Kyburg desde 1218, los Habsburgo desde 1277 y los Saboya desde 1452.",
+   "text": "The city had its own charter but recognised three lords in turn: the Kyburgs from 1218, the Habsburgs from 1277 and Savoy from 1452.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Friburgo»",
+    "url": "https://www.treccani.it/enciclopedia/friburgo/"
+   }
+  },
+  {
+   "desde": 1477,
+   "hasta": 1480,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "La victoria sobre Carlos el Temerario la libró de los Saboya.",
+   "text": "The victory over Charles the Bold freed it from Savoy.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Friburgo»",
+    "url": "https://www.treccani.it/enciclopedia/friburgo/"
+   }
+  }
+ ],
+ "Zúrich bajo los Zähringer": [
+  {
+   "desde": 1200,
+   "hasta": 1218,
+   "tipo": "persona",
+   "quien": "Duques de Zähringen",
+   "who": "Dukes of Zähringen",
+   "texto": "Los duques gobernaban la ciudad por encargo del emperador. La familia se extinguió en 1218.",
+   "text": "The dukes governed the city on behalf of the emperor. The family died out in 1218.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Zähringer»",
+    "url": "https://www.treccani.it/enciclopedia/zahringer/"
+   }
+  }
+ ],
+ "Zúrich": [
+  {
+   "desde": 1219,
+   "hasta": 1335,
+   "tipo": "organo",
+   "quien": "Consejo de nobles y mercaderes",
+   "who": "Council of nobles and merchants",
+   "texto": "La ciudad dependía solo del emperador. Los nobles y los mercaderes formaban el consejo.",
+   "text": "The city depended only on the emperor. Nobles and merchants formed the council.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Zurigo»",
+    "url": "https://www.treccani.it/enciclopedia/zurigo_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1336,
+   "hasta": 1798,
+   "tipo": "organo",
+   "quien": "Burgomaestre y consejo, con los gremios",
+   "who": "Burgomaster and council, with the guilds",
+   "texto": "La revuelta de 1336 abrió el consejo a los artesanos, junto a los nobles y los mercaderes.",
+   "text": "The revolt of 1336 opened the council to craftsmen, alongside nobles and merchants.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Zurigo»",
+    "url": "https://www.treccani.it/enciclopedia/zurigo_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Ciudad imperial de Schaffhausen": [
+  {
+   "desde": 1218,
+   "hasta": 1329,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad y abad de Todos los Santos",
+   "who": "City council and abbot of All Saints",
+   "texto": "La ciudad pasó a depender del emperador en 1218. El monasterio conservó derechos sobre ella.",
+   "text": "The city came to depend on the emperor in 1218. The monastery kept rights over it.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Sciaffusa»",
+    "url": "https://www.treccani.it/enciclopedia/sciaffusa_(Enciclopedia-Italiana)/"
+   }
+  },
+  {
+   "desde": 1330,
+   "hasta": 1414,
+   "tipo": "persona",
+   "quien": "Duques de Austria",
+   "who": "Dukes of Austria",
+   "texto": "El emperador entregó la ciudad en prenda a los Habsburgo. Los gremios entraron en el gobierno en 1411.",
+   "text": "The emperor pledged the city to the Habsburgs. The guilds entered its government in 1411.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Sciaffusa»",
+    "url": "https://www.treccani.it/enciclopedia/sciaffusa_(Enciclopedia-Italiana)/"
+   }
+  },
+  {
+   "desde": 1415,
+   "hasta": 1500,
+   "tipo": "organo",
+   "quien": "Consejo de los gremios",
+   "who": "Council of the guilds",
+   "texto": "La ciudad volvió a depender solo del emperador en 1415. Los gremios dirigían el gobierno.",
+   "text": "The city again depended only on the emperor from 1415. The guilds ran its government.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Sciaffusa»",
+    "url": "https://www.treccani.it/enciclopedia/sciaffusa_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Ginebra": [
+  {
+   "desde": 1536,
+   "hasta": 1797,
+   "tipo": "organo",
+   "quien": "Consejos de la república",
+   "who": "Councils of the republic",
+   "texto": "El último obispo se marchó en 1533. La ciudad fue desde entonces una república con sus propios consejos.",
+   "text": "The last bishop left in 1533. From then on the city was a republic with its own councils.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Ginevra»",
+    "url": "https://www.treccani.it/enciclopedia/ginevra/"
+   }
+  }
+ ],
+ "República de Mulhouse": [
+  {
+   "desde": 1308,
+   "hasta": 1797,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "Nobles y artesanos se disputaron el gobierno. La ciudad era libre dentro del Imperio y se alió con los cantones suizos en 1515.",
+   "text": "Nobles and craftsmen fought over the government. The city was free within the Empire and allied with the Swiss cantons in 1515.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Mulhouse»",
+    "url": "https://www.treccani.it/enciclopedia/mulhouse_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "República Helvética": [
+  {
+   "desde": 1798,
+   "hasta": 1802,
+   "tipo": "organo",
+   "quien": "Directorio y dos cámaras",
+   "who": "Directory and two chambers",
+   "texto": "Un Directorio gobernaba todo el país, y dos cámaras aprobaban las leyes. Los cantones perdieron su soberanía.",
+   "text": "A Directory governed the whole country, and two chambers passed the laws. The cantons lost their sovereignty.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Elvetica, Repubblica»",
+    "url": "https://www.treccani.it/enciclopedia/repubblica-elvetica_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Comunidad de Lugano y valle": [
+  {
+   "desde": 1335,
+   "hasta": 1415,
+   "tipo": "persona",
+   "quien": "Señores de Milán y sus aliados",
+   "who": "Lords of Milan and their allies",
+   "texto": "El valle dependió de Como y después de los Visconti, los Rusca y los Sanseverino.",
+   "text": "The valley depended on Como and later on the Visconti, the Rusca and the Sanseverino.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Lugano»",
+    "url": "https://www.treccani.it/enciclopedia/lugano_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Ciudad imperial de Augsburgo": [
+  {
+   "desde": 1276,
+   "hasta": 1805,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "Un puñado de familias ricas formaba el consejo. Los gremios entraron en el gobierno en 1368. Carlos V les quitó el poder en el siglo XVI y lo devolvió a las familias.",
+   "text": "A handful of rich families formed the council. The guilds entered the government in 1368. Charles V took power from them in the 16th century and gave it back to the families.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Augusta»",
+    "url": "https://www.treccani.it/enciclopedia/augusta_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Ciudad imperial de Núremberg": [
+  {
+   "desde": 1219,
+   "hasta": 1805,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "La ciudad dependía solo del emperador desde 1219. Su consejo firmaba tratados con otras ciudades y tenía soldados propios.",
+   "text": "The city depended only on the emperor from 1219. Its council signed treaties with other cities and had soldiers of its own.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Norimberga»",
+    "url": "https://www.treccani.it/enciclopedia/norimberga/"
+   }
+  }
+ ],
+ "Ciudad imperial de Lübeck": [
+  {
+   "desde": 1226,
+   "hasta": 1809,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "El consejo gobernaba la ciudad, que era también cabeza de la Hansa. Las asambleas de la liga se reunían casi siempre en ella.",
+   "text": "The council governed the city, which was also the head of the Hanse. The assemblies of the league met there nearly always.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Lubecca»",
+    "url": "https://www.treccani.it/enciclopedia/lubecca_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Ciudad imperial de Ratisbona": [
+  {
+   "desde": 1245,
+   "hasta": 1802,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "Los vecinos se gobernaron solos desde el siglo XIII, separados del duque y del obispo, que también vivía en la ciudad.",
+   "text": "The citizens governed themselves from the 13th century, separate from the duke and from the bishop, who also lived in the city.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Ratisbona»",
+    "url": "https://www.treccani.it/enciclopedia/ratisbona/"
+   }
+  }
+ ],
+ "Ciudad imperial de Ulm": [
+  {
+   "desde": 1255,
+   "hasta": 1802,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "La ciudad dependía solo del emperador y dirigió la liga de las ciudades de Suabia.",
+   "text": "The city depended only on the emperor and led the league of the Swabian cities.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Ulma»",
+    "url": "https://www.treccani.it/enciclopedia/ulma_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Ciudad imperial de Fráncfort": [
+  {
+   "desde": 1372,
+   "hasta": 1805,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "La ciudad solo reconocía al emperador. Se gobernó con su propio consejo hasta el final del Imperio.",
+   "text": "The city recognised only the emperor. It governed itself with its own council until the end of the Empire.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Francoforte sul Meno»",
+    "url": "https://www.treccani.it/enciclopedia/francoforte-sul-meno_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Ciudad imperial de Heilbronn": [
+  {
+   "desde": 1200,
+   "hasta": 1802,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "Los vecinos se gobernaban con la protección del emperador, después de haber dependido del obispo de Würzburg y de los Staufer.",
+   "text": "The citizens governed themselves under the protection of the emperor, after depending on the bishop of Würzburg and the Staufers.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Heilbronn»",
+    "url": "https://www.treccani.it/enciclopedia/heilbronn_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Ciudad imperial de Goslar": [
+  {
+   "desde": 1200,
+   "hasta": 1802,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "Los vecinos se gobernaron solos cuando los emperadores dejaron de residir en su palacio.",
+   "text": "The citizens governed themselves once the emperors stopped living in their palace there.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Goslar»",
+    "url": "https://www.treccani.it/enciclopedia/goslar_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Ciudad imperial de Dortmund": [
+  {
+   "desde": 1200,
+   "hasta": 1802,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "La ciudad recibió privilegios del emperador en 1220 y fue plenamente libre en 1504. Sus jueces resolvían pleitos de otras ciudades.",
+   "text": "The city received privileges from the emperor in 1220 and was fully free in 1504. Its judges settled lawsuits from other cities.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Dortmund»",
+    "url": "https://www.treccani.it/enciclopedia/dortmund/"
+   }
+  }
+ ],
+ "Ciudad imperial de Colmar": [
+  {
+   "desde": 1226,
+   "hasta": 1672,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "La ciudad dependía solo del emperador desde 1226. Su consejo dirigió también las cuestiones religiosas en el siglo XVI.",
+   "text": "The city depended only on the emperor from 1226. Its council also managed religious matters in the 16th century.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Colmar»",
+    "url": "https://www.treccani.it/enciclopedia/colmar/"
+   }
+  }
+ ],
+ "Ciudad imperial de Landau": [
+  {
+   "desde": 1291,
+   "hasta": 1679,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "La ciudad dejó de tener señor en 1290 y pasó a depender solo del emperador.",
+   "text": "The city ceased to have a lord in 1290 and came to depend only on the emperor.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Landau»",
+    "url": "https://www.treccani.it/enciclopedia/landau_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Ciudad imperial de Constanza": [
+  {
+   "desde": 1192,
+   "hasta": 1547,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "La ciudad se separó del obispo en 1192 y dependió solo del emperador hasta que Carlos V la entregó a su hermano Fernando.",
+   "text": "The city separated from the bishop in 1192 and depended only on the emperor until Charles V gave it to his brother Ferdinand.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Costanza»",
+    "url": "https://www.treccani.it/enciclopedia/costanza/"
+   }
+  }
+ ],
+ "Ciudad libre de Colonia": [
+  {
+   "desde": 1288,
+   "hasta": 1793,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "Las familias antiguas dirigían el consejo. Los gremios tomaron el poder y cambiaron la constitución en 1396.",
+   "text": "The old families ran the council. The guilds took power and changed the constitution in 1396.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Colonia»",
+    "url": "https://www.treccani.it/enciclopedia/colonia/"
+   }
+  }
+ ],
+ "Ciudad libre de Estrasburgo": [
+  {
+   "desde": 1262,
+   "hasta": 1680,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "La ciudad venció a su obispo en 1262. Los gremios entraron en el gobierno en 1334, y la constitución tomó su forma definitiva en 1482.",
+   "text": "The city defeated its bishop in 1262. The guilds entered the government in 1334, and the constitution took its final form in 1482.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Strasburgo»",
+    "url": "https://www.treccani.it/enciclopedia/strasburgo_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Ciudad libre de Maguncia": [
+  {
+   "desde": 1244,
+   "hasta": 1461,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "Las familias ricas y los gremios se disputaron el gobierno. El arzobispo recuperó la ciudad en 1462.",
+   "text": "The rich families and the guilds fought over the government. The archbishop recovered the city in 1462.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Magonza»",
+    "url": "https://www.treccani.it/enciclopedia/magonza_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Ciudad libre de Metz": [
+  {
+   "desde": 1200,
+   "hasta": 1551,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "Unas pocas familias dirigieron la comuna, reconocida hacia 1130, hasta que el rey de Francia ocupó la ciudad en 1552.",
+   "text": "A few families ran the commune, recognised around 1130, until the king of France occupied the city in 1552.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Metz»",
+    "url": "https://www.treccani.it/enciclopedia/metz_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Ciudad libre de Besanzón": [
+  {
+   "desde": 1282,
+   "hasta": 1653,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "La ciudad fue reconocida en 1282 como una república sometida solo al emperador. Los duques de Borgoña y los Habsburgo la protegían.",
+   "text": "The city was recognised in 1282 as a republic subject only to the emperor. The dukes of Burgundy and the Habsburgs protected it.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Besançon»",
+    "url": "https://www.treccani.it/enciclopedia/besancon/"
+   }
+  }
+ ],
+ "Ciudad libre de Aquisgrán": [
+  {
+   "desde": 1200,
+   "hasta": 1793,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "La ciudad se gobernaba con los privilegios que Federico Barbarroja le dio en 1166. Católicos y protestantes se disputaron el consejo entre 1580 y 1614.",
+   "text": "The city governed itself under the privileges that Frederick Barbarossa gave it in 1166. Catholics and Protestants fought over the council between 1580 and 1614.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Aquisgrana»",
+    "url": "https://www.treccani.it/enciclopedia/aquisgrana_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Ciudades libres de Espira y Worms": [
+  {
+   "desde": 1200,
+   "hasta": 1791,
+   "tipo": "organo",
+   "quien": "Consejos de las dos ciudades",
+   "who": "Councils of the two cities",
+   "texto": "Cada ciudad tenía su consejo. El de Worms existía desde finales del siglo XII. Los gremios tomaron el de Espira en 1350.",
+   "text": "Each city had its council. That of Worms existed from the late 12th century. The guilds took over that of Speyer in 1350.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Spira»",
+    "url": "https://www.treccani.it/enciclopedia/spira/"
+   }
+  }
+ ],
+ "Ciudad de Hamburgo": [
+  {
+   "desde": 1200,
+   "hasta": 1815,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "La ciudad tenía su propia administración desde 1190. El consejo de los mercaderes la gobernó sin los condes desde finales del siglo XIII.",
+   "text": "The city had its own administration from 1190. The council of merchants governed it without the counts from the late 13th century.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Amburgo»",
+    "url": "https://www.treccani.it/enciclopedia/amburgo_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Ciudad de Bremen": [
+  {
+   "desde": 1200,
+   "hasta": 1815,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "El consejo se impuso al arzobispo durante los siglos XIII y XIV. El emperador reconoció en 1646 que la ciudad era libre.",
+   "text": "The council prevailed over the archbishop during the 13th and 14th centuries. The emperor recognised in 1646 that the city was free.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Brema»",
+    "url": "https://www.treccani.it/enciclopedia/brema/"
+   }
+  }
+ ],
+ "Ciudad de Brunswick": [
+  {
+   "desde": 1269,
+   "hasta": 1670,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "Los duques conservaron la ciudad en común en 1269, y los vecinos fueron comprando sus derechos. Nunca fue ciudad imperial. El duque la sometió en 1671.",
+   "text": "The dukes kept the city in common in 1269, and the citizens gradually bought their rights. It was never an imperial city. The duke subdued it in 1671.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Brunswick»",
+    "url": "https://www.treccani.it/enciclopedia/brunswick_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Ciudad libre de Riga": [
+  {
+   "desde": 1561,
+   "hasta": 1580,
+   "tipo": "organo",
+   "quien": "Consejo de la ciudad",
+   "who": "City council",
+   "texto": "La ciudad quedó sin señor al desaparecer el Estado de los caballeros de Livonia. Se gobernó sola hasta que reconoció al rey de Polonia.",
+   "text": "The city was left without a lord when the state of the Livonian knights disappeared. It governed itself until it recognised the king of Poland.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Riga»",
+    "url": "https://www.treccani.it/enciclopedia/riga/"
+   }
+  }
+ ],
+ "Friburgo de Brisgovia": [
+  {
+   "desde": 1200,
+   "hasta": 1217,
+   "tipo": "persona",
+   "quien": "Duques de Zähringen",
+   "who": "Dukes of Zähringen",
+   "texto": "La familia fundó la ciudad en 1120 y le dio sus leyes.",
+   "text": "The family founded the city in 1120 and gave it its laws.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Friburgo in Brisgovia»",
+    "url": "https://www.treccani.it/enciclopedia/friburgo-in-brisgovia_(Enciclopedia-Italiana)/"
+   }
+  },
+  {
+   "desde": 1218,
+   "hasta": 1367,
+   "tipo": "persona",
+   "quien": "Condes de Friburgo, de la casa de Urach",
+   "who": "Counts of Freiburg, of the house of Urach",
+   "texto": "Los condes heredaron la ciudad, que disfrutó de una gran libertad.",
+   "text": "The counts inherited the city, which enjoyed great freedom.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Friburgo in Brisgovia»",
+    "url": "https://www.treccani.it/enciclopedia/friburgo-in-brisgovia_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Génova": [
+  {
+   "desde": 1200,
+   "hasta": 1256,
+   "tipo": "persona",
+   "quien": "Podestà",
+   "who": "Podestà",
+   "texto": "El podestà quedó por encima de los cónsules desde 1191 para calmar las peleas entre las familias.",
+   "text": "The podestà stood above the consuls from 1191 to calm the fights between families.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Genova»",
+    "url": "https://www.treccani.it/enciclopedia/genova_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1257,
+   "hasta": 1338,
+   "tipo": "persona",
+   "quien": "Capitanes del pueblo",
+   "who": "Captains of the people",
+   "texto": "Guillermo Boccanegra fue el primero, entre 1257 y 1262. Oberto Doria y Oberto Spinola mandaron juntos desde 1270.",
+   "text": "Guglielmo Boccanegra was the first, between 1257 and 1262. Oberto Doria and Oberto Spinola ruled together from 1270.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Genova»",
+    "url": "https://www.treccani.it/enciclopedia/genova_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1339,
+   "hasta": 1527,
+   "tipo": "persona",
+   "quien": "Dogos vitalicios",
+   "who": "Doges for life",
+   "texto": "Los nobles no podían ser dogos, pero siguieron pesando en la política. La ciudad se puso a veces bajo la protección de Milán o de Francia.",
+   "text": "Nobles could not be doges, but they kept their weight in politics. The city sometimes placed itself under the protection of Milan or France.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Genova»",
+    "url": "https://www.treccani.it/enciclopedia/genova_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1528,
+   "hasta": 1796,
+   "tipo": "organo",
+   "quien": "Nobleza de la República, con dogos de dos años",
+   "who": "Nobility of the Republic, with two-year doges",
+   "texto": "La constitución de 1528 reunió en el gobierno a la nobleza antigua y a la nueva. El dogo solo mandaba durante dos años.",
+   "text": "The constitution of 1528 joined the old and the new nobility in government. The doge held office for only two years.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Genova»",
+    "url": "https://www.treccani.it/enciclopedia/genova_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Córcega": [
+  {
+   "desde": 1284,
+   "hasta": 1452,
+   "tipo": "organo",
+   "quien": "República de Génova",
+   "who": "Republic of Genoa",
+   "texto": "Génova dominó la isla tras vencer a Pisa en 1284, aunque los señores corsos y los reyes de Aragón se la disputaron.",
+   "text": "Genoa dominated the island after defeating Pisa in 1284, although Corsican lords and the kings of Aragon contested it.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Corsica»",
+    "url": "https://www.treccani.it/enciclopedia/corsica_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1453,
+   "hasta": 1728,
+   "tipo": "organo",
+   "quien": "Génova y su Banco de San Jorge",
+   "who": "Genoa and its Bank of Saint George",
+   "texto": "Génova cedió sus derechos a su gran banco en 1453 y recuperó después el gobierno directo. La isla se rebeló en 1729.",
+   "text": "Genoa ceded its rights to its great bank in 1453 and later took back direct rule. The island rebelled in 1729.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Corsica»",
+    "url": "https://www.treccani.it/enciclopedia/corsica_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "República Corsa": [
+  {
+   "desde": 1755,
+   "hasta": 1768,
+   "tipo": "persona",
+   "quien": "Pasquale Paoli, general de la nación",
+   "who": "Pasquale Paoli, general of the nation",
+   "texto": "Paoli gobernó desde Corte con el título de general. Francia lo venció en 1769.",
+   "text": "Paoli governed from Corte with the title of general. France defeated him in 1769.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Corsica»",
+    "url": "https://www.treccani.it/enciclopedia/corsica_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Comuna de Como": [
+  {
+   "desde": 1200,
+   "hasta": 1334,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "Las familias Vitani y Rusca dividieron la comuna. Los Visconti la sometieron en 1335.",
+   "text": "The Vitani and Rusca families divided the commune. The Visconti subdued it in 1335.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Como»",
+    "url": "https://www.treccani.it/enciclopedia/como/"
+   }
+  }
+ ],
+ "Perugia": [
+  {
+   "desde": 1200,
+   "hasta": 1392,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "El emperador reconoció la comuna en 1186. Los dos partidos de la ciudad se disputaron el gobierno.",
+   "text": "The emperor recognised the commune in 1186. The two parties of the city fought over the government.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Perugia»",
+    "url": "https://www.treccani.it/enciclopedia/perugia_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1393,
+   "hasta": 1539,
+   "tipo": "persona",
+   "quien": "Señores de la ciudad",
+   "who": "Lords of the city",
+   "texto": "Biordo Michelotti abrió en 1393 la época de los señores. La última familia, los Baglioni, cayó en 1540 ante el papa Pablo III.",
+   "text": "Biordo Michelotti opened the age of the lords in 1393. The last family, the Baglioni, fell to Pope Paul III in 1540.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Perugia»",
+    "url": "https://www.treccani.it/enciclopedia/perugia_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Comuna de Brescia": [
+  {
+   "desde": 1200,
+   "hasta": 1336,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "La comuna combatió a los emperadores con las ligas lombardas. Pasó por temporadas a manos de señores, como Ezzelino da Romano o los Anjou.",
+   "text": "The commune fought the emperors with the Lombard leagues. For periods it fell to lords such as Ezzelino da Romano or the Angevins.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Brescia»",
+    "url": "https://www.treccani.it/enciclopedia/brescia_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Comuna de Novara": [
+  {
+   "desde": 1200,
+   "hasta": 1331,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "La comuna quitó el gobierno a los obispos en el siglo XI.",
+   "text": "The commune took the government from the bishops in the 11th century.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Novara»",
+    "url": "https://www.treccani.it/enciclopedia/novara/"
+   }
+  }
+ ],
+ "Comuna de Bergamo": [
+  {
+   "desde": 1200,
+   "hasta": 1328,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "Las grandes familias dirigían la comuna y se peleaban entre ellas. Los Visconti la sometieron en 1329.",
+   "text": "The great families ran the commune and fought among themselves. The Visconti subdued it in 1329.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Bergamo»",
+    "url": "https://www.treccani.it/enciclopedia/bergamo/"
+   }
+  }
+ ],
+ "Treviso": [
+  {
+   "desde": 1200,
+   "hasta": 1226,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "Federico Barbarroja había dado privilegios a la comuna en 1164.",
+   "text": "Frederick Barbarossa had granted privileges to the commune in 1164.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Treviso»",
+    "url": "https://www.treccani.it/enciclopedia/treviso_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1227,
+   "hasta": 1259,
+   "tipo": "persona",
+   "quien": "Señores de la familia Da Romano",
+   "who": "Lords of the Da Romano family",
+   "texto": "La comuna perdió el poder durante más de treinta años.",
+   "text": "The commune lost power for more than thirty years.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Treviso»",
+    "url": "https://www.treccani.it/enciclopedia/treviso_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1260,
+   "hasta": 1282,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "La comuna volvió a gobernarse sola al caer los Da Romano.",
+   "text": "The commune governed itself again when the Da Romano fell.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Treviso»",
+    "url": "https://www.treccani.it/enciclopedia/treviso_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1283,
+   "hasta": 1338,
+   "tipo": "persona",
+   "quien": "Señores de Camino y de Verona",
+   "who": "Lords of Camino and of Verona",
+   "texto": "Gherardo da Camino gobernó desde 1283. Cangrande della Scala, señor de Verona, tomó la ciudad en 1329.",
+   "text": "Gherardo da Camino governed from 1283. Cangrande della Scala, lord of Verona, took the city in 1329.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Treviso»",
+    "url": "https://www.treccani.it/enciclopedia/treviso_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Comuna de Pavia": [
+  {
+   "desde": 1200,
+   "hasta": 1358,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "Los nobles y el pueblo se disputaron la comuna durante el siglo XIII.",
+   "text": "Nobles and people fought over the commune during the 13th century.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Pavia»",
+    "url": "https://www.treccani.it/enciclopedia/pavia_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Comuna de Alessandria": [
+  {
+   "desde": 1200,
+   "hasta": 1347,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "La ciudad fue comuna libre desde 1198 hasta que los Visconti la tomaron en 1348.",
+   "text": "The city was a free commune from 1198 until the Visconti took it in 1348.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Alessandria»",
+    "url": "https://www.treccani.it/enciclopedia/alessandria/"
+   }
+  }
+ ],
+ "Comuna de Parma": [
+  {
+   "desde": 1200,
+   "hasta": 1302,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "Los cónsules negociaban ya en nombre de la ciudad en 1149. Ghiberto da Gente controló los cargos durante unos años.",
+   "text": "The consuls were already negotiating in the name of the city in 1149. Ghiberto da Gente controlled the offices for some years.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Parma»",
+    "url": "https://www.treccani.it/enciclopedia/parma_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1303,
+   "hasta": 1334,
+   "tipo": "persona",
+   "quien": "Señores de la ciudad",
+   "who": "Lords of the city",
+   "texto": "El pueblo aclamó señor a Giberto da Correggio en 1303. Varios señores de fuera lo siguieron.",
+   "text": "The people acclaimed Giberto da Correggio as lord in 1303. Several outside lords followed him.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Parma»",
+    "url": "https://www.treccani.it/enciclopedia/parma_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Comuna de Cremona": [
+  {
+   "desde": 1200,
+   "hasta": 1248,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "La ciudad era comuna desde 1098.",
+   "text": "The city had been a commune since 1098.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Cremona»",
+    "url": "https://www.treccani.it/enciclopedia/cremona_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1249,
+   "hasta": 1333,
+   "tipo": "persona",
+   "quien": "Uberto Pallavicino y otros señores",
+   "who": "Uberto Pallavicino and other lords",
+   "texto": "Pallavicino hizo de Cremona el centro de su dominio en 1249. La familia Cavalcabò mandó más tarde.",
+   "text": "Pallavicino made Cremona the centre of his dominion in 1249. The Cavalcabò family ruled later.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Cremona»",
+    "url": "https://www.treccani.it/enciclopedia/cremona_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Comuna de Módena": [
+  {
+   "desde": 1200,
+   "hasta": 1287,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "El obispo renunció a gobernar en 1227. La comuna se entregó a la familia Este en 1288.",
+   "text": "The bishop gave up governing in 1227. The commune gave itself to the Este family in 1288.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Modena»",
+    "url": "https://www.treccani.it/enciclopedia/modena_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1288,
+   "hasta": 1335,
+   "tipo": "persona",
+   "quien": "Señores de la casa de Este y sus rivales",
+   "who": "Lords of the house of Este and their rivals",
+   "texto": "La ciudad eligió señor a un Este para acabar con sus luchas internas.",
+   "text": "The city chose an Este as its lord to end its internal fights.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Modena»",
+    "url": "https://www.treccani.it/enciclopedia/modena_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Comuna de Savona": [
+  {
+   "desde": 1200,
+   "hasta": 1527,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "La ciudad era comuna libre desde 1191. Génova la dominó desde 1227, y ella buscó otros protectores, como Milán o el rey de Francia.",
+   "text": "The city was a free commune from 1191. Genoa dominated it from 1227, and it looked for other protectors, such as Milan or the king of France.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Savona»",
+    "url": "https://www.treccani.it/enciclopedia/savona/"
+   }
+  }
+ ],
+ "Asti": [
+  {
+   "desde": 1200,
+   "hasta": 1311,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "El emperador reconoció la comuna en 1159. Las peleas entre familias abrieron la puerta a los señores.",
+   "text": "The emperor recognised the commune in 1159. Fights between families opened the door to lords.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Asti»",
+    "url": "https://www.treccani.it/enciclopedia/asti_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1312,
+   "hasta": 1530,
+   "tipo": "persona",
+   "quien": "Señores de fuera",
+   "who": "Lords from outside",
+   "texto": "Los marqueses de Monferrato, los Visconti y los duques de Orleans tuvieron la ciudad.",
+   "text": "The marquises of Montferrat, the Visconti and the dukes of Orléans held the city.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Asti»",
+    "url": "https://www.treccani.it/enciclopedia/asti_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Comuna de Piacenza": [
+  {
+   "desde": 1200,
+   "hasta": 1334,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "El pueblo eligió en 1250 su propio capitán. Las familias Landi y Scotti se turnaron en el poder.",
+   "text": "The people chose their own captain in 1250. The Landi and Scotti families took turns in power.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Piacenza»",
+    "url": "https://www.treccani.it/enciclopedia/piacenza_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1335,
+   "hasta": 1447,
+   "tipo": "persona",
+   "quien": "Señores de Milán y otros capitanes",
+   "who": "Lords of Milan and other captains",
+   "texto": "Azzone Visconti se hizo señor en 1335. Otros capitanes mandaron por temporadas hasta 1418.",
+   "text": "Azzone Visconti became lord in 1335. Other captains ruled for periods until 1418.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Piacenza»",
+    "url": "https://www.treccani.it/enciclopedia/piacenza_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Comuna de Volterra": [
+  {
+   "desde": 1200,
+   "hasta": 1339,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "La comuna quitó el gobierno al obispo durante el siglo XIII.",
+   "text": "The commune took the government from the bishop during the 13th century.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Volterra»",
+    "url": "https://www.treccani.it/enciclopedia/volterra/"
+   }
+  },
+  {
+   "desde": 1340,
+   "hasta": 1361,
+   "tipo": "persona",
+   "quien": "Ottaviano Belforti y su familia",
+   "who": "Ottaviano Belforti and his family",
+   "texto": "Las luchas internas le permitieron hacerse señor en 1340.",
+   "text": "Internal fights allowed him to become lord in 1340.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Volterra»",
+    "url": "https://www.treccani.it/enciclopedia/volterra/"
+   }
+  },
+  {
+   "desde": 1362,
+   "hasta": 1471,
+   "tipo": "organo",
+   "quien": "Consejos de la ciudad, bajo la tutela de Florencia",
+   "who": "City councils, under Florentine oversight",
+   "texto": "Los florentinos ocuparon la fortaleza en 1361 y vigilaron a la comuna. La sometieron del todo en 1472.",
+   "text": "The Florentines occupied the fortress in 1361 and watched over the commune. They subdued it completely in 1472.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Volterra»",
+    "url": "https://www.treccani.it/enciclopedia/volterra/"
+   }
+  }
+ ],
+ "Comuna de Reggio": [
+  {
+   "desde": 1200,
+   "hasta": 1332,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "Los oficios ganaron el gobierno en 1278. Los señores se impusieron definitivamente en 1333.",
+   "text": "The guilds won the government in 1278. The lords prevailed for good in 1333.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Reggio nell'Emilia»",
+    "url": "https://www.treccani.it/enciclopedia/reggio-nell-emilia_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1333,
+   "hasta": 1408,
+   "tipo": "persona",
+   "quien": "Señores de la ciudad",
+   "who": "Lords of the city",
+   "texto": "La comuna dejó de gobernarse sola en 1333.",
+   "text": "The commune ceased to govern itself in 1333.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Reggio nell'Emilia»",
+    "url": "https://www.treccani.it/enciclopedia/reggio-nell-emilia_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Comuna de Sansepolcro": [
+  {
+   "desde": 1229,
+   "hasta": 1440,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "Los vecinos se rebelaron contra el abad y crearon una comuna hacia 1229. Más tarde siguió la política de vecinos más fuertes.",
+   "text": "The citizens rebelled against the abbot and created a commune around 1229. It later followed the policy of stronger neighbours.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Sansepolcro»",
+    "url": "https://www.treccani.it/enciclopedia/sansepolcro_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Comuna de Cortona": [
+  {
+   "desde": 1200,
+   "hasta": 1324,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "La comuna tomó forma en 1219. Los vecinos de la ciudad apartaron de los consejos a los del campo después de 1250.",
+   "text": "The commune took shape in 1219. The townspeople removed country representatives from the councils after 1250.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Cortona»",
+    "url": "https://www.treccani.it/enciclopedia/cortona_(Enciclopedia-Italiana)/"
+   }
+  },
+  {
+   "desde": 1325,
+   "hasta": 1410,
+   "tipo": "persona",
+   "quien": "Señores de la familia Casali",
+   "who": "Lords of the Casali family",
+   "texto": "La ciudad nombró señor de por vida a Ranieri Casali en 1325.",
+   "text": "The city named Ranieri Casali lord for life in 1325.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Cortona»",
+    "url": "https://www.treccani.it/enciclopedia/cortona_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Comuna de Turín": [
+  {
+   "desde": 1200,
+   "hasta": 1247,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "La ciudad se gobernaba como comuna hasta que Federico II la entregó a Tomás de Saboya.",
+   "text": "The city governed itself as a commune until Frederick II gave it to Thomas of Savoy.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Torino»",
+    "url": "https://www.treccani.it/enciclopedia/torino_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1248,
+   "hasta": 1254,
+   "tipo": "persona",
+   "quien": "Tomás de Saboya",
+   "who": "Thomas of Savoy",
+   "texto": "El emperador le entregó la ciudad en 1248. Perdió sus derechos al ser derrotado en 1255.",
+   "text": "The emperor gave him the city in 1248. He lost his rights when he was defeated in 1255.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Torino»",
+    "url": "https://www.treccani.it/enciclopedia/torino_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1255,
+   "hasta": 1269,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "La ciudad volvió a ser una comuna libre, aunque Asti pesaba mucho en ella.",
+   "text": "The city was a free commune again, although Asti carried much weight in it.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Torino»",
+    "url": "https://www.treccani.it/enciclopedia/torino_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Comuna de Arezzo": [
+  {
+   "desde": 1200,
+   "hasta": 1383,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "La comuna creció hasta que Florencia la detuvo en 1289. Un capitán de mercenarios vendió la ciudad a los florentinos en 1384.",
+   "text": "The commune grew until Florence stopped it in 1289. A mercenary captain sold the city to the Florentines in 1384.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Arezzo»",
+    "url": "https://www.treccani.it/enciclopedia/arezzo/"
+   }
+  }
+ ],
+ "Comuna de Gubbio": [
+  {
+   "desde": 1200,
+   "hasta": 1383,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "Los cónsules tenían su propio palacio. Giovanni Gabrielli fue señor hasta que la Iglesia tomó la ciudad hacia 1360. La comuna volvió en 1376.",
+   "text": "The consuls had their own palace. Giovanni Gabrielli was lord until the Church took the city around 1360. The commune returned in 1376.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Gubbio»",
+    "url": "https://www.treccani.it/enciclopedia/gubbio/"
+   }
+  }
+ ],
+ "Comuna de Prato": [
+  {
+   "desde": 1200,
+   "hasta": 1350,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "La ciudad era comuna desde el siglo XII y fue aliada de Florencia. Buscó en 1326 la protección de los Anjou de Nápoles.",
+   "text": "The city was a commune from the 12th century and an ally of Florence. In 1326 it sought the protection of the Angevins of Naples.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Prato»",
+    "url": "https://www.treccani.it/enciclopedia/prato/"
+   }
+  }
+ ],
+ "Comuna de Lodi": [
+  {
+   "desde": 1200,
+   "hasta": 1334,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "Las familias Vistarini y Fissiraga dirigieron los dos partidos. El pueblo eligió señor a Pietro Temacoldo en 1325.",
+   "text": "The Vistarini and Fissiraga families led the two parties. The people chose Pietro Temacoldo as lord in 1325.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Lodi»",
+    "url": "https://www.treccani.it/enciclopedia/lodi_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Comuna de Vercelli": [
+  {
+   "desde": 1200,
+   "hasta": 1334,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "La comuna venció a los obispos y sometió a los señores vecinos. Terminó en 1335 con Azzone Visconti.",
+   "text": "The commune defeated the bishops and subdued the neighbouring lords. It ended in 1335 with Azzone Visconti.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Vercelli»",
+    "url": "https://www.treccani.it/enciclopedia/vercelli_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Comuna de Pistoia": [
+  {
+   "desde": 1200,
+   "hasta": 1328,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "Los blancos y los negros dividieron la comuna. Florencia y Lucca la ocuparon en 1306.",
+   "text": "The Whites and the Blacks divided the commune. Florence and Lucca occupied it in 1306.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Pistoia»",
+    "url": "https://www.treccani.it/enciclopedia/pistoia_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Comuna de Trieste": [
+  {
+   "desde": 1295,
+   "hasta": 1381,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "Los vecinos tenían su comuna desde el siglo XII. Venecia ocupó la ciudad varias veces, y ella buscó la protección del duque de Austria en 1382.",
+   "text": "The citizens had their commune from the 12th century. Venice occupied the city several times, and in 1382 it sought the protection of the duke of Austria.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Trieste»",
+    "url": "https://www.treccani.it/enciclopedia/trieste_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Comuna de Sassari": [
+  {
+   "desde": 1259,
+   "hasta": 1322,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "Los vecinos crearon la comuna en 1236. Pisa limitó su libertad, y Génova la protegió desde 1294.",
+   "text": "The citizens created the commune in 1236. Pisa limited its freedom, and Genoa protected it from 1294.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Sassari»",
+    "url": "https://www.treccani.it/enciclopedia/sassari/"
+   }
+  }
+ ],
+ "Comuna de Alba": [
+  {
+   "desde": 1200,
+   "hasta": 1258,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "La ciudad tuvo cónsules desde 1179 y un podestà desde 1194.",
+   "text": "The city had consuls from 1179 and a podestà from 1194.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Alba»",
+    "url": "https://www.treccani.it/enciclopedia/alba_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Comuna de Cuneo": [
+  {
+   "desde": 1200,
+   "hasta": 1258,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "La comuna nació en 1198 contra los marqueses de Saluzzo. Se gobernó sola hasta 1259, salvo unos años.",
+   "text": "The commune was born in 1198 against the marquises of Saluzzo. It governed itself until 1259, except for a few years.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Cuneo»",
+    "url": "https://www.treccani.it/enciclopedia/cuneo_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Comuna de Mondovì": [
+  {
+   "desde": 1200,
+   "hasta": 1258,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "La fundaron en 1198 campesinos que huían del obispo de Asti. El obispo los sometió y les puso un podestà.",
+   "text": "It was founded in 1198 by peasants fleeing the bishop of Asti. The bishop subdued them and gave them a podestà.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Mondovì»",
+    "url": "https://www.treccani.it/enciclopedia/mondovi_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Comuna de Albenga": [
+  {
+   "desde": 1200,
+   "hasta": 1250,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "Los cónsules gobernaban la ciudad y peleaban con el obispo. Génova la venció en 1227.",
+   "text": "The consuls governed the city and quarrelled with the bishop. Genoa defeated it in 1227.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Albenga»",
+    "url": "https://www.treccani.it/enciclopedia/albenga_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Padua": [
+  {
+   "desde": 1200,
+   "hasta": 1236,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "La comuna tenía un podestà desde finales del siglo XII para calmar a los dos partidos.",
+   "text": "The commune had a podestà from the late 12th century to calm the two parties.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Padova»",
+    "url": "https://www.treccani.it/enciclopedia/padova_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1237,
+   "hasta": 1255,
+   "tipo": "persona",
+   "quien": "Ezzelino III da Romano",
+   "who": "Ezzelino III da Romano",
+   "texto": "Ezzelino sometió la ciudad hasta que una liga promovida por el papa la liberó en 1256.",
+   "text": "Ezzelino subdued the city until a league promoted by the pope freed it in 1256.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Padova»",
+    "url": "https://www.treccani.it/enciclopedia/padova_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1256,
+   "hasta": 1317,
+   "tipo": "organo",
+   "quien": "Cónsules, podestà y consejos de la comuna",
+   "who": "Consuls, podestà and councils of the commune",
+   "texto": "La comuna volvió y se defendió de los señores de Verona.",
+   "text": "The commune returned and defended itself against the lords of Verona.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Padova»",
+    "url": "https://www.treccani.it/enciclopedia/padova_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1318,
+   "hasta": 1404,
+   "tipo": "persona",
+   "quien": "Señores de la familia Carrara",
+   "who": "Lords of the Carrara family",
+   "texto": "La guerra con Verona llevó a los vecinos a dar el poder a Jacopo da Carrara. Venecia tomó la ciudad en 1405.",
+   "text": "The war with Verona led the citizens to give power to Jacopo da Carrara. Venice took the city in 1405.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Padova»",
+    "url": "https://www.treccani.it/enciclopedia/padova_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "Consulado de Aviñón": [
+  {
+   "desde": 1200,
+   "hasta": 1250,
+   "tipo": "organo",
+   "quien": "Cónsules de la ciudad",
+   "who": "Consuls of the city",
+   "texto": "Los cónsules tenían moneda, soldados y tratados propios. Compartían el poder con el obispo.",
+   "text": "The consuls had their own coinage, soldiers and treaties. They shared power with the bishop.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Avignone»",
+    "url": "https://www.treccani.it/enciclopedia/avignone_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Comuna de Kotor": [
+  {
+   "desde": 1391,
+   "hasta": 1419,
+   "tipo": "organo",
+   "quien": "Nobles y consejo de la ciudad",
+   "who": "Nobles and council of the city",
+   "texto": "La ciudad quedó libre en 1391 y pidió ayuda a Venecia, que la aceptó en 1420.",
+   "text": "The city became free in 1391 and asked for help from Venice, which accepted it in 1420.",
+   "fuente": {
+    "titulo": "Hrvatska enciklopedija: «Kotor»",
+    "url": "https://www.enciklopedija.hr/clanak/kotor"
+   }
+  }
+ ],
+ "República francesa": [
+  {
+   "desde": 1792,
+   "hasta": 1795,
+   "tipo": "organo",
+   "quien": "Convención Nacional",
+   "who": "National Convention",
+   "texto": "La Convención, elegida por sufragio, proclamó la república en septiembre de 1792. El Comité de Salvación Pública dirigió el gobierno durante el Terror.",
+   "text": "The Convention, elected by vote, proclaimed the republic in September 1792. The Committee of Public Safety ran the government during the Terror.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Rivoluzione francese»",
+    "url": "https://www.treccani.it/enciclopedia/rivoluzione-francese_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1795,
+   "hasta": 1799,
+   "tipo": "organo",
+   "quien": "Directorio",
+   "who": "Directory",
+   "texto": "La constitución de 1795 dio el gobierno a cinco directores.",
+   "text": "The constitution of 1795 gave the government to five directors.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Rivoluzione francese»",
+    "url": "https://www.treccani.it/enciclopedia/rivoluzione-francese_(Dizionario-di-Storia)/"
+   }
+  },
+  {
+   "desde": 1799,
+   "hasta": 1804,
+   "tipo": "persona",
+   "quien": "Napoleón Bonaparte, primer cónsul",
+   "who": "Napoleon Bonaparte, First Consul",
+   "texto": "El golpe de noviembre de 1799 puso el poder en sus manos. Se proclamó emperador en 1804.",
+   "text": "The coup of November 1799 placed power in his hands. He was proclaimed emperor in 1804.",
+   "fuente": {
+    "titulo": "Treccani, Dizionario di Storia: «Napoleone I Bonaparte»",
+    "url": "https://www.treccani.it/enciclopedia/napoleone-i-bonaparte_(Dizionario-di-Storia)/"
+   }
+  }
+ ],
+ "República Bátava": [
+  {
+   "desde": 1795,
+   "hasta": 1805,
+   "tipo": "organo",
+   "quien": "Asambleas y gobiernos de la república",
+   "who": "Assemblies and governments of the republic",
+   "texto": "Los Estados Generales suprimieron el cargo de estatúder en 1795 y fundaron la república. Francia la tuvo bajo su influencia.",
+   "text": "The States General abolished the office of stadtholder in 1795 and founded the republic. France kept it under its influence.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Batava, Repubblica»",
+    "url": "https://www.treccani.it/enciclopedia/repubblica-batava_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "República Cisalpina": [
+  {
+   "desde": 1797,
+   "hasta": 1801,
+   "tipo": "organo",
+   "quien": "Directorio y dos asambleas",
+   "who": "Directory and two assemblies",
+   "texto": "Gobernaban cinco directores, como en Francia, junto a dos asambleas. Los austriacos y los rusos la ocuparon en 1799.",
+   "text": "Five directors governed, as in France, together with two assemblies. The Austrians and the Russians occupied it in 1799.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Cisalpina, Repubblica»",
+    "url": "https://www.treccani.it/enciclopedia/repubblica-cisalpina_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "República Cispadana": [
+  {
+   "desde": 1796,
+   "hasta": 1797,
+   "tipo": "organo",
+   "quien": "Congreso de las ciudades",
+   "who": "Congress of the cities",
+   "texto": "Los delegados de Bolonia, Ferrara, Módena y Reggio decidieron formar un solo Estado.",
+   "text": "The delegates of Bologna, Ferrara, Modena and Reggio decided to form a single state.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Cispadana, Repubblica»",
+    "url": "https://www.treccani.it/enciclopedia/repubblica-cispadana/"
+   }
+  }
+ ],
+ "República Ligur": [
+  {
+   "desde": 1797,
+   "hasta": 1804,
+   "tipo": "organo",
+   "quien": "Directorio y dos asambleas",
+   "who": "Directory and two assemblies",
+   "texto": "La constitución, aprobada en votación popular, creó dos asambleas y un Directorio de cinco miembros. Los generales franceses las suspendieron en 1799.",
+   "text": "The constitution, approved by popular vote, created two assemblies and a Directory of five members. The French generals suspended the assemblies in 1799.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Ligure, Repubblica»",
+    "url": "https://www.treccani.it/enciclopedia/repubblica-ligure_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "República Romana": [
+  {
+   "desde": 1798,
+   "hasta": 1799,
+   "tipo": "organo",
+   "quien": "Cónsules y dos cámaras, bajo control francés",
+   "who": "Consuls and two chambers, under French control",
+   "texto": "La constitución dio el gobierno a cinco cónsules. Dos cámaras, el Senado y el Tribunado, aprobaban las leyes.",
+   "text": "The constitution gave the government to five consuls. Two chambers, the Senate and the Tribunate, passed the laws.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Romana, Repubblica»",
+    "url": "https://www.treccani.it/enciclopedia/repubblica-romana_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "República Raurácica": [
+  {
+   "desde": 1792,
+   "hasta": 1792,
+   "tipo": "organo",
+   "quien": "Asamblea de la república",
+   "who": "Assembly of the republic",
+   "texto": "Los revolucionarios la proclamaron cuando el obispo de Basilea huyó. Duró unos meses.",
+   "text": "The revolutionaries proclaimed it when the bishop of Basel fled. It lasted a few months.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Porrentruy»",
+    "url": "https://www.treccani.it/enciclopedia/porrentruy_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Protectorado ruso-otomano de las Islas Jónicas": [
+  {
+   "desde": 1798,
+   "hasta": 1799,
+   "tipo": "persona",
+   "quien": "Mandos ruso y otomano",
+   "who": "Russian and Ottoman commanders",
+   "texto": "Una flota de las dos potencias ocupó las islas. En 1800 acordaron crear una república.",
+   "text": "A fleet of the two powers occupied the islands. In 1800 they agreed to create a republic.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Ionie, Isole»",
+    "url": "https://www.treccani.it/enciclopedia/isole-ionie_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "República Septinsular": [
+  {
+   "desde": 1800,
+   "hasta": 1806,
+   "tipo": "organo",
+   "quien": "Senado de los nobles de las islas",
+   "who": "Senate of the nobles of the islands",
+   "texto": "Las siete islas formaron una república autónoma que pagaba tributo al sultán. Los nobles ocuparon los cargos.",
+   "text": "The seven islands formed an autonomous republic that paid tribute to the sultan. The nobles held the offices.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Ionie, Isole»",
+    "url": "https://www.treccani.it/enciclopedia/isole-ionie_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "República calvinista de Gante": [
+  {
+   "desde": 1577,
+   "hasta": 1583,
+   "tipo": "organo",
+   "quien": "Magistrados calvinistas",
+   "who": "Calvinist magistrates",
+   "texto": "Los calvinistas tomaron el gobierno en 1577 y convirtieron la ciudad en una república protestante. Se unió en 1579 a la Unión de Utrecht.",
+   "text": "The Calvinists took over the government in 1577 and turned the city into a Protestant republic. In 1579 it joined the Union of Utrecht.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Gand»",
+    "url": "https://www.treccani.it/enciclopedia/gand_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Frisia": [
+  {
+   "desde": 1498,
+   "hasta": 1579,
+   "tipo": "persona",
+   "quien": "Duques de Sajonia y después los Habsburgo",
+   "who": "Dukes of Saxony and then the Habsburgs",
+   "texto": "El emperador entregó el país a Alberto de Sajonia en 1498. Los Habsburgo lo recibieron en 1515.",
+   "text": "The emperor gave the country to Albert of Saxony in 1498. The Habsburgs received it in 1515.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Frisia»",
+    "url": "https://www.treccani.it/enciclopedia/frisia_(Enciclopedia-Italiana)/"
+   }
+  },
+  {
+   "desde": 1580,
+   "hasta": 1794,
+   "tipo": "organo",
+   "quien": "Estados de la provincia",
+   "who": "States of the province",
+   "texto": "Los delegados de la provincia votaban las leyes y los impuestos. La provincia tenía un voto en los Estados Generales.",
+   "text": "The delegates of the province voted laws and taxes. The province had one vote in the States General.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Province Unite»",
+    "url": "https://www.treccani.it/enciclopedia/province-unite/"
+   }
+  }
+ ],
+ "Overijssel": [
+  {
+   "desde": 1591,
+   "hasta": 1794,
+   "tipo": "organo",
+   "quien": "Estados de la provincia",
+   "who": "States of the province",
+   "texto": "Mauricio de Nassau recuperó la provincia entre 1591 y 1597. Desde entonces se gobernó con sus Estados.",
+   "text": "Maurice of Nassau recovered the province between 1591 and 1597. From then on it was governed by its States.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Province Unite»",
+    "url": "https://www.treccani.it/enciclopedia/province-unite/"
+   }
+  }
+ ],
+ "Groninga": [
+  {
+   "desde": 1594,
+   "hasta": 1794,
+   "tipo": "organo",
+   "quien": "Estados de la provincia",
+   "who": "States of the province",
+   "texto": "La provincia enviaba sus delegados a los Estados Generales, donde tenía un voto. Los Estados provinciales les daban las instrucciones.",
+   "text": "The province sent its delegates to the States General, where it had one vote. The provincial States gave them their instructions.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Province Unite»",
+    "url": "https://www.treccani.it/enciclopedia/province-unite/"
+   }
+  }
+ ],
+ "Utrecht": [
+  {
+   "desde": 1579,
+   "hasta": 1794,
+   "tipo": "organo",
+   "quien": "Estados de la provincia",
+   "who": "States of the province",
+   "texto": "La Unión de Utrecht se firmó en la ciudad en 1579. La provincia se gobernó con sus Estados.",
+   "text": "The Union of Utrecht was signed in the city in 1579. The province was governed by its States.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Province Unite»",
+    "url": "https://www.treccani.it/enciclopedia/province-unite/"
+   }
+  }
+ ],
+ "Güeldres de los Estados": [
+  {
+   "desde": 1713,
+   "hasta": 1794,
+   "tipo": "organo",
+   "quien": "Estados de la provincia",
+   "who": "States of the province",
+   "texto": "La provincia tenía sus propios Estados y formaba parte de la República.",
+   "text": "The province had its own States and was part of the Republic.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Province Unite»",
+    "url": "https://www.treccani.it/enciclopedia/province-unite/"
+   }
+  }
+ ],
+ "Drente": [
+  {
+   "desde": 1600,
+   "hasta": 1794,
+   "tipo": "organo",
+   "quien": "Estados de la provincia",
+   "who": "States of the province",
+   "texto": "La comarca tenía sus propios Estados, pero no era una de las siete provincias que votaban en los Estados Generales.",
+   "text": "The region had its own States but was not one of the seven provinces that voted in the States General.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia on line: «Province Unite»",
+    "url": "https://www.treccani.it/enciclopedia/province-unite/"
+   }
+  }
+ ],
+ "Principados de Severia": [
+  {
+   "desde": 1240,
+   "hasta": 1355,
+   "tipo": "repartido",
+   "quien": "Varios príncipes",
+   "who": "Several princes",
+   "texto": "Los príncipes de la familia de Chernígov se repartieron el país. Pasó a Lituania a mediados del siglo XIV.",
+   "text": "The princes of the family of Chernigov divided the country among themselves. It passed to Lithuania in the mid-14th century.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Černigov»",
+    "url": "https://www.treccani.it/enciclopedia/cernigov_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Principados del alto Oká": [
+  {
+   "desde": 1200,
+   "hasta": 1391,
+   "tipo": "repartido",
+   "quien": "Varios príncipes",
+   "who": "Several princes",
+   "texto": "Pequeños principados familiares, como el de Kaluga, unas veces independientes y otras sometidos a Moscú.",
+   "text": "Small family principalities, such as Kaluga, at times independent and at times subject to Moscow.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Kaluga»",
+    "url": "https://www.treccani.it/enciclopedia/kaluga_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Principados de la cuenca alta del Volga": [
+  {
+   "desde": 1200,
+   "hasta": 1455,
+   "tipo": "repartido",
+   "quien": "Varios príncipes",
+   "who": "Several princes",
+   "texto": "Cada ciudad tenía su príncipe, como Rostov, que conserva la residencia de los suyos.",
+   "text": "Each city had its own prince, as at Rostov, where the princes’ residence still stands.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Rostov»",
+    "url": "https://www.treccani.it/enciclopedia/rostov_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Tierras del Kama y los Urales": [
+  {
+   "desde": 1200,
+   "hasta": 1557,
+   "tipo": "repartido",
+   "quien": "Comunidades de udmurtos y otros pueblos",
+   "who": "Communities of Udmurts and other peoples",
+   "texto": "No tuvieron un Estado común. Obedecieron por partes a los búlgaros del Volga, a los mongoles, al kanato de Kazán y, al final, a Rusia.",
+   "text": "They had no common state. Different parts obeyed the Volga Bulgars, the Mongols, the Khanate of Kazan and finally Russia.",
+   "fuente": {
+    "titulo": "Hrvatska enciklopedija: «Udmurtija»",
+    "url": "https://www.enciklopedija.hr/clanak/udmurtija"
+   }
+  }
+ ],
+ "Colonias italianas de Tana": [
+  {
+   "desde": 1313,
+   "hasta": 1474,
+   "tipo": "repartido",
+   "quien": "Colonias de mercaderes de Génova y de Venecia",
+   "who": "Merchant colonies of Genoa and Venice",
+   "texto": "Las dos repúblicas tenían allí su propio barrio y sus propios magistrados. Los genoveses fortificaron la ciudad.",
+   "text": "The two republics each had their own quarter and magistrates there. The Genoese fortified the city.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Azov»",
+    "url": "https://www.treccani.it/enciclopedia/azov_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Comunidades de Dithmarschen": [
+  {
+   "desde": 1200,
+   "hasta": 1559,
+   "tipo": "colectiva",
+   "quien": "República de campesinos",
+   "who": "Peasant republic",
+   "texto": "Los campesinos se gobernaron como una pequeña república hasta que el rey de Dinamarca los venció en 1559.",
+   "text": "The peasants governed themselves as a small republic until the king of Denmark defeated them in 1559.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Holstein»",
+    "url": "https://www.treccani.it/enciclopedia/holstein_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Señoríos costeros de Crimea": [
+  {
+   "desde": 1200,
+   "hasta": 1239,
+   "tipo": "repartido",
+   "quien": "Ciudades y pueblos de la costa",
+   "who": "Towns and peoples of the coast",
+   "texto": "Los godos conservaron su comunidad en las montañas durante la Edad Media. Bizancio dominaba parte de la costa.",
+   "text": "The Goths kept their community in the mountains through the Middle Ages. Byzantium held part of the coast.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Crimea»",
+    "url": "https://www.treccani.it/enciclopedia/crimea_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Tierras de Samogitia": [
+  {
+   "desde": 1200,
+   "hasta": 1260,
+   "tipo": "repartido",
+   "quien": "Jefes locales",
+   "who": "Local chiefs",
+   "texto": "La región quedó entre Lituania y la Orden Teutónica, que se la disputaron durante dos siglos.",
+   "text": "The region lay between Lithuania and the Teutonic Order, which fought over it for two centuries.",
+   "fuente": {
+    "titulo": "Hrvatska enciklopedija: «Samogitija»",
+    "url": "https://www.enciklopedija.hr/clanak/samogitija"
+   }
+  }
+ ],
+ "Condominios de Sponheim": [
+  {
+   "desde": 1437,
+   "hasta": 1793,
+   "tipo": "repartido",
+   "quien": "Condes palatinos y margraves de Baden",
+   "who": "Counts Palatine and margraves of Baden",
+   "texto": "Los herederos de los condes administraron juntos parte de las tierras y se repartieron el resto.",
+   "text": "The heirs of the counts administered part of the lands together and divided the rest.",
+   "fuente": {
+    "titulo": "IEG-MAPS: Deutschland 1792 (Leibniz-Institut für Europäische Geschichte)",
+    "url": "https://www.ieg-maps.uni-mainz.de/mapsp/mapp792d.htm"
+   }
+  }
+ ],
+ "Condominio de Lippstadt": [
+  {
+   "desde": 1445,
+   "hasta": 1815,
+   "tipo": "repartido",
+   "quien": "Condes de Lippe y duques de Cléveris",
+   "who": "Counts of Lippe and dukes of Cleves",
+   "texto": "Los dos señores compartían la ciudad. Brandeburgo heredó más tarde la parte de Cléveris.",
+   "text": "The two lords shared the town. Brandenburg later inherited the share of Cleves.",
+   "fuente": {
+    "titulo": "IEG-MAPS: Deutschland 1792 (Leibniz-Institut für Europäische Geschichte)",
+    "url": "https://www.ieg-maps.uni-mainz.de/mapsp/mapp792d.htm"
+   }
+  }
+ ],
+ "Isenburg": [
+  {
+   "desde": 1200,
+   "hasta": 1814,
+   "tipo": "repartido",
+   "quien": "Ramas de la casa de Isenburg",
+   "who": "Branches of the house of Isenburg",
+   "texto": "La familia repartió sus tierras entre varias líneas, como las de Büdingen y Offenbach.",
+   "text": "The family divided its lands among several lines, such as those of Büdingen and Offenbach.",
+   "fuente": {
+    "titulo": "IEG-MAPS: Deutschland 1792 (Leibniz-Institut für Europäische Geschichte)",
+    "url": "https://www.ieg-maps.uni-mainz.de/mapsp/mapp792d.htm"
+   }
+  }
+ ],
+ "Vogtland": [
+  {
+   "desde": 1200,
+   "hasta": 1563,
+   "tipo": "repartido",
+   "quien": "Administradores (Vögte) de Weida, Gera y Plauen",
+   "who": "Bailiffs (Vögte) of Weida, Gera and Plauen",
+   "texto": "El país tomó el nombre de sus administradores imperiales, que hicieron hereditario el cargo y se dividieron en ramas.",
+   "text": "The country took its name from its imperial bailiffs, who made the office hereditary and split into branches.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Reuss»",
+    "url": "https://www.treccani.it/enciclopedia/reuss_(Enciclopedia-Italiana)/"
+   }
+  }
+ ],
+ "Vogtland y Egerland": [
+  {
+   "desde": 1200,
+   "hasta": 1339,
+   "tipo": "repartido",
+   "quien": "Administradores (Vögte) de Weida, Gera y Plauen",
+   "who": "Bailiffs (Vögte) of Weida, Gera and Plauen",
+   "texto": "El país tomó el nombre de sus administradores imperiales, que hicieron hereditario el cargo y se dividieron en ramas.",
+   "text": "The country took its name from its imperial bailiffs, who made the office hereditary and split into branches.",
+   "fuente": {
+    "titulo": "Treccani, Enciclopedia Italiana: «Reuss»",
+    "url": "https://www.treccani.it/enciclopedia/reuss_(Enciclopedia-Italiana)/"
+   }
+  }
+ ]
+}

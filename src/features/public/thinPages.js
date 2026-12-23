@@ -8,6 +8,6 @@ const written = value => String(value || '').trim().length > 0;
 export function isThinTerritory(data) {
   if (!data) return false;
   const lists = [data.gobiernos, data.personas, data.dinastias, data.eventos, data.historias, data.relacionados,
-    data.componentes, data.uniones, data.evolucion, data.pertenencias, data.etapas, data.sucesiones?.relevos, data.sucesiones?.crisis];
+    data.componentes, data.uniones, data.evolucion, data.pertenencias, data.parteDe, data.incluye, data.etapas, data.sucesiones?.relevos, data.sucesiones?.crisis];
   return !lists.some(filled) && !written(data.resumen) && !written(data.description) && !data.editorial;
 }

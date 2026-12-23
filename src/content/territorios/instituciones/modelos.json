@@ -1,0 +1,55 @@
+[
+ {
+  "id": "ciudad-imperial",
+  "patron": "^Ciudad(es)? (imperial|libre)",
+  "tipo": "organo",
+  "quien": "Consejo de la ciudad",
+  "who": "City council",
+  "texto": "La ciudad solo reconocía por encima al emperador y se gobernaba con su propio consejo.",
+  "text": "The city recognised only the emperor above it and was governed by its own council.",
+  "fuente": {
+   "titulo": "Treccani, Enciclopedia Italiana: «Germania»",
+   "url": "https://www.treccani.it/enciclopedia/germania_(Enciclopedia-Italiana)/"
+  }
+ },
+ {
+  "id": "principado-episcopal",
+  "patron": "^(Principado episcopal|Arzobispado|Obispado|Patriarcado|Electorado de (Maguncia|Tréveris|Colonia))\\b",
+  "tipo": "persona",
+  "quien": "El obispo, elegido por los canónigos de la catedral",
+  "who": "The bishop, elected by the canons of the cathedral",
+  "texto": "El obispo gobernaba también las tierras de su iglesia. El cargo no se heredaba. Los canónigos de la catedral elegían al sucesor, y el papa lo confirmaba.",
+  "text": "The bishop also governed the lands of his church. The office was not inherited. The canons of the cathedral elected his successor, and the pope confirmed him.",
+  "fuente": {
+   "titulo": "Treccani, Enciclopedia Italiana: «Vescovo»",
+   "url": "https://www.treccani.it/enciclopedia/vescovo_(Enciclopedia-Italiana)/"
+  }
+ },
+ {
+  "id": "abadia",
+  "patron": "^(Abadía|Principado abacial|Prebostazgo|Prepositura)",
+  "salvo": "Gandersheim|Essen|Quedlinburg",
+  "tipo": "persona",
+  "quien": "El abad o el preboste del monasterio",
+  "who": "The abbot or provost of the monastery",
+  "texto": "El superior del monasterio gobernaba también sus tierras. El cargo no se heredaba.",
+  "text": "The head of the monastery also governed its lands. The office was not inherited.",
+  "fuente": {
+   "titulo": "Treccani, Enciclopedia Italiana: «Abbazia»",
+   "url": "https://www.treccani.it/enciclopedia/abbazia_(Enciclopedia-Italiana)/"
+  }
+ },
+ {
+  "id": "abadia-de-mujeres",
+  "patron": "^Abadía imperial de (Gandersheim|Essen|Quedlinburg)",
+  "tipo": "persona",
+  "quien": "La abadesa del monasterio",
+  "who": "The abbess of the monastery",
+  "texto": "La abadesa, elegida para el cargo, gobernaba también las tierras de su iglesia.",
+  "text": "The abbess, elected to the office, also governed the lands of her church.",
+  "fuente": {
+   "titulo": "Treccani, Enciclopedia on line: «Badessa»",
+   "url": "https://www.treccani.it/enciclopedia/badessa/"
+  }
+ }
+]
