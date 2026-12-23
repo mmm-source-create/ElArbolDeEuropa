@@ -93,7 +93,15 @@ test('V13: portraits have their own Worker at the same addresses, and hosts with
  const preview=await worker.fetch(new Request('https://eade.example.workers.dev/personas-img/a.webp'),env);
  assert.equal(preview.status,302);assert.equal(preview.headers.get('Location'),'https://www.treeofeurope.eu/personas-img/a.webp');
  // On the domain itself it would redirect to the same address for ever.
- assert.equal((await worker.fetch(new Request('https://www.treeofeurope.eu/personas-img/a.webp'),env)).status,404);
+ assert.equal((await worker.fetch(new Request('https://www.treeofeurope.eu/personas-img/a.webp'),{...env,DEPLOYMENT_ENV:'production'})).status,404);
+});
+
+test('V13: the main package leaves the portraits out, and they are published first',()=>{
+ const prepare=fs.readFileSync(new URL('../scripts/prepare-cloudflare.mjs',import.meta.url),'utf8');
+ assert.match(prepare,/\['\.vite',PORTRAITS_DIR,/);
+ const deploy=fs.readFileSync(new URL('../.github/workflows/deploy-cloudflare.yml',import.meta.url),'utf8');
+ const step=deploy.indexOf('Publicar los retratos'),web=deploy.indexOf('Publicar solo la versión');
+ assert(step>0&&step<web);assert(!deploy.includes('continue-on-error'),'without its portraits the website must not go out');
 });
 
 test('V13: each package keeps the free limit and warns below 2,000 free files',()=>{

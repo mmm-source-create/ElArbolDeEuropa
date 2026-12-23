@@ -27,3 +27,19 @@ The same, in English.
 - `titulo`: una línea, sin número de versión.
 - `version` (opcional): fija el número cuando una entrega salta de serie, por ejemplo `version: 13.0.0`. Solo sirve para avanzar; si el número ya se ha superado, se aplica `tipo`.
 - Las notas se quedan en la carpeta después de publicarse: son el historial. La versión que recibió cada una está en su GitHub Release y en su etiqueta.
+
+## Planes y versiones
+
+Desde la V10, el nombre de cada plan dejó de coincidir con el número publicado: casi todo salió dentro de la serie 10. Con la V13 vuelven a coincidir.
+
+| Plan | Versiones publicadas | Fechas (diciembre de 2026) |
+| --- | --- | --- |
+| V9 | 9.0.0–9.14.0 | 15–19 |
+| V10 | 10.0.0–10.7.0, con una revisión estética en la 10.12.1 | 19–21 |
+| Entre planes: laboratorios, Nassau, Piastas, fichas y fuentes | 10.8.0–10.12.0 | 21 |
+| V11 | 10.13.0–10.22.0, junto con el mapa polaco y los kazajos | 21–22 |
+| V12 | 10.23.0–10.76.0 | 22 |
+| Entre planes: índices, menú y cinco casas (Barcelona, Saboya, Oldemburgo, Wettin y Hohenzollern) | 10.77.0–10.83.1 | 22–23 |
+| V13 | desde la 13.0.0 | desde el 23 |
+
+Dentro de la V13, el número de versión no es el de la fase: una fase puede publicar varias versiones.
