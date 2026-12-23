@@ -59,7 +59,7 @@ test('las nuevas plazas portuguesas llegan al mapa personal del soberano', () =>
 test('el signo ruríkida se presenta como sello principesco en ambos idiomas y al pedir dibujo', () => {
   const emblem=escudoDe('Rurikida');assert.equal(emblem.tipo,'signo');
   assert.match(emblem.nota,/signos personales/);assert.match(emblem.nota,/Sviatoslav/);
-  assert.match(renderToStaticMarkup(React.createElement(DynastyArms,{dinastia:'Rurikida',drawn:true})),/^<img[^>]+alt="Signo principesco de Sviatoslav/);
+  assert.match(renderToStaticMarkup(React.createElement(DynastyArms,{dinastia:'Rurikida'})),/^<img[^>]+alt="Signo principesco de Sviatoslav/);
   assert.match(renderToStaticMarkup(React.createElement(DynastyArms,{dinastia:'Rurikida',locale:'en'})),/alt="Princely sign of Sviatoslav/);
   assert.match(renderToStaticMarkup(React.createElement(ArmsCredit,{dinastia:'Rurikida'})),/Signo principesco:/);
   for(const house of ['Bagrationi','Bogdan-Mușat'])assert.ok(fs.existsSync(new URL(`../public${escudoDe(house).imagen.archivo}`,import.meta.url)),house);
