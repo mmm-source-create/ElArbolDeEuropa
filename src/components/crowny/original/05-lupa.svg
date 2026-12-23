@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="-240 -255 480 480" role="img" aria-labelledby="nombre descripcion" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title id="nombre">Crowny · Una pista</title>
+  <desc id="descripcion">Examina una pista con la lupa delante del ojo derecho.</desc>
+  <g id="piernas"><path d="M-77 35 Q-84 72 -78 131 L-121 131 M39 22 Q83 73 66 117 L113 134" stroke="#7A2E2E" stroke-width="18.5" fill="none"/></g>
+  <g id="brazos"><path d="M-130.85 -4.31 Q-177 14 -164 55 M89.49 -31.36 Q81 68 142 6" stroke="#7A2E2E" stroke-width="18" fill="none"/></g>
+  <g id="corona" transform="translate(-18 4) rotate(-7)"><path d="M-142.23 -98.36 C-78 -79.2 -13.6 -118.5 0.43 -183.23 C14.3 -118.5 78.9 -79.2 142.9 -98.34 Q117.3 -55.9 116.53 .05 C54.6 -54.2 -54.15 -54.2 -116.47 .14 Q-116.5 -55.8 -142.23 -98.36Z" fill="#7A2E2E"/><path d="M-116.47 .14 L116.53 .05 116.94 42.42 -116.5 42.47Z" fill="#7A2E2E"/>
+<g id="expresion"><circle cx="-3" cy="-71" r="14" fill="#FFEFD0"/><circle cx="51" cy="-70" r="14" fill="#FFEFD0"/></g></g>
+  <g id="primer-plano"><g transform="translate(43 -78) rotate(2)"><path d="M38 31 L129 111" stroke="#7A2E2E" stroke-width="18" fill="none"/><circle cx="0" cy="0" r="57" fill="#7A2E2E"/><circle cx="0" cy="0" r="48" fill="#FFEFD0"/><circle cx="0" cy="0" r="41" fill="#7A2E2E"/><circle cx="-2" cy="1" r="23" fill="#FFEFD0"/></g><path d="M131 10 L146 -1" stroke="#FFEFD0" stroke-width="28" fill="none"/><path d="M131 10 L146 -1" stroke="#7A2E2E" stroke-width="18" fill="none"/></g>
+  <g id="gesto"><g transform="translate(130 -133) scale(0.95)"><path d="M0 -20 Q2 -2 17 0 Q2 2 0 20 Q-2 2 -17 0 Q-2 -2 0 -20Z" fill="#7A2E2E"/></g>
+  <g transform="translate(150 -110) scale(0.5)"><path d="M0 -20 Q2 -2 17 0 Q2 2 0 20 Q-2 2 -17 0 Q-2 -2 0 -20Z" fill="#7A2E2E"/></g></g>
+</svg>

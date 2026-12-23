@@ -1,7 +1,9 @@
 import {useEffect} from 'react';
-import {ArrowRight, BookOpen, Compass, Home} from 'lucide-react';
+import {ArrowRight, BookOpen, Home} from 'lucide-react';
 import SiteHeader from '../../components/SiteHeader.jsx';
 import SiteFooter from '../../components/SiteFooter.jsx';
+import Crowny from '../../components/crowny/Crowny.jsx';
+import perdido from '../../components/crowny/poses/perdido.js';
 import {usePublicMeta} from './publicShared.jsx';
 import './public.css';
 import '../../styles/theme.css';
@@ -9,8 +11,8 @@ import '../../styles/theme.css';
 const COPY = {
   es: {
     eyebrow: 'Error 404',
-    title: 'Esta rama no existe',
-    text: 'La dirección puede haber cambiado o apuntar a una ficha que todavía no forma parte del árbol.',
+    title: 'Esta página ha desaparecido sin dejar descendencia',
+    text: 'Puede que haya cambiado de dirección o que nunca haya existido.',
     home: 'Volver a la portada',
     stories: 'Explorar historias',
     atlas: 'Abrir el Atlas',
@@ -18,8 +20,8 @@ const COPY = {
   },
   en: {
     eyebrow: 'Error 404',
-    title: 'This branch does not exist',
-    text: 'The address may have changed or point to a profile that is not yet part of the tree.',
+    title: 'This page has died out without issue',
+    text: 'It may have moved to another address, or it may never have existed.',
     home: 'Return home',
     stories: 'Explore stories',
     atlas: 'Open the Atlas',
@@ -53,7 +55,7 @@ export default function NotFoundPage({locale = 'es'}) {
     <main className="public-main public-not-found">
       <section aria-labelledby="not-found-title">
         <span>{copy.eyebrow}</span>
-        <div className="public-not-found-mark" aria-hidden="true"><span>4</span><Compass size={58}/><span>4</span></div>
+        <div className="public-not-found-mark" aria-hidden="true"><span>4</span><Crowny pose={perdido} size={230}/><span>4</span></div>
         <h1 id="not-found-title">{copy.title}</h1>
         <p>{copy.text}</p>
         <div className="public-hero-actions">
