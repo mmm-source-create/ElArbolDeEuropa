@@ -10,6 +10,8 @@ import ProjectSupport from '../../components/ProjectSupport.jsx';
 import { PersonaMiniCard, useJson, usePublicMeta } from '../public/publicShared.jsx';
 import DynastyCard from '../public/DynastyCard.jsx';
 import AckPeople from '../public/AckPeople.jsx';
+import Crowny from '../../components/crowny/Crowny.jsx';
+import gracias from '../../components/crowny/poses/gracias.js';
 import {normalizarBusquedaPublica} from '../../domain/people/personLabels.js';
 import { HomeContent } from '../public/HomePage.jsx';
 import { PersonContent, CatalogPage } from '../public/PublicSite.jsx';
@@ -40,7 +42,7 @@ export default function EnglishPage({ page = null, pathname, challengeContent = 
 }
 
 function PageTitle({ data, Icon, eyebrow }) {
-  return <><Breadcrumbs locale="en" items={[{label:'Home',href:'/en'},{label:data.nombre}]}/><section className="public-page-title"><div className="public-page-icon"><Icon size={22}/></div><span>{eyebrow}</span><h1>{data.nombre}</h1><p>{data.description}</p></section></>;
+  return <><Breadcrumbs locale="en" items={[{label:'Home',href:'/en'},{label:data.nombre}]}/><section className="public-page-title">{data.type==='acknowledgements'?<Crowny pose={gracias} size={150}/>:<div className="public-page-icon"><Icon size={22}/></div>}<span>{eyebrow}</span><h1>{data.nombre}</h1><p>{data.description}</p></section></>;
 }
 function EnglishCatalog({ data }) {
   const tipo = {people:'personas',dynasties:'dinastias',territories:'territorios',stories:'historias'}[data.type];

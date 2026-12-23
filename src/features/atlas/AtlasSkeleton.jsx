@@ -1,4 +1,6 @@
 import SiteHeader from '../../components/SiteHeader.jsx';
+import Crowny from '../../components/crowny/Crowny.jsx';
+import carrera from '../../components/crowny/poses/carrera.js';
 import './atlas-skeleton.css';
 export function AtlasLoadError({onRetry,locale='es'}) {
   const en=locale==='en';
@@ -20,6 +22,7 @@ export default function AtlasSkeleton({error=false,onRetry,locale='es'}) {
         <div className="atlas-bs-topbar"><div className="atlas-bs-search sk" style={{"--sk-index":1}}/><div className="atlas-bs-year"><i className="sk" style={{"--sk-index":2}}/><b className="sk" style={{"--sk-index":3}}/></div></div>
         <div className="atlas-bs-row"><div className="atlas-bs-pills sk" style={{"--sk-index":4}}/><div className="atlas-bs-icons">{[5,6,7,8].map(i=><i key={i} className="sk" style={{"--sk-index":i}}/>)}</div></div>
         <div className="atlas-bs-grid"><div className="atlas-bs-tree sk dim"><span/><span/><span/></div><div className="atlas-bs-panel sk dim"/></div>
+        <div className="crowny-waiting"><Crowny pose={carrera} size={150}/>{en?'Fetching the whole family…':'Reuniendo a toda la familia…'}</div>
       </main>
     </>}
   </div>;

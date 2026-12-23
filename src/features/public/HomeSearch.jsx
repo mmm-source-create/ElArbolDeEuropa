@@ -1,6 +1,8 @@
 import {useEffect, useMemo, useId, useRef, useState} from 'react';
 import {ArrowRight, Search, X} from 'lucide-react';
 import {loadJsonAsset} from '../../utils/loadAsset.js';
+import Crowny from '../../components/crowny/Crowny.jsx';
+import duda from '../../components/crowny/poses/duda.js';
 import SITE_META from '../../generated/siteMeta.json';
 import {homeSearchResults} from './homeSearch.js';
 import './home-search.css';
@@ -29,7 +31,7 @@ export default function HomeSearch({locale = 'es'}) {
       <p id={`${id}-hint`} className="home-search-hint">{copy.hint}</p>
     </form>
     {active && <div className="home-search-results" aria-busy={status === 'loading'}>
-      <p role="status">{status === 'error' ? copy.error : status !== 'ready' ? copy.loading : results.length ? `${copy.results} · ${results.length}` : copy.empty}</p>
+      <p role="status" className={status === 'ready' && !results.length ? 'crowny-empty' : undefined}>{status === 'ready' && !results.length && <Crowny pose={duda} size={88}/>}<span>{status === 'error' ? copy.error : status !== 'ready' ? copy.loading : results.length ? `${copy.results} · ${results.length}` : copy.empty}</span></p>
       {status === 'error' && <button className="public-secondary" type="button" onClick={() => setRetry(value => value + 1)}>{copy.retry}</button>}
       {!!results.length && <ul aria-label={copy.results}>{results.map(item => <li key={item.path}><a href={item.path}><span><small>{copy.types[item.type]}</small><strong>{item.name}</strong>{item.collections?.length ? <span className="home-search-collections">{item.collections.map(label=><span key={label}>{label}</span>)}</span> : item.context && <span>{item.context}</span>}</span><ArrowRight size={16} aria-hidden="true"/></a></li>)}</ul>}
     </div>}

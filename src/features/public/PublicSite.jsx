@@ -13,6 +13,9 @@ import ProjectSupport from '../../components/ProjectSupport.jsx';
 import DynastyArms from '../../components/DynastyArms.jsx';
 import DynastyCard from './DynastyCard.jsx';
 import AckPeople from './AckPeople.jsx';
+import Crowny from '../../components/crowny/Crowny.jsx';
+import duda from '../../components/crowny/poses/duda.js';
+import gracias from '../../components/crowny/poses/gracias.js';
 import {CREDITOS_ESCUDOS, CREDITOS_HISTORICOS} from '../../content/dinastias/escudos.js';
 import {textoBusquedaPersona, normalizarBusquedaPublica, slugPublico} from '../../domain/people/personLabels.js';
 import ReadingSkeleton from '../stories/ReadingSkeleton.jsx';
@@ -115,7 +118,7 @@ export function InfoPage({ tipo }) {
       <main className="public-main public-info-page">
         <Breadcrumbs items={[{ label: "Inicio", href: "/es" }, { label: page.title }]} />
         <section className="public-page-title">
-          <div className="public-page-icon"><Icon size={22} /></div>
+          {tipo === 'agradecimientos' ? <Crowny pose={gracias} size={150}/> : <div className="public-page-icon"><Icon size={22} /></div>}
           <span>{page.eyebrow}</span>
           <h1>{page.title}</h1>
           <p>{page.description}</p>
@@ -246,7 +249,7 @@ function GeneralCatalogPage({ tipo, locale='es', initialData=null, embedded=fals
             <p className="public-catalog-note"><a href={en?"/en/people/a-z":"/es/personas/indice"}>{tr("Ver todas las personas en el índice de la A a la Z","See everyone in the A–Z index")}</a></p>
             <div className="public-person-list">{visibles.map((persona) => <PersonaMiniCard key={persona.id} persona={persona} compact locale={locale}/>)}</div>
             {verMas}
-            {!filtrados.length && <p className="public-muted">{tr("Ninguna persona coincide con estos filtros.","No people match these filters.")}</p>}
+            {!filtrados.length && <p className="public-muted crowny-empty"><Crowny pose={duda} size={112}/><span>{tr("Ninguna persona coincide con estos filtros. Prueba con otra grafía o quita algún filtro.","No people match these filters. Try another spelling or remove a filter.")}</span></p>}
           </>
         )}
 
