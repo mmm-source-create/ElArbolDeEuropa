@@ -29,23 +29,19 @@ export function HabsburgMapSection({lang = 'es', theme = 'light'}) {
   useEffect(() => {
     ready.current = false;
     if (!loaded) return undefined;
-    // The map says it is ready, reports its first date and only then applies the year of its
-    // address: the second date means it takes orders. The timer covers a map that sends just one.
-    let timer, dates = 0;
-    const start = () => {
-      clearTimeout(timer);
-      if (ready.current) return;
-      ready.current = true;
-      if (wanted.current !== startYear) seek(wanted.current);
-    };
+    // The map takes orders from «ready», but applies the year of its address right after that and
+    // again about a second later, which undoes an earlier order. During the first seconds, a date
+    // that is not the one asked for is answered with the order again.
+    let opening = 0, asked = null;
     const onMessage = event => {
       if (event.source !== frame.current?.contentWindow) return;
-      const type = parseEmbedMessage(event)?.type;
-      if (type === 'ready') timer = setTimeout(start, 3000);
-      if (type === 'state' && ++dates === 2) start();
+      const message = parseEmbedMessage(event);
+      if (message?.type === 'ready') { ready.current = true; opening = Date.now() + 5000; }
+      if (message?.type !== 'state' || message.playing || Date.now() > opening || wanted.current === startYear) return;
+      if (asked !== wanted.current || message.date?.startsWith(`${startYear}-`)) { asked = wanted.current; seek(asked); }
     };
     window.addEventListener('message', onMessage);
-    return () => { clearTimeout(timer); window.removeEventListener('message', onMessage); };
+    return () => window.removeEventListener('message', onMessage);
   }, [loaded, src, startYear]);
   const open = target => {
     setYear(target); wanted.current = target;
