@@ -24,4 +24,11 @@ export const MARRIAGE_MILESTONES = {
   johnDeath: day('1497-10-04','juliano'),
   acceptance: day('1700-11-12','gregoriano'),
   presentation: day('1700-11-16','gregoriano'),
+  guisando: day('1468-09-19','juliano'),
+  flandersInheritance: {valor:'1384', calendario:'juliano', precision:'anio', certeza:'documentada'},
+  arthurDeath: day('1502-04-02','juliano'),
+  catherineHenry: day('1509-06-11','juliano'),
+  maryDeath: day('1482-03-27','juliano'),
+  maryTudorDeath: day('1558-11-17','juliano'),
+  antoinetteProxy: day('1770-04-19','gregoriano'),
 };

@@ -5,6 +5,7 @@
 // that event (src/data/historias.js), as the dated record gives it in eventoBaseId: generate-eventos checks both.
 import {EVENT_ROUTES_831} from './rutas831.js';
 import {EVENT_ROUTES_841} from './rutas841.js';
+import {EVENT_ROUTES_V13} from './rutasV13.js';
 export const EVENT_ROUTES = Object.freeze([
   {id: 'navas-de-tolosa-1212', fecha: 'key643-las-navas-1212', es: 'batalla-de-las-navas-de-tolosa', en: 'battle-of-las-navas-de-tolosa'},
   {id: 'bouvines-1214', fecha: 'key643-bouvines-1214', es: 'batalla-de-bouvines', en: 'battle-of-bouvines'},
@@ -32,6 +33,7 @@ export const EVENT_ROUTES = Object.freeze([
   {id:'pragmatica-1713', fecha:'key643-pragmatica-1713', es:'pragmatica-sancion-1713', en:'pragmatic-sanction-1713', atlas:'PRAGMATICA_1713'},
   {id:'nystad-1721', fecha:'key643-nystad-1721', es:'paz-de-nystad', en:'treaty-of-nystad'},
   {id:'repartos-1772-1795', fecha:'key643-fin-polonia-1795', es:'repartos-de-polonia', en:'partitions-of-poland', atlas:'FIN_POLONIA_1795'},
+  ...EVENT_ROUTES_V13,
 ]);
 
 export const EVENT_BASE = Object.freeze({es: '/es/evento', en: '/en/event'});

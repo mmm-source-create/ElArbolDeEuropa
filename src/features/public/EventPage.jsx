@@ -134,7 +134,7 @@ export function EventsIndexPage({data, locale = 'es'}) {
       <p>{tr(`${data.items.length} acontecimientos con página propia, entre ellos matrimonios, batallas y tratados. Así se explica qué ocurrió, quiénes intervinieron y en qué fuentes se apoya cada dato.`, `${data.items.length} events, including marriages, battles and treaties. Explore the people involved and the sources for each account.`)}</p></section>
     <nav className="event-highlights" aria-label={tr('Selección de acontecimientos','Selected events')}>
       {[['marriages',tr('Matrimonios dinásticos','Dynastic marriages'),item=>item.tipo==='matrimonio'],
-        ['pacts',tr('Tratados y sucesiones','Treaties and successions'),item=>['tratado','union','reparto','sancion'].includes(item.tipo)],
+        ['pacts',tr('Tratados y sucesiones','Treaties and successions'),item=>['tratado','union','reparto','sancion','ley','eleccion','sucesion'].includes(item.tipo)],
         ['consequences',tr('Batallas y sucesiones','Battles and successions'),item=>['nancy-1477','bosworth-1485','mohacs-1526'].includes(item.id)]
       ].map(([key,title,include])=><section className="public-content-card" key={key}>
         <h2>{title}</h2>
