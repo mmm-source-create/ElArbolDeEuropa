@@ -23,7 +23,6 @@ export const EVENT_ROUTES = Object.freeze([
   {id: 'waterloo-1815', fecha: 'key706-waterloo-1815', es: 'batalla-de-waterloo', en: 'battle-of-waterloo'},
   ...EVENT_ROUTES_831,
   ...EVENT_ROUTES_841,
-  ...EVENT_ROUTES_V13,
   {id:'lier-1496', fecha:'lier-1496', es:'juana-de-castilla-y-felipe-el-hermoso', en:'joanna-of-castile-and-philip-the-handsome'},
   {id:'burgos-1497', fecha:'burgos-1497', es:'juan-de-aragon-y-margarita-de-austria', en:'john-of-aragon-and-margaret-of-austria'},
   {id:'san-juan-luz-1660', fecha:'key645-san-juan-luz-1660', es:'luis-xiv-y-maria-teresa-de-austria', en:'louis-xiv-and-maria-theresa-of-spain'},
@@ -34,6 +33,7 @@ export const EVENT_ROUTES = Object.freeze([
   {id:'pragmatica-1713', fecha:'key643-pragmatica-1713', es:'pragmatica-sancion-1713', en:'pragmatic-sanction-1713', atlas:'PRAGMATICA_1713'},
   {id:'nystad-1721', fecha:'key643-nystad-1721', es:'paz-de-nystad', en:'treaty-of-nystad'},
   {id:'repartos-1772-1795', fecha:'key643-fin-polonia-1795', es:'repartos-de-polonia', en:'partitions-of-poland', atlas:'FIN_POLONIA_1795'},
+  ...EVENT_ROUTES_V13,
 ]);
 
 export const EVENT_BASE = Object.freeze({es: '/es/evento', en: '/en/event'});

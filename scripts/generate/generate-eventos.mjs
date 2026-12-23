@@ -193,6 +193,7 @@ await writeJson(`public/catalogos/${EVENT_INDEX_SLUG.en}.json`, {nombre: 'Events
 // event in the biography, added to its links (`enlacesBio`). Both are recomputed on every run, so running
 // this generator again leaves the person files as one run would.
 const isEventPath = path => path.startsWith(`${EVENT_BASE.es}/`) || path.startsWith(`${EVENT_BASE.en}/`);
+const PERSON_PATH = /^\/(?:es\/persona|en\/person)\//;
 const byPerson = new Map();
 for (const {event, anio} of dated) for (const id of event.personas) {
   if (!byPerson.has(id)) byPerson.set(id, []);
@@ -208,7 +209,8 @@ for (const locale of ['es', 'en']) {
     if (list.length) { person.eventos = list; cards++; } else delete person.eventos;
     const texts = person.biografiaExtensa?.length ? person.biografiaExtensa.map(part => part.texto) : [person.biografia || (locale === 'en' ? person.summary : person.resumen)];
     const own = (person.enlacesBio || []).filter(link => !isEventPath(link.p));
-    const found = eventMentions(texts, MENTION_TARGETS[locale]).map(({t, p}) => ({t, p}));
+    // V13: «hijo de Felipe el Atrevido y Margarita de Flandes» names the couple, not their wedding: a person already linked keeps the words.
+    const found = eventMentions(texts, MENTION_TARGETS[locale]).map(({t, p}) => ({t, p})).filter(({t}) => !own.some(link => PERSON_PATH.test(link.p) && t.includes(link.t)));
     inBio += found.length;
     if (own.length || found.length) person.enlacesBio = [...own, ...found]; else delete person.enlacesBio;
     if (JSON.stringify(person) !== before) await writeJson(file, person);

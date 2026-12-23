@@ -11,7 +11,6 @@ const decisive = habsburger('Rudolf I: The decisive battle', 'rudolf-i-decisive-
   'Batalla entre Dürnkrut y Jedenspeigen, investidura de 1282, matrimonios y sucesión de Rodolfo.', 'Battle between Dürnkrut and Jedenspeigen, enfeoffment of 1282, marriages and Rudolf’s succession.');
 
 export const EVENTOS_V13 = [
-  ...EVENTOS_V13_2, ...EVENTOS_V13_3,
   dossier('corbeil-1258', ['Tratado de Corbeil', 'Treaty of Corbeil',
     'Luis IX renunció a sus derechos sobre los condados catalanes y Jaime I a casi todos los suyos en Occitania. Una boda selló el acuerdo.',
     'Louis IX gave up his claims to the Catalan counties and James I gave up almost all of his in Occitania. A marriage sealed the agreement.'],
@@ -190,4 +189,5 @@ export const EVENTOS_V13 = [
       ['María murió el 27 de marzo de 1482 tras una caída del caballo. Los Estados se hicieron con la tutela de sus hijos, Felipe y Margarita, y enviaron a la niña a Francia como prometida del delfín. En 1488 Brujas tuvo preso a Maximiliano durante meses. La paz de Senlis, en 1493, le dejó la mayor parte de las tierras borgoñonas situadas dentro del Imperio. Las heredó su hijo Felipe el Hermoso.',
         'Mary died on 27 March 1482 after a fall from her horse. The Estates took over the wardship of her children, Philip and Margaret, and sent the girl to France as the dauphin’s betrothed. In 1488 Bruges held Maximilian prisoner for months. The Peace of Senlis in 1493 left him most of the Burgundian lands inside the Empire. His son Philip the Handsome inherited them.']]],
     [['key643-nancy-1477', 1, ['Muere Carlos el Temerario', 'Death of Charles the Bold'], 'CAR1BORG'], ['wedding', 2, ['Boda en Gante', 'Wedding in Ghent']], ['maryDeath', 2, ['Muere María', 'Mary dies']], ['key643-senlis-1493', 1, ['Paz de Senlis', 'Peace of Senlis'], 'FEL1CAST']]),
+  ...EVENTOS_V13_2, ...EVENTOS_V13_3,
 ];
