@@ -15,9 +15,10 @@ export function parseNote(text, file = 'nota') {
   if (!KINDS.includes(meta.tipo)) throw new Error(`${file}: tipo debe ser ${KINDS.join(', ')}`);
   if (!meta.titulo) throw new Error(`${file}: falta titulo`);
   if (/^\d+\.\d+/.test(meta.titulo)) throw new Error(`${file}: el título no lleva número de versión`);
+  if (meta.version && !/^\d+\.\d+\.\d+$/.test(meta.version)) throw new Error(`${file}: version debe ser X.Y.Z`);
   const body = match[2].trim();
   if (!body) throw new Error(`${file}: la nota está vacía`);
-  return {tipo: meta.tipo, titulo: meta.titulo, body};
+  return {tipo: meta.tipo, titulo: meta.titulo, ...(meta.version && {version: meta.version}), body};
 }
 
 export function readNotes(root, files) {
@@ -27,8 +28,14 @@ export function readNotes(root, files) {
 const parse = version => version.replace(/^v/, '').split('.').map(Number);
 export function latestVersion(tags) {
   const versions = tags.filter(tag => /^v\d+\.\d+\.\d+$/.test(tag)).map(parse);
-  versions.sort((a, b) => a[0] - b[0] || a[1] - b[1] || a[2] - b[2]);
+  versions.sort(compare);
   return versions.at(-1) || [0, 0, 0];
+}
+const compare = (a, b) => a[0] - b[0] || a[1] - b[1] || a[2] - b[2];
+// V13: a note may fix its number (`version: 13.0.0`) to skip ahead, never back.
+export function nextVersion(current, {tipo, version}) {
+  const next = bump(current, tipo);
+  return version && compare(parse(version), next) > 0 ? parse(version) : next;
 }
 export function bump([major, minor, patch], tipo) {
   if (tipo === 'mayor') return [major + 1, 0, 0];

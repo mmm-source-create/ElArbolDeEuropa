@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import worker from '../cloudflare/worker.js';
 import {resolveHostingRoute,securityHeaders,staticHeadersFile,staticRedirectsFile,redirectWorkerPatterns} from '../cloudflare/routing.js';
 import {metadataFromHtml} from '../src/utils/staticMetadata.js';
+import {packageReport,marginWarning} from '../scripts/prepare-cloudflare.mjs';
 const url=path=>new URL(path,'https://example.test');
 const config=JSON.parse(fs.readFileSync(new URL('../wrangler.jsonc',import.meta.url)));
 
@@ -80,4 +81,25 @@ test('6.1.0: the root and the alternative URL forms redirect permanently to the 
  // A rule for "/" would also redirect the shell the Worker fetches for embeds.
  assert(!rules.some(([from])=>from==='/'));
  assert.match(fs.readFileSync(new URL('../scripts/prepare-cloudflare.mjs',import.meta.url),'utf8'),/'_redirects'\),staticRedirectsFile\(\)/);
+});
+
+test('V13: portraits have their own Worker at the same addresses, and hosts without the route use the published ones',async()=>{
+ const text=fs.readFileSync(new URL('../wrangler.retratos.jsonc',import.meta.url),'utf8');
+ const portraits=JSON.parse(text.replace(/^\s*\/\/.*$/gm,''));
+ assert.equal(portraits.name,'el-arbol-de-europa-retratos');
+ assert.equal(portraits.main,undefined,'no code: asset requests stay free');
+ assert.equal(portraits.assets.directory,'./.cloudflare/retratos');
+ assert.deepEqual(portraits.routes,[{pattern:'www.treeofeurope.eu/personas-img/*',zone_name:'treeofeurope.eu'}]);
+ const preview=await worker.fetch(new Request('https://eade.example.workers.dev/personas-img/a.webp'),env);
+ assert.equal(preview.status,302);assert.equal(preview.headers.get('Location'),'https://www.treeofeurope.eu/personas-img/a.webp');
+ // On the domain itself it would redirect to the same address for ever.
+ assert.equal((await worker.fetch(new Request('https://www.treeofeurope.eu/personas-img/a.webp'),env)).status,404);
+});
+
+test('V13: each package keeps the free limit and warns below 2,000 free files',()=>{
+ const files=n=>Array.from({length:n},(_,i)=>({path:`f${i}`,bytes:1}));
+ assert.equal(marginWarning(packageReport(files(18000),'web'),'web'),null);
+ assert.match(marginWarning(packageReport(files(18001),'web'),'web'),/Solo quedan 1999/);
+ assert.throws(()=>packageReport(files(20001),'web'),/Free plan limits exceeded in web/);
+ assert.throws(()=>packageReport([{path:'a',bytes:26*1024*1024}],'retratos'),/oversized/);
 });

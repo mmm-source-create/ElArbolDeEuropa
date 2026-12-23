@@ -71,8 +71,19 @@ Hecho el 19 de noviembre de 2026: DNSSEC reactivado en Cloudflare con su registr
 
 ## Publicación desde GitHub Actions
 
-1. En GitHub, restringir el entorno `cloudflare-production` a la rama `main`. Guardar allí los secretos `CLOUDFLARE_ACCOUNT_ID` y `CLOUDFLARE_API_TOKEN`. En Cloudflare, crear un token de cuenta con **Specified Workers → el-arbol-de-europa → Editor**. Los dominios se gestionan por separado.
+1. En GitHub, restringir el entorno `cloudflare-production` a la rama `main`. Guardar allí los secretos `CLOUDFLARE_ACCOUNT_ID` y `CLOUDFLARE_API_TOKEN`. En Cloudflare, crear un token de cuenta con **Specified Workers → el-arbol-de-europa y el-arbol-de-europa-retratos → Editor**. Los dominios se gestionan por separado.
 2. En Cloudflare, abrir **el-arbol-de-europa → Settings → Builds**. En **Production**, activar **Disable builds** y guardar. En **Previews Base**, desactivar **Builds for Preview branches** y guardar por separado. Activar la variable de repositorio `CLOUDFLARE_DEPLOY=true`. Para suspender futuras publicaciones, cambiarla a `false`. Para volver al flujo anterior, esperar a que terminen las publicaciones de GitHub y desmarcar **Disable builds** en Cloudflare si hay minutos disponibles.
 3. Cada cambio de `main` pasa por **Validación**. La publicación automática requiere que el repositorio siga siendo público para usar el ejecutor estándar gratuito. Solo después de superar las pruebas, el trabajo de publicación regenera el sitio en Ubuntu estándar, comprueba los límites gratuitos y verifica la revisión local. Si la rama ha avanzado, omite ese paquete. Las PR y la tarea semanal solo validan.
 4. Wrangler sube la versión y asigna el tráfico a ese identificador concreto. GitHub compara el manifiesto público con el paquete y prueba las rutas en ambos idiomas antes de llamar a IndexNow. Las publicaciones se serializan. La clave de Cloudflare solo se entrega al paso de Wrangler.
 5. Para reintentar, abrir **Actions → Validación → Run workflow**, seleccionar `main` y marcar **Publicar main tras superar la validación**. Si solo falló la notificación, usar **Actions → IndexNow** con `todo` desmarcado. Para revertir una publicación defectuosa, pausar los despliegues y restaurar la versión anterior en **Workers → el-arbol-de-europa → Deployments**. Una comprobación posterior fallida detiene el envío encadenado y requiere revisar la versión activa.
+
+## Los retratos en su propio Worker (V13)
+
+Una versión de un Worker gratuito admite 20.000 archivos y los retratos con sus tamaños ocupan más de 5.000. Por eso `/personas-img/` se sirve desde un segundo Worker, `el-arbol-de-europa-retratos` (`wrangler.retratos.jsonc`), que solo tiene archivos y ningún código.
+
+- **Direcciones.** No cambian. La ruta `www.treeofeurope.eu/personas-img/*` tiene [prioridad sobre el dominio propio](https://developers.cloudflare.com/workers/configuration/routing/routes/) del Worker principal. La ruta y el Worker se crean una sola vez en Cloudflare; los despliegues solo suben versiones.
+- **Permiso.** El token de GitHub necesita el papel **Editor** en los dos Workers (**Specified Workers**).
+- **Orden.** El empaquetado escribe `.cloudflare/assets` y `.cloudflare/retratos`. GitHub publica primero los retratos, los comprueba con `scripts/check-retratos.mjs` y después publica la web.
+- **Vistas previas y `wrangler dev`.** No usan el dominio, así que el Worker principal redirige `/personas-img/` a los retratos publicados. Un retrato nuevo no se ve ahí hasta que se fusiona; en local se ve con `npm run dev`.
+- **Margen.** El límite se comprueba en los dos paquetes y el despliegue avisa cuando a cualquiera le quedan menos de 2.000 archivos.
+- **Vuelta atrás.** Con los retratos en el paquete principal, basta con borrar la ruta.
