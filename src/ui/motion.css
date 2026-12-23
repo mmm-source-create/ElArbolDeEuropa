@@ -45,7 +45,9 @@ html[data-eade-motion="reduce"] .ui-odometer-reel{animation:none!important}
 @media(prefers-reduced-motion:reduce){.ui-favorite-star svg,.ui-count-bump{animation:none!important;transition:none}}
 html[data-eade-motion="reduce"] :is(.ui-favorite-star svg,.ui-count-bump){animation:none!important;transition:none}
 
-header .site-nav>a:is(:hover,:focus-visible){color:var(--eade-wine);background-color:var(--eade-paper-bright);background-image:linear-gradient(currentColor,currentColor);background-position:0 calc(100% - 2px);background-repeat:no-repeat;background-size:100% 1px}
+/* The line runs under the label only, at the height of the underline of the current tab. */
+header .site-nav>a{background:linear-gradient(currentColor,currentColor) 0 calc(100% + 2px)/0 1px no-repeat content-box border-box}
+header .site-nav>a:is(:hover,:focus-visible){color:var(--eade-wine);background-size:100% 1px}
 /* 6.0.11: the current tab is already underlined; hovering it adds no second line. */
 :is(header .site-nav,.site-nav)>a[aria-current="page"]:is(:hover,:focus-visible){background-size:0 1px}
 
