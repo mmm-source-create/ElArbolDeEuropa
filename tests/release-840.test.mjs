@@ -32,8 +32,10 @@ test('8.4.0: la página de un acontecimiento lleva un nodo Event con lugar, imag
 test('8.4.0: los textos de casas y territorios enlazan la primera mención', () => {
   const generator = read('scripts/generate/generate-eventos.mjs');
   assert.match(generator, /data\.enlaces = found/);
-  assert.match(generator, /\[data\.resumen, data\.origen, data\.trayectoria, data\.legado\]/);
-  assert.match(read('src/features/public/DynastyPage.jsx'), /linkedParts\(\[d\?\.resumen\|\|'',d\?\.origen,d\?\.trayectoria,d\?\.legado\],d\?\.enlaces\)/);
+  // V13: the generator and both pages take the texts of a house from dynastyTexts.
+  assert.match(generator, /\? dynastyTexts\(data\)/);
+  assert.match(read('src/domain/genealogy/dynastyTexts.js'), /\[data\?\.resumen \|\| '', data\?\.origen, data\?\.trayectoria, data\?\.legado\]/);
+  assert.match(read('src/features/public/DynastyPage.jsx'), /linkedParts\(dynastyTexts\(d\),d\?\.enlaces\)/);
   assert.match(read('src/features/public/TerritoryPage.jsx'), /linkedParts\(territoryTexts\(t\),t\?\.enlaces\)/);
   assert.match(read('src/features/english/EnglishEntity.jsx'), /<LinkedText parts=\{historyParts\[title\]\}\/>/);
 });

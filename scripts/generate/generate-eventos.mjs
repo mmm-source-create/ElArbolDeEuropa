@@ -10,6 +10,8 @@ import {EVENT_ARTWORKS_841} from '../../src/content/eventos/artworks841.js';
 import {EVENT_ARTWORKS_V11} from '../../src/content/eventos/artworksV11.js';
 const EVENT_ARTWORKS = {...EVENT_ARTWORKS_831, ...EVENT_ARTWORKS_841, ...EVENT_ARTWORKS_V11};
 import {FICHAS_TERRITORIOS} from '../../src/content/territorios/fichas.js';
+import {FICHAS_DINASTIAS} from '../../src/content/dinastias/fichas.js';
+import {dynastyTexts} from '../../src/domain/genealogy/dynastyTexts.js';
 import {EVENTOS} from '../../src/content/eventos/index.js';
 import {EVENT_ROUTES, EVENT_BASE, eventRouteById, eventPath, eventCatalogSlug, EVENT_INDEX, EVENT_INDEX_SLUG} from '../../src/content/eventos/rutas.js';
 import {HISTORICAL_EVENTS} from '../../src/data/historicalEvents.js';
@@ -227,14 +229,14 @@ console.log(`Acontecimientos en historias: ${inStories} menciones enlazadas en c
 // its page (`enlaces`), as in biographies. The house's members and the territory's rulers settle shared names,
 // and the years they cover stand for the subject's lifetime. Recomputed on every run.
 const entityTexts = (data, kind) => kind === 'dinastia'
-  ? [data.resumen, data.origen, data.trayectoria, data.legado]
+  ? dynastyTexts(data)
   : [data.resumen, data.historia?.origen, data.historia?.gobierno, data.historia?.desenlace, ...(data.evolucion || []).map(item => item.texto), ...(data.instituciones || []).map(item => item.texto)];
 const entityPeople = (data, kind) => kind === 'dinastia' ? (data.miembros || []).map(p => p.id) : (data.gobiernos || []).map(g => g.persona?.id);
 function entitySubject(data, kind, key) {
   const years = [...(data.gobiernos || []).flatMap(g => [g.desde, g.hasta]), ...(data.miembros || []).flatMap(p => [p.nac, p.muer])].filter(Number.isFinite);
   return {id: `${kind}:${key}`, nac: years.length ? Math.min(...years) : undefined, muer: years.length ? Math.max(...years) : undefined};
 }
-// V12: `conEnlace` in a territory card says who a name shared by several people means there («Carlos V» in the
+// V12: `conEnlace` in a territory card (V13: or in a house profile) says who a name shared by several people means there («Carlos V» in the
 // Low Countries, where two called Alejandro Farnesio governed): nobody else competes for the names of those people.
 function settledIndex(index, chosen) {
   if (!chosen?.length) return index;
@@ -254,7 +256,7 @@ for (const {file, kind, locale} of entityFiles) {
   const related = inventory.reverse[kind==='dinastia'?'houses':'territories'][data.key||data.nombre] || [];
   if(related.length) data.eventEvidence=related.map(id=>eventEvidence[locale].get(id));
   else delete data.eventEvidence;
-  const settled = kind === 'territorio' ? FICHAS_TERRITORIOS[data.key || data.nombre]?.conEnlace || [] : [];
+  const settled = (kind === 'territorio' ? FICHAS_TERRITORIOS : FICHAS_DINASTIAS)[data.key || data.nombre]?.conEnlace || [];
   const people = biographyLinks(entitySubject(data, kind, data.key || data.nombre), texts, settledIndex(linkIndex[locale], settled), [...settled, ...entityPeople(data, kind)]).filter(({t}) => !data.sinEnlace?.includes(t)).map(({t, p}) => ({t, p}));
   const events = eventMentions(texts, MENTION_TARGETS[locale]).map(({t, p}) => ({t, p}));
   const found = [...people, ...events.filter(event => !people.some(person => person.t === event.t))];
