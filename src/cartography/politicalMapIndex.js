@@ -166,7 +166,7 @@ export function buildPoliticalMapIndex(personas, year, mapData = null, options =
   for (const layer of reviewedMapLayers(mapData).filter(layer => regionalLayers.has(layer.name)&&reviewedLayerActive(mapData,layer,year))) {
     const evidence = reviewedLayerEvidence(layer, year);
     for (const id of reviewedLayerLocations(mapData, layer, year)) {
-      if ((regions.get(id) || []).some(entry => entry.paint && !['regional', 'physical', 'tributary'].includes(entry.kind))) continue;
+      if ((regions.get(id) || []).some(entry => entry.paint && !entry.satellite && !['regional', 'physical', 'tributary'].includes(entry.kind))) continue;
       const identity = territorialIdentity(layer.name);
       if ((regions.get(id) || []).some(entry => entry.regionalEvidence && entry.territory === identity)) continue;
       push(id, {person:null,government:null,claim:null,territory:identity,

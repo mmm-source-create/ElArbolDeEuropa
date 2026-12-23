@@ -1,4 +1,5 @@
 // V13 · Full house profiles: bilingual texts, branches worked out from the family tree and lands by year.
+import {BREVES, CASAS_BREVES} from '../src/content/dinastias/casasBreves.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -31,7 +32,7 @@ test('each profile has its own reliable sources', () => {
   for (const {url, casas} of FUENTES_FICHAS_DINASTIAS) {
     assert.match(url, /^https:\/\//);
     assert.doesNotMatch(url, /wikipedia|wikimedia/i);
-    for (const casa of casas) assert.ok(FICHAS_DINASTIAS[casa], casa);
+    for (const casa of casas) assert.ok(FICHAS_DINASTIAS[casa] || CASAS_BREVES[casa], casa);
   }
 });
 
@@ -97,4 +98,17 @@ test('each house has a map of its branches over the shared silhouette', () => {
   const habsburg = JSON.parse(fs.readFileSync('public/dinastias-mapa/habsburgo.json', 'utf8')).cortes;
   assert.deepEqual(Object.keys(habsburg[1600]).filter(id => ['espanola', 'austriaca', 'austria-interior'].includes(id)).sort(), ['austria-interior', 'austriaca', 'espanola']);
   assert.ok(habsburg[1785].lorena);
+});
+
+test('the short texts of the houses are complete in both languages and have a source', () => {
+  assert.ok(BREVES.length >= 106);
+  const houses = new Set(Object.values(PERSONAS).map(person => person.dinastia));
+  for (const {casa, es, en} of BREVES) {
+    assert.ok(houses.has(casa), casa);
+    for (const texts of [es, en]) {
+      assert.equal(texts.length, 4, casa);
+      for (const text of texts) assert.ok(text.length >= 40 && /[.»”"]$/.test(text), `${casa}: ${text}`);
+    }
+    assert.ok(FUENTES_FICHAS_DINASTIAS.some(f => f.casas.includes(casa)), casa);
+  }
 });

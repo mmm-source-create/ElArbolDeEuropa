@@ -3454,6 +3454,8 @@ body.atlas-work-mode-active {
 .mapa-authority-apanage,.mapa-authority-vassal,.mapa-authority-fief{border:1px dashed var(--eade-border);}
 .mapa-key-apanage{background:repeating-linear-gradient(90deg,rgba(27,23,18,.4) 0 1px,transparent 1px 5px),#5B84B1;}
 .mapa-authority-key .mapa-key-satellite { background-image: repeating-linear-gradient(90deg, rgba(27,23,18,.4) 0 1px, transparent 1px 5px); }
+.mapa-authority-key .mapa-key-sphere-dependency { background-image: repeating-linear-gradient(90deg, rgba(27,23,18,.4) 0 1px, transparent 1px 5px); }
+.mapa-authority-key .mapa-key-sphere-disputed { background-image: repeating-linear-gradient(45deg, rgba(27,23,18,.4) 0 1px, transparent 1px 5px), repeating-linear-gradient(-45deg, rgba(27,23,18,.4) 0 1px, transparent 1px 5px); }
 /* 7.0.1 · Changes of the selected region in 1801–1815. */
 .mapa-cell-history{margin-top:10px;padding-top:8px;border-top:1px solid var(--eade-border)}
 .mapa-cell-history summary{cursor:pointer;font-weight:600}

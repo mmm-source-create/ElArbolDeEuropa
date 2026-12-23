@@ -1,0 +1,330 @@
+{
+ "casa": "Wettin",
+ "linaje": [
+  "Wettin"
+ ],
+ "fundador": {
+  "id": "CONRADOMEI",
+  "texto": "Llamado el Grande. Margrave de Meissen desde 1123, reunió las tierras de la familia y fue el primero de una dinastía que gobernó casi ochocientos años.",
+  "text": "Called the Great. Margrave of Meissen from 1123, he gathered the family's lands and was the first of a dynasty that ruled for almost eight hundred years."
+ },
+ "capitulos": [
+  {
+   "id": "meissen",
+   "periodo": "1123–1307",
+   "titulo": "Plata en la frontera",
+   "title": "Silver on the frontier",
+   "texto": "Los Wettin tomaron su nombre de un castillo junto al río Saale. Conrado de Meißen recibió en 1123 la marca de Meissen, tierra de frontera con poblaciones eslavas. En tiempos de su hijo Otón de Meißen, llamado el Rico, se descubrió la plata de Freiberg, que pagó el poder de la familia durante siglos. Enrique III de Meißen heredó Turingia después de una larga guerra. Su hijo Alberto II de Meißen se peleó con sus propios hijos y vendió Turingia al rey Adolfo de Nassau. Federico I de Meißen la recuperó tras vencer en Lucka en 1307.",
+   "text": "The Wettins took their name from a castle on the river Saale. Conrad of Meissen received the march of Meissen in 1123, a frontier land with Slavic peoples. In the time of his son Otto of Meissen, called the Rich, silver was discovered at Freiberg, and it paid for the family's power for centuries. Henry III of Meissen inherited Thuringia after a long war. His son Albert II of Meissen quarrelled with his own sons and sold Thuringia to King Adolf of Nassau. Frederick I of Meissen recovered it after winning at Lucka in 1307."
+  },
+  {
+   "id": "electores",
+   "periodo": "1307–1485",
+   "titulo": "Electores de Sajonia",
+   "title": "Electors of Saxony",
+   "texto": "En 1382 los herederos se repartieron las tierras, y Turingia quedó durante décadas en una línea propia. En 1423 el emperador Segismundo entregó a Federico I de Sajonia el ducado de Sajonia y el voto en la elección imperial, como pago por su ayuda contra los husitas. Desde entonces el nombre de Sajonia se extendió hacia el sur, hasta Dresde. Los hijos de Federico lucharon entre sí de 1446 a 1451. En 1485 sus nietos Ernesto de Sajonia y Alberto de Sajonia se dividieron la herencia en Leipzig, y la familia no volvió a unirse.",
+   "text": "In 1382 the heirs shared out the lands, and Thuringia remained for decades in a line of its own. In 1423 the emperor Sigismund gave Frederick I of Saxony the duchy of Saxony and the vote in the imperial election, in payment for his help against the Hussites. From then on the name of Saxony spread southwards, as far as Dresden. Frederick's sons fought each other from 1446 to 1451. In 1485 his grandsons Ernest of Saxony and Albert of Saxony divided the inheritance at Leipzig, and the family was never joined again."
+  },
+  {
+   "id": "lutero",
+   "periodo": "1485–1547",
+   "titulo": "Lutero y la guerra entre primos",
+   "title": "Luther and the war between cousins",
+   "texto": "La línea de Ernesto conservó el voto imperial. Federico III de Sajonia fundó la universidad de Wittenberg en 1502 y en 1521 escondió a Lutero en el castillo de Wartburg. Su hermano Juan de Sajonia y su sobrino Juan Federico I de Sajonia encabezaron a los príncipes protestantes. En la otra línea, Jorge de Sajonia siguió siendo católico hasta su muerte. Su sobrino Mauricio de Sajonia, protestante, se alió con el emperador contra sus primos. Tras la batalla de Mühlberg, en 1547, recibió como premio el título de elector.",
+   "text": "Ernest's line kept the imperial vote. Frederick III of Saxony founded the university of Wittenberg in 1502 and in 1521 hid Luther in the castle of Wartburg. His brother John of Saxony and his nephew John Frederick I of Saxony led the Protestant princes. In the other line, George of Saxony remained a Catholic until his death. His nephew Maurice of Saxony, a Protestant, allied with the emperor against his cousins. After the battle of Mühlberg in 1547 he received the title of elector as his reward."
+  },
+  {
+   "id": "polonia",
+   "periodo": "1547–1763",
+   "titulo": "Dresde y Varsovia",
+   "title": "Dresden and Warsaw",
+   "texto": "Augusto de Sajonia ordenó las finanzas y creó las colecciones de Dresde. Juan Jorge I de Sajonia obtuvo Lusacia durante la guerra de los Treinta Años. Su bisnieto Augusto II de Polonia se convirtió al catolicismo en 1697 para ser elegido rey de Polonia. Perdió esa corona ante los suecos y la recuperó en 1709. En su tiempo se fabricó en Meissen la primera porcelana dura de Europa. Augusto III de Polonia reinó desde 1733 y tuvo que huir a Varsovia cuando Prusia invadió Sajonia en 1756.",
+   "text": "Augustus of Saxony put the finances in order and created the collections of Dresden. John George I of Saxony obtained Lusatia during the Thirty Years' War. His great-grandson Augustus II of Poland converted to Catholicism in 1697 to be elected king of Poland. He lost that crown to the Swedes and recovered it in 1709. In his time the first hard porcelain in Europe was made at Meissen. Augustus III of Poland reigned from 1733 and had to flee to Warsaw when Prussia invaded Saxony in 1756."
+  },
+  {
+   "id": "ducados",
+   "periodo": "1572–1826",
+   "titulo": "Los pequeños ducados",
+   "title": "The small duchies",
+   "texto": "Los descendientes de Ernesto se quedaron con Turingia y la dividieron sin parar. Ernesto I de Sajonia-Gotha, llamado el Piadoso, hizo obligatoria la escuela. En 1680 sus siete hijos se repartieron la herencia, y de ahí salieron Gotha, Coburgo, Meiningen y Hildburghausen. Otra línea gobernaba Weimar. Ana Amalia de Brunswick y su hijo Carlos Augusto de Sajonia-Weimar-Eisenach llevaron allí a Goethe, Herder y Schiller. Al extinguirse la línea de Gotha en 1825, un nuevo reparto dejó los ducados con sus límites definitivos.",
+   "text": "The descendants of Ernest kept Thuringia and divided it without end. Ernest I of Saxe-Gotha, called the Pious, made school compulsory. In 1680 his seven sons shared out the inheritance, and Gotha, Coburg, Meiningen and Hildburghausen came from it. Another line governed Weimar. Anna Amalia of Brunswick and her son Charles Augustus of Saxe-Weimar-Eisenach brought Goethe, Herder and Schiller there. When the Gotha line died out in 1825, a new division gave the duchies their final borders."
+  },
+  {
+   "id": "reyes",
+   "periodo": "1806–1918",
+   "titulo": "Reyes en Sajonia y en media Europa",
+   "title": "Kings in Saxony and across Europe",
+   "texto": "Napoleón hizo rey a Federico Augusto III de Sajonia en 1806 y le entregó después el ducado de Varsovia. El rey siguió a su lado hasta la derrota de Leipzig, y en 1815 Prusia se quedó con más de la mitad de su territorio. La línea de Coburgo tuvo mejor suerte. Un hermano de Ernesto I de Sajonia-Coburgo y Gotha fue rey de los belgas en 1831, y su hijo Alberto se casó con la reina Victoria. De la misma familia salieron los reyes de Portugal y Bulgaria. En noviembre de 1918 todos los soberanos Wettin de Alemania dejaron el trono.",
+   "text": "Napoleon made Frederick Augustus III of Saxony a king in 1806 and later gave him the duchy of Warsaw. The king stayed at his side until the defeat at Leipzig, and in 1815 Prussia kept more than half of his territory. The Coburg line had better luck. A brother of Ernest I of Saxe-Coburg and Gotha was king of the Belgians in 1831, and Ernest's son Albert married Queen Victoria. The kings of Portugal and Bulgaria came from the same family. In November 1918 all the Wettin sovereigns of Germany left the throne."
+  }
+ ],
+ "ramas": [
+  {
+   "id": "meissen",
+   "nombre": "Margraves de Meissen y primeros electores",
+   "name": "Margraves of Meissen and first electors",
+   "desde": 1123,
+   "hasta": 1485,
+   "raices": [
+    "TIMOWETTIN"
+   ],
+   "texto": "De Conrado a los hermanos Ernesto y Alberto, con las líneas de Groitzsch y Landsberg.",
+   "text": "From Conrad to the brothers Ernest and Albert, with the lines of Groitzsch and Landsberg."
+  },
+  {
+   "id": "turingia",
+   "nombre": "Línea de Turingia",
+   "name": "Line of Thuringia",
+   "desde": 1382,
+   "hasta": 1440,
+   "raices": [
+    "BALTHASARTHUR"
+   ],
+   "de": "meissen",
+   "texto": "Baltasar y su hijo Federico, que murió sin descendencia.",
+   "text": "Balthasar and his son Frederick, who died without descendants."
+  },
+  {
+   "id": "ernestina",
+   "nombre": "Línea ernestina",
+   "name": "Ernestine line",
+   "desde": 1485,
+   "hasta": 1638,
+   "raices": [
+    "ERNSTSAX"
+   ],
+   "de": "meissen",
+   "texto": "Protectores de Lutero. Perdieron el título de elector en 1547 y conservaron Turingia.",
+   "text": "Protectors of Luther. They lost the title of elector in 1547 and kept Thuringia."
+  },
+  {
+   "id": "albertina",
+   "nombre": "Línea albertina",
+   "name": "Albertine line",
+   "desde": 1485,
+   "hasta": 1918,
+   "raices": [
+    "ALBERTSAX",
+    "EMILIASAJANSB",
+    "MAGDALENASIBWEIS"
+   ],
+   "de": "meissen",
+   "texto": "Electores desde 1547, reyes de Polonia de 1697 a 1763 y reyes de Sajonia desde 1806.",
+   "text": "Electors from 1547, kings of Poland from 1697 to 1763 and kings of Saxony from 1806."
+  },
+  {
+   "id": "weimar",
+   "nombre": "Sajonia-Weimar y Eisenach",
+   "name": "Saxe-Weimar and Eisenach",
+   "desde": 1572,
+   "hasta": 1918,
+   "raices": [
+    "JOHNWILWEIM",
+    "ISABELSOFIAALT"
+   ],
+   "de": "ernestina",
+   "texto": "La línea mayor de los ernestinos, con Eisenach y la primera casa de Altenburgo.",
+   "text": "The senior line of the Ernestines, with Eisenach and the first house of Altenburg."
+  },
+  {
+   "id": "gotha",
+   "nombre": "Sajonia-Gotha",
+   "name": "Saxe-Gotha",
+   "desde": 1640,
+   "hasta": 1825,
+   "raices": [
+    "ERNST1GOTHA"
+   ],
+   "de": "weimar",
+   "texto": "Ernesto el Piadoso y su hijo mayor, con sus descendientes.",
+   "text": "Ernest the Pious and his eldest son, with his descendants."
+  },
+  {
+   "id": "meiningen",
+   "nombre": "Sajonia-Meiningen",
+   "name": "Saxe-Meiningen",
+   "desde": 1680,
+   "hasta": 1918,
+   "raices": [
+    "BERNARDO1MEI"
+   ],
+   "de": "gotha",
+   "texto": "Línea del tercer hijo de Ernesto el Piadoso. Jorge II dirigió una célebre compañía de teatro.",
+   "text": "The line of the third son of Ernest the Pious. George II directed a famous theatre company."
+  },
+  {
+   "id": "hildburghausen",
+   "nombre": "Sajonia-Hildburghausen",
+   "name": "Saxe-Hildburghausen",
+   "desde": 1680,
+   "hasta": 1918,
+   "raices": [
+    "ERNESTOHBH",
+    "ISABELALTENBOLD"
+   ],
+   "de": "gotha",
+   "texto": "Cambió Hildburghausen por Altenburgo en el reparto de 1826.",
+   "text": "It exchanged Hildburghausen for Altenburg in the division of 1826."
+  },
+  {
+   "id": "coburgo",
+   "nombre": "Sajonia-Coburgo y Gotha",
+   "name": "Saxe-Coburg and Gotha",
+   "desde": 1680,
+   "hasta": 1918,
+   "raices": [
+    "JUANERNSAALF"
+   ],
+   "de": "gotha",
+   "texto": "Línea del hijo menor, señora de Saalfeld y después de Coburgo y Gotha. De ella descienden varias casas reales.",
+   "text": "The line of the youngest son, lords of Saalfeld and later of Coburg and Gotha. Several royal houses descend from it."
+  }
+ ],
+ "matrimonios": [
+  {
+   "anio": 1496,
+   "personas": [
+    "GEORGESAX",
+    "BARBJAGSAX"
+   ],
+   "texto": "Boda con una hija del rey de Polonia, celebrada en Leipzig.",
+   "text": "Wedding to a daughter of the king of Poland, held in Leipzig."
+  },
+  {
+   "anio": 1561,
+   "personas": [
+    "WILLIAMSILENT",
+    "ANNASAXORANGE"
+   ],
+   "texto": "Llevó a Ana de Sajonia a los Países Bajos en vísperas de la rebelión.",
+   "text": "It took Anna of Saxony to the Low Countries on the eve of the revolt."
+  },
+  {
+   "anio": 1719,
+   "personas": [
+    "AUGUST3SAXPOL",
+    "MARIAJOSEPHAAUSTRIASAX"
+   ],
+   "texto": "La hija mayor del emperador José I. Dresde lo celebró durante un mes.",
+   "text": "The elder daughter of the emperor Joseph I. Dresden celebrated it for a month."
+  },
+  {
+   "anio": 1804,
+   "personas": [
+    "CARFEDWEIM",
+    "MARIAPAVLOVNA"
+   ],
+   "texto": "La hija del zar Pablo I hizo de Weimar un centro musical.",
+   "text": "The daughter of Tsar Paul I made Weimar a centre of music."
+  },
+  {
+   "anio": 1817,
+   "personas": [
+    "ERNST1SCG",
+    "LUISAGOTHASCG"
+   ],
+   "texto": "Heredera de Gotha. Su segundo hijo fue el príncipe Alberto.",
+   "text": "The heiress of Gotha. Their second son was Prince Albert."
+  }
+ ],
+ "maximo": 1758,
+ "cortes": [
+  1200,
+  1230,
+  1255,
+  1280,
+  1310,
+  1340,
+  1365,
+  1400,
+  1435,
+  1470,
+  1500,
+  1540,
+  1560,
+  1600,
+  1650,
+  1690,
+  1700,
+  1720,
+  1750,
+  1758,
+  1780,
+  1810,
+  1830
+ ],
+ "cronologia": [
+  {
+   "anio": 1123,
+   "texto": "Conrado recibe la marca de Meissen.",
+   "text": "Conrad receives the march of Meissen."
+  },
+  {
+   "anio": 1307,
+   "texto": "La victoria de Lucka salva Turingia para la familia.",
+   "text": "The victory at Lucka saves Thuringia for the family."
+  },
+  {
+   "anio": 1423,
+   "texto": "Los Wettin, electores de Sajonia.",
+   "text": "The Wettins become electors of Saxony."
+  },
+  {
+   "anio": 1485,
+   "texto": "Reparto de Leipzig entre Ernesto y Alberto.",
+   "text": "Division of Leipzig between Ernest and Albert."
+  },
+  {
+   "anio": 1521,
+   "texto": "Federico III esconde a Lutero en Wartburg.",
+   "text": "Frederick III hides Luther at Wartburg."
+  },
+  {
+   "anio": 1547,
+   "texto": "Mühlberg: el voto imperial pasa a la línea albertina.",
+   "text": "Mühlberg: the imperial vote passes to the Albertine line."
+  },
+  {
+   "anio": 1680,
+   "texto": "Los siete hijos de Ernesto el Piadoso se reparten Gotha.",
+   "text": "The seven sons of Ernest the Pious divide Gotha."
+  },
+  {
+   "anio": 1697,
+   "texto": "Augusto II es elegido rey de Polonia.",
+   "text": "Augustus II is elected king of Poland."
+  },
+  {
+   "anio": 1763,
+   "texto": "Muere Augusto III y termina la unión con Polonia.",
+   "text": "Augustus III dies and the union with Poland ends."
+  },
+  {
+   "anio": 1806,
+   "texto": "Sajonia se convierte en reino.",
+   "text": "Saxony becomes a kingdom."
+  },
+  {
+   "anio": 1815,
+   "texto": "Prusia se anexiona el norte del reino.",
+   "text": "Prussia annexes the north of the kingdom."
+  },
+  {
+   "anio": 1918,
+   "texto": "Fin de las monarquías de Sajonia y Turingia.",
+   "text": "End of the monarchies of Saxony and Thuringia."
+  }
+ ],
+ "conEnlace": [
+  "ADOLFN",
+  "OTTORICOMEISSEN",
+  "ERNSTSAX",
+  "ALBERTSAX",
+  "MORITZSAX",
+  "JUANSAX",
+  "AUGUSTSAX",
+  "ALBERTOCONSORTE",
+  "PAUL1RUS",
+  "ANNASAXORANGE"
+ ]
+}

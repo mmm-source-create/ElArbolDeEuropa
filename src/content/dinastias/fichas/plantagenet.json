@@ -1,0 +1,303 @@
+{
+ "casa": "Plantagenet",
+ "linaje": [
+  "Plantagenet",
+  "Plantagenet-Lancaster",
+  "Plantagenet-York"
+ ],
+ "fundador": {
+  "id": "GODOFREDO5ANJ",
+  "texto": "Conde de Anjou. Llevaba en el sombrero una rama de retama, en latín planta genista, y de ese apodo salió el nombre de la casa.",
+  "text": "Count of Anjou. He wore a sprig of broom, planta genista in Latin, in his hat, and the name of the house came from that nickname."
+ },
+ "capitulos": [
+  {
+   "id": "angevino",
+   "periodo": "1128–1189",
+   "titulo": "Un dominio de Escocia a los Pirineos",
+   "title": "A domain from Scotland to the Pyrenees",
+   "texto": "Godofredo V de Anjou se casó con Matilde, hija y heredera de Enrique I de Inglaterra, y conquistó Normandía en su nombre. Su hijo Enrique II de Inglaterra heredó Normandía y Anjou, ganó Aquitania por su boda con Leonor y fue coronado en Londres en 1154. Extendió a todo el reino una misma justicia real, con jueces que viajaban y jurados locales. Su enfrentamiento con el arzobispo Tomás Becket acabó en 1170 con el asesinato de este en Canterbury. Sus propios hijos se rebelaron contra él.",
+   "text": "Geoffrey V of Anjou married Matilda, daughter and heiress of Henry I of England, and conquered Normandy in her name. Their son Henry II of England inherited Normandy and Anjou, gained Aquitaine through his wedding to Eleanor and was crowned in London in 1154. He extended a single royal justice to the whole kingdom, with travelling judges and local juries. His clash with Archbishop Thomas Becket ended in 1170 with the archbishop's murder at Canterbury. His own sons rebelled against him."
+  },
+  {
+   "id": "perdida",
+   "periodo": "1189–1216",
+   "titulo": "El cruzado y el rey vencido",
+   "title": "The crusader and the defeated king",
+   "texto": "Ricardo I de Inglaterra pasó en la isla menos de un año de su reinado. Combatió a Saladino en Tierra Santa, fue prisionero del emperador y murió sitiando un castillo en Francia. Su hermano Juan I de Inglaterra perdió Normandía y Anjou en 1204, y la derrota de sus aliados en Bouvines acabó con la esperanza de recuperarlas. Los barones le obligaron a aceptar en 1215 la Carta Magna, que sometía al rey a la ley. Murió en plena guerra civil.",
+   "text": "Richard I of England spent less than a year of his reign on the island. He fought Saladin in the Holy Land, was the emperor's prisoner and died besieging a castle in France. His brother John of England lost Normandy and Anjou in 1204, and the defeat of his allies at Bouvines ended the hope of recovering them. In 1215 the barons forced him to accept Magna Carta, which placed the king under the law. He died in the middle of a civil war."
+  },
+  {
+   "id": "parlamento",
+   "periodo": "1216–1327",
+   "titulo": "Parlamento, Gales y Escocia",
+   "title": "Parliament, Wales and Scotland",
+   "texto": "Enrique III de Inglaterra reconstruyó la abadía de Westminster y se enfrentó a los barones de Simón de Montfort, que en 1265 llamó al Parlamento a representantes de las ciudades. Eduardo I de Inglaterra venció a Montfort, conquistó Gales y lo rodeó de castillos. Quiso someter también Escocia, donde tropezó con William Wallace y Roberto Bruce. Eduardo II de Inglaterra perdió esa guerra en Bannockburn en 1314. Su mujer, Isabel de Francia, lo derrocó en 1327.",
+   "text": "Henry III of England rebuilt Westminster Abbey and faced the barons of Simon de Montfort, who in 1265 called representatives of the towns to Parliament. Edward I of England defeated Montfort, conquered Wales and ringed it with castles. He also wanted to subdue Scotland, where he ran into William Wallace and Robert Bruce. Edward II of England lost that war at Bannockburn in 1314. His wife, Isabella of France, overthrew him in 1327."
+  },
+  {
+   "id": "cien-anos",
+   "periodo": "1327–1399",
+   "titulo": "La guerra por Francia",
+   "title": "The war for France",
+   "texto": "Eduardo III de Inglaterra reclamó la corona francesa como nieto de Felipe IV. Ganó en Crécy, tomó Calais y fundó la Orden de la Jarretera. Su heredero, Eduardo de Woodstock, el Príncipe Negro, capturó al rey de Francia en Poitiers. El tratado de Brétigny les dio en 1360 una Aquitania ampliada que se perdió casi entera en vida del rey. Su nieto Ricardo II de Inglaterra afrontó de niño la gran revuelta campesina de 1381. Su gobierno arbitrario le costó el trono.",
+   "text": "Edward III of England claimed the French crown as a grandson of Philip IV. He won at Crécy, took Calais and founded the Order of the Garter. His heir, Edward of Woodstock, the Black Prince, captured the king of France at Poitiers. The treaty of Brétigny gave them an enlarged Aquitaine in 1360, almost all of which was lost in the king's lifetime. His grandson Richard II of England faced the great Peasants' Revolt of 1381 as a boy. His arbitrary government cost him the throne."
+  },
+  {
+   "id": "lancaster",
+   "periodo": "1399–1461",
+   "titulo": "Los Lancaster",
+   "title": "The house of Lancaster",
+   "texto": "Enrique IV de Inglaterra, hijo de Juan de Gante, depuso a su primo Ricardo. Enrique V de Inglaterra venció en Azincourt en 1415 y obtuvo el reconocimiento como heredero de Francia. Murió antes que el rey francés, y su hijo Enrique VI de Inglaterra heredó las dos coronas con menos de un año. Su tío Juan de Lancaster, duque de Bedford, defendió Francia hasta su muerte. En 1453 solo quedaba Calais. Ese mismo año el rey perdió la razón durante meses y su primo Ricardo de York reclamó el poder.",
+   "text": "Henry IV of England, son of John of Gaunt, deposed his cousin Richard. Henry V of England won at Agincourt in 1415 and obtained recognition as heir to France. He died before the French king, and his son Henry VI of England inherited both crowns before he was one year old. His uncle John of Lancaster, duke of Bedford, defended France until his death. In 1453 only Calais was left. That same year the king lost his reason for months and his cousin Richard of York claimed power."
+  },
+  {
+   "id": "york",
+   "periodo": "1461–1499",
+   "titulo": "Los York y el final",
+   "title": "The house of York and the end",
+   "texto": "Ricardo de York murió en combate en 1460, pero su hijo Eduardo IV de Inglaterra se proclamó rey al año siguiente. Perdió el trono unos meses y lo recuperó en 1471 en Tewkesbury, donde murió el heredero de los Lancaster. A su muerte, su hermano Ricardo III de Inglaterra apartó a los sobrinos, Eduardo V de Inglaterra y Ricardo de Shrewsbury, que desaparecieron en la Torre de Londres. Enrique Tudor lo venció en Bosworth en 1485. El último varón legítimo de la casa, Eduardo de York, conde de Warwick, fue ejecutado en 1499.",
+   "text": "Richard of York died in battle in 1460, but his son Edward IV of England was proclaimed king the following year. He lost the throne for some months and recovered it in 1471 at Tewkesbury, where the Lancastrian heir died. On his death, his brother Richard III of England pushed aside his nephews, Edward V of England and Richard of Shrewsbury, who disappeared in the Tower of London. Henry Tudor defeated him at Bosworth in 1485. The last legitimate male of the house, Edward of York, earl of Warwick, was executed in 1499."
+  }
+ ],
+ "ramas": [
+  {
+   "id": "angevinos",
+   "nombre": "Condes de Anjou y primeros reyes",
+   "name": "Counts of Anjou and first kings",
+   "desde": 1129,
+   "hasta": 1216,
+   "raices": [
+    "GODOFREDO5ANJ"
+   ],
+   "texto": "De Godofredo V a Juan I, con el dominio más extenso en Francia.",
+   "text": "From Geoffrey V to John, with the widest domain in France."
+  },
+  {
+   "id": "bretana",
+   "nombre": "Bretaña",
+   "name": "Brittany",
+   "desde": 1181,
+   "hasta": 1203,
+   "raices": [
+    "GODOFREDO2BRET"
+   ],
+   "de": "angevinos",
+   "texto": "Godofredo II, casado con la heredera de Bretaña, y su hijo Arturo, rival de Juan I, que desapareció en prisión.",
+   "text": "Geoffrey II, married to the heiress of Brittany, and his son Arthur, a rival of John, who disappeared in prison."
+  },
+  {
+   "id": "inglaterra",
+   "nombre": "Reyes de Inglaterra",
+   "name": "Kings of England",
+   "desde": 1216,
+   "hasta": 1399,
+   "raices": [
+    "ENRIQ3ING"
+   ],
+   "miembros": [
+    "JUANAKENT"
+   ],
+   "de": "angevinos",
+   "texto": "De Enrique III a Ricardo II, siempre de padre a hijo o de abuelo a nieto.",
+   "text": "From Henry III to Richard II, always from father to son or grandfather to grandson."
+  },
+  {
+   "id": "cornualles",
+   "nombre": "Cornualles",
+   "name": "Cornwall",
+   "desde": 1227,
+   "hasta": 1300,
+   "raices": [
+    "RICARDOCORNUALLES"
+   ],
+   "de": "angevinos",
+   "texto": "Ricardo, hermano de Enrique III, fue elegido rey de romanos en 1257. Su hijo murió sin descendencia.",
+   "text": "Richard, brother of Henry III, was elected king of the Romans in 1257. His son died without issue."
+  },
+  {
+   "id": "lancaster",
+   "nombre": "Lancaster",
+   "name": "Lancaster",
+   "desde": 1362,
+   "hasta": 1471,
+   "raices": [
+    "JUANGASTE"
+   ],
+   "miembros": [
+    "MATILDLANCBAV",
+    "ENRIQUEGROSMONT",
+    "MARGARETBEAUFORT"
+   ],
+   "de": "inglaterra",
+   "texto": "Descendientes de Juan de Gante. Reinaron desde 1399 y perdieron el trono frente a los York.",
+   "text": "Descendants of John of Gaunt. They reigned from 1399 and lost the throne to the house of York."
+  },
+  {
+   "id": "york",
+   "nombre": "York",
+   "name": "York",
+   "desde": 1385,
+   "hasta": 1499,
+   "raices": [
+    "EDMUNDLANGLEY"
+   ],
+   "de": "inglaterra",
+   "texto": "Descendientes de Edmundo de Langley. Reinaron desde 1461 hasta la batalla de Bosworth.",
+   "text": "Descendants of Edmund of Langley. They reigned from 1461 until the battle of Bosworth."
+  }
+ ],
+ "matrimonios": [
+  {
+   "anio": 1128,
+   "personas": [
+    "GODOFREDO5ANJ",
+    "MATILDEEMPERATRIZ"
+   ],
+   "texto": "Reunió los derechos de Anjou, Normandía e Inglaterra en un solo heredero.",
+   "text": "It brought the rights to Anjou, Normandy and England together in one heir."
+  },
+  {
+   "anio": 1152,
+   "personas": [
+    "HENRY2ING",
+    "ELEANORAQUIT"
+   ],
+   "texto": "Aportó Aquitania, inglesa hasta 1453.",
+   "text": "It brought Aquitaine, English until 1453."
+  },
+  {
+   "anio": 1254,
+   "personas": [
+    "EDUARDO1ING",
+    "LEONORCASTING"
+   ],
+   "texto": "Fijó la paz con Castilla en Gascuña.",
+   "text": "It settled peace with Castile in Gascony."
+  },
+  {
+   "anio": 1308,
+   "personas": [
+    "EDUARDO2ING",
+    "ISABFRAING"
+   ],
+   "texto": "Dio a Eduardo III su reclamación al trono francés.",
+   "text": "It gave Edward III his claim to the French throne."
+  },
+  {
+   "anio": 1359,
+   "personas": [
+    "JUANGASTE",
+    "BLANLANCASTER"
+   ],
+   "texto": "Blanca llevó a Juan de Gante la gran herencia de Lancaster.",
+   "text": "Blanche brought John of Gaunt the great Lancaster inheritance."
+  },
+  {
+   "anio": 1486,
+   "personas": [
+    "ISABELYORK",
+    "ENRIQ7ING"
+   ],
+   "texto": "Unió las dos ramas rivales en la dinastía Tudor.",
+   "text": "It joined the two rival branches in the Tudor dynasty."
+  }
+ ],
+ "maximo": 1422,
+ "cortes": [
+  1140,
+  1160,
+  1180,
+  1195,
+  1201,
+  1210,
+  1230,
+  1259,
+  1280,
+  1310,
+  1340,
+  1361,
+  1375,
+  1390,
+  1410,
+  1422,
+  1423,
+  1440,
+  1455,
+  1465,
+  1484
+ ],
+ "cronologia": [
+  {
+   "anio": 1154,
+   "texto": "Enrique II es coronado rey de Inglaterra.",
+   "text": "Henry II is crowned king of England."
+  },
+  {
+   "anio": 1170,
+   "texto": "Asesinato de Tomás Becket.",
+   "text": "Murder of Thomas Becket."
+  },
+  {
+   "anio": 1204,
+   "texto": "Juan I pierde Normandía.",
+   "text": "John loses Normandy."
+  },
+  {
+   "anio": 1215,
+   "texto": "El rey acepta la Carta Magna.",
+   "text": "The king accepts Magna Carta."
+  },
+  {
+   "anio": 1283,
+   "texto": "Eduardo I completa la conquista de Gales.",
+   "text": "Edward I completes the conquest of Wales."
+  },
+  {
+   "anio": 1314,
+   "texto": "Derrota de Bannockburn.",
+   "text": "Defeat at Bannockburn."
+  },
+  {
+   "anio": 1346,
+   "texto": "Eduardo III vence a los franceses en Crécy.",
+   "text": "Edward III defeats the French at Crécy."
+  },
+  {
+   "anio": 1381,
+   "texto": "Revuelta de los campesinos.",
+   "text": "The Peasants' Revolt."
+  },
+  {
+   "anio": 1399,
+   "texto": "Enrique IV depone a Ricardo II.",
+   "text": "Henry IV deposes Richard II."
+  },
+  {
+   "anio": 1415,
+   "texto": "Victoria de Azincourt.",
+   "text": "Victory at Agincourt."
+  },
+  {
+   "anio": 1461,
+   "texto": "Eduardo IV lleva a los York al trono.",
+   "text": "Edward IV takes the house of York to the throne."
+  },
+  {
+   "anio": 1485,
+   "texto": "Ricardo III muere en Bosworth.",
+   "text": "Richard III dies at Bosworth."
+  }
+ ],
+ "conEnlace": [
+  "HENRY2ING",
+  "JUANSINTIERRA",
+  "ELEANORAQUIT",
+  "EDUARDO3ING",
+  "ENRIQ5ING",
+  "ISABFRAING",
+  "EDWARDWARWICK",
+  "SALADIN",
+  "MATILDEEMPERATRIZ"
+ ]
+}

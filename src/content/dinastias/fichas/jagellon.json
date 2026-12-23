@@ -3,6 +3,53 @@
  "linaje": [
   "Jagellón"
  ],
+ "fundador": {
+  "id": "LADI2",
+  "texto": "Gran duque de Lituania, hijo de Algirdas. Al casarse con la reina Eduviges se bautizó y reinó en Polonia cuarenta y ocho años.",
+  "text": "Grand duke of Lithuania, a son of Algirdas. On marrying Queen Jadwiga he was baptised, and he reigned in Poland for forty-eight years."
+ },
+ "capitulos": [
+  {
+   "id": "union",
+   "periodo": "1377–1434",
+   "titulo": "De Vilna a Cracovia",
+   "title": "From Vilnius to Kraków",
+   "texto": "Jogaila era hijo de Algirdas y nieto de Gediminas, y gobernaba el último gran Estado pagano de Europa. En la unión de Krewo de 1385 prometió bautizarse y unir sus tierras a Polonia. Al año siguiente se casó con Eduviges de Polonia y fue coronado como Ladislao II de Polonia. Cedió el gobierno de Lituania a su primo Vitautas. Los dos juntos derrotaron a la Orden Teutónica en Grunwald en 1410. Los hijos que aseguraron la dinastía nacieron de su cuarto matrimonio.",
+   "text": "Jogaila was a son of Algirdas and a grandson of Gediminas, and he governed the last great pagan state in Europe. In the union of Krewo of 1385 he promised to be baptised and to join his lands to Poland. The next year he married Jadwiga of Poland and was crowned as Władysław II of Poland. He gave the government of Lithuania to his cousin Vytautas. Together they defeated the Teutonic Order at Grunwald in 1410. The sons who secured the dynasty were born of his fourth marriage."
+  },
+  {
+   "id": "casimiro",
+   "periodo": "1434–1492",
+   "titulo": "Varna y la salida al mar",
+   "title": "Varna and access to the sea",
+   "texto": "Ladislao III de Polonia aceptó también la corona de Hungría y murió en 1444 en Varna, luchando contra los otomanos. Su hermano Casimiro IV de Polonia era ya gran duque de Lituania y tardó casi tres años en aceptar el trono polaco. Venció a la Orden Teutónica en la guerra de los Trece Años. La paz de Toruń de 1466 le dio Gdansk y la Prusia Real, y dejó el resto de Prusia como feudo de Polonia. De su boda con Isabel de Habsburgo nacieron trece hijos.",
+   "text": "Władysław III of Poland also accepted the crown of Hungary and died at Varna in 1444, fighting the Ottomans. His brother Casimir IV of Poland was already grand duke of Lithuania and took almost three years to accept the Polish throne. He defeated the Teutonic Order in the Thirteen Years' War. The peace of Toruń of 1466 gave him Gdańsk and Royal Prussia, and left the rest of Prussia as a fief of Poland. Thirteen children were born of his wedding to Elizabeth of Habsburg."
+  },
+  {
+   "id": "cuatro-coronas",
+   "periodo": "1471–1526",
+   "titulo": "Cuatro coronas",
+   "title": "Four crowns",
+   "texto": "El hijo mayor, Vladislao II de Bohemia, fue elegido rey en Praga en 1471 y en Hungría en 1490. Sus hermanos Juan I Alberto y Alejandro I de Polonia reinaron en Cracovia. Hacia 1500 la familia gobernaba desde el Báltico hasta el Adriático y las puertas del mar Negro, aunque cada reino conservó sus leyes y sus asambleas. En 1515 Vladislao y Segismundo I Jagellón acordaron en Viena una doble boda con los Habsburgo. Luis II de Hungría murió en Mohács en 1526 y sus dos coronas pasaron a su cuñado Fernando de Austria.",
+   "text": "The eldest son, Vladislaus II of Bohemia, was elected king at Prague in 1471 and in Hungary in 1490. His brothers John I Albert and Alexander I of Poland reigned in Kraków. Around 1500 the family governed from the Baltic to the Adriatic and the approaches to the Black Sea, although each kingdom kept its own laws and assemblies. In 1515 Vladislaus and Sigismund I Jagiellon agreed a double wedding with the Habsburgs in Vienna. Louis II of Hungary died at Mohács in 1526 and his two crowns passed to his brother-in-law Ferdinand of Austria."
+  },
+  {
+   "id": "siglo-oro",
+   "periodo": "1506–1572",
+   "titulo": "El Siglo de Oro polaco",
+   "title": "Poland's Golden Age",
+   "texto": "Segismundo I Jagellón se casó con Bona Sforza, y con ella llegaron a Cracovia artistas italianos. En 1525 recibió el homenaje de Alberto de Prusia, que había convertido el Estado de la Orden en un ducado luterano. Su hijo Segismundo II Augusto evitó las guerras de religión y sumó Livonia a sus dominios. No tuvo hijos. Por eso impulsó la Unión de Lublin de 1569, que fundió Polonia y Lituania en una sola república con un rey elegido en común.",
+   "text": "Sigismund I Jagiellon married Bona Sforza, and Italian artists came to Kraków with her. In 1525 he received the homage of Albert of Prussia, who had turned the state of the Order into a Lutheran duchy. His son Sigismund II Augustus avoided wars of religion and added Livonia to his dominions. He had no children. For that reason he promoted the Union of Lublin of 1569, which merged Poland and Lithuania into one commonwealth with a king elected in common."
+  },
+  {
+   "id": "legado",
+   "periodo": "1572–1596",
+   "titulo": "La herencia por línea femenina",
+   "title": "The inheritance in the female line",
+   "texto": "Segismundo II murió en 1572 y los reyes de Polonia fueron desde entonces elegidos por la nobleza. Los electores siguieron buscando la sangre de la antigua dinastía. Ana Jagellón fue elegida reina junto a su marido, Esteban Báthory. El siguiente rey, Segismundo III, era hijo de Catalina Jagellón y de Juan III de Suecia. Con él empezó la rama polaca de los Vasa. Ana murió en 1596 y fue la última persona de la familia.",
+   "text": "Sigismund II died in 1572 and from then on the kings of Poland were elected by the nobility. The electors kept looking for the blood of the old dynasty. Anna Jagiellon was elected queen together with her husband, Stephen Báthory. The next king, Sigismund III, was the son of Catherine Jagiellon and John III of Sweden. The Polish branch of the Vasas began with him. Anna died in 1596 and was the last person of the family."
+  }
+ ],
  "ramas": [
   {
    "id": "polonia",
@@ -30,6 +77,129 @@
    "text": "Vladislaus, eldest son of Casimir IV, was king of Bohemia in 1471 and of Hungary in 1490. His son Louis II died at Mohács in 1526."
   }
  ],
+ "matrimonios": [
+  {
+   "anio": 1386,
+   "personas": [
+    "LADI2",
+    "EDUV1"
+   ],
+   "texto": "Llevó a los grandes duques de Lituania al trono de Polonia.",
+   "text": "It brought the grand dukes of Lithuania to the throne of Poland."
+  },
+  {
+   "anio": 1454,
+   "personas": [
+    "CASI4",
+    "ISABELHAB"
+   ],
+   "texto": "Isabel era hija de Alberto II. De ella venían los derechos de sus hijos en Bohemia y Hungría.",
+   "text": "Elizabeth was a daughter of Albert II. Her sons' rights in Bohemia and Hungary came from her."
+  },
+  {
+   "anio": 1518,
+   "personas": [
+    "SEGIS1JAG",
+    "BONASFORZA"
+   ],
+   "texto": "Bona llevó a Polonia el arte y la administración de Italia.",
+   "text": "Bona brought Italian art and administration to Poland."
+  },
+  {
+   "anio": 1521,
+   "personas": [
+    "ANABOHUN",
+    "FERN1EMP"
+   ],
+   "texto": "Dio a los Habsburgo la herencia de Bohemia y Hungría en 1526.",
+   "text": "It gave the Habsburgs the inheritance of Bohemia and Hungary in 1526."
+  },
+  {
+   "anio": 1562,
+   "personas": [
+    "CATALINAJAG",
+    "JUAN3SUECIA"
+   ],
+   "texto": "Su hijo reinó en Polonia y en Suecia.",
+   "text": "Their son reigned in Poland and in Sweden."
+  }
+ ],
  "maximo": 1490,
- "cortes": [1390, 1410, 1430, 1442, 1460, 1480, 1490, 1495, 1503, 1515, 1525, 1540, 1560, 1571]
+ "cortes": [
+  1390,
+  1410,
+  1430,
+  1442,
+  1460,
+  1480,
+  1490,
+  1495,
+  1503,
+  1515,
+  1525,
+  1540,
+  1560,
+  1571
+ ],
+ "cronologia": [
+  {
+   "anio": 1386,
+   "texto": "Bautismo, boda y coronación de Ladislao II en Cracovia.",
+   "text": "Baptism, wedding and coronation of Władysław II in Kraków."
+  },
+  {
+   "anio": 1410,
+   "texto": "Polacos y lituanos vencen a la Orden Teutónica en Grunwald.",
+   "text": "Poles and Lithuanians defeat the Teutonic Order at Grunwald."
+  },
+  {
+   "anio": 1444,
+   "texto": "Ladislao III muere en la batalla de Varna.",
+   "text": "Władysław III dies at the battle of Varna."
+  },
+  {
+   "anio": 1466,
+   "texto": "La paz de Toruń da a Polonia la salida al Báltico.",
+   "text": "The peace of Toruń gives Poland access to the Baltic."
+  },
+  {
+   "anio": 1471,
+   "texto": "Vladislao II es elegido rey de Bohemia.",
+   "text": "Vladislaus II is elected king of Bohemia."
+  },
+  {
+   "anio": 1490,
+   "texto": "Vladislao II obtiene también Hungría.",
+   "text": "Vladislaus II also obtains Hungary."
+  },
+  {
+   "anio": 1515,
+   "texto": "El congreso de Viena acuerda la doble boda con los Habsburgo.",
+   "text": "The congress of Vienna agrees the double wedding with the Habsburgs."
+  },
+  {
+   "anio": 1526,
+   "texto": "Luis II muere en Mohács.",
+   "text": "Louis II dies at Mohács."
+  },
+  {
+   "anio": 1569,
+   "texto": "La Unión de Lublin crea la República de las Dos Naciones.",
+   "text": "The Union of Lublin creates the Polish–Lithuanian Commonwealth."
+  },
+  {
+   "anio": 1572,
+   "texto": "Muere Segismundo II, último rey por línea masculina.",
+   "text": "Sigismund II, the last king in the male line, dies."
+  }
+ ],
+ "conEnlace": [
+  "ALGIRDASLIT",
+  "GEDIMINASLIT",
+  "VYTAUTASLIT",
+  "EDUV1",
+  "SEGIS3VASA",
+  "JUAN3SUECIA",
+  "ALBERTPRUSSIA"
+ ]
 }
