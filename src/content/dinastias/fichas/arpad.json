@@ -1,0 +1,190 @@
+{
+ "casa": "Árpád",
+ "linaje": [
+  "Árpád"
+ ],
+ "fundador": {
+  "id": "BELA3HUN",
+  "texto": "La casa desciende de Árpád, jefe de los magiares que llegaron a la llanura hacia 895. Bela III, educado en Constantinopla, es el primer rey que recoge el Atlas.",
+  "text": "The house descends from Árpád, chief of the Magyars who reached the plain around 895. Béla III, brought up in Constantinople, is the first king recorded in the Atlas."
+ },
+ "capitulos": [
+  {
+   "id": "origen",
+   "periodo": "895–1038",
+   "titulo": "De jefes nómadas a reyes cristianos",
+   "title": "From nomad chiefs to Christian kings",
+   "texto": "Los magiares cruzaron los Cárpatos hacia 895, guiados por Árpád según las crónicas. Durante medio siglo sus jinetes saquearon Alemania, Italia y Francia, hasta la derrota que les infligió Otón I cerca de Augsburgo en 955. Los descendientes de Árpád se asentaron y buscaron la paz con sus vecinos. Esteban, casado con una princesa bávara, recibió la corona hacia el año 1000. Organizó obispados y condados y fue declarado santo en 1083. Sus sucesores se llamaron la familia de los reyes santos.",
+   "text": "The Magyars crossed the Carpathians around 895, led by Árpád according to the chronicles. For half a century their horsemen raided Germany, Italy and France, until Otto I defeated them near Augsburg in 955. Árpád's descendants settled down and sought peace with their neighbours. Stephen, married to a Bavarian princess, received the crown around the year 1000. He organised bishoprics and counties and was declared a saint in 1083. His successors were called the family of the holy kings."
+  },
+  {
+   "id": "bela",
+   "periodo": "1038–1196",
+   "titulo": "Croacia y la sombra de Bizancio",
+   "title": "Croatia and the shadow of Byzantium",
+   "texto": "El reino sobrevivió a las guerras entre hermanos y a la presión de los emperadores alemanes. San Ladislao afianzó las leyes y Colomán fue coronado rey de Croacia en 1102. Las dos coronas siguieron unidas hasta 1918. En el siglo XII el emperador Manuel I intervino en las sucesiones húngaras y llevó a su corte a un príncipe. Fue Bela III de Hungría, que durante unos años pareció destinado a heredar Bizancio. Volvió como rey en 1172 y dio a la administración el uso de la escritura.",
+   "text": "The kingdom survived the wars between brothers and the pressure of the German emperors. Saint Ladislaus strengthened the laws and Coloman was crowned king of Croatia in 1102. The two crowns stayed united until 1918. In the 12th century the emperor Manuel I intervened in the Hungarian successions and took a prince to his court. He was Béla III of Hungary, who for some years seemed destined to inherit Byzantium. He returned as king in 1172 and brought the use of writing into the administration."
+  },
+  {
+   "id": "bula",
+   "periodo": "1196–1235",
+   "titulo": "La Bula de Oro",
+   "title": "The Golden Bull",
+   "texto": "Emerico de Hungría tuvo que defenderse de su hermano menor, que llegó al trono tras la muerte del niño Ladislao III de Hungría. Andrés II de Hungría regaló castillos y condados enteros a sus partidarios. Su mujer Gertrudis fue asesinada en 1213. En 1217 viajó a Tierra Santa y volvió cargado de deudas. Los nobles menores le arrancaron en 1222 la Bula de Oro, que garantizaba sus libertades y el derecho a resistir al rey. Su hija Isabel de Hungría, viuda en Turingia, dedicó su vida a los pobres y fue declarada santa.",
+   "text": "Emeric of Hungary had to defend himself from his younger brother, who reached the throne after the death of the boy Ladislaus III of Hungary. Andrew II of Hungary gave away castles and whole counties to his supporters. His wife Gertrude was murdered in 1213. In 1217 he travelled to the Holy Land and came back loaded with debts. In 1222 the lesser nobles wrested from him the Golden Bull, which guaranteed their liberties and the right to resist the king. His daughter Elizabeth of Hungary, a widow in Thuringia, devoted her life to the poor and was declared a saint."
+  },
+  {
+   "id": "mongoles",
+   "periodo": "1235–1270",
+   "titulo": "La invasión mongola",
+   "title": "The Mongol invasion",
+   "texto": "Bela IV de Hungría intentó recuperar las tierras que su padre había repartido. En abril de 1241 los mongoles aplastaron a su ejército en Muhi y el rey huyó hasta una isla del Adriático. Los invasores devastaron el país un año entero y se marcharon. Bela cambió entonces de política: animó a los señores a construir castillos de piedra, llamó a colonos y fundó la ciudad de Buda. Asentó a los cumanos en la llanura. En sus últimos años luchó contra su propio hijo, el futuro Esteban V de Hungría.",
+   "text": "Béla IV of Hungary tried to recover the lands his father had given away. In April 1241 the Mongols crushed his army at Muhi and the king fled to an island in the Adriatic. The invaders laid the country waste for a whole year and left. Béla then changed his policy: he encouraged the lords to build stone castles, called in settlers and founded the town of Buda. He settled the Cumans on the plain. In his last years he fought against his own son, the future Stephen V of Hungary."
+  },
+  {
+   "id": "final",
+   "periodo": "1270–1301",
+   "titulo": "Los últimos Árpád",
+   "title": "The last Árpáds",
+   "texto": "Ladislao IV de Hungría heredó con diez años. Su madre era cumana y él prefirió vivir entre ese pueblo, lo que le costó la excomunión y su apodo, el Cumano. En 1278 ayudó a Rodolfo de Habsburgo a vencer a Otakar II de Bohemia. Murió asesinado en 1290. Andrés III de Hungría, nacido en Venecia y nieto de Andrés II, gobernó un reino que los grandes señores se habían repartido. Al morir en 1301 se extinguió la línea masculina, y varios descendientes por línea femenina lucharon por la corona.",
+   "text": "Ladislaus IV of Hungary inherited at the age of ten. His mother was a Cuman and he preferred to live among that people, which cost him excommunication and earned him his nickname, the Cuman. In 1278 he helped Rudolf of Habsburg to defeat Ottokar II of Bohemia. He was murdered in 1290. Andrew III of Hungary, born in Venice and a grandson of Andrew II, governed a kingdom that the great lords had divided among themselves. When he died in 1301 the male line ended, and several descendants in the female line fought for the crown."
+  }
+ ],
+ "ramas": [
+  {
+   "id": "reyes",
+   "nombre": "Reyes de Hungría",
+   "name": "Kings of Hungary",
+   "desde": 1172,
+   "hasta": 1290,
+   "raices": [
+    "BELA3HUN"
+   ],
+   "texto": "De Bela III a Ladislao IV, reyes de Hungría y de Croacia.",
+   "text": "From Béla III to Ladislaus IV, kings of Hungary and Croatia."
+  },
+  {
+   "id": "andres3",
+   "nombre": "La rama de Venecia",
+   "name": "The Venetian branch",
+   "desde": 1236,
+   "hasta": 1301,
+   "raices": [
+    "ESTEBP"
+   ],
+   "de": "reyes",
+   "texto": "Esteban, hijo póstumo de Andrés II, creció lejos del reino porque sus hermanos no lo reconocieron. Su hijo fue Andrés III, el último rey.",
+   "text": "Stephen, Andrew II's posthumous son, grew up away from the kingdom because his brothers did not recognise him. His son was Andrew III, the last king."
+  }
+ ],
+ "matrimonios": [
+  {
+   "anio": 1198,
+   "personas": [
+    "CONSTANZAARAGHUN",
+    "EMERICOHUN"
+   ],
+   "texto": "Unió Hungría con Aragón. Viuda, Constanza se casó con el futuro emperador Federico II.",
+   "text": "It joined Hungary to Aragon. As a widow, Constance married the future emperor Frederick II."
+  },
+  {
+   "anio": 1235,
+   "personas": [
+    "VIOLHUN",
+    "JAIME1AR"
+   ],
+   "texto": "Violante fue consejera de Jaime I en la conquista de Valencia.",
+   "text": "Yolanda advised James I during the conquest of Valencia."
+  },
+  {
+   "anio": 1239,
+   "personas": [
+    "KINGAHUN",
+    "BOLESLAO5CRAC"
+   ],
+   "texto": "Llevó a Polonia a una reina venerada después como santa.",
+   "text": "It took to Poland a queen later venerated as a saint."
+  },
+  {
+   "anio": 1270,
+   "personas": [
+    "MARIAHUNNAP",
+    "CARLOS2NAP"
+   ],
+   "texto": "Por esta boda reclamaron los Anjou el trono en 1301.",
+   "text": "Through this wedding the Angevins claimed the throne in 1301."
+  }
+ ],
+ "maximo": 1200,
+ "cortes": [
+  1175,
+  1198,
+  1200,
+  1204,
+  1215,
+  1230,
+  1240,
+  1255,
+  1268,
+  1271,
+  1280,
+  1295,
+  1300
+ ],
+ "cronologia": [
+  {
+   "anio": 895,
+   "texto": "Los magiares cruzan los Cárpatos.",
+   "text": "The Magyars cross the Carpathians."
+  },
+  {
+   "anio": 1000,
+   "texto": "Esteban recibe la corona real.",
+   "text": "Stephen receives the royal crown."
+  },
+  {
+   "anio": 1102,
+   "texto": "Colomán es coronado rey de Croacia.",
+   "text": "Coloman is crowned king of Croatia."
+  },
+  {
+   "anio": 1172,
+   "texto": "Bela III vuelve de Constantinopla para reinar.",
+   "text": "Béla III returns from Constantinople to reign."
+  },
+  {
+   "anio": 1222,
+   "texto": "Andrés II concede la Bula de Oro.",
+   "text": "Andrew II grants the Golden Bull."
+  },
+  {
+   "anio": 1241,
+   "texto": "Derrota de Muhi ante los mongoles.",
+   "text": "Defeat by the Mongols at Muhi."
+  },
+  {
+   "anio": 1278,
+   "texto": "Hungría ayuda a Rodolfo de Habsburgo en Marchfeld.",
+   "text": "Hungary helps Rudolf of Habsburg at Marchfeld."
+  },
+  {
+   "anio": 1290,
+   "texto": "Ladislao IV muere asesinado.",
+   "text": "Ladislaus IV is murdered."
+  },
+  {
+   "anio": 1301,
+   "texto": "Muere Andrés III, último Árpád.",
+   "text": "Andrew III, the last Árpád, dies."
+  }
+ ],
+ "conEnlace": [
+  "ROD1HAB",
+  "OTAK2",
+  "ISABELHUNSANTA",
+  "ANDRES2HUN",
+  "BELA4",
+  "LADI4",
+  "BELA3HUN"
+ ]
+}

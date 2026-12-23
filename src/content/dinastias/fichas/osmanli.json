@@ -1,0 +1,205 @@
+{
+ "casa": "Osmanlí",
+ "linaje": [
+  "Osmanlí"
+ ],
+ "fundador": {
+  "id": "OSMAN1OSM",
+  "texto": "Jefe turco de la frontera bizantina de Anatolia hacia 1300. La dinastía y el imperio llevan su nombre.",
+  "text": "A Turkish chief on the Byzantine frontier of Anatolia around 1300. The dynasty and the empire bear his name."
+ },
+ "capitulos": [
+  {
+   "id": "beyes",
+   "periodo": "1299–1402",
+   "titulo": "De la frontera a los Balcanes",
+   "title": "From the frontier to the Balkans",
+   "texto": "Osman I dirigía un pequeño grupo de guerreros en la frontera con Bizancio. Su hijo Orhan tomó Bursa en 1326 y la hizo su capital. Las tropas otomanas entraron en Europa durante una guerra civil bizantina y se quedaron en Galípoli desde 1354. Murad I conquistó gran parte de Tracia y murió en la batalla de Kosovo en 1389. Bayezid I, llamado el Rayo, derrotó a los cruzados en Nicópolis en 1396. Seis años después Tamerlán lo venció y lo capturó cerca de Ankara.",
+   "text": "Osman I led a small group of warriors on the frontier with Byzantium. His son Orhan took Bursa in 1326 and made it his capital. Ottoman troops entered Europe during a Byzantine civil war and stayed at Gallipoli from 1354. Murad I conquered much of Thrace and died at the battle of Kosovo in 1389. Bayezid I, called the Thunderbolt, defeated the crusaders at Nicopolis in 1396. Six years later Tamerlane defeated and captured him near Ankara."
+  },
+  {
+   "id": "conquista",
+   "periodo": "1402–1512",
+   "titulo": "De la guerra civil a Constantinopla",
+   "title": "From civil war to Constantinople",
+   "texto": "Los hijos de Bayezid lucharon once años por la herencia, hasta que Mehmed I los eliminó a todos en 1413. Murad II venció en Varna a un ejército húngaro y polaco en 1444. Su hijo Mehmed II entró en Constantinopla el 29 de mayo de 1453, después de siete semanas de asedio, y puso fin al Imperio bizantino. La repobló con gentes de todas las religiones y la convirtió en su capital. Conquistó también Serbia, la Morea, Trebisonda y Bosnia. Bayezid II acogió a judíos expulsados de España en 1492.",
+   "text": "Bayezid's sons fought for eleven years over the inheritance, until Mehmed I had eliminated them all in 1413. Murad II defeated a Hungarian and Polish army at Varna in 1444. His son Mehmed II entered Constantinople on 29 May 1453, after a siege of seven weeks, and put an end to the Byzantine Empire. He repopulated it with people of every religion and made it his capital. He also conquered Serbia, the Morea, Trebizond and Bosnia. Bayezid II took in Jews expelled from Spain in 1492."
+  },
+  {
+   "id": "soliman",
+   "periodo": "1512–1566",
+   "titulo": "Selim y Solimán",
+   "title": "Selim and Suleiman",
+   "texto": "Selim I obligó a abdicar a su padre. En ocho años venció a los persas en Chaldirán y conquistó Siria y Egipto. Desde entonces los sultanes protegieron las ciudades santas de La Meca y Medina. Su hijo Solimán I tomó Belgrado en 1521 y Rodas en 1522. En 1526 derrotó en Mohács al rey de Hungría, que murió en la huida, y en 1529 sitió Viena sin éxito. Los turcos lo recuerdan como el Legislador por sus leyes. Hizo matar a dos de sus hijos por miedo a una rebelión y murió en campaña en Hungría.",
+   "text": "Selim I forced his father to abdicate. In eight years he defeated the Persians at Chaldiran and conquered Syria and Egypt. From then on the sultans protected the holy cities of Mecca and Medina. His son Suleiman I took Belgrade in 1521 and Rhodes in 1522. In 1526 he defeated the king of Hungary at Mohács, who died in the flight, and in 1529 he besieged Vienna without success. The Turks remember him as the Lawgiver for his laws. He had two of his sons killed for fear of a rebellion and died on campaign in Hungary."
+  },
+  {
+   "id": "palacio",
+   "periodo": "1566–1656",
+   "titulo": "El palacio y la sucesión",
+   "title": "The palace and the succession",
+   "texto": "Selim II y sus sucesores dejaron la guerra a los visires. La flota cristiana venció en Lepanto en 1571, el mismo año en que los otomanos completaron la conquista de Chipre. La costumbre permitía al nuevo sultán matar a sus hermanos, y Mehmed III mandó estrangular a diecinueve en 1595. Ahmed I dejó vivir al suyo. Desde 1617 heredó con frecuencia el varón de más edad, y los príncipes crecieron encerrados en palacio. Osmán II fue asesinado en 1622 por sus tropas. Murad IV recuperó Bagdad en 1638.",
+   "text": "Selim II and his successors left war to the viziers. The Christian fleet won at Lepanto in 1571, the same year in which the Ottomans completed the conquest of Cyprus. Custom allowed a new sultan to kill his brothers, and Mehmed III had nineteen strangled in 1595. Ahmed I let his brother live. From 1617 the oldest male often inherited, and the princes grew up confined to the palace. Osman II was murdered in 1622 by his troops. Murad IV recovered Baghdad in 1638."
+  },
+  {
+   "id": "retirada",
+   "periodo": "1656–1789",
+   "titulo": "De Viena a Crimea",
+   "title": "From Vienna to the Crimea",
+   "texto": "Con Mehmed IV gobernaron grandes visires de la familia Köprülü, que terminaron la conquista de Creta. En 1683 el ejército otomano volvió a sitiar Viena y fue derrotado por las tropas del emperador y del rey de Polonia. La paz de Karlowitz, en 1699, entregó casi toda Hungría a los Habsburgo. El reinado de Ahmed III se recuerda por sus jardines y sus tulipanes, y acabó con una revuelta en 1730. Tras otra guerra perdida, el tratado de 1774 separó Crimea del Imperio, y Rusia se la anexionó en 1783.",
+   "text": "Under Mehmed IV grand viziers of the Köprülü family governed, and they completed the conquest of Crete. In 1683 the Ottoman army besieged Vienna again and was defeated by the troops of the emperor and the king of Poland. The peace of Karlowitz in 1699 handed almost all of Hungary to the Habsburgs. The reign of Ahmed III is remembered for its gardens and tulips, and it ended with a revolt in 1730. After another lost war the treaty of 1774 separated the Crimea from the Empire, and Russia annexed it in 1783."
+  },
+  {
+   "id": "reformas",
+   "periodo": "1789–1922",
+   "titulo": "Reformas y final",
+   "title": "Reforms and end",
+   "texto": "Selim III creó un ejército a la europea, y los jenízaros lo derrocaron en 1807. Mahmud II esperó casi veinte años para vengarse. En 1826 bombardeó los cuarteles de los jenízaros y disolvió el cuerpo. No pudo impedir la independencia de Grecia ni que Egipto se gobernara por su cuenta. Sus hijos continuaron las reformas con leyes comunes para musulmanes, cristianos y judíos. La Gran Asamblea de Turquía abolió el sultanato en 1922. La dinastía había reinado más de seis siglos en línea masculina.",
+   "text": "Selim III created an army on the European model, and the janissaries overthrew him in 1807. Mahmud II waited almost twenty years to take revenge. In 1826 he bombarded the janissary barracks and dissolved the corps. He could not prevent the independence of Greece or stop Egypt from governing itself. His sons continued the reforms with common laws for Muslims, Christians and Jews. The Grand National Assembly of Turkey abolished the sultanate in 1922. The dynasty had reigned for more than six centuries in the male line."
+  }
+ ],
+ "ramas": [
+  {
+   "id": "beyes",
+   "nombre": "Primeros soberanos",
+   "name": "First rulers",
+   "desde": 1299,
+   "hasta": 1402,
+   "raices": [
+    "OSMAN1OSM",
+    "NILUFEROSM",
+    "GULCICEKOSM"
+   ],
+   "texto": "De Osman I a Bayezid I, primero jefes de frontera y después sultanes.",
+   "text": "From Osman I to Bayezid I, first frontier chiefs and then sultans."
+  },
+  {
+   "id": "conquistadores",
+   "nombre": "Sultanes de Mehmed I a Mehmed III",
+   "name": "Sultans from Mehmed I to Mehmed III",
+   "desde": 1413,
+   "hasta": 1603,
+   "raices": [
+    "MEHMED1OSM",
+    "HUMAHATUNOSM"
+   ],
+   "de": "beyes",
+   "texto": "Siete generaciones en las que siempre heredó un hijo del sultán anterior.",
+   "text": "Seven generations in which a son of the previous sultan always inherited."
+  },
+  {
+   "id": "ahmed",
+   "nombre": "Descendientes de Ahmed I",
+   "name": "Descendants of Ahmed I",
+   "desde": 1603,
+   "hasta": 1922,
+   "raices": [
+    "AHMED1OSM",
+    "MUSTAFA1OSM",
+    "OSMAN2OSM",
+    "MURAD4OSM",
+    "SULEIMAN2OSM",
+    "AHMED2OSM",
+    "MUSTAFA2OSM",
+    "AHMED3OSM",
+    "MAHMUD1OSM",
+    "OSMAN3OSM",
+    "MUSTAFA3OSM",
+    "ABDULHAMID1OSM",
+    "SELIM3OSM"
+   ],
+   "de": "conquistadores",
+   "texto": "Ahmed I, su hermano Mustafá y todos los sultanes posteriores. Con frecuencia heredó un hermano, un tío o un primo.",
+   "text": "Ahmed I, his brother Mustafa and all later sultans. A brother, an uncle or a cousin often inherited."
+  }
+ ],
+ "matrimonios": [],
+ "maximo": 1672,
+ "cortes": [
+  1300,
+  1330,
+  1360,
+  1389,
+  1400,
+  1440,
+  1470,
+  1500,
+  1519,
+  1560,
+  1600,
+  1640,
+  1672,
+  1680,
+  1700,
+  1740,
+  1785,
+  1812
+ ],
+ "cronologia": [
+  {
+   "anio": 1326,
+   "texto": "Orhan toma Bursa y la hace su capital.",
+   "text": "Orhan takes Bursa and makes it his capital."
+  },
+  {
+   "anio": 1354,
+   "texto": "Los otomanos se instalan en Galípoli.",
+   "text": "The Ottomans settle at Gallipoli."
+  },
+  {
+   "anio": 1389,
+   "texto": "Batalla de Kosovo y muerte de Murad I.",
+   "text": "Battle of Kosovo and death of Murad I."
+  },
+  {
+   "anio": 1402,
+   "texto": "Tamerlán captura a Bayezid I.",
+   "text": "Tamerlane captures Bayezid I."
+  },
+  {
+   "anio": 1453,
+   "texto": "Conquista de Constantinopla.",
+   "text": "Conquest of Constantinople."
+  },
+  {
+   "anio": 1517,
+   "texto": "Selim I conquista Egipto.",
+   "text": "Selim I conquers Egypt."
+  },
+  {
+   "anio": 1526,
+   "texto": "Solimán derrota a los húngaros en Mohács.",
+   "text": "Suleiman defeats the Hungarians at Mohács."
+  },
+  {
+   "anio": 1571,
+   "texto": "Conquista de Chipre y derrota de Lepanto.",
+   "text": "Conquest of Cyprus and defeat at Lepanto."
+  },
+  {
+   "anio": 1683,
+   "texto": "Fracasa el segundo sitio de Viena.",
+   "text": "The second siege of Vienna fails."
+  },
+  {
+   "anio": 1699,
+   "texto": "La paz de Karlowitz entrega Hungría a los Habsburgo.",
+   "text": "The peace of Karlowitz hands Hungary to the Habsburgs."
+  },
+  {
+   "anio": 1774,
+   "texto": "Tratado de Küçük Kaynarca.",
+   "text": "Treaty of Küçük Kaynarca."
+  },
+  {
+   "anio": 1826,
+   "texto": "Mahmud II disuelve a los jenízaros.",
+   "text": "Mahmud II dissolves the janissaries."
+  },
+  {
+   "anio": 1922,
+   "texto": "Abolición del sultanato.",
+   "text": "Abolition of the sultanate."
+  }
+ ]
+}

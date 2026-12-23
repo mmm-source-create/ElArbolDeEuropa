@@ -5,6 +5,7 @@ import SILESIAN_DUCHIES from '../../data/silesianDuchies.json' with {type:'json'
 import {HOUSES_830_EN} from '../../content/dinastias/houses830.js';
 import {HOUSES_V13_EN} from '../../content/dinastias/housesV13.js';
 import {HOUSES_860_EN} from '../../content/dinastias/houses860.js';
+import {CASAS_BREVES_EN} from '../../content/dinastias/casasBreves.js';
 import {COLLEONI_HISTORY_EN, MARTINENGO_HISTORY_EN} from '../../content/dinastias/colleoni.js';
 import {ALDOBRANDINI_HISTORY_EN} from '../../content/dinastias/aldobrandini.js';
 import {AVIGNON_642_EN} from '../../content/territorios/avignon642.js';
@@ -51,7 +52,8 @@ export const ENGLISH_DYNASTIES=([SAMBORIDE_HISTORY_EN,TORE_HISTORY_EN,...HOUSES_
   'anjou-hungria-jagellon':{etiqueta:'Marriage alliance',periodo:'1386',texto:'Jadwiga, Louis I’s daughter and queen of Poland from 1384, married Jogaila in 1386. His baptism and coronation as Władysław II began the dynastic union of Poland and Lithuania.'},
   'anjou-hungria-luxemburgo':{etiqueta:'Marriage alliance',periodo:'1385',texto:'Mary, Queen of Hungary, married Sigismund of Luxembourg in 1385. After Mary’s imprisonment and her mother’s murder, Sigismund secured her release and was crowned king in 1387.'},
  },
-},...V6_DYNASTIES]).filter((entry,index,items)=>items.findIndex(other=>other.es===entry.es)===index).map(reviewDynastyName).map(e=>ENGLISH_SLUGS_618.dynasties[e.es]?{...e,en:ENGLISH_SLUGS_618.dynasties[e.es].en}:e);
+},...V6_DYNASTIES]).filter((entry,index,items)=>items.findIndex(other=>other.es===entry.es)===index).map(reviewDynastyName).map(e=>ENGLISH_SLUGS_618.dynasties[e.es]?{...e,en:ENGLISH_SLUGS_618.dynasties[e.es].en}:e)
+ .map(e=>CASAS_BREVES_EN[e.key]?{...e,...CASAS_BREVES_EN[e.key]}:e);
 export const ENGLISH_TERRITORIES=([{...KAZAKH_KHANATE_EN,translatedSource:{resumen:KAZAKH_KHANATE_EN.summary}},...SILESIAN_DUCHIES.map(d=>({key:d.name,es:slugPublico(d.name),en:slugPublico(d.en),name:d.en,summary:d.noteEn,people:{},notes:{[d.note]:d.noteEn},translatedSource:{resumen:d.noteEn}})),{es:'normandia',en:'normandy',key:'Normandía',name:'Normandy',
  summary:'The recorded Norman governments connect Geoffrey of Anjou with Henry II, Richard I and John of England. This is a selection of the Atlas’s records, rather than a complete list of all Norman dukes. The annual intervals distinguish the Angevin duchy from the French conquest of 1204.',
  people:{

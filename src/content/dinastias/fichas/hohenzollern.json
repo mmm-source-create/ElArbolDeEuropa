@@ -1,0 +1,283 @@
+{
+ "casa": "Hohenzollern",
+ "linaje": [
+  "Hohenzollern"
+ ],
+ "fundador": {
+  "id": "FEDERICO1NUR",
+  "texto": "Conde de Zollern, en Suabia. Se casó con la heredera del burgrave de Núremberg y ejerció ese cargo desde 1192.",
+  "text": "Count of Zollern, in Swabia. He married the heiress of the burgrave of Nuremberg and held that office from 1192."
+ },
+ "capitulos": [
+  {
+   "id": "nuremberg",
+   "periodo": "1192–1415",
+   "titulo": "Burgraves de Núremberg",
+   "title": "Burgraves of Nuremberg",
+   "texto": "El castillo de Hohenzollern, en Suabia, dio nombre a la familia. Federico I de Núremberg fue nombrado guardián del castillo imperial de esa ciudad. Sus descendientes francones compraron Ansbach en 1331 y Kulmbach en 1340. Sirvieron siempre al emperador elegido, que recompensaba bien ese apoyo: Federico III de Núremberg ayudó a llegar al trono a Rodolfo de Habsburgo. Los parientes que quedaron en Suabia, y que no recoge el Atlas, siguieron siendo católicos y señores del castillo familiar.",
+   "text": "The castle of Hohenzollern, in Swabia, gave the family its name. Frederick I of Nuremberg was appointed guardian of the imperial castle in that city. His Franconian descendants bought Ansbach in 1331 and Kulmbach in 1340. They always served the elected emperor, who rewarded that support well: Frederick III of Nuremberg helped Rudolf of Habsburg to reach the throne. The relatives who stayed in Swabia, not recorded in the Atlas, remained Catholics and lords of the family castle."
+  },
+  {
+   "id": "brandeburgo",
+   "periodo": "1415–1525",
+   "titulo": "El electorado de Brandeburgo",
+   "title": "The electorate of Brandenburg",
+   "texto": "El rey Segismundo de Luxemburgo debía dinero y favores a Federico I de Brandeburgo, y en 1415 le entregó la Marca de Brandeburgo con su voto electoral. El nuevo señor redujo a cañonazos los castillos de los nobles rebeldes. Federico II de Brandeburgo sometió Berlín y construyó allí su residencia. Alberto III Aquiles de Brandeburgo ordenó en 1473 que la Marca no se dividiera nunca y pasara al hijo mayor. Las tierras de Franconia quedaron para los hijos menores.",
+   "text": "King Sigismund of Luxembourg owed Frederick I of Brandenburg money and favours, and in 1415 he handed him the March of Brandenburg with its electoral vote. The new lord reduced the castles of the rebel nobles with cannon. Frederick II of Brandenburg subdued Berlin and built his residence there. In 1473 Albert III Achilles of Brandenburg ordered that the March should never be divided and should pass to the eldest son. The lands in Franconia were left to the younger sons."
+  },
+  {
+   "id": "prusia",
+   "periodo": "1525–1640",
+   "titulo": "Prusia y el Rin",
+   "title": "Prussia and the Rhine",
+   "texto": "Alberto de Prusia, de la rama de Ansbach, era gran maestre de la Orden Teutónica. En 1525 se hizo luterano, disolvió el Estado de la Orden y se convirtió en duque vasallo del rey de Polonia. Joaquín II Héctor de Brandeburgo introdujo la Reforma en la Marca en 1539. Juan Segismundo de Brandeburgo se casó con Ana de Prusia, que aportó dos herencias: Cléveris, junto al Rin, desde 1614, y el ducado de Prusia desde 1618. La guerra de los Treinta Años arrasó después sus dominios.",
+   "text": "Albert of Prussia, of the Ansbach branch, was grand master of the Teutonic Order. In 1525 he became a Lutheran, dissolved the state of the Order and became a duke, a vassal of the king of Poland. Joachim II Hector of Brandenburg introduced the Reformation in the March in 1539. John Sigismund of Brandenburg married Anna of Prussia, who brought two inheritances: Cleves, by the Rhine, from 1614, and the duchy of Prussia from 1618. The Thirty Years' War then laid their dominions waste."
+  },
+  {
+   "id": "reino",
+   "periodo": "1640–1740",
+   "titulo": "El Gran Elector y el Rey Sargento",
+   "title": "The Great Elector and the Soldier King",
+   "texto": "Federico Guillermo de Brandeburgo, el Gran Elector, creó un ejército permanente y se libró en 1657 del vasallaje polaco sobre Prusia. En 1685 acogió a miles de hugonotes expulsados de Francia. Su hijo se coronó en Königsberg en 1701 como Federico I de Prusia. Federico Guillermo I de Prusia despreciaba el lujo de su padre. Ahorró, ordenó la administración y dobló el ejército hasta unos ochenta mil hombres, uno de los mayores de Europa, que casi nunca usó.",
+   "text": "Frederick William of Brandenburg, the Great Elector, created a standing army and in 1657 freed himself from Polish overlordship in Prussia. In 1685 he took in thousands of Huguenots expelled from France. His son crowned himself at Königsberg in 1701 as Frederick I of Prussia. Frederick William I of Prussia despised his father's luxury. He saved money, put the administration in order and doubled the army to some eighty thousand men, one of the largest in Europe, which he hardly ever used."
+  },
+  {
+   "id": "gran-potencia",
+   "periodo": "1740–1815",
+   "titulo": "Federico el Grande y Napoleón",
+   "title": "Frederick the Great and Napoleon",
+   "texto": "Federico II de Prusia invadió Silesia el año de su llegada al trono y la defendió en tres guerras contra María Teresa de Austria. Tocaba la flauta, escribía en francés y mantuvo correspondencia con Voltaire. En 1772 participó en el primer reparto de Polonia. Su sobrino Federico Guillermo II de Prusia ganó en los otros dos repartos hasta Varsovia. Napoleón destruyó el ejército prusiano en Jena en 1806 y redujo el reino a la mitad. Las reformas posteriores permitieron a Federico Guillermo III de Prusia volver a la guerra en 1813.",
+   "text": "Frederick II of Prussia invaded Silesia in the year he came to the throne and defended it in three wars against Maria Theresa of Austria. He played the flute, wrote in French and corresponded with Voltaire. In 1772 he took part in the first partition of Poland. His nephew Frederick William II of Prussia gained lands as far as Warsaw in the other two partitions. Napoleon destroyed the Prussian army at Jena in 1806 and halved the kingdom. The reforms that followed allowed Frederick William III of Prussia to return to war in 1813."
+  },
+  {
+   "id": "imperio",
+   "periodo": "1815–1918",
+   "titulo": "Emperadores alemanes",
+   "title": "German emperors",
+   "texto": "El congreso de Viena dio a Prusia Renania y parte de Sajonia. Federico Guillermo IV de Prusia rechazó en 1849 la corona alemana que le ofrecía un parlamento. Su hermano Guillermo I de Prusia la aceptó en Versalles en 1871 de manos de los príncipes, después de tres guerras preparadas por su ministro Bismarck. Federico III de Prusia, enfermo de cáncer, reinó noventa y nueve días en 1888. Su hijo Guillermo II abdicó en noviembre de 1918, al final de la Primera Guerra Mundial.",
+   "text": "The congress of Vienna gave Prussia the Rhineland and part of Saxony. In 1849 Frederick William IV of Prussia refused the German crown offered to him by a parliament. His brother William I of Prussia accepted it at Versailles in 1871 from the hands of the princes, after three wars prepared by his minister Bismarck. Frederick III of Prussia, ill with cancer, reigned for ninety-nine days in 1888. His son William II abdicated in November 1918, at the end of the First World War."
+  }
+ ],
+ "ramas": [
+  {
+   "id": "nuremberg",
+   "nombre": "Burgraves de Núremberg",
+   "name": "Burgraves of Nuremberg",
+   "desde": 1192,
+   "hasta": 1420,
+   "raices": [
+    "FEDERICO1NUR"
+   ],
+   "texto": "Señores en Franconia al servicio de los emperadores.",
+   "text": "Lords in Franconia in the service of the emperors."
+  },
+  {
+   "id": "brandeburgo",
+   "nombre": "Brandeburgo y Prusia",
+   "name": "Brandenburg and Prussia",
+   "desde": 1415,
+   "hasta": 1918,
+   "raices": [
+    "FRED1BRAND"
+   ],
+   "de": "nuremberg",
+   "texto": "Electores desde 1415, reyes desde 1701 y emperadores alemanes desde 1871.",
+   "text": "Electors from 1415, kings from 1701 and German emperors from 1871."
+  },
+  {
+   "id": "ansbach-antigua",
+   "nombre": "Ansbach y Kulmbach, primera línea",
+   "name": "Ansbach and Kulmbach, first line",
+   "desde": 1486,
+   "hasta": 1603,
+   "raices": [
+    "FREDANSBACH",
+    "SEGISMUNDOKUL"
+   ],
+   "de": "brandeburgo",
+   "texto": "Hijos menores de Alberto Aquiles y sus descendientes en Franconia. Jorge introdujo la Reforma.",
+   "text": "Younger sons of Albert Achilles and their descendants in Franconia. George introduced the Reformation."
+  },
+  {
+   "id": "ducado-prusia",
+   "nombre": "Duques de Prusia",
+   "name": "Dukes of Prussia",
+   "desde": 1525,
+   "hasta": 1618,
+   "raices": [
+    "ALBERTPRUSSIA"
+   ],
+   "de": "ansbach-antigua",
+   "texto": "Alberto, último gran maestre en Prusia, y su hijo Alberto Federico. Las nietas llevaron la herencia a Brandeburgo y a otras casas.",
+   "text": "Albert, the last grand master in Prussia, and his son Albert Frederick. The granddaughters took the inheritance to Brandenburg and other houses."
+  },
+  {
+   "id": "ansbach",
+   "nombre": "Ansbach, segunda línea",
+   "name": "Ansbach, second line",
+   "desde": 1603,
+   "hasta": 1791,
+   "raices": [
+    "JOAQERNANSB"
+   ],
+   "de": "brandeburgo",
+   "texto": "Línea de Joaquín Ernesto. De ella salió Carolina, reina de Gran Bretaña. El último margrave vendió el país a Prusia.",
+   "text": "The line of Joachim Ernest. Caroline, queen of Great Britain, came from it. The last margrave sold the country to Prussia."
+  },
+  {
+   "id": "bayreuth",
+   "nombre": "Bayreuth",
+   "name": "Bayreuth",
+   "desde": 1603,
+   "hasta": 1769,
+   "raices": [
+    "CRISTIANBAY"
+   ],
+   "de": "brandeburgo",
+   "texto": "Línea de Cristián, hermano de Joaquín Ernesto. La margravina Guillermina, hermana de Federico II, hizo de Bayreuth una corte de música y teatro.",
+   "text": "The line of Christian, brother of Joachim Ernest. The margravine Wilhelmine, sister of Frederick II, made Bayreuth a court of music and theatre."
+  }
+ ],
+ "matrimonios": [
+  {
+   "anio": 1594,
+   "personas": [
+    "JOHNSIGBRAND",
+    "ANNAPRUSSIA"
+   ],
+   "texto": "Aportó el ducado de Prusia y los derechos a Cléveris, Mark y Ravensberg.",
+   "text": "It brought the duchy of Prussia and the rights to Cleves, Mark and Ravensberg."
+  },
+  {
+   "anio": 1646,
+   "personas": [
+    "FREDWILGREAT",
+    "LOUISEHENRIETTEORANGE"
+   ],
+   "texto": "Acercó Brandeburgo a los Países Bajos y a su modelo económico.",
+   "text": "It brought Brandenburg closer to the Low Countries and their economic model."
+  },
+  {
+   "anio": 1684,
+   "personas": [
+    "FRED1PRUSSIA",
+    "SOPHCHARLOTTEHAN"
+   ],
+   "texto": "Sofía Carlota reunió en Berlín una corte de sabios con Leibniz.",
+   "text": "Sophia Charlotte gathered a court of scholars in Berlin with Leibniz."
+  },
+  {
+   "anio": 1744,
+   "personas": [
+    "LUISAULRICAPRUSIA",
+    "ADOLFOFEDERICOSUE"
+   ],
+   "texto": "Unió a la familia con los nuevos reyes de Suecia.",
+   "text": "It joined the family to the new kings of Sweden."
+  },
+  {
+   "anio": 1829,
+   "personas": [
+    "WILHELM1PRU",
+    "AUGUSTAWEIMPRU"
+   ],
+   "texto": "Fueron los primeros emperadores del Imperio alemán.",
+   "text": "They were the first emperor and empress of the German Empire."
+  }
+ ],
+ "maximo": 1806,
+ "cortes": [
+  1195,
+  1420,
+  1450,
+  1480,
+  1500,
+  1530,
+  1560,
+  1590,
+  1615,
+  1640,
+  1680,
+  1705,
+  1735,
+  1750,
+  1780,
+  1795,
+  1805,
+  1806,
+  1815
+ ],
+ "cronologia": [
+  {
+   "anio": 1192,
+   "texto": "La familia recibe el burgraviato de Núremberg.",
+   "text": "The family receives the burgraviate of Nuremberg."
+  },
+  {
+   "anio": 1415,
+   "texto": "Federico I obtiene Brandeburgo.",
+   "text": "Frederick I obtains Brandenburg."
+  },
+  {
+   "anio": 1473,
+   "texto": "La Marca se declara indivisible.",
+   "text": "The March is declared indivisible."
+  },
+  {
+   "anio": 1525,
+   "texto": "Alberto se convierte en duque de Prusia.",
+   "text": "Albert becomes duke of Prussia."
+  },
+  {
+   "anio": 1618,
+   "texto": "Brandeburgo hereda Prusia.",
+   "text": "Brandenburg inherits Prussia."
+  },
+  {
+   "anio": 1701,
+   "texto": "Federico I se corona rey en Königsberg.",
+   "text": "Frederick I crowns himself king at Königsberg."
+  },
+  {
+   "anio": 1740,
+   "texto": "Federico II invade Silesia.",
+   "text": "Frederick II invades Silesia."
+  },
+  {
+   "anio": 1772,
+   "texto": "Primer reparto de Polonia.",
+   "text": "First partition of Poland."
+  },
+  {
+   "anio": 1791,
+   "texto": "Ansbach y Bayreuth pasan a Prusia.",
+   "text": "Ansbach and Bayreuth pass to Prussia."
+  },
+  {
+   "anio": 1806,
+   "texto": "Napoleón derrota a Prusia en Jena.",
+   "text": "Napoleon defeats Prussia at Jena."
+  },
+  {
+   "anio": 1871,
+   "texto": "Guillermo I es proclamado emperador.",
+   "text": "William I is proclaimed emperor."
+  },
+  {
+   "anio": 1918,
+   "texto": "Guillermo II abdica.",
+   "text": "William II abdicates."
+  }
+ ],
+ "conEnlace": [
+  "SEGIS1",
+  "ROD1HAB",
+  "MARIATERESAHAB",
+  "FREDWILGREAT",
+  "FRED2PRUSSIA",
+  "FREDWIL1PRU",
+  "WILHELM1PRU",
+  "FED3HAB",
+  "NAPOLEON1"
+ ]
+}

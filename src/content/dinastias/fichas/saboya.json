@@ -1,0 +1,279 @@
+{
+ "casa": "Saboya",
+ "linaje": [
+  "Saboya",
+  "Saboya-Carignano",
+  "Saboya-Nemours"
+ ],
+ "fundador": {
+  "id": "HUMBERTO1SAB",
+  "texto": "Llamado Blancamano. Conde al servicio del último rey de Borgoña y del emperador, con tierras a los dos lados de los Alpes.",
+  "text": "Called the White-Handed. A count in the service of the last king of Burgundy and of the emperor, with lands on both sides of the Alps."
+ },
+ "capitulos": [
+  {
+   "id": "origen",
+   "periodo": "1032–1233",
+   "titulo": "Los guardianes de los pasos",
+   "title": "Guardians of the passes",
+   "texto": "Humberto I de Saboya apoyó al emperador Conrado II cuando heredó el reino de Borgoña y recibió a cambio nuevas tierras en los valles alpinos. Su hijo Oddone de Saboya se casó con Adelaida, heredera de Turín. Desde entonces la familia dominó los pasos del Mont Cenis y del Gran San Bernardo, por los que cruzaban peregrinos, mercaderes y ejércitos. Amadeo III de Saboya fundó la abadía de Hautecombe, donde se enterraron los condes, y murió en Chipre durante la Segunda Cruzada.",
+   "text": "Humbert I of Savoy supported the emperor Conrad II when he inherited the kingdom of Burgundy and received new lands in the Alpine valleys in return. His son Otto of Savoy married Adelaide, heiress of Turin. From then on the family dominated the passes of Mont Cenis and the Great St Bernard, crossed by pilgrims, merchants and armies. Amadeus III of Savoy founded the abbey of Hautecombe, where the counts were buried, and died in Cyprus during the Second Crusade."
+  },
+  {
+   "id": "condes",
+   "periodo": "1233–1391",
+   "titulo": "Condes entre Francia, el Imperio e Italia",
+   "title": "Counts between France, the Empire and Italy",
+   "texto": "Dos hijas de Beatriz de Saboya fueron reinas de Francia y de Inglaterra, y sus tíos hicieron carrera en Londres. Uno de ellos, Pedro II de Saboya, dominó el país de Vaud. En 1285 la familia se repartió las tierras. Amadeo V de Saboya se quedó con el condado y su sobrino Felipe con el Piamonte, como príncipe de Acaya. Amadeo VI de Saboya, el Conde Verde, creó la orden del Collar, luego llamada de la Anunciada, y tomó Galípoli a los otomanos en 1366. Amadeo VII de Saboya obtuvo Niza en 1388.",
+   "text": "Two daughters of Beatrice of Savoy were queens of France and England, and their uncles made careers in London. One of them, Peter II of Savoy, dominated the Pays de Vaud. In 1285 the family shared out its lands. Amadeus V of Savoy kept the county and his nephew Philip the Piedmont, later as prince of Achaea. Amadeus VI of Savoy, the Green Count, created the Order of the Collar, later called of the Annunciation, and took Gallipoli from the Ottomans in 1366. Amadeus VII of Savoy obtained Nice in 1388."
+  },
+  {
+   "id": "ducado",
+   "periodo": "1391–1553",
+   "titulo": "Un ducado, un papa y una caída",
+   "title": "A duchy, a pope and a fall",
+   "texto": "Amadeo VIII de Saboya heredó el Piamonte y recibió del emperador el título de duque en 1416. Retirado en Ripaille, el concilio de Basilea lo eligió papa en 1439 con el nombre de Félix V. Renunció diez años más tarde y fue el último antipapa. Sus sucesores, muchos de ellos niños o enfermos, quedaron bajo la influencia de Francia. Carlos III de Saboya perdió Ginebra y el país de Vaud, y en 1536 el rey Francisco I ocupó casi todo el ducado.",
+   "text": "Amadeus VIII of Savoy inherited the Piedmont and received the title of duke from the emperor in 1416. When he had retired to Ripaille, the council of Basel elected him pope in 1439 under the name of Felix V. He resigned ten years later and was the last antipope. His successors, many of them children or invalids, fell under French influence. Charles III of Savoy lost Geneva and the Pays de Vaud, and in 1536 King Francis I occupied almost the whole duchy."
+  },
+  {
+   "id": "restauracion",
+   "periodo": "1553–1675",
+   "titulo": "De Chambéry a Turín",
+   "title": "From Chambéry to Turin",
+   "texto": "Manuel Filiberto de Saboya mandó el ejército español que venció a los franceses en San Quintín en 1557. La paz de Cateau-Cambrésis le devolvió su Estado dos años después. Trasladó la capital a Turín, creó un ejército propio e impuso el italiano en los tribunales del Piamonte. Carlos Manuel I de Saboya intentó sorprender Ginebra de noche en 1602 y fracasó. En 1601 había cambiado sus tierras de la Bresse por Saluzzo. Una guerra civil entre la regente Cristina y sus cuñados marcó la mitad del siglo.",
+   "text": "Emmanuel Philibert of Savoy commanded the Spanish army that defeated the French at Saint-Quentin in 1557. The peace of Cateau-Cambrésis gave him back his state two years later. He moved the capital to Turin, created an army of his own and imposed Italian in the courts of the Piedmont. Charles Emmanuel I of Savoy tried to surprise Geneva by night in 1602 and failed. In 1601 he had exchanged his lands in Bresse for Saluzzo. A civil war between the regent Christine and her brothers-in-law marked the middle of the century."
+  },
+  {
+   "id": "reyes",
+   "periodo": "1675–1831",
+   "titulo": "La corona real",
+   "title": "The royal crown",
+   "texto": "Víctor Amadeo II de Saboya cambió de bando en la guerra de Sucesión española. Su primo Eugenio de Saboya, general del emperador, liberó Turín del asedio francés en 1706. La paz de Utrecht le dio en 1713 el título de rey de Sicilia, que en 1720 cambió por Cerdeña. Carlos Manuel III de Saboya amplió el Piamonte hasta el río Tesino. Los franceses ocuparon Saboya en 1792 y el Piamonte en 1798, y la corte se refugió en Cagliari. Volvió a Turín en 1814 y recibió además Génova.",
+   "text": "Victor Amadeus II of Savoy changed sides in the War of the Spanish Succession. His cousin Eugene of Savoy, the emperor's general, freed Turin from the French siege in 1706. The peace of Utrecht gave him the title of king of Sicily in 1713, which he exchanged for Sardinia in 1720. Charles Emmanuel III of Savoy extended the Piedmont to the river Ticino. The French occupied Savoy in 1792 and the Piedmont in 1798, and the court took refuge at Cagliari. It returned to Turin in 1814 and also received Genoa."
+  },
+  {
+   "id": "italia",
+   "periodo": "1831–1946",
+   "titulo": "Reyes de Italia",
+   "title": "Kings of Italy",
+   "texto": "Con Carlos Félix de Saboya se extinguió la línea mayor en 1831 y heredó un primo de la rama de Carignano, Carlos Alberto de Saboya. Concedió en 1848 el Estatuto, una constitución que siguió vigente un siglo, y abdicó al año siguiente tras perder contra Austria. Su hijo Víctor Manuel II de Italia, con el ministro Cavour, reunió casi toda la península y fue proclamado rey de Italia en 1861. Un año antes había cedido a Francia Niza y la propia Saboya. Los italianos votaron la república en 1946.",
+   "text": "The senior line ended in 1831 with Charles Felix of Savoy, and a cousin of the Carignano branch, Charles Albert of Savoy, inherited. In 1848 he granted the Statute, a constitution that stayed in force for a century, and he abdicated the following year after losing to Austria. His son Victor Emmanuel II of Italy, with the minister Cavour, brought almost the whole peninsula together and was proclaimed king of Italy in 1861. A year earlier he had ceded Nice and Savoy itself to France. The Italians voted for a republic in 1946."
+  }
+ ],
+ "ramas": [
+  {
+   "id": "condes",
+   "nombre": "Condes de Saboya",
+   "name": "Counts of Savoy",
+   "desde": 1032,
+   "hasta": 1285,
+   "raices": [
+    "HUMBERTO1SAB"
+   ],
+   "texto": "De Humberto I a Felipe I, señores de los pasos alpinos.",
+   "text": "From Humbert I to Philip I, lords of the Alpine passes."
+  },
+  {
+   "id": "duques",
+   "nombre": "Condes, duques y reyes",
+   "name": "Counts, dukes and kings",
+   "desde": 1285,
+   "hasta": 1831,
+   "raices": [
+    "AMEDEO5SAB"
+   ],
+   "de": "condes",
+   "texto": "Descendientes de Amadeo V. Fueron duques desde 1416 y reyes desde 1713.",
+   "text": "Descendants of Amadeus V. They were dukes from 1416 and kings from 1713."
+  },
+  {
+   "id": "acaya",
+   "nombre": "Piamonte y Acaya",
+   "name": "Piedmont and Achaea",
+   "desde": 1259,
+   "hasta": 1418,
+   "raices": [
+    "TOMAS3SAB"
+   ],
+   "de": "condes",
+   "texto": "Línea de Tomás III, señora del Piamonte. Su título de príncipes de Acaya viene de una boda con la heredera de ese Estado griego.",
+   "text": "The line of Thomas III, lords of the Piedmont. Their title of princes of Achaea came from a wedding to the heiress of that Greek state."
+  },
+  {
+   "id": "nemours",
+   "nombre": "Nemours",
+   "name": "Nemours",
+   "desde": 1528,
+   "hasta": 1659,
+   "raices": [
+    "CARLOSAMADEONEMOURS"
+   ],
+   "de": "duques",
+   "texto": "Duques en Francia, descendientes de un hijo menor de Felipe II de Saboya. María Juana Bautista volvió a la línea principal como duquesa y regente.",
+   "text": "Dukes in France, descended from a younger son of Philip II of Savoy. Marie Jeanne Baptiste returned to the main line as duchess and regent."
+  },
+  {
+   "id": "carignano",
+   "nombre": "Carignano",
+   "name": "Carignano",
+   "desde": 1620,
+   "hasta": 1946,
+   "raices": [
+    "TOMASFRANCISCOSAB"
+   ],
+   "de": "duques",
+   "texto": "Descendientes de Tomás Francisco, hijo menor de Carlos Manuel I. De esta rama salieron el príncipe Eugenio y los reyes de Italia.",
+   "text": "Descendants of Thomas Francis, a younger son of Charles Emmanuel I. Prince Eugene and the kings of Italy came from this branch."
+  }
+ ],
+ "matrimonios": [
+  {
+   "anio": 1046,
+   "personas": [
+    "ODDONESAB",
+    "ADELAIDASUSA"
+   ],
+   "texto": "Adelaida llevó Turín y el paso a Italia.",
+   "text": "Adelaide brought Turin and the way into Italy."
+  },
+  {
+   "anio": 1219,
+   "personas": [
+    "BEATSABPROV",
+    "RAMONBERENGUER4PROV"
+   ],
+   "texto": "Sus cuatro hijas se casaron con los reyes de Francia y de Inglaterra y con sus hermanos.",
+   "text": "Their four daughters married the kings of France and England and their brothers."
+  },
+  {
+   "anio": 1326,
+   "personas": [
+    "ANNASAVOYBYZ",
+    "ANDRO3PALA"
+   ],
+   "texto": "Ana gobernó Bizancio como regente de su hijo.",
+   "text": "Anna governed Byzantium as regent for her son."
+  },
+  {
+   "anio": 1559,
+   "personas": [
+    "EMANUELFILIBERTOSAB",
+    "MARGARITAFRANCIASAB"
+   ],
+   "texto": "Selló la paz con Francia y la devolución del ducado.",
+   "text": "It sealed the peace with France and the return of the duchy."
+  },
+  {
+   "anio": 1585,
+   "personas": [
+    "CARLOSEMANUEL1SAB",
+    "CATALINAMICAELAESP"
+   ],
+   "texto": "Alió a Saboya con España.",
+   "text": "It allied Savoy with Spain."
+  }
+ ],
+ "maximo": 1720,
+ "cortes": [
+  1050,
+  1100,
+  1160,
+  1210,
+  1245,
+  1270,
+  1300,
+  1330,
+  1375,
+  1400,
+  1420,
+  1450,
+  1480,
+  1510,
+  1570,
+  1600,
+  1650,
+  1690,
+  1715,
+  1720,
+  1725,
+  1760,
+  1790,
+  1815
+ ],
+ "cronologia": [
+  {
+   "anio": 1046,
+   "texto": "La boda con Adelaida abre el Piamonte a la familia.",
+   "text": "The wedding to Adelaide opens the Piedmont to the family."
+  },
+  {
+   "anio": 1285,
+   "texto": "Reparto entre Saboya y Piamonte.",
+   "text": "Division between Savoy and the Piedmont."
+  },
+  {
+   "anio": 1388,
+   "texto": "Niza se entrega a Amadeo VII.",
+   "text": "Nice gives itself to Amadeus VII."
+  },
+  {
+   "anio": 1416,
+   "texto": "Saboya se convierte en ducado.",
+   "text": "Savoy becomes a duchy."
+  },
+  {
+   "anio": 1439,
+   "texto": "Amadeo VIII es elegido papa por el concilio de Basilea.",
+   "text": "Amadeus VIII is elected pope by the council of Basel."
+  },
+  {
+   "anio": 1536,
+   "texto": "Francia ocupa el ducado.",
+   "text": "France occupies the duchy."
+  },
+  {
+   "anio": 1563,
+   "texto": "La capital pasa a Turín.",
+   "text": "The capital moves to Turin."
+  },
+  {
+   "anio": 1706,
+   "texto": "Eugenio de Saboya libera Turín.",
+   "text": "Eugene of Savoy frees Turin."
+  },
+  {
+   "anio": 1713,
+   "texto": "Víctor Amadeo II obtiene un título real.",
+   "text": "Victor Amadeus II obtains a royal title."
+  },
+  {
+   "anio": 1720,
+   "texto": "Sicilia se cambia por Cerdeña.",
+   "text": "Sicily is exchanged for Sardinia."
+  },
+  {
+   "anio": 1831,
+   "texto": "Hereda la rama de Carignano.",
+   "text": "The Carignano branch inherits."
+  },
+  {
+   "anio": 1861,
+   "texto": "Víctor Manuel II es proclamado rey de Italia.",
+   "text": "Victor Emmanuel II is proclaimed king of Italy."
+  },
+  {
+   "anio": 1946,
+   "texto": "Italia se convierte en república.",
+   "text": "Italy becomes a republic."
+  }
+ ],
+ "conEnlace": [
+  "ADELAIDASUSA",
+  "FRAN1FRA",
+  "AMEDEO8SAB",
+  "EUGENIOSABOYA",
+  "CRISTINAFRA",
+  "VICTORAMADEO2SAB",
+  "LUIS14FRA"
+ ]
+}

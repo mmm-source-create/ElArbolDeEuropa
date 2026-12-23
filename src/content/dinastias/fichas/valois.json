@@ -1,0 +1,327 @@
+{
+ "casa": "Valois",
+ "linaje": [
+  "Valois",
+  "Valois-Borgoña",
+  "Valois-Alençon",
+  "Valois-Orleans",
+  "Valois-Anjou",
+  "Valois-Angulema"
+ ],
+ "fundador": {
+  "id": "CARLOSVAL",
+  "texto": "Hijo menor de Felipe III, recibió el condado de Valois. No llegó a ser rey, pero su hijo ocupó el trono en 1328.",
+  "text": "A younger son of Philip III, he received the county of Valois. He never became a king, but his son took the throne in 1328."
+ },
+ "capitulos": [
+  {
+   "id": "trono",
+   "periodo": "1285–1350",
+   "titulo": "Un primo en el trono",
+   "title": "A cousin on the throne",
+   "texto": "Carlos de Valois buscó sin éxito una corona en Aragón, en Constantinopla y en el Imperio. Su hijo Felipe VI de Francia la encontró en casa cuando se extinguieron los Capetos directos. Eduardo III de Inglaterra, sobrino del último rey, le prestó homenaje por Guyena y después reclamó el trono. La guerra empezó en 1337. Los arqueros ingleses destrozaron a la caballería francesa en Crécy en 1346 y Calais cayó al año siguiente. En 1348 llegó la peste.",
+   "text": "Charles of Valois sought a crown in Aragon, in Constantinople and in the Empire without success. His son Philip VI of France found one at home when the direct Capetians died out. Edward III of England, a nephew of the last king, paid him homage for Guyenne and later claimed the throne. The war began in 1337. English archers shattered the French cavalry at Crécy in 1346 and Calais fell the next year. The plague arrived in 1348."
+  },
+  {
+   "id": "cien-anos",
+   "periodo": "1350–1422",
+   "titulo": "El reino dividido",
+   "title": "The divided kingdom",
+   "texto": "Juan II de Francia fue capturado en Poitiers en 1356 y su rescate arruinó al país. Entregó ducados a sus hijos menores: Anjou, Berry y Borgoña. Carlos V de Francia recuperó casi todo lo perdido con el condestable Du Guesclin. Su hijo Carlos VI de Francia sufrió ataques de locura desde 1392, y sus parientes lucharon por el gobierno. Luis I de Orleans fue asesinado en 1407 por orden de Juan I de Borgoña. Enrique V de Inglaterra ganó en Azincourt en 1415, y el tratado de Troyes lo hizo heredero de Francia en 1420.",
+   "text": "John II of France was captured at Poitiers in 1356 and his ransom ruined the country. He gave duchies to his younger sons: Anjou, Berry and Burgundy. Charles V of France recovered almost everything lost with the constable Du Guesclin. His son Charles VI of France suffered bouts of madness from 1392, and his relatives fought over the government. Louis I of Orléans was murdered in 1407 on the orders of John I of Burgundy. Henry V of England won at Agincourt in 1415, and the treaty of Troyes made him heir to France in 1420."
+  },
+  {
+   "id": "reconquista",
+   "periodo": "1422–1498",
+   "titulo": "De Juana de Arco a Italia",
+   "title": "From Joan of Arc to Italy",
+   "texto": "Carlos VII de Francia parecía perdido cuando Juana de Arco levantó el sitio de Orleans en 1429 y lo llevó a coronarse a Reims. Con impuestos permanentes y un ejército a sueldo expulsó a los ingleses, que en 1453 solo conservaban Calais. Luis XI de Francia sobrevivió a las ligas de los grandes señores y a Carlos I de Borgoña, muerto ante Nancy en 1477. Heredó Provenza y Anjou. Carlos VIII de Francia se casó con Ana de Bretaña y cruzó los Alpes en 1494 para reclamar Nápoles.",
+   "text": "Charles VII of France seemed lost when Joan of Arc raised the siege of Orléans in 1429 and took him to be crowned at Reims. With permanent taxes and a paid army he expelled the English, who in 1453 kept only Calais. Louis XI of France survived the leagues of the great lords and Charles I of Burgundy, killed before Nancy in 1477. He inherited Provence and Anjou. Charles VIII of France married Anne of Brittany and crossed the Alps in 1494 to claim Naples."
+  },
+  {
+   "id": "borgona",
+   "periodo": "1363–1482",
+   "titulo": "Borgoña, casi un reino",
+   "title": "Burgundy, almost a kingdom",
+   "texto": "Felipe II de Borgoña, hijo menor de Juan II, se casó con la heredera de Flandes. Sus descendientes reunieron la mayor parte de los Países Bajos por herencia, compra y guerra. El asesinato de Juan I de Borgoña en 1419 llevó a su hijo Felipe III de Borgoña a aliarse con los ingleses hasta la paz de Arras de 1435. Su corte fue la más brillante de su tiempo. Carlos I de Borgoña quiso una corona real y murió sin conseguirla. Su hija María de Borgoña llevó la herencia a los Habsburgo.",
+   "text": "Philip II of Burgundy, a younger son of John II, married the heiress of Flanders. His descendants gathered most of the Low Countries by inheritance, purchase and war. The murder of John I of Burgundy in 1419 led his son Philip III of Burgundy to ally with the English until the peace of Arras in 1435. His court was the most brilliant of its time. Charles I of Burgundy wanted a royal crown and died without obtaining it. His daughter Mary of Burgundy took the inheritance to the Habsburgs."
+  },
+  {
+   "id": "renacimiento",
+   "periodo": "1498–1547",
+   "titulo": "Orleans, Angulema y las guerras de Italia",
+   "title": "Orléans, Angoulême and the Italian Wars",
+   "texto": "Carlos VIII murió sin hijos y la corona pasó a su primo Luis XII de Francia, de la rama de Orleans, que conquistó Milán. Tampoco él dejó hijos varones. Le sucedió su yerno Francisco I de Francia, de la rama de Angulema. Francisco ganó en Marignano en 1515, perdió la elección imperial frente a Carlos V y cayó prisionero en Pavía en 1525. Trajo a Francia a Leonardo da Vinci y mandó levantar Chambord. En 1539 ordenó que los documentos oficiales se escribieran en francés.",
+   "text": "Charles VIII died without children and the crown passed to his cousin Louis XII of France, of the Orléans branch, who conquered Milan. He left no sons either. He was succeeded by his son-in-law Francis I of France, of the Angoulême branch. Francis won at Marignano in 1515, lost the imperial election to Charles V and was taken prisoner at Pavia in 1525. He brought Leonardo da Vinci to France and had Chambord built. In 1539 he ordered official documents to be written in French."
+  },
+  {
+   "id": "religion",
+   "periodo": "1547–1589",
+   "titulo": "Las guerras de religión",
+   "title": "The wars of religion",
+   "texto": "Enrique II de Francia recuperó Calais en 1558 y murió al año siguiente de una herida recibida en un torneo. Su viuda, Catalina de Médici, dirigió la política mientras reinaban tres de sus hijos. Desde 1562 católicos y protestantes se enfrentaron en ocho guerras civiles. En agosto de 1572, días después de la boda de Margarita de Valois con el protestante Enrique de Navarra, miles de hugonotes fueron asesinados en París y en otras ciudades. Enrique III de Francia murió en 1589 a manos de un fraile y con él acabó la dinastía.",
+   "text": "Henry II of France recovered Calais in 1558 and died the next year from a wound received in a tournament. His widow, Catherine de' Medici, directed policy while three of her sons reigned. From 1562 Catholics and Protestants fought eight civil wars. In August 1572, days after the wedding of Margaret of Valois to the Protestant Henry of Navarre, thousands of Huguenots were murdered in Paris and other cities. Henry III of France died in 1589 at the hands of a friar and the dynasty ended with him."
+  }
+ ],
+ "ramas": [
+  {
+   "id": "reyes",
+   "nombre": "Reyes de Francia",
+   "name": "Kings of France",
+   "desde": 1285,
+   "hasta": 1498,
+   "raices": [
+    "CARLOSVAL"
+   ],
+   "texto": "La línea directa, de Carlos de Valois a Carlos VIII. Dio siete reyes.",
+   "text": "The direct line, from Charles of Valois to Charles VIII. It gave seven kings."
+  },
+  {
+   "id": "borgona",
+   "nombre": "Duques de Borgoña",
+   "name": "Dukes of Burgundy",
+   "desde": 1363,
+   "hasta": 1482,
+   "raices": [
+    "FEL2BORG"
+   ],
+   "de": "reyes",
+   "texto": "Descendientes de Felipe II, el Atrevido. Gobernaron Borgoña y la mayor parte de los Países Bajos.",
+   "text": "Descendants of Philip II, the Bold. They governed Burgundy and most of the Low Countries."
+  },
+  {
+   "id": "brabante",
+   "nombre": "Brabante y Nevers",
+   "name": "Brabant and Nevers",
+   "desde": 1393,
+   "hasta": 1491,
+   "raices": [
+    "ANTONBRAB",
+    "PHIL2NEVERS"
+   ],
+   "de": "borgona",
+   "texto": "Dos hijos menores de Felipe II de Borgoña, muertos los dos en Azincourt, fundaron estas líneas.",
+   "text": "Two younger sons of Philip II of Burgundy, both killed at Agincourt, founded these lines."
+  },
+  {
+   "id": "anjou",
+   "nombre": "Segunda casa de Anjou",
+   "name": "Second house of Anjou",
+   "desde": 1360,
+   "hasta": 1480,
+   "raices": [
+    "LUIS1ANJOU"
+   ],
+   "de": "reyes",
+   "texto": "Duques de Anjou y condes de Provenza que pretendieron Nápoles. Renato I dejó sus tierras a la corona.",
+   "text": "Dukes of Anjou and counts of Provence who claimed Naples. René I left his lands to the crown."
+  },
+  {
+   "id": "berry",
+   "nombre": "Berry",
+   "name": "Berry",
+   "desde": 1360,
+   "hasta": 1416,
+   "raices": [
+    "JUAN1BERRY"
+   ],
+   "de": "reyes",
+   "texto": "Juan I de Berry, gran coleccionista de manuscritos, solo dejó hijas al morir.",
+   "text": "John I of Berry, a great collector of manuscripts, left only daughters when he died."
+  },
+  {
+   "id": "alencon",
+   "nombre": "Alençon",
+   "name": "Alençon",
+   "desde": 1404,
+   "hasta": 1525,
+   "raices": [
+    "JOHN1ALENCON"
+   ],
+   "miembros": [
+    "ANNAALENCONMON"
+   ],
+   "de": "reyes",
+   "texto": "Descendientes de un hermano de Felipe VI. El último duque murió en 1525, poco después de Pavía.",
+   "text": "Descendants of a brother of Philip VI. The last duke died in 1525, soon after Pavia."
+  },
+  {
+   "id": "orleans",
+   "nombre": "Orleans",
+   "name": "Orléans",
+   "desde": 1392,
+   "hasta": 1515,
+   "raices": [
+    "LUISORLEANS"
+   ],
+   "de": "reyes",
+   "texto": "La línea de Luis I de Orleans, hermano de Carlos VI. Dio un rey, Luis XII.",
+   "text": "The line of Louis I of Orléans, brother of Charles VI. It gave one king, Louis XII."
+  },
+  {
+   "id": "angulema",
+   "nombre": "Angulema",
+   "name": "Angoulême",
+   "desde": 1407,
+   "hasta": 1589,
+   "raices": [
+    "JUANORLEANS"
+   ],
+   "de": "orleans",
+   "texto": "Los últimos cinco reyes, de Francisco I a Enrique III, descienden de Juan de Orleans, conde de Angulema.",
+   "text": "The last five kings, from Francis I to Henry III, descend from John of Orléans, count of Angoulême."
+  }
+ ],
+ "matrimonios": [
+  {
+   "anio": 1369,
+   "personas": [
+    "FEL2BORG",
+    "MARGFLAN"
+   ],
+   "texto": "Aportó Flandes, Artois y el Franco Condado, base del Estado borgoñón.",
+   "text": "It brought Flanders, Artois and the Franche-Comté, the basis of the Burgundian state."
+  },
+  {
+   "anio": 1420,
+   "personas": [
+    "CATALINAVAL",
+    "ENRIQ5ING"
+   ],
+   "texto": "El tratado de Troyes prometía a su descendencia la corona de Francia.",
+   "text": "The treaty of Troyes promised the crown of France to their descendants."
+  },
+  {
+   "anio": 1477,
+   "personas": [
+    "MARIABORG",
+    "MAXIM1"
+   ],
+   "texto": "Llevó los Países Bajos a los Habsburgo.",
+   "text": "It took the Low Countries to the Habsburgs."
+  },
+  {
+   "anio": 1491,
+   "personas": [
+    "CARLOS8FRA",
+    "ANABRET"
+   ],
+   "texto": "Preparó la unión de Bretaña a la corona.",
+   "text": "It prepared the union of Brittany with the crown."
+  },
+  {
+   "anio": 1533,
+   "personas": [
+    "ENRIQ2FRA",
+    "CATAMEDICI"
+   ],
+   "texto": "Unió a la casa real con los Médici. Tres de sus hijos fueron reyes.",
+   "text": "It joined the royal house to the Medici. Three of their sons were kings."
+  },
+  {
+   "anio": 1572,
+   "personas": [
+    "MARGVALOIS",
+    "ENRIQ4FRA"
+   ],
+   "texto": "Quiso reconciliar a católicos y protestantes y terminó en la matanza de San Bartolomé.",
+   "text": "It was meant to reconcile Catholics and Protestants and ended in the massacre of St Bartholomew."
+  }
+ ],
+ "maximo": 1573,
+ "cortes": [
+  1300,
+  1335,
+  1360,
+  1385,
+  1400,
+  1415,
+  1430,
+  1450,
+  1470,
+  1480,
+  1495,
+  1510,
+  1530,
+  1550,
+  1573,
+  1585
+ ],
+ "cronologia": [
+  {
+   "anio": 1328,
+   "texto": "Felipe VI sucede a los Capetos directos.",
+   "text": "Philip VI succeeds the direct Capetians."
+  },
+  {
+   "anio": 1346,
+   "texto": "Felipe VI es derrotado en Crécy.",
+   "text": "Philip VI is defeated at Crécy."
+  },
+  {
+   "anio": 1356,
+   "texto": "Juan II cae prisionero en Poitiers.",
+   "text": "John II is captured at Poitiers."
+  },
+  {
+   "anio": 1407,
+   "texto": "Asesinato de Luis I de Orleans.",
+   "text": "Murder of Louis I of Orléans."
+  },
+  {
+   "anio": 1415,
+   "texto": "Derrota de Azincourt.",
+   "text": "Defeat at Agincourt."
+  },
+  {
+   "anio": 1429,
+   "texto": "Carlos VII se corona en Reims.",
+   "text": "Charles VII is crowned at Reims."
+  },
+  {
+   "anio": 1453,
+   "texto": "Termina la guerra de los Cien Años.",
+   "text": "The Hundred Years' War ends."
+  },
+  {
+   "anio": 1477,
+   "texto": "Carlos I de Borgoña muere ante Nancy.",
+   "text": "Charles I of Burgundy dies before Nancy."
+  },
+  {
+   "anio": 1494,
+   "texto": "Carlos VIII inicia las guerras de Italia.",
+   "text": "Charles VIII begins the Italian Wars."
+  },
+  {
+   "anio": 1525,
+   "texto": "Francisco I cae prisionero en Pavía.",
+   "text": "Francis I is captured at Pavia."
+  },
+  {
+   "anio": 1572,
+   "texto": "Matanza de San Bartolomé.",
+   "text": "Massacre of St Bartholomew."
+  },
+  {
+   "anio": 1589,
+   "texto": "Muere Enrique III, último rey Valois.",
+   "text": "Henry III, the last Valois king, dies."
+  }
+ ],
+ "conEnlace": [
+  "CARLOS5FRA",
+  "CARLOS6FRA",
+  "LUIS11FRA",
+  "FEL3BORG",
+  "JUAN1BORG",
+  "FRAN1FRA",
+  "ENRIQ2FRA",
+  "CATAMEDICI",
+  "LUISORLEANS",
+  "ENRIQ5ING",
+  "EDUARDO3ING",
+  "CARLOS5",
+  "ANABRET"
+ ]
+}

@@ -6,6 +6,61 @@
   "Anjou-Tarento",
   "Anjou-Durazzo"
  ],
+ "fundador": {
+  "id": "CARLOS1ANJ",
+  "texto": "Hermano menor de san Luis. Recibió Anjou y Maine, ganó Provenza por matrimonio y conquistó el reino de Sicilia con el apoyo del papa.",
+  "text": "A younger brother of Saint Louis. He received Anjou and Maine, gained Provence by marriage and conquered the kingdom of Sicily with the support of the pope."
+ },
+ "capitulos": [
+  {
+   "id": "conquista",
+   "periodo": "1246–1282",
+   "titulo": "La conquista de Sicilia",
+   "title": "The conquest of Sicily",
+   "texto": "Carlos I de Anjou era el hijo menor de Luis VIII de Francia. Su boda con Beatriz, heredera de Provenza, le dio en 1246 un condado rico y sus puertos. El papado buscaba un príncipe que expulsara a los Hohenstaufen del sur de Italia y lo eligió a él. Venció y mató a Manfredo en Benevento en 1266, y dos años después derrotó a Conradino en Tagliacozzo y lo hizo decapitar. Desde Nápoles dirigió a los güelfos italianos y proyectó la conquista de Constantinopla.",
+   "text": "Charles I of Anjou was the youngest son of Louis VIII of France. His wedding to Beatrice, heiress of Provence, gave him a rich county and its harbours in 1246. The papacy was looking for a prince to expel the Hohenstaufen from southern Italy and chose him. He defeated and killed Manfred at Benevento in 1266, and two years later beat Conradin at Tagliacozzo and had him beheaded. From Naples he led the Italian Guelphs and planned the conquest of Constantinople."
+  },
+  {
+   "id": "visperas",
+   "periodo": "1282–1309",
+   "titulo": "Las Vísperas y la división del reino",
+   "title": "The Vespers and the division of the kingdom",
+   "texto": "El lunes de Pascua de 1282 Palermo se levantó contra los franceses. Los sicilianos ofrecieron la corona a Pedro III de Aragón, casado con una hija de Manfredo, y Carlos solo conservó la parte peninsular. Su hijo Carlos II de Nápoles cayó prisionero en una batalla naval en 1284 y heredó el trono en cautividad. La paz de Caltabellotta reconoció en 1302 la separación de la isla. Desde entonces hubo dos reinos que se llamaban de Sicilia.",
+   "text": "On Easter Monday 1282 Palermo rose against the French. The Sicilians offered the crown to Peter III of Aragon, married to a daughter of Manfred, and Charles kept only the mainland part. His son Charles II of Naples was captured in a naval battle in 1284 and inherited the throne in captivity. The peace of Caltabellotta recognised the separation of the island in 1302. From then on two kingdoms bore the name of Sicily."
+  },
+  {
+   "id": "hungria",
+   "periodo": "1301–1342",
+   "titulo": "Una corona en Hungría",
+   "title": "A crown in Hungary",
+   "texto": "Carlos II se había casado con María de Hungría, hermana del rey Ladislao IV. Cuando se extinguieron los Árpád, su nieto Carlos I de Hungría reclamó esa herencia. Se impuso a otros dos pretendientes y fue coronado de forma definitiva en 1310. Sometió a los grandes señores que se habían repartido el país y aprovechó las minas de oro para acuñar florines. En 1335 reunió en Visegrád a los reyes de Bohemia y de Polonia.",
+   "text": "Charles II had married Mary of Hungary, sister of King Ladislaus IV. When the Árpáds died out, his grandson Charles I of Hungary claimed that inheritance. He prevailed over two other claimants and was finally crowned in 1310. He subdued the great lords who had divided the country among themselves and used the gold mines to strike florins. In 1335 he brought the kings of Bohemia and Poland together at Visegrád."
+  },
+  {
+   "id": "napoles",
+   "periodo": "1309–1343",
+   "titulo": "La Nápoles de Roberto",
+   "title": "Robert's Naples",
+   "texto": "Roberto I de Nápoles fue el jefe de los güelfos de Italia y se opuso a los emperadores que cruzaron los Alpes. En su corte trabajaron Giotto y Simone Martini, y Petrarca quiso que el rey lo examinara antes de recibir la corona de laurel. Intentó varias veces recuperar Sicilia sin conseguirlo. Su único hijo adulto, Carlos de Calabria, murió en 1328, y el rey dejó la corona a su nieta. Para evitar pleitos la había casado con un primo húngaro.",
+   "text": "Robert I of Naples was the leader of the Guelphs in Italy and opposed the emperors who crossed the Alps. Giotto and Simone Martini worked at his court, and Petrarch wished to be examined by the king before receiving the laurel crown. He tried several times to recover Sicily without success. His only adult son, Charles of Calabria, died in 1328, and the king left the crown to his granddaughter. To avoid disputes he had married her to a Hungarian cousin."
+  },
+  {
+   "id": "guerras",
+   "periodo": "1343–1386",
+   "titulo": "Guerra entre primos",
+   "title": "War between cousins",
+   "texto": "El marido de Juana I de Nápoles, Andrés I de Anjou, fue asesinado en Aversa en 1345. Su hermano Luis I de Hungría invadió el reino dos veces para vengarlo. Luis llevó su propia casa a la cumbre: dominó Dalmacia y heredó Polonia en 1370. En el Cisma de Occidente Juana apoyó a Clemente VII, y el papa de Roma coronó a su pariente Carlos III de Nápoles. Juana adoptó a un príncipe de la casa de Valois y murió en 1382 por orden de Carlos. También él murió en Hungría en 1386, víctima de un atentado, poco después de ocupar ese trono.",
+   "text": "The husband of Joanna I of Naples, Andrew I of Anjou, was murdered at Aversa in 1345. His brother Louis I of Hungary invaded the kingdom twice to avenge him. Louis took his own house to its height: he dominated Dalmatia and inherited Poland in 1370. In the Western Schism Joanna supported Clement VII, and the pope in Rome crowned her relative Charles III of Naples. Joanna adopted a prince of the house of Valois and died in 1382 on Charles's orders. He too died in Hungary in 1386, the victim of an attack, shortly after taking that throne."
+  },
+  {
+   "id": "final",
+   "periodo": "1386–1435",
+   "titulo": "Las últimas reinas",
+   "title": "The last queens",
+   "texto": "Las hijas de Luis el Grande se repartieron sus dos coronas. María I de Hungría reinó junto a Segismundo de Luxemburgo hasta 1395 y Eduviges de Polonia se casó con el gran duque de Lituania, con quien empezó la dinastía Jagellón. En Nápoles, Ladislao de Nápoles recuperó el reino y llegó a ocupar Roma. Su hermana Juana II de Nápoles murió sin hijos en 1435, después de adoptar primero a Alfonso de Aragón y luego a los Anjou de la casa de Valois. Alfonso ganó la guerra por la herencia en 1442.",
+   "text": "The daughters of Louis the Great shared his two crowns. Mary I of Hungary reigned with Sigismund of Luxembourg until 1395 and Jadwiga of Poland married the grand duke of Lithuania, with whom the Jagiellonian dynasty began. In Naples, Ladislaus of Naples recovered the kingdom and went on to occupy Rome. His sister Joanna II of Naples died without children in 1435, after adopting first Alfonso of Aragon and then the Anjou princes of the house of Valois. Alfonso won the war for the inheritance in 1442."
+  }
+ ],
  "ramas": [
   {
    "id": "napoles",
@@ -65,6 +120,132 @@
    "text": "The line of John of Durazzo, another son of Charles II. Charles III took Naples in 1381 and was crowned in Hungary. It ended with Joanna II."
   }
  ],
+ "matrimonios": [
+  {
+   "anio": 1246,
+   "personas": [
+    "CARLOS1ANJ",
+    "BEATPROV"
+   ],
+   "texto": "Aportó el condado de Provenza, que quedó unido a Nápoles hasta 1382.",
+   "text": "It brought the county of Provence, which stayed joined to Naples until 1382."
+  },
+  {
+   "anio": 1270,
+   "personas": [
+    "CARLOS2NAP",
+    "MARIAHUNNAP"
+   ],
+   "texto": "Dio a sus descendientes el derecho a la corona de Hungría.",
+   "text": "It gave their descendants the right to the crown of Hungary."
+  },
+  {
+   "anio": 1295,
+   "personas": [
+    "BLANCANJ",
+    "JAIME2AR"
+   ],
+   "texto": "Selló la paz de Anagni entre Aragón y Nápoles.",
+   "text": "It sealed the peace of Anagni between Aragon and Naples."
+  },
+  {
+   "anio": 1320,
+   "personas": [
+    "CARLOS1",
+    "ISABPI"
+   ],
+   "texto": "Preparó la herencia de Polonia, que recayó en su hijo Luis en 1370.",
+   "text": "It prepared the inheritance of Poland, which fell to their son Louis in 1370."
+  },
+  {
+   "anio": 1386,
+   "personas": [
+    "EDUV1",
+    "LADI2"
+   ],
+   "texto": "Unió Polonia y Lituania y trajo la conversión de los lituanos.",
+   "text": "It joined Poland and Lithuania and brought the conversion of the Lithuanians."
+  }
+ ],
  "maximo": 1371,
- "cortes": [1250, 1270, 1290, 1310, 1325, 1340, 1355, 1365, 1371, 1375, 1383, 1395, 1405, 1425]
+ "cortes": [
+  1250,
+  1270,
+  1290,
+  1310,
+  1325,
+  1340,
+  1355,
+  1365,
+  1371,
+  1375,
+  1383,
+  1395,
+  1405,
+  1425
+ ],
+ "cronologia": [
+  {
+   "anio": 1246,
+   "texto": "Carlos I obtiene Provenza por matrimonio.",
+   "text": "Charles I obtains Provence by marriage."
+  },
+  {
+   "anio": 1266,
+   "texto": "Victoria de Benevento sobre Manfredo.",
+   "text": "Victory over Manfred at Benevento."
+  },
+  {
+   "anio": 1282,
+   "texto": "Las Vísperas sicilianas expulsan a los franceses de la isla.",
+   "text": "The Sicilian Vespers expel the French from the island."
+  },
+  {
+   "anio": 1302,
+   "texto": "La paz de Caltabellotta separa Sicilia y Nápoles.",
+   "text": "The peace of Caltabellotta separates Sicily and Naples."
+  },
+  {
+   "anio": 1310,
+   "texto": "Carlos I de Hungría recibe la coronación definitiva.",
+   "text": "Charles I of Hungary receives his final coronation."
+  },
+  {
+   "anio": 1345,
+   "texto": "Andrés I de Anjou es asesinado en Aversa.",
+   "text": "Andrew I of Anjou is murdered at Aversa."
+  },
+  {
+   "anio": 1370,
+   "texto": "Luis I de Hungría hereda Polonia.",
+   "text": "Louis I of Hungary inherits Poland."
+  },
+  {
+   "anio": 1382,
+   "texto": "Mueren Juana I de Nápoles y Luis I de Hungría.",
+   "text": "Joanna I of Naples and Louis I of Hungary die."
+  },
+  {
+   "anio": 1395,
+   "texto": "Muere María I de Hungría, última reina húngara de la casa.",
+   "text": "Mary I of Hungary, the last Hungarian queen of the house, dies."
+  },
+  {
+   "anio": 1435,
+   "texto": "Con Juana II se extingue la dinastía en Nápoles.",
+   "text": "The dynasty in Naples ends with Joanna II."
+  }
+ ],
+ "conEnlace": [
+  "PEDRO3AR",
+  "LUIS8FRA",
+  "LADI4",
+  "MANFSIC",
+  "SEGIS1",
+  "ANTIPAPA_CLEMENTE7",
+  "CARLOS1",
+  "CARLOS2NAP",
+  "LUIS1",
+  "CARLOS1ANJ"
+ ]
 }

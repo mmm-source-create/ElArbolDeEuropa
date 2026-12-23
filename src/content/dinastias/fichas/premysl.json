@@ -1,0 +1,220 @@
+{
+ "casa": "Přemysl",
+ "linaje": [
+  "Přemysl",
+  "Přemysl-Opava"
+ ],
+ "fundador": {
+  "id": "VLAD2BOH",
+  "texto": "La leyenda hace descender a la casa de Přemysl, un labrador casado con la princesa Libuše. Vladislav II, segundo duque que obtuvo el título de rey, es el primero que gobierna en el Atlas.",
+  "text": "Legend traces the house to Přemysl, a ploughman married to the princess Libuše. Vladislaus II, the second duke to obtain the title of king, is the first to govern in the Atlas."
+ },
+ "capitulos": [
+  {
+   "id": "origen",
+   "periodo": "870–1085",
+   "titulo": "Los duques de Praga",
+   "title": "The dukes of Prague",
+   "texto": "El primer miembro seguro de la familia es Bořivoj, bautizado hacia 880 por influencia de Moravia. Su nieto Wenceslao fue asesinado por su hermano Boleslao en el siglo X y se convirtió en el patrón de Bohemia. Boleslao y su hijo extendieron el poder de Praga hasta Moravia y Cracovia. Dobrava de Bohemia, hija de Boleslao I, llevó el cristianismo a Polonia al casarse con Miecislao I. En el siglo XI los duques conservaron Moravia y perdieron las demás conquistas.",
+   "text": "The first certain member of the family is Bořivoj, baptised around 880 under Moravian influence. His grandson Wenceslas was murdered by his brother Boleslaus in the 10th century and became the patron saint of Bohemia. Boleslaus and his son extended Prague's power to Moravia and Kraków. Dobrawa of Bohemia, a daughter of Boleslaus I, took Christianity to Poland when she married Mieszko I. In the 11th century the dukes kept Moravia and lost their other conquests."
+  },
+  {
+   "id": "reyes",
+   "periodo": "1085–1230",
+   "titulo": "Un título para siempre",
+   "title": "A title for ever",
+   "texto": "El emperador premió con una corona personal a Vratislao II en 1085 y a Vladislav II de Bohemia en 1158, este por su ayuda contra Milán. En los dos casos el título murió con ellos. La costumbre de que heredara el mayor de la familia causó décadas de guerras civiles. Otakar I de Bohemia vendió su apoyo a los rivales que se disputaban el Imperio. La Bula de Oro de Sicilia, concedida por Federico II en 1212, reconoció el reino hereditario. El rey fijó después la sucesión en el hijo mayor.",
+   "text": "The emperor rewarded Vratislaus II in 1085 and Vladislaus II of Bohemia in 1158 with a personal crown, the latter for his help against Milan. In both cases the title died with them. The custom that the eldest of the family should inherit caused decades of civil war. Ottokar I of Bohemia sold his support to the rivals who disputed the Empire. The Golden Bull of Sicily, granted by Frederick II in 1212, recognised the hereditary kingdom. The king then fixed the succession on the eldest son."
+  },
+  {
+   "id": "wenceslao",
+   "periodo": "1230–1253",
+   "titulo": "Colonos, ciudades y torneos",
+   "title": "Settlers, towns and tournaments",
+   "texto": "Wenceslao I de Bohemia favoreció la llegada de colonos alemanes, que roturaron bosques y poblaron ciudades nuevas con leyes propias. A su corte llegaron poetas y la moda de los torneos. Se preparó para resistir a los mongoles en 1241, pero estos se desviaron hacia Hungría por Moravia. Su hermana Inés de Praga rechazó casarse con el emperador y fundó el primer convento de clarisas del país. Intercambió cartas con Clara de Asís y fue canonizada en 1989.",
+   "text": "Wenceslaus I of Bohemia encouraged the arrival of German settlers, who cleared forests and peopled new towns with their own laws. Poets and the fashion for tournaments reached his court. He prepared to resist the Mongols in 1241, but they turned towards Hungary through Moravia. His sister Agnes of Prague refused to marry the emperor and founded the first convent of Poor Clares in the country. She exchanged letters with Clare of Assisi and was canonised in 1989."
+  },
+  {
+   "id": "otakar",
+   "periodo": "1253–1278",
+   "titulo": "El Rey de Hierro y Oro",
+   "title": "The King of Iron and Gold",
+   "texto": "Otakar II de Bohemia obtuvo Austria en 1251, un año antes de casarse con Margarita, hermana del último duque Babenberg. Venció a los húngaros en 1260 y ganó Estiria, y más tarde Carintia y Carniola. Sus dominios llegaban de los Sudetes al Adriático. La plata de Jihlava pagaba su ejército. Los electores temieron su poder y en 1273 escogieron a Rodolfo de Habsburgo. Otakar se negó a reconocerlo, perdió Austria y murió en 1278 en la batalla de Marchfeld.",
+   "text": "Ottokar II of Bohemia obtained Austria in 1251, a year before marrying Margaret, sister of the last Babenberg duke. He defeated the Hungarians in 1260 and gained Styria, and later Carinthia and Carniola. His dominions reached from the Sudetes to the Adriatic. Silver from Jihlava paid for his army. The electors feared his power and in 1273 chose Rudolf of Habsburg. Ottokar refused to recognise him, lost Austria and died in 1278 at the battle of Marchfeld."
+  },
+  {
+   "id": "tres-coronas",
+   "periodo": "1278–1306",
+   "titulo": "Tres coronas y un asesinato",
+   "title": "Three crowns and a murder",
+   "texto": "Wenceslao II de Bohemia tenía siete años cuando murió su padre y pasó parte de su infancia retenido por su tutor, el margrave de Brandeburgo. Las minas de Kutná Hora le permitieron acuñar el grueso de Praga, una de las mejores monedas de Europa. Se hizo coronar rey de Polonia en 1300 y aceptó Hungría para su hijo. Wenceslao III de Bohemia renunció a Hungría. Murió apuñalado en Olomouc en agosto de 1306, camino de Polonia, y nunca se supo quién lo ordenó.",
+   "text": "Wenceslaus II of Bohemia was seven years old when his father died and spent part of his childhood detained by his guardian, the margrave of Brandenburg. The mines of Kutná Hora allowed him to strike the Prague groschen, one of the best coins in Europe. He had himself crowned king of Poland in 1300 and accepted Hungary for his son. Wenceslaus III of Bohemia gave up Hungary. He was stabbed to death at Olomouc in August 1306, on his way to Poland, and it was never known who ordered it."
+  },
+  {
+   "id": "herencia",
+   "periodo": "1306–1521",
+   "titulo": "Opava y la herencia de los Luxemburgo",
+   "title": "Opava and the Luxembourg inheritance",
+   "texto": "Las hermanas de Wenceslao III llevaron los derechos al trono a sus maridos. Isabel I de Bohemia se casó en 1310 con Juan de Luxemburgo, y su hijo Carlos IV hizo de Praga la capital del Imperio. Quedó una línea masculina nacida fuera del matrimonio. Nicolás I de Opava, hijo de Otakar II, recibió ese territorio en el norte de Moravia. Sus descendientes heredaron Racibórz en 1337 y se dividieron en varias ramas silesias. La última acabó en 1521.",
+   "text": "Wenceslaus III's sisters took the rights to the throne to their husbands. Elizabeth of Bohemia married John of Luxembourg in 1310, and their son Charles IV made Prague the capital of the Empire. A male line born outside marriage remained. Nicholas I of Opava, a son of Ottokar II, received that territory in the north of Moravia. His descendants inherited Racibórz in 1337 and split into several Silesian branches. The last ended in 1521."
+  }
+ ],
+ "ramas": [
+  {
+   "id": "bohemia",
+   "nombre": "Duques y reyes de Bohemia",
+   "name": "Dukes and kings of Bohemia",
+   "desde": 1158,
+   "hasta": 1306,
+   "raices": [
+    "VLAD2BOH"
+   ],
+   "miembros": [
+    "DOBRAVAPOL",
+    "JUDITBOHPOL"
+   ],
+   "texto": "De Vladislav II a Wenceslao III. Gobernaron Moravia y, en su mejor momento, Austria, Estiria, Polonia y Hungría.",
+   "text": "From Vladislaus II to Wenceslaus III. They governed Moravia and, at their height, Austria, Styria, Poland and Hungary."
+  },
+  {
+   "id": "opava",
+   "nombre": "Opava y Racibórz",
+   "name": "Opava and Racibórz",
+   "desde": 1281,
+   "hasta": 1521,
+   "raices": [
+    "NICOLAS1OPAVA"
+   ],
+   "de": "bohemia",
+   "texto": "Línea ilegítima de Otakar II, duques en Silesia hasta el siglo XVI.",
+   "text": "An illegitimate line of Ottokar II, dukes in Silesia until the 16th century."
+  }
+ ],
+ "matrimonios": [
+  {
+   "anio": 965,
+   "personas": [
+    "DOBRAVAPOL",
+    "MIESZKO1POL"
+   ],
+   "texto": "Preparó el bautismo del príncipe polaco.",
+   "text": "It prepared the baptism of the Polish prince."
+  },
+  {
+   "anio": 1205,
+   "personas": [
+    "DAGMARBOH",
+    "VALDEMAR2DEN"
+   ],
+   "texto": "Dagmar fue una reina muy querida en Dinamarca y protagoniza baladas populares.",
+   "text": "Dagmar was a much-loved queen in Denmark and is the heroine of folk ballads."
+  },
+  {
+   "anio": 1261,
+   "personas": [
+    "OTAK2",
+    "CUNH"
+   ],
+   "texto": "Otakar se separó de Margarita, que no le había dado hijos. Cunegunda, nieta del rey de Hungría, fue madre del heredero.",
+   "text": "Ottokar left Margaret, who had given him no children. Kunigunde, a granddaughter of the king of Hungary, was the mother of the heir."
+  },
+  {
+   "anio": 1285,
+   "personas": [
+    "WEN2",
+    "JUDH"
+   ],
+   "texto": "Selló la paz con los Habsburgo.",
+   "text": "It sealed the peace with the Habsburgs."
+  },
+  {
+   "anio": 1310,
+   "personas": [
+    "ISAB1B",
+    "JUAN1B"
+   ],
+   "texto": "Llevó Bohemia a los Luxemburgo.",
+   "text": "It took Bohemia to the Luxembourgs."
+  }
+ ],
+ "maximo": 1301,
+ "cortes": [
+  1165,
+  1200,
+  1212,
+  1225,
+  1235,
+  1245,
+  1250,
+  1255,
+  1262,
+  1271,
+  1277,
+  1290,
+  1301,
+  1302,
+  1306,
+  1325,
+  1340,
+  1370
+ ],
+ "cronologia": [
+  {
+   "anio": 935,
+   "texto": "Asesinato de san Wenceslao, según la fecha más aceptada.",
+   "text": "Murder of Saint Wenceslas, on the most widely accepted date."
+  },
+  {
+   "anio": 1158,
+   "texto": "Vladislav II recibe una corona personal.",
+   "text": "Vladislaus II receives a personal crown."
+  },
+  {
+   "anio": 1212,
+   "texto": "Federico II reconoce el reino hereditario.",
+   "text": "Frederick II recognises the hereditary kingdom."
+  },
+  {
+   "anio": 1251,
+   "texto": "Otakar II obtiene Austria.",
+   "text": "Ottokar II obtains Austria."
+  },
+  {
+   "anio": 1260,
+   "texto": "Victoria sobre los húngaros en Kressenbrunn.",
+   "text": "Victory over the Hungarians at Kressenbrunn."
+  },
+  {
+   "anio": 1278,
+   "texto": "Otakar II muere en Marchfeld.",
+   "text": "Ottokar II dies at Marchfeld."
+  },
+  {
+   "anio": 1300,
+   "texto": "Wenceslao II es coronado rey de Polonia.",
+   "text": "Wenceslaus II is crowned king of Poland."
+  },
+  {
+   "anio": 1306,
+   "texto": "Asesinato de Wenceslao III.",
+   "text": "Murder of Wenceslaus III."
+  },
+  {
+   "anio": 1521,
+   "texto": "Se extingue la línea de Opava.",
+   "text": "The Opava line dies out."
+  }
+ ],
+ "conEnlace": [
+  "ROD1HAB",
+  "FED2HOH",
+  "CARLOS4",
+  "JUAN1B",
+  "OTAK2",
+  "OTAK1",
+  "WEN2",
+  "WEN3",
+  "MIESZKO1POL",
+  "VLAD2BOH"
+ ]
+}

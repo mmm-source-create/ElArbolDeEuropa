@@ -6,6 +6,70 @@
   "Borbón-Orleans",
   "Borbón-Parma"
  ],
+ "fundador": {
+  "id": "ROB1CLER",
+  "texto": "Hijo menor de san Luis. Su boda con Beatriz, heredera del señorío de Borbón, dio nombre y tierras a la nueva casa.",
+  "text": "A younger son of Saint Louis. His wedding to Beatrice, heiress of the lordship of Bourbon, gave the new house its name and lands."
+ },
+ "capitulos": [
+  {
+   "id": "origen",
+   "periodo": "1272–1410",
+   "titulo": "De un señorío del centro de Francia a un ducado",
+   "title": "From a lordship in central France to a duchy",
+   "texto": "Roberto de Clermont, hijo del rey Luis IX, se casó en 1272 con Beatriz, heredera del señorío de Borbón. Su hijo Luis I de Borbón recibió en 1327 el título de duque. La familia sirvió a los Valois en la guerra de los Cien Años: Pedro I de Borbón murió en Poitiers en 1356 y Jaime I de Borbón-La Marche, de heridas de combate, en 1362. Luis II de Borbón, tío del joven Carlos VI, formó parte del consejo que gobernó el reino durante su minoría.",
+   "text": "Robert of Clermont, a son of King Louis IX, married Beatrice, heiress of the lordship of Bourbon, in 1272. His son Louis I of Bourbon received the title of duke in 1327. The family served the Valois in the Hundred Years' War: Peter I of Bourbon died at Poitiers in 1356 and James I of Bourbon-La Marche of battle wounds in 1362. Louis II of Bourbon, uncle of the young Charles VI, was part of the council that governed the kingdom during his minority."
+  },
+  {
+   "id": "ducado",
+   "periodo": "1410–1527",
+   "titulo": "El último gran ducado",
+   "title": "The last great duchy",
+   "texto": "En el siglo XV los duques reunieron el Borbonesado, Auvernia y Forez en un Estado casi autónomo. Pedro II de Borbón se casó con Ana de Francia, hija de Luis XI, y los dos dirigieron el reino durante la minoría de Carlos VIII. Su hija Susana de Borbón se casó con un primo, Carlos III de Borbón, condestable de Francia. Cuando el rey le disputó la herencia, Carlos se pasó en 1523 al servicio del emperador. Murió en 1527 en el asalto de Roma, y la corona se quedó con sus tierras.",
+   "text": "In the 15th century the dukes brought the Bourbonnais, Auvergne and Forez together in an almost autonomous state. Peter II of Bourbon married Anne of France, daughter of Louis XI, and the two directed the kingdom during the minority of Charles VIII. Their daughter Suzanne of Bourbon married a cousin, Charles III of Bourbon, constable of France. When the king disputed his inheritance, Charles entered the emperor's service in 1523. He died in 1527 in the assault on Rome, and the crown kept his lands."
+  },
+  {
+   "id": "trono",
+   "periodo": "1527–1610",
+   "titulo": "De Vendôme al trono",
+   "title": "From Vendôme to the throne",
+   "texto": "La jefatura pasó a la línea de Vendôme. Antonio de Borbón fue rey consorte de Navarra por su boda con Juana III de Navarra, y su hermano Luis I de Borbón-Condé dirigió a los protestantes en las guerras de religión. Cuando el último Valois murió sin hijos en 1589, el heredero era un pariente muy lejano por línea masculina: Enrique IV de Francia. Tuvo que conquistar su reino, se hizo católico en 1593 y concedió en 1598 el Edicto de Nantes. Fue asesinado en 1610.",
+   "text": "The headship passed to the Vendôme line. Antoine of Bourbon was king consort of Navarre through his wedding to Jeanne III of Navarre, and his brother Louis I of Bourbon-Condé led the Protestants in the wars of religion. When the last Valois died childless in 1589, the heir was a very distant relative in the male line: Henry IV of France. He had to conquer his own kingdom, became a Catholic in 1593 and granted the Edict of Nantes in 1598. He was murdered in 1610."
+  },
+  {
+   "id": "absoluta",
+   "periodo": "1610–1715",
+   "titulo": "La monarquía de Luis XIV",
+   "title": "The monarchy of Louis XIV",
+   "texto": "Luis XIII de Francia gobernó con el cardenal Richelieu y llevó a Francia a la guerra contra los Habsburgo. Luis XIV de Francia heredó con cuatro años y, tras la revuelta de la Fronda, asumió el gobierno en persona en 1661. Fijó la corte en Versalles, extendió las fronteras hacia el Rin y los Países Bajos y revocó el Edicto de Nantes en 1685. Su hermano Felipe I de Orleans fundó la rama de Orleans. Las guerras contra casi toda Europa dejaron el reino agotado a su muerte.",
+   "text": "Louis XIII of France governed with Cardinal Richelieu and took France to war against the Habsburgs. Louis XIV of France inherited at the age of four and, after the revolt of the Fronde, took up government in person in 1661. He settled the court at Versailles, pushed the borders towards the Rhine and the Low Countries and revoked the Edict of Nantes in 1685. His brother Philip I of Orléans founded the Orléans branch. The wars against almost all of Europe left the kingdom exhausted at his death."
+  },
+  {
+   "id": "espana",
+   "periodo": "1700–1788",
+   "titulo": "España, Nápoles y Parma",
+   "title": "Spain, Naples and Parma",
+   "texto": "Carlos II de España, sin hijos, nombró heredero a un nieto de Luis XIV. Felipe V de España conservó el trono tras una guerra europea, a cambio de renunciar a la corona francesa y de perder los Países Bajos y los dominios de Italia. Su segunda mujer, Isabel Farnesio, buscó Estados italianos para sus hijos. Carlos III de España conquistó Nápoles y Sicilia en 1734 y las dejó en 1759 a su hijo Fernando IV de Nápoles. Parma quedó en 1748 para su hermano Felipe. Los pactos de familia unieron la política de las dos coronas.",
+   "text": "Charles II of Spain, who had no children, named a grandson of Louis XIV as his heir. Philip V of Spain kept the throne after a European war, in exchange for renouncing the French crown and losing the Low Countries and the Italian dominions. His second wife, Elisabeth Farnese, sought Italian states for her sons. Charles III of Spain conquered Naples and Sicily in 1734 and left them in 1759 to his son Ferdinand IV of Naples. Parma went to his brother Philip in 1748. The family compacts joined the policies of the two crowns."
+  },
+  {
+   "id": "revolucion",
+   "periodo": "1789–1815",
+   "titulo": "Revolución y exilio",
+   "title": "Revolution and exile",
+   "texto": "Luis XVI de Francia convocó en 1789 los Estados Generales y perdió el control de los acontecimientos. La monarquía fue abolida en 1792 y el rey, guillotinado en enero de 1793. Napoleón expulsó después a las otras ramas: Nápoles cayó en 1806, y Carlos IV de España y Fernando VII de España renunciaron en Bayona en 1808. A cambio de Parma, la familia recibió por unos años el Reino de Etruria. La caída del Imperio devolvió a Luis XVIII de Francia y a Fernando VII a sus tronos en 1814.",
+   "text": "Louis XVI of France summoned the Estates General in 1789 and lost control of events. The monarchy was abolished in 1792 and the king was guillotined in January 1793. Napoleon then expelled the other branches: Naples fell in 1806, and Charles IV of Spain and Ferdinand VII of Spain gave up their rights at Bayonne in 1808. In exchange for Parma, the family received the Kingdom of Etruria for a few years. The fall of the Empire brought Louis XVIII of France and Ferdinand VII back to their thrones in 1814."
+  },
+  {
+   "id": "continuidad",
+   "periodo": "Desde 1815",
+   "period": "Since 1815",
+   "titulo": "Un trono que continúa",
+   "title": "A throne that continues",
+   "texto": "En Francia la rama mayor perdió la corona en la revolución de julio de 1830, y la de Orleans, que la sustituyó, en la de febrero de 1848. Los reinos italianos desaparecieron con la unificación: Parma en 1859 y las Dos Sicilias en 1861. En España la familia ha reinado con interrupciones hasta hoy. De la línea de Parma descienden también, por vía masculina, los grandes duques de Luxemburgo desde 1964.",
+   "text": "In France the senior branch lost the crown in the July revolution of 1830, and the Orléans branch, which replaced it, in that of February 1848. The Italian kingdoms disappeared with unification: Parma in 1859 and the Two Sicilies in 1861. In Spain the family has reigned, with interruptions, to this day. The grand dukes of Luxembourg have also descended in the male line from the Parma branch since 1964."
+  }
+ ],
  "ramas": [
   {
    "id": "duques",
@@ -145,6 +209,140 @@
    "text": "The peace of Aix-la-Chapelle gave Parma in 1748 to Philip, a younger son of Philip V. His descendants also governed Etruria and Lucca."
   }
  ],
+ "matrimonios": [
+  {
+   "anio": 1505,
+   "personas": [
+    "CARLOS3BORBON",
+    "SUSANABORBON"
+   ],
+   "texto": "Reunió las dos líneas del ducado. La muerte de Susana sin hijos abrió el pleito que acabó con él.",
+   "text": "It joined the two lines of the duchy. Suzanne's death without children opened the lawsuit that ended it."
+  },
+  {
+   "anio": 1548,
+   "personas": [
+    "ANTONIOBORBON",
+    "JUANA3NAV"
+   ],
+   "texto": "Aportó Navarra, Bearne y Foix. Su hijo fue Enrique IV.",
+   "text": "It brought Navarre, Béarn and Foix. Their son was Henry IV."
+  },
+  {
+   "anio": 1600,
+   "personas": [
+    "ENRIQ4FRA",
+    "MARIADEMEDICI"
+   ],
+   "texto": "Dio a la nueva dinastía el heredero que faltaba y a María, la regencia de 1610.",
+   "text": "It gave the new dynasty the heir it lacked and Marie the regency of 1610."
+  },
+  {
+   "anio": 1660,
+   "personas": [
+    "LUIS14FRA",
+    "MARIATERESAESP"
+   ],
+   "texto": "Selló la paz con España. De este enlace procedían los derechos de los Borbones al trono español.",
+   "text": "It sealed the peace with Spain. The Bourbon rights to the Spanish throne came from this marriage."
+  },
+  {
+   "anio": 1714,
+   "personas": [
+    "FEL5ESP",
+    "ISABELFARNESIO"
+   ],
+   "texto": "Llevó la herencia de los Farnesio, Parma y Plasencia, a los hijos de este matrimonio.",
+   "text": "It took the Farnese inheritance, Parma and Piacenza, to the children of this marriage."
+  }
+ ],
  "maximo": 1700,
- "cortes": [1335, 1355, 1380, 1420, 1470, 1515, 1560, 1600, 1650, 1690, 1700, 1720, 1750, 1780, 1804, 1815]
+ "cortes": [
+  1335,
+  1355,
+  1380,
+  1420,
+  1470,
+  1515,
+  1560,
+  1600,
+  1650,
+  1690,
+  1700,
+  1720,
+  1750,
+  1780,
+  1804,
+  1815
+ ],
+ "cronologia": [
+  {
+   "anio": 1272,
+   "texto": "Roberto de Clermont se casa con la heredera de Borbón.",
+   "text": "Robert of Clermont marries the heiress of Bourbon."
+  },
+  {
+   "anio": 1327,
+   "texto": "Borbón se convierte en ducado.",
+   "text": "Bourbon becomes a duchy."
+  },
+  {
+   "anio": 1527,
+   "texto": "Carlos III de Borbón muere en el asalto de Roma.",
+   "text": "Charles III of Bourbon dies in the assault on Rome."
+  },
+  {
+   "anio": 1589,
+   "texto": "Enrique IV hereda la corona de Francia.",
+   "text": "Henry IV inherits the crown of France."
+  },
+  {
+   "anio": 1598,
+   "texto": "Se firma el Edicto de Nantes.",
+   "text": "The Edict of Nantes is signed."
+  },
+  {
+   "anio": 1661,
+   "texto": "Luis XIV empieza a gobernar en persona.",
+   "text": "Louis XIV begins to govern in person."
+  },
+  {
+   "anio": 1700,
+   "texto": "Felipe V es proclamado rey de España.",
+   "text": "Philip V is proclaimed king of Spain."
+  },
+  {
+   "anio": 1734,
+   "texto": "El futuro Carlos III conquista Nápoles.",
+   "text": "The future Charles III conquers Naples."
+  },
+  {
+   "anio": 1793,
+   "texto": "Luis XVI es ejecutado en París.",
+   "text": "Louis XVI is executed in Paris."
+  },
+  {
+   "anio": 1808,
+   "texto": "Carlos IV y Fernando VII renuncian al trono en Bayona.",
+   "text": "Charles IV and Ferdinand VII give up the throne at Bayonne."
+  },
+  {
+   "anio": 1830,
+   "texto": "Termina el reinado de la rama mayor en Francia.",
+   "text": "The reign of the senior branch ends in France."
+  }
+ ],
+ "conEnlace": [
+  "LUIS9",
+  "CARLOS6FRA",
+  "ANAFRA",
+  "CARLOS8FRA",
+  "JUANA3NAV",
+  "ISABELFARNESIO",
+  "CARLOS2ESP",
+  "FEL5ESP",
+  "LUIS14FRA",
+  "CARLOS3ESP",
+  "ENRIQ4FRA"
+ ]
 }

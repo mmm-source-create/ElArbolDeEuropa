@@ -1,0 +1,237 @@
+{
+ "casa": "Estuardo",
+ "linaje": [
+  "Estuardo"
+ ],
+ "fundador": {
+  "id": "WALTERSTEWART6",
+  "texto": "Senescal de Escocia. Su familia tomó el apellido de ese cargo hereditario, y su boda con la hija de Roberto Bruce le dio derecho al trono.",
+  "text": "Steward of Scotland. His family took its surname from that hereditary office, and his wedding to Robert Bruce's daughter gave it a right to the throne."
+ },
+ "capitulos": [
+  {
+   "id": "senescales",
+   "periodo": "1315–1406",
+   "titulo": "De senescales a reyes",
+   "title": "From stewards to kings",
+   "texto": "Los antepasados de la casa, de origen bretón, llegaron a Escocia en el siglo XII y administraban la casa del rey. Walter Stewart se casó con Marjorie Bruce hacia 1315. Su hijo Roberto II de Escocia sucedió en 1371 a su tío David II, que no tuvo hijos. Era ya mayor y dejó el gobierno en manos de sus hijos. Roberto III de Escocia, enfermo, tampoco dominó a su hermano, el duque de Albany. Quiso poner a salvo a su heredero en Francia, pero los ingleses apresaron el barco en 1406.",
+   "text": "The ancestors of the house, of Breton origin, arrived in Scotland in the 12th century and ran the king's household. Walter Stewart married Marjorie Bruce around 1315. Their son Robert II of Scotland succeeded his uncle David II, who had no children, in 1371. He was already old and left government to his sons. Robert III of Scotland, a sick man, did not control his brother, the duke of Albany, either. He tried to send his heir to safety in France, but the English seized the ship in 1406."
+  },
+  {
+   "id": "jacobos",
+   "periodo": "1406–1513",
+   "titulo": "Cuatro reyes llamados Jacobo",
+   "title": "Four kings called James",
+   "texto": "Jacobo I de Escocia pasó dieciocho años cautivo en Inglaterra. Al volver sometió a los nobles, y un grupo de ellos lo mató en Perth en 1437. Jacobo II de Escocia destruyó el poder de los Douglas y murió en 1460 al estallar uno de sus cañones. Jacobo III de Escocia obtuvo las Orcadas y las Shetland como dote de su mujer danesa y murió en una rebelión. Jacobo IV de Escocia fue un rey culto que habló gaélico y construyó una armada. Cayó en 1513 en Flodden, luchando contra los ingleses.",
+   "text": "James I of Scotland spent eighteen years as a captive in England. On his return he subdued the nobles, and a group of them killed him at Perth in 1437. James II of Scotland destroyed the power of the Douglases and died in 1460 when one of his cannons burst. James III of Scotland obtained Orkney and Shetland as the dowry of his Danish wife and died in a rebellion. James IV of Scotland was a cultured king who spoke Gaelic and built a navy. He fell at Flodden in 1513, fighting the English."
+  },
+  {
+   "id": "maria",
+   "periodo": "1513–1587",
+   "titulo": "María, reina de Escocia",
+   "title": "Mary, queen of Scots",
+   "texto": "Jacobo V de Escocia murió en 1542, pocos días después de nacer su única hija legítima. María I de Escocia se crio en Francia y fue reina de ese país durante diecisiete meses. Volvió viuda a un reino que acababa de hacerse protestante. Se casó con su primo Enrique Estuardo, lord Darnley, que murió en una explosión en 1567. La boda de la reina con el principal sospechoso provocó una rebelión, y tuvo que abdicar. Huyó a Inglaterra, donde Isabel I la tuvo presa y firmó su ejecución en 1587.",
+   "text": "James V of Scotland died in 1542, a few days after the birth of his only legitimate daughter. Mary I of Scotland was brought up in France and was queen of that country for seventeen months. She returned a widow to a kingdom that had just become Protestant. She married her cousin Henry Stuart, Lord Darnley, who died in an explosion in 1567. The queen's wedding to the chief suspect provoked a rebellion, and she had to abdicate. She fled to England, where Elizabeth I kept her prisoner and signed her execution in 1587."
+  },
+  {
+   "id": "union",
+   "periodo": "1603–1649",
+   "titulo": "Tres reinos y una guerra civil",
+   "title": "Three kingdoms and a civil war",
+   "texto": "Jacobo I de Inglaterra, sexto de su nombre en Escocia, heredó el trono inglés en 1603. Encargó la traducción de la Biblia que lleva su nombre y sobrevivió a la Conspiración de la Pólvora. Defendía que el rey solo respondía ante Dios. Su hijo Carlos I de Inglaterra gobernó once años sin Parlamento y quiso imponer en Escocia la liturgia inglesa. La guerra civil empezó en 1642. Carlos fue vencido, juzgado y decapitado en Londres en enero de 1649.",
+   "text": "James I of England, the sixth of his name in Scotland, inherited the English throne in 1603. He commissioned the translation of the Bible that bears his name and survived the Gunpowder Plot. He held that the king answered only to God. His son Charles I of England governed for eleven years without a Parliament and tried to impose the English liturgy on Scotland. The civil war began in 1642. Charles was defeated, tried and beheaded in London in January 1649."
+  },
+  {
+   "id": "restauracion",
+   "periodo": "1660–1688",
+   "titulo": "Restauración y revolución",
+   "title": "Restoration and revolution",
+   "texto": "Tras la república de Cromwell, el Parlamento llamó a Carlos II de Inglaterra en 1660. Reabrió los teatros, apoyó a la Royal Society y vio Londres sufrir la peste y el gran incendio. No tuvo hijos legítimos. Su hermano Jacobo II de Inglaterra era católico, y el nacimiento de un heredero en 1688 alarmó a los protestantes. Un grupo de nobles pidió ayuda a su yerno, Guillermo III de Inglaterra. Jacobo huyó a Francia y el Parlamento ofreció la corona a su hija María y a Guillermo.",
+   "text": "After Cromwell's republic, Parliament called back Charles II of England in 1660. He reopened the theatres, supported the Royal Society and saw London suffer the plague and the great fire. He had no legitimate children. His brother James II of England was a Catholic, and the birth of an heir in 1688 alarmed the Protestants. A group of nobles asked his son-in-law, William III of England, for help. James fled to France and Parliament offered the crown to his daughter Mary and to William."
+  },
+  {
+   "id": "final",
+   "periodo": "1689–1807",
+   "titulo": "Dos reinas y los jacobitas",
+   "title": "Two queens and the Jacobites",
+   "texto": "María II de Inglaterra y Guillermo aceptaron la Declaración de Derechos, que limitó el poder de la corona. Ana Estuardo fue en 1707 la primera soberana del Reino de Gran Bretaña, nacido de la unión de Inglaterra y Escocia. Sus hijos murieron antes que ella, y en 1714 el trono pasó a los Hannover, descendientes protestantes de Isabel Estuardo. Los partidarios de la línea católica se levantaron en 1715 y en 1745, hasta la derrota de Culloden. El último Estuardo de esa línea fue cardenal y murió en 1807.",
+   "text": "Mary II of England and William accepted the Declaration of Rights, which limited the power of the crown. In 1707 Anne was the first sovereign of the Kingdom of Great Britain, born of the union of England and Scotland. Her children died before her, and in 1714 the throne passed to the Hanoverians, Protestant descendants of Elizabeth Stuart. The supporters of the Catholic line rose in 1715 and 1745, until the defeat at Culloden. The last Stuart of that line was a cardinal and died in 1807."
+  }
+ ],
+ "ramas": [
+  {
+   "id": "escocia",
+   "nombre": "Reyes de Escocia",
+   "name": "Kings of Scotland",
+   "desde": 1371,
+   "hasta": 1587,
+   "raices": [
+    "WALTERSTEWART6"
+   ],
+   "miembros": [
+    "MARGESCOCIA"
+   ],
+   "texto": "De Roberto II a María I, que cierra la línea directa.",
+   "text": "From Robert II to Mary I, who closes the direct line."
+  },
+  {
+   "id": "lennox",
+   "nombre": "De Lennox a los tres reinos",
+   "name": "From Lennox to the three kingdoms",
+   "desde": 1567,
+   "hasta": 1714,
+   "raices": [
+    "MATEOESTUARDO"
+   ],
+   "de": "escocia",
+   "texto": "Mateo Estuardo, conde de Lennox, descendía de otra rama de los senescales. Por su hijo Enrique, marido de María I, todos los reyes desde Jacobo VI pertenecen por línea masculina a esta rama.",
+   "text": "Matthew Stuart, earl of Lennox, descended from another branch of the stewards. Through his son Henry, husband of Mary I, all the kings from James VI belong in the male line to this branch."
+  }
+ ],
+ "matrimonios": [
+  {
+   "anio": 1315,
+   "personas": [
+    "WALTERSTEWART6",
+    "MARJORIEBRUCE"
+   ],
+   "texto": "Dio a los senescales el derecho a la corona de Escocia.",
+   "text": "It gave the stewards their right to the crown of Scotland."
+  },
+  {
+   "anio": 1469,
+   "personas": [
+    "JAMES3SCOT",
+    "MARGDINESCOCIA"
+   ],
+   "texto": "La dote trajo las Orcadas y las Shetland.",
+   "text": "The dowry brought Orkney and Shetland."
+  },
+  {
+   "anio": 1503,
+   "personas": [
+    "JACOBO4ESCOCIA",
+    "MARGARETTUDOR"
+   ],
+   "texto": "De esta boda con una Tudor nació el derecho de Jacobo VI al trono inglés.",
+   "text": "James VI's right to the English throne came from this wedding to a Tudor."
+  },
+  {
+   "anio": 1565,
+   "personas": [
+    "MARIAESTUARDO",
+    "ENRIQUEDARNLEY"
+   ],
+   "texto": "Unió a dos nietos de Margarita Tudor. Su hijo reinó en los dos países.",
+   "text": "It joined two grandchildren of Margaret Tudor. Their son reigned in both countries."
+  },
+  {
+   "anio": 1625,
+   "personas": [
+    "CARLOS1ING",
+    "ENRIQUETAMARIA"
+   ],
+   "texto": "Una reina católica en un reino protestante alimentó las sospechas contra el rey.",
+   "text": "A Catholic queen in a Protestant kingdom fed suspicion against the king."
+  },
+  {
+   "anio": 1677,
+   "personas": [
+    "MARY2ING",
+    "WILLIAM3ORANGE"
+   ],
+   "texto": "Abrió a Guillermo el camino al trono en 1689.",
+   "text": "It opened the way to the throne for William in 1689."
+  }
+ ],
+ "maximo": 1713,
+ "cortes": [
+  1380,
+  1400,
+  1425,
+  1450,
+  1470,
+  1500,
+  1530,
+  1560,
+  1590,
+  1610,
+  1640,
+  1670,
+  1687,
+  1692,
+  1705,
+  1710,
+  1713
+ ],
+ "cronologia": [
+  {
+   "anio": 1371,
+   "texto": "Roberto II es el primer rey de la casa.",
+   "text": "Robert II is the first king of the house."
+  },
+  {
+   "anio": 1437,
+   "texto": "Asesinato de Jacobo I de Escocia.",
+   "text": "Murder of James I of Scotland."
+  },
+  {
+   "anio": 1513,
+   "texto": "Jacobo IV muere en Flodden.",
+   "text": "James IV dies at Flodden."
+  },
+  {
+   "anio": 1567,
+   "texto": "María I abdica en su hijo.",
+   "text": "Mary I abdicates in favour of her son."
+  },
+  {
+   "anio": 1587,
+   "texto": "María I es ejecutada en Inglaterra.",
+   "text": "Mary I is executed in England."
+  },
+  {
+   "anio": 1603,
+   "texto": "Jacobo VI hereda Inglaterra.",
+   "text": "James VI inherits England."
+  },
+  {
+   "anio": 1649,
+   "texto": "Carlos I es decapitado.",
+   "text": "Charles I is beheaded."
+  },
+  {
+   "anio": 1660,
+   "texto": "Restauración de Carlos II.",
+   "text": "Restoration of Charles II."
+  },
+  {
+   "anio": 1688,
+   "texto": "Jacobo II pierde el trono.",
+   "text": "James II loses the throne."
+  },
+  {
+   "anio": 1707,
+   "texto": "Inglaterra y Escocia forman el Reino de Gran Bretaña.",
+   "text": "England and Scotland form the Kingdom of Great Britain."
+  },
+  {
+   "anio": 1714,
+   "texto": "Muere Ana, última soberana de la casa.",
+   "text": "Anne, the last sovereign of the house, dies."
+  }
+ ],
+ "conEnlace": [
+  "ROBERT2SCOT",
+  "MARIAESTUARDO",
+  "ISABEL1ING",
+  "JACOBO1ING",
+  "WILLIAM3ORANGE",
+  "JAMES1SCOT",
+  "CARLOS1ING",
+  "CARLOS2ING",
+  "ISABELSTUARTPAL",
+  "ENRIQUEDARNLEY",
+  "MARGDINESCOCIA"
+ ]
+}

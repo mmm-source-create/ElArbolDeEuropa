@@ -1,0 +1,269 @@
+{
+ "casa": "Barcelona",
+ "linaje": [
+  "Barcelona",
+  "Barcelona-Sicilia"
+ ],
+ "fundador": {
+  "id": "WIFREDO1BAR",
+  "texto": "Conde de Urgel y Cerdaña desde 870 y de Barcelona desde 878. Dejó los condados en herencia a sus hijos.",
+  "text": "Count of Urgell and Cerdanya from 870 and of Barcelona from 878. He left the counties to his sons as an inheritance."
+ },
+ "capitulos": [
+  {
+   "id": "condes",
+   "periodo": "870–1017",
+   "titulo": "Condes en la frontera",
+   "title": "Counts on the frontier",
+   "texto": "Los reyes francos habían creado condados al sur de los Pirineos para defenderse de al-Ándalus. Wifredo I de Barcelona, llamado el Velloso, fue el último conde nombrado por un rey y el primero que transmitió el cargo a sus hijos. Repobló Osona y fundó los monasterios de Ripoll y San Juan de las Abadesas. En 985 Almanzor saqueó Barcelona. Borrell II de Barcelona pidió ayuda al rey franco y no la recibió, y desde 988 dejó de renovarle el juramento. En la práctica los condes ya eran independientes.",
+   "text": "The Frankish kings had created counties south of the Pyrenees to defend themselves from al-Andalus. Wilfred I of Barcelona, called the Hairy, was the last count appointed by a king and the first who passed the office on to his sons. He resettled Osona and founded the monasteries of Ripoll and Sant Joan de les Abadesses. In 985 Almanzor sacked Barcelona. Borrell II of Barcelona asked the Frankish king for help and did not receive it, and from 988 he stopped renewing his oath. In practice the counts were already independent."
+  },
+  {
+   "id": "expansion",
+   "periodo": "1017–1137",
+   "titulo": "Usatges, parias y Provenza",
+   "title": "Usatges, tribute and Provence",
+   "texto": "Berenguer Ramón I de Barcelona apenas pudo frenar a los señores que levantaban castillos por su cuenta. Su hijo Ramón Berenguer I de Barcelona los sometió, cobró tributos a los reinos musulmanes y compró Carcasona. A su tiempo se remonta el núcleo de los Usatges, la compilación del derecho feudal catalán. Sus dos hijos gemelos gobernaron juntos hasta que uno fue asesinado en 1082. Ramón Berenguer III de Barcelona ganó Provenza por matrimonio y atacó Mallorca con los pisanos.",
+   "text": "Berenguer Ramon I of Barcelona could barely restrain the lords who raised castles on their own account. His son Ramon Berenguer I of Barcelona subdued them, collected tribute from the Muslim kingdoms and bought Carcassonne. The core of the Usatges, the compilation of Catalan feudal law, goes back to his time. His twin sons governed together until one of them was murdered in 1082. Ramon Berenguer III of Barcelona gained Provence by marriage and attacked Majorca with the Pisans."
+  },
+  {
+   "id": "corona",
+   "periodo": "1137–1213",
+   "titulo": "La Corona de Aragón",
+   "title": "The Crown of Aragon",
+   "texto": "En 1137 Ramiro II de Aragón prometió a su hija Petronila, de un año, con Ramón Berenguer IV de Barcelona y le entregó el gobierno del reino. El conde tomó Tortosa y Lérida, y nunca se tituló rey. Su hijo Alfonso II de Aragón fue el primero que reunió el reino y el condado, dos países con leyes propias bajo un mismo soberano. Pedro II de Aragón venció a los almohades en Las Navas en 1212. Al año siguiente murió en Muret, defendiendo a sus vasallos occitanos frente a los cruzados de Simón de Montfort.",
+   "text": "In 1137 Ramiro II of Aragon betrothed his one-year-old daughter Petronilla to Ramon Berenguer IV of Barcelona and handed him the government of the kingdom. The count took Tortosa and Lleida, and never called himself king. His son Alfonso II of Aragon was the first to join the kingdom and the county, two lands with their own laws under one sovereign. Peter II of Aragon defeated the Almohads at Las Navas in 1212. The following year he died at Muret, defending his Occitan vassals against Simon de Montfort's crusaders."
+  },
+  {
+   "id": "mediterraneo",
+   "periodo": "1213–1327",
+   "titulo": "Mallorca, Valencia y Sicilia",
+   "title": "Majorca, Valencia and Sicily",
+   "texto": "Jaime I de Aragón heredó con cinco años. Conquistó Mallorca en 1229 y Valencia en 1238, y dictó el libro que cuenta su propia vida. En 1258 renunció a casi todos sus derechos al norte de los Pirineos. Pedro III de Aragón, casado con la heredera de los Hohenstaufen, aceptó en 1282 la corona que le ofrecían los sicilianos y resistió la invasión francesa. Jaime II de Aragón cedió la isla para firmar la paz, pero su hermano Federico II de Sicilia se quedó con ella. En compensación, Jaime conquistó Cerdeña.",
+   "text": "James I of Aragon inherited at the age of five. He conquered Majorca in 1229 and Valencia in 1238, and dictated the book that tells his own life. In 1258 he gave up almost all his rights north of the Pyrenees. Peter III of Aragon, married to the Hohenstaufen heiress, accepted the crown the Sicilians offered him in 1282 and withstood the French invasion. James II of Aragon gave up the island to sign a peace, but his brother Frederick II of Sicily kept it. In compensation, James conquered Sardinia."
+  },
+  {
+   "id": "ceremonioso",
+   "periodo": "1327–1387",
+   "titulo": "Pedro el Ceremonioso",
+   "title": "Peter the Ceremonious",
+   "texto": "Pedro IV de Aragón reinó cincuenta y un años. Quitó Mallorca a sus parientes en 1343 y derrotó en 1348 a los nobles de la Unión, cuyos privilegios rasgó con su puñal según la tradición. La peste mató ese año a gran parte de sus súbditos. La guerra contra Pedro I de Castilla duró una década y vació las arcas. Para pagarla tuvo que negociar con las Cortes, de las que nació una diputación permanente en Cataluña. Fijó por escrito el ceremonial de su palacio y creó el archivo de la corona.",
+   "text": "Peter IV of Aragon reigned for fifty-one years. He took Majorca from his relatives in 1343 and in 1348 defeated the nobles of the Union, whose privileges he tore up with his dagger according to tradition. That year the plague killed many of his subjects. The war against Peter I of Castile lasted a decade and emptied the treasury. To pay for it he had to negotiate with the Cortes, from which a permanent deputation arose in Catalonia. He set down the ceremonial of his palace in writing and gave the crown's archive its regulations."
+  },
+  {
+   "id": "final",
+   "periodo": "1387–1410",
+   "titulo": "Dos hermanos y un trono vacío",
+   "title": "Two brothers and an empty throne",
+   "texto": "Juan I de Aragón prefirió la caza y la música a los asuntos del reino y murió durante una cacería en 1396 sin hijos varones. Le sucedió su hermano Martín I de Aragón. El hijo de este, Martín el Joven de Sicilia, estaba casado con la reina María de Sicilia y había vuelto a unir la isla con la familia. Murió en Cerdeña en 1409, y el padre lo heredó. Martín I falleció al año siguiente sin haber nombrado sucesor. Dos años de disputas terminaron en Caspe con la elección de un Trastámara.",
+   "text": "John I of Aragon preferred hunting and music to the affairs of the kingdom and died during a hunt in 1396 without sons. His brother Martin I of Aragon succeeded him. Martin's son, Martin the Younger of Sicily, was married to Queen Maria of Sicily and had joined the island to the family again. He died in Sardinia in 1409, and his father inherited from him. Martin I died the next year without having named a successor. Two years of disputes ended at Caspe with the election of a Trastámara."
+  }
+ ],
+ "ramas": [
+  {
+   "id": "condes",
+   "nombre": "Condes de Barcelona",
+   "name": "Counts of Barcelona",
+   "desde": 870,
+   "hasta": 1162,
+   "raices": [
+    "WIFREDO1BAR"
+   ],
+   "texto": "De Wifredo I a Ramón Berenguer IV. En nueve generaciones pasaron de la frontera franca al gobierno de Aragón.",
+   "text": "From Wilfred I to Ramon Berenguer IV. In nine generations they went from the Frankish frontier to the government of Aragon."
+  },
+  {
+   "id": "provenza1",
+   "nombre": "Primera línea de Provenza",
+   "name": "First line of Provence",
+   "desde": 1131,
+   "hasta": 1166,
+   "raices": [
+    "BERENGUERRAMONPROV"
+   ],
+   "de": "condes",
+   "texto": "Un hijo menor de Ramón Berenguer III gobernó Provenza y la dejó a su único hijo, muerto ante Niza en 1166.",
+   "text": "A younger son of Ramon Berenguer III governed Provence and left it to his only son, who died before Nice in 1166."
+  },
+  {
+   "id": "aragon",
+   "nombre": "Reyes de Aragón",
+   "name": "Kings of Aragon",
+   "desde": 1164,
+   "hasta": 1410,
+   "raices": [
+    "ALF2AR"
+   ],
+   "de": "condes",
+   "texto": "De Alfonso II a Martín I, reyes de Aragón y condes de Barcelona, y también de Mallorca, Valencia y Cerdeña.",
+   "text": "From Alfonso II to Martin I, kings of Aragon and counts of Barcelona, and also of Majorca, Valencia and Sardinia."
+  },
+  {
+   "id": "provenza2",
+   "nombre": "Segunda línea de Provenza",
+   "name": "Second line of Provence",
+   "desde": 1185,
+   "hasta": 1267,
+   "raices": [
+    "ALF2PROVENZA"
+   ],
+   "de": "aragon",
+   "texto": "Línea de Alfonso II de Provenza. Las cuatro hijas del último conde se casaron con reyes o hermanos de reyes, y Beatriz llevó el condado a los Anjou.",
+   "text": "The line of Alfonso II of Provence. The four daughters of the last count married kings or brothers of kings, and Beatrice took the county to the house of Anjou."
+  },
+  {
+   "id": "sicilia",
+   "nombre": "Reyes de Sicilia y duques de Atenas",
+   "name": "Kings of Sicily and dukes of Athens",
+   "desde": 1296,
+   "hasta": 1401,
+   "raices": [
+    "FEDERICO2SIC"
+   ],
+   "de": "aragon",
+   "texto": "Descendientes de Federico II de Sicilia. Varios de ellos fueron duques de Atenas, conquistada por los almogávares.",
+   "text": "Descendants of Frederick II of Sicily. Several of them were dukes of Athens, conquered by the almogavars."
+  }
+ ],
+ "matrimonios": [
+  {
+   "anio": 1112,
+   "personas": [
+    "RAMONBERENGUER3BAR",
+    "DULCEPROVENZA"
+   ],
+   "texto": "Aportó el condado de Provenza.",
+   "text": "It brought the county of Provence."
+  },
+  {
+   "anio": 1150,
+   "personas": [
+    "RAMONBERENGUER4BAR",
+    "PETRONILAARAG"
+   ],
+   "texto": "Unió el reino de Aragón y el condado de Barcelona.",
+   "text": "It joined the kingdom of Aragon and the county of Barcelona."
+  },
+  {
+   "anio": 1204,
+   "personas": [
+    "PEDRO2AR",
+    "MARIAMONT"
+   ],
+   "texto": "Trajo el señorío de Montpellier. Su hijo fue Jaime I.",
+   "text": "It brought the lordship of Montpellier. Their son was James I."
+  },
+  {
+   "anio": 1262,
+   "personas": [
+    "PEDRO3AR",
+    "BEATCONST"
+   ],
+   "texto": "Constanza heredó los derechos de los Hohenstaufen a Sicilia.",
+   "text": "Constance inherited the Hohenstaufen rights to Sicily."
+  },
+  {
+   "anio": 1375,
+   "personas": [
+    "LEONORARAGCAST",
+    "JUAN1CAST"
+   ],
+   "texto": "De este matrimonio nació Fernando I, elegido rey en Caspe.",
+   "text": "Ferdinand I, elected king at Caspe, was born of this marriage."
+  }
+ ],
+ "maximo": 1343,
+ "cortes": [
+  900,
+  960,
+  1000,
+  1060,
+  1120,
+  1150,
+  1170,
+  1210,
+  1235,
+  1250,
+  1284,
+  1294,
+  1315,
+  1330,
+  1343,
+  1350,
+  1370,
+  1390,
+  1409
+ ],
+ "cronologia": [
+  {
+   "anio": 878,
+   "texto": "Wifredo I recibe el condado de Barcelona.",
+   "text": "Wilfred I receives the county of Barcelona."
+  },
+  {
+   "anio": 985,
+   "texto": "Almanzor saquea Barcelona.",
+   "text": "Almanzor sacks Barcelona."
+  },
+  {
+   "anio": 1112,
+   "texto": "Boda con la heredera de Provenza.",
+   "text": "Wedding to the heiress of Provence."
+  },
+  {
+   "anio": 1137,
+   "texto": "Acuerdo de unión con Aragón.",
+   "text": "Agreement of union with Aragon."
+  },
+  {
+   "anio": 1213,
+   "texto": "Pedro II muere en Muret.",
+   "text": "Peter II dies at Muret."
+  },
+  {
+   "anio": 1229,
+   "texto": "Jaime I desembarca en Mallorca.",
+   "text": "James I lands on Majorca."
+  },
+  {
+   "anio": 1238,
+   "texto": "Jaime I entra en Valencia.",
+   "text": "James I enters Valencia."
+  },
+  {
+   "anio": 1282,
+   "texto": "Pedro III es proclamado rey de Sicilia.",
+   "text": "Peter III is proclaimed king of Sicily."
+  },
+  {
+   "anio": 1323,
+   "texto": "Comienza la conquista de Cerdeña.",
+   "text": "The conquest of Sardinia begins."
+  },
+  {
+   "anio": 1343,
+   "texto": "Pedro IV incorpora Mallorca.",
+   "text": "Peter IV incorporates Majorca."
+  },
+  {
+   "anio": 1410,
+   "texto": "Martín I muere sin sucesor.",
+   "text": "Martin I dies without a successor."
+  },
+  {
+   "anio": 1412,
+   "texto": "El Compromiso de Caspe elige a Fernando I.",
+   "text": "The Compromise of Caspe elects Ferdinand I."
+  }
+ ],
+ "conEnlace": [
+  "RAMIRO2ARAG",
+  "PETRONILAARAG",
+  "PEDRO1CAST",
+  "PEDRO2AR",
+  "JAIME2AR",
+  "FEDERICO2SIC",
+  "MARIA1SIC",
+  "ALF2AR"
+ ]
+}

@@ -32,7 +32,7 @@ const trace = ids => {
 // the first one.
 function landsOf(house, year, options) {
   const taken = new Set(), byBranch = new Map(house.branches.map(({id}) => [id, new Set()]));
-  const entries = house.branches.flatMap(({id, rulers}) => rulers.flatMap(person => mapAuthoritiesForPerson(person, year, data, options).map(entry => ({branch: id, ...entry}))));
+  const entries = house.branches.flatMap(({id, rulers}) => rulers.flatMap(person => mapAuthoritiesForPerson(person, year, data, options).filter(entry => !entry.satellite).map(entry => ({branch: id, ...entry}))));
   for (const kinds of [FULL, OVERLORD]) for (const {branch, kind, paint, ids} of entries) if (paint && kinds.has(kind))
     for (const id of ids) if (!taken.has(id)) { taken.add(id); byBranch.get(branch).add(id); }
   return {taken, byBranch, entries};

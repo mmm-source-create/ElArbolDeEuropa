@@ -16,7 +16,7 @@ const SECTIONS = {
   en: [['capitulos', '#history', 'History'], ['ramas', '#branches', 'Branches'], ['cortes', '#lands', 'Map and lands'], ['matrimonios', '#marriages', 'Marriages'], ['cronologia', '#timeline', 'Timeline']],
 };
 // A profile may have only the branches and the lands of the house.
-export const profileNav = (ficha, locale = 'es') => ficha ? SECTIONS[locale].filter(([part]) => ficha[part]).map(([, href, label]) => [href, label]) : [];
+export const profileNav = (ficha, locale = 'es') => ficha ? SECTIONS[locale].filter(([part]) => ficha[part]?.length).map(([, href, label]) => [href, label]) : [];
 
 function Chapters({ficha, parts, en}) {
   return <section id={en ? 'history' : 'historia'} className="public-section house-chapters">
@@ -139,7 +139,7 @@ export default function DynastyProfile({ficha, parts, en = false, onPeople}) {
     {ficha.capitulos && <Chapters ficha={ficha} parts={parts} en={en}/>}
     <Branches ficha={ficha} parts={parts} en={en} onPeople={onPeople}/>
     <Lands ficha={ficha} en={en}/>
-    {ficha.matrimonios && <Marriages ficha={ficha} parts={parts} en={en}/>}
+    {ficha.matrimonios?.length > 0 && <Marriages ficha={ficha} parts={parts} en={en}/>}
     {ficha.cronologia && <Timeline ficha={ficha} parts={parts} en={en}/>}
   </>;
 }

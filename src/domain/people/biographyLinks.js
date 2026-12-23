@@ -11,7 +11,8 @@
 
 const LETTER = '\\p{L}\\p{N}';
 const NUMERAL = /^(?:[IVXL]+\.?|\d+\.?º?)$/u;
-const CAPITAL = /^\p{Lu}/u;
+// «al-Násir», «el-Aziz»: the Arabic article keeps its lower case inside a name.
+const CAPITAL = /^(?:(?:al|an|ar|as|at|az|ad|el)-)?\p{Lu}/u;
 // Words that may follow a short regnal name without making it a different person («Felipe II y su hijo»).
 const NEUTRAL_NEXT = new Set(['y', 'e', 'o', 'u', 'and', 'or', 'el', 'la', 'los', 'las', 'the', 'su', 'his', 'her', 'que', 'who', 'whose', 'en', 'in', 'a', 'al', 'to', 'con', 'with', 'por', 'by', 'se', 'lo', 'le', 'como', 'as', 'para', 'for', 'tras', 'after', 'había', 'fue', 'was', 'had', 'murió', 'died']);
 // A year range used to settle namesakes: people without dates never settle anything.
