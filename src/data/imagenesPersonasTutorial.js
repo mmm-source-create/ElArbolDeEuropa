@@ -33,7 +33,7 @@ export const IMAGENES_TUTORIAL = {
     "encuadre": "50% 18%",
     "alt": "Representación póstuma de Alberto II de Austria",
     "tipo": "Representación póstuma",
-    "obra": "Alberto II de Austria · serie de retratos dinásticos",
+    "obra": "Alberto II de Austria, con la inscripción «ALBERTVS SAPIENS ARCH: AVS:» · serie de retratos dinásticos",
     "autor": "Antoni Boys (Anton Waiss)",
     "fecha": "siglo XVI",
     "institucion": "Kunsthistorisches Museum, Viena",

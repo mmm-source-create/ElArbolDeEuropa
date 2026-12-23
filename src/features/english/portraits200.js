@@ -388,7 +388,7 @@ export const PORTRAITS_200_EN = {
   },
   "ALB2AUS": {
     "tipo": "Posthumous portrait",
-    "obra": "Albert II of Austria · dynastic portrait series",
+    "obra": "Albert II of Austria, inscribed “ALBERTVS SAPIENS ARCH: AVS:” · dynastic portrait series",
     "autor": "Antoni Boys (Anton Waiss)",
     "fecha": "sixteenth century",
     "institucion": "Kunsthistorisches Museum, Vienna",
