@@ -77,13 +77,14 @@
    "nombre": "Línea de Walram",
    "name": "Line of Walram",
    "desde": 1255,
-   "hasta": 1371,
+   "hasta": 1475,
    "raices": [
-    "WALRAM2"
+    "WALRAM2",
+    "ADOLFO2MAGUNCIA"
    ],
    "de": "primeros",
-   "texto": "Las tierras al sur del Lahn. Dio al rey Adolfo de Nassau.",
-   "text": "The lands south of the Lahn. It produced King Adolf of Nassau."
+   "texto": "Las tierras al sur del Lahn. Dio al rey Adolfo de Nassau y, por la rama de Wiesbaden, al arzobispo Adolfo II de Maguncia.",
+   "text": "The lands south of the Lahn. It produced King Adolf of Nassau and, through the Wiesbaden branch, Archbishop Adolf II of Mainz."
   },
   {
    "id": "weilburg",
