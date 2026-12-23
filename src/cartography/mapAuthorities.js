@@ -11,6 +11,7 @@ import {mapLocationsForGovernment, pilotBurgundianGovernmentsFor,
   pilotDisputedHungarianClaimsFor, pilotLocationsFor, reviewedMapLayers, reviewedLayerNamed,
   pilotJurisdictionsFor, reviewedLayerEvidence, reviewedLayerActive, reviewedLayerLocations, reviewedAuthorityConditions} from './locationMapPilot.js';
 import {satelliteEntriesFor} from './napoleonic/satelliteEntries.js';
+import {applyOccupations, sphereEntriesFor, sphereOf} from './spheres.js';
 import {authorityExtensionFor, REVOLT_SOURCE} from './atlasAuthorityExtensions.js';
 import {authorityMapScope} from './authorityMapScopes.js';
 import {cerdanyaBorderCorrection, southernPyreneesCorrection} from './mapBorderCorrections.js';
@@ -21,7 +22,7 @@ export const AUTHORITY_LABELS = Object.freeze({
   titular: 'Título o pretensión sin control acreditado', disputed: 'Control disputado u ocupación',
   apanage:'Apanage de la Corona francesa',feudal:'Feudo de la Corona francesa',vassal:'Dependencia de la Corona de Aragón',
   dependency:'Dependencia dinástica y militar · gobierno propio', collective: 'Autoridad colectiva', tributary: 'Estado tributario · gobierno propio', fief: 'Feudo vasallo · gobierno propio',
-  mixed: 'Celda con varias jurisdicciones',
+  allied: 'Estado aliado · independiente', mixed: 'Celda con varias jurisdicciones',
   regional: 'Jurisdicción territorial documentada', physical: 'Sin autoridad política documentada',
 });
 
@@ -145,6 +146,11 @@ export function mapAuthoritiesForPerson(person, year, mapData = null, {includeCl
       const marked={...entry,ids:dependent,dependencyPattern:true,color:'#C5A62B',mapSources:[...(entry.mapSources||[]),...(relationship?.sources||[])],mapNote:relationship?.note};
       if(other.length){entries[i]={...entry,ids:other};entries.push(marked);}else entries[i]=marked;
     }
+  }
+  if (sphereOf(person)) {
+    applyOccupations(person, year, mapData, entries);
+    entries.push(...sphereEntriesFor(person, year, mapData, new Set(entries.filter(entry => entry.paint).flatMap(entry => entry.ids)), day,
+      {dependencies: includeDependencies}));
   }
   return [...entries,...frenchCrownEntries(person,year,mapData,entries),...aragonCrownEntries(person,year,mapData,entries), ...(includeDependencies ? [...tributaryEntriesFor(person, year, mapData, entries),
     ...satelliteEntriesFor(person, year, mapData, new Set(entries.filter(entry => entry.paint).flatMap(entry => entry.ids)), day)] : [])].filter(entry => entry.ids.length);

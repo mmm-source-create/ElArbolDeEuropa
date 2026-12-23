@@ -147,7 +147,7 @@ const PAPAL_MARCHE = ['Ancona', 'Ascolipiceno', 'Camerino', 'Fabriano', 'Fermo',
 const ROMAGNA = ['Bologna', 'Ferrara', 'Ravenna', 'Argenta', 'Cesena', 'Comacchio', 'Faenza', 'Imola', 'Medicina',
   'Rimini', 'Vergato', 'Ficarolo'];
 const MODENA = ['Modena', 'Reggioem', 'Mirandola', 'Frassinoro', 'Canossa', 'Nonantola'];
-const FINLAND = ['Utsjoki', 'Enare', 'Kasivarren', 'Suonikyla', 'Ivalo', 'Enontakis', 'Nunnanen', 'Lapland_Taiga1',
+export const FINLAND_1808 = ['Utsjoki', 'Enare', 'Kasivarren', 'Suonikyla', 'Ivalo', 'Enontakis', 'Nunnanen', 'Lapland_Taiga1',
   'Mourionska', 'Sodankyla', 'Savukoski', 'Kittila', 'Salla', 'Kemijarvi', 'Korvala', 'Rovaniemi', 'Posio', 'Tornea',
   'Ranua', 'Kiemi', 'Kuusamo', 'Simo', 'Taivalkoski', 'Kuivaniemi', 'Pudasjarvi', 'Suomussalmi', 'Uleaborg', 'Utajarvi',
   'Paltamo', 'Brahestad', 'Sotkamo', 'Siikalatva', 'Kuhmo', 'Karleby', 'Kajana', 'Kaustby', 'Nurmes', 'Pedersore',
@@ -605,13 +605,13 @@ export const NAPOLEONIC_TRANSFERS = Object.freeze([
     'Marmont disolvió el Senado y suprimió la independencia de Ragusa el 31 de enero de 1808.',
     'Marmont dissolved the Senate and abolished the independence of Ragusa on 31 January 1808.',
     [at(D.dubrovnik, '31. I. 1808'), map(M.sued1808, 'Ragusa (frz.)')]),
-  t('finlandia-1808', 1808, 'ocupacion-rusa-finlandia', {ids: FINLAND},
+  t('finlandia-1808', 1808, 'ocupacion-rusa-finlandia', {ids: FINLAND_1808},
     'En 1808 el zar Alejandro I conquistó Finlandia; en diciembre nombró un gobernador general.',
     'In 1808 Tsar Alexander I conquered Finland; in December he appointed a governor-general.',
     [at(D.finland, 'febrero y diciembre de 1808', 'February and December 1808')]),
 
   // 1809 · Vienna/Schönbrunn (14 October 1809).
-  t('finlandia-1809', 1809, 'gran-ducado-finlandia', {ids: FINLAND},
+  t('finlandia-1809', 1809, 'gran-ducado-finlandia', {ids: FINLAND_1808},
     'En 1809 Suecia cedió Finlandia a Rusia; la dieta de Porvoo reconoció al zar como gran duque.',
     'In 1809 Sweden ceded Finland to Russia; the Diet of Porvoo acknowledged the tsar as grand duke.',
     [at(D.finland, '1809, dieta de Porvoo', '1809, Diet of Porvoo'), map(IEG(399, 'mappEu809_NE.htm', 'Nordeuropa 1809'))]),
