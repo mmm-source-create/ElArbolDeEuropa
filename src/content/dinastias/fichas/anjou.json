@@ -1,0 +1,83 @@
+{
+ "casa": "Anjou",
+ "linaje": [
+  "Anjou",
+  "Anjou-Hungría",
+  "Anjou-Tarento",
+  "Anjou-Durazzo"
+ ],
+ "ramas": [
+  {
+   "id": "napoles",
+   "nombre": "Reyes de Nápoles y condes de Provenza",
+   "name": "Kings of Naples and counts of Provence",
+   "desde": 1246,
+   "hasta": 1382,
+   "raices": [
+    "CARLOS1ANJ"
+   ],
+   "miembros": [
+    "MARGANJ"
+   ],
+   "texto": "Línea principal, desde Carlos I. Roberto I reinó más de treinta años y su nieta Juana I fue la última de la rama en el trono.",
+   "text": "The main line, from Charles I. Robert I reigned for more than thirty years, and his granddaughter Joanna I was the last of the branch on the throne."
+  },
+  {
+   "id": "hungria",
+   "nombre": "Reyes de Hungría",
+   "name": "Kings of Hungary",
+   "desde": 1301,
+   "hasta": 1399,
+   "raices": [
+    "CARLOSM"
+   ],
+   "miembros": [
+    "ISABESLAV"
+   ],
+   "de": "napoles",
+   "texto": "Descendientes de Carlos Martel, primogénito de Carlos II y de María de Hungría. Carlos I se impuso en Hungría y Luis I sumó Polonia en 1370.",
+   "text": "Descendants of Charles Martel, eldest son of Charles II and Mary of Hungary. Charles I prevailed in Hungary, and Louis I added Poland in 1370."
+  },
+  {
+   "id": "tarento",
+   "nombre": "Príncipes de Tarento",
+   "name": "Princes of Taranto",
+   "desde": 1294,
+   "hasta": 1374,
+   "raices": [
+    "FELIPETARENTO"
+   ],
+   "de": "napoles",
+   "texto": "Línea de Felipe I, hijo de Carlos II. Reunió Tarento y Acaya. Luis de Tarento fue rey de Nápoles por su matrimonio con Juana I.",
+   "text": "The line of Philip I, a son of Charles II. It held Taranto and Achaea. Louis of Taranto was king of Naples through his marriage to Joanna I."
+  },
+  {
+   "id": "durazzo",
+   "nombre": "Durazzo",
+   "name": "Durazzo",
+   "desde": 1332,
+   "hasta": 1435,
+   "raices": [
+    "JUANDURAZZO"
+   ],
+   "de": "napoles",
+   "texto": "Línea de Juan de Durazzo, otro hijo de Carlos II. Carlos III tomó Nápoles en 1381 y fue coronado en Hungría. Se extinguió con Juana II.",
+   "text": "The line of John of Durazzo, another son of Charles II. Charles III took Naples in 1381 and was crowned in Hungary. It ended with Joanna II."
+  }
+ ],
+ "cortes": [
+  1250,
+  1270,
+  1290,
+  1310,
+  1325,
+  1340,
+  1355,
+  1365,
+  1375,
+  1383,
+  1395,
+  1405,
+  1425
+ ]
+}

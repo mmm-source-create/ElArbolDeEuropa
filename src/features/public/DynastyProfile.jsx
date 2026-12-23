@@ -1,5 +1,5 @@
 // V13 · The full profile of a house, shared by both languages: chapters, branches, lands by year, marriages and timeline.
-import {useState} from 'react';
+import {useEffect, useState} from 'react';
 import LinkedText from './LinkedText.jsx';
 import {PersonaMiniCard, SectionHeading} from './publicShared.jsx';
 import {slugPublico} from '../../domain/people/personLabels.js';
@@ -11,10 +11,12 @@ const PersonLink = ({persona}) => <a href={personPath(persona)}>{persona.nombre}
 export const branchYears = ({desde, hasta}, en) => desde == null ? (hasta == null ? '' : `${en ? 'until' : 'hasta'} ${hasta}`)
   : hasta == null ? `${en ? 'from' : 'desde'} ${desde}` : `${desde}–${hasta}`;
 
-export const PROFILE_NAV = {
-  es: [['#historia', 'Historia'], ['#ramas-casa', 'Ramas'], ['#tierras', 'Tierras'], ['#matrimonios', 'Matrimonios'], ['#cronologia', 'Cronología']],
-  en: [['#history', 'History'], ['#branches', 'Branches'], ['#lands', 'Lands'], ['#marriages', 'Marriages'], ['#timeline', 'Timeline']],
+const SECTIONS = {
+  es: [['capitulos', '#historia', 'Historia'], ['ramas', '#ramas-casa', 'Ramas'], ['cortes', '#tierras', 'Mapa y tierras'], ['matrimonios', '#matrimonios', 'Matrimonios'], ['cronologia', '#cronologia', 'Cronología']],
+  en: [['capitulos', '#history', 'History'], ['ramas', '#branches', 'Branches'], ['cortes', '#lands', 'Map and lands'], ['matrimonios', '#marriages', 'Marriages'], ['cronologia', '#timeline', 'Timeline']],
 };
+// A profile may have only the branches and the lands of the house.
+export const profileNav = (ficha, locale = 'es') => ficha ? SECTIONS[locale].filter(([part]) => ficha[part]).map(([, href, label]) => [href, label]) : [];
 
 function Chapters({ficha, parts, en}) {
   return <section id={en ? 'history' : 'historia'} className="public-section house-chapters">
@@ -61,20 +63,42 @@ function Branches({ficha, parts, en, onPeople}) {
   </section>;
 }
 
-// The common map starts in 1200.
-const FIRST_MAP_YEAR = 1200;
+// Each branch keeps its colour in every year.
+const branchColor = i => `var(--branch-${i % 10 + 1})`;
+
+function DynastyMap({ficha, year, en}) {
+  const [map, setMap] = useState(null);
+  const {archivo} = ficha.mapa;
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch(archivo, {signal: controller.signal}).then(r => r.ok ? r.json() : Promise.reject(new Error(String(r.status)))).then(setMap)
+      .catch(error => { if (error.name !== 'AbortError') setMap({error: true}); });
+    return () => controller.abort();
+  }, [archivo]);
+  if (map?.error) return <p className="public-muted">{en ? 'The map could not be loaded.' : 'No se ha podido cargar el mapa.'}</p>;
+  const shapes = map?.cortes[year] || {}, shown = ficha.ramas.map((r, i) => ({...r, color: branchColor(i), d: shapes[r.id]})).filter(r => r.d);
+  const names = shown.map(r => r.nombre).join(', ');
+  return <figure className="house-map">
+    {map ? <svg viewBox={map.cajas[year].join(' ')} role="img" aria-label={en ? `Lands of the house in ${year}: ${names}` : `Tierras de la casa en ${year}: ${names}`}>
+      <use href="/mapas/europa-silueta.svg#tierra" className="house-map-land"/>
+      {shown.map(r => <path key={r.id} d={r.d} fillRule="evenodd" strokeWidth={map.cajas[year][2] / 700} style={{fill: r.color, stroke: r.color}}><title>{r.nombre}</title></path>)}
+    </svg> : <div className="house-map-wait" role="status">{en ? 'Loading the map…' : 'Cargando el mapa…'}</div>}
+    <figcaption><ul>{shown.map(r => <li key={r.id}><i style={{background: r.color}} aria-hidden="true"/>{r.nombre}</li>)}</ul><a href={`/${en ? 'en' : 'es'}?atlas=1&escena=europa&anio=${year}`}>{en ? `See all of Europe in ${year}` : `Ver toda Europa en ${year}`}</a></figcaption>
+  </figure>;
+}
+
 function Lands({ficha, en}) {
-  const [year, setYear] = useState(ficha.cortes[0].anio);
-  const names = new Map(ficha.ramas.map(r => [r.id, r.nombre]));
+  const [year, setYear] = useState(ficha.mapa.anios[0]);
+  const branches = new Map(ficha.ramas.map((r, i) => [r.id, {nombre: r.nombre, color: branchColor(i)}]));
   return <section id={en ? 'lands' : 'tierras'} className="public-section">
-    <SectionHeading eyebrow={en ? 'The same house in different years' : 'La misma casa en distintos años'}>{en ? 'Lands over time' : 'Tierras a lo largo del tiempo'}</SectionHeading>
+    <SectionHeading eyebrow={en ? 'The same house in different years' : 'La misma casa en distintos años'}>{en ? 'Map and lands over time' : 'Mapa y tierras a lo largo del tiempo'}</SectionHeading>
     <div className="house-years" role="group" aria-label={en ? 'Year' : 'Año'}>{ficha.cortes.map(({anio}) => <button key={anio} type="button" aria-pressed={anio === year} onClick={() => setYear(anio)}>{anio}</button>)}</div>
+    {ficha.mapa.anios.includes(year) ? <DynastyMap ficha={ficha} year={year} en={en}/> : <p className="public-muted house-no-map">{en ? 'The map covers the years 1200 to 1815.' : 'El mapa cubre los años 1200 a 1815.'}</p>}
     {ficha.cortes.map(cut => <div key={cut.anio} className="house-lands" hidden={cut.anio !== year}>
-      {cut.ramas.map(branch => <div key={branch.rama} className="house-lands-branch"><h3>{names.get(branch.rama)}</h3>
+      {cut.ramas.map(branch => <div key={branch.rama} className="house-lands-branch"><h3><i style={{background: branches.get(branch.rama).color}} aria-hidden="true"/>{branches.get(branch.rama).nombre}</h3>
         <dl>{branch.gobernantes.map(g => <div key={g.persona.id}><dt><PersonLink persona={g.persona}/></dt><dd>{g.territorios.map((t, i) => <span key={t.key || t}>{i > 0 && ', '}{en ? <EntityLink kind="territorio" name={t.key} label={t.name}/> : <a href={`/es/territorio/${slugPublico(t)}`}>{t}</a>}</span>)}</dd></div>)}</dl></div>)}
-      {cut.anio >= FIRST_MAP_YEAR && <a className="public-entity-action" href={`/${en ? 'en' : 'es'}?atlas=1&escena=europa&anio=${cut.anio}`}>{en ? `See the map of ${cut.anio}` : `Ver el mapa de ${cut.anio}`}</a>}
     </div>)}
-    <p className="public-muted house-note">{en ? 'Lands governed by each person according to the Atlas. Regencies, delegated governments and disputed or empty titles are left out.' : 'Tierras que gobernaba cada persona según el Atlas. No se cuentan las regencias, los gobiernos delegados ni los títulos disputados o sin poder.'}</p>
+    <p className="public-muted house-note">{en ? 'Lands governed by each person according to the Atlas. Regencies, delegated governments and disputed or empty titles are left out. The map joins the areas of each branch and does not draw exact borders; lands without a documented area appear only in the list.' : 'Tierras que gobernaba cada persona según el Atlas. No se cuentan las regencias, los gobiernos delegados ni los títulos disputados o sin poder. El mapa reúne las zonas de cada rama y no traza fronteras exactas; las tierras sin zona documentada aparecen solo en la lista.'}</p>
   </section>;
 }
 
@@ -93,7 +117,13 @@ function Timeline({ficha, parts, en}) {
 }
 
 export default function DynastyProfile({ficha, parts, en = false, onPeople}) {
-  return <><Chapters ficha={ficha} parts={parts} en={en}/><Branches ficha={ficha} parts={parts} en={en} onPeople={onPeople}/><Lands ficha={ficha} en={en}/><Marriages ficha={ficha} parts={parts} en={en}/><Timeline ficha={ficha} parts={parts} en={en}/></>;
+  return <>
+    {ficha.capitulos && <Chapters ficha={ficha} parts={parts} en={en}/>}
+    <Branches ficha={ficha} parts={parts} en={en} onPeople={onPeople}/>
+    <Lands ficha={ficha} en={en}/>
+    {ficha.matrimonios && <Marriages ficha={ficha} parts={parts} en={en}/>}
+    {ficha.cronologia && <Timeline ficha={ficha} parts={parts} en={en}/>}
+  </>;
 }
 
 export function BranchFilter({ramas, value, onChange, en = false}) {

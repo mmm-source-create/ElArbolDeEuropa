@@ -1,23 +1,28 @@
 // V13 · Full house profiles: bilingual texts, branches worked out from the family tree and lands by year.
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 import {FICHAS_DINASTIAS} from '../src/content/dinastias/fichas.js';
 import {FUENTES_FICHAS_DINASTIAS} from '../src/content/dinastias/fichasFuentes.js';
-import {auditDynastyProfile, branchByPerson, branchSummaries, buildDynastyProfile, landsIn} from '../src/domain/genealogy/dynastyBranches.js';
+import {auditDynastyProfile, branchByPerson, branchSummaries, buildDynastyProfile, landsIn, mapYears} from '../src/domain/genealogy/dynastyBranches.js';
 import {dynastyTexts, splitProfileParts} from '../src/domain/genealogy/dynastyTexts.js';
 import {PERSONAS} from '../src/data/personas.js';
+import {slugPublico} from '../src/domain/people/personLabels.js';
 
 const profiles = Object.values(FICHAS_DINASTIAS);
+// The others have only branches and lands, and keep the short texts of the house.
+const full = profiles.filter(profile => profile.capitulos);
 
 test('each profile is complete in both languages', () => {
-  assert.ok(profiles.length >= 3);
+  assert.ok(full.length >= 3 && profiles.length >= 8);
   for (const profile of profiles) {
-    assert.ok(profile.capitulos.length >= 5, profile.casa);
-    const items = [profile.fundador, ...profile.capitulos, ...profile.ramas, ...profile.matrimonios, ...profile.cronologia];
+    assert.ok(!profile.capitulos || profile.capitulos.length >= 5, profile.casa);
+    const {fundador, capitulos = [], matrimonios = [], cronologia = []} = profile;
+    const items = [...(fundador ? [fundador] : []), ...capitulos, ...profile.ramas, ...matrimonios, ...cronologia];
     for (const item of items) for (const text of [item.texto, item.text]) assert.ok(text?.length >= 20 && text.endsWith('.'), `${profile.casa}: ${text}`);
-    for (const chapter of profile.capitulos) assert.ok(chapter.titulo && chapter.title && chapter.periodo && chapter.texto.length >= 250, `${profile.casa} ${chapter.id}`);
+    for (const chapter of capitulos) assert.ok(chapter.titulo && chapter.title && chapter.periodo && chapter.texto.length >= 250, `${profile.casa} ${chapter.id}`);
     for (const branch of profile.ramas) assert.ok(branch.nombre && branch.name, `${profile.casa} ${branch.id}`);
-    for (const list of [profile.cronologia.map(i => i.anio), profile.matrimonios.map(i => i.anio), profile.cortes]) assert.deepEqual(list, [...new Set(list)].sort((a, b) => a - b), profile.casa);
+    for (const list of [cronologia.map(i => i.anio), matrimonios.map(i => i.anio), profile.cortes]) assert.deepEqual(list, [...new Set(list)].sort((a, b) => a - b), profile.casa);
   }
 });
 
@@ -59,8 +64,36 @@ test('the page places its texts in the order the links were computed', () => {
   for (const profile of profiles) {
     const ficha = buildDynastyProfile(profile, PERSONAS, id => ({id}));
     const parts = splitProfileParts(dynastyTexts({resumen: 'r', ficha}), ficha);
-    assert.equal(parts.fundador, ficha.fundador.texto);
-    for (const part of ['capitulos', 'ramas', 'matrimonios', 'cronologia']) assert.deepEqual(parts[part], ficha[part].map(item => item.texto));
+    assert.equal(parts.fundador, profile.capitulos ? ficha.fundador.texto : null);
+    for (const part of ['capitulos', 'ramas', 'matrimonios', 'cronologia']) assert.deepEqual(parts[part], (ficha[part] || []).map(item => item.texto));
   }
   assert.equal(dynastyTexts({resumen: 'a', origen: 'b', trayectoria: 'c', legado: 'd'}).join(''), 'abcd');
+});
+
+test('branches of houses with several names and people without a recorded father', () => {
+  const branch = (house, id) => branchByPerson(FICHAS_DINASTIAS[house], PERSONAS).get(id);
+  assert.equal(branch('Oldemburgo', 'NICHOLAS1RUS'), 'rusia');
+  assert.equal(branch('Oldemburgo', 'GUSTAV3SUE'), 'suecia');
+  assert.equal(branch('Anjou', 'LADISLAONAP'), 'durazzo');
+  assert.equal(branch('Wittelsbach', 'CARLOS12SUE'), 'zweibrucken');
+  assert.equal(branch('Wittelsbach', 'CARLOS7HRE'), 'munich');
+  assert.equal(branch('Borbón', 'CARLOS3ESP'), 'espana');
+  assert.equal(branch('Jagellón', 'ANABOHUN'), 'bohemia');
+});
+
+test('each house has a map of its branches over the shared silhouette', () => {
+  for (const profile of profiles) {
+    const map = JSON.parse(fs.readFileSync(`public/dinastias-mapa/${slugPublico(profile.casa)}.json`, 'utf8'));
+    const years = mapYears(profile), ids = new Set(profile.ramas.map(r => r.id));
+    assert.deepEqual(Object.keys(map.cortes).map(Number), years);
+    assert.ok(years.length >= 8, profile.casa);
+    for (const [year, shapes] of Object.entries(map.cortes)) {
+      assert.ok(Object.keys(shapes).length, `${profile.casa} ${year}`);
+      assert.equal(map.cajas[year].length, 4);
+      for (const [branch, d] of Object.entries(shapes)) { assert.ok(ids.has(branch)); assert.match(d, /^M/i); }
+    }
+  }
+  const habsburg = JSON.parse(fs.readFileSync('public/dinastias-mapa/habsburgo.json', 'utf8')).cortes;
+  assert.deepEqual(Object.keys(habsburg[1600]).filter(id => ['espanola', 'austriaca', 'austria-interior'].includes(id)).sort(), ['austria-interior', 'austriaca', 'espanola']);
+  assert.ok(habsburg[1785].lorena);
 });

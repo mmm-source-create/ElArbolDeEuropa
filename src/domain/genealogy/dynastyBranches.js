@@ -2,6 +2,7 @@
 // them in the male line belongs to it, until another branch starts lower down. `miembros` places the people whose
 // father is not in the database.
 import {canonicalDynasty} from '../../data/dynastyAliases.js';
+import {slugPublico} from '../people/personLabels.js';
 import {gobiernosDe} from './personAccessors.js';
 
 // A regent, a delegate, a rival or the holder of an empty title does not hold the land.
@@ -51,10 +52,13 @@ export function landsIn(profile, personas, year) {
     .filter(ruler => ruler.territorios.length)})).filter(branch => branch.gobernantes.length);
 }
 
+// The common map covers these years.
+export const mapYears = profile => profile.cortes.filter(year => year >= 1200 && year <= 1815);
+
 export function auditDynastyProfile(profile, personas) {
   const issues = [], ids = new Set(personas.map(p => p.id)), add = message => issues.push(`${profile.casa}: ${message}`);
   const known = list => { for (const id of list) if (!ids.has(id)) add(`persona inexistente ${id}`); };
-  known([profile.fundador.id, ...profile.matrimonios.flatMap(m => m.personas), ...(profile.conEnlace || []), ...profile.ramas.flatMap(b => [...b.raices, ...(b.miembros || [])])]);
+  known([...(profile.fundador ? [profile.fundador.id] : []), ...(profile.matrimonios || []).flatMap(m => m.personas), ...(profile.conEnlace || []), ...profile.ramas.flatMap(b => [...b.raices, ...(b.miembros || [])])]);
   const branchIds = profile.ramas.map(b => b.id), seen = new Set();
   if (new Set(branchIds).size !== branchIds.length) add('rama repetida');
   // A branch comes after the one it leaves, so the tree has no cycles.
@@ -65,20 +69,24 @@ export function auditDynastyProfile(profile, personas) {
   return issues;
 }
 
-// The profile in one language, with the people as page references.
+// The profile in one language, with the people as page references. A house may have only its branches and
+// lands: then it keeps the short texts, and `capitulos` is missing here too.
 export function buildDynastyProfile(profile, personas, ref) {
   const summaries = new Map(branchSummaries(profile, personas).map(s => [s.id, s]));
   const ruler = ({id, ...rest}) => ({persona: ref(id), ...rest});
   return {
-    fundador: {persona: ref(profile.fundador.id), texto: profile.fundador.texto},
-    capitulos: profile.capitulos.map(({id, periodo, titulo, texto}) => ({id, periodo, titulo, texto})),
+    ...(profile.capitulos ? {
+      fundador: {persona: ref(profile.fundador.id), texto: profile.fundador.texto},
+      capitulos: profile.capitulos.map(({id, periodo, titulo, texto}) => ({id, periodo, titulo, texto})),
+      matrimonios: profile.matrimonios.map(({anio, personas: couple, texto}) => ({anio, personas: couple.map(ref), texto})),
+      cronologia: profile.cronologia.map(({anio, texto}) => ({anio, texto})),
+    } : {}),
     ramas: profile.ramas.map(({id, nombre, desde, hasta, de, casa, texto}) => {
       const {total, otra, gobernantes, inicio, fin} = summaries.get(id);
       return {id, nombre, desde, hasta, de, casa, texto, total, otra, inicio, fin, gobernantes: gobernantes.map(ruler)};
     }),
-    matrimonios: profile.matrimonios.map(({anio, personas: couple, texto}) => ({anio, personas: couple.map(ref), texto})),
     cortes: profile.cortes.map(anio => ({anio, ramas: landsIn(profile, personas, anio).map(b => ({rama: b.rama, gobernantes: b.gobernantes.map(ruler)}))})),
-    cronologia: profile.cronologia.map(({anio, texto}) => ({anio, texto})),
+    mapa: {archivo: `/dinastias-mapa/${slugPublico(profile.casa)}.json`, anios: mapYears(profile)},
   };
 }
 
@@ -86,11 +94,14 @@ export function buildDynastyProfile(profile, personas, ref) {
 export function englishDynastyProfile(data, profile, person, term, housePath) {
   const ruler = r => ({...r, persona: person(r.persona), ...(r.territorios ? {territorios: r.territorios.map(key => ({key, name: term(key)}))} : {})});
   return {
-    fundador: {persona: person(data.fundador.persona), texto: profile.fundador.text},
-    capitulos: profile.capitulos.map(({id, periodo, period, title, text}) => ({id, periodo: period || periodo, titulo: title, texto: text})),
+    ...(data.capitulos ? {
+      fundador: {persona: person(data.fundador.persona), texto: profile.fundador.text},
+      capitulos: profile.capitulos.map(({id, periodo, period, title, text}) => ({id, periodo: period || periodo, titulo: title, texto: text})),
+      matrimonios: data.matrimonios.map((marriage, i) => ({...marriage, personas: marriage.personas.map(person), texto: profile.matrimonios[i].text})),
+      cronologia: profile.cronologia.map(({anio, text}) => ({anio, texto: text})),
+    } : {}),
     ramas: data.ramas.map((branch, i) => ({...branch, nombre: profile.ramas[i].name, texto: profile.ramas[i].text, gobernantes: branch.gobernantes.map(ruler), ...(branch.otra ? {ruta: housePath(branch.otra)} : {})})),
-    matrimonios: data.matrimonios.map((marriage, i) => ({...marriage, personas: marriage.personas.map(person), texto: profile.matrimonios[i].text})),
     cortes: data.cortes.map(cut => ({...cut, ramas: cut.ramas.map(branch => ({...branch, gobernantes: branch.gobernantes.map(ruler)}))})),
-    cronologia: profile.cronologia.map(({anio, text}) => ({anio, texto: text})),
+    mapa: data.mapa,
   };
 }

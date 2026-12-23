@@ -18,7 +18,7 @@ import './dynasty.css';
 import {condicionTexto} from './governmentLabels.js';
 import DynastyCard from './DynastyCard.jsx';
 import {HouseGovernments,SourcesCard} from './ProfileLists.jsx';
-import DynastyProfile,{BranchFilter,PROFILE_NAV} from './DynastyProfile.jsx';
+import DynastyProfile,{BranchFilter,profileNav} from './DynastyProfile.jsx';
 import {dynastyTexts,splitProfileParts} from '../../domain/genealogy/dynastyTexts.js';
 import '../../styles/theme.css';
 
@@ -57,9 +57,15 @@ export default function DynastyPage({slug,initialData=null}) {
   // 8.4.0: first mentions of people and events in the house's texts link to their pages.
   const parts=linkedParts(dynastyTexts(d),d?.enlaces);
   const [resumenParts,origenParts,trayectoriaParts,legadoParts]=parts;
-  const ficha=d?.ficha;
+  // A full profile tells the history in chapters; the other houses keep the three short texts.
+  const ficha=d?.ficha,chapters=Boolean(ficha?.capitulos);
   const relationCount=(d?.casasOrigen?.length||0)+(d?.casasDerivadas?.length||0)+(d?.casasConectadas?.length||0)+internalBranches.length;
   const hasConnections=relationCount>0||branches.length>0;
+  const history=d&&(d.editorial?<section id="historia" className="dynasty-history">
+        <article className="public-content-card"><span>La formación de una casa</span><h2>Origen</h2><p><LinkedText parts={origenParts}/></p></article>
+        <article className="public-content-card"><span>Herencias y alianzas</span><h2>Trayectoria</h2><p><LinkedText parts={trayectoriaParts}/></p></article>
+        <article className="public-content-card"><span>Continuidades y cambios</span><h2>Legado</h2><p><LinkedText parts={legadoParts}/></p></article>
+      </section>:<p className="public-catalog-note">Esta ficha reúne los datos registrados en el Atlas. La historia editorial de esta casa se incorporará en futuras ampliaciones.</p>);
   return <div className="public-site"><SiteHeader pathname={`/es/dinastia/${slug}`} prerendered={Boolean(initialData)}/><main className="public-main dynasty-page">
     <Breadcrumbs items={[{label:'Inicio',href:'/es'},{label:'Dinastías',href:'/es/dinastias'},{label:d?.nombre||'Ficha'}]}/>
     {loading?<ReadingSkeleton kind="entity-body"/>:error||!d?<section className="public-error"><h1>Ficha no disponible</h1><p>No se ha podido cargar esta casa.</p><a href="/es/dinastias">Volver al catálogo de dinastías</a></section>:<>
@@ -71,10 +77,12 @@ export default function DynastyPage({slug,initialData=null}) {
         <a className="public-primary" href={atlas}>Explorar esta casa en el Atlas <ArrowRight size={15}/></a>
       </header>
       <nav className="dynasty-nav" aria-label="Secciones de la dinastía">
-        {ficha&&PROFILE_NAV.es.map(([href,label])=><a key={href} href={href}>{label}</a>)}
+        {d.editorial&&!chapters&&<a href="#historia">Historia de la casa</a>}
+        {profileNav(ficha).map(([href,label])=><a key={href} href={href}>{label}</a>)}
         {hasConnections&&<a href="#casas">{ficha?'Otras casas':'Casas de origen y ramas'}</a>}
-        {d.editorial&&!ficha&&<a href="#historia">Historia de la casa</a>}<a href="#miembros">Personas</a>{!!d.fuentes.length&&<a href="#fuentes">Bibliografía</a>}
+        <a href="#miembros">Personas</a>{!!d.fuentes.length&&<a href="#fuentes">Bibliografía</a>}
       </nav>
+      {ficha&&!chapters&&history}
       {ficha&&<DynastyProfile ficha={ficha} parts={splitProfileParts(parts,ficha)} onPeople={showBranch}/>}
       {hasConnections&&<section id="casas" className="public-section">
         <span id="ramas" className="dynasty-anchor" aria-hidden="true"/>
@@ -85,11 +93,7 @@ export default function DynastyPage({slug,initialData=null}) {
         <DynastyHouseGroup title="Alianzas y transmisiones" items={d.casasConectadas} relationship="Casa conectada" branches={branches}/>
         {!!internalBranches.length&&<div className="dynasty-house-group"><h3>Ramas y conexiones internas</h3><div className="dynasty-branches">{internalBranches.map(r=><article key={r.id} className="public-content-card dynasty-branch"><DynastyConnection branch={r} internal/></article>)}</div></div>}
       </section>}
-      {ficha?null:d.editorial?<section id="historia" className="dynasty-history">
-        <article className="public-content-card"><span>La formación de una casa</span><h2>Origen</h2><p><LinkedText parts={origenParts}/></p></article>
-        <article className="public-content-card"><span>Herencias y alianzas</span><h2>Trayectoria</h2><p><LinkedText parts={trayectoriaParts}/></p></article>
-        <article className="public-content-card"><span>Continuidades y cambios</span><h2>Legado</h2><p><LinkedText parts={legadoParts}/></p></article>
-      </section>:<p className="public-catalog-note">Esta ficha reúne los datos registrados en el Atlas. La historia editorial de esta casa se incorporará en futuras ampliaciones.</p>}
+      {!ficha&&history}
       <EntityEvidence data={d} house/>
       {!!d.protagonistas.length&&<section className="public-section"><div className="public-section-heading"><div><span>Personas que conectan la historia</span><h2>Protagonistas y enlaces</h2></div></div><div className="public-person-grid">{d.protagonistas.map(p=><PersonaMiniCard key={p.id} persona={p} compact/>)}</div></section>}
       {!!d.territorios.length&&<section className="public-section"><div className="public-section-heading"><div><span>El contexto territorial</span><h2>Territorios vinculados</h2></div></div><div className="public-entity-members">{d.territorios.map(t=><a key={t} href={`/es/territorio/${slugPublico(t)}`}>{t}</a>)}</div></section>}

@@ -28,7 +28,7 @@
   {"anio": 1353, "personas": ["ANASWI", "CARLOS4"], "texto": "Llevó Świdnica y Jawor, los últimos ducados silesios independientes, a la herencia de Bohemia.", "text": "It brought Świdnica and Jawor, the last independent Silesian duchies, into the Bohemian inheritance."},
   {"anio": 1412, "personas": ["CIMBURGISMAZ", "ERNEST1"], "texto": "Una princesa de Mazovia fue madre del emperador Federico III y antepasada de todos los Habsburgo posteriores.", "text": "A Masovian princess was the mother of the emperor Frederick III and an ancestor of all the later Habsburgs."}
  ],
- "cortes": [1000, 1140, 1200, 1250, 1290, 1335, 1390, 1500],
+ "cortes": [1000, 1140, 1200, 1225, 1250, 1290, 1310, 1335, 1360, 1390, 1430, 1500],
  "cronologia": [
   {"anio": 966, "texto": "Miecislao I recibe el bautismo.", "text": "Mieszko I is baptised."},
   {"anio": 1000, "texto": "El emperador Otón III visita Gniezno, sede de un nuevo arzobispado.", "text": "The emperor Otto III visits Gniezno, seat of a new archbishopric."},

@@ -104,7 +104,7 @@ async function readDir(dir, filter = () => true) {
 // An alias repeats the data of its house in another file: each house counts once.
 function contarFichas(metas) {
   const casas = [...new Map(metas.filter(d => d.slug).map(d => [d.nombre, d])).values()];
-  return {mayores: casas.filter(d => d.ficha).length, breves: casas.filter(d => d.editorial && !d.ficha).length, total: casas.length};
+  return {mayores: casas.filter(d => d.ficha?.capitulos).length, breves: casas.filter(d => d.editorial && !d.ficha?.capitulos).length, total: casas.length};
 }
 
 export async function medirCompletitud() {

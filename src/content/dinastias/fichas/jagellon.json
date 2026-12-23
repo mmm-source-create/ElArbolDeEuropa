@@ -1,0 +1,48 @@
+{
+ "casa": "Jagellón",
+ "linaje": [
+  "Jagellón"
+ ],
+ "ramas": [
+  {
+   "id": "polonia",
+   "nombre": "Polonia y Lituania",
+   "name": "Poland and Lithuania",
+   "desde": 1386,
+   "hasta": 1572,
+   "raices": [
+    "LADI2"
+   ],
+   "texto": "Línea de Ladislao II, gran duque de Lituania y rey de Polonia desde 1386. Casimiro IV reunió las dos coronas y sus hijos se sucedieron en ellas hasta Segismundo II Augusto.",
+   "text": "The line of Vladislaus II, grand duke of Lithuania and king of Poland from 1386. Casimir IV held both crowns, and his sons followed one another on them down to Sigismund II Augustus."
+  },
+  {
+   "id": "bohemia",
+   "nombre": "Bohemia y Hungría",
+   "name": "Bohemia and Hungary",
+   "desde": 1471,
+   "hasta": 1526,
+   "raices": [
+    "LADISLAO7HUN"
+   ],
+   "de": "polonia",
+   "texto": "Vladislao, primogénito de Casimiro IV, fue rey de Bohemia en 1471 y de Hungría en 1490. Su hijo Luis II murió en Mohács en 1526.",
+   "text": "Vladislaus, eldest son of Casimir IV, was king of Bohemia in 1471 and of Hungary in 1490. His son Louis II died at Mohács in 1526."
+  }
+ ],
+ "cortes": [
+  1390,
+  1410,
+  1430,
+  1442,
+  1460,
+  1480,
+  1495,
+  1503,
+  1515,
+  1525,
+  1540,
+  1560,
+  1571
+ ]
+}

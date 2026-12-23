@@ -1,0 +1,216 @@
+{
+ "casa": "Wittelsbach",
+ "linaje": [
+  "Wittelsbach"
+ ],
+ "ramas": [
+  {
+   "id": "primeros",
+   "nombre": "Primeros duques de Baviera",
+   "name": "First dukes of Bavaria",
+   "desde": 1180,
+   "hasta": 1255,
+   "raices": [
+    "OTTO1BAV"
+   ],
+   "texto": "Otón I recibió Baviera en 1180 y la familia añadió el Palatinado del Rin en 1214. La línea única duró hasta el reparto de 1255.",
+   "text": "Otto I received Bavaria in 1180, and the family added the Rhenish Palatinate in 1214. The single line lasted until the division of 1255."
+  },
+  {
+   "id": "baja-baviera",
+   "nombre": "Primera línea de la Baja Baviera",
+   "name": "First line of Lower Bavaria",
+   "desde": 1255,
+   "hasta": 1340,
+   "raices": [
+    "ENRIQUE13"
+   ],
+   "de": "primeros",
+   "texto": "Enrique XIII recibió la Baja Baviera en 1255. Otón III fue elegido además rey de Hungría. La línea se extinguió en 1340.",
+   "text": "Henry XIII received Lower Bavaria in 1255. Otto III was also elected king of Hungary. The line ended in 1340."
+  },
+  {
+   "id": "alta-baviera",
+   "nombre": "Alta Baviera y descendientes de Luis IV",
+   "name": "Upper Bavaria and the heirs of Louis IV",
+   "desde": 1255,
+   "hasta": 1392,
+   "raices": [
+    "LUIS2BAV"
+   ],
+   "de": "primeros",
+   "texto": "Línea de Luis II. Su hijo Luis IV fue emperador y sus nietos tuvieron Brandeburgo, el Tirol y Holanda antes de nuevos repartos.",
+   "text": "The line of Louis II. His son Louis IV was emperor, and his grandsons held Brandenburg, Tyrol and Holland before further divisions."
+  },
+  {
+   "id": "straubing",
+   "nombre": "Straubing y Holanda",
+   "name": "Straubing and Holland",
+   "desde": 1353,
+   "hasta": 1433,
+   "raices": [
+    "GUILLERMO1BAV",
+    "ALB1BAV"
+   ],
+   "de": "alta-baviera",
+   "texto": "Guillermo I y Alberto I gobernaron Straubing y los condados de Holanda, Zelanda y Henao. Jacoba los cedió a Felipe el Bueno de Borgoña en 1433.",
+   "text": "William I and Albert I governed Straubing and the counties of Holland, Zeeland and Hainaut. Jacqueline ceded them to Philip the Good of Burgundy in 1433."
+  },
+  {
+   "id": "ingolstadt",
+   "nombre": "Baviera-Ingolstadt",
+   "name": "Bavaria-Ingolstadt",
+   "desde": 1392,
+   "hasta": 1447,
+   "raices": [
+    "ESTEBAN3BAV"
+   ],
+   "miembros": [
+    "ISABBAVIERA"
+   ],
+   "de": "alta-baviera",
+   "texto": "Ducado de Esteban III tras el reparto de 1392. A él pertenecía Isabel, reina de Francia. Pasó a Landshut en 1447.",
+   "text": "The duchy of Stephen III after the division of 1392. Isabeau, queen of France, belonged to it. It passed to Landshut in 1447."
+  },
+  {
+   "id": "landshut",
+   "nombre": "Baviera-Landshut",
+   "name": "Bavaria-Landshut",
+   "desde": 1392,
+   "hasta": 1503,
+   "raices": [
+    "FED1BAV"
+   ],
+   "miembros": [
+    "ELISABAVLAND"
+   ],
+   "de": "alta-baviera",
+   "texto": "Ducado de Federico desde 1392, conocido por sus duques ricos. Terminó con Jorge en 1503 y su herencia causó una guerra.",
+   "text": "The duchy of Frederick from 1392, known for its rich dukes. It ended with George in 1503, and his inheritance caused a war."
+  },
+  {
+   "id": "munich",
+   "nombre": "Múnich y electores de Baviera",
+   "name": "Munich and electors of Bavaria",
+   "desde": 1392,
+   "hasta": 1777,
+   "raices": [
+    "JUAN2BAV"
+   ],
+   "miembros": [
+    "SUSANABAVKUL"
+   ],
+   "de": "alta-baviera",
+   "texto": "Línea de Juan II. Alberto IV reunió Baviera en 1505, Maximiliano I obtuvo el electorado en 1623 y Carlos VII fue emperador. Se extinguió en 1777.",
+   "text": "The line of John II. Albert IV reunited Bavaria in 1505, Maximilian I obtained the electorate in 1623 and Charles VII was emperor. It ended in 1777."
+  },
+  {
+   "id": "palatinado",
+   "nombre": "Electores palatinos antiguos",
+   "name": "Old electors palatine",
+   "desde": 1329,
+   "hasta": 1559,
+   "raices": [
+    "ROD1BAV"
+   ],
+   "miembros": [
+    "RUPERTO2PAL",
+    "ANABAV",
+    "MECHTHILDPALWURTT",
+    "OTTHEINRICHPAL",
+    "PHILIPNEUBURG"
+   ],
+   "de": "alta-baviera",
+   "texto": "Descendientes de Rodolfo I. El tratado de Pavía de 1329 les dio el Palatinado. Ruperto fue rey de romanos y Otón Enrique, el último de la línea, murió en 1559.",
+   "text": "Descendants of Rudolf I. The treaty of Pavia of 1329 gave them the Palatinate. Rupert was king of the Romans, and Otto Henry, the last of the line, died in 1559."
+  },
+  {
+   "id": "simmern",
+   "nombre": "Palatinado-Simmern",
+   "name": "Palatinate-Simmern",
+   "desde": 1410,
+   "hasta": 1685,
+   "raices": [
+    "STEFANPALZSIMM"
+   ],
+   "miembros": [
+    "FRED3PAL",
+    "GEORGPALZSIMM",
+    "MARIAPALATINADOSUE",
+    "ISABELCARLOTAPAL"
+   ],
+   "de": "palatinado",
+   "texto": "Línea de Esteban, hijo de Ruperto. Heredó el electorado en 1559. Federico V lo perdió con Bohemia y su hijo recuperó una parte en 1648.",
+   "text": "The line of Stephen, a son of Rupert. It inherited the electorate in 1559. Frederick V lost it together with Bohemia, and his son recovered part of it in 1648."
+  },
+  {
+   "id": "zweibrucken",
+   "nombre": "Zweibrücken y reyes de Suecia",
+   "name": "Zweibrücken and kings of Sweden",
+   "desde": 1453,
+   "hasta": 1720,
+   "raices": [
+    "LUDWIG1ZWEIB"
+   ],
+   "miembros": [
+    "JUANCASIMIROPALZWEI"
+   ],
+   "de": "simmern",
+   "texto": "Rama de Luis I de Zweibrücken. De ella salieron los reyes de Suecia, de Carlos X Gustavo a Ulrica Leonor.",
+   "text": "The branch of Louis I of Zweibrücken. The rulers of Sweden from Charles X Gustav to Ulrika Eleonora came from it."
+  },
+  {
+   "id": "neoburgo",
+   "nombre": "Neoburgo y Sulzbach",
+   "name": "Neuburg and Sulzbach",
+   "desde": 1569,
+   "hasta": 1799,
+   "raices": [
+    "PHILIPLOUISNEUBURG"
+   ],
+   "miembros": [
+    "JUANCRISTIANSULZBACH"
+   ],
+   "de": "zweibrucken",
+   "texto": "Línea de Felipe Luis. Sumó Jülich y Berg en 1614 y el electorado en 1685. Carlos Teodoro, de Sulzbach, heredó Baviera en 1777.",
+   "text": "The line of Philip Louis. It added Jülich and Berg in 1614 and the electorate in 1685. Charles Theodore, from Sulzbach, inherited Bavaria in 1777."
+  },
+  {
+   "id": "birkenfeld",
+   "nombre": "Birkenfeld y reyes de Baviera",
+   "name": "Birkenfeld and kings of Bavaria",
+   "desde": 1775,
+   "hasta": 1918,
+   "raices": [
+    "MAX4JOSEBAV"
+   ],
+   "miembros": [
+    "KARL2AUGZW",
+    "AMALIAZWEISAJ"
+   ],
+   "de": "zweibrucken",
+   "texto": "Línea menor de Zweibrücken que reunió toda la herencia en 1799. Maximiliano fue rey de Baviera desde 1806.",
+   "text": "A junior line of Zweibrücken that gathered the whole inheritance in 1799. Maximilian was king of Bavaria from 1806."
+  }
+ ],
+ "cortes": [
+  1200,
+  1240,
+  1270,
+  1305,
+  1335,
+  1355,
+  1385,
+  1410,
+  1430,
+  1470,
+  1520,
+  1580,
+  1615,
+  1660,
+  1700,
+  1744,
+  1785,
+  1810
+ ]
+}
