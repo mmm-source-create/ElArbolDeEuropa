@@ -27,3 +27,156 @@
 14:54 ok ev-union-1707
 14:54 ok ev-versalles-1770
 14:55 ok ev-constitucion-1791
+15:05 ok CARLOS1BORBON
+15:06 ok ENRIQCLEMBRUN
+15:06 ok WILLIAMYOUNGERBRUN
+15:06 ok JUANGEORGEBRAND
+15:07 ok FREDCHRISTIANSAX
+15:07 ok FREDANSBACH
+15:07 ok FELIPLANC
+15:07 ok FERDMARIABAV
+15:08 ok WILLIAMFREDNASSAU
+15:08 ok MARIAJOSEPHAAUSTRIASAX
+15:08 ok ROBERT2SCOT
+15:09 ok ANNAPRUSSIA
+15:09 ok DONJUANMAN
+15:09 ok ENRIQUE13
+15:10 ok ERNSTCASIMIRNASSAU
+15:10 ok ESTEBAN2BAV
+15:10 ok GEORGEBRUNSCAL
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND thumb.wikimedia.org
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'thumb.wikimedia.org'
+  }
+}
+
+Node.js v24.18.0
+15:17 ok MARIAAMALIAHAB1701
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: commons.wikimedia.org:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1991:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1972:11)
+      at process.processImmediate (node:internal/timers:504:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v24.18.0
+15:19 ok MARIAANABAVIERA
+15:19 ok PIEROLORENZOMEDICI
+node:internal/deps/undici/undici:13826
+            fetchParams.controller.controller.error(new TypeError("terminated", {
+                                                    ^
+
+TypeError: terminated
+    at Fetch.onAborted (node:internal/deps/undici/undici:13826:53)
+    at Fetch.emit (node:events:509:28)
+    at Fetch.terminate (node:internal/deps/undici/undici:12956:14)
+    at Object.onError (node:internal/deps/undici/undici:13960:38)
+    at Request.onError (node:internal/deps/undici/undici:3121:31)
+    at Object.errorRequest (node:internal/deps/undici/undici:1942:17)
+    at TLSSocket.onHttpSocketClose (node:internal/deps/undici/undici:7852:14)
+    at TLSSocket.emit (node:events:521:24)
+    at node:net:351:12
+    at TCP.done (node:internal/tls/wrap:752:7) {
+  [cause]: Error: read ETIMEDOUT
+      at TLSWrap.onStreamRead (node:internal/stream_base_commons:216:20) {
+    errno: -60,
+    code: 'ETIMEDOUT',
+    syscall: 'read'
+  }
+}
+
+Node.js v24.18.0
+15:23 ok SOPHIADOROTHEAHAN
+15:24 ok ANABOHSIL
+15:24 ok BALTHASARTHUR
+15:24 ok CHRISTIANALBERTHG
+15:25 ok FRED3HOLGOTT
+15:25 ok GUILL2LUN
+15:25 ok JOACHIM2BRAND
+15:26 ok JOHN4NASSAU
+15:26 ok JOHANNGEORG2SAX
+15:26 ok LUISASAB
+15:27 ok OTTORICOMEISSEN
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: ConnectTimeoutError: Connect Timeout Error (attempted address: thumb.wikimedia.org:443, timeout: 10000ms)
+      at onConnectTimeout (node:internal/deps/undici/undici:1991:23)
+      at Immediate._onImmediate (node:internal/deps/undici/undici:1972:11)
+      at process.processImmediate (node:internal/timers:504:21) {
+    code: 'UND_ERR_CONNECT_TIMEOUT'
+  }
+}
+
+Node.js v24.18.0
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND commons.wikimedia.org
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'commons.wikimedia.org'
+  }
+}
+
+Node.js v24.18.0
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND commons.wikimedia.org
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'commons.wikimedia.org'
+  }
+}
+
+Node.js v24.18.0
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND commons.wikimedia.org
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'commons.wikimedia.org'
+  }
+}
+
+Node.js v24.18.0
+16:27 ok ZIEMOWIT4MAZ
+16:27 ok SOPHIAPALHAN
+16:28 ok BERNARD7ARM
+16:28 ok BOLESLAO4MAZ
+16:28 ok FRED4HOLGOTT
+16:29 ok JOHNADOLFGOTT
+16:29 ok JOHN3CLEVES
+16:29 ok JOHN4ARM
+16:29 ok JOHANNGEORG4SAX
+16:30 ok JOHN6NASSAU
