@@ -66,6 +66,8 @@ export function casa({PAGES, Q}) {
   /** Change to an existing person. */
   const change = (id, set, rev, extra = {}) => links.push({id, set, reviews: expand(rev, set?.gobiernos),
     notesEn: Object.fromEntries((set?.gobiernos || []).filter(g => notes[g.nota]).map(g => [g.nota, notes[g.nota]])), ...extra});
+  /** Reviews of some governments of an existing person, without touching those it already had. */
+  const anotar = (id, govs, keys) => links.push({id, reviews: expand({gov: keys}, govs)});
   const result = () => ({PEOPLE: people, LINKS: [...links.reduce((m, l) => {
     const o = m.get(l.id) || {id: l.id}, add = {};
     for (const src of [o.add, l.add]) for (const [k, v] of Object.entries(src || {})) add[k] = [...(add[k] || []), ...v];
@@ -73,5 +75,5 @@ export function casa({PAGES, Q}) {
     return m.set(l.id, {...o, ...l, reviews: {...o.reviews, ...l.reviews}, notesEn: {...o.notesEn, ...l.notesEn},
       ...(Object.keys(set).length ? {set} : {}), ...(Object.keys(add).length ? {add} : {})});
   }, new Map()).values()]});
-  return {gov, person, change, result};
+  return {gov, person, change, anotar, result};
 }

@@ -1,0 +1,447 @@
+{
+ "EBERHARD2SALZ.v": [
+  "SAL1",
+  "Bischof von Brixen, Erzbischof von Salzburg, * um 1170, † 1.12.1246 Friesach (Kärnten)."
+ ],
+ "EBERHARD2SALZ.g": [
+  "SAL1",
+  "Am 20.4.1200 wurde er zum Erzbischof von Salzburg gewählt"
+ ],
+ "EBERHARD2SALZ.d": {
+  "n": [
+   1170
+  ],
+  "m": "1246-12-01"
+ },
+ "FELIPESPANHEIM.v": [
+  "SAL2",
+  "Elekt von Salzburg (1247–57) und Aquileia (1269), Herzog von Kärnten, † 22.7.1279"
+ ],
+ "FELIPESPANHEIM.g": [
+  "SAL2",
+  "Erst nach dessen Tod bestellte der Papst am 12.10.1247 P. zum Prokurator und titulierte ihn seit 1249 als Elekt",
+  "Im Sept. 1257 wurde er vom Papst abgesetzt"
+ ],
+ "FELIPESPANHEIM.d": {
+  "m": "1279-07-22"
+ },
+ "PILGRIM2SALZ.v": [
+  "SAL5",
+  "Erzbischof von Salzburg (seit 1365), * um 1330, † 5.4.1396"
+ ],
+ "PILGRIM2SALZ.g": [
+  "SAL5",
+  "Erzbischof von Salzburg (seit 1365)",
+  "1365 wurde er von der österr. Partei im Domkapitel mit Stimmenmehrheit zum Erzbischof gewählt"
+ ],
+ "PILGRIM2SALZ.d": {
+  "n": [
+   1330
+  ],
+  "m": "1396-04-05"
+ },
+ "LEONARDOKEUTSCHACH.v": [
+  "SAL8",
+  "Erzbischof von Salzburg (seit 1495), * circa 1442, † 8.6.1519 Salzburg."
+ ],
+ "LEONARDOKEUTSCHACH.g": [
+  "SAL8",
+  "Am 7.7.1495 wurde L. durch Kompromissare zum Salzburger Erzbischof gewählt"
+ ],
+ "LEONARDOKEUTSCHACH.d": {
+  "n": [
+   1442
+  ],
+  "m": "1519-06-08"
+ },
+ "MATEOLANG.v": [
+  "SAL9",
+  "Kardinal, Bischof von Gurk (1505–21/22) und Albano (seit 1535), Erzbischof von Salzburg (seit 1515), * 1468/69 Augsburg, † 30.3.1540 Salzburg"
+ ],
+ "MATEOLANG.g": [
+  "SAL9",
+  "ward er 1515 Coadjutor des Erzbischofs von Salzburg sehr gegen dessen Willen und trat, kraft des damals ertheilten Rechts der Nachfolge, diese hohe reichsfürstliche Stellung 1519 nach dem Tode seines kaiserlichen Gönners an"
+ ],
+ "MATEOLANG.d": {
+  "n": [
+   1468
+  ],
+  "m": "1540-03-30"
+ },
+ "MARCOSITTICO.v": [
+  "SAL11",
+  "Hohenems, † 9.10.1619"
+ ],
+ "MARCOSITTICO.g": [
+  "SAL11",
+  "am 18.3. mit großer Mehrheit zum Erzbischof von Salzburg gewählt und nach päpstl. Bestätigung unterm 18.6. und Priesterweihe am 23.9. am 7.10. konsekriert"
+ ],
+ "MARCOSITTICO.d": {
+  "m": "1619-10-09"
+ },
+ "PARISLODRON.v": [
+  "SAL12",
+  "Erzbischof von Salzburg, ~ 13.2.1586 Schloß Castelnuovo di Noarna (Legertal, Val Lagarina) bei Trient, † 15.12.1653 Salzburg"
+ ],
+ "PARISLODRON.g": [
+  "SAL12",
+  "wählte das Salzburger Domkapitel in der Unsicherheit des Dreißigjährigen Krieges bereits im ersten Wahlgang am 13.11.1619 den politisch fähigen und in der Administration erfahrenen P. zum Erzbischof"
+ ],
+ "PARISLODRON.d": {
+  "n": 1586,
+  "m": "1653-12-15"
+ },
+ "LEOPOLDOFIRMIAN.v": [
+  "SAL16",
+  "Erzbischof von Salzburg (seit 1727), * 27.5.1679 München, † 22.10.1744 Salzburg."
+ ],
+ "LEOPOLDOFIRMIAN.g": [
+  "SAL16",
+  "am 4.10.1727 wählte ihn das Salzburger Domkapitel zum Erzbischof"
+ ],
+ "LEOPOLDOFIRMIAN.d": {
+  "n": "1679-05-27",
+  "m": "1744-10-22"
+ },
+ "COLLOREDOSALZ.v": [
+  "SAL17",
+  "Fürsterzbischof von Salzburg, * 31.5.1732 Wien, † 20.5.1812 Wien."
+ ],
+ "COLLOREDOSALZ.g": [
+  "SAL17",
+  "endlich 14. März 1772 nach dreizehn Abstimmungen zum Erzbischof von Salzburg erwählt",
+  "am 11. Febr. 1803 die weltliche Regierung des Erzstiftes nieder"
+ ],
+ "COLLOREDOSALZ.d": {
+  "n": "1732-05-31",
+  "m": "1812-05-20"
+ },
+ "ARNOLDOISENBURG.v": [
+  "TRI2",
+  "Erzbischof von Trier (seit 1242), † November 1259 Montabaur, begraben im Dom zu Trier."
+ ],
+ "ARNOLDOISENBURG.g": [
+  "TRI2",
+  "Erzbischof von Trier (seit 1242)"
+ ],
+ "ARNOLDOISENBURG.d": {
+  "m": 1259
+ },
+ "BALDUINOLUX.v": [
+  "TRI4",
+  "Erzbischof von Trier (1308–54), * 1285, † 21.1.1354."
+ ],
+ "BALDUINOLUX.g": [
+  "TRI4",
+  "Erzbischof von Trier (1308–54)",
+  "1308 erlangte er, vom Domkapitel postuliert"
+ ],
+ "BALDUINOLUX.f": [
+  "TRI4",
+  "V Graf Heinrich von Luxemburg; M Beatrix von Avesne; B Kaiser Heinrich VII."
+ ],
+ "BALDUINOLUX.d": {
+  "n": 1285,
+  "m": "1354-01-21"
+ },
+ "CUNO2FALKENSTEIN.v": [
+  "TRI5",
+  "Erzbischof von Trier (seit 1362), * um 1320, † 21.5.1388"
+ ],
+ "CUNO2FALKENSTEIN.g": [
+  "TRI5",
+  "Erzbischof von Trier (seit 1362)",
+  "Erzbischof und Kurfürst von Trier 1362—88"
+ ],
+ "CUNO2FALKENSTEIN.d": {
+  "n": [
+   1320
+  ],
+  "m": "1388-05-21"
+ },
+ "JUAN2TREVERIS.v": [
+  "TRI9",
+  "Kurfürst und Erzbischof von Trier (seit 1456), * 1434, † 9.2.1503 Ehrenbreitstein"
+ ],
+ "JUAN2TREVERIS.g": [
+  "TRI9",
+  "Vom Trierer Domkapitel am 21.6.1456 als relativ Außenstehender gewählt"
+ ],
+ "JUAN2TREVERIS.f": [
+  "TRI9",
+  "V Mgf. Jakob I. v. B. († 1453, s. NDB X); M Katharina v. Lothringen († 1439)"
+ ],
+ "JUAN2TREVERIS.d": {
+  "n": 1434,
+  "m": "1503-02-09"
+ },
+ "RICARDOGREIFFENKLAU.v": [
+  "TRI10",
+  "Erzbischof und Kurfürst von Trier, * 1467 Burg Vollrads bei Winkel (Rheingau), † 13.3.1531 Schloß Ottenstein bei Wittlich"
+ ],
+ "RICARDOGREIFFENKLAU.g": [
+  "TRI10",
+  "Am 14.5.1511 wurde R. entsprechend einer Empfehlung seines Vorgängers Jakob von Baden (1471–1511) einstimmig zum Erzbischof von Trier gewählt"
+ ],
+ "RICARDOGREIFFENKLAU.d": {
+  "n": 1467,
+  "m": "1531-03-13"
+ },
+ "FELIPECRISTOBALSOTERN.v": [
+  "TRI13",
+  "Bischof von Speyer (seit 1610), Kurfürst und Erzbischof von Trier (seit 1623), Reichskammerrichter, * 11.12.1567 Zweibrücken (Pfalz), † 7.2.1652 Trier"
+ ],
+ "FELIPECRISTOBALSOTERN.g": [
+  "TRI13",
+  "Kurfürst und Erzbischof von Trier (seit 1623)"
+ ],
+ "FELIPECRISTOBALSOTERN.d": {
+  "n": "1567-12-11",
+  "m": "1652-02-07"
+ },
+ "CARLOSGASPARLEYEN.v": [
+  "TRI14",
+  "Kurfürst und Erzbischof von Trier (seit 1652), * 18.12.1618 Trier, † 1.6.1676 Ehrenbreitstein."
+ ],
+ "CARLOSGASPARLEYEN.g": [
+  "TRI14",
+  "Kurfürst und Erzbischof von Trier (seit 1652)"
+ ],
+ "CARLOSGASPARLEYEN.d": {
+  "n": "1618-12-18",
+  "m": "1676-06-01"
+ },
+ "CLEMENTEWENCESLAO.v": [
+  "TRI17",
+  "letzter Kurfürst und Erzbischof von Trier, * 28.9.1739 Schloß Hubertusburg (Sachsen), † 27.7.1812 Marktoberdorf (Schwaben)."
+ ],
+ "CLEMENTEWENCESLAO.g": [
+  "TRI17",
+  "Die Trierer Wahl C. (1768)",
+  "die Besetzung des Kurstaates durch die Revolutionstruppen 1794 und die dadurch bedingte Flucht des Erzbischofs nach Augsburg"
+ ],
+ "CLEMENTEWENCESLAO.f": [
+  "TRI17",
+  "V Frdr. Aug. II (1696–1763), Kf. v. Sachsen, Kg. v. Polen; M Maria Josefa (1699–1757)"
+ ],
+ "CLEMENTEWENCESLAO.d": {
+  "n": "1739-09-28",
+  "m": "1812-07-27"
+ },
+ "SIGFRIDO3EPPSTEIN.v": [
+  "MAI2",
+  "Erzbischof von Mainz, * um 1195, † 9. 3. 1249 in Bingen"
+ ],
+ "SIGFRIDO3EPPSTEIN.g": [
+  "MAI2",
+  "Erzbischof von Mainz (1230—1249)",
+  "im December 1230 gewählt"
+ ],
+ "SIGFRIDO3EPPSTEIN.d": {
+  "n": [
+   1195
+  ],
+  "m": "1249-03-09"
+ },
+ "PEDROASPELT.v": [
+  "MAI5",
+  "Bischof von Basel (seit 1297), Erzbischof von Mainz (seit 1306), * circa 1240/45, † 5.6.1320"
+ ],
+ "PEDROASPELT.g": [
+  "MAI5",
+  "Erzbischof von Mainz (1306—1320)"
+ ],
+ "PEDROASPELT.d": {
+  "n": [
+   1240
+  ],
+  "m": "1320-06-05"
+ },
+ "GERLACONASSAUMAG.v": [
+  "MAI7",
+  "Kurfürst und Erzbischof von Mainz, * 1322, † 12.2.1371"
+ ],
+ "GERLACONASSAUMAG.g": [
+  "MAI7",
+  "Heinrich von Virneburg wurde er am 7.4.1346 von Klemens VI. zum Erzbischof von Mainz erhoben und in Avignon geweiht"
+ ],
+ "GERLACONASSAUMAG.f": [
+  "MAI7",
+  "V Gf. Gerlach I. v. N. († 1361), S d. dt. Kg. Adolf"
+ ],
+ "GERLACONASSAUMAG.d": {
+  "n": 1322,
+  "m": "1371-02-12"
+ },
+ "DIETHERISENBURG.v": [
+  "MAI12",
+  "Erzbischof und Kurfürst von Mainz, * um 1412, † 6.5.1482"
+ ],
+ "DIETHERISENBURG.g": [
+  "MAI12",
+  "Diether von Isenburg, Erzbischof von Mainz, 1459—63 und zum zweiten Male 1475—1482",
+  "führte jedoch zu seiner Bannung und Absetzung (21.8.1461)",
+  "wurde D. am 9.11.1475 erneut zum EB gewählt und von Sixtus IV. bestätigt"
+ ],
+ "DIETHERISENBURG.d": {
+  "n": [
+   1412
+  ],
+  "m": "1482-05-06"
+ },
+ "ADOLFO2MAGUNCIA.v": [
+  "MAI13",
+  "Graf von Nassau, Erzbischof von Mainz (seit 1461), † 6.9.1475 Eltville."
+ ],
+ "ADOLFO2MAGUNCIA.g": [
+  "MAI13",
+  "Erzbischof von Mainz (seit 1461)"
+ ],
+ "ADOLFO2MAGUNCIA.d": {
+  "m": "1475-09-06"
+ },
+ "BERTOLDOHENNEBERG.v": [
+  "MAI14",
+  "Kurfürst und Erzbischof von Mainz, * 1441/42, † 21.12.1504."
+ ],
+ "BERTOLDOHENNEBERG.g": [
+  "MAI14",
+  "am 20.5.1484 trotz pfälzischer Gegenbestrebungen einstimmig zum Erzbischof gewählt"
+ ],
+ "BERTOLDOHENNEBERG.d": {
+  "n": [
+   1441
+  ],
+  "m": "1504-12-21"
+ },
+ "ALBERTOMAGUNCIA.v": [
+  "MAI16",
+  "Markgraf von Brandenburg, Erzbischof von Magdeburg und Administrator des Bistums Halberstadt (seit 1513), Erzbischof und Kurfürst von Mainz (seit 1514), Kardinal (seit 1.8.1518), * 28.6.1490, † 24.9.1545 Mainz."
+ ],
+ "ALBERTOMAGUNCIA.g": [
+  "MAI16",
+  "Erzbischof und Kurfürst von Mainz (seit 1514)"
+ ],
+ "ALBERTOMAGUNCIA.f": [
+  "MAI16",
+  "V Kurfürst Johann Cicero von Brandenburg; M Margarethe, T Herzog Wilhelms III. von Sachsen und Thüringen"
+ ],
+ "ALBERTOMAGUNCIA.d": {
+  "n": "1490-06-28",
+  "m": "1545-09-24"
+ },
+ "JUANFELIPESCHONBORN.v": [
+  "MAI20",
+  "Kurfürst und Erzbischof von Mainz (seit 1647), Bischof von Würzburg (seit 1642), von Worms (seit1663), * 6.8.1605 Eschbach (Taunus), † 12.2.1673 Würzburg"
+ ],
+ "JUANFELIPESCHONBORN.g": [
+  "MAI20",
+  "wurde er am 16.8.1642 einstimmig zum Bischof von Würzburg gewählt",
+  "als er am 19.11.1647 unter dem Einfluß Kardinal Mazarins"
+ ],
+ "JUANFELIPESCHONBORN.d": {
+  "n": "1605-08-06",
+  "m": "1673-02-12"
+ },
+ "LOTARIOSCHONBORN.v": [
+  "MAI21",
+  "Kurfürst und Erzbischof von Mainz (seit 1695), Bischof von Bamberg (seit 1693), * 4.10.1655 Steinheim/Main, † 29./30.1.1729 Mainz"
+ ],
+ "LOTARIOSCHONBORN.g": [
+  "MAI21",
+  "Kurfürst und Erzbischof von Mainz (seit 1695)"
+ ],
+ "LOTARIOSCHONBORN.d": {
+  "n": "1655-10-04",
+  "m": 1729
+ },
+ "FEDERICOCARLOSERTHAL.v": [
+  "MAI23",
+  "Kurfürst und Erzbischof von Mainz (seit 1774), * 3.1.1719 Mainz, † 25.7.1802 Aschaffenburg"
+ ],
+ "FEDERICOCARLOSERTHAL.g": [
+  "MAI23",
+  "wählte ihn das Mainzer Kapitel am 18.7.1774 zum Erzbischof",
+  "† 25.7.1802 Aschaffenburg"
+ ],
+ "FEDERICOCARLOSERTHAL.d": {
+  "n": "1719-01-03",
+  "m": "1802-07-25"
+ },
+ "GERARDOSCHWARZBURG.v": [
+  "WUR3",
+  "Bischof von Naumburg (1359–72) und Würzburg (1372–1400), † 9.11.1400"
+ ],
+ "GERARDOSCHWARZBURG.g": [
+  "WUR3",
+  "Bischof von Naumburg (1359–72) und Würzburg (1372–1400)"
+ ],
+ "GERARDOSCHWARZBURG.d": {
+  "m": "1400-11-09"
+ },
+ "RODOLFOSCHERENBERG.v": [
+  "WUR7",
+  "Bischof von Würzburg (seit 1466), * wohl 1401 Frankenwinheim bei Schweinfurt, † 29.4.1495 Würzburg"
+ ],
+ "RODOLFOSCHERENBERG.g": [
+  "WUR7",
+  "wurde R. am 30.4.1466 nach langer Auseinandersetzung"
+ ],
+ "RODOLFOSCHERENBERG.d": {
+  "n": [
+   1401
+  ],
+  "m": "1495-04-29"
+ },
+ "MELCHORZOBEL.v": [
+  "WUR10",
+  "Bischof von Würzburg (seit 1544), * um 1500, † (ermordet) 15.4.1558 Würzburg"
+ ],
+ "MELCHORZOBEL.g": [
+  "WUR10",
+  "Bischof von Würzburg (seit 1544)"
+ ],
+ "MELCHORZOBEL.d": {
+  "n": [
+   1500
+  ],
+  "m": "1558-04-15"
+ },
+ "JULIOECHTER.v": [
+  "WUR12",
+  "Bischof von Würzburg (seit 1573), * 18.3.1545 Schloß Mespelbrunn (Spessart), † 9.9.1617 Schloß Marienberg ob Würzburg."
+ ],
+ "JULIOECHTER.g": [
+  "WUR12",
+  "Bischofswahl am 1.12.1573"
+ ],
+ "JULIOECHTER.d": {
+  "n": "1545-03-18",
+  "m": "1617-09-09"
+ },
+ "FEDERICOCARLOSSCHONBORN.v": [
+  "WUR14",
+  "Reichsvizekanzler (1705–34), Bischof von Bamberg und Würzburg (seit 1729), * 3.3.1674 Mainz, † 27.7.1746 Würzburg"
+ ],
+ "FEDERICOCARLOSSCHONBORN.g": [
+  "WUR14",
+  "am 18.5.1729 einstimmig zum Bischof von Würzburg gewählt"
+ ],
+ "FEDERICOCARLOSSCHONBORN.d": {
+  "n": "1674-03-03",
+  "m": "1746-07-27"
+ },
+ "FRANCISCOLUISERTHAL.v": [
+  "WUR16",
+  "Bischof von Würzburg und Bamberg (seit 1779), * 16.9.1730 Lohr/Main, † 14.2.1795 Würzburg."
+ ],
+ "FRANCISCOLUISERTHAL.g": [
+  "WUR16",
+  "Am 18.3.1779 wurde er in Würzburg und am 12.4.1779 auch in Bamberg zum Fürstbischof gewählt",
+  "† 14.2.1795 Würzburg"
+ ],
+ "FRANCISCOLUISERTHAL.d": {
+  "n": "1730-09-16",
+  "m": "1795-02-14"
+ }
+}

@@ -28,7 +28,7 @@ test('Bolesław the Pious and Yolanda have parents, siblings with spouses, uncle
   for (const id of ['KINGAHUN', 'CONSTANZAHUNGAL', 'MARGHUNISLA', 'BELASLAV']) assert.equal(byId.get(id).padre, 'BELA4', id);
   for (const id of ['COLOMANHAL', 'ANDRESHAL']) assert.equal(byId.get(id).padre, 'ANDRES2HUN', id);
   assert.equal(byId.get('MARIAL').padre, 'THEODORE1LASKARIS');
-  assert.deepEqual(up('MARIAGALMAZ'), ['MARIAGALMAZ', 'YURI1GAL', 'LEV1GAL']);
+  assert.deepEqual(up('MARIAGALMAZ'), ['MARIAGALMAZ', 'YURI1GAL', 'LEV1GAL', 'DANIELGALITZIA', 'ROMANELGRANDE']);
 });
 
 test('every card is bilingual and every new claim is documented', () => {

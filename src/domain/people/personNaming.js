@@ -3,6 +3,11 @@ import {normalizarBusquedaPublica} from './personLabels.js';
 // These are identifiers in their own right, not a licence to put any new
 // nickname in a heading. Additions require an editorial explanation here.
 export const HISTORICAL_NAME_EXCEPTIONS = Object.freeze({
+ ROMANELGRANDE:'The Great is his established historiographical name; Rus princes have no fixed regnal numbers.',
+ MSTISLAVUDALOI:'The Daring distinguishes him from the other princes named Mstislav.',
+ MSTISLAVELBUENO:'The Good distinguishes him from the other princes named Mstislav.',
+ FIODORELNEGRO:'The Black is the established name of the Prince of Smolensk and Yaroslavl.',
+ OLEGELROJO:'The Red distinguishes him from the other princes of Ryazan named Oleg.',
  FRANCISCOFEBONAV:'Francisco Febo / Francis Phoebus is the established identifying name; a numeral is not imposed on the heading.',
  CARLOS5:'The conventional imperial name; Charles I is retained among his offices and aliases.',
  MAXIM1:'The conventional imperial name; the role supplies the Holy Roman context.',
