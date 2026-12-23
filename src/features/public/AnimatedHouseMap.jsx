@@ -1,0 +1,84 @@
+import {useEffect, useRef, useState} from 'react';
+import {ExternalLink, Pause, Play} from 'lucide-react';
+import {embedCommand, parseEmbedMessage} from '../labs/movingPolygonsBridge.js';
+import {MP_ORIGIN} from '../labs/charlesVMapLab.js';
+import './animatedHouseMap.css';
+import {cutAt, houseEmbedUrl, houseMapUrl} from './houseMaps.js';
+import {useSiteTheme} from './useSiteTheme.js';
+
+const TEXT = {
+  es: {load: 'Cargar el mapa animado', privacy: 'El mapa se carga desde movingpolygons.com al pulsar el botón.', play: 'Reproducir', pause: 'Pausar', wait: 'Cargando el mapa…',
+    slow: 'El mapa tarda en responder.', retry: 'Volver a cargar', by: 'Mapa de', data: 'Datos de gobernantes: El Árbol de Europa', full: 'Abrir el mapa completo', close: 'Quitar el mapa',
+    before: year => `El mapa animado empieza en ${year}.`, title: name => `Mapa animado de la casa de ${name}`},
+  en: {load: 'Load the animated map', privacy: 'The map loads from movingpolygons.com when you press the button.', play: 'Play', pause: 'Pause', wait: 'Loading the map…',
+    slow: 'The map is slow to respond.', retry: 'Load again', by: 'Map by', data: 'Ruler data: The Tree of Europe', full: 'Open the full map', close: 'Remove the map',
+    before: year => `The animated map starts in ${year}.`, title: name => `Animated map of the house of ${name}`},
+};
+
+// The map loads only when asked, once: later years travel as messages and do not load it again.
+export default function AnimatedHouseMap({map, name, year, years, onYear, en = false}) {
+  const t = TEXT[en ? 'en' : 'es'], theme = useSiteTheme();
+  const frame = useRef(null), sent = useRef(null);
+  const [src, setSrc] = useState(null);
+  const [attempt, setAttempt] = useState(0);
+  const [link, setLink] = useState({ready: false, playing: false});
+  const [slow, setSlow] = useState(false);
+  const send = (type, date) => frame.current?.contentWindow?.postMessage(embedCommand(type, date), MP_ORIGIN);
+  const load = () => { sent.current = null; setLink({ready: false, playing: false}); setSrc(houseEmbedUrl(map, {en, theme, year})); setAttempt(n => n + 1); };
+
+  useEffect(() => {
+    if (!src) return undefined;
+    let timer;
+    const onMessage = event => {
+      if (event.source !== frame.current?.contentWindow) return;
+      const message = parseEmbedMessage(event);
+      // The map answers a little before it applies the year of its address: a seek sent at once would be lost.
+      if (message?.type === 'ready') { clearTimeout(timer); timer = setTimeout(() => setLink(l => ({...l, ready: true})), 600); }
+      if (message?.type === 'state') {
+        setLink(l => ({...l, playing: message.playing}));
+        // While it plays, the list below follows the map.
+        if (message.playing && message.date) { const cut = cutAt(years, message.date); sent.current = cut; onYear(cut); }
+      }
+    };
+    window.addEventListener('message', onMessage);
+    return () => { clearTimeout(timer); window.removeEventListener('message', onMessage); };
+  }, [src, years, onYear]);
+  useEffect(() => {
+    if (!link.ready || sent.current === year) return;
+    sent.current = year;
+    if (link.playing) send('pause');
+    send('seek', `${Math.max(year, map.from)}-12-31`);
+  }, [year, link, map]);
+  // A change of theme or language with the map open loads it again: both come in the address.
+  useEffect(() => {
+    setLink({ready: false, playing: false});
+    setSrc(current => current && houseEmbedUrl(map, {en, theme, year: sent.current ?? map.start}));
+    sent.current = null;
+  }, [theme, en, map]);
+  useEffect(() => {
+    setSlow(false);
+    if (!src || link.ready) return undefined;
+    const timer = setTimeout(() => setSlow(true), 30000);
+    return () => clearTimeout(timer);
+  }, [src, link.ready, attempt]);
+
+  return <figure className="house-animated">
+    <div className="house-animated-frame">
+      {src ? <iframe key={attempt} ref={frame} src={src} title={`${t.title(name)} — Moving Polygons`} allow="fullscreen" referrerPolicy="strict-origin-when-cross-origin"/>
+        : <div className="house-animated-poster">
+          <svg viewBox="330 330 560 350" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="/mapas/europa-silueta.svg#tierra"/></svg>
+          <div><span>Moving Polygons · {map.from}–{map.to}</span><strong>{t.title(name)}</strong>
+            <button type="button" onClick={load}><Play size={18} aria-hidden="true"/>{t.load}</button><small>{t.privacy}</small></div>
+        </div>}
+    </div>
+    <figcaption>
+      {src && <button type="button" className="house-animated-play" disabled={!link.ready} onClick={() => send(link.playing ? 'pause' : 'play')}>
+        {link.playing ? <Pause size={15} aria-hidden="true"/> : <Play size={15} aria-hidden="true"/>}{!link.ready ? t.wait : link.playing ? t.pause : t.play}</button>}
+      {year < map.from && <span role="status">{t.before(map.from)}</span>}
+      {slow && !link.ready && <span role="status">{t.slow} <button type="button" onClick={load}>{t.retry}</button></span>}
+      <span>{t.by} <a href="https://www.movingpolygons.com/" target="_blank" rel="noopener">Moving Polygons</a> · {t.data}</span>
+      <a href={houseMapUrl(map)} target="_blank" rel="noopener">{t.full} <ExternalLink size={12} aria-hidden="true"/></a>
+      {src && <button type="button" onClick={() => setSrc(null)}>{t.close}</button>}
+    </figcaption>
+  </figure>;
+}

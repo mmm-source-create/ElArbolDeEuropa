@@ -75,6 +75,15 @@
 
 html[data-eade-theme="dark"] .public-home{--home-art:#3a342a}
 
+/* Story covers in the light theme: a cream veil instead of the dark one, with the label and the arrow
+   on cream chips so they stay readable over any painting. */
+html:not([data-eade-theme="dark"]) .home-feature-story .home-feature-art{background:#f7f1e3}
+html:not([data-eade-theme="dark"]) .home-feature-story .home-feature-art::after{background:linear-gradient(#f7f1e326,#f7f1e300 45%,#f7f1e34d)}
+html:not([data-eade-theme="dark"]) .home-story-portrait{opacity:.9}
+html:not([data-eade-theme="dark"]) .home-story-chapters{top:12px;left:12px;padding:6px 10px;border-radius:999px;background:#fffdf7eb;color:var(--eade-ink)}
+html:not([data-eade-theme="dark"]) .home-feature-story .home-feature-arrow{border-color:transparent;background:#fffdf7eb;color:var(--eade-wine)}
+html:not([data-eade-theme="dark"]) .home-feature-story:is(:hover,:focus-visible) .home-feature-arrow{background:#fffdf7}
+
 /* V5.23 · Carrusel de personajes con más presencia: veinte retratos y tarjetas más altas. */
 .home-feature-art{height:clamp(300px,30vw,380px)}
 .home-discovery-heading h2{font-size:clamp(30px,3.4vw,44px)}

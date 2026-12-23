@@ -22,10 +22,10 @@ const layer = (year, id) => {
   return (mosaics.get(year).byLocation.get(id) || [])[0] || null;
 };
 
-test('la cabecera de la dinastía centra título, resumen y blasón', () => {
-  const css = read('src/features/public/dynasty.css');
-  assert.match(css, /\.dynasty-hero > p \{ max-width: 640px; margin-inline: auto;/);
-  assert.match(css, /\.dynasty-hero > \.dynasty-blazon \{ max-width: 640px; margin: 10px auto 0;/);
+test('la cabecera de la dinastía deja el resumen y el blasón a sus propias secciones', () => {
+  const parts = read('src/features/public/DynastyParts.jsx');
+  const hero = parts.slice(parts.indexOf('function HouseHero'), parts.indexOf('function HouseSummary'));
+  assert.doesNotMatch(hero, /blaz|LinkedText|nota/);
 });
 
 test('Gorizia y los Ludovingios tienen escudo, y las casas duplicadas se fusionan', () => {
@@ -72,8 +72,8 @@ test('Carlos V, Felipe II y sus antepasados quedan contrastados con fuentes', ()
   const ids = ['CARLOS5', 'FEL2ESP', 'FEL1CAST', 'JUANA1CAST', 'ISABPORTEMP', 'MAXIM1', 'MARIABORG', 'FERN2ARAG', 'ISAB1CAST', 'MAN1PORT', 'MARIAARAGINF',
     'FED3HAB', 'LEONORPOR', 'CAR1BORG', 'ISABBORB', 'JUAN2ARAG', 'JUANAENR', 'JUAN2CAST', 'ISABPORT3', 'FERNPORTVISEU', 'BEATPORTVISEU'];
   const open = ids.flatMap(id => personClaims(person(id)).filter(c => c.certainty !== 'documented').map(c => c.id));
-  // Nine claims retain their stated uncertainty; two Forelands intervals combine the Tyrolean succession with its documented territorial scope.
-  assert.equal(open.length, 9, open.join('\n'));
+  // Ten claims retain their stated uncertainty (the tenth is Philip II's investiture with Siena, 1555–1557); two Forelands intervals combine the Tyrolean succession with its documented territorial scope.
+  assert.equal(open.length, 10, open.join('\n'));
   for(const id of ['person:CARLOS5:government:Austria Anterior:1519:1522:Archiduque','person:MAXIM1:government:Austria Anterior:1490:1519:Archiduque']){
     const claim=personClaims(person(id.split(':')[1])).find(c=>c.id===id);
     assert.equal(claim?.certainty,'inferred',id);assert(claim.note&&claim.sources.some(source=>source.locator),id);

@@ -83,7 +83,7 @@ test('la Beltraneja tiene filiación, matrimonio recíproco y traducción comple
 
 test('Osmanlí identifica la tuğra de Orhan sin inventar armas de Osman; Báthory conserva procedencia', () => {
   const emblem=escudoDe('Osmanlí');assert.equal(emblem.tipo,'tughra');assert.match(emblem.nota,/no se conoce una de Osman I/);
-  const html=renderToStaticMarkup(React.createElement(DynastyArms,{dinastia:'Osmanlí',drawn:true}));
+  const html=renderToStaticMarkup(React.createElement(DynastyArms,{dinastia:'Osmanlí'}));
   assert.match(html,/Tuğra de Orhan/);assert.doesNotMatch(html,/alt="Armas/);assert.doesNotMatch(html,/<svg/);
   assert.equal(escudoDe('Báthory').imagen.procedencia,'WappenWiki');
   assert.match(escudoDe('Báthory').imagen.archivo,/bathory.svg$/);

@@ -23,7 +23,7 @@ export function publicMeta({title,description,path='/es/',imageAlt},siteUrl=DEFA
  const equivalent=translatedEquivalent(path,lang==='en'?'es':'en');
  const alternates=[{hreflang:lang,href:canonical},...(equivalent?[{hreflang:lang==='en'?'es':'en',href:new URL(canonicalPath(equivalent),siteUrl).href}]:[]),{hreflang:'x-default',href:lang==='en'&&equivalent?new URL(canonicalPath(equivalent),siteUrl).href:canonical}];
  return {title,description,path,canonical,lang,meta:[
-  ['name','description',description],['property','og:site_name',SITE_NAME],
+  ['name','description',description],['property','og:site_name',lang==='en'?SITE_NAME_EN:SITE_NAME],
   ['property','og:title',title],['property','og:description',description],
   ['property','og:type','website'],['property','og:locale',lang==='en'?'en_GB':'es_ES'],['property','og:url',canonical],
   ['property','og:image',imageUrl],['property','og:image:width',String(OG_IMAGE_SIZE.width)],['property','og:image:height',String(OG_IMAGE_SIZE.height)],['property','og:image:alt',imageAlt],

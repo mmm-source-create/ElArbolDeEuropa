@@ -231,17 +231,7 @@
    "blazon": "Or, a fess chequy azure and argent.",
    "texto": "El sello del senescal Alan no llevaba armas en 1170. En 1190 su escudo muestra por primera vez la faja jaquelada. La costumbre de ver en ella el tablero con el que los senescales hacían las cuentas no tiene pruebas.",
    "text": "The seal of the steward Alan bore no arms in 1170. In 1190 his shield shows the chequered fess for the first time. The popular idea that it stands for the board on which stewards kept accounts has no proof.",
-   "dibujo": [
-    [
-     "campo",
-     "oro"
-    ],
-    [
-     "faja-jaquelada",
-     "azur",
-     "plata"
-    ]
-   ],
+   "lamina": "estuardo-faja",
    "fuente": {
     "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, I",
     "url": "https://archive.org/details/treatiseonherald00wooduoft",
@@ -253,55 +243,11 @@
    "period": "From the late 13th century",
    "titulo": "La rama de Bonkyl",
    "title": "The Bonkyl branch",
-   "blason": "De oro, una faja jaquelada de azur y plata y, brochante, una banda de gules cargada de tres hebillas de oro.",
-   "blazon": "Or, a fess chequy azure and argent, surmounted by a bend gules charged with three buckles or.",
-   "texto": "Un hijo menor del cuarto senescal, John, se casó con la heredera de Bonkyl. La mayor parte de sus descendientes puso desde entonces sobre la faja de la familia una banda con las tres hebillas de Bonkyl. Entre ellos están los condes de Angus.",
-   "text": "John, a younger son of the fourth steward, married the heiress of Bonkyl. Most of his descendants placed a bend with the three buckles of Bonkyl over the family fess from then on. The earls of Angus were among them.",
-   "dibujo": [
-    [
-     "campo",
-     "oro"
-    ],
-    [
-     "faja-jaquelada",
-     "azur",
-     "plata"
-    ],
-    [
-     "banda",
-     "gules"
-    ],
-    [
-     "pieza",
-     "hebilla",
-     "oro",
-     [
-      26,
-      27,
-      0.15
-     ]
-    ],
-    [
-     "pieza",
-     "hebilla",
-     "oro",
-     [
-      50,
-      56,
-      0.15
-     ]
-    ],
-    [
-     "pieza",
-     "hebilla",
-     "oro",
-     [
-      74,
-      85,
-      0.15
-     ]
-    ]
-   ],
+   "blason": "De oro, una faja jaquelada de azur y plata y, brochante, una banda de sable cargada de tres hebillas de oro.",
+   "blazon": "Or, a fess chequy azure and argent, surmounted by a bend sable charged with three buckles or.",
+   "texto": "Un hijo menor del cuarto senescal, John, se casó con la heredera de Bonkyl. La mayor parte de sus descendientes puso desde entonces sobre la faja de la familia una banda con las tres hebillas de Bonkyl. Entre ellos están los condes de Angus. Otras versiones pintan la banda de rojo.",
+   "text": "John, a younger son of the fourth steward, married the heiress of Bonkyl. Most of his descendants placed a bend with the three buckles of Bonkyl over the family fess from then on. The earls of Angus were among them. Other versions paint the bend red.",
+   "lamina": "estuardo-bonkyl",
    "fuente": {
     "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
     "url": "https://archive.org/details/treatiseonherald02wooduoft",
@@ -333,149 +279,7 @@
    "blazon": "Quarterly: 1 and 4, France and England quarterly; 2, Scotland; 3, azure, a harp or (Ireland).",
    "texto": "Jacobo I de Inglaterra reunió en 1603 las armas de los reinos que gobernaba. El arpa de Irlanda entró entonces en el escudo real. Todos los soberanos de la casa llevaron esta composición.",
    "text": "In 1603 James I of England brought together the arms of the kingdoms he ruled. The harp of Ireland entered the royal shield at that point. Every sovereign of the house bore this arrangement.",
-   "dibujo": [
-    [
-     "cuartelado",
-     [
-      [
-       [
-        "cuartelado",
-        [
-         [
-          [
-           "campo",
-           "azur"
-          ],
-          [
-           "figura",
-           "lis",
-           "oro",
-           "tres"
-          ]
-         ],
-         [
-          [
-           "campo",
-           "gules"
-          ],
-          [
-           "figura",
-           "leopardo",
-           "oro",
-           "tres-palo"
-          ]
-         ],
-         [
-          [
-           "campo",
-           "gules"
-          ],
-          [
-           "figura",
-           "leopardo",
-           "oro",
-           "tres-palo"
-          ]
-         ],
-         [
-          [
-           "campo",
-           "azur"
-          ],
-          [
-           "figura",
-           "lis",
-           "oro",
-           "tres"
-          ]
-         ]
-        ]
-       ]
-      ],
-      [
-       [
-        "campo",
-        "oro"
-       ],
-       [
-        "figura",
-        "leon",
-        "gules"
-       ],
-       [
-        "trechor",
-        "gules"
-       ]
-      ],
-      [
-       [
-        "campo",
-        "azur"
-       ],
-       [
-        "figura",
-        "arpa",
-        "oro"
-       ]
-      ],
-      [
-       [
-        "cuartelado",
-        [
-         [
-          [
-           "campo",
-           "azur"
-          ],
-          [
-           "figura",
-           "lis",
-           "oro",
-           "tres"
-          ]
-         ],
-         [
-          [
-           "campo",
-           "gules"
-          ],
-          [
-           "figura",
-           "leopardo",
-           "oro",
-           "tres-palo"
-          ]
-         ],
-         [
-          [
-           "campo",
-           "gules"
-          ],
-          [
-           "figura",
-           "leopardo",
-           "oro",
-           "tres-palo"
-          ]
-         ],
-         [
-          [
-           "campo",
-           "azur"
-          ],
-          [
-           "figura",
-           "lis",
-           "oro",
-           "tres"
-          ]
-         ]
-        ]
-       ]
-      ]
-     ]
-    ]
-   ],
+   "lamina": "inglaterra-1603",
    "fuente": {
     "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
     "url": "https://archive.org/details/treatiseonherald02wooduoft",
@@ -491,104 +295,7 @@
    "blazon": "Quarterly: 1 and 4, England impaling Scotland; 2, France; 3, Ireland.",
    "texto": "La unión de 1707 juntó Inglaterra y Escocia en un mismo cuartel. Ana Estuardo fue la única soberana de la casa que usó este escudo.",
    "text": "The union of 1707 placed England and Scotland side by side in one quarter. Anne was the only sovereign of the house to use this shield.",
-   "dibujo": [
-    [
-     "cuartelado",
-     [
-      [
-       [
-        "partido",
-        [
-         [
-          [
-           "campo",
-           "gules"
-          ],
-          [
-           "figura",
-           "leopardo",
-           "oro",
-           "tres-palo"
-          ]
-         ],
-         [
-          [
-           "campo",
-           "oro"
-          ],
-          [
-           "figura",
-           "leon",
-           "gules"
-          ],
-          [
-           "trechor",
-           "gules"
-          ]
-         ]
-        ]
-       ]
-      ],
-      [
-       [
-        "campo",
-        "azur"
-       ],
-       [
-        "figura",
-        "lis",
-        "oro",
-        "tres"
-       ]
-      ],
-      [
-       [
-        "campo",
-        "azur"
-       ],
-       [
-        "figura",
-        "arpa",
-        "oro"
-       ]
-      ],
-      [
-       [
-        "partido",
-        [
-         [
-          [
-           "campo",
-           "gules"
-          ],
-          [
-           "figura",
-           "leopardo",
-           "oro",
-           "tres-palo"
-          ]
-         ],
-         [
-          [
-           "campo",
-           "oro"
-          ],
-          [
-           "figura",
-           "leon",
-           "gules"
-          ],
-          [
-           "trechor",
-           "gules"
-          ]
-         ]
-        ]
-       ]
-      ]
-     ]
-    ]
-   ],
+   "lamina": "gran-bretana-1707",
    "fuente": {
     "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
     "url": "https://archive.org/details/treatiseonherald02wooduoft",
