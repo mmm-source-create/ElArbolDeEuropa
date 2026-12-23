@@ -123,6 +123,12 @@ export function annualMosaics(data,people) {
  return at;
 }
 
+// The marriage act of 1554 gave Philip II the royal style and left Mary I sole
+// sovereign: England and Ireland keep her colour while he shares the title.
+const SOLE_QUEENS=new Set(['MARIA1ING']);
+const withoutConsortKings=groups=>groups.filter(g=>!g.wives?.some(wife=>SOLE_QUEENS.has(wife)
+ &&groups.some(other=>other.personId===wife&&other.territory===g.territory&&other.kind==='sovereign')));
+
 export function reviewedEuropeMosaicAt(data,year,people) {
  const mosaic=atlasPoliticalMosaicAt(data,year,atlasMosaicPalette(data,people),people);
  // 7.9.0: cells of the Empire, where other territories keep out of the free cities' pink.
@@ -131,7 +137,7 @@ export function reviewedEuropeMosaicAt(data,year,people) {
  for(const person of people) for(const group of governmentGroupsAt(person,year,{view:'panorama'})) {
   if(group.kind!=='sovereign'&&group.kind!=='disputed')continue;
   for(const mandate of group.mandates) {
-   const candidate={...group,personId:person.id,collegial:mandate.condicion==='corregente',territory:mandate.territorio==='Sicilia'&&year>=1282?'Trinacria':mandate.territorio,from:mandate.desde,through:mandate.hasta,ids:new Set(mapLocationsForGovernment(data,mandate,year,person.id,idsDeGobiernoEnAño(mandate,year,person.id)))};
+   const candidate={...group,personId:person.id,collegial:mandate.condicion==='corregente',wives:mandate.condicion==='jure uxoris'?person.conyuges||[]:null,territory:mandate.territorio==='Sicilia'&&year>=1282?'Trinacria':mandate.territorio,from:mandate.desde,through:mandate.hasta,ids:new Set(mapLocationsForGovernment(data,mandate,year,person.id,idsDeGobiernoEnAño(mandate,year,person.id)))};
    const names=pilotJurisdictionsFor(mandate.territorio,year,person.id);
    if(mandate.territorio==='Austria'&&mandate.ambito?.includes('Austria Interior'))
     names.push(...pilotJurisdictionsFor('Austria Interior',year,person.id));
@@ -165,7 +171,7 @@ export function reviewedEuropeMosaicAt(data,year,people) {
  };
  const layers=mosaic.layers.map(layer=>{
   const candidates=(layer.memberNames||[layer.name]).flatMap(n=>routes.get(n)||[]);
-  const unique=[...new Map(candidates.map(g=>[`${g.id}|${g.personId}|${g.kind}`,g])).values()];
+  const unique=[...new Map(withoutConsortKings(candidates).map(g=>[`${g.id}|${g.personId}|${g.kind}`,g])).values()];
   const shared=unique.length===1?unique[0]:null;
   const names=layer.memberNames||[layer.name];
   const english=new Set(names.filter(n=>englishCrownLayer(n,year)));
@@ -194,7 +200,7 @@ export function reviewedEuropeMosaicAt(data,year,people) {
  for(const layer of layers)for(const id of layer.ids){
   if(!byLocation.has(id))byLocation.set(id,[]);
   const matches=layer.candidates.filter(g=>g.ids.has(id));
-  const senior=matches.some(g=>!g.collegial)?matches.filter(g=>!g.collegial):matches;
+  const senior=withoutConsortKings(matches.some(g=>!g.collegial)?matches.filter(g=>!g.collegial):matches);
   // Inclusive annual dates retain both office holders for inspection. In a
   // documented succession year the incoming sovereign supplies the swatch;
   // rival claims, co-rule and simultaneous different jurisdictions stay mixed.

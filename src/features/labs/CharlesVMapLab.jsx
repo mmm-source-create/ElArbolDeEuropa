@@ -1,4 +1,5 @@
 import {useEffect, useRef, useState} from 'react';
+import {useSiteTheme} from '../public/useSiteTheme.js';
 import {Map as MapIcon, ExternalLink} from 'lucide-react';
 import SiteHeader from '../../components/SiteHeader.jsx';
 import SiteFooter from '../../components/SiteFooter.jsx';
@@ -15,19 +16,6 @@ import {embedCommand, parseEmbedMessage} from './movingPolygonsBridge.js';
 import {LabStrip, YearPageLink, useNoIndex} from './labShared.jsx';
 
 // 8.7.0 · Lab 2: the real profile of Charles V, with the Habsburg map under its header.
-// The site's theme (light or dark), followed while the page is open.
-function useSiteTheme() {
-  const read = () => (typeof document !== 'undefined' && document.documentElement.dataset.eadeTheme === 'dark' ? 'dark' : 'light');
-  const [theme, setTheme] = useState(read);
-  useEffect(() => {
-    if (typeof MutationObserver === 'undefined') return undefined;
-    const observer = new MutationObserver(() => setTheme(read()));
-    observer.observe(document.documentElement, {attributes: true, attributeFilter: ['data-eade-theme']});
-    return () => observer.disconnect();
-  }, []);
-  return theme;
-}
-
 export function HabsburgMapSection({lang = 'es', theme = 'light'}) {
   const t = LAB2_TEXT[lang];
   const [loaded, setLoaded] = useState(false);

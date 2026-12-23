@@ -81,7 +81,7 @@ export function buildDynastyProfile(profile, personas, ref) {
       matrimonios: profile.matrimonios.map(({anio, personas: couple, texto}) => ({anio, personas: couple.map(ref), texto})),
       cronologia: profile.cronologia.map(({anio, texto}) => ({anio, texto})),
     } : {}),
-    ...(profile.armas ? {armas: profile.armas.map(({periodo, titulo, blason, texto, escudo, dibujo, fuente}) => ({periodo, titulo, blason, texto, escudo, dibujo, fuente}))} : {}),
+    ...(profile.armas ? {armas: profile.armas.map(({periodo, titulo, blason, texto, escudo, lamina, fuente}) => ({periodo, titulo, blason, texto, escudo, lamina, fuente}))} : {}),
     ramas: profile.ramas.map(({id, nombre, desde, hasta, de, casa, texto}) => {
       const {total, otra, gobernantes, inicio, fin} = summaries.get(id);
       return {id, nombre, desde, hasta, de, casa, texto, total, otra, inicio, fin, gobernantes: gobernantes.map(ruler)};
@@ -101,7 +101,7 @@ export function englishDynastyProfile(data, profile, person, term, housePath) {
       matrimonios: data.matrimonios.map((marriage, i) => ({...marriage, personas: marriage.personas.map(person), texto: profile.matrimonios[i].text})),
       cronologia: profile.cronologia.map(({anio, text}) => ({anio, texto: text})),
     } : {}),
-    ...(profile.armas ? {armas: profile.armas.map(({period, title, blazon, text, escudo, dibujo, fuente}) => ({periodo: period, titulo: title, blason: blazon, texto: text, escudo, dibujo, fuente}))} : {}),
+    ...(profile.armas ? {armas: profile.armas.map(({period, title, blazon, text, escudo, lamina, fuente}) => ({periodo: period, titulo: title, blason: blazon, texto: text, escudo, lamina, fuente}))} : {}),
     ramas: data.ramas.map((branch, i) => ({...branch, nombre: profile.ramas[i].name, texto: profile.ramas[i].text, gobernantes: branch.gobernantes.map(ruler), ...(branch.otra ? {ruta: housePath(branch.otra)} : {})})),
     cortes: data.cortes.map(cut => ({...cut, ramas: cut.ramas.map(branch => ({...branch, gobernantes: branch.gobernantes.map(ruler)}))})),
     mapa: data.mapa,
