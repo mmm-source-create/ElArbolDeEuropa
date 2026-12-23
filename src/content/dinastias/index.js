@@ -1,6 +1,7 @@
 import {SAMBORIDE_HISTORY} from './samborides.js';
 import {TORE_HISTORY} from './tore.js';
 import {HOUSES_830,CONNECTIONS_830} from './houses830.js';
+import {HOUSES_V13} from './housesV13.js';
 import {HOUSES_860,CONNECTIONS_860} from './houses860.js';
 import {CASAS_BREVES} from './casasBreves.js';
 import {COLLEONI_HISTORY, MARTINENGO_HISTORY} from './colleoni.js';
@@ -147,7 +148,7 @@ const BASE_HISTORIA_DINASTIAS = {
   },
 };
 
-export const HISTORIA_DINASTIAS={Samborida:SAMBORIDE_HISTORY,'Töre':TORE_HISTORY,...BASE_HISTORIA_DINASTIAS,...HOUSES_830,...HOUSES_860,...CASAS_BREVES};
+export const HISTORIA_DINASTIAS={Samborida:SAMBORIDE_HISTORY,'Töre':TORE_HISTORY,...BASE_HISTORIA_DINASTIAS,...HOUSES_830,...HOUSES_860,...HOUSES_V13,...CASAS_BREVES};
 
 export {DINASTIA_ALIASES} from '../../data/dynastyAliases.js';
 export const TIPOS_RAMAS = {

@@ -80,7 +80,8 @@ if(Object.keys(COMPLETE_ENGLISH_PROFILES).length!==PERSONAS.length)errors.push(`
 // 6.4.6: the Ivrea trunk.
 // 8.6.1: the Garai house (Celje already had an English page).
 // V11.5: the Töre, the house of the Kazakh khans.
-if(ENGLISH_DYNASTIES.length!==583)errors.push(`complete dynasties total: ${ENGLISH_DYNASTIES.length}/583`);
+// V13: seventeen houses of the painted territories.
+if(ENGLISH_DYNASTIES.length!==600)errors.push(`complete dynasties total: ${ENGLISH_DYNASTIES.length}/600`);
 // 6.8.0: the United Kingdom, the Austrian Empire and the kingdoms of Italy, Holland and Westphalia.
 if(ENGLISH_TERRITORIES.length!==Object.keys(TERRITORIOS).length)errors.push(`complete territories total: ${ENGLISH_TERRITORIES.length}/${Object.keys(TERRITORIOS).length}`); // 9.0.0: compared with the data.
 same(TRANSLATED_STORIES.filter(s=>s.chapters>0).map(s=>s.id),

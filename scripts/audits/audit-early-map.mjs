@@ -45,7 +45,8 @@ const WITHOUT_EARLY_CARTOGRAPHY=new Set(['OTTO2BRAND|Brandeburgo','MATEO1LORENA|
  'CASIMIRO2POL|Ducado de Cracovia', 'CASIMIRO2POL|Ducado de Sandomierz', 'LESZEKBLANCO|Ducado de Cracovia', 'LESZEKBLANCO|Ducado de Sandomierz', 'MIESZKO3POL|Ducado de Cracovia', 'MIESZKO3POL|Ducado de Gran Polonia', 'WLADYSLAW2EXILIO|Ducado de Cracovia',
  'BOLESLAO4POL|Mazovia', 'BOLESLAO4POL|Ducado de Cracovia']);
 // V13 · The rulers of these territories are documented before 1200, where their reviewed geometry starts.
-const TERRITORIES_FROM_1200=new Set(['Principado de Vladímir-Súzdal','Galicia-Volinia','Principado de Smolensk','Principado de Riazán','Principado de Múrom']);
+const TERRITORIES_FROM_1200=new Set(['Principado de Vladímir-Súzdal','Galicia-Volinia','Principado de Smolensk','Principado de Riazán','Principado de Múrom',
+ 'Vizcondado de Limoges','Auvernia','Delfinado de Auvernia','Blois','Chartres','Gales','Angulema','Coucy','Marle','Tonnerre','Perche','Vizcondado de Thouars','Señorío de los da Romano','Kyburg']);
 const people=earlyPeopleInventory(PERSONAS),missing=[],uncharted=[];let checked=0;
 for(const p of PERSONAS)for(const g of gobiernosDe(p).filter(g=>g.desde<1200&&gobiernoEfectivo(g)))for(let y=g.desde;y<=Math.min(g.hasta,1199);y++){
  checked++;

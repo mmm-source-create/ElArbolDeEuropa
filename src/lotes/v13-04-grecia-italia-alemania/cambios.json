@@ -1,0 +1,130 @@
+{
+ "EZZELINO2ROMANO": {
+  "reinos": [
+   "Vicenza",
+   "Señorío de los da Romano"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Señorío de los da Romano",
+    "desde": 1191,
+    "hasta": 1223,
+    "titulo": "Señor",
+    "clase": "señorío",
+    "condicion": "efectivo",
+    "nota": "Aparece como podestá de Treviso en 1191; en 1223 dividió las tierras entre sus hijos y se retiró."
+   }
+  ]
+ },
+ "EZZELINO3ROMANO": {
+  "reinos": [
+   "Verona",
+   "Padua",
+   "Vicenza",
+   "Señorío de los da Romano"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Verona",
+    "desde": 1236,
+    "hasta": 1259,
+    "titulo": "Señor",
+    "clase": "señorío",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Padua",
+    "desde": 1237,
+    "hasta": 1256,
+    "titulo": "Señor",
+    "clase": "señorío",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Vicenza",
+    "desde": 1236,
+    "hasta": 1259,
+    "titulo": "Gobernante",
+    "clase": "gobierno",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Señorío de los da Romano",
+    "desde": 1223,
+    "hasta": 1259,
+    "titulo": "Señor",
+    "clase": "señorío",
+    "condicion": "efectivo",
+    "nota": "Compartió la herencia con su hermano Alberigo desde el reparto de 1223."
+   }
+  ]
+ },
+ "FRANCESCO2CARRARA": {
+  "padre": "FRANCESCO1CARRARA"
+ },
+ "PAND3MAL": {
+  "padre": "GALEOTTO1MALATESTA"
+ },
+ "ANNAVELDENZ": {
+  "padre": "FEDERICO3VELDENZ"
+ },
+ "ALB4HAB": {
+  "padre": "RODOLFO2HAB"
+ },
+ "ROD1HAB": {
+  "reinos": [
+   "Alemania",
+   "Austria",
+   "Habsburgo"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Alemania",
+    "desde": 1273,
+    "hasta": 1291,
+    "titulo": "Rey de Romanos",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Austria",
+    "desde": 1278,
+    "hasta": 1282,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Habsburgo",
+    "desde": 1240,
+    "hasta": 1291,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "El comienzo es el año de la muerte de su padre."
+   }
+  ]
+ },
+ "ULRICH3KYB": {
+  "reinos": [
+   "Kyburg"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Kyburg",
+    "desde": 1190,
+    "hasta": 1227,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "Aparece como cruzado en 1190; la fuente no da el año de la sucesión."
+   }
+  ]
+ },
+ "LOUISEMECKDEN": {
+  "padre": "GUSTAVOADOLFOGUSTROW"
+ },
+ "EUFEMIARUGENNOR": {
+  "padre": "WIZLAW2RUGEN"
+ }
+}
