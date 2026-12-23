@@ -1,0 +1,16 @@
+.crowny{display:block;flex:none;width:var(--crowny-size);max-width:100%;aspect-ratio:1;line-height:0}
+.crowny>svg{display:block;color:var(--eade-wine,#7a2e2e);width:100%;height:100%;overflow:visible}
+/* Two inks only, as in the original: burgundy by day, cream by night. */
+html[data-eade-theme="dark"] .crowny>svg{color:#ffefd0}
+.crowny-empty{display:flex;align-items:center;gap:12px}
+.crowny-empty>:not(.crowny){min-width:0}
+.public-page-title>.crowny{margin:0 auto 6px}
+.public-not-found-mark>.crowny{margin:0 -12px}
+.home-search-results{--crowny-paper:var(--eade-paper-bright)}
+.home-search-results>.crowny-empty{padding:8px 14px}
+:is(.territory-catalog-empty,.public-muted).crowny-empty{justify-content:center;text-align:left}
+/* Eyes, maps and scrolls take the colour of the surface behind the figure. */
+:root{--crowny-paper:var(--eade-paper,#f1ead9)}
+/* Atlas: only when loading drags on. */
+.crowny-waiting{position:absolute;z-index:4;top:46%;left:50%;transform:translate(-50%,-50%);display:grid;justify-items:center;gap:6px;color:var(--eade-ink);font:600 var(--fs-md,14px)/1.4 var(--eade-sans,sans-serif);text-align:center;opacity:0;animation:crowny-appear .3s ease-out 3s forwards}
+@keyframes crowny-appear{to{opacity:1}}
