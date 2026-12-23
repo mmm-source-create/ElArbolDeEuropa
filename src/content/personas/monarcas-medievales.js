@@ -45,9 +45,6 @@ export const MONARCAS_MEDIEVALES = Object.freeze({
   "ROBERT1BRUCE": {
     "biografia": "Rey de Escocia desde 1306. Tras años de guerra contra Inglaterra, su victoria en Bannockburn en 1314 consolidó la recuperación de la monarquía independiente escocesa."
   },
-  "ROBERT2SCOT": {
-    "biografia": "Hijo de Marjorie Bruce y Walter Stewart. En 1371 se convirtió en el primer rey de la Casa de Stewart."
-  },
   "BALDWIN4JER": {
     "biografia": "Rey de Jerusalén desde los trece años. Pese a padecer lepra, dirigió personalmente el reino y su ejército durante la creciente confrontación con Saladino."
   },
