@@ -11,6 +11,9 @@ const pending = (people, territories, motivo, reason) => ({people, territories, 
 
 // Bounds that stay year-only on purpose: the reason says what is missing.
 export const NAPOLEONIC_PENDING = [
+  pending(['CLEMENTEWENCESLAO'], ['Electorado de Tréveris'],
+    'La NDB da solo el año (1794) de la ocupación francesa del electorado y de la huida del arzobispo.',
+    'The NDB gives only the year (1794) of the French occupation of the electorate and of the archbishop’s flight.'),
   pending(['MARIABEATRIZESTE'], ['Massa y Carrara'],
     'La Enciclopedia Italiana solo da los años: la muerte de su madre (1790), la invasión francesa y la restitución por el tratado de Viena (1815).',
     'The Enciclopedia Italiana gives only the years: her mother’s death (1790), the French invasion and the restitution by the Treaty of Vienna (1815).'),

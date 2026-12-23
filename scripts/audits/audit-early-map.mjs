@@ -44,10 +44,12 @@ const WITHOUT_EARLY_CARTOGRAPHY=new Set(['OTTO2BRAND|Brandeburgo','MATEO1LORENA|
  // The Polish partitions predate the reviewed ducal geography of 1200.
  'CASIMIRO2POL|Ducado de Cracovia', 'CASIMIRO2POL|Ducado de Sandomierz', 'LESZEKBLANCO|Ducado de Cracovia', 'LESZEKBLANCO|Ducado de Sandomierz', 'MIESZKO3POL|Ducado de Cracovia', 'MIESZKO3POL|Ducado de Gran Polonia', 'WLADYSLAW2EXILIO|Ducado de Cracovia',
  'BOLESLAO4POL|Mazovia', 'BOLESLAO4POL|Ducado de Cracovia']);
+// V13 · The rulers of these territories are documented before 1200, where their reviewed geometry starts.
+const TERRITORIES_FROM_1200=new Set(['Principado de Vladímir-Súzdal','Galicia-Volinia','Principado de Smolensk','Principado de Riazán','Principado de Múrom']);
 const people=earlyPeopleInventory(PERSONAS),missing=[],uncharted=[];let checked=0;
 for(const p of PERSONAS)for(const g of gobiernosDe(p).filter(g=>g.desde<1200&&gobiernoEfectivo(g)))for(let y=g.desde;y<=Math.min(g.hasta,1199);y++){
  checked++;
- if(!mapLocationsForGovernment(data,g,y,p.id,idsDeGobiernoEnAño(g,y,p.id)).length)(WITHOUT_EARLY_CARTOGRAPHY.has(p.id+'|'+g.territorio)?uncharted:missing).push({id:p.id,territory:g.territorio,year:y});
+ if(!mapLocationsForGovernment(data,g,y,p.id,idsDeGobiernoEnAño(g,y,p.id)).length)(TERRITORIES_FROM_1200.has(g.territorio)||WITHOUT_EARLY_CARTOGRAPHY.has(p.id+'|'+g.territorio)?uncharted:missing).push({id:p.id,territory:g.territorio,year:y});
 }
 const territories=[...new Set(people.flatMap(p=>p.governments.map(g=>g.territory)))].sort((a,b)=>a.localeCompare(b,'es'));
 const result={people:people.length,territories:territories.length,territorialSeries:52,from:data.from,through:data.through,governmentYearsChecked:checked,missing,uncharted,peopleInventory:people};

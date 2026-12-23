@@ -1,0 +1,171 @@
+{
+ "YAROSLAV2VLAD": {
+  "reinos": [
+   "Rusia",
+   "Principado de Vladímir-Súzdal"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Rusia",
+    "desde": 1238,
+    "hasta": 1246,
+    "titulo": "Gran príncipe",
+    "clase": "gran_principado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Principado de Vladímir-Súzdal",
+    "desde": 1238,
+    "hasta": 1246,
+    "titulo": "Gran príncipe",
+    "clase": "gobierno",
+    "condicion": "efectivo"
+   }
+  ],
+  "padre": "VSEVOLOD3VLAD"
+ },
+ "ALEXNEVSKY": {
+  "reinos": [
+   "Rusia",
+   "Principado de Vladímir-Súzdal"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Rusia",
+    "desde": 1252,
+    "hasta": 1263,
+    "titulo": "Gran príncipe",
+    "clase": "gran_principado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Principado de Vladímir-Súzdal",
+    "desde": 1252,
+    "hasta": 1263,
+    "titulo": "Gran príncipe",
+    "clase": "gobierno",
+    "condicion": "efectivo"
+   }
+  ]
+ },
+ "IVAN1KALITA": {
+  "reinos": [
+   "Rusia",
+   "Principado de Vladímir-Súzdal"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Rusia",
+    "desde": 1328,
+    "hasta": 1340,
+    "titulo": "Gran príncipe",
+    "clase": "gran_principado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Principado de Vladímir-Súzdal",
+    "desde": 1328,
+    "hasta": 1340,
+    "titulo": "Gran príncipe",
+    "clase": "gobierno",
+    "condicion": "efectivo"
+   }
+  ]
+ },
+ "IVAN2MOSC": {
+  "reinos": [
+   "Rusia",
+   "Principado de Vladímir-Súzdal"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Rusia",
+    "desde": 1353,
+    "hasta": 1359,
+    "titulo": "Gran príncipe",
+    "clase": "gran_principado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Principado de Vladímir-Súzdal",
+    "desde": 1353,
+    "hasta": 1359,
+    "titulo": "Gran príncipe",
+    "clase": "gobierno",
+    "condicion": "efectivo"
+   }
+  ]
+ },
+ "DMITRIDON": {
+  "reinos": [
+   "Rusia",
+   "Principado de Vladímir-Súzdal"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Rusia",
+    "desde": 1363,
+    "hasta": 1389,
+    "titulo": "Gran príncipe",
+    "clase": "gran_principado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Principado de Vladímir-Súzdal",
+    "desde": 1362,
+    "hasta": 1389,
+    "titulo": "Gran príncipe",
+    "clase": "gobierno",
+    "condicion": "efectivo"
+   }
+  ]
+ },
+ "EUDOXIANIZHNY": {
+  "padre": "DMITRISUZDAL"
+ },
+ "LEV1GAL": {
+  "reinos": [
+   "Hungría",
+   "Polonia",
+   "Galicia-Volinia"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Galicia-Volinia",
+    "desde": 1269,
+    "hasta": 1301,
+    "titulo": "Rey",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "La fuente lo llama rey y cuenta su sucesión desde la muerte de Vasilko en 1269; Vladímir Vasílkovich y Mstislav gobernaron Volinia hasta que Lev la reunió con Galitzia."
+   }
+  ],
+  "padre": "DANIELGALITZIA"
+ },
+ "PEREYASLAVAMAZ": {
+  "padre": "DANIELGALITZIA"
+ },
+ "YURI1GAL": {
+  "reinos": [
+   "Hungría",
+   "Polonia",
+   "Galicia-Volinia"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Galicia-Volinia",
+    "desde": 1301,
+    "hasta": 1308,
+    "titulo": "Rey",
+    "clase": "gobierno",
+    "condicion": "efectivo"
+   }
+  ]
+ },
+ "ROSTM": {
+  "padre": "MIJAILCHERNIGOV"
+ },
+ "ULIANATVER": {
+  "padre": "ALEKSANDRTVER"
+ }
+}
