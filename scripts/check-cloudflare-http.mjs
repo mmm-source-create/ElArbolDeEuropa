@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {setTimeout as sleep} from 'node:timers/promises';
 import {metadataFromHtml} from '../src/utils/staticMetadata.js';
 const origin=new URL(process.argv[2]||'http://127.0.0.1:8787').origin;
 const get=(path,options={})=>fetch(origin+path,{redirect:'manual',...options});
@@ -27,7 +28,16 @@ const map=await get('/es/mapa-completo');assert.equal(map.status,200);await map.
 const embed=await get('/embed/arbol');assert.equal(embed.status,200);assert.equal(embed.headers.get('X-Frame-Options'),null);assert.match(embed.headers.get('Content-Security-Policy'),/frame-ancestors \*/);await embed.arrayBuffer();
 const missing=await get('/no-existe-cloudflare-check');assert.equal(missing.status,404);await missing.arrayBuffer();
 const api=await get('/api/payments');assert.equal(api.status,404);assert.deepEqual(await api.json(),{error:'not_found'});
-const assetPath=html.match(/src="(\/assets\/[^" ]+\.js)"/)[1];
-const asset=await get(assetPath);assert.equal(asset.status,200);assert.match(asset.headers.get('Cache-Control'),/immutable/);assert.equal(asset.headers.get('X-EADE-Routing'),null);await asset.arrayBuffer();
+async function checkAsset(){
+ const page=await(await get('/en/person/charles-v',{cache:'no-store'})).text();
+ const assetPath=page.match(/src="(\/assets\/[^" ]+\.js)"/)[1];
+ const asset=await get(assetPath,{cache:'no-store'});await asset.arrayBuffer();
+ assert.equal(asset.status,200,assetPath);assert.match(asset.headers.get('Cache-Control'),/immutable/);assert.equal(asset.headers.get('X-EADE-Routing'),null);
+}
+// A new version takes a few seconds to reach every location, so the page and its script may come from different ones.
+for(let attempt=1;;attempt++){
+ try{await checkAsset();break;}
+ catch(error){if(attempt===6)throw error;await sleep(attempt*2000);}
+}
 assert.equal((await get('/ssg-report.json')).status,404);
 console.log('Cloudflare HTTP: static-first ES/EN, Atlas URL, legacy JSON, HEAD, redirects, maps, embeds, 404, API and assets OK.');
