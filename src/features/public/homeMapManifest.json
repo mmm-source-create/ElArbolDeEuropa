@@ -2,63 +2,63 @@
   "schema": 1,
   "assets": {
     "mapa-1250-claro-800.webp": {
-      "input": "85c7f82ca25836d957fe2b84da52ca10b381279fc348dd36de0414c1bd506523",
-      "hash": "a3e8e43ac4b08a36",
+      "input": "5e24c2ad7174457f1df8e5486b86f7ed87c23eb98e1cb59d4fb8f9dea89808f1",
+      "hash": "14aaf632f41bb286",
       "width": 800
     },
     "mapa-1250-claro.webp": {
-      "input": "f26c68789385c4cf5081bfdd72bec06755661cdf589e1db21e546c6cd35c0b59",
-      "hash": "809cc70275d74539",
+      "input": "43609fecd513fcded499b6f445161a6b70e74aea83aa0a4d79222b575c93206e",
+      "hash": "c39882f3977b5119",
       "width": 2000
     },
     "mapa-1250-oscuro-800.webp": {
-      "input": "be4d82e6b7ce69a65b988b9d18a0cf2e2a05d0ce8281a58f9a3ad59f653ded27",
-      "hash": "e5ee0c11c228a564",
+      "input": "adc64261cb0dd7c3c5a39cd720f388cdf05b23467616025ccdcfd406771eb14b",
+      "hash": "d3e0f685604f3d94",
       "width": 800
     },
     "mapa-1250-oscuro.webp": {
-      "input": "42d668ab672e075ea8f21ce574029bda9975df9faba379d044e56f7e9a4fd9a7",
-      "hash": "f1ec4066f1b777ef",
+      "input": "7a66d6d652c33a8fd0ff9490d4a25f51f7110d0241ae355daf35c2d12cb7c6fc",
+      "hash": "935022e975843035",
       "width": 2000
     },
     "mapa-1350-claro-800.webp": {
-      "input": "855ee6d91236df74c6fd730a245e41e9cd2133fad63218bd77e300ed7b023470",
-      "hash": "f228ccaa6b3a0068",
+      "input": "2fb0855ac224c594d84e282a04a456b565ade9bab30d01edd5a3d0d44479c5a2",
+      "hash": "9eaf4d1c77c132d8",
       "width": 800
     },
     "mapa-1350-claro.webp": {
-      "input": "e3c02e067509bf1953a5ad0c2cd446c4dceaf712d62e614c0b0d26338e951e0b",
-      "hash": "1cac17ff2e8cb7cf",
+      "input": "de806ffcfaac2d305a5ac291fc3bbef8f700e65395438615bf65bc07c96b36c5",
+      "hash": "bbefc9a58d5f4379",
       "width": 2000
     },
     "mapa-1350-oscuro-800.webp": {
-      "input": "d1b7e83335a110b29fbc0cf3f17d3c0c0616a01ef3788531fef4a50de93af8c8",
-      "hash": "a3cfe6de4b3a7fc6",
+      "input": "313965d967e73cb36b2fdd1f6e30ff76e7ec60855ca258aaa25021ef4eff842b",
+      "hash": "02283cfb3cc27567",
       "width": 800
     },
     "mapa-1350-oscuro.webp": {
-      "input": "509b02c8536d1381a4ba9273da52b032e693d6d687b6b6b588216246790c4d42",
-      "hash": "4a015f185e39b3c7",
+      "input": "d6d754f58f33b4c5d5f74f967e486ba22b5867cc93f8089a7493bcda54f2e78f",
+      "hash": "48804979ad7fce76",
       "width": 2000
     },
     "mapa-1453-claro-800.webp": {
-      "input": "a057f443e2e1a1eeb0468f20c4da637521afd7581bf097fd171852d965c21997",
-      "hash": "85d5a8bea5d0921a",
+      "input": "51ffd0d273a8e6da86605b0d61f9884937650901f24bdb567476a15f83cc0e21",
+      "hash": "72997472912cfdbd",
       "width": 800
     },
     "mapa-1453-claro.webp": {
-      "input": "5fa47732f7825eb31fd18ccb3234c0e9de00c9102472108340752f18eeaaa34d",
-      "hash": "1e104c17045b7c8b",
+      "input": "67ca6e4489f5a77c2fa099bd2f98a10b71d1af28dc691ff747230535016ee90f",
+      "hash": "15ed7ffbda2d4277",
       "width": 2000
     },
     "mapa-1453-oscuro-800.webp": {
-      "input": "40672c554f8e5a0e5079626984cc1334e01759babc4e86330368f2532516ceee",
-      "hash": "26074cd6556479d4",
+      "input": "90a2845bedea3a53d38abb171fb32d4a3908235837dad93f34c2c6a21c526856",
+      "hash": "3732fd8e07984616",
       "width": 800
     },
     "mapa-1453-oscuro.webp": {
-      "input": "56a401fe1ee3a4022dfb6e074f0bf5539858086f4f16ed31422f13570975ca6e",
-      "hash": "f3fb136509b100d6",
+      "input": "86c41a375f0dee4a84963b9b27118cc027bab7aae4aac61eafa567b460e53e16",
+      "hash": "995226779548308b",
       "width": 2000
     },
     "mapa-1500-claro-800.webp": {
@@ -102,33 +102,33 @@
       "width": 2000
     },
     "mapa-1648-claro-800.webp": {
-      "input": "42801d29664eeecc5ce2cace8f15a0149cc577e31a75bbc983f07a736f15957f",
-      "hash": "e95f51ea3dd0142f",
+      "input": "10050078d1b1ca7b476b4e6d52d4bcdc32a1cfcac0f80b583872d112f7d1b674",
+      "hash": "3997089a241b1edd",
       "width": 800
     },
     "mapa-1648-claro.webp": {
-      "input": "3fa3094bcd144eab79489b1c09d29258807d3b29bd8c26bb4453ea79bbb253ed",
-      "hash": "324b05aac6a72b09",
+      "input": "18bdbbf86619f69db57caf2c6adc2ce6212b0901ec5189ac6e0fbf5df9eb07d9",
+      "hash": "242d2b7a9a3d8405",
       "width": 2000
     },
     "mapa-1648-oscuro-800.webp": {
-      "input": "4f6bb643610b7cac6b65995784faea549fa8a7a6850a6901d991351c999c1e53",
-      "hash": "2f82b01cb8f41d2d",
+      "input": "e7fe450836da8d14235f2d85e171aea1a7187af555c44a1788e2308ae2f6db1d",
+      "hash": "0365b2a9611e5f06",
       "width": 800
     },
     "mapa-1648-oscuro.webp": {
-      "input": "1ee95a612d0b373305fd2f32b1d97ae71f9848dd64f76e2fd4dbc749ec45d03f",
-      "hash": "36402aa0c9f8c544",
+      "input": "08a5859b4da2cc8827d4bd9e75f0b2630959d026f1f669ebdbfbe68180b6c28e",
+      "hash": "77f9287fa2d05cb0",
       "width": 2000
     },
     "mapa-1655-claro.webp": {
-      "input": "51916462f65fd0b5c082cb4d8cbae80b0711b78c4646f513bef14a33b4390d9d",
-      "hash": "a9e19df3f8c03a24",
+      "input": "4fd7a5029d514d41938669063a5720b88daa53843fc4282169c7951e6b7f0f52",
+      "hash": "84bb961c2f24dd45",
       "width": 2000
     },
     "mapa-1655-oscuro.webp": {
-      "input": "890953abe63371c0fffbaf79eda2ee511c9c840148ae42548ace3967f9142487",
-      "hash": "5ab0e0d21dd0af42",
+      "input": "1d1131156194a5197258895f7f75d47baa81e5ba7171155ca0ee90aee8c6bb9f",
+      "hash": "497fdf6d4c1a01bc",
       "width": 2000
     },
     "mapa-1714-claro-800.webp": {

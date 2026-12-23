@@ -115,6 +115,10 @@ export const TERRITORY_REGION={
  'Ducado de Cracovia':6,'Ducado de Sandomierz':6,'Ducado de Gran Polonia':6,'Ducados de Sieradz y Łęczyca':6,'Ducado de Cuyavia':6,
  'Balcanes':7,'Bizancio y Oriente latino':7,'Atenas':7,'Ducado de Neopatria':7,'Condado de Salona':7,'Condado palatino de Cefalonia y Zacinto':7,'Despotado de Ioannina':7,'Despotado de Serres':7,'Donji Kraji':7,'Epiro de los Tocco':7,'Hum':7,'Norte de Serbia habsbúrgico':7,'Oltenia habsbúrgica':7,'Señorío de Dejanović':7,
  'Egipto':8,'Siria':8,'Georgia y Cáucaso':8,
+ // V13: counties and lordships that gain their rulers (src/lotes/v13-03…, v13-04…).
+ 'Vizcondado de Limoges':1,'Vizcondado de Turena':1,'Ventadour':1,'Auvernia':1,'Boulogne':1,'Delfinado de Auvernia':1,'Blois':1,'Chartres':1,'Vizcondado de Narbona':1,'Angulema':1,'Périgord':1,'Dreux':1,'Coucy':1,'Marle':1,'Soissons':1,'Delfinado':1,'Forez':1,'Tonnerre':1,'Joigny':1,'Perche':1,'Vizcondado de Thouars':1,
+ 'Gales':2,'Horda de Oro':6,'Montbéliard':3,'Looz':1,'Sarrebruck':3,'Veldenz':3,'Deux-Ponts':3,'Deux-Ponts-Bitche':3,'Habsburgo':3,'Kyburg':3,
+ 'Señorío de los da Romano':4,'Rímini':4,'Cesena':4,'Pesaro':4,'Ducado del Archipiélago':7,'Señorío de Lesbos':7,'Señorío de Quíos':7,'Señorío de Tinos y Mykonos':7,'Marquesado de Bodonitsa':7,
  // 7.9.1
  'Palatinado-Zweibrücken':3,
  // Lote 990: the Nassau princes of Orange (1544–1650).

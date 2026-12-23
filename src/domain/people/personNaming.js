@@ -3,6 +3,11 @@ import {normalizarBusquedaPublica} from './personLabels.js';
 // These are identifiers in their own right, not a licence to put any new
 // nickname in a heading. Additions require an editorial explanation here.
 export const HISTORICAL_NAME_EXCEPTIONS = Object.freeze({
+ LLYWELYNGRANDE:'The Great is his established name; the princes of Gwynedd have no fixed regnal numbers.',
+ LLYWELYNULTIMO:'The Last is the established name of the last native Prince of Wales.',
+ MALATESTASONETOS:'Of the Sonnets distinguishes him from the other lords named Malatesta.',
+ HARTMANN4KYBURG:'The Elder distinguishes the uncle from the nephew who ruled Kyburg with him.',
+ HARTMANN5KYBURG:'The Younger distinguishes the nephew from the uncle who ruled Kyburg with him.',
  ROMANELGRANDE:'The Great is his established historiographical name; Rus princes have no fixed regnal numbers.',
  MSTISLAVUDALOI:'The Daring distinguishes him from the other princes named Mstislav.',
  MSTISLAVELBUENO:'The Good distinguishes him from the other princes named Mstislav.',

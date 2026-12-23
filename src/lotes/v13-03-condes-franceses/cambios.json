@@ -1,0 +1,154 @@
+{
+ "MARIELIMOGES": {
+  "reinos": [
+   "Bretaña",
+   "Vizcondado de Limoges"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Vizcondado de Limoges",
+    "desde": 1263,
+    "hasta": 1292,
+    "titulo": "Vizcondesa",
+    "clase": "vizcondado",
+    "condicion": "efectivo"
+   }
+  ],
+  "padre": "GUY6LIMOGES"
+ },
+ "JUANAAUVERNIA": {
+  "reinos": [
+   "Francia",
+   "Auvernia",
+   "Borgoña",
+   "Boulogne"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Auvernia",
+    "desde": 1332,
+    "hasta": 1360,
+    "titulo": "Condesa",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "El comienzo es el año de la muerte de su antecesor; la fuente no fecha la sucesión aparte."
+   },
+   {
+    "territorio": "Boulogne",
+    "desde": 1332,
+    "hasta": 1360,
+    "titulo": "Condesa",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "El comienzo es el año de la muerte de su antecesor; la fuente no fecha la sucesión aparte."
+   }
+  ],
+  "padre": "GUILLERMO11AUVERNIA"
+ },
+ "ANADELFAUV": {
+  "padre": "BERAUDO2AUVERNIA"
+ },
+ "JUANADELFAUV": {
+  "reinos": [
+   "Auvernia",
+   "Francia",
+   "Delfinado de Auvernia"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Delfinado de Auvernia",
+    "desde": 1426,
+    "hasta": 1436,
+    "titulo": "Condesa",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "El comienzo es el año de la muerte de su antecesor; la fuente no fecha la sucesión aparte."
+   }
+  ],
+  "padre": "BERAUDO3AUVERNIA"
+ },
+ "ISABELANG": {
+  "padre": "AYMARANGULEMA"
+ },
+ "INESPERIGORD": {
+  "padre": "ELIAS9PERIGORD"
+ },
+ "YOLANDEDREUXSCOT": {
+  "padre": "ROBERTO4DREUX"
+ },
+ "MARIECOUCY": {
+  "padre": "ENGUERRANDO3COUCY"
+ },
+ "CATALINAVIENNOIS": {
+  "padre": "HUMBERTO1VIENNOIS"
+ },
+ "MATI2BORB": {
+  "reinos": [
+   "Borgoña",
+   "Francia",
+   "Tonnerre"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Tonnerre",
+    "desde": 1257,
+    "hasta": 1262,
+    "titulo": "Condesa",
+    "clase": "condado",
+    "condicion": "efectivo"
+   }
+  ]
+ },
+ "MARGBORG": {
+  "reinos": [
+   "Nápoles",
+   "Trinacria",
+   "Tonnerre"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Tonnerre",
+    "desde": 1273,
+    "hasta": 1308,
+    "titulo": "Condesa",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "Una sentencia del Parlamento de París le dio el condado el 1 de noviembre de 1273."
+   }
+  ]
+ },
+ "LUIS2TREMOILLE": {
+  "reinos": [
+   "Francia",
+   "Vizcondado de Thouars"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Vizcondado de Thouars",
+    "desde": 1483,
+    "hasta": 1525,
+    "titulo": "Vizconde",
+    "clase": "vizcondado",
+    "condicion": "efectivo",
+    "nota": "El comienzo es el año de la muerte de su antecesor; la fuente no fecha la sucesión aparte."
+   }
+  ]
+ },
+ "HENRIETTEMONTB": {
+  "reinos": [
+   "Montbéliard",
+   "Württemberg"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Montbéliard",
+    "desde": 1397,
+    "hasta": 1444,
+    "titulo": "Condesa",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "El comienzo es el año de la muerte de su antecesor; la fuente no fecha la sucesión aparte."
+   }
+  ]
+ }
+}

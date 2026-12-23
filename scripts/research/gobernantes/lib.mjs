@@ -70,7 +70,7 @@ export function gobernantes({paginas, pasajes, pagina, parte, titulo: tituloBase
     const spouse = inline && own.match(new RegExp(`(?<= )[A-ZË]{3,} [^,;.]*, (?:son|daughter) of ${father.toUpperCase()}.*?(?= \\()`));
     if (spouse) { Q[key] = [current, spouse[0]]; return; }
     if (/^[^(]*?, (?:son|daughter) of /.test(own.replace(/\[[^\]]*\]/g, ''))) { Q[key] = [current, sentences(own)[0].slice(0, 420)]; return; }
-    const head = new RegExp(`(?:King |Prince |Count )?${escape(father)}(?: [IVX]+)?(?: of \\w+)? & his (?:[\\w[\\]/]+ )*?(?:wife|wives|mistress) had .*?(?:children|child):?`);
+    const head = new RegExp(`(?:King |Prince |Count )?${escape(father)}(?: [IVX]+)?(?: of \\w+)? & his (?:[\\w[\\]/]+ )*?(?:wife|wives|mistress)(?: \\([a-z]\\))? had .*?(?:children|child):?`);
     for (let i = lineNo - 2; i >= 0; i--) { const m = text[i].match(head); if (m) { Q[key] = [current, m[0], own.match(/^(?:\(\w+\) |\w+[.)] )?\[?[^(.]*/)[0].trim()]; return; } }
     sinFrase.push(`${key} (${father})`);
   };
@@ -78,7 +78,7 @@ export function gobernantes({paginas, pasajes, pagina, parte, titulo: tituloBase
   const p = (id, linea, nombre, name, datos, govs, [resumen, summary], [es, en], extra = {}) => {
     const {fn, re, rol, sobEn, n, m, alias, titulo = tituloBase, dinastia, sob, padre, madre, lineaPadre, ...rest} = datos;
     quote(id, linea, re);
-    if (padre) filiation(`${id}.f`, lineaPadre || [linea].flat()[0], fn, !!lineaPadre);
+    if (padre || madre && fn) filiation(`${id}.f`, lineaPadre || [linea].flat()[0], fn, !!lineaPadre);
     const text = lines(current), life = text ? [linea].flat().map(x => sourceLife(text[x - 1])).reduce((a, b) => ({n: a.n ?? b.n, m: a.m ?? b.m}), {}) : stored[`${id}.d`];
     Q[`${id}.d`] = {n: n === undefined ? life.n : n || undefined, m: m === undefined ? life.m : m || undefined};
     todo.push({id, nombre, name, datos: {titulo, dinastia, sobrenombre: sob, aliases: alias, padre, madre, ...rest}, rol, sobEn, govs, resumen, summary, es, en, vida: Q[`${id}.d`], ...extra});
@@ -98,8 +98,12 @@ export function gobernantes({paginas, pasajes, pagina, parte, titulo: tituloBase
     Q[`${id}.d`] = {n, m};
     todo.push({id, nombre, name, datos: {titulo, sobrenombre: sob, aliases: alias, ...rest}, rol, sobEn, govs, resumen: resumenes[0], summary: resumenes[1], es: textos[0], en: textos[1], vida: {n, m}, ...extra});
   };
-  /** Existing child of a new person. */
-  const hijo = (id, linea, fn, como, padre) => { filiation(`${id}.f`, linea, fn); todo.push({hijo: id, como, padre}); };
+  /** Existing child of a new person; `frase` is the passage of the entry that names the father when the page has no line of children. */
+  const hijo = (id, linea, fn, como, padre, frase) => {
+    const text = frase && lines(current);
+    if (frase) Q[`${id}.f`] = text ? [current, text[linea - 1].match(frase)[0]] : stored[`${id}.f`]; else filiation(`${id}.f`, linea, fn);
+    todo.push({hijo: id, como, padre});
+  };
   /** Governments added to a person who is already in the tree. */
   const ampliar = (id, linea, govs, re) => { quote(id, linea, re); todo.push({ampliar: id, govs}); };
   const usar = page => { current = page; };
