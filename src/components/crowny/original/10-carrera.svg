@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="-240 -255 480 480" role="img" aria-labelledby="nombre descripcion" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <title id="nombre">Crowny · A la carrera</title>
-  <desc id="descripcion">Se inclina hacia delante y corre, con un pie en el aire.</desc>
-  <g id="piernas"><path d="M-45 -8 Q-71 66 -126 89 L-168 52 M45 21 Q123 42 100 131 L154 131" stroke="#7A2E2E" stroke-width="18.5" fill="none"/></g>
-  <g id="brazos"><path d="M-106.38 -71.2 Q-132 -29 -182 4 M109.03 -17.49 Q152 62 188 -56" stroke="#7A2E2E" stroke-width="18" fill="none"/></g>
-  <g id="corona" transform="translate(-4 -23) rotate(14)"><path d="M-142.23 -98.36 C-78 -79.2 -13.6 -118.5 0.43 -183.23 C14.3 -118.5 78.9 -79.2 142.9 -98.34 Q117.3 -55.9 116.53 .05 C54.6 -54.2 -54.15 -54.2 -116.47 .14 Q-116.5 -55.8 -142.23 -98.36Z" fill="#7A2E2E"/><path d="M-116.47 .14 L116.53 .05 116.94 42.42 -116.5 42.47Z" fill="#7A2E2E"/>
-<g id="expresion"><g transform="translate(34 -68)"><circle cx="-32" cy="0" r="14" fill="#FFEFD0"/><circle cx="32" cy="0" r="14" fill="#FFEFD0"/></g></g></g>
-  <g id="gesto"><path d="M-198 -102 H-168 M-211 -75 H-156 M-189 -48 H-173" stroke="#7A2E2E" stroke-width="7" fill="none"/></g>
-</svg>
