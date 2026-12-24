@@ -111,3 +111,12 @@ test('V13: each package keeps the free limit and warns below 2,000 free files',(
  assert.throws(()=>packageReport(files(20001),'web'),/Free plan limits exceeded in web/);
  assert.throws(()=>packageReport([{path:'a',bytes:26*1024*1024}],'retratos'),/oversized/);
 });
+
+test('the root opens the edition of the visitor\'s language, and stays permanent for search engines',async()=>{
+ const root=async(language,path='/')=>{const r=await worker.fetch(new Request(url(path),language?{headers:{'Accept-Language':language}}:{}),{});return [r.status,r.headers.get('Location').replace('https://example.test',''),r.headers.get('Vary')];};
+ for(const language of ['en-US,en;q=0.9','nl-NL,nl;q=0.9,en;q=0.8','de','es;q=0.5,en'])assert.deepEqual(await root(language),[302,'/en','Accept-Language'],language);
+ for(const language of ['es-ES,es;q=0.9,en;q=0.8','ca,en;q=0.5','en;q=0.4,es-MX'])assert.deepEqual(await root(language),[302,'/es','Accept-Language'],language);
+ for(const language of [null,'*'])assert.deepEqual(await root(language),[308,'/es',null],String(language));
+ assert.deepEqual(await root('en-US','/?utm_source=reddit'),[302,'/en?utm_source=reddit','Accept-Language']);
+ assert.deepEqual(await root('en-US','/?persona=CARLOS5'),[308,'/es?persona=CARLOS5',null]);
+});

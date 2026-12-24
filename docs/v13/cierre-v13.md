@@ -6,7 +6,7 @@ La V13 se aprobó el 23 de diciembre de 2026 y se cerró el mismo día. Este doc
 
 | Medida | Al empezar | Objetivo | Al cerrar |
 | --- | ---: | ---: | ---: |
-| Archivos libres en Cloudflare (de 20.000) | 1.064 | 2.000 o más | 5.895 |
+| Archivos libres en Cloudflare (de 20.000) | 1.064 | 2.000 o más | 5.398 |
 | Casas en esbozo | 400 | menos de 300 | 294 |
 | Territorios del mapa con dos gobernantes o menos | 624 | menos de 400 | 388 |
 | Acontecimientos completos | 60 | 90 | 90 |
@@ -38,8 +38,8 @@ De las 2.672 personas que no tenían retrato al empezar, 166 ya lo tienen. El to
 | 13.5 · Gobernantes | #345, #347 | 259 personas nuevas |
 | 13.6 · Esferas | #346 | Luis XIV, Pedro I y Catalina II |
 | 13.7 · Acontecimientos | #351 | Treinta páginas nuevas con imagen |
-| 13.8 · Armas, biografías y retratos | #348, #349, #350 y la PR de cierre | Diez galerías, 45 escudos, 117 biografías y 166 retratos |
-| 13.9 · Cierre | la PR de cierre | Revisión de enlaces, móvil y peso |
+| 13.8 · Armas, biografías y retratos | #348, #349, #350, #352 | Diez galerías, 45 escudos, 117 biografías y 166 retratos |
+| 13.9 · Cierre | #352 | Revisión de enlaces, móvil y peso |
 
 ## Revisión final
 

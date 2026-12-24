@@ -16,7 +16,7 @@ import AckPeople from './AckPeople.jsx';
 import Crowny from '../../components/crowny/Crowny.jsx';
 import duda from '../../components/crowny/poses/duda.js';
 import gracias from '../../components/crowny/poses/gracias.js';
-import {CREDITOS_ESCUDOS} from '../../content/dinastias/escudos.js';
+import {CREDITOS_ESCUDOS, CREDITOS_HISTORICOS} from '../../content/dinastias/escudos.js';
 import {textoBusquedaPersona, normalizarBusquedaPublica, slugPublico} from '../../domain/people/personLabels.js';
 import ReadingSkeleton from '../stories/ReadingSkeleton.jsx';
 import StoryCatalog from '../stories/StoryCatalog.jsx';
@@ -82,7 +82,7 @@ const INFO_PAGES = {
       ]},
       { id: "escudos", title: "Escudos: autores y licencias", paragraphs: [
         "Los dibujos proceden de Wikimedia Commons, de WappenWiki y de las aportaciones de Manuel Muriel Cagigal realizadas con Heraldicon. Cada imagen conserva su autoría, procedencia y licencia o autorización de uso. Las obras propias de Manuel Muriel Cagigal se utilizan con su autorización para el Atlas. Zrinski conserva la licencia CC BY-NC-SA 3.0 de WappenWiki. Las fichas describen las adaptaciones, como la retirada de coronas exteriores o la composición del león coronado de Nassau, y las imágenes para compartir incorporan sus créditos."
-      ], links: CREDITOS_ESCUDOS.flatMap(c => [[`${c.dinastia} · ${c.autor} · ${c.licencia}`, c.fuente],...(c.fuentesAdicionales||[]).map(f=>[`${c.dinastia} · ${f.titulo} · ${f.autor} · ${f.licencia}`,f.fuente])])},
+      ], links: CREDITOS_ESCUDOS.flatMap(c => [[`${c.dinastia} · ${c.autor} · ${c.licencia}`, c.fuente],...(c.fuentesAdicionales||[]).map(f=>[`${c.dinastia} · ${f.titulo} · ${f.autor} · ${f.licencia}`,f.fuente])]).concat(CREDITOS_HISTORICOS.map(c => [`${c.titulo.replace(/\.\w+$/, '')} · ${c.autor} · ${c.licencia}`, c.fuente]))},
     ],
   },
   agradecimientos: {

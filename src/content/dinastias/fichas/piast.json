@@ -53,17 +53,7 @@
    "blazon": "Gules, an eagle displayed argent.",
    "texto": "El águila de un solo cuerpo y una cabeza entra en los sellos de los duques durante el siglo XIII. En uno de 1255, el caballero que representa al príncipe la lleva en el escudo.",
    "text": "The eagle with one body and one head enters the seals of the dukes during the 13th century. On one of 1255, the knight who stands for the prince carries it on his shield.",
-   "dibujo": [
-    [
-     "campo",
-     "gules"
-    ],
-    [
-     "figura",
-     "aguila",
-     "plata"
-    ]
-   ],
+   "lamina": "piast-sin-corona",
    "fuente": {
     "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, I",
     "url": "https://archive.org/details/treatiseonherald00wooduoft",
@@ -91,38 +81,11 @@
    "period": "13th and 14th centuries",
    "titulo": "Medio águila y medio león",
    "title": "Half eagle, half lion",
-   "blason": "Un águila y un león unidos por la mitad bajo una sola corona.",
-   "blazon": "An eagle and a lion dimidiated and conjoined under one crown.",
-   "texto": "La figura aparece en los sellos de Leszek II de Cracovia y de Ladislao I de Polonia. Los sellos no muestran los colores: el dibujo usa los que la figura tuvo después en Cuyavia.",
-   "text": "The figure appears on the seals of Leszek II of Kraków and of Władysław I of Poland. Seals show no colours: the drawing uses those the figure later had in Kuyavia.",
-   "dibujo": [
-    [
-     "campo",
-     "oro"
-    ],
-    [
-     "mitades",
-     "aguila",
-     "sable",
-     "leon",
-     "gules",
-     [
-      50,
-      64,
-      0.84
-     ]
-    ],
-    [
-     "pieza",
-     "corona",
-     "oro",
-     [
-      50,
-      17,
-      0.3
-     ]
-    ]
-   ],
+   "blason": "De azur, medio león de gules y medio águila de plata unidos por el lomo.",
+   "blazon": "Azure, a demi-lion gules and a demi-eagle argent conjoined.",
+   "texto": "La figura aparece en los sellos de Leszek II de Cracovia y de Ladislao I de Polonia. En ellos, una sola corona cubre las dos cabezas. Los sellos no muestran los colores: la imagen lleva los de Cuyavia.",
+   "text": "The figure appears on the seals of Leszek II of Kraków and of Władysław I of Poland. On them a single crown covers both heads. Seals show no colours: the image has those of Kuyavia.",
+   "lamina": "cuyavia",
    "fuente": {
     "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
     "url": "https://archive.org/details/treatiseonherald02wooduoft",
@@ -138,32 +101,7 @@
    "blazon": "Or, an eagle displayed sable, on its breast and wings a crescent argent, a cross between its horns.",
    "texto": "La rama silesia cambió los colores: águila negra sobre oro. Los duques de Głogów quitaron la cruz del creciente.",
    "text": "The Silesian branch changed the colours: a black eagle on gold. The dukes of Głogów left out the cross on the crescent.",
-   "dibujo": [
-    [
-     "campo",
-     "oro"
-    ],
-    [
-     "pieza",
-     "aguila",
-     "sable",
-     [
-      50,
-      56,
-      0.86
-     ]
-    ],
-    [
-     "pieza",
-     "creciente-silesia",
-     "plata",
-     [
-      50,
-      48,
-      0.5
-     ]
-    ]
-   ],
+   "lamina": "silesia",
    "fuente": {
     "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, I",
     "url": "https://archive.org/details/treatiseonherald00wooduoft",

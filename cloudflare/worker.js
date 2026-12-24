@@ -1,4 +1,4 @@
-import {resolveHostingRoute, securityHeaders} from './routing.js';
+import {resolveHostingRoute, rootLanguageRedirect, securityHeaders} from './routing.js';
 import {metadataFromHtml, recordFromHtml, spanishRecordRoute} from '../src/utils/staticMetadata.js';
 import {CHALLENGE_PUBLIC, isChallengePath} from '../src/features/desafio/visibility.js';
 
@@ -47,6 +47,13 @@ export default {
     // gets here. Hosts without that route (previews, wrangler dev) use the published ones.
     if (url.pathname.startsWith('/personas-img/') && (env.DEPLOYMENT_ENV !== 'production' || url.hostname.endsWith('.workers.dev'))) {
       return secure(new Response(null, {status: 302, headers: {Location: `https://www.treeofeurope.eu${url.pathname}`}}), request, env);
+    }
+    // Temporary and never stored: the answer depends on the visitor's language.
+    const edition = rootLanguageRedirect(url, request.headers.get('Accept-Language'));
+    if (edition) {
+      const destination = new URL(edition, url);
+      destination.search = url.search;
+      return secure(new Response(null, {status: 302, headers: {Location: destination.href, Vary: 'Accept-Language', 'Cache-Control': 'private, no-store'}}), request, env);
     }
     const route = resolveHostingRoute(url);
     if (route.redirect) {

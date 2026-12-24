@@ -1,0 +1,156 @@
+{
+ "person:FEL2ESP:government:Inglaterra:1554:1558:Rey": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Archontology · Philip of Spain (King of England)",
+    "url": "https://archontology.org/nations/uk/england/king_england/philip.php",
+    "locator": "Mandato: «25 Jul 1554 - 17 Nov 1558». Cronología: «17 Nov 1558, forfeited the titles of King of England, France, and Ireland upon the death of Mary I».",
+    "locatorEn": "Term: “25 Jul 1554 - 17 Nov 1558”. Chronology: “17 Nov 1558, forfeited the titles of King of England, France, and Ireland upon the death of Mary I”."
+   },
+   {
+    "title": "Archontology · Royal Styles: Philip of Spain, 1540–1598",
+    "url": "https://archontology.org/nations/uk/england/king_england/01_philip_titles.php",
+    "locator": "Ley del matrimonio (abril-mayo de 1554): Felipe tendría «for so long as the matrimony endureth» el título real junto a la reina; María «continued to be the sole sovereign».",
+    "locatorEn": "Marriage act (April–May 1554): Philip would hold the royal style with the queen “for so long as the matrimony endureth”; Mary “continued to be the sole sovereign”."
+   }
+  ],
+  "note": "Rey junto a María I mientras durase el matrimonio; la soberanía siguió siendo solo de la reina.",
+  "noteEn": "King alongside Mary I for as long as the marriage lasted; sovereignty remained the queen’s alone.",
+  "amplia": true,
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Archontology · Philip of Spain (King of England)",
+     "url": "https://archontology.org/nations/uk/england/king_england/philip.php",
+     "locator": "Mandato: «25 Jul 1554 - 17 Nov 1558». Cronología: «17 Nov 1558, forfeited the titles of King of England, France, and Ireland upon the death of Mary I».",
+     "locatorEn": "Term: “25 Jul 1554 - 17 Nov 1558”. Chronology: “17 Nov 1558, forfeited the titles of King of England, France, and Ireland upon the death of Mary I”."
+    },
+    {
+     "title": "Archontology · England: Royal Styles, 1553–1558",
+     "url": "https://archontology.org/nations/uk/england/king_england/01_kingstyle_1553.php",
+     "locator": "Estilo conjunto proclamado en Winchester el 25 de julio de 1554: «King and Queen of England, France, Naples, Jerusalem, and Ireland».",
+     "locatorEn": "Joint style proclaimed at Winchester on 25 July 1554: “King and Queen of England, France, Naples, Jerusalem, and Ireland”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Archontology · Philip of Spain (King of England)",
+     "url": "https://archontology.org/nations/uk/england/king_england/philip.php",
+     "locator": "Mandato: «25 Jul 1554 - 17 Nov 1558». Cronología: «17 Nov 1558, forfeited the titles of King of England, France, and Ireland upon the death of Mary I».",
+     "locatorEn": "Term: “25 Jul 1554 - 17 Nov 1558”. Chronology: “17 Nov 1558, forfeited the titles of King of England, France, and Ireland upon the death of Mary I”."
+    }
+   ]
+  }
+ },
+ "person:FEL2ESP:government:Irlanda:1554:1558:Rey": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Archontology · Philip of Spain (King of England)",
+    "url": "https://archontology.org/nations/uk/england/king_england/philip.php",
+    "locator": "Mandato: «25 Jul 1554 - 17 Nov 1558». Cronología: «17 Nov 1558, forfeited the titles of King of England, France, and Ireland upon the death of Mary I».",
+    "locatorEn": "Term: “25 Jul 1554 - 17 Nov 1558”. Chronology: “17 Nov 1558, forfeited the titles of King of England, France, and Ireland upon the death of Mary I”."
+   },
+   {
+    "title": "Archontology · England: Royal Styles, 1553–1558",
+    "url": "https://archontology.org/nations/uk/england/king_england/01_kingstyle_1553.php",
+    "locator": "Estilo conjunto proclamado en Winchester el 25 de julio de 1554: «King and Queen of England, France, Naples, Jerusalem, and Ireland».",
+    "locatorEn": "Joint style proclaimed at Winchester on 25 July 1554: “King and Queen of England, France, Naples, Jerusalem, and Ireland”."
+   },
+   {
+    "title": "Archontology · Royal Styles: Philip of Spain, 1540–1598",
+    "url": "https://archontology.org/nations/uk/england/king_england/01_philip_titles.php",
+    "locator": "Ley del matrimonio (abril-mayo de 1554): Felipe tendría «for so long as the matrimony endureth» el título real junto a la reina; María «continued to be the sole sovereign».",
+    "locatorEn": "Marriage act (April–May 1554): Philip would hold the royal style with the queen “for so long as the matrimony endureth”; Mary “continued to be the sole sovereign”."
+   }
+  ],
+  "note": "Rey junto a María I mientras durase el matrimonio; la soberanía siguió siendo solo de la reina.",
+  "noteEn": "King alongside Mary I for as long as the marriage lasted; sovereignty remained the queen’s alone.",
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Archontology · Philip of Spain (King of England)",
+     "url": "https://archontology.org/nations/uk/england/king_england/philip.php",
+     "locator": "Mandato: «25 Jul 1554 - 17 Nov 1558». Cronología: «17 Nov 1558, forfeited the titles of King of England, France, and Ireland upon the death of Mary I».",
+     "locatorEn": "Term: “25 Jul 1554 - 17 Nov 1558”. Chronology: “17 Nov 1558, forfeited the titles of King of England, France, and Ireland upon the death of Mary I”."
+    },
+    {
+     "title": "Archontology · England: Royal Styles, 1553–1558",
+     "url": "https://archontology.org/nations/uk/england/king_england/01_kingstyle_1553.php",
+     "locator": "Estilo conjunto proclamado en Winchester el 25 de julio de 1554: «King and Queen of England, France, Naples, Jerusalem, and Ireland».",
+     "locatorEn": "Joint style proclaimed at Winchester on 25 July 1554: “King and Queen of England, France, Naples, Jerusalem, and Ireland”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Archontology · Philip of Spain (King of England)",
+     "url": "https://archontology.org/nations/uk/england/king_england/philip.php",
+     "locator": "Mandato: «25 Jul 1554 - 17 Nov 1558». Cronología: «17 Nov 1558, forfeited the titles of King of England, France, and Ireland upon the death of Mary I».",
+     "locatorEn": "Term: “25 Jul 1554 - 17 Nov 1558”. Chronology: “17 Nov 1558, forfeited the titles of King of England, France, and Ireland upon the death of Mary I”."
+    }
+   ]
+  }
+ },
+ "person:FEL2ESP:government:Jerusalén:1554:1598:Rey": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Archontology · Royal Styles: Philip of Spain, 1540–1598",
+    "url": "https://archontology.org/nations/uk/england/king_england/01_philip_titles.php",
+    "locator": "Lista de títulos: «King of Jerusalem (24 Jul 1554 - 13 Sep 1598)», unido primero al de Nápoles y desde 1556 al de las Dos Sicilias.",
+    "locatorEn": "List of titles: “King of Jerusalem (24 Jul 1554 - 13 Sep 1598)”, joined first to Naples and from 1556 to the Two Sicilies."
+   },
+   {
+    "title": "Archontology · England: Royal Styles, 1553–1558",
+    "url": "https://archontology.org/nations/uk/england/king_england/01_kingstyle_1553.php",
+    "locator": "Estilo conjunto proclamado en Winchester el 25 de julio de 1554: «King and Queen of England, France, Naples, Jerusalem, and Ireland».",
+    "locatorEn": "Joint style proclaimed at Winchester on 25 July 1554: “King and Queen of England, France, Naples, Jerusalem, and Ireland”."
+   }
+  ],
+  "note": "Título unido al reino de Nápoles, sin dominio en Tierra Santa.",
+  "noteEn": "A title joined to the kingdom of Naples, without rule in the Holy Land."
+ },
+ "person:FEL2ESP:government:Siena:1555:1557:Soberano": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "approximate",
+  "sources": [
+   {
+    "title": "Treccani · Enciclopedia Italiana · Siena",
+    "url": "https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/",
+    "locator": "Tras la rendición del 17 de abril de 1555: «fu investito del dominio senese il principe Filippo di Spagna, che succedendo al padre la cedette a Cosimo I».",
+    "locatorEn": "After the surrender of 17 April 1555: “fu investito del dominio senese il principe Filippo di Spagna, che succedendo al padre la cedette a Cosimo I”."
+   },
+   {
+    "title": "Treccani · Dizionario di Storia · Presidi, Stato dei",
+    "url": "https://www.treccani.it/enciclopedia/stato-dei-presidi_(Dizionario-di-Storia)/",
+    "locator": "«Possedimento spagnolo dal 1557 […] Fu creato da Filippo II che si riservò questo territorio costiero investendo Cosimo I».",
+    "locatorEn": "“Possedimento spagnolo dal 1557 […] Fu creato da Filippo II che si riservò questo territorio costiero investendo Cosimo I”."
+   }
+  ],
+  "note": "Investido del dominio sienés tras la rendición de la ciudad en 1555, con el territorio aún bajo ocupación imperial; en 1557 lo cedió en feudo a Cosme I de Médici.",
+  "noteEn": "Invested with the Sienese dominion after the city surrendered in 1555, while the territory was still under imperial occupation; in 1557 he granted it in fief to Cosimo I de’ Medici."
+ },
+ "person:FEL2ESP:government:Estado de los Presidios:1557:1598:Soberano": {
+  "reviewedAt": "2026-12-23",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Dizionario di Storia · Presidi, Stato dei",
+    "url": "https://www.treccani.it/enciclopedia/stato-dei-presidi_(Dizionario-di-Storia)/",
+    "locator": "«Possedimento spagnolo dal 1557 […] Fu creato da Filippo II che si riservò questo territorio costiero investendo Cosimo I».",
+    "locatorEn": "“Possedimento spagnolo dal 1557 […] Fu creato da Filippo II che si riservò questo territorio costiero investendo Cosimo I”."
+   }
+  ],
+  "note": "Plazas de la costa toscana que se reservó al ceder Siena en 1557.",
+  "noteEn": "Strongholds on the Tuscan coast that he kept for himself when he granted Siena in 1557."
+ }
+}
