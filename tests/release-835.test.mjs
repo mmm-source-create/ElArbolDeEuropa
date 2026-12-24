@@ -29,7 +29,7 @@ test('8.3.5: noindex en la página y fuera de los sitemaps, pero se sigue genera
 });
 
 test('8.3.5: los enlaces al Atlas usan la dirección de la ficha, no la portada con parámetros', () => {
-  assert.match(read('src/features/public/PersonPage.jsx'), /const atlasPath = `\$\{profilePath\}\?atlas=1&familia=/);
+  assert.match(read('src/features/public/PersonPage.jsx'), /const atlasPath = en \? `\$\{profilePath\}\?atlas=1&familia=/);
   const entity = read('src/features/english/EnglishEntity.jsx');
   assert.match(entity, /href=\{d\.path\?`\$\{d\.path\}\?atlas=1`/);
   assert.match(read('src/features/atlas/SuccessionContext.jsx'), /`\/es\/persona\/\$\{encodeURIComponent\(c\.persona\.slug\)\}\?atlas=1`/);

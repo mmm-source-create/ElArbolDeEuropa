@@ -7,7 +7,6 @@ import {fueraDeVidaEnDia} from '../../domain/time/monthChronology.js';
 import {atlasFilterOptions,personMatchesTerritory} from '../../domain/filters/atlasFilters.js';
 import {buildTimelineRows} from './timelineLayout.js';
 import {translatedEquivalent} from '../english/routes.js';
-import { familyFrame } from './familyFrame.js';
 import { familyIndex, familyIds, atlasIdsFromLocation, writeAtlasIds } from './progressiveAtlas.js';
 import { safeStoryReturn, storyPeopleIds, saveStoryProgress, stepMonth } from '../stories/storyModel.js';
 import {resolveStoryNavigation, writeStoryNavigation} from './storyNavigation.js';
@@ -43,7 +42,7 @@ import { centeredScroll } from "./virtualRows.js";
 import {sanitizeSession} from './atlasSession.js';
 import {atlasEntryContext, atlasLanguageUrl, storeLanguageHandoff, consumeLanguageHandoff, canonicalAtlasEntity} from './atlasNavigation.js';
 import { useAtlasSession } from "./useAtlasSession.js";
-import { useAtlasLayout, WIDE_ATLAS_QUERY } from './useAtlasLayout.js';
+import { useAtlasLayout } from "./useAtlasLayout.js";
 import { useFavorites } from "./useFavorites.js";
 import { useSavedViews } from "./useSavedViews.js";
 import { describeView } from "./savedViews.js";
@@ -793,20 +792,6 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
 
   const centerOn = id => queueViewport({ treeId: id, treeCenter: null });
 
-  // 14.2.0 · A family opened from a profile (`?familia=`) is framed whole: the largest zoom at which
-  // every relative fits, never so small that the names cannot be read.
-  const familyFrameRef = useRef(null);
-  useEffect(() => {
-    const id = familyFrameRef.current, el = scrollRef.current;
-    if (!id || !el?.clientWidth || !positions[id] || atlasIds === null) return;
-    const boxes = atlasIds.map(personId => positions[personId]).filter(Boolean);
-    if (!boxes.length) return;
-    familyFrameRef.current = null;
-    const frame = familyFrame(boxes, positions[id], { width: el.clientWidth, height: el.clientHeight });
-    setZoom(frame.zoom);
-    queueViewport({ treeId: null, treeCenter: frame.center });
-  });
-
   useEffect(() => { if (connectionSet && connectionIds[0]) centerOn(connectionIds[0]); }, [connectionSet]);
 
   // El zoom se ancla SIEMPRE al centro visual actual del viewport. No importa
@@ -1349,11 +1334,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     if (personaId && BY_ID[personaId]) {
       setSeleccion(BY_ID[personaId]);
       setPersonHistory({ ids: [personaId], index: 0 });
-      if (params.has("familia")) {
-        familyFrameRef.current = personaId;
-        // Below 1640 px a family needs the whole stage; the map stays one press away.
-        if (!vista && !window.matchMedia?.(WIDE_ATLAS_QUERY).matches) setVistasActivas({ arbol: true, mapa: false });
-      } else centerOn(personaId);
+      centerOn(personaId);
       centerOnTimeline(personaId);
     }
   }, [opciones, ajustarAnio, ready]);
@@ -1456,8 +1437,8 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
   const miniScaleY = canvasSize.h ? miniH / canvasSize.h : 1;
   const onMinimapClick = (e) => {
     const rect = e.currentTarget.getBoundingClientRect();
-    const relX = (e.clientX - rect.left) / rect.width * canvasSize.w;
-    const relY = (e.clientY - rect.top) / rect.height * canvasSize.h;
+    const relX = (e.clientX - rect.left) / miniScaleX;
+    const relY = (e.clientY - rect.top) / miniScaleY;
     const scrollEl = scrollRef.current;
     if (!scrollEl) return;
     scrollEl.scrollTo({ left: relX * zoom - scrollEl.clientWidth / 2, top: relY * zoom - scrollEl.clientHeight / 2, behavior: "smooth" });
@@ -1550,7 +1531,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     onStart: startFamily, onSelect: id => seleccionarPersonaPorId(id, { centrar: Boolean(positions[id]) }),
     onExpand: expandFamily,
     onUndo: () => { setMode('view');setFocoId(null);const previous = atlasUndo.at(-1); setAtlasUndo(atlasUndo.slice(0, -1)); changeAtlasScope(previous, { remember: false, center: previous?.[0] }); },
-    canUndo: atlasUndo.length > 0, onFull: () => { limpiar(); setMode('view'); setFocoId(null); setCollapsedIds([]); changeAtlasScope(null, { center: seleccion?.id }); },
+    canUndo: atlasUndo.length > 0, onFull: () => { limpiar(); setMode('view'); setFocoId(null); setCollapsedIds([]); changeAtlasScope(null); },
     onNew: () => { limpiar(); setMode('view'); setSeleccion(null); changeAtlasScope([]); },
     onFilters: () => {if (!historiaActiva) alternarPanelAuxiliar('filtros');}, filtersOpen: mostrarFiltros && !historiaActiva,
   };

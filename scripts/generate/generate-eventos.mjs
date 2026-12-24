@@ -23,6 +23,13 @@ import {TRANSLATED_PEOPLE, TRANSLATED_STORIES, englishRoute} from '../../src/fea
 import {buildBiographyLinkIndex, biographyLinks} from '../../src/domain/people/biographyLinks.js';
 import {eventMentions} from '../../src/domain/events/eventMentions.js';
 
+// 14.2.0 · The artwork of an event as the index and the neighbouring pages show it.
+function artworkThumb(id, locale) {
+  const art = EVENT_ARTWORKS[id];
+  if (!art) return null;
+  return {src: art.srcSet?.split(' ')[0] || art.src, full: art.src, width: art.width, height: art.height, title: art[locale]?.title || art.title, artist: art[locale]?.artist || art.artist};
+}
+
 const readJson = async file => JSON.parse(await fs.readFile(file, 'utf8'));
 const exists = file => fs.access(file).then(() => true, () => false);
 const writeJson = (file, value) => fs.writeFile(file, JSON.stringify(value));
@@ -145,7 +152,7 @@ for (const [i, {event, record, anio}] of dated.entries()) {
     const personas = event.personas.map(id => personRef(id, locale) || {...personRef(id, 'es'), es: true});
     const dynastyNames = [...new Set(event.personas.map(id => peopleEs.get(id).dinastia).filter(isNamedDynasty))];
     const source = record.fuentes?.[0];
-    const neighbour = item => item && {nombre: item.event[locale].nombre, path: eventPath(eventRouteById(item.event.id), locale), anio: item.anio};
+    const neighbour = item => item && {nombre: item.event[locale].nombre, path: eventPath(eventRouteById(item.event.id), locale), anio: item.anio, imagen: artworkThumb(item.event.id, locale)};
     const subject = {id: `evento:${event.id}`, nac: anio - 50, muer: anio + 10};
     const pactId = {'pirineos-1659':'san-juan-luz-1660','san-juan-luz-1660':'pirineos-1659'}[event.id];
     const pact = EVENTOS.find(e=>e.id===pactId);
@@ -183,7 +190,7 @@ for (const [i, {event, record, anio}] of dated.entries()) {
       }
     } else if (data.alterna !== entry.pages.es.path) throw Error('Invalid alternate '+event.id);
     await writeJson(`public/catalogos/${data.slug}.json`, data);
-    index[locale].push({id: event.id, nombre: text.nombre, ...(text.alias ? {alias: text.alias} : {}), path: data.path, anio, fecha: data.fecha, tipo: event.tipo, lugar: text.lugar, resumen: text.resumen});
+    index[locale].push({id: event.id, nombre: text.nombre, ...(text.alias ? {alias: text.alias} : {}), path: data.path, anio, fecha: data.fecha, tipo: event.tipo, lugar: text.lugar, resumen: text.resumen, imagen: artworkThumb(event.id, locale)});
   }
 }
 await writeJson(`public/catalogos/${EVENT_INDEX_SLUG.es}.json`, {nombre: 'Acontecimientos de la historia de Europa', slug: EVENT_INDEX_SLUG.es, path: EVENT_INDEX.es, items: index.es});

@@ -3,6 +3,9 @@
    keyboard focus. The shape says what it does: a 6 px corner is an action, a pill is a filter or a label. The triple :root outranks the older rules of each page. */
 :root{--ctl-action:44px;--ctl-small:36px;--ctl-chip:32px;--ctl-tint:color-mix(in srgb,var(--eade-wine) 8%,var(--eade-paper-bright));--gap-card:16px}
 
+/* The Atlas keeps its own scale: its toolbars, lists and boxes were measured with these sizes. */
+.wrap{--fs-2xs:10px;--fs-xs:11px;--fs-sm:12px;--fs-md:13px;--fs-lg:15px}
+
 /* Actions */
 :root:root:root .public-site :is(.public-primary,.public-secondary,.public-gnonai,.home-atlas-open){box-sizing:border-box;min-height:var(--ctl-action);padding:0 20px;gap:8px;border-radius:var(--r-sm);font:650 var(--fs-md)/1.2 var(--eade-sans);text-align:center;text-decoration:none}
 :root:root:root .public-site .public-secondary{border:1px solid var(--eade-border-strong);background:var(--eade-paper-bright);color:var(--eade-ink)}
@@ -75,6 +78,12 @@
 .skip-target{position:absolute;bottom:0;left:0;outline:0}
 
 @media (max-width:650px){
+  /* At 320 px a row of controls scrolls or wraps inside its card; it never widens the page. */
+  .public-site .people-facets{grid-template-columns:minmax(0,1fr)}
+  .public-site .people-order{max-width:100%;overflow-x:auto;scrollbar-width:none}
+  .public-site .people-order button{flex:none}
+  .public-site .house-filter select{min-width:0;width:100%;max-width:100%}
+  .public-site .public-reigns-head{flex-wrap:wrap}
   /* Each group of filters is one line that scrolls sideways, so the list itself starts on the first screen. */
   :root:root:root .public-site .people-facet{grid-template-columns:minmax(0,1fr);gap:4px}
   :root:root:root .public-site :is(.people-facet>div:not(.territory-catalog-year),.people-alphabet){flex-wrap:nowrap;margin-inline:-14px;padding:2px 14px;overflow-x:auto;scrollbar-width:none}
@@ -94,7 +103,7 @@
 }
 /* Fingers need larger targets than a pointer. */
 @media (pointer:coarse){
-  :root:root:root .site-header .site-nav a{min-height:44px;display:inline-flex;align-items:center}
+  :root:root:root .public-site .site-header .site-nav a{min-height:44px;display:inline-flex;align-items:center}
   :root:root:root .site-footer .site-footer-links a{min-height:44px;display:inline-flex;align-items:center}
   :root{--ctl-small:44px;--ctl-chip:44px}
   :root:root:root .public-site :is(.public-person-badges a,.public-entity-members a){min-height:44px}
