@@ -76,7 +76,7 @@
   :root:root:root .public-site :is(.dynasty-nav,.territory-nav,.public-person-nav){flex-wrap:nowrap;margin-inline:-16px;padding-inline:16px;overflow-x:auto;scrollbar-width:none}
   :root:root:root .public-site :is(.dynasty-nav,.territory-nav,.public-person-nav)>a{flex:none;min-height:42px}
   .public-site .home-atlas-stats>span:nth-child(odd){padding-left:0}
-  :root:root:root .public-site .home-atlas .public-hero-eyebrow{letter-spacing:.02em}
+  :root:root:root .public-site .home-atlas-copy .home-eyebrow{letter-spacing:.02em}
   /* First the year, then what to do with it. */
   :root:root:root .public-site .home-atlas-years{gap:14px}
   :root:root:root .public-site .home-atlas-years>div{order:0}
