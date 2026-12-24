@@ -445,7 +445,8 @@ html[data-eade-theme="dark"] .public-site .public-reigns-window > div { backgrou
 .public-person-page .public-follow-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (min-width: 1000px) {
   .public-person-body.has-side { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 56px; align-items: start; }
-  .public-person-body.has-side > .public-person-columns { grid-template-columns: minmax(0, 1fr); padding-top: 34px; }
+  .public-person-body.has-side > .public-long-bio { margin-top: 0; }
+  .public-person-body.has-side > .public-person-columns { grid-template-columns: minmax(0, 1fr); padding-top: 0; }
 }
 @media (max-width: 650px) {
   :root .public-person-hero { grid-template-columns: 1fr; padding-bottom: 24px; }
