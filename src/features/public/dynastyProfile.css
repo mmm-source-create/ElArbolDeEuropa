@@ -2,7 +2,7 @@
 .house-founder { padding:16px 18px; border:1px solid var(--eade-border); border-radius:var(--r-md,10px); background:var(--eade-paper-soft); }
 .house-founder > span { display:block; margin-bottom:10px; color:var(--eade-muted); font:650 var(--fs-xs,11px)/1.4 var(--eade-sans); letter-spacing:.05em; text-transform:uppercase; }
 .house-founder > p { margin:12px 0 0; font-size:var(--fs-md,13px); line-height:1.65; }
-.house-chapter { display:grid; grid-template-columns:minmax(180px,260px) minmax(0,68ch); gap:8px 36px; padding:22px 0; border-top:1px solid var(--eade-border); }
+.house-chapter { display:grid; grid-template-columns:minmax(180px,260px) minmax(0,600px); gap:8px 36px; padding:22px 0; border-top:1px solid var(--eade-border); }
 .house-chapter header span { color:var(--eade-muted); font-size:var(--fs-sm,12px); font-variant-numeric:tabular-nums; }
 .house-chapter h3 { margin:4px 0 0; color:var(--eade-ink); font:500 var(--fs-2xl,22px)/1.2 var(--eade-serif); text-wrap:balance; }
 .house-chapter p { margin:0; font-size:var(--fs-lg,15px); line-height:1.75; }
@@ -68,7 +68,7 @@
 .house-lands-branch dl { margin:0; }
 .house-lands-branch dl > div { display:grid; grid-template-columns:minmax(160px,240px) minmax(0,1fr); gap:4px 20px; padding:4px 0; font-size:var(--fs-md,13px); line-height:1.65; }
 .house-lands-branch dd { margin:0; }
-.public-site .house-note { margin:18px 0 0; font-size:var(--fs-sm,12px); line-height:1.6; }
+.public-site .house-note { max-width:560px; margin:18px 0 0; font-size:var(--fs-sm,12px); line-height:1.6; }
 /* The usual arms of a house with their blazon. */
 .house-arms-single { display:grid; grid-template-columns:132px minmax(0,68ch); gap:20px 30px; align-items:center; }
 .house-arms-single .dynasty-arms { width:132px; height:auto; }

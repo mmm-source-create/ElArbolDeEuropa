@@ -63,7 +63,7 @@ export const PersonBox = React.memo(function PersonBox({
     candidates[0].card.click();
   };
   return (
-    <div ref={setRef} className={`${cls}${hasDescendants ? " has-descendants" : ""}`} style={{ borderLeft: `6px solid ${accent}`, ...style }}
+    <div ref={setRef} className={`${cls}${hasDescendants ? " has-descendants" : ""}${style?.height < 44 ? " box-short" : ""}`} style={{ borderLeft: `6px solid ${accent}`, ...style }}
       onMouseEnter={onEnter} onMouseLeave={onLeave}>
       <button type="button" className="box-main" data-person-id={p.id} onClick={onClick} onKeyDown={navigateCard} aria-label={`${p.nombre} · ${roleText}`} aria-pressed={cls.includes('selected')}>
         <span className="name" title={p.nombre}><span className={papalCompact?'papal-name':undefined}>{p.id==='AMEDEO8SAB'?(papalCompact?(en?'Felix V':'Félix V'):(en?'Felix V · Amadeus VIII':'Félix V · Amadeo VIII')):p.nombre}</span>{papalCompact && <small className="papal-years">{pontificateYears(p.id)}</small>}</span>

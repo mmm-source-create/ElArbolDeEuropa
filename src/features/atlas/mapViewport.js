@@ -100,3 +100,26 @@ export function zoomMapViewBox(box, factor, original, viewport, minZoom = 0.015)
     height,
   }, original, viewport, minZoom);
 }
+
+// Bounds of a painted region in the coordinates of the map's viewBox.
+export function elementBounds(node, svg) {
+  const box = node.getBBox?.(), matrix = node.getScreenCTM?.(), root = svg.getScreenCTM?.();
+  if (!box || !(box.width > 0 || box.height > 0) || !matrix || !root) return null;
+  const toMap = root.inverse().multiply(matrix);
+  const corners = [[box.x, box.y], [box.x + box.width, box.y], [box.x, box.y + box.height], [box.x + box.width, box.y + box.height]]
+    .map(([x, y]) => ({x: toMap.a * x + toMap.c * y + toMap.e, y: toMap.b * x + toMap.d * y + toMap.f}));
+  const xs = corners.map(p => p.x), ys = corners.map(p => p.y);
+  return {x: Math.min(...xs), y: Math.min(...ys), right: Math.max(...xs), bottom: Math.max(...ys)};
+}
+
+// Frame around a person's lands, with their surroundings: never closer than 45 % of the full view.
+export function landsViewBox(boxes, original, viewport) {
+  const inside = boxes.filter(b => b.right > original.x && b.x < original.x + original.width && b.bottom > original.y && b.y < original.y + original.height);
+  if (!inside.length) return null;
+  const left = Math.max(original.x, Math.min(...inside.map(b => b.x))), right = Math.min(original.x + original.width, Math.max(...inside.map(b => b.right)));
+  const top = Math.max(original.y, Math.min(...inside.map(b => b.y))), bottom = Math.min(original.y + original.height, Math.max(...inside.map(b => b.bottom)));
+  const frame = fittedMapViewBox(original, viewport), aspect = frame.width / frame.height;
+  const width = Math.min(frame.width, Math.max(frame.width * .45, (right - left) * 1.25, (bottom - top) * 1.25 * aspect));
+  const height = width / aspect;
+  return {x: (left + right - width) / 2, y: (top + bottom - height) / 2, width, height};
+}

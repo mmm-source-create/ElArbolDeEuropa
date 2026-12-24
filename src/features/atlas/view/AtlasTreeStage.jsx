@@ -8,11 +8,15 @@ import {getCategoriaDinastía} from '../../../domain/genealogy/dynasties.js';
 import TreeAccessibleList from '../TreeAccessibleList.jsx';
 
 // Lienzo del árbol con minimapa y zoom; la lista accesible se elige en Configuración.
+const MINIMAP_FROM = 40;
+
 export default function AtlasTreeStage({vm, setGuideOpen, treeListOpen}) {
   const { centrarSeleccion, papalCompact, setPapalCompact, vacancyLabels, anioGlobal, cambiarZoomArbol, canvasSize, collapsedIds, connectorLayerKey, connectors, endDrag, getExportSelection, hiddenByCollapse, historiaActiva, locale, miniScaleX, miniScaleY, mode, modoTrabajo, mostrarMapa, onMinimapClick, onPointerDown, onPointerMove, positions, renderPersonBox, renderedTreeUnits, scrollBy, scrollRef, seleccion, seleccionarPersonaPorId, setCollapsedIds, visiblePeople, zoom} = vm;
   const en=locale==='en',tr=(es,english)=>en?english:es;
   return (
     <section className={`workspace-stage sk dim workspace-tree-stage${mostrarMapa ? " tree-with-map" : ""}${historiaActiva ? " story-tree-stage" : ""}${treeListOpen ? " showing-list" : ""}`} aria-label={tr('Árbol genealógico','Family tree')}>
+              {/* 14.2.0 · A family is a part of the tree: the way to the rest is always in sight. */}
+              {!historiaActiva && mode === 'view' && vm.growth.ids?.length > 0 && <button type="button" className="tree-full-btn" onClick={vm.growth.onFull}>{tr('Ver el árbol completo','See the whole tree')}</button>}
               <div className="tree-toolbar" aria-label={tr('Controles del árbol','Tree controls')}>
                 <span className="tree-scope-label sk" style={{"--sk-index":2}}>{visiblePeople.length} {tr('personas','people')}</span>
                 {visiblePeople.some(p=>PAPAL_RANK.has(p.id)) && <button type="button" className="nav-btn papal-view-toggle" aria-pressed={papalCompact} onClick={() => setPapalCompact(v=>!v)}>{tr('Pontificados','Pontificates')}: {papalCompact?tr('compactos','compact'):tr('fichas','cards')}</button>}
@@ -33,7 +37,8 @@ export default function AtlasTreeStage({vm, setGuideOpen, treeListOpen}) {
 
               <div className="tree-outer">
                 {!historiaActiva && mode!=="foco" && <AtlasGrowth {...vm.growth} onHelp={() => setGuideOpen(true)} locale={locale}/>}
-                <div className="minimap" onClick={onMinimapClick}>
+                {/* The overview only helps when the tree is much larger than the stage. */}
+                {vm.visiblePeople.length > MINIMAP_FROM && <div className="minimap" onClick={onMinimapClick}>
                   {PERSONAS.map((persona) => {
                     const pos = positions[persona.id];
                     if (!pos) return null;
@@ -49,7 +54,7 @@ export default function AtlasTreeStage({vm, setGuideOpen, treeListOpen}) {
                       />
                     );
                   })}
-                </div>
+                </div>}
 
                 <div
                   className={`tree-scroll tree-zoom-${zoom < 0.65 ? 'far' : zoom < 1.05 ? 'middle' : 'near'}`}

@@ -106,7 +106,7 @@ function DailyPerson({locale}) {
       <p className="home-daily-text">{text.texto}</p>
       <div className="home-daily-actions">
         <a className="public-primary" href={text.path}>{copy.readBio} <ArrowRight size={16}/></a>
-        <a className="public-secondary" href={`${text.path}?atlas=1`}><MapIcon size={16}/> {copy.seeAtlas}</a>
+        <a className="public-secondary" href={`${text.path}?atlas=1&familia=${encodeURIComponent(person.id)}`}><MapIcon size={16}/> {copy.seeAtlas}</a>
       </div>
     </div>
   </section>;

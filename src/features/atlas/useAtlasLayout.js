@@ -4,7 +4,7 @@ import { MOBILE_ATLAS_QUERY, readPanelLayout } from './panelLayout.js';
 
 const MOBILE_PANELS_KEY = `${PANELES_STORAGE_KEY}.mobile`;
 // 14.2.0 · Con menos de 1640 px, los filtros abiertos no dejan sitio al árbol y al mapa a la par.
-const WIDE_ATLAS_QUERY = '(min-width: 1640px)';
+export const WIDE_ATLAS_QUERY = '(min-width: 1640px)';
 const isWide = () => typeof window !== 'undefined' && Boolean(window.matchMedia?.(WIDE_ATLAS_QUERY).matches);
 const isMobile = () => typeof window !== 'undefined' && Boolean(window.matchMedia?.(MOBILE_ATLAS_QUERY).matches);
 const subscribeViewport = (notify) => {

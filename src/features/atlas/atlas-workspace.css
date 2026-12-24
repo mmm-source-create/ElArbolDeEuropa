@@ -36,6 +36,13 @@ html[data-eade-theme] .wrap.wrap .workspace-tree-stage .minimap{top:auto;bottom:
 html[data-eade-theme] .wrap.wrap .tree-toolbar{top:10px;right:10px;background:var(--eade-paper-bright);border:1px solid var(--eade-border)}
 html[data-eade-theme] .wrap.wrap .mapa-toolbar{background:var(--eade-paper-bright);border:1px solid var(--eade-border)}
 @media(hover:hover) and (pointer:fine){html[data-eade-theme] .wrap.wrap .tree-toolbar{opacity:1}}
+/* The tree starts under its controls instead of behind them, and a small family sits in the middle. */
+html[data-eade-theme] .wrap.wrap .workspace-tree-stage .tree-outer{box-sizing:border-box;padding-top:46px;background:var(--eade-paper-soft);border-radius:var(--r-md)}
+html[data-eade-theme] .wrap.wrap .workspace-tree-stage .tree-scroll:not([hidden]){display:grid;align-content:safe center;justify-content:safe center}
+
+html[data-eade-theme] .wrap.wrap .tree-full-btn{position:absolute;top:10px;left:12px;z-index:7;min-height:36px;padding:0 4px;border:0;background:none;color:var(--eade-wine);font:600 var(--fs-sm)/1.2 var(--eade-sans);text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 40%,transparent);text-underline-offset:4px;cursor:pointer}
+html[data-eade-theme] .wrap.wrap .tree-full-btn:hover{text-decoration-color:currentColor}
+html[data-eade-theme] .wrap.wrap .tree-full-btn:focus-visible{outline:2px solid var(--eade-wine);outline-offset:2px}
 
 /* 4 · Móvil: menos marco y más árbol; la fila del año cabe entera. */
 @media(max-width:700px){
