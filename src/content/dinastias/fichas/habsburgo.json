@@ -96,6 +96,22 @@
    }
   },
   {
+   "periodo": "1580–1668",
+   "period": "1580–1668",
+   "titulo": "La rama española",
+   "title": "The Spanish branch",
+   "blason": "Cortado. Arriba, cuartelado de Castilla y León, y partido de Aragón y Aragón-Sicilia, con Granada en punta y un escusón de Portugal. Abajo, cuartelado de Austria, Borgoña moderna, Borgoña antigua y Brabante, con un escusón partido de Flandes y Tirol.",
+   "blazon": "Per fess. Above, Castile and León quarterly beside Aragon and Aragon-Sicily per pale, with Granada in the point and an escutcheon of Portugal. Below, quarterly Austria, Burgundy modern, Burgundy ancient and Brabant, with an escutcheon per pale of Flanders and Tyrol.",
+   "texto": "Los Austrias españoles pusieron arriba los reinos peninsulares e italianos y abajo las tierras heredadas de Austria y Borgoña. Felipe II de España añadió Portugal en el centro al convertirse en su rey: así aparece en las cotas de sus heraldos de 1585. Se mantuvo hasta 1668, cuando España reconoció la independencia portuguesa.",
+   "text": "The Spanish Habsburgs set the Iberian and Italian kingdoms above and the lands inherited from Austria and Burgundy below. Philip II of Spain added Portugal at the centre when he became its king: it appears in this way on the tabards of his heralds in 1585. It remained until 1668, when Spain recognised Portuguese independence.",
+   "lamina": "espana-1580",
+   "fuente": {
+    "titulo": "Conde de Valencia de Don Juan, Catálogo histórico-descriptivo de la Real Armería de Madrid",
+    "url": "https://archive.org/details/catlogohistricod00real",
+    "localizador": "p. 393, N. 21"
+   }
+  },
+  {
    "periodo": "Desde el siglo XVIII",
    "period": "From the 18th century",
    "titulo": "Habsburgo-Lorena",
@@ -116,10 +132,10 @@
    "period": "1804–1918",
    "titulo": "Imperio austriaco",
    "title": "Austrian Empire",
-   "blason": "De oro, un águila bicéfala de sable, con las armas de Habsburgo, Austria y Lorena en el pecho.",
-   "blazon": "Or, a double-headed eagle sable, on its breast the arms of Habsburg, Austria and Lorraine.",
-   "texto": "El águila de dos cabezas del Sacro Imperio pasó al nuevo Imperio austriaco. En las alas y la cola llevaba once escudos más con los reinos y países de la corona.",
-   "text": "The double-headed eagle of the Holy Roman Empire passed to the new Austrian Empire. Its wings and tail carried eleven more shields for the kingdoms and lands of the crown.",
+   "blason": "De oro, un águila bicéfala de sable, coronada, con espada y orbe, y en el pecho las armas de Habsburgo, Austria y Lorena.",
+   "blazon": "Or, a double-headed eagle sable, crowned and holding a sword and an orb, on its breast the arms of Habsburg, Austria and Lorraine.",
+   "texto": "El águila de dos cabezas del Sacro Imperio pasó al nuevo Imperio austriaco. Este es el escudo sencillo de Francisco José I de Austria. En la versión completa, las alas y la cola llevaban once escudos más con los reinos y países de la corona.",
+   "text": "The double-headed eagle of the Holy Roman Empire passed to the new Austrian Empire. This is the plain shield of Franz Joseph I of Austria. In the full version the wings and tail carried eleven more shields for the kingdoms and lands of the crown.",
    "lamina": "imperio-austriaco",
    "fuente": {
     "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",

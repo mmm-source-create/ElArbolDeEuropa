@@ -1,6 +1,7 @@
 // V13 · The branches of a house. A branch starts in one or more people (`raices`); everyone who descends from
 // them in the male line belongs to it, until another branch starts lower down. `miembros` places the people whose
 // father is not in the database.
+import {armsGallery} from '../../content/dinastias/armasGalerias.js';
 import {canonicalDynasty} from '../../data/dynastyAliases.js';
 import {slugPublico} from '../people/personLabels.js';
 import {gobiernosDe} from './personAccessors.js';
@@ -81,7 +82,7 @@ export function buildDynastyProfile(profile, personas, ref) {
       matrimonios: profile.matrimonios.map(({anio, personas: couple, texto}) => ({anio, personas: couple.map(ref), texto})),
       cronologia: profile.cronologia.map(({anio, texto}) => ({anio, texto})),
     } : {}),
-    ...(profile.armas ? {armas: profile.armas.map(({periodo, titulo, blason, texto, escudo, lamina, fuente}) => ({periodo, titulo, blason, texto, escudo, lamina, fuente}))} : {}),
+    ...(profile.armas ? {armas: armsGallery(profile.armas)} : {}),
     ramas: profile.ramas.map(({id, nombre, desde, hasta, de, casa, texto}) => {
       const {total, otra, gobernantes, inicio, fin} = summaries.get(id);
       return {id, nombre, desde, hasta, de, casa, texto, total, otra, inicio, fin, gobernantes: gobernantes.map(ruler)};
@@ -101,7 +102,7 @@ export function englishDynastyProfile(data, profile, person, term, housePath) {
       matrimonios: data.matrimonios.map((marriage, i) => ({...marriage, personas: marriage.personas.map(person), texto: profile.matrimonios[i].text})),
       cronologia: profile.cronologia.map(({anio, text}) => ({anio, texto: text})),
     } : {}),
-    ...(profile.armas ? {armas: profile.armas.map(({period, title, blazon, text, escudo, lamina, fuente}) => ({periodo: period, titulo: title, blason: blazon, texto: text, escudo, lamina, fuente}))} : {}),
+    ...(profile.armas ? {armas: armsGallery(profile.armas, 'en')} : {}),
     ramas: data.ramas.map((branch, i) => ({...branch, nombre: profile.ramas[i].name, texto: profile.ramas[i].text, gobernantes: branch.gobernantes.map(ruler), ...(branch.otra ? {ruta: housePath(branch.otra)} : {})})),
     cortes: data.cortes.map(cut => ({...cut, ramas: cut.ramas.map(branch => ({...branch, gobernantes: branch.gobernantes.map(ruler)}))})),
     mapa: data.mapa,

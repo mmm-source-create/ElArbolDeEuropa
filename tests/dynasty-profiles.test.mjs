@@ -8,6 +8,7 @@ import {FUENTES_FICHAS_DINASTIAS} from '../src/content/dinastias/fichasFuentes.j
 import {auditDynastyProfile, branchByPerson, branchSummaries, buildDynastyProfile, landsIn, mapYears} from '../src/domain/genealogy/dynastyBranches.js';
 import {dynastyTexts, splitProfileParts} from '../src/domain/genealogy/dynastyTexts.js';
 import {escudoDe} from '../src/content/dinastias/escudos.js';
+import {ARMAS_GALERIAS} from '../src/content/dinastias/armasGalerias.js';
 import {HISTORIC_ARMS} from '../src/content/dinastias/escudosHistoricos.js';
 import {HOUSE_MAPS, cutAt, houseEmbedUrl} from '../src/features/public/houseMaps.js';
 import {PERSONAS} from '../src/data/personas.js';
@@ -72,6 +73,8 @@ test('the page places its texts in the order the links were computed', () => {
     for (const part of ['capitulos', 'ramas', 'matrimonios', 'cronologia']) assert.deepEqual(parts[part], (ficha[part] || []).map(item => item.texto));
   }
   assert.equal(dynastyTexts({resumen: 'a', origen: 'b', trayectoria: 'c', legado: 'd'}).join(''), 'abcd');
+  const arms = {resumen: 'a', armas: [{texto: 'e'}, {texto: 'f'}]};
+  assert.deepEqual(splitProfileParts(dynastyTexts(arms), null).armas, ['e', 'f']);
 });
 
 test('branches of houses with several names and people without a recorded father', () => {
@@ -116,17 +119,21 @@ test('the short texts of the houses are complete in both languages and have a so
   }
 });
 
-test('ten houses show how their arms changed, with date, blazon, source and credit', () => {
+test('the great houses and four more show how their arms changed, with date, blazon, source and credit', () => {
   const galleries = profiles.filter(profile => profile.armas);
   assert.deepEqual(galleries.map(profile => profile.casa).sort((a, b) => a.localeCompare(b, 'es')),
     ['Anjou', 'Borbón', 'Estuardo', 'Habsburgo', 'Jagellón', 'Luxemburgo', 'Piast', 'Plantagenet', 'Valois', 'Wittelsbach']);
-  for (const {casa, armas} of galleries) {
-    assert.ok(armas.length >= 3, casa);
+  assert.deepEqual(Object.keys(ARMAS_GALERIAS), ['Sforza', 'Borgoña-Portugal', 'Anjou-Tarento', 'Anjou-Durazzo']);
+  for (const casa of Object.keys(ARMAS_GALERIAS)) assert.ok(!FICHAS_DINASTIAS[casa], casa);
+  for (const {casa, armas} of [...galleries, ...Object.entries(ARMAS_GALERIAS).map(([casa, armas]) => ({casa, armas}))]) {
+    assert.ok(armas.length >= (FICHAS_DINASTIAS[casa] ? 3 : 2), casa);
     const years = armas.map(item => item.periodo);
     assert.equal(armas.filter(item => /\d{4}|siglo/i.test(item.periodo)).length, years.length, casa);
     for (const item of armas) {
       for (const key of ['titulo', 'title', 'period', 'blason', 'blazon', 'texto', 'text']) assert.ok(item[key]?.length > 3, `${casa} ${item.periodo} ${key}`);
-      assert.match(item.fuente.url, /^https:/);
+      // The site of Hubert de Vries on the arms of states answers only over http.
+      assert.match(item.fuente.url, /^(https:|http:\/\/www\.hubert-herald\.nl\/)/);
+      assert.doesNotMatch(item.fuente.url, /wikipedia|wikimedia/i);
       assert.ok(item.fuente.titulo && item.fuente.localizador, casa);
       // The arms the house already shows, or a reviewed image of that moment.
       const image = item.lamina ? HISTORIC_ARMS[item.lamina] : escudoDe(item.escudo).imagen;
@@ -142,7 +149,7 @@ test('every shield of the site is a published image, never a drawing of the Atla
     assert.match(image.fuente, /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
     assert.ok(fs.existsSync(`public${image.archivo}`), id);
   }
-  const used = new Set(profiles.flatMap(profile => (profile.armas || []).map(item => item.lamina).filter(Boolean)));
+  const used = new Set([...profiles.map(profile => profile.armas || []), ...Object.values(ARMAS_GALERIAS)].flat().map(item => item.lamina).filter(Boolean));
   assert.deepEqual([...used].sort(), Object.keys(HISTORIC_ARMS).sort());
 });
 

@@ -15,8 +15,9 @@ const TEXT = {
     before: year => `The animated map starts in ${year}.`, title: name => `Animated map of the house of ${name}`},
 };
 
+// `children` is the scale of years: it shares one bar with the play button, right under the map.
 // The map loads only when asked, once: later years travel as messages and do not load it again.
-export default function AnimatedHouseMap({map, name, year, years, onYear, en = false}) {
+export default function AnimatedHouseMap({map, name, year, years, onYear, en = false, children}) {
   const t = TEXT[en ? 'en' : 'es'], theme = useSiteTheme();
   const frame = useRef(null), sent = useRef(null);
   const [src, setSrc] = useState(null);
@@ -71,9 +72,12 @@ export default function AnimatedHouseMap({map, name, year, years, onYear, en = f
             <button type="button" onClick={load}><Play size={18} aria-hidden="true"/>{t.load}</button><small>{t.privacy}</small></div>
         </div>}
     </div>
+    <div className="house-animated-bar">
+      {src && <button type="button" className="house-animated-play" disabled={!link.ready} aria-label={!link.ready ? t.wait : link.playing ? t.pause : t.play} title={!link.ready ? t.wait : link.playing ? t.pause : t.play} onClick={() => send(link.playing ? 'pause' : 'play')}>
+        {link.playing ? <Pause size={17} aria-hidden="true"/> : <Play size={17} aria-hidden="true"/>}</button>}
+      {children}
+    </div>
     <figcaption>
-      {src && <button type="button" className="house-animated-play" disabled={!link.ready} onClick={() => send(link.playing ? 'pause' : 'play')}>
-        {link.playing ? <Pause size={15} aria-hidden="true"/> : <Play size={15} aria-hidden="true"/>}{!link.ready ? t.wait : link.playing ? t.pause : t.play}</button>}
       {year < map.from && <span role="status">{t.before(map.from)}</span>}
       {slow && !link.ready && <span role="status">{t.slow} <button type="button" onClick={load}>{t.retry}</button></span>}
       <span>{t.by} <a href="https://www.movingpolygons.com/" target="_blank" rel="noopener">Moving Polygons</a> · {t.data}</span>
