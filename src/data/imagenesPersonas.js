@@ -298,6 +298,21 @@ export const IMAGENES_PERSONAS = {
     derechosUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
   },
 
+  CATBORGAUST: {
+    archivo: "/personas-img/CATBORGAUST_V15.webp",
+    encuadre: "50% 20%",
+    alt: "Catalina de Borgoña, joven de cabello largo rojizo con un rodete rojo y blanco en la cabeza y un colgante con una piedra roja",
+    tipo: "Retrato póstumo",
+    obra: "Catalina, hija de Felipe II de Borgoña, busto con su nombre en latín",
+    autor: "Anton Boys",
+    fecha: "Siglo XVI",
+    institucion: "Kunsthistorisches Museum, Viena",
+    fuente: "Wikimedia Commons",
+    fuenteUrl: "https://commons.wikimedia.org/wiki/File:Catherine_of_Burgundy.jpg",
+    derechos: "Dominio público · PDM 1.0",
+    derechosUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+  },
+
   LEOP1AUS: {
     archivo: "/personas-img/LEOP1AUS.webp",
     encuadre: "50% 16%",

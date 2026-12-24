@@ -1,4 +1,4 @@
-// V13, retrato del rey Alberto II (1397–1439), que repetía el cuadro del duque Alberto el Sabio (Wikimedia
+// V13 y V14: retratos de Catalina de Borgoña († 1426) y del rey Alberto II (1397–1439), que repetía el cuadro del duque Alberto el Sabio (Wikimedia
 // Commons; créditos en src/data/imagenesPersonas.js y src/features/english/reviewed100Portraits.js).
 // Uso: descargar cada `download` en su `cache` y ejecutar
 // node scripts/assets/portraits-v15.mjs && node scripts/assets/portrait-variants.mjs .cache/portraits-v15/originals

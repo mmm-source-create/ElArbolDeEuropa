@@ -4,5 +4,11 @@
   "download": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Albrecht_II._von_Habsburg.jpg",
   "metadata": "https://commons.wikimedia.org/wiki/File:Albrecht_II._von_Habsburg.jpg",
   "reviewedAt": "2026-12-22"
+ },
+ "CATBORGAUST": {
+  "cache": ".cache/portraits-v15/CATBORGAUST.raw",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Catherine_of_Burgundy.jpg",
+  "metadata": "https://commons.wikimedia.org/wiki/File:Catherine_of_Burgundy.jpg",
+  "reviewedAt": "2026-12-24"
  }
 }
