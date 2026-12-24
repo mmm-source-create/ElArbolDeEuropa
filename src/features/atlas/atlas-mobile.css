@@ -39,3 +39,13 @@
   .wrap .workspace-sidebar .workspace-filter-panel { height: min(55dvh, 440px); }
   .wrap .bio-mobile-toggle { text-align: left; }
 }
+
+/* 14.2.0 · On a phone the year row fits whole. Its last button used to widen the page by 25 px,
+   which also pushed the bar of the selected profile off the screen. */
+@media (max-width: 700px) {
+  html[data-eade-theme] .wrap.wrap .workspace-toolbar-year .global-year-control-inline { grid-template-columns: minmax(0, 1fr) auto auto; gap: 6px; }
+  html[data-eade-theme] .wrap.wrap .workspace-toolbar-year :is(.global-year-slider, .global-year-range) { min-width: 0; }
+  html[data-eade-theme] .wrap.wrap .workspace-toolbar-year .global-year-number { flex: 0 0 52px; width: 52px; min-width: 0; text-align: center; }
+  html[data-eade-theme] .wrap.wrap .workspace-toolbar-year .history-playback-controls { gap: 4px; }
+  html[data-eade-theme] .wrap.wrap .workspace-toolbar-year :is(.global-year-reset, .history-playback-btn) { width: 36px; min-width: 36px; }
+}
