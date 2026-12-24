@@ -146,7 +146,9 @@ test('every shield of the site is a published image, never a drawing of the Atla
   assert.doesNotMatch(fs.readFileSync('src/components/DynastyArms.jsx', 'utf8'), /<svg|<path/);
   for (const [id, image] of Object.entries(HISTORIC_ARMS)) {
     assert.ok(image.autor && image.licencia && image.titulo, id);
-    assert.match(image.fuente, /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
+    // Images that Manuel supplies say so, and link to the file itself.
+    if (image.procedencia) assert.equal(image.fuente, `https://www.treeofeurope.eu${image.archivo}`);
+    else assert.match(image.fuente, /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
     assert.ok(fs.existsSync(`public${image.archivo}`), id);
   }
   const used = new Set([...profiles.map(profile => profile.armas || []), ...Object.values(ARMAS_GALERIAS)].flat().map(item => item.lamina).filter(Boolean));

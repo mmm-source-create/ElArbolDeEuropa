@@ -271,6 +271,14 @@ export const REVIEWED_100_PORTRAITS = {
     "institucion": "Kunsthistorisches Museum, Vienna · GG 5631",
     "alt": "Albert II of Germany, King of the Romans, in a fur hat and jewelled collar against a red background"
   },
+  "CATBORGAUST": {
+    "tipo": "Posthumous portrait",
+    "obra": "Catherine, daughter of Philip II of Burgundy, bust-length with her name in Latin",
+    "autor": "Anton Boys",
+    "fecha": "Sixteenth century",
+    "institucion": "Kunsthistorisches Museum, Vienna",
+    "alt": "Catherine of Burgundy, a young woman with long auburn hair, a red and white padded roll on her head and a pendant with a red stone"
+  },
   "ISABPORTBORG": {
     "tipo": "Contemporary workshop portrait",
     "obra": "Portrait of Isabella of Portugal",

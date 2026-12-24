@@ -398,6 +398,22 @@
    }
   },
   {
+   "periodo": "Hasta 1700",
+   "period": "Until 1700",
+   "titulo": "Duque de Anjou",
+   "title": "Duke of Anjou",
+   "blason": "De azur, tres flores de lis de oro; bordura de gules.",
+   "blazon": "Azure, three fleurs-de-lis or, a border gules.",
+   "texto": "La bordura roja distinguía a Felipe V de España, nieto menor de Luis XIV de Francia, de los reyes de su familia. Era su escudo cuando recibió la corona española.",
+   "text": "The red border set Philip V of Spain, a younger grandson of Louis XIV of France, apart from the kings of his family. It was his shield when he received the Spanish crown.",
+   "lamina": "borbon-anjou",
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
+    "url": "https://archive.org/details/treatiseonherald02wooduoft",
+    "localizador": "pp. 487–488"
+   }
+  },
+  {
    "periodo": "Desde 1700",
    "period": "From 1700",
    "titulo": "Reyes de España",
@@ -411,6 +427,22 @@
     "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
     "url": "https://archive.org/details/treatiseonherald02wooduoft",
     "localizador": "pp. 487–488"
+   }
+  },
+  {
+   "periodo": "Siglos XVIII a XX",
+   "period": "18th to 20th centuries",
+   "titulo": "El escudo grande de España",
+   "title": "The great shield of Spain",
+   "blason": "Arriba, Aragón, Sicilia, Austria y Borgoña moderna; a los lados, Parma (de oro, seis flores de lis de azur) y Toscana (de oro, seis roeles, el primero de azur con tres flores de lis de oro y los demás de gules); abajo, Borgoña antigua, Flandes, Tirol y Brabante. En el centro, Castilla, León y Granada, con Anjou sobre el todo.",
+   "blazon": "Above, Aragon, Sicily, Austria and Burgundy modern; at the sides, Parma (or, six fleurs-de-lis azure) and Tuscany (or, six roundels, the first azure with three fleurs-de-lis or, the others gules); below, Burgundy ancient, Flanders, Tyrol and Brabant. In the centre, Castile, León and Granada, with Anjou over all.",
+   "texto": "Esta forma reúne las herencias de los reyes de España. A los cuarteles que ya usaban los Austrias añade a los lados los de Parma y Toscana. Las seis flores de lis azules son las de los Farnesio, la familia de Isabel Farnesio, segunda esposa de Felipe V de España y madre de Carlos III de España.",
+   "text": "This form gathers what the kings of Spain had inherited. To the quarters already used by the Habsburgs it adds those of Parma and Tuscany at the sides. The six blue fleurs-de-lis are those of the Farnese, the family of Elisabeth Farnese, second wife of Philip V of Spain and mother of Charles III of Spain.",
+   "lamina": "espana-borbon-grande",
+   "fuente": {
+    "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
+    "url": "https://archive.org/details/treatiseonherald02wooduoft",
+    "localizador": "p. 502"
    }
   }
  ],
