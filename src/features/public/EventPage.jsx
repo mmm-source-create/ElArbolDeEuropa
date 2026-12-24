@@ -34,8 +34,8 @@ function Page({locale, path, children}) {
 function Artwork({image, tr}) {
   const shape = image.width < 700 ? 'small' : image.width / image.height < 1.1 ? 'tall' : 'wide';
   return <figure className="event-artwork" data-shape={shape}>
-    <a href={image.source} target="_blank" rel="noreferrer" aria-label={tr('Consultar la obra y sus créditos', 'View the artwork and its credits')}>
-      <img src={image.src} srcSet={image.srcSet} sizes="(max-width: 960px) 92vw, 660px" width={image.width} height={image.height} style={shape === 'small' ? {maxWidth: `min(100%, ${Math.round(image.width * 1.3)}px)`} : undefined} alt={image.alt} fetchPriority="high" decoding="async"/>
+    <a href={image.source} target="_blank" rel="noreferrer" aria-label={tr('Consultar la obra y sus créditos', 'View the artwork and its credits')} style={shape === 'small' ? {maxWidth: Math.round(image.width * 1.3)} : undefined}>
+      <img src={image.src} srcSet={image.srcSet} sizes="(max-width: 960px) 92vw, 660px" width={image.width} height={image.height} alt={image.alt} fetchPriority="high" decoding="async"/>
     </a>
     <figcaption><strong>{image.title}</strong><span>{image.caption}</span><small>{image.artist} · {image.date} · {image.collection} · <a href={image.licenseUrl} target="_blank" rel="noreferrer">{image.license}</a> · <a href={image.source} target="_blank" rel="noreferrer">{tr('Fuente y créditos', 'Source and credits')}</a></small></figcaption>
   </figure>;
