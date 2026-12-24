@@ -1,3 +1,4 @@
+import {ARMAS_GALERIAS,armsGallery} from '../../content/dinastias/armasGalerias.js';
 import {isNamedDynasty} from '../../data/dynastyNames.js';
 import {gobiernosDe} from './personAccessors.js';
 import {dynastyBranchSelection} from './dynastyBranchSelection.js';
@@ -72,6 +73,7 @@ export function buildDynastyPages(personas) {
     const sources=[...new Set([...FUENTES_FICHAS_DINASTIAS.filter(f=>f.casas.includes(nombre)).map(f=>f.url),...(h?.fuentes||[])])];
     return {nombre,slug:slugPublico(nombre),aliases:dynastyAliasesFor(nombre),editorial:Boolean(h),resumen:h?.resumen||'',origen:h?.origen||'',trayectoria:h?.trayectoria||'',legado:h?.legado||'',territorios:[...new Set([...(h?.territorios||[]),...governments.map(g=>g.territorio)])],protagonistas:(h?.protagonistas||members.slice(0,6).map(p=>p.id)).map(ref),miembros:members.map(p=>branchOf.has(p.id)?{...ref(p.id),rama:branchOf.get(p.id)}:ref(p.id)),total:members.length,gobiernos:governments,ramas:branches,fuentes:sources.map(source),
       ...(profile?{ficha:buildDynastyProfile(profile,personas,ref),...(profile.sinEnlace?{sinEnlace:profile.sinEnlace}:{})}:{}),
+      ...(ARMAS_GALERIAS[nombre]?{armas:armsGallery(ARMAS_GALERIAS[nombre])}:{}),
       casasOrigen:origins.map(connectedHouse),
       casasDerivadas:children.map(connectedHouse),
       casasConectadas:connected.map(connectedHouse)};

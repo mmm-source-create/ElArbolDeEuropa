@@ -157,6 +157,7 @@ export const TIPOS_RAMAS = {
   establecimiento:'Establecimiento de una rama',
   continuidad_patrimonial:'Continuidad por matrimonio y herencia',
   acceso_corona:'Acceso a una corona',
+  condado_comun:'Dos casas para un mismo condado',
 };
 
 export const RAMAS_DINASTICAS = [

@@ -59,7 +59,7 @@ export default function DynastyPage({slug,initialData=null}) {
   const [resumenParts,origenParts,trayectoriaParts,legadoParts]=parts;
   // A full profile tells the history in chapters; the other houses keep the three short texts.
   const ficha=d?.ficha,chapters=Boolean(ficha?.capitulos);
-  const profileParts=ficha&&splitProfileParts(parts,ficha),hasArms=Boolean(escudo?.imagen||ficha?.armas?.length);
+  const profileParts=splitProfileParts(parts,ficha),gallery=ficha?.armas||d?.armas,hasArms=Boolean(escudo?.imagen||gallery?.length);
   const relationCount=(d?.casasOrigen?.length||0)+(d?.casasDerivadas?.length||0)+(d?.casasConectadas?.length||0)+internalBranches.length;
   const hasConnections=relationCount>0||branches.length>0;
   const history=d&&(d.editorial?<section id="historia" className="dynasty-history">
@@ -78,9 +78,9 @@ export default function DynastyPage({slug,initialData=null}) {
         {hasArms&&<a href="#escudo">Armas</a>}{hasConnections&&<a href="#casas">{ficha?'Otras casas':'Casas de origen y ramas'}</a>}
         <a href="#miembros">Personas</a>{!!d.fuentes.length&&<a href="#fuentes">Bibliografía</a>}
       </nav>
-      <HouseSummary parts={d.resumen?<LinkedText parts={resumenParts}/>:'Explora los miembros de esta casa y los territorios vinculados a sus gobiernos registrados.'} founder={chapters&&ficha.fundador.persona} founderParts={profileParts?.fundador}/>
+      <HouseSummary parts={d.resumen?<LinkedText parts={resumenParts}/>:'Explora los miembros de esta casa y los territorios vinculados a sus gobiernos registrados.'} founder={chapters&&ficha.fundador.persona} founderParts={profileParts.fundador}/>
       {ficha?<DynastyProfile ficha={ficha} house={d.nombre} parts={profileParts} history={history} onPeople={showBranch}/>:history}
-      <HouseArms house={d.nombre} blazon={escudo?.blason} note={escudo?.nota} gallery={ficha?.armas} parts={profileParts?.armas}/>
+      <HouseArms house={d.nombre} blazon={escudo?.blason} note={d.armas?null:escudo?.nota} gallery={gallery} parts={profileParts.armas}/>
       {hasConnections&&<section id="casas" className="public-section">
         <span id="ramas" className="dynasty-anchor" aria-hidden="true"/>
         <div className="public-section-heading"><div><span>Genealogía, herencias y alianzas</span><h2>{ficha?'Vínculos con otras casas':'Casas de origen y ramas'}</h2></div></div>

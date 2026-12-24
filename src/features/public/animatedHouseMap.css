@@ -1,15 +1,18 @@
 /* V13 · Moving Polygons map on the page of a house. */
-.house-animated { margin:0 0 22px; }
-.house-animated-frame { position:relative; overflow:hidden; height:clamp(420px,58vw,680px); border:1px solid var(--eade-border); border-radius:var(--r-md,10px); background:color-mix(in srgb,var(--eade-paper) 72%,#7fa3ad); }
+/* The map, its bar and its credits fit on the screen together: the height leaves room for the site header, the bar and the credits. */
+.house-animated { --house-map-around:215px; margin:0 0 22px; }
+.house-animated-frame { position:relative; overflow:hidden; height:clamp(320px,calc(100svh - var(--house-map-around)),560px); border:1px solid var(--eade-border); border-radius:var(--r-md,10px) var(--r-md,10px) 0 0; background:color-mix(in srgb,var(--eade-paper) 72%,#7fa3ad); }
 .house-animated-frame iframe { display:block; width:100%; height:100%; border:0; }
 .house-animated-poster { position:relative; display:grid; place-items:center; height:100%; }
 .house-animated-poster > svg { position:absolute; inset:0; width:100%; height:100%; fill:var(--eade-paper-bright); }
 .house-animated-poster > div { position:relative; display:grid; justify-items:center; gap:10px; max-width:min(440px,calc(100% - 32px)); padding:24px 28px; border:1px solid var(--eade-border); border-radius:var(--r-md,10px); background:var(--eade-paper); text-align:center; }
 .house-animated-poster span,.house-animated-poster small { color:var(--eade-muted); font-size:var(--fs-sm,12px); line-height:1.5; }
 .house-animated-poster strong { color:var(--eade-ink); font:500 var(--fs-2xl,22px)/1.2 var(--eade-serif); text-wrap:balance; }
-.house-animated-poster button,.house-animated-play { display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:0 20px; border:0; border-radius:999px; background:var(--eade-wine-fill,var(--eade-wine)); color:#fff8e8; font:650 var(--fs-md,13px)/1 var(--eade-sans); cursor:pointer; }
+.house-animated-poster button { display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:0 20px; border:0; border-radius:999px; background:var(--eade-wine-fill,var(--eade-wine)); color:#fff8e8; font:650 var(--fs-md,13px)/1 var(--eade-sans); cursor:pointer; }
 .house-animated figcaption { display:flex; flex-wrap:wrap; gap:8px 20px; align-items:center; margin-top:10px; color:var(--eade-muted); font-size:var(--fs-sm,12px); }
-.house-animated figcaption .house-animated-play { min-height:36px; padding:0 16px; }
+.house-animated-bar { display:flex; align-items:center; gap:14px; padding:6px 14px; border:1px solid var(--eade-border); border-top:0; border-radius:0 0 var(--r-md,10px) var(--r-md,10px); background:var(--eade-paper-bright); }
+.house-animated-bar .house-years { flex:1; margin:0; }
+.house-animated-play { flex:none; display:grid; place-items:center; width:42px; height:42px; padding:0; border:0; border-radius:50%; background:var(--eade-wine-fill,var(--eade-wine)); color:#fff8e8; cursor:pointer; }
 .house-animated-play:disabled { opacity:.65; cursor:wait; }
-.house-animated figcaption button:not(.house-animated-play) { padding:0; border:0; background:none; color:var(--eade-wine); font:inherit; text-decoration:underline; text-underline-offset:3px; cursor:pointer; }
-@media (max-width:760px) { .house-animated-frame { height:min(72vh,520px); } }
+.house-animated figcaption button { padding:0; border:0; background:none; color:var(--eade-wine); font:inherit; text-decoration:underline; text-underline-offset:3px; cursor:pointer; }
+@media (max-width:760px) { .house-animated { --house-map-around:290px; } .house-animated-bar { gap:8px; padding:6px 8px; } }

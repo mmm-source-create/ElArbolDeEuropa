@@ -254,19 +254,51 @@
    }
   },
   {
-   "periodo": "Desde 1266",
-   "period": "From 1266",
-   "titulo": "Reyes de Sicilia y Nápoles",
-   "title": "Kings of Sicily and Naples",
+   "periodo": "Desde 1254",
+   "period": "From 1254",
+   "titulo": "El lambel rojo",
+   "title": "The red label",
    "blason": "De azur, sembrado de flores de lis de oro, un lambel de gules.",
    "blazon": "Azure semé-de-lis or, a label gules.",
-   "texto": "El lambel, una barra con colgantes, señalaba a la rama menor. El escudo quedó unido al reino: los Habsburgo-Lorena lo conservaban aún en el siglo XIX entre sus cuarteles como armas de Nápoles.",
-   "text": "The label, a bar with pendants, marked the younger branch. The shield became tied to the kingdom: the Habsburg-Lorraines still kept it among their quarters in the 19th century as the arms of Naples.",
+   "texto": "El lambel, una barra con colgantes, señalaba a la rama menor de los Capetos. Carlos I de Anjou lo llevaba ya en un armorial de 1254 y lo conservó como rey de Sicilia desde 1266. Quedó como escudo de los Anjou de Nápoles.",
+   "text": "The label, a bar with pendants, marked a younger branch of the Capetians. Charles I of Anjou already bears it in a roll of arms of 1254, and he kept it as king of Sicily from 1266. It remained the shield of the Anjou of Naples.",
    "escudo": "Anjou",
+   "fuente": {
+    "titulo": "Hubert de Vries, Naples, Part 1",
+    "url": "http://www.hubert-herald.nl/ItalSicNaples.htm",
+    "localizador": "Charles I of Anjou"
+   }
+  },
+  {
+   "periodo": "Desde 1277",
+   "period": "From 1277",
+   "titulo": "Reyes de Jerusalén",
+   "title": "Kings of Jerusalem",
+   "blason": "Partido: 1.º, de plata, una cruz potenzada de oro acompañada de crucetas (Jerusalén); 2.º, de azur, sembrado de flores de lis de oro (Anjou).",
+   "blazon": "Per pale: 1, argent, a cross potent between crosslets or (Jerusalem); 2, azure semé-de-lis or (Anjou).",
+   "texto": "En 1277 Carlos I de Anjou compró a María de Antioquía sus derechos al trono de Jerusalén. Ese mismo año acuñó moneda con las dos armas juntas, y los reyes de Nápoles siguieron usándolas.",
+   "text": "In 1277 Charles I of Anjou bought from Mary of Antioch her rights to the throne of Jerusalem. That same year he struck coins with both arms side by side, and the kings of Naples went on using them.",
+   "lamina": "anjou-jerusalen",
+   "fuente": {
+    "titulo": "Hubert de Vries, Naples, Part 1",
+    "url": "http://www.hubert-herald.nl/ItalSicNaples.htm",
+    "localizador": "Charles I of Anjou, 1277"
+   }
+  },
+  {
+   "periodo": "Desde el siglo XIII",
+   "period": "From the 13th century",
+   "titulo": "El jefe de los güelfos",
+   "title": "The chief of the Guelphs",
+   "blason": "En los cuarteles de Bolonia, jefe de azur con tres flores de lis de oro entre los colgantes de un lambel de gules.",
+   "blazon": "In the quarters of Bologna, a chief azure with three fleurs-de-lis or between the points of a label gules.",
+   "texto": "Los güelfos, partidarios del papa en las ciudades italianas, se apoyaron en los Anjou. Muchas familias y ciudades pusieron sobre su escudo una franja con las armas de esa casa. Bolonia la conserva todavía.",
+   "text": "The Guelphs, supporters of the pope in the Italian cities, relied on the Anjou. Many families and cities placed a band with the arms of that house at the top of their shield. Bologna still keeps it.",
+   "lamina": "bolonia-jefe-anjou",
    "fuente": {
     "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
     "url": "https://archive.org/details/treatiseonherald02wooduoft",
-    "localizador": "pp. 416 y 502"
+    "localizador": "pp. 538–539"
    }
   },
   {
@@ -283,6 +315,38 @@
     "titulo": "J. Woodward y G. Burnett, A Treatise on Heraldry, British and Foreign, II",
     "url": "https://archive.org/details/treatiseonherald02wooduoft",
     "localizador": "pp. 498–499"
+   }
+  },
+  {
+   "periodo": "Siglo XIV",
+   "period": "14th century",
+   "titulo": "Príncipes de Tarento",
+   "title": "Princes of Taranto",
+   "blason": "De azur, sembrado de flores de lis de oro, un lambel de gules y una banda de plata.",
+   "blazon": "Azure semé-de-lis or, a label gules and a bend argent.",
+   "texto": "Felipe I de Tarento, hijo de Carlos II de Nápoles, inició otra rama y añadió una banda de plata. Su hijo Roberto de Tarento unió estas armas con las del Imperio latino de Constantinopla.",
+   "text": "Philip I of Taranto, son of Charles II of Naples, began another branch and added a silver bend. His son Robert of Taranto joined these arms with those of the Latin Empire of Constantinople.",
+   "escudo": "Anjou-Tarento",
+   "fuente": {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Sicily (reyes de Sicilia y Nápoles)",
+    "url": "https://fmg.ac/Projects/MedLands/SICILY.htm",
+    "localizador": "Philippe, principe di Taranto"
+   }
+  },
+  {
+   "periodo": "Siglo XIV",
+   "period": "14th century",
+   "titulo": "Duques de Durazzo",
+   "title": "Dukes of Durazzo",
+   "blason": "De azur, sembrado de flores de lis de oro, lambel de gules y bordura componada de plata y gules.",
+   "blazon": "Azure semé-de-lis or, a label gules and a border compony argent and gules.",
+   "texto": "Los descendientes de Juan de Durazzo añadieron una bordura roja y blanca. Carlos III de Nápoles, de esta rama, tomó el reino en 1381 y sumó después Jerusalén y Hungría a su escudo.",
+   "text": "The descendants of John of Durazzo added a red and white border. Charles III of Naples, of this branch, took the kingdom in 1381 and later added Jerusalem and Hungary to his shield.",
+   "escudo": "Anjou-Durazzo",
+   "fuente": {
+    "titulo": "Hubert de Vries, Naples, Part 1",
+    "url": "http://www.hubert-herald.nl/ItalSicNaples.htm",
+    "localizador": "Charles III of Durazzo"
    }
   }
  ],

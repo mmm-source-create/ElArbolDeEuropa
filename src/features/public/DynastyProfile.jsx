@@ -64,7 +64,7 @@ function Branches({ficha, parts, en, onPeople}) {
   </section>;
 }
 
-// Each branch keeps its colour in every year.
+// Each branch keeps its colour in every year. The animated maps have colours of their own, so their lists carry none.
 const branchColor = i => `var(--branch-${i % 10 + 1})`;
 
 // What the house did not govern in full: hidden until the reader asks for it.
@@ -105,22 +105,33 @@ function DynastyMap({ficha, year, en}) {
   </figure>;
 }
 
+// All the years in one line, like the scale of a player. On a narrow screen the line scrolls and keeps the chosen year in sight.
+function YearScale({years, year, max, onYear, en}) {
+  const scale = useRef(null);
+  useEffect(() => {
+    const line = scale.current, chosen = line?.querySelector('[aria-pressed="true"]');
+    if (chosen && line.scrollWidth > line.clientWidth) line.scrollTo({left: chosen.offsetLeft - (line.clientWidth - chosen.offsetWidth) / 2, behavior: 'smooth'});
+  }, [year]);
+  return <div ref={scale} className="house-years" role="group" aria-label={en ? 'Year' : 'Año'}>{years.map(anio => <button key={anio} type="button" aria-pressed={anio === year} title={anio === max ? (en ? 'Largest extent' : 'Mayor extensión') : undefined} onClick={() => onYear(anio)}>{anio}</button>)}</div>;
+}
+
 function Lands({ficha, house, name, en}) {
   const animated = HOUSE_MAPS[house];
   const [year, setYear] = useState(animated?.start ?? ficha.mapa.anios[0]);
   const years = useMemo(() => ficha.cortes.map(cut => cut.anio), [ficha]);
   const branches = new Map(ficha.ramas.map((r, i) => [r.id, {nombre: r.nombre, color: branchColor(i)}]));
+  const scale = <YearScale years={years} year={year} max={ficha.mapa.maximo} onYear={setYear} en={en}/>;
   return <section id={en ? 'lands' : 'tierras'} className="public-section">
     <SectionHeading eyebrow={en ? 'The same house in different years' : 'La misma casa en distintos años'}>{en ? 'Map and lands over time' : 'Mapa y tierras a lo largo del tiempo'}</SectionHeading>
-    <div className="house-years" role="group" aria-label={en ? 'Year' : 'Año'}>{ficha.cortes.map(({anio}) => <button key={anio} type="button" aria-pressed={anio === year} onClick={() => setYear(anio)}>{anio}</button>)}</div>
-    <p className="house-largest">{en ? 'Largest extent at one time: ' : 'Mayor extensión simultánea: '}<button type="button" onClick={() => setYear(ficha.mapa.maximo)}>{ficha.mapa.maximo}</button></p>
+    {!animated && scale}
     <div className={animated ? undefined : 'house-lands-grid'}>
-    {animated ? <AnimatedHouseMap map={animated} name={name} year={year} years={years} onYear={setYear} en={en}/> : ficha.mapa.anios.includes(year) ? <DynastyMap ficha={ficha} year={year} en={en}/> : <p className="public-muted house-no-map">{en ? 'The map covers the years 1200 to 1815.' : 'El mapa cubre los años 1200 a 1815.'}</p>}
+    {animated ? <AnimatedHouseMap map={animated} name={name} year={year} years={years} onYear={setYear} en={en}>{scale}</AnimatedHouseMap> : ficha.mapa.anios.includes(year) ? <DynastyMap ficha={ficha} year={year} en={en}/> : <p className="public-muted house-no-map">{en ? 'The map covers the years 1200 to 1815.' : 'El mapa cubre los años 1200 a 1815.'}</p>}
     {ficha.cortes.map(cut => <div key={cut.anio} className={`house-lands${animated ? ' is-wide' : ''}`} hidden={cut.anio !== year}>
-      {cut.ramas.map(branch => <div key={branch.rama} className="house-lands-branch"><h3><i style={{background: branches.get(branch.rama).color}} aria-hidden="true"/>{branches.get(branch.rama).nombre}</h3>
+      {cut.ramas.map(branch => <div key={branch.rama} className="house-lands-branch"><h3>{!animated && <i style={{background: branches.get(branch.rama).color}} aria-hidden="true"/>}{branches.get(branch.rama).nombre}</h3>
         <dl>{branch.gobernantes.map(g => <div key={g.persona.id}><dt><PersonLink persona={g.persona}/></dt><dd>{g.territorios.map((t, i) => <span key={t.key || t}>{i > 0 && ', '}{en ? <EntityLink kind="territorio" name={t.key} label={t.name}/> : <a href={`/es/territorio/${slugPublico(t)}`}>{t}</a>}</span>)}</dd></div>)}</dl></div>)}
     </div>)}
     </div>
+    <p className="house-largest">{en ? 'Largest extent at one time: ' : 'Mayor extensión simultánea: '}<button type="button" onClick={() => setYear(ficha.mapa.maximo)}>{ficha.mapa.maximo}</button></p>
     <p className="public-muted house-note">{en ? 'Lands governed by each person according to the Atlas. Regencies, delegated governments and disputed or empty titles are left out.' : 'Tierras que gobernaba cada persona según el Atlas. No se cuentan las regencias, los gobiernos delegados ni los títulos disputados o sin poder.'}{!animated && (en ? ' The map joins the areas of each branch and does not draw exact borders; lands without a documented area appear only in the list.' : ' El mapa reúne las zonas de cada rama y no traza fronteras exactas; las tierras sin zona documentada aparecen solo en la lista.')}{animated && (en ? ' The animated map also paints lands held by other titles, so it can show more than the list.' : ' El mapa animado pinta también tierras tenidas por otros títulos, así que puede mostrar más que la lista.')}</p>
   </section>;
 }
