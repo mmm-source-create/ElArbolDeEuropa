@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="-240 -255 480 480" role="img" aria-labelledby="nombre descripcion" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <title id="nombre">Crowny · Original</title>
-  <desc id="descripcion">La postura inclinada del diseño original, con los brazos caídos y la mirada de lado.</desc>
-  <g id="piernas"><path d="M-57.5 19 C-59 42 -56.5 68 -58.7 93.8 C-80 95.1 -103 92.4 -120.7 94.2 M65.3 60 C65 90 68.5 118 62.4 138.9 C43 140 18 133 4.4 132" stroke="#7A2E2E" stroke-width="18.5" fill="none"/></g>
-  <g id="brazos"><path d="M-96.94 -58.37 C-129 -40 -163 -7 -180 33.2 M111.88 16.98 C121 43 136 100 132 118" stroke="#7A2E2E" stroke-width="18" fill="none"/></g>
-  <g id="corona" transform="translate(0 0) rotate(19.842)"><path d="M-142.23 -98.36 C-78 -79.2 -13.6 -118.5 0.43 -183.23 C14.3 -118.5 78.9 -79.2 142.9 -98.34 Q117.3 -55.9 116.53 .05 C54.6 -54.2 -54.15 -54.2 -116.47 .14 Q-116.5 -55.8 -142.23 -98.36Z" fill="#7A2E2E"/><path d="M-116.47 .14 L116.53 .05 116.94 42.42 -116.5 42.47Z" fill="#7A2E2E"/>
-<g id="expresion"><circle cx="-61.94" cy="-64.4" r="14" fill="#FFEFD0"/><circle cx="3.05" cy="-74.03" r="14" fill="#FFEFD0"/></g></g>
-</svg>
