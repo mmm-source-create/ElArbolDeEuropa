@@ -5,6 +5,7 @@ titulo: Acontecimientos como salas de un museo, portada y fichas más claras
 
 ## Español
 
+- **Cabecera:** la luna y el sol cambian el tema. EN o ES abre el otro idioma. La opción de seguir el tema del navegador sigue en Configuración.
 - **Acontecimientos:** cada página se abre con su obra enmarcada sobre una pared burdeos, su cartela y el relato al lado. El índice enseña las 90 obras, con buscador, tipos y salto por siglos.
 - **Mapa del Atlas:** se abre encuadrado en los territorios de la persona elegida.
 - **Atlas en el móvil:** los controles del año caben enteros y la barra de la ficha aparece al abrir.
@@ -15,6 +16,7 @@ titulo: Acontecimientos como salas de un museo, portada y fichas más claras
 
 ## English
 
+- **Header:** the moon and sun switch themes. EN or ES opens the other language. You can still follow your browser theme in Settings.
 - **Events:** each page opens with its artwork framed on a wine-coloured wall, its label and the account beside it. The index shows all 90 works, with search, kinds and a jump to each century.
 - **Atlas map:** it opens on the lands of the selected person.
 - **Atlas on phones:** the year controls fit whole and the profile bar shows from the start.

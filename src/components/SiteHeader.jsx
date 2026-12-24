@@ -49,16 +49,12 @@ export default function SiteHeader({
   // 8.3.4: the logo has a text alternative (Bing reads an empty alt as missing); it stays aria-hidden beside the visible name.
   const brandAlt = locale === "en" ? `${SITE_NAME_EN} logo` : `Logotipo de ${SITE_NAME}`;
   const links = (locale === "en" ? [["atlas", "Atlas", "/en?atlas=1&continuar=1"], ["personas", "People", "/en/people"], ["dinastias", "Dynasties", "/en/dynasties"], ["territorios", "Territories", "/en/territories"], ["acontecimientos", "Events", "/en/events"], ["historias", "Stories", "/en/stories"], ["desafio", "Challenge", "/en/challenge"]] : [["atlas", "Atlas", "/es?atlas=1&continuar=1"], ["personas", "Personas", "/es/personas"], ["dinastias", "Dinastías", "/es/dinastias"], ["territorios", "Territorios", "/es/territorios"], ["acontecimientos", "Acontecimientos", "/es/eventos"], ["historias", "Historias", "/es/historias"], ["desafio", "Desafío", "/es/desafio"]]).filter(([key]) => CHALLENGE_PUBLIC || key !== "desafio");
-  // One control on every page: the atlas switches language in place, the public
-  // pages link to the equivalent page (or the other edition's home).
-  const languageOption = (code) => {
-    const label = code.toUpperCase();
-    if (locale === code) return <span key={code} className="site-language-option active" aria-current="page">{label}</span>;
-    if (onLanguageChange) return <button key={code} type="button" className="site-language-option" onClick={() => onLanguageChange(code)}>{label}</button>;
-    const title = code === "en" ? (equivalent ? "Leer esta página en inglés" : "Sin traducción de esta página; abrir portada inglesa") : (equivalent ? "Read this page in Spanish" : "Open the Spanish home page");
-    return <a key={code} className="site-language-option" href={equivalent ? equivalent+fragment : `/${code}/`} hrefLang={code} lang={code} title={title}>{label}</a>;
-  };
-  const languageControl = <div className="site-language" role="group" aria-label="Idioma / Language">{["es", "en"].map(languageOption)}</div>;
+  const target = locale === 'en' ? 'es' : 'en';
+  const label = target.toUpperCase();
+  const action = target === 'en'
+    ? (onLanguageChange || equivalent ? 'Ver en inglés' : 'Abrir la portada en inglés')
+    : (onLanguageChange || equivalent ? 'View in Spanish' : 'Open the Spanish home page');
+  const languageProps = {className: 'site-language-option', 'aria-label': label + ' · ' + action, title: action};
 
   return (
     <header className="site-header">
@@ -75,8 +71,15 @@ export default function SiteHeader({
         {links.map(([id, label, href]) => <a key={id} href={href} aria-current={active === id ? "page" : undefined} onClick={isAtlas && id === "atlas" ? event => event.preventDefault() : undefined}>{label}</a>)}
       </nav>
 
-      {languageControl}
-      <SettingsPanel locale={locale} prerendered={prerendered}/>
+      <div className="site-tools">
+        <SettingsPanel locale={locale} prerendered={prerendered}>
+          <span className="site-language">
+            {onLanguageChange
+              ? <button {...languageProps} type="button" onClick={() => onLanguageChange(target)}>{label}</button>
+              : <a {...languageProps} href={equivalent ? equivalent + fragment : '/' + target + '/'} hrefLang={target}>{label}</a>}
+          </span>
+        </SettingsPanel>
+      </div>
       {isAtlas && !noticeDismissed && <aside className="site-screen-notice" aria-label={locale === "en" ? "Viewing recommendation" : "Recomendación de visualización"}>
         <details><summary>{locale === 'en' ? 'About the mobile view' : 'Sobre la vista móvil'}</summary><p>{locale === "en" ? "For a more comfortable view of the tree, map and timeline, we recommend using a larger screen." : "Para explorar el árbol, el mapa y la cronología con más comodidad, recomendamos usar una pantalla grande."}</p></details>
         <button type="button" onClick={dismissNotice} aria-label={locale === "en" ? "Dismiss recommendation" : "Cerrar aviso"}><span aria-hidden="true">×</span></button>
