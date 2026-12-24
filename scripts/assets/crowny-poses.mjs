@@ -4,7 +4,7 @@
 import {readFileSync, writeFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 
-export const USED = {duda: '03-duda', perdido: '04-perdido', lupa: '05-lupa', carrera: '10-carrera', gracias: '12-gracias'};
+export const USED = {duda: '03-duda', perdido: '04-perdido', lupa: '05-lupa', genealogia: '07-genealogia', carrera: '10-carrera', gracias: '12-gracias'};
 const base = new URL('../../src/components/crowny/', import.meta.url);
 
 export function poseMarkup(name) {

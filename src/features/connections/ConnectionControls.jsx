@@ -4,7 +4,9 @@ import {rutasEntre,tipoRelacionEntre} from '../../domain/genealogy/relationshipG
 import {normalizarBusquedaPublica} from '../../domain/people/personLabels.js';
 import {CONNECTION_LIMIT,connectionUrl} from './connectionTree.js';
 import Crowny from '../../components/crowny/Crowny.jsx';
+import CrownyTip from '../../components/crowny/CrownyTip.jsx';
 import duda from '../../components/crowny/poses/duda.js';
+import genealogia from '../../components/crowny/poses/genealogia.js';
 import './connections.css';
 import {englishLabel} from '../english/v6/englishRuntime.js';
 export default function ConnectionControls({people,graph,ids,onChange,criterion,onCriterion,result,onSelect,locale='es'}) {
@@ -26,6 +28,7 @@ export default function ConnectionControls({people,graph,ids,onChange,criterion,
    <label>{tr('Vínculos','Links')} <select value={criterion} onChange={e=>onCriterion(e.target.value)}><option value="matrimonio">{tr('Parentesco y matrimonios','Kinship and marriages')}</option><option value="sangre">{tr('Solo parentesco','Kinship only')}</option></select></label>
    <button className="clear-btn" type="button" onClick={()=>{onChange([]);setQuery('');}}>{tr('Reiniciar','Reset')}</button>
   </div>
+  {ids.length<2&&<CrownyTip id="conectar" pose={genealogia} locale={locale} title={tr('Cómo conectar a dos personas','How to connect two people')}>{tr('Busca a la primera y después a la segunda: el árbol mostrará el camino más corto entre ellas. En «Vínculos» decides si cuentan también los matrimonios.','Find the first person, then the second: the tree will show the shortest path between them. Under “Links” you decide whether marriages count too.')}</CrownyTip>}
   <div className="connection-selection">{ids.map(id=><span key={id} className="connection-chip"><button type="button" onClick={()=>onSelect?.(id)}>{byId[id]?.nombre||id}</button><button type="button" aria-label={`${tr('Quitar','Remove')} ${byId[id]?.nombre||id}`} onClick={()=>onChange(ids.filter(x=>x!==id))}><X size={12}/></button></span>)}</div>
   <div className="connection-search"><label>{tr('Buscar persona para conectar','Find a person to connect')}<input type="search" value={query} disabled={ids.length>=CONNECTION_LIMIT} onChange={e=>setQuery(e.target.value)} placeholder={tr('Nombre o nombre alternativo…','Name or alternative name…')}/></label>
    {!!query.trim()&&ids.length<CONNECTION_LIMIT&&<ul aria-label={tr('Resultados para conectar','Connection results')}>{matches.map(p=><li key={p.id}><button type="button" onClick={()=>add(p.id)}>{p.nombre}<small>{en?englishLabel(p.dinastia):p.dinastia}</small></button></li>)}{!matches.length&&<li>{tr('No hay coincidencias disponibles.','No available matches.')}</li>}</ul>}
