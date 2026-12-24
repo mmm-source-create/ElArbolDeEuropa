@@ -417,3 +417,41 @@ html[data-eade-theme="dark"] .public-site .public-reigns-window > div { backgrou
 .source-list-controls button { color:var(--eade-wine); border-color:var(--eade-border-strong); }
 .source-list-controls button:hover { border-color:currentColor; }
 @media (prefers-reduced-motion:no-preference) { .source-list { scroll-behavior:smooth; } }
+
+/* 14.2.0 · A person's profile: same column as the trail above it, an index of sections, and the
+   key details and the family beside a long biography instead of under it. */
+:root .public-person-page > article { max-width: none; }
+:root .public-person-hero { padding: 14px 0 34px; grid-template-columns: minmax(0,1fr) 240px; gap: 24px 56px; border-bottom: 0; }
+:root .public-person-hero-copy h1 { margin: 0 0 12px; }
+:root .public-person-hero-copy > p { font-size: var(--fs-lg, 16px); line-height: 1.65; }
+.public-person-nav { border-block: 1px solid var(--eade-border); }
+.public-person-page [id] { scroll-margin-top: 84px; }
+.public-person-body > .public-long-bio { max-width: 74ch; margin: 34px 0 0; }
+.public-person-body .public-long-bio > h2 { margin-top: 0; }
+.public-long-bio p:not(.public-long-bio-refs) { color: var(--eade-ink); font-size: 17px; line-height: 1.7; }
+.public-relation-row { display: block; padding: 12px 0; }
+.public-relation-row > h3 { margin: 0 0 6px; color: var(--eade-muted); font: 650 var(--fs-sm, 13px)/1.3 var(--eade-sans); }
+.public-relation-row > h3 small { font-weight: 500; }
+.public-relation-row ul { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 2px 12px; }
+.public-relation-row li { display: flex; flex-wrap: nowrap; min-width: 0; }
+.public-site .public-relation-row li > a { flex: 1; min-width: 0; display: flex; align-items: center; gap: 11px; padding: 5px 6px; margin-left: -6px; border-radius: var(--r-md, 10px); background: none; color: var(--eade-ink); text-decoration: none; transition: background .18s, color .18s; }
+.public-site .public-relation-row li > a:hover { background: color-mix(in srgb, var(--eade-wine) 8%, transparent); color: var(--eade-wine); }
+.public-relation-row li > a > span:last-child { min-width: 0; display: grid; gap: 2px; }
+.public-relation-row li strong { font: 600 var(--fs-lg, 16px)/1.2 var(--eade-serif); }
+.public-relation-row li small { color: var(--eade-muted); font: 500 var(--fs-xs, 12px)/1.2 var(--eade-sans); }
+.public-relation-face { flex: none; width: 40px; height: 40px; overflow: hidden; display: grid; place-items: center; border-radius: 50%; background: var(--eade-border); color: var(--eade-muted); }
+.public-relation-face img { width: 100%; height: 100%; object-fit: cover; }
+.public-relation-row summary { width: fit-content; min-height: 36px; align-content: center; color: var(--eade-wine); font: 600 var(--fs-sm, 13px)/1.2 var(--eade-sans); cursor: pointer; }
+.public-person-page .public-follow-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 1000px) {
+  .public-person-body.has-side { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 56px; align-items: start; }
+  .public-person-body.has-side > .public-person-columns { grid-template-columns: minmax(0, 1fr); padding-top: 34px; }
+}
+@media (max-width: 650px) {
+  :root .public-person-hero { grid-template-columns: 1fr; padding-bottom: 24px; }
+  .public-person-page .public-follow-grid { grid-template-columns: 1fr; }
+  .public-person-body > .public-person-columns { padding-top: 30px; }
+  /* The portrait keeps its caption beside it, so the biography starts sooner. */
+  .public-person-hero > .public-portrait { max-width: none; width: 100%; margin: 0; display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 16px; align-items: end; }
+}
+.public-sources-more > summary { width: fit-content; min-height: 40px; align-content: center; color: var(--eade-wine); font: 600 var(--fs-sm, 13px)/1.2 var(--eade-sans); cursor: pointer; }

@@ -1,3 +1,5 @@
+@import './controls.css';
+
 :root {
   --eade-paper: #F1EAD9;
   --eade-paper-soft: #FBF7EC;
@@ -15,12 +17,12 @@
   --eade-border-strong: #C7B99F;
   --eade-serif: 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
   --eade-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  /* Escala tipográfica única (V5.19). Nada de interfaz por debajo de 10px. */
-  --fs-2xs: 10px;
-  --fs-xs: 11px;
-  --fs-sm: 12px;
-  --fs-md: 13px;
-  --fs-lg: 15px;
+  /* Escala tipográfica única (V5.19). Desde la 14.2.0, nada por debajo de 12px. */
+  --fs-2xs: 12px;
+  --fs-xs: 12px;
+  --fs-sm: 13px;
+  --fs-md: 14px;
+  --fs-lg: 16px;
   --fs-xl: 18px;
   --fs-2xl: 22px;
   --fs-3xl: 28px;
@@ -68,9 +70,9 @@
 .site-brand-copy strong { font: 600 var(--fs-xl, 18px)/1.05 var(--eade-serif); }
 .site-brand-copy small {
   color: var(--eade-muted);
-  font-size: var(--fs-2xs, 10px);
+  font-size: 11px;
   font-weight: 650;
-  letter-spacing: .3px;
+  letter-spacing: .2px;
   text-transform: uppercase;
   white-space: nowrap;
 }
@@ -254,6 +256,8 @@
 /* Preferencia aplicada antes del primer dibujo de una ficha estática. */
 html[data-eade-screen-notice="dismissed"] .site-screen-notice { display:none; }
 
-/* V5.19 · Escala común en cabecera y pie: ningún texto por debajo de 10px. */
-.site-nav a { font-size: var(--fs-xs); }
+/* V5.19 · Escala común en cabecera y pie: una sola escala. */
+.site-nav a { font-size: var(--fs-sm); }
+/* Six links in one line on a phone: the size follows the width, never under 11px. */
+@media (max-width: 620px) { .site-nav a { padding-inline: 1px; font-size: clamp(11px, 2.85vw, 13px); } }
 .site-footer-group > strong, .site-footer-meta, .site-footer-meta a, .site-footer small { font-size: var(--fs-2xs); }

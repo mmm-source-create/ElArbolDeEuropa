@@ -62,6 +62,7 @@ export default function SiteHeader({
 
   return (
     <header className="site-header">
+      <a className="skip-link" href="#contenido">{locale === "en" ? "Skip to content" : "Saltar al contenido"}</a>
       <a className="site-brand" href={locale === "en" ? "/en" : "/es"} aria-label={locale === "en" ? `${SITE_NAME_EN} — home` : `${SITE_NAME} — inicio`}>
         {isAtlas ? <span className={isAtlas ? 'sk dim atlas-logo-holder' : undefined}><img className="site-brand-logo" src="/brand/logo-28.webp" srcSet="/brand/logo-28.webp 1x, /brand/logo-56.webp 2x, /brand/logo-84.webp 3x" width="28" height="28" alt={brandAlt} aria-hidden="true" /></span> : <img className="site-brand-logo" src="/brand/logo-28.webp" srcSet="/brand/logo-28.webp 1x, /brand/logo-56.webp 2x, /brand/logo-84.webp 3x" width="28" height="28" alt={brandAlt} aria-hidden="true" />}
         <span className="site-brand-copy">
@@ -80,6 +81,7 @@ export default function SiteHeader({
         <details><summary>{locale === 'en' ? 'About the mobile view' : 'Sobre la vista móvil'}</summary><p>{locale === "en" ? "For a more comfortable view of the tree, map and timeline, we recommend using a larger screen." : "Para explorar el árbol, el mapa y la cronología con más comodidad, recomendamos usar una pantalla grande."}</p></details>
         <button type="button" onClick={dismissNotice} aria-label={locale === "en" ? "Dismiss recommendation" : "Cerrar aviso"}><span aria-hidden="true">×</span></button>
       </aside>}
+      <span id="contenido" className="skip-target" tabIndex={-1}/>
     </header>
   );
 }

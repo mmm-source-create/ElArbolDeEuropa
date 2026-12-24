@@ -1437,8 +1437,8 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
   const miniScaleY = canvasSize.h ? miniH / canvasSize.h : 1;
   const onMinimapClick = (e) => {
     const rect = e.currentTarget.getBoundingClientRect();
-    const relX = (e.clientX - rect.left) / miniScaleX;
-    const relY = (e.clientY - rect.top) / miniScaleY;
+    const relX = (e.clientX - rect.left) / rect.width * canvasSize.w;
+    const relY = (e.clientY - rect.top) / rect.height * canvasSize.h;
     const scrollEl = scrollRef.current;
     if (!scrollEl) return;
     scrollEl.scrollTo({ left: relX * zoom - scrollEl.clientWidth / 2, top: relY * zoom - scrollEl.clientHeight / 2, behavior: "smooth" });

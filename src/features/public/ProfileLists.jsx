@@ -12,13 +12,19 @@ export function sourceParts(title='') {
 }
 
 // V10 · Each address appears once, whatever the number of claims or sections that cite it.
+const SOURCES_SHOWN=8;
 export function SourcesCard({fuentes:given,id,eyebrow,title,note,linkHref,linkLabel,children}) {
   const fuentes=uniqueSources(given);
   if(!fuentes.length&&!children)return null;
+  // 14.2.0 · A long bibliography opens on request; every link stays in the HTML.
+  const long=fuentes.length>SOURCES_SHOWN+2;
+  const first=long?fuentes.slice(0,SOURCES_SHOWN):fuentes, rest=long?fuentes.slice(SOURCES_SHOWN):[];
+  const item=(f,i)=>{const {publisher,work}=sourceParts(f.titulo);return <li key={f.url||i}><a className="public-source-link" href={f.url} target="_blank" rel="noreferrer">{publisher&&<small>{publisher}</small>}<span>{work}</span><ExternalLink size={13} aria-hidden="true"/></a></li>;};
   return <section id={id} className="public-content-card public-sources-card">
     <span>{eyebrow}</span>
     <h2>{title} <small>{fuentes.length}</small></h2>
-    <ol className="public-sources-list">{fuentes.map((f,i)=>{const {publisher,work}=sourceParts(f.titulo);return <li key={f.url||i}><a className="public-source-link" href={f.url} target="_blank" rel="noreferrer">{publisher&&<small>{publisher}</small>}<span>{work}</span><ExternalLink size={13} aria-hidden="true"/></a></li>;})}</ol>
+    <ol className="public-sources-list">{first.map(item)}</ol>
+    {!!rest.length&&<details className="public-sources-more"><summary>{linkHref?.startsWith('/en')?`Show ${rest.length} more sources`:`Ver ${rest.length} fuentes más`}</summary><ol className="public-sources-list" start={first.length+1} style={{counterReset:`src ${first.length}`}}>{rest.map(item)}</ol></details>}
     <p className="public-muted">{note} <a href={linkHref}>{linkLabel}</a>.</p>
     {children}
   </section>;

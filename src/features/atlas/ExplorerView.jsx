@@ -36,6 +36,7 @@ import "../../ui/SegmentedControl.jsx";
 import "./atlas-interactions.css";
 import "./atlas-refinements.css";
 import "./atlas-mobile.css";
+import "./atlas-workspace.css";
 import AtlasToolbar from './view/AtlasToolbar.jsx';
 import AtlasTopbar from './view/AtlasTopbar.jsx';
 import FocusBar from './view/FocusBar.jsx';

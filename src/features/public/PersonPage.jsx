@@ -17,7 +17,7 @@ import {formatClaimDate} from '../../evidence/claimFormat.js';
 import {authorityLinks, reviewDate} from './authorityLinks.js';
 import React, {useState, useEffect} from 'react';
 import {SourcesCard, ReignsCarousel, REIGNS_CAROUSEL_FROM} from './ProfileLists.jsx';
-import {Shield, ExternalLink, Users, ArrowRight, ArrowLeft, GitBranch} from 'lucide-react';
+import {Crown, Shield, ExternalLink, Users, ArrowRight} from 'lucide-react';
 import {usePublicMeta, PublicLayout, Breadcrumbs, PersonaMiniCard, rutaEntidad, personaDates, BUILD_VERSION} from './publicShared.jsx';
 import {etiquetaClaseGobierno} from '../../domain/people/personLabels.js';
 import ReadingSkeleton from '../stories/ReadingSkeleton.jsx';
@@ -43,9 +43,20 @@ function Portrait({ persona, locale = 'es' }) {
   );
 }
 
+const RELATIONS_SHOWN = 6;
 function RelationList({ label, items, locale = 'es', claims = [], field }) {
   if (!items?.length) return null;
-  return <div className="public-relation-row"><strong>{label}</strong><div>{items.map((p) => { const path = p.path || (locale === 'en' && translatedEquivalent(rutaEntidad('persona', p.slug), 'en')) || rutaEntidad('persona', p.slug); const claim=claims.find(c=>c.value===p.id && (field==='parents' ? ['Padre','Madre'].includes(c.field) : field==='partners' ? c.field==='Matrimonio o vínculo conyugal' : false)); return <span key={p.id} className="public-relation-evidence"><a href={path}>{p.nombre}{locale === 'en' && path.startsWith('/es/') ? ' · ES' : ''}</a>{claim&&<EvidenceMark claim={claim} locale={locale}/>}</span>; })}</div></div>;
+  const row = p => {
+    const path = p.path || (locale === 'en' && translatedEquivalent(rutaEntidad('persona', p.slug), 'en')) || rutaEntidad('persona', p.slug);
+    const claim = claims.find(c=>c.value===p.id && (field==='parents' ? ['Padre','Madre'].includes(c.field) : field==='partners' ? c.field==='Matrimonio o vínculo conyugal' : false));
+    return <li key={p.id} className="public-relation-evidence"><a href={path}>
+      <span className="public-relation-face" aria-hidden="true">{p.thumb ? <img src={p.thumb.src} srcSet={p.thumb.srcSet} sizes="40px" width="40" height="40" alt="" loading="lazy" decoding="async" style={{objectPosition:p.thumb.position}}/> : <Crown size={16}/>}</span>
+      <span><strong>{p.nombre}{locale === 'en' && path.startsWith('/es/') ? ' · ES' : ''}</strong>{(Number.isFinite(p.nac) || Number.isFinite(p.muer)) && <small>{personaDates(p, locale)}</small>}</span>
+    </a>{claim&&<EvidenceMark claim={claim} locale={locale}/>}</li>;
+  };
+  const rest = items.slice(RELATIONS_SHOWN);
+  return <div className="public-relation-row"><h3>{label}{items.length>1&&<small> {items.length}</small>}</h3><ul>{items.slice(0, RELATIONS_SHOWN).map(row)}</ul>
+    {!!rest.length && <details><summary>{locale === 'en' ? `Show ${rest.length} more` : `Ver ${rest.length} más`}</summary><ul>{rest.map(row)}</ul></details>}</div>;
 }
 
 export function PersonPage({ slug, legacyId, onExplore, initialData = null }) {
@@ -100,26 +111,30 @@ export function PersonContent({ persona, locale = 'es', path, onExplore, mapSlot
   const biography=persona.biografiaExtensa?.length?persona.biografiaExtensa:[{titulo:label('Trayectoria','Life and career'),texto:(en?persona.biografia||persona.summary:persona.biografia||persona.resumen)||label('La documentación biográfica disponible es limitada.','The available biographical record is limited.')}];
   const biographyParts=linkedParts(biography.map(part=>part.texto),persona.enlacesBio);
   const claims=profileClaims(persona);
+  const longBiography=biography.length>2;
+  const sections=[['biografia',label('Biografía','Biography')],['datos',label('Datos','Key details')],['familia',label('Familia','Family')],['fuentes',label('Fuentes','Sources')],persona.eventos?.length&&['acontecimientos',label('Acontecimientos','Events')],persona.historias?.length&&['historias',label('Historias','Stories')]].filter(Boolean);
   const fact=field=>claims.find(claim=>claim.field===field);
   return <main className="public-main public-person-page">
     <Breadcrumbs locale={locale} items={[{label:label('Inicio','Home'),href:en?'/en':'/es'},{label:label('Personas','People'),href:peoplePath},{label:persona.nombre}]}/>
     <article>
       <header className="public-person-hero">
         <div className="public-person-hero-copy">
-          <span>{label('El Árbol de Europa · Persona','The Tree of Europe · Person')}</span>
           <h1>{persona.nombre}</h1>
           {(!en || persona.translationComplete) && displayedNickname(persona) && <div className="public-person-nickname">«{displayedNickname(persona)}»</div>}
           <p>{en ? persona.summary||persona.resumen||'' : persona.resumen||persona.biografia||''}</p>
           <div className="public-person-badges"><span>{personaDates(persona,locale)}</span>{(en?persona.role:persona.titulo)&&<span>{en?persona.role:persona.titulo}</span>}{isNamedDynasty(persona.dinastia)&&<a href={profileEntityPath('dinastia',persona.dinastia,locale)}>{profileLabel(persona,persona.dinastia)}{en&&profileEntityPath('dinastia',persona.dinastia,locale).startsWith('/es/')?' · ES':''}</a>}</div>
-          <div className="public-person-actions"><a className="public-primary" href={atlasPath} onClick={onExplore?e=>{e.preventDefault();onExplore();}:undefined}>{label('Abrir en el atlas interactivo','Explore this family in the Atlas')}<ArrowRight size={15}/></a><a className="public-secondary" href={peoplePath}><ArrowLeft size={14}/>{label('Volver a personas','Back to people')}</a>{gnonaiProfileUrl(persona.id)&&<a className="public-gnonai" href={gnonaiProfileUrl(persona.id)} target="_blank" rel="noopener" title={label('Abre su página en Gnonai, el atlas de ideas','Opens their page in Gnonai, the atlas of ideas')}><GnonaiMark/>{label('Perfil de pensamiento en Gnonai','Thought profile in Gnonai')}<ExternalLink size={14}/></a>}</div>
+          <div className="public-person-actions"><a className="public-primary" href={atlasPath} onClick={onExplore?e=>{e.preventDefault();onExplore();}:undefined}>{label('Abrir en el atlas interactivo','Explore this family in the Atlas')}<ArrowRight size={15}/></a>{gnonaiProfileUrl(persona.id)&&<a className="public-gnonai" href={gnonaiProfileUrl(persona.id)} target="_blank" rel="noopener" title={label('Abre su página en Gnonai, el atlas de ideas','Opens their page in Gnonai, the atlas of ideas')}><GnonaiMark/>{label('Perfil de pensamiento en Gnonai','Thought profile in Gnonai')}<ExternalLink size={14}/></a>}</div>
         </div>
         <Portrait persona={persona} locale={locale}/>
       </header>
+      <SectionIndex sections={sections} en={en}/>
       {mapSlot}
-      <section className="public-long-bio" aria-labelledby="public-long-bio-title"><span>{label('Biografía','Biography')}</span><h2 id="public-long-bio-title">{label('Vida de','Life of')} {persona.nombre}</h2>{biography.map((part,index)=><section key={part.titulo}><h3>{part.titulo}</h3><p><LinkedText parts={biographyParts[index]}/></p>{!!part.fuentes?.length&&<p className="public-long-bio-refs">{label('Referencias:','References:')} {uniqueSources(part.fuentes).map((f,i)=><React.Fragment key={f.url}>{i>0&&' · '}<a href={f.url} target="_blank" rel="noreferrer">{f.titulo}</a></React.Fragment>)}</p>}</section>)}</section>
+      <div className={`public-person-body${longBiography?' has-side':''}`}>
+      <section id="biografia" className="public-long-bio" aria-labelledby="public-long-bio-title"><h2 id="public-long-bio-title">{label('Vida de','Life of')} {persona.nombre}</h2>{biography.map((part,index)=><section key={part.titulo}><h3>{part.titulo}</h3><p><LinkedText parts={biographyParts[index]}/></p>{!!part.fuentes?.length&&<p className="public-long-bio-refs">{label('Referencias:','References:')} {uniqueSources(part.fuentes).map((f,i)=><React.Fragment key={f.url}>{i>0&&' · '}<a href={f.url} target="_blank" rel="noreferrer">{f.titulo}</a></React.Fragment>)}</p>}</section>)}</section>
       <div className="public-person-columns">
-        <section className="public-content-card"><span>{label('Perfil histórico','Historical profile')}</span><h2>{label('Datos principales','Key details')}</h2>{fact('Nacimiento')&&<p><strong>{label('Nacimiento:','Birth:')}</strong> {formatClaimDate(fact('Nacimiento'),locale)} <EvidenceMark claim={fact('Nacimiento')} locale={locale}/><FactSource claim={fact('Nacimiento')} locale={locale}/></p>}{fact('Fallecimiento')&&<p><strong>{label('Fallecimiento:','Death:')}</strong> {formatClaimDate(fact('Fallecimiento'),locale)} <EvidenceMark claim={fact('Fallecimiento')} locale={locale}/><FactSource claim={fact('Fallecimiento')} locale={locale}/></p>}{(en?persona.role:persona.titulo)&&<p><strong>{label('Título:','Role:')}</strong> {en?persona.role:persona.titulo}</p>}{!!persona.aliases?.length&&<p><strong>{label('Otros nombres:','Other recorded names:')}</strong> {persona.aliases.join(' · ')}</p>}{persona.dinastia&&<p><strong>{label('Dinastía:','Dynasty:')}</strong> {isNamedDynasty(persona.dinastia)?<a href={profileEntityPath('dinastia',persona.dinastia,locale)}>{profileLabel(persona,persona.dinastia)}{en&&profileEntityPath('dinastia',persona.dinastia,locale).startsWith('/es/')?' · ES':''}</a>:<span>{en?'No identified house':persona.dinastia}</span>}</p>}{!!territoriosDe(persona).length&&<p><strong>{label('Territorios:','Territories:')}</strong> {territoriosDe(persona).map((r,i)=><React.Fragment key={r}>{i>0&&' · '}<a href={profileEntityPath('territorio',r,locale)}>{profileLabel(persona,r)}{en&&profileEntityPath('territorio',r,locale).startsWith('/es/')?' (ES)':''}</a></React.Fragment>)}</p>}<AuthorityIds persona={persona} locale={locale}/>{(!en||persona.translationComplete)&&<RecordedGovernments persona={persona} claims={claims} locale={locale}/>}</section>
-        <section className="public-content-card"><span>{label('Red familiar','Family network')}</span><h2>{label('Relaciones registradas','Recorded relationships')}</h2><RelationList locale={locale} label={label('Padres','Parents')} items={persona.padres} claims={claims} field="parents"/><RelationList locale={locale} label={label(persona.conyuges?.length>1?'Cónyuges':'Cónyuge','Partners')} items={persona.conyuges} claims={claims} field="partners"/><RelationList locale={locale} label={label('Hijos/as','Children')} items={persona.hijos}/>{!persona.padres?.length&&!persona.conyuges?.length&&!persona.hijos?.length&&<p className="public-muted">{label('No hay relaciones directas cargadas para esta persona.','No direct relationships are recorded for this person.')}</p>}</section>
+        <section id="datos" className="public-content-card"><h2>{label('Datos principales','Key details')}</h2>{fact('Nacimiento')&&<p><strong>{label('Nacimiento:','Birth:')}</strong> {formatClaimDate(fact('Nacimiento'),locale)} <EvidenceMark claim={fact('Nacimiento')} locale={locale}/><FactSource claim={fact('Nacimiento')} locale={locale}/></p>}{fact('Fallecimiento')&&<p><strong>{label('Fallecimiento:','Death:')}</strong> {formatClaimDate(fact('Fallecimiento'),locale)} <EvidenceMark claim={fact('Fallecimiento')} locale={locale}/><FactSource claim={fact('Fallecimiento')} locale={locale}/></p>}{(en?persona.role:persona.titulo)&&<p><strong>{label('Título:','Role:')}</strong> {en?persona.role:persona.titulo}</p>}{!!persona.aliases?.length&&<p><strong>{label('Otros nombres:','Other recorded names:')}</strong> {persona.aliases.join(' · ')}</p>}{persona.dinastia&&<p><strong>{label('Dinastía:','Dynasty:')}</strong> {isNamedDynasty(persona.dinastia)?<a href={profileEntityPath('dinastia',persona.dinastia,locale)}>{profileLabel(persona,persona.dinastia)}{en&&profileEntityPath('dinastia',persona.dinastia,locale).startsWith('/es/')?' · ES':''}</a>:<span>{en?'No identified house':persona.dinastia}</span>}</p>}{!!territoriosDe(persona).length&&<p><strong>{label('Territorios:','Territories:')}</strong> {territoriosDe(persona).map((r,i)=><React.Fragment key={r}>{i>0&&' · '}<a href={profileEntityPath('territorio',r,locale)}>{profileLabel(persona,r)}{en&&profileEntityPath('territorio',r,locale).startsWith('/es/')?' (ES)':''}</a></React.Fragment>)}</p>}<AuthorityIds persona={persona} locale={locale}/>{(!en||persona.translationComplete)&&<RecordedGovernments persona={persona} claims={claims} locale={locale}/>}</section>
+        <section id="familia" className="public-content-card"><h2>{label('Familia','Family')}</h2><RelationList locale={locale} label={label('Padres','Parents')} items={persona.padres} claims={claims} field="parents"/><RelationList locale={locale} label={label(persona.conyuges?.length>1?'Cónyuges':'Cónyuge','Partners')} items={persona.conyuges} claims={claims} field="partners"/><RelationList locale={locale} label={label('Hijos/as','Children')} items={persona.hijos}/>{!persona.padres?.length&&!persona.conyuges?.length&&!persona.hijos?.length&&<p className="public-muted">{label('No hay relaciones directas cargadas para esta persona.','No direct relationships are recorded for this person.')}</p>}</section>
+      </div>
       </div>
       {persona.id==='FED2HOH'&&<section className="public-content-card">
         <h2>{label('Los títulos de Federico II en 1225','Frederick II’s titles in 1225')}</h2>
@@ -135,16 +150,20 @@ export function PersonContent({ persona, locale = 'es', path, onExplore, mapSlot
         <EvidencePanel person={persona} locale={locale} embedded/>
         <ReviewNote persona={persona} locale={locale}/>
       </ProfileSources>
-      {!!persona.eventos?.length&&<section className="public-section public-person-section"><div className="public-section-heading"><div><span>{label('Acontecimientos','Events')}</span><h2>{label('Acontecimientos relacionados','Related events')}</h2></div></div><div className="public-event-list">{persona.eventos.map(item=><a key={item.p} className="public-event-chip" href={item.p}><small>{item.anio}</small>{item.t}<ArrowRight size={13}/></a>)}</div></section>}
-      {!!persona.historias?.length&&<section className="public-section public-person-section"><div className="public-section-heading"><div><span>{label('Historias relacionadas','Related stories')}</span><h2>{label('Aparece en estos recorridos','Follow this person through history')}</h2></div></div><div className="public-story-grid">{persona.historias.map(h=><a key={h.id} className="public-story-card" href={h.path||rutaEntidad('historia',h.slug)}><span>{en&&!h.path?'Story · Spanish original':label('Historia','Story')}</span><h3>{h.titulo}</h3>{h.revisionPendiente&&<strong className="story-review-note">{en?'Needs review':'Pendiente de revisión'}</strong>}<p>{h.subtitulo}</p><b>{label('Comenzar','Start reading')}<ArrowRight size={13}/></b></a>)}</div></section>}
-      <section className="public-section public-person-section"><div className="public-section-heading"><div><span>{label('Seguir explorando','Keep exploring')}</span><h2>{en?`More paths from ${persona.nombre}`:`Más caminos desde ${persona.nombre}`}</h2></div></div><div className="public-follow-grid">
+      {!!persona.eventos?.length&&<section id="acontecimientos" className="public-section public-person-section"><div className="public-section-heading"><div><h2>{label('Acontecimientos relacionados','Related events')}</h2></div></div><div className="public-event-list">{persona.eventos.map(item=><a key={item.p} className="public-event-chip" href={item.p}><small>{item.anio}</small>{item.t}<ArrowRight size={13}/></a>)}</div></section>}
+      {!!persona.historias?.length&&<section id="historias" className="public-section public-person-section"><div className="public-section-heading"><div><h2>{label('Aparece en estos recorridos','Follow this person through history')}</h2></div></div><div className="public-story-grid">{persona.historias.map(h=><a key={h.id} className="public-story-card" href={h.path||rutaEntidad('historia',h.slug)}><span>{en&&!h.path?'Story · Spanish original':label('Historia','Story')}</span><h3>{h.titulo}</h3>{h.revisionPendiente&&<strong className="story-review-note">{en?'Needs review':'Pendiente de revisión'}</strong>}<p>{h.subtitulo}</p><b>{label('Comenzar','Start reading')}<ArrowRight size={13}/></b></a>)}</div></section>}
+      <section className="public-section public-person-section"><div className="public-section-heading"><div><h2>{en?`More paths from ${persona.nombre}`:`Más caminos desde ${persona.nombre}`}</h2></div></div><div className="public-follow-grid">
         {/* 7.5.2 · A column without people is left out instead of showing an empty card. */}
-        {[[GitBranch,label('Familia','Family'),[...(persona.padres||[]),...(persona.conyuges||[]),...(persona.hijos||[])].slice(0,6)],[Shield,label('Misma dinastía','Same dynasty'),persona.relacionadosDinastia||[]],[Users,label('En su época','In their lifetime'),persona.contemporaneos||[]]].filter(([,,people])=>people.length).map(([Icon,title,people])=><div key={title}><h3><Icon size={16}/>{title}</h3>{people.map(p=><PersonaMiniCard key={p.id} persona={p} compact locale={locale}/>)}</div>)}
+        {[[Shield,label('Misma dinastía','Same dynasty'),persona.relacionadosDinastia||[]],[Users,label('En su época','In their lifetime'),persona.contemporaneos||[]]].filter(([,,people])=>people.length).map(([Icon,title,people])=><div key={title}><h3><Icon size={16}/>{title}</h3>{people.map(p=><PersonaMiniCard key={p.id} persona={p} compact locale={locale}/>)}</div>)}
       </div></section>
     </article>
   </main>;
 }
 
+// 14.2.0 · The sections of a long profile, one tap away, as dynasties and territories already have.
+function SectionIndex({sections,en}) {
+  return <nav className="public-person-nav" aria-label={en?'Profile sections':'Secciones de la ficha'}>{sections.map(([id,text])=><a key={id} href={`#${id}`}>{text}</a>)}</nav>;
+}
 // 8.5.1 · The source and passage behind a key date, written out beside it.
 function FactSource({claim,locale='es'}) {
   const source=claim?.sources?.[0];
