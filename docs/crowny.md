@@ -8,11 +8,12 @@ Crowny es la corona del logo con ojos, brazos y piernas. El dibujo es de Manuel;
 | --- | --- |
 | 03 ¿Y ahora? | Búsquedas sin resultados (portada, personas, territorios) y personas sin conexión documentada |
 | 04 Fuera del mapa | Página 404 |
-| 05 Una pista | Índice del laboratorio |
+| 05 Una pista | Índice del laboratorio y ayuda «¿Gobernaba o solo tenía el título?», al abrir en el mapa una región con pretensiones |
+| 07 Genealogía | Ayuda «Cómo conectar a dos personas», en el modo de conexiones |
 | 10 A la carrera | Carga del Atlas, solo pasados tres segundos |
 | 12 Gracias | Agradecimientos |
 
-No aparece en biografías, documentación, bibliografía, historias, acontecimientos ni mapas, ni flota en una esquina.
+No aparece en biografías, documentación, bibliografía, historias, acontecimientos ni sobre los mapas, ni flota en una esquina. Las dos ayudas (`CrownyTip`) se cierran con su botón y no vuelven a salir en ese navegador; las cerradas se guardan en `eade.crownyTips.v1`.
 
 ## Cómo se usa
 
