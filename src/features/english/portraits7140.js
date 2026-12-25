@@ -19,6 +19,7 @@ export const PORTRAITS_7140_EN={
   "obra": "Self-portrait at the easel",
   "autor": "Sofonisba Anguissola",
   "fecha": "1556",
-  "alt": "Self-portrait of Sofonisba Anguissola painting the Virgin and Child"
+  "alt": "Self-portrait of Sofonisba Anguissola painting the Virgin and Child",
+  "institucion": "Łańcut Castle Museum"
  }
 };

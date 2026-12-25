@@ -128,7 +128,7 @@ export const REVIEWED_NEXT_100_PORTRAITS = {
   },
   "SEGIS2JAG": {
     "tipo": "Contemporary portrait",
-    "obra": "Sigismundus Augustus",
+    "obra": "Sigismund Augustus",
     "autor": "Workshop of Lucas Cranach the Younger",
     "fecha": "Sixteenth century",
     "institucion": "Czartoryski Museum / Wikimedia Commons"

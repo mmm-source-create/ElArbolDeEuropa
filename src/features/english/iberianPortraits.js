@@ -1,7 +1,7 @@
 export const IBERIAN_PORTRAITS = {
   "ALF5ARAG": {
     "tipo": "Contemporary portrait",
-    "obra": "Ritratto di Alfonso d’Aragona",
+    "obra": "Portrait of Alfonso of Aragon",
     "autor": "Neapolitan school, possibly after Piero della Francesca",
     "fecha": "c. 1450–1460",
     "institucion": "Musée Jacquemart-André, Paris"

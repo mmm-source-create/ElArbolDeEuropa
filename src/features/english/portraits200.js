@@ -489,7 +489,7 @@ export const PORTRAITS_200_EN = {
   "JAMES1DUKEORMOND": {
     "tipo": "Contemporary portrait",
     "obra": "James Butler in Garter robes",
-    "autor": "Anonymous, a la manera de Peter Lely",
+    "autor": "Anonymous, in the manner of Peter Lely",
     "fecha": "1682",
     "institucion": "National Trust · inv. 1171123",
     "alt": "James Butler in Garter robes"

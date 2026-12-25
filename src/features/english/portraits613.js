@@ -1,55 +1,55 @@
 export const PORTRAITS_613_EN = {
   "COPERNICO": {
     "tipo": "Portrait",
-    "obra": "Nikolaus Kopernikus MOT",
+    "obra": "Portrait of Nicolaus Copernicus",
     "autor": "Unknown artist",
     "fecha": "c. 1580",
     "alt": "Portrait of Nicolás Copérnico"
   },
   "GALILEO": {
     "tipo": "Portrait",
-    "obra": "Portrait of Galileo Galilei label QS:Ltr,\" Galileo Galilei Portresi\" label QS:Lfr,\"Portrait de Galilée \" label QS:Lml,\"ഗലീലിയൊ\" label QS:Lpt,\"Retrato de Galileu",
+    "obra": "Portrait of Galileo Galilei",
     "autor": "Justus Sustermans",
     "fecha": "c. 1640",
     "alt": "Portrait of Galileo Galilei"
   },
   "KEPLER": {
     "tipo": "Portrait",
-    "obra": "JKepler",
+    "obra": "Portrait of Johannes Kepler",
     "autor": "August Köhler",
     "fecha": "1910, copy of a 1610 portrait",
     "alt": "Portrait of Johannes Kepler"
   },
   "NEWTON": {
     "tipo": "Portrait",
-    "obra": "Portrait of Isaac Newton (1642-1727) label QS:Lde,\"Porträt des Isaac Newton (1642-1727)\" label QS:Len,\"Portrait of Isaac Newton (1642-1727)\" label QS:Lfr,\"Portr",
+    "obra": "Portrait of Isaac Newton (1642–1727)",
     "autor": "Godfrey Kneller",
     "fecha": "1689",
     "alt": "Portrait of Isaac Newton"
   },
   "FIBONACCI": {
     "tipo": "Engraving",
-    "obra": "Fibonacci5",
+    "obra": "Leonardo of Pisa, known as Fibonacci",
     "autor": "Unknown artist",
     "fecha": "Before 1905",
     "alt": "Engraving of Leonardo de Pisa"
   },
   "DESCARTES": {
     "tipo": "Portrait",
-    "obra": "Portrait of the French philosopher and mathematician René Descartes (1596-1650) title QS:P1476,en:\"Portrait of the French philosopher and mathematician René Des",
+    "obra": "Portrait of the French philosopher and mathematician René Descartes (1596–1650)",
     "autor": "After Frans Hals",
     "fecha": "1649",
     "alt": "Portrait of René Descartes"
   },
   "PASCAL": {
     "tipo": "Engraving",
-    "obra": "Blaise Pascal. Line engraving after G. Edelinck after F. Quesnel, junior. label QS:Lfr,\"Portrait de Blaise Pascal de longueur de buste en vue de trois quarts ve",
+    "obra": "Blaise Pascal, engraving after F. Quesnel the Younger",
     "autor": "Gérard Edelinck",
     "alt": "Engraving of Blaise Pascal"
   },
   "LEIBNIZ": {
     "tipo": "Portrait",
-    "obra": "German: Bildnis des Philosophen Gottfried Wilhelm Freiherr von Leibniz Portrait of Gottfried Leibniz (1646-1716), German philosopher title QS:P1476,de:\"Bildnis ",
+    "obra": "Portrait of the philosopher Gottfried Wilhelm Leibniz",
     "autor": "Christoph Bernhard Francke",
     "fecha": "1695",
     "alt": "Portrait of Gottfried Wilhelm Leibniz"
@@ -58,19 +58,19 @@ export const PORTRAITS_613_EN = {
     "tipo": "Portrait",
     "obra": "Leonhard Euler (1707-1783)",
     "autor": "Jakob Emanuel Handmann",
-    "fecha": "18 th century",
+    "fecha": "18th century",
     "alt": "Portrait of Leonhard Euler"
   },
   "SPINOZA": {
     "tipo": "Portrait",
-    "obra": "Portrait of Benedictus de Spinoza (1632-1677) label QS:Lfr,\"Portrait de Benedictus de Spinoza (1632-1677)\" label QS:Len,\"Portrait of Benedictus de Spinoza (1632",
+    "obra": "Portrait of Baruch Spinoza (1632–1677)",
     "autor": "Unknown artist",
     "fecha": "1665",
     "alt": "Portrait of Baruch Spinoza"
   },
   "DANTE": {
     "tipo": "Portrait",
-    "obra": "Portrait of Dante label QS:Lit,\"Ritratto di Dante\" label QS:Lfr,\"Portrait de Dante\" label QS:Les,\"Retrato de Dante\" label QS:Len,\"Portrait of Dante\" label QS:Lh",
+    "obra": "Portrait of Dante",
     "autor": "Sandro Botticelli",
     "fecha": "1495",
     "alt": "Portrait of Dante Alighieri"
@@ -79,25 +79,25 @@ export const PORTRAITS_613_EN = {
     "tipo": "Engraving",
     "obra": "Geoffrey Chaucer",
     "autor": "Unknown artist",
-    "fecha": "19 th century",
+    "fecha": "19th century",
     "alt": "Engraving of Geoffrey Chaucer"
   },
   "SHAKESPEARE": {
     "tipo": "Portrait",
-    "obra": "Portrait of William Shakespeare (1564-1646) title QS:P1476,en:\"Portrait of William Shakespeare (1564-1646) \" label QS:Len,\"Portrait of William Shakespeare (1564",
+    "obra": "Portrait of William Shakespeare (1564–1616)",
     "autor": "Attributed to John Taylor",
     "fecha": "1648",
     "alt": "Portrait of William Shakespeare"
   },
   "SORJUANA": {
     "tipo": "Portrait",
-    "obra": "Sor Juana Inés de la Cruz, 1732 - Fray Miguel de Herrera",
+    "obra": "Sor Juana Inés de la Cruz",
     "autor": "Fray Miguel de Herrera",
     "alt": "Portrait of Sor Juana Inés de la Cruz"
   },
   "VOLTAIRE": {
     "tipo": "Portrait",
-    "obra": "French: Portrait de Voltaire (1694-1778) en 1718 Voltaire the age of twenty-four (?) title QS:P1476,fr:\"Portrait de Voltaire (1694-1778) en 1718 \" label QS:Lfr,",
+    "obra": "Portrait of Voltaire (1694–1778) in 1718",
     "autor": "Nicolas de Largillière",
     "fecha": "from 1718 until 1724",
     "alt": "Portrait of Voltaire"
@@ -111,7 +111,7 @@ export const PORTRAITS_613_EN = {
   },
   "MIGUELANGEL": {
     "tipo": "Portrait",
-    "obra": "Michelangelo Buonarroti (1475–1564) title QS:P1476,en:\"Michelangelo Buonarroti (1475–1564) \" label QS:Len,\"Michelangelo Buonarroti (1475–1564) \" label QS:Lit,\"M",
+    "obra": "Michelangelo Buonarroti (1475–1564)",
     "autor": "Attributed to Daniele da Volterra",
     "fecha": "1545",
     "alt": "Portrait of Miguel Ángel Buonarroti"
@@ -120,7 +120,7 @@ export const PORTRAITS_613_EN = {
     "tipo": "Portrait",
     "obra": "Portrait of Jean-Jacques Rousseau (1712–1778)",
     "autor": "Maurice Quentin de La Tour",
-    "fecha": "third quarter of 18 th century",
+    "fecha": "third quarter of 18th century",
     "alt": "Portrait of Jean-Jacques Rousseau"
   },
   "JSBACH": {
@@ -139,20 +139,20 @@ export const PORTRAITS_613_EN = {
   },
   "VIVALDI": {
     "tipo": "Portrait",
-    "obra": "Onbekend - Antonio Vivaldi - Bologna Museo Internationale e biblioteca della musica di bologna 28-04-2012 9-21-050",
+    "obra": "Portrait of Antonio Vivaldi (Museo Internazionale e Biblioteca della Musica, Bologna)",
     "autor": "Unknown artist",
     "alt": "Portrait of Antonio Vivaldi"
   },
   "BEETHOVEN": {
     "tipo": "Portrait",
-    "obra": "German: Portrait Beethovens mit der Partitur zur Missa Solemnis Portrait of Ludwig van Beethoven when composing the Missa Solemnis title QS:P1476,de:\"Portrait B",
+    "obra": "Beethoven with the score of the Missa Solemnis",
     "autor": "Joseph Karl Stieler",
     "fecha": "1820",
     "alt": "Portrait of Ludwig van Beethoven"
   },
   "MOZART": {
     "tipo": "Portrait",
-    "obra": "Portrait of Wolfgang Amadeus Mozart label QS:Lru,\"Портрет Вольфганга Амадея Моцарта\" label QS:Lde,\"Bildnis von Wolfgang Amadeus Mozart\" label QS:Lsv,\"Porträtt a",
+    "obra": "Portrait of Wolfgang Amadeus Mozart",
     "autor": "Barbara Krafft",
     "fecha": "1819",
     "alt": "Portrait of Wolfgang Amadeus Mozart"
@@ -173,97 +173,97 @@ export const PORTRAITS_613_EN = {
   },
   "AZPILCUETA": {
     "tipo": "Engraving",
-    "obra": "Flickr - Yale Law Library - Martín de Azpilcueta (1492^-1586)",
+    "obra": "Martín de Azpilcueta (1492–1586)",
     "autor": "Unknown artist",
     "alt": "Engraving of Martín de Azpilcueta"
   },
   "FSUAREZ": {
     "tipo": "Portrait",
-    "obra": "Retrato-del-padre-francisco-suarez-valladolid-s.-xvii",
+    "obra": "Portrait of Father Francisco Suárez",
     "autor": "Unknown artist",
     "fecha": "1700",
     "alt": "Portrait of Francisco Suárez"
   },
   "JMARIANA": {
     "tipo": "Portrait",
-    "obra": "El padre Juan de Mariana",
+    "obra": "Father Juan de Mariana",
     "autor": "Matías Moreno",
     "fecha": "c. 1878",
     "alt": "Portrait of Juan de Mariana"
   },
   "LMOLINA": {
     "tipo": "Portrait",
-    "obra": "De Justitia et jure opera omnia, tractatibus quinque, tomisque totidem comprehensa Tomus primus [-quintus] ... − Editio novissima. Huic diligenter recognitae ac",
-    "autor": "Autor desconocido",
+    "obra": "Luis de Molina, in De justitia et jure opera omnia",
+    "autor": "Unknown artist",
     "fecha": "17th century",
     "alt": "Portrait of Luis de Molina"
   },
   "FRAYLUISLEON": {
     "tipo": "Portrait",
-    "obra": "Retrato de Fray Luis de León",
+    "obra": "Portrait of Fray Luis de León",
     "autor": "Francisco Pacheco",
     "fecha": "c. 1599",
     "alt": "Portrait of Fray Luis de León"
   },
   "DCOVARRUBIAS": {
     "tipo": "Portrait",
-    "obra": "Portrait of Diego de Covarrubias y Leiva (1512-1577) label QS:Les,\" El arzobispo Diego de Covarrubias \"",
+    "obra": "Portrait of Diego de Covarrubias y Leiva (1512–1577)",
     "autor": "El Greco",
     "fecha": "c. 1600",
     "alt": "Portrait of Diego de Covarrubias"
   },
   "WATTYLER": {
     "tipo": "Drawing",
-    "obra": "William Blake Wat Tyler-bw",
+    "obra": "Wat Tyler",
     "autor": "William Blake",
     "fecha": "1819",
     "alt": "Drawing of Wat Tyler"
   },
   "MUNTZER": {
     "tipo": "Engraving",
-    "obra": "Thomas Muentzer",
+    "obra": "Thomas Müntzer",
     "autor": "Christoph van Sichem",
-    "fecha": "16 th century",
+    "fecha": "16th century",
     "alt": "Engraving of Thomas Müntzer"
   },
   "OLIVERCROMWELL": {
     "tipo": "Portrait",
-    "obra": "Oliver Cromwell (copy after an original of 1656) title QS:P1476,en:\"Oliver Cromwell (copy after an original of 1656) \" label QS:Len,\"Oliver Cromwell (copy after",
+    "obra": "Oliver Cromwell (copy after an original of 1656)",
     "autor": "After Samuel Cooper",
     "fecha": "based on a work of 1656",
     "alt": "Portrait of Oliver Cromwell"
   },
   "ROBESPIERRE": {
     "tipo": "Portrait",
-    "obra": "French: Portrait de Maximilien de Robespierre (1758-1794), homme politique. Portrait of Maximilien Robespierre title QS:P1476,fr:\"Portrait de Maximilien de Robe",
+    "obra": "Portrait of Maximilien de Robespierre (1758–1794), politician",
     "autor": "Unknown artist",
     "fecha": "c. 1790",
     "alt": "Portrait of Maximilien Robespierre"
   },
   "MARAT": {
     "tipo": "Portrait",
-    "obra": "French: Portrait de Jean-Paul Marat (1743-1793), homme politique title QS:P1476,fr:\"Portrait de Jean-Paul Marat (1743-1793), homme politique \" label QS:Lfr,\"Por",
+    "obra": "Portrait of Jean-Paul Marat (1743–1793), politician",
     "autor": "Joseph Boze",
     "fecha": "1793",
     "alt": "Portrait of Jean-Paul Marat"
   },
   "LAFAYETTE": {
     "tipo": "Portrait",
-    "obra": "Marie Joseph Paul Yves Roch Gilbert Motier, Marquis De Lafayette",
+    "obra": "Marie-Joseph Paul Yves Roch Gilbert du Motier, Marquis de Lafayette",
     "autor": "Charles Willson Peale",
     "fecha": "1779–1780",
     "alt": "Portrait of Marqués de La Fayette"
   },
   "NAPOLEON1": {
     "tipo": "Portrait",
-    "obra": "The Emperor Napoleon in His Study at the Tuileries label QS:Len,\"The Emperor Napoleon in His Study at the Tuileries\" label QS:Lar,\"الإمبراطور ناپُليُون في مكتبه",
+    "obra": "The Emperor Napoleon in His Study at the Tuileries",
     "autor": "Jacques-Louis David",
     "fecha": "1812",
     "alt": "Portrait of Napoleón Bonaparte"
   },
   "MARCOPOLO": {
     "tipo": "Mosaic",
-    "obra": "Marco Polo Mosaic from Palazzo Tursi",
+    "obra": "Mosaic of Marco Polo, from the Palazzo Tursi",
     "autor": "Salviati",
     "fecha": "1867",
     "alt": "Mosaic of Marco Polo"
@@ -277,7 +277,7 @@ export const PORTRAITS_613_EN = {
   },
   "MAGALLANES": {
     "tipo": "Portrait",
-    "obra": "Retrato de Fernando de Magallanes",
+    "obra": "Portrait of Ferdinand Magellan",
     "autor": "Unknown artist",
     "fecha": "1848",
     "alt": "Portrait of Fernando de Magallanes"
@@ -291,7 +291,7 @@ export const PORTRAITS_613_EN = {
   },
   "HUMBOLDT": {
     "tipo": "Portrait",
-    "obra": "Alexander von Humboldt label QS:Len,\"Alexander von Humboldt\" label QS:Lde,\"Alexander von Humboldt\"",
+    "obra": "Alexander von Humboldt",
     "autor": "Joseph Karl Stieler",
     "fecha": "1843",
     "alt": "Portrait of Alexander von Humboldt"
@@ -300,26 +300,26 @@ export const PORTRAITS_613_EN = {
     "tipo": "Portrait",
     "obra": "Hernán Cortés",
     "autor": "Unknown artist",
-    "fecha": "18 th century",
+    "fecha": "18th century",
     "alt": "Portrait of Hernán Cortés"
   },
   "FPIZARRO": {
     "tipo": "Portrait",
-    "obra": "French: François Pizarre, conquistador (1475-1541) Francisco Pizarro, conqueror (1475–1541) title QS:P1476,fr:\"François Pizarre, conquistador (1475-1541) \" labe",
+    "obra": "Francisco Pizarro, conquistador (1475–1541)",
     "autor": "Amable-Paul Coutan",
     "fecha": "1834–1835",
     "alt": "Portrait of Francisco Pizarro"
   },
   "NUNEZBALBOA": {
     "tipo": "Portrait",
-    "obra": "Vasco Nuñez de Balboa (1475-1517)",
+    "obra": "Vasco Núñez de Balboa (1475–1517)",
     "autor": "Unknown artist",
-    "fecha": "19 th century",
+    "fecha": "19th century",
     "alt": "Portrait of Vasco Núñez de Balboa"
   },
   "DALMAGRO": {
     "tipo": "Portrait",
-    "obra": "Diego de Almagro label QS:Len,\"Diego de Almagro\"",
+    "obra": "Diego de Almagro",
     "autor": "Domingo Mesa",
     "fecha": "1873",
     "alt": "Portrait of Diego de Almagro"
@@ -333,14 +333,14 @@ export const PORTRAITS_613_EN = {
   },
   "JIMENEZQUESADA": {
     "tipo": "Portrait",
-    "obra": "Gonzalo Jimenez de Quesada",
+    "obra": "Gonzalo Jiménez de Quesada",
     "autor": "Unknown artist",
-    "fecha": "19 th century",
+    "fecha": "19th century",
     "alt": "Portrait of Gonzalo Jiménez de Quesada"
   },
   "SANTOTOMAS": {
     "tipo": "Portrait",
-    "obra": "Saint Thomas Aquinas title QS:P1476,en:\"Saint Thomas Aquinas \" label QS:Len,\"Saint Thomas Aquinas \" label QS:Lde,\"Altar von San Domenico in Ascoli, Polyptychon,",
+    "obra": "Saint Thomas Aquinas",
     "autor": "Carlo Crivelli",
     "fecha": "1476",
     "alt": "Portrait of Thomas Aquinas"
@@ -353,14 +353,14 @@ export const PORTRAITS_613_EN = {
   },
   "DOMINGOSOTO": {
     "tipo": "Sculpture",
-    "obra": "DOMINGO DE SOTO016",
+    "obra": "Sculpture of Domingo de Soto",
     "autor": "Photograph by Vicente Alcober Bosch",
     "fecha": "sculpture in Segovia",
     "alt": "Sculpture of Domingo de Soto"
   },
   "JANHUS": {
     "tipo": "Portrait",
-    "obra": "Jan hus 1",
+    "obra": "Jan Hus",
     "autor": "Unknown artist",
     "alt": "Portrait of Jan Hus"
   }

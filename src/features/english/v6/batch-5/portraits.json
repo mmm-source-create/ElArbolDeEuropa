@@ -10,7 +10,7 @@
   "EUGENIOSABOYA": {
     "tipo": "Historical portrait",
     "alt": "Portrait of Eugene of Savoy",
-    "obra": "El príncipe Eugenio de Savoy",
+    "obra": "Prince Eugene of Savoy",
     "autor": "Godfrey Kneller",
     "fecha": "1712"
   },
@@ -64,7 +64,7 @@
   "MARGTYROL": {
     "tipo": "Historical portrait",
     "alt": "Portrait of Margaret of Tyrol",
-    "obra": "Margarita of Tyrol · inscription “Margareta Henrici … filia”; the Commons file is titled Katharina of Bohemia",
+    "obra": "Margaret of Tyrol · inscription “Margareta Henrici … filia”; the Commons file is titled Katharina of Bohemia",
     "autor": "Antoni Boys (Anton Waiss)",
     "fecha": "16th century",
     "institucion": "Kunsthistorisches Museum, Vienna"
@@ -72,7 +72,7 @@
   "JUAN1ZAPOLYA": {
     "tipo": "Historical portrait",
     "alt": "Portrait of John Zápolya",
-    "obra": "John I Zápolya · xilografía",
+    "obra": "John I Zápolya · woodcut",
     "autor": "Erhard Schön",
     "fecha": "16th century"
   },
@@ -109,10 +109,10 @@
   "PAPA_CELESTINO5": {
     "tipo": "Historical portrait",
     "alt": "Portrait of Celestine V",
-    "obra": "Celestine V con monjes, tabla central de un tríptico",
+    "obra": "Celestine V with monks, central panel of a triptych",
     "autor": "Niccolò di Tommaso",
     "fecha": "s. XIV",
-    "institucion": "Castel Nuovo, Nápoles"
+    "institucion": "Castel Nuovo, Naples"
   },
   "PAPA_NICOLAS5": {
     "tipo": "Historical portrait",
@@ -125,9 +125,9 @@
     "tipo": "Historical portrait",
     "alt": "Portrait of July III",
     "obra": "Julius III",
-    "autor": "Círculo de Girolamo Siciolante da Sermoneta",
+    "autor": "Circle of Girolamo Siciolante da Sermoneta",
     "fecha": "segunda mitad del s. XVI",
-    "institucion": "Rijksmuseum, Ámsterdam"
+    "institucion": "Rijksmuseum, Amsterdam"
   },
   "PAPA_JUAN22": {
     "tipo": "Historical portrait",
@@ -135,7 +135,7 @@
     "obra": "John XXII",
     "autor": "Iluminador anónimo",
     "fecha": "s. XIV",
-    "institucion": "Archivo iconográfico del Palais du Roure, Aviñón"
+    "institucion": "Iconographic archive of the Palais du Roure, Avignon"
   },
   "PAPA_PIO6": {
     "tipo": "Historical portrait",
@@ -143,7 +143,7 @@
     "obra": "Pius VI",
     "autor": "Pompeo Batoni",
     "fecha": "1775",
-    "institucion": "National Gallery of Ireland, Dublín"
+    "institucion": "National Gallery of Ireland, Dublin"
   },
   "PAPA_ALEJANDRO8": {
     "tipo": "Historical portrait",
