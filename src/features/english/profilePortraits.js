@@ -45,6 +45,10 @@ import runtime from '../../generated/englishVocabularyRuntime.json' with {type:'
 // Artwork and licence URLs are inherited unchanged from the original credits.
 export const ENGLISH_PROFILE_PORTRAITS = {
  GUSTAV2ADOLFO:{tipo:'Historical portrait',obra:'Gustav II Adolf, King of Sweden',autor:'Attributed to Jacob Hoefnagel',fecha:'1624'},
+ LEOP1AUS:{obra:'Leopold I of Habsburg'},
+ LEONAUST:{obra:'Portrait of Eleanor of Austria, Archduchess of Austria'},
+ LUISDELFIN1661:{obra:'Louis of France, the Grand Dauphin (1661–1711)'},
+ ISABARAGINF:{obra:'The Infanta Isabella of Trastámara'},
  ...THIRD_100_PORTRAITS,
  ...REVIEWED_NEXT_100_PORTRAITS,
   ...REVIEWED_100_PORTRAITS,
