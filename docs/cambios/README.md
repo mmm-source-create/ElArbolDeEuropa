@@ -55,5 +55,7 @@ El plan de renovación de la interfaz repartía el trabajo en entregas numeradas
 | Cifras y botón de la fecha en la portada (arreglo) | 14.5.1 |
 | V14.6.0, territorios e índices | 14.6.0 |
 | V14.9.0, historias | 14.7.0 |
+| Rediseño de las dinastías | 14.8.0 |
+| Retoques de historias, letra y pulido general | 14.9.0 |
 
 La siguiente entrega sigue desde la última etiqueta publicada, aunque el plan le diera otro número.

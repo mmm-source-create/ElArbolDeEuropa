@@ -28,3 +28,10 @@
 .reading-skeleton .skeleton-person .skeleton-lines span:last-child{height:9px;width:45%}
 .reading-skeleton :is(.skeleton-entity-title,.skeleton-link,.skeleton-avatar){background:var(--skeleton-fill);border-radius:var(--r-sm, 6px)}
 @media(prefers-reduced-motion:reduce){.reading-skeleton :is(.skeleton-entity,.skeleton-person){animation:none;opacity:.68}}
+
+/* 14.9.0 · A story and its library open with a band as tall as their cover. */
+.reading-skeleton .skeleton-story-band{height:420px;margin-bottom:36px;border-radius:var(--r-md)}
+.reading-skeleton .skeleton-story-band.is-page{height:400px;margin:16px 0 0}
+.reading-skeleton .skeleton-story-shelf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;background:transparent}
+.skeleton-story-shelf i{display:block;height:206px;border-radius:var(--r-sm);background:var(--skeleton-fill)}
+@media(max-width:760px){.reading-skeleton .skeleton-story-shelf{grid-template-columns:repeat(2,minmax(0,1fr))}}

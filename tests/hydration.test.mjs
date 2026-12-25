@@ -148,7 +148,7 @@ test('el catálogo inglés recupera el capítulo guardado sin sustituir el HTML 
   assert.equal(actions[0].textContent.trim(),'Go to chapter 4');
   assert.equal(actions[0].getAttribute('href'),'/en/story/a-story/chapter/4');
   assert.equal(new URL(actions[1].href).searchParams.get('paso'),'4');
-  assert.equal(node.querySelector('.story-card-progress').getAttribute('aria-label'),'2 of 6 chapters visited');
+  assert.equal(node.querySelector('.story-card-progress').getAttribute('aria-label'),'0 of 6 chapters finished, 2 opened');
  });} finally {window.localStorage.removeItem(STORY_PROGRESS_KEY);}
 });
 // Opcional: mismo contrato sobre la muestra real, generada después de Vite.
@@ -169,7 +169,7 @@ test('el capítulo conserva el HTML inicial y permite consultar una persona sin 
   await act(async()=>summary.click());
   assert.equal(summary.parentElement.open,true);
   assert.equal(window.location.pathname,page.path);
-  assert.match(node.querySelector('.story-progress').textContent,/1 de 1 capítulos visitados/);
+  assert.match(node.querySelector('.story-progress').textContent,/0 de 1 capítulos terminados/);
   const atlas=new URL(node.querySelector('article .public-primary').href);
   assert.equal(atlas.searchParams.get('regreso'),page.path);
   assert.equal(atlas.searchParams.get('seleccion'),'A');
@@ -182,7 +182,7 @@ test('el capítulo inglés se hidrata y conserva idioma, progreso y regreso equi
  await hydrated(page,node=>{
   assert.equal(document.documentElement.lang,'en');
   assert.equal(node.querySelector('.site-language a').getAttribute('href'),esPath);
-  assert.match(node.querySelector('.story-progress').textContent,/1 of 1 chapters visited/);
+  assert.match(node.querySelector('.story-progress').textContent,/0 of 1 chapters finished/);
   assert.equal(new URL(node.querySelector('article .public-primary').href).searchParams.get('regreso'),path);
   assert.match(node.querySelector('.story-people').textContent,/translation of this profile is not yet available/);
  });

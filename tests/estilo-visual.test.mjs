@@ -21,8 +21,8 @@ test('los colores de la paleta anterior no vuelven', () => {
   for (const file of files) assert.equal(read(file).match(old)?.[0], undefined, file);
 });
 
-test('la letra de títulos no baja de 20 px', () => {
+test('la letra de títulos no baja de 28 px', () => {
   for (const file of files) for (const [rule, size] of read(file).matchAll(/font:\s*(?:italic )?(?:\d+ )?([^\s/;]+)[^;{}]*--eade-display/g)) {
-    assert.ok(!/--fs-(?:2xs|xs|sm|md|lg|xl)\b/.test(size) && !(parseFloat(size) < 20 && size.endsWith('px')), `${file}: ${rule}`);
+    assert.ok(!/--fs-(?:2xs|xs|sm|md|lg|xl|2xl|title)\b/.test(size) && !(parseFloat(size) < 28 && size.endsWith('px')), `${file}: ${rule}`);
   }
 });

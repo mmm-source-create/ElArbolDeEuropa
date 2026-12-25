@@ -12,22 +12,35 @@ export function stepDateLabel(step, locale = 'es') {
 export function storyPath(slug, chapter = null) {
   return `/es/historia/${encodeURIComponent(slug)}${chapter ? `/capitulo/${chapter}` : ''}`;
 }
-export function normalizeStoryProgress(value, id, count) {
-  const revised = id === 'balduino-saladino' ? {1:1,2:2,3:4,4:5,5:7,6:8} : id === 'republica-nobles' ? {1:2,2:3,3:4,4:6,5:7,6:8,7:10,8:11,9:12,10:13,11:14,12:15,13:16} : null;
-  if (revised && value?.revision !== 604) return {last:revised[value?.last]||1,read:[...new Set((Array.isArray(value?.read)?value.read:[]).map(n=>revised[n]).filter(Boolean))]};
-
-  if(id==='reino-partido-dos' && count===7 && value?.revision!==4) {
-    const chapters={2:1,4:3,5:5,6:5,7:6,8:7};
-    return {last:chapters[value?.last]||1,read:[...new Set((Array.isArray(value?.read)?value.read:[]).map(n=>chapters[n]).filter(Boolean))]};
-  }
+// Where a chapter saved by an older edition of its story is now. `null`: the chapters have not moved.
+function movedChapters(id, count, revision) {
+  if (id === 'balduino-saladino' && revision !== 604) return {1:1,2:2,3:4,4:5,5:7,6:8};
+  if (id === 'republica-nobles' && revision !== 604) return {1:2,2:3,3:4,4:6,5:7,6:8,7:10,8:11,9:12,10:13,11:14,12:15,13:16};
+  if (id === 'reino-partido-dos' && count === 7 && revision !== 4) return {2:1,4:3,5:5,6:5,7:6,8:7};
   // The two Barbarossa chapters precede Sicily in the expanded Third Crusade.
-  const legacyCrusade = id === 'ricardo-felipe-cruzada' && count >= 8 && value?.revision !== 2;
-  const legacyBurgundy = id === 'borgona' && count >= 17 && value?.revision !== 3;
-  const valid = n => Number.isInteger(n) && n > 0 && n <= (legacyCrusade ? 6 : legacyBurgundy ? 11 : count);
-  const chapter = n => legacyCrusade && n >= 2 ? n + 2 : legacyBurgundy && n >= 8 ? n + 6 : n;
-  return {last:valid(value?.last) ? chapter(value.last) : 1,
-    read:[...new Set(Array.isArray(value?.read) ? value.read.filter(valid).map(chapter) : [])]};
+  if (id === 'ricardo-felipe-cruzada' && count >= 8 && revision !== 2) return {1:1,2:4,3:5,4:6,5:7,6:8};
+  if (id === 'borgona' && count >= 17 && revision !== 3) return {1:1,2:2,3:3,4:4,5:5,6:6,7:7,8:14,9:15,10:16,11:17};
+  return null;
 }
+// `read`: the chapters that were opened. `done` (14.9.0): those read to the end.
+export function normalizeStoryProgress(value, id, count) {
+  const moved = movedChapters(id, count, value?.revision);
+  const chapter = n => moved ? moved[n] : Number.isInteger(n) && n > 0 && n <= count ? n : undefined;
+  const chapters = list => [...new Set((Array.isArray(list) ? list : []).map(chapter).filter(Boolean))];
+  const read = chapters(value?.read);
+  // Before 14.9.0 opening a chapter was enough: a story with every chapter opened had been given as finished.
+  const done = Array.isArray(value?.done) ? chapters(value.done) : count > 0 && read.length === count ? read : [];
+  return {last: chapter(value?.last) || 1, read, done};
+}
+// The chapter where the reader goes on: the last one opened or, once finished, the next one pending.
+export function resumeChapter({last, done = []}, count) {
+  if (!done.includes(last)) return last;
+  const pending = n => !done.includes(n);
+  const chapters = Array.from({length: count}, (_, i) => i + 1);
+  return chapters.find(n => n > last && pending(n)) || chapters.find(pending) || last;
+}
+// A chapter counts as finished when its end has been on screen and a third of its reading time has passed.
+export const chapterSeconds = text => Math.max(4, Math.round(String(text || '').trim().split(/\s+/).length / 230 * 60 / 3));
 export function readStoryProgress(storage, id, count) {
   try {
     const all=JSON.parse(storage.getItem(STORY_PROGRESS_KEY))||{};
@@ -41,13 +54,23 @@ export function readStoryProgress(storage, id, count) {
     }
     return normalizeStoryProgress(all[id],id,count);
   }
-  catch { return { last: 1, read: [] }; }
+  catch { return { last: 1, read: [], done: [] }; }
 }
-export function saveStoryProgress(storage, id, count, chapter) {
+const PROGRESS_REVISIONS = {'balduino-saladino': 604, 'republica-nobles': 604, emperadores: 604, 'emperadores-reforma': 604, 'emperadores-sucesion': 604};
+function progressRevision(id, count) {
+  if (id === 'reino-partido-dos' && count === 7) return 4;
+  if (id === 'ricardo-felipe-cruzada' && count >= 8) return 2;
+  if (id === 'borgona' && count >= 17) return 3;
+  return PROGRESS_REVISIONS[id];
+}
+// Opening a chapter saves it as visited; `finished` marks it as read to the end (true) or takes the mark away (false).
+export function saveStoryProgress(storage, id, count, chapter, finished) {
   const progress = readStoryProgress(storage, id, count);
   if (!Number.isInteger(chapter) || chapter < 1 || chapter > count) return progress;
-  const next = { last: chapter, read: [...new Set([...progress.read, chapter])], at: Date.now(),
-    ...(['balduino-saladino','republica-nobles','emperadores','emperadores-reforma','emperadores-sucesion'].includes(id) ? {revision:604} : id === 'reino-partido-dos' && count===7 ? {revision:4} : id === 'ricardo-felipe-cruzada' && count >= 8 ? {revision:2} : id === 'borgona' && count >= 17 ? {revision:3} : {}) };
+  const others = progress.done.filter(n => n !== chapter), revision = progressRevision(id, count);
+  const next = {last: chapter, read: [...new Set([...progress.read, chapter])],
+    done: finished === undefined ? progress.done : finished ? [...others, chapter] : others,
+    at: Date.now(), ...(revision ? {revision} : {})};
   try {
     let all; try { all = JSON.parse(storage.getItem(STORY_PROGRESS_KEY)); } catch { /* Recover corrupt storage. */ }
     storage.setItem(STORY_PROGRESS_KEY, JSON.stringify({ ...(all && typeof all === 'object' && !Array.isArray(all) ? all : {}), [id]: next }));

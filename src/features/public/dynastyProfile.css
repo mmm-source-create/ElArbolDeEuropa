@@ -63,7 +63,7 @@
 .hr-rulers h3 { margin:0; padding:16px 0; font:650 15px/1.35 var(--eade-sans); border-top:1px solid var(--eade-border); }
 .hr-rulers h3 a { text-decoration:none; }
 .hr-rulers h3 i { display:inline-block; width:12px; height:12px; margin-right:7px; border-radius:3px; }
-.hr-ruler { margin-bottom:16px; align-items:start; font:650 20px/1.2 var(--eade-display); }
+.hr-ruler { margin-bottom:16px; align-items:start; font:650 16px/1.2 var(--eade-title); }
 .hr-ruler details { font:14px/1.6 var(--eade-sans); color:var(--eade-muted); }
 .hr-ruler summary { cursor:pointer; color:var(--eade-wine); }
 .hr-ruler .hr-portrait,.hr-branch li .hr-portrait { flex:none; width:44px; aspect-ratio:1; border-radius:50%; }

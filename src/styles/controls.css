@@ -15,7 +15,7 @@
   overflow-wrap: anywhere;
 }
 .public-site .public-main .public-person-nickname {
-  font: italic 600 clamp(21px, 2vw, 28px)/1.12 var(--eade-display);
+  font: 600 clamp(16px,2vw,21px)/1.2 var(--eade-title);
   color: var(--eade-wine);
 }
 .public-site .home-atlas-copy .home-eyebrow {color:var(--eade-wine)}
@@ -93,7 +93,8 @@ html[data-eade-theme="dark"] .public-site .public-primary {
 :where(.public-site,.site-footer) small{font-size:max(12px,.86em)}
 
 /* Skip link */
-.skip-link{position:absolute;left:16px;top:-60px;z-index:200;padding:12px 18px;border-radius:var(--r-sm);background:var(--eade-wine-fill);color:#fff8e8;font:650 var(--fs-md)/1 var(--eade-sans);text-decoration:none}
+.skip-link{position:absolute;left:16px;top:-60px;z-index:200;padding:12px 18px;border-radius:var(--r-sm);background:var(--eade-wine-fill);font:650 var(--fs-md)/1 var(--eade-sans);text-decoration:none}
+:root:root:root a.skip-link{color:#fff8e8}
 .skip-link:focus{top:11px}
 .skip-target{position:absolute;bottom:0;left:0;outline:0}
 

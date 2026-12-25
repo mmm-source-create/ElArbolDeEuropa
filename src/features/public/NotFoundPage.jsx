@@ -54,14 +54,13 @@ export default function NotFoundPage({locale = 'es'}) {
     <SiteHeader locale={locale} pathname={english ? '/en/404' : '/es/404'} />
     <main className="public-main public-not-found">
       <section aria-labelledby="not-found-title">
-        <span>{copy.eyebrow}</span>
-        <div className="public-not-found-mark" aria-hidden="true"><span>4</span><Crowny pose={perdido} size={230}/><span>4</span></div>
+        <div className="public-not-found-mark" role="img" aria-label={copy.eyebrow}><span aria-hidden="true">4</span><Crowny pose={perdido} size={230}/><span aria-hidden="true">4</span></div>
         <h1 id="not-found-title">{copy.title}</h1>
         <p>{copy.text}</p>
         <div className="public-hero-actions">
           <a className="public-primary" href={home}><Home size={15}/>{copy.home}</a>
           <a className="public-secondary" href={stories}><BookOpen size={15}/>{copy.stories}</a>
-          <a className="public-not-found-atlas" href="/es?atlas=1&continuar=1">{copy.atlas}<ArrowRight size={14}/></a>
+          <a className="public-not-found-atlas" href={`${home}?atlas=1&continuar=1`}>{copy.atlas}<ArrowRight size={14}/></a>
         </div>
       </section>
     </main>

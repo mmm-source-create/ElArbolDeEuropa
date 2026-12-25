@@ -1,5 +1,5 @@
 .english-challenge .desafio-portrait-result { align-items: flex-start; }
-.english-challenge .desafio-portrait-result h3 { margin: 0 0 4px; font: 600 var(--fs-xl, 18px)/1.25 var(--eade-serif); }
+.english-challenge .desafio-portrait-result h3 { margin: 0 0 4px; font: 600 var(--fs-xl, 18px)/1.25 var(--eade-title); }
 .english-challenge .desafio-portrait-result p { margin: 0 0 8px; line-height: 1.6; }
 .english-challenge .desafio-portrait-result small { line-height: 1.6; }
 .english-challenge .desafio-portrait-result a { color: inherit; }

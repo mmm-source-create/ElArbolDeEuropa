@@ -1,13 +1,13 @@
 /* Extiende la ficha territorial con las tipografías, colores y bordes del proyecto. */
 .territory-succession .succession-crises { margin:1.5rem 0 2rem; }
-.territory-succession .succession-crises > h3 { font: 600 1.2rem/1.3 var(--eade-serif); margin:0 0 .8rem; }
+.territory-succession .succession-crises > h3 { font: 600 1.2rem/1.3 var(--eade-title); margin:0 0 .8rem; }
 .territory-succession .succession-crisis { border-block-end:1px solid var(--eade-border); scroll-margin-top:7rem; }
-.territory-succession .succession-crisis > summary { display:list-item; cursor:pointer; padding:1rem .2rem; color:var(--eade-wine); font: 600 1.1rem/1.4 var(--eade-serif); }
+.territory-succession .succession-crisis > summary { display:list-item; cursor:pointer; padding:1rem .2rem; color:var(--eade-wine); font: 600 1.1rem/1.4 var(--eade-title); }
 .territory-succession .succession-crisis-period { display:inline-block; margin-right:.8rem; font:500 .8rem/1.5 var(--eade-sans); color:var(--eade-muted); }
 .territory-succession .succession-crisis-body { padding:0 .2rem 1.2rem; font-size:.875rem; line-height:1.65; }
 .territory-succession .succession-candidates { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:1rem; margin:1rem 0; }
 .territory-succession .succession-candidates article { min-width:0; padding:1rem; border:1px solid var(--eade-border); border-radius:var(--eade-radius-md); background:var(--eade-paper-bright); }
-.territory-succession .succession-candidates h4 { margin:0 0 .6rem; font: 600 1.15rem/1.3 var(--eade-serif); }
+.territory-succession .succession-candidates h4 { margin:0 0 .6rem; font: 600 1.15rem/1.3 var(--eade-title); }
 .territory-succession .succession-candidates p { margin:.5rem 0; }
 .territory-succession .succession-lineage { margin:.85rem 0; padding-left:.8rem; border-left:2px solid var(--eade-border); }
 .territory-succession .succession-lineage > p { font-size:.75rem; color:var(--eade-muted); }
@@ -42,14 +42,14 @@
 .territory-succession-columns { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr)); gap:36px 48px; align-items:start; }
 .territory-succession-columns[data-single] { grid-template-columns:minmax(0,1fr); }
 .territory-succession-group { min-width:0; }
-.territory-succession-group > h3 { margin:0; font:600 var(--fs-display-sm)/1.15 var(--eade-display); }
+.territory-succession-group > h3 { margin:0; font:600 var(--fs-title)/1.2 var(--eade-title); }
 .territory-succession-group { display:grid; gap:22px 48px; }
 .succession-house { min-width:0; }
 .territory-succession-columns[data-single] .territory-succession-group { grid-template-columns:repeat(2,minmax(0,1fr)); }
 .territory-succession-columns[data-single] :is(.succession-house:not([data-short]),.territory-succession-group > h3,.succession-more) { grid-column:1/-1; }
 .territory-succession-columns[data-single] .succession-house[data-short] .territory-succession-list { grid-template-columns:minmax(0,1fr); }
 .succession-house-head { display:flex; align-items:center; gap:12px; min-height:44px; padding-bottom:8px; border-bottom:1px solid var(--eade-border-strong); }
-.territory-page .succession-house-head p { display:flex; flex-wrap:wrap; align-items:baseline; gap:0 12px; margin:0; color:var(--eade-ink); font:600 22px/1.15 var(--eade-display); }
+.territory-page .succession-house-head p { display:flex; flex-wrap:wrap; align-items:baseline; gap:0 12px; margin:0; color:var(--eade-ink); font:600 17px/1.2 var(--eade-title); }
 .succession-house-head small { color:var(--eade-muted); font:500 var(--fs-sm)/1.4 var(--eade-sans); }
 .territory-page .succession-house-head a { color:var(--eade-ink); text-decoration:none; }
 .territory-page .succession-house-head a:hover { color:var(--eade-wine); text-decoration:underline; text-underline-offset:4px; }
@@ -60,7 +60,7 @@
 .succession-portrait { display:grid; place-items:center; width:56px; height:70px; overflow:hidden; border-radius:var(--r-sm); background:var(--eade-paper-soft); color:var(--eade-muted-soft); }
 .succession-portrait img { display:block; width:100%; height:100%; object-fit:cover; }
 .territory-succession-card { min-width:0; }
-.territory-succession-card h4 { margin:2px 0 0; font:600 20px/1.15 var(--eade-display); }
+.territory-succession-card h4 { margin:2px 0 0; font:600 16px/1.2 var(--eade-title); }
 .territory-page .territory-succession-card h4 a { color:var(--eade-ink); text-decoration:none; overflow-wrap:anywhere; }
 .territory-page .territory-succession-card h4 a:hover { color:var(--eade-wine); text-decoration:underline; text-underline-offset:3px; }
 .territory-succession-card p { margin:4px 0 0; font-size:var(--fs-md); line-height:1.5; }
