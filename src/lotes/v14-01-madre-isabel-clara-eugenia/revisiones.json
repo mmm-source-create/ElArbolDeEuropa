@@ -1,0 +1,40 @@
+{
+ "person:ISABCLARAEUG:father": {
+  "reviewedAt": "2026-12-25",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica · Isabel Clara Eugenia",
+    "url": "https://historia-hispanica.rah.es/biografias/24092-isabel-clara-eugenia",
+    "locator": "RAH: «Hija de Felipe II y de su tercera esposa, Isabel de Valois»",
+    "locatorEn": "RAH: “Hija de Felipe II y de su tercera esposa, Isabel de Valois” (daughter of Philip II and his third wife, Elisabeth of Valois)"
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie 14 (1881) · Isabella Clara Eugenia",
+    "url": "https://www.deutsche-biographie.de/pnd118555928.html#adbcontent",
+    "locator": "ADB: «das erste Kind Philipps II. von Spanien mit seiner dritten Frau Elisabeth oder Isabella, Tochter Heinrichs II. von Frankreich»",
+    "locatorEn": "ADB: “das erste Kind Philipps II. von Spanien mit seiner dritten Frau Elisabeth oder Isabella, Tochter Heinrichs II. von Frankreich” (the first child of Philip II of Spain and his third wife)"
+   }
+  ]
+ },
+ "person:ISABCLARAEUG:mother": {
+  "reviewedAt": "2026-12-25",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Real Academia de la Historia · Historia Hispánica · Isabel Clara Eugenia",
+    "url": "https://historia-hispanica.rah.es/biografias/24092-isabel-clara-eugenia",
+    "locator": "RAH: «Hija de Felipe II y de su tercera esposa, Isabel de Valois»",
+    "locatorEn": "RAH: “Hija de Felipe II y de su tercera esposa, Isabel de Valois” (daughter of Philip II and his third wife, Elisabeth of Valois)"
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie 14 (1881) · Isabella Clara Eugenia",
+    "url": "https://www.deutsche-biographie.de/pnd118555928.html#adbcontent",
+    "locator": "ADB: «das erste Kind Philipps II. von Spanien mit seiner dritten Frau Elisabeth oder Isabella, Tochter Heinrichs II. von Frankreich»",
+    "locatorEn": "ADB: “das erste Kind Philipps II. von Spanien mit seiner dritten Frau Elisabeth oder Isabella, Tochter Heinrichs II. von Frankreich” (the first child of Philip II of Spain and his third wife)"
+   }
+  ]
+ }
+}

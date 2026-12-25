@@ -44,7 +44,7 @@ export const PORTRAITS_200_IMAGES = {
     "alt": "Retrato de Cristián II de Dinamarca",
     "tipo": "Retrato histórico",
     "obra": "Retrato de Cristián II de Dinamarca",
-    "autor": "Lucas Cranach the Elder",
+    "autor": "Lucas Cranach el Viejo",
     "fecha": "1525",
     "fuente": "Wikimedia Commons",
     "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_(I)_-_Bildnis_Christians_II.,_K%C3%B6nig_von_D%C3%A4nemark_(MbK,_Leipzig).jpg",

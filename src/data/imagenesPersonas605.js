@@ -61,7 +61,7 @@ export const PORTRAITS_605 = {
     "alt": "Documento iluminado de Jorge VII de Georgia",
     "tipo": "Documento iluminado",
     "obra": "Carta de Jorge VII a Kaku Gugunava",
-    "autor": "Miniaturista anónimo; digitalización del National Center of Manuscripts, Tbilisi",
+    "autor": "Miniaturista anónimo; digitalización del Centro Nacional de Manuscritos de Georgia, Tiflis",
     "fecha": "1393–1400",
     "institucion": "",
     "fuente": "Wikimedia Commons",
