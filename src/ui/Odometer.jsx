@@ -10,7 +10,8 @@ export default function Odometer({value, locale = 'es'}) {
     if (!node.current || typeof IntersectionObserver !== 'function') return;
     const observer = new IntersectionObserver(entries => {
       if (entries.some(entry => entry.isIntersecting)) {setVisible(true); observer.disconnect();}
-    }, {threshold: .3});
+    // 14.5.1 · Wait until the whole figure is well inside the window: at its lower edge the count ended before anyone saw it.
+    }, {threshold: 1, rootMargin: '0px 0px -14% 0px'});
     observer.observe(node.current);
     return () => observer.disconnect();
   }, [value]);

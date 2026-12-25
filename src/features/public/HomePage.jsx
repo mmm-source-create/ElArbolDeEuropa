@@ -40,8 +40,8 @@ const HOME_COPY = {
     eyebrow: 'Genealogía · política · territorio · 1200–1800',
     introduction: 'Un árbol genealógico interactivo de la realeza y la nobleza europeas: sigue los parentescos entre las casas que gobernaron, mira el mapa político de cada año y lee la vida de quienes las formaron, de 1200 a 1800.',
     explore: 'Explorar el atlas', tutorial: 'Tutorial',
-    rulers: (year, total) => [`Gobernaban en ${year}`, `${total} soberanos`], allRulers: year => `Ver Europa en ${year}`,
-    travel: 'Viaja en el tiempo', mapOf: year => `Mapa de Europa en ${year}`,
+    rulers: (year, total) => [`Gobernaban en ${year}`, `${total} soberanos`], allRulers: 'Ver Europa en',
+    travel: 'Viaja en el tiempo', readAbout: 'Lee sobre Europa en', mapOf: year => `Mapa de Europa en ${year}`,
     statsLabel: 'Resumen del proyecto', stats: ['personas', 'dinastías', 'territorios', 'historias guiadas'],
     dailyEyebrow: 'Persona del día', readBio: 'Leer su biografía', seeAtlas: 'Verla en el atlas',
     peopleEyebrow: 'Personas', peopleTitle: 'Figuras de seis siglos', allPeople: 'Todas las personas',
@@ -56,8 +56,8 @@ const HOME_COPY = {
     eyebrow: 'Genealogy · politics · territory · 1200–1800',
     introduction: 'An interactive family tree of European royalty and nobility: follow the kinship between the ruling houses, see the political map of each year and read the lives of the people behind them, from 1200 to 1800.',
     explore: 'Explore the Atlas', tutorial: 'Tutorial',
-    rulers: (year, total) => [`Ruling in ${year}`, `${total} sovereigns`], allRulers: year => `See Europe in ${year}`,
-    travel: 'Travel in time', mapOf: year => `Map of Europe in ${year}`,
+    rulers: (year, total) => [`Ruling in ${year}`, `${total} sovereigns`], allRulers: 'See Europe in',
+    travel: 'Travel in time', readAbout: 'Read about Europe in', mapOf: year => `Map of Europe in ${year}`,
     statsLabel: 'The complete Atlas', stats: ['people', 'dynasties', 'territories', 'guided stories'],
     dailyEyebrow: 'Person of the day', readBio: 'Read the biography', seeAtlas: 'See them in the Atlas',
     peopleEyebrow: 'People', peopleTitle: 'Figures from six centuries', allPeople: 'All people',
@@ -168,8 +168,8 @@ export function HomeContent({ data = HOME_DATA, locale = "es", title, onEnterAtl
           <nav className="home-atlas-years" aria-label={copy.travel}>
             <span className="home-eyebrow">{copy.travel}</span>
             <div>{HOME_YEARS.map(y => <button key={y} type="button" aria-pressed={y === year} aria-label={copy.mapOf(y)} onClick={() => setYear(y)} onPointerEnter={() => warm(y)} onFocus={() => warm(y)}>{y}</button>)}</div>
-            <a className="home-atlas-open" href={atlasYear(year)}>{copy.allRulers(year)} <ArrowRight size={15}/></a>
-            <a className="home-atlas-open home-atlas-year-page" href={yearPath(year, en ? 'en' : 'es')}>{en ? `Read about Europe in ${year}` : `Lee sobre Europa en ${year}`} <ArrowRight size={15}/></a>
+            <a className="home-atlas-open" href={atlasYear(year)}>{copy.allRulers} <span className="home-atlas-open-year">{year}</span> <ArrowRight size={15}/></a>
+            <a className="home-atlas-open home-atlas-year-page" href={yearPath(year, en ? 'en' : 'es')}>{copy.readAbout} <span className="home-atlas-open-year">{year}</span> <ArrowRight size={15}/></a>
           </nav>
         </section>
 

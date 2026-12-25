@@ -24,7 +24,9 @@ test('the Gustavus Adolphus story is “The Lion of the North”', () => {
 
 test('the home page has one atlas button named after the year, and search results float over the map', () => {
   const home = read('src/features/public/HomePage.jsx');
-  assert.match(home, /<a className="home-atlas-open" href=\{atlasYear\(year\)\}>\{copy\.allRulers\(year\)\}/);
+  assert.match(home, /<a className="home-atlas-open" href=\{atlasYear\(year\)\}>\{copy\.allRulers\} <span className=\"home-atlas-open-year\">\{year\}<\/span>/);
+  // 14.5.1: the year takes a fixed width, so choosing another one moves nothing.
+  assert.match(read('src/features/public/home-atlas.css'), /\.home-atlas-open-year\{display:inline-block;width:[\d.]+em\}/);
   assert.doesNotMatch(home, /home-text-link" href=\{atlasYear/);
   assert.doesNotMatch(home, /openAtlas/);
   assert.match(read('src/features/public/home-search.css'), /\.home-search-results\{position:absolute/);
