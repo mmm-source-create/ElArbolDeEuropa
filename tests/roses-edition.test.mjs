@@ -35,6 +35,8 @@ test('Roses story is available once, follows the battles through Stoke and has v
 });
 test('seven further English houses preserve all source sections, people and branches',async()=>{
  const previous=new Set([...NEXT_HOUSES,...REVIEWED_HOUSES].map(h=>h.key));assert.equal(ROSES_HOUSES.length,7);const pages=await englishEntityPages(TRANSLATED_PEOPLE.map(r=>({...completeEnglishProfile(JSON.parse(fs.readFileSync(new URL(`../public/personas-meta/${r.es}.json`,import.meta.url)))),path:`/en/person/${r.en}`})));
+ // The saved translations carry old counts: every house shows its current number of people.
+ for(const page of pages.filter(p=>p.type==='dynasty'))assert.equal(page.total,page.miembros.length,page.key);
  for(const t of ROSES_HOUSES){assert(!previous.has(t.key));const en=pages.find(p=>p.key===t.key),es=JSON.parse(fs.readFileSync(new URL(`../public/dinastias-meta/${t.es}.json`,import.meta.url)));
  for(const key of ['miembros','protagonistas','gobiernos','ramas','territorios','casasOrigen','casasDerivadas','casasConectadas','fuentes'])assert.equal(en[key].length,es[key].length,t.key+'/'+key);
  for(const field of ['resumen','origen','trayectoria','legado'])assert(en[field]&&en[field]!==es[field],t.key+'/'+field);

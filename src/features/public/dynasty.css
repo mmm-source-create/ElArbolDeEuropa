@@ -1,20 +1,6 @@
-.dynasty-page section[id], .dynasty-page article[id] { scroll-margin-top: 170px; }
-/* Opening of a house: the shield beside the name, the figures and the way into the tree. The summary and the arms have their own places below. */
-.dynasty-hero { display: grid; grid-template-columns: auto minmax(0,1fr) auto; gap: 14px 30px; align-items: center; margin: 14px 0 26px; }
-.dynasty-hero-arms { display: block; width: 112px; height: auto; max-height: 140px; object-fit: contain; filter: drop-shadow(0 3px 6px rgb(42 29 20 / .22)); }
-.dynasty-hero .public-page-icon { margin: 0; }
-.dynasty-hero-text > span { color: var(--eade-gold); font: 700 var(--fs-xs, 11px)/1.4 var(--eade-sans); letter-spacing: .1em; text-transform: uppercase; }
-.dynasty-hero h1 { margin: 6px 0 10px; color: var(--eade-ink); font: 600 clamp(36px, 5vw, 58px)/1.02 var(--eade-display); text-wrap: balance; overflow-wrap: anywhere; }
-.public-site .dynasty-hero .public-primary { margin: 0; color: #fff8e8; white-space: nowrap; }
-.dynasty-counts { display: flex; flex-wrap: wrap; gap: 6px 22px; color: var(--eade-muted); font-size: var(--fs-sm, 12px); }
-.dynasty-counts b { color: var(--eade-wine); font-size: var(--fs-lg, 15px); }
-.dynasty-summary { margin: 0 0 34px; }
-.dynasty-summary.has-founder { display: grid; grid-template-columns: minmax(0,1.5fr) minmax(280px,1fr); gap: 24px 48px; align-items: start; }
-.public-site .dynasty-lead { max-width: 60ch; margin: 0; color: var(--eade-ink); font: 400 clamp(18px, 1.8vw, 22px)/1.6 var(--eade-serif); text-wrap: pretty; }
-.dynasty-nav { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 0 0 28px; padding: 14px 0; border-block: 1px solid var(--eade-border); font-size: var(--fs-sm, 12px); }
-.dynasty-nav + .public-section { border-top: 0; padding-top: 14px; }
+@import './dynastyProfile.css';
 .dynasty-history + .public-section { margin-top: 32px; }
-.dynasty-nav a { text-underline-offset: 4px; }
+.hr-nav a { text-underline-offset: 4px; }
 .dynasty-history { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; }
 .dynasty-history .public-content-card { margin: 0; }
 .dynasty-branches { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }
@@ -52,10 +38,137 @@
 html[data-eade-theme="dark"] .public-site .dynasty-reigns .dynasty-reign-row { background: var(--eade-paper-soft); color: var(--eade-ink); }
 @media (max-width: 600px) { .public-site .dynasty-reigns .public-reigns-window { max-height: 420px; } .dynasty-reign-row > b { grid-column: auto; text-align: right; } }
 @media (max-width: 900px) { .dynasty-history { grid-template-columns: 1fr; } }
-@media (max-width: 620px) { .dynasty-branches { grid-template-columns: 1fr; } .dynasty-nav { gap: 12px 18px; } }
+@media (max-width: 620px) { .dynasty-branches { grid-template-columns: 1fr; }  }
 
 /* The record link is always the final action, with or without a tree connection. */
 .public-entity-card > .dynasty-card-record { padding-top:18px; }
 
-@media (max-width: 860px) { .dynasty-hero { grid-template-columns: auto minmax(0,1fr); gap: 14px 20px; } .dynasty-hero .public-primary { grid-column: 1 / -1; justify-self: start; } .dynasty-summary.has-founder { grid-template-columns: minmax(0,1fr); } }
-@media (max-width: 520px) { .dynasty-hero-arms { width: 78px; } .dynasty-hero h1 { font-size: 32px; } }
+/* 14.8 · A house and its collections. The shield is always the original artwork. */
+.dynasty-page { --hr-top:66px; --hr-gap:clamp(34px,4vw,64px); overflow-wrap:anywhere; }
+.dynasty-page :is([id],.hr-branch,.hr-chapters>div) { scroll-margin-top:calc(var(--hr-top) - 22px); }
+.dynasty-page .public-entity-card strong>small { white-space:nowrap; overflow-wrap:normal; word-break:normal; }
+.dynasty-page [hidden] { display:none!important; }
+:where(.dynasty-page :is(.dynasty-hero,.hr-block,.hr-viewer) button:not([class^=house-])) {
+  font:inherit; background:none; color:inherit; border:0; cursor:pointer; padding:0;
+}
+.dynasty-page :where(.hr-block,.dynasty-hero,.hr-viewer) svg:not([viewBox="0 0 24 24"]) { max-width:100%; }
+.dynasty-page .lucide { width:18px; height:18px; flex:none; }
+.dynasty-page :is(.hr-block,.dynasty-hero,.hr-viewer) :focus-visible { outline:2px solid currentColor; outline-offset:2px; }
+.dynasty-hero { display:grid; align-items:center; gap:20px 6%; margin:38px 0 48px; }
+.dynasty-hero.has-image { grid-template-columns:55% minmax(0,1fr); }
+.dynasty-hero small,.hr-heading small,.hr-block article>small,.hr-block article>div>small,.hr-viewer small {
+  display:block; font:700 12px/1.5 var(--eade-sans); letter-spacing:.14em; text-transform:uppercase; color:var(--eade-wine);
+}
+.dynasty-hero h1 { margin:13px 0 0; color:var(--eade-ink); font:600 clamp(56px,8vw,114px)/1 var(--eade-display); letter-spacing:-.05em; text-wrap:balance; hyphens:auto; }
+.dynasty-hero figure { margin:0; grid-column:2; grid-row:1/3; text-align:center; }
+.dynasty-page .dynasty-hero figure>button { position:relative; max-width:92%; }
+.dynasty-hero figure img { width:clamp(180px,20vw,265px); max-width:100%; height:auto; max-height:330px; object-fit:contain; filter:drop-shadow(0 6px 9px #251d1115); }
+.dynasty-hero figure svg { position:absolute; right:-32px; bottom:0; }
+.dynasty-hero figcaption { margin-top:18px; color:var(--eade-muted); font:italic 16px/1.5 var(--eade-serif); }
+.hr-summary p { max-width:52ch; margin:0; font:400 clamp(18px,1.7vw,23px)/1.52 var(--eade-serif); text-wrap:pretty; }
+.dynasty-counts,.hr-actions { display:flex; flex-wrap:wrap; gap:14px; align-items:center; margin-top:26px; }
+.dynasty-counts > *,.hr-actions a,.hr-link { display:inline-flex; align-items:center; gap:8px; text-decoration:none; font-size:14px; }
+.dynasty-counts > *+* { border-left:1px solid var(--eade-border); padding-left:14px; }
+.dynasty-counts b { font:600 36px/.9 var(--eade-display); color:var(--eade-wine); }
+.dynasty-counts a:hover,.hr-link:hover { text-decoration:underline; text-underline-offset:4px; }
+.hr-actions a,.dynasty-page button.hr-more { padding:12px 19px; min-height:46px; border:1px solid var(--eade-border); border-radius:6px; font:650 14px/1.4 var(--eade-sans); }
+.hr-actions a:first-child { background:var(--eade-wine-fill); color:#fffaed; border-color:transparent; }
+html[data-eade-theme="dark"] .hr-actions a:first-child { background:#ffbda9; color:#361a14; }
+.hr-actions a:hover,.dynasty-page button.hr-more:hover { border-color:currentColor; }
+.hr-nav { position:sticky; box-shadow:0 0 0 100vmax var(--eade-paper); clip-path:inset(0 -100vmax); top:var(--hr-top); z-index:21; display:flex; gap:clamp(24px,3vw,48px); overflow:auto; scrollbar-width:thin; background:var(--eade-paper); border-block:1px solid var(--eade-border); }
+.hr-nav a { padding:18px 0; white-space:nowrap; color:var(--eade-muted); text-decoration:none; font:600 15px/1.4 var(--eade-sans); }
+.hr-nav a:is([aria-current],:hover){ color:var(--eade-wine); box-shadow:inset 0 -2px; }
+.hr-nav a:focus-visible { outline-offset:-3px; }
+.hr-block { padding-block:var(--hr-gap); border-bottom:1px solid var(--eade-border); min-width:0; }
+.hr-heading,.hr-pager,.hr-ref,.hr-ruler,.hr-filters,.hr-scale>div:first-child,.hr-scale footer { display:flex; gap:14px; align-items:center; }
+.hr-heading { justify-content:space-between; margin-bottom:30px; flex-wrap:wrap; }
+.hr-heading h2,.hr-viewer h2 { margin:7px 0 0; font:600 clamp(36px,4vw,58px)/1.04 var(--eade-display); letter-spacing:-.035em; text-wrap:balance; }
+.hr-block article h3 { margin:8px 0 18px; font:600 clamp(29px,2.7vw,41px)/1.1 var(--eade-display); letter-spacing:-.02em; }
+.hr-block article p,.hr-viewer p { font:400 clamp(17px,1.4vw,20px)/1.6 var(--eade-serif); margin:0 0 20px; }
+.hr-block article h3 a,.hr-block .hr-ruler a,.hr-block li a { text-decoration:none; }
+.hr-block a:hover { text-decoration:underline; text-underline-offset:3px; }
+.hr-block a.hr-link,.hr-viewer a.hr-link { color:var(--eade-wine); font-weight:650; }
+.hr-pager { font:600 14px var(--eade-sans); font-variant-numeric:tabular-nums; white-space:nowrap; }
+.dynasty-page :is(.hr-pager,.hr-scale>div:first-child) button,.dynasty-page button:is(.hr-close,.hr-enlarge){
+  display:grid; place-items:center; border-radius:50%; border:1px solid var(--eade-border); width:42px; height:42px; flex-shrink:0;
+}
+.hr-viewer { width:min(940px,94vw); max-height:90dvh; padding:0; background:var(--eade-paper); color:var(--eade-ink); border:1px solid var(--eade-border); border-radius:10px; }
+.hr-viewer::backdrop { background:#18120ecc; }
+.hr-viewer>div { display:grid; grid-template-columns:42% minmax(0,1fr); align-items:center; gap:5%; padding:56px 5%; font:14px/1.5 var(--eade-sans); }
+.hr-viewer>div>img { width:100%; height:auto; max-height:64vh; object-fit:contain; }
+.hr-viewer h2 { margin:10px 0 20px; font-size:clamp(32px,3vw,46px); }
+.hr-viewer .hr-pager { margin-top:22px; }
+.dynasty-page button.hr-close,.dynasty-page button.hr-enlarge { position:absolute; top:10px; right:10px; background:var(--eade-paper); color:var(--eade-ink); }
+.hr-portrait { display:grid; place-items:center; overflow:hidden; background:var(--eade-paper-soft); aspect-ratio:4/5; }
+.hr-portrait img { display:block; width:100%; height:100%; object-fit:cover; min-height:0; }
+.hr-portrait .lucide { width:32%; height:auto; color:var(--eade-muted); }
+.hr-members { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:30px 21px; }
+.hr-members a,.hr-couple a,.hr-chapters article>a { text-decoration:none; }
+.hr-heading>b { font:600 36px var(--eade-display); color:var(--eade-wine); }
+.hr-members strong,.hr-couple b { display:block; margin:12px 0 6px; font:650 clamp(20px,1.6vw,24px)/1.08 var(--eade-display); }
+.hr-members small,.hr-couple small { font:500 13px/1.4 var(--eade-sans); color:var(--eade-muted); }
+.hr-filters { margin:0 0 26px; }
+.hr-filters label,.hr-filters select { display:flex; align-items:center; gap:10px; min-width:0; max-width:100%; padding:0 14px; height:46px; color:inherit; background:var(--eade-paper-bright); border:1px solid var(--eade-border); border-radius:5px; font:15px var(--eade-sans); }
+.hr-filters label { flex:1; }
+.hr-filters input { font:inherit; color:inherit; background:none; border:0; width:100%; min-width:0; height:38px; }
+.dynasty-page button.hr-more { display:block; margin:30px auto 0; }
+.dynasty-history { margin-block:32px; }
+
+@media (max-width:1000px) {
+  .hr-members { grid-template-columns:repeat(4,minmax(0,1fr)); }
+  .hr-weddings { flex-wrap:wrap; }
+  .hr-weddings button { flex:1 0 25%; }
+  .hr-plates { overflow-x:auto; overscroll-behavior-x:contain; scrollbar-width:none; }
+  .hr-plates button { flex:1 0 168px; }
+  .hr-chapters article { display:block; }
+  .hr-chapters article>a { display:block; max-width:220px; }
+  .hr-land-grid { grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+}
+@media (max-width:800px) {
+  .dynasty-hero.has-image,.hr-family,.hr-vow,.hr-chapters,.hr-land-grid,.hr-plate,.hr-history .house-founder { grid-template-columns:minmax(0,1fr); gap:24px; }
+  .dynasty-hero { margin:25px 0 34px; text-align:center; }
+  .dynasty-hero figure { grid-column:auto; grid-row:auto; }
+  .dynasty-hero figure img { width:155px; max-height:195px; }
+  .dynasty-hero h1 { font-size:clamp(48px,12vw,76px); }
+  .dynasty-hero figcaption { margin-top:9px; font-size:14px; }
+  .hr-summary p { margin:auto; }
+  .dynasty-counts,.hr-actions { justify-content:center; gap:9px; }
+  .dynasty-counts > *,.hr-actions a { gap:5px; font-size:13px; }
+  .hr-actions a { padding-inline:10px; }
+  .dynasty-counts > *+* { padding-left:9px; }
+  .dynasty-counts b { font-size:27px; }
+  .hr-nav { margin-inline:-16px; padding-inline:16px; gap:22px; scrollbar-width:none; }
+  .hr-nav a { padding:14px 0; font-size:13px; }
+  .hr-heading { margin-bottom:22px; }
+  .hr-pager { gap:8px; }
+  .hr-scale { padding:0 15px 20px; }
+  .hr-lands .house-animated { --house-map-around:350px; }
+  .hr-weddings button { flex-basis:45%; padding:8px; min-height:62px; font-size:13px; }
+  .hr-plates { margin-inline:-16px; padding-inline:16px; }
+  .hr-plate .hr-specimen { padding:20px 0; }
+  .hr-specimen img { height:auto; max-height:250px; width:auto; }
+  .hr-specimen span { max-width:78%; }
+  .hr-tree ul ul { padding-left:9px; margin-left:6px; }
+  .hr-tree ul ul button:before { width:9px; left:-9px; }
+  .hr-tree button { padding:11px 6px; gap:6px; font-size:13px; }
+  .hr-tree small,.hr-branch li small { font-size:12px; }
+  .hr-members { grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px 14px; }
+  .hr-vow .hr-couple { max-width:480px; margin:auto; }
+  .hr-filters { display:grid; grid-template-columns:minmax(0,1fr); }
+  .hr-viewer>div { grid-template-columns:minmax(0,1fr); gap:18px; padding:52px 18px 24px; }
+  .hr-viewer>div>img,.hr-viewer .hr-portrait { max-height:33vh; justify-self:center; width:auto; max-width:100%; }
+  .hr-viewer .hr-portrait { width:min(220px,70vw); }
+}
+@media (max-width:520px) {
+  .hr-members { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .hr-branch li { gap:6px; }
+  .hr-branch li .hr-portrait { width:34px; }
+  .hr-weddings button { font-size:12px; }
+  .hr-weddings b { font-size:23px; }
+}
+@media (max-width:370px) {
+  .dynasty-counts > * { flex-direction:column; padding-inline:6px; }
+  .hr-actions a { justify-content:center; width:100%; }
+  .hr-scale>div:first-child { gap:6px; }
+  .hr-scale strong { font-size:38px; }
+}
