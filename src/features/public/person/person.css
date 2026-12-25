@@ -1,4 +1,4 @@
-/* 14.5.0 · A person's profile as an illustrated biography: a large framed portrait and a clear title page,
+/* 14.5.0 · A person's profile as an illustrated biography: a large rectangular portrait and a clear title page,
    then the life, the family, the governments and the documents. Letters and colours: docs/estilo-visual.md. */
 .public-person-page { --person-gap: clamp(48px, 6vw, 80px); --person-rule: 1px solid var(--eade-border); }
 .public-person-page > article { display: grid; grid-template-columns: minmax(0,1fr); max-width: none; margin: 0; row-gap: var(--person-gap); }
@@ -21,18 +21,17 @@
 .public-person-actions { justify-content: flex-start; margin-top: 28px; }
 
 .public-portrait { justify-self: end; width: min(100%, var(--portrait-width, 400px)); margin: 0; }
-.public-portrait-frame { position: relative; margin: 12px; aspect-ratio: 4/5; border-radius: 999px 999px 3px 3px; }
-.public-portrait-frame::before { content: ''; position: absolute; inset: -12px; border: 1px solid var(--eade-border-strong); border-radius: 999px 999px var(--r-sm) var(--r-sm); }
-.public-portrait-frame > span { display: block; height: 100%; overflow: hidden; border-radius: inherit; }
-.public-portrait-frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
+/* Preserve the original image dimensions and clip only the individual portrait zoom. */
+.public-portrait-crop { margin: 12px; aspect-ratio: 4/5; overflow: hidden; }
+.public-portrait-crop img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .public-portrait figcaption { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2px 16px; padding: 20px 2px 0; color: var(--eade-muted); font: 400 var(--fs-sm)/1.5 var(--eade-sans); }
 .public-portrait figcaption > span { min-width: 0; flex: 1 1 150px; }
 .public-portrait figcaption a { color: var(--eade-wine); }
 .public-portrait figcaption button { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0; border: 0; background: none; color: var(--eade-wine); font: 600 var(--fs-md)/1.2 var(--eade-sans); cursor: pointer; text-decoration: underline transparent; text-underline-offset: 5px; transition: text-decoration-color .18s; }
 .public-portrait figcaption button:hover { text-decoration-color: currentColor; }
 .public-portrait.is-arms { width: min(100%, 320px); }
-.public-portrait.is-arms .public-portrait-frame { display: grid; place-items: center; background: var(--eade-paper-soft); }
-.public-portrait.is-arms .public-portrait-frame img { width: 58%; height: 58%; object-fit: contain; }
+.public-portrait.is-arms .public-portrait-crop { display: grid; place-items: center; background: var(--eade-paper-soft); }
+.public-portrait.is-arms .public-portrait-crop img { width: 58%; height: 58%; object-fit: contain; }
 .public-portrait.is-arms figcaption { display: grid; }
 
 .portrait-dialog { width: min(980px, 94%); max-height: 92dvh; padding: 0; border: 0; border-radius: var(--r-md); background: var(--eade-paper-bright); color: var(--eade-ink); overscroll-behavior: contain; }
