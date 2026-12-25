@@ -1,0 +1,1566 @@
+{
+ "events": {
+  "almansa-1707": {
+   "commons": "File:Ligli-Batalla de Almansa.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Ligli-Batalla_de_Almansa.jpg",
+   "file": "e-almansa-1707.jpg",
+   "sha256": "5cd6d37f8bde87ac74e559780884b60b67de81a2953a7a295573e8b65b6330ff"
+  },
+  "ankara-1402": {
+   "commons": "File:The forces of Timur and Yildirim Beyazit arm for battle, 1402 (Timur panel). Painting from Ibrahim-Sultan's Zafarnama of 1436.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/The_forces_of_Timur_and_Yildirim_Beyazit_arm_for_battle%2C_1402_%28Timur_panel%29._Painting_from_Ibrahim-Sultan%27s_Zafarnama_of_1436.jpg",
+   "file": "e-ankara-1402.jpg",
+   "sha256": "b567d40f033967c2a8a5ac904ad5033d75f71cc7ff50841c07b26286abf6d095"
+  },
+  "arras-1435": {
+   "commons": "File:Français 5054, fol. 86 recto, Conférences d'Arras (1435).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Fran%C3%A7ais_5054%2C_fol._86_recto%2C_Conf%C3%A9rences_d%27Arras_%281435%29.jpg",
+   "file": "e-arras-1435.jpg",
+   "sha256": "df40c08fedad728094340e8955123ecbcd59feeccad46c3eb4c95b2874c73052"
+  },
+  "austerlitz-1805": {
+   "commons": "File:La bataille d'Austerlitz. 2 decembre 1805 (François Gérard).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/La_bataille_d%27Austerlitz._2_decembre_1805_%28Fran%C3%A7ois_G%C3%A9rard%29.jpg",
+   "file": "e-austerlitz-1805.jpg",
+   "sha256": "8a0b9debbe1d1116af029e164ddd7b1fc8d06eda56177ae8d86164be2007c3b1"
+  },
+  "bastilla-1789": {
+   "commons": "File:Prise de la Bastille clean.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Prise_de_la_Bastille_clean.jpg",
+   "file": "e-bastilla-1789.jpg",
+   "sha256": "df6de17a20055dd06c19c5b6dc83baa77d4a8235ca1a321b75c9b4442bb7c9d0"
+  },
+  "bouvines-1214": {
+   "commons": "File:Bataille de Bouvines gagnee par Philippe Auguste.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Bataille_de_Bouvines_gagnee_par_Philippe_Auguste.jpg",
+   "file": "e-bouvines-1214.jpg",
+   "sha256": "4cd30474d336015f605b897d6f3ae935bcbaca39dcb0bc6b79095361396a0bb0"
+  },
+  "breitenfeld-1631": {
+   "commons": "File:Gustave Adolphe at Breitenfeld-Johann Walter-f3706497.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Gustave_Adolphe_at_Breitenfeld-Johann_Walter-f3706497.jpg",
+   "file": "e-breitenfeld-1631.jpg",
+   "sha256": "e5947416aa3add9cbe7072ae0b2d0a633e942861c41d058857565c590b873124"
+  },
+  "bula-de-oro-1356": {
+   "commons": "File:Meister der Wenzel-Werkstatt 002.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Meister_der_Wenzel-Werkstatt_002.jpg",
+   "file": "e-bula-de-oro-1356.jpg",
+   "sha256": "d6fbd4a7fca7baaabb10dccce89d7df6909ead1c31f2ce1a7531f65351fd04a3"
+  },
+  "burgos-1497": {
+   "commons": "File:Portrait of Archduchess Margaret of Austria, Duchess of Savoy (1480–1530), in widow's dress, by Bernard van Orley.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Portrait_of_Archduchess_Margaret_of_Austria%2C_Duchess_of_Savoy_%281480%E2%80%931530%29%2C_in_widow%27s_dress%2C_by_Bernard_van_Orley.jpg",
+   "file": "e-burgos-1497.jpg",
+   "sha256": "1f7933fd74a00b68d93e2d1c3392c0f411a6622e467cdf82b1a526320a2f378f"
+  },
+  "caltabellotta-1302": {
+   "commons": "File:041 Caltabellotta (Sicily).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/041_Caltabellotta_%28Sicily%29.jpg",
+   "file": "e-caltabellotta-1302.jpg",
+   "sha256": "59e4183032187349b85e38ac3481edde4234976eef0477b198f0b4cb8ce9a126"
+  },
+  "castillon-1453": {
+   "commons": "File:Français 5054, fol. 229v, Bataille de Castillon (1453).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Fran%C3%A7ais_5054%2C_fol._229v%2C_Bataille_de_Castillon_%281453%29.jpg",
+   "file": "e-castillon-1453.jpg",
+   "sha256": "f777e218040969c02ec87e200f43902d8337778bff0df038ae148eb5942d4671"
+  },
+  "cateau-cambresis-1559": {
+   "commons": "File:Biccherna 63, attr. alle monache di s. marta, pace di Cateau-Cambrésis tra filippo II ed enrico II, 1559.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Biccherna_63%2C_attr._alle_monache_di_s._marta%2C_pace_di_Cateau-Cambr%C3%A9sis_tra_filippo_II_ed_enrico_II%2C_1559.jpg",
+   "file": "e-cateau-cambresis-1559.jpg",
+   "sha256": "4e2530f2e4ded6b05fd20cb4937fb2bdb5663121e996e9c2cd4261ae5cbf7c91"
+  },
+  "cerinola-1503": {
+   "commons": "File:Gran Capitán Duque Nemours.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Gran_Capit%C3%A1n_Duque_Nemours.JPG",
+   "file": "e-cerinola-1503.jpg",
+   "sha256": "d549a5820049a70fd21f2264034ef9ade52ba152446d7d1dd0a6285fbbd0aa39"
+  },
+  "constantinopla-1453": {
+   "commons": "File:Siege constantinople bnf fr2691.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Siege_constantinople_bnf_fr2691.jpg",
+   "file": "e-constantinopla-1453.jpg",
+   "sha256": "82a144b9303fd2b26546ac73cc43dc3e4f8278818621af1839464bc106f63177"
+  },
+  "constitucion-1791": {
+   "commons": "File:Kazimierz Wojniakowski, Uchwalenie Konstytucji 3 Maja.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Kazimierz_Wojniakowski%2C_Uchwalenie_Konstytucji_3_Maja.jpg",
+   "file": "e-constitucion-1791.jpg",
+   "sha256": "4fe4e077ccd1f12bce8347997e4ee1e448cb7b9ed97026373f09715474c5c862"
+  },
+  "crecy-1346": {
+   "commons": "File:The Black Prince at Crécy.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/The_Black_Prince_at_Cr%C3%A9cy.jpg",
+   "file": "e-crecy-1346.jpg",
+   "sha256": "ffbaa6553735b9a161d01fdb0b50b2d89c4c196e6bffc4a352dac89cd7fe1645"
+  },
+  "eleccion-carlos-1519": {
+   "commons": "File:Barend van Orley - Portrait of Charles V (1519) - Google Art ProjectFXD.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Barend_van_Orley_-_Portrait_of_Charles_V_%281519%29_-_Google_Art_ProjectFXD.jpg",
+   "file": "e-eleccion-carlos-1519.jpg",
+   "sha256": "75c56000f09bb76edbb8fcb383f05b3fe1e0aea72a622a2a5cfa7f1baf88be2f"
+  },
+  "eleccion-enrique-1573": {
+   "commons": "File:Artur Grottger - Henry de Valois Fleeing from Poland - 35754 MNW - National Museum in Warsaw.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Artur_Grottger_-_Henry_de_Valois_Fleeing_from_Poland_-_35754_MNW_-_National_Museum_in_Warsaw.jpg",
+   "file": "e-eleccion-enrique-1573.jpg",
+   "sha256": "e2b098f16b89135ec20d520a28a2017c395723de97f2771482fb2d5ede61ef37",
+   "crop": [
+    214,
+    167,
+    2089,
+    1303
+   ]
+  },
+  "eleccion-rodolfo-1273": {
+   "commons": "File:Franz Pforr 001.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Franz_Pforr_001.jpg",
+   "file": "e-eleccion-rodolfo-1273.jpg",
+   "sha256": "b0581f4d50fc9bddb3044d44828808aae6ec02bd37903e3010ce1f0a943eb982"
+  },
+  "granada-1492": {
+   "commons": "File:La Rendición de Granada (Francisco Pradilla).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/La_Rendici%C3%B3n_de_Granada_%28Francisco_Pradilla%29.jpg",
+   "file": "e-granada-1492.jpg",
+   "sha256": "2bba36e6d2d19294648e8a65c36c735868d646d5902098674eff9da1c98303d9"
+  },
+  "grandson-1476": {
+   "commons": "File:Luzerner Schilling Battle of Grandson.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Luzerner_Schilling_Battle_of_Grandson.jpg",
+   "file": "e-grandson-1476.jpg",
+   "sha256": "022842b53309143fcc6e623a47a1f8646558ea93c9eeedb7b74048eda1b0a99b"
+  },
+  "gravelinas-1588": {
+   "commons": "File:Loutherbourg-Spanish Armada.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Loutherbourg-Spanish_Armada.jpg",
+   "file": "e-gravelinas-1588.jpg",
+   "sha256": "3244bfeed1a5e9c9385f9775798859462c0170d71570f3189e96f554660ab759"
+  },
+  "grunwald-1410": {
+   "commons": "File:Jan Matejko, Bitwa pod Grunwaldem.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Jan_Matejko%2C_Bitwa_pod_Grunwaldem.jpg",
+   "file": "e-grunwald-1410.jpg",
+   "sha256": "438f2223c55e7e8ab54863c52eb4f9d2533f220a8f77f3c62a042d5b9620dc69"
+  },
+  "jena-1806": {
+   "commons": "File:E.Jean.Horace.Vernet.Battleof.Jena1836.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/E.Jean.Horace.Vernet.Battleof.Jena1836.jpg",
+   "file": "e-jena-1806.jpg",
+   "sha256": "e26a95fe0bcee85aabbe14c73bd10ff608756d4cb3a9f5573a5e305a12b97ab2"
+  },
+  "kalmar-1397": {
+   "commons": "File:Kalmarunionsdokumentet (fladt foto).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Kalmarunionsdokumentet_%28fladt_foto%29.jpg",
+   "file": "e-kalmar-1397.jpg",
+   "sha256": "31420c04bb66524fbb89b814eb84d188da85812f97120598d407f260791811d7"
+  },
+  "karlowitz-1699": {
+   "commons": "File:Verdrag van Karlowitz tussen de keizer, Polen, Rusland, Venetië en Turkije, NG-VG-1-1787.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Verdrag_van_Karlowitz_tussen_de_keizer%2C_Polen%2C_Rusland%2C_Veneti%C3%AB_en_Turkije%2C_NG-VG-1-1787.jpg",
+   "file": "e-karlowitz-1699.jpg",
+   "sha256": "5af845cd0a239d875c2f7f23ed2fa1ce5ad0b8689b60cd0de2d364b55eed8eda"
+  },
+  "koenigsberg-1701": {
+   "commons": "File:Selbstkrönung Friedrichs I. in Preußen.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Selbstkr%C3%B6nung_Friedrichs_I._in_Preu%C3%9Fen.jpg",
+   "file": "e-koenigsberg-1701.jpg",
+   "sha256": "4a8d7975ecbcde3b2766c3d7f5a8c80e553bff9cd43ed5df820af80e17bb35f5"
+  },
+  "legnano-1176": {
+   "commons": "File:The battle of Legnano (1870), by Amos Cassioli.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/The_battle_of_Legnano_%281870%29%2C_by_Amos_Cassioli.jpg",
+   "file": "e-legnano-1176.jpg",
+   "sha256": "3019de8d836c2de91d22af4ffac932768cb9584570a306cab60940b312272cf0"
+  },
+  "leipzig-1813": {
+   "commons": "File:Declaration of victory after the Battle of Leipzig, 1813 (by Johann Peter Krafft).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Declaration_of_victory_after_the_Battle_of_Leipzig%2C_1813_%28by_Johann_Peter_Krafft%29.jpg",
+   "file": "e-leipzig-1813.jpg",
+   "sha256": "a9c63f34b9cb189e73191745c9c68ae44eb48cfeab63ed78b9a34ea7cb6ca344"
+  },
+  "lepanto-1571": {
+   "commons": "File:Battle of Lepanto 1571.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Battle_of_Lepanto_1571.jpg",
+   "file": "e-lepanto-1571.jpg",
+   "sha256": "d33055d639939b459b22102056892ae8b2966e54ec78abd17eb8db36d448148d"
+  },
+  "lublin-1569": {
+   "commons": "File:Lublin Union 1569.PNG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Lublin_Union_1569.PNG",
+   "file": "e-lublin-1569.png",
+   "sha256": "5bac535fc38fc09f62733c06e10918f2858dc791dd30c775688f4b92b0111c8e"
+  },
+  "lutzen-1632": {
+   "commons": "File:Gustav II Adolph of Sweden dies 1632 by Carl Wahlbom 1855.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Gustav_II_Adolph_of_Sweden_dies_1632_by_Carl_Wahlbom_1855.jpg",
+   "file": "e-lutzen-1632.jpg",
+   "sha256": "a9100b0640915596d822eba585939233ca0a71cb100b31ee9b3da790d49b5555"
+  },
+  "marchfeld-1278": {
+   "commons": "File:Battle on the Marchfeld (Ehrenspiegel des Hauses Österreich, 1555).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Battle_on_the_Marchfeld_%28Ehrenspiegel_des_Hauses_%C3%96sterreich%2C_1555%29.jpg",
+   "file": "e-marchfeld-1278.jpg",
+   "sha256": "6563662cd78ac1dcffd2223308552e0660b1dd99504d1e98974d6fd647aa1576"
+  },
+  "marengo-1800": {
+   "commons": "File:Lejeune - Bataille de Marengo.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Lejeune_-_Bataille_de_Marengo.jpg",
+   "file": "e-marengo-1800.jpg",
+   "sha256": "a5e57d59dd1e444d6fd2bfdee2fc894af9ad0e90bd984dce08a677457b250fb9"
+  },
+  "mohacs-1526": {
+   "commons": "File:Than Mór Mohácsi csata.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Than_M%C3%B3r_Moh%C3%A1csi_csata.jpg",
+   "file": "e-mohacs-1526.jpg",
+   "sha256": "5f97546ade8697f920999375bb6901d95491f66dbd8bae9718f97025e4cd5ef2"
+  },
+  "montana-blanca-1620": {
+   "commons": "File:The Battle of White Mountain (by Peter Snayers).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/The_Battle_of_White_Mountain_%28by_Peter_Snayers%29.jpg",
+   "file": "e-montana-blanca-1620.jpg",
+   "sha256": "30308f9bc06c047ab50f65f0be75b1fe38f61c89643360b83834adb1f4710313"
+  },
+  "morat-1476": {
+   "commons": "File:Schilling murten.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Schilling_murten.jpg",
+   "file": "e-morat-1476.jpg",
+   "sha256": "f39908a20323ace6bbe07f7bdff8631b986a3d188f0ce32337dcd02928dc5018"
+  },
+  "muhlberg-1547": {
+   "commons": "File:Carlos V en Mühlberg, by Titian, from Prado in Google Earth.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Carlos_V_en_M%C3%BChlberg%2C_by_Titian%2C_from_Prado_in_Google_Earth.jpg",
+   "file": "e-muhlberg-1547.jpg",
+   "sha256": "1bbdab09e1124fd12899d41911ca73a54c72846c239c17bc011527c076c6030c"
+  },
+  "najera-1367": {
+   "commons": "File:Battle najera froissart.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Battle_najera_froissart.jpg",
+   "file": "e-najera-1367.jpg",
+   "sha256": "caa733ef95c7e9b440e4f8194f2398863a322a123f27a982c859fa6542d87211"
+  },
+  "narva-1700": {
+   "commons": "File:Victory at Narva.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Victory_at_Narva.jpg",
+   "file": "e-narva-1700.jpg",
+   "sha256": "7f00595b1b175bc23757c520bcf6e08a6299182fd4b16b0595d9baccc1ce5305"
+  },
+  "navas-de-tolosa-1212": {
+   "commons": "File:Batalla de las Navas de Tolosa, por Francisco van Halen.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Batalla_de_las_Navas_de_Tolosa%2C_por_Francisco_van_Halen.jpg",
+   "file": "e-navas-de-tolosa-1212.jpg",
+   "sha256": "81efc4af0dbe3f18e7533af287009a31031b71e7f514b32097baf0fc84748968"
+  },
+  "nicopolis-1396": {
+   "commons": "File:Battle of Nicopol aftermath. The massacre of the Christians as revenge for the Rahova massacre.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Battle_of_Nicopol_aftermath._The_massacre_of_the_Christians_as_revenge_for_the_Rahova_massacre.jpg",
+   "file": "e-nicopolis-1396.jpg",
+   "sha256": "9f129c286c8b66574e78c7878c8ddcfcb89d1630d70be9a7e07402750fb48c43"
+  },
+  "nystad-1721": {
+   "commons": "File:Treaty of Nystad.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Treaty_of_Nystad.jpg",
+   "file": "e-nystad-1721.jpg",
+   "sha256": "f36074971aec4afdd698f7f7074aff8b28c30dcc48562bb6addf9e50c1ca5853"
+  },
+  "pirineos-1659": {
+   "commons": "File:Traite-Pyrenees.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Traite-Pyrenees.jpg",
+   "file": "e-pirineos-1659.jpg",
+   "sha256": "488044dd92b1b9920fd93e706f3f7f02db8f807b7755340b7de2458f3e3053df"
+  },
+  "poitiers-1356": {
+   "commons": "File:Battle-poitiers(1356).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Battle-poitiers%281356%29.jpg",
+   "file": "e-poitiers-1356.jpg",
+   "sha256": "dc9040af36982022e83083ba698a97578584d0b7875e7c99bc05cd9fcc71c620"
+  },
+  "poltava-1709": {
+   "commons": "File:Marten's Poltava.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Marten%27s_Poltava.jpg",
+   "file": "e-poltava-1709.jpg",
+   "sha256": "908090b8d73eb4083ebd4d5ccb9e88807a52320558d717ae5b5313d490c46702"
+  },
+  "pragmatica-1713": {
+   "commons": "File:Johann Gottfried Auerbach 004.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Johann_Gottfried_Auerbach_004.jpg",
+   "file": "e-pragmatica-1713.jpg",
+   "sha256": "243a6ccc6cce8b6002626014fc26587facfd857fbaba8779a50d2ddeafdf66e7"
+  },
+  "repartos-1772-1795": {
+   "commons": "File:The troelfth cake Le gateau des rois (BM J,4.178).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/The_troelfth_cake_Le_gateau_des_rois_%28BM_J%2C4.178%29.jpg",
+   "file": "e-repartos-1772-1795.jpg",
+   "sha256": "a14ce382a552745c561be22386c340fe3c946189355401be977be2570f8d50ab"
+  },
+  "rossbach-1757": {
+   "commons": "File:Schlacht bei Roßbach.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Schlacht_bei_Ro%C3%9Fbach.jpg",
+   "file": "e-rossbach-1757.jpg",
+   "sha256": "12816ecc72857fc51319d1683fb0466c18c0b6094f4691e7465a95fd7a56efbe"
+  },
+  "san-juan-luz-1660": {
+   "commons": "File:Louis XIV wedding.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Louis_XIV_wedding.jpg",
+   "file": "e-san-juan-luz-1660.jpg",
+   "sha256": "9816b20f17566c21a3a82c8fd5469b3ea321e1a88d4477579b3fca8325050590"
+  },
+  "san-quintin-1557": {
+   "commons": "File:Battle of Saint-Quentin by Palma il Giovane Royal Palace of Turin.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Battle_of_Saint-Quentin_by_Palma_il_Giovane_Royal_Palace_of_Turin.jpg",
+   "file": "e-san-quintin-1557.jpg",
+   "sha256": "2704a9d6632366ac0c1e7c5e15fd6e3a7d2dac08c93ae1d23ee72acd30583d55"
+  },
+  "tordesillas-1494": {
+   "commons": "File:Tratado de Tordesillas (Archivo General de Indias).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Tratado_de_Tordesillas_%28Archivo_General_de_Indias%29.jpg",
+   "file": "e-tordesillas-1494.jpg",
+   "sha256": "42df609362d65b775baf1549d4a8ad426a019d8f86e1df7304d2eb3e23162144"
+  },
+  "trafalgar-1805": {
+   "commons": "File:The Battle of Trafalgar by William Clarkson Stanfield.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/The_Battle_of_Trafalgar_by_William_Clarkson_Stanfield.jpg",
+   "file": "e-trafalgar-1805.jpg",
+   "sha256": "2d591f46280ff2eb84adce5517097f2ab1695bd42afed67c0e7311522aab33b5"
+  },
+  "union-1707": {
+   "commons": "File:Treaty of Union.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Treaty_of_Union.jpg",
+   "file": "e-union-1707.jpg",
+   "sha256": "876f30f0abe1ac649c2f76f6a6f1d0ea94dc905cc806a0214a4bf74077ed5184"
+  },
+  "utrecht-1713": {
+   "commons": "File:Afkondiging van de Vrede van Utrecht, 1713 Vredehandel tusschen den Koning van Vrankryk, en de Algemeene Staten, op den 11 van Grasmaent 1713 getekent (titel op object), RP-P-OB-83.360.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Afkondiging_van_de_Vrede_van_Utrecht%2C_1713_Vredehandel_tusschen_den_Koning_van_Vrankryk%2C_en_de_Algemeene_Staten%2C_op_den_11_van_Grasmaent_1713_getekent_%28titel_op_object%29%2C_RP-P-OB-83.360.jpg",
+   "file": "e-utrecht-1713.jpg",
+   "sha256": "0aa0e2cbc4b2131cc3ba2e36c935d52c82fbd91d429f1b5f2ec34c9db74b6158"
+  },
+  "valladolid-1469": {
+   "commons": "File:Ferdinand of Aragon, Isabella of Castile.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Ferdinand_of_Aragon%2C_Isabella_of_Castile.jpg",
+   "file": "e-valladolid-1469.jpg",
+   "sha256": "9424124788f5b6d9723146b4ae61e61ce4a33047b665e4f2f9927d3e17943b82"
+  },
+  "valmy-1792": {
+   "commons": "File:Valmy Battle painting.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Valmy_Battle_painting.jpg",
+   "file": "e-valmy-1792.jpg",
+   "sha256": "54636499ad899e616668082d25ebc60315a0c86e070e95009846bae76b64e5b4"
+  },
+  "varna-1444": {
+   "commons": "File:Stanisław von Chlebowski - Death of Władysław Jagiellon near Varna - MNK II-a-280 - National Museum in Kraków.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Stanis%C5%82aw_von_Chlebowski_-_Death_of_W%C5%82adys%C5%82aw_Jagiellon_near_Varna_-_MNK_II-a-280_-_National_Museum_in_Krak%C3%B3w.jpg",
+   "file": "e-varna-1444.jpg",
+   "sha256": "c40293a672f0ca7331738e7ec441190d7c01c3c827bdc1322bd62a96e2397c9f"
+  },
+  "versalles-1770": {
+   "commons": "File:Mariage de Louis XVI et de Marie-Antoinette le16 Mai 1770 dans la Chapelle de versailles - estampe - btv1b69491359.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Mariage_de_Louis_XVI_et_de_Marie-Antoinette_le16_Mai_1770_dans_la_Chapelle_de_versailles_-_estampe_-_btv1b69491359.jpg",
+   "file": "e-versalles-1770.jpg",
+   "sha256": "2253f8b921816c1ebcd8388945d26bf8d2b5c1a8f84177f25ff7eaeeaf469a31"
+  },
+  "viena-1683": {
+   "commons": "File:Vienna Battle 1683.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Vienna_Battle_1683.jpg",
+   "file": "e-viena-1683.jpg",
+   "sha256": "02299657d10f45090f9fe569eb31a9412a500df09949cefb4ad82bc847f559d0"
+  },
+  "wagram-1809": {
+   "commons": "File:Napoleon Wagram.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Napoleon_Wagram.jpg",
+   "file": "e-wagram-1809.jpg",
+   "sha256": "5bea01e623e2a44801d61ecaf963ca171d811fe2346ce37dcda7021c9eb4ea92"
+  },
+  "waterloo-1815": {
+   "commons": "File:Battle of Waterloo 1815.PNG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Battle_of_Waterloo_1815.PNG",
+   "file": "e-waterloo-1815.png",
+   "sha256": "5619191154e702f4d8e2f73435f883509777da6a1c2f2ddac8d076a28c6971ec"
+  },
+  "westfalia-1648": {
+   "commons": "File:Het sluiten van de Vrede van Munster Rijksmuseum SK-C-1683.jpeg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Het_sluiten_van_de_Vrede_van_Munster_Rijksmuseum_SK-C-1683.jpeg",
+   "file": "e-westfalia-1648.jpeg",
+   "sha256": "6510d08d7d8a465e7b829853711af14f54d4830e0197cdcf0b229c97bc2dd5a7"
+  }
+ },
+ "portraits": {
+  "ALB1HAB": {
+   "commons": "File:AlbrechtI.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/AlbrechtI.jpg",
+   "file": "p-ALB1HAB.jpg",
+   "sha256": "644cef0eb33f48e65ffa98280b38c87ec8dee8307387a59c89b272e5d766a62f",
+   "crop": [
+    9,
+    0,
+    437,
+    584
+   ]
+  },
+  "ALB2MEISSEN_LISTA": {
+   "commons": "File:Dresden Fürstenzug 083.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Dresden_F%C3%BCrstenzug_083.JPG",
+   "file": "p-ALB2MEISSEN.jpg",
+   "sha256": "e0442545f8be11bd364c32b8d956d1f583f0277c49df072d8ec9d3b1fd3c43d4",
+   "crop": [
+    179,
+    77,
+    589,
+    749
+   ]
+  },
+  "ALBERTINABADEN_LISTA": {
+   "commons": "File:Margravine Albertina Frederica of Baden-Durlach.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Margravine_Albertina_Frederica_of_Baden-Durlach.jpg",
+   "file": "p-ALBERTINABADEN.jpg",
+   "sha256": "fb86beff767af17da6f3e7765bc14a3eb80f24e038a306d081cb7bd72250a1d5",
+   "crop": [
+    166,
+    75,
+    923,
+    1328
+   ]
+  },
+  "ALF5ARAG": {
+   "commons": "File:Scuola napoletana forse da piero della francesca, ritratto di alfonso d'aragona, 1450-60 ca. (parigi, musée jacquemart-andré) 03.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Scuola_napoletana_forse_da_piero_della_francesca%2C_ritratto_di_alfonso_d%27aragona%2C_1450-60_ca._%28parigi%2C_mus%C3%A9e_jacquemart-andr%C3%A9%29_03.JPG",
+   "file": "p-ALF5ARAG.jpg",
+   "sha256": "de500a03b925beaff52e0ec3e798abb4b45c5517bced8eb068373a94c28afc86",
+   "crop": [
+    205,
+    0,
+    922,
+    1231
+   ]
+  },
+  "ALICEMONTAGU_LISTA": {
+   "commons": "File:Richard Neville, 5th Earl of Salisbury & wife.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Richard_Neville%2C_5th_Earl_of_Salisbury_%26_wife.jpg",
+   "file": "p-ALICEMONTAGU.jpg",
+   "sha256": "68ade78d19cd50c190e4784ff772f45bdad4b8428dbe9e32dd4fda70d82c370f",
+   "crop": [
+    1152,
+    0,
+    768,
+    1098
+   ]
+  },
+  "ALVISE_MOCENIGO_III_DOGE_641": {
+   "commons": "File:Alvise III Mocenigo doge.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Alvise_III_Mocenigo_doge.jpg",
+   "file": "p-ALVISE_MOCENIGO_III_DOGE.jpg",
+   "sha256": "72372bc8b884a1e6d76fa6e390114f490b03f664d7af8e673c4a2c9e2278b293"
+  },
+  "AMEDEO8SAB_642": {
+   "commons": "File:Ritratto di Amedeo VIII - Google Art Project.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Ritratto_di_Amedeo_VIII_-_Google_Art_Project.jpg",
+   "file": "p-AMEDEO8SAB.jpg",
+   "sha256": "620d3b4f3593270016976fea6a12854a48ed406a5fc248b2e774f12c68f51e31"
+  },
+  "ANAAUSTESP": {
+   "commons": "File:Ana de Austria, reina consorte de España (Museo Lázaro Galdiano).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Ana_de_Austria%2C_reina_consorte_de_Espa%C3%B1a_%28Museo_L%C3%A1zaro_Galdiano%29.jpg",
+   "file": "p-ANAAUSTESP.jpg",
+   "sha256": "1d59ed2f2b621cc9752c658378a0d800b4e0e15f95c63193783add92b21a1480"
+  },
+  "ANADINAMARCA": {
+   "commons": "File:Anne of Denmark in mourning.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Anne_of_Denmark_in_mourning.jpg",
+   "file": "p-ANADINAMARCA.jpg",
+   "sha256": "142b73073bca6768e8378d086d429a59a0dc0f36ea26ea56d34339e2173ffca2"
+  },
+  "ANANEVILLE_604": {
+   "commons": "File:AnneNevilleRous.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/AnneNevilleRous.jpg",
+   "file": "p-ANANEVILLE.jpg",
+   "sha256": "7ba5be097b19d522c03f806c15eb16d00ecf3852ce4a9318bbcfd542b36067b6"
+  },
+  "ANGELINABRANK_LISTA": {
+   "commons": "File:Krušedol monastery 49.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Kru%C5%A1edol_monastery_49.JPG",
+   "file": "p-ANGELINABRANK.jpg",
+   "sha256": "851e71e23e78f552d843e505001d4ed40b049fd0413f9b4c0de5b0baf00153ab",
+   "crop": [
+    217,
+    427,
+    807,
+    974
+   ]
+  },
+  "ANNASAXALBERT_LISTA": {
+   "commons": "File:Albrecht Achilles Gripsholm.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Albrecht_Achilles_Gripsholm.JPG",
+   "file": "p-ANNASAXALBERT.jpg",
+   "sha256": "87a49e1e427c5a67bf542f1ca6165bd4187b3b3c1292dc43a0ce63d24fd0c162",
+   "crop": [
+    692,
+    237,
+    536,
+    1131
+   ]
+  },
+  "ANTIPAPA_ALEJANDRO5_642": {
+   "commons": "File:Papa Alessandro V, di Cristofano dell'Altissimo, 1568-69 -FG.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Papa_Alessandro_V%2C_di_Cristofano_dell%27Altissimo%2C_1568-69_-FG.jpg",
+   "file": "p-ANTIPAPA_ALEJANDRO5.jpg",
+   "sha256": "8bb5c0991b4143c9799920a254445446e79bc72cbd460570ab905b113de34b26"
+  },
+  "ANTIPAPA_BENEDICTO13_642": {
+   "commons": "File:Benedicto XIII por Juan Rexach.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Benedicto_XIII_por_Juan_Rexach.jpg",
+   "file": "p-ANTIPAPA_BENEDICTO13.jpg",
+   "sha256": "22bc37cbbe604166e2307beb8f4819e741181e60bccfe8ea4d38fcc4c969bcd8"
+  },
+  "ANTIPAPA_JUAN23_642": {
+   "commons": "File:Tomba dell'antipapa giovanni xxiii, 13.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Tomba_dell%27antipapa_giovanni_xxiii%2C_13.JPG",
+   "file": "p-ANTIPAPA_JUAN23.jpg",
+   "sha256": "88d8a3d81a51a81c3bf8d9732e00aac3d066a76ecee469a7c7ed3a2a826fdc5b"
+  },
+  "BARTBURGHERSH_V14": {
+   "commons": "File:Burghersh 1430.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Burghersh_1430.jpg",
+   "file": "p-BARTBURGHERSH.jpg",
+   "sha256": "b96ed9c21e6db10cbf46c6c30be9f4344730b2fa6631a45cd5396e90faca8474"
+  },
+  "BEATRIZSICILIAPAL_LISTA": {
+   "commons": "File:Ruprecht und Gattin 2.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ruprecht_und_Gattin_2.jpg",
+   "file": "p-BEATRIZSICILIAPAL.jpg",
+   "sha256": "6e300f6b7baabc4aa2b51b3dca86633d755b952c614489318acba20dc10ea2b6",
+   "crop": [
+    640,
+    162,
+    640,
+    1450
+   ]
+  },
+  "BERENGPORTDEN_CIEN": {
+   "commons": "File:D. Berengária de Portugal, Rainha Consorte da Dinamarca - The Portuguese Genealogy (Genealogia dos Reis de Portugal).png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/D._Bereng%C3%A1ria_de_Portugal%2C_Rainha_Consorte_da_Dinamarca_-_The_Portuguese_Genealogy_%28Genealogia_dos_Reis_de_Portugal%29.png",
+   "file": "p-BERENGPORTDEN.png",
+   "sha256": "e3840ebfd7bd145ddb41fd19b57d7f3f644820bc78f4b6979335408415fdcf23",
+   "crop": [
+    696,
+    39,
+    464,
+    672
+   ]
+  },
+  "BERTUCCIO_VALIER_DOGE_641": {
+   "commons": "File:Bertuccio Valier (Pietro Liberi - Doge’s Palace).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Bertuccio_Valier_%28Pietro_Liberi_-_Doge%E2%80%99s_Palace%29.jpg",
+   "file": "p-BERTUCCIO_VALIER_DOGE.jpg",
+   "sha256": "b58d9f52db0550333b5153cff67e93319aa5485b3fd590a926df011d847fbe4d"
+  },
+  "BLANMARVISC": {
+   "commons": "File:Bianca Maria Visconti.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Bianca_Maria_Visconti.jpg",
+   "file": "p-BLANMARVISC.jpg",
+   "sha256": "43ceea3b0ce679571982b2cf2f350ff4bbfbf049d2a7512dc9f0cf9d09b9866e"
+  },
+  "CAR1BORG": {
+   "commons": "File:Charles the Bold 1460 (cropped).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Charles_the_Bold_1460_%28cropped%29.jpg",
+   "file": "p-CAR1BORG.jpg",
+   "sha256": "96023621fa6ac350a68fd2cfda2f3746e1a6f81850a1a2d2d0a1c122ddf6b37a"
+  },
+  "CAR1NEVERS_LISTA": {
+   "commons": "File:Baie 6 Charles de Bourgogne (Notre-Dame, Évreux).JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Baie_6_Charles_de_Bourgogne_%28Notre-Dame%2C_%C3%89vreux%29.JPG",
+   "file": "p-CAR1NEVERS.jpg",
+   "sha256": "368f7e9d62f49b6ced91f3e904c93f54a6e9a73c378e6131c8db8c5d2a7d157a",
+   "crop": [
+    231,
+    85,
+    857,
+    1110
+   ]
+  },
+  "CARLOS1ANJ_653": {
+   "commons": "File:Some Old Guy 2 (5642308121) (cropped).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Some_Old_Guy_2_%285642308121%29_%28cropped%29.jpg",
+   "file": "p-CARLOS1ANJ.jpg",
+   "sha256": "f5e1c768adf53cca6f2236a9bffadbedaccd8fdf7923a889b8d5e0f1249ee5b0"
+  },
+  "CARLOS2ESP": {
+   "commons": "File:Rey Carlos II de España.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Rey_Carlos_II_de_Espa%C3%B1a.jpg",
+   "file": "p-CARLOS2ESP.jpg",
+   "sha256": "54dcecb2fd0f156ff4d497eb7149f4eb29125bb1afda27472cfdc72ccfad232e"
+  },
+  "CARLOS3ESP": {
+   "commons": "File:Charles III of Spain high resolution.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Charles_III_of_Spain_high_resolution.jpg",
+   "file": "p-CARLOS3ESP.jpg",
+   "sha256": "45a2ab42eff082968094d72a5fbf0a0f6611a5f4ae98ab1f934b4a975465261e"
+  },
+  "CARLOS5": {
+   "commons": "File:Portrait of Charles V, Holy Roman Emperor, seated (1500–1558), formerly attributed to Titian (Alte Pinakothek, Munich) (3x4 cropped).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Portrait_of_Charles_V%2C_Holy_Roman_Emperor%2C_seated_%281500%E2%80%931558%29%2C_formerly_attributed_to_Titian_%28Alte_Pinakothek%2C_Munich%29_%283x4_cropped%29.jpg",
+   "file": "p-CARLOS5.jpg",
+   "sha256": "8c6948e454d63284796a3e2067f4d02fa373f4912d5d74c902bbc85364a0668f"
+  },
+  "CARLOS9SUE": {
+   "commons": "File:Karl IX.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Karl_IX.jpg",
+   "file": "p-CARLOS9SUE.jpg",
+   "sha256": "3ee4eaf22b6a47554468a1e6dfaf7e544d42667c3a621e0b1a178e55d5f2a289"
+  },
+  "CATAVISC": {
+   "commons": "File:Portret van Catherina Visconti, RP-P-OB-76.833(V) (cropped).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Portret_van_Catherina_Visconti%2C_RP-P-OB-76.833%28V%29_%28cropped%29.jpg",
+   "file": "p-CATAVISC.jpg",
+   "sha256": "d117aeecaddb1ff710048395365894f1e08419b4189a830b4bda7714d48879b5"
+  },
+  "CATHBRUNSAX_LISTA": {
+   "commons": "File:Friedrich der Streitbare.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Friedrich_der_Streitbare.jpg",
+   "file": "p-CATHBRUNSAX.jpg",
+   "sha256": "00fb469c31e044899b0e2fe5ed5855ccc921b0e33ce8986ff9445c2f262cf021",
+   "crop": [
+    532,
+    135,
+    648,
+    1662
+   ]
+  },
+  "CATHHENNEBERG_LISTA": {
+   "commons": "File:Friedrich Strenge Albrechtsburg A.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Friedrich_Strenge_Albrechtsburg_A.jpg",
+   "file": "p-CATHHENNEBERG.jpg",
+   "sha256": "3f6bde9164bfd5864719eb22cf51ea408632b9176f7bd6b5a4ce0e573decb472",
+   "crop": [
+    550,
+    59,
+    639,
+    1814
+   ]
+  },
+  "CHRISTIAN6DEN": {
+   "commons": "File:Christian-VI 1699-1746 Danmark-Norge-Rex.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Christian-VI_1699-1746_Danmark-Norge-Rex.jpg",
+   "file": "p-CHRISTIAN6DEN.jpg",
+   "sha256": "29f6d1d3f96c0c2b3fdc7387df2a443a1a8758da1d3884c8e977fbd78f9e4f9b"
+  },
+  "CHRISTIAN7DEN": {
+   "commons": "File:Christian VII 1772 by Roslin.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Christian_VII_1772_by_Roslin.jpg",
+   "file": "p-CHRISTIAN7DEN.jpg",
+   "sha256": "4fbd569e4d20b50e4cee7347bdb58f216f4ec0717555c9de3502b99e1b936e26"
+  },
+  "CONSTANZA1SIC_653": {
+   "commons": "File:Constance I.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Constance_I.png",
+   "file": "p-CONSTANZA1SIC.png",
+   "sha256": "3328ccddcda6c8edf25c94477cedceb0f37d5fd950127f9b166a6a292a135e18"
+  },
+  "CONSTANZAARAGMAL_LISTA": {
+   "commons": "File:Prisión de la última reina de Mallorca (Museo del Prado).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Prisi%C3%B3n_de_la_%C3%BAltima_reina_de_Mallorca_%28Museo_del_Prado%29.jpg",
+   "file": "p-CONSTANZAARAGMAL.jpg",
+   "sha256": "569895922b2fdb10e1c9978faa0874f4024c9ac4a8a0f5094e310957eb5358d7",
+   "crop": [
+    448,
+    248,
+    397,
+    624
+   ]
+  },
+  "CONSTHUNBOH_LISTA": {
+   "commons": "File:Predklasteri-klaster Porta Coeli-relief-Konstancie Uherska.jpeg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Predklasteri-klaster_Porta_Coeli-relief-Konstancie_Uherska.jpeg",
+   "file": "p-CONSTHUNBOH.jpeg",
+   "sha256": "9821850a0063be4311297f8a7359aa2b03b3dd359bd8df5f5e810d06dfe0fe41",
+   "crop": [
+    256,
+    171,
+    832,
+    1330
+   ]
+  },
+  "CONSTPORT_LISTA": {
+   "commons": "File:D. Constança de Portugal, Rainha Consorte de Castela - The Portuguese Genealogy (Genealogia dos Reis de Portugal).png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/D._Constan%C3%A7a_de_Portugal%2C_Rainha_Consorte_de_Castela_-_The_Portuguese_Genealogy_%28Genealogia_dos_Reis_de_Portugal%29.png",
+   "file": "p-CONSTPORT.png",
+   "sha256": "90f70e7beed10eba679815cb881df4d7ab5795c6ee2bb3c527e72f0b4a4e25d0",
+   "crop": [
+    512,
+    0,
+    768,
+    1024
+   ]
+  },
+  "CRISTIAN2DIN": {
+   "commons": "File:Lucas Cranach (I) - Bildnis Christians II., König von Dänemark (MbK, Leipzig).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Lucas_Cranach_%28I%29_-_Bildnis_Christians_II.%2C_K%C3%B6nig_von_D%C3%A4nemark_%28MbK%2C_Leipzig%29.jpg",
+   "file": "p-CRISTIAN2DIN.jpg",
+   "sha256": "b83a5c29e3d5e98ddfa57bc5f2e34ce9c738ede2e7db784ff4b45127cca242c6"
+  },
+  "DAVID6GEO_653": {
+   "commons": "File:David Narin, Gelati Monastery, south-east chapel, west wall.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/David_Narin%2C_Gelati_Monastery%2C_south-east_chapel%2C_west_wall.jpg",
+   "file": "p-DAVID6GEO.jpg",
+   "sha256": "4c43284dc8a8b08830867d9f0867e328894756482cc75d4510693413b940b816"
+  },
+  "DEMETRIO2GEO_653": {
+   "commons": "File:Georgian fresco 23.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Georgian_fresco_23.jpg",
+   "file": "p-DEMETRIO2GEO.jpg",
+   "sha256": "48c52b64f9ffa700de8b0b75a1d43f2fb1ebba3f352aa141a1c58b3f67753cb0"
+  },
+  "DOMENICO_CONTARINI_DOGE_641": {
+   "commons": "File:Nicolas Regnier - Ritratto del procuratore Domenico Contarini - Gallerie dell'Accademia.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Nicolas_Regnier_-_Ritratto_del_procuratore_Domenico_Contarini_-_Gallerie_dell%27Accademia.jpg",
+   "file": "p-DOMENICO_CONTARINI_DOGE.jpg",
+   "sha256": "a2f6e5db0764210699b264e644993c18f73c3f42e352020ef22cf7df1e722fef"
+  },
+  "EBERHARD3WURTT_LISTA": {
+   "commons": "File:900-49 Ratssitzung Eberhard der Milde.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/900-49_Ratssitzung_Eberhard_der_Milde.jpg",
+   "file": "p-EBERHARD3WURTT.jpg",
+   "sha256": "bd77eb68cd8ca110cf6e3519ecddefb3cc0eb46942b2ed1b88fa07a6b6d5aed7",
+   "crop": [
+    280,
+    411,
+    560,
+    493
+   ]
+  },
+  "EDMUNDLANGLEY_604": {
+   "commons": "File:Edmund of Langley remonstrating with the King of Portugal - Chronique d' Angleterre (Volume III) (late 15th C), f.186r - BL Royal MS 14 E IV.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Edmund_of_Langley_remonstrating_with_the_King_of_Portugal_-_Chronique_d%27_Angleterre_%28Volume_III%29_%28late_15th_C%29%2C_f.186r_-_BL_Royal_MS_14_E_IV.png",
+   "file": "p-EDMUNDLANGLEY.png",
+   "sha256": "04de911bb0fd8759020b7f596f7e8d473516abca7702a051c41138c505eb0683"
+  },
+  "EDMUNDTUDOR_604": {
+   "commons": "File:Edmwnd Tudur.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Edmwnd_Tudur.jpg",
+   "file": "p-EDMUNDTUDOR.jpg",
+   "sha256": "06a9f4a83c9a123f0bbd1efc0a2bd635a7e613d5c2a788e5fc8a33692d61d90b"
+  },
+  "EDUARDO4ING_604": {
+   "commons": "File:Edward IV Plantagenet.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Edward_IV_Plantagenet.jpg",
+   "file": "p-EDUARDO4ING.jpg",
+   "sha256": "46989200b24be0e9025040d37d38395da772179a8f1ec26f88751076b7ff7cb4"
+  },
+  "EDUARDO5ING_604": {
+   "commons": "File:Edward V. Royal Window Canterbury Cathedral.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Edward_V._Royal_Window_Canterbury_Cathedral.jpg",
+   "file": "p-EDUARDO5ING.jpg",
+   "sha256": "2ed80ad14912252599d52cc296a703e6968009e36e9ca27244173197919156b1"
+  },
+  "EDWARDWESTMINSTER_604": {
+   "commons": "File:EdwardPrinceOfWalesBeauchampPagaent.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/EdwardPrinceOfWalesBeauchampPagaent.jpg",
+   "file": "p-EDWARDWESTMINSTER.jpg",
+   "sha256": "d9a680d6cfef33b0ffafbaa427fcd45fcbed9296cda49baceb16ca98208115ea"
+  },
+  "ENRIQ3ING_653": {
+   "commons": "File:HenryIII.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/HenryIII.jpg",
+   "file": "p-ENRIQ3ING.jpg",
+   "sha256": "7207fd4e3d056022d56bfa82defb5f527c55ab1765c9c9261bd98ca0c90701b8"
+  },
+  "ENRIQ5ING_604": {
+   "commons": "File:Henry V Corpus Christi MS 213.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Henry_V_Corpus_Christi_MS_213.png",
+   "file": "p-ENRIQ5ING.png",
+   "sha256": "1a31ccbca6141158224ee40a5364037483347ece6431b392cb43622f4d1ba6f6"
+  },
+  "ENRIQ7ING_604": {
+   "commons": "File:Enrique VII de Inglaterra, por un artista anónimo.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Enrique_VII_de_Inglaterra%2C_por_un_artista_an%C3%B3nimo.jpg",
+   "file": "p-ENRIQ7ING.jpg",
+   "sha256": "98bf71ef87f2fbae2dfa91a02775a7aeba2ecbf4716b3ad00030b8f92b1aabd2"
+  },
+  "ENRIQUE2BRAND_641": {
+   "commons": "File:Siegesallee 09 Heinrich das Kind.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Siegesallee_09_Heinrich_das_Kind.jpg",
+   "file": "p-ENRIQUE2BRAND.jpg",
+   "sha256": "7322639a9c1c9cda94709971bf04544b109859f8335ca2c05cf4706fd2c6ea9f"
+  },
+  "FED1HERM": {
+   "commons": "File:Frederick III the Fair.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Frederick_III_the_Fair.jpg",
+   "file": "p-FED1HERM.jpg",
+   "sha256": "476a49cec469ab59c046252da12eba966eb160612d11e4175d39c880213713f1",
+   "crop": [
+    10,
+    0,
+    439,
+    585
+   ]
+  },
+  "FED2HOH": {
+   "commons": "File:Frederick II and eagle.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Frederick_II_and_eagle.jpg",
+   "file": "p-FED2HOH.jpg",
+   "sha256": "d79a61118f43a6331da85fc038684cbcb276072b75fe1462efa3ba054c338302",
+   "crop": [
+    0,
+    12,
+    593,
+    789
+   ]
+  },
+  "FED3HAB": {
+   "commons": "File:Frederick III, Holy Roman Emperor (Burgkmair).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Frederick_III%2C_Holy_Roman_Emperor_%28Burgkmair%29.jpg",
+   "file": "p-FED3HAB.jpg",
+   "sha256": "4eb9100b85f0b103fe9600fc2f3c845d2470ca1c55d2e00ff0ffb970e796b27b",
+   "crop": [
+    0,
+    109,
+    1024,
+    1363
+   ]
+  },
+  "FEDERICO1SUE": {
+   "commons": "File:Fredrik av Hessen.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Fredrik_av_Hessen.jpg",
+   "file": "p-FEDERICO1SUE.jpg",
+   "sha256": "5f78e37111866cb606a448b9702c366a172541860dcfbd8755d21c3db1998370"
+  },
+  "FEL1CAST": {
+   "commons": "File:Juan de Flandes, Kunsthistorisches Museum Wien, Gemäldegalerie - Philipp der Schöne (1478-1506) - GG 3872.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Juan_de_Flandes%2C_Kunsthistorisches_Museum_Wien%2C_Gem%C3%A4ldegalerie_-_Philipp_der_Sch%C3%B6ne_%281478-1506%29_-_GG_3872.jpg",
+   "file": "p-FEL1CAST.jpg",
+   "sha256": "8482c2b7fb44e514a1ed838156d3c3eb9f91034f4d9c7a415d5284538f582d56"
+  },
+  "FELIPLANC_CIEN": {
+   "commons": "File:Filipa de Lencastre, Rainha de Portugal - The Portuguese Genealogy (Genealogia dos Reis de Portugal).png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Filipa_de_Lencastre%2C_Rainha_de_Portugal_-_The_Portuguese_Genealogy_%28Genealogia_dos_Reis_de_Portugal%29.png",
+   "file": "p-FELIPLANC.png",
+   "sha256": "7582b708cc38ce204f7c193aec9492b974e2b719ce62eceed366ad006b48a813",
+   "crop": [
+    368,
+    0,
+    726,
+    1477
+   ]
+  },
+  "FERN1EMP": {
+   "commons": "File:Hans Bocksberger der Aeltere 001.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Hans_Bocksberger_der_Aeltere_001.jpg",
+   "file": "p-FERN1EMP.jpg",
+   "sha256": "62be77489efdf5b7a422377f9ce42589b2663faa3db38feb2bafbb7b1d0ec31b"
+  },
+  "FERN1NAP_653": {
+   "commons": "File:Ferdinando I Napoli.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Ferdinando_I_Napoli.JPG",
+   "file": "p-FERN1NAP.jpg",
+   "sha256": "386c00df9f0070766a28d242137b702768467d5411281d9ae3dc404659f2e692"
+  },
+  "FRAN1SFOR": {
+   "commons": "File:Francesco Sforza.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Francesco_Sforza.jpg",
+   "file": "p-FRAN1SFOR.jpg",
+   "sha256": "28483ca2c0d24febdf7ab22cd8f1b0af497aef6a41b3facf66b7e95b30a36bd9"
+  },
+  "FRANCESCO_LOREDAN_DOGE_641": {
+   "commons": "File:Doge Francesco Loredan.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Doge_Francesco_Loredan.jpg",
+   "file": "p-FRANCESCO_LOREDAN_DOGE.jpg",
+   "sha256": "84344871eb9755acc59517d94359fcc076ce73e7f90700c762fe6bbd53264516"
+  },
+  "FRANCESCO_MOLIN_DOGE_641": {
+   "commons": "File:Francesco Molin by Justus de Corte 01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Francesco_Molin_by_Justus_de_Corte_01.jpg",
+   "file": "p-FRANCESCO_MOLIN_DOGE.jpg",
+   "sha256": "a80e5111bd9d2dfe1bab2f96340aff1d6d963d9e3b19362d9176e3ae2946534d"
+  },
+  "FRANCOIS2BRET_CIEN": {
+   "commons": "File:François II de Bretagne priant.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Fran%C3%A7ois_II_de_Bretagne_priant.jpg",
+   "file": "p-FRANCOIS2BRET.jpg",
+   "sha256": "34e319162908e629d5a9686e30a2d0c206c13591a9812464409edfb254c55487",
+   "crop": [
+    255,
+    336,
+    794,
+    975
+   ]
+  },
+  "FRED1DEN_653": {
+   "commons": "File:Frederik1dk.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Frederik1dk.jpg",
+   "file": "p-FRED1DEN.jpg",
+   "sha256": "5777acb151e3b171ac1047ab4bf5f9f4eacca9a285bed74db60a295d7e67dc0b"
+  },
+  "FRED1MEISSEN_LISTA": {
+   "commons": "File:Eisenach Georgenkirche - Friedrich der Freidige 2.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Eisenach_Georgenkirche_-_Friedrich_der_Freidige_2.jpg",
+   "file": "p-FRED1MEISSEN.jpg",
+   "sha256": "6260ae37bc7942b386e0cdffde54dd21532595c8a62c8dedf42df470f5b59164",
+   "crop": [
+    256,
+    0,
+    870,
+    960
+   ]
+  },
+  "FRED4DEN": {
+   "commons": "File:Balthasar Denner - Portrait of King Frederik IV of Denmark-Norway - NG.M.00176 - National Museum of Art, Architecture and Design.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Balthasar_Denner_-_Portrait_of_King_Frederik_IV_of_Denmark-Norway_-_NG.M.00176_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+   "file": "p-FRED4DEN.jpg",
+   "sha256": "2a28a68b428a7d1f2b535ecf998e250197bf63b4bff71c8afb3dc21b262f692b"
+  },
+  "FRED5DEN": {
+   "commons": "File:Frederik V, King of Denmark (Carl Gustav Pilo) - Nationalmuseum - 19318.tif",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Frederik_V%2C_King_of_Denmark_%28Carl_Gustav_Pilo%29_-_Nationalmuseum_-_19318.tif",
+   "file": "p-FRED5DEN.jpg",
+   "sha256": "4729bad106e19fd5c73888052ed0ae802dbfcc05748b079d3c426c466bd4d7b5"
+  },
+  "FREDWIL1PRU": {
+   "commons": "File:Antoine Pesne - König Friedrich Wilhelm I. von Preußen (ca. 1733).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Antoine_Pesne_-_K%C3%B6nig_Friedrich_Wilhelm_I._von_Preu%C3%9Fen_%28ca._1733%29.jpg",
+   "file": "p-FREDWIL1PRU.jpg",
+   "sha256": "b91b9c254f8143147e357ea5a28ba884abc6c16362f9c7d6e73a82c11f808f01"
+  },
+  "FREDWIL3PRU": {
+   "commons": "File:Friedrich Wilhelm III of Prussia - Lawrence 1814-18.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Friedrich_Wilhelm_III_of_Prussia_-_Lawrence_1814-18.jpg",
+   "file": "p-FREDWIL3PRU.jpg",
+   "sha256": "7242c6621018641853496ac0285186ddfe2aad8a96309ccce4a8183c5e9ae3b6"
+  },
+  "FRIEDRICHBADENUTR_CIEN": {
+   "commons": "File:Baden-Baden-Stiftskirche-Grabmal Markgraf Friedrich IV-08+1517-gje.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Baden-Baden-Stiftskirche-Grabmal_Markgraf_Friedrich_IV-08%2B1517-gje.jpg",
+   "file": "p-FRIEDRICHBADENUTR.jpg",
+   "sha256": "1606a91d6687791886e23fa0ce28372217b57830cee43bf39ba1a417010381b0",
+   "crop": [
+    77,
+    115,
+    922,
+    727
+   ]
+  },
+  "GAL2VISC": {
+   "commons": "File:Cristofano dell'altissimo, galeazzo II visconti, 1556.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Cristofano_dell%27altissimo%2C_galeazzo_II_visconti%2C_1556.JPG",
+   "file": "p-GAL2VISC.jpg",
+   "sha256": "1ef5f9093b8419d35805bd2abfd731f526a7bedec671d42c7d7a214a13536ea7"
+  },
+  "GALMARSFOR": {
+   "commons": "File:Piero Pollaiuolo Portrait of Galeazzo Maria Sforza.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Piero_Pollaiuolo_Portrait_of_Galeazzo_Maria_Sforza.jpg",
+   "file": "p-GALMARSFOR.jpg",
+   "sha256": "4aef37bd8f1364e27a86248126dfc3764b14a183443a15f2f5f8d478046b406c"
+  },
+  "GEORGECLARENCE_604": {
+   "commons": "File:George Plantagenet, Duke of Clarence.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/George_Plantagenet%2C_Duke_of_Clarence.jpg",
+   "file": "p-GEORGECLARENCE.jpg",
+   "sha256": "bec6d93fcd0281db66b32706c0fa50698e192a20753e6a69926ef712f8d1e570"
+  },
+  "GIOVANNI_CORNER_I_DOGE_641": {
+   "commons": "File:Giovanni I Cornaro Ricci.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Giovanni_I_Cornaro_Ricci.jpg",
+   "file": "p-GIOVANNI_CORNER_I_DOGE.jpg",
+   "sha256": "12801a08e230a2a6cc1472a234ddce57742ec53ea368223dcfab2b8494fabe0e"
+  },
+  "GIOVANNI_PESARO_DOGE_641": {
+   "commons": "File:Doge Pesaro Palazzo Ducale.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Doge_Pesaro_Palazzo_Ducale.jpg",
+   "file": "p-GIOVANNI_PESARO_DOGE.jpg",
+   "sha256": "0461efa0f06b4e831daae3cba831d6aa88f741325a8d8f77cdc9263fe3269825"
+  },
+  "GOTZBERLICHINGEN": {
+   "commons": "File:Götz von Berlichingen.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/G%C3%B6tz_von_Berlichingen.jpg",
+   "file": "p-GOTZBERLICHINGEN.jpg",
+   "sha256": "953f671f4cde6668276b911fd834b1550617174b04d0dbf99eed376903c5cc07",
+   "crop": [
+    98,
+    82,
+    457,
+    614
+   ]
+  },
+  "GUIDOBALDO2ROVERE_653": {
+   "commons": "File:Titian (Tiziano Vecellio) - Portrait of Guidobaldo II della Rovere, Duke of Urbino - 1956.7.1 - Yale University Art Gallery.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Titian_%28Tiziano_Vecellio%29_-_Portrait_of_Guidobaldo_II_della_Rovere%2C_Duke_of_Urbino_-_1956.7.1_-_Yale_University_Art_Gallery.jpg",
+   "file": "p-GUIDOBALDO2ROVERE.jpg",
+   "sha256": "a40be3cae8e1d35b71a2f66142a4c204320427a57761e32bf3e6677caf474bee"
+  },
+  "GUSTAV3SUE": {
+   "commons": "File:GustavIII.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/GustavIII.jpg",
+   "file": "p-GUSTAV3SUE.jpg",
+   "sha256": "a2dc1f4ddf4403b12a0d0150b73e25ae5e03560c72325f4ae19f85a83993950d"
+  },
+  "HUGOCOURTENAYKG_V14": {
+   "commons": "File:Courtenay 1430.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Courtenay_1430.jpg",
+   "file": "p-HUGOCOURTENAYKG.jpg",
+   "sha256": "f0d9565696cb4918a65e4c59c0480b77e02fb8fb08b6357bda480563666c2d76"
+  },
+  "ISAB1B_LISTA": {
+   "commons": "File:Busta Eliška Přemyslovna.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Busta_Eli%C5%A1ka_P%C5%99emyslovna.jpg",
+   "file": "p-ISAB1B.jpg",
+   "sha256": "e45a7ed845f8b5796345ff07cc0b5c5549f2b98542116422f5c9336543807a4e",
+   "crop": [
+    192,
+    19,
+    957,
+    931
+   ]
+  },
+  "ISABELNEVILLE_604": {
+   "commons": "File:IsabelNevilleRousRoll.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/IsabelNevilleRousRoll.jpg",
+   "file": "p-ISABELNEVILLE.jpg",
+   "sha256": "720eb29b3d9320a6fed456ad04fc5643ec2ed929e6f3ff601d4793a07ab46a99"
+  },
+  "ISABELSTUARTPAL": {
+   "commons": "File:Elizabeth, Queen of Bohemia from NPG.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Elizabeth%2C_Queen_of_Bohemia_from_NPG.jpg",
+   "file": "p-ISABELSTUARTPAL.jpg",
+   "sha256": "f899fcdbef470c5dd677f405f7cb07fd0b72349524f28b848325353e7fb1444d"
+  },
+  "ISABELVALOISESP": {
+   "commons": "File:Isabel de Valois2..jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Isabel_de_Valois2..jpg",
+   "file": "p-ISABELVALOISESP.jpg",
+   "sha256": "ab198aa7cf8b0d5c25002708c7621faf3e638ee12a2cd70b424664dbf7e35342"
+  },
+  "ISABELYORK_604": {
+   "commons": "File:British School, 16th century - Elizabeth of York (1465-1503) - RCIN 403447 - Royal Collection.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/British_School%2C_16th_century_-_Elizabeth_of_York_%281465-1503%29_-_RCIN_403447_-_Royal_Collection.jpg",
+   "file": "p-ISABELYORK.jpg",
+   "sha256": "ea5baea04675d395de5b47ded31f1e8e878277406843f277db8b556a87a4a3a5"
+  },
+  "ISABPORTEMP": {
+   "commons": "File:La emperatriz Isabel de Portugal, por Tiziano (cropped).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/La_emperatriz_Isabel_de_Portugal%2C_por_Tiziano_%28cropped%29.jpg",
+   "file": "p-ISABPORTEMP.jpg",
+   "sha256": "96cf65904828e25886805f7fcbfbf88c7c9057805aa81a0ca19e9cc8a2c6c8cf",
+   "crop": [
+    66,
+    0,
+    899,
+    1197
+   ]
+  },
+  "JACOBO2ING": {
+   "commons": "File:King James II by Sir Godfrey Kneller, Bt.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/King_James_II_by_Sir_Godfrey_Kneller%2C_Bt.jpg",
+   "file": "p-JACOBO2ING.jpg",
+   "sha256": "38c0090734660bc1d07ea81befae6ac8cb153440594178fbf1a3a09b3e3b55af"
+  },
+  "JEANNEFLANDERSBRET_LISTA": {
+   "commons": "File:Français 76, fol. 61r.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Fran%C3%A7ais_76%2C_fol._61r.jpg",
+   "file": "p-JEANNEFLANDERSBRET.jpg",
+   "sha256": "747728b624051b84fb61cca4a6de565cd4b2330038a012792a316c13e9955368",
+   "crop": [
+    63,
+    49,
+    963,
+    1004
+   ]
+  },
+  "JOANBEAUFORTSCOT_LISTA": {
+   "commons": "File:JoanBeaufortandJames.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/JoanBeaufortandJames.jpg",
+   "file": "p-JOANBEAUFORTSCOT.jpg",
+   "sha256": "40eb0e0d7d4a92613f7607b270e94e8482353689e5b9759a9571f7c0cef21989",
+   "crop": [
+    576,
+    37,
+    664,
+    1155
+   ]
+  },
+  "JOHN1HOL_LISTA": {
+   "commons": "File:Jan de I, PA05217.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Jan_de_I%2C_PA05217.jpg",
+   "file": "p-JOHN1HOL.jpg",
+   "sha256": "a62433b8d69efcd9bf84f13cf5b3a273caf01d6cfd50fcff183a8092f5f600c5",
+   "crop": [
+    216,
+    312,
+    848,
+    1093
+   ]
+  },
+  "JOHN4NASSAU_CIEN": {
+   "commons": "File:Bernaert van Orley (Netherlandish - Johan IV van Nassau and His Wife Maria van Loon-Heinsberg - Google Art Project.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Bernaert_van_Orley_%28Netherlandish_-_Johan_IV_van_Nassau_and_His_Wife_Maria_van_Loon-Heinsberg_-_Google_Art_Project.jpg",
+   "file": "p-JOHN4NASSAU.jpg",
+   "sha256": "1bb022fc78528a66eacd1a2f0c3696d36cb455e3635a2e54ec7d7efbfecca950",
+   "crop": [
+    13,
+    216,
+    563,
+    640
+   ]
+  },
+  "JOHNMONTPRET_LISTA": {
+   "commons": "File:Jan z Montfortu.gif",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Jan_z_Montfortu.gif",
+   "file": "p-JOHNMONTPRET.gif",
+   "sha256": "46d045180a78d0ab6dbcfe8fd547a1b1e2716002ca73dced31872a92024980d6",
+   "crop": [
+    47,
+    272,
+    373,
+    1086
+   ]
+  },
+  "JUAN2BRAND_641": {
+   "commons": "File:Patene Chorin.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Patene_Chorin.JPG",
+   "file": "p-JUAN2BRAND.jpg",
+   "sha256": "afbde28968f6be1ecf954ee215e82733aada02e3acbd11bb62a481d551454e8f"
+  },
+  "JUANA1CAST": {
+   "commons": "File:Juan de Flandes 003.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Juan_de_Flandes_003.jpg",
+   "file": "p-JUANA1CAST.jpg",
+   "sha256": "fb8eea0525c7fb0564a94cb3d4ea1993598db5beb6b1789c8005c83db1661b7a"
+  },
+  "JUANASEYMOUR": {
+   "commons": "File:Hans Holbein the Younger - Jane Seymour, Queen of England - Google Art Project.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Hans_Holbein_the_Younger_-_Jane_Seymour%2C_Queen_of_England_-_Google_Art_Project.jpg",
+   "file": "p-JUANASEYMOUR.jpg",
+   "sha256": "dec50d69808f77f380f2651687f804719c2f0b2eb44418dd70627e4bec598d87"
+  },
+  "JUANGRAILLYCAPTAL_V14": {
+   "commons": "File:De Grailly 1430.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/De_Grailly_1430.jpg",
+   "file": "p-JUANGRAILLYCAPTAL.jpg",
+   "sha256": "951943698bc040316ab95c228695e83185d1bd75356be4c4954565c981557964"
+  },
+  "JUANGREYROTH_V14": {
+   "commons": "File:Grey 1430.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Grey_1430.jpg",
+   "file": "p-JUANGREYROTH.jpg",
+   "sha256": "934e4fac47bec195673556912ab1ad9d92a7518af33f228b6699de41210ab92f"
+  },
+  "JUANLISLE_V14": {
+   "commons": "File:De Lisle.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/De_Lisle.jpg",
+   "file": "p-JUANLISLE.jpg",
+   "sha256": "9c223036ea951c69112a991a4c63f68a90518df55a466b296b5d277a17a208b0"
+  },
+  "LEONORPOR": {
+   "commons": "File:Hans Burgkmair d. Ä. 006.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Hans_Burgkmair_d._%C3%84._006.jpg",
+   "file": "p-LEONORPOR.jpg",
+   "sha256": "78f626517d5a49c3e2b024ef69c3be07c3b21cc5e439319710a3e83a81369766",
+   "crop": [
+    0,
+    109,
+    1004,
+    1335
+   ]
+  },
+  "LEONORTOLEDO": {
+   "commons": "File:Bronzino, Agnolo - Eleonora of Toledo - National Gallery in Prague.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Bronzino%2C_Agnolo_-_Eleonora_of_Toledo_-_National_Gallery_in_Prague.jpg",
+   "file": "p-LEONORTOLEDO.jpg",
+   "sha256": "72232c8f0350f566ed20215b98b1a2d60d736cb86a4fcd4f7dcbbad3998d3497"
+  },
+  "LUDOVSFOR": {
+   "commons": "File:Pala Sforzesca - detail 01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Pala_Sforzesca_-_detail_01.jpg",
+   "file": "p-LUDOVSFOR.jpg",
+   "sha256": "08f81e98ff51cf896a7a76a2893b02f0dd0a0ce7d0c970d1c40ab8dba640c873"
+  },
+  "LUIS1ANJOU_653": {
+   "commons": "File:Louis-I-Anjou.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Louis-I-Anjou.jpg",
+   "file": "p-LUIS1ANJOU.jpg",
+   "sha256": "6ade98ef3105673e4082ea02b886d250550fa8463ef5dbf0f292e31ec38442bb"
+  },
+  "LUIS2ANJOU_653": {
+   "commons": "File:15th-century unknown painters - Louis II of Anjou - WGA23561.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/15th-century_unknown_painters_-_Louis_II_of_Anjou_-_WGA23561.jpg",
+   "file": "p-LUIS2ANJOU.jpg",
+   "sha256": "2a20ba5356a284b503651da658a28e7e7d816a6fdab1fd52517694eaf98b05b3"
+  },
+  "LUIS4": {
+   "commons": "File:Deutsch 19. Jahrhundert - Kaiser Ludwig der Bayer - 4329 - Bavarian State Painting Collections.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Deutsch_19._Jahrhundert_-_Kaiser_Ludwig_der_Bayer_-_4329_-_Bavarian_State_Painting_Collections.jpg",
+   "file": "p-LUIS4.jpg",
+   "sha256": "cccb52df1e83432e133aef3726931a56b3833737f69972e93d3e29afb8950d46",
+   "crop": [
+    0,
+    19,
+    674,
+    902
+   ]
+  },
+  "MARCANTONIO_MEMMO_DOGE_641": {
+   "commons": "File:Marcantoniomemmogemvlbassano hi.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Marcantoniomemmogemvlbassano_hi.jpg",
+   "file": "p-MARCANTONIO_MEMMO_DOGE.jpg",
+   "sha256": "497d2b98da093a142d59c363f69457cc8eb0df35df823c0243a68acd203d3bb8"
+  },
+  "MARCO_FOSCARINI_DOGE_641": {
+   "commons": "File:Doge Marco Foscarini.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Doge_Marco_Foscarini.jpg",
+   "file": "p-MARCO_FOSCARINI_DOGE.jpg",
+   "sha256": "fa8d94755673f3e8aff1c7a2893e447eb46256bd515ff4d624719f0a993942d4"
+  },
+  "MARGANGULEMA": {
+   "commons": "File:Jean Clouet (Attributed) - Portrait of Marguerite of Navarre - Google Art Project.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Jean_Clouet_%28Attributed%29_-_Portrait_of_Marguerite_of_Navarre_-_Google_Art_Project.jpg",
+   "file": "p-MARGANGULEMA.jpg",
+   "sha256": "40a148609da5a440c498ed5037dda16206b679e40561d7ef24454327e75aeff3"
+  },
+  "MARGARETTUDOR": {
+   "commons": "File:Daniel Mytens (c. 1590-1647) - Margaret Tudor, Queen of Scotland (1489-1541) - RCIN 401181 - Royal Collection.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Daniel_Mytens_%28c._1590-1647%29_-_Margaret_Tudor%2C_Queen_of_Scotland_%281489-1541%29_-_RCIN_401181_-_Royal_Collection.jpg",
+   "file": "p-MARGARETTUDOR.jpg",
+   "sha256": "6844ca52befdbe5a7f603049ed570ad460ef2fac0ccabf5fa7d115ef3039b54d"
+  },
+  "MARGTHURBRAND_LISTA": {
+   "commons": "File:Johann Cicero.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Johann_Cicero.jpg",
+   "file": "p-MARGTHURBRAND.jpg",
+   "sha256": "6397950aec472045623a793caaca5a88c330667aa6669eb4ecb56dcf9df1b137",
+   "crop": [
+    638,
+    231,
+    580,
+    1061
+   ]
+  },
+  "MARGVALOIS": {
+   "commons": "File:Marguerite de Valois vers 1574.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Marguerite_de_Valois_vers_1574.jpg",
+   "file": "p-MARGVALOIS.jpg",
+   "sha256": "76541da20136266eb91099f77fbadd4d89d919a9cbeb3600fc9d48e085c1bd16"
+  },
+  "MARGYORK_604": {
+   "commons": "File:Margaret of York.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Margaret_of_York.jpg",
+   "file": "p-MARGYORK.jpg",
+   "sha256": "311a2dfbc73d9dba319a19b5d82fda1d07a3f42521fdea2e37b0b79873116891"
+  },
+  "MARIA1ING": {
+   "commons": "File:Anthonis Mor 001 (cropped).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Anthonis_Mor_001_%28cropped%29.jpg",
+   "file": "p-MARIA1ING.jpg",
+   "sha256": "63312dba656e63787bfd51ae946f38e6ed5db8627ded20b2230f13b7a48260ac",
+   "crop": [
+    61,
+    0,
+    568,
+    757
+   ]
+  },
+  "MARIAAMALIASAJ_CIEN": {
+   "commons": "File:Maria Amalia of Saxony.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Maria_Amalia_of_Saxony.jpg",
+   "file": "p-MARIAAMALIASAJ.jpg",
+   "sha256": "a5897535ca08053bfb23882c6dce28e704b9aebf885587d8ae20658cba6a9506",
+   "crop": [
+    193,
+    443,
+    960,
+    1256
+   ]
+  },
+  "MARIABORG": {
+   "commons": "File:Mary of Burgundy (1458–1482), by Netherlandish or South German School of the late 15th Century.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Mary_of_Burgundy_%281458%E2%80%931482%29%2C_by_Netherlandish_or_South_German_School_of_the_late_15th_Century.jpg",
+   "file": "p-MARIABORG.jpg",
+   "sha256": "3f197312c24729ee76a8717715bab3273c9dc1fd3f5a53f23f76b5311dbc8c83"
+  },
+  "MARIACALABRIA_LISTA": {
+   "commons": "File:Maestro durazzesco (seguace dei f.lli bertini), sepolcro di maria di durazzo (m. 1366), 05.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Maestro_durazzesco_%28seguace_dei_f.lli_bertini%29%2C_sepolcro_di_maria_di_durazzo_%28m._1366%29%2C_05.JPG",
+   "file": "p-MARIACALABRIA.jpg",
+   "sha256": "1fdf344265f53922ec46ad450ddd1be902df9520c0479eb2395355dbeeaad78a",
+   "crop": [
+    229,
+    181,
+    845,
+    778
+   ]
+  },
+  "MARIAENRIQUEZ_LISTA": {
+   "commons": "File:Monumento a María Enríquez en Gandía.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Monumento_a_Mar%C3%ADa_Enr%C3%ADquez_en_Gand%C3%ADa.JPG",
+   "file": "p-MARIAENRIQUEZ.jpg",
+   "sha256": "3ac6ec4bc3f09e718a037ef1208d86560f76f1bb40ff4df63bfdbfffcf60fa07",
+   "crop": [
+    103,
+    292,
+    537,
+    1280
+   ]
+  },
+  "MARIAGUISA": {
+   "commons": "File:Corneille de Lyon - Mary of Guise, 1515 - 1560. Queen of James V - PG 1558 - National Galleries of Scotland.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Corneille_de_Lyon_-_Mary_of_Guise%2C_1515_-_1560._Queen_of_James_V_-_PG_1558_-_National_Galleries_of_Scotland.jpg",
+   "file": "p-MARIAGUISA.jpg",
+   "sha256": "f5f4d765e462ea9a63258c8d76cbeebf678d87032bb611b9460efe913b1cad5b"
+  },
+  "MARIANAAUSTESP": {
+   "commons": "File:Mariana of Austria by Velázquez (c. 1652, Museo del Prado).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Mariana_of_Austria_by_Vel%C3%A1zquez_%28c._1652%2C_Museo_del_Prado%29.jpg",
+   "file": "p-MARIANAAUSTESP.jpg",
+   "sha256": "6960e5d4b60e168dd0691398accd8a1538fcb05f74f3035f264188e0fb77c8eb"
+  },
+  "MARIATERESAESP": {
+   "commons": "File:Detail of Marie Thérèse d'Autriche by Nocret.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Detail_of_Marie_Th%C3%A9r%C3%A8se_d%27Autriche_by_Nocret.jpg",
+   "file": "p-MARIATERESAESP.jpg",
+   "sha256": "007688e4c5f5ea154b84afb548acc5aa0f942a222a609b583d67e5ec3b34700f"
+  },
+  "MARY2ING": {
+   "commons": "File:Sir Godfrey Kneller (1646-1723) - Mary II (1662-1694) - RCIN 405674 - Royal Collection.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Sir_Godfrey_Kneller_%281646-1723%29_-_Mary_II_%281662-1694%29_-_RCIN_405674_-_Royal_Collection.jpg",
+   "file": "p-MARY2ING.jpg",
+   "sha256": "7dd2a3e70e1c6ef8d119f769512bc320a91453dea360c83b84f6235e6794a083"
+  },
+  "MAX2EMANBAV": {
+   "commons": "File:Kurfürst Maximilian II. Emanuel von Bayern.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Kurf%C3%BCrst_Maximilian_II._Emanuel_von_Bayern.jpg",
+   "file": "p-MAX2EMANBAV.jpg",
+   "sha256": "4b7d9f6c1e3316fe35dbc3a9b844903409149b89fe857971b482fd236bf8f2fa"
+  },
+  "MAXIM1": {
+   "commons": "File:Albrecht Dürer - Portrait of Maximilian I - Google Art Project.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Albrecht_D%C3%BCrer_-_Portrait_of_Maximilian_I_-_Google_Art_Project.jpg",
+   "file": "p-MAXIM1.jpg",
+   "sha256": "b379213c4a12f0d0136b70599b49f16e11278d28f6147e1256f98735d33f8742",
+   "crop": [
+    126,
+    149,
+    1037,
+    1379
+   ]
+  },
+  "MICHELE_MOROSINI_DOGE_641": {
+   "commons": "File:Doge Michele Morosini.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Doge_Michele_Morosini.jpg",
+   "file": "p-MICHELE_MOROSINI_DOGE.jpg",
+   "sha256": "e1837fcca83f4e2b6d435936c514408e71046d181019a5ea6fa2371226cf4fc1"
+  },
+  "NICOLO_CONTARINI_DOGE_641": {
+   "commons": "File:Nicolò Contarini.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Nicol%C3%B2_Contarini.jpg",
+   "file": "p-NICOLO_CONTARINI_DOGE.jpg",
+   "sha256": "299e118d734c54759b262d3dc7f8c00f883f048726626c54c0a94950e42828a3"
+  },
+  "NIGELLORING_V14": {
+   "commons": "File:Lorying 1430.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Lorying_1430.jpg",
+   "file": "p-NIGELLORING.jpg",
+   "sha256": "af371d2c5c07662379f816f95e991bc214f801566103e2b64bc96fa226900f6d"
+  },
+  "OTONHOLLAND_V14": {
+   "commons": "File:Holland 1430.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Holland_1430.jpg",
+   "file": "p-OTONHOLLAND.jpg",
+   "sha256": "b55a8d0bfbbb0aded458f77799c0d450bebb999dc9b0cfee1f0a39db900e6b62"
+  },
+  "OTTORICOMEISSEN_CIEN": {
+   "commons": "File:Freiberg Otto der Reiche Brunnendenkmal.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Freiberg_Otto_der_Reiche_Brunnendenkmal.jpg",
+   "file": "p-OTTORICOMEISSEN.jpg",
+   "sha256": "14dd8a41cd7ea7da6125e74a427928f6856d0af7e25662641e85478d32cd2a97",
+   "crop": [
+    152,
+    56,
+    976,
+    1172
+   ]
+  },
+  "PAUL1RUS": {
+   "commons": "File:Borovikovskiy PtPavla1GRM.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Borovikovskiy_PtPavla1GRM.jpg",
+   "file": "p-PAUL1RUS.jpg",
+   "sha256": "e29d1861884f95b006fcbb89094e0b5bab13e991fd59fffca7b85ab08f055abd"
+  },
+  "PETER3RUS": {
+   "commons": "File:Coronation portrait of Peter III of Russia -1761.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Coronation_portrait_of_Peter_III_of_Russia_-1761.JPG",
+   "file": "p-PETER3RUS.jpg",
+   "sha256": "568c5c2d46a8a46c097cbb4918f50df3b001bc0c22d8c1bfb0ae2d3d80da7b26"
+  },
+  "PETRU2MOLD_LISTA": {
+   "commons": "File:Bustul lui Petru Muşat din Rădăuţi.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Bustul_lui_Petru_Mu%C5%9Fat_din_R%C4%83d%C4%83u%C5%A3i.jpg",
+   "file": "p-PETRU2MOLD.jpg",
+   "sha256": "a4f266e5d1bef74df8a5d0407cb88b2b02ce4830631182e8bdc712fec8d0a910",
+   "crop": [
+    513,
+    444,
+    318,
+    472
+   ]
+  },
+  "PHILIPWILHELMPAL_653": {
+   "commons": "File:Anonym Herzog Philipp Wilhelm.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Anonym_Herzog_Philipp_Wilhelm.jpg",
+   "file": "p-PHILIPWILHELMPAL.jpg",
+   "sha256": "9b4de85f8e7b05f70a1ed8706e4efd1c9bf77d3458824bf01979ebadbdfb4f03"
+  },
+  "RICARDO2ING_604": {
+   "commons": "File:The Westminster Portrait of Richard II of England (1390s).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/The_Westminster_Portrait_of_Richard_II_of_England_%281390s%29.jpg",
+   "file": "p-RICARDO2ING.jpg",
+   "sha256": "25b68c47d17bbca798a3e48d0580fbcb361930606a2d59772ce28dc98e6358e6"
+  },
+  "RICARDO3ING_604": {
+   "commons": "File:Richard III portrait.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Richard_III_portrait.jpg",
+   "file": "p-RICARDO3ING.jpg",
+   "sha256": "4dff992dd81a62ccbfb095046df8d3610d664b39d778656eab6bb2e3e7a03e76"
+  },
+  "RICHARDNEVILLEWARWICK_604": {
+   "commons": "File:Richard Neville.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Richard_Neville.jpg",
+   "file": "p-RICHARDNEVILLEWARWICK.jpg",
+   "sha256": "fd95fd057a32ca7a00ee21fa05f43a6f383559ea39a74d2044048079ae820f02"
+  },
+  "RICHARDSHREWSBURY_604": {
+   "commons": "File:Richard of Shrewsbury Royal Window Canterbury (cropped).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Richard_of_Shrewsbury_Royal_Window_Canterbury_%28cropped%29.jpg",
+   "file": "p-RICHARDSHREWSBURY.jpg",
+   "sha256": "9bcac64ee16e0819badd7b891d6f10b69b502e156f5379f36afac9563ff2b9a3"
+  },
+  "ROB3ART_LISTA": {
+   "commons": "File:Robert d'artois.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Robert_d%27artois.jpg",
+   "file": "p-ROB3ART.jpg",
+   "sha256": "75511a714bcb379b9aa2bf249488d97fc2f0366460280ba0f680add4b4eefb76",
+   "crop": [
+    231,
+    156,
+    818,
+    1551
+   ]
+  },
+  "RODRIGOBORJA": {
+   "commons": "File:Portrait of Pope Alexander VI Borgia (Vatican Museums - Musei Vaticani, Vatican).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Portrait_of_Pope_Alexander_VI_Borgia_%28Vatican_Museums_-_Musei_Vaticani%2C_Vatican%29.jpg",
+   "file": "p-RODRIGOBORJA.jpg",
+   "sha256": "f1388aab0ee098d147f68569e354c6e39f00f4e5b08e850fd1b8ce025b2cf316"
+  },
+  "RUPERTO2PAL_LISTA": {
+   "commons": "File:Ruprecht und Gattin 2.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ruprecht_und_Gattin_2.jpg",
+   "file": "p-RUPERTO2PAL.jpg",
+   "sha256": "6e300f6b7baabc4aa2b51b3dca86633d755b952c614489318acba20dc10ea2b6",
+   "crop": [
+    0,
+    162,
+    731,
+    1453
+   ]
+  },
+  "SIDONIEBOH_LISTA": {
+   "commons": "File:Albrechtsburg Meißen 14.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Albrechtsburg_Mei%C3%9Fen_14.JPG",
+   "file": "p-SIDONIEBOH.jpg",
+   "sha256": "70c2d1c8592204494224441d0ad3b109531b3da4207d23beaaf03f77817a0113",
+   "crop": [
+    422,
+    83,
+    448,
+    506
+   ]
+  },
+  "SKIRGAILALIT_CIEN": {
+   "commons": "File:Skirgajła. Скіргайла (A. Guagnini, 1578).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Skirgaj%C5%82a._%D0%A1%D0%BA%D1%96%D1%80%D0%B3%D0%B0%D0%B9%D0%BB%D0%B0_%28A._Guagnini%2C_1578%29.jpg",
+   "file": "p-SKIRGAILALIT.jpg",
+   "sha256": "bf7542657a1bf280cd76f23f043444c884111fa0fa7cdc20f30ad1ad2a4b53ee",
+   "crop": [
+    128,
+    103,
+    998,
+    1052
+   ]
+  },
+  "SPINETTAMALASPINA_LISTA": {
+   "commons": "File:Wikimania 2014 - Victoria and Albert Museum - Monument of Marchese Spinetta Malaspina (1430-35)221179.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Wikimania_2014_-_Victoria_and_Albert_Museum_-_Monument_of_Marchese_Spinetta_Malaspina_%281430-35%29221179.jpg",
+   "file": "p-SPINETTAMALASPINA.jpg",
+   "sha256": "d7180bc8b15c64b27a01bf0d4bd25af89a298879f0dda7f00dfac33388cffbbf",
+   "crop": [
+    256,
+    341,
+    768,
+    751
+   ]
+  },
+  "TAMARGEO_653": {
+   "commons": "File:Betania Monastery, Tamar.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Betania_Monastery%2C_Tamar.jpg",
+   "file": "p-TAMARGEO.jpg",
+   "sha256": "d1970f3e2c5a2a9d0726d0d634f4dca3b1c0dbb4b86099c67b404086e2f17d68"
+  },
+  "TOMASWALE_V14": {
+   "commons": "File:Walle 1430.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Walle_1430.jpg",
+   "file": "p-TOMASWALE.jpg",
+   "sha256": "6fc3d2914c43402c99d7a685ec0ba684c337999645e4a557895b61f9143c9c76"
+  },
+  "ULRICALEONORASUE": {
+   "commons": "File:David von Krafft His studio - Queen Ulrika Eleonora the younger - cropped.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/David_von_Krafft_His_studio_-_Queen_Ulrika_Eleonora_the_younger_-_cropped.jpg",
+   "file": "p-ULRICALEONORASUE.jpg",
+   "sha256": "33daa3ef708945403fbda0874e8ad9051c51e1d4a84131d694c57f055d63f47f"
+  },
+  "VIOLHUN_LISTA": {
+   "commons": "File:364 Col·legi de Sant Jaume i Sant Maties (Tortosa), Jaume I i Violant d'Hongria.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/364_Col%C2%B7legi_de_Sant_Jaume_i_Sant_Maties_%28Tortosa%29%2C_Jaume_I_i_Violant_d%27Hongria.JPG",
+   "file": "p-VIOLHUN.jpg",
+   "sha256": "feaceeb97a3912e8ae9eb6c283cad5c80105e085e787096520a8f4e4bf9bbca1",
+   "crop": [
+    883,
+    192,
+    320,
+    395
+   ]
+  },
+  "WALTERPAVELEY_V14": {
+   "commons": "File:Paveley 1430.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Paveley_1430.jpg",
+   "file": "p-WALTERPAVELEY.jpg",
+   "sha256": "e4b444a1eaa6e383a39bb9a5b72c2d586829e9bc572cae83360c93a8cfaf1869"
+  },
+  "WARTISLAW7POM_LISTA": {
+   "commons": "File:WartislawVII.Maria.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/WartislawVII.Maria.JPG",
+   "file": "p-WARTISLAW7POM.jpg",
+   "sha256": "0a98a274af77117fe4008e0ce22b8444ce23b16f59d119bcdf89c2ca335983bb",
+   "crop": [
+    0,
+    0,
+    666,
+    898
+   ]
+  },
+  "WILLIAM3ORANGE": {
+   "commons": "File:King William III of England (1650-1702) by Kneller.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/King_William_III_of_England_%281650-1702%29_by_Kneller.jpg",
+   "file": "p-WILLIAM3ORANGE.jpg",
+   "sha256": "ff7f0c53dee658967c4046cd10c8f131762fb6d2c9f8260aad20313bf07fedb3"
+  },
+  "YOLANDAVALOISSAB_CIEN": {
+   "commons": "File:Dedication by Guillaume Fichet of his book Rhetorica to Yolande of France, Duchess of Savoy.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Dedication_by_Guillaume_Fichet_of_his_book_Rhetorica_to_Yolande_of_France%2C_Duchess_of_Savoy.jpg",
+   "file": "p-YOLANDAVALOISSAB.jpg",
+   "sha256": "c70d56d06aa6c4c60af9a24afe64454c599891a0d01dd81c1cd5f20090f0f1db",
+   "crop": [
+    64,
+    548,
+    512,
+    1058
+   ]
+  }
+ }
+}

@@ -79,7 +79,7 @@ export default function MuseumCover({item, locale, tr, index = false, children})
       {image?.source && <ArtworkDetails image={image} tr={tr}/>}
     </div>
     {image && <img className="museum-image" key={item.id} alt={framed ? image.alt : ''}
-      src={image.full || image.src} srcSet={image.srcSet} sizes={framed ? '(max-width: 860px) 90vw, 40vw' : '(max-width: 960px) 1280px, 100vw'}
+      src={image.full || image.src} srcSet={image.srcSet} sizes={framed ? '(max-width: 860px) 90vw, 40vw' : '(max-width: 600px) 400px, (max-width: 960px) 1280px, 100vw'}
       width={image.width} height={image.height} fetchPriority="high" decoding="async"
       style={{'--focus-wide': wide, '--focus-narrow': narrow, '--frame-width': Math.round(image.width * 1.3) + 'px'}}/>}
     {children}

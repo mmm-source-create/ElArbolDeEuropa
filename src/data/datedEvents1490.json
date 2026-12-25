@@ -1,0 +1,30 @@
+[
+  {
+    "id": "key1490-aragon-barcelona-1137",
+    "seleccion": "14.9.0",
+    "tipo": "union",
+    "titulo": {
+      "es": "Unión de Aragón y Barcelona",
+      "en": "Union of Aragon and Barcelona"
+    },
+    "personas": ["RAMIRO2ARAG", "PETRONILAARAG", "RAMONBERENGUER4BAR"],
+    "inicio": {
+      "valor": "1137-08-11",
+      "calendario": "juliano",
+      "precision": "dia",
+      "certeza": "documentada"
+    },
+    "fuentes": [
+      {
+        "title": "Real Academia de la Historia · Historia Hispánica, «Petronila de Aragón»",
+        "url": "https://historia-hispanica.rah.es/biografias/36725-petronila-de-aragon",
+        "locator": "«Las capitulaciones matrimoniales firmadas el 11 de agosto de 1137».",
+        "locatorEn": "“Las capitulaciones matrimoniales firmadas el 11 de agosto de 1137” (the marriage agreement signed on 11 August 1137)."
+      }
+    ],
+    "destino": {
+      "tipo": "persona",
+      "id": "PETRONILAARAG"
+    }
+  }
+]

@@ -5,4 +5,5 @@ import {EVENTOS_831} from './eventos831.js';
 import {EVENTOS_841} from './eventos841.js';
 import {TRATADOS} from './tratados.js';
 import {EVENTOS_V13} from './eventosV13.js';
-export const EVENTOS = Object.freeze([...EVENTOS_810, ...EVENTOS_831, ...EVENTOS_841, ...MATRIMONIOS, ...TRATADOS, ...EVENTOS_V13]);
+import {EVENTOS_V14} from './eventosV14.js';
+export const EVENTOS = Object.freeze([...EVENTOS_810, ...EVENTOS_831, ...EVENTOS_841, ...MATRIMONIOS, ...TRATADOS, ...EVENTOS_V13, ...EVENTOS_V14]);

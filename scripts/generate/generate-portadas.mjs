@@ -8,11 +8,12 @@ import {EVENT_ARTWORKS_831} from '../../src/content/eventos/artworks831.js';
 import {EVENT_ARTWORKS_841} from '../../src/content/eventos/artworks841.js';
 import {EVENT_ARTWORKS_V11} from '../../src/content/eventos/artworksV11.js';
 import {EVENT_ARTWORKS_V13} from '../../src/content/eventos/artworksV13.js';
+import {EVENT_ARTWORKS_V14} from '../../src/content/eventos/artworksV14.js';
 import {personThumbnail} from '../../src/features/public/personThumbnail.js';
 import {pathRings, territoryThumb} from '../lib/territory-thumb.mjs';
 import {ringArea} from '../lib/contours.mjs';
 
-const WORKS = {...EVENT_ARTWORKS_831, ...EVENT_ARTWORKS_841, ...EVENT_ARTWORKS_V11, ...EVENT_ARTWORKS_V13};
+const WORKS = {...EVENT_ARTWORKS_831, ...EVENT_ARTWORKS_841, ...EVENT_ARTWORKS_V11, ...EVENT_ARTWORKS_V13, ...EVENT_ARTWORKS_V14};
 const evolution = JSON.parse(await fs.readFile('src/generated/territoryEvolution.json', 'utf8'));
 
 const portrait = id => {
