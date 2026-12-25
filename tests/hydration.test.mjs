@@ -95,13 +95,16 @@ test('en el árbol de la ficha, tocar a una persona abre su tarjeta sin salir de
 test('la dinastía conserva el primer render y activa paginación, búsqueda y nombres alternativos',async()=>{
  const page=structuredClone(dynasty);page.data.miembros[39].aliases=['Nombre alternativo único'];
  await hydrated(page,async node=>{
-  assert.equal(node.querySelectorAll('#miembros .public-person-card').length,36);
-  await act(async()=>node.querySelector('.dynasty-more').click());
-  assert.equal(node.querySelectorAll('#miembros .public-person-card').length,40);
+  assert.equal(node.querySelectorAll('#miembros .hr-members a').length,12);
+  await act(async()=>node.querySelector('#miembros .hr-more').click());
+  assert.equal(node.querySelectorAll('#miembros .hr-members a').length,30);
+  await act(async()=>node.querySelector('#miembros .hr-more').click());
+  assert.equal(node.querySelector('#miembros .hr-more'),null);
+  assert.equal(node.querySelectorAll('#miembros .hr-members a').length,40);
   const input=node.querySelector('input[aria-label="Buscar personas de esta casa"]');
   await act(async()=>{Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype,'value').set.call(input,'Nombre alternativo único');input.dispatchEvent(new window.Event('input',{bubbles:true}));});
-  assert.equal(node.querySelectorAll('#miembros .public-person-card').length,1);
-  assert.match(node.querySelector('#miembros .public-person-card').textContent,/Persona 40/);
+  assert.equal(node.querySelectorAll('#miembros .hr-members a').length,1);
+  assert.match(node.querySelector('#miembros .hr-members a').textContent,/Persona 40/);
   assert.equal(node.querySelector('.site-nav [aria-current="page"]').textContent,'Dinastías');
  });
 });
@@ -203,7 +206,7 @@ test('la ficha inglesa comparte el retrato, cabecera y relaciones de la español
 test('una ficha inglesa de territorio o dinastía conserva el HTML e hidrata sus controles',async()=>{
  for(const [path,control] of [
   ['/en/territory/bohemia','#succession input[type="checkbox"]'],
-  ['/en/dynasty/aldobrandini','#members input[type="text"], #members input:not([type])'],
+  ['/en/dynasty/aldobrandini','#members input[type="search"]'],
  ]){
   const route=staticRoute(path);
   const data=JSON.parse(await fs.readFile(new URL('../public/english-meta/'+route.slug+'.json',import.meta.url),'utf8'));

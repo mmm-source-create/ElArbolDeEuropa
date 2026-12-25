@@ -42,9 +42,8 @@ function DynastyMap({ficha, year, en}) {
   const {archivo} = ficha.mapa;
   // The map is far down the page: its file is requested only when the reader comes near it.
   useEffect(() => {
-    if (near) return;
-    if (!window.IntersectionObserver) { setNear(true); return; }
-    const observer = new IntersectionObserver(entries => { if (entries.some(e => e.isIntersecting)) setNear(true); }, {rootMargin: '600px'});
+    if (near || !window.IntersectionObserver) return;
+    const observer = new window.IntersectionObserver(entries => { if (entries.some(e => e.isIntersecting)) setNear(true); }, {rootMargin: '600px'});
     observer.observe(figure.current);
     return () => observer.disconnect();
   }, [near]);
@@ -66,7 +65,8 @@ function DynastyMap({ficha, year, en}) {
     </svg>;
   return <figure ref={figure} className="house-map">
     {map ? <>{!large&&drawing}<button type="button" className="hr-enlarge" aria-label={en?'Enlarge map':'Ampliar mapa'} onClick={()=>setLarge(true)}><Maximize2/></button>
-      {large&&<Viewer en={en} title={String(year)} close={()=>setLarge(false)}><div className="hr-map-large"><h2>{year}</h2>{drawing}<p>{names}</p></div></Viewer>}</> : <div className="house-map-wait" role="status">{en ? 'Loading the map…' : 'Cargando el mapa…'}</div>}
+      {large&&<Viewer en={en} title={String(year)} close={()=>setLarge(false)}><div className="hr-map-large"><h2>{year}</h2>{drawing}<p>{names}</p></div></Viewer>}</> : <div className="house-map-wait">{near ? <span role="status">{en ? 'Loading the map…' : 'Cargando el mapa…'}</span>
+      : <button type="button" className="hr-max" onClick={()=>setNear(true)}>{en?'Load map':'Cargar mapa'}</button>}</div>}
     <figcaption><ul>{shown.map(r => <li key={r.id}><i style={{background: r.color}} aria-hidden="true"/>{r.nombre}</li>)}</ul><a href={`/${en ? 'en' : 'es'}?atlas=1&escena=europa&anio=${year}`}>{en ? `See all of Europe in ${year}` : `Ver toda Europa en ${year}`}</a></figcaption>
     {!!others.length && <fieldset className="house-map-layers"><legend>{en ? 'Also show' : 'Mostrar también'}</legend>{others.map(([id, es, english]) => <label key={id}><input type="checkbox" checked={Boolean(layers[id])} onChange={e => setLayers(current => ({...current, [id]: e.target.checked}))}/> {en ? english : es}</label>)}</fieldset>}
   </figure>;
@@ -137,7 +137,7 @@ function Branches({ficha,parts,en,onPeople}) {
   const panel=useRef(null);
   useEffect(()=>{
     function follow(){
-      const hash=location.hash.slice(1);
+      const hash=window.location.hash.slice(1);
       const target=rows.find(r=>hash===prefix+r.id);
       if(target){
         select(target.id);

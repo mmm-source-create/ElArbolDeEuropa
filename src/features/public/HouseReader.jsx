@@ -39,7 +39,7 @@ export function HouseNav({sections, en}) {
     function mark(){
       const point = bar.getBoundingClientRect().bottom+45;
       const i = targets.findLastIndex(node=>node && node.getBoundingClientRect().top<=point);
-      const current = window.scrollY+innerHeight >= document.documentElement.scrollHeight-2 ? links.at(-1) : links[Math.max(0,i)];
+      const current = window.scrollY+window.innerHeight >= document.documentElement.scrollHeight-2 ? links.at(-1) : links[Math.max(0,i)];
       if (current===last) return;
       last?.removeAttribute('aria-current');
       current.setAttribute('aria-current','location');
@@ -50,7 +50,7 @@ export function HouseNav({sections, en}) {
       bar.closest('.dynasty-page').style.setProperty('--hr-top',(header?.offsetHeight||0)+'px');
       mark();
     }
-    const observer = header && window.ResizeObserver && new ResizeObserver(resize);
+    const observer = header && window.ResizeObserver && new window.ResizeObserver(resize);
     observer?.observe(header);
     resize();
     window.addEventListener('scroll',mark,{passive:true});
