@@ -25,8 +25,13 @@ test('las colecciones, el orden y la búsqueda filtran las historias y quedan en
   const root=createRoot(document.getElementById('root'));
   const items=HISTORIAS.map(s=>({...s,slug:s.id,...storyCardExtras(s)}));
   const total=HISTORIAS.filter(s=>s.disponible).length;
-  const cards=()=>[...document.querySelectorAll('.public-story-card')];
-  const chip=label=>[...document.querySelectorAll('.people-facet button')].find(b=>b.firstChild.textContent===label);
+  const cards=()=>[...document.querySelectorAll('.story-book')];
+  const select=(label,option)=>act(()=>{
+    const field=document.querySelector(`.catalog-tools select[aria-label="${label}"]`)||document.querySelector('.catalog-order select');
+    field.value=[...field.options].find(o=>o.textContent.replace(/ \(\d+\)$/,'')===option).value;
+    field.dispatchEvent(new dom.window.Event('change',{bubbles:true}));
+  });
+  const title=card=>card.querySelector('strong').textContent,clear=()=>press([...document.querySelectorAll('.catalog-chips button')].at(-1));
   const press=button=>act(()=>button.click());
   try {
     await act(()=>root.render(React.createElement(StoryCatalog,{items})));
@@ -36,24 +41,24 @@ test('las colecciones, el orden y la búsqueda filtran las historias y quedan en
     await press(document.querySelector('.people-more'));
     assert.equal(cards().filter(c=>!c.hidden).length,Math.min(48,total));
     for(const [label,n] of [['Cruzadas',7],['Cultura Popular',5],['Herencias conflictivas',16]]){
-      await press(chip(label));
-      assert.equal(chip(label).getAttribute('aria-pressed'),'true');
+      await select('Colección',label);
+      assert.equal(document.querySelector('.catalog-chips button').textContent,label);
       assert.equal(cards().length,n,label);
-      assert.equal(cards().filter(c=>c.querySelector('h3').textContent==='El reino de los cielos').length,label==='Herencias conflictivas'?0:1);
+      assert.equal(cards().filter(c=>title(c)==='El reino de los cielos').length,label==='Herencias conflictivas'?0:1);
     }
     assert.equal(window.location.search,'?coleccion=herencias-conflictivas');
-    await press(document.querySelector('.people-facets-clear'));
+    await clear();
     assert.equal(cards().length,total);assert.equal(window.location.search,'');
-    await press([...document.querySelectorAll('.people-order button')].find(b=>b.textContent==='Cronológico'));
-    assert.equal(cards()[0].querySelector('h3').textContent,'Leonor de Aquitania: dos coronas y una dinastía');
-    await press(chip('s. XII'));
+    await select('Ordenar por','Orden cronológico');
+    assert.equal(title(cards()[0]),'Leonor de Aquitania: dos coronas y una dinastía');
+    await select('Siglo','s. XII');
     assert.ok(cards().length>0&&cards().length<total);
     // Reading progress adds its own filter and the shortcut to go on.
     await act(()=>root.render(React.createElement(StoryCatalog,{items,progress:{gioconda:{last:3,read:[1,2]}}})));
-    await press(document.querySelector('.people-facets-clear'));
-    assert.equal(document.querySelector('.story-resume a').getAttribute('href'),'/es/historia/gioconda/capitulo/3');
-    await press(chip('Empezadas'));
-    assert.deepEqual(cards().map(c=>c.querySelector('h3').textContent),['En busca de la Gioconda']);
+    await clear();
+    assert.equal(document.querySelector('.story-opening .story-entry-actions a').getAttribute('href'),'/es/historia/gioconda/capitulo/3');
+    await select('Lectura','Empezadas');
+    assert.deepEqual(cards().map(c=>title(c)),['En busca de la Gioconda']);
   } finally {
     await act(()=>root.unmount());dom.window.close();Object.assign(global,previous);
   }

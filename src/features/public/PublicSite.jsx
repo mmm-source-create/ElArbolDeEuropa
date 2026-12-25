@@ -1,5 +1,6 @@
 import SourceList from '../../components/SourceList.jsx';
 import './thumbnailLookup.js';
+import {CatalogHeader} from './catalog/CatalogTools.jsx';
 import PeopleCatalog from './catalog/PeopleCatalog.jsx';
 import DynastyCatalog from './catalog/DynastyCatalog.jsx';
 import TerritoryCatalog from './TerritoryCatalog.jsx';
@@ -145,15 +146,14 @@ export function CatalogPage({tipo, locale = 'es', initialData = null, embedded =
 function StoriesPage({locale, initialData, title: given}) {
   const en = locale === 'en', tr = (es, english) => en ? english : es;
   const title = given || tr('Historias', 'Stories');
-  const description = tr('Historias construidas con las personas, mapas, biografías y cronología de la propia aplicación.', 'Stories built from the people, maps, biographies and chronology of the Atlas.');
+  const description = tr('Recorridos por capítulos, con las personas, los mapas y las fechas del Atlas.', 'Stories in chapters, with the people, the maps and the dates of the Atlas.');
   const {data, loading, error} = useJson('/catalogos/historias.json', initialData);
   // Progreso de lectura guardado en este navegador (solo se lee tras montar).
   const [progress, setProgress] = useState({});
   useEffect(() => { try { setProgress(JSON.parse(window.localStorage.getItem(STORY_PROGRESS_KEY)) || {}); } catch { setProgress({}); } }, []);
   usePublicMeta({title: `${title} — ${en ? SITE_NAME_EN : SITE_NAME}`, description, path: en ? '/en/stories' : '/es/historias'});
   return <main className="public-main public-catalog">
-    <Breadcrumbs locale={locale} items={[{label: tr('Inicio', 'Home'), href: en ? '/en' : '/es'}, {label: title}]}/>
-    <section className="public-page-title"><div className="public-page-icon"><BookOpen size={22}/></div><span>{tr('Recorridos guiados', 'Guided stories')}</span><h1>{title}</h1><p>{description}</p></section>
+    <CatalogHeader title={title} description={description} locale={locale}/>
     {loading && <ReadingSkeleton kind="catalog-list" list="stories"/>}
     {error && <div className="public-error">{tr('No se ha podido cargar este catálogo. Puedes seguir explorando el atlas.', 'This catalogue could not load. You can continue exploring the Atlas.')}</div>}
     {data && <StoryCatalog items={data.items || []} progress={progress} locale={locale}/>}

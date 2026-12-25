@@ -12,13 +12,13 @@ html[data-eade-theme="dark"] .site-brand{color:var(--eade-ink)}
 html[data-eade-theme="dark"] .site-footer{background:var(--eade-paper-soft);color:var(--eade-muted)}
 html[data-eade-theme="dark"] .site-footer a,html[data-eade-theme="dark"] .site-footer button,html[data-eade-theme="dark"] .site-footer-group>strong{color:var(--eade-muted)}
 html[data-eade-theme="dark"] .public-site,html[data-eade-theme="dark"] .wrap{background:var(--eade-paper);color:var(--eade-ink)}
-html[data-eade-theme="dark"] .public-site :is(.public-hero>p,.public-page-title>p,.public-content-card p,.public-story-card p,.public-about-strip p,.public-person-copy small,.story-text,.story-chapters a,.story-reading-meta>span){color:var(--eade-muted)}
+html[data-eade-theme="dark"] .public-site :is(.public-hero>p,.public-page-title>p,.public-content-card p,.public-story-card p,.public-about-strip p,.public-person-copy small,.story-text,.story-chapters a){color:var(--eade-muted)}
 html[data-eade-theme="dark"] .public-site :is(.public-door-card,.public-person-card,.public-story-card,.public-content-card,.public-entity-card,.public-search,.public-secondary,.public-info-card,.public-follow-grid>div,.public-error,.public-inline-warning){background:var(--eade-paper-bright);border-color:var(--eade-border);color:var(--eade-ink)}
-html[data-eade-theme="dark"] .public-site :is(.public-door-card strong,.public-person-copy strong,.public-story-card h2,.public-story-card h3,.public-search input,.public-page-title h1,.story-heading h1,.story-reading h2){color:var(--eade-ink)}
+html[data-eade-theme="dark"] .public-site :is(.public-door-card strong,.public-person-copy strong,.public-story-card h2,.public-story-card h3,.public-search input,.public-page-title h1,.story-reading h2){color:var(--eade-ink)}
 html[data-eade-theme="dark"] .public-site :is(.public-page-icon,.public-entity-members a,.public-reigns>div){background:var(--eade-paper-soft);color:var(--eade-ink);border-color:var(--eade-border)}
 html[data-eade-theme="dark"] .public-site :is(.public-section,.public-hero-stats,.public-person-hero,.territory-page section,.territory-page .territory-hero,.story-chapters li){border-color:var(--eade-border)}
-html[data-eade-theme="dark"] .public-site :is(.public-hero-eyebrow,.public-section-heading span,.public-page-title>span,.public-story-card>span,.story-eyebrow,.story-chapter-year){color:var(--eade-gold)}
-html[data-eade-theme="dark"] .public-site :is(.public-section-heading>a,.public-entity-action,.story-pagination a,.story-people a,.story-sources a){color:var(--eade-wine)}
+html[data-eade-theme="dark"] .public-site :is(.public-hero-eyebrow,.public-section-heading span,.public-page-title>span,.public-story-card>span,.story-chapter-year){color:var(--eade-gold)}
+html[data-eade-theme="dark"] .public-site :is(.public-section-heading>a,.public-entity-action,.story-people a,.story-sources a){color:var(--eade-wine)}
 html[data-eade-theme="dark"] .public-site :is(.story-chapters .is-current a,.story-chapters a:hover){color:var(--eade-wine)}
 html[data-eade-theme="dark"] .public-site :is(.public-hero-stats strong,.public-door-card>svg,.public-person-card>svg,.public-story-card b,.public-story-card>a,.public-hero-stats span){color:var(--eade-wine)}
 html[data-eade-theme="dark"] .wrap :is(.filters-panel,.workspace-topbar,.tl-scroll-container,.tl-header,.tl-corner,.minimap,.bio-panel,.map-panel,.tree-panel,.atlas-panel,.search-box){background-color:var(--eade-paper-soft);color:var(--eade-ink);border-color:var(--eade-border)}

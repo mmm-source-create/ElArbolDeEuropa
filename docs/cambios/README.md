@@ -43,3 +43,17 @@ Desde la V10, el nombre de cada plan dejó de coincidir con el número publicado
 | V13 | desde la 13.0.0 | desde el 23 |
 
 Dentro de la V13, el número de versión no es el de la fase: una fase puede publicar varias versiones.
+
+### V14: el plan de renovación y lo publicado
+
+El plan de renovación de la interfaz repartía el trabajo en entregas numeradas de la 14.0.0 a la 14.9.0. Esas entregas se han publicado seguidas, sin huecos, así que desde la 14.6.0 el número del plan y el publicado no siempre coinciden:
+
+| Entrega del plan | Versión publicada |
+| --- | --- |
+| Portada, controles comunes y acontecimientos | 14.4.0 |
+| Fichas personales | 14.5.0 |
+| Cifras y botón de la fecha en la portada (arreglo) | 14.5.1 |
+| V14.6.0, territorios e índices | 14.6.0 |
+| V14.9.0, historias | 14.7.0 |
+
+La siguiente entrega sigue desde la última etiqueta publicada, aunque el plan le diera otro número.
