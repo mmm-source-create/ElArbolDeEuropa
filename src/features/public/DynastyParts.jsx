@@ -111,7 +111,7 @@ function ArmsGallery({items,parts,en,house,note}) {
     {zoom&&<Viewer title={selected.titulo} en={en} close={()=>setZoom(false)} onKeyDown={e=>{
       if(['ArrowRight','ArrowLeft'].includes(e.key))select((index+(e.key==='ArrowRight'?1:-1)+items.length)%items.length);
     }}>{img}<div><small>{selected.periodo}</small><h2>{selected.titulo}</h2><p>{selected.blason}</p>
-      {credit} {image.modificaciones&&(en?englishCredit(image.modificaciones):image.modificaciones)}{pager}</div></Viewer>}
+      {credit} {en?image.en?.modifications||englishCredit(image.modificaciones):image.modificaciones}{pager}</div></Viewer>}
   </>;
 }
 
