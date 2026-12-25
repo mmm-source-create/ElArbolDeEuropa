@@ -22,7 +22,7 @@ export const THIRD_100_PORTRAITS = {
   },
   "BONASFORZA": {
     "tipo": "Contemporary portrait",
-    "obra": "Bona Sfortia",
+    "obra": "Bona Sforza",
     "autor": "Workshop of Lucas Cranach the Younger",
     "fecha": "Sixteenth century",
     "institucion": "Muzeum Czartoryskich / Wikimedia Commons"

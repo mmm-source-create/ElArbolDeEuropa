@@ -22,7 +22,7 @@ export const REVIEWED_100_PORTRAITS = {
   },
   "CARLOS7FRA": {
     "tipo": "Historical portrait",
-    "obra": "Karl VII / Charles VII",
+    "obra": "Charles VII of France",
     "autor": "Unknown artist",
     "fecha": "Fifteenth century",
     "institucion": "Wikimedia Commons"
@@ -35,7 +35,7 @@ export const REVIEWED_100_PORTRAITS = {
   },
   "ENRIQ3FRA": {
     "tipo": "Contemporary portrait",
-    "obra": "Anjou 1570",
+    "obra": "Henry, Duke of Anjou, the future Henry III",
     "autor": "François Clouet or his circle",
     "fecha": "c. 1570",
     "institucion": "Musée du Louvre, Paris"

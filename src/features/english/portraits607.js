@@ -65,7 +65,7 @@ export const PORTRAITS_607_EN = {
   },
   "SOFIAH": {
     "tipo": "Later portrait",
-    "obra": "Zofia Holszańska",
+    "obra": "Sophia of Halshany",
     "autor": "Marceli Krajewski",
     "fecha": "c. 1866–1870",
     "institucion": "Kórnik Library of the Polish Academy of Sciences",

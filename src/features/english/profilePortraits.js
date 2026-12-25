@@ -8,6 +8,7 @@ import {PORTRAITS_LISTA_EN} from './portraitsLista.js';
 import {PORTRAITS_CASAS_EN} from './portraitsCasas.js';
 import {PORTRAITS_PRE_V10_EN} from './portraitsPreV10.js';
 import {PORTRAITS_MATEJKO_EN} from './portraitsMatejko.js';
+import {PORTRAITS_HABSBURG_POPES_EN} from './portraitsHabsburgPopes.js';
 import {PORTRAITS_830_EN} from './portraits830.js';
 import {PORTRAITS_852_EN} from './portraits852.js';
 import {PORTRAITS_994_EN} from './portraits994.js';
@@ -45,8 +46,8 @@ import runtime from '../../generated/englishVocabularyRuntime.json' with {type:'
 // Artwork and licence URLs are inherited unchanged from the original credits.
 export const ENGLISH_PROFILE_PORTRAITS = {
  GUSTAV2ADOLFO:{tipo:'Historical portrait',obra:'Gustav II Adolf, King of Sweden',autor:'Attributed to Jacob Hoefnagel',fecha:'1624'},
- LEOP1AUS:{obra:'Leopold I of Habsburg'},
- LEONAUST:{obra:'Portrait of Eleanor of Austria, Archduchess of Austria'},
+ LEOP1AUS:{obra:'Leopold I of Habsburg',institucion:'Kulturpool / historical portrait from an Austrian collection'},
+ LEONAUST:{obra:'Portrait of Eleanor of Austria, Archduchess of Austria',institucion:'Historical collection reproduced on Wikimedia Commons'},
  LUISDELFIN1661:{obra:'Louis of France, the Grand Dauphin (1661–1711)'},
  ISABARAGINF:{obra:'The Infanta Isabella of Trastámara'},
  ...THIRD_100_PORTRAITS,
@@ -63,8 +64,8 @@ export const ENGLISH_PROFILE_PORTRAITS = {
   ENRIQ2CAST:{tipo:'Contemporary representation',obra:'Henry II of Castile · detail from The Virgin of Tobed',autor:'Jaume Serra',fecha:'c. 1360',institucion:'Museo Nacional del Prado, Madrid'},
   LUIS11FRA:{tipo:'Contemporary portrait',obra:'Portrait of Louis XI of France',autor:'Attributed to Jacob de Litemont',fecha:'c. 1469',institucion:'Private collection'},
   PEDRO3AR:{tipo:'Posthumous miniature',obra:'Peter III in Giovanni Villani’s Nuova cronica · MS Chigiano L VIII 296, f. 123r',autor:'Anonymous miniaturist; text by Giovanni Villani',fecha:'Fourteenth century',institucion:'Vatican Apostolic Library'},
-  FRAN1FRA:{tipo:'Contemporary portrait',obra:'François Ier',autor:'Jean Clouet',fecha:'c. 1525–1530',institucion:'Musée du Louvre, Paris'},
-  CATAMEDICI:{tipo:'Contemporary portrait',obra:'Catherine de Médicis',autor:'Circle of François Clouet',fecha:'Sixteenth century',institucion:'Wikimedia Commons'},
+  FRAN1FRA:{tipo:'Contemporary portrait',obra:'Francis I',autor:'Jean Clouet',fecha:'c. 1525–1530',institucion:'Musée du Louvre, Paris'},
+  CATAMEDICI:{tipo:'Contemporary portrait',obra:'Catherine de’ Medici',autor:'Circle of François Clouet',fecha:'Sixteenth century',institucion:'Wikimedia Commons'},
   MARIAESTUARDO:{tipo:'Historical portrait',obra:'Mary, Queen of Scots',autor:'Unidentified painter',fecha:'Seventeenth century',institucion:'Blairs Museum, Aberdeen'},
   ERASMOROT:{tipo:'Contemporary portrait',obra:'Erasmus',autor:'Hans Holbein the Younger',fecha:'Sixteenth century',institucion:'Wikimedia Commons'},
   LUTERO:{tipo:'Contemporary portrait',obra:'Martin Luther',autor:'Lucas Cranach the Elder',fecha:'1528',institucion:'Veste Coburg / Wikimedia Commons'},
@@ -139,4 +140,5 @@ export const ENGLISH_PROFILE_PORTRAITS = {
  ...PORTRAITS_LISTA_EN,
  ...PORTRAITS_CASAS_EN,
  ...PORTRAITS_MATEJKO_EN,
+ ...PORTRAITS_HABSBURG_POPES_EN,
 };

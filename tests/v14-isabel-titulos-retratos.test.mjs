@@ -37,3 +37,18 @@ test('V14: English credits that inherit from the Spanish record stay in English'
   assert.equal(credit('LEOP1AUS').obra, 'Leopold I of Habsburg');
   assert.equal(credit('LEONAUST').obra, 'Portrait of Eleanor of Austria, Archduchess of Austria');
 });
+
+// A field missing from the English credit is inherited from the Spanish record, so check the merged result.
+test('V14: English portrait credits carry no Spanish, file names or Commons labels', () => {
+  const spanish = /(?<!\p{L})(el|los|las|con|por|según|siglo|fines|retrato|taller|escuela|círculo|medalla|xilografía|obra|fotografía|serie|Viena|Londres|Nápoles|Aviñón|Dublín|Ámsterdam|Nueva York|Museos|colección|castillo|catedral)(?!\p{L})/iu;
+  const commons = /QS:|^(French|German|Italian|Polish|Dutch|Swedish|Russian): |\((cropped|crop)\)|\p{Ll}\d{1,3}$|…$|\p{Script=Greek}|\p{Script=Cyrillic}|\p{Script=Arabic}/u;
+  // Proper names that keep their Spanish form in English.
+  const names = /El Greco|“El (Empecinado|Charro)”|(San Lorenzo de )?El Escorial|Santo Domingo el Real|Las Huelgas|Los Angeles/g;
+  for (const [id, image] of Object.entries(IMAGENES_PERSONAS)) {
+    const credit = localizedPortrait(id, image, ENGLISH_PROFILE_PORTRAITS);
+    for (const field of ['obra', 'autor', 'fecha', 'institucion', 'tipo', 'derechos']) {
+      assert.doesNotMatch((credit[field] ?? '').replace(names, ''), spanish, `${id} ${field}`);
+    }
+    assert.doesNotMatch(credit.obra ?? '', commons, id);
+  }
+});

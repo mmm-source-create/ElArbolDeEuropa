@@ -1,6 +1,6 @@
 export const PORTRAITS_PRE_V10_EN={
   "EMPECINADO": {
-    "obra": "Juan Martín Díez, el Empecinado by Goya",
+    "obra": "Juan Martín Díez, “El Empecinado”",
     "autor": "Francisco Goya",
     "alt": "Representation of Juan Martín Díez, El Empecinado",
     "tipo": "Contemporary portrait",
@@ -8,7 +8,7 @@ export const PORTRAITS_PRE_V10_EN={
     "derechos": "Public domain"
   },
   "ESPOZMINA": {
-    "obra": "General Francisco Espoz y Mina (by anonymous author)",
+    "obra": "General Francisco Espoz y Mina",
     "autor": "Unidentified painter",
     "alt": "Representation of Francisco Espoz y Mina",
     "tipo": "Contemporary portrait",
@@ -16,7 +16,7 @@ export const PORTRAITS_PRE_V10_EN={
     "derechos": "Public domain"
   },
   "JERONIMOMERINO": {
-    "obra": "Merino",
+    "obra": "Jerónimo Merino",
     "autor": "Unidentified artist; Antonio Pirala collection",
     "alt": "Representation of Jerónimo Merino",
     "tipo": "Historical representation",
@@ -24,7 +24,7 @@ export const PORTRAITS_PRE_V10_EN={
     "derechos": "Public domain"
   },
   "JUANPALAREA": {
-    "obra": "Mariano brandi-Retrato de Juan Palarea",
+    "obra": "Portrait of Juan Palarea",
     "autor": "Mariano Brandi, after a drawing by Zacarías González Velázquez",
     "alt": "Representation of Juan Palarea Blanes",
     "tipo": "Contemporary engraving",
@@ -32,7 +32,7 @@ export const PORTRAITS_PRE_V10_EN={
     "derechos": "CC BY-SA 4.0"
   },
   "JULIANSANCHEZ": {
-    "obra": "Mariano brandi-Retrato de Julián Sánchez el Charro",
+    "obra": "Portrait of Julián Sánchez, “El Charro”",
     "autor": "Mariano Brandi",
     "alt": "Representation of Julián Sánchez García",
     "tipo": "Contemporary engraving",
@@ -40,7 +40,7 @@ export const PORTRAITS_PRE_V10_EN={
     "derechos": "CC BY-SA 4.0"
   },
   "MANUELLORENZO": {
-    "obra": "Manuel Lorenzo, Military and Governor of Santiago De Cuba, by Antonio María Esquivel",
+    "obra": "Manuel Lorenzo, soldier and governor of Santiago de Cuba",
     "autor": "Antonio María Esquivel",
     "alt": "Representation of Manuel Lorenzo Oterino",
     "tipo": "Contemporary portrait",
@@ -56,7 +56,7 @@ export const PORTRAITS_PRE_V10_EN={
     "derechos": "Public domain"
   },
   "BOLESLAO1ALTO": {
-    "obra": "Bolesław I Wysoki tomb effigy",
+    "obra": "Tomb effigy of Bolesław I the Tall",
     "autor": "Anonymous engraver",
     "alt": "Representation of Bolesław I of Silesia",
     "tipo": "Historical reproduction of a tomb effigy",
@@ -72,7 +72,7 @@ export const PORTRAITS_PRE_V10_EN={
     "derechos": "Public domain"
   },
   "ENRIQUE2SIL": {
-    "obra": "Henryk II Pobożny (Hedwig Codex)",
+    "obra": "Henry II the Pious, in the Hedwig Codex",
     "autor": "Unidentified artist",
     "alt": "Representation of Henry II of Silesia",
     "tipo": "Later medieval illumination",
@@ -80,7 +80,7 @@ export const PORTRAITS_PRE_V10_EN={
     "derechos": "Public domain"
   },
   "EDUVIGESANDECHS": {
-    "obra": "Hedwig von Schlesien",
+    "obra": "Saint Hedwig of Silesia",
     "autor": "Unidentified artist",
     "alt": "Representation of Hedwig of Andechs",
     "tipo": "Later medieval illumination",
@@ -88,7 +88,7 @@ export const PORTRAITS_PRE_V10_EN={
     "derechos": "Public domain"
   },
   "ENRIQUE4PROBUS": {
-    "obra": "Codex Manesse Heinrich von Breslau",
+    "obra": "Henry of Breslau, in the Codex Manesse",
     "autor": "Master of the Codex Manesse (Additional Painter I)",
     "alt": "Representation of Henry IV Probus, probable identification",
     "tipo": "Medieval illumination, probable identification",
@@ -97,7 +97,7 @@ export const PORTRAITS_PRE_V10_EN={
     "nota": "Codex Manesse, fol. 11v: Duke Heinrich von Breslau, probably identified as Henry IV Probus."
   },
   "BOLESLAO2LEGNICA": {
-    "obra": "Bolesław Rogatka z babcią",
+    "obra": "Bolesław II of Legnica with his grandmother, Saint Hedwig",
     "autor": "Unidentified artist",
     "alt": "Representation of Bolesław II of Legnica with Saint Hedwig",
     "tipo": "Later medieval illumination",
@@ -131,7 +131,7 @@ export const PORTRAITS_PRE_V10_EN={
     "derechos": "Public domain"
   },
   "GRZYMISLAWACRAC": {
-    "obra": "Grzymisława",
+    "obra": "Grzymisława of Kraków",
     "autor": "Friedrich A. Vossberg",
     "alt": "Representation of Grzymisława of Kraków",
     "tipo": "Historical reproduction of a seal",
@@ -147,7 +147,7 @@ export const PORTRAITS_PRE_V10_EN={
     "derechos": "Public domain"
   },
   "BOLKO1SWIDNICA": {
-    "obra": "Bolko I. Schweidnitz",
+    "obra": "Bolko I of Świdnica",
     "autor": "Theodor Blätterbauer",
     "alt": "Representation of Bolko I of Świdnica",
     "tipo": "Reproduction of a tomb effigy",
@@ -155,7 +155,7 @@ export const PORTRAITS_PRE_V10_EN={
     "derechos": "Public domain"
   },
   "BOLKO2ZIEBICE": {
-    "obra": "Bolko II. von Münsterberg",
+    "obra": "Bolko II of Ziębice",
     "autor": "Theodor Blätterbauer",
     "alt": "Representation of Bolko II of Ziębice and Jutta",
     "tipo": "Reproduction of a tomb effigy",
