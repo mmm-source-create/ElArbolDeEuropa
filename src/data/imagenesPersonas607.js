@@ -117,7 +117,7 @@ export const PORTRAITS_607 = {
     "archivo": "/personas-img/SOFIAH_607.webp",
     "encuadre": "50% 20%",
     "tipo": "Retrato posterior",
-    "obra": "Zofia Holszańska",
+    "obra": "Sofía de Halshany",
     "autor": "Marceli Krajewski",
     "fecha": "c. 1866–1870",
     "institucion": "Biblioteca Kórnicka de la Academia Polaca de Ciencias",
