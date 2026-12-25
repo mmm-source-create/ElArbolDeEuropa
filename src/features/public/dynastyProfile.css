@@ -4,7 +4,7 @@
 .house-founder > p { margin:12px 0 0; font-size:var(--fs-md,13px); line-height:1.65; }
 .house-chapter { display:grid; grid-template-columns:minmax(180px,260px) minmax(0,600px); gap:8px 36px; padding:22px 0; border-top:1px solid var(--eade-border); }
 .house-chapter header span { color:var(--eade-muted); font-size:var(--fs-sm,12px); font-variant-numeric:tabular-nums; }
-.house-chapter h3 { margin:4px 0 0; color:var(--eade-ink); font:500 var(--fs-2xl,22px)/1.2 var(--eade-serif); text-wrap:balance; }
+.house-chapter h3 { margin:4px 0 0; color:var(--eade-ink); font: 600 var(--fs-display-sm)/1.2 var(--eade-display); text-wrap:balance; }
 .house-chapter p { margin:0; font-size:var(--fs-lg,15px); line-height:1.75; }
 .house-chart { margin:22px 0 26px; font-size:var(--fs-sm,12px); }
 .house-chart-scale { position:relative; height:20px; margin-left:230px; color:var(--eade-muted); font-variant-numeric:tabular-nums; }
@@ -19,7 +19,7 @@
 .house-branches,.house-marriages { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr)); gap:14px; }
 .house-branches .public-content-card,.house-marriages .public-content-card { margin:0; }
 .house-branch { display:flex; flex-direction:column; }
-.house-branch h3,.house-marriages h3 { margin:6px 0 8px; color:var(--eade-ink); font:500 var(--fs-xl,18px)/1.25 var(--eade-serif); }
+.house-branch h3,.house-marriages h3 { margin:6px 0 8px; color:var(--eade-ink); font: 500 var(--fs-xl,18px)/1.25 var(--eade-serif); }
 .house-marriages h3 span { color:inherit; font:inherit; letter-spacing:normal; text-transform:none; }
 .house-branch p,.house-marriages p { margin:0; font-size:var(--fs-md,13px); line-height:1.65; }
 .house-branch h4 { margin:14px 0 6px; color:var(--eade-muted); font:650 var(--fs-xs,11px)/1.4 var(--eade-sans); letter-spacing:.05em; text-transform:uppercase; }
@@ -64,7 +64,7 @@
 .house-largest button { padding:0; border:0; background:none; color:var(--eade-wine); font:inherit; font-weight:650; text-decoration:underline; text-underline-offset:3px; cursor:pointer; }
 .house-no-map { margin:0 0 18px; }
 .house-lands-branch { padding:14px 0; border-top:1px solid var(--eade-border); }
-.house-lands-branch h3 { margin:0 0 8px; font:500 var(--fs-xl,18px)/1.25 var(--eade-serif); }
+.house-lands-branch h3 { margin:0 0 8px; font: 500 var(--fs-xl,18px)/1.25 var(--eade-serif); }
 .house-lands-branch dl { margin:0; }
 .house-lands-branch dl > div { display:grid; grid-template-columns:minmax(160px,240px) minmax(0,1fr); gap:4px 20px; padding:4px 0; font-size:var(--fs-md,13px); line-height:1.65; }
 .house-lands-branch dd { margin:0; }
@@ -73,13 +73,13 @@
 .house-arms-single { display:grid; grid-template-columns:132px minmax(0,68ch); gap:20px 30px; align-items:center; }
 .house-arms-single .dynasty-arms { width:132px; height:auto; }
 .house-arms-single p { margin:0 0 10px; font-size:var(--fs-lg,15px); line-height:1.7; }
-.house-arms-single .house-blazon { font:italic 400 var(--fs-xl,18px)/1.5 var(--eade-serif); }
+.house-arms-single .house-blazon { font: italic 400 var(--fs-xl,18px)/1.5 var(--eade-serif); }
 .house-arms-single small { color:var(--eade-muted); font-size:var(--fs-sm,12px); line-height:1.6; }
 /* Gallery of arms: the shield beside its years, blazon, history and source. */
 .house-arms { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr)); gap:14px; margin:0; padding:0; list-style:none; }
 .house-arms > li { display:grid; grid-template-columns:104px minmax(0,1fr); gap:20px; align-items:start; margin:0; }
 .house-arms li > div > span { color:var(--eade-wine); font-size:var(--fs-sm,12px); font-weight:700; }
-.house-arms h3 { margin:6px 0 8px; color:var(--eade-ink); font:500 var(--fs-xl,18px)/1.25 var(--eade-serif); }
+.house-arms h3 { margin:6px 0 8px; color:var(--eade-ink); font: 500 var(--fs-xl,18px)/1.25 var(--eade-serif); }
 .house-arms p { margin:0 0 8px; font-size:var(--fs-md,13px); line-height:1.65; }
 .house-arms .house-blazon { color:var(--eade-muted); font-style:italic; }
 .house-arms small { display:block; color:var(--eade-muted); font-size:var(--fs-sm,12px); line-height:1.6; }

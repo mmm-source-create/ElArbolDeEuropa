@@ -19,9 +19,10 @@
   --eade-gold: #88662f;
   --eade-border: #d8cebb;
   --eade-border-strong: #C7B99F;
-  --eade-display: 'Cormorant Garamond', Georgia, serif;
+  /* Tres letras, un oficio cada una (docs/estilo-visual.md): títulos, lectura larga y controles. */
+  --eade-display: 'Cormorant Garamond', 'Cormorant Fallback', Georgia, serif;
   --eade-serif: 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
-  --eade-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --eade-sans: 'DM Sans', 'DM Sans Fallback', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   /* Escala tipográfica única (V5.19). Desde la 14.2.0, nada por debajo de 12px. */
   --fs-2xs: 12px;
   --fs-xs: 12px;
@@ -31,6 +32,9 @@
   --fs-xl: 18px;
   --fs-2xl: 22px;
   --fs-3xl: 28px;
+  /* Cormorant tiene la minúscula baja: sus títulos pequeños necesitan más cuerpo. */
+  --fs-display-sm: 26px;
+  --fs-display-md: 32px;
   /* Radios (V5.20): pequeño para controles, medio para tarjetas; las píldoras usan 999px. */
   --r-sm: 6px;
   --r-md: 10px;

@@ -1,7 +1,7 @@
 /* Estilos globales mínimos. La aplicación usa deliberadamente un tema claro
    de atlas histórico; se evita el dark mode automático del boilerplate. */
 :root {
-  font-family: var(--eade-sans, system-ui);
+  font-family: var(--eade-sans);
   color-scheme: light;
   font-synthesis: none;
   text-rendering: optimizeLegibility;

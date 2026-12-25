@@ -5,22 +5,22 @@
 .year-map .year-map-dark{display:none}
 :root[data-eade-theme="dark"] .year-map .year-map-light{display:none}
 :root[data-eade-theme="dark"] .year-map .year-map-dark{display:block}
-.year-map figcaption{padding:12px 18px;color:var(--eade-muted);font:400 14px/1.6 var(--eade-serif)}
+.year-map figcaption{padding:12px 18px;color:var(--eade-muted);font: 400 14px/1.6 var(--eade-serif)}
 .year-map a:focus-visible{outline:3px solid var(--eade-wine);outline-offset:-3px}
 .year-page-figures{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;max-width:1100px;margin:0 auto 28px;padding:0}
 .year-page-figures div{display:flex;flex-direction:column-reverse;gap:2px;padding:14px 16px;border:1px solid var(--eade-border);border-radius:12px;background:var(--eade-paper-bright)}
 .year-page-figures dt{color:var(--eade-muted);font:500 13px/1.4 var(--eade-sans)}
-.year-page-figures dd{margin:0;color:var(--eade-ink);font:600 28px/1.1 var(--eade-serif)}
+.year-page-figures dd{margin:0;color:var(--eade-ink);font: 600 28px/1.1 var(--eade-display)}
 .year-page-dates ol{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .year-page-dates li{display:grid;gap:1px}
 .year-page-dates small{color:var(--eade-muted);font:500 12px/1.4 var(--eade-sans)}
 .year-page-dates a{color:var(--eade-wine)}
 .year-page-rulers{margin:32px 0 0}
-.year-page-rulers h2{margin:0 0 6px;font:500 24px/1.3 var(--eade-serif);color:var(--eade-ink)}
-.year-page-rulers>p{margin:0 0 14px;color:var(--eade-muted);font:400 15px/1.6 var(--eade-serif)}
+.year-page-rulers h2{margin:0 0 6px;font: 600 var(--fs-display-sm)/1.3 var(--eade-display);color:var(--eade-ink)}
+.year-page-rulers>p{margin:0 0 14px;color:var(--eade-muted);font: 400 15px/1.6 var(--eade-serif)}
 .year-page-rulers ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
 .year-page-rulers li{display:grid;align-content:start;gap:4px;padding:12px 14px;border:1px solid var(--eade-border);border-radius:12px;background:var(--eade-paper-bright);font:400 14px/1.5 var(--eade-sans)}
-.year-page-rulers li strong{font:600 17px/1.3 var(--eade-serif)}
+.year-page-rulers li strong{font: 600 17px/1.3 var(--eade-serif)}
 .year-page-rulers a{color:var(--eade-wine);text-decoration:none}
 .year-page-rulers a:hover{text-decoration:underline}
 .year-page-rulers small{color:var(--eade-muted)}
@@ -31,8 +31,8 @@
 .year-index-list li{display:grid;gap:6px;align-content:start}
 .year-index-list a{display:grid;gap:8px;color:var(--eade-wine);text-decoration:none}
 .year-index-list img{width:100%;height:auto;border:1px solid var(--eade-border);border-radius:12px}
-.year-index-list strong{font:600 20px/1.3 var(--eade-serif)}
-.year-index-list p{margin:0;color:var(--eade-ink);font:400 15px/1.6 var(--eade-serif)}
+.year-index-list strong{font: 600 var(--fs-display-sm)/1.3 var(--eade-display)}
+.year-index-list p{margin:0;color:var(--eade-ink);font: 400 15px/1.6 var(--eade-serif)}
 .year-index-list small{color:var(--eade-muted);font:500 13px/1.5 var(--eade-sans)}
 @media(max-width:860px){.year-page-figures{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
