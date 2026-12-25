@@ -29,7 +29,7 @@ test('Borgoña centra siete capítulos en Carlos (6.0.7: Federico III encabeza e
  for(const route of TRANSLATED_STORIES.filter(route=>route.chapters>0)){const s=HISTORIAS.find(s=>s.id===route.id);assert.equal(s.pasos.length,route.chapters);assert.equal(ENGLISH_STORIES[s.id].chapters.length,s.pasos.length);assert.ok(englishPaths().includes(`/en/story/${route.en}/chapter/${route.chapters}`));}
 });
 test('la lectura guardada de Borgoña sigue apuntando a Nancy y las nuevas visitas no se vuelven a desplazar',()=>{
- assert.deepEqual(normalizeStoryProgress({last:8,read:[7,8,9,10,11]},'borgona',17),{last:14,read:[7,14,15,16,17]});
+ assert.deepEqual(normalizeStoryProgress({last:8,read:[7,8,9,10,11]},'borgona',17),{last:14,read:[7,14,15,16,17],done:[]});
  const data=new Map(),storage={getItem:key=>data.get(key),setItem:(key,value)=>data.set(key,value)};
  saveStoryProgress(storage,'borgona',17,12);assert.equal(readStoryProgress(storage,'borgona',17).last,12);saveStoryProgress(storage,'borgona',17,17);assert.deepEqual(readStoryProgress(storage,'borgona',17).read,[12,17]);
 });

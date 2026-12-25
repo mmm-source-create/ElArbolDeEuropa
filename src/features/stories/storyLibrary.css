@@ -1,11 +1,15 @@
 /* 14.7.0 · The stories as an illustrated library. */
-.story-catalog h2 { margin:0 0 14px; color:var(--eade-ink); font:600 var(--fs-display-sm)/1.15 var(--eade-display); }
+.story-catalog h2 { margin:0 0 14px; color:var(--eade-ink); font:600 22px/1.2 var(--eade-title); }
 .story-catalog > :is(section:not(.catalog-tools),.story-all) { margin-top:0; }
 .story-catalog .story-all { margin-bottom:12px; }
-.story-card-progress { display:block; height:4px; overflow:hidden; border-radius:999px; background:var(--eade-border); }
-.public-site .story-card-progress i { display:block; height:100%; border-radius:inherit; background:var(--eade-wine); transition:width .5s cubic-bezier(.22,1,.36,1); }
+.story-card-progress { position:relative; display:block; height:4px; overflow:hidden; border-radius:999px; background:var(--eade-border); }
+/* Finished chapters over the visited ones. */
+.public-site .story-card-progress i { position:absolute; inset:0 auto 0 0; border-radius:inherit; background:var(--eade-wine); transition:width .5s cubic-bezier(.22,1,.36,1); }
+
+.public-site .story-card-progress .is-visited { opacity:.38; }
 
 .story-opening { display:grid; grid-template-columns:minmax(0,3fr) minmax(0,2fr); min-height:420px; margin-bottom:36px; overflow:hidden; border-radius:var(--r-md); background:var(--story-tone); color:var(--story-light); }
+.story-opening:has(.story-opening-cover > [data-tipo="retrato"]) { grid-template-columns:minmax(0,340px) minmax(0,1fr); }
 .story-opening-cover { position:relative; display:block; min-height:280px; }
 .story-opening-cover > .story-cover { position:absolute; inset:0; }
 .story-opening-text { display:flex; flex-direction:column; justify-content:center; align-items:flex-start; padding:36px clamp(22px,3.2vw,44px); font-family:var(--eade-sans); }
@@ -24,19 +28,18 @@
 .public-site .story-resume a { display:flex; align-items:center; gap:14px; padding:10px; border:1px solid var(--eade-border); border-radius:var(--r-sm); background:var(--eade-paper-bright); color:var(--eade-ink); text-decoration:none; }
 .public-site .story-resume a:hover { border-color:var(--eade-wine); }
 .story-resume a > span:last-child { display:grid; flex:1; gap:5px; min-width:0; }
-.story-resume strong { font:600 20px/1.15 var(--eade-display); }
+.story-resume strong { font:600 16px/1.2 var(--eade-title); }
 .story-resume small { color:var(--eade-muted); font:400 var(--fs-sm)/1.4 var(--eade-sans); }
 .story-row-cover { display:block; flex:none; width:64px; height:64px; overflow:hidden; border-radius:4px; }
 
 .story-shelves { margin:0 0 40px; }
 .story-shelves ul { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; margin:0; padding:0; list-style:none; }
 .public-site .story-shelves a { display:block; overflow:hidden; border-radius:var(--r-sm); background:var(--story-tone); color:var(--story-light); text-decoration:none; }
-.story-shelf-covers { display:grid; grid-template-columns:2fr 1fr; grid-template-rows:repeat(2,minmax(0,1fr)); gap:2px; aspect-ratio:16/9; overflow:hidden; }
-.story-shelf-covers > .story-cover:first-child { grid-row:1/3; }
-.story-shelf-covers img { transition:transform .5s cubic-bezier(.22,1,.36,1); }
-.story-shelves a:hover .story-shelf-covers img { transform:scale(1.03); }
+.story-shelf-cover { display:block; aspect-ratio:16/9; overflow:hidden; }
+.story-shelf-cover img { transition:transform .5s cubic-bezier(.22,1,.36,1); }
+.story-shelves a:hover .story-shelf-cover img { transform:scale(1.03); }
 .story-shelf-label { display:grid; gap:3px; padding:11px 14px 13px; }
-.story-shelf-label strong { font:600 21px/1.15 var(--eade-display); }
+.story-shelf-label strong { font:600 16px/1.2 var(--eade-title); }
 .story-shelf-label small { font:400 var(--fs-sm)/1.4 var(--eade-sans); opacity:.88; }
 
 /* Each story is a book: its image and, below, its title on its own tone. */
@@ -47,7 +50,7 @@
 .public-site .story-book-cover:hover { transform:translateY(-4px); box-shadow:inset 5px 0 0 color-mix(in srgb,#000 22%,var(--story-tone)),0 10px 22px #0000002e; }
 .story-book-cover > .story-cover { flex:1 1 0; min-height:0; margin-left:5px; width:auto; }
 .story-book-plate { display:flex; flex-direction:column; justify-content:space-between; gap:8px; min-height:35%; box-sizing:border-box; padding:15px 14px 14px 20px; }
-.story-book-plate strong { font:600 24px/1.06 var(--eade-display); overflow-wrap:break-word; }
+.story-book-plate strong { font:600 18px/1.2 var(--eade-title); overflow-wrap:break-word; }
 .story-book-plate small { font:500 var(--fs-sm)/1.3 var(--eade-sans); opacity:.88; }
 .story-book-summary { display:-webkit-box; margin:12px 0 0; overflow:hidden; color:var(--eade-ink); font:400 var(--fs-md)/1.45 var(--eade-sans); -webkit-box-orient:vertical; -webkit-line-clamp:2; line-clamp:2; }
 .story-book-meta { display:flex; flex-wrap:wrap; justify-content:space-between; gap:2px 12px; margin:6px 0 0; color:var(--eade-muted); font:400 var(--fs-sm)/1.5 var(--eade-sans); }
@@ -57,7 +60,7 @@
 
 @media (max-width:1100px) { .story-library { grid-template-columns:repeat(3,minmax(0,1fr)); } .story-shelves ul { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media (max-width:860px) {
-  .story-opening { grid-template-columns:minmax(0,1fr); min-height:0; }
+  .story-opening,.story-opening:has(.story-opening-cover > [data-tipo="retrato"]) { grid-template-columns:minmax(0,1fr); min-height:0; }
   .story-opening-cover { min-height:0; aspect-ratio:16/9; }
   .story-opening-text { padding:20px 20px 24px; }
   .catalog-row.is-story { grid-template-columns:64px minmax(0,1fr) auto !important; }
@@ -80,4 +83,4 @@
   .story-book-plate { flex:1; padding:11px 9px 10px 15px; }
   .story-book-plate strong { font-size:20px; }
 }
-@media (prefers-reduced-motion:reduce) { .public-site .story-book-cover,.story-shelf-covers img,.public-site .story-card-progress i { transition:none; } .public-site .story-book-cover:hover,.story-shelves a:hover .story-shelf-covers img { transform:none; } }
+@media (prefers-reduced-motion:reduce) { .public-site .story-book-cover,.story-shelf-cover img,.public-site .story-card-progress i { transition:none; } .public-site .story-book-cover:hover,.story-shelves a:hover .story-shelf-cover img { transform:none; } }

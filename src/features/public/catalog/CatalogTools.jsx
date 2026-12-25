@@ -6,11 +6,21 @@ import './catalog.css';
 // 14.6.0 · One set of controls for the indexes of people, dynasties and territories. They take two rows, so
 // the results start on the first screen; every filter in use is a chip that removes itself.
 
-export function CatalogHeader({title, description, locale}) {
+const SEARCH_ID = 'buscar';
+
+// `search`: the page opens with other things, so a magnifier beside the title goes straight to the search box.
+export function CatalogHeader({title, description, locale, search = null}) {
   const en = locale === 'en';
+  const toSearch = event => {
+    const input = document.getElementById(SEARCH_ID);
+    if (!input) return;
+    event.preventDefault();
+    input.focus({preventScroll: true});
+    input.closest('.catalog-tools').scrollIntoView({behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start'});
+  };
   return <>
     <Breadcrumbs locale={locale} items={[{label: en ? 'Home' : 'Inicio', href: en ? '/en' : '/es'}, {label: title}]}/>
-    <header className="catalog-title"><h1>{title}</h1><p>{description}</p></header>
+    <header className="catalog-title"><h1>{title}</h1>{search && <a className="catalog-to-search" href={`#${SEARCH_ID}`} onClick={toSearch} aria-label={search} title={search}><Search size={20} aria-hidden="true"/></a>}<p>{description}</p></header>
   </>;
 }
 
@@ -24,7 +34,7 @@ export default function CatalogTools({locale = 'es', label, query, placeholder, 
   const clear = () => onChange(Object.fromEntries([['query', ''], ...filters.map(filter => [filter.key, ''])]));
   return <section className="catalog-tools" data-folded={folded || undefined} aria-label={label}>
     <div className="catalog-bar">
-      <label className="public-search"><Search size={18} aria-hidden="true"/><input type="search" value={query} onChange={event => onChange({query: event.target.value})} placeholder={placeholder} aria-label={placeholder.replace('…', '')}/></label>
+      <label className="public-search"><Search size={18} aria-hidden="true"/><input id={SEARCH_ID} type="search" value={query} onChange={event => onChange({query: event.target.value})} placeholder={placeholder} aria-label={placeholder.replace('…', '')}/></label>
       <button type="button" className="catalog-filters-toggle" aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)}><SlidersHorizontal size={16} aria-hidden="true"/>{tr('Filtros', 'Filters')}{active.length > 0 && <b>{active.length}</b>}</button>
       <label className="catalog-order"><span>{tr('Ordenar por', 'Sort by')}</span><select value={order} onChange={event => onChange({order: event.target.value})}>{orders.map(([value, text]) => <option key={value} value={value}>{text}</option>)}</select></label>
       <div className="catalog-view" role="group" aria-label={tr('Vista', 'View')}>

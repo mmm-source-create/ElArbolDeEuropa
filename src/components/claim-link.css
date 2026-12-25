@@ -6,7 +6,7 @@
 .public-site .claim-link a,.claim-link a {color:var(--eade-wine);font-weight:600;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 40%,transparent);text-underline-offset:3px}
 .entity-evidence {display:grid;gap:14px;width:100%;box-sizing:border-box;margin:22px 0;color:var(--eade-ink);font:400 var(--fs-md,13px)/1.6 var(--eade-sans)}
 .entity-evidence.public-content-card,.entity-evidence > .public-content-card {margin:0;padding:18px 20px}
-.entity-evidence h2,.entity-evidence summary {margin:0;color:var(--eade-ink);font: 600 1.35rem/1.25 var(--eade-serif)}
+.entity-evidence h2,.entity-evidence summary {margin:0;color:var(--eade-ink);font: 600 1.35rem/1.25 var(--eade-title)}
 .entity-evidence summary {cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px}
 .entity-evidence summary::-webkit-details-marker {display:none}
 .entity-evidence summary::after {content:'';width:8px;height:8px;margin-left:auto;border:solid var(--eade-wine);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .15s}
@@ -15,7 +15,7 @@
 .entity-evidence article {padding:12px 0;border-top:1px solid var(--eade-border)}
 .entity-evidence h2 + article,.entity-evidence summary + article {margin-top:12px}
 .entity-evidence article p {margin:4px 0;font:inherit;color:var(--eade-ink)}
-.entity-evidence h3 {margin:0 0 4px;color:var(--eade-ink);font: 600 1.02rem/1.35 var(--eade-serif)}
+.entity-evidence h3 {margin:0 0 4px;color:var(--eade-ink);font: 600 1.02rem/1.35 var(--eade-title)}
 .entity-evidence h3 a {text-decoration:none}
 .entity-evidence h3 span {color:var(--eade-gold);font:700 var(--fs-xs,11px) var(--eade-sans);margin-left:6px}
 .entity-evidence small {display:block;color:var(--eade-muted);font-size:var(--fs-xs,11px);line-height:1.5}

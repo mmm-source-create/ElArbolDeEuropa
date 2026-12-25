@@ -28,16 +28,16 @@
 .home-onthisday-empty{margin:8px 0;color:var(--eade-muted);font: italic 16px/1.6 var(--eade-serif)}
 .home-onthisday-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px;border-bottom:1px solid var(--eade-border)}
 .home-onthisday-list>li{display:grid;grid-template-columns:58px 48px minmax(0,1fr);gap:14px;align-items:start;padding:16px 0;border-top:1px solid var(--eade-border)}
-.home-onthisday-year{padding-top:2px;color:var(--eade-gold);font: 600 var(--fs-display-sm)/1 var(--eade-display);font-variant-numeric:oldstyle-nums;text-align:right}
+.home-onthisday-year{padding-top:2px;color:var(--eade-wine);font: 600 var(--fs-title)/1.2 var(--eade-title);font-variant-numeric:oldstyle-nums;text-align:right}
 .home-onthisday-art{display:block;width:48px;height:48px;border-radius:50%;overflow:hidden;background:var(--home-art, var(--eade-paper));box-shadow:0 0 0 2px var(--eade-paper-bright),0 0 0 3px var(--otd-color, var(--eade-border))}
 .home-onthisday-portrait,.home-onthisday-portrait img{display:block;width:100%;height:100%;object-fit:cover}
 .home-onthisday-portrait svg{width:24px;height:24px;margin:12px;color:var(--eade-muted)}
 .home-onthisday-list>li[data-group="acontecimientos"]{--otd-color:var(--otd-event)}
 .home-onthisday-list>li[data-group="vidas"]{--otd-color:var(--otd-life)}
 .home-onthisday-list>li[data-group="gobiernos"]{--otd-color:var(--otd-rule)}
-.home-onthisday-kind{display:inline-flex;align-items:center;gap:6px;color:var(--otd-color);font:650 10px/1.4 var(--eade-sans);text-transform:uppercase;letter-spacing:.1em}
+.home-onthisday-kind{display:inline-flex;align-items:center;gap:6px;color:var(--otd-color);font:650 12px/1.4 var(--eade-sans);letter-spacing:.01em}
 .home-onthisday-kind::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
-.home-onthisday-title{display:block;margin:3px 0 0;color:var(--eade-ink);font: 500 17px/1.38 var(--eade-serif);text-decoration:none;text-wrap:pretty}
+.home-onthisday-title{display:block;margin:3px 0 0;color:var(--eade-ink);font: 500 17px/1.38 var(--eade-title);text-decoration:none;text-wrap:pretty}
 .home-onthisday-title:hover{color:var(--eade-wine);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 .home-onthisday-copy small{display:block;margin-top:5px;color:var(--eade-muted);font:12px/1.5 var(--eade-sans)}
 .home-onthisday-copy small a{color:var(--eade-wine);text-decoration:none}
@@ -71,7 +71,7 @@
 .day-page-steps a,.day-page-month a{color:var(--eade-wine);font:600 14px var(--eade-sans);text-decoration:none}
 .day-page-steps a:hover,.day-page-month a:hover{text-decoration:underline;text-underline-offset:3px}
 .day-page-group{margin:0 0 36px}
-.day-page-group h2,.day-page-month h2{margin:0 0 8px;font: 600 var(--fs-display-sm)/1.3 var(--eade-display);color:var(--eade-ink)}
+.day-page-group h2,.day-page-month h2{margin:0 0 8px;font: 600 var(--fs-title)/1.3 var(--eade-title);color:var(--eade-ink)}
 .day-page-month{margin:8px 0 24px;padding-top:24px;border-top:1px solid var(--eade-border)}
 .day-page-month ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .day-page-month li a,.day-page-month li span{display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:36px;border:1px solid var(--eade-border);border-radius:8px}

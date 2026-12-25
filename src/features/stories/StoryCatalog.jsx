@@ -28,16 +28,16 @@ const NO_FILTERS={query:'',collection:'',century:'',state:''};
 const useKeptPlace=typeof window==='undefined'?()=>{}:useLayoutEffect;
 const storyPathOf=story=>story.path||`/es/historia/${story.slug}`;
 const chapterPathOf=(story,chapter,en)=>`${storyPathOf(story)}/${en?'chapter':'capitulo'}/${chapter}`;
-const storyHref=(story,{read,last,count},en)=>read>0&&read<count?chapterPathOf(story,last,en):storyPathOf(story);
+const storyHref=(story,{state,last},en)=>state==='started'?chapterPathOf(story,last,en):storyPathOf(story);
 const extent=(story,count,en)=>`${count} ${count===1?en?'chapter':'capítulo':en?'chapters':'capítulos'}${story.minutos?` · ${story.minutos} min`:''}`;
 
 function Progress({reading,en}) {
-  const {count,read}=reading;
-  return <span className="story-card-progress" role="img" aria-label={en?`${read} of ${count} chapters visited`:`${read} de ${count} capítulos visitados`}><i style={{width:`${Math.round(read/count*100)}%`}}/></span>;
+  const {count,read,done}=reading;
+  return <span className="story-card-progress" role="img" aria-label={en?`${done} of ${count} chapters finished, ${read} opened`:`${done} de ${count} capítulos terminados, ${read} abiertos`}><i className="is-visited" style={{width:`${read/count*100}%`}}/><i style={{width:`${done/count*100}%`}}/></span>;
 }
 
 function StoryBook({story,reading,hidden,en,locale,list,eager}) {
-  const {count,read,last,state}=reading,period=storyPeriod(story);
+  const {count,last,state}=reading,period=storyPeriod(story);
   const status=state==='finished'?en?'Finished':'Terminada':state==='started'?en?`Chapter ${last} of ${count}`:`Capítulo ${last} de ${count}`:extent(story,count,en);
   if(list)return <a className="catalog-row is-story" href={storyHref(story,reading,en)} hidden={hidden} data-tono={story.portada?.tono}>
     <span className="story-row-cover"><StoryCover cover={story.portada} sizes="72px"/></span>
@@ -53,21 +53,21 @@ function StoryBook({story,reading,hidden,en,locale,list,eager}) {
     </a>
     {story.revisionPendiente&&<strong className="story-card-review story-review-note">{en?'Needs review':'Pendiente de revisión'}</strong>}
     <p className="story-book-summary">{storySummary(story)}</p>
-    <p className="story-book-meta"><span>{status}</span><a href={catalogStoryAtlasUrl(story,read<count?last:1,locale)} aria-label={`${en?'Read in the Atlas':'Leer en el Atlas'}: ${storyTitle(story)}`}>{en?'In the Atlas':'En el Atlas'}</a></p>
-    {read>0&&<Progress reading={reading} en={en}/>}
+    <p className="story-book-meta"><span>{status}</span><a href={catalogStoryAtlasUrl(story,state==='started'?last:1,locale)} aria-label={`${en?'Read in the Atlas':'Leer en el Atlas'}: ${storyTitle(story)}`}>{en?'In the Atlas':'En el Atlas'}</a></p>
+    {state!=='new'&&<Progress reading={reading} en={en}/>}
   </article>;
 }
 
 // The story that opens the page: the one being read or, without any, the featured one.
 function Opening({story,reading,en,locale}) {
-  const {count,read,last,state}=reading,started=state==='started';
+  const {count,done,last,state}=reading,started=state==='started';
   return <section className="story-opening" data-tono={story.portada?.tono||'vino'} aria-labelledby="story-opening-title">
     <a className="story-opening-cover" href={storyHref(story,reading,en)} tabIndex={-1} aria-hidden="true"><StoryCover cover={story.portada} sizes="(max-width: 860px) 100vw, 720px" eager/></a>
     <div className="story-opening-text">
       <p>{started?en?'Continue reading':'Continúa leyendo':en?'Featured story':'Historia destacada'}</p>
       <h2 id="story-opening-title"><a href={storyPathOf(story)}>{storyTitle(story)}</a></h2>
       <p>{storySummary(story)}</p>
-      <p>{[storyPeriod(story),started?en?`${read} of ${count} chapters read`:`${read} de ${count} capítulos leídos`:extent(story,count,en)].filter(Boolean).join(' · ')}</p>
+      <p>{[storyPeriod(story),started?en?`${done} of ${count} chapters finished`:`${done} de ${count} capítulos terminados`:extent(story,count,en)].filter(Boolean).join(' · ')}</p>
       {started&&<Progress reading={reading} en={en}/>}
       <div className="story-entry-actions">
         <a className="story-light-button" href={started?chapterPathOf(story,last,en):storyPathOf(story)}>{started?en?`Go to chapter ${last}`:`Seguir en el capítulo ${last}`:en?'Read the story':'Leer la historia'} <ArrowRight size={15} aria-hidden="true"/></a>
@@ -80,9 +80,9 @@ function Opening({story,reading,en,locale}) {
 function Collections({groups,en,onOpen}) {
   return <section className="story-shelves" aria-labelledby="story-shelves-title">
     <h2 id="story-shelves-title">{en?'Collections':'Colecciones'}</h2>
-    <ul>{groups.map(({id,label,stories,tono})=><li key={id}><a href={`?coleccion=${id}`} data-tono={tono} onClick={event=>{if(event.metaKey||event.ctrlKey||event.shiftKey||event.button)return;event.preventDefault();onOpen(id);}}>
-      <span className="story-shelf-covers" aria-hidden="true">{stories.slice(0,3).map(story=><StoryCover key={story.id} cover={story.portada} sizes="160px"/>)}</span>
-      <span className="story-shelf-label"><strong>{label}</strong><small>{stories.length} {stories.length===1?en?'story':'historia':en?'stories':'historias'}</small></span>
+    <ul>{groups.map(({id,label,total,cover})=><li key={id}><a href={`?coleccion=${id}`} data-tono={cover?.tono||'vino'} onClick={event=>{if(event.metaKey||event.ctrlKey||event.shiftKey||event.button)return;event.preventDefault();onOpen(id);}}>
+      <span className="story-shelf-cover"><StoryCover cover={cover} sizes="(max-width: 700px) 240px, 280px"/></span>
+      <span className="story-shelf-label"><strong>{label}</strong><small>{total} {total===1?en?'story':'historia':en?'stories':'historias'}</small></span>
     </a></li>)}</ul>
   </section>;
 }
@@ -97,7 +97,7 @@ export default function StoryCatalog({items,progress={},locale='es'}) {
   const facets=useMemo(()=>storyFacets(available,progress),[available,progress]);
   const found=useMemo(()=>orderStories(filterStories(available,filters,progress,locale),filters.order,locale),[available,filters,progress,locale]);
   const started=useMemo(()=>startedStories(available,progress),[available,progress]);
-  const groups=useMemo(()=>STORY_COLLECTIONS.map(c=>{const stories=available.filter(story=>inCollection(story,c.id));return {id:c.id,label:en?c.en:c.es,stories:c.portadas.map(id=>stories.find(story=>story.id===id)).filter(Boolean).concat(stories.filter(story=>!c.portadas.includes(story.id))),total:stories.length};}).filter(c=>c.total).map(c=>({...c,tono:c.stories[0].portada?.tono||'vino'})),[available,en]);
+  const groups=useMemo(()=>STORY_COLLECTIONS.map(c=>{const stories=available.filter(story=>inCollection(story,c.id));return {id:c.id,label:en?c.en:c.es,total:stories.length,cover:(stories.find(story=>story.id===c.portada)||stories[0])?.portada};}).filter(c=>c.total),[available,en]);
   const active=Object.keys(NO_FILTERS).some(key=>filters[key]),list=view==='list';
   const opening=started[0]||available.find(story=>story.id===FEATURED)||available[0];
   // A filter hides the opening and the collections above: the controls stay where the reader was using them.

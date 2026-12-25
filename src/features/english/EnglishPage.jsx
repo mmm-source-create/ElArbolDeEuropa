@@ -3,7 +3,7 @@ import SourceList from '../../components/SourceList.jsx';
 import '../public/thumbnailLookup.js';
 import {EnglishEntityLayout} from './EnglishEntityPage.jsx';
 import { lazy, Suspense, useEffect, useState } from 'react';
-import { ArrowRight, BookOpen, Search, Users, Info } from 'lucide-react';
+import { ArrowRight, BookOpen, Search, Users } from 'lucide-react';
 import SiteHeader from '../../components/SiteHeader.jsx';
 import SiteFooter from '../../components/SiteFooter.jsx';
 import ProjectSupport from '../../components/ProjectSupport.jsx';
@@ -17,6 +17,7 @@ import { HomeContent } from '../public/HomePage.jsx';
 import { PersonContent, CatalogPage } from '../public/PublicSite.jsx';
 import { entityMeta } from '../public/publicMeta.js';
 import { englishRoute, englishSkeletonKind } from './routes.js';
+import '../public/infoPage.css';
 import { StoryReader } from '../stories/StoryPage.jsx';
 import ReadingSkeleton from '../stories/ReadingSkeleton.jsx';
 import StoryCatalog from '../stories/StoryCatalog.jsx';
@@ -41,8 +42,8 @@ export default function EnglishPage({ page = null, pathname, challengeContent = 
   </div>;
 }
 
-function PageTitle({ data, Icon, eyebrow }) {
-  return <><Breadcrumbs locale="en" items={[{label:'Home',href:'/en'},{label:data.nombre}]}/><section className="public-page-title">{data.type==='acknowledgements'?<Crowny pose={gracias} size={150}/>:<div className="public-page-icon"><Icon size={22}/></div>}<span>{eyebrow}</span><h1>{data.nombre}</h1><p>{data.description}</p></section></>;
+function PageTitle({ data }) {
+  return <><Breadcrumbs locale="en" items={[{label:'Home',href:'/en'},{label:data.nombre}]}/><section className="public-page-title">{data.type==='acknowledgements'&&<Crowny pose={gracias} size={150}/>}<h1>{data.nombre}</h1><p>{data.description}</p></section></>;
 }
 function EnglishCatalog({ data }) {
   const tipo = {people:'personas',dynasties:'dinastias',territories:'territorios',stories:'historias'}[data.type];
@@ -51,5 +52,5 @@ function EnglishCatalog({ data }) {
 }
 function EnglishInfo({ data }) {
   const methodology=data.type==='methodology';
-  return <main className="public-main public-info-page"><PageTitle data={data} Icon={Info} eyebrow={methodology?'Sources and methodology':data.type==='licences'?'Licences':data.type==='acknowledgements'?'Acknowledgements':'The project'}/><div className="public-info-grid">{data.sections.map(section => <section className="public-info-card" key={section.title} id={section.id}><h2>{section.title}</h2>{section.paragraphs?.map(text=><p key={text}>{text}</p>)}{!!section.people?.length&&<AckPeople people={section.people} locale="en"/>}{!!section.links?.length&&((methodology) && section.links.length > 5 ? <SourceList links={section.links} title={section.title} locale="en"/> : <div className="public-info-links">{section.links.map(([label,href])=><a key={`${href}-${label}`} href={href} target="_blank" rel="noreferrer">{label} ↗</a>)}</div>)}</section>)}{data.type==='about' && <ProjectSupport locale="en" />}</div><p className="english-catalog-note"><a href="/en?atlas=1&continuar=1">Explore the Atlas</a></p></main>;
+  return <main className="public-main public-info-page"><PageTitle data={data}/><div className="public-info-grid">{data.sections.map(section => <section className="public-info-card" key={section.title} id={section.id}><h2>{section.title}</h2>{section.paragraphs?.map(text=><p key={text}>{text}</p>)}{!!section.people?.length&&<AckPeople people={section.people} locale="en"/>}{!!section.links?.length&&((methodology) && section.links.length > 5 ? <SourceList links={section.links} title={section.title} locale="en"/> : <div className="public-info-links">{section.links.map(([label,href])=><a key={`${href}-${label}`} href={href} target="_blank" rel="noreferrer">{label} ↗</a>)}</div>)}</section>)}{data.type==='about' && <ProjectSupport locale="en" />}</div><p className="english-catalog-note"><a href="/en?atlas=1&continuar=1">Explore the Atlas</a></p></main>;
 }
