@@ -1,5 +1,5 @@
 // The opening, the summary and the arms of a house page, shared by both languages.
-import {useState,useRef} from 'react';
+import {useEffect,useState,useRef} from 'react';
 import {Pager,Viewer,HouseNav} from './HouseReader.jsx';
 import {ArrowUpRight, Shield, ZoomIn} from 'lucide-react';
 import LinkedText from './LinkedText.jsx';
@@ -76,9 +76,16 @@ export function Opening({d,house,href,relations,summary,history,en=false}) {
 }
 
 const artwork = item=>item.lamina?HISTORIC_ARMS[item.lamina]:escudoDe(item.escudo).imagen;
-function ArmsGallery({items,parts,en,house,note}) {
+// The authors' surnames and the short title: enough to recognise the book, whose full reference is in the bibliography.
+const shortSource = title=>title.replace('J. Woodward y G. Burnett','Woodward y Burnett').replace(', British and Foreign','');
+function ArmsGallery({items,parts,en,house}) {
   const [index,setIndex]=useState(0),[point,setPoint]=useState(null),[zoom,setZoom]=useState(false);
-  const plate=useRef(null);
+  const plate=useRef(null),strip=useRef(null);
+  // On a narrow screen the shields share one scrolling row, which keeps the chosen one in sight.
+  useEffect(()=>{
+    const row=strip.current,chosen=row.children[index];
+    if(row.scrollWidth>row.clientWidth)row.scrollTo({left:chosen.offsetLeft-row.offsetLeft-(row.clientWidth-chosen.offsetWidth)/2,behavior:'smooth'});
+  },[index]);
   const selected=items[index],image=artwork(selected);
   const points=house==='Habsburgo'?details[selected.lamina||selected.escudo]:null;
   const focus=points?.[point];
@@ -88,9 +95,8 @@ function ArmsGallery({items,parts,en,house,note}) {
   const img=<img src={image.archivo} alt={selected.blason} loading="lazy"/>;
   return <>
     <header className="hr-heading"><div><small>Armorial</small><h2>{en?'A history of the arms':'La historia del escudo'}</h2></div>{pager}</header>
-    {note&&<p>{note}</p>}
-    <div className="hr-plates">{items.map((a,i)=><button type="button" key={a.titulo} aria-pressed={i===index} onClick={()=>select(i)}>
-      <img src={artwork(a).archivo} alt="" loading="lazy"/>{a.titulo}</button>)}</div>
+    <div className="hr-plates" ref={strip}>{items.map((a,i)=><button type="button" key={a.titulo} aria-pressed={i===index} onClick={()=>select(i)}>
+      <img src={artwork(a).archivo} alt="" loading="lazy"/><span>{a.titulo}<small>{a.periodo}</small></span></button>)}</div>
     <div className="hr-plate">
       <button type="button" ref={plate} className="hr-specimen" aria-haspopup="dialog" aria-label={en?'Enlarge and view credits':'Ampliar y ver créditos'} onClick={()=>setZoom(true)}>
         <span style={focus?{'--x':focus[0]*100+'%','--y':focus[1]*100+'%','--zoom':selected.lamina==='espana-1580'?2.45:1.75}:undefined}>
@@ -104,7 +110,7 @@ function ArmsGallery({items,parts,en,house,note}) {
           <ZoomIn/>{part[en?3:2]}</button>)}</div>}
         <blockquote>{a.blason}</blockquote><p><LinkedText parts={parts[i]}/></p>
         <div className="hr-ref"><a title={en?englishReference(a.fuente.titulo):a.fuente.titulo} href={a.fuente.url} target="_blank" rel="noreferrer">
-          {en?'Source':'Fuente'} · {en?englishReference(a.fuente.localizador):a.fuente.localizador} <ArrowUpRight/></a>
+          <span>{en?'Source':'Fuente'} · {en?englishReference(shortSource(a.fuente.titulo)):shortSource(a.fuente.titulo)}, {en?englishReference(a.fuente.localizador):a.fuente.localizador}</span> <ArrowUpRight/></a>
           <button type="button" aria-haspopup="dialog" onClick={()=>setZoom(true)}>{en?'Artwork and credits':'Obra y créditos'} ＋</button></div>
       </article>)}</div>
     </div>
@@ -121,7 +127,7 @@ export function HouseArms({house, blazon, note, gallery, parts, credit = null, e
   const locale = en ? 'en' : 'es', sign = esEmblemaNoHeraldico(escudo);
   return <section id={en ? 'arms-of-the-house' : 'escudo'} className={gallery?.length?"hr-block hr-armorial":"hr-block"}>
     {!gallery?.length&&<SectionHeading eyebrow={en ? 'The sign of the lineage' : 'La señal del linaje'}>{sign ? nombreEmblema(escudo, locale) : en ? 'Arms of the house' : 'Armas de la casa'}</SectionHeading>}
-    {gallery?.length ? <ArmsGallery items={gallery} parts={parts} en={en} house={house} note={note}/>
+    {gallery?.length ? <ArmsGallery items={gallery} parts={parts} en={en} house={house}/>
       : <div className="house-arms-single"><DynastyArms dinastia={house} size={132} locale={locale}/><div>{blazon && <p className="house-blazon">{blazon}</p>}{note && <p>{note}</p>}{escudo.fuentes?.[0]?.voz && <small className="dynasty-arms-credit">{en ? 'Blazon: ' : 'Blasón: '}<ArmsSources fuentes={escudo.fuentes} en={en}/></small>}{credit || <ArmsCredit dinastia={house} locale={locale}/>}</div></div>}
   </section>;
 }

@@ -115,8 +115,10 @@ html[data-eade-theme="dark"] .hr-actions a:first-child { background:#ffbda9; col
 
 @media (max-width:1000px) {
   .hr-members { grid-template-columns:repeat(4,minmax(0,1fr)); }
-  .hr-plates,.hr-weddings { flex-wrap:wrap; }
-  .hr-plates button,.hr-weddings button { flex:1 0 25%; }
+  .hr-weddings { flex-wrap:wrap; }
+  .hr-weddings button { flex:1 0 25%; }
+  .hr-plates { overflow-x:auto; overscroll-behavior-x:contain; scrollbar-width:none; }
+  .hr-plates button { flex:1 0 168px; }
   .hr-chapters article { display:block; }
   .hr-chapters article>a { display:block; max-width:220px; }
   .hr-land-grid { grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
@@ -140,7 +142,8 @@ html[data-eade-theme="dark"] .hr-actions a:first-child { background:#ffbda9; col
   .hr-pager { gap:8px; }
   .hr-scale { padding:0 15px 20px; }
   .hr-lands .house-animated { --house-map-around:350px; }
-  .hr-plates button,.hr-weddings button { flex-basis:45%; padding:8px; min-height:62px; font-size:13px; }
+  .hr-weddings button { flex-basis:45%; padding:8px; min-height:62px; font-size:13px; }
+  .hr-plates { margin-inline:-16px; padding-inline:16px; }
   .hr-plate .hr-specimen { padding:20px 0; }
   .hr-specimen img { height:auto; max-height:250px; width:auto; }
   .hr-specimen span { max-width:78%; }
@@ -160,7 +163,6 @@ html[data-eade-theme="dark"] .hr-actions a:first-child { background:#ffbda9; col
   .hr-branch li { gap:6px; }
   .hr-branch li .hr-portrait { width:34px; }
   .hr-pieces button { font-size:12px; padding:8px; }
-  .hr-plates button img { width:24px; }
   .hr-weddings button { font-size:12px; }
   .hr-weddings b { font-size:23px; }
 }
