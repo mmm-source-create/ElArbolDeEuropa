@@ -109,3 +109,20 @@ test('the requested drawings keep their authors, modifications and distinct lice
   const credit=renderToStaticMarkup(React.createElement(ArmsCredit,{dinastia:'Nassau'}));
   assert.match(credit,/Arms_of_County_of_Burgundy/);assert.match(credit,/Parair/);assert.equal(escudoDe('Nassau').imagen.archivo,escudoDe('Ivrea').imagen.archivo);
 });
+
+test('house reader keeps the two animated maps opt-in and uses local cuts for the other houses',()=>{
+  for(const name of ['Habsburgo','Nassau','Borbón','Barberini']){
+    const p=house(name);
+    const dom=new JSDOM(renderToStaticMarkup(React.createElement(DynastyPage,{slug:p.slug,initialData:p})));
+    const doc=dom.window.document;
+    const animated=['Habsburgo','Nassau'].includes(name);
+    assert.equal(Boolean(doc.querySelector('.house-animated-poster button')),animated,name);
+    assert.equal(doc.querySelectorAll('iframe').length,0,name);
+    assert.equal(Boolean(doc.querySelector('#tierras input[type=range]')),Boolean(p.ficha&&!animated),name);
+    assert.equal(doc.querySelectorAll('.hr-tree button').length,p.ficha?.ramas.length||0,name);
+    assert.equal(doc.querySelectorAll('.hr-plates button').length,(p.ficha?.armas||p.armas||[]).length,name);
+    for(const a of doc.querySelectorAll('.hr-nav a,.dynasty-counts a'))assert.ok(doc.getElementById(a.hash.slice(1)),name+a.hash);
+    assert.equal(doc.querySelectorAll('.hr-members a').length,Math.min(p.miembros.length,12));
+    dom.window.close();
+  }
+});
