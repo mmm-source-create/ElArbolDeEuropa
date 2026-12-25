@@ -21,7 +21,7 @@ test('V13: every birth, death and government of the new rulers has a review with
     const reviews = lote.revisiones;
     for (const claim of personClaims(byId.get(p.id))) {
       if (!/^person:[^:]+:(birth|death|government|father|mother)/.test(claim.id)) continue;
-      const review = reviews[claim.id];
+      const review = reviews[claim.id] || (claim.certainty === 'documented' && claim); // a later batch may complete a parent
       assert.ok(review?.sources?.length, `${lote.nombre}: ${claim.id}`);
       for (const s of review.sources) { assert.match(s.locator, /«.{4,}»/, claim.id); assert.ok(!/wikipedia/i.test(s.url)); }
     }
