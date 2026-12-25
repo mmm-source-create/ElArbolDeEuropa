@@ -204,6 +204,11 @@ await writeJson(`public/catalogos/${EVENT_INDEX_SLUG.en}.json`, {nombre: 'Events
 // this generator again leaves the person files as one run would.
 const isEventPath = path => path.startsWith(`${EVENT_BASE.es}/`) || path.startsWith(`${EVENT_BASE.en}/`);
 const PERSON_PATH = /^\/(?:es\/persona|en\/person)\//;
+// 14.5.0 · The card shows the event's artwork, in a size that suits a third of the page.
+function eventPicture(id, locale) {
+  const art = artworkThumb(id, locale);
+  return art ? {imagen: {src: art.src, width: art.width, height: art.height, title: art.title}} : {};
+}
 const byPerson = new Map();
 for (const {event, anio} of dated) for (const id of event.personas) {
   if (!byPerson.has(id)) byPerson.set(id, []);
@@ -215,7 +220,7 @@ for (const locale of ['es', 'en']) {
   for (const [id, person] of people) {
     const file = locale === 'en' ? `public/english-meta/person-${TRANSLATED_PEOPLE.find(route => route.id === id).en}.json` : `public/personas-meta/${person.slug}.json`;
     const before = JSON.stringify(person);
-    const list = (byPerson.get(id) || []).map(({event, anio}) => ({t: event[locale].nombre, p: eventPath(eventRouteById(event.id), locale), anio}));
+    const list = (byPerson.get(id) || []).map(({event, anio}) => ({t: event[locale].nombre, p: eventPath(eventRouteById(event.id), locale), anio, ...eventPicture(event.id, locale)}));
     if (list.length) { person.eventos = list; cards++; } else delete person.eventos;
     const texts = person.biografiaExtensa?.length ? person.biografiaExtensa.map(part => part.texto) : [person.biografia || (locale === 'en' ? person.summary : person.resumen)];
     const own = (person.enlacesBio || []).filter(link => !isEventPath(link.p));

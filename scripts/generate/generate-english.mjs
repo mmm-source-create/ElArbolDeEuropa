@@ -21,7 +21,7 @@ const ALL_ENGLISH_PEOPLE={...ENGLISH_PEOPLE,...COMPLETE_ENGLISH_PROFILES};
 const people=[];
 for(const p of TRANSLATED_PEOPLE){const source=JSON.parse(await fs.readFile(`public/personas-meta/${p.es}.json`,'utf8')),translation=ALL_ENGLISH_PEOPLE[p.id];if(source.id!==p.id)throw Error(`Traducción enlazada a otra persona: ${p.id}`);const {biografiaExtensa,...shortBase}=source;const base=completeEnglishProfile(source,Object.fromEntries(Object.entries(ALL_ENGLISH_PEOPLE).map(([id,p])=>[id,p.name])))||shortBase;people.push({...base,...translation,aliases:base.aliases,nombre:translation.name,path:`/en/person/${p.en}`,esPath:`/es/persona/${p.es}`,summary:translation.summary,translated:true});}
 const linkedPerson=p=>{const translated=people.find(x=>x.id===p.id);return translated?{...p,nombre:translated.nombre,sobrenombre:translated.sobrenombre,aliases:translated.aliases,resumen:translated.resumen,role:translated.role,path:translated.path}:{...p};};
-for(const person of people)for(const field of ['padres','conyuges','hijos','relacionadosDinastia','contemporaneos'])person[field]=(person[field]||[]).map(linkedPerson);
+for(const person of people)for(const field of ['abuelos','padres','conyuges','otrasParejas','hijos','relacionadosDinastia','contemporaneos'])person[field]=(person[field]||[]).map(linkedPerson);
 // 8.0.0: links to other people inside each English biography, first mention by name only, to English pages.
 // Computed on the repaired text that is published (repairEnglishPresentation), in the loop that writes the pages.
 const bioLinkIndex=buildBiographyLinkIndex(people.map(p=>({id:p.id,path:p.path,names:[p.nombre,...(p.aliases||[])].map(name=>repairEnglishPresentation(name)),nac:p.nac,muer:p.muer})));

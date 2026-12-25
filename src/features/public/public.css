@@ -54,10 +54,6 @@ button.public-door-card { width: 100%; font: inherit; }
 .public-person-copy small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #716755; font-size: var(--fs-2xs, 10px); }
 .public-person-copy > span { color: var(--eade-gold); font-size: var(--fs-2xs, 10px); }
 .public-person-card > svg { color: #a08c6d; }
-.public-event-list { display: flex; flex-wrap: wrap; gap: 8px; }
-.public-event-chip { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border: 1px solid var(--eade-border-strong); border-radius: 999px; background: var(--eade-paper-bright); color: var(--eade-ink); font-weight: 600; text-decoration: none; }
-.public-event-chip small { color: var(--eade-gold); font-weight: 800; }
-.public-event-chip:hover { border-color: var(--eade-wine); color: var(--eade-wine); }
 .public-story-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 11px; }
 .public-story-card { min-height: 178px; padding: 18px; display: flex; flex-direction: column; align-items: flex-start; border: 1px solid #d4c8ae; border-radius: var(--r-sm, 6px); background: var(--eade-paper-bright); text-decoration: none; }
 .public-story-card > span { color: var(--eade-gold); font-size: var(--fs-2xs, 10px); font-weight: 800; letter-spacing: .6px; text-transform: uppercase; }
@@ -101,20 +97,7 @@ button.public-door-card { width: 100%; font: inherit; }
 .public-entity-members a { padding: 4px 6px; border-radius: 999px; background: #f1eadc; color: #6f6250; font-size: var(--fs-2xs, 10px); text-decoration: none; }
 .public-entity-action { margin-top: auto; display: inline-flex; align-items: center; gap: 4px; color: var(--eade-wine); font-size: var(--fs-2xs, 10px); font-weight: 800; text-decoration: none; }
 .public-person-page > article { max-width: 1040px; margin: 0 auto; }
-.public-person-hero { padding: 26px 0 34px; display: grid; grid-template-columns: minmax(0,1fr) 245px; gap: 38px; align-items: center; border-bottom: 1px solid var(--eade-border); }
-.public-person-hero-copy h1 { margin: 8px 0 16px; font: 600 clamp(40px, 6vw, 66px)/1.1 var(--eade-display); }
-.public-person-nickname { margin: 0 0 13px; color: var(--eade-wine); font: 600 var(--fs-lg, 15px)/1.2 var(--eade-serif); }
-.public-person-hero-copy > p { max-width: 720px; margin: 0; color: #62594c; font-size: var(--fs-md, 13px); line-height: 1.7; }
-.public-person-badges { margin-top: 17px; display: flex; flex-wrap: wrap; gap: 6px; }
-.public-person-badges span, .public-person-badges a { padding: 5px 7px; border: 1px solid #d6cab2; border-radius: 999px; background: #fffaf0; color: #6e604f; font-size: var(--fs-2xs, 10px); font-weight: 700; text-decoration: none; }
 .public-person-actions { justify-content: flex-start; }
-.public-portrait { margin: 0; }
-.public-portrait-frame { aspect-ratio: 4/5; overflow: hidden; border: 1px solid #cfc2a6; border-radius: var(--r-sm, 6px); background: #e9dfcb; }
-.public-portrait-frame img { width: 100%; height: 100%; object-fit: cover; }
-.public-portrait figcaption { padding: 8px 2px 0; display: grid; gap: 2px; color: var(--eade-muted); font-size: var(--fs-2xs, 10px); line-height: 1.35; }
-.public-portrait figcaption strong { color: var(--eade-muted); }
-.public-portrait figcaption a { display: inline-flex; align-items: center; gap: 2px; color: var(--eade-wine); }
-.public-person-columns { padding: 28px 0 4px; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 13px; }
 .public-content-card { padding: 18px; border: 1px solid #d6cab2; border-radius: var(--r-sm, 6px); background: var(--eade-paper-bright); }
 .public-content-card h2 { margin: 5px 0 14px; font: 600 var(--fs-display-sm)/1.08 var(--eade-display); }
 .public-content-card p { margin: 7px 0; color: #665d4e; font-size: var(--fs-xs, 11px); line-height: 1.5; }
@@ -131,11 +114,6 @@ html[data-eade-theme="dark"] .public-gnonai-dots { fill: #12151d; }
 .public-reigns small { grid-column: 1/-1; color: var(--eade-gold); }
 .public-reigns b { max-width: 30ch; text-align: right; }
 @media (max-width: 600px) { .public-reigns > div > b { grid-column: 1/-1; max-width: none; text-align: left; } }
-.public-relation-row { display: grid; grid-template-columns: 90px minmax(0,1fr); gap: 10px; padding: 8px 0; border-top: 1px solid #ebe3d4; }
-.public-relation-row > strong { color: var(--eade-gold); font-size: var(--fs-2xs, 10px); text-transform: uppercase; letter-spacing: .45px; }
-.public-relation-row > div { display: flex; flex-wrap: wrap; gap: 5px; }
-.public-relation-row a { padding: 3px 6px; border-radius: 999px; background: #f1eadc; color: #5e5445; font-size: var(--fs-2xs, 10px); text-decoration: none; }
-.public-person-section { margin-top: 26px; }
 .public-follow-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 11px; }
 .public-follow-grid > div { min-width: 0; padding: 13px; border: 1px solid #d6cab2; border-radius: var(--r-sm, 6px); background: var(--eade-paper-bright); }
 .public-follow-grid h3 { margin: 0 0 9px; display: flex; align-items: center; gap: 6px; color: var(--eade-muted); font-size: var(--fs-2xs, 10px); text-transform: uppercase; letter-spacing: .45px; }
@@ -146,17 +124,14 @@ html[data-eade-theme="dark"] .public-gnonai-dots { fill: #12151d; }
 .public-muted { color: var(--eade-muted); }
 @media (max-width: 900px) {
   .public-door-grid, .public-person-grid, .public-story-grid, .public-entity-grid, .public-follow-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
-  .public-person-hero { grid-template-columns: minmax(0,1fr) 200px; gap: 24px; }
 }
 @media (max-width: 650px) {
   .public-main { width: min(100% - 32px, 1180px); padding-top: 22px; }
   .public-hero { padding-top: 42px; }
   .public-hero-stats { grid-template-columns: repeat(2, minmax(0,1fr)); }
-  .public-door-grid, .public-person-grid, .public-story-grid, .public-entity-grid, .public-person-list, .public-follow-grid, .public-person-columns { grid-template-columns: 1fr; }
+  .public-door-grid, .public-person-grid, .public-story-grid, .public-entity-grid, .public-person-list, .public-follow-grid { grid-template-columns: 1fr; }
   .public-about-strip { grid-template-columns: 1fr; }
   .public-section-heading { align-items: flex-start; flex-direction: column; }
-  .public-person-hero { grid-template-columns: 1fr; }
-  .public-portrait { max-width: 250px; margin: 0 auto; }
   .public-person-actions { align-items: stretch; flex-direction: column; }
   .public-person-actions > * { width: 100%; }
 }
@@ -272,17 +247,26 @@ html .public-not-found>section>span{color:var(--eade-gold)}
 .public-not-found{min-height:calc(100vh - 190px);display:grid;place-items:center;text-align:center}.public-not-found>section{width:min(100%,720px);padding:72px 0}.public-not-found>section>span{color:var(--eade-gold);font-size:var(--fs-2xs, 10px);font-weight:800;letter-spacing:1.4px;text-transform:uppercase}.public-not-found-mark{margin:18px auto 12px;display:flex;align-items:center;justify-content:center;gap:15px;color:var(--eade-wine)}.public-not-found-mark>span{font: 600 clamp(58px,9vw,92px)/.8 var(--eade-display);color:#c0ad8c}.public-not-found-mark>svg{padding:10px;border:1px solid var(--eade-border);border-radius:999px;background:var(--eade-paper-bright)}.public-not-found h1{margin:18px 0 12px;font: 600 clamp(38px,6vw,60px)/1 var(--eade-display)}.public-not-found>section>p{max-width:590px;margin:0 auto;color:var(--eade-muted);font:var(--fs-lg, 15px)/1.7 var(--eade-sans)}.public-not-found-atlas{min-height:39px;padding:9px 8px;display:inline-flex;align-items:center;gap:5px;color:var(--eade-wine);font-size:var(--fs-xs, 11px);font-weight:700;text-decoration:none}.public-not-found-atlas:hover{text-decoration:underline;text-underline-offset:3px}.public-not-found :is(a):focus-visible{outline:2px solid var(--eade-wine);outline-offset:4px}@media(max-width:650px){.public-not-found>section{padding:48px 0}.public-not-found .public-hero-actions{align-items:stretch;flex-direction:column}.public-not-found .public-hero-actions>*{width:100%}}
 
 /* Biografía extensa: ancho del artículo, sin caja, solo en la ficha. */
+/* 8.0.0 · Links to other people inside a biography: quiet, like an encyclopaedia's. */
+/* 8.5.2: enlaces in-text. «.public-site a» (color: inherit) pisaba el color; el subrayado se deriva del color del
+   enlace para que se vea igual en modo claro y oscuro. */
+.public-bio-link,.public-site .public-bio-link{color:var(--eade-wine);text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 50%,transparent);text-decoration-thickness:1px;text-underline-offset:3px;transition:text-decoration-color .15s}
+.public-bio-link:hover,.public-site .public-bio-link:hover,.public-site .public-bio-link:focus-visible{color:var(--eade-wine-dark);text-decoration-color:currentColor}
+
+/* Long reading text: biographies, events and years. */
+.public-event-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.public-event-chip { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border: 1px solid var(--eade-border-strong); border-radius: 999px; background: var(--eade-paper-bright); color: var(--eade-ink); font-weight: 600; text-decoration: none; }
+.public-event-chip small { color: var(--eade-gold); font-weight: 800; }
+.public-event-chip:hover { border-color: var(--eade-wine); color: var(--eade-wine); }
 .public-long-bio{width:100%;max-width:none;margin:clamp(24px,4vw,44px) 0 clamp(28px,5vw,56px)}
 .public-long-bio>span{color:var(--eade-gold);font:650 var(--fs-2xs, 10px)/1 var(--eade-sans);letter-spacing:.14em;text-transform:uppercase}
 .public-long-bio>h2{margin:8px 0 22px;color:var(--eade-ink);font: 600 clamp(26px,3.2vw,34px)/1.1 var(--eade-display)}
 .public-long-bio section+section{margin-top:22px}
 .public-long-bio h3{margin:0 0 6px;color:var(--eade-ink);font: 600 var(--fs-xl, 18px)/1.25 var(--eade-serif)}
 .public-long-bio p{margin:0;color:var(--eade-muted);font: 400 var(--fs-lg, 15px)/1.72 var(--eade-serif);text-wrap:pretty}
-/* 8.0.0 · Links to other people inside a biography: quiet, like an encyclopaedia's. */
-/* 8.5.2: enlaces in-text. «.public-site a» (color: inherit) pisaba el color; el subrayado se deriva del color del
-   enlace para que se vea igual en modo claro y oscuro. */
-.public-bio-link,.public-site .public-bio-link{color:var(--eade-wine);text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 50%,transparent);text-decoration-thickness:1px;text-underline-offset:3px;transition:text-decoration-color .15s}
-.public-bio-link:hover,.public-site .public-bio-link:hover,.public-site .public-bio-link:focus-visible{color:var(--eade-wine-dark);text-decoration-color:currentColor}
+.public-long-bio .public-long-bio-refs{margin-top:6px;color:var(--eade-muted-soft);font:var(--fs-xs,11px)/1.5 var(--eade-sans)}
+.public-long-bio .public-long-bio-refs a{color:var(--eade-wine)}
+.public-long-bio p:not(.public-long-bio-refs) { color: var(--eade-ink); font-size: 18px; line-height: 1.65; }
 
 /* V5.23 · Índice de Personas: orden, facetas y abecedario. */
 .people-facets{display:grid;gap:12px;max-width:1080px;margin:0 auto 18px;padding:16px 18px;border:1px solid var(--eade-border);border-radius:var(--r-md,10px);background:var(--eade-paper-bright)}
@@ -331,8 +315,6 @@ html .public-not-found>section>span{color:var(--eade-gold)}
 .story-coming-list li{display:grid;gap:2px;padding:10px 0;border-top:1px solid var(--eade-border)}
 .story-coming-list strong{color:var(--eade-muted);font: 600 var(--fs-md,13px)/1.3 var(--eade-serif)}
 .story-coming-list span{color:var(--eade-muted-soft);font:var(--fs-xs,11px)/1.4 var(--eade-sans)}
-.public-long-bio .public-long-bio-refs{margin-top:6px;color:var(--eade-muted-soft);font:var(--fs-xs,11px)/1.5 var(--eade-sans)}
-.public-long-bio .public-long-bio-refs a{color:var(--eade-wine)}
 /* Heraldic tinctures are fixed; a faint halo keeps sable fields and the shield edge visible on dark cards. */
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .dynasty-arms { filter: drop-shadow(0 0 1px rgb(255 248 232 / .55)); } }
 :root[data-theme="dark"] .dynasty-arms { filter: drop-shadow(0 0 1px rgb(255 248 232 / .55)); }
@@ -342,12 +324,6 @@ html .public-not-found>section>span{color:var(--eade-gold)}
 .project-modal .story-collection-browser .story-catalog-card{background:var(--eade-paper-bright);border-color:var(--eade-border);color:var(--eade-ink)}
 .project-modal .story-collection-browser .story-catalog-card p,.project-modal .story-collection-browser .story-catalog-topline{color:var(--eade-muted)}
 
-.public-portrait-alternative { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--eade-border); }
-.public-portrait-alternative summary { cursor: pointer; color: var(--eade-accent); }
-.public-portrait-alternative img { display: block; width: 100%; height: auto; margin: 12px 0; border-radius: 4px; }
-
-.public-portrait-alternative > span,
-.public-portrait-alternative > small { display: block; margin-top: 3px; }
 
 /* 6.0.10 · A–Z people index */
 .people-index-letters { display:flex; flex-wrap:wrap; gap:6px; margin:18px 0 8px; }
@@ -358,12 +334,6 @@ html .public-not-found>section>span{color:var(--eade-gold)}
 .people-index-group li { break-inside:avoid; padding:5px 0; font-size:14px; line-height:1.4; }
 .people-index-group li a { color:var(--eade-ink); }
 .people-index-group li span { display:block; color:var(--eade-muted); font-size:12px; }
-
-/* 6.1.4: one rhythm between the independent sections of a personal record. */
-.public-person-page > article { display:grid; grid-template-columns:minmax(0,1fr); row-gap:clamp(24px,3vw,36px); }
-.public-person-page > article > * { min-width:0; }
-.public-person-page > article > :is(.public-long-bio,.public-person-columns,.public-content-card,.documentary-notes,.public-original-content,.evidence-panel,.public-person-section,.public-translation-note,.public-review-note) { margin-block:0; }
-.public-person-page .public-person-columns { padding-block:0; gap:20px; }
 
 /* 8.5.1 · The source and passage beside a key date, authority records and the review note. */
 .public-fact-source { display:block; margin-top:2px; color:var(--eade-muted); font:400 12px/1.5 var(--eade-sans); overflow-wrap:anywhere; }
@@ -419,48 +389,4 @@ html[data-eade-theme="dark"] .public-site .public-reigns-window > div { backgrou
 .source-list-controls button:hover { border-color:currentColor; }
 @media (prefers-reduced-motion:no-preference) { .source-list { scroll-behavior:smooth; } }
 
-/* 14.2.0 · A person's profile: same column as the trail above it, an index of sections, and the
-   key details and the family beside a long biography instead of under it. */
-:root .public-person-page > article { max-width: none; }
-:root .public-person-hero { padding: 8px 0 22px; grid-template-columns: minmax(0,1fr) 200px; gap: 24px 56px; align-items: start; border-bottom: 0; }
-:root .public-person-hero-copy h1 { margin: 0 0 12px; }
-:root .public-person-hero-copy > p { max-width: 640px; font-size: var(--fs-lg, 16px); line-height: 1.6; }
-.public-person-nav { margin: -22px 0 -10px; border-block: 1px solid var(--eade-border); }
-:root .public-person-actions { margin-top: 18px; }
-.public-person-page [id] { scroll-margin-top: 84px; }
-.public-person-body > .public-long-bio { max-width: 580px; margin: 28px 0 0; }
-.public-person-body .public-long-bio > h2 { margin-top: 0; }
-.public-long-bio p:not(.public-long-bio-refs) { color: var(--eade-ink); font-size: 18px; line-height: 1.65; }
-.public-relation-row { display: block; padding: 12px 0; }
-.public-relation-row > h3 { margin: 0 0 6px; color: var(--eade-muted); font: 650 var(--fs-sm, 13px)/1.3 var(--eade-sans); }
-.public-relation-row > h3 small { font-weight: 500; }
-.public-relation-row ul { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 2px 12px; }
-.public-relation-row li { display: flex; flex-wrap: nowrap; min-width: 0; }
-.public-site .public-relation-row li > a { flex: 1; min-width: 0; display: flex; align-items: center; gap: 11px; padding: 5px 6px; margin-left: -6px; border-radius: var(--r-md, 10px); background: none; color: var(--eade-ink); text-decoration: none; transition: background .18s, color .18s; }
-.public-site .public-relation-row li > a:hover { background: color-mix(in srgb, var(--eade-wine) 8%, transparent); color: var(--eade-wine); }
-.public-relation-row li > a > span:last-child { min-width: 0; display: grid; gap: 2px; }
-.public-relation-row li strong { font: 600 var(--fs-lg, 16px)/1.2 var(--eade-serif); }
-.public-relation-row li small { color: var(--eade-muted); font: 500 var(--fs-xs, 12px)/1.2 var(--eade-sans); }
-.public-relation-face { flex: none; width: 40px; height: 40px; overflow: hidden; display: grid; place-items: center; border-radius: 50%; background: var(--eade-border); color: var(--eade-muted); }
-.public-relation-face img { width: 100%; height: 100%; object-fit: cover; }
-.public-relation-row summary { width: fit-content; min-height: 36px; align-content: center; color: var(--eade-wine); font: 600 var(--fs-sm, 13px)/1.2 var(--eade-sans); cursor: pointer; }
-.public-person-page .public-follow-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-@media (min-width: 1000px) {
-  .public-person-body.has-side { display: grid; grid-template-columns: minmax(0, 580px) minmax(0, 1fr); gap: 56px; align-items: start; }
-  .public-person-body.has-side > .public-long-bio { margin-top: 0; }
-  .public-person-body.has-side > .public-person-columns { grid-template-columns: minmax(0, 1fr); padding-top: 0; }
-}
-@media (max-width: 650px) {
-  /* A phone shows who it is first: portrait beside the name, then the summary. */
-  :root .public-person-hero { grid-template-columns: 104px minmax(0,1fr); gap: 0 16px; align-items: center; padding-bottom: 20px; }
-  .public-person-hero > :is(.public-person-hero-copy, .public-portrait) { display: contents; }
-  .public-person-hero .public-portrait-frame { grid-area: 1 / 1 / 3 / 2; width: 104px; }
-  :root .public-person-hero-copy > h1 { grid-area: 1 / 2; align-self: end; margin: 0; font-size: clamp(30px, 9vw, 40px); }
-  .public-person-hero-copy > .public-person-nickname { grid-area: 2 / 2; align-self: start; margin: 6px 0 0; }
-  .public-person-hero-copy > h1:first-child:not(:has(+ .public-person-nickname)) { grid-row: 1 / 3; align-self: center; }
-  :root .public-person-hero > * > :is(p, .public-person-badges, .public-person-actions, figcaption, .public-portrait-alternative) { grid-column: 1 / -1; }
-  :root .public-person-hero-copy > p { margin-top: 14px; }
-  .public-person-page .public-follow-grid { grid-template-columns: 1fr; }
-  .public-person-body > .public-person-columns { padding-top: 30px; }
-}
 .public-sources-more > summary { width: fit-content; min-height: 40px; align-content: center; color: var(--eade-wine); font: 600 var(--fs-sm, 13px)/1.2 var(--eade-sans); cursor: pointer; }
