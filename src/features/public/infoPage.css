@@ -8,5 +8,4 @@
 .public-info-page .public-info-card { break-inside:avoid; margin:0 0 20px; }
 .public-info-page .public-info-card p { font-size:var(--fs-md); line-height:1.6; }
 .public-info-page .public-info-links a { font-size:var(--fs-sm); line-height:1.35; }
-.public-info-page .public-info-links.source-list { grid-auto-rows:max-content; }
 .public-info-page .public-info-links.source-list a { padding-block:8px; }
