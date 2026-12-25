@@ -17,14 +17,6 @@
 
 .story-cover { position:relative; display:flex; width:100%; height:100%; overflow:hidden; background:var(--story-tone,var(--story-vino)); }
 .story-cover > img { display:block; width:100%; height:100%; object-fit:cover; }
-/* A map takes the left and the person looks over it from the right. */
-.story-cover-map { flex:1 1 56%; min-width:0; width:56%; height:100%; background:color-mix(in srgb,var(--story-tone) 34%,var(--story-light)); }
-.story-cover-land { fill:color-mix(in srgb,var(--story-tone) 9%,var(--story-light)); }
-.story-cover-area { fill:var(--story-tone); }
-.story-cover-people { flex:1 1 100%; display:grid; grid-auto-columns:minmax(0,1fr); grid-auto-flow:column; gap:3px; min-width:0; height:100%; }
-.story-cover-map + .story-cover-people { flex:0 0 44%; border-left:3px solid var(--story-tone); }
-.story-cover-people > img { display:block; width:100%; height:100%; min-height:0; object-fit:cover; }
-
 .story-cover-credit { margin:12px 0 0; color:var(--eade-muted); font:400 var(--fs-sm)/1.5 var(--eade-sans); }
 
 .public-site .story-light-button { background:var(--story-light); color:var(--story-tone); }

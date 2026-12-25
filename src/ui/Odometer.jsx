@@ -23,7 +23,7 @@ export default function Odometer({value, locale = 'es'}) {
   return <span ref={node} className="ui-odometer is-animated">
     <span className="ui-sr-only">{formatted}</span>
     <span aria-hidden="true" className="ui-odometer-visual">{[...formatted].map((character, index) => /\d/.test(character)
-      ? <span key={index} className="ui-odometer-digit"><span key={`${index}:${character}`} className="ui-odometer-reel" style={{'--digit': Number(character), '--delay': `${index * 45}ms`}}>{Array.from({length: 20}, (_, n) => <span key={n}>{n % 10}</span>)}</span></span>
+      ? <span key={index} className="ui-odometer-digit"><span className="ui-odometer-width">{character}</span><span key={`${index}:${character}`} className="ui-odometer-reel" style={{'--digit': Number(character), '--delay': `${index * 45}ms`}}>{Array.from({length: 20}, (_, n) => <span key={n}>{n % 10}</span>)}</span></span>
       : <span key={index}>{character}</span>)}</span>
   </span>;
 }

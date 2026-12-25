@@ -1,15 +1,15 @@
 // Collections are optional and may overlap. They never classify the whole catalogue.
-// `portadas`: the three stories whose covers illustrate the collection.
+// `portada`: the story whose cover illustrates the collection.
 export const STORY_COLLECTIONS = [
-  {id:'cruzadas', es:'Cruzadas', en:'Crusades', portadas:['lepanto-alianza','ricardo-felipe-cruzada','constantinopla-dos-conquistas']},
-  {id:'cultura-popular', es:'Cultura Popular', en:'Popular Culture', portadas:['gioconda','dracula-detras-de-la-leyenda','braveheart-detras-del-mito']},
-  {id:'herencias-conflictivas', es:'Herencias conflictivas', en:'Contested Inheritances', portadas:['ultimo-austria','borgona','iberia']},
-  {id:'dinastias', es:'Dinastías', en:'Dynasties', portadas:['valois-francia','trastamara-montiel-reyes-catolicos','romanov-rusia']},
-  {id:'companias-libres', es:'Compañías libres', en:'Free Companies', portadas:['compania-blanca','grandes-companias','condotieros']},
+  {id:'cruzadas', es:'Cruzadas', en:'Crusades', portada:'lepanto-alianza'},
+  {id:'cultura-popular', es:'Cultura Popular', en:'Popular Culture', portada:'gioconda'},
+  {id:'herencias-conflictivas', es:'Herencias conflictivas', en:'Contested Inheritances', portada:'borgona'},
+  {id:'dinastias', es:'Dinastías', en:'Dynasties', portada:'valois-francia'},
+  {id:'companias-libres', es:'Compañías libres', en:'Free Companies', portada:'grandes-companias'},
   // 14.7.0: the stories that had no collection.
-  {id:'corte-y-poder', es:'La corte y el poder', en:'Court and Power', portadas:['duque-lerma','hijos-maria-teresa','ejecucion-maria-estuardo']},
-  {id:'fronteras-en-guerra', es:'Fronteras en guerra', en:'Borders at War', portadas:['bastilla-waterloo','gustavo-adolfo','guerras-italianas']},
-  {id:'imperio-y-fe', es:'Imperio y fe', en:'Empire and Faith', portadas:['emperadores-reforma','revolucion-protestante','corona-dos-credos']},
+  {id:'corte-y-poder', es:'La corte y el poder', en:'Court and Power', portada:'hijos-maria-teresa'},
+  {id:'fronteras-en-guerra', es:'Fronteras en guerra', en:'Borders at War', portada:'bastilla-waterloo'},
+  {id:'imperio-y-fe', es:'Imperio y fe', en:'Empire and Faith', portada:'emperadores-reforma'},
 ];
 const membership = {
   'herencias-conflictivas':['europa-sin-herederos','mohacs-caida-buda','habsburgo-capetos','iberia','ultimo-austria','estuardo-hannover','leonor-aquitania','visconti-sforza','borgona','dos-coronas-dos-hijas','corona-demasiado-grande','dos-rosas','reino-partido-dos','napoles-corona-disputada','federico-emperador-excomulgado','mindaugas-jogaila'],

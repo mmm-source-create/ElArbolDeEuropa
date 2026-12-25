@@ -942,7 +942,13 @@
    "commons": "File:Cristofano dell'altissimo, galeazzo II visconti, 1556.JPG",
    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Cristofano_dell%27altissimo%2C_galeazzo_II_visconti%2C_1556.JPG",
    "file": "p-GAL2VISC.jpg",
-   "sha256": "1ef5f9093b8419d35805bd2abfd731f526a7bedec671d42c7d7a214a13536ea7"
+   "sha256": "1ef5f9093b8419d35805bd2abfd731f526a7bedec671d42c7d7a214a13536ea7",
+   "crop": [
+    166,
+    156,
+    953,
+    1290
+   ]
   },
   "GALMARSFOR": {
    "commons": "File:Piero Pollaiuolo Portrait of Galeazzo Maria Sforza.jpg",
@@ -985,6 +991,18 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Titian_%28Tiziano_Vecellio%29_-_Portrait_of_Guidobaldo_II_della_Rovere%2C_Duke_of_Urbino_-_1956.7.1_-_Yale_University_Art_Gallery.jpg",
    "file": "p-GUIDOBALDO2ROVERE.jpg",
    "sha256": "a40be3cae8e1d35b71a2f66142a4c204320427a57761e32bf3e6677caf474bee"
+  },
+  "GUILLERMO4BAV_V14": {
+   "commons": "File:William IV of Bavaria - Hans Wertinger.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/William_IV_of_Bavaria_-_Hans_Wertinger.jpg/3840px-William_IV_of_Bavaria_-_Hans_Wertinger.jpg",
+   "file": "x-wilhelm.jpg",
+   "sha256": "9ec9eccc77c29dc8cf26850019d77abc836512e834655bcf73594b39fb30bc42",
+   "crop": [
+    768,
+    782,
+    2300,
+    3500
+   ]
   },
   "GUSTAV3SUE": {
    "commons": "File:GustavIII.jpg",

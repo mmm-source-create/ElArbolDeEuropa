@@ -8,7 +8,7 @@ const Cards = ({className, count = 6, lines = 3}) => <div className={className}>
 // placeholder, shaped like the cards that will replace it.
 const ListPlaceholder = ({list}) => {
   if (list === 'entities') return <div className="public-entity-grid">{Array.from({length:6},(_,i)=><div className="skeleton-entity" key={i}><div className="skeleton-eyebrow"/><div className="skeleton-entity-title"/><div className="skeleton-chips"><i/><i/><i/><i/></div><div className="skeleton-link"/></div>)}</div>;
-  if (list === 'stories') return <div className="public-story-grid public-story-catalog">{Array.from({length:6},(_,i)=><div className="skeleton-entity" key={i}><div className="skeleton-eyebrow"/><div className="skeleton-entity-title"/><Lines count={2}/><div className="skeleton-link"/></div>)}</div>;
+  if (list === 'stories') return <><div className="skeleton-story-band"/><div className="skeleton-section-heading"/><div className="skeleton-story-shelf">{Array.from({length:4},(_,i)=><i key={i}/>)}</div></>;
   return <div className="public-person-list">{Array.from({length:8},(_,i)=><div className="skeleton-person" key={i}><div className="skeleton-avatar"/><Lines count={2}/></div>)}</div>;
 };
 function Placeholder({kind, list}) {
@@ -20,7 +20,7 @@ function Placeholder({kind, list}) {
   if (kind === 'entity' || kind === 'entity-body') return <>{kind === 'entity' && <div className="skeleton-breadcrumb"/>}<div className="skeleton-home-hero"><div className="skeleton-eyebrow"/><div className="skeleton-heading"/><Lines count={3}/><div className="skeleton-home-actions"><i/><i/></div></div><Cards className="public-info-grid" count={4} lines={4}/></>;
   if (kind === 'catalog') return <><div className="skeleton-breadcrumb"/><div className="skeleton-catalog-heading"><div className="skeleton-heading"/><div className="skeleton-subtitle"/></div><div className="skeleton-search"/><Cards className="public-person-list" count={8} lines={2}/></>;
   if (kind === 'methodology') return <><div className="skeleton-breadcrumb"/><div className="skeleton-catalog-heading"><div className="skeleton-heading"/><div className="skeleton-subtitle"/></div><Cards className="public-info-grid" count={4} lines={5}/></>;
-  return <><div className="skeleton-breadcrumb"/><div className="skeleton-heading"/><div className="skeleton-subtitle"/><div className="skeleton-reading-meta"/><div className="story-layout"><div><div className="skeleton-chapter-title"/><Lines count={7}/><div className="skeleton-button"/><div className="skeleton-card"><Lines count={3}/></div></div><div className="skeleton-timeline">{Array.from({length:6},(_,i)=><Lines key={i} count={2}/>)}</div></div></>;
+  return <><div className="skeleton-breadcrumb"/><div className="skeleton-story-band is-page"/><div className="story-layout"><div><Lines count={7}/><div className="skeleton-button"/><div className="skeleton-card"><Lines count={3}/></div></div><div className="skeleton-timeline">{Array.from({length:6},(_,i)=><Lines key={i} count={2}/>)}</div></div></>;
 }
 export default function ReadingSkeleton({locale = 'es', kind = 'story', list}) {
  return <div className={`reading-skeleton reading-skeleton-${kind}`} role="status" aria-live="polite" aria-busy="true"><span className="skeleton-status">{locale === 'en' ? 'Preparing your page…' : 'Preparando página…'}</span><div aria-hidden="true"><Placeholder kind={kind} list={list}/></div></div>;

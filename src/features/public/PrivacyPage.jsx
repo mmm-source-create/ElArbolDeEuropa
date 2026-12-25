@@ -1,5 +1,5 @@
 import Breadcrumbs from '../../components/Breadcrumbs.jsx';
-import {ShieldCheck} from 'lucide-react';
+import './infoPage.css';
 import SiteHeader from '../../components/SiteHeader.jsx';
 import SiteFooter from '../../components/SiteFooter.jsx';
 import {usePublicMeta} from './publicShared.jsx';
@@ -21,7 +21,7 @@ export default function PrivacyPage({locale='es'}) {
  const contact=<a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>;
  return <div className="public-site"><SiteHeader locale={locale} pathname={path}/><main className="public-main public-info-page privacy-page">
   <Breadcrumbs locale={locale} items={[{label:en?'Home':'Inicio',href:en?'/en':'/es'},{label:title}]}/>
-  <header className="public-page-title"><div className="public-page-icon"><ShieldCheck size={22}/></div><span>{en?'Your data':'Tus datos'}</span><h1>{en?'Privacy and local data':'Privacidad y datos locales'}</h1><p>{en?'What happens when you browse the atlas, save progress or contact the project.':'Qué ocurre al navegar por el atlas, guardar progreso o contactar con el proyecto.'}</p></header>
+  <header className="public-page-title"><h1>{en?'Privacy and local data':'Privacidad y datos locales'}</h1><p>{en?'What happens when you browse the atlas, save progress or contact the project.':'Qué ocurre al navegar por el atlas, guardar progreso o contactar con el proyecto.'}</p></header>
   <div className="privacy-content">
    <section><h2>{en?'Who is responsible?':'¿Quién es responsable?'}</h2><p>{en?'The Tree of Europe is maintained by Manuel Muriel Cagigal. For privacy requests, write to ':'El Árbol de Europa lo mantiene Manuel Muriel Cagigal. Para cuestiones de privacidad, escribe a '}{contact}.</p></section>
    <section><h2>{en?'Data stored in your browser':'Datos guardados en tu navegador'}</h2><p>{en?'Favourites, saved views, reading and challenge progress, atlas layout and display settings are stored in your browser’s local storage. The small-screen recommendation is remembered for this browsing session. These entries are not sent to the project. You can clear favourites, saved views and progress in Settings, and clear all site data in your browser.':'Favoritos, vistas guardadas, progreso de lectura y del desafío, disposición del Atlas y ajustes de visualización se guardan en el almacenamiento local de tu navegador. La recomendación para pantallas pequeñas se recuerda durante esta sesión. Estos datos no se envían al proyecto. Puedes borrar favoritos, vistas guardadas y progreso en Configuración, o todos los datos del sitio desde el navegador.'}</p></section>

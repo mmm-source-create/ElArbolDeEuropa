@@ -18,10 +18,10 @@ test('the three imperial routes preserve every chapter once in both languages',(
 test('old imperial progress moves to the appropriate new route exactly once',()=>{
  let data=JSON.stringify({emperadores:{last:15,read:[1,6,7,12,15,19]}});
  const storage={getItem:()=>data,setItem:(key,value)=>{assert.equal(key,STORY_PROGRESS_KEY);data=value;}};
- assert.deepEqual(readStoryProgress(storage,'emperadores-sucesion',7),{last:3,read:[3,7]});
- assert.deepEqual(readStoryProgress(storage,'emperadores-reforma',6),{last:1,read:[1,6]});
+ assert.deepEqual(readStoryProgress(storage,'emperadores-sucesion',7),{last:3,read:[3,7],done:[]});
+ assert.deepEqual(readStoryProgress(storage,'emperadores-reforma',6),{last:1,read:[1,6],done:[]});
  saveStoryProgress(storage,'emperadores-sucesion',7,4);
- assert.deepEqual(readStoryProgress(storage,'emperadores-sucesion',7),{last:4,read:[3,7,4]});
+ assert.deepEqual(readStoryProgress(storage,'emperadores-sucesion',7),{last:4,read:[3,7,4],done:[]});
 });
 test('expanded stories preserve old read chapters and align both editions',()=>{
  for(const id of ['balduino-saladino','republica-nobles']){
@@ -29,7 +29,7 @@ test('expanded stories preserve old read chapters and align both editions',()=>{
   assert.deepEqual(s.pasos.map(p=>p.anio),en.pasos.map(p=>p.anio));
  }
  const storage={getItem:()=>JSON.stringify({'republica-nobles':{last:13,read:[1,3,13]}})};
- assert.deepEqual(readStoryProgress(storage,'republica-nobles',16),{last:16,read:[2,4,16]});
+ assert.deepEqual(readStoryProgress(storage,'republica-nobles',16),{last:16,read:[2,4,16],done:[]});
 });
 test('reviewed portraits are local, credited and available in both languages',()=>{
  assert(Object.keys(PORTRAITS_604).length>=29);

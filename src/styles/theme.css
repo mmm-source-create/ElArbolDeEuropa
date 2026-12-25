@@ -19,10 +19,12 @@
   --eade-gold: #88662f;
   --eade-border: #d8cebb;
   --eade-border-strong: #C7B99F;
-  /* Tres letras, un oficio cada una (docs/estilo-visual.md): títulos, lectura larga y controles. */
+  /* Tres letras, un oficio cada una (docs/estilo-visual.md): títulos grandes, lectura larga, y títulos
+     pequeños y controles. */
   --eade-display: 'Cormorant Garamond', 'Cormorant Fallback', Georgia, serif;
   --eade-serif: 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
   --eade-sans: 'DM Sans', 'DM Sans Fallback', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --eade-title: var(--eade-sans);
   /* Escala tipográfica única (V5.19). Desde la 14.2.0, nada por debajo de 12px. */
   --fs-2xs: 12px;
   --fs-xs: 12px;
@@ -32,8 +34,8 @@
   --fs-xl: 18px;
   --fs-2xl: 22px;
   --fs-3xl: 28px;
-  /* Cormorant tiene la minúscula baja: sus títulos pequeños necesitan más cuerpo. */
-  --fs-display-sm: 26px;
+  /* Título de tarjeta o de apartado pequeño, en --eade-title. Cormorant empieza en --fs-display-md. */
+  --fs-title: 19px;
   --fs-display-md: 32px;
   /* Radios (V5.20): pequeño para controles, medio para tarjetas; las píldoras usan 999px. */
   --r-sm: 6px;
@@ -76,13 +78,11 @@
   flex: 0 0 auto;
 }
 .site-brand-copy { display: grid; gap: 1px; }
-.site-brand-copy strong { font: 600 21px/1.05 var(--eade-display); letter-spacing: -.025em; }
+.site-brand-copy strong { font: 700 16px/1.2 var(--eade-title); letter-spacing: -.01em; }
 .site-brand-copy small {
   color: var(--eade-muted);
-  font-size: 11px;
-  font-weight: 650;
-  letter-spacing: .2px;
-  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 400;
   white-space: nowrap;
 }
 
@@ -159,11 +159,9 @@
 }
 .site-footer-group { display: grid; gap: 8px; align-content: start; }
 .site-footer-group > strong {
-  color: #7C5426;
-  font-size: var(--fs-2xs, 10px);
-  font-weight: 850;
-  letter-spacing: .85px;
-  text-transform: uppercase;
+  color: var(--eade-ink);
+  font-size: var(--fs-md);
+  font-weight: 600;
 }
 .site-footer-links { display: flex; flex-wrap: wrap; gap: 5px 12px; }
 /* 6.1.2: footer links are touch targets of at least 24 px (WCAG 2.5.8). */
@@ -218,7 +216,6 @@
   .site-header { padding-inline: 14px; }
   .site-nav { gap: 0; justify-content: space-between; }
   .site-nav a { padding-inline: 3px; }
-  .site-brand-copy strong { font-size: 19px; }
     .site-footer-inner,
   .site-footer.is-compact .site-footer-inner { grid-template-columns: 1fr; }
   .site-footer-meta { align-items: flex-start; flex-direction: column; }

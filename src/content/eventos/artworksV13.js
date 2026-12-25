@@ -56,7 +56,7 @@ export const EVENT_ARTWORKS_V13 = {
     "src": "/eventos-img/eleccion-rodolfo-1273-v13.webp",
     "width": 1280,
     "height": 973,
-    "srcSet": "/eventos-img/eleccion-rodolfo-1273-v13-600.webp 600w, /eventos-img/eleccion-rodolfo-1273-v13.webp 1280w"
+    "srcSet": "/eventos-img/eleccion-rodolfo-1273-v13-600.webp 600w, /eventos-img/eleccion-rodolfo-1273-v13.webp 1280w, /eventos-img/eleccion-rodolfo-1273-v13-2560.webp 2024w"
   },
   "marchfeld-1278": {
     "source": "https://commons.wikimedia.org/wiki/File:Battle_on_the_Marchfeld_(Ehrenspiegel_des_Hauses_%C3%96sterreich,_1555).jpg",
@@ -85,7 +85,7 @@ export const EVENT_ARTWORKS_V13 = {
     "src": "/eventos-img/marchfeld-1278-v13.webp",
     "width": 1280,
     "height": 869,
-    "srcSet": "/eventos-img/marchfeld-1278-v13-600.webp 600w, /eventos-img/marchfeld-1278-v13.webp 1280w"
+    "srcSet": "/eventos-img/marchfeld-1278-v13-600.webp 600w, /eventos-img/marchfeld-1278-v13.webp 1280w, /eventos-img/marchfeld-1278-v13-2560.webp 2560w"
   },
   "caltabellotta-1302": {
     "source": "https://commons.wikimedia.org/wiki/File:041_Caltabellotta_(Sicily).jpg",
@@ -111,9 +111,9 @@ export const EVENT_ARTWORKS_V13 = {
       "alt": "Caltabellotta. Crags beside the Sicilian town where the peace was signed."
     },
     "src": "/eventos-img/caltabellotta-1302-v13.webp",
-    "width": 931,
+    "width": 932,
     "height": 1400,
-    "srcSet": "/eventos-img/caltabellotta-1302-v13-600.webp 600w, /eventos-img/caltabellotta-1302-v13.webp 931w"
+    "srcSet": "/eventos-img/caltabellotta-1302-v13-600.webp 600w, /eventos-img/caltabellotta-1302-v13.webp 932w, /eventos-img/caltabellotta-1302-v13-2560.webp 2129w"
   },
   "bula-de-oro-1356": {
     "source": "https://commons.wikimedia.org/wiki/File:Meister_der_Wenzel-Werkstatt_002.jpg",
@@ -142,7 +142,7 @@ export const EVENT_ARTWORKS_V13 = {
     "src": "/eventos-img/bula-de-oro-1356-v13.webp",
     "width": 966,
     "height": 1400,
-    "srcSet": "/eventos-img/bula-de-oro-1356-v13-600.webp 600w, /eventos-img/bula-de-oro-1356-v13.webp 966w"
+    "srcSet": "/eventos-img/bula-de-oro-1356-v13-600.webp 600w, /eventos-img/bula-de-oro-1356-v13.webp 966w, /eventos-img/bula-de-oro-1356-v13-2560.webp 2024w"
   },
   "bretigny-1360": {
     "source": "https://commons.wikimedia.org/wiki/File:JanIImince1360.jpg",
@@ -198,9 +198,9 @@ export const EVENT_ARTWORKS_V13 = {
       "alt": "The Arras conferences. The negotiations of 1435 in the Vigils of Charles VII by Martial d’Auvergne."
     },
     "src": "/eventos-img/arras-1435-v13.webp",
-    "width": 960,
-    "height": 1029,
-    "srcSet": "/eventos-img/arras-1435-v13-600.webp 600w, /eventos-img/arras-1435-v13.webp 960w"
+    "width": 1280,
+    "height": 1372,
+    "srcSet": "/eventos-img/arras-1435-v13-600.webp 600w, /eventos-img/arras-1435-v13.webp 1280w, /eventos-img/arras-1435-v13-2560.webp 1758w"
   },
   "lodi-1454": {
     "source": "https://commons.wikimedia.org/wiki/File:Francesco-sforza-famous-warriors-gio-pietro-birago-1490.jpg",
@@ -258,7 +258,7 @@ export const EVENT_ARTWORKS_V13 = {
     "src": "/eventos-img/valladolid-1469-v13.webp",
     "width": 1280,
     "height": 704,
-    "srcSet": "/eventos-img/valladolid-1469-v13-600.webp 600w, /eventos-img/valladolid-1469-v13.webp 1280w"
+    "srcSet": "/eventos-img/valladolid-1469-v13-600.webp 600w, /eventos-img/valladolid-1469-v13.webp 1280w, /eventos-img/valladolid-1469-v13-2560.webp 1540w"
   },
   "gante-1477": {
     "source": "https://commons.wikimedia.org/wiki/File:Brautzug_Maximilians_I_und_Maria_von_Burgund_by_Wilhelm_Koller.jpg",
@@ -403,7 +403,7 @@ export const EVENT_ARTWORKS_V13 = {
     "src": "/eventos-img/najera-1367-v13.webp",
     "width": 1280,
     "height": 1141,
-    "srcSet": "/eventos-img/najera-1367-v13-600.webp 600w, /eventos-img/najera-1367-v13.webp 1280w"
+    "srcSet": "/eventos-img/najera-1367-v13-600.webp 600w, /eventos-img/najera-1367-v13.webp 1280w, /eventos-img/najera-1367-v13-2560.webp 1948w"
   },
   "gante-1369": {
     "source": "https://commons.wikimedia.org/wiki/File:Mariage_de_Philippe_II_le_Hardi_et_Marguerite_de_Flandre.jpg",
@@ -460,7 +460,7 @@ export const EVENT_ARTWORKS_V13 = {
     "src": "/eventos-img/kalmar-1397-v13.webp",
     "width": 933,
     "height": 1400,
-    "srcSet": "/eventos-img/kalmar-1397-v13-600.webp 600w, /eventos-img/kalmar-1397-v13.webp 933w"
+    "srcSet": "/eventos-img/kalmar-1397-v13-600.webp 600w, /eventos-img/kalmar-1397-v13.webp 933w, /eventos-img/kalmar-1397-v13-2560.webp 1772w"
   },
   "ankara-1402": {
     "source": "https://commons.wikimedia.org/wiki/File:The_forces_of_Timur_and_Yildirim_Beyazit_arm_for_battle,_1402_(Timur_panel)._Painting_from_Ibrahim-Sultan's_Zafarnama_of_1436.jpg",
@@ -489,7 +489,7 @@ export const EVENT_ARTWORKS_V13 = {
     "src": "/eventos-img/ankara-1402-v13.webp",
     "width": 976,
     "height": 1400,
-    "srcSet": "/eventos-img/ankara-1402-v13-600.webp 600w, /eventos-img/ankara-1402-v13.webp 976w"
+    "srcSet": "/eventos-img/ankara-1402-v13-600.webp 600w, /eventos-img/ankara-1402-v13.webp 976w, /eventos-img/ankara-1402-v13-2560.webp 1532w"
   },
   "towton-1461": {
     "source": "https://commons.wikimedia.org/wiki/File:Richard_Caton_Woodville's_The_Battle_of_Towton.jpg",
@@ -544,9 +544,9 @@ export const EVENT_ARTWORKS_V13 = {
       "alt": "Treaty of Tordesillas. Reproduction of the treaty on display at the Archivo General de Indias."
     },
     "src": "/eventos-img/tordesillas-1494-v13.webp",
-    "width": 960,
-    "height": 1278,
-    "srcSet": "/eventos-img/tordesillas-1494-v13-600.webp 600w, /eventos-img/tordesillas-1494-v13.webp 960w"
+    "width": 1051,
+    "height": 1400,
+    "srcSet": "/eventos-img/tordesillas-1494-v13-600.webp 600w, /eventos-img/tordesillas-1494-v13.webp 1051w, /eventos-img/tordesillas-1494-v13-2560.webp 2403w"
   },
   "londres-1501": {
     "source": "https://commons.wikimedia.org/wiki/File:Anglo-Flemish_School,_Arthur,_Prince_of_Wales_(Granard_portrait)_-004.jpg",
@@ -602,9 +602,9 @@ export const EVENT_ARTWORKS_V13 = {
       "alt": "Charles V. Charles in the year of his election, wearing the collar of the Golden Fleece."
     },
     "src": "/eventos-img/eleccion-carlos-1519-v13.webp",
-    "width": 960,
-    "height": 1339,
-    "srcSet": "/eventos-img/eleccion-carlos-1519-v13-600.webp 600w, /eventos-img/eleccion-carlos-1519-v13.webp 960w"
+    "width": 1004,
+    "height": 1400,
+    "srcSet": "/eventos-img/eleccion-carlos-1519-v13-600.webp 600w, /eventos-img/eleccion-carlos-1519-v13.webp 1004w, /eventos-img/eleccion-carlos-1519-v13-2560.webp 2295w"
   },
   "winchester-1554": {
     "source": "https://commons.wikimedia.org/wiki/File:Felipe_of_Spain_and_MariaTudor.jpg",
@@ -661,7 +661,7 @@ export const EVENT_ARTWORKS_V13 = {
     "src": "/eventos-img/cateau-cambresis-1559-v13.webp",
     "width": 1280,
     "height": 1038,
-    "srcSet": "/eventos-img/cateau-cambresis-1559-v13-600.webp 600w, /eventos-img/cateau-cambresis-1559-v13.webp 1280w"
+    "srcSet": "/eventos-img/cateau-cambresis-1559-v13-600.webp 600w, /eventos-img/cateau-cambresis-1559-v13.webp 1280w, /eventos-img/cateau-cambresis-1559-v13-2560.webp 2560w"
   },
   "eleccion-enrique-1573": {
     "source": "https://commons.wikimedia.org/wiki/File:Artur_Grottger_-_Henry_de_Valois_Fleeing_from_Poland_-_35754_MNW_-_National_Museum_in_Warsaw.jpg",
@@ -688,9 +688,9 @@ export const EVENT_ARTWORKS_V13 = {
       "alt": "The Flight of Henry of Valois. The king elected a year earlier escapes from Kraków by night. An old photograph of the painting."
     },
     "src": "/eventos-img/eleccion-enrique-1573-v13.webp",
-    "width": 1070,
-    "height": 668,
-    "srcSet": "/eventos-img/eleccion-enrique-1573-v13-600.webp 600w, /eventos-img/eleccion-enrique-1573-v13.webp 1070w"
+    "width": 1280,
+    "height": 798,
+    "srcSet": "/eventos-img/eleccion-enrique-1573-v13-600.webp 600w, /eventos-img/eleccion-enrique-1573-v13.webp 1280w, /eventos-img/eleccion-enrique-1573-v13-2560.webp 2089w"
   },
   "eleccion-miguel-1613": {
     "source": "https://commons.wikimedia.org/wiki/File:Mikhail_Feodorovich_Izbranie.jpg",
@@ -747,7 +747,7 @@ export const EVENT_ARTWORKS_V13 = {
     "src": "/eventos-img/karlowitz-1699-v13.webp",
     "width": 1280,
     "height": 635,
-    "srcSet": "/eventos-img/karlowitz-1699-v13-600.webp 600w, /eventos-img/karlowitz-1699-v13.webp 1280w"
+    "srcSet": "/eventos-img/karlowitz-1699-v13-600.webp 600w, /eventos-img/karlowitz-1699-v13.webp 1280w, /eventos-img/karlowitz-1699-v13-2560.webp 2500w"
   },
   "koenigsberg-1701": {
     "source": "https://commons.wikimedia.org/wiki/File:Selbstkr%C3%B6nung_Friedrichs_I._in_Preu%C3%9Fen.jpg",
@@ -774,9 +774,9 @@ export const EVENT_ARTWORKS_V13 = {
       "alt": "Frederick I crowns himself. A late 19th-century drawing based on a statuette of the period."
     },
     "src": "/eventos-img/koenigsberg-1701-v13.webp",
-    "width": 960,
-    "height": 1329,
-    "srcSet": "/eventos-img/koenigsberg-1701-v13-600.webp 600w, /eventos-img/koenigsberg-1701-v13.webp 960w"
+    "width": 1011,
+    "height": 1400,
+    "srcSet": "/eventos-img/koenigsberg-1701-v13-600.webp 600w, /eventos-img/koenigsberg-1701-v13.webp 1011w, /eventos-img/koenigsberg-1701-v13-2560.webp 1600w"
   },
   "union-1707": {
     "source": "https://commons.wikimedia.org/wiki/File:Treaty_of_Union.jpg",
@@ -805,7 +805,7 @@ export const EVENT_ARTWORKS_V13 = {
     "src": "/eventos-img/union-1707-v13.webp",
     "width": 1280,
     "height": 1004,
-    "srcSet": "/eventos-img/union-1707-v13-600.webp 600w, /eventos-img/union-1707-v13.webp 1280w"
+    "srcSet": "/eventos-img/union-1707-v13-600.webp 600w, /eventos-img/union-1707-v13.webp 1280w, /eventos-img/union-1707-v13-2560.webp 1562w"
   },
   "versalles-1770": {
     "source": "https://commons.wikimedia.org/wiki/File:Mariage_de_Louis_XVI_et_de_Marie-Antoinette_le16_Mai_1770_dans_la_Chapelle_de_versailles_-_estampe_-_btv1b69491359.jpg",
@@ -834,7 +834,7 @@ export const EVENT_ARTWORKS_V13 = {
     "src": "/eventos-img/versalles-1770-v13.webp",
     "width": 1280,
     "height": 811,
-    "srcSet": "/eventos-img/versalles-1770-v13-600.webp 600w, /eventos-img/versalles-1770-v13.webp 1280w"
+    "srcSet": "/eventos-img/versalles-1770-v13-600.webp 600w, /eventos-img/versalles-1770-v13.webp 1280w, /eventos-img/versalles-1770-v13-2560.webp 2560w"
   },
   "constitucion-1791": {
     "source": "https://commons.wikimedia.org/wiki/File:Kazimierz_Wojniakowski,_Uchwalenie_Konstytucji_3_Maja.jpg",
@@ -863,6 +863,6 @@ export const EVENT_ARTWORKS_V13 = {
     "src": "/eventos-img/constitucion-1791-v13.webp",
     "width": 1280,
     "height": 891,
-    "srcSet": "/eventos-img/constitucion-1791-v13-600.webp 600w, /eventos-img/constitucion-1791-v13.webp 1280w"
+    "srcSet": "/eventos-img/constitucion-1791-v13-600.webp 600w, /eventos-img/constitucion-1791-v13.webp 1280w, /eventos-img/constitucion-1791-v13-2560.webp 2560w"
   }
 };

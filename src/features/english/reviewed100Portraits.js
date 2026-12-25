@@ -271,6 +271,14 @@ export const REVIEWED_100_PORTRAITS = {
     "institucion": "Kunsthistorisches Museum, Vienna · GG 5631",
     "alt": "Albert II of Germany, King of the Romans, in a fur hat and jewelled collar against a red background"
   },
+  "GUILLERMO4BAV": {
+    "tipo": "Contemporary portrait",
+    "obra": "Duke William IV of Bavaria",
+    "autor": "Hans Wertinger",
+    "fecha": "1526",
+    "institucion": "Alte Pinakothek, Munich · no. 17",
+    "alt": "William IV of Bavaria, bearded, in a wide hat with gold slashes and a large collar over a fur mantle, before a landscape"
+  },
   "CATBORGAUST": {
     "tipo": "Posthumous portrait",
     "obra": "Catherine, daughter of Philip II of Burgundy, bust-length with her name in Latin",
