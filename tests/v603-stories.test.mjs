@@ -57,10 +57,10 @@ test('Collection labels can be read and searched in each language',()=>{
 });
 
 test('Legacy split progress follows matching passages and is not migrated twice',()=>{
- assert.deepEqual(normalizeStoryProgress({last:7,read:[1,2,3,4,7,15,18]},'reino-partido-dos',7),{last:6,read:[1,3,6]});
+ assert.deepEqual(normalizeStoryProgress({last:7,read:[1,2,3,4,7,15,18]},'reino-partido-dos',7),{last:6,read:[1,3,6],done:[]});
  const data=new Map(),storage={getItem:k=>data.get(k),setItem:(k,v)=>data.set(k,v)};
  saveStoryProgress(storage,'reino-partido-dos',7,4);
- assert.deepEqual(readStoryProgress(storage,'reino-partido-dos',7),{last:4,read:[4]});
+ assert.deepEqual(readStoryProgress(storage,'reino-partido-dos',7),{last:4,read:[4],done:[]});
 });
 
 test('Every old chapter URL redirects to an existing new passage in both languages',()=>{

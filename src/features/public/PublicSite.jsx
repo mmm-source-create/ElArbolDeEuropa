@@ -1,5 +1,6 @@
 import SourceList from '../../components/SourceList.jsx';
 import './thumbnailLookup.js';
+import './infoPage.css';
 import {CatalogHeader} from './catalog/CatalogTools.jsx';
 import PeopleCatalog from './catalog/PeopleCatalog.jsx';
 import DynastyCatalog from './catalog/DynastyCatalog.jsx';
@@ -8,7 +9,7 @@ import {MAP_READING_GUIDE} from '../../content/mapReadingGuide.js';
 import {SITE_NAME,SITE_NAME_EN} from '../../app/siteConfig.js';
 import {SOURCE_SECTIONS} from '../../content/sources.js';
 import {useState, useEffect} from 'react';
-import {Info, Landmark, Scale, Heart, ExternalLink, BookOpen} from 'lucide-react';
+import {ExternalLink, BookOpen} from 'lucide-react';
 import {usePublicMeta, PublicLayout, Breadcrumbs, useJson} from './publicShared.jsx';
 export {PersonPage, PersonContent} from './PersonPage.jsx';
 import ProjectSupport from '../../components/ProjectSupport.jsx';
@@ -26,7 +27,6 @@ import '../../styles/theme.css';
 const n = value => Number(value || 0).toLocaleString('es-ES');
 const INFO_PAGES = {
   proyecto: {
-    icon: Info,
     ...INFO_META.proyecto,
     sections: [
       // 7.19.0: a plain summary first, in the words people search with.
@@ -57,12 +57,10 @@ const INFO_PAGES = {
     ],
   },
   fuentes: {
-    icon: Landmark,
     ...INFO_META.fuentes,
     sections: SOURCE_SECTIONS,
   },
   licencias: {
-    icon: Scale,
     ...INFO_META.licencias,
     sections: [
       { title: "Contenido original", paragraphs: [
@@ -82,7 +80,6 @@ const INFO_PAGES = {
     ],
   },
   agradecimientos: {
-    icon: Heart,
     ...INFO_META.agradecimientos,
     sections: [
       { title: "Correcciones y aportaciones", paragraphs: [
@@ -107,15 +104,13 @@ const INFO_PAGES = {
 
 export function InfoPage({ tipo }) {
   const page = INFO_PAGES[tipo] || INFO_PAGES.proyecto;
-  const Icon = page.icon;
   usePublicMeta({ title: `${page.title} — ${SITE_NAME}`, description: page.description, path: `/es/${tipo}` });
   return (
     <PublicLayout>
       <main className="public-main public-info-page">
         <Breadcrumbs items={[{ label: "Inicio", href: "/es" }, { label: page.title }]} />
         <section className="public-page-title">
-          {tipo === 'agradecimientos' ? <Crowny pose={gracias} size={150}/> : <div className="public-page-icon"><Icon size={22} /></div>}
-          <span>{page.eyebrow}</span>
+          {tipo === 'agradecimientos' && <Crowny pose={gracias} size={150}/>}
           <h1>{page.title}</h1>
           <p>{page.description}</p>
         </section>
@@ -153,8 +148,8 @@ function StoriesPage({locale, initialData, title: given}) {
   useEffect(() => { try { setProgress(JSON.parse(window.localStorage.getItem(STORY_PROGRESS_KEY)) || {}); } catch { setProgress({}); } }, []);
   usePublicMeta({title: `${title} — ${en ? SITE_NAME_EN : SITE_NAME}`, description, path: en ? '/en/stories' : '/es/historias'});
   return <main className="public-main public-catalog">
-    <CatalogHeader title={title} description={description} locale={locale}/>
-    {loading && <ReadingSkeleton kind="catalog-list" list="stories"/>}
+    <CatalogHeader title={title} description={description} locale={locale} search={tr('Buscar una historia', 'Search the stories')}/>
+    {loading && <ReadingSkeleton kind="catalog-list" list="stories" locale={locale}/>}
     {error && <div className="public-error">{tr('No se ha podido cargar este catálogo. Puedes seguir explorando el atlas.', 'This catalogue could not load. You can continue exploring the Atlas.')}</div>}
     {data && <StoryCatalog items={data.items || []} progress={progress} locale={locale}/>}
   </main>;

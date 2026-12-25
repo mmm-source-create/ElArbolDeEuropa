@@ -2,6 +2,10 @@
    results on the first screen, as a gallery or as a list. */
 .catalog-title { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 24px; margin:0 0 20px; }
 .public-site .public-main .catalog-title h1 { margin:0; color:var(--eade-ink); font:600 clamp(38px,4.4vw,54px)/1 var(--eade-display); }
+/* It moves to the search box, below the shelves. */
+.public-site .catalog-to-search { display:grid; place-items:center; align-self:center; width:44px; height:44px; margin-inline:-12px 0; border:1px solid var(--eade-border-strong); border-radius:var(--r-sm); background:var(--eade-paper-bright); color:var(--eade-wine); }
+.public-site .catalog-to-search:hover { border-color:var(--eade-wine); background:var(--ctl-tint); }
+.catalog-tools { scroll-margin-top:96px; }
 .catalog-title p { flex:1 1 320px; margin:0; color:var(--eade-muted); font:400 var(--fs-lg)/1.5 var(--eade-sans); }
 
 .catalog-tools { margin:0 0 24px; font-family:var(--eade-sans); }
@@ -56,7 +60,7 @@
 .catalog-person .catalog-portrait.is-empty { box-shadow:inset 0 0 0 1px var(--eade-border); }
 .catalog-person .catalog-portrait > img:not(.dynasty-arms) { transition:transform .5s cubic-bezier(.22,1,.36,1); }
 .catalog-person:hover .catalog-portrait > img:not(.dynasty-arms) { transform:scale(1.03); }
-.catalog-person .catalog-name { font:600 21px/1.12 var(--eade-display); overflow-wrap:anywhere; }
+.catalog-person .catalog-name { font:600 16px/1.2 var(--eade-title); overflow-wrap:anywhere; }
 .catalog-person .catalog-name strong { font-weight:inherit; }
 .catalog-person:hover strong,.catalog-row:hover strong { color:var(--eade-wine); }
 .catalog-person .catalog-role { display:-webkit-box; overflow:hidden; -webkit-box-orient:vertical; -webkit-line-clamp:2; line-clamp:2; margin-top:5px; color:var(--eade-muted); font-size:var(--fs-sm); line-height:1.4; }
@@ -71,7 +75,7 @@
 .catalog-house .catalog-emblem { height:88px; margin-bottom:14px; }
 .catalog-emblem.is-portrait > img { display:block; width:80px; height:80px; border-radius:50%; object-fit:cover; }
 .catalog-emblem.is-empty { color:var(--eade-muted-soft); }
-.catalog-house h2 { margin:0; font:600 var(--fs-display-sm)/1.05 var(--eade-display); overflow-wrap:anywhere; }
+.catalog-house h2 { margin:0; font:600 var(--fs-title)/1.2 var(--eade-title); overflow-wrap:anywhere; }
 .public-site .catalog-house h2 a { color:var(--eade-ink); text-decoration:none; }
 .catalog-house h2 a::after { content:''; position:absolute; inset:0; border-radius:inherit; }
 .catalog-house h2 a:focus-visible,.territory-catalog-card h3 a:focus-visible { outline:0; }
@@ -92,7 +96,7 @@
 .catalog-row .catalog-emblem .dynasty-arms { max-height:44px; }
 .catalog-row .catalog-emblem.is-portrait > img { width:44px; height:44px; }
 .catalog-row .catalog-name { min-width:0; overflow-wrap:anywhere; }
-.catalog-row .catalog-name strong { font:600 20px/1.15 var(--eade-display); }
+.catalog-row .catalog-name strong { font:600 16px/1.2 var(--eade-title); }
 .catalog-row .catalog-name em { margin-left:8px; color:var(--eade-muted); font-size:var(--fs-sm); }
 .catalog-row :is(.catalog-role,.catalog-place,.catalog-dates) { min-width:0; color:var(--eade-muted); overflow-wrap:anywhere; }
 .catalog-row .catalog-dates { text-align:right; }

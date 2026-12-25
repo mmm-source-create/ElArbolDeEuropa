@@ -1,6 +1,6 @@
 import {normalizarBusquedaPublica} from '../../domain/people/personLabels.js';
 import {centuriesBetween} from '../public/centuries.js';
-import {normalizeStoryProgress} from './storyModel.js';
+import {normalizeStoryProgress,resumeChapter} from './storyModel.js';
 import {STORY_COLLECTIONS,collectionLabels,storyCollections} from './storyThemes.js';
 
 export const STORY_ORDERS=['featured','chronological','shortest','alphabetical'];
@@ -12,8 +12,8 @@ export const storyPeriod=story=>Number.isFinite(story.desde)?story.desde===story
 
 export function storyReading(story,progress={}) {
   const count=storyChapters(story),saved=normalizeStoryProgress(progress[story.id],story.id,count);
-  const read=Math.min(saved.read.length,count);
-  return {count,read,last:saved.last,state:!read?'new':read<count?'started':'finished'};
+  const read=Math.min(saved.read.length,count),done=Math.min(saved.done.length,count);
+  return {count,read,done,last:resumeChapter(saved,count),state:!read?'new':done<count?'started':'finished'};
 }
 
 export const inCollection=(story,id)=>(story.colecciones||storyCollections(story.id)).includes(id);

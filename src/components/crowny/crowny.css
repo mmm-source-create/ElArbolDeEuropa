@@ -7,6 +7,8 @@ html[data-eade-theme="dark"] .crowny>svg{color:#ffefd0}
 .public-page-title>.crowny{margin:0 auto 6px}
 .public-not-found-mark>.crowny{margin:0 -12px}
 .home-search-results>.crowny-empty{padding:8px 14px}
+.catalog-empty{flex-direction:column;gap:6px;margin:28px auto 8px;text-align:center}
+.catalog-empty>span{display:grid;justify-items:center;gap:14px;max-width:46ch;color:var(--eade-ink);font:400 var(--fs-lg)/1.5 var(--eade-sans)}
 :is(.territory-catalog-empty,.public-muted).crowny-empty{justify-content:center;text-align:left}
 /* Atlas: only when loading drags on. */
 .crowny-waiting{position:absolute;z-index:4;top:46%;left:50%;transform:translate(-50%,-50%);display:grid;justify-items:center;gap:6px;color:var(--eade-ink);font:600 var(--fs-md,14px)/1.4 var(--eade-sans);text-align:center;opacity:0;animation:crowny-appear .3s ease-out 3s forwards}

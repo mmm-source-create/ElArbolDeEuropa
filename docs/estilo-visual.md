@@ -7,13 +7,15 @@ Una página nueva usa estas variables y no declara letras ni colores propios.
 
 | Oficio | Letra | Variable | Dónde |
 | --- | --- | --- | --- |
-| Títulos | Cormorant Garamond 600 | `--eade-display` | Nombre del sitio, títulos y cifras destacadas de 20 px o más |
-| Lectura | Iowan Old Style, Palatino o Georgia | `--eade-serif` | Biografías, historias, relatos y sus títulos pequeños |
+| Títulos grandes | Cormorant Garamond 600 | `--eade-display` | Títulos y cifras destacadas de 28 px o más |
+| Títulos pequeños | DM Sans 600–700 | `--eade-title` | Nombre del sitio, tarjetas, apartados y cualquier título por debajo de 28 px |
+| Lectura | Iowan Old Style, Palatino o Georgia | `--eade-serif` | Párrafos de biografías, historias y relatos |
 | Controles | DM Sans | `--eade-sans` | Menús, botones, filtros, fechas, datos, árbol y mapa |
 
-- Cormorant no se usa por debajo de 20 px ni en párrafos: sus minúsculas son
-  bajas y finas. Sus títulos pequeños usan `--fs-display-sm` (26 px) o
-  `--fs-display-md` (32 px).
+- Cormorant no se usa por debajo de 28 px ni en párrafos: sus trazos finos casi
+  desaparecen y sus minúsculas son bajas. Los títulos medianos usan `--fs-display-md`
+  (32 px) y los pequeños `--fs-title` (19 px) con `--eade-title`.
+- Sin rótulos en mayúsculas espaciadas ni en dorado sobre los títulos.
 - Los años y las cifras van alineados con las mayúsculas. Los dos archivos latinos
   de Cormorant ya llevan ese juego de cifras: si se cambian, hay que repetirlo.
 - Las letras se sirven desde la propia web. Las de sustitución tienen las mismas

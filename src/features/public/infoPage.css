@@ -1,0 +1,11 @@
+/* 14.9.0 · Sources, licences, project and thanks: the same opening as the indexes, and sections that close up
+   instead of leaving a gap beside a short one. */
+.public-info-page .public-page-title { max-width:none; margin:0 0 28px; text-align:left; }
+.public-info-page .public-page-title > .crowny { margin:0 0 6px; }
+.public-info-page .public-page-title h1 { margin:0 0 10px; font-size:clamp(38px,4.4vw,54px); }
+.public-info-page .public-page-title p { max-width:68ch; color:var(--eade-muted); font:400 var(--fs-lg)/1.5 var(--eade-sans); }
+.public-info-page .public-info-grid { display:block; columns:2 420px; column-gap:20px; }
+.public-info-page .public-info-card { break-inside:avoid; margin:0 0 20px; }
+.public-info-page .public-info-card p { font-size:var(--fs-md); line-height:1.6; }
+.public-info-page .public-info-links a { font-size:var(--fs-sm); line-height:1.35; }
+.public-info-page .public-info-links.source-list a { padding-block:8px; }

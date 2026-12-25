@@ -132,7 +132,7 @@ function calcularEstadisticas(personas) {
 }
 
 export function ModalProyecto({ seccion, onClose, persona, personasVista = PERSONAS, onStartHistoria, onOpenCoverage, locale='es' }) {
-  const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value;
+  const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value,figure=number=>number.toLocaleString(en?'en-GB':'es');
   const storyCopy=story=>en?(englishStoryRuntime(story.id)?.content||englishStoryContent(story.id)||{}):{};
   const [alcanceEstadisticas, setAlcanceEstadisticas] = useState("base");
   // 9.3: the bibliography travels with the evidence, downloaded apart.
@@ -249,25 +249,25 @@ export function ModalProyecto({ seccion, onClose, persona, personasVista = PERSO
             <>
               <p className="project-lead">{tr('Una lectura cuantitativa de la base genealógica. Puedes comparar el conjunto completo con las personas que permanecen visibles tras aplicar filtros.','A quantitative view of the genealogical database. Compare the complete collection with the people still visible after applying filters.')}</p>
               <div className="stats-scope-toggle" role="group" aria-label={tr('Ámbito de las estadísticas','Statistics scope')}>
-                <button type="button" className={alcanceEstadisticas === "base" ? "active" : ""} onClick={() => setAlcanceEstadisticas("base")}>{tr('Base completa','Complete database')}</button>
-                <button type="button" className={alcanceEstadisticas === "vista" ? "active" : ""} onClick={() => setAlcanceEstadisticas("vista")}>{tr('Vista actual','Current view')} · {personasVista.length}</button>
+                <button type="button" className={alcanceEstadisticas === "base" ? "active" : ""} aria-pressed={alcanceEstadisticas === "base"} onClick={() => setAlcanceEstadisticas("base")}>{tr('Base completa','Complete database')}</button>
+                <button type="button" className={alcanceEstadisticas === "vista" ? "active" : ""} aria-pressed={alcanceEstadisticas === "vista"} disabled={!personasVista.length} title={personasVista.length ? undefined : tr('Selecciona personas en el árbol para comparar', 'Select people in the tree to compare')} onClick={() => setAlcanceEstadisticas("vista")}>{tr('Vista actual','Current view')} · {personasVista.length}</button>
               </div>
               <div className="stats-summary-grid">
-                <div><strong>{estadisticas.personas}</strong><span>{tr('personas','people')}</span></div>
-                <div><strong>{estadisticas.dinastias}</strong><span>{tr('dinastías','dynasties')}</span></div>
-                <div><strong>{estadisticas.territorios}</strong><span>{tr('territorios','territories')}</span></div>
-                <div><strong>{estadisticas.matrimonios}</strong><span>{tr('matrimonios registrados','recorded marriages')}</span></div>
-                <div><strong>{estadisticas.amantes}</strong><span>{tr('relaciones de amantes','lover relationships')}</span></div>
-                <div><strong>{estadisticas.gobernantes}</strong><span>{tr('personas con gobierno efectivo','people with effective government')}</span></div>
+                <div><strong>{figure(estadisticas.personas)}</strong><span>{tr('personas','people')}</span></div>
+                <div><strong>{figure(estadisticas.dinastias)}</strong><span>{tr('dinastías','dynasties')}</span></div>
+                <div><strong>{figure(estadisticas.territorios)}</strong><span>{tr('territorios','territories')}</span></div>
+                <div><strong>{figure(estadisticas.matrimonios)}</strong><span>{tr('matrimonios registrados','recorded marriages')}</span></div>
+                <div><strong>{figure(estadisticas.amantes)}</strong><span>{tr('relaciones de amantes','lover relationships')}</span></div>
+                <div><strong>{figure(estadisticas.gobernantes)}</strong><span>{tr('personas con gobierno efectivo','people with effective government')}</span></div>
               </div>
               <div className="stats-columns">
                 <div>
                   <h3>{tr('Dinastías más representadas','Most represented dynasties')}</h3>
-                  <ol className="stats-ranking">{estadisticas.topDinastias.map(([nombre, total]) => <li key={nombre}><span>{term(nombre)}</span><strong>{total}</strong></li>)}</ol>
+                  <ol className="stats-ranking">{estadisticas.topDinastias.map(([nombre, total], _, list) => <li key={nombre} style={{'--share': `${total / list[0][1] * 100}%`}}><span>{term(nombre)}</span><strong>{total}</strong></li>)}</ol>
                 </div>
                 <div>
                   <h3>{tr('Territorios más representados','Most represented territories')}</h3>
-                  <ol className="stats-ranking">{estadisticas.topTerritorios.map(([nombre, total]) => <li key={nombre}><span>{term(nombre)}</span><strong>{total}</strong></li>)}</ol>
+                  <ol className="stats-ranking">{estadisticas.topTerritorios.map(([nombre, total], _, list) => <li key={nombre} style={{'--share': `${total / list[0][1] * 100}%`}}><span>{term(nombre)}</span><strong>{total}</strong></li>)}</ol>
                 </div>
               </div>
               <div className="stats-curiosities">

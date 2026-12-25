@@ -14,7 +14,7 @@
 .atlas-toolbar-menu-panel .share-status { padding: 3px 8px; }
 .atlas-guide { position: fixed; z-index: 110; right: clamp(12px, 2vw, 32px); bottom: clamp(12px, 2vw, 32px); width: min(335px, calc(100vw - 24px)); box-sizing: border-box; max-height: min(70vh, 470px); overflow: auto; padding: 16px; border: 1px solid var(--eade-border-strong); border-radius: var(--r-md, 10px); background: var(--eade-paper-bright); box-shadow: 0 16px 44px #201a1670; color: var(--eade-ink); font-family: var(--eade-sans); }
 .atlas-guide-heading { display: flex; justify-content: space-between; gap: 10px; align-items: center; margin-bottom: 12px; }
-.atlas-guide h2 { margin: 0; font: 600 var(--fs-display-sm)/1.2 var(--eade-display); }
+.atlas-guide h2 { margin: 0; font: 600 var(--fs-title)/1.2 var(--eade-title); }
 .atlas-guide-close { display: inline-grid; place-items: center; width: 27px; height: 27px; padding: 0; border: 1px solid var(--eade-border); border-radius: var(--r-sm, 6px); background: transparent; color: var(--eade-ink); cursor: pointer; }
 .atlas-guide-tabs { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 1px solid var(--eade-border); gap: 3px; }
 .atlas-guide-tabs button { min-height: 34px; padding: 5px 2px; border: 0; border-bottom: 2px solid transparent; background: transparent; color: var(--eade-muted); font: 600 var(--fs-2xs, 10px)/1.2 var(--eade-sans); cursor: pointer; }
@@ -22,7 +22,7 @@
 .atlas-guide-content { padding-top: 15px; }
 .atlas-guide-step-heading { display: flex; align-items: baseline; gap: 9px; }
 .atlas-guide-step-heading > span { color: var(--eade-gold); font-size: var(--fs-xs, 11px); font-weight: 750; white-space: nowrap; }
-.atlas-guide h3 { margin: 0; font: 600 var(--fs-xl, 18px)/1.2 var(--eade-serif); }
+.atlas-guide h3 { margin: 0; font: 600 var(--fs-xl, 18px)/1.2 var(--eade-title); }
 .atlas-guide p { margin: 8px 0 14px; color: var(--eade-muted); font-size: var(--fs-sm, 12px); line-height: 1.45; }
 .atlas-guide-action { min-height: 32px; padding: 6px 10px; border: 1px solid #793632; border-radius: var(--r-sm, 6px); background: #793632; color: #fff9ef; font-size: var(--fs-xs, 11px); font-weight: 650; cursor: pointer; }
 .atlas-guide-navigation { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 16px; }

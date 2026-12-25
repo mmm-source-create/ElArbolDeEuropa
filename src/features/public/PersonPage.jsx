@@ -30,7 +30,7 @@ import './person/person.css';
 const GnonaiMark=()=><svg className="public-gnonai-mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true"><defs><pattern id="gnonai-grid" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M8 0H0V8" fill="none" stroke="currentColor" strokeWidth=".6" opacity=".22"/></pattern></defs><rect x=".75" y=".75" width="62.5" height="62.5" rx="12" className="public-gnonai-tile"/><rect x=".75" y=".75" width="62.5" height="62.5" rx="12" fill="url(#gnonai-grid)"/><g transform="translate(6 6) scale(.8125)"><polyline points="47.6,16.4 21,12.9 10,32 21,51.1 47.6,47.6 54,34 36,34" fill="none" stroke="currentColor" strokeWidth="3.6" strokeLinejoin="round" strokeLinecap="round"/><g className="public-gnonai-dots" stroke="currentColor" strokeWidth="3.2"><circle cx="21" cy="12.9" r="4.6"/><circle cx="10" cy="32" r="4.6"/><circle cx="21" cy="51.1" r="4.6"/><circle cx="47.6" cy="47.6" r="4.6"/><circle cx="54" cy="34" r="4.6"/></g><circle cx="47.6" cy="16.4" r="5.2" fill="currentColor"/><circle cx="36" cy="34" r="5.6" fill="#ffe55c" stroke="currentColor" strokeWidth="3.2"/></g></svg>;
 
 // 14.5.0 · The portrait opens the profile. Its short
-// credit stays under it; «Sobre la obra» shows the whole picture with the complete record of the work.
+// credit runs up its side, as in a printed book; «Sobre la obra» shows the whole picture with the complete record of the work.
 function Portrait({ persona, locale = 'es' }) {
   const dialog = useRef(null);
   const en = locale === 'en', t = (es, english) => en ? english : es;
@@ -48,7 +48,7 @@ function Portrait({ persona, locale = 'es' }) {
     <figure className="public-portrait" style={width}>
       <div className="public-portrait-crop"><img {...responsive} alt={alt} decoding="async" fetchPriority="high" style={{ objectPosition, transform: `scale(${zoom})`, transformOrigin: objectPosition }} /></div>
       <figcaption lang={en ? persona.translationComplete ? 'en' : 'es' : undefined}><span>{[image.autor, image.fecha].filter(Boolean).join(', ')}</span>
-        <button type="button" aria-haspopup="dialog" onClick={() => dialog.current.showModal()}><Info size={16} aria-hidden="true"/>{t('Sobre la obra', 'About the artwork')}</button></figcaption>
+        <button type="button" aria-haspopup="dialog" aria-label={t('Sobre la obra', 'About the artwork')} title={t('Sobre la obra', 'About the artwork')} onClick={() => dialog.current.showModal()}><Info size={20} aria-hidden="true"/></button></figcaption>
       <dialog ref={dialog} className="portrait-dialog" aria-label={t('Sobre la obra', 'About the artwork')} onClick={event => { if (event.target === dialog.current) dialog.current.close(); }}>
         <form method="dialog"><button aria-label={t('Cerrar', 'Close')}><X size={20} aria-hidden="true"/></button></form>
         <div className="portrait-work"><img {...responsive} sizes="(max-width: 700px) 90vw, 520px" alt={alt} loading="lazy" decoding="async"/><div>{credit(image)}</div></div>

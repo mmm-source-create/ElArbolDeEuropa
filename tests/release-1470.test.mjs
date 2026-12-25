@@ -17,13 +17,13 @@ test('every story has its own cover, and the English library shows the same one'
   for (const {id} of available) {
     const cover = covers[id];
     assert.ok(cover, id);
-    assert.ok(cover.obra || cover.mapa || cover.retratos?.length, id);
-    const image = JSON.stringify([cover.obra?.src, cover.mapa?.[1], cover.retratos?.map(p => p.id)]);
+    assert.ok(cover.obra?.src, id);
+    const image = cover.obra.src;
     assert.ok(!seen.has(image), `repeated cover: ${id}`);
     seen.add(image);
     assert.deepEqual(items.find(item => item.id === id).portada, cover);
-    const {tono, obra, mapa, retratos} = english.get(id).portada;
-    assert.deepEqual([tono, obra?.src, mapa, retratos], [cover.tono, cover.obra?.src, cover.mapa, cover.retratos]);
+    const {tono, obra} = english.get(id).portada;
+    assert.deepEqual([tono, obra.src], [cover.tono, image]);
   }
 });
 
@@ -43,14 +43,14 @@ test('the light text keeps its contrast on every tone', () => {
 
 test('every story is in a collection, and each collection is illustrated with its own stories', () => {
   for (const {id} of available) assert.ok(storyCollections(id).length, id);
-  for (const collection of STORY_COLLECTIONS) for (const id of collection.portadas) assert.ok(storyCollections(id).includes(collection.id), `${collection.id}: ${id}`);
+  for (const {id, portada} of STORY_COLLECTIONS) assert.ok(storyCollections(portada).includes(id), `${id}: ${portada}`);
 });
 
 test('«Continue reading» starts with the story opened last', () => {
   const kept = new Map(), storage = {getItem: key => kept.get(key) ?? null, setItem: (key, value) => kept.set(key, value)};
   saveStoryProgress(storage, 'gioconda', 11, 2);
-  assert.deepEqual(readStoryProgress(storage, 'gioconda', 11), {last: 2, read: [2]});
+  assert.deepEqual(readStoryProgress(storage, 'gioconda', 11), {last: 2, read: [2], done: []});
   assert.ok(JSON.parse(kept.get(STORY_PROGRESS_KEY)).gioconda.at > 0);
   const stories = [{id: 'a', pasos: 3}, {id: 'b', pasos: 3}, {id: 'c', pasos: 2}];
-  assert.deepEqual(startedStories(stories, {a: {last: 1, read: [1], at: 1}, b: {last: 2, read: [1, 2], at: 2}, c: {last: 2, read: [1, 2], at: 3}}).map(s => s.id), ['b', 'a']);
+  assert.deepEqual(startedStories(stories, {a: {last: 1, read: [1], at: 1}, b: {last: 2, read: [1, 2], at: 2}, c: {last: 2, read: [1, 2], done: [1, 2], at: 3}}).map(s => s.id), ['b', 'a']);
 });
