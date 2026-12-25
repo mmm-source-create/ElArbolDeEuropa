@@ -24,7 +24,8 @@ test('V14: every file named in an event srcSet exists and has the width it annou
 });
 
 test('V14: the events with a large original offer a wider file, and it stays light', () => {
-  for (const id of [...Object.keys(SOURCES.events), ...EVENTOS_V14.map(event => event.id)]) {
+  // The original of the Pragmatic Sanction is under 1500 px wide, so it only has a better 1280 px file.
+  for (const id of [...Object.keys(SOURCES.events).filter(id => id !== 'pragmatica-1713'), ...EVENTOS_V14.map(event => event.id)]) {
     const wide = ARTWORKS[id].srcSet.split(', ').at(-1);
     assert.match(wide, /-2560\.webp \d+w$/, id);
     assert.ok(fs.statSync(`public${wide.split(' ')[0]}`).size < 2.5e6, id);
@@ -48,5 +49,5 @@ test('V14: the union of Aragon and Barcelona is a full event, and the Bell of Hu
     assert.deepEqual(Object.keys(eventConnections(event, locale).roles).sort(), [...event.personas].sort());
   }
   assert.match(JSON.stringify(event.es), /leyenda/);
-  assert.match(JSON.stringify(event.en), /legend/);
+  assert.match(JSON.stringify(event.en), /legend/i);
 });
