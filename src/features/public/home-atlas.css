@@ -37,6 +37,9 @@
 .home-atlas-open:hover{background:var(--eade-wine-fill-hover)}
 .home-atlas-open.home-atlas-year-page{min-width:0;background:transparent;border:1px solid var(--eade-wine);color:var(--eade-wine)!important}
 .home-atlas-open.home-atlas-year-page:hover{background:var(--eade-wine-fill);color:#fff!important}
+/* 14.5.1 · DM Sans has no tabular figures: every year takes the same width, so the two buttons and the row of
+   years stay still when another year is chosen. */
+.home-atlas-open-year{display:inline-block;width:2.4em}
 /* Person of the day */
 .home-daily{display:grid;grid-template-columns:340px 1fr;gap:40px;align-items:center;padding:48px 0 30px!important;border-top:0!important}
 .home-daily-art{display:block;height:420px;border-radius:var(--r-md, 10px);overflow:hidden;background:var(--home-art)}
