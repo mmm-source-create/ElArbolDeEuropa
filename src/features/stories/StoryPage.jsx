@@ -39,7 +39,8 @@ export function StoryReader({ data, prerendered = false, locale = 'es' }) {
   const en = locale === 'en';
   const { pasos, chapter, protagonists = [] } = data;
   const [progress, setProgress] = useState({ last: 1, read: [] });
-  const [timelineOpen, setTimelineOpen] = useState(true);
+  // A chapter arrives with its contents folded: on a phone they sit above the text, which must not jump.
+  const [timelineOpen, setTimelineOpen] = useState(!chapter);
   useEffect(() => {
     try { setProgress(chapter ? saveStoryProgress(window.localStorage, data.id, pasos.length, chapter) : readStoryProgress(window.localStorage, data.id, pasos.length)); }
     catch { /* Reading remains available when browser storage is disabled. */ }
