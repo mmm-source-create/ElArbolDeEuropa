@@ -1,0 +1,336 @@
+{
+ "MARIALUXEMBURGO": {
+  "madre": "MARGABR"
+ },
+ "EUFEMIAKUY": {
+  "madre": "EUFROSINAOPOLE"
+ },
+ "JELISAVETAHUNSER": {
+  "madre": "ISABELC"
+ },
+ "ANDRES1ANJOU": {
+  "madre": "ISABPI"
+ },
+ "HARTMANN4KYBURG": {
+  "madre": "ANNAZAHR"
+ },
+ "ISABPALAUST": {
+  "madre": "ISABELNUR"
+ },
+ "JOHNPALNEUMARK": {
+  "madre": "ISABELNUR"
+ },
+ "LUIS3PAL": {
+  "madre": "ISABELNUR"
+ },
+ "VALENTINAVISCONTCYP": {
+  "madre": "BEATSCALA"
+ },
+ "JUANAARAG": {
+  "madre": "JUANAENR"
+ },
+ "CLARAGONZAGA": {
+  "madre": "MARGARITABAVMANT"
+ },
+ "ISABELGONZAGAURBINO": {
+  "madre": "MARGARITABAVMANT"
+ },
+ "CATAPORT": {
+  "madre": "ISABBRAG"
+ },
+ "HELENADINLUN": {
+  "madre": "SOFIAMINSK"
+ },
+ "LUISANAPTOSC": {
+  "madre": "MARIACAROLINAAUST"
+ },
+ "ADELAMEISSEN": {
+  "madre": "EDUVIGESBRANDMEI"
+ },
+ "CATHBRUNSAX": {
+  "madre": "SOFIAPOMBRUN"
+ },
+ "WILHELM3THUR": {
+  "madre": "CATHBRUNSAX"
+ },
+ "MICHAEL9PALA": {
+  "madre": "ANAESTV"
+ },
+ "YURIMOSCU": {
+  "madre": "MARIAGLEBOVNA"
+ },
+ "SIMEONMOSCU": {
+  "madre": "ELENAKALITA"
+ },
+ "VUKANSER": {
+  "madre": "ANASTASIJASER"
+ },
+ "ALBERIGOROMANO": {
+  "madre": "ALEIDAMANGONA"
+ },
+ "JUAN2BRAND": {
+  "madre": "SOFIADENBRAND"
+ },
+ "OTTO4BRAND": {
+  "madre": "SOFIADENBRAND"
+ },
+ "ALB3BRAND": {
+  "madre": "BEATRIZBOHBRAND"
+ },
+ "OTTO6BRAND": {
+  "madre": "BEATRIZBOHBRAND"
+ },
+ "KUNIGBRANDBELA": {
+  "madre": "BEATRIZBOHBRAND"
+ },
+ "JUAN4BRAND": {
+  "madre": "KONSTANCJAPREM"
+ },
+ "ANDRESGALITZIA": {
+  "madre": "EUFEMIAKUY"
+ },
+ "LEV2GALITZIA": {
+  "madre": "EUFEMIAKUY"
+ },
+ "MARGARETLORALEN": {
+  "padre": "FERRYVAUDEMONT"
+ },
+ "ALEXNEVSKY": {
+  "madre": "FEODOSIAMSTISLAVNA"
+ },
+ "ANDREI2VLAD": {
+  "madre": "FEODOSIAMSTISLAVNA"
+ },
+ "MIJAILJOROBRIT": {
+  "madre": "FEODOSIAMSTISLAVNA"
+ },
+ "YAROSLAV3VLAD": {
+  "madre": "FEODOSIAMSTISLAVNA"
+ },
+ "KONSTANTINGALICH": {
+  "madre": "FEODOSIAMSTISLAVNA"
+ },
+ "VASILIKOSTROMA": {
+  "madre": "FEODOSIAMSTISLAVNA"
+ },
+ "DMITRIALEKSANDROVICH": {
+  "madre": "ALEXANDRAPOLOTSK"
+ },
+ "ANDREIGORODETS": {
+  "madre": "ALEXANDRAPOLOTSK"
+ },
+ "DANIELMOSC": {
+  "madre": "ALEXANDRAPOLOTSK"
+ },
+ "FLORIS5HOL": {
+  "madre": "ISABELBRUNHOL"
+ },
+ "PHILIPPAL": {
+  "madre": "MARGSABANJOU"
+ },
+ "ISABELVENDOMENEM": {
+  "madre": "FRANCISALORENA"
+ },
+ "NICOLALORENA": {
+  "madre": "MARGGONZAGALOR"
+ },
+ "JOHN8PALA": {
+  "padre": "MANUEL2PALA",
+  "madre": "HELENADRAGAS"
+ },
+ "CONSTANZAAUSMEISSEN": {
+  "padre": "LEOP6BAB"
+ },
+ "SVARNASLIT": {
+  "padre": "DANIELGALITZIA"
+ },
+ "SUSANABAVKUL": {
+  "padre": "ALB4BAV",
+  "madre": "CUNIGAUSTRIABAV"
+ },
+ "EMILIASAJANSB": {
+  "padre": "HENRYPIOUSSAX",
+  "madre": "CATHMECKSAX"
+ },
+ "DAVIDYAROSLAVL": {
+  "padre": "FIODORELNEGRO"
+ },
+ "THEODORE2LASKARIS": {
+  "padre": "JOHN3VATATZES"
+ },
+ "GIORGIPRINCEGEO": {
+  "madre": "NATIAGEO"
+ },
+ "HEINRICH1HESSE": {
+  "madre": "SOFIATURBRAB"
+ },
+ "HERC1ESTE": {
+  "madre": "RICCIARDASALESTE"
+ },
+ "GODOFREDO5ANJ": {
+  "madre": "EREMBURGAMAINE"
+ },
+ "FEDERICOBOH": {
+  "madre": "GERTRUDISAUSBOH"
+ },
+ "CRISALBANSB": {
+  "madre": "JUANAISABBADANSB"
+ },
+ "JORGEFED2ANSB": {
+  "madre": "JUANAISABBADANSB"
+ },
+ "JOHNLUDWIGHAD": {
+  "madre": "JOHANNETTESAYNNASSAU"
+ },
+ "FEL2FRA": {
+  "madre": "ADELACHAMPFRA"
+ },
+ "HENRYWURTT": {
+  "madre": "ISABELBAVWURTT"
+ },
+ "SIDONIEBOH": {
+  "madre": "CUNEGUNDASTERNBERG"
+ },
+ "JAMES2CYPRUS": {
+  "madre": "MARIETAPATRAS"
+ },
+ "ALEJFARNESIOPR": {
+  "madre": "MARGARITAMEDICIFARN"
+ },
+ "BEATEST": {
+  "padre": "HERC1ESTE",
+  "madre": "LEONORNAP"
+ },
+ "RINALDO1ESTE": {
+  "madre": "LUCREZIABARBERINI"
+ },
+ "HORTENSEBEAUHARNAIS": {
+  "padre": "ALEJANDROBEAUHARNAIS"
+ },
+ "MARIOCHIGI": {
+  "madre": "LAURAMARSILI"
+ },
+ "CHARLESEGMOND": {
+  "madre": "CATALINABORBGELD"
+ },
+ "JUANJOSEAUST": {
+  "madre": "MARIACALDERON"
+ },
+ "MUSTAFA1OSM": {
+  "padre": "MEHMED3OSM"
+ },
+ "OSMAN2OSM": {
+  "padre": "AHMED1OSM"
+ },
+ "MURAD4OSM": {
+  "padre": "AHMED1OSM"
+ },
+ "SULEIMAN2OSM": {
+  "padre": "IBRAHIM1OSM"
+ },
+ "AHMED2OSM": {
+  "padre": "IBRAHIM1OSM"
+ },
+ "MUSTAFA2OSM": {
+  "padre": "MEHMED4OSM"
+ },
+ "AHMED3OSM": {
+  "padre": "MEHMED4OSM"
+ },
+ "MAHMUD1OSM": {
+  "padre": "MUSTAFA2OSM"
+ },
+ "MUSTAFA3OSM": {
+  "padre": "AHMED3OSM"
+ },
+ "ABDULHAMID1OSM": {
+  "padre": "AHMED3OSM"
+ },
+ "SELIM3OSM": {
+  "padre": "MUSTAFA3OSM"
+ },
+ "ENRIQ2BR": {
+  "conyuges": [
+   "MARIASUAB",
+   "SOFIATURBRAB"
+  ]
+ },
+ "NICCOLO3ESTE": {
+  "conyuges": [
+   "RICCIARDASALESTE"
+  ]
+ },
+ "FEL4ESP": {
+  "amantes": [
+   "MARIACALDERON"
+  ]
+ },
+ "ENRIQUE2LORENA": {
+  "conyuges": [
+   "MARGGONZAGALOR"
+  ]
+ },
+ "FULK5JER": {
+  "conyuges": [
+   "EREMBURGAMAINE",
+   "MELISENDEJER"
+  ]
+ },
+ "VLAD2BOH": {
+  "conyuges": [
+   "GERTRUDISAUSBOH",
+   "JUTTATURBOH"
+  ]
+ },
+ "JUANFEDANSB": {
+  "conyuges": [
+   "JUANAISABBADANSB",
+   "LEONORERDMUTHE"
+  ]
+ },
+ "JOHN6NASSAU": {
+  "conyuges": [
+   "ELISABETHLEUCHTENBERG",
+   "JOHANNETTESAYNNASSAU"
+  ]
+ },
+ "FRANCESCO1ESTE": {
+  "conyuges": [
+   "MARIAFARNESIOESTE",
+   "VITTORIAFARNESIOESTE",
+   "LUCREZIABARBERINI"
+  ]
+ },
+ "LUIS7FRA": {
+  "conyuges": [
+   "ELEANORAQUIT",
+   "ADELACHAMPFRA"
+  ]
+ },
+ "ULRICH5WURTT": {
+  "conyuges": [
+   "ISABELBAVWURTT",
+   "MARGSABANJOU"
+  ]
+ },
+ "JORGEPODE": {
+  "conyuges": [
+   "CUNEGUNDASTERNBERG",
+   "JOANAROZ"
+  ]
+ },
+ "JOHN2CYPRUS": {
+  "amantes": [
+   "MARIETAPATRAS"
+  ]
+ },
+ "JOSEFINABEAUHARNAIS": {
+  "conyuges": [
+   "ALEJANDROBEAUHARNAIS",
+   "NAPOLEON1"
+  ]
+ },
+ "ISABELC": {
+  "nac": 1240
+ }
+}
