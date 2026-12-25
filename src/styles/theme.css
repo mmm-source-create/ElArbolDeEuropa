@@ -1,22 +1,27 @@
+@import './fonts/editorial.css';
 @import './controls.css';
 
 :root {
-  --eade-paper: #F1EAD9;
-  --eade-paper-soft: #FBF7EC;
-  --eade-paper-bright: #FFFDF7;
-  --eade-ink: #2C2620;
-  --eade-muted: #6B6350;
-  --eade-muted-soft: #716650;
-  --eade-wine: #7A2E2E;
+  /* The original crown and Crowny keep their two colours across themes. */
+  --brand-wine: #7a2e2e;
+  --brand-cream: #ffefce;
+  --eade-paper: #f7f3e9;
+  --eade-paper-soft: #fcf8ef;
+  --eade-paper-bright: #fffdf6;
+  --eade-ink: #25251e;
+  --eade-muted: #655d50;
+  --eade-muted-soft: #6c6252;
+  --eade-wine: #802e32;
   --eade-wine-dark: #632525;
   /* Relleno burdeos con texto claro: se mantiene profundo también en oscuro. */
-  --eade-wine-fill: #7A2E2E;
+  --eade-wine-fill: var(--brand-wine);
   --eade-wine-fill-hover: #632525;
-  --eade-gold: #8A622A;
-  --eade-border: #D8CEB7;
+  --eade-gold: #88662f;
+  --eade-border: #d8cebb;
   --eade-border-strong: #C7B99F;
+  --eade-display: 'Cormorant Garamond', Georgia, serif;
   --eade-serif: 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
-  --eade-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --eade-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   /* Escala tipográfica única (V5.19). Desde la 14.2.0, nada por debajo de 12px. */
   --fs-2xs: 12px;
   --fs-xs: 12px;
@@ -44,7 +49,7 @@
   grid-template-columns: minmax(230px, 1fr) auto minmax(130px, 1fr);
   align-items: center;
   gap: 22px;
-  background: rgba(251, 247, 236, .96);
+  background: rgba(247, 243, 233, .97);
   border-bottom: 1px solid var(--eade-border);
   backdrop-filter: blur(10px);
   font-family: var(--eade-sans);
@@ -67,7 +72,7 @@
   flex: 0 0 auto;
 }
 .site-brand-copy { display: grid; gap: 1px; }
-.site-brand-copy strong { font: 600 var(--fs-xl, 18px)/1.05 var(--eade-serif); }
+.site-brand-copy strong { font: 600 21px/1.05 var(--eade-display); letter-spacing: -.025em; }
 .site-brand-copy small {
   color: var(--eade-muted);
   font-size: 11px;
@@ -129,11 +134,13 @@
 }
 @media (max-width: 370px) {
   .site-header .site-brand-copy { display: none; }
+  .site-header .site-nav { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); padding-top:0; }
+  .site-header .site-nav a { padding:5px 0; min-height:32px; }
 }
 
 .site-footer {
   border-top: 1px solid var(--eade-border);
-  background: #F4EDDE;
+  background: var(--eade-paper-soft);
   padding: 28px clamp(16px, 4vw, 52px) 22px;
   color: var(--eade-muted);
   font-family: var(--eade-sans);
@@ -207,7 +214,7 @@
   .site-header { padding-inline: 14px; }
   .site-nav { gap: 0; justify-content: space-between; }
   .site-nav a { padding-inline: 3px; }
-  .site-brand-copy strong { font-size: var(--fs-xl, 18px); }
+  .site-brand-copy strong { font-size: 19px; }
     .site-footer-inner,
   .site-footer.is-compact .site-footer-inner { grid-template-columns: 1fr; }
   .site-footer-meta { align-items: flex-start; flex-direction: column; }

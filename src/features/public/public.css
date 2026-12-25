@@ -1,8 +1,8 @@
 .public-site {
   min-height: 100vh;
-  background: #f7f1e3;
-  color: #2c2620;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--eade-paper);
+  color: var(--eade-ink);
+  font-family: var(--eade-sans);
 }
 .public-site *, .public-site *::before, .public-site *::after { box-sizing: border-box; }
 .public-site a { color: inherit; }
@@ -17,9 +17,9 @@
 .public-hero-actions, .public-person-actions { display: flex; flex-wrap: wrap; gap: 9px; align-items: center; justify-content: center; margin-top: 26px; }
 .public-primary, .public-secondary, .public-gnonai {
   min-height: 39px; padding: 9px 15px; border-radius: var(--r-sm, 6px); display: inline-flex; align-items: center; justify-content: center; gap: 7px;
-  text-decoration: none; font: 700 var(--fs-xs, 11px)/1 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; cursor: pointer;
+  text-decoration: none; font: 700 var(--fs-xs, 11px)/1 var(--eade-sans); cursor: pointer;
 }
-.public-site .public-primary { border: 1px solid #7a2e2e; background: #7a2e2e; color: #fff8e8; }
+.public-site .public-primary { border: 1px solid var(--eade-wine-fill); background: var(--eade-wine-fill); color: #fff8e8; }
 .public-primary:hover { background: #632525; }
 .public-secondary { border: 1px solid #c7b99f; background: #fffdf7; color: var(--eade-muted); }
 .public-secondary:hover { border-color: #8f795a; color: var(--eade-wine); }
@@ -76,15 +76,16 @@ button.public-door-card { width: 100%; font: inherit; }
 .public-page-title h1 { margin: 7px 0 9px; font: 500 clamp(38px, 6vw, 60px)/1 "Iowan Old Style", "Palatino Linotype", Georgia, serif; }
 .public-page-title p { margin: 0; color: #716654; font-size: var(--fs-md, 13px); line-height: 1.6; }
 .public-search { max-width: 700px; margin: 0 auto 26px; height: 42px; padding: 0 12px; display: grid; grid-template-columns: auto minmax(0,1fr) auto; align-items: center; gap: 9px; border: 1px solid #cfc3aa; border-radius: var(--r-sm, 6px); background: #fffdf7; color: #87775f; }
-.public-search input { min-width: 0; border: 0; outline: 0; background: transparent; color: #393129; font: 500 var(--fs-sm, 12px)/1 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+.public-search input { min-width: 0; border: 0; outline: 0; background: transparent; color: #393129; font: 500 var(--fs-sm, 12px)/1 var(--eade-sans); }
 .public-search span { color: var(--eade-gold); font-size: var(--fs-2xs, 10px); font-weight: 800; }
 .public-person-list { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px; }
 .public-entity-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 11px; }
-.public-entity-card { min-height: 190px; padding: 17px; display: flex; flex-direction: column; border: 1px solid #d4c8ae; border-radius: var(--r-sm, 6px); background: #fffdf7; }
+.public-entity-card { min-width: 0; overflow-wrap: anywhere; min-height: 190px; padding: 17px; display: flex; flex-direction: column; border: 1px solid #d4c8ae; border-radius: var(--r-sm, 6px); background: #fffdf7; }
 .public-entity-card-head { display: flex; justify-content: space-between; gap: 12px; }
 /* The shield is centred on the label and name block, so every card lines up
    whatever the proportions of its Commons drawing. */
 .public-entity-heading { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.public-entity-heading > div { min-width: 0; }
 .public-entity-heading > .dynasty-arms { flex: none; align-self: center; }
 .dynasty-arms-image { object-fit: contain; object-position: center; }
 .dynasty-arms-credit { display: block; color: var(--eade-muted); font: var(--fs-2xs, 10px)/1.45 var(--eade-sans); opacity: .85; }

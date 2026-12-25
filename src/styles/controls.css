@@ -6,6 +6,25 @@
 /* The Atlas keeps its own scale: its toolbars, lists and boxes were measured with these sizes. */
 .wrap{--fs-2xs:10px;--fs-xs:11px;--fs-sm:12px;--fs-md:13px;--fs-lg:15px}
 
+/* Display lettering is reserved for headings; long-form text retains its reading face. */
+.public-site .public-main :is(h1, .public-section-heading h2, .home-discovery-heading h2, .story-reading h2),
+.public-site .public-main .public-person-hero-copy > h1 {
+  font-family: var(--eade-display);
+  font-weight: 600;
+  letter-spacing: -.03em;
+  overflow-wrap: anywhere;
+}
+.public-site .public-main .public-person-nickname {
+  font: italic 600 clamp(21px, 2vw, 28px)/1.12 var(--eade-display);
+  color: var(--eade-wine);
+}
+.public-site .home-atlas-copy .home-eyebrow {color:var(--eade-wine)}
+html[data-eade-theme="dark"] .public-site .public-primary {
+  background:#ffbfa9;
+  color:#34201d;
+  border-color:#ffbfa9;
+}
+
 /* Actions */
 :root:root:root .public-site :is(.public-primary,.public-secondary,.public-gnonai,.home-atlas-open){box-sizing:border-box;min-height:var(--ctl-action);padding:0 20px;gap:8px;border-radius:var(--r-sm);font:650 var(--fs-md)/1.2 var(--eade-sans);text-align:center;text-decoration:none}
 :root:root:root .public-site .public-secondary{border:1px solid var(--eade-border-strong);background:var(--eade-paper-bright);color:var(--eade-ink)}
@@ -13,6 +32,7 @@
 :root:root:root .public-site .public-secondary:hover{border-color:var(--eade-wine);background:var(--ctl-tint);color:var(--eade-wine)}
 :root:root:root .public-site .home-atlas-open{border:1px solid var(--eade-border-strong);background:var(--eade-paper-bright);color:var(--eade-wine)!important}
 :root:root:root .public-site .home-atlas-open:hover{border-color:var(--eade-wine);background:var(--ctl-tint)}
+:root:root:root[data-eade-theme="dark"] .public-site .public-primary:hover{background:#ffcfbd;border-color:#ffcfbd;color:#34201d}
 /* One filled button per screen: the chosen year is a tint, not a second wine block. */
 :root:root:root .public-site .home-atlas-years>div button[aria-pressed="true"]{border-color:var(--eade-wine);background:color-mix(in srgb,var(--eade-wine) 14%,var(--eade-paper-bright));color:var(--eade-wine)}
 .public-site :is(.public-primary,.public-secondary,.home-atlas-open,.public-section-heading>a) svg{flex:none;transition:transform .2s cubic-bezier(.22,1,.36,1)}
@@ -101,6 +121,8 @@
   :root:root:root .public-site .public-story-card{min-height:0}
   :root:root:root .public-site .public-hero-actions>*{width:auto;padding-inline:14px}
 }
+:root:root:root .public-site .museum-cover :is(a,button):focus-visible {outline-color:var(--brand-cream)}
+:root:root:root .public-site .museum-dialog figcaption a:focus-visible {outline-color:var(--eade-wine)}
 /* Fingers need larger targets than a pointer. */
 @media (pointer:coarse){
   :root:root:root .public-site .site-header .site-nav a{min-height:44px;display:inline-flex;align-items:center}

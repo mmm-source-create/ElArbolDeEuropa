@@ -1,15 +1,15 @@
 html[data-eade-text-size="large"] #root{zoom:1.1}
 html[data-eade-text-size="larger"] #root{zoom:1.2}
 html[data-eade-motion="reduce"] *,html[data-eade-motion="reduce"] *::before,html[data-eade-motion="reduce"] *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
-html[data-eade-theme="dark"]{color-scheme:dark;--eade-paper:#24221f;--eade-paper-soft:#2e2a25;--eade-paper-bright:#38332c;--eade-ink:#f5eddf;--eade-muted:#d3c5ae;--eade-muted-soft:#bbae98;--eade-wine:#e5aaa2;--eade-wine-dark:#f2c6bd;--eade-wine-fill:#8c3b37;--eade-wine-fill-hover:#a04842;--eade-gold:#ddb67b;--eade-border:#62594d;--eade-border-strong:#8b7a66;--eade-shadow-card:0 8px 30px rgba(0,0,0,.2)}
+html[data-eade-theme="dark"]{color-scheme:dark;--eade-paper:#211f1e;--eade-paper-soft:#2e2b27;--eade-paper-bright:#39342f;--eade-ink:#fffaec;--eade-muted:#d0c4ae;--eade-muted-soft:#bbae98;--eade-wine:#ffb1a3;--eade-wine-dark:#f2c6bd;--eade-wine-fill:#8c3b37;--eade-wine-fill-hover:#a04842;--eade-gold:#e4c185;--eade-border:#514a41;--eade-border-strong:#8b7a66;--eade-shadow-card:0 8px 30px rgba(0,0,0,.2)}
 /* The canvas follows the theme before any lazy stylesheet arrives: app.css
    paints html in a light tone, which flashed under Desafío and the Atlas. */
-html[data-eade-theme="light"]{background:#F7F1E3}
+html[data-eade-theme="light"]{background:var(--eade-paper)}
 html[data-eade-theme="dark"],html[data-eade-theme="dark"] body{background:var(--eade-paper);color:var(--eade-ink)}
-html[data-eade-theme="dark"] .site-header{background:rgba(46,42,37,.97);color:var(--eade-ink)}
+html[data-eade-theme="dark"] .site-header{background:rgba(33,31,30,.97);color:var(--eade-ink)}
 html[data-eade-theme="dark"] .site-brand{color:var(--eade-ink)}
 
-html[data-eade-theme="dark"] .site-footer{background:#2b2722;color:var(--eade-muted)}
+html[data-eade-theme="dark"] .site-footer{background:var(--eade-paper-soft);color:var(--eade-muted)}
 html[data-eade-theme="dark"] .site-footer a,html[data-eade-theme="dark"] .site-footer button,html[data-eade-theme="dark"] .site-footer-group>strong{color:var(--eade-muted)}
 html[data-eade-theme="dark"] .public-site,html[data-eade-theme="dark"] .wrap{background:var(--eade-paper);color:var(--eade-ink)}
 html[data-eade-theme="dark"] .public-site :is(.public-hero>p,.public-page-title>p,.public-person-hero-copy>p,.public-content-card p,.public-story-card p,.public-about-strip p,.public-person-copy small,.story-text,.story-chapters a,.story-reading-meta>span){color:var(--eade-muted)}

@@ -1,3 +1,4 @@
+import {EXHIBITED} from '../../src/content/eventos/exhibit.js';
 import {MARRIAGE_MILESTONES} from '../../src/data/datedEvents1020.js';
 import {eventConnections} from '../../src/content/eventos/conexiones.js';
 // 8.1.0 · The data of the event pages and of their two indexes, in public/catalogos (evento-<slug>.json,
@@ -190,7 +191,9 @@ for (const [i, {event, record, anio}] of dated.entries()) {
       }
     } else if (data.alterna !== entry.pages.es.path) throw Error('Invalid alternate '+event.id);
     await writeJson(`public/catalogos/${data.slug}.json`, data);
-    index[locale].push({id: event.id, nombre: text.nombre, ...(text.alias ? {alias: text.alias} : {}), path: data.path, anio, fecha: data.fecha, tipo: event.tipo, lugar: text.lugar, resumen: text.resumen, imagen: artworkThumb(event.id, locale)});
+    const thumbnail = artworkThumb(event.id, locale);
+    const imagen = thumbnail && EXHIBITED.includes(event.id) ? {...data.imagen, ...thumbnail} : thumbnail;
+    index[locale].push({id: event.id, nombre: text.nombre, ...(text.alias ? {alias: text.alias} : {}), path: data.path, anio, fecha: data.fecha, tipo: event.tipo, lugar: text.lugar, resumen: text.resumen, imagen});
   }
 }
 await writeJson(`public/catalogos/${EVENT_INDEX_SLUG.es}.json`, {nombre: 'Acontecimientos de la historia de Europa', slug: EVENT_INDEX_SLUG.es, path: EVENT_INDEX.es, items: index.es});

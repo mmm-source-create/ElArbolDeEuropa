@@ -5,7 +5,8 @@ import {uniqueSources, canonicalSourceIndex, uniqueIndexes} from '../../content/
 // protagonists, houses, territories and stories, and the sources of each section.
 import {ClaimLink} from '../../components/ClaimLink.jsx';
 import React, {useState} from 'react';
-import {ArrowLeft, ArrowRight, Map as MapIcon, Search} from 'lucide-react';
+import MuseumCover from './MuseumCover.jsx';
+import {ArrowDown, ArrowLeft, ArrowRight, Map as MapIcon, Search} from 'lucide-react';
 import {usePublicMeta, Breadcrumbs, PersonaMiniCard} from './publicShared.jsx';
 import SiteHeader from '../../components/SiteHeader.jsx';
 import SiteFooter from '../../components/SiteFooter.jsx';
@@ -14,6 +15,7 @@ import {dayPath} from './onThisDayDates.js';
 import {eventKind, formatEventDate, eventCalendarLabel, eventDateNotes} from './eventDates.js';
 export {eventKind, formatEventDate} from './eventDates.js';
 import Linked, {linkedParts} from './LinkedText.jsx';
+import {EXHIBITED} from '../../content/eventos/exhibit.js';
 import {EVENT_INDEX, EVENT_INDEX_SLUG} from '../../content/eventos/rutas.js';
 import {yearPath, yearPageNear} from '../../content/anios/rutas.js';
 import './events.css';
@@ -21,24 +23,15 @@ import './events.css';
 const calendarLabel = eventCalendarLabel;
 
 
-function Page({locale, path, children}) {
+function Page({locale, path, opening, children}) {
   return <div className="public-site">
     <SiteHeader locale={locale} pathname={path} prerendered/>
-    <main className="public-main public-catalog event-page">{children}</main>
+    <main className="event-page">
+      {opening}
+      <div className="public-main public-catalog">{children}</div>
+    </main>
     <SiteFooter locale={locale}/>
   </div>;
-}
-
-// 14.2.0 · Every event opens like a room of a museum: the work on the wall, its label below it and the
-// account beside it. Works are never cropped here, and small reproductions keep their size.
-function Artwork({image, tr}) {
-  const shape = image.width < 700 ? 'small' : image.width / image.height < 1.1 ? 'tall' : 'wide';
-  return <figure className="event-artwork" data-shape={shape}>
-    <a href={image.source} target="_blank" rel="noreferrer" aria-label={tr('Consultar la obra y sus créditos', 'View the artwork and its credits')} style={shape === 'small' ? {maxWidth: Math.round(image.width * 1.3)} : undefined}>
-      <img src={image.src} srcSet={image.srcSet} sizes="(max-width: 960px) 92vw, 660px" width={image.width} height={image.height} alt={image.alt} fetchPriority="high" decoding="async"/>
-    </a>
-    <figcaption><strong>{image.title}</strong><span>{image.caption}</span><small>{image.artist} · {image.date} · {image.collection} · <a href={image.licenseUrl} target="_blank" rel="noreferrer">{image.license}</a> · <a href={image.source} target="_blank" rel="noreferrer">{tr('Fuente y créditos', 'Source and credits')}</a></small></figcaption>
-  </figure>;
 }
 
 function Step({event, rel, label}) {
@@ -82,24 +75,26 @@ export default function EventPage({data, locale = 'es'}) {
   const [, month, day] = (data.fecha?.valor || '').split('-').map(Number);
   const calendar = calendarLabel(data.fecha, locale);
   const dateNotes = eventDateNotes(data.fecha, locale);
-  const home = en ? '/en' : '/es';
   const nearYear = yearPageNear(data.anio);
-  return <Page locale={locale} path={data.path}>
-    <Breadcrumbs locale={locale} items={[{label: tr('Inicio', 'Home'), href: home}, {label: tr('Acontecimientos', 'Events'), href: EVENT_INDEX[locale]}, {label: data.nombre}]}/>
-    <div className={`event-room${data.imagen ? '' : ' event-room-plain'}`}>
-    {data.imagen && <Artwork image={data.imagen} tr={tr}/>}
-    <header className="event-page-head">
-      <p className="event-page-kind">{eventKind(data.tipo, locale)} · {data.anio}</p>
+  const opening = <MuseumCover item={data} locale={locale} tr={tr}>
+    <header className="museum-copy">
+      <p className="museum-kind">{eventKind(data.tipo, locale)} · {formatEventDate(data.fecha, locale) || data.anio}</p>
       <h1>{data.nombre}</h1>
-      <p className="event-page-summary"><Linked parts={summaryParts}/></p>
-      <dl className="event-page-facts">
-        <div><dt>{tr('Fecha', 'Date')}</dt><dd>{data.fecha.precision === 'dia' && month && day ? <a href={dayPath({month, day}, locale)}>{formatEventDate(data.fecha, locale)}</a> : formatEventDate(data.fecha, locale)}{calendar && <small> · {calendar}</small>}{data.fechaFuente && <small> · <a href={data.fechaFuente.url} target="_blank" rel="noreferrer">{tr('Fuente de la fecha', 'Source for the date')}</a></small>}</dd></div>
-        {!!dateNotes.length && <div className="event-date-note"><dt>{tr('Datación', 'Dating')}</dt><dd>{dateNotes.join(' ')}</dd></div>}
-        {data.lugar && <div><dt>{tr('Lugar', 'Place')}</dt><dd>{data.lugar}</dd></div>}
-      </dl>
-      <p className="event-page-actions"><a className="event-page-map event-page-main" href={data.mapa}><MapIcon size={16} aria-hidden="true"/>{tr(`Ver Europa en ${data.anio} en el mapa`, `See Europe in ${data.anio} on the map`)}</a>{!data.matrimonio && !!data.consecuencias?.length && <>{' '}<a className="event-page-map" href="#consecuencias">{tr('Consecuencias políticas','Political consequences')}</a></>}{nearYear && <>{' '}<a className="event-page-map" href={yearPath(nearYear, locale)}>{tr(`Europa en ${nearYear}`, `Europe in ${nearYear}`)}</a></>}</p>
+      <p className="museum-summary"><Linked parts={summaryParts}/></p>
+      <div className="museum-actions">
+        <a className="museum-primary" href={data.mapa}><MapIcon size={17} aria-hidden="true"/>{tr(`Mapa de ${data.anio}`, `Map of ${data.anio}`)}</a>
+        {!data.matrimonio && !!data.consecuencias?.length &&
+          <a href="#consecuencias">{tr('Consecuencias','Consequences')}<ArrowDown size={16} aria-hidden="true"/></a>}
+      </div>
     </header>
-    </div>
+  </MuseumCover>;
+  return <Page locale={locale} path={data.path} opening={opening}>
+    <dl className="event-page-facts">
+      <div><dt>{tr('Fecha', 'Date')}</dt><dd>{data.fecha.precision === 'dia' && month && day ? <a href={dayPath({month, day}, locale)}>{formatEventDate(data.fecha, locale)}</a> : formatEventDate(data.fecha, locale)}{calendar && <small> · {calendar}</small>}{data.fechaFuente && <small> · <a href={data.fechaFuente.url} target="_blank" rel="noreferrer">{tr('Fuente de la fecha', 'Source for the date')}</a></small>}</dd></div>
+      {!!dateNotes.length && <div className="event-date-note"><dt>{tr('Datación', 'Dating')}</dt><dd>{dateNotes.join(' ')}</dd></div>}
+      {data.lugar && <div><dt>{tr('Lugar', 'Place')}</dt><dd>{data.lugar}</dd></div>}
+      {nearYear && <div><dt>{tr('Contexto','Context')}</dt><dd><a href={yearPath(nearYear, locale)}>{tr(`Europa en ${nearYear}`, `Europe in ${nearYear}`)}</a></dd></div>}
+    </dl>
     {data.matrimonio && <Marriage data={data} locale={locale} tr={tr}/>}
     <div className="event-page-body">
       <article className="public-long-bio event-page-text" aria-label={tr('Qué ocurrió', 'What happened')}>
@@ -147,7 +142,6 @@ const GROUPS = [
   ['treaties', 'Tratados y uniones', 'Treaties and unions', ['tratado', 'union', 'reparto']],
   ['crowns', 'Coronas y leyes', 'Crowns and laws', ['eleccion', 'sucesion', 'coronacion', 'ley', 'sancion', 'dieta']],
 ];
-const EXHIBITED = ['pavia-1525', 'lepanto-1571', 'granada-1492', 'lublin-1569', 'viena-1683'];
 const plain = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX'];
 const centuryOf = item => Math.floor((item.anio - 1) / 100) + 1;
@@ -156,25 +150,21 @@ const ordinal = n => `${n}${n % 10 === 1 && n !== 11 ? 'st' : n % 10 === 2 && n 
 function Exhibit({items, locale, tr}) {
   const [shown, setShown] = useState(0);
   const item = items[shown], go = step => setShown((shown + step + items.length) % items.length);
-  return <section className="event-room event-exhibit" aria-label={tr('Obras destacadas', 'Selected works')}>
-    <figure className="event-artwork" data-shape="wide">
-      <a href={item.path} tabIndex={-1} aria-hidden="true"><img key={item.id} src={item.imagen.full} alt="" width={item.imagen.width} height={item.imagen.height} fetchPriority="high" decoding="async"/></a>
-      <figcaption><strong>{item.imagen.title}</strong><small>{item.imagen.artist}</small></figcaption>
-    </figure>
-    <div className="event-page-head">
-      <div aria-live="polite">
-        <p className="event-page-kind">{eventKind(item.tipo, locale)} · {item.anio}</p>
+  return <MuseumCover item={item} locale={locale} tr={tr} index>
+    <div className="museum-copy">
+      <div aria-live="polite" aria-atomic="true">
+        <p className="museum-kind">{eventKind(item.tipo, locale)} · {formatEventDate(item.fecha, locale) || item.anio}</p>
         <h2>{item.nombre}</h2>
-        <p className="event-page-summary">{item.resumen}</p>
+        <p className="museum-summary">{item.resumen}</p>
       </div>
-      <p className="event-page-actions"><a className="event-page-map event-page-main" href={item.path}>{tr('Ver el acontecimiento', 'See the event')}<ArrowRight size={16} aria-hidden="true"/></a></p>
-      <div className="event-reel">
+      <div className="museum-actions"><a className="museum-primary" href={item.path}>{tr('Ver el acontecimiento', 'See the event')}<ArrowRight size={16} aria-hidden="true"/></a></div>
+      <div className="event-reel" role="group" aria-label={tr('Elegir obra', 'Choose artwork')}>
         <button type="button" onClick={() => go(-1)} aria-label={tr('Obra anterior', 'Previous work')}><ArrowLeft size={18}/></button>
         {items.map((other, index) => <button key={other.id} type="button" className="event-reel-work" aria-pressed={index === shown} aria-label={other.nombre} onClick={() => setShown(index)}><img src={other.imagen.src} alt="" width={other.imagen.width} height={other.imagen.height} decoding="async"/></button>)}
         <button type="button" onClick={() => go(1)} aria-label={tr('Obra siguiente', 'Next work')}><ArrowRight size={18}/></button>
       </div>
     </div>
-  </section>;
+  </MuseumCover>;
 }
 
 export function EventsIndexPage({data, locale = 'es'}) {
@@ -188,11 +178,10 @@ export function EventsIndexPage({data, locale = 'es'}) {
   const centuries = [...new Set(items.map(centuryOf))];
   const exhibited = EXHIBITED.map(id => data.items.find(item => item.id === id)).filter(item => item?.imagen);
   const home = en ? '/en' : '/es';
-  return <Page locale={locale} path={EVENT_INDEX[locale]}>
+  return <Page locale={locale} path={EVENT_INDEX[locale]} opening={exhibited.length ? <Exhibit items={exhibited} locale={locale} tr={tr}/> : null}>
     <Breadcrumbs locale={locale} items={[{label: tr('Inicio', 'Home'), href: home}, {label: tr('Acontecimientos', 'Events')}]}/>
-    <section className="event-index-head"><h1>{data.nombre}</h1>
+    <section id="event-list" className="event-index-head"><h1>{data.nombre}</h1>
       <p>{tr(`${data.items.length} acontecimientos con página propia. Cada uno cuenta qué ocurrió, quiénes intervinieron y en qué fuentes se apoya cada dato.`, `${data.items.length} events with a page of their own. Each explains what happened, who took part and the sources for each account.`)}</p></section>
-    {!!exhibited.length && <Exhibit items={exhibited} locale={locale} tr={tr}/>}
     <div className="event-index-tools">
       <label className="public-search"><Search size={16} aria-hidden="true"/><input value={query} onChange={event => setQuery(event.target.value)} placeholder={tr('Nombre, lugar o año', 'Name, place or year')} aria-label={tr('Buscar acontecimientos', 'Search events')}/></label>
       <div className="people-facet"><div role="group" aria-label={tr('Tipo de acontecimiento', 'Kind of event')}>
