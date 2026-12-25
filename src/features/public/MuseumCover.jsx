@@ -7,7 +7,7 @@ import './museum.css';
 // Keep the two sitters, the medals and works with very little image area inside a frame.
 const FRAMED = new Set(['valladolid-1469', 'karlowitz-1699', 'kalmar-1397', 'tordesillas-1494', 'augsburgo-1555', 'union-1707']);
 const FOCUS = {
-  'union-aragon-barcelona-1137':['50% 30%', '24% 40%'],
+  'union-aragon-barcelona-1137':['50% 30%', '67% 40%'],
   'legnano-1176':['50% 35%', '65% 45%'],
   'navas-de-tolosa-1212':['50% 58%', '53% 55%'],
   'muret-1213':['50% 33%', '56% 45%'],
