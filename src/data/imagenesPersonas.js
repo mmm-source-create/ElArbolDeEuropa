@@ -93,7 +93,7 @@ export const IMAGENES_PERSONAS = {
     encuadre: "50% 20%",
     alt: "Retrato de Carlos V",
     tipo: "Retrato contemporáneo",
-    obra: "Portrait of Charles V",
+    obra: "Retrato de Carlos V",
     autor: "Lambert Sustris (atribuido); antes atribuido a Tiziano",
     fecha: "c. 1548",
     institucion: "Alte Pinakothek, Múnich",

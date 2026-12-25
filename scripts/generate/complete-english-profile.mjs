@@ -46,7 +46,7 @@ export function completeEnglishProfile(source, translatedNames={}) {
     englishSourceTitles:Object.fromEntries(sourcesForPerson(source.id).map(s=>[s.titulo,englishSourceTitle(s.titulo)]).filter(([es,en])=>es!==en)),
     evidenceNames:Object.fromEntries(Object.entries(source.evidenceNames||{}).map(([id,name])=>{if(!knownNames[id])throw Error(`Missing evidence name ${id}: ${name}`);return[id,knownNames[id]];})),
   };
-  for(const field of ['padres','conyuges','hijos','relacionadosDinastia','contemporaneos'])result[field]=source[field].map(p=>{
+  for(const field of ['abuelos','padres','conyuges','otrasParejas','hijos','relacionadosDinastia','contemporaneos'])result[field]=(source[field]||[]).map(p=>{
     const name=knownNames[p.id];if(!name)throw Error(`Missing English name: ${p.id} (${p.nombre})`);
     const role=PROFILE_LABELS[p.titulo];if(p.titulo&&!role)throw Error(`Missing related role: ${p.titulo}`);
     return {...p,nombre:name,role,dynasty:p.dinastia?PROFILE_LABELS[p.dinastia]||null:null};

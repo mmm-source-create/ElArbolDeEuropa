@@ -1,6 +1,8 @@
 import {territoryCatalogMetadata} from './territory-catalog.mjs';
 import {storyCardExtras} from '../lib/story-card.mjs';
 import {HISTORIA_TERRITORIOS} from '../../src/content/territorios/index.js';
+import {reignTimeline} from '../../src/domain/government/reignTimeline.js';
+import {escudoDe, nombreEmblema} from '../../src/content/dinastias/escudos.js';
 import {conyugesDe, gobiernosDe, territoriosDe} from '../../src/domain/genealogy/personAccessors.js';
 import {ACCESOS_CORONAS} from '../../src/content/coronas/index.js';
 import {RELEVOS} from '../../src/content/sucesiones/index.js';
@@ -224,7 +226,7 @@ function catalogoAgrupado(valores, selector) {
 // 6.3.2: la ficha lleva resueltos su retrato, las miniaturas de las personas
 // enlazadas, sus afirmaciones y las etapas de sus coronas. Al hidratarla, el
 // navegador no carga la base de personas, las imágenes ni la evidencia.
-const PORTRAIT_SIZES = "(max-width: 680px) 280px, 320px";
+const PORTRAIT_SIZES = "(max-width: 680px) 280px, 420px";
 function miniatura(id) {
   const image = IMAGENES_PERSONAS[id];
   if (!image?.archivo) return null;
@@ -249,6 +251,24 @@ function enlacesBiografia(persona, extensa, corta) {
   return biographyLinks(persona, textos, BIO_LINK_INDEX, biographyRelatives(persona.id, BIO_RELATIVES)).map(({t, p}) => ({t, p}));
 }
 
+// 14.5.0 · Family of a profile's tree: the grandparents with the parent they belong to, and the people who
+// had children or a recorded relationship with this person outside marriage.
+function abuelosDe(padres) {
+  return padres.flatMap((padre) => [BY_ID[padre.id]?.padre, BY_ID[padre.id]?.madre].filter(Boolean)
+    .map(referenciaPersona).filter(Boolean).map((ref) => ({...ref, de: padre.id})));
+}
+function otroProgenitor(hijoId, id) {
+  const hijo = BY_ID[hijoId];
+  const otro = hijo?.padre === id ? hijo.madre : hijo?.padre;
+  return otro && BY_ID[otro] ? otro : null;
+}
+// A person without a portrait shows the arms of their house, with their own credit.
+function escudoFicha(persona) {
+  if (IMAGENES_PERSONAS[persona.id]?.archivo || !isNamedDynasty(persona.dinastia)) return null;
+  const imagen = escudoDe(persona.dinastia)?.imagen;
+  return imagen ? {...imagen, emblema: nombreEmblema(escudoDe(persona.dinastia)), emblemaEn: nombreEmblema(escudoDe(persona.dinastia), 'en')} : null;
+}
+
 async function generarPortadasPersona() {
   const personaDir = path.join(ROOT, "public", "personas-meta");
   await fs.rm(personaDir, { recursive: true, force: true });
@@ -259,7 +279,12 @@ async function generarPortadasPersona() {
     const conyugesIds = conyugesDe(persona);
     const padres = [persona.padre, persona.madre].filter(Boolean).map(referenciaPersona).filter(Boolean);
     const conyuges = listaConyuges(persona).map(referenciaPersona).filter(Boolean);
-    const hijos = (HIJOS_POR_ID[persona.id] || []).map(referenciaPersona).filter(Boolean);
+    const hijos = (HIJOS_POR_ID[persona.id] || []).map(referenciaPersona).filter(Boolean)
+      .map((hijo) => ({...hijo, con: otroProgenitor(hijo.id, persona.id)}));
+    const casados = new Set(conyuges.map((ref) => ref.id));
+    const otrasParejas = [...new Set([...listaAmantes(persona), ...hijos.map((hijo) => hijo.con)])]
+      .filter((id) => id && !casados.has(id)).map(referenciaPersona).filter(Boolean);
+    const escudo = escudoFicha(persona);
     const meta = {
       id: persona.id,
       slug: PERSONA_SLUG_POR_ID[persona.id],
@@ -289,12 +314,15 @@ async function generarPortadasPersona() {
       ...(biografiaExtensaPersona(persona) ? {biografiaExtensa: biografiaExtensaPersona(persona)} : {}),
       enlacesBio: enlacesBiografia(persona, biografiaExtensaPersona(persona), biografiaPublicaPersona(persona) || resumenCortoPersona(persona)),
       fuentes: sourcesForPerson(persona.id),
+      abuelos: abuelosDe(padres).map(conMiniatura),
       padres: padres.map(conMiniatura),
       conyuges: conyuges.map(conMiniatura),
+      otrasParejas: otrasParejas.map(conMiniatura),
       hijos: hijos.map(conMiniatura),
       relacionadosDinastia: relacionadosDinastia(persona).map(conMiniatura),
       contemporaneos: contemporaneos(persona).map(conMiniatura),
       retrato: retratoFicha(persona.id),
+      ...(escudo ? {escudo} : {}),
       historias: HISTORIAS_POR_PERSONA[persona.id] || [],
       // 6.2.0: the widest published portrait, for the Person structured data.
       ...(IMAGE_VARIANTS[IMAGENES_PERSONAS[persona.id]?.archivo]?.variants.at(-1)?.src ? {imagen: IMAGE_VARIANTS[IMAGENES_PERSONAS[persona.id].archivo].variants.at(-1).src} : {}),
@@ -302,6 +330,7 @@ async function generarPortadasPersona() {
     // Calculadas sobre la propia ficha, como antes las calculaba el navegador.
     meta.claims = personClaims(meta);
     meta.crownTimeline = crownTimelineData(meta, meta.accesosCoronas);
+    meta.lineaGobiernos = reignTimeline(meta);
     await fs.writeFile(path.join(personaDir, `${meta.slug}.json`), JSON.stringify(meta), "utf8");
   }));
 }

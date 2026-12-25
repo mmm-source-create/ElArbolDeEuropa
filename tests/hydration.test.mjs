@@ -78,6 +78,20 @@ test('la ficha personal conserva su HTML y permite cambiar de etapa de coronas',
   assert.equal(node.querySelector('.site-nav [aria-current="page"]').textContent,'Personas');
  });
 });
+test('en el árbol de la ficha, tocar a una persona abre su tarjeta sin salir de la página y Escape la cierra',async()=>{
+ const child={id:'H1',nombre:'Hija de prueba',slug:'hija-de-prueba',nac:1230,muer:1280,con:null,resumen:'Resumen de la hija.'};
+ const data={...structuredClone(person.data),hijos:[child]};
+ await hydrated({...person,data},async node=>{
+  const link=node.querySelector('#familia a[href="/es/persona/hija-de-prueba"]');
+  await act(async()=>link.click());
+  const card=node.querySelector('.kin-card');
+  assert.match(card.textContent,/Hija de prueba.*Resumen de la hija\..*Abrir su ficha.*Ver su familia/);
+  assert.equal(card.querySelector('.public-primary').getAttribute('href'),'/es/persona/hija-de-prueba');
+  await act(async()=>document.dispatchEvent(new window.KeyboardEvent('keydown',{key:'Escape'})));
+  assert.equal(node.querySelector('.kin-card'),null);
+  assert.equal(document.activeElement,link);
+ });
+});
 test('la dinastía conserva el primer render y activa paginación, búsqueda y nombres alternativos',async()=>{
  const page=structuredClone(dynasty);page.data.miembros[39].aliases=['Nombre alternativo único'];
  await hydrated(page,async node=>{
@@ -178,8 +192,9 @@ test('la ficha inglesa comparte el retrato, cabecera y relaciones de la español
   assert.equal(document.documentElement.lang,'en');
   assert.ok(node.querySelector('.public-person-hero .public-portrait img'));
   assert.match(node.querySelector('.public-person-hero-copy').textContent,/A translated short profile/);
-  assert.equal(node.querySelectorAll('.public-person-columns > .public-content-card').length,2);
-  assert.match(node.querySelector('.public-relation-row').textContent,/Parents.*A documented parent · ES/);
+  assert.ok(node.querySelector('#datos dl'));
+  assert.match(node.querySelector('#familia .kin-parents').textContent,/A documented parent · ES/);
+  assert.equal(node.querySelector('#familia .kin-parents a').getAttribute('href'),'/es/persona/persona-2');
   const original=node.querySelector('.public-original-content');assert.ok(original);assert.equal(original.open,false);assert.ok(original.querySelector('[lang="es"]'));
   assert.equal(new URL(node.querySelector('.public-person-actions .public-primary').href).searchParams.get('familia'),'ISAB1CAST');
  });
