@@ -34,6 +34,7 @@ const OTHER_LAYERS = [['delegado', 'Regencias y gobiernos delegados', 'Regencies
 
 function DynastyMap({ficha, year, en}) {
   const [large, setLarge] = useState(false);
+  const [attempt, retry] = useState(0);
   const [map, setMap] = useState(null);
   const [layers, setLayers] = useState({});
   const [near, setNear] = useState(false);
@@ -53,8 +54,8 @@ function DynastyMap({ficha, year, en}) {
     fetch(archivo, {signal: controller.signal}).then(r => r.ok ? r.json() : Promise.reject(new Error(String(r.status)))).then(setMap)
       .catch(error => { if (error.name !== 'AbortError') setMap({error: true}); });
     return () => controller.abort();
-  }, [archivo, near]);
-  if (map?.error) return <p className="public-muted">{en ? 'The map could not be loaded.' : 'No se ha podido cargar el mapa.'}</p>;
+  }, [archivo, near, attempt]);
+  if (map?.error) return <p className="public-muted">{en ? 'The map could not be loaded.' : 'No se ha podido cargar el mapa.'} <button type="button" className="hr-max" onClick={()=>{setMap(null);retry(n=>n+1);}}>{en?'Retry':'Reintentar'}</button></p>;
   const shapes = map?.cortes[year] || {}, shown = ficha.ramas.map((r, i) => ({...r, color: branchColor(i), d: shapes[r.id]})).filter(r => r.d);
   const names = shown.map(r => r.nombre).join(', '), others = OTHER_LAYERS.filter(([id]) => map?.otras[year]?.[id]);
   const drawing = map && <svg viewBox={map.cajas[year].join(' ')} role="img" aria-label={en ? `Lands of the house in ${year}: ${names}` : `Tierras de la casa en ${year}: ${names}`}>

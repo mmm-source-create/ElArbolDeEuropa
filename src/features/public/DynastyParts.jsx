@@ -65,7 +65,7 @@ export function Opening({d,house,href,relations,summary,history,en=false}) {
   add(shield?.imagen||gallery?.length,['#escudo',esEmblemaNoHeraldico(shield)?'Emblema':'Heráldica'],['#arms-of-the-house',esEmblemaNoHeraldico(shield)?'Emblem':'Heraldry']);
   add(f?.ramas?.length,['#ramas-casa','Ramas'],['#branches','Branches']);
   add(f?.matrimonios?.length,['#matrimonios','Matrimonios'],['#marriages','Marriages']);
-  add(f?.capitulos||history,['#historia','Historia'],['#history','History']);
+  add(f?.capitulos||history,['#historia',f?'Historia':'Historia de la casa'],['#history',f?'History':'History of the house']);
   add(relations,['#casas','Otras casas'],['#houses','Other houses']);
   add(true,['#miembros','Personas'],['#members','People']);
   add(d.fuentes.length,['#fuentes','Fuentes'],['#sources','Sources']);
@@ -93,7 +93,9 @@ function ArmsGallery({items,parts,en,house,note}) {
       <img src={artwork(a).archivo} alt="" loading="lazy"/>{a.titulo}</button>)}</div>
     <div className="hr-plate">
       <button type="button" ref={plate} className="hr-specimen" aria-haspopup="dialog" aria-label={en?'Enlarge and view credits':'Ampliar y ver créditos'} onClick={()=>setZoom(true)}>
-        <span>{img}{focus&&<img aria-hidden="true" src={image.archivo} alt="" style={{'--x':focus[0]*100+'%','--y':focus[1]*100+'%','--zoom':selected.lamina==='espana-1580'?2.45:1.75}}/>}</span><ZoomIn/>
+        <span style={focus?{'--x':focus[0]*100+'%','--y':focus[1]*100+'%','--zoom':selected.lamina==='espana-1580'?2.45:1.75}:undefined}>
+          {img}{focus&&<img aria-hidden="true" src={image.archivo} alt=""/>}
+        </span><ZoomIn/>
       </button>
       <div>{items.map((a,i)=><article key={a.titulo} hidden={i!==index}>
         <small>{a.periodo}</small><h3>{a.titulo}</h3>
