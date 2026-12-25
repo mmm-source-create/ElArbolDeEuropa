@@ -37,3 +37,36 @@
 
 .territory-succession .succession-lineage[data-relation="path"] li + li::before { content:"↕"; }
 
+
+/* 14.6.0 · The succession as a sequence of portraits, grouped by the house that governed. */
+.territory-succession-columns { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr)); gap:36px 48px; align-items:start; }
+.territory-succession-columns[data-single] { grid-template-columns:minmax(0,1fr); }
+.territory-succession-group { min-width:0; }
+.territory-succession-group > h3 { margin:0; font:600 var(--fs-display-sm)/1.15 var(--eade-display); }
+.territory-succession-group { display:grid; gap:22px 48px; }
+.succession-house { min-width:0; }
+.territory-succession-columns[data-single] .territory-succession-group { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.territory-succession-columns[data-single] :is(.succession-house:not([data-short]),.territory-succession-group > h3,.succession-more) { grid-column:1/-1; }
+.territory-succession-columns[data-single] .succession-house[data-short] .territory-succession-list { grid-template-columns:minmax(0,1fr); }
+.succession-house-head { display:flex; align-items:center; gap:12px; min-height:44px; padding-bottom:8px; border-bottom:1px solid var(--eade-border-strong); }
+.territory-page .succession-house-head p { display:flex; flex-wrap:wrap; align-items:baseline; gap:0 12px; margin:0; color:var(--eade-ink); font:600 22px/1.15 var(--eade-display); }
+.succession-house-head small { color:var(--eade-muted); font:500 var(--fs-sm)/1.4 var(--eade-sans); }
+.territory-page .succession-house-head a { color:var(--eade-ink); text-decoration:none; }
+.territory-page .succession-house-head a:hover { color:var(--eade-wine); text-decoration:underline; text-underline-offset:4px; }
+.territory-succession-list { display:grid; margin:0; padding:0; list-style:none; }
+.territory-succession-columns[data-single] .territory-succession-list { grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:48px; }
+.territory-succession-list > li { display:grid; grid-template-columns:56px minmax(0,1fr) auto; gap:4px 16px; align-items:start; padding:12px 0; border-bottom:1px solid var(--eade-border); }
+.territory-succession :is(li,.succession-house)[hidden] { display:none; }
+.succession-portrait { display:grid; place-items:center; width:56px; height:70px; overflow:hidden; border-radius:var(--r-sm); background:var(--eade-paper-soft); color:var(--eade-muted-soft); }
+.succession-portrait img { display:block; width:100%; height:100%; object-fit:cover; }
+.territory-succession-card { min-width:0; }
+.territory-succession-card h4 { margin:2px 0 0; font:600 20px/1.15 var(--eade-display); }
+.territory-page .territory-succession-card h4 a { color:var(--eade-ink); text-decoration:none; overflow-wrap:anywhere; }
+.territory-page .territory-succession-card h4 a:hover { color:var(--eade-wine); text-decoration:underline; text-underline-offset:3px; }
+.territory-succession-card p { margin:4px 0 0; font-size:var(--fs-md); line-height:1.5; }
+.territory-succession-condition { color:var(--eade-muted); }
+.territory-succession-condition::before { content:' · '; }
+.territory-succession-date { padding-top:4px; color:var(--eade-wine); font-size:var(--fs-md); font-weight:600; white-space:nowrap; }
+.succession-more { display:inline-flex; align-items:center; gap:8px; justify-self:start; }
+@media (max-width:860px) { .territory-succession-columns[data-single] :is(.territory-succession-list,.territory-succession-group) { grid-template-columns:minmax(0,1fr); } }
+@media (max-width:540px) { .territory-succession-list > li { grid-template-columns:56px minmax(0,1fr); } .territory-succession-date { grid-column:2; grid-row:1; padding:0; } .succession-portrait { grid-row:1/3; } }

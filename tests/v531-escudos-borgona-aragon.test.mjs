@@ -86,7 +86,7 @@ test('todas las casas usan un escudo liso de Commons con crédito discreto', () 
   assert.deepEqual(files.sort(), [...new Set(CREDITOS_ESCUDOS.map(c => c.archivo.replace('/escudos/', '')))].sort());
   // The credit moved from under each shield to the arms section of the house and the licences page.
   assert.doesNotMatch(read('src/features/public/PublicSite.jsx'), /<ArmsCredit/);
-  assert.match(read('src/features/public/PublicSite.jsx'), /\/es\/licencias#escudos/);
+  assert.match(read('src/features/public/catalog/DynastyCatalog.jsx'), /\/es\/licencias#escudos/);
   assert.match(read('src/features/public/DynastyParts.jsx'), /<ArmsCredit dinastia=\{house\} locale=\{locale\}\/>/);
   assert.equal(escudoDe('Wittelsbach').imagen.revision, '2024-01-29');
 });

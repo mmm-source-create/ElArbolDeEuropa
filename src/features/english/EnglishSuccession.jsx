@@ -4,6 +4,8 @@ import {uniqueSources} from '../../content/uniqueSources.js';
 import React, {useMemo, useState} from 'react';
 import {sucesionDe} from '../../domain/government/sucesion.js';
 import {coincideMandato} from '../../domain/government/successionHistory.js';
+import SuccessionHouses from '../atlas/SuccessionHouses.jsx';
+import {entityPath} from './englishEntityLinks.jsx';
 import '../atlas/succession.css';
 
 const Person = ({persona}) => <a href={persona.path}>{persona.nombre}{persona.path.startsWith('/es/') ? ' · ES' : ''}</a>;
@@ -67,20 +69,16 @@ export default function EnglishSuccession({territory: d}) {
     {d.naturaleza !== 'entidad' && <p className="territory-succession-note">Each territory in the group keeps its own succession.</p>}
     {!!d.sucesiones?.crisis?.length && <div className="succession-crises"><h3>Succession crises</h3>{d.sucesiones.crisis.map(c => <Crisis key={c.id} crisis={c}/>)}</div>}
     <p className="territory-succession-count" role="status">{rows.length ? `${rows.length} recorded ${rows.length === 1 ? 'term' : 'terms'}` : 'No governments are recorded for this selection.'}</p>
-    <div className="territory-succession-columns">{groups.map(t => <div className="territory-succession-group" key={t}>
-      {(groups.length > 1 || t !== d.key) && <h3>{rows.find(r => r.gobierno.territorio === t)?.gobierno.englishTerritory || t}</h3>}
-      <ol className="territory-succession-list">{rows.filter(r => r.gobierno.territorio === t).map(({persona: p, gobierno: g, key, solapados, contextoDesde}) => <li key={key}>
-        <div className="territory-succession-date">{g.desde === g.hasta ? g.desde : `${g.desde}–${g.hasta}`}</div>
-        <div className="territory-succession-card">
+    <div className="territory-succession-columns" data-single={groups.length === 1 || undefined}>{groups.map(t => <SuccessionHouses key={t} en rows={rows.filter(r => r.gobierno.territorio === t)} title={(groups.length > 1 || t !== d.key) && (rows.find(r => r.gobierno.territorio === t)?.gobierno.englishTerritory || t)} first={groups.length > 1 ? 6 : undefined} houseLink={(house, g) => ({nombre: g.englishDynasty || house, href: entityPath('dinastia', house)})}>
+      {({persona: p, gobierno: g, solapados, contextoDesde}) => <>
           <h4><Person persona={p}/></h4>
-          <p>{g.englishTitle}{g.englishDynasty && <span className="territory-succession-condition">{g.englishDynasty}</span>}{g.condicion !== 'efectivo' && <span className="territory-succession-condition">{g.englishCondition}</span>}</p>
+          <p>{g.englishTitle}{g.condicion !== 'efectivo' && <span className="territory-succession-condition">{g.englishCondition}</span>}</p>
           {contextoDesde > g.desde && <p className="territory-succession-meta">In this group from {contextoDesde}; the term began earlier.</p>}
           {g.englishNote && <p className="territory-succession-meta">{g.englishNote}</p>}
           {relevos.filter(r => r.sucesor.persona.id === p.id && coincideMandato(g, r.sucesor, r.territorio)).map(r => <Explained key={r.id} relevo={r}/>)}
           {relevos.filter(r => r.predecesor.persona.id === p.id && coincideMandato(g, r.predecesor, r.territorio)).map(r => <p key={r.id} className="territory-succession-meta">Explained succession: <Person persona={r.sucesor.persona}/> ({r.sucesor.desde}).</p>)}
           {solapados.length > 0 && <p className="territory-succession-overlap">Overlaps in date with {Array.from(new Set(solapados)).join(', ')}.</p>}
-        </div>
-      </li>)}</ol>
-    </div>)}</div>
+      </>}
+    </SuccessionHouses>)}</div>
   </section>;
 }

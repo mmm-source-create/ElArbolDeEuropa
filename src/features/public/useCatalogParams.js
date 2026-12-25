@@ -32,5 +32,5 @@ export default function useCatalogParams(schema) {
     if(next!==search)try{window.history.replaceState(window.history.state,'',pathname+next+hash);}catch{/* Keep the previous address. */}
   },[schema,values,ready]);
   const update=useCallback(changes=>setValues(current=>({...current,...changes})),[]);
-  return [values,update,initial];
+  return [values,update,initial,ready];
 }

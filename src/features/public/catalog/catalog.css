@@ -1,0 +1,136 @@
+/* 14.6.0 · The indexes of people, dynasties and territories: a short title, two rows of controls and the
+   results on the first screen, as a gallery or as a list. */
+.catalog-title { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 24px; margin:0 0 20px; }
+.public-site .public-main .catalog-title h1 { margin:0; color:var(--eade-ink); font:600 clamp(38px,4.4vw,54px)/1 var(--eade-display); }
+.catalog-title p { flex:1 1 320px; margin:0; color:var(--eade-muted); font:400 var(--fs-lg)/1.5 var(--eade-sans); }
+
+.catalog-tools { margin:0 0 24px; font-family:var(--eade-sans); }
+.catalog-bar { display:grid; grid-template-columns:minmax(0,1fr) auto auto; gap:12px; align-items:center; }
+:root:root:root .public-site .catalog-bar .public-search { max-width:none; height:48px; margin:0; grid-template-columns:auto minmax(0,1fr); }
+.catalog-bar .public-search input { color:var(--eade-ink); }
+.catalog-bar .public-search input::placeholder { color:var(--eade-muted); opacity:1; }
+.catalog-tools :is(button,select,input) { font-family:var(--eade-sans); }
+.catalog-tools :is(button,select):not(:disabled) { cursor:pointer; }
+.catalog-tools :is(button,select,.catalog-filters input,a):focus-visible { outline:2px solid var(--eade-wine); outline-offset:2px; }
+.catalog-tools select { appearance:none; background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(-45deg,transparent 50%,currentColor 50%); background-position:right 17px center,right 12px center; background-size:5px 5px; background-repeat:no-repeat; }
+.catalog-tools option { background:var(--eade-paper-bright); color:var(--eade-ink); }
+
+.catalog-order { display:flex; align-items:center; gap:10px; color:var(--eade-muted); font-size:var(--fs-sm); white-space:nowrap; }
+.catalog-order select { height:48px; padding:0 32px 0 14px; border:1px solid var(--eade-border-strong); border-radius:var(--r-sm); background-color:var(--eade-paper-bright); color:var(--eade-ink); font-size:var(--fs-md); font-weight:600; }
+.catalog-view { display:flex; height:48px; box-sizing:border-box; padding:3px; gap:2px; border:1px solid var(--eade-border-strong); border-radius:var(--r-sm); background:var(--eade-paper-soft); }
+.catalog-view button { display:inline-flex; align-items:center; gap:7px; padding:0 13px; border:0; border-radius:4px; background:transparent; color:var(--eade-muted); font-size:var(--fs-sm); font-weight:600; transition:background .18s,color .18s; }
+.catalog-view button:hover { color:var(--eade-wine); }
+.catalog-view button[aria-pressed="true"] { background:var(--eade-paper-bright); color:var(--eade-wine); box-shadow:0 1px 4px #0000001f; }
+.catalog-filters-toggle { display:none; }
+
+.catalog-filters { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+.catalog-filters :is(select,input) { box-sizing:border-box; min-width:0; max-width:230px; height:36px; padding:0 30px 0 14px; border:1px solid var(--eade-border-strong); border-radius:999px; background-color:transparent; color:var(--eade-ink); font-size:var(--fs-sm); font-weight:600; field-sizing:content; text-overflow:ellipsis; transition:border-color .18s,background-color .18s; }
+.catalog-filters input { width:92px; padding-right:10px; appearance:textfield; }
+.catalog-filters input::placeholder { color:var(--eade-ink); opacity:1; }
+.catalog-filters :is(select,input):hover { border-color:var(--eade-wine); }
+.catalog-filters [data-active] { border-color:var(--eade-wine); background-color:color-mix(in srgb,var(--eade-wine) 12%,var(--eade-paper-bright)); color:var(--eade-wine); }
+
+.catalog-status { display:flex; flex-wrap:wrap; align-items:center; gap:8px 14px; min-height:32px; margin-top:14px; color:var(--eade-muted); font-size:var(--fs-md); }
+.catalog-status > p { margin:0; font-variant-numeric:tabular-nums; }
+.catalog-chips { display:flex; flex-wrap:wrap; gap:6px; margin:0; padding:0; list-style:none; }
+.catalog-chips button { display:inline-flex; align-items:center; gap:6px; max-width:280px; min-height:32px; padding:0 10px 0 12px; border:0; border-radius:999px; background:color-mix(in srgb,var(--eade-wine) 12%,var(--eade-paper-bright)); color:var(--eade-wine); font-size:var(--fs-sm); font-weight:600; overflow-wrap:anywhere; text-align:left; transition:background .18s; }
+.catalog-chips button:hover { background:color-mix(in srgb,var(--eade-wine) 22%,var(--eade-paper-bright)); }
+.catalog-chips svg { flex:none; }
+.catalog-clear,.catalog-chips .catalog-clear { padding:0 4px; border:0; background:none; color:var(--eade-wine); font:600 var(--fs-sm)/1.2 var(--eade-sans); text-decoration:underline; text-underline-offset:3px; cursor:pointer; }
+.catalog-chips .catalog-clear:hover { background:none; }
+.public-site .catalog-az { margin-left:auto; color:var(--eade-wine); font-size:var(--fs-sm); text-underline-offset:4px; }
+
+/* People, gallery: the portrait is the card. */
+.catalog-people { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:30px 20px; }
+.public-site .catalog-person { display:flex; flex-direction:column; min-width:0; color:var(--eade-ink); text-decoration:none; }
+.catalog-portrait { display:grid; place-items:center; overflow:hidden; background:var(--eade-paper-soft); color:var(--eade-muted-soft); }
+.catalog-portrait > img:not(.dynasty-arms) { display:block; width:100%; height:100%; object-fit:cover; }
+.catalog-person .catalog-portrait { aspect-ratio:4/5; margin-bottom:12px; border-radius:var(--r-sm); }
+.catalog-person .catalog-portrait.is-empty { box-shadow:inset 0 0 0 1px var(--eade-border); }
+.catalog-person .catalog-portrait > img:not(.dynasty-arms) { transition:transform .5s cubic-bezier(.22,1,.36,1); }
+.catalog-person:hover .catalog-portrait > img:not(.dynasty-arms) { transform:scale(1.03); }
+.catalog-person .catalog-name { font:600 21px/1.12 var(--eade-display); overflow-wrap:anywhere; }
+.catalog-person .catalog-name strong { font-weight:inherit; }
+.catalog-person:hover strong,.catalog-row:hover strong { color:var(--eade-wine); }
+.catalog-person .catalog-role { display:-webkit-box; overflow:hidden; -webkit-box-orient:vertical; -webkit-line-clamp:2; line-clamp:2; margin-top:5px; color:var(--eade-muted); font-size:var(--fs-sm); line-height:1.4; }
+.catalog-person .catalog-dates { margin-top:2px; color:var(--eade-muted); font-size:var(--fs-sm); }
+.catalog-name small { color:var(--eade-muted); font:500 var(--fs-2xs)/1 var(--eade-sans); }
+
+/* Dynasties, gallery: the arms are the card. */
+.catalog-houses { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; }
+.catalog-house { position:relative; display:flex; flex-direction:column; align-items:center; min-width:0; padding:26px 18px 20px; border:1px solid var(--eade-border); border-radius:var(--r-md); background:var(--eade-paper-bright); text-align:center; transition:border-color .18s,box-shadow .18s; }
+.catalog-emblem { display:grid; place-items:center; }
+.catalog-emblem .dynasty-arms { object-fit:contain; }
+.catalog-house .catalog-emblem { height:88px; margin-bottom:14px; }
+.catalog-emblem.is-portrait > img { display:block; width:80px; height:80px; border-radius:50%; object-fit:cover; }
+.catalog-emblem.is-empty { color:var(--eade-muted-soft); }
+.catalog-house h2 { margin:0; font:600 var(--fs-display-sm)/1.05 var(--eade-display); overflow-wrap:anywhere; }
+.public-site .catalog-house h2 a { color:var(--eade-ink); text-decoration:none; }
+.catalog-house h2 a::after { content:''; position:absolute; inset:0; border-radius:inherit; }
+.catalog-house h2 a:focus-visible,.territory-catalog-card h3 a:focus-visible { outline:0; }
+.catalog-house:has(h2 a:focus-visible) { outline:2px solid var(--eade-wine); outline-offset:3px; }
+.catalog-house:hover { border-color:var(--eade-wine); box-shadow:0 4px 14px color-mix(in srgb,var(--eade-ink) 9%,transparent); }
+.public-site .catalog-house:hover h2 a { color:var(--eade-wine); }
+.catalog-meta { margin:6px 0 0; color:var(--eade-muted); font:500 var(--fs-sm)/1.4 var(--eade-sans); }
+.catalog-summary { display:-webkit-box; margin:12px 0 0; overflow:hidden; color:var(--eade-ink); font:400 var(--fs-md)/1.5 var(--eade-sans); -webkit-box-orient:vertical; -webkit-line-clamp:3; line-clamp:3; }
+.catalog-members { position:relative; z-index:1; margin:auto 0 0; padding-top:14px; color:var(--eade-muted); font:400 var(--fs-sm)/1.5 var(--eade-sans); }
+.public-site .catalog-members a { color:var(--eade-wine); text-underline-offset:3px; }
+
+/* List: one line per record, with the same columns in the three indexes. */
+.catalog-rows { border-top:1px solid var(--eade-border); font-family:var(--eade-sans); }
+.public-site .catalog-row { display:grid; grid-template-columns:48px minmax(0,1.5fr) minmax(0,1.4fr) minmax(0,1fr) 118px; gap:0 18px; align-items:center; min-height:64px; padding:7px 10px 7px 4px; box-sizing:border-box; border-bottom:1px solid var(--eade-border); color:var(--eade-ink); font-size:var(--fs-md); line-height:1.35; text-decoration:none; transition:background .15s; }
+.catalog-row:hover { background:var(--eade-paper-bright); }
+.catalog-row .catalog-portrait { width:48px; height:48px; border-radius:50%; }
+.catalog-row .catalog-emblem { width:48px; height:48px; }
+.catalog-row .catalog-emblem .dynasty-arms { max-height:44px; }
+.catalog-row .catalog-emblem.is-portrait > img { width:44px; height:44px; }
+.catalog-row .catalog-name { min-width:0; overflow-wrap:anywhere; }
+.catalog-row .catalog-name strong { font:600 20px/1.15 var(--eade-display); }
+.catalog-row .catalog-name em { margin-left:8px; color:var(--eade-muted); font-size:var(--fs-sm); }
+.catalog-row :is(.catalog-role,.catalog-place,.catalog-dates) { min-width:0; color:var(--eade-muted); overflow-wrap:anywhere; }
+.catalog-row .catalog-dates { text-align:right; }
+
+@media (max-width:1100px) { .catalog-people { grid-template-columns:repeat(5,minmax(0,1fr)); } .catalog-houses { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media (max-width:860px) {
+  .catalog-bar { grid-template-columns:minmax(0,1fr) auto; }
+  .catalog-bar .public-search { grid-column:1/-1; }
+  .catalog-order > span { display:none; }
+  .catalog-order select { width:100%; }
+  .catalog-people { grid-template-columns:repeat(4,minmax(0,1fr)); }
+  .catalog-houses { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .public-site .catalog-row { grid-template-columns:48px minmax(0,1fr) auto; padding-block:9px; }
+  .catalog-row > :first-child { grid-row:1/3; }
+  .catalog-row .catalog-role { grid-column:2/-1; font-size:var(--fs-sm); }
+  .catalog-row .catalog-place { display:none; }
+  .catalog-row .catalog-dates { grid-column:3; grid-row:1; font-size:var(--fs-sm); }
+}
+@media (max-width:600px) {
+  .catalog-title { margin-bottom:14px; }
+  .catalog-title p { font-size:var(--fs-md); }
+  .catalog-tools { margin-bottom:18px; }
+  /* On a phone the filters wait behind one button, so the results stay in view. */
+  .catalog-bar { grid-template-columns:auto minmax(0,1fr) auto; gap:8px; }
+  .catalog-filters-toggle { display:inline-flex; align-items:center; gap:7px; height:44px; padding:0 13px; border:1px solid var(--eade-border-strong); border-radius:var(--r-sm); background:var(--eade-paper-bright); color:var(--eade-ink); font-size:var(--fs-md); font-weight:600; }
+  .catalog-filters-toggle[aria-expanded="true"] { border-color:var(--eade-wine); color:var(--eade-wine); }
+  .catalog-filters-toggle b { display:grid; place-items:center; min-width:20px; height:20px; border-radius:999px; background:var(--eade-wine-fill); color:#fff8ef; font-size:12px; }
+  .catalog-order,.catalog-order select { min-width:0; height:44px; text-overflow:ellipsis; }
+  .catalog-view { height:44px; }
+  .catalog-view button { width:42px; padding:0; justify-content:center; }
+  .catalog-view button span { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+  .catalog-filters { display:none; }
+  .catalog-filters[data-open] { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .catalog-filters :is(select,input) { width:100%; max-width:none; height:44px; font-size:var(--fs-md); }
+  .catalog-chips button { min-height:40px; }
+  .catalog-status { min-height:0; margin-top:10px; }
+  .catalog-people { grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px 14px; }
+  .catalog-person .catalog-name { font-size:20px; }
+}
+@media (max-width:480px) {
+  /* Two cards per row: the summary waits in the record. */
+  .catalog-houses { gap:12px; }
+  .catalog-house { padding:20px 12px 16px; }
+  .catalog-house h2 { font-size:22px; }
+  .catalog-house :is(.catalog-summary,.catalog-members) { display:none; }
+}
+@media (max-width:360px) { .catalog-filters-toggle svg { display:none; } .catalog-view button { width:36px; } }
+@media (prefers-reduced-motion:reduce) { .catalog-person .catalog-portrait > img:not(.dynasty-arms) { transition:none; } .catalog-person:hover .catalog-portrait > img:not(.dynasty-arms) { transform:none; } }

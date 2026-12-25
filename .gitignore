@@ -12,6 +12,7 @@ audit-map-continuity-report.json
 audit-map-spatial-report.json
 # Estos archivos se producen con npm run prebuild.
 src/generated/
+public/mapas/evolucion/
 public/personas-meta/
 public/territorios-meta/
 public/dinastias-meta/

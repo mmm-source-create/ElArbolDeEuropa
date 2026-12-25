@@ -86,11 +86,12 @@ test('both editions retain the same identities, filters and native HTML director
     assert.equal(doc.querySelectorAll('h1').length,1);
     assert.equal(doc.querySelectorAll('#territory-directory li a').length,Object.keys(TERRITORIOS).length); // 9.0.0: compared with the data, not a fixed number that every batch has to raise.
     assert.equal(new Set([...doc.querySelectorAll('#territory-directory li a')].map(a=>a.getAttribute('href'))).size,Object.keys(TERRITORIOS).length);
-    // 6.3.5: region and entity kind are chips; only the type stays a select, inside «More filters».
-    assert.equal(doc.querySelectorAll('select').length,1);
-    assert.ok(doc.querySelector('.territory-catalog-more select'));
+    // 14.6.0: the order and six filters are native selects, with the year beside them.
+    assert.equal(doc.querySelectorAll('.catalog-order select').length,1);
+    assert.equal(doc.querySelectorAll('.catalog-filters select').length,6);
+    assert.equal(doc.querySelectorAll('.catalog-filters input[type="number"]').length,1);
     assert.equal(doc.querySelectorAll('.territory-catalog-region').length,10);
-    if(locale==='en')assert.doesNotMatch(doc.querySelector('.territory-catalog-controls').textContent,/Naturaleza|Península|Con gobierno|Quitar filtros/);
+    if(locale==='en')assert.doesNotMatch(doc.querySelector('.catalog-tools').textContent,/Naturaleza|Península|Con gobierno|Quitar filtros/);
   }
 });
 
@@ -133,13 +134,12 @@ test('a failed extended list remains recoverable and filters use the loaded full
     assert.equal(document.querySelectorAll('#territory-directory li a').length,2);
     await act(async()=>document.querySelector('.territory-catalog-load button').click());
     assert.equal(document.querySelector('.territory-catalog-load'),null);assert.equal(calls,2);
-    // 6.3.5: type is the folded filter's only select; clearing is the facets' link.
-    const select=document.querySelector('.territory-catalog-select');
+    const select=document.querySelector('.catalog-filters select[aria-label="Tipo"]');
     await act(async()=>{select.value='condado';select.dispatchEvent(new dom.window.Event('change',{bubbles:true}));});
-    assert.equal(document.querySelector('.territory-catalog-results-head p').textContent,'1 territorio');
+    assert.equal(document.querySelector('.catalog-status p').textContent,'1 territorio');
     assert.equal(document.querySelector('.territory-catalog-card h3').textContent,'Condado de Borgoña');
-    await act(async()=>document.querySelector('.people-facets-clear').click());
-    assert.equal(document.querySelector('.territory-catalog-results-head p').textContent,'2 territorios');
+    await act(async()=>document.querySelector('.catalog-chips button').click());
+    assert.equal(document.querySelector('.catalog-status p').textContent,'2 territorios');
   }finally{
     await act(async()=>app.unmount());dom.window.close();
     for(const [key,descriptor] of Object.entries(originals)){if(descriptor)Object.defineProperty(globalThis,key,descriptor);else delete globalThis[key];}
