@@ -1,7 +1,6 @@
-// V12 · The parts of a territory page that both languages share: location map,
-// key facts, history in three parts and people with their portraits.
+// V12 · The parts of a territory page that both languages share: key facts,
+// history in three parts and people with their portraits.
 import {useState} from 'react';
-import {ArrowRight, MapPinned} from 'lucide-react';
 import LinkedText from './LinkedText.jsx';
 import {PersonaMiniCard, SectionHeading} from './publicShared.jsx';
 import {TIPOS_GOBIERNO} from '../../content/territorios/instituciones/tipos.js';
@@ -16,20 +15,6 @@ const HISTORY_TITLES = {
 };
 // Texts of the page in reading order: the generators compute the links with the same list.
 export const territoryTexts = data => [data?.resumen || '', ...HISTORY_PARTS.map(part => data?.historia?.[part] || ''), ...(data?.evolucion || []).map(item => item.texto), ...(data?.instituciones || []).map(item => item.texto)];
-
-export function SituationMap({situacion, nombre, en = false}) {
-  if (!situacion) return null;
-  const {anio, caja, d} = situacion;
-  // The highlight keeps the same weight whatever the zoom of the frame.
-  const stroke = caja[2] / 260;
-  return <figure className="territory-map">
-    <svg viewBox={caja.join(' ')} role="img" aria-label={en ? `Location of ${nombre} around ${anio}` : `Situación de ${nombre} hacia ${anio}`}>
-      <use href="/mapas/europa-silueta.svg#tierra" className="territory-map-land"/>
-      <path d={d} className="territory-map-area" fillRule="evenodd" strokeWidth={stroke}/>
-    </svg>
-    <figcaption>{en ? 'Extent around' : 'Extensión hacia'} {anio}{(en ? situacion.note : situacion.nota) && `, ${en ? situacion.note : situacion.nota}`} · <a href={`/${en ? 'en' : 'es'}?atlas=1&escena=europa&anio=${anio}`}>{en ? 'See the map of that year' : 'Ver el mapa de ese año'} <ArrowRight size={12} aria-hidden="true"/></a></figcaption>
-  </figure>;
-}
 
 const years = ({desde, hasta}, en) => desde == null ? (hasta == null ? '' : `${en ? 'until' : 'hasta'} ${hasta}`)
   : hasta == null ? `${en ? 'from' : 'desde'} ${desde}` : desde === hasta ? `${desde}` : `${desde}–${hasta}`;
@@ -101,4 +86,3 @@ export function TerritoryNav({items, en = false}) {
   if (shown.length < 3) return null;
   return <nav className="territory-nav" aria-label={en ? 'Territory sections' : 'Secciones del territorio'}>{shown.map(([href, label]) => <a key={href} href={href}>{label}</a>)}</nav>;
 }
-export const TerritoryIcon = () => <div className="public-page-icon"><MapPinned size={22}/></div>;

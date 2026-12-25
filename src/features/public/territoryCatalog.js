@@ -99,6 +99,16 @@ export function territoryMatchOrder(items,query) {
   return items.map(item=>[rank(item),item]).sort((a,b)=>a[0]-b[0]).map(([,item])=>item);
 }
 
+export const TERRITORY_ORDERS=['regions','rulers','people','oldest','alphabetical'];
+export function orderTerritories(items,order,query='',locale='es',region=null) {
+  const names=territoryOrder(items,locale),start=item=>item.intervalos?.[0]?.[0]??Infinity;
+  const list=order==='regions'?territoryFeaturedOrder(items,locale,region)
+    :order==='rulers'?names.sort((a,b)=>(b.gobernantes||0)-(a.gobernantes||0))
+    :order==='people'?names.sort((a,b)=>b.total-a.total)
+    :order==='oldest'?names.sort((a,b)=>start(a)===start(b)?0:start(a)-start(b)):names;
+  return order==='regions'?territoryMatchOrder(list,query):list;
+}
+
 // Balanced regional previews, rather than the 120 territories with most people.
 export function territoryPreview(items,limit=120,locale='es') {
   const ordered=territoryFeaturedOrder(items,locale), selected=new Map();
