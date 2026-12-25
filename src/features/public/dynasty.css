@@ -46,6 +46,7 @@ html[data-eade-theme="dark"] .public-site .dynasty-reigns .dynasty-reign-row { b
 /* 14.8 · A house and its collections. The shield is always the original artwork. */
 .dynasty-page { --hr-top:66px; --hr-gap:clamp(34px,4vw,64px); overflow-wrap:anywhere; }
 .dynasty-page :is([id],.hr-branch,.hr-chapters>div) { scroll-margin-top:calc(var(--hr-top) - 22px); }
+.dynasty-page .public-entity-card strong>small { white-space:nowrap; overflow-wrap:normal; word-break:normal; }
 .dynasty-page [hidden] { display:none!important; }
 :where(.dynasty-page :is(.dynasty-hero,.hr-block,.hr-viewer) button:not([class^=house-])) {
   font:inherit; background:none; color:inherit; border:0; cursor:pointer; padding:0;
@@ -162,7 +163,6 @@ html[data-eade-theme="dark"] .hr-actions a:first-child { background:#ffbda9; col
   .hr-members { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .hr-branch li { gap:6px; }
   .hr-branch li .hr-portrait { width:34px; }
-  .hr-pieces button { font-size:12px; padding:8px; }
   .hr-weddings button { font-size:12px; }
   .hr-weddings b { font-size:23px; }
 }
