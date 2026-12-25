@@ -26,6 +26,8 @@ for (let i = 0; i < cells.length; i++) {
 // Pixels of each cell, so that a territory only visits its own.
 const pixelsOf = Array.from({length: cellNumber.size + 1}, () => []);
 for (let i = 0; i < cells.length; i++) if (cells[i]) pixelsOf[cells[i]].push(i);
+// Area of a set of cells on the map, in pixels.
+export const areaOf = ids => [...ids].reduce((sum, id) => sum + (pixelsOf[cellNumber.get(id)]?.length || 0), 0);
 // Mask of a set of cells, cut to its bounding box.
 export function cutOut(ids) {
   let x0 = WIDTH, y0 = HEIGHT, x1 = -1, y1 = -1;

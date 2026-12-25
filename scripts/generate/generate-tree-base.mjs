@@ -209,6 +209,21 @@ function catalogoPersonas() {
     .sort((a, b) => a.nombre.localeCompare(b.nombre, "es", { sensitivity: "base" }));
 }
 
+// 14.6.0 · When and where a house appears in the Atlas, for the filters and orders of its index: the years of
+// its recorded people, their centuries, and the regions of at least a quarter of those with a territory.
+function epocaCasa(nombre) {
+  const miembros = PERSONAS.filter((p) => p.dinastia === nombre);
+  const anios = miembros.flatMap((p) => [p.nac, p.muer]).filter(Number.isFinite);
+  const regiones = new Map();
+  for (const p of miembros) { const region = personRegion(territoriosDe(p)); if (region && region !== "Otros") regiones.set(region, (regiones.get(region) || 0) + 1); }
+  const conRegion = [...regiones.values()].reduce((a, b) => a + b, 0);
+  return {
+    ...(anios.length ? {desde: Math.min(...anios), hasta: Math.max(...anios)} : {}),
+    siglos: [...new Set(miembros.map(sigloPersona).filter(Boolean))].sort((a, b) => a - b),
+    regiones: [...regiones].filter(([, n]) => n * 4 >= conRegion).sort((a, b) => b[1] - a[1]).map(([region]) => region),
+  };
+}
+
 function catalogoAgrupado(valores, selector) {
   return [...new Set(valores.filter(Boolean))]
     .map((nombre) => {
@@ -342,7 +357,7 @@ async function generarCatalogosPublicos() {
 
   const personas = catalogoPersonas();
   const dynastyOrder = dynastyOrderCounts(PERSONAS);
-  const dinastias = catalogoAgrupado(PERSONAS.map((p) => p.dinastia).filter(isNamedDynasty), (p, nombre) => p.dinastia === nombre).map(d=>({...d,aliases:dynastyAliasesFor(d.nombre),editorial:Boolean(HISTORIA_DINASTIAS[d.nombre]),resumen:HISTORIA_DINASTIAS[d.nombre]?.resumen||""}))
+  const dinastias = catalogoAgrupado(PERSONAS.map((p) => p.dinastia).filter(isNamedDynasty), (p, nombre) => p.dinastia === nombre).map(d=>({...d,aliases:dynastyAliasesFor(d.nombre),editorial:Boolean(HISTORIA_DINASTIAS[d.nombre]),resumen:HISTORIA_DINASTIAS[d.nombre]?.resumen||"",...epocaCasa(d.nombre)}))
     .sort((a,b)=>(dynastyOrder.get(b.nombre)||0)-(dynastyOrder.get(a.nombre)||0)||a.nombre.localeCompare(b.nombre,'es'));
   const territoriosValores = Object.keys(TERRITORIOS);
   const territorios = catalogoAgrupado(territoriosValores, (p, nombre) => territoriosDe(p).some(t => [nombre, ...componentesDe(nombre)].includes(t))).map(item=>{

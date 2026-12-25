@@ -17,6 +17,7 @@ const slugs = new Map();
 for(const p of PERSONAS) {const s=slugBasePersona(p);slugs.set(s,(slugs.get(s)||0)+1);}
 // V12: cells of the largest extent of each territory, from generate-situacion.mjs.
 const situaciones=JSON.parse(await fs.readFile('src/generated/territorySituation.json','utf8'));
+const evoluciones=JSON.parse(await fs.readFile('src/generated/territoryEvolution.json','utf8'));
 const ref=p=>({id:p.id,nombre:p.nombre,slug:slugBasePersona(p)+(slugs.get(slugBasePersona(p))>1?'-'+slugPublico(p.id):''),dinastia:p.dinastia,resumen:resumenCortoPersona(p)});
 const sucesiones=prepararSucesiones(PERSONAS,RELEVOS,CRISIS,ref,SOURCES);
 const uniones=prepararUniones(UNIONES_CORONAS,id=>{const p=PERSONAS.find(p=>p.id===id);return p?ref(p):null;},SOURCES);
@@ -41,7 +42,7 @@ for(const [nombre,entidad] of Object.entries(TERRITORIOS)) {
  const enlazar=t=>({nombre:t.territorio,slug:slugPublico(t.territorio),desde:t.desde,hasta:t.hasta,nota:t.nota});
  const instituciones=quienGobernaba(nombre).map(({who,text,...etapa})=>etapa),parte=parteDe(nombre).map(enlazar),partes=incluye(nombre).map(enlazar);
  const tramos=[...instituciones.filter(e=>e.desde),...parte],sinPersona=gobiernoSinPersona(nombre,tramos.length?Math.min(...tramos.map(t=>t.desde)):0,tramos.length?Math.max(...tramos.map(t=>t.hasta)):0);
- const meta={...(instituciones.length?{instituciones}:{}),...(parte.length?{parteDe:parte}:{}),...(partes.length?{incluye:partes}:{}),...(sinPersona?{sinPersona}:{}),uniones:uniones.filter(u=>u.territorios.some(t=>nombres.includes(t))),sucesiones:{relevos:sucesiones.relevos.filter(r=>nombres.includes(r.territorio)),crisis:sucesiones.crisis.filter(c=>c.territorios.some(t=>nombres.includes(t)))},nombre,slug:slugPublico(nombre),...entidad,...historia,...(etapas.length?{etapas}:{}),...(situaciones[nombre]?{situacion:situaciones[nombre]}:{}),editorial:Boolean(historia.resumen),fuentes:FUENTES_TERRITORIOS[nombre]||[],gobiernos,dinastias,relacionados,
+ const meta={...(instituciones.length?{instituciones}:{}),...(parte.length?{parteDe:parte}:{}),...(partes.length?{incluye:partes}:{}),...(sinPersona?{sinPersona}:{}),uniones:uniones.filter(u=>u.territorios.some(t=>nombres.includes(t))),sucesiones:{relevos:sucesiones.relevos.filter(r=>nombres.includes(r.territorio)),crisis:sucesiones.crisis.filter(c=>c.territorios.some(t=>nombres.includes(t)))},nombre,slug:slugPublico(nombre),...entidad,...historia,...(etapas.length?{etapas}:{}),...(situaciones[nombre]?{situacion:situaciones[nombre]}:{}),...(evoluciones[nombre]?{mapas:evoluciones[nombre]}:{}),editorial:Boolean(historia.resumen),fuentes:FUENTES_TERRITORIOS[nombre]||[],gobiernos,dinastias,relacionados,
  personas:relacionadas.map(p=>({...ref(p),titulo:p.titulo,nac:p.nac,muer:p.muer})),
  eventos:EVENTOS_HISTORICOS.filter(vinculado).sort((a,b)=>fecha(a)-fecha(b)),
  historias:HISTORIAS.filter(h=>h.disponible&&(h.pasos||[]).some(p=>(p.personas||[]).some(id=>ids.has(id)))).map(h=>({titulo:h.titulo,slug:slugPublico(h.titulo)}))};

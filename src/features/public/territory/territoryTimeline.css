@@ -1,0 +1,78 @@
+/* 14.6.0 · Evolution of a territory: large map, houses in government, years and who ruled. */
+.territory-page > section.territory-stage { margin:0 0 30px; padding:0; border:0; }
+.territory-page .territory-stage .territory-hero { max-width:none; margin:0; padding:12px 0 22px; border:0; text-align:left; }
+.territory-page .territory-stage .territory-hero.has-map { grid-template-columns:minmax(0,5fr) minmax(0,8fr); gap:clamp(24px,3.4vw,48px); align-items:center; }
+.territory-page .territory-stage .territory-hero h1 { margin-block:6px 12px; }
+.territory-page .territory-stage .territory-actions { justify-content:flex-start; gap:10px; }
+.territory-stage .territory-map { max-width:none; }
+.territory-stage .territory-map > svg { aspect-ratio:16/11; max-height:min(560px,64vh); border:0; border-radius:var(--r-md); }
+.territory-stage .territory-map-area[data-waiting] { opacity:.35; }
+.territory-map-reference { fill:none; stroke:var(--eade-ink); stroke-width:1.2px; stroke-dasharray:1 4; stroke-linecap:round; vector-effect:non-scaling-stroke; opacity:.7; }
+.territory-stage .territory-map figcaption { display:flex; flex-wrap:wrap; gap:2px 16px; min-height:1.5em; font-family:var(--eade-sans); }
+.territory-stage .territory-map figcaption a { margin-left:auto; }
+
+.territory-time { display:grid; grid-template-columns:auto minmax(0,1fr); gap:14px 32px; align-items:center; padding:18px 0 20px; border-block:1px solid var(--eade-border); font-family:var(--eade-sans); }
+.territory-time-year { display:flex; align-items:center; gap:18px; }
+.territory-time-year output { min-width:2.05em; color:var(--eade-wine); font:600 52px/1 var(--eade-display); font-variant-numeric:lining-nums tabular-nums; }
+.territory-time-year > div { display:flex; gap:6px; }
+.territory-time-year button { display:grid; place-items:center; width:40px; height:40px; padding:0; border:1px solid var(--eade-border-strong); border-radius:var(--r-sm); background:var(--eade-paper-bright); color:var(--eade-wine); cursor:pointer; transition:border-color .18s; }
+.territory-time-year button:hover:not(:disabled) { border-color:var(--eade-wine); }
+.territory-time-year button:disabled { opacity:.4; cursor:default; }
+.territory-time-year button:focus-visible { outline:2px solid var(--eade-wine); outline-offset:2px; }
+
+.territory-time-line { min-width:0; }
+.territory-houses { position:relative; height:28px; margin-inline:10px; }
+.territory-houses > span { position:absolute; inset-block:0; box-sizing:border-box; overflow:hidden; border-right:2px solid var(--eade-paper); border-radius:3px; background:color-mix(in srgb,var(--eade-wine) 17%,var(--eade-paper-bright)); color:var(--eade-ink); cursor:pointer; }
+.territory-houses > span[data-tone="1"] { background:color-mix(in srgb,var(--eade-wine) 8%,var(--eade-paper-bright)); box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--eade-wine) 18%,transparent); }
+.territory-houses > span[data-current] { background:var(--eade-wine-fill); color:#fff8ef; }
+.territory-houses i { display:none; padding:0 9px; overflow:hidden; font-size:var(--fs-sm); font-style:normal; font-weight:600; line-height:28px; text-overflow:ellipsis; white-space:nowrap; }
+.territory-houses > span[data-width] i { display:block; }
+.territory-time-line input { display:block; width:100%; height:28px; margin:0; appearance:none; background:transparent; cursor:pointer; }
+.territory-time-line input::-webkit-slider-runnable-track { height:4px; border-radius:2px; background:var(--eade-border-strong); }
+.territory-time-line input::-moz-range-track { height:4px; border-radius:2px; background:var(--eade-border-strong); }
+.territory-time-line input::-webkit-slider-thumb { width:20px; height:20px; margin-top:-8px; appearance:none; border:3px solid var(--eade-paper-bright); border-radius:50%; background:var(--eade-wine); box-shadow:0 1px 5px #0005; }
+.territory-time-line input::-moz-range-thumb { box-sizing:border-box; width:20px; height:20px; border:3px solid var(--eade-paper-bright); border-radius:50%; background:var(--eade-wine); box-shadow:0 1px 5px #0005; }
+.territory-time-line input:focus-visible { outline:2px solid var(--eade-wine); outline-offset:2px; border-radius:var(--r-sm); }
+.territory-axis { position:relative; height:24px; margin-inline:10px; color:var(--eade-muted); font-size:var(--fs-xs); }
+.territory-axis b { position:absolute; top:-6px; width:2px; height:7px; margin-left:-1px; background:var(--eade-wine); opacity:.55; }
+.territory-axis span { position:absolute; top:5px; transform:translateX(-50%); }
+
+/* A fixed height: moving the year never moves the page. */
+.territory-now { grid-column:1/-1; display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1fr); gap:12px 32px; align-items:center; }
+.territory-now-rulers { display:flex; align-items:center; gap:28px; min-width:0; height:88px; }
+.public-site .territory-now-rulers > a { display:flex; align-items:center; gap:12px; min-width:0; max-width:320px; color:var(--eade-ink); text-decoration:none; }
+.territory-now-rulers > a > span:last-child { min-width:0; }
+.territory-now-portrait { flex:none; display:grid; place-items:center; width:64px; height:80px; overflow:hidden; border-radius:var(--r-sm); background:var(--eade-paper-soft); color:var(--eade-muted-soft); }
+.territory-now-portrait img { display:block; width:100%; height:100%; object-fit:cover; }
+.territory-now-rulers strong { display:-webkit-box; overflow:hidden; font:600 21px/1.1 var(--eade-display); -webkit-box-orient:vertical; -webkit-line-clamp:2; line-clamp:2; }
+.territory-now-rulers a:hover strong { color:var(--eade-wine); }
+.territory-now-rulers small { display:block; margin-top:3px; overflow:hidden; color:var(--eade-muted); font-size:var(--fs-sm); line-height:1.35; text-overflow:ellipsis; white-space:nowrap; }
+.territory-now-rulers p,.territory-now-milestone { margin:0; color:var(--eade-muted); font-size:var(--fs-md); line-height:1.5; }
+.public-site .territory-now-rulers > .territory-now-more { flex:none; color:var(--eade-wine); font-size:var(--fs-sm); text-decoration:underline; text-underline-offset:3px; }
+.territory-now-milestone { color:var(--eade-ink); }
+.territory-now-milestone strong { margin-right:4px; color:var(--eade-wine); }
+
+@media (max-width:1100px) { .territory-now { grid-template-columns:minmax(0,1fr); } }
+@media (max-width:860px) {
+  .territory-page .territory-stage .territory-hero.has-map { grid-template-columns:minmax(0,1fr); }
+  .territory-time { grid-template-columns:minmax(0,1fr); }
+  .territory-time-year { justify-content:space-between; }
+  .territory-time-year button { width:44px; height:44px; }
+  .territory-time-line input { height:44px; }
+  .territory-axis { margin-top:-6px; }
+  .territory-now { grid-template-columns:minmax(0,1fr); align-items:start; }
+}
+@media (max-width:600px) {
+  .territory-page .territory-stage .territory-actions { flex-wrap:nowrap; gap:8px; }
+  .territory-page .territory-stage .territory-actions > a { min-width:0; padding-inline:12px; white-space:nowrap; }
+  .territory-page .territory-stage .territory-actions svg { flex:none; }
+  .territory-stage .territory-map > svg { aspect-ratio:4/3; }
+  .territory-houses > span[data-width="medium"] i { display:none; }
+  .territory-houses > span[data-width] i { padding-inline:6px; font-size:12px; }
+  .territory-now-rulers { gap:18px; overflow-x:auto; scrollbar-width:none; }
+  .public-site .territory-now-rulers > a:not(.territory-now-more) { flex:0 0 auto; max-width:min(100%,270px); }
+  .territory-axis span[data-minor] { display:none; }
+  .territory-now-milestone { min-height:6em; }
+}
+@media (max-width:360px) { .territory-page .territory-stage .territory-actions { flex-wrap:wrap; } }
+.territory-hero:not(.has-map) .territory-hero-copy { max-width:760px; }

@@ -71,7 +71,7 @@ test('catalogue pages carry their first items in display order, the totals and t
   assert.equal(people.partial.full, '/catalogos/people-en.json');
   assert.equal(json('public/catalogos/people-en.json').items.length, people.partial.total);
   for (const type of ['dynasties', 'territories']) assert.equal(json(`public/catalogos/${type}-en.json`).items.length, json(`public/english-meta/${type}.json`).partial.total);
-  assert.match(read('src/features/public/PublicSite.jsx'), /loadJsonAsset\(preview\.full\)/);
+  assert.match(read('src/features/public/catalog/useCatalogList.js'), /loadJsonAsset\(url\)/);
 });
 
 test('the root, trailing slashes and /index.html redirect permanently; the home map is preloaded', () => {
