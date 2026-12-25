@@ -1,0 +1,45 @@
+// V14 · Hermanos con la filiación desigual: hijos de un mismo progenitor de los que unos tienen registrado el otro
+// progenitor y otros no. Es una lista de casos por investigar, nunca una deducción: puede tratarse de medios hermanos.
+//   node scripts/audits/audit-siblings.mjs            muestra los casos sin explicar y las ausencias justificadas
+import {PERSONAS} from '../../src/data/personas.js';
+
+/** Ausencias investigadas en las que el dato no puede registrarse con una fuente. */
+export const EXPLAINED_GAPS = {
+  NICOLAS1OPAVA: 'Hijo ilegítimo de Otakar II; la madre no está en el árbol.',
+  DAVIDBORGUTR: 'Hijo ilegítimo de Felipe el Bueno; la madre no está en el árbol.',
+  PHILIPPBORGUTR: 'Hijo ilegítimo de Felipe el Bueno; la madre no está en el árbol.',
+  ALFONSOFADRIQUE: 'Hijo ilegítimo de Federico II de Sicilia, anterior a su matrimonio.',
+  HERMANNCILLIFREISING: 'Hijo ilegítimo de Hermann II de Cilli.',
+  MEDEACOLLEONI: 'Hija natural de Bartolomeo Colleoni; no consta que su madre sea Tisbe Martinengo.',
+  GINEVRASFORZA: 'Hija ilegítima de Alessandro Sforza, nacida antes de su matrimonio con Costanza da Varano.',
+  PETRURARESMOLD: 'Hijo ilegítimo de Esteban III de Moldavia.',
+  STEFANDECANSKI: 'MedLands (Serbia) lo da como hijo ilegítimo de Milutin y de una amante sin nombre.',
+  STEFANVLAD1SER: 'MedLands (Serbia) duda entre la segunda y la tercera esposa de Stefan Nemanjić.',
+  BELOSLAVABUL: 'MedLands (Bulgaria) la da como hija de Ana, primera mujer de Iván Asen II, que no está en el árbol.',
+  MATILDESABPORT: 'MedLands (Savoy) la da como hija de una primera esposa de Amadeo III, no de Matilde de Albon.',
+  CATANJ: 'La madre se discute; MedLands (Hungary) no la registra entre los hijos de María de Bytom.',
+  NIKITAROM: 'Treccani lo da como hermano de Anastasia Románovna, sin nombrar a la madre.',
+  CONST2KAKH: 'Sin fuente localizada que nombre a la madre.',
+  CHIAJNARARES: 'Sin fuente localizada que nombre a la madre.',
+};
+
+/** Children of one known parent whose siblings have the other parent recorded. */
+export function unevenSiblings(people = PERSONAS) {
+  const rows = [];
+  for (const [known, missing] of [['padre', 'madre'], ['madre', 'padre']]) {
+    const families = Map.groupBy(people.filter(p => p[known]), p => p[known]);
+    for (const [parent, children] of families) {
+      const partners = [...new Set(children.map(p => p[missing]).filter(Boolean))];
+      if (!partners.length) continue;
+      for (const child of children) if (!child[missing]) rows.push({id: child.id, missing, parent, partners});
+    }
+  }
+  return rows;
+}
+
+if (process.argv[1] === new URL(import.meta.url).pathname) {
+  const rows = unevenSiblings(), names = new Map(PERSONAS.map(p => [p.id, p.nombre]));
+  const open = rows.filter(r => !EXPLAINED_GAPS[r.id]);
+  console.log(`Hermanos con filiación desigual: ${rows.length} (${rows.length - open.length} justificados, ${open.length} por investigar)`);
+  for (const r of open) console.log(`- ${r.id} ${names.get(r.id)}: falta ${r.missing}; sus hermanos por ${names.get(r.parent)} tienen ${r.partners.map(id => names.get(id)).join(' / ')}`);
+}
