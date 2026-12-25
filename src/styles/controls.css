@@ -51,9 +51,9 @@ html[data-eade-theme="dark"] .public-site .public-primary {
 :root:root:root .public-site :is(.people-order,.people-facet,.people-alphabet,.home-onthisday-filters,.home-atlas-years>div,.home-carousel-navigation,.public-reigns-controls) button{transition:background .18s,border-color .18s,color .18s,transform .18s}
 :root:root:root .public-site :is(.people-order,.people-facet,.people-alphabet,.home-onthisday-filters,.home-atlas-years>div,.home-carousel-navigation,.public-reigns-controls) button:active:not(:disabled){transform:scale(.95)}
 :root:root:root .public-site :is(.people-order,.people-facet,.people-alphabet) button:not([aria-pressed="true"]):hover{color:var(--eade-wine);background:var(--ctl-tint)}
-:root:root:root .public-site :is(.public-person-badges span,.public-person-badges a,.public-entity-members a){display:inline-flex;align-items:center;min-height:28px;padding:0 10px;font-size:var(--fs-xs)}
-:root:root:root .public-site :is(.public-person-badges a,.public-entity-members a,.public-event-chip){transition:background .18s,border-color .18s,color .18s}
-:root:root:root .public-site :is(.public-person-badges a,.public-entity-members a,.public-event-chip):hover{border-color:var(--eade-wine);background:var(--ctl-tint);color:var(--eade-wine)}
+:root:root:root .public-site :is(.public-entity-members a){display:inline-flex;align-items:center;min-height:28px;padding:0 10px;font-size:var(--fs-xs)}
+:root:root:root .public-site :is(.public-entity-members a,.public-event-chip){transition:background .18s,border-color .18s,color .18s}
+:root:root:root .public-site :is(.public-entity-members a,.public-event-chip):hover{border-color:var(--eade-wine);background:var(--ctl-tint);color:var(--eade-wine)}
 :root:root:root .public-site .public-event-chip{min-height:var(--ctl-small);box-sizing:border-box;padding:0 14px;font-size:var(--fs-md)}
 
 /* Search: as tall as an action, 16 px so phones do not zoom in, and a visible focus. */
@@ -84,7 +84,7 @@ html[data-eade-theme="dark"] .public-site .public-primary {
 :root:root:root :is(.public-site,.site-header,.site-footer) :is(a,button,summary,select):focus-visible{outline:2px solid var(--eade-wine);outline-offset:3px}
 
 /* Margins */
-:root:root:root .public-site :is(.public-person-grid,.public-story-grid,.public-entity-grid,.public-follow-grid,.public-door-grid,.public-info-grid,.public-person-columns){gap:var(--gap-card)}
+:root:root:root .public-site :is(.public-person-grid,.public-story-grid,.public-entity-grid,.public-follow-grid,.public-door-grid,.public-info-grid){gap:var(--gap-card)}
 :root:root:root .public-site .public-person-list{gap:12px}
 :root:root:root .public-site :is(.public-content-card,.public-story-card,.public-entity-card,.public-door-card){padding:20px}
 .public-section-heading{margin-bottom:22px}
@@ -128,7 +128,7 @@ html[data-eade-theme="dark"] .public-site .public-primary {
   :root:root:root .public-site .site-header .site-nav a{min-height:44px;display:inline-flex;align-items:center}
   :root:root:root .site-footer .site-footer-links a{min-height:44px;display:inline-flex;align-items:center}
   :root{--ctl-small:44px;--ctl-chip:44px}
-  :root:root:root .public-site :is(.public-person-badges a,.public-entity-members a){min-height:44px}
+  :root:root:root .public-site :is(.public-entity-members a){min-height:44px}
   :root:root:root .public-site :is(.dynasty-nav,.territory-nav,.public-person-nav)>a{min-height:44px}
   :root:root:root .public-site .home-carousel-navigation button{width:44px;height:44px}
   :root:root:root .public-site main summary{min-height:44px;align-content:center}
