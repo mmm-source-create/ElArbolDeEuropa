@@ -5,15 +5,17 @@ import {eventRouteById,eventPath} from '../../content/eventos/rutas.js';
 import StoryCollectionTags from './StoryCollectionTags.jsx';
 import StoryArtworks from './StoryArtworks.jsx';
 import { useEffect, useState } from 'react';
-import { ArrowLeft, ArrowRight, BookOpen, GitBranch } from 'lucide-react';
+import { ArrowLeft, ArrowRight, GitBranch } from 'lucide-react';
 import SiteHeader from '../../components/SiteHeader.jsx';
 import SiteFooter from '../../components/SiteFooter.jsx';
 import { useJson, usePublicMeta } from '../public/publicShared.jsx';
 import { entityMeta } from '../public/publicMeta.js';
 import { storyChapterPath, storyAtlasUrl, readStoryProgress, saveStoryProgress, storyStepIds, stepDateLabel } from './storyModel.js';
 import './stories.css';
+import './storyPage.css';
 import ReadingSkeleton from './ReadingSkeleton.jsx';
 import LinkedText from '../public/LinkedText.jsx';
+import StoryCover, { CoverCredit } from './StoryCover.jsx';
 import StoryRecommendations from './StoryRecommendations.jsx';
 import '../../styles/theme.css';
 
@@ -26,11 +28,19 @@ export default function StoryPage({ slug, chapter = null, initialData = null }) 
   return <StoryReader key={`${data.id}:${data.chapter || 0}`} data={data} prerendered={Boolean(initialData)}/>;
 }
 
+// «, 5 años después»: the time between two chapters, which the reader feels better than two dates.
+function elapsed(step, next, en) {
+  const years = next.anio - step.anio;
+  if (!(years > 0)) return '';
+  return en ? `, ${years} ${years === 1 ? 'year' : 'years'} later` : `, ${years} ${years === 1 ? 'año' : 'años'} después`;
+}
+
 export function StoryReader({ data, prerendered = false, locale = 'es' }) {
   const en = locale === 'en';
   const { pasos, chapter, protagonists = [] } = data;
   const [progress, setProgress] = useState({ last: 1, read: [] });
-  const [timelineOpen, setTimelineOpen] = useState(true);
+  // A chapter arrives with its contents folded: on a phone they sit above the text, which must not jump.
+  const [timelineOpen, setTimelineOpen] = useState(!chapter);
   useEffect(() => {
     try { setProgress(chapter ? saveStoryProgress(window.localStorage, data.id, pasos.length, chapter) : readStoryProgress(window.localStorage, data.id, pasos.length)); }
     catch { /* Reading remains available when browser storage is disabled. */ }
@@ -43,21 +53,44 @@ export function StoryReader({ data, prerendered = false, locale = 'es' }) {
     return () => media.removeEventListener('change', update);
   }, [chapter]);
   const step = chapter ? pasos[chapter - 1] : null;
+  const next = chapter ? pasos[chapter] : null;
   const stepIds = storyStepIds(data, chapter);
   const people = step ? protagonists.filter(p => stepIds.includes(p.id)) : protagonists;
   const chapterPath = n => storyChapterPath(data, n, locale);
   const title = en ? data.title : data.storyTitle;
   const storiesPath = en ? '/en/stories' : '/es/historias';
+  // The next chapter is fetched while this one is read, so it opens at once.
+  useEffect(() => {
+    if (!next || navigator.connection?.saveData) return;
+    const link = Object.assign(document.createElement('link'), { rel: 'prefetch', href: chapterPath(chapter + 1) });
+    document.head.append(link);
+    return () => link.remove();
+  }, [data.id, chapter]);
   return <div className="public-site"><SiteHeader locale={locale} pathname={chapterPath(chapter)} prerendered={prerendered}/>
     <main className="public-main story-page">
       <Breadcrumbs locale={locale} items={[{label: en ? 'Home' : 'Inicio', href: en ? '/en' : '/es'}, {label: en ? 'Stories' : 'Historias', href: storiesPath},
         ...(chapter ? [{label: title, href: chapterPath()}, {label: `${en ? 'Chapter' : 'Capítulo'} ${chapter}: ${step.titulo}`}] : [{label: title}])]}/>
-      <header className="story-heading"><span className="story-eyebrow">{chapter ? `${en ? 'Chapter' : 'Capítulo'} ${chapter} / ${pasos.length} · ${stepDateLabel(step, locale)}` : `${data.period || ''} · ${pasos.length} ${en ? 'chapters' : 'capítulos'}`}</span><StoryCollectionTags story={data} locale={locale}/><h1>{data.nombre}</h1><p>{chapter ? title : en ? data.description : data.descripcion}</p></header>
-      {data.revisionPendiente && <p className="story-review-note">{en ? 'Needs review: this story will be revised in a future update.' : 'Pendiente de revisión: esta historia se revisará en una próxima entrega.'}</p>}{data.contexto && !en && <p className="story-context">{data.contexto}</p>}{en && ENGLISH_STORY_CONTEXTS[data.id] && <p className="story-context">{ENGLISH_STORY_CONTEXTS[data.id]}</p>}
-      <div className="story-reading-meta"><BookOpen size={14} aria-hidden="true"/><div className="story-progress"><label htmlFor="reading-progress">{en ? `${progress.read.length} of ${pasos.length} chapters visited` : `${progress.read.length} de ${pasos.length} capítulos visitados`}</label><progress id="reading-progress" max={pasos.length} value={progress.read.length}/></div><span title={en ? 'Progress is shared between languages and saved when browser storage is available.' : 'El progreso se guarda cuando este navegador permite almacenamiento local.'}>{en ? 'Saved on this browser' : 'Guardado en este navegador'}</span></div>
-      <div className="story-layout"><article className="story-reading">
+      <header className="story-hero" data-tono={data.portada?.tono || 'vino'} data-chapter={chapter || undefined}>
+        <StoryCover cover={data.portada} sizes={chapter ? '(max-width: 760px) 100vw, 380px' : '(max-width: 860px) 100vw, 620px'} eager/>
+        <div className="story-hero-text">
+          {chapter ? <p className="story-hero-story"><a href={chapterPath()}>{title}</a></p> : null}
+          <h1>{data.nombre}</h1>
+          {!chapter && <p className="story-hero-lead">{en ? data.subtitle : data.subtitulo}</p>}
+          <p className="story-hero-meta">{chapter ? `${en ? 'Chapter' : 'Capítulo'} ${chapter} ${en ? 'of' : 'de'} ${pasos.length}, ${stepDateLabel(step, locale)}` : [data.period, `${pasos.length} ${en ? 'chapters' : 'capítulos'}`].filter(Boolean).join(', ')}</p>
+          {!chapter && <div className="story-entry-actions">
+            <a className="story-light-button" href={chapterPath(progress.last)}>{progress.read.length ? en ? `Continue with chapter ${progress.last}` : `Seguir en el capítulo ${progress.last}` : en ? 'Start reading' : 'Empezar a leer'}<ArrowRight size={15} aria-hidden="true"/></a>
+            <a className="story-line-button" href={storyAtlasUrl(data, progress.last, locale)}>{en ? 'Read in the Atlas' : 'Leer en el Atlas'}</a></div>}
+          <div className="story-progress"><ol aria-hidden="true">{pasos.map((_, i) => <li key={i} data-read={progress.read.includes(i + 1) || undefined} data-current={chapter === i + 1 || undefined}/>)}</ol>
+            <span title={en ? 'Saved in this browser and shared between languages.' : 'Se guarda en este navegador y vale para los dos idiomas.'}>{en ? `${progress.read.length} of ${pasos.length} chapters visited` : `${progress.read.length} de ${pasos.length} capítulos visitados`}</span></div>
+        </div>
+      </header>
+      {data.revisionPendiente && <p className="story-review-note">{en ? 'Needs review: this story will be revised in a future update.' : 'Pendiente de revisión: esta historia se revisará en una próxima entrega.'}</p>}{!chapter && data.contexto && !en && <p className="story-context">{data.contexto}</p>}{!chapter && en && ENGLISH_STORY_CONTEXTS[data.id] && <p className="story-context">{ENGLISH_STORY_CONTEXTS[data.id]}</p>}
+      <div className="story-layout" data-chapter={chapter || undefined}><article className="story-reading">
         {step ? <><p className="story-text"><LinkedText text={step.texto} links={step.enlaces}/></p><ChapterEvent id={step.evento} locale={locale}/><StoryArtworks storyId={data.id} chapter={chapter} locale={locale}/><div className="story-atlas-action"><a className="public-primary" href={storyAtlasUrl(data, chapter, locale)}><GitBranch size={14} aria-hidden="true"/>{en ? 'View the story in the Atlas' : 'Ver la historia en el Atlas'}</a><p>{en ? 'The whole story stays in the tree; this chapter’s people are highlighted.' : 'Toda la historia permanece en el árbol; este capítulo destaca a sus protagonistas.'}</p></div>
-          <nav className="story-pagination" aria-label={en ? 'Chapter navigation' : 'Navegación de capítulos'}>{chapter > 1 ? <a href={chapterPath(chapter - 1)}><ArrowLeft size={14}/>{en ? 'Previous' : 'Anterior'}</a> : <a href={chapterPath()}><ArrowLeft size={14}/>{en ? 'Contents' : 'Índice'}</a>}{chapter < pasos.length ? <a href={chapterPath(chapter + 1)}>{en ? 'Next chapter' : 'Siguiente capítulo'}<ArrowRight size={14}/></a> : <a href={chapterPath()}>{en ? 'Back to contents' : 'Volver al índice'}<ArrowRight size={14}/></a>}</nav></> : <div className="story-introduction"><h2>{en ? 'A story, step by step' : 'Una historia, paso a paso'}</h2><p>{en ? data.subtitle : data.subtitulo}</p><div className="story-entry-actions"><a className="public-primary" href={storyAtlasUrl(data,progress.last,locale)}><GitBranch size={14}/>{en ? 'Read in the Atlas' : 'Leer en el Atlas'}</a><a className="public-secondary" href={chapterPath(progress.last)}>{progress.read.length ? en ? 'Continue chapters' : 'Continuar capítulos' : en ? 'Read chapters' : 'Leer capítulos'}<ArrowRight size={14}/></a></div></div>}
+          <nav className="story-pagination" aria-label={en ? 'Chapter navigation' : 'Navegación de capítulos'}>
+            {next && <a className="story-next" rel="next" href={chapterPath(chapter + 1)} data-tono={data.portada?.tono || 'vino'}><small>{en ? 'Next chapter' : 'Siguiente capítulo'}, {stepDateLabel(next, locale)}{elapsed(step, next, en)}</small><strong>{next.titulo}</strong><ArrowRight size={20} aria-hidden="true"/></a>}
+            <a className="story-previous" href={chapterPath(chapter > 1 ? chapter - 1 : null)} rel={chapter > 1 ? 'prev' : undefined}><ArrowLeft size={14} aria-hidden="true"/>{chapter > 1 ? `${en ? 'Previous' : 'Anterior'}: ${pasos[chapter - 2].titulo}` : en ? 'About this story' : 'Presentación de la historia'}</a>
+            {!next && <a className="story-previous" href={chapterPath()}>{en ? 'Back to the start of the story' : 'Volver al principio de la historia'}</a>}</nav></> : <div className="story-introduction"><p>{en ? data.description : data.descripcion}</p><StoryCollectionTags story={data} locale={locale}/><CoverCredit cover={data.portada} locale={locale}/></div>}
         {chapter===pasos.length&&<StoryRecommendations items={data.recommendations} locale={locale}/>}
         <section className="story-cast"><h2>{step ? en ? 'People in this chapter' : 'Personajes de este capítulo' : en ? 'People in the story' : 'Protagonistas'}</h2><div className="story-people">{people.map(p => <details key={p.id}><summary>{p.nombre}</summary>{en ? <>{p.summary ? <p>{p.summary}</p> : <p>A translation of this profile is not yet available.</p>}{p.enPath && <a href={p.enPath} target="_blank" rel="noreferrer">English profile ↗</a>}<a href={`/es/persona/${p.slug}`} target="_blank" rel="noreferrer">Full profile and sources in Spanish ↗</a></> : <><p>{p.resumen || p.biografia || 'Consulta la ficha para conocer los datos registrados.'}</p><a href={`/es/persona/${p.slug}`} target="_blank" rel="noreferrer">Ficha completa (otra pestaña) ↗</a></>}</details>)}</div></section>
         <details className="story-sources"><summary>{en ? 'Sources and coverage' : 'Fuentes y límites de cobertura'}</summary><p>{en ? 'Coverage is selective. Source titles remain in their original language; the Spanish records retain the detailed documentary notes.' : 'Este recorrido reúne los acontecimientos y personas documentados por el proyecto. Las fichas conservan las notas sobre fechas inciertas y filiaciones.'}</p><a href={en ? '/en/methodology' : '/es/fuentes'}>{en ? 'Sources and methodology' : 'Metodología y bibliografía'}</a><ul>{uniqueSources(data.fuentes || []).map((f, i) => <li key={i}>{f.url ? <a href={f.url} target="_blank" rel="noreferrer">{f.label || f.titulo || f.url}</a> : (f.label || f.titulo || String(f))}</li>)}</ul></details>

@@ -25,6 +25,12 @@ export default function useCatalogParams(schema) {
   const initial=useRef(Object.fromEntries(Object.entries(schema).map(([key,{initial:value}])=>[key,value]))).current;
   const [values,setValues]=useState(initial),[ready,setReady]=useState(false);
   useEffect(()=>{setValues(readCatalogParams(schema,window.location.search));setReady(true);},[schema]);
+  // Back and Forward between two addresses of the same list, such as a collection of stories.
+  useEffect(()=>{
+    const reread=()=>setValues(readCatalogParams(schema,window.location.search));
+    window.addEventListener('popstate',reread);
+    return()=>window.removeEventListener('popstate',reread);
+  },[schema]);
   useEffect(()=>{
     if(!ready)return;
     const {pathname,search,hash}=window.location,next=writeCatalogParams(schema,values,search);

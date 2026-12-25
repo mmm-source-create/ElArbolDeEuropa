@@ -32,7 +32,7 @@ test('todos los reyes portugueses registrados tienen retrato y crédito inglés'
 });
 test('las colecciones son opcionales y admiten historias compartidas', () => {
   const groups = collectionGroups(HISTORIAS);
-  assert.deepEqual(groups.map(c=>c.id),['cruzadas','cultura-popular','herencias-conflictivas','dinastias','companias-libres']);
+  assert.deepEqual(groups.map(c=>c.id),['cruzadas','cultura-popular','herencias-conflictivas','dinastias','companias-libres','corte-y-poder','fronteras-en-guerra','imperio-y-fe']);
   assert.equal(groups[0].stories.length,7);assert.equal(groups[1].stories.length,5);
   assert.deepEqual(storyCollections('balduino-saladino'),['cruzadas','cultura-popular']);
   assert.deepEqual(storyCollections('borgona'),['herencias-conflictivas']);
@@ -67,14 +67,14 @@ test('los seis relatos conservados tienen capítulos, fuentes y enlaces al Atlas
 test('el catálogo muestra cada relato una vez, conserva progreso y localiza su interfaz', () => {
   const items=HISTORIAS.map(s=>({...s,slug:s.id}));
   const doc=new JSDOM(renderToString(React.createElement(StoryCatalog,{items,progress:{'braveheart-detras-del-mito':{last:3,read:[1,2]}}}))).window.document;
-  assert.equal(doc.querySelectorAll('.public-story-card').length,HISTORIAS.filter(s=>s.disponible).length);
+  assert.equal(doc.querySelectorAll('.story-book').length,HISTORIAS.filter(s=>s.disponible).length);
   assert.equal(doc.querySelectorAll('.story-coming-list li').length,0);
-  assert.equal(doc.querySelector('.people-order button[aria-pressed="true"]').textContent,'Destacadas');
+  assert.equal(doc.querySelector('.catalog-order option[selected]').textContent,'Destacadas');
   assert.ok(doc.querySelector('a[href="/es/historia/braveheart-detras-del-mito/capitulo/3"]'));
   const en=new JSDOM(renderToString(React.createElement(StoryCatalog,{items:[{id:'gioconda',nombre:'Mona Lisa',path:'/en/story/mona-lisa',pasos:11}],locale:'en'}))).window.document;
-  assert.ok(en.querySelector('.people-facets').textContent.includes('Popular Culture'));
-  assert.equal(en.querySelector('a.public-secondary').getAttribute('href'),'/en/story/mona-lisa');
-  assert.equal(new URL(en.querySelector('a.public-primary').getAttribute('href'),'https://example.test').searchParams.get('historia'),'gioconda');
+  assert.ok(en.querySelector('.catalog-filters').textContent.includes('Popular Culture'));
+  assert.equal(en.querySelector('.story-book-cover').getAttribute('href'),'/en/story/mona-lisa');
+  assert.equal(new URL(en.querySelector('.story-book-meta a').getAttribute('href'),'https://example.test').searchParams.get('historia'),'gioconda');
 });
 test('Évreux se registra antes de la corona navarra y la confiscación no pinta posesión', () => {
   const philip=people.get('FELIPEVREUX'),charles=people.get('CARLOS2NAV');

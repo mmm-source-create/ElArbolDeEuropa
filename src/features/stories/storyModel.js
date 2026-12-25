@@ -46,7 +46,7 @@ export function readStoryProgress(storage, id, count) {
 export function saveStoryProgress(storage, id, count, chapter) {
   const progress = readStoryProgress(storage, id, count);
   if (!Number.isInteger(chapter) || chapter < 1 || chapter > count) return progress;
-  const next = { last: chapter, read: [...new Set([...progress.read, chapter])],
+  const next = { last: chapter, read: [...new Set([...progress.read, chapter])], at: Date.now(),
     ...(['balduino-saladino','republica-nobles','emperadores','emperadores-reforma','emperadores-sucesion'].includes(id) ? {revision:604} : id === 'reino-partido-dos' && count===7 ? {revision:4} : id === 'ricardo-felipe-cruzada' && count >= 8 ? {revision:2} : id === 'borgona' && count >= 17 ? {revision:3} : {}) };
   try {
     let all; try { all = JSON.parse(storage.getItem(STORY_PROGRESS_KEY)); } catch { /* Recover corrupt storage. */ }

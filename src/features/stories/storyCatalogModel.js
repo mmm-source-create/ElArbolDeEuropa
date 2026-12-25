@@ -16,13 +16,19 @@ export function storyReading(story,progress={}) {
   return {count,read,last:saved.last,state:!read?'new':read<count?'started':'finished'};
 }
 
+export const inCollection=(story,id)=>(story.colecciones||storyCollections(story.id)).includes(id);
+// Stories under way, the last one opened first.
+export function startedStories(items,progress={}) {
+  return items.filter(story=>storyReading(story,progress).state==='started').sort((a,b)=>(progress[b.id]?.at||0)-(progress[a.id]?.at||0));
+}
+
 export function storyFacets(items,progress={}) {
   const siglos={},estados={};
   for(const story of items){
     for(const century of centuriesBetween(story.desde,story.hasta))siglos[century]=(siglos[century]||0)+1;
     const {state}=storyReading(story,progress);estados[state]=(estados[state]||0)+1;
   }
-  const colecciones=STORY_COLLECTIONS.map(c=>[c.id,items.filter(s=>(s.colecciones||storyCollections(s.id)).includes(c.id)).length]).filter(([,n])=>n);
+  const colecciones=STORY_COLLECTIONS.map(c=>[c.id,items.filter(s=>inCollection(s,c.id)).length]).filter(([,n])=>n);
   return {siglos,estados,colecciones};
 }
 
@@ -31,7 +37,7 @@ export function filterStories(items,{query='',collection='',century='',state=''}
   return items.filter(story=>{
     const text=normalizarBusquedaPublica([story.nombre,story.titulo,story.subtitulo,story.descripcion,story.description,...collectionLabels(story,locale)].filter(Boolean).join(' '));
     return words.every(word=>text.includes(word))
-      &&(!collection||(story.colecciones||storyCollections(story.id)).includes(collection))
+      &&(!collection||inCollection(story,collection))
       &&(!century||centuriesBetween(story.desde,story.hasta).includes(Number(century)))
       &&(!state||storyReading(story,progress).state===state);
   });

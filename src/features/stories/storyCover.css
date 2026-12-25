@@ -1,0 +1,33 @@
+/* 14.7.0 · The covers of the stories. Every story has one tone; the text on it is always light. */
+:root {
+  --story-vino: #7a2e2e;
+  --story-azul: #2f4d68;
+  --story-verde: #3a5a45;
+  --story-ciruela: #5f3b58;
+  --story-teja: #8a4a30;
+  --story-pizarra: #4b545f;
+  --story-light: #fff8ef;
+}
+[data-tono] { --story-tone: var(--story-vino); }
+[data-tono="azul"] { --story-tone: var(--story-azul); }
+[data-tono="verde"] { --story-tone: var(--story-verde); }
+[data-tono="ciruela"] { --story-tone: var(--story-ciruela); }
+[data-tono="teja"] { --story-tone: var(--story-teja); }
+[data-tono="pizarra"] { --story-tone: var(--story-pizarra); }
+
+.story-cover { position:relative; display:flex; width:100%; height:100%; overflow:hidden; background:var(--story-tone,var(--story-vino)); }
+.story-cover > img { display:block; width:100%; height:100%; object-fit:cover; }
+/* A map takes the left and the person looks over it from the right. */
+.story-cover-map { flex:1 1 56%; min-width:0; width:56%; height:100%; background:color-mix(in srgb,var(--story-tone) 34%,var(--story-light)); }
+.story-cover-land { fill:color-mix(in srgb,var(--story-tone) 9%,var(--story-light)); }
+.story-cover-area { fill:var(--story-tone); }
+.story-cover-people { flex:1 1 100%; display:grid; grid-auto-columns:minmax(0,1fr); grid-auto-flow:column; gap:3px; min-width:0; height:100%; }
+.story-cover-map + .story-cover-people { flex:0 0 44%; border-left:3px solid var(--story-tone); }
+.story-cover-people > img { display:block; width:100%; height:100%; min-height:0; object-fit:cover; }
+
+.story-cover-credit { margin:12px 0 0; color:var(--eade-muted); font:400 var(--fs-sm)/1.5 var(--eade-sans); }
+
+.public-site .story-light-button { background:var(--story-light); color:var(--story-tone); }
+.public-site .story-line-button { border:1px solid color-mix(in srgb,var(--story-light) 55%,transparent); color:var(--story-light); }
+.public-site .story-line-button:hover { border-color:var(--story-light); }
+.public-site .story-light-button:hover { background:#fff; }

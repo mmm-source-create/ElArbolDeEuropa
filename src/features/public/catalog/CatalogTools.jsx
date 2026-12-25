@@ -1,6 +1,6 @@
 import {useId, useState} from 'react';
 import {LayoutGrid, List, Search, SlidersHorizontal, X} from 'lucide-react';
-import {Breadcrumbs} from '../publicShared.jsx';
+import Breadcrumbs from '../../../components/Breadcrumbs.jsx';
 import './catalog.css';
 
 // 14.6.0 · One set of controls for the indexes of people, dynasties and territories. They take two rows, so
@@ -14,14 +14,15 @@ export function CatalogHeader({title, description, locale}) {
   </>;
 }
 
+// `folded` keeps the filters behind their button on every screen, not only on phones.
 // `filters`: [{key, label, value, options: [[value, label, count]], text?}]. A filter without options is a year.
-export default function CatalogTools({locale = 'es', label, query, placeholder, filters, order, orders, view, onChange, onView, status, link}) {
+export default function CatalogTools({locale = 'es', label, query, placeholder, filters, order, orders, view, onChange, onView, status, link, folded = false}) {
   const en = locale === 'en', tr = (es, english) => en ? english : es;
   const [open, setOpen] = useState(false), id = useId();
   const active = filters.filter(filter => filter.value);
   const textOf = filter => filter.options ? filter.options.find(([value]) => String(value) === filter.value)?.[1] || filter.value : `${filter.label} ${filter.value}`;
   const clear = () => onChange(Object.fromEntries([['query', ''], ...filters.map(filter => [filter.key, ''])]));
-  return <section className="catalog-tools" aria-label={label}>
+  return <section className="catalog-tools" data-folded={folded || undefined} aria-label={label}>
     <div className="catalog-bar">
       <label className="public-search"><Search size={18} aria-hidden="true"/><input type="search" value={query} onChange={event => onChange({query: event.target.value})} placeholder={placeholder} aria-label={placeholder.replace('…', '')}/></label>
       <button type="button" className="catalog-filters-toggle" aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)}><SlidersHorizontal size={16} aria-hidden="true"/>{tr('Filtros', 'Filters')}{active.length > 0 && <b>{active.length}</b>}</button>

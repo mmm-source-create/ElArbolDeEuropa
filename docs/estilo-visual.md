@@ -29,6 +29,8 @@ Los colores están en `src/styles/theme.css` y los del tema oscuro en
 - Burdeos: `--eade-wine` para texto y bordes, `--eade-wine-fill` para rellenos
   con texto claro.
 - El texto normal mantiene un contraste mínimo de 4,5 en ambos temas.
+- Cada historia tiene un tono (`--story-vino`, `azul`, `verde`, `ciruela`, `teja`, `pizarra`, en
+  `storyCover.css`), elegido en `src/content/historias/portadas.js`. Encima, siempre letra clara.
 - Los colores del mapa y de las casas no siguen esta tabla: significan algo.
 
 `tests/estilo-visual.test.mjs` impide que vuelvan letras o colores sueltos.

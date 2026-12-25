@@ -142,9 +142,9 @@ test('el catálogo inglés recupera el capítulo guardado sin sustituir el HTML 
  window.localStorage.setItem(STORY_PROGRESS_KEY,JSON.stringify({'reading-test':{last:4,read:[1,4]}}));
  try {await hydrated(page,node=>{
   const actions=node.querySelectorAll('.story-entry-actions a');
-  assert.equal(actions[1].textContent,'Continue chapters');
-  assert.equal(actions[1].getAttribute('href'),'/en/story/a-story/chapter/4');
-  assert.equal(new URL(actions[0].href).searchParams.get('paso'),'4');
+  assert.equal(actions[0].textContent.trim(),'Go to chapter 4');
+  assert.equal(actions[0].getAttribute('href'),'/en/story/a-story/chapter/4');
+  assert.equal(new URL(actions[1].href).searchParams.get('paso'),'4');
   assert.equal(node.querySelector('.story-card-progress').getAttribute('aria-label'),'2 of 6 chapters visited');
  });} finally {window.localStorage.removeItem(STORY_PROGRESS_KEY);}
 });
