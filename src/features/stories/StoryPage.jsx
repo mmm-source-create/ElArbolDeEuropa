@@ -38,10 +38,10 @@ export function StoryReader({ data, prerendered = false, locale = 'es' }) {
   useEffect(() => {
     const media = window.matchMedia?.('(max-width: 760px)');
     if (!media) return;
-    const update = () => setTimelineOpen(!media.matches);
+    const update = () => setTimelineOpen(!chapter || !media.matches);
     update(); media.addEventListener('change', update);
     return () => media.removeEventListener('change', update);
-  }, []);
+  }, [chapter]);
   const step = chapter ? pasos[chapter - 1] : null;
   const stepIds = storyStepIds(data, chapter);
   const people = step ? protagonists.filter(p => stepIds.includes(p.id)) : protagonists;

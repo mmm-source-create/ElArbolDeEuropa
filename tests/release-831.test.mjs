@@ -65,7 +65,7 @@ test('8.3.1: the server renders real images, credits and dating caveats in both 
   const {renderEvent}=await import(pathToFileURL(path.join(temp,'entry.mjs')).href);
   for(const locale of ['es','en']) {
     const html = renderEvent(page('muret-1213',locale),locale);
-    assert.match(html,/<figure class="event-artwork">/);
+    assert.match(html,/<figure class="event-artwork" data-shape="(wide|tall|small)">/);
     assert.match(html,/srcSet=|srcset=/);assert.match(html,/width="\d+" height="\d+"/);
     assert(html.includes(locale==='en'?'Disputed date.':'Fecha discutida.'));
     assert(html.includes(locale==='en'?'Source and credits':'Fuente y créditos'));

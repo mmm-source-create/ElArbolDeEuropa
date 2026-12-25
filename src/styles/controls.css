@@ -1,0 +1,138 @@
+/* 14.2.0 · Controls and spacing shared by every public page. One height per kind of control
+   (44 px actions, 36 px secondary controls, 32 px filters) and the same answer to hover, press and
+   keyboard focus. The shape says what it does: a 6 px corner is an action, a pill is a filter or a label. The triple :root outranks the older rules of each page. */
+:root{--ctl-action:44px;--ctl-small:36px;--ctl-chip:32px;--ctl-tint:color-mix(in srgb,var(--eade-wine) 8%,var(--eade-paper-bright));--gap-card:16px}
+
+/* The Atlas keeps its own scale: its toolbars, lists and boxes were measured with these sizes. */
+.wrap{--fs-2xs:10px;--fs-xs:11px;--fs-sm:12px;--fs-md:13px;--fs-lg:15px}
+
+/* Display lettering is reserved for headings; long-form text retains its reading face. */
+.public-site .public-main :is(h1, .public-section-heading h2, .home-discovery-heading h2, .story-reading h2),
+.public-site .public-main .public-person-hero-copy > h1 {
+  font-family: var(--eade-display);
+  font-weight: 600;
+  letter-spacing: -.03em;
+  overflow-wrap: anywhere;
+}
+.public-site .public-main .public-person-nickname {
+  font: italic 600 clamp(21px, 2vw, 28px)/1.12 var(--eade-display);
+  color: var(--eade-wine);
+}
+.public-site .home-atlas-copy .home-eyebrow {color:var(--eade-wine)}
+html[data-eade-theme="dark"] .public-site .public-primary {
+  background:#ffbfa9;
+  color:#34201d;
+  border-color:#ffbfa9;
+}
+
+/* Actions */
+:root:root:root .public-site :is(.public-primary,.public-secondary,.public-gnonai,.home-atlas-open){box-sizing:border-box;min-height:var(--ctl-action);padding:0 20px;gap:8px;border-radius:var(--r-sm);font:650 var(--fs-md)/1.2 var(--eade-sans);text-align:center;text-decoration:none}
+:root:root:root .public-site .public-secondary{border:1px solid var(--eade-border-strong);background:var(--eade-paper-bright);color:var(--eade-ink)}
+:root:root:root .public-site :is(.public-primary):hover{border-color:var(--eade-wine-fill-hover);background:var(--eade-wine-fill-hover)}
+:root:root:root .public-site .public-secondary:hover{border-color:var(--eade-wine);background:var(--ctl-tint);color:var(--eade-wine)}
+:root:root:root .public-site .home-atlas-open{border:1px solid var(--eade-border-strong);background:var(--eade-paper-bright);color:var(--eade-wine)!important}
+:root:root:root .public-site .home-atlas-open:hover{border-color:var(--eade-wine);background:var(--ctl-tint)}
+:root:root:root[data-eade-theme="dark"] .public-site .public-primary:hover{background:#ffcfbd;border-color:#ffcfbd;color:#34201d}
+/* One filled button per screen: the chosen year is a tint, not a second wine block. */
+:root:root:root .public-site .home-atlas-years>div button[aria-pressed="true"]{border-color:var(--eade-wine);background:color-mix(in srgb,var(--eade-wine) 14%,var(--eade-paper-bright));color:var(--eade-wine)}
+.public-site :is(.public-primary,.public-secondary,.home-atlas-open,.public-section-heading>a) svg{flex:none;transition:transform .2s cubic-bezier(.22,1,.36,1)}
+.public-site :is(.public-primary,.public-secondary,.home-atlas-open,.public-section-heading>a):hover svg.lucide-arrow-right{transform:translateX(3px)}
+.public-site .home-atlas-open{transition:background .2s,border-color .2s,color .2s,transform .22s}
+.public-site .home-atlas-open:active{transform:translateY(1px) scale(.985)}
+
+/* Secondary controls */
+:root:root:root :is(.public-site,.site-footer) :is(.citation-trigger,.project-support-link,.preferred-source-link,.home-onthisday-page){box-sizing:border-box;border-radius:var(--r-sm);min-height:var(--ctl-small);padding-block:0;font-size:var(--fs-sm)}
+:root:root:root .public-site :is(.people-order button,.home-onthisday-filters button){min-height:var(--ctl-small);height:auto;padding:0 15px;font-size:var(--fs-sm)}
+:root:root:root .public-site :is(.people-facet button,.people-alphabet button,.people-facets-clear){min-height:var(--ctl-chip);font-size:var(--fs-sm)}
+:root:root:root .public-site .public-reigns-controls button{width:var(--ctl-small);height:var(--ctl-small)}
+:root:root:root .public-site .home-atlas-years>div button{min-height:var(--ctl-chip)}
+:root:root:root .site-header .settings-trigger{width:var(--ctl-small);height:var(--ctl-small);border-radius:var(--r-sm);transition:background .2s,color .2s}
+:root:root:root .site-header .settings-trigger:hover{background:var(--ctl-tint);color:var(--eade-wine)}
+:root:root:root .public-site :is(.people-order,.people-facet,.people-alphabet,.home-onthisday-filters,.home-atlas-years>div,.home-carousel-navigation,.public-reigns-controls) button{transition:background .18s,border-color .18s,color .18s,transform .18s}
+:root:root:root .public-site :is(.people-order,.people-facet,.people-alphabet,.home-onthisday-filters,.home-atlas-years>div,.home-carousel-navigation,.public-reigns-controls) button:active:not(:disabled){transform:scale(.95)}
+:root:root:root .public-site :is(.people-order,.people-facet,.people-alphabet) button:not([aria-pressed="true"]):hover{color:var(--eade-wine);background:var(--ctl-tint)}
+:root:root:root .public-site :is(.public-person-badges span,.public-person-badges a,.public-entity-members a){display:inline-flex;align-items:center;min-height:28px;padding:0 10px;font-size:var(--fs-xs)}
+:root:root:root .public-site :is(.public-person-badges a,.public-entity-members a,.public-event-chip){transition:background .18s,border-color .18s,color .18s}
+:root:root:root .public-site :is(.public-person-badges a,.public-entity-members a,.public-event-chip):hover{border-color:var(--eade-wine);background:var(--ctl-tint);color:var(--eade-wine)}
+:root:root:root .public-site .public-event-chip{min-height:var(--ctl-small);box-sizing:border-box;padding:0 14px;font-size:var(--fs-md)}
+
+/* Search: as tall as an action, 16 px so phones do not zoom in, and a visible focus. */
+:root:root:root .public-site .public-search{height:48px;padding:0 16px;border-color:var(--eade-border-strong);border-radius:var(--r-md);transition:border-color .18s,box-shadow .18s}
+:root:root:root .public-site .public-search:focus-within{border-color:var(--eade-wine);box-shadow:0 0 0 3px color-mix(in srgb,var(--eade-wine) 22%,transparent)}
+:root:root:root .public-site .public-search input{height:100%;font-size:16px}
+
+/* Cards that are links answer all in the same way. */
+:root:root:root .public-site :is(.public-person-card,.public-story-card,.public-door-card){border-radius:var(--r-md);transition:border-color .18s,background .18s,box-shadow .18s,transform .18s}
+:root:root:root .public-site :is(.public-content-card,.public-entity-card,.public-follow-grid>div,.public-info-card){border-radius:var(--r-md)}
+:root:root:root .public-site a:is(.public-person-card,.public-story-card,.public-door-card):hover{border-color:var(--eade-wine);box-shadow:0 4px 14px color-mix(in srgb,var(--eade-ink) 9%,transparent)}
+:root:root:root .public-site a:is(.public-person-card,.public-story-card,.public-door-card):hover :is(strong,h2,h3){color:var(--eade-wine)}
+:root:root:root .public-site a:is(.public-person-card,.public-story-card,.public-door-card):active{transform:scale(.99);box-shadow:none}
+.public-site a:is(.public-person-card,.public-story-card) svg.lucide-arrow-right{transition:transform .2s cubic-bezier(.22,1,.36,1)}
+.public-site a:is(.public-person-card,.public-story-card):hover svg.lucide-arrow-right{transform:translateX(3px)}
+
+:root:root:root .public-site .public-story-card :is(.public-primary,.public-secondary){min-height:var(--ctl-small);padding:0 12px;font-size:var(--fs-sm);white-space:nowrap}
+@media (min-width:651px){.public-site .people-facet{grid-template-columns:88px minmax(0,1fr)}}
+.public-site .home-atlas-stats>span:first-child{padding-left:0}
+
+/* The index of sections is the same in people, dynasties and territories. */
+:root:root:root .public-site :is(.dynasty-nav,.territory-nav,.public-person-nav){display:flex;flex-wrap:wrap;gap:0 22px;padding-block:5px}
+:root:root:root .public-site :is(.dynasty-nav,.territory-nav,.public-person-nav)>a{display:inline-flex;align-items:center;min-height:36px;color:var(--eade-wine);font:600 var(--fs-sm)/1.2 var(--eade-sans);text-decoration:underline transparent;text-underline-offset:5px;transition:text-decoration-color .18s}
+:root:root:root .public-site :is(.dynasty-nav,.territory-nav,.public-person-nav)>a:hover{text-decoration-color:currentColor}
+
+/* Focus. The header stays on top, so what receives focus or a link must stop below it. */
+:root:has(.public-site){scroll-padding-top:84px}
+:root:root:root :is(.public-site,.site-header,.site-footer) :is(a,button,summary,select):focus-visible{outline:2px solid var(--eade-wine);outline-offset:3px}
+
+/* Margins */
+:root:root:root .public-site :is(.public-person-grid,.public-story-grid,.public-entity-grid,.public-follow-grid,.public-door-grid,.public-info-grid,.public-person-columns){gap:var(--gap-card)}
+:root:root:root .public-site .public-person-list{gap:12px}
+:root:root:root .public-site :is(.public-content-card,.public-story-card,.public-entity-card,.public-door-card){padding:20px}
+.public-section-heading{margin-bottom:22px}
+
+/* Small print inside a heading or a line never falls under 12 px. */
+:where(.public-site,.site-footer) small{font-size:max(12px,.86em)}
+
+/* Skip link */
+.skip-link{position:absolute;left:16px;top:-60px;z-index:200;padding:12px 18px;border-radius:var(--r-sm);background:var(--eade-wine-fill);color:#fff8e8;font:650 var(--fs-md)/1 var(--eade-sans);text-decoration:none}
+.skip-link:focus{top:11px}
+.skip-target{position:absolute;bottom:0;left:0;outline:0}
+
+@media (max-width:650px){
+  /* At 320 px a row of controls scrolls or wraps inside its card; it never widens the page. */
+  .public-site .people-facets{grid-template-columns:minmax(0,1fr)}
+  .public-site .people-order{max-width:100%;overflow-x:auto;scrollbar-width:none}
+  .public-site .people-order button{flex:none}
+  .public-site .house-filter select{min-width:0;width:100%;max-width:100%}
+  .public-site .public-reigns-head{flex-wrap:wrap}
+  /* Each group of filters is one line that scrolls sideways, so the list itself starts on the first screen. */
+  :root:root:root .public-site .people-facet{grid-template-columns:minmax(0,1fr);gap:4px}
+  :root:root:root .public-site :is(.people-facet>div:not(.territory-catalog-year),.people-alphabet){flex-wrap:nowrap;margin-inline:-14px;padding:2px 14px;overflow-x:auto;scrollbar-width:none}
+  :root:root:root .public-site :is(.people-facet,.people-alphabet) button{flex:none}
+  :root:root:root .public-site :is(.home-atlas-copy .public-hero-actions,.public-person-actions){display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+  /* On a phone the index is one line that scrolls sideways. */
+  :root:root:root .public-site :is(.dynasty-nav,.territory-nav,.public-person-nav){flex-wrap:nowrap;margin-inline:-16px;padding-inline:16px;overflow-x:auto;scrollbar-width:none}
+  :root:root:root .public-site :is(.dynasty-nav,.territory-nav,.public-person-nav)>a{flex:none;min-height:42px}
+  .public-site .home-atlas-stats>span:nth-child(odd){padding-left:0}
+  :root:root:root .public-site .home-atlas-copy .home-eyebrow{letter-spacing:.02em}
+  /* First the year, then what to do with it. */
+  :root:root:root .public-site .home-atlas-years{gap:14px}
+  :root:root:root .public-site .home-atlas-years>div{order:0}
+  :root:root:root .public-site .home-atlas-years>.home-atlas-open{order:1;flex:1 1 100%}
+  :root:root:root .public-site .public-story-card{min-height:0}
+  :root:root:root .public-site .public-hero-actions>*{width:auto;padding-inline:14px}
+}
+:root:root:root .public-site .museum-cover :is(a,button):focus-visible {outline-color:var(--brand-cream)}
+:root:root:root .public-site .museum-dialog figcaption a:focus-visible {outline-color:var(--eade-wine)}
+/* Fingers need larger targets than a pointer. */
+@media (pointer:coarse){
+  :root:root:root .public-site .site-header .site-nav a{min-height:44px;display:inline-flex;align-items:center}
+  :root:root:root .site-footer .site-footer-links a{min-height:44px;display:inline-flex;align-items:center}
+  :root{--ctl-small:44px;--ctl-chip:44px}
+  :root:root:root .public-site :is(.public-person-badges a,.public-entity-members a){min-height:44px}
+  :root:root:root .public-site :is(.dynasty-nav,.territory-nav,.public-person-nav)>a{min-height:44px}
+  :root:root:root .public-site .home-carousel-navigation button{width:44px;height:44px}
+  :root:root:root .public-site main summary{min-height:44px;align-content:center}
+  :root:root:root .public-site .claim-link a{display:inline-flex;align-items:center;min-height:32px}
+}
+@media (prefers-reduced-motion:reduce){:root:root:root .public-site :is(a,button,svg){transition:none}}
+html[data-eade-motion="reduce"] .public-site :is(a,button,svg){transition:none!important}

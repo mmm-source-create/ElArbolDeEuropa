@@ -25,7 +25,7 @@
 .territory-catalog-sections { display:grid; gap:clamp(1.75rem,4vw,2.75rem); }
 .territory-catalog-region { min-width:0; }
 .territory-catalog-region-head { display:flex; align-items:baseline; justify-content:space-between; gap:.75rem 1.25rem; margin-bottom:14px; padding-bottom:10px; border-bottom:1px solid var(--eade-border); }
-.territory-catalog-region-head h2 { margin:0; color:var(--eade-ink); font:500 clamp(1.4rem,2.6vw,1.75rem)/1.2 var(--eade-serif); }
+.territory-catalog-region-head h2 { margin:0; color:var(--eade-ink); font: 600 clamp(1.4rem,2.6vw,1.75rem)/1.2 var(--eade-display); }
 .territory-catalog-region-head h2 small { margin-left:10px; color:var(--eade-muted); font:600 var(--fs-xs,11px)/1 var(--eade-sans); }
 .territory-catalog-region-head button { display:inline-flex; flex:none; align-items:center; gap:5px; min-height:32px; padding:0; border:0; background:none; color:var(--eade-wine); font-weight:700; font-size:var(--fs-xs,11px); }
 .territory-catalog-region-head button:hover { text-decoration:underline; text-underline-offset:3px; }
@@ -42,7 +42,7 @@
 .territory-thumb-land { fill:var(--eade-paper-bright); }
 .territory-thumb-area { fill:var(--eade-wine); fill-opacity:.85; stroke:var(--eade-wine); stroke-width:.8; stroke-linejoin:round; }
 .territory-catalog-type { color:var(--eade-gold); font-size:var(--fs-2xs,10px); font-weight:800; line-height:1.3; letter-spacing:.6px; text-transform:uppercase; }
-.territory-catalog-card h3 { margin:0; font:600 var(--fs-xl,20px)/1.15 var(--eade-serif); }
+.territory-catalog-card h3 { margin:0; font: 600 var(--fs-xl,20px)/1.15 var(--eade-serif); }
 .public-site .territory-catalog-card h3 a { color:var(--eade-ink); text-decoration:none; }
 /* The whole card opens the record; the title is its only link. */
 .territory-catalog-card h3 a::after { content:''; position:absolute; inset:0; border-radius:inherit; }
@@ -56,7 +56,7 @@
 .territory-catalog-card:hover .territory-catalog-action { text-decoration:underline; text-underline-offset:3px; }
 
 .territory-catalog-directory { margin-top:clamp(2rem,5vw,3.25rem); padding:1.25rem 0; border-block:1px solid var(--eade-border); scroll-margin-top:6rem; }
-.territory-catalog-directory summary { cursor:pointer; color:var(--eade-ink); font:500 1.35rem/1.4 var(--eade-serif); }
+.territory-catalog-directory summary { cursor:pointer; color:var(--eade-ink); font: 500 1.35rem/1.4 var(--eade-serif); }
 .territory-catalog-directory summary span { color:var(--eade-muted); }
 .territory-catalog-directory > p { margin:1rem 0; color:var(--eade-muted); font-size:var(--fs-md,13px); line-height:1.6; }
 .territory-catalog-directory .people-index-group li { overflow-wrap:anywhere; }

@@ -36,12 +36,12 @@
 .atlas-timeline-reign.is-delegated{background-image:repeating-linear-gradient(45deg,transparent 0 3px,#ffffff88 3px 4px)}
 .atlas-timeline-person:hover .atlas-timeline-reign{transform:scaleY(1.5)}.atlas-timeline-person.is-selected{background:color-mix(in srgb,var(--eade-wine) 6%,transparent);outline:1px solid var(--eade-border);border-radius:var(--r-sm, 6px)}.atlas-timeline-person.is-selected .atlas-timeline-name{color:var(--eade-wine)}
 .atlas-timeline-year,.atlas-timeline-hover{position:absolute;top:0;bottom:0;border-left:2px solid var(--eade-wine);pointer-events:none;z-index:7}
-.atlas-timeline-year>b,.atlas-timeline-hover>b{position:sticky;top:36px;display:inline-block;margin-left:4px;padding:2px 6px;border-radius:var(--r-sm, 6px);background:var(--eade-wine-fill);color:var(--eade-paper-bright);font:600 var(--fs-2xs, 10px) var(--eade-sans)}
+.atlas-timeline-year>b,.atlas-timeline-hover>b{position:sticky;top:36px;display:inline-block;margin-left:4px;padding:2px 6px;border-radius:var(--r-sm, 6px);background:var(--eade-wine-fill);color:#fff8e8;font:600 var(--fs-2xs, 10px) var(--eade-sans)}
 .atlas-timeline-hover{border-left:1px dashed var(--eade-muted);z-index:6}.atlas-timeline-hover>b{top:3px;background:var(--eade-ink);color:var(--eade-paper-bright)}
 .atlas-timeline-footer{display:flex;flex-wrap:wrap;gap:6px 12px;padding:12px 16px;font:var(--fs-xs, 11px)/1.6 var(--eade-sans);color:var(--eade-muted);border-top:1px solid var(--eade-border)}
 .atlas-timeline-footer strong{color:var(--eade-ink)}
 .atlas-timeline-detail{display:flex;justify-content:space-between;gap:16px;padding:14px 16px;border-bottom:1px solid var(--eade-border);font:var(--fs-sm, 12px)/1.6 var(--eade-sans)}
-.atlas-timeline-detail h3{margin:4px 0;font:600 var(--fs-lg, 15px) var(--eade-serif)}.atlas-timeline-detail small{color:var(--eade-muted)}
+.atlas-timeline-detail h3{margin:4px 0;font: 600 var(--fs-lg, 15px) var(--eade-serif)}.atlas-timeline-detail small{color:var(--eade-muted)}
 .atlas-timeline-detail button{border:1px solid var(--eade-border);background:var(--eade-paper);color:var(--eade-wine);border-radius:var(--r-sm, 6px);font:var(--fs-xs, 11px) var(--eade-sans);cursor:pointer;margin-right:5px;padding:4px 8px;align-self:flex-start}
 .atlas-timeline-event-page{color:var(--eade-wine);font-weight:600;text-decoration:underline;text-underline-offset:2px}
 .atlas-timeline :is(button,[tabindex]):focus-visible{outline:2px solid var(--eade-wine);outline-offset:2px;z-index:8}

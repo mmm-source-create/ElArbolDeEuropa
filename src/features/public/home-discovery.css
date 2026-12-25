@@ -14,7 +14,7 @@
 .home-eyebrow{color:var(--eade-gold);font:650 var(--fs-2xs, 10px)/1.4 var(--eade-sans);text-transform:uppercase;letter-spacing:.12em}
 .home-discovery{padding:22px 0 36px!important;border-top:0!important}
 .home-discovery-heading{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:20px}
-.home-discovery-heading h2{margin:7px 0 0;color:var(--eade-ink);font:500 clamp(28px,3.1vw,39px)/1.15 var(--eade-serif);letter-spacing:-.025em}
+.home-discovery-heading h2{margin:7px 0 0;color:var(--eade-ink);font: 600 clamp(28px,3.1vw,39px)/1.15 var(--eade-display);letter-spacing:-.025em}
 .home-text-link{display:inline-flex;gap:7px;align-items:center;white-space:nowrap;color:var(--eade-wine)!important;font:600 var(--fs-xs, 11px)/1.5 var(--eade-sans);text-decoration:none}
 .home-text-link:hover{color:var(--eade-ink)!important}
 .home-discovery>.ui-segments{margin-bottom:21px}
@@ -28,13 +28,13 @@
 .home-portrait{display:grid;width:100%;height:100%;place-items:center;color:var(--eade-gold)}
 .home-portrait img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.22,1,.36,1)}
 .home-feature-person .home-feature-art::after,.home-feature-story .home-feature-art::after,.home-daily-art::after{content:"";position:absolute;inset:0;background:linear-gradient(#18191511,#18191599);pointer-events:none}
-.home-feature-index{position:absolute;bottom:16px;left:16px;color:#fff7e5;text-shadow:0 1px 3px #000c,0 0 10px #0008;font:500 var(--fs-sm, 12px)/1 var(--eade-serif);z-index:1}
+.home-feature-index{position:absolute;bottom:16px;left:16px;color:#fff7e5;text-shadow:0 1px 3px #000c,0 0 10px #0008;font: 500 var(--fs-sm, 12px)/1 var(--eade-serif);z-index:1}
 .home-feature-arrow{position:absolute;right:13px;bottom:13px;width:34px;height:34px;display:grid;place-items:center;border:1px solid #fff9ea66;border-radius:50%;color:#fff9ea;background:#201c161a;z-index:1;transition:transform .3s,background .3s}
 .home-feature-card:is(:hover,:focus-visible) .home-portrait img{transform:scale(1.045)}
 .home-feature-card:is(:hover,:focus-visible) .home-feature-arrow{transform:rotate(-35deg);background:#201c1644}
 .home-feature-copy{padding:16px 1px 0}
 .home-feature-copy>span{display:block;color:var(--eade-gold);font:650 var(--fs-2xs, 10px)/1.4 var(--eade-sans);text-transform:uppercase;letter-spacing:.1em}
-.home-feature-copy h3{margin:7px 0 6px;color:var(--eade-ink);font:500 var(--fs-2xl, 22px)/1.12 var(--eade-serif);letter-spacing:-.015em}
+.home-feature-copy h3{margin:7px 0 6px;color:var(--eade-ink);font: 600 var(--fs-display-sm)/1.12 var(--eade-display);letter-spacing:-.015em}
 .home-feature-copy p{margin:0;max-width:36ch;color:var(--eade-muted);font:var(--fs-sm, 12px)/1.5 var(--eade-sans)}
 .home-feature-story .home-feature-art{background:#514a36}
 .home-feature-story.story-tone-1 .home-feature-art{background:#653b35}
@@ -64,7 +64,7 @@
 .public-home .public-door-card:is(:hover,:focus-visible) .public-door-arrow{color:var(--eade-wine);transform:translateX(3px)}
 .public-home .home-quick-links{padding:8px 0 40px;border-top:0}
 .public-home .home-quick-links .public-section-heading{margin-bottom:18px}
-.public-home .home-quick-links .public-section-heading h2{font:500 clamp(26px,2.6vw,34px)/1.15 var(--eade-serif);letter-spacing:-.02em}
+.public-home .home-quick-links .public-section-heading h2{font: 600 clamp(26px,2.6vw,34px)/1.15 var(--eade-display);letter-spacing:-.02em}
 .public-home .public-about-strip{padding:24px 0 12px}
 .public-home .public-about-strip h2{font-size:var(--fs-3xl, 28px);max-width:34ch}
 .public-home .public-about-strip p{max-width:70ch;font-size:var(--fs-sm, 12px)}
@@ -77,12 +77,12 @@ html[data-eade-theme="dark"] .public-home{--home-art:#3a342a}
 
 /* Story covers in the light theme: a cream veil instead of the dark one, with the label and the arrow
    on cream chips so they stay readable over any painting. */
-html:not([data-eade-theme="dark"]) .home-feature-story .home-feature-art{background:#f7f1e3}
-html:not([data-eade-theme="dark"]) .home-feature-story .home-feature-art::after{background:linear-gradient(#f7f1e326,#f7f1e300 45%,#f7f1e34d)}
+html:not([data-eade-theme="dark"]) .home-feature-story .home-feature-art{background:#f7f3e9}
+html:not([data-eade-theme="dark"]) .home-feature-story .home-feature-art::after{background:linear-gradient(#f7f3e926,#f7f3e900 45%,#f7f3e94d)}
 html:not([data-eade-theme="dark"]) .home-story-portrait{opacity:.9}
 html:not([data-eade-theme="dark"]) .home-story-chapters{top:12px;left:12px;padding:6px 10px;border-radius:999px;background:#fffdf7eb;color:var(--eade-ink)}
 html:not([data-eade-theme="dark"]) .home-feature-story .home-feature-arrow{border-color:transparent;background:#fffdf7eb;color:var(--eade-wine)}
-html:not([data-eade-theme="dark"]) .home-feature-story:is(:hover,:focus-visible) .home-feature-arrow{background:#fffdf7}
+html:not([data-eade-theme="dark"]) .home-feature-story:is(:hover,:focus-visible) .home-feature-arrow{background:var(--eade-paper-bright)}
 
 /* V5.23 · Carrusel de personajes con más presencia: veinte retratos y tarjetas más altas. */
 .home-feature-art{height:clamp(300px,30vw,380px)}

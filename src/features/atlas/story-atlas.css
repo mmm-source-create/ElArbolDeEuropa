@@ -10,11 +10,11 @@
 .story-atlas-guide button:hover:not(:disabled){background:var(--eade-paper)}
 .story-atlas-guide :is(button,a,[tabindex]):focus-visible{outline:2px solid var(--eade-gold);outline-offset:2px}
 .story-atlas-chapter{flex-shrink:0}
-.story-atlas-chapter h2{font:400 var(--fs-xl,20px)/1.2 var(--eade-serif);color:var(--eade-ink);margin:8px 0 14px}
+.story-atlas-chapter h2{font: 400 var(--fs-xl,20px)/1.2 var(--eade-serif);color:var(--eade-ink);margin:8px 0 14px}
 .story-atlas-chapter h2>span{color:var(--eade-gold);margin-right:8px}
 .story-atlas-chapter nav{display:flex;flex-wrap:wrap;gap:5px;justify-content:space-between}
 .story-atlas-reading{overflow:auto;overscroll-behavior:contain;min-height:0;margin-top:8px;padding-right:8px}
-.story-atlas-reading p{font:var(--fs-lg,15px)/1.7 var(--eade-serif);margin:0;max-width:110ch;color:var(--eade-ink);white-space:pre-line}
+.story-atlas-reading p{font: var(--fs-lg,15px)/1.7 var(--eade-serif);margin:0;max-width:110ch;color:var(--eade-ink);white-space:pre-line}
 .story-atlas-selection{display:block;font-size:var(--fs-2xs,10px);margin-top:6px;flex-shrink:0}
 .story-atlas-progress{margin:4px 0 8px;height:3px;flex-shrink:0}
 .story-tree-stage .box.year-inactive{opacity:.72;filter:grayscale(.3)}

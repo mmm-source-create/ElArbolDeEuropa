@@ -23,17 +23,23 @@ test('Europa: cada entidad de gobierno tiene región y las coronas encabezan su 
   assert.equal(governmentRegion(rows.Kildare), 'Islas Británicas');
 });
 
-test('el selector ES | EN tiene la misma forma en el Atlas y en las páginas públicas', () => {
+test('la cabecera ofrece el otro idioma y un acceso directo al tema en ambas ediciones', () => {
   const shape = element => {
     const doc = new JSDOM(renderToString(element)).window.document;
-    return [...doc.querySelector('.site-language').children].map(node => `${node.className}:${node.textContent}`);
+    const button = doc.querySelector('.site-theme-toggle');
+    assert.ok(button.getAttribute('aria-label'));
+    assert.equal(button.type, 'button');
+    const [option] = doc.querySelectorAll('.site-language-option');
+    assert.equal(doc.querySelectorAll('.site-language-option').length, 1);
+    assert.ok(option.getAttribute('aria-label').startsWith(option.textContent));
+    return [option.tagName, option.textContent, option.getAttribute('href')];
   };
   const atlas = shape(React.createElement(SiteHeader, {variant: 'atlas', locale: 'es', onLanguageChange: () => {}, prerendered: true}));
   const publicPage = shape(React.createElement(SiteHeader, {locale: 'es', pathname: '/es/personas', prerendered: true}));
   const english = shape(React.createElement(SiteHeader, {locale: 'en', pathname: '/en/people', prerendered: true}));
-  assert.deepEqual(atlas, ['site-language-option active:ES', 'site-language-option:EN']);
-  assert.deepEqual(publicPage, atlas);
-  assert.deepEqual(english, ['site-language-option:ES', 'site-language-option active:EN']);
+  assert.deepEqual(atlas, ['BUTTON', 'EN', null]);
+  assert.deepEqual(publicPage, ['A', 'EN', '/en/people']);
+  assert.deepEqual(english, ['A', 'ES', '/es/personas']);
 });
 
 // src/generated is produced by the build and is not in the repository.

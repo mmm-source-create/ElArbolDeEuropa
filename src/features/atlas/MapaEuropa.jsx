@@ -35,7 +35,7 @@ import {SATELLITE_CLASSES, SATELLITE_OVERLORD} from '../../cartography/napoleoni
 import {DATE_EVENTS, UNDATED_REASONS} from '../../cartography/napoleonic/dates1815.js';
 import {civilRange, civilDay, personaEnDia} from '../../domain/time/dayModel.js';
 import { loadTextAsset, loadJsonAsset, forgetTextAsset } from "../../utils/loadAsset.js";
-import { clampMapViewBox, clipMapToBounds, fittedMapViewBox, mapControlLimits, resizeMapViewBox, zoomMapViewBox } from "./mapViewport.js";
+import { clampMapViewBox, clipMapToBounds, elementBounds, landsViewBox, fittedMapViewBox, mapControlLimits, resizeMapViewBox, zoomMapViewBox } from "./mapViewport.js";
 import { pilotImperialFrameFor, pilotLocationContext, mapSourceReference } from "../../cartography/locationMapPilot.js";
 import { withLayerSources } from "../../cartography/layerSources.js";
 import { buildPoliticalMapIndex, inspectMapRegion, mapAuthoritySources } from "../../cartography/politicalMapIndex.js";
@@ -107,6 +107,8 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
   const buscarElementoRef = useRef(null);
   const originalViewBoxRef = useRef(null);
   const initialViewBoxRef = useRef(null);
+  const movedRef = useRef(Boolean(initialViewport));
+  const framePaintedRef = useRef(null);
   const viewportRef = useRef(null);
   const dragRef = useRef(null);
   const suppressClickRef = useRef(false);
@@ -387,6 +389,7 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
               }
             }
             setPaintingLife(false);
+            framePaintedRef.current?.();
           }).catch(error => {
             if (cancelled || error.name === 'AbortError') return;
             setPaintingLife(false);
@@ -407,6 +410,7 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
   },[mapReady,panorama,showEmpire,imperialOverlayIds,mosaic,commonPaint]);
 
   const updateViewBox = useCallback((producer) => {
+    movedRef.current = true;
     setViewBox((current) => {
       if (!current || !originalViewBoxRef.current) return current;
       return clampMapViewBox(producer(current), originalViewBoxRef.current, viewportRef.current, MAP_MIN_ZOOM);
@@ -414,6 +418,7 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
   }, []);
 
   const zoomBy = useCallback((factor) => {
+    movedRef.current = true;
     setViewBox((current) => {
       const original = originalViewBoxRef.current;
       if (!current || !original) return current;
@@ -429,9 +434,23 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
     }));
   }, [updateViewBox]);
 
+  // 14.2.0 · On a stage that cannot show all Europe, the first view goes to the lands of the
+  // chosen person. It never moves a map that the reader has already moved.
+  const framePaintedLands = useCallback(() => {
+    const svg = containerRef.current?.querySelector('svg'), original = originalViewBoxRef.current;
+    if (!svg || !original || panorama || movedRef.current || !viewportRef.current) return;
+    const buscar = buscarElementoRef.current;
+    const boxes = [...pintadosRef.current].map(id => buscar?.(id)).filter(Boolean).map(node => elementBounds(node, svg)).filter(Boolean);
+    const lands = landsViewBox(boxes, original, viewportRef.current);
+    if (lands) setViewBox(clampMapViewBox(lands, original, viewportRef.current, MAP_MIN_ZOOM));
+  }, [panorama]);
+  framePaintedRef.current = framePaintedLands;
+
   const resetView = useCallback(() => {
     if (initialViewBoxRef.current) setViewBox({ ...initialViewBoxRef.current });
-  }, []);
+    movedRef.current = false;
+    framePaintedLands();
+  }, [framePaintedLands]);
 
   const handlePointerDown = (event) => {
     if (event.button !== 0 || event.target.closest(".mapa-toolbar")) return;
@@ -457,6 +476,7 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
     const deltaY = event.clientY - drag.startY;
     if (!drag.moved && Math.hypot(deltaX, deltaY) >= MAP_DRAG_THRESHOLD) {
       drag.moved = true;
+      movedRef.current = true;
       event.currentTarget.setPointerCapture?.(event.pointerId);
     }
     if (!drag.moved) return;

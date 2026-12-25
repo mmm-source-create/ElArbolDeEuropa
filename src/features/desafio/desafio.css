@@ -3,8 +3,8 @@
   background:
     radial-gradient(circle at 12% 8%, rgba(154, 109, 50, .08), transparent 34%),
     radial-gradient(circle at 88% 2%, rgba(122, 46, 46, .06), transparent 30%),
-    var(--eade-paper-soft, #FBF7EC);
-  color: var(--eade-ink, #2C2620);
+    var(--eade-paper-soft);
+  color: var(--eade-ink);
 }
 
 .desafio-page-main {
@@ -17,8 +17,8 @@
 .desafio-shell {
   width: min(980px, 100%);
   margin: 0 auto;
-  font-family: var(--eade-sans, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif);
-  color: var(--eade-ink, #2C2620);
+  font-family: var(--eade-sans);
+  color: var(--eade-ink);
   box-sizing: border-box;
 }
 
@@ -43,8 +43,8 @@
 .desafio-hub h1,
 .desafio-final h2,
 .desafio-question-card h2 {
-  font-family: var(--eade-serif, Georgia, serif);
-  color: var(--eade-ink, #2C2620);
+  font-family: var(--eade-serif);
+  color: var(--eade-ink);
 }
 
 .desafio-hub h1 {
@@ -58,7 +58,7 @@
 .desafio-intro {
   max-width: 680px;
   margin: 0 auto;
-  color: var(--eade-muted, #6B6350);
+  color: var(--eade-muted);
   font-size: var(--fs-lg, 15px);
   line-height: 1.7;
 }
@@ -72,7 +72,7 @@
   grid-template-columns: auto 58px 1fr;
   align-items: center;
   gap: 12px;
-  border: 1px solid var(--eade-border, #D8CEB7);
+  border: 1px solid var(--eade-border);
   border-radius: var(--eade-radius-md, 7px);
   background: rgba(255,253,247,.78);
   box-shadow: var(--eade-shadow-card, 0 8px 30px rgba(74,59,40,.08));
@@ -93,10 +93,10 @@
   border-radius: 50%;
   background: var(--eade-wine-fill);
   color: #FFF9EB;
-  font: 650 var(--fs-3xl, 28px)/1 var(--eade-serif, Georgia, serif);
+  font: 600 var(--fs-display-md)/1 var(--eade-display);
 }
 .desafio-level-card > div { display: grid; gap: 2px; }
-.desafio-level-card b { font: 650 var(--fs-lg, 15px)/1.15 var(--eade-serif, Georgia, serif); }
+.desafio-level-card b { font: 650 var(--fs-lg, 15px)/1.15 var(--eade-serif); }
 .desafio-level-card small { color: var(--eade-muted-soft, #8A7F65); font-size: var(--fs-2xs, 10px); }
 
 .desafio-mode-grid {
@@ -116,10 +116,10 @@
   flex-direction: column;
   align-items: flex-start;
   gap: 7px;
-  border: 1px solid var(--eade-border, #D8CEB7);
+  border: 1px solid var(--eade-border);
   border-radius: var(--r-md, 10px);
   background: rgba(255,253,247,.92);
-  color: var(--eade-ink, #2C2620);
+  color: var(--eade-ink);
   box-shadow: 0 10px 26px rgba(74,59,40,.06);
   cursor: pointer;
   text-align: left;
@@ -132,15 +132,15 @@
 }
 .desafio-mode-card.is-path {
   border-color: rgba(122,46,46,.42);
-  background: linear-gradient(145deg, #FFFDF7, #F8EFE1);
+  background: linear-gradient(145deg, var(--eade-paper-bright), #F8EFE1);
 }
 .desafio-mode-card.is-streak {
   border-color: rgba(161,107,42,.42);
-  background: linear-gradient(145deg, #FFFDF7, #FBF1DD);
+  background: linear-gradient(145deg, var(--eade-paper-bright), #FBF1DD);
 }
 .desafio-mode-card.is-daily {
   border-color: rgba(91,103,126,.34);
-  background: linear-gradient(145deg, #FFFDF7, #F2F1EA);
+  background: linear-gradient(145deg, var(--eade-paper-bright), #F2F1EA);
 }
 .desafio-mode-icon {
   width: 38px;
@@ -148,10 +148,10 @@
   display: grid;
   place-items: center;
   margin-bottom: 4px;
-  border: 1px solid var(--eade-border, #D8CEB7);
+  border: 1px solid var(--eade-border);
   border-radius: 50%;
   background: #F5EBD8;
-  color: var(--eade-wine, #7A2E2E);
+  color: var(--eade-wine);
 }
 .desafio-mode-card em {
   color: var(--eade-gold, #9A6D32);
@@ -162,10 +162,10 @@
   text-transform: uppercase;
 }
 .desafio-mode-card strong {
-  font: 650 var(--fs-2xl, 22px)/1.08 var(--eade-serif, Georgia, serif);
+  font: 600 var(--fs-display-sm)/1.08 var(--eade-display);
 }
 .desafio-mode-card > span:not(.desafio-mode-icon) {
-  color: var(--eade-muted, #6B6350);
+  color: var(--eade-muted);
   font-size: var(--fs-xs, 11px);
   font-weight: 720;
 }
@@ -199,8 +199,8 @@
   background: rgba(255,255,255,.46);
 }
 .desafio-stat strong {
-  font: 650 var(--fs-2xl, 22px)/1 var(--eade-serif, Georgia, serif);
-  color: var(--eade-wine, #7A2E2E);
+  font: 600 var(--fs-display-sm)/1 var(--eade-display);
+  color: var(--eade-wine);
 }
 .desafio-stat > span {
   color: var(--eade-muted-soft, #8A7F65);
@@ -237,7 +237,7 @@
 }
 .desafio-progress-row > div:first-child { display: grid; gap: 3px; text-align: left; }
 .desafio-progress-row > div:first-child > strong {
-  color: var(--eade-ink, #2C2620);
+  color: var(--eade-ink);
   font-size: var(--fs-sm, 12px);
 }
 .desafio-camino-status {
@@ -245,16 +245,16 @@
   align-items: center;
   justify-content: flex-end;
   gap: 10px;
-  color: var(--eade-muted, #6B6350);
+  color: var(--eade-muted);
   font-size: var(--fs-2xs, 10px);
 }
 .desafio-camino-status > b {
   min-width: 74px;
   text-align: right;
-  color: var(--eade-wine, #7A2E2E);
+  color: var(--eade-wine);
 }
 .desafio-lives { display: inline-flex; gap: 3px; }
-.desafio-lives .is-live { color: var(--eade-wine, #7A2E2E); }
+.desafio-lives .is-live { color: var(--eade-wine); }
 .desafio-lives .is-lost { color: #CFC5B3; }
 .desafio-combo {
   display: inline-flex;
@@ -287,7 +287,7 @@
 
 .desafio-question-card {
   padding: clamp(18px, 3vw, 30px);
-  border: 1px solid var(--eade-border, #D8CEB7);
+  border: 1px solid var(--eade-border);
   border-radius: var(--r-md, 10px);
   background: rgba(255,253,247,.96);
   box-shadow: var(--eade-shadow-card, 0 8px 30px rgba(74,59,40,.08));
@@ -335,10 +335,10 @@
   display: flex;
   align-items: center;
   gap: 12px;
-  border: 1px solid #D8CEB7;
+  border: 1px solid var(--eade-border);
   border-radius: var(--r-md, 10px);
-  background: #FFFDF7;
-  color: var(--eade-ink, #2C2620);
+  background: var(--eade-paper-bright);
+  color: var(--eade-ink);
   cursor: pointer;
   text-align: left;
   transition: transform .15s ease, border-color .15s ease, background .15s ease, opacity .15s ease;
@@ -371,7 +371,7 @@
   gap: 3px;
 }
 .desafio-option-copy strong {
-  font: 650 var(--fs-lg, 15px)/1.16 var(--eade-serif, Georgia, serif);
+  font: 650 var(--fs-lg, 15px)/1.16 var(--eade-serif);
 }
 .desafio-option-copy small {
   overflow: hidden;
@@ -413,7 +413,7 @@
   display: grid;
   place-items: center;
   color: #8F7658;
-  font: 650 var(--fs-2xl, 22px)/1 var(--eade-serif, Georgia, serif);
+  font: 600 var(--fs-display-sm)/1 var(--eade-display);
 }
 
 .desafio-order-grid {
@@ -430,17 +430,17 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  border: 1px solid #D8CEB7;
+  border: 1px solid var(--eade-border);
   border-radius: var(--r-md, 10px);
-  background: #FFFDF7;
-  color: var(--eade-ink, #2C2620);
+  background: var(--eade-paper-bright);
+  color: var(--eade-ink);
   cursor: pointer;
   text-align: left;
 }
 .desafio-order-card:hover:not(:disabled) { border-color: #A99576; background: #FBF5E8; }
-.desafio-order-card.is-picked { border-color: var(--eade-wine, #7A2E2E); box-shadow: inset 0 0 0 1px rgba(122,46,46,.18); }
+.desafio-order-card.is-picked { border-color: var(--eade-wine); box-shadow: inset 0 0 0 1px rgba(122,46,46,.18); }
 .desafio-order-card > span:nth-child(2) { min-width: 0; display: grid; gap: 3px; }
-.desafio-order-card strong { font: 650 var(--fs-lg, 15px)/1.15 var(--eade-serif, Georgia, serif); }
+.desafio-order-card strong { font: 650 var(--fs-lg, 15px)/1.15 var(--eade-serif); }
 .desafio-order-card small { color: var(--eade-muted-soft, #8A7F65); font-size: var(--fs-2xs, 10px); }
 .desafio-order-card > b {
   position: absolute;
@@ -572,12 +572,12 @@
   justify-content: center;
   gap: 6px;
   border-radius: var(--r-sm, 6px);
-  font: 750 var(--fs-2xs, 10px)/1 var(--eade-sans, sans-serif);
+  font: 750 var(--fs-2xs, 10px)/1 var(--eade-sans);
   cursor: pointer;
   text-decoration: none;
 }
 .desafio-primary {
-  border: 1px solid var(--eade-wine, #7A2E2E);
+  border: 1px solid var(--eade-wine);
   background: var(--eade-wine-fill);
   color: #FFF9EB;
 }
@@ -585,7 +585,7 @@
 .desafio-secondary,
 .desafio-back {
   border: 1px solid #D3C5A9;
-  background: #FFFDF7;
+  background: var(--eade-paper-bright);
   color: var(--eade-muted);
 }
 .desafio-back { margin-bottom: 14px; }
@@ -615,8 +615,8 @@
   gap: 6px;
 }
 .desafio-score strong {
-  font: 650 58px/1 var(--eade-serif, Georgia, serif);
-  color: var(--eade-wine, #7A2E2E);
+  font: 600 58px/1 var(--eade-display);
+  color: var(--eade-wine);
 }
 .desafio-score span { color: var(--eade-muted-soft, #8A7F65); font-size: var(--fs-lg, 15px); }
 .desafio-score-streak { align-items: center; color: #A35D35; }
@@ -638,7 +638,7 @@
   max-width: 640px;
   margin: 18px auto;
   padding: 13px;
-  border: 1px solid #D8CEB7;
+  border: 1px solid var(--eade-border);
   border-radius: var(--r-md, 10px);
   background: rgba(255,253,247,.8);
 }
@@ -659,7 +659,7 @@
   gap: 4px;
   border: 1px solid #D7CCB5;
   border-radius: 999px;
-  background: #FFFDF7;
+  background: var(--eade-paper-bright);
   color: var(--eade-muted);
   font-size: var(--fs-2xs, 10px);
   cursor: pointer;
@@ -771,7 +771,7 @@
    ========================================== */
 .desafio-mode-card.is-portrait {
   border-color: rgba(85, 107, 91, .38);
-  background: linear-gradient(145deg, #FFFDF7, #EEF3E9);
+  background: linear-gradient(145deg, var(--eade-paper-bright), #EEF3E9);
 }
 
 .desafio-portrait-card {
@@ -802,7 +802,7 @@
 
 .desafio-portrait-stage > span {
   color: var(--eade-muted-soft);
-  font: 650 72px/1 var(--eade-serif, Georgia, serif);
+  font: 600 72px/1 var(--eade-display);
 }
 
 .desafio-name-entry {
@@ -829,7 +829,7 @@
   gap: 9px;
   border: 1px solid #CFC4AA;
   border-radius: var(--r-sm, 6px);
-  background: #FFFDF7;
+  background: var(--eade-paper-bright);
   color: var(--eade-wine);
   box-sizing: border-box;
 }
@@ -845,8 +845,8 @@
   border: 0;
   outline: 0;
   background: transparent;
-  color: #2C2620;
-  font: 600 var(--fs-lg, 15px)/1.2 var(--eade-sans, sans-serif);
+  color: var(--eade-ink);
+  font: 600 var(--fs-lg, 15px)/1.2 var(--eade-sans);
 }
 
 .desafio-name-input input::placeholder { color: #A29782; font-weight: 500; }
@@ -861,9 +861,9 @@
 .desafio-name-suggestions {
   margin-top: 8px;
   overflow: hidden;
-  border: 1px solid #D8CEB7;
+  border: 1px solid var(--eade-border);
   border-radius: var(--r-sm, 6px);
-  background: #FFFDF7;
+  background: var(--eade-paper-bright);
   box-shadow: 0 10px 24px rgba(65, 51, 34, .09);
 }
 
@@ -884,7 +884,7 @@
 .desafio-name-suggestions button:last-child { border-bottom: 0; }
 .desafio-name-suggestions button:hover,
 .desafio-name-suggestions button:focus-visible { background: #F6EFDF; outline: 0; }
-.desafio-name-suggestions strong { font: 650 var(--fs-md, 13px)/1.2 var(--eade-serif, Georgia, serif); }
+.desafio-name-suggestions strong { font: 650 var(--fs-md, 13px)/1.2 var(--eade-serif); }
 .desafio-name-suggestions span { color: var(--eade-muted-soft); font-size: var(--fs-2xs, 10px); text-align: right; }
 .desafio-name-empty { padding: 11px; color: var(--eade-muted-soft); font-size: var(--fs-2xs, 10px); }
 
@@ -896,9 +896,9 @@
   display: flex;
   align-items: center;
   gap: 14px;
-  border: 1px solid #D8CEB7;
+  border: 1px solid var(--eade-border);
   border-radius: var(--r-md, 10px);
-  background: #FFFDF7;
+  background: var(--eade-paper-bright);
   text-align: left;
   box-sizing: border-box;
 }

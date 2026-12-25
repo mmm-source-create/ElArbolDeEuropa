@@ -15,7 +15,7 @@ const root=fileURLToPath(new URL('../',import.meta.url));
 const realSample=process.env.EADE_SSG_SAMPLE?path.resolve(process.env.EADE_SSG_SAMPLE):null;
 const realSamplePages=realSample?JSON.parse(await fs.readFile(path.join(realSample,'report.json'),'utf8')).pages:[];
 const dom=new JSDOM('<!doctype html><html><head></head><body></body></html>',{url:'https://www.treeofeurope.eu/es/'});
-for(const name of ['window','document','navigator','HTMLElement','HTMLInputElement','Event','MouseEvent'])Object.defineProperty(globalThis,name,{value:name==='window'?dom.window:dom.window[name],configurable:true,writable:true});
+for(const name of ['window','document','navigator','HTMLElement','HTMLInputElement','Event','MouseEvent','CustomEvent','MutationObserver'])Object.defineProperty(globalThis,name,{value:name==='window'?dom.window:dom.window[name],configurable:true,writable:true});
 globalThis.IS_REACT_ACT_ENVIRONMENT=true;
 dom.window.HTMLElement.prototype.scrollIntoView=function(){this.dataset.scrolled='true';};
 let runtime,temp,publicCss,requests=[];
@@ -196,4 +196,33 @@ test('una ficha inglesa de territorio o dinastía conserva el HTML e hidrata sus
    assert.ok(node.querySelector(control),path);
   });
  }
+});
+
+test('el acceso al tema y Configuración comparten la preferencia y respetan los demás ajustes', async () => {
+  const key = 'eade.preferences.v1';
+  const original = {theme: 'light', textSize: 'large', motion: 'reduce', treeView: 'list'};
+  window.localStorage.setItem(key, JSON.stringify(original));
+  document.documentElement.dataset.eadeTheme = 'light';
+  try {
+    await hydrated(person, async node => {
+      const shortcut = node.querySelector('.site-theme-toggle');
+      assert.equal(shortcut.getAttribute('aria-label'), 'Cambiar al modo oscuro');
+      await act(async () => shortcut.click());
+      assert.equal(document.documentElement.dataset.eadeTheme, 'dark');
+      assert.equal(shortcut.getAttribute('aria-label'), 'Cambiar al modo claro');
+      assert.deepEqual(JSON.parse(window.localStorage.getItem(key)), {...original, theme: 'dark'});
+      await act(async () => node.querySelector('.settings-trigger').click());
+      const theme = node.querySelector('.settings-field select');
+      assert.equal(theme.value, 'dark');
+      await act(async () => {
+        theme.value = 'light';
+        theme.dispatchEvent(new window.Event('change', {bubbles: true}));
+      });
+      assert.equal(shortcut.getAttribute('aria-label'), 'Cambiar al modo oscuro');
+      assert.deepEqual(JSON.parse(window.localStorage.getItem(key)), original);
+    });
+  } finally {
+    window.localStorage.removeItem(key);
+    for (const name of ['eadeTheme','eadeTextSize','eadeMotion','eadeTreeView']) delete document.documentElement.dataset[name];
+  }
 });

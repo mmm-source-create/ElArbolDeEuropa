@@ -4,7 +4,9 @@ import {uniqueSources, canonicalSourceIndex, uniqueIndexes} from '../../content/
 // the map of its year and to the page of its day, the explanation with links to the people it names, its
 // protagonists, houses, territories and stories, and the sources of each section.
 import {ClaimLink} from '../../components/ClaimLink.jsx';
-import React from 'react';
+import React, {useState} from 'react';
+import MuseumCover from './MuseumCover.jsx';
+import {ArrowDown, ArrowLeft, ArrowRight, Map as MapIcon, Search} from 'lucide-react';
 import {usePublicMeta, Breadcrumbs, PersonaMiniCard} from './publicShared.jsx';
 import SiteHeader from '../../components/SiteHeader.jsx';
 import SiteFooter from '../../components/SiteFooter.jsx';
@@ -13,6 +15,7 @@ import {dayPath} from './onThisDayDates.js';
 import {eventKind, formatEventDate, eventCalendarLabel, eventDateNotes} from './eventDates.js';
 export {eventKind, formatEventDate} from './eventDates.js';
 import Linked, {linkedParts} from './LinkedText.jsx';
+import {EXHIBITED} from '../../content/eventos/exhibit.js';
 import {EVENT_INDEX, EVENT_INDEX_SLUG} from '../../content/eventos/rutas.js';
 import {yearPath, yearPageNear} from '../../content/anios/rutas.js';
 import './events.css';
@@ -20,12 +23,23 @@ import './events.css';
 const calendarLabel = eventCalendarLabel;
 
 
-function Page({locale, path, children}) {
+function Page({locale, path, opening, children}) {
   return <div className="public-site">
     <SiteHeader locale={locale} pathname={path} prerendered/>
-    <main className="public-main public-catalog event-page">{children}</main>
+    <main className="event-page">
+      {opening}
+      <div className="public-main public-catalog">{children}</div>
+    </main>
     <SiteFooter locale={locale}/>
   </div>;
+}
+
+function Step({event, rel, label}) {
+  if (!event) return <span/>;
+  return <a href={event.path} rel={rel}>
+    {event.imagen && <img src={event.imagen.src} alt="" width={event.imagen.width} height={event.imagen.height} loading="lazy" decoding="async"/>}
+    <span><small>{label} · {event.anio}</small><strong>{event.nombre}</strong></span>
+  </a>;
 }
 
 function Marriage({data, locale, tr}) {
@@ -61,28 +75,27 @@ export default function EventPage({data, locale = 'es'}) {
   const [, month, day] = (data.fecha?.valor || '').split('-').map(Number);
   const calendar = calendarLabel(data.fecha, locale);
   const dateNotes = eventDateNotes(data.fecha, locale);
-  const home = en ? '/en' : '/es';
   const nearYear = yearPageNear(data.anio);
-  return <Page locale={locale} path={data.path}>
-    <Breadcrumbs locale={locale} items={[{label: tr('Inicio', 'Home'), href: home}, {label: tr('Acontecimientos', 'Events'), href: EVENT_INDEX[locale]}, {label: data.nombre}]}/>
-    <header className="public-page-title event-page-head">
-      <span>{eventKind(data.tipo, locale)} · {data.anio}</span>
+  const opening = <MuseumCover item={data} locale={locale} tr={tr}>
+    <header className="museum-copy">
+      <p className="museum-kind">{eventKind(data.tipo, locale)} · {formatEventDate(data.fecha, locale) || data.anio}</p>
       <h1>{data.nombre}</h1>
-      <p className="event-page-summary"><Linked parts={summaryParts}/></p>
-      <dl className="event-page-facts">
-        <div><dt>{tr('Fecha', 'Date')}</dt><dd>{data.fecha.precision === 'dia' && month && day ? <a href={dayPath({month, day}, locale)}>{formatEventDate(data.fecha, locale)}</a> : formatEventDate(data.fecha, locale)}{calendar && <small> · {calendar}</small>}{data.fechaFuente && <small> · <a href={data.fechaFuente.url} target="_blank" rel="noreferrer">{tr('Fuente de la fecha', 'Source for the date')}</a></small>}</dd></div>
-        {!!dateNotes.length && <div className="event-date-note"><dt>{tr('Datación', 'Dating')}</dt><dd>{dateNotes.join(' ')}</dd></div>}
-        {data.lugar && <div><dt>{tr('Lugar', 'Place')}</dt><dd>{data.lugar}</dd></div>}
-      </dl>
-      <p className="event-page-actions">{!data.matrimonio && !!data.consecuencias?.length && <><a className="event-page-map" href="#consecuencias">{tr('Consecuencias políticas','Political consequences')} ↓</a>{' '}</>}<a className="event-page-map" href={data.mapa}>{tr(`Ver Europa en ${data.anio} en el mapa`, `See Europe in ${data.anio} on the map`)}</a>{nearYear && <> <a className="event-page-map" href={yearPath(nearYear, locale)}>{tr(`Europa en ${nearYear}`, `Europe in ${nearYear}`)}</a></>}</p>
+      <p className="museum-summary"><Linked parts={summaryParts}/></p>
+      <div className="museum-actions">
+        <a className="museum-primary" href={data.mapa}><MapIcon size={17} aria-hidden="true"/>{tr(`Mapa de ${data.anio}`, `Map of ${data.anio}`)}</a>
+        {!data.matrimonio && !!data.consecuencias?.length &&
+          <a href="#consecuencias">{tr('Consecuencias','Consequences')}<ArrowDown size={16} aria-hidden="true"/></a>}
+      </div>
     </header>
+  </MuseumCover>;
+  return <Page locale={locale} path={data.path} opening={opening}>
+    <dl className="event-page-facts">
+      <div><dt>{tr('Fecha', 'Date')}</dt><dd>{data.fecha.precision === 'dia' && month && day ? <a href={dayPath({month, day}, locale)}>{formatEventDate(data.fecha, locale)}</a> : formatEventDate(data.fecha, locale)}{calendar && <small> · {calendar}</small>}{data.fechaFuente && <small> · <a href={data.fechaFuente.url} target="_blank" rel="noreferrer">{tr('Fuente de la fecha', 'Source for the date')}</a></small>}</dd></div>
+      {!!dateNotes.length && <div className="event-date-note"><dt>{tr('Datación', 'Dating')}</dt><dd>{dateNotes.join(' ')}</dd></div>}
+      {data.lugar && <div><dt>{tr('Lugar', 'Place')}</dt><dd>{data.lugar}</dd></div>}
+      {nearYear && <div><dt>{tr('Contexto','Context')}</dt><dd><a href={yearPath(nearYear, locale)}>{tr(`Europa en ${nearYear}`, `Europe in ${nearYear}`)}</a></dd></div>}
+    </dl>
     {data.matrimonio && <Marriage data={data} locale={locale} tr={tr}/>}
-    {data.imagen && <figure className="event-artwork">
-      <a href={data.imagen.source} target="_blank" rel="noreferrer" aria-label={tr('Consultar la obra y sus créditos', 'View the artwork and its credits')}>
-        <img src={data.imagen.src} srcSet={data.imagen.srcSet} sizes="(max-width: 720px) 92vw, 1100px" width={data.imagen.width} height={data.imagen.height} alt={data.imagen.alt} fetchPriority="high" decoding="async"/>
-      </a>
-      <figcaption><strong>{data.imagen.title}</strong><span>{data.imagen.caption}</span><small>{data.imagen.artist} · {data.imagen.date} · {data.imagen.collection} · <a href={data.imagen.licenseUrl} target="_blank" rel="noreferrer">{data.imagen.license}</a> · <a href={data.imagen.source} target="_blank" rel="noreferrer">{tr('Fuente y créditos', 'Source and credits')}</a></small></figcaption>
-    </figure>}
     <div className="event-page-body">
       <article className="public-long-bio event-page-text" aria-label={tr('Qué ocurrió', 'What happened')}>
         {data.secciones.map((part, index) => <section key={part.titulo} id={`evidence-section-${index+1}`}>
@@ -116,37 +129,77 @@ export default function EventPage({data, locale = 'es'}) {
       {uniqueSources([data.fechaFuente, ...data.fuentes]).map(f => <li key={f.url}><a href={f.url} target="_blank" rel="noreferrer">{f.titulo}</a>{f.localizador && <small> · {f.localizador}</small>}</li>)}
     </ul></section>
     <nav className="event-page-steps" aria-label={tr('Otros acontecimientos', 'Other events')}>
-      {data.anterior ? <a href={data.anterior.path} rel="prev">← {data.anterior.nombre} ({data.anterior.anio})</a> : <span/>}
-      {data.siguiente ? <a href={data.siguiente.path} rel="next">{data.siguiente.nombre} ({data.siguiente.anio}) →</a> : <span/>}
+      <Step event={data.anterior} rel="prev" label={tr('Anterior', 'Previous')}/>
+      <Step event={data.siguiente} rel="next" label={tr('Siguiente', 'Next')}/>
     </nav>
   </Page>;
+}
+
+// The kinds a reader looks for; the page of each event keeps its precise one.
+const GROUPS = [
+  ['battles', 'Batallas y conquistas', 'Battles and conquests', ['batalla', 'conquista', 'revuelta']],
+  ['marriages', 'Bodas dinásticas', 'Dynastic marriages', ['matrimonio']],
+  ['treaties', 'Tratados y uniones', 'Treaties and unions', ['tratado', 'union', 'reparto']],
+  ['crowns', 'Coronas y leyes', 'Crowns and laws', ['eleccion', 'sucesion', 'coronacion', 'ley', 'sancion', 'dieta']],
+];
+const plain = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX'];
+const centuryOf = item => Math.floor((item.anio - 1) / 100) + 1;
+const ordinal = n => `${n}${n % 10 === 1 && n !== 11 ? 'st' : n % 10 === 2 && n !== 12 ? 'nd' : n % 10 === 3 && n !== 13 ? 'rd' : 'th'}`;
+
+function Exhibit({items, locale, tr}) {
+  const [shown, setShown] = useState(0);
+  const item = items[shown], go = step => setShown((shown + step + items.length) % items.length);
+  return <MuseumCover item={item} locale={locale} tr={tr} index>
+    <div className="museum-copy">
+      <div aria-live="polite" aria-atomic="true">
+        <p className="museum-kind">{eventKind(item.tipo, locale)} · {formatEventDate(item.fecha, locale) || item.anio}</p>
+        <h2>{item.nombre}</h2>
+        <p className="museum-summary">{item.resumen}</p>
+      </div>
+      <div className="museum-actions"><a className="museum-primary" href={item.path}>{tr('Ver el acontecimiento', 'See the event')}<ArrowRight size={16} aria-hidden="true"/></a></div>
+      <div className="event-reel" role="group" aria-label={tr('Elegir obra', 'Choose artwork')}>
+        <button type="button" onClick={() => go(-1)} aria-label={tr('Obra anterior', 'Previous work')}><ArrowLeft size={18}/></button>
+        {items.map((other, index) => <button key={other.id} type="button" className="event-reel-work" aria-pressed={index === shown} aria-label={other.nombre} onClick={() => setShown(index)}><img src={other.imagen.src} alt="" width={other.imagen.width} height={other.imagen.height} decoding="async"/></button>)}
+        <button type="button" onClick={() => go(1)} aria-label={tr('Obra siguiente', 'Next work')}><ArrowRight size={18}/></button>
+      </div>
+    </div>
+  </MuseumCover>;
 }
 
 export function EventsIndexPage({data, locale = 'es'}) {
   const en = locale === 'en', tr = (es, english) => en ? english : es;
   usePublicMeta(catalogMeta(EVENT_INDEX_SLUG[locale], data));
-  const centuries = [...new Set(data.items.map(item => Math.floor((item.anio - 1) / 100) + 1))];
+  const [group, setGroup] = useState(null);
+  const [query, setQuery] = useState('');
+  const kinds = GROUPS.find(([key]) => key === group)?.[3];
+  const words = plain(query).split(/\s+/).filter(Boolean);
+  const items = data.items.filter(item => (!kinds || kinds.includes(item.tipo)) && words.every(word => plain([item.nombre, item.alias, item.lugar, item.anio].flat().join(' ')).includes(word)));
+  const centuries = [...new Set(items.map(centuryOf))];
+  const exhibited = EXHIBITED.map(id => data.items.find(item => item.id === id)).filter(item => item?.imagen);
   const home = en ? '/en' : '/es';
-  const roman = n => ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX'][n] || String(n);
-  return <Page locale={locale} path={EVENT_INDEX[locale]}>
+  return <Page locale={locale} path={EVENT_INDEX[locale]} opening={exhibited.length ? <Exhibit items={exhibited} locale={locale} tr={tr}/> : null}>
     <Breadcrumbs locale={locale} items={[{label: tr('Inicio', 'Home'), href: home}, {label: tr('Acontecimientos', 'Events')}]}/>
-    <section className="public-page-title"><span>{tr('Acontecimientos', 'Events')}</span><h1>{data.nombre}</h1>
-      <p>{tr(`${data.items.length} acontecimientos con página propia, entre ellos matrimonios, batallas y tratados. Así se explica qué ocurrió, quiénes intervinieron y en qué fuentes se apoya cada dato.`, `${data.items.length} events, including marriages, battles and treaties. Explore the people involved and the sources for each account.`)}</p></section>
-    <nav className="event-highlights" aria-label={tr('Selección de acontecimientos','Selected events')}>
-      {[['marriages',tr('Matrimonios dinásticos','Dynastic marriages'),item=>item.tipo==='matrimonio'],
-        ['pacts',tr('Tratados y sucesiones','Treaties and successions'),item=>['tratado','union','reparto','sancion','ley','eleccion','sucesion'].includes(item.tipo)],
-        ['consequences',tr('Batallas y sucesiones','Battles and successions'),item=>['nancy-1477','bosworth-1485','mohacs-1526'].includes(item.id)]
-      ].map(([key,title,include])=><section className="public-content-card" key={key}>
-        <h2>{title}</h2>
-        {data.items.filter(include).map(item=><a key={item.id} href={item.path}><span>{item.anio}</span> {item.nombre}</a>)}
-      </section>)}
-    </nav>
+    <section id="event-list" className="event-index-head"><h1>{data.nombre}</h1>
+      <p>{tr(`${data.items.length} acontecimientos con página propia. Cada uno cuenta qué ocurrió, quiénes intervinieron y en qué fuentes se apoya cada dato.`, `${data.items.length} events with a page of their own. Each explains what happened, who took part and the sources for each account.`)}</p></section>
+    <div className="event-index-tools">
+      <label className="public-search"><Search size={16} aria-hidden="true"/><input value={query} onChange={event => setQuery(event.target.value)} placeholder={tr('Nombre, lugar o año', 'Name, place or year')} aria-label={tr('Buscar acontecimientos', 'Search events')}/></label>
+      <div className="people-facet"><div role="group" aria-label={tr('Tipo de acontecimiento', 'Kind of event')}>
+        <button type="button" aria-pressed={!group} onClick={() => setGroup(null)}>{tr('Todos', 'All')}<small>{data.items.length}</small></button>
+        {GROUPS.map(([key, es, english, types]) => <button key={key} type="button" aria-pressed={group === key} onClick={() => setGroup(group === key ? null : key)}>{tr(es, english)}<small>{data.items.filter(item => types.includes(item.tipo)).length}</small></button>)}
+      </div></div>
+      {centuries.length > 1 && <nav className="event-index-jump" aria-label={tr('Ir a un siglo', 'Go to a century')}>{centuries.map(century => <a key={century} href={`#siglo-${century}`}>{en ? ordinal(century) : ROMAN[century]}</a>)}</nav>}
+    </div>
+    <p role="status">{tr(`${items.length} acontecimientos`, `${items.length} events`)}</p>
+    {!items.length && <p className="event-index-empty">{tr('Ningún acontecimiento coincide. Prueba con otro nombre o quita el filtro.', 'No event matches. Try another name or remove the filter.')}</p>}
     {centuries.map(century => <section key={century} className="event-index-century" aria-labelledby={`siglo-${century}`}>
-      <h2 id={`siglo-${century}`}>{en ? `${century}${century % 10 === 1 && century !== 11 ? 'st' : century % 10 === 2 && century !== 12 ? 'nd' : century % 10 === 3 && century !== 13 ? 'rd' : 'th'} century` : `Siglo ${roman(century)}`}</h2>
-      <ol className="event-index-list">{data.items.filter(item => Math.floor((item.anio - 1) / 100) + 1 === century).map(item => <li key={item.id}>
-        <span className="event-index-year">{item.anio}</span>
-        <div><a href={item.path}>{item.nombre}</a><small>{eventKind(item.tipo, locale)} · {formatEventDate(item.fecha, locale)}{item.lugar ? ` · ${item.lugar}` : ''}</small><p>{item.resumen}</p></div>
-      </li>)}</ol>
+      <h2 id={`siglo-${century}`}>{en ? `${ordinal(century)} century` : `Siglo ${ROMAN[century]}`}</h2>
+      <ol className="event-gallery">{items.filter(item => centuryOf(item) === century).map(item => <li key={item.id}><a href={item.path}>
+        {item.imagen && <span className="event-gallery-art"><img src={item.imagen.src} alt="" width={item.imagen.width} height={item.imagen.height} loading="lazy" decoding="async"/></span>}
+        <small>{eventKind(item.tipo, locale)} · {formatEventDate(item.fecha, locale)}</small>
+        <h3>{item.nombre}</h3>
+        <p>{item.resumen}</p>
+      </a></li>)}</ol>
     </section>)}
   </Page>;
 }

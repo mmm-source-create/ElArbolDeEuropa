@@ -5,7 +5,7 @@
 .europe-heading{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:0 0 24px}
 .europe-heading>div:first-child{min-width:0;flex:1}
 .europe-heading span,.europe-section-heading>div>span{font:600 var(--fs-2xs, 10px) var(--eade-sans);letter-spacing:.12em;text-transform:uppercase;color:var(--eade-muted)}
-.europe-heading h1{font:500 clamp(30px,4vw,52px)/1.1 var(--eade-serif);margin:8px 0 12px}
+.europe-heading h1{font: 600 clamp(30px,4vw,52px)/1.1 var(--eade-display);margin:8px 0 12px}
 .europe-heading h1 em{font-style:normal;color:var(--eade-wine)}
 .europe-heading p{margin:0;color:var(--eade-muted);font-size:var(--fs-md, 13px)}
 .europe-imprecise{display:block;color:#8d7f68;font:italic var(--fs-2xs, 10px) var(--eade-sans)}
@@ -13,7 +13,7 @@
 .europe-datebar-main{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .europe-datebar-value{display:grid;min-width:190px;padding:4px 10px;border-radius:var(--r-sm, 6px);cursor:default}
 .europe-datebar-value:focus-visible{outline:2px solid var(--eade-wine);outline-offset:2px}
-.europe-datebar-value strong{font:500 var(--fs-xl, 18px)/1.2 var(--eade-serif);color:var(--eade-wine)}
+.europe-datebar-value strong{font: 500 var(--fs-xl, 18px)/1.2 var(--eade-serif);color:var(--eade-wine)}
 .europe-datebar-value small{font:var(--fs-2xs, 10px) var(--eade-sans);color:var(--eade-muted)}
 .europe-datebar-months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px}
 .europe-datebar-months button{padding:5px 0;border:1px solid var(--eade-border);border-radius:var(--r-sm, 6px);background:var(--eade-paper);color:var(--eade-muted);font:var(--fs-2xs, 10px) var(--eade-sans);cursor:pointer}
@@ -25,11 +25,11 @@
 .europe-month-changes>ol{list-style:none;padding:0;margin:12px 0 0}
 .europe-month-changes>ol>li{border-top:1px solid var(--eade-border);padding:12px 0;font:var(--fs-sm, 12px)/1.6 var(--eade-sans)}
 .europe-month-changes>ol>li>small{display:block;color:var(--eade-muted);font-size:var(--fs-2xs, 10px)}
-.europe-month-changes>ol>li>button{border:0;background:none;padding:3px 0;font:600 var(--fs-md, 13px)/1.3 var(--eade-serif);color:var(--eade-ink);cursor:pointer;text-align:left}
+.europe-month-changes>ol>li>button{border:0;background:none;padding:3px 0;font: 600 var(--fs-md, 13px)/1.3 var(--eade-serif);color:var(--eade-ink);cursor:pointer;text-align:left}
 .europe-month-changes>ol>li>p{margin:3px 0;color:var(--eade-ink)}
 .europe-month-changes a{color:var(--eade-wine);font-size:var(--fs-xs, 11px)}
 .europe-month-imprecise{margin-top:14px;padding:12px 14px;border-left:3px solid #8d7f68;background:color-mix(in srgb,#8d7f68 10%,transparent);font:var(--fs-sm, 12px)/1.6 var(--eade-sans)}
-.europe-month-imprecise h3{margin:0 0 4px;font:600 var(--fs-md, 13px) var(--eade-serif)}
+.europe-month-imprecise h3{margin:0 0 4px;font: 600 var(--fs-md, 13px) var(--eade-serif)}
 .europe-month-imprecise p{margin:0 0 6px;color:var(--eade-muted)}
 .europe-month-imprecise li{margin:4px 0}
 .europe-month-imprecise li small{display:block;color:var(--eade-muted)}
@@ -43,13 +43,13 @@
 .europe-map-unavailable{padding:40px;background:var(--eade-paper)}
 .europe-events{padding:20px;background:var(--eade-paper-bright);border:1px solid var(--eade-border);border-radius:var(--r-md, 10px);max-height:620px;overflow:auto}
 .europe-section-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
-.europe-section-heading h2{font:500 var(--fs-2xl, 22px)/1.3 var(--eade-serif);margin:5px 0 12px}
+.europe-section-heading h2{font: 600 var(--fs-display-sm)/1.3 var(--eade-display);margin:5px 0 12px}
 .europe-section-heading>b{font-size:var(--fs-2xl, 22px);color:var(--eade-wine)}
 .europe-panorama :is(input,select){background:var(--eade-paper);color:var(--eade-ink);border:1px solid var(--eade-border);padding:8px 10px;border-radius:var(--r-sm, 6px);font:var(--fs-sm, 12px) var(--eade-sans);max-width:100%}
 .europe-events ol{list-style:none;padding:0;margin:16px 0 0}
 .europe-events li{border-top:1px solid var(--eade-border);padding:16px 0}
 .europe-events li>small{color:var(--eade-muted);font-size:var(--fs-2xs, 10px)}
-.europe-events li>button{display:block;border:0;background:none;padding:5px 0;font:600 var(--fs-lg, 15px)/1.3 var(--eade-serif);color:var(--eade-ink);text-align:left;cursor:pointer}
+.europe-events li>button{display:block;border:0;background:none;padding:5px 0;font: 600 var(--fs-lg, 15px)/1.3 var(--eade-serif);color:var(--eade-ink);text-align:left;cursor:pointer}
 .europe-events li>p{font:var(--fs-sm, 12px)/1.65 var(--eade-sans);color:var(--eade-muted);margin:5px 0}
 .europe-event-people{display:flex;flex-wrap:wrap;gap:5px}
 .europe-event-people button,.europe-more{font:var(--fs-xs, 11px) var(--eade-sans);padding:7px 10px;border:1px solid var(--eade-border);border-radius:16px;background:var(--eade-paper);color:var(--eade-wine);cursor:pointer}
@@ -61,8 +61,8 @@
 .europe-person-grid>article:hover{transform:translateY(-3px);border-color:var(--eade-wine)}
 .europe-person-card{display:flex;gap:14px;align-items:flex-start;width:100%;border:0;background:none;color:var(--eade-ink);text-align:left;padding:16px;cursor:pointer}
 .europe-person-card>img,.europe-person-initial{width:66px;height:86px;object-fit:cover;border-radius:var(--r-sm, 6px);flex-shrink:0;background:var(--eade-paper)}
-.europe-person-initial{display:grid;place-items:center;font:36px var(--eade-serif);color:var(--eade-muted)}
-.europe-person-card strong{display:block;font:600 var(--fs-xl, 18px)/1.3 var(--eade-serif)}
+.europe-person-initial{display:grid;place-items:center;font: 600 36px var(--eade-display);color:var(--eade-muted)}
+.europe-person-card strong{display:block;font: 600 var(--fs-xl, 18px)/1.3 var(--eade-serif)}
 .europe-person-card small{display:block;color:var(--eade-wine);font:var(--fs-xs, 11px)/1.5 var(--eade-sans);margin:7px 0}
 .europe-person-card>span>span{font:var(--fs-xs, 11px)/1.5 var(--eade-sans);color:var(--eade-muted)}
 .europe-person-context{padding:0 16px 14px;font:var(--fs-2xs, 10px)/1.6 var(--eade-sans)}
@@ -71,16 +71,16 @@
 .europe-more{margin-top:14px}
 .europe-section-heading label{display:grid;gap:5px;font:var(--fs-2xs, 10px) var(--eade-sans);color:var(--eade-muted)}
 .europe-region{margin-top:26px}
-.europe-region>h3{display:flex;align-items:baseline;gap:10px;margin:0;padding-bottom:10px;border-bottom:1px solid var(--eade-border-strong);font:500 var(--fs-2xl, 22px)/1.2 var(--eade-serif)}
+.europe-region>h3{display:flex;align-items:baseline;gap:10px;margin:0;padding-bottom:10px;border-bottom:1px solid var(--eade-border-strong);font: 600 var(--fs-display-sm)/1.2 var(--eade-display)}
 .europe-region>h3>span{color:var(--eade-muted);font:600 var(--fs-xs, 11px) var(--eade-sans);font-variant-numeric:tabular-nums}
 .europe-ruler-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:14px}
 .europe-entity{background:var(--eade-paper-bright);border:1px solid var(--eade-border);border-left:4px solid var(--entity-color);border-radius:var(--r-md, 10px);padding:14px 16px 6px;content-visibility:auto;contain-intrinsic-size:auto 150px}
-.europe-entity>h4{display:flex;align-items:center;gap:8px;font:600 var(--fs-xl, 18px)/1.25 var(--eade-serif);margin:0 0 10px}
+.europe-entity>h4{display:flex;align-items:center;gap:8px;font: 600 var(--fs-xl, 18px)/1.25 var(--eade-serif);margin:0 0 10px}
 .europe-entity>h4>i{display:none}
 .europe-ruler-list{list-style:none;padding:0;margin-top:12px;gap:0 28px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
 .europe-entity-row{display:grid;grid-template-columns:8px minmax(90px,.8fr) minmax(0,1.6fr);align-items:baseline;gap:10px;padding:9px 0;border-bottom:1px solid var(--eade-border);font:var(--fs-sm, 12px)/1.45 var(--eade-sans)}
 .europe-entity-row>i{width:8px;height:8px;border-radius:50%;background:var(--entity-color);align-self:center}
-.europe-entity-row>h4{margin:0;font:600 var(--fs-md, 13px)/1.35 var(--eade-serif);color:var(--eade-ink)}
+.europe-entity-row>h4{margin:0;font: 600 var(--fs-md, 13px)/1.35 var(--eade-serif);color:var(--eade-ink)}
 .europe-entity-row button{padding:0;border:0;background:none;color:var(--eade-wine);font:600 var(--fs-sm, 12px)/1.45 var(--eade-sans);text-align:left;cursor:pointer}
 .europe-entity-row button:hover{text-decoration:underline}
 .europe-entity-row small{color:var(--eade-muted);font-size:var(--fs-xs, 11px)}
@@ -143,10 +143,10 @@
 .europe-person-context details a:hover{color:var(--eade-wine-dark)}
 /* 7.0.6 · «En este mes» above the year's chronology. */
 .europe-month-chronology{margin-top:14px;padding:12px 14px;background:var(--eade-paper);border:1px solid var(--eade-border);border-radius:var(--r-sm, 8px)}
-.europe-month-chronology>h3,.europe-events-year{margin:0;font:600 var(--fs-md, 13px)/1.3 var(--eade-serif);color:var(--eade-ink)}
+.europe-month-chronology>h3,.europe-events-year{margin:0;font: 600 var(--fs-md, 13px)/1.3 var(--eade-serif);color:var(--eade-ink)}
 .europe-month-chronology>h3>small{margin-left:6px;font:var(--fs-2xs, 10px) var(--eade-sans);color:var(--eade-muted)}
 .europe-events .europe-month-chronology ol{margin-top:8px}
 .europe-events .europe-month-chronology li{padding:10px 0}
-.europe-events li>p.europe-month-chronology-title{margin:3px 0;font:600 var(--fs-md, 13px)/1.35 var(--eade-serif);color:var(--eade-ink)}
+.europe-events li>p.europe-month-chronology-title{margin:3px 0;font: 600 var(--fs-md, 13px)/1.35 var(--eade-serif);color:var(--eade-ink)}
 .europe-month-chronology li>a{display:block;margin-top:4px;color:var(--eade-wine);font-size:var(--fs-xs, 11px)}
 .europe-events-year{margin-top:18px}

@@ -1,0 +1,156 @@
+/* The room stays dark in both themes. Reading surfaces below follow the visitor's preference. */
+.museum-cover {
+  --wall-ink: #fffbef;
+  --wall-muted: var(--brand-cream);
+  --header-space: 66px;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  min-height: max(635px, calc(100svh - var(--header-space)));
+  gap: 120px;
+  padding: 38px 7% 64px;
+  color: var(--wall-ink);
+  background: #27150e;
+  overflow-wrap: anywhere;
+}
+.museum-image {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--focus-wide);
+}
+.museum-cover:not(.is-framed)::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, #110b088c, #110b0817 72%),
+    linear-gradient(0deg, #110a07fc, #110a0799 34%, #110a0705 70%, #110a07b8);
+}
+.museum-guide, .museum-actions {display:flex; align-items:center; flex-wrap:wrap; gap:14px}
+.museum-guide {width:100%; justify-content:space-between}
+.museum-guide > a, .museum-info, .museum-actions a, .museum-dialog button {
+  display:inline-flex; align-items:center; justify-content:center; gap:10px;
+  min-height:44px; margin:0; color:inherit; font:600 14px/1.3 var(--eade-sans);
+  cursor:pointer; text-decoration:none;
+}
+.museum-guide > a {text-shadow:0 1px 5px #140b06}
+.museum-guide > a:hover {text-decoration:underline; text-underline-offset:4px}
+.museum-info, .museum-actions a {
+  padding:10px 19px; border:1px solid #fff9e780; border-radius:999px;
+  background:#1a110ca8; font-size:13px;
+}
+.museum-copy {position:relative; width:min(100%, 840px); text-shadow:0 1px 9px #0f09068c}
+/* Keep the text legible when dates and names wrap high into a pale image. */
+.museum-cover:not(.is-framed) .museum-copy::before {
+  content:""; position:absolute; inset:-48px -4vw -12px -7vw; z-index:-1;
+  background:linear-gradient(180deg,transparent 0,#130d0940 12%,#130d0910 80%,transparent);
+  mask-image:linear-gradient(to right,#000 76%,transparent);
+}
+.museum-copy :is(h1,h2) {
+  font:600 clamp(56px,7vw,114px)/1 var(--eade-display);
+  letter-spacing:-.04em; margin:0 0 0 -.04em; color:inherit; text-wrap:balance;
+}
+.museum-kind {
+  display:flex; align-items:center; gap:14px; margin:0 0 16px;
+  font:600 13px/1.5 var(--eade-sans); letter-spacing:.14em; text-transform:uppercase;
+  color:var(--wall-muted);
+}
+.museum-kind::before {content:''; flex:none; width:38px; height:1px; background:currentColor}
+.museum-summary {margin:19px 0; max-width:54ch; font:400 19px/1.53 var(--eade-sans)}
+.public-site .museum-summary a {color:inherit; text-decoration:underline; text-underline-offset:3px; text-decoration-color:#fffbef99}
+.public-site .museum-summary a:is(:hover, :focus-visible) {color:inherit; text-decoration-color:currentColor}
+.museum-actions {margin-top:28px; text-shadow:none}
+.museum-actions a {font-size:15px; border-radius:var(--r-sm); padding:10px 22px; min-height:51px; background:#1a110c66}
+.museum-info:hover, .museum-actions a:hover {background:#27150ed9; border-color:currentColor}
+.museum-actions .museum-primary {background:var(--wall-ink); color:#221916; border-color:transparent}
+.museum-actions .museum-primary:hover {background:var(--brand-cream); border-color:transparent}
+.museum-cover.is-gallery {padding-bottom:36px; gap:100px}
+.museum-cover .event-reel {flex-wrap:wrap}
+.event-reel button:not(.event-reel-work) {background:#1a110ca8}
+#event-list {scroll-margin-top:145px}
+
+/* Use the original dimensions to limit enlargement for small or indivisible works. */
+.museum-cover.is-framed {
+  display:grid; grid-template-columns:minmax(0, 4fr) minmax(0, 5fr); align-items:center;
+  gap:32px 5vw; min-height:0; background:radial-gradient(ellipse at 18% 44%,#602b27,#281211);
+}
+.is-framed .museum-guide {grid-column:1/-1}
+.is-framed .museum-image {
+  position:static; justify-self:center; width:min(100%, var(--frame-width)); height:auto;
+  max-height:62svh; object-fit:contain; object-position:center;
+  padding:8px; background:var(--brand-cream); box-shadow:0 14px 36px #16080799;
+}
+.is-framed .museum-copy :is(h1,h2) {font-size:clamp(44px,5vw,84px)}
+.is-framed .museum-guide + .museum-copy {grid-column:1/-1}
+
+.museum-dialog {
+  width:min(1100px,94%); max-height:92dvh; padding:0; border:0;
+  border-radius:var(--r-md); color:var(--eade-ink); background:var(--eade-paper-bright);
+  overscroll-behavior:contain;
+}
+html:has(.museum-dialog[open]) {overflow:hidden}
+.museum-dialog form {position:sticky; top:0; display:flex; justify-content:flex-end; background:#191410}
+.museum-dialog button {width:48px; background:none; border:none; color:var(--wall-ink)}
+.museum-dialog button:hover {background:var(--brand-wine)}
+.museum-dialog::backdrop {background:#100c09dc}
+.museum-dialog .event-artwork {border:none; border-radius:0; margin:0}
+.museum-dialog .event-artwork>a {padding:0 12px 20px; background:#191410}
+.museum-dialog .event-artwork img {width:auto; height:auto; max-width:100%; max-height:60dvh; object-fit:contain}
+.museum-dialog .event-artwork figcaption {padding:20px; font:400 15px/1.5 var(--eade-sans)}
+.museum-dialog .event-artwork strong {font:600 28px/1.1 var(--eade-display)}
+.museum-dialog .event-artwork small {font-size:14px}
+.event-page .event-page-facts {
+  display:flex; flex-wrap:wrap; align-items:baseline; gap:8px 32px;
+  margin:0 0 32px; padding:0 0 24px; border-bottom:1px solid var(--eade-border); overflow-wrap:anywhere;
+}
+.event-page .event-page-facts div {justify-content:start; gap:4px 12px}
+.event-page .event-page-facts a {margin:0}
+.event-page .event-index-tools input::placeholder {color:var(--eade-muted);opacity:1}
+@media (max-width:370px) {
+  .museum-cover {--header-space:124px}
+  .event-page .event-index-jump {display:grid; grid-template-columns:repeat(4,1fr)}
+}
+@media (max-width:370px) and (pointer:coarse) {
+  .museum-cover {--header-space:148px}
+}
+@media (min-width:371px) and (max-width:1150px) {
+  .museum-cover {--header-space:94px}
+}
+@media (max-width:860px) {
+  .museum-cover.is-framed {display:flex; gap:28px}
+  .is-framed .museum-image {max-width:100%; max-height:42svh}
+  .museum-image {object-position:var(--focus-narrow)}
+}
+@media (max-width:640px) {
+  .museum-cover {
+    min-height:calc(100svh - var(--header-space)); padding:20px 5.6% 33px; gap:170px;
+  }
+  .museum-cover:not(.is-framed)::after {
+    background:linear-gradient(0deg,#140f0cfa,#1a120fe6 36%,#140d096b 58%,#16090500 78%,#160905b8);
+  }
+  .museum-guide {gap:6px; flex-wrap:nowrap}
+  .museum-cover:not(.is-framed) .museum-copy::before {mask-image:none;right:-5.6vw}
+  .museum-info, .museum-guide>a {padding:0; font-size:13px; gap:6px}
+  .museum-info {font-size:12px; padding:6px 12px}
+  .museum-guide svg, .museum-actions svg {flex:none}
+  .museum-copy :is(h1,h2), .is-framed .museum-copy h1 {font-size:clamp(39px,12.4vw,70px)}
+  .museum-kind {font-size:12px; letter-spacing:.09em; gap:10px; margin-bottom:13px}
+  .museum-summary {font-size:16px; margin:14px 0 20px}
+  .museum-actions {gap:10px; margin:0}
+  .museum-actions a {font-size:13px; padding:0 12px; min-height:45px; gap:7px}
+  .museum-cover.is-gallery {gap:135px; padding-bottom:24px}
+  .museum-cover .event-reel {margin-top:24px; flex-wrap:nowrap}
+  .museum-cover .event-reel-work {min-width:24px}
+}
+@media (max-width:360px) {
+  .museum-guide > a {font-size:12px}
+  .museum-info {padding:4px 9px}
+  .museum-actions a {padding:4px 8px; font-size:12px}
+}

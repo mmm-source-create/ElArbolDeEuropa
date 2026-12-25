@@ -8,6 +8,7 @@ compilar, empieza por el [README del proyecto](../README.md).
 - [Próximas actualizaciones / Upcoming updates](NEXT_UPDATES.md).
 - [Organización y mantenimiento del índice territorial](territory-index.md).
 
+- [Estilo visual: letra y color de toda la web](estilo-visual.md).
 - [Uso del Atlas, historias y desafíos](ATLAS.md).
 - [Contrato de personas, mandatos y cartografía](data-model.md).
 - [Fechas precisas, calendarios y acontecimientos / Historical dates](historical-dates.md).
