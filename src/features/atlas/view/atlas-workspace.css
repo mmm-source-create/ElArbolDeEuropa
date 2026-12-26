@@ -60,6 +60,8 @@ html[data-eade-theme] .wrap.wrap.wrap .atlas-map-enlarge:is(:hover,:focus-visibl
 /* 4 · Filtros: se abren encima del lienzo, sin mover el árbol.
    Sin `grid-area:auto` se colocan respecto a la segunda fila de la rejilla, fuera de la pantalla. */
 html[data-eade-theme] .wrap.wrap.wrap .workspace-grid>.workspace-sidebar{grid-area:auto;position:absolute;top:10px;left:10px;z-index:12;width:290px;height:calc(var(--workspace-stage-height) - 20px);min-height:0;margin:0;padding:0;overflow:hidden;border:1px solid var(--eade-border-strong);border-radius:var(--r-md);background:var(--eade-paper);box-shadow:0 8px 28px #2c262026}
+/* Un árbol pequeño empieza a la izquierda: se aparta lo que quepa para no quedar bajo el panel. */
+@media(min-width:701px){html[data-eade-theme] .wrap.wrap.wrap .workspace-grid:has(>.workspace-sidebar) .tree-canvas-frame{margin-left:clamp(0px,calc(100% - var(--tree-people-width)),310px)}}
 html[data-eade-theme] .wrap.wrap.wrap .workspace-sidebar .workspace-filter-panel{height:100%;max-height:none;border:0}
 html[data-eade-theme] .wrap.wrap.wrap .workspace-sidebar .panel-head{display:flex;align-items:center;gap:8px}
 html[data-eade-theme] .wrap.wrap.wrap .atlas-filters-close{display:grid;place-items:center;width:32px;height:32px;margin-left:auto;border:0;border-radius:var(--r-sm);background:transparent;color:var(--eade-ink);cursor:pointer}

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { layoutRows, visibleRowRange, centeredScroll } from '../src/features/atlas/virtualRows.js';
+import { layoutRows, visibleRowRange, centeredScroll, personToReveal } from '../src/features/atlas/virtualRows.js';
 import { sanitizeSession, readAtlasSession, writeAtlasSession, shouldResumeAtlas, ATLAS_SESSION_KEY } from '../src/features/atlas/atlasSession.js';
 import { SOURCES, sourcesForPerson, FUENTES_TERRITORIOS } from '../src/content/sources.js';
 import { TERRITORIOS } from '../src/data/territorios.js';
@@ -78,4 +78,14 @@ test('al reanudar una historia también se conserva el estado al que volver al s
   assert.equal(state.historiaSnapshot.seleccionId,'CARLOS5');assert.deepEqual(state.historiaSnapshot.territorios,['Castilla']);
   assert.equal(state.historiaSnapshot.anioGlobal,1530);assert.equal(state.historiaSnapshot.rutaAnterior,'/es/?atlas=1');
   assert.equal(sanitizeSession({version:1,historiaSnapshot:{rutaAnterior:'//externo.example'}}).historiaSnapshot.rutaAnterior,'/es/?atlas=1');
+});
+
+test('al filtrar, el árbol busca a alguien solo si la ventana ha quedado vacía', () => {
+  const positions = {cerca: {x: 1000, y: 0, w: 100, h: 50}, lejos: {x: 5000, y: 0, w: 100, h: 50}};
+  const view = {left: 0, top: 0, width: 800, height: 600};
+  assert.equal(personToReveal(positions, ['cerca', 'lejos'], {...view, left: 700}), null);
+  assert.equal(personToReveal(positions, ['cerca', 'lejos'], view), 'cerca');
+  assert.equal(personToReveal(positions, ['cerca', 'lejos'], view, 'lejos'), 'lejos');
+  assert.equal(personToReveal(positions, ['cerca', 'lejos'], view, 'filtrada'), 'cerca');
+  assert.equal(personToReveal(positions, [], view), null);
 });
