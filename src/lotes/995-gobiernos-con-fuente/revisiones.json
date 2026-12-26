@@ -92,7 +92,7 @@
    }
   ]
  },
- "person:CONRADO4HOH:government:Alemania:1251:1254:Rey de Romanos": {
+ "person:CONRADO4HOH:government:Alemania:1250:1254:Rey de Romanos": {
   "reviewedAt": "2026-12-21",
   "editor": "El Árbol de Europa",
   "certainty": "documented",
@@ -1397,7 +1397,7 @@
    }
   ]
  },
- "person:MAXIM2:government:Bohemia:1565:1576:Rey": {
+ "person:MAXIM2:government:Bohemia:1564:1576:Rey": {
   "reviewedAt": "2026-12-21",
   "editor": "El Árbol de Europa",
   "certainty": "approximate",
@@ -1410,7 +1410,7 @@
    }
   ]
  },
- "person:MAXIM2:government:Alemania:1565:1576:Rey de Romanos": {
+ "person:MAXIM2:government:Alemania:1564:1576:Rey de Romanos": {
   "reviewedAt": "2026-12-21",
   "editor": "El Árbol de Europa",
   "certainty": "approximate",
@@ -1423,7 +1423,7 @@
    }
   ]
  },
- "person:MAXIM2:government:Hungría:1565:1576:Rey": {
+ "person:MAXIM2:government:Hungría:1564:1576:Rey": {
   "reviewedAt": "2026-12-21",
   "editor": "El Árbol de Europa",
   "certainty": "approximate",
@@ -1436,7 +1436,7 @@
    }
   ]
  },
- "person:MAXIM2:government:Croacia:1565:1576:Rey": {
+ "person:MAXIM2:government:Croacia:1564:1576:Rey": {
   "reviewedAt": "2026-12-21",
   "editor": "El Árbol de Europa",
   "certainty": "approximate",
@@ -1449,7 +1449,7 @@
    }
   ]
  },
- "person:MAXIM2:government:Eslavonia:1565:1576:Rey": {
+ "person:MAXIM2:government:Eslavonia:1564:1576:Rey": {
   "reviewedAt": "2026-12-21",
   "editor": "El Árbol de Europa",
   "certainty": "approximate",
@@ -1581,7 +1581,7 @@
    }
   ]
  },
- "person:JOSE1HRE:government:Hungría:1706:1711:Rey": {
+ "person:JOSE1HRE:government:Hungría:1705:1711:Rey": {
   "reviewedAt": "2026-12-21",
   "editor": "El Árbol de Europa",
   "certainty": "approximate",
@@ -1594,7 +1594,7 @@
    }
   ]
  },
- "person:JOSE1HRE:government:Alemania:1706:1711:Rey de Romanos": {
+ "person:JOSE1HRE:government:Alemania:1705:1711:Rey de Romanos": {
   "reviewedAt": "2026-12-21",
   "editor": "El Árbol de Europa",
   "certainty": "approximate",
@@ -1607,7 +1607,7 @@
    }
   ]
  },
- "person:JOSE1HRE:government:Croacia:1706:1711:Rey": {
+ "person:JOSE1HRE:government:Croacia:1705:1711:Rey": {
   "reviewedAt": "2026-12-21",
   "editor": "El Árbol de Europa",
   "certainty": "approximate",
@@ -1620,7 +1620,7 @@
    }
   ]
  },
- "person:JOSE1HRE:government:Eslavonia:1706:1711:Rey": {
+ "person:JOSE1HRE:government:Eslavonia:1705:1711:Rey": {
   "reviewedAt": "2026-12-21",
   "editor": "El Árbol de Europa",
   "certainty": "approximate",
@@ -1741,7 +1741,7 @@
    }
   ]
  },
- "person:LEOP1HRE:government:Hungría:1658:1705:Rey": {
+ "person:LEOP1HRE:government:Hungría:1657:1705:Rey": {
   "reviewedAt": "2026-12-21",
   "editor": "El Árbol de Europa",
   "certainty": "approximate",
@@ -1754,7 +1754,7 @@
    }
   ]
  },
- "person:LEOP1HRE:government:Croacia:1658:1705:Rey": {
+ "person:LEOP1HRE:government:Croacia:1657:1705:Rey": {
   "reviewedAt": "2026-12-21",
   "editor": "El Árbol de Europa",
   "certainty": "approximate",
@@ -1767,7 +1767,7 @@
    }
   ]
  },
- "person:LEOP1HRE:government:Eslavonia:1658:1705:Rey": {
+ "person:LEOP1HRE:government:Eslavonia:1657:1705:Rey": {
   "reviewedAt": "2026-12-21",
   "editor": "El Árbol de Europa",
   "certainty": "approximate",
@@ -2134,7 +2134,7 @@
    }
   ]
  },
- "person:FERN3HRE:government:Alemania:1638:1657:Rey de Romanos": {
+ "person:FERN3HRE:government:Alemania:1637:1657:Rey de Romanos": {
   "reviewedAt": "2026-12-21",
   "editor": "El Árbol de Europa",
   "certainty": "approximate",
@@ -2242,7 +2242,7 @@
    }
   ]
  },
- "person:RODOLFO2HRE:government:Hungría:1577:1608:Rey": {
+ "person:RODOLFO2HRE:government:Hungría:1576:1608:Rey": {
   "reviewedAt": "2026-12-21",
   "editor": "El Árbol de Europa",
   "certainty": "approximate",
@@ -2261,7 +2261,7 @@
    }
   ]
  },
- "person:RODOLFO2HRE:government:Croacia:1577:1608:Rey": {
+ "person:RODOLFO2HRE:government:Croacia:1576:1608:Rey": {
   "reviewedAt": "2026-12-21",
   "editor": "El Árbol de Europa",
   "certainty": "approximate",
@@ -2280,7 +2280,7 @@
    }
   ]
  },
- "person:RODOLFO2HRE:government:Eslavonia:1577:1608:Rey": {
+ "person:RODOLFO2HRE:government:Eslavonia:1576:1608:Rey": {
   "reviewedAt": "2026-12-21",
   "editor": "El Árbol de Europa",
   "certainty": "approximate",
@@ -2319,7 +2319,7 @@
    }
   ]
  },
- "person:RODOLFO2HRE:government:Bohemia:1577:1611:Rey": {
+ "person:RODOLFO2HRE:government:Bohemia:1576:1611:Rey": {
   "reviewedAt": "2026-12-21",
   "editor": "El Árbol de Europa",
   "certainty": "approximate",
@@ -3975,7 +3975,7 @@
    }
   ]
  },
- "person:GUILLERMOHOLANDA:government:Alemania:1255:1256:Rey de Romanos": {
+ "person:GUILLERMOHOLANDA:government:Alemania:1254:1256:Rey de Romanos": {
   "reviewedAt": "2026-12-21",
   "editor": "El Árbol de Europa",
   "certainty": "documented",
@@ -4793,7 +4793,7 @@
    }
   ]
  },
- "person:CARLOS1ANJ:government:Provenza:1268:1285:Conde": {
+ "person:CARLOS1ANJ:government:Provenza:1267:1285:Conde": {
   "reviewedAt": "2026-12-21",
   "editor": "El Árbol de Europa",
   "certainty": "approximate",
@@ -4996,7 +4996,7 @@
    }
   ]
  },
- "person:SEGIS2JAG:government:Lituania:1549:1572:Gran duque": {
+ "person:SEGIS2JAG:government:Lituania:1548:1572:Gran duque": {
   "reviewedAt": "2026-12-21",
   "editor": "El Árbol de Europa",
   "certainty": "approximate",

@@ -9,6 +9,7 @@ import DynastyArms from '../../components/DynastyArms.jsx';
 import Odometer from '../../ui/Odometer.jsx';
 import {documentaryLife} from '../../domain/time/documentaryDates.js';
 import {pickOfTheDay} from './dailyPick.js';
+import {KNOWN_PEOPLE, KNOWN_IDS} from '../../content/knownPeople.js';
 import {useState} from 'react';
 import '../../styles/theme.css';
 import './home-discovery.css';
@@ -44,6 +45,7 @@ const HOME_COPY = {
     travel: 'Viaja en el tiempo', readAbout: 'Lee sobre Europa en', mapOf: year => `Mapa de Europa en ${year}`,
     statsLabel: 'Resumen del proyecto', stats: ['personas', 'dinastías', 'territorios', 'historias guiadas'],
     dailyEyebrow: 'Persona del día', readBio: 'Leer su biografía', seeAtlas: 'Verla en el atlas',
+    knownEyebrow: 'Para empezar', knownTitle: 'Empieza por un nombre que te suene', knownFamily: 'Ver su familia', knownFamilyOf: name => `Ver la familia de ${name} en el atlas`,
     peopleEyebrow: 'Personas', peopleTitle: 'Figuras de seis siglos', allPeople: 'Todas las personas',
     dynastiesEyebrow: 'Dinastías', dynastiesTitle: 'Las casas que se repartieron Europa', allDynasties: 'Todas las dinastías', members: 'personas',
     storiesEyebrow: 'Historias', storiesTitle: 'Recorridos guiados', allStories: 'Todas las historias', chapters: 'capítulos', guided: 'Recorrido guiado',
@@ -60,6 +62,7 @@ const HOME_COPY = {
     travel: 'Travel in time', readAbout: 'Read about Europe in', mapOf: year => `Map of Europe in ${year}`,
     statsLabel: 'The complete Atlas', stats: ['people', 'dynasties', 'territories', 'guided stories'],
     dailyEyebrow: 'Person of the day', readBio: 'Read the biography', seeAtlas: 'See them in the Atlas',
+    knownEyebrow: 'Where to start', knownTitle: 'Start with a name you know', knownFamily: 'See the family', knownFamilyOf: name => `See the family of ${name} in the Atlas`,
     peopleEyebrow: 'People', peopleTitle: 'Figures from six centuries', allPeople: 'All people',
     dynastiesEyebrow: 'Dynasties', dynastiesTitle: 'The houses that divided Europe', allDynasties: 'All dynasties', members: 'people',
     storiesEyebrow: 'Stories', storiesTitle: 'Guided journeys', allStories: 'All stories', chapters: 'chapters', guided: 'Guided journey',
@@ -112,6 +115,28 @@ function DailyPerson({locale}) {
   </section>;
 }
 
+// Six well-known people right under the opening, each with a line that leads into the family.
+function KnownPeople({people, locale}) {
+  const en = locale === 'en', copy = HOME_COPY[en ? 'en' : 'es'];
+  const byId = new Map(people.map(person => [person.id, person]));
+  const known = KNOWN_PEOPLE.filter(person => byId.has(person.id));
+  if (!known.length) return null;
+  return <section className="home-known public-section" aria-labelledby="home-known-title">
+    <div className="home-discovery-heading"><div><span className="home-eyebrow">{copy.knownEyebrow}</span><h2 id="home-known-title">{copy.knownTitle}</h2></div></div>
+    <ul>{known.map(({id, es, en: english}) => {
+      const person = byId.get(id), path = person.path || `/es/persona/${encodeURIComponent(person.slug)}`;
+      return <li key={id}>
+        <a className="home-known-art" href={path} tabIndex={-1} aria-hidden="true"><Portrait id={id} name={person.nombre} locale={locale} sizes="(max-width: 650px) 96px, (max-width: 1100px) 30vw, 190px"/></a>
+        <div className="home-known-copy">
+          <h3><a href={path}>{person.nombre}</a></h3>
+          <p>{en ? english : es}</p>
+          <a className="home-text-link" href={`/${locale}?atlas=1&familia=${id}`} aria-label={copy.knownFamilyOf(person.nombre)}>{copy.knownFamily} <ArrowRight size={14}/></a>
+        </div>
+      </li>;
+    })}</ul>
+  </section>;
+}
+
 // Both editions share this layout; only the copy and the records differ.
 export function HomeContent({ data = HOME_DATA, locale = "es", title, onEnterAtlas, prerendered = false }) {
   // 6.0.11: the time line previews each year's map here; the button opens the Atlas.
@@ -123,6 +148,8 @@ export function HomeContent({ data = HOME_DATA, locale = "es", title, onEnterAtl
   const rulers = (en ? data?.rulersByYear?.[year] : data?.gobernantesPorAnio?.[year]) || (year === HOME_YEAR ? (en ? data?.rulersOfYear : data?.gobernantesAnio) : null);
   const warm = y => { if (typeof Image === 'function') new Image().src = mapImage(y, document.documentElement.dataset.eadeTheme === 'dark', typeof matchMedia === 'function' && matchMedia('(max-width: 980px)').matches); };
   const people = (en ? data?.people : data?.personasDestacadas) || [];
+  // The six names above the person of the day are not repeated in the carousel.
+  const morePeople = people.filter(person => !KNOWN_IDS.includes(person.id));
   const dynasties = (en ? data?.dynasties : data?.dinastiasCarrusel) || [];
   const stories = (en ? data?.stories : data?.historiasCarrusel || data?.historiasDestacadas) || [];
   const atlasYear = y => `${base}?atlas=1&anio=${y}&panel=europa`;
@@ -177,13 +204,15 @@ export function HomeContent({ data = HOME_DATA, locale = "es", title, onEnterAtl
           {["personas", "dinastias", "territorios", "historias"].map((key, index) => <span key={key}><strong><Odometer value={stats[key]} locale={locale}/></strong>{copy.stats[index]}</span>)}
         </div>
 
+        <KnownPeople people={people} locale={locale}/>
+
         <DailyPerson locale={locale}/>
 
         <OnThisDay locale={locale}/>
 
-        {!!people.length && <section className="home-discovery public-section">
+        {!!morePeople.length && <section className="home-discovery public-section">
           <SectionHead eyebrow={copy.peopleEyebrow} title={copy.peopleTitle} href={en ? '/en/people' : '/es/personas'} link={copy.allPeople}/>
-          <DiscoveryCarousel items={people} renderItem={personCard} label={copy.peopleTitle} locale={locale}/>
+          <DiscoveryCarousel items={morePeople} renderItem={personCard} label={copy.peopleTitle} locale={locale}/>
         </section>}
         {!!dynasties.length && <section className="home-discovery public-section">
           <SectionHead eyebrow={copy.dynastiesEyebrow} title={copy.dynastiesTitle} href={en ? '/en/dynasties' : '/es/dinastias'} link={copy.allDynasties}/>

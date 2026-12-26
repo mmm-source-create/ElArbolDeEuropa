@@ -8,6 +8,7 @@
    the map opens. Keep the whole invitation inside the available pane. */
 .workspace-tree-stage .atlas-start{inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;height:100%;max-width:none;box-sizing:border-box;padding:64px 22px 20px;pointer-events:none}
 .workspace-tree-stage .atlas-start h2,.workspace-tree-stage .atlas-start p{max-width:min(100%,460px)}
+.workspace-tree-stage .atlas-start>div{max-width:min(100%,560px)}
 .workspace-tree-stage .atlas-start>div,.workspace-tree-stage .atlas-start-help{pointer-events:auto}
 .workspace-tree-stage .atlas-start-help{display:inline-block;margin-top:20px;padding:5px 8px;border:0;border-radius:var(--r-sm, 6px);background:transparent;color:var(--eade-wine);font:600 var(--fs-xs, 11px)/1.4 var(--eade-sans);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .workspace-tree-stage .atlas-start-help:hover,.workspace-tree-stage .atlas-start-help:focus-visible{background:var(--eade-paper-soft)}

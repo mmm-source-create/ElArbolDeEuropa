@@ -256,7 +256,7 @@ export const HABSBURG_ANCESTRY_REVIEWS = Object.freeze({
   "person:MAXIM1:government:Borgoña:1482:1493:Duque": review(["ndbMax"], "Título ducal conservado después de la incorporación del ducado a Francia."),
   "person:MAXIM1:government:Austria:1493:1519:Archiduque": review(["ndbMax"], "Archiduque de Austria, 1493–1519, contrastado con la fuente."),
   "person:MAXIM1:government:Alemania:1486:1493:Rey de Romanos": review(["ndbMax"], "Elegido o coronado en vida del predecesor; autoridad no exclusiva."),
-  "person:MAXIM1:government:Alemania:1494:1519:Rey de Romanos": review(["ndbMax"], "Rey de Romanos de Alemania, 1494–1519, contrastado con la fuente."),
+  "person:MAXIM1:government:Alemania:1493:1519:Rey de Romanos": review(["ndbMax"], "Rey de Romanos de Alemania, 1493–1519, contrastado con la fuente."),
   "person:MARIABORG:father": review(["ndbMaria"], "Filiación paterna confirmada en la fuente."),
   "person:MARIABORG:mother": review(["ndbMaria"], "Filiación materna confirmada en la fuente."),
   "person:MARIABORG:government:Brabante:1477:1482:Duquesa": review(["ndbMaria"], "Duquesa de Brabante, 1477–1482, contrastado con la fuente."),

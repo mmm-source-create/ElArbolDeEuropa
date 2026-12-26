@@ -10,6 +10,8 @@ test('familia inmediata incluye relaciones inversas, hermanos y solo una generac
 });
 test('selecciones compartidas y sesiones respetan alcance y no abren todas las personas con IDs inválidos',()=>{
  assert.deepEqual(atlasIdsFromLocation('/es/','?atlas=1',index),[]);
+ // The English Atlas starts empty too, with the same suggestions.
+ assert.deepEqual(atlasIdsFromLocation('/en','?atlas=1',index),[]);
  assert.equal(atlasIdsFromLocation('/es/','?atlas=1&territorio=Castilla',index),null);
  assert.deepEqual(atlasIdsFromLocation('/es/','?atlas=1&seleccion=bad',index),[]);
  for(const ids of [null,[],['A','B']]){
