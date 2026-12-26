@@ -7,7 +7,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath, pathToFileURL} from 'node:url';
 import {build} from 'vite';
-import {SUPPORT_URL} from '../src/app/siteConfig.js';
+import {INSTAGRAM_URL, SUPPORT_URL} from '../src/app/siteConfig.js';
 
 let ProjectSupport, SiteFooter, InfoPage, EnglishPage, PrivacyPage, temp;
 before(async () => {
@@ -57,6 +57,11 @@ for (const locale of ['es', 'en']) {
         assert.equal(new URL(preferred[0].href).searchParams.get('q'),'https://www.treeofeurope.eu');
         assert.equal(links[0].parentElement,preferred[0].parentElement);
         assert.match(preferred[0].textContent,locale==='es'?/fuente preferida/:/preferred source/);
+        const instagram=doc.querySelectorAll('.site-footer-actions .instagram-link');
+        assert.equal(instagram.length,1);
+        assert.equal(instagram[0].href,INSTAGRAM_URL);
+        assert.ok(instagram[0].relList.contains('noopener'));
+        assert.match(instagram[0].getAttribute('aria-label'),locale==='es'?/Instagram.*otra pestaña/:/Instagram.*new tab/);
         assert.equal(links.length, 1);
         assert.match(links[0].textContent, locale === 'es' ? /Apoyar el proyecto/ : /Support the project/);
         assert.match(links[0].getAttribute('aria-label'), locale === 'es' ? /otra pestaña/ : /new tab/);
