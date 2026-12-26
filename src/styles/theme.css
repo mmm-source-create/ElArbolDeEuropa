@@ -205,36 +205,7 @@
 
 .site-nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 4px; }
 
-.site-screen-notice { display: none; }
-
 @media (max-width: 760px) {
-  .site-screen-notice {
-    display: flex;
-    grid-column: 1 / -1;
-    order: 4;
-    align-items: center;
-    gap: 8px;
-    padding-top: 8px;
-    border-top: 1px solid var(--eade-border);
-    color: var(--eade-muted);
-    font: 400 var(--fs-sm, 12px)/1.45 var(--eade-sans);
-  }
-  .site-screen-notice p { margin: 0; min-width: 0; }
-  .site-screen-notice details { flex: 1; min-width: 0; }
-  .site-screen-notice summary { cursor: pointer; min-height: 32px; align-content: center; }
-  .site-screen-notice button {
-    flex: 0 0 36px;
-    height: 36px;
-    padding: 0;
-    border: 0;
-    border-radius: var(--eade-radius-sm);
-    background: transparent;
-    color: var(--eade-muted);
-    font: 400 var(--fs-2xl, 22px)/1 var(--eade-sans);
-    cursor: pointer;
-  }
-  .site-screen-notice button:hover { color: var(--eade-wine); }
-  .site-screen-notice button:focus-visible { outline: 2px solid var(--eade-wine); outline-offset: 2px; }
   .site-footer.is-compact { margin: 16px -12px -12px; padding-inline: 12px; }
 }
 
@@ -246,9 +217,6 @@
 /* 6.3.5: a centred chip, like the people and territory filters. */
 .dynasty-editorial-filter { display: flex; justify-content: center; margin: -12px auto 24px; }
 .dynasty-editorial-filter > div { justify-content: center; }
-
-/* Preferencia aplicada antes del primer dibujo de una ficha estática. */
-html[data-eade-screen-notice="dismissed"] .site-screen-notice { display:none; }
 
 /* V5.19 · Escala común en cabecera y pie: una sola escala. */
 .site-nav a { font-size: var(--fs-sm); }

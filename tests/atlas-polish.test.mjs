@@ -34,7 +34,7 @@ test('the latest saved panel preference takes priority over an older session and
  const previous={window:global.window,document:global.document,IS_REACT_ACT_ENVIRONMENT:global.IS_REACT_ACT_ENVIRONMENT};
  global.window=dom.window;global.document=dom.window.document;global.IS_REACT_ACT_ENVIRONMENT=true;
  let root;
- function Harness(){const state=useAtlasLayout({panelesVisibles:{filtros:false,biografia:true,cronologia:true}},null);return React.createElement('button',{onClick:()=>state.alternarPanelAuxiliar('filtros')},String(state.panelesVisibles.filtros));}
+ function Harness(){const state=useAtlasLayout({panelesVisibles:{filtros:false,biografia:true,cronologia:true}});return React.createElement('button',{onClick:()=>state.alternarPanelAuxiliar('filtros')},String(state.panelesVisibles.filtros));}
  try{
   window.localStorage.setItem(PANELES_STORAGE_KEY,JSON.stringify({filtros:true,biografia:true,cronologia:false}));
   root=createRoot(document.getElementById('root'));await act(()=>root.render(React.createElement(Harness)));

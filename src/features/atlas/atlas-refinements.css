@@ -6,12 +6,8 @@
    Se carga tras los temas; `.wrap.wrap` iguala la especificidad de los
    selectores :is() del tema oscuro para aplicarse igual en claro y oscuro. */
 
-/* Selector de escena centrado, sin la etiqueta redundante. */
-html[data-eade-theme] .wrap.wrap .atlas-scene-switch{justify-content:center;padding:18px 24px 6px}
-
 /* Barra superior: una sola superficie con divisiones finas, no tres tarjetas. */
 html[data-eade-theme] .wrap.wrap :is(.workspace-toolbar-search,.workspace-toolbar-year){border-color:transparent;background:transparent}
-html[data-eade-theme] .wrap.wrap .workspace-topbar-secondary{border-color:transparent;background:transparent;border-block:1px solid var(--eade-border);border-radius:0}
 
 /* Botones fantasma: sin borde ni relleno en reposo, una capa suave al pasar. */
 html[data-eade-theme] .wrap.wrap :is(.nav-btn,.atlas-toolbar-menu>summary){border-color:transparent;background:transparent;box-shadow:none;border-radius:999px;transition:background .2s,color .2s,border-color .2s}
@@ -39,11 +35,10 @@ html[data-eade-theme] .wrap.wrap .bio-head-actions{gap:2px}
    barra de iconos. `.wrap.wrap` iguala la especificidad del tema oscuro. */
 
 /* Barra: iconos con etiqueta flotante; solo búsqueda y año ocupan espacio. */
-html[data-eade-theme] .wrap.wrap :is(.favorites-trigger,.atlas-tools-menu>summary,.workspace-toolbar-actions .nav-btn.ui-tip){width:34px;min-width:34px;height:34px;padding:0;display:inline-grid;place-items:center;justify-content:center;gap:0}
+html[data-eade-theme] .wrap.wrap :is(.favorites-trigger,.atlas-tools-menu>summary){width:34px;min-width:34px;height:34px;padding:0;display:inline-grid;place-items:center;justify-content:center;gap:0}
 html[data-eade-theme] .wrap.wrap .compare-split-control{display:inline-flex;align-items:center}
 html[data-eade-theme] .wrap.wrap .favorites-trigger{position:relative}
 html[data-eade-theme] .wrap.wrap .favorites-count{position:absolute;top:2px;right:0;min-width:15px;height:15px;padding:0 4px;border-radius:999px;background:var(--eade-wine-fill);color:#fff8ef;font:700 var(--fs-2xs, 10px)/15px var(--eade-sans);text-align:center}
-html[data-eade-theme] .wrap.wrap .workspace-toolbar-actions .nav-controls{gap:2px}
 html[data-eade-theme] .wrap.wrap .favorites-clear{display:flex;justify-content:flex-end;padding:8px 4px 2px}
 
 /* Año global: cifra grande junto a la etiqueta. */
@@ -114,24 +109,7 @@ html[data-eade-theme] .wrap.wrap .bio-tabs .ui-segments>button{font-size:var(--f
 /* Radios: tres medidas para todo el Atlas. */
 html[data-eade-theme] .wrap.wrap{--r-sm:6px;--r-md:10px;--r-pill:999px}
 
-/* 1 · Cabecera fija: vistas y paneles · escena en el centro · acciones. */
-html[data-eade-theme] .wrap.wrap .atlas-toolbar{position:sticky;top:var(--atlas-header-offset,0px);z-index:40;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;padding:8px 0;background:color-mix(in srgb,var(--eade-paper) 90%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--eade-border)}
-html[data-eade-theme] .wrap.wrap .atlas-toolbar .atlas-scene-switch{grid-column:2;grid-row:1;padding:0;margin:0}
-html[data-eade-theme] .wrap.wrap .atlas-toolbar .workspace-topbar-secondary{border:0;background:transparent;padding:0;min-height:0}
-@media(min-width:701px){
-  html[data-eade-theme] .wrap.wrap .atlas-toolbar .workspace-topbar-secondary{display:contents!important}
-  html[data-eade-theme] .wrap.wrap .atlas-toolbar .workspace-toolbar-view{grid-column:1;grid-row:1;justify-self:start}
-  html[data-eade-theme] .wrap.wrap .atlas-toolbar .workspace-toolbar-actions{grid-column:3;grid-row:1;justify-self:end}
-}
-html[data-eade-theme] .wrap.wrap .atlas-toolbar.is-europa :is(.workspace-toolbar-view,.workspace-toolbar-actions){visibility:hidden}
-@media(max-width:700px){
-  html[data-eade-theme] .wrap.wrap .atlas-toolbar{grid-template-columns:1fr;padding:8px 12px;gap:8px}
-  html[data-eade-theme] .wrap.wrap .atlas-toolbar .atlas-scene-switch{grid-column:1;justify-content:center}
-  html[data-eade-theme] .wrap.wrap .atlas-toolbar.is-europa .atlas-tools-toggle{display:none}
-}
-
-/* 2 · Búsqueda y año debajo de la cabecera, en una sola franja. */
-html[data-eade-theme] .wrap.wrap .workspace-topbar{margin-top:14px}
+/* 2 · Búsqueda. La barra y el sitio del año están en view/atlas-workspace.css. */
 html[data-eade-theme] .wrap.wrap .toolbar-search-box>svg{flex:none;width:14px;height:14px}
 html[data-eade-theme] .wrap.wrap .atlas-search-results{padding:12px 14px;border-radius:var(--r-md)}
 html[data-eade-theme] .wrap.wrap .atlas-search-results :is(a,button){box-sizing:border-box;padding:8px 12px;border-radius:var(--r-sm)}
@@ -222,47 +200,8 @@ html[data-eade-theme] .wrap.wrap .connection-controls .connection-chip button{co
 html[data-eade-theme] .wrap.wrap .connection-controls .connection-chip button[aria-label]{color:var(--eade-muted)}
 html[data-eade-theme] .wrap.wrap .connection-controls .connection-search :is(li button,li){color:var(--eade-ink)}
 
-/* 6.5.0 · La franja de búsqueda y año queda fija bajo la cabecera del Atlas:
-   el mapa y el año global se ven a la vez al desplazarse. */
-html[data-eade-theme] .wrap.wrap .workspace-topbar{position:sticky;top:calc(var(--atlas-header-offset,0px) + var(--atlas-toolbar-height,0px) - var(--atlas-topbar-tuck,0px));z-index:35;background:color-mix(in srgb,var(--eade-paper) 94%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
-@media(max-height:560px){html[data-eade-theme] .wrap.wrap .workspace-topbar{position:relative;top:auto}}
-
-/* 6.5.1 · Lo importante, a la vista y con nombre: paneles, Conectar y Compartir llevan texto;
-   Guardados, Ayuda y Herramientas siguen como iconos. */
-html[data-eade-theme] .wrap.wrap .workspace-toolbar-view{display:flex;align-items:center;gap:10px;flex-wrap:nowrap}
-html[data-eade-theme] .wrap.wrap .atlas-panel-toggles{display:inline-flex;gap:4px}
-html[data-eade-theme] .wrap.wrap :is(.atlas-panel-toggle,.atlas-text-action){display:inline-flex;align-items:center;gap:6px;width:auto;min-width:0;height:34px;padding:0 11px;border:1px solid var(--eade-border);border-radius:var(--r-pill);background:transparent;color:var(--eade-ink);font:600 var(--fs-xs,11px)/1 var(--eade-sans);white-space:nowrap;cursor:pointer}
-html[data-eade-theme] .wrap.wrap :is(.atlas-panel-toggle,.atlas-text-action)>svg{flex:none;color:var(--eade-wine)}
-html[data-eade-theme] .wrap.wrap :is(.atlas-panel-toggle,.atlas-text-action):hover:not(:disabled){border-color:var(--eade-wine);color:var(--eade-wine)}
-html[data-eade-theme] .wrap.wrap :is(.atlas-panel-toggle[aria-pressed=true],.atlas-text-action.active){background:var(--eade-paper-bright);border-color:var(--eade-wine);color:var(--eade-wine);box-shadow:inset 0 0 0 1px var(--eade-wine)}
-html[data-eade-theme] .wrap.wrap .atlas-panel-toggle:disabled{opacity:.45;cursor:default}
 html[data-eade-theme] .wrap.wrap .atlas-panel-count{display:inline-block;min-width:16px;margin-left:5px;padding:0 4px;border-radius:999px;background:var(--eade-wine-fill);color:#fff8ef;font:700 var(--fs-2xs,10px)/16px var(--eade-sans);text-align:center}
-html[data-eade-theme] .wrap.wrap .workspace-toolbar-actions .nav-controls{gap:4px;align-items:center}
 html[data-eade-theme] .wrap.wrap .tree-center-btn:disabled{opacity:.4;cursor:default}
-/* Hasta 1260 px la escena ocupa su propia fila y las dos mitades se reparten la segunda. */
-@media(min-width:701px) and (max-width:1260px){
-  html[data-eade-theme] .wrap.wrap .atlas-toolbar{grid-template-columns:minmax(0,1fr) auto;row-gap:8px}
-  html[data-eade-theme] .wrap.wrap .atlas-toolbar .atlas-scene-switch{grid-column:1/-1;grid-row:1;justify-self:center}
-  html[data-eade-theme] .wrap.wrap .atlas-toolbar .workspace-toolbar-view{grid-column:1;grid-row:2}
-  html[data-eade-theme] .wrap.wrap .atlas-toolbar .workspace-toolbar-actions{grid-column:2;grid-row:2}
-}
-@media(min-width:701px) and (max-width:920px){
-  html[data-eade-theme] .wrap.wrap :is(.atlas-panel-toggle,.atlas-text-action)>svg{display:none}
-  html[data-eade-theme] .wrap.wrap :is(.atlas-panel-toggle,.atlas-text-action){padding:0 9px}
-}
-/* Móvil: la escena y «Herramientas» comparten fila; al desplegarlo aparecen vistas, paneles y acciones. */
-@media(max-width:700px){
-  html[data-eade-theme] .wrap.wrap .atlas-toolbar{grid-template-columns:minmax(0,1fr) auto}
-  html[data-eade-theme] .wrap.wrap .atlas-toolbar .atlas-scene-switch{grid-column:1;justify-content:flex-start;min-width:0}
-  html[data-eade-theme] .wrap.wrap .atlas-toolbar .atlas-tools-toggle{display:inline-flex;grid-column:2;grid-row:1;width:auto;min-height:44px;gap:6px;color:var(--eade-wine);font-weight:600}
-  html[data-eade-theme] .wrap.wrap .atlas-toolbar .workspace-topbar-secondary.is-expanded{grid-column:1/-1;display:grid!important;gap:10px}
-  html[data-eade-theme] .wrap.wrap .workspace-toolbar-view{flex-wrap:wrap}
-  html[data-eade-theme] .wrap.wrap :is(.atlas-panel-toggle,.atlas-text-action){height:44px}
-  html[data-eade-theme] .wrap.wrap .workspace-toolbar-actions{justify-content:flex-start}
-  html[data-eade-theme] .wrap.wrap .workspace-toolbar-actions .nav-controls{flex-wrap:wrap;justify-content:flex-start}
-  html[data-eade-theme] .wrap.wrap .history-playback-controls{display:flex;grid-column:3;grid-row:1}
-  html[data-eade-theme] .wrap.wrap .workspace-toolbar-year .history-playback-btn{min-width:44px;height:44px}
-}
 
 /* 6.5.1 · La cobertura documental, dentro de Estadísticas. */
 .stats-coverage-link{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:18px;padding:14px 16px;border:1px solid var(--eade-border,#D9CFB6);border-radius:var(--r-md,10px)}

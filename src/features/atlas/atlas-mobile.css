@@ -21,7 +21,6 @@
   .wrap.atlas-mobile-profile-root .bio-mobile-toggle { flex: 0 0 auto; }
   .wrap .toolbar-search-box { padding: 0 10px; min-height: 44px; }
   .wrap .toolbar-search-box input { height: 44px; margin-block: 0; }
-  html[data-eade-theme] .wrap.wrap .workspace-topbar { gap: 8px; padding-block: 8px; }
   .wrap .workspace-toolbar-search > .toolbar-label { display: none; }
   html[data-eade-theme] .wrap.wrap .workspace-toolbar-year { gap: 4px; }
   html[data-eade-theme] .wrap.wrap .workspace-toolbar-year .global-year-heading-row { display: flex; align-items: baseline; gap: 8px; }

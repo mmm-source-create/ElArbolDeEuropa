@@ -43,10 +43,10 @@ const seccionesGuardadas = (guardado = {}, defectos) => Object.fromEntries(Objec
 ]));
 
 // Paneles visibles y secciones abiertas del Atlas, recordados entre visitas.
-export function useAtlasLayout(savedSession, atlasIds, restorePanels = false) {
+export function useAtlasLayout(savedSession, restorePanels = false) {
   const mobile = useAtlasMobile();
   const [panelLayouts, setPanelLayouts] = useState(() => {
-    const base = savedSession?.panelesVisibles ?? { filtros: atlasIds === null, biografia: true, cronologia: true };
+    const base = savedSession?.panelesVisibles ?? { filtros: false, biografia: true, cronologia: true };
     let storage;
     try { storage = window.localStorage; } catch { /* Private browsing. */ }
     const layouts = {

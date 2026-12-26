@@ -54,12 +54,7 @@ html[data-eade-theme="dark"] .wrap .desc-toggle { background: var(--eade-paper-b
 .tree-list-content li span { color: var(--eade-muted); font: var(--fs-xs, 11px) var(--eade-sans); }
 .tree-list-pages { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 8px; font: var(--fs-xs, 11px) var(--eade-sans); }
 .tree-list-pages button { min-height: 36px; padding: 5px 10px; border: 1px solid var(--eade-border); border-radius: var(--r-sm, 6px); background: var(--eade-paper-bright); color: var(--eade-ink); }
-
-@container linajes-app (max-width: 820px) {
-  .workspace-topbar-secondary { grid-column: 1 !important; }
-}
 @media (max-width: 700px) {
-  .wrap .workspace-topbar :is(button, summary, input) { min-height: 44px; }
   .atlas-search-results { width: 100%; max-height: 55vh; }
   .workspace-grid > .workspace-inspector:not(.has-person) { display: none !important; }
   .workspace-grid > .workspace-inspector.has-person { position: fixed !important; top: auto !important; left: 8px; right: 8px; bottom: 8px; z-index: 75; width: auto; max-height: min(68vh, 650px); border: 1px solid var(--eade-border); border-radius: var(--r-md, 10px); background: var(--eade-paper-soft); box-shadow: 0 8px 35px rgba(0,0,0,.35); }
@@ -165,7 +160,6 @@ html[data-eade-theme="dark"] .workspace-filter-clear {
 @media(max-width:700px) { .wrap .workspace-toolbar-search .toolbar-search-count { display:none; } }
 /* 6.2.1: on wide screens the search column grows so a long name stays visible
    beside the counter and the three controls. */
-@media(min-width:1200px) { .workspace-topbar { grid-template-columns: minmax(250px, 420px) minmax(0, 1fr) !important; } }
 
 /* Compact institutional cards keep profile interaction and keyboard navigation. */
 .box.box-papal-compact .box-main { padding: 7px 8px; justify-content: center; gap: 5px; }
@@ -176,6 +170,5 @@ html[data-eade-theme="dark"] .workspace-filter-clear {
 .papal-vacancy { position: absolute; z-index: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; color: var(--eade-muted); background: var(--eade-paper, #f8f2e5); border: 1px dashed var(--eade-gold); border-radius: 4px; font: 10px var(--eade-sans); pointer-events: auto; }
 .papal-vacancy small { font-size: 9px; }
 .wrap .tree-toolbar { max-width: calc(100% - 16px); flex-wrap: wrap; }
-.wrap .tree-toolbar .papal-view-toggle { width: auto; min-width: 0; height: 28px; padding: 0 8px; flex: 0 0 auto; white-space: nowrap; font-size: 10px; }
 
 .papal-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; }

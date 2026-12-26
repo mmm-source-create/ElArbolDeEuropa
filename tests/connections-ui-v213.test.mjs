@@ -52,7 +52,7 @@ test('Atlas real: enlace de rama, búsqueda, retirada, exportación y salida con
  assert.equal(document.querySelectorAll('.atlas-guide-tabs button').length,3);
  await click(document.querySelector('[aria-label="Cerrar guía"]'));assert.equal(document.querySelector('.atlas-guide'),null);
  assert.equal(button('Siguiente hito'),undefined);
- assert.equal(document.querySelector('.atlas-panel-toggles[aria-label="Paneles visibles"]')?.querySelectorAll('button').length,3);
+ assert.ok(document.querySelector('.atlas-filters-toggle'));assert.ok(document.querySelector('.atlas-year-dock .global-year-number'));
  await click(document.querySelector('.atlas-tools-menu summary'));
  assert.equal(document.querySelector('.atlas-tools-menu [aria-label="Herramientas del Atlas"]')?.textContent.includes('Paneles'),false);
  await click(button('Pantalla de trabajo'));
@@ -82,7 +82,7 @@ test('el tutorial practica, se pliega y reanuda sin repetir acciones ni perder e
  assert.equal(document.getElementById('atlas-guide-body').hidden,true);
  await click(document.querySelector('[aria-label="Desplegar guía"]'));
  await act(async()=>{document.querySelector('.atlas-guide').dispatchEvent(new window.KeyboardEvent('keydown',{key:'Escape',bubbles:true}));await new Promise(r=>setTimeout(r,40));});
- assert.equal(document.querySelector('.atlas-guide'),null);assert.equal(document.activeElement,help);
+ assert.equal(document.querySelector('.atlas-guide'),null);assert.ok(document.activeElement===document.querySelector('.atlas-tools-menu summary'),'el foco vuelve al menú que abrió la guía');
  await click(help);assert.match(document.querySelectorAll('.atlas-guide-courses li button')[1].textContent,/Reanudar/);
  await click(document.querySelectorAll('.atlas-guide-courses li button')[1]);
  assert.match(document.querySelector('.atlas-guide h3').textContent,/Añade la familia cercana/);
@@ -161,7 +161,7 @@ test('una persona encontrada amplía el árbol en un clic y cada ampliación se 
  assert.ok(Number(document.querySelector('.tree-scope-label').textContent.match(/\d+/)?.[0])>closeFamilyCount);
  await click(document.querySelector('.family-expansion-feedback button'));
  assert.equal(Number(document.querySelector('.tree-scope-label').textContent.match(/\d+/)?.[0]),closeFamilyCount);
- await click([...document.querySelectorAll('.atlas-panel-toggles button')].find(item=>item.textContent.startsWith('Filtros')));
+ await click(document.querySelector('.atlas-filters-toggle'));
  await click(document.querySelector('.atlas-scope button:last-child'));
  assert.equal(document.querySelector('.tree-scope-label').textContent.trim(),'0 personas');
 });
