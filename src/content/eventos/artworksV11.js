@@ -23,7 +23,7 @@ export const EVENT_ARTWORKS_V11 = {
     "src": "/eventos-img/repartos-1772-1795-v11.webp",
     "width": 964,
     "height": 1400,
-    "srcSet": "/eventos-img/repartos-1772-1795-v11-600.webp 600w, /eventos-img/repartos-1772-1795-v11.webp 964w"
+    "srcSet": "/eventos-img/repartos-1772-1795-v11-600.webp 600w, /eventos-img/repartos-1772-1795-v11.webp 964w, /eventos-img/repartos-1772-1795-v11-2560.webp 1722w"
   },
   "troyes-1420": {
     "source": "https://commons.wikimedia.org/wiki/File:Marriage_of_henry_and_Catherine.jpg",
@@ -73,7 +73,7 @@ export const EVENT_ARTWORKS_V11 = {
     "src": "/eventos-img/pirineos-1659-v11.webp",
     "width": 1280,
     "height": 871,
-    "srcSet": "/eventos-img/pirineos-1659-v11-600.webp 600w, /eventos-img/pirineos-1659-v11.webp 1280w"
+    "srcSet": "/eventos-img/pirineos-1659-v11-600.webp 600w, /eventos-img/pirineos-1659-v11.webp 1280w, /eventos-img/pirineos-1659-v11-2560.webp 1900w"
   },
   "westfalia-1648": {
     "source": "https://commons.wikimedia.org/wiki/File:Het_sluiten_van_de_Vrede_van_Munster_Rijksmuseum_SK-C-1683.jpeg",
@@ -98,7 +98,7 @@ export const EVENT_ARTWORKS_V11 = {
     "src": "/eventos-img/westfalia-1648-v11.webp",
     "width": 1280,
     "height": 986,
-    "srcSet": "/eventos-img/westfalia-1648-v11-600.webp 600w, /eventos-img/westfalia-1648-v11.webp 1280w"
+    "srcSet": "/eventos-img/westfalia-1648-v11-600.webp 600w, /eventos-img/westfalia-1648-v11.webp 1280w, /eventos-img/westfalia-1648-v11-2560.webp 2560w"
   },
   "lier-1496": {
     "source": "https://commons.wikimedia.org/wiki/File:Master_of_Afflighem_-_Last_Judgement,_Zierikzee_triptych,_Philip_the_Fair_and_Joanna_of_Castile,_KMSKB.jpg",
@@ -148,7 +148,7 @@ export const EVENT_ARTWORKS_V11 = {
     "src": "/eventos-img/burgos-1497-v11.webp",
     "width": 1022,
     "height": 1400,
-    "srcSet": "/eventos-img/burgos-1497-v11-600.webp 600w, /eventos-img/burgos-1497-v11.webp 1022w"
+    "srcSet": "/eventos-img/burgos-1497-v11-600.webp 600w, /eventos-img/burgos-1497-v11.webp 1022w, /eventos-img/burgos-1497-v11-2560.webp 1569w"
   },
   "san-juan-luz-1660": {
     "source": "https://commons.wikimedia.org/wiki/File:Louis_XIV_wedding.jpg",
@@ -173,7 +173,7 @@ export const EVENT_ARTWORKS_V11 = {
     "src": "/eventos-img/san-juan-luz-1660-v11.webp",
     "width": 1280,
     "height": 867,
-    "srcSet": "/eventos-img/san-juan-luz-1660-v11-600.webp 600w, /eventos-img/san-juan-luz-1660-v11.webp 1280w"
+    "srcSet": "/eventos-img/san-juan-luz-1660-v11-600.webp 600w, /eventos-img/san-juan-luz-1660-v11.webp 1280w, /eventos-img/san-juan-luz-1660-v11-2560.webp 1600w"
   },
   "nystad-1721": {
     "source": "https://commons.wikimedia.org/wiki/File:Treaty_of_Nystad.jpg",
@@ -198,7 +198,7 @@ export const EVENT_ARTWORKS_V11 = {
     "src": "/eventos-img/nystad-1721-v11.webp",
     "width": 1280,
     "height": 1081,
-    "srcSet": "/eventos-img/nystad-1721-v11-600.webp 600w, /eventos-img/nystad-1721-v11.webp 1280w"
+    "srcSet": "/eventos-img/nystad-1721-v11-600.webp 600w, /eventos-img/nystad-1721-v11.webp 1280w, /eventos-img/nystad-1721-v11-2560.webp 1733w"
   },
   "pragmatica-1713": {
     "source": "https://commons.wikimedia.org/wiki/File:Johann_Gottfried_Auerbach_004.jpg",
@@ -221,9 +221,9 @@ export const EVENT_ARTWORKS_V11 = {
       "alt": "Charles VI in the robes of the Golden Fleece. A portrait of the emperor who issued the Pragmatic Sanction."
     },
     "src": "/eventos-img/pragmatica-1713-v11.webp",
-    "width": 912,
+    "width": 913,
     "height": 1400,
-    "srcSet": "/eventos-img/pragmatica-1713-v11-600.webp 600w, /eventos-img/pragmatica-1713-v11.webp 912w"
+    "srcSet": "/eventos-img/pragmatica-1713-v11-600.webp 600w, /eventos-img/pragmatica-1713-v11.webp 913w"
   },
   "lublin-1569": {
     "source": "https://commons.wikimedia.org/wiki/File:Lublin_Union_1569.PNG",
@@ -248,6 +248,6 @@ export const EVENT_ARTWORKS_V11 = {
     "src": "/eventos-img/lublin-1569-v11.webp",
     "width": 1280,
     "height": 748,
-    "srcSet": "/eventos-img/lublin-1569-v11-600.webp 600w, /eventos-img/lublin-1569-v11.webp 1280w"
+    "srcSet": "/eventos-img/lublin-1569-v11-600.webp 600w, /eventos-img/lublin-1569-v11.webp 1280w, /eventos-img/lublin-1569-v11-2560.webp 1911w"
   }
 };

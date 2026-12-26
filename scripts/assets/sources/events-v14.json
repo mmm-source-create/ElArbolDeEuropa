@@ -1,0 +1,30 @@
+{
+ "union-aragon-barcelona-1137": {
+  "file": "x-huesca.jpg",
+  "sourceSha256": "8d37e08ea906c0b79887e34704c107bbd98b0aa506aa23eefe15fe60b149e2ae",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/6/69/Campanahuesca.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Campanahuesca.jpg",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "artist": "José Casado del Alisal",
+  "date": "1880",
+  "collection": "Museo del Prado, P006751 (Ayuntamiento de Huesca)",
+  "es": {
+   "date": "1880",
+   "collection": "Museo del Prado, P006751, en depósito en el Ayuntamiento de Huesca",
+   "title": "La campana de Huesca",
+   "caption": "Ramiro II muestra a sus nobles las cabezas de los rebeldes, según la leyenda, en un cuadro pintado siete siglos después.",
+   "artist": "José Casado del Alisal",
+   "alt": "La campana de Huesca. Ramiro II, con un perro, muestra a los nobles que bajan por una escalera las cabezas cortadas en el suelo de la bóveda.",
+   "license": "Dominio público"
+  },
+  "en": {
+   "date": "1880",
+   "collection": "Museo del Prado, P006751, on deposit at Huesca City Hall",
+   "title": "The Bell of Huesca",
+   "caption": "Ramiro II shows his nobles the heads of the rebels, as the legend tells it, in a picture painted seven centuries later.",
+   "artist": "José Casado del Alisal",
+   "alt": "The Bell of Huesca. Ramiro II, holding a dog, shows the nobles coming down a staircase the severed heads on the floor of the vault."
+  }
+ }
+}

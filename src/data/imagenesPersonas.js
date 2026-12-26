@@ -298,6 +298,21 @@ export const IMAGENES_PERSONAS = {
     derechosUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
   },
 
+  GUILLERMO4BAV: {
+    archivo: "/personas-img/GUILLERMO4BAV_V14.webp",
+    encuadre: "50% 22%",
+    alt: "Guillermo IV de Baviera, con barba, sombrero ancho con cuchilladas doradas y un gran collar sobre un manto de piel, ante un paisaje",
+    tipo: "Retrato contemporáneo",
+    obra: "El duque Guillermo IV de Baviera",
+    autor: "Hans Wertinger",
+    fecha: "1526",
+    institucion: "Alte Pinakothek, Múnich · n.º 17",
+    fuente: "Wikimedia Commons",
+    fuenteUrl: "https://commons.wikimedia.org/wiki/File:William_IV_of_Bavaria_-_Hans_Wertinger.jpg",
+    derechos: "Dominio público · PDM 1.0",
+    derechosUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+  },
+
   CATBORGAUST: {
     archivo: "/personas-img/CATBORGAUST_V15.webp",
     encuadre: "50% 20%",

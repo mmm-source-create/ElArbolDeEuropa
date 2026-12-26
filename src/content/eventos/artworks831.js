@@ -46,7 +46,7 @@ export const EVENT_ARTWORKS_831 = {
     "src": "/eventos-img/viena-1683-831.webp",
     "width": 1280,
     "height": 847,
-    "srcSet": "/eventos-img/viena-1683-831-600.webp 600w, /eventos-img/viena-1683-831.webp 1280w"
+    "srcSet": "/eventos-img/viena-1683-831-600.webp 600w, /eventos-img/viena-1683-831.webp 1280w, /eventos-img/viena-1683-831-2560.webp 2560w"
   },
   "muret-1213": {
     "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Muret.jpg",
@@ -95,8 +95,8 @@ export const EVENT_ARTWORKS_831 = {
     },
     "src": "/eventos-img/constantinopla-1453-831.webp",
     "width": 1280,
-    "height": 1015,
-    "srcSet": "/eventos-img/constantinopla-1453-831-600.webp 600w, /eventos-img/constantinopla-1453-831.webp 1280w"
+    "height": 1016,
+    "srcSet": "/eventos-img/constantinopla-1453-831-600.webp 600w, /eventos-img/constantinopla-1453-831.webp 1280w, /eventos-img/constantinopla-1453-831-2560.webp 2560w"
   },
   "varna-1444": {
     "source": "https://commons.wikimedia.org/wiki/File:Stanis%C5%82aw_von_Chlebowski_-_Death_of_W%C5%82adys%C5%82aw_Jagiellon_near_Varna_-_MNK_II-a-280_-_National_Museum_in_Krak%C3%B3w.jpg",
@@ -119,7 +119,7 @@ export const EVENT_ARTWORKS_831 = {
     "src": "/eventos-img/varna-1444-831.webp",
     "width": 1280,
     "height": 745,
-    "srcSet": "/eventos-img/varna-1444-831-600.webp 600w, /eventos-img/varna-1444-831.webp 1280w"
+    "srcSet": "/eventos-img/varna-1444-831-600.webp 600w, /eventos-img/varna-1444-831.webp 1280w, /eventos-img/varna-1444-831-2560.webp 2560w"
   },
   "muhlberg-1547": {
     "source": "https://commons.wikimedia.org/wiki/File:Carlos_V_en_M%C3%BChlberg,_by_Titian,_from_Prado_in_Google_Earth.jpg",
@@ -144,7 +144,7 @@ export const EVENT_ARTWORKS_831 = {
     "src": "/eventos-img/muhlberg-1547-831.webp",
     "width": 1280,
     "height": 1519,
-    "srcSet": "/eventos-img/muhlberg-1547-831-600.webp 600w, /eventos-img/muhlberg-1547-831.webp 1280w"
+    "srcSet": "/eventos-img/muhlberg-1547-831-600.webp 600w, /eventos-img/muhlberg-1547-831.webp 1280w, /eventos-img/muhlberg-1547-831-2560.webp 2560w"
   },
   "grandson-1476": {
     "source": "https://commons.wikimedia.org/wiki/File:Luzerner_Schilling_Battle_of_Grandson.jpg",
@@ -169,9 +169,9 @@ export const EVENT_ARTWORKS_831 = {
       "date": "Early 16th century"
     },
     "src": "/eventos-img/grandson-1476-831.webp",
-    "width": 960,
-    "height": 625,
-    "srcSet": "/eventos-img/grandson-1476-831-600.webp 600w, /eventos-img/grandson-1476-831.webp 960w"
+    "width": 1280,
+    "height": 833,
+    "srcSet": "/eventos-img/grandson-1476-831-600.webp 600w, /eventos-img/grandson-1476-831.webp 1280w, /eventos-img/grandson-1476-831-2560.webp 2000w"
   },
   "kosovo-1389": {
     "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Kosovo,_Adam_Stefanovi%C4%87,_1870.jpg",
@@ -219,7 +219,7 @@ export const EVENT_ARTWORKS_831 = {
     "src": "/eventos-img/legnano-1176-831.webp",
     "width": 1280,
     "height": 746,
-    "srcSet": "/eventos-img/legnano-1176-831-600.webp 600w, /eventos-img/legnano-1176-831.webp 1280w"
+    "srcSet": "/eventos-img/legnano-1176-831-600.webp 600w, /eventos-img/legnano-1176-831.webp 1280w, /eventos-img/legnano-1176-831-2560.webp 1756w"
   },
   "san-quintin-1557": {
     "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Saint-Quentin_by_Palma_il_Giovane_Royal_Palace_of_Turin.jpg",
@@ -242,7 +242,7 @@ export const EVENT_ARTWORKS_831 = {
     "src": "/eventos-img/san-quintin-1557-831.webp",
     "width": 1280,
     "height": 1331,
-    "srcSet": "/eventos-img/san-quintin-1557-831-600.webp 600w, /eventos-img/san-quintin-1557-831.webp 1280w"
+    "srcSet": "/eventos-img/san-quintin-1557-831-600.webp 600w, /eventos-img/san-quintin-1557-831.webp 1280w, /eventos-img/san-quintin-1557-831-2560.webp 2560w"
   },
   "pavia-1525": {
     "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Pavia.jpg",
@@ -290,7 +290,7 @@ export const EVENT_ARTWORKS_831 = {
     "src": "/eventos-img/bastilla-1789-831.webp",
     "width": 1280,
     "height": 973,
-    "srcSet": "/eventos-img/bastilla-1789-831-600.webp 600w, /eventos-img/bastilla-1789-831.webp 1280w"
+    "srcSet": "/eventos-img/bastilla-1789-831-600.webp 600w, /eventos-img/bastilla-1789-831.webp 1280w, /eventos-img/bastilla-1789-831-2560.webp 2560w"
   },
   "trafalgar-1805": {
     "source": "https://commons.wikimedia.org/wiki/File:The_Battle_of_Trafalgar_by_William_Clarkson_Stanfield.jpg",
@@ -314,8 +314,8 @@ export const EVENT_ARTWORKS_831 = {
     },
     "src": "/eventos-img/trafalgar-1805-831.webp",
     "width": 1280,
-    "height": 734,
-    "srcSet": "/eventos-img/trafalgar-1805-831-600.webp 600w, /eventos-img/trafalgar-1805-831.webp 1280w"
+    "height": 733,
+    "srcSet": "/eventos-img/trafalgar-1805-831-600.webp 600w, /eventos-img/trafalgar-1805-831.webp 1280w, /eventos-img/trafalgar-1805-831-2560.webp 2560w"
   },
   "poltava-1709": {
     "source": "https://commons.wikimedia.org/wiki/File:Marten%27s_Poltava.jpg",
@@ -337,8 +337,8 @@ export const EVENT_ARTWORKS_831 = {
     },
     "src": "/eventos-img/poltava-1709-831.webp",
     "width": 1280,
-    "height": 805,
-    "srcSet": "/eventos-img/poltava-1709-831-600.webp 600w, /eventos-img/poltava-1709-831.webp 1280w"
+    "height": 804,
+    "srcSet": "/eventos-img/poltava-1709-831-600.webp 600w, /eventos-img/poltava-1709-831.webp 1280w, /eventos-img/poltava-1709-831-2560.webp 2293w"
   },
   "nicopolis-1396": {
     "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Nicopol_aftermath._The_massacre_of_the_Christians_as_revenge_for_the_Rahova_massacre.jpg",
@@ -361,9 +361,9 @@ export const EVENT_ARTWORKS_831 = {
       "artist": "Master of the Dresden Prayer Book"
     },
     "src": "/eventos-img/nicopolis-1396-831.webp",
-    "width": 960,
-    "height": 849,
-    "srcSet": "/eventos-img/nicopolis-1396-831-600.webp 600w, /eventos-img/nicopolis-1396-831.webp 960w"
+    "width": 1280,
+    "height": 1132,
+    "srcSet": "/eventos-img/nicopolis-1396-831-600.webp 600w, /eventos-img/nicopolis-1396-831.webp 1280w, /eventos-img/nicopolis-1396-831-2560.webp 1543w"
   },
   "montana-blanca-1620": {
     "source": "https://commons.wikimedia.org/wiki/File:The_Battle_of_White_Mountain_(by_Peter_Snayers).jpg",
@@ -390,7 +390,7 @@ export const EVENT_ARTWORKS_831 = {
     "src": "/eventos-img/montana-blanca-1620-831.webp",
     "width": 1280,
     "height": 887,
-    "srcSet": "/eventos-img/montana-blanca-1620-831-600.webp 600w, /eventos-img/montana-blanca-1620-831.webp 1280w"
+    "srcSet": "/eventos-img/montana-blanca-1620-831-600.webp 600w, /eventos-img/montana-blanca-1620-831.webp 1280w, /eventos-img/montana-blanca-1620-831-2560.webp 2560w"
   },
   "lepanto-1571": {
     "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Lepanto_1571.jpg",
@@ -417,7 +417,7 @@ export const EVENT_ARTWORKS_831 = {
     "src": "/eventos-img/lepanto-1571-831.webp",
     "width": 1280,
     "height": 687,
-    "srcSet": "/eventos-img/lepanto-1571-831-600.webp 600w, /eventos-img/lepanto-1571-831.webp 1280w"
+    "srcSet": "/eventos-img/lepanto-1571-831-600.webp 600w, /eventos-img/lepanto-1571-831.webp 1280w, /eventos-img/lepanto-1571-831-2560.webp 2500w"
   },
   "navas-de-tolosa-1212": {
     "source": "https://commons.wikimedia.org/wiki/File:Batalla_de_las_Navas_de_Tolosa,_por_Francisco_van_Halen.jpg",
@@ -440,7 +440,7 @@ export const EVENT_ARTWORKS_831 = {
     "src": "/eventos-img/navas-de-tolosa-1212-831.webp",
     "width": 1280,
     "height": 886,
-    "srcSet": "/eventos-img/navas-de-tolosa-1212-831-600.webp 600w, /eventos-img/navas-de-tolosa-1212-831.webp 1280w"
+    "srcSet": "/eventos-img/navas-de-tolosa-1212-831-600.webp 600w, /eventos-img/navas-de-tolosa-1212-831.webp 1280w, /eventos-img/navas-de-tolosa-1212-831-2560.webp 1920w"
   },
   "poitiers-1356": {
     "source": "https://commons.wikimedia.org/wiki/File:Battle-poitiers(1356).jpg",
@@ -462,9 +462,9 @@ export const EVENT_ARTWORKS_831 = {
       "collection": "Froissart’s Chronicles · Gruuthuse manuscripts"
     },
     "src": "/eventos-img/poitiers-1356-831.webp",
-    "width": 960,
-    "height": 837,
-    "srcSet": "/eventos-img/poitiers-1356-831-600.webp 600w, /eventos-img/poitiers-1356-831.webp 960w"
+    "width": 1280,
+    "height": 1116,
+    "srcSet": "/eventos-img/poitiers-1356-831-600.webp 600w, /eventos-img/poitiers-1356-831.webp 1280w, /eventos-img/poitiers-1356-831-2560.webp 1658w"
   },
   "morat-1476": {
     "source": "https://commons.wikimedia.org/wiki/File:Schilling_murten.jpg",
@@ -489,7 +489,7 @@ export const EVENT_ARTWORKS_831 = {
     "src": "/eventos-img/morat-1476-831.webp",
     "width": 1280,
     "height": 1783,
-    "srcSet": "/eventos-img/morat-1476-831-600.webp 600w, /eventos-img/morat-1476-831.webp 1280w"
+    "srcSet": "/eventos-img/morat-1476-831-600.webp 600w, /eventos-img/morat-1476-831.webp 1280w, /eventos-img/morat-1476-831-2560.webp 1965w"
   },
   "courtrai-1302": {
     "source": "https://commons.wikimedia.org/wiki/File:Nicaise_de_Keyser02.jpg",
@@ -537,7 +537,7 @@ export const EVENT_ARTWORKS_831 = {
     "src": "/eventos-img/bouvines-1214-831.webp",
     "width": 1280,
     "height": 630,
-    "srcSet": "/eventos-img/bouvines-1214-831-600.webp 600w, /eventos-img/bouvines-1214-831.webp 1280w"
+    "srcSet": "/eventos-img/bouvines-1214-831-600.webp 600w, /eventos-img/bouvines-1214-831.webp 1280w, /eventos-img/bouvines-1214-831-2560.webp 2482w"
   },
   "grunwald-1410": {
     "source": "https://commons.wikimedia.org/wiki/File:Jan_Matejko,_Bitwa_pod_Grunwaldem.jpg",
@@ -559,8 +559,8 @@ export const EVENT_ARTWORKS_831 = {
     },
     "src": "/eventos-img/grunwald-1410-831.webp",
     "width": 1280,
-    "height": 569,
-    "srcSet": "/eventos-img/grunwald-1410-831-600.webp 600w, /eventos-img/grunwald-1410-831.webp 1280w"
+    "height": 568,
+    "srcSet": "/eventos-img/grunwald-1410-831-600.webp 600w, /eventos-img/grunwald-1410-831.webp 1280w, /eventos-img/grunwald-1410-831-2560.webp 2560w"
   },
   "austerlitz-1805": {
     "source": "https://commons.wikimedia.org/wiki/File:La_bataille_d%27Austerlitz._2_decembre_1805_(Fran%C3%A7ois_G%C3%A9rard).jpg",
@@ -583,7 +583,7 @@ export const EVENT_ARTWORKS_831 = {
     "src": "/eventos-img/austerlitz-1805-831.webp",
     "width": 1280,
     "height": 635,
-    "srcSet": "/eventos-img/austerlitz-1805-831-600.webp 600w, /eventos-img/austerlitz-1805-831.webp 1280w"
+    "srcSet": "/eventos-img/austerlitz-1805-831-600.webp 600w, /eventos-img/austerlitz-1805-831.webp 1280w, /eventos-img/austerlitz-1805-831-2560.webp 2560w"
   },
   "waterloo-1815": {
     "source": "https://commons.wikimedia.org/wiki/File:Battle_of_Waterloo_1815.PNG",
@@ -608,9 +608,9 @@ export const EVENT_ARTWORKS_831 = {
       "collection": "Reproduction: Wikimedia Commons"
     },
     "src": "/eventos-img/waterloo-1815-831.webp",
-    "width": 960,
-    "height": 438,
-    "srcSet": "/eventos-img/waterloo-1815-831-600.webp 600w, /eventos-img/waterloo-1815-831.webp 960w"
+    "width": 1280,
+    "height": 584,
+    "srcSet": "/eventos-img/waterloo-1815-831-600.webp 600w, /eventos-img/waterloo-1815-831.webp 1280w, /eventos-img/waterloo-1815-831-2560.webp 1854w"
   },
   "worms-1521": {
     "source": "https://commons.wikimedia.org/wiki/File:Luther_at_the_Diet_of_Worms.jpg",
@@ -658,7 +658,7 @@ export const EVENT_ARTWORKS_831 = {
     "src": "/eventos-img/mohacs-1526-831.webp",
     "width": 1280,
     "height": 686,
-    "srcSet": "/eventos-img/mohacs-1526-831-600.webp 600w, /eventos-img/mohacs-1526-831.webp 1280w"
+    "srcSet": "/eventos-img/mohacs-1526-831-600.webp 600w, /eventos-img/mohacs-1526-831.webp 1280w, /eventos-img/mohacs-1526-831-2560.webp 2238w"
   },
   "crecy-1346": {
     "source": "https://commons.wikimedia.org/wiki/File:The_Black_Prince_at_Cr%C3%A9cy.jpg",
@@ -680,8 +680,8 @@ export const EVENT_ARTWORKS_831 = {
     },
     "src": "/eventos-img/crecy-1346-831.webp",
     "width": 1280,
-    "height": 836,
-    "srcSet": "/eventos-img/crecy-1346-831-600.webp 600w, /eventos-img/crecy-1346-831.webp 1280w"
+    "height": 835,
+    "srcSet": "/eventos-img/crecy-1346-831-600.webp 600w, /eventos-img/crecy-1346-831.webp 1280w, /eventos-img/crecy-1346-831-2560.webp 2000w"
   },
   "nancy-1477": {
     "source": "https://commons.wikimedia.org/wiki/File:The-Finding-of-the-body-of-Charles-the-Bold-after-the-Battle-of-Nancy-1865-Found-in-the-collection.jpg",
@@ -836,6 +836,6 @@ export const EVENT_ARTWORKS_831 = {
     "src": "/eventos-img/utrecht-1713-831.webp",
     "width": 1280,
     "height": 1095,
-    "srcSet": "/eventos-img/utrecht-1713-831-600.webp 600w, /eventos-img/utrecht-1713-831.webp 1280w"
+    "srcSet": "/eventos-img/utrecht-1713-831-600.webp 600w, /eventos-img/utrecht-1713-831.webp 1280w, /eventos-img/utrecht-1713-831-2560.webp 2560w"
   }
 };

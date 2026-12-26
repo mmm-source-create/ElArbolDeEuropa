@@ -4,12 +4,13 @@ import fs from 'node:fs';
 import {EVENTOS} from '../src/content/eventos/index.js';
 import {EVENT_ARTWORKS_V11} from '../src/content/eventos/artworksV11.js';
 import {EVENT_ARTWORKS_V13} from '../src/content/eventos/artworksV13.js';
+import {EVENT_ARTWORKS_V14} from '../src/content/eventos/artworksV14.js';
 import {EVENT_ARTWORKS_831} from '../src/content/eventos/artworks831.js';
 import {EVENT_ARTWORKS_841} from '../src/content/eventos/artworks841.js';
 import {STORIES_V10_ES, STORIES_V10_EN} from '../src/data/historiasV10.js';
 
 // V11.4: every event page has three sourced sections and a credited image; three stories reach five chapters.
-const ARTWORKS = {...EVENT_ARTWORKS_831, ...EVENT_ARTWORKS_841, ...EVENT_ARTWORKS_V11, ...EVENT_ARTWORKS_V13};
+const ARTWORKS = {...EVENT_ARTWORKS_831, ...EVENT_ARTWORKS_841, ...EVENT_ARTWORKS_V11, ...EVENT_ARTWORKS_V13, ...EVENT_ARTWORKS_V14};
 
 test('V11.4: every event has three or more sections in both languages, each citing an event source', () => {
   for (const event of EVENTOS) {
