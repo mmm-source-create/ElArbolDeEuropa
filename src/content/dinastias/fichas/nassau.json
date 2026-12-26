@@ -77,21 +77,33 @@
    "nombre": "Línea de Walram",
    "name": "Line of Walram",
    "desde": 1255,
-   "hasta": 1475,
+   "hasta": 1361,
    "raices": [
-    "WALRAM2",
-    "ADOLFO2MAGUNCIA"
+    "WALRAM2"
    ],
    "de": "primeros",
-   "texto": "Las tierras al sur del Lahn. Dio al rey Adolfo de Nassau y, por la rama de Wiesbaden, al arzobispo Adolfo II de Maguncia.",
-   "text": "The lands south of the Lahn. It produced King Adolf of Nassau and, through the Wiesbaden branch, Archbishop Adolf II of Mainz."
+   "texto": "Las tierras al sur del Lahn. Dio al rey Adolfo de Nassau. Los hijos del conde Gerlaco I de Nassau se las repartieron en el siglo XIV.",
+   "text": "The lands south of the Lahn. It produced King Adolf of Nassau. The sons of Count Gerlach I of Nassau divided them in the fourteenth century."
+  },
+  {
+   "id": "idstein",
+   "nombre": "Nassau-Wiesbaden-Idstein",
+   "name": "Nassau-Wiesbaden-Idstein",
+   "desde": 1346,
+   "hasta": 1605,
+   "raices": [
+    "ADOLF1IDSTEIN"
+   ],
+   "de": "walram",
+   "texto": "Descendientes de un nieto del rey Adolfo, con las tierras de Wiesbaden e Idstein. Dio al arzobispo Adolfo II de Maguncia. Se extinguió en 1605.",
+   "text": "Descendants of a grandson of King Adolf, with the lands of Wiesbaden and Idstein. It produced Archbishop Adolf II of Mainz. It died out in 1605."
   },
   {
    "id": "weilburg",
    "nombre": "Nassau-Weilburg",
    "name": "Nassau-Weilburg",
    "desde": 1355,
-   "hasta": 1816,
+   "hasta": 1905,
    "raices": [
     "JOHANN1WEILBURG",
     "LUDWIG1WEILBURG"
@@ -99,6 +111,46 @@
    "de": "walram",
    "texto": "Descendientes de un nieto del rey Adolfo. Fueron duques de Nassau desde 1816 y grandes duques de Luxemburgo desde 1890.",
    "text": "Descendants of a grandson of King Adolf. They were dukes of Nassau from 1816 and grand dukes of Luxembourg from 1890."
+  },
+  {
+   "id": "saarbrucken",
+   "nombre": "Primera línea de Saarbrücken",
+   "name": "First line of Saarbrücken",
+   "desde": 1442,
+   "hasta": 1574,
+   "raices": [
+    "JOHANN2SAARBR"
+   ],
+   "de": "weilburg",
+   "texto": "Juan II recibió el condado de Saarbrücken, herencia de su madre. Sus últimos nietos murieron sin hijos y todo volvió a la línea de Weilburg.",
+   "text": "John II received the county of Saarbrücken, his mother's inheritance. His last grandsons died without children and everything returned to the Weilburg line."
+  },
+  {
+   "id": "ottweiler",
+   "nombre": "Saarbrücken, Ottweiler e Idstein",
+   "name": "Saarbrücken, Ottweiler and Idstein",
+   "desde": 1627,
+   "hasta": 1728,
+   "raices": [
+    "WILHELMLUDWIGSAARBR",
+    "JOHANN2IDSTEIN"
+   ],
+   "de": "weilburg",
+   "texto": "Los hijos del conde Luis II volvieron a repartirse las tierras en 1629. De Guillermo Luis salieron las líneas de Saarbrücken y Ottweiler, y de Juan la segunda de Idstein, extinguida en 1721.",
+   "text": "The sons of Count Louis II divided the lands again in 1629. The lines of Saarbrücken and Ottweiler came from William Louis, and the second line of Idstein, extinct in 1721, from John."
+  },
+  {
+   "id": "usingen",
+   "nombre": "Nassau-Usingen",
+   "name": "Nassau-Usingen",
+   "desde": 1659,
+   "hasta": 1816,
+   "raices": [
+    "WALRADUSINGEN"
+   ],
+   "de": "ottweiler",
+   "texto": "Heredó a las demás líneas de Saarbrücken e Idstein entre 1721 y 1728. Una rama menor gobernó Saarbrücken desde 1735. Federico Augusto fue el primer duque de Nassau, en 1806.",
+   "text": "It inherited the other lines of Saarbrücken and Idstein between 1721 and 1728. A younger branch governed Saarbrücken from 1735. Frederick Augustus was the first duke of Nassau, in 1806."
   },
   {
    "id": "oton",
@@ -113,6 +165,19 @@
    "de": "primeros",
    "texto": "Las tierras al norte del Lahn, con Siegen y Dillenburg, y desde 1403 también Breda.",
    "text": "The lands north of the Lahn, with Siegen and Dillenburg, and from 1403 also Breda."
+  },
+  {
+   "id": "beilstein",
+   "nombre": "Nassau-Beilstein",
+   "name": "Nassau-Beilstein",
+   "desde": 1343,
+   "hasta": 1561,
+   "raices": [
+    "HEINRICH1BEILSTEIN"
+   ],
+   "de": "oton",
+   "texto": "Descendientes de Enrique I, señor de Beilstein. A la muerte de Juan III en 1561 sus tierras volvieron a la línea de Dillenburg.",
+   "text": "Descendants of Henry I, lord of Beilstein. On the death of John III in 1561 their lands returned to the Dillenburg line."
   },
   {
    "id": "orange",
@@ -257,7 +322,11 @@
   1760,
   1790,
   1816,
-  1830
+  1830,
+  1845,
+  1860,
+  1880,
+  1900
  ],
  "cronologia": [
   {
@@ -316,9 +385,19 @@
    "text": "William IV, stadtholder of all the provinces."
   },
   {
+   "anio": 1806,
+   "texto": "Nassau pasa a ser ducado.",
+   "text": "Nassau becomes a duchy."
+  },
+  {
    "anio": 1815,
    "texto": "Guillermo I, rey de los Países Bajos.",
    "text": "William I, king of the Netherlands."
+  },
+  {
+   "anio": 1866,
+   "texto": "Prusia se anexiona el ducado de Nassau.",
+   "text": "Prussia annexes the duchy of Nassau."
   },
   {
    "anio": 1890,
@@ -335,5 +414,11 @@
   "FEL2ESP",
   "WILLIAM5ORANGE",
   "GEORGE2GB"
+ ],
+ "cortesMapa": [
+  1920,
+  1950,
+  1980,
+  2026
  ]
 }

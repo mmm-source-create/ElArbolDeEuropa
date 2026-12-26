@@ -30571,7 +30571,7 @@
     "es": "castellbo",
     "en": "castellbo",
     "name": "Castellbó",
-    "summary": "The Viscounty of Castellbó was part of the Foix heritage networks on both sides of the Pyrenees. The line of Roger Bernardo, son of Gaston I, allows us to understand the succession after Gaston Febus. Matthew and his sister Isabel came from this collateral branch and inherited Foix and Bearne. Elizabeth's marriage to Archambaud of Grailly passed the estate on to a descendant with another male ancestry. Sharing headlines does not make the Catalan Viscounty, the County of Foix and the County of Béarn equivalent.",
+    "summary": "The Viscounty of Castellbó was part of the Foix heritage networks on both sides of the Pyrenees. The line of Roger Bernardo, son of Gaston I, allows us to understand the succession after Gaston Febus. Matthew and his sister Isabel came from this collateral branch and inherited Foix and Bearne. Elizabeth's marriage to Archambaud of Grailly passed the estate on to a descendant with another male ancestry. Sharing the same holders does not make the Catalan Viscounty, the County of Foix and the County of Béarn equivalent.",
     "notes": "Pyrenean vicinity linked to the Foix; also Castelbó or Castelbon.",
     "translatedSource": {
       "sourceFile": "castellbo.json",
@@ -30586,7 +30586,7 @@
       "naturaleza": "entity",
       "componentes": [],
       "nota": "Pyrenean vicinity linked to the Foix; also Castelbó or Castelbon.",
-      "resumen": "The Viscounty of Castellbó was part of the Foix heritage networks on both sides of the Pyrenees. The line of Roger Bernardo, son of Gaston I, allows us to understand the succession after Gaston Febus. Matthew and his sister Isabel came from this collateral branch and inherited Foix and Bearne. Elizabeth's marriage to Archambaud of Grailly passed the estate on to a descendant with another male ancestry. Sharing headlines does not make the Catalan Viscounty, the County of Foix and the County of Béarn equivalent.",
+      "resumen": "The Viscounty of Castellbó was part of the Foix heritage networks on both sides of the Pyrenees. The line of Roger Bernardo, son of Gaston I, allows us to understand the succession after Gaston Febus. Matthew and his sister Isabel came from this collateral branch and inherited Foix and Bearne. Elizabeth's marriage to Archambaud of Grailly passed the estate on to a descendant with another male ancestry. Sharing the same holders does not make the Catalan Viscounty, the County of Foix and the County of Béarn equivalent.",
       "evolucion": [
         {
           "anio": 1315,
@@ -31052,7 +31052,7 @@
     "en": "other-articles-of-clothing",
     "name": "Other articles of clothing",
     "summary": "The Connacht branch of the Burkes adapted its regional leadership to the Crown county system. Her marriage alliances continued to link her with other Irish families, as shown by Honora Burke's marriage to Patrick Sarsfield.",
-    "notes": "County created for the branch of the Burkes of Connacht in 1543. Their headlines are not Connacht monarchs.",
+    "notes": "County created for the branch of the Burkes of Connacht in 1543. Its holders were not kings of Connacht.",
     "translatedSource": {
       "sourceFile": "clanricarde.json",
       "uniones": [],
@@ -31065,7 +31065,7 @@
       "clase": "County",
       "naturaleza": "entity",
       "componentes": [],
-      "nota": "County created for the branch of the Burkes of Connacht in 1543. Their headlines are not Connacht monarchs.",
+      "nota": "County created for the branch of the Burkes of Connacht in 1543. Its holders were not kings of Connacht.",
       "desde": 1543,
       "resumen": "The Connacht branch of the Burkes adapted its regional leadership to the Crown county system. Her marriage alliances continued to link her with other Irish families, as shown by Honora Burke's marriage to Patrick Sarsfield.",
       "evolucion": [
