@@ -85,7 +85,7 @@ function YearScale({years, year, max, onYear, en}) {
 
 function Lands({ficha,house,name,en,year,setYear}) {
   const animated=HOUSE_MAPS[house];
-  const years=useMemo(()=>[...ficha.cortes.map(c=>c.anio),...(animated&&ficha.mapa.despues||[])],[ficha,animated]);
+  const years=useMemo(()=>ficha.cortes.map(c=>c.anio),[ficha]);
   const [playing,play]=useState(false);
   const position=years.indexOf(year);
   useEffect(()=>{
@@ -100,7 +100,6 @@ function Lands({ficha,house,name,en,year,setYear}) {
   const ariaPlay=playing?(en?'Pause':'Pausar'):(en?'Play':'Reproducir');
   const maximum=<button type="button" className="hr-max" onClick={()=>{play(false);setYear(ficha.mapa.maximo);}}>
     {en?'Largest extent':'Mayor extensión'} · {ficha.mapa.maximo}</button>;
-  const lastYear=Math.max(...ficha.ramas.flatMap(r=>r.gobernantes.map(g=>g.hasta)));
   const rulerList=ficha.cortes.map(cut=><div key={cut.anio} className={'hr-rulers'+(animated?' wide':'')} hidden={cut.anio!==year}>
     {cut.ramas.map(b=>{
       const i=ficha.ramas.findIndex(r=>r.id===b.rama);
@@ -117,8 +116,7 @@ function Lands({ficha,house,name,en,year,setYear}) {
     <header className="hr-heading"><div><small>{en?'Dynastic atlas':'Atlas dinástico'}</small><h2>{en?'Lands of the house':'Los dominios de la casa'}</h2></div></header>
     {animated?<><AnimatedHouseMap map={animated} name={name} year={year} years={years} onYear={setYear} en={en}>
       <YearScale years={years} year={year} max={ficha.mapa.maximo} onYear={setYear} en={en}/>
-    </AnimatedHouseMap>{maximum}{rulerList}
-      {ficha.mapa.despues?.includes(year)&&<p className="house-no-map">{en?'The list of rulers ends in ':'La lista de gobernantes termina en '}{lastYear}{en?'. The animated map goes on to the present.':'. El mapa animado sigue hasta la actualidad.'}</p>}</>:<div className="hr-land-grid">
+    </AnimatedHouseMap>{maximum}{rulerList}</>:<div className="hr-land-grid">
       {ficha.mapa.anios.includes(year)?<DynastyMap {...{ficha,year,en}}/>:<p className="house-no-map">{en?'The map covers the years 1200 to 1815.':'El mapa cubre los años 1200 a 1815.'}</p>}
       <div className="hr-scale"><div><strong>{year}</strong>
         <button type="button" aria-label={en?'Previous year':'Fecha anterior'} onClick={()=>move(position-1)}><ChevronLeft/></button>

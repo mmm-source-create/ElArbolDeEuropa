@@ -88,9 +88,7 @@ export function buildDynastyProfile(profile, personas, ref) {
       return {id, nombre, desde, hasta, de, casa, texto, total, otra, inicio, fin, gobernantes: gobernantes.map(ruler)};
     }),
     cortes: profile.cortes.map(anio => ({anio, ramas: landsIn(profile, personas, anio).map(b => ({rama: b.rama, gobernantes: b.gobernantes.map(ruler)}))})),
-    mapa: {archivo: `/dinastias-mapa/${slugPublico(profile.casa)}.json`, anios: mapYears(profile), maximo: profile.maximo,
-      // Years after the last ruler of the database, for the houses whose animated map goes on.
-      ...(profile.cortesMapa ? {despues: profile.cortesMapa} : {})},
+    mapa: {archivo: `/dinastias-mapa/${slugPublico(profile.casa)}.json`, anios: mapYears(profile), maximo: profile.maximo},
   };
 }
 

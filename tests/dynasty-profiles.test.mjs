@@ -159,10 +159,8 @@ test('the animated maps stand on the pages of Habsburg and Nassau, with the year
   assert.deepEqual(Object.keys(HOUSE_MAPS), ['Habsburgo', 'Nassau']);
   for (const [house, map] of Object.entries(HOUSE_MAPS)) {
     assert.ok(FICHAS_DINASTIAS[house].cortes.includes(map.start), house);
-    // The scale of years reaches the end of the map.
-    const {cortes, cortesMapa = []} = FICHAS_DINASTIAS[house];
-    assert.equal([...cortes, ...cortesMapa].at(-1), map.to);
-    assert.ok(cortesMapa.every((year, i) => year > (cortesMapa[i - 1] ?? cortes.at(-1))));
+    // The scale of years ends where the map stops.
+    assert.equal(FICHAS_DINASTIAS[house].cortes.at(-1), map.to);
     const url = new URL(houseEmbedUrl(map, {en: true, theme: 'dark', year: 900}));
     assert.equal(url.origin, 'https://www.movingpolygons.com');
     assert.deepEqual(['lang', 'theme', 'year', 'controls', 'languages'].map(key => url.searchParams.get(key)), ['en', 'dark', String(map.from), '0', '0']);

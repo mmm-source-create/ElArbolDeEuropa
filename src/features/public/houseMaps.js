@@ -1,9 +1,10 @@
 // V13 · Animated maps by Moving Polygons that take the place of the Atlas map on the page of a house.
 import {MP_ORIGIN, HABSBURG_MAP} from '../labs/charlesVMapLab.js';
 
+// `to` is the last year of our rulers: playback stops there, though the map of Nassau goes on to 2026.
 export const HOUSE_MAPS = {
   Habsburgo: {...HABSBURG_MAP, from: 1273, to: 1918, start: 1550},
-  Nassau: {author: 'chrisjager', slug: 'the-house-of-nassau-1160-2026-orange-and-luxembourg', from: 1160, to: 2026, start: 1590},
+  Nassau: {author: 'chrisjager', slug: 'the-house-of-nassau-1160-2026-orange-and-luxembourg', from: 1160, to: 1905, start: 1590},
 };
 
 // The page has its own years, play button and language: the embed hides its bar and its language switch.

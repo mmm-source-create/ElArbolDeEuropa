@@ -38,12 +38,14 @@ export default function AnimatedHouseMap({map, name, year, years, onYear, en = f
       if (message?.type === 'state') {
         setLink(l => ({...l, playing: message.playing}));
         // While it plays, the list below follows the map.
-        if (message.playing && message.date) { const cut = cutAt(years, message.date); sent.current = cut; onYear(cut); }
+        // Past the last year of the page, the map stops there.
+        if (message.playing && Number(message.date?.slice(0, 4)) > map.to) { send('pause'); send('seek', `${map.to}-12-31`); sent.current = map.to; onYear(map.to); }
+        else if (message.playing && message.date) { const cut = cutAt(years, message.date); sent.current = cut; onYear(cut); }
       }
     };
     window.addEventListener('message', onMessage);
     return () => { clearTimeout(timer); window.removeEventListener('message', onMessage); };
-  }, [src, years, onYear]);
+  }, [src, years, onYear, map]);
   useEffect(() => {
     if (!link.ready || sent.current === year) return;
     sent.current = year;
@@ -63,6 +65,12 @@ export default function AnimatedHouseMap({map, name, year, years, onYear, en = f
     return () => clearTimeout(timer);
   }, [src, link.ready, attempt]);
 
+  // At the last year, play starts again from the first one.
+  const toggle = () => {
+    if (!link.playing && year === years.at(-1)) send('seek', `${map.from}-12-31`);
+    send(link.playing ? 'pause' : 'play');
+  };
+
   return <figure className="house-animated">
     <div className="house-animated-frame">
       {src ? <iframe key={attempt} ref={frame} src={src} title={`${t.title(name)} — Moving Polygons`} allow="fullscreen" referrerPolicy="strict-origin-when-cross-origin"/>
@@ -73,7 +81,7 @@ export default function AnimatedHouseMap({map, name, year, years, onYear, en = f
         </div>}
     </div>
     <div className="house-animated-bar">
-      {src && <button type="button" className="house-animated-play" disabled={!link.ready} aria-label={!link.ready ? t.wait : link.playing ? t.pause : t.play} title={!link.ready ? t.wait : link.playing ? t.pause : t.play} onClick={() => send(link.playing ? 'pause' : 'play')}>
+      {src && <button type="button" className="house-animated-play" disabled={!link.ready} aria-label={!link.ready ? t.wait : link.playing ? t.pause : t.play} title={!link.ready ? t.wait : link.playing ? t.pause : t.play} onClick={toggle}>
         {link.playing ? <Pause size={17} aria-hidden="true"/> : <Play size={17} aria-hidden="true"/>}</button>}
       {children}
     </div>
