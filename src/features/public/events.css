@@ -1,7 +1,7 @@
 /* 8.1.0 · Event pages and their index. */
 .event-page-facts{display:grid;justify-items:center;gap:6px;margin:18px 0 0;padding:0}
 .event-page-facts div{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;align-items:baseline}
-.event-page-facts dt{color:var(--eade-gold);font:650 var(--fs-2xs,10px)/1.9 var(--eade-sans);letter-spacing:.12em;text-transform:uppercase}
+.event-page-facts dt{color:var(--eade-muted);font:650 var(--fs-2xs,10px)/1.9 var(--eade-sans);}
 .event-page-facts dd{margin:0;color:var(--eade-ink);font:500 15px/1.5 var(--eade-sans)}
 .event-page-facts small{color:var(--eade-muted)}
 .event-page-facts a,.event-page-steps a,.event-page-actions{margin:18px 0 0}

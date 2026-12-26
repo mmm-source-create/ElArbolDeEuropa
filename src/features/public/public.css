@@ -116,7 +116,7 @@ html[data-eade-theme="dark"] .public-gnonai-dots { fill: #12151d; }
 @media (max-width: 600px) { .public-reigns > div > b { grid-column: 1/-1; max-width: none; text-align: left; } }
 .public-follow-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 11px; }
 .public-follow-grid > div { min-width: 0; padding: 13px; border: 1px solid #d6cab2; border-radius: var(--r-sm, 6px); background: var(--eade-paper-bright); }
-.public-follow-grid h3 { margin: 0 0 9px; display: flex; align-items: center; gap: 6px; color: var(--eade-muted); font-size: var(--fs-2xs, 10px); text-transform: uppercase; letter-spacing: .45px; }
+.public-follow-grid h3 { margin: 0 0 9px; display: flex; align-items: center; gap: 6px; color: var(--eade-muted); font-size: var(--fs-2xs, 10px); }
 .public-follow-grid h3 svg { color: var(--eade-wine); }
 .public-follow-grid .public-person-card { margin-top: 6px; }
 .public-error { max-width: 760px; margin: 40px auto; padding: 18px; border: 1px solid #d6cab2; border-radius: var(--r-sm, 6px); background: var(--eade-paper-bright); color: #6c6253; text-align: center; font-size: var(--fs-sm, 12px); line-height: 1.6; }

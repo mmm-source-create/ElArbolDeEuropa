@@ -1,7 +1,7 @@
 .atlas-timeline{margin:20px 24px;background:var(--eade-paper-bright);border:1px solid var(--eade-border);border-radius:var(--r-md, 10px);overflow:hidden;color:var(--eade-ink)}
 .atlas-timeline-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 16px;flex-wrap:wrap;border-bottom:1px solid var(--eade-border)}
 .atlas-timeline-heading>div:first-child{display:flex;gap:14px;align-items:center}
-.atlas-timeline-heading h2{font:600 var(--fs-sm, 12px) var(--eade-sans);letter-spacing:.1em;text-transform:uppercase;margin:0}
+.atlas-timeline-heading h2{font:600 var(--fs-sm, 12px) var(--eade-sans);margin:0}
 .atlas-timeline-heading span{font:var(--fs-xs, 11px) var(--eade-sans);color:var(--eade-muted)}
 .atlas-timeline-tools{display:flex;align-items:center;gap:12px}
 .atlas-timeline-zoom{display:flex;border:1px solid var(--eade-border);border-radius:var(--r-sm, 6px)}

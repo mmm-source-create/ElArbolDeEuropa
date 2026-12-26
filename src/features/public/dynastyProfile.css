@@ -1,6 +1,6 @@
 /* V13 · Full profile of a house: chapters, branches, lands by year, marriages and timeline. */
 .house-founder { padding:16px 18px; border:1px solid var(--eade-border); border-radius:var(--r-md,10px); background:var(--eade-paper-soft); }
-.house-founder > span { display:block; margin-bottom:10px; color:var(--eade-muted); font:650 var(--fs-xs,11px)/1.4 var(--eade-sans); letter-spacing:.05em; text-transform:uppercase; }
+.house-founder > span { display:block; margin-bottom:10px; color:var(--eade-muted); font:650 var(--fs-xs,11px)/1.4 var(--eade-sans); }
 .house-founder > p { margin:12px 0 0; font-size:var(--fs-md,13px); line-height:1.65; }
 .house-chart { margin:22px 0 26px; font-size:var(--fs-sm,12px); }
 .house-chart-scale { position:relative; height:20px; margin-left:230px; color:var(--eade-muted); font-variant-numeric:tabular-nums; }

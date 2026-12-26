@@ -9,7 +9,7 @@
 .territory-map figcaption { margin-top:8px; color:var(--eade-muted); font-size:var(--fs-sm,12px); }
 .territory-map figcaption a { display:inline-flex; align-items:center; gap:4px; }
 .territory-facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr)); gap:16px 28px; margin:0 0 26px; }
-.territory-facts dt { color:var(--eade-muted); font:650 var(--fs-xs,11px)/1.4 var(--eade-sans); letter-spacing:.05em; text-transform:uppercase; }
+.territory-facts dt { color:var(--eade-muted); font:650 var(--fs-xs,11px)/1.4 var(--eade-sans); }
 .territory-facts dd { margin:4px 0 0; font-size:var(--fs-md,13px); line-height:1.55; }
 .territory-facts dd span { font-variant-numeric:tabular-nums; }
 .territory-facts .territory-fact-years { display:block; color:var(--eade-muted); }

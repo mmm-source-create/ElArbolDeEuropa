@@ -59,7 +59,7 @@
 }
 .museum-kind {
   display:flex; align-items:center; gap:14px; margin:0 0 16px;
-  font:600 13px/1.5 var(--eade-sans); letter-spacing:.14em; text-transform:uppercase;
+  font:600 13px/1.5 var(--eade-sans);
   color:var(--wall-muted);
 }
 .museum-kind::before {content:''; flex:none; width:38px; height:1px; background:currentColor}
