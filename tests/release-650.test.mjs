@@ -44,6 +44,7 @@ test('650: the Atlas toolbar offers saved views and the year bar stays in view',
  const css=fs.readFileSync('src/features/atlas/view/atlas-workspace.css','utf8');
  assert.match(css,/\.atlas-toolbar\{position:sticky;top:var\(--atlas-header-offset,0px\)/);
  assert.match(css,/\.atlas-year-dock\{position:sticky;bottom:0/);
+ assert.match(css,/\.workspace-grid>\.workspace-sidebar\{grid-area:auto;position:absolute/,'los filtros se abren sobre el árbol, no en una fila oculta');
  const view=fs.readFileSync('src/features/atlas/ExplorerView.jsx','utf8');
  for(const name of ['--atlas-toolbar-height','--atlas-dock-height'])assert(view.includes(`'${name}'`),name);
  assert(fs.existsSync('docs/reviews/6.5.0-atlas-discoverability.md'));
