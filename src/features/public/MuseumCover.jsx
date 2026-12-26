@@ -7,6 +7,7 @@ import './museum.css';
 // Keep the two sitters, the medals and works with very little image area inside a frame.
 const FRAMED = new Set(['valladolid-1469', 'karlowitz-1699', 'kalmar-1397', 'tordesillas-1494', 'augsburgo-1555', 'union-1707']);
 const FOCUS = {
+  'union-aragon-barcelona-1137':['50% 30%', '67% 40%'],
   'legnano-1176':['50% 35%', '65% 45%'],
   'navas-de-tolosa-1212':['50% 58%', '53% 55%'],
   'muret-1213':['50% 33%', '56% 45%'],
@@ -79,7 +80,7 @@ export default function MuseumCover({item, locale, tr, index = false, children})
       {image?.source && <ArtworkDetails image={image} tr={tr}/>}
     </div>
     {image && <img className="museum-image" key={item.id} alt={framed ? image.alt : ''}
-      src={image.full || image.src} srcSet={image.srcSet} sizes={framed ? '(max-width: 860px) 90vw, 40vw' : '(max-width: 960px) 1280px, 100vw'}
+      src={image.full || image.src} srcSet={image.srcSet} sizes={framed ? '(max-width: 860px) 90vw, 40vw' : '(max-width: 600px) 400px, (max-width: 960px) 1280px, 100vw'}
       width={image.width} height={image.height} fetchPriority="high" decoding="async"
       style={{'--focus-wide': wide, '--focus-narrow': narrow, '--frame-width': Math.round(image.width * 1.3) + 'px'}}/>}
     {children}

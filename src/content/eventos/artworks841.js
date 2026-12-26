@@ -48,7 +48,7 @@ export const EVENT_ARTWORKS_841 = {
     "src": "/eventos-img/castillon-1453-841.webp",
     "width": 1280,
     "height": 1500,
-    "srcSet": "/eventos-img/castillon-1453-841-600.webp 600w, /eventos-img/castillon-1453-841.webp 1280w"
+    "srcSet": "/eventos-img/castillon-1453-841-600.webp 600w, /eventos-img/castillon-1453-841.webp 1280w, /eventos-img/castillon-1453-841-2560.webp 1823w"
   },
   "granada-1492": {
     "source": "https://commons.wikimedia.org/wiki/File:La_Rendici%C3%B3n_de_Granada_(Francisco_Pradilla).jpg",
@@ -70,8 +70,8 @@ export const EVENT_ARTWORKS_841 = {
     },
     "src": "/eventos-img/granada-1492-841.webp",
     "width": 1280,
-    "height": 827,
-    "srcSet": "/eventos-img/granada-1492-841-600.webp 600w, /eventos-img/granada-1492-841.webp 1280w"
+    "height": 826,
+    "srcSet": "/eventos-img/granada-1492-841-600.webp 600w, /eventos-img/granada-1492-841.webp 1280w, /eventos-img/granada-1492-841-2560.webp 2560w"
   },
   "cerinola-1503": {
     "source": "https://commons.wikimedia.org/wiki/File:Gran_Capit%C3%A1n_Duque_Nemours.JPG",
@@ -94,7 +94,7 @@ export const EVENT_ARTWORKS_841 = {
     "src": "/eventos-img/cerinola-1503-841.webp",
     "width": 1280,
     "height": 875,
-    "srcSet": "/eventos-img/cerinola-1503-841-600.webp 600w, /eventos-img/cerinola-1503-841.webp 1280w"
+    "srcSet": "/eventos-img/cerinola-1503-841-600.webp 600w, /eventos-img/cerinola-1503-841.webp 1280w, /eventos-img/cerinola-1503-841-2560.webp 2560w"
   },
   "marignano-1515": {
     "source": "https://commons.wikimedia.org/wiki/File:Marignan-1515-francois1er.jpg",
@@ -140,7 +140,7 @@ export const EVENT_ARTWORKS_841 = {
     "src": "/eventos-img/gravelinas-1588-841.webp",
     "width": 1280,
     "height": 985,
-    "srcSet": "/eventos-img/gravelinas-1588-841-600.webp 600w, /eventos-img/gravelinas-1588-841.webp 1280w"
+    "srcSet": "/eventos-img/gravelinas-1588-841-600.webp 600w, /eventos-img/gravelinas-1588-841.webp 1280w, /eventos-img/gravelinas-1588-841-2560.webp 2560w"
   },
   "breitenfeld-1631": {
     "source": "https://commons.wikimedia.org/wiki/File:Gustave_Adolphe_at_Breitenfeld-Johann_Walter-f3706497.jpg",
@@ -163,7 +163,7 @@ export const EVENT_ARTWORKS_841 = {
     "src": "/eventos-img/breitenfeld-1631-841.webp",
     "width": 1280,
     "height": 861,
-    "srcSet": "/eventos-img/breitenfeld-1631-841-600.webp 600w, /eventos-img/breitenfeld-1631-841.webp 1280w"
+    "srcSet": "/eventos-img/breitenfeld-1631-841-600.webp 600w, /eventos-img/breitenfeld-1631-841.webp 1280w, /eventos-img/breitenfeld-1631-841-2560.webp 2560w"
   },
   "lutzen-1632": {
     "source": "https://commons.wikimedia.org/wiki/File:Gustav_II_Adolph_of_Sweden_dies_1632_by_Carl_Wahlbom_1855.jpg",
@@ -186,7 +186,7 @@ export const EVENT_ARTWORKS_841 = {
     "src": "/eventos-img/lutzen-1632-841.webp",
     "width": 1280,
     "height": 817,
-    "srcSet": "/eventos-img/lutzen-1632-841-600.webp 600w, /eventos-img/lutzen-1632-841.webp 1280w"
+    "srcSet": "/eventos-img/lutzen-1632-841-600.webp 600w, /eventos-img/lutzen-1632-841.webp 1280w, /eventos-img/lutzen-1632-841-2560.webp 1999w"
   },
   "narva-1700": {
     "source": "https://commons.wikimedia.org/wiki/File:Victory_at_Narva.jpg",
@@ -209,7 +209,7 @@ export const EVENT_ARTWORKS_841 = {
     "src": "/eventos-img/narva-1700-841.webp",
     "width": 1280,
     "height": 941,
-    "srcSet": "/eventos-img/narva-1700-841-600.webp 600w, /eventos-img/narva-1700-841.webp 1280w"
+    "srcSet": "/eventos-img/narva-1700-841-600.webp 600w, /eventos-img/narva-1700-841.webp 1280w, /eventos-img/narva-1700-841-2560.webp 2000w"
   },
   "almansa-1707": {
     "source": "https://commons.wikimedia.org/wiki/File:Ligli-Batalla_de_Almansa.jpg",
@@ -234,7 +234,7 @@ export const EVENT_ARTWORKS_841 = {
     "src": "/eventos-img/almansa-1707-841.webp",
     "width": 1280,
     "height": 509,
-    "srcSet": "/eventos-img/almansa-1707-841-600.webp 600w, /eventos-img/almansa-1707-841.webp 1280w"
+    "srcSet": "/eventos-img/almansa-1707-841-600.webp 600w, /eventos-img/almansa-1707-841.webp 1280w, /eventos-img/almansa-1707-841-2560.webp 2560w"
   },
   "rossbach-1757": {
     "source": "https://commons.wikimedia.org/wiki/File:Schlacht_bei_Ro%C3%9Fbach.jpg",
@@ -259,7 +259,7 @@ export const EVENT_ARTWORKS_841 = {
     "src": "/eventos-img/rossbach-1757-841.webp",
     "width": 1280,
     "height": 988,
-    "srcSet": "/eventos-img/rossbach-1757-841-600.webp 600w, /eventos-img/rossbach-1757-841.webp 1280w"
+    "srcSet": "/eventos-img/rossbach-1757-841-600.webp 600w, /eventos-img/rossbach-1757-841.webp 1280w, /eventos-img/rossbach-1757-841-2560.webp 2208w"
   },
   "valmy-1792": {
     "source": "https://commons.wikimedia.org/wiki/File:Valmy_Battle_painting.jpg",
@@ -282,7 +282,7 @@ export const EVENT_ARTWORKS_841 = {
     "src": "/eventos-img/valmy-1792-841.webp",
     "width": 1280,
     "height": 781,
-    "srcSet": "/eventos-img/valmy-1792-841-600.webp 600w, /eventos-img/valmy-1792-841.webp 1280w"
+    "srcSet": "/eventos-img/valmy-1792-841-600.webp 600w, /eventos-img/valmy-1792-841.webp 1280w, /eventos-img/valmy-1792-841-2560.webp 2560w"
   },
   "marengo-1800": {
     "source": "https://commons.wikimedia.org/wiki/File:Lejeune_-_Bataille_de_Marengo.jpg",
@@ -305,7 +305,7 @@ export const EVENT_ARTWORKS_841 = {
     "src": "/eventos-img/marengo-1800-841.webp",
     "width": 1280,
     "height": 948,
-    "srcSet": "/eventos-img/marengo-1800-841-600.webp 600w, /eventos-img/marengo-1800-841.webp 1280w"
+    "srcSet": "/eventos-img/marengo-1800-841-600.webp 600w, /eventos-img/marengo-1800-841.webp 1280w, /eventos-img/marengo-1800-841-2560.webp 2560w"
   },
   "jena-1806": {
     "source": "https://commons.wikimedia.org/wiki/File:E.Jean.Horace.Vernet.Battleof.Jena1836.jpg",
@@ -327,8 +327,8 @@ export const EVENT_ARTWORKS_841 = {
     },
     "src": "/eventos-img/jena-1806-841.webp",
     "width": 1280,
-    "height": 901,
-    "srcSet": "/eventos-img/jena-1806-841-600.webp 600w, /eventos-img/jena-1806-841.webp 1280w"
+    "height": 900,
+    "srcSet": "/eventos-img/jena-1806-841-600.webp 600w, /eventos-img/jena-1806-841.webp 1280w, /eventos-img/jena-1806-841-2560.webp 2000w"
   },
   "wagram-1809": {
     "source": "https://commons.wikimedia.org/wiki/File:Napoleon_Wagram.jpg",
@@ -351,7 +351,7 @@ export const EVENT_ARTWORKS_841 = {
     "src": "/eventos-img/wagram-1809-841.webp",
     "width": 1280,
     "height": 944,
-    "srcSet": "/eventos-img/wagram-1809-841-600.webp 600w, /eventos-img/wagram-1809-841.webp 1280w"
+    "srcSet": "/eventos-img/wagram-1809-841-600.webp 600w, /eventos-img/wagram-1809-841.webp 1280w, /eventos-img/wagram-1809-841-2560.webp 2560w"
   },
   "leipzig-1813": {
     "source": "https://commons.wikimedia.org/wiki/File:Declaration_of_victory_after_the_Battle_of_Leipzig,_1813_(by_Johann_Peter_Krafft).jpg",
@@ -374,6 +374,6 @@ export const EVENT_ARTWORKS_841 = {
     "src": "/eventos-img/leipzig-1813-841.webp",
     "width": 1280,
     "height": 909,
-    "srcSet": "/eventos-img/leipzig-1813-841-600.webp 600w, /eventos-img/leipzig-1813-841.webp 1280w"
+    "srcSet": "/eventos-img/leipzig-1813-841-600.webp 600w, /eventos-img/leipzig-1813-841.webp 1280w, /eventos-img/leipzig-1813-841-2560.webp 2560w"
   }
 };
