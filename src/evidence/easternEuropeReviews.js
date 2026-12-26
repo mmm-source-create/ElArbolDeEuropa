@@ -623,7 +623,7 @@ export const EASTERN_EUROPE_REVIEWS = Object.freeze({
     "reviewedAt": "2026-10-17",
     "editor": "El Árbol de Europa"
   },
-  "person:LADI2:government:Polonia:1400:1434:Rey": {
+  "person:LADI2:government:Polonia:1399:1434:Rey": {
     "certainty": "documented",
     "sources": [
       {

@@ -33,13 +33,45 @@
 .home-atlas-years>div button:hover{border-color:var(--eade-wine);color:var(--eade-wine)}
 .home-atlas-years>div button[aria-pressed="true"]{background:var(--eade-wine-fill);border-color:var(--eade-wine-fill);color:#fff}
 .public-home .home-atlas-stats{max-width:none;margin:8px 0 0;border-top:1px solid var(--eade-border);border-bottom:1px solid var(--eade-border)}
-.home-atlas-open{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:190px;min-height:40px;padding:0 18px;border-radius:999px;background:var(--eade-wine-fill);color:#fff!important;font:650 13px/1 var(--eade-sans);text-decoration:none!important;white-space:nowrap}
+.home-atlas-open{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:190px;min-height:40px;padding:0 18px;border-radius:999px;background:var(--eade-wine-fill);color:#fff!important;font:650 13px/1 var(--eade-sans);text-decoration:none!important;white-space:nowrap}
 .home-atlas-open:hover{background:var(--eade-wine-fill-hover)}
 .home-atlas-open.home-atlas-year-page{min-width:0;background:transparent;border:1px solid var(--eade-wine);color:var(--eade-wine)!important}
 .home-atlas-open.home-atlas-year-page:hover{background:var(--eade-wine-fill);color:#fff!important}
 /* 14.5.1 · DM Sans has no tabular figures: every year takes the same width, so the two buttons and the row of
    years stay still when another year is chosen. */
 .home-atlas-open-year{display:inline-block;width:2.4em}
+/* Between the tablet layout and 1180 px the years and the two buttons do not fit in one row: the buttons
+   go above the years, as on a tablet, instead of shrinking under their own text. */
+@media (min-width:981px) and (max-width:1180px){
+  .home-atlas-years{flex-wrap:wrap;row-gap:14px}
+  .home-atlas-years>.home-eyebrow{flex:1}
+  .home-atlas-years>div{flex-basis:100%;order:2}
+}
+/* Well-known people, right under the opening */
+.home-known{padding:44px 0 12px!important;border-top:0!important}
+.home-known ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:28px 20px}
+.home-known li{display:flex;flex-direction:column;min-width:0}
+.home-known-art{display:block;aspect-ratio:4/5;border-radius:var(--r-md, 10px);overflow:hidden;background:var(--home-art)}
+.home-known-copy{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding-top:14px}
+.home-known h3{margin:0 0 6px;font:600 17px/1.25 var(--eade-title);letter-spacing:-.01em}
+.home-known h3 a{color:var(--eade-ink);text-decoration:none}
+.home-known h3 a:hover{color:var(--eade-wine)}
+.home-known p{margin:0 0 8px;color:var(--eade-muted);font:14px/1.5 var(--eade-sans)}
+.home-known .home-text-link{min-height:32px;margin-top:auto;font-size:13px}
+.home-known li:hover .home-portrait img{transform:scale(1.045)}
+.home-known a:focus-visible{outline:2px solid var(--eade-wine);outline-offset:4px}
+@media (max-width:1100px){.home-known ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:650px){
+  .home-known{padding-top:32px!important}
+  .home-known .home-discovery-heading h2{max-width:none}
+  .home-known ul{grid-template-columns:1fr;gap:18px}
+  .home-known li{flex-direction:row;gap:16px}
+  .home-known-art{flex:none;width:96px;height:120px;aspect-ratio:auto}
+  .home-known-copy{padding-top:0}
+  .home-known p{margin-bottom:0}
+  .home-known .home-text-link{min-height:44px}
+}
+@media (prefers-reduced-motion:reduce){.home-known li:hover .home-portrait img{transform:none}}
 /* Person of the day */
 .home-daily{display:grid;grid-template-columns:340px 1fr;gap:40px;align-items:center;padding:48px 0 30px!important;border-top:0!important}
 .home-daily-art{display:block;height:420px;border-radius:var(--r-md, 10px);overflow:hidden;background:var(--home-art)}

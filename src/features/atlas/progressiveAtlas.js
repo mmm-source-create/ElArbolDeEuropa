@@ -22,7 +22,7 @@ export function atlasIdsFromLocation(pathname,search,index,personId=null) {
  if(params.get('arbol')==='completo')return null;
  if(params.has('familia'))return familyIds(index,params.get('familia'));
  // Existing thematic/shared URLs keep their original scope.
- if(!/^\/es\/?$/.test(pathname)||[...params.keys()].some(k=>!['atlas','continuar','panel','regreso'].includes(k)))return null;
+ if(!/^\/(?:es|en)\/?$/.test(pathname)||[...params.keys()].some(k=>!['atlas','continuar','panel','regreso'].includes(k)))return null;
  return personId?familyIds(index,personId):[];
 }
 export function writeAtlasIds(url,ids) {
