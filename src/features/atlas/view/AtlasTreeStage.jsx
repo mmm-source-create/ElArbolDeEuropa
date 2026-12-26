@@ -83,7 +83,7 @@ export default function AtlasTreeStage({vm, setGuideOpen, treeListOpen, showMap}
                   onMouseLeave={endDrag}
                   style={{ width: "100%" }}
                 >
-                  <div style={{ width: canvasSize.w * zoom, height: canvasSize.h * zoom, position: "relative" }}>
+                  <div className="tree-canvas-frame" style={{ "--tree-people-width": `${canvasSize.people * zoom}px`, width: canvasSize.w * zoom, height: canvasSize.h * zoom, position: "relative" }}>
                     <div
                       className="tree-canvas"
                       style={{

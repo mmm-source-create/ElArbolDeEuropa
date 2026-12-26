@@ -38,7 +38,7 @@ import { useTreeViewport } from "./useTreeViewport.js";
 import { intersectsViewport } from "./treeViewport.js";
 import { useVirtualRows } from "./useVirtualRows.js";
 import { useViewportTask } from "./useViewportTask.js";
-import { centeredScroll } from "./virtualRows.js";
+import { centeredScroll, personToReveal } from "./virtualRows.js";
 import {sanitizeSession} from './atlasSession.js';
 import {atlasEntryContext, atlasLanguageUrl, storeLanguageHandoff, consumeLanguageHandoff, canonicalAtlasEntity} from './atlasNavigation.js';
 import { useAtlasSession } from "./useAtlasSession.js";
@@ -585,7 +585,8 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
   const positions = treeLayout.positions;
   const treeViewport = useTreeViewport(scrollRef, zoom, mostrarArbol);
   const renderedTreeUnits = useMemo(() => treeLayout.units.filter(unit => intersectsViewport(unit, treeViewport)), [treeLayout.units, treeViewport]);
-  const canvasSize = { w: treeLayout.width, h: treeLayout.height };
+  // The canvas has a minimum width; `people` is where the last person ends.
+  const canvasSize = { w: treeLayout.width, h: treeLayout.height, people: treeLayout.units.reduce((end, unit) => Math.max(end, unit.x + unit.width), 0) };
 
   const queueViewport = useViewportTask((task, secondPass) => {
     const tree = scrollRef.current, timeline = tlScrollRef.current, list = timelineListRef.current;
@@ -597,6 +598,14 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     }
     if (task.treeCenter && tree && !secondPass) {
       tree.scrollTo({ left: task.treeCenter.x * zoom - tree.clientWidth / 2, top: task.treeCenter.y * zoom - tree.clientHeight / 2, behavior: "instant" });
+    }
+    if (task.revealPeople && tree && !secondPass && !task.treeCenter && !positions[task.treeId]) {
+      // An open filter panel covers the left edge of the tree.
+      const width = tree.clientWidth, panel = document.getElementById('atlas-filters-panel');
+      const covered = panel ? Math.max(0, panel.getBoundingClientRect().right - tree.getBoundingClientRect().left) : 0;
+      const left = covered < width / 2 ? covered : 0;
+      const id = personToReveal(positions, visibleIds, {left: (tree.scrollLeft + left) / zoom, top: tree.scrollTop / zoom, width: (width - left) / zoom, height: tree.clientHeight / zoom}, seleccion?.id);
+      if (id) tree.scrollTo({ ...centeredScroll(positions[id], zoom, tree), behavior: "instant" });
     }
     if (task.timelineScroll && timeline) {
       const anchor = timelineVirtual.byKey.get(task.timelineAnchor?.key);
@@ -619,6 +628,17 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     timelinePxPerYear, timelineListRef.current?.offsetTop,
     ...[scrollRef, tlScrollRef].flatMap(ref => [ref.current?.clientWidth, ref.current?.clientHeight, ref.current?.scrollHeight]),
   ]), [scrollRef, tlScrollRef]);
+
+  // Choosing a filter redraws the tree: bring someone back into view if nobody is left there.
+  const filterKey = [territorios, dinastias, titulos, siglos, relaciones, soloFavoritos, documentedPeopleSet?.size ?? null, territorios.length ? [territorialFilterMode, anioGlobal] : null].map(value => JSON.stringify(value)).join('|');
+  const filtering = soloFavoritos || soloDocumentados || [territorios, dinastias, titulos, siglos, relaciones].some(list => list.length);
+  const previousFilterKey = useRef(null);
+  useEffect(() => {
+    if (!ready || previousFilterKey.current === filterKey) return;
+    const first = previousFilterKey.current === null;
+    previousFilterKey.current = filterKey;
+    if (!historiaActiva && (!first || filtering)) queueViewport({ revealPeople: true });
+  }, [filterKey, filtering, historiaActiva, queueViewport, ready]);
 
   const previousPapalCompact = useRef(papalCompact);
   useEffect(() => {
