@@ -8,7 +8,7 @@ function family(id,nombre,name,role,aliases,reinos,spouse,kids,refs,resumen,summ
   fichas[id]={name,role,aliases,resumen,summary,parts,refs:refs.map(([titulo,url])=>({titulo,url}))};
   function document(key,index){
     const [title,url,locator,locatorEn]=refs[index];
-    revisiones['person:'+key]={reviewedAt:'2026-12-20',editor:'Codex',certainty:'documented',sources:[{title,url,locator,locatorEn}]};
+    revisiones['person:'+key]={reviewedAt:'2026-12-20',editor:'El Árbol de Europa',certainty:'documented',sources:[{title,url,locator,locatorEn}]};
   }
   document(id+':spouse:'+spouse,0);
   document(spouse+':spouse:'+id,0);

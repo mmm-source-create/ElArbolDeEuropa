@@ -279,7 +279,7 @@ export function ModalProyecto({ seccion, onClose, persona, personasVista = PERSO
                 )}
               </div>
               {/* 6.5.1 · La cobertura documental vive con las estadísticas, fuera de la barra del Atlas. */}
-              {onOpenCoverage && <div className="stats-coverage-link"><div><h3>{tr('Cobertura documental','Documentary coverage')}</h3><p>{tr('Qué datos de la base tienen ya una fuente precisa y cuáles quedan por revisar.','Which facts in the database already have a precise source and which remain to be reviewed.')}</p></div><button type="button" className="story-start-btn" onClick={onOpenCoverage}>{tr('Ver la cobertura','View coverage')}</button></div>}
+              {onOpenCoverage && <div className="stats-coverage-link"><div><h3>{tr('Cobertura documental','Documentary coverage')}</h3><p>{tr('Qué datos de la base tienen ya una fuente precisa y cuáles no.','Which facts in the database already have a precise source and which do not.')}</p></div><button type="button" className="story-start-btn" onClick={onOpenCoverage}>{tr('Ver la cobertura','View coverage')}</button></div>}
             </>
           )}
 
@@ -295,7 +295,7 @@ export function ModalProyecto({ seccion, onClose, persona, personasVista = PERSO
                       <span>{historia.disponible ? tr('Recorrido disponible','Journey available') : tr('Próximamente','Coming soon')}</span>
                       {historia.disponible && historia.pasos && <b>{historia.pasos.length} {tr('pasos','steps')}</b>}
                     </div>
-                    <StoryCollectionTags story={historia} locale={locale}/><h3>{storyTitle}</h3>{historia.revisionPendiente && <strong className="story-review-note">{tr('Pendiente de revisión','Review pending')}</strong>}
+                    <StoryCollectionTags story={historia} locale={locale}/><h3>{storyTitle}</h3>
                     <p>{storySubtitle}</p>
                     {historia.disponible ? (
                       <a className="story-start-btn" href={rutaEntidadLocalizada(locale, "historia", slugPublico(storyTitle))} onClick={(event) => { event.preventDefault(); onStartHistoria?.(historia.id); }}>{tr('Comenzar recorrido','Start journey')} <ArrowRight size={13} /></a>

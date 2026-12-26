@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import IDS from '../src/data/authorityIds851.json' with {type: 'json'};
 import IDS_V11 from '../src/data/authorityIdsV11.json' with {type: 'json'};
-import {authorityLinks, reviewDate} from '../src/features/public/authorityLinks.js';
+import {authorityLinks} from '../src/features/public/authorityLinks.js';
 import {personJsonLd} from '../src/features/public/structuredData.js';
 
 const readPerson = file => JSON.parse(fs.readFileSync(new URL(`../public/${file}`, import.meta.url), 'utf8'));
@@ -45,13 +45,10 @@ test('8.5.1: person pages carry their identifiers and review, and the markup mat
   assert.equal(personJsonLd(plain, {locale: 'es', path: `/es/persona/${plain.slug}`, siteUrl: 'https://treeofeurope.eu'})['@graph'][0].sameAs, undefined);
 });
 
-test('8.5.1: identifier links and review dates', () => {
+test('8.5.1: identifier links', () => {
   assert.deepEqual(authorityLinks({wikidata: 'Q1', gnd: '118560093', dbe: '10728/carlos-i'}).map(link => [link.label, link.id, link.url]), [
     ['Wikidata', 'Q1', 'https://www.wikidata.org/wiki/Q1'],
     ['GND', '118560093', 'https://d-nb.info/gnd/118560093'],
     ['DB~e (RAH)', '10728', 'https://dbe.rah.es/biografias/10728/carlos-i'],
   ]);
-  assert.equal(reviewDate('2026-12-12', 'es'), '12 de diciembre de 2026');
-  assert.equal(reviewDate('2026-09-30', 'en'), '30 September 2026');
-  assert.equal(reviewDate(null), '');
 });

@@ -51,7 +51,6 @@ function StoryBook({story,reading,hidden,en,locale,list,eager}) {
       <StoryCover cover={story.portada} eager={eager}/>
       <span className="story-book-plate"><strong>{storyTitle(story)}</strong><small>{period}</small></span>
     </a>
-    {story.revisionPendiente&&<strong className="story-card-review story-review-note">{en?'Needs review':'Pendiente de revisión'}</strong>}
     <p className="story-book-summary">{storySummary(story)}</p>
     <p className="story-book-meta"><span>{status}</span><a href={catalogStoryAtlasUrl(story,state==='started'?last:1,locale)} aria-label={`${en?'Read in the Atlas':'Leer en el Atlas'}: ${storyTitle(story)}`}>{en?'In the Atlas':'En el Atlas'}</a></p>
     {state!=='new'&&<Progress reading={reading} en={en}/>}

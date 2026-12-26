@@ -1,4 +1,5 @@
 import {auditScriptPolicy} from '../lib/security-policy.mjs';
+import {reviewMarks} from '../lib/review-marks.mjs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {pathToFileURL} from 'node:url';
@@ -35,6 +36,7 @@ export function auditDocument(html,page,assets,siteUrl=DEFAULT_SITE_URL,shellPre
   }
   if(/<h2>(?:Origin|Development|Legacy)<\/h2><p>\s*<\/p>/.test(body))errors.push('Sección dinástica inglesa sin texto');
  }
+ for(const mark of reviewMarks(body))errors.push(`Marca de revisión visible para el lector: ${mark}`);
  const scripts=[...body.matchAll(new RegExp(`<script id="${STATIC_DATA_ID}" type="application/json">([\\s\\S]*?)<\\/script>`,'g'))];
  try {
   if(scripts.length!==1)throw new Error();
