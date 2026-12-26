@@ -9,12 +9,13 @@ import {EVENT_ARTWORKS_831} from '../../src/content/eventos/artworks831.js';
 import {EVENT_ARTWORKS_841} from '../../src/content/eventos/artworks841.js';
 import {EVENT_ARTWORKS_V11} from '../../src/content/eventos/artworksV11.js';
 import {EVENT_ARTWORKS_V13} from '../../src/content/eventos/artworksV13.js';
+import {EVENT_ARTWORKS_V14} from '../../src/content/eventos/artworksV14.js';
 import {IMAGENES_PERSONAS} from '../../src/data/imagenesPersonas.js';
 import {responsiveImage} from '../../src/utils/responsiveImage.js';
 import {localizedPortrait} from '../../src/features/english/imageCredits.js';
 import {ENGLISH_PROFILE_PORTRAITS} from '../../src/features/english/profilePortraits.js';
 
-const WORKS = {...EVENT_ARTWORKS_831, ...EVENT_ARTWORKS_841, ...EVENT_ARTWORKS_V11, ...EVENT_ARTWORKS_V13};
+const WORKS = {...EVENT_ARTWORKS_831, ...EVENT_ARTWORKS_841, ...EVENT_ARTWORKS_V11, ...EVENT_ARTWORKS_V13, ...EVENT_ARTWORKS_V14};
 
 function work({obra: id, foco}) {
   const found = WORKS[id];
